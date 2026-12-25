@@ -23,14 +23,14 @@ export const ENG_NIZA_POGLAVLJA_META = [
   { id: 'poglavlje-05', broj: 5, kategorija: 'Gramatika', naslov: 'Modal glagoli', opis: 'can · must · should · may · might · have to', implemented: true },
   { id: 'poglavlje-06', broj: 6, kategorija: 'Gramatika', naslov: 'Conditionals 0, 1, 2', opis: 'If-rečenice · realni i irealni uvjeti', implemented: true },
   { id: 'poglavlje-07', broj: 7, kategorija: 'Gramatika', naslov: 'Pasiv', opis: 'be + past participle · agent · by', implemented: true },
-  { id: 'poglavlje-08', broj: 8, kategorija: 'Vještine', naslov: 'Vocabulary: Life', opis: 'Posao & karijera · kolokacije · phrasal verbs', implemented: true },
-  { id: 'poglavlje-09', broj: 9, kategorija: 'Vještine', naslov: 'Čitanje s razumijevanjem', opis: 'Skimming · scanning · parafraziranje · true/false', implemented: true },
-  { id: 'poglavlje-10', broj: 10, kategorija: 'Vještine', naslov: 'Pisanje — kratki tekst', opis: 'Esej · email · signal words · struktura', implemented: true },
-  { id: 'poglavlje-11', broj: 11, kategorija: 'Vještine', naslov: 'Listening strategije', opis: 'Pitanja prvo · signal words · parafraziranje · bilježenje', implemented: true },
+  { id: 'poglavlje-08', broj: 8, kategorija: 'Vještine', naslov: 'Vocabulary: Life', opis: 'Posao i karijera · kolokacije · phrasal verbs · tvorba riječi', implemented: true },
+  { id: 'poglavlje-09', broj: 9, kategorija: 'Vještine', naslov: 'Čitanje s razumijevanjem', opis: 'Povezivanje · umetanje · višestruki izbor · parafraza', implemented: true },
+  { id: 'poglavlje-10', broj: 10, kategorija: 'Vještine', naslov: 'Pisanje — poruka', opis: 'Poruka od 80 do 100 riječi · tri pitanja · ton', implemented: true },
+  { id: 'poglavlje-11', broj: 11, kategorija: 'Vještine', naslov: 'Listening strategije', opis: 'Pitanja prvo · dva slušanja · ispravke · parafraza', implemented: true },
   { id: 'poglavlje-12', broj: 12, kategorija: 'Vještine', naslov: 'Višestruki izbor — taktika', opis: 'Eliminacija · zamke · strategija MCQ', implemented: true },
-  { id: 'poglavlje-13', broj: 13, kategorija: 'Prošireno', naslov: 'Reported Speech', opis: 'Backshift · say/tell · upitne rečenice', implemented: true },
+  { id: 'poglavlje-13', broj: 13, kategorija: 'Prošireno', naslov: 'Reported Speech', opis: 'Backshift · say/tell · pitanja · Past Perfect', implemented: true },
   { id: 'poglavlje-14', broj: 14, kategorija: 'Prošireno', naslov: 'Articles & Determiners', opis: 'a/an/the · zero article · some/any', implemented: true },
-  { id: 'poglavlje-15', broj: 15, kategorija: 'Prošireno', naslov: 'Comparatives & Question Tags', opis: 'Stupnjevanje pridjeva · tag pitanja', implemented: true },
+  { id: 'poglavlje-15', broj: 15, kategorija: 'Prošireno', naslov: 'Pridjevi & Question Tags', opis: 'Stupnjevanje · red pridjeva · who/which/where · question tags', implemented: true },
 ]
 
 export const ENG_NIZA_RAZINA = {

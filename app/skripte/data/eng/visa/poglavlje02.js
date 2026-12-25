@@ -1,11 +1,11 @@
 // Maturiraj.hr — Engleski viša razina
-// Poglavlje 02: Kako koristitiovu skriptu
+// Poglavlje 02: Kako koristiti skriptu
 // Auto-generirano — ne editirati ručno
 
 export const meta = {
   id: 2,
   slug: "poglavlje02",
-  title: "Kako koristitiovu skriptu",
+  title: "Kako koristiti skriptu",
   subtitle: "Redoslijed u\u010denja \u00b7 mini drillovi \u00b7 aktivno ponavljanje \u00b7 navike koje daju rezultate",
   blok: 1,
   blokNaziv: "Uvod i orijentacija",
@@ -495,6 +495,9 @@ a{color:inherit;text-decoration:none}
 .paywall-cta:hover{transform:translateY(-1px);box-shadow:0 4px 18px rgba(201,162,39,0.4)}
 .paywall-note{text-align:center;font-family:var(--mono);font-size:10px;color:var(--t3);margin-top:10px}
 .paywall-note strong{color:#4CAF7D}
+
+/* Uski zasloni: kartice i tablice klize unutar sebe, stranica se ne širi. */
+@media(max-width:640px){.tabs-wrap{max-width:100%;overflow-x:auto}.layer table{display:block;max-width:100%;overflow-x:auto}.layer>div{max-width:100%;overflow-x:auto}}
 </style>
 </head>
 <body>
@@ -510,31 +513,31 @@ a{color:inherit;text-decoration:none}
     <span>←</span> Sva poglavlja
   </div>
   <div class="sb-label">// Blok 1 — Start + Ispit</div>
-  <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(1)" style="cursor:pointer"><span class="sb-dot"></span> 01 · Kako izgleda Engleski A</div>
+  <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(1)" style="cursor:pointer"><span class="sb-dot"></span> 01 · Engleski na državnoj maturi</div>
   <div class="sb-item active" onclick="closeMobDrawer();navigateChapter(2)" style="cursor:pointer"><span class="sb-dot"></span> 02 · Kako koristiti skriptu</div>
   <div class="sb-label">// Blok 2 — Grammar Core</div>
   <div class="sb-item" onclick="closeMobDrawer();navigateChapter(3)" style="cursor:pointer"><span class="sb-dot"></span> 03 · Vremena koja se miješaju</div>
   <div class="sb-item" onclick="closeMobDrawer();navigateChapter(4)" style="cursor:pointer"><span class="sb-dot"></span> 04 · Perfect vremena</div>
   <div class="sb-item" onclick="closeMobDrawer();navigateChapter(5)" style="cursor:pointer"><span class="sb-dot"></span> 05 · Conditionals</div>
-  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(6)" style="cursor:pointer"><span class="sb-dot"></span> 06 · Passive, Reported Speech</div>
-  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(7)" style="cursor:pointer"><span class="sb-dot"></span> 07 · Modals, Articles, Quantifiers</div>
-  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(8)" style="cursor:pointer"><span class="sb-dot"></span> 08 · Prepositions i Linkers</div>
+  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(6)" style="cursor:pointer"><span class="sb-dot"></span> 06 · Passive i Reported Speech</div>
+  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(7)" style="cursor:pointer"><span class="sb-dot"></span> 07 · Modali, članovi, kvantifikatori</div>
+  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(8)" style="cursor:pointer"><span class="sb-dot"></span> 08 · Prijedlozi, linkeri, relative clauses</div>
   <div class="sb-label">// Blok 3 — Use of English</div>
-  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(9)" style="cursor:pointer"><span class="sb-dot"></span> 09 · Što zadatak testira</div>
-  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(10)" style="cursor:pointer"><span class="sb-dot"></span> 10 · Gap fill i MCQ</div>
-  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(11)" style="cursor:pointer"><span class="sb-dot"></span> 11 · Word formation</div>
-  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(12)" style="cursor:pointer"><span class="sb-dot"></span> 12 · Najčešće zamke</div>
+  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(9)" style="cursor:pointer"><span class="sb-dot"></span> 09 · Word formation</div>
+  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(10)" style="cursor:pointer"><span class="sb-dot"></span> 10 · Open cloze</div>
+  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(11)" style="cursor:pointer"><span class="sb-dot"></span> 11 · Key word transformation</div>
+  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(12)" style="cursor:pointer"><span class="sb-dot"></span> 12 · Multiple choice cloze</div>
   <div class="sb-label">// Blok 4 — Writing</div>
-  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(13)" style="cursor:pointer"><span class="sb-dot"></span> 13 · Dobar maturalni esej</div>
-  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(14)" style="cursor:pointer"><span class="sb-dot"></span> 14 · Struktura eseja</div>
-  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(15)" style="cursor:pointer"><span class="sb-dot"></span> 15 · Linking words i vocabulary</div>
-  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(16)" style="cursor:pointer"><span class="sb-dot"></span> 16 · Greške + model essay</div>
+  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(13)" style="cursor:pointer"><span class="sb-dot"></span> 13 · Esej — argumentacija</div>
+  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(14)" style="cursor:pointer"><span class="sb-dot"></span> 14 · Esej — bodovanje i greške</div>
+  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(15)" style="cursor:pointer"><span class="sb-dot"></span> 15 · E-mail i formalno pismo</div>
+  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(16)" style="cursor:pointer"><span class="sb-dot"></span> 16 · Članak i recenzija</div>
   <div class="sb-label">// Blok 5 — Reading + Listening</div>
-  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(17)" style="cursor:pointer"><span class="sb-dot"></span> 17 · Reading strategije</div>
-  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(18)" style="cursor:pointer"><span class="sb-dot"></span> 18 · Listening strategije</div>
+  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(17)" style="cursor:pointer"><span class="sb-dot"></span> 17 · Reading i listening — strategija</div>
+  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(18)" style="cursor:pointer"><span class="sb-dot"></span> 18 · Reading — tipovi pitanja</div>
   <div class="sb-label">// Blok 6 — Vocab + Exam</div>
-  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(19)" style="cursor:pointer"><span class="sb-dot"></span> 19 · Vocabulary for Matura</div>
-  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(20)" style="cursor:pointer"><span class="sb-dot"></span> 20 · Final Exam Survival</div>
+  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(19)" style="cursor:pointer"><span class="sb-dot"></span> 19 · Vokabular i frazalni glagoli</div>
+  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(20)" style="cursor:pointer"><span class="sb-dot"></span> 20 · Završna priprema</div>
 </div>
 
 
@@ -554,31 +557,31 @@ a{color:inherit;text-decoration:none}
     <span style="font-size:10px">←</span> Sva poglavlja
   </div>
   <div class="sb-label">// Blok 1 — Start + Ispit</div>
-  <div class="sb-item done-ch" onclick="navigateChapter(1)" style="cursor:pointer"><span class="sb-dot"></span>01 · Kako izgleda Engleski A</div>
+  <div class="sb-item done-ch" onclick="navigateChapter(1)" style="cursor:pointer"><span class="sb-dot"></span>01 · Engleski na državnoj maturi</div>
   <div class="sb-item active" onclick="navigateChapter(2)" style="cursor:pointer"><span class="sb-dot"></span>02 · Kako koristiti skriptu</div>
   <div class="sb-label">// Blok 2 — Grammar Core</div>
   <div class="sb-item" onclick="navigateChapter(3)" style="cursor:pointer"><span class="sb-dot"></span>03 · Vremena koja se miješaju</div>
   <div class="sb-item" onclick="navigateChapter(4)" style="cursor:pointer"><span class="sb-dot"></span>04 · Perfect vremena</div>
   <div class="sb-item" onclick="navigateChapter(5)" style="cursor:pointer"><span class="sb-dot"></span>05 · Conditionals</div>
-  <div class="sb-item" onclick="navigateChapter(6)" style="cursor:pointer"><span class="sb-dot"></span>06 · Passive, Reported Speech</div>
-  <div class="sb-item" onclick="navigateChapter(7)" style="cursor:pointer"><span class="sb-dot"></span>07 · Modals, Articles, Quantifiers</div>
-  <div class="sb-item" onclick="navigateChapter(8)" style="cursor:pointer"><span class="sb-dot"></span>08 · Prepositions i Linkers</div>
+  <div class="sb-item" onclick="navigateChapter(6)" style="cursor:pointer"><span class="sb-dot"></span>06 · Passive i Reported Speech</div>
+  <div class="sb-item" onclick="navigateChapter(7)" style="cursor:pointer"><span class="sb-dot"></span>07 · Modali, članovi, kvantifikatori</div>
+  <div class="sb-item" onclick="navigateChapter(8)" style="cursor:pointer"><span class="sb-dot"></span>08 · Prijedlozi, linkeri, relative clauses</div>
   <div class="sb-label">// Blok 3 — Use of English</div>
-  <div class="sb-item" onclick="navigateChapter(9)" style="cursor:pointer"><span class="sb-dot"></span>09 · Što zadatak testira</div>
-  <div class="sb-item" onclick="navigateChapter(10)" style="cursor:pointer"><span class="sb-dot"></span>10 · Gap fill i MCQ</div>
-  <div class="sb-item" onclick="navigateChapter(11)" style="cursor:pointer"><span class="sb-dot"></span>11 · Word formation</div>
-  <div class="sb-item" onclick="navigateChapter(12)" style="cursor:pointer"><span class="sb-dot"></span>12 · Najčešće zamke</div>
+  <div class="sb-item" onclick="navigateChapter(9)" style="cursor:pointer"><span class="sb-dot"></span>09 · Word formation</div>
+  <div class="sb-item" onclick="navigateChapter(10)" style="cursor:pointer"><span class="sb-dot"></span>10 · Open cloze</div>
+  <div class="sb-item" onclick="navigateChapter(11)" style="cursor:pointer"><span class="sb-dot"></span>11 · Key word transformation</div>
+  <div class="sb-item" onclick="navigateChapter(12)" style="cursor:pointer"><span class="sb-dot"></span>12 · Multiple choice cloze</div>
   <div class="sb-label">// Blok 4 — Writing</div>
-  <div class="sb-item" onclick="navigateChapter(13)" style="cursor:pointer"><span class="sb-dot"></span>13 · Dobar maturalni esej</div>
-  <div class="sb-item" onclick="navigateChapter(14)" style="cursor:pointer"><span class="sb-dot"></span>14 · Struktura eseja</div>
-  <div class="sb-item" onclick="navigateChapter(15)" style="cursor:pointer"><span class="sb-dot"></span>15 · Linking words i vocabulary</div>
-  <div class="sb-item" onclick="navigateChapter(16)" style="cursor:pointer"><span class="sb-dot"></span>16 · Greške + model essay</div>
+  <div class="sb-item" onclick="navigateChapter(13)" style="cursor:pointer"><span class="sb-dot"></span>13 · Esej — argumentacija</div>
+  <div class="sb-item" onclick="navigateChapter(14)" style="cursor:pointer"><span class="sb-dot"></span>14 · Esej — bodovanje i greške</div>
+  <div class="sb-item" onclick="navigateChapter(15)" style="cursor:pointer"><span class="sb-dot"></span>15 · E-mail i formalno pismo</div>
+  <div class="sb-item" onclick="navigateChapter(16)" style="cursor:pointer"><span class="sb-dot"></span>16 · Članak i recenzija</div>
   <div class="sb-label">// Blok 5 — Reading + Listening</div>
-  <div class="sb-item" onclick="navigateChapter(17)" style="cursor:pointer"><span class="sb-dot"></span>17 · Reading strategije</div>
-  <div class="sb-item" onclick="navigateChapter(18)" style="cursor:pointer"><span class="sb-dot"></span>18 · Listening strategije</div>
+  <div class="sb-item" onclick="navigateChapter(17)" style="cursor:pointer"><span class="sb-dot"></span>17 · Reading i listening — strategija</div>
+  <div class="sb-item" onclick="navigateChapter(18)" style="cursor:pointer"><span class="sb-dot"></span>18 · Reading — tipovi pitanja</div>
   <div class="sb-label">// Blok 6 — Vocab + Exam</div>
-  <div class="sb-item" onclick="navigateChapter(19)" style="cursor:pointer"><span class="sb-dot"></span>19 · Vocabulary for Matura</div>
-  <div class="sb-item" onclick="navigateChapter(20)" style="cursor:pointer"><span class="sb-dot"></span>20 · Final Exam Survival</div>
+  <div class="sb-item" onclick="navigateChapter(19)" style="cursor:pointer"><span class="sb-dot"></span>19 · Vokabular i frazalni glagoli</div>
+  <div class="sb-item" onclick="navigateChapter(20)" style="cursor:pointer"><span class="sb-dot"></span>20 · Završna priprema</div>
 <div class="sb-footer">02 / 20 · kako koristiti skriptu<br>maturiraj.hr</div>
 </nav>
 
@@ -641,7 +644,7 @@ a{color:inherit;text-decoration:none}
 
     <div class="sec-label">// zašto je redoslijed važan</div>
     <div class="stat-grid">
-      <div class="stat-card"><div class="stat-icon blue">01</div><div class="stat-name">Čitaj linearno</div><div class="stat-desc">Poglavlja su složena po ispitnoj logici — svako gradi na prethodnom. <b style="color:var(--blue)">Ne preskaći.</b></div></div>
+      <div class="stat-card"><div class="stat-icon blue">01</div><div class="stat-name">Čitaj linearno</div><div class="stat-desc">Poglavlja su složena po ispitnoj logici — svako gradi na prethodnom. <b style="color:var(--blue)">Ne preskači.</b></div></div>
       <div class="stat-card"><div class="stat-icon gold">02</div><div class="stat-name">Radi drillove odmah</div><div class="stat-desc">Nakon svakog poglavlja postoji mini drill. <b style="color:var(--gold)">Ne ostavljaj ih za kraj</b> — odmah primijeni što si pročitao.</div></div>
       <div class="stat-card"><div class="stat-icon green">03</div><div class="stat-name">Ponovi aktivno</div><div class="stat-desc">Nakon svakog poglavlja napiši 3 stvari koje si naučio. <b style="color:var(--brit-green)">Aktivno prisjecanje</b> — ne pasivno čitanje — jedino gradi dugoročno znanje.</div></div>
       <div class="stat-card"><div class="stat-icon amber">04</div><div class="stat-name">Povrati se</div><div class="stat-desc">Checkpoint kvizovi govore ti točno <b style="color:var(--amber)">gdje imaš rupe</b>. Vrati se na poglavlje, ne ignoriraj greške.</div></div>
@@ -738,13 +741,13 @@ a{color:inherit;text-decoration:none}
         <div class="tl-dot union-red" style="background:var(--union-red)"></div>
         <div class="tl-head"><span class="tl-label red">Faza 3 — Ispitna mehanika</span></div>
         <div class="tl-title">Poglavlja 09–12 · Use of English</div>
-        <div class="tl-body" style="margin-top:6px">Naučiš <b>što zadatak zapravo traži</b> — gap fill, MCQ, word formation, collocations. Ovo je most između gramatike i bodova.</div>
+        <div class="tl-body" style="margin-top:6px">Naučiš što zadatak zapravo traži — tvorba riječi, dopunjavanje teksta, preoblikovanje rečenica i kolokacije. Ovo je most između gramatike i bodova.</div>
       </div>
       <div class="tl-item">
         <div class="tl-dot" style="background:var(--union-red)"></div>
         <div class="tl-head"><span class="tl-label red">Faza 4 — Najveći lift</span></div>
         <div class="tl-title">Poglavlja 13–16 · Writing Master System</div>
-        <div class="tl-body" style="margin-top:6px">Writing nosi ~40% bodova. Ovaj blok zahtijeva <b>nekoliko tjedana vježbe</b> — ne može se naučiti za jedan dan. Počni što ranije.</div>
+        <div class="tl-body" style="margin-top:6px">Writing nosi trećinu rezultata, a ovisi o jednom eseju. Ovaj blok zahtijeva <b>nekoliko tjedana vježbe</b> — ne može se naučiti za jedan dan. Počni što ranije.</div>
       </div>
       <div class="tl-item">
         <div class="tl-dot green"></div>
@@ -773,15 +776,15 @@ a{color:inherit;text-decoration:none}
       </div>
       <div class="sched-card">
         <div class="sched-hd phase-3">🔧 Faza 3 · 1 tjedan</div>
-        <div class="sched-body"><div class="sched-chapter"><b>Pogl. 09–10</b> — Gap fill, MCQ<br><b>Pogl. 11–12</b> — Word formation<br><span style="color:var(--t3)">~1 poglavlje dnevno</span></div></div>
+        <div class="sched-body"><div class="sched-chapter"><b>Pogl. 09–10 — Word formation, open cloze</b><br><b>Pogl. 11–12 — KWT, multiple choice cloze</b><br><span style="color:var(--t3)">~1 poglavlje dnevno</span></div></div>
       </div>
       <div class="sched-card">
         <div class="sched-hd phase-4">✍️ Faza 4 · 3–4 tjedna</div>
-        <div class="sched-body"><div class="sched-chapter"><b>Pogl. 13–14</b> — Esej osnove<br><b>Pogl. 15–16</b> — Jezik + modeli<br><span style="color:var(--union-red)">+ 1 esej svaka 3 dana!</span></div></div>
+        <div class="sched-body"><div class="sched-chapter"><b>Pogl. 13–14</b> — Esej osnove<br><b>Pogl. 15–16 — E-mail, članak (dodatno)</b><br><span style="color:var(--union-red)">+ 1 esej svaka 3 dana!</span></div></div>
       </div>
       <div class="sched-card">
         <div class="sched-hd phase-5">🎯 Faza 5 · 1 tjedan</div>
-        <div class="sched-body"><div class="sched-chapter"><b>Pogl. 17</b> — Reading<br><b>Pogl. 18</b> — Listening<br><span style="color:var(--t3)">~2–3 dana po poglavlju</span></div></div>
+        <div class="sched-body"><div class="sched-chapter"><b>Pogl. 17 — Reading + Listening</b><br><b>Pogl. 18 — Tipovi pitanja</b><br><span style="color:var(--t3)">~2–3 dana po poglavlju</span></div></div>
       </div>
       <div class="sched-card">
         <div class="sched-hd phase-6">🏁 Faza 6 · zadnja 2 tj.</div>
@@ -820,7 +823,7 @@ a{color:inherit;text-decoration:none}
       <div class="concept-row"><div class="ck blue">Reveal kartice</div><div class="cv">Pokušaj odgovoriti <b>u glavi prije</b> nego klikneš. Ako odmah klikneš bez razmišljanja, kartica ti ne pomaže — samo skrollaš kroz sadržaj.</div></div>
       <div class="concept-row"><div class="ck gold">MCQ kviz pitanja</div><div class="cv">Čitaj <b>sve opcije</b> prije nego odabereš. Čak i kad "odmah znaš" — na maturi su distractori dizajnirani da izgledaju točno. Uvježbaj disciplinu čitanja svih opcija.</div></div>
       <div class="concept-row"><div class="ck green">Speed drill</div><div class="cv">Ovdje je <b>brzina namjerna</b>. Nije to test znanja — to je test brzine aktivacije znanja. Ako moraš dugo razmišljati, gradivo nije dovoljno usvojeno.</div></div>
-      <div class="concept-row"><div class="ck red">Greške u drillu</div><div class="cv"><b>Ne preskaći objašnjenje greške.</b> Pročitaj ga u cijelosti. Greška je najvrjednija informacija u drillu — točni odgovori ti ne govore ništa novo.</div></div>
+      <div class="concept-row"><div class="ck red">Greške u drillu</div><div class="cv"><b>Ne preskači objašnjenje greške.</b> Pročitaj ga u cijelosti. Greška je najvrjednija informacija u drillu — točni odgovori ti ne govore ništa novo.</div></div>
       <div class="concept-row"><div class="ck amber">Checkpoint</div><div class="cv">Checkpoint nije ukras — to je <b>prolaznica</b>. Ako ne znaš odgovoriti, gradivo nije usvojeno. Vrati se na Tab 1, pročitaj relevantnu sekciju, pokušaj opet.</div></div>
       <div class="concept-row"><div class="ck cream">Kad ponoviš drill</div><div class="cv">Ako si već riješio drill i dobiješ dobru ocjenu, <b>ne treba ga ponavljati odmah</b>. Vrati se za 3–5 dana — testiraš dugoročno pamćenje, ne kratkoročno.</div></div>
     </div>
@@ -849,7 +852,7 @@ a{color:inherit;text-decoration:none}
       <div style="padding:14px 16px;display:flex;flex-direction:column;gap:10px">
         <div style="font-family:var(--mono);font-size:12.5px;color:var(--t2);line-height:1.7">
           <b style="color:var(--t1)">1.</b> Pročitaš Poglavlje 05 — naučiš razliku između Zero, First, Second i Third conditional.<br>
-          <b style="color:var(--t1)">2.</b> Radiš drill u Tab ✍️ — 7 pitanja, dobijete 5/7.<br>
+          <b style="color:var(--t1)">2.</b> Radiš drill u Tab ✍️ — 7 pitanja, dobiješ 5/7.<br>
           <b style="color:var(--t1)">3.</b> Zatvoriš skriptu. U glavi kažeš: <em>"Second conditional = If + Past Simple + would. Situacija nerealna."</em><br>
           <b style="color:var(--t1)">4.</b> Ako ne možeš — vratiš se na sekciju "Second conditional" u Tab 📖.<br>
           <b style="color:var(--t1)">5.</b> Za 3 dana otvoriš Tab ⚡ i provjeriš: pamtiš li još uvijek 5 panic-proof pravila?
@@ -885,7 +888,7 @@ a{color:inherit;text-decoration:none}
         Gruba formula po tjednima do mature:<br>
         <span class="ok">8+ tjedana</span> → sve faze normalnim tempom<br>
         <span style="color:var(--amber)">4–7 tjedana</span> → fokus na Blok 2, 4 i 5 — preskoči sitne detalje Bloka 3<br>
-        <span class="bad">1–3 tjedna</span> → samo Writing (Blok 4) i Reading strategije (Pogl. 17) — tamo su najveći bodovi za brzo poboljšanje
+        <span class="bad">1–3 tjedna</span> → samo Writing (Blok 4) i Reading strategije (Pogl. 17) — tamo se rezultat najbrže popravlja
       </div>
     </div>
     <div class="reveal-card" onclick="toggleReveal(this)" role="button" aria-expanded="false">
@@ -1079,7 +1082,7 @@ a{color:inherit;text-decoration:none}
         <div class="q-opt" onclick="answer(this,'q5','correct')"><div class="q-letter">C</div>Blok 4 (Writing) i Poglavlje 17 (Reading strategije)</div>
         <div class="q-opt" onclick="answer(this,'q5','wrong')"><div class="q-letter">D</div>Blok 5 (Reading + Listening) i Blok 6 (Vocabulary)</div>
       </div>
-      <div class="q-expl" id="qe5"><div class="expl-ok">✓ Točno — Writing nosi ~40% bodova i najbrže se poboljšava s jasnom strategijom. Reading strategije (Pogl. 17) direktno utječu na točnost u reading cjelini. To su dva mjesta s najvećim potencijalom za brzo poboljšanje u kratkom vremenu.</div></div>
+      <div class="q-expl" id="qe5"><div class="expl-ok">✓ Točno — Writing nosi trećinu rezultata, a esej se brzo poboljšava s jasnom strategijom. Reading strategije (Pogl. 17) direktno utječu na točnost u reading cjelini. To su dva mjesta s najvećim potencijalom za brzo poboljšanje u kratkom vremenu.</div></div>
     </div>
 
     <!-- DISCERE -->
@@ -1096,7 +1099,7 @@ a{color:inherit;text-decoration:none}
     <div class="discere-box" style="margin-top:28px">
       <div class="discere-hd"><div class="discere-hd-icon">🚀</div><div class="discere-hd-text">Vježbaj na Discere</div></div>
       <div class="discere-body">
-        <div class="discere-desc">Uvježbao/la si sva vremena. Provjeri ih na <b>stvarnim maturalnim zadacima</b> — gap fill, multiple choice i error correction iz arhive.</div>
+        <div class="discere-desc">Znaš kako učiti iz ove skripte. Pogledaj na Discereu kako izgledaju pravi maturalni zadaci prije nego što kreneš na gramatiku.</div>
         <button class="discere-btn" onclick="openDiscere()">Otvori Discere →</button>
       </div>
     </div>
@@ -1655,13 +1658,14 @@ function navigateChapter(n){
   if(window.parent && window.parent !== window){
     window.parent.postMessage({type:'maturiraj:navigateChapter',chapter:n},'*');
   }
+}
 
 function backToList(){
   if(window.parent && window.parent !== window){
     window.parent.postMessage({type:'maturiraj:backToList'},'*');
   }
 }
-}
+
 </script>
 
 <div class="paywall-modal" id="paywall-modal" onclick="if(event.target===this)closePaywall()" role="dialog" aria-modal="true" aria-labelledby="pw-h">

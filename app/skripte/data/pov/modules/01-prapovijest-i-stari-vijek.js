@@ -363,6 +363,11 @@ const stariIstok = {
       heading: "Hebreji i monoteizam",
       content: "Prema biblijskoj predaji Mojsije je izveo Hebreje iz Egipta. David je Jeruzalem učinio prijestolnicom, a Salomon je sagradio Hram. Nakon Salomona kraljevstvo se dijeli na Izrael i Judeju. Babilonci 586. pr. Kr. ruše Hram i odvode stanovnike u sužanjstvo, a povratak dopušta perzijski kralj Kir. Za kasnije doba važni su rimsko rušenje Hrama 70. godine i raseljavanje Židova (dijaspora).",
       table: null
+    },
+    {
+      heading: "Indija i Kina",
+      content: "Q Koja je kasta u staroj Indiji obuhvaćala svećenike? | kšatrije | vajšije | šudre | =brahmani | Kastinski sustav opisuje Manuov zakonik. U Indiji Manuov zakonik određuje prava i dužnosti kasta: brahmani su svećenici, kšatrije ratnici i vladari, vajšije trgovci i zemljoradnici, a šudre sluge. Kasta se stječe rođenjem i ne mijenja se. Kinu je 221. pr. Kr. ujedinio prvi car Qin Shi Huangdi, a povezivanje obrambenih zidova početak je Velikoga kineskog zida.",
+      table: null
     }
   ],
   terms: [
@@ -385,6 +390,10 @@ const stariIstok = {
     {
       term: "politeizam",
       def: "vjera u više bogova"
+    },
+    {
+      term: "kasta",
+      def: "zatvorena društvena skupina kojoj se pripada rođenjem"
     }
   ],
   maturaPattern: "Mezopotamija se spominje u 17, a Egipat u 21 od 22 pregledana roka. Česti su ulomak zakona ili mita, pitanje o pismu i kronologija povijesti Židova.",
@@ -610,6 +619,11 @@ const staraGrcka = {
             "zemljoradnja koju obavljaju heloti"
           ],
           [
+            "Odnos prema novcu",
+            "robno-novčano gospodarstvo",
+            "zazire od novca i trgovine"
+          ],
+          [
             "Odgoj",
             "tijelo i duh, govorništvo",
             "vojnički odgoj od sedme godine"
@@ -634,7 +648,7 @@ const staraGrcka = {
     },
     {
       heading: "Kultura i znanost",
-      content: "Filozofija: Sokrat, Platon, Aristotel. Povijest: Herodot i Tukidid. Medicina: Hipokrat, čiju zakletvu liječnici poznaju i danas. Matematika i fizika: Pitagora, Euklid, Arhimed. Kazalište: tragedija (Eshil, Sofoklo, Euripid) i komedija (Aristofan). Prve zabilježene olimpijske igre održane su 776. pr. Kr. u čast Zeusa.",
+      content: "Filozofija: Sokrat, Platon, Aristotel. Povijest: Herodot i Tukidid. Medicina: Hipokrat, čiju zakletvu liječnici poznaju i danas. Matematika i fizika: Pitagora, Euklid, Arhimed. Kazalište: tragedija (Eshil, Sofoklo, Euripid) i komedija (Aristofan). U graditeljstvu se razlikuju tri reda prema kapitelu: dorski (jednostavan), jonski (zavojnice) i korintski (lišće akanta). Prve zabilježene olimpijske igre održane su 776. pr. Kr. u čast Zeusa.",
       table: null
     }
   ],
@@ -865,6 +879,14 @@ const stariRim = {
       event: "Podjela Carstva"
     },
     {
+      year: "410.",
+      event: "Vizigoti s Alarikom pljačkaju Rim"
+    },
+    {
+      year: "451.",
+      event: "Bitka na Katalaunskim poljima: Aecije zaustavlja Atilu"
+    },
+    {
       year: "476.",
       event: "Pad Zapadnoga Rimskog Carstva"
     }
@@ -911,6 +933,11 @@ const stariRim = {
     {
       heading: "Kršćanstvo",
       content: "Kršćanstvo nastaje u Judeji u 1. stoljeću, a šire ga apostoli, osobito Petar i Pavao. Progoni proizlaze iz odbijanja štovanja cara. Milanski edikt dopušta slobodu vjere, a Nicejski sabor 325. osuđuje arijanstvo.",
+      table: null
+    },
+    {
+      heading: "Seoba naroda i pad Zapada",
+      content: "Dolazak Huna oko 375. pokreće germanske narode prema granicama Carstva. Vizigoti 410. pljačkaju Rim i odlaze u Galiju i Hispaniju, a Vandali prelaze u sjevernu Afriku i 455. također pljačkaju Rim. Aecije 451. s germanskim saveznicima zaustavlja Hune u Galiji. Odoakar 476. svrgava posljednjega zapadnog cara Romula Augustula.",
       table: null
     }
   ],
@@ -1076,6 +1103,17 @@ const stariRim = {
       ],
       answer: 1,
       exp: "Kartagu su osnovali Feničani, latinski Poeni."
+    },
+    {
+      q: "Koji je narod iz sjeverne Afrike 455. opljačkao Rim?",
+      opts: [
+        "Huni",
+        "Franci",
+        "Langobardi",
+        "Vandali"
+      ],
+      answer: 3,
+      exp: "Vizigoti su Rim opljačkali ranije, 410."
     }
   ],
   ultraSummary: [
@@ -1155,7 +1193,7 @@ const hrvatskiProstorUStaromeVijeku = {
   theory: [
     {
       heading: "Iliri i Grci",
-      content: "Iliri nisu bili jedna država. Liburni su bili vrsni pomorci, a Delmati ratnici po kojima je nazvana Dalmacija. Naselja su im gradine, a plijen s mora važan izvor prihoda. Upravo su napadi na trgovce bili povod rimskomu napadu na kraljicu Teutu. Iz borbe Isse i Ilira potječe i rani trajni savez Isse s Rimom.",
+      content: "Iliri nisu bili jedna država. Liburni su bili vrsni pomorci, a Delmati ratnici po kojima je nazvana Dalmacija. Naselja su im gradine, a plijen s mora važan izvor prihoda. Upravo su napadi na trgovce bili povod rimskomu napadu na kraljicu Teutu. Starogradsko polje na Hvaru, nekadašnji Pharos, pod zaštitom je UNESCO-a zbog očuvane grčke podjele zemljišta. Iz borbe Isse i Ilira potječe i rani trajni savez Isse s Rimom.",
       table: null
     },
     {
@@ -1259,23 +1297,23 @@ const hrvatskiProstorUStaromeVijeku = {
         {
           q: "Na što se odnosi posljednja rečenica?",
           opts: [
+            "gusarenje",
             "ribolov",
             "grčku kolonizaciju",
-            "trgovinu robljem u Rimu",
-            "gusarenje"
+            "trgovinu robljem u Rimu"
           ],
-          answer: 3,
+          answer: 0,
           exp: "Stjecanje koristi na moru znači pljačku brodova."
         },
         {
           q: "Što je uslijedilo nakon neuspjeha pregovora?",
           opts: [
-            "Rim je započeo rat protiv Ilira.",
             "Iliri su osvojili Italiju.",
             "Issa je napala Rim.",
+            "Rim je započeo rat protiv Ilira.",
             "Teuta je postala rimska saveznica."
           ],
-          answer: 0,
+          answer: 2,
           exp: "Prvi ilirsko-rimski rat izbio je 229. pr. Kr."
         }
       ]
@@ -1334,34 +1372,34 @@ const hrvatskiProstorUStaromeVijeku = {
     {
       q: "Što je uslijedilo nakon sloma Batonova ustanka?",
       opts: [
+        "podjela Ilirika na Dalmaciju i Panoniju",
         "odlazak Rimljana",
         "osnutak Isse",
-        "podjela Ilirika na Dalmaciju i Panoniju",
         "Teutina vladavina"
       ],
-      answer: 2,
+      answer: 0,
       exp: "Rim je tako učvrstio nadzor."
     },
     {
       q: "Tko je osnovao Issu?",
       opts: [
-        "Sirakužani",
         "Rimljani",
         "Atenjani",
-        "Spartanci"
+        "Spartanci",
+        "Sirakužani"
       ],
-      answer: 0,
+      answer: 3,
       exp: "Osnovao ju je tiranin Dionizije Stariji."
     },
     {
       q: "Koja je bila središnja luka i upravni centar provincije Dalmacije?",
       opts: [
         "Iader",
+        "Salona",
         "Narona",
-        "Pola",
-        "Salona"
+        "Pola"
       ],
-      answer: 3,
+      answer: 1,
       exp: "Salona je današnji Solin."
     }
   ],

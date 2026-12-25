@@ -103,7 +103,7 @@ const prosvijeceniApsolutizam = {
     },
     {
       heading: "Ideje i gospodarstvo",
-      content: "Prosvjetitelji vjeruju u razum, prirodna prava i obrazovanje. Enciklopediju uređuju Diderot i d'Alembert. Adam Smith smatra da tržište uređuje nevidljiva ruka, bez uplitanja države. Hrvatski su primjeri prosvjetiteljstva Matija Antun Relković (Satir) i Baltazar Adam Krčelić.",
+      content: "Prosvjetitelji vjeruju u razum, prirodna prava i obrazovanje. Montesquieu diobu vlasti obrazlaže u djelu O duhu zakona (1748.). Fiziokrati, na čelu s Françoisom Quesnayjem, izvorom bogatstva smatraju zemlju. Enciklopediju uređuju Diderot i d'Alembert. Adam Smith smatra da tržište uređuje nevidljiva ruka, bez uplitanja države. Hrvatski su primjeri prosvjetiteljstva Matija Antun Relković (Satir) i Baltazar Adam Krčelić.",
       table: null
     },
     {
@@ -156,10 +156,10 @@ const prosvijeceniApsolutizam = {
           opts: [
             "Marija Terezija",
             "Leopold I.",
-            "Franjo Josip I.",
-            "Josip II."
+            "Josip II.",
+            "Franjo Josip I."
           ],
-          answer: 3,
+          answer: 2,
           exp: "Patent je izdan 1781."
         },
         {
@@ -220,32 +220,32 @@ const prosvijeceniApsolutizam = {
       opts: [
         "odnose Crkve i države",
         "vojnu službu",
-        "odnose kmetova i vlastelina",
-        "carine"
+        "carine",
+        "odnose kmetova i vlastelina"
       ],
-      answer: 2,
+      answer: 3,
       exp: "Popisuje obveze i podavanja."
     },
     {
       q: "Tko je razradio načelo diobe vlasti?",
       opts: [
         "Voltaire",
-        "Diderot",
         "Montesquieu",
+        "Diderot",
         "Smith"
       ],
-      answer: 2,
+      answer: 1,
       exp: "Zakonodavna, izvršna i sudska vlast trebaju biti odvojene."
     },
     {
       q: "Što je Sabor prihvatio 1712.?",
       opts: [
-        "nasljeđivanje po ženskoj lozi",
         "ukidanje kmetstva",
+        "nasljeđivanje po ženskoj lozi",
         "uniju s Ugarskom",
         "hrvatski kao službeni jezik"
       ],
-      answer: 0,
+      answer: 1,
       exp: "Time je pokazao samostalnost u odnosu na Ugarsku."
     },
     {
@@ -381,6 +381,44 @@ const revolucijeINapoleon = {
       }
     },
     {
+      heading: "Pokreti nakon Bečkoga kongresa",
+      content: "Restauracija ne zaustavlja ideje slobode i nacije, pa nastaju tajna društva i ustanci.",
+      table: {
+        headers: [
+          "Pokret",
+          "Gdje i kada",
+          "Cilj"
+        ],
+        rows: [
+          [
+            "karbonari",
+            "Italija, ustanak u Napulju 1820.",
+            "ustav i oslobođenje od tuđinske vlasti"
+          ],
+          [
+            "Heterija",
+            "Grčka, ustanak 1821.",
+            "neovisnost od Osmanskoga Carstva"
+          ],
+          [
+            "dekabristi",
+            "Rusija, prosinac 1825.",
+            "ustav i kraj samovlašća"
+          ],
+          [
+            "Srpanjska revolucija",
+            "Francuska 1830.",
+            "Karla X. zamjenjuje Luj Filip"
+          ],
+          [
+            "Mlada Italija",
+            "Giuseppe Mazzini, 1831.",
+            "ujedinjena republika Italija"
+          ]
+        ]
+      }
+    },
+    {
       heading: "Hrvatske zemlje i Napoleon",
       content: "Dalmacija od 1805./1806. pripada Francuzima. Ilirske pokrajine obuhvaćaju Dalmaciju, Istru, dio slovenskih zemalja i Hrvatsku južno od Save. Francuzi grade ceste, uvode zakonik i škole, a list Kraljski Dalmatin (1806. – 1810.) prve su novine na hrvatskome jeziku. Istodobno raste porezno i vojno opterećenje te kontinentalna blokada šteti pomorstvu.",
       table: null
@@ -428,23 +466,23 @@ const revolucijeINapoleon = {
         {
           q: "Koje načelo starog poretka izvor odbacuje?",
           opts: [
-            "pravo vlasništva",
             "staleške povlastice",
+            "pravo vlasništva",
             "postojanje države",
             "obranu zemlje"
           ],
-          answer: 1,
+          answer: 0,
           exp: "Jednakost u pravima isključuje povlastice po rođenju."
         },
         {
           q: "Koja skupina nije dobila puna politička prava unatoč izvoru?",
           opts: [
             "bogati građani",
-            "žene",
             "časnici",
+            "žene",
             "odvjetnici"
           ],
-          answer: 1,
+          answer: 2,
           exp: "Olympe de Gouges zato je 1791. napisala Deklaraciju o pravima žene."
         }
       ]
@@ -471,6 +509,27 @@ const revolucijeINapoleon = {
           year: "1809."
         }
       ]
+    },
+    {
+      q: "Poredaj pokrete i društva.",
+      items: [
+        {
+          event: "jakobinci",
+          year: "1789."
+        },
+        {
+          event: "ustanak karbonara",
+          year: "1820."
+        },
+        {
+          event: "ustanak dekabrista",
+          year: "1825."
+        },
+        {
+          event: "Mlada Italija",
+          year: "1831."
+        }
+      ]
     }
   ],
   tasks: [
@@ -494,10 +553,10 @@ const revolucijeINapoleon = {
       opts: [
         "Danton",
         "Lafayette",
-        "Mirabeau",
-        "Robespierre"
+        "Robespierre",
+        "Mirabeau"
       ],
-      answer: 3,
+      answer: 2,
       exp: "Pogubljen je u srpnju 1794."
     },
     {
@@ -516,22 +575,33 @@ const revolucijeINapoleon = {
       opts: [
         "samoodređenje naroda",
         "republikansko uređenje",
-        "legitimitet",
-        "opće pravo glasa"
+        "opće pravo glasa",
+        "legitimitet"
       ],
-      answer: 2,
+      answer: 3,
       exp: "Vraćaju se zakoniti vladari."
     },
     {
       q: "Koje je obilježje Napoleonova zakonika?",
       opts: [
         "obnova staleža",
-        "pravo glasa za žene",
         "jednakost građana pred zakonom",
+        "pravo glasa za žene",
         "ukidanje privatnoga vlasništva"
       ],
-      answer: 2,
+      answer: 1,
       exp: "Zakonik štiti i vlasništvo i vjersku snošljivost."
+    },
+    {
+      q: "Koji je kralj došao na francusko prijestolje nakon Srpanjske revolucije?",
+      opts: [
+        "Karlo X.",
+        "Luj Filip",
+        "Luj XVIII.",
+        "Napoleon III."
+      ],
+      answer: 1,
+      exp: "Revolucija je izbila 1830. i svrgnula Karla X."
     }
   ],
   ultraSummary: [
@@ -656,7 +726,7 @@ const industrijskoIGradanskoDrustvo = {
     },
     {
       heading: "Društvo i ideologije",
-      content: "Radni je dan dug, a rade i žene i djeca. Luditi razbijaju strojeve, čartisti traže pravo glasa, a sindikati bolje uvjete. Liberali traže ustav i slobodu tržišta, konzervativci čuvaju poredak, a Marx i Engels pozivaju na radničku revoluciju. Sufražetkinje traže pravo glasa za žene.",
+      content: "Zbog prenapučenosti i onečišćene vode gradovima se širi kolera. Radni je dan dug, a rade i žene i djeca. Luditi razbijaju strojeve, čartisti traže pravo glasa, a sindikati bolje uvjete. Liberali traže ustav i slobodu tržišta, konzervativci čuvaju poredak, a Marx i Engels pozivaju na radničku revoluciju. Sufražetkinje traže pravo glasa za žene.",
       table: null
     },
     {
@@ -666,7 +736,7 @@ const industrijskoIGradanskoDrustvo = {
     },
     {
       heading: "Hrvatske zemlje",
-      content: "Pruge se grade prema potrebama Beča i Budimpešte. Bolesti loze i povlastice talijanskomu vinu pogađaju Dalmaciju, a mnogi odlaze u Ameriku. U Zagrebu Milan Lenuci oblikuje Zelenu potkovu, a Eduard Slavoljub Penkala patentira mehaničku olovku (1906.).",
+      content: "Pruge se grade prema potrebama Beča i Budimpešte. Bolesti loze i povlastice talijanskomu vinu pogađaju Dalmaciju, a mnogi odlaze u Ameriku. U Zagrebu Milan Lenuci oblikuje Zelenu potkovu, a Eduard Slavoljub Penkala patentira mehaničku olovku (1906.). Istranin Josip Belušić 1888. patentira velocimetar, uređaj za mjerenje brzine kočija.",
       table: null
     }
   ],
@@ -712,23 +782,23 @@ const industrijskoIGradanskoDrustvo = {
         {
           q: "Na koju se granu odnosi opis?",
           opts: [
-            "tekstilnu industriju",
             "rudarstvo",
             "brodogradnju",
-            "kemijsku industriju"
+            "kemijsku industriju",
+            "tekstilnu industriju"
           ],
-          answer: 0,
+          answer: 3,
           exp: "Upućuje spomen pamuka."
         },
         {
           q: "Koja je bila dugoročna reakcija na takve uvjete?",
           opts: [
+            "osnivanje sindikata i radno zakonodavstvo",
             "povratak cehovima",
             "ukidanje strojeva",
-            "obnova kmetstva",
-            "osnivanje sindikata i radno zakonodavstvo"
+            "obnova kmetstva"
           ],
-          answer: 3,
+          answer: 0,
           exp: "Postupno se ograničuju dječji rad i radni dan."
         }
       ]
@@ -778,44 +848,44 @@ const industrijskoIGradanskoDrustvo = {
       q: "Koji je izum potaknuo agrarnu revoluciju?",
       opts: [
         "parobrod",
-        "mehanička sijačica",
         "dinamo",
+        "mehanička sijačica",
         "telegraf"
       ],
-      answer: 1,
+      answer: 2,
       exp: "Izumio ju je Jethro Tull."
     },
     {
       q: "Koji je izvor energije tipičan za drugu industrijsku revoluciju?",
       opts: [
         "vjetar",
-        "električna energija",
         "voda",
+        "električna energija",
         "ugljen kao jedini izvor"
       ],
-      answer: 1,
+      answer: 2,
       exp: "Uz nju je važna i nafta."
     },
     {
       q: "Tko su autori Komunističkoga manifesta?",
       opts: [
+        "Marx i Engels",
         "Smith i Ricardo",
         "Lenjin i Trocki",
-        "Owen i Fourier",
-        "Marx i Engels"
+        "Owen i Fourier"
       ],
-      answer: 3,
+      answer: 0,
       exp: "Objavljen je 1848."
     },
     {
       q: "Koji je urbanistički projekt vezan uz Milana Lenucija?",
       opts: [
-        "zagrebačka Zelena potkova",
         "splitska Riva",
         "riječki Korzo",
-        "osječka Tvrđa"
+        "osječka Tvrđa",
+        "zagrebačka Zelena potkova"
       ],
-      answer: 0,
+      answer: 3,
       exp: "To je niz trgova i perivoja u Donjemu gradu."
     }
   ],
@@ -908,6 +978,11 @@ const preporodI1848 = {
   ],
   theory: [
     {
+      heading: "Povod: jezik i Požun",
+      content: "Hrvatski poslanici odlaze na zajednički ugarski sabor u Požunu (današnja Bratislava). Ondje ugarska strana traži da mađarski zamijeni latinski kao službeni jezik, što Hrvati odbijaju.",
+      table: null
+    },
+    {
       heading: "Tijek preporoda",
       content: "Nositelji su građanstvo, svećenstvo i dio plemstva. Janko Drašković traži ujedinjenje hrvatskih zemalja i štokavski kao zajednički jezik. Čitaonice, novine i narodne nošnje šire pokret. Protivnici, takozvani mađaroni, traže čvršću vezu s Ugarskom. Nakon izbora 1845. vojska puca na narod (srpanjske žrtve).",
       table: {
@@ -997,22 +1072,22 @@ const preporodI1848 = {
           q: "Koji je zahtjev trajno ostvaren iste godine?",
           opts: [
             "sjedinjenje svih zemalja",
-            "odgovorna vlada za cijelu Hrvatsku",
             "ukidanje kmetstva",
+            "odgovorna vlada za cijelu Hrvatsku",
             "ukidanje Monarhije"
           ],
-          answer: 2,
+          answer: 1,
           exp: "Jelačić ga je proglasio 25. travnja 1848."
         },
         {
           q: "Koja je hrvatska pokrajina tada bila pod upravom Beča odvojeno od bana?",
           opts: [
             "Zagorje",
-            "Turopolje",
             "Dalmacija",
+            "Turopolje",
             "Podravina"
           ],
-          answer: 2,
+          answer: 1,
           exp: "Dalmacija je bila zasebna austrijska krunska zemlja."
         }
       ]
@@ -1060,45 +1135,45 @@ const preporodI1848 = {
     {
       q: "Tko je napisao Disertaciju?",
       opts: [
-        "Drašković",
         "Gaj",
         "Kukuljević",
-        "Vraz"
+        "Vraz",
+        "Drašković"
       ],
-      answer: 0,
+      answer: 3,
       exp: "Objavljena je 1832. na štokavštini."
     },
     {
       q: "Zašto je 1848. izbio sukob Hrvatske i Ugarske?",
       opts: [
+        "zbog odbijanja hrvatske samostalnosti",
         "zbog Bosne",
         "zbog Dalmacije",
-        "zbog carinskoga rata",
-        "zbog odbijanja hrvatske samostalnosti"
+        "zbog carinskoga rata"
       ],
-      answer: 3,
+      answer: 0,
       exp: "Mađarska je vlada tražila jedinstvenu državu."
     },
     {
       q: "Koji je ban ukinuo kmetstvo?",
       opts: [
         "Ivan Mažuranić",
-        "Josip Jelačić",
         "Franjo Vlašić",
+        "Josip Jelačić",
         "Franjo Haller"
       ],
-      answer: 1,
+      answer: 2,
       exp: "Učinio je to banskim pismom."
     },
     {
       q: "Što je obilježje neoapsolutizma?",
       opts: [
         "parlamentarna vlada",
-        "centralizacija i njemački jezik",
         "samostalni Sabor",
+        "centralizacija i njemački jezik",
         "hrvatski kao jezik uprave"
       ],
-      answer: 1,
+      answer: 2,
       exp: "Ustav je ukinut, a Sabor se ne saziva."
     }
   ],
@@ -1277,23 +1352,23 @@ const nacijeIImperijalizam = {
         {
           q: "Koju državu predstavlja lik?",
           opts: [
+            "Veliku Britaniju",
             "Francusku",
             "Njemačku",
-            "Belgiju",
-            "Veliku Britaniju"
+            "Belgiju"
           ],
-          answer: 3,
+          answer: 0,
           exp: "Riječ je o prikazu Cecila Rhodesa i zamisli o povezivanju Kaira i Rta."
         },
         {
           q: "Što simbolizira telegrafska žica?",
           opts: [
-            "povezivanje i nadzor kolonija",
             "mir među kolonijama",
             "otpor domorodaca",
-            "kraj trgovine"
+            "kraj trgovine",
+            "povezivanje i nadzor kolonija"
           ],
-          answer: 0,
+          answer: 3,
           exp: "Tehnologija omogućuje upravljanje prostorom."
         }
       ]
@@ -1342,44 +1417,44 @@ const nacijeIImperijalizam = {
       q: "Koja je bitka odlučila rat Pruske i Austrije?",
       opts: [
         "Sedan",
-        "Solferino",
         "Sadova",
+        "Solferino",
         "Waterloo"
       ],
-      answer: 2,
+      answer: 1,
       exp: "Bitka je bila 1866."
     },
     {
       q: "Što je odlučio Berlinski kongres o BiH?",
       opts: [
         "da postane neovisna",
-        "da pripadne Srbiji",
         "da je Austro-Ugarska okupira",
+        "da pripadne Srbiji",
         "da ostane pod izravnom osmanskom upravom"
       ],
-      answer: 2,
+      answer: 1,
       exp: "Formalno je ostala pod sultanom do 1908."
     },
     {
       q: "Čemu se protivila Monroeva doktrina?",
       opts: [
-        "europskomu miješanju u Ameriku",
         "ropstvu",
         "useljavanju",
-        "slobodnoj trgovini"
+        "slobodnoj trgovini",
+        "europskomu miješanju u Ameriku"
       ],
-      answer: 0,
+      answer: 3,
       exp: "Proglašena je 1823."
     },
     {
       q: "Što znači Kulturkampf?",
       opts: [
+        "sukob Bismarcka i Katoličke crkve",
         "rat protiv Danske",
         "kolonijalna politika",
-        "školska reforma u Austriji",
-        "sukob Bismarcka i Katoličke crkve"
+        "školska reforma u Austriji"
       ],
-      answer: 3,
+      answer: 0,
       exp: "Vodio se 70-ih godina 19. stoljeća."
     }
   ],
@@ -1521,7 +1596,60 @@ const hrvatskaUAustroUgarskoj = {
     },
     {
       heading: "Dalmacija i Istra",
-      content: "U Dalmaciji narodnjaci (Mihovil Pavlinović, Miho Klaić) traže sjedinjenje, a autonomaši zadržavanje pokrajine. U Istri se za hrvatska prava bori biskup Juraj Dobrila.",
+      content: "Q Tko je bio ban u doba Banske konferencije 1860./1861.? | Jelačić | =Šokčević | Mažuranić | Rauch | Konferencija je pripremala izbore za Sabor 1861. U Dalmaciji narodnjaci (Mihovil Pavlinović, Miho Klaić) traže sjedinjenje, a autonomaši zadržavanje pokrajine. U Istri se za hrvatska prava bori biskup Juraj Dobrila.",
+      table: null
+    },
+    {
+      heading: "Redoslijed banova i događaja",
+      content: "",
+      table: {
+        headers: [
+          "Ban",
+          "Razdoblje",
+          "Po čemu ga pamtimo"
+        ],
+        rows: [
+          [
+            "Josip Jelačić",
+            "1848. – 1859.",
+            "kraj kmetstva, neoapsolutizam"
+          ],
+          [
+            "Josip Šokčević",
+            "1860. – 1867.",
+            "Banska konferencija, hrvatski jezik u uredima, Sabor 1861."
+          ],
+          [
+            "Levin Rauch",
+            "1868. – 1871.",
+            "Nagodba i unionistička većina"
+          ],
+          [
+            "Ivan Mažuranić",
+            "1873. – 1880.",
+            "reforme i sveučilište"
+          ],
+          [
+            "Ladislav Pejačević",
+            "1880. – 1883.",
+            "pripojenje Vojne krajine 1881.; ostavka zbog dvojezičnih grbova"
+          ],
+          [
+            "Dragutin Khuen-Héderváry",
+            "1883. – 1903.",
+            "mađarizacija"
+          ],
+          [
+            "Teodor Pejačević",
+            "1903. – 1907.",
+            "blaža vlast nakon nemira 1903."
+          ]
+        ]
+      }
+    },
+    {
+      heading: "Banska konferencija i Sabor 1861.",
+      content: "Banska konferencija 1860./1861. priprema izborni red za Sabor i traži sjedinjenje s Dalmacijom. Sabor 1861. člankom 42. prihvaća samo savez s Ugarskom koji priznaje hrvatsku samostalnost i cjelovitost. Izidor Kršnjavi kao predstojnik Odjela za bogoštovlje i nastavu krajem stoljeća potiče gradnju škola i umjetnost.",
       table: null
     }
   ],
@@ -1572,22 +1700,22 @@ const hrvatskaUAustroUgarskoj = {
           q: "Kako se naziva ta politika?",
           opts: [
             "trijalizam",
-            "novi kurs",
             "unionizam",
+            "novi kurs",
             "neoapsolutizam"
           ],
-          answer: 1,
+          answer: 2,
           exp: "Zagovarali su je Supilo i Trumbić."
         },
         {
           q: "Što su autori očekivali zauzvrat?",
           opts: [
             "ukidanje Sabora",
-            "ispunjenje Nagodbe i sjedinjenje s Dalmacijom",
             "aneksiju BiH",
+            "ispunjenje Nagodbe i sjedinjenje s Dalmacijom",
             "povratak Khuena"
           ],
-          answer: 1,
+          answer: 2,
           exp: "Podupiru mađarsku oporbu protiv Beča uz uvjet hrvatskih ustupaka."
         }
       ]
@@ -1614,6 +1742,27 @@ const hrvatskaUAustroUgarskoj = {
           year: "1905."
         }
       ]
+    },
+    {
+      q: "Poredaj hrvatske banove.",
+      items: [
+        {
+          event: "Josip Jelačić",
+          year: "1848."
+        },
+        {
+          event: "Josip Šokčević",
+          year: "1860."
+        },
+        {
+          event: "Ivan Mažuranić",
+          year: "1873."
+        },
+        {
+          event: "Dragutin Khuen-Héderváry",
+          year: "1883."
+        }
+      ]
     }
   ],
   tasks: [
@@ -1635,45 +1784,45 @@ const hrvatskaUAustroUgarskoj = {
     {
       q: "Koji posao Nagodbom nije autonoman?",
       opts: [
+        "financije",
         "nastava",
         "pravosuđe",
-        "bogoštovlje",
-        "financije"
+        "bogoštovlje"
       ],
-      answer: 3,
+      answer: 0,
       exp: "Upravo je financijska ovisnost bila najveća slabost."
     },
     {
       q: "Tko je predvodio Rakovičku bunu?",
       opts: [
-        "Eugen Kvaternik",
         "Ante Starčević",
         "Mihovil Pavlinović",
-        "Frano Supilo"
+        "Frano Supilo",
+        "Eugen Kvaternik"
       ],
-      answer: 0,
+      answer: 3,
       exp: "Kvaternik je u njoj poginuo 1871."
     },
     {
       q: "Tko je ban u doba osnutka modernoga sveučilišta?",
       opts: [
         "Rauch",
-        "Khuen-Héderváry",
         "Mažuranić",
+        "Khuen-Héderváry",
         "Jelačić"
       ],
-      answer: 2,
+      answer: 1,
       exp: "Sveučilište je otvoreno 1874."
     },
     {
       q: "Za što su se zauzimala braća Radić?",
       opts: [
         "za unionizam",
-        "za autonomaštvo",
         "za politička prava seljaka",
+        "za autonomaštvo",
         "za riječku krpicu"
       ],
-      answer: 2,
+      answer: 1,
       exp: "HPSS je osnovan 1904."
     }
   ],
@@ -1822,7 +1971,7 @@ const prviSvjetskiRat = {
     },
     {
       heading: "Prosinac 1918.",
-      content: "Država SHS nema priznanje ni vojsku, a talijanska vojska zauzima obalu. Narodno vijeće zato žuri s ujedinjenjem. Stjepan Radić upozorava zastupnike da ne srljaju kao guske u maglu. Prosvjed na Jelačićevu trgu 5. prosinca 1918. ugušen je pucnjavom (prosinačke žrtve).",
+      content: "Država SHS nema priznanje ni vojsku, a talijanska vojska zauzima obalu. Narodno vijeće zato žuri s ujedinjenjem. Stjepan Radić upozorava zastupnike da ne srljaju kao guske u maglu. Neuspješna je i Ženevska deklaracija iz studenoga 1918., koja je predviđala ravnopravnost Države SHS i Srbije. Prosvjed na Jelačićevu trgu 5. prosinca 1918. ugušen je pucnjavom (prosinačke žrtve).",
       table: null
     }
   ],
@@ -1868,23 +2017,23 @@ const prviSvjetskiRat = {
         {
           q: "Što je neposredno nastalo nakon ove odluke?",
           opts: [
-            "Država Slovenaca, Hrvata i Srba",
             "Kraljevina Jugoslavija",
             "Banovina Hrvatska",
-            "Nezavisna Država Hrvatska"
+            "Nezavisna Država Hrvatska",
+            "Država Slovenaca, Hrvata i Srba"
           ],
-          answer: 0,
+          answer: 3,
           exp: "Dvije zajednice treba razlikovati: Država SHS i Kraljevstvo SHS."
         },
         {
           q: "Koji raniji dokument Sabor time prestaje priznavati?",
           opts: [
+            "Hrvatsko-ugarsku nagodbu",
             "Pactu conventu",
             "Vidovdanski ustav",
-            "Londonski ugovor",
-            "Hrvatsko-ugarsku nagodbu"
+            "Londonski ugovor"
           ],
-          answer: 3,
+          answer: 0,
           exp: "Nagodba je uređivala odnose s Ugarskom od 1868."
         }
       ]
@@ -1971,44 +2120,44 @@ const prviSvjetskiRat = {
       q: "Što je Italiji obećano Londonskim ugovorom?",
       opts: [
         "Slovenija",
-        "Istra i dio Dalmacije",
         "Bosna i Hercegovina",
+        "Istra i dio Dalmacije",
         "cijela Hrvatska"
       ],
-      answer: 1,
+      answer: 2,
       exp: "Zauzvrat je ušla u rat na strani Antante."
     },
     {
       q: "Koja se država povukla iz rata mirom u Brest-Litovsku?",
       opts: [
         "Italija",
-        "Rusija",
         "Srbija",
+        "Rusija",
         "Rumunjska"
       ],
-      answer: 1,
+      answer: 2,
       exp: "Boljševička vlada potpisala je mir u ožujku 1918."
     },
     {
       q: "Koji je događaj uveo SAD u rat?",
       opts: [
+        "neograničeni podmornički rat",
         "bitka na Sommi",
         "atentat u Sarajevu",
-        "Brest-Litovsk",
-        "neograničeni podmornički rat"
+        "Brest-Litovsk"
       ],
-      answer: 3,
+      answer: 0,
       exp: "Uz to je djelovao i Zimmermannov telegram."
     },
     {
       q: "Tko je bio član Jugoslavenskoga odbora?",
       opts: [
-        "Ante Trumbić",
         "Josip Frank",
         "Khuen-Héderváry",
-        "Svetozar Boroević"
+        "Svetozar Boroević",
+        "Ante Trumbić"
       ],
-      answer: 0,
+      answer: 3,
       exp: "Bio je njegov predsjednik."
     }
   ],

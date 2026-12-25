@@ -82,10 +82,25 @@ Broj rokova u kojima se tema spominje u ispitnoj knjižici, uključujući ponuđ
 - „Prilagođeno”: skraćen i pojednostavnjen smisao stvarnoga dokumenta, a ne doslovan prijevod. Napisano bez usporedbe s kritičkim izdanjima, pa prije objave treba provjeriti.
 - „Primjer za vježbu” i „Zamisli…”: izmišljen tekst ili opis.
 
-## Literatura za provjeru (nije korištena u izradi)
+## Što nude drugi i što je iz toga preuzeto
 
-- [Povijest na državnoj maturi, Školska knjiga](https://shop.skolskaknjiga.hr/povijest-na-drzavnoj-maturi/)
-- [Analize kvalitete ispita iz Povijesti, NCVVO](https://www.ncvvo.hr/osiguranje-kvalitete-obrazovanja/kvalitativna-analiza-ispita-u-srednjim-skolama/analize-osiguravanje-kvalitete-ispita-iz-povijesti-drzavnoj-maturi/)
+Uspoređene su teme, oblik i opseg. Tuđi tekst, zadatci i slike nisu kopirani. Činjenice su napisane vlastitim riječima.
+
+| Izvor | Što nudi | Kako je korišten |
+|---|---|---|
+| [NCVVO: Sadržajne i psihometrijske analize ispita iz Povijesti 2013. – 2015.](https://www.ncvvo.hr/wp-content/uploads/2019/10/Analiza-ispita-i-zadataka-DM-iz-Povijesti-finale-web.pdf) | težina zadataka i najčešće pogreške u 60 zadataka kratkoga odgovora | poglavlje „Najčešće zamjene”, težina kronologija, popis tema koje su nedostajale |
+| [NCVVO: probni ispit 2022./2023.](https://www.ncvvo.hr/probni-ispiti-u-sk-god-2022-2023/) i [2023./2024.](https://www.ncvvo.hr/probni-ispiti-u-sk-god-2023-2024/) | dva cjelovita ispita u novome obliku | provjera pokrivenosti i teme zadatka 47 |
+| [NCVVO: mjerila za ocjene 2026./2027.](https://www.ncvvo.hr/wp-content/uploads/2026/09/Odluka-o-mjerilima-za-utvrdivanje-ocjena-na-ispitima-drzavne-mature-sk.g.-2026_27.pdf) | pragovi ocjena | tablica u poglavlju „Izvori, karte i karikature” |
+| [Srednja.hr: priprema za ispit](https://www.srednja.hr/matura/matura-23-manje-od-tri-minute-po-zadatku-za-rjesavanje-povijesti-evo-sto-morate-nauciti-za-ispit/), [dojmovi 2022.](https://www.srednja.hr/matura/maturanti-pisali-povijest-pojedinci-ostali-razocarani-prakticki-nije-bilo-pitanja-o-domovinskom-ratu/) i [2024.](https://srednja.hr/matura/upravo-su-objavljena-rjesenja-mature-iz-povijesti-izracunajte-koliko-ste-bodova-prikupili) | što je maturantima bilo teško | novčanice iz 90-ih, više građe prvih dvaju razreda |
+| [CARNET Edutorij: Povijest 1](https://edutorij.carnet.hr/materijali/2250918) i [Povijest 3](https://edutorij.carnet.hr/materijali/4440821) | digitalni sadržaji i videolekcije, CC BY-NC-SA | samo usporedba popisa tema; licencija ne dopušta komercijalnu uporabu |
+| [Nastava povijesti, škola Vladimira Preloga](https://nastavapovijesti.wordpress.com/drzavna-matura-iz-povijesti/) | testovi po razredima i cjelinama | samo usporedba oblika |
+| [Matura Online](https://matura.top/scripts) | skripta iz Povijesti (70 stranica, naplaćuje se), arhiva ispita, kviz | samo usporedba ponude; skripta nije otvarana |
+| [Školska knjiga: Povijest na državnoj maturi](https://shop.skolskaknjiga.hr/povijest-na-drzavnoj-maturi/) | repetitorij, kronološke tablice, zadatci | samo opis izdanja; preporuka za stručnu provjeru |
+| [Gradivo.hr](https://gradivo.hr/besplatni-materijali/), [Beta](https://betainstrukcije.com/pripreme-za-drzavnu-maturu/), [eInstrukcije](https://einstrukcije.com/pripreme-za-drzavnu-maturu/) | pripreme za druge predmete | na pregledanim stranicama nema skripte iz Povijesti |
+
+Nije korišteno: skripte na Scribdu ([primjer](https://www.scribd.com/doc/175609898/POVIJEST-SKRIPTA-matura)) jer je vidljiv samo opis, a autorska prava nisu jasna. Hrvatski povijesni portal, Presto skripte i Lenta vremena na nastava.hr nisu se mogli otvoriti alatom. KupDF i PDFCoffee bili su nedostupni.
+
+Pojedini nadnevci i podatci u dopuni provjereni su u [Hrvatskoj enciklopediji](https://enciklopedija.hr/clanak/domagoj-oko-864-876) (Domagoj, [Banska konferencija](https://enciklopedija.hr/natuknica.aspx?id=5747)) i [Istarskoj enciklopediji](https://istra.lzmk.hr/clanak/uskocki-rat) (Uskočki rat). Ostalo nije pojedinačno provjereno.
 
 ## Prije objave
 

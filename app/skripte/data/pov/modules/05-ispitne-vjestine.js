@@ -67,6 +67,39 @@ const izvoriKarteKarikature = {
       heading: "Simboli u karikaturama",
       content: "Medvjed je Rusija ili SSSR, lav ili John Bull Velika Britanija, Ujak Sam SAD, Marianne ili pijetao Francuska, orao Njemačka. Turban i fes često označuju Osmansko Carstvo.",
       table: null
+    },
+    {
+      heading: "Koliko bodova treba za ocjenu",
+      content: "Pragovi NCVVO-a za školsku godinu 2026./2027. zadani su unaprijed.",
+      table: {
+        headers: [
+          "Ocjena",
+          "Riješenost",
+          "Bodovi od 66"
+        ],
+        rows: [
+          [
+            "dovoljan (2)",
+            "od 30 %",
+            "od 19,80"
+          ],
+          [
+            "dobar (3)",
+            "od 50 %",
+            "od 33,00"
+          ],
+          [
+            "vrlo dobar (4)",
+            "od 70 %",
+            "od 46,20"
+          ],
+          [
+            "odličan (5)",
+            "od 85 %",
+            "od 56,10"
+          ]
+        ]
+      }
     }
   ],
   terms: [
@@ -111,23 +144,23 @@ const izvoriKarteKarikature = {
         {
           q: "Čija je perspektiva u drugome opisu?",
           opts: [
-            "mađarska",
             "hrvatska",
             "francuska",
-            "mletačka"
+            "mletačka",
+            "mađarska"
           ],
-          answer: 0,
+          answer: 3,
           exp: "Bana naziva pobunjenikom, a zemlju u koju ulazi našom."
         },
         {
           q: "O kojemu je događaju riječ?",
           opts: [
             "o opsadi Sigeta",
+            "o Jelačićevu pohodu na Ugarsku",
             "o Rakovičkoj buni",
-            "o bitki kod Mohača",
-            "o Jelačićevu pohodu na Ugarsku"
+            "o bitki kod Mohača"
           ],
-          answer: 3,
+          answer: 1,
           exp: "Prelazak Drave u rujnu 1848. početak je pohoda."
         }
       ]
@@ -187,33 +220,33 @@ const izvoriKarteKarikature = {
       q: "Koji je od navedenih primarni izvor za 1848.?",
       opts: [
         "udžbenik iz 2020.",
-        "proglas iz ožujka 1848.",
         "dokumentarni film",
-        "enciklopedija"
+        "enciklopedija",
+        "proglas iz ožujka 1848."
       ],
-      answer: 1,
+      answer: 3,
       exp: "Nastao je u vrijeme događaja."
     },
     {
       q: "Koju državu u karikaturama najčešće simbolizira medvjed?",
       opts: [
+        "Rusiju ili SSSR",
         "SAD",
         "Francusku",
-        "Njemačku",
-        "Rusiju ili SSSR"
+        "Njemačku"
       ],
-      answer: 3,
+      answer: 0,
       exp: "Simbol je u uporabi stoljećima."
     },
     {
       q: "Što znači neposredna posljedica?",
       opts: [
-        "izravno proizlazi iz događaja",
         "dogodila se prije događaja",
         "dogodila se stoljeće poslije",
+        "izravno proizlazi iz događaja",
         "nije povezana s događajem"
       ],
-      answer: 0,
+      answer: 2,
       exp: "Traži prvi izravni učinak."
     }
   ],
@@ -316,7 +349,7 @@ const kronologija = {
       def: "godina koja služi kao siguran oslonac"
     }
   ],
-  maturaPattern: "U osam zadataka iz kronologije možeš dobiti osam bodova. Prema katalogu dolaze iz svih područja: 1, 2, 3 i 2 zadatka.",
+  maturaPattern: "U osam zadataka iz kronologije možeš dobiti osam bodova. Prema NCVVO-ovoj analizi ispita 2013. – 2015. od 30 takvih zadataka 14 je bilo teško, 13 srednje teško, a samo 3 lagana. Prema katalogu dolaze iz svih područja: 1, 2, 3 i 2 zadatka.",
   taskPatterns: [
     {
       pattern: "Dva niza razlikuju se samo u sredini",
@@ -350,12 +383,12 @@ const kronologija = {
         {
           q: "Koji oslonac autor koristi za Krešimira?",
           opts: [
+            "crkveni raskol",
             "hidžru",
             "Verdunski ugovor",
-            "crkveni raskol",
             "Zlatnu bulu"
           ],
-          answer: 2,
+          answer: 0,
           exp: "Raskol je bio 1054., a Krešimir vlada od 1058."
         }
       ]
@@ -466,23 +499,23 @@ const kronologija = {
     {
       q: "U kojemu je stoljeću 1102. godina?",
       opts: [
-        "u 12.",
         "u 10.",
         "u 11.",
-        "u 13."
+        "u 13.",
+        "u 12."
       ],
-      answer: 0,
+      answer: 3,
       exp: "Dvanaesto stoljeće traje od 1101. do 1200."
     },
     {
       q: "Koji je događaj najstariji?",
       opts: [
         "Peloponeski rat",
+        "Maratonska bitka",
         "bitka kod Heroneje",
-        "Aleksandrova smrt",
-        "Maratonska bitka"
+        "Aleksandrova smrt"
       ],
-      answer: 3,
+      answer: 1,
       exp: "Maraton je 490. pr. Kr."
     },
     {
@@ -500,11 +533,11 @@ const kronologija = {
       q: "Koji se događaj nalazi između 1868. i 1918.?",
       opts: [
         "preporod",
-        "Riječka rezolucija",
         "Banovina Hrvatska",
-        "Zahtijevanja naroda"
+        "Zahtijevanja naroda",
+        "Riječka rezolucija"
       ],
-      answer: 1,
+      answer: 3,
       exp: "Donesena je 1905."
     }
   ],
@@ -527,6 +560,362 @@ const kronologija = {
   ]
 }
 
+// ─── Najčešće zamjene ───
+const najcesceZamjene = {
+  slug: "najcesce-zamjene",
+  title: "Najčešće zamjene",
+  subtitle: "Parovi koje pristupnici miješaju, prema analizi NCVVO-a",
+  duration: "20 min",
+  difficulty: "srednje",
+  maturaRelevance: "ključna",
+  order: 3,
+  mustKnow: [
+    "NCVVO je analizirao odgovore pristupnika na ispitima 2013. – 2015. i opisao najčešće pogreške",
+    "Česta je pogreška znati pojam, ali ga smjestiti u krivo vrijeme ili prostor",
+    "Zadatci s nizovima bili su teži od običnoga izbora: samo su 3 od 30 bila lagana",
+    "Često se miješaju vladari, mirovni ugovori, savezi i tajne policije",
+    "Prije odgovora provjeri tri podatka iz pitanja: stoljeće, prostor i sudionike"
+  ],
+  quickConcept: "Velik dio pogrešaka nije potpuno neznanje, nego poznat pojam iz pogrešnoga stoljeća ili države. Zato parove uči zajedno i za svaki zapamti jednu razliku koja ih sigurno razdvaja.",
+  timeline: [],
+  theory: [
+    {
+      heading: "Gdje se gube bodovi",
+      content: "Podatci su iz starijih ispita, u kojima se odgovor upisivao. Danas je odgovor ponuđen, ali su netočne mogućnosti često upravo ovi pojmovi.",
+      table: {
+        headers: [
+          "Traženo",
+          "Točnih odgovora",
+          "Česta zamjena"
+        ],
+        rows: [
+          [
+            "polis bez robno-novčanoga gospodarstva (Sparta)",
+            "47 %",
+            "Atena"
+          ],
+          [
+            "ugovor o podjeli Franačke (Verdun, 843.)",
+            "13 %",
+            "Aachenski mir"
+          ],
+          [
+            "hrvatski saveznik kod Barija 871. (Domagoj)",
+            "oko 23 %",
+            "drugi hrvatski knezovi"
+          ],
+          [
+            "kralj kojemu krunu šalje Grgur VII. (Zvonimir)",
+            "33 %",
+            "Tomislav"
+          ],
+          [
+            "mir koji je povod uroti (Vašvar, 1664.)",
+            "5 %",
+            "drugi mirovi s Osmanlijama"
+          ],
+          [
+            "godina članka 42. Sabora (1861.)",
+            "3 %",
+            "druge godine 19. stoljeća"
+          ],
+          [
+            "prva sovjetska tajna policija (Čeka)",
+            "17 %",
+            "kasnije službe"
+          ]
+        ]
+      }
+    },
+    {
+      heading: "Vladari i dokumenti",
+      content: "",
+      table: {
+        headers: [
+          "Par",
+          "Razlika koja odlučuje"
+        ],
+        rows: [
+          [
+            "Branimir i Tomislav",
+            "879. pismo Ivana VIII. knezu; 925. pismo Ivana X. kralju"
+          ],
+          [
+            "Tomislav i Zvonimir",
+            "početak 10. st.; 1075., kruna od izaslanika Grgura VII."
+          ],
+          [
+            "Nikola i Petar Zrinski",
+            "Siget 1566.; pogubljen 1671."
+          ],
+          [
+            "Listopadska diploma i članak 42.",
+            "1860. obnova ustavnosti; 1861. uvjeti za savez s Ugarskom"
+          ],
+          [
+            "Austro-ugarska i Hrvatsko-ugarska nagodba",
+            "1867. uređuje Monarhiju; 1868. položaj Hrvatske"
+          ],
+          [
+            "Svibanjska i Krfska deklaracija",
+            "unutar Monarhije; izvan nje, pod Karađorđevićima"
+          ],
+          [
+            "Trojni savez i Trojni pakt",
+            "1882., Prvi svjetski rat; 1940., Drugi svjetski rat"
+          ]
+        ]
+      }
+    },
+    {
+      heading: "Države, ratovi i ustanove",
+      content: "",
+      table: {
+        headers: [
+          "Par",
+          "Razlika koja odlučuje"
+        ],
+        rows: [
+          [
+            "Država SHS i Kraljevstvo SHS",
+            "29. listopada 1918. u Zagrebu; 1. prosinca 1918. u Beogradu"
+          ],
+          [
+            "Korejski i Vijetnamski rat",
+            "1950. – 1953., 38. paralela; završava 1975. ujedinjenjem pod Sjeverom"
+          ],
+          [
+            "Liga naroda i Ujedinjeni narodi",
+            "nakon 1918.; od 1945."
+          ],
+          [
+            "predsjednik i premijer 1991.",
+            "Franjo Tuđman; Franjo Gregurić na čelu vlade jedinstva"
+          ],
+          [
+            "Čeka, NKVD i KGB",
+            "od 1917.; od 1934., Staljinove čistke; od 1954., hladni rat"
+          ],
+          [
+            "Erdutski i Daytonski sporazum",
+            "hrvatsko Podunavlje; Bosna i Hercegovina"
+          ]
+        ]
+      }
+    }
+  ],
+  terms: [
+    {
+      term: "ometač",
+      def: "netočan ponuđeni odgovor koji se čini uvjerljivim"
+    },
+    {
+      term: "anakronizam",
+      def: "smještanje pojave u vrijeme u kojemu nije postojala"
+    }
+  ],
+  maturaPattern: "Pogrešni ponuđeni odgovori često su stvarni pojmovi iz susjednoga razdoblja. Zato je korisnije znati razliku između dvaju pojmova nego definiciju samo jednoga.",
+  taskPatterns: [
+    {
+      pattern: "Dva ti odgovora zvuče poznato",
+      howToSolve: "Svakomu dodaj stoljeće i državu. Onaj koji se ne slaže s pitanjem otpada."
+    },
+    {
+      pattern: "Pitanje traži godinu",
+      howToSolve: "Smjesti događaj između dvaju sigurnih oslonaca. Članak 42. dolazi nakon Listopadske diplome (1860.), a prije Nagodbe (1868.)."
+    }
+  ],
+  shortcuts: [
+    "🔀 Uči u parovima, a ne u popisima",
+    "🌍 Vrijeme – prostor – sudionici: provjeri sva tri",
+    "👑 Papa Ivan = knez i kralj iz 9. i 10. st.; papa Grgur = Zvonimir"
+  ],
+  sources: [
+    {
+      title: "Bilješke dvojice učenika (primjer za vježbu)",
+      text: "Prvi: Knez Tomislav primio je 1075. krunu od Grgura VII. Drugi: Zvonimir je 1075. okrunjen uz potporu Grgura VII., a Tomislav je vladao 150 godina prije.",
+      questions: [
+        {
+          q: "Koju pogrešku čini prvi učenik?",
+          opts: [
+            "pripisao je događaj krivomu vladaru",
+            "zamijenio je papu i cara",
+            "naveo je pogrešnu godinu",
+            "izmislio je papu"
+          ],
+          answer: 0,
+          exp: "Godina i papa su točni, ali krunu tada prima Zvonimir."
+        },
+        {
+          q: "Kojim se podatkom drugi učenik osigurao od zamjene?",
+          opts: [
+            "mjestom krunidbe",
+            "imenom dinastije",
+            "vremenskim razmakom dvojice vladara",
+            "brojem biskupija"
+          ],
+          answer: 2,
+          exp: "Razmak od stoljeća i pol isključuje Tomislava."
+        }
+      ]
+    }
+  ],
+  chronology: [
+    {
+      q: "Poredaj ugovore i mirove.",
+      items: [
+        {
+          event: "Verdunski ugovor",
+          year: "843."
+        },
+        {
+          event: "Zadarski mir",
+          year: "1358."
+        },
+        {
+          event: "Vašvarski mir",
+          year: "1664."
+        },
+        {
+          event: "mir u Srijemskim Karlovcima",
+          year: "1699."
+        }
+      ]
+    },
+    {
+      q: "Poredaj događaje nakon neoapsolutizma.",
+      items: [
+        {
+          event: "Listopadska diploma",
+          year: "1860."
+        },
+        {
+          event: "članak 42. Hrvatskoga sabora",
+          year: "1861."
+        },
+        {
+          event: "Austro-ugarska nagodba",
+          year: "1867."
+        },
+        {
+          event: "Hrvatsko-ugarska nagodba",
+          year: "1868."
+        }
+      ]
+    },
+    {
+      q: "Poredaj sukobe.",
+      items: [
+        {
+          event: "Španjolski građanski rat",
+          year: "1936."
+        },
+        {
+          event: "Korejski rat",
+          year: "1950."
+        },
+        {
+          event: "Kubanska kriza",
+          year: "1962."
+        },
+        {
+          event: "Domovinski rat",
+          year: "1991."
+        }
+      ]
+    }
+  ],
+  tasks: [
+    {
+      q: "Učenik tvrdi da je fotografija američkih vojnika iz 1951. nastala u Vijetnamu. Kako ćeš provjeriti?",
+      steps: [
+        "Usporedi godinu s ratovima: 1951. traje Korejski rat.",
+        "Provjeri natpise, reljef i zastave."
+      ],
+      answer: "Američke kopnene postrojbe u Vijetnam stižu tek 1965., pa godina upućuje na Koreju."
+    }
+  ],
+  mistakes: [
+    "❌ Izbor poznatoga imena bez provjere stoljeća",
+    "❌ Zamjena polisa Velike Grčke (Sirakuza) i polisa matične Grčke",
+    "❌ Navođenje današnje države umjesto povijesne, npr. Bosne i Hercegovine umjesto Osmanskoga Carstva"
+  ],
+  quiz: [
+    {
+      q: "Kojemu je vladaru papa Grgur VII. poslao kraljevske znakove?",
+      opts: [
+        "Tomislavu",
+        "Stjepanu Držislavu",
+        "Zvonimiru",
+        "Petru Krešimiru IV."
+      ],
+      answer: 2,
+      exp: "Okrunjen je 1075. u Solinu."
+    },
+    {
+      q: "Koji je rat vođen od 1950. do 1953.?",
+      opts: [
+        "Korejski",
+        "Vijetnamski",
+        "Alžirski",
+        "Zaljevski"
+      ],
+      answer: 0,
+      exp: "Završio je primirjem uz crtu blizu 38. paralele."
+    },
+    {
+      q: "Koji je dokument Sabor donio 1861.?",
+      opts: [
+        "Hrvatsko-ugarsku nagodbu",
+        "Zahtijevanja naroda",
+        "Riječku rezoluciju",
+        "članak 42. o odnosu prema Ugarskoj"
+      ],
+      answer: 3,
+      exp: "Savez s Ugarskom uvjetovan je priznanjem hrvatske samostalnosti."
+    },
+    {
+      q: "Što razlikuje Krfsku deklaraciju od Svibanjske?",
+      opts: [
+        "nastala je 1918.",
+        "predviđa državu izvan Monarhije",
+        "potpisala ju je Italija",
+        "tražila je trijalizam"
+      ],
+      answer: 1,
+      exp: "Obje su iz 1917."
+    },
+    {
+      q: "Koji je savez sklopljen 1940.?",
+      opts: [
+        "Trojna antanta",
+        "Trojni pakt",
+        "Trojni savez",
+        "Mala antanta"
+      ],
+      answer: 1,
+      exp: "Sklopili su ga Njemačka, Italija i Japan."
+    }
+  ],
+  ultraSummary: [
+    "Česta pogreška: poznat pojam, krivo vrijeme",
+    "Branimir 879., Tomislav 925., Zvonimir 1075.",
+    "1860. diploma, 1861. članak 42., 1867. i 1868. nagodbe",
+    "Koreja 1950. – 1953., Vijetnam do 1975.",
+    "Provjeri vrijeme, prostor i sudionike"
+  ],
+  connections: [
+    {
+      topic: "Kronologija",
+      why: "zamjene se najlakše otkrivaju slijedom događaja"
+    },
+    {
+      topic: "Izvori, karte i karikature",
+      why: "natpis i godina isključuju krivi pojam"
+    }
+  ]
+}
+
 // ─── Zadatak 47: produženi odgovor ───
 const zadatak47 = {
   slug: "zadatak-47",
@@ -535,12 +924,12 @@ const zadatak47 = {
   duration: "25 min",
   difficulty: "teško",
   maturaRelevance: "ključna",
-  order: 3,
+  order: 4,
   mustKnow: [
     "47.1. nosi 6 bodova: po jedan za svaki točno objašnjen pojam",
     "47.2. nosi 3 boda: namjena, svrha i poruka izvora",
     "47.3. nosi 3 boda: tri primjera ili elementa iz izvora",
-    "Dosad je u pregledanim rokovima od 2022. uvijek bio iz razdoblja od 1861. nadalje",
+    "U redovitim rokovima od 2022. izvor je bio iz razdoblja od 1861. nadalje, ali probni ispit 2024. imao je Deklaraciju o neovisnosti iz 1776.",
     "Najčešći je izvor karikatura, plakat, fotografija ili dokument",
     "Pojam moraš objasniti, a ne samo spomenuti"
   ],
@@ -593,12 +982,20 @@ const zadatak47 = {
             "kriza na Balkanu, karikatura iz 1912."
           ],
           [
+            "2023., probni",
+            "britanski imperijalizam i Suez, karikatura iz 1882."
+          ],
+          [
             "2023., ljetni",
             "aneksija BiH 1908., naslovnica novina"
           ],
           [
             "2023., jesenski",
             "Američki građanski rat, karikatura iz 1865."
+          ],
+          [
+            "2024., probni",
+            "američka Deklaracija o neovisnosti, dokument iz 1776."
           ],
           [
             "2024., prvi",
@@ -795,5 +1192,5 @@ export const module05 = {
   color: "#a78bfa",
   colorDim: "rgba(167,139,250,.08)",
   order: 5,
-  chapters: [izvoriKarteKarikature, kronologija, zadatak47],
+  chapters: [izvoriKarteKarikature, kronologija, najcesceZamjene, zadatak47],
 }

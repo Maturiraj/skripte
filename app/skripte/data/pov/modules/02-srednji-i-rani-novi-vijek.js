@@ -159,11 +159,11 @@ const raniSrednjiVijek = {
           q: "Kako se naziva posjed iz teksta?",
           opts: [
             "alod",
-            "feud",
             "latifundija",
-            "satrapija"
+            "satrapija",
+            "feud"
           ],
-          answer: 1,
+          answer: 3,
           exp: "Feud se dobiva uz obvezu službe, alod je puno vlasništvo."
         }
       ]
@@ -211,23 +211,23 @@ const raniSrednjiVijek = {
     {
       q: "Koji je događaj početak islamskoga kalendara?",
       opts: [
+        "hidžra",
         "bitka kod Poitiersa",
         "Muhamedova smrt",
-        "pad Meke",
-        "hidžra"
+        "pad Meke"
       ],
-      answer: 3,
+      answer: 0,
       exp: "Hidžra se dogodila 622."
     },
     {
       q: "Što je odredio Verdunski ugovor?",
       opts: [
-        "podjelu Franačke",
         "savez s papom",
         "mir s Bizantom",
+        "podjelu Franačke",
         "osnutak kalifata"
       ],
-      answer: 0,
+      answer: 2,
       exp: "Franačku su podijelili Karlovi unuci."
     },
     {
@@ -244,12 +244,12 @@ const raniSrednjiVijek = {
     {
       q: "Koje je djelo nastalo u doba Justinijana?",
       opts: [
+        "Corpus iuris civilis",
         "Salijski zakon",
         "Velika povelja sloboda",
-        "Corpus iuris civilis",
         "Dictatus papae"
       ],
-      answer: 2,
+      answer: 0,
       exp: "Zbirka rimskoga prava temelj je kasnijega europskog prava."
     }
   ],
@@ -344,6 +344,11 @@ const hrvatskaDo1102 = {
   ],
   theory: [
     {
+      heading: "Podrijetlo i doseljenje",
+      content: "Prema djelu O upravljanju carstvom Konstantina VII. Porfirogeneta Hrvati su došli u doba cara Heraklija u 7. stoljeću. O podrijetlu postoji više teorija koje se često miješaju: slavenska, iranska (oslanja se na natpise s hrvatskim imenom iz Tanaisa) i gotska (oslanja se na kroniku Tome Arhiđakona iz 13. stoljeća). Povjesničari ih razmatraju kritički.",
+      table: null
+    },
+    {
       heading: "Vladari koje moraš poredati",
       content: "Najčešća je zamka mjesto Stjepana Držislava: vladao je krajem 10. stoljeća, dakle nakon Tomislava, a prije Petra Krešimira IV.",
       table: {
@@ -360,8 +365,8 @@ const hrvatskaDo1102 = {
           ],
           [
             "Domagoj",
-            "864. – 876.",
-            "borbe s Mlečanima"
+            "oko 864. – 876.",
+            "871. pomaže Francima osvojiti Bari od Saracena, ratuje s Mlečanima"
           ],
           [
             "Branimir",
@@ -398,7 +403,7 @@ const hrvatskaDo1102 = {
     },
     {
       heading: "Crkva i pismo",
-      content: "Splitski sabori 925. i 928. jačaju splitsku nadbiskupiju i ukidaju ninsku. Grgur Ninski brani položaj svoje biskupije. Misija Ćirila i Metoda potaknula je slavensku pismenost, a glagoljica se u Hrvatskoj održala stoljećima. Bašćanska ploča svjedoči o darovanju kralja Zvonimira i spominje hrvatsko ime na hrvatskome jeziku.",
+      content: "Splitski sabori 925. i 928. jačaju splitsku nadbiskupiju i ukidaju ninsku. Grgur Ninski brani položaj svoje biskupije. Misija Ćirila i Metoda potaknula je slavensku pismenost, a glagoljica se u Hrvatskoj održala stoljećima. Vladarske natpise poredaj ovako: Trpimirov iz Rižinica, Branimirov iz Šopota, nadgrobni natpis kraljice Jelene (976.) i Bašćanska ploča. Ona svjedoči o darovanju kralja Zvonimira i spominje hrvatsko ime na hrvatskome jeziku.",
       table: null
     },
     {
@@ -449,23 +454,23 @@ const hrvatskaDo1102 = {
         {
           q: "Kojim je pismom izvor izvorno uklesan?",
           opts: [
-            "glagoljicom",
             "latinicom",
             "grčkim pismom",
-            "klinopisom"
+            "klinopisom",
+            "glagoljicom"
           ],
-          answer: 0,
+          answer: 3,
           exp: "Riječ je o uglatoj glagoljici s početnim obilježjima toga oblika."
         },
         {
           q: "Zašto je izvor važan za političku povijest?",
           opts: [
             "Opisuje bitku na Gvozdu.",
+            "Spominje Zvonimira kao kralja hrvatskoga.",
             "Dokazuje bizantsku vlast na Krku.",
-            "Donosi tekst Pacte convente.",
-            "Spominje Zvonimira kao kralja hrvatskoga."
+            "Donosi tekst Pacte convente."
           ],
-          answer: 3,
+          answer: 1,
           exp: "To je rani spomen hrvatskoga imena na hrvatskome jeziku uz kraljevski naslov."
         }
       ]
@@ -525,34 +530,45 @@ const hrvatskaDo1102 = {
       q: "Tko je 1102. okrunjen za hrvatskoga kralja?",
       opts: [
         "Ladislav",
-        "Koloman",
         "Stjepan II.",
-        "Andrija II."
+        "Andrija II.",
+        "Koloman"
       ],
-      answer: 1,
+      answer: 3,
       exp: "Okrunjen je u Biogradu."
     },
     {
       q: "Koji je red u Hrvatsku došao u doba Trpimira?",
       opts: [
+        "benediktinci",
         "isusovci",
         "franjevci",
-        "dominikanci",
-        "benediktinci"
+        "dominikanci"
       ],
-      answer: 3,
+      answer: 0,
       exp: "Ostali su redovi nastali kasnije."
     },
     {
       q: "Protiv koga je ustao Ljudevit Posavski?",
       opts: [
-        "Franaka",
         "Bizanta",
         "Mlečana",
+        "Franaka",
         "Ugara"
       ],
-      answer: 0,
+      answer: 2,
       exp: "Ustanak je trajao od 819. do 822."
+    },
+    {
+      q: "Koji je knez 871. sudjelovao u osvajanju Barija?",
+      opts: [
+        "Trpimir",
+        "Branimir",
+        "Domagoj",
+        "Muncimir"
+      ],
+      answer: 2,
+      exp: "Pomogao je franačkomu vladaru Ludoviku II. protiv Saracena."
     }
   ],
   ultraSummary: [
@@ -639,7 +655,7 @@ const razvijeniIKasniSrednjiVijek = {
     },
     {
       heading: "Gradovi i znanje",
-      content: "Gradski zrak čini slobodnim: seljak se u gradu mogao osloboditi osobne ovisnosti. Obrtnici se udružuju u cehove koji određuju cijenu, kakvoću i broj majstora. Na sveučilištima (Bologna, Pariz, Oxford) temelj je sedam slobodnih umijeća: trivij i kvadrivij.",
+      content: "Gradski zrak čini slobodnim: seljak se u gradu mogao osloboditi osobne ovisnosti. Obrtnici se udružuju u cehove koji određuju cijenu, kakvoću i broj majstora. Sjevernonjemački trgovački gradovi udružuju se u Hanzu sa sjedištem u Lübecku, a Venecija jača i zbog bizantskih povlastica iz 1082. Na sveučilištima (Bologna, Pariz, Oxford) temelj je sedam slobodnih umijeća: trivij i kvadrivij. Herman Dalmatin u 12. stoljeću s arapskoga prevodi djela iz astronomije i matematike.",
       table: {
         headers: [
           "Stil",
@@ -681,6 +697,10 @@ const razvijeniIKasniSrednjiVijek = {
     {
       term: "komuna",
       def: "gradska zajednica sa samoupravom"
+    },
+    {
+      term: "Hanza",
+      def: "savez njemačkih trgovačkih gradova na Sjevernome i Baltičkome moru"
     }
   ],
   maturaPattern: "Križarski ratovi spominju se u 9 od 22 pregledana roka, od toga 8 puta od 2021. Čest je izvor uz pitanje kojoj je ustanovi ili redu namijenjen.",
@@ -706,12 +726,12 @@ const razvijeniIKasniSrednjiVijek = {
         {
           q: "Čiju vlast izvor ograničuje?",
           opts: [
+            "kraljevu",
             "papinu",
             "carevu",
-            "kraljevu",
             "mletačkoga dužda"
           ],
-          answer: 2,
+          answer: 0,
           exp: "Povelju je pod pritiskom plemstva izdao kralj Ivan bez Zemlje."
         },
         {
@@ -719,10 +739,10 @@ const razvijeniIKasniSrednjiVijek = {
           opts: [
             "Pacta conventa",
             "Vinodolski zakonik",
-            "Zlatna bula Andrije II.",
-            "Cetingradska isprava"
+            "Cetingradska isprava",
+            "Zlatna bula Andrije II."
           ],
-          answer: 2,
+          answer: 3,
           exp: "Zlatna bula iz 1222. ograničuje kralja i jamči prava plemstvu."
         }
       ]
@@ -770,45 +790,45 @@ const razvijeniIKasniSrednjiVijek = {
     {
       q: "Što je bila tema borbe za investituru?",
       opts: [
-        "pravo postavljanja biskupa",
         "kontrola trgovine",
+        "pravo postavljanja biskupa",
         "naslov kralja Engleske",
         "podjela Franačke"
       ],
-      answer: 0,
+      answer: 1,
       exp: "Sukobili su se papa i car."
     },
     {
       q: "Koji je grad stradao na početku IV. križarskoga rata?",
       opts: [
         "Split",
+        "Zadar",
         "Dubrovnik",
-        "Pula",
-        "Zadar"
+        "Pula"
       ],
-      answer: 3,
+      answer: 1,
       exp: "Križari su ga 1202. osvojili za Veneciju."
     },
     {
       q: "Što je ceh?",
       opts: [
         "seoska općina",
-        "udruženje obrtnika",
         "crkveni sud",
-        "vojni red"
+        "vojni red",
+        "udruženje obrtnika"
       ],
-      answer: 1,
+      answer: 3,
       exp: "Cehovi su nadzirali proizvodnju i cijene."
     },
     {
       q: "Koji je rat trajao od 1337. do 1453.?",
       opts: [
-        "Tridesetogodišnji rat",
         "Stogodišnji rat",
+        "Tridesetogodišnji rat",
         "Rat dviju ruža",
         "Kandijski rat"
       ],
-      answer: 1,
+      answer: 0,
       exp: "Vodile su ga Engleska i Francuska."
     }
   ],
@@ -901,7 +921,7 @@ const hrvatskaIUgarska11021526 = {
   theory: [
     {
       heading: "Vladari i velikaši",
-      content: "Kralj Bela IV. nakon tatarskoga razaranja potiče gradnju utvrda i slobodnih gradova. Pavao I. Šubić na prijelazu iz 13. u 14. stoljeće vlada gotovo samostalno i podupire Karla Roberta. Kralj Karlo Robert poslije slama moć Šubića, a Ludovik I. pobjeđuje Veneciju.",
+      content: "Kralj Bela IV. nakon tatarskoga razaranja potiče gradnju utvrda i slobodnih gradova. Pavao I. Šubić na prijelazu iz 13. u 14. stoljeće vlada gotovo samostalno, nosi naslov bana Hrvata i gospodara Bosne i podupire Karla Roberta. Kralj Karlo Robert poslije slama moć Šubića, a Ludovik I. pobjeđuje Veneciju.",
       table: {
         headers: [
           "Dinastija ili vladar",
@@ -933,12 +953,12 @@ const hrvatskaIUgarska11021526 = {
     },
     {
       heading: "Dubrovnik i Bosna",
-      content: "Dubrovnik je mudro mijenjao vrhovne gospodare: Bizant, od 1205. Veneciju, od 1358. hrvatsko-ugarskoga kralja, a zatim je plaćao danak Osmanlijama. Sam je upravljao gradom (knez, Malo i Veliko vijeće, Senat) i 1416. zabranio trgovinu robljem. Trgovao je s bosanskim i srpskim rudnicima. Bosna je vrhunac imala za Tvrtka I., a pala je 1463.",
+      content: "Dubrovnik je mudro mijenjao vrhovne gospodare: Bizant, od 1205. Veneciju, od 1358. hrvatsko-ugarskoga kralja, a zatim je plaćao danak Osmanlijama. Sam je upravljao gradom (knez, Malo i Veliko vijeće, Senat) i 1416. zabranio trgovinu robljem. Trgovao je s bosanskim i srpskim rudnicima. Bosna je vrhunac imala za Tvrtka I., a pala je 1463. Ban Kulin 1203. pred papinim se izaslanikom odriče krivovjerja zbog optužaba na račun Crkve bosanske.",
       table: null
     },
     {
       heading: "Pravo i umjetnost",
-      content: "Vinodolski zakonik (1288.) i Istarski razvod pisani su na hrvatskome jeziku. Portal trogirske katedrale izradio je majstor Radovan 1240. Šibensku katedralu gradio je Juraj Dalmatinac, a dovršio Nikola Firentinac.",
+      content: "Vinodolski zakonik (1288.) i Istarski razvod pisani su na hrvatskome jeziku. Redoslijed važnih pravnih spisa: Zlatna bula Andrije II. (1222.), Dubrovački statut (1272.), Vinodolski zakonik (1288.), Poljički statut (1440.). Dalmacija je nakratko opet bizantska u 12. stoljeću, za Manuela I. Komnena. Portal trogirske katedrale izradio je majstor Radovan 1240. Šibensku katedralu gradio je Juraj Dalmatinac, a dovršio Nikola Firentinac.",
       table: null
     }
   ],
@@ -986,21 +1006,21 @@ const hrvatskaIUgarska11021526 = {
           opts: [
             "Krbavska bitka",
             "IV. križarski rat",
-            "Mohačka bitka",
-            "tatarska provala"
+            "tatarska provala",
+            "Mohačka bitka"
           ],
-          answer: 3,
+          answer: 2,
           exp: "Tatari su 1242. opustošili Zagreb."
         },
         {
           q: "Što je Gradec dobio poveljom?",
           opts: [
-            "gradsku samoupravu",
             "vlastitoga kralja",
             "neovisnost o Ugarskoj",
+            "gradsku samoupravu",
             "pravo kovanja carskoga novca"
           ],
-          answer: 0,
+          answer: 2,
           exp: "Izbor suca i izuzeće od župana znače samoupravu."
         }
       ]
@@ -1048,12 +1068,12 @@ const hrvatskaIUgarska11021526 = {
     {
       q: "Koja je obitelj pomogla dolasku Anžuvinaca?",
       opts: [
+        "Šubići",
         "Zrinski",
         "Frankapani",
-        "Šubići",
         "Kačići"
       ],
-      answer: 2,
+      answer: 0,
       exp: "Podupirali su Karla Roberta."
     },
     {
@@ -1061,32 +1081,32 @@ const hrvatskaIUgarska11021526 = {
       opts: [
         "Istru",
         "Cipar",
-        "Dalmaciju",
-        "Kretu"
+        "Kretu",
+        "Dalmaciju"
       ],
-      answer: 2,
+      answer: 3,
       exp: "Odrekla se posjeda od Kvarnera do Drača."
     },
     {
       q: "Tko je vodio hrvatsku vojsku na Krbavi?",
       opts: [
-        "Emerik Derenčin",
         "Nikola Zrinski",
+        "Emerik Derenčin",
         "Toma Bakač",
         "Petar Berislavić"
       ],
-      answer: 0,
+      answer: 1,
       exp: "Ban Derenčin pao je u zarobljeništvo."
     },
     {
       q: "U kojemu je stoljeću pala Bosna pod osmansku vlast?",
       opts: [
         "u 14.",
+        "u 15.",
         "u 16.",
-        "u 17.",
-        "u 15."
+        "u 17."
       ],
-      answer: 3,
+      answer: 1,
       exp: "Godina je 1463."
     }
   ],
@@ -1257,22 +1277,22 @@ const humanizamOtkricaReformacija = {
           q: "Što izvor otkriva o autorovu stavu?",
           opts: [
             "Domoroce smatra ravnopravnima.",
-            "Domoroce promatra kao buduće podređene.",
             "Boji se njihove vojske.",
-            "Divi se njihovoj metalurgiji."
+            "Divi se njihovoj metalurgiji.",
+            "Domoroce promatra kao buduće podređene."
           ],
-          answer: 1,
+          answer: 3,
           exp: "Posljednja rečenica pokazuje osvajački pogled."
         },
         {
           q: "Koje je ograničenje izvora?",
           opts: [
-            "Nastao je stoljećima poslije.",
             "Prikazuje događaj samo iz europske perspektive.",
+            "Nastao je stoljećima poslije.",
             "Napisao ga je domorodac.",
             "Ne govori o susretu."
           ],
-          answer: 1,
+          answer: 0,
           exp: "Domorodački glas u izvoru ne postoji."
         }
       ]
@@ -1322,32 +1342,32 @@ const humanizamOtkricaReformacija = {
       opts: [
         "Kolumbo",
         "Dias",
-        "Magellan",
-        "Vasco da Gama"
+        "Vasco da Gama",
+        "Magellan"
       ],
-      answer: 3,
+      answer: 2,
       exp: "Stigao je 1498."
     },
     {
       q: "Koji je bio povod Lutherovim tezama?",
       opts: [
-        "prodaja oprosta",
         "Tridentski sabor",
         "osnutak isusovaca",
+        "prodaja oprosta",
         "pad Carigrada"
       ],
-      answer: 0,
+      answer: 2,
       exp: "Teze su objavljene 1517. u Wittenbergu."
     },
     {
       q: "Što je odlučeno Augsburškim mirom?",
       opts: [
+        "Vladar određuje vjeru svoje zemlje.",
         "Kalvinizam je zabranjen u Francuskoj.",
         "Luther je izopćen.",
-        "Vladar određuje vjeru svoje zemlje.",
         "Osnovana je Družba Isusova."
       ],
-      answer: 2,
+      answer: 0,
       exp: "Načelo je vrijedilo za katolike i luterane."
     },
     {
@@ -1355,10 +1375,10 @@ const humanizamOtkricaReformacija = {
       opts: [
         "geocentrizam",
         "evolucionizam",
-        "heliocentrizam",
-        "merkantilizam"
+        "merkantilizam",
+        "heliocentrizam"
       ],
-      answer: 2,
+      answer: 3,
       exp: "Djelo je objavljeno 1543."
     }
   ],
@@ -1487,12 +1507,45 @@ const hrvatskeZemlje15271699 = {
     },
     {
       heading: "Društvo i sukobi",
-      content: "Refeudalizacija povećava obveze kmetova. Buna 1573. protiv Franje Tahyja slomljena je kod Stubičkih Toplica, a Gubec je pogubljen u Zagrebu. Senjski uskoci napadaju osmanske i mletačke brodove, što vodi u Uskočki rat (1615. – 1617.), nakon kojega su uskoci raseljeni.",
+      content: "Refeudalizacija povećava obveze kmetova. Buna 1573. protiv Franje Tahyja slomljena je kod Stubičkih Toplica, a Gubec je pogubljen u Zagrebu. Senjski uskoci napadaju osmanske i mletačke brodove, što vodi u Uskočki rat (1615. – 1617.). Mir je dogovoren u Parizu i potvrđen u Madridu, a uskoci su raseljeni iz Senja, među ostalim u Otočac i na Žumberak.",
       table: null
     },
     {
       heading: "Zrinsko-frankopanska urota",
       content: "Uzroci su bečki centralizam, šteta od krajiške vojske i Vašvarski mir. Urotnici traže pomoć Francuske, Poljske i Osmanlija. Nakon neuspjeha Petar Zrinski i Fran Krsto Frankapan pogubljeni su u Bečkome Novom Mjestu, a imanja su im zaplijenjena. Time nestaju dvije najjače hrvatske plemićke obitelji.",
+      table: null
+    },
+    {
+      heading: "Tko upravlja kojim dijelom",
+      content: "",
+      table: {
+        headers: [
+          "Vlast",
+          "Upravitelj ili jedinica",
+          "Sjetnica"
+        ],
+        rows: [
+          [
+            "habsburška Hrvatska",
+            "ban i Sabor, Vojna krajina odvojeno",
+            "Cetin 1527., na pečatu isprave je i šahovnica"
+          ],
+          [
+            "mletačka Dalmacija",
+            "generalni providur",
+            "sjedište u Zadru"
+          ],
+          [
+            "osmanski prostor",
+            "ejalet (beglerbegluk, pašaluk), podijeljen na sandžake",
+            "Bosanski ejalet od 1580."
+          ]
+        ]
+      }
+    },
+    {
+      heading: "Ozaljski krug",
+      content: "Petar i Katarina Zrinski te Fran Krsto Frankapan bili su i književnici. Pisali su jezikom koji spaja čakavski, kajkavski i štokavski, s ciljem zajedničkoga književnog jezika.",
       table: null
     }
   ],
@@ -1506,8 +1559,12 @@ const hrvatskeZemlje15271699 = {
       def: "ratnici izbjegli pred Osmanlijama, sa središtem u Senju"
     },
     {
-      term: "sandžak",
-      def: "osmanska upravna jedinica"
+      term: "ejalet",
+      def: "najveća osmanska upravna jedinica, dijeli se na sandžake"
+    },
+    {
+      term: "providur",
+      def: "mletački upravitelj, u Dalmaciji generalni providur"
     },
     {
       term: "reliquiae reliquiarum",
@@ -1538,23 +1595,23 @@ const hrvatskeZemlje15271699 = {
         {
           q: "Koje pravo hrvatskoga plemstva dokazuje isprava?",
           opts: [
-            "pravo na slobodan izbor kralja",
             "pravo na izbor pape",
+            "pravo na slobodan izbor kralja",
             "pravo na ukidanje kmetstva",
             "pravo na vlastiti novac"
           ],
-          answer: 0,
+          answer: 1,
           exp: "Izričito se navodi da su slobodno izabrali kralja."
         },
         {
           q: "Koji je događaj neposredno prethodio izboru?",
           opts: [
             "bitka kod Siska",
+            "Mohačka bitka",
             "pad Klisa",
-            "Seljačka buna",
-            "Mohačka bitka"
+            "Seljačka buna"
           ],
-          answer: 3,
+          answer: 1,
           exp: "Kralj Ludovik II. poginuo je 1526."
         }
       ]
@@ -1604,22 +1661,22 @@ const hrvatskeZemlje15271699 = {
       q: "Gdje je Ferdinand izabran za hrvatskoga kralja?",
       opts: [
         "u Zagrebu",
-        "u Cetinu",
         "u Biogradu",
-        "u Varaždinu"
+        "u Varaždinu",
+        "u Cetinu"
       ],
-      answer: 1,
+      answer: 3,
       exp: "Izbor je bio 1. siječnja 1527."
     },
     {
       q: "Koji je mir bio povod zrinsko-frankopanskoj uroti?",
       opts: [
-        "Žitvanski",
         "Vašvarski",
+        "Žitvanski",
         "Karlovački",
         "Požarevački"
       ],
-      answer: 1,
+      answer: 0,
       exp: "Car je sklopio nepovoljan mir unatoč pobjedi."
     },
     {
@@ -1627,22 +1684,33 @@ const hrvatskeZemlje15271699 = {
       opts: [
         "kao središte trgovine s Venecijom",
         "kao sjedište bana",
-        "kao biskupski grad",
-        "kao utvrda Vojne krajine"
+        "kao utvrda Vojne krajine",
+        "kao biskupski grad"
       ],
-      answer: 3,
+      answer: 2,
       exp: "Planirana je renesansna utvrda."
     },
     {
       q: "Tko je vodio Seljačku bunu 1573.?",
       opts: [
-        "Matija Gubec",
         "Franjo Tahy",
         "Ivan Lenković",
+        "Matija Gubec",
         "Toma Erdődy"
       ],
-      answer: 0,
+      answer: 2,
       exp: "Tahy je bio vlastelin protiv kojega je buna podignuta."
+    },
+    {
+      q: "Koju je titulu nosio mletački upravitelj Dalmacije?",
+      opts: [
+        "generalni providur",
+        "beglerbeg",
+        "ban",
+        "maršal"
+      ],
+      answer: 0,
+      exp: "Beglerbeg je upravitelj osmanskoga ejaleta."
     }
   ],
   ultraSummary: [
@@ -1713,6 +1781,11 @@ const apsolutizamIParlamentarizam = {
     }
   ],
   theory: [
+    {
+      heading: "Nizozemski ustanak",
+      content: "Sjeverne pokrajine ustaju protiv španjolskoga kralja Filipa II. zbog vjerskoga progona i poreza. Godine 1581. odriču mu vjernost i nastaje republika, savez pokrajina. Neovisnost joj je priznata 1648.",
+      table: null
+    },
     {
       heading: "Dva modela vlasti",
       content: "Luj XIV. vlada bez sazivanja Državnih staleža, plemstvo veže uz dvor, a upravu povjerava intendantima. U Engleskoj sukob oko poreza i vjere vodi u građanski rat, republiku i Cromwellovu diktaturu. Nakon obnove monarhije parlament 1688. dovodi Vilima Oranskog i postavlja mu uvjete.",
@@ -1795,21 +1868,21 @@ const apsolutizamIParlamentarizam = {
           opts: [
             "apsolutna monarhija",
             "republika",
-            "ustavna monarhija",
-            "teokracija"
+            "teokracija",
+            "ustavna monarhija"
           ],
-          answer: 2,
+          answer: 3,
           exp: "Kralj ostaje, ali je vezan zakonom i parlamentom."
         },
         {
           q: "Koji je događaj doveo do dokumenta?",
           opts: [
             "Tridesetogodišnji rat",
-            "Francuska revolucija",
             "Slavna revolucija",
+            "Francuska revolucija",
             "Rat dviju ruža"
           ],
-          answer: 2,
+          answer: 1,
           exp: "Vilim Oranski prihvatio je uvjete parlamenta."
         }
       ]
@@ -1857,12 +1930,12 @@ const apsolutizamIParlamentarizam = {
     {
       q: "Tko je provodio merkantilizam u Francuskoj?",
       opts: [
-        "Colbert",
         "Richelieu",
+        "Colbert",
         "Voltaire",
         "Robespierre"
       ],
-      answer: 0,
+      answer: 1,
       exp: "Bio je ministar financija Luja XIV."
     },
     {
@@ -1879,23 +1952,23 @@ const apsolutizamIParlamentarizam = {
     {
       q: "Što je Luj XIV. učinio 1685.?",
       opts: [
-        "sazvao Državne staleže",
         "ukinuo Nanteski edikt",
+        "sazvao Državne staleže",
         "osnovao isusovce",
         "priznao parlament"
       ],
-      answer: 1,
+      answer: 0,
       exp: "Hugenoti su izgubili vjerska prava i mnogi su se iselili."
     },
     {
       q: "Tko je objasnio opću gravitaciju?",
       opts: [
         "Kepler",
-        "Newton",
         "Galilei",
+        "Newton",
         "Kopernik"
       ],
-      answer: 1,
+      answer: 2,
       exp: "Djelo je objavljeno 1687."
     }
   ],

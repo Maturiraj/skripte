@@ -29,6 +29,10 @@ const meduratnoRazdoblje = {
       event: "Oktobarska revolucija"
     },
     {
+      year: "prosinac 1917.",
+      event: "Osnovana Čeka, prva sovjetska tajna policija"
+    },
+    {
       year: "28. lipnja 1919.",
       event: "Versajski ugovor"
     },
@@ -104,7 +108,7 @@ const meduratnoRazdoblje = {
           ],
           [
             "Policija",
-            "Čeka, NKVD",
+            "Čeka, poslije NKVD",
             "OVRA",
             "Gestapo, SS"
           ],
@@ -136,6 +140,11 @@ const meduratnoRazdoblje = {
     {
       heading: "Kriza i popuštanje",
       content: "Slom burze ruši banke, trgovinu i zaposlenost. Roosevelt državnim ulaganjima i nadzorom banaka ublažava krizu. Hitler ruši versajski poredak: vraća vojsku u Rajnsku oblast 1936., pripaja Austriju i Sudete. Britanija i Francuska pristaju u Münchenu 1938. bez Čehoslovačke.",
+      table: null
+    },
+    {
+      heading: "Španjolska i drugi autoritarni režimi",
+      content: "Španjolski građanski rat (1936. – 1939.) vode republikanci, uz potporu SSSR-a i dobrovoljaca, i nacionalisti generala Franca, uz potporu Njemačke i Italije. Franco pobjeđuje i vlada do smrti 1975. Autoritarni režimi nastaju i u Portugalu, Poljskoj, Mađarskoj i Jugoslaviji.",
       table: null
     }
   ],
@@ -186,22 +195,22 @@ const meduratnoRazdoblje = {
           q: "Koja je svrha takva niza likova?",
           opts: [
             "kritika komunizma",
-            "poziv na izbore s više stranaka",
             "prikazati Staljina kao zakonitoga nasljednika",
+            "poziv na izbore s više stranaka",
             "potpora Trockomu"
           ],
-          answer: 2,
+          answer: 1,
           exp: "Staljin je prikazan kao posljednji u nizu velikih učitelja."
         },
         {
           q: "Koje obilježje totalitarizma plakat pokazuje?",
           opts: [
             "rasnu politiku",
-            "korporativizam",
             "kult ličnosti",
+            "korporativizam",
             "vjersku snošljivost"
           ],
-          answer: 2,
+          answer: 1,
           exp: "Vođa se veliča kao nepogrešiv."
         }
       ]
@@ -250,46 +259,57 @@ const meduratnoRazdoblje = {
     {
       q: "Što je bila zadaća Lige naroda?",
       opts: [
-        "očuvanje mira",
         "kolektivizacija",
         "podjela Afrike",
-        "naplata poreza"
+        "naplata poreza",
+        "očuvanje mira"
       ],
-      answer: 0,
+      answer: 3,
       exp: "Osnovana je na Wilsonov poticaj."
     },
     {
       q: "Što su Nürnberški zakoni 1935. učinili?",
       opts: [
+        "oduzeli Židovima građanska prava",
         "uveli petogodišnji plan",
         "osnovali Gestapo",
-        "ukinuli Versajski ugovor",
-        "oduzeli Židovima građanska prava"
+        "ukinuli Versajski ugovor"
       ],
-      answer: 3,
+      answer: 0,
       exp: "Zabranili su i brakove Židova i Nijemaca."
     },
     {
       q: "Koje je područje Hitler dobio u Münchenu?",
       opts: [
         "Alzas",
-        "Sudete",
         "Danzig",
+        "Sudete",
         "Šleziju"
       ],
-      answer: 1,
+      answer: 2,
       exp: "Bila je to granična oblast Čehoslovačke."
     },
     {
       q: "Koji je program Roosevelt pokrenuo protiv krize?",
       opts: [
         "NEP",
-        "New Deal",
         "Marshallov plan",
+        "New Deal",
         "Dawesov plan"
       ],
-      answer: 1,
+      answer: 2,
       exp: "Počeo je 1933."
+    },
+    {
+      q: "U kojoj je državi autoritarni režim trajao od 1939. do 1975.?",
+      opts: [
+        "u Španjolskoj",
+        "u Italiji",
+        "u Grčkoj",
+        "u Poljskoj"
+      ],
+      answer: 0,
+      exp: "Franco je vladao do svoje smrti."
     }
   ],
   ultraSummary: [
@@ -385,7 +405,7 @@ const prvaJugoslavija = {
   theory: [
     {
       heading: "Politička borba",
-      content: "Radićeva stranka traži republiku i hrvatsku samostalnost te bojkotira skupštinu. Godine 1925., pod pritiskom progona, priznaje ustav i ulazi u vladu, ali se ubrzo vraća u oporbu. S nekadašnjim centralistom Pribićevićem 1927. stvara koaliciju. Puniša Račić 1928. ubija Pavla Radića i Đuru Basaričeka, a Stjepan Radić umire u kolovozu.",
+      content: "Radićeva stranka traži republiku i hrvatsku samostalnost te bojkotira skupštinu. Godine 1925., pod pritiskom progona, priznaje ustav i ulazi u vladu, a Hrvatska republikanska seljačka stranka (HRSS) postaje Hrvatska seljačka stranka (HSS), ali se ubrzo vraća u oporbu. S nekadašnjim centralistom Pribićevićem 1927. stvara koaliciju. Puniša Račić 1928. ubija Pavla Radića i Đuru Basaričeka, a Stjepan Radić umire u kolovozu.",
       table: {
         headers: [
           "Razdoblje",
@@ -418,12 +438,12 @@ const prvaJugoslavija = {
     },
     {
       heading: "Diktatura i odgovor",
-      content: "Kralj zabranjuje stranke i nameće integralno jugoslavenstvo. Ante Pavelić u emigraciji osniva ustaški pokret, koji s makedonskim VMRO-om sudjeluje u atentatu u Marseilleu. Izbori su javni, a izborna geometrija prilagođuje jedinice vladajućima. Žene nisu imale pravo glasa.",
+      content: "Kralj zabranjuje stranke i nameće integralno jugoslavenstvo. Devet banovina nazvano je po rijekama i moru: Hrvati uglavnom žive u Savskoj i Primorskoj, a Dubrovnik je pripojen Zetskoj sa sjedištem na Cetinju. Ante Pavelić u emigraciji osniva ustaški pokret, koji s makedonskim VMRO-om sudjeluje u atentatu u Marseilleu. Izbori su javni, a izborna geometrija prilagođuje jedinice vladajućima. Žene nisu imale pravo glasa.",
       table: null
     },
     {
       heading: "Gospodarstvo i kultura",
-      content: "Porezi su nejednaki, agrarna je reforma politički obojena, a kriza osiromašuje selo. Zagreb je ipak glavno industrijsko i bankarsko središte. U kulturi djeluju Miroslav Krleža, Ivan Meštrović i grupa Zemlja. U Istri talijanska fašistička vlast zabranjuje hrvatske škole, prezimena i društva.",
+      content: "Porezi su nejednaki, agrarna je reforma politički obojena, a kriza osiromašuje selo. Zagreb je ipak glavno industrijsko i bankarsko središte. Godine 1926. s radom počinje Radio Zagreb, prva radijska postaja u državi. Andrija Štampar gradi javno zdravstvo utemeljeno na prosvjećivanju i sprječavanju bolesti, a 1948. predsjeda prvoj skupštini Svjetske zdravstvene organizacije. U kulturi djeluju Miroslav Krleža, Ivan Meštrović i grupa Zemlja. U Istri talijanska fašistička vlast zabranjuje hrvatske škole, prezimena i društva.",
       table: null
     }
   ],
@@ -479,12 +499,12 @@ const prvaJugoslavija = {
         {
           q: "Koji je događaj poslužio kao povod?",
           opts: [
-            "atentat u skupštini",
             "Rapallski ugovor",
+            "atentat u skupštini",
             "Vidovdanski ustav",
             "atentat u Marseilleu"
           ],
-          answer: 0,
+          answer: 1,
           exp: "Skupština je od 1928. bila u dubokoj krizi."
         }
       ]
@@ -533,11 +553,11 @@ const prvaJugoslavija = {
       q: "Što je Kraljevstvo SHS izgubilo Rapallskim ugovorom?",
       opts: [
         "Međimurje",
-        "Baranju",
         "Istru i Zadar",
+        "Baranju",
         "Dubrovnik"
       ],
-      answer: 2,
+      answer: 1,
       exp: "Pripali su Italiji."
     },
     {
@@ -545,10 +565,10 @@ const prvaJugoslavija = {
       opts: [
         "Gavrilo Princip",
         "Vlado Černozemski",
-        "Puniša Račić",
-        "Svetozar Pribićević"
+        "Svetozar Pribićević",
+        "Puniša Račić"
       ],
-      answer: 2,
+      answer: 3,
       exp: "Bio je zastupnik Radikalne stranke."
     },
     {
@@ -567,11 +587,22 @@ const prvaJugoslavija = {
       opts: [
         "izborni zakon",
         "sporazum s Italijom",
-        "agrarna reforma",
-        "zabrana komunističkoga djelovanja"
+        "zabrana komunističkoga djelovanja",
+        "agrarna reforma"
       ],
-      answer: 3,
+      answer: 2,
       exp: "KPJ odlazi u ilegalu."
+    },
+    {
+      q: "U koju je banovinu 1929. svrstan Dubrovnik?",
+      opts: [
+        "u Savsku",
+        "u Primorsku",
+        "u Zetsku",
+        "u Drinsku"
+      ],
+      answer: 2,
+      exp: "Tek 1939. ulazi u Banovinu Hrvatsku."
     }
   ],
   ultraSummary: [
@@ -738,23 +769,23 @@ const drugiSvjetskiRat = {
         {
           q: "Tko su potpisnici?",
           opts: [
-            "Hitler i Mussolini",
             "Roosevelt i Churchill",
+            "Hitler i Mussolini",
             "Staljin i Ribbentrop",
             "Wilson i Clemenceau"
           ],
-          answer: 1,
+          answer: 0,
           exp: "Susreli su se u kolovozu 1941."
         },
         {
           q: "Koja je organizacija proizišla iz tih načela?",
           opts: [
             "Liga naroda",
-            "Ujedinjeni narodi",
             "Varšavski pakt",
-            "EFTA"
+            "EFTA",
+            "Ujedinjeni narodi"
           ],
-          answer: 1,
+          answer: 3,
           exp: "Povelja UN-a potpisana je 1945."
         }
       ]
@@ -803,22 +834,22 @@ const drugiSvjetskiRat = {
       q: "Koji je događaj započeo Drugi svjetski rat u Europi?",
       opts: [
         "Anschluss",
+        "napad na Poljsku",
         "Münchenski sporazum",
-        "napad na SSSR",
-        "napad na Poljsku"
+        "napad na SSSR"
       ],
-      answer: 3,
+      answer: 1,
       exp: "Zbio se 1. rujna 1939."
     },
     {
       q: "Što je dogovoreno u Wannseeu?",
       opts: [
-        "provedba uništenja Židova",
         "podjela Poljske",
+        "provedba uništenja Židova",
         "druga fronta",
         "primirje s Francuskom"
       ],
-      answer: 0,
+      answer: 1,
       exp: "Usklađeno je takozvano konačno rješenje."
     },
     {
@@ -826,21 +857,21 @@ const drugiSvjetskiRat = {
       opts: [
         "u Potsdamu",
         "u Münchenu",
-        "u Teheranu",
-        "u Casablanci"
+        "u Casablanci",
+        "u Teheranu"
       ],
-      answer: 2,
+      answer: 3,
       exp: "Bio je to prvi sastanak trojice vođa, 1943."
     },
     {
       q: "Za što se sudilo u Nürnbergu?",
       opts: [
+        "za ratne zločine i zločine protiv čovječnosti",
         "za kršenje Versajskoga ugovora",
         "za slom burze",
-        "za ratne zločine i zločine protiv čovječnosti",
         "za špijunažu"
       ],
-      answer: 2,
+      answer: 0,
       exp: "Uveden je i pojam zločina protiv mira."
     }
   ],
@@ -1024,12 +1055,12 @@ const hrvatskaUDrugomSvjetskomRatu = {
         {
           q: "Koje uređenje izvor odbacuje?",
           opts: [
-            "centralizam prve Jugoslavije",
             "federaciju",
             "republike",
+            "centralizam prve Jugoslavije",
             "ravnopravnost naroda"
           ],
-          answer: 0,
+          answer: 2,
           exp: "Federativno načelo suprotno je centralizmu iz 1921."
         },
         {
@@ -1037,10 +1068,10 @@ const hrvatskaUDrugomSvjetskomRatu = {
           opts: [
             "u Bihaću",
             "na Visu",
-            "u Topuskome",
-            "u Jajcu"
+            "u Jajcu",
+            "u Topuskome"
           ],
-          answer: 3,
+          answer: 2,
           exp: "Zasjedanje je održano 29. studenoga 1943."
         }
       ]
@@ -1089,45 +1120,45 @@ const hrvatskaUDrugomSvjetskomRatu = {
     {
       q: "Što je odlučeno Rimskim ugovorima 1941.?",
       opts: [
-        "osnutak AVNOJ-a",
         "ustupanje dijela Dalmacije Italiji",
+        "osnutak AVNOJ-a",
         "povratak kralja",
         "pripojenje Istre Hrvatskoj"
       ],
-      answer: 1,
+      answer: 0,
       exp: "Pavelić ih je potpisao s Mussolinijem."
     },
     {
       q: "Koga predstavlja ZAVNOH?",
       opts: [
         "vladu NDH",
-        "partizansku vlast u Hrvatskoj",
         "kraljevsku vladu u Londonu",
-        "četnike"
+        "četnike",
+        "partizansku vlast u Hrvatskoj"
       ],
-      answer: 1,
+      answer: 3,
       exp: "Osnovan je u lipnju 1943."
     },
     {
       q: "Koji je događaj neposredno prethodio napadu na Jugoslaviju?",
       opts: [
         "proglašenje NDH",
+        "puč 27. ožujka",
         "Vis",
-        "Jalta",
-        "puč 27. ožujka"
+        "Jalta"
       ],
-      answer: 3,
+      answer: 1,
       exp: "Hitler je nakon puča odlučio napasti."
     },
     {
       q: "Tko je na Visu 1944. pregovarao s Titom?",
       opts: [
-        "Ivan Šubašić",
         "Vladko Maček",
+        "Ivan Šubašić",
         "Draža Mihailović",
         "Slavko Kvaternik"
       ],
-      answer: 0,
+      answer: 1,
       exp: "Bio je predsjednik kraljevske vlade u izbjeglištvu."
     }
   ],
@@ -1267,6 +1298,11 @@ const hladniRat = {
       heading: "Dekolonizacija i nesvrstani",
       content: "Kolonijalne su sile oslabljene ratom, a obrazovane elite traže slobodu. Gandhi u Indiji primjenjuje nenasilni otpor, a Alžir neovisnost dobiva nakon teškoga rata (1954. – 1962.). Granice nacrtane ravnalom i ovisno gospodarstvo uzrokuju sukobe. Tito, Naser i Nehru predvode države koje ne žele u blokove. U Južnoafričkoj Republici rasna segregacija, apartheid, traje do početka 90-ih.",
       table: null
+    },
+    {
+      heading: "Kina, Bliski istok i Suez",
+      content: "Nakon građanskoga rata Mao Zedong 1. listopada 1949. proglašava Narodnu Republiku Kinu. Na Bliskome istoku 1948. nastaje Izrael, nakon čega slijede ratovi s arapskim državama i pitanje palestinskih izbjeglica. Egipatski predsjednik Naser 1956. nacionalizira Sueski kanal. Izrael, Velika Britanija i Francuska napadaju, ali se pod pritiskom SAD-a i SSSR-a povlače, što pokazuje da stare kolonijalne sile više ne odlučuju same.",
+      table: null
     }
   ],
   terms: [
@@ -1317,21 +1353,21 @@ const hladniRat = {
           opts: [
             "Koreja i Vijetnam",
             "Poljska i Mađarska",
-            "Grčka i Turska",
-            "Kuba i Meksiko"
+            "Kuba i Meksiko",
+            "Grčka i Turska"
           ],
-          answer: 2,
+          answer: 3,
           exp: "Truman je tražio sredstva upravo za njih."
         },
         {
           q: "Kako se naziva ta politika prema komunizmu?",
           opts: [
+            "zadržavanje",
             "izolacionizam",
             "détente",
-            "zadržavanje",
             "nesvrstanost"
           ],
-          answer: 2,
+          answer: 0,
           exp: "Cilj je zadržati širenje sovjetskoga utjecaja."
         }
       ]
@@ -1417,12 +1453,12 @@ const hladniRat = {
     {
       q: "Što je bio Marshallov plan?",
       opts: [
-        "gospodarska pomoć Europi",
         "vojni savez",
         "plan napada na Kubu",
+        "gospodarska pomoć Europi",
         "sporazum o razoružanju"
       ],
-      answer: 0,
+      answer: 2,
       exp: "Istočni blok ga je odbio pod sovjetskim pritiskom."
     },
     {
@@ -1430,33 +1466,44 @@ const hladniRat = {
       opts: [
         "napadom na SSSR",
         "gradnjom zida",
-        "povlačenjem",
-        "zračnim mostom"
+        "zračnim mostom",
+        "povlačenjem"
       ],
-      answer: 3,
+      answer: 2,
       exp: "Trajao je do 1949."
     },
     {
       q: "Koja je bila česta posljedica dekolonizacije?",
       opts: [
-        "ulazak u NATO",
         "problem umjetnih granica",
+        "ulazak u NATO",
         "trajna stabilnost",
         "povratak kolonijalne vlasti"
       ],
-      answer: 1,
+      answer: 0,
       exp: "Granice nisu pratile etničke prostore."
     },
     {
       q: "Tko je bio među osnivačima Pokreta nesvrstanih?",
       opts: [
         "Hruščov",
-        "Nehru",
         "Adenauer",
-        "Kennedy"
+        "Kennedy",
+        "Nehru"
+      ],
+      answer: 3,
+      exp: "Uz Tita i Nasera, a domaćin je bio Beograd."
+    },
+    {
+      q: "Što je izazvalo Suesku krizu 1956.?",
+      opts: [
+        "izgradnja kanala",
+        "nacionalizacija kanala",
+        "raspad NATO-a",
+        "sovjetska blokada Egipta"
       ],
       answer: 1,
-      exp: "Uz Tita i Nasera, a domaćin je bio Beograd."
+      exp: "Naser je kanal, pod nadzorom britanskih i francuskih dioničara, proglasio državnim."
     }
   ],
   ultraSummary: [
@@ -1584,6 +1631,11 @@ const socijalistickaJugoslavija = {
       table: null
     },
     {
+      heading: "Jezično pitanje",
+      content: "Novosadski dogovor iz 1954. uvodi zajednički hrvatskosrpski jezik i pravopis. Kao odgovor hrvatske kulturne ustanove 1967. objavljuju Deklaraciju o nazivu i položaju hrvatskog književnog jezika.",
+      table: null
+    },
+    {
       heading: "Hrvatsko proljeće",
       content: "Gospodarski je uzrok odljev deviza u savezne fondove, a politički centralizam i podzastupljenost Hrvata u vojsci i policiji. Nositelji su reformsko vodstvo SKH (Savka Dabčević-Kučar, Miko Tripalo, Pero Pirker), Matica hrvatska i studenti. Nakon studentskoga štrajka Tito u Karađorđevu prisiljava vodstvo na ostavke. Slijede uhićenja, zabrana Matice i razdoblje hrvatske šutnje.",
       table: null
@@ -1641,22 +1693,22 @@ const socijalistickaJugoslavija = {
           q: "Čemu se autori protive?",
           opts: [
             "samoupravljanju",
+            "nametanju zajedničkoga jezika i unitarizmu",
             "članstvu u UN-u",
-            "gradnji pruga",
-            "nametanju zajedničkoga jezika i unitarizmu"
+            "gradnji pruga"
           ],
-          answer: 3,
+          answer: 1,
           exp: "Deklaracija odgovara na jezični unitarizam."
         },
         {
           q: "Koji pokret Deklaracija najavljuje?",
           opts: [
-            "hrvatsko proljeće",
             "Informbiro",
             "Narodnu frontu",
-            "Pokret nesvrstanih"
+            "Pokret nesvrstanih",
+            "hrvatsko proljeće"
           ],
-          answer: 0,
+          answer: 3,
           exp: "Nacionalna i kulturna prava postaju politička tema 1970. – 1971."
         }
       ]
@@ -1742,12 +1794,12 @@ const socijalistickaJugoslavija = {
     {
       q: "Zašto je Jugoslavija 1948. izbačena iz Informbiroa?",
       opts: [
+        "Tito se nije podredio Staljinu",
         "ušla je u NATO",
         "napala je Italiju",
-        "Tito se nije podredio Staljinu",
         "ukinula je Partiju"
       ],
-      answer: 2,
+      answer: 0,
       exp: "Rezolucija je donesena na sastanku u Bukureštu."
     },
     {
@@ -1764,34 +1816,34 @@ const socijalistickaJugoslavija = {
     {
       q: "Čime je završilo hrvatsko proljeće?",
       opts: [
-        "ostavkama vodstva nakon Karađorđeva",
         "izborima",
         "novim savezom sa SSSR-om",
+        "ostavkama vodstva nakon Karađorđeva",
         "priznanjem neovisnosti"
       ],
-      answer: 0,
+      answer: 2,
       exp: "Uslijedila su uhićenja studenata i intelektualaca."
     },
     {
       q: "Što je bilo novo na izborima 1945.?",
       opts: [
+        "pravo glasa žena",
         "međunarodni nadzor",
         "više ravnopravnih lista",
-        "pobjeda HSS-a",
-        "pravo glasa žena"
+        "pobjeda HSS-a"
       ],
-      answer: 3,
+      answer: 0,
       exp: "Žene su prvi put glasale na parlamentarnim izborima."
     },
     {
       q: "Koji je problem trebao riješiti program iz 1983.?",
       opts: [
         "rat s Italijom",
-        "dug i gospodarsku krizu",
         "manjak radnika",
-        "sukob sa Staljinom"
+        "sukob sa Staljinom",
+        "dug i gospodarsku krizu"
       ],
-      answer: 1,
+      answer: 3,
       exp: "Riječ je o programu ekonomske stabilizacije."
     }
   ],
@@ -1868,6 +1920,11 @@ const domovinskiRatINeovisnost = {
       hr: true
     },
     {
+      year: "23. prosinca 1991.",
+      event: "Uveden hrvatski dinar",
+      hr: true
+    },
+    {
       year: "15. siječnja 1992.",
       event: "Međunarodno priznanje država EZ-a",
       hr: true
@@ -1905,7 +1962,7 @@ const domovinskiRatINeovisnost = {
     },
     {
       heading: "Stvaranje države i napad",
-      content: "Na izborima pobjeđuje HDZ, a predsjednik postaje Franjo Tuđman. Dio Srba, uz potporu Beograda i JNA, diže pobunu i zatvara ceste kod Knina. Na referendumu je više od 93 % izašlih za samostalnost. Brijunskom deklaracijom odluka je odgođena tri mjeseca. U jesen 1991. napadnuti su Vukovar, Dubrovnik, Šibenik, Zadar i drugi gradovi. Nakon pada Vukovara počinjen je zločin na Ovčari.",
+      content: "Na izborima pobjeđuje HDZ, a predsjednik postaje Franjo Tuđman. Dio Srba, uz potporu Beograda i JNA, diže pobunu i zatvara ceste kod Knina. Na referendumu je više od 93 % izašlih za samostalnost. Brijunskom deklaracijom odluka je odgođena tri mjeseca. U jesen 1991. napadnuti su Vukovar, Dubrovnik, Šibenik, Zadar i drugi gradovi. Nakon pada Vukovara počinjen je zločin na Ovčari, a istoga dana, 18. studenoga, i pokolj civila u Škabrnji. O obrani Vukovara izvještavao je novinar Siniša Glavašević, ubijen na Ovčari.",
       table: {
         headers: [
           "Godina",
@@ -1949,6 +2006,16 @@ const domovinskiRatINeovisnost = {
     {
       heading: "Hrvatska u 21. stoljeću",
       content: "Ustavni zakon o pravima nacionalnih manjina donesen je 2002. Hrvatska ulazi u NATO 1. travnja 2009., u EU 1. srpnja 2013., a 1. siječnja 2023. uvodi euro i ulazi u schengenski prostor.",
+      table: null
+    },
+    {
+      heading: "Ustanove i novac nove države",
+      content: "Predsjednik je Franjo Tuđman, a od srpnja 1991. do kolovoza 1992. ratnu višestranačku vladu jedinstva vodi premijer Franjo Gregurić. Badinterova komisija Europske zajednice zaključuje da se Jugoslavija raspada i da republičke granice postaju državne. Jugoslavenski dinar 1991. zamjenjuje hrvatski dinar, 30. svibnja 1994. uvodi se kuna, a 2023. euro. Na okupiranome području pobunjenici su tiskali vlastite novčanice.",
+      table: null
+    },
+    {
+      heading: "Rat u Bosni i Hercegovini",
+      content: "Rat je počeo 1992. Snage bosanskih Srba u srpnju 1995. u Srebrenici, zaštićenoj zoni UN-a, ubijaju više od 8000 Bošnjaka. Međunarodni sudovi zločin su ocijenili genocidom.",
       table: null
     }
   ],
@@ -2010,11 +2077,11 @@ const domovinskiRatINeovisnost = {
           q: "Zašto odluka nije odmah u cijelosti provedena?",
           opts: [
             "odbio ju je Sabor",
+            "odgođena je Brijunskom deklaracijom",
             "poništila ju je Europska unija",
-            "nije bilo referenduma",
-            "odgođena je Brijunskom deklaracijom"
+            "nije bilo referenduma"
           ],
-          answer: 3,
+          answer: 1,
           exp: "Tromjesečna odgoda istekla je 8. listopada 1991."
         }
       ]
@@ -2063,23 +2130,23 @@ const domovinskiRatINeovisnost = {
     {
       q: "Što označuje 30. svibnja 1990.?",
       opts: [
-        "prvu sjednicu višestranačkoga Sabora",
         "referendum",
         "priznanje",
-        "Božićni ustav"
+        "Božićni ustav",
+        "prvu sjednicu višestranačkoga Sabora"
       ],
-      answer: 0,
+      answer: 3,
       exp: "Taj se nadnevak obilježava kao Dan državnosti."
     },
     {
       q: "Koja je operacija oslobodila zapadnu Slavoniju u svibnju 1995.?",
       opts: [
+        "Bljesak",
         "Oluja",
         "Maslenica",
-        "Bljesak",
         "Maestral"
       ],
-      answer: 2,
+      answer: 0,
       exp: "Trajala je od 1. do 3. svibnja."
     },
     {
@@ -2096,24 +2163,46 @@ const domovinskiRatINeovisnost = {
     {
       q: "Koja je politika obilježila Gorbačovljevu vlast?",
       opts: [
-        "perestrojka",
         "kolektivizacija",
         "Brežnjevljeva doktrina",
+        "perestrojka",
         "Kulturna revolucija"
       ],
-      answer: 0,
+      answer: 2,
       exp: "Uz nju ide i glasnost."
     },
     {
       q: "Koje je godine Hrvatska postala članica NATO-a?",
       opts: [
+        "2009.",
         "1992.",
         "2003.",
-        "2013.",
-        "2009."
+        "2013."
+      ],
+      answer: 0,
+      exp: "U EU je ušla 2013."
+    },
+    {
+      q: "Tko je bio predsjednik hrvatske vlade u jesen 1991.?",
+      opts: [
+        "Franjo Tuđman",
+        "Stjepan Mesić",
+        "Josip Manolić",
+        "Franjo Gregurić"
       ],
       answer: 3,
-      exp: "U EU je ušla 2013."
+      exp: "Vodio je višestranačku vladu jedinstva."
+    },
+    {
+      q: "Zašto su početkom 90-ih na hrvatskome području kolale različite novčanice?",
+      opts: [
+        "zbog uvođenja eura",
+        "zbog okupacije dijela zemlje",
+        "zbog ulaska u EU",
+        "zbog mirne reintegracije"
+      ],
+      answer: 1,
+      exp: "Pobunjenici na okupiranome području nisu koristili hrvatski novac."
     }
   ],
   ultraSummary: [
@@ -2230,7 +2319,7 @@ const suvremeniSvijet = {
     },
     {
       heading: "Svakodnevica i znanost",
-      content: "Radio, televizija i internet mijenjaju politiku i slobodno vrijeme. Potrošačko društvo šezdesetih prate pokreti za građanska prava (Martin Luther King), ženska prava i mirovni pokreti. Černobil pokazuje i opasnost tehnologije i cijenu prešućivanja informacija.",
+      content: "Radio, televizija i internet mijenjaju politiku i slobodno vrijeme. Potrošačko društvo šezdesetih prate pokreti za građanska prava (Martin Luther King), ženska prava i mirovni pokreti. Protokol iz Kyota (1997.) obvezuje razvijene države na smanjenje stakleničkih plinova, a antiglobalistički pokreti upozoravaju na nejednakost. Černobil pokazuje i opasnost tehnologije i cijenu prešućivanja informacija.",
       table: null
     },
     {
@@ -2292,11 +2381,11 @@ const suvremeniSvijet = {
           q: "Koja je organizacija nastala iz prijedloga?",
           opts: [
             "NATO",
-            "Europska zajednica za ugljen i čelik",
             "EFTA",
-            "Vijeće Europe"
+            "Vijeće Europe",
+            "Europska zajednica za ugljen i čelik"
           ],
-          answer: 1,
+          answer: 3,
           exp: "Osnovana je Pariškim ugovorom 1951."
         }
       ]
@@ -2344,23 +2433,23 @@ const suvremeniSvijet = {
     {
       q: "Što je osnovano Rimskim ugovorima 1957.?",
       opts: [
+        "Europska ekonomska zajednica",
         "NATO",
         "Europska unija",
-        "Vijeće Europe",
-        "Europska ekonomska zajednica"
+        "Vijeće Europe"
       ],
-      answer: 3,
+      answer: 0,
       exp: "Cilj je bilo zajedničko tržište."
     },
     {
       q: "Na što upućuje znak zračenja i godina 1986.?",
       opts: [
-        "na Černobil",
         "na Hirošimu",
         "na Kubansku krizu",
+        "na Černobil",
         "na Fukušimu"
       ],
-      answer: 0,
+      answer: 2,
       exp: "Fukušima je bila 2011."
     },
     {
@@ -2377,12 +2466,12 @@ const suvremeniSvijet = {
     {
       q: "Čime se bavi kultura sjećanja?",
       opts: [
+        "načinima pamćenja prošlosti",
         "zaštitom okoliša",
         "računalnom memorijom",
-        "načinima pamćenja prošlosti",
         "školskim udžbenicima matematike"
       ],
-      answer: 2,
+      answer: 0,
       exp: "Obuhvaća spomenike, muzeje, komemoracije i nazive ulica."
     }
   ],

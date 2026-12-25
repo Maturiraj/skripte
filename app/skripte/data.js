@@ -387,6 +387,7 @@ export const SKRIPTE = [
           // Ispitne vještine
           { id: "izvori-karte-karikature", naziv: "Izvori, karte i karikature", teme: ["Kako čitati polazni materijal u zadatcima 1 – 46"] },
           { id: "kronologija", naziv: "Kronologija", teme: ["Kako riješiti osam zadataka s nizovima"] },
+          { id: "najcesce-zamjene", naziv: "Najčešće zamjene", teme: ["Parovi koje pristupnici miješaju, prema analizi NCVVO-a"] },
           { id: "zadatak-47", naziv: "Zadatak 47: produženi odgovor", teme: ["Kako osvojiti 12 bodova"] },
         ],
       },

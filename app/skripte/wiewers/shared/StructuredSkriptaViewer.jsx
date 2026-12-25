@@ -1,5 +1,5 @@
 'use client'
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 import { getSubjectCategory } from '@/lib/data/subjectCategories'
 
 // Generički prikaz za bilo koji predmet čiji je sadržaj u strukturiranoj shemi
@@ -75,6 +75,16 @@ function QuickConcept({ text }) {
   )
 }
 
+// Skica uz teoriju: { svg, alt, caption }. SVG dolazi isključivo iz datoteka skripte.
+function Figure({ figure }) {
+  return (
+    <figure style={{ margin: '0 0 14px', padding: '14px 16px', background: 'var(--surface-2)', border: '1px solid var(--border)', borderRadius: 12 }}>
+      <div role="img" aria-label={figure.alt} style={{ maxWidth: 440, margin: '0 auto' }} dangerouslySetInnerHTML={{ __html: figure.svg }} />
+      {figure.caption && <figcaption style={{ fontSize: 12.5, color: 'var(--muted)', lineHeight: 1.55, marginTop: 8 }}>{figure.caption}</figcaption>}
+    </figure>
+  )
+}
+
 function Theory({ blocks }) {
   return (
     <div style={card({})}>
@@ -84,6 +94,7 @@ function Theory({ blocks }) {
           <div key={i}>
             <div style={{ fontWeight: 700, fontSize: 14, marginBottom: 8 }}>{block.heading}</div>
             <p style={{ fontSize: 13.5, lineHeight: 1.7, color: 'rgba(228,237,255,.82)', margin: '0 0 12px' }}>{block.content}</p>
+            {block.figure && <Figure figure={block.figure} />}
             {block.table && (
               <div style={{ overflowX: 'auto' }}>
                 <table style={{ width: '100%', borderCollapse: 'collapse', fontSize: 13 }}>
@@ -323,6 +334,8 @@ function ChapterView({ subject, chapter, module_, allChapters, onBack }) {
   const prev = idx > 0 ? allChapters[idx - 1] : null
   const next = idx < allChapters.length - 1 ? allChapters[idx + 1] : null
 
+  useEffect(() => { window.scrollTo(0, 0) }, [])
+
   return (
     <div style={{ maxWidth: 760, margin: '0 auto', padding: '28px 20px 80px' }}>
       {/* Breadcrumb */}
@@ -471,6 +484,7 @@ export default function StructuredSkriptaViewer({ subject, onBack, kicker, tagli
     return (
       <div style={{ minHeight: '100vh', background: 'var(--bg)', color: 'var(--text)', fontFamily: 'var(--font-sans, sans-serif)' }}>
         <ChapterView
+          key={selectedChapter.slug} // novo poglavlje: prazan kviz i zatvorena rješenja
           subject={subject}
           chapter={selectedChapter}
           module_={selectedModule}

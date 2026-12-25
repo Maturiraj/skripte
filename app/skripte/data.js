@@ -351,12 +351,43 @@ export const SKRIPTE = [
     razine: [
       {
         id: "V",
-        label: "Jedinstvenoj razini",
+        label: "Jedinstvena razina",
         poglavlja: [
-          { naziv: "Novi vijek (15.–18. st.)", teme: ["Humanizam i renesansa", "Velika geografska otkrića", "Reformacija", "Apsolutizam"] },
-          { naziv: "Dugotrajno 19. st.", teme: ["Francuska revolucija", "Bečki kongres", "Nacionalizam", "Industrijalizacija"] },
-          { naziv: "Kratko 20. st.", teme: ["I. svjetski rat", "Međuratje", "II. svjetski rat", "Hladni rat"] },
-          { naziv: "Hrvatska povijest", teme: ["Hrvatska u Habsburškoj monarhiji", "Narodni preporod", "Domovinski rat"] },
+          // Prapovijest i stari vijek
+          { id: "prapovijest", naziv: "Prapovijest", teme: ["Kameno i metalno doba, krapinski pračovjek i vučedolska kultura"] },
+          { id: "stari-istok", naziv: "Stari istok", teme: ["Mezopotamija, Egipat, Hebreji, Feničani i Perzija"] },
+          { id: "stara-grcka", naziv: "Stara Grčka i helenizam", teme: ["Polisi, demokracija, ratovi i Aleksandar Veliki"] },
+          { id: "stari-rim", naziv: "Stari Rim", teme: ["Od kraljevstva i Republike do podjele i pada Carstva"] },
+          { id: "hrvatski-prostor-u-starome-vijeku", naziv: "Hrvatski prostor u starome vijeku", teme: ["Iliri, grčke kolonije, rimske provincije i Salona"] },
+          // Srednji i rani novi vijek
+          { id: "rani-srednji-vijek", naziv: "Rani srednji vijek u Europi", teme: ["Franci, Bizant, islam i feudalno društvo"] },
+          { id: "hrvatska-do-1102", naziv: "Hrvatska od doseljenja do 1102.", teme: ["Knezovi, kraljevi, glagoljica i Pacta conventa"] },
+          { id: "razvijeni-i-kasni-srednji-vijek", naziv: "Razvijeni i kasni srednji vijek", teme: ["Crkva, križari, gradovi i kriza 14. stoljeća"] },
+          { id: "hrvatska-i-ugarska-1102-1526", naziv: "Hrvatska u zajednici s Ugarskom", teme: ["Od Arpadovića do Mohačke bitke; Dubrovnik i Bosna"] },
+          { id: "humanizam-otkrica-reformacija", naziv: "Humanizam, otkrića i reformacija", teme: ["Početak novoga vijeka"] },
+          { id: "hrvatske-zemlje-1527-1699", naziv: "Hrvatske zemlje 1527. – 1699.", teme: ["Habsburgovci, Osmanlije, Mlečani i Vojna krajina"] },
+          { id: "apsolutizam-i-parlamentarizam", naziv: "Apsolutizam i parlamentarizam", teme: ["Europa 17. stoljeća, merkantilizam i znanost"] },
+          // Od početka 18. stoljeća do 1918.
+          { id: "prosvijeceni-apsolutizam", naziv: "18. stoljeće i prosvijećeni apsolutizam", teme: ["Prosvjetitelji, Marija Terezija i Josip II. u hrvatskim zemljama"] },
+          { id: "revolucije-i-napoleon", naziv: "Američka i Francuska revolucija, Napoleon", teme: ["Od Deklaracije o neovisnosti do Bečkoga kongresa i Ilirskih pokrajina"] },
+          { id: "industrijsko-i-gradansko-drustvo", naziv: "Industrijsko i građansko društvo", teme: ["Izumi, društvo, ideologije i kultura 19. stoljeća"] },
+          { id: "preporod-i-1848", naziv: "Hrvatski narodni preporod i 1848.", teme: ["Od Gajeva pravopisa do bana Jelačića i neoapsolutizma"] },
+          { id: "nacije-i-imperijalizam", naziv: "Nacionalne države i imperijalizam", teme: ["Italija, Njemačka, SAD, kolonije i Istočno pitanje"] },
+          { id: "hrvatska-u-austro-ugarskoj", naziv: "Hrvatska 1860. – 1914.", teme: ["Nagodba, Mažuranić, Khuen i novi kurs"] },
+          { id: "prvi-svjetski-rat", naziv: "Prvi svjetski rat i raspad Monarhije", teme: ["Uzroci, bojišta i hrvatske zemlje 1914. – 1918."] },
+          // Razdoblje nakon 1918. godine
+          { id: "meduratno-razdoblje", naziv: "Međuratno razdoblje i totalitarizmi", teme: ["Versailles, komunizam, fašizam, nacizam i velika kriza"] },
+          { id: "prva-jugoslavija", naziv: "Hrvatska u prvoj Jugoslaviji", teme: ["Od 1918. do Banovine Hrvatske"] },
+          { id: "drugi-svjetski-rat", naziv: "Drugi svjetski rat i holokaust", teme: ["Tijek rata, prekretnice, zločini i savezničke konferencije"] },
+          { id: "hrvatska-u-drugom-svjetskom-ratu", naziv: "Hrvatska u Drugome svjetskom ratu", teme: ["NDH, okupacija, antifašizam i poraće"] },
+          { id: "hladni-rat", naziv: "Hladni rat i dekolonizacija", teme: ["Blokovi, krize, novi svijet i pokret nesvrstanih"] },
+          { id: "socijalisticka-jugoslavija", naziv: "Hrvatska u socijalističkoj Jugoslaviji", teme: ["Od izbora 1945. do krize osamdesetih"] },
+          { id: "domovinski-rat-i-neovisnost", naziv: "Slom komunizma, Domovinski rat i neovisna Hrvatska", teme: ["Od 1989. do članstva u EU-u"] },
+          { id: "suvremeni-svijet", naziv: "Suvremeni svijet, znanost i kultura", teme: ["Europska integracija, tehnologija, umjetnost i kultura sjećanja"] },
+          // Ispitne vještine
+          { id: "izvori-karte-karikature", naziv: "Izvori, karte i karikature", teme: ["Kako čitati polazni materijal u zadatcima 1 – 46"] },
+          { id: "kronologija", naziv: "Kronologija", teme: ["Kako riješiti osam zadataka s nizovima"] },
+          { id: "zadatak-47", naziv: "Zadatak 47: produženi odgovor", teme: ["Kako osvojiti 12 bodova"] },
         ],
       },
     ],

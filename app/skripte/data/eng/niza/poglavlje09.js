@@ -1,7 +1,9 @@
 // Maturiraj.hr — Engleski niža razina · Poglavlje 9
 // Auto-generated JS modul — sadržaj identičan originalnom HTML fajlu
 "use client";
-import { useEffect, useRef } from "react";
+import { createElement, useEffect, useRef } from "react";
+import { pokreniSkriptu } from "../pokreniSkriptu";
+import { N_ISPITNI_FORMAT, VJEZBE_JS } from "../ispitneVjezbe";
 
 export default function ENG_NIZA_CH09({ onBack, onNext, onPrev, onNavigate }) {
   const navRef = useRef(null);
@@ -16,10 +18,7 @@ export default function ENG_NIZA_CH09({ onBack, onNext, onPrev, onNavigate }) {
       document.head.appendChild(s);
     }
 
-    const scriptEl = document.createElement("script");
-    scriptEl.id = "skripta-ch09-js";
-    scriptEl.textContent = CH09_JS;
-    document.body.appendChild(scriptEl);
+    const zaustavi = pokreniSkriptu("skripta-ch09-js", CH09_JS);
 
     function navInterceptor(e) {
       const el = e.target.closest('a[href], [onclick]');
@@ -49,17 +48,15 @@ export default function ENG_NIZA_CH09({ onBack, onNext, onPrev, onNavigate }) {
 
     return () => {
       document.removeEventListener('click', navInterceptor, true);
-      const el = document.getElementById("skripta-ch09-js");
-      if (el) el.remove();
+      zaustavi();
+      document.getElementById(styleId)?.remove();
     };
   }, []);
 
-  return (
-    <div
-      className="skripta-ch09-root"
-      dangerouslySetInnerHTML={{ __html: CH09_BODY }}
-    />
-  );
+  return createElement("div", {
+    className: "skripta-ch09-root",
+    dangerouslySetInnerHTML: { __html: CH09_BODY },
+  });
 }
 
 /* ─── CONTENT ─────────────────────────────────────────────── */
@@ -1042,13 +1039,13 @@ const CH09_BODY = `<div class="shell">
   <div class="sb-label">// Vještine</div>
   <div class="sb-item" onclick="closeMobDrawer();window.location='chapter08.html'"><span class="sb-dot"></span> 08 &middot; Vokabular — život</div>
   <div class="sb-item active" onclick="closeMobDrawer()"><span class="sb-dot"></span> 09 &middot; Čitanje s razumijevanjem</div>
-  <div class="sb-item" onclick="closeMobDrawer();window.location='chapter10.html'"><span class="sb-dot"></span> 10 &middot; Pisanje — kratki tekst</div>
+  <div class="sb-item" onclick="closeMobDrawer();window.location='chapter10.html'"><span class="sb-dot"></span> 10 &middot; Pisanje — poruka</div>
   <div class="sb-item" onclick="closeMobDrawer();window.location='chapter11.html'"><span class="sb-dot"></span> 11 &middot; Strategije slušanja</div>
   <div class="sb-item" onclick="closeMobDrawer();window.location='chapter12.html'"><span class="sb-dot"></span> 12 &middot; Višestruki izbor — taktika</div>
   <div class="sb-label">// Prošireno</div>
   <div class="sb-item" onclick="closeMobDrawer();window.location='chapter13.html'"><span class="sb-dot"></span> 13 &middot; Neupravni govor</div>
   <div class="sb-item" onclick="closeMobDrawer();window.location='chapter14.html'"><span class="sb-dot"></span> 14 &middot; Članovi: a / an / the</div>
-  <div class="sb-item" onclick="closeMobDrawer();window.location='chapter15.html'"><span class="sb-dot"></span> 15 &middot; Komparativ i tag pitanja</div>
+  <div class="sb-item" onclick="closeMobDrawer();window.location='chapter15.html'"><span class="sb-dot"></span> 15 &middot; Pridjevi i tag pitanja</div>
 </div>
 <nav class="sidebar">
   <div class="sb-brand">
@@ -1066,13 +1063,13 @@ const CH09_BODY = `<div class="shell">
   <div class="sb-label">// Vještine</div>
   <div class="sb-item" onclick="window.location='chapter08.html'" style="cursor:pointer"><span class="sb-dot"></span> 08 &middot; Vokabular — život</div>
   <div class="sb-item active"><span class="sb-dot"></span> 09 &middot; Čitanje s razumijevanjem</div>
-  <div class="sb-item" onclick="window.location='chapter10.html'" style="cursor:pointer"><span class="sb-dot"></span> 10 &middot; Pisanje — kratki tekst</div>
+  <div class="sb-item" onclick="window.location='chapter10.html'" style="cursor:pointer"><span class="sb-dot"></span> 10 &middot; Pisanje — poruka</div>
   <div class="sb-item" onclick="window.location='chapter11.html'" style="cursor:pointer"><span class="sb-dot"></span> 11 &middot; Strategije slušanja</div>
   <div class="sb-item" onclick="window.location='chapter12.html'" style="cursor:pointer"><span class="sb-dot"></span> 12 &middot; Višestruki izbor — taktika</div>
   <div class="sb-label">// Prošireno</div>
   <div class="sb-item" onclick="window.location='chapter13.html'" style="cursor:pointer"><span class="sb-dot"></span> 13 &middot; Neupravni govor</div>
   <div class="sb-item" onclick="window.location='chapter14.html'" style="cursor:pointer"><span class="sb-dot"></span> 14 &middot; Članovi: a / an / the</div>
-  <div class="sb-item" onclick="window.location='chapter15.html'" style="cursor:pointer"><span class="sb-dot"></span> 15 &middot; Komparativ i tag pitanja</div>
+  <div class="sb-item" onclick="window.location='chapter15.html'" style="cursor:pointer"><span class="sb-dot"></span> 15 &middot; Pridjevi i tag pitanja</div>
   <div class="sb-footer">09 / 15 &middot; maturiraj.hr</div>
 </nav>
 
@@ -1110,7 +1107,7 @@ const CH09_BODY = `<div class="shell">
       <div class="hero-meta">
         <span class="hero-badge hb-time">&#9201; ~35 min</span>
         <span class="hero-badge hb-level">ni&#382;a razina</span>
-        <span class="hero-badge hb-chapter">09 / 12</span>
+        <span class="hero-badge hb-chapter">09 / 15</span>
       </div>
       <p class="hero-sub">Strategije &middot; MCQ &middot; True/False &middot; Zna&#269;enje rije&#269;i &middot; Parafraziranje</p>
       <div class="progress-track"><div class="progress-bar" style="width:75%"></div></div>
@@ -1126,8 +1123,8 @@ const CH09_BODY = `<div class="shell">
 
     <div class="sec-label">// at a glance &mdash; tipovi zadataka</div>
     <div class="stat-grid">
-      <div class="stat-card"><div class="stat-icon lime">MCQ</div><div class="stat-name">Vi&#353;estruki izbor</div><div class="stat-desc">4 opcije &middot; odgovor uvijek u tekstu &middot; parafraziran</div></div>
-      <div class="stat-card"><div class="stat-icon sky">T/F</div><div class="stat-name">True / False</div><div class="stat-desc">Izjava to&#269;na ili neto&#269;na &middot; dokazuj re&#269;enicom iz teksta</div></div>
+      <div class="stat-card"><div class="stat-icon lime">MCQ</div><div class="stat-name">Vi&#353;estruki izbor</div><div class="stat-desc">Na ispitu 3 opcije · odgovor uvijek u tekstu · najčešće parafraziran</div></div>
+      <div class="stat-card"><div class="stat-icon sky">T/F</div><div class="stat-name">True / False</div><div class="stat-desc">Dodatna vježba (nije na ispitu) · dokazuj rečenicom iz teksta</div></div>
       <div class="stat-card"><div class="stat-icon violet">VOC</div><div class="stat-name">Zna&#269;enje rije&#269;i</div><div class="stat-desc">Kontekst odre&#273;uje zna&#269;enje &middot; ne rje&#269;nik!</div></div>
       <div class="stat-card"><div class="stat-icon amber">SIG</div><div class="stat-name">Signal words</div><div class="stat-desc">however &middot; therefore &middot; such as &middot; in contrast</div></div>
     </div>
@@ -1135,9 +1132,9 @@ const CH09_BODY = `<div class="shell">
     <div class="sec-label">// key concepts</div>
     <div class="concepts">
       <div class="concept-row"><div class="ck lime">Skim first</div><div class="cv">Prvo pro&#269;itaj PITANJA, zatim tekst &mdash; zna&#353; &#353;to tra&#382;i&#353; prije nego po&#269;ne&#353; &#269;itati</div></div>
-      <div class="concept-row"><div class="ck sky">Parafraziranje</div><div class="cv">Odgovori su UVIJEK parafrazirani &mdash; iste rije&#269;i kao u tekstu &rarr; zamka!</div></div>
+      <div class="concept-row"><div class="ck sky">Parafraziranje</div><div class="cv">Odgovori su najčešće parafrazirani — iste riječi kao u tekstu mogu biti zamka, provjeri smisao!</div></div>
       <div class="concept-row"><div class="ck violet">True/False dokaz</div><div class="cv">Za svaki T/F na&#273;i KONKRETNU re&#269;enicu u tekstu koja to dokazuje</div></div>
-      <div class="concept-row"><div class="ck amber">Kontekst &gt; rje&#269;nik</div><div class="cv">Zna&#269;enje nepoznate rije&#269;i &mdash; &#269;itaj okolne re&#269;enice, ne &mdash; prevoditi direktno</div></div>
+      <div class="concept-row"><div class="ck amber">Kontekst &gt; rje&#269;nik</div><div class="cv">Zna&#269;enje nepoznate rije&#269;i &mdash; &#269;itaj okolne re&#269;enice, ne prevodi doslovno</div></div>
       <div class="concept-row"><div class="ck red">Zamka</div><div class="cv">Distraktori koriste rije&#269;i iz teksta ali MIJENJAJU zna&#269;enje &mdash; uvijek provjeri kontekst</div></div>
     </div>
 
@@ -1184,7 +1181,7 @@ const CH09_BODY = `<div class="shell">
     </div>
     <div class="reveal-card" onclick="toggleReveal(this)" role="button" aria-expanded="false" tabindex="0">
       <div class="reveal-q"><span>True/False &mdash; kako sigurno odgovoriti?</span><span class="reveal-arrow">&#x25BC;</span></div>
-      <div class="reveal-ans">FALSE ako: tekst kaže suprotno ili ne kaže to uopće.<br>TRUE samo ako: tekst to eksplicitno potvrđuje.<br>&#x26A0; Zamka: izjava je <b>djelomično</b> točna → FALSE! Sve mora biti točno.</div>
+      <div class="reveal-ans">FALSE ako: tekst kaže suprotno.<br>TRUE samo ako: tekst to eksplicitno potvrđuje.<br>&#x26A0; Zamka: izjava je <b>djelomično</b> točna → FALSE! Sve mora biti točno.</div>
     </div>
 
     <div class="sec-label" style="margin-top:32px">// exam panic protocol</div>
@@ -1193,8 +1190,8 @@ const CH09_BODY = `<div class="shell">
       <div class="panic-body">
         <div class="panic-step"><div class="panic-num">1</div><div class="panic-text">Zaokru&#382;i klju&#269;nu rije&#269; iz pitanja i <b>scan</b> tekst za nju ili njezin sinonim</div></div>
         <div class="panic-step"><div class="panic-num">2</div><div class="panic-text">Pro&#269;itaj <b>cijeli odlomak</b> oko te rije&#269;i &mdash; ne samo jednu re&#269;enicu</div></div>
-        <div class="panic-step"><div class="panic-num">3</div><div class="panic-text"><b>Eliminiraj</b> odmah opcije koje sadr&#382;e rije&#269;i kojih nema u tekstu</div></div>
-        <div class="panic-step"><div class="panic-num">4</div><div class="panic-text">Izme&#273;u 2 preostale: koja je <b>to&#269;na parafaza</b> re&#269;enice iz teksta?</div></div>
+        <div class="panic-step"><div class="panic-num">3</div><div class="panic-text"><b>Eliminiraj opcije čije tvrdnje nemaju potvrdu u tekstu</b></div></div>
+        <div class="panic-step"><div class="panic-num">4</div><div class="panic-text">Izme&#273;u 2 preostale: koja je <b>to&#269;na parafraza</b> re&#269;enice iz teksta?</div></div>
         <div class="panic-step"><div class="panic-num">5</div><div class="panic-text">Nikad ne ostavljaj prazno &mdash; <b>educated guess</b> &gt; prazan odgovor</div></div>
       </div>
     </div>
@@ -1225,7 +1222,7 @@ const CH09_BODY = `<div class="shell">
         <div class="sc-num" style="background:var(--sky-dim);color:var(--sky)">2</div>
         <div class="sc-title">Skim za op&#263;u sliku (60 sekundi)</div>
       </div>
-      <div class="sc-body">Pro&#269;itaj: naslov, podnaslov, prvi red svakog odlomka, zadnji odlomak u cijelosti. Cilj: zna&#353; strukturu i temu teksta. Ne &#269;ita&#353; sve &mdash; samo &bdquo;skaci&#353;&rdquo;.</div>
+      <div class="sc-body">Pro&#269;itaj: naslov, podnaslov, prvi red svakog odlomka, zadnji odlomak u cijelosti. Cilj: zna&#353; strukturu i temu teksta. Ne &#269;ita&#353; sve &mdash; samo &bdquo;skačeš&rdquo;.</div>
       <div class="sc-tip">&#x2192; Nakon skimminga mo&#382;e&#353; odgovoriti na pitanja o glavnoj ideji i tonu.</div>
     </div>
 
@@ -1234,7 +1231,7 @@ const CH09_BODY = `<div class="shell">
         <div class="sc-num" style="background:var(--violet-dim);color:var(--violet)">3</div>
         <div class="sc-title">Scan za konkretne informacije</div>
       </div>
-      <div class="sc-body">Za svako pitanje: uzmi klju&#269;nu rije&#269; &rarr; scan tekst (o&#269;i skacu, ne &#269;ita&#353; sve) &rarr; na&#273;i tu rije&#269; ili njezin sinonim &rarr; pro&#269;itaj cijelu re&#269;enicu oko nje.</div>
+      <div class="sc-body">Za svako pitanje: uzmi klju&#269;nu rije&#269; &rarr; scan tekst (o&#269;i skaču, ne &#269;ita&#353; sve) &rarr; na&#273;i tu rije&#269; ili njezin sinonim &rarr; pro&#269;itaj cijelu re&#269;enicu oko nje.</div>
       <div class="sc-tip">→ Scan za signale: vlastita imena, <b>brojevi</b>, datumi, kurziv, masno tisak.<br>&#x1F4A1; Npr. pitanje pita "U kojoj godini...?" → traži broj. Pitanje pita "Tko je...?" → traži vlastito ime.</div>
     </div>
 
@@ -1243,8 +1240,8 @@ const CH09_BODY = `<div class="shell">
         <div class="sc-num" style="background:var(--amber-dim);color:var(--amber)">4</div>
         <div class="sc-title">Prepoznaj parafraziranje</div>
       </div>
-      <div class="sc-body">To&#269;an odgovor je <b>uvijek parafraziran</b> &mdash; iste ideje, razli&#269;ite rije&#269;i. Distraktor &#269;esto koristi <b>to&#269;no iste rije&#269;i</b> iz teksta ali mijenja smisao. Ako opcija izgleda "previ&#353;e lako" jer kopira tekst &rarr; vjerojatno je zamka.</div>
-      <div class="sc-tip">&#x2192; Vje&#382;ba: zamijeni svaku rije&#269;enicu sinonimom &mdash; to je parafraziranje.</div>
+      <div class="sc-body">Točan odgovor je najčešće parafraziran — iste ideje, različite riječi. Distraktor često koristi <b>to&#269;no iste rije&#269;i</b> iz teksta ali mijenja smisao. Ako opcija izgleda "previ&#353;e lako" jer kopira tekst &rarr; vjerojatno je zamka.</div>
+      <div class="sc-tip">&#x2192; Vje&#382;ba: zamijeni svaku riječ sinonimom &mdash; to je parafraziranje.</div>
     </div>
 
     <div class="strategy-card">
@@ -1348,12 +1345,12 @@ const CH09_BODY = `<div class="shell">
     <div class="radar">
       <div class="radar-hd">&#x1F4E1; matura radar &mdash; &#269;itanje na ispitu</div>
       <div class="radar-body">
-        <div class="radar-item"><div class="radar-badge rb-trap">ZAMKA 1</div><div class="radar-text"><b>Isto&#269;no iste rije&#269;i kao u tekstu &rarr; zamka</b><br>Distraktor &#269;esto kopira fraze iz teksta ali mijenja zna&#269;enje. Uvijek provjeri kontekst!</div></div>
-        <div class="radar-item"><div class="radar-badge rb-trap">ZAMKA 2</div><div class="radar-text"><b>Pretjerivanje (all, never, always, completely)</b><br>Tekst rje&#263;ko tvrdi apsolutno. "Many return" &ne; "All return". Eliminiraj apsolutne tvrdnje.</div></div>
-        <div class="radar-item"><div class="radar-badge rb-trap">ZAMKA 3</div><div class="radar-text"><b>Informacije koje tekst ne spominje</b><br>Distraktor mo&#382;e biti "logicki" to&#269;an ali nije u tekstu. Odgovor mora biti u tekstu!</div></div>
+        <div class="radar-item"><div class="radar-badge rb-trap">ZAMKA 1</div><div class="radar-text"><b>Potpuno iste riječi kao u tekstu &rarr; zamka</b><br>Distraktor &#269;esto kopira fraze iz teksta ali mijenja zna&#269;enje. Uvijek provjeri kontekst!</div></div>
+        <div class="radar-item"><div class="radar-badge rb-trap">ZAMKA 2</div><div class="radar-text"><b>Pretjerivanje (all, never, always, completely)</b><br>Tekst rijetko tvrdi apsolutno. "Many return" &ne; "All return". Eliminiraj apsolutne tvrdnje.</div></div>
+        <div class="radar-item"><div class="radar-badge rb-trap">ZAMKA 3</div><div class="radar-text"><b>Informacije koje tekst ne spominje</b><br>Distraktor mo&#382;e biti "logički" to&#269;an ali nije u tekstu. Odgovor mora biti u tekstu!</div></div>
         <div class="radar-item"><div class="radar-badge rb-trap">ZAMKA 4</div><div class="radar-text"><b>True/False &mdash; op&#263;e znanje vs tekst</b><br>Mo&#382;da ZNA&#353; da je ne&#353;to to&#269;no &mdash; ali ako tekst to ne ka&#382;e, odgovor je NOT GIVEN ili FALSE.</div></div>
         <div class="radar-item"><div class="radar-badge rb-trap">ZAMKA 5</div><div class="radar-text"><b>Kriva interpretacija konteksta rije&#269;i</b><br>"perspective" mo&#382;e biti "gledi&#353;te" ili "perspektiva/prilike" &mdash; kontekst odlu&#269;uje!</div></div>
-        <div class="radar-item"><div class="radar-badge rb-where">GDJE</div><div class="radar-text"><b>&#268;itanje:</b> MCQ &middot; True/False/Not Given &middot; Gap fill iz teksta &middot; Meaning of words<br><b>Najvaznije:</b> odgovor je UVIJEK u tekstu &mdash; nikad op&#263;e znanje!</div></div>
+        <div class="radar-item"><div class="radar-badge rb-where">GDJE</div><div class="radar-text"><b>Na ispitu: povezivanje (5) · višestruki izbor s 3 odgovora (5 + 5) · umetanje dijelova rečenica (5) · dopunjavanje teksta (5 + 5)</b><br><b>Najvažnije:</b> odgovor je UVIJEK u tekstu &mdash; nikad op&#263;e znanje!</div></div>
       </div>
     </div>
 
@@ -1365,7 +1362,7 @@ const CH09_BODY = `<div class="shell">
       <div class="sv-q"><div class="sv-sent">Koji je prvi korak pri rje&#353;avanju zadatka &#269;itanja s razumijevanjem?</div><div class="sv-opts"><div class="sv-opt" onclick="sdAns(this,'s1',false,'Pro&#269;itaj pitanja PRVO')">Pro&#269;itaj tekst odmah</div><div class="sv-opt" onclick="sdAns(this,'s1',true,'Pro&#269;itaj pitanja PRVO')">Pro&#269;itaj pitanja PRVO</div><div class="sv-opt" onclick="sdAns(this,'s1',false,'Pro&#269;itaj pitanja PRVO')">Prevedite nepoznate rije&#269;i</div></div><div class="sv-fb" id="s1fb"></div></div>
       <div class="sv-q"><div class="sv-sent">Opcija MCQ koristi to&#269;no iste rije&#269;i kao tekst. To zna&#269;i da je ta opcija...</div><div class="sv-opts"><div class="sv-opt" onclick="sdAns(this,'s2',false,'...vjerojatno ZAMKA')">...sigurno to&#269;na</div><div class="sv-opt" onclick="sdAns(this,'s2',true,'...vjerojatno ZAMKA')">...vjerojatno zamka</div><div class="sv-opt" onclick="sdAns(this,'s2',false,'...vjerojatno ZAMKA')">...sigurno neto&#269;na</div></div><div class="sv-fb" id="s2fb"></div></div>
       <div class="sv-q"><div class="sv-sent">True/False: izjava je &bdquo;op&#263;enito istinita&rdquo; ali tekst je ne spominje. Odgovor je...</div><div class="sv-opts"><div class="sv-opt" onclick="sdAns(this,'s3',false,'NOT GIVEN (ili FALSE)')">TRUE</div><div class="sv-opt" onclick="sdAns(this,'s3',true,'NOT GIVEN (ili FALSE)')">NOT GIVEN</div><div class="sv-opt" onclick="sdAns(this,'s3',false,'NOT GIVEN (ili FALSE)')">FALSE</div></div><div class="sv-fb" id="s3fb"></div></div>
-      <div class="sv-q"><div class="sv-sent">Opcija MCQ sadr&#382;i rije&#269; &bdquo;always&rdquo; ali tekst ka&#382;e &bdquo;often&rdquo;. Ova opcija je...</div><div class="sv-opts"><div class="sv-opt" onclick="sdAns(this,'s4',true,'...zamka (pretjerivanje)')">...zamka (pretjerivanje)</div><div class="sv-opt" onclick="sdAns(this,'s4',false,'...zamka (pretjerivanje)')">...to&#269;na (sinonim)</div><div class="sv-opt" onclick="sdAns(this,'s4',false,'...zamka (pretjerivanje)')">...prihvatljiva parafaza</div></div><div class="sv-fb" id="s4fb"></div></div>
+      <div class="sv-q"><div class="sv-sent">Opcija MCQ sadr&#382;i rije&#269; &bdquo;always&rdquo; ali tekst ka&#382;e &bdquo;often&rdquo;. Ova opcija je...</div><div class="sv-opts"><div class="sv-opt" onclick="sdAns(this,'s4',true,'...zamka (pretjerivanje)')">...zamka (pretjerivanje)</div><div class="sv-opt" onclick="sdAns(this,'s4',false,'...zamka (pretjerivanje)')">...to&#269;na (sinonim)</div><div class="sv-opt" onclick="sdAns(this,'s4',false,'...zamka (pretjerivanje)')">...prihvatljiva parafraza</div></div><div class="sv-fb" id="s4fb"></div></div>
       <div class="sv-q"><div class="sv-sent">Kako otkriti zna&#269;enje nepoznate rije&#269;i u tekstu?</div><div class="sv-opts"><div class="sv-opt" onclick="sdAns(this,'s5',false,'Kontekst: re&#269;enice oko rije&#269;i')">Prijevod rije&#269;i</div><div class="sv-opt" onclick="sdAns(this,'s5',false,'Kontekst: re&#269;enice oko rije&#269;i')">Poga&#273;anje</div><div class="sv-opt" onclick="sdAns(this,'s5',true,'Kontekst: re&#269;enice oko rije&#269;i')">Kontekst oko rije&#269;i</div></div><div class="sv-fb" id="s5fb"></div></div>
     </div>
     <div class="sv-score" id="sv-score-box"><div class="sv-score-num" id="sv-score-num">0/5</div><div class="sv-score-lbl" id="sv-score-lbl"></div></div>
@@ -1378,6 +1375,7 @@ const CH09_BODY = `<div class="shell">
 
   <!-- ══ LAYER 2 — PRACTICE ══ -->
   <div class="layer" id="l2">
+    ${N_ISPITNI_FORMAT}
 
     <div class="quiz-intro"><strong>// reading practice</strong> &middot; Pro&#269;itaj tekst, zatim odgovori na 8 pitanja. Cilj: <strong>6/8</strong> ili bolje.</div>
     <div class="kbd-hint">&#x2328;&#xFE0F; Tipke <span class="kbd">1</span><span class="kbd">2</span><span class="kbd">3</span><span class="kbd">4</span> biraju MCQ opciju &middot; <span class="kbd">T</span> = True &middot; <span class="kbd">F</span> = False</div>
@@ -1386,7 +1384,7 @@ const CH09_BODY = `<div class="shell">
       <span class="callout-icon">&#x1F4A1;</span>
       <div class="callout-body">
         <div class="callout-title">Strategija prije &#269;itanja</div>
-        <div class="callout-text">Pro&#269;itaj pitanja ispod PRIJE nego &#269;ita&#353; tekst. Zatim &#269;itaj tekst s ciljem da na&#273;e&#353; odgovore. Istaknute rije&#269;i u tekstu pomazu orijentaciji.</div>
+        <div class="callout-text">Pro&#269;itaj pitanja ispod PRIJE nego &#269;ita&#353; tekst. Zatim &#269;itaj tekst s ciljem da na&#273;e&#353; odgovore. Istaknute rije&#269;i u tekstu pomažu u orijentaciji.</div>
       </div>
     </div>
 
@@ -1512,8 +1510,8 @@ const CH09_BODY = `<div class="shell">
 
     <!-- DRUGI TEKST + GAP FILL -->
     <hr class="divider">
-    <div class="sec-label">// task B &mdash; gap fill iz teksta</div>
-    <p class="prose" style="margin-bottom:8px">Pro&#269;itaj kra&#269;i tekst, zatim popuni praznine to&#269;nom rije&#269;ju ili frazom direktno iz teksta. Pi&#353;i to&#269;no onako kako je napisano.</p>
+    <div class="sec-label">// dodatna vježba — dopunjavanje riječima iz teksta</div>
+    <p class="prose" style="margin-bottom:8px">Pro&#269;itaj kraći tekst, zatim popuni praznine to&#269;nom rije&#269;ju ili frazom direktno iz teksta. Pi&#353;i to&#269;no onako kako je napisano.</p>
 
     <div class="callout callout-tip" style="margin-bottom:14px">
       <span class="callout-icon">&#x1F4A1;</span>
@@ -1545,7 +1543,7 @@ const CH09_BODY = `<div class="shell">
       <div class="fitb-item" id="gf1">
         <div class="fitb-sent">1. Social media has become an important part of _______ for millions of people worldwide.</div>
         <div style="display:flex;align-items:center;gap:8px;margin-top:8px">
-          <input class="fitb" id="gfi1" placeholder="everyday life" type="text"
+          <input class="fitb" id="gfi1" placeholder="tvoj odgovor" type="text"
             onkeydown="if(event.key==='Enter')checkGF('gf1','gfi1','everyday life')"
             autocomplete="off" autocorrect="off" spellcheck="false">
           <button class="fitb-btn" onclick="checkGF('gf1','gfi1','everyday life')">Provjeri</button>
@@ -1556,7 +1554,7 @@ const CH09_BODY = `<div class="shell">
       <div class="fitb-item" id="gf2">
         <div class="fitb-sent">2. Experts are worried about the _______ of heavy social media use on mental health.</div>
         <div style="display:flex;align-items:center;gap:8px;margin-top:8px">
-          <input class="fitb" id="gfi2" placeholder="impact" type="text"
+          <input class="fitb" id="gfi2" placeholder="tvoj odgovor" type="text"
             onkeydown="if(event.key==='Enter')checkGF('gf2','gfi2','impact')"
             autocomplete="off" autocorrect="off" spellcheck="false">
           <button class="fitb-btn" onclick="checkGF('gf2','gfi2','impact')">Provjeri</button>
@@ -1567,7 +1565,7 @@ const CH09_BODY = `<div class="shell">
       <div class="fitb-item" id="gf3">
         <div class="fitb-sent">3. People who use social media heavily may experience feelings of loneliness and _______.</div>
         <div style="display:flex;align-items:center;gap:8px;margin-top:8px">
-          <input class="fitb" id="gfi3" placeholder="anxiety" type="text"
+          <input class="fitb" id="gfi3" placeholder="tvoj odgovor" type="text"
             onkeydown="if(event.key==='Enter')checkGF('gf3','gfi3','anxiety')"
             autocomplete="off" autocorrect="off" spellcheck="false">
           <button class="fitb-btn" onclick="checkGF('gf3','gfi3','anxiety')">Provjeri</button>
@@ -1578,7 +1576,7 @@ const CH09_BODY = `<div class="shell">
       <div class="fitb-item" id="gf4">
         <div class="fitb-sent">4. Many users compare themselves to _______ images that others post online.</div>
         <div style="display:flex;align-items:center;gap:8px;margin-top:8px">
-          <input class="fitb" id="gfi4" placeholder="idealized" type="text"
+          <input class="fitb" id="gfi4" placeholder="tvoj odgovor" type="text"
             onkeydown="if(event.key==='Enter')checkGF('gf4','gfi4','idealized')"
             autocomplete="off" autocorrect="off" spellcheck="false">
           <button class="fitb-btn" onclick="checkGF('gf4','gfi4','idealized')">Provjeri</button>
@@ -1589,7 +1587,7 @@ const CH09_BODY = `<div class="shell">
       <div class="fitb-item" id="gf5">
         <div class="fitb-sent">5. Social media can also provide a sense of community and _______ for isolated people.</div>
         <div style="display:flex;align-items:center;gap:8px;margin-top:8px">
-          <input class="fitb" id="gfi5" placeholder="support" type="text"
+          <input class="fitb" id="gfi5" placeholder="tvoj odgovor" type="text"
             onkeydown="if(event.key==='Enter')checkGF('gf5','gfi5','support')"
             autocomplete="off" autocorrect="off" spellcheck="false">
           <button class="fitb-btn" onclick="checkGF('gf5','gfi5','support')">Provjeri</button>
@@ -1600,7 +1598,7 @@ const CH09_BODY = `<div class="shell">
       <div class="fitb-item" id="gf6">
         <div class="fitb-sent">6. Some platforms introduce features designed to _______, such as screen time reminders.</div>
         <div style="display:flex;align-items:center;gap:8px;margin-top:8px">
-          <input class="fitb" id="gfi6" placeholder="promote wellbeing" type="text"
+          <input class="fitb" id="gfi6" placeholder="tvoj odgovor" type="text"
             onkeydown="if(event.key==='Enter')checkGF('gf6','gfi6','promote wellbeing')"
             autocomplete="off" autocorrect="off" spellcheck="false">
           <button class="fitb-btn" onclick="checkGF('gf6','gfi6','promote wellbeing')">Provjeri</button>
@@ -1625,7 +1623,7 @@ const CH09_BODY = `<div class="shell">
       <span class="callout-icon">&#x1F4A1;</span>
       <div class="callout-body">
         <div class="callout-title">Strategija prije &#269;itanja</div>
-        <div class="callout-text">Pro&#269;itaj pitanja ispod PRIJE nego &#269;ita&#353; tekst. Zatim &#269;itaj tekst s ciljem da na&#273;e&#353; odgovore. Istaknute rije&#269;i pomazu orijentaciji.</div>
+        <div class="callout-text">Pro&#269;itaj pitanja ispod PRIJE nego &#269;ita&#353; tekst. Zatim &#269;itaj tekst s ciljem da na&#273;e&#353; odgovore. Istaknute rije&#269;i pomažu u orijentaciji.</div>
       </div>
     </div>
 
@@ -1866,8 +1864,8 @@ const CH09_BODY = `<div class="shell">
     <!-- CHECKPOINT -->
     <hr class="divider">
     <div class="sec-label">// checkpoint</div>
-    <div class="reveal-card" onclick="toggleReveal(this)" role="button" aria-expanded="false" tabindex="0"><div class="reveal-q"><span>Za&#353;to to&#269;an MCQ odgovor nije kopija teksta?</span><span class="reveal-arrow">&#x25BC;</span></div><div class="reveal-ans">Jer autori ispita namjerno <b>parafraziraju</b> (iskazuju iste ideje razli&#269;itim rije&#269;ima) da testiraju razumijevanje, a ne samo prepoznavanje. Opcija s to&#269;no istim rije&#269;ima &#269;esto je distraktor koji mijenja smisao. Uvijek trai: isti smisao, razli&#269;ite rije&#269;i.</div></div>
-    <div class="reveal-card" onclick="toggleReveal(this)" role="button" aria-expanded="false" tabindex="0"><div class="reveal-q"><span>Opcija MCQ sadr&#382;i &bdquo;all students&rdquo; a tekst ka&#382;e &bdquo;most students&rdquo;. &#352;to to zna&#269;i?</span><span class="reveal-arrow">&#x25BC;</span></div><div class="reveal-ans"><b>Zamka pretjerivanja</b> &mdash; opcija je neto&#269;na. Tekst ka&#382;e "most" (ve&#263;ina), a "all" (svi) je ja&#269;a tvrdnja. Kvantificatori su klju&#269;ni: most &ne; all &ne; some &ne; many. Uvijek provjeri ovaj detalj!</div></div>
+    <div class="reveal-card" onclick="toggleReveal(this)" role="button" aria-expanded="false" tabindex="0"><div class="reveal-q"><span>Za&#353;to to&#269;an MCQ odgovor nije kopija teksta?</span><span class="reveal-arrow">&#x25BC;</span></div><div class="reveal-ans">Jer autori ispita namjerno <b>parafraziraju</b> (iskazuju iste ideje razli&#269;itim rije&#269;ima) da testiraju razumijevanje, a ne samo prepoznavanje. Opcija s to&#269;no istim rije&#269;ima &#269;esto je distraktor koji mijenja smisao. Uvijek traži: isti smisao, razli&#269;ite rije&#269;i.</div></div>
+    <div class="reveal-card" onclick="toggleReveal(this)" role="button" aria-expanded="false" tabindex="0"><div class="reveal-q"><span>Opcija MCQ sadr&#382;i &bdquo;all students&rdquo; a tekst ka&#382;e &bdquo;most students&rdquo;. &#352;to to zna&#269;i?</span><span class="reveal-arrow">&#x25BC;</span></div><div class="reveal-ans"><b>Zamka pretjerivanja</b> &mdash; opcija je neto&#269;na. Tekst ka&#382;e "most" (ve&#263;ina), a "all" (svi) je ja&#269;a tvrdnja. Kvantifikatori su klju&#269;ni: most &ne; all &ne; some &ne; many. Uvijek provjeri ovaj detalj!</div></div>
     <div class="reveal-card" onclick="toggleReveal(this)" role="button" aria-expanded="false" tabindex="0"><div class="reveal-q"><span>Kako odgovoriti na pitanje o zna&#269;enju rije&#269;i?</span><span class="reveal-arrow">&#x25BC;</span></div><div class="reveal-ans">1. Pro&#269;itaj <b>dvije re&#269;enice</b> oko te rije&#269;i<br>2. Odredi: je li to pozitivna ili negativna rije&#269;?<br>3. Koji dio govora (imenica, glagol, pridjev)?<br>4. Usporedi opcije &mdash; eliminiraj pogre&#353;an dio govora i krivi ton<br>5. Provjeri: uklopi opciju u re&#269;enicu &mdash; ima li smisla?</div></div>
     <div class="reveal-card" onclick="toggleReveal(this)" role="button" aria-expanded="false" tabindex="0"><div class="reveal-q"><span>Veza s ch08: kako vokabular poma&#382;e pri &#269;itanju?</span><span class="reveal-arrow">&#x25BC;</span></div><div class="reveal-ans">Kolokacije iz ch08 pojavljuju se u &#269;itala&#269;kim tekstovima: <em>make a living, brain drain, raise awareness, career prospects, push/pull factors</em>. Poznavanje kolokacija ubrzava razumijevanje i poma&#382;e pri prepoznavanju parafraziranih odgovora. Vokabular i &#269;itanje su neodvojivi!</div></div>
     <div class="reveal-card" onclick="toggleReveal(this)" role="button" aria-expanded="false" tabindex="0"><div class="reveal-q"><span>Veza s ch10: kako &#269;itanje poma&#382;e pisanju?</span><span class="reveal-arrow">&#x25BC;</span></div><div class="reveal-ans">&#268;itanje dobrih tekstova u&#269;i te: strukturu odlomka, signal words (however, therefore, in addition), akademski registar, kako parafrazirati. Signal words iz ch09 su strukturni elementi koje &#263;e&#353; koristiti u pisanom tekstu u ch10 &mdash; vje&#353;tine se nadopunjuju.</div></div>
@@ -1984,8 +1982,17 @@ const CH09_BODY = `<div class="shell">
   </div>
 </div>
 
+`;
 
-<script>
+const CH09_JS = `${VJEZBE_JS}
+// Ujednacava odgovor: tipografski apostrof, razmaci, zavrsna interpunkcija i stegnuti oblici.
+function normAns(s){
+  s=String(s).toLowerCase().replace(/[\\u2018\\u2019\\u02bc]/g,"'").replace(/\\s+/g,' ').trim();
+  if(s===''||/^[-\\u2013\\u2014]$/.test(s))return '\\u2014';
+  s=s.replace(/[.!?]+$/,'').trim();
+  return s.replace(/\\bcan't\\b/g,'cannot').replace(/\\bcan not\\b/g,'cannot').replace(/\\bwon't\\b/g,'will not').replace(/n't\\b/g,' not').replace(/'ll\\b/g,' will').replace(/\\bi'm\\b/g,'i am');
+}
+function isAns(val,answer){return String(answer).split('|').some(function(a){return normAns(a)===normAns(val);});}
 function trackAnswer(chKey, ok){
   try{
     var wa=JSON.parse(localStorage.getItem('maturix_weak')||'{}');
@@ -2008,7 +2015,7 @@ function switchTab(i){
 // READING COMPREHENSION QUIZ
 var rqAnswered={},rqCorrect=0,rqTotal=8;
 var RQE={
-  r1:{c:"✓ Točno. Odgovor je u prvom odlomku: 'over 40% of Croatian youth are considering emigrating'. Točna parafaza pitanja.",w:"✗ Netočno. Pažljivo čitaj — pita za 'considering emigrating', ne za 'already left'. Odgovor: B."},
+  r1:{c:"✓ Točno. Odgovor je u prvom odlomku: 'over 40% of Croatian youth are considering emigrating'. Točna parafraza pitanja.",w:"✗ Netočno. Pažljivo čitaj — pita za 'considering emigrating', ne za 'already left'. Odgovor: B."},
   r2:{c:"✓ Točno. 'push factors' su razlozi odlaska: nizak prihod, nedostatak perspektive. Tekst eksplicitno navodi 'push factors such as low wages'.",w:"✗ Netočno. 'Push factors' = ono što tjera ljude da odu (negative strane matične zemlje). Odgovor: C."},
   r3:{c:"✓ Točno. Treći odlomak: 'Many return after gaining experience abroad' — vraćaju se s iskustvom.",w:"✗ Netočno. Tekst kaže da se mnogi vraćaju NAKON što steknu iskustvo, ne odmah. Odgovor: A."},
   r4:{c:"✓ Točno. Tekst opisuje 'brain drain' kao trend koji 'raises serious concerns' o razvoju — odlazak mladih kadrova iz zemlje. Kontekst jednoznačno ukazuje na B.",w:"✗ Netočno. 'Brain drain' = trend odlaska mladih, obrazovanih ljudi iz matične zemlje koji uzrokuje ozbiljne brige za razvoj. Odgovor: B."},
@@ -2078,7 +2085,7 @@ function sdAns(el,id,isCorrect,correctForm){
     var box=document.getElementById('sv-score-box');
     if(box){
       document.getElementById('sv-score-num').textContent=sdCorrect+'/'+sdTotal;
-      document.getElementById('sv-score-lbl').textContent=sdCorrect===5?'Savršen! Strategije su ti jasne. 🎉':sdCorrect>=4?'Odlično!':sdCorrect>=3?'Dobro — ponovi strategije.':'Vrati se na Learn tab.';
+      document.getElementById('sv-score-lbl').textContent=sdCorrect===5?'Savršeno! Strategije su ti jasne. 🎉':sdCorrect>=4?'Odlično!':sdCorrect>=3?'Dobro — ponovi strategije.':'Vrati se na Learn tab.';
       box.classList.add('show');
     }
   }
@@ -2144,298 +2151,7 @@ var gfAnswered={}, gfCorrect=0, gfTotal=6;
 function checkGF(blockId, inputId, correct){
   if(gfAnswered[blockId])return;
   var val=document.getElementById(inputId).value.trim().toLowerCase();
-  var ok=(val===correct.toLowerCase()||val===correct.toLowerCase().replace(' ',''));
-  gfAnswered[blockId]=ok;
-  if(ok)gfCorrect++;
-  document.getElementById(inputId).disabled=true;
-  var fb=document.getElementById(blockId+'fb');
-  if(ok){
-    fb.className='fitb-fb ok';
-    fb.innerHTML='&#x2713; To&#269;no!';
-    document.getElementById(inputId).style.borderColor='var(--green)';
-  } else {
-    fb.className='fitb-fb no';
-    fb.innerHTML='&#x2717; To&#269;an odgovor: <b>'+correct+'</b>';
-    document.getElementById(inputId).style.borderColor='var(--red)';
-  }
-  if(Object.keys(gfAnswered).length===gfTotal){
-    var box=document.getElementById('gf-score');
-    document.getElementById('gf-score-num').textContent=gfCorrect+'/'+gfTotal;
-    document.getElementById('gf-score-lbl').textContent=
-      gfCorrect===gfTotal?'Savr&#353;eno! Gap fill svladan. &#x1F389;':
-      gfCorrect>=5?'Odli&#269;no!':
-      gfCorrect>=4?'Dobro &mdash; ponovi strategiju gap filla.':
-      'Vrati se na tekst i pro&#269;itaj pa&#382;ljivo.';
-    box.style.display='block';
-  }
-}
-function resetGF(){
-  gfAnswered={};gfCorrect=0;
-  ['gf1','gf2','gf3','gf4','gf5','gf6'].forEach(function(id){
-    var inp=document.getElementById('gfi'+id.slice(-1));
-    if(inp){inp.value='';inp.disabled=false;inp.style.borderColor='';}
-    var fb=document.getElementById(id+'fb');
-    if(fb){fb.className='fitb-fb';fb.innerHTML='';}
-    delete gfAnswered[id];
-  });
-  gfCorrect=0;
-  document.getElementById('gf-score').style.display='none';
-}
-
-loadProgress();
-(function(){var d=document.getElementById('mobDrawer');if(d)d.addEventListener('click',function(e){if(e.target===d)closeMobDrawer();});})();
-
-
-// READING QUIZ — TEKST 3 (AI and Education)
-var sqAnswered={},sqCorrect=0,sqTotal=8;
-var SQE={
-  s1:{c:"✓ Točno. Tekst kaže 'AI systems can analyse a student's performance and adjust the difficulty of tasks accordingly' — prilagodba prema individualnim potrebama.",w:"✗ Netočno. AI ne zamjenjuje nastavnike, ne tretira sve jednako i ne smanjuje vrijeme učenja. Odgovor je C — prilagođava težinu zadataka svakom učeniku."},
-  s2:{c:"✓ Točno. 'Beneficial' znači pozitivan, koristan — kontekst pokazuje da kritičari sumnjaju u pozitivne učinke AI-ja.",w:"✗ Netočno. 'Beneficial' je pozitivna riječ — znači 'koristan, s pozitivnim učincima'. Pročitaj kontekst: 'not entirely beneficial' = nije u potpunosti korisno."},
-  s3:{c:"✓ Točno. Tekst kaže 'Critics argue that an over-reliance on technology could reduce the importance of human interaction' — parafrazirana opcija B.",w:"✗ Netočno. Kritičari ne zahtijevaju potpunu zamjenu nastavnika niti tvrde da je AI preskup. Odgovor B točno parafrazira 'over-reliance on technology could reduce the importance of human interaction'."},
-  s4:{c:"✓ Točno. Zadnji odlomak kaže 'use AI as a tool to support teachers rather than to replace them' — AI kao pomoć, ne zamjena.",w:"✗ Netočno. Zadnji odlomak je optimistični zaključak: AI i nastavnici mogu zajedno učinkovito raditi. Odgovor C točno parafrazira glavnu poruku."},
-  s5:{c:"✓ Točno. Tekst eksplicitno kaže 'AI systems collect large amounts of information about students' — TRUE.",w:"✗ Netočno. Tekst jasno navodi 'AI systems collect large amounts of information about students'. Ova izjava je TRUE."},
-  s6:{c:"✓ Točno. Tekst kaže 'Unlike traditional teaching methods, which treat all students the same' — dakle TRADICIONALNE metode tretiraju sve jednako, ne različito. FALSE.",w:"✗ Netočno. Pažljivo čitaj! Tekst kaže 'traditional teaching methods, which treat ALL STUDENTS THE SAME' — znači tretiraju sve jednako. Izjava je FALSE."},
-  s7:{c:"✓ Točno. Tekst kaže 'most education experts believe that AI and teachers can work together' — dakle VEĆINA je za AI, ne svi su protiv. FALSE.",w:"✗ Netočno. Tekst kaže 'most education experts believe that AI and teachers can work together effectively' — dakle stručnjaci su uglavnom ZA AI. Izjava je FALSE."},
-  s8:{c:"✓ Točno. 'Analyse performance and adjust difficulty accordingly' = 'look at how well doing and change the level to match' — isti smisao, različite riječi. Klasično parafraziranje.",w:"✗ Netočno. Odgovor C točno parafrazira: 'analyse performance' = 'look at how well a student is doing'; 'adjust difficulty' = 'change the level of difficulty'. Opcije A, B i D mijenjaju smisao."}
-};
-
-function sqAns(el,qid,ok){
-  if(sqAnswered[qid]!==undefined)return;
-  sqAnswered[qid]=ok;if(ok)sqCorrect++;trackAnswer('ch09',ok);
-  var opts=el.closest('.rq-opts')||el.closest('.tf-opts');
-  if(opts)opts.querySelectorAll('.rq-opt,.tf-btn').forEach(function(o){o.classList.add('disabled')});
-  el.classList.add(ok?'correct':'wrong');
-  if(!ok){
-    var parent=el.closest('.rq-opts')||el.closest('.tf-opts');
-    if(parent)parent.querySelectorAll('.rq-opt,.tf-btn').forEach(function(o){
-      if(o.getAttribute('onclick')&&o.getAttribute('onclick').indexOf(',true)')>-1)o.classList.add('correct');
-    });
-  }
-  var expl=document.getElementById(qid+'e');
-  if(expl){expl.innerHTML='<div class="'+(ok?'expl-ok':'expl-no')+'">'+SQE[qid][ok?'c':'w']+'</div>';expl.classList.add('show');}
-  if(Object.keys(sqAnswered).length===sqTotal){
-    document.getElementById('sq-num').textContent=sqCorrect+'/'+sqTotal;
-    document.getElementById('sq-lbl').textContent=
-      sqCorrect===sqTotal?'Savršeno! Sve strategije u akciji. 🎉':
-      sqCorrect>=7?'Odlično! Čitanje s razumijevanjem svladano. 💪':
-      sqCorrect>=5?'Dobro. Ponovi strategije parafraziranja i T/F dokaza.':
-      'Vrati se na Learn tab — ponovi strategije čitanja.';
-    var sq=document.getElementById('sq-score');if(sq){sq.style.display='block';}
-  }
-}
-
-function retrySQ(){
-  sqAnswered={};sqCorrect=0;
-  ['s1','s2','s3','s4','s5','s6','s7','s8'].forEach(function(qid){
-    document.querySelectorAll('[onclick*="sqAns(this,\\''+qid+'\\'"]').forEach(function(o){
-      o.classList.remove('correct','wrong','disabled');
-    });
-    var e=document.getElementById(qid+'e');if(e){e.innerHTML='';e.classList.remove('show');}
-  });
-  var sq=document.getElementById('sq-score');if(sq){sq.style.display='none';}
-}
-
-
-// READING QUIZ — TEKST 4 (Healthy Habits)
-var tqAnswered={},tqCorrect=0,tqTotal=6;
-var TQE={
-  t1:{c:"✓ Točno. Tekst kaže 'small, everyday habits can have a significant impact' i 'gradual improvements are far more effective' — parafrazira opcija C.",w:"✗ Netočno. Tekst NIJE rekao da treba dramatičnih promjena — upravo suprotno: 'it is not necessary to make dramatic changes'. Odgovor C točno parafrazira prvu rečenicu."},
-  t2:{c:"✓ Točno. Tekst direktno navodi: 'adults should aim for at least 150 minutes of moderate exercise per week' — WHO preporuka.",w:"✗ Netočno. Točan broj je 150 minuta UMJERENE aktivnosti tjedno — prema WHO. Ne 100, ne 200, ne 30 dnevno. Odgovor B je direktna informacija iz teksta."},
-  t3:{c:"✓ Točno. 'Sustainable' u kontekstu 'gradual improvements are more sustainable' znači 'može se nastaviti dugoročno'. Zamka D (okoliš) je uobičajeno značenje, ali ovdje je kontekst zdravlja.",w:"✗ Netočno. 'Sustainable' ovdje znači 'može se nastaviti dugo' — kontekst je zdravstvene navike koje se mogu odr&#382;ati. Veza s okolišem je uobičajeno, ali pogre&#353;no ovdje. Odgovor C."},
-  t4:{c:"✓ Točno. Tekst kaže 'This does not have to mean going to the gym' i navodi hodanje, bicikliranje, plivanje kao alternative. FALSE.",w:"✗ Netočno. Tekst EKSPLICITNO kaže 'This does not have to mean going to the gym' — vežba može biti hodanje, bicikliranje ili plivanje. Ova izjava je FALSE."},
-  t5:{c:"✓ Točno. Tekst kaže da nutricionisti preporučuju 'eating a variety of foods rather than following restrictive diets' — znači NISU za restriktivne dijete. FALSE.",w:"✗ Netočno. Tekst kaže SUPROTNO: nutricionisti preporučuju raznovrsnu prehranu 'rather than following restrictive diets'. Restriktivne dijete su opisane kao 'difficult to sustain'. Izjava je FALSE."},
-  t6:{c:"✓ Točno. 'Absence of illness' = 'lack of disease' · 'physical, mental, and social wellbeing' = 'body, mind, relationships' — klasično parafraziranje s tri sinonima.",w:"✗ Netočno. Odgovor C točno parafrazira sve tri komponente: fizička (body), mentalna (mind) i socijalna (relationships) dobrobit. A je djelomično točno ali izostavlja mentalno i socijalno."}
-};
-function tqAns(el,qid,ok){
-  if(tqAnswered[qid]!==undefined)return;
-  tqAnswered[qid]=ok;if(ok)tqCorrect++;
-  trackAnswer('ch09',ok);
-  var opts=el.closest('.rq-opts')||el.closest('.tf-opts');
-  if(opts)opts.querySelectorAll('.rq-opt,.tf-btn').forEach(function(o){o.classList.add('disabled')});
-  el.classList.add(ok?'correct':'wrong');
-  if(!ok){var p=el.closest('.rq-opts')||el.closest('.tf-opts');if(p)p.querySelectorAll('.rq-opt,.tf-btn').forEach(function(o){if(o.getAttribute('onclick')&&o.getAttribute('onclick').indexOf(',true)')>-1)o.classList.add('correct');});}
-  var expl=document.getElementById(qid+'e');
-  if(expl){expl.innerHTML='<div class="'+(ok?'expl-ok':'expl-no')+'">'+TQE[qid][ok?'c':'w']+'</div>';expl.classList.add('show');}
-  if(Object.keys(tqAnswered).length===tqTotal){
-    document.getElementById('tq-num').textContent=tqCorrect+'/'+tqTotal;
-    document.getElementById('tq-lbl').textContent=
-      tqCorrect===tqTotal?'Savr\\u0161eno! \\U0001f389':
-      tqCorrect>=5?'Odli\\u010dno! Jo\\u0161 malo na parafraziranju.':
-      tqCorrect>=4?'Dobro. Ponovi strategije za T/F i zna\\u010denje rije\\u010di.':
-      'Vrati se na Learn tab \\u2014 ponovi strategije \\u010ditanja.';
-    var s=document.getElementById('tq-score');if(s){s.style.display='block';}
-  }
-}
-function retryTQ(){
-  tqAnswered={};tqCorrect=0;
-  ['t1','t2','t3','t4','t5','t6'].forEach(function(qid){
-    document.querySelectorAll('[onclick*="tqAns(this,\\''+qid+'\\'"]').forEach(function(o){o.classList.remove('correct','wrong','disabled');});
-    var e=document.getElementById(qid+'e');if(e){e.innerHTML='';e.classList.remove('show');}
-  });
-  var s=document.getElementById('tq-score');if(s){s.style.display='none';}
-}
-
-</script>`;
-
-const CH09_JS = `function trackAnswer(chKey, ok){
-  try{
-    var wa=JSON.parse(localStorage.getItem('maturix_weak')||'{}');
-    if(!wa[chKey]) wa[chKey]={w:0,t:0};
-    wa[chKey].t++;
-    if(!ok) wa[chKey].w++;
-    localStorage.setItem('maturix_weak',JSON.stringify(wa));
-  }catch(e){}
-}
-
-var tabDone=[false,false,false];
-function switchTab(i){
-  tabDone[i]=true;saveProgress();
-  document.querySelectorAll('.tab').forEach(function(t,j){t.classList.toggle('active',j===i)});
-  document.querySelectorAll('.layer').forEach(function(l,j){l.classList.toggle('active',j===i)});
-  for(var k=0;k<3;k++){var tp=document.getElementById('tp'+k);if(!tp)continue;tp.classList.remove('active','done');if(k<i&&tabDone[k])tp.classList.add('done');else if(k===i)tp.classList.add('active');}
-  window.scrollTo({top:0,behavior:'smooth'});
-}
-
-// READING COMPREHENSION QUIZ
-var rqAnswered={},rqCorrect=0,rqTotal=8;
-var RQE={
-  r1:{c:"✓ Točno. Odgovor je u prvom odlomku: 'over 40% of Croatian youth are considering emigrating'. Točna parafaza pitanja.",w:"✗ Netočno. Pažljivo čitaj — pita za 'considering emigrating', ne za 'already left'. Odgovor: B."},
-  r2:{c:"✓ Točno. 'push factors' su razlozi odlaska: nizak prihod, nedostatak perspektive. Tekst eksplicitno navodi 'push factors such as low wages'.",w:"✗ Netočno. 'Push factors' = ono što tjera ljude da odu (negative strane matične zemlje). Odgovor: C."},
-  r3:{c:"✓ Točno. Treći odlomak: 'Many return after gaining experience abroad' — vraćaju se s iskustvom.",w:"✗ Netočno. Tekst kaže da se mnogi vraćaju NAKON što steknu iskustvo, ne odmah. Odgovor: A."},
-  r4:{c:"✓ Točno. Tekst opisuje 'brain drain' kao trend koji 'raises serious concerns' o razvoju — odlazak mladih kadrova iz zemlje. Kontekst jednoznačno ukazuje na B.",w:"✗ Netočno. 'Brain drain' = trend odlaska mladih, obrazovanih ljudi iz matične zemlje koji uzrokuje ozbiljne brige za razvoj. Odgovor: B."},
-  r5:{c:"✓ Točno. 'TRUE' — tekst kaže: 'The government has introduced incentives to attract young professionals back'.",w:"✗ Netočno. Tekst eksplicitno navodi da vlada JEST uvela poticaje za povratak. Odgovor: TRUE."},
-  r6:{c:"✓ Točno. 'FALSE' — tekst kaže da je brain drain 'a concern for ALL Western Balkan countries', ne samo Hrvatska.",w:"✗ Netočno. Tekst kaže: problem se tiče 'all Western Balkan countries' — nije samo hrvatska pojava. Odgovor: FALSE."},
-  r7:{c:"✓ Točno. Zadnji odlomak: 'creating better opportunities at home is key' — ključno je stvoriti prilike.",w:"✗ Netočno. Zaključak teksta je o stvaranju prilike kod kuće, ne o zabrani odlaska. Odgovor: D."},
-  r8:{c:"✓ Točno. 'perspective' u kontekstu: 'lack of professional perspective' = nedostatak napredovanih mogućnosti.",w:"✗ Netočno. 'Perspective' ovdje znači 'mogućnosti za napredak/budućnost', ne 'gledište'. Kontekst određuje značenje! Odgovor: C."}
-};
-
-function rqAns(el,qid,ok){
-  if(rqAnswered[qid]!==undefined)return;
-  rqAnswered[qid]=ok;if(ok)rqCorrect++;trackAnswer('ch09',ok);
-  var opts=el.closest('.rq-opts')||el.closest('.tf-opts');
-  if(opts)opts.querySelectorAll('.rq-opt,.tf-btn').forEach(function(o){o.classList.add('disabled')});
-  el.classList.add(ok?'correct':'wrong');
-  if(!ok){
-    var parent=el.closest('.rq-opts')||el.closest('.tf-opts');
-    if(parent)parent.querySelectorAll('.rq-opt,.tf-btn').forEach(function(o){
-      if(o.getAttribute('onclick')&&o.getAttribute('onclick').indexOf(',true)')>-1)o.classList.add('correct');
-    });
-  }
-  var expl=document.getElementById(qid+'e');
-  if(expl){expl.innerHTML=RQE[qid][ok?'c':'w'];expl.className='rq-expl show '+(ok?'ok':'no');}
-  if(Object.keys(rqAnswered).length===rqTotal){
-    var box=document.getElementById('rq-score');
-    document.getElementById('rq-num').textContent=rqCorrect+'/'+rqTotal;
-    document.getElementById('rq-lbl').textContent=
-      rqCorrect===rqTotal?'Savršeno! Čitanje s razumijevanjem ti ide odlično. 🎉':
-      rqCorrect>=7?'Odlično! Još jedno pitanje do savršenog.':
-      rqCorrect>=6?'Cilj postignut! 6/8 — strategije funkcioniraju.':
-      rqCorrect>=5?'Blizu! Fokusiraj se na parafrazirane odgovore i T/F dokaz.':
-      'Vrati se na strategije — čitaj pitanja PRIJE teksta.';
-    box.classList.add('show');
-    if(rqCorrect>=6){
-      document.getElementById('completionBadge').style.display='block';
-      tabDone[2]=true;saveProgress();
-      document.querySelectorAll('.tab')[2].classList.add('done-tab');
-    }
-  }
-}
-
-function retryRQ(){
-  rqAnswered={};rqCorrect=0;
-  ['r1','r2','r3','r4','r5','r6','r7','r8'].forEach(function(id){
-    var block=document.getElementById(id);
-    if(!block)return;
-    block.querySelectorAll('.rq-opt,.tf-btn').forEach(function(o){o.classList.remove('correct','wrong','disabled')});
-    var e=document.getElementById(id+'e');if(e){e.innerHTML='';e.className='rq-expl';}
-  });
-  document.getElementById('rq-score').classList.remove('show');
-  document.getElementById('completionBadge').style.display='none';
-  tabDone[2]=false;saveProgress();
-  document.getElementById('l2').scrollIntoView({behavior:'smooth'});
-}
-
-// STRATEGY DRILL
-var sdAnswered={},sdCorrect=0,sdTotal=5;
-function sdAns(el,id,isCorrect,correctForm){
-  if(sdAnswered[id])return;
-  sdAnswered[id]=true;if(isCorrect)sdCorrect++;
-  var opts=el.closest('.sv-opts').querySelectorAll('.sv-opt');
-  opts.forEach(function(o){o.style.pointerEvents='none'});
-  var fb=document.getElementById(id+'fb');
-  if(isCorrect){el.classList.add('sv-correct');if(fb){fb.className='sv-fb ok show';fb.innerHTML='✓ Točno! <strong>'+correctForm+'</strong>';}}
-  else{el.classList.add('sv-wrong');opts.forEach(function(o){if(o!==el)o.classList.add('sv-reveal');});if(fb){fb.className='sv-fb no show';fb.innerHTML='✗ Netočno. Točno: <strong>'+correctForm+'</strong>';}}
-  if(Object.keys(sdAnswered).length===sdTotal){
-    var box=document.getElementById('sv-score-box');
-    if(box){
-      document.getElementById('sv-score-num').textContent=sdCorrect+'/'+sdTotal;
-      document.getElementById('sv-score-lbl').textContent=sdCorrect===5?'Savršen! Strategije su ti jasne. 🎉':sdCorrect>=4?'Odlično!':sdCorrect>=3?'Dobro — ponovi strategije.':'Vrati se na Learn tab.';
-      box.classList.add('show');
-    }
-  }
-}
-
-function toggleReveal(card){
-  var isOpen=card.classList.contains('open');
-  card.classList.toggle('open');
-  card.setAttribute('aria-expanded',!isOpen?'true':'false');
-}
-function showErrFix(id,btn){
-  document.getElementById(id).classList.add('show');
-  if(btn){btn.setAttribute('aria-expanded','true');btn.style.display='none';}
-}
-document.addEventListener('keydown',function(e){
-  var layer=document.querySelector('.layer.active');
-  if(!layer||layer.id!=='l2')return;
-  var k=parseInt(e.key);
-  if(k>=1&&k<=4){
-    var blocks=['r1','r2','r3','r4','r7','r8'];
-    for(var i=0;i<blocks.length;i++){
-      var bid=blocks[i];
-      if(document.getElementById(bid+'e')&&!document.getElementById(bid+'e').classList.contains('show')){
-        var opts=document.querySelectorAll('#'+bid+' .rq-opt:not(.disabled)');
-        if(opts[k-1])opts[k-1].click();
-        break;
-      }
-    }
-  }
-  if(e.key==='t'||e.key==='T'){
-    var tfs=['r5','r6'];
-    for(var j=0;j<tfs.length;j++){
-      var te=document.getElementById(tfs[j]+'e');
-      if(te&&!te.classList.contains('show')){
-        var tbtn=document.querySelectorAll('#'+tfs[j]+' .tf-btn:not(.disabled)');
-        if(tbtn[0])tbtn[0].click();break;
-      }
-    }
-  }
-  if(e.key==='f'||e.key==='F'){
-    var tfs2=['r5','r6'];
-    for(var j2=0;j2<tfs2.length;j2++){
-      var te2=document.getElementById(tfs2[j2]+'e');
-      if(te2&&!te2.classList.contains('show')){
-        var tbtn2=document.querySelectorAll('#'+tfs2[j2]+' .tf-btn:not(.disabled)');
-        if(tbtn2[1])tbtn2[1].click();break;
-      }
-    }
-  }
-});
-
-function openMobDrawer(){var d=document.getElementById('mobDrawer');if(d){d.classList.add('open');document.body.style.overflow='hidden';}}
-function closeMobDrawer(){var d=document.getElementById('mobDrawer');if(d){d.classList.remove('open');document.body.style.overflow='';}}
-function saveProgress(){try{localStorage.setItem('maturix_ch09_tabs',JSON.stringify(tabDone));}catch(e){}}
-function loadProgress(){
-  try{var saved=JSON.parse(localStorage.getItem('maturix_ch09_tabs')||'null');
-    if(saved&&Array.isArray(saved)){saved.forEach(function(done,i){if(done){tabDone[i]=true;var tab=document.querySelectorAll('.tab')[i];if(tab)tab.classList.add('done-tab');var tp=document.getElementById('tp'+i);if(tp)tp.classList.add('done');}});}
-  }catch(e){}
-}
-
-// GAP FILL LOGIC
-var gfAnswered={}, gfCorrect=0, gfTotal=6;
-function checkGF(blockId, inputId, correct){
-  if(gfAnswered[blockId])return;
-  var val=document.getElementById(inputId).value.trim().toLowerCase();
-  var ok=(val===correct.toLowerCase()||val===correct.toLowerCase().replace(' ',''));
+  var ok=(isAns(val,correct));
   gfAnswered[blockId]=ok;
   if(ok)gfCorrect++;
   document.getElementById(inputId).disabled=true;
@@ -2576,7 +2292,7 @@ function openDiscereModal(){var m=document.getElementById('disc-modal');if(m)m.c
 function closeDiscModal(){var m=document.getElementById('disc-modal');if(m)m.classList.remove('show');}
 function goCheckout(){
   closePwModal();closeDiscModal();
-  if(window.parent&&window.parent!==window){window.parent.postMessage({type:'maturiraj:navigateUrl',url:'/pro'},'*');}
+  window.postMessage({type:'maturiraj:navigateUrl',url:'/pro'},window.location.origin);
 }
 document.addEventListener('keydown',function(e){if(e.key==='Escape'){closePwModal();closeDiscModal();}});
 `;

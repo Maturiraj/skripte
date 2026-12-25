@@ -1,7 +1,8 @@
 // Maturiraj.hr — Engleski niža razina · Poglavlje 3
 // Auto-generated JS modul — sadržaj identičan originalnom HTML fajlu
 "use client";
-import { useEffect, useRef } from "react";
+import { createElement, useEffect, useRef } from "react";
+import { pokreniSkriptu } from "../pokreniSkriptu";
 
 export default function ENG_NIZA_CH03({ onBack, onNext, onPrev, onNavigate }) {
   const navRef = useRef(null);
@@ -16,10 +17,7 @@ export default function ENG_NIZA_CH03({ onBack, onNext, onPrev, onNavigate }) {
       document.head.appendChild(s);
     }
 
-    const scriptEl = document.createElement("script");
-    scriptEl.id = "skripta-ch03-js";
-    scriptEl.textContent = CH03_JS;
-    document.body.appendChild(scriptEl);
+    const zaustavi = pokreniSkriptu("skripta-ch03-js", CH03_JS);
 
     function navInterceptor(e) {
       const el = e.target.closest('a[href], [onclick]');
@@ -49,17 +47,15 @@ export default function ENG_NIZA_CH03({ onBack, onNext, onPrev, onNavigate }) {
 
     return () => {
       document.removeEventListener('click', navInterceptor, true);
-      const el = document.getElementById("skripta-ch03-js");
-      if (el) el.remove();
+      zaustavi();
+      document.getElementById(styleId)?.remove();
     };
   }, []);
 
-  return (
-    <div
-      className="skripta-ch03-root"
-      dangerouslySetInnerHTML={{ __html: CH03_BODY }}
-    />
-  );
+  return createElement("div", {
+    className: "skripta-ch03-root",
+    dangerouslySetInnerHTML: { __html: CH03_BODY },
+  });
 }
 
 /* ─── CONTENT ─────────────────────────────────────────────── */
@@ -662,13 +658,13 @@ const CH03_BODY = `<div class="shell">
   <div class="sb-label">// Vještine</div>
   <div class="sb-item" onclick="closeMobDrawer();window.location='chapter08.html'"><span class="sb-dot"></span> 08 &middot; Vokabular — život</div>
   <div class="sb-item" onclick="closeMobDrawer();window.location='chapter09.html'"><span class="sb-dot"></span> 09 &middot; Čitanje s razumijevanjem</div>
-  <div class="sb-item" onclick="closeMobDrawer();window.location='chapter10.html'"><span class="sb-dot"></span> 10 &middot; Pisanje — kratki tekst</div>
+  <div class="sb-item" onclick="closeMobDrawer();window.location='chapter10.html'"><span class="sb-dot"></span> 10 &middot; Pisanje — poruka</div>
   <div class="sb-item" onclick="closeMobDrawer();window.location='chapter11.html'"><span class="sb-dot"></span> 11 &middot; Strategije slušanja</div>
   <div class="sb-item" onclick="closeMobDrawer();window.location='chapter12.html'"><span class="sb-dot"></span> 12 &middot; Višestruki izbor — taktika</div>
   <div class="sb-label">// Prošireno</div>
   <div class="sb-item" onclick="closeMobDrawer();window.location='chapter13.html'"><span class="sb-dot"></span> 13 &middot; Neupravni govor</div>
   <div class="sb-item" onclick="closeMobDrawer();window.location='chapter14.html'"><span class="sb-dot"></span> 14 &middot; Članovi: a / an / the</div>
-  <div class="sb-item" onclick="closeMobDrawer();window.location='chapter15.html'"><span class="sb-dot"></span> 15 &middot; Komparativ i tag pitanja</div>
+  <div class="sb-item" onclick="closeMobDrawer();window.location='chapter15.html'"><span class="sb-dot"></span> 15 &middot; Pridjevi i tag pitanja</div>
 </div>
 <nav class="sidebar">
   <div class="sb-brand">
@@ -686,13 +682,13 @@ const CH03_BODY = `<div class="shell">
   <div class="sb-label">// Vještine</div>
   <div class="sb-item" onclick="window.location='chapter08.html'" style="cursor:pointer"><span class="sb-dot"></span> 08 &middot; Vokabular — život</div>
   <div class="sb-item" onclick="window.location='chapter09.html'" style="cursor:pointer"><span class="sb-dot"></span> 09 &middot; Čitanje s razumijevanjem</div>
-  <div class="sb-item" onclick="window.location='chapter10.html'" style="cursor:pointer"><span class="sb-dot"></span> 10 &middot; Pisanje — kratki tekst</div>
+  <div class="sb-item" onclick="window.location='chapter10.html'" style="cursor:pointer"><span class="sb-dot"></span> 10 &middot; Pisanje — poruka</div>
   <div class="sb-item" onclick="window.location='chapter11.html'" style="cursor:pointer"><span class="sb-dot"></span> 11 &middot; Strategije slušanja</div>
   <div class="sb-item" onclick="window.location='chapter12.html'" style="cursor:pointer"><span class="sb-dot"></span> 12 &middot; Višestruki izbor — taktika</div>
   <div class="sb-label">// Prošireno</div>
   <div class="sb-item" onclick="window.location='chapter13.html'" style="cursor:pointer"><span class="sb-dot"></span> 13 &middot; Neupravni govor</div>
   <div class="sb-item" onclick="window.location='chapter14.html'" style="cursor:pointer"><span class="sb-dot"></span> 14 &middot; Članovi: a / an / the</div>
-  <div class="sb-item" onclick="window.location='chapter15.html'" style="cursor:pointer"><span class="sb-dot"></span> 15 &middot; Komparativ i tag pitanja</div>
+  <div class="sb-item" onclick="window.location='chapter15.html'" style="cursor:pointer"><span class="sb-dot"></span> 15 &middot; Pridjevi i tag pitanja</div>
   <div class="sb-footer">03 / 15 &middot; maturiraj.hr</div>
 </nav>
 
@@ -730,7 +726,7 @@ const CH03_BODY = `<div class="shell">
       <div class="hero-meta">
         <span class="hero-badge hb-time">⏱ ~35 min</span>
         <span class="hero-badge hb-level">niža razina</span>
-        <span class="hero-badge hb-chapter">03 / 12</span>
+        <span class="hero-badge hb-chapter">03 / 15</span>
       </div>
       <p class="hero-sub">have/has + past participle · for vs since · PP vs Past Simple</p>
       <div class="progress-track"><div class="progress-bar" style="width:25%"></div></div>
@@ -769,7 +765,7 @@ const CH03_BODY = `<div class="shell">
       <div class="panic-body">
         <div class="panic-step"><div class="panic-num">1</div><div class="panic-text"><b>Vidiš already/yet/just/ever/never/for/since</b> → Present Perfect (<b style="color:var(--violet)">have/has + past participle</b>)</div></div>
         <div class="panic-step"><div class="panic-num">2</div><div class="panic-text"><b>Vidiš yesterday/ago/last week/in 2010/specific time</b> → <b style="color:var(--lime)">Past Simple</b> (nikad PP s tim riječima!)</div></div>
-        <div class="panic-step"><div class="panic-num">3</div><div class="panic-text"><b>for</b> + trajanje (for 3 years) · <b>since</b> + točka u prošlosti (since 2010) → oba uvijek PP</div></div>
+        <div class="panic-step"><div class="panic-num">3</div><div class="panic-text"><b>for</b> + trajanje (for 3 years) · <b>since</b> + točka u prošlosti (since 2010) → oba idu uz PP kad radnja još traje</div></div>
       </div>
     </div>
 
@@ -848,7 +844,7 @@ const CH03_BODY = `<div class="shell">
           <span class="sub">He / She / It</span> + <span class="val">has</span> + <span class="val">past participle</span> → She <span class="val">has seen</span> it.
         </div>
         <div class="formula pc">
-          <button class="copy-btn" onclick="copyFormula(this,'PP Negativ: haven't / hasn't + past participle')">copy</button>
+          <button class="copy-btn" onclick="copyFormula(this,'PP Negativ: haven\\'t / hasn\\'t + past participle')">copy</button>
           <span class="lbl">− Negativ</span><br>
           I <span class="kw">haven't</span> seen it. · She <span class="kw">hasn't</span> arrived yet. · They <span class="kw">haven't</span> finished.
         </div>
@@ -1009,8 +1005,8 @@ const CH03_BODY = `<div class="shell">
         <div class="callout-text">
           Postoji i <b>Present Perfect Continuous</b>: <em style="color:var(--violet)">I have been working all day.</em><br>
           Forma: <b style="color:var(--violet)">have/has been + glagol-ing</b> — naglašava trajanje i tok radnje.<br>
-          Na <b>nižoj razini mature</b> se aktivno ne traži, ali možeš ga sresti u tekstovima za čitanje.<br>
-          Ako vidiš <em>"have/has been doing"</em> u odgovoru — nije greška, ali ne treba ga koristiti aktivno.
+          Naveden je u popisu struktura ispitnog kataloga za osnovnu razinu, zato ga nauči prepoznati i tvoriti.<br>
+          Primjer: She is tired because she has been studying all day.
         </div>
       </div>
     </div>
@@ -1071,7 +1067,7 @@ const CH03_BODY = `<div class="shell">
       <div class="callout-body">
         <div class="callout-title">just &mdash; upravo se dogodilo</div>
         <div class="callout-text">
-          <b>just</b> = maloproije, upravo &rarr; <em>She has <b>just</b> left the office.</em><br>
+          <b>just</b> = maloprije, upravo &rarr; <em>She has <b>just</b> left the office.</em><br>
           Dolazi izme&#273;u have/has i participa: <em>I have <b>just</b> finished.</em><br>
           <span style="color:var(--red);font-size:12px">&#x274C; She just left &#x2192; &#x2713; She has just left (nedavna pro&#353;lost)</span>
         </div>
@@ -1386,17 +1382,17 @@ const CH03_BODY = `<div class="shell">
     <div class="sec-label" style="margin-top:32px">// fill in the blank</div>
     <p class="prose" style="margin-bottom:16px">Upiši ispravni oblik glagola. Pritisni <kbd style="font-family:var(--mono);background:var(--bg-elevated);padding:1px 5px;border-radius:3px;font-size:12px;border:1px solid var(--bd-mid)">Enter</kbd> ili klikni Check.</p>
 
-    <div class="fitb"><div class="fitb-head"><div class="fitb-meta">01 · pp · already · irregular · (see)</div><div class="fitb-sent">I _______ already _______ (see) that documentary. It's very interesting.</div></div><div class="fitb-row"><input class="fitb-in" id="fi1" type="text" placeholder="have seen" autocomplete="off" spellcheck="false" onkeydown="if(event.key==='Enter')checkFitb('fi1','f1fb','have already seen','pp-already')"><button class="fitb-btn" onclick="checkFitb('fi1','f1fb','have already seen','pp-already')">Check</button></div><div class="fitb-fb" id="f1fb" aria-live="polite"></div></div>
+    <div class="fitb"><div class="fitb-head"><div class="fitb-meta">01 · pp · already · irregular · (see)</div><div class="fitb-sent">I _______ already _______ (see) that documentary. It's very interesting.</div></div><div class="fitb-row"><input class="fitb-in" id="fi1" type="text" placeholder="tvoj odgovor" autocomplete="off" spellcheck="false" onkeydown="if(event.key==='Enter')checkFitb('fi1','f1fb','have already seen','pp-already')"><button class="fitb-btn" onclick="checkFitb('fi1','f1fb','have already seen','pp-already')">Check</button></div><div class="fitb-fb" id="f1fb" aria-live="polite"></div></div>
 
-    <div class="fitb"><div class="fitb-head"><div class="fitb-meta">02 · pp · for · irregular · (know)</div><div class="fitb-sent">He _______ (know) her for three years.</div></div><div class="fitb-row"><input class="fitb-in" id="fi2" type="text" placeholder="has known" autocomplete="off" spellcheck="false" onkeydown="if(event.key==='Enter')checkFitb('fi2','f2fb','has known','pp-for')"><button class="fitb-btn" onclick="checkFitb('fi2','f2fb','has known','pp-for')">Check</button></div><div class="fitb-fb" id="f2fb" aria-live="polite"></div></div>
+    <div class="fitb"><div class="fitb-head"><div class="fitb-meta">02 · pp · for · irregular · (know)</div><div class="fitb-sent">He _______ (know) her for three years.</div></div><div class="fitb-row"><input class="fitb-in" id="fi2" type="text" placeholder="tvoj odgovor" autocomplete="off" spellcheck="false" onkeydown="if(event.key==='Enter')checkFitb('fi2','f2fb','has known','pp-for')"><button class="fitb-btn" onclick="checkFitb('fi2','f2fb','has known','pp-for')">Check</button></div><div class="fitb-fb" id="f2fb" aria-live="polite"></div></div>
 
-    <div class="fitb"><div class="fitb-head"><div class="fitb-meta">03 · ps vs pp · ago · irregular · (buy)</div><div class="fitb-sent">She _______ (buy) that car two years ago.</div></div><div class="fitb-row"><input class="fitb-in" id="fi3" type="text" placeholder="bought" autocomplete="off" spellcheck="false" onkeydown="if(event.key==='Enter')checkFitb('fi3','f3fb','bought','ps-ago')"><button class="fitb-btn" onclick="checkFitb('fi3','f3fb','bought','ps-ago')">Check</button></div><div class="fitb-fb" id="f3fb" aria-live="polite"></div></div>
+    <div class="fitb"><div class="fitb-head"><div class="fitb-meta">03 · ps vs pp · ago · irregular · (buy)</div><div class="fitb-sent">She _______ (buy) that car two years ago.</div></div><div class="fitb-row"><input class="fitb-in" id="fi3" type="text" placeholder="tvoj odgovor" autocomplete="off" spellcheck="false" onkeydown="if(event.key==='Enter')checkFitb('fi3','f3fb','bought','ps-ago')"><button class="fitb-btn" onclick="checkFitb('fi3','f3fb','bought','ps-ago')">Check</button></div><div class="fitb-fb" id="f3fb" aria-live="polite"></div></div>
 
-    <div class="fitb"><div class="fitb-head"><div class="fitb-meta">04 · pp · never · irregular · (eat)</div><div class="fitb-sent">She _______ never _______ (eat) sushi before.</div></div><div class="fitb-row"><input class="fitb-in" id="fi4" type="text" placeholder="has never eaten" autocomplete="off" spellcheck="false" onkeydown="if(event.key==='Enter')checkFitb('fi4','f4fb','has never eaten','pp-never')"><button class="fitb-btn" onclick="checkFitb('fi4','f4fb','has never eaten','pp-never')">Check</button></div><div class="fitb-fb" id="f4fb" aria-live="polite"></div></div>
+    <div class="fitb"><div class="fitb-head"><div class="fitb-meta">04 · pp · never · irregular · (eat)</div><div class="fitb-sent">She _______ never _______ (eat) sushi before.</div></div><div class="fitb-row"><input class="fitb-in" id="fi4" type="text" placeholder="tvoj odgovor" autocomplete="off" spellcheck="false" onkeydown="if(event.key==='Enter')checkFitb('fi4','f4fb','has never eaten','pp-never')"><button class="fitb-btn" onclick="checkFitb('fi4','f4fb','has never eaten','pp-never')">Check</button></div><div class="fitb-fb" id="f4fb" aria-live="polite"></div></div>
 
-    <div class="fitb"><div class="fitb-head"><div class="fitb-meta">05 · pp · just · regular · (arrive)</div><div class="fitb-sent">They _______ just _______ (arrive). They're still at the door.</div></div><div class="fitb-row"><input class="fitb-in" id="fi5" type="text" placeholder="have just arrived" autocomplete="off" spellcheck="false" onkeydown="if(event.key==='Enter')checkFitb('fi5','f5fb','have just arrived','pp-just')"><button class="fitb-btn" onclick="checkFitb('fi5','f5fb','have just arrived','pp-just')">Check</button></div><div class="fitb-fb" id="f5fb" aria-live="polite"></div></div>
+    <div class="fitb"><div class="fitb-head"><div class="fitb-meta">05 · pp · just · regular · (arrive)</div><div class="fitb-sent">They _______ just _______ (arrive). They're still at the door.</div></div><div class="fitb-row"><input class="fitb-in" id="fi5" type="text" placeholder="tvoj odgovor" autocomplete="off" spellcheck="false" onkeydown="if(event.key==='Enter')checkFitb('fi5','f5fb','have just arrived','pp-just')"><button class="fitb-btn" onclick="checkFitb('fi5','f5fb','have just arrived','pp-just')">Check</button></div><div class="fitb-fb" id="f5fb" aria-live="polite"></div></div>
 
-    <div class="fitb"><div class="fitb-head"><div class="fitb-meta">06 · pp · since · regular · (work)</div><div class="fitb-sent">We _______ (work) on this project since Monday.</div></div><div class="fitb-row"><input class="fitb-in" id="fi6" type="text" placeholder="have worked" autocomplete="off" spellcheck="false" onkeydown="if(event.key==='Enter')checkFitb('fi6','f6fb','have worked','pp-since')"><button class="fitb-btn" onclick="checkFitb('fi6','f6fb','have worked','pp-since')">Check</button></div><div class="fitb-fb" id="f6fb" aria-live="polite"></div></div>
+    <div class="fitb"><div class="fitb-head"><div class="fitb-meta">06 · pp · since · regular · (work)</div><div class="fitb-sent">We _______ (work) on this project since Monday.</div></div><div class="fitb-row"><input class="fitb-in" id="fi6" type="text" placeholder="tvoj odgovor" autocomplete="off" spellcheck="false" onkeydown="if(event.key==='Enter')checkFitb('fi6','f6fb','have worked','pp-since')"><button class="fitb-btn" onclick="checkFitb('fi6','f6fb','have worked','pp-since')">Check</button></div><div class="fitb-fb" id="f6fb" aria-live="polite"></div></div>
 
     <!-- CHECKPOINT -->
     <hr class="divider">
@@ -1529,8 +1525,16 @@ const CH03_BODY = `<div class="shell">
   </div>
 </div>
 
+`;
 
-<script>
+const CH03_JS = `// Ujednacava odgovor: tipografski apostrof, razmaci, zavrsna interpunkcija i stegnuti oblici.
+function normAns(s){
+  s=String(s).toLowerCase().replace(/[\\u2018\\u2019\\u02bc]/g,"'").replace(/\\s+/g,' ').trim();
+  if(s===''||/^[-\\u2013\\u2014]$/.test(s))return '\\u2014';
+  s=s.replace(/[.!?]+$/,'').trim();
+  return s.replace(/\\bcan't\\b/g,'cannot').replace(/\\bcan not\\b/g,'cannot').replace(/\\bwon't\\b/g,'will not').replace(/n't\\b/g,' not').replace(/'ll\\b/g,' will').replace(/\\bi'm\\b/g,'i am');
+}
+function isAns(val,answer){return String(answer).split('|').some(function(a){return normAns(a)===normAns(val);});}
 // TRACKER: bilježi pogreške
 function trackAnswer(chKey, ok){
   try{
@@ -1653,7 +1657,7 @@ function checkFitb(inputId,fbId,answer,key){
   if(!val)return;
   inp.disabled=true; if(btn)btn.disabled=true;
   fb.classList.add('show');
-  var ok=val===answer.toLowerCase();
+  var ok=isAns(val,answer);
   inp.classList.add(ok?'ok':'fail');
   fb.classList.add(ok?'ok':'fail');
   var exp=FITB[key]||'';
@@ -1697,7 +1701,7 @@ function svAns(el,id,isCorrect,correctForm){
     if(box){
       document.getElementById('sv-score-num').textContent=ppCorrect+'/'+ppTotal;
       document.getElementById('sv-score-lbl').textContent=
-        ppCorrect===5?'Savršen! Past participles su ti jasni. 🎉':
+        ppCorrect===5?'Savršeno! Past participles su ti jasni. 🎉':
         ppCorrect>=4?'Odlično! Još malo ponavljanja.':
         ppCorrect>=3?'Dobro — ali ponovi tablicu past participles.':
         'Vrati se na tablicu i nauči past participles napamet.';
@@ -1719,302 +1723,7 @@ function copyFormula(btn,text){
 // ── SPEED DRILL ────────────────────────────────────
 var SD=[
   {s:"I ___ that film. It's amazing — you should watch it! (see)", ans:"pp",exp:"Nema točnog vremena — iskustvo s rezultatom (preporuka!). see→seen → have seen."},
-  {s:"Oh no! I ___ my wallet at home. I have no money! (leave)",   ans:"pp",exp:"Rezultat vidljiv sada (nema novca) → PP. He→has left. Nema signal worda — samo kontekst!"},
-  {s:"They ___ in this city for 20 years. (live)",                 ans:"pp",exp:"'for 20 years' + još traju → PP. They→have lived."},
-  {s:"He ___ his keys. He can't find them anywhere. (lose)",       ans:"pp",exp:"Rezultat vidljiv sada (ne može naći) → PP. He→has lost."},
-  {s:"The match started at 3 pm. At 4 pm, she ___. (arrive)",      ans:"ps",exp:"Specifični trenutak u prošlosti (at 4 pm) → PS. arrive→arrived."},
-  {s:"She phoned me, but I ___ the answer then. (not know)",       ans:"ps",exp:"'then' = specifični prošli trenutak → PS. didn't know."},
-  {s:"She ___ just ___ home. She's still in the hallway. (come)",  ans:"pp",exp:"'just' = upravo završena, rezultat vidljiv (još u hodniku) → PP. She→has just come."},
-  {s:"They ___ their homework yet. (not finish)",                  ans:"pp",exp:"'yet' u negativu = uvijek PP. They→haven't finished."},
-  {s:"He ___ in that company since 2015. (work)",                  ans:"pp",exp:"'since' + točka u prošlosti = PP traje do sada. He→has worked."},
-  {s:"I ___ two coffees before the meeting started. (drink)",      ans:"ps",exp:"'before the meeting started' = specifično završeno u prošlosti → PS. drink→drank."}
-];
-var sdState={idx:0,results:[]};
-
-function initSpeedDrill(){
-  sdState={idx:0,results:[]};
-  document.getElementById('sd-score-box').classList.remove('show');
-  renderSD();
-}
-
-function renderSD(){
-  var prog=document.getElementById('sdprog');
-  if(prog){
-    prog.innerHTML='';
-    for(var i=0;i<SD.length;i++){
-      var d=document.createElement('div');
-      d.className='sd-dot'+(i<sdState.results.length?(sdState.results[i]?' ok':' no'):(i===sdState.idx?' cur':''));
-      prog.appendChild(d);
-    }
-  }
-  var wrap=document.getElementById('sdq-wrap');
-  if(!wrap)return;
-  if(sdState.idx>=SD.length){
-    wrap.innerHTML='';
-    var sc=sdState.results.filter(function(r){return r}).length;
-    document.getElementById('sd-score-num').textContent=sc+'/'+SD.length;
-    document.getElementById('sd-score-lbl').textContent=
-      sc===10?'Savršeno! Instinkt ti je odličan. 🎉':
-      sc>=8?'Odlično! Još malo i automatiziraš to. 💪':
-      sc>=6?'Dobro! Fokusiraj se na signal words — posebno for/since vs ago/last.':
-      'Ponovi Learn tab — PS vs PP razliku.';
-    document.getElementById('sd-score-box').classList.add('show');
-    return;
-  }
-  var q=SD[sdState.idx];
-  wrap.innerHTML='<div class="sd-q">'+
-    '<div class="sd-sent">'+q.s+'</div>'+
-    '<div class="sd-btns">'+
-    '<div class="sd-btn ps" onclick="sdAns(\\'ps\\')" tabindex="0">Past Simple <span style="font-size:10px;opacity:.4">[P]</span></div>'+
-    '<div class="sd-btn pp" onclick="sdAns(\\'pp\\')" tabindex="0">Present Perfect <span style="font-size:10px;opacity:.4">[R]</span></div>'+
-    '</div>'+
-    '<div class="sd-fb" id="sdfb" aria-live="polite"></div>'+
-    '</div>';
-}
-
-function sdAns(choice){
-  var q=SD[sdState.idx];
-  var ok=choice===q.ans;
-  sdState.results.push(ok);
-  var btns=document.querySelectorAll('#sdq-wrap .sd-btn');
-  btns.forEach(function(b){b.style.pointerEvents='none';b.setAttribute('tabindex','-1')});
-  var picked=choice==='ps'?btns[0]:btns[1];
-  var correctBtn=q.ans==='ps'?btns[0]:btns[1];
-  picked.classList.add(ok?'correct-pick':'wrong-pick');
-  if(!ok)correctBtn.classList.add('reveal-correct');
-  var fb=document.getElementById('sdfb');
-  fb.className='sd-fb show '+(ok?'ok':'no');
-  fb.innerHTML=(ok?'✓ ':'✗ ')+q.exp;
-  setTimeout(function(){sdState.idx++;renderSD();},1600);
-}
-
-// Speed drill keyboard: P = Past Simple, R = Present Perfect
-document.addEventListener('keydown',function(e){
-  var wrap=document.getElementById('sdq-wrap');
-  if(!wrap||!wrap.querySelector('.sd-btn'))return;
-  var ps=wrap.querySelector('.sd-btn.ps');
-  var pp=wrap.querySelector('.sd-btn.pp');
-  if(e.key.toLowerCase()==='p'&&ps&&ps.style.pointerEvents!=='none')sdAns('ps');
-  if(e.key.toLowerCase()==='r'&&pp&&pp.style.pointerEvents!=='none')sdAns('pp');
-});
-
-// ── MOBILE DRAWER ─────────────────────────────────
-function openMobDrawer(){var d=document.getElementById('mobDrawer');if(d){d.classList.add('open');document.body.style.overflow='hidden';}}
-function closeMobDrawer(){var d=document.getElementById('mobDrawer');if(d){d.classList.remove('open');document.body.style.overflow='';}}
-
-// ── LOCALSTORAGE ──────────────────────────────────
-function saveProgress(){try{localStorage.setItem('maturix_ch03_tabs',JSON.stringify(tabDone));}catch(e){}}
-function loadProgress(){
-  try{
-    var saved=JSON.parse(localStorage.getItem('maturix_ch03_tabs')||'null');
-    if(saved&&Array.isArray(saved)){
-      saved.forEach(function(done,i){
-        if(done){
-          tabDone[i]=true;
-          var tab=document.querySelectorAll('.tab')[i];
-          if(tab)tab.classList.add('done-tab');
-          var tp=document.getElementById('tp'+i);
-          if(tp)tp.classList.add('done');
-        }
-      });
-    }
-  }catch(e){}
-}
-loadProgress();
-(function(){var d=document.getElementById('mobDrawer');if(d)d.addEventListener('click',function(e){if(e.target===d)closeMobDrawer();});})();
-initSpeedDrill();
-
-</script>`;
-
-const CH03_JS = `// TRACKER: bilježi pogreške
-function trackAnswer(chKey, ok){
-  try{
-    var wa=JSON.parse(localStorage.getItem('maturix_weak')||'{}');
-    if(!wa[chKey]) wa[chKey]={w:0,t:0};
-    wa[chKey].t++;
-    if(!ok) wa[chKey].w++;
-    localStorage.setItem('maturix_weak',JSON.stringify(wa));
-  }catch(e){}
-}
-
-
-// ── SHARED STATE ─────────────────────────────────
-var tabDone=[false,false,false];
-
-// ── TABS ──────────────────────────────────────────
-function switchTab(i){
-  tabDone[i]=true; saveProgress();
-  document.querySelectorAll('.tab').forEach(function(t,j){t.classList.toggle('active',j===i)});
-  document.querySelectorAll('.layer').forEach(function(l,j){l.classList.toggle('active',j===i)});
-  for(var k=0;k<3;k++){
-    var tp=document.getElementById('tp'+k);
-    if(!tp)continue;
-    tp.classList.remove('active','done');
-    if(k<i&&tabDone[k])tp.classList.add('done');
-    else if(k===i)tp.classList.add('active');
-  }
-  window.scrollTo({top:0,behavior:'smooth'});
-}
-
-// ── QUIZ ──────────────────────────────────────────
-var answered={},correct=0,total=10;
-var E={
-  q1:{c:"✓ Točno. 'already' = signal za PP. have (I) + past participle: seen. Already uvijek ide između have i PP.",w:"✗ Netočno. 'already' = signal za PP → have/has + past participle. Točan odgovor: have already seen."},
-  q2:{c:"✓ Točno. 'for ten years' + radnja još traje = PP. She = he/she/it → has. live → lived (regular).",w:"✗ Netočno. 'for' + trajanje koje još traje = PP. She = he/she/it → has lived. Točan odgovor: has lived."},
-  q3:{c:"✓ Točno. 'yesterday' = točno određeno vrijeme u prošlosti = PS. go → went (irregular).",w:"✗ Netočno. 'yesterday' = specifično završeno vrijeme → PS (ne PP). go → went. Točan odgovor: went."},
-  q4:{c:"✓ Točno. 'yet' na kraju pitanja = signal za PP. Have/has za pitanje: Has he finished yet?",w:"✗ Netočno. 'yet' u pitanjima/negativima = PP. He = he/she/it → Has. finish → finished. Točan odgovor: Has … finished."},
-  q5:{c:"✓ Točno. 'never' = signal za PP (iskustvo). They → have. be → been (irregular PP).",w:"✗ Netočno. 'never' = PP za iskustvo. They → have been. Točan odgovor: have never been."},
-  q6:{c:"✓ Točno. 'since 2020' = PP (od točke u prošlosti do sada). He = he/she/it → has. work → worked.",w:"✗ Netočno. 'since' + točka u prošlosti = PP (traje do sada). He → has worked. Točan odgovor: has worked."},
-  q7:{c:"✓ Točno. 'just' = PP (radnja se upravo završila). She = he/she/it → has. arrive → arrived.",w:"✗ Netočno. 'just' = signal za PP (upravo završena radnja). She → has just arrived. Točan odgovor: has just arrived."},
-  q8:{c:"✓ Točno. 'last night' = specifično završeno vrijeme u prošlosti = PS. see → saw (irregular).",w:"✗ Netočno. 'last night' = specifični trenutak u prošlosti → PS (ne PP). see → saw. Točan odgovor: saw."},
-  q9:{c:"✓ Točno. 'ever' u pitanju = PP za iskustvo. you → Have you ever + past participle: eaten.",w:"✗ Netočno. 'ever' u pitanjima = PP za iskustvo. eat → eaten (irregular PP). Točan odgovor: Have … eaten."},
-  q10:{c:"✓ Točno. 'yet' u negativu = PP. They → haven't. write → written (irregular PP).",w:"✗ Netočno. 'yet' u negativima = PP. They → haven't written. write → written (ne 'wrote'!). Točan odgovor: haven't written."}
-};
-var FITB={
-  'pp-already': "'already' = signal za PP. I → have. see → seen (irregular PP).",
-  'pp-for':     "'for three years' + traje do sada = PP. He = he/she/it → has. know → known (irregular PP).",
-  'ps-ago':     "'two days ago' = specifično završeno → PS. buy → bought (irregular PS).",
-  'pp-never':   "'never' = PP za iskustvo. She = he/she/it → has. eat → eaten (irregular PP).",
-  'pp-just':    "'just' = PP (upravo završena). They → have. arrive → arrived (regular).",
-  'pp-since':   "'since Monday' = PP (od točke u prošlosti). We → have. work → worked (regular)."
-};
-var QORDER=['q1','q2','q3','q4','q5','q6','q7','q8','q9','q10'];
-
-function ans(el,qid,ok){
-  if(answered[qid]!==undefined)return;
-  answered[qid]=ok; if(ok)correct++; trackAnswer('ch03',ok);
-  el.closest('.q-opts').querySelectorAll('.q-opt').forEach(function(o){o.classList.add('disabled')});
-  el.classList.add(ok?'correct':'wrong');
-  if(!ok){el.closest('.q-opts').querySelectorAll('.q-opt').forEach(function(o){if(o.getAttribute('onclick')&&o.getAttribute('onclick').indexOf(',true)')>-1)o.classList.add('correct');});}
-  var expl=document.getElementById(qid+'e');
-  expl.innerHTML='<div class="'+(ok?'expl-ok':'expl-no')+'">'+E[qid][ok?'c':'w']+'</div>';
-  expl.classList.add('show');
-  if(Object.keys(answered).length===total){
-    var s=document.getElementById('score');
-    document.getElementById('snum').textContent=correct+'/'+total;
-    document.getElementById('slbl').textContent=
-      correct===total?'Perfect score! 🎉':
-      correct>=9?'Excellent! Provjeri propušteno pitanje.':
-      correct>=7?'Good. Fokusiraj se na PS vs PP razliku i signal words.':
-      correct>=5?'Vrati se na Learn — for/since i signal words.':
-      'Vrati se na Learn i idi polako. Možeš to!';
-    s.classList.add('show');
-    if(correct>=8){
-      document.getElementById('completionBadge').style.display='block';
-      tabDone[2]=true; saveProgress();
-      document.querySelectorAll('.tab')[2].classList.add('done-tab');
-    }
-  }
-}
-
-function retryQuiz(){
-  answered={}; correct=0;
-  QORDER.forEach(function(qid){
-    var block=document.getElementById(qid);
-    if(!block)return;
-    block.querySelectorAll('.q-opt').forEach(function(o){o.classList.remove('correct','wrong','disabled')});
-    var expl=document.getElementById(qid+'e');
-    if(expl){expl.innerHTML='';expl.classList.remove('show');}
-  });
-  document.getElementById('score').classList.remove('show');
-  document.getElementById('completionBadge').style.display='none';
-  tabDone[2]=false; saveProgress();
-  document.getElementById('l2').scrollIntoView({behavior:'smooth'});
-}
-
-document.addEventListener('keydown',function(e){
-  var layer=document.querySelector('.layer.active');
-  if(!layer||layer.id!=='l2')return;
-  var k=parseInt(e.key);
-  if(k>=1&&k<=4){
-    for(var i=0;i<QORDER.length;i++){
-      if(answered[QORDER[i]]===undefined){
-        var opts=document.querySelectorAll('#'+QORDER[i]+' .q-opt:not(.disabled)');
-        if(opts[k-1])opts[k-1].click();
-        break;
-      }
-    }
-  }
-  if(e.key.toLowerCase()==='p'){var b=document.querySelector('#sdq-wrap .sd-btn.ps');if(b&&b.style.pointerEvents!=='none')sdAns('ps');}
-  if(e.key.toLowerCase()==='p'){var b=document.querySelector('#sdq-wrap .sd-btn.pp');if(b&&b.style.pointerEvents!=='none')sdAns('pp');}
-});
-
-function checkFitb(inputId,fbId,answer,key){
-  var inp=document.getElementById(inputId);
-  var fb=document.getElementById(fbId);
-  if(!inp||inp.disabled)return;
-  var val=inp.value.trim().toLowerCase();
-  var btn=inp.parentElement.querySelector('.fitb-btn');
-  if(!val)return;
-  inp.disabled=true; if(btn)btn.disabled=true;
-  fb.classList.add('show');
-  var ok=val===answer.toLowerCase();
-  inp.classList.add(ok?'ok':'fail');
-  fb.classList.add(ok?'ok':'fail');
-  var exp=FITB[key]||'';
-  fb.innerHTML=ok
-    ?'✓ Correct: <strong>'+answer+'</strong>'+(exp?' — '+exp:'')
-    :'✗ Your answer: <strong>'+(inp.value.trim()||'—')+'</strong> · Correct: <strong>'+answer+'</strong>'+(exp?' — '+exp:'');
-}
-
-// ── REVEAL CARDS ──────────────────────────────────
-function toggleReveal(card){
-  var isOpen=card.classList.contains('open');
-  card.classList.toggle('open');
-  card.setAttribute('aria-expanded',!isOpen?'true':'false');
-}
-
-// ── ERROR DRILL ───────────────────────────────────
-function showErrFix(id,btn){
-  document.getElementById(id).classList.add('show');
-  if(btn){btn.setAttribute('aria-expanded','true');btn.style.display='none';}
-}
-
-// ── PP PARTICIPLE DRILL (sv-drill adapted) ────────
-var ppAnswered={},ppCorrect=0,ppTotal=5;
-function svAns(el,id,isCorrect,correctForm){
-  if(ppAnswered[id])return;
-  ppAnswered[id]=true;
-  if(isCorrect)ppCorrect++;
-  var opts=el.closest('.sv-opts').querySelectorAll('.sv-opt');
-  opts.forEach(function(o){o.style.pointerEvents='none'});
-  var fb=document.getElementById(id+'fb');
-  if(isCorrect){
-    el.classList.add('sv-correct');
-    if(fb){fb.className='sv-fb ok show';fb.innerHTML='✓ Točno! Past participle: <strong>'+correctForm+'</strong>';}
-  } else {
-    el.classList.add('sv-wrong');
-    opts.forEach(function(o){if(o!==el)o.classList.add('sv-reveal');});
-    if(fb){fb.className='sv-fb no show';fb.innerHTML='✗ Netočno. Točan past participle: <strong>'+correctForm+'</strong>';}
-  }
-  if(Object.keys(ppAnswered).length===ppTotal){
-    var box=document.getElementById('sv-score-box');
-    if(box){
-      document.getElementById('sv-score-num').textContent=ppCorrect+'/'+ppTotal;
-      document.getElementById('sv-score-lbl').textContent=
-        ppCorrect===5?'Savršen! Past participles su ti jasni. 🎉':
-        ppCorrect>=4?'Odlično! Još malo ponavljanja.':
-        ppCorrect>=3?'Dobro — ali ponovi tablicu past participles.':
-        'Vrati se na tablicu i nauči past participles napamet.';
-      box.classList.add('show');
-    }
-  }
-}
-
-// ── COPY FORMULA ──────────────────────────────────
-function copyFormula(btn,text){
-  if(!navigator.clipboard){btn.textContent='✗ N/A';return;}
-  navigator.clipboard.writeText(text).then(function(){
-    btn.textContent='✓ Kopirano';
-    btn.classList.add('copied');
-    setTimeout(function(){btn.textContent='copy';btn.classList.remove('copied');},2000);
-  });
-}
-
-// ── SPEED DRILL ────────────────────────────────────
-var SD=[
-  {s:"I ___ that film. It's amazing — you should watch it! (see)", ans:"pp",exp:"Nema točnog vremena — iskustvo s rezultatom (preporuka!). see→seen → have seen."},
-  {s:"Oh no! I ___ my wallet at home. I have no money! (leave)",   ans:"pp",exp:"Rezultat vidljiv sada (nema novca) → PP. He→has left. Nema signal worda — samo kontekst!"},
+  {s:"Oh no! I ___ my wallet at home. I have no money! (leave)",   ans:"pp",exp:"Rezultat vidljiv sada (nema novca) → PP. I→have left. Nema signal worda — samo kontekst!"},
   {s:"They ___ in this city for 20 years. (live)",                 ans:"pp",exp:"'for 20 years' + još traju → PP. They→have lived."},
   {s:"He ___ his keys. He can't find them anywhere. (lose)",       ans:"pp",exp:"Rezultat vidljiv sada (ne može naći) → PP. He→has lost."},
   {s:"The match started at 3 pm. At 4 pm, she ___. (arrive)",      ans:"ps",exp:"Specifični trenutak u prošlosti (at 4 pm) → PS. arrive→arrived."},
@@ -2129,7 +1838,7 @@ function openDiscereModal(){var m=document.getElementById('disc-modal');if(m)m.c
 function closeDiscModal(){var m=document.getElementById('disc-modal');if(m)m.classList.remove('show');}
 function goCheckout(){
   closePwModal();closeDiscModal();
-  if(window.parent&&window.parent!==window){window.parent.postMessage({type:'maturiraj:navigateUrl',url:'/pro'},'*');}
+  window.postMessage({type:'maturiraj:navigateUrl',url:'/pro'},window.location.origin);
 }
 document.addEventListener('keydown',function(e){if(e.key==='Escape'){closePwModal();closeDiscModal();}});
 `;

@@ -1,11 +1,11 @@
 // Maturiraj.hr — Engleski viša razina
-// Poglavlje 14: Esej —Bodovanje i Greške
+// Poglavlje 14: Esej — bodovanje i greške
 // Auto-generirano — ne editirati ručno
 
 export const meta = {
   id: 14,
   slug: "poglavlje14",
-  title: "Esej \u2014Bodovanje i Gre\u0161ke",
+  title: "Esej — bodovanje i greške",
   subtitle: "Rubrika bodovanja \u00b7 4 kriterija \u00b7 tipovi gre\u0161aka \u00b7 anotiran slabiji esej",
   blok: 4,
   blokNaziv: "Writing",
@@ -273,6 +273,9 @@ a{color:inherit;text-decoration:none}
 .paywall-cta:hover{transform:translateY(-1px);box-shadow:0 4px 18px rgba(201,162,39,0.4)}
 .paywall-note{text-align:center;font-family:var(--mono);font-size:10px;color:var(--t3);margin-top:10px}
 .paywall-note strong{color:#4CAF7D}
+
+/* Uski zasloni: kartice i tablice klize unutar sebe, stranica se ne širi. */
+@media(max-width:640px){.tabs-wrap{max-width:100%;overflow-x:auto}.layer table{display:block;max-width:100%;overflow-x:auto}.layer>div{max-width:100%;overflow-x:auto}}
 </style>
 </head>
 <body>
@@ -286,31 +289,31 @@ a{color:inherit;text-decoration:none}
     <span>←</span> Sva poglavlja
   </div>
   <div class="sb-label">// Blok 1 — Start + Ispit</div>
-  <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(1)" style="cursor:pointer"><span class="sb-dot"></span> 01 · Kako izgleda Engleski A</div>
+  <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(1)" style="cursor:pointer"><span class="sb-dot"></span> 01 · Engleski na državnoj maturi</div>
   <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(2)" style="cursor:pointer"><span class="sb-dot"></span> 02 · Kako koristiti skriptu</div>
   <div class="sb-label">// Blok 2 — Grammar Core</div>
   <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(3)" style="cursor:pointer"><span class="sb-dot"></span> 03 · Vremena koja se miješaju</div>
   <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(4)" style="cursor:pointer"><span class="sb-dot"></span> 04 · Perfect vremena</div>
   <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(5)" style="cursor:pointer"><span class="sb-dot"></span> 05 · Conditionals</div>
-  <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(6)" style="cursor:pointer"><span class="sb-dot"></span> 06 · Passive, Reported Speech</div>
-  <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(7)" style="cursor:pointer"><span class="sb-dot"></span> 07 · Modals, Articles, Quantifiers</div>
-  <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(8)" style="cursor:pointer"><span class="sb-dot"></span> 08 · Prepositions i Linkers</div>
+  <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(6)" style="cursor:pointer"><span class="sb-dot"></span> 06 · Passive i Reported Speech</div>
+  <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(7)" style="cursor:pointer"><span class="sb-dot"></span> 07 · Modali, članovi, kvantifikatori</div>
+  <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(8)" style="cursor:pointer"><span class="sb-dot"></span> 08 · Prijedlozi, linkeri, relative clauses</div>
   <div class="sb-label">// Blok 3 — Use of English</div>
-  <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(9)" style="cursor:pointer"><span class="sb-dot"></span> 09 · Što zadatak testira</div>
-  <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(10)" style="cursor:pointer"><span class="sb-dot"></span> 10 · Gap fill i MCQ</div>
-  <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(11)" style="cursor:pointer"><span class="sb-dot"></span> 11 · Word formation</div>
-  <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(12)" style="cursor:pointer"><span class="sb-dot"></span> 12 · Najčešće zamke</div>
+  <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(9)" style="cursor:pointer"><span class="sb-dot"></span> 09 · Word formation</div>
+  <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(10)" style="cursor:pointer"><span class="sb-dot"></span> 10 · Open cloze</div>
+  <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(11)" style="cursor:pointer"><span class="sb-dot"></span> 11 · Key word transformation</div>
+  <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(12)" style="cursor:pointer"><span class="sb-dot"></span> 12 · Multiple choice cloze</div>
   <div class="sb-label">// Blok 4 — Writing</div>
-  <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(13)" style="cursor:pointer"><span class="sb-dot"></span> 13 · Dobar maturalni esej</div>
-  <div class="sb-item active" onclick="closeMobDrawer();navigateChapter(14)" style="cursor:pointer"><span class="sb-dot"></span> 14 · Struktura eseja</div>
-  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(15)" style="cursor:pointer"><span class="sb-dot"></span> 15 · Linking words i vocabulary</div>
-  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(16)" style="cursor:pointer"><span class="sb-dot"></span> 16 · Greške + model essay</div>
+  <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(13)" style="cursor:pointer"><span class="sb-dot"></span> 13 · Esej — argumentacija</div>
+  <div class="sb-item active" onclick="closeMobDrawer();navigateChapter(14)" style="cursor:pointer"><span class="sb-dot"></span> 14 · Esej — bodovanje i greške</div>
+  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(15)" style="cursor:pointer"><span class="sb-dot"></span> 15 · E-mail i formalno pismo</div>
+  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(16)" style="cursor:pointer"><span class="sb-dot"></span> 16 · Članak i recenzija</div>
   <div class="sb-label">// Blok 5 — Reading + Listening</div>
-  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(17)" style="cursor:pointer"><span class="sb-dot"></span> 17 · Reading strategije</div>
-  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(18)" style="cursor:pointer"><span class="sb-dot"></span> 18 · Listening strategije</div>
+  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(17)" style="cursor:pointer"><span class="sb-dot"></span> 17 · Reading i listening — strategija</div>
+  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(18)" style="cursor:pointer"><span class="sb-dot"></span> 18 · Reading — tipovi pitanja</div>
   <div class="sb-label">// Blok 6 — Vocab + Exam</div>
-  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(19)" style="cursor:pointer"><span class="sb-dot"></span> 19 · Vocabulary for Matura</div>
-  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(20)" style="cursor:pointer"><span class="sb-dot"></span> 20 · Final Exam Survival</div>
+  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(19)" style="cursor:pointer"><span class="sb-dot"></span> 19 · Vokabular i frazalni glagoli</div>
+  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(20)" style="cursor:pointer"><span class="sb-dot"></span> 20 · Završna priprema</div>
 </div>
 
 
@@ -326,32 +329,32 @@ a{color:inherit;text-decoration:none}
     <span style="font-size:10px">←</span> Sva poglavlja
   </div>
   <div class="sb-label">// Blok 1 — Start + Ispit</div>
-  <div class="sb-item done-ch" onclick="navigateChapter(1)" style="cursor:pointer"><span class="sb-dot"></span>01 · Kako izgleda Engleski A</div>
+  <div class="sb-item done-ch" onclick="navigateChapter(1)" style="cursor:pointer"><span class="sb-dot"></span>01 · Engleski na državnoj maturi</div>
   <div class="sb-item done-ch" onclick="navigateChapter(2)" style="cursor:pointer"><span class="sb-dot"></span>02 · Kako koristiti skriptu</div>
   <div class="sb-label">// Blok 2 — Grammar Core</div>
   <div class="sb-item done-ch" onclick="navigateChapter(3)" style="cursor:pointer"><span class="sb-dot"></span>03 · Vremena koja se miješaju</div>
   <div class="sb-item done-ch" onclick="navigateChapter(4)" style="cursor:pointer"><span class="sb-dot"></span>04 · Perfect vremena</div>
   <div class="sb-item done-ch" onclick="navigateChapter(5)" style="cursor:pointer"><span class="sb-dot"></span>05 · Conditionals</div>
-  <div class="sb-item done-ch" onclick="navigateChapter(6)" style="cursor:pointer"><span class="sb-dot"></span>06 · Passive, Reported Speech</div>
-  <div class="sb-item done-ch" onclick="navigateChapter(7)" style="cursor:pointer"><span class="sb-dot"></span>07 · Modals, Articles, Quantifiers</div>
-  <div class="sb-item done-ch" onclick="navigateChapter(8)" style="cursor:pointer"><span class="sb-dot"></span>08 · Prepositions i Linkers</div>
+  <div class="sb-item done-ch" onclick="navigateChapter(6)" style="cursor:pointer"><span class="sb-dot"></span>06 · Passive i Reported Speech</div>
+  <div class="sb-item done-ch" onclick="navigateChapter(7)" style="cursor:pointer"><span class="sb-dot"></span>07 · Modali, članovi, kvantifikatori</div>
+  <div class="sb-item done-ch" onclick="navigateChapter(8)" style="cursor:pointer"><span class="sb-dot"></span>08 · Prijedlozi, linkeri, relative clauses</div>
   <div class="sb-label">// Blok 3 — Use of English</div>
-  <div class="sb-item done-ch" onclick="navigateChapter(9)" style="cursor:pointer"><span class="sb-dot"></span>09 · Što zadatak testira</div>
-  <div class="sb-item done-ch" onclick="navigateChapter(10)" style="cursor:pointer"><span class="sb-dot"></span>10 · Gap fill i MCQ</div>
-  <div class="sb-item done-ch" onclick="navigateChapter(11)" style="cursor:pointer"><span class="sb-dot"></span>11 · Word formation</div>
-  <div class="sb-item done-ch" onclick="navigateChapter(12)" style="cursor:pointer"><span class="sb-dot"></span>12 · Najčešće zamke</div>
+  <div class="sb-item done-ch" onclick="navigateChapter(9)" style="cursor:pointer"><span class="sb-dot"></span>09 · Word formation</div>
+  <div class="sb-item done-ch" onclick="navigateChapter(10)" style="cursor:pointer"><span class="sb-dot"></span>10 · Open cloze</div>
+  <div class="sb-item done-ch" onclick="navigateChapter(11)" style="cursor:pointer"><span class="sb-dot"></span>11 · Key word transformation</div>
+  <div class="sb-item done-ch" onclick="navigateChapter(12)" style="cursor:pointer"><span class="sb-dot"></span>12 · Multiple choice cloze</div>
   <div class="sb-label">// Blok 4 — Writing</div>
-  <div class="sb-item done-ch" onclick="navigateChapter(13)" style="cursor:pointer"><span class="sb-dot"></span>13 · Dobar maturalni esej</div>
-  <div class="sb-item active" onclick="navigateChapter(14)" style="cursor:pointer"><span class="sb-dot"></span>14 · Struktura eseja</div>
-  <div class="sb-item" onclick="navigateChapter(15)" style="cursor:pointer"><span class="sb-dot"></span>15 · Linking words i vocabulary</div>
-  <div class="sb-item" onclick="navigateChapter(16)" style="cursor:pointer"><span class="sb-dot"></span>16 · Greške + model essay</div>
+  <div class="sb-item done-ch" onclick="navigateChapter(13)" style="cursor:pointer"><span class="sb-dot"></span>13 · Esej — argumentacija</div>
+  <div class="sb-item active" onclick="navigateChapter(14)" style="cursor:pointer"><span class="sb-dot"></span>14 · Esej — bodovanje i greške</div>
+  <div class="sb-item" onclick="navigateChapter(15)" style="cursor:pointer"><span class="sb-dot"></span>15 · E-mail i formalno pismo</div>
+  <div class="sb-item" onclick="navigateChapter(16)" style="cursor:pointer"><span class="sb-dot"></span>16 · Članak i recenzija</div>
   <div class="sb-label">// Blok 5 — Reading + Listening</div>
-  <div class="sb-item" onclick="navigateChapter(17)" style="cursor:pointer"><span class="sb-dot"></span>17 · Reading strategije</div>
-  <div class="sb-item" onclick="navigateChapter(18)" style="cursor:pointer"><span class="sb-dot"></span>18 · Listening strategije</div>
+  <div class="sb-item" onclick="navigateChapter(17)" style="cursor:pointer"><span class="sb-dot"></span>17 · Reading i listening — strategija</div>
+  <div class="sb-item" onclick="navigateChapter(18)" style="cursor:pointer"><span class="sb-dot"></span>18 · Reading — tipovi pitanja</div>
   <div class="sb-label">// Blok 6 — Vocab + Exam</div>
-  <div class="sb-item" onclick="navigateChapter(19)" style="cursor:pointer"><span class="sb-dot"></span>19 · Vocabulary for Matura</div>
-  <div class="sb-item" onclick="navigateChapter(20)" style="cursor:pointer"><span class="sb-dot"></span>20 · Final Exam Survival</div>
-<div class="sb-footer">14 / 20 · struktura eseja<br>maturiraj.hr</div>
+  <div class="sb-item" onclick="navigateChapter(19)" style="cursor:pointer"><span class="sb-dot"></span>19 · Vokabular i frazalni glagoli</div>
+  <div class="sb-item" onclick="navigateChapter(20)" style="cursor:pointer"><span class="sb-dot"></span>20 · Završna priprema</div>
+<div class="sb-footer">14 / 20 · esej — bodovanje i greške<br>maturiraj.hr</div>
 </nav>
 
 
@@ -403,17 +406,17 @@ a{color:inherit;text-decoration:none}
     <div class="sec-label">// kako te ocjenjuju na maturi</div>
     <div class="stat-grid">
       <div class="stat-card"><div class="stat-icon blue">5 bod.</div><div class="stat-name">Sadržaj i zadatak</div><div class="stat-desc">Relevantni argumenti, obje strane, zaključak koji odgovara na zadatak. Čitač gleda: jesi li napisao što je traženo?</div></div>
-      <div class="stat-card"><div class="stat-icon green">5 bod.</div><div class="stat-name">Organizacija</div><div class="stat-desc">Jasni odlomci, logičan slijed, linking words. Bez paragraphs = automatski -2. Bez linkera = -1 do -2.</div></div>
-      <div class="stat-card"><div class="stat-icon gold">5 bod.</div><div class="stat-name">Vokabular</div><div class="stat-desc">Raznolikost, preciznost, registar. Ponavljanje istih 5 riječi = slab vokabular. Formalni izrazi = bonus.</div></div>
+      <div class="stat-card"><div class="stat-icon green">5 bod.</div><div class="stat-name">Organizacija</div><div class="stat-desc">Jasni odlomci, logičan slijed, linking words. Odlomci moraju biti jasno odvojeni, a kohezivna sredstva učinkovita i raznolika.</div></div>
+      <div class="stat-card"><div class="stat-icon gold">5 bod.</div><div class="stat-name">Vokabular</div><div class="stat-desc">Raznolikost, preciznost, registar. Ponavljanje istih 5 riječi = slab vokabular. Boduju se raspon i točnost.</div></div>
       <div class="stat-card"><div class="stat-icon violet">5 bod.</div><div class="stat-name">Gramatika</div><div class="stat-desc">Točnost i kompleksnost. Mali broj grešaka + složene strukture = dobar bod. Puno grešaka = nizak bod čak i s dobrim sadržajem.</div></div>
     </div>
     <div class="sec-label">// 5 najčešćih greški koje smanjuju bodove</div>
     <div class="panic-box">
       <div class="panic-hd">🇬🇧 top 5 grešaka koje smanjuju ocjenu</div>
       <div class="panic-body">
-        <div class="panic-step"><div class="panic-num" style="background:var(--red)">1</div><div class="panic-text"><b>Premalo ili previše riječi.</b> Ispod 180 = automatska kazna na sadržaju. Iznad 210 = više grešaka, manja preciznost. Broji svaku !</div></div>
-        <div class="panic-step"><div class="panic-num" style="background:var(--union-red)">2</div><div class="panic-text"><b>Samo jedna strana argumenta.</b> For-and-against bez "against" = zadatak nije ispunjen → maksimalno 3/5 za sadržaj.</div></div>
-        <div class="panic-step"><div class="panic-num" style="background:var(--amber)">3</div><div class="panic-text"><b>Nema odlomaka.</b> Cijeli esej kao jedan blok = 0–1 bod za organizaciju. Svaki odlomak mora biti jasno odvojen.</div></div>
+        <div class="panic-step"><div class="panic-num" style="background:var(--red)">1</div><div class="panic-text"><b>Premalo riječi.</b> Manje od 200 riječi oduzima bodove na Izvršenju zadatka. Više od 250 ne donosi dodatne bodove. Prebroji riječi!</div></div>
+        <div class="panic-step"><div class="panic-num" style="background:var(--union-red)">2</div><div class="panic-text"><b>Samo jedna strana argumenta.</b> Bez druge strane → najviše 3/5 za Izvršenje zadatka.</div></div>
+        <div class="panic-step"><div class="panic-num" style="background:var(--amber)">3</div><div class="panic-text"><b>Nema odlomaka.</b> Esej u jednom bloku gubi bodove na Koherenciji i koheziji. Svaki odlomak mora biti jasno odvojen.</div></div>
         <div class="panic-step"><div class="panic-num" style="background:var(--gold)">4</div><div class="panic-text"><b>Ponavljanje istih riječi.</b> "important" u svakoj rečenici, "also" svuda = loš vokabular. Koristi sinonime i formalne alternative.</div></div>
         <div class="panic-step"><div class="panic-num" style="background:var(--blue)">5</div><div class="panic-text"><b>Jednostavne kratke rečenice.</b> "Social media is bad. It is addictive. Kids use it too much." = slab grammar. Spajaj rečenice, koristi subordinate clauses.</div></div>
       </div>
@@ -422,13 +425,13 @@ a{color:inherit;text-decoration:none}
     <div class="reveal-card" onclick="toggleReveal(this)" role="button" aria-expanded="false">
       <div class="reveal-q"><span class="rq-icon">🔵</span><span>Kako dobiti 5/5 za organizaciju</span><span class="reveal-arrow">▼</span></div>
       <div class="reveal-ans">
-        <b>Obavezan uvjet:</b> Jasna podjela na 4 odlomka s praznim redom između.<br><br>
+        <b>Obavezan uvjet:</b> Jasna podjela na 4 odlomka. Prvi red svakog odlomka uvuci.<br><br>
         <b>Linking words na svakom spoju:</b><br>
         Između odlomka 1→2: "One of the main advantages..." (ne počinjati s Furthermore odmah)<br>
         Unutar odlomaka: "Furthermore, / Moreover, / In addition,"<br>
         Odlomak 2→3: "On the other hand, / However, / Despite this,"<br>
         Zaključak: "On balance, / Taking everything into account,"<br><br>
-        <span class="note">Tip: Topic sentence na početku svakog body odlomka = +0.5 boda za organizaciju.</span>
+        <span class="note">Tip: katalog savjetuje da svaki odlomak započneš tematskom rečenicom preoblikovanom svojim riječima.</span>
       </div>
     </div>
     <div class="reveal-card" onclick="toggleReveal(this)" role="button" aria-expanded="false">
@@ -471,7 +474,7 @@ a{color:inherit;text-decoration:none}
       </div>
     </div>
     <div class="nav-row">
-      <a href="poglavlje13.html" class="nav-btn">← Poglavlje 13</a>
+      <button type="button" class="nav-btn" onclick="navigateChapter(13)">← Poglavlje 13</button>
       <span class="nav-btn primary" onclick="switchTab(1)">Rubrika bodovanja →</span>
     </div>
   </div><!-- /l0 -->
@@ -496,7 +499,7 @@ a{color:inherit;text-decoration:none}
 
     <!-- RUBRIKA -->
     <div id="sec-rubric" class="sec-label">// kompletna rubrika bodovanja — 4 kriterija × 5 bodova</div>
-    <p class="prose">Svaki od 4 kriterija nosi maksimalno 5 bodova. Bodovi 1–5 odgovaraju opisima ispod. Ocjenjivač koristi <em>holistic approach</em> — gleda cjelokupni dojam, ne samo broji greške.</p>
+    <p class="prose">Svaki od 4 kriterija nosi maksimalno 5 bodova. Bodovi 1–5 odgovaraju opisima ispod. Nazivi u službenoj ljestvici su: Izvršenje zadatka, Koherencija i kohezija, Vokabular, Gramatika. Ako su opisivači unutar kriterija na različitoj razini, vrijedi niža.</p>
     <div class="rubric">
       <div class="rubric-head">
         <div class="rh-cell crit">Kriterij</div>
@@ -544,18 +547,18 @@ a{color:inherit;text-decoration:none}
       <div class="callout-body">
         <div class="callout-title">Kako misli ocjenjivač — praktična matematika</div>
         <div class="callout-text">
-          4×5 = <b>20 bodova</b> → izvrsno (A)<br>
-          4×4 = <b>16 bodova</b> → vrlo dobro (B)<br>
-          4×3 = <b>12 bodova</b> → zadovoljava (C)<br>
+          4×5 = 20 bodova → najviši rezultat<br>
+          4×4 = 16 bodova<br>
+          4×3 = 12 bodova<br>
           Jedna loša organizacija (1/5) + ostalo 4/5 = <b>13 bodova</b><br>
-          <b>Strategija:</b> Nikad ne žrtvuj organizaciju. Lakše je dobiti 4/5 za organizaciju nego 5/5 za gramatiku.
+          <b>Strategija:</b> Nikad ne žrtvuj organizaciju. A pazi i na Izvršenje zadatka: s 2 boda ondje ostali kriteriji ne mogu dobiti više od 4.
         </div>
       </div>
     </div>
 
     <!-- SADRŽAJ -->
     <div id="sec-content" class="sec-label" style="margin-top:36px">// kriterij 1 — sadržaj i zadatak</div>
-    <p class="prose">Ocjenjivač provjerava: <em>Je li učenik odgovorio na pitanje? Jesu li oba zadatka ispunjena? Jesu li argumenti relevantni i razvijeni?</em></p>
+    <p class="prose">Ocjenjivač provjerava: <em>Je li učenik odgovorio na pitanje? Jesu li obrađeni uvod, obje strane i zaključak? Je li izneseno vlastito mišljenje? Jesu li argumenti relevantni i razvijeni?</em></p>
     <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:14px 0 20px">
       <div style="background:var(--bg-card);border:1px solid var(--brit-green-bd);border-radius:var(--r3);padding:14px">
         <div style="font-family:var(--mono);font-size:10px;font-weight:700;color:var(--brit-green);margin-bottom:10px;padding-bottom:8px;border-bottom:1px solid var(--bd);letter-spacing:1.5px">✓ DONOSI BODOVE</div>
@@ -563,7 +566,7 @@ a{color:inherit;text-decoration:none}
           ✓ Argumenti relevantni za temu<br>
           ✓ Svaki argument elaboriran (ne samo lista)<br>
           ✓ Obje strane pokrivene (za + protiv)<br>
-          ✓ Zaključak koji sintetizira obje strane<br>
+          ✓ Zaključak koji sažima obje strane i iznosi vlastito mišljenje<br>
           ✓ Specifični primjeri ili reference<br>
           ✓ Proporcionalna raspodjela prostora
         </div>
@@ -575,7 +578,7 @@ a{color:inherit;text-decoration:none}
           ✗ Argumenti bez elaboracije (lista bez razrade)<br>
           ✗ Irelevantno divagiranje od teme<br>
           ✗ Zaključak koji ponavlja uvod doslovno<br>
-          ✗ Premalo ili previše teksta (< 180 ili > 210)<br>
+          ✗ Manje od 200 riječi<br>
           ✗ Odgovaranje na drugu temu od zadane
         </div>
       </div>
@@ -584,13 +587,13 @@ a{color:inherit;text-decoration:none}
     <!-- ORGANIZACIJA -->
     <div id="sec-org" class="sec-label" style="margin-top:36px">// kriterij 2 — organizacija i kohezija</div>
     <div style="background:var(--bg-card);border:1px solid var(--bd-mid);border-radius:var(--r3);overflow:hidden;margin:14px 0 20px">
-      <div style="padding:10px 16px;background:var(--bg-surface);border-bottom:1px solid var(--bd);font-family:var(--mono);font-size:10px;font-weight:700;letter-spacing:1.5px;color:var(--t3)">BODOVI ZA ORGANIZACIJU — ŠTO TOČNO GLEDAJU</div>
+      <div style="padding:10px 16px;background:var(--bg-surface);border-bottom:1px solid var(--bd);font-family:var(--mono);font-size:10px;font-weight:700;letter-spacing:1.5px;color:var(--t3)">KOHERENCIJA I KOHEZIJA — PROVJERI</div>
       <div style="padding:14px 16px;display:flex;flex-direction:column;gap:8px">
-        <div style="display:flex;align-items:center;gap:10px"><div style="width:28px;height:20px;background:var(--brit-green-dim);border:1px solid var(--brit-green-bd);border-radius:var(--r1);display:flex;align-items:center;justify-content:center;font-family:var(--mono);font-size:10px;font-weight:700;color:var(--brit-green);flex-shrink:0">+1</div><div style="font-size:13px;color:var(--t2)">Jasna podjela na 4 odlomka s vidljivim razmakom</div></div>
-        <div style="display:flex;align-items:center;gap:10px"><div style="width:28px;height:20px;background:var(--brit-green-dim);border:1px solid var(--brit-green-bd);border-radius:var(--r1);display:flex;align-items:center;justify-content:center;font-family:var(--mono);font-size:10px;font-weight:700;color:var(--brit-green);flex-shrink:0">+1</div><div style="font-size:13px;color:var(--t2)">Topic sentence na početku svakog body odlomka</div></div>
-        <div style="display:flex;align-items:center;gap:10px"><div style="width:28px;height:20px;background:var(--brit-green-dim);border:1px solid var(--brit-green-bd);border-radius:var(--r1);display:flex;align-items:center;justify-content:center;font-family:var(--mono);font-size:10px;font-weight:700;color:var(--brit-green);flex-shrink:0">+1</div><div style="font-size:13px;color:var(--t2)">Linking words između svake glavne ideje (unutar i između odlomaka)</div></div>
-        <div style="display:flex;align-items:center;gap:10px"><div style="width:28px;height:20px;background:var(--brit-green-dim);border:1px solid var(--brit-green-bd);border-radius:var(--r1);display:flex;align-items:center;justify-content:center;font-family:var(--mono);font-size:10px;font-weight:700;color:var(--brit-green);flex-shrink:0">+1</div><div style="font-size:13px;color:var(--t2)">Jasan prijelaz iz odlomka Za u odlomak Kontra (jak kontrastni linker)</div></div>
-        <div style="display:flex;align-items:center;gap:10px"><div style="width:28px;height:20px;background:var(--brit-green-dim);border:1px solid var(--brit-green-bd);border-radius:var(--r1);display:flex;align-items:center;justify-content:center;font-family:var(--mono);font-size:10px;font-weight:700;color:var(--brit-green);flex-shrink:0">+1</div><div style="font-size:13px;color:var(--t2)">Zaključak koji se jasno razlikuje od uvoda i nudi sintezu</div></div>
+        <div style="display:flex;align-items:center;gap:10px"><div style="width:28px;height:20px;background:var(--brit-green-dim);border:1px solid var(--brit-green-bd);border-radius:var(--r1);display:flex;align-items:center;justify-content:center;font-family:var(--mono);font-size:10px;font-weight:700;color:var(--brit-green);flex-shrink:0">✓</div><div style="font-size:13px;color:var(--t2)">Jasna podjela na 4 odlomka s vidljivim razmakom</div></div>
+        <div style="display:flex;align-items:center;gap:10px"><div style="width:28px;height:20px;background:var(--brit-green-dim);border:1px solid var(--brit-green-bd);border-radius:var(--r1);display:flex;align-items:center;justify-content:center;font-family:var(--mono);font-size:10px;font-weight:700;color:var(--brit-green);flex-shrink:0">✓</div><div style="font-size:13px;color:var(--t2)">Topic sentence na početku svakog body odlomka</div></div>
+        <div style="display:flex;align-items:center;gap:10px"><div style="width:28px;height:20px;background:var(--brit-green-dim);border:1px solid var(--brit-green-bd);border-radius:var(--r1);display:flex;align-items:center;justify-content:center;font-family:var(--mono);font-size:10px;font-weight:700;color:var(--brit-green);flex-shrink:0">✓</div><div style="font-size:13px;color:var(--t2)">Linking words između svake glavne ideje (unutar i između odlomaka)</div></div>
+        <div style="display:flex;align-items:center;gap:10px"><div style="width:28px;height:20px;background:var(--brit-green-dim);border:1px solid var(--brit-green-bd);border-radius:var(--r1);display:flex;align-items:center;justify-content:center;font-family:var(--mono);font-size:10px;font-weight:700;color:var(--brit-green);flex-shrink:0">✓</div><div style="font-size:13px;color:var(--t2)">Jasan prijelaz iz odlomka Za u odlomak Kontra (jak kontrastni linker)</div></div>
+        <div style="display:flex;align-items:center;gap:10px"><div style="width:28px;height:20px;background:var(--brit-green-dim);border:1px solid var(--brit-green-bd);border-radius:var(--r1);display:flex;align-items:center;justify-content:center;font-family:var(--mono);font-size:10px;font-weight:700;color:var(--brit-green);flex-shrink:0">✓</div><div style="font-size:13px;color:var(--t2)">Zaključak koji se jasno razlikuje od uvoda i nudi sintezu</div></div>
       </div>
     </div>
 
@@ -606,13 +609,13 @@ a{color:inherit;text-decoration:none}
         <tr><td class="bad">get better</td><td class="good">improve / enhance / advance</td><td style="color:var(--t2);font-size:12px">Phrasal → formal verb</td></tr>
         <tr><td class="bad">because of this</td><td class="good">as a result / consequently / therefore</td><td style="color:var(--t2);font-size:12px">Formal linker</td></tr>
         <tr><td class="bad">also</td><td class="good">furthermore / moreover / in addition</td><td style="color:var(--t2);font-size:12px">Upgrade addition linker</td></tr>
-        <tr><td class="bad">I think this is bad</td><td class="good">it could be argued that this has a detrimental effect</td><td style="color:var(--t2);font-size:12px">No "I" + colocation</td></tr>
+        <tr><td class="bad">I think this is bad</td><td class="good">it could be argued that this has a detrimental effect</td><td style="color:var(--t2);font-size:12px">Općenita tvrdnja → preciznija</td></tr>
       </tbody>
     </table>
 
     <!-- GRAMATIKA -->
     <div id="sec-grammar" class="sec-label" style="margin-top:36px">// kriterij 4 — gramatika i kompleksnost</div>
-    <p class="prose">Visok gramatički bod zahtijeva i <em>točnost</em> i <em>raznolikost struktura</em>. Samo točne ali jednostavne rečenice = 3/5. Treba kombinirati oboje.</p>
+    <p class="prose">Visok gramatički bod zahtijeva i <em>točnost</em> i <em>raznolikost struktura</em>. Za 4 i više bodova u eseju se često pojavljuju složene strukture.</p>
     <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:14px 0 20px">
       <div style="background:var(--bg-card);border:1px solid var(--bd-mid);border-radius:var(--r3);padding:14px">
         <div style="font-family:var(--mono);font-size:10px;font-weight:700;color:var(--violet);margin-bottom:10px;padding-bottom:8px;border-bottom:1px solid var(--bd);letter-spacing:1.5px">ŽELJENE STRUKTURE</div>
@@ -646,26 +649,28 @@ a{color:inherit;text-decoration:none}
         <div style="padding:10px 14px;font-family:var(--mono);font-size:10px;font-weight:700;letter-spacing:1.5px;color:var(--t3);border-right:1px solid var(--bd);background:var(--bg-surface)">STATUS</div>
         <div style="padding:10px 14px;font-family:var(--mono);font-size:10px;font-weight:700;letter-spacing:1.5px;color:var(--t3);background:var(--bg-surface)">POSLJEDICA</div>
       </div>
-      <div style="display:grid;grid-template-columns:1fr 1fr 1fr;border-bottom:1px solid var(--bd)"><div style="padding:9px 14px;font-size:13px;color:var(--red);border-right:1px solid var(--bd);font-family:var(--mono);font-weight:700">< 160 words</div><div style="padding:9px 14px;font-size:13px;color:var(--red);border-right:1px solid var(--bd)">Ozbiljna kazna</div><div style="padding:9px 14px;font-size:13px;color:var(--t2)">Sadržaj automatski max 2/5</div></div>
-      <div style="display:grid;grid-template-columns:1fr 1fr 1fr;border-bottom:1px solid var(--bd)"><div style="padding:9px 14px;font-size:13px;color:var(--amber);border-right:1px solid var(--bd);font-family:var(--mono);font-weight:700">160–179</div><div style="padding:9px 14px;font-size:13px;color:var(--amber);border-right:1px solid var(--bd)">Manja kazna</div><div style="padding:9px 14px;font-size:13px;color:var(--t2)">Sadržaj -1 bod</div></div>
-      <div style="display:grid;grid-template-columns:1fr 1fr 1fr;border-bottom:1px solid var(--bd)"><div style="padding:9px 14px;font-size:13px;color:var(--brit-green);border-right:1px solid var(--bd);font-family:var(--mono);font-weight:700">180–200</div><div style="padding:9px 14px;font-size:13px;color:var(--brit-green);border-right:1px solid var(--bd)">✓ Idealno</div><div style="padding:9px 14px;font-size:13px;color:var(--t2)">Nema kazne za broj riječi</div></div>
-      <div style="display:grid;grid-template-columns:1fr 1fr 1fr"><div style="padding:9px 14px;font-size:13px;color:var(--amber);border-right:1px solid var(--bd);font-family:var(--mono);font-weight:700">> 210 words</div><div style="padding:9px 14px;font-size:13px;color:var(--amber);border-right:1px solid var(--bd)">Rizično</div><div style="padding:9px 14px;font-size:13px;color:var(--t2)">Više grešaka, manja preciznost, nema bonusa</div></div>
+      <div style="display:grid;grid-template-columns:1fr 1fr 1fr;border-bottom:1px solid var(--bd)"><div style="padding:9px 14px;font-size:13px;color:var(--brit-green);border-right:1px solid var(--bd);font-family:var(--mono);font-weight:700">200–250 (i više)</div><div style="padding:9px 14px;font-size:13px;color:var(--brit-green);border-right:1px solid var(--bd)">✓ Dovoljno</div><div style="padding:9px 14px;font-size:13px;color:var(--t2)">Nema oduzimanja. Više od 250 riječi ne donosi dodatne bodove.</div></div>
+      <div style="display:grid;grid-template-columns:1fr 1fr 1fr;border-bottom:1px solid var(--bd)"><div style="padding:9px 14px;font-size:13px;color:var(--amber);border-right:1px solid var(--bd);font-family:var(--mono);font-weight:700">170–199</div><div style="padding:9px 14px;font-size:13px;color:var(--amber);border-right:1px solid var(--bd)">−1 bod</div><div style="padding:9px 14px;font-size:13px;color:var(--t2)">Izvršenje zadatka</div></div>
+      <div style="display:grid;grid-template-columns:1fr 1fr 1fr;border-bottom:1px solid var(--bd)"><div style="padding:9px 14px;font-size:13px;color:var(--amber);border-right:1px solid var(--bd);font-family:var(--mono);font-weight:700">140–169</div><div style="padding:9px 14px;font-size:13px;color:var(--amber);border-right:1px solid var(--bd)">−2 boda</div><div style="padding:9px 14px;font-size:13px;color:var(--t2)">Izvršenje zadatka</div></div>
+      <div style="display:grid;grid-template-columns:1fr 1fr 1fr;border-bottom:1px solid var(--bd)"><div style="padding:9px 14px;font-size:13px;color:var(--red);border-right:1px solid var(--bd);font-family:var(--mono);font-weight:700">110–139</div><div style="padding:9px 14px;font-size:13px;color:var(--red);border-right:1px solid var(--bd)">−3 boda</div><div style="padding:9px 14px;font-size:13px;color:var(--t2)">Izvršenje zadatka</div></div>
+      <div style="display:grid;grid-template-columns:1fr 1fr 1fr;border-bottom:1px solid var(--bd)"><div style="padding:9px 14px;font-size:13px;color:var(--red);border-right:1px solid var(--bd);font-family:var(--mono);font-weight:700">70–109</div><div style="padding:9px 14px;font-size:13px;color:var(--red);border-right:1px solid var(--bd)">−4 boda</div><div style="padding:9px 14px;font-size:13px;color:var(--t2)">Izvršenje zadatka</div></div>
+      <div style="display:grid;grid-template-columns:1fr 1fr 1fr"><div style="padding:9px 14px;font-size:13px;color:var(--red);border-right:1px solid var(--bd);font-family:var(--mono);font-weight:700">manje od 70</div><div style="padding:9px 14px;font-size:13px;color:var(--red);border-right:1px solid var(--bd)">0 bodova</div><div style="padding:9px 14px;font-size:13px;color:var(--t2)">Preostali kriteriji ne mogu dobiti više od 1 boda</div></div>
     </div>
     <div class="callout callout-tip">
       <div class="callout-icon">💡</div>
       <div class="callout-body">
         <div class="callout-title">Kako brzo procijeniti broj riječi na ispitu</div>
-        <div class="callout-text">Napiši esej, zatim broji retke. Prosječni red ima ~10–12 riječi. <b>17–20 redaka = ~180–200 words.</b><br>
-        Alternativno: svaki odlomak ~45–50 words. 4 odlomka × 47 = ~188 words. Zapamti ovo kao vodič.</div>
+        <div class="callout-text">Napiši esej, zatim broji retke. Prosječni red ima ~10–12 riječi. <b>20–23 retka = oko 220–250 riječi.</b><br>
+        Alternativno: uvod i zaključak po oko 45 riječi, dva glavna odlomka po oko 70 = oko 230 riječi. Na kraju ipak prebroji.</div>
       </div>
     </div>
 
     <!-- UPGRADE FRAZE -->
     <div id="sec-upgrade" class="sec-label" style="margin-top:36px">// upgrade fraze — direktno dižu ocjenu</div>
-    <p class="prose">Ove fraze su ono što razlikuje ocjenu 4 od ocjene 5. Nauči ih napamet i ugradi u svaki esej.</p>
+    <p class="prose">Ove fraze proširuju raspon vokabulara. Upotrijebi one koje odgovaraju temi, a ne sve odjednom.</p>
     <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:14px 0 24px">
       <div style="background:var(--bg-card);border:1px solid var(--bd-mid);border-radius:var(--r3);padding:14px">
-        <div style="font-family:var(--mono);font-size:10px;font-weight:700;color:var(--blue);margin-bottom:10px;padding-bottom:8px;border-bottom:1px solid var(--bd);letter-spacing:1.5px">COLLOCATIONS KOJE IMPRESS-IRAJU</div>
+        <div style="font-family:var(--mono);font-size:10px;font-weight:700;color:var(--blue);margin-bottom:10px;padding-bottom:8px;border-bottom:1px solid var(--bd);letter-spacing:1.5px">KORISNE KOLOKACIJE</div>
         <div style="font-size:12.5px;color:var(--t2);line-height:2">
           <span style="color:var(--t1)">have a significant impact on</span><br>
           <span style="color:var(--t1)">play a crucial role in</span><br>
@@ -758,7 +763,7 @@ a{color:inherit;text-decoration:none}
   <!-- ═══ LAYER 2 ═══ -->
   <div class="layer" id="l2">
     <div class="sec-label">// anotiran slabiji esej — pronađi greške</div>
-    <p style="font-size:13px;color:var(--t2);font-family:var(--mono);margin-bottom:14px">Isti zadatak kao etalon iz P13 (smartphones in schools). Ovaj esej bi dobio oko <b>10–12/20</b>. Pređi mišem po podcrtan dijelovima da vidiš komentar.</p>
+    <p style="font-size:13px;color:var(--t2);font-family:var(--mono);margin-bottom:14px">Isti zadatak kao etalon iz P13 (smartphones in schools). Procjena: oko 10–12/20. Zbog 160-ak riječi gubi 2 boda na Izvršenju zadatka. Prijeđi mišem preko podcrtanih dijelova da vidiš komentar.</p>
 
     <div class="annot-essay">
       <div class="ae-head">
@@ -781,7 +786,7 @@ a{color:inherit;text-decoration:none}
         </div>
       </div>
       <div class="ae-legend">
-        <div class="ae-leg-item"><div class="ae-leg-box" style="background:var(--red-dim);border:1px solid var(--red-border)"></div>Greška (pređi mišem za komentar)</div>
+        <div class="ae-leg-item"><div class="ae-leg-box" style="background:var(--red-dim);border:1px solid var(--red-border)"></div>Greška (prijeđi mišem za komentar)</div>
         <div class="ae-leg-item"><div class="ae-leg-box" style="background:var(--brit-green-dim);border:1px solid var(--brit-green-bd)"></div>Dobro</div>
       </div>
     </div>
@@ -818,17 +823,17 @@ a{color:inherit;text-decoration:none}
     </table>
 
     <div class="sec-label" style="margin-top:28px">// interaktivni error quiz — prepoznaj grešku</div>
-    <p style="font-size:13px;color:var(--t2);font-family:var(--mono);margin-bottom:16px">5 rečenica iz studentskih eseja + 3 rubna slučaja bodovanja. Za svaku — koji je problem?</p>
+    <p style="font-size:13px;color:var(--t2);font-family:var(--mono);margin-bottom:16px">6 rečenica iz učeničkih eseja + 3 rubna slučaja bodovanja. Za svaku — koji je problem?</p>
 
     <div id="errorQuiz"></div>
 
     <div style="font-family:var(--mono);font-size:9.5px;font-weight:500;letter-spacing:2px;color:var(--t3);text-transform:uppercase;margin:24px 0 10px;padding-bottom:8px;border-bottom:1px solid var(--bd)">// rubni slučajevi — što razlikuje 14/20 od 18/20</div>
-    <p style="font-size:13px;color:var(--t2);font-family:var(--mono);margin-bottom:4px">Pitanja 6–8 su u quizu iznad — testiraju granična pravila bodovanja koja ocjenjivači primjenjuju različito. Provjeri jesi li ih točno odgovorio/la.</p>
+    <p style="font-size:13px;color:var(--t2);font-family:var(--mono);margin-bottom:4px">Pitanja 7–9 u kvizu iznad provjeravaju pravila o broju riječi i vlastitom mišljenju iz ispitnog kataloga.</p>
 
     <div class="discere-box" style="margin-top:32px">
       <div class="discere-hd"><div class="discere-hd-icon">🚀</div><div class="discere-hd-text">Nastavi s Blokom 4</div></div>
       <div class="discere-body">
-        <div class="discere-desc">Poglavlje 15 pokriva <b>E-mail i formalno pismo</b> — drugi Writing zadatak na maturi.</div>
+        <div class="discere-desc">Poglavlje 15 je dodatna vježba: e-mail i formalno pismo. Na ispitu se piše samo esej.</div>
         <button class="discere-btn" onclick="navigateChapter(15)">Poglavlje 15 →</button>
       </div>
     </div>
@@ -895,15 +900,15 @@ a{color:inherit;text-decoration:none}
 const PAGE_KEY='maturiraj_en_visa_p14';
 
 const errQuizData=[
-  {sentence:'In my opinion, smartphones should be banned because they cause a lot of problems.',problem:'Registar + vaga',options:['Kontrakcija','Neformalni registar (In my opinion)','Gramatička greška','Manjak linkera'],correct:1,expl:'✓ "In my opinion" nije prikladno za formalni for-and-against esej. Koristi: "It could be argued that" ili "Critics maintain that smartphones..."'},
+  {sentence:'Smartphones should be banned because they are bad and kids use them a lot.',problem:'Registar + vokabular',options:['Kontrakcija','Neformalan i neprecizan vokabular (bad, kids, a lot)','Gramatička greška','Manjak linkera'],correct:1,expl:'✓ "Bad", "kids" i "a lot" su neprecizni i razgovorni. Bolje: "Smartphones can harm young people’s concentration." Izraz "In my opinion" nije greška: vlastito mišljenje obavezan je dio zaključka.'},
   {sentence:"It's very clear that social media have many disadvantages for the childrens.",problem:'Višestruke greške',options:['Samo kontrakcija','Samo pogrešna množina','Kontrakcija + množina + kolokacija','Manjak primjera'],correct:2,expl:'✓ Tri greške: "it\\'s" → it is (kontrakcija); "childrens" → children (nepravilna množina); "very clear" → evident / apparent (slabi vokabular).'},
   {sentence:'Also, students can use phones for many things. Also, teachers cannot check everything.',problem:'Ponavljanje linkera',options:['Pogrešan linker za kontra','Ponavljanje "Also" bez varijacije','Kontrakcija','Premalo elaboracije'],correct:1,expl:'✓ "Also" dva puta uzastopno = loš vokabular i organizacija. Drugi "Also" zamijeni s: Furthermore, / Moreover, / In addition,'},
   {sentence:'On the other hand, phones are good because students can learn. But teachers hate it.',problem:'Miješanje stilova',options:['Nema kontrastnog linkera','Neformalni "But" na početku rečenice','Kopiranje pitanja','Manjak odlomka'],correct:1,expl:'✓ "But" na početku rečenice je neformalno. U akademskom pisanju: "However," ili "Nevertheless,". Rečenica također miješa za i protiv u istom odlomku.'},
-  {sentence:'In conclusion, I think schools should allow phones. They are useful.',problem:'Zaključak',options:['Premalo riječi u zaključku','I think + bez sinteze + bez formalnog linkera','Krivi smisao argumenta','Pogrešno glagolsko vrijeme'],correct:1,expl:'✓ Tri problema: "I think" nije formalno; zaključak ne sintetizira obje strane; nedostaje "On balance," ili "Taking everything into account,". "They are useful" ponavlja argument bez zaključnog suda.'},
+  {sentence:'In conclusion, I think schools should allow phones. They are useful.',problem:'Zaključak',options:['Vlastito mišljenje je zabranjeno','Ne sažima obje strane i ne obrazlaže mišljenje','Krivi smisao argumenta','Pogrešno glagolsko vrijeme'],correct:1,expl:'✓ Mišljenje je izneseno i to je dobro, ali zaključak ne sažima obje strane, a "They are useful" ne obrazlaže stav. Bolje: "In conclusion, phones can distract students, but they also support learning. In my opinion, schools should allow them with clear rules."'},
   {sentence:'The students which use phones in class often get worse grades, according to researches.',problem:'Gramatika',options:['Pogrešna relativna zamjenica + množina "researches"','Neformalni vokabular','Kontrakcija','Manjak linkera'],correct:0,expl:'✓ "which" za osobe → "who". "Researches" → research (nebrojiva imenica, nema množine). Ispravno: "Students who use phones in class often achieve lower grades, according to research."'},
-  {sentence:'RUBNI SLUČAJ: Esej ima 178 riječi, jasnu strukturu, 2 dobra argumenta i zaključak s vlastitim stavom. Za koliko bodova za Task Achievement?',problem:'Rubni slučaj — broj riječi',options:['0/5 — ispod 180 = automatski 0','1–2/5 — kazneni odbitak za svaku rečenicu ispod limita','3–4/5 — blago penaliziran ali sadržaj se boduje','5/5 — 178 je dovoljno blizu'],correct:2,expl:'✓ 3–4/5. NCVVO ne primjenjuje automatski 0 za 178 riječi — ocjenjuje se sadržaj, ali postoji implicitna penalizacija za značajan manjak. 178 je granično prihvatljivo. Ispod 160 = sigurna penalizacija. Cilj je 190–200 da budeš siguran/na u sigurnoj zoni.'},
-  {sentence:'RUBNI SLUČAJ: Učenik piše "It could be argued that smartphones are beneficial, as I personally believe they help students." — je li "I personally believe" greška u for-and-against eseju?',problem:'Rubni slučaj — osobni stav u tijelu',options:['Ne — osobni stav je uvijek dopušten','Da — osobni stav NIKAD nije dopušten u eseju','Da, ali samo u zaključku je greška','Da — u tijelu eseju treba izbjegavati; u zaključku je prihvatljivo'],correct:3,expl:'✓ U tijelu eseju (argumentacijski odlomci) treba izbjegavati "I personally believe" jer narušava akademski registar i balansiranost — koristiš glasove trećih strana (critics argue, research suggests). U zaključku je prihvatljivo donijeti vlastiti sud (It is my view that...). "I think" je uvijek preblago — zamijeni s "It could be argued" ili "It is reasonable to conclude".'},
-  {sentence:'RUBNI SLUČAJ: Zaključak esejevima kaže: "In conclusion, both sides have good points, and it is difficult to say which is better." — koliko bodova za Task Achievement?',problem:'Rubni slučaj — neutrilan zaključak bez stava',options:['5/5 — balansiran pristup je idealan','3–4/5 — prihvatljivo ako je tijelo eseja jako','1–2/5 — zaključak bez stava ne ispunjava zadatak','0/5 — esej bez zaključnog stava se ne boduje'],correct:2,expl:'✓ 1–2/5 za Task Achievement. For-and-against esej mora donijeti zaključni sud — ne možeš završiti s "teško je reći". Ocjenjivač traži: razmatranje obje strane (tijelo) + vlastiti zaključak (conclusion). "Both sides have good points" je izbjegavanje zaključka = nedovršen zadatak. Minimum: "On balance, it would appear that the drawbacks outweigh the advantages, suggesting that..." + konkretan stav.'},
+  {sentence:'RUBNI SLUČAJ: Esej ima 178 riječi, jasnu strukturu, 2 dobra argumenta i zaključak s vlastitim stavom. Za koliko bodova za Task Achievement?',problem:'Rubni slučaj — broj riječi',options:['0/5 — ispod 200 riječi esej se ne boduje','Najviše 2/5 — oduzimaju se 3 boda','Najviše 4/5 — oduzima se 1 bod','5/5 — 178 je dovoljno blizu'],correct:2,expl:'✓ Najviše 4/5. Prema katalogu se za 170–199 riječi oduzima 1 bod na Izvršenju zadatka, za 140–169 riječi 2 boda, za 110–139 riječi 3 boda, a za 70–109 riječi 4 boda. Tekst s manje od 70 riječi dobiva 0. Zato ciljaj 220–250 riječi.'},
+  {sentence:'RUBNI SLUČAJ: Učenik piše "It could be argued that smartphones are beneficial, as I personally believe they help students." — je li "I personally believe" greška u for-and-against eseju?',problem:'Rubni slučaj — osobni stav u tijelu',options:['Ne — osobni stav je uvijek dopušten','Da — osobni stav NIKAD nije dopušten u eseju','Da, ali samo u zaključku je greška','Da — u tijelu eseju treba izbjegavati; u zaključku je prihvatljivo'],correct:3,expl:'✓ U tijelu eseju (argumentacijski odlomci) treba izbjegavati "I personally believe" jer narušava akademski registar i balansiranost — koristiš glasove trećih strana (critics argue, research suggests). U zaključku je prihvatljivo donijeti vlastiti sud (It is my view that...). Dovoljno je i jednostavno "In my opinion" — tako mišljenje iznose i ogledni eseji s 20/20 u katalogu.'},
+  {sentence:'RUBNI SLUČAJ: Zaključak eseja glasi: "In conclusion, both sides have good points, and it is difficult to say which is better." — koliko bodova za Task Achievement?',problem:'Rubni slučaj — neutralan zaključak bez stava',options:['5/5 — balansiran pristup je idealan','Najviše 4/5 — nedostaje vlastito mišljenje','Najviše 2/5 — zadatak nije ispunjen','0/5 — esej se ne boduje'],correct:1,expl:'✓ Najviše 4/5. Uputa traži "give your own opinion", a katalog kaže da esej bez vlastitog mišljenja ne može dobiti više od 4 boda za Izvršenje zadatka. Dodaj npr. "In my opinion, the advantages outweigh the drawbacks because..."'},
 ];
 
 let errCorrect=0;
@@ -1057,13 +1062,14 @@ function navigateChapter(n){
   if(window.parent && window.parent !== window){
     window.parent.postMessage({type:'maturiraj:navigateChapter',chapter:n},'*');
   }
+}
 
 function backToList(){
   if(window.parent && window.parent !== window){
     window.parent.postMessage({type:'maturiraj:backToList'},'*');
   }
 }
-}
+
 </script>
 <style>
 @keyframes confettiFall{0%{transform:translateY(-10px) rotate(0deg);opacity:1}100%{transform:translateY(110vh) rotate(720deg);opacity:0}}

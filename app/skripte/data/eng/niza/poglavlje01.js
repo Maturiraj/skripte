@@ -1,7 +1,8 @@
 // Maturiraj.hr — Engleski niža razina · Poglavlje 1
 // Auto-generated JS modul — sadržaj identičan originalnom HTML fajlu
 "use client";
-import { useEffect, useRef } from "react";
+import { createElement, useEffect, useRef } from "react";
+import { pokreniSkriptu } from "../pokreniSkriptu";
 
 export default function ENG_NIZA_CH01({ onBack, onNext, onPrev, onNavigate }) {
   const navRef = useRef(null);
@@ -16,10 +17,7 @@ export default function ENG_NIZA_CH01({ onBack, onNext, onPrev, onNavigate }) {
       document.head.appendChild(s);
     }
 
-    const scriptEl = document.createElement("script");
-    scriptEl.id = "skripta-ch01-js";
-    scriptEl.textContent = CH01_JS;
-    document.body.appendChild(scriptEl);
+    const zaustavi = pokreniSkriptu("skripta-ch01-js", CH01_JS);
 
     function navInterceptor(e) {
       const el = e.target.closest('a[href], [onclick]');
@@ -48,17 +46,15 @@ export default function ENG_NIZA_CH01({ onBack, onNext, onPrev, onNavigate }) {
 
     return () => {
       document.removeEventListener('click', navInterceptor, true);
-      const el = document.getElementById("skripta-ch01-js");
-      if (el) el.remove();
+      zaustavi();
+      document.getElementById(styleId)?.remove();
     };
   }, []);
 
-  return (
-    <div
-      className="skripta-ch01-root"
-      dangerouslySetInnerHTML={{ __html: CH01_BODY }}
-    />
-  );
+  return createElement("div", {
+    className: "skripta-ch01-root",
+    dangerouslySetInnerHTML: { __html: CH01_BODY },
+  });
 }
 
 /* ─── CONTENT ─────────────────────────────────────────────── */
@@ -584,13 +580,13 @@ const CH01_BODY = `<div class="shell">
   <div class="sb-label">// Vještine</div>
   <div class="sb-item" onclick="closeMobDrawer();window.location='chapter08.html'"><span class="sb-dot"></span> 08 &middot; Vokabular — život</div>
   <div class="sb-item" onclick="closeMobDrawer();window.location='chapter09.html'"><span class="sb-dot"></span> 09 &middot; Čitanje s razumijevanjem</div>
-  <div class="sb-item" onclick="closeMobDrawer();window.location='chapter10.html'"><span class="sb-dot"></span> 10 &middot; Pisanje — kratki tekst</div>
+  <div class="sb-item" onclick="closeMobDrawer();window.location='chapter10.html'"><span class="sb-dot"></span> 10 &middot; Pisanje — poruka</div>
   <div class="sb-item" onclick="closeMobDrawer();window.location='chapter11.html'"><span class="sb-dot"></span> 11 &middot; Strategije slušanja</div>
   <div class="sb-item" onclick="closeMobDrawer();window.location='chapter12.html'"><span class="sb-dot"></span> 12 &middot; Višestruki izbor — taktika</div>
   <div class="sb-label">// Prošireno</div>
   <div class="sb-item" onclick="closeMobDrawer();window.location='chapter13.html'"><span class="sb-dot"></span> 13 &middot; Neupravni govor</div>
   <div class="sb-item" onclick="closeMobDrawer();window.location='chapter14.html'"><span class="sb-dot"></span> 14 &middot; Članovi: a / an / the</div>
-  <div class="sb-item" onclick="closeMobDrawer();window.location='chapter15.html'"><span class="sb-dot"></span> 15 &middot; Komparativ i tag pitanja</div>
+  <div class="sb-item" onclick="closeMobDrawer();window.location='chapter15.html'"><span class="sb-dot"></span> 15 &middot; Pridjevi i tag pitanja</div>
 </div>
 <nav class="sidebar">
   <div class="sb-brand">
@@ -608,13 +604,13 @@ const CH01_BODY = `<div class="shell">
   <div class="sb-label">// Vještine</div>
   <div class="sb-item" onclick="window.location='chapter08.html'" style="cursor:pointer"><span class="sb-dot"></span> 08 &middot; Vokabular — život</div>
   <div class="sb-item" onclick="window.location='chapter09.html'" style="cursor:pointer"><span class="sb-dot"></span> 09 &middot; Čitanje s razumijevanjem</div>
-  <div class="sb-item" onclick="window.location='chapter10.html'" style="cursor:pointer"><span class="sb-dot"></span> 10 &middot; Pisanje — kratki tekst</div>
+  <div class="sb-item" onclick="window.location='chapter10.html'" style="cursor:pointer"><span class="sb-dot"></span> 10 &middot; Pisanje — poruka</div>
   <div class="sb-item" onclick="window.location='chapter11.html'" style="cursor:pointer"><span class="sb-dot"></span> 11 &middot; Strategije slušanja</div>
   <div class="sb-item" onclick="window.location='chapter12.html'" style="cursor:pointer"><span class="sb-dot"></span> 12 &middot; Višestruki izbor — taktika</div>
   <div class="sb-label">// Prošireno</div>
   <div class="sb-item" onclick="window.location='chapter13.html'" style="cursor:pointer"><span class="sb-dot"></span> 13 &middot; Neupravni govor</div>
   <div class="sb-item" onclick="window.location='chapter14.html'" style="cursor:pointer"><span class="sb-dot"></span> 14 &middot; Članovi: a / an / the</div>
-  <div class="sb-item" onclick="window.location='chapter15.html'" style="cursor:pointer"><span class="sb-dot"></span> 15 &middot; Komparativ i tag pitanja</div>
+  <div class="sb-item" onclick="window.location='chapter15.html'" style="cursor:pointer"><span class="sb-dot"></span> 15 &middot; Pridjevi i tag pitanja</div>
   <div class="sb-footer">01 / 15 &middot; maturiraj.hr</div>
 </nav>
 
@@ -622,7 +618,7 @@ const CH01_BODY = `<div class="shell">
 <div class="content-wrap">
 
   <div class="breadcrumb">
-    <span onclick="window.location=\\'index.html\\'" style="cursor:pointer">← chapters</span><span class="bc-sep">/</span>
+    <span onclick="window.location='index.html'" style="cursor:pointer">← chapters</span><span class="bc-sep">/</span>
     <span>grammar</span><span class="bc-sep">/</span>
     <span class="bc-active">present-simple-&amp;-continuous</span>
   </div>
@@ -651,7 +647,7 @@ const CH01_BODY = `<div class="shell">
       <div class="hero-meta" style="display:flex;gap:10px;margin-bottom:16px;flex-wrap:wrap">
         <span style="font-family:var(--mono);font-size:10px;font-weight:600;padding:3px 10px;border-radius:var(--r1);background:var(--sky-dim);color:var(--sky);border:1px solid var(--sky-border)">⏱ ~25 min</span>
         <span style="font-family:var(--mono);font-size:10px;font-weight:600;padding:3px 10px;border-radius:var(--r1);background:var(--lime-dim);color:var(--lime);border:1px solid var(--lime-border)">niža razina</span>
-        <span style="font-family:var(--mono);font-size:10px;font-weight:600;padding:3px 10px;border-radius:var(--r1);background:var(--amber-dim);color:var(--amber);border:1px solid var(--amber-border)">01 / 12</span>
+        <span style="font-family:var(--mono);font-size:10px;font-weight:600;padding:3px 10px;border-radius:var(--r1);background:var(--amber-dim);color:var(--amber);border:1px solid var(--amber-border)">01 / 15</span>
       </div>
       <div class="progress-track"><div class="progress-bar" style="width:8%"></div></div>
     </div>
@@ -713,7 +709,7 @@ const CH01_BODY = `<div class="shell">
         </div>
         <div class="panic-step">
           <div class="panic-num">3</div>
-          <div class="panic-text"><b>State verb</b> (know, want, love, believe…) → <b>UVIJEK PS, NIKAD -ing</b> · Bez iznimke!</div>
+          <div class="panic-text"><b>State verb (know, want, love, believe…) → PS, ne -ing · Pazi na glagole s dva značenja (think, have, taste)</b></div>
         </div>
       </div>
     </div>
@@ -1078,7 +1074,7 @@ const CH01_BODY = `<div class="shell">
       <div class="dt-node question">❓ Korak 1: Je li glagol <strong>state verb</strong>? (know, want, love, believe, need, seem, belong, have/possess…)</div>
       <div class="dt-row">
         <div class="dt-branch">
-          <div class="dt-node yes-ps">✅ DA → <strong>Present Simple</strong><br><small style="font-size:11px;font-weight:500">State verbs NIKAD ne idu u -ing. Bez iznimke.</small></div>
+          <div class="dt-node yes-ps">✅ DA → <strong>Present Simple</strong><br><small style="font-size:11px;font-weight:500">State verbs ne idu u -ing kad opisuju stanje.</small></div>
         </div>
         <div class="dt-connector">NE ↓</div>
       </div>
@@ -1221,12 +1217,12 @@ const CH01_BODY = `<div class="shell">
     <div class="sec-label" style="margin-top:32px">// bonus — fill in the blank</div>
     <p class="prose" style="margin-bottom:16px">Upiši ispravni oblik glagola u zagradi. Pazi na pravopis!</p>
 
-    <div class="fitb"><div class="fitb-head"><div class="fitb-meta">01 · present simple · (boil)</div><div class="fitb-sent">Water _______ (boil) at 100 degrees Celsius.</div></div><div class="fitb-row"><input class="fitb-in" id="fi1" type="text" placeholder="type here..." autocomplete="off" spellcheck="false" onkeydown="if(event.key==='Enter')checkFitb('fi1','f1fb','boils','ps-fact')"><button class="fitb-btn" onclick="checkFitb('fi1','f1fb','boils','ps-fact')">Check</button></div><div class="fitb-fb" id="f1fb"></div></div>
-    <div class="fitb"><div class="fitb-head"><div class="fitb-meta">02 · present continuous · (write)</div><div class="fitb-sent">Shh! Dad _______ (write) an important email right now.</div></div><div class="fitb-row"><input class="fitb-in" id="fi2" type="text" placeholder="type here..." autocomplete="off" spellcheck="false" onkeydown="if(event.key==='Enter')checkFitb('fi2','f2fb','is writing','pc-now')"><button class="fitb-btn" onclick="checkFitb('fi2','f2fb','is writing','pc-now')">Check</button></div><div class="fitb-fb" id="f2fb"></div></div>
-    <div class="fitb"><div class="fitb-head"><div class="fitb-meta">03 · state verb · (belong)</div><div class="fitb-sent">This jacket _______ (belong) to my sister. Don't take it.</div></div><div class="fitb-row"><input class="fitb-in" id="fi3" type="text" placeholder="type here..." autocomplete="off" spellcheck="false" onkeydown="if(event.key==='Enter')checkFitb('fi3','f3fb','belongs','sv')"><button class="fitb-btn" onclick="checkFitb('fi3','f3fb','belongs','sv')">Check</button></div><div class="fitb-fb" id="f3fb"></div></div>
-    <div class="fitb"><div class="fitb-head"><div class="fitb-meta">04 · present continuous · spelling trap · (swim)</div><div class="fitb-sent">The kids _______ (swim) in the pool at the moment.</div></div><div class="fitb-row"><input class="fitb-in" id="fi4" type="text" placeholder="type here..." autocomplete="off" spellcheck="false" onkeydown="if(event.key==='Enter')checkFitb('fi4','f4fb','are swimming','cvc')"><button class="fitb-btn" onclick="checkFitb('fi4','f4fb','are swimming','cvc')">Check</button></div><div class="fitb-fb" id="f4fb"></div></div>
-    <div class="fitb"><div class="fitb-head"><div class="fitb-meta">05 · state verb trap · (want)</div><div class="fitb-sent">I _______ (want) a new phone. This one is broken.</div></div><div class="fitb-row"><input class="fitb-in" id="fi5" type="text" placeholder="type here..." autocomplete="off" spellcheck="false" onkeydown="if(event.key==='Enter')checkFitb('fi5','f5fb','want','sv-want')"><button class="fitb-btn" onclick="checkFitb('fi5','f5fb','want','sv-want')">Check</button></div><div class="fitb-fb" id="f5fb"></div></div>
-    <div class="fitb"><div class="fitb-head"><div class="fitb-meta">06 · split-sentence · (live)</div><div class="fitb-sent">She usually lives in London, but this year she _______ (live) in Barcelona.</div></div><div class="fitb-row"><input class="fitb-in" id="fi6" type="text" placeholder="type here..." autocomplete="off" spellcheck="false" onkeydown="if(event.key==='Enter')checkFitb('fi6','f6fb','is living','split')"><button class="fitb-btn" onclick="checkFitb('fi6','f6fb','is living','split')">Check</button></div><div class="fitb-fb" id="f6fb"></div></div>
+    <div class="fitb"><div class="fitb-head"><div class="fitb-meta">01 · present simple · (boil)</div><div class="fitb-sent">Water _______ (boil) at 100 degrees Celsius.</div></div><div class="fitb-row"><input class="fitb-in" id="fi1" type="text" placeholder="tvoj odgovor" autocomplete="off" spellcheck="false" onkeydown="if(event.key==='Enter')checkFitb('fi1','f1fb','boils','ps-fact')"><button class="fitb-btn" onclick="checkFitb('fi1','f1fb','boils','ps-fact')">Check</button></div><div class="fitb-fb" id="f1fb"></div></div>
+    <div class="fitb"><div class="fitb-head"><div class="fitb-meta">02 · present continuous · (write)</div><div class="fitb-sent">Shh! Dad _______ (write) an important email right now.</div></div><div class="fitb-row"><input class="fitb-in" id="fi2" type="text" placeholder="tvoj odgovor" autocomplete="off" spellcheck="false" onkeydown="if(event.key==='Enter')checkFitb('fi2','f2fb','is writing','pc-now')"><button class="fitb-btn" onclick="checkFitb('fi2','f2fb','is writing','pc-now')">Check</button></div><div class="fitb-fb" id="f2fb"></div></div>
+    <div class="fitb"><div class="fitb-head"><div class="fitb-meta">03 · state verb · (belong)</div><div class="fitb-sent">This jacket _______ (belong) to my sister. Don't take it.</div></div><div class="fitb-row"><input class="fitb-in" id="fi3" type="text" placeholder="tvoj odgovor" autocomplete="off" spellcheck="false" onkeydown="if(event.key==='Enter')checkFitb('fi3','f3fb','belongs','sv')"><button class="fitb-btn" onclick="checkFitb('fi3','f3fb','belongs','sv')">Check</button></div><div class="fitb-fb" id="f3fb"></div></div>
+    <div class="fitb"><div class="fitb-head"><div class="fitb-meta">04 · present continuous · spelling trap · (swim)</div><div class="fitb-sent">The kids _______ (swim) in the pool at the moment.</div></div><div class="fitb-row"><input class="fitb-in" id="fi4" type="text" placeholder="tvoj odgovor" autocomplete="off" spellcheck="false" onkeydown="if(event.key==='Enter')checkFitb('fi4','f4fb','are swimming','cvc')"><button class="fitb-btn" onclick="checkFitb('fi4','f4fb','are swimming','cvc')">Check</button></div><div class="fitb-fb" id="f4fb"></div></div>
+    <div class="fitb"><div class="fitb-head"><div class="fitb-meta">05 · state verb trap · (want)</div><div class="fitb-sent">I _______ (want) a new phone. This one is broken.</div></div><div class="fitb-row"><input class="fitb-in" id="fi5" type="text" placeholder="tvoj odgovor" autocomplete="off" spellcheck="false" onkeydown="if(event.key==='Enter')checkFitb('fi5','f5fb','want','sv-want')"><button class="fitb-btn" onclick="checkFitb('fi5','f5fb','want','sv-want')">Check</button></div><div class="fitb-fb" id="f5fb"></div></div>
+    <div class="fitb"><div class="fitb-head"><div class="fitb-meta">06 · split-sentence · (live)</div><div class="fitb-sent">She usually lives in London, but this year she _______ (live) in Barcelona.</div></div><div class="fitb-row"><input class="fitb-in" id="fi6" type="text" placeholder="tvoj odgovor" autocomplete="off" spellcheck="false" onkeydown="if(event.key==='Enter')checkFitb('fi6','f6fb','is living','split')"><button class="fitb-btn" onclick="checkFitb('fi6','f6fb','is living','split')">Check</button></div><div class="fitb-fb" id="f6fb"></div></div>
 
     <!-- NEW: Checkpoint -->
     <hr class="divider">
@@ -1268,7 +1264,7 @@ const CH01_BODY = `<div class="shell">
           <b>Korak 1:</b> Eliminiraj nemoguće (krivo slaganje subjekt-glagol)<br>
           <b>Korak 2:</b> Je li glagol state verb? → odmah PS<br>
           <b>Korak 3:</b> Traži signal words koji potvrđuju tvoj odgovor<br>
-          <b>Korak 4:</b> Nikad ne birај odgovor "koji zvuči dobro" bez provjere
+          <b>Korak 4:</b> Nikad ne biraj odgovor "koji zvuči dobro" bez provjere
         </div>
       </div>
       <div class="qes-item">
@@ -1350,7 +1346,7 @@ const CH01_BODY = `<div class="shell">
 
 <div class="nav-row">
       <span class="nav-btn" onclick="switchTab(1)">← Learn</span>
-      <span class="nav-btn primary" onclick="alert('Poglavlje 02 — uskoro!')">Next chapter →</span>
+      <a href="chapter02.html" class="nav-btn primary">Chapter 02 →</a>
     </div>
   </div>
 
@@ -1394,8 +1390,16 @@ const CH01_BODY = `<div class="shell">
   </div>
 </div>
 
+`;
 
-<script>
+const CH01_JS = `// Ujednacava odgovor: tipografski apostrof, razmaci, zavrsna interpunkcija i stegnuti oblici.
+function normAns(s){
+  s=String(s).toLowerCase().replace(/[\\u2018\\u2019\\u02bc]/g,"'").replace(/\\s+/g,' ').trim();
+  if(s===''||/^[-\\u2013\\u2014]$/.test(s))return '\\u2014';
+  s=s.replace(/[.!?]+$/,'').trim();
+  return s.replace(/\\bcan't\\b/g,'cannot').replace(/\\bcan not\\b/g,'cannot').replace(/\\bwon't\\b/g,'will not').replace(/n't\\b/g,' not').replace(/'ll\\b/g,' will').replace(/\\bi'm\\b/g,'i am');
+}
+function isAns(val,answer){return String(answer).split('|').some(function(a){return normAns(a)===normAns(val);});}
 // ── QUIZ ───────────────────────────────────────
 var answered={},correct=0,total=10;
 var E={
@@ -1505,292 +1509,7 @@ function checkFitb(inputId,fbId,answer,key){
   if(!val||inp.disabled)return;
   inp.disabled=true; btn.disabled=true;
   fb.classList.add('show');
-  var ok=val===answer.toLowerCase();
-  inp.classList.add(ok?'ok':'fail');
-  fb.classList.add(ok?'ok':'fail');
-  fb.innerHTML=ok
-    ?'✓ Correct: <strong>'+answer+'</strong> — '+FITB[key]
-    :'✗ Your answer: <strong>'+(inp.value.trim()||'—')+'</strong> · Correct: <strong>'+answer+'</strong> — '+FITB[key];
-}
-
-// ── REVEAL CARDS ───────────────────────────────
-function toggleReveal(card){
-  card.classList.toggle('open');
-}
-
-// ── ERROR CORRECTION DRILL ─────────────────────
-function showErrFix(id,btn){
-  document.getElementById(id).classList.add('show');
-  btn.style.display='none';
-}
-
-// ── STATE VERB DRILL ───────────────────────────
-var svAnswered={};
-var svTotal=5;
-var svCorrect=0;
-
-function svAns(el,id,isCorrect,correctForm){
-  if(svAnswered[id])return;
-  svAnswered[id]=true;
-  if(isCorrect) svCorrect++;
-  var opts=el.closest('.sv-opts').querySelectorAll('.sv-opt');
-  var fb=document.getElementById(id+'fb');
-  opts.forEach(function(o){o.style.pointerEvents='none'});
-  if(isCorrect){
-    el.classList.add('sv-correct');
-    fb.className='sv-fb ok show';
-    fb.innerHTML='✓ Točno! <strong>'+correctForm+'</strong> — state verb, uvijek PS.';
-  } else {
-    el.classList.add('sv-wrong');
-    opts.forEach(function(o){if(o!==el) o.classList.add('sv-reveal');});
-    fb.className='sv-fb no show';
-    fb.innerHTML='✗ Netočno. Točan odgovor: <strong>'+correctForm+'</strong> — state verb → UVIJEK Present Simple!';
-  }
-  if(Object.keys(svAnswered).length===svTotal){
-    var box=document.getElementById('sv-score-box');
-    document.getElementById('sv-score-num').textContent=svCorrect+'/'+svTotal;
-    document.getElementById('sv-score-lbl').textContent=
-      svCorrect===5?'Savršen rezultat! State verbs su ti jasni. 🎉':
-      svCorrect>=4?'Odlično! Još malo ponavljanja i automatiziraš to.':
-      svCorrect>=3?'Dobro — ali pazi na zamke! Ponovi DANGER ZONE sekciju.':
-      'Vrati se na tablicu state verbs i ponovi.';
-    box.classList.add('show');
-  }
-}
-
-// ── COPY TO CLIPBOARD ──────────────────────────
-function copyFormula(btn,text){
-  navigator.clipboard.writeText(text).then(function(){
-    btn.textContent='✓ Kopirano';
-    btn.classList.add('copied');
-    setTimeout(function(){btn.textContent='copy';btn.classList.remove('copied');},1800);
-  });
-}
-
-// ── SPEED DRILL ────────────────────────────────
-var SD=[
-  {s:"She always <u>drinks</u> tea in the morning.",ans:"ps",exp:"'Always' = signal za PS (navika)."},
-  {s:"Look! He <u>is running</u> in the park.",ans:"pc",exp:"'Look!' = signal za PC (upravo sada)."},
-  {s:"I <u>know</u> the answer. It's easy.",ans:"ps",exp:"'Know' = state verb → uvijek PS."},
-  {s:"They <u>are staying</u> at a hotel this week.",ans:"pc",exp:"'This week' = privremena situacija → PC."},
-  {s:"Water <u>boils</u> at 100 degrees.",ans:"ps",exp:"Opća istina → PS."},
-  {s:"We <u>are meeting</u> them tomorrow. It's planned.",ans:"pc",exp:"Dogovoreni plan s konkretnim vremenom → PC."},
-  {s:"He usually <u>reads</u> before bed.",ans:"ps",exp:"'Usually' = signal za PS (navika). He → reads."},
-  {s:"Listen! Someone <u>is singing</u> outside.",ans:"pc",exp:"'Listen!' = signal za PC (upravo sada)."},
-  {s:"This bag <u>belongs</u> to her.",ans:"ps",exp:"'Belong' = state verb → uvijek PS."},
-  {s:"She <u>is working</u> from home this month.",ans:"pc",exp:"'This month' = privremena, drugačija od normale → PC."}
-];
-var sdState={idx:0,results:[],done:false};
-
-function initSpeedDrill(){
-  sdState={idx:0,results:[],done:false};
-  document.getElementById('sd-score-box').classList.remove('show');
-  renderSD();
-}
-
-function renderSD(){
-  var prog=document.getElementById('sdprog');
-  prog.innerHTML='';
-  for(var i=0;i<SD.length;i++){
-    var d=document.createElement('div');
-    d.className='sd-dot'+(i<sdState.results.length?(sdState.results[i]?' ok':' no'):(i===sdState.idx?' cur':''));
-    prog.appendChild(d);
-  }
-  var wrap=document.getElementById('sdq-wrap');
-  if(sdState.idx>=SD.length){
-    wrap.innerHTML='';
-    var sc=sdState.results.filter(function(r){return r}).length;
-    document.getElementById('sd-score-num').textContent=sc+'/'+SD.length;
-    document.getElementById('sd-score-lbl').textContent=
-      sc===10?'Savršeno! Instinkt ti je odličan. 🎉':
-      sc>=8?'Odlično! Još malo i bit ćeš automatski. 💪':
-      sc>=6?'Dobro! Fokusiraj se na signal words i state verbs.':
-      'Ponovi Learn tab, pa pokušaj opet.';
-    document.getElementById('sd-score-box').classList.add('show');
-    return;
-  }
-  var q=SD[sdState.idx];
-  wrap.innerHTML='<div class="sd-q">'+
-    '<div class="sd-sent">'+q.s+'</div>'+
-    '<div class="sd-btns">'+
-    '<div class="sd-btn ps" onclick="sdAns(\\'ps\\')">Present Simple <span style="font-size:10px;opacity:.5;margin-left:4px">PS</span></div>'+
-    '<div class="sd-btn pc" onclick="sdAns(\\'pc\\')">Present Continuous <span style="font-size:10px;opacity:.5;margin-left:4px">PC</span></div>'+
-    '</div>'+
-    '<div class="sd-fb" id="sdfb"></div>'+
-    '</div>';
-}
-
-function sdAns(choice){
-  var q=SD[sdState.idx];
-  var ok=choice===q.ans;
-  sdState.results.push(ok);
-  var btns=document.querySelectorAll('.sd-btn');
-  btns.forEach(function(b){b.style.pointerEvents='none'});
-  var picked=choice==='ps'?btns[0]:btns[1];
-  var correctBtn=q.ans==='ps'?btns[0]:btns[1];
-  if(ok){
-    picked.classList.add('correct-pick');
-  } else {
-    picked.classList.add('wrong-pick');
-    correctBtn.classList.add('reveal-correct');
-  }
-  var fb=document.getElementById('sdfb');
-  fb.className='sd-fb show '+(ok?'ok':'no');
-  fb.innerHTML=(ok?'✓ ':'✗ ')+q.exp;
-  setTimeout(function(){sdState.idx++;renderSD();},1500);
-}
-
-// Keyboard: P = Present Simple, C = Present Continuous during speed drill
-document.addEventListener('keydown',function(e){
-  var layer=document.querySelector('.layer.active');
-  if(!layer||layer.id!=='l2') return;
-  var key=e.key.toLowerCase();
-  var psBtn=document.querySelector('#sdq-wrap .sd-btn.ps');
-  var pcBtn=document.querySelector('#sdq-wrap .sd-btn.pc');
-  if(!psBtn||!pcBtn) return;
-  if(key==='p'&&psBtn.style.pointerEvents!=='none') sdAns('ps');
-  if(key==='c'&&pcBtn.style.pointerEvents!=='none') sdAns('pc');
-});
-
-initSpeedDrill();
-
-// ── LOCALSTORAGE PROGRESS ─────────────────────
-function saveProgress(){
-  try{localStorage.setItem('maturix_ch01_tabs',JSON.stringify(tabDone));}catch(e){}
-}
-function loadProgress(){
-  try{
-    var saved=JSON.parse(localStorage.getItem('maturix_ch01_tabs')||'null');
-    if(saved&&Array.isArray(saved)){
-      saved.forEach(function(done,i){
-        if(done){
-          tabDone[i]=true;
-          var tab=document.querySelectorAll('.tab')[i];
-          if(tab) tab.classList.add('done-tab');
-          var tp=document.getElementById('tp'+i);
-          if(tp) tp.classList.add('done');
-        }
-      });
-    }
-  }catch(e){}
-}
-loadProgress();
-
-// ── MOBILE DRAWER ─────────────────────────────
-function openMobDrawer(){document.getElementById('mobDrawer').classList.add('open');document.body.style.overflow='hidden';}
-function closeMobDrawer(){document.getElementById('mobDrawer').classList.remove('open');document.body.style.overflow='';}
-</script>`;
-
-const CH01_JS = `// ── QUIZ ───────────────────────────────────────
-var answered={},correct=0,total=10;
-var E={
-  q1:{c:"✓ Točno. 'Every day' = signal za PS (navika). Subjekt 'She' = he/she/it → glagol + s: go → goes.",w:"✗ Netočno. 'Every day' = navika → PS. 'She' = he/she/it → mora imati -s. Točan odgovor: goes."},
-  q2:{c:"✓ Točno. 'Look!' + 'right now' = signal za PC. Subjekt 'the children' = they (množina) → are playing.",w:"✗ Netočno. 'Look!' i 'right now' = PC. Subjekt 'the children' je množina → are playing. 'Plays' je samo za he/she/it."},
-  q3:{c:"✓ Točno. 'Understand' je state verb (mentalni proces). State verbs nikad ne idu u -ing: uvijek PS.",w:"✗ Netočno. 'Understand' je state verb — opisuje mentalno stanje, ne radnju. State verbs UVIJEK PS: understand."},
-  q4:{c:"✓ Točno. 'My brother' = he. U PS za he/she/it uvijek dodajemo -s: speak → speaks.",w:"✗ Netočno. 'My brother' = he → speak + s = speaks. 'Is speaking' bi bilo samo za radnju SADA."},
-  q5:{c:"✓ Točno. 'Booked the tickets already' = konkretan dogovoreni plan → PC. Subjekt 'We' → are visiting.",w:"✗ Netočno. Karta je rezervirana = plan je potvrđen → PC za konkretne dogovorene planove. Točan odgovor: are visiting."},
-  q6:{c:"✓ Točno. Subjekt 'She' = he/she/it → negacija je doesn't (ne don't!). Isn't/aren't su za PC.",w:"✗ Netočno. Subjekt 'She' = he/she/it → negacija u PS je doesn't. 'Don't' je za I/you/we/they. Točan odgovor: doesn't."},
-  q7:{c:"✓ Točno. 'Usually' = signal za PS (navika). Subjekt 'Tom' = he → read + s = reads.",w:"✗ Netočno. 'Usually' = signal za PS. Subjekt 'Tom' = he → reads. 'Is reading' koristimo samo s 'now/at the moment'."},
-  q8:{c:"✓ Točno. 'Taste' ovdje = 'imati okus' (state, percepcija) → state verb → uvijek PS. This soup (it) → tastes.",w:"✗ Netočno. 'Taste' u ovom kontekstu = percepcija okusa = state verb → PS. It → tastes."},
-  q9:{c:"✓ Točno. Trajna situacija = PS. 'Your sister' = she → Does + subjekt + infinitiv (bez -s).",w:"✗ Netočno. Trajna situacija = PS. Za he/she/it pitanje: Does + subjekt + infinitiv. Točan odgovor: Does … study."},
-  q10:{c:"✓ Točno. 'Normally works' = navika (PS), ali 'this month' = privremena situacija → PC. Točan odgovor: is working.",w:"✗ Netočno. 'Normally' = PS, ali 'this month' = privremeno, drugačije od normalnog → PC. Točan odgovor: is working."}
-};
-var FITB={
-  'ps-fact':"Opća istina → PS. Subjekt 'Water' = it → boil + s = boils.",
-  'pc-now': "'Right now' → PC. Dad = he → is. write → writing (izbaci nijemo -e).",
-  'sv':     "'Belong' je state verb → uvijek PS. This jacket = it → belongs.",
-  'cvc':    "'At the moment' → PC. The kids = they → are. swim → swimming (CVC: udvostruči m).",
-  'sv-want':"'Want' je state verb → UVIJEK PS. Nikad 'am wanting' ili 'is wanting'. Odgovor: want (I = bez -s).",
-  'split':  "'This year' = privremena situacija, drugačija od normale → PC. she → is living (live + ing)."
-};
-var QORDER=['q1','q2','q3','q4','q5','q6','q7','q8','q9','q10'];
-
-var tabDone=[false,false,false];
-function switchTab(i){
-  tabDone[i]=true; try{localStorage.setItem('maturix_ch01_tabs',JSON.stringify(tabDone));}catch(e){}
-  document.querySelectorAll('.tab').forEach(function(t,j){t.classList.toggle('active',j===i)});
-  document.querySelectorAll('.layer').forEach(function(l,j){l.classList.toggle('active',j===i)});
-  // Update tab progress row
-  for(var k=0;k<3;k++){
-    var tp=document.getElementById('tp'+k);
-    if(!tp)continue;
-    tp.classList.remove('active','done');
-    if(k<i) tp.classList.add('done');
-    else if(k===i) tp.classList.add('active');
-  }
-  window.scrollTo({top:0,behavior:'smooth'});
-}
-
-function ans(el,qid,ok){
-  if(answered[qid]!==undefined)return;
-  answered[qid]=ok; if(ok)correct++;
-  el.closest('.q-opts').querySelectorAll('.q-opt').forEach(function(o){o.classList.add('disabled')});
-  el.classList.add(ok?'correct':'wrong');
-  // also mark the correct answer green if wrong was picked
-  if(!ok){
-    el.closest('.q-opts').querySelectorAll('.q-opt').forEach(function(o){
-      var cb=o.getAttribute('onclick');
-      if(cb&&cb.indexOf(',true)')>-1) o.classList.add('correct');
-    });
-  }
-  var expl=document.getElementById(qid+'e');
-  expl.innerHTML='<div class="'+(ok?'expl-ok':'expl-no')+'">'+E[qid][ok?'c':'w']+'</div>';
-  expl.classList.add('show');
-  if(Object.keys(answered).length===total){
-    var s=document.getElementById('score');
-    document.getElementById('snum').textContent=correct+'/'+total;
-    document.getElementById('slbl').textContent=
-      correct===total?'Perfect score. This chapter is done. 🎉':
-      correct>=9?'Excellent! Review the questions you missed.':
-      correct>=7?'Good. Watch out for state verbs and the he/she/it rule.':
-      correct>=5?'Go back to Learn and focus on signal words and state verbs.':
-      'Return to Learn and go slowly through the grammar. You can do it!';
-    s.classList.add('show');
-  }
-}
-
-function retryQuiz(){
-  answered={}; correct=0;
-  QORDER.forEach(function(qid){
-    var block=document.getElementById(qid);
-    block.querySelectorAll('.q-opt').forEach(function(o){
-      o.classList.remove('correct','wrong','disabled');
-    });
-    var expl=document.getElementById(qid+'e');
-    expl.innerHTML=''; expl.classList.remove('show');
-  });
-  var s=document.getElementById('score');
-  s.classList.remove('show');
-  window.scrollTo({top:document.getElementById('l2').offsetTop-60,behavior:'smooth'});
-}
-
-// Keyboard nav for quiz: 1-4 to pick answer, works on active question
-document.addEventListener('keydown',function(e){
-  var layer=document.querySelector('.layer.active');
-  if(!layer||layer.id!=='l2') return;
-  var k=parseInt(e.key);
-  if(k>=1&&k<=4){
-    // find first unanswered question
-    for(var i=0;i<QORDER.length;i++){
-      var qid=QORDER[i];
-      if(answered[qid]===undefined){
-        var opts=document.getElementById(qid).querySelectorAll('.q-opt:not(.disabled)');
-        if(opts[k-1]) opts[k-1].click();
-        break;
-      }
-    }
-  }
-});
-
-function checkFitb(inputId,fbId,answer,key){
-  var inp=document.getElementById(inputId);
-  var fb=document.getElementById(fbId);
-  var val=inp.value.trim().toLowerCase();
-  var btn=inp.parentElement.querySelector('.fitb-btn');
-  if(!val||inp.disabled)return;
-  inp.disabled=true; btn.disabled=true;
-  fb.classList.add('show');
-  var ok=val===answer.toLowerCase();
+  var ok=isAns(val,answer);
   inp.classList.add(ok?'ok':'fail');
   fb.classList.add(ok?'ok':'fail');
   fb.innerHTML=ok
@@ -1975,7 +1694,7 @@ function openDiscereModal(){var m=document.getElementById('disc-modal');if(m)m.c
 function closeDiscModal(){var m=document.getElementById('disc-modal');if(m)m.classList.remove('show');}
 function goCheckout(){
   closePwModal();closeDiscModal();
-  if(window.parent&&window.parent!==window){window.parent.postMessage({type:'maturiraj:navigateUrl',url:'/pro'},'*');}
+  window.postMessage({type:'maturiraj:navigateUrl',url:'/pro'},window.location.origin);
 }
 document.addEventListener('keydown',function(e){if(e.key==='Escape'){closePwModal();closeDiscModal();}});
 `;

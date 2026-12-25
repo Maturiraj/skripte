@@ -1,11 +1,11 @@
 // Maturiraj.hr — Engleski viša razina
-// Poglavlje 12: Multiple ChoiceCloze
+// Poglavlje 12: Multiple choice cloze
 // Auto-generirano — ne editirati ručno
 
 export const meta = {
   id: 12,
   slug: "poglavlje12",
-  title: "Multiple ChoiceCloze",
+  title: "Multiple choice cloze",
   subtitle: "Zadatak D \u00b7 8\u201310 praznina \u00b7 4 ponu\u0111ene opcije \u00b7 kolokacije i nijanse",
   blok: 3,
   blokNaziv: "Use of English",
@@ -268,6 +268,9 @@ a{color:inherit;text-decoration:none}
 .paywall-cta:hover{transform:translateY(-1px);box-shadow:0 4px 18px rgba(201,162,39,0.4)}
 .paywall-note{text-align:center;font-family:var(--mono);font-size:10px;color:var(--t3);margin-top:10px}
 .paywall-note strong{color:#4CAF7D}
+
+/* Uski zasloni: kartice i tablice klize unutar sebe, stranica se ne širi. */
+@media(max-width:640px){.tabs-wrap{max-width:100%;overflow-x:auto}.layer table{display:block;max-width:100%;overflow-x:auto}.layer>div{max-width:100%;overflow-x:auto}}
 </style>
 </head>
 <body>
@@ -281,31 +284,31 @@ a{color:inherit;text-decoration:none}
     <span>←</span> Sva poglavlja
   </div>
   <div class="sb-label">// Blok 1 — Start + Ispit</div>
-  <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(1)" style="cursor:pointer"><span class="sb-dot"></span> 01 · Kako izgleda Engleski A</div>
+  <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(1)" style="cursor:pointer"><span class="sb-dot"></span> 01 · Engleski na državnoj maturi</div>
   <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(2)" style="cursor:pointer"><span class="sb-dot"></span> 02 · Kako koristiti skriptu</div>
   <div class="sb-label">// Blok 2 — Grammar Core</div>
   <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(3)" style="cursor:pointer"><span class="sb-dot"></span> 03 · Vremena koja se miješaju</div>
   <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(4)" style="cursor:pointer"><span class="sb-dot"></span> 04 · Perfect vremena</div>
   <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(5)" style="cursor:pointer"><span class="sb-dot"></span> 05 · Conditionals</div>
-  <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(6)" style="cursor:pointer"><span class="sb-dot"></span> 06 · Passive, Reported Speech</div>
-  <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(7)" style="cursor:pointer"><span class="sb-dot"></span> 07 · Modals, Articles, Quantifiers</div>
-  <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(8)" style="cursor:pointer"><span class="sb-dot"></span> 08 · Prepositions i Linkers</div>
+  <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(6)" style="cursor:pointer"><span class="sb-dot"></span> 06 · Passive i Reported Speech</div>
+  <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(7)" style="cursor:pointer"><span class="sb-dot"></span> 07 · Modali, članovi, kvantifikatori</div>
+  <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(8)" style="cursor:pointer"><span class="sb-dot"></span> 08 · Prijedlozi, linkeri, relative clauses</div>
   <div class="sb-label">// Blok 3 — Use of English</div>
-  <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(9)" style="cursor:pointer"><span class="sb-dot"></span> 09 · Što zadatak testira</div>
-  <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(10)" style="cursor:pointer"><span class="sb-dot"></span> 10 · Gap fill i MCQ</div>
-  <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(11)" style="cursor:pointer"><span class="sb-dot"></span> 11 · Word formation</div>
-  <div class="sb-item active" onclick="closeMobDrawer();navigateChapter(12)" style="cursor:pointer"><span class="sb-dot"></span> 12 · Najčešće zamke</div>
+  <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(9)" style="cursor:pointer"><span class="sb-dot"></span> 09 · Word formation</div>
+  <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(10)" style="cursor:pointer"><span class="sb-dot"></span> 10 · Open cloze</div>
+  <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(11)" style="cursor:pointer"><span class="sb-dot"></span> 11 · Key word transformation</div>
+  <div class="sb-item active" onclick="closeMobDrawer();navigateChapter(12)" style="cursor:pointer"><span class="sb-dot"></span> 12 · Multiple choice cloze</div>
   <div class="sb-label">// Blok 4 — Writing</div>
-  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(13)" style="cursor:pointer"><span class="sb-dot"></span> 13 · Dobar maturalni esej</div>
-  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(14)" style="cursor:pointer"><span class="sb-dot"></span> 14 · Struktura eseja</div>
-  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(15)" style="cursor:pointer"><span class="sb-dot"></span> 15 · Linking words i vocabulary</div>
-  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(16)" style="cursor:pointer"><span class="sb-dot"></span> 16 · Greške + model essay</div>
+  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(13)" style="cursor:pointer"><span class="sb-dot"></span> 13 · Esej — argumentacija</div>
+  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(14)" style="cursor:pointer"><span class="sb-dot"></span> 14 · Esej — bodovanje i greške</div>
+  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(15)" style="cursor:pointer"><span class="sb-dot"></span> 15 · E-mail i formalno pismo</div>
+  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(16)" style="cursor:pointer"><span class="sb-dot"></span> 16 · Članak i recenzija</div>
   <div class="sb-label">// Blok 5 — Reading + Listening</div>
-  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(17)" style="cursor:pointer"><span class="sb-dot"></span> 17 · Reading strategije</div>
-  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(18)" style="cursor:pointer"><span class="sb-dot"></span> 18 · Listening strategije</div>
+  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(17)" style="cursor:pointer"><span class="sb-dot"></span> 17 · Reading i listening — strategija</div>
+  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(18)" style="cursor:pointer"><span class="sb-dot"></span> 18 · Reading — tipovi pitanja</div>
   <div class="sb-label">// Blok 6 — Vocab + Exam</div>
-  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(19)" style="cursor:pointer"><span class="sb-dot"></span> 19 · Vocabulary for Matura</div>
-  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(20)" style="cursor:pointer"><span class="sb-dot"></span> 20 · Final Exam Survival</div>
+  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(19)" style="cursor:pointer"><span class="sb-dot"></span> 19 · Vokabular i frazalni glagoli</div>
+  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(20)" style="cursor:pointer"><span class="sb-dot"></span> 20 · Završna priprema</div>
 </div>
 
 
@@ -321,32 +324,32 @@ a{color:inherit;text-decoration:none}
     <span style="font-size:10px">←</span> Sva poglavlja
   </div>
   <div class="sb-label">// Blok 1 — Start + Ispit</div>
-  <div class="sb-item done-ch" onclick="navigateChapter(1)" style="cursor:pointer"><span class="sb-dot"></span>01 · Kako izgleda Engleski A</div>
+  <div class="sb-item done-ch" onclick="navigateChapter(1)" style="cursor:pointer"><span class="sb-dot"></span>01 · Engleski na državnoj maturi</div>
   <div class="sb-item done-ch" onclick="navigateChapter(2)" style="cursor:pointer"><span class="sb-dot"></span>02 · Kako koristiti skriptu</div>
   <div class="sb-label">// Blok 2 — Grammar Core</div>
   <div class="sb-item done-ch" onclick="navigateChapter(3)" style="cursor:pointer"><span class="sb-dot"></span>03 · Vremena koja se miješaju</div>
   <div class="sb-item done-ch" onclick="navigateChapter(4)" style="cursor:pointer"><span class="sb-dot"></span>04 · Perfect vremena</div>
   <div class="sb-item done-ch" onclick="navigateChapter(5)" style="cursor:pointer"><span class="sb-dot"></span>05 · Conditionals</div>
-  <div class="sb-item done-ch" onclick="navigateChapter(6)" style="cursor:pointer"><span class="sb-dot"></span>06 · Passive, Reported Speech</div>
-  <div class="sb-item done-ch" onclick="navigateChapter(7)" style="cursor:pointer"><span class="sb-dot"></span>07 · Modals, Articles, Quantifiers</div>
-  <div class="sb-item done-ch" onclick="navigateChapter(8)" style="cursor:pointer"><span class="sb-dot"></span>08 · Prepositions i Linkers</div>
+  <div class="sb-item done-ch" onclick="navigateChapter(6)" style="cursor:pointer"><span class="sb-dot"></span>06 · Passive i Reported Speech</div>
+  <div class="sb-item done-ch" onclick="navigateChapter(7)" style="cursor:pointer"><span class="sb-dot"></span>07 · Modali, članovi, kvantifikatori</div>
+  <div class="sb-item done-ch" onclick="navigateChapter(8)" style="cursor:pointer"><span class="sb-dot"></span>08 · Prijedlozi, linkeri, relative clauses</div>
   <div class="sb-label">// Blok 3 — Use of English</div>
-  <div class="sb-item done-ch" onclick="navigateChapter(9)" style="cursor:pointer"><span class="sb-dot"></span>09 · Što zadatak testira</div>
-  <div class="sb-item done-ch" onclick="navigateChapter(10)" style="cursor:pointer"><span class="sb-dot"></span>10 · Gap fill i MCQ</div>
-  <div class="sb-item done-ch" onclick="navigateChapter(11)" style="cursor:pointer"><span class="sb-dot"></span>11 · Word formation</div>
-  <div class="sb-item active" onclick="navigateChapter(12)" style="cursor:pointer"><span class="sb-dot"></span>12 · Najčešće zamke</div>
+  <div class="sb-item done-ch" onclick="navigateChapter(9)" style="cursor:pointer"><span class="sb-dot"></span>09 · Word formation</div>
+  <div class="sb-item done-ch" onclick="navigateChapter(10)" style="cursor:pointer"><span class="sb-dot"></span>10 · Open cloze</div>
+  <div class="sb-item done-ch" onclick="navigateChapter(11)" style="cursor:pointer"><span class="sb-dot"></span>11 · Key word transformation</div>
+  <div class="sb-item active" onclick="navigateChapter(12)" style="cursor:pointer"><span class="sb-dot"></span>12 · Multiple choice cloze</div>
   <div class="sb-label">// Blok 4 — Writing</div>
-  <div class="sb-item" onclick="navigateChapter(13)" style="cursor:pointer"><span class="sb-dot"></span>13 · Dobar maturalni esej</div>
-  <div class="sb-item" onclick="navigateChapter(14)" style="cursor:pointer"><span class="sb-dot"></span>14 · Struktura eseja</div>
-  <div class="sb-item" onclick="navigateChapter(15)" style="cursor:pointer"><span class="sb-dot"></span>15 · Linking words i vocabulary</div>
-  <div class="sb-item" onclick="navigateChapter(16)" style="cursor:pointer"><span class="sb-dot"></span>16 · Greške + model essay</div>
+  <div class="sb-item" onclick="navigateChapter(13)" style="cursor:pointer"><span class="sb-dot"></span>13 · Esej — argumentacija</div>
+  <div class="sb-item" onclick="navigateChapter(14)" style="cursor:pointer"><span class="sb-dot"></span>14 · Esej — bodovanje i greške</div>
+  <div class="sb-item" onclick="navigateChapter(15)" style="cursor:pointer"><span class="sb-dot"></span>15 · E-mail i formalno pismo</div>
+  <div class="sb-item" onclick="navigateChapter(16)" style="cursor:pointer"><span class="sb-dot"></span>16 · Članak i recenzija</div>
   <div class="sb-label">// Blok 5 — Reading + Listening</div>
-  <div class="sb-item" onclick="navigateChapter(17)" style="cursor:pointer"><span class="sb-dot"></span>17 · Reading strategije</div>
-  <div class="sb-item" onclick="navigateChapter(18)" style="cursor:pointer"><span class="sb-dot"></span>18 · Listening strategije</div>
+  <div class="sb-item" onclick="navigateChapter(17)" style="cursor:pointer"><span class="sb-dot"></span>17 · Reading i listening — strategija</div>
+  <div class="sb-item" onclick="navigateChapter(18)" style="cursor:pointer"><span class="sb-dot"></span>18 · Reading — tipovi pitanja</div>
   <div class="sb-label">// Blok 6 — Vocab + Exam</div>
-  <div class="sb-item" onclick="navigateChapter(19)" style="cursor:pointer"><span class="sb-dot"></span>19 · Vocabulary for Matura</div>
-  <div class="sb-item" onclick="navigateChapter(20)" style="cursor:pointer"><span class="sb-dot"></span>20 · Final Exam Survival</div>
-<div class="sb-footer">12 / 20 · najčešće zamke<br>maturiraj.hr</div>
+  <div class="sb-item" onclick="navigateChapter(19)" style="cursor:pointer"><span class="sb-dot"></span>19 · Vokabular i frazalni glagoli</div>
+  <div class="sb-item" onclick="navigateChapter(20)" style="cursor:pointer"><span class="sb-dot"></span>20 · Završna priprema</div>
+<div class="sb-footer">12 / 20 · multiple choice cloze<br>maturiraj.hr</div>
 </nav>
 
 
@@ -384,7 +387,7 @@ a{color:inherit;text-decoration:none}
         <span class="hero-badge hb-level">viša razina</span>
         <span class="hero-badge hb-chapter">12 / 20</span>
       </div>
-      <p class="hero-sub">Zadatak D · 8–10 praznina · 4 ponuđene opcije · kolokacije i nijanse</p>
+      <p class="hero-sub">Četvrta skupina čitanja · 8 praznina · 4 ponuđene opcije · kolokacije i nijanse</p>
       <div class="progress-track"><div class="progress-bar" style="width:60%"></div></div>
     </div>
     <div class="tags">
@@ -397,7 +400,7 @@ a{color:inherit;text-decoration:none}
     </div>
     <div class="sec-label">// što je MCC zadatak</div>
     <div class="stat-grid">
-      <div class="stat-card"><div class="stat-icon blue">MCC</div><div class="stat-name">Zadatak D</div><div class="stat-desc">Tekst s 8–10 praznina. Uz svaku prazninu 4 opcije (A–D). Traži se leksičko znanje, ne gramatičko</div></div>
+      <div class="stat-card"><div class="stat-icon blue">MCC</div><div class="stat-name">Skupina 4</div><div class="stat-desc">Tekst s 8 praznina. Uz svaku prazninu 4 opcije (A–D). Traži se leksičko i gramatičko znanje</div></div>
       <div class="stat-card"><div class="stat-icon green">≈</div><div class="stat-name">Near-synonyms</div><div class="stat-desc">Opcije su <b>gotovo-sinonimi</b> — svi djeluju točno. Razlika je u kolokaciji, registru ili nijansama značenja</div></div>
       <div class="stat-card"><div class="stat-icon gold">fix</div><div class="stat-name">Fiksni izrazi</div><div class="stat-desc">Mnoge praznine su dio ustaljenih izraza: <em>take part, make progress, do damage, carry out</em>...</div></div>
       <div class="stat-card"><div class="stat-icon violet">ctx</div><div class="stat-name">Kontekst odlučuje</div><div class="stat-desc">Čak i kad znaš sve opcije, kontekst rečenice određuje koja je jedina točna u ovom slučaju</div></div>
@@ -410,7 +413,7 @@ a{color:inherit;text-decoration:none}
         <div class="panic-step"><div class="panic-num">2</div><div class="panic-text"><b>Pogledaj što dolazi neposredno prije i poslije praznine.</b> MCC često testira kolokacije — koja opcija ide uz tu imenicu, glagol ili prijedlog?</div></div>
         <div class="panic-step"><div class="panic-num">3</div><div class="panic-text"><b>Eliminiraj sigurno krive opcije.</b> Od 4 opcije, gotovo uvijek možeš odmah eliminirati 1–2 koje gramatički ili semantički ne funkcioniraju.</div></div>
         <div class="panic-step"><div class="panic-num">4</div><div class="panic-text"><b>Provjeri fiksni izraz.</b> Ako prepoznaješ frazalni glagol ili idiom (npr. "carry ___ a plan"), odgovor je predvidljiv (out).</div></div>
-        <div class="panic-step"><div class="panic-num">5</div><div class="panic-text"><b>Ubaci odgovor i provjeri zvuči li prirodno.</b> Čitaj rečenicu s odgovorom. Zvuči li kao nativni engleski? Ako nesigurno — baci novčić, ali uvijek odgovori.</div></div>
+        <div class="panic-step"><div class="panic-num">5</div><div class="panic-text"><b>Ubaci odgovor i provjeri zvuči li prirodno.</b> Čitaj rečenicu s odgovorom. Zvuči li kao nativni engleski? Ako nesigurno — odaberi najvjerojatniju opciju, ali uvijek odgovori.</div></div>
       </div>
     </div>
     <div class="sec-label">// brzi pregled tipova praznina</div>
@@ -487,7 +490,7 @@ a{color:inherit;text-decoration:none}
     </div>
 
     <div id="sec-strategy" class="sec-label">// strategija — proces eliminacije</div>
-    <p class="prose">MCC je jedini Use of English zadatak gdje <em>ne moraš znati odgovor</em> — možeš eliminirati netočne opcije. Ovo je tvoja prednost.</p>
+    <p class="prose">Ovdje su odgovori ponuđeni, pa možeš eliminirati netočne opcije. Ovo je tvoja prednost.</p>
     <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:14px 0 24px">
       <div style="background:var(--bg-card);border:1px solid var(--bd-mid);border-radius:var(--r3);padding:16px">
         <div style="font-family:var(--mono);font-size:10px;font-weight:700;color:var(--brit-green);letter-spacing:1.5px;margin-bottom:10px;padding-bottom:8px;border-bottom:1px solid var(--bd)">RADI OVO</div>
@@ -544,18 +547,18 @@ a{color:inherit;text-decoration:none}
             <tr style="border-bottom:1px solid var(--bd)"><td style="padding:8px 14px;font-family:var(--mono);font-weight:700;color:var(--brit-green)">have an impact on</td><td style="padding:8px 14px;color:var(--t2)">imati utjecaj na</td><td style="padding:8px 14px;color:var(--t3);font-size:12px">have an <em>affect</em> ✗ (affect = glagol)</td></tr>
             <tr style="border-bottom:1px solid var(--bd);background:rgba(255,255,255,.015)"><td style="padding:8px 14px;font-family:var(--mono);font-weight:700;color:var(--brit-green)">take advantage of</td><td style="padding:8px 14px;color:var(--t2)">iskoristiti</td><td style="padding:8px 14px;color:var(--t3);font-size:12px">make/get/have advantage ✗</td></tr>
             <tr style="border-bottom:1px solid var(--bd)"><td style="padding:8px 14px;font-family:var(--mono);font-weight:700;color:var(--brit-green)">keep track of</td><td style="padding:8px 14px;color:var(--t2)">pratiti, imati pregled nad</td><td style="padding:8px 14px;color:var(--t3);font-size:12px">stay/hold/follow track ✗</td></tr>
-            <tr style="border-bottom:1px solid var(--bd);background:rgba(255,255,255,.015)"><td style="padding:8px 14px;font-family:var(--mono);font-weight:700;color:var(--brit-green)">carry out research</td><td style="padding:8px 14px;color:var(--t2)">provesti istraživanje</td><td style="padding:8px 14px;color:var(--t3);font-size:12px">make/do/take out research ✗</td></tr>
+            <tr style="border-bottom:1px solid var(--bd);background:rgba(255,255,255,.015)"><td style="padding:8px 14px;font-family:var(--mono);font-weight:700;color:var(--brit-green)">carry out research</td><td style="padding:8px 14px;color:var(--t2)">provesti istraživanje</td><td style="padding:8px 14px;color:var(--t3);font-size:12px">make/take out research ✗ (do research ✓)</td></tr>
             <tr style="border-bottom:1px solid var(--bd)"><td style="padding:8px 14px;font-family:var(--mono);font-weight:700;color:var(--brit-green)">result in</td><td style="padding:8px 14px;color:var(--t2)">rezultirati u, uzrokovati</td><td style="padding:8px 14px;color:var(--t3);font-size:12px">lead in / cause in ✗ (result from = nastati zbog)</td></tr>
             <tr style="border-bottom:1px solid var(--bd);background:rgba(255,255,255,.015)"><td style="padding:8px 14px;font-family:var(--mono);font-weight:700;color:var(--brit-green)">bring about</td><td style="padding:8px 14px;color:var(--t2)">uzrokovati, dovesti do</td><td style="padding:8px 14px;color:var(--t3);font-size:12px">cause about / result about ✗</td></tr>
             <tr style="border-bottom:1px solid var(--bd)"><td style="padding:8px 14px;font-family:var(--mono);font-weight:700;color:var(--brit-green)">shed light on</td><td style="padding:8px 14px;color:var(--t2)">rasvijetliti, objasniti</td><td style="padding:8px 14px;color:var(--t3);font-size:12px">expose light on ✗ (throw/cast light on ✓ ali rjeđe)</td></tr>
             <tr style="border-bottom:1px solid var(--bd);background:rgba(255,255,255,.015)"><td style="padding:8px 14px;font-family:var(--mono);font-weight:700;color:var(--brit-green)">take into account</td><td style="padding:8px 14px;color:var(--t2)">uzeti u obzir</td><td style="padding:8px 14px;color:var(--t3);font-size:12px">take in account / keep into account ✗</td></tr>
-            <tr style="border-bottom:1px solid var(--bd)"><td style="padding:8px 14px;font-family:var(--mono);font-weight:700;color:var(--brit-green)">make a decision</td><td style="padding:8px 14px;color:var(--t2)">donijeti odluku</td><td style="padding:8px 14px;color:var(--t3);font-size:12px">do / take a decision ✗</td></tr>
-            <tr style="border-bottom:1px solid var(--bd);background:rgba(255,255,255,.015)"><td style="padding:8px 14px;font-family:var(--mono);font-weight:700;color:var(--brit-green)">make progress</td><td style="padding:8px 14px;color:var(--t2)">napredovati</td><td style="padding:8px 14px;color:var(--t3);font-size:12px">do / achieve progress ✗</td></tr>
+            <tr style="border-bottom:1px solid var(--bd)"><td style="padding:8px 14px;font-family:var(--mono);font-weight:700;color:var(--brit-green)">make a decision</td><td style="padding:8px 14px;color:var(--t2)">donijeti odluku</td><td style="padding:8px 14px;color:var(--t3);font-size:12px">do a decision ✗ (take a decision ✓ BrE, rjeđe)</td></tr>
+            <tr style="border-bottom:1px solid var(--bd);background:rgba(255,255,255,.015)"><td style="padding:8px 14px;font-family:var(--mono);font-weight:700;color:var(--brit-green)">make progress</td><td style="padding:8px 14px;color:var(--t2)">napredovati</td><td style="padding:8px 14px;color:var(--t3);font-size:12px">do progress ✗</td></tr>
             <tr style="border-bottom:1px solid var(--bd)"><td style="padding:8px 14px;font-family:var(--mono);font-weight:700;color:var(--brit-green)">raise awareness</td><td style="padding:8px 14px;color:var(--t2)">podignuti svijest</td><td style="padding:8px 14px;color:var(--t3);font-size:12px">rise awareness ✗ (rise = intransitive)</td></tr>
             <tr style="border-bottom:1px solid var(--bd);background:rgba(255,255,255,.015)"><td style="padding:8px 14px;font-family:var(--mono);font-weight:700;color:var(--brit-green)">face challenges</td><td style="padding:8px 14px;color:var(--t2)">suočiti se s izazovima</td><td style="padding:8px 14px;color:var(--t3);font-size:12px">meet challenges (✓ ali rjeđe) / do challenges ✗</td></tr>
             <tr style="border-bottom:1px solid var(--bd)"><td style="padding:8px 14px;font-family:var(--mono);font-weight:700;color:var(--brit-green)">reach a conclusion</td><td style="padding:8px 14px;color:var(--t2)">doći do zaključka</td><td style="padding:8px 14px;color:var(--t3);font-size:12px">make / get a conclusion ✗</td></tr>
             <tr style="border-bottom:1px solid var(--bd);background:rgba(255,255,255,.015)"><td style="padding:8px 14px;font-family:var(--mono);font-weight:700;color:var(--brit-green)">put emphasis on</td><td style="padding:8px 14px;color:var(--t2)">staviti naglasak na</td><td style="padding:8px 14px;color:var(--t3);font-size:12px">give / make emphasis on ✗ (place emphasis on ✓)</td></tr>
-            <tr style="border-bottom:1px solid var(--bd)"><td style="padding:8px 14px;font-family:var(--mono);font-weight:700;color:var(--brit-green)">play a role in</td><td style="padding:8px 14px;color:var(--t2)">igrati ulogu u</td><td style="padding:8px 14px;color:var(--t3);font-size:12px">make / have a role in ✗</td></tr>
+            <tr style="border-bottom:1px solid var(--bd)"><td style="padding:8px 14px;font-family:var(--mono);font-weight:700;color:var(--brit-green)">play a role in</td><td style="padding:8px 14px;color:var(--t2)">igrati ulogu u</td><td style="padding:8px 14px;color:var(--t3);font-size:12px">make a role in ✗ (have a role in ✓)</td></tr>
             <tr style="border-bottom:1px solid var(--bd);background:rgba(255,255,255,.015)"><td style="padding:8px 14px;font-family:var(--mono);font-weight:700;color:var(--brit-green)">draw a conclusion</td><td style="padding:8px 14px;color:var(--t2)">izvući zaključak</td><td style="padding:8px 14px;color:var(--t3);font-size:12px">take / make a conclusion ✗</td></tr>
             <tr style="border-bottom:1px solid var(--bd)"><td style="padding:8px 14px;font-family:var(--mono);font-weight:700;color:var(--brit-green)">take part in</td><td style="padding:8px 14px;color:var(--t2)">sudjelovati u</td><td style="padding:8px 14px;color:var(--t3);font-size:12px">make / do part in ✗</td></tr>
             <tr style="border-bottom:1px solid var(--bd);background:rgba(255,255,255,.015)"><td style="padding:8px 14px;font-family:var(--mono);font-weight:700;color:var(--brit-green)">come to a conclusion</td><td style="padding:8px 14px;color:var(--t2)">doći do zaključka</td><td style="padding:8px 14px;color:var(--t3);font-size:12px">arrive at a conclusion (✓ formalno) / get a conclusion ✗</td></tr>
@@ -697,7 +700,7 @@ a{color:inherit;text-decoration:none}
     <div class="discere-box" style="margin-top:32px">
       <div class="discere-hd"><div class="discere-hd-icon">🏆</div><div class="discere-hd-text">Blok 3 završen — Use of English</div></div>
       <div class="discere-body">
-        <div class="discere-desc">Svladao si sva 4 Use of English zadatka: WF · Open Cloze · KWT · MCC. Sljedeći je <b>Blok 4 — Writing</b> (poglavlja 13–16).</div>
+        <div class="discere-desc">Svladao si Blok 3. Na ispitu te čekaju dopunjavanje s ponuđenim odgovorima (P12) i dopunjavanje ponuđenim riječima (P10). Sljedeći je <b>Blok 4 — Writing</b> (poglavlja 13–16).</div>
         <button class="discere-btn" onclick="openDiscere()">Otvori Discere →</button>
       </div>
     </div>
@@ -764,16 +767,16 @@ a{color:inherit;text-decoration:none}
 const PAGE_KEY='maturiraj_en_visa_p12';
 
 const mccData=[
-  {q:'1 — "profound ___ on the way people communicate"',opts:['affect','effect','impact','result'],correct:2,expl:'✓ "have an impact on" = imati utjecaj na. "Affect" = glagol (ne imenica). "Effect" = imenica ali kolokacija je "have an effect on" — ovdje "profound" + imenica → "impact" zvuči prirodnije u formalnom tekstu. "Result" ne ide u ovom izrazu.'},
+  {q:'1 — "profound ___ on the way people communicate"',opts:['affect','cause','impact','result'],correct:2,expl:'✓ "have a profound impact on" = snažno utjecati na. "Affect" je glagol, a ovdje treba imenica. "Cause on" i "result on" ne postoje. (I "effect on" bilo bi točno, ali nije ponuđeno.)'},
   {q:'2 — "easier to ___ track of friends"',opts:['stay','keep','remain','hold'],correct:1,expl:'✓ "keep track of" = pratiti, imati pregled nad — jedina točna kolokacija. "Stay track of" / "remain track of" / "hold track of" ne postoje u engleskom. Fiksni izraz koji se mora znati napamet.'},
   {q:'3 — "have also ___ about a decline"',opts:['resulted','brought','caused','led'],correct:1,expl:'✓ "bring about" = uzrokovati, dovesti do — frazalni glagol. "Have brought about" = uzrokovali su. "Result about" i "cause about" ne postoje. "Led about" nije idiomatsko (led to ✓, ali ovdje "about").'},
   {q:'4 — "Research ___ out by leading universities"',opts:['carried','taken','made','brought'],correct:0,expl:'✓ "carried out" = provedeno — "carry out research" je standardna kolokacija za provođenje istraživanja. "Taken out" = izvaditi/izvući. "Made out" = naslutiti. "Brought out" = objaviti.'},
   {q:'5 — "can ___ in increased feelings of isolation"',opts:['result','end','lead','cause'],correct:0,expl:'✓ "result in" = rezultirati u, dovesti do — fiksna prepozicijska kolokacija. "Lead in" ne postoji (lead to ✓). "End in" = završiti nečim. "Cause in" ne postoji. Samo "result in" je točno.'},
-  {q:'6 — "proponents of social media ___ that"',opts:['argue','claim','tell','speak'],correct:1,expl:'✓ "claim that" = tvrditi da — formalno i prirodno za akademski tekst. "Argue that" je isto prihvatljivo, ali u ovom kontekstu "claim" bolje odgovara proponentima koji brane poziciju. "Tell that" traži objekt. "Speak that" ne postoji.'},
+  {q:'6 — "proponents of social media ___ that"',opts:['discuss','claim','tell','speak'],correct:1,expl:'✓ "claim that" = tvrditi da. "Discuss" ne ide s that-klauzulom. "Tell" traži objekt (tell somebody that). "Speak that" ne postoji. ("Argue that" bilo bi također točno, ali nije ponuđeno.)'},
   {q:'7 — "On the ___, it appears that..."',opts:['whole','total','average','contrary'],correct:0,expl:'✓ "on the whole" = općenito, u cjelini — fiksni izraz. "On the total" ne postoji. "On average" = u prosjeku (drugačiji smisao). "On the contrary" = naprotiv (kontrast, ali kontekst nije kontrastan).'},
   {q:'8 — "Those who ___ advantage of its positive features"',opts:['make','take','get','have'],correct:1,expl:'✓ "take advantage of" = iskoristiti — fiksna kolokacija. "Make advantage of" / "get advantage of" / "have advantage of" ne postoje. Jedino "take advantage" je ispravna forma.'},
-  {q:'9 — "needed to fully ___ light on the long-term effects"',opts:['expose','throw','shed','cast'],correct:2,expl:'✓ "shed light on" = rasvijetliti, objasniti — najčešća fiksna kolokacija. "Throw light on" je prihvatljivo i relativno uobičajeno. "Cast light on" postoji ali je rjeđe. "Expose light on" ne postoji.'},
-  {q:'10 — "particularly ___ account of the significant differences"',opts:['bearing','taking','keeping','holding'],correct:1,expl:'✓ "taking into account" = uzimajući u obzir — standardna fiksna kolokacija. "Bearing in mind" postoji ali ovdje stoji "account", ne "mind". "Keeping account" = voditi evidenciju. "Holding account" ne postoji.'},
+  {q:'9 — "needed to fully ___ light on the long-term effects"',opts:['expose','bring','shed','make'],correct:2,expl:'✓ "shed light on" = rasvijetliti, objasniti. Jednako su točni i "throw light on" i "cast light on", ali nisu ponuđeni. "Expose", "bring" i "make light on" ne postoje.'},
+  {q:'10 — "particularly ___ account of the significant differences"',opts:['bearing','taking','keeping','holding'],correct:1,expl:'✓ "take account of" = uzeti u obzir, isto što i "take into account". "Bearing" ide u izraz "bearing in mind". "Keeping account" znači voditi evidenciju. "Holding account of" ne postoji.'},
 ];
 
 let mccCorrect=0;
@@ -939,13 +942,14 @@ function navigateChapter(n){
   if(window.parent && window.parent !== window){
     window.parent.postMessage({type:'maturiraj:navigateChapter',chapter:n},'*');
   }
+}
 
 function backToList(){
   if(window.parent && window.parent !== window){
     window.parent.postMessage({type:'maturiraj:backToList'},'*');
   }
 }
-}
+
 </script>
 
 <div class="paywall-modal" id="paywall-modal" onclick="if(event.target===this)closePaywall()" role="dialog" aria-modal="true" aria-labelledby="pw-h">

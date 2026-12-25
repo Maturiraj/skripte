@@ -1,0 +1,8 @@
+# Pretraživanje preskače velik sadržaj i stare kopije.
+# Za rad na sadržaju: rg --no-ignore <uzorak> <putanja>
+_backup_before_refactor/
+*.bak*
+/scripts/.*/
+/app/skripte/data/hrv-components/
+/app/skripte/data/*/
+*.svg

@@ -1,7 +1,8 @@
 // Maturiraj.hr — Engleski niža razina · Poglavlje 5
 // Auto-generated JS modul — sadržaj identičan originalnom HTML fajlu
 "use client";
-import { useEffect, useRef } from "react";
+import { createElement, useEffect, useRef } from "react";
+import { pokreniSkriptu } from "../pokreniSkriptu";
 
 export default function ENG_NIZA_CH05({ onBack, onNext, onPrev, onNavigate }) {
   const navRef = useRef(null);
@@ -16,10 +17,7 @@ export default function ENG_NIZA_CH05({ onBack, onNext, onPrev, onNavigate }) {
       document.head.appendChild(s);
     }
 
-    const scriptEl = document.createElement("script");
-    scriptEl.id = "skripta-ch05-js";
-    scriptEl.textContent = CH05_JS;
-    document.body.appendChild(scriptEl);
+    const zaustavi = pokreniSkriptu("skripta-ch05-js", CH05_JS);
 
     function navInterceptor(e) {
       const el = e.target.closest('a[href], [onclick]');
@@ -49,17 +47,15 @@ export default function ENG_NIZA_CH05({ onBack, onNext, onPrev, onNavigate }) {
 
     return () => {
       document.removeEventListener('click', navInterceptor, true);
-      const el = document.getElementById("skripta-ch05-js");
-      if (el) el.remove();
+      zaustavi();
+      document.getElementById(styleId)?.remove();
     };
   }, []);
 
-  return (
-    <div
-      className="skripta-ch05-root"
-      dangerouslySetInnerHTML={{ __html: CH05_BODY }}
-    />
-  );
+  return createElement("div", {
+    className: "skripta-ch05-root",
+    dangerouslySetInnerHTML: { __html: CH05_BODY },
+  });
 }
 
 /* ─── CONTENT ─────────────────────────────────────────────── */
@@ -780,13 +776,13 @@ const CH05_BODY = `<div class="shell">
   <div class="sb-label">// Vještine</div>
   <div class="sb-item" onclick="closeMobDrawer();window.location='chapter08.html'"><span class="sb-dot"></span> 08 &middot; Vokabular — život</div>
   <div class="sb-item" onclick="closeMobDrawer();window.location='chapter09.html'"><span class="sb-dot"></span> 09 &middot; Čitanje s razumijevanjem</div>
-  <div class="sb-item" onclick="closeMobDrawer();window.location='chapter10.html'"><span class="sb-dot"></span> 10 &middot; Pisanje — kratki tekst</div>
+  <div class="sb-item" onclick="closeMobDrawer();window.location='chapter10.html'"><span class="sb-dot"></span> 10 &middot; Pisanje — poruka</div>
   <div class="sb-item" onclick="closeMobDrawer();window.location='chapter11.html'"><span class="sb-dot"></span> 11 &middot; Strategije slušanja</div>
   <div class="sb-item" onclick="closeMobDrawer();window.location='chapter12.html'"><span class="sb-dot"></span> 12 &middot; Višestruki izbor — taktika</div>
   <div class="sb-label">// Prošireno</div>
   <div class="sb-item" onclick="closeMobDrawer();window.location='chapter13.html'"><span class="sb-dot"></span> 13 &middot; Neupravni govor</div>
   <div class="sb-item" onclick="closeMobDrawer();window.location='chapter14.html'"><span class="sb-dot"></span> 14 &middot; Članovi: a / an / the</div>
-  <div class="sb-item" onclick="closeMobDrawer();window.location='chapter15.html'"><span class="sb-dot"></span> 15 &middot; Komparativ i tag pitanja</div>
+  <div class="sb-item" onclick="closeMobDrawer();window.location='chapter15.html'"><span class="sb-dot"></span> 15 &middot; Pridjevi i tag pitanja</div>
 </div>
 <nav class="sidebar">
   <div class="sb-brand">
@@ -804,13 +800,13 @@ const CH05_BODY = `<div class="shell">
   <div class="sb-label">// Vještine</div>
   <div class="sb-item" onclick="window.location='chapter08.html'" style="cursor:pointer"><span class="sb-dot"></span> 08 &middot; Vokabular — život</div>
   <div class="sb-item" onclick="window.location='chapter09.html'" style="cursor:pointer"><span class="sb-dot"></span> 09 &middot; Čitanje s razumijevanjem</div>
-  <div class="sb-item" onclick="window.location='chapter10.html'" style="cursor:pointer"><span class="sb-dot"></span> 10 &middot; Pisanje — kratki tekst</div>
+  <div class="sb-item" onclick="window.location='chapter10.html'" style="cursor:pointer"><span class="sb-dot"></span> 10 &middot; Pisanje — poruka</div>
   <div class="sb-item" onclick="window.location='chapter11.html'" style="cursor:pointer"><span class="sb-dot"></span> 11 &middot; Strategije slušanja</div>
   <div class="sb-item" onclick="window.location='chapter12.html'" style="cursor:pointer"><span class="sb-dot"></span> 12 &middot; Višestruki izbor — taktika</div>
   <div class="sb-label">// Prošireno</div>
   <div class="sb-item" onclick="window.location='chapter13.html'" style="cursor:pointer"><span class="sb-dot"></span> 13 &middot; Neupravni govor</div>
   <div class="sb-item" onclick="window.location='chapter14.html'" style="cursor:pointer"><span class="sb-dot"></span> 14 &middot; Članovi: a / an / the</div>
-  <div class="sb-item" onclick="window.location='chapter15.html'" style="cursor:pointer"><span class="sb-dot"></span> 15 &middot; Komparativ i tag pitanja</div>
+  <div class="sb-item" onclick="window.location='chapter15.html'" style="cursor:pointer"><span class="sb-dot"></span> 15 &middot; Pridjevi i tag pitanja</div>
   <div class="sb-footer">05 / 15 &middot; maturiraj.hr</div>
 </nav>
 
@@ -848,7 +844,7 @@ const CH05_BODY = `<div class="shell">
       <div class="hero-meta">
         <span class="hero-badge hb-time">⏱ ~35 min</span>
         <span class="hero-badge hb-level">niža razina</span>
-        <span class="hero-badge hb-chapter">05 / 12</span>
+        <span class="hero-badge hb-chapter">05 / 15</span>
       </div>
       <p class="hero-sub">can · must · should · may · might · have to · mustn't vs don't have to</p>
       <div class="progress-track"><div class="progress-bar" style="width:41%"></div></div>
@@ -1003,13 +999,13 @@ const CH05_BODY = `<div class="shell">
       </div>
       <div class="gram-body">
         <div class="formula">
-          <button class="copy-btn" onclick="copyFormula(this,'Pozitiv: Subjekt + modal + bez "to" — svi subjekti jednaki, nema -s')">copy</button>
+          <button class="copy-btn" onclick="copyFormula(this,'Pozitiv: Subjekt + modal + bez to — svi subjekti jednaki, nema -s')">copy</button>
           <span class="lbl">+ Pozitiv</span><br>
           <span class="sub">Svi subjekti</span> + <span class="val">modal</span> + <span class="val">infinitiv</span> → She <span class="val">can swim</span>. · He <span class="val">must go</span>.<br>
           <span style="color:var(--red);font-size:12px">❌ She cans swim. / He musts go. → Nema -s za he/she/it uz modalne!</span>
         </div>
         <div class="formula">
-          <button class="copy-btn" onclick="copyFormula(this,'Negativ: Subjekt + modal + not + infinitiv (can't, won't, mustn't, shouldn't...)')">copy</button>
+          <button class="copy-btn" onclick="copyFormula(this,'Negativ: Subjekt + modal + not + infinitiv (can\\'t, won\\'t, mustn\\'t, shouldn\\'t...)')">copy</button>
           <span class="lbl">− Negativ</span><br>
           <span class="sub">Subjekt</span> + <span class="kw">modal + not</span> + <span class="val">infinitiv</span><br>
           can't · won't · mustn't · shouldn't · couldn't · mightn't<br>
@@ -1176,7 +1172,7 @@ const CH05_BODY = `<div class="shell">
       <div class="radar-hd">📡 matura radar — zamke i gdje se pojavljuju</div>
       <div class="radar-body">
         <div class="radar-item"><div class="radar-badge rb-trap">ZAMKA 1</div><div class="radar-text"><b>mustn't vs don't have to</b> — najtipičnija zamka ovog poglavlja<br><em>You mustn't come</em> (zabranjeno) ≠ <em>You don't have to come</em> (nije obvezno) — potpuno različita značenja!</div></div>
-        <div class="radar-item"><div class="radar-badge rb-trap">ZAMKA 2</div><div class="radar-text"><b>Modal + "to" (goli infinitiv zaboRavljen — bez "to"!)</b><br><em>She must to go</em> ❌ → <em>She must go</em> ✓ · <em>He can to swim</em> ❌ → <em>He can swim</em> ✓</div></div>
+        <div class="radar-item"><div class="radar-badge rb-trap">ZAMKA 2</div><div class="radar-text"><b>Modal + "to" (goli infinitiv zaboravljen — bez "to"!)</b><br><em>She must to go</em> ❌ → <em>She must go</em> ✓ · <em>He can to swim</em> ❌ → <em>He can swim</em> ✓</div></div>
         <div class="radar-item"><div class="radar-badge rb-trap">ZAMKA 3</div><div class="radar-text"><b>-s za he/she/it uz modalne</b><br><em>She cans swim</em> ❌ → <em>She can swim</em> ✓ · <em>He shoulds go</em> ❌ → <em>He should go</em> ✓</div></div>
         <div class="radar-item"><div class="radar-badge rb-trap">ZAMKA 4</div><div class="radar-text"><b>do/does u pitanjima i negativima</b><br><em>Does she can swim?</em> ❌ → <em>Can she swim?</em> ✓ · <em>She doesn't can swim</em> ❌ → <em>She can't swim</em> ✓</div></div>
         <div class="radar-item"><div class="radar-badge rb-trap">ZAMKA 5</div><div class="radar-text"><b>have to — he/she/it → has to</b><br><em>She have to work</em> ❌ → <em>She has to work</em> ✓ · have to se mijenja, must se ne mijenja!</div></div>
@@ -1218,10 +1214,10 @@ const CH05_BODY = `<div class="shell">
     <div class="sec-label">// modal drill — odaberi ispravni modal</div>
     <p class="prose" style="margin-bottom:14px">5 mini-zadataka. Klikni na ispravni modal. Pazi na kontekst!</p>
     <div class="sv-drill">
-      <div class="sv-q"><div class="sv-sent">You _______ drive faster — the speed limit is 50 km/h here. (zabrana)</div><div class="sv-opts"><div class="sv-opt" onclick="svAns(this,'m1',false,'mustn't')">don't have to</div><div class="sv-opt" onclick="svAns(this,'m1',true,'mustn't')">mustn't</div><div class="sv-opt" onclick="svAns(this,'m1',false,'mustn't')">shouldn't</div></div><div class="sv-fb" id="m1fb"></div></div>
+      <div class="sv-q"><div class="sv-sent">You _______ drive faster — the speed limit is 50 km/h here. (zabrana)</div><div class="sv-opts"><div class="sv-opt" onclick="svAns(this,'m1',false,'mustn\\'t')">don't have to</div><div class="sv-opt" onclick="svAns(this,'m1',true,'mustn\\'t')">mustn't</div><div class="sv-opt" onclick="svAns(this,'m1',false,'mustn\\'t')">shouldn't</div></div><div class="sv-fb" id="m1fb"></div></div>
       <div class="sv-q"><div class="sv-sent">She _______ play the piano really well when she was young. (prošla sposobnost)</div><div class="sv-opts"><div class="sv-opt" onclick="svAns(this,'m2',false,'could')">can</div><div class="sv-opt" onclick="svAns(this,'m2',true,'could')">could</div><div class="sv-opt" onclick="svAns(this,'m2',false,'could')">must</div></div><div class="sv-fb" id="m2fb"></div></div>
       <div class="sv-q"><div class="sv-sent">You look pale. You _______ see a doctor. (savjet)</div><div class="sv-opts"><div class="sv-opt" onclick="svAns(this,'m3',false,'should')">must</div><div class="sv-opt" onclick="svAns(this,'m3',true,'should')">should</div><div class="sv-opt" onclick="svAns(this,'m3',false,'should')">can</div></div><div class="sv-fb" id="m3fb"></div></div>
-      <div class="sv-q"><div class="sv-sent">The exam is optional — you _______ take it if you don't want to. (nije obvezno)</div><div class="sv-opts"><div class="sv-opt" onclick="svAns(this,'m4',false,'don't have to')">mustn't</div><div class="sv-opt" onclick="svAns(this,'m4',true,'don't have to')">don't have to</div><div class="sv-opt" onclick="svAns(this,'m4',false,'don't have to')">can't</div></div><div class="sv-fb" id="m4fb"></div></div>
+      <div class="sv-q"><div class="sv-sent">The exam is optional — you _______ take it if you don't want to. (nije obvezno)</div><div class="sv-opts"><div class="sv-opt" onclick="svAns(this,'m4',false,'don\\'t have to')">mustn't</div><div class="sv-opt" onclick="svAns(this,'m4',true,'don\\'t have to')">don't have to</div><div class="sv-opt" onclick="svAns(this,'m4',false,'don\\'t have to')">can't</div></div><div class="sv-fb" id="m4fb"></div></div>
       <div class="sv-q"><div class="sv-sent">I'm not sure where she is — she _______ be at the library. (slaba mogućnost)</div><div class="sv-opts"><div class="sv-opt" onclick="svAns(this,'m5',false,'might')">must</div><div class="sv-opt" onclick="svAns(this,'m5',true,'might')">might</div><div class="sv-opt" onclick="svAns(this,'m5',false,'might')">should</div></div><div class="sv-fb" id="m5fb"></div></div>
     </div>
     <div class="sv-score" id="sv-score-box"><div class="sv-score-num" id="sv-score-num">0/5</div><div class="sv-score-lbl" id="sv-score-lbl"></div></div>
@@ -1373,17 +1369,17 @@ const CH05_BODY = `<div class="shell">
     <div class="sec-label" style="margin-top:32px">// fill in the blank</div>
     <p class="prose" style="margin-bottom:16px">Upiši ispravni modal. Pritisni <kbd style="font-family:var(--mono);background:var(--bg-elevated);padding:1px 5px;border-radius:3px;font-size:12px;border:1px solid var(--bd-mid)">Enter</kbd> ili klikni Check.</p>
 
-    <div class="fitb"><div class="fitb-head"><div class="fitb-meta">01 · can · sposobnost · negativ</div><div class="fitb-sent">I _______ (not/see) without my glasses — everything is blurry.</div></div><div class="fitb-row"><input class="fitb-in" id="fi1" type="text" placeholder="can't see" autocomplete="off" spellcheck="false" onkeydown="if(event.key==='Enter')checkFitb('fi1','f1fb','can\\'t see','can-ability')"><button class="fitb-btn" onclick="checkFitb('fi1','f1fb','can\\'t see','can-ability')">Check</button></div><div class="fitb-fb" id="f1fb" aria-live="polite"></div></div>
+    <div class="fitb"><div class="fitb-head"><div class="fitb-meta">01 · can · sposobnost · negativ</div><div class="fitb-sent">I _______ (not/see) without my glasses — everything is blurry.</div></div><div class="fitb-row"><input class="fitb-in" id="fi1" type="text" placeholder="tvoj odgovor" autocomplete="off" spellcheck="false" onkeydown="if(event.key==='Enter')checkFitb('fi1','f1fb','can\\'t see','can-ability')"><button class="fitb-btn" onclick="checkFitb('fi1','f1fb','can\\'t see','can-ability')">Check</button></div><div class="fitb-fb" id="f1fb" aria-live="polite"></div></div>
 
-    <div class="fitb"><div class="fitb-head"><div class="fitb-meta">02 · must · jaka unutarnja nužnost</div><div class="fitb-sent">You _______ (try) this cake — it's absolutely delicious!</div></div><div class="fitb-row"><input class="fitb-in" id="fi2" type="text" placeholder="must try" autocomplete="off" spellcheck="false" onkeydown="if(event.key==='Enter')checkFitb('fi2','f2fb','must try','must-oblig')"><button class="fitb-btn" onclick="checkFitb('fi2','f2fb','must try','must-oblig')">Check</button></div><div class="fitb-fb" id="f2fb" aria-live="polite"></div></div>
+    <div class="fitb"><div class="fitb-head"><div class="fitb-meta">02 · must · jaka unutarnja nužnost</div><div class="fitb-sent">You _______ (try) this cake — it's absolutely delicious!</div></div><div class="fitb-row"><input class="fitb-in" id="fi2" type="text" placeholder="tvoj odgovor" autocomplete="off" spellcheck="false" onkeydown="if(event.key==='Enter')checkFitb('fi2','f2fb','must try','must-oblig')"><button class="fitb-btn" onclick="checkFitb('fi2','f2fb','must try','must-oblig')">Check</button></div><div class="fitb-fb" id="f2fb" aria-live="polite"></div></div>
 
-    <div class="fitb"><div class="fitb-head"><div class="fitb-meta">03 · should · savjet</div><div class="fitb-sent">You _______ (study) more if you want to pass the exam.</div></div><div class="fitb-row"><input class="fitb-in" id="fi3" type="text" placeholder="should study" autocomplete="off" spellcheck="false" onkeydown="if(event.key==='Enter')checkFitb('fi3','f3fb','should study','should-adv')"><button class="fitb-btn" onclick="checkFitb('fi3','f3fb','should study','should-adv')">Check</button></div><div class="fitb-fb" id="f3fb" aria-live="polite"></div></div>
+    <div class="fitb"><div class="fitb-head"><div class="fitb-meta">03 · should · savjet</div><div class="fitb-sent">You _______ (study) more if you want to pass the exam.</div></div><div class="fitb-row"><input class="fitb-in" id="fi3" type="text" placeholder="tvoj odgovor" autocomplete="off" spellcheck="false" onkeydown="if(event.key==='Enter')checkFitb('fi3','f3fb','should study','should-adv')"><button class="fitb-btn" onclick="checkFitb('fi3','f3fb','should study','should-adv')">Check</button></div><div class="fitb-fb" id="f3fb" aria-live="polite"></div></div>
 
-    <div class="fitb"><div class="fitb-head"><div class="fitb-meta">04 · mustn't · zabrana</div><div class="fitb-sent">You _______ (use) your phone during the exam. It's strictly forbidden.</div></div><div class="fitb-row"><input class="fitb-in" id="fi4" type="text" placeholder="mustn't use" autocomplete="off" spellcheck="false" onkeydown="if(event.key==='Enter')checkFitb('fi4','f4fb','mustn\\'t use','mustnt-ban')"><button class="fitb-btn" onclick="checkFitb('fi4','f4fb','mustn\\'t use','mustnt-ban')">Check</button></div><div class="fitb-fb" id="f4fb" aria-live="polite"></div></div>
+    <div class="fitb"><div class="fitb-head"><div class="fitb-meta">04 · mustn't · zabrana</div><div class="fitb-sent">You _______ (use) your phone during the exam. It's strictly forbidden.</div></div><div class="fitb-row"><input class="fitb-in" id="fi4" type="text" placeholder="tvoj odgovor" autocomplete="off" spellcheck="false" onkeydown="if(event.key==='Enter')checkFitb('fi4','f4fb','mustn\\'t use','mustnt-ban')"><button class="fitb-btn" onclick="checkFitb('fi4','f4fb','mustn\\'t use','mustnt-ban')">Check</button></div><div class="fitb-fb" id="f4fb" aria-live="polite"></div></div>
 
-    <div class="fitb"><div class="fitb-head"><div class="fitb-meta">05 · has to · vanjska obveza · he/she/it</div><div class="fitb-sent">He _______ (wear) a suit to work every day. Company policy.</div></div><div class="fitb-row"><input class="fitb-in" id="fi5" type="text" placeholder="has to wear" autocomplete="off" spellcheck="false" onkeydown="if(event.key==='Enter')checkFitb('fi5','f5fb','has to wear','have-to-ext')"><button class="fitb-btn" onclick="checkFitb('fi5','f5fb','has to wear','have-to-ext')">Check</button></div><div class="fitb-fb" id="f5fb" aria-live="polite"></div></div>
+    <div class="fitb"><div class="fitb-head"><div class="fitb-meta">05 · has to · vanjska obveza · he/she/it</div><div class="fitb-sent">He _______ (wear) a suit to work every day. Company policy.</div></div><div class="fitb-row"><input class="fitb-in" id="fi5" type="text" placeholder="tvoj odgovor" autocomplete="off" spellcheck="false" onkeydown="if(event.key==='Enter')checkFitb('fi5','f5fb','has to wear','have-to-ext')"><button class="fitb-btn" onclick="checkFitb('fi5','f5fb','has to wear','have-to-ext')">Check</button></div><div class="fitb-fb" id="f5fb" aria-live="polite"></div></div>
 
-    <div class="fitb"><div class="fitb-head"><div class="fitb-meta">06 · had to · prošlost must</div><div class="fitb-sent">She _______ (have to / stay) late at the office yesterday. There was a deadline.</div></div><div class="fitb-row"><input class="fitb-in" id="fi6" type="text" placeholder="had to stay" autocomplete="off" spellcheck="false" onkeydown="if(event.key==='Enter')checkFitb('fi6','f6fb','had to stay','had-to')"><button class="fitb-btn" onclick="checkFitb('fi6','f6fb','had to stay','had-to')">Check</button></div><div class="fitb-fb" id="f6fb" aria-live="polite"></div></div>
+    <div class="fitb"><div class="fitb-head"><div class="fitb-meta">06 · had to · prošlost must</div><div class="fitb-sent">She _______ (have to / stay) late at the office yesterday. There was a deadline.</div></div><div class="fitb-row"><input class="fitb-in" id="fi6" type="text" placeholder="tvoj odgovor" autocomplete="off" spellcheck="false" onkeydown="if(event.key==='Enter')checkFitb('fi6','f6fb','had to stay','had-to')"><button class="fitb-btn" onclick="checkFitb('fi6','f6fb','had to stay','had-to')">Check</button></div><div class="fitb-fb" id="f6fb" aria-live="polite"></div></div>
 
     <!-- CHECKPOINT -->
     <hr class="divider">
@@ -1515,8 +1511,16 @@ const CH05_BODY = `<div class="shell">
   </div>
 </div>
 
+`;
 
-<script>
+const CH05_JS = `// Ujednacava odgovor: tipografski apostrof, razmaci, zavrsna interpunkcija i stegnuti oblici.
+function normAns(s){
+  s=String(s).toLowerCase().replace(/[\\u2018\\u2019\\u02bc]/g,"'").replace(/\\s+/g,' ').trim();
+  if(s===''||/^[-\\u2013\\u2014]$/.test(s))return '\\u2014';
+  s=s.replace(/[.!?]+$/,'').trim();
+  return s.replace(/\\bcan't\\b/g,'cannot').replace(/\\bcan not\\b/g,'cannot').replace(/\\bwon't\\b/g,'will not').replace(/n't\\b/g,' not').replace(/'ll\\b/g,' will').replace(/\\bi'm\\b/g,'i am');
+}
+function isAns(val,answer){return String(answer).split('|').some(function(a){return normAns(a)===normAns(val);});}
 // TRACKER: bilježi pogreške
 function trackAnswer(chKey, ok){
   try{
@@ -1641,7 +1645,7 @@ function checkFitb(inputId,fbId,answer,key){
   if(!val)return;
   inp.disabled=true; if(btn)btn.disabled=true;
   fb.classList.add('show');
-  var ok=val===answer.toLowerCase();
+  var ok=isAns(val,answer);
   inp.classList.add(ok?'ok':'fail');
   fb.classList.add(ok?'ok':'fail');
   var exp=FITB[key]||'';
@@ -1682,282 +1686,7 @@ function svAns(el,id,isCorrect,correctForm){
     if(box){
       document.getElementById('sv-score-num').textContent=drillCorrect+'/'+drillTotal;
       document.getElementById('sv-score-lbl').textContent=
-        drillCorrect===5?'Savršen! Modalni glagoli su ti jasni. 🎉':
-        drillCorrect>=4?'Odlično! Još malo.':
-        drillCorrect>=3?'Dobro — ponovi mustn\\'t vs don\\'t have to.':
-        'Vrati se na tablicu modalnih glagola.';
-      box.classList.add('show');
-    }
-  }
-}
-
-function copyFormula(btn,text){
-  if(!navigator.clipboard){btn.textContent='✗ N/A';return;}
-  navigator.clipboard.writeText(text).then(function(){
-    btn.textContent='✓ Kopirano';btn.classList.add('copied');
-    setTimeout(function(){btn.textContent='copy';btn.classList.remove('copied');},2000);
-  });
-}
-
-var SD=[
-  {s:"You ___ drive on the right in Croatia. It's the law.",   opts:["must","should","might"], ans:0, exp:"must = jaka obveza/zakon. Vožnja s desne strane = zakon → must."},
-  {s:"I'm not sure, but she ___ be at home now.",              opts:["must","might","can't"], ans:1, exp:"might = slaba mogućnost (nisam siguran). 'I'm not sure' = signal za might."},
-  {s:"You ___ smoke in here — it's strictly forbidden.",       opts:["don't have to","mustn't","shouldn't"], ans:1, exp:"mustn't = zabrana (ne smiješ). Forbidden = mustn't, ne 'don't have to'."},
-  {s:"That ___ be Tom — he's in London this week!",           opts:["must","can't","might"], ans:1, exp:"can't = logička nemogućnost. Zna se da je u Londonu → nemoguće je da je to on."},
-  {s:"You ___ wear a uniform at this school, it's optional.",  opts:["mustn't","don't have to","can't"], ans:1, exp:"don't have to = nije obvezno (ali možeš ako hoćeš). mustn't = zabranjeno."},
-  {s:"When she was a child, she ___ play the violin beautifully.", opts:["can","could","should"], ans:1, exp:"could = prošla sposobnost (bila je sposobna u prošlosti). can = sadašnjost. could je past od can."},
-  {s:"You look tired. You ___ take a break.",                  opts:["must","can't","should"], ans:2, exp:"should = savjet/preporuka. 'You look tired' + preporuka = should."},
-  {s:"___ I borrow your pen for a moment? I need to write something.", opts:["Must","Could","Should"], ans:1, exp:"Could I...? = učtivi zahtjev za dopuštenjem (učtivije od 'Can I'). Must = obveza, Should = savjet."},
-  {s:"It's warm inside. You ___ wear your coat.",              opts:["mustn't","don't have to","can't"], ans:1, exp:"don't have to = nije potrebno (ali slobodan si). Nije zabrana!"},
-  {s:"She ___ be the new teacher — she looks too young!",      opts:["can't","mustn't","shouldn't"], ans:0, exp:"can't = logička nemogućnost (na temelju dokaza — izgleda premlade). can't be = sigurno nije."}
-];
-var sdState={idx:0,results:[]};
-
-function initSpeedDrill(){
-  sdState={idx:0,results:[]};
-  document.getElementById('sd-score-box').classList.remove('show');
-  renderSD();
-}
-
-function renderSD(){
-  var prog=document.getElementById('sdprog');
-  if(prog){
-    prog.innerHTML='';
-    for(var i=0;i<SD.length;i++){
-      var d=document.createElement('div');
-      d.className='sd-dot'+(i<sdState.results.length?(sdState.results[i]?' ok':' no'):(i===sdState.idx?' cur':''));
-      prog.appendChild(d);
-    }
-  }
-  var wrap=document.getElementById('sdq-wrap');
-  if(!wrap)return;
-  if(sdState.idx>=SD.length){
-    wrap.innerHTML='';
-    var sc=sdState.results.filter(function(r){return r}).length;
-    document.getElementById('sd-score-num').textContent=sc+'/'+SD.length;
-    document.getElementById('sd-score-lbl').textContent=
-      sc===10?'Savršeno! Instinkt ti je odličan. 🎉':
-      sc>=8?'Odlično! Još malo i automatiziraš to. 💪':
-      sc>=6?'Dobro! Fokusiraj se na mustn\\'t vs don\\'t have to.':
-      'Ponovi Learn tab — značenja modalnih glagola.';
-    document.getElementById('sd-score-box').classList.add('show');
-    return;
-  }
-  var q=SD[sdState.idx];
-  var btnsHtml=q.opts.map(function(o,i){
-    return '<div class="sd-btn" style="background:var(--bg-input);border:1px solid var(--bd-mid);color:var(--t2);border-radius:var(--r2);padding:10px 18px;font-family:var(--mono);font-size:12.5px;font-weight:700;cursor:pointer;flex:1;text-align:center;transition:all .15s" onclick="sdAns('+i+')" tabindex="0">'+o+' <span style="font-size:10px;opacity:.4">['+(i+1)+']</span></div>';
-  }).join('');
-  wrap.innerHTML='<div class="sd-q"><div class="sd-sent">'+q.s+'</div><div class="sd-btns" style="display:flex;gap:8px;flex-wrap:wrap">'+btnsHtml+'</div><div class="sd-fb" id="sdfb" aria-live="polite"></div></div>';
-}
-
-function sdAns(idx){
-  var q=SD[sdState.idx];
-  var ok=idx===q.ans;
-  sdState.results.push(ok);
-  var btns=document.querySelectorAll('#sdq-wrap .sd-btn');
-  btns.forEach(function(b,i){
-    b.style.pointerEvents='none';b.setAttribute('tabindex','-1');
-    if(i===q.ans)b.style.background='var(--green)';b.style.color='#080B10';
-  });
-  btns[idx].style.background=ok?'var(--green)':'var(--red-dim)';
-  btns[idx].style.color=ok?'#080B10':'var(--red)';
-  btns[idx].style.borderColor=ok?'var(--green)':'var(--red-border)';
-  if(!ok){btns[q.ans].style.background='var(--green-dim)';btns[q.ans].style.color='var(--green)';btns[q.ans].style.borderColor='var(--green-border)';}
-  var fb=document.getElementById('sdfb');
-  fb.className='sd-fb show '+(ok?'ok':'no');
-  fb.innerHTML=(ok?'✓ ':'✗ ')+q.exp;
-  setTimeout(function(){sdState.idx++;renderSD();},1700);
-}
-
-function openMobDrawer(){var d=document.getElementById('mobDrawer');if(d){d.classList.add('open');document.body.style.overflow='hidden';}}
-function closeMobDrawer(){var d=document.getElementById('mobDrawer');if(d){d.classList.remove('open');document.body.style.overflow='';}}
-
-function saveProgress(){try{localStorage.setItem('maturix_ch05_tabs',JSON.stringify(tabDone));}catch(e){}}
-function loadProgress(){
-  try{
-    var saved=JSON.parse(localStorage.getItem('maturix_ch05_tabs')||'null');
-    if(saved&&Array.isArray(saved)){
-      saved.forEach(function(done,i){
-        if(done){tabDone[i]=true;
-          var tab=document.querySelectorAll('.tab')[i];if(tab)tab.classList.add('done-tab');
-          var tp=document.getElementById('tp'+i);if(tp)tp.classList.add('done');
-        }
-      });
-    }
-  }catch(e){}
-}
-loadProgress();
-(function(){var d=document.getElementById('mobDrawer');if(d)d.addEventListener('click',function(e){if(e.target===d)closeMobDrawer();});})();
-initSpeedDrill();
-
-</script>`;
-
-const CH05_JS = `// TRACKER: bilježi pogreške
-function trackAnswer(chKey, ok){
-  try{
-    var wa=JSON.parse(localStorage.getItem('maturix_weak')||'{}');
-    if(!wa[chKey]) wa[chKey]={w:0,t:0};
-    wa[chKey].t++;
-    if(!ok) wa[chKey].w++;
-    localStorage.setItem('maturix_weak',JSON.stringify(wa));
-  }catch(e){}
-}
-
-
-var tabDone=[false,false,false];
-
-function switchTab(i){
-  tabDone[i]=true; saveProgress();
-  document.querySelectorAll('.tab').forEach(function(t,j){t.classList.toggle('active',j===i)});
-  document.querySelectorAll('.layer').forEach(function(l,j){l.classList.toggle('active',j===i)});
-  for(var k=0;k<3;k++){
-    var tp=document.getElementById('tp'+k);
-    if(!tp)continue;
-    tp.classList.remove('active','done');
-    if(k<i&&tabDone[k])tp.classList.add('done');
-    else if(k===i)tp.classList.add('active');
-  }
-  window.scrollTo({top:0,behavior:'smooth'});
-}
-
-var answered={},correct=0,total=10;
-var E={
-  q1:{c:"✓ Točno. 'can' = sposobnost/mogućnost. She can swim = sposobna je plivati. can + naked infinitive.",w:"✗ Netočno. can = sposobnost → can + naked infinitive (bez 'to', bez -s za he/she/it). Točan odgovor: can swim."},
-  q2:{c:"✓ Točno. 'must' = obveza/nužnost (jako). You must stop = stroga obveza (propis, zakon).",w:"✗ Netočno. must = jaka obveza (pravilo, zakon, nužnost). Točan odgovor: must stop."},
-  q3:{c:"✓ Točno. 'should' = savjet/preporuka. You should see a doctor = preporučujem ti to.",w:"✗ Netočno. should = savjet, preporuka, ono što je mudro napraviti. Točan odgovor: should see."},
-  q4:{c:"✓ Točno. 'can't' = nemoguće (logička nemogućnost). That can't be right = nije moguće da je točno.",w:"✗ Netočno. can't (logical impossibility) = nemoguće je, sigurno nije tako. Točan odgovor: can't be."},
-  q5:{c:"✓ Točno. 'have to' = vanjska obveza (propis, pravilo koje netko drugi nametnuo). You have to show your passport = pravilo je.",w:"✗ Netočno. have to = vanjska obveza (propis, zakon, nešto što moraš jer to zahtijeva situacija). Točan odgovor: have to show."},
-  q6:{c:"✓ Točno. 'had to' = prošlost od must/have to. Yesterday + obveza → had to. must nema prošlog oblika.",w:"✗ Netočno. Prošla obveza = had to (prošlost od must/have to). 'Yesterday' + situacija koja je tražila određeno ponašanje → had to. must/have to = sadašnjost. Točan odgovor: had to."},
-  q7:{c:"✓ Točno. 'mustn't' = zabrana (ne smiješ). You mustn't smoke here = zabranjeno je.",w:"✗ Netočno. mustn't = zabrana (ne smiješ). don't have to = nije potrebno (ali možeš). Točan odgovor: mustn't smoke."},
-  q8:{c:"✓ Točno. 'might' = slaba mogućnost (možda, nije sigurno). It might rain = možda će, nisam siguran.",w:"✗ Netočno. might = slaba mogućnost (manje sigurno od may/could). Točan odgovor: might rain."},
-  q9:{c:"✓ Točno. 'don't have to' = nije nužno/obvezno (ali možeš ako hoćeš). Not compulsory.",w:"✗ Netočno. don't have to = nije obvezno (slobodan si). mustn't = zabranjeno. Točan odgovor: don't have to wear."},
-  q10:{c:"✓ Točno. 'could' = prošla sposobnost (bio je sposoban) ili politan zahtjev. He could swim = bio je sposoban plivati.",w:"✗ Netočno. could = prošla sposobnost (past of can) ili učtivi zahtjev. Točan odgovor: could swim."}
-};
-var FITB={
-  'can-ability':  "can = sposobnost/mogućnost → can + naked infinitive. can't = ne može.",
-  'must-oblig':   "must = jaka unutarnja obveza ili nužnost → must + naked infinitive.",
-  'should-adv':   "should = savjet, preporuka → should + naked infinitive.",
-  'mustnt-ban':   "mustn't = zabrana (ne smiješ) → mustn't + naked infinitive.",
-  'have-to-ext':  "have to = vanjska obveza (propis) → have to + infinitiv. He/she/it = has to.",
-  'might-poss':   "might = slaba mogućnost (možda) → might + naked infinitive.",
-  'had-to':       "must nema prošlog oblika → koristimo had to. had to + infinitiv (svi subjekti jednaki)."
-};
-var QORDER=['q1','q2','q3','q4','q5','q6','q7','q8','q9','q10'];
-
-function ans(el,qid,ok){
-  if(answered[qid]!==undefined)return;
-  answered[qid]=ok; if(ok)correct++; trackAnswer('ch05',ok);
-  el.closest('.q-opts').querySelectorAll('.q-opt').forEach(function(o){o.classList.add('disabled')});
-  el.classList.add(ok?'correct':'wrong');
-  if(!ok){el.closest('.q-opts').querySelectorAll('.q-opt').forEach(function(o){if(o.getAttribute('onclick')&&o.getAttribute('onclick').indexOf(',true)')>-1)o.classList.add('correct');});}
-  var expl=document.getElementById(qid+'e');
-  expl.innerHTML='<div class="'+(ok?'expl-ok':'expl-no')+'">'+E[qid][ok?'c':'w']+'</div>';
-  expl.classList.add('show');
-  if(Object.keys(answered).length===total){
-    var s=document.getElementById('score');
-    document.getElementById('snum').textContent=correct+'/'+total;
-    document.getElementById('slbl').textContent=
-      correct===total?'Perfect score! 🎉':
-      correct>=9?'Excellent! Provjeri propušteno pitanje.':
-      correct>=7?'Good. Fokusiraj se na mustn\\'t vs don\\'t have to razliku.':
-      correct>=5?'Vrati se na Learn — značenja modalnih glagola.':
-      'Vrati se na Learn i idi polako. Možeš to!';
-    s.classList.add('show');
-    if(correct>=8){
-      document.getElementById('completionBadge').style.display='block';
-      tabDone[2]=true; saveProgress();
-      document.querySelectorAll('.tab')[2].classList.add('done-tab');
-    }
-  }
-}
-
-function retryQuiz(){
-  answered={}; correct=0;
-  QORDER.forEach(function(qid){
-    var block=document.getElementById(qid);
-    if(!block)return;
-    block.querySelectorAll('.q-opt').forEach(function(o){o.classList.remove('correct','wrong','disabled')});
-    var expl=document.getElementById(qid+'e');
-    if(expl){expl.innerHTML='';expl.classList.remove('show');}
-  });
-  document.getElementById('score').classList.remove('show');
-  document.getElementById('completionBadge').style.display='none';
-  tabDone[2]=false; saveProgress();
-  document.getElementById('l2').scrollIntoView({behavior:'smooth'});
-}
-
-document.addEventListener('keydown',function(e){
-  var layer=document.querySelector('.layer.active');
-  if(!layer||layer.id!=='l2')return;
-  var k=parseInt(e.key);
-  if(k>=1&&k<=4){
-    for(var i=0;i<QORDER.length;i++){
-      if(answered[QORDER[i]]===undefined){
-        var opts=document.querySelectorAll('#'+QORDER[i]+' .q-opt:not(.disabled)');
-        if(opts[k-1])opts[k-1].click();
-        break;
-      }
-    }
-  }
-  var wrap=document.getElementById('sdq-wrap');
-  if(!wrap||!wrap.querySelector('.sd-btn'))return;
-  var btns=wrap.querySelectorAll('.sd-btn');
-  if(e.key==='1'&&btns[0])btns[0].click();
-  if(e.key==='2'&&btns[1])btns[1].click();
-  if(e.key==='3'&&btns[2])btns[2].click();
-});
-
-function checkFitb(inputId,fbId,answer,key){
-  var inp=document.getElementById(inputId);
-  var fb=document.getElementById(fbId);
-  if(!inp||inp.disabled)return;
-  var val=inp.value.trim().toLowerCase();
-  var btn=inp.parentElement.querySelector('.fitb-btn');
-  if(!val)return;
-  inp.disabled=true; if(btn)btn.disabled=true;
-  fb.classList.add('show');
-  var ok=val===answer.toLowerCase();
-  inp.classList.add(ok?'ok':'fail');
-  fb.classList.add(ok?'ok':'fail');
-  var exp=FITB[key]||'';
-  fb.innerHTML=ok
-    ?'✓ Correct: <strong>'+answer+'</strong>'+(exp?' — '+exp:'')
-    :'✗ Your answer: <strong>'+(inp.value.trim()||'—')+'</strong> · Correct: <strong>'+answer+'</strong>'+(exp?' — '+exp:'');
-}
-
-function toggleReveal(card){
-  var isOpen=card.classList.contains('open');
-  card.classList.toggle('open');
-  card.setAttribute('aria-expanded',!isOpen?'true':'false');
-}
-
-function showErrFix(id,btn){
-  document.getElementById(id).classList.add('show');
-  if(btn){btn.setAttribute('aria-expanded','true');btn.style.display='none';}
-}
-
-var drillAnswered={},drillCorrect=0,drillTotal=5;
-function svAns(el,id,isCorrect,correctForm){
-  if(drillAnswered[id])return;
-  drillAnswered[id]=true;
-  if(isCorrect)drillCorrect++;
-  var opts=el.closest('.sv-opts').querySelectorAll('.sv-opt');
-  opts.forEach(function(o){o.style.pointerEvents='none'});
-  var fb=document.getElementById(id+'fb');
-  if(isCorrect){
-    el.classList.add('sv-correct');
-    if(fb){fb.className='sv-fb ok show';fb.innerHTML='✓ Točno! <strong>'+correctForm+'</strong>';}
-  } else {
-    el.classList.add('sv-wrong');
-    opts.forEach(function(o){if(o!==el)o.classList.add('sv-reveal');});
-    if(fb){fb.className='sv-fb no show';fb.innerHTML='✗ Netočno. Točno: <strong>'+correctForm+'</strong>';}
-  }
-  if(Object.keys(drillAnswered).length===drillTotal){
-    var box=document.getElementById('sv-score-box');
-    if(box){
-      document.getElementById('sv-score-num').textContent=drillCorrect+'/'+drillTotal;
-      document.getElementById('sv-score-lbl').textContent=
-        drillCorrect===5?'Savršen! Modalni glagoli su ti jasni. 🎉':
+        drillCorrect===5?'Savršeno! Modalni glagoli su ti jasni. 🎉':
         drillCorrect>=4?'Odlično! Još malo.':
         drillCorrect>=3?'Dobro — ponovi mustn\\'t vs don\\'t have to.':
         'Vrati se na tablicu modalnih glagola.';
@@ -2075,7 +1804,7 @@ function openDiscereModal(){var m=document.getElementById('disc-modal');if(m)m.c
 function closeDiscModal(){var m=document.getElementById('disc-modal');if(m)m.classList.remove('show');}
 function goCheckout(){
   closePwModal();closeDiscModal();
-  if(window.parent&&window.parent!==window){window.parent.postMessage({type:'maturiraj:navigateUrl',url:'/pro'},'*');}
+  window.postMessage({type:'maturiraj:navigateUrl',url:'/pro'},window.location.origin);
 }
 document.addEventListener('keydown',function(e){if(e.key==='Escape'){closePwModal();closeDiscModal();}});
 `;

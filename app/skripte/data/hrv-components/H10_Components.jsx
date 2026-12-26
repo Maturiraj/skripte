@@ -257,7 +257,7 @@ const POSTMOD_TL = [
   {date:'1979.', major:true,  title:'Lyotard — Postmoderno stanje',                desc:'Jean-François Lyotard definira postmodernu kao nevjericu prema velikim naracijama (marksizam, napredak, religija). „Svaka Velika Priča je sumnjiva." Filozofski manifest epohe.'},
   {date:'1980.', major:true,  title:'Umberto Eco — Ime ruže',                      desc:'Talijanski semiotičar piše prvi roman u 48. god. Teorija postmoderne u akciji: metafikcija, intertekstualnost, pastiš. 50M primjeraka. Postmoderna postaje mainstream.'},
   {date:'1981.', major:true,  title:'Pavličić — Večernji akt + Ugrešić — Štefica Cvek', desc:'Iste godine dvije ključne knjige HR postmoderne. Pavličić: borgesovska fantastika u Zagreb. Ugrešić: žanrovski romani + visoka literatura. HR postmoderna ima datum.'},
-  {date:'1984.', major:false, title:'Quorum generacija — časopis',                  desc:'Pokretanje časopisa Quorum — glasilo HR postmoderne proze. Nova generacija pisaca: Bagić, Mićanović. Postmoderna u HR izlazi iz usamljenih eksperimenata u generacijski pokret.'},
+  {date:'1985.', major:false, title:'Quorum — časopis',                  desc:'Nakon istoimene biblioteke iz 1984. pokrenut je i časopis. Okupljao je autore različitih poetika, među njima Krešimira Bagića i Miroslava Mićanovića.'},
   {date:'1986.', major:false, title:'Film Ime ruže — Sean Connery',                desc:'Jean-Jacques Annaud adaptira roman. Connery kao Vilim. Film globalizira Ecov roman. Postmoderna ironija: knjiga o knjigama postaje slika.'},
   {date:'2013.', major:false, title:'Kamel Daoud — Meursaultova istraga',          desc:'Alžirski pisac piše postmodernu repliku na Camusovog Stranca (H09): daje glas Arapinu, imenuje ga Musa. Intertekstualnost + postkolonijalna kritika. Postmoderna živi dalje.'},
 ];
@@ -361,7 +361,7 @@ export function AuthorCardPavličić() {
         </div>
         <div className="ac10-body" style={{padding:'12px 18px'}}>
           <p style={{fontSize:13}}>Profesor komparativne književnosti u Zagrebu, autor 40+ knjiga — romana, krimića, memoara, teorijskih radova. Ključni pisac <strong>hrvatske postmoderne</strong>: nastavlja borgesovsku liniju (nemogući predmeti, labirinti, igra sa stvarnošću) u domaćem kontekstu.</p>
-          <p style={{fontSize:13,marginBottom:0}}><em>Večernji akt</em> (1981.) — godinu dana nakon Ecovog Ima ruže — postavlja iste postmoderne mehanizme u <strong>zagrebački kontekst</strong>. Protagonist je slikar, središnji predmet je slika koja stari. Mehanizmi: žanrovski hibrid, borgesovska fantastika, implicitna metafikcija, otvoreni kraj.</p>
+          <p style={{fontSize:13,marginBottom:0}}><em>Večernji akt</em> (1981.) — godinu dana nakon Ecovog Ima ruže — postavlja iste postmoderne mehanizme u <strong>zagrebački kontekst</strong>. Mihovilovo umijeće krivotvorenja povezuje fantastičnu fabulu s pitanjima autorstva, originalnosti i vrijednosti umjetničkog djela.</p>
         </div>
       </div>
     </>
@@ -375,11 +375,11 @@ export function CompareEcoPavličić() {
   const rows = [
     ['Tradicija',    'Talijanska akademska postmoderna',  'HR borgesovska linija'],
     ['Smještaj',     'Benediktinski samostan, 1327.',     'Zagreb, 1960-e'],
-    ['Protagonist',  'Vilim — bivši inkvizitor, logičar', 'Krsto Brodnjak — slikar, opsesivac'],
-    ['Središnji obj.','Tajanstvena knjiga (Aristotel)',    'Slika koja stari'],
-    ['Metafikcija',  'Eksplicitna — izmišljeni rukopis',  'Implicitna — roman o slici'],
+    ['Protagonist',  'Vilim — bivši inkvizitor, logičar', 'Mihovil — daroviti krivotvoritelj'],
+    ['Središnji obj.','Tajanstvena knjiga (Aristotel)',    'Razlika između originala i krivotvorine'],
+    ['Metafikcija',  'Eksplicitna — izmišljeni rukopis',  'Odnos izvornika i kopije'],
     ['Intertekst',   'Holmes, Borges, Aristotel — navedeni','Borges — prisutan bez citiranja'],
-    ['Kraj',         'Požar biblioteke — istina izgori',  'Otvoreni — nema odgovora'],
+    ['Pitanje o umjetnosti', 'Kako tekst čuva i prenosi znanje?', 'Što umjetninu čini autentičnom?'],
     ['Opseg',        'Bestseller, 50M primjeraka',        'Kanonski HR roman, manji doseg'],
   ];
   return (
@@ -413,13 +413,13 @@ const ESEJ_TEZE_H10 = [
   {br:'T1',naslov:'Intertekstualnost kao ključ tumačenja',tag:'INTERTEKSTUALNOST',
    teza:'„Autor X gradi tekst na mreži referenci — svako čitanje pretpostavlja prepoznavanje prethodnih tekstova."',
    eco:'Vilim od Baskervillea → Sherlock Holmes; Jorge od Burgosa → Borges; Adso → Watson. Roman koji ne prepoznaješ čitaš plošno — ali funkcionira i bez prepoznavanja (otvoreno djelo).',
-   pavl:'Borgesovska fantastika bez izravnog citiranja — slika koja stari je motiv koji Borges koristi u drukčijim oblicima. Pavličić ne imenuje uzor, ali ga nosi.',
+   pavl:'Usporedi Pavličićev motiv krivotvorenja s Borgesovim zanimanjem za odnos između izvornika i kopije. Za usporedbu može poslužiti Pierre Menard, autor Don Quijotea.',
    ostalo:'Krleža Glembajevi (Ibsen, Shakespeare), Marinković Kiklop (mitovi), Matoš (francuski simbolizam).',
    scena:'Eco: „Finis Africae" — skrivena soba = Borgesova Babilonska biblioteka. Čitatelj koji prepoznaje dobiva dodatni sloj značenja.'},
   {br:'T2',naslov:'Metafikcija — razotkrivanje konstrukcije',tag:'METAFIKCIJA',
    teza:'„Djelo X ne skriva da je konstrukt — pokazuje vlastiti mehanizam nastanka."',
    eco:'Izmišljeni pronađeni rukopis: Eco tvrdi da je pronašao francuski prijevod Adsinog latinskog teksta. Akademske bilješke, fiktivni izdavači. Čitatelj sekundu vjeruje — to je metafikcija.',
-   pavl:'Implicitna metafikcija: protagonist je slikar, tema je kako djelo djeluje na primatelja. Pavličić prešutno pita — roman čini isto što i slika s Krstom.',
+   pavl:'Pavličić otvara pitanje nastanka i autorstva djela. Razmotri što roman kaže o ulozi autora kada krivotvorina uvjerljivo oponaša original.',
    ostalo:'Kafka Preobražaj (prekinute scene bez uzroka), Camus Stranac (hladni ton kao stilski komentar), Marinković Kiklop (višestruke razine fikcije).',
    scena:'Eco, predgovor: „Pronašao sam stari rukopis..." — čitatelj već u prvoj stranici sudjeluje u igri istina/laž.'},
   {br:'T3',naslov:'Fragmentacija kao odraz modernog subjekta',tag:'FRAGMENTACIJA',
@@ -431,13 +431,13 @@ const ESEJ_TEZE_H10 = [
   {br:'T4',naslov:'Nepouzdani pripovjedač kao znak epohe',tag:'NEPOUZDANI PRIPOVJEDAČ',
    teza:'„Pripovjedač u djelu X ne jamči istinu — njegov pogled je subjektivan, fragmentaran, možda lažan."',
    eco:'Adso piše s 80+ godina o događajima iz mladosti. Kaže: „sada više ne znam je li to što pamtim istina ili san." Nepouzdanost je tematizirana, ne skrivena.',
-   pavl:'Krsto Brodnjak ne može biti siguran vidi li sliku kako stari ili je to njegova opsesija. Granica između stvarnosti i percepcije je nejasna.',
+   pavl:'U Večernjem aktu razlikuj nesigurnost o autentičnosti predmeta od nepouzdanosti pripovjedača. Za tvrdnju o pripovjedaču potrebno je uporište u načinu pripovijedanja.',
    ostalo:'Kafka (Gregor kao jedini filter), Camus Stranac (Meursault — emotivno nepouzdan), Dostojevski (Raskoljnikov).',
    scena:'Eco: Adso zaključuje krivo nekoliko puta — Vilim ga ispravlja. Čitatelj slijedi krivog detektiva.'},
   {br:'T5',naslov:'Ironija — nemogućnost jednoznačnog čitanja',tag:'POSTMODERNA IRONIJA',
    teza:'„Djelo X koristi ironiju ne da ismije, nego da pokaže nemogućnost jednoznačnog tumačenja."',
    eco:'Eco piše pravi krimić koji istovremeno jest i nije krimić. Detektiv ne uspijeva. Biblioteka izgori. Istina nije dostupna. I to je poanta.',
-   pavl:'Večernji akt je krimić bez rješenja. Čitatelj koji očekuje odgovor je frustriran. Čitatelj koji prihvaća igru — nagrađen.',
+   pavl:'U Večernjem aktu razmotri nesklad između dojma koji umjetnina ostavlja i onoga što znamo o njezinu autorstvu.',
    ostalo:'Matoš novele (ironija prema malograđanskom mentalitetu), Marinković Kiklop (gorka ironija prema egzistenciji), Krleža Balade Petrice Kerempuha.',
    scena:'Eco, finale: „Nema reda. Ja sam vidio lažni red i trčao za njim." Vilim — detektiv koji dekonstruira vlastitu metodu.'},
   {br:'T6',naslov:'Miješanje žanrova kao svjesna strategija',tag:'ŽANROVSKI HIBRID',

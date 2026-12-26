@@ -52,7 +52,7 @@ const CITATI = [
     useHtml:`Dekonstrukcija — značenje nikad nije stabilno, uvijek se odgađa. Za eseje o <b>nepouzdanom pripovjedaču</b> i <b>otvorenom kraju</b>. Najkraći i najradikalniji postmoderni citat.` },
 
   { id:"h10c05", cat:"teoreticari", diff:"napredni", tez:[5],   mustKnow:false,
-    eyeLabel:"BAUDRILLARD", author:"Jean Baudrillard", loc:"Simulakrum i simulacija, 1981.",
+    eyeLabel:"BAUDRILLARD", author:"Jean Baudrillard", loc:"Simulacres et simulation, 1981.",
     txt:`„Simulakrum nikad ne skriva istinu — on je istina koja skriva da je nema."`,
     useHtml:`Za analizu <b>simulakruma</b> — slike koje su izgubile vezu s originalom. Napredni esej: Matrix eksplicitno citira ovaj tekst. Za analizu Ecovog povijesnog simulakruma u Imenu ruže.` },
 
@@ -104,9 +104,9 @@ const CITATI = [
 
   /* ── PAVLIČIĆ + UGREŠIĆ (5) ── */
   { id:"h10c15", cat:"pavlicic", diff:"basic",    tez:[2,6], mustKnow:false,
-    eyeLabel:"PAVLIČIĆ · VEČERNJI AKT", author:"Tematski motiv", loc:"Pavao Pavličić, Večernji akt, 1981.",
-    txt:`„Slika ne prikazuje stvarnost — ona je stvara."`,
-    useHtml:`Temeljna teza <em>Večernjeg akta</em> — slika koja stari je nemoguć predmet koji mijenja stvarnost. Za eseje o <b>metafikciji</b> i <b>granici između umjetnosti i stvarnosti</b>.` },
+    eyeLabel:"PAVLIČIĆ · VEČERNJI AKT", author:"Sažetak motiva", loc:"Pavao Pavličić, Večernji akt, 1981.",
+    txt:`Mihovilovo umijeće krivotvorenja otvara pitanje što umjetničko djelo čini autentičnim.`,
+    useHtml:`U analizi poveži Mihovilovo umijeće s pitanjima autorstva i originalnosti.` },
 
   { id:"h10c16", cat:"pavlicic", diff:"napredni", tez:[2],   mustKnow:false,
     eyeLabel:"PAVLIČIĆ · ESEJ", author:"Pavao Pavličić", loc:"Rukoljub, esej o čitateljstvu.",
@@ -119,14 +119,14 @@ const CITATI = [
     useHtml:`Za eseje o <b>miješanju žanrova</b> i rehabilitaciji popularne književnosti. Pavličić brani krimić kao legitiman postmoderni oblik.` },
 
   { id:"h10c18", cat:"pavlicic", diff:"basic",    tez:[3,6], mustKnow:false,
-    eyeLabel:"UGREŠIĆ · ŠTEFICA CVEK", author:"Tematski motiv", loc:"Dubravka Ugrešić, Štefica Cvek u raljama života, 1981.",
+    eyeLabel:"UGREŠIĆ · ŠTEFICA CVEK", author:"Sažetak motiva", loc:"Dubravka Ugrešić, Štefica Cvek u raljama života, 1981.",
     txt:`„Štefica Cvek nije lik — ona je proizvod recikliranja pop-kulture."`,
     useHtml:`Za eseje o <b>fragmentarnosti</b> i <b>miješanju visokog i niskog</b>. Ugrešić koristi ženski časopis, recepte i šivaće upute kao književni materijal — pop-kultura kao tekst.` },
 
   { id:"h10c19", cat:"pavlicic", diff:"napredni", tez:[6],   mustKnow:false,
-    eyeLabel:"QUORUM", author:"Kritičarska sinteza", loc:"O časopisu Quorum, 1984.",
-    txt:`„Quorum je generacija koja nije htjela biti generacija — nego pluralizam glasova."`,
-    useHtml:`Za eseje o <b>hrvatskoj postmoderni</b> i časopisu Quorum (1984.) — quorumaši kao generacija bez manifesta, s pluralizmom poetika.` },
+    eyeLabel:"QUORUM", author:"Kritičarska sinteza", loc:"O časopisu Quorum, pokrenutom 1985.",
+    txt:`Quorum je okupljao autore različitih poetika.`,
+    useHtml:`Za eseje o <b>hrvatskoj postmoderni</b> i časopisu Quorum (1985.) — quorumaši kao generacija bez manifesta, s pluralizmom poetika.` },
 
   /* ── BORGES (4) ── */
   { id:"h10c20", cat:"borges", diff:"basic",    tez:[3],   mustKnow:true,
@@ -142,7 +142,7 @@ const CITATI = [
   { id:"h10c22", cat:"borges", diff:"napredni", tez:[4],   mustKnow:false,
     eyeLabel:"BORGES", author:"Jorge Luis Borges", loc:"tematski motiv.",
     txt:`„Svaki čovjek je dvojnik svakog drugog — i sebe sama."`,
-    useHtml:`Za napredne eseje o <b>identitetu i nepouzdanom pripovjedaču</b>. Borgesov motiv dvojnika — preuzima ga Pavličić u Večernjem aktu (slika kao dvojnik žene).` },
+    useHtml:`Za napredne eseje o <b>identitetu i nepouzdanom pripovjedaču</b>. Za usporedbu s <em>Večernjim aktom</em> polazi od pitanja zašto nam je važno podrijetlo umjetničkog djela.` },
 
   { id:"h10c23", cat:"borges", diff:"basic",    tez:[2,7], mustKnow:true,
     eyeLabel:"BORGES", author:"Jorge Luis Borges", loc:"Vrt razgranatih staza, 1941.",
@@ -207,9 +207,9 @@ const CITATI = [
     useHtml:`Za eseje o ironiji — postmoderna ironija nije ciničan sarkazam nego <b>dvostruko kodiranje</b>. Eco: istovremeno ozbiljan i ne-ozbiljan. Za paralele s Marinkovićem i Krležom.` },
 
   { id:"h10c35", cat:"pojmovi", diff:"basic",    tez:[6], mustKnow:false,
-    eyeLabel:"HRVATSKA POSTMODERNA", author:"Kritičarska sinteza", loc:"O časopisu Quorum, 1984.",
-    txt:`„Hrvatska postmoderna nastaje u trenu kad Quorum prekida monopol jedne poetike i otvara prostor za pluralizam."`,
-    useHtml:`Za eseje o <b>kontekstu hrvatske postmoderne</b>. Quorum 1984. — generacija bez manifesta, s pluralizmom poetika.` },
+    eyeLabel:"HRVATSKA POSTMODERNA", author:"Kritičarska sinteza", loc:"O časopisu Quorum, pokrenutom 1985.",
+    txt:`Quorum je bio jedno od važnih mjesta susreta različitih poetika hrvatske postmoderne.`,
+    useHtml:`Za eseje o <b>kontekstu hrvatske postmoderne</b>. Razlikuj biblioteku Quorum iz 1984. i časopis pokrenut 1985.` },
 
   { id:"h10c36", cat:"pojmovi", diff:"napredni", tez:[6], mustKnow:false,
     eyeLabel:"ŽANR · POSTMODERNA", author:"Kritičarska sinteza", loc:"O Pavličiću i hrvatskoj postmoderni.",

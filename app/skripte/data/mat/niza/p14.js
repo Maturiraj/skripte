@@ -2160,7 +2160,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
   <h3 class="sec-h">Kombinirana tijela i presjeci</h3>
 </div>
 <div class="sec-body">
-  <p>U maturskim zadacima često pojavljuje se <strong>kombinacija</strong> tijela — stožac na valjku, kugla upisana u kocku, piramida "zarezana" od prizme.</p>
+  <p>U zadacima se može pojaviti <strong>kombinacija</strong> tijela — stožac na valjku, kugla upisana u kocku, piramida "zarezana" od prizme.</p>
   
   <div class="callout key">
     <span class="callout-i">📐</span>

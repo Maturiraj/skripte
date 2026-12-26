@@ -26,7 +26,7 @@ describe('Kurikulumski ishodi Hrvatskoga', () => {
 
 it('odvaja čitanje teksta, vježbu argumentacije i godišnji izbor', () => {
   const withHints = tasks.filter(t=>t.hint)
-  expect(withHints).toHaveLength(153)
+  expect(withHints).toHaveLength(206)
   for(const [kind,count] of [['Književni tekst',21],['Širi popis za esej',21],['Esej 2026./27.',6]]){
     const group=withHints.filter(t=>t.kind===kind)
     expect(group).toHaveLength(count)
@@ -35,5 +35,21 @@ it('odvaja čitanje teksta, vježbu argumentacije i godišnji izbor', () => {
       expect(t.hint.trim().length,t.id).toBeGreaterThan(40)
       expect(t.passage,t.id).toBeTruthy()
     }
+  }
+})
+
+it('nudi zaseban postupak za svaku uvodnu vježbu, usporedbu i prizor', () => {
+  const extra = tasks.filter(t=>/^H\d{2}-(uvod|[EB]\d+)$/.test(t.id))
+  expect(extra).toHaveLength(53)
+  expect(new Set(extra.map(t=>t.hint)).size).toBe(53)
+  for(const t of extra) {
+    expect(t.hint.trim().length,t.id).toBeGreaterThanOrEqual(60)
+    expect(t.hint,t.id).not.toContain(t.a)
+  }
+  const both = extra.find(t=>t.id==='H32-B6')
+  for(const title of ['Rezervni ključ','Na peronu']) {
+    expect(both.q).toContain(title)
+    expect(both.passage).toContain(title)
+    expect(both.a).toContain(title)
   }
 })

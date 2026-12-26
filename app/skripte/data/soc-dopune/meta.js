@@ -24,11 +24,11 @@ export const PREDMET = {
     P(4, 'B', "Identitet u tradicionalnom i suvremenom društvu", "3 zahtjeva ispitnog kataloga", true),
     P(5, 'B', "Nejednakost, identitet i izbor bračnog partnera", "3 zahtjeva ispitnog kataloga", true),
     P(6, 'B', "Obitelj kao institucija, njezine funkcije i promjene", "3 zahtjeva ispitnog kataloga", true),
-    P(7, 'C', "Djelovanje, interakcija, mreže i grupe", "3 zahtjeva ispitnog kataloga"),
-    P(8, 'C', "Kolektivno ponašanje i društveni pokreti", "3 zahtjeva ispitnog kataloga"),
-    P(9, 'C', "Čimbenici socijalizacije i njihov utjecaj", "2 zahtjeva ispitnog kataloga"),
-    P(10, 'C', "Društvena struktura, položaji i uloge", "4 zahtjeva ispitnog kataloga"),
-    P(11, 'D', "Temeljne institucije, njihove promjene i devijantnost", "4 zahtjeva ispitnog kataloga"),
-    P(12, 'D', "Globalizacija, kultura, tehnologija i zdravlje", "3 zahtjeva ispitnog kataloga")
+    P(7, 'C', "Djelovanje, interakcija, mreže i grupe", "3 zahtjeva ispitnog kataloga", true),
+    P(8, 'C', "Kolektivno ponašanje i društveni pokreti", "3 zahtjeva ispitnog kataloga", true),
+    P(9, 'C', "Čimbenici socijalizacije i njihov utjecaj", "2 zahtjeva ispitnog kataloga", true),
+    P(10, 'C', "Društvena struktura, položaji i uloge", "4 zahtjeva ispitnog kataloga", true),
+    P(11, 'D', "Temeljne institucije, njihove promjene i devijantnost", "4 zahtjeva ispitnog kataloga", true),
+    P(12, 'D', "Globalizacija, kultura, tehnologija i zdravlje", "3 zahtjeva ispitnog kataloga", true)
   ],
 }

@@ -4,6 +4,7 @@
 //   poglavlja   [{ id, naslov, opis, level?, razina? }]
 //   prvo        jedan od tih zapisa
 //   ucitajPrvo  async () => ({ html }) ili ({ modul, poglavlje })
+// Predmet na zajedničkom kosturu koristi ./lekcija.js, a datoteku izrađuje napravi.mjs uz --objavi.
 // Predmet bez te datoteke nije na popisu, pa se nepregledana skripta ne objavljuje slučajno.
 import { SKRIPTE } from '../data'
 

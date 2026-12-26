@@ -13,6 +13,7 @@ const GeografijaViewer = dynamic(() => import('./geo/GeografijaViewer'), { ssr: 
 const MatematikaViewer = dynamic(() => import('./mat/MatematikaViewer'), { ssr: false })
 const StructuredSkriptaViewer = dynamic(() => import('./shared/StructuredSkriptaViewer'), { ssr: false })
 const BasicSubjectViewer = dynamic(() => import('./fallback/BasicSubjectViewer'), { ssr: false })
+const SkriptaNje = dynamic(() => import('./nje/SkriptaNje'), { ssr: false })
 
 const SUBJECT_VIEWERS = {
   hrv: HrvatskiViewer,
@@ -23,6 +24,7 @@ const SUBJECT_VIEWERS = {
   // Predmeti generirani preko scripts/gen-skripta.mjs (vidi lib/data/subjectCategories.js)
   // svi dijele isti generički prikaz strukturiranog sadržaja.
   ...Object.fromEntries(getMissingSubjectIds().map((id) => [id, StructuredSkriptaViewer])),
+  nje: SkriptaNje,
   // Mora biti iza generičkog popisa jer geografija ima vlastitu skriptu.
   geo: GeografijaViewer,
 }

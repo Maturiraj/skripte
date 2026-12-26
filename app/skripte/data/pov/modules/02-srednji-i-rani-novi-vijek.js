@@ -124,7 +124,7 @@ const raniSrednjiVijek = {
       def: "Muhamedov nasljednik, vjerski i politički vođa"
     }
   ],
-  maturaPattern: "Feudalni odnosi i kmetovi spominju se u 18 od 22 pregledana roka. Često se traži prepoznavanje strana u zakletvi vjernosti ili obveze kmeta.",
+  maturaPattern: "Prepoznaj strane u zakletvi vjernosti i obveze kmeta.",
   taskPatterns: [
     {
       pattern: "Tekst zakletve",
@@ -451,7 +451,7 @@ const hrvatskaDo1102 = {
       def: "kraljev zamjenik i najviši dužnosnik u Hrvatskoj"
     }
   ],
-  maturaPattern: "Hrvatski narodni vladari pojavljuju se u 20 od 22 pregledana roka, vrlo često kao kronologija vladara.",
+  maturaPattern: "Uvježbaj kronologiju hrvatskih narodnih vladara.",
   taskPatterns: [
     {
       pattern: "Poredaj četiri vladara",
@@ -724,7 +724,7 @@ const razvijeniIKasniSrednjiVijek = {
       def: "savez njemačkih trgovačkih gradova na Sjevernome i Baltičkome moru"
     }
   ],
-  maturaPattern: "Križarski ratovi spominju se u 9 od 22 pregledana roka, od toga 8 puta od 2021. Čest je izvor uz pitanje kojoj je ustanovi ili redu namijenjen.",
+  maturaPattern: "Iz izvora odredi kojoj je ustanovi ili redu namijenjen.",
   taskPatterns: [
     {
       pattern: "Slika građevine",
@@ -1009,7 +1009,7 @@ const hrvatskaIUgarska11021526 = {
       def: "predziđe kršćanstva, naziv za Hrvatsku u obrani od Osmanlija"
     }
   ],
-  maturaPattern: "Traže se slijed dinastija, Zadarski mir, dubrovačka trgovina i posljedice Mohača. Osmanska osvajanja spominju se u 18 od 22 pregledana roka.",
+  maturaPattern: "Uvježbaj slijed dinastija, Zadarski mir, dubrovačku trgovinu i posljedice Mohača.",
   taskPatterns: [
     {
       pattern: "Niz dinastija s upitnikom",
@@ -1281,7 +1281,7 @@ const humanizamOtkricaReformacija = {
       def: "najamnički vojskovođa u Italiji"
     }
   ],
-  maturaPattern: "Velika otkrića spominju se u 15 od 22 pregledana roka. Česti su izvori iz perspektive osvajača ili domorodaca te pitanje o gospodarskim posljedicama.",
+  maturaPattern: "Usporedi izvore iz perspektive osvajača i domorodaca te objasni gospodarske posljedice velikih otkrića.",
   taskPatterns: [
     {
       pattern: "Čija je perspektiva izvora?",
@@ -1608,7 +1608,7 @@ const hrvatskeZemlje15271699 = {
       def: "ostatci ostataka, naziv za suženu Hrvatsku"
     }
   ],
-  maturaPattern: "Osmanlije se pojavljuju u 18, Vojna krajina u 13, a Zrinski i Frankapani u 11 od 22 pregledana roka. Česti su izvori o raspoloženju plemstva prije i nakon Mohača.",
+  maturaPattern: "Iz izvora odredi raspoloženje plemstva prije i nakon Mohača. Ponovi Vojnu krajinu te Zrinske i Frankapane.",
   taskPatterns: [
     {
       pattern: "Zašto je izabran Ferdinand?",
@@ -1880,7 +1880,7 @@ const apsolutizamIParlamentarizam = {
       def: "sustav u kojemu vlada ovisi o parlamentu"
     }
   ],
-  maturaPattern: "Apsolutizam (uključujući prosvijećeni i neoapsolutizam) i merkantilizam spominju se u 18 od 22 pregledana roka. Tipičan je ulomak u kojemu treba prepoznati merkantilizam ili oblik vlasti.",
+  maturaPattern: "U ulomku prepoznaj merkantilizam ili oblik vlasti: apsolutizam, prosvijećeni apsolutizam, neoapsolutizam.",
   taskPatterns: [
     {
       pattern: "Tekst o izvozu, uvozu i novcu",

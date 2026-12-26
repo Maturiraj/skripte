@@ -117,7 +117,7 @@ const prapovijest = {
       def: "utvrđeno naselje na uzvisini, tipično za brončano i željezno doba"
     }
   ],
-  maturaPattern: "Čest je početni zadatak ispita: slika predmeta ili postupka uz pitanje o razdoblju, ili hrvatsko nalazište. Pojmovi iz prapovijesti pojavljuju se u 19 od 22 pregledana roka.",
+  maturaPattern: "Zadatak može dati sliku predmeta ili postupka uz pitanje o razdoblju, ili hrvatsko nalazište.",
   taskPatterns: [
     {
       pattern: "Slika oruđa ili nastambe i pitanje o razdoblju",
@@ -396,7 +396,7 @@ const stariIstok = {
       def: "zatvorena društvena skupina kojoj se pripada rođenjem"
     }
   ],
-  maturaPattern: "Mezopotamija se spominje u 17, a Egipat u 21 od 22 pregledana roka. Česti su ulomak zakona ili mita, pitanje o pismu i kronologija povijesti Židova.",
+  maturaPattern: "Prepoznaj ulomak zakona ili mita, razlikuj pisma i uvježbaj kronologiju povijesti Židova.",
   taskPatterns: [
     {
       pattern: "Ulomak zakona s različitim kaznama za različite ljude",
@@ -682,7 +682,7 @@ const staraGrcka = {
       def: "razdoblje i kultura nastali spajanjem grčkih i istočnjačkih utjecaja"
     }
   ],
-  maturaPattern: "Čest je opis dvaju polisa iz djela antičkoga pisca, uzrok kolonizacije i redoslijed atenskih uređenja. Grčki polisi spominju se u 14 od 22 pregledana roka.",
+  maturaPattern: "Uvježbaj opis dvaju polisa iz djela antičkoga pisca, uzrok kolonizacije i redoslijed atenskih uređenja.",
   taskPatterns: [
     {
       pattern: "Antički tekst o odgoju, skupštini ili ratnicima",
@@ -979,7 +979,7 @@ const stariRim = {
       def: "utvrđena granica Carstva"
     }
   ],
-  maturaPattern: "Česti su izvori o svakodnevici i vlasti, posljedice Dioklecijanovih mjera, karta podjele 395. i kronologija kasne Republike.",
+  maturaPattern: "Uvježbaj izvore o svakodnevici i vlasti, posljedice Dioklecijanovih mjera, kartu podjele 395. i kronologiju kasne Republike.",
   taskPatterns: [
     {
       pattern: "Karta s godinom 395.",
@@ -1297,7 +1297,7 @@ const hrvatskiProstorUStaromeVijeku = {
       def: "utvrđeno naselje na uzvisini"
     }
   ],
-  maturaPattern: "Iliri i antički gradovi spominju se u 20 od 22 pregledana roka. Traže se antički nazivi gradova, uzroci sukoba s Rimom i posljedice Batonova ustanka.",
+  maturaPattern: "Uvježbaj antičke nazive gradova, uzroke sukoba s Rimom i posljedice Batonova ustanka.",
   taskPatterns: [
     {
       pattern: "Opis grada i pitanje o antičkome nazivu",

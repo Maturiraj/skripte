@@ -617,7 +617,7 @@ const najcesceZamjene = {
   theory: [
     {
       heading: "Gdje se gube bodovi",
-      content: "Podatci su iz starijih ispita, u kojima se odgovor upisivao. Danas je odgovor ponuđen, ali su netočne mogućnosti često upravo ovi pojmovi.",
+      content: "Podatci su iz starijih ispita, u kojima se odgovor upisivao. Danas je odgovor ponuđen, ali netočna mogućnost može biti upravo ovakav pojam.",
       table: {
         headers: [
           "Traženo",
@@ -750,7 +750,7 @@ const najcesceZamjene = {
       def: "smještanje pojave u vrijeme u kojemu nije postojala"
     }
   ],
-  maturaPattern: "Pogrešni ponuđeni odgovori često su stvarni pojmovi iz susjednoga razdoblja. Zato je korisnije znati razliku između dvaju pojmova nego definiciju samo jednoga.",
+  maturaPattern: "Pogrešan ponuđeni odgovor može biti stvaran pojam iz susjednoga razdoblja. Zato je korisnije znati razliku između dvaju pojmova nego definiciju samo jednoga.",
   taskPatterns: [
     {
       pattern: "Dva ti odgovora zvuče poznato",
@@ -966,7 +966,7 @@ const zadatak47 = {
     "47.2. nosi 3 boda: namjena, svrha i poruka izvora",
     "47.3. nosi 3 boda: tri primjera ili elementa iz izvora",
     "U redovitim rokovima od 2022. izvor je bio iz razdoblja od 1861. nadalje, ali probni ispit 2024. imao je Deklaraciju o neovisnosti iz 1776.",
-    "Najčešći je izvor karikatura, plakat, fotografija ili dokument",
+    "Izvor može biti karikatura, plakat, fotografija ili dokument",
     "Pojam moraš objasniti, a ne samo spomenuti"
   ],
   quickConcept: "Zadatak nije esej s ukrasima, nego provjera šest pojmova i razumijevanja izvora. Piši po jedan kratak odlomak za svaki pojam, redom kojim su zadani, s godinom, osobom ili posljedicom.",

@@ -130,7 +130,7 @@ const prosvijeceniApsolutizam = {
       def: "nauk o državnoj upravi i gospodarstvu u srednjoj Europi"
     }
   ],
-  maturaPattern: "Marija Terezija, Josip II. i pragmatička sankcija spominju se u 10 od 22 pregledana roka. Čest je ulomak iz urbara ili patenta.",
+  maturaPattern: "U ulomku iz urbara ili patenta prepoznaj vladara i svrhu reforme.",
   taskPatterns: [
     {
       pattern: "Ulomak s danima rabote i podavanjima",
@@ -442,7 +442,7 @@ const revolucijeINapoleon = {
       def: "zabrana trgovine s Velikom Britanijom od 1806."
     }
   ],
-  maturaPattern: "Napoleon i Ilirske pokrajine spominju se u 13 od 22 pregledana roka. Čest je ulomak zakonika ili deklaracije i pitanje o posljedicama za hrvatske zemlje.",
+  maturaPattern: "U ulomku zakonika ili deklaracije prepoznaj razdoblje i objasni posljedice za hrvatske zemlje.",
   taskPatterns: [
     {
       pattern: "Izvor govori o jednakosti pred zakonom",
@@ -766,7 +766,7 @@ const industrijskoIGradanskoDrustvo = {
       def: "povlastice uvozu talijanskoga vina u Austro-Ugarsku"
     }
   ],
-  maturaPattern: "Industrijalizacija i parni stroj spominju se u 18 od 22 pregledana roka, često kao lenta vremena izuma.",
+  maturaPattern: "Uvježbaj lentu vremena izuma.",
   taskPatterns: [
     {
       pattern: "Lenta vremena s izumom koji nedostaje",
@@ -1063,7 +1063,7 @@ const preporodI1848 = {
       def: "ustav koji je vladar nametnuo bez parlamenta"
     }
   ],
-  maturaPattern: "1848. i Jelačić pojavljuju se u 18 od 22 pregledana roka, a preporod i njegovi nositelji u 16. Vrlo je česta kronologija 1847. – 1868.",
+  maturaPattern: "Uvježbaj kronologiju 1847. – 1868. te nositelje preporoda.",
   taskPatterns: [
     {
       pattern: "Dva izvora o istome Jelačićevu pohodu",
@@ -1344,7 +1344,7 @@ const nacijeIImperijalizam = {
       def: "istupanje iz državne zajednice"
     }
   ],
-  maturaPattern: "Imperijalizam i kolonijalizam spominju se u 10, a ujedinjenja Italije i Njemačke u 8 od 22 pregledana roka. Zadatak 47 bio je o Balkanu 1912., aneksiji 1908. i Američkome građanskom ratu.",
+  maturaPattern: "Zadatak 47 bio je o Balkanu 1912., aneksiji 1908. i Američkome građanskom ratu. Ponovi i imperijalizam te ujedinjenja Italije i Njemačke.",
   taskPatterns: [
     {
       pattern: "Karikatura država kao osoba",
@@ -1716,7 +1716,7 @@ const hrvatskaUAustroUgarskoj = {
       def: "politika okretanja od Beča prema mađarskoj i talijanskoj oporbi te Srbima"
     }
   ],
-  maturaPattern: "Nagodba, stranke i banovi druge polovice 19. st. spominju se u 20 od 22 pregledana roka. Česti su govori i pisma iz kojih treba prepoznati stranku ili autora.",
+  maturaPattern: "U govoru ili pismu prepoznaj stranku ili autora.",
   taskPatterns: [
     {
       pattern: "Govor i pitanje o stranci",
@@ -2042,7 +2042,7 @@ const prviSvjetskiRat = {
       def: "predstavničko tijelo Države SHS sa sjedištem u Zagrebu"
     }
   ],
-  maturaPattern: "Prvi svjetski rat spominje se u 21 od 22 pregledana roka. Zadatak 47 u ljetnome roku 2022. tražio je imperijalizam, saveze, Londonski ugovor i Centralne sile.",
+  maturaPattern: "Zadatak 47 u ljetnome roku 2022. tražio je imperijalizam, saveze, Londonski ugovor i Centralne sile.",
   taskPatterns: [
     {
       pattern: "Tekst ultimatuma",

@@ -170,7 +170,7 @@ const meduratnoRazdoblje = {
       def: "ustupci agresoru radi izbjegavanja rata"
     }
   ],
-  maturaPattern: "Zadatak 47 u prvome roku 2024. bio je o Staljinovu kultu i represiji. Fašizam i nacizam spominju se u 12, a gospodarska kriza u 7 od 22 pregledana roka.",
+  maturaPattern: "Zadatak 47 u prvome roku 2024. bio je o Staljinovu kultu i represiji. Ponovi i fašizam, nacizam i gospodarsku krizu.",
   taskPatterns: [
     {
       pattern: "Plakat s vođom",
@@ -473,7 +473,7 @@ const prvaJugoslavija = {
       def: "krojenje izbornih jedinica i pravila u korist vlasti"
     }
   ],
-  maturaPattern: "Međuratna Jugoslavija spominje se u svih 22 pregledana roka, a Banovina i sporazum u 11. Čest je opis izbora, ustava ili atentata.",
+  maturaPattern: "U opisu izbora, ustava ili atentata prepoznaj razdoblje međuratne Jugoslavije. Ponovi i Banovinu Hrvatsku.",
   taskPatterns: [
     {
       pattern: "Ulomak ustava",
@@ -754,7 +754,7 @@ const drugiSvjetskiRat = {
       def: "uklanjanje nacizma iz javnoga života"
     }
   ],
-  maturaPattern: "Drugi svjetski rat spominje se u 21, a holokaust i progon Židova u 9 od 22 pregledana roka. Zadatak 47 u drugome roku 2024. bio je o Atlantskoj povelji.",
+  maturaPattern: "Zadatak 47 u drugome roku 2024. bio je o Atlantskoj povelji. Ponovi i tijek rata te holokaust.",
   taskPatterns: [
     {
       pattern: "Izvor s točkama o miru i samoodređenju",
@@ -1047,7 +1047,7 @@ const hrvatskaUDrugomSvjetskomRatu = {
       def: "prisilni marševi i pogubljenja zarobljenika nakon svibnja 1945."
     }
   ],
-  maturaPattern: "Partizanski pokret spominje se u 16, a NDH u 12 od 22 pregledana roka. Čest je redoslijed događaja 1941. – 1943.",
+  maturaPattern: "Uvježbaj redoslijed događaja 1941. – 1943., partizanski pokret i NDH.",
   taskPatterns: [
     {
       pattern: "Izvor o podjeli obale 1941.",
@@ -1343,7 +1343,7 @@ const hladniRat = {
       def: "sustav rasne segregacije u Južnoafričkoj Republici"
     }
   ],
-  maturaPattern: "Hladni rat spominje se u 16 od 22 pregledana roka. Zadatak 47 bio je o Kubanskoj krizi (2025., prvi rok) i blokadi Berlina (2025., drugi rok).",
+  maturaPattern: "Zadatak 47 bio je o Kubanskoj krizi (2025., prvi rok) i blokadi Berlina (2025., drugi rok).",
   taskPatterns: [
     {
       pattern: "Karikatura vođa dviju sila",
@@ -1692,7 +1692,7 @@ const socijalistickaJugoslavija = {
       def: "pokušaj uvođenja tržišnih elemenata 1965."
     }
   ],
-  maturaPattern: "Oba roka 2026. imala su zadatak 47 iz ove teme: hrvatsko proljeće (prvi rok) i uspostavu vlasti 1945. – 1947. (drugi rok). Tema se spominje u 21 od 22 pregledana roka.",
+  maturaPattern: "Zadatak 47 u ispitima 2026. bio je iz ove teme: hrvatsko proljeće (prvi rok) i uspostava vlasti 1945. – 1947. (drugi rok). To ne znači da će se ponoviti.",
   taskPatterns: [
     {
       pattern: "Zadatak s popisom pojmova o hrvatskome proljeću",
@@ -2073,7 +2073,7 @@ const domovinskiRatINeovisnost = {
       def: "prijelaz iz socijalizma u demokraciju i tržišno gospodarstvo"
     }
   ],
-  maturaPattern: "Domovinski rat spominje se u 18 od 22 pregledana roka. Traže se kronologija 1990. – 1995., marke i fotografije te uloga sporazuma.",
+  maturaPattern: "Uvježbaj kronologiju 1990. – 1995., čitanje maraka i fotografija te ulogu sporazuma.",
   taskPatterns: [
     {
       pattern: "Fotografija ili marka s nadnevkom",
@@ -2386,7 +2386,7 @@ const suvremeniSvijet = {
       def: "država koja jamči osnovnu socijalnu sigurnost"
     }
   ],
-  maturaPattern: "Europska integracija izravno se spominje u 8 od 22 pregledana roka, a redovito se pojavljuju slike umjetničkih djela i zadatci o posljedicama tehnologije.",
+  maturaPattern: "Uvježbaj tijek europske integracije, prepoznavanje umjetničkih djela na slici i posljedice razvoja tehnologije.",
   taskPatterns: [
     {
       pattern: "Slika djela i pitanje što je utjecalo na nastanak",

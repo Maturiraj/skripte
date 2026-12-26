@@ -301,7 +301,7 @@ a{color:inherit;text-decoration:none}
   <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(8)" style="cursor:pointer"><span class="sb-dot"></span> 08 · Prijedlozi, linkeri, relative clauses</div>
   <div class="sb-label">// Blok 3 — Use of English</div>
   <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(9)" style="cursor:pointer"><span class="sb-dot"></span> 09 · Word formation</div>
-  <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(10)" style="cursor:pointer"><span class="sb-dot"></span> 10 · Open cloze</div>
+  <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(10)" style="cursor:pointer"><span class="sb-dot"></span> 10 · Dopunjavanje ponuđenim riječima</div>
   <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(11)" style="cursor:pointer"><span class="sb-dot"></span> 11 · Key word transformation</div>
   <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(12)" style="cursor:pointer"><span class="sb-dot"></span> 12 · Multiple choice cloze</div>
   <div class="sb-label">// Blok 4 — Writing</div>
@@ -341,7 +341,7 @@ a{color:inherit;text-decoration:none}
   <div class="sb-item done-ch" onclick="navigateChapter(8)" style="cursor:pointer"><span class="sb-dot"></span>08 · Prijedlozi, linkeri, relative clauses</div>
   <div class="sb-label">// Blok 3 — Use of English</div>
   <div class="sb-item done-ch" onclick="navigateChapter(9)" style="cursor:pointer"><span class="sb-dot"></span>09 · Word formation</div>
-  <div class="sb-item done-ch" onclick="navigateChapter(10)" style="cursor:pointer"><span class="sb-dot"></span>10 · Open cloze</div>
+  <div class="sb-item done-ch" onclick="navigateChapter(10)" style="cursor:pointer"><span class="sb-dot"></span>10 · Dopunjavanje ponuđenim riječima</div>
   <div class="sb-item done-ch" onclick="navigateChapter(11)" style="cursor:pointer"><span class="sb-dot"></span>11 · Key word transformation</div>
   <div class="sb-item done-ch" onclick="navigateChapter(12)" style="cursor:pointer"><span class="sb-dot"></span>12 · Multiple choice cloze</div>
   <div class="sb-label">// Blok 4 — Writing</div>
@@ -457,7 +457,7 @@ a{color:inherit;text-decoration:none}
         <b>Tipovi distraktora u listeningu:</b><br>
         • Govore prvu opciju, pa je isprave — točan odgovor je ispravak<br>
         • Spominju ključnu riječ ali u krivu kontekstu<br>
-        <span class="note">Pravilo: Točan odgovor je parafraziran, ne doslovan citat iz teksta/snimke.</span>
+        <span class="note">Formulacija može biti doslovna ili parafrazirana. Provjeri odgovara li poruka točno pitanju.</span>
       </div>
     </div>
     <div class="sec-label" style="margin-top:28px">// checkpoint</div>
@@ -679,7 +679,7 @@ a{color:inherit;text-decoration:none}
             <div class="step-num" style="background:var(--brit-green)">3</div>
             <div class="step-body">
               <div class="step-title">POSLIJE DRUGOG SLUŠANJA — Završna provjera</div>
-              <div class="step-desc">Provjeri spelling u sentence completion. Provjeri gramatički oblik (singular/plural, tense). Provjeri broj riječi ako je naveden limit. Ne mijenjaj odgovor bez konkretnog razloga.</div>
+              <div class="step-desc">Iskoristi završnih pet minuta za prijenos i provjeru odgovora na listu. Za svaki zadatak označi samo jednu opciju.</div>
             </div>
           </div>
         </div>

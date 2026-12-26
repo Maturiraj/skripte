@@ -1729,7 +1729,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
   <div class="con" data-no="→"><span><strong>|x| = udaljenost od nule.</strong> Uvijek ≥ 0. Kad ukloniš aps. vrijednost, rješenje se <em>cijepa</em> na dva slučaja.</span></div>
   <div class="con" data-no="→"><span><strong>|x| &lt; a</strong> → jedan interval (-a, a). <strong>|x| &gt; a</strong> → unija (-∞, -a) ∪ (a, +∞).</span></div>
   <div class="con" data-no="→"><span><strong>A ∩ B</strong> (presjek) — elementi u <em>oba</em> skupa. <strong>A ∪ B</strong> (unija) — elementi u <em>barem jednom</em>.</span></div>
-  <div class="con" data-no="→"><span><strong>Zamka s nulom:</strong> U hrvatskoj konvenciji <em>0 ∉ ℕ</em>! Nula pripada ℤ, ali <em>nije</em> prirodan broj. Ovo pitanje dolazi na ispitu.</span></div>
+  <div class="con" data-no="→"><span><strong>Zamka s nulom:</strong> U hrvatskoj konvenciji <em>0 ∉ ℕ</em>! Nula pripada ℤ, ali <em>nije</em> prirodan broj.</span></div>
 </div>
 
 <div class="box-20">
@@ -1810,7 +1810,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
   
   <div class="callout warn">
     <span class="callout-i">⚠️</span>
-    <div class="callout-t"><strong>Zamka s nulom:</strong> U RH konvenciji <em>0 ∉ ℕ</em>, ali 0 ∈ ℤ. Ovo pitanje redovito dolazi u NCVVO zadacima.</div>
+    <div class="callout-t"><strong>Zamka s nulom:</strong> U RH konvenciji <em>0 ∉ ℕ</em>, ali 0 ∈ ℤ.</div>
   </div>
   
   <div style="display:flex;justify-content:center;margin:16px 0">
@@ -2072,7 +2072,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
   <h3 class="sec-h">Prazan skup (∅) i specijalni slučajevi</h3>
 </div>
 <div class="sec-body">
-  <p>Postoje dva "rubna" skupa koja često dolaze u zadacima.</p>
+  <p>Postoje dva "rubna" skupa koja trebaš razlikovati.</p>
   
   <div class="callout key">
     <span class="callout-i">∅</span>
@@ -2234,7 +2234,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
   <h3 class="sec-h">📝 Zadatci za vježbu</h3>
 </div>
 <div class="sec-body">
-  <p>Autentični zadaci iz MAT B mature. Tipovi koji redovito dolaze.</p>
+  <p>Zadaci za vježbu prema vrstama iz osnovne razine.</p>
   
   <div class="ncvvo-wrap">
     <div class="ncvvo-item">

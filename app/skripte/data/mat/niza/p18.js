@@ -1940,7 +1940,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
       <strong>Marža</strong>: koliko trgovac zarađuje (npr. nabavna 100 €, prodajna 150 € → marža 50% na nabavu).<br><br>
       <strong>Redoslijed:</strong><br>
       → Popust se obično računa <em>prvo</em> (na neoporezivu cijenu), pa PDV na umanjenu.<br>
-      → U zadatcima se često pita: <em>"Cijena s PDV-om je 1250 €. Kolika je bez PDV-a?"</em> → 1250 / 1.25 = 1000.
+      → Uvježbaj i obrnuto pitanje: <em>"Cijena s PDV-om je 1250 €. Kolika je bez PDV-a?"</em> → 1250 / 1.25 = 1000.
     </div>
   </div>
   

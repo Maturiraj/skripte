@@ -1780,7 +1780,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
     <span class="hero-chip"><span class="ci">🎒</span> Dan ispita</span>
     <span class="hero-chip"><span class="ci">🧠</span> Psihologija trema</span>
     <span class="hero-chip"><span class="ci">🎯</span> Strategija rješavanja</span>
-    <span class="hero-chip"><span class="ci">🚫</span> Top 10 grešaka</span>
+    <span class="hero-chip"><span class="ci">🚫</span> Deset grešaka</span>
   </div>
 
   <div class="stat-grid">
@@ -1823,7 +1823,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
   <div class="con" data-no="→"><span><strong>Box breathing:</strong> Udahni 4 sek → zadrži 4 → izdahni 4 → zadrži 4. Ponovi 3×. Aktivira parasimpatički sustav i gasi paniku.</span></div>
   <div class="con" data-no="→"><span><strong>Strategija rješavanja:</strong> Brzi prolaz (laki zadaci odmah) → nesigurni → teški. Ne zaglavljuj na jednom zadatku.</span></div>
   <div class="con" data-no="→"><span><strong>Kratki odgovori:</strong> Svaki točan odgovor nosi jedan bod. Zadaci ${kratki.dvaOdgovoraOd}–${kratki.do} traže dva odgovora.</span></div>
-  <div class="con" data-no="→"><span><strong>Top 3 greške:</strong> Negativni predznaci pri dijeljenju, domena log (x &gt; 0), kvadratna jednadžba — uvijek oba rješenja (x₁ i x₂).</span></div>
+  <div class="con" data-no="→"><span><strong>Tri greške:</strong> Negativni predznaci pri dijeljenju, domena log (x &gt; 0), kvadratna jednadžba — uvijek oba rješenja (x₁ i x₂).</span></div>
 </div>
 
 <div class="box-20">
@@ -1840,7 +1840,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 </div>
 
 <div class="box-for">
-  <div class="box-for-lbl">🚫 Top 10 grešaka na MAT B maturi</div>
+  <div class="box-for-lbl">🚫 Deset mogućih grešaka</div>
   <div class="for-grid">
     <div class="for-item"><span class="lbl">Greška 1</span><div class="val">Dijeljenje s nulom — provjeri nazivnik ≠ 0</div></div>
     <div class="for-item"><span class="lbl">Greška 2</span><div class="val">Domena log — samo za x &gt; 0, baza ≠ 1</div></div>
@@ -2124,7 +2124,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
     <span class="callout-i">⚠️</span>
     <div class="callout-t">
       <strong>Za Dio B — uvijek ovim redoslijedom:</strong><br>
-      1. <strong>Napiši formulu</strong> (= garantiran bod čak i uz grešku u računanju)<br>
+      1. <strong>Napiši formulu</strong> (postupak se boduje i uz grešku u računanju)<br>
       2. <strong>Uvrsti poznate vrijednosti</strong><br>
       3. <strong>Izračunaj</strong><br>
       4. <strong>Provjeri mjerne jedinice i razumnost</strong> (sanity check)<br><br>
@@ -2138,15 +2138,15 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 <!-- 5: ČESTE GREŠKE -->
 <div class="sec-head">
   <span class="sec-badge">5 / 8</span>
-  <h3 class="sec-h">Top 10 grešaka — što ponavlja svaka generacija</h3>
+  <h3 class="sec-h">Deset mogućih grešaka</h3>
 </div>
 <div class="sec-body">
-  <p>Ove greške se pojavljuju svake godine u tisućama ispita. Prepoznati ih i izbjegavati vrijedi koliko i ponavljanje čitavog poglavlja.</p>
+  <p>Prepoznati ih i izbjegavati vrijedi koliko i ponavljanje čitavog poglavlja.</p>
 
   <div class="callout warn">
     <span class="callout-i">🔴</span>
     <div class="callout-t">
-      <strong>Top 10 grešaka na MAT B maturi</strong><br>
+      <strong>Deset mogućih grešaka</strong><br>
       1. <strong>Dijeljenje s nulom</strong> — zaboraviti provjeriti je li nazivnik ≠ 0<br>
       2. <strong>Domena logaritma</strong> — log definiran samo za x &gt; 0 i baza ≠ 1<br>
       3. <strong>Kvadratna jednadžba</strong> — zaboraviti <em>oba</em> rješenja (x₁ i x₂)<br>

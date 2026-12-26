@@ -241,6 +241,14 @@ const meduratnoRazdoblje = {
   ],
   tasks: [
     {
+      q: "Kako Velika depresija može pomoći objasniti jačanje protudemokratskih pokreta, i koji je dodatni politički korak potrebno navesti za Njemačku 1933.?",
+      steps: [
+        "Poveži nezaposlenost, nesigurnost i odnos prema ustanovama.",
+        "Razlikuj gospodarske okolnosti od odluke o predaji vlasti."
+      ],
+      answer: "Kriza i masovna nezaposlenost slabile su povjerenje u demokratske ustanove, ali uspon nacista ovisio je i o političkim odlukama. Predsjednik Hindenburg imenovao je Hitlera kancelarom 1933., nakon čega su nacisti učvrstili diktaturu."
+    },
+    {
       q: "Objasni kako je kriza 1929. pomogla usponu Hitlera.",
       steps: [
         "Američki se krediti povlače, nezaposlenost raste.",
@@ -815,6 +823,14 @@ const drugiSvjetskiRat = {
     }
   ],
   tasks: [
+    {
+      q: "Zašto 1933., 1935. i 1942. treba razlikovati kada pratiš eskalaciju nacističkog progona Židova?",
+      steps: [
+        "Prepoznaj dolazak režima na vlast, pravno isključivanje i koordinaciju masovnih zločina.",
+        "Utvrdi što se dogodilo prije konferencije u Wannseeu."
+      ],
+      answer: "Nacisti su preuzeli vlast 1933. Nürnberški zakoni iz 1935. oduzeli su Židovima građanska prava i odredili rasnu segregaciju. Konferencija u Wannseeu 1942. odnosila se na koordinaciju deportacija i masovnog ubijanja koje je već bilo u tijeku."
+    },
     {
       q: "Zašto se Staljingrad smatra prekretnicom?",
       steps: [
@@ -1436,6 +1452,14 @@ const hladniRat = {
   ],
   tasks: [
     {
+      q: "Usporedi Korejski rat i Kubansku raketnu krizu. Kako razlika između oružanoga sukoba i diplomatskog rješenja objašnjava različite oblike Hladnoga rata?",
+      steps: [
+        "Odredi mjesta sukoba i sudionike.",
+        "Usporedi kako je svaka kriza smirena."
+      ],
+      answer: "Korejski rat bio je oružani sukob na Korejskom poluotoku uz sudjelovanje snaga UN-a na strani juga i kineskih snaga na strani sjevera. Sukob je 1953. zaustavljen primirjem. U Kubanskoj krizi 1962. izravni sukob supersila izbjegnut je dogovorom o povlačenju sovjetskih projektila i američkim ustupcima."
+    },
+    {
       q: "Zašto hladni rat nije prerastao u izravan rat velesila?",
       steps: [
         "Obje imaju nuklearno oružje.",
@@ -1777,6 +1801,14 @@ const socijalistickaJugoslavija = {
   ],
   tasks: [
     {
+      q: "Kako bi razlikovao sukob s Informbiroom 1948. od sloma Hrvatskoga proljeća 1971. kada su oba događaja opisana kao „sukob u socijalizmu”?",
+      steps: [
+        "Odredi sudionike na međunarodnoj i unutardržavnoj razini.",
+        "Navedi kako je svaki sukob utjecao na Jugoslaviju ili Hrvatsku."
+      ],
+      answer: "Godine 1948. jugoslavensko vodstvo sukobilo se sa Staljinom i Informbiroom. Hrvatsko proljeće bilo je reformni pokret unutar Jugoslavije. Godine 1971. uklonjeno je hrvatsko političko vodstvo i uslijedio je progon dijela sudionika pokreta."
+    },
+    {
       q: "Kako je Ustav iz 1974. poslije poslužio hrvatskoj neovisnosti?",
       steps: [
         "Republike su određene kao države.",
@@ -2112,6 +2144,14 @@ const domovinskiRatINeovisnost = {
   ],
   tasks: [
     {
+      q: "Što se razlikuje u međunarodnom priznanju Hrvatske, primanju u Ujedinjene narode, završetku mirne reintegracije i ulasku u Schengen?",
+      steps: [
+        "Usporedi međunarodni status, nadzor nad teritorijem i režim granice.",
+        "Uz svaku promjenu veži točno razdoblje."
+      ],
+      answer: "Priznanje država, uključujući članice Europske zajednice u siječnju 1992., razlikuje se od primanja Hrvatske u UN 22. svibnja 1992. Mirna reintegracija hrvatskoga Podunavlja završena je 15. siječnja 1998. Pristup Schengenu 1. siječnja 2023. promijenio je režim graničnih kontrola."
+    },
+    {
       q: "Objasni važnost obrane Vukovara unatoč njegovu padu.",
       steps: [
         "Grad oko tri mjeseca zadržava nadmoćnoga napadača.",
@@ -2234,7 +2274,7 @@ const suvremeniSvijet = {
   maturaRelevance: "visoka",
   order: 8,
   mustKnow: [
-    "1951. zajednica za ugljen i čelik; 1957. Rimski ugovori: EEZ; 1992. Maastricht: Europska unija",
+    "Zajednica za ugljen i čelik 1951., Rimski ugovori 1957. Ugovor iz Maastrichta potpisan je 1992. i stupio na snagu 1993.",
     "Znanost: penicilin 1928., struktura DNA 1953., let u svemir 1961., čovjek na Mjesecu 1969., mreža (www) 1989.",
     "Nuklearna energija: korist i opasnost; Černobil 26. travnja 1986.",
     "Umjetnost 20. st.: ekspresionizam, kubizam, nadrealizam, apstrakcija, pop-art",
@@ -2299,8 +2339,8 @@ const suvremeniSvijet = {
             "zajedničko tržište"
           ],
           [
-            "1992. Maastricht",
-            "Europska unija, građanstvo Unije, put prema euru"
+            "1992. potpis, 1993. stupanje na snagu",
+            "Ugovor iz Maastrichta uspostavlja Europsku uniju i građanstvo Unije te određuje put prema euru"
           ],
           [
             "2004.",
@@ -2415,6 +2455,30 @@ const suvremeniSvijet = {
     }
   ],
   tasks: [
+    {
+      q: "Kako su posljedice financijske krize iz 2008. prelazile državne granice? Opiši dva različita kanala preko kojih se gospodarski poremećaj može proširiti.",
+      steps: [
+        "Prati što se događa bankama i poduzećima kada se oteža financiranje.",
+        "Objasni kako smanjenje potražnje u jednoj državi može pogoditi proizvodnju u drugoj."
+      ],
+      answer: "Banke u različitim državama povezane su kreditima i ulaganjima, pa se gubitci i manjak financiranja prenose preko granica. Kad potražnja padne, zemlja manje uvozi. To može smanjiti proizvodnju i zaposlenost u državama koje u nju izvoze."
+    },
+    {
+      q: "Što usporedba Protokola iz Kyota i Pariškoga sporazuma govori o načinu međunarodne suradnje o klimi?",
+      steps: [
+        "Usporedi početne obveze i obuhvat sudionika.",
+        "Razlikuj godinu usvajanja od početka primjene sporazuma."
+      ],
+      answer: "Protokol je usvojen u Kyotu 1997. i stupio je na snagu 2005. Uveo je kvantificirane obveze ponajprije za industrijalizirane države. Pariški sporazum usvojen 2015. uključuje nacionalno utvrđene doprinose svih stranaka. Stupio je na snagu 2016."
+    },
+    {
+      q: "Poredaj Maastricht, veliko proširenje, ulazak Hrvatske i izlazak Ujedinjenoga Kraljevstva. Koji događaj mijenja institucionalni okvir, a koji članstvo u Uniji?",
+      steps: [
+        "Prvi događaj veži uz stupanje na snagu osnivačkog ugovora.",
+        "Razlikuj referendum od datuma izlaska."
+      ],
+      answer: "Ugovor iz Maastrichta potpisan je 1992. i stupio je na snagu 1993., čime je nastala EU. Veliko proširenje bilo je 2004., Hrvatska je ušla 1. srpnja 2013., a Ujedinjeno Kraljevstvo izašlo je 31. siječnja 2020. nakon referenduma iz 2016."
+    },
     {
       q: "Navedi jednu korist i jednu opasnost globalizacije.",
       steps: [

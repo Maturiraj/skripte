@@ -534,6 +534,14 @@ const revolucijeINapoleon = {
   ],
   tasks: [
     {
+      q: "Zašto francuski ustav iz 1791. i uspostava Konzulata 1799. ne pripadaju istoj fazi Revolucije?",
+      steps: [
+        "Odredi položaj monarha prema ustavu iz 1791.",
+        "Usporedi promjenu 1792. s preuzimanjem vlasti 1799."
+      ],
+      answer: "Ustav iz 1791. ograničio je kraljevsku vlast i uveo ustavnu monarhiju. Godine 1792. proglašena je republika. Konzulat je nastao nakon Napoleonova udara 1799. i koncentrirao izvršnu vlast u rukama prvoga konzula."
+    },
+    {
       q: "Ocijeni francusku vlast u hrvatskim zemljama: jedna korist i jedna šteta.",
       steps: [
         "Korist: ceste, zakonik, škole, tisak na hrvatskome.",
@@ -828,6 +836,14 @@ const industrijskoIGradanskoDrustvo = {
     }
   ],
   tasks: [
+    {
+      q: "Dvije izložbene cjeline imaju parni stroj, željeznicu, električnu mrežu i kemijske proizvode. Kako ih rasporediti da ilustriraju dvije industrijske revolucije i po jednu društvenu promjenu?",
+      steps: [
+        "Razvrstaj primjere prema energiji i primjeni.",
+        "Poveži tehnologiju s oblikom rada ili života."
+      ],
+      answer: "Parni stroj i širenje željeznice ilustriraju prvu industrijsku revoluciju i rast gradova i tvorničkog rada. Elektrifikacija i nova kemijska industrija obilježavaju drugu. Električna mreža, primjerice, mijenja rad pogona i gradski život."
+    },
     {
       q: "Zašto je industrijalizacija počela u Velikoj Britaniji?",
       steps: [
@@ -1346,6 +1362,23 @@ const nacijeIImperijalizam = {
   ],
   sources: [
     {
+      title: "Berlinska konferencija · Opći akt, članci 34. i 35.",
+      text: "U Općem aktu iz 1885. potpisnice su se obvezale obavijestiti ostale o novim posjedima ili protektoratima na afričkim obalama te ondje osigurati dostatnu vlast. Sažetak odredaba Općega akta.",
+      questions: [
+        {
+          q: "Što odredbe pokazuju o kolonijalnom širenju?",
+          opts: [
+            "Potpisnice su htjele utvrditi pravila za priznavanje novih posjeda među sobom.",
+            "Konferencija je povukla sve današnje državne granice u Africi.",
+            "Potpisnice su ukinule pravo uspostave protektorata.",
+            "Odredbe su uspostavile zajedničko afričko predstavničko tijelo."
+          ],
+          answer: 0,
+          exp: "Članci uređuju obavješćivanje i izvršavanje vlasti. Iz njih se ne može iščitati potpuna podjela unutrašnjosti Afrike."
+        }
+      ]
+    },
+    {
       title: "Opis karikature iz časopisa Punch, 1892.",
       text: "Muškarac u kolonijalnoj odjeći stoji raskoračen preko Afrike. Jednom je nogom na Kairu, a drugom na Rtu. U rukama drži telegrafsku žicu.",
       questions: [
@@ -1398,6 +1431,14 @@ const nacijeIImperijalizam = {
     }
   ],
   tasks: [
+    {
+      q: "Zašto 1861., 1870. i 1871. ne treba pamtiti kao tri zamjenjive oznake „ujedinjenja”?",
+      steps: [
+        "Razlikuj državu od postupnog uključivanja njezinih područja.",
+        "Usporedi s njemačkim slučajem."
+      ],
+      answer: "Kraljevina Italija proglašena je 1861., a Rim je uključen 1870. Njemačko Carstvo proglašeno je 1871., nakon rata s Francuskom, uz vodeću ulogu Pruske."
+    },
     {
       q: "Zašto je aneksija BiH dovela Europu u krizu?",
       steps: [
@@ -1767,6 +1808,14 @@ const hrvatskaUAustroUgarskoj = {
   ],
   tasks: [
     {
+      q: "Usporedi izbor Ferdinanda 1527., promjenu feudalnih odnosa 1848. i Hrvatsko-ugarsku nagodbu 1868. Po čemu pripadaju različitim vrstama političke ili društvene promjene?",
+      steps: [
+        "Razvrstaj primjere prema dinastiji, društvenom poretku i autonomiji.",
+        "Objasni jedan konkretan učinak svakoga zbivanja."
+      ],
+      answer: "Izbor 1527. označuje prihvaćanje habsburškoga vladara, promjene 1848. uključuju ukidanje kmetstva, a Nagodba 1868. uređuje odnose Hrvatske i Ugarske te ograničenu autonomiju Hrvatske i Slavonije."
+    },
+    {
       q: "Navedi po jednu prednost i nedostatak Nagodbe.",
       steps: [
         "Prednost: priznat politički narod i autonomija.",
@@ -2101,6 +2150,14 @@ const prviSvjetskiRat = {
     }
   ],
   tasks: [
+    {
+      q: "Razvrstaj dugotrajno suparništvo velikih sila, sarajevski atentat, austro-ugarski ultimatum Srbiji i širenje sukoba kroz saveze prema njihovoj ulozi u izbijanju rata.",
+      steps: [
+        "Razlikuj pozadinski uzrok, povod i odluku koja eskalira sukob.",
+        "Objasni kako je sukob prerastao regionalne okvire."
+      ],
+      answer: "Rivalstvo velikih sila bilo je dugoročan uzrok, atentat povod, a ultimatum i odluke donesene u Srpanjskoj krizi koraci prema ratu. Savezniške i vojne obveze te odluke država proširile su sukob."
+    },
     {
       q: "Usporedi Svibanjsku i Krfsku deklaraciju.",
       steps: [

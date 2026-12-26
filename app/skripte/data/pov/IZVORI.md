@@ -105,3 +105,15 @@ Pojedini nadnevci i podatci u dopuni provjereni su u [Hrvatskoj enciklopediji](h
 ## Prije objave
 
 Sadržaj je izradio AI alat na temelju općega znanja i gornjih dokumenata. Treba ga pregledati nastavnik povijesti.
+
+## Dopune iz arhive
+
+- Povelja Kulina bana iz 1189. i kontekst dubrovačke trgovine. [Hrvatska enciklopedija](https://www.enciklopedija.hr/clanak/kulin)
+- Magellanova ekspedicija i povratak 1522. [Hrvatska enciklopedija](https://www.enciklopedija.hr/clanak/magellan-ferdinand)
+- Ograničenja kraljevske vlasti u Engleskoj. Britanska baza Povelju o pravima vodi pod godinom 1688. prema tadašnjoj konvenciji označavanja zakonodavne sjednice. U povijesnoj kronologiji navodi se 1689. [Bill of Rights](https://www.legislation.gov.uk/aep/WillandMarSess2/1/2)
+- Berlinska konferencija 1884.–1885. u kontekstu diplomatskih prijepora oko Konga. [Hrvatska enciklopedija](https://www.enciklopedija.hr/clanak/kongo-demokratska-republika) · [Američka diplomatska prepiska iz 1885.](https://history.state.gov/historicaldocuments/frus1885/d228)
+- Koordinacija deportacija na konferenciji u Wannseeu. [United States Holocaust Memorial Museum](https://encyclopedia.ushmm.org/content/en/article/wannsee-conference-and-the-final-solution)
+- Domovinski rat, kraj mandata UNTAES-a i promjena Schengenskog režima. [Hrvatska enciklopedija](https://www.enciklopedija.hr/clanak/domovinski-rat) · [Europska komisija](https://home-affairs.ec.europa.eu/policies/schengen/schengen-area_en)
+- Ugovor iz Maastrichta, promjene članstva i izlazak Ujedinjenog Kraljevstva. [Povijest EU-a](https://european-union.europa.eu/principles-countries-history/history-eu_en)
+- Protokol iz Kyota i Pariški sporazum. [UNFCCC, Kyoto](https://unfccc.int/kyoto_protocol) · [UNFCCC, Pariški sporazum](https://unfccc.int/process-and-meetings/the-paris-agreement)
+- Prvi rok Povijesti 10. lipnja 2027. u 14:00. [Službeni vremenik](https://www.ncvvo.hr/wp-content/uploads/2026/11/Kalendar-i-vremenik-provedbe-ispita-prvi-rok-2026_2027_-NOVO.pdf)

@@ -10,7 +10,7 @@ export default function PovijestViewer({ subject, onBack }) {
       subject={{ ...subject, modules: historyModules }}
       onBack={onBack}
       kicker="Društveno-humanističko"
-      tagline="Sva četiri područja ispita iz Povijesti prema katalogu za 2026./2027., uz izvore, kronologiju i vježbu za zadatak produženoga odgovora."
+      tagline="Sva četiri područja ispita iz Povijesti prema katalogu za 2026./2027., uz izvore, kronologiju i vježbu za zadatak produženoga odgovora. Prvi rok je 10. lipnja 2027. u 14:00."
     />
   )
 }

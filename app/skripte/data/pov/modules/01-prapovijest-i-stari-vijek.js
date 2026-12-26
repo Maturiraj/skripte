@@ -467,6 +467,14 @@ const stariIstok = {
   ],
   tasks: [
     {
+      q: "Usporedi evidenciju zaliha žita iz mezopotamskoga grada s opisom nilske poplave zapisanim za egipatsku upravu. Koju zajedničku potrebu pokazuju i što ne možeš zaključiti o političkom uređenju?",
+      steps: [
+        "Prepoznaj vezu između rijeke, proizvodnje hrane i uprave.",
+        "Razmisli opisuje li svaki primjer istu razinu političke vlasti."
+      ],
+      answer: "Oba primjera pokazuju važnost bilježenja i organizacije proizvodnje. Zapis gradskog skladišta može pripadati pojedinom središtu, a egipatska uprava djelovati u okviru veće države. Samo iz tih opisa ne slijedi da su u svim razdobljima bili jednako organizirani."
+    },
+    {
       q: "Zašto su prve države nastale uz rijeke?",
       steps: [
         "Poplave donose plodan mulj, ali traže nasipe i kanale.",
@@ -744,6 +752,14 @@ const staraGrcka = {
     }
   ],
   tasks: [
+    {
+      q: "Zamisli dva zapisa o polisima. U prvom punopravni građani raspravljaju i glasuju u skupštini. U drugom je odgoj organiziran radi vojne službe, a dio stanovništva prisilno obrađuje zemlju. Kojim polisima pripadaju opisi i što treba provjeriti prije zaključka o političkim pravima?",
+      steps: [
+        "U prvom opisu razlikuj građane od svih stanovnika.",
+        "U drugome poveži vojni odgoj i društvene skupine."
+      ],
+      answer: "Prvi opis odgovara Ateni, drugi Sparti. U Ateni prava skupštine nisu obuhvaćala žene, robove i doseljene strance. U Sparti su politička prava bila vezana uz spartijate, za razliku od helota i drugih skupina."
+    },
     {
       q: "Usporedi atensku i današnju demokraciju.",
       steps: [
@@ -1033,6 +1049,14 @@ const stariRim = {
     }
   ],
   tasks: [
+    {
+      q: "Na jednoj odluci postoje imena dvojice konzula, a druga naglašava Augustovu vlast. Što moraš provjeriti prije nego što ih pripišeš Republici odnosno principatu?",
+      steps: [
+        "Usporedi datum, naziv ustanove i stvarnog nositelja ovlasti.",
+        "Provjeri je li stara ustanova mogla opstati nakon promjene poretka."
+      ],
+      answer: "Konzuli su postojali i u doba careva. Datum i raspodjela ovlasti ključni su za razlikovanje Republike od principata. Augustova vodeća uloga od 27. pr. Kr. može biti spojena sa zadržavanjem republikanskih ustanova."
+    },
     {
       q: "Zašto je Republika propala nakon velikih osvajanja?",
       steps: [

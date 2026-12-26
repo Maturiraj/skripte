@@ -171,6 +171,27 @@ const raniSrednjiVijek = {
   ],
   chronology: [
     {
+      q: "Poredaj događaje u Bizantu, islamskom svijetu i Franačkoj od najranijega.",
+      items: [
+        {
+          event: "Posvećenje Justinijanove Aje Sofije",
+          year: "537."
+        },
+        {
+          event: "Hidžra iz Meke u Medinu",
+          year: "622."
+        },
+        {
+          event: "Krunidba Karla Velikoga za cara",
+          year: "800."
+        },
+        {
+          event: "Podjela Franačke Verdunskim ugovorom",
+          year: "843."
+        }
+      ]
+    },
+    {
       q: "Poredaj događaje.",
       items: [
         {
@@ -773,6 +794,14 @@ const razvijeniIKasniSrednjiVijek = {
   ],
   tasks: [
     {
+      q: "Nakon epidemije kuge jedan vlastelin radnicima nudi višu nadnicu, a vlast pokušava ograničiti njezin rast. Kako oba postupka proizlaze iz iste gospodarske promjene?",
+      steps: [
+        "Poveži gubitak stanovništva i ponudu rada.",
+        "Razlikuj pregovaračku moć radnika od odgovora vlasti."
+      ],
+      answer: "Manjak radnika može ojačati njihov položaj jer se poslodavci natječu za rad. Pokušaj ograničenja nadnice pokazuje kako su vlasti mogle nastojati očuvati ranije odnose. Učinci su ovisili o lokalnim okolnostima."
+    },
+    {
       q: "Objasni jednu demografsku i jednu društvenu posljedicu kuge.",
       steps: [
         "Umire velik dio stanovništva, po procjenama oko trećine Europe.",
@@ -1322,6 +1351,14 @@ const humanizamOtkricaReformacija = {
     }
   ],
   tasks: [
+    {
+      q: "Kartograf treba potpis pod zemljovidom puta prvoga oplovljavanja svijeta. Kako će opisati uloge Magellana i Elcana?",
+      steps: [
+        "Odvoji zapovjednika koji je pokrenuo putovanje od zapovjednika završnog dijela.",
+        "Navedi početnu i završnu godinu."
+      ],
+      answer: "Magellan je predvodio polazak 1519. i poginuo na Filipinima 1521. Elcano je zapovijedao brodom Victoria na povratku u Španjolsku 1522. Ekspedicija je prva oplovila svijet."
+    },
     {
       q: "Navedi dvije gospodarske posljedice otkrića za Europu.",
       steps: [
@@ -1912,6 +1949,14 @@ const apsolutizamIParlamentarizam = {
     }
   ],
   tasks: [
+    {
+      q: "Usporedi položaj francuskoga kralja Luja XIV. s položajem engleskog vladara nakon Povelje o pravima. Koji konkretan primjer pokazuje različit položaj predstavničkoga tijela?",
+      steps: [
+        "Usporedi ovlasti vladara u upravi i zakonodavstvu.",
+        "Objasni ograničenje iz engleske Povelje o pravima iz 1689."
+      ],
+      answer: "Luj XIV. gradio je centralizirani kraljevski nadzor. Engleska je Povelja o pravima ograničila vladara, primjerice zabranjujući mu suspendiranje zakona i ubiranje novca bez parlamentarnog pristanka. Usporedba pokazuje različit odnos kralja i predstavničkoga tijela."
+    },
     {
       q: "Zašto je merkantilizam odgovarao apsolutističkim vladarima?",
       steps: [

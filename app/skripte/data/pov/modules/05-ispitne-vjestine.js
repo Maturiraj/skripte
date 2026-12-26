@@ -138,6 +138,34 @@ const izvoriKarteKarikature = {
   ],
   sources: [
     {
+      title: "Povelja Kulina bana iz 1189. · analiza parafraze",
+      text: "Bosanski ban Kulin 1189. obećava dubrovačkim trgovcima slobodno kretanje i sigurnost na području pod njegovom vlašću. Parafraza odabrane odredbe Povelje, prema Hrvatskoj enciklopediji.",
+      questions: [
+        {
+          q: "Što se neposredno može zaključiti iz sadržaja odredbe?",
+          opts: [
+            "Trgovinski odnosi bili su uređeni jamstvom bosanskoga bana.",
+            "Trgovina se odvijala samo u Dubrovniku.",
+            "Povelja nabraja sve proizvode dubrovačkih trgovaca.",
+            "Jamstvo se odnosilo na sve europske trgovce."
+          ],
+          answer: 0,
+          exp: "U odredbi su nositelj vlasti, korisnici jamstva i cilj razabirljivi. Sama odredba ne govori o cjelokupnom opsegu trgovine."
+        },
+        {
+          q: "Koji bi izvor pomogao provjeriti je li se odredba primjenjivala?",
+          opts: [
+            "Kasniji udžbenik bez izvora.",
+            "Zapisi trgovaca ili sporovi o prolasku na području Bosne nakon 1189.",
+            "Popis suvremenih granica.",
+            "Tekst povelje bez podataka o stvarnim putovanjima."
+          ],
+          answer: 1,
+          exp: "Povelja pokazuje što je obećano. Zapisi o putovanjima ili sporovima daju neovisne dokaze o primjeni."
+        }
+      ]
+    },
+    {
       title: "Dva opisa istoga događaja, 1848. (primjer za vježbu)",
       text: "Prvi: Naša je hrabra vojska prešla Dravu da obrani zakonitoga kralja i prava domovine. Drugi: Pobunjeni ban provalio je u našu zemlju i pogazio njezine zakone.",
       questions: [
@@ -481,6 +509,14 @@ const kronologija = {
     }
   ],
   tasks: [
+    {
+      q: "Zašto prividno dobar slijed „gospodarska kriza → pad vlade → smanjenje povjerenja” još ne dokazuje uzrok?",
+      steps: [
+        "Odvoji vremenski redoslijed od uzročne veze.",
+        "Navedi dokaz koji bi pokazao kako kriza doprinosi političkoj promjeni."
+      ],
+      answer: "Treba opisati odnos između događaja i provjeriti ga, recimo zapisnikom o gubitku potpore vladi nakon nezaposlenosti i prosvjeda. Isti redoslijed sam po sebi ostavlja otvorenima druge uzroke."
+    },
     {
       q: "U nizu su Krbavska bitka, Zadarski mir, opsada Sigeta i Mohačka bitka. Poredaj ih i objasni kojim osloncem.",
       steps: [

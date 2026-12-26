@@ -22,9 +22,33 @@ describe('sociologija', () => {
     expect(html).toContain("new Date('2027-06-04T14:00:00+02:00')")
     expect(html).not.toMatch(/2026-06-|lipnja 2026|SOC-2026|your-project|Poruka primljena|discere\.app|localStorage\.getItem\('mt\.(user\.)?tier/)
     expect(new Set([...html.matchAll(/id:'(poglavlje-\d\d)'/g)].map((m) => m[1])).size).toBe(12)
+    expect(html).not.toMatch(/localStorage|sessionStorage|document\.cookie/)
+    expect(html).not.toMatch(/data-search="demografska tranzicija [34] faze|Hrvatska je u FAZI 3|FAZI 3 demografske/)
     const skripte = [...html.matchAll(/<script(?![^>]*src=)[^>]*>([\s\S]*?)<\/script>/g)]
     expect(skripte.length).toBeGreaterThan(0)
     for (const [, js] of skripte) expect(() => new Script(js)).not.toThrow()
+  })
+
+  it('okvir je odvojen od aplikacije, a sprema samo napredak iz poglavlja', async () => {
+    localStorage.clear()
+    localStorage.setItem('soc_s08_history', '[{"p":"</script>"}]')
+    localStorage.setItem('sb-tajna', 'x')
+    render(<SociologijaViewer onBack={() => {}} />)
+    fireEvent.click(screen.getByText('Obitelj i brak'))
+    const okvir = await screen.findByTitle('Sociologija · Obitelj i brak')
+    expect(okvir.getAttribute('sandbox')).not.toContain('allow-same-origin')
+    const html = okvir.getAttribute('srcdoc')
+    expect(html).toContain('soc_s08_history')
+    expect(html).toContain('\\u003c/script>')
+    expect(html).not.toContain('sb-tajna')
+    const spremi = (kljuc, vrijednost, source = okvir.contentWindow) =>
+      window.dispatchEvent(new MessageEvent('message', { source, data: { tip: 'soc-spremi', kljuc, vrijednost } }))
+    spremi('soc_s08_cp', '[1]')
+    spremi('mt.tier', 'pro')
+    spremi('soc_s08_tabs', '[2]', window)
+    expect(localStorage.getItem('soc_s08_cp')).toBe('[1]')
+    expect(localStorage.getItem('mt.tier')).toBeNull()
+    expect(localStorage.getItem('soc_s08_tabs')).toBeNull()
   })
 
   it('otvara poglavlje i mijenja ga na poruku iz izbornika', async () => {

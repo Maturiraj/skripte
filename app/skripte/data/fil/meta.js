@@ -6,6 +6,7 @@ const P = (broj, cjelina, naslov, opis, implemented = false) => ({
 
 export const PREDMET = {
   id: 'fil',
+  obitelj: 'drustveni',
   boja: '#94a3b8',
   znak: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200"><circle cx="100" cy="100" r="88" fill="#151b24" stroke="#94a3b8" stroke-width="6"/><ellipse cx="100" cy="102" rx="38" ry="42" fill="none" stroke="#94a3b8" stroke-width="12"/><path d="M100 36v132" stroke="#94a3b8" stroke-width="12" stroke-linecap="round"/></svg>',
   uvod: 'Od pitanja o bitku do eseja: pojmovi, autori i argumenti s riješenim primjerima i vježbama prema katalogu.',

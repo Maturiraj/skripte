@@ -20,21 +20,21 @@ export const CHAPTERS = {
   },
   "h03": {
     "title": "Maturiraj.hr — Hrvatski · H03 · Renesansa (europska)",
-    "description": "Interaktivna skripta za maturu iz Hrvatskog jezika — Europska renesansa. Shakespeare Hamlet (obvezatno čitanje 2027), Romeo i Julija, Cervantes Don Quijote,...",
+    "description": "Interaktivna skripta za maturu iz Hrvatskog jezika — Europska renesansa. Shakespeareov Hamlet (izbor za esej 2026./2027.), Romeo i Julija, Cervantes Don Quijote,...",
     "ogImage": "",
     "slug": "h03",
     "number": 3
   },
   "h04": {
     "title": "Maturiraj.hr — Hrvatski · H04 · Barok i klasicizam",
-    "description": "Interaktivna skripta za maturu iz Hrvatskog jezika — Barok i klasicizam. Calderón Život je san (ispitno djelo 2027), Molière Škrtac, Racine, Corneille, Milton.",
+    "description": "Interaktivna skripta za maturu iz Hrvatskog jezika — Barok i klasicizam. Calderónovo djelo Život je san (popis za čitanje), Molière Škrtac, Racine, Corneille, Milton.",
     "ogImage": "",
     "slug": "h04",
     "number": 4
   },
   "h05": {
     "title": "Maturiraj.hr — Hrvatski · H05 · Prosvjetiteljstvo i predromantizam",
-    "description": "Interaktivna skripta za maturu iz Hrvatskog jezika — Prosvjetiteljstvo i predromantizam. Goethe Patnje mladog Werthera (ispitno djelo 2027), Voltaire Candide,...",
+    "description": "Interaktivna skripta za maturu iz Hrvatskog jezika — Prosvjetiteljstvo i predromantizam. Goetheove Patnje mladog Werthera (popis za čitanje), Voltaire Candide,...",
     "ogImage": "",
     "slug": "h05",
     "number": 5
@@ -48,21 +48,21 @@ export const CHAPTERS = {
   },
   "h07": {
     "title": "Maturiraj.hr — Hrvatski · H07 · Realizam + Dostojevski",
-    "description": "Interaktivna skripta za maturu — Realizam i Dostojevski: Zločin i kazna (obvezatno 2027). Raskoljnikov, Sonja, Porfirij, teorija nadčovjeka, psihološki realizam. Kviz, flashcards, esej alat.",
+    "description": "Interaktivna skripta za maturu — Realizam i Dostojevski: Zločin i kazna (izbor za esej 2026./2027.). Raskoljnikov, Sonja, Porfirij, teorija nadčovjeka, psihološki realizam. Kviz, flashcards, esej alat.",
     "ogImage": "",
     "slug": "h07",
     "number": 7
   },
   "h08": {
     "title": "Maturiraj.hr — Hrvatski H08 · Moderna + Kafka Preobražaj",
-    "description": "Interaktivna skripta za maturu — Moderna i Franz Kafka: Preobražaj (obvezatno 2027). Gregor Samsa, Greta, otac, kafkijanska atmosfera, parabola, alijenacija. Kviz, flashcards, esej alat.",
+    "description": "Interaktivna skripta za maturu — Moderna i Franz Kafka: Preobražaj (popis za čitanje). Gregor Samsa, Greta, otac, kafkijanska atmosfera, parabola, alijenacija. Kviz, flashcards, esej alat.",
     "ogImage": "https://maturiraj.hr/og/hrvatski-h08.png",
     "slug": "h08",
     "number": 8
   },
   "h09": {
     "title": "Maturiraj.hr — Hrvatski H09 · Egzistencijalizam + Camus Stranac",
-    "description": "Interaktivna skripta za maturu — Egzistencijalizam i Albert Camus: Stranac (obvezatno 2027). Meursault, alžirsko sunce, ubojstvo Arapina, suđenje, apsurd, Mit o Sizifu. Kviz, flashcards, esej alat.",
+    "description": "Interaktivna skripta za maturu — Egzistencijalizam i Albert Camus: Stranac (izbor za esej 2026./2027.). Meursault, alžirsko sunce, ubojstvo Arapina, suđenje, apsurd, Mit o Sizifu. Kviz, flashcards, esej alat.",
     "ogImage": "https://maturiraj.hr/og/hrvatski-h09.png",
     "slug": "h09",
     "number": 9
@@ -97,7 +97,7 @@ export const CHAPTERS = {
   },
   "h14": {
     "title": "Maturiraj.hr — Hrvatski H14 · Preporod · Mažuranić i Smrt Smail-age",
-    "description": "Interaktivna skripta za maturu — Hrvatski narodni preporod i Mažuranić's Smrt Smail-age Čengića: dubinska analiza 5 pjevanja, obvezatno djelo za čitanje 2027,...",
+    "description": "Interaktivna skripta za maturu — Hrvatski narodni preporod i Mažuranićevo djelo Smrt Smail-age Čengića: dubinska analiza 5 pjevanja, obvezatno djelo za čitanje 2027,...",
     "ogImage": "",
     "slug": "h14",
     "number": 14
@@ -194,12 +194,16 @@ export const CHAPTERS = {
     "number": 27
   },
   "h28": {
-    "title": "H28 · Sažetak | Maturiraj.hr · matura · pisanje · plagijat detektor",
+    "title": "H28 · Sažetak | Maturiraj.hr · matura · pisanje · provjera podudaranja",
     "description": "Sažetak 2026./2027. · izdvajanje glavnih misli, parafraziranje, 200–250 riječi, 80 minuta i tri kriterija vrednovanja.",
     "ogImage": "https://maturiraj.hr/og/h28-sazetak.png",
     "slug": "h28",
     "number": 28
-  }
+  },
+  "h29": {"title": "Matoš · tri novele", "description": "Camao, Cvijet sa raskršća i Kip domovine leta 188*", "slug": "h29", "number": 29},
+  "h30": {"title": "Šimić · izbor iz poezije", "description": "Slobodni stih, motivi i pjesničke slike", "slug": "h30", "number": 30},
+  "h31": {"title": "Čitanje neknjiževnih tekstova", "description": "Tablice, usporedba izvora i vjerodostojnost", "slug": "h31", "number": 31},
+  "h32": {"title": "Nepoznati književni ulomak", "description": "Pripovjedač, motivi i zaključivanje", "slug": "h32", "number": 32}
 };
 
 for (const chapter of Object.values(CHAPTERS)) {

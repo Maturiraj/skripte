@@ -1,0 +1,66 @@
+// @vitest-environment happy-dom
+import { afterEach, describe, expect, it, vi } from 'vitest'
+import { cleanup, fireEvent, render, screen } from '@testing-library/react'
+import { CHAPTER_LIST } from '@/app/skripte/data/hrv-components/chapters'
+import chapters from '@/app/skripte/data/hrv-components/vjezbe2027.json'
+import Vjezbe from '@/app/skripte/hrv/Vjezbe'
+import { generateStaticParams } from '@/app/skripte/hrv/[chapter]/vjezbe/page'
+
+afterEach(() => {
+  cleanup()
+  vi.unstubAllGlobals()
+  localStorage.clear()
+  history.replaceState(null, '', '/')
+  vi.restoreAllMocks()
+})
+
+function open(slug) {
+  return render(<Vjezbe slug={slug} chapter={chapters[slug]} />)
+}
+
+describe('Hrvatski · vježbe', () => {
+  it('povezuje sva 32 poglavlja i 65 zahtjeva s jedinstvenim vježbama', () => {
+    expect(CHAPTER_LIST.map(c => c.slug)).toEqual(Object.keys(chapters))
+    expect(generateStaticParams().map(p => p.chapter)).toEqual(CHAPTER_LIST.slice(0,28).map(c => c.slug))
+    const ids = new Set()
+    for (const chapter of Object.values(chapters)) {
+      expect(chapter.intro.length).toBeGreaterThan(80)
+      for (const t of chapter.tasks) {
+        if (t.kind === 'Kataloška stavka') expect(t.hint.length).toBeGreaterThan(50)
+        expect(t.q.trim()).toBeTruthy()
+        expect(t.a.trim()).toBeTruthy()
+        if (t.text != null) expect(chapter.texts[t.text]).toBeTruthy()
+        expect(ids.has(t.id)).toBe(false)
+        ids.add(t.id)
+      }
+    }
+    expect(ids.size).toBe(198)
+    expect([...ids].filter(k => /^HRV-\d\d-\d{3}$/.test(k))).toHaveLength(65)
+  })
+
+  it('vraća posljednju vježbu i tekst te razlikuje samoprocjenu i unos', () => {
+    const view=open('h31')
+    fireEvent.change(screen.getByRole('combobox'), {target:{value:'1'}})
+    fireEvent.change(screen.getByRole('textbox'), {target:{value:'Želim pokušati & <provjeriti>'}})
+    fireEvent.click(screen.getByText('Provjeri odgovor'))
+    fireEvent.click(screen.getByText('Svladano'))
+    expect(screen.getByRole('progressbar').value).toBe(1)
+    view.unmount()
+    history.replaceState(null, '', '/')
+    open('h31')
+    expect(screen.getByRole('textbox').value).toBe('Želim pokušati & <provjeriti>')
+    fireEvent.change(screen.getByRole('textbox'), {target:{value:''}})
+    expect(screen.getByRole('progressbar').value).toBe(0)
+    expect(screen.queryByText('Sakrij objašnjenje')).toBeNull()
+  })
+
+  it('otvara pitanje s tablicom prema identifikatoru i radi kad je pohrana blokirana', () => {
+    history.replaceState(null, '', '#HRV-17-012')
+    vi.stubGlobal('localStorage', { getItem: () => null, setItem: () => { throw new Error('kvota') } })
+    open('h31')
+    expect(screen.getByRole('table')).toBeTruthy()
+    fireEvent.change(screen.getByRole('textbox'),{target:{value:'Trećina'}})
+    expect(screen.getByRole('status').textContent).toContain('nije dostupno')
+    expect(screen.getByRole('textbox').value).toBe('Trećina')
+  })
+})

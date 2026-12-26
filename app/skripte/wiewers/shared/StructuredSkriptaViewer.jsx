@@ -318,7 +318,7 @@ function Connections({ items }) {
 }
 
 // ─── ChapterView ──────────────────────────────────────────────────────────────
-function ChapterView({ subject, chapter, module_, allChapters, onBack }) {
+export function ChapterView({ subject, chapter, module_, allChapters, onBack }) {
   const idx = allChapters.findIndex(c => c.slug === chapter.slug)
   const prev = idx > 0 ? allChapters[idx - 1] : null
   const next = idx < allChapters.length - 1 ? allChapters[idx + 1] : null
@@ -327,7 +327,7 @@ function ChapterView({ subject, chapter, module_, allChapters, onBack }) {
     <div style={{ maxWidth: 760, margin: '0 auto', padding: '28px 20px 80px' }}>
       {/* Breadcrumb */}
       <nav style={{ display: 'flex', alignItems: 'center', gap: 6, fontSize: 12, color: 'var(--muted)', marginBottom: 24, flexWrap: 'wrap' }}>
-        <button type="button" onClick={onBack} style={{ background: 'none', border: 'none', color: 'var(--muted)', cursor: 'pointer', fontSize: 12, padding: 0 }}>← {module_.title}</button>
+        <button type="button" onClick={onBack || (() => window.location.assign("/skripte?sub=kem"))} style={{ background: 'none', border: 'none', color: 'var(--muted)', cursor: 'pointer', fontSize: 12, padding: 0 }}>← {module_.title}</button>
       </nav>
 
       {/* Hero */}

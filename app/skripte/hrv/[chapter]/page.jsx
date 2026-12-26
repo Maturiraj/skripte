@@ -7,14 +7,8 @@ import { notFound } from 'next/navigation';
 import { CHAPTERS } from '@/app/skripte/data/hrv-components/chapters';
 import ChapterClient from './ChapterClient';
 
-// Force static rendering — pages are pre-generated from generateStaticParams.
-// Prevents Turbopack dev-mode streaming SSR from injecting a "\n" placeholder
-// in <Next.MetadataOutlet> that causes a hydration mismatch with <Suspense>.
-export const dynamic = 'force-static';
-
-export async function generateStaticParams() {
-  return Object.keys(CHAPTERS).map((slug) => ({ chapter: slug }));
-}
+import { signedIn, Register } from '../../access'
+import FirstChapter from '../../data/hrv-components/poglavlje01'
 
 export async function generateMetadata({ params }) {
   // In current Next.js, params is a Promise and must be awaited before access.
@@ -41,6 +35,11 @@ export default async function HrvatskiChapterPage({ params }) {
 
   if (!ch) notFound();
 
-  // Lazy učitavanje samo traženog poglavlja (split-point u ChapterClient).
-  return <ChapterClient slug={slug} />;
+  if (await signedIn()) return <ChapterClient slug={slug} />
+  const prompt = <Register path={'/skripte/hrv/' + slug} />
+  if (slug === 'h01') return <><FirstChapter />{prompt}</>
+  return <main style={{maxWidth:720, margin:'48px auto', padding:20}}>
+    <a href="/skripte/hrv">← Hrvatski jezik</a>
+    <h1>{ch.title}</h1><p>{ch.description}</p>{prompt}
+  </main>
 }

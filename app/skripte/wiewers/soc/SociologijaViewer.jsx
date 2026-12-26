@@ -6,8 +6,8 @@ const COLOR = '#e9b446'
 const COLOR_DIM = 'rgba(233,180,70,.10)'
 const COLOR_BORDER = 'rgba(233,180,70,.25)'
 
-export default function SociologijaViewer({ subject, onBack }) {
-  const [selectedChapterId, setSelectedChapterId] = useState(null)
+export default function SociologijaViewer({ subject, onBack, level, chapter }) {
+  const [selectedChapterId, setSelectedChapterId] = useState(chapter || null)
 
   const razina = SOC_RAZINA
   const chapterHtml = selectedChapterId ? razina?.chapters?.[selectedChapterId] : null

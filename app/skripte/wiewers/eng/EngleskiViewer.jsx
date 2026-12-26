@@ -125,9 +125,9 @@ function RazinaSelect({ subject, onSelectRazina, onBack }) {
 
 // ─── Main export ──────────────────────────────────────────────────────────────
 
-export default function EngleskiViewer({ subject, onBack }) {
-  const [selectedRazina, setSelectedRazina] = useState(null)
-  const [selectedChapterId, setSelectedChapterId] = useState(null)
+export default function EngleskiViewer({ subject, onBack, level, chapter }) {
+  const [selectedRazina, setSelectedRazina] = useState(level || null)
+  const [selectedChapterId, setSelectedChapterId] = useState(chapter || null)
   const router = useRouter()
   const { isPaid } = useAuth()
 

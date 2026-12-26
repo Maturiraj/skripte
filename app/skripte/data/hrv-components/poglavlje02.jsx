@@ -15,6 +15,7 @@ import { useState, useEffect } from 'react';
 import { createPortal } from 'react-dom';
 import ChapterWrapper from './ChapterWrapper';
 import { SHARED_LIT_CSS } from './shared-lit-styles';
+import { DIAG_FEEDBACK_HTML, DIAG_FEEDBACK_SCRIPT } from './hrvDijagnostikaObrazlozenja';
 import {
   TimelinePismenost, AuthorCardDante, SVGDanteStruktura,
   AccordionKantike, DanteVsHomer, AuthorCardPretece,
@@ -289,11 +290,12 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
           <div class="diag-prog-bar"><div class="diag-prog-fill" id="diag-fill"></div></div>
           <div class="diag-prog-txt">Pitanje <span id="diag-cur">1</span> od 5</div>
         </div>
-        <div class="diag-q" id="diag-q"></div>
+        <div class="diag-q" id="diag-q" tabindex="-1"></div>
         <div class="diag-opts" id="diag-opts"></div>
         <div class="diag-skip-row">
-          <button type="button" class="diag-skip-q" onclick="diagAnswer(null)">Ne znam — sljedeće</button>
+          <button type="button" class="diag-skip-q" id="diag-skip-answer" onclick="diagAnswer(null)">Ne znam</button>
         </div>
+${DIAG_FEEDBACK_HTML}
       </div>
 
       <!-- Stanje 3: Rezultat -->
@@ -302,7 +304,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
           <div class="diag-res-num"><span id="diag-correct">0</span>/5</div>
           <div class="diag-res-lbl">točnih</div>
         </div>
-        <div class="diag-res-msg" id="diag-msg"></div>
+        <div class="diag-res-msg" id="diag-msg" tabindex="-1"></div>
         <div class="diag-res-rec" id="diag-rec"></div>
         <div class="diag-actions">
           <button type="button" class="diag-btn diag-btn-primary" onclick="diagDismiss()">✅ Razumijem — počinjem učiti</button>
@@ -2463,7 +2465,8 @@ var DIAG_QUESTIONS = [
     q: "Kada je nastala Bašćanska ploča?",
     opts: ["~900. godine", "~1100. godine", "~1300. godine", "~1500. godine"],
     correct: 1,
-    topic: "Bašćanska ploča — datacija"
+    topic: "Bašćanska ploča — datacija",
+    exp: "Oko 1100. približna je datacija natpisa. U tekstu se spominje darovnica kralja Zvonimira, a vrijeme zapisivanja natpisa razlikujemo od vremena darivanja."
   },
   {
     q: "Kojim je pismom pisana Bašćanska ploča?",
@@ -2474,7 +2477,8 @@ var DIAG_QUESTIONS = [
       "Grčkim alfabetom"
     ],
     correct: 2,
-    topic: "Glagoljica — prijelazni tip"
+    topic: "Glagoljica — prijelazni tip",
+    exp: "Slova na Bašćanskoj ploči svjedoče o prijelazu između oble i uglate glagoljice. Taj prijelazni oblik pisma pomaže pri određivanju vremena nastanka natpisa."
   },
   {
     q: 'Zašto se Bašćanska ploča naziva „krsnim listom hrvatske kulture”?',
@@ -2485,13 +2489,15 @@ var DIAG_QUESTIONS = [
       'Jer su je potpisali hrvatski biskupi'
     ],
     correct: 1,
-    topic: 'Značaj Bašćanske ploče'
+    topic: 'Značaj Bašćanske ploče',
+    exp: "Bašćanska ploča u glagoljičnom natpisu čuva hrvatsko ime uz Zvonimirovu kraljevsku titulu. Zbog te rane pisane potvrde dobila je simboličan naziv krsni list hrvatske kulture."
   },
   {
     q: "Tko je napisao Božanstvenu komediju?",
     opts: ["Petrarca", "Boccaccio", "Dante Alighieri", "Cervantes"],
     correct: 2,
-    topic: "Dante — autor"
+    topic: "Dante — autor",
+    exp: "Dante Alighieri napisao je pjesničko djelo o putovanju kroz Pakao, Čistilište i Raj. U njemu je Dante ujedno putnik koji pripovijeda o onome što je prošao."
   },
   {
     q: "Što je viteški roman?",
@@ -2502,7 +2508,8 @@ var DIAG_QUESTIONS = [
       "Pravni zapis srednjovjekovnih zakona"
     ],
     correct: 1,
-    topic: "Viteški roman"
+    topic: "Viteški roman",
+    exp: "Viteški roman u središte stavlja pothvat pojedinoga viteza i njegov odnos prema dvorskim idealima. U Lancelotu viteška pustolovina isprepletena je s ljubavlju prema kraljici Guineveri."
   }
 ];
 
@@ -2544,63 +2551,7 @@ function diagRestart(){
   diagStart();
 }
 
-function diagRender(){
-  var q = DIAG_QUESTIONS[diagState.idx];
-  if(!q) return diagFinish();
-  var qEl = document.getElementById('diag-q');
-  var optsEl = document.getElementById('diag-opts');
-  var curEl = document.getElementById('diag-cur');
-  var fillEl = document.getElementById('diag-fill');
-  if(qEl) qEl.textContent = q.q;
-  if(curEl) curEl.textContent = (diagState.idx + 1);
-  if(fillEl) fillEl.style.width = (((diagState.idx + 1) / DIAG_QUESTIONS.length) * 100) + '%';
-  if(optsEl){
-    optsEl.innerHTML = '';
-    q.opts.forEach(function(opt, i){
-      var btn = document.createElement('button');
-      btn.type = 'button';
-      btn.className = 'diag-opt';
-      btn.textContent = opt;
-      btn.onclick = function(){ diagAnswer(i) };
-      optsEl.appendChild(btn);
-    });
-  }
-}
-
-function diagAnswer(answerIdx){
-  var q = DIAG_QUESTIONS[diagState.idx];
-  var isCorrect = (answerIdx === q.correct);
-  diagState.answered.push({
-    topic: q.topic,
-    correct: isCorrect,
-    skipped: (answerIdx === null)
-  });
-  if(isCorrect) diagState.correct++;
-
-  // Visual feedback
-  var optsEl = document.getElementById('diag-opts');
-  if(optsEl && answerIdx !== null){
-    var buttons = optsEl.querySelectorAll('.diag-opt');
-    buttons.forEach(function(b, i){
-      b.disabled = true;
-      if(i === q.correct) b.classList.add('diag-correct');
-      else if(i === answerIdx) b.classList.add('diag-wrong');
-    });
-    if(isCorrect) soundOk(); else soundNg();
-    // 1.2s delay pa sljedeće
-    setTimeout(function(){
-      diagState.idx++;
-      diagRender();
-      if(diagState.idx >= DIAG_QUESTIONS.length) diagFinish();
-    }, 1200);
-  } else {
-    // Skipped — odmah sljedeće
-    diagState.idx++;
-    if(diagState.idx >= DIAG_QUESTIONS.length) diagFinish();
-    else diagRender();
-  }
-}
-
+${DIAG_FEEDBACK_SCRIPT}
 function diagFinish(){
   var n = diagState.correct;
   var msgEl = document.getElementById('diag-msg');

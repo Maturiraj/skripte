@@ -13,6 +13,7 @@
 
 import ChapterWrapper from './ChapterWrapper';
 import { SHARED_LIT_CSS } from './shared-lit-styles';
+import { DIAG_FEEDBACK_HTML, DIAG_FEEDBACK_SCRIPT } from './hrvDijagnostikaObrazlozenja';
 import { useState, useEffect } from 'react';
 import CitatnikH03 from './H03_CitatnikTab';
 import H03PojmovnikTab from './H03_PojmovnikTab';
@@ -291,11 +292,12 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
           <div class="diag-prog-bar"><div class="diag-prog-fill" id="diag-fill"></div></div>
           <div class="diag-prog-txt">Pitanje <span id="diag-cur">1</span> od 5</div>
         </div>
-        <div class="diag-q" id="diag-q"></div>
+        <div class="diag-q" id="diag-q" tabindex="-1"></div>
         <div class="diag-opts" id="diag-opts"></div>
         <div class="diag-skip-row">
-          <button type="button" class="diag-skip-q" onclick="diagAnswer(null)">Ne znam — sljedeće</button>
+          <button type="button" class="diag-skip-q" id="diag-skip-answer" onclick="diagAnswer(null)">Ne znam</button>
         </div>
+${DIAG_FEEDBACK_HTML}
       </div>
 
       <!-- Stanje 3: Rezultat -->
@@ -304,7 +306,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
           <div class="diag-res-num"><span id="diag-correct">0</span>/5</div>
           <div class="diag-res-lbl">točnih</div>
         </div>
-        <div class="diag-res-msg" id="diag-msg"></div>
+        <div class="diag-res-msg" id="diag-msg" tabindex="-1"></div>
         <div class="diag-res-rec" id="diag-rec"></div>
         <div class="diag-actions">
           <button type="button" class="diag-btn diag-btn-primary" onclick="diagDismiss()">✅ Razumijem — počinjem učiti</button>
@@ -2853,7 +2855,8 @@ var DIAG_QUESTIONS = [
     q: "Tko je autor tragedije Hamlet?",
     opts: ["Christopher Marlowe", "William Shakespeare", "Miguel de Cervantes", "Thomas Kyd"],
     correct: 1,
-    topic: "Shakespeare — Hamlet"
+    topic: "Shakespeare — Hamlet",
+    exp: "Hamleta je napisao William Shakespeare. Thomas Kyd također je pisao osvetničku tragediju, pa sličnost žanra može objasniti zašto se njegovo ime nudi kao odgovor."
   },
   {
     q: "Gdje se odvija radnja tragedije Hamlet?",
@@ -2864,7 +2867,8 @@ var DIAG_QUESTIONS = [
       "U Veneciji"
     ],
     correct: 1,
-    topic: "Hamlet — mjesto radnje"
+    topic: "Hamlet — mjesto radnje",
+    exp: "Radnja je smještena na danski kraljevski dvor u Elsinoru. Već u prvom prizoru stražari pred dvorcem susreću duha pokojnog kralja."
   },
   {
     q: "Tko je ubio Hamletovog oca?",
@@ -2875,7 +2879,8 @@ var DIAG_QUESTIONS = [
       "Polonije, kraljev komornik"
     ],
     correct: 1,
-    topic: "Hamlet — radnja"
+    topic: "Hamlet — radnja",
+    exp: "Duh u prvom činu govori Hamletu da ga je Klaudije otrovao dok je spavao. U trećem činu Klaudije u osami priznaje da je ubio brata."
   },
   {
     q: 'Što je „revenge tragedy”?',
@@ -2886,7 +2891,8 @@ var DIAG_QUESTIONS = [
       "Politička satira na dvoru Elizabete I."
     ],
     correct: 1,
-    topic: "Revenge tragedy"
+    topic: "Revenge tragedy",
+    exp: "U osvetničkoj tragediji radnju pokreće zahtjev da se osveti počinjeno zlodjelo. U Hamletu taj zahtjev dolazi od duha ubijenog kralja i stavlja sina pred pitanje kako postupiti."
   },
   {
     q: "Što je blank verse?",
@@ -2897,7 +2903,8 @@ var DIAG_QUESTIONS = [
       "Stih s prekinutim krajem"
     ],
     correct: 1,
-    topic: "Blank verse"
+    topic: "Blank verse",
+    exp: "Blank verse ima metrički obrazac jampskoga pentametra, približno pet parova nenaglašenoga i naglašenoga sloga. Od slobodnoga stiha razlikuje ga metrička osnova, a od rimovanoga pentametra izostanak rime."
   }
 ];
 
@@ -2939,63 +2946,7 @@ function diagRestart(){
   diagStart();
 }
 
-function diagRender(){
-  var q = DIAG_QUESTIONS[diagState.idx];
-  if(!q) return diagFinish();
-  var qEl = document.getElementById('diag-q');
-  var optsEl = document.getElementById('diag-opts');
-  var curEl = document.getElementById('diag-cur');
-  var fillEl = document.getElementById('diag-fill');
-  if(qEl) qEl.textContent = q.q;
-  if(curEl) curEl.textContent = (diagState.idx + 1);
-  if(fillEl) fillEl.style.width = (((diagState.idx + 1) / DIAG_QUESTIONS.length) * 100) + '%';
-  if(optsEl){
-    optsEl.innerHTML = '';
-    q.opts.forEach(function(opt, i){
-      var btn = document.createElement('button');
-      btn.type = 'button';
-      btn.className = 'diag-opt';
-      btn.textContent = opt;
-      btn.onclick = function(){ diagAnswer(i) };
-      optsEl.appendChild(btn);
-    });
-  }
-}
-
-function diagAnswer(answerIdx){
-  var q = DIAG_QUESTIONS[diagState.idx];
-  var isCorrect = (answerIdx === q.correct);
-  diagState.answered.push({
-    topic: q.topic,
-    correct: isCorrect,
-    skipped: (answerIdx === null)
-  });
-  if(isCorrect) diagState.correct++;
-
-  // Visual feedback
-  var optsEl = document.getElementById('diag-opts');
-  if(optsEl && answerIdx !== null){
-    var buttons = optsEl.querySelectorAll('.diag-opt');
-    buttons.forEach(function(b, i){
-      b.disabled = true;
-      if(i === q.correct) b.classList.add('diag-correct');
-      else if(i === answerIdx) b.classList.add('diag-wrong');
-    });
-    if(isCorrect) soundOk(); else soundNg();
-    // 1.2s delay pa sljedeće
-    setTimeout(function(){
-      diagState.idx++;
-      diagRender();
-      if(diagState.idx >= DIAG_QUESTIONS.length) diagFinish();
-    }, 1200);
-  } else {
-    // Skipped — odmah sljedeće
-    diagState.idx++;
-    if(diagState.idx >= DIAG_QUESTIONS.length) diagFinish();
-    else diagRender();
-  }
-}
-
+${DIAG_FEEDBACK_SCRIPT}
 function diagFinish(){
   var n = diagState.correct;
   var msgEl = document.getElementById('diag-msg');

@@ -321,7 +321,7 @@ export const figStGraf = {
 
 export const figVertikalniHitac = {
   svg: svg(360, 190, '<path d="M30,170 H330"/>' + '<circle cx="90" cy="155" r="10"/><circle cx="180" cy="35" r="10"/><circle cx="270" cy="95" r="10"/>' +
-    arrow(90, 143, 90, 80, A) + text(90, 70, 'v₀', A) + text(180, 68, 'v = 0') + arrow(270, 107, 270, 150, B) + text(302, 135, 'v', B) +
+    arrow(90, 143, 90, 80, A) + text(90, 70, 'v₀', A) + text(180, 68, 'v = 0') + arrow(270, 107, 270, 150, B) + text(286, 135, 'v', B) +
     arrow(330, 45, 330, 90, R) + text(316, 70, 'g', R) + text(90, 186, 'uspon') + text(180, 20, 'vrh') + text(270, 186, 'pad')),
   alt: 'Vertikalni hitac uvis u tri položaja: pri usponu brzina je usmjerena gore i smanjuje se, u vrhu je nula, a pri padu je usmjerena dolje i raste. Ubrzanje g cijelo je vrijeme prema dolje.',
   caption: 'Ubrzanje je i u vrhu jednako g, iako je brzina tada nula.',
@@ -338,7 +338,7 @@ export const figDrugiZakon = {
 export const figTrenje = {
   svg: svg(360, 180, '<path d="M20,130 H340"/><rect x="140" y="80" width="80" height="50"/>' +
     arrow(220, 105, 315, 105, A) + text(285, 96, 'vuča F', A) + arrow(140, 126, 65, 126, R) + text(78, 116, 'trenje', R) +
-    arrow(180, 80, 180, 22, B) + text(198, 34, 'N', B) + arrow(180, 130, 180, 172, B) + text(204, 168, 'mg', B)),
+    arrow(180, 80, 180, 22, B) + text(198, 34, 'N', B) + arrow(180, 105, 180, 163, B) + text(204, 160, 'mg', B)),
   alt: 'Blok na vodoravnoj podlozi: vuča F udesno, trenje ulijevo, normalna sila N gore i težina mg dolje.',
   caption: 'Na vodoravnoj podlozi bez drugih okomitih sila N = mg, a trenje klizanja je μN, suprotno smjeru klizanja.',
 }

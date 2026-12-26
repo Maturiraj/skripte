@@ -1106,9 +1106,9 @@ const _bodyHTML = `<div class="shell">
   <div class="combo-task">U trokutu ABC: a=7, b=5, kut C=60°. Nađi stranicu c (kosinusov poučak) i površinu trokuta.</div>
   <div class="combo-steps">
     <div class="combo-step"><div class="combo-n">1</div><div class="combo-txt">c²=a²+b²−2ab·cosC=49+25−2·7·5·(<span class="frac"><span class="num">1</span><span class="den">2</span></span>)=74−35=39 → c=√39</div></div>
-    <div class="combo-step"><div class="combo-n">2</div><div class="combo-txt">P=(<span class="frac"><span class="num">1</span><span class="den">2</span></span>)·a·b·sinC=(<span class="frac"><span class="num">1</span><span class="den">2</span></span>)·7·5·(<span class="frac"><span class="num">√3</span><span class="den">2</span></span>)=35√<span class="frac"><span class="num">3</span><span class="den">4</span></span>≈15.16</div></div>
+    <div class="combo-step"><div class="combo-n">2</div><div class="combo-txt">P=(<span class="frac"><span class="num">1</span><span class="den">2</span></span>)·a·b·sinC=(<span class="frac"><span class="num">1</span><span class="den">2</span></span>)·7·5·(<span class="frac"><span class="num">√3</span><span class="den">2</span></span>)=35<span class="frac"><span class="num">√3</span><span class="den">4</span></span>≈15.16</div></div>
     <div class="combo-step"><div class="combo-n">3</div><div class="combo-txt">Sinusov poučak provjera: a/sinA=c/sinC → sinA=a·sinC/c=7·(<span class="frac"><span class="num">√3</span><span class="den">2</span></span>)/√39=7√3/(2√39)</div></div>
-  </div><div class="combo-ans">c=√39≈6.24 · P=35√<span class="frac"><span class="num">3</span><span class="den">4</span></span>≈15.16</div>
+  </div><div class="combo-ans">c=√39≈6.24 · P=35<span class="frac"><span class="num">√3</span><span class="den">4</span></span>≈15.16</div>
 </div></div>
 
 <!-- DRILL -->
@@ -1130,7 +1130,7 @@ const _bodyHTML = `<div class="shell">
     <div class="ncvvo-real-q">Pravilna 4-bridna piramida: baza 4×4, bočni brid b=√17. Nađi V.</div>
     <div class="ncvvo-real-stat">Najčešća greška: <strong>ne nađu visinu — zbrku bridni brid s visinom</strong></div>
     <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
-    <div class="ncvvo-real-ans">Polovina dijagonale baze=√(2²+2²)=2√2. h=√(b²−(a√<span class="frac"><span class="num">2</span><span class="den">2</span></span>)²)=√(17−8)=3<br>V=(<span class="frac"><span class="num">1</span><span class="den">3</span></span>)·16·3=<strong>16</strong></div>
+    <div class="ncvvo-real-ans">Polovina dijagonale baze=√(2²+2²)=2√2. h=√(b²−(a<span class="frac"><span class="num">√2</span><span class="den">2</span></span>)²)=√(17−8)=3<br>V=(<span class="frac"><span class="num">1</span><span class="den">3</span></span>)·16·3=<strong>16</strong></div>
   </div>
   <div class="ncvvo-real-item">
     <div class="ncvvo-real-meta"><span class="ncvvo-real-year">A razina · tipično</span>Valjak/stožac · ~45% netočnih<span class="ncvvo-live-stat neutral" id="nlive-val">valjak</span></div>
@@ -1144,7 +1144,7 @@ const _bodyHTML = `<div class="shell">
     <div class="ncvvo-real-q">Kvadar a=2, b=3, c=6. Nađi prostornu dijagonalu i kut s plohom c.</div>
     <div class="ncvvo-real-stat">Najčešća greška: <strong>računaju d=√(a+b+c) umjesto √(a²+b²+c²)</strong></div>
     <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
-    <div class="ncvvo-real-ans">d=√(4+9+36)=√49=7. Dijagonala plohe ab=√13. cosα=√<span class="frac"><span class="num">13</span><span class="den">7</span></span>, α≈59.0°</div>
+    <div class="ncvvo-real-ans">d=√(4+9+36)=√49=7. Dijagonala plohe ab=√13. cosα=<span class="frac"><span class="num">√13</span><span class="den">7</span></span>, α≈59.0°</div>
   </div>
   <div class="ncvvo-real-item">
     <div class="ncvvo-real-meta"><span class="ncvvo-real-year">A razina · tipično</span>Sfera · ~35% netočnih<span class="ncvvo-live-stat neutral" id="nlive-sfe">sfera</span></div>

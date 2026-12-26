@@ -1,4 +1,5 @@
 'use client'
+import { getPrice, PLANS } from '@/lib/billing/plans'
 
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { useRouter } from 'next/navigation'
@@ -1190,7 +1191,7 @@ const PRICING_TIERS = [
   },
   {
     id: 'standard', name: '⭐ Standard', tagline: 'Vježbanje + alati za roditelje',
-    price: '9,99€', per: '/mj', color: '#ff6b2b', colorRgb: '255,107,43',
+    price: `${getPrice('starter').perMonth} €`, per: '/mj', color: '#ff6b2b', colorRgb: '255,107,43',
     ctaText: 'Pretplati se na Standard', ctaFill: true,
     features: [
       { ok:true,  icon:'✅', t:'Sve iz Free' },
@@ -1207,7 +1208,7 @@ const PRICING_TIERS = [
   },
   {
     id: 'pro', name: '💎 Pro', tagline: 'AI personalizacija — kao osobni tutor',
-    price: '19,99€', per: '/mj', color: '#4b7bff', colorRgb: '75,123,255',
+    price: `${getPrice('pro').perMonth} €`, per: '/mj', color: '#4b7bff', colorRgb: '75,123,255',
     recommended: true, ctaText: 'Pretplati se na Pro', ctaFill: true,
     features: [
       { ok:true, icon:'✅', t:'Sve iz Standard' },
@@ -1287,7 +1288,7 @@ function PricingPanel() {
           <span className="sparkle-dot std-3" aria-hidden="true">✦</span>
           <div className="pricing-card-name" style={{ color:'#ff6b2b' }}>⭐ Standard</div>
           <div className="pricing-card-tagline">Vježbanje + alati za roditelje</div>
-          <div className="pricing-card-price">9,99€<span className="pricing-card-per">/mj</span></div>
+          <div className="pricing-card-price">{getPrice('starter').perMonth} €<span className="pricing-card-per">/mj</span></div>
           <button type="button" className="pricing-card-cta" onClick={() => handlePricingCheckout('standard')}
             style={{ background:'#ff6b2b', color:'#1a0a00', border:'none' }}>
             Pretplati se na Standard
@@ -1316,7 +1317,7 @@ function PricingPanel() {
           <div className="pricing-recommended" style={{ background:'#4b7bff' }}>Najpopularniji</div>
           <div className="pricing-card-name" style={{ color:'#4b7bff' }}>💎 Pro</div>
           <div className="pricing-card-tagline">AI personalizacija — kao osobni tutor</div>
-          <div className="pricing-card-price">19,99€<span className="pricing-card-per">/mj</span></div>
+          <div className="pricing-card-price">{getPrice('pro').perMonth} €<span className="pricing-card-per">/mj</span></div>
           <button type="button" className="pricing-card-cta" onClick={() => handlePricingCheckout('pro')}
             style={{ background:'#4b7bff', color:'#fff', border:'none' }}>
             Pretplati se na Pro
@@ -1346,8 +1347,8 @@ function PricingPanel() {
               <tr>
                 <th>Feature</th>
                 <th className="tier-col" style={{ color:'#4aad72' }}>🆓 Free</th>
-                <th className="tier-col" style={{ color:'#ff6b2b' }}>⭐ Standard<br /><span style={{ fontSize:'11px', color:'var(--text-muted)', fontWeight:400 }}>9,99€/mj</span></th>
-                <th className="tier-col" style={{ color:'#4b7bff' }}>💎 Pro<br /><span style={{ fontSize:'11px', color:'var(--text-muted)', fontWeight:400 }}>19,99€/mj</span></th>
+                <th className="tier-col" style={{ color:'#ff6b2b' }}>⭐ Standard<br /><span style={{ fontSize:'11px', color:'var(--text-muted)', fontWeight:400 }}>{PLANS.starter.priceLabel}</span></th>
+                <th className="tier-col" style={{ color:'#4b7bff' }}>💎 Pro<br /><span style={{ fontSize:'11px', color:'var(--text-muted)', fontWeight:400 }}>{PLANS.pro.priceLabel}</span></th>
               </tr>
             </thead>
             <tbody>

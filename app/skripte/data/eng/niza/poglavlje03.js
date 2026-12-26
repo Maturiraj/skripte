@@ -1,6 +1,7 @@
 // Maturiraj.hr — Engleski niža razina · Poglavlje 3
 // Auto-generated JS modul — sadržaj identičan originalnom HTML fajlu
 "use client";
+import { getPrice } from '@/lib/billing/plans'
 import { createElement, useEffect, useRef } from "react";
 import { pokreniSkriptu } from "../pokreniSkriptu";
 
@@ -1474,7 +1475,7 @@ const CH03_BODY = `<div class="shell">
   <div class="pg-disc-stats">
     <div class="pg-disc-stat"><span class="pg-disc-stat-n">35+</span><span class="pg-disc-stat-l">ispita ENJ niža</span></div>
     <div class="pg-disc-stat"><span class="pg-disc-stat-n">2010</span><span class="pg-disc-stat-l">–2026 NCVVO</span></div>
-    <div class="pg-disc-stat"><span class="pg-disc-stat-n">9,99&#8364;</span><span class="pg-disc-stat-l">/mj</span></div>
+    <div class="pg-disc-stat"><span class="pg-disc-stat-n">${getPrice('starter').perMonth} €</span><span class="pg-disc-stat-l">/mj</span></div>
   </div>
   <button class="pg-disc-cta" onclick="openDiscereModal()">Pokreni simulator &#8594;</button>
 </div>
@@ -1497,12 +1498,12 @@ const CH03_BODY = `<div class="shell">
     <div class="pw-tiers">
       <div class="pw-tier">
         <div class="pw-tier-lbl">Standard</div>
-        <div class="pw-tier-price">9,99&#8364;<span class="per"> /mj</span></div>
+        <div class="pw-tier-price">${getPrice('starter').perMonth} €<span class="per"> /mj</span></div>
         <div class="pw-tier-feat">&#8226; Svi Discere simulatori<br>&#8226; Sva gradiva<br>&#8226; AI: 30 msg/dan</div>
       </div>
       <div class="pw-tier featured">
         <div class="pw-tier-lbl">Pro</div>
-        <div class="pw-tier-price">19,99&#8364;<span class="per"> /mj</span></div>
+        <div class="pw-tier-price">${getPrice('pro').perMonth} €<span class="per"> /mj</span></div>
         <div class="pw-tier-feat">&#8226; Sve iz Standard<br>&#8226; AI: 200 msg/dan<br>&#8226; AI plan učenja<br>&#8226; Prijemni priprema</div>
       </div>
     </div>
@@ -1517,8 +1518,8 @@ const CH03_BODY = `<div class="shell">
     <div class="pw-title">&#127919; Discere <span style="background:linear-gradient(135deg,#9BF73A,#4ADE80);-webkit-background-clip:text;-webkit-text-fill-color:transparent">Simulator</span></div>
     <div class="pw-sub">Simuliraj pravi ENJ niža ispit uz NCVVO arhivu zadataka. Dostupno uz Standard plan.</div>
     <div class="pw-tiers">
-      <div class="pw-tier featured"><div class="pw-tier-lbl">Standard</div><div class="pw-tier-price">9,99&#8364;<span class="per"> /mj</span></div></div>
-      <div class="pw-tier"><div class="pw-tier-lbl">Pro</div><div class="pw-tier-price">19,99&#8364;<span class="per"> /mj</span></div></div>
+      <div class="pw-tier featured"><div class="pw-tier-lbl">Standard</div><div class="pw-tier-price">${getPrice('starter').perMonth} €<span class="per"> /mj</span></div></div>
+      <div class="pw-tier"><div class="pw-tier-lbl">Pro</div><div class="pw-tier-price">${getPrice('pro').perMonth} €<span class="per"> /mj</span></div></div>
     </div>
     <button class="pw-cta disc-btn" onclick="goCheckout()">Otključaj Discere &#8594;</button>
     <div class="pw-note"><strong>7 dana besplatno</strong> &middot; otkaži bilo kada</div>

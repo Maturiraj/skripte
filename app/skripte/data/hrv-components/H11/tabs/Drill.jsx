@@ -1,4 +1,5 @@
 'use client';
+import { PLANS } from '@/lib/billing/plans'
 
 export default function Drill({ userTier = 'free', onUpgrade }) {
   return (
@@ -31,7 +32,7 @@ export default function Drill({ userTier = 'free', onUpgrade }) {
           ))}
         </div>
         <button className="reveal-lock-btn" onClick={onUpgrade}>
-          💎 Otključaj Pro — 19,99€/mj
+          💎 Otključaj Pro — {PLANS.pro.priceLabel}
         </button>
       </div>
     </div>

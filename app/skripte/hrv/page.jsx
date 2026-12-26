@@ -10,6 +10,7 @@
  * Desktop (≥1100px): 2-column s sticky sidebar
  */
 'use client';
+import { getPrice, PLANS } from '@/lib/billing/plans'
 
 import { useState, useEffect, useRef } from 'react';
 import Link from 'next/link';
@@ -325,30 +326,15 @@ function ExitIntentModal({ open, onClose, tier }) {
             <h2 style={{
               fontFamily: 'var(--display)', fontSize: 26, fontWeight: 700,
               color: 'var(--t1)', margin: 0, marginBottom: 12, lineHeight: 1.2,
-            }}>Evo ti popusta od 50%</h2>
+            }}>Odaberi plan za učenje</h2>
             <p style={{
               fontFamily: 'var(--serif)', fontSize: 15, fontStyle: 'italic',
               color: 'var(--t2)', margin: 0, marginBottom: 18, lineHeight: 1.65,
             }}>
-              Prvi mjesec za <span style={{ color: 'var(--gold)', fontWeight: 600, fontStyle: 'normal' }}>9,99 €</span> umjesto 19,99 €. Bez obveze nastavka.
+              Standard {PLANS.starter.priceLabel} · Pro {PLANS.pro.priceLabel}
             </p>
 
-            <div style={{
-              padding: '16px 18px', background: 'var(--sur)',
-              border: '1px solid var(--bd-go)', borderRadius: 10,
-              marginBottom: 18,
-            }}>
-              <div style={{
-                fontFamily: 'var(--mono)', fontSize: 9, fontWeight: 700,
-                color: 'var(--gold)', letterSpacing: 2, marginBottom: 4,
-              }}>KOD ZA POPUST</div>
-              <div style={{
-                fontFamily: 'var(--display)', fontSize: 22, fontWeight: 700,
-                color: 'var(--t1)', letterSpacing: 4,
-              }}>MATURA50</div>
-            </div>
-
-            <Link href="/pricing?promo=MATURA50" style={{
+            <Link href="/pro" style={{
               display: 'block', padding: '14px 20px',
               background: 'linear-gradient(135deg, var(--bronze-d), var(--bronze))',
               borderRadius: 10, color: 'var(--t1)',
@@ -365,7 +351,7 @@ function ExitIntentModal({ open, onClose, tier }) {
                 e.currentTarget.style.transform = 'none';
                 e.currentTarget.style.boxShadow = '0 4px 16px rgba(220,50,47,.3)';
               }}
-            >Iskoristi popust →</Link>
+            >Usporedi planove →</Link>
           </>
         )}
 
@@ -1001,13 +987,13 @@ export default function HrvatskiIndexPage() {
                       borderRadius: 8, fontFamily: 'var(--display)', fontSize: 13,
                       fontWeight: 700, letterSpacing: '.2px',
                       boxShadow: '0 4px 14px rgba(255,107,43,.32)',
-                    }}>⭐ Standard — 9,99€/mj</span>
+                    }}>⭐ Standard — {PLANS.starter.priceLabel}</span>
                     <span style={{
                       padding: '9px 20px', background: '#4b7bff', color: '#fff',
                       borderRadius: 8, fontFamily: 'var(--display)', fontSize: 13,
                       fontWeight: 700, letterSpacing: '.2px',
                       boxShadow: '0 4px 14px rgba(75,123,255,.32)',
-                    }}>💎 Pro — 19,99€/mj</span>
+                    }}>💎 Pro — {PLANS.pro.priceLabel}</span>
                   </div>
                   <div style={{
                     marginTop: 14, fontFamily: 'var(--mono)', fontSize: 9.5,
@@ -1218,7 +1204,7 @@ export default function HrvatskiIndexPage() {
                     <span style={{
                       fontFamily: 'var(--display)', fontSize: 32, fontWeight: 700,
                       color: 'var(--t1)', lineHeight: 1, letterSpacing: '-.5px',
-                    }}>19,99 €</span>
+                    }}>{getPrice('pro').perMonth} €</span>
                     <span style={{
                       fontFamily: 'var(--serif)', fontSize: 13, color: 'var(--t3)',
                       fontStyle: 'italic',
@@ -1292,7 +1278,7 @@ export default function HrvatskiIndexPage() {
                   <span style={{
                     fontFamily: 'var(--display)', fontSize: 22, fontWeight: 700,
                     color: 'var(--t1)', lineHeight: 1,
-                  }}>9,99 €</span>
+                  }}>{getPrice('starter').perMonth} €</span>
                   <span style={{
                     fontFamily: 'var(--serif)', fontSize: 12, color: 'var(--t3)',
                     fontStyle: 'italic',
@@ -1327,23 +1313,15 @@ export default function HrvatskiIndexPage() {
                 <div style={{ marginBottom: 16 }}>
                   <div style={{ display: 'flex', alignItems: 'baseline', gap: 6 }}>
                     <span style={{
-                      fontFamily: 'var(--serif)', fontSize: 14,
-                      color: 'var(--t3)', textDecoration: 'line-through',
-                    }}>+19,99€</span>
-                    <span style={{
                       fontFamily: 'var(--display)', fontSize: 26, fontWeight: 700,
                       color: 'var(--gold)', lineHeight: 1,
-                    }}>+10 €</span>
-                    <span style={{
-                      fontFamily: 'var(--serif)', fontSize: 12, color: 'var(--t3)',
-                      fontStyle: 'italic',
-                    }}>/mj više</span>
+                    }}>{PLANS.pro.priceLabel}</span>
                   </div>
                   <div style={{
                     fontFamily: 'var(--serif)', fontSize: 12, fontStyle: 'italic',
                     color: 'var(--t2)', marginTop: 6, lineHeight: 1.5,
                   }}>
-                    Plaćaš samo razliku od trenutnog plana.
+                    Pro uključuje sve iz Standarda i AI.
                   </div>
                 </div>
 

@@ -10,6 +10,7 @@
  * - SEO via Next.js Metadata API (in page.jsx)
  */
 'use client';
+import { getPrice, PLANS } from '@/lib/billing/plans'
 
 import { useEffect } from 'react';
 import { createRoot } from 'react-dom/client';
@@ -1796,7 +1797,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
         <div class="pro-gate-fade"></div>
         <div class="pro-gate-cta">
           <div class="pro-gate-label">9 <b>pair matching</b> vježbi — djelo → autor · pojam → epoha · stil → autor</div>
-          <a class="pro-gate-btn" href="/pricing?ctx=drill_matching_h07">Otključaj — 9,99€/mj</a>
+          <a class="pro-gate-btn" href="/pricing?ctx=drill_matching_h07">Otključaj — ${PLANS.starter.priceLabel}</a>
           <div class="pro-gate-meta">Otkaži bilo kad · Free trial 7 dana</div>
         </div>
       </div>
@@ -1932,7 +1933,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
         <div class="pro-gate-fade"></div>
         <div class="pro-gate-cta">
           <div class="pro-gate-label"><b>Checkpoint tracking</b> kroz sva 28+22 poglavlja · napredak se sprema · graf spremnosti za maturu</div>
-          <a class="pro-gate-btn" href="/pricing?ctx=checkpoint_h07">Otključaj — 9,99€/mj</a>
+          <a class="pro-gate-btn" href="/pricing?ctx=checkpoint_h07">Otključaj — ${PLANS.starter.priceLabel}</a>
           <div class="pro-gate-meta">Otkaži bilo kad · Free trial 7 dana</div>
         </div>
       </div>
@@ -1955,7 +1956,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
       <div class="upsell" style="margin-top:24px;text-align:left" data-upsell-ctx="checkpoint_finale" data-upsell-target="discere" data-upsell-id="cp_discere">
         <div class="upsell-ico wordmark">Discere</div>
         <div class="upsell-body">
-          <div class="upsell-title">Simulator mature <span class="upsell-badge standard">STANDARD</span> <span class="upsell-badge" style="color:var(--t3);border-color:var(--bdm);background:transparent;font-size:8px">9,99 €/mj · uklj. u PRO</span></div>
+          <div class="upsell-title">Simulator mature <span class="upsell-badge standard">STANDARD</span> <span class="upsell-badge" style="color:var(--t3);border-color:var(--bdm);background:transparent;font-size:8px">${PLANS.starter.priceLabel} · uklj. u PRO</span></div>
           <div class="upsell-desc"><strong>Završio si H07 — sada testiraj u stvarnim uvjetima.</strong> Dostojevski, Zločin i kazna, teorija nadčovjeka, realizam kao epoha, psihološki realizam — ponovi te pojmove za čitanje i teoriju književnosti. <em>Zločin i kazna = obvezatno čitanje 2027.</em> Riješi simulaciju s timerom i automatskim ocjenjivanjem.</div>
         </div>
         <a href="/discere?subject=hrvatski&topic=dostojevski&ctx=h07_checkpoint" class="upsell-cta" onclick="track('upsell_click',{ctx:'checkpoint_finale',target:'discere'},'conversion')">Isprobaj →</a>
@@ -3753,7 +3754,7 @@ function fcShowPaywall(){
              '<div class="drill-paywall-ico">🔓</div>' +
              '<div class="drill-paywall-title">15 više kartica + Matching + Spaced repetition</div>' +
              '<div class="drill-paywall-sub">Drill je aktivno učenje — 4× efikasnije od pasivnog čitanja. Svih 20 kartica + 9 pair matchingov.</div>' +
-             '<a class="pro-gate-btn" href="/pricing?ctx=drill_flashcards_' + chapter + '">Otključaj — 9,99€/mj</a>' +
+             '<a class="pro-gate-btn" href="/pricing?ctx=drill_flashcards_' + chapter + '">Otključaj — ${PLANS.starter.priceLabel}</a>' +
              '<div class="pro-gate-meta">Otkaži bilo kad · Free trial 7 dana</div>' +
              '</div>';
   wrap.insertAdjacentHTML('afterend', html);
@@ -3775,7 +3776,7 @@ function qzShowPaywall(){
   app.innerHTML = '<div class="qz-paywall"><div class="qz-paywall-ico">🎯</div>' +
     '<div class="qz-paywall-label">Odgovorio si ' + qzState.score + ' / ' + QZ_FREE_LIMIT + ' pitanja u free verziji</div>' +
     '<div class="qz-paywall-sub">Standard tier otključava svih <b>20 pitanja</b> + <b>score tracking</b> + <b>wrong answers review</b>.</div>' +
-    '<a class="pro-gate-btn" href="/pricing?ctx=quiz_full_' + chapter + '">Otključaj kviz — 9,99€/mj</a>' +
+    '<a class="pro-gate-btn" href="/pricing?ctx=quiz_full_' + chapter + '">Otključaj kviz — ${PLANS.starter.priceLabel}</a>' +
     '<div class="pro-gate-meta">Otkaži bilo kad · Free trial 7 dana</div></div>';
   if(typeof track === 'function'){
     track('paywall_impression', {feature:'quiz-full', chapter:chapter, at_q:qzState.idx}, 'conversion');
@@ -4347,7 +4348,7 @@ function qzResult(){
         </div>
         <div class="reveal-lock-cta">
           <a href="/cijene?ctx=quiz_reveal&band=\${scoreBand}" class="reveal-lock-btn" onclick="track('upsell_click',{ctx:'quiz_reveal',band:'\${scoreBand}',target:'pricing'},'conversion')">
-            Otključaj sve — 19,99 €/mj
+            Otključaj sve — ${PLANS.pro.priceLabel}
           </a>
           <div class="reveal-lock-sub">Otkaži bilo kada · Bez obveze</div>
         </div>
@@ -4982,7 +4983,7 @@ document.addEventListener('DOMContentLoaded',function(){
           <div class="mt-paywall-tier mt-paywall-tier-standard \${requiredTier === 'standard' ? 'mt-paywall-tier-recommended' : ''}">
             \${requiredTier === 'standard' ? '<div class="mt-paywall-badge">Preporučeno</div>' : ''}
             <div class="mt-paywall-tier-name">⭐ Standard</div>
-            <div class="mt-paywall-tier-price">9,99€<span>/mj</span></div>
+            <div class="mt-paywall-tier-price">${getPrice('starter').perMonth} €<span>/mj</span></div>
             <ul class="mt-paywall-tier-features">
               <li>✅ Cijela teorija + kvizovi</li>
               <li>✅ Svi Discere simulatori (70 ispita)</li>
@@ -5001,7 +5002,7 @@ document.addEventListener('DOMContentLoaded',function(){
           <div class="mt-paywall-tier mt-paywall-tier-pro \${requiredTier === 'pro' ? 'mt-paywall-tier-recommended' : ''}">
             \${requiredTier === 'pro' ? '<div class="mt-paywall-badge">Preporučeno</div>' : ''}
             <div class="mt-paywall-tier-name">💎 Pro</div>
-            <div class="mt-paywall-tier-price">19,99€<span>/mj</span></div>
+            <div class="mt-paywall-tier-price">${getPrice('pro').perMonth} €<span>/mj</span></div>
             <ul class="mt-paywall-tier-features">
               <li>✅ Sve iz Standard</li>
               <li>✅ <strong>🤖 AI Profesor (chat) — 30/dan</strong></li>
@@ -5043,7 +5044,7 @@ document.addEventListener('DOMContentLoaded',function(){
 
   function subscribe(tier) {
     // 🚨 PRODUCTION TODO: Stripe Checkout integration
-    alert(\`🚧 Pretplata u izradi.\\n\\nUskoro: Stripe Checkout za \${tier === 'pro' ? 'Pro 19,99€' : 'Standard 9,99€'}/mj\\n\\n(Mock: postavljen tier na \${tier.toUpperCase()})\`);
+    alert(\`🚧 Pretplata u izradi.\\n\\nUskoro: Stripe Checkout za \${tier === 'pro' ? 'Pro ${getPrice('pro').perMonth} €' : 'Standard ${getPrice('starter').perMonth} €'}/mj\\n\\n(Mock: postavljen tier na \${tier.toUpperCase()})\`);
     setTier(tier);
     closePaywall();
     location.reload();

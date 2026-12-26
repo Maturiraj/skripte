@@ -1,3 +1,4 @@
+import { getPrice } from '@/lib/billing/plans'
 ﻿// Maturiraj MatB — P08 · Linearna funkcija
 // Auto-generated from Maturiraj_MatB_P08_FIXED.html
 // Sadrži: cijeli HTML, CSS, JS runtime, sve podatke
@@ -2194,7 +2195,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
   <div class="pg-disc-stats">
     <div class="pg-disc-stat"><span class="pg-disc-stat-n">70+</span><span class="pg-disc-stat-l">ispita MAT A+B</span></div>
     <div class="pg-disc-stat"><span class="pg-disc-stat-n">100%</span><span class="pg-disc-stat-l">feedback</span></div>
-    <div class="pg-disc-stat"><span class="pg-disc-stat-n">9,99€</span><span class="pg-disc-stat-l">/mjesec</span></div>
+    <div class="pg-disc-stat"><span class="pg-disc-stat-n">${getPrice('starter').perMonth} €</span><span class="pg-disc-stat-l">/mjesec</span></div>
   </div>
   <button class="pg-disc-cta" onclick="openDiscereModal()">Pokreni simulator →</button>
 </div>
@@ -4110,13 +4111,13 @@ window.addEventListener('DOMContentLoaded', function(){
       <div class="paywall-tier" onclick="selectTier('standard')">
         <div class="paywall-tier-lbl">Standard</div>
         <div class="paywall-tier-name">Za samostalno učenje</div>
-        <div class="paywall-tier-price">9,99€<span class="per"> /mj</span></div>
+        <div class="paywall-tier-price">${getPrice('starter').perMonth} €<span class="per"> /mj</span></div>
         <div class="paywall-tier-feat">• Svi Discere simulatori<br>• Sva gradiva u skriptama<br>• AI profesor: 30 poruka/dan</div>
       </div>
       <div class="paywall-tier pro" onclick="selectTier('pro')">
         <div class="paywall-tier-lbl">Pro</div>
         <div class="paywall-tier-name">Za maksimalan uspjeh</div>
-        <div class="paywall-tier-price">19,99€<span class="per"> /mj</span></div>
+        <div class="paywall-tier-price">${getPrice('pro').perMonth} €<span class="per"> /mj</span></div>
         <div class="paywall-tier-feat">• Sve iz Standard<br>• AI: 200 poruka/dan<br>• Prijemni priprema<br>• AI plan učenja</div>
       </div>
     </div>
@@ -4130,8 +4131,8 @@ window.addEventListener('DOMContentLoaded', function(){
     <div class="paywall-h">🎯 Discere — <span style="background:linear-gradient(135deg,#34D399,#10B981);-webkit-background-clip:text;-webkit-text-fill-color:transparent">Simulator</span></div>
     <div class="paywall-sub">Simuliraj pravi MAT B ispit. Dostupno uz Standard plan.</div>
     <div class="paywall-tiers">
-      <div class="paywall-tier pro"><div class="paywall-tier-lbl">Standard</div><div class="paywall-tier-price">9,99€<span class="per"> /mj</span></div></div>
-      <div class="paywall-tier"><div class="paywall-tier-lbl">Pro</div><div class="paywall-tier-price">19,99€<span class="per"> /mj</span></div></div>
+      <div class="paywall-tier pro"><div class="paywall-tier-lbl">Standard</div><div class="paywall-tier-price">${getPrice('starter').perMonth} €<span class="per"> /mj</span></div></div>
+      <div class="paywall-tier"><div class="paywall-tier-lbl">Pro</div><div class="paywall-tier-price">${getPrice('pro').perMonth} €<span class="per"> /mj</span></div></div>
     </div>
     <button class="paywall-cta" style="background:linear-gradient(135deg,#34D399,#10B981)" onclick="goCheckout()">Otključaj Discere →</button>
   </div>

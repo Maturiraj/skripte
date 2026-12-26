@@ -1,3 +1,4 @@
+import { getPrice } from '@/lib/billing/plans'
 import React, { useState, useEffect, useRef } from "react";
 
 /* ═══════════════════════════════════════════════════════════════
@@ -1297,12 +1298,12 @@ export default function EngP05Conditionals({ onBack, onNext, onPrev, onDiscere, 
             <div className="paywall-tiers">
               <div className="paywall-tier">
                 <div className="paywall-tier-lbl">Standard</div>
-                <div className="paywall-tier-price">9,99€<span className="per"> /mj</span></div>
+                <div className="paywall-tier-price">{getPrice('starter').perMonth} €<span className="per"> /mj</span></div>
                 <div className="paywall-tier-feat">• Svi Discere simulatori<br />• Sva gradiva u skriptama<br />• AI: 30 poruka/dan</div>
               </div>
               <div className="paywall-tier popular">
                 <div className="paywall-tier-lbl">Pro</div>
-                <div className="paywall-tier-price">19,99€<span className="per"> /mj</span></div>
+                <div className="paywall-tier-price">{getPrice('pro').perMonth} €<span className="per"> /mj</span></div>
                 <div className="paywall-tier-feat">• Sve iz Standard<br />• AI: 200 poruka/dan<br />• AI plan učenja<br />• Prijemni priprema</div>
               </div>
             </div>
@@ -1322,11 +1323,11 @@ export default function EngP05Conditionals({ onBack, onNext, onPrev, onDiscere, 
             <div className="paywall-tiers">
               <div className="paywall-tier popular">
                 <div className="paywall-tier-lbl">Standard</div>
-                <div className="paywall-tier-price">9,99€<span className="per"> /mj</span></div>
+                <div className="paywall-tier-price">{getPrice('starter').perMonth} €<span className="per"> /mj</span></div>
               </div>
               <div className="paywall-tier">
                 <div className="paywall-tier-lbl">Pro</div>
-                <div className="paywall-tier-price">19,99€<span className="per"> /mj</span></div>
+                <div className="paywall-tier-price">{getPrice('pro').perMonth} €<span className="per"> /mj</span></div>
               </div>
             </div>
             <button type="button" className="paywall-cta-disc" onClick={goCheckout}>Otključaj Discere →</button>

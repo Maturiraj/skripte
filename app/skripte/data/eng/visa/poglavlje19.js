@@ -1,3 +1,4 @@
+import { getPrice } from '@/lib/billing/plans'
 // Maturiraj.hr — Engleski viša razina
 // Poglavlje 19: Vokabular i frazalni glagoli
 // Auto-generirano — ne editirati ručno
@@ -820,7 +821,7 @@ a{color:inherit;text-decoration:none}
   <div class="pg-disc-stats">
     <div class="pg-disc-stat"><span class="pg-disc-stat-n">40+</span><span class="pg-disc-stat-l">ispita ENJ viša</span></div>
     <div class="pg-disc-stat"><span class="pg-disc-stat-n">100%</span><span class="pg-disc-stat-l">feedback</span></div>
-    <div class="pg-disc-stat"><span class="pg-disc-stat-n">9,99€</span><span class="pg-disc-stat-l">/mjesec</span></div>
+    <div class="pg-disc-stat"><span class="pg-disc-stat-n">${getPrice('starter').perMonth} €</span><span class="pg-disc-stat-l">/mjesec</span></div>
   </div>
   <button class="pg-disc-cta" onclick="openDiscereModal()">Pokreni simulator &#8594;</button>
 </div>
@@ -1118,13 +1119,13 @@ function backToList(){
       <div class="paywall-tier" onclick="selectTier('standard')">
         <div class="paywall-tier-lbl">Standard</div>
         <div class="paywall-tier-name">Za samostalno učenje</div>
-        <div class="paywall-tier-price">9,99&#8364;<span class="per"> /mj</span></div>
+        <div class="paywall-tier-price">${getPrice('starter').perMonth} €<span class="per"> /mj</span></div>
         <div class="paywall-tier-feat">&#8226; Svi Discere simulatori<br>&#8226; Sva gradiva u skriptama<br>&#8226; AI profesor: 30 poruka/dan</div>
       </div>
       <div class="paywall-tier pro" onclick="selectTier('pro')">
         <div class="paywall-tier-lbl">Pro</div>
         <div class="paywall-tier-name">Za maksimalan uspjeh</div>
-        <div class="paywall-tier-price">19,99&#8364;<span class="per"> /mj</span></div>
+        <div class="paywall-tier-price">${getPrice('pro').perMonth} €<span class="per"> /mj</span></div>
         <div class="paywall-tier-feat">&#8226; Sve iz Standard<br>&#8226; AI: 200 poruka/dan<br>&#8226; Prijemni priprema<br>&#8226; AI plan učenja</div>
       </div>
     </div>
@@ -1138,8 +1139,8 @@ function backToList(){
     <div class="paywall-h">&#127919; Discere &#8212; <span style="background:linear-gradient(135deg,#4CAF7D,#34D399);-webkit-background-clip:text;-webkit-text-fill-color:transparent">Simulator</span></div>
     <div class="paywall-sub">Simuliraj pravi ENJ viša ispit. Dostupno uz Standard plan.</div>
     <div class="paywall-tiers">
-      <div class="paywall-tier pro"><div class="paywall-tier-lbl">Standard</div><div class="paywall-tier-price">9,99&#8364;<span class="per"> /mj</span></div></div>
-      <div class="paywall-tier"><div class="paywall-tier-lbl">Pro</div><div class="paywall-tier-price">19,99&#8364;<span class="per"> /mj</span></div></div>
+      <div class="paywall-tier pro"><div class="paywall-tier-lbl">Standard</div><div class="paywall-tier-price">${getPrice('starter').perMonth} €<span class="per"> /mj</span></div></div>
+      <div class="paywall-tier"><div class="paywall-tier-lbl">Pro</div><div class="paywall-tier-price">${getPrice('pro').perMonth} €<span class="per"> /mj</span></div></div>
     </div>
     <button class="paywall-cta" style="background:linear-gradient(135deg,#4CAF7D,#34D399)" onclick="goCheckout()">Otključaj Discere &#8594;</button>
     <div class="paywall-note"><strong>7 dana besplatno</strong> &#183; otkaži bilo kada</div>

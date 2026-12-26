@@ -1,3 +1,4 @@
+import { getPrice, PLANS } from '@/lib/billing/plans'
 ﻿// Maturiraj MatB — P04 · Algebarski izrazi
 // Auto-generated from Maturiraj_MatB_P04_FIXED.html
 // Sadrži: cijeli HTML, CSS, JS runtime, sve podatke
@@ -2085,7 +2086,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
   <div class="pg-disc-stats">
     <div class="pg-disc-stat"><span class="pg-disc-stat-n">70+</span><span class="pg-disc-stat-l">ispita MAT A+B</span></div>
     <div class="pg-disc-stat"><span class="pg-disc-stat-n">100%</span><span class="pg-disc-stat-l">feedback</span></div>
-    <div class="pg-disc-stat"><span class="pg-disc-stat-n">9,99€</span><span class="pg-disc-stat-l">/mjesec</span></div>
+    <div class="pg-disc-stat"><span class="pg-disc-stat-n">${getPrice('starter').perMonth} €</span><span class="pg-disc-stat-l">/mjesec</span></div>
   </div>
   <button class="pg-disc-cta" onclick="openDiscereModal()">Pokreni simulator →</button>
 </div>
@@ -3789,13 +3790,13 @@ function favRender() {
       <div class="paywall-tier" onclick="selectTier('standard')">
         <div class="paywall-tier-lbl">Standard</div>
         <div class="paywall-tier-name">Za samostalno učenje</div>
-        <div class="paywall-tier-price">9,99€<span class="per"> /mj</span></div>
+        <div class="paywall-tier-price">${getPrice('starter').perMonth} €<span class="per"> /mj</span></div>
         <div class="paywall-tier-feat">• Svi Discere simulatori<br>• Sva gradiva u skriptama<br>• AI profesor: 30 poruka/dan</div>
       </div>
       <div class="paywall-tier pro" onclick="selectTier('pro')">
         <div class="paywall-tier-lbl">Pro</div>
         <div class="paywall-tier-name">Za maksimalan uspjeh</div>
-        <div class="paywall-tier-price">19,99€<span class="per"> /mj</span></div>
+        <div class="paywall-tier-price">${getPrice('pro').perMonth} €<span class="per"> /mj</span></div>
         <div class="paywall-tier-feat">• Sve iz Standard<br>• AI: 200 poruka/dan<br>• Prijemni priprema<br>• AI plan učenja</div>
       </div>
     </div>
@@ -3810,7 +3811,7 @@ function favRender() {
       <div style="width:44px;height:44px;background:linear-gradient(135deg,#34D399,#10B981);border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:22px">🎯</div>
       <div>
         <div style="font-size:20px;font-weight:800;color:var(--t1)">Discere Simulator</div>
-        <div style="font-family:var(--mono);font-size:11px;color:var(--t3)">Standard · 9,99€/mj</div>
+        <div style="font-family:var(--mono);font-size:11px;color:var(--t3)">Standard · ${PLANS.starter.priceLabel}</div>
       </div>
     </div>
     <div style="color:var(--t2);font-size:13.5px;line-height:1.65;margin-bottom:16px">Pristup <strong style="color:var(--t1)">70+ pravih NCVVO ispita</strong> — MAT B, od 2010. do danas. Automatsko bodovanje, statistike po temama, prikaz grešaka.</div>
@@ -3820,7 +3821,7 @@ function favRender() {
       <div style="background:rgba(52,211,153,0.07);border:1px solid rgba(52,211,153,0.2);border-radius:8px;padding:10px 12px;font-size:12px"><div style="color:var(--green);font-weight:700;margin-bottom:3px">✓ Statistike</div><div style="color:var(--t2)">Napredak po temama</div></div>
       <div style="background:rgba(52,211,153,0.07);border:1px solid rgba(52,211,153,0.2);border-radius:8px;padding:10px 12px;font-size:12px"><div style="color:var(--green);font-weight:700;margin-bottom:3px">✓ Timer + bodovi</div><div style="color:var(--t2)">Kao pravi ispit</div></div>
     </div>
-    <button onclick="closeDiscereModal()" style="width:100%;padding:13px;background:linear-gradient(135deg,#34D399,#10B981);color:#000;font-weight:800;font-size:14px;border:none;border-radius:10px;cursor:pointer;font-family:var(--mono)">Otključaj Discere → 9,99€/mj</button>
+    <button onclick="closeDiscereModal()" style="width:100%;padding:13px;background:linear-gradient(135deg,#34D399,#10B981);color:#000;font-weight:800;font-size:14px;border:none;border-radius:10px;cursor:pointer;font-family:var(--mono)">Otključaj Discere → ${PLANS.starter.priceLabel}</button>
     <div style="text-align:center;margin-top:10px;font-family:var(--mono);font-size:10px;color:var(--t3)">Standard plan · otkaži bilo kad</div>
   </div>
 </div>

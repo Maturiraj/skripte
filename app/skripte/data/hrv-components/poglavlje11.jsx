@@ -10,6 +10,7 @@
  * - SEO via Next.js Metadata API (in page.jsx)
  */
 'use client';
+import { getPrice, PLANS } from '@/lib/billing/plans'
 import { useEffect } from 'react';
 import { createRoot } from 'react-dom/client';
 
@@ -3136,7 +3137,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
             <div class="pro-gate-fade"></div>
             <div class="pro-gate-cta">
               <div class="pro-gate-label">9 <b>pair matching</b> vježbi — djelo › autor · pojam › epoha · stil › autor</div>
-              <a class="pro-gate-btn" href="/pricing?ctx=drill_matching_h11">Otključaj — 9,99€/mj</a>
+              <a class="pro-gate-btn" href="/pricing?ctx=drill_matching_h11">Otključaj — ${PLANS.starter.priceLabel}</a>
               <div class="pro-gate-meta">Otkaži bilo kad · Free trial 7 dana</div>
             </div>
           </div>
@@ -3338,7 +3339,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
             <div class="pro-gate-fade"></div>
             <div class="pro-gate-cta">
               <div class="pro-gate-label"><b>Checkpoint tracking</b> kroz sva 28+22 poglavlja · napredak se sprema · graf spremnosti za maturu</div>
-              <a class="pro-gate-btn" href="/pricing?ctx=checkpoint_h11">Otključaj — 9,99€/mj</a>
+              <a class="pro-gate-btn" href="/pricing?ctx=checkpoint_h11">Otključaj — ${PLANS.starter.priceLabel}</a>
               <div class="pro-gate-meta">Otkaži bilo kad · Free trial 7 dana</div>
             </div>
           </div>
@@ -4466,7 +4467,7 @@ function h11DrillFcShowPaywall(){
            '<div class="drill-paywall-ico">🔒</div>'+
            '<div class="drill-paywall-title">15 više kartica + Matching + Spaced repetition</div>'+
            '<div class="drill-paywall-sub">Drill je aktivno učenje — 4× efikasnije od pasivnog čitanja. Svih 20 kartica + 9 pair matchingov.</div>'+
-           '<a class="pro-gate-btn" href="/pricing?ctx=drill_flashcards_'+chapter+'">Otključaj — 9,99€/mj</a>'+
+           '<a class="pro-gate-btn" href="/pricing?ctx=drill_flashcards_'+chapter+'">Otključaj — ${PLANS.starter.priceLabel}</a>'+
            '<div class="pro-gate-meta">Otkaži bilo kad · Free trial 7 dana</div>'+
            '</div>';
   wrap.insertAdjacentHTML('afterend',html);
@@ -5316,7 +5317,7 @@ function wcClear(){
           <div class="mt-paywall-tier mt-paywall-tier-standard \${requiredTier === 'standard' ? 'mt-paywall-tier-recommended' : ''}">
             \${requiredTier === 'standard' ? '<div class="mt-paywall-badge">Preporučeno</div>' : ''}
             <div class="mt-paywall-tier-name">⭐ Standard</div>
-            <div class="mt-paywall-tier-price">9,99€<span>/mj</span></div>
+            <div class="mt-paywall-tier-price">${getPrice('starter').perMonth} €<span>/mj</span></div>
             <ul class="mt-paywall-tier-features">
               <li>✅ Cijela teorija + kvizovi</li>
               <li>✅ Svi Discere simulatori (70 ispita)</li>
@@ -5335,7 +5336,7 @@ function wcClear(){
           <div class="mt-paywall-tier mt-paywall-tier-pro \${requiredTier === 'pro' ? 'mt-paywall-tier-recommended' : ''}">
             \${requiredTier === 'pro' ? '<div class="mt-paywall-badge">Preporučeno</div>' : ''}
             <div class="mt-paywall-tier-name">💎 Pro</div>
-            <div class="mt-paywall-tier-price">19,99€<span>/mj</span></div>
+            <div class="mt-paywall-tier-price">${getPrice('pro').perMonth} €<span>/mj</span></div>
             <ul class="mt-paywall-tier-features">
               <li>✅ Sve iz Standard</li>
               <li>✅ <strong>🤖 AI Profesor (chat) — 30/dan</strong></li>
@@ -5377,7 +5378,7 @@ function wcClear(){
 
   function subscribe(tier) {
     // 🚨 PRODUCTION TODO: Stripe Checkout integration
-    alert(\`🚧 Pretplata u izradi.\\n\\nUskoro: Stripe Checkout za \${tier === 'pro' ? 'Pro 19,99€' : 'Standard 9,99€'}/mj\\n\\n(Mock: postavljen tier na \${tier.toUpperCase()})\`);
+    alert(\`🚧 Pretplata u izradi.\\n\\nUskoro: Stripe Checkout za \${tier === 'pro' ? 'Pro ${getPrice('pro').perMonth} €' : 'Standard ${getPrice('starter').perMonth} €'}/mj\\n\\n(Mock: postavljen tier na \${tier.toUpperCase()})\`);
     setTier(tier);
     closePaywall();
     location.reload();

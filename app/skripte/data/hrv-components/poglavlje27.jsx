@@ -10,6 +10,7 @@
  * - SEO via Next.js Metadata API (in page.jsx)
  */
 'use client';
+import { getPrice } from '@/lib/billing/plans'
 
 import ChapterWrapper from './ChapterWrapper';
 import { SHARED_LANG_CSS } from './shared-lang-styles';
@@ -14035,7 +14036,7 @@ if(document.readyState === 'loading'){
           <div class="mt-paywall-tier mt-paywall-tier-standard \${requiredTier === 'standard' ? 'mt-paywall-tier-recommended' : ''}">
             \${requiredTier === 'standard' ? '<div class="mt-paywall-badge">Preporučeno</div>' : ''}
             <div class="mt-paywall-tier-name">⭐ Standard</div>
-            <div class="mt-paywall-tier-price">9,99€<span>/mj</span></div>
+            <div class="mt-paywall-tier-price">${getPrice('starter').perMonth} €<span>/mj</span></div>
             <ul class="mt-paywall-tier-features">
               <li>✅ Cijela teorija + kvizovi</li>
               <li>✅ Svi Discere simulatori (70 ispita)</li>
@@ -14054,7 +14055,7 @@ if(document.readyState === 'loading'){
           <div class="mt-paywall-tier mt-paywall-tier-pro \${requiredTier === 'pro' ? 'mt-paywall-tier-recommended' : ''}">
             \${requiredTier === 'pro' ? '<div class="mt-paywall-badge">Preporučeno</div>' : ''}
             <div class="mt-paywall-tier-name">💎 Pro</div>
-            <div class="mt-paywall-tier-price">19,99€<span>/mj</span></div>
+            <div class="mt-paywall-tier-price">${getPrice('pro').perMonth} €<span>/mj</span></div>
             <ul class="mt-paywall-tier-features">
               <li>✅ Sve iz Standard</li>
               <li>✅ <strong>🤖 AI Profesor (chat) — 30/dan</strong></li>
@@ -14100,7 +14101,7 @@ if(document.readyState === 'loading'){
     // Backend writes to Supabase user_subscriptions, then redirects back
     
     // For now: mock behavior — set tier, close paywall, reload
-    if (confirm(\`🚧 Pretplata u izradi (Stripe checkout uskoro).\\n\\nMock: Postaviti tier na \${tier === 'pro' ? 'Pro 19,99€' : 'Standard 9,99€'}/mj?\\n\\nKliknite OK za mock pretplatu.\`)) {
+    if (confirm(\`🚧 Pretplata u izradi (Stripe checkout uskoro).\\n\\nMock: Postaviti tier na \${tier === 'pro' ? 'Pro ${getPrice('pro').perMonth} €' : 'Standard ${getPrice('starter').perMonth} €'}/mj?\\n\\nKliknite OK za mock pretplatu.\`)) {
       setTier(tier);
       closePaywall();
       location.reload();

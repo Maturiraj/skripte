@@ -35,8 +35,7 @@ function Organi({ boja }) {
 const krug = (x, y, f) => <circle key={x + '-' + y} cx={x} cy={y} r="6.5" fill={f} stroke={TLO} strokeWidth="1.5" />
 // Lanac od devet jedinica razdijeljen na komade zadane duljine. Broj jedinica ne mijenja se.
 function Lanac({ y, komadi, f }) {
-  let x = 230
-  return <g>{komadi.map((k, i) => { const x0 = x; x += k * 12 + 6
+  return <g>{komadi.map((k, i) => { const x0 = komadi.slice(0, i).reduce((a, m) => a + m * 12 + 6, 230)
     return <g key={i}>{k > 1 && <path d={`M${x0} ${y}H${x0 + (k - 1) * 12}`} stroke={SV} strokeWidth="3" />}{n(k, j => krug(x0 + j * 12, y, f))}</g> })}</g>
 }
 const CIJEL = [9], JEDINICE = n(9, () => 1)

@@ -5217,8 +5217,7 @@ hr:not([class]){
 .hr-map.act-kaj .lbl-kaj,.hr-map.act-cak .lbl-cak,.hr-map.act-stk .lbl-stk{opacity:1}
 `;
 const STYLES_CSS = SHARED_LANG_CSS + '\n' + CHAPTER_CSS_DELTA;
-const SCRIPTS_JS = `/* ══ SUPABASE CONFIG ══ */
-
+const SCRIPTS_JS = `
 var CURRENT_CHAPTER = {
   subject: 'hrvatski',
   code: 'h24',

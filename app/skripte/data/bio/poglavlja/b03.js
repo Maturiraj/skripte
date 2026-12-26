@@ -263,7 +263,7 @@ const poglavlje = {
         } },
         { primjer: {
           id: 'pr-dna', pokriva: ['A.1.1.2/1.4'],
-          q: 'DNA bakterije E. coli ima oko 4 600 000 parova baza, a razmak susjednih parova je 0,34 nm. Koliko je DNA duga i koliko je puta dulja od stanice od 2 µm?',
+          q: 'DNA bakterije *E. coli* ima oko 4 600 000 parova baza, a razmak susjednih parova je 0,34 nm. Koliko je DNA duga i koliko je puta dulja od stanice od 2 µm?',
           koraci: ['Duljina: 4 600 000 · 0,34 nm = 1 564 000 nm.', '1 564 000 nm : 1000 = 1564 µm, što je oko 1,6 mm.', '1564 µm : 2 µm = 782.'],
           odgovor: 'DNA je duga oko 1,6 mm, gotovo 800 puta dulja od stanice. Stane u nju jer je široka samo 2 nm i jako je savijena.',
         } },
@@ -331,7 +331,7 @@ const poglavlje = {
     {
       id: 'v-velicine', vrsta: 'poredaj', naslov: 'Od najmanjega do najvećega', pokriva: ['A.1.1.2/1.4'],
       q: 'Poredaj prema veličini, od najmanjega.',
-      niz: ['molekula vode', 'molekula glukoze', 'molekula hemoglobina', 'ribosom', 'bakterija E. coli', 'eritrocit čovjeka', 'jajna stanica čovjeka'],
+      niz: ['molekula vode', 'molekula glukoze', 'molekula hemoglobina', 'ribosom', 'bakterija *E. coli*', 'eritrocit čovjeka', 'jajna stanica čovjeka'],
       exp: 'Približno: 0,3 nm, 1 nm, 5 nm, 25 nm, 2 µm, 8 µm i 100 µm. Prve četiri veličine su u nanometrima, a ostale u mikrometrima.',
     },
     {

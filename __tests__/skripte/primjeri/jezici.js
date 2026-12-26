@@ -1,0 +1,42 @@
+// Primjer obitelji JEZICI: obrazac, vokabular, čitanje, slušanje, prijevod i pisanje. Tekst je autorski.
+import { cilj, kviz, pitanje as P, Z } from './zajednicko'
+
+export default {
+  broj: 1, oznaka: 'J01', naslov: 'Perfekt: što se dogodilo', trajanje: '30 min',
+  uvod: 'Naučit ćeš ispričati prošli događaj, prepoznati ga u tekstu i napisati kratku poruku.',
+  dijagnostika: [P('Koji oblik dolazi uz „ich” u perfektu glagola „machen”?', ['ich habe gemacht', 'ich bin gemacht', 'ich mache', 'ich habe machen'], 0, '„Machen” ima pomoćni glagol „haben” i particip „gemacht”.', { lekcija: 'perfekt' })],
+  lekcije: [{ id: 'perfekt', naslov: 'Haben ili sein', pokriva: [Z], blokovi: [
+    { p: 'Perfekt ima dva dijela: pomoćni glagol na drugom mjestu i **particip na kraju** rečenice.' },
+    { obrazac: { naziv: 'Perfekt', jezik: 'de', oblik: 'haben / sein + Partizip II', uporaba: 'Za prošle događaje u razgovoru i porukama.', primjeri: [['Ich **habe** gestern Pizza **gegessen**.', 'Jučer sam jeo ili jela pizzu.'], ['Wir **sind** nach Wien **gefahren**.', 'Otputovali smo u Beč.']], pazi: 'Uz promjenu mjesta ili stanja stoji „sein”.' } },
+    { usporedba: { zaglavlje: ['', 'haben', 'sein'], redci: [['kada', 'većina glagola', 'promjena mjesta ili stanja'], ['primjer', 'ich habe gelesen', 'ich bin gelaufen']] } },
+    { primjer: { id: 'pr-perfekt', pokriva: [Z], q: 'Stavi u perfekt: „Sie fährt nach Zagreb.”', koraci: ['„Fahren” znači promjenu mjesta, dakle „sein”: *sie ist*.', 'Particip je „gefahren” i ide na kraj.'], odgovor: 'Sie ist nach Zagreb gefahren.' } },
+    { provjera: P('Koja je rečenica točna?', ['Er hat nach Hause gegangen.', 'Er ist gegangen nach Hause.', 'Er ist nach Hause gegangen.', 'Er hat gegangen nach Hause.'], 2, '„Gehen” traži „sein”, a particip stoji na kraju.') },
+  ] }],
+  kartice: [['die Reise', 'putovanje; *Die Reise war lang.*'], ['verpassen', 'propustiti; *Ich habe den Zug verpasst.*']],
+  citanje: [{ id: 'c-vlak', naslov: 'Ein langer Tag', jezik: 'de', podrijetlo: 'Autorski tekst', pokriva: [Z],
+    odlomci: ['Am Samstag ist Lena um sechs Uhr aufgestanden. Sie hat den Zug nach Graz verpasst und eine Stunde gewartet.', 'In Graz hat es geregnet. Trotzdem ist sie mit Tim durch die Stadt gelaufen.'],
+    pitanja: [P('Warum hat Lena gewartet?', ['Tim war nicht da.', 'Es hat geregnet.', 'Der Zug war schon weg.', 'Sie war zu früh in Graz.'], 2, '„Den Zug verpasst” znači da je vlak već otišao.')] }],
+  slusanje: [{ id: 's-poruka', naslov: 'Eine Nachricht', jezik: 'de-DE', opis: 'Poslušaj poruku i odgovori. Prijepis se otvara nakon odgovora.', pokriva: [Z],
+    prijepis: [['Tim', 'Hallo Lena, ich bin schon am Bahnhof. Ich habe zwei Tickets gekauft.']],
+    pitanja: [P('Was hat Tim gemacht?', ['Er hat Lena abgeholt.', 'Er hat Tickets gekauft.', 'Er ist nach Hause gefahren.', 'Er hat den Bahnhof gesucht.'], 1, 'Tim kaže: „Ich habe zwei Tickets gekauft.”')] }],
+  prijevod: [{ id: 'p-recenica', naslov: 'Rečenica za prijevod', jezik: 'la', podrijetlo: 'Autorska rečenica', pokriva: [Z], izvornik: 'Puella rosam amicae dat.',
+    rijeci: [['Puella', 'puella, -ae f.', 'nominativ jednine, subjekt', 'djevojka'], ['rosam', 'rosa, -ae f.', 'akuzativ jednine, izravni objekt', 'ruža'], ['amicae', 'amica, -ae f.', 'dativ jednine', 'prijateljica'], ['dat', 'do, 1.', '3. lice jednine prezenta', 'daje']],
+    kriteriji: [['Padeži', 'točno prepoznati subjekt i oba objekta', 2], ['Glagol', 'točno vrijeme i lice', 1]], prijevod: 'Djevojka daje ružu prijateljici.' }],
+  pisanje: [{ id: 'w-poruka', naslov: 'Poruka prijatelju', jezik: 'de', pokriva: [Z], zadatak: 'Napiši poruku o prošlom vikendu. Navedi gdje si bio ili bila, što si radio ili radila i kako ti se svidjelo.', opseg: [40, 60],
+    plan: ['Pozdrav i mjesto', 'Dvije radnje u perfektu', 'Mišljenje i završni pozdrav'],
+    kriteriji: [['Sadržaj', 'obrađene su sve tri točke', 3], ['Jezik', 'perfekt je točan, a particip na kraju', 3], ['Povezanost', 'rečenice su povezane', 2]],
+    ogledni: 'Hallo Mia,\n\nam Wochenende bin ich nach Rijeka gefahren. Am Samstag habe ich meine Oma besucht und wir haben zusammen gekocht. Am Sonntag sind wir ans Meer gegangen. Es war kalt, aber sehr schön.\n\nLiebe Grüße\nAna' }],
+  vjezbe: [{ id: 'v-pomocni', vrsta: 'razvrstaj', naslov: 'Haben ili sein?', pokriva: [Z], q: 'Odaberi pomoćni glagol.', skupine: ['haben', 'sein'], stavke: [['lesen', 0, 'Nema promjene mjesta ni stanja.'], ['fliegen', 1, 'Letenje mijenja mjesto.'], ['aufstehen', 1, 'Ustajanje mijenja stanje.']] }],
+  kviz: kviz([
+    P('Ich ___ gestern viel gelernt.', ['habe', 'bin', 'werde', 'hat'], 0, '„Lernen” ima pomoćni glagol „haben”, a uz „ich” stoji „habe”.'),
+    P('Wir ___ mit dem Bus gekommen.', ['haben', 'sind', 'seid', 'werden'], 1, '„Kommen” znači promjenu mjesta, zato „sein”.'),
+    P('Particip glagola „schreiben” je', ['geschreibt', 'schreibte', 'geschrieben', 'geschreiben'], 2, 'To je nepravilan glagol: schreiben, geschrieben.'),
+    P('Gdje stoji particip u izjavnoj rečenici?', ['na početku', 'iza subjekta', 'na drugom mjestu', 'na kraju'], 3, 'Pomoćni je glagol drugi, a particip zatvara rečenicu.'),
+    P('Koji glagol traži „sein”?', ['laufen', 'kaufen', 'lesen', 'essen'], 0, 'Samo „laufen” znači kretanje od mjesta do mjesta.'),
+    P('„Er hat den Bus verpasst” znači', ['Vozio se autobusom.', 'Zakasnio je na autobus.', 'Čekao je autobus.', 'Platio je autobus.'], 1, '„Verpassen” znači propustiti, zakasniti.'),
+    P('Koje je pitanje točno?', ['Hast gegessen du?', 'Du hast gegessen was?', 'Was hast du gegessen?', 'Was du hast gegessen?'], 2, 'Upitna je riječ prva, pomoćni glagol drugi, a particip zadnji.'),
+    P('Es ___ gestern geregnet.', ['ist', 'wird', 'haben', 'hat'], 3, '„Regnen” ima „haben”, a uz „es” stoji „hat”.'),
+  ]),
+  sazetak: [['Perfekt', 'haben ili sein na drugom mjestu, particip na kraju.']],
+  ciljevi: cilj('Pričam o prošlom događaju u perfektu.'),
+}

@@ -469,7 +469,7 @@ const operantnoISocijalnoUcenje = {
   theory: [
     {
       heading: 'Kako odrediti posljedicu ponašanja?',
-      content: 'Najprije odaberi jedno ponašanje i prati mijenja li mu se učestalost u sličnim okolnostima. Odaberi redak prema toj promjeni, a stupac prema onome što je dodano ili uklonjeno. Namjera odrasle osobe sama po sebi nije dovoljna za zaključak.',
+      content: 'Najprije odaberi jedno ponašanje i prati mijenja li mu se učestalost u sličnim okolnostima. Odaberi redak prema toj promjeni, a stupac prema onome što je dodano ili uklonjeno. Namjera odrasle osobe sama po sebi nije dovoljna za zaključak. Recimo da nakon bacanja igračaka dijete izgubi pravo na korištenje tableta. Oduzimanje privilegije objašnjava zašto je posljedica negativna. Kaznom je nazivamo tek ako se bacanje igračaka poslije prorijedi.',
       table: {
         headers: ['Ponašanje se javlja…', 'Podražaj se dodaje (+)', 'Podražaj se uklanja ili izbjegava (−)'],
         rows: [
@@ -563,12 +563,6 @@ const operantnoISocijalnoUcenje = {
       opts: ['Kao pozitivna kazna', 'Kao negativna kazna', 'Kao pozitivno potkrepljenje', 'Kao negativno potkrepljenje'],
       answer: 0,
       exp: 'Dodana je javna pohvala, a javljanje je postalo rjeđe. U ovom primjeru pohvala djeluje kao kazna iako je učitelj namjeravao ohrabriti Leu.',
-    },
-    {
-      q: 'Nakon bacanja igračaka dijete izgubi pravo na korištenje tableta. Što još treba znati da bi se postupak mogao nazvati negativnom kaznom?',
-      opts: ['Je li roditelj bio ljutit', 'Je li dijete zaplakalo', 'Baca li dijete poslije rjeđe igračke', 'Koliko je tablet koštao'],
-      answer: 2,
-      exp: 'Oduzimanje privilegije objašnjava zašto je posljedica negativna. Kaznom je nazivamo tek ako se bacanje igračaka prorijedi.',
     },
     {
       q: 'Zaposlenica dolazi ranije kako bi izbjegla prometnu gužvu. Njezino je ponašanje:',

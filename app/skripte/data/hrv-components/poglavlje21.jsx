@@ -5078,7 +5078,7 @@ const KVIZ_Q = [
   // ═══ REČENIČNI ČLANOVI (8) ═══
   {q:'U rečenici „Marija čita zanimljivu knjigu." riječ „zanimljivu" je:',o:['subjekt','objekt','atribut','predikat'],t:2,e:'„Zanimljivu" je atribut — pridjev koji opisuje imenicu „knjigu" (kakvu knjigu?). Slaže se s njom u rodu/broju/padežu.'},
   {q:'Predikat rečenice „Ivan je otišao u školu." je:',o:['Ivan','je otišao','u školu','otišao'],t:1,e:'„Je otišao" — perfekt (pomoćni glagol „biti" + glag. pridjev radni). Predikat je cijeli glagolski oblik, ne samo jedan dio.'},
-  {q:'Subjekt rečenice UVIJEK je u padežu:',o:['genitivu','nominativu','dativu','akuzativu'],t:1,e:'Nominativ (N, 1. padež). Pitanje: TKO? ŠTO? Ako riječ nije u N, nije gramatički subjekt.'},
+  {q:"U kojem je padežu imenica „Mara” u rečenici „Mara čita knjigu”?",o:["genitivu", "nominativu", "dativu", "akuzativu"],t:1,e:"Mara je izrečeni imenski subjekt u nominativu. Subjekt može biti iskazan i skupinom riječi ili infinitivom, primjerice u rečenici „Kuhati je zabavno”."},
   {q:'U rečenici „Pomažem svom bratu." „bratu" je:',o:['subjekt','izravni objekt','neizravni objekt','priložna oznaka'],t:2,e:'„Bratu" je u dativu (D). Glagol „pomagati" zahtijeva DATIV (ne A!). Dakle NEIZRAVNI objekt, ne izravni.'},
   {q:'U rečenici „Ivan, moj prijatelj, čita." „moj prijatelj" je:',o:['atribut','apozicija','priložna oznaka','objekt'],t:1,e:'Apozicija — imenica + atribut „moj" koja bliže objašnjava drugu imenicu. Uvijek odvojena zarezima i u istom padežu.'},
   {q:'Veznici „i, pa, te, ni" povezuju:',o:['zavisne rečenice','sastavne nezavisne rečenice','suprotne','rastavne'],t:1,e:'Sastavne nezavisno složene rečenice — dvije ravnopravne rečenice u odnosu zbrajanja. Najčešći nezavisni veznici.'},
@@ -5089,7 +5089,7 @@ const KVIZ_Q = [
   {q:'Koliko rečenica ima u „Učim i pišem, dok moji prijatelji spavaju."?',o:['1','2','3','4'],t:2,e:'3 rečenice (3 predikata: učim, pišem, spavaju). „Učim i pišem" = dvije nezavisne (sastavne), „dok spavaju" = zavisna (vremenska).'},
   {q:'Rečenica „Hoćeš li doći sutra?" je:',o:['izjavna','usklična','zapovjedna','upitna'],t:3,e:'Upitna (potpuna) — traži DA/NE odgovor uz česticu „li". Nepotpuna bi počela s „kada/gdje/tko/što...".'},
   {q:'„Ili učiš ili se ne trudiš." je:',o:['sastavna','rastavna','suprotna','zaključna'],t:1,e:'Rastavna nezavisno složena — veznik „ili" iskazuje izbor između dviju mogućnosti.'},
-  {q:'Rečenica „Hoću čokoladu." je:',o:['složena nezavisna','složena zavisna','prosta','asindetska'],t:2,e:'PROSTA — 1 predikat (hoću), inf. „čokoladu" je objekt, nije drugi predikat.'},
+  {q:"Koja je po sastavu rečenica „Hoću čokoladu”?",o:["nezavisnosložena", "zavisnosložena", "jednostavna", "rečenični niz"],t:2,e:"Ima jedan predikat, „hoću”. „Čokoladu” je imenica u akuzativu u službi izravnoga objekta."},
   {q:'„Sretan put!" je rečenica po priopćajnoj svrsi:',o:['izjavna','usklična','optativna (želja)','zapovjedna'],t:2,e:'Optativna — izriče želju. Bezglagolska, podrazumijeva se „neka bude". Završava uskličnikom.'},
   {q:'„Da je samo nedjelja!" je rečenica:',o:['izjavna','upitna','optativna','zapovjedna'],t:2,e:'Optativna (želja) — „da" + uskličnik signalizira izraz želje, ne tvrdnju.'},
   {q:'„Nikad nisam ništa rekao." po značenju je:',o:['potvrdna','niječna','upitna','dvostruka'],t:1,e:'Niječna — više negacija (nikad, nisam, ništa) POJAČAVAJU nijek (specifičnost hrvatskog). Engleski to ukida, hrvatski to pojačava.'},
@@ -5112,7 +5112,7 @@ const KVIZ_Q = [
   {q:'Tko/što na početku rečenice „Tko rano rani, dvije sreće grabi." uvodi:',o:['objektnu','subjektnu','atributnu','uzročnu'],t:1,e:'Subjektna zavisna — cijela zavisna „Tko rano rani" funkcionira kao subjekt glagola „grabi" iz glavne rečenice.'},
   
   // ═══ ZAMKE I MIX (2) ═══
-  {q:'Veznik „da" može uvoditi koliko različitih vrsta zavisne?',o:['1','2','3','5'],t:3,e:'5 vrsta: objektna („vjerujem da..."), namjerna („učim da..."), posljedična („tako da..."), pogodbena („da imam novca..."), subjektna („žao mi je da..."). Najtraži zamka u sintaksi!'},
+  {q:"U „Slažemo se s odlukom da se u školi nose papuče” što određuje surečenica s „da”?",o:["predikat „slažemo se”", "uzrok slaganja", "vrijeme slaganja", "imenicu „odlukom”"],t:3,e:"Surečenica „da se u školi nose papuče” određuje imenicu „odluka” i u službi je atributa."},
   {q:'„Misliš li da će sutra padati kiša?" po sastavu je:',o:['prosta','nezavisno složena','zavisno složena','asindetska'],t:2,e:'Zavisno složena objektna („Misliš li ŠTO?" → da će padati kiša). 2 predikata: misliš + će padati. Veznik „da" uvodi objektnu.'},
 ];const CP_ITEMS=[
   'Razumijem razliku sintakse (odnosi među riječima) i morfologije (oblici riječi).',
@@ -5130,7 +5130,7 @@ const KVIZ_Q = [
 const DIAG0_Q=[
   {q:'U rečenici „Marija čita knjigu." koliko ima rečeničnih članova?',o:['2','3','4','1'],t:1,e:'3 člana: Marija (subjekt), čita (predikat), knjigu (izravni objekt u A).'},
   {q:'Rečenica „Učim, jer želim položiti." je:',o:['prosta','nezavisno složena (suprotna)','zavisno složena (uzročna)','nepotpuna'],t:2,e:'Zavisno složena uzročna — druga rečenica („jer želim položiti") uvjetuje prvu. Veznik „jer" uvodi uzročnu.'},
-  {q:'Subjekt rečenice uvijek je u padežu:',o:['genitivu','dativu','nominativu','akuzativu'],t:2,e:'Subjekt je UVIJEK u nominativu (N, 1. padež). Pitanje: TKO? ŠTO? Ako nije N, nije gramatički subjekt.'},
+  {q:"Koja je riječ subjekt u „Marljivi su završili zadatak”?",o:["su završili", "zadatak", "marljivi", "su"],t:2,e:"„Marljivi” je poimeničeni pridjev u nominativu u službi subjekta."},
   {q:'U „Ivan, moj prijatelj, čita." „moj prijatelj" je:',o:['atribut','apozicija','priložna oznaka','objekt'],t:1,e:'Apozicija — imenica (+atribut „moj") koja bliže objašnjava drugu imenicu. Uvijek odvojena zarezima.'},
   {q:'Veznici „i, pa, te, ni" povezuju:',o:['zavisne rečenice','sastavne nezavisne rečenice','suprotne','rastavne'],t:1,e:'Sastavne nezavisno složene rečenice — dvije ravnopravne rečenice u odnosu zbrajanja. Najčešći nezavisni veznici.'},
   {q:'„Knjiga, koju mi je dala, je odlična." je:',o:['nezavisna sastavna','zavisna objektna','zavisna atributna','zavisna mjesna'],t:2,e:'Zavisna atributna — uvodi je odnosna zamjenica „koju" i opisuje imenicu „knjiga". UVIJEK zarezi sa obje strane (umetnuta zavisna).'},

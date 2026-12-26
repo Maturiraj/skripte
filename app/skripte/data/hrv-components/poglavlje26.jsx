@@ -219,7 +219,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
   <div class="layer on" id="l0" role="tabpanel" tabindex="0">
 
     <!-- ═══════════════════════════════════
-         DIAGNOSTIKA · 10 PITANJA
+         DIJAGNOSTIKA · 12 PITANJA
     ═══════════════════════════════════ -->
     <div class="diag-wrap" id="diag0" data-state="intro">
       
@@ -227,7 +227,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
       <div class="diag-intro">
         <div class="diag-icon">🎯</div>
         <div class="diag-intro-title">Brza dijagnostika</div>
-        <div class="diag-intro-desc">10 pitanja · ~3 min · provjeri koliko znaš interpunkciju prije učenja.</div>
+        <div class="diag-intro-desc">12 pitanja. Provjeri koliko znaš interpunkciju prije učenja. Nakon svakog odgovora možeš pročitati objašnjenje prije nastavka.</div>
         <div class="diag-intro-actions">
           <button type="button" class="nb-btn primary" onclick="diag0Start()">🚀 Započni dijagnostiku</button>
           <button type="button" class="nb-btn" onclick="diag0Skip()">Preskoči</button>
@@ -239,7 +239,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
         <div class="diag-header">
           <div class="diag-lbl">Interpunkcija — dijagnostika</div>
           <div class="diag-progress-wrap"><div class="diag-progress-bar" id="d0fill"></div></div>
-          <div class="diag-meta"><span id="d0num">Pitanje 1 / 10</span> · <span id="d0correct">0 točno</span></div>
+          <div class="diag-meta"><span id="d0num">Pitanje 1 / 12</span> · <span id="d0correct">0 točno</span></div>
         </div>
         <div class="diag-body">
           <div class="diag-q" id="d0text"></div>

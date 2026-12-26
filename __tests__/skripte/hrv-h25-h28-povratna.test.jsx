@@ -47,6 +47,10 @@ it.each([[25, H25], [26, H26], [27, H27], [28, H28]])(
       const feedback = () => diag.querySelector('[role="status"]')
       const snapshot = JSON.stringify(questions)
 
+      const intro = diag.querySelector('.diag-intro-desc')
+      expect(intro.textContent).toContain(questions.length + ' pitanja')
+      expect(intro.textContent).toContain('pročitati objašnjenje prije nastavka')
+      expect(counter.textContent).toBe(`Pitanje 1 / ${questions.length}`)
       diag0Start()
       for (const [i, question] of questions.entries()) {
         const last = i === questions.length - 1

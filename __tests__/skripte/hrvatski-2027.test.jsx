@@ -146,7 +146,7 @@ it('H27 i H28 nude provjeru kriterija i objašnjenje graničnih slučajeva', () 
 
 it('čuva duljine polazišta i pisanih primjera te skriva objašnjenja do otvaranja', () => {
   for (const [html, naziv, min, max] of [
-    [esej.bodyHtml, 'Hamlet', 440, Infinity],
+    ...['Hamlet','Stranac','Zlocin','Stanac','Matos','Simic'].map(k => [esej.bodyHtml, k, 440, Infinity]),
     [sazetak.bodyHtml, 'Knjiznica', 200, 250],
   ]) {
     const template = document.createElement('template')

@@ -24,8 +24,8 @@ const IZVORI = [
 const nadnaslov = { fontSize: 11, fontWeight: 800, letterSpacing: '.1em', textTransform: 'uppercase' }
 const natrag = { background: 'none', border: 'none', cursor: 'pointer', display: 'flex', alignItems: 'center', gap: 6 }
 
-export default function GeografijaViewer({ onBack }) {
-  const [odabrano, setOdabrano] = useState(null)
+export default function GeografijaViewer({ onBack, chapter }) {
+  const [odabrano, setOdabrano] = useState(chapter || null)
   const okvir = useRef(null)
   const meta = GEO_POGLAVLJA_META.find((p) => p.id === odabrano)
   const html = useMemo(() => (odabrano ? geoPoglavljeHtml(odabrano) : null), [odabrano])

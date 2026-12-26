@@ -15,6 +15,7 @@ import { useState, useEffect } from 'react';
 import { createPortal } from 'react-dom';
 import ChapterWrapper from './ChapterWrapper';
 import { SHARED_LIT_CSS } from './shared-lit-styles';
+import { DIAG_FEEDBACK_HTML, DIAG_FEEDBACK_SCRIPT } from './hrvDijagnostikaObrazlozenja';
 import {
   HeroQuoteAntigona, AuthorCardSofoklo, TimelineAntika,
   SVGAntigonaKreont, CompareAntigonaIsmena, CompareAntigonaKreont,
@@ -285,11 +286,12 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
           <div class="diag-prog-bar"><div class="diag-prog-fill" id="diag-fill"></div></div>
           <div class="diag-prog-txt">Pitanje <span id="diag-cur">1</span> od 5</div>
         </div>
-        <div class="diag-q" id="diag-q"></div>
+        <div class="diag-q" id="diag-q" tabindex="-1"></div>
         <div class="diag-opts" id="diag-opts"></div>
         <div class="diag-skip-row">
-          <button type="button" class="diag-skip-q" onclick="diagAnswer(null)">Ne znam — sljedeće</button>
+          <button type="button" class="diag-skip-q" id="diag-skip-answer" onclick="diagAnswer(null)">Ne znam</button>
         </div>
+${DIAG_FEEDBACK_HTML}
       </div>
 
       <!-- Stanje 3: Rezultat -->
@@ -298,7 +300,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
           <div class="diag-res-num"><span id="diag-correct">0</span>/5</div>
           <div class="diag-res-lbl">točnih</div>
         </div>
-        <div class="diag-res-msg" id="diag-msg"></div>
+        <div class="diag-res-msg" id="diag-msg" tabindex="-1"></div>
         <div class="diag-res-rec" id="diag-rec"></div>
         <div class="diag-actions">
           <button type="button" class="diag-btn diag-btn-primary" onclick="diagDismiss()">✅ Razumijem — počinjem učiti</button>
@@ -2477,7 +2479,8 @@ var DIAG_QUESTIONS = [
     q: "Koje je Sofoklovo djelo u ispitnome katalogu 2026./2027. navedeno za čitanje književnoga teksta?",
     opts: ["Medeja", "Antigona", "Edip na Kolonu", "Okovani Prometej"],
     correct: 1,
-    topic: "Antigona — autor"
+    topic: "Antigona — autor",
+    exp: "Katalog među djelima za čitanje književnoga teksta navodi Antigonu. I Edip na Kolonu Sofoklova je tragedija, pa za izbor odgovora treba povezati autora s konkretnim popisom."
   },
   {
     q: "Što je hybris kod Kreonta?",
@@ -2488,7 +2491,8 @@ var DIAG_QUESTIONS = [
       "Tragička greška proizašla iz neznanja"
     ],
     correct: 2,
-    topic: "Hybris vs hamartia"
+    topic: "Hybris vs hamartia",
+    exp: "Kreont zabranu Polinikova pokopa smatra obvezujućom i ustraje u njoj unatoč upozorenjima. Oholost se vidi u uvjerenju da njegova odluka vrijedi više od obveze prema mrtvima."
   },
   {
     q: "Što je katarza prema Aristotelu?",
@@ -2499,13 +2503,15 @@ var DIAG_QUESTIONS = [
       "Trenutak kada junak prepoznaje istinu"
     ],
     correct: 1,
-    topic: "Aristotelova Poetika"
+    topic: "Aristotelova Poetika",
+    exp: "Aristotel u Poetici povezuje katarzu s djelovanjem tragedije na gledatelje kroz strah i sažaljenje. Preokret i prepoznavanje odnose se na zbivanja u samoj radnji."
   },
   {
     q: "Koji stih je standard antičke epike (Homer, Vergilije)?",
     opts: ["Pentametar", "Heksametar", "Dvanaesterac", "Slobodni stih"],
     correct: 1,
-    topic: "Heksametar"
+    topic: "Heksametar",
+    exp: "Homerovi epovi i Vergilijeva Eneida pisani su daktilskim heksametrom. Naziv heksametar upućuje na šest metričkih stopa."
   },
   {
     q: "Koji je centralni sukob u Antigoni?",
@@ -2516,7 +2522,8 @@ var DIAG_QUESTIONS = [
       "Sloboda protiv tiranije — narod protiv Kreonta"
     ],
     correct: 2,
-    topic: "Centralni sukob — dva zakona"
+    topic: "Centralni sukob — dva zakona",
+    exp: "Kreont kao vladar zabranjuje Polinikov pokop, a Antigona ga ipak pokapa jer se poziva na nepisane božanske zakone. Taj prijepor pokreće sukobe s ostalim likovima."
   }
 ];
 
@@ -2558,63 +2565,7 @@ function diagRestart(){
   diagStart();
 }
 
-function diagRender(){
-  var q = DIAG_QUESTIONS[diagState.idx];
-  if(!q) return diagFinish();
-  var qEl = document.getElementById('diag-q');
-  var optsEl = document.getElementById('diag-opts');
-  var curEl = document.getElementById('diag-cur');
-  var fillEl = document.getElementById('diag-fill');
-  if(qEl) qEl.textContent = q.q;
-  if(curEl) curEl.textContent = (diagState.idx + 1);
-  if(fillEl) fillEl.style.width = (((diagState.idx + 1) / DIAG_QUESTIONS.length) * 100) + '%';
-  if(optsEl){
-    optsEl.innerHTML = '';
-    q.opts.forEach(function(opt, i){
-      var btn = document.createElement('button');
-      btn.type = 'button';
-      btn.className = 'diag-opt';
-      btn.textContent = opt;
-      btn.onclick = function(){ diagAnswer(i) };
-      optsEl.appendChild(btn);
-    });
-  }
-}
-
-function diagAnswer(answerIdx){
-  var q = DIAG_QUESTIONS[diagState.idx];
-  var isCorrect = (answerIdx === q.correct);
-  diagState.answered.push({
-    topic: q.topic,
-    correct: isCorrect,
-    skipped: (answerIdx === null)
-  });
-  if(isCorrect) diagState.correct++;
-
-  // Visual feedback
-  var optsEl = document.getElementById('diag-opts');
-  if(optsEl && answerIdx !== null){
-    var buttons = optsEl.querySelectorAll('.diag-opt');
-    buttons.forEach(function(b, i){
-      b.disabled = true;
-      if(i === q.correct) b.classList.add('diag-correct');
-      else if(i === answerIdx) b.classList.add('diag-wrong');
-    });
-    if(isCorrect) soundOk(); else soundNg();
-    // 1.2s delay pa sljedeće
-    setTimeout(function(){
-      diagState.idx++;
-      diagRender();
-      if(diagState.idx >= DIAG_QUESTIONS.length) diagFinish();
-    }, 1200);
-  } else {
-    // Skipped — odmah sljedeće
-    diagState.idx++;
-    if(diagState.idx >= DIAG_QUESTIONS.length) diagFinish();
-    else diagRender();
-  }
-}
-
+${DIAG_FEEDBACK_SCRIPT}
 function diagFinish(){
   var n = diagState.correct;
   var msgEl = document.getElementById('diag-msg');

@@ -13,6 +13,7 @@
 
 import ChapterWrapper from './ChapterWrapper';
 import { SHARED_LIT_CSS } from './shared-lit-styles';
+import { DIAG_FEEDBACK_HTML, DIAG_FEEDBACK_SCRIPT } from './hrvDijagnostikaObrazlozenja';
 
 import H05ReactLayers from './H05_Components';
 
@@ -277,11 +278,12 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
           <div class="diag-prog-bar"><div class="diag-prog-fill" id="diag-fill"></div></div>
           <div class="diag-prog-txt">Pitanje <span id="diag-cur">1</span> od 5</div>
         </div>
-        <div class="diag-q" id="diag-q"></div>
+        <div class="diag-q" id="diag-q" tabindex="-1"></div>
         <div class="diag-opts" id="diag-opts"></div>
         <div class="diag-skip-row">
-          <button type="button" class="diag-skip-q" onclick="diagAnswer(null)">Ne znam — sljedeće</button>
+          <button type="button" class="diag-skip-q" id="diag-skip-answer" onclick="diagAnswer(null)">Ne znam</button>
         </div>
+${DIAG_FEEDBACK_HTML}
       </div>
 
       <!-- Stanje 3: Rezultat -->
@@ -290,7 +292,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
           <div class="diag-res-num"><span id="diag-correct">0</span>/5</div>
           <div class="diag-res-lbl">točnih</div>
         </div>
-        <div class="diag-res-msg" id="diag-msg"></div>
+        <div class="diag-res-msg" id="diag-msg" tabindex="-1"></div>
         <div class="diag-res-rec" id="diag-rec"></div>
         <div class="diag-actions">
           <button type="button" class="diag-btn diag-btn-primary" onclick="diagDismiss()">✅ Razumijem — počinjem učiti</button>
@@ -2974,7 +2976,8 @@ var DIAG_QUESTIONS = [
     q: "Tko je autor Patnji mladog Werthera?",
     opts: ["Friedrich Schiller", "Johann Wolfgang von Goethe", "Voltaire", "Jean-Jacques Rousseau"],
     correct: 1,
-    topic: "Goethe — autor"
+    topic: "Goethe — autor",
+    exp: "Johann Wolfgang von Goethe objavio je Patnje mladog Werthera 1774. Werther je lik koji piše pisma, pa u romanu razlikujemo njegova pisma od Goetheova autorstva."
   },
   {
     q: "U kojoj je epohi napisan Werther (1774.)?",
@@ -2985,7 +2988,8 @@ var DIAG_QUESTIONS = [
       "Modernizmu"
     ],
     correct: 2,
-    topic: "Sturm und Drang"
+    topic: "Sturm und Drang",
+    exp: "Roman se veže uz njemački pokret Sturm und Drang. Wertherova osjećajnost i napetost između njegovih želja i društvenih očekivanja povezuju ga s obilježjima toga pokreta."
   },
   {
     q: "Što je epistolarni roman?",
@@ -2996,7 +3000,8 @@ var DIAG_QUESTIONS = [
       "Roman pisan u stihu"
     ],
     correct: 1,
-    topic: "Epistolarni roman"
+    topic: "Epistolarni roman",
+    exp: "Epistolarni roman oblikovan je ponajprije kao niz pisama. U Patnjama mladog Werthera čitatelj zbivanja većinom upoznaje iz pisama koja Werther upućuje prijatelju Wilhelmu."
   },
   {
     q: "Koji pojam opisuje Wertherov osjećaj nesklada između ideala i stvarnosti?",
@@ -3007,7 +3012,8 @@ var DIAG_QUESTIONS = [
       "Sapere aude"
     ],
     correct: 1,
-    topic: "Weltschmerz"
+    topic: "Weltschmerz",
+    exp: "Svjetska bol naziv je za osjećaj raskoraka između priželjkivanoga svijeta i onoga što pojedinac doživljava. U Wertherovu slučaju taj se raskorak vidi u sukobu osobnih osjećaja s okolnostima i društvenim očekivanjima."
   },
   {
     q: "Što je Enciklopedija (1751.–1772.)?",
@@ -3018,7 +3024,8 @@ var DIAG_QUESTIONS = [
       "Goetheovo životno djelo"
     ],
     correct: 1,
-    topic: "Enciklopedija"
+    topic: "Enciklopedija",
+    exp: "Enciklopedija je prosvjetiteljski projekt koji je okupio brojne suradnike i objedinio znanja o znanostima, umjetnostima i obrtima. Uz nju se povezuju urednici Denis Diderot i Jean le Rond d’Alembert."
   }
 ];
 
@@ -3060,63 +3067,7 @@ function diagRestart(){
   diagStart();
 }
 
-function diagRender(){
-  var q = DIAG_QUESTIONS[diagState.idx];
-  if(!q) return diagFinish();
-  var qEl = document.getElementById('diag-q');
-  var optsEl = document.getElementById('diag-opts');
-  var curEl = document.getElementById('diag-cur');
-  var fillEl = document.getElementById('diag-fill');
-  if(qEl) qEl.textContent = q.q;
-  if(curEl) curEl.textContent = (diagState.idx + 1);
-  if(fillEl) fillEl.style.width = (((diagState.idx + 1) / DIAG_QUESTIONS.length) * 100) + '%';
-  if(optsEl){
-    optsEl.innerHTML = '';
-    q.opts.forEach(function(opt, i){
-      var btn = document.createElement('button');
-      btn.type = 'button';
-      btn.className = 'diag-opt';
-      btn.textContent = opt;
-      btn.onclick = function(){ diagAnswer(i) };
-      optsEl.appendChild(btn);
-    });
-  }
-}
-
-function diagAnswer(answerIdx){
-  var q = DIAG_QUESTIONS[diagState.idx];
-  var isCorrect = (answerIdx === q.correct);
-  diagState.answered.push({
-    topic: q.topic,
-    correct: isCorrect,
-    skipped: (answerIdx === null)
-  });
-  if(isCorrect) diagState.correct++;
-
-  // Visual feedback
-  var optsEl = document.getElementById('diag-opts');
-  if(optsEl && answerIdx !== null){
-    var buttons = optsEl.querySelectorAll('.diag-opt');
-    buttons.forEach(function(b, i){
-      b.disabled = true;
-      if(i === q.correct) b.classList.add('diag-correct');
-      else if(i === answerIdx) b.classList.add('diag-wrong');
-    });
-    if(isCorrect) soundOk(); else soundNg();
-    // 1.2s delay pa sljedeće
-    setTimeout(function(){
-      diagState.idx++;
-      diagRender();
-      if(diagState.idx >= DIAG_QUESTIONS.length) diagFinish();
-    }, 1200);
-  } else {
-    // Skipped — odmah sljedeće
-    diagState.idx++;
-    if(diagState.idx >= DIAG_QUESTIONS.length) diagFinish();
-    else diagRender();
-  }
-}
-
+${DIAG_FEEDBACK_SCRIPT}
 function diagFinish(){
   var n = diagState.correct;
   var msgEl = document.getElementById('diag-msg');

@@ -1,11 +1,15 @@
 // @vitest-environment happy-dom
 // Četiri obitelji predmeta i skripta koja iz podataka izrađuje predmet.
+import { readdirSync, readFileSync } from 'node:fs'
 import { cleanup, fireEvent, render, screen, within } from '@testing-library/react'
 import { afterEach, beforeEach, describe, expect, it } from 'vitest'
 import Skripta from '@/app/skripte/wiewers/lekcija/Skripta'
 import { OBITELJI, karticePoglavlja } from '@/app/skripte/wiewers/lekcija/obitelji'
+import PrvoPoglavlje from '@/app/skripte/wiewers/lekcija/PrvoPoglavlje'
+import { lekcija } from '@/app/skripte/pristup/lekcija'
+import { kontrast, pregledajTemu, urediKartice } from '@/app/skripte/wiewers/lekcija/tema'
 import { ponavljanja, pregledajPoglavlje, pregledajPredmet, pregledajZajednicke, zabranjeneTvrdnje } from '@/app/skripte/wiewers/lekcija/provjera'
-import { csv, datoteke, imaPrikaz, prikaz, razradi, upisiPopis, upisiPrikaz } from '@/app/skripte/wiewers/lekcija/napravi.mjs'
+import { csv, datoteke, imaPrikaz, prikaz, pristup, prvi, razradi, upisiPopis, upisiPrikaz } from '@/app/skripte/wiewers/lekcija/napravi.mjs'
 import jezici from './primjeri/jezici'
 import racunski from './primjeri/racunski'
 import drustveni from './primjeri/drustveni'
@@ -92,7 +96,55 @@ describe('segmenti', () => {
   })
 })
 
+describe('tema predmeta', () => {
+  const tema = { akcent: '#d4a820', pozadina: '#130e05', povrsina: '#1e1709', tekst: '#f5ecd7', prigusen: '#a8956a', naslovFont: 'Georgia, serif', nazivi: { gradivo: 'Teorija' }, redoslijed: ['pisanje', 'gradivo'] }
+  it('mijenja boje, font, nazive i redoslijed kartica', async () => {
+    render(<Skripta razine={[{ predmet: predmet('drustveni', { tema }), ucitaj: { 'poglavlje-01': async () => drustveni } }]} subject={{ name: 'Proba' }} chapter="poglavlje-01" />)
+    await screen.findByRole('tab', { name: 'Teorija' })
+    expect(screen.getAllByRole('tab').slice(0, 2).map(t => t.textContent)).toEqual(['Esej1', 'Teorija'])
+    const stil = document.querySelector('[data-predmet="p-drustveni"]').style
+    expect([stil.getPropertyValue('--a'), stil.getPropertyValue('--bg'), stil.getPropertyValue('--fh')]).toEqual(['#d4a820', '#130e05', 'Georgia, serif'])
+    expect(pregledajTemu(predmet('drustveni', { tema }))).toEqual([])
+  })
+  it('odbija nečitljive boje i nepoznata polja', () => {
+    expect(kontrast('#000000', '#ffffff')).toBeCloseTo(21)
+    expect(pregledajTemu(predmet('jezici', { tema: { akcent: '#331111', bojaX: 1 } })).join()).toMatch(/nepoznato polje bojaX.*kontrast akcent/)
+    expect(urediKartice([['a', 'A'], ['b', 'B']], {})).toEqual([['a', 'A'], ['b', 'B']])
+  })
+})
+
+describe('pristup', () => {
+  const razine = [{ predmet: predmet('drustveni', { razina: 'A' }), ucitaj: { 'poglavlje-01': async () => ({ ...drustveni, slike: { x: () => null } }) } }]
+  it('gostu daje cijelo prvo poglavlje u obliku koji može poslati poslužitelj', async () => {
+    const Prikaz = props => <PrvoPoglavlje {...props} ucitaj={razine[0].ucitaj} />
+    const p = lekcija(razine, Prikaz), { Prikaz: P, ...o } = await p.ucitajPrvo()
+    expect(P).toBe(Prikaz)
+    expect(p.poglavlja).toEqual([{ id: 'poglavlje-01', naslov: 'Podjela vlasti', opis: 'opis', level: 'A', razina: 'A razina' }])
+    expect(p.prvo).toBe(p.poglavlja[0])
+    expect(JSON.parse(JSON.stringify(o))).toEqual(o)
+    render(<P predmet={o.predmet} poglavlje={o.lekcija} />)
+    expect(screen.getByRole('heading', { level: 1, name: 'Podjela vlasti' })).toBeTruthy()
+    expect(screen.queryByRole('button', { name: /Sva poglavlja/ })).toBeNull()
+  })
+  it('datoteka pristupa nastaje iz istih razina', () => {
+    const kod = pristup('nje', ['nje-a', 'nje-b'])
+    expect(kod).toContain('lekcija([{ predmet: NJEA, ucitaj: NJEA_UCITAJ }, { predmet: NJEB, ucitaj: NJEB_UCITAJ }], Prikaz)')
+    expect(kod).toContain("import Prikaz from '../wiewers/nje/PrvoNje'")
+    expect(prvi(['nje-a', 'nje-b'])).toContain("from '../../data/nje-a/poglavlja'")
+  })
+  it('zajednički prikaz ne slaže putanju uvoza od varijable, jer to ruši produkcijski build', () => {
+    const mapa = 'app/skripte/wiewers/lekcija/'
+    for (const f of readdirSync(mapa).filter(f => /\.jsx?$/.test(f))) expect(readFileSync(mapa + f, 'utf8')).not.toMatch(/import\(\s*`/)
+  })
+})
+
 describe('dodatne provjere', () => {
+  it('poglavlje bez kataloških zahtjeva smije imati riješeni primjer', () => {
+    const p = structuredClone(racunski)
+    for (const x of [...p.lekcije, ...p.vjezbe, ...p.kviz, p.lekcije[0].blokovi.find(b => b.primjer).primjer]) x.pokriva = []
+    p.ciljevi[0][1] = []
+    expect(pregledajPoglavlje(p, [])).toEqual([])
+  })
   it('odbija tvrdnje o učestalosti i HTML', () => {
     expect(zabranjeneTvrdnje({ a: 'Ovo se često pojavljuje na maturi.', b: ['Griješi 60 % učenika.'], c: 'Tekst <b>x</b>' })).toHaveLength(3)
     expect(zabranjeneTvrdnje({ a: 'Tijelo gubi 60 % vode. Na ispitu prvo pročitaj pitanje.' })).toEqual([])
@@ -121,7 +173,7 @@ describe('napravi.mjs', () => {
   }
   const podaci = razradi(izvor)
   const f = datoteke({ plan: 'NJEM-A', id: 'nje-a', razina: 'A', obitelj: 'jezici', naziv: "Njemački 'jezik'", boja: '#38bdf8', znak: 'N', podaci })
-  const izvedi = kod => new Function(kod.replace(/export default \w+/, m => 'return ' + m.split(' ').pop()).replace(/export const (\w+)/g, 'const $1') + '\n;return typeof PREDMET === "undefined" ? undefined : PREDMET')()
+  const izvedi = kod => new Function('TEMA', kod.replace(/^import .*$/gm, '').replace(/export default \w+/, m => 'return ' + m.split(' ').pop()).replace(/export const (\w+)/g, 'const $1') + '\n;return typeof PREDMET === "undefined" ? undefined : PREDMET')({ akcent: '#38bdf8' })
 
   it('zahtjeve raspoređuje po poglavljima, a zajedničke označuje', () => {
     expect(podaci.zahtjevi.map(z => [z.id, z.str, z.stavka, z.poglavlje])).toEqual([['N-1', 10, 'kaže "zašto"', 1], ['N-2', 11, 'razumije tekst', [1, 2]]])
@@ -134,7 +186,8 @@ describe('napravi.mjs', () => {
     const p1 = f['app/skripte/data/nje-a/poglavlja/n01.js']
     expect(p1).toContain('N-2 (zajedno s 2. poglavljem): razumije tekst')
     expect(izvedi(p1)).toMatchObject({ broj: 1, oznaka: 'N01', naslov: 'Red riječi, veznici', slusanje: [], pisanje: [] })
-    expect(Object.keys(f)).toHaveLength(6)
+    expect(Object.keys(f)).toHaveLength(7)
+    expect(f['app/skripte/data/nje-a/tema.js']).toContain("akcent: '#38bdf8'")
   })
   it('upisuje predmet jednom i ne gubi druge predmete', () => {
     const popis = 'export const SKRIPTE = [\n  {\n    id: "nje",\n    name: "Njemački",\n    razine: [{ id: "V", teme: ["[a"] }],\n  },\n  {\n    id: "x",\n    razine: [],\n  },\n]\nexport const SUBJECTS_OBVEZNI = 1'

@@ -10,12 +10,14 @@ Zajednički motor za nove predmete: lekcije, zadatci, napredak i popis poglavlja
 node app/skripte/wiewers/lekcija/napravi.mjs --predmet NJEM-A --podaci ../podaci
 ```
 
-Nastaju `meta.js`, `katalog.json`, `poglavlja/index.js` i prazna poglavlja s popisom zahtjeva u zaglavlju. Postojeće se datoteke ne prepisuju.
+Nastaju `meta.js`, `tema.js`, `katalog.json`, `poglavlja/index.js` i prazna poglavlja s popisom zahtjeva u zaglavlju. Postojeće se datoteke ne prepisuju.
 
 2. Popuni poglavlje. Kratak primjer svake obitelji je u `__tests__/skripte/primjeri/`.
 3. Provjeri ga bez pokretanja aplikacije: `node app/skripte/wiewers/lekcija/provjeri.mjs nje-a 02`.
-4. U `meta.js` upiši opis za učenika i postavi `implemented` na `true`. Boju, znak i uvod mijenjaj samo ondje.
+4. U `meta.js` upiši opis za učenika i postavi `implemented` na `true`. Uvod mijenjaj ondje, a izgled u `tema.js`.
 5. Kad je gotovo prvo poglavlje, ponovi naredbu iz 1. koraka uz `--upisi`. Izrađuje prikaz i upisuje predmet u `data.js` i `wiewers/index.js`. Predmet koji već ima vlastiti prikaz traži i `--zamijeni`.
+
+6. Nakon pregleda sadržaja ponovi naredbu uz `--objavi`. Nastaju `pristup/<predmet>.js` i `wiewers/<predmet>/Prvo<Predmet>.jsx`: predmet tada dolazi na popis skripti, prvo poglavlje čita i gost, a ostala traže besplatan račun. Bez te datoteke učenik predmet ne vidi.
 
 Test po predmetu nije potreban: `__tests__/skripte/predmeti.test.js` sam pronalazi svaku mapu s datotekom `katalog.json`.
 
@@ -34,9 +36,24 @@ Test po predmetu nije potreban: `__tests__/skripte/predmeti.test.js` sam pronala
 
 Svaki predmet smije koristiti svaki blok.
 
+## Tema
+
+Izgled predmeta je jedna datoteka, `data/<predmet>/tema.js`. Sva su polja neobvezna.
+
+| Polje | Što mijenja |
+|---|---|
+| `akcent`, `akcent2`, `naAkcentu` | glavna i druga boja te tekst na gumbu |
+| `pozadina`, `povrsina`, `povrsina2`, `tekst`, `prigusen`, `isticanje` | podloga i tekst |
+| `naslovFont`, `tekstFont`, `fontovi` | nizovi fontova i popis CSS datoteka koje ih učitavaju |
+| `uzorak` | CSS pozadina preko cijele stranice, primjerice blagi prijelaz |
+| `znak` | SVG tekst u naslovu predmeta i poglavlja |
+| `nazivi`, `redoslijed` | drugi nazivi i redoslijed kartica, primjerice `{ gradivo: 'Teorija' }` i `['gradivo', 'citanje']` |
+
+Boje se pišu kao `#rrggbb`. Zajednički test odbija temu s preslabim kontrastom. U crtežima za boju predmeta koristi `var(--a)`.
+
 ## Katalog
 
-`{ id, str, razrada, stavka, poglavlje }`: `id` je jedinstven, `str` je stranica PDF-a, a `poglavlje` broj iz `meta.js` ili popis brojeva. Zahtjev s popisom poglavlja pokrivaju zajedno, a provjerava se kad su sva gotova. Poglavlje bez kataloških zahtjeva, primjerice ispitna strategija, u `meta.js` ima `bezZahtjeva: true`.
+`{ id, str, razrada, stavka, poglavlje }`: `id` je jedinstven, `str` je stranica PDF-a, a `poglavlje` broj iz `meta.js` ili popis brojeva. Zahtjev s popisom poglavlja pokrivaju zajedno, a provjerava se kad su sva gotova. Poglavlje bez kataloških zahtjeva, primjerice ispitna strategija, u `meta.js` ima `bezZahtjeva: true`, a u njemu je `pokriva` prazan popis.
 
 Svaki zahtjev gotovoga poglavlja mora imati lekciju, riješeni primjer, vježbu s obrazloženjem ili kriterijima i cilj. Povezuje ih polje `pokriva: ['id', …]`.
 

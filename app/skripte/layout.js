@@ -3,7 +3,7 @@ import NavLoadingBar from './components/NavLoadingBar'
 
 export const metadata = {
   title: 'Skripte — Maturiraj.hr',
-  description: 'Besplatne skripte za sve predmete državne mature. Bez registracije, odmah dostupno.',
+  description: 'Besplatne skripte za sve predmete državne mature. Prvo poglavlje bez prijave, ostala uz besplatan račun.',
 }
 
 export default function SkripteLayout({ children }) {

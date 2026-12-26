@@ -93,3 +93,12 @@ describe('sadržaj poglavlja', () => {
     expect(Math.max(...counts) / answers.length).toBeLessThan(0.4)
   })
 })
+
+it('razlikuje omjerni IQ, dobne norme, prilagodbeno ponašanje i utjecaj jezika', () => {
+  const c = chapters.find(x => x.slug === 'pojam-i-mjerenje-inteligencije')
+  expect(c.theory[0].table.rows.find(([n]) => n === '135')[1]).toContain('darovitosti')
+  expect(c.theory[1].content).toContain('prilagodbeno ponašanje')
+  expect(c.tasks[0].answer).toContain('125')
+  expect(c.tasks[1].answer).toContain('slikovnim analogijama')
+  expect(JSON.stringify(c)).not.toMatch(/Ispod 70 teškoće|nadjačava razliku|Norma je prosjek/)
+})

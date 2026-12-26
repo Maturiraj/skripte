@@ -13,51 +13,56 @@ const kvocijentInteligencije = {
   mustKnow: [
     'Inteligencija je sposobnost učenja iz iskustva, rješavanja problema i prilagodbe novim situacijama',
     'Omjerni kvocijent: mentalna dob podijeljena s kronološkom i pomnožena sa 100',
-    'Danas se rezultat uspoređuje s prosjekom vlastite dobne skupine (standardizacija)',
-    'Prosjek je 100; većina ljudi ima IQ između 85 i 115',
-    'IQ ispod 70 upućuje na intelektualne teškoće (oko 3 % ljudi), a iznad 130 na darovitost',
-    'Nasljeđe određuje potencijal, a okolina koliko će se on ostvariti',
+    'Suvremeni test uspoređuje rezultat s normama odgovarajuće dobne skupine',
+    'Na ljestvici s prosjekom 100 i standardnim odstupanjem 15 oko 68 % rezultata normalne raspodjele leži između 85 i 115',
+    'Sam IQ nije dovoljan za dijagnozu intelektualnih teškoća',
+    'Biološki čimbenici, životni uvjeti i kultura djeluju zajedno',
     'Dobar test je standardiziran, valjan, pouzdan i objektivan',
   ],
 
   quickConcept:
-    'Kvocijent inteligencije nije količina pameti kao što je litra količina mlijeka. On samo govori gdje se osoba nalazi u usporedbi s vršnjacima. IQ 100 znači da je riješila jednako kao prosječna osoba njezine dobi.',
+    'Dvoje učenika različite dobi ima IQ 100. Jesu li riješili jednak broj zadataka? Ne mora biti. Oboje su u sredini raspodjele svojih vršnjaka, a stariji učenik možda je rješavao teže zadatke.',
 
   theory: [
     {
       heading: 'Kako čitati raspodjelu',
       content:
-        'Rezultati velikoga broja ljudi čine zvonoliku (normalnu) krivulju: najviše ih je oko sredine, a prema krajevima sve manje. Zadatak 43 na drugom roku 2026. tražio je da se na krivulji označe IQ 100 i 135 i imenuju kategorije.',
+        'Na vodoravnoj osi očitaj rezultat, a po visini krivulje vidi gdje su rezultati najgušće raspoređeni. Na drugom roku 2026. u zadatku 43 trebalo je smjestiti rezultate 100 i 135. Na ljestvici s prosjekom 100 i standardnim odstupanjem 15 rezultat 100 je u sredini, a 135 desno od 130, više od dva odstupanja iznad prosjeka. Nazive kategorija čitaj prema zadanoj podjeli.',
       table: {
-        headers: ['Raspon IQ-a (približno)', 'Kategorija'],
+        headers: ['Rezultat', 'Položaj na prikazanoj ljestvici'],
         rows: [
-          ['iznad 130', 'darovitost'],
-          ['115 – 130', 'iznadprosječna inteligencija'],
-          ['85 – 115', 'prosječna inteligencija'],
-          ['70 – 85', 'ispodprosječna inteligencija'],
-          ['50 – 69', 'lake intelektualne teškoće'],
-          ['35 – 49', 'umjerene intelektualne teškoće'],
-          ['20 – 34', 'teške intelektualne teškoće'],
-          ['ispod 20', 'vrlo teške intelektualne teškoće'],
+          ['70', 'Dva odstupanja ispod prosjeka. Oko 2,3 % rezultata je niže.'],
+          ['85', 'Jedno odstupanje ispod prosjeka.'],
+          ['100', 'Prosječan rezultat, vrh krivulje.'],
+          ['115', 'Jedno odstupanje iznad prosjeka.'],
+          ['130', 'Dva odstupanja iznad prosjeka. Oko 2,3 % rezultata je više.'],
+          ['135', 'Vrlo visok rezultat, u školskoj podjeli područje darovitosti.'],
         ],
       },
     },
     {
       heading: 'Od Bineta do današnjih testova',
       content:
-        'A. Binet i T. Simon izradili su 1905. prvi test kako bi u školi prepoznali djecu kojoj treba pomoć. W. Stern predložio je omjer mentalne i kronološke dobi. Taj omjer nema smisla kod odraslih jer mentalna dob ne raste cijeli život, pa današnji testovi, poput Wechslerovih, uspoređuju osobu s prosjekom njezine dobne skupine. Postupak određivanja normi zove se standardizacija ili baždarenje.',
+        'A. Binet i T. Simon izradili su 1905. prvi test kako bi u školi prepoznali djecu kojoj treba pomoć. W. Stern predložio je omjer mentalne i kronološke dobi. Taj omjer nema smisla kod odraslih jer mentalna dob ne raste cijeli život, pa današnji testovi, poput Wechslerovih, uspoređuju osobu s prosjekom njezine dobne skupine. Standardizacija osigurava jednake upute, uvjete i bodovanje. Baždarenjem se utvrđuju norme prema rezultatima referentne skupine. Iz suvremenog IQ-a ne računamo mentalnu dob. Za procjenu intelektualnih teškoća uz intelektualno funkcioniranje treba procijeniti i prilagodbeno ponašanje, primjerice razumijevanje novca, snalaženje u društvenim situacijama i samostalnu brigu o sebi. Značajna ograničenja u oba područja moraju potjecati iz razvojnog razdoblja.',
       table: null,
     },
     {
       heading: 'Nasljeđe, okolina i kultura',
       content:
-        'Što su ljudi srodniji, to su im rezultati sličniji: najsličniji su jednojajčani blizanci, čak i kad su odrasli odvojeno sličniji su od dvojajčanih koji su odrasli zajedno. To govori u prilog nasljeđu. No jednojajčani blizanci odrasli zajedno sličniji su od onih odraslih odvojeno, što pokazuje utjecaj okoline. Prehrana, poticajan dom i školovanje mogu podići rezultat. Test može biti pristran ako sadrži znanja jedne kulture. Razlike unutar svake skupine mnogo su veće od razlika između skupina, a žene i muškarci ne razlikuju se u prosječnoj općoj inteligenciji, nego u nekim specifičnim sposobnostima.',
-      table: null,
+        'Veća prosječna sličnost rezultata jednojajčanih nego dvojajčanih blizanaca u usporedivim uvjetima ide u prilog genetskom utjecaju. Ne određuje ishod pojedinog djeteta. Na razvoj djeluju i prehrana, zdravlje, školovanje te prilike za učenje. Zadatak s lokalnim izrekama može uz zaključivanje mjeriti poznavanje kulture.',
+      table: {
+        headers: ['Usporedba', 'Što uzeti u obzir'],
+        rows: [
+          ['Dob i vrsta sposobnosti', 'Brzina rješavanja novih problema može s dobi opadati dok stečeno znanje ostaje očuvano ili raste.'],
+          ['Spol', 'Prosječni rezultati opće inteligencije žena i muškaraca vrlo su slični. U pojedinim sposobnostima prosjeci se mogu razlikovati, ali raspodjele se preklapaju.'],
+          ['Pripadnost skupini', 'Provjeri jezik, pristup obrazovanju i prikladnost normi. Iz prosjeka skupine ne možeš predvidjeti rezultat pojedinca.'],
+        ],
+      },
     },
   ],
 
   maturaPattern:
-    'Često se traži računanje kvocijenta ili mentalne dobi, kategorija za zadani IQ te s kim se uspoređuje rezultat ispitanika. Pojam kvocijenta ili intelektualnih teškoća pojavljuje se u 8 od 10 ispita od 2022.',
+    'Najprije prepoznaj vrstu podatka. Ako su zadane mentalna i kronološka dob, računaj omjer. Ako je zadana raspodjela, označi prosjek i očitaj udaljenost rezultata od njega.',
 
   taskPatterns: [
     {
@@ -66,59 +71,59 @@ const kvocijentInteligencije = {
     },
     {
       pattern: 'S kim se uspoređuje rezultat testa?',
-      howToSolve: 'Uvijek s prosječnim rezultatom osobe iste dobi, nikada s najboljim ni sa skupinom koja je slučajno rješavala test u istoj prostoriji.',
+      howToSolve: 'S normama dobne skupine za koju je test baždaren.',
     },
   ],
 
   shortcuts: [
     '➗ Mentalna gore, kronološka dolje: „M iznad K”',
     '🔔 Zvono: puno u sredini, malo na rubovima',
-    '👯 Jednojajčani zajedno > jednojajčani odvojeno > dvojajčani zajedno',
+    '👯 Sličnost parova u uzorku ne određuje rezultat pojedinca.',
   ],
 
   formulas: [
     { label: 'Omjerni kvocijent inteligencije', formula: 'IQ = MD / KD · 100', desc: 'MD = mentalna dob, KD = kronološka dob' },
-    { label: 'Mentalna dob', formula: 'MD = IQ · KD / 100', desc: 'Koristi se kad su zadani IQ i kronološka dob' },
+    { label: 'Mentalna dob', formula: 'MD = IQ · KD / 100', desc: 'Samo za povijesni omjerni IQ' },
   ],
 
   tasks: [
     {
-      q: 'Djevojčica ima 8 godina, a mentalna joj je dob 10. Izračunaj IQ i odredi kategoriju.',
-      steps: ['IQ = MD / KD · 100', 'IQ = 10 / 8 · 100 = 125', '125 je između 115 i 130.'],
-      answer: 'IQ = 125, iznadprosječna inteligencija',
+      q: 'U povijesnom testu osmogodišnje dijete postiže rezultat tipičan za desetogodišnjake. Izračunaj omjerni IQ. Možeš li istu formulu primijeniti na suvremeni dobno normirani rezultat?',
+      steps: ['Mentalna dob je 10 godina, kronološka 8.', 'IQ = 10 / 8 · 100 = 125.', 'Suvremeni rezultat opisuje položaj u dobnoj skupini, a ne omjer dobi.'],
+      answer: 'Omjerni IQ iznosi 125. Iz suvremenog rezultata ne može se na taj način izračunati mentalna dob.',
     },
     {
-      q: 'Dječak od 15 godina ima IQ 60. Kolika mu je mentalna dob i kojoj kategoriji pripada?',
-      steps: ['MD = IQ · KD / 100 = 60 · 15 / 100', 'MD = 9 godina', 'IQ 60 nalazi se u rasponu 50 – 69.'],
-      answer: 'mentalna dob 9 godina; lake intelektualne teškoće',
+      q: 'Učenici koji su tek počeli učiti hrvatski slabije rješavaju analogije s hrvatskim poslovicama. Dokazuje li to slabije zaključivanje? Predloži provjeru.',
+      steps: ['Izdvoji što zadatak traži osim zaključivanja. Treba razumjeti preneseno značenje poslovica.', 'Usporedi izvedbu na primjereno normiranim neverbalnim analogijama uz razumljive upute.', 'Ako se razlika smanji, to podupire ulogu jezičnog iskustva. I neverbalni zadaci mogu ovisiti o iskustvu.'],
+      answer: 'Ne. Poznavanje jezika i kulture može utjecati na rezultat. Usporedi ga s izvedbom na slikovnim analogijama.',
     },
   ],
 
   mistakes: [
-    '❌ Obrnut omjer (KD / MD) — dobiješ prevelik IQ za dijete s teškoćama',
-    '❌ IQ 72 svrstan u intelektualne teškoće — granica je 70',
-    '❌ Uspoređivanje s najboljim u skupini',
-    '❌ „Inteligencija je naslijeđena pa se tu ništa ne može” — okolina određuje koliko će se potencijal ostvariti',
+    '❌ Zamjena brojnika i nazivnika. Mentalna dob ide u brojnik.',
+    '❌ Zaključak da IQ 70 sam dokazuje intelektualne teškoće. Nedostaje procjena prilagodbenog ponašanja i podataka o razvoju.',
+    '❌ Uspoređivanje s najboljim u skupini umjesto s dobnim normama.',
+    '❌ Zaključak da nasljednost znači nepromjenjivost. Uvjeti razvoja također utječu na sposobnosti.',
   ],
 
   quiz: [
     {
-      q: 'Dijete od 10 godina ima mentalnu dob 7 godina. Koliki mu je IQ?',
+      q: 'Dijete od 10 godina ima mentalnu dob 7 godina. Koliki je povijesni omjerni IQ?',
       opts: ['143', '70', '107', '30'],
       answer: 1,
       exp: '7 / 10 · 100 = 70.',
     },
     {
-      q: 'Tko će prema istraživanjima imati najsličniji IQ?',
-      opts: ['braća odrasla zajedno', 'dvojajčani blizanci odrasli zajedno', 'posvojitelj i posvojeno dijete', 'jednojajčani blizanci odrasli odvojeno'],
+      q: 'Jednojajčani blizanci u uzorku imaju sličnije rezultate od dvojajčanih odraslih u usporedivim uvjetima. Što nalaz podupire?',
+      opts: ['školovanje nema učinka', 'svaki par ima jednake rezultate', 'sve su razlike nasljedne', 'genetski čimbenici pridonose razlikama'],
       answer: 3,
-      exp: 'Dijele gotovo sve gene, što nadjačava razliku u okolini.',
+      exp: 'Jednojajčani blizanci genetski su sličniji. Nalaz podupire utjecaj nasljeđa, ali ne isključuje djelovanje okoline.',
     },
     {
       q: 'Rezultat tridesetogodišnjakinje na testu inteligencije uspoređuje se s:',
-      opts: ['prosjekom tridesetogodišnjaka', 'najboljim rezultatom u skupini', 'prosjekom svih koji su taj dan rješavali test', 'rezultatom njezinih roditelja'],
+      opts: ['normama odgovarajuće dobne skupine', 'najboljim rezultatom u skupini', 'prosjekom svih koji su taj dan rješavali test', 'rezultatom njezinih roditelja'],
       answer: 0,
-      exp: 'Norma je prosjek dobne skupine.',
+      exp: 'Norme opisuju raspodjelu rezultata referentne skupine. Prosjek je samo jedan njezin pokazatelj.',
     },
     {
       q: 'Kako je inteligencija raspodijeljena u populaciji?',
@@ -131,8 +136,8 @@ const kvocijentInteligencije = {
   ultraSummary: [
     'IQ = MD / KD · 100; danas usporedba s dobnom skupinom.',
     'Prosjek 100, većina između 85 i 115.',
-    'Ispod 70 teškoće, iznad 130 darovitost.',
-    'Nasljeđe daje potencijal, okolina ga ostvaruje.',
+    'Za dijagnozu nije dovoljan sam IQ.',
+    'Razvoj ovisi o međudjelovanju nasljeđa i okoline.',
     'Test mora biti standardiziran, valjan, pouzdan i objektivan.',
   ],
 

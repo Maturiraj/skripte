@@ -103,3 +103,8 @@ Oznake su iz `katalog.js`. Test pada ako neki od 54 ishoda ostane bez poglavlja.
 
 - Sadržaj je izradio AI alat. Prije objave treba ga pregledati nastavnik psihologije. Posebno provjeriti granice kategorija IQ-a, jer se udžbenici u njima razlikuju.
 - `scripts/gen-skripta.mjs` ne pokretati za `psi`: prepisao bi `modules.js`.
+
+## Pojam i mjerenje inteligencije
+
+- [NCVVO, katalog 2026./2027., str. 10](https://www.ncvvo.hr/wp-content/uploads/2026/09/PSI-2027.pdf#page=10) — B14 i B16. Primjer s krivuljom provjeren prema drugom roku 2026., zadatak 43, str. 22 knjižice i str. 6 ključa. Nazivi za 100 i 135 slijede taj zadatak. Postotci su približne površine normalne raspodjele za zadanu ljestvicu, a ne dijagnostički pragovi.
+- [AAIDD, Defining Criteria for Intellectual Disability](https://www.aaidd.org/intellectual-disability/definition) — intelektualno funkcioniranje, prilagodbeno ponašanje i nastanak ograničenja u razvojnom razdoblju.

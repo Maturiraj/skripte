@@ -6,6 +6,7 @@ import {
   figVtGraf, figVtPovratak, figVtKocenje, figKosina, figHorizontalniHitac,
   figRavnotezaSila, figSilaOpruge, figProjekcijaRada, figImpulsPovrsina,
   figKruznaBrzina, figUzgonTlak,
+  figStGraf, figDrugiZakon, figTrenje, figVertikalniHitac, figEnergija, figOcuvanjeP, figSatelit,
 } from '../figures.js'
 
 const pravocrtnoGibanje = {
@@ -56,6 +57,7 @@ const pravocrtnoGibanje = {
       content:
         'Srednju putnu brzinu dobiješ dijeljenjem ukupnog puta s ukupnim vremenom. Obična aritmetička sredina dviju stalnih brzina vrijedi za dionice jednakog trajanja. Kod stalne akceleracije izraz (v₀ + v)/2 daje srednju predznačenu brzinu, odnosno pomak po jedinici vremena.',
       table: null,
+      figure: figStGraf,
     },
     {
       heading: 'Kočenje na grafu brzine',
@@ -178,6 +180,7 @@ const newtonoviZakoni = {
           ['okomit zid (sila F pritišće o zid)', 'F'],
         ],
       },
+      figure: figTrenje,
     },
     {
       heading: 'Kosina',
@@ -197,6 +200,7 @@ const newtonoviZakoni = {
       content:
         'Dva utega preko nepomične koloture imaju jednaku akceleraciju i, uz zanemarivu masu niti i koloture, jednaku napetost niti. Napiši II. zakon za svako tijelo i zbroji jednadžbe: napetost se poništi, a = (m₁ − m₂)g/(m₁ + m₂).',
       table: null,
+      figure: figDrugiZakon,
     },
   ],
 
@@ -315,6 +319,7 @@ const hitci = {
       content:
         'Vertikalni hitac doseže h = v₀²/(2g) za t = v₀/g i vraća se jednako dugo. Kod horizontalnog hica brzina pri udaru je v = √(v₀² + v_y²), jer su komponente okomite. Putanja je dio parabole.',
       table: null,
+      figure: figVertikalniHitac,
     },
   ],
 
@@ -409,6 +414,7 @@ const kolicinaGibanja = {
       content:
         'Odaberi pozitivan smjer i svakoj brzini daj predznak. Lopta koja udari o zid brzinom v i odbije se istom brzinom ima promjenu količine gibanja 2mv, a ne nula: brzina je promijenila smjer.',
       table: null,
+      figure: figOcuvanjeP,
     },
     {
       heading: 'Jednak impuls pri različitom trajanju',
@@ -525,6 +531,7 @@ const radIEnergija = {
           ['klizanje uz trenje na putu s', 'izgubljeno μFₚs'],
         ],
       },
+      figure: figEnergija,
     },
     {
       heading: 'Kako kut utječe na rad',
@@ -739,6 +746,7 @@ const gravitacija = {
       content:
         'Gravitacija ima ulogu centripetalne sile: GmM/r² = mv²/r, pa je v = √(GM/r). Uvrstimo v = 2πr/T i dobijemo T² = 4π²r³/(GM), odnosno masu središnjeg tijela M = 4π²r³/(GT²). To je III. Keplerov zakon: T²/r³ jednako je za sve satelite istog tijela.',
       table: null,
+      figure: figSatelit,
     },
     {
       heading: 'Kako veličine ovise o r',

@@ -11,7 +11,7 @@
  */
 'use client';
 
-import { primjerPisanja } from './primjerPisanja';
+import { ogledniEseji } from './primjerPisanja';
 import ChapterWrapper from './ChapterWrapper';
 import { SHARED_LANG_CSS } from './shared-lang-styles';
 
@@ -278,6 +278,8 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
       <button type="button" class="nb-btn primary" onclick="sw(6)" style="flex-shrink:0">Vidi više →</button>
     </div>
 
+    ${ogledniEseji()}
+
     <!-- ═══════════════════════════════════
          20 NAJČEŠĆIH GREŠAKA · ŠKOLSKI ESEJ
     ═══════════════════════════════════ -->
@@ -308,8 +310,6 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
       </div>
     </div>
     
-    ${primjerPisanja('Hamlet')}
-
     <div style="display:grid;gap:8px;margin:16px 0">
       
       <details class="ncvvo-detail">
@@ -5168,6 +5168,26 @@ hr:not([class]){
 .tbl-cell { padding: 8px 10px; }
 
 .tbl-cell-bold { padding: 8px 10px; font-weight: 700; }
+
+[aria-label="Ogledni eseji"] summary:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 4px;
+}
+[aria-label="Ogledni eseji"] summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  min-height: 32px;
+}
+[aria-label="Ogledni eseji"] summary::after {
+  content: "+";
+  color: var(--gold);
+  font-size: 19px;
+}
+[aria-label="Ogledni eseji"] details[open] > summary::after {
+  content: "−";
+}
 
 .ncvvo-summary {
   cursor: pointer;

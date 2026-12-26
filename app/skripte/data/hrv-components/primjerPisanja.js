@@ -23,3 +23,21 @@ export function primjerPisanja(naziv) {
     ${checks.map(([q,a]) => otkrij(q, tekst([a]))).join('')}
   </section>`
 }
+
+export function ogledniEseji() {
+  const izbor = [
+    ['Stranac', 'Albert Camus · Stranac'],
+    ['Zlocin', 'Fjodor M. Dostojevski · Zločin i kazna'],
+    ['Stanac', 'Marin Držić · Novela od Stanca'],
+    ['Matos', 'Antun Gustav Matoš · Izbor iz novela'],
+    ['Hamlet', 'William Shakespeare · Hamlet'],
+    ['Simic', 'Antun Branko Šimić · Izbor iz poezije'],
+  ]
+  return `<section aria-label="Ogledni eseji" style="margin:24px 0;overflow-wrap:anywhere">
+    <h2 style="font-size:20px;color:var(--gold)">Ogledni eseji za 2026./2027.</h2>
+    <p class="prose">Odaberi djelo. Pronađi zadane ulomke u svojem izdanju i napiši najmanje 440 riječi. Primjeri su autorska rješenja za vježbu. Drukčiju tezu možeš obraniti dokazima iz djela.</p>
+    <div style="display:grid;grid-template-columns:minmax(0,1fr);gap:8px">
+      ${izbor.map(([key,label]) => otkrij(label, primjerPisanja(key))).join('')}
+    </div>
+  </section>`
+}

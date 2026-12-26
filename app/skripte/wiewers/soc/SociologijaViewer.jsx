@@ -2,6 +2,9 @@
 import { useState } from 'react'
 import { SOC_RAZINA } from '../../data/sociologija/index'
 
+import SocLesson from './SocLesson'
+
+const ispit = new Date('2027-06-04T14:00:00+02:00')
 const COLOR = '#e9b446'
 const COLOR_DIM = 'rgba(233,180,70,.10)'
 const COLOR_BORDER = 'rgba(233,180,70,.25)'
@@ -56,13 +59,8 @@ export default function SociologijaViewer({ subject, onBack }) {
           </span>
         </div>
 
-        {/* Full-doc iframe — srcDoc renders complete HTML including its own CSS/JS/fonts */}
-        <iframe
-          srcDoc={chapterHtml}
-          style={{ flex: 1, width: '100%', border: 'none', display: 'block' }}
-          sandbox="allow-scripts allow-same-origin allow-forms allow-popups"
-          title={`Sociologija · ${chapterMeta?.naslov}`}
-        />
+        <SocLesson key={selectedChapterId} chapter={chapterMeta} html={chapterHtml}
+          chapters={razina.poglavlja} onSelect={setSelectedChapterId} />
       </div>
     )
   }
@@ -146,7 +144,9 @@ export default function SociologijaViewer({ subject, onBack }) {
         </div>
 
         <p style={{ fontSize: 15, color: 'var(--muted)', lineHeight: 1.7, maxWidth: 540, margin: '0 0 32px' }}>
-          Kompletna priprema za maturu iz sociologije. Klasici, teorije, metode i koncepti — sve što treba znati.
+          Prvi rok · {ispit.toLocaleString('hr-HR', { timeZone: 'Europe/Zagreb', dateStyle: 'long', timeStyle: 'short' })}
+          <br />
+          <a style={{color: COLOR}} href="https://www.ncvvo.hr/wp-content/uploads/2026/09/SOC-2027.pdf" target="_blank" rel="noopener noreferrer">Ispitni katalog NCVVO-a (PDF)</a>
         </p>
 
         {/* Chapter list */}

@@ -1,15 +1,14 @@
-// Auto-generated from Maturiraj_Sociologija_S01_FINAL.html
-// Do not edit manually — rebuild from source HTML
-
+// S01 · uvoz_sociologije.py
 export const sociologijaS01Html = `<!DOCTYPE html>
+
 <html lang="hr">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<head><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <title>Maturiraj.hr — Sociologija · S01 · Sociološka imaginacija</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;500;700&family=Outfit:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+
+
 <style>
 
 /* ══ PRINT MODE ══ */
@@ -503,631 +502,547 @@ body::after{content:'';position:fixed;inset:0;background:radial-gradient(ellipse
 .discere-mini a:hover{text-decoration:underline}
 @media(max-width:720px){.discere-banner{flex-direction:column;text-align:center;gap:12px}.discere-cta{width:100%;justify-content:center}}
 </style>
-</head>
+<style>@media(max-width:720px){.tabs-wrap{padding-left:58px!important}.sb-hamburger{top:5px;left:8px}.main{min-width:0}.sec-hdr,.slbl,.bc{flex-wrap:wrap}.sec-badge,.slbl,.bc span{min-width:0;max-width:100%;white-space:normal!important;line-height:1.55}.read-time{flex-shrink:0}.scroll-hint{max-width:100%;overflow-x:auto}}.cp-item{scroll-margin-top:85px}.nav-row{flex-wrap:wrap;gap:8px}.nav-row .nb{white-space:normal}.sb-item{line-height:1.5}body{overflow-wrap:anywhere}</style></head>
 <body>
 <div class="shell">
 <div class="sb-hamburger" onclick="toggleSidebar()"><span></span><span></span><span></span></div>
 <div class="sb-overlay" id="overlay" onclick="closeSidebar()"></div>
 <nav class="sidebar" id="sidebar">
-  <div class="sb-brand"><div class="sb-logo">🏛</div><div><div class="sb-name">Maturiraj.hr</div><div class="sb-sub">sociologija</div></div></div>
-  <div class="sb-prog-wrap">
-    <div class="sb-prog-label"><span>napredak</span><span id="prog-pct">0%</span></div>
-    <div class="sb-prog-track"><div class="sb-prog-bar" id="prog-bar" style="width:0%"></div></div>
-  </div>
-  <div class="sb-era">// 1. Sociološka imaginacija</div>
-  <a class="sb-item active" href="#"><span class="sb-dot"></span>S01 · Sociološka imaginacija</a>
-  <a class="sb-item" href="#"><span class="sb-dot"></span>S02 · Metode istraživanja</a>
-  <a class="sb-item" href="#"><span class="sb-dot"></span>S03 · Razvoj društava</a>
-  <a class="sb-item" href="#"><span class="sb-dot"></span>S04 · Perspektive</a>
-  <a class="sb-item" href="#"><span class="sb-dot"></span>S05 · Klasični autori</a>
-  <div class="sb-era">// 2. Pojedinac i društvo</div>
-  <a class="sb-item" href="#"><span class="sb-dot"></span>S06 · Kultura</a>
-  <a class="sb-item" href="#"><span class="sb-dot"></span>S07 · Stratifikacija</a>
-  <a class="sb-item" href="#"><span class="sb-dot"></span>S08 · Pokretljivost</a>
-  <a class="sb-item" href="#"><span class="sb-dot"></span>S09 · Identitet</a>
-  <a class="sb-item" href="#"><span class="sb-dot"></span>S10 · Obitelj i brak</a>
-  <div class="sb-era">// 3. Analiza društva</div>
-  <a class="sb-item" href="#"><span class="sb-dot"></span>S11 · Socijalizacija</a>
-  <a class="sb-item" href="#"><span class="sb-dot"></span>S12 · Struktura</a>
-  <a class="sb-item" href="#"><span class="sb-dot"></span>S13 · Obrazovanje</a>
-  <a class="sb-item" href="#"><span class="sb-dot"></span>S14 · Religija</a>
-  <a class="sb-item" href="#"><span class="sb-dot"></span>S15 · Rad i ekonomija</a>
-  <a class="sb-item" href="#"><span class="sb-dot"></span>S16 · Urbanizacija</a>
-  <a class="sb-item" href="#"><span class="sb-dot"></span>S17 · Globalizacija</a>
-  <a class="sb-item" href="#"><span class="sb-dot"></span>S18 · Metode - detalji</a>
-  <div style="padding:10px 14px;margin-top:auto">
-    <a href="https://discere.app" target="_blank" rel="noopener" style="display:flex;align-items:center;gap:8px;padding:10px 12px;background:rgba(233,180,70,.06);border:1px solid rgba(233,180,70,.18);border-radius:8px;text-decoration:none;transition:border-color .15s" onmouseover="this.style.borderColor='rgba(233,180,70,.4)'" onmouseout="this.style.borderColor='rgba(233,180,70,.18)'">
-      <div style="width:22px;height:22px;border-radius:6px;background:linear-gradient(135deg,#DAA520,#f5d170);display:flex;align-items:center;justify-content:center;font-family:var(--display);font-size:11px;font-weight:900;color:#120900;flex-shrink:0">D</div>
-      <div style="min-width:0">
-        <div style="font-family:var(--display);font-size:9px;font-weight:700;color:#DAA520;letter-spacing:1px">DISCERE</div>
-        <div style="font-family:var(--mono);font-size:8px;color:var(--t3);line-height:1.4">Zadaci s matura 2010.–2025.</div>
-      </div>
-    </a>
-  </div>
-  <div class="sb-footer">01 / 18 · sociološka imaginacija<br>maturiraj.hr · sociologija · final</div>
-</nav>
+<div class="sb-brand"><div class="sb-logo">🏛</div><div><div class="sb-name">Maturiraj.hr</div><div class="sb-sub">sociologija</div></div></div>
+<div class="sb-prog-wrap">
+<div class="sb-prog-label"><span>napredak</span><span id="prog-pct">0%</span></div>
+<div class="sb-prog-track"><div class="sb-prog-bar" id="prog-bar" style="width:0%"></div></div>
+</div>
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div style="padding:10px 14px;margin-top:auto">
+
+</div>
+<a class="sb-item active" href="#" onclick="goSoc(1);return false">S01 · Sociološka imaginacija</a><a class="sb-item" href="#" onclick="goSoc(2);return false">S02 · Metode istraživanja</a><a class="sb-item" href="#" onclick="goSoc(3);return false">S03 · Razvoj društava</a><a class="sb-item" href="#" onclick="goSoc(4);return false">S04 · Kultura i devijantnost</a><a class="sb-item" href="#" onclick="goSoc(5);return false">S05 · Socijalizacija i identitet</a><a class="sb-item" href="#" onclick="goSoc(6);return false">S06 · Stratifikacija i pokretljivost</a><a class="sb-item" href="#" onclick="goSoc(7);return false">S07 · Siromaštvo i isključenost</a><a class="sb-item" href="#" onclick="goSoc(8);return false">S08 · Obitelj i brak</a><a class="sb-item" href="#" onclick="goSoc(9);return false">S09 · Obrazovanje i školstvo</a><a class="sb-item" href="#" onclick="goSoc(10);return false">S10 · Religija i ideologija</a><a class="sb-item" href="#" onclick="goSoc(11);return false">S11 · Rad i ekonomija</a><a class="sb-item" href="#" onclick="goSoc(12);return false">S12 · Društvene promjene</a><div class="sb-footer">S01 / 12 · Sociološka imaginacija</div>
+</nav>
 <main class="main">
 <div class="content-wrap">
-  <div class="bc"><span>maturiraj.hr</span><span class="bc-sep">/</span><span>sociologija</span><span class="bc-sep">/</span><span class="bc-cur">S01 · Sociološka imaginacija</span></div>
+<div class="bc"><span>maturiraj.hr</span><span class="bc-sep">/</span><span>sociologija</span><span class="bc-sep">/</span><span class="bc-cur">S01 · Sociološka imaginacija</span></div>
+<div class="hero">
+<div class="hero-orb-a"></div><div class="hero-orb-b"></div>
+<div class="hero-chapter">S01  ·  Područje 1  ·  Temelj</div>
+<div class="hero-title">Sociološka<br/><span>imaginacija</span></div>
+<div class="hero-sub">Sposobnost da vidiš vezu između osobnog života i društvenih sila koje te oblikuju. Mills, Berger, Durkheim, Weber — sve počinje ovdje.</div>
+<div class="hero-meta">
+<span class="hchip am">⏱ 30 min</span>
+<span class="hchip ho">★ Temelj mature</span>
+<span class="hchip vi">📊 ~8 bodova</span>
+</div>
+<div class="hero-progress-row">
+<div class="hero-ring" id="hero-ring">
+<svg viewbox="0 0 52 52"><circle cx="26" cy="26" fill="none" r="22" stroke="rgba(218,165,32,.12)" stroke-width="4"></circle><circle cx="26" cy="26" fill="none" id="hero-ring-circle" r="22" stroke="url(#ring-grad)" stroke-dasharray="138.23" stroke-dashoffset="138.23" stroke-linecap="round" stroke-width="4"></circle><defs><lineargradient id="ring-grad" x1="0%" x2="100%" y1="0%" y2="0%"><stop offset="0%" style="stop-color:#8B6914"></stop><stop offset="100%" style="stop-color:#F0C040"></stop></lineargradient></defs></svg>
+<div class="hero-ring-text" id="hero-ring-text">0%</div>
+</div>
+<div>
+<div id="hero-prog-lbl" style="font-family:var(--mono);font-size:10px;color:var(--t3)">0 / 7 tabova završeno</div>
+<div class="pt" style="margin-top:4px"><div class="pb" id="hero-pb" style="width:0%"></div></div>
+</div>
+</div>
+</div>
+<!-- TABS — sticky bar with scroll indicators -->
+<div class="tabs-wrap" id="tabs-wrap">
+<div class="tabs" id="tabbar">
+<div class="tab on" id="tab-0" onclick="sw(0)">📖 Gradivo<span class="tab-badge">✓</span></div>
+<div class="tab" id="tab-1" onclick="sw(1)">🔬 Perspektive<span class="tab-badge">✓</span></div>
+<div class="tab" id="tab-2" onclick="sw(2)">🃏 Kartice<span class="tab-badge">✓</span></div>
+<div class="tab" id="tab-3" onclick="sw(3)">📍 Scenariji<span class="tab-badge">✓</span></div>
+<div class="tab" id="tab-4" onclick="sw(4)">⚡ Drill<span class="tab-badge">✓</span></div>
+<div class="tab" id="tab-5" onclick="sw(5)">🎯 Poveži<span class="tab-badge">✓</span></div>
+<div class="tab" id="tab-6" onclick="sw(6)">🧠 Kviz<span class="tab-badge">✓</span></div>
+<div class="tab" id="tab-7" onclick="sw(7)">✅ Checkpoint<span class="tab-badge">✓</span></div>
+</div>
+</div>
+<div class="tabs-spacer"></div>
+<!-- ═══════ TAB 0 · GRADIVO ═══════ -->
+<div class="layer on" id="l0">
+<div class="tags"><span class="pill p-am">Mills</span><span class="pill p-ho">Durkheim</span><span class="pill p-v">Weber</span><span class="pill p-g">metode</span><span class="pill p-cr">mikro/makro</span></div>
+<div class="slbl">01 · Sociološka imaginacija — temelj <span class="read-time">⏱ 2 min</span></div>
+<div class="box-int">
+<div class="box-int-lbl">🎯 Sociološki pogled na svijet</div>
+<div class="box-int-txt">Tvoj prijatelj padne maturu. <strong>Zdravorazumski:</strong> „Nije dovoljno učio." <strong>Sociološki:</strong> Možda dolazi iz radničke obitelji, nema pristup instrukcijama, škola u manjem mjestu ima lošije resurse. <em>Sociološka imaginacija</em> = sposobnost da osobni problem vidiš kao dio društvenog obrasca.<br/><br/><strong>C. Wright Mills</strong> → sociološka imaginacija = veza biografije i povijesti društva<br/><strong>Peter Berger</strong> → sociološko gledište = <em>prepoznavanje općeg u pojedinačnome</em></div>
+</div>
+<div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">02 · Durkheimove društvene činjenice</div><span class="read-time">⏱ 3 min</span><div class="sec-line"></div></div>
+<div class="prose"><strong>Émile Durkheim</strong> definira <em>društvene činjenice</em> = načini razmišljanja, djelovanja i osjećanja koji su <strong>izvanjski pojedincu</strong> i nameću mu se <strong>prinudnom snagom</strong>. Na primjeru samoubojstava pokazao da i najosobnije odluke imaju društvene uzroke.</div>
+<div class="box-key">
+<div class="box-key-lbl">📌 Dva ključna Durkheimova pojma</div>
+<div class="box-key-txt"><strong>Integracija</strong> = snaga povezanosti pojedinca s grupom (jaka → altruistično, slaba → egoistično samoubojstvo). <strong>Regulacija</strong> = kontrola želja normama (jaka → fatalističko, slaba → anomično). Ova dva pojma su motor cijele teorije.</div>
+</div>
+<!-- SVG: 4 tipa samoubojstava -->
+<div class="av-canvas">
+<div class="av-title">⚖ Durkheimova 4 tipa samoubojstava — klikni za detalje</div>
+<svg style="max-width:100%;height:auto" viewbox="0 0 680 340" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<lineargradient id="g1" x1="0%" x2="100%" y1="0%" y2="100%"><stop offset="0%" style="stop-color:#8B6914"></stop><stop offset="100%" style="stop-color:#DAA520"></stop></lineargradient>
+<lineargradient id="g2" x1="0%" x2="100%" y1="0%" y2="100%"><stop offset="0%" style="stop-color:#C0392B"></stop><stop offset="100%" style="stop-color:#E74C3C"></stop></lineargradient>
+<lineargradient id="g3" x1="0%" x2="100%" y1="0%" y2="100%"><stop offset="0%" style="stop-color:#7C5CBF"></stop><stop offset="100%" style="stop-color:#9B59B6"></stop></lineargradient>
+<lineargradient id="g4" x1="0%" x2="100%" y1="0%" y2="100%"><stop offset="0%" style="stop-color:#27AE60"></stop><stop offset="100%" style="stop-color:#2ECC71"></stop></lineargradient>
+</defs>
+<!-- Axis lines -->
+<line stroke="rgba(218,165,32,.15)" stroke-dasharray="4,4" stroke-width="1" x1="340" x2="340" y1="48" y2="310"></line>
+<line stroke="rgba(218,165,32,.15)" stroke-dasharray="4,4" stroke-width="1" x1="40" x2="640" y1="178" y2="178"></line>
+<!-- Top axis: INTEGRACIJA -->
+<text fill="#5A4828" font-family="Outfit" font-size="10" letter-spacing="1" text-anchor="middle" x="170" y="28">← preslaba INTEGRACIJA</text>
+<text fill="#5A4828" font-family="Outfit" font-size="10" letter-spacing="1" text-anchor="middle" x="510" y="28">presnažna INTEGRACIJA →</text>
+<!-- Left axis: REGULACIJA (vertical, outside cards) -->
+<text fill="#5A4828" font-family="Outfit" font-size="8" letter-spacing="1" text-anchor="middle" x="28" y="110">preslaba</text>
+<text fill="#5A4828" font-family="Outfit" font-size="8" letter-spacing="1" text-anchor="middle" x="28" y="122">REGULAC.</text>
+<text fill="#5A4828" font-family="Outfit" font-size="10" text-anchor="middle" x="28" y="134">↑</text>
+<text fill="#5A4828" font-family="Outfit" font-size="8" letter-spacing="1" text-anchor="middle" x="28" y="240">presnažna</text>
+<text fill="#5A4828" font-family="Outfit" font-size="8" letter-spacing="1" text-anchor="middle" x="28" y="252">REGULAC.</text>
+<text fill="#5A4828" font-family="Outfit" font-size="10" text-anchor="middle" x="28" y="264">↓</text>
+<!-- Egoistično (preslaba integracija, preslaba regulacija) -->
+<g class="svg-hotspot" onclick="showSvgTt(event,'Egoistično samoubojstvo','&lt;strong&gt;Preslaba integracija.&lt;/strong&gt; Pojedinac slabo povezan s grupom. Tipično za moderna društva — usamljenost, individualizam. Primjer: samac bez obitelji i zajednice.')">
+<rect fill="rgba(218,165,32,.06)" height="100" rx="12" stroke="rgba(218,165,32,.2)" stroke-width="1" width="260" x="55" y="55"></rect>
+<circle cx="185" cy="78" fill="url(#g1)" opacity=".8" r="8"></circle>
+<text fill="#F0C040" font-family="Outfit" font-size="14" font-weight="700" text-anchor="middle" x="185" y="100">EGOISTIČNO</text>
+<text fill="#A89860" font-family="Lora" font-size="11" text-anchor="middle" x="185" y="120">preslaba integracija</text>
+<text fill="#5A4828" font-family="JetBrains Mono" font-size="8" text-anchor="middle" x="185" y="142">↗ klikni</text>
+</g>
+<!-- Altruistično (presnažna integracija, preslaba regulacija) -->
+<g class="svg-hotspot" onclick="showSvgTt(event,'Altruistično samoubojstvo','&lt;strong&gt;Presnažna integracija.&lt;/strong&gt; Žrtvovanje za grupu. Primjer: kamikaza piloti, sati u Indiji. Grupa je sve, pojedinac je ništa.')">
+<rect fill="rgba(124,92,191,.06)" height="100" rx="12" stroke="rgba(124,92,191,.2)" stroke-width="1" width="260" x="365" y="55"></rect>
+<circle cx="495" cy="78" fill="url(#g3)" opacity=".8" r="8"></circle>
+<text fill="#9B59B6" font-family="Outfit" font-size="14" font-weight="700" text-anchor="middle" x="495" y="100">ALTRUISTIČNO</text>
+<text fill="#A89860" font-family="Lora" font-size="11" text-anchor="middle" x="495" y="120">presnažna integracija</text>
+<text fill="#5A4828" font-family="JetBrains Mono" font-size="8" text-anchor="middle" x="495" y="142">↗ klikni</text>
+</g>
+<!-- Anomično (preslaba integracija, presnažna regulacija) -->
+<g class="svg-hotspot" onclick="showSvgTt(event,'Anomično samoubojstvo','&lt;strong&gt;Preslaba regulacija.&lt;/strong&gt; Norme se raspadaju, želje su nekontrolirane. U ekonomskim krizama — i pozitivnim i negativnim! Brza promjena → anomija.')">
+<rect fill="rgba(192,57,43,.06)" height="100" rx="12" stroke="rgba(192,57,43,.2)" stroke-width="1" width="260" x="55" y="200"></rect>
+<circle cx="185" cy="223" fill="url(#g2)" opacity=".8" r="8"></circle>
+<text fill="#E74C3C" font-family="Outfit" font-size="14" font-weight="700" text-anchor="middle" x="185" y="245">ANOMIČNO</text>
+<text fill="#A89860" font-family="Lora" font-size="11" text-anchor="middle" x="185" y="265">preslaba regulacija</text>
+<text fill="#5A4828" font-family="JetBrains Mono" font-size="8" text-anchor="middle" x="185" y="285">↗ klikni</text>
+</g>
+<!-- Fatalističko (presnažna integracija, presnažna regulacija) -->
+<g class="svg-hotspot" onclick="showSvgTt(event,'Fatalističko samoubojstvo','&lt;strong&gt;Presnažna regulacija.&lt;/strong&gt; Pretjerana kontrola guši svaki izbor. Primjer: rob, zatvorenik bez nade. Norme su toliko jake da nema izlaza.')">
+<rect fill="rgba(39,174,96,.06)" height="100" rx="12" stroke="rgba(39,174,96,.2)" stroke-width="1" width="260" x="365" y="200"></rect>
+<circle cx="495" cy="223" fill="url(#g4)" opacity=".8" r="8"></circle>
+<text fill="#2ECC71" font-family="Outfit" font-size="14" font-weight="700" text-anchor="middle" x="495" y="245">FATALISTIČKO</text>
+<text fill="#A89860" font-family="Lora" font-size="11" text-anchor="middle" x="495" y="265">presnažna regulacija</text>
+<text fill="#5A4828" font-family="JetBrains Mono" font-size="8" text-anchor="middle" x="495" y="285">↗ klikni</text>
+</g>
+</svg>
+</div>
+<div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">03 · Weber — djelovanje i struktura</div><span class="read-time">⏱ 2 min</span><div class="sec-line"></div></div>
+<div class="prose"><strong>Max Weber</strong> razlikuje <em>socijalnu akciju</em> (djelovanje koje uzima u obzir druge) i <em>socijalnu strukturu</em> (trajan skup odnosa). Uvodi <strong>Verstehen</strong> — razumijevanje značenja koje ljudi pridaju djelovanju.</div>
+<div class="con">
+<div class="cr"><div class="ck">🔄 Tradicionalno</div><div class="cv">Iz navike. <strong>Slaviš Božić jer obitelj uvijek slavi</strong> — bez razmišljanja.</div></div>
+<div class="cr"><div class="ck">💥 Afektivno</div><div class="cv">Vođeno emocijama. <strong>Udariš stol od ljutnje</strong> — nema kalkulacije.</div></div>
+<div class="cr"><div class="ck">⚖ Vrijed.-racionalno</div><div class="cv">Vođeno vrijednostima. <strong>Ideš na prosvjed</strong> jer vjeruješ u pravednost, bez obzira na cijenu.</div></div>
+<div class="cr"><div class="ck">🎯 Svrhovito-racion.</div><div class="cv">Biraš najbolje sredstvo za cilj. <strong>Učiš sociologiju za upis</strong> — čista kalkulacija.</div></div>
+</div>
+<div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">04 · Mikro vs Makro + Merton</div><span class="read-time">⏱ 1 min</span><div class="sec-line"></div></div>
+<div class="sg">
+<div class="sc"><div class="sc-ico si-am">MIKRO</div><div class="sc-name">Mikrosociologija</div><div class="sc-desc">Interakcija licem-u-lice · svakodnevica · simboli i značenja</div></div>
+<div class="sc"><div class="sc-ico si-v">MAKRO</div><div class="sc-name">Makrosociologija</div><div class="sc-desc">Velike institucije · sustavi · klase · struktura društva</div></div>
+<div class="sc"><div class="sc-ico si-g">MERTON</div><div class="sc-name">Manifestne funkcije</div><div class="sc-desc">Namjeravane, svjesne posljedice djelovanja</div></div>
+<div class="sc"><div class="sc-ico si-r">MERTON</div><div class="sc-name">Latentne funkcije</div><div class="sc-desc">Nenamjeravane, nespoznate posljedice · Efekt agregacije!</div></div>
+</div>
+<div class="box-warn">
+<div class="bw-ico">⚠️</div>
+<div class="bw-body">
+<div class="bw-title">Top 3 greške na maturi — Područje 1</div>
+<div class="bw-txt">1. Miješanje <strong>sociološke imaginacije</strong> (Mills = sposobnost) i <strong>društvenih činjenica</strong> (Durkheim = pojave). 2. Zaboravljanje da <strong>anomija</strong> nastaje i kod pozitivnih ekonomskih promjena, ne samo negativnih. 3. Weberova <strong>4 tipa djelovanja</strong>: svrhovito-racionalno (instrumentalno), vrijednosno-racionalno, afektivno, tradicionalno — „instrumentalno" JEST jedan od njih.</div>
+</div>
+</div>
+<div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">05 · Marxova baza i nadgradnja</div><span class="read-time">⏱ 2 min</span><div class="sec-line"></div></div>
+<div class="prose"><strong>Karl Marx</strong>: ekonomski odnosi (baza) određuju sve ostale institucije (nadgradnju). Ovo je temelj konfliktne perspektive.</div>
+<!-- SVG: Marx baza/nadgradnja -->
+<div class="av-canvas">
+<div class="av-title">🏗️ Marxova baza i nadgradnja — klikni za detalje</div>
+<svg style="max-width:100%;height:auto" viewbox="0 0 680 300" xmlns="http://www.w3.org/2000/svg">
+<!-- Nadgradnja (top) -->
+<g class="svg-hotspot" onclick="showSvgTt(event,'Nadgradnja (superstruktura)','&lt;strong&gt;Sve institucije koje proizlaze iz ekonomske baze:&lt;/strong&gt; pravo, religija, obrazovanje, obitelj, država, politika, kultura, moral. Marx to naziva IDEOLOGIJOM — služi za opravdavanje postojećeg poretka i održavanje vlasti vladajuće klase.')">
+<rect fill="rgba(192,57,43,.06)" height="130" rx="16" stroke="rgba(192,57,43,.22)" stroke-width="1.5" width="500" x="90" y="15"></rect>
+<text fill="#E74C3C" font-family="Outfit" font-size="12" font-weight="700" letter-spacing="2" text-anchor="middle" x="340" y="42">NADGRADNJA (SUPERSTRUKTURA)</text>
+<text fill="#F0E0B0" font-family="Lora" font-size="12" text-anchor="middle" x="340" y="65">= ideologija</text>
+<rect fill="rgba(192,57,43,.1)" height="46" rx="8" width="80" x="115" y="80"></rect><text fill="#E74C3C" font-family="Outfit" font-size="10" font-weight="600" text-anchor="middle" x="155" y="100">Pravo</text><text fill="#A89860" font-family="Lora" font-size="9" text-anchor="middle" x="155" y="118">zakoni</text>
+<rect fill="rgba(192,57,43,.1)" height="46" rx="8" width="80" x="210" y="80"></rect><text fill="#E74C3C" font-family="Outfit" font-size="10" font-weight="600" text-anchor="middle" x="250" y="100">Religija</text><text fill="#A89860" font-family="Lora" font-size="9" text-anchor="middle" x="250" y="118">moral</text>
+<rect fill="rgba(192,57,43,.1)" height="46" rx="8" width="80" x="305" y="80"></rect><text fill="#E74C3C" font-family="Outfit" font-size="10" font-weight="600" text-anchor="middle" x="345" y="100">Škola</text><text fill="#A89860" font-family="Lora" font-size="9" text-anchor="middle" x="345" y="118">obrazov.</text>
+<rect fill="rgba(192,57,43,.1)" height="46" rx="8" width="80" x="400" y="80"></rect><text fill="#E74C3C" font-family="Outfit" font-size="10" font-weight="600" text-anchor="middle" x="440" y="100">Obitelj</text><text fill="#A89860" font-family="Lora" font-size="9" text-anchor="middle" x="440" y="118">srodstvo</text>
+<rect fill="rgba(192,57,43,.1)" height="46" rx="8" width="80" x="495" y="80"></rect><text fill="#E74C3C" font-family="Outfit" font-size="10" font-weight="600" text-anchor="middle" x="535" y="100">Država</text><text fill="#A89860" font-family="Lora" font-size="9" text-anchor="middle" x="535" y="118">politika</text>
+</g>
+<!-- Arrow -->
+<text fill="#DAA520" font-family="Outfit" font-size="16" text-anchor="middle" x="340" y="170">▲ ODREĐUJE ▲</text>
+<!-- Baza (bottom) -->
+<g class="svg-hotspot" onclick="showSvgTt(event,'Baza (osnovica)','&lt;strong&gt;Ukupnost proizvodnih odnosa&lt;/strong&gt; — tko posjeduje sredstva za proizvodnju (tvornice, zemlju, kapital)? Vlasnici (buržoazija) vs radnici (proletarijat). Ekonomski odnosi su TEMELJ svega — sve ostalo je nadgradnja.')">
+<rect fill="rgba(218,165,32,.08)" height="90" rx="16" stroke="rgba(218,165,32,.3)" stroke-width="2" width="400" x="140" y="190"></rect>
+<text fill="#F0C040" font-family="Outfit" font-size="14" font-weight="800" letter-spacing="2" text-anchor="middle" x="340" y="218">BAZA (OSNOVICA)</text>
+<text fill="#F0E0B0" font-family="Lora" font-size="13" text-anchor="middle" x="340" y="242">= proizvodni odnosi (ekonomija)</text>
+<text fill="#A89860" font-family="Lora" font-size="11" text-anchor="middle" x="340" y="265">Buržoazija (vlasnici) ⚔ Proletarijat (radnici)</text>
+</g>
+</svg>
+</div>
+<div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">06 · Durkheimova solidarnost</div><span class="read-time">⏱ 1 min</span><div class="sec-line"></div></div>
+<!-- SVG: Mehanička vs Organska -->
+<div class="av-canvas">
+<div class="av-title">🤝 Mehanička vs Organska solidarnost</div>
+<svg style="max-width:100%;height:auto" viewbox="0 0 680 200" xmlns="http://www.w3.org/2000/svg">
+<g class="svg-hotspot" onclick="showSvgTt(event,'Mehanička solidarnost','&lt;strong&gt;Tradicionalna društva s manje razvijenom podjelom rada.&lt;/strong&gt; Ljudi obavljaju slične poslove → slična iskustva → snažan osjećaj pripadnosti zajednici. Kolektivna svijest je jaka. Primjer: selo gdje svi rade na polju.')">
+<rect fill="rgba(218,165,32,.06)" height="170" rx="14" stroke="rgba(218,165,32,.22)" stroke-width="1.5" width="300" x="20" y="15"></rect>
+<text fill="#F0C040" font-family="Outfit" font-size="13" font-weight="700" text-anchor="middle" x="170" y="42">MEHANIČKA SOLIDARNOST</text>
+<text fill="#A89860" font-family="Lora" font-size="11" text-anchor="middle" x="170" y="66">Tradicionalna društva</text>
+<circle cx="130" cy="100" fill="rgba(218,165,32,.2)" r="12"></circle><circle cx="160" cy="100" fill="rgba(218,165,32,.2)" r="12"></circle><circle cx="190" cy="100" fill="rgba(218,165,32,.2)" r="12"></circle>
+<text fill="#F0E0B0" font-family="Lora" font-size="10" text-anchor="middle" x="170" y="130">Slični poslovi → slična iskustva</text>
+<text fill="#A89860" font-family="Lora" font-size="10" text-anchor="middle" x="170" y="148">Jaka kolektivna svijest</text>
+<text fill="#5A4828" font-family="JetBrains Mono" font-size="8" text-anchor="middle" x="170" y="172">↗ klikni za detalje</text>
+</g>
+<text fill="#5A4828" font-family="Outfit" font-size="20" text-anchor="middle" x="340" y="105">→</text>
+<g class="svg-hotspot" onclick="showSvgTt(event,'Organska solidarnost','&lt;strong&gt;Moderna društva s razvijenom podjelom rada i specijalizacijom.&lt;/strong&gt; Ljudi rade RAZLIČITE poslove → trebaju jedni druge za usluge → međuovisnost je temelj solidarnosti. Primjer: liječnik treba pekara, pekar treba mehaničara...')">
+<rect fill="rgba(124,92,191,.06)" height="170" rx="14" stroke="rgba(124,92,191,.22)" stroke-width="1.5" width="300" x="360" y="15"></rect>
+<text fill="#9B59B6" font-family="Outfit" font-size="13" font-weight="700" text-anchor="middle" x="510" y="42">ORGANSKA SOLIDARNOST</text>
+<text fill="#A89860" font-family="Lora" font-size="11" text-anchor="middle" x="510" y="66">Moderna društva</text>
+<circle cx="470" cy="100" fill="rgba(192,57,43,.2)" r="12"></circle><circle cx="500" cy="100" fill="rgba(39,174,96,.2)" r="12"></circle><circle cx="530" cy="100" fill="rgba(41,128,185,.2)" r="12"></circle>
+<text fill="#F0E0B0" font-family="Lora" font-size="10" text-anchor="middle" x="510" y="130">Različiti poslovi → međuovisnost</text>
+<text fill="#A89860" font-family="Lora" font-size="10" text-anchor="middle" x="510" y="148">Specijalizacija i suradnja</text>
+<text fill="#5A4828" font-family="JetBrains Mono" font-size="8" text-anchor="middle" x="510" y="172">↗ klikni za detalje</text>
+</g>
+</svg>
+</div>
+<div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">07 · Metode istraživanja — kratak pregled</div><span class="read-time">⏱ 2 min</span><div class="sec-line"></div></div>
+<div class="prose">Na maturi dolaze pitanja o metodama, posebno <strong>promatranje sa sudjelovanjem</strong> i <strong>anketa</strong>. Moraš znati prepoznati metodu po opisu.</div>
+<div class="con">
+<div class="cr"><div class="ck">📋 Anketa</div><div class="cv">Ispitivanje velikog broja ljudi upitnikom. Primjer: <strong>istraživanje glasačkih preferencija</strong> pred izbore. Brza, kvantitativna.</div></div>
+<div class="cr"><div class="ck">👁 Promatranje sa sudjelovan.</div><div class="cv">Istraživač živi s grupom i participira u njihovim aktivnostima. Primjer: <strong>sociolog živi s beskućnicima</strong>. Goffman je tako istraživao mentalne bolnice.</div></div>
+<div class="cr"><div class="ck">🔬 Eksperiment</div><div class="cv">Kontrolirani uvjeti, testiranje hipoteza. Primjer: <strong>Hawthorne efekt</strong> — sama činjenica da su promatrani mijenja ponašanje radnika.</div></div>
+<div class="cr"><div class="ck">📊 Sekundarna analiza</div><div class="cv">Korištenje već prikupljenih podataka (statistika, dokumenata). Primjer: <strong>Durkheim koristi statistike samoubojstava</strong> različitih zemalja.</div></div>
+<div class="cr"><div class="ck">📄 Analiza sadržaja</div><div class="cv">Sustavno proučavanje tekstova, medija, dokumenata. Primjer: analiza prikaza žena u <strong>reklamama na TV-u</strong>.</div></div>
+</div>
+<div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">08 · Socijalna struktura — komponente</div><span class="read-time">⏱ 1 min</span><div class="sec-line"></div></div>
+<div class="prose">Weber razlikuje <em>socijalnu akciju</em> i <em>socijalnu strukturu</em>. Komponente socijalne strukture su temelj za razumijevanje svega što dolazi kasnije (uloge, grupe, institucije).</div>
+<div class="sg">
+<div class="sc"><div class="sc-ico si-am">POLOŽAJ</div><div class="sc-name">Društveni položaj</div><div class="sc-desc">Mjesto u strukturi. Ako je povezan s pravima i dužnostima → STATUS</div></div>
+<div class="sc"><div class="sc-ico si-ho">ULOGA</div><div class="sc-name">Društvena uloga</div><div class="sc-desc">Očekivana ponašanja vezana uz položaj. Primjer: učenik treba učiti</div></div>
+<div class="sc"><div class="sc-ico si-v">GRUPA</div><div class="sc-name">Društvena grupa</div><div class="sc-desc">2+ osobe u stabilnoj interakciji sa zajedničkim identitetom</div></div>
+<div class="sc"><div class="sc-ico si-g">INSTITUCIJA</div><div class="sc-name">Društvena institucija</div><div class="sc-desc">Redovite aktivnosti regulirane normama: ekonomija, politika, obitelj, obrazovanje</div></div>
+<div class="sc"><div class="sc-ico si-b">VRIJEDNOSTI</div><div class="sc-name">Vrijednosti i norme</div><div class="sc-desc">Vrijednosti = moralna uvjerenja. Norme = pravila ponašanja temeljena na njima</div></div>
+<div class="sc"><div class="sc-ico si-r">ORGANIZAC.</div><div class="sc-name">Formalne organizacije</div><div class="sc-desc">Grupe s ciljem, pravilima, hijerarhijom. Primjer: škola, tvornica, bolnica</div></div>
+</div>
+<div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">09 · Nastanak sociologije — kontekst</div><span class="read-time">⏱ 3 min</span><div class="sec-line"></div></div>
+<div class="prose">Sociologija nastaje zbog ogromnih društvenih promjena: <em>prosvjetiteljstvo</em>, <em>industrijska revolucija</em>, <em>urbanizacija</em>, <em>političke revolucije</em>. Stari poredak se raspada → trebalo je novo objašnjenje kako društvo funkcionira.</div>
+<!-- INTERACTIVE TIMELINE -->
+<div class="tl">
+<div class="tl-item" style="animation-delay:.1s"><div class="tl-dot"></div><div class="tl-year">1798–1857</div><div class="tl-name">Auguste Comte</div><div class="tl-desc">„Otac sociologije." Socijalna fizika → sociologija. Pozitivist. Tri stadija: teološki → metafizički → pozitivni. Osnovna ćelija društva = obitelj.</div><span class="tl-tag p-am">pozitivizam · 3 stadija</span></div>
+<div class="tl-item" style="animation-delay:.2s"><div class="tl-dot"></div><div class="tl-year">1818–1883</div><div class="tl-name">Karl Marx</div><div class="tl-desc">Historijski materijalizam. Baza (ekonomija) → nadgradnja (pravo, religija). Klasna borba = motor povijesti. Buržoazija vs proletarijat → revolucija → komunizam.</div><span class="tl-tag p-r">baza · nadgradnja · alijenacija</span></div>
+<div class="tl-item" style="animation-delay:.25s"><div class="tl-dot"></div><div class="tl-year">1820–1903</div><div class="tl-name">Herbert Spencer</div><div class="tl-desc">Evolucija = homogenost → heterogenost. Društvo = organizam. Militarističko (prisila) vs industrijsko (suradnja). Socijalni darvinizam.</div><span class="tl-tag p-ho">evolucija · organicizam</span></div>
+<div class="tl-item" style="animation-delay:.35s"><div class="tl-dot"></div><div class="tl-year">1858–1917</div><div class="tl-name">Émile Durkheim</div><div class="tl-desc">Društvene činjenice. Samoubojstva (integracija + regulacija). Mehanička vs organska solidarnost. Sveto vs profano.</div><span class="tl-tag p-g">društvene činjenice · solidarnost</span></div>
+<div class="tl-item" style="animation-delay:.45s"><div class="tl-dot"></div><div class="tl-year">1864–1920</div><div class="tl-name">Max Weber</div><div class="tl-desc">Verstehen. 4 tipa djelovanja. Idealni tip. Birokracija. 3 tipa vlasti. Racionalizacija. Protestantska etika i duh kapitalizma.</div><span class="tl-tag p-v">Verstehen · birokracija · racionalizacija</span></div>
+</div>
+<div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">10 · Kako ovo dolazi na maturi — 3 primjera</div><div class="sec-line"></div></div>
+<div class="prose">Ovo su <strong>pitanja iz oglednog ispita NCVVO</strong>. Analiziraj ih — na pravoj maturi dolaze gotovo identična.</div>
+<div class="mat-ex">
+<div class="mat-ex-hd"><div class="mat-ex-title">📝 Primjer 1 — Višestruki izbor</div><div class="mat-ex-type">Područje 1 · Perspektive · 1 bod</div></div>
+<div class="mat-ex-body">
+<div class="mat-ex-q">Koja sociološka perspektiva tumači društvo kao sustav sastavljen od međusobno povezanih dijelova koji imaju određenu ulogu i pridonose održavanju stabilnosti društva?</div>
+<div class="mat-ex-opts" id="mex1-opts">
+<div class="mat-ex-opt"><span class="opt-letter">A.</span> feministička</div>
+<div class="mat-ex-opt correct"><span class="opt-letter">B.</span> funkcionalistička ✓</div>
+<div class="mat-ex-opt"><span class="opt-letter">C.</span> interakcionistička</div>
+<div class="mat-ex-opt"><span class="opt-letter">D.</span> konfliktna</div>
+</div>
+<button class="mat-ex-reveal" onclick="this.style.display='none';document.getElementById('mex1-a').classList.add('show')">Prikaži analizu →</button>
+<div class="mat-ex-analysis" id="mex1-a">
+<div class="mat-ex-analysis-title">Zašto je B točan?</div>
+<div class="mat-ex-analysis-txt">Ključne riječi u pitanju: <strong>„sustav"</strong>, <strong>„međusobno povezani dijelovi"</strong>, <strong>„ulogu"</strong>, <strong>„stabilnost"</strong> → sve upućuje na funkcionalizam (strukturalni). Funkcionalisti vide društvo kao organizam čiji dijelovi surađuju. Feministička se bavi rodom, interakcionistička se bavi mikro značenjima, konfliktna se bavi moći i sukobom — nijedna ne koristi riječ „stabilnost" kao centralnu ideju.</div>
+</div>
+</div>
+</div>
+<div class="mat-ex">
+<div class="mat-ex-hd"><div class="mat-ex-title">📝 Primjer 2 — Kratki odgovor</div><div class="mat-ex-type">Područje 1 · Mills · 1 bod</div></div>
+<div class="mat-ex-body">
+<div class="mat-ex-q">Kako C. Wright Mills naziva sposobnost razumijevanja odnosa pojedinca i društva?</div>
+<div style="font-family:var(--mono);font-size:11px;color:var(--amber-l);padding:8px 14px;background:var(--dim-am);border:1px solid var(--bd-am);border-radius:var(--r2);display:inline-block;margin-bottom:12px">Odgovor: sociološka imaginacija</div>
+<button class="mat-ex-reveal" onclick="this.style.display='none';document.getElementById('mex2-a').classList.add('show')">Prikaži analizu →</button>
+<div class="mat-ex-analysis" id="mex2-a">
+<div class="mat-ex-analysis-title">Kako riješiti ovaj tip?</div>
+<div class="mat-ex-analysis-txt">Kratki odgovori traže <strong>preciznost</strong>. Moraš znati: Mills = sociološka imaginacija, Berger = „prepoznavanje općeg u pojedinačnome", Durkheim = društvene činjenice. Nema prostora za „skoro točno" — ili znaš pojam ili ne. Zato su flashcards idealan alat za ovaj tip pitanja.</div>
+</div>
+</div>
+</div>
+<div class="mat-ex">
+<div class="mat-ex-hd"><div class="mat-ex-title">📝 Primjer 3 — Skupni zadatak</div><div class="mat-ex-type">Područje 1 · Marx · 1+2 boda</div></div>
+<div class="mat-ex-body">
+<div style="font-family:var(--serif);font-size:13.5px;color:var(--t2);line-height:1.7;padding:12px;background:rgba(218,165,32,.04);border-radius:var(--r2);border-left:3px solid var(--amber);margin-bottom:12px">„Prema Marxu, kapitalizam je u biti klasni sustav u kojem klasne odnose obilježava sukob. Premda vlasnici kapitala i radnici ovise jedni o drugima — kapitalisti trebaju rad, a radnici nadnice; ta je ovisnost neuravnotežena. (...) Društvene se promjene zbivaju primarno pod utjecajem ekonomije. Klasni sukobi omogućuju motivaciju za povijesni razvoj."</div>
+<div class="mat-ex-q">32.1. Kojoj sociološkoj razini analize pripada Marxovo tumačenje?<br/>32.2. Navedite i objasnite sociološku perspektivu koja objašnjava društvene promjene kao povijest klasnih borbi.</div>
+<button class="mat-ex-reveal" onclick="this.style.display='none';document.getElementById('mex3-a').classList.add('show')">Prikaži analizu →</button>
+<div class="mat-ex-analysis" id="mex3-a">
+<div class="mat-ex-analysis-title">Model odgovora</div>
+<div class="mat-ex-analysis-txt"><strong>32.1.</strong> Makrorazina (Marx proučava velike sustave — klase, ekonomiju, društvo kao cjelinu).<br/><br/><strong>32.2.</strong> Konfliktna perspektiva — sukobi među grupama (klasama) su glavni izvor društvenih promjena. Marx smatra da se buržoazija i proletarijat nalaze u stalnom sukobu oko kontrole sredstava za proizvodnju. Taj sukob je „motor povijesti" jer tjera društvo na transformaciju. Za 2 boda moraš: (1) imenovati perspektivu I (2) objasniti je u kontekstu teksta.</div>
+</div>
+</div>
+</div>
+<div class="print-header"><h1>Maturiraj.hr — Sociologija S01</h1><p>Sociološka imaginacija · Zapamti u 30 sekundi</p></div>
+<div class="box-20" id="zapamti-box">
+<div class="b20-lbl" style="display:flex;justify-content:space-between;align-items:center">
+<span>⚡ Zapamti u 30 sekundi</span>
+<button class="print-btn no-print" onclick="printZapamti()">🖨 Isprintaj</button>
+</div>
+<ul class="b20-list">
+<li class="b20-item"><span class="b20-dot"></span><strong>Mills</strong> → sociološka imaginacija (biografija ↔ povijest)</li>
+<li class="b20-item"><span class="b20-dot"></span><strong>Berger</strong> → prepoznavanje općeg u pojedinačnome</li>
+<li class="b20-item"><span class="b20-dot"></span><strong>Durkheim</strong> → društvene činjenice + integracija/regulacija</li>
+<li class="b20-item"><span class="b20-dot"></span><strong>Weber</strong> → Verstehen + 4 tipa djelovanja</li>
+<li class="b20-item"><span class="b20-dot"></span><strong>Merton</strong> → manifestne vs latentne funkcije</li>
+<li class="b20-item"><span class="b20-dot"></span><strong>Comte</strong> → pozitivizam, 3 stadija</li>
+<li class="b20-item"><span class="b20-dot"></span><strong>Marx</strong> → baza/nadgradnja, klasna borba</li>
+</ul>
+</div>
+<!-- DISCERE BANNER -->
 
-  <div class="hero">
-    <div class="hero-orb-a"></div><div class="hero-orb-b"></div>
-    <div class="hero-chapter">S01 &nbsp;·&nbsp; Područje 1 &nbsp;·&nbsp; Temelj</div>
-    <div class="hero-title">Sociološka<br><span>imaginacija</span></div>
-    <div class="hero-sub">Sposobnost da vidiš vezu između osobnog života i društvenih sila koje te oblikuju. Mills, Berger, Durkheim, Weber — sve počinje ovdje.</div>
-    <div class="hero-meta">
-      <span class="hchip am">⏱ 30 min</span>
-      <span class="hchip ho">★ Temelj mature</span>
-      <span class="hchip vi">📊 ~8 bodova</span>
-    </div>
-    <div class="hero-progress-row">
-      <div class="hero-ring" id="hero-ring">
-        <svg viewBox="0 0 52 52"><circle cx="26" cy="26" r="22" fill="none" stroke="rgba(218,165,32,.12)" stroke-width="4"/><circle cx="26" cy="26" r="22" fill="none" stroke="url(#ring-grad)" stroke-width="4" stroke-linecap="round" stroke-dasharray="138.23" stroke-dashoffset="138.23" id="hero-ring-circle"/><defs><linearGradient id="ring-grad" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" style="stop-color:#8B6914"/><stop offset="100%" style="stop-color:#F0C040"/></linearGradient></defs></svg>
-        <div class="hero-ring-text" id="hero-ring-text">0%</div>
-      </div>
-      <div>
-        <div style="font-family:var(--mono);font-size:10px;color:var(--t3)" id="hero-prog-lbl">0 / 7 tabova završeno</div>
-        <div class="pt" style="margin-top:4px"><div class="pb" id="hero-pb" style="width:0%"></div></div>
-      </div>
-    </div>
-  </div>
+<div class="nav-row"><button class="nb primary" onclick="sw(1)">Perspektive →</button><button class="nb" onclick="goSoc(2)">S02 · Metode istraživanja →</button></div>
+</div>
+<!-- ═══════ TAB 1 · PERSPEKTIVE ═══════ -->
+<div class="layer" id="l1">
+<div class="slbl">01 · Tri perspektive — dolazi gotovo SVAKI put na maturi</div>
+<div class="prose">Ovo je <strong>najvažnija tablica u cijeloj sociologiji</strong>. Tri perspektive se provlače kroz SVAKU temu — obrazovanje, obitelj, religiju, stratifikaciju. Moraš ih znati napamet.</div>
+<!-- FULL 4-COLUMN TABLE -->
+<div class="scroll-hint" style="overflow-x:auto;margin:14px 0">
+<div class="cmp" style="grid-template-columns:minmax(100px,22%) 1fr 1fr 1fr;min-width:640px">
+<div class="cmp-cell cmp-hd">Aspekt</div><div class="cmp-cell cmp-hd">⚙️ Funkcionalizam</div><div class="cmp-cell cmp-hd">⚡ Konfliktna</div><div class="cmp-cell cmp-hd">🎭 Interakcionizam</div>
+<div class="cmp-cell"><strong>Ključno pitanje</strong></div><div class="cmp-cell">Kako društvo <em>funkcionira</em> kao cjelina?</div><div class="cmp-cell">Tko ima <em>moć</em> i tko je potlačen?</div><div class="cmp-cell">Kako ljudi <em>stvaraju značenja</em> u interakciji?</div>
+<div class="cmp-cell"><strong>Razina</strong></div><div class="cmp-cell"><em>Makro</em></div><div class="cmp-cell"><em>Makro</em></div><div class="cmp-cell"><em>Mikro</em></div>
+<div class="cmp-cell"><strong>Metafora</strong></div><div class="cmp-cell">Društvo = <em>organizam</em></div><div class="cmp-cell">Društvo = <em>arena borbe</em></div><div class="cmp-cell">Društvo = <em>pozornica</em></div>
+<div class="cmp-cell"><strong>Autori</strong></div><div class="cmp-cell"><em>Spencer, Durkheim, Parsons, Merton, Gans</em></div><div class="cmp-cell"><em>Marx, Coser</em></div><div class="cmp-cell"><em>Weber, Goffman, Mead, Cooley, Garfinkel</em></div>
+<div class="cmp-cell"><strong>O školi</strong></div><div class="cmp-cell">Selekcija najsposobnijih, prenosi vrijednosti</div><div class="cmp-cell">Ideološki aparat države, reproducira nejednakost</div><div class="cmp-cell">Tipiziranje i etiketiranje učenika, samoispunjujuće proročanstvo</div>
+<div class="cmp-cell"><strong>O religiji</strong></div><div class="cmp-cell">Integracija društva, socijalna kontrola</div><div class="cmp-cell">„Opijum za mase" — opravdava nejednakost</div><div class="cmp-cell">Kako vjernici pridaju značenje ritualima</div>
+<div class="cmp-cell"><strong>O obitelji</strong></div><div class="cmp-cell">Socijalizacija, emocionalna potpora, stabilizacija ličnosti</div><div class="cmp-cell">Mjesto dominacije muškaraca, klasna borba u malom</div><div class="cmp-cell">Svakodnevna pregovaranja uloga unutar obitelji</div>
+<div class="cmp-cell"><strong>Promjena</strong></div><div class="cmp-cell">Spora, evolucijska, za stabilnost</div><div class="cmp-cell">Sukob je motor promjene</div><div class="cmp-cell">Promjene nastaju iz interakcija</div>
+<div class="cmp-cell"><strong>Slabost</strong></div><div class="cmp-cell">Ignorira nejednakost i sukobe</div><div class="cmp-cell">Pretjerano naglašava sukobe</div><div class="cmp-cell">Ignorira šire strukturalne sile</div>
+</div>
+</div>
+<div class="box-tip"><div class="bt-ico">💡</div><div class="bt-body"><div class="bt-title">Maturski trick — prepoznaj po ključnim riječima</div><div class="bt-txt"><strong>Funkcionalizam:</strong> „sustav", „funkcija", „stabilnost", „konsenzus", „integracija" → odgovor je funkcionalizam.<br/><strong>Konfliktna:</strong> „moć", „nejednakost", „sukob", „eksploatacija", „klasa" → konfliktna perspektiva.<br/><strong>Interakcionizam:</strong> „značenje", „interakcija", „svakodnevica", „interpretacija", „simboli" → interakcionistička.</div></div></div>
+<div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">Coser — spoj dviju perspektiva</div><div class="sec-line"></div></div>
+<div class="box-int">
+<div class="box-int-lbl">⚡ Lewis Coser — omiljeno matursko pitanje</div>
+<div class="box-int-txt"><strong>Lewis Coser</strong> kaže da je <em>sukob funkcionalan za grupu</em> jer pojačava unutarnju koheziju i skreće pozornost javnosti na probleme. Ovo je omiljeno na maturi jer <strong>spaja konfliktnu i funkcionalističku perspektivu</strong>. Zapamti: sukob ≠ nasilje. Sukob znači napetost, konkurencija, neslaganje.<br/><br/><strong>Trick:</strong> Ako vidiš „sukob koji jača grupu" ili „pozitivne funkcije sukoba" → Coser, uvijek.</div>
+</div>
+<div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">Herbert Gans — pozitivne funkcije siromaštva</div><div class="sec-line"></div></div>
+<div class="box-key">
+<div class="box-key-lbl">📌 Gans — još jedan spoj perspektiva</div>
+<div class="box-key-txt"><strong>Herbert Gans</strong> pokazuje da siromaštvo ima <strong>pozitivne funkcije za društvo</strong> — ekonomske (jeftina radna snaga), socijalne (volonterski rad usmjeren na siromašne), političke (glasovi za lijeve stranke), estetske (inspiracija za umjetnost). Zvuči cinično, ali to je funkcionalistička analiza — čak i nešto "loše" može imati funkciju u sustavu. Na maturi se pojavljuje jer testira razumijevanje funkcionalizma na neočekivanom primjeru.</div>
+</div>
+<div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">Kako perspektive vide školu — vizualno</div><div class="sec-line"></div></div>
+<div class="av-canvas">
+<div class="av-title">🏫 Tri perspektive o obrazovanju</div>
+<svg style="max-width:100%;height:auto" viewbox="0 0 680 220" xmlns="http://www.w3.org/2000/svg">
+<rect fill="rgba(218,165,32,.05)" height="190" rx="12" stroke="rgba(218,165,32,.18)" stroke-width="1" width="210" x="10" y="15"></rect>
+<text fill="#DAA520" font-family="Outfit" font-size="11" font-weight="700" text-anchor="middle" x="115" y="40">⚙️ FUNKCIONALIZAM</text>
+<text fill="#F0E0B0" font-family="Lora" font-size="11" text-anchor="middle" x="115" y="62">Selekcija najsposobnijih</text>
+<text fill="#A89860" font-family="Lora" font-size="10" text-anchor="middle" x="115" y="82">Prenosi norme i vrijednosti</text>
+<text fill="#A89860" font-family="Lora" font-size="10" text-anchor="middle" x="115" y="100">Alokacijska funkcija</text>
+<text fill="#A89860" font-family="Lora" font-size="10" text-anchor="middle" x="115" y="118">Univerzalistička mjerila</text>
+<text fill="#8B6914" font-family="JetBrains Mono" font-size="8" text-anchor="middle" x="115" y="145">Durkheim · Parsons</text>
+<text fill="#5A4828" font-family="Lora" font-size="9" font-style="italic" text-anchor="middle" x="115" y="175">Manifestne + latentne funkcije</text>
+<rect fill="rgba(192,57,43,.05)" height="190" rx="12" stroke="rgba(192,57,43,.18)" stroke-width="1" width="210" x="235" y="15"></rect>
+<text fill="#E74C3C" font-family="Outfit" font-size="11" font-weight="700" text-anchor="middle" x="340" y="40">⚡ KONFLIKTNA</text>
+<text fill="#F0E0B0" font-family="Lora" font-size="11" text-anchor="middle" x="340" y="62">Ideološki aparat države</text>
+<text fill="#A89860" font-family="Lora" font-size="10" text-anchor="middle" x="340" y="82">Princip korespondencije</text>
+<text fill="#A89860" font-family="Lora" font-size="10" text-anchor="middle" x="340" y="100">Latentni nastavni program</text>
+<text fill="#A89860" font-family="Lora" font-size="10" text-anchor="middle" x="340" y="118">Kredencijalizam (Collins)</text>
+<text fill="#8B6914" font-family="JetBrains Mono" font-size="8" text-anchor="middle" x="340" y="145">Althusser · Bowles &amp; Gintis</text>
+<text fill="#5A4828" font-family="Lora" font-size="9" font-style="italic" text-anchor="middle" x="340" y="175">Reproducira klasnu nejednakost</text>
+<rect fill="rgba(124,92,191,.05)" height="190" rx="12" stroke="rgba(124,92,191,.18)" stroke-width="1" width="210" x="460" y="15"></rect>
+<text fill="#9B59B6" font-family="Outfit" font-size="11" font-weight="700" text-anchor="middle" x="565" y="40">🎭 INTERAKCIONIZAM</text>
+<text fill="#F0E0B0" font-family="Lora" font-size="11" text-anchor="middle" x="565" y="62">Tipiziranje učenika</text>
+<text fill="#A89860" font-family="Lora" font-size="10" text-anchor="middle" x="565" y="82">Etiketiranje (negativno tip.)</text>
+<text fill="#A89860" font-family="Lora" font-size="10" text-anchor="middle" x="565" y="100">Samoispunjujuće proročanstvo</text>
+<text fill="#A89860" font-family="Lora" font-size="10" text-anchor="middle" x="565" y="118">Učeničke strategije (Woods)</text>
+<text fill="#8B6914" font-family="JetBrains Mono" font-size="8" text-anchor="middle" x="565" y="145">Goffman · Woods</text>
+<text fill="#5A4828" font-family="Lora" font-size="9" font-style="italic" text-anchor="middle" x="565" y="175">Značenja u učionici</text>
+</svg>
+</div>
+<div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">Kako ovo dolazi na maturi — primjeri</div><div class="sec-line"></div></div>
+<div class="box-warn">
+<div class="bw-ico">📝</div>
+<div class="bw-body">
+<div class="bw-title">Primjer maturskog pitanja — višestruki izbor</div>
+<div class="bw-txt">„Koja sociološka perspektiva tumači društvo kao sustav sastavljen od međusobno povezanih dijelova koji imaju određenu ulogu i pridonose održavanju stabilnosti društva?" → A. feministička, B. <strong>funkcionalistička ✓</strong>, C. interakcionistička, D. konfliktna. Ključne riječi: „sustav", „međusobno povezani", „stabilnost" → uvijek funkcionalizam.</div>
+</div>
+</div>
+<div class="box-warn">
+<div class="bw-ico">📝</div>
+<div class="bw-body">
+<div class="bw-title">Primjer maturskog pitanja — kratki odgovor</div>
+<div class="bw-txt">„Koja se teorijska perspektiva temelji na Weberovu proučavanju društvenoga djelovanja pojedinaca te interpretaciji takvoga djelovanja?" → Odgovor: <strong>interakcionistička perspektiva</strong>. Ključne riječi: „Weber", „djelovanje", „interpretacija" → interakcionizam.</div>
+</div>
+</div>
+<div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">Brzi test — sortiraj primjer u perspektivu</div><div class="sec-line"></div></div>
+<div class="pg-wrap">
+<div class="pg-hd"><div class="pg-title">🎯 Kojoj perspektivi pripada?</div><div class="pg-score" id="pg-sc">0 / 8</div></div>
+<div class="pg-body">
+<div class="pg-example" id="pg-ex">Učitavanje...</div>
+<div class="pg-fb" id="pg-fb"></div>
+<div class="pg-opts" id="pg-opts"></div>
+<div style="text-align:center"><button class="pg-next" id="pg-next" onclick="pgNext()">Sljedeće →</button></div>
+<div class="pg-bar"><div class="pg-bar-fill" id="pg-fill" style="width:0%"></div></div>
+</div>
+</div>
+<!-- Discere CTA -->
 
-  <!-- TABS — sticky bar with scroll indicators -->
-  <div class="tabs-wrap" id="tabs-wrap">
-  <div class="tabs" id="tabbar">
-    <div class="tab on" onclick="sw(0)" id="tab-0">📖 Gradivo<span class="tab-badge">✓</span></div>
-    <div class="tab" onclick="sw(1)" id="tab-1">🔬 Perspektive<span class="tab-badge">✓</span></div>
-    <div class="tab" onclick="sw(2)" id="tab-2">🃏 Kartice<span class="tab-badge">✓</span></div>
-    <div class="tab" onclick="sw(3)" id="tab-3">📍 Scenariji<span class="tab-badge">✓</span></div>
-    <div class="tab" onclick="sw(4)" id="tab-4">⚡ Drill<span class="tab-badge">✓</span></div>
-    <div class="tab" onclick="sw(5)" id="tab-5">🎯 Poveži<span class="tab-badge">✓</span></div>
-    <div class="tab" onclick="sw(6)" id="tab-6">🧠 Kviz<span class="tab-badge">✓</span></div>
-    <div class="tab" onclick="sw(7)" id="tab-7">✅ Checkpoint<span class="tab-badge">✓</span></div>
-  </div>
-  </div>
-  <div class="tabs-spacer"></div>
-
-  <!-- ═══════ TAB 0 · GRADIVO ═══════ -->
-  <div class="layer on" id="l0">
-    <div class="tags"><span class="pill p-am">Mills</span><span class="pill p-ho">Durkheim</span><span class="pill p-v">Weber</span><span class="pill p-g">metode</span><span class="pill p-cr">mikro/makro</span></div>
-    <div class="slbl">01 · Sociološka imaginacija — temelj <span class="read-time">⏱ 2 min</span></div>
-    <div class="box-int">
-      <div class="box-int-lbl">🎯 Sociološki pogled na svijet</div>
-      <div class="box-int-txt">Tvoj prijatelj padne maturu. <strong>Zdravorazumski:</strong> „Nije dovoljno učio." <strong>Sociološki:</strong> Možda dolazi iz radničke obitelji, nema pristup instrukcijama, škola u manjem mjestu ima lošije resurse. <em>Sociološka imaginacija</em> = sposobnost da osobni problem vidiš kao dio društvenog obrasca.<br><br><strong>C. Wright Mills</strong> → sociološka imaginacija = veza biografije i povijesti društva<br><strong>Peter Berger</strong> → sociološko gledište = <em>prepoznavanje općeg u pojedinačnome</em></div>
-    </div>
-
-    <div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">02 · Durkheimove društvene činjenice</div><span class="read-time">⏱ 3 min</span><div class="sec-line"></div></div>
-    <div class="prose"><strong>Émile Durkheim</strong> definira <em>društvene činjenice</em> = načini razmišljanja, djelovanja i osjećanja koji su <strong>izvanjski pojedincu</strong> i nameću mu se <strong>prinudnom snagom</strong>. Na primjeru samoubojstava pokazao da i najosobnije odluke imaju društvene uzroke.</div>
-
-    <div class="box-key">
-      <div class="box-key-lbl">📌 Dva ključna Durkheimova pojma</div>
-      <div class="box-key-txt"><strong>Integracija</strong> = snaga povezanosti pojedinca s grupom (jaka → altruistično, slaba → egoistično samoubojstvo). <strong>Regulacija</strong> = kontrola želja normama (jaka → fatalističko, slaba → anomično). Ova dva pojma su motor cijele teorije.</div>
-    </div>
-
-    <!-- SVG: 4 tipa samoubojstava -->
-    <div class="av-canvas">
-      <div class="av-title">⚖ Durkheimova 4 tipa samoubojstava — klikni za detalje</div>
-      <svg viewBox="0 0 680 340" xmlns="http://www.w3.org/2000/svg" style="max-width:100%;height:auto">
-        <defs>
-          <linearGradient id="g1" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" style="stop-color:#8B6914"/><stop offset="100%" style="stop-color:#DAA520"/></linearGradient>
-          <linearGradient id="g2" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" style="stop-color:#C0392B"/><stop offset="100%" style="stop-color:#E74C3C"/></linearGradient>
-          <linearGradient id="g3" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" style="stop-color:#7C5CBF"/><stop offset="100%" style="stop-color:#9B59B6"/></linearGradient>
-          <linearGradient id="g4" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" style="stop-color:#27AE60"/><stop offset="100%" style="stop-color:#2ECC71"/></linearGradient>
-        </defs>
-
-        <!-- Axis lines -->
-        <line x1="340" y1="48" x2="340" y2="310" stroke="rgba(218,165,32,.15)" stroke-width="1" stroke-dasharray="4,4"/>
-        <line x1="40" y1="178" x2="640" y2="178" stroke="rgba(218,165,32,.15)" stroke-width="1" stroke-dasharray="4,4"/>
-
-        <!-- Top axis: INTEGRACIJA -->
-        <text x="170" y="28" text-anchor="middle" font-family="Outfit" font-size="10" fill="#5A4828" letter-spacing="1">← preslaba INTEGRACIJA</text>
-        <text x="510" y="28" text-anchor="middle" font-family="Outfit" font-size="10" fill="#5A4828" letter-spacing="1">presnažna INTEGRACIJA →</text>
-
-        <!-- Left axis: REGULACIJA (vertical, outside cards) -->
-        <text x="28" y="110" text-anchor="middle" font-family="Outfit" font-size="8" fill="#5A4828" letter-spacing="1">preslaba</text>
-        <text x="28" y="122" text-anchor="middle" font-family="Outfit" font-size="8" fill="#5A4828" letter-spacing="1">REGULAC.</text>
-        <text x="28" y="134" text-anchor="middle" font-family="Outfit" font-size="10" fill="#5A4828">↑</text>
-        <text x="28" y="240" text-anchor="middle" font-family="Outfit" font-size="8" fill="#5A4828" letter-spacing="1">presnažna</text>
-        <text x="28" y="252" text-anchor="middle" font-family="Outfit" font-size="8" fill="#5A4828" letter-spacing="1">REGULAC.</text>
-        <text x="28" y="264" text-anchor="middle" font-family="Outfit" font-size="10" fill="#5A4828">↓</text>
-
-        <!-- Egoistično (preslaba integracija, preslaba regulacija) -->
-        <g class="svg-hotspot" onclick="showSvgTt(event,'Egoistično samoubojstvo','&lt;strong&gt;Preslaba integracija.&lt;/strong&gt; Pojedinac slabo povezan s grupom. Tipično za moderna društva — usamljenost, individualizam. Primjer: samac bez obitelji i zajednice.')">
-          <rect x="55" y="55" width="260" height="100" rx="12" fill="rgba(218,165,32,.06)" stroke="rgba(218,165,32,.2)" stroke-width="1"/>
-          <circle cx="185" cy="78" r="8" fill="url(#g1)" opacity=".8"/>
-          <text x="185" y="100" text-anchor="middle" font-family="Outfit" font-size="14" fill="#F0C040" font-weight="700">EGOISTIČNO</text>
-          <text x="185" y="120" text-anchor="middle" font-family="Lora" font-size="11" fill="#A89860">preslaba integracija</text>
-          <text x="185" y="142" text-anchor="middle" font-family="JetBrains Mono" font-size="8" fill="#5A4828">↗ klikni</text>
-        </g>
-
-        <!-- Altruistično (presnažna integracija, preslaba regulacija) -->
-        <g class="svg-hotspot" onclick="showSvgTt(event,'Altruistično samoubojstvo','&lt;strong&gt;Presnažna integracija.&lt;/strong&gt; Žrtvovanje za grupu. Primjer: kamikaza piloti, sati u Indiji. Grupa je sve, pojedinac je ništa.')">
-          <rect x="365" y="55" width="260" height="100" rx="12" fill="rgba(124,92,191,.06)" stroke="rgba(124,92,191,.2)" stroke-width="1"/>
-          <circle cx="495" cy="78" r="8" fill="url(#g3)" opacity=".8"/>
-          <text x="495" y="100" text-anchor="middle" font-family="Outfit" font-size="14" fill="#9B59B6" font-weight="700">ALTRUISTIČNO</text>
-          <text x="495" y="120" text-anchor="middle" font-family="Lora" font-size="11" fill="#A89860">presnažna integracija</text>
-          <text x="495" y="142" text-anchor="middle" font-family="JetBrains Mono" font-size="8" fill="#5A4828">↗ klikni</text>
-        </g>
-
-        <!-- Anomično (preslaba integracija, presnažna regulacija) -->
-        <g class="svg-hotspot" onclick="showSvgTt(event,'Anomično samoubojstvo','&lt;strong&gt;Preslaba regulacija.&lt;/strong&gt; Norme se raspadaju, želje su nekontrolirane. U ekonomskim krizama — i pozitivnim i negativnim! Brza promjena → anomija.')">
-          <rect x="55" y="200" width="260" height="100" rx="12" fill="rgba(192,57,43,.06)" stroke="rgba(192,57,43,.2)" stroke-width="1"/>
-          <circle cx="185" cy="223" r="8" fill="url(#g2)" opacity=".8"/>
-          <text x="185" y="245" text-anchor="middle" font-family="Outfit" font-size="14" fill="#E74C3C" font-weight="700">ANOMIČNO</text>
-          <text x="185" y="265" text-anchor="middle" font-family="Lora" font-size="11" fill="#A89860">preslaba regulacija</text>
-          <text x="185" y="285" text-anchor="middle" font-family="JetBrains Mono" font-size="8" fill="#5A4828">↗ klikni</text>
-        </g>
-
-        <!-- Fatalističko (presnažna integracija, presnažna regulacija) -->
-        <g class="svg-hotspot" onclick="showSvgTt(event,'Fatalističko samoubojstvo','&lt;strong&gt;Presnažna regulacija.&lt;/strong&gt; Pretjerana kontrola guši svaki izbor. Primjer: rob, zatvorenik bez nade. Norme su toliko jake da nema izlaza.')">
-          <rect x="365" y="200" width="260" height="100" rx="12" fill="rgba(39,174,96,.06)" stroke="rgba(39,174,96,.2)" stroke-width="1"/>
-          <circle cx="495" cy="223" r="8" fill="url(#g4)" opacity=".8"/>
-          <text x="495" y="245" text-anchor="middle" font-family="Outfit" font-size="14" fill="#2ECC71" font-weight="700">FATALISTIČKO</text>
-          <text x="495" y="265" text-anchor="middle" font-family="Lora" font-size="11" fill="#A89860">presnažna regulacija</text>
-          <text x="495" y="285" text-anchor="middle" font-family="JetBrains Mono" font-size="8" fill="#5A4828">↗ klikni</text>
-        </g>
-      </svg>
-    </div>
-
-    <div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">03 · Weber — djelovanje i struktura</div><span class="read-time">⏱ 2 min</span><div class="sec-line"></div></div>
-    <div class="prose"><strong>Max Weber</strong> razlikuje <em>socijalnu akciju</em> (djelovanje koje uzima u obzir druge) i <em>socijalnu strukturu</em> (trajan skup odnosa). Uvodi <strong>Verstehen</strong> — razumijevanje značenja koje ljudi pridaju djelovanju.</div>
-
-    <div class="con">
-      <div class="cr"><div class="ck">🔄 Tradicionalno</div><div class="cv">Iz navike. <strong>Slaviš Božić jer obitelj uvijek slavi</strong> — bez razmišljanja.</div></div>
-      <div class="cr"><div class="ck">💥 Afektivno</div><div class="cv">Vođeno emocijama. <strong>Udariš stol od ljutnje</strong> — nema kalkulacije.</div></div>
-      <div class="cr"><div class="ck">⚖ Vrijed.-racionalno</div><div class="cv">Vođeno vrijednostima. <strong>Ideš na prosvjed</strong> jer vjeruješ u pravednost, bez obzira na cijenu.</div></div>
-      <div class="cr"><div class="ck">🎯 Svrhovito-racion.</div><div class="cv">Biraš najbolje sredstvo za cilj. <strong>Učiš sociologiju za upis</strong> — čista kalkulacija.</div></div>
-    </div>
-
-    <div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">04 · Mikro vs Makro + Merton</div><span class="read-time">⏱ 1 min</span><div class="sec-line"></div></div>
-    <div class="sg">
-      <div class="sc"><div class="sc-ico si-am">MIKRO</div><div class="sc-name">Mikrosociologija</div><div class="sc-desc">Interakcija licem-u-lice · svakodnevica · simboli i značenja</div></div>
-      <div class="sc"><div class="sc-ico si-v">MAKRO</div><div class="sc-name">Makrosociologija</div><div class="sc-desc">Velike institucije · sustavi · klase · struktura društva</div></div>
-      <div class="sc"><div class="sc-ico si-g">MERTON</div><div class="sc-name">Manifestne funkcije</div><div class="sc-desc">Namjeravane, svjesne posljedice djelovanja</div></div>
-      <div class="sc"><div class="sc-ico si-r">MERTON</div><div class="sc-name">Latentne funkcije</div><div class="sc-desc">Nenamjeravane, nespoznate posljedice · Efekt agregacije!</div></div>
-    </div>
-
-    <div class="box-warn">
-      <div class="bw-ico">⚠️</div>
-      <div class="bw-body">
-        <div class="bw-title">Top 3 greške na maturi — Područje 1</div>
-        <div class="bw-txt">1. Miješanje <strong>sociološke imaginacije</strong> (Mills = sposobnost) i <strong>društvenih činjenica</strong> (Durkheim = pojave). 2. Zaboravljanje da <strong>anomija</strong> nastaje i kod pozitivnih ekonomskih promjena, ne samo negativnih. 3. Weberova <strong>4 tipa djelovanja</strong>: svrhovito-racionalno (instrumentalno), vrijednosno-racionalno, afektivno, tradicionalno — „instrumentalno" JEST jedan od njih.</div>
-      </div>
-    </div>
-
-    <div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">05 · Marxova baza i nadgradnja</div><span class="read-time">⏱ 2 min</span><div class="sec-line"></div></div>
-    <div class="prose"><strong>Karl Marx</strong>: ekonomski odnosi (baza) određuju sve ostale institucije (nadgradnju). Ovo je temelj konfliktne perspektive.</div>
-
-    <!-- SVG: Marx baza/nadgradnja -->
-    <div class="av-canvas">
-      <div class="av-title">🏗️ Marxova baza i nadgradnja — klikni za detalje</div>
-      <svg viewBox="0 0 680 300" xmlns="http://www.w3.org/2000/svg" style="max-width:100%;height:auto">
-        <!-- Nadgradnja (top) -->
-        <g class="svg-hotspot" onclick="showSvgTt(event,'Nadgradnja (superstruktura)','&lt;strong&gt;Sve institucije koje proizlaze iz ekonomske baze:&lt;/strong&gt; pravo, religija, obrazovanje, obitelj, država, politika, kultura, moral. Marx to naziva IDEOLOGIJOM — služi za opravdavanje postojećeg poretka i održavanje vlasti vladajuće klase.')">
-          <rect x="90" y="15" width="500" height="130" rx="16" fill="rgba(192,57,43,.06)" stroke="rgba(192,57,43,.22)" stroke-width="1.5"/>
-          <text x="340" y="42" text-anchor="middle" font-family="Outfit" font-size="12" fill="#E74C3C" font-weight="700" letter-spacing="2">NADGRADNJA (SUPERSTRUKTURA)</text>
-          <text x="340" y="65" text-anchor="middle" font-family="Lora" font-size="12" fill="#F0E0B0">= ideologija</text>
-          <rect x="115" y="80" width="80" height="46" rx="8" fill="rgba(192,57,43,.1)"/><text x="155" y="100" text-anchor="middle" font-family="Outfit" font-size="10" fill="#E74C3C" font-weight="600">Pravo</text><text x="155" y="118" text-anchor="middle" font-family="Lora" font-size="9" fill="#A89860">zakoni</text>
-          <rect x="210" y="80" width="80" height="46" rx="8" fill="rgba(192,57,43,.1)"/><text x="250" y="100" text-anchor="middle" font-family="Outfit" font-size="10" fill="#E74C3C" font-weight="600">Religija</text><text x="250" y="118" text-anchor="middle" font-family="Lora" font-size="9" fill="#A89860">moral</text>
-          <rect x="305" y="80" width="80" height="46" rx="8" fill="rgba(192,57,43,.1)"/><text x="345" y="100" text-anchor="middle" font-family="Outfit" font-size="10" fill="#E74C3C" font-weight="600">Škola</text><text x="345" y="118" text-anchor="middle" font-family="Lora" font-size="9" fill="#A89860">obrazov.</text>
-          <rect x="400" y="80" width="80" height="46" rx="8" fill="rgba(192,57,43,.1)"/><text x="440" y="100" text-anchor="middle" font-family="Outfit" font-size="10" fill="#E74C3C" font-weight="600">Obitelj</text><text x="440" y="118" text-anchor="middle" font-family="Lora" font-size="9" fill="#A89860">srodstvo</text>
-          <rect x="495" y="80" width="80" height="46" rx="8" fill="rgba(192,57,43,.1)"/><text x="535" y="100" text-anchor="middle" font-family="Outfit" font-size="10" fill="#E74C3C" font-weight="600">Država</text><text x="535" y="118" text-anchor="middle" font-family="Lora" font-size="9" fill="#A89860">politika</text>
-        </g>
-        <!-- Arrow -->
-        <text x="340" y="170" text-anchor="middle" font-family="Outfit" font-size="16" fill="#DAA520">▲ ODREĐUJE ▲</text>
-        <!-- Baza (bottom) -->
-        <g class="svg-hotspot" onclick="showSvgTt(event,'Baza (osnovica)','&lt;strong&gt;Ukupnost proizvodnih odnosa&lt;/strong&gt; — tko posjeduje sredstva za proizvodnju (tvornice, zemlju, kapital)? Vlasnici (buržoazija) vs radnici (proletarijat). Ekonomski odnosi su TEMELJ svega — sve ostalo je nadgradnja.')">
-          <rect x="140" y="190" width="400" height="90" rx="16" fill="rgba(218,165,32,.08)" stroke="rgba(218,165,32,.3)" stroke-width="2"/>
-          <text x="340" y="218" text-anchor="middle" font-family="Outfit" font-size="14" fill="#F0C040" font-weight="800" letter-spacing="2">BAZA (OSNOVICA)</text>
-          <text x="340" y="242" text-anchor="middle" font-family="Lora" font-size="13" fill="#F0E0B0">= proizvodni odnosi (ekonomija)</text>
-          <text x="340" y="265" text-anchor="middle" font-family="Lora" font-size="11" fill="#A89860">Buržoazija (vlasnici) ⚔ Proletarijat (radnici)</text>
-        </g>
-      </svg>
-    </div>
-
-    <div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">06 · Durkheimova solidarnost</div><span class="read-time">⏱ 1 min</span><div class="sec-line"></div></div>
-
-    <!-- SVG: Mehanička vs Organska -->
-    <div class="av-canvas">
-      <div class="av-title">🤝 Mehanička vs Organska solidarnost</div>
-      <svg viewBox="0 0 680 200" xmlns="http://www.w3.org/2000/svg" style="max-width:100%;height:auto">
-        <g class="svg-hotspot" onclick="showSvgTt(event,'Mehanička solidarnost','&lt;strong&gt;Tradicionalna društva s manje razvijenom podjelom rada.&lt;/strong&gt; Ljudi obavljaju slične poslove → slična iskustva → snažan osjećaj pripadnosti zajednici. Kolektivna svijest je jaka. Primjer: selo gdje svi rade na polju.')">
-          <rect x="20" y="15" width="300" height="170" rx="14" fill="rgba(218,165,32,.06)" stroke="rgba(218,165,32,.22)" stroke-width="1.5"/>
-          <text x="170" y="42" text-anchor="middle" font-family="Outfit" font-size="13" fill="#F0C040" font-weight="700">MEHANIČKA SOLIDARNOST</text>
-          <text x="170" y="66" text-anchor="middle" font-family="Lora" font-size="11" fill="#A89860">Tradicionalna društva</text>
-          <circle cx="130" cy="100" r="12" fill="rgba(218,165,32,.2)"/><circle cx="160" cy="100" r="12" fill="rgba(218,165,32,.2)"/><circle cx="190" cy="100" r="12" fill="rgba(218,165,32,.2)"/>
-          <text x="170" y="130" text-anchor="middle" font-family="Lora" font-size="10" fill="#F0E0B0">Slični poslovi → slična iskustva</text>
-          <text x="170" y="148" text-anchor="middle" font-family="Lora" font-size="10" fill="#A89860">Jaka kolektivna svijest</text>
-          <text x="170" y="172" text-anchor="middle" font-family="JetBrains Mono" font-size="8" fill="#5A4828">↗ klikni za detalje</text>
-        </g>
-        <text x="340" y="105" text-anchor="middle" font-family="Outfit" font-size="20" fill="#5A4828">→</text>
-        <g class="svg-hotspot" onclick="showSvgTt(event,'Organska solidarnost','&lt;strong&gt;Moderna društva s razvijenom podjelom rada i specijalizacijom.&lt;/strong&gt; Ljudi rade RAZLIČITE poslove → trebaju jedni druge za usluge → međuovisnost je temelj solidarnosti. Primjer: liječnik treba pekara, pekar treba mehaničara...')">
-          <rect x="360" y="15" width="300" height="170" rx="14" fill="rgba(124,92,191,.06)" stroke="rgba(124,92,191,.22)" stroke-width="1.5"/>
-          <text x="510" y="42" text-anchor="middle" font-family="Outfit" font-size="13" fill="#9B59B6" font-weight="700">ORGANSKA SOLIDARNOST</text>
-          <text x="510" y="66" text-anchor="middle" font-family="Lora" font-size="11" fill="#A89860">Moderna društva</text>
-          <circle cx="470" cy="100" r="12" fill="rgba(192,57,43,.2)"/><circle cx="500" cy="100" r="12" fill="rgba(39,174,96,.2)"/><circle cx="530" cy="100" r="12" fill="rgba(41,128,185,.2)"/>
-          <text x="510" y="130" text-anchor="middle" font-family="Lora" font-size="10" fill="#F0E0B0">Različiti poslovi → međuovisnost</text>
-          <text x="510" y="148" text-anchor="middle" font-family="Lora" font-size="10" fill="#A89860">Specijalizacija i suradnja</text>
-          <text x="510" y="172" text-anchor="middle" font-family="JetBrains Mono" font-size="8" fill="#5A4828">↗ klikni za detalje</text>
-        </g>
-      </svg>
-    </div>
-
-    <div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">07 · Metode istraživanja — kratak pregled</div><span class="read-time">⏱ 2 min</span><div class="sec-line"></div></div>
-    <div class="prose">Na maturi dolaze pitanja o metodama, posebno <strong>promatranje sa sudjelovanjem</strong> i <strong>anketa</strong>. Moraš znati prepoznati metodu po opisu.</div>
-    <div class="con">
-      <div class="cr"><div class="ck">📋 Anketa</div><div class="cv">Ispitivanje velikog broja ljudi upitnikom. Primjer: <strong>istraživanje glasačkih preferencija</strong> pred izbore. Brza, kvantitativna.</div></div>
-      <div class="cr"><div class="ck">👁 Promatranje sa sudjelovan.</div><div class="cv">Istraživač živi s grupom i participira u njihovim aktivnostima. Primjer: <strong>sociolog živi s beskućnicima</strong>. Goffman je tako istraživao mentalne bolnice.</div></div>
-      <div class="cr"><div class="ck">🔬 Eksperiment</div><div class="cv">Kontrolirani uvjeti, testiranje hipoteza. Primjer: <strong>Hawthorne efekt</strong> — sama činjenica da su promatrani mijenja ponašanje radnika.</div></div>
-      <div class="cr"><div class="ck">📊 Sekundarna analiza</div><div class="cv">Korištenje već prikupljenih podataka (statistika, dokumenata). Primjer: <strong>Durkheim koristi statistike samoubojstava</strong> različitih zemalja.</div></div>
-      <div class="cr"><div class="ck">📄 Analiza sadržaja</div><div class="cv">Sustavno proučavanje tekstova, medija, dokumenata. Primjer: analiza prikaza žena u <strong>reklamama na TV-u</strong>.</div></div>
-    </div>
-
-    <div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">08 · Socijalna struktura — komponente</div><span class="read-time">⏱ 1 min</span><div class="sec-line"></div></div>
-    <div class="prose">Weber razlikuje <em>socijalnu akciju</em> i <em>socijalnu strukturu</em>. Komponente socijalne strukture su temelj za razumijevanje svega što dolazi kasnije (uloge, grupe, institucije).</div>
-    <div class="sg">
-      <div class="sc"><div class="sc-ico si-am">POLOŽAJ</div><div class="sc-name">Društveni položaj</div><div class="sc-desc">Mjesto u strukturi. Ako je povezan s pravima i dužnostima → STATUS</div></div>
-      <div class="sc"><div class="sc-ico si-ho">ULOGA</div><div class="sc-name">Društvena uloga</div><div class="sc-desc">Očekivana ponašanja vezana uz položaj. Primjer: učenik treba učiti</div></div>
-      <div class="sc"><div class="sc-ico si-v">GRUPA</div><div class="sc-name">Društvena grupa</div><div class="sc-desc">2+ osobe u stabilnoj interakciji sa zajedničkim identitetom</div></div>
-      <div class="sc"><div class="sc-ico si-g">INSTITUCIJA</div><div class="sc-name">Društvena institucija</div><div class="sc-desc">Redovite aktivnosti regulirane normama: ekonomija, politika, obitelj, obrazovanje</div></div>
-      <div class="sc"><div class="sc-ico si-b">VRIJEDNOSTI</div><div class="sc-name">Vrijednosti i norme</div><div class="sc-desc">Vrijednosti = moralna uvjerenja. Norme = pravila ponašanja temeljena na njima</div></div>
-      <div class="sc"><div class="sc-ico si-r">ORGANIZAC.</div><div class="sc-name">Formalne organizacije</div><div class="sc-desc">Grupe s ciljem, pravilima, hijerarhijom. Primjer: škola, tvornica, bolnica</div></div>
-    </div>
-
-    <div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">09 · Nastanak sociologije — kontekst</div><span class="read-time">⏱ 3 min</span><div class="sec-line"></div></div>
-    <div class="prose">Sociologija nastaje zbog ogromnih društvenih promjena: <em>prosvjetiteljstvo</em>, <em>industrijska revolucija</em>, <em>urbanizacija</em>, <em>političke revolucije</em>. Stari poredak se raspada → trebalo je novo objašnjenje kako društvo funkcionira.</div>
-
-    <!-- INTERACTIVE TIMELINE -->
-    <div class="tl">
-      <div class="tl-item" style="animation-delay:.1s"><div class="tl-dot"></div><div class="tl-year">1798–1857</div><div class="tl-name">Auguste Comte</div><div class="tl-desc">„Otac sociologije." Socijalna fizika → sociologija. Pozitivist. Tri stadija: teološki → metafizički → pozitivni. Osnovna ćelija društva = obitelj.</div><span class="tl-tag p-am">pozitivizam · 3 stadija</span></div>
-      <div class="tl-item" style="animation-delay:.2s"><div class="tl-dot"></div><div class="tl-year">1818–1883</div><div class="tl-name">Karl Marx</div><div class="tl-desc">Historijski materijalizam. Baza (ekonomija) → nadgradnja (pravo, religija). Klasna borba = motor povijesti. Buržoazija vs proletarijat → revolucija → komunizam.</div><span class="tl-tag p-r">baza · nadgradnja · alijenacija</span></div>
-      <div class="tl-item" style="animation-delay:.25s"><div class="tl-dot"></div><div class="tl-year">1820–1903</div><div class="tl-name">Herbert Spencer</div><div class="tl-desc">Evolucija = homogenost → heterogenost. Društvo = organizam. Militarističko (prisila) vs industrijsko (suradnja). Socijalni darvinizam.</div><span class="tl-tag p-ho">evolucija · organicizam</span></div>
-      <div class="tl-item" style="animation-delay:.35s"><div class="tl-dot"></div><div class="tl-year">1858–1917</div><div class="tl-name">Émile Durkheim</div><div class="tl-desc">Društvene činjenice. Samoubojstva (integracija + regulacija). Mehanička vs organska solidarnost. Sveto vs profano.</div><span class="tl-tag p-g">društvene činjenice · solidarnost</span></div>
-      <div class="tl-item" style="animation-delay:.45s"><div class="tl-dot"></div><div class="tl-year">1864–1920</div><div class="tl-name">Max Weber</div><div class="tl-desc">Verstehen. 4 tipa djelovanja. Idealni tip. Birokracija. 3 tipa vlasti. Racionalizacija. Protestantska etika i duh kapitalizma.</div><span class="tl-tag p-v">Verstehen · birokracija · racionalizacija</span></div>
-    </div>
-
-    <div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">10 · Kako ovo dolazi na maturi — 3 primjera</div><div class="sec-line"></div></div>
-    <div class="prose">Ovo su <strong>pitanja iz oglednog ispita NCVVO</strong>. Analiziraj ih — na pravoj maturi dolaze gotovo identična.</div>
-
-    <div class="mat-ex">
-      <div class="mat-ex-hd"><div class="mat-ex-title">📝 Primjer 1 — Višestruki izbor</div><div class="mat-ex-type">Područje 1 · Perspektive · 1 bod</div></div>
-      <div class="mat-ex-body">
-        <div class="mat-ex-q">Koja sociološka perspektiva tumači društvo kao sustav sastavljen od međusobno povezanih dijelova koji imaju određenu ulogu i pridonose održavanju stabilnosti društva?</div>
-        <div class="mat-ex-opts" id="mex1-opts">
-          <div class="mat-ex-opt"><span class="opt-letter">A.</span> feministička</div>
-          <div class="mat-ex-opt correct"><span class="opt-letter">B.</span> funkcionalistička ✓</div>
-          <div class="mat-ex-opt"><span class="opt-letter">C.</span> interakcionistička</div>
-          <div class="mat-ex-opt"><span class="opt-letter">D.</span> konfliktna</div>
-        </div>
-        <button class="mat-ex-reveal" onclick="this.style.display='none';document.getElementById('mex1-a').classList.add('show')">Prikaži analizu →</button>
-        <div class="mat-ex-analysis" id="mex1-a">
-          <div class="mat-ex-analysis-title">Zašto je B točan?</div>
-          <div class="mat-ex-analysis-txt">Ključne riječi u pitanju: <strong>„sustav"</strong>, <strong>„međusobno povezani dijelovi"</strong>, <strong>„ulogu"</strong>, <strong>„stabilnost"</strong> → sve upućuje na funkcionalizam (strukturalni). Funkcionalisti vide društvo kao organizam čiji dijelovi surađuju. Feministička se bavi rodom, interakcionistička se bavi mikro značenjima, konfliktna se bavi moći i sukobom — nijedna ne koristi riječ „stabilnost" kao centralnu ideju.</div>
-        </div>
-      </div>
-    </div>
-
-    <div class="mat-ex">
-      <div class="mat-ex-hd"><div class="mat-ex-title">📝 Primjer 2 — Kratki odgovor</div><div class="mat-ex-type">Područje 1 · Mills · 1 bod</div></div>
-      <div class="mat-ex-body">
-        <div class="mat-ex-q">Kako C. Wright Mills naziva sposobnost razumijevanja odnosa pojedinca i društva?</div>
-        <div style="font-family:var(--mono);font-size:11px;color:var(--amber-l);padding:8px 14px;background:var(--dim-am);border:1px solid var(--bd-am);border-radius:var(--r2);display:inline-block;margin-bottom:12px">Odgovor: sociološka imaginacija</div>
-        <button class="mat-ex-reveal" onclick="this.style.display='none';document.getElementById('mex2-a').classList.add('show')">Prikaži analizu →</button>
-        <div class="mat-ex-analysis" id="mex2-a">
-          <div class="mat-ex-analysis-title">Kako riješiti ovaj tip?</div>
-          <div class="mat-ex-analysis-txt">Kratki odgovori traže <strong>preciznost</strong>. Moraš znati: Mills = sociološka imaginacija, Berger = „prepoznavanje općeg u pojedinačnome", Durkheim = društvene činjenice. Nema prostora za „skoro točno" — ili znaš pojam ili ne. Zato su flashcards idealan alat za ovaj tip pitanja.</div>
-        </div>
-      </div>
-    </div>
-
-    <div class="mat-ex">
-      <div class="mat-ex-hd"><div class="mat-ex-title">📝 Primjer 3 — Skupni zadatak</div><div class="mat-ex-type">Područje 1 · Marx · 1+2 boda</div></div>
-      <div class="mat-ex-body">
-        <div style="font-family:var(--serif);font-size:13.5px;color:var(--t2);line-height:1.7;padding:12px;background:rgba(218,165,32,.04);border-radius:var(--r2);border-left:3px solid var(--amber);margin-bottom:12px">„Prema Marxu, kapitalizam je u biti klasni sustav u kojem klasne odnose obilježava sukob. Premda vlasnici kapitala i radnici ovise jedni o drugima — kapitalisti trebaju rad, a radnici nadnice; ta je ovisnost neuravnotežena. (...) Društvene se promjene zbivaju primarno pod utjecajem ekonomije. Klasni sukobi omogućuju motivaciju za povijesni razvoj."</div>
-        <div class="mat-ex-q">32.1. Kojoj sociološkoj razini analize pripada Marxovo tumačenje?<br>32.2. Navedite i objasnite sociološku perspektivu koja objašnjava društvene promjene kao povijest klasnih borbi.</div>
-        <button class="mat-ex-reveal" onclick="this.style.display='none';document.getElementById('mex3-a').classList.add('show')">Prikaži analizu →</button>
-        <div class="mat-ex-analysis" id="mex3-a">
-          <div class="mat-ex-analysis-title">Model odgovora</div>
-          <div class="mat-ex-analysis-txt"><strong>32.1.</strong> Makrorazina (Marx proučava velike sustave — klase, ekonomiju, društvo kao cjelinu).<br><br><strong>32.2.</strong> Konfliktna perspektiva — sukobi među grupama (klasama) su glavni izvor društvenih promjena. Marx smatra da se buržoazija i proletarijat nalaze u stalnom sukobu oko kontrole sredstava za proizvodnju. Taj sukob je „motor povijesti" jer tjera društvo na transformaciju. Za 2 boda moraš: (1) imenovati perspektivu I (2) objasniti je u kontekstu teksta.</div>
-        </div>
-      </div>
-    </div>
-
-    <div class="print-header"><h1>Maturiraj.hr — Sociologija S01</h1><p>Sociološka imaginacija · Zapamti u 30 sekundi</p></div>
-    <div class="box-20" id="zapamti-box">
-      <div class="b20-lbl" style="display:flex;justify-content:space-between;align-items:center">
-        <span>⚡ Zapamti u 30 sekundi</span>
-        <button class="print-btn no-print" onclick="printZapamti()">🖨 Isprintaj</button>
-      </div>
-      <ul class="b20-list">
-        <li class="b20-item"><span class="b20-dot"></span><strong>Mills</strong> → sociološka imaginacija (biografija ↔ povijest)</li>
-        <li class="b20-item"><span class="b20-dot"></span><strong>Berger</strong> → prepoznavanje općeg u pojedinačnome</li>
-        <li class="b20-item"><span class="b20-dot"></span><strong>Durkheim</strong> → društvene činjenice + integracija/regulacija</li>
-        <li class="b20-item"><span class="b20-dot"></span><strong>Weber</strong> → Verstehen + 4 tipa djelovanja</li>
-        <li class="b20-item"><span class="b20-dot"></span><strong>Merton</strong> → manifestne vs latentne funkcije</li>
-        <li class="b20-item"><span class="b20-dot"></span><strong>Comte</strong> → pozitivizam, 3 stadija</li>
-        <li class="b20-item"><span class="b20-dot"></span><strong>Marx</strong> → baza/nadgradnja, klasna borba</li>
-      </ul>
-    </div>
-
-    <!-- DISCERE BANNER -->
-    <a href="https://discere.app" target="_blank" rel="noopener" class="discere-banner" style="text-decoration:none">
-      <div class="discere-logo">D</div>
-      <div class="discere-body">
-        <div class="discere-tag">⭐ Discere · discere.app</div>
-        <div class="discere-title">Svi maturalni zadaci iz sociologije (2010.–2025.)</div>
-        <div class="discere-sub">Quiz engine · XP sustav · statistike po temama · simulacija ispita · 33+ zadataka po roku</div>
-      </div>
-      <span class="discere-cta">Vježbaj zadatke →</span>
-    </a>
-
-    <!-- CTA NEXT CHAPTER -->
-    <div style="background:var(--card);border:1px solid var(--bd-am);border-radius:22px;padding:24px 28px;margin:26px 0;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;position:relative;overflow:hidden">
-      <div style="position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,transparent,var(--amber),var(--honey),transparent)"></div>
-      <div>
-        <div style="font-family:var(--display);font-size:8px;color:var(--amber);letter-spacing:2.5px;text-transform:uppercase;margin-bottom:6px">→ Sljedeće poglavlje</div>
-        <div style="font-family:var(--serif);font-size:18px;font-weight:600;color:var(--t1);margin-bottom:4px">S02 · Metode istraživanja u sociologiji</div>
-        <div style="font-family:var(--serif);font-size:13px;color:var(--t2)">Anketa, eksperiment, promatranje, varijable, pouzdanost, valjanost</div>
-      </div>
-      <span style="padding:11px 24px;background:linear-gradient(135deg,var(--amber-d),var(--amber),var(--honey));color:#0C0A04;border-radius:var(--r2);font-family:var(--display);font-size:10px;font-weight:700;letter-spacing:1.5px;box-shadow:0 4px 20px rgba(218,165,32,.28);cursor:pointer;text-transform:uppercase">Nastavi →</span>
-    </div>
-
-    <div class="nav-row"><button class="nb off">← S00</button><button class="nb primary" onclick="sw(1)">Perspektive →</button></div>
-  </div>
-
-  <!-- ═══════ TAB 1 · PERSPEKTIVE ═══════ -->
-  <div class="layer" id="l1">
-    <div class="slbl">01 · Tri perspektive — dolazi gotovo SVAKI put na maturi</div>
-    <div class="prose">Ovo je <strong>najvažnija tablica u cijeloj sociologiji</strong>. Tri perspektive se provlače kroz SVAKU temu — obrazovanje, obitelj, religiju, stratifikaciju. Moraš ih znati napamet.</div>
-
-    <!-- FULL 4-COLUMN TABLE -->
-    <div style="overflow-x:auto;margin:14px 0" class="scroll-hint">
-    <div class="cmp" style="grid-template-columns:minmax(100px,22%) 1fr 1fr 1fr;min-width:640px">
-      <div class="cmp-cell cmp-hd">Aspekt</div><div class="cmp-cell cmp-hd">⚙️ Funkcionalizam</div><div class="cmp-cell cmp-hd">⚡ Konfliktna</div><div class="cmp-cell cmp-hd">🎭 Interakcionizam</div>
-      <div class="cmp-cell"><strong>Ključno pitanje</strong></div><div class="cmp-cell">Kako društvo <em>funkcionira</em> kao cjelina?</div><div class="cmp-cell">Tko ima <em>moć</em> i tko je potlačen?</div><div class="cmp-cell">Kako ljudi <em>stvaraju značenja</em> u interakciji?</div>
-      <div class="cmp-cell"><strong>Razina</strong></div><div class="cmp-cell"><em>Makro</em></div><div class="cmp-cell"><em>Makro</em></div><div class="cmp-cell"><em>Mikro</em></div>
-      <div class="cmp-cell"><strong>Metafora</strong></div><div class="cmp-cell">Društvo = <em>organizam</em></div><div class="cmp-cell">Društvo = <em>arena borbe</em></div><div class="cmp-cell">Društvo = <em>pozornica</em></div>
-      <div class="cmp-cell"><strong>Autori</strong></div><div class="cmp-cell"><em>Spencer, Durkheim, Parsons, Merton, Gans</em></div><div class="cmp-cell"><em>Marx, Coser</em></div><div class="cmp-cell"><em>Weber, Goffman, Mead, Cooley, Garfinkel</em></div>
-      <div class="cmp-cell"><strong>O školi</strong></div><div class="cmp-cell">Selekcija najsposobnijih, prenosi vrijednosti</div><div class="cmp-cell">Ideološki aparat države, reproducira nejednakost</div><div class="cmp-cell">Tipiziranje i etiketiranje učenika, samoispunjujuće proročanstvo</div>
-      <div class="cmp-cell"><strong>O religiji</strong></div><div class="cmp-cell">Integracija društva, socijalna kontrola</div><div class="cmp-cell">„Opijum za mase" — opravdava nejednakost</div><div class="cmp-cell">Kako vjernici pridaju značenje ritualima</div>
-      <div class="cmp-cell"><strong>O obitelji</strong></div><div class="cmp-cell">Socijalizacija, emocionalna potpora, stabilizacija ličnosti</div><div class="cmp-cell">Mjesto dominacije muškaraca, klasna borba u malom</div><div class="cmp-cell">Svakodnevna pregovaranja uloga unutar obitelji</div>
-      <div class="cmp-cell"><strong>Promjena</strong></div><div class="cmp-cell">Spora, evolucijska, za stabilnost</div><div class="cmp-cell">Sukob je motor promjene</div><div class="cmp-cell">Promjene nastaju iz interakcija</div>
-      <div class="cmp-cell"><strong>Slabost</strong></div><div class="cmp-cell">Ignorira nejednakost i sukobe</div><div class="cmp-cell">Pretjerano naglašava sukobe</div><div class="cmp-cell">Ignorira šire strukturalne sile</div>
-    </div>
-    </div>
-
-    <div class="box-tip"><div class="bt-ico">💡</div><div class="bt-body"><div class="bt-title">Maturski trick — prepoznaj po ključnim riječima</div><div class="bt-txt"><strong>Funkcionalizam:</strong> „sustav", „funkcija", „stabilnost", „konsenzus", „integracija" → odgovor je funkcionalizam.<br><strong>Konfliktna:</strong> „moć", „nejednakost", „sukob", „eksploatacija", „klasa" → konfliktna perspektiva.<br><strong>Interakcionizam:</strong> „značenje", „interakcija", „svakodnevica", „interpretacija", „simboli" → interakcionistička.</div></div></div>
-
-    <div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">Coser — spoj dviju perspektiva</div><div class="sec-line"></div></div>
-    <div class="box-int">
-      <div class="box-int-lbl">⚡ Lewis Coser — omiljeno matursko pitanje</div>
-      <div class="box-int-txt"><strong>Lewis Coser</strong> kaže da je <em>sukob funkcionalan za grupu</em> jer pojačava unutarnju koheziju i skreće pozornost javnosti na probleme. Ovo je omiljeno na maturi jer <strong>spaja konfliktnu i funkcionalističku perspektivu</strong>. Zapamti: sukob ≠ nasilje. Sukob znači napetost, konkurencija, neslaganje.<br><br><strong>Trick:</strong> Ako vidiš „sukob koji jača grupu" ili „pozitivne funkcije sukoba" → Coser, uvijek.</div>
-    </div>
-
-    <div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">Herbert Gans — pozitivne funkcije siromaštva</div><div class="sec-line"></div></div>
-    <div class="box-key">
-      <div class="box-key-lbl">📌 Gans — još jedan spoj perspektiva</div>
-      <div class="box-key-txt"><strong>Herbert Gans</strong> pokazuje da siromaštvo ima <strong>pozitivne funkcije za društvo</strong> — ekonomske (jeftina radna snaga), socijalne (volonterski rad usmjeren na siromašne), političke (glasovi za lijeve stranke), estetske (inspiracija za umjetnost). Zvuči cinično, ali to je funkcionalistička analiza — čak i nešto "loše" može imati funkciju u sustavu. Na maturi se pojavljuje jer testira razumijevanje funkcionalizma na neočekivanom primjeru.</div>
-    </div>
-
-    <div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">Kako perspektive vide školu — vizualno</div><div class="sec-line"></div></div>
-    <div class="av-canvas">
-      <div class="av-title">🏫 Tri perspektive o obrazovanju</div>
-      <svg viewBox="0 0 680 220" xmlns="http://www.w3.org/2000/svg" style="max-width:100%;height:auto">
-        <rect x="10" y="15" width="210" height="190" rx="12" fill="rgba(218,165,32,.05)" stroke="rgba(218,165,32,.18)" stroke-width="1"/>
-        <text x="115" y="40" text-anchor="middle" font-family="Outfit" font-size="11" fill="#DAA520" font-weight="700">⚙️ FUNKCIONALIZAM</text>
-        <text x="115" y="62" text-anchor="middle" font-family="Lora" font-size="11" fill="#F0E0B0">Selekcija najsposobnijih</text>
-        <text x="115" y="82" text-anchor="middle" font-family="Lora" font-size="10" fill="#A89860">Prenosi norme i vrijednosti</text>
-        <text x="115" y="100" text-anchor="middle" font-family="Lora" font-size="10" fill="#A89860">Alokacijska funkcija</text>
-        <text x="115" y="118" text-anchor="middle" font-family="Lora" font-size="10" fill="#A89860">Univerzalistička mjerila</text>
-        <text x="115" y="145" text-anchor="middle" font-family="JetBrains Mono" font-size="8" fill="#8B6914">Durkheim · Parsons</text>
-        <text x="115" y="175" text-anchor="middle" font-family="Lora" font-size="9" fill="#5A4828" font-style="italic">Manifestne + latentne funkcije</text>
-
-        <rect x="235" y="15" width="210" height="190" rx="12" fill="rgba(192,57,43,.05)" stroke="rgba(192,57,43,.18)" stroke-width="1"/>
-        <text x="340" y="40" text-anchor="middle" font-family="Outfit" font-size="11" fill="#E74C3C" font-weight="700">⚡ KONFLIKTNA</text>
-        <text x="340" y="62" text-anchor="middle" font-family="Lora" font-size="11" fill="#F0E0B0">Ideološki aparat države</text>
-        <text x="340" y="82" text-anchor="middle" font-family="Lora" font-size="10" fill="#A89860">Princip korespondencije</text>
-        <text x="340" y="100" text-anchor="middle" font-family="Lora" font-size="10" fill="#A89860">Latentni nastavni program</text>
-        <text x="340" y="118" text-anchor="middle" font-family="Lora" font-size="10" fill="#A89860">Kredencijalizam (Collins)</text>
-        <text x="340" y="145" text-anchor="middle" font-family="JetBrains Mono" font-size="8" fill="#8B6914">Althusser · Bowles &amp; Gintis</text>
-        <text x="340" y="175" text-anchor="middle" font-family="Lora" font-size="9" fill="#5A4828" font-style="italic">Reproducira klasnu nejednakost</text>
-
-        <rect x="460" y="15" width="210" height="190" rx="12" fill="rgba(124,92,191,.05)" stroke="rgba(124,92,191,.18)" stroke-width="1"/>
-        <text x="565" y="40" text-anchor="middle" font-family="Outfit" font-size="11" fill="#9B59B6" font-weight="700">🎭 INTERAKCIONIZAM</text>
-        <text x="565" y="62" text-anchor="middle" font-family="Lora" font-size="11" fill="#F0E0B0">Tipiziranje učenika</text>
-        <text x="565" y="82" text-anchor="middle" font-family="Lora" font-size="10" fill="#A89860">Etiketiranje (negativno tip.)</text>
-        <text x="565" y="100" text-anchor="middle" font-family="Lora" font-size="10" fill="#A89860">Samoispunjujuće proročanstvo</text>
-        <text x="565" y="118" text-anchor="middle" font-family="Lora" font-size="10" fill="#A89860">Učeničke strategije (Woods)</text>
-        <text x="565" y="145" text-anchor="middle" font-family="JetBrains Mono" font-size="8" fill="#8B6914">Goffman · Woods</text>
-        <text x="565" y="175" text-anchor="middle" font-family="Lora" font-size="9" fill="#5A4828" font-style="italic">Značenja u učionici</text>
-      </svg>
-    </div>
-
-    <div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">Kako ovo dolazi na maturi — primjeri</div><div class="sec-line"></div></div>
-    <div class="box-warn">
-      <div class="bw-ico">📝</div>
-      <div class="bw-body">
-        <div class="bw-title">Primjer maturskog pitanja — višestruki izbor</div>
-        <div class="bw-txt">„Koja sociološka perspektiva tumači društvo kao sustav sastavljen od međusobno povezanih dijelova koji imaju određenu ulogu i pridonose održavanju stabilnosti društva?" → A. feministička, B. <strong>funkcionalistička ✓</strong>, C. interakcionistička, D. konfliktna. Ključne riječi: „sustav", „međusobno povezani", „stabilnost" → uvijek funkcionalizam.</div>
-      </div>
-    </div>
-    <div class="box-warn">
-      <div class="bw-ico">📝</div>
-      <div class="bw-body">
-        <div class="bw-title">Primjer maturskog pitanja — kratki odgovor</div>
-        <div class="bw-txt">„Koja se teorijska perspektiva temelji na Weberovu proučavanju društvenoga djelovanja pojedinaca te interpretaciji takvoga djelovanja?" → Odgovor: <strong>interakcionistička perspektiva</strong>. Ključne riječi: „Weber", „djelovanje", „interpretacija" → interakcionizam.</div>
-      </div>
-    </div>
-
-    <div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">Brzi test — sortiraj primjer u perspektivu</div><div class="sec-line"></div></div>
-    <div class="pg-wrap">
-      <div class="pg-hd"><div class="pg-title">🎯 Kojoj perspektivi pripada?</div><div class="pg-score" id="pg-sc">0 / 8</div></div>
-      <div class="pg-body">
-        <div class="pg-example" id="pg-ex">Učitavanje...</div>
-        <div class="pg-fb" id="pg-fb"></div>
-        <div class="pg-opts" id="pg-opts"></div>
-        <div style="text-align:center"><button class="pg-next" id="pg-next" onclick="pgNext()">Sljedeće →</button></div>
-        <div class="pg-bar"><div class="pg-bar-fill" id="pg-fill" style="width:0%"></div></div>
-      </div>
-    </div>
-
-    <!-- Discere CTA -->
-    <div class="discere-mini">
-      <div style="width:24px;height:24px;border-radius:6px;background:linear-gradient(135deg,#DAA520,#f5d170);display:flex;align-items:center;justify-content:center;font-family:var(--display);font-size:12px;font-weight:900;color:#120900;flex-shrink:0">D</div>
-      <span><strong>Discere:</strong> Vježbaj s pravim maturalnim pitanjima o perspektivama</span>
-      <a href="https://discere.app" target="_blank" rel="noopener">Otvori →</a>
-    </div>
-
-    <div class="nav-row"><button class="nb" onclick="sw(0)">← Gradivo</button><button class="nb primary" onclick="sw(2)">Kartice →</button></div>
-  </div>
-
-  <!-- ═══════ TAB 2 · FLASHCARDS ═══════ -->
-  <div class="layer" id="l2">
-    <div class="slbl">Flip kartice — s praćenjem znanja</div>
-    <div class="fc-controls">
-      <button class="fc-btn" onclick="fcShuffle()">🔀 Promiješaj</button>
-      <button class="fc-btn" onclick="fcReset()">🔄 Resetiraj</button>
-      <button class="fc-btn" onclick="fcShowAll()">👁 Pokaži sve</button>
-      <div class="fc-stats">
-        <span class="fc-knew" id="fc-knew-n">0</span> znao
+<div class="nav-row"><button class="nb" onclick="sw(0)">← Gradivo</button><button class="nb primary" onclick="sw(2)">Kartice →</button></div>
+</div>
+<!-- ═══════ TAB 2 · FLASHCARDS ═══════ -->
+<div class="layer" id="l2">
+<div class="slbl">Flip kartice — s praćenjem znanja</div>
+<div class="fc-controls">
+<button class="fc-btn" onclick="fcShuffle()">🔀 Promiješaj</button>
+<button class="fc-btn" onclick="fcReset()">🔄 Resetiraj</button>
+<button class="fc-btn" onclick="fcShowAll()">👁 Pokaži sve</button>
+<div class="fc-stats">
+<span class="fc-knew" id="fc-knew-n">0</span> znao
         <span class="fc-didnt" id="fc-didnt-n">0</span> ne znam
-        <span style="color:var(--t3)" id="fc-remaining">/ 12</span>
-      </div>
-    </div>
-    <div class="prose" style="margin-bottom:10px">Klikni karticu da vidiš odgovor → ocijeni se sa <strong style="color:var(--green)">Znao ✓</strong> ili <strong style="color:var(--red)">Ne znam ✗</strong>.</div>
-    <div class="fc-grid" id="fc-container"></div>
-    <div class="fc-done" id="fc-done">
-      <div class="fc-done-num" id="fc-done-num">0/0</div>
-      <div class="fc-done-txt" id="fc-done-txt">Rezultat</div>
-      <div style="margin-top:12px"><button class="fc-btn" onclick="fcReset()" style="padding:8px 20px">🔄 Ponovi samo neznane</button></div>
-    </div>
-    <div class="nav-row"><button class="nb" onclick="sw(1)">← Perspektive</button><button class="nb primary" onclick="sw(3)">Scenariji →</button></div>
-  </div>
+        <span id="fc-remaining" style="color:var(--t3)">/ 12</span>
+</div>
+</div>
+<div class="prose" style="margin-bottom:10px">Klikni karticu da vidiš odgovor → ocijeni se sa <strong style="color:var(--green)">Znao ✓</strong> ili <strong style="color:var(--red)">Ne znam ✗</strong>.</div>
+<div class="fc-grid" id="fc-container"></div>
+<div class="fc-done" id="fc-done">
+<div class="fc-done-num" id="fc-done-num">0/0</div>
+<div class="fc-done-txt" id="fc-done-txt">Rezultat</div>
+<div style="margin-top:12px"><button class="fc-btn" onclick="fcReset()" style="padding:8px 20px">🔄 Ponovi samo neznane</button></div>
+</div>
+<div class="nav-row"><button class="nb" onclick="sw(1)">← Perspektive</button><button class="nb primary" onclick="sw(3)">Scenariji →</button></div>
+</div>
+<!-- ═══════ TAB 3 · SCENARIJI ═══════ -->
+<div class="layer" id="l3">
+<div class="slbl">Primijeni na primjer — maturski format</div>
+<div class="prose">Na pravoj maturi dobiješ <strong>situaciju iz života</strong> i moraš prepoznati koji se sociološki pojam primjenjuje. Evo treninga:</div>
+<div class="scenario-box">
+<div class="sc-hd"><div class="sc-hd-title">🔍 Scenarij — primijeni znanje</div><div class="sc-hd-sub">Format identičan maturskom skupnom zadatku</div></div>
+<div class="sc-body">
+<div class="sc-text" id="scn-text"></div>
+<div class="sc-q" id="scn-q"></div>
+<div class="sc-opts" id="scn-opts"></div>
+<div class="sc-fb" id="scn-fb"></div>
+<div class="sc-nav"><button class="sc-next" id="scn-next" onclick="scnNext()">Sljedeći scenarij →</button></div>
+<div class="sc-counter" id="scn-counter"></div>
+<div class="sc-fb" id="scn-score" style="display:none;background:var(--dim-am);border:1px solid var(--bd-am);color:var(--amber-l);text-align:center;padding:16px;margin-top:12px;border-radius:var(--r3)"></div>
+</div>
+</div>
+<div class="nav-row"><button class="nb" onclick="sw(2)">← Kartice</button><button class="nb primary" onclick="sw(4)">Drill →</button></div>
+</div>
+<!-- ═══════ TAB 4 · DRILL ═══════ -->
+<div class="layer" id="l4">
+<div class="slbl">Speed drill — odgovori brzo</div>
+<div class="drill-wrap">
+<div class="drill-hd"><div class="drill-lvl med">⚡ SOCIOLOGIJA DRILL</div><div style="display:flex;gap:12px;align-items:center"><div class="drill-timer" id="drill-timer">0:00</div><div class="drill-prog" id="drill-prog">0 / 12</div></div></div>
+<div class="drill-body">
+<div class="drill-q" id="drill-q">Učitavanje...</div>
+<div class="drill-fb" id="drill-fb"></div>
+<div class="drill-opts" id="drill-opts"></div>
+<button class="drill-next" id="drill-next" onclick="drillNext()">Sljedeće →</button>
+</div>
+<div class="drill-bar"><div class="drill-bar-fill" id="drill-fill" style="width:0%"></div></div>
+<div class="drill-best" id="drill-best"></div>
+<div style="text-align:center"><button class="drill-retry-wrong" id="drill-retry-wrong" onclick="drillRetryWrong()">🎯 Ponovi samo pogrešne</button></div>
+</div>
+<div class="nav-row"><button class="nb" onclick="sw(3)">← Scenariji</button><button class="nb primary" onclick="sw(5)">Poveži →</button></div>
+</div>
+<!-- ═══════ TAB 5 · MATCH ═══════ -->
+<div class="layer" id="l5">
+<div class="slbl">Poveži autora s pojmom</div>
+<div class="mg-diff">
+<span class="mg-diff-lbl">Težina:</span>
+<button class="mg-diff-btn" id="md-4" onclick="setMatchDiff(4)">Lako (4)</button>
+<button class="mg-diff-btn active" id="md-6" onclick="setMatchDiff(6)">Srednje (6)</button>
+<button class="mg-diff-btn" id="md-8" onclick="setMatchDiff(8)">Teško (8)</button>
+</div>
+<div class="match-game">
+<div class="mg-head" id="mg-head"><div class="mg-title">🎯 Poveži — 6 parova</div><div class="mg-score" id="mg-sc">0 / 6</div></div>
+<div class="mg-body">
+<div class="mg-cols"><div><div class="mg-col-lbl">Autor / pojam</div><div class="mg-items" id="mg-left"></div></div><div><div class="mg-col-lbl">Definicija / doprinos</div><div class="mg-items" id="mg-right"></div></div></div>
+<div class="mg-fb" id="mg-fb"></div>
+<button class="mg-reset" id="mg-reset" onclick="matchReset()">🔄 Igraj ponovo</button>
+</div>
+</div>
+<div class="nav-row"><button class="nb" onclick="sw(4)">← Drill</button><button class="nb primary" onclick="sw(6)">Kviz →</button></div>
+</div>
+<!-- ═══════ TAB 6 · KVIZ ═══════ -->
+<div class="layer" id="l6">
+<div class="slbl">Provjera znanja — 12 pitanja</div>
+<div style="display:flex;gap:8px;margin-bottom:14px;flex-wrap:wrap">
+<button class="fc-btn" onclick="shuffleQuiz()" style="font-size:10px">🔀 Promiješaj redoslijed</button>
+<button class="fc-btn" onclick="restartQuiz()" style="font-size:10px">🔄 Resetiraj</button>
+</div>
+<!-- Score history -->
+<div class="qh-wrap" id="qh-wrap">
+<div class="qh-title"><span>📈 Povijest rezultata</span><span class="qh-clear" onclick="clearHistory()">Obriši</span></div>
+<div id="qh-body"><div class="qh-empty" id="qh-empty">Još nema rezultata — riješi kviz prvi put.</div></div>
+</div>
+<div class="quiz-prog-label"><span id="quiz-prog-txt">0 / 12 odgovoreno</span></div>
+<div class="quiz-prog-bar"><div class="quiz-prog-fill" id="quiz-prog-fill" style="width:0%"></div></div>
+<div id="quiz-container"></div>
+<div class="score-box" id="score">
+<div class="score-num" id="snum">0/0</div>
+<div class="score-lbl" id="slbl2">Rezultat</div>
+<div class="score-btns">
+<button class="nb primary" onclick="restartQuiz()">🔄 Ponovi</button>
+<button class="nb" id="retry-btn" onclick="startRetry()" style="display:none">🎯 Ponovi pogrešne</button>
+</div>
+</div>
+<div class="retry-banner" id="retry-banner"><div class="retry-banner-txt">Ponavljaš samo pogrešne odgovore (<span id="retry-count">0</span>)</div></div>
+<!-- Discere CTA in quiz -->
 
-  <!-- ═══════ TAB 3 · SCENARIJI ═══════ -->
-  <div class="layer" id="l3">
-    <div class="slbl">Primijeni na primjer — maturski format</div>
-    <div class="prose">Na pravoj maturi dobiješ <strong>situaciju iz života</strong> i moraš prepoznati koji se sociološki pojam primjenjuje. Evo treninga:</div>
-    <div class="scenario-box">
-      <div class="sc-hd"><div class="sc-hd-title">🔍 Scenarij — primijeni znanje</div><div class="sc-hd-sub">Format identičan maturskom skupnom zadatku</div></div>
-      <div class="sc-body">
-        <div class="sc-text" id="scn-text"></div>
-        <div class="sc-q" id="scn-q"></div>
-        <div class="sc-opts" id="scn-opts"></div>
-        <div class="sc-fb" id="scn-fb"></div>
-        <div class="sc-nav"><button class="sc-next" id="scn-next" onclick="scnNext()">Sljedeći scenarij →</button></div>
-        <div class="sc-counter" id="scn-counter"></div>
-        <div class="sc-fb" id="scn-score" style="display:none;background:var(--dim-am);border:1px solid var(--bd-am);color:var(--amber-l);text-align:center;padding:16px;margin-top:12px;border-radius:var(--r3)"></div>
-      </div>
-    </div>
-    <div class="nav-row"><button class="nb" onclick="sw(2)">← Kartice</button><button class="nb primary" onclick="sw(4)">Drill →</button></div>
-  </div>
-
-  <!-- ═══════ TAB 4 · DRILL ═══════ -->
-  <div class="layer" id="l4">
-    <div class="slbl">Speed drill — odgovori brzo</div>
-    <div class="drill-wrap">
-      <div class="drill-hd"><div class="drill-lvl med">⚡ SOCIOLOGIJA DRILL</div><div style="display:flex;gap:12px;align-items:center"><div class="drill-timer" id="drill-timer">0:00</div><div class="drill-prog" id="drill-prog">0 / 12</div></div></div>
-      <div class="drill-body">
-        <div class="drill-q" id="drill-q">Učitavanje...</div>
-        <div id="drill-fb" class="drill-fb"></div>
-        <div class="drill-opts" id="drill-opts"></div>
-        <button class="drill-next" id="drill-next" onclick="drillNext()">Sljedeće →</button>
-      </div>
-      <div class="drill-bar"><div class="drill-bar-fill" id="drill-fill" style="width:0%"></div></div>
-      <div class="drill-best" id="drill-best"></div>
-      <div style="text-align:center"><button class="drill-retry-wrong" id="drill-retry-wrong" onclick="drillRetryWrong()">🎯 Ponovi samo pogrešne</button></div>
-    </div>
-    <div class="nav-row"><button class="nb" onclick="sw(3)">← Scenariji</button><button class="nb primary" onclick="sw(5)">Poveži →</button></div>
-  </div>
-
-  <!-- ═══════ TAB 5 · MATCH ═══════ -->
-  <div class="layer" id="l5">
-    <div class="slbl">Poveži autora s pojmom</div>
-    <div class="mg-diff">
-      <span class="mg-diff-lbl">Težina:</span>
-      <button class="mg-diff-btn" onclick="setMatchDiff(4)" id="md-4">Lako (4)</button>
-      <button class="mg-diff-btn active" onclick="setMatchDiff(6)" id="md-6">Srednje (6)</button>
-      <button class="mg-diff-btn" onclick="setMatchDiff(8)" id="md-8">Teško (8)</button>
-    </div>
-    <div class="match-game">
-      <div class="mg-head" id="mg-head"><div class="mg-title">🎯 Poveži — 6 parova</div><div class="mg-score" id="mg-sc">0 / 6</div></div>
-      <div class="mg-body">
-        <div class="mg-cols"><div><div class="mg-col-lbl">Autor / pojam</div><div class="mg-items" id="mg-left"></div></div><div><div class="mg-col-lbl">Definicija / doprinos</div><div class="mg-items" id="mg-right"></div></div></div>
-        <div class="mg-fb" id="mg-fb"></div>
-        <button class="mg-reset" id="mg-reset" onclick="matchReset()">🔄 Igraj ponovo</button>
-      </div>
-    </div>
-    <div class="nav-row"><button class="nb" onclick="sw(4)">← Drill</button><button class="nb primary" onclick="sw(6)">Kviz →</button></div>
-  </div>
-
-  <!-- ═══════ TAB 6 · KVIZ ═══════ -->
-  <div class="layer" id="l6">
-    <div class="slbl">Provjera znanja — 12 pitanja</div>
-    <div style="display:flex;gap:8px;margin-bottom:14px;flex-wrap:wrap">
-      <button class="fc-btn" onclick="shuffleQuiz()" style="font-size:10px">🔀 Promiješaj redoslijed</button>
-      <button class="fc-btn" onclick="restartQuiz()" style="font-size:10px">🔄 Resetiraj</button>
-    </div>
-    <!-- Score history -->
-    <div class="qh-wrap" id="qh-wrap">
-      <div class="qh-title"><span>📈 Povijest rezultata</span><span class="qh-clear" onclick="clearHistory()">Obriši</span></div>
-      <div id="qh-body"><div class="qh-empty" id="qh-empty">Još nema rezultata — riješi kviz prvi put.</div></div>
-    </div>
-    <div class="quiz-prog-label"><span id="quiz-prog-txt">0 / 12 odgovoreno</span></div>
-    <div class="quiz-prog-bar"><div class="quiz-prog-fill" id="quiz-prog-fill" style="width:0%"></div></div>
-    <div id="quiz-container"></div>
-    <div class="score-box" id="score">
-      <div class="score-num" id="snum">0/0</div>
-      <div class="score-lbl" id="slbl2">Rezultat</div>
-      <div class="score-btns">
-        <button class="nb primary" onclick="restartQuiz()">🔄 Ponovi</button>
-        <button class="nb" id="retry-btn" onclick="startRetry()" style="display:none">🎯 Ponovi pogrešne</button>
-      </div>
-    </div>
-    <div class="retry-banner" id="retry-banner"><div class="retry-banner-txt">Ponavljaš samo pogrešne odgovore (<span id="retry-count">0</span>)</div></div>
-    <!-- Discere CTA in quiz -->
-    <div class="discere-mini">
-      <div style="width:24px;height:24px;border-radius:6px;background:linear-gradient(135deg,#DAA520,#f5d170);display:flex;align-items:center;justify-content:center;font-family:var(--display);font-size:12px;font-weight:900;color:#120900;flex-shrink:0">D</div>
-      <span>Želiš još zadataka? <strong>Discere</strong> ima sve maturalne zadatke iz sociologije 2010.–2025.</span>
-      <a href="https://discere.app" target="_blank" rel="noopener">Otvori →</a>
-    </div>
-    <div class="nav-row"><button class="nb" onclick="sw(5)">← Poveži</button><button class="nb primary" onclick="sw(7)">Checkpoint →</button></div>
-  </div>
-
-  <!-- ═══════ TAB 7 · CHECKPOINT ═══════ -->
-  <div class="layer" id="l7">
-    <div class="slbl">Checkpoint — označi što si svladao/la</div>
-    <div class="cp-wrap">
-      <div class="cp-hd"><div class="cp-title">✅ Kontrolna lista — S01</div><div style="display:flex;gap:8px;align-items:center"><button class="cp-reset" onclick="cpResetAll()">Resetiraj</button><div class="cp-pct" id="cp-pct">0%</div></div></div>
-      <div class="cp-body">
-        <div class="cp-item" onclick="cpToggle(this)"><div class="cp-check">✓</div><div class="cp-label">Znam definirati sociološku imaginaciju (Mills)</div></div>
-        <div class="cp-item" onclick="cpToggle(this)"><div class="cp-check">✓</div><div class="cp-label">Znam što su društvene činjenice (Durkheim)</div></div>
-        <div class="cp-item" onclick="cpToggle(this)"><div class="cp-check">✓</div><div class="cp-label">Razumijem 4 tipa samoubojstava i integraciju/regulaciju</div></div>
-        <div class="cp-item" onclick="cpToggle(this)"><div class="cp-check">✓</div><div class="cp-label">Znam 4 Weberova tipa socijalnog djelovanja</div></div>
-        <div class="cp-item" onclick="cpToggle(this)"><div class="cp-check">✓</div><div class="cp-label">Razlikujem manifestne i latentne funkcije (Merton)</div></div>
-        <div class="cp-item" onclick="cpToggle(this)"><div class="cp-check">✓</div><div class="cp-label">Razlikujem 3 perspektive i njihove autore</div></div>
-        <div class="cp-item" onclick="cpToggle(this)"><div class="cp-check">✓</div><div class="cp-label">Znam ključne pojmove: Comte, Spencer, Marx, Durkheim, Weber</div></div>
-        <div class="cp-item" onclick="cpToggle(this)"><div class="cp-check">✓</div><div class="cp-label">Znam razliku mikro vs makro sociologije</div></div>
-        <div class="cp-item" onclick="cpToggle(this)"><div class="cp-check">✓</div><div class="cp-label">Mogu primijeniti pojmove na scenarij iz života</div></div>
-        <div class="cp-item" onclick="cpToggle(this)"><div class="cp-check">✓</div><div class="cp-label">Riješio/la kviz s 80%+ točnosti</div></div>
-      </div>
-      <div class="cp-footer"><span class="cp-footer-txt" id="cp-footer-txt">0 / 10 završeno</span><div class="cp-bar"><div class="cp-bar-fill" id="cp-bar-fill" style="width:0%"></div></div></div>
-    </div>
-    <div class="nav-row"><button class="nb" onclick="sw(6)">← Kviz</button><button class="nb off">S02 →</button></div>
-  </div>
-
+<div class="nav-row"><button class="nb" onclick="sw(5)">← Poveži</button><button class="nb primary" onclick="sw(7)">Checkpoint →</button></div>
+</div>
+<!-- ═══════ TAB 7 · CHECKPOINT ═══════ -->
+<div class="layer" id="l7">
+<div class="slbl">Checkpoint — označi što si svladao/la</div>
+<div class="cp-wrap">
+<div class="cp-hd"><div class="cp-title">✅ Kontrolna lista — S01</div><div style="display:flex;gap:8px;align-items:center"><button class="cp-reset" onclick="cpResetAll()">Resetiraj</button><div class="cp-pct" id="cp-pct">0%</div></div></div>
+<div class="cp-body">
+<div class="cp-item" onclick="cpToggle(this)"><div class="cp-check">✓</div><div class="cp-label">Znam definirati sociološku imaginaciju (Mills)</div></div>
+<div class="cp-item" onclick="cpToggle(this)"><div class="cp-check">✓</div><div class="cp-label">Znam što su društvene činjenice (Durkheim)</div></div>
+<div class="cp-item" onclick="cpToggle(this)"><div class="cp-check">✓</div><div class="cp-label">Razumijem 4 tipa samoubojstava i integraciju/regulaciju</div></div>
+<div class="cp-item" onclick="cpToggle(this)"><div class="cp-check">✓</div><div class="cp-label">Znam 4 Weberova tipa socijalnog djelovanja</div></div>
+<div class="cp-item" onclick="cpToggle(this)"><div class="cp-check">✓</div><div class="cp-label">Razlikujem manifestne i latentne funkcije (Merton)</div></div>
+<div class="cp-item" onclick="cpToggle(this)"><div class="cp-check">✓</div><div class="cp-label">Razlikujem 3 perspektive i njihove autore</div></div>
+<div class="cp-item" onclick="cpToggle(this)"><div class="cp-check">✓</div><div class="cp-label">Znam ključne pojmove: Comte, Spencer, Marx, Durkheim, Weber</div></div>
+<div class="cp-item" onclick="cpToggle(this)"><div class="cp-check">✓</div><div class="cp-label">Znam razliku mikro vs makro sociologije</div></div>
+<div class="cp-item" onclick="cpToggle(this)"><div class="cp-check">✓</div><div class="cp-label">Mogu primijeniti pojmove na scenarij iz života</div></div>
+<div class="cp-item" onclick="cpToggle(this)"><div class="cp-check">✓</div><div class="cp-label">Riješio/la kviz s 80%+ točnosti</div></div>
+</div>
+<div class="cp-footer"><span class="cp-footer-txt" id="cp-footer-txt">0 / 10 završeno</span><div class="cp-bar"><div class="cp-bar-fill" id="cp-bar-fill" style="width:0%"></div></div></div>
+</div>
+<div class="nav-row"><button class="nb" onclick="sw(6)">← Kviz</button><button class="nb" onclick="goSoc(2)">S02 →</button></div>
+</div>
 </div></main></div>
-
 <!-- Scroll to top -->
 <button class="scroll-top" id="scroll-top" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
-
 <div class="svg-tooltip" id="svg-tt"><div class="svg-tt-title" id="svg-tt-t"></div><div class="svg-tt-body" id="svg-tt-b"></div></div>
-
 <script>
+var socState=__SOC_STATE__;
+function saveSoc(key,value){socState[key]=value;parent.postMessage({type:'soc:save',key:key,value:value},'*')}
+function goSoc(number){parent.postMessage({type:'soc:open',number:number},'*')}
+
 /* ══ UTILS ══ */
-function lsSave(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}
-function lsLoad(k,d){try{var v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(e){return d}}
+function lsSave(k,v){try{saveSoc(k,v)}catch(e){}}
+function lsLoad(k,d){try{var v=JSON.stringify(socState[k]);return v?JSON.parse(v):d}catch(e){return d}}
 function shuffle(a){for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t}}
 function beep(f,d,v,t){try{var c=new(window.AudioContext||window.webkitAudioContext)(),o=c.createOscillator(),g=c.createGain();o.connect(g);g.connect(c.destination);o.frequency.value=f;o.type=t||'sine';g.gain.setValueAtTime(v||0.08,c.currentTime);g.gain.exponentialRampToValueAtTime(0.001,c.currentTime+d);o.start(c.currentTime);o.stop(c.currentTime+d)}catch(e){}}
 function soundOk(){beep(660,.1,.08);setTimeout(function(){beep(880,.14,.07)},110)}
@@ -1274,7 +1189,7 @@ function startRetry(){retryPool=ALL_Q.filter(function(q){return wrongIds.indexOf
 /* ══ SCORE HISTORY ══ */
 function saveHistory(c,t){var h=lsLoad('soc_s01_history',[]);var now=new Date();h.unshift({date:now.getDate()+'.'+(now.getMonth()+1)+'. '+now.getHours()+':'+String(now.getMinutes()).padStart(2,'0'),score:c,total:t,pct:Math.round(c/t*100)});if(h.length>5)h=h.slice(0,5);lsSave('soc_s01_history',h);}
 function loadHistory(){var h=lsLoad('soc_s01_history',[]);var body=document.getElementById('qh-body');var empty=document.getElementById('qh-empty');if(!h||!h.length){if(empty)empty.style.display='block';return;}if(empty)empty.style.display='none';var html='';h.forEach(function(r){var cls=r.pct>=80?'great':r.pct>=60?'good':'poor';html+='<div class="qh-row"><span class="qh-date">'+r.date+'</span><div class="qh-bar-wrap"><div class="qh-bar '+cls+'" style="width:'+r.pct+'%"></div></div><span class="qh-pct '+cls+'">'+r.score+'/'+r.total+'</span></div>';});body.innerHTML=html;}
-function clearHistory(){try{localStorage.removeItem('soc_s01_history')}catch(e){}document.getElementById('qh-body').innerHTML='<div class="qh-empty" id="qh-empty">Još nema rezultata.</div>';}
+function clearHistory(){try{saveSoc('soc_s01_history',[])}catch(e){}document.getElementById('qh-body').innerHTML='<div class="qh-empty" id="qh-empty">Još nema rezultata.</div>';}
 
 /* ══ FLASHCARD SYSTEM ══ */
 var FC_DATA=[
@@ -1461,6 +1376,4 @@ function scrollTabIntoView(n){
 </script>
 </body>
 </html>
-`;
-
-export default sociologijaS01Html;
+`

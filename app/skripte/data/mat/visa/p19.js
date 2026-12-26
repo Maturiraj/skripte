@@ -996,28 +996,28 @@ const _bodyHTML = `<div class="shell">
   <div class="ncvvo-real-item">
     <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Vježba</span>ekstrem<span class="ncvvo-live-stat neutral" id="nlive-ext">ekstrem</span></div>
     <div class="ncvvo-real-q">Zadatak traži najveću vrijednost funkcije na intervalu, a učenik ne provjeri rubove intervala.</div>
-    <div class="ncvvo-real-stat">Najčešća greška: <strong>nađe stacionarnu točku i zaključi bez provjere krajeva</strong></div>
+    <div class="ncvvo-real-stat">Moguća greška: <strong>nađe stacionarnu točku i zaključi bez provjere krajeva</strong></div>
     <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
     <div class="ncvvo-real-ans">Na zatvorenom intervalu uspoređuješ vrijednosti u svim kandidatima: rubovi + unutarnje stacionarne točke.</div>
   </div>
   <div class="ncvvo-real-item">
     <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Vježba</span>površina<span class="ncvvo-live-stat neutral" id="nlive-area">površina</span></div>
     <div class="ncvvo-real-q">Površina između dvaju grafova ispadne negativna.</div>
-    <div class="ncvvo-real-stat">Najčešća greška: <strong>kriv redoslijed funkcija u integralu</strong></div>
+    <div class="ncvvo-real-stat">Moguća greška: <strong>kriv redoslijed funkcija u integralu</strong></div>
     <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
     <div class="ncvvo-real-ans">Za površinu uzimaš gornja − donja. Ako treba, interval razdvoji po sjecištima.</div>
   </div>
   <div class="ncvvo-real-item">
     <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Vježba</span>parametar<span class="ncvvo-live-stat neutral" id="nlive-par">parametar</span></div>
     <div class="ncvvo-real-q">U zadatku s parametrom m učenik računa "napamet" bez postavljanja uvjeta.</div>
-    <div class="ncvvo-real-stat">Najčešća greška: <strong>ne napišu jednadžbu koja opisuje zadani uvjet</strong></div>
+    <div class="ncvvo-real-stat">Moguća greška: <strong>ne napišu jednadžbu koja opisuje zadani uvjet</strong></div>
     <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
     <div class="ncvvo-real-ans">Prvo prevedeš tekst u uvjet: npr. f′(1)=4, diskriminanta=0, presjek u jednoj točki, maksimum u x=a...</div>
   </div>
   <div class="ncvvo-real-item">
     <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Vježba</span>geometrija<span class="ncvvo-live-stat neutral" id="nlive-geo">geometrija</span></div>
     <div class="ncvvo-real-q">Kod zadatka s volumenom ili kutom nema skice ni oznaka.</div>
-    <div class="ncvvo-real-stat">Najčešća greška: <strong>izgube pregled nad odnosima među duljinama i kutovima</strong></div>
+    <div class="ncvvo-real-stat">Moguća greška: <strong>izgube pregled nad odnosima među duljinama i kutovima</strong></div>
     <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
     <div class="ncvvo-real-ans">Skica često doslovno otkriva koju formulu trebaš: Pitagora, trigonometrija, volumen, projekcija...</div>
   </div>
@@ -1045,12 +1045,12 @@ const _bodyHTML = `<div class="shell">
   <div class="cn-grid">
     <div class="cn-item"><div class="cn-item-head"><span class="cn-badge b">P16</span><span class="cn-item-title">Granice</span></div><div class="cn-item-desc">Kod težih funkcijskih zadataka granice i kontinuitet daju dodatni uvid.</div><div class="cn-item-arrow">→ ponašanje funkcije</div></div>
     <div class="cn-item"><div class="cn-item-head"><span class="cn-badge c">P17</span><span class="cn-item-title">Derivacije</span></div><div class="cn-item-desc">Ekstremi, tangente i monotonost su srce mnogih složenih zadataka.</div><div class="cn-item-arrow">→ maksimumi i minimumi</div></div>
-    <div class="cn-item"><div class="cn-item-head"><span class="cn-badge i">P18</span><span class="cn-item-title">Integrali</span></div><div class="cn-item-desc">Površina i akumulacija često dolaze kao završni korak kombiniranog zadatka.</div><div class="cn-item-arrow">→ površina i modeliranje</div></div>
+    <div class="cn-item"><div class="cn-item-head"><span class="cn-badge i">P18</span><span class="cn-item-title">Integrali</span></div><div class="cn-item-desc">Površina i akumulacija mogu biti završni korak kombiniranog zadatka.</div><div class="cn-item-arrow">→ površina i modeliranje</div></div>
     <div class="cn-item"><div class="cn-item-head"><span class="cn-badge a">P20</span><span class="cn-item-title">Završna sistematizacija</span></div><div class="cn-item-desc">Nakon ovog poglavlja ide kompletno završno slaganje cijele mature.</div><div class="cn-item-arrow">→ finalni pregled</div></div>
   </div>
 </div>
 
-<div class="slbl" style="margin-top:28px">// ncvvo anti-primjeri — najčešće greške u složenim zadacima</div>
+<div class="slbl" style="margin-top:28px">// anti-primjeri — moguće greške u složenim zadacima</div>
 <div class="anti-wrap">
   <div class="anti-hdr">❌ 3 greške koje najčešće koštaju bodova</div>
   <div class="anti-item">

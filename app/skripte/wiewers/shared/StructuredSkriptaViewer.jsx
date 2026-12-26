@@ -38,8 +38,6 @@ const sectionLabel = {
 }
 
 const diffColor = { lako: '#4ade80', srednje: '#fbbf24', 'teško': '#f87171' }
-const relColor  = { ključna: '#e9b446', visoka: '#60a5fa', osnova: '#94a3b8' }
-const relLabel  = { ključna: 'Ključna za maturu', visoka: 'Visoka', osnova: 'Osnova' }
 
 // ─── Leaf components ──────────────────────────────────────────────────────────
 function SectionHeading({ accent, label, title }) {
@@ -338,9 +336,6 @@ export function ChapterView({ subject, chapter, module_, allChapters, onBack }) 
           <span style={badge(module_.color || '#34d399')}>{module_.title}</span>
           <span style={badge(diffColor[chapter.difficulty] || 'var(--muted)')}>
             {chapter.difficulty}
-          </span>
-          <span style={badge(relColor[chapter.maturaRelevance] || 'var(--muted)')}>
-            🎯 {relLabel[chapter.maturaRelevance] || chapter.maturaRelevance}
           </span>
           {chapter.duration && <span style={badge('var(--muted)')}>⏱ {chapter.duration}</span>}
         </div>

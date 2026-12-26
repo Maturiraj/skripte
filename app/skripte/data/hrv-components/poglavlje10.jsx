@@ -396,7 +396,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskoči na sadržaj</a>
       <div class="sc">
         <span class="sc-ico hchip re">POJAM</span>
         <div class="sc-name">Simulakrum</div>
-        <div class="sc-desc">Jean Baudrillard: kopija koja je izgubila vezu s originalom — jer original više nije važan. <b>Primjer:</b> Disneyland je simulakrum Amerike. Eco — izmišljene „fiktivne kronike" koje zvuče autentičnije od pravih. Borges — enciklopedija izmišljenog svijeta koja počinje mijenjati stvarni.</div>
+        <div class="sc-desc">U Baudrillardovoj teoriji riječ je o kopiji koja je izgubila vezu s originalom — jer original više nije važan. <b>Primjer:</b> Disneyland je simulakrum Amerike. Eco — izmišljene „fiktivne kronike" koje zvuče autentičnije od pravih. Borges — enciklopedija izmišljenog svijeta koja počinje mijenjati stvarni.</div>
       </div>
     </div>
 
@@ -425,7 +425,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskoči na sadržaj</a>
     </div>
 
     <div class="box-int">
-      <div class="box-int-lbl">💡 Jean Baudrillard — Simulakra i simulacija (1981.)</div>
+      <div class="box-int-lbl">💡 Jean Baudrillard — Simulacres et simulation (1981.)</div>
       <div class="box-int-txt">
         Baudrillard opisuje <b>4 faze slike</b>: (1) odražava stvarnost › (2) maskira stvarnost › (3) maskira <em>odsutnost</em> stvarnosti › (4) nema veze sa stvarnošću — <b>čisti simulakrum</b>. Reklame, mediji, reality TV, Disneyland. <em>Matrix</em> (1999.) eksplicitno citira Baudrillarda. Za književnost: postmoderni tekstovi grade vlastitu „stvarnost" neovisnu o izvanjskom referentu.
       </div>
@@ -453,7 +453,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskoči na sadržaj</a>
     <div class="tbl">
       <div class="cr"><div class="ck br">1979.</div><div class="cv"><b>Antun Šoljan</b>, <em>Drugi ljudi na Mjesecu</em> — anticipacijski roman, ironija prema utopijama. Početak postmodernog senzibiliteta u hrvatskoj prozi.</div></div>
       <div class="cr"><div class="ck go">1981.</div><div class="cv"><b>Pavao Pavličić</b>, <em>Večernji akt</em> — postmoderni krimić s fantastičnim elementima, borgesovska linija. <b>Dubravka Ugrešić</b>, <em>Štefica Cvek u raljama života</em> — roman kao šivaći uzorak, metafikcija + fragmentarnost.</div></div>
-      <div class="cr"><div class="ck t">1984.</div><div class="cv">Časopis <b>Quorum</b> (Branko Čegec, Zvonko Maković) — „Quorumaši" kao generacija. Poetika postmoderne, intertekstualnost, citati, pluralizam.</div></div>
+      <div class="cr"><div class="ck t">1984.–1985.</div><div class="cv">Biblioteka <b>Quorum</b> pokrenuta je 1984., a istoimeni književni časopis 1985. u Zagrebu.</div></div>
     </div>
 
     <div class="sc-grid">
@@ -719,7 +719,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskoči na sadržaj</a>
     <div class="box-key">
       <div class="box-key-lbl">💡 Večernji akt — ključni podaci za maturu</div>
       <div class="box-key-txt">
-        <b>Autor:</b> Pavao Pavličić, Hrvatska. <b>Godina:</b> 1981. <b>Žanr:</b> postmoderni krimić / fantastična proza. <b>Smještaj:</b> Zagreb, 1960-e. <b>Protagonist:</b> Krsto Brodnjak, slikar. <b>Fabula:</b> slikar kupi stari akt na sajmu — žena na slici <em>starí iz godine u godinu</em>. Istraži: tko je bila žena? Zašto slika stari? <b>Postmoderni pojmovi:</b> žanrovski hibrid, borgesovska fantastika, implicitna metafikcija, otvoreni kraj.
+        <b>Autor:</b> Pavao Pavličić. <b>Godina:</b> 1981. <b>Protagonist:</b> Mihovil, daroviti krivotvoritelj. <b>Središnji motiv:</b> njegova vještina dovodi u pitanje odnos originala i krivotvorine. <b>Teme:</b> autorstvo, autentičnost i vrijednost umjetničkog djela.
       </div>
     </div>
 
@@ -727,22 +727,22 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskoči na sadržaj</a>
       <div class="sc">
         <span class="sc-ico hchip re">HIBRID</span>
         <div class="sc-name">Žanrovski kolaž</div>
-        <div class="sc-desc">U realizmu — autor bira jedan žanr. U postmoderni — <b>svi žanrovi istodobno</b>. <em>Večernji akt</em> je istovremeno: detektivska proza (misterij), fantastična proza (nadnaravna slika), psihološki roman (Krstina opsesija) i roman o umjetnosti (odnos djela i stvarnosti). Svaki žanr obogaćuje ostale.</div>
+        <div class="sc-desc"><em>Večernji akt</em> spaja fantastičnu fabulu i pitanja o umjetnosti. Umijeće krivotvorenja pokreće priču i potiče čitatelja da promisli o vrijednosti umjetničkog djela.</div>
       </div>
       <div class="sc">
         <span class="sc-ico hchip go">FANTASTIKA</span>
-        <div class="sc-name">Borgesovska fantastika — nemogući predmet</div>
-        <div class="sc-desc">Slika koja stari je <b>nemogući predmet</b> — krši pravila fizike, ali u priči funkcionira prirodno. Borgesov trik: ubaci jedno nemoguće pravilo u ordinaran svijet i prati posljedice. <em>Usporedi:</em> Borges — enciklopedija izmišljenog svijeta mijenja stvarni; Pavličić — slika ponaša kao živo biće. <b>Oba pitaju: što ako je umjetnost jača od stvarnosti?</b></div>
+        <div class="sc-name">Borgesovska fantastika i autorstvo</div>
+        <div class="sc-desc">Pavličić pripada hrvatskoj prozi nadahnutoj Borgesom. Za usporedbu pročitaj <em>Pierrea Menarda, autora Don Quijotea</em> i razmotri kako u obama djelima pitanje autorstva mijenja prosudbu o djelu.</div>
       </div>
       <div class="sc">
         <span class="sc-ico hchip t">METAFIKCIJA</span>
-        <div class="sc-name">Implicitna metafikcija — roman o slici</div>
-        <div class="sc-desc">Protagonist je <b>slikar</b>, središnji predmet je <b>slika</b>, tema je <b>kako djelo djeluje na primatelja</b>. Pavličić prešutno pita: <em>„Kao što slika mijenja Krstu, mijenja li ovaj roman vas?"</em> Nije rečeno eksplicitno (kao kod Eca) — implicirano strukturom. <b>Tanja metafikcija, jednako efikasna.</b></div>
+        <div class="sc-name">Umjetničko djelo i njegov autor</div>
+        <div class="sc-desc">Mihovilova sposobnost oponašanja tuđeg rada otvara pitanje autorstva. Pri čitanju izdvoji prizor u kojem podatak o tome tko je stvorio djelo utječe na procjenu njegove vrijednosti.</div>
       </div>
       <div class="sc">
-        <span class="sc-ico hchip pa">OTVORENI KRAJ</span>
-        <div class="sc-name">Nema rješenja — postmoderni odgovor</div>
-        <div class="sc-desc">Tko je žena na slici? Gdje je slikar? Stari li zaista? <b>Pavličić ostavlja sve otvoreno.</b> U klasičnom krimiću: nezadovoljavajuće. U postmoderni: <em>točno ono što treba</em>. Postmoderna ne rješava — otvara. Čitatelj nosi pitanje sa sobom.</div>
+        <span class="sc-ico hchip pa">AUTENTIČNOST</span>
+        <div class="sc-name">Što nam govori podrijetlo umjetnine?</div>
+        <div class="sc-desc">Obrazloži što pri procjeni umjetnine mijenja saznanje da je riječ o krivotvorini. Usporedi njezinu izradu, podrijetlo i dojam koji ostavlja.</div>
       </div>
     </div>
 
@@ -758,7 +758,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskoči na sadržaj</a>
 
     <div class="tbl">
       <div class="cr"><div class="ck go">IME RUŽE</div><div class="cv"><b>Tradicija:</b> Italija, akademska postmoderna (Eco je i teoretičar). <b>Metafikcija:</b> eksplicitna — lažni predgovor, izmišljeni rukopis. <b>Intertekstualnost:</b> teologija + Holmes + Borges. <b>Stil:</b> pastiš medievalnih kronika. <b>Kraj:</b> požar biblioteke — istina zauvijek izgubljena.</div></div>
-      <div class="cr"><div class="ck re">VEČERNJI AKT</div><div class="cv"><b>Tradicija:</b> Zagreb, borgesovska linija hrv. proze. <b>Metafikcija:</b> implicitna — roman o slici koja djeluje. <b>Intertekstualnost:</b> Borges + detektivski žanr + gotska proza. <b>Stil:</b> hibrid realizma i fantastike. <b>Kraj:</b> otvoreni — bez odgovora, čitatelj nosi pitanje.</div></div>
+      <div class="cr"><div class="ck re">VEČERNJI AKT</div><div class="cv"><b>Tradicija:</b> hrvatska proza nadahnuta Borgesom. <b>Fabula:</b> Mihovilova vještina krivotvorenja. <b>Teme:</b> odnos originala i kopije, autorstvo i vrijednost umjetničkog djela.</div></div>
       <div class="cr"><div class="ck t">ZAJEDNIČKI NAZIVNIK</div><div class="cv">Oba koriste <b>žanr kao ljusku za filozofsko pitanje</b> o prirodi istine i umjetnosti. Oba su istovremeno pristupačna (krimić/misterij) i zahtjevna (postmoderni aparat). Oba nemaju jednog „pravog" odgovora — jer postmoderna smatra da on ne postoji.</div></div>
     </div>
 
@@ -775,7 +775,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskoči na sadržaj</a>
     <div class="box-key">
       <div class="box-key-lbl">💡 Rečenice za esej — copy-paste</div>
       <div class="box-key-txt">
-        <b>(1)</b> <em>„Za razliku od Marinkovića koji još vjeruje u psihološku dubinu (Kiklop), postmoderna generacija (Eco, Pavličić) dijagnosticira gubitak jedinstvenoga smisla."</em> <b>(2)</b> <em>„Kafkina Gregora Samsa fragmentira tijelo (Preobražaj); 60 godina kasnije Pavličićeva slika fragmentira vrijeme (Večernji akt)."</em> <b>(3)</b> <em>„Krležina polifonija glasova u Glembajevima anticipira postmodernu fragmentaciju istine u Ecovoj biblioteci."</em>
+        <b>(1)</b> <em>„Za razliku od Marinkovića koji još vjeruje u psihološku dubinu (Kiklop), postmoderna generacija (Eco, Pavličić) dijagnosticira gubitak jedinstvenoga smisla."</em> <b>(2)</b> <em>„Kod Kafke neobičan događaj mijenja položaj Gregora u obitelji, a kod Pavličića Mihovilova vještina mijenja način na koji procjenjujemo umjetnine."</em> <b>(3)</b> <em>„Krležina polifonija glasova u Glembajevima anticipira postmodernu fragmentaciju istine u Ecovoj biblioteci."</em>
       </div>
     </div>
 
@@ -949,7 +949,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskoči na sadržaj</a>
       <div class="cr"><div class="ck re">Fragmentarnost</div><div class="cv">Šimić (kratki stih), Ujević (slika-fragment), Kafka <em>Preobražaj</em>, Ugrešić <em>Štefica Cvek</em>, Krleža <em>Povratak Filipa Latinovicza</em></div></div>
       <div class="cr"><div class="ck br">Ironija</div><div class="cv">Matoš novele, Marinković <em>Kiklop</em> (gorka komika), Krleža <em>Balade</em> (jezična ironija), Pavličić</div></div>
       <div class="cr"><div class="ck go">Nepouzdani pripovjedač</div><div class="cv">Kafka <em>Preobražaj</em> (Gregor), Camus <em>Stranac</em> (Meursault), Marinković <em>Kiklop</em> (Melkior), Dostojevski (Raskoljnikov)</div></div>
-      <div class="cr"><div class="ck t">Otvoreni kraj</div><div class="cv">Kafka <em>Preobražaj</em>, Camus <em>Stranac</em>, Marinković <em>Kiklop</em>, Pavličić <em>Večernji akt</em></div></div>
+      <div class="cr"><div class="ck t">Otvoreni kraj</div><div class="cv">Kafka <em>Preobražaj</em>, Camus <em>Stranac</em>, Marinković <em>Kiklop</em></div></div>
     </div>
 
     <!-- == SEC 06: 5 GREŠAKA == -->
@@ -1129,7 +1129,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskoči na sadržaj</a>
           <button type="button" class="cit-btn copy" data-count="0" onclick="citCopy(this)" aria-label="Kopiraj citat" title="Kopiraj citat">📋</button>
         </div>
         <div class="cit-eyebrow"><span class="cit-eye-cat">BAUDRILLARD</span></div>
-        <div class="cit-src"><b class="cit-src-author">Jean Baudrillard</b><span class="cit-src-loc">Simulakrum i simulacija, 1981.</span></div>
+        <div class="cit-src"><b class="cit-src-author">Jean Baudrillard</b><span class="cit-src-loc">Simulacres et simulation, 1981.</span></div>
         <div class="cit-txt">„Simulakrum nikad ne skriva istinu — on je istina koja skriva da je nema."</div>
         <div class="cit-tez-row"><span class="cit-tez">T5</span></div>
         <div class="cit-use"><b>Kada koristiti:</b> Za analizu <b>simulakruma</b> — slike koje su izgubile vezu s originalom. Napredni esej: Matrix eksplicitno citira ovaj tekst. Za analizu Ecovog „povijesnog simulakruma" u Imenu ruže.</div>
@@ -1251,10 +1251,10 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskoči na sadržaj</a>
           <button type="button" class="cit-btn copy" data-count="0" onclick="citCopy(this)" aria-label="Kopiraj citat" title="Kopiraj citat">📋</button>
         </div>
         <div class="cit-eyebrow"><span class="cit-eye-cat">PAVLIČIĆ · VEČERNJI AKT</span></div>
-        <div class="cit-src"><b class="cit-src-author">Tematski motiv</b><span class="cit-src-loc">Pavao Pavličić, Večernji akt, 1981.</span></div>
-        <div class="cit-txt">„Slika ne prikazuje stvarnost — ona je stvara."</div>
+        <div class="cit-src"><b class="cit-src-author">Sažetak motiva</b><span class="cit-src-loc">Pavao Pavličić, Večernji akt, 1981.</span></div>
+        <div class="cit-txt">Mihovilovo umijeće krivotvorenja otvara pitanje što umjetničko djelo čini autentičnim.</div>
         <div class="cit-tez-row"><span class="cit-tez">T2</span><span class="cit-tez">T6</span></div>
-        <div class="cit-use"><b>Kada koristiti:</b> Temeljna teza <em>Večernjeg akta</em> — slika koja stari je nemogući predmet koji mijenja stvarnost. Za eseje o <b>metafikciji</b> i <b>granici između umjetnosti i stvarnosti</b>.</div>
+        <div class="cit-use"><b>Kada koristiti:</b> U analizi poveži Mihovilovo umijeće s pitanjima autorstva i originalnosti.</div>
       </div>
 
       <div class="cit-card" data-cat="pavlicic" data-cit-id="h10c16" data-diff="napredni" data-tez="2">
@@ -1287,7 +1287,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskoči na sadržaj</a>
           <button type="button" class="cit-btn copy" data-count="0" onclick="citCopy(this)" aria-label="Kopiraj citat" title="Kopiraj citat">📋</button>
         </div>
         <div class="cit-eyebrow"><span class="cit-eye-cat">UGREŠIĆ · ŠTEFICA CVEK</span></div>
-        <div class="cit-src"><b class="cit-src-author">Tematski motiv</b><span class="cit-src-loc">Dubravka Ugrešić, Štefica Cvek u raljama života, 1981.</span></div>
+        <div class="cit-src"><b class="cit-src-author">Sažetak motiva</b><span class="cit-src-loc">Dubravka Ugrešić, Štefica Cvek u raljama života, 1981.</span></div>
         <div class="cit-txt">„Štefica Cvek nije lik — ona je proizvod recikliranja pop-kulture."</div>
         <div class="cit-tez-row"><span class="cit-tez">T3</span><span class="cit-tez">T6</span></div>
         <div class="cit-use"><b>Kada koristiti:</b> Za eseje o <b>fragmentarnosti</b> i <b>miješanju visokog i niskog</b>. Ugrešić koristi ženski časopis, recepte i šivaće upute kao književni materijal — pop-kultura kao tekst.</div>
@@ -1299,10 +1299,10 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskoči na sadržaj</a>
           <button type="button" class="cit-btn copy" data-count="0" onclick="citCopy(this)" aria-label="Kopiraj citat" title="Kopiraj citat">📋</button>
         </div>
         <div class="cit-eyebrow"><span class="cit-eye-cat">QUORUM</span></div>
-        <div class="cit-src"><b class="cit-src-author">Kritičarska sinteza</b><span class="cit-src-loc">O časopisu Quorum, 1984.</span></div>
-        <div class="cit-txt">„Quorum je generacija koja nije htjela biti generacija — nego pluralizam glasova."</div>
+        <div class="cit-src"><b class="cit-src-author">Kritičarska sinteza</b><span class="cit-src-loc">O časopisu Quorum, pokrenutom 1985.</span></div>
+        <div class="cit-txt">Quorum je okupljao autore različitih poetika.</div>
         <div class="cit-tez-row"><span class="cit-tez">T6</span></div>
-        <div class="cit-use"><b>Kada koristiti:</b> Za eseje o <b>hrvatskoj postmoderni</b> i časopisu Quorum (1984.) — „quorumaši" kao generacija bez manifesta, s pluralizmom poetika.</div>
+        <div class="cit-use"><b>Kada koristiti:</b> Za eseje o <b>hrvatskoj postmoderni</b> i časopisu Quorum (1985.) — „quorumaši" kao generacija bez manifesta, s pluralizmom poetika.</div>
       </div>
 
       <!-- == BORGES == -->
@@ -1339,7 +1339,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskoči na sadržaj</a>
         <div class="cit-src"><b class="cit-src-author">Jorge Luis Borges</b><span class="cit-src-loc">tematski motiv.</span></div>
         <div class="cit-txt">„Svaki čovjek je dvojnik svakog drugog — i sebe sama."</div>
         <div class="cit-tez-row"><span class="cit-tez">T4</span></div>
-        <div class="cit-use"><b>Kada koristiti:</b> Za napredne eseje o <b>identitetu i nepouzdanom pripovjedaču</b>. Borgesov motiv dvojnika — preuzima ga Pavličić u Večernjem aktu (slika kao dvojnik žene).</div>
+        <div class="cit-use"><b>Kada koristiti:</b> Za napredne eseje o <b>identitetu i nepouzdanom pripovjedaču</b>. Za usporedbu s <em>Večernjim aktom</em> polazi od pitanja zašto nam je važno podrijetlo umjetničkog djela.</div>
       </div>
 
       <div class="cit-card must-know" data-cat="borges" data-cit-id="h10c23" data-diff="basic" data-tez="2,7">
@@ -1494,10 +1494,10 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskoči na sadržaj</a>
           <button type="button" class="cit-btn copy" data-count="0" onclick="citCopy(this)" aria-label="Kopiraj citat" title="Kopiraj citat">📋</button>
         </div>
         <div class="cit-eyebrow"><span class="cit-eye-cat">HRVATSKA POSTMODERNA</span></div>
-        <div class="cit-src"><b class="cit-src-author">Kritičarska sinteza</b><span class="cit-src-loc">O časopisu Quorum, 1984.</span></div>
-        <div class="cit-txt">„Hrvatska postmoderna nastaje u trenu kad Quorum prekida monopol jedne poetike i otvara prostor za pluralizam."</div>
+        <div class="cit-src"><b class="cit-src-author">Kritičarska sinteza</b><span class="cit-src-loc">O časopisu Quorum, pokrenutom 1985.</span></div>
+        <div class="cit-txt">Quorum je bio jedno od važnih mjesta susreta različitih poetika hrvatske postmoderne.</div>
         <div class="cit-tez-row"><span class="cit-tez">T6</span></div>
-        <div class="cit-use"><b>Kada koristiti:</b> Za eseje o <b>kontekstu hrvatske postmoderne</b>. Quorum 1984. — generacija bez manifesta, s pluralizmom poetika.</div>
+        <div class="cit-use"><b>Kada koristiti:</b> Za eseje o <b>kontekstu hrvatske postmoderne</b>. Razlikuj biblioteku Quorum iz 1984. i časopis pokrenut 1985.</div>
       </div>
 
       <div class="cit-card" data-cat="pojmovi" data-cit-id="h10c36" data-diff="napredni" data-tez="6">
@@ -1566,7 +1566,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskoči na sadržaj</a>
 
       <div class="pojm" data-cat="pojam" data-kw="dekonstrukcija derrida tekst istina"><span class="pojm-cat">pojam</span><div class="pojm-word">Dekonstrukcija</div><div class="pojm-def">Filozofska metoda <em>Jacquesa Derride</em> (1930.–2004.). <b>Demontiranje "istine" teksta</b> pokazivanjem njegovih kontradikcija i nestabilnosti. Teza: svaki tekst ima protiv-tekst u sebi. "Nema ničega izvan teksta" (<em>O gramatologiji</em>, 1967.). Teorijska pozadina postmoderne književnosti.</div></div>
 
-      <div class="pojm" data-cat="pojam" data-kw="simulakrum baudrillard kopija"><span class="pojm-cat">pojam</span><div class="pojm-word">Simulakrum</div><div class="pojm-def">Pojam <em>Jeana Baudrillarda</em>: <b>kopija koja više ne predstavlja original</b>, jer original ne postoji ili više nije važan. Disneyland = simulakrum Amerike. U književnosti: izmišljeni "povijesni izvori", fiktivne kronike. Borges u <em>Tlön, Uqbar</em> stvara enciklopediju izmišljenog svijeta koja utječe na stvarni svijet.</div></div>
+      <div class="pojm" data-cat="pojam" data-kw="simulakrum baudrillard kopija"><span class="pojm-cat">pojam</span><div class="pojm-word">Simulakrum</div><div class="pojm-def">U teoriji <em>Jeana Baudrillarda</em>: <b>kopija koja više ne predstavlja original</b>, jer original ne postoji ili više nije važan. Disneyland = simulakrum Amerike. U književnosti: izmišljeni "povijesni izvori", fiktivne kronike. Borges u <em>Tlön, Uqbar</em> stvara enciklopediju izmišljenog svijeta koja utječe na stvarni svijet.</div></div>
 
       <div class="pojm" data-cat="pojam" data-kw="kraj velikih naracija lyotard"><span class="pojm-cat">pojam</span><div class="pojm-word">Kraj velikih naracija</div><div class="pojm-def">Pojam <em>Jean-Françoisa Lyotarda</em> iz knjige <em>Postmoderno stanje</em> (1979.). Teza: <b>20. st. više ne vjeruje u jedinstvene ideološke sustave</b> (marksizam, progres, religija kao Jedna Istina). Posljedica u književnosti: otvoreni krajevi, višestruke perspektive, nepouzdani pripovjedači.</div></div>
 
@@ -1586,7 +1586,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskoči na sadržaj</a>
 
       <div class="pojm" data-cat="pojam" data-kw="hiperrealnost baudrillard"><span class="pojm-cat">pojam</span><div class="pojm-word">Hiperrealnost</div><div class="pojm-def">Baudrillardov pojam — <b>stanje u kojem simulacija postaje "stvarnija" od stvarnosti</b>. TV reklame, reality-show, virtualni svjetovi. U postmodernoj književnosti: Eco, DeLillo, Pavličić (slika koja mijenja stvarnost).</div></div>
 
-      <div class="pojm" data-cat="pojam" data-kw="borgesovska fantastika"><span class="pojm-cat">pojam</span><div class="pojm-word">Borgesovska fantastika</div><div class="pojm-def">Stil pisanja koji <b>ubacuje jedno nemoguće pravilo u inače realistički svijet</b> i tretira ga kao prirodno. Borges: beskrajne biblioteke, jezici koji mijenjaju stvarnost. U hrvatskoj književnosti: Pavličić (slika koja stari), Tribuson, Damir Miloš.</div></div>
+      <div class="pojm" data-cat="pojam" data-kw="borgesovska fantastika"><span class="pojm-cat">pojam</span><div class="pojm-word">Borgesovska fantastika</div><div class="pojm-def">Stil pisanja koji <b>ubacuje jedno nemoguće pravilo u inače realistički svijet</b> i tretira ga kao prirodno. Borges: beskrajne biblioteke, jezici koji mijenjaju stvarnost. U hrvatskoj književnosti: Pavličić, Tribuson, Damir Miloš.</div></div>
 
       <div class="pojm" data-cat="pojam" data-kw="citatnost mreža citata"><span class="pojm-cat">pojam</span><div class="pojm-word">Citatnost</div><div class="pojm-def">Srodan pojam intertekstualnosti: <b>tekst kao mreža citata</b> (Barthes: "pletivo glasova"). Postmoderna normalizira citiranje bez navodnika — aluzije, parafraze, stilska preuzimanja postaju dio tkiva teksta.</div></div>
 
@@ -1624,7 +1624,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskoči na sadržaj</a>
 
       <div class="pojm" data-cat="djelo" data-kw="ime ruže eco 1980 krimić samostan"><span class="pojm-cat">djelo</span><div class="pojm-word">Ime ruže (1980)</div><div class="pojm-def">Roman Umberta Eca. <b>Paradigmatski postmoderni krimić</b>. Godina 1327., benediktinski samostan u sjevernoj Italiji. Vilim od Baskervillea istražuje niz ubojstava. U središtu: tajna knjiga — izgubljena Aristotelova <em>Poetika II</em> o komediji. Prodano 50 milijuna primjeraka. Film 1986. (Sean Connery). U NCVVO izbornom popisu.</div></div>
 
-      <div class="pojm" data-cat="djelo" data-kw="večernji akt pavličić 1981 slika"><span class="pojm-cat">djelo</span><div class="pojm-word">Večernji akt (1981)</div><div class="pojm-def">Roman Pavla Pavličića. Slikar Krsto Brodnjak otkrije <b>sliku akta koja stari iz godine u godinu</b>. Opsjedljiva potraga za istinom. <em>Žanrovski hibrid</em> — krimić + fantastika + psihološki roman. Otvoreni kraj. Jedno od ključnih djela hrvatske postmoderne.</div></div>
+      <div class="pojm" data-cat="djelo" data-kw="večernji akt pavličić 1981 mihovil krivotvorenje"><span class="pojm-cat">djelo</span><div class="pojm-word">Večernji akt (1981)</div><div class="pojm-def">Roman Pavla Pavličića o <b>Mihovilu</b>, darovitom krivotvoritelju. Njegova vještina potiče pitanja o autorstvu, originalnosti i vrijednosti umjetničkog djela.</div></div>
 
       <div class="pojm" data-cat="djelo" data-kw="štefica cvek ugrešić 1981 šivaći"><span class="pojm-cat">djelo</span><div class="pojm-word">Štefica Cvek u raljama života (1981)</div><div class="pojm-def">Roman Dubravke Ugrešić. <b>Roman kao šivaći uzorak</b> — poglavlja su "uzorci". Kombinira oglase, recepte, citate iz sentimentalnih romana. Feministička postmoderna u hrvatskom izdanju. Film 1984. (Rajko Grlić).</div></div>
 
@@ -1646,7 +1646,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskoči na sadržaj</a>
 
       <!-- == KONTEKST (10) == -->
 
-      <div class="pojm" data-cat="kontekst" data-kw="quorum časopis 1984 zagreb"><span class="pojm-cat">kontekst</span><div class="pojm-word">Časopis Quorum</div><div class="pojm-def">Hrvatski književni časopis pokrenut <b>1984.</b> u Zagrebu. Urednici: Branko Čegec, Zvonko Maković. <b>Središnja platforma hrvatske postmoderne generacije</b> ("kvorumaši"). Prekidao monopol starijih časopisa (<em>Forum</em>, <em>Republika</em>). Otvorio prostor za mlade postmoderne autore.</div></div>
+      <div class="pojm" data-cat="kontekst" data-kw="quorum časopis 1985 biblioteka 1984 zagreb"><span class="pojm-cat">kontekst</span><div class="pojm-word">Časopis Quorum</div><div class="pojm-def">Hrvatski književni časopis pokrenut <b>1985.</b> u Zagrebu. Istoimena biblioteka pokrenuta je 1984. Prvi glavni urednik časopisa bio je Branko Čegec. <b>Središnja platforma hrvatske postmoderne generacije</b> ("kvorumaši"). Prekidao monopol starijih časopisa (<em>Forum</em>, <em>Republika</em>). Otvorio prostor za mlade postmoderne autore.</div></div>
 
       <div class="pojm" data-cat="kontekst" data-kw="barthes roland francuska teorija"><span class="pojm-cat">kontekst</span><div class="pojm-word">Roland Barthes</div><div class="pojm-def">Francuski književni teoretičar (1915.–1980.). Glavna djela: <em>Mitologije</em> (1957.), <em>Smrt autora</em> (1967.), <em>S/Z</em> (1970.). <b>Jedan od temelja postmoderne teorije</b>. Razvio strukturalističko i poststrukturalističko čitanje.</div></div>
 
@@ -1656,7 +1656,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskoči na sadržaj</a>
 
       <div class="pojm" data-cat="kontekst" data-kw="derrida jacques francuska dekonstrukcija"><span class="pojm-cat">kontekst</span><div class="pojm-word">Jacques Derrida</div><div class="pojm-def">Francusko-alžirski filozof (1930.–2004.). <b>Osnivač dekonstrukcije</b>. Glavna djela: <em>O gramatologiji</em> (1967.), <em>Pismo i razlika</em> (1967.). Teza: "nema ničega izvan teksta". Teorijska okosnica postmodernog pristupa književnosti.</div></div>
 
-      <div class="pojm" data-cat="kontekst" data-kw="baudrillard jean francuska simulakrum"><span class="pojm-cat">kontekst</span><div class="pojm-word">Jean Baudrillard</div><div class="pojm-def">Francuski filozof (1929.–2007.). <em>Simulakrum i simulacija</em> (1981.), <em>Amerika</em> (1986.). <b>Teoretičar hiperrealnosti</b>. Utjecaj na film (<em>Matrix</em>), književnost (DeLillo, Pavličić), umjetnost.</div></div>
+      <div class="pojm" data-cat="kontekst" data-kw="baudrillard jean francuska simulakrum"><span class="pojm-cat">kontekst</span><div class="pojm-word">Jean Baudrillard</div><div class="pojm-def">Francuski filozof (1929.–2007.). <em>Simulacres et simulation</em> (1981.), <em>Amerika</em> (1986.). <b>Teoretičar hiperrealnosti</b>. Utjecaj na film (<em>Matrix</em>), književnost (DeLillo, Pavličić), umjetnost.</div></div>
 
       <div class="pojm" data-cat="kontekst" data-kw="foucault michel francuska moć"><span class="pojm-cat">kontekst</span><div class="pojm-word">Michel Foucault</div><div class="pojm-def">Francuski filozof i povjesničar (1926.–1984.). <em>Riječi i stvari</em> (1966.), <em>Arheologija znanja</em> (1969.), <em>Nadzor i kazna</em> (1975.). <b>Analiza odnosa moći i diskurza</b>. Eco ga spominje u <em>Foucaultovom njihalu</em> (iako je glavni Foucault tamo fizičar Foucault, ne filozof).</div></div>
 
@@ -2686,7 +2686,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskoči na sadržaj</a>
           </div>
           <div class="minirev-card">
             <div class="minirev-card-lbl">📌 2 djela u fokusu</div>
-            <div class="minirev-card-val"><b>Eco, Ime ruže</b> (1980.) — samostan 1327., Vilim od Baskervillea, tajna knjiga, požar. <b>Pavličić, Večernji akt</b> (1981.) — slika akta koja stari, žanrovski hibrid.</div>
+            <div class="minirev-card-val"><b>Eco, Ime ruže</b> (1980.) — samostan 1327., Vilim od Baskervillea, tajna knjiga, požar. <b>Pavličić, Večernji akt</b> (1981.) — Mihovil, krivotvorenje i autorstvo.</div>
           </div>
           <div class="minirev-card">
             <div class="minirev-card-lbl">📌 Teoretičari</div>
@@ -2746,7 +2746,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskoči na sadržaj</a>
       <div class="cp-item" onclick="cpToggle(this)"><div class="cp-box">?</div><div>Razlikujem <b>pastiš i parodiju</b> (pastiš = ozbiljno oponašanje/hommage; parodija = komična imitacija/kritika. Eco = pastiš; Brešan = parodija)</div><span class="cp-hint">Pojam 3</span></div>
       <div class="cp-item" onclick="cpToggle(this)"><div class="cp-box">?</div><div>Razumijem <b>fragmentaciju, otvoreni kraj, nepouzdanog pripovjedača, miješanje visokog/niskog</b> — svi kao znakovi postmoderne</div><span class="cp-hint">Pojmovi 4+</span></div>
       <div class="cp-item" onclick="cpToggle(this)"><div class="cp-box">?</div><div>Poznajem <b>Ecovo Ime ruže</b> (1980.) — samostan 1327., Vilim od Baskervillea, tajna knjiga, požar biblioteke, "nema reda"</div><span class="cp-hint">Djelo 1</span></div>
-      <div class="cp-item" onclick="cpToggle(this)"><div class="cp-box">?</div><div>Poznajem <b>Pavličićev Večernji akt</b> (1981.) — slikar Krsto, slika akta koja stari, žanrovski hibrid, otvoreni kraj</div><span class="cp-hint">Djelo 2</span></div>
+      <div class="cp-item" onclick="cpToggle(this)"><div class="cp-box">?</div><div>Poznajem <b>Pavličićev Večernji akt</b> (1981.) — Mihovil, krivotvorenje, autorstvo i autentičnost umjetnine</div><span class="cp-hint">Djelo 2</span></div>
       <div class="cp-item" onclick="cpToggle(this)"><div class="cp-box">?</div><div>Znam <b>ključne teoretičare</b> — Barthes (smrt autora), Lyotard (kraj velikih naracija), Kristeva (intertekstualnost), Derrida (dekonstrukcija), Baudrillard (simulakrum)</div><span class="cp-hint">Teoretičari</span></div>
       <div class="cp-item" onclick="cpToggle(this)"><div class="cp-box">?</div><div>Mogu napraviti <b>paralelu s obvezatnim djelima</b> — Kafka/fragmentacija, Marinković/metafikcija, Krleža/intertekstualnost, Brešan/parodija</div><span class="cp-hint">Esej</span></div>
       <div class="cp-item" onclick="cpToggle(this)"><div class="cp-box">?</div><div>Kviz <b>prošao s 75%+</b></div><span class="cp-hint">Kviz</span></div>
@@ -5530,11 +5530,11 @@ var FC_CARDS=[
   {cat:'AUTOR',term:'Dubravka Ugrešić (1949.–2023.)',def:'Štefica Cvek u raljama života (1981.) — roman kao šivaći uzorak. Poglavlja su „Uzorci", pisac daje upute kao u modni časopisu. Postmoderno: fragmentarnost, metafikcija, citati iz popularne kulture, ironizacija ljubavnog romana kao žanra.'},
   {cat:'AUTOR',term:'Julia Kristeva (1941.)',def:'Bugarskofrancuska filozofkinja i psihoanalitičarka. Skovila pojam intertekstualnosti 1966., oslonila se na Bahtinov pojam dijaloškosti. Semiotika, feministička teorija, psihoanalitička teorija književnosti. Ključna figura poststrukturalizma.'},
   {cat:'DJELO',term:'Ime ruže (1980.) — Umberto Eco',def:'Gotički krimić u 14. st. benediktinskom samostanu. Detektiv William od Baskervillea (aluzija na Sherlocka Holmesa) istražuje ubojstva. Postmoderno: izmišljeni Mabillonov rukopis, intertekstualne igre, otvoreni kraj, labirint kao metafora. Ključno djelo za H10.'},
-  {cat:'DJELO',term:'Večernji akt (1981.) — Pavičić',def:'Roman koji se zna romanom: detektivska priča koja komentira vlastite konvencije. Postmoderno: intertekstualnost, ironija prema krimić-žanru, autoreferencijalnost (pisac se pita može li napisati klasičan krimić u postmodernoj Jugoslaviji).'},
+  {cat:'DJELO',term:'Večernji akt (1981.) — Pavličić',def:'Roman o darovitom krivotvoritelju Mihovilu. Čitatelj prati kako njegovo umijeće dovodi u pitanje originalnost i autorstvo umjetničkog djela.'},
   {cat:'DJELO',term:'Štefica Cvek (1981.) — Ugrešić',def:'Roman kao šivaći uzorak. Poglavlja su Uzorci 1–7. Ironizacija ljubavnog romana, popularne kulture, ženskih časopisa. Postmoderno: metafikcija, fragmentarnost, citati, upute kao žanrovski element. Feminist postmodernizam.'},
   {cat:'KONTEKST',term:'Lyotard — Postmoderno stanje (1979.)',def:'Ključni filozofski tekst za razumijevanje postmoderne. Teza: kraj Velikih Naracija. Znanje u postmodernom društvu ne traži Istinu s velikim I — traži performativnost (što funkcionira). Pluralizam malih naracija umjesto jedne Istine.'},
-  {cat:'KONTEKST',term:'Baudrillard — Simulakra i simulacija (1981.)',def:'Slike/znakovi koji su izgubili vezu s originalom i postali vlastita stvarnost. 4 faze slike: odražava › maskira › maskira odsutnost › nema veze s realnošću (čisti simulakrum). Reklame, mediji, Disneyland. Matrix film eksplicitno citira Baudrillarda.'},
-  {cat:'KONTEKST',term:'Hrvatska postmoderna 1979.–1981.',def:'Prolog: Quorum generacija (1984.). Ključna godišta: Pavličić Večernji akt (1981.), Ugrešić Štefica Cvek (1981.), Slamnig. Kontekst: jugoslavenska kultura relativne slobode + pristup zapadnoj teoriji + tradicija avangarde. Postmoderna se javlja gotovo istovremeno sa svjetskom.'}
+  {cat:'KONTEKST',term:'Baudrillard — Simulacres et simulation (1981.)',def:'Slike/znakovi koji su izgubili vezu s originalom i postali vlastita stvarnost. 4 faze slike: odražava › maskira › maskira odsutnost › nema veze s realnošću (čisti simulakrum). Reklame, mediji, Disneyland. Matrix film eksplicitno citira Baudrillarda.'},
+  {cat:'KONTEKST',term:'Hrvatska postmoderna 1979.–1981.',def:'Biblioteka Quorum pokrenuta je 1984., a istoimeni časopis 1985. Ključna godišta: Pavličić Večernji akt (1981.), Ugrešić Štefica Cvek (1981.), Slamnig. Kontekst: jugoslavenska kultura relativne slobode + pristup zapadnoj teoriji + tradicija avangarde. Postmoderna se javlja gotovo istovremeno sa svjetskom.'}
 ];
 var fcIdx=0, fcKnown=0, fcUnknown=0, fcOrder=[];
 
@@ -5646,7 +5646,7 @@ var MG_PAIRS=[
   {l:'Umberto Eco',r:'autor romana Ime ruže (1980.)'},
   {l:'Pavao Pavličić',r:'autor romana Večernji akt (1981.)'},
   {l:'Dubravka Ugrešić',r:'autorica Štefice Cvek u raljama života'},
-  {l:'Quorum',r:'hrvatski književni časopis pokrenut 1984.'},
+  {l:'Quorum',r:'hrvatski književni časopis pokrenut 1985.'},
   {l:'Lyotard',r:'filozof koji je objavio Postmoderno stanje 1979.'},
 ];
 var mgSelected=null, mgDone=0;
@@ -5741,12 +5741,12 @@ var QUIZ=[
     'Pastiš je povijesni, parodija suvremeni pojam'
   ],c:2,e:'<b>Pastiš</b> = ozbiljno oponašanje (hommage). <b>Parodija</b> = komična imitacija s kritikom. Eco piše pastiš srednjovjekovnih kronika; Brešan piše parodiju Shakespearea.'},
 
-  {q:'Kada započinje hrvatska postmoderna?',a:[
+  {q:'Koje razdoblje povezuje objave navedenih djela Šoljana, Pavličića i Ugrešić?',a:[
     'Nakon 1945.',
     'Oko 1965. — krugovaši',
     '1979.–1981. — Pavličić i Ugrešić',
     'Nakon 1991. — ratna generacija'
-  ],c:2,e:'<b>1979.–1981.</b> je ključno razdoblje: Šoljan <em>Drugi ljudi na Mjesecu</em> (1979.), Pavličić <em>Večernji akt</em> (1981.), Ugrešić <em>Štefica Cvek</em> (1981.). Časopis <em>Quorum</em> pokrenut 1984.'},
+  ],c:2,e:'<b>1979.–1981.</b> je ključno razdoblje: Šoljan <em>Drugi ljudi na Mjesecu</em> (1979.), Pavličić <em>Večernji akt</em> (1981.), Ugrešić <em>Štefica Cvek</em> (1981.). Biblioteka <em>Quorum</em> pokrenuta je 1984., a istoimeni časopis 1985.'},
 
   {q:'Što je „kraj velikih naracija"?',a:[
     'Kraj pisanja dugih romana',
@@ -5792,10 +5792,10 @@ var QUIZ=[
 
   {q:'O čemu je roman Večernji akt?',a:[
     'Povijest hrvatskog slikarstva',
-    'Slikar Krsto otkriva sliku akta čiji lik stari iz godine u godinu',
+    'Daroviti krivotvoritelj Mihovil dovodi u pitanje kako razlikujemo original od krivotvorine',
     'Zagrebački bogataš kupuje ukradene slike',
     'Ratni dnevnik o 1991.'
-  ],c:1,e:'<b>Slikar Krsto Brodnjak</b> kupi sliku akta koja se ponaša kao živo biće. Žanrovski hibrid: krimić + fantastika + psihološki roman. Otvoreni kraj — <em>tko je žena ostaje nepoznato</em>.'},
+  ],c:1,e:'<b>Mihovil</b> može izraditi uvjerljive krivotvorine. Roman preko njegove vještine propituje autorstvo i način na koji procjenjujemo autentičnost umjetničkog djela.'},
 
   {q:'Tko je autorica romana Štefica Cvek u raljama života (1981.)?',a:[
     'Irena Vrkljan',
@@ -5804,19 +5804,19 @@ var QUIZ=[
     'Vesna Parun'
   ],c:2,e:'<b>Dubravka Ugrešić</b> (1949.–2023.). Roman strukturiran kao <em>šivaći uzorak</em> — poglavlja su „uzorci". Feministička postmoderna + pop-kulturni kolaž. Film 1984. (Rajko Grlić).'},
 
-  {q:'Koje godine je pokrenut časopis Quorum?',a:[
+  {q:'Koje je godine pokrenut književni časopis Quorum?',a:[
     '1971.',
-    '1979.',
     '1984.',
+    '1985.',
     '1990.'
-  ],c:2,e:'<b>1984.</b> u Zagrebu. Urednici: <em>Branko Čegec, Zvonko Maković</em>. Središnja platforma hrvatske postmoderne generacije („kvorumaši"). Prekidao monopol <em>Foruma</em> i <em>Republike</em>.'},
+  ],c:2,e:'Časopis je pokrenut <b>1985.</b> u Zagrebu. Godine 1984. pokrenuta je istoimena biblioteka.'},
 
-  {q:'Tko je skovao pojam simulakrum u filozofskom smislu?',a:[
+  {q:'Tko je autor knjige Simulacres et simulation (1981.)?',a:[
     'Michel Foucault',
     'Jean Baudrillard',
     'Gilles Deleuze',
     'Roland Barthes'
-  ],c:1,e:'<b>Jean Baudrillard</b> u knjizi <em>Simulakrum i simulacija</em> (1981.). Pojam označava <em>kopiju koja više ne predstavlja original</em>. Utjecaj na <em>Matrix</em> (Wachowski) i postmodernu književnost.'},
+  ],c:1,e:'<b>Jean Baudrillard</b> u knjizi <em>Simulacres et simulation</em> (1981.). U toj knjizi Baudrillard razrađuje postojeći pojam simulakruma za znakove koji gube uporište u stvarnosti. Utjecaj na <em>Matrix</em> (Wachowski) i postmodernu književnost.'},
 
   {q:'Tko je osnivač dekonstrukcije kao filozofske metode?',a:[
     'Jean-François Lyotard',
@@ -5830,7 +5830,7 @@ var QUIZ=[
     'SF književnost',
     'Stil koji u realistički svijet ubacuje jedno nemoguće pravilo i tretira ga kao prirodno',
     'Poezija o nadnaravnim bićima'
-  ],c:2,e:'<b>Borgesovska fantastika</b> = realistički okvir + jedno nemoguće pravilo (beskrajna biblioteka, slika koja stari). U hrvatskoj književnosti: Pavličić, Tribuson, Damir Miloš.'},
+  ],c:2,e:'<b>Borgesovska fantastika</b> = realistički okvir + jedno nemoguće pravilo (beskrajna biblioteka, izmišljena enciklopedija). U hrvatskoj književnosti: Pavličić, Tribuson, Damir Miloš.'},
 
   {q:'Tko je autor romana Ako jedne zimske noći putnik (1979.)?',a:[
     'Italo Calvino',

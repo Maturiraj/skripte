@@ -174,3 +174,92 @@ it('razlikuje ovogodišnji esej od dodatnih vježbi u lekciji i kvizu', () => {
   expect(esej.scriptsJs).toContain('Među dodatne vježbe argumentacije')
   expect(esej.scriptsJs).not.toMatch(/najmoćnija stilska figura|najčešći tip na maturi|Koji esej zahtjeva/i)
 })
+
+describe('H27 procjena ulomka', () => {
+  function pripremiProcjenu(topicId, sourceText) {
+    const js = esej.scriptsJs
+    const code = dio(js, 'const ESSAY_TARGET_WORDS', '/* ══ SUPABASE') +
+      dio(js, 'const ESSAY_TOPICS', 'function wsInit') +
+      dio(js, 'function wsCountWords', 'function wsOnInput') +
+      dio(js, 'function aiGetEssayText', '// AUTO-INIT') +
+      '\n({ESSAY_TOPICS, aiRunFeedback})'
+    const text = 'riječ '.repeat(440).trim()
+    const previousFeedback = Object.fromEntries(
+      ['tvrdnja', 'argumentacija', 'povezanost', 'rjecnik', 'tocnost']
+        .map(key => [key, {score: 3, preporuka: 'Razradi primjer.'}]),
+    )
+    const historyKey = 'mt.hrv.h27.ai_feedback_history'
+    const draftKey = 'mt.hrv.h27.essay_' + topicId
+    const draft = JSON.stringify({text})
+    const memory = new Map([
+      ['mt.hrv.h27.current_essay', topicId],
+      [draftKey, draft],
+      [historyKey, JSON.stringify([{topicId, wordCount: 440, feedback: previousFeedback}])],
+    ])
+    const first = document.createElement('div')
+    const second = document.createElement('div')
+    let result = first
+    const timers = []
+    const send = vi.fn(async () => JSON.stringify(previousFeedback))
+    const api = runInNewContext(code, {
+      document: { getElementById: name => name === 'ai-feedback-result' ? result : null },
+      localStorage: { getItem: key => memory.get(key), setItem: (key, value) => memory.set(key, value) },
+      AI_FEEDBACK_STORAGE_KEY: historyKey,
+      aiGetTier: () => 'pro',
+      aiIncrementUsage: vi.fn(),
+      aiRenderPanel: () => { result = second },
+      setTimeout: fn => timers.push(fn),
+      pojmEscapeHtml: String,
+      procijeniPisanje: send,
+    })
+    if (sourceText !== undefined) api.ESSAY_TOPICS.find(topic => topic.id === topicId).sourceText = sourceText
+    return {api, first, second, timers, send, text, memory, draftKey, draft, historyKey, previousFeedback}
+  }
+
+  it.each([
+    ['m27-stranac', undefined, 'AI nema polazni tekst'],
+    ['m27-zlocin', undefined, 'AI nema polazni tekst'],
+    ['m27-stanac', undefined, 'AI nema polazni tekst'],
+    ['m27-matoš', undefined, 'AI nema polazni tekst'],
+    ['m27-hamlet', '  ', 'AI nema polazni tekst'],
+    ['m27-simic', undefined, 'AI nema polazni tekst'],
+    ['int01', undefined, 'Povratna informacija za vježbu'],
+    ['stara-tema', undefined, 'Povratna informacija za vježbu'],
+  ])('ne prikazuje bodove za %s iz brojčanog odgovora bez polaznog teksta', async (id, sourceText, message) => {
+    const run = pripremiProcjenu(id, sourceText)
+    await run.api.aiRunFeedback()
+    expect(run.send).toHaveBeenCalledOnce()
+    expect(run.send.mock.calls[0][1]).toContain('Brojčana procjena omogućena: ne')
+    expect(run.send.mock.calls[0][1]).toContain('Polazni tekst za procjenu: nije dostavljen')
+    expect(run.send.mock.calls[0][1]).toContain(run.text)
+    expect(run.timers).toHaveLength(1)
+    run.timers[0]()
+    for (const result of [run.first, run.second]) {
+      expect(result.textContent).toContain(message)
+      expect(result.textContent).toContain('Razradi primjer.')
+      expect(result.querySelector('.ai-result-score')).toBeNull()
+      expect(result.querySelector('.ai-cat-score')).toBeNull()
+    }
+    expect(run.memory.get(run.draftKey)).toBe(run.draft)
+    expect(JSON.parse(run.memory.get(run.historyKey))[1].feedback).toEqual(run.previousFeedback)
+  })
+
+  it('osigurava da stvarni polazni tekst u zahtjevu omogućuje oba prikaza bodova', async () => {
+    const text = 'Izvorni ogledni tekst za provjeru.'
+    const run = pripremiProcjenu('m27-stranac', text)
+    await run.api.aiRunFeedback()
+    expect(run.send.mock.calls[0][1]).toContain('Brojčana procjena omogućena: da')
+    expect(run.send.mock.calls[0][1]).toContain('Polazni tekst za procjenu: ' + text)
+    expect(run.timers).toHaveLength(1)
+    run.timers[0]()
+    for (const result of [run.first, run.second]) {
+      expect(result.querySelector('.ai-result-score').textContent).toBe('30')
+      expect(result.querySelectorAll('.ai-cat-score')).toHaveLength(5)
+    }
+  })
+
+  it('upute za aktualne teme opisuje kao put do polaznog teksta', () => {
+    expect(esej.scriptsJs).toContain('Gdje pronaći polazni tekst')
+    expect(esej.scriptsJs).not.toContain('Ulomak za čitanje')
+  })
+})

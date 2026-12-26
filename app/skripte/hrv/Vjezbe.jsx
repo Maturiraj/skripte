@@ -1,9 +1,12 @@
 'use client'
 
+import { novele } from '../data/hrv-components/matosCitanje'
 import { useEffect, useRef, useState } from 'react'
 import Link from 'next/link'
+import Primjena from './Primjena'
 import { katalogUrl } from '../data/hrv-components/hrvKatalog'
 import styles from './Vjezbe.module.css'
+import Dokaz from './Dokaz'
 
 function Passage({ text }) {
   const rows = text.split('\n').filter(line => line.includes('|') && !line.startsWith('|---'))
@@ -54,7 +57,19 @@ export default function Vjezbe({ slug, chapter }) {
     const selected = tasks.findIndex(t => t.id === (location.hash.slice(1) || last))
     setIndex(Math.max(0, selected))
     setWork(saved)
+    setShow(false)
     setReady(true)
+
+    function followLink() {
+      const next = tasks.findIndex(t => t.id === location.hash.slice(1))
+      if (next < 0) return
+      setIndex(next)
+      setShow(false)
+      heading.current?.focus()
+      heading.current?.scrollIntoView({ block: 'start' })
+    }
+    window.addEventListener('hashchange', followLink)
+    return () => window.removeEventListener('hashchange', followLink)
   }, [tasks, prefix])
 
   function go(next) {
@@ -88,6 +103,21 @@ export default function Vjezbe({ slug, chapter }) {
         <p>{intro}</p>
         {(slug === 'h29' || slug === 'h30') && <p>U svojem izdanju označi prizor ili stih. Zapiši broj stranice i objasni kako odabrani primjer podupire tvoju tvrdnju. <Link href={root + '/h27'}>Pisanje eseja →</Link></p>}
       </header>
+      {slug === 'h29' && <section aria-label="Čitanje Matoševih novela" className={styles.exercise}>
+        <h2>Od prizora do argumenta</h2>
+        <p>Otvori novelu na portalu Književnost.hr. Pronađi prizor i odgovori na pitanje prije nego što otkriješ tumačenje.</p>
+        {novele.map(({ naslov, url, trag, pitanje, tumacenje, napomena }) =>
+          <div className={styles.passage} key={url}>
+            <a href={url} target="_blank" rel="noopener noreferrer">{naslov} · cijela novela ↗</a>
+            <p>{trag}</p>
+            <details className={styles.hint}>
+              <summary>{pitanje}</summary>
+              <p>{tumacenje}</p>
+              {napomena && <p>{napomena}</p>}
+            </details>
+          </div>
+        )}
+      </section>}
       <div className={styles.tools}>
         <label>Zadatak
           <select aria-label="Odaberi zadatak" value={index} disabled={!ready} onChange={e => go(Number(e.target.value))}>
@@ -109,14 +139,16 @@ export default function Vjezbe({ slug, chapter }) {
           <p>{task.hint}</p>
         </details>}
         <textarea id="hrv-odgovor" rows={4} disabled={!ready} placeholder="Napiši svoj odgovor i obrazloži ga…" value={current.text || ''}
-          onChange={e => { save({ text:e.target.value }); setShow(false) }} />
+          onChange={e => { save({ text:e.target.value, primjena:current.primjena }); setShow(false) }} />
         <div className={styles.status} role="status">{failed ? 'Spremanje nije dostupno. Kopiraj odgovor prije izlaska.' : ready && (current.text != null ? 'Spremljeno u ovom pregledniku' : 'Odgovor se sprema u ovom pregledniku')}</div>
         <button type="button" className={styles.primary} aria-expanded={show} disabled={!ready} onClick={() => setShow(!show)}>{show ? 'Sakrij objašnjenje' : 'Provjeri odgovor'}</button>
         {show && <div className={styles.solution}>
           <small>OGLEDNI ODGOVOR ILI KRITERIJ</small>
           <p>{task.a}</p>
+          <Primjena id={task.id} odabir={current.primjena}
+            odaberi={primjena => save({ ...current, text: current.text || '', primjena })} />
           <div className={styles.actions}>{[['done','Svladano'],['repeat','Ponovi kasnije']].map(([key,label]) =>
-            <button type="button" key={key} aria-pressed={current.mark === key} onClick={() => save({text:current.text || '',mark:current.mark === key ? '' : key})}>{label}</button>
+            <button type="button" key={key} aria-pressed={current.mark === key} onClick={() => save({...current,text:current.text || '',mark:current.mark === key ? '' : key})}>{label}</button>
           )}</div>
         </div>}
         <div className={styles.actions}>
@@ -126,6 +158,7 @@ export default function Vjezbe({ slug, chapter }) {
         </div>
         {repeat !== -1 && repeat !== index && <button type="button" onClick={() => go(repeat)}>Ponovi zadatak {repeat+1}</button>}
       </article>
+      <Dokaz key={task.id} id={task.id} />
       <a href={katalogUrl} target="_blank" rel="noopener noreferrer">NCVVO · Ispitni katalog 2026./2027.</a>
     </div>
   </main>

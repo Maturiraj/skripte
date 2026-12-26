@@ -50,3 +50,16 @@ describe('Matematika · izvori i opseg', () => {
     expect(b.p16).toContain('medijan je 4')
   })
 })
+
+it('može prevesti ugrađene skripte u svih 44 poglavlja', () => {
+  let total = 0
+  for (const level of [MAT_VISA_RAZINA, MAT_NIZA_RAZINA]) {
+    for (const [id, html] of Object.entries(level.chapters)) {
+      const blocks = [...html.matchAll(/<script\b[^>]*>([\s\S]*?)<\/script>/gi)]
+      expect(blocks.length, id).toBeGreaterThan(0)
+      for (const [, js] of blocks) expect(() => new Function(js), id).not.toThrow()
+      total++
+    }
+  }
+  expect(total).toBe(44)
+})

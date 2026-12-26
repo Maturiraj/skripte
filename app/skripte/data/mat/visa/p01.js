@@ -1339,7 +1339,7 @@ const _bodyHTML = `<div class="shell">
   </div>
 
   <div class="ncvvo">
-    <div class="ncvvo-hd">📋 što NCVVO ovdje najčešće radi</div>
+    <div class="ncvvo-hd">📋 na što paziti</div>
     <div class="ncvvo-body">
       <div class="nci"><div class="nc-dot"></div><span><b>Zamka tipa ∅:</b> |3x+5| = −2 → učenici počnu računati umjesto odmah pisati ∅</span></div>
       <div class="nci"><div class="nc-dot"></div><span><b>Kratki zadatak:</b> Rješenja jednadžbe |2x−1| = 5 su ___ i ___ (dva odgovora)</span></div>
@@ -1570,28 +1570,28 @@ const _bodyHTML = `<div class="shell">
   <div class="ncvvo-real-item">
     <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Vježba</span>Skupovi brojeva<span class="ncvvo-live-stat neutral" id="nlive-br">skupovi br.</span></div>
     <div class="ncvvo-real-q">U koji najuži skup pripada broj √49 − 5?</div>
-    <div class="ncvvo-real-stat">Najčešća greška: <strong>ne izračunaju √49=7 pa kažu 𝕀 jer vide korijen</strong></div>
+    <div class="ncvvo-real-stat">Moguća greška: <strong>ne izračunaju √49=7 pa kažu 𝕀 jer vide korijen</strong></div>
     <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
     <div class="ncvvo-real-ans">√49=7. 7−5=2. Broj 2 ∈ ℕ. Najuži skup: <strong>ℕ (prirodni)</strong></div>
   </div>
   <div class="ncvvo-real-item">
     <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Vježba</span>Apsolutna vrijednost<span class="ncvvo-live-stat neutral" id="nlive-av">aps. vrijednost</span></div>
     <div class="ncvvo-real-q">Rijesi jednadžbu: |x + 3| = 5</div>
-    <div class="ncvvo-real-stat">Najčešća greška: <strong>nalaze samo jedno rješenje (x=2), zaboravljaju x=−8</strong></div>
+    <div class="ncvvo-real-stat">Moguća greška: <strong>nalaze samo jedno rješenje (x=2), zaboravljaju x=−8</strong></div>
     <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
     <div class="ncvvo-real-ans">x+3=5 → x=2 · x+3=−5 → x=−8. Rješenja: <strong>x=2 ili x=−8</strong></div>
   </div>
   <div class="ncvvo-real-item">
     <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Vježba</span>Intervali<span class="ncvvo-live-stat neutral" id="nlive-int">intervali</span></div>
     <div class="ncvvo-real-q">Zapiši skup rješenja nejednakosti |2x − 1| ≤ 5 kao interval.</div>
-    <div class="ncvvo-real-stat">Najčešća greška: <strong>krivo postavljaju dvostruku nejednakost ili grube zagrade</strong></div>
+    <div class="ncvvo-real-stat">Moguća greška: <strong>krivo postavljaju dvostruku nejednakost ili grube zagrade</strong></div>
     <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
     <div class="ncvvo-real-ans">−5≤2x−1≤5 → −4≤2x≤6 → −2≤x≤3. Rješenje: <strong>⟨−2, 3⟩</strong></div>
   </div>
   <div class="ncvvo-real-item">
     <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Vježba</span>Skupovi — operacije<span class="ncvvo-live-stat neutral" id="nlive-sk">skupovi</span></div>
     <div class="ncvvo-real-q">A={1,2,3,4,5}, B={2,4,6}. Koliko elemenata ima (A∪B) \\ (A∩B)?</div>
-    <div class="ncvvo-real-stat">Najčešća greška: <strong>ne izračunaju presjek i uniju prije razlike</strong></div>
+    <div class="ncvvo-real-stat">Moguća greška: <strong>ne izračunaju presjek i uniju prije razlike</strong></div>
     <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
     <div class="ncvvo-real-ans">A∪B={1,2,3,4,5,6}, A∩B={2,4}. (A∪B)\\(A∩B)={1,3,5,6}. <strong>4 elementa</strong></div>
   </div>

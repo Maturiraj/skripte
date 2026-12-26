@@ -708,7 +708,7 @@ const _bodyHTML = `<div class="shell">
   </div>
   <div class="slbl">// zašto je ovo kritično za A razinu</div>
   <div class="box-int"><div class="box-int-lbl">HOOK — pročitaj ovo prvo</div>
-    <div class="box-int-txt">Vjerojatnost je "matematika šanse" — koliko je vjerojatno da će se nešto dogoditi? Na NCVVO se redovito pojavljuje kombinirano s kombinatorikom iz P15: <em>koliko povoljnih ishoda / koliko ukupnih ishoda?</em><br><br>Ključna razlika: <strong>s ponavljanjem ili bez?</strong> Neovisni ili zavisni događaji? Ova pitanja određuju koja formula ide.<br><br><strong>Uvjetna vjerojatnost P(A|B) = P(A∩B)/P(B) je najčešće testirani koncept — student treba razumjeti što "uz uvjet da se B dogodio" znači za smanjenje uzornog prostora.</strong></div>
+    <div class="box-int-txt">Vjerojatnost je "matematika šanse" — koliko je vjerojatno da će se nešto dogoditi? Može se kombinirati s kombinatorikom iz P15: <em>koliko povoljnih ishoda / koliko ukupnih ishoda?</em><br><br>Ključna razlika: <strong>s ponavljanjem ili bez?</strong> Neovisni ili zavisni događaji? Ova pitanja određuju koja formula ide.<br><br><strong>Uvjetna vjerojatnost P(A|B) = P(A∩B)/P(B) je najčešće testirani koncept — student treba razumjeti što "uz uvjet da se B dogodio" znači za smanjenje uzornog prostora.</strong></div>
   </div>
   <div class="slbl">// pregled u 30 sekundi</div>
   <div class="sg">
@@ -1089,28 +1089,28 @@ Start ───┤
   <div class="ncvvo-real-item">
     <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Vježba</span>Klasična vjerojatn.<span class="ncvvo-live-stat neutral" id="nlive-kl">klasična</span></div>
     <div class="ncvvo-real-q">Iz 52 karte standardnog špila nasumično izvučemo jednu. P(as ili srce)?</div>
-    <div class="ncvvo-real-stat">Najčešća greška: <strong>zbroje P(as)+P(srce)=4/52+<span class="frac"><span class="num">13</span><span class="den">52</span></span> bez odbitka presjeka</strong></div>
+    <div class="ncvvo-real-stat">Moguća greška: <strong>zbroje P(as)+P(srce)=4/52+<span class="frac"><span class="num">13</span><span class="den">52</span></span> bez odbitka presjeka</strong></div>
     <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
     <div class="ncvvo-real-ans">P(as∪srce)=P(as)+P(srce)−P(as∩srce)=4/52+<span class="frac"><span class="num">13</span><span class="den">52</span></span>−<span class="frac"><span class="num">1</span><span class="den">52</span></span>=<strong>16/52=4/13</strong></div>
   </div>
   <div class="ncvvo-real-item">
     <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Vježba</span>Uvjetna vjerojatn.<span class="ncvvo-live-stat neutral" id="nlive-uv">uvjetna</span></div>
     <div class="ncvvo-real-q">P(A)=0.4, P(B)=0.5, P(A∩B)=0.2. Jesu li A i B neovisni?</div>
-    <div class="ncvvo-real-stat">Najčešća greška: <strong>ne provjere uvjet neovisnosti P(A∩B)=P(A)·P(B)</strong></div>
+    <div class="ncvvo-real-stat">Moguća greška: <strong>ne provjere uvjet neovisnosti P(A∩B)=P(A)·P(B)</strong></div>
     <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
     <div class="ncvvo-real-ans">P(A)·P(B)=0.4·0.5=0.2=P(A∩B) ✓ → <strong>Da, A i B su neovisni!</strong></div>
   </div>
   <div class="ncvvo-real-item">
     <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Vježba</span>Binomna raspodjela<span class="ncvvo-live-stat neutral" id="nlive-bn">binomna</span></div>
     <div class="ncvvo-real-q">Kockica se baca 6 puta. P(šestica točno 2 puta)?</div>
-    <div class="ncvvo-real-stat">Najčešća greška: <strong>zaborave binomni koeficijent C(6,2)=15</strong></div>
+    <div class="ncvvo-real-stat">Moguća greška: <strong>zaborave binomni koeficijent C(6,2)=15</strong></div>
     <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
     <div class="ncvvo-real-ans">P(X=2)=C(6,2)·(<span class="frac"><span class="num">1</span><span class="den">6</span></span>)²·(<span class="frac"><span class="num">5</span><span class="den">6</span></span>)⁴=15·(<span class="frac"><span class="num">1</span><span class="den">36</span></span>)·(<span class="frac"><span class="num">625</span><span class="den">1296</span></span>)=<strong>9375/46656≈0.201</strong></div>
   </div>
   <div class="ncvvo-real-item">
     <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Vježba</span>Geometrijska<span class="ncvvo-live-stat neutral" id="nlive-ge">geometrijska</span></div>
     <div class="ncvvo-real-q">Segment AB duljine 10. Točka P nasumično na AB. P(AP < 3)?</div>
-    <div class="ncvvo-real-stat">Najčešća greška: <strong>ne primjenjuju geometrijsku vjerojatnost, traže diskretni pristup</strong></div>
+    <div class="ncvvo-real-stat">Moguća greška: <strong>ne primjenjuju geometrijsku vjerojatnost, traže diskretni pristup</strong></div>
     <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
     <div class="ncvvo-real-ans">Duljina povoljnog dijela = 3, ukupna = 10. P = <strong>3/10 = 0.3</strong></div>
   </div>

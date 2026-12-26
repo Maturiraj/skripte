@@ -7,7 +7,7 @@
  * bila testabilna bez pravog Anthropic poziva — writeSubjectFiles je jedini dio
  * koji dira disk.
  */
-import { writeFileSync, mkdirSync } from 'node:fs'
+import { existsSync, readFileSync, writeFileSync, mkdirSync } from 'node:fs'
 import { resolve } from 'node:path'
 
 export function slugify(str) {
@@ -144,6 +144,11 @@ export default ${id}
 export function writeSubjectFiles(dataDir, id, files) {
   const subjectDir = resolve(dataDir, id)
   const modulesDir = resolve(subjectDir, 'modules')
+  // Ručno izrađenu skriptu (npr. geo) generator ne smije prepisati.
+  const index = resolve(subjectDir, 'index.js')
+  if (existsSync(index) && !readFileSync(index, 'utf8').includes('AUTO-GENERIRANO')) {
+    throw new Error(`[${id}] ima ručno izrađenu skriptu u ${subjectDir}; ne prepisujem je.`)
+  }
   mkdirSync(modulesDir, { recursive: true })
   writeFileSync(resolve(modulesDir, files.moduleFileName), files.moduleFileContent, 'utf8')
   writeFileSync(resolve(subjectDir, 'modules.js'), files.modulesFileContent, 'utf8')

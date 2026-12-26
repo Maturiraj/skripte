@@ -711,7 +711,7 @@ const _bodyHTML = `<div class="shell">
   </div>
   <div class="slbl">// zašto je ovo kritično za A razinu</div>
   <div class="box-int"><div class="box-int-lbl">HOOK — pročitaj ovo prvo</div>
-    <div class="box-int-txt">Geometrija prostora na maturi nije samo "uvrsti u formulu" — NCVVO kombinira računanje volumena s trigonometrijom, pitagorinim poučkom i udaljenostima.<br><br>Najčešća greška: miješanje formule za <em>površinu</em> i <em>volumen</em>. Površina je u m², volumen u m³ — dimenzija te govori što računaš.<br><br><strong>Kocka i kvadar su temelj. Sve ostalo su varijacije. Nauči ih savršeno i ostatak je lak.</strong></div>
+    <div class="box-int-txt">Geometrija prostora na maturi nije samo "uvrsti u formulu" — NCVVO kombinira računanje volumena s trigonometrijom, pitagorinim poučkom i udaljenostima.<br><br>Moguća greška: miješanje formule za <em>površinu</em> i <em>volumen</em>. Površina je u m², volumen u m³ — dimenzija te govori što računaš.<br><br><strong>Kocka i kvadar su temelj. Sve ostalo su varijacije. Nauči ih savršeno i ostatak je lak.</strong></div>
   </div>
   <div class="slbl">// pregled u 30 sekundi</div>
   <div class="sg">
@@ -1130,28 +1130,28 @@ const _bodyHTML = `<div class="shell">
   <div class="ncvvo-real-item">
     <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Vježba</span>Piramida<span class="ncvvo-live-stat neutral" id="nlive-pir">piramida</span></div>
     <div class="ncvvo-real-q">Pravilna 4-bridna piramida: baza 4×4, bočni brid b=√17. Nađi V.</div>
-    <div class="ncvvo-real-stat">Najčešća greška: <strong>ne nađu visinu — zbrku bridni brid s visinom</strong></div>
+    <div class="ncvvo-real-stat">Moguća greška: <strong>ne nađu visinu — zbrku bridni brid s visinom</strong></div>
     <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
     <div class="ncvvo-real-ans">Polovina dijagonale baze=√(2²+2²)=2√2. h=√(b²−(a<span class="frac"><span class="num">√2</span><span class="den">2</span></span>)²)=√(17−8)=3<br>V=(<span class="frac"><span class="num">1</span><span class="den">3</span></span>)·16·3=<strong>16</strong></div>
   </div>
   <div class="ncvvo-real-item">
     <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Vježba</span>Valjak/stožac<span class="ncvvo-live-stat neutral" id="nlive-val">valjak</span></div>
     <div class="ncvvo-real-q">Valjak i stožac iste baze r=3 i visine h=5. Koliko puta je V_valjka veći od V_stošca?</div>
-    <div class="ncvvo-real-stat">Najčešća greška: <strong>računaju omjer kao <span class="frac"><span class="num">2</span><span class="den">3</span></span> umjesto 3</strong></div>
+    <div class="ncvvo-real-stat">Moguća greška: <strong>računaju omjer kao <span class="frac"><span class="num">2</span><span class="den">3</span></span> umjesto 3</strong></div>
     <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
     <div class="ncvvo-real-ans">V_val=45π, V_sto=15π. Omjer=45π/15π=<strong>3</strong>. Valjak je uvijek 3× veći!</div>
   </div>
   <div class="ncvvo-real-item">
     <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Vježba</span>Dijagonala<span class="ncvvo-live-stat neutral" id="nlive-dij">dijagonala</span></div>
     <div class="ncvvo-real-q">Kvadar a=2, b=3, c=6. Nađi prostornu dijagonalu i kut s plohom c.</div>
-    <div class="ncvvo-real-stat">Najčešća greška: <strong>računaju d=√(a+b+c) umjesto √(a²+b²+c²)</strong></div>
+    <div class="ncvvo-real-stat">Moguća greška: <strong>računaju d=√(a+b+c) umjesto √(a²+b²+c²)</strong></div>
     <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
     <div class="ncvvo-real-ans">d=√(4+9+36)=√49=7. Dijagonala plohe ab=√13. cosα=<span class="frac"><span class="num">√13</span><span class="den">7</span></span>, α≈59.0°</div>
   </div>
   <div class="ncvvo-real-item">
     <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Vježba</span>Sfera<span class="ncvvo-live-stat neutral" id="nlive-sfe">sfera</span></div>
     <div class="ncvvo-real-q">Površina sfere je 100π. Nađi volumen.</div>
-    <div class="ncvvo-real-stat">Najčešća greška: <strong>ne izvedu r iz P=4πr² prije računanja V</strong></div>
+    <div class="ncvvo-real-stat">Moguća greška: <strong>ne izvedu r iz P=4πr² prije računanja V</strong></div>
     <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
     <div class="ncvvo-real-ans">4πr²=100π → r²=25 → r=5. V=(<span class="frac"><span class="num">4</span><span class="den">3</span></span>)π·125=<strong>(<span class="frac"><span class="num">500</span><span class="den">3</span></span>)π≈523.6</strong></div>
   </div>

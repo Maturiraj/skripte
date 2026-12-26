@@ -741,7 +741,7 @@ const _bodyHTML = `<div class="shell">
     <div class="box-int-lbl">HOOK — pročitaj ovo prvo</div>
     <div class="box-int-txt">
       Svaka funkcija na maturi je polinom, racionalni ili iracionalni izraz — ili kombinacija.<br><br>
-      Hornerova shema skraćuje dijeljenje polinoma na 30 sekundi. Uvjeti definiranosti donose bodove na svakom zadatku s razlomcima i korijenima. NCVVO redovito kažnjava studente koji zaborave napisati x ≠ 3 ili x > 0.<br><br>
+      Hornerova shema skraćuje dijeljenje polinoma na 30 sekundi. Uvjeti definiranosti donose bodove na svakom zadatku s razlomcima i korijenima. Uvijek zapiši uvjet, npr. x ≠ 3 ili x > 0.<br><br>
       <strong>Ovdje se dobivaju i gube bodovi koji odlučuju između ocjena.</strong>
     </div>
   </div>
@@ -835,7 +835,7 @@ const _bodyHTML = `<div class="shell">
     <div class="box-men-txt">
       Počni uvijek s <strong>x = 1</strong> (najbrže za izračunati). Ako nije nultočka, pokušaj <strong>x = −1</strong>, pa <strong>x = 2</strong>, <strong>x = −2</strong>...<br>
       Nultočke su uvijek <strong>±dijelitelji slobodnog člana</strong> (ako su racionalne).<br>
-      Na maturi, prva nultočka je skoro uvijek 1 ili −1 — provjeri to odmah!
+      Najprije provjeri je li nultočka 1 ili −1.
     </div>
   </div>
 
@@ -1287,7 +1287,7 @@ const _bodyHTML = `<div class="shell">
         <div class="combo-step"><div class="combo-n">3</div><div class="combo-txt">Presjek uvjeta: x ≥ 2 i x ≠ 5 → <strong>[2, 5) ∪ (5, +∞)</strong></div></div>
         <div class="combo-step"><div class="combo-n">4</div><div class="combo-txt">Tipični obrazac: uvijek oba uvjeta istovremeno, pa izbaci zabranjene točke</div></div>
       </div>
-      <div class="combo-ans">D(f) = ⟨2, 5) ∪ (5, +∞) &nbsp;·&nbsp; Matura pita ovaj tip gotovo svake godine</div>
+      <div class="combo-ans">D(f) = ⟨2, 5) ∪ (5, +∞)</div>
     </div>
   </div>
 
@@ -1395,28 +1395,28 @@ const _bodyHTML = `<div class="shell">
       <div class="ncvvo-real-item">
         <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Vježba</span>Uvjet definiranosti<span class="ncvvo-live-stat neutral" id="nlive-uvjet">uvjet</span></div>
         <div class="ncvvo-real-q">Nađi domenu: f(x) = √(2x−1) / (x²−x−6)</div>
-        <div class="ncvvo-real-stat">Najčešća greška: <strong>zaborave uvjet iz nazivnika ili pogrešno postave presjek</strong></div>
+        <div class="ncvvo-real-stat">Moguća greška: <strong>zaborave uvjet iz nazivnika ili pogrešno postave presjek</strong></div>
         <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
         <div class="ncvvo-real-ans">Uvjet 1 (√): 2x−1 ≥ 0 → x ≥ 1/2<br>Uvjet 2 (nazivnik): x²−x−6=(x−3)(x+2)≠0 → x≠3 i x≠−2<br>Presjek: x ≥ <span class="frac"><span class="num">1</span><span class="den">2</span></span> i x ≠ 3 → <strong>D = ⟨<span class="frac"><span class="num">1</span><span class="den">2</span></span>, 3) ∪ (3, +∞)</strong></div>
       </div>
       <div class="ncvvo-real-item">
         <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Vježba</span>Horner<span class="ncvvo-live-stat neutral" id="nlive-horn">horner</span></div>
         <div class="ncvvo-real-q">P(x) = 2x³ − 3x² − 11x + 6. Faktoriziraj potpuno.</div>
-        <div class="ncvvo-real-stat">Najčešća greška: <strong>ne traže prvu nultočku metodično — gube previše vremena</strong></div>
+        <div class="ncvvo-real-stat">Moguća greška: <strong>ne traže prvu nultočku metodično — gube previše vremena</strong></div>
         <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
         <div class="ncvvo-real-ans">Pokušaj x=1: P(1)=2−3−11+6=−6≠0. x=−1: P(−1)=−2−3+11+6=12≠0. x=3: P(3)=54−27−33+6=0 ✓<br>Horner za x=3: 2|−3|−11|6 → 2|3|−2|0 → kvocijent: 2x²+3x−2=(2x−1)(x+2)<br><strong>P(x) = (x−3)(2x−1)(x+2)</strong></div>
       </div>
       <div class="ncvvo-real-item">
         <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Vježba</span>Skraćivanje<span class="ncvvo-live-stat neutral" id="nlive-skrac">skraćivanje</span></div>
         <div class="ncvvo-real-q">Pojednostavni: (x²+x−6) / (x²−4)</div>
-        <div class="ncvvo-real-stat">Najčešća greška: <strong>izostavljaju uvjet definiranosti nakon skraćivanja</strong></div>
+        <div class="ncvvo-real-stat">Moguća greška: <strong>izostavljaju uvjet definiranosti nakon skraćivanja</strong></div>
         <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
         <div class="ncvvo-real-ans">Brojevnik: x²+x−6=(x+3)(x−2). Nazivnik: x²−4=(x−2)(x+2)<br>Skraćujemo (x−2) → (x+3)/(x+2)<br><strong>Rezultat: (x+3)/(x+2), za x ≠ 2 i x ≠ −2</strong></div>
       </div>
       <div class="ncvvo-real-item">
         <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Vježba</span>Domena iracionalnog<span class="ncvvo-live-stat neutral" id="nlive-dom">domena</span></div>
         <div class="ncvvo-real-q">Nađi domenu: f(x) = √(x+2) + 1/(x−3)</div>
-        <div class="ncvvo-real-stat">Najčešća greška: <strong>ne uočavaju oba uvjeta ili pogrešno pišu presjek</strong></div>
+        <div class="ncvvo-real-stat">Moguća greška: <strong>ne uočavaju oba uvjeta ili pogrešno pišu presjek</strong></div>
         <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
         <div class="ncvvo-real-ans">Uvjet 1 (√): x+2 ≥ 0 → x ≥ −2<br>Uvjet 2 (<span class="frac"><span class="num">1</span><span class="den">x</span></span>): x−3 ≠ 0 → x ≠ 3<br>Presjek: x ≥ −2 i x ≠ 3 → <strong>D = ⟨−2, 3) ∪ (3, +∞)</strong></div>
       </div>

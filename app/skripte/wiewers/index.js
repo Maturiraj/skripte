@@ -9,6 +9,7 @@ const HrvatskiViewer = dynamic(() => import('./hrv/HrvatskiViewer'), { ssr: fals
 const KemijaViewer = dynamic(() => import('./kem/KemijaViewer'), { ssr: false })
 const EngleskiViewer = dynamic(() => import('./eng/EngleskiViewer'), { ssr: false })
 const SociologijaViewer = dynamic(() => import('./soc/SociologijaViewer'), { ssr: false })
+const GeografijaViewer = dynamic(() => import('./geo/GeografijaViewer'), { ssr: false })
 const MatematikaViewer = dynamic(() => import('./mat/MatematikaViewer'), { ssr: false })
 const FilozofijaViewer = dynamic(() => import('./fil/FilozofijaViewer'), { ssr: false })
 const StructuredSkriptaViewer = dynamic(() => import('./shared/StructuredSkriptaViewer'), { ssr: false })
@@ -24,6 +25,8 @@ const SUBJECT_VIEWERS = {
   // svi dijele isti generički prikaz strukturiranog sadržaja.
   ...Object.fromEntries(getMissingSubjectIds().map((id) => [id, StructuredSkriptaViewer])),
   fil: FilozofijaViewer,
+  // Mora biti iza generičkog popisa jer geografija ima vlastitu skriptu.
+  geo: GeografijaViewer,
 }
 
 export function getSubjectViewer(subjectId) {

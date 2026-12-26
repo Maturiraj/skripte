@@ -1,6 +1,6 @@
 // Zajednička provjera svih predmeta na kosturu. Predmet se prepoznaje po datoteci katalog.json.
 import { describe, expect, it } from 'vitest'
-import { pregledajPoglavlje, pregledajPredmet } from '@/app/skripte/wiewers/lekcija/provjera'
+import { ponavljanja, pregledajPoglavlje, pregledajPredmet, pregledajZajednicke, zahtjeviPoglavlja } from '@/app/skripte/wiewers/lekcija/provjera'
 
 const katalozi = import.meta.glob('/app/skripte/data/*/katalog.json', { eager: true, import: 'default' })
 const mete = import.meta.glob('/app/skripte/data/*/meta.js')
@@ -15,8 +15,7 @@ const predmeti = await Promise.all(Object.entries(katalozi).map(async ([put, kat
   return { ime: mapa.split('/').pop(), PREDMET, UCITAJ, katalog, gotova }
 }))
 
-it('pronalazi predmete', () => {
-  expect(predmeti.map(p => p.ime)).toContain('_predlozak')
+it('svaki predmet ima vlastitu oznaku', () => {
   expect(new Set(predmeti.map(p => p.PREDMET.id)).size).toBe(predmeti.length)
 })
 
@@ -27,7 +26,8 @@ describe.each(predmeti.map(p => [p.ime, p]))('%s', (_, p) => {
 
   it.runIf(p.gotova.length)('gotova poglavlja pokrivaju katalog i imaju ispravne zadatke', () => {
     const greske = p.gotova.flatMap(([naslov, m, sadrzaj]) =>
-      pregledajPoglavlje(sadrzaj, p.katalog.filter(z => z.poglavlje === m.broj).map(z => z.id)).map(g => `${naslov}: ${g}`))
-    expect(greske).toEqual([])
+      pregledajPoglavlje(sadrzaj, ...zahtjeviPoglavlja(p.katalog, m.broj)).map(g => `${naslov}: ${g}`))
+    const gotova = p.gotova.map(([, m, sadrzaj]) => ({ broj: m.broj, p: sadrzaj }))
+    expect([...greske, ...pregledajZajednicke(p.katalog, gotova), ...ponavljanja(gotova.map(x => x.p))]).toEqual([])
   })
 })

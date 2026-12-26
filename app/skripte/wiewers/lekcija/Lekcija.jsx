@@ -1,55 +1,22 @@
 'use client'
 import { useRef, useState } from 'react'
-import { Koraci, T } from './Tekst'
+import Blok, { Formula } from './Blokovi'
+import { PRIKAZ } from './Segmenti'
+import { T } from './Tekst'
 import { Kartice, Kviz, Pitanje, Vjezba } from './Zadaci'
 import Znak from './Znak'
+import { formule, karticePoglavlja, SEGMENTI } from './obitelji'
 import { kljucPoglavlja, postotak, useNapredak } from './napredak'
 import s from './lekcija.module.css'
 
-const TABOVI = [['gradivo', 'Gradivo'], ['vjezbe', 'Vježbe'], ['kviz', 'Kviz'], ['kartice', 'Kartice'], ['sazetak', 'Sažetak']]
 const ISPIS = '@media print{body *{visibility:hidden}[data-ispis],[data-ispis] *{visibility:visible;color:#111!important;background:#fff!important}[data-ispis]{position:absolute;inset:0 0 auto}}'
-
-function Tablica({ t }) {
-  return <div className={s.tablica} tabIndex={0} role="region" aria-label={t.naslov || t.zaglavlje.filter(Boolean).join(', ')}>
-    <table>
-      {t.naslov && <caption>{t.naslov}</caption>}
-      <thead><tr>{t.zaglavlje.map((z, i) => <th key={i} scope="col">{z}</th>)}</tr></thead>
-      <tbody>{t.redci.map((r, i) => <tr key={i}>{r.map((c, j) => j ? <td key={j} data-stupac={t.zaglavlje[j]}><T>{c}</T></td> : <th key={j} scope="row"><T>{c}</T></th>)}</tr>)}</tbody>
-    </table>
-  </div>
-}
-
-function Primjer({ p }) {
-  const [otvoren, setOtvoren] = useState(false)
-  return <section className={s.primjer} id={p.id}>
-    <h4>Riješeni primjer</h4>
-    <p><T>{p.q}</T></p>
-    {otvoren ? <Koraci koraci={p.koraci} odgovor={p.odgovor} />
-      : <button type="button" className={s.tihi} onClick={() => setOtvoren(true)}>Pokaži postupak</button>}
-  </section>
-}
-
-function Blok({ b, slike }) {
-  const [[vrsta, v]] = Object.entries(b)
-  switch (vrsta) {
-    case 'p': return <p><T>{v}</T></p>
-    case 'slika': { const Slika = slike[v]; return <figure className={s.slika}><Slika /><figcaption><T>{b.opis}</T></figcaption></figure> }
-    case 'kljuc': return <aside className={s.kljuc}><b>{v[0]}</b><p><T>{v[1]}</T></p></aside>
-    case 'savjet': return <aside className={s.savjet}><b>{v[0]}</b><p><T>{v[1]}</T></p></aside>
-    case 'greske': return <aside className={s.greske}><b>Česte zabune</b><ul>{v.map(g => <li key={g}><T>{g}</T></li>)}</ul></aside>
-    case 'tablica': return <Tablica t={v} />
-    case 'primjer': return <Primjer p={v} />
-    case 'provjera': return <section className={s.provjera}><h4>Provjeri se</h4><Pitanje p={v} /></section>
-    default: throw new Error('Nepoznat blok: ' + vrsta)
-  }
-}
 
 export function Dijagnostika({ pitanja, onLekcija, lekcije, onKraj }) {
   const [krenuo, setKrenuo] = useState(false)
   const [n, setN] = useState(0)
   const [slabe, setSlabe] = useState([])
   if (!krenuo) return <section className={s.dijagnostika}>
-    <div><h2>Što već znaš?</h2><p>Pet pitanja koja pokazuju odakle krenuti.</p></div>
+    <div><h2>Što već znaš?</h2><p>Nekoliko pitanja koja pokazuju odakle krenuti.</p></div>
     <button type="button" className={s.glavni} onClick={() => setKrenuo(true)}>Započni</button>
   </section>
   if (n >= pitanja.length) return <section className={s.dijagnostika}>
@@ -73,7 +40,8 @@ export function Dijagnostika({ pitanja, onLekcija, lekcije, onKraj }) {
 /** Jedno poglavlje. Radi samostalno, pa ga može prikazati i stranica za goste. */
 export default function Lekcija({ predmet, p, onBack, prev, next, onOtvori }) {
   const slike = p.slike || {}
-  const [tab, setTab] = useState('gradivo')
+  const TABOVI = karticePoglavlja(predmet.obitelj, p)
+  const [tab, setTab] = useState(TABOVI[0][0])
   const [stanje, spremi] = useNapredak(kljucPoglavlja(predmet.id, p.id))
   const vrh = useRef(null)
   const otvoriTab = (t, sidro) => {
@@ -106,7 +74,7 @@ export default function Lekcija({ predmet, p, onBack, prev, next, onOtvori }) {
       <div className={s.tabovi} role="tablist" aria-label="Dijelovi poglavlja" ref={vrh} onKeyDown={strelice}>
         {TABOVI.map(([t, ime]) => <button key={t} type="button" role="tab" id={'tab-' + t} aria-controls={'ploca-' + t}
           aria-selected={tab === t} tabIndex={tab === t ? 0 : -1} onClick={() => otvoriTab(t)}>
-          {ime}{t === 'vjezbe' && <small>{p.vjezbe.length}</small>}{t === 'kviz' && <small>{p.kviz.length}</small>}
+          {ime}{['vjezbe', 'kviz', ...SEGMENTI].includes(t) && <small>{p[t].length}</small>}
         </button>)}
       </div>
 
@@ -116,16 +84,24 @@ export default function Lekcija({ predmet, p, onBack, prev, next, onOtvori }) {
           <ol>{p.lekcije.map(l => <li key={l.id} data-gotovo={Boolean(stanje['l:' + l.id])}><a href={'#' + l.id}>{l.naslov}</a></li>)}</ol>
         </nav>
         <div className={s.stupac}>
-          <Dijagnostika pitanja={p.dijagnostika} lekcije={p.lekcije} onLekcija={id => otvoriTab('gradivo', id)} />
+          {p.dijagnostika.length > 0 && <Dijagnostika pitanja={p.dijagnostika} lekcije={p.lekcije} onLekcija={id => otvoriTab('gradivo', id)} />}
           {p.lekcije.map((l, i) => <section key={l.id} id={l.id} className={s.dio}>
             <h2><span>{i + 1}</span>{l.naslov}</h2>
             {l.blokovi.map((b, j) => <Blok key={j} b={b} slike={slike} />)}
             <button type="button" className={s.procitano} aria-pressed={Boolean(stanje['l:' + l.id])}
               onClick={() => spremi('l:' + l.id, !stanje['l:' + l.id])}>{stanje['l:' + l.id] ? '✓ Lekcija je gotova' : 'Označi lekciju gotovom'}</button>
           </section>)}
-          <button type="button" className={s.glavni} onClick={() => otvoriTab('vjezbe')}>Prijeđi na vježbe</button>
+          {p.vjezbe.length > 0 && <button type="button" className={s.glavni} onClick={() => otvoriTab('vjezbe')}>Prijeđi na vježbe</button>}
         </div>
       </div>
+
+      {SEGMENTI.filter(k => p[k]?.length).map(k => { const Prikaz = PRIKAZ[k]; return <div key={k} role="tabpanel" id={'ploca-' + k} aria-labelledby={'tab-' + k} hidden={tab !== k} className={s.uski}>
+        {p[k].map(x => <Prikaz key={x.id} x={x} rezultat={stanje['s:' + x.id]} onGotovo={r => spremi('s:' + x.id, r)} />)}
+      </div> })}
+
+      {formule(p).length > 0 && TABOVI.some(([t]) => t === 'formule') && <div role="tabpanel" id="ploca-formule" aria-labelledby="tab-formule" hidden={tab !== 'formule'} className={s.uski}>
+        {formule(p).map(f => <Formula key={f.naziv} f={f} />)}
+      </div>}
 
       <div role="tabpanel" id="ploca-vjezbe" aria-labelledby="tab-vjezbe" hidden={tab !== 'vjezbe'} className={s.uski}>
         <p>U zadatcima s dužim odgovorom prvo napiši svoj, a zatim ga usporedi s kriterijima. Svaki kriterij vrijedi jedan bod.</p>
@@ -134,7 +110,7 @@ export default function Lekcija({ predmet, p, onBack, prev, next, onOtvori }) {
 
       <div role="tabpanel" id="ploca-kviz" aria-labelledby="tab-kviz" hidden={tab !== 'kviz'} className={s.uski}>
         {stanje.kviz && <p className={s.znacka}>Zadnji cijeli pokušaj: {stanje.kviz[0]}/{stanje.kviz[1]}</p>}
-        <Kviz pitanja={p.kviz} onKraj={r => spremi('kviz', r)} />
+        {p.kviz.length > 0 && <Kviz pitanja={p.kviz} onKraj={r => spremi('kviz', r)} />}
       </div>
 
       <div role="tabpanel" id="ploca-kartice" aria-labelledby="tab-kartice" hidden={tab !== 'kartice'} className={s.uski}>

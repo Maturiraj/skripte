@@ -76,7 +76,7 @@ const tablicaIstinitosti = {
   ],
 
   maturaPattern:
-    'Popunjavanje tablice istinitosti za tri varijable pojavilo se u svih deset ispita od 2022. do 2026. Nosi 1 bod i priznaje se samo ako je svih osam vrijednosti točno. Uz to dolazi i izraz sa zadanim vrijednostima (Istina/Laž) ili pitanje o tautologiji.',
+    'Pri popunjavanju tablice istinitosti za tri varijable provjeri svih osam redaka. Uvježbaj i izraz sa zadanim vrijednostima (Istina/Laž) te pitanje o tautologiji.',
 
   taskPatterns: [
     {

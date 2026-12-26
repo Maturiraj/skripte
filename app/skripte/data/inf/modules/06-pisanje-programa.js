@@ -56,7 +56,7 @@ for (i = 0; i < 4; i++) {
     {
       heading: 'Složeni lik s gotovom funkcijom',
       content:
-        'U drugome dijelu zadatka često je zadana funkcija kvadrat(točaka). Tada ne crtaš stranice, nego se samo pomičeš od početne točke jednoga kvadrata do početne točke sljedećega. Važno je kamo olovka gleda nakon poziva; to piše u opisu funkcije.',
+        'U drugome dijelu zadatka može biti zadana funkcija kvadrat(točaka). Tada ne crtaš stranice, nego se samo pomičeš od početne točke jednoga kvadrata do početne točke sljedećega. Važno je kamo olovka gleda nakon poziva; to piše u opisu funkcije.',
       code: {
         python: `a = int(input())
 for i in range(3):
@@ -74,7 +74,7 @@ for (i = 0; i < 3; i++) {
   ],
 
   maturaPattern:
-    'To je 34. zadatak u ispitima od 2023. nadalje i nosi 3 boda: 1 za prvi podzadatak (kut ili jednostavan lik) i 2 za složeniji crtež. Prema katalogu se posebno boduje ispravno crtanje, a posebno učitavanje duljine i skrivanje olovke kad se traži.',
+    'Jedan podzadatak traži kut ili jednostavan lik, a drugi složeniji crtež. Prema katalogu se posebno boduje ispravno crtanje, a posebno učitavanje duljine i skrivanje olovke kad se traži.',
 
   taskPatterns: [
     {
@@ -261,7 +261,7 @@ const programSGrananjem = {
   ],
 
   maturaPattern:
-    'Najčešće je to 35. zadatak (3 boda): kratka priča s novcem, udaljenošću ili količinom i dva do tri moguća ishoda. U katalogu se bodovi dijele po dijelovima programa, npr. unos, uvjet i ispis, pa se i nepotpuno rješenje isplati napisati.',
+    'Zadana je kratka priča s novcem, udaljenošću ili količinom i dva do tri moguća ishoda. U katalogu se bodovi dijele po dijelovima programa, npr. unos, uvjet i ispis, pa se i nepotpuno rješenje isplati napisati.',
 
   taskPatterns: [
     {
@@ -471,7 +471,7 @@ cout << br << " " << zbroj - cilj;`,
   ],
 
   maturaPattern:
-    'Najčešće 36. zadatak, za 3 boda. Program učitava niz podataka, nešto zbraja ili broji i na kraju ispisuje jednu ili dvije vrijednosti. U primjeru iz kataloga po 1 bod nose: unos s petljom, uvjet u petlji te početna vrijednost s ispisom.',
+    'Program učitava niz podataka, nešto zbraja ili broji i na kraju ispisuje jednu ili dvije vrijednosti. U primjeru iz kataloga po 1 bod nose: unos s petljom, uvjet u petlji te početna vrijednost s ispisom.',
 
   taskPatterns: [
     {

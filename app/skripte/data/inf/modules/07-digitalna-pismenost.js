@@ -60,7 +60,7 @@ const uredskiAlati = {
   ],
 
   maturaPattern:
-    'Tablice i grafikoni pojavili su se u svih deset ispita od 2022. do 2026. Ili se bira ispravan grafikon odnosno tvrdnja o njemu, ili se iz teksta popunjava tablica s najmanjim mogućim brojem ćelija. Pitanje o Wordu obično je o tome na što naredba djeluje.',
+    'Bira se ispravan grafikon ili tvrdnja o njemu, ili se iz teksta popunjava tablica s najmanjim mogućim brojem ćelija. Kod Worda gledaj na što naredba djeluje.',
 
   taskPatterns: [
     {
@@ -326,7 +326,7 @@ const autorskaPrava = {
   ],
 
   maturaPattern:
-    'Licence ili autorska prava pojavili su se u svih deset ispita od 2022. do 2026. Do 2025. pitalo se o oznaci Creative Commons, ponekad kao kratki odgovor koji treba sam napisati. U 2026. pitanja su bila o javnome dobru i otvorenome kôdu.',
+    'Uvježbaj oznake Creative Commons (prepoznaj ih i napiši sam), javno dobro i otvoreni kôd.',
 
   taskPatterns: [
     {
@@ -453,7 +453,7 @@ const sigurnost = {
   ],
 
   maturaPattern:
-    'U ispitima od 2024. do 2026. redovito dolazi jedno pitanje višestrukoga izbora: opis napada i četiri naziva ili najrizičniji postupak. Do sada su se pojavili ransomware, rootkit, backdoor i phishing.',
+    'Pitanje može dati opis napada i četiri naziva ili tražiti najrizičniji postupak. Razlikuj ransomware, rootkit, backdoor i phishing.',
 
   taskPatterns: [
     {

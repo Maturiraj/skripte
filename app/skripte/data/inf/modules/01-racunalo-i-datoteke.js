@@ -37,7 +37,7 @@ const gradaRacunala = {
     {
       heading: 'Usporedba memorija',
       content:
-        'Na ispitu se najčešće traži jedno od tri svojstva: gubi li se sadržaj bez napajanja, je li memorija poluvodička ili magnetska te što je brže, odnosno veće.',
+        'Usporedi memorije po tri svojstva: gubi li se sadržaj bez napajanja, je li memorija poluvodička ili magnetska te što je brže, odnosno veće.',
       table: {
         headers: ['Memorija', 'Vrsta', 'Pamti bez napajanja?', 'Uloga'],
         rows: [
@@ -68,7 +68,7 @@ const gradaRacunala = {
   ],
 
   maturaPattern:
-    'Prvih nekoliko zadataka višestrukoga izbora gotovo uvijek ispituje sklopovlje: uloga procesora, RAM-a, cachea i matične ploče ili skupina „samo izlaznih” uređaja. Svaki nosi 1 bod i rješava se prepoznavanjem, bez računanja.',
+    'Prepoznaj ulogu procesora, RAM-a, cachea i matične ploče ili skupinu „samo izlaznih” uređaja. Rješava se prepoznavanjem, bez računanja.',
 
   taskPatterns: [
     {
@@ -202,7 +202,7 @@ const mapeIDatoteke = {
   ],
 
   maturaPattern:
-    'Često dolaze jedan zadatak o ulozi operacijskoga sustava i jedan o putanji ili nastavcima (1 bod svaki). Ponekad treba na slici Eksplorera zaokružiti mjesto na koje kliknemo, npr. za novu mapu ili prikaz pojedinosti.',
+    'Uvježbaj zadatke o ulozi operacijskoga sustava te o putanji i nastavcima. Na slici Eksplorera može trebati zaokružiti mjesto na koje kliknemo, npr. za novu mapu ili prikaz pojedinosti.',
 
   taskPatterns: [
     {

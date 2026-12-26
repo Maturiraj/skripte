@@ -54,7 +54,7 @@ const brojevniSustavi = {
   ],
 
   maturaPattern:
-    'Pretvorbe su u svakome ispitu. Najčešće su to dva podzadatka po 1 bod (dekadska vrijednost i heksadekadski zapis istoga registra) i jedno pitanje višestrukoga izbora, npr. u kojemu sustavu može biti zapisan neki broj.',
+    'Za isti registar mogu se tražiti dekadska vrijednost i heksadekadski zapis. Drugo je moguće pitanje u kojemu sustavu može biti zapisan neki broj.',
 
   taskPatterns: [
     {
@@ -195,7 +195,7 @@ const dvojniKomplement = {
   ],
 
   maturaPattern:
-    'Dvojni komplement pojavio se u svih deset ispita od 2022. do 2026. Tipičan je par: zadan je 8-bitovni registar, traže se heksadekadski zapis i dekadska vrijednost u dvojnome komplementu. Zbrajanje dvaju binarnih brojeva zaseban je podzadatak.',
+    'Tipičan je par: zadan je 8-bitovni registar, traže se heksadekadski zapis i dekadska vrijednost u dvojnome komplementu. Zbrajanje dvaju binarnih brojeva zaseban je podzadatak.',
 
   taskPatterns: [
     {
@@ -330,7 +330,7 @@ const memorijaITekst = {
   ],
 
   maturaPattern:
-    'Ima tri oblika: poredaj memorije po veličini (1 bod), knjiga s jednakim brojem znakova po stranici (2 podzadatka) i broj bitova za adresiranje RAM-a. Brojevi su gotovo uvijek potencije broja 2, pa se sve može skratiti.',
+    'Tri su oblika: poredaj memorije po veličini, knjiga s jednakim brojem znakova po stranici i broj bitova za adresiranje RAM-a. Ako su brojevi potencije broja 2, sve se može skratiti.',
 
   taskPatterns: [
     {
@@ -465,7 +465,7 @@ const slikaIBoje = {
   ],
 
   maturaPattern:
-    'Račun veličine slike dolazi u većini ispita, često kao dio priče o fotografijama, mapi ili skeniranju. Traži se veličina u KiB ili MiB, broj slika koje stanu u zadani prostor ili broj boja.',
+    'Račun veličine slike može biti dio priče o fotografijama, mapi ili skeniranju. Traži se veličina u KiB ili MiB, broj slika koje stanu u zadani prostor ili broj boja.',
 
   taskPatterns: [
     {
@@ -545,7 +545,7 @@ const slikaIBoje = {
 
   connections: [
     { topic: 'Sažimanje podataka', why: 'Izračunana veličina vrijedi za sliku bez kompresije' },
-    { topic: 'Prijenos podataka', why: 'Veličina slike često je prvi korak zadatka o brzini' },
+    { topic: 'Prijenos podataka', why: 'Veličina slike može biti prvi korak zadatka o brzini' },
   ],
 }
 
@@ -576,7 +576,7 @@ const prijenosPodataka = {
     {
       heading: 'Postupak u četiri koraka',
       content:
-        '1. Veličinu svih datoteka zbroji u bajtovima. 2. Pomnoži s 8. 3. Brzinu pretvori u b/s. 4. Podijeli. Ako je zadan KiB ili MiB, zapiši ga točno (1 MiB = 1 048 576 B). U takvim zadatcima brzina je često 2,048 ili 4,096 Mb/s, pa se brojevi lijepo skrate.',
+        '1. Veličinu svih datoteka zbroji u bajtovima. 2. Pomnoži s 8. 3. Brzinu pretvori u b/s. 4. Podijeli. Ako je zadan KiB ili MiB, zapiši ga točno (1 MiB = 1 048 576 B). Ako je brzina 2,048 ili 4,096 Mb/s, brojevi se mogu skratiti.',
       table: null,
     },
     {
@@ -588,7 +588,7 @@ const prijenosPodataka = {
   ],
 
   maturaPattern:
-    'Zadatak o prijenosu pojavio se u svih deset ispita od 2022. do 2026., obično kao kratki odgovor za 1 bod. Traži se vrijeme, brzina ili broj datoteka koje se stignu poslati. Pretvorba IPv4 adrese došla je u oba roka 2022.',
+    'Traži se vrijeme, brzina ili broj datoteka koje se stignu poslati. Uvježbaj i pretvorbu IPv4 adrese.',
 
   taskPatterns: [
     {

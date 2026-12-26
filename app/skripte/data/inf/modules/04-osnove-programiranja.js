@@ -84,7 +84,7 @@ cout << n * cijena;`,
   ],
 
   maturaPattern:
-    'U višestrukome izboru redovito dolazi kratak odsječak s tri do pet pridruživanja i pitanje koju vrijednost varijabla ima na kraju. Ista se vještina kasnije traži u petljama, gdje je pogrešaka znatno više.',
+    'U višestrukome izboru može doći kratak odsječak s tri do pet pridruživanja i pitanje koju vrijednost varijabla ima na kraju. Ista se vještina kasnije traži u petljama, gdje je pogrešaka znatno više.',
 
   taskPatterns: [
     {
@@ -381,7 +381,7 @@ else
   ],
 
   maturaPattern:
-    'Redovito dolazi odsječak s tri grane i složenim uvjetima u kojima se miješaju //, % i usporedbe. Boduje se samo konačna vrijednost. Grananje je i jezgra 35. zadatka, u kojemu se piše program za 3 boda.',
+    'Uvježbaj odsječak s tri grane i složenim uvjetima u kojima se miješaju //, % i usporedbe. Grananje treba i kad sam pišeš program.',
 
   taskPatterns: [
     {

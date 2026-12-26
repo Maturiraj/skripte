@@ -70,7 +70,7 @@ cout << zbroj << " " << umnozak << " " << parnih;`,
   ],
 
   maturaPattern:
-    'Traži se vrijednost jedne ili dviju varijabli nakon petlje s tri do šest prolaza (1 + 1 bod). Čest je oblik „program učitava redom brojeve…”, u kojemu se zadani niz provlači kroz grananje unutar petlje.',
+    'Traži se vrijednost jedne ili dviju varijabli nakon petlje s tri do šest prolaza (1 + 1 bod). Uvježbaj i oblik „program učitava redom brojeve…”, u kojemu se zadani niz provlači kroz grananje unutar petlje.',
 
   taskPatterns: [
     {
@@ -348,8 +348,8 @@ while (p < 40) {
   ],
 
   connections: [
-    { topic: 'Znamenke broja', why: 'Najčešća primjena petlje while na maturi' },
-    { topic: 'Program iz priče: petlja', why: '36. zadatak često traži petlju while' },
+    { topic: 'Znamenke broja', why: 'Znamenke se izdvajaju petljom while' },
+    { topic: 'Program iz priče: petlja', why: 'program iz priče može tražiti petlju while' },
   ],
 }
 
@@ -410,13 +410,13 @@ cout << zbroj;`,
     {
       heading: 'Zamka prioriteta',
       content:
-        'Izrazi a * x % 10 i a * (x % 10) nisu isti. Za a = 7 i x = 25 prvi je 175 % 10 = 5, a drugi 7 · 5 = 35. Ovakav se zapis pojavio u oba roka 2026.',
+        'Izrazi a * x % 10 i a * (x % 10) nisu isti. Za a = 7 i x = 25 prvi je 175 % 10 = 5, a drugi 7 · 5 = 35.',
       table: null,
     },
   ],
 
   maturaPattern:
-    'Rad sa znamenkama ili ostatkom % 10 pojavio se u svih deset ispita od 2022. do 2026.: kao pitanje „što radi program”, kao redak koji nedostaje ili kao praćenje vrijednosti. Često se uspoređuje trenutačna znamenka s prethodnom.',
+    'Rad sa znamenkama i ostatkom % 10 može doći kao pitanje „što radi program”, kao redak koji nedostaje ili kao praćenje vrijednosti. Uvježbaj i usporedbu trenutačne znamenke s prethodnom.',
 
   taskPatterns: [
     {
@@ -617,7 +617,7 @@ for (i = 1; i < 5; i++)
   ],
 
   maturaPattern:
-    'U oba roka 2026. to je bio 33. zadatak: dvije varijable, jedna se mijenja u vanjskoj, a druga u unutarnjoj petlji (1 + 1 bod). Brojevi prolaza su mali, pa se sve stigne ispisati.',
+    'Uvježbaj praćenje: dvije varijable, jedna se mijenja u vanjskoj, a druga u unutarnjoj petlji (1 + 1 bod). Brojevi prolaza su mali, pa se sve stigne ispisati.',
 
   taskPatterns: [
     {
@@ -823,7 +823,7 @@ cout << mini;`,
   ],
 
   maturaPattern:
-    'Zadnji zadatak višestrukoga izbora često nudi četiri cijela programa, a samo jedan radi ispravno. Uz to dolaze redak koji nedostaje i, u ispitima 2025., program s pogreškom u kojemu se navodi broj retka i ispravna naredba.',
+    'Zadatak može ponuditi četiri cijela programa od kojih samo jedan radi ispravno. Uvježbaj i redak koji nedostaje te program s pogreškom u kojemu se navodi broj retka i ispravna naredba.',
 
   taskPatterns: [
     {

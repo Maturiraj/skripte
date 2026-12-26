@@ -357,6 +357,7 @@ export const SKRIPTE = [
           { id: "socijalisticka-jugoslavija", naziv: "Hrvatska u socijalističkoj Jugoslaviji", teme: ["Od izbora 1945. do krize osamdesetih"] },
           { id: "domovinski-rat-i-neovisnost", naziv: "Slom komunizma, Domovinski rat i neovisna Hrvatska", teme: ["Od 1989. do članstva u EU-u"] },
           { id: "suvremeni-svijet", naziv: "Suvremeni svijet, znanost i kultura", teme: ["Europska integracija, tehnologija, umjetnost i kultura sjećanja"] },
+          { id: "sport-u-20-i-21-stoljecu", naziv: "Sport u 20. i 21. stoljeću", teme: ["Olimpijske igre, politika i hrvatski sport"] },
           // Ispitne vještine
           { id: "izvori-karte-karikature", naziv: "Izvori, karte i karikature", teme: ["Kako čitati polazni materijal u zadatcima 1 – 46"] },
           { id: "kronologija", naziv: "Kronologija", teme: ["Kako riješiti osam zadataka s nizovima"] },

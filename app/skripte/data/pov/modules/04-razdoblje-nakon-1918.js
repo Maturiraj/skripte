@@ -2558,6 +2558,293 @@ const suvremeniSvijet = {
   ]
 }
 
+// ─── Sport u 20. i 21. stoljeću ───
+// Činjenice: Hrvatska enciklopedija (LZMK), vidi ../IZVORI.md.
+const sport = {
+  slug: "sport-u-20-i-21-stoljecu",
+  title: "Sport u 20. i 21. stoljeću",
+  subtitle: "Olimpijske igre, politika i hrvatski sport",
+  duration: "20 min",
+  difficulty: "srednje",
+  maturaRelevance: "osnova",
+  order: 9,
+  mustKnow: [
+    "Međunarodni olimpijski odbor osnovan je 1894. na poticaj Pierrea de Coubertina, a prve moderne igre održane su 1896. u Ateni",
+    "Zbog svjetskih ratova igre nisu održane 1916., 1940. i 1944.",
+    "Berlin 1936.: nacistički režim igre koristi za propagandu",
+    "Hladni rat: SAD predvodi bojkot Moskve 1980., SSSR bojkotira Los Angeles 1984.",
+    "Južnoafričkoj Republici sudjelovanje je zabranjeno zbog apartheida, a na igre se vraća 1992.",
+    "Hrvatska prvi put nastupa kao samostalna država 1992. u Albertvilleu i Barceloni"
+  ],
+  quickConcept: "Moderni sport trebao je zbližavati narode, ali države ga koriste i za ugled, propagandu i pritisak. Zato uz svaki sportski događaj pitaj tko ga organizira, tko ne sudjeluje i kakva je tada politička situacija.",
+  timeline: [
+    {
+      year: "1894.",
+      event: "Osnovan Međunarodni olimpijski odbor"
+    },
+    {
+      year: "1896.",
+      event: "Prve moderne olimpijske igre u Ateni"
+    },
+    {
+      year: "1930.",
+      event: "Prvo svjetsko nogometno prvenstvo"
+    },
+    {
+      year: "1936.",
+      event: "Olimpijske igre u Berlinu"
+    },
+    {
+      year: "1976.",
+      event: "Bojkot dijela afričkih država u Montrealu"
+    },
+    {
+      year: "1980.",
+      event: "Bojkot igara u Moskvi"
+    },
+    {
+      year: "1984.",
+      event: "Zimske igre u Sarajevu i bojkot igara u Los Angelesu"
+    },
+    {
+      year: "1987.",
+      event: "Univerzijada u Zagrebu"
+    },
+    {
+      year: "1992.",
+      event: "Prvi olimpijski nastup samostalne Hrvatske"
+    }
+  ],
+  theory: [
+    {
+      heading: "Od obnove igara do masovnog sporta",
+      content: "Pierre de Coubertin potaknuo je obnovu olimpijskih igara po uzoru na antičke. Nogometni savez FIFA osnovan je 1904., a od 1930. organizira svjetska prvenstva. Natjecanja reprezentacija postaju dio nacionalnog identiteta: pobjeda se doživljava kao uspjeh cijele države.",
+      table: null
+    },
+    {
+      heading: "Sport i politika",
+      content: "Države sudjelovanjem ili bojkotom šalju političku poruku.",
+      table: {
+        headers: [
+          "Događaj",
+          "Politički kontekst"
+        ],
+        rows: [
+          [
+            "1936. Berlin",
+            "nacistička propaganda; Židovi i Romi prije toga isključeni su iz njemačkih sportskih organizacija"
+          ],
+          [
+            "1976. Montreal",
+            "29 uglavnom afričkih država ne nastupa: Novi Zeland nije isključen iako je igrao ragbi u Južnoafričkoj Republici"
+          ],
+          [
+            "1980. Moskva",
+            "više od 60 država, predvođenih SAD-om, bojkotira igre zbog sovjetske intervencije u Afganistanu"
+          ],
+          [
+            "1984. Los Angeles",
+            "bojkot SSSR-a i 14 savezničkih država"
+          ]
+        ]
+      }
+    },
+    {
+      heading: "Hrvatski sport",
+      content: "Franjo Bučar početkom 20. stoljeća zauzima se za uključivanje Hrvatske u olimpijski pokret. Prije 1991. hrvatski sportaši nastupaju pod zastavama drugih država, među njima i Jugoslavije. Zagreb je 1987. domaćin Univerzijade. Nakon osamostaljenja Hrvatska prvi put nastupa pod svojom zastavom 1992. Janica Kostelić u Salt Lake Cityju 2002. osvaja tri zlatne i jednu srebrnu medalju, a nogometna reprezentacija treća je 1998. i 2022. te druga 2018. na svjetskim prvenstvima.",
+      table: null
+    },
+    {
+      heading: "Kontinuitet i promjena",
+      content: "Kontinuitet: veliko natjecanje stalno je prilika za predstavljanje države. Promjena: broj država i sportaša raste. U Berlinu 1936. sudjeluje 49 država, a u Melbourneu 1956. 72. Politički razlozi izostanka mijenjaju se s vremenom.",
+      table: null
+    }
+  ],
+  terms: [
+    {
+      term: "bojkot",
+      def: "namjerno odbijanje sudjelovanja kao politički pritisak"
+    },
+    {
+      term: "propaganda",
+      def: "smišljeno širenje poruka radi utjecaja na javno mišljenje"
+    },
+    {
+      term: "apartheid",
+      def: "sustav rasnog odvajanja u Južnoafričkoj Republici"
+    },
+    {
+      term: "olimpizam",
+      def: "pokret koji sport povezuje s odgojem i razumijevanjem među narodima"
+    }
+  ],
+  maturaPattern: "Poveži sportski događaj s političkim kontekstom. Uvježbaj uzrok i posljedicu, kontinuitet i promjenu te dvije različite perspektive.",
+  taskPatterns: [
+    {
+      pattern: "Plakat ili fotografija s igara i pitanje o svrsi",
+      howToSolve: "Odredi godinu i domaćina, zatim simbole režima. Na kraju objasni komu je poruka upućena."
+    },
+    {
+      pattern: "Zašto država nije sudjelovala",
+      howToSolve: "Poveži godinu s ratom, Hladnim ratom ili apartheidom."
+    }
+  ],
+  shortcuts: [
+    "🏅 1980. Moskva bez SAD-a, 1984. Los Angeles bez SSSR-a",
+    "🇭🇷 1992.: prvi nastup, zimi Albertville, ljeti Barcelona"
+  ],
+  sources: [
+    {
+      title: "Zamišljeni novinski komentari iz 1980. (autorski tekst za vježbu)",
+      text: "Prvi: „Ne možemo slaviti u gradu čija je vojska ušla u drugu zemlju.” Drugi: „Sportaši su se pripremali godinama. Politika im je oduzela natjecanje, a ništa nije promijenila.”",
+      questions: [
+        {
+          q: "Na koji se događaj odnosi prvi komentar?",
+          opts: [
+            "na izgradnju Berlinskog zida",
+            "na sovjetsku intervenciju u Afganistanu",
+            "na Kubansku krizu",
+            "na rat u Koreji"
+          ],
+          answer: 1,
+          exp: "SSSR je intervenirao u Afganistanu potkraj 1979., a igre u Moskvi održane su 1980."
+        },
+        {
+          q: "Po čemu se razlikuju dvije perspektive?",
+          opts: [
+            "prva opisuje igre u Los Angelesu, druga u Moskvi",
+            "prva je sovjetska, druga američka",
+            "prva polazi od politike, druga od položaja sportaša",
+            "obje podupiru bojkot"
+          ],
+          answer: 2,
+          exp: "Prvi autor bojkot opravdava, a drugi upozorava na cijenu koju plaćaju sportaši."
+        }
+      ]
+    }
+  ],
+  chronology: [
+    {
+      q: "Poredaj događaje.",
+      items: [
+        {
+          event: "olimpijske igre u Berlinu",
+          year: "1936."
+        },
+        {
+          event: "bojkot igara u Moskvi",
+          year: "1980."
+        },
+        {
+          event: "Univerzijada u Zagrebu",
+          year: "1987."
+        },
+        {
+          event: "prvi olimpijski nastup samostalne Hrvatske",
+          year: "1992."
+        }
+      ]
+    }
+  ],
+  tasks: [
+    {
+      q: "Usporedi političku ulogu igara u Berlinu 1936. i Moskvi 1980.",
+      steps: [
+        "Odredi kako domaćin 1936. koristi igre.",
+        "Objasni kako druge države 1980. koriste nesudjelovanje.",
+        "Navedi što je zajedničko."
+      ],
+      answer: "Nacistička Njemačka 1936. igrama gradi sliku uređene i moćne države. Godine 1980. dio država ne sudjeluje kako bi osudio sovjetsku intervenciju u Afganistanu. U oba slučaja sport služi političkoj poruci, ali 1936. šalje je domaćin, a 1980. države koje izostaju."
+    },
+    {
+      q: "Objasni zašto je nastup hrvatskih sportaša 1992. bio važan i izvan sporta.",
+      steps: [
+        "Poveži godinu s međunarodnim priznanjem.",
+        "Objasni značenje zastave i imena države."
+      ],
+      answer: "Hrvatska je te godine međunarodno priznata i primljena u UN, a u zemlji traje rat. Nastup pod vlastitom zastavom učinio je novu državu vidljivom svjetskoj javnosti."
+    }
+  ],
+  mistakes: [
+    "❌ Zamjena bojkota: Moskvu 1980. bojkotira SAD, a Los Angeles 1984. SSSR",
+    "❌ Igre u Sarajevu 1984. pripisane samostalnoj Bosni i Hercegovini: održane su u Jugoslaviji"
+  ],
+  quiz: [
+    {
+      q: "Tko je potaknuo obnovu olimpijskih igara?",
+      opts: [
+        "Franjo Bučar",
+        "Pierre de Coubertin",
+        "Robert Schuman",
+        "Woodrow Wilson"
+      ],
+      answer: 1,
+      exp: "Na njegovu je inicijativu 1894. održan kongres u Parizu na kojemu je osnovan MOO."
+    },
+    {
+      q: "Zašto ljetne igre nisu održane 1940. i 1944.?",
+      opts: [
+        "zbog bojkota",
+        "zbog gospodarske krize",
+        "zbog Drugoga svjetskog rata",
+        "zbog apartheida"
+      ],
+      answer: 2,
+      exp: "Rat je prekinuo i zimske i ljetne igre."
+    },
+    {
+      q: "Zašto je SAD predvodio bojkot igara u Moskvi 1980.?",
+      opts: [
+        "zbog sovjetske intervencije u Afganistanu",
+        "zbog Kubanske krize",
+        "zbog gradnje Berlinskog zida",
+        "zbog rata u Vijetnamu"
+      ],
+      answer: 0,
+      exp: "Bojkotu se pridružilo više od 60 država."
+    },
+    {
+      q: "Zašto Južnoafrička Republika desetljećima nije smjela na igre?",
+      opts: [
+        "zbog dugova",
+        "zbog rata s Britanijom",
+        "zbog dopinga",
+        "zbog apartheida"
+      ],
+      answer: 3,
+      exp: "Zabrana je trajala od 1964. do povratka 1992."
+    },
+    {
+      q: "Gdje je Hrvatska prvi put nastupila na zimskim igrama kao samostalna država?",
+      opts: [
+        "u Sarajevu",
+        "u Albertvilleu",
+        "u Salt Lake Cityju",
+        "u Innsbrucku"
+      ],
+      answer: 1,
+      exp: "Bilo je to 1992., iste godine kad i ljetni nastup u Barceloni."
+    }
+  ],
+  ultraSummary: [
+    "1896. Atena: prve moderne igre",
+    "1936. Berlin: propaganda",
+    "1980. i 1984.: hladnoratovski bojkoti",
+    "apartheid isključuje JAR do 1992.",
+    "1992. Hrvatska pod svojom zastavom"
+  ],
+  connections: [
+    {
+      topic: "Hladni rat",
+      why: "bojkoti kao dio nadmetanja blokova"
+    },
+    {
+      topic: "Međuratno razdoblje",
+      why: "propaganda totalitarnih režima"
+    }
+  ]
+}
+
 export const module04 = {
   slug: "razdoblje-nakon-1918",
   title: "Razdoblje nakon 1918. godine",
@@ -2566,5 +2853,5 @@ export const module04 = {
   color: "#f87171",
   colorDim: "rgba(248,113,113,.08)",
   order: 4,
-  chapters: [meduratnoRazdoblje, prvaJugoslavija, drugiSvjetskiRat, hrvatskaUDrugomSvjetskomRatu, hladniRat, socijalistickaJugoslavija, domovinskiRatINeovisnost, suvremeniSvijet],
+  chapters: [meduratnoRazdoblje, prvaJugoslavija, drugiSvjetskiRat, hrvatskaUDrugomSvjetskomRatu, hladniRat, socijalistickaJugoslavija, domovinskiRatINeovisnost, suvremeniSvijet, sport],
 }

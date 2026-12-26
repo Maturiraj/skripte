@@ -47,7 +47,7 @@ const poglavlje = {
       blokovi: [
         { p: 'Usporediti ne znači samo nabrojiti zanimljivosti niti presuditi tko je u pravu. Sustavna usporedba oba društva promatra po **istim kriterijima**: što je pravilo, koju vrijednost izražava, kako okolina reagira na kršenje i u kojim okolnostima vrijedi. Zatim se izriče barem jedna sličnost i jedna razlika.' },
         { p: 'Različite norme mogu izražavati **istu vrijednost**: u jednom se društvu poštovanje pokazuje naklonom, a u drugom rukovanjem. Vrijedi i obrnuto: naizgled ista norma može počivati na različitim razlozima. Zato se iz samoga ponašanja ne smije odmah zaključiti što ljudi cijene.' },
-        { tablica: { zaglavlje: ['Kriterij', 'Ulazak u dom u Japanu', 'Ulazak u dom u mnogim hrvatskim obiteljima'], redci: [
+        { usporedba: { zaglavlje: ['Kriterij', 'Ulazak u dom u Japanu', 'Ulazak u dom u mnogim hrvatskim obiteljima'], redci: [
           ['norma', 'vanjska obuća izuva se na ulazu; očekivanje je vrlo čvrsto', 'običaji se razlikuju: negdje se gost izuva, a negdje mu domaćin kaže da ne mora'],
           ['vrijednosti', 'čistoća i obzir prema domaćinu', 'čistoća, ali i gostoljubivost, da se gost osjeća slobodno'],
           ['kršenje', 'ozbiljan propust koji domaćinu može biti vrlo neugodan', 'ovisi o kućanstvu, od zanemarivanja do blage zamjerke'],
@@ -61,6 +61,7 @@ const poglavlje = {
           koraci: ['Norme: u A odlučuje najstarija osoba i javno se ne proturječi, u B se raspravlja i glasa.', 'Vrijednosti: A naglašava poštovanje starijih, iskustvo i slogu, B ravnopravnost i osobni glas.', 'Sličnost: oba imaju pravilo za donošenje zajedničke odluke i urednu obiteljsku suradnju.', 'Razlika: ovlast u A ovisi o dobi, a u B pripada svim punoljetnima.'],
           odgovor: 'Oba društva uređuju zajedničko odlučivanje, ali A to čini normom pokornosti starijima, koja izražava poštovanje dobi i iskustva, a B normom rasprave i glasanja, koja izražava ravnopravnost.',
         } },
+        { izvor: { naslov: 'Iz dnevnika učenice na razmjeni', podrijetlo: 'Izmišljeni tekst za vježbu; osobe, mjesta i podatci nisu stvarni.', tekst: '„Kod obitelji domaćina nitko ne počinje jesti dok baka ne sjedne. Kod kuće jede tko prvi dođe. Prvo sam pomislila da su ovdje strogi, a onda mi je domaćica rekla da tako pokazuju koliko im je baka važna.”', pitanja: [['Koju normu i koju vrijednost tekst opisuje?', 'Norma: ne počinje se jesti dok baka ne sjedne. Vrijednost: poštovanje prema starijoj članici obitelji.'], ['Kako se mijenja učeničina procjena?', 'Najprije sudi prema navikama od kuće, a nakon objašnjenja razumije pravilo u njegovu kontekstu.']] } },
         { savjet: ['Okvir za odgovor', 'U oba društva … (sličnost). U prvome je norma … jer se cijeni …, a u drugome … jer se cijeni … (razlika).'] },
         { greske: ['„Njihova je kultura zaostala jer to rade drukčije.” To je etnocentrička procjena, a ne usporedba.', 'Opisati prvo društvo po normama, a drugo po vrijednostima. Oba treba usporediti po istim kriterijima.'] },
         { provjera: { q: 'U Japanu napojnica u restoranu nije uobičajena, a u SAD-u se očekuje. Koji je zaključak opravdan?', o: ['Japanci ne cijene dobru uslugu.', 'Amerikanci više poštuju konobare.', 'Norme o zahvali za uslugu razlikuju se.', 'Jedno je društvo pristojnije od drugoga.'], t: 2, exp: 'Iz razlike u normi ne slijedi da jedno društvo ne cijeni uslugu ni ljude koji je pružaju. Poštovanje i zahvalnost mogu se iskazivati na drukčije načine.' } },
@@ -72,9 +73,11 @@ const poglavlje = {
       pokriva: ['SOC-10-002'],
       blokovi: [
         { p: '**Simbol** je riječ, predmet, pokret, boja ili slika koja predstavlja neko značenje koje dijele pripadnici skupine. Zastava je komad tkanine, ali može predstavljati državu i pripadnost. **Ritual** (obred) je ustaljen niz radnji sa simboličnim značenjem, koji se izvodi u određenim prilikama i na uobičajen način. Rituali se služe simbolima: pri vjenčanju u mnogim se društvima razmjenjuje prstenje.' },
-        { p: 'Ritual nije isto što i navika. Kava svako jutro može biti samo navika. Ako se obitelj svake godine na isti dan okupi i nazdravi u spomen na pretka, radnja ima zajedničko značenje i postaje ritual. Ritual ne mora biti vjerski: tu su svečana dodjela diploma, minuta šutnje ili navijačka pjesma prije utakmice. Prema **Durkheimu**, zajednički obredi učvršćuju solidarnost skupine.' },
+        { p: 'Ritual nije isto što i navika. Kava svako jutro može biti samo navika. Ako se obitelj svake godine na isti dan okupi i nazdravi u spomen na pretka, radnja ima zajedničko značenje i postaje ritual. Ritual ne mora biti vjerski: tu su svečana dodjela diploma, minuta šutnje ili navijačka pjesma prije utakmice.' },
+        { autor: { ime: 'Émile Durkheim', razdoblje: '1858.–1917.', djelo: '*Elementarni oblici religijskoga života* (1912.)', teza: 'Zajednički obredi učvršćuju **solidarnost** skupine.', pojmovi: ['obred', 'solidarnost'] } },
         { p: 'Isti simbol ili pokret ne mora svugdje značiti isto. Crna je boja žalosti u velikom dijelu Europe, a u Kini se uz žalost tradicionalno veže bijela. Kimanje glavom u Hrvatskoj znači „da”, dok u Bugarskoj pokreti za „da” i „ne” tradicionalno idu gotovo obrnuto.' },
-        { p: '**Obredi prijelaza** obilježavaju promjenu društvenoga položaja, primjerice rođenje, odrastanje, vjenčanje i smrt. Antropolog **Arnold van Gennep** razlikovao je tri faze: **odvajanje** od prijašnjega položaja, **prijelaznu fazu** („na pragu”, ni staro ni novo) i **ponovno uključivanje** s novim položajem.' },
+        { p: '**Obredi prijelaza** obilježavaju promjenu društvenoga položaja, primjerice rođenje, odrastanje, vjenčanje i smrt.' },
+        { autor: { ime: 'Arnold van Gennep', razdoblje: '1873.–1957.', djelo: '*Obredi prijelaza* (1909.)', teza: 'Obredi prijelaza imaju tri faze: **odvajanje** od prijašnjega položaja, **prijelaznu fazu** („na pragu”, ni staro ni novo) i **ponovno uključivanje** s novim položajem.', pojmovi: ['odvajanje', 'prijelazna faza', 'uključivanje'] } },
         { tablica: { zaglavlje: ['Obred', 'Gdje i kada', 'Simboli i radnje', 'Značenje'], redci: [
           ['bar micva i bat micva', 'židovske zajednice; dječaci s 13, djevojčice s 12 ili 13 godina', 'u mnogim zajednicama čitanje iz svetoga teksta i obiteljsko slavlje', 'preuzimanje vjerske odgovornosti'],
           ['quinceañera', 'dio Latinske Amerike; 15. rođendan djevojke', 'svečana haljina, ples, često i vjerski blagoslov', 'prijelaz iz djetinjstva u mladost'],
@@ -98,7 +101,7 @@ const poglavlje = {
       blokovi: [
         { p: '**Supkultura** je skupina unutar šire kulture čiji pripadnici dijele prepoznatljive vrijednosti, norme, simbole i načine druženja. Uglavnom i dalje sudjeluju u širem društvu. **Kontrakultura** izričito odbacuje važne dominantne vrijednosti i nudi drukčije, primjerice hipijevski pokret 1960-ih sa zagovaranjem mira i zajedničkoga života.' },
         { p: 'Supkulture ne treba samo nabrojiti. Usporedi ih po istim kriterijima: **što cijene**, koja **pravila** vrijede među članovima, kojim se **simbolima** prepoznaju, koje **rituale** imaju i kakav je njihov **odnos prema široj kulturi**.' },
-        { tablica: { zaglavlje: ['Kriterij (tipičan, pojednostavljen opis)', 'Skejteri', 'Ljubitelji cosplaya', 'Navijačke skupine'], redci: [
+        { usporedba: { zaglavlje: ['Kriterij (tipičan, pojednostavljen opis)', 'Skejteri', 'Ljubitelji cosplaya', 'Navijačke skupine'], redci: [
           ['vrijednosti', 'vještina, upornost, sloboda izraza', 'kreativnost, izrada i uživljavanje u lik', 'odanost klubu, zajedništvo'],
           ['pravila', 'čeka se red; tuđi se pokušaj poštuje', 'za fotografiranje drugoga traži se dopuštenje', 'podržava se svoje i u porazu'],
           ['simboli', 'daska, odjeća, žargon', 'kostimi likova', 'boje, šalovi, grb'],

@@ -23,7 +23,7 @@ const poglavlje = {
       blokovi: [
         { p: '**Identitet** je osjećaj i predodžba o tome tko sam, po čemu sam isti kroz vrijeme, komu pripadam i po čemu se razlikujem od drugih. Ne dobiva se gotov. Oblikuje se socijalizacijom i u odnosima s drugima, i može se mijenjati tijekom cijeloga života.' },
         { p: '**Osobni identitet** odnosi se na ono što osobu čini jedinstvenom: ime, životnu priču, osobine, sposobnosti i vrijednosti koje smatra svojima. **Društveni (socijalni, kolektivni) identitet** proizlazi iz pripadnosti skupinama i društvenim kategorijama, primjerice narodu, generaciji ili zanimanju. Po njemu smo slični jednima i različiti od drugih, pa nastaje razlika „mi” i „oni”.' },
-        { tablica: { zaglavlje: ['', 'Osobni identitet', 'Društveni identitet'], redci: [
+        { usporedba: { zaglavlje: ['', 'Osobni identitet', 'Društveni identitet'], redci: [
           ['pitanje', 'Po čemu sam upravo ja?', 'Komu pripadam?'],
           ['naglasak', 'jedinstvenost', 'sličnost s članovima skupine i razlika prema drugima'],
           ['primjeri', 'osobna sjećanja, strpljivost, vlastita životna priča', 'maturant, Dalmatinka, vjernik, medicinski tehničar'],
@@ -78,7 +78,7 @@ const poglavlje = {
         { p: '**Tradicionalno društvo** pretežno je agrarno, s jednostavnijom podjelom rada, sporim promjenama i snažnom ulogom običaja, religije i rodbine. Većina ljudi živi u manjim zajednicama u kojima se svi poznaju. **Moderno društvo** razvija se s industrijalizacijom i urbanizacijom: podjela rada je složena, školovanje rašireno, ljudi se više sele, a susreću različite načine života.' },
         { p: 'U tradicionalnom društvu identitet je uglavnom **zadan**. Sin seljaka najčešće postaje seljak, od žena i muškaraca očekuju se jasno odvojene uloge, a zajednica nadzire poštuju li se. Pojedinac se prije svega doživljava kao član obitelji, sela ili staleža. Takav identitet daje sigurnost, ali ostavlja malo prostora za izbor.' },
         { p: 'U modernom društvu položaj se češće **stječe** obrazovanjem i radom. Osoba pripada mnogim skupinama koje se međusobno ne poznaju i ima više mogućnosti odlučivati o zanimanju, partneru, mjestu i načinu života. Veća sloboda donosi i više nesigurnosti i odgovornosti za vlastite odluke.' },
-        { tablica: { zaglavlje: ['Kriterij', 'Tradicionalno društvo', 'Moderno društvo'], redci: [
+        { usporedba: { zaglavlje: ['Kriterij', 'Tradicionalno društvo', 'Moderno društvo'], redci: [
           ['izvor identiteta', 'rođenje, rodbina, zajednica, religija', 'i obrazovanje, zanimanje, osobni izbor'],
           ['način stjecanja', 'pretežno pripisan', 'sve više stečen'],
           ['stabilnost', 'razmjerno stabilan tijekom života', 'češće se preispituje i mijenja'],
@@ -86,8 +86,8 @@ const poglavlje = {
           ['nadzor okoline', 'neposredan i snažan', 'slabiji i raspršen; važni su i mediji'],
           ['naglasak', '„mi”, dužnost prema zajednici', '„ja”, osobni razvoj i samoostvarenje'],
         ] } },
-        { p: 'Sličnu promjenu opisao je Émile Durkheim. U tradicionalnim društvima prevladava **mehanička solidarnost**, koja počiva na sličnosti ljudi i zajedničkim vjerovanjima. U modernima prevladava **organska solidarnost**: ljudi su različiti i specijalizirani, pa ovise jedni o drugima. Time raste prostor za individualnost.' },
-        { p: 'Anthony Giddens ističe da je u modernosti identitet **refleksivni projekt**: kad tradicija više ne daje gotov odgovor, osoba sama preispituje tko je, bira i povezuje svoja iskustva u životnu priču.' },
+        { autor: { ime: 'Émile Durkheim', razdoblje: '1858.–1917.', djelo: '*O podjeli društvenog rada* (1893.)', teza: 'U tradicionalnim društvima prevladava **mehanička solidarnost**, koja počiva na sličnosti ljudi i zajedničkim vjerovanjima. U modernima prevladava **organska solidarnost**: ljudi su različiti i specijalizirani, pa ovise jedni o drugima. Time raste prostor za individualnost.', pojmovi: ['mehanička solidarnost', 'organska solidarnost'] } },
+        { autor: { ime: 'Anthony Giddens', razdoblje: 'rođen 1938.', djelo: '*Modernost i samoidentitet* (1991.)', teza: 'U modernosti je identitet **refleksivni projekt**: kad tradicija više ne daje gotov odgovor, osoba sama preispituje tko je, bira i povezuje svoja iskustva u životnu priču.', pojmovi: ['refleksivni projekt', 'modernost'] } },
         { kljuc: ['Ne pretjeruj', 'Usporedba prikazuje dva idealna tipa. Ni u tradicionalnom društvu nisu svi bili jednaki ni nepromjenjivi, a u modernom izbor nije neograničen: novac, obrazovanje, rod i predrasude nekima ga sužavaju.'] },
         { primjer: {
           id: 'pr-usporedba', pokriva: ['SOC-10-013'],
@@ -113,7 +113,8 @@ const poglavlje = {
           ['digitalizacija', 'identitet se predstavlja i pregovara i na internetu', 'birane fotografije na profilu'],
           ['potrošnja', 'stil života i kupljene stvari služe pokazivanju tko smo', 'odjeća kao znak pripadnosti nekoj sceni'],
         ] } },
-        { p: 'Zygmunt Bauman suvremeno doba naziva **tekućom modernošću**: odnosi, poslovi i pripadnosti sve teže zadržavaju trajan oblik. Identitet zato postaje zadatak koji se nikad posve ne završava. Giddens više naglašava sposobnost osobe da promišlja i oblikuje vlastitu priču, a Bauman nesigurnost i pritisak potrošačkoga društva.' },
+        { autor: { ime: 'Zygmunt Bauman', razdoblje: '1925.–2017.', djelo: '*Tekuća modernost* (2000.)', teza: 'Suvremeno doba naziva **tekućom modernošću**: odnosi, poslovi i pripadnosti sve teže zadržavaju trajan oblik. Identitet zato postaje zadatak koji se nikad posve ne završava.', pojmovi: ['tekuća modernost', 'nesigurnost', 'potrošačko društvo'] } },
+        { p: 'Giddens više naglašava sposobnost osobe da promišlja i oblikuje vlastitu priču, a Bauman nesigurnost i pritisak potrošačkoga društva.' },
         { p: '**Globalizacija** ne vodi samo ujednačavanju. Uz globalne uzore mnogi ljudi snažnije ističu lokalne, etničke ili vjerske identitete, ponekad upravo zato što ih doživljavaju ugroženima. Može jačati i nadnacionalna pripadnost, primjerice europska, koja ne mora zamijeniti nacionalnu.' },
         { p: 'Na internetu se osoba može predstaviti na više načina, pronaći ljude sličnih interesa i isprobavati uloge. Pritom birano predstavljanje, komentari i uspoređivanje s drugima mogu stvarati pritisak. Digitalni identitet nije nužno „lažan”: on je povezan sa životom izvan mreže.' },
         { p: 'Promjene ne pogađaju sve jednako. Stariji identiteti nisu nestali, a mogućnost da netko „bira tko će biti” ovisi i o novcu, obrazovanju, zdravlju i stavovima okoline.' },
@@ -123,6 +124,7 @@ const poglavlje = {
           koraci: ['Gubitak posla pokazuje da profesionalni identitet više nije nužno trajan, što odgovara Baumanovoj ideji tekuće modernosti.', 'Učenjem programiranja Marko preispituje tko je i gradi novu priču o sebi, što odgovara Giddensovu refleksivnom projektu.', 'Forum dodaje pripadnost zajednici na internetu, a udruga jača lokalni identitet.'],
           odgovor: 'Markov se profesionalni identitet mijenja, on stječe novu digitalnu pripadnost i snažnije njeguje lokalnu. Njegovi su identiteti višestruki i promjenjivi, a dio promjene nije sam izabrao.',
         } },
+        { izvor: { naslov: 'Opis profila jedne korisnice', podrijetlo: 'Izmišljeni tekst za vježbu; osobe, mjesta i podatci nisu stvarni.', tekst: '„Danju medicinska sestra, navečer pjevačica u klapi, vikendom crtam stripove pod nadimkom Bura. Rodom s otoka, trenutačno u velikom gradu. Što ću biti za pet godina? Pitajte me za pet godina.”', pitanja: [['Koje se pripadnosti i uloge ovdje nižu?', 'Profesionalna (medicinska sestra), pripadnost klapi, digitalni identitet pod nadimkom i zavičajna pripadnost otoku.'], ['Što upućuje na promjenjivost identiteta?', 'Posljednje dvije rečenice: autorica budućnost ne smatra unaprijed zadanom.']] } },
         { greske: ['„Danas svatko potpuno slobodno bira identitet.” Izbor je širi, ali ograničen okolnostima i time kako nas drugi prihvaćaju.', '„Globalizacija briše sve lokalne identitete.” Može ih mijenjati, miješati s drugim utjecajima, ali i poticati njihovo isticanje.'] },
         { provjera: { q: 'Što najbolje prikazuje fluidnost identiteta?', o: ['Unuk vodi isto imanje na isti način kao djed.', 'Osoba u zrelim godinama mijenja struku i sliku o sebi.', 'Zajednica svake godine ponavlja isti obred.', 'Dijete od roditelja nauči materinski jezik.'], t: 1, exp: 'Fluidnost se odnosi na promjenjivost. Ostali primjeri pokazuju ponajprije kontinuitet i prijenos kulture.' } },
       ],

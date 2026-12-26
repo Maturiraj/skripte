@@ -31,7 +31,7 @@ const poglavlje = {
           ['simboli i obredi', 'znakovi i svečanosti koji potvrđuju odnose', 'vjenčanje, prstenje, obiteljsko prezime, proslava rođenja'],
         ] } },
         { p: 'Norme mogu biti **formalne**, zapisane u zakonima, i **neformalne**, poput običaja i očekivanja okoline. Obiteljski život uređuju obje vrste. Sadržaj normi razlikuje se među društvima i mijenja se kroz vrijeme: drukčije se gleda na to tko bira partnera, tko odlučuje u kući i koliko se uvažava mišljenje djeteta.' },
-        { kljuc: ['Skupina ili institucija?', 'Skupina su **konkretne osobe** i njihovi odnosi. Institucija je **obrazac** koji vrijedi za mnoge takve skupine: norme, položaji, uloge i sankcije.'] },
+        { usporedba: { naslov: 'Skupina ili institucija?', zaglavlje: ['Pitanje', 'Obitelj kao skupina', 'Obitelj kao institucija'], redci: [['što obuhvaća', '**konkretne osobe** i njihove odnose', '**obrazac** koji vrijedi za mnoge takve skupine: norme, položaji, uloge i sankcije'], ['primjer', 'moja sestra, roditelji i ja', 'očekivanje da roditelji skrbe o djeci']] } },
         { primjer: {
           id: 'pr-institucija', pokriva: ['SOC-10-015'],
           q: 'U izmišljenom primjeru Petra i Marko dobiju dijete. Oboje ga moraju uzdržavati, rodbina očekuje da mu posvete vrijeme, a nadležne službe mogu reagirati ako je dijete zanemareno. Opiši obitelj kao instituciju na tom primjeru.',
@@ -57,7 +57,9 @@ const poglavlje = {
           ['statusna', 'početni društveni položaj i pristup mogućnostima', 'dijete od roditelja dobiva prezime, imovinu, veze i znanje'],
         ] } },
         { p: 'Uz navedene često se izdvaja i **regulacija spolnosti**: norme određuju koji su odnosi prihvatljivi, a primjer je zabrana incesta.' },
-        { p: 'Popisi funkcija razlikuju se među autorima. **George P. Murdock** izdvojio je četiri: spolnu, reproduktivnu, ekonomsku i odgojnu. **Talcott Parsons** smatrao je da nuklearnoj obitelji u industrijskom društvu ostaju dvije osobito važne: **primarna socijalizacija** djece i **stabilizacija osobnosti** odraslih, odnosno emocionalna potpora. Oba su pristupa funkcionalistička.' },
+        { p: 'Popisi funkcija razlikuju se među autorima. Sljedeća dva pristupa su funkcionalistička.' },
+        { autor: { ime: 'George P. Murdock', razdoblje: '1897.–1985.', djelo: '*Društvena struktura* (1949.)', teza: 'Izdvojio je četiri funkcije nuklearne obitelji: spolnu, reproduktivnu, ekonomsku i odgojnu.', pojmovi: ['nuklearna obitelj', 'četiri funkcije'] } },
+        { autor: { ime: 'Talcott Parsons', razdoblje: '1902.–1979.', djelo: '*Family, Socialization and Interaction Process* (1955., sa suradnicima)', teza: 'Nuklearnoj obitelji u industrijskom društvu ostaju dvije osobito važne funkcije: **primarna socijalizacija** djece i **stabilizacija osobnosti** odraslih, odnosno emocionalna potpora.', pojmovi: ['primarna socijalizacija', 'stabilizacija osobnosti'], prigovor: 'Feminističke autorice prigovaraju da podjelu na muškarca hranitelja i ženu njegovateljicu prikazuje kao poželjnu i prirodnu.' } },
         { p: 'Funkcije nisu jamstvo. Obitelj može skrbiti i pružati potporu, ali u njoj može biti i zanemarivanja, nasilja i nejednake podjele rada. Na to osobito upozoravaju konfliktne i feminističke perspektive. Isto tako, obitelj bez djece nije „manje obitelj”: ne ostvaruje svaka obitelj sve funkcije.' },
         { savjet: ['Kad se čini da odgovaraju dvije', 'Jedan primjer može pokazivati više funkcija. Odaberi onu koju primjer najjasnije opisuje i **obrazloži je riječima iz primjera**. Novac za studij: ekonomska potpora. Razgovor koji smiruje: emocionalna funkcija. Njega tijekom bolesti: skrbna.'] },
         { primjer: {
@@ -66,6 +68,7 @@ const poglavlje = {
           koraci: ['Plaćanje režija služi podmirivanju potreba kućanstva: ekonomska funkcija.', 'Učenje vještina i poštovanja dogovora prenosi znanja i norme: socijalizacijska funkcija.', 'Pomoć ozlijeđenoj baki osigurava njegu: skrbna funkcija.'],
           odgovor: 'Vide se ekonomska, socijalizacijska i skrbna funkcija. Skrb ne ide samo od starijih prema mlađima: ovdje unuka pomaže baki.',
         } },
+        { izvor: { naslov: 'Poruka na hladnjaku', podrijetlo: 'Izmišljeni tekst za vježbu; osobe, mjesta i podatci nisu stvarni.', tekst: '„Tata, uplatila sam struju iz zajedničke kuverte. Baki sam dala lijek u podne. Mali je opet psovao pa smo razgovarali zašto to ne valja. Navečer mi treba tvoje rame, imala sam grozan dan.”', pitanja: [['Koje se funkcije obitelji mogu prepoznati?', 'Ekonomska (plaćanje struje), skrbna (lijek baki), socijalizacijska (razgovor o psovanju) i emocionalna (potreba za potporom).'], ['Koja se funkcija iz poruke ne može iščitati?', 'Primjerice reproduktivna: poruka ne govori o odluci o djetetu ni o njegovu dolasku u obitelj.']] } },
         { greske: ['„Reproduktivna funkcija uključuje i odgoj.” Reprodukcija je dolazak novih članova, a učenje normi i vrijednosti socijalizacija.', '„Ekonomska funkcija postoji samo ako obitelj nešto proizvodi za prodaju.” I zajedničko trošenje, štednja, uzdržavanje i kućanski rad ekonomske su aktivnosti.'] },
         { provjera: { q: 'Roditelji kćeri prepuste obiteljsku radionicu, stalne kupce i poznanstva. Koja se funkcija najjasnije vidi?', o: ['statusna', 'reproduktivna', 'emocionalna', 'regulacija spolnosti'], t: 0, exp: 'Obitelj prenosi imovinu i društvene veze, a time utječe na početni položaj djeteta u društvu.' } },
       ],
@@ -75,7 +78,7 @@ const poglavlje = {
       naslov: 'Funkcije se dijele i mijenjaju',
       pokriva: ['SOC-10-017', 'SOC-10-020'],
       blokovi: [
-        { p: 'U mnogim predindustrijskim, osobito seljačkim društvima kućanstvo je bilo i mjesto proizvodnje: članovi su zajedno radili na zemlji, djeca su poslove učila uz odrasle, a o starima se skrbilo uglavnom u kući. S industrijalizacijom i razvojem suvremene države dio tih zadataka preuzimaju **druge institucije i ustanove**.' },
+        { vrijeme: [['prije industrijalizacije', 'Kućanstvo kao mjesto proizvodnje', 'U mnogim, osobito seljačkim društvima članovi su zajedno radili na zemlji, djeca su poslove učila uz odrasle, a o starima se skrbilo uglavnom u kući.'], ['industrijalizacija i suvremena država', 'Dio zadataka preuzimaju drugi', 'S industrijalizacijom i razvojem suvremene države dio tih zadataka preuzimaju **druge institucije i ustanove**.']] },
         { tablica: { zaglavlje: ['Funkcija', 'Tko sve sudjeluje uz obitelj', 'Što obitelj i dalje čini'], redci: [
           ['socijalizacijska', 'vrtić, škola, vršnjaci, mediji', 'prenosi jezik, prve norme i vrijednosti'],
           ['skrbna', 'zdravstvo, socijalna skrb, domovi za starije', 'njeguje, prati, organizira i odlučuje o pomoći'],

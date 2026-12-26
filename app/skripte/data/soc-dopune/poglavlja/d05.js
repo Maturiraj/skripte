@@ -23,7 +23,7 @@ const poglavlje = {
       blokovi: [
         { p: '**Društvena nejednakost** postoji kad ljudi ili skupine nemaju jednak pristup onome što društvo cijeni: novcu i imovini, obrazovanju, zdravstvenoj skrbi, ugledu i moći. Ne misli se na svaku razliku. To što netko voli šah, a netko odbojku, samo je razlika. Kad jedna skupina djece ima dvoranu i trenere, a druga nema gdje vježbati, riječ je o nejednakosti.' },
         { p: '**Društvena stratifikacija** poseban je, uređen oblik nejednakosti. Skupine su poredane u **slojeve** jedne iznad drugih, poredak je **trajan**, često se **prenosi s roditelja na djecu** i podržavaju ga institucije, pravila i uvjerenja o tome zašto je „tako u redu”. Riječ dolazi od lat. stratum, sloj, pa pomisli na slojeve stijene.' },
-        { tablica: { zaglavlje: ['Pitanje', 'Društvena nejednakost', 'Društvena stratifikacija'], redci: [
+        { usporedba: { zaglavlje: ['Pitanje', 'Društvena nejednakost', 'Društvena stratifikacija'], redci: [
           ['Što opisuje?', 'nejednak pristup resursima, ugledu ili moći', 'sustav hijerarhijski poredanih slojeva'],
           ['Tko se uspoređuje?', 'pojedinci ili skupine', 'skupine, odnosno slojevi'],
           ['Koliko traje?', 'može biti privremena ili trajna', 'trajna je i obnavlja se kroz naraštaje'],
@@ -38,6 +38,7 @@ const poglavlje = {
           koraci: ['U oba slučaja postoji razlika u pristupu nečemu vrijednome, primjerice novcu. Dakle, oba opisuju nejednakost.', 'U slučaju (a) razlika je privremena, tiče se dviju osoba i ne stvara slojeve.', 'U slučaju (b) razlikuju se skupine, poredane su po moći i imovini, a položaj se prenosi s roditelja na djecu.'],
           odgovor: 'Oba slučaja pokazuju nejednakost, ali samo slučaj (b) pokazuje stratifikaciju: trajan i hijerarhijski poredak skupina koji se obnavlja kroz naraštaje.',
         } },
+        { izvor: { naslov: 'Zapis iz zamišljenog mjesta Brestovac', podrijetlo: 'Izmišljeni tekst za vježbu; osobe, mjesta i podatci nisu stvarni.', tekst: '„Otkad pamtim, liječnik, sudac i ravnatelj dolaze iz triju kuća uz trg. Njihova djeca idu na studij, a djeca nas s Ciglane u pogon čim navrše osamnaest. Kažu da je to zato što su oni sposobniji.”', pitanja: [['Koji dijelovi zapisa upućuju na stratifikaciju?', 'Razlikuju se cijele skupine, poredane su po ugledu i položaju, a položaj se ponavlja s roditelja na djecu.'], ['Čime se poredak u zapisu opravdava?', 'Uvjerenjem da su pripadnici gornje skupine sposobniji. Zapis za to ne navodi nikakav dokaz.']] } },
         { greske: ['„Nejednakost i stratifikacija su istoznačnice.” Stratifikacija je samo uređeni, slojeviti i trajni oblik nejednakosti.', '„Ako postoji pokretljivost, nema stratifikacije.” U klasnim društvima ljudi mogu mijenjati sloj, ali slojevi i dalje postoje.', '„Stratifikacija je samo razlika u novcu.” Obuhvaća i razlike u ugledu i moći.'] },
         { provjera: { q: 'Koji opis najbolje prikazuje stratifikaciju?', o: ['Dvoje susjeda posjeduje automobile posve različite boje.', 'Plemići i seljaci imaju naslijeđena, nejednaka prava.', 'Jedna učenica danas je dobila bolju ocjenu.', 'Kuhar i vozač obavljaju različite zadatke.'], t: 1, exp: 'Plemstvo i seljaci skupine su poredane prema pravima, a položaj se nasljeđuje. Različiti zadatci sami po sebi samo su diferencijacija.' } },
       ],
@@ -47,7 +48,8 @@ const poglavlje = {
       naslov: 'Tko smo „mi”: identitet i društveni položaj',
       pokriva: ['SOC-10-014'],
       blokovi: [
-        { p: '**Osobni identitet** čini ono po čemu vidiš sebe kao jedinstvenu osobu. **Društveni identitet** dio je slike o sebi koji proizlazi iz **pripadnosti skupinama**: kažeš „ja sam gimnazijalka”, „mi smo s otoka”, „dolazim iz radničke obitelji”. Uz pripadnost dolaze usporedbe između „nas” i „njih” (Henri Tajfel). Identitet ima dvije strane: kako osoba vidi sebe i kako je vide drugi. One se ne moraju poklapati.' },
+        { p: '**Osobni identitet** čini ono po čemu vidiš sebe kao jedinstvenu osobu. **Društveni identitet** dio je slike o sebi koji proizlazi iz **pripadnosti skupinama**: kažeš „ja sam gimnazijalka”, „mi smo s otoka”, „dolazim iz radničke obitelji”. Identitet ima dvije strane: kako osoba vidi sebe i kako je vide drugi. One se ne moraju poklapati.' },
+        { autor: { ime: 'Henri Tajfel', razdoblje: '1919.–1982.', djelo: 'radovi o teoriji društvenog identiteta (1970-ih)', teza: 'Uz pripadnost skupini dolaze usporedbe između „nas” i „njih”.', pojmovi: ['društveni identitet', 'unutarnja i vanjska skupina'] } },
         { p: 'Veza sa stratifikacijom ide **u oba smjera**. Položaj u društvu oblikuje identitet, a identitet i oznake koje drugi pripisuju utječu na to kakve prilike netko dobiva.' },
         { tablica: { zaglavlje: ['Smjer', 'Mehanizam', 'Izmišljeni primjer'], redci: [
           ['položaj → identitet', '**habitus** (Pierre Bourdieu): navike, ukus i osjećaj „što je za nas” stečeni odrastanjem', 'Učenik vrlo dobrih ocjena ne prijavljuje fakultet jer mu se čini da „to nije za ljude poput njega”.'],
@@ -56,7 +58,7 @@ const poglavlje = {
           ['identitet → nejednakost', '**stigma** (Erving Goffman): obilježje zbog kojega drugi osobu obezvrjeđuju', 'Netko prikriva da mu obitelj živi od socijalne pomoći i zato je ne traži na vrijeme.'],
           ['identitet → promjena', '**zajednička svijest i djelovanje** skupine', 'Dostavljači shvate da imaju iste probleme i zajedno traže bolje uvjete.'],
         ] } },
-        { p: 'Posljednji redak podsjeća na Marxa: ljudi mogu dijeliti isti ekonomski položaj, a da se ne doživljavaju kao skupina. U marksističkoj tradiciji to se naziva **klasa po sebi**. Kad postanu svjesni zajedničkih interesa i djeluju zajedno, riječ je o **klasi za sebe**. Objektivni položaj, dakle, ne stvara automatski identitet.' },
+        { autor: { ime: 'Karl Marx', razdoblje: '1818.–1883.', djelo: '*Bijeda filozofije* (1847.)', teza: 'Ljudi mogu dijeliti isti ekonomski položaj, a da se ne doživljavaju kao skupina; u marksističkoj tradiciji to se naziva **klasa po sebi**. Kad postanu svjesni zajedničkih interesa i djeluju zajedno, riječ je o **klasi za sebe**. Objektivni položaj, dakle, ne stvara automatski identitet.', pojmovi: ['klasa po sebi', 'klasa za sebe', 'klasna svijest'] } },
         { p: 'Važni su i **pripisani** i **postignuti** identiteti. Spol, dob ili podrijetlo ne biramo, a zanimanje ili stručni naslov stječemo. Istodobno imamo više pripadnosti koje se **križaju**: starija žena sa sela može nailaziti na prepreke koje se ne vide ako gledamo samo dob, samo spol ili samo mjesto stanovanja. To se naziva **intersekcionalnost**.' },
         { savjet: ['Kako objasniti vezu', 'Nije dovoljno reći „identitet je povezan s nejednakošću”. Imenuj **skupinu**, **mehanizam** (habitus, stereotip, diskriminacija, stigma, zajedničko djelovanje) i **posljedicu** za pristup resursima, ugledu ili moći.'] },
         { primjer: {

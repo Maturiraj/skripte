@@ -23,7 +23,7 @@ const poglavlje = {
       blokovi: [
         { p: '**Zdravorazumski pristup** je način na koji u svakodnevici tumačimo svijet: na temelju vlastitoga iskustva, onoga što smo čuli od drugih, običaja, medija i dojma da je nešto „očito”. Bez takva znanja ne bismo se mogli snalaziti. Problem nastaje kad ga uzmemo kao dokaz o tome kakvo je društvo.' },
         { p: '**Znanstveni pristup** pitanje postavlja tako da se može provjeriti, podatke prikuplja planski, pokazuje kako je došao do zaključka i dopušta da se taj zaključak preispita. Sociologija je znanost ponajprije po tom postupku, a ne po tome što bi svaki njezin nalaz morao biti iznenađujuć.' },
-        { tablica: { zaglavlje: ['Obilježje', 'Zdravorazumski pristup', 'Znanstveni pristup'], redci: [
+        { usporedba: { zaglavlje: ['Obilježje', 'Zdravorazumski pristup', 'Znanstveni pristup'], redci: [
           ['izvor znanja', 'osobno iskustvo, predaja, dojam, „svi to znaju”', 'sustavno prikupljeni podatci i dosadašnja istraživanja'],
           ['postupak', 'slučajan i neplaniran', 'unaprijed planiran i opisan, pa ga drugi mogu ponoviti ili provjeriti'],
           ['uopćavanje', 'iz nekoliko slučajeva na sve', 'samo onoliko koliko dopuštaju uzorak i podatci'],
@@ -97,6 +97,7 @@ const poglavlje = {
           koraci: ['Udio među članovima: 12 : 48 = 0,25, to jest 25 %.', 'Udio među ostalima: 18 : 72 = 0,25, to jest 25 %.', 'Udjeli su jednaki, iako su brojevi volontera različiti.', 'Hipoteza predviđa veći udio među članovima, a takva razlika nije nađena.'],
           odgovor: 'Podatci ne podupiru hipotezu. To treba navesti u zaključku i ograničiti ga na ispitane učenike. Usporedba samih brojeva 12 i 18 bila bi pogrešna.',
         } },
+        { izvor: { naslov: 'Objava u školskom listu', podrijetlo: 'Izmišljeni tekst za vježbu; osobe, mjesta i podatci nisu stvarni.', tekst: '„Naša anketa dokazuje da glazba pomaže pri učenju! Pitali smo osmero prijatelja koji uče uz slušalice i šestero ih kaže da im tako ide bolje. Zato bi svi trebali učiti uz glazbu.”', pitanja: [['Zašto uzorak ne dopušta zaključak o svim učenicima?', 'Ispitano je samo osmero prijatelja autora, i to onih koji već uče uz glazbu. Takva skupina ne predstavlja sve učenike.'], ['Što je zapravo izmjereno i kako bi se tvrdnja mogla bolje provjeriti?', 'Izmjeren je dojam ispitanih, a ne uspjeh u učenju. Trebalo bi unaprijed odrediti mjeru uspjeha i usporediti slične skupine koje uče uz glazbu i bez nje.']] } },
         { greske: ['„Hipoteza nije potvrđena, pa je istraživanje propalo.” I takav je nalaz odgovor na pitanje.', '„Hipoteza je potvrđena, pa je dokazana zauvijek i za sve.” Jedno istraživanje daje potporu u određenim uvjetima.'] },
         { provjera: { q: 'Anketa pokaže da učenici koji češće doručkuju imaju i veći prosjek. Koji je zaključak opravdan?', o: ['Doručak sigurno povisuje prosjek svakom učeniku.', 'Visok prosjek sigurno je uzrok redovitoga doručka.', 'Dvije su pojave povezane, a uzrok još nije utvrđen.', 'Povezanost dokazuje da drugi čimbenici nisu važni.'], t: 2, exp: 'Sama povezanost ne određuje smjer utjecaja i ne isključuje treći čimbenik.' } },
       ],

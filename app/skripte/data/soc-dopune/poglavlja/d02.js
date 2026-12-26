@@ -23,7 +23,7 @@ const poglavlje = {
       blokovi: [
         { p: '**Razina analize** govori koliko široko sociolog gleda. Na **mikrorazini** proučava neposredne odnose pojedinaca i malih skupina: razgovore, geste, pravila ponašanja u dizalu, dogovor među prijateljima. Na **makrorazini** proučava velike cjeline i dugotrajne procese: gospodarstvo, obrazovni sustav, klase, državu, globalizaciju.' },
         { p: 'Razlika nije u važnosti teme. Ljubav, nasilje, zdravlje ili obrazovanje mogu se proučavati na obje razine. Mijenjaju se **pitanje**, **jedinica promatranja** i najčešće **metoda**.' },
-        { tablica: { zaglavlje: ['', 'Mikrorazina', 'Makrorazina'], redci: [
+        { usporedba: { zaglavlje: ['', 'Mikrorazina', 'Makrorazina'], redci: [
           ['što promatra', 'interakciju licem u lice i značenja koja joj ljudi pridaju', 'institucije, društvene slojeve, velike skupine i cijela društva'],
           ['tipično pitanje', 'Kako se ljudi ponašaju i sporazumijevaju u ovoj situaciji?', 'Kako je društvo ustrojeno i kako se mijenja?'],
           ['česte metode', 'promatranje, intervju', 'anketa na velikom uzorku, službena statistika, povijesna usporedba'],
@@ -48,7 +48,7 @@ const poglavlje = {
       pokriva: ['SOC-11-014', 'SOC-11-018'],
       blokovi: [
         { p: '**Društvena struktura** je razmjerno trajan uzorak položaja i odnosa među ljudima. Ne vidi se kao zgrada, ali se prepoznaje po tome što se ponašanje ponavlja i kad se ljudi zamijene: dođu novi učenici i nastavnici, a i dalje postoje sat, ocjena i očekivanja.' },
-        { tablica: { zaglavlje: ['Sastavnica', 'Što znači', 'Kako se vidi izbliza', 'Kako se vidi iz daljine'], redci: [
+        { usporedba: { zaglavlje: ['Sastavnica', 'Što znači', 'Kako se vidi izbliza', 'Kako se vidi iz daljine'], redci: [
           ['status', 'položaj u društvu', 'ti si u razredu učenik ili učenica', 'udio stanovništva koji se školuje'],
           ['uloga', 'očekivano ponašanje uz status', 'pišeš zadaću i pitaš kad ne razumiješ', 'opća pravila o pravima i obvezama učenika'],
           ['skupina i mreža', 'ljudi povezani odnosima', 'društvo iz klupe koje razmjenjuje bilješke', 'raširene veze koje nekima olakšavaju put do posla'],
@@ -73,9 +73,10 @@ const poglavlje = {
       blokovi: [
         { p: 'Povezati razine znači pokazati **mehanizam**: kojim putem nešto veliko dolazi do svakodnevice i kako ono što ljudi svakodnevno čine utječe na veliko. Nije dovoljno navesti jedan mikroprimjer i jedan makroprimjer jedan pokraj drugoga.' },
         { p: '**Od makrorazine prema mikrorazini:** struktura otvara i sužava mogućnosti. Zakoni, tržište rada, dohodak i kulturna očekivanja utječu na to koje izbore osoba ima, koliko oni stoje i što joj se čini uobičajenim. Struktura pritom ne određuje svaki postupak: ljudi u sličnim okolnostima mogu postupiti različito.' },
-        { p: '**Od mikrorazine prema makrorazini:** institucije postoje dok ljudi u skladu s njima djeluju. Svakim poštovanjem pravila ono se učvršćuje, a kad mnogi počnu postupati drukčije, udruže se i ishode nova pravila, struktura se mijenja. Jedan postupak rijetko je dovoljan. Sociolog Anthony Giddens to uzajamno djelovanje naziva **strukturacijom**: struktura je i uvjet i posljedica djelovanja.' },
+        { p: '**Od mikrorazine prema makrorazini:** institucije postoje dok ljudi u skladu s njima djeluju. Svakim poštovanjem pravila ono se učvršćuje, a kad mnogi počnu postupati drukčije, udruže se i ishode nova pravila, struktura se mijenja. Jedan postupak rijetko je dovoljan.' },
+        { autor: { ime: 'Anthony Giddens', razdoblje: 'rođen 1938.', djelo: '*Konstituiranje društva* (1984.)', teza: 'Uzajamno djelovanje strukture i pojedinaca naziva **strukturacijom**: struktura je i uvjet i posljedica djelovanja.', pojmovi: ['strukturacija', 'struktura', 'djelovanje'], prigovor: 'Margaret Archer prigovara da se tako struktura i djelovanje previše stapaju pa ih je teško zasebno analizirati.' } },
         { kljuc: ['Lanac za odgovor', 'šira okolnost → položaj i mogućnosti osobe → svakodnevno ponašanje → mnogo sličnih postupaka → učvršćivanje ili promjena šire okolnosti'] },
-        { p: 'C. Wright Mills razlikuje **osobne nevolje** i **javna pitanja**. Kad jedna osoba ne može platiti stanarinu, uzroci mogu biti osobni. Kad si to ne može priuštiti velik dio mladih u gradu, treba pitati o plaćama, ponudi stanova i stambenoj politici. Sociološka imaginacija povezuje te dvije razine.' },
+        { autor: { ime: 'C. Wright Mills', razdoblje: '1916.–1962.', djelo: '*Sociološka imaginacija* (1959.)', teza: 'Razlikuje **osobne nevolje** i **javna pitanja**. Kad jedna osoba ne može platiti stanarinu, uzroci mogu biti osobni. Kad si to ne može priuštiti velik dio mladih u gradu, treba pitati o plaćama, ponudi stanova i stambenoj politici. Sociološka imaginacija povezuje te dvije razine.', pojmovi: ['osobne nevolje', 'javna pitanja', 'sociološka imaginacija'] } },
         { primjer: {
           id: 'pr-reciklaza', pokriva: ['SOC-11-014', 'SOC-11-018'],
           q: 'Izmišljeni primjer: grad uvede naplatu miješanoga otpada po količini. U jednoj zgradi susjedi počnu odvajati otpad i opominjati one koji to ne čine, a poslije zajedno zatraže više spremnika. Poveži razine u oba smjera.',
@@ -91,12 +92,13 @@ const poglavlje = {
       naslov: 'Od lovaca i sakupljača do agrarnih društava',
       pokriva: ['SOC-09-008'],
       blokovi: [
-        { p: 'Društva se često razvrstavaju prema tome kako **pribavljaju hranu i druga dobra**, jer o tome ovise veličina zajednice, stalnost naselja, podjela rada i nejednakost. Takvu je podjelu razradio, među ostalima, sociolog Gerhard Lenski, koji je naglasio ulogu tehnologije.' },
+        { p: 'Društva se često razvrstavaju prema tome kako **pribavljaju hranu i druga dobra**, jer o tome ovise veličina zajednice, stalnost naselja, podjela rada i nejednakost.' },
+        { autor: { ime: 'Gerhard Lenski', razdoblje: '1924.–2015.', djelo: '*Moć i povlastica* (1966.)', teza: 'Razradio je, među ostalima, podjelu društava prema načinu pribavljanja dobara i naglasio ulogu **tehnologije**.', pojmovi: ['tehnologija', 'tipovi društva'] } },
         { p: '**Lovačko-sakupljačka društva** žive od lova, ribolova i skupljanja plodova. To su uglavnom male pokretne skupine povezane srodstvom. Podjela rada najčešće se oslanja na dob i spol, a razlike u imovini i moći razmjerno su male jer se malo toga gomila, a dijeljenje hrane važno je za preživljavanje.' },
         { p: 'Prije otprilike 12 000 godina na nekim se područjima, najprije na Bliskom istoku, počinju uzgajati biljke i pripitomljavati životinje. Ta se promjena zove **neolitska (poljoprivredna) revolucija**. Trajala je tisućama godina i događala se neovisno na više mjesta.' },
         { p: '**Vrtlarska (hortikulturna) društva** uzgajaju biljke ručnim alatom, poput motike i štapa za sadnju. **Pastirska (stočarska) društva** žive od stada, često se sele za pašom i nastaju ondje gdje je ratarstvo teško. Ta dva tipa nisu nužno jedan poslije drugoga, nego su dvije prilagodbe različitom okolišu. Oba mogu stvarati viškove, pa rastu broj stanovnika i razlike među ljudima.' },
         { p: '**Agrarna društva** obrađuju velika polja plugom koji vuče životinja, a često i natapanjem. Veći **višak** hrane omogućuje da dio ljudi ne obrađuje zemlju: nastaju obrtnici, trgovci, vojnici, svećenici i činovnici, rastu gradovi i države. Istodobno se vlasništvo nad zemljom i moć skupljaju u rukama manjine, pa nejednakost postaje izrazita.' },
-        { tablica: { zaglavlje: ['Tip društva', 'Glavni način opstanka', 'Naselja', 'Nejednakost'], redci: [
+        { usporedba: { zaglavlje: ['Tip društva', 'Glavni način opstanka', 'Naselja', 'Nejednakost'], redci: [
           ['lovačko-sakupljačko', 'lov, ribolov, sakupljanje', 'mahom privremena', 'mala'],
           ['vrtlarsko', 'uzgoj biljaka ručnim alatom', 'sela, katkad se premještaju', 'veća'],
           ['pastirsko', 'uzgoj stada', 'često seljenje', 'veća, mjeri se i brojem grla'],
@@ -117,9 +119,10 @@ const poglavlje = {
       naslov: 'Industrijsko, postindustrijsko i informacijsko društvo',
       pokriva: ['SOC-09-008'],
       blokovi: [
-        { p: '**Industrijsko društvo** nastaje s industrijskom revolucijom, koja počinje u Velikoj Britaniji u drugoj polovici 18. stoljeća i širi se nejednakom brzinom. Strojevi i novi izvori energije sele proizvodnju u tvornice. Ljudi odlaze sa sela u gradove (**urbanizacija**), rad i dom sve se više razdvajaju, podjela rada postaje složenija, a šire se plaćeni rad i javno školovanje.' },
-        { p: 'U **postindustrijskom društvu**, koje se u razvijenim zemljama oblikuje u drugoj polovici 20. stoljeća, većina zaposlenih radi u **uslugama**, a teorijsko znanje i stručnjaci dobivaju sve veću važnost (Daniel Bell). Industrija ne nestaje: velik dio proizvodnje automatizira se ili seli u druge zemlje.' },
-        { p: 'Naziv **informacijsko društvo** naglašava da obrada i prijenos informacija digitalnim mrežama prožimaju gospodarstvo i svakodnevicu (Manuel Castells govori i o umreženom društvu). Pojmovi postindustrijsko i informacijsko velikim se dijelom preklapaju: prvi ističe usluge i znanje, a drugi informacijsku tehnologiju i mreže.' },
+        { vrijeme: [['od druge polovice 18. st.', 'Industrijsko društvo', '**Industrijska revolucija** počinje u Velikoj Britaniji i širi se nejednakom brzinom. Strojevi i novi izvori energije sele proizvodnju u tvornice. Ljudi odlaze sa sela u gradove (**urbanizacija**), rad i dom sve se više razdvajaju, podjela rada postaje složenija, a šire se plaćeni rad i javno školovanje.'], ['druga polovica 20. st.', 'Postindustrijsko društvo', 'U razvijenim zemljama većina zaposlenih radi u **uslugama**. Industrija ne nestaje: velik dio proizvodnje automatizira se ili seli u druge zemlje.'], ['potkraj 20. st.', 'Informacijsko društvo', 'Naziv naglašava da obrada i prijenos informacija digitalnim mrežama prožimaju gospodarstvo i svakodnevicu.']] },
+        { autor: { ime: 'Daniel Bell', razdoblje: '1919.–2011.', djelo: '*Dolazak postindustrijskog društva* (1973.)', teza: 'U postindustrijskom društvu teorijsko znanje i stručnjaci dobivaju sve veću važnost.', pojmovi: ['postindustrijsko društvo', 'usluge', 'znanje'] } },
+        { autor: { ime: 'Manuel Castells', razdoblje: 'rođen 1942.', djelo: '*Uspon umreženog društva* (1996.)', teza: 'Govori o **umreženom društvu**, u kojem digitalne mreže oblikuju gospodarstvo i svakodnevni život.', pojmovi: ['umreženo društvo', 'informacijska tehnologija'] } },
+        { p: 'Pojmovi postindustrijsko i informacijsko velikim se dijelom preklapaju: prvi ističe usluge i znanje, a drugi informacijsku tehnologiju i mreže.' },
         { p: 'Povijesni razvoj pokazuje i vezu dviju razina. Tvornica je makropromjena gospodarstva, ali mijenja i obiteljski dan: vrijeme sve više određuje sat i smjena, a ne godišnje doba. Mreže su pak mnogima vratile dio posla u stan i ponovno približile rad i dom.' },
         { primjer: {
           id: 'pr-obitelj', pokriva: ['SOC-09-008'],

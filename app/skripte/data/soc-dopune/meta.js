@@ -6,6 +6,7 @@ const P = (broj, cjelina, naslov, opis, implemented = false) => ({
 
 export const PREDMET = {
   id: 'soc-dopune',
+  obitelj: 'drustveni',
   boja: '#f59e0b',
   znak: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="none" stroke="#f59e0b" stroke-width="7"><path d="M100 55 52 140h96z"/><circle cx="100" cy="50" r="20" fill="#f59e0b"/><circle cx="50" cy="142" r="20"/><circle cx="150" cy="142" r="20"/></svg>',
   uvod: 'Poglavlja koja nadopunjuju osnovnu skriptu: lekcije, riješeni primjeri i vježbe za preostale zahtjeve ispitnog kataloga.',

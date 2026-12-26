@@ -6,10 +6,16 @@
  *
  * Pokretanje:  node scripts/skripte-audit.mjs
  * Izlaz: tablica u konzoli + scripts/.skripte/audit.json
+ *
+ * Provjera sadržaja poglavlja svih predmeta (scripts/skripta-prompts/provjera-sadrzaja.mjs):
+ *   node scripts/skripte-audit.mjs --sadrzaj app/skripte/data/geo [...] [--podaci ../podaci] [--baza ../ispitna-baza]
+ * --podaci uključuje provjeru kataloških oznaka, --baza (privatna) preuzetih ispitnih pitanja.
+ * Ispis do 30 redaka, sve u scripts/.skripte/sadrzaj.json.
  */
 import { readFileSync, writeFileSync, existsSync, mkdirSync } from 'node:fs';
 import { resolve, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { datoteke, provjeriKod, katalog, indeksIspita, stavkeBaze } from './skripta-prompts/provjera-sadrzaja.mjs';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const ROOT = resolve(__dirname, '..');
@@ -284,4 +290,31 @@ function main() {
   console.log('Detalji: scripts/.skripte/audit.json');
 }
 
-main();
+function sadrzaj(args) {
+  const opcija = (ime) => { const i = args.indexOf(ime); return i < 0 ? null : args.splice(i, 2)[1]; };
+  const podaci = opcija('--podaci'), baza = opcija('--baza');
+  if (!args.length) { console.log('Navedi datoteke ili mape poglavlja.'); process.exitCode = 2; return; }
+  const kat = podaci ? katalog(podaci) : null;
+  const ispiti = baza ? indeksIspita(stavkeBaze(baza)) : null;
+  const rez = datoteke(args).map((f) => ({ f, ...provjeriKod(readFileSync(f, 'utf8'), { kat, ispiti }) }));
+  mkdirSync(OUT_DIR, { recursive: true });
+  writeFileSync(resolve(OUT_DIR, 'sadrzaj.json'), JSON.stringify(rez, null, 1), 'utf8');
+  const zbroj = (k) => rez.reduce((s, r) => s + r[k], 0);
+  const nalazi = rez.flatMap((r) => r.nalazi.map((n) => ({ f: r.f, ...n })));
+  const vrste = {};
+  for (const n of nalazi) vrste[n.vrsta] = (vrste[n.vrsta] || 0) + 1;
+  console.log(`Datoteka ${rez.length}, pitanja ${zbroj('pitanja')} (s ponuđenim odgovorima ${zbroj('sPonudom')}), nalaza ${nalazi.length}.`);
+  if (!kat) console.log('Oznake nisu provjerene (nema --podaci).');
+  if (!ispiti) console.log('Preuzeta ispitna pitanja nisu provjerena (nema --baza).');
+  if (zbroj('gumbi')) console.log(`Nije podržano: ${zbroj('gumbi')} HTML odgovora (data-ans) u ${rez.filter((r) => r.gumbi).length} datoteka.`);
+  const bez = rez.filter((r) => !r.pitanja).length;
+  if (bez) console.log(`Bez prepoznatih pitanja: ${bez} datoteka.`);
+  for (const [v, n] of Object.entries(vrste).sort((a, b) => b[1] - a[1])) console.log(`  ${String(n).padStart(4)}  ${v}`);
+  for (const n of nalazi.slice(0, 12)) console.log(`${n.f}:${n.redak}  ${n.vrsta} ${n.opis}`);
+  if (nalazi.length > 12) console.log(`… još ${nalazi.length - 12} u scripts/.skripte/sadrzaj.json`);
+  process.exitCode = nalazi.length ? 1 : 0;
+}
+
+const args = process.argv.slice(2);
+if (args[0] === '--sadrzaj') sadrzaj(args.slice(1));
+else main();

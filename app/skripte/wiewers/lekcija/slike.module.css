@@ -1,0 +1,25 @@
+.zoom, .kocka { display: grid; grid-template-columns: minmax(150px, 240px) 1fr; gap: 24px; align-items: center; }
+.zoom svg, .kocka svg { width: 100%; height: auto; display: block; }
+.uplov { animation: uplov .35s ease-out; transform-origin: 100px 100px; }
+@keyframes uplov { from { opacity: 0; transform: scale(.72); } }
+.redni { font-size: 13px; color: var(--muted); }
+.ime { font-family: var(--fh); font-size: 24px; font-weight: 700; line-height: 1.2; margin: 2px 0 10px; }
+.zoom dl, .kocka dl { display: grid; grid-template-columns: auto 1fr; gap: 5px 14px; font-size: 15px; }
+.zoom dl { min-height: 7.4em; align-content: start; }
+.zoom dt, .kocka dt { color: var(--muted); }
+.zoom input, .kocka input { width: 100%; height: 32px; accent-color: var(--a); }
+.kocka label { display: block; }
+.omjer { font-weight: 700; color: var(--a); font-size: 19px; }
+.stupac { height: 8px; border-radius: 8px; background: rgba(255,255,255,.08); margin-top: 12px; overflow: hidden; }
+.stupac i { display: block; height: 100%; background: var(--a); transition: width .3s; }
+.gumbi { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0; }
+.gumbi button { min-height: 44px; min-width: 44px; padding: 8px 14px; border-radius: 10px; border: 1px solid rgba(255,255,255,.18); background: transparent; color: var(--text); font: inherit; font-size: 15px; cursor: pointer; }
+.gumbi button[aria-pressed="true"] { background: var(--a); border-color: var(--a); color: #04181b; font-weight: 700; }
+.gumbi button:disabled { opacity: .4; cursor: default; }
+.gumbi button:focus-visible { outline: 3px solid var(--a); outline-offset: 2px; }
+.opis { min-height: 3.2em; }
+@media (max-width: 560px) {
+  .zoom, .kocka { grid-template-columns: 1fr; gap: 14px; }
+  .zoom svg, .kocka svg { max-width: 220px; margin: 0 auto; }
+}
+@media (prefers-reduced-motion: reduce) { .uplov { animation: none; } .stupac i { transition: none; } }

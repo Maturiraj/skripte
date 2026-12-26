@@ -9,6 +9,7 @@ const HrvatskiViewer = dynamic(() => import('./hrv/HrvatskiViewer'), { ssr: fals
 const KemijaViewer = dynamic(() => import('./kem/KemijaViewer'), { ssr: false })
 const EngleskiViewer = dynamic(() => import('./eng/EngleskiViewer'), { ssr: false })
 const SociologijaViewer = dynamic(() => import('./soc/SociologijaViewer'), { ssr: false })
+const PsihologijaViewer = dynamic(() => import('./psi/PsihologijaViewer'), { ssr: false })
 const GeografijaViewer = dynamic(() => import('./geo/GeografijaViewer'), { ssr: false })
 const MatematikaViewer = dynamic(() => import('./mat/MatematikaViewer'), { ssr: false })
 const StructuredSkriptaViewer = dynamic(() => import('./shared/StructuredSkriptaViewer'), { ssr: false })
@@ -23,6 +24,8 @@ const SUBJECT_VIEWERS = {
   // Predmeti generirani preko scripts/gen-skripta.mjs (vidi lib/data/subjectCategories.js)
   // svi dijele isti generički prikaz strukturiranog sadržaja.
   ...Object.fromEntries(getMissingSubjectIds().map((id) => [id, StructuredSkriptaViewer])),
+  // Nakon općega prikaza, jer je psi još na popisu getMissingSubjectIds().
+  psi: PsihologijaViewer,
   // Mora biti iza generičkog popisa jer geografija ima vlastitu skriptu.
   geo: GeografijaViewer,
 }

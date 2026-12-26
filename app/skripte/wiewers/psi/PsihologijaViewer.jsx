@@ -10,7 +10,7 @@ export default function PsihologijaViewer({ subject, onBack }) {
       subject={{ ...subject, modules: psychologyModules }}
       onBack={onBack}
       kicker="Društveno-humanističko"
-      tagline="Kompletna priprema za državnu maturu iz psihologije prema ispitnom katalogu 2026./2027. Od metoda istraživanja do socijalnoga utjecaja."
+      tagline="Prvi rok je 11. lipnja 2027. u 9 sati. Vježbaj od metoda istraživanja do socijalnoga utjecaja."
     />
   )
 }

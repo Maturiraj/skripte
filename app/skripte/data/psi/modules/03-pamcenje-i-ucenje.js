@@ -456,7 +456,7 @@ const operantnoISocijalnoUcenje = {
   mustKnow: [
     'Operantno uvjetovanje (B. F. Skinner): ponašanje ovisi o posljedicama koje ga slijede',
     'Potkrepljenje uvijek povećava, a kazna uvijek smanjuje vjerojatnost ponašanja',
-    'Pozitivno = nešto se dodaje; negativno = nešto neugodno se uklanja ili izbjegava',
+    'Pozitivno znači dodavanje podražaja. Negativno znači uklanjanje ili izostanak podražaja, koji može biti i ugodan.',
     'Oblikovanje: postupno potkrepljivanje ponašanja sve sličnijih željenom',
     'Učenje promatranjem / po modelu (A. Bandura): učimo gledajući druge i posljedice njihova ponašanja',
     'Učenje uvidom (W. Köhler): iznenadno shvaćanje odnosa među dijelovima problema',
@@ -467,6 +467,17 @@ const operantnoISocijalnoUcenje = {
     'Ponašanje koje nam se isplati ponavljamo, a ono koje nas košta napuštamo. No ne moramo sve iskusiti sami: mnogo toga naučimo gledajući druge, a ponekad rješenje jednostavno „sine” kad drukčije posložimo dijelove problema.',
 
   theory: [
+    {
+      heading: 'Kako odrediti posljedicu ponašanja?',
+      content: 'Najprije odaberi jedno ponašanje i prati mijenja li mu se učestalost u sličnim okolnostima. Odaberi redak prema toj promjeni, a stupac prema onome što je dodano ili uklonjeno. Namjera odrasle osobe sama po sebi nije dovoljna za zaključak.',
+      table: {
+        headers: ['Ponašanje se javlja…', 'Podražaj se dodaje (+)', 'Podražaj se uklanja ili izbjegava (−)'],
+        rows: [
+          ['češće', 'Pozitivno potkrepljenje', 'Negativno potkrepljenje'],
+          ['rjeđe', 'Pozitivna kazna', 'Negativna kazna'],
+        ],
+      },
+    },
     {
       heading: 'Potkrepljenja i kazne',
       content: 'Dva pitanja rješavaju svaki zadatak. Hoće li se ponašanje ubuduće javljati češće (potkrepljenje) ili rjeđe (kazna)? Je li se nešto dodalo ili uklonilo?',
@@ -481,9 +492,9 @@ const operantnoISocijalnoUcenje = {
       },
     },
     {
-      heading: 'Zašto je potkrepljivanje učinkovitije od kažnjavanja',
+      heading: 'Kako razviti poželjno ponašanje?',
       content:
-        'Kazna samo govori što ne činiti, izaziva strah i ljutnju, a roditelj koji viče postaje model agresivnoga ponašanja. Ako je ipak potrebna, mora biti neposredna, dosljedna i usmjerena na postupak, a ne na osobu, uz objašnjenje poželjnoga ponašanja. Složene vještine uče se oblikovanjem: životinju ili početnika nagrađujemo za svaki korak bliži cilju. Nagrađivanje samo ponekad (povremeno potkrepljivanje) stvara ponašanje koje se teško gasi, primjerice kockanje.',
+        'Kazna može smanjiti učestalost ponašanja, ali sama ne pokazuje što činiti umjesto njega. Može izazvati strah ili ljutnju, a roditelj koji viče može postati model agresivnoga ponašanja. Ako je ipak potrebna, mora biti neposredna, dosljedna i usmjerena na postupak, a ne na osobu, uz objašnjenje poželjnoga ponašanja. Složene vještine uče se oblikovanjem: životinju ili početnika nagrađujemo za svaki korak bliži cilju. Nagrađivanje samo ponekad (povremeno potkrepljivanje) stvara ponašanje koje se teško gasi, primjerice kockanje.',
       table: null,
     },
     {
@@ -501,7 +512,7 @@ const operantnoISocijalnoUcenje = {
   ],
 
   maturaPattern:
-    'Potkrepljenje ili operantno uvjetovanje i učenje promatranjem pojavljuju se u 9 od 10 ispita od 2022. Najteža su pitanja o negativnom potkrepljenju: ponašanje se javlja „kako bi se izbjeglo” nešto neugodno. Uvid se redovito opisuje pričom o izumitelju ili slaganju dijelova.',
+    'Kod negativnog potkrepljenja obrati pozornost na opis posljedice. Ponašanje se javlja „kako bi se izbjeglo” nešto neugodno. Uvid se redovito opisuje pričom o izumitelju ili slaganju dijelova.',
 
   taskPatterns: [
     {
@@ -548,16 +559,28 @@ const operantnoISocijalnoUcenje = {
 
   quiz: [
     {
+      q: 'Nakon svakog javljanja učitelj pohvali Leu. Lea se idućih tjedana javlja sve rjeđe. Kako pohvala djeluje na javljanje?',
+      opts: ['Kao pozitivna kazna', 'Kao negativna kazna', 'Kao pozitivno potkrepljenje', 'Kao negativno potkrepljenje'],
+      answer: 0,
+      exp: 'Dodana je javna pohvala, a javljanje je postalo rjeđe. U ovom primjeru pohvala djeluje kao kazna iako je učitelj namjeravao ohrabriti Leu.',
+    },
+    {
+      q: 'Nakon bacanja igračaka dijete izgubi pravo na korištenje tableta. Što još treba znati da bi se postupak mogao nazvati negativnom kaznom?',
+      opts: ['Je li roditelj bio ljutit', 'Je li dijete zaplakalo', 'Baca li dijete poslije rjeđe igračke', 'Koliko je tablet koštao'],
+      answer: 2,
+      exp: 'Oduzimanje privilegije objašnjava zašto je posljedica negativna. Kaznom je nazivamo tek ako se bacanje igračaka prorijedi.',
+    },
+    {
       q: 'Zaposlenica dolazi ranije kako bi izbjegla prometnu gužvu. Njezino je ponašanje:',
       opts: ['pozitivno kažnjeno', 'negativno kažnjeno', 'pozitivno potkrijepljeno', 'negativno potkrijepljeno'],
       answer: 3,
       exp: 'Izbjegavanje neugode povećava vjerojatnost ranoga dolaska.',
     },
     {
-      q: 'Roditelj sinu zbog neposlušnosti oduzme igraću konzolu na dva dana. To je:',
+      q: 'Roditelj sinu zbog vrijeđanja oduzme igraću konzolu na dva dana. Sin nakon toga rjeđe vrijeđa. To je:',
       opts: ['negativna kazna', 'negativno potkrepljenje', 'pozitivna kazna', 'gašenje'],
       answer: 0,
-      exp: 'Oduzima se nešto ugodno kako bi se ponašanje smanjilo.',
+      exp: 'Uklonjena je ugodna aktivnost i vrijeđanje se prorijedilo.',
     },
     {
       q: 'Dresura dupina u kojoj se nagrađuje svaki pokret sličniji željenom skoku zove se:',

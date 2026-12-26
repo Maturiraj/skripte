@@ -710,7 +710,7 @@ const _bodyHTML = `<div class="shell">
   </div>
   <div class="slbl">// zašto je ovo kritično za A razinu</div>
   <div class="box-int"><div class="box-int-lbl">HOOK — pročitaj ovo prvo</div>
-    <div class="box-int-txt">Kombinatorika je "matematika izbora" — koliko načina možeš odabrati, rasporediti ili kombinirati elemente? Ključno pitanje uvijek je: <em>je li redoslijed bitan?</em><br><br>Ako DA → permutacije/varijacije. Ako NE → kombinacije. Ova razlika određuje sve.<br><br><strong>Binomni teorem je most između kombinatorike i algebre — razvoj (a+b)ⁿ direktno koristi binomne koeficijente C(n,k). Na maturi se redovito traži specifičan član razvoja!</strong></div>
+    <div class="box-int-txt">Kombinatorika je "matematika izbora" — koliko načina možeš odabrati, rasporediti ili kombinirati elemente? Ključno pitanje uvijek je: <em>je li redoslijed bitan?</em><br><br>Ako DA → permutacije/varijacije. Ako NE → kombinacije. Ova razlika određuje sve.<br><br><strong>Binomni teorem je most između kombinatorike i algebre — razvoj (a+b)ⁿ direktno koristi binomne koeficijente C(n,k). Uvježbaj i određivanje pojedinog člana razvoja.</strong></div>
   </div>
   <div class="slbl">// pregled u 30 sekundi</div>
   <div class="sg">
@@ -1138,28 +1138,28 @@ n=5: 1  5  10  10   5  1</pre>
   <div class="ncvvo-real-item">
     <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Vježba</span>Kombinacije<span class="ncvvo-live-stat neutral" id="nlive-kom">kombinacije</span></div>
     <div class="ncvvo-real-q">Iz grupe od 9 osoba biramo predsjednika, dopredsjednika i tajnika. Koliko načina?</div>
-    <div class="ncvvo-real-stat">Najčešća greška: <strong>koriste kombinacije umjesto varijacija — redoslijed je bitan (predsj.≠dopredsj.)</strong></div>
+    <div class="ncvvo-real-stat">Moguća greška: <strong>koriste kombinacije umjesto varijacija — redoslijed je bitan (predsj.≠dopredsj.)</strong></div>
     <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
     <div class="ncvvo-real-ans">Redoslijed bitan → varijacije V⁹₃=9·8·7=<strong>504</strong>. Ne C(9,3)=84!</div>
   </div>
   <div class="ncvvo-real-item">
     <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Vježba</span>Binomni teorem<span class="ncvvo-live-stat neutral" id="nlive-bin">binomni</span></div>
     <div class="ncvvo-real-q">Nađi 4. član razvoja (x+y)⁶.</div>
-    <div class="ncvvo-real-stat">Najčešća greška: <strong>uzimaju k=4 umjesto k=3 — miješaju redni broj člana i indeks k</strong></div>
+    <div class="ncvvo-real-stat">Moguća greška: <strong>uzimaju k=4 umjesto k=3 — miješaju redni broj člana i indeks k</strong></div>
     <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
     <div class="ncvvo-real-ans">4. član: k=3. T₄=C(6,3)·x³·y³=20x³y³. <strong>T₄=20x³y³</strong></div>
   </div>
   <div class="ncvvo-real-item">
     <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Vježba</span>Permutacije s ponav.<span class="ncvvo-live-stat neutral" id="nlive-per">permutacije</span></div>
     <div class="ncvvo-real-q">Na koliko načina se mogu rasporediti slova u riječi MISSISSIPPI?</div>
-    <div class="ncvvo-real-stat">Najčešća greška: <strong>ne dijele s faktorjelima ponavljajućih slova</strong></div>
+    <div class="ncvvo-real-stat">Moguća greška: <strong>ne dijele s faktorjelima ponavljajućih slova</strong></div>
     <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
     <div class="ncvvo-real-ans">M:1, I:4, S:4, P:2 → 11!/(1!·4!·4!·2!)=34 650</div>
   </div>
   <div class="ncvvo-real-item">
     <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Vježba</span>C(n,k) simetrija<span class="ncvvo-live-stat neutral" id="nlive-sim">simetrija</span></div>
     <div class="ncvvo-real-q">Izračunaj C(20,17) bez kalkulatora.</div>
-    <div class="ncvvo-real-stat">Najčešća greška: <strong>ne primjenjuju simetriju C(n,k)=C(n,n−k)</strong></div>
+    <div class="ncvvo-real-stat">Moguća greška: <strong>ne primjenjuju simetriju C(n,k)=C(n,n−k)</strong></div>
     <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
     <div class="ncvvo-real-ans">C(20,17)=C(20,3)=20·19·18/(3·2·1)=<strong>1140</strong></div>
   </div>

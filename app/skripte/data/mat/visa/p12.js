@@ -710,7 +710,7 @@ const _bodyHTML = `<div class="shell">
   </div>
   <div class="slbl">// zašto je ovo kritično za A razinu</div>
   <div class="box-int"><div class="box-int-lbl">HOOK — pročitaj ovo prvo</div>
-    <div class="box-int-txt">Vektor je usmjerena dužina — ima <strong>duljinu i smjer</strong>, ali ne i fiksni položaj. Zapisujemo ga komponentama: a=(x,y) u ravnini, a=(x,y,z) u prostoru.<br><br>Dvije operacije nose gotovo sve maturalne zadatke: <strong>skalarni produkt</strong> (daje kut i okomitost) i <strong>vektorski produkt</strong> (daje okomiti vektor i površinu).<br><br><strong>Na maturi A razine: skalarni produkt, kut između vektora i uvjet okomitosti pojavljuju se redovito.</strong></div>
+    <div class="box-int-txt">Vektor je usmjerena dužina — ima <strong>duljinu i smjer</strong>, ali ne i fiksni položaj. Zapisujemo ga komponentama: a=(x,y) u ravnini, a=(x,y,z) u prostoru.<br><br>Dvije operacije nose gotovo sve maturalne zadatke: <strong>skalarni produkt</strong> (daje kut i okomitost) i <strong>vektorski produkt</strong> (daje okomiti vektor i površinu).<br><br><strong>Na maturi A razine: skalarni produkt, kut između vektora i uvjet okomitosti dio su ovoga gradiva.</strong></div>
   </div>
   <div class="slbl">// pregled u 30 sekundi</div>
   <div class="sg">
@@ -979,7 +979,7 @@ const _bodyHTML = `<div class="shell">
     </div></div>
   </div>
   <div class="box-men"><div class="box-men-lbl">MENTALNI MODEL — sinus mjeri "razmaknutost" smjerova</div>
-    <div class="box-men-txt">Skalarni produkt koristi cosφ (najveći kad su vektori paralelni); vektorski koristi sinφ (najveći kad su okomiti).<br>Zato paralelni vektori daju a×b=0 (nema površine), a okomiti najveću površinu.<br><strong>Na maturi se najčešće traži POVRŠINA trokuta zadanog vrhovima — preko ½|AB×AC|.</strong></div>
+    <div class="box-men-txt">Skalarni produkt koristi cosφ (najveći kad su vektori paralelni); vektorski koristi sinφ (najveći kad su okomiti).<br>Zato paralelni vektori daju a×b=0 (nema površine), a okomiti najveću površinu.<br><strong>Uvježbaj POVRŠINU trokuta zadanog vrhovima — preko ½|AB×AC|.</strong></div>
   </div>
   <div class="sr" id="sr3">
     <div class="sr-head"><div class="sr-title">Površina trokuta preko vektorskog produkta — korak po korak</div><div class="sr-task">Nađi površinu trokuta A(0,0,0), B(3,0,0), C(0,4,0)</div></div>
@@ -1095,28 +1095,28 @@ const _bodyHTML = `<div class="shell">
     <div class="ncvvo-real-item">
       <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Vježba</span>Duljina i jedinični vektor<span class="ncvvo-live-stat neutral" id="nlive-ud">duljina</span></div>
       <div class="ncvvo-real-q">Nađi jedinični vektor u smjeru a=(−6,8)</div>
-      <div class="ncvvo-real-stat">Najčešća greška: <strong>zaborave podijeliti s |a| ili krivo računaju |a|</strong></div>
+      <div class="ncvvo-real-stat">Moguća greška: <strong>zaborave podijeliti s |a| ili krivo računaju |a|</strong></div>
       <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
       <div class="ncvvo-real-ans">|a|=√(36+64)=√100=10 → a₀=(−6/10, 8/10)=<strong>(−3/5, 4/5)</strong></div>
     </div>
     <div class="ncvvo-real-item">
       <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Vježba</span>Kolinearnost<span class="ncvvo-live-stat neutral" id="nlive-kru">kolinearnost</span></div>
       <div class="ncvvo-real-q">Za koji m su a=(3,6) i b=(2,m) kolinearni?</div>
-      <div class="ncvvo-real-stat">Najčešća greška: <strong>postave krivu proporciju komponenti</strong></div>
+      <div class="ncvvo-real-stat">Moguća greška: <strong>postave krivu proporciju komponenti</strong></div>
       <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
       <div class="ncvvo-real-ans">a∥b ⇔ x₁y₂−x₂y₁=0 → 3·m − 2·6 = 0 → 3m=12 → <strong>m=4</strong></div>
     </div>
     <div class="ncvvo-real-item">
       <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Vježba</span>Skalarni produkt i kut<span class="ncvvo-live-stat neutral" id="nlive-tan">skalarni</span></div>
       <div class="ncvvo-real-q">Nađi kut između a=(1,1) i b=(0,1)</div>
-      <div class="ncvvo-real-stat">Najčešća greška: <strong>množe |a||b| umjesto da dijele a·b s |a||b|</strong></div>
+      <div class="ncvvo-real-stat">Moguća greška: <strong>množe |a||b| umjesto da dijele a·b s |a||b|</strong></div>
       <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
       <div class="ncvvo-real-ans">a·b = 0·1+1·1 = 1; |a|=√2, |b|=1 → cosφ=1/√2=√2/2 → <strong>φ=45°</strong></div>
     </div>
     <div class="ncvvo-real-item">
       <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Vježba</span>Površina trokuta<span class="ncvvo-live-stat neutral" id="nlive-sj">površina</span></div>
       <div class="ncvvo-real-q">Površina trokuta A(0,0), B(4,0), C(1,3)</div>
-      <div class="ncvvo-real-stat">Najčešća greška: <strong>zaborave faktor ½ (računaju paralelogram)</strong></div>
+      <div class="ncvvo-real-stat">Moguća greška: <strong>zaborave faktor ½ (računaju paralelogram)</strong></div>
       <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
       <div class="ncvvo-real-ans">AB=(4,0), AC=(1,3); z(AB×AC)=4·3−0·1=12 → P△=½·12=<strong>6</strong></div>
     </div>

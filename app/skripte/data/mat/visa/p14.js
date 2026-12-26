@@ -710,7 +710,7 @@ const _bodyHTML = `<div class="shell">
   </div>
   <div class="slbl">// zašto je ovo kritično za A razinu</div>
   <div class="box-int"><div class="box-int-lbl">HOOK — pročitaj ovo prvo</div>
-    <div class="box-int-txt">Nizovi su "recepti" — svaki član se računa po pravilnoj formuli. Aritmetički: stalno dodaješ isti broj. Geometrijski: stalno množiš istim brojem.<br><br>Na maturi se pojavljuju u kombinaciji: "niz kamatnih stopa", "geometrijska suma depozita", "koliko članova treba da suma premaši X".<br><br><strong>Beskonačni geometrijski red S=a₁/(1−q) vrijedi samo kad |q|&lt;1 — to je uvjet koji NCVVO redovito testira!</strong></div>
+    <div class="box-int-txt">Nizovi su "recepti" — svaki član se računa po pravilnoj formuli. Aritmetički: stalno dodaješ isti broj. Geometrijski: stalno množiš istim brojem.<br><br>Na maturi se pojavljuju u kombinaciji: "niz kamatnih stopa", "geometrijska suma depozita", "koliko članova treba da suma premaši X".<br><br><strong>Beskonačni geometrijski red S=a₁/(1−q) vrijedi samo kad |q|&lt;1 — taj uvjet uvijek provjeri!</strong></div>
   </div>
   <div class="slbl">// pregled u 30 sekundi</div>
   <div class="sg">
@@ -1118,28 +1118,28 @@ const _bodyHTML = `<div class="shell">
   <div class="ncvvo-real-item">
     <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Vježba</span>Aritm. niz<span class="ncvvo-live-stat neutral" id="nlive-ar">aritm. niz</span></div>
     <div class="ncvvo-real-q">Suma prvih n prirodnih brojeva 1+2+...+n = 5050. Nađi n.</div>
-    <div class="ncvvo-real-stat">Najčešća greška: <strong>ne prepoznaju da je to aritmetički niz s d=1</strong></div>
+    <div class="ncvvo-real-stat">Moguća greška: <strong>ne prepoznaju da je to aritmetički niz s d=1</strong></div>
     <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
     <div class="ncvvo-real-ans">Sₙ=n(n+1)/2=5050 → n²+n−10100=0 → n=(-1+√40401)/2=100<br><strong>n=100</strong> (Gaussov primjer!)</div>
   </div>
   <div class="ncvvo-real-item">
     <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Vježba</span>Geom. niz<span class="ncvvo-live-stat neutral" id="nlive-ge">geom. niz</span></div>
     <div class="ncvvo-real-q">Geometrijski niz: a₁=5, S∞=20. Nađi kvocijent q.</div>
-    <div class="ncvvo-real-stat">Najčešća greška: <strong>ne izvedu q iz formule S∞=a₁/(1−q)</strong></div>
+    <div class="ncvvo-real-stat">Moguća greška: <strong>ne izvedu q iz formule S∞=a₁/(1−q)</strong></div>
     <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
     <div class="ncvvo-real-ans">20=5/(1−q) → 1−q=1/4 → <strong>q=3/4</strong>. Provjera: |<span class="frac"><span class="num">3</span><span class="den">4</span></span>|&lt;1 ✓</div>
   </div>
   <div class="ncvvo-real-item">
     <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Vježba</span>Limes<span class="ncvvo-live-stat neutral" id="nlive-lim">limes</span></div>
     <div class="ncvvo-real-q">lim(n→∞) (n²+2n)/(3n²−1)</div>
-    <div class="ncvvo-real-stat">Najčešća greška: <strong>dijele s n umjesto n² — dobivaju pogrešan limes</strong></div>
+    <div class="ncvvo-real-stat">Moguća greška: <strong>dijele s n umjesto n² — dobivaju pogrešan limes</strong></div>
     <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
     <div class="ncvvo-real-ans">Dijeli s n²: (1+<span class="frac"><span class="num">2</span><span class="den">n</span></span>)/(3−<span class="frac"><span class="num">1</span><span class="den">n²</span></span>) → (1+0)/(3−0) = <strong>1/3</strong></div>
   </div>
   <div class="ncvvo-real-item">
     <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Vježba</span>Beskonačni red<span class="ncvvo-live-stat neutral" id="nlive-bk">beskonačni red</span></div>
     <div class="ncvvo-real-q">Decimalni broj 0.333... kao razlomak (geometrijska suma).</div>
-    <div class="ncvvo-real-stat">Najčešća greška: <strong>ne prepoznaju da je 0.333...=3/10+<span class="frac"><span class="num">3</span><span class="den">100</span></span>+... geometrijski red</strong></div>
+    <div class="ncvvo-real-stat">Moguća greška: <strong>ne prepoznaju da je 0.333...=3/10+<span class="frac"><span class="num">3</span><span class="den">100</span></span>+... geometrijski red</strong></div>
     <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
     <div class="ncvvo-real-ans">a₁=3/10, q=1/10. S∞=(<span class="frac"><span class="num">3</span><span class="den">10</span></span>)/(1−<span class="frac"><span class="num">1</span><span class="den">10</span></span>)=(<span class="frac"><span class="num">3</span><span class="den">10</span></span>)/(<span class="frac"><span class="num">9</span><span class="den">10</span></span>)=<strong>1/3</strong> ✓</div>
   </div>
@@ -1159,7 +1159,7 @@ const _bodyHTML = `<div class="shell">
 
 <div class="matura-block"><div class="matura-hd">⭐ matura fokus</div><ul class="matura-list">
   <li class="mi"><div class="mi-dot"></div><span><b>aₙ=a₁+(n−1)d.</b> Greška: pisanje a₁+n·d (previše jedan korak).</span></li>
-  <li class="mi"><div class="mi-dot"></div><span><b>S∞ postoji samo za |q|&lt;1.</b> NCVVO redovito testira ovaj uvjet.</span></li>
+  <li class="mi"><div class="mi-dot"></div><span><b>S∞ postoji samo za |q|&lt;1.</b> Uvijek provjeri ovaj uvjet.</span></li>
   <li class="mi"><div class="mi-dot"></div><span><b>Limes razlomaka: isti stupnjevi → omjer vodećih koef.</b></span></li>
   <li class="mi"><div class="mi-dot"></div><span><b>Geometrijski niz i kamate</b> — kombinacija najčešća na A razini.</span></li>
 </ul></div>

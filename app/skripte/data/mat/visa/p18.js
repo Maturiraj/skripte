@@ -1150,28 +1150,28 @@ const _bodyHTML = `<div class="shell">
   <div class="ncvvo-real-item">
     <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Dodatno</span>+C<span class="ncvvo-live-stat neutral" id="nlive-c">+C</span></div>
     <div class="ncvvo-real-q">Izračunaj ∫(4x−1)dx.</div>
-    <div class="ncvvo-real-stat">Najčešća greška: <strong>zaborave dodati +C</strong></div>
+    <div class="ncvvo-real-stat">Moguća greška: <strong>zaborave dodati +C</strong></div>
     <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
     <div class="ncvvo-real-ans">∫(4x−1)dx = 2x²−x + <strong>C</strong></div>
   </div>
   <div class="ncvvo-real-item">
     <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Dodatno</span>Newton-Leibniz<span class="ncvvo-live-stat neutral" id="nlive-nl">NL</span></div>
     <div class="ncvvo-real-q">Izračunaj ∫₀² 3x² dx.</div>
-    <div class="ncvvo-real-stat">Najčešća greška: <strong>nađu primitvnu funkciju, ali krivo uvrste granice</strong></div>
+    <div class="ncvvo-real-stat">Moguća greška: <strong>nađu primitvnu funkciju, ali krivo uvrste granice</strong></div>
     <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
     <div class="ncvvo-real-ans">F(x)=x³ pa je F(2)−F(0)=8−0=<strong>8</strong></div>
   </div>
   <div class="ncvvo-real-item">
     <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Dodatno</span>Površina<span class="ncvvo-live-stat neutral" id="nlive-area">Površina</span></div>
     <div class="ncvvo-real-q">Objasni razliku između ∫₀¹ (−x)dx i geometrijske površine između grafa i osi x.</div>
-    <div class="ncvvo-real-stat">Najčešća greška: <strong>miješaju integral i geometrijsku površinu</strong></div>
+    <div class="ncvvo-real-stat">Moguća greška: <strong>miješaju integral i geometrijsku površinu</strong></div>
     <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
     <div class="ncvvo-real-ans">Integral je −<span class="frac"><span class="num">1</span><span class="den">2</span></span>, ali geometrijska površina je <strong>1/2</strong></div>
   </div>
   <div class="ncvvo-real-item">
     <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Dodatno</span>1/x<span class="ncvvo-live-stat neutral" id="nlive-ln">ln|x|</span></div>
     <div class="ncvvo-real-q">Izračunaj ∫(<span class="frac"><span class="num">1</span><span class="den">x</span></span>)dx.</div>
-    <div class="ncvvo-real-stat">Najčešća greška: <strong>pišu <span class="frac"><span class="num">x⁰</span><span class="den">0</span></span> ili ln x bez apsolutne vrijednosti</strong></div>
+    <div class="ncvvo-real-stat">Moguća greška: <strong>pišu <span class="frac"><span class="num">x⁰</span><span class="den">0</span></span> ili ln x bez apsolutne vrijednosti</strong></div>
     <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
     <div class="ncvvo-real-ans">∫(<span class="frac"><span class="num">1</span><span class="den">x</span></span>)dx = <strong>ln|x| + C</strong></div>
   </div>

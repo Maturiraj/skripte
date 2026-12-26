@@ -710,7 +710,7 @@ const _bodyHTML = `<div class="shell">
   </div>
   <div class="slbl">// zašto je ovo kritično za A razinu</div>
   <div class="box-int"><div class="box-int-lbl">HOOK — pročitaj ovo prvo</div>
-    <div class="box-int-txt">Kompleksni brojevi proširuju realne brojeve uvođenjem imaginarne jedinice i, za koju vrijedi i²=−1. Time svaka kvadratna jednadžba dobiva rješenje.<br><br>Svaki kompleksni broj z=a+bi je točka (a,b) u Gaussovoj ravnini — pa ima modul (udaljenost od ishodišta) i argument (kut). To vodi na trigonometrijski oblik i De Moivreovu formulu.<br><br><strong>Na maturi A razine: operacije s kompleksnim brojevima, konjugat, modul i kompleksna rješenja kvadratne jednadžbe pojavljuju se redovito.</strong></div>
+    <div class="box-int-txt">Kompleksni brojevi proširuju realne brojeve uvođenjem imaginarne jedinice i, za koju vrijedi i²=−1. Time svaka kvadratna jednadžba dobiva rješenje.<br><br>Svaki kompleksni broj z=a+bi je točka (a,b) u Gaussovoj ravnini — pa ima modul (udaljenost od ishodišta) i argument (kut). To vodi na trigonometrijski oblik i De Moivreovu formulu.<br><br><strong>Na maturi A razine: operacije s kompleksnim brojevima, konjugat, modul i kompleksna rješenja kvadratne jednadžbe dio su ovoga gradiva.</strong></div>
   </div>
   <div class="slbl">// pregled u 30 sekundi</div>
   <div class="sg">
@@ -1090,28 +1090,28 @@ const _bodyHTML = `<div class="shell">
     <div class="ncvvo-real-item">
       <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Vježba</span>Množenje<span class="ncvvo-live-stat neutral" id="nlive-ud">algebra</span></div>
       <div class="ncvvo-real-q">Izračunaj (4+3i)(2−i)</div>
-      <div class="ncvvo-real-stat">Najčešća greška: <strong>zaborave da je −3i·(−i)·… i² = −1 (predznak)</strong></div>
+      <div class="ncvvo-real-stat">Moguća greška: <strong>zaborave da je −3i·(−i)·… i² = −1 (predznak)</strong></div>
       <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
       <div class="ncvvo-real-ans">8 − 4i + 6i − 3i² = 8 + 2i + 3 = <strong>11 + 2i</strong></div>
     </div>
     <div class="ncvvo-real-item">
       <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Vježba</span>Dijeljenje<span class="ncvvo-live-stat neutral" id="nlive-kru">konjugat</span></div>
       <div class="ncvvo-real-q">Izračunaj (2+3i)/(1−i)</div>
-      <div class="ncvvo-real-stat">Najčešća greška: <strong>ne prošire konjugatom nazivnika</strong></div>
+      <div class="ncvvo-real-stat">Moguća greška: <strong>ne prošire konjugatom nazivnika</strong></div>
       <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
       <div class="ncvvo-real-ans">·(1+i): (2+3i)(1+i)/2 = (−1+5i)/2 = <strong>−0,5 + 2,5i</strong></div>
     </div>
     <div class="ncvvo-real-item">
       <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Vježba</span>Modul i argument<span class="ncvvo-live-stat neutral" id="nlive-tan">trig</span></div>
       <div class="ncvvo-real-q">Odredi modul i argument broja z=−1−i</div>
-      <div class="ncvvo-real-stat">Najčešća greška: <strong>krivi kvadrant pri argumentu</strong></div>
+      <div class="ncvvo-real-stat">Moguća greška: <strong>krivi kvadrant pri argumentu</strong></div>
       <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
       <div class="ncvvo-real-ans">r=√(1+1)=√2; točka (−1,−1) je u 3. kvadrantu → φ=<strong>225°</strong></div>
     </div>
     <div class="ncvvo-real-item">
       <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Vježba</span>De Moivre<span class="ncvvo-live-stat neutral" id="nlive-sj">demoivre</span></div>
       <div class="ncvvo-real-q">Izračunaj (1+i)⁴</div>
-      <div class="ncvvo-real-stat">Najčešća greška: <strong>množe modul s 4 umjesto da ga potenciraju</strong></div>
+      <div class="ncvvo-real-stat">Moguća greška: <strong>množe modul s 4 umjesto da ga potenciraju</strong></div>
       <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
       <div class="ncvvo-real-ans">((1+i)²)² = (2i)² = 4i² = <strong>−4</strong></div>
     </div>

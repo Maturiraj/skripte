@@ -385,9 +385,6 @@ export default function EngP05Conditionals({ onBack, onNext, onPrev, onDiscere, 
   
   // Tip bar visited
   const [tipDone, setTipDone] = useState({});
-  // Paywall modals
-  const [showPaywall, setShowPaywall] = useState(false);
-  const [showDiscereModal, setShowDiscereModal] = useState(false);
 
   // Load/save progress
   useEffect(() => {
@@ -426,10 +423,9 @@ export default function EngP05Conditionals({ onBack, onNext, onPrev, onDiscere, 
   };
 
   const goCheckout = () => {
-    setShowPaywall(false);
-    setShowDiscereModal(false);
-    onNavigate?.('/pro');
+    window.location.assign('/pro');
   };
+  const openDiscere = () => window.location.assign('/discere');
 
   const toggleReveal = (id) => setRevealOpen(p => ({...p, [id]: !p[id]}));
 
@@ -1110,7 +1106,7 @@ export default function EngP05Conditionals({ onBack, onNext, onPrev, onDiscere, 
               <div className="discere-hd"><div className="discere-hd-icon">🎯</div><div className="discere-hd-text">Discere — vježbaj conditionals</div></div>
               <div className="discere-body">
                 <div className="discere-desc">Filter: <b>conditionals</b> → 8–10 zadataka. Griješiš na Second vs Third? Vrati se na decision tree i ponovi sekciju.</div>
-                <button type="button" className="discere-btn" onClick={() => setShowDiscereModal(true)}>Otvori Discere →</button>
+                <button type="button" className="discere-btn" onClick={openDiscere}>Pokreni simulator →</button>
               </div>
             </div>
             <div className="nav-row">
@@ -1242,7 +1238,7 @@ export default function EngP05Conditionals({ onBack, onNext, onPrev, onDiscere, 
               <div className="discere-hd"><div className="discere-hd-icon">🚀</div><div className="discere-hd-text">Spreman si za pravu vježbu</div></div>
               <div className="discere-body">
                 <div className="discere-desc">Završio si Poglavlje 5. Otvori Discere → filter <b>conditionals</b> → 10 zadataka. Poglavlje 6 pokriva: <b>Passive Voice i Reported Speech</b>.</div>
-                <button type="button" className="discere-btn" onClick={() => setShowDiscereModal(true)}>Otvori Discere →</button>
+                <button type="button" className="discere-btn" onClick={openDiscere}>Pokreni simulator →</button>
               </div>
             </div>
 
@@ -1251,19 +1247,19 @@ export default function EngP05Conditionals({ onBack, onNext, onPrev, onDiscere, 
               <div className="pg-ai-hd">
                 <div className="pg-ai-ico">🤖</div>
                 <div style={{flex:1,minWidth:0}}>
-                  <div className="pg-ai-ttl">AI Profesor <span className="pg-ai-badge">PRO · 200 msg/dan</span></div>
+                  <div className="pg-ai-ttl">AI Profesor <span className="pg-ai-badge">PRO · 150 poruka mjesečno</span></div>
                   <div className="pg-ai-sub">Imaš pitanje o gramatici, pisanju eseja ili strategiji ispita? Pitaj me — odgovorim odmah.</div>
                 </div>
               </div>
               <div className="pg-ai-chips">
-                <span className="pg-ai-chip" onClick={() => setShowPaywall(true)}>💬 Kako pisati esej na C1/C2 razini?</span>
-                <span className="pg-ai-chip" onClick={() => setShowPaywall(true)}>💬 Top 5 grešaka na engleskom ispitu</span>
-                <span className="pg-ai-chip" onClick={() => setShowPaywall(true)}>💬 Plan učenja za 3 tjedna do mature</span>
+                <span className="pg-ai-chip" onClick={goCheckout}>💬 Kako pisati esej na C1/C2 razini?</span>
+                <span className="pg-ai-chip" onClick={goCheckout}>💬 Top 5 grešaka na engleskom ispitu</span>
+                <span className="pg-ai-chip" onClick={goCheckout}>💬 Plan učenja za 3 tjedna do mature</span>
               </div>
               <div className="pg-ai-bubble">
                 Conditionals, Passive, Reported Speech, esej struktura — <strong>AI profesor odgovara 24/7</strong><span className="pg-ai-typing"><span></span><span></span><span></span></span>
               </div>
-              <button type="button" className="pg-ai-cta" onClick={() => setShowPaywall(true)}>Otključaj AI profesora →</button>
+              <button type="button" className="pg-ai-cta" onClick={goCheckout}>Otključaj AI profesora →</button>
             </div>
 
             {/* ═══ PREMIUM GATE: DISCERE SIMULATOR ═══ */}
@@ -1271,11 +1267,11 @@ export default function EngP05Conditionals({ onBack, onNext, onPrev, onDiscere, 
               <div className="pg-disc-hd">
                 <div className="pg-disc-ico">🎯</div>
                 <div style={{flex:1,minWidth:0}}>
-                  <div className="pg-disc-ttl">Discere Simulator <span className="pg-disc-badge">STANDARD</span></div>
+                  <div className="pg-disc-ttl">Discere Simulator <span className="pg-disc-badge">BESPLATNO UZ RAČUN</span></div>
                   <div className="pg-disc-sub">Pravi ispit uvjeti — tajmer, bodovi, feedback. Provjeri se na 40+ stvarnih ENJ ispita.</div>
                 </div>
               </div>
-              <button type="button" className="pg-disc-cta" onClick={() => setShowDiscereModal(true)}>Pokreni simulator →</button>
+              <button type="button" className="pg-disc-cta" onClick={openDiscere}>Pokreni simulator →</button>
             </div>
 
             <div className="nav-row">
@@ -1287,53 +1283,6 @@ export default function EngP05Conditionals({ onBack, onNext, onPrev, onDiscere, 
       </main>
       </div>
 
-      {/* ═══ PAYWALL MODAL ═══ */}
-      {showPaywall && (
-        <div className="paywall-overlay" onClick={e => { if(e.target===e.currentTarget) setShowPaywall(false); }}>
-          <div className="paywall-card">
-            <button type="button" className="paywall-close" onClick={() => setShowPaywall(false)}>×</button>
-            <div className="paywall-h">💎 Otključaj <span style={{background:'linear-gradient(135deg,#C9A227,#CF142B)',WebkitBackgroundClip:'text',WebkitTextFillColor:'transparent'}}>Pro</span></div>
-            <div className="paywall-sub">AI profesor pomaže s gramatikom, strukturom eseja i strategijom ispita — personalizirano za tebe.</div>
-            <div className="paywall-tiers">
-              <div className="paywall-tier">
-                <div className="paywall-tier-lbl">Standard</div>
-                <div className="paywall-tier-price">9,99€<span className="per"> /mj</span></div>
-                <div className="paywall-tier-feat">• Svi Discere simulatori<br />• Sva gradiva u skriptama<br />• AI: 30 poruka/dan</div>
-              </div>
-              <div className="paywall-tier popular">
-                <div className="paywall-tier-lbl">Pro</div>
-                <div className="paywall-tier-price">19,99€<span className="per"> /mj</span></div>
-                <div className="paywall-tier-feat">• Sve iz Standard<br />• AI: 200 poruka/dan<br />• AI plan učenja<br />• Prijemni priprema</div>
-              </div>
-            </div>
-            <button type="button" className="paywall-cta-btn" onClick={goCheckout}>Nastavi s Pro →</button>
-            <div className="paywall-note"><strong>7 dana besplatno</strong> · otkaži bilo kada · bez obveze</div>
-          </div>
-        </div>
-      )}
-
-      {/* ═══ DISCERE MODAL ═══ */}
-      {showDiscereModal && (
-        <div className="paywall-overlay" onClick={e => { if(e.target===e.currentTarget) setShowDiscereModal(false); }}>
-          <div className="paywall-card">
-            <button type="button" className="paywall-close" onClick={() => setShowDiscereModal(false)}>×</button>
-            <div className="paywall-h">🎯 Discere — <span style={{background:'linear-gradient(135deg,#4CAF7D,#34D399)',WebkitBackgroundClip:'text',WebkitTextFillColor:'transparent'}}>Simulator</span></div>
-            <div className="paywall-sub">Simuliraj pravi ENJ viša ispit. Dostupno uz Standard plan.</div>
-            <div className="paywall-tiers">
-              <div className="paywall-tier popular">
-                <div className="paywall-tier-lbl">Standard</div>
-                <div className="paywall-tier-price">9,99€<span className="per"> /mj</span></div>
-              </div>
-              <div className="paywall-tier">
-                <div className="paywall-tier-lbl">Pro</div>
-                <div className="paywall-tier-price">19,99€<span className="per"> /mj</span></div>
-              </div>
-            </div>
-            <button type="button" className="paywall-cta-disc" onClick={goCheckout}>Otključaj Discere →</button>
-            <div className="paywall-note"><strong>7 dana besplatno</strong> · otkaži bilo kada</div>
-          </div>
-        </div>
-      )}
     </>
   );
 }

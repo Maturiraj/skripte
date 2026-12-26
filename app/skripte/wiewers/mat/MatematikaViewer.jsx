@@ -215,9 +215,9 @@ function ChapterList({ razina, onOpenChapter, onBack }) {
 
 // ─── Main export ──────────────────────────────────────────────────────────────
 
-export default function MatematikaViewer({ subject, onBack }) {
-  const [selectedRazina, setSelectedRazina] = useState(null)
-  const [selectedChapterId, setSelectedChapterId] = useState(null)
+export default function MatematikaViewer({ subject, onBack, level, chapter }) {
+  const [selectedRazina, setSelectedRazina] = useState(level || null)
+  const [selectedChapterId, setSelectedChapterId] = useState(chapter || null)
 
   const razina = selectedRazina ? RAZINE_DATA[selectedRazina] : null
   const poglavlje = selectedChapterId && razina ? razina.chapters?.[selectedChapterId] : null

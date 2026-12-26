@@ -2038,19 +2038,19 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
   <div class="pg-ai-hd">
     <div class="pg-ai-ico">🤖</div>
     <div style="flex:1;min-width:0">
-      <div class="pg-ai-ttl">AI Profesor <span class="pg-ai-badge">PRO · 200 msg/dan</span></div>
+      <div class="pg-ai-ttl">AI Profesor <span class="pg-ai-badge">PRO · 150 poruka mjesečno</span></div>
       <div class="pg-ai-sub">Zaglavio si na eksp. i log. funkciji? Pitaj me što god — objašnjenje po koracima, prilagođeno tebi.</div>
     </div>
   </div>
   <div class="pg-ai-chips">
-    <span class="pg-ai-chip" onclick="openPaywall('ai')">💭 Kako rješiti 2ˣ=8?</span>
-    <span class="pg-ai-chip" onclick="openPaywall('ai')">💭 Pravila logaritama?</span>
-    <span class="pg-ai-chip" onclick="openPaywall('ai')">💭 Promjena baze?</span>
+    <span class="pg-ai-chip" onclick="window.parent.postMessage({type:'maturiraj:navigateUrl',url:'/pro'},'*')">💭 Kako rješiti 2ˣ=8?</span>
+    <span class="pg-ai-chip" onclick="window.parent.postMessage({type:'maturiraj:navigateUrl',url:'/pro'},'*')">💭 Pravila logaritama?</span>
+    <span class="pg-ai-chip" onclick="window.parent.postMessage({type:'maturiraj:navigateUrl',url:'/pro'},'*')">💭 Promjena baze?</span>
   </div>
   <div class="pg-ai-bubble">
     Eksponencijalne i logaritamske funkcije — <strong>svojstva, jednadžbe, primjene</strong>, rastavim ti korak po korak<span class="pg-ai-typing"><span></span><span></span><span></span></span>
   </div>
-  <button class="pg-ai-cta" onclick="openPaywall('ai')">Otključaj AI profesora →</button>
+  <button class="pg-ai-cta" onclick="window.parent.postMessage({type:'maturiraj:navigateUrl',url:'/pro'},'*')">Otključaj AI profesora →</button>
 </div>
 
 
@@ -2342,7 +2342,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
   <div class="pg-disc-hd">
     <div class="pg-disc-ico">🎯</div>
     <div style="flex:1;min-width:0">
-      <div class="pg-disc-ttl">Discere Simulator <span class="pg-disc-badge">STANDARD</span></div>
+      <div class="pg-disc-ttl">Discere Simulator <span class="pg-disc-badge">BESPLATNO UZ RAČUN</span></div>
       <div class="pg-disc-sub">Vježbaj uz mjerenje vremena i provjeru bodova. Vjeruj svojoj pripremi pod pritiskom.</div>
     </div>
   </div>
@@ -2362,9 +2362,9 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
   <div class="pg-disc-stats">
     <div class="pg-disc-stat"><span class="pg-disc-stat-n">A i B</span><span class="pg-disc-stat-l">razine ispita</span></div>
     <div class="pg-disc-stat"><span class="pg-disc-stat-n">100%</span><span class="pg-disc-stat-l">feedback</span></div>
-    <div class="pg-disc-stat"><span class="pg-disc-stat-n">9,99€</span><span class="pg-disc-stat-l">/mjesec</span></div>
+    <div class="pg-disc-stat"><span class="pg-disc-stat-n">Besplatno</span><span class="pg-disc-stat-l">uz račun</span></div>
   </div>
-  <button class="pg-disc-cta" onclick="openDiscereModal()">Pokreni simulator →</button>
+  <button class="pg-disc-cta" onclick="window.parent.postMessage({type:'maturiraj:navigateUrl',url:'/discere'},'*')">Pokreni simulator →</button>
 </div>
 
 
@@ -2867,7 +2867,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
     <div class="pg-plan-day f">P</div><div class="pg-plan-day f">U</div><div class="pg-plan-day f">S</div><div class="pg-plan-day f">Č</div><div class="pg-plan-day f">P</div><div class="pg-plan-day">S</div><div class="pg-plan-day">N</div>
     <div class="pg-plan-day">P</div><div class="pg-plan-day">U</div><div class="pg-plan-day">S</div><div class="pg-plan-day">Č</div><div class="pg-plan-day">P</div><div class="pg-plan-day">S</div><div class="pg-plan-day">N</div>
   </div>
-  <button class="pg-plan-cta" onclick="openPaywall('plan')">🎯 Kreiraj moj plan →</button>
+  <button class="pg-plan-cta" onclick="window.parent.postMessage({type:'maturiraj:navigateUrl',url:'/pro'},'*')">🎯 Kreiraj moj plan →</button>
 </div>
 
   <div class="cp-msg-hint" id="cp-msg-hint">Označi sve što znaš. Kad budu svi — dobivaš Master achievement.</div>
@@ -5373,61 +5373,17 @@ function matchReset() {
 /* ═══ PREMIUM GATES JS (bulk-injected) ═══ */
 window.__pwTier = 'pro';
 window.__pwChapter = 'P10';
-function openPaywall(feature) {
-  const sub = document.getElementById('pw-sub');
-  if (sub) {
-    const msgs = {
-      'ai': 'AI profesor objašnjava svaki korak, rješava tvoje zadatke i prilagođava se tvom ritmu.',
-      'test': 'Generiraj personalizirani test iz ovog poglavlja s AI-om. 10 pitanja po tvojim slabostima, full feedback.',
-      'plan': 'AI kreira plan učenja baš za tebe — po slabostima iz vježbanja i rokovima.',
-      'default': 'Pristupi AI profesoru, generatorima testova i personaliziranom planu učenja.'
-    };
-    sub.textContent = msgs[feature] || msgs['default'];
-  }
-  const m = document.getElementById('paywall-modal');
-  if (m) m.classList.add('show');
-  window._pwEvents = window._pwEvents || [];
-  window._pwEvents.push({type: 'open', feature: feature || 'default', chapter: window.__pwChapter, ts: Date.now()});
-  try {
-    const ls = lsLoad();
-    ls.pwImpressions = (ls.pwImpressions || 0) + 1;
-    lsSave(ls);
-  } catch(e) {}
-}
+
 function closePaywall() {
   const m = document.getElementById('paywall-modal');
   if (m) m.classList.remove('show');
 }
-function selectTier(t) {
-  window.__pwTier = t;
-  document.querySelectorAll('.paywall-tier').forEach(el => {
-    if (el.textContent.toLowerCase().includes(t)) el.classList.add('pro');
-    else el.classList.remove('pro');
-  });
-  const n = document.getElementById('pw-tier-name');
-  if (n) n.textContent = t === 'pro' ? 'Pro' : 'Standard';
-}
-function goCheckout() {
-  window._pwEvents = window._pwEvents || [];
-  window._pwEvents.push({type: 'checkout_click', tier: window.__pwTier, chapter: window.__pwChapter, ts: Date.now()});
-  try {
-    const ls = lsLoad();
-    ls.pwCheckoutClicks = (ls.pwCheckoutClicks || 0) + 1;
-    lsSave(ls);
-  } catch(e) {}
-  closePaywall();
-  if (window.parent && window.parent !== window) {
-    window.parent.postMessage({type: 'maturiraj:navigateUrl', url: '/pro'}, '*');
-  }
-}
+
+
 document.addEventListener('keydown', (e) => {
   if (e.key === 'Escape') closePaywall();
 });
 
-function openDiscereModal() {
-  const m = document.getElementById('discere-modal');
-  if (m) m.classList.add('show');
-}
 
 function closeDiscereModal() {
   const m = document.getElementById('discere-modal');
@@ -5441,41 +5397,8 @@ function closeDiscereModal() {
 
 
 <!-- ═══ PAYWALL MODAL ═══ -->
-<div class="paywall-modal" id="paywall-modal" onclick="if(event.target===this)closePaywall()" role="dialog" aria-modal="true" aria-labelledby="pw-h">
-  <div class="paywall-card">
-    <button class="paywall-close" onclick="closePaywall()" aria-label="Zatvori">×</button>
-    <div class="paywall-h" id="pw-h">💎 Otključaj <span style="background:linear-gradient(135deg,#F59E0B,#F472B6);-webkit-background-clip:text;-webkit-text-fill-color:transparent">Pro</span></div>
-    <div class="paywall-sub" id="pw-sub">Pristupi AI profesoru, generatorima testova i personaliziranom planu učenja. Otkazivanje bilo kad.</div>
-    <div class="paywall-tiers">
-      <div class="paywall-tier" onclick="selectTier('standard')">
-        <div class="paywall-tier-lbl">Standard</div>
-        <div class="paywall-tier-name">Za samostalno učenje</div>
-        <div class="paywall-tier-price">9,99€<span class="per"> /mj</span></div>
-        <div class="paywall-tier-feat">• Svi Discere simulatori<br>• Sva gradiva u skriptama<br>• AI profesor: 30 poruka/dan</div>
-      </div>
-      <div class="paywall-tier pro" onclick="selectTier('pro')">
-        <div class="paywall-tier-lbl">Pro</div>
-        <div class="paywall-tier-name">Za maksimalan uspjeh</div>
-        <div class="paywall-tier-price">19,99€<span class="per"> /mj</span></div>
-        <div class="paywall-tier-feat">• Sve iz Standard<br>• AI: 200 poruka/dan<br>• Prijemni priprema<br>• AI plan učenja</div>
-      </div>
-    </div>
-    <button class="paywall-cta" onclick="goCheckout()">Nastavi s <span id="pw-tier-name">Pro</span> →</button>
-    <div class="paywall-note"><strong>7 dana besplatno</strong> · otkaži bilo kada · bez obveze</div>
-  </div>
-</div>
-<div class="paywall-modal" id="discere-modal" onclick="if(event.target===this)closeDiscereModal()" role="dialog" aria-modal="true">
-  <div class="paywall-card">
-    <button class="paywall-close" onclick="closeDiscereModal()">×</button>
-    <div class="paywall-h">🎯 Discere — <span style="background:linear-gradient(135deg,#34D399,#10B981);-webkit-background-clip:text;-webkit-text-fill-color:transparent">Simulator</span></div>
-    <div class="paywall-sub">Simuliraj pravi MAT B ispit. Dostupno uz Standard plan.</div>
-    <div class="paywall-tiers">
-      <div class="paywall-tier pro"><div class="paywall-tier-lbl">Standard</div><div class="paywall-tier-price">9,99€<span class="per"> /mj</span></div></div>
-      <div class="paywall-tier"><div class="paywall-tier-lbl">Pro</div><div class="paywall-tier-price">19,99€<span class="per"> /mj</span></div></div>
-    </div>
-    <button class="paywall-cta" style="background:linear-gradient(135deg,#34D399,#10B981)" onclick="goCheckout()">Otključaj Discere →</button>
-  </div>
-</div>
+
+
 </body>`;
 
 export const P10_META = {

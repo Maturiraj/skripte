@@ -3545,11 +3545,11 @@ const CP_ITEMS=[
 ];
 
 const DIAG0_Q=[
-  {q:'Koja znanstvena disciplina proučava funkciju glasova u jeziku (kako razlikuju značenje)?',o:['Fonetika','Fonologija','Morfologija','Sintaksa'],t:1},
-  {q:'Koliko fonema ima hrvatski standardni jezik?',o:['25','27','30','32'],t:2},
-  {q:'Koja skupina sadržava samo hrvatska abecedna slova zapisana dvama znakovima?',o:['st, sv, kr','nj, lj, dž','br, dr, tr','ck, pn, nk'],t:1},
-  {q:'Minimalni par "pas" — "bas" razlikuju koji fonemi?',o:['/a/ i /e/','/p/ i /b/','/s/ i /z/','/p/ i /s/'],t:1},
-  {q:'Kako se u zapisu označava fonem (apstraktna jedinica)?',o:['Uglate zagrade [p]','Kose crte /p/','Šiljaste zagrade <p>','Obične zagrade (p)'],t:1}
+  {q:'Koja znanstvena disciplina proučava funkciju glasova u jeziku (kako razlikuju značenje)?',o:['Fonetika','Fonologija','Morfologija','Sintaksa'],t:1,e:'Fonologija proučava kako glasovne razlike služe razlikovanju značenja riječi. Fonetika istražuje kako glasove izgovaramo, čujemo i opisujemo.'},
+  {q:'Koliko fonema ima hrvatski standardni jezik prema osnovnome prikazu u ovom poglavlju?',o:['25','27','30','32'],t:2,e:'U osnovnome prikazu hrvatskoga glasovnog sustava pet samoglasničkih i dvadeset pet suglasničkih fonema daju ukupno trideset. Foneme utvrđujemo prema njihovoj razlikovnoj ulozi.'},
+  {q:'Koja skupina sadržava samo hrvatska abecedna slova zapisana dvama znakovima?',o:['st, sv, kr','nj, lj, dž','br, dr, tr','ck, pn, nk'],t:1,e:'Nj, lj i dž tri su zasebna slova hrvatske abecede. Svako se piše dvama znakovima. U riječi njuška znakovi n i j zajedno bilježe jedan fonem.'},
+  {q:'Koji se fonemi razlikuju u minimalnome paru drag – trag?',o:['/a/ i /e/','/d/ i /t/','/r/ i /l/','/g/ i /k/'],t:1,e:'Riječi drag i trag razlikuju se samo početnim fonemom. Zamjena /d/ fonemom /t/ mijenja značenje riječi i zato taj par pokazuje da su to dva različita fonema.'},
+  {q:'Kako se u zapisu označava fonem (apstraktna jedinica)?',o:['Uglate zagrade [p]','Kose crte /p/','Šiljaste zagrade <p>','Obične zagrade (p)'],t:1,e:'Kose crte označuju apstraktnu razlikovnu jedinicu, primjerice /p/. Uglate zagrade služe zapisu konkretnoga izgovora, primjerice [p].'}
 ];
 const TAB_NAMES=['Teorija','Glasovi','Glasovne promjene','Slog i naglasak','Pojmovnik','Scanner','Kviz','Referentna tablica'];
 function sw(n){
@@ -4542,18 +4542,42 @@ function d0Show(){
   const cnt=document.getElementById('d0correct');
   if(cnt)cnt.textContent=\`\${d0score} točno\`;
   const text=document.getElementById('d0text');
-  if(text)text.textContent=q.q;
+  if(text){
+    text.textContent=q.q;
+    text.tabIndex=-1;
+    text.focus();
+  }
   const opts=document.getElementById('d0opts');
   if(!opts)return;
-  opts.innerHTML='';
+  opts.replaceChildren();
   q.o.forEach((o,i)=>{
     const btn=document.createElement('button');
+    btn.type='button';
     btn.className='diag-opt';btn.textContent=o;
     btn.onclick=()=>{
-      opts.querySelectorAll('.diag-opt').forEach(b=>b.onclick=null);
-      if(i===q.t){btn.classList.add('correct');d0score++;}
-      else{btn.classList.add('wrong');opts.querySelectorAll('.diag-opt')[q.t].classList.add('correct');}
-      setTimeout(()=>{d0idx++;d0Show();},900);
+      if(btn.disabled)return;
+      const choices=opts.querySelectorAll('.diag-opt');
+      choices.forEach(choice=>choice.disabled=true);
+      choices[q.t].classList.add('correct');
+      if(i===q.t)d0score++;
+      else btn.classList.add('wrong');
+      if(cnt)cnt.textContent=\`\${d0score} točno\`;
+
+      const feedback=document.createElement('p');
+      feedback.setAttribute('role','status');
+      feedback.textContent=(i===q.t?'Točno! ':'Točan odgovor je „'+q.o[q.t]+'”. ')+q.e;
+      const next=document.createElement('button');
+      next.type='button';
+      next.className='nb-btn primary';
+      next.textContent=d0idx+1===DIAG0_Q.length?'Prikaži rezultat':'Sljedeće pitanje';
+      next.onclick=()=>{
+        if(next.disabled)return;
+        next.disabled=true;
+        d0idx++;
+        d0Show();
+      };
+      opts.append(feedback,next);
+      next.focus({preventScroll:true});
     };
     opts.appendChild(btn);
   });
@@ -4572,7 +4596,10 @@ function diag0End(){
     msg='<strong>Kreni od osnova.</strong> Preporučujem: Teorija (Tab 0) + Glasovi (Tab 1). 30 fonema, 7 glasovnih promjena i 4 naglaska su ključni — sigurno ih nauči napamet.';
     btnTxt='📖 Teorija →'; btnTab=0;
   }
-  document.getElementById('d0rtitle').textContent=\`\${d0score} / \${DIAG0_Q.length} — \${pct}%\`;
+  const title=document.getElementById('d0rtitle');
+  title.textContent=\`\${d0score} / \${DIAG0_Q.length} — \${pct}%\`;
+  title.tabIndex=-1;
+  title.focus();
   document.getElementById('d0rdesc').innerHTML=msg;
   const btn=document.getElementById('d0rbtn');
   if(btn){btn.textContent=btnTxt;btn.onclick=()=>sw(btnTab);}

@@ -3109,11 +3109,11 @@ const CP_ITEMS=[
 ];
 
 const DIAG0_Q=[
-  {q:'Koja figura je „More plače, nebo šuti"?',o:['Metafora','Personifikacija','Usporedba','Epitet'],t:1},
-  {q:'Koja figura je „Sve znam — i ništa ne razumijem"?',o:['Oksimoron','Paradoks','Antiteza','Hiperbola'],t:1},
-  {q:'Koja je razlika između aliteracije i asonance?',o:['Aliteracija je samoglasnik, asonanca suglasnik','Aliteracija je suglasnik, asonanca samoglasnik','Iste su','Obje su tipovi rime'],t:1},
-  {q:'„Što više učim, sve manje znam.” — koja figura?',o:['Hiperbola','Metafora','Paradoks','Ironija'],t:2},
-  {q:'Koja se figura javlja na POČETKU uzastopnih stihova?',o:['Epifora','Anafora','Simploka','Gradacija'],t:1}
+  {q:'Koja figura je „More plače, nebo šuti"?',o:['Metafora','Personifikacija','Usporedba','Epitet'],t:1,e:'Plač i šutnja ovdje su ljudske radnje pripisane moru i nebu. Personifikacija je precizniji naziv za taj postupak jer prepoznaješ upravo prijenos ljudskih osobina na neživo.'},
+  {q:'Koja figura je „Sve znam — i ništa ne razumijem"?',o:['Oksimoron','Paradoks','Antiteza','Hiperbola'],t:1,e:'Iskaz zvuči proturječno, ali dobiva smisao ako znati shvatiš kao poznavati činjenice, a razumjeti kao shvatiti njihovo značenje. Upravo taj obrat čini ga paradoksom.'},
+  {q:'Koja je razlika između aliteracije i asonance?',o:['Aliteracija ponavlja samoglasnike, asonanca suglasnike','Aliteracija ponavlja početne suglasnike, asonanca samoglasnike','Iste su','Obje su tipovi rime'],t:1,e:'U primjeru „pod prozorom” ponavlja se početni suglasnik p, pa je to aliteracija. U izrazu „oko lomnog mora” ističe se ponovljeni samoglasnik o, pa je to asonanca.'},
+  {q:'„Što više učim, sve manje znam.” — koja figura?',o:['Hiperbola','Metafora','Paradoks','Ironija'],t:2,e:'Učenjem doista stječemo znanje, a ujedno otkrivamo koliko toga još ne znamo. Na tome prividnome proturječju počiva paradoks.'},
+  {q:'Kako se zove ponavljanje iste riječi ili izraza na početku uzastopnih stihova?',o:['Epifora','Anafora','Simploka','Gradacija'],t:1,e:'Kad susjedni stihovi počinju istom riječju ili izrazom, riječ je o anafori. Pri prepoznavanju usporedi početke stihova. Ponavljanje na njihovim završetcima naziva se epifora.'}
 ];
 const TAB_NAMES=['Teorija','Tropi','Figure riječi','Figure rečenice','Figure zvuka','Scanner+Drill','Kviz','Cheat sheet'];
 function sw(n){

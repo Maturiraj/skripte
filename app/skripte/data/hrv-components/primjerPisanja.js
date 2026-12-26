@@ -1,3 +1,4 @@
+import { novele } from './matosCitanje'
 import primjeri from './primjeriPisanja.json'
 
 const encode = value => value.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;')
@@ -18,6 +19,9 @@ export function primjerPisanja(naziv) {
     <strong style="font-size:18px;color:var(--gold)">${encode(title)}</strong>
     <p class="prose">${uputa}</p>
     ${otkrij(kind === 'Esej' ? 'Prizori za čitanje' : 'Pročitaj polazni tekst', tekst(prompt))}
+    ${naziv === 'Matos' ? `<nav aria-label="Cjelovite novele na portalu Književnost.hr" style="display:grid;gap:8px">
+      ${novele.map(n => `<a href="${n.url}" target="_blank" rel="noopener noreferrer" style="color:var(--gold);text-decoration:underline">${encode(n.naslov)} · cijela novela ↗</a>`).join('')}
+    </nav>` : ''}
     ${otkrij(kind + ' · ' + size + ' riječi', tekst(paragraphs))}
     <strong>Provjeri svoj tekst</strong>
     ${checks.map(([q,a]) => otkrij(q, tekst([a]))).join('')}

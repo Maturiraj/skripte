@@ -130,6 +130,30 @@ Zamjenicu možeš ispustiti kad je objekt: The book (<b>that</b>) I bought is gr
   ),
 })
 
+const rijeciZaKnjiznicu = [
+  ['A', 'across'], ['B', 'access'], ['C', 'although'], ['D', 'borrow'], ['E', 'chance'], ['F', 'despite'],
+  ['G', 'instead'], ['H', 'lends'], ['I', 'lend'], ['J', 'notice'], ['K', 'rather'], ['L', 'unless'], ['M', 'waiting'],
+]
+
+export const V_PONUDENE_RIJECI = vjezba({
+  naslov: 'Dopunjavanje ponuđenim riječima — skupina 5',
+  uputa: 'Za svaku od osam praznina odaberi slovo A–M. Pet riječi je viška.',
+  tekst: `<p>Not everyone has <b>(1)</b> to the tools they need for small repairs. That is why a community centre has opened a library that <b>(2)</b> equipment rather than books. Residents can <b>(3)</b> a drill or a sewing machine from the centre for up to a week. <b>(4)</b> paying for tools they might use only once, they pay a small annual fee.</p>
+<p>The centre also offers workshops <b>(5)</b> many users already know how to do basic repairs. Classes give new members a <b>(6)</b> to learn safely. Organisers have put up posters <b>(7)</b> the neighbourhood to reach more people. Members can reserve a tool online <b>(8)</b> it is already booked for the dates they need.</p>`,
+  ponudeno: rijeciZaKnjiznicu,
+  opcije: rijeciZaKnjiznicu.map(([slovo]) => slovo),
+  stavke: S(
+    ['Praznina 1:', 'B', 'Have access to je ustaljeni izraz za imati pristup.'],
+    ['Praznina 2:', 'H', 'Library je u jednini, a lends znači posuđuje drugima.'],
+    ['Praznina 3:', 'D', 'Stanovnici uzimaju opremu na posudbu, pa treba borrow.'],
+    ['Praznina 4:', 'G', 'Instead of paying znači umjesto da plate.'],
+    ['Praznina 5:', 'C', 'Although uvodi punu rečenicu s kontrastom.'],
+    ['Praznina 6:', 'E', 'A chance to learn znači prilika za učenje.'],
+    ['Praznina 7:', 'A', 'Across the neighbourhood znači diljem susjedstva.'],
+    ['Praznina 8:', 'L', 'Unless znači osim ako i uvodi uvjet za rezervaciju.'],
+  ),
+})
+
 // ─── Niža razina ─────────────────────────────────────────────────────────────
 export const N_ISPITNI_FORMAT = `<div class="sec-label">// vježbe u formatu ispita</div>
 <p class="prose">Čitanje na osnovnoj razini ima 6 skupina po 5 zadataka. Ovdje vježbaš tri tipa kojih nema u ostatku poglavlja: povezivanje, umetanje dijelova rečenica i dopunjavanje ponuđenim riječima.</p>` + vjezba({

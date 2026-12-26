@@ -671,7 +671,7 @@ const _bodyHTML = `<div class="shell">
   <div class="sb-lbl">// Kalkulus</div>
   <button class="sb-item" onclick="navigateChapter('p16')" style="background:transparent;border:none;cursor:pointer;text-align:left;width:100%"><span class="sb-dot"></span>16 · Granice</button>
   <button class="sb-item" onclick="navigateChapter('p17')" style="background:transparent;border:none;cursor:pointer;text-align:left;width:100%"><span class="sb-dot"></span>17 · Derivacije</button>
-  <button class="sb-item" onclick="navigateChapter('p18')" style="background:transparent;border:none;cursor:pointer;text-align:left;width:100%"><span class="sb-dot"></span>18 · Integrali</button>
+  <button class="sb-item" onclick="navigateChapter('p18')" style="background:transparent;border:none;cursor:pointer;text-align:left;width:100%"><span class="sb-dot"></span>18 · Integrali (dodatno)</button>
   <button class="sb-item" onclick="navigateChapter('p19')" style="background:transparent;border:none;cursor:pointer;text-align:left;width:100%"><span class="sb-dot"></span>19 · Složeni maturalni zadaci</button>
   <button class="sb-item" onclick="navigateChapter('p20')" style="background:transparent;border:none;cursor:pointer;text-align:left;width:100%"><span class="sb-dot"></span>20 · Završna sistematizacija</button>
   <div class="sb-lbl">// Bonus</div>
@@ -756,8 +756,8 @@ const _bodyHTML = `<div class="shell">
     <div style="font-size:12px;color:var(--t2);line-height:1.8;font-family:var(--mono)">12 tvrdnji — Točno ili Netočno? Brz refleks, odmah feedback s objašnjenjem. Pogodan za zagrijavanje.</div>
   </div>
   <div style="background:var(--card);border:1px solid var(--bdm);border-radius:var(--r3);padding:16px">
-    <div style="font-family:var(--mono);font-size:9px;color:var(--cyan);font-weight:700;letter-spacing:1px;text-transform:uppercase;margin-bottom:10px">📊 NCVVO Live Stat</div>
-    <div style="font-size:12px;color:var(--t2);line-height:1.8;font-family:var(--mono)">4 stvarna zadatka s ispita. Dok rješavaš quiz, live statistika pokazuje koliko % odgovaraš točno po temi.</div>
+    <div style="font-family:var(--mono);font-size:9px;color:var(--cyan);font-weight:700;letter-spacing:1px;text-transform:uppercase;margin-bottom:10px">📊 Pregled točnosti</div>
+    <div style="font-size:12px;color:var(--t2);line-height:1.8;font-family:var(--mono)">Usporedi uspješnost po temama nakon rješavanja kviza.</div>
   </div>
   <div style="background:var(--card);border:1px solid var(--bdm);border-radius:var(--r3);padding:16px">
     <div style="font-family:var(--mono);font-size:9px;color:var(--amber);font-weight:700;letter-spacing:1px;text-transform:uppercase;margin-bottom:10px">📝 Quiz — 12 pitanja</div>
@@ -780,7 +780,7 @@ const _bodyHTML = `<div class="shell">
   <div style="background:var(--card);border:1px solid var(--bd-a);border-radius:var(--r3);padding:16px;text-align:center">
     <div style="font-size:26px;margin-bottom:8px">⏱</div>
     <div style="font-size:12px;font-weight:700;color:var(--amber);margin-bottom:6px">Ispitni</div>
-    <div style="font-size:11px;color:var(--t2);font-family:var(--mono);line-height:1.6">90 sek po pitanju. Kao NCVVO. Za pripremu ispitnog pritiska.</div>
+    <div style="font-size:11px;color:var(--t2);font-family:var(--mono);line-height:1.6">U ovoj vježbi imaš 90 sekundi po pitanju. Na ispitu vrijeme raspoređuješ samostalno.</div>
   </div>
   <div style="background:var(--card);border:1px solid var(--bd-r);border-radius:var(--r3);padding:16px;text-align:center">
     <div style="font-size:26px;margin-bottom:8px">⚡</div>
@@ -790,21 +790,21 @@ const _bodyHTML = `<div class="shell">
 </div>
 
 <!-- NAPREDAK I ADAPTIVNI SUSTAV -->
-<div class="slbl" style="margin-top:28px">// minimalni paket za prolaz (~50 bodova = dovoljan)</div>
+<div class="slbl" style="margin-top:28px">// provjera predznanja</div>
 <div class="box-warn" style="margin-bottom:12px">
   <span class="bw-ico">🎯</span>
   <div class="bw-body">
-    <div class="bw-title">5 TEMA KOJE NOSE ~50% BODOVA NA A RAZINI</div>
-    <div class="bw-txt">Ne moraš naučiti sve — ovih 5 tema pokriva ~50 bodova. Ako ih savladaš, već si na prolasku. Sve ostalo je bonus koji diže ocjenu na 3, 4 ili 5.</div>
+    <div class="bw-title">Pet polazišta za ponavljanje</div>
+    <div class="bw-txt">Na višoj razini možeš ostvariti 60 bodova. Katalog navodi udjele područja, a pojedinačnim poglavljima skripte ne dodjeljuje fiksne bodove. Najprije riješi po jedan zadatak iz svake od ovih tema. Zatim provjeri i ostala područja prema planu u P00B.</div>
   </div>
 </div>
 <div class="con" style="margin-bottom:22px">
-  <div class="cr"><div class="ck b">📐 P04 Jednadžbe i nejednadžbe</div><div class="cv">Kvadratna formula x=(−b±√D)/2a, |x|, sustavi. ~12 bodova. <strong>Temelj za sve ostale teme</strong> — bez ovoga nema ničega.</div></div>
-  <div class="cr"><div class="ck c">📈 P08 Eksponencijalne i log jednadžbe</div><div class="cv">aˣ=b → x=log_a(b), pravila log. ~10 bodova. Često u C-tipu. Kalkulator ne vrijedi za e i ln!</div></div>
-  <div class="cr"><div class="ck i">🔺 P09 Trigonometrija — egzaktne vrijednosti</div><div class="cv">sin/cos/tan za 30°,45°,60°. Jednadžbe sin(x)=a. ~10 bodova. <strong>Bez kalkulatora</strong> — nauči tablicu!</div></div>
-  <div class="cr"><div class="ck a">f′ P17 Derivacije — pravila i ekstremi</div><div class="cv">Potencija, lanac, tangenta, min/max. ~10 bodova. Tablica predznaka f′ = ključni algoritam.</div></div>
-  <div class="cr"><div class="ck v">∫ P18 Integrali — neodređeni i određeni</div><div class="cv">Tablica integrala, Newton-Leibniz, površina. ~10 bodova. Zamka: zaboraviti +C ili krivo odrediti granice.</div></div>
-  <div class="cr"><div class="ck r">⚠ Realna statistika NCVVO</div><div class="cv">Svake godine ~30% maturanata A razine ne savlada ni ovu osnovu. Savladaš li ovih 5 tema → već si bolji od trećine pristupnika! Ostatak je strategija i praksa.</div></div>
+  <div class="cr"><div class="ck b">P04 Jednadžbe i nejednadžbe</div><div class="cv">Odredi uvjete i provjeri svako rješenje u početnoj jednadžbi.</div></div>
+  <div class="cr"><div class="ck c">P08 Eksponencijalna i logaritamska funkcija</div><div class="cv">Ako je a &gt; 0, a ≠ 1 i b &gt; 0, iz aˣ = b slijedi x = logₐ b. Provjeri rezultat potenciranjem.</div></div>
+  <div class="cr"><div class="ck i">P09 Trigonometrija</div><div class="cv">Usporedi sin 30° i sin 150°. Oba iznose 1/2 jer su kutovi suplementarni.</div></div>
+  <div class="cr"><div class="ck a">P17 Derivacije</div><div class="cv">Pronađi nultočke derivacije pa provjeri promjenu predznaka. Za f(x) = x³ vrijedi f′(0) = 0, ali u nuli nema ekstrema.</div></div>
+  <div class="cr"><div class="ck v">P21 Vjerojatnost</div><div class="cv">Pri izvlačenju bez vraćanja ažuriraj broj predmeta prije drugog izvlačenja.</div></div>
+  <div class="cr"><div class="ck r">Kako odabrati iduću vježbu</div><div class="cv">Za svaku pogrešku zapiši prvi neispravan korak. Pokušaj riješiti drugi zadatak iste vrste bez uvida u rješenje.</div></div>
 </div>
 
 <div class="slbl">// napredak i pametni sustav</div>

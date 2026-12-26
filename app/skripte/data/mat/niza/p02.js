@@ -1679,7 +1679,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
     <h1 class="ch-title"><span class="acc">Razlomci</span> i postoci</h1>
   </div>
   <div class="topbar-R">
-    <span class="pill pts">2-4 BODA</span>
+    <span class="pill pts">Postotci</span>
     <span class="pill time">~35 MIN</span>
     <span class="pill prio">★★★ · TEMELJ</span>
   </div>
@@ -1690,7 +1690,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
     <h2 class="welcome-h">🧮 Razlomci i postoci — temelj financijske matematike</h2>
     <button class="welcome-x" onclick="closeWelcome()" aria-label="Zatvori">✕</button>
   </div>
-  <p class="welcome-t">Temelj svega — <strong>ℕ, ℤ, ℚ, ℝ, intervali, apsolutna vrijednost, ∩, ∪</strong>. Bez ovih pojmova ne čitaš zadatke. Uz ovo poglavlje dobivaš <strong>Interval Explorer 2.0</strong> s brojevnim pravcem, 12 Challenge taskova, Venn dijagrame, kalkulator intervala i 9 SR primjera od hijerarhije skupova do apsolutnih nejednadžbi.</p>
+  <p class="welcome-t">Koji dio cijene ostaje nakon sniženja od 25 %? Pretvori postotak u razlomak pa odredi novu cijenu.</p>
 </div>
 
 <div class="restore" id="restore">
@@ -1726,7 +1726,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
     <span class="hero-prio">★★★</span>
   </div>
   <h2 class="hero-h"><span class="acc">Razlomci</span> i <span class="acc2">postoci</span></h2>
-  <p class="hero-sub">Matematički <strong>rječnik mature</strong> — ℕ, ℤ, ℚ, ℝ, intervali, apsolutna vrijednost, operacije sa skupovima. <strong>Bez ovoga ne čitaš ni zadatak</strong>. 2–4 boda svake mature, ali koristiš ga u <em>svakom</em> drugom poglavlju.</p>
+  <p class="hero-sub">Četvrtina od 80 € iznosi 20 €. Nakon sniženja plaćaš tri četvrtine početne cijene, odnosno 60 €.</p>
   
   <div class="hero-chips">
     <span class="hero-chip"><span class="ci">📐</span> ℕ ⊂ ℤ ⊂ ℚ ⊂ ℝ</span>
@@ -1742,7 +1742,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
         <circle id="hero-ring" cx="24" cy="24" r="20" fill="none" stroke="#F59E0B" stroke-width="3" stroke-dasharray="125.6" stroke-dashoffset="125.6" stroke-linecap="round"/>
       </svg>
     </div>
-    <div class="hero-pts-lbl"><strong id="hero-pts-counter">0</strong> / 4 bodova<br><span style="color:var(--amber);font-size:10px">ovog poglavlja na maturi</span></div>
+    <div class="hero-pts-lbl"><strong id="hero-pts-counter">0</strong> / 4 boda<br><span style="color:var(--amber);font-size:10px">ovog poglavlja na maturi</span></div>
   </div>
   
   <div class="ach-wrap" id="ach-wrap">
@@ -2221,7 +2221,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
     <div class="pg-disc-ico">🎯</div>
     <div style="flex:1;min-width:0">
       <div class="pg-disc-ttl">Discere Simulator <span class="pg-disc-badge">STANDARD</span></div>
-      <div class="pg-disc-sub">Pravi ispit uvjeti — tajmer, bodovi, feedback. Vjeruj svojoj pripremi pod pritiskom.</div>
+      <div class="pg-disc-sub">Vježbaj uz mjerenje vremena i provjeru bodova. Vjeruj svojoj pripremi pod pritiskom.</div>
     </div>
   </div>
   <div class="pg-disc-split">
@@ -2238,7 +2238,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
     </div>
   </div>
   <div class="pg-disc-stats">
-    <div class="pg-disc-stat"><span class="pg-disc-stat-n">70+</span><span class="pg-disc-stat-l">ispita MAT A+B</span></div>
+    <div class="pg-disc-stat"><span class="pg-disc-stat-n">A i B</span><span class="pg-disc-stat-l">razine ispita</span></div>
     <div class="pg-disc-stat"><span class="pg-disc-stat-n">100%</span><span class="pg-disc-stat-l">feedback</span></div>
     <div class="pg-disc-stat"><span class="pg-disc-stat-n">9,99€</span><span class="pg-disc-stat-l">/mjesec</span></div>
   </div>
@@ -2250,7 +2250,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 <!-- SEKCIJA 10: NCVVO ZADACI -->
 <div class="sec-head">
   <span class="sec-badge">10 / 12</span>
-  <h3 class="sec-h">📝 NCVVO stvarni zadaci iz mature</h3>
+  <h3 class="sec-h">📝 Zadatci za vježbu</h3>
 </div>
 <div class="sec-body">
   <p>Autentični zadaci iz MAT B mature — razlomci, postoci, kamate, popusti, PDV.</p>
@@ -2259,7 +2259,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
     <div class="ncvvo-item">
       <div class="ncvvo-no">1</div>
       <div class="ncvvo-content">
-        <div style="font-family:var(--mono);font-size:9px;color:var(--amber);font-weight:700;margin-bottom:4px">MAT B 2024 LJETO · Zadatak 6 · 3 boda</div>
+        <div style="font-family:var(--mono);font-size:9px;color:var(--amber);font-weight:700;margin-bottom:4px">Vježba za samoprovjeru</div>
         <div style="font-size:13.5px;color:var(--t1);font-weight:600;line-height:1.6">Cijena artikla je 240 €. Tijekom rasprodaje cijena je smanjena za 25%. Kolika je nova cijena?<br>
         <span style="font-family:var(--mono);font-size:11px;color:var(--t2);line-height:1.7">→ K = 240 · (1 − 0.25) = 240 · 0.75 = <strong style="color:var(--green)">180 €</strong>.</span></div>
       </div>
@@ -2268,7 +2268,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
     <div class="ncvvo-item">
       <div class="ncvvo-no">2</div>
       <div class="ncvvo-content">
-        <div style="font-family:var(--mono);font-size:9px;color:var(--amber);font-weight:700;margin-bottom:4px">MAT B 2023 JESEN · Zadatak 4 · 3 boda</div>
+        <div style="font-family:var(--mono);font-size:9px;color:var(--amber);font-weight:700;margin-bottom:4px">Vježba za samoprovjeru</div>
         <div style="font-size:13.5px;color:var(--t1);font-weight:600;line-height:1.6">Izračunaj: 2/3 + 5/6 − 1/4.<br>
         <span style="font-family:var(--mono);font-size:11px;color:var(--t2);line-height:1.7">→ NZV(3, 6, 4) = 12. Proširi: 8/12 + 10/12 − 3/12 = <strong style="color:var(--amber)">15/12 = 5/4 = 1.25</strong>.</span></div>
       </div>
@@ -2277,7 +2277,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
     <div class="ncvvo-item">
       <div class="ncvvo-no">3</div>
       <div class="ncvvo-content">
-        <div style="font-family:var(--mono);font-size:9px;color:var(--amber);font-weight:700;margin-bottom:4px">MAT B 2022 LJETO · Zadatak 8 · 4 boda</div>
+        <div style="font-family:var(--mono);font-size:9px;color:var(--amber);font-weight:700;margin-bottom:4px">Vježba za samoprovjeru</div>
         <div style="font-size:13.5px;color:var(--t1);font-weight:600;line-height:1.6">Mate ima 80 € na štednoj knjižici uz godišnju kamatnu stopu 4%. Koliko ima nakon 1 godine?<br>
         <div style="margin:8px 0;display:flex;justify-content:center">
           <svg viewBox="0 0 280 60" width="280" height="60" style="background:rgba(10,15,26,0.6);border-radius:6px;border:1px solid var(--bdm)">
@@ -2297,7 +2297,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
     <div class="ncvvo-item">
       <div class="ncvvo-no">4</div>
       <div class="ncvvo-content">
-        <div style="font-family:var(--mono);font-size:9px;color:var(--amber);font-weight:700;margin-bottom:4px">MAT B 2021 JESEN · Zadatak 5 · 3 boda</div>
+        <div style="font-family:var(--mono);font-size:9px;color:var(--amber);font-weight:700;margin-bottom:4px">Vježba za samoprovjeru</div>
         <div style="font-size:13.5px;color:var(--t1);font-weight:600;line-height:1.6">Knjiga koja košta 25 € s PDV-om (25%). Kolika je cijena bez PDV-a?<br>
         <span style="font-family:var(--mono);font-size:11px;color:var(--t2);line-height:1.7">→ Cijena bez PDV-a · 1.25 = 25 → bez PDV-a = 25 / 1.25 = <strong style="color:var(--cyan)">20 €</strong>.</span></div>
       </div>

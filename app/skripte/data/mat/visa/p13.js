@@ -678,7 +678,7 @@ const _bodyHTML = `<div class="shell">
   <div class="sb-lbl">// Kalkulus</div>
   <button class="sb-item" onclick="navigateChapter('p16')" style="background:transparent;border:none;cursor:pointer;text-align:left;width:100%"><span class="sb-dot"></span>16 · Granice</button>
   <button class="sb-item" onclick="navigateChapter('p17')" style="background:transparent;border:none;cursor:pointer;text-align:left;width:100%"><span class="sb-dot"></span>17 · Derivacije</button>
-  <button class="sb-item" onclick="navigateChapter('p18')" style="background:transparent;border:none;cursor:pointer;text-align:left;width:100%"><span class="sb-dot"></span>18 · Integrali</button>
+  <button class="sb-item" onclick="navigateChapter('p18')" style="background:transparent;border:none;cursor:pointer;text-align:left;width:100%"><span class="sb-dot"></span>18 · Integrali (dodatno)</button>
   <button class="sb-item" onclick="navigateChapter('p19')" style="background:transparent;border:none;cursor:pointer;text-align:left;width:100%"><span class="sb-dot"></span>19 · Složeni maturalni zadaci</button>
   <button class="sb-item" onclick="navigateChapter('p20')" style="background:transparent;border:none;cursor:pointer;text-align:left;width:100%"><span class="sb-dot"></span>20 · Završna sistematizacija</button>
   <div class="sb-lbl">// Bonus</div>
@@ -698,7 +698,7 @@ const _bodyHTML = `<div class="shell">
     <div class="hero-eyebrow">poglavlje 13 · A razina · geometrija</div>
     <h1 class="hero-title">Planimetrija<br><span>likovi u ravnini</span></h1>
     <p class="hero-sub">Trokut, kružnica i poučci — kutovi, površine, sinusov i kosinusov poučak te obodni i središnji kut</p>
-    <div class="hero-meta"><span class="hchip b">3 teme</span><span class="hchip a">⭐ Redovito na NCVVO ispitu</span><span class="hchip c">~40 min</span></div>
+    <div class="hero-meta"><span class="hchip b">3 teme</span><span class="hchip a">⭐ Za ponavljanje</span><span class="hchip c">~40 min</span></div>
     <div class="pt"><div class="pb" style="width:53%"></div></div>
   </div>
   <div class="tags">
@@ -1083,30 +1083,30 @@ const _bodyHTML = `<div class="shell">
     </div>
   </div>
   <!-- NCVVO -->
-  <div class="ncvvo-real"><div class="ncvvo-real-hd">📊 stvarni NCVVO zadaci — gdje učenici gube bodove</div><div class="ncvvo-real-body">
+  <div class="ncvvo-real"><div class="ncvvo-real-hd">📊 Provjeri postupak i otkrij pogrešku</div><div class="ncvvo-real-body">
     <div class="ncvvo-real-item">
-      <div class="ncvvo-real-meta"><span class="ncvvo-real-year">A razina · tipično</span>Površina trokuta · ~45% netočnih<span class="ncvvo-live-stat neutral" id="nlive-ud">trokut</span></div>
+      <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Vježba</span>Površina trokuta<span class="ncvvo-live-stat neutral" id="nlive-ud">trokut</span></div>
       <div class="ncvvo-real-q">Nađi površinu trokuta sa stranicama 5, 6, 7</div>
       <div class="ncvvo-real-stat">Najčešća greška: <strong>ne znaju Heronovu formulu ili krivo računaju poluopseg</strong></div>
       <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
       <div class="ncvvo-real-ans">s=(5+6+7)/2=9; P=√(9·4·3·2)=√216=<strong>6√6 ≈ 14,7</strong></div>
     </div>
     <div class="ncvvo-real-item">
-      <div class="ncvvo-real-meta"><span class="ncvvo-real-year">A razina · tipično</span>Pitagora · ~40% netočnih<span class="ncvvo-live-stat neutral" id="nlive-kru">pitagora</span></div>
+      <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Vježba</span>Pitagora<span class="ncvvo-live-stat neutral" id="nlive-kru">pitagora</span></div>
       <div class="ncvvo-real-q">Dijagonala kvadrata stranice 5 je</div>
       <div class="ncvvo-real-stat">Najčešća greška: <strong>pišu d=5+5 umjesto d=5√2</strong></div>
       <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
       <div class="ncvvo-real-ans">d²=5²+5²=50 → d=√50=<strong>5√2 ≈ 7,07</strong></div>
     </div>
     <div class="ncvvo-real-item">
-      <div class="ncvvo-real-meta"><span class="ncvvo-real-year">A razina · tipično</span>Kosinusov poučak · ~55% netočnih<span class="ncvvo-live-stat neutral" id="nlive-tan">poučci</span></div>
+      <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Vježba</span>Kosinusov poučak<span class="ncvvo-live-stat neutral" id="nlive-tan">poučci</span></div>
       <div class="ncvvo-real-q">Za a=6, b=10, γ=120° nađi c</div>
       <div class="ncvvo-real-stat">Najčešća greška: <strong>zaborave da je cos120° negativan (−½)</strong></div>
       <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
       <div class="ncvvo-real-ans">c²=36+100−2·6·10·cos120°=136−120·(−½)=136+60=196 → c=<strong>14</strong></div>
     </div>
     <div class="ncvvo-real-item">
-      <div class="ncvvo-real-meta"><span class="ncvvo-real-year">A razina · tipično</span>Obodni kut / kružnica · ~50% netočnih<span class="ncvvo-live-stat neutral" id="nlive-sj">kružnica</span></div>
+      <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Vježba</span>Obodni kut / kružnica<span class="ncvvo-live-stat neutral" id="nlive-sj">kružnica</span></div>
       <div class="ncvvo-real-q">Obodni kut nad tetivom je 35°. Koliki je središnji kut nad istom tetivom?</div>
       <div class="ncvvo-real-stat">Najčešća greška: <strong>dijele umjesto da množe s 2</strong></div>
       <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
@@ -1152,7 +1152,7 @@ const _bodyHTML = `<div class="shell">
 <div class="layer" id="l2">
   <div class="exam-mode-wrap" id="exam-mode-wrap"><div class="exam-mode-head">// odaberi mod vježbanja</div><div class="exam-mode-opts">
     <div class="exam-mode-opt active" onclick="setExamMode('normal',this)"><div class="em-icon">📖</div><div class="em-name">Standardni</div><div class="em-desc">s objašnjenjima · bez pritiska</div></div>
-    <div class="exam-mode-opt" onclick="setExamMode('timed',this)"><div class="em-icon">⏱</div><div class="em-name">Ispitni</div><div class="em-desc">90 sek po pitanju · kao NCVVO</div></div>
+    <div class="exam-mode-opt" onclick="setExamMode('timed',this)"><div class="em-icon">⏱</div><div class="em-name">Ispitni</div><div class="em-desc">Vježba s ograničenjem od 90 s po pitanju</div></div>
     <div class="exam-mode-opt" onclick="setExamMode('blitz',this)"><div class="em-icon">⚡</div><div class="em-name">Blitz</div><div class="em-desc">30 sek po pitanju · maksimalni pritisak</div></div>
   </div></div>
   <div class="adaptive-banner" id="adaptive-banner" style="display:none"><div class="ab-icon">🎯</div><div class="ab-body"><div class="ab-title" id="ab-title">Prijedlog za ponavljanje</div><div class="ab-text" id="ab-text"></div></div><button class="ab-close" onclick="document.getElementById('adaptive-banner').style.display='none'">×</button></div>
@@ -1160,7 +1160,7 @@ const _bodyHTML = `<div class="shell">
   <div class="quiz-intro"><strong>// ispitni mod</strong> · 12 pitanja · svako s objašnjenjem · target: <strong>10/12</strong></div>
   <div id="quiz-container"></div>
   <div class="score-box" id="score"><div class="score-num" id="snum">0/12</div><div class="score-lbl" id="slbl"></div></div>
-  <div class="cta"><div><div class="cta-e">discere archive</div><div class="cta-t">Vježbaj sa stvarnim zadacima mature</div><div class="cta-s">Svi NCVVO zadaci 2010.–2026. uz detaljna objašnjenja.</div></div><a href="https://maturiraj.hr" class="cta-btn">Otvori Discere →</a></div>
+  <div class="cta"><div><div class="cta-e">discere archive</div><div class="cta-t">Vježbaj sa stvarnim zadacima mature</div><div class="cta-s">Odaberi dostupan rok i provjeri što možeš riješiti samostalno.</div></div><a href="https://maturiraj.hr" class="cta-btn">Otvori Discere →</a></div>
   <div class="slbl" style="margin-top:28px">// bonus — popuni prazninu</div>
   <div class="fitb"><div class="fitb-h"><div class="fitb-meta">01 · opseg kružnice</div><div class="fitb-sent">Opseg kružnice polumjera r=7 = ___</div></div><div class="fitb-row"><input class="fitb-in" id="fi1" type="text" placeholder="O=?" autocomplete="off" spellcheck="false"><button class="fitb-btn" onclick="chkf('fi1','f1f','14π','ud2')">Provjeri</button></div><div class="fitb-fb" id="f1f"></div></div>
   <div class="fitb"><div class="fitb-h"><div class="fitb-meta">02 · površina trokuta</div><div class="fitb-sent">P trokuta s a=10, vₐ=6 = ___</div></div><div class="fitb-row"><input class="fitb-in" id="fi2" type="text" placeholder="P=?" autocomplete="off" spellcheck="false"><button class="fitb-btn" onclick="chkf('fi2','f2f','30','kru2')">Provjeri</button></div><div class="fitb-fb" id="f2f"></div></div>

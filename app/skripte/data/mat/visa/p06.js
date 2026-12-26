@@ -683,7 +683,7 @@ const _bodyHTML = `<div class="shell">
   <div class="sb-lbl">// Kalkulus</div>
   <button class="sb-item" onclick="navigateChapter('p16')" style="background:transparent;border:none;cursor:pointer;text-align:left;width:100%"><span class="sb-dot"></span>16 · Granice</button>
   <button class="sb-item" onclick="navigateChapter('p17')" style="background:transparent;border:none;cursor:pointer;text-align:left;width:100%"><span class="sb-dot"></span>17 · Derivacije</button>
-  <button class="sb-item" onclick="navigateChapter('p18')" style="background:transparent;border:none;cursor:pointer;text-align:left;width:100%"><span class="sb-dot"></span>18 · Integrali</button>
+  <button class="sb-item" onclick="navigateChapter('p18')" style="background:transparent;border:none;cursor:pointer;text-align:left;width:100%"><span class="sb-dot"></span>18 · Integrali (dodatno)</button>
   <button class="sb-item" onclick="navigateChapter('p19')" style="background:transparent;border:none;cursor:pointer;text-align:left;width:100%"><span class="sb-dot"></span>19 · Složeni maturalni zadaci</button>
   <button class="sb-item" onclick="navigateChapter('p20')" style="background:transparent;border:none;cursor:pointer;text-align:left;width:100%"><span class="sb-dot"></span>20 · Završna sistematizacija</button>
   <div class="sb-lbl">// Bonus</div>
@@ -1569,31 +1569,31 @@ const _bodyHTML = `<div class="shell">
 
   <!-- NCVVO BLOK -->
   <div class="ncvvo-real">
-    <div class="ncvvo-real-hd">📊 stvarni NCVVO zadaci — gdje učenici gube bodove</div>
+    <div class="ncvvo-real-hd">📊 Provjeri postupak i otkrij pogrešku</div>
     <div class="ncvvo-real-body">
       <div class="ncvvo-real-item">
-        <div class="ncvvo-real-meta"><span class="ncvvo-real-year">A razina · tipično</span>Domena · ~45% netočnih<span class="ncvvo-live-stat neutral" id="nlive-dom">domena</span></div>
+        <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Vježba</span>Domena<span class="ncvvo-live-stat neutral" id="nlive-dom">domena</span></div>
         <div class="ncvvo-real-q">Nađi domenu: f(x) = √(x²−5x+6) / (x−1)</div>
         <div class="ncvvo-real-stat">Najčešća greška: <strong>rješavaju samo jedan uvjet, zaborave presjek</strong></div>
         <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
         <div class="ncvvo-real-ans">Uvjet 1 (√): x²−5x+6=(x−2)(x−3)≥0 → x≤2 ili x≥3 → (−∞,2⟩∪⟨3,+∞)<br>Uvjet 2: x−1≠0 → x≠1<br>Presjek: <strong>D = (−∞,1)∪(1,2⟩∪⟨3,+∞)</strong></div>
       </div>
       <div class="ncvvo-real-item">
-        <div class="ncvvo-real-meta"><span class="ncvvo-real-year">A razina · tipično</span>Kompozicija · ~50% netočnih<span class="ncvvo-live-stat neutral" id="nlive-komp">kompozicija</span></div>
+        <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Vježba</span>Kompozicija<span class="ncvvo-live-stat neutral" id="nlive-komp">kompozicija</span></div>
         <div class="ncvvo-real-q">f(x)=x²+1, g(x)=√(x−1). Izračunaj (g∘f)(x) i nađi D(g∘f).</div>
         <div class="ncvvo-real-stat">Najčešća greška: <strong>miješaju redoslijed — računaju f(g(x)) umjesto g(f(x))</strong></div>
         <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
         <div class="ncvvo-real-ans">(g∘f)(x) = g(f(x)) = g(x²+1) = √(x²+1−1) = √(x²) = |x|<br>D: x²+1−1=x²≥0 → x²≥0 uvijek → <strong>D = ℝ</strong></div>
       </div>
       <div class="ncvvo-real-item">
-        <div class="ncvvo-real-meta"><span class="ncvvo-real-year">A razina · tipično</span>Transformacije · ~40% netočnih<span class="ncvvo-live-stat neutral" id="nlive-tr">transformacije</span></div>
+        <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Vježba</span>Transformacije<span class="ncvvo-live-stat neutral" id="nlive-tr">transformacije</span></div>
         <div class="ncvvo-real-q">Graf f prolazi kroz (2, 5). Kroz koju točku prolazi graf g(x) = 2f(x+1) − 3?</div>
         <div class="ncvvo-real-stat">Najčešća greška: <strong>ne primjenjuju transformacije u ispravnom redoslijedu</strong></div>
         <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
         <div class="ncvvo-real-ans">f(2)=5. Trebamo g(x)=2f(x+1)−3 za koji x daje f(2).<br>x+1=2 → x=1. g(1)=2·f(2)−3=2·5−3=7.<br><strong>Graf g prolazi kroz (1, 7)</strong></div>
       </div>
       <div class="ncvvo-real-item">
-        <div class="ncvvo-real-meta"><span class="ncvvo-real-year">A razina · tipično</span>Inverz · ~55% netočnih<span class="ncvvo-live-stat neutral" id="nlive-inv">inverz</span></div>
+        <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Vježba</span>Inverz<span class="ncvvo-live-stat neutral" id="nlive-inv">inverz</span></div>
         <div class="ncvvo-real-q">f(x) = 3x − 2. Nađi f⁻¹(4).</div>
         <div class="ncvvo-real-stat">Najčešća greška: <strong>računaju <span class="frac"><span class="num">1</span><span class="den">f</span></span>(4) umjesto inverza</strong></div>
         <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
@@ -1665,7 +1665,7 @@ const _bodyHTML = `<div class="shell">
     <div class="exam-mode-head">// odaberi mod vježbanja</div>
     <div class="exam-mode-opts">
       <div class="exam-mode-opt active" onclick="setExamMode('normal',this)"><div class="em-icon">📖</div><div class="em-name">Standardni</div><div class="em-desc">s objašnjenjima · bez pritiska</div></div>
-      <div class="exam-mode-opt" onclick="setExamMode('timed',this)"><div class="em-icon">⏱</div><div class="em-name">Ispitni</div><div class="em-desc">90 sek po pitanju · kao NCVVO</div></div>
+      <div class="exam-mode-opt" onclick="setExamMode('timed',this)"><div class="em-icon">⏱</div><div class="em-name">Ispitni</div><div class="em-desc">Vježba s ograničenjem od 90 s po pitanju</div></div>
       <div class="exam-mode-opt" onclick="setExamMode('blitz',this)"><div class="em-icon">⚡</div><div class="em-name">Blitz</div><div class="em-desc">30 sek po pitanju · maksimalni pritisak</div></div>
     </div>
   </div>
@@ -1683,7 +1683,7 @@ const _bodyHTML = `<div class="shell">
   <div id="quiz-container"></div>
   <div class="score-box" id="score"><div class="score-num" id="snum">0/12</div><div class="score-lbl" id="slbl"></div></div>
   <div class="cta">
-    <div><div class="cta-e">discere archive</div><div class="cta-t">Vježbaj sa stvarnim zadacima mature</div><div class="cta-s">Svi NCVVO zadaci 2010.–2026. uz detaljna objašnjenja.</div></div>
+    <div><div class="cta-e">discere archive</div><div class="cta-t">Vježbaj sa stvarnim zadacima mature</div><div class="cta-s">Odaberi dostupan rok i provjeri što možeš riješiti samostalno.</div></div>
     <a href="https://maturiraj.hr" class="cta-btn">Otvori Discere →</a>
   </div>
   <div class="matura-block">

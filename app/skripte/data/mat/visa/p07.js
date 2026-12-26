@@ -693,7 +693,7 @@ const _bodyHTML = `<div class="shell">
   <div class="sb-lbl">// Kalkulus</div>
   <button class="sb-item" onclick="navigateChapter('p16')" style="background:transparent;border:none;cursor:pointer;text-align:left;width:100%"><span class="sb-dot"></span>16 · Granice</button>
   <button class="sb-item" onclick="navigateChapter('p17')" style="background:transparent;border:none;cursor:pointer;text-align:left;width:100%"><span class="sb-dot"></span>17 · Derivacije</button>
-  <button class="sb-item" onclick="navigateChapter('p18')" style="background:transparent;border:none;cursor:pointer;text-align:left;width:100%"><span class="sb-dot"></span>18 · Integrali</button>
+  <button class="sb-item" onclick="navigateChapter('p18')" style="background:transparent;border:none;cursor:pointer;text-align:left;width:100%"><span class="sb-dot"></span>18 · Integrali (dodatno)</button>
   <button class="sb-item" onclick="navigateChapter('p19')" style="background:transparent;border:none;cursor:pointer;text-align:left;width:100%"><span class="sb-dot"></span>19 · Složeni maturalni zadaci</button>
   <button class="sb-item" onclick="navigateChapter('p20')" style="background:transparent;border:none;cursor:pointer;text-align:left;width:100%"><span class="sb-dot"></span>20 · Završna sistematizacija</button>
   <div class="sb-lbl">// Bonus</div>
@@ -725,7 +725,7 @@ const _bodyHTML = `<div class="shell">
     <p class="hero-sub">Pravac i parabola — dva najvažnija grafa na maturi, temelj analitičke geometrije i derivacija</p>
     <div class="hero-meta">
       <span class="hchip b">2 tipa + sustavi</span>
-      <span class="hchip a">⭐ Pojavljuje se na svakom ispitu</span>
+      <span class="hchip a">⭐ Poveži s funkcijama</span>
       <span class="hchip c">~35 min</span>
     </div>
     <div class="pt"><div class="pb" style="width:35%"></div></div>
@@ -1391,31 +1391,31 @@ const _bodyHTML = `<div class="shell">
 
   <!-- NCVVO BLOK -->
   <div class="ncvvo-real">
-    <div class="ncvvo-real-hd">📊 stvarni NCVVO zadaci — gdje učenici gube bodove</div>
+    <div class="ncvvo-real-hd">📊 Provjeri postupak i otkrij pogrešku</div>
     <div class="ncvvo-real-body">
       <div class="ncvvo-real-item">
-        <div class="ncvvo-real-meta"><span class="ncvvo-real-year">A razina · tipično</span>Tjeme parabole · ~45% netočnih<span class="ncvvo-live-stat neutral" id="nlive-tj">tjeme</span></div>
+        <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Vježba</span>Tjeme parabole<span class="ncvvo-live-stat neutral" id="nlive-tj">tjeme</span></div>
         <div class="ncvvo-real-q">f(x) = 2x²−12x+10. Nađi tjeme i skup vrijednosti.</div>
         <div class="ncvvo-real-stat">Najčešća greška: <strong>koriste c=10 kao y-koordinatu tjemena umjesto da uvrstite xₜ</strong></div>
         <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
         <div class="ncvvo-real-ans">xₜ=−(−12)/(2·2)=3. yₜ=f(3)=18−36+10=−8. T(3,−8).<br>a=2>0 → minimum. <strong>Sv = ⟨−8, +∞)</strong></div>
       </div>
       <div class="ncvvo-real-item">
-        <div class="ncvvo-real-meta"><span class="ncvvo-real-year">A razina · tipično</span>Jednadžba pravca · ~35% netočnih<span class="ncvvo-live-stat neutral" id="nlive-pr">pravac</span></div>
+        <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Vježba</span>Jednadžba pravca<span class="ncvvo-live-stat neutral" id="nlive-pr">pravac</span></div>
         <div class="ncvvo-real-q">Nađi jednadžbu pravca okomitog na y=3x+1 koji prolazi kroz (6, 2).</div>
         <div class="ncvvo-real-stat">Najčešća greška: <strong>uzimaju isti nagib umjesto negativnog reciproka</strong></div>
         <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
         <div class="ncvvo-real-ans">Okomit: k=−<span class="frac"><span class="num">1</span><span class="den">3</span></span>. Kroz (6,2): y−2=−<span class="frac"><span class="num">1</span><span class="den">3</span></span>(x−6) → y=−<span class="frac"><span class="num">x</span><span class="den">3</span></span>+4.<br><strong>y = −<span class="frac"><span class="num">x</span><span class="den">3</span></span> + 4</strong></div>
       </div>
       <div class="ncvvo-real-item">
-        <div class="ncvvo-real-meta"><span class="ncvvo-real-year">A razina · tipično</span>Presjek pravac+parabola · ~50% netočnih<span class="ncvvo-live-stat neutral" id="nlive-ps">presjek</span></div>
+        <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Vježba</span>Presjek pravac+parabola<span class="ncvvo-live-stat neutral" id="nlive-ps">presjek</span></div>
         <div class="ncvvo-real-q">Ima li pravac y=2x+5 zajedničkih točaka s parabolom y=x²+x+4?</div>
         <div class="ncvvo-real-stat">Najčešća greška: <strong>ne koriste diskriminantu za određivanje broja presjeka</strong></div>
         <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
         <div class="ncvvo-real-ans">x²+x+4=2x+5 → x²−x−1=0. D=1+4=5>0 → <strong>dva presjeka</strong></div>
       </div>
       <div class="ncvvo-real-item">
-        <div class="ncvvo-real-meta"><span class="ncvvo-real-year">A razina · tipično</span>Tjemeni oblik · ~40% netočnih<span class="ncvvo-live-stat neutral" id="nlive-cv">tjemeni oblik</span></div>
+        <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Vježba</span>Tjemeni oblik<span class="ncvvo-live-stat neutral" id="nlive-cv">tjemeni oblik</span></div>
         <div class="ncvvo-real-q">Pretvori u tjemeni oblik: f(x) = 3x²+6x−1</div>
         <div class="ncvvo-real-stat">Najčešća greška: <strong>zaborave množiti korekcijski član s a pri dopunjavanju kvadrata</strong></div>
         <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
@@ -1487,7 +1487,7 @@ const _bodyHTML = `<div class="shell">
     <div class="exam-mode-head">// odaberi mod vježbanja</div>
     <div class="exam-mode-opts">
       <div class="exam-mode-opt active" onclick="setExamMode('normal',this)"><div class="em-icon">📖</div><div class="em-name">Standardni</div><div class="em-desc">s objašnjenjima · bez pritiska</div></div>
-      <div class="exam-mode-opt" onclick="setExamMode('timed',this)"><div class="em-icon">⏱</div><div class="em-name">Ispitni</div><div class="em-desc">90 sek po pitanju · kao NCVVO</div></div>
+      <div class="exam-mode-opt" onclick="setExamMode('timed',this)"><div class="em-icon">⏱</div><div class="em-name">Ispitni</div><div class="em-desc">Vježba s ograničenjem od 90 s po pitanju</div></div>
       <div class="exam-mode-opt" onclick="setExamMode('blitz',this)"><div class="em-icon">⚡</div><div class="em-name">Blitz</div><div class="em-desc">30 sek po pitanju · maksimalni pritisak</div></div>
     </div>
   </div>
@@ -1505,7 +1505,7 @@ const _bodyHTML = `<div class="shell">
   <div id="quiz-container"></div>
   <div class="score-box" id="score"><div class="score-num" id="snum">0/12</div><div class="score-lbl" id="slbl"></div></div>
   <div class="cta">
-    <div><div class="cta-e">discere archive</div><div class="cta-t">Vježbaj sa stvarnim zadacima mature</div><div class="cta-s">Svi NCVVO zadaci 2010.–2026. uz detaljna objašnjenja.</div></div>
+    <div><div class="cta-e">discere archive</div><div class="cta-t">Vježbaj sa stvarnim zadacima mature</div><div class="cta-s">Odaberi dostupan rok i provjeri što možeš riješiti samostalno.</div></div>
     <a href="https://maturiraj.hr" class="cta-btn">Otvori Discere →</a>
   </div>
   <div class="matura-block">

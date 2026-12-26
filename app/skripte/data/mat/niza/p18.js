@@ -1730,7 +1730,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
     <h1 class="ch-title"><span class="acc">Financijska</span> matematika — kamate, krediti, anuiteti</h1>
   </div>
   <div class="topbar-R">
-    <span class="pill pts">4-7 BODOVA</span>
+    <span class="pill pts">Kamate</span>
     <span class="pill time">~50 MIN</span>
     <span class="pill prio">★★★★★</span>
   </div>
@@ -1741,7 +1741,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
     <h2 class="welcome-h">💰 Financijska matematika — novac kroz vrijeme</h2>
     <button class="welcome-x" onclick="closeWelcome()" aria-label="Zatvori">✕</button>
   </div>
-  <p class="welcome-t">Financijska matematika je <strong>najpraktičnije poglavlje</strong> cijele mature — bavi se kamatama, kreditima, anuitetima, PDV-om i tečajnim razlikama. <strong>Tema se povezuje s P15 nizovima</strong> (složena kamata = geometrijski niz) i P02 postocima. <strong>4–7 bodova svake mature</strong>. Dobit ćeš <strong>Finance Explorer 2.0</strong> s živom tablicom rasta, kalkulator kredita, 9 SR primjera i 12 Challenge taskova.</p>
+  <p class="welcome-t">Kada se kamata pripisuje glavnici, osnovica za sljedeće razdoblje raste. Odredi faktor rasta iz godišnje stope.</p>
 </div>
 
 <div class="restore" id="restore">
@@ -1777,7 +1777,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
     <span class="hero-prio">⭐⭐⭐⭐⭐</span>
   </div>
   <h2 class="hero-h"><span class="acc">Financijska</span> matematika — <span class="acc2">kamate, krediti</span></h2>
-  <p class="hero-sub">Jednostavne i složene kamate, anuiteti, krediti, PDV, marža, tečaj. Praktično poglavlje koje se koristi cijeli život. <strong>4–7 bodova svake mature</strong>. Formula složene kamate <em>Kₙ = K₀·qⁿ</em> direktno je geometrijski niz iz P15.</p>
+  <p class="hero-sub">Pri godišnjem ukamaćivanju uz 5 % početnih 100 € nakon dvije godine iznosi 100 · 1,05² = 110,25 €, bez naknada i poreza.</p>
   
   <div class="hero-chips">
     <span class="hero-chip"><span class="ci">💸</span> Kamate + anuiteti</span>
@@ -2253,7 +2253,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 <!-- 10: NCVVO -->
 <div class="sec-head">
   <span class="sec-badge">10 / 12</span>
-  <h3 class="sec-h">📝 NCVVO stvarni zadaci iz mature</h3>
+  <h3 class="sec-h">📝 Zadatci za vježbu</h3>
 </div>
 <div class="sec-body">
   <p>Autentični zadaci iz MAT B mature — postoci, kamate, anuiteti, tečaj.</p>
@@ -2261,7 +2261,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
     <div class="ncvvo-item">
       <div class="ncvvo-no">1</div>
       <div class="ncvvo-content">
-        <div style="font-family:var(--mono);font-size:9px;color:var(--amber);font-weight:700;margin-bottom:4px">MAT B 2024 LJETO · Zadatak 12 · 3 boda</div>
+        <div style="font-family:var(--mono);font-size:9px;color:var(--amber);font-weight:700;margin-bottom:4px">Vježba za samoprovjeru</div>
         <div style="font-size:13.5px;color:var(--t1);font-weight:600;line-height:1.6">Cijena proizvoda je nakon povećanja za 15% iznosila 1150 kn. Kolika je bila cijena prije povećanja?<br>
         <span style="font-family:var(--mono);font-size:11px;color:var(--t2);line-height:1.7">→ 1150 = x · 1.15 → x = 1150/1.15 = <strong style="color:var(--green)">1000 kn</strong>.</span></div>
       </div>
@@ -2269,7 +2269,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
     <div class="ncvvo-item">
       <div class="ncvvo-no">2</div>
       <div class="ncvvo-content">
-        <div style="font-family:var(--mono);font-size:9px;color:var(--amber);font-weight:700;margin-bottom:4px">MAT B 2023 LJETO · Zadatak 16 · 4 boda</div>
+        <div style="font-family:var(--mono);font-size:9px;color:var(--amber);font-weight:700;margin-bottom:4px">Vježba za samoprovjeru</div>
         <div style="font-size:13.5px;color:var(--t1);font-weight:600;line-height:1.6">Uložiš 8000 € uz 6% godišnjih kamata (složeno). Koliko ćeš imati nakon 5 godina?<br>
         <span style="font-family:var(--mono);font-size:11px;color:var(--t2);line-height:1.7">→ K<sub>5</sub> = 8000·1.06⁵ = 8000·1.3382 = <strong style="color:var(--cyan)">10 705.80 €</strong>.</span></div>
       </div>
@@ -2277,7 +2277,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
     <div class="ncvvo-item">
       <div class="ncvvo-no">3</div>
       <div class="ncvvo-content">
-        <div style="font-family:var(--mono);font-size:9px;color:var(--amber);font-weight:700;margin-bottom:4px">MAT B 2022 JESEN · Zadatak 18 · 5 bodova</div>
+        <div style="font-family:var(--mono);font-size:9px;color:var(--amber);font-weight:700;margin-bottom:4px">Vježba za samoprovjeru</div>
         <div style="font-size:13.5px;color:var(--t1);font-weight:600;line-height:1.6">Prodavač je cijenu snizio za 20%, a zatim povećao za 20%. Koliko se postotno razlikuje nova cijena od početne?<br>
         <span style="font-family:var(--mono);font-size:11px;color:var(--t2);line-height:1.7">→ Nakon 0.80·1.20 = 0.96. Razlika = 1 − 0.96 = <strong style="color:var(--pink)">4% manje</strong>.</span></div>
       </div>
@@ -2285,7 +2285,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
     <div class="ncvvo-item">
       <div class="ncvvo-no">4</div>
       <div class="ncvvo-content">
-        <div style="font-family:var(--mono);font-size:9px;color:var(--amber);font-weight:700;margin-bottom:4px">MAT B 2021 LJETO · Zadatak 20 · 5 bodova</div>
+        <div style="font-family:var(--mono);font-size:9px;color:var(--amber);font-weight:700;margin-bottom:4px">Vježba za samoprovjeru</div>
         <div style="font-size:13.5px;color:var(--t1);font-weight:600;line-height:1.6">U trgovini je cijena smanjena za 10%, a zatim opet za 15%. Koliko je ukupno sniženje u postocima?<br>
         <span style="font-family:var(--mono);font-size:11px;color:var(--t2);line-height:1.7">→ Nakon 0.90·0.85 = 0.765. Ukupno sniženje = 1 − 0.765 = <strong style="color:var(--amber)">23.5%</strong>.</span></div>
       </div>
@@ -2354,7 +2354,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
     <div class="pg-disc-ico">🎯</div>
     <div style="flex:1;min-width:0">
       <div class="pg-disc-ttl">Discere Simulator <span class="pg-disc-badge">STANDARD</span></div>
-      <div class="pg-disc-sub">Pravi ispit uvjeti — tajmer, bodovi, feedback. Vjeruj svojoj pripremi pod pritiskom.</div>
+      <div class="pg-disc-sub">Vježbaj uz mjerenje vremena i provjeru bodova. Vjeruj svojoj pripremi pod pritiskom.</div>
     </div>
   </div>
   <div class="pg-disc-split">
@@ -2371,7 +2371,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
     </div>
   </div>
   <div class="pg-disc-stats">
-    <div class="pg-disc-stat"><span class="pg-disc-stat-n">70+</span><span class="pg-disc-stat-l">ispita MAT A+B</span></div>
+    <div class="pg-disc-stat"><span class="pg-disc-stat-n">A i B</span><span class="pg-disc-stat-l">razine ispita</span></div>
     <div class="pg-disc-stat"><span class="pg-disc-stat-n">100%</span><span class="pg-disc-stat-l">feedback</span></div>
     <div class="pg-disc-stat"><span class="pg-disc-stat-n">9,99€</span><span class="pg-disc-stat-l">/mjesec</span></div>
   </div>

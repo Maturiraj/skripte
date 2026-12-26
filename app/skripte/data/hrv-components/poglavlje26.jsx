@@ -15,6 +15,7 @@ import ChapterWrapper from './ChapterWrapper';
 import { SHARED_LANG_CSS } from './shared-lang-styles';
 
 import { lektiraHtml, katalogUrl, prviIspit, esejIspit } from './hrvKatalog';
+import { DIAG0_FEEDBACK_SCRIPT } from './hrvPovratnaDijagnostika';
 
 const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
 <noscript>
@@ -9567,19 +9568,9 @@ function d0Show(){
   if(text)text.textContent=q.q;
   const opts=document.getElementById('d0opts');
   if(!opts)return;
-  opts.innerHTML='';
-  q.o.forEach((o,i)=>{
-    const btn=document.createElement('button');
-    btn.className='diag-opt';btn.textContent=o;
-    btn.onclick=()=>{
-      opts.querySelectorAll('.diag-opt').forEach(b=>b.onclick=null);
-      if(i===q.t){btn.classList.add('correct');d0score++;}
-      else{btn.classList.add('wrong');opts.querySelectorAll('.diag-opt')[q.t].classList.add('correct');}
-      setTimeout(()=>{d0idx++;d0Show();},900);
-    };
-    opts.appendChild(btn);
-  });
+  d0RenderChoices(q, opts);
 }
+${DIAG0_FEEDBACK_SCRIPT}
 function diag0End(){
   const _d0=document.getElementById('diag0');if(_d0)_d0.dataset.state='result';
   const pct=Math.round(d0score/DIAG0_Q.length*100);

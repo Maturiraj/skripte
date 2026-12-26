@@ -14,7 +14,7 @@ import { createRequire } from 'node:module'
 import path from 'node:path'
 import { pathToFileURL, fileURLToPath } from 'node:url'
 
-export const ODGOVORI = '[data-qa-option], [data-ans], [role="radio"], input[type="radio"], label.opt, button.opt, button.option, button.qo, .q-opt, [class*="opts"] > button, [class*="options"] > button, [class*="answers"] > button'
+export const ODGOVORI = '[data-qa-option], [data-ans], [role="radio"], input[type="radio"], label.opt, button.opt, button.option, button.qo, .q-opt, [class*="opts"] > button, [class*="options"] > button, [class*="answers"] > button, .qz-opt, .bug-opt, .icp-opt, .clf-btn, div[style*="flex-direction: column"] > button[type="button"]:not([class])'
 const KARTICE = '.tabs .tab, [role="tab"]'
 const SIRINE = [375, 1280]
 
@@ -120,6 +120,11 @@ export async function provjeriStranice(adrese, { n = 5, izlaz = '.qa-shots', sta
           await page.goto(url, { waitUntil: 'load', timeout: 60000 })
           // Skripte poglavlja dolaze nakon učitavanja; klik prije toga mjeri utrku, a ne poglavlje.
           await page.waitForLoadState('networkidle', { timeout: 5000 }).catch(() => {})
+          // Dok funkcije iz onclick atributa ne postoje, klik na karticu samo baca grešku.
+          await page.waitForFunction(() => [...document.querySelectorAll('[onclick]')].every(e => {
+            const ime = e.getAttribute('onclick').match(/^\s*([A-Za-z_$][\w$]*)\(/)?.[1]
+            return !ime || ime === 'if' || typeof window[ime] === 'function'
+          }), null, { timeout: 10000 }).catch(() => {})
           await page.waitForTimeout(800)
           for (const x of await mjeriSve(page, odgovor)) greske.add(x)
           await snimka('prije')
@@ -141,6 +146,9 @@ export async function provjeriStranice(adrese, { n = 5, izlaz = '.qa-shots', sta
             for (let i = 0, ukupno = await kartice.count().catch(() => 0); i < ukupno; i++) {
               try { await kartice.nth(i).click({ timeout: 1500 }) } catch { continue }
               await page.waitForTimeout(200)
+              // Neki kvizovi počinju tek gumbom.
+              const pocni = f.locator('.qz-start button:visible').first()
+              if (kliknuto < n && await pocni.isVisible().catch(() => false)) await pocni.click({ timeout: 4000 }).then(() => page.waitForTimeout(300)).catch(() => {})
               // Kviz je često na drugoj kartici: rješava se i ondje dok se ne skupi n odgovora.
               if (kliknuto < n) {
                 const r = await rijesi(f, odgovor, n - kliknuto).catch(() => ({ kliknuto: 0, promjena: 0 }))

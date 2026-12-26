@@ -2140,7 +2140,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
       <strong>Ekvivalencije:</strong><br>
       → nultočke f(x) = ax² + bx + c ⇔ rješenja jednadžbe ax² + bx + c = 0<br>
       → f(x) &gt; k ⇔ ax² + bx + c − k &gt; 0 (preuredi na nulu)<br>
-      → grafički: f(x) = g(x) ⇔ presjeci grafova (za linearni g — često na ispitu)<br><br>
+      → grafički: f(x) = g(x) ⇔ presjeci grafova (za linearni g)<br><br>
       <strong>Presjek s pravcem:</strong> ax² + bx + c = mx + n → rješavaš kvadratnu: ax² + (b−m)x + (c−n) = 0.
     </div>
   </div>

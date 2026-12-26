@@ -1143,28 +1143,28 @@ const _bodyHTML = `<div class="shell">
     <div class="ncvvo-real-item">
       <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Vježba</span>Udaljenost točke od pravca<span class="ncvvo-live-stat neutral" id="nlive-ud">udaljenost</span></div>
       <div class="ncvvo-real-q">Nađi udaljenost T(2,3) od pravca 4x−3y+1=0</div>
-      <div class="ncvvo-real-stat">Najčešća greška: <strong>ne kvadriraju koeficijente u nazivniku — pišu √(4+3) umjesto √(16+9)</strong></div>
+      <div class="ncvvo-real-stat">Moguća greška: <strong>ne kvadriraju koeficijente u nazivniku — pišu √(4+3) umjesto √(16+9)</strong></div>
       <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
       <div class="ncvvo-real-ans">d=|4·2−3·3+1|/√(16+9)=|8−9+1|/5=|0|/5=<strong>0</strong><br>T(2,3) leži NA pravcu! (provjera: 8−9+1=0 ✓)</div>
     </div>
     <div class="ncvvo-real-item">
       <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Vježba</span>Jednadžba kružnice<span class="ncvvo-live-stat neutral" id="nlive-kru">kružnica</span></div>
       <div class="ncvvo-real-q">Odredi centar i polumjer: x²+y²−6x+8y+9=0</div>
-      <div class="ncvvo-real-stat">Najčešća greška: <strong>centar čitaju kao (6,−8) umjesto (3,−4)</strong></div>
+      <div class="ncvvo-real-stat">Moguća greška: <strong>centar čitaju kao (6,−8) umjesto (3,−4)</strong></div>
       <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
       <div class="ncvvo-real-ans">(x²−6x+9)+(y²+8y+16)=−9+9+16=16<br>(x−3)²+(y+4)²=16 → <strong>S(3,−4), r=4</strong></div>
     </div>
     <div class="ncvvo-real-item">
       <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Vježba</span>Tangenta na kružnicu<span class="ncvvo-live-stat neutral" id="nlive-tan">tangenta</span></div>
       <div class="ncvvo-real-q">Jednadžba tangente na x²+y²=10 u točki T(1,3)</div>
-      <div class="ncvvo-real-stat">Najčešća greška: <strong>ne primjenjuju formulu x₁x+y₁y=r² nego pokušavaju naći nagib</strong></div>
+      <div class="ncvvo-real-stat">Moguća greška: <strong>ne primjenjuju formulu x₁x+y₁y=r² nego pokušavaju naći nagib</strong></div>
       <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
       <div class="ncvvo-real-ans">Provjera: 1+9=10 ✓. Tangenta: 1·x+3·y=10 → <strong>x+3y=10</strong><br>Ili: x+3y−10=0. d(O,t)=|−10|/√10=√10=r ✓</div>
     </div>
     <div class="ncvvo-real-item">
       <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Vježba</span>Sjecište pravca i kružnice<span class="ncvvo-live-stat neutral" id="nlive-sj">sjecište</span></div>
       <div class="ncvvo-real-q">Ispitaj položaj pravca x+y−5=0 i kružnice x²+y²=9</div>
-      <div class="ncvvo-real-stat">Najčešća greška: <strong>uvršatavaju y=5−x i griješe u razvijanju kvadrata</strong></div>
+      <div class="ncvvo-real-stat">Moguća greška: <strong>uvršatavaju y=5−x i griješe u razvijanju kvadrata</strong></div>
       <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
       <div class="ncvvo-real-ans">d(O,p)=|0+0−5|/√2=5/√2≈3.54 &gt; 3=r → <strong>nema zajedničkih točaka</strong></div>
     </div>

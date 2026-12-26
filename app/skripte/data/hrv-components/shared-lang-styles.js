@@ -158,7 +158,7 @@ body::after{
 .tab:focus-visible{outline:2px solid var(--bronze);outline-offset:2px}
 .tab.on{background:linear-gradient(135deg,var(--bronze-d),var(--bronze),var(--gold));color:#0F0605;font-weight:700;box-shadow:0 2px 18px rgba(220,50,47,.35),inset 0 1px 0 rgba(255,255,255,.1)}
 .tab-badge{display:inline-flex;align-items:center;justify-content:center;margin-left:5px;font-size:9px;color:var(--green);opacity:.9;font-weight:700}
-.tab-lock{font-family:var(--mono);font-size:8px;font-weight:700;letter-spacing:.5px;margin-left:5px;background:var(--dim-go);color:var(--gold);border:1px solid var(--bd-go);border-radius:3px;padding:1px 5px}
+
 .tab-done{display:inline-flex;align-items:center;justify-content:center;margin-left:5px;font-size:9px;color:var(--green);opacity:.9;font-weight:700}
 /* ══ TIP BAR ══ */
 .tip-bar{position:fixed;bottom:16px;right:16px;background:var(--ele);border:1px solid var(--bdm);border-radius:var(--r3);padding:10px 14px;font-family:var(--mono);font-size:10px;color:var(--t2);max-width:260px;box-shadow:0 4px 20px rgba(0,0,0,.4);z-index:190;display:none;animation:fadeUp .3s ease;line-height:1.5}
@@ -414,11 +414,10 @@ body::after{
 .auth-txt strong{color:var(--t1)}
 .auth-txt em{color:var(--bronze-l)}
 
-/* ══ REVEAL LOCK ══ */
-.reveal-lock{background:linear-gradient(135deg,var(--bronze-d),var(--bronze));border:none;border-radius:var(--r2);padding:10px 20px;font-family:var(--mono);font-size:11px;font-weight:700;letter-spacing:.5px;color:#0F0605;cursor:pointer;transition:all .18s;display:inline-flex;align-items:center;gap:8px}
-.reveal-lock:hover{opacity:.85;transform:translateY(-1px)}
-.reveal-lock-btn{background:linear-gradient(135deg,var(--bronze-d),var(--bronze),var(--gold));border:none;border-radius:var(--r2);padding:11px 22px;font-family:var(--mono);font-size:11px;font-weight:700;letter-spacing:.5px;color:#0F0605;cursor:pointer;transition:all .18s}
-.reveal-lock-btn:hover{opacity:.85;transform:translateY(-1px)}
+
+
+
+
 .fcb{background:var(--ele);border:1px solid var(--bdm);border-radius:var(--r2);padding:9px 18px;font-family:var(--mono);font-size:11px;font-weight:700;letter-spacing:.5px;color:var(--t2);cursor:pointer;transition:all .15s}
 .fcb:hover{border-color:var(--bdl);color:var(--t1)}
 .fcb.primary{background:linear-gradient(135deg,var(--bronze-d),var(--bronze));border-color:transparent;color:#0F0605}
@@ -582,7 +581,7 @@ ul li strong,ol li strong{color:var(--t1)}
 @media print{
   body{background:white!important;color:black!important}
   body::before,body::after{display:none!important}
-  .sidebar,.tabs,.sb-hamburger,.tip-bar,.discere-banner,.reveal-lock-btn,.fcb{display:none!important}
+  .sidebar,.tabs,.sb-hamburger,.tip-bar,.discere-banner,.fcb{display:none!important}
   .main{width:100%!important;max-width:100%!important;padding:0!important}
   .content-wrap{max-width:100%!important;padding:10px!important}
   .layer{display:block!important;page-break-after:always}
@@ -855,435 +854,114 @@ ul li strong,ol li strong{color:var(--t1)}
 }
 
 
-/* TIER INDICATOR — Workspace badge */
-.ws-tier-indicator {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  padding: 12px 16px;
-  background: var(--ele, #1f1414);
-  border: 1px solid var(--bd, #2c1f1f);
-  border-radius: 12px;
-  margin-bottom: 16px;
-  flex-wrap: wrap;
-}
 
-.ws-tier-indicator.ws-tier-free {
-  border-left: 3px solid var(--t3, #888);
-}
 
-.ws-tier-indicator.ws-tier-free.ws-tier-full {
-  border-left: 3px solid var(--gold, #e9b446);
-  background: linear-gradient(135deg, rgba(233,180,70,0.06), var(--ele, #1f1414));
-}
 
-.ws-tier-indicator.ws-tier-standard {
-  border-left: 3px solid var(--blue, #4a90d9);
-  background: linear-gradient(135deg, rgba(74,144,217,0.04), var(--ele, #1f1414));
-}
 
-.ws-tier-indicator.ws-tier-pro {
-  border-left: 3px solid var(--gold, #e9b446);
-  background: linear-gradient(135deg, rgba(233,180,70,0.06), var(--ele, #1f1414));
-}
 
-.ws-tier-indicator .ws-tier-icon {
-  font-size: 18px;
-  flex-shrink: 0;
-}
 
-.ws-tier-indicator .ws-tier-text {
-  flex: 1;
-  font-size: 13px;
-  color: var(--t2, #c5b8aa);
-  line-height: 1.4;
-  font-family: var(--mono, monospace);
-}
 
-.ws-tier-indicator .ws-tier-text strong {
-  color: var(--t1, #f4ede5);
-}
 
-.ws-tier-indicator .ws-tier-cta {
-  background: var(--gold, #e9b446);
-  color: #0F0605;
-  border: none;
-  padding: 6px 12px;
-  border-radius: 8px;
-  font-family: var(--mono, monospace);
-  font-size: 11px;
-  font-weight: 800;
-  letter-spacing: 0.8px;
-  cursor: pointer;
-  transition: all 0.15s ease;
-  flex-shrink: 0;
-}
 
-.ws-tier-indicator .ws-tier-cta:hover {
-  background: var(--gold-hover, #d4a13e);
-  transform: translateY(-1px);
-}
 
-@media (max-width: 720px) {
-  .ws-tier-indicator {
-    padding: 10px 12px;
-    gap: 8px;
-  }
-  .ws-tier-indicator .ws-tier-text {
-    font-size: 12px;
-  }
-}
 
-/* TIER_SYSTEM_CSS_INJECTED */
-/* ═══════════════════════════════════════════════════
-   MATURIRAJ.HR — TIER SYSTEM CSS
-   Paywall modal + sidebar badge + tier indicators
-   ═══════════════════════════════════════════════════ */
 
-/* ───────── PAYWALL OVERLAY ───────── */
-.mt-paywall-overlay {
-  position: fixed;
-  inset: 0;
-  background: rgba(0, 0, 0, 0.85);
-  backdrop-filter: blur(8px);
-  -webkit-backdrop-filter: blur(8px);
-  z-index: 99999;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  padding: 20px;
-  animation: mt-fade-in 0.2s ease;
-}
+
+
+
+
+
+
+
+
+
+
+
 
 @keyframes mt-fade-in {
   from { opacity: 0; }
   to { opacity: 1; }
 }
 
-/* ───────── PAYWALL MODAL ───────── */
-.mt-paywall-modal {
-  position: relative;
-  background: var(--bg2, #1a1a1a);
-  border: 1px solid var(--bd, #333);
-  border-radius: 18px;
-  max-width: 920px;
-  width: 100%;
-  max-height: 90vh;
-  overflow-y: auto;
-  box-shadow: 0 20px 80px rgba(0, 0, 0, 0.5);
-  padding: 32px 28px;
-  animation: mt-slide-up 0.3s ease;
-}
+
 
 @keyframes mt-slide-up {
   from { transform: translateY(20px); opacity: 0; }
   to { transform: translateY(0); opacity: 1; }
 }
 
-.mt-paywall-close {
-  position: absolute;
-  top: 16px;
-  right: 16px;
-  width: 36px;
-  height: 36px;
-  border-radius: 50%;
-  background: rgba(0, 0, 0, 0.4);
-  border: 1px solid var(--bd, #333);
-  color: var(--t2, #aaa);
-  font-size: 22px;
-  font-weight: 300;
-  cursor: pointer;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  transition: all 0.15s ease;
-  line-height: 1;
-}
 
-.mt-paywall-close:hover {
-  background: rgba(255, 255, 255, 0.1);
-  color: var(--t1, #fff);
-  border-color: var(--gold, #e9b446);
-}
 
-/* ───────── PAYWALL HEADER ───────── */
-.mt-paywall-header {
-  text-align: center;
-  margin-bottom: 28px;
-  padding-bottom: 22px;
-  border-bottom: 1px solid var(--bd, #333);
-}
 
-.mt-paywall-icon {
-  font-size: 48px;
-  margin-bottom: 8px;
-}
 
-.mt-paywall-title {
-  font-family: var(--display, 'Fraunces', serif);
-  font-size: 24px;
-  font-weight: 800;
-  color: var(--t1, #fff);
-  margin-bottom: 6px;
-  letter-spacing: -0.01em;
-}
 
-.mt-paywall-subtitle {
-  font-size: 14px;
-  color: var(--t2, #aaa);
-  line-height: 1.5;
-  max-width: 520px;
-  margin: 0 auto;
-}
 
-/* ───────── PAYWALL TIERS ───────── */
-.mt-paywall-tiers {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-  gap: 16px;
-  margin-bottom: 24px;
-}
 
-.mt-paywall-tier {
-  position: relative;
-  padding: 24px 22px;
-  background: var(--ele, #222);
-  border: 2px solid var(--bd, #333);
-  border-radius: 14px;
-  transition: all 0.2s ease;
-}
 
-.mt-paywall-tier:hover {
-  transform: translateY(-2px);
-  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.3);
-}
 
-.mt-paywall-tier-recommended {
-  border-color: var(--gold, #e9b446);
-  background: linear-gradient(135deg, rgba(233, 180, 70, 0.06), var(--ele, #222));
-  box-shadow: 0 0 0 4px rgba(233, 180, 70, 0.08);
-}
 
-.mt-paywall-badge {
-  position: absolute;
-  top: -10px;
-  left: 50%;
-  transform: translateX(-50%);
-  background: var(--gold, #e9b446);
-  color: #0F0605;
-  padding: 4px 12px;
-  border-radius: 12px;
-  font-family: var(--mono, monospace);
-  font-size: 10px;
-  font-weight: 800;
-  letter-spacing: 1.2px;
-  text-transform: uppercase;
-}
 
-.mt-paywall-tier-name {
-  font-family: var(--display, 'Fraunces', serif);
-  font-size: 22px;
-  font-weight: 800;
-  margin-bottom: 8px;
-  color: var(--t1, #fff);
-}
 
-.mt-paywall-tier-standard .mt-paywall-tier-name {
-  color: var(--blue, #4a90d9);
-}
 
-.mt-paywall-tier-pro .mt-paywall-tier-name {
-  color: var(--gold, #e9b446);
-}
 
-.mt-paywall-tier-price {
-  font-family: var(--mono, monospace);
-  font-size: 32px;
-  font-weight: 800;
-  color: var(--t1, #fff);
-  margin-bottom: 14px;
-  line-height: 1;
-}
 
-.mt-paywall-tier-price span {
-  font-size: 14px;
-  color: var(--t3, #888);
-  font-weight: 400;
-  margin-left: 4px;
-}
 
-.mt-paywall-tier-features {
-  list-style: none;
-  margin: 0 0 18px 0;
-  padding: 0;
-  font-size: 13px;
-  line-height: 1.7;
-  color: var(--t2, #ccc);
-}
 
-.mt-paywall-tier-features li {
-  padding: 4px 0;
-  padding-left: 4px;
-}
 
-.mt-paywall-tier-features li strong {
-  color: var(--t1, #fff);
-}
 
-/* ───────── CTA BUTTONS ───────── */
-.mt-paywall-cta {
-  width: 100%;
-  padding: 12px 20px;
-  background: var(--blue, #4a90d9);
-  color: #fff;
-  border: none;
-  border-radius: 10px;
-  font-family: var(--display, 'Fraunces', serif);
-  font-size: 15px;
-  font-weight: 700;
-  cursor: pointer;
-  transition: all 0.15s ease;
-  letter-spacing: 0.2px;
-}
 
-.mt-paywall-cta:hover {
-  background: var(--blue-hover, #3578bf);
-  transform: translateY(-1px);
-  box-shadow: 0 6px 18px rgba(74, 144, 217, 0.3);
-}
 
-.mt-paywall-cta-pro {
-  background: var(--gold, #e9b446);
-  color: #0F0605;
-}
 
-.mt-paywall-cta-pro:hover {
-  background: var(--gold-hover, #d4a13e);
-  box-shadow: 0 6px 18px rgba(233, 180, 70, 0.3);
-}
 
-/* ───────── PAYWALL FOOTER ───────── */
-.mt-paywall-footer {
-  text-align: center;
-  font-size: 12px;
-  color: var(--t3, #888);
-  padding-top: 18px;
-  border-top: 1px solid var(--bd, #333);
-}
 
-.mt-paywall-link {
-  color: var(--blue, #4a90d9);
-  text-decoration: none;
-  font-family: var(--mono, monospace);
-  font-size: 11px;
-  letter-spacing: 0.5px;
-}
 
-.mt-paywall-link:hover {
-  color: var(--gold, #e9b446);
-  text-decoration: underline;
-}
 
-.mt-paywall-link-btn {
-  background: none;
-  border: none;
-  cursor: pointer;
-  padding: 0;
-}
 
-.mt-paywall-divider {
-  margin: 0 8px;
-  color: var(--t3, #888);
-}
 
-/* ───────── SIDEBAR TIER BADGE ───────── */
-.mt-tier-badge {
-  margin: 12px;
-  padding: 10px 12px;
-  background: var(--ele, #222);
-  border: 1px solid var(--bd, #333);
-  border-radius: 10px;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 8px;
-  flex-wrap: wrap;
-}
 
-.mt-tier-badge-free {
-  border-left: 3px solid var(--t3, #888);
-}
 
-.mt-tier-badge-standard {
-  border-left: 3px solid var(--blue, #4a90d9);
-}
 
-.mt-tier-badge-pro {
-  border-left: 3px solid var(--gold, #e9b446);
-  background: linear-gradient(135deg, rgba(233, 180, 70, 0.04), var(--ele, #222));
-}
 
-.mt-tier-badge-label {
-  font-family: var(--mono, monospace);
-  font-size: 11px;
-  font-weight: 700;
-  letter-spacing: 0.8px;
-  color: var(--t1, #fff);
-}
 
-.mt-tier-badge-cta {
-  background: var(--gold, #e9b446);
-  color: #0F0605;
-  border: none;
-  padding: 4px 10px;
-  border-radius: 12px;
-  font-family: var(--mono, monospace);
-  font-size: 10px;
-  font-weight: 800;
-  letter-spacing: 0.8px;
-  cursor: pointer;
-  transition: all 0.15s ease;
-}
 
-.mt-tier-badge-cta:hover {
-  background: var(--gold-hover, #d4a13e);
-  transform: translateY(-1px);
-  box-shadow: 0 4px 12px rgba(233, 180, 70, 0.3);
-}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 /* ───────── MOBILE ───────── */
-@media (max-width: 720px) {
-  .mt-paywall-modal {
-    padding: 24px 20px;
-    border-radius: 14px;
-  }
-  
-  .mt-paywall-title {
-    font-size: 20px;
-  }
-  
-  .mt-paywall-icon {
-    font-size: 40px;
-  }
-  
-  .mt-paywall-tiers {
-    grid-template-columns: 1fr;
-  }
-  
-  .mt-paywall-tier-price {
-    font-size: 28px;
-  }
-  
-  .mt-tier-badge {
-    margin: 8px;
-    padding: 8px 10px;
-  }
-  
-  .mt-tier-badge-cta {
-    font-size: 9px;
-    padding: 3px 8px;
-  }
-}
+
 
 
 /* CHEAT-CARD (auto-injected) */

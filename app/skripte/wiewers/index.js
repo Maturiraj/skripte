@@ -12,6 +12,7 @@ const SociologijaViewer = dynamic(() => import('./soc/SociologijaViewer'), { ssr
 const MatematikaViewer = dynamic(() => import('./mat/MatematikaViewer'), { ssr: false })
 const StructuredSkriptaViewer = dynamic(() => import('./shared/StructuredSkriptaViewer'), { ssr: false })
 const BasicSubjectViewer = dynamic(() => import('./fallback/BasicSubjectViewer'), { ssr: false })
+const SkriptaPig = dynamic(() => import('./pig/SkriptaPig'), { ssr: false })
 
 const SUBJECT_VIEWERS = {
   hrv: HrvatskiViewer,
@@ -22,6 +23,7 @@ const SUBJECT_VIEWERS = {
   // Predmeti generirani preko scripts/gen-skripta.mjs (vidi lib/data/subjectCategories.js)
   // svi dijele isti generički prikaz strukturiranog sadržaja.
   ...Object.fromEntries(getMissingSubjectIds().map((id) => [id, StructuredSkriptaViewer])),
+  pig: SkriptaPig,
 }
 
 export function getSubjectViewer(subjectId) {

@@ -1,6 +1,6 @@
 'use client'
 import { useState } from 'react'
-import s from '../slike.module.css'
+import s from '../../lekcija/slike.module.css'
 
 // Autorski shematski crteži. Boje: zelena bakterija, plava DNA domaćina, ružičasta virusna nukleinska kiselina, žuta preneseni gen.
 const Z = '#4ade80', TZ = '#0d3b33', R = '#fb7185', TR = '#9f1239', P = '#38bdf8', ZU = '#fbbf24', S = '#94a3b8', T = '#2dd4bf', TLO = '#04181b'

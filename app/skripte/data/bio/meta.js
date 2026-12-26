@@ -1,10 +1,10 @@
 // Popis poglavlja Biologije. Raspored kataloških stavki po poglavljima je u katalog.json.
-// `implemented` je true tek kad poglavlje pokriva sve svoje stavke (vidi __tests__/skripte/biologija.test.jsx).
+// `implemented` je true tek kad poglavlje pokriva sve svoje stavke (vidi __tests__/skripte/predmeti.test.js).
 const P = (broj, cjelina, naslov, opis, implemented = false) => ({
   id: 'poglavlje-' + String(broj).padStart(2, '0'), broj, cjelina, naslov, opis, implemented,
 })
 
-export const BIO_CJELINE = [
+const cjeline = [
   { id: 'A', naslov: 'Od molekule do organizma' },
   { id: 'B', naslov: 'Energija u stanici i biljci' },
   { id: 'C', naslov: 'Tijelo u ravnoteži' },
@@ -15,7 +15,7 @@ export const BIO_CJELINE = [
   { id: 'H', naslov: 'Znanstveni pristup' },
 ]
 
-export const BIO_POGLAVLJA_META = [
+const poglavlja = [
   P(1, 'A', 'Od molekule do biosfere', 'Razine organizacije, tkiva i organi, omjer površine i volumena', true),
   P(2, 'A', 'Voda i biomolekule', 'Biogeni elementi, kemijske veze, ugljikohidrati, lipidi, proteini i nukleinske kiseline', true),
   P(3, 'A', 'Građa stanice', 'Prokariotska i eukariotska stanica, organeli, mikroskop i stvarna veličina', true),
@@ -55,3 +55,14 @@ export const BIO_POGLAVLJA_META = [
   P(37, 'H', 'Podatci i zaključci', 'Tablice, grafovi, izračuni i zaključak koji slijedi iz podataka'),
   P(38, 'H', 'Izvori, etika i velika otkrića', 'Pouzdanost izvora, navođenje, pokusi na živim bićima i povijest biologije'),
 ]
+
+export const PREDMET = {
+  id: 'bio',
+  boja: '#2dd4bf',
+  // Povećalo nad biljnim stanicama, autorski crtež.
+  znak: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200"><clipPath id="l"><circle cx="86" cy="86" r="70"/></clipPath><circle cx="86" cy="86" r="70" fill="#062a2a"/><g clip-path="url(#l)"><rect x="20" y="24" width="40" height="46" rx="8" fill="#0d4a40" stroke="#4ade80" stroke-width="2.5"/><circle cx="34" cy="41" r="6" fill="#2dd4bf"/><ellipse cx="32" cy="58" rx="4.5" ry="3" fill="#4ade80"/><ellipse cx="41" cy="52" rx="4.5" ry="3" fill="#4ade80"/><ellipse cx="50" cy="58" rx="4.5" ry="3" fill="#4ade80"/><rect x="64" y="24" width="40" height="46" rx="8" fill="#0d4a40" stroke="#4ade80" stroke-width="2.5"/><circle cx="78" cy="41" r="6" fill="#2dd4bf"/><ellipse cx="76" cy="58" rx="4.5" ry="3" fill="#4ade80"/><ellipse cx="85" cy="52" rx="4.5" ry="3" fill="#4ade80"/><ellipse cx="94" cy="58" rx="4.5" ry="3" fill="#4ade80"/><rect x="108" y="24" width="40" height="46" rx="8" fill="#0d4a40" stroke="#4ade80" stroke-width="2.5"/><circle cx="122" cy="41" r="6" fill="#2dd4bf"/><ellipse cx="120" cy="58" rx="4.5" ry="3" fill="#4ade80"/><ellipse cx="129" cy="52" rx="4.5" ry="3" fill="#4ade80"/><ellipse cx="138" cy="58" rx="4.5" ry="3" fill="#4ade80"/><rect x="152" y="24" width="40" height="46" rx="8" fill="#0d4a40" stroke="#4ade80" stroke-width="2.5"/><circle cx="166" cy="41" r="6" fill="#2dd4bf"/><ellipse cx="164" cy="58" rx="4.5" ry="3" fill="#4ade80"/><ellipse cx="173" cy="52" rx="4.5" ry="3" fill="#4ade80"/><ellipse cx="182" cy="58" rx="4.5" ry="3" fill="#4ade80"/><rect x="0" y="74" width="40" height="46" rx="8" fill="#0d4a40" stroke="#4ade80" stroke-width="2.5"/><circle cx="14" cy="91" r="6" fill="#2dd4bf"/><ellipse cx="12" cy="108" rx="4.5" ry="3" fill="#4ade80"/><ellipse cx="21" cy="102" rx="4.5" ry="3" fill="#4ade80"/><ellipse cx="30" cy="108" rx="4.5" ry="3" fill="#4ade80"/><rect x="44" y="74" width="40" height="46" rx="8" fill="#0d4a40" stroke="#4ade80" stroke-width="2.5"/><circle cx="58" cy="91" r="6" fill="#2dd4bf"/><ellipse cx="56" cy="108" rx="4.5" ry="3" fill="#4ade80"/><ellipse cx="65" cy="102" rx="4.5" ry="3" fill="#4ade80"/><ellipse cx="74" cy="108" rx="4.5" ry="3" fill="#4ade80"/><rect x="88" y="74" width="40" height="46" rx="8" fill="#0d4a40" stroke="#4ade80" stroke-width="2.5"/><circle cx="102" cy="91" r="6" fill="#2dd4bf"/><ellipse cx="100" cy="108" rx="4.5" ry="3" fill="#4ade80"/><ellipse cx="109" cy="102" rx="4.5" ry="3" fill="#4ade80"/><ellipse cx="118" cy="108" rx="4.5" ry="3" fill="#4ade80"/><rect x="132" y="74" width="40" height="46" rx="8" fill="#0d4a40" stroke="#4ade80" stroke-width="2.5"/><circle cx="146" cy="91" r="6" fill="#2dd4bf"/><ellipse cx="144" cy="108" rx="4.5" ry="3" fill="#4ade80"/><ellipse cx="153" cy="102" rx="4.5" ry="3" fill="#4ade80"/><ellipse cx="162" cy="108" rx="4.5" ry="3" fill="#4ade80"/><rect x="20" y="124" width="40" height="46" rx="8" fill="#0d4a40" stroke="#4ade80" stroke-width="2.5"/><circle cx="34" cy="141" r="6" fill="#2dd4bf"/><ellipse cx="32" cy="158" rx="4.5" ry="3" fill="#4ade80"/><ellipse cx="41" cy="152" rx="4.5" ry="3" fill="#4ade80"/><ellipse cx="50" cy="158" rx="4.5" ry="3" fill="#4ade80"/><rect x="64" y="124" width="40" height="46" rx="8" fill="#0d4a40" stroke="#4ade80" stroke-width="2.5"/><circle cx="78" cy="141" r="6" fill="#2dd4bf"/><ellipse cx="76" cy="158" rx="4.5" ry="3" fill="#4ade80"/><ellipse cx="85" cy="152" rx="4.5" ry="3" fill="#4ade80"/><ellipse cx="94" cy="158" rx="4.5" ry="3" fill="#4ade80"/><rect x="108" y="124" width="40" height="46" rx="8" fill="#0d4a40" stroke="#4ade80" stroke-width="2.5"/><circle cx="122" cy="141" r="6" fill="#2dd4bf"/><ellipse cx="120" cy="158" rx="4.5" ry="3" fill="#4ade80"/><ellipse cx="129" cy="152" rx="4.5" ry="3" fill="#4ade80"/><ellipse cx="138" cy="158" rx="4.5" ry="3" fill="#4ade80"/><rect x="152" y="124" width="40" height="46" rx="8" fill="#0d4a40" stroke="#4ade80" stroke-width="2.5"/><circle cx="166" cy="141" r="6" fill="#2dd4bf"/><ellipse cx="164" cy="158" rx="4.5" ry="3" fill="#4ade80"/><ellipse cx="173" cy="152" rx="4.5" ry="3" fill="#4ade80"/><ellipse cx="182" cy="158" rx="4.5" ry="3" fill="#4ade80"/></g><circle cx="86" cy="86" r="70" fill="none" stroke="#2dd4bf" stroke-width="8"/><path d="M138 138 182 182" stroke="#2dd4bf" stroke-width="15" stroke-linecap="round"/><path d="M42 62a50 50 0 0 1 30-26" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="5" stroke-linecap="round"/></svg>',
+  uvod: 'Od stanice do ekosustava, s crtežima koje možeš istraživati, riješenim primjerima i vježbama prema katalogu.',
+  izvor: { naziv: 'Ispitni katalog iz Biologije, NCVVO', url: 'https://www.ncvvo.hr/wp-content/uploads/2026/09/BIO-2027.pdf' },
+  cjeline,
+  poglavlja,
+}

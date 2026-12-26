@@ -1,6 +1,6 @@
 import { HRV_POGAVLJA_META } from './data/hrv-components/index'
 import { CHAPTER_LIST } from './data/hrv-components/chapters'
-import { BIO_POGLAVLJA_META } from './data/bio/meta'
+import { PREDMET as BIO } from './data/bio/meta'
 import { SOC_POGLAVLJA_META } from './data/sociologija/index'
 
 export const SKRIPTE = [
@@ -266,7 +266,7 @@ export const SKRIPTE = [
       {
         id: "SKR",
         label: "Skripta za maturu",
-        poglavlja: BIO_POGLAVLJA_META.filter(m => m.implemented).map(({ id, naslov, opis }) => ({ id, naziv: naslov, teme: [opis] })),
+        poglavlja: BIO.poglavlja.filter(m => m.implemented).map(({ id, naslov, opis }) => ({ id, naziv: naslov, teme: [opis] })),
       },
     ],
   },

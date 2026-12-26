@@ -1,14 +1,19 @@
 'use client'
 import { useEffect, useState } from 'react'
 import Lekcija from './Lekcija'
+import Znak from './Znak'
 import s from './lekcija.module.css'
 
-/** Popis poglavlja i čitanje odabranog. Poglavlje se učitava tek pri otvaranju. */
-export default function PredmetViewer({ predmet, subject, onBack, chapter, meta, cjeline, ucitaj, slike, boja, Znak, uvod, izvor }) {
+/**
+ * Popis poglavlja i čitanje odabranog.
+ * `predmet` je PREDMET iz meta.js predmeta, a `ucitaj` funkcije iz poglavlja/index.js.
+ */
+export default function PredmetViewer({ predmet, ucitaj, subject, onBack, chapter }) {
+  const { boja, znak, uvod, izvor, cjeline, poglavlja } = predmet
   const [odabrano, setOdabrano] = useState(chapter || null)
   const [ucitano, setUcitano] = useState({})
   const [pokusaj, setPokusaj] = useState(0)
-  const gotova = meta.filter(m => m.implemented)
+  const gotova = poglavlja.filter(m => m.implemented)
   const m = gotova.find(x => x.id === odabrano)
   const p = m && ucitano[m.id]
 
@@ -16,7 +21,7 @@ export default function PredmetViewer({ predmet, subject, onBack, chapter, meta,
     if (!m || (p && p !== 'greska')) return
     let vrijedi = true
     ucitaj[m.id]().then(
-      mod => { if (vrijedi) setUcitano(u => ({ ...u, [m.id]: { ...mod.default, id: m.id } })) },
+      sadrzaj => { if (vrijedi) setUcitano(u => ({ ...u, [m.id]: { ...sadrzaj, id: m.id } })) },
       () => { if (vrijedi) setUcitano(u => ({ ...u, [m.id]: 'greska' })) })
     return () => { vrijedi = false }
     // p namjerno nije ovisnost: pogreška se ponavlja samo na zahtjev.
@@ -30,7 +35,7 @@ export default function PredmetViewer({ predmet, subject, onBack, chapter, meta,
       <button type="button" className={s.glavni} style={{ '--a': boja }} onClick={() => setPokusaj(pokusaj + 1)}>Učitaj ponovno</button></div>
     if (!p) return <p className={s.poruka} role="status">Učitavam poglavlje…</p>
     const i = gotova.indexOf(m)
-    return <Lekcija key={m.id} predmet={predmet} p={p} slike={{ ...slike, ...p.slike }} boja={boja} Znak={Znak} onBack={() => otvori(null)}
+    return <Lekcija key={m.id} predmet={predmet} p={p} onBack={() => otvori(null)}
       prev={gotova[i - 1]} next={gotova[i + 1]} onOtvori={otvori} />
   }
 
@@ -42,13 +47,13 @@ export default function PredmetViewer({ predmet, subject, onBack, chapter, meta,
           <p className={s.oznaka}>Matura 2026./2027.</p>
           <h1>{subject.name}</h1>
           <p className={s.uvod}>{uvod}</p>
-          {izvor && <a className={s.izvor} href={izvor[1]} target="_blank" rel="noopener noreferrer">{izvor[0]}</a>}
+          <a className={s.izvor} href={izvor.url} target="_blank" rel="noopener noreferrer">{izvor.naziv}</a>
         </div>
-        {Znak && <div className={s.znak} aria-hidden="true"><Znak /></div>}
+        <Znak svg={znak} />
       </header>
       {cjeline.map(c => <section key={c.id} className={s.cjelina}>
         <h2>{c.naslov}</h2>
-        <ol>{meta.filter(x => x.cjelina === c.id).map(x => <li key={x.id}>
+        <ol>{poglavlja.filter(x => x.cjelina === c.id).map(x => <li key={x.id}>
           {x.implemented
             ? <button type="button" onClick={() => otvori(x.id)}><i>{x.broj}</i><span><strong>{x.naslov}</strong><small>{x.opis}</small></span></button>
             : <div><i>{x.broj}</i><span><strong>{x.naslov}</strong><small>U pripremi · {x.opis}</small></span></div>}

@@ -1,6 +1,6 @@
 'use client'
 import { useState } from 'react'
-import s from '../slike.module.css'
+import s from '../../lekcija/slike.module.css'
 
 // Autorski shematski crteži uz poglavlje 2. Kisik je ružičast, vodik bijel, vodikova veza isprekidana.
 const T = '#2dd4bf', R = '#fb7185', P = '#38bdf8', ZU = '#fbbf24', Z = '#4ade80', S = '#94a3b8', TAMNA = '#04181b'

@@ -1,8 +1,9 @@
 import s from './lekcija.module.css'
 
-// Dopušteno je samo **podebljano**. Tekst se ne umeće kao HTML.
+// Dopušteno je **podebljano** i *kurziv* (znanstveni nazivi, naslovi djela). Tekst se ne umeće kao HTML.
 export function T({ children }) {
-  return String(children).split('**').map((d, i) => i % 2 ? <strong key={i}>{d}</strong> : d)
+  return String(children).split(/(\*\*.+?\*\*|\*[^\s*][^*]*\*)/).map((d, i) =>
+    i % 2 === 0 ? d : d.startsWith('**') ? <strong key={i}>{d.slice(2, -2)}</strong> : <em key={i}>{d.slice(1, -1)}</em>)
 }
 
 // Jedino mjesto na kojem se prikazuju objašnjenja, pa se ovdje priključuje provjera plana.

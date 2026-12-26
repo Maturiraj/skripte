@@ -14,9 +14,6 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import { useAuth } from '@/lib/hooks/useAuth';
 import { postaviPlan, posaljiPrijavu } from './racun';
 
-// ── Paywall CSS (injected once globally) ──────────────────────────────────────
-const PAYWALL_CSS = `.mt-paywall-overlay{position:fixed;inset:0;background:rgba(0,0,0,.88);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);z-index:99999;display:flex;align-items:center;justify-content:center;padding:20px;animation:mt-fade-in .2s ease}@keyframes mt-fade-in{from{opacity:0}to{opacity:1}}.mt-paywall-modal{position:relative;background:#161616;border:1px solid #2a2a2a;border-radius:20px;max-width:920px;width:100%;max-height:90vh;overflow-y:auto;box-shadow:0 24px 100px rgba(0,0,0,.7);padding:36px 32px;animation:mt-slide-up .3s cubic-bezier(.16,1,.3,1)}@keyframes mt-slide-up{from{transform:translateY(24px);opacity:0}to{transform:translateY(0);opacity:1}}.mt-paywall-close{position:absolute;top:16px;right:16px;width:36px;height:36px;border-radius:50%;background:rgba(255,255,255,.04);border:1px solid #333;color:#666;font-size:22px;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:all .15s ease;line-height:1}.mt-paywall-close:hover{background:rgba(255,255,255,.1);color:#fff;border-color:#555}.mt-paywall-header{text-align:center;margin-bottom:32px;padding-bottom:24px;border-bottom:1px solid #252525}.mt-paywall-icon{font-size:52px;margin-bottom:10px;filter:drop-shadow(0 0 16px rgba(75,123,255,.4))}.mt-paywall-title{font-size:24px;font-weight:800;color:#fff;margin-bottom:8px;letter-spacing:-.02em}.mt-paywall-subtitle{font-size:14px;color:#888;line-height:1.6;max-width:520px;margin:0 auto}.mt-paywall-tiers{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px;margin-bottom:24px}.mt-paywall-tier{position:relative;padding:26px 24px;background:#1c1c1c;border:1.5px solid #2e2e2e;border-radius:16px;transition:all .2s ease}.mt-paywall-tier:hover{transform:translateY(-3px)}.mt-paywall-tier-standard{border-color:#3d2010}.mt-paywall-tier-standard:hover{box-shadow:0 8px 32px rgba(255,107,43,.15)}.mt-paywall-tier-pro{border-color:#1a2040}.mt-paywall-tier-pro:hover{box-shadow:0 8px 32px rgba(75,123,255,.15)}.mt-paywall-tier-standard.mt-paywall-tier-recommended{border-color:#ff6b2b;background:linear-gradient(160deg,rgba(255,107,43,.08) 0%,#1c1c1c 60%);box-shadow:0 0 0 3px rgba(255,107,43,.12),0 8px 40px rgba(255,107,43,.12)}.mt-paywall-tier-pro.mt-paywall-tier-recommended{border-color:#4b7bff;background:linear-gradient(160deg,rgba(75,123,255,.1) 0%,#1c1c1c 60%);box-shadow:0 0 0 3px rgba(75,123,255,.15),0 8px 40px rgba(75,123,255,.15)}.mt-paywall-badge{position:absolute;top:-11px;left:50%;transform:translateX(-50%);padding:4px 14px;border-radius:99px;font-size:10px;font-weight:800;letter-spacing:1.4px;text-transform:uppercase;white-space:nowrap}.mt-paywall-tier-standard .mt-paywall-badge{background:linear-gradient(90deg,#e55a1f,#ff6b2b);color:#fff;box-shadow:0 2px 12px rgba(255,107,43,.45)}.mt-paywall-tier-pro .mt-paywall-badge{background:linear-gradient(90deg,#3a67e8,#4b7bff);color:#fff;box-shadow:0 2px 12px rgba(75,123,255,.45)}.mt-paywall-tier-name{font-size:20px;font-weight:800;margin-bottom:6px}.mt-paywall-tier-standard .mt-paywall-tier-name{color:#ff6b2b;text-shadow:0 0 20px rgba(255,107,43,.3)}.mt-paywall-tier-pro .mt-paywall-tier-name{color:#4b7bff;text-shadow:0 0 20px rgba(75,123,255,.3)}.mt-paywall-tier-price{font-size:34px;font-weight:800;color:#fff;margin-bottom:16px;line-height:1}.mt-paywall-tier-price span{font-size:14px;color:#555;font-weight:400;margin-left:4px}.mt-paywall-tier-features{list-style:none;margin:0 0 20px;padding:0;font-size:13px;line-height:1;color:#999}.mt-paywall-tier-features li{padding:6px 0;border-bottom:1px solid #222;display:flex;gap:8px;align-items:flex-start}.mt-paywall-tier-features li:last-child{border-bottom:none}.mt-paywall-tier-features li strong{color:#ddd}.mt-paywall-cta{width:100%;padding:13px 20px;border:none;border-radius:11px;font-size:15px;font-weight:700;cursor:pointer;transition:all .18s ease;letter-spacing:.2px}.mt-paywall-tier-standard .mt-paywall-cta{background:linear-gradient(135deg,#e55a1f,#ff6b2b);color:#fff;box-shadow:0 4px 20px rgba(255,107,43,.25)}.mt-paywall-tier-standard .mt-paywall-cta:hover{box-shadow:0 6px 28px rgba(255,107,43,.45);transform:translateY(-1px)}.mt-paywall-tier-pro .mt-paywall-cta{background:linear-gradient(135deg,#3a67e8,#4b7bff);color:#fff;box-shadow:0 4px 20px rgba(75,123,255,.25)}.mt-paywall-tier-pro .mt-paywall-cta:hover{box-shadow:0 6px 28px rgba(75,123,255,.45);transform:translateY(-1px)}.mt-paywall-footer{text-align:center;font-size:12px;color:#555;padding-top:20px;border-top:1px solid #222}.mt-paywall-link{color:#4b7bff;text-decoration:none;font-size:11px;letter-spacing:.5px;transition:color .15s}.mt-paywall-link:hover{color:#ff6b2b}@media(max-width:720px){.mt-paywall-modal{padding:24px 18px;border-radius:16px}.mt-paywall-tiers{grid-template-columns:1fr}}`;
-
 function buildHrvConsistencyPatch(chapterId) {
   return `
 (function(){
@@ -89,7 +86,6 @@ function buildHrvConsistencyPatch(chapterId) {
         (function(idx, tb){
           tb.addEventListener('click', function(){
             clearTimeout(_t);
-            if(tb.querySelector('.tab-lock')) return;       // PRO-locked → ne markiraj
             _t = setTimeout(function(){ mark(idx); }, 8000);
           });
         })(j, tabs[j]);
@@ -123,7 +119,6 @@ function buildHrvConsistencyPatch(chapterId) {
 
   function normalizePracticeTabs(){
     if(!enableLegacyPracticeCompat) return;
-    var paid = _isPaidTier();
     ensurePracticeTabVisualParityStyle();
     var rows = Array.prototype.slice.call(document.querySelectorAll('[role="tablist"], .tabs')).filter(function(row){
       return row && row.querySelectorAll('.tab, .tab-btn').length >= 8;
@@ -133,11 +128,7 @@ function buildHrvConsistencyPatch(chapterId) {
       if(!tab) return;
       var doneNode = tab.querySelector('.tab-done');
       var doneHtml = doneNode ? doneNode.outerHTML : '';
-      var hasLock = !!tab.querySelector('.tab-lock');
-      var lockHtml = (!paid && (hasLock || label === 'Drill' || label === 'Kviz' || label === 'Checkpoint'))
-        ? '<span class="tab-lock">PRO</span>'
-        : '';
-      tab.innerHTML = icon + ' ' + label + lockHtml + doneHtml;
+      tab.innerHTML = icon + ' ' + label + doneHtml;
       tab.setAttribute('aria-label', label);
     }
 
@@ -180,40 +171,13 @@ function buildHrvConsistencyPatch(chapterId) {
       '.tabs .tab,.tabs .tab-btn,[role="tablist"] .tab,[role="tablist"] .tab-btn{padding:7px 16px;font-size:11px!important;font-weight:600!important;color:var(--t2)!important;cursor:pointer;border-radius:5px;transition:all .18s;white-space:nowrap;font-family:var(--mono)!important;position:relative;z-index:1;background:transparent!important;border:none;line-height:normal;min-height:44px!important;letter-spacing:normal!important}' +
       '.tabs .tab.on,.tabs .tab-btn.on,[role="tablist"] .tab.on,[role="tablist"] .tab-btn.on{background:linear-gradient(135deg,var(--bronze-d),var(--bronze),var(--gold))!important;color:#0F0605!important;font-weight:700!important;box-shadow:0 2px 18px rgba(220,50,47,.35),inset 0 1px 0 rgba(255,255,255,.1)}' +
       '.tabs .tab:focus-visible,.tabs .tab-btn:focus-visible,[role="tablist"] .tab:focus-visible,[role="tablist"] .tab-btn:focus-visible{outline:2px solid var(--gold)!important;outline-offset:3px;border-radius:4px}' +
-      '.tabs .tab-lock,[role="tablist"] .tab-lock{display:inline-flex;align-items:center;justify-content:center;font-family:var(--mono)!important;font-size:8px!important;font-weight:700!important;letter-spacing:1px!important;margin-left:5px;background:var(--dim-go);color:var(--gold)!important;border:1px solid var(--bd-go);border-radius:3px;padding:2px 6px;line-height:1}' +
       '.tabs .tab-badge,[role="tablist"] .tab-badge{display:inline-flex;align-items:center;justify-content:center;min-width:16px;height:16px;margin-left:6px;padding:0 5px;border-radius:999px;background:var(--dim-g);border:1px solid var(--bd-g);color:var(--green)!important;font-family:var(--mono)!important;font-size:9px!important;font-weight:700!important;line-height:1}' +
       '.tabs .tab-done,[role="tablist"] .tab-done{margin-left:5px;display:inline-flex;align-items:center;justify-content:center;font-family:var(--mono)!important;font-size:9px!important;font-weight:700!important;color:var(--green)!important}' +
       '@media(max-width:600px){.tabs,[role="tablist"]{position:fixed;top:0;left:0;right:0;width:100%;border-radius:0;padding:2px 4px 2px 50px;border:none;border-bottom:1px solid var(--bdm);background:rgba(15,6,5,.97);z-index:200;box-shadow:0 2px 12px rgba(0,0,0,.4)}.tabs .tab,.tabs .tab-btn,[role="tablist"] .tab,[role="tablist"] .tab-btn{font-size:8px!important;padding:5px 6px;letter-spacing:0!important;min-height:38px!important;flex-shrink:0;white-space:nowrap}}';
   }
 
-  // ── Jezična obitelj (h17–28): PRO-lock signal na tab5 (Scanner+Drill) i tab6 (Kviz) ──
-  // Kviz je već stvarno free-limitan preko _patchQuizFreeLimit (negejtano). Ovdje samo
-  // ujednačujemo VIZUALNI PRO badge — tier-svjesno (plaćeni ga NE vide, što statički
-  // badge u h17–18 nije poštivao) i dosljedno preko svih 12 poglavlja.
-  function ensureLangLockStyle(){
-    if(document.getElementById('mt-lang-lock')) return;
-    var st = document.createElement('style');
-    st.id = 'mt-lang-lock';
-    st.textContent = '.tabs .tab-lock,[role="tablist"] .tab-lock{display:inline-flex;align-items:center;justify-content:center;font-family:var(--mono)!important;font-size:8px!important;font-weight:700!important;letter-spacing:1px!important;margin-left:5px;background:var(--dim-go);color:var(--gold)!important;border:1px solid var(--bd-go);border-radius:3px;padding:2px 6px;line-height:1}';
-    document.head.appendChild(st);
-  }
-  function normalizeLangProLocks(){
-    if(chapterNum < 17 || chapterNum > 28) return;
-    ensureLangLockStyle();
-    var paid = _isPaidTier();
-    ['tab5','tab6'].forEach(function(id){
-      var tab = document.getElementById(id);
-      if(!tab) return;
-      var lock = tab.querySelector('.tab-lock');
-      if(paid){ if(lock && lock.parentNode) lock.parentNode.removeChild(lock); return; }
-      if(!lock){
-        var s = document.createElement('span');
-        s.className = 'tab-lock';
-        s.textContent = 'PRO';
-        tab.appendChild(s);
-      }
-    });
-  }
+
+
 
   function ensureCheckpointDom(){
     if(!enableCheckpointHostCompat) return;
@@ -268,79 +232,17 @@ function buildHrvConsistencyPatch(chapterId) {
     };
   }
 
-  function _isPaidTier(){
-    try{
-      var tier = window.__mtPlan || 'free';
-      if(tier === 'standard' || tier === 'pro') return true;
-      if(tier === 'free') return false;
-      if(typeof qzIsPaid === 'function') return !!qzIsPaid();
-      return false;
-    }catch(e){
-      return false;
-    }
-  }
 
-  function _showQuizPaywall(){
-    if(typeof window.__mtShowHrvPaywall === 'function'){
-      try { window.__mtShowHrvPaywall('drill'); return; } catch(e){}
-    }
-    if(typeof qzShowPaywall === 'function'){
-      try { qzShowPaywall(); return; } catch(e){}
-    }
-    if(typeof showHrvPaywall === 'function'){
-      try { showHrvPaywall('drill'); return; } catch(e){}
-    }
-  }
 
-  function _quizProgressIndex(){
-    if(typeof window.qzIdx === 'number') return window.qzIdx;
-    if(typeof window.qzI === 'number') return window.qzI;
-    if(window.qzState && typeof window.qzState.idx === 'number') return window.qzState.idx;
-    var nodes = [
-      document.getElementById('qz-idx-lbl'),
-      document.getElementById('qz-idx'),
-      document.querySelector('.qz-num'),
-      document.querySelector('.qz-prog-txt')
-    ];
-    for(var i=0;i<nodes.length;i++){
-      var node = nodes[i];
-      if(!node) continue;
-      var nums = String(node.textContent || '').match(/[0-9]+/g);
-      if(nums && nums.length >= 2){
-        var idx = parseInt(nums[0], 10) - 1;
-        if(!isNaN(idx)) return Math.max(0, idx);
-      }
-    }
-    return 0;
-  }
 
-  function _quizFreeLimit(){
-    var lim = (typeof QZ_FREE_LIMIT !== 'undefined' && Number(QZ_FREE_LIMIT) > 0) ? Number(QZ_FREE_LIMIT) : 5;
-    return lim;
-  }
 
-  function _maybeShowQuizPaywall(){
-    if(_isPaidTier()) return false;
-    if(document.getElementById('hrv-paywall-modal')) return true;
-    if(_quizProgressIndex() < _quizFreeLimit()) return false;
-    _showQuizPaywall();
-    return true;
-  }
 
-  function _patchQuizFreeLimit(){
-    if(window.__mtQuizFreeLimitPatch) return;
-    if(typeof window.qzNext === 'function'){
-      var origQzNext = window.qzNext;
-      window.qzNext = function(){
-        if(_maybeShowQuizPaywall()) return;
-        var out = origQzNext.apply(this, arguments);
-        setTimeout(_maybeShowQuizPaywall, 0);
-        return out;
-      };
-      try{ qzNext = window.qzNext; }catch(e){}
-    }
-    window.__mtQuizFreeLimitPatch = true;
-  }
+
+
+
+
+
+
 
   function _quizContainer(){
     return document.getElementById('qz-app') || document.getElementById('qz-wrap') || document.getElementById('qz') || document.getElementById('qz-body');
@@ -575,11 +477,6 @@ function buildHrvConsistencyPatch(chapterId) {
 
   function qzNext(){
     if(!qzState.started) return;
-    var freeLimit = (typeof QZ_FREE_LIMIT !== 'undefined' && Number(QZ_FREE_LIMIT) > 0) ? Number(QZ_FREE_LIMIT) : 5;
-    if(!_isPaidTier() && qzState.idx >= freeLimit - 1 && qzState.shuffled.length > freeLimit){
-      _showQuizPaywall();
-      return;
-    }
     if(qzState.idx >= qzState.shuffled.length - 1){
       qzResult();
       return;
@@ -755,7 +652,7 @@ function buildHrvConsistencyPatch(chapterId) {
       var node = layer.querySelector('.' + cls + '[data-mt-drill-node="' + key + '"]');
       if(!node){
         if(key === 'fc-host') node = layer.querySelector('.fc-wrap:not([data-mt-drill-node])');
-        else if(key === 'pg-host') node = layer.querySelector('.pro-gate:not([data-mt-drill-node])');
+        else if(key === 'pg-host') node = layer.querySelector('.mg-okvir:not([data-mt-drill-node])');
         else node = layer.querySelector('.' + cls + ':not([data-mt-drill-node])');
       }
       if(!node){
@@ -778,7 +675,7 @@ function buildHrvConsistencyPatch(chapterId) {
 
     var box = _ensureNode('box', 'box-int',
       '<div class="box-int-lbl">⚡ Drill — aktivno učenje</div>' +
-      '<div class="box-int-txt"><strong>15 više kartica + Matching + Spaced repetition</strong><br>Drill je aktivno učenje — 4× efikasnije od pasivnog čitanja. Svih 20 kartica + 9 pair matchingov.</div>'
+      '<div class="box-int-txt">Prisjeti se odgovora prije nego što okreneš karticu. Zatim spari pojmove i djela.</div>'
     );
 
     var sec1 = _ensureNode('sec1', 'sec-hdr',
@@ -794,7 +691,7 @@ function buildHrvConsistencyPatch(chapterId) {
     );
 
     var fcHost = _ensureNode('fc-host', 'fc-wrap');
-    var pgHost = _ensureNode('pg-host', 'pro-gate');
+    var pgHost = _ensureNode('pg-host', 'mg-okvir');
 
     if(!pgHost.querySelector('.mg-board') && !pgHost.querySelector('#mg-dynamic')){
       pgHost.innerHTML =
@@ -802,33 +699,6 @@ function buildHrvConsistencyPatch(chapterId) {
         '<div class="mg-stats"><span>spareno: <b id="mg-score">0</b> / <span id="mg-total">9</span></span></div>';
     }
 
-    if(chapterNum >= 11){
-      var ov = pgHost.querySelector('.pro-gate-overlay');
-      var ctx = 'drill_matching_h' + String(chapterNum).padStart(2, '0');
-      if(!ov){
-        ov = document.createElement('div');
-        ov.className = 'pro-gate-overlay';
-        ov.setAttribute('data-gate-state', 'visible');
-        ov.innerHTML =
-          '<div class="pro-gate-fade"></div>' +
-          '<div class="pro-gate-cta">' +
-            '<div class="pro-gate-label">9 <b>pair matching</b> vježbi — djelo → autor · pojam → epoha · stil → autor</div>' +
-            '<a class="pro-gate-btn" href="/pricing?ctx=' + ctx + '">Otključaj — 9,99€/mj</a>' +
-            '<div class="pro-gate-meta">Otkaži bilo kad · Free trial 7 dana</div>' +
-          '</div>';
-        pgHost.appendChild(ov);
-      } else {
-        var ovLabel = ov.querySelector('.pro-gate-label');
-        var ovBtn = ov.querySelector('.pro-gate-btn');
-        var ovMeta = ov.querySelector('.pro-gate-meta');
-        if(ovLabel) ovLabel.innerHTML = '9 <b>pair matching</b> vježbi — djelo → autor · pojam → epoha · stil → autor';
-        if(ovBtn){
-          ovBtn.textContent = 'Otključaj — 9,99€/mj';
-          ovBtn.setAttribute('href', '/pricing?ctx=' + ctx);
-        }
-        if(ovMeta) ovMeta.textContent = 'Otkaži bilo kad · Free trial 7 dana';
-      }
-    }
 
     var nav = _ensureNode('nav', 'nav-row',
       '<span class="nb" onclick="sw(4)">← Pojmovnik</span>' +
@@ -867,7 +737,7 @@ function buildHrvConsistencyPatch(chapterId) {
             id === 'mg-dynamic' ||
             cls.indexOf('mg-') !== -1 ||
             cls.indexOf('box-signal') !== -1 ||
-            cls.indexOf('pro-gate') !== -1;
+            cls.indexOf('mg-okvir') !== -1;
           if(isMatchChunk) pgHost.appendChild(ch);
           else fcHost.appendChild(ch);
         }
@@ -951,31 +821,6 @@ function buildHrvConsistencyPatch(chapterId) {
       if(actions){
         actions.className = 'fc-controls';
         if(!window.__mtH11DrillVisualHandlers){
-          window.__mtH11DrillIsPaid = function(){
-            var t = (document.body.getAttribute('data-tier') || 'free');
-            return t === 'standard' || t === 'pro';
-          };
-
-          window.__mtH11ShowDrillPaywall = function(){
-            var wrap = document.querySelector('#l5 .fc-wrap') || document.querySelector('.fc-wrap');
-            if(!wrap) return;
-            var existing = document.getElementById('fc-paywall');
-            if(existing){
-              if(existing.scrollIntoView) existing.scrollIntoView({behavior:'smooth', block:'center'});
-              return;
-            }
-            var chapter = chapterCode || ('h' + String(chapterNum).padStart(2, '0'));
-            var html =
-              '<div id="fc-paywall" class="drill-paywall" data-feature="drill-flashcards">' +
-                '<div class="drill-paywall-ico">🔓</div>' +
-                '<div class="drill-paywall-title">15 više kartica + Matching + Spaced repetition</div>' +
-                '<div class="drill-paywall-sub">Drill je aktivno učenje — 4× efikasnije od pasivnog čitanja. Svih 20 kartica + 9 pair matchingov.</div>' +
-                '<a class="pro-gate-btn" href="/pricing?ctx=drill_flashcards_' + chapter + '">Otključaj — 9,99€/mj</a>' +
-                '<div class="pro-gate-meta">Otkaži bilo kad · Free trial 7 dana</div>' +
-              '</div>';
-            wrap.insertAdjacentHTML('afterend', html);
-          };
-
           window.__mtH11DrillBuildDeck = function(){
             var src = Array.isArray(QUIZ_STD) ? QUIZ_STD.slice(0, 20) : [];
             var out = [];
@@ -1024,19 +869,6 @@ function buildHrvConsistencyPatch(chapterId) {
             var catF = document.querySelector('#drill-card .fc-front .fc-cat');
             var catB = document.querySelector('#drill-card .fc-back .fc-cat');
 
-            var freeLimit = _drillFreeLimit();
-            if(!window.__mtH11DrillIsPaid() && idx >= freeLimit){
-              idx = freeLimit - 1;
-              window.__mtH11DrillIdx = idx;
-              if(front) front.textContent = 'Otključaj svih 20 kartica';
-              if(catF) catF.textContent = 'FREE TIER — 5 / 20';
-              if(back) back.textContent = 'Pridruži se Standard planu za svih 20 flashcards + Matching igru + Spaced Repetition. Učenje je 4× brže s aktivnim drillom.';
-              if(catB) catB.textContent = 'UPGRADE';
-              if(count) count.innerHTML = '<b>' + freeLimit + '</b> / 20 · <span style="color:var(--gold)">Free limit</span>';
-              if(backWrap) backWrap.style.display = 'none';
-              window.__mtH11ShowDrillPaywall();
-              return;
-            }
 
             var card = deck[idx];
 
@@ -1062,8 +894,6 @@ function buildHrvConsistencyPatch(chapterId) {
             if(!Array.isArray(window.__mtH11DrillDeck) || !window.__mtH11DrillDeck.length) window.__mtH11DrillBuildDeck();
             if(!window.__mtH11DrillDeck || !window.__mtH11DrillDeck.length) return;
             var idx = (typeof window.__mtH11DrillIdx === 'number') ? window.__mtH11DrillIdx : 0;
-            var freeLimit = _drillFreeLimit();
-            if(!window.__mtH11DrillIsPaid() && idx >= freeLimit) idx = freeLimit - 1;
             if(idx > 0) idx--;
             else idx = window.__mtH11DrillDeck.length - 1;
             window.__mtH11DrillIdx = idx;
@@ -1377,8 +1207,7 @@ function buildHrvConsistencyPatch(chapterId) {
     var core =
       layer.querySelector('.cp-wrap[data-mt-cp-scaffold="1"]') ||
       layer.querySelector('.cp-wrap') ||
-      layer.querySelector('.pro-gate[data-mt-cp-scaffold="1"]') ||
-      layer.querySelector('.pro-gate');
+      layer.querySelector('.cp-okvir');
     if(!core){
       core = document.createElement('div');
       core.className = 'cp-wrap';
@@ -1463,11 +1292,10 @@ function buildHrvConsistencyPatch(chapterId) {
     }
   }
 
-  function applyDrillGateCompat(){
+  function pokreniDrillCompat(){
     if(!enableMatchingCompat) return;
     var lock = document.getElementById('h11-drill-lock') || document.querySelector('[id$="-drill-lock"]') || document.getElementById('drill-lock');
     var body = document.getElementById('h11-drill-body') || document.querySelector('[id$="-drill-body"]') || document.getElementById('drill-body');
-    // H01-H10 behavior: free users can enter drill and practice, paywall appears after free limit.
     if(lock) lock.style.display = 'none';
     if(body) body.style.display = 'block';
     if(typeof window.fcInit === 'function'){
@@ -1644,7 +1472,7 @@ function buildHrvConsistencyPatch(chapterId) {
     }
 
     // Chapters like H17/H18 can expose matching directly in #l5 without a
-    // .pro-gate wrapper. Convert legacy #mg-dynamic to #mg-board in-place.
+    // .mg-okvir wrapper. Convert legacy #mg-dynamic to #mg-board in-place.
     var rootDyn = document.getElementById('mg-dynamic');
     if(rootDyn){
       var rootBoard = document.getElementById('mg-board');
@@ -1659,14 +1487,10 @@ function buildHrvConsistencyPatch(chapterId) {
       }
     }
 
-    // Ensure matching gate clipping behaves like H10 even in chapters
-    // that don't set body[data-tier] / applyGateState natively.
-    var paid = _isPaidTier();
-    var hosts = document.querySelectorAll('#l5 .pro-gate');
+    var hosts = document.querySelectorAll('#l5 .mg-okvir');
     for(var h=0; h<hosts.length; h++){
       var host = hosts[h];
       if(!host || !host.style) continue;
-      host.style.overflow = 'hidden';
 
       // Legacy render path writes cards into #mg-dynamic while scaffold keeps
       // an empty #mg-board in front; hide empty board to avoid vertical offset.
@@ -1692,7 +1516,7 @@ function buildHrvConsistencyPatch(chapterId) {
         if(boardHasContent && dyn.style) dyn.style.display = 'none';
 
         // If legacy dynamic mode is active, normalize spacing/typography so
-        // gated preview rows align with H10 scaffold geometry.
+        // rows align with H10 scaffold geometry.
         if(!boardHasContent){
           var legacyGrid = dyn.querySelector('.mg-grid');
           if(legacyGrid && legacyGrid.style){
@@ -1714,7 +1538,7 @@ function buildHrvConsistencyPatch(chapterId) {
           }
 
           // Keep only the interactive matching grid in preview; legacy helper
-          // controls (difficulty/tips) should not appear in H10-like gated UI.
+          // controls (difficulty/tips) should not appear in this layout.
           var dynKids = dyn.children || [];
           for(var dk=0; dk<dynKids.length; dk++){
             var dynKid = dynKids[dk];
@@ -1726,19 +1550,12 @@ function buildHrvConsistencyPatch(chapterId) {
           }
 
           // Legacy chapters can leak extra matching tip cards into the same
-          // gated host; hide them to match H10/H11 unified layout.
+          // host; hide them to match H10/H11 unified layout.
           var hostTips = host.querySelectorAll('.box-signal');
           for(var ht=0; ht<hostTips.length; ht++){
             if(hostTips[ht] && hostTips[ht].style) hostTips[ht].style.display = 'none';
           }
 
-          // Some legacy tips can remain outside host as siblings in #l5.
-          if(!paid){
-            var layerTips = document.querySelectorAll('#l5 .box-signal');
-            for(var lt=0; lt<layerTips.length; lt++){
-              if(layerTips[lt] && layerTips[lt].style) layerTips[lt].style.display = 'none';
-            }
-          }
         }
       }
 
@@ -1747,27 +1564,6 @@ function buildHrvConsistencyPatch(chapterId) {
       var legacyStatus = host.querySelector('#mg-status, .mg-status');
       if(legacyStatus && legacyStatus.style) legacyStatus.style.display = 'none';
 
-      var preview = '';
-      try{
-        preview = (host.style.getPropertyValue('--gate-preview-height') || '').trim();
-        if(!preview && typeof getComputedStyle === 'function'){
-          preview = (getComputedStyle(host).getPropertyValue('--gate-preview-height') || '').trim();
-        }
-      }catch(e){ preview = ''; }
-      if(!preview) preview = '360px';
-
-      host.style.maxHeight = paid ? 'none' : preview;
-      host.style.minHeight = paid ? '' : preview;
-
-      var ov = host.querySelector('.pro-gate-overlay');
-      if(ov){
-        ov.setAttribute('data-gate-state', paid ? 'hidden' : 'visible');
-        var fade = ov.querySelector('.pro-gate-fade');
-        if(fade && fade.style){
-          fade.style.height = '';
-          fade.style.backgroundImage = '';
-        }
-      }
     }
   }
 
@@ -1818,63 +1614,14 @@ function buildHrvConsistencyPatch(chapterId) {
     _enforceDrillCardLimit20();
   }
 
-  function _drillProgressIndex(){
-    if(typeof window.fcIdx === 'number') return window.fcIdx;
-    if(typeof window.drillIdx === 'number') return window.drillIdx;
-    var count = document.getElementById('drill-count');
-    if(count){
-      var nums = String(count.textContent || '').match(/[0-9]+/g);
-      if(nums && nums.length >= 2){
-        var idx = parseInt(nums[0], 10) - 1;
-        if(!isNaN(idx)) return Math.max(0, idx);
-      }
-    }
-    if(typeof window.__mtDrillActionCount === 'number') return window.__mtDrillActionCount;
-    return 0;
-  }
 
-  function _drillFreeLimit(){
-    var lim = (typeof FC_FREE_LIMIT !== 'undefined' && Number(FC_FREE_LIMIT) > 0) ? Number(FC_FREE_LIMIT) : 5;
-    return lim;
-  }
 
-  function _maybeShowDrillPaywall(){
-    if(_isPaidTier()) return false;
-    if(document.getElementById('hrv-paywall-modal')) return true;
-    if(_drillProgressIndex() < _drillFreeLimit()) return false;
-    _showQuizPaywall();
-    return true;
-  }
 
-  function _patchDrillFreeLimit(){
-    if(!enableMatchingCompat) return;
-    if(window.__mtDrillFreeLimitPatch) return;
-    var wrappedAny = false;
 
-    function wrapFn(name){
-      if(typeof window[name] !== 'function') return false;
-      var orig = window[name];
-      window[name] = function(){
-        if(_maybeShowDrillPaywall()) return;
-        var out = orig.apply(this, arguments);
-        window.__mtDrillActionCount = (window.__mtDrillActionCount || 0) + 1;
-        setTimeout(_maybeShowDrillPaywall, 0);
-        return out;
-      };
-      try{ eval(name + ' = window.' + name); }catch(e){}
-      wrappedAny = true;
-      return true;
-    }
 
-    wrapFn('fcMark');
-    wrapFn('fcSkip');
-    wrapFn('fcNav');
-    wrapFn('mgClick');
-    wrapFn('drillNext');
-    if(wrappedAny) window.__mtDrillFreeLimitPatch = true;
-  }
 
-  window.applyDrillGate = applyDrillGateCompat;
+
+
   if(typeof window.drillFlip !== 'function' && typeof window.fcFlip === 'function') window.drillFlip = window.fcFlip;
   if(typeof window.drillNext !== 'function' && typeof window.fcSkip === 'function') window.drillNext = window.fcSkip;
   if(typeof window.drillPrev !== 'function' && typeof window.fcMark === 'function') window.drillPrev = window.fcMark;
@@ -1885,17 +1632,8 @@ function buildHrvConsistencyPatch(chapterId) {
   ensureQuizCompatAlias();
   _normalizeDrillLayer();
   _normalizeCheckpointLayer();
-  _patchQuizFreeLimit();
-  normalizeLangProLocks();
-  setTimeout(normalizeLangProLocks, 60);
   if(enableMatchingCompat){
-    _patchDrillFreeLimit();
     _patchDrillCardLimit();
-    if(!window.__mtDrillFreeLimitPatch){
-      setTimeout(_patchDrillFreeLimit, 80);
-      setTimeout(_patchDrillFreeLimit, 220);
-      setTimeout(_patchDrillFreeLimit, 500);
-    }
     if(!window.__mtDrillCardLimitPatch){
       setTimeout(_patchDrillCardLimit, 80);
       setTimeout(_patchDrillCardLimit, 220);
@@ -1909,7 +1647,7 @@ function buildHrvConsistencyPatch(chapterId) {
       cpLoad();
       cpUpdate();
     }
-    if(enableMatchingCompat) applyDrillGateCompat();
+    if(enableMatchingCompat) pokreniDrillCompat();
     if(enableLegacyPracticeCompat) _normalizeDrillLayer();
     _normalizeCheckpointLayer();
   }, 0);
@@ -1924,9 +1662,9 @@ function buildHrvConsistencyPatch(chapterId) {
       setTimeout(function(){
         if(i===5){
           if(enableMatchingCompat){
-            applyDrillGateCompat();
-            setTimeout(applyDrillGateCompat, 80);
-            setTimeout(applyDrillGateCompat, 220);
+            pokreniDrillCompat();
+            setTimeout(pokreniDrillCompat, 80);
+            setTimeout(pokreniDrillCompat, 220);
           }
           if(enableLegacyPracticeCompat){
             _normalizeDrillLayer();
@@ -1934,7 +1672,6 @@ function buildHrvConsistencyPatch(chapterId) {
             setTimeout(_normalizeDrillLayer, 220);
           }
         }
-        if(enableMatchingCompat && i===5) _maybeShowDrillPaywall();
         if(enableLegacyPracticeCompat && i===6 && QUIZ_STD.length){
           // Force unified embedded quiz renderer (H01-H10 visual parity) over chapter-native variants.
           qzRenderIntro();
@@ -1966,178 +1703,6 @@ function buildHrvConsistencyPatch(chapterId) {
     setTimeout(_patchSwCompat, 400);
   }
 })();`;
-}
-
-function getLocalTier() {
-  return window.__mtPlan || 'free';
-}
-
-function closeHrvPaywall() {
-  const m = document.getElementById('hrv-paywall-modal');
-  if (m) { m.remove(); document.body.style.overflow = ''; }
-}
-
-function showHrvPaywall(type) {
-  if (!document.getElementById('hrv-paywall-css')) {
-    const s = document.createElement('style');
-    s.id = 'hrv-paywall-css';
-    s.textContent = PAYWALL_CSS;
-    document.head.appendChild(s);
-  }
-  const existing = document.getElementById('hrv-paywall-modal');
-  if (existing) existing.remove();
-
-  const isPro = type === 'ai';
-  const isDrillOnly = type === 'drill';
-
-  const featureMap = { ai: '🤖 Pitaj Profesora (AI)', discere: '🎯 Discere Simulator', drill: '⚡ Drill · Kviz · Checkpoint' };
-  const feature = featureMap[type] || '⭐ Premium sadržaj';
-  const subtitleMap = {
-    ai:      'Ovaj feature zahtijeva <strong>Pro</strong> pretplatu.',
-    discere: 'Ovaj feature zahtijeva <strong>Standard</strong> ili <strong>Pro</strong> pretplatu.',
-    drill:   'Ovaj feature zahtijeva <strong>Standard</strong> pretplatu.',
-  };
-  const subtitle = subtitleMap[type] || 'Ovaj feature zahtijeva pretplatu.';
-  const iconMap = { ai: '💎', discere: '🎯', drill: '⚡' };
-  const icon = iconMap[type] || '⭐';
-
-  const standardCard = isPro ? '' :
-    `<div class="mt-paywall-tier mt-paywall-tier-standard${isDrillOnly ? ' mt-paywall-tier-recommended' : ''}">
-      ${isDrillOnly ? '<div class="mt-paywall-badge">Preporučeno</div>' : ''}
-      <div class="mt-paywall-tier-name">⭐ Standard</div>
-      <div class="mt-paywall-tier-price">9,99€<span>/mj</span></div>
-      <ul class="mt-paywall-tier-features">
-        <li>✅ Cijela teorija (12 poglavlja) + kvizovi</li>
-        <li>✅ 70 Discere simulatora ispita</li>
-        <li>✅ Svi modelni eseji + sažeci</li>
-        <li>✅ Neograničeno u Workspace</li>
-        <li>✅ Analitika napretka + heatmap</li>
-        ${isDrillOnly ? '<li>✅ <strong>Drill, Kviz i Checkpoint tabovi</strong></li>' : '<li>❌ AI Profesor</li>'}
-      </ul>
-      <button type="button" class="mt-paywall-cta" onclick="window.location.href='/pretplata'">Pretplati se na Standard</button>
-    </div>`;
-
-  const proCard = isDrillOnly ? '' :
-    `<div class="mt-paywall-tier mt-paywall-tier-pro mt-paywall-tier-recommended">
-      <div class="mt-paywall-badge">Preporučeno</div>
-      <div class="mt-paywall-tier-name">💎 Pro</div>
-      <div class="mt-paywall-tier-price">19,99€<span>/mj</span></div>
-      <ul class="mt-paywall-tier-features">
-        <li>✅ Sve iz Standard</li>
-        <li>✅ <strong>🤖 AI Profesor (chat) — 30/dan</strong></li>
-        <li>✅ <strong>🤖 AI Feedback za eseje</strong></li>
-        <li>✅ <strong>Personalizirani plan učenja</strong></li>
-        <li>✅ <strong>Prijemni priprema</strong></li>
-      </ul>
-      <button type="button" class="mt-paywall-cta" onclick="window.location.href='/pretplata'">Pretplati se na Pro</button>
-    </div>`;
-
-  const modal = document.createElement('div');
-  modal.id = 'hrv-paywall-modal';
-  modal.className = 'mt-paywall-overlay';
-  modal.innerHTML =
-    `<div class="mt-paywall-modal" onclick="event.stopPropagation()">
-      <button type="button" class="mt-paywall-close" aria-label="Zatvori">×</button>
-      <div class="mt-paywall-header">
-        <div class="mt-paywall-icon">${icon}</div>
-        <div class="mt-paywall-title">${feature}</div>
-        <div class="mt-paywall-subtitle">${subtitle}</div>
-      </div>
-      <div class="mt-paywall-tiers">
-        ${standardCard}
-        ${proCard}
-      </div>
-      <div class="mt-paywall-footer">
-        <a href="/pretplata" class="mt-paywall-link">Vidi sve tier opcije →</a>
-      </div>
-    </div>`;
-
-  modal.querySelector('.mt-paywall-close').addEventListener('click', closeHrvPaywall);
-  modal.addEventListener('click', (e) => { if (e.target === modal) closeHrvPaywall(); });
-  document.body.appendChild(modal);
-  document.body.style.overflow = 'hidden';
-}
-
-function patchProGateBtn(btn) {
-  if (btn.dataset.paywallPatched) return;
-  btn.dataset.paywallPatched = '1';
-  btn.addEventListener('click', (e) => {
-    e.preventDefault();
-    e.stopImmediatePropagation();
-    const tier = getLocalTier();
-    if (tier === 'standard' || tier === 'pro') {
-      // Tier is sufficient — navigate to original href
-      const href = btn.getAttribute('href') || btn.dataset.origHref;
-      if (href) window.location.href = href;
-    } else {
-      showHrvPaywall('drill');
-    }
-  });
-}
-
-let _proGateObserver = null;
-
-function patchProGateBtns() {
-  // Patch existing buttons
-  document.querySelectorAll('a.pro-gate-btn, button.pro-gate-btn').forEach(patchProGateBtn);
-
-  // Watch for dynamically injected ones (fcShowPaywall, qzShowPaywall)
-  if (_proGateObserver) return;
-  _proGateObserver = new MutationObserver(() => {
-    document.querySelectorAll('a.pro-gate-btn:not([data-paywall-patched]), button.pro-gate-btn:not([data-paywall-patched])').forEach(patchProGateBtn);
-  });
-  _proGateObserver.observe(document.body, { childList: true, subtree: true });
-}
-
-function patchGatedLinks() {
-  document.querySelectorAll('a[href^="/discere"], a[href^="/ai-profesor"]').forEach(a => {
-    if (a.dataset.paywallPatched) return;
-    const origHref = a.getAttribute('href');
-    const type = origHref.startsWith('/ai-profesor') ? 'ai' : 'discere';
-    a.dataset.paywallPatched = '1';
-    a.dataset.origHref = origHref;
-    a.removeAttribute('href');
-    a.style.cursor = 'pointer';
-    a.addEventListener('click', (e) => {
-      e.preventDefault();
-      e.stopImmediatePropagation();
-      const tier = getLocalTier();
-      const allowed =
-        (type === 'discere' && (tier === 'standard' || tier === 'pro')) ||
-        (type === 'ai'      &&  tier === 'pro');
-      if (allowed) {
-        window.location.href = a.dataset.origHref;
-      } else {
-        showHrvPaywall(type);
-      }
-    });
-  });
-
-  // Legacy chapter lock buttons that point to /cijene should open premium paywall.
-  document.querySelectorAll('a.reveal-lock-btn[href*="/cijene"], a.reveal-lock-btn[href*="maturiraj.hr/cijene"]').forEach(a => {
-    if (a.dataset.paywallPatched) return;
-    a.dataset.paywallPatched = '1';
-    a.dataset.origHref = a.getAttribute('href') || '';
-    a.removeAttribute('href');
-    a.style.cursor = 'pointer';
-    a.addEventListener('click', (e) => {
-      e.preventDefault();
-      e.stopImmediatePropagation();
-      showHrvPaywall('drill');
-    });
-  });
-
-  patchProGateBtns();
-}
-
-function bindGlobalPaywallOpener() {
-  if (typeof window === 'undefined') return () => {};
-  window.__mtShowHrvPaywall = showHrvPaywall;
-  return () => {
-    if (window.__mtShowHrvPaywall === showHrvPaywall) {
-      try { delete window.__mtShowHrvPaywall; } catch { window.__mtShowHrvPaywall = undefined; }
-    }
-  };
 }
 
 // ── Povezivanje sa simulatorom (lektira ↔ skripta) ───────────────────────────
@@ -2238,7 +1803,7 @@ export default function ChapterWrapper({ chapterId, bodyHtml, stylesCss, scripts
     postaviPlan(planResolved && !planError ? userTier : 'free');
   }, [userTier, planResolved, planError]);
 
-  // Poglavlje zaključava sadržaj pri pokretanju, pa kratko čeka da plan bude poznat.
+  // AI ploča u H27 i H28 ovisi o planu, pa pokretanje kratko čeka da plan bude poznat.
   const [istek, setIstek] = useState(false);
   useEffect(() => {
     const t = setTimeout(() => setIstek(true), 2500);
@@ -2262,6 +1827,11 @@ export default function ChapterWrapper({ chapterId, bodyHtml, stylesCss, scripts
         const exposeDeclared = uniqueDeclaredFunctions
           .map((name) => `if(typeof ${name}==='function'&&typeof window.${name}!=='function')window.${name}=${name};`)
           .join('\n');
+        // Async funkcije unutar try bloka nisu vidljive izvan njega, pa ih izlažemo ondje.
+        const exposeAsync = [...new Set(Array.from(
+          scriptsJs.matchAll(/\basync\s+function\s+([A-Za-z_$][\w$]*)\s*\(/g),
+          (m) => m[1]
+        ))].map((name) => `if(typeof ${name}==='function')window.${name}=${name};`).join('\n');
 
         // Wrap in IIFE so each chapter's const/let declarations stay in their
         // own scope and don't collide when navigating between chapters.
@@ -2319,7 +1889,7 @@ if(typeof dismissRestore==='function')window.dismissRestore=dismissRestore;
 if(document.readyState!=='loading'){document.dispatchEvent(new Event('DOMContentLoaded'));}
 `;
         const consistencyPatch = buildHrvConsistencyPatch(chapterId);
-  scriptEl.textContent = `(function(){\ntry{\n${scriptsJs}\n${consistencyPatch}\n}catch(__chapterRuntimeErr){try{window.__mtChapterRuntimeErrors=window.__mtChapterRuntimeErrors||{};window.__mtChapterRuntimeErrors['${chapterId}']=String(__chapterRuntimeErr&&(__chapterRuntimeErr.stack||__chapterRuntimeErr.message)||__chapterRuntimeErr);}catch(__errStore){};console.error('[${chapterId}] Chapter runtime error:', __chapterRuntimeErr);}\n${exposeAll}\n${exposeDeclared}\n})();`;
+  scriptEl.textContent = `(function(){\ntry{\n${scriptsJs}\n${consistencyPatch}\n${exposeAsync}\n}catch(__chapterRuntimeErr){try{window.__mtChapterRuntimeErrors=window.__mtChapterRuntimeErrors||{};window.__mtChapterRuntimeErrors['${chapterId}']=String(__chapterRuntimeErr&&(__chapterRuntimeErr.stack||__chapterRuntimeErr.message)||__chapterRuntimeErr);}catch(__errStore){};console.error('[${chapterId}] Chapter runtime error:', __chapterRuntimeErr);}\n${exposeAll}\n${exposeDeclared}\n})();`;
         document.body.appendChild(scriptEl);
         scriptsExecutedRef.current = true;
       } catch (err) {
@@ -2331,13 +1901,6 @@ if(document.readyState!=='loading'){document.dispatchEvent(new Event('DOMContent
       scriptsExecutedRef.current = false;
     };
   }, [spremno]);
-
-  // ── Paywall gating — runs independently of SCRIPTS_JS ────────────────────
-  useEffect(() => {
-    const unbind = bindGlobalPaywallOpener();
-    patchGatedLinks();
-    return () => { unbind(); };
-  }, [bodyHtml]);
 
   // ── Veza sa simulatorom: hash→tab (sidra) + D-linkovi→simulator (obrnuti smjer) ─
   useEffect(() => {

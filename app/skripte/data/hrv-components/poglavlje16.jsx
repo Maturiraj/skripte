@@ -208,7 +208,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
     <button class="tab" id="tab2" onclick="sw(2)" role="tab" aria-selected="false" aria-controls="l2">✍️ Esej alat</button>
     <button class="tab" id="tab3" onclick="sw(3)" role="tab" aria-selected="false" aria-controls="l3">💬 Citatnik</button>
     <button class="tab" id="tab4" onclick="sw(4)" role="tab" aria-selected="false" aria-controls="l4">📚 Pojmovnik</button>
-    <button class="tab" id="tab5" onclick="sw(5)" role="tab" aria-selected="false" aria-controls="l5">⚡ Drill<span class="tab-lock">PRO</span></button>
+    <button class="tab" id="tab5" onclick="sw(5)" role="tab" aria-selected="false" aria-controls="l5">⚡ Drill</button>
     <button class="tab" id="tab6" onclick="sw(6)" role="tab" aria-selected="false" aria-controls="l6">🧠 Kviz<span class="tab-badge">20</span></button>
     <button class="tab" id="tab7" onclick="sw(7)" role="tab" aria-selected="false" aria-controls="l7">✅ Checkpoint</button>
   </div>
@@ -381,435 +381,114 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
 }
 
 
-/* TIER INDICATOR — Workspace badge */
-.ws-tier-indicator {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  padding: 12px 16px;
-  background: var(--ele, #1f1414);
-  border: 1px solid var(--bd, #2c1f1f);
-  border-radius: 12px;
-  margin-bottom: 16px;
-  flex-wrap: wrap;
-}
 
-.ws-tier-indicator.ws-tier-free {
-  border-left: 3px solid var(--t3, #888);
-}
 
-.ws-tier-indicator.ws-tier-free.ws-tier-full {
-  border-left: 3px solid var(--gold, #e9b446);
-  background: linear-gradient(135deg, rgba(233,180,70,0.06), var(--ele, #1f1414));
-}
 
-.ws-tier-indicator.ws-tier-standard {
-  border-left: 3px solid var(--blue, #4a90d9);
-  background: linear-gradient(135deg, rgba(74,144,217,0.04), var(--ele, #1f1414));
-}
 
-.ws-tier-indicator.ws-tier-pro {
-  border-left: 3px solid var(--gold, #e9b446);
-  background: linear-gradient(135deg, rgba(233,180,70,0.06), var(--ele, #1f1414));
-}
 
-.ws-tier-indicator .ws-tier-icon {
-  font-size: 18px;
-  flex-shrink: 0;
-}
 
-.ws-tier-indicator .ws-tier-text {
-  flex: 1;
-  font-size: 13px;
-  color: var(--t2, #c5b8aa);
-  line-height: 1.4;
-  font-family: var(--mono, monospace);
-}
 
-.ws-tier-indicator .ws-tier-text strong {
-  color: var(--t1, #f4ede5);
-}
 
-.ws-tier-indicator .ws-tier-cta {
-  background: var(--gold, #e9b446);
-  color: #0F0605;
-  border: none;
-  padding: 6px 12px;
-  border-radius: 8px;
-  font-family: var(--mono, monospace);
-  font-size: 11px;
-  font-weight: 800;
-  letter-spacing: 0.8px;
-  cursor: pointer;
-  transition: all 0.15s ease;
-  flex-shrink: 0;
-}
 
-.ws-tier-indicator .ws-tier-cta:hover {
-  background: var(--gold-hover, #d4a13e);
-  transform: translateY(-1px);
-}
 
-@media (max-width: 720px) {
-  .ws-tier-indicator {
-    padding: 10px 12px;
-    gap: 8px;
-  }
-  .ws-tier-indicator .ws-tier-text {
-    font-size: 12px;
-  }
-}
 
-/* TIER_SYSTEM_CSS_INJECTED */
-/* ═══════════════════════════════════════════════════
-   MATURIRAJ.HR — TIER SYSTEM CSS
-   Paywall modal + sidebar badge + tier indicators
-   ═══════════════════════════════════════════════════ */
 
-/* ───────── PAYWALL OVERLAY ───────── */
-.mt-paywall-overlay {
-  position: fixed;
-  inset: 0;
-  background: rgba(0, 0, 0, 0.85);
-  backdrop-filter: blur(8px);
-  -webkit-backdrop-filter: blur(8px);
-  z-index: 99999;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  padding: 20px;
-  animation: mt-fade-in 0.2s ease;
-}
+
+
+
+
+
+
+
+
+
+
+
 
 @keyframes mt-fade-in {
   from { opacity: 0; }
   to { opacity: 1; }
 }
 
-/* ───────── PAYWALL MODAL ───────── */
-.mt-paywall-modal {
-  position: relative;
-  background: var(--bg2, #1a1a1a);
-  border: 1px solid var(--bd, #333);
-  border-radius: 18px;
-  max-width: 920px;
-  width: 100%;
-  max-height: 90vh;
-  overflow-y: auto;
-  box-shadow: 0 20px 80px rgba(0, 0, 0, 0.5);
-  padding: 32px 28px;
-  animation: mt-slide-up 0.3s ease;
-}
+
 
 @keyframes mt-slide-up {
   from { transform: translateY(20px); opacity: 0; }
   to { transform: translateY(0); opacity: 1; }
 }
 
-.mt-paywall-close {
-  position: absolute;
-  top: 16px;
-  right: 16px;
-  width: 36px;
-  height: 36px;
-  border-radius: 50%;
-  background: rgba(0, 0, 0, 0.4);
-  border: 1px solid var(--bd, #333);
-  color: var(--t2, #aaa);
-  font-size: 22px;
-  font-weight: 300;
-  cursor: pointer;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  transition: all 0.15s ease;
-  line-height: 1;
-}
 
-.mt-paywall-close:hover {
-  background: rgba(255, 255, 255, 0.1);
-  color: var(--t1, #fff);
-  border-color: var(--gold, #e9b446);
-}
 
-/* ───────── PAYWALL HEADER ───────── */
-.mt-paywall-header {
-  text-align: center;
-  margin-bottom: 28px;
-  padding-bottom: 22px;
-  border-bottom: 1px solid var(--bd, #333);
-}
 
-.mt-paywall-icon {
-  font-size: 48px;
-  margin-bottom: 8px;
-}
 
-.mt-paywall-title {
-  font-family: var(--display, 'Fraunces', serif);
-  font-size: 24px;
-  font-weight: 800;
-  color: var(--t1, #fff);
-  margin-bottom: 6px;
-  letter-spacing: -0.01em;
-}
 
-.mt-paywall-subtitle {
-  font-size: 14px;
-  color: var(--t2, #aaa);
-  line-height: 1.5;
-  max-width: 520px;
-  margin: 0 auto;
-}
 
-/* ───────── PAYWALL TIERS ───────── */
-.mt-paywall-tiers {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-  gap: 16px;
-  margin-bottom: 24px;
-}
 
-.mt-paywall-tier {
-  position: relative;
-  padding: 24px 22px;
-  background: var(--ele, #222);
-  border: 2px solid var(--bd, #333);
-  border-radius: 14px;
-  transition: all 0.2s ease;
-}
 
-.mt-paywall-tier:hover {
-  transform: translateY(-2px);
-  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.3);
-}
 
-.mt-paywall-tier-recommended {
-  border-color: var(--gold, #e9b446);
-  background: linear-gradient(135deg, rgba(233, 180, 70, 0.06), var(--ele, #222));
-  box-shadow: 0 0 0 4px rgba(233, 180, 70, 0.08);
-}
 
-.mt-paywall-badge {
-  position: absolute;
-  top: -10px;
-  left: 50%;
-  transform: translateX(-50%);
-  background: var(--gold, #e9b446);
-  color: #0F0605;
-  padding: 4px 12px;
-  border-radius: 12px;
-  font-family: var(--mono, monospace);
-  font-size: 10px;
-  font-weight: 800;
-  letter-spacing: 1.2px;
-  text-transform: uppercase;
-}
 
-.mt-paywall-tier-name {
-  font-family: var(--display, 'Fraunces', serif);
-  font-size: 22px;
-  font-weight: 800;
-  margin-bottom: 8px;
-  color: var(--t1, #fff);
-}
 
-.mt-paywall-tier-standard .mt-paywall-tier-name {
-  color: var(--blue, #4a90d9);
-}
 
-.mt-paywall-tier-pro .mt-paywall-tier-name {
-  color: var(--gold, #e9b446);
-}
 
-.mt-paywall-tier-price {
-  font-family: var(--mono, monospace);
-  font-size: 32px;
-  font-weight: 800;
-  color: var(--t1, #fff);
-  margin-bottom: 14px;
-  line-height: 1;
-}
 
-.mt-paywall-tier-price span {
-  font-size: 14px;
-  color: var(--t3, #888);
-  font-weight: 400;
-  margin-left: 4px;
-}
 
-.mt-paywall-tier-features {
-  list-style: none;
-  margin: 0 0 18px 0;
-  padding: 0;
-  font-size: 13px;
-  line-height: 1.7;
-  color: var(--t2, #ccc);
-}
 
-.mt-paywall-tier-features li {
-  padding: 4px 0;
-  padding-left: 4px;
-}
 
-.mt-paywall-tier-features li strong {
-  color: var(--t1, #fff);
-}
 
-/* ───────── CTA BUTTONS ───────── */
-.mt-paywall-cta {
-  width: 100%;
-  padding: 12px 20px;
-  background: var(--blue, #4a90d9);
-  color: #fff;
-  border: none;
-  border-radius: 10px;
-  font-family: var(--display, 'Fraunces', serif);
-  font-size: 15px;
-  font-weight: 700;
-  cursor: pointer;
-  transition: all 0.15s ease;
-  letter-spacing: 0.2px;
-}
 
-.mt-paywall-cta:hover {
-  background: var(--blue-hover, #3578bf);
-  transform: translateY(-1px);
-  box-shadow: 0 6px 18px rgba(74, 144, 217, 0.3);
-}
 
-.mt-paywall-cta-pro {
-  background: var(--gold, #e9b446);
-  color: #0F0605;
-}
 
-.mt-paywall-cta-pro:hover {
-  background: var(--gold-hover, #d4a13e);
-  box-shadow: 0 6px 18px rgba(233, 180, 70, 0.3);
-}
 
-/* ───────── PAYWALL FOOTER ───────── */
-.mt-paywall-footer {
-  text-align: center;
-  font-size: 12px;
-  color: var(--t3, #888);
-  padding-top: 18px;
-  border-top: 1px solid var(--bd, #333);
-}
 
-.mt-paywall-link {
-  color: var(--blue, #4a90d9);
-  text-decoration: none;
-  font-family: var(--mono, monospace);
-  font-size: 11px;
-  letter-spacing: 0.5px;
-}
 
-.mt-paywall-link:hover {
-  color: var(--gold, #e9b446);
-  text-decoration: underline;
-}
 
-.mt-paywall-link-btn {
-  background: none;
-  border: none;
-  cursor: pointer;
-  padding: 0;
-}
 
-.mt-paywall-divider {
-  margin: 0 8px;
-  color: var(--t3, #888);
-}
 
-/* ───────── SIDEBAR TIER BADGE ───────── */
-.mt-tier-badge {
-  margin: 12px;
-  padding: 10px 12px;
-  background: var(--ele, #222);
-  border: 1px solid var(--bd, #333);
-  border-radius: 10px;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 8px;
-  flex-wrap: wrap;
-}
 
-.mt-tier-badge-free {
-  border-left: 3px solid var(--t3, #888);
-}
 
-.mt-tier-badge-standard {
-  border-left: 3px solid var(--blue, #4a90d9);
-}
 
-.mt-tier-badge-pro {
-  border-left: 3px solid var(--gold, #e9b446);
-  background: linear-gradient(135deg, rgba(233, 180, 70, 0.04), var(--ele, #222));
-}
 
-.mt-tier-badge-label {
-  font-family: var(--mono, monospace);
-  font-size: 11px;
-  font-weight: 700;
-  letter-spacing: 0.8px;
-  color: var(--t1, #fff);
-}
 
-.mt-tier-badge-cta {
-  background: var(--gold, #e9b446);
-  color: #0F0605;
-  border: none;
-  padding: 4px 10px;
-  border-radius: 12px;
-  font-family: var(--mono, monospace);
-  font-size: 10px;
-  font-weight: 800;
-  letter-spacing: 0.8px;
-  cursor: pointer;
-  transition: all 0.15s ease;
-}
 
-.mt-tier-badge-cta:hover {
-  background: var(--gold-hover, #d4a13e);
-  transform: translateY(-1px);
-  box-shadow: 0 4px 12px rgba(233, 180, 70, 0.3);
-}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 /* ───────── MOBILE ───────── */
-@media (max-width: 720px) {
-  .mt-paywall-modal {
-    padding: 24px 20px;
-    border-radius: 14px;
-  }
-  
-  .mt-paywall-title {
-    font-size: 20px;
-  }
-  
-  .mt-paywall-icon {
-    font-size: 40px;
-  }
-  
-  .mt-paywall-tiers {
-    grid-template-columns: 1fr;
-  }
-  
-  .mt-paywall-tier-price {
-    font-size: 28px;
-  }
-  
-  .mt-tier-badge {
-    margin: 8px;
-    padding: 8px 10px;
-  }
-  
-  .mt-tier-badge-cta {
-    font-size: 9px;
-    padding: 3px 8px;
-  }
-}
+
 
 
 /* CHEAT-CARD (auto-injected) */
@@ -1118,13 +797,13 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
     </div>
 
     <!-- SEC 11b: Marinković / Kiklop — djelo za čitanje -->
-    <div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">11b · Ranko Marinković i Kiklop — djelo za čitanje ★</div><div class="sec-line"></div></div>
+    <div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">11b · Ranko Marinković i Kiklop — djelo za čitanje</div><div class="sec-line"></div></div>
 
     <div class="box-warn">
       <div class="bw-ico">⚠️</div>
       <div class="bw-body">
-        <div class="bw-title">Kiklop je djelo za čitanje — istu važnost ima kao i Glembajevi</div>
-        <div class="bw-txt">Usporedi kako Leone i Melkior reagiraju na krizu. Navedi po jedan ključan postupak svakog lika i objasni ga u kontekstu djela.</div>
+        <div class="bw-title">Kiklop je obvezatno djelo za čitanje</div>
+        <div class="bw-txt">Nije među šest djela za esej 2026./2027. Usporedi kako Leone i Melkior reagiraju na krizu. Za svakoga navedi jedan ključan postupak i objasni ga u kontekstu djela.</div>
       </div>
     </div>
 
@@ -1132,16 +811,14 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
       <table class="tbl">
         <thead><tr><th>Kategorija</th><th>Podatak</th></tr></thead>
         <tbody>
-          <tr><td><strong>Autor</strong></td><td><strong>Ranko Marinković</strong> (1913.–2001.) · Šibenik</td></tr>
-          <tr><td><strong>Školovanje</strong></td><td>Zagreb, Prag, Rim (studij glume i dramaturgije)</td></tr>
-          <tr><td><strong>Djelo</strong></td><td><em>Kiklop</em> — roman · objavljen 1965. (Zagreb, Zora)</td></tr>
-          <tr><td><strong>Žanr</strong></td><td>Roman · groteskni realizam · egzistencijalistički roman</td></tr>
-          <tr><td><strong>Glavni lik</strong></td><td><strong>Melkior Tresić</strong> — glumac, intelektualac, kroničar straha</td></tr>
-          <tr><td><strong>Vrijeme radnje</strong></td><td>Zagreb, 1941.–1942. (talijanska i njemačka fašistička okupacija)</td></tr>
-          <tr><td><strong>Intertekst</strong></td><td>Homerova <em>Odiseja</em> (Kiklop Polifem = rat, represija, apsurdni svemoćni sistem)</td></tr>
-          <tr><td><strong>Centralna tema</strong></td><td>Egzistencijalni strah od smrti i nemoć intelektualca pred tiranijom</td></tr>
-          <tr><td><strong>Stil</strong></td><td>Groteskno, crni humor, asocijativni tok svijesti, ekspresionistički opis</td></tr>
-          <tr><td><strong>Ostala važna djela</strong></td><td><em>Ruke</em> (1953., pripovijetke), <em>Glorija</em> (1956., drama), <em>Zajednička kupka</em> (1980.)</td></tr>
+          <tr><td><strong>Autor</strong></td><td><strong>Ranko Marinković</strong> · Vis, 1913. – Zagreb, 2001.</td></tr>
+          <tr><td><strong>Školovanje</strong></td><td>Studij romanistike na Filozofskome fakultetu u Zagrebu</td></tr>
+          <tr><td><strong>Djelo</strong></td><td><em>Kiklop</em>, modernistički roman, 1965.</td></tr>
+          <tr><td><strong>Glavni lik</strong></td><td><strong>Melkior Tresić</strong>, mladi kazališni kritičar</td></tr>
+          <tr><td><strong>Vrijeme i mjesto</strong></td><td>Zagreb uoči travanjskoga rata 1941. Na kraju romana rat počinje.</td></tr>
+          <tr><td><strong>Tema</strong></td><td>Strah od rata i položaj pojedinca u svijetu koji proždire ljude</td></tr>
+          <tr><td><strong>Postupci</strong></td><td>Fragmentarnost, unutarnji monolog, esejistički odlomci, ironija, groteska i brojni citati iz svjetske književnosti</td></tr>
+          <tr><td><strong>Druga djela</strong></td><td><em>Ruke</em> (novele), <em>Glorija</em> (drama), <em>Zajednička kupka</em> (roman)</td></tr>
         </tbody>
       </table>
     </div>
@@ -1149,83 +826,39 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
     <div class="sec-hdr" style="margin-top:20px"><div class="sec-line"></div><div class="sec-badge">11b-i · Melkior Tresić — karakter lika</div><div class="sec-line"></div></div>
 
     <div class="box-int">
-      <div class="box-int-lbl">🎭 Melkior — intelektualac koji se skriva od rata</div>
+      <div class="box-int-lbl">🎭 Melkior i strah od mobilizacije</div>
       <div class="box-int-txt">
-        Melkior Tresić je <strong>glumac u zagrebačkom kazalištu</strong> za vrijeme Drugog svjetskog rata. Nije junak ni kolaborant — on je <em>promatrač koji ne može djelovati</em>. Cijeli roman je njegova unutarnja borba između intelektualnog razumijevanja situacije (rat je zlo, fašizam je zlo, treba se suprotstaviti) i paralinizirajućeg straha od fizičke boli i smrti. Marinković gradi lik koji je <b>moralno svjestan ali fizički kukavica</b> — što je krivudava, dugotrajna, na momente komična i tragična ispovijed.
+        Melkior izgladnjuje vlastito tijelo da bi izbjegao vojsku. Ipak ga pozovu, ali zbog slabosti iz vojarne dospije u bolnicu. Proglase ga nesposobnim i vrati se kući, no strah ostaje. Kreće se među zagrebačkim boemima, među kojima su Ugo i Maestro. U radnji su važni i njegovi odnosi s Vivijanom i Enkom. Na kraju se, kad rat počne, i sam pokuša prijaviti u vojsku. Rastrojen, četveronoške odlazi prema <em>Zoopolisu</em>, zoološkom vrtu čije ime upućuje na grad životinja.
       </div>
     </div>
 
     <div class="tbl">
-      <div class="cr"><div class="ck br">STRAH OD SMRTI</div><div class="cv">Melkiorova dominantna emocija. Svaki put kad se suoči s mogućnošću odlaska u rat, pred represijom ili pri svakoj eksploziji — on se skriva, bježi, racionalizira svoju kukavičluk kao <em>„instinkt preživljavanja"</em>. Marinković taj strah prikazuje brutalno iskreno — nema glamura borbe, samo prljavi goli instinkt.</div></div>
-      <div class="cr"><div class="ck go">INTELEKTUALNA NEMOĆ</div><div class="cv">Melkior <em>razumije</em> sve. Razumije fašizam, razumije zlo, razumije što bi trebalo učiniti. Ali razumijevanje bez volje za djelovanjem postaje vrsta moralnog terora nad samim sobom. On sebe neprestano analizira, prezire, opravdava — <em>vrtnja unutarnjeg monologa</em>. Ovdje je sličnost s Leonem Glembayem najveća.</div></div>
-      <div class="cr"><div class="ck t">KIKLOP — INTERTEKST</div><div class="cv">Naslov aludira na Odisejev susret s Kikliopom Polifemom (Homer, Odiseja, IX. pjevanje). Polifem = jednooki div = sistem koji ne vidi/ne razumije individuu, samo je guta. Melkior = Odisej koji preživljava lukavošću, ne junaštvom. <em>„Nitko" je Odisejevo ime koje koristi da prevari Polifema</em> — Melkior je i sam „nitko", anonimni preživljavač.</div></div>
-      <div class="cr"><div class="ck re">GROTESKNI HUMOR</div><div class="cv">Marinković koristi <em>crni humor i grotesku</em> da prikaže rat i represiju — nije direktivno politički, nego apsurdno komičan. Situacije postaju kafkijanske: birokracija, uniformirani budale, besmisleni propisi — sve je strašno ali istovremeno smiješno. Ovo je Marinkovićeva zaštitna marka.</div></div>
+      <div class="cr"><div class="ck br">STRAH I TIJELO</div><div class="cv">Melkior mršavi jer želi ostati nepotreban ratu. Strah tako mijenja i njegov odnos prema vlastitom tijelu, s kojim vodi zamišljene razgovore.</div></div>
+      <div class="cr"><div class="ck go">PASIVNOST</div><div class="cv">Puno razmišlja, a malo odlučuje. Izoštreno zapaža druge, ali to mu ne pomaže da promijeni vlastiti položaj. Zato ga se tumači i kao antijunaka.</div></div>
+      <div class="cr"><div class="ck t">KIKLOP</div><div class="cv">Naslov upućuje na Polifema iz <em>Odiseje</em>, jednookoga diva koji jede ljude. U romanu ta slika predstavlja rat i svijet u kojemu ljudi proždiru jedni druge. Istu misao nosi priča o brodolomcima među kanibalima koju Melkior zamišlja.</div></div>
+      <div class="cr"><div class="ck re">GROTESKA</div><div class="cv">Smiješno i jezivo pojavljuju se zajedno. Boemska šala u krčmi stoji uz strah od rata, a čovjek se na kraju kreće kao životinja.</div></div>
     </div>
 
-    <div class="sec-hdr" style="margin-top:20px"><div class="sec-line"></div><div class="sec-badge">11b-ii · Kiklop vs. Glembajevi — komparacija za esej</div><div class="sec-line"></div></div>
-
-    <div class="box-int">
-      <div class="box-int-lbl">⚖️ Komparativna analiza — Leone Glembay vs. Melkior Tresić</div>
-      <div class="box-int-txt">U bilješkama odvoji sličnosti od razlika. Za svaki zaključak pronađi primjer u djelu.</div>
-    </div>
+    <div class="sec-hdr" style="margin-top:20px"><div class="sec-line"></div><div class="sec-badge">11b-ii · Kiklop i Glembajevi — usporedba</div><div class="sec-line"></div></div>
 
     <div class="tbl-wrap">
       <table class="tbl">
-        <thead><tr><th>Dimenzija</th><th>Leone Glembay (Krleža, 1928.)</th><th>Melkior Tresić (Marinković, 1965.)</th></tr></thead>
+        <thead><tr><th>Obilježje</th><th>Leone Glembay</th><th>Melkior Tresić</th></tr></thead>
         <tbody>
-          <tr>
-            <td><strong>Žanr</strong></td>
-            <td>Drama u 3 čina</td>
-            <td>Roman</td>
-          </tr>
-          <tr>
-            <td><strong>Tip intelektualca</strong></td>
-            <td>Slikar, dr. filozofije, estetičar</td>
-            <td>Glumac, humanist, kronist</td>
-          </tr>
-          <tr>
-            <td><strong>Kontekst</strong></td>
-            <td>Zagreb 1913. (pred 1. svj. rat) · buržoaska obitelj</td>
-            <td>Zagreb 1941.–42. (2. svj. rat) · fašistička okupacija</td>
-          </tr>
-          <tr>
-            <td><strong>Unutarnji sukob</strong></td>
-            <td>Svjesnost o gnjilobi obitelji vs. nemogućnost da je odbaci (<em>„Glembay u meni"</em>)</td>
-            <td>Moralna svjesnost o fašizmu vs. fizički strah koji paralizira</td>
-          </tr>
-          <tr>
-            <td><strong>Ishod</strong></td>
-            <td>Počini ubojstvo — <em>potvrduje</em> Glembayevo nasilje koje je htio pobijediti</td>
-            <td>Preživljava — ne heroj, ne kolaborant; amoralni preživljavač koji se stidi</td>
-          </tr>
-          <tr>
-            <td><strong>Zajednička tema</strong></td>
-            <td colspan="2" style="text-align:center"><strong>Intelektualac koji razumije zlo ali je zarobljenici biološkim nasljedstvom / strahom</strong></td>
-          </tr>
-          <tr>
-            <td><strong>Filozofska pozadina</strong></td>
-            <td>Nietzsche, determinizam, biološko nasljedstvo</td>
-            <td>Egzistencijalizam (Sartre, Camus), apsurd, autentičnost</td>
-          </tr>
-          <tr>
-            <td><strong>Stil</strong></td>
-            <td>Psihološki dijalog, ekspresionizam, simboli (škare, portret, svijećnjak)</td>
-            <td>Unutarnji monolog, groteskni humor, asocijativni tok, intertekst (Homer)</td>
-          </tr>
-          <tr>
-            <td><strong>Za esej: teza</strong></td>
-            <td colspan="2" style="text-align:center"><em>„Obojica hrv. intelektualca ne mogu pobijediti sile koje ih oblikuju — Leone biologiju, Melkior strah — čime Krleža i Marinković gradi egzistencijalnu tragediju hrv. intelektualca 20. st."</em></td>
-          </tr>
+          <tr><td><strong>Vrsta djela</strong></td><td>Drama</td><td>Roman</td></tr>
+          <tr><td><strong>Zanimanje</strong></td><td>Slikar</td><td>Kazališni kritičar</td></tr>
+          <tr><td><strong>Vrijeme</strong></td><td>Uoči Prvoga svjetskog rata</td><td>Uoči travanjskoga rata 1941.</td></tr>
+          <tr><td><strong>Sukob</strong></td><td>S obitelji čiju prošlost razotkriva</td><td>Sa strahom od rata koji ne može zaustaviti</td></tr>
+          <tr><td><strong>Kraj</strong></td><td>Ubija barunicu Castelli</td><td>Rastrojen odlazi prema Zoopolisu</td></tr>
+          <tr><td><strong>Zajedničko pitanje</strong></td><td colspan="2" style="text-align:center">Može li onaj tko jasno vidi zlo ostati izvan njega?</td></tr>
         </tbody>
       </table>
     </div>
 
     <div class="box-signal">
-      <div class="box-signal-lbl">📖 3 ključna citata iz Kiklopa (za esej)</div>
+      <div class="box-signal-lbl">📖 Kako potkrijepiti tvrdnju</div>
       <div class="box-signal-txt">
-        <em>1. „Strah je jedina istina. Sve ostalo je laž."</em> — Melkiorova temeljna egzistencijalna teza; citira se kao vrhunac njegovih unutarnjih refleksija o ratu i preživljavanju.<br><br>
-        <em>2. „Ja nisam ni za koga. Ni za domovinu, ni za neprijatelja. Ja sam za sebe. Za svoju kožu."</em> — Direktno suočavanje s vlastitom moralnom kukavicom; Marinkovićeva ironična demistifikacija intelektualca koji „razumije sve ali ne čini ništa".<br><br>
-        <em>3. [Naslov kao citat] „Kiklop"</em> — samo ime romana aludira na mit: Odisej prevarima kaže Polifeumu da se zove „Nitko". Marinković time kaže: Melkior je „Nitko" u ratu, anonimni preživljavač koji se nikad nije uspio nazvati imenom svog izbora.
+        U svojem izdanju pronađi po jedan prizor za izgladnjivanje, boravak u bolnici i odlazak prema Zoopolisu. Zapiši broj stranice i objasni što se u svakome mijenja u Melkiorovu odnosu prema strahu. Citiraj samo ono što vidiš u tekstu koji čitaš.
       </div>
     </div>
 
@@ -1359,30 +992,29 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
     <div class="box-warn">
       <div class="bw-ico">⚠️</div>
       <div class="bw-body">
-        <div class="bw-title">2027. ispitno djelo</div>
-        <div class="bw-txt">Kiklop je djelo za čitanje.  Deep dive ostaje u <b>D22 · Marinković · Kiklop</b> — ova sekcija daje teorijski minimum za H16.</div>
+        <div class="bw-title">Obvezatno djelo za čitanje</div>
+        <div class="bw-txt">Roman je na popisu za čitanje, ali nije među šest djela za esej 2026./2027.</div>
       </div>
     </div>
 
     <div class="box-key">
       <div class="box-key-lbl">⚡ Ranko Marinković / Kiklop — ključni podaci</div>
       <div class="box-key-txt">
-        <b>Autor:</b> Ranko Marinković (1913.–2001.), Split/Zagreb. <b>Djelo:</b> <em>Kiklop</em> (roman, 1965.). <b>Žanr:</b> modernistički roman, groteskna satira. <b>Protagonist:</b> Melkior Tresić (novinar, intelektualac). <b>Radnja:</b> Zagreb, 1941. — između nacizma i staljinizma. <b>Naslov:</b> aluzija na Homerovog Kiklopa (jednooka besavjesnost moći). <b>Struktura:</b> groteska, crni humor, unutarnji monolog.<br><br>
-        <b>Ključne teme:</b> <em>intelektualac i rat</em>, moralna odgovornost, kukavičluk, strah, groteskna stvarnost. <b>Melkiorova dilema:</b> u svijetu koji se raspada, može li intelektualac ostati neutralan? Odgovor: ne — neutralnost jest kukavičluk.<br><br>
-        <b>Stilska obilježja:</b> ironija, groteska, intertekstualnost (Homer, Shakespeare, Baudelaire u tekstu), unutarnji monolog, crni humor.
+        <b>Autor:</b> Ranko Marinković (Vis, 1913. – Zagreb, 2001.). <b>Djelo:</b> <em>Kiklop</em>, modernistički roman (1965.). <b>Glavni lik:</b> Melkior Tresić, kazališni kritičar. <b>Radnja:</b> Zagreb uoči travanjskoga rata 1941. <b>Naslov:</b> Polifem iz <em>Odiseje</em> kao slika rata koji proždire ljude.<br><br>
+        <b>Teme:</b> strah od mobilizacije, nemoć pojedinca, raspad poznatoga svijeta. <b>Obilježja:</b> ironija, groteska, unutarnji monolog i citati iz djela drugih pisaca, osobito Homera i Shakespearea. Više u odjeljku 11b.
       </div>
     </div>
 
     <div class="sc-grid">
       <div class="sc">
         <span class="sc-ico si-go">VS KRLEŽA</span>
-        <div class="sc-name">Marinković ↔ Krleža — oba obvezatna 2027.</div>
-        <div class="sc-desc">Krleža piše o <em>raspadu patricijske klase</em> (1913.); Marinković piše o <em>raspadu intelektualca u ratu</em> (1941.). Oba imaju protagonista koji ne može pobjeći od svoje okoline. <b>Komparativni esej Krleža + Marinković = snažna kombinacija.</b></div>
+        <div class="sc-name">Marinković i Krleža — oba su na popisu za čitanje</div>
+        <div class="sc-desc">Krleža prikazuje raspad bogate obitelji uoči Prvoga svjetskog rata, a Marinković strah pojedinca uoči travanjskoga rata 1941. Oba glavna lika jasno vide svijet oko sebe, ali mu ne uspijevaju pobjeći.</div>
       </div>
       <div class="sc">
         <span class="sc-ico si-br">VS CAMUS</span>
         <div class="sc-name">Kiklop ↔ Stranac — egzistencijalni paraleli</div>
-        <div class="sc-desc">Meursault i Melkior — oba su <em>outsideri</em> koji ne pristaju na konvencije okoline. Meursault to radi ravnodušnošću; Melkior ironijom i crnim humorom. <b>Camus/Marinković — idealna komparacija u eseju o egzistencijalnoj prozi.</b></div>
+        <div class="sc-desc">Obojica ostaju izvan očekivanja okoline. Meursault djeluje ravnodušno i kratko opisuje događaje. Melkior je tjeskoban i svoje strahove stalno raščlanjuje.</div>
       </div>
       <div class="sc">
         <span class="sc-ico si-t">NCVVO STATUS</span>
@@ -2158,14 +1790,6 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
     </div>
 
     <!-- DISCERE -->
-    <div class="discere-banner" style="margin-top:20px" onclick="window.location.href='#discere'">
-      <div class="discere-ico">📝</div>
-      <div class="discere-txt">
-        <div class="discere-ttl">Discere · Simulator eseja o Glembajevima</div>
-        <div class="discere-sub">Napiši vlastiti esej + AI evaluacija + model eseji · <strong>Pro plan</strong></div>
-      </div>
-      <div class="discere-arrow">→</div>
-    </div>
 
     <div class="nav-row">
       <span class="nb-btn" onclick="sw(1)">← 3 čina</span>
@@ -2183,7 +1807,6 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
       <span class="pill p-br">20 flashcards</span>
       <span class="pill p-go">3 razine matching</span>
       <span class="pill p-te">Demo slobodan</span>
-      <span class="pill p-r">Puno PRO</span>
     </div>
 
     <div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">01 · Flashcards · okreni karticu</div><div class="sec-line"></div></div>
@@ -2262,7 +1885,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
   ══════════════════════════════════════ -->
   <div class="layer" id="l6" role="tabpanel" tabindex="0">
     <!-- DISCERE TOUCHPOINT 4 -->
-    <div class="discere-banner" id="discere-kviz" onclick="window.location.href='#discere'">
+    <div class="discere-banner" id="discere-kviz" onclick="window.location.href='/discere/hrvatski'">
       <div class="discere-ico">🏆</div>
       <div class="discere-txt">
         <div class="discere-ttl">Discere · Pravi ispit mode</div>
@@ -2375,7 +1998,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
       <div class="cp-final-ico">🏆</div>
       <div class="cp-final-title">H16 Završeno!</div>
       <div class="cp-final-msg">Izvrsno! Savladao/la si Krležu i Glembajeve — dramu u 3 čina, klasična jedinstva, psihološko-socijalnu analizu i Krležin opus. <strong>djelo za čitanje.</strong> Sljedeće: <strong>H17 · Stilske figure</strong>.</div>
-      <a href="Maturiraj_Hrvatski_H17.html?from=H16" class="reveal-lock-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:8px">→ H17 · Stilske figure</a>
+      <a href="/skripte/hrv/h17" class="fcb primary" style="text-decoration:none;display:inline-flex;align-items:center;gap:8px">→ H17 · Stilske figure</a>
       <br><br>
       <button class="nb-btn" onclick="cpReset()">↩ Resetiraj</button>
     </div>
@@ -2544,7 +2167,7 @@ img,video,iframe,embed,object{max-width:100%;height:auto}
 
 .countdown strong{color:var(--bronze);font-size:13px}
 
-.tab-lock{font-family:var(--mono);font-size:8px;font-weight:700;letter-spacing:.5px;margin-left:5px;background:var(--dim-go);color:var(--gold);border:1px solid var(--bd-go);border-radius:3px;padding:1px 5px}
+
 
 .tab-done{display:inline-flex;align-items:center;justify-content:center;margin-left:5px;font-size:9px;color:var(--green);opacity:.9;font-weight:700}
 
@@ -2917,9 +2540,9 @@ img,video,iframe,embed,object{max-width:100%;height:auto}
 
 .auth-txt em{color:var(--bronze-l)}
 
-.reveal-lock:hover{opacity:.85;transform:translateY(-1px)}
 
-.reveal-lock-btn:hover{opacity:.85;transform:translateY(-1px)}
+
+
 
 .fcb:hover{border-color:var(--bdl);color:var(--t1)}
 
@@ -3145,7 +2768,7 @@ ul li strong,ol li strong{color:var(--t1)}
 @media print{
   body{background:white!important;color:black!important}
   body::before,body::after{display:none!important}
-  .sidebar,.tabs,.sb-hamburger,.tip-bar,.discere-banner,.reveal-lock-btn,.fcb{display:none!important}
+  .sidebar,.tabs,.sb-hamburger,.tip-bar,.discere-banner,.fcb{display:none!important}
   .main{width:100%!important;max-width:100%!important;padding:0!important}
   .content-wrap{max-width:100%!important;padding:10px!important}
   .layer{display:block!important;page-break-after:always}
@@ -3422,116 +3045,40 @@ ul li strong,ol li strong{color:var(--t1)}
 
 
 
-/* TIER INDICATOR — Workspace badge */
-.ws-tier-indicator {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  padding: 12px 16px;
-  background: var(--ele, #1f1414);
-  border: 1px solid var(--bd, #2c1f1f);
-  border-radius: 12px;
-  margin-bottom: 16px;
-  flex-wrap: wrap;
-}
 
 
-.ws-tier-indicator.ws-tier-free {
-  border-left: 3px solid var(--t3, #888);
-}
 
 
-.ws-tier-indicator.ws-tier-free.ws-tier-full {
-  border-left: 3px solid var(--gold, #e9b446);
-  background: linear-gradient(135deg, rgba(233,180,70,0.06), var(--ele, #1f1414));
-}
 
 
-.ws-tier-indicator.ws-tier-standard {
-  border-left: 3px solid var(--blue, #4a90d9);
-  background: linear-gradient(135deg, rgba(74,144,217,0.04), var(--ele, #1f1414));
-}
 
 
-.ws-tier-indicator.ws-tier-pro {
-  border-left: 3px solid var(--gold, #e9b446);
-  background: linear-gradient(135deg, rgba(233,180,70,0.06), var(--ele, #1f1414));
-}
 
 
-.ws-tier-indicator .ws-tier-icon {
-  font-size: 18px;
-  flex-shrink: 0;
-}
 
 
-.ws-tier-indicator .ws-tier-text {
-  flex: 1;
-  font-size: 13px;
-  color: var(--t2, #c5b8aa);
-  line-height: 1.4;
-  font-family: var(--mono, monospace);
-}
 
 
-.ws-tier-indicator .ws-tier-text strong {
-  color: var(--t1, #f4ede5);
-}
 
 
-.ws-tier-indicator .ws-tier-cta {
-  background: var(--gold, #e9b446);
-  color: #0F0605;
-  border: none;
-  padding: 6px 12px;
-  border-radius: 8px;
-  font-family: var(--mono, monospace);
-  font-size: 11px;
-  font-weight: 800;
-  letter-spacing: 0.8px;
-  cursor: pointer;
-  transition: all 0.15s ease;
-  flex-shrink: 0;
-}
 
 
-.ws-tier-indicator .ws-tier-cta:hover {
-  background: var(--gold-hover, #d4a13e);
-  transform: translateY(-1px);
-}
 
 
-@media (max-width: 720px) {
-  .ws-tier-indicator {
-    padding: 10px 12px;
-    gap: 8px;
-  }
-  .ws-tier-indicator .ws-tier-text {
-    font-size: 12px;
-  }
-}
 
 
-/* TIER_SYSTEM_CSS_INJECTED */
-/* ═══════════════════════════════════════════════════
-   MATURIRAJ.HR — TIER SYSTEM CSS
-   Paywall modal + sidebar badge + tier indicators
-   ═══════════════════════════════════════════════════ */
 
-/* ───────── PAYWALL OVERLAY ───────── */
-.mt-paywall-overlay {
-  position: fixed;
-  inset: 0;
-  background: rgba(0, 0, 0, 0.85);
-  backdrop-filter: blur(8px);
-  -webkit-backdrop-filter: blur(8px);
-  z-index: 99999;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  padding: 20px;
-  animation: mt-fade-in 0.2s ease;
-}
+
+
+
+
+
+
+
+
+
+
+
 
 
 @keyframes mt-fade-in {
@@ -3540,20 +3087,7 @@ ul li strong,ol li strong{color:var(--t1)}
 }
 
 
-/* ───────── PAYWALL MODAL ───────── */
-.mt-paywall-modal {
-  position: relative;
-  background: var(--bg2, #1a1a1a);
-  border: 1px solid var(--bd, #333);
-  border-radius: 18px;
-  max-width: 920px;
-  width: 100%;
-  max-height: 90vh;
-  overflow-y: auto;
-  box-shadow: 0 20px 80px rgba(0, 0, 0, 0.5);
-  padding: 32px 28px;
-  animation: mt-slide-up 0.3s ease;
-}
+
 
 
 @keyframes mt-slide-up {
@@ -3562,280 +3096,95 @@ ul li strong,ol li strong{color:var(--t1)}
 }
 
 
-.mt-paywall-close {
-  position: absolute;
-  top: 16px;
-  right: 16px;
-  width: 36px;
-  height: 36px;
-  border-radius: 50%;
-  background: rgba(0, 0, 0, 0.4);
-  border: 1px solid var(--bd, #333);
-  color: var(--t2, #aaa);
-  font-size: 22px;
-  font-weight: 300;
-  cursor: pointer;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  transition: all 0.15s ease;
-  line-height: 1;
-}
 
 
-.mt-paywall-close:hover {
-  background: rgba(255, 255, 255, 0.1);
-  color: var(--t1, #fff);
-  border-color: var(--gold, #e9b446);
-}
 
 
-/* ───────── PAYWALL HEADER ───────── */
-.mt-paywall-header {
-  text-align: center;
-  margin-bottom: 28px;
-  padding-bottom: 22px;
-  border-bottom: 1px solid var(--bd, #333);
-}
 
 
-.mt-paywall-subtitle {
-  font-size: 14px;
-  color: var(--t2, #aaa);
-  line-height: 1.5;
-  max-width: 520px;
-  margin: 0 auto;
-}
 
 
-.mt-paywall-tier {
-  position: relative;
-  padding: 24px 22px;
-  background: var(--ele, #222);
-  border: 2px solid var(--bd, #333);
-  border-radius: 14px;
-  transition: all 0.2s ease;
-}
 
 
-.mt-paywall-tier:hover {
-  transform: translateY(-2px);
-  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.3);
-}
 
 
-.mt-paywall-tier-recommended {
-  border-color: var(--gold, #e9b446);
-  background: linear-gradient(135deg, rgba(233, 180, 70, 0.06), var(--ele, #222));
-  box-shadow: 0 0 0 4px rgba(233, 180, 70, 0.08);
-}
 
 
-.mt-paywall-badge {
-  position: absolute;
-  top: -10px;
-  left: 50%;
-  transform: translateX(-50%);
-  background: var(--gold, #e9b446);
-  color: #0F0605;
-  padding: 4px 12px;
-  border-radius: 12px;
-  font-family: var(--mono, monospace);
-  font-size: 10px;
-  font-weight: 800;
-  letter-spacing: 1.2px;
-  text-transform: uppercase;
-}
 
 
-.mt-paywall-tier-name {
-  font-family: var(--display, 'Fraunces', serif);
-  font-size: 22px;
-  font-weight: 800;
-  margin-bottom: 8px;
-  color: var(--t1, #fff);
-}
 
 
-.mt-paywall-tier-standard .mt-paywall-tier-name {
-  color: var(--blue, #4a90d9);
-}
 
 
-.mt-paywall-tier-pro .mt-paywall-tier-name {
-  color: var(--gold, #e9b446);
-}
 
 
-.mt-paywall-tier-price span {
-  font-size: 14px;
-  color: var(--t3, #888);
-  font-weight: 400;
-  margin-left: 4px;
-}
 
 
-.mt-paywall-tier-features {
-  list-style: none;
-  margin: 0 0 18px 0;
-  padding: 0;
-  font-size: 13px;
-  line-height: 1.7;
-  color: var(--t2, #ccc);
-}
 
 
-.mt-paywall-tier-features li {
-  padding: 4px 0;
-  padding-left: 4px;
-}
 
 
-.mt-paywall-tier-features li strong {
-  color: var(--t1, #fff);
-}
 
 
-/* ───────── CTA BUTTONS ───────── */
-.mt-paywall-cta {
-  width: 100%;
-  padding: 12px 20px;
-  background: var(--blue, #4a90d9);
-  color: #fff;
-  border: none;
-  border-radius: 10px;
-  font-family: var(--display, 'Fraunces', serif);
-  font-size: 15px;
-  font-weight: 700;
-  cursor: pointer;
-  transition: all 0.15s ease;
-  letter-spacing: 0.2px;
-}
 
 
-.mt-paywall-cta:hover {
-  background: var(--blue-hover, #3578bf);
-  transform: translateY(-1px);
-  box-shadow: 0 6px 18px rgba(74, 144, 217, 0.3);
-}
 
 
-.mt-paywall-cta-pro {
-  background: var(--gold, #e9b446);
-  color: #0F0605;
-}
 
 
-.mt-paywall-cta-pro:hover {
-  background: var(--gold-hover, #d4a13e);
-  box-shadow: 0 6px 18px rgba(233, 180, 70, 0.3);
-}
 
 
-/* ───────── PAYWALL FOOTER ───────── */
-.mt-paywall-footer {
-  text-align: center;
-  font-size: 12px;
-  color: var(--t3, #888);
-  padding-top: 18px;
-  border-top: 1px solid var(--bd, #333);
-}
 
 
-.mt-paywall-link {
-  color: var(--blue, #4a90d9);
-  text-decoration: none;
-  font-family: var(--mono, monospace);
-  font-size: 11px;
-  letter-spacing: 0.5px;
-}
 
 
-.mt-paywall-link:hover {
-  color: var(--gold, #e9b446);
-  text-decoration: underline;
-}
 
 
-.mt-paywall-link-btn {
-  background: none;
-  border: none;
-  cursor: pointer;
-  padding: 0;
-}
 
 
-.mt-paywall-divider {
-  margin: 0 8px;
-  color: var(--t3, #888);
-}
 
 
-.mt-tier-badge-free {
-  border-left: 3px solid var(--t3, #888);
-}
 
 
-.mt-tier-badge-standard {
-  border-left: 3px solid var(--blue, #4a90d9);
-}
 
 
-.mt-tier-badge-pro {
-  border-left: 3px solid var(--gold, #e9b446);
-  background: linear-gradient(135deg, rgba(233, 180, 70, 0.04), var(--ele, #222));
-}
 
 
-.mt-tier-badge-label {
-  font-family: var(--mono, monospace);
-  font-size: 11px;
-  font-weight: 700;
-  letter-spacing: 0.8px;
-  color: var(--t1, #fff);
-}
 
 
-.mt-tier-badge-cta:hover {
-  background: var(--gold-hover, #d4a13e);
-  transform: translateY(-1px);
-  box-shadow: 0 4px 12px rgba(233, 180, 70, 0.3);
-}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 /* ───────── MOBILE ───────── */
-@media (max-width: 720px) {
-  .mt-paywall-modal {
-    padding: 24px 20px;
-    border-radius: 14px;
-  }
-  
-  .mt-paywall-title {
-    font-size: 20px;
-  }
-  
-  .mt-paywall-icon {
-    font-size: 40px;
-  }
-  
-  .mt-paywall-tiers {
-    grid-template-columns: 1fr;
-  }
-  
-  .mt-paywall-tier-price {
-    font-size: 28px;
-  }
-  
-  .mt-tier-badge {
-    margin: 8px;
-    padding: 8px 10px;
-  }
-  
-  .mt-tier-badge-cta {
-    font-size: 9px;
-    padding: 3px 8px;
-  }
-}
+
 `;
 const STYLES_CSS = SHARED_LIT_CSS + '\n' + CHAPTER_CSS_DELTA;
 const SCRIPTS_JS = `/* ══ SUPABASE CONFIG ══ */
@@ -4502,7 +3851,7 @@ window.sw=function(n){
   origSw(n);
   clearTimeout(tabTimer);
   tabTimer=setTimeout(()=>{
-    if(n!==5)markTab(n); // don't auto-mark PRO locked
+    markTab(n);
   },8000);
   // Show relevant tip
   showTip(n);
@@ -4751,7 +4100,6 @@ var H16_DRILL_FC_CARDS = FC_DATA.map(function(item){
 
 var h16dFcIdx=0,h16dFcKnown=0,h16dFcUnknown=0,h16dFcOrder=[];
 var H16_DRILL_SS_KEY='mt.hrv.h16.drill.fc';
-var H16_DRILL_FC_FREE_LIMIT=5;
 
 function h16DrillBeep(f,d,v,t){
   try{
@@ -4791,47 +4139,13 @@ function h16DrillFcShuffle(){
   for(var i=h16dFcOrder.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=h16dFcOrder[i];h16dFcOrder[i]=h16dFcOrder[j];h16dFcOrder[j]=t}
 }
 
-function h16DrillFcIsPaid(){
-  var attrTier=(document.body.getAttribute('data-tier')||'').toLowerCase();
-  var detected=(typeof detectTier==='function')?String(detectTier()||'').toLowerCase():'';
-  var t=attrTier||detected||'free';
-  return t==='standard'||t==='pro';
-}
 
-function h16DrillFcShowPaywall(){
-  var wrap=document.querySelector('.h16d-fc-wrap');
-  if(!wrap)return;
-  var existing=document.getElementById('h16d-fc-paywall');
-  if(existing){if(existing.scrollIntoView)existing.scrollIntoView({behavior:'smooth',block:'center'});return;}
-  var chapter=(typeof CURRENT_CHAPTER!=='undefined'&&CURRENT_CHAPTER.code)||'h16';
-  var html='<div id="h16d-fc-paywall" class="drill-paywall" data-feature="drill-flashcards">'+
-           '<div class="drill-paywall-ico">🔒</div>'+
-           '<div class="drill-paywall-title">15 više kartica + Matching + Spaced repetition</div>'+
-           '<div class="drill-paywall-sub">Drill je aktivno učenje — 4× efikasnije od pasivnog čitanja. Svih 20 kartica + 9 pair matchingov.</div>'+
-           '<a class="pro-gate-btn" href="/pricing?ctx=drill_flashcards_'+chapter+'">Otključaj — 9,99€/mj</a>'+
-           '<div class="pro-gate-meta">Otkaži bilo kad · Free trial 7 dana</div>'+
-           '</div>';
-  wrap.insertAdjacentHTML('afterend',html);
-  if(typeof track==='function'){track('paywall_impression',{feature:'drill-flashcards',chapter:chapter,at_card:h16dFcIdx},'conversion');}
-}
+
+
 
 function h16DrillFcRender(){
   if(h16dFcOrder.length===0)h16DrillFcShuffle();
 
-  if(!h16DrillFcIsPaid() && h16dFcIdx >= H16_DRILL_FC_FREE_LIMIT){
-    var termL=document.getElementById('h16d-fc-term');
-    var catFL=document.getElementById('h16d-fc-cat-f');
-    var defL=document.getElementById('h16d-fc-def');
-    var catBL=document.getElementById('h16d-fc-cat-b');
-    var numL=document.getElementById('h16d-fc-num');
-    if(termL)termL.textContent='Otključaj svih 20 kartica';
-    if(catFL)catFL.textContent='FREE TIER — 5 / 20';
-    if(defL)defL.textContent='Pridruži se Standard planu za svih 20 flashcards + Matching igru + Spaced Repetition. Učenje je 4× brže s aktivnim drillom.';
-    if(catBL)catBL.textContent='UPGRADE';
-    if(numL)numL.innerHTML='<b>'+H16_DRILL_FC_FREE_LIMIT+'</b> / 20 · <span style="color:var(--gold)">Free limit</span>';
-    h16DrillFcShowPaywall();
-    return;
-  }
 
   if(h16dFcIdx>=h16dFcOrder.length){
     var t=document.getElementById('h16d-fc-term');
@@ -5495,536 +4809,6 @@ if('IntersectionObserver' in window){
 
 function toggleSidebar(){var s=document.getElementById('sidebar'),o=document.getElementById('overlay');if(s)s.classList.toggle('mobile-open');if(o)o.classList.toggle('show')}
 ;
-/* TIER_SYSTEM_JS_INJECTED */
-/**
- * Maturiraj.hr — Tier Helper Module
- * 
- * Globalni JS modul za upravljanje tier sustavom (Free / Standard / Pro).
- * Koristi se u svim chapterima i pricing page-u.
- * 
- * 🚨 PRODUCTION TODO:
- * - Tier provjera mora ići preko Supabase (auth.uid() → user_subscriptions tablica)
- * - Plan dolazi iz računa (window.__mtPlan, postavlja racun.js)
- * - Dnevni limiti se moraju validirati na backendu
- * 
- * Verzija: 1.0
- * Autor: Maturiraj.hr team
- */
-
-(function(window) {
-  'use strict';
-
-  // ════════════════════════════════════════════════
-  // CONFIG — Tier Definicija
-  // ════════════════════════════════════════════════
-  
-  const TIER_CONFIG = {
-    free: {
-      name: 'Free',
-      label: '🆓 Free',
-      price: 0,
-      color: 'var(--t3, #888)',
-      features: {
-        // TEORIJA — sve free
-        all_theory: true,
-        all_quizzes: true,
-        ncvvo_errors: true,
-        glossary: true,
-        cheatsheet: true,
-        diagnostics: true,
-        // ALATI — sve free
-        score_calculator: true,
-        plagiarism_detector: true,
-        objectivity_detector: true,
-        speed_drill: true,
-        proofreading_game: true,
-        // WORKSPACE — limited
-        essay_workspace: true,
-        summary_workspace: true,
-        max_essays: 1,            // 1 esej max
-        max_summaries: 1,         // 1 sažetak max
-        all_essay_models: false,  // 1 vidljiv
-        all_summary_models: false,
-        export_workspace: false,  // bez exporta
-        // SIMULATORI — 0 demo
-        discere_simulators: false,
-        max_simulators: 0,
-        // PLAN UČENJA — pregled
-        study_plan_preview: true,
-        study_plan_full: false,
-        // STATS
-        streak_tracking: false,
-        heatmap: false,
-        progress_analytics: false,
-        // PARENT
-        parent_dashboard: false,
-        // AI — sve zaključano
-        ai_chat: false,
-        ai_feedback: false,
-        ai_personal_plan: false,
-        // PRIJEMNI
-        prijemni: false,
-      },
-      ai_limits: {
-        feedback_per_day: 0,
-        chat_per_day: 0,
-      }
-    },
-    
-    standard: {
-      name: 'Standard',
-      label: '⭐ Standard',
-      price: 9.99,
-      color: 'var(--blue, #4a90d9)',
-      features: {
-        // TEORIJA — sve
-        all_theory: true,
-        all_quizzes: true,
-        ncvvo_errors: true,
-        glossary: true,
-        cheatsheet: true,
-        diagnostics: true,
-        // ALATI — sve
-        score_calculator: true,
-        plagiarism_detector: true,
-        objectivity_detector: true,
-        speed_drill: true,
-        proofreading_game: true,
-        // WORKSPACE — full
-        essay_workspace: true,
-        summary_workspace: true,
-        max_essays: -1,           // unlimited
-        max_summaries: -1,        // unlimited
-        all_essay_models: true,
-        all_summary_models: true,
-        export_workspace: true,
-        // SIMULATORI — svi (70 ispita)
-        discere_simulators: true,
-        max_simulators: -1,
-        // PLAN UČENJA — full
-        study_plan_preview: true,
-        study_plan_full: true,
-        // STATS
-        streak_tracking: true,
-        heatmap: true,
-        progress_analytics: true,
-        // PARENT
-        parent_dashboard: true,
-        // AI — sve zaključano (Standard NEMA AI!)
-        ai_chat: false,
-        ai_feedback: false,
-        ai_personal_plan: false,
-        // PRIJEMNI
-        prijemni: false,
-      },
-      ai_limits: {
-        feedback_per_day: 0,
-        chat_per_day: 0,
-      }
-    },
-    
-    pro: {
-      name: 'Pro',
-      label: '💎 Pro',
-      price: 19.99,
-      color: 'var(--gold, #e9b446)',
-      features: {
-        // Sve iz Standard
-        all_theory: true,
-        all_quizzes: true,
-        ncvvo_errors: true,
-        glossary: true,
-        cheatsheet: true,
-        diagnostics: true,
-        score_calculator: true,
-        plagiarism_detector: true,
-        objectivity_detector: true,
-        speed_drill: true,
-        proofreading_game: true,
-        essay_workspace: true,
-        summary_workspace: true,
-        max_essays: -1,
-        max_summaries: -1,
-        all_essay_models: true,
-        all_summary_models: true,
-        export_workspace: true,
-        discere_simulators: true,
-        max_simulators: -1,
-        study_plan_preview: true,
-        study_plan_full: true,
-        streak_tracking: true,
-        heatmap: true,
-        progress_analytics: true,
-        parent_dashboard: true,
-        // AI — sve unlocked (PRO ONLY)
-        ai_chat: true,
-        ai_feedback: true,
-        ai_personal_plan: true,
-        // PRIJEMNI — Pro only
-        prijemni: true,
-      },
-      ai_limits: {
-        feedback_per_day: 20,    // 2B odluka
-        chat_per_day: 30,        // 2B odluka
-        plan_refresh_per_week: 1,
-      }
-    }
-  };
-
-  // ════════════════════════════════════════════════
-  // STORAGE KEYS
-  // ════════════════════════════════════════════════
-  
-  const STORAGE_KEYS = {
-    daily_usage: 'mt.daily_usage',
-    weekly_usage: 'mt.weekly_usage',
-  };
-
-  // ════════════════════════════════════════════════
-  // CORE API
-  // ════════════════════════════════════════════════
-  
-  /**
-   * Vraća trenutni tier korisnika.
-   * @returns {'free' | 'standard' | 'pro'}
-   */
-  function getTier() {
-    try {
-      const stored = window.__mtPlan;
-      if (stored === 'pro' || stored === 'standard') return stored;
-      return 'free';
-    } catch (e) {
-      return 'free';
-    }
-  }
-
-  /**
-   * Postavlja tier (mock — produkcija ovo radi preko Supabase).
-   */
-
-  /**
-   * Toggle tier (free → standard → pro → free)
-   * Koristi se u dev mode-u.
-   */
-
-  /**
-   * Provjerava ima li korisnik feature.
-   * @param {string} feature - npr 'ai_feedback', 'all_simulators'
-   * @returns {boolean}
-   */
-  function hasFeature(feature) {
-    const tier = getTier();
-    const config = TIER_CONFIG[tier];
-    if (!config) return false;
-    return config.features[feature] === true;
-  }
-
-  /**
-   * Vraća konfiguraciju tier-a (label, cijena, boja).
-   * @param {string} tier - opcionalno; ako nije zadan, vraća za current.
-   */
-  function getTierConfig(tier) {
-    return TIER_CONFIG[tier || getTier()] || TIER_CONFIG.free;
-  }
-
-  /**
-   * Vraća vrijednost numeričkog limita feature-a.
-   * @param {string} feature - npr 'max_essays', 'max_simulators'
-   * @returns {number} -1 = unlimited, 0 = nema, X = točno X
-   */
-  function getLimit(feature) {
-    const tier = getTier();
-    const config = TIER_CONFIG[tier];
-    if (!config) return 0;
-    const val = config.features[feature];
-    if (val === true) return -1; // unlimited
-    if (val === false) return 0;
-    return val;
-  }
-
-  /**
-   * Vraća AI limit (feedback / chat / plan).
-   * @param {string} type - 'feedback' | 'chat' | 'plan'
-   */
-  function getAILimit(type) {
-    const tier = getTier();
-    const config = TIER_CONFIG[tier];
-    if (!config || !config.ai_limits) return 0;
-    
-    const map = {
-      feedback: 'feedback_per_day',
-      chat: 'chat_per_day',
-      plan: 'plan_refresh_per_week'
-    };
-    return config.ai_limits[map[type]] || 0;
-  }
-
-  // ════════════════════════════════════════════════
-  // USAGE TRACKING
-  // ════════════════════════════════════════════════
-  
-  /**
-   * Vraća današnju potrošnju feature-a.
-   */
-  function getDailyUsage(feature) {
-    try {
-      const today = new Date().toISOString().split('T')[0];
-      const stored = localStorage.getItem(STORAGE_KEYS.daily_usage);
-      if (!stored) return 0;
-      const data = JSON.parse(stored);
-      if (data.date !== today) return 0;
-      return data.usage[feature] || 0;
-    } catch (e) {
-      return 0;
-    }
-  }
-
-  /**
-   * Inkrementira potrošnju feature-a.
-   */
-  function incrementDailyUsage(feature) {
-    const today = new Date().toISOString().split('T')[0];
-    let data = { date: today, usage: {} };
-    
-    try {
-      const stored = localStorage.getItem(STORAGE_KEYS.daily_usage);
-      if (stored) {
-        const parsed = JSON.parse(stored);
-        if (parsed.date === today) data = parsed;
-      }
-    } catch (e) {}
-    
-    data.usage[feature] = (data.usage[feature] || 0) + 1;
-    
-    try {
-      localStorage.setItem(STORAGE_KEYS.daily_usage, JSON.stringify(data));
-    } catch (e) {}
-    
-    return data.usage[feature];
-  }
-
-  /**
-   * Provjerava može li korisnik koristiti AI feature (limit + tier check).
-   * @returns {{ allowed: boolean, reason: string, used: number, limit: number }}
-   */
-  function canUseAI(type) {
-    const tier = getTier();
-    const limit = getAILimit(type);
-    const used = getDailyUsage('ai_' + type);
-    
-    if (limit === 0) {
-      return {
-        allowed: false,
-        reason: 'tier_locked',
-        tier_required: 'pro',
-        used: 0,
-        limit: 0
-      };
-    }
-    
-    if (used >= limit) {
-      return {
-        allowed: false,
-        reason: 'daily_limit_reached',
-        tier_required: tier,
-        used,
-        limit
-      };
-    }
-    
-    return {
-      allowed: true,
-      reason: 'ok',
-      used,
-      limit
-    };
-  }
-
-  // ════════════════════════════════════════════════
-  // PAYWALL MODAL
-  // ════════════════════════════════════════════════
-  
-  /**
-   * Prikazuje paywall modal.
-   * @param {object} options
-   * @param {string} options.feature - naziv feature-a
-   * @param {string} options.requiredTier - 'standard' | 'pro'
-   * @param {string} options.reason - razlog (free_limit / tier_locked / daily_limit)
-   */
-  function showPaywall(options) {
-    const opts = options || {};
-    const requiredTier = opts.requiredTier || 'standard';
-    const reason = opts.reason || 'feature_locked';
-    const feature = opts.feature || 'Ovaj feature';
-    
-    // Remove existing modal
-    const existing = document.getElementById('mt-paywall-modal');
-    if (existing) existing.remove();
-    
-    const reasonText = {
-      free_limit: 'Iskoristio si Free limit za ovaj feature.',
-      tier_locked: 'Ovaj feature je dostupan u Standard ili Pro pretplati.',
-      daily_limit: 'Iskoristio si svoj dnevni limit. Vrati se sutra ili upgradaj na viši tier.',
-      feature_locked: 'Ovaj feature zahtijeva pretplatu.'
-    };
-    
-    const modal = document.createElement('div');
-    modal.id = 'mt-paywall-modal';
-    modal.className = 'mt-paywall-overlay';
-    modal.innerHTML = \`
-      <div class="mt-paywall-modal" onclick="event.stopPropagation()">
-        <button type="button" class="mt-paywall-close" onclick="MT.Tier.closePaywall()" aria-label="Zatvori">×</button>
-        
-        <div class="mt-paywall-header">
-          <div class="mt-paywall-icon">\${requiredTier === 'pro' ? '💎' : '⭐'}</div>
-          <div class="mt-paywall-title">\${feature}</div>
-          <div class="mt-paywall-subtitle">\${reasonText[reason] || reasonText.feature_locked}</div>
-        </div>
-        
-        <div class="mt-paywall-tiers">
-          \${requiredTier !== 'pro' ? \`
-          <div class="mt-paywall-tier mt-paywall-tier-standard \${requiredTier === 'standard' ? 'mt-paywall-tier-recommended' : ''}">
-            \${requiredTier === 'standard' ? '<div class="mt-paywall-badge">Preporučeno</div>' : ''}
-            <div class="mt-paywall-tier-name">⭐ Standard</div>
-            <div class="mt-paywall-tier-price">9,99€<span>/mj</span></div>
-            <ul class="mt-paywall-tier-features">
-              <li>✅ Cijela teorija + kvizovi</li>
-              <li>✅ Svi Discere simulatori (70 ispita)</li>
-              <li>✅ Sve modelne eseje (9) + sažetke (10)</li>
-              <li>✅ Neograničeno u Workspace</li>
-              <li>✅ Parent dashboard</li>
-              <li>✅ Streak + heatmap + analitika</li>
-              <li>❌ Bez AI features</li>
-            </ul>
-            <button type="button" class="mt-paywall-cta" onclick="MT.Tier.subscribe('standard')">
-              Pretplati se na Standard
-            </button>
-          </div>
-          \` : ''}
-          
-          <div class="mt-paywall-tier mt-paywall-tier-pro \${requiredTier === 'pro' ? 'mt-paywall-tier-recommended' : ''}">
-            \${requiredTier === 'pro' ? '<div class="mt-paywall-badge">Preporučeno</div>' : ''}
-            <div class="mt-paywall-tier-name">💎 Pro</div>
-            <div class="mt-paywall-tier-price">19,99€<span>/mj</span></div>
-            <ul class="mt-paywall-tier-features">
-              <li>✅ Sve iz Standard</li>
-              <li>✅ <strong>🤖 AI Profesor (chat) — 30/dan</strong></li>
-              <li>✅ <strong>🤖 AI Feedback za eseje + sažetke — 20/dan</strong></li>
-              <li>✅ <strong>Personalizirani plan učenja</strong></li>
-              <li>✅ <strong>Prijemni priprema</strong></li>
-              <li>✅ Priority AI queue</li>
-            </ul>
-            <button type="button" class="mt-paywall-cta mt-paywall-cta-pro" onclick="MT.Tier.subscribe('pro')">
-              Pretplati se na Pro
-            </button>
-          </div>
-        </div>
-        
-        <div class="mt-paywall-footer">
-          <a href="/pretplata" class="mt-paywall-link">Vidi sve tier opcije →</a>
-        </div>
-      </div>
-    \`;
-    
-    modal.addEventListener('click', closePaywall);
-    document.body.appendChild(modal);
-    
-    // Disable body scroll
-    document.body.style.overflow = 'hidden';
-  }
-
-  function closePaywall() {
-    const modal = document.getElementById('mt-paywall-modal');
-    if (modal) {
-      modal.remove();
-      document.body.style.overflow = '';
-    }
-  }
-
-  function subscribe() {
-    location.href = '/pretplata';
-  }
-
-
-  // ════════════════════════════════════════════════
-  // SIDEBAR TIER BADGE
-  // ════════════════════════════════════════════════
-  
-  /**
-   * Injectsa tier badge u sidebar (ako postoji).
-   */
-  function injectSidebarBadge() {
-    const sidebar = document.querySelector('.sidebar') || document.querySelector('nav.sb');
-    if (!sidebar) return;
-    
-    // Check if already exists
-    if (document.getElementById('mt-tier-badge')) return;
-    
-    const tier = getTier();
-    const config = getTierConfig(tier);
-    
-    const badge = document.createElement('div');
-    badge.id = 'mt-tier-badge';
-    badge.className = 'mt-tier-badge mt-tier-badge-' + tier;
-    badge.innerHTML = \`
-      <div class="mt-tier-badge-label">\${config.label}</div>
-      \${tier === 'free' ? '<button type="button" class="mt-tier-badge-cta" onclick="MT.Tier.openPricing()">Upgrade →</button>' : ''}
-    \`;
-    
-    // Insert at top of sidebar
-    const firstChild = sidebar.firstElementChild;
-    if (firstChild) {
-      sidebar.insertBefore(badge, firstChild);
-    } else {
-      sidebar.appendChild(badge);
-    }
-  }
-
-  function openPricing() {
-    location.href = '/pretplata';
-  }
-
-  // ════════════════════════════════════════════════
-  // PUBLIC API
-  // ════════════════════════════════════════════════
-  
-  window.MT = window.MT || {};
-  window.MT.Tier = {
-    // Core
-    getTier,
-    getTierConfig,
-    
-    // Features
-    hasFeature,
-    getLimit,
-    getAILimit,
-    
-    // Usage
-    getDailyUsage,
-    incrementDailyUsage,
-    canUseAI,
-    
-    // Paywall
-    showPaywall,
-    closePaywall,
-    subscribe,
-    
-    // UI
-    injectSidebarBadge,
-    openPricing,
-    
-    // Config (read-only)
-    CONFIG: TIER_CONFIG
-  };
-
-  // Auto-inject sidebar badge on DOM ready
-  if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', injectSidebarBadge);
-  } else {
-    injectSidebarBadge();
-  }
-
-})(window);
 ;
 /* UPDATE_PROGRESS_INJECTED */
 
@@ -6136,33 +4920,12 @@ function initSidebar(){
   if(progBar) progBar.style.width = pct + '%';
   if(progPct) progPct.textContent = pct + '%';
 }
-function detectTier(){
-  var override = null;
-  override = window.__mtPlan;
-  return override || 'free';
-}
-function applyTier(){
-  var tier = detectTier();
-  document.body.setAttribute('data-tier', tier);
-  document.querySelectorAll('.pro-gate').forEach(function(gate){
-    var feat = gate.getAttribute('data-feature') || 'generic';
-    var btn = gate.querySelector('.pro-gate-btn');
-    if(btn && !btn.href.includes('ctx=')){
-      var sep = btn.href.indexOf('?') >= 0 ? '&' : '?';
-      btn.href = btn.href + sep + 'ctx=' + feat + '_' +
-                 ((typeof CURRENT_CHAPTER !== 'undefined' && CURRENT_CHAPTER.code) || 'unknown');
-    }
-    if(tier === 'free'){
-      track('paywall_impression', { feature: feat,
-        chapter: (typeof CURRENT_CHAPTER !== 'undefined' && CURRENT_CHAPTER.code) || '' }, 'conversion');
-    }
-  });
-}
+
+
 if(document.readyState === 'loading'){
-  document.addEventListener('DOMContentLoaded', function(){ initSidebar(); applyTier(); });
+  document.addEventListener('DOMContentLoaded', function(){ initSidebar(); });
 } else {
   initSidebar();
-  applyTier();
 }
 `;
 

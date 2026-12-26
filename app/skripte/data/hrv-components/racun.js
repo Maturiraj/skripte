@@ -17,12 +17,9 @@ export function postaviPlan(userTier) {
     // Ostaci starog načina: plan se više ne čuva u pregledniku.
     for (const key of ['mt.tier', 'mt.user.tier', 'mt.pro_mode', 'mt.hrv.pro_mode']) localStorage.removeItem(key);
   } catch { /* pohrana nije dostupna */ }
-  document.getElementById('mt-tier-badge')?.remove();
-  // Oznaka PRO na karticama ima smisla samo na besplatnom planu.
-  for (const el of document.querySelectorAll('.tab-lock')) el.style.display = plan === 'free' ? '' : 'none';
-  for (const run of [window.applyTier, window.h12GateParityBootstrap, window.aiRenderPanel, window.MT?.Tier?.injectSidebarBadge]) {
-    try { run?.(); } catch (err) { console.error('[hrv] plan:', err); }
-  }
+  // AI profesor dostupan je samo u planu Pro. Isto provjerava i poslužitelj.
+  for (const el of document.querySelectorAll('[data-samo-pro]')) el.hidden = plan !== 'pro';
+  try { window.aiRenderPanel?.(); } catch (err) { console.error('[hrv] plan:', err); }
   return plan;
 }
 

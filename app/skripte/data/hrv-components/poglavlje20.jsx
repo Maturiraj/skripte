@@ -14,6 +14,7 @@
 import { DIJAGNOSTIKA } from './dijagnostika';
 
 import ChapterWrapper from './ChapterWrapper';
+import { feedbackScript } from './hrvPisanje';
 import { SHARED_LANG_CSS } from './shared-lang-styles';
 
 import { lektiraHtml, katalogUrl, prviIspit, esejIspit } from './hrvKatalog';
@@ -646,7 +647,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
       </div>
       
       <div style="margin-top:16px;padding:12px 16px;background:rgba(233,180,70,.06);border-left:3px solid var(--gold);border-radius:var(--r1)">
-        <strong style="color:var(--gold)">🎯 Zlatno pravilo:</strong> <em>Sufiks se NE mijenja. Nastavak DA.</em> To je 90% pitanja iz morfeme na maturi.
+        <strong style="color:var(--gold)">🎯 Zlatno pravilo:</strong> <em>Sufiks se NE mijenja. Nastavak DA.</em> Po tome razlikuješ tvorbu od sklonidbe.
       </div>
     </div>
 
@@ -2537,7 +2538,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
         </table>
       </div>
       <div style="margin-top:10px;font-size:11.5px;color:var(--t3);font-style:italic;line-height:1.5">
-        <strong>NCVVO ⭐ ključ:</strong> ★★★ = redovita tema · ★★ = povremena tema · ★ = rijetko. <strong>Preobrazba i izvođenje su NAJVAŽNIJE</strong> — pojavljuju se gotovo svake godine.
+        <strong>Preobrazbu i izvođenje</strong> razlikuj prema tomu dodaje li se osnovi sufiks.
       </div>
     </div>
 
@@ -2607,7 +2608,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
       <div class="box-int-lbl">📚 Pojmovnik — svi pojmovi morfologije</div>
       <div class="box-int-txt">
         <strong>60 pojmova u 7 kategorija</strong> — sve što trebaš znati za NCVVO pitanja o morfologiji. Klikni karticu za definiciju. Filtriraj po kategoriji ispod.<br><br>
-        <strong>⭐ Kritični pojmovi</strong> (najčešće pitani): morfem, korijen, sufiks, padeži (G, A, L), glagolski vid, prezent, perfekt, futur, imperativ, povratno-posvojna zamjenica.
+        <strong>⭐ Ključni pojmovi</strong>: morfem, korijen, sufiks, padeži (G, A, L), glagolski vid, prezent, perfekt, futur, imperativ, povratno-posvojna zamjenica.
       </div>
     </div>
 
@@ -2629,14 +2630,6 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
     <div id="pojm-grid2" class="pojm-grid-wrap"></div>
 
     <!-- DISCERE -->
-    <div class="discere-banner" style="margin-top:24px" onclick="window.location.href='#discere'">
-      <div class="discere-ico">🧠</div>
-      <div class="discere-txt">
-        <div class="discere-ttl">Discere · AI profesor morfologije</div>
-        <div class="discere-sub">Pitaj AI bilo koji morfološki pojam + interaktivne vježbe + spaced repetition · <strong>Pro plan</strong></div>
-      </div>
-      <div class="discere-arrow">→</div>
-    </div>
 
     <div class="nav-row">
       <span class="nb-btn" onclick="sw(3)">← Kategorije</span>
@@ -2716,14 +2709,9 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
       </div>
     </div>
 
-    <div class="box-warn">
-      <div class="bw-body">
-        <div class="bw-ttl" style="color:var(--gold)">🔒 Napredne funkcije · Pro plan</div>
-        <div class="bw-txt">Scanner je besplatan za osnovnu analizu. <strong>Pro plan</strong> dodaje: analizu cijele rečenice (svaka riječ pojedinačno), AI profesor za nejasne slučajeve, spremanje analiza, napredne sintaktičke povezanice (H21).</div>
-      </div>
-    </div>
 
     <!-- UPGRADE: AI TUTOR — ASK CLAUDE ABOUT MORPHOLOGY -->
+    <div data-samo-pro hidden>
     <div class="sec-hdr" style="margin-top:32px"><div class="sec-line"></div><div class="sec-badge">🤖 AI tutor — pitaj o morfologiji</div><div class="sec-line"></div></div>
     
     <div style="padding:18px;background:linear-gradient(135deg,rgba(74,144,217,.05),transparent);border:1px solid var(--bd);border-left:3px solid var(--blue);border-radius:var(--r2);margin:16px 0">
@@ -2751,8 +2739,9 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
       <div id="ai-output" style="display:none;margin-top:14px"></div>
       
       <div style="margin-top:10px;font-family:var(--mono);font-size:10px;color:var(--t3);text-align:center">
-        ⚡ Powered by Anthropic Claude · Besplatno za osnovna pitanja · <strong style="color:var(--gold)">Pro</strong> za neograničena
+        AI može pogriješiti. Provjeri odgovor u lekciji ili pravopisu.
       </div>
+    </div>
     </div>
     
     <div class="nav-row">
@@ -2764,7 +2753,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
 
   <div class="layer" id="l6" role="tabpanel" tabindex="0">
     <!-- DISCERE TOUCHPOINT 4 -->
-    <div class="discere-banner" id="discere-kviz" onclick="window.location.href='#discere'">
+    <div class="discere-banner" id="discere-kviz" onclick="window.location.href='/discere/hrvatski'">
       <div class="discere-ico">🏆</div>
       <div class="discere-txt">
         <div class="discere-ttl">Discere · Pravi ispit mode</div>
@@ -3182,7 +3171,7 @@ const CHAPTER_CSS_DELTA = `
 @media print{
   body{background:white!important;color:black!important}
   body::before,body::after{display:none!important}
-  .sidebar,.tabs,.sb-hamburger,.tip-bar,.discere-banner,.reveal-lock-btn,
+  .sidebar,.tabs,.sb-hamburger,.tip-bar,.discere-banner,
   .main{width:100%!important;max-width:100%!important;padding:0!important}
   .content-wrap{max-width:100%!important;padding:10px!important}
   .layer{display:block!important;page-break-after:always}
@@ -4154,15 +4143,7 @@ hr:not([class]){
 }
 
 
-@media (max-width: 720px) {
-  .ws-tier-indicator {
-    padding: 10px 12px;
-    gap: 8px;
-  }
-  .ws-tier-indicator .ws-tier-text {
-    font-size: 12px;
-  }
-}
+
 
 
 @keyframes mt-fade-in {
@@ -4178,41 +4159,11 @@ hr:not([class]){
 
 
 /* ───────── MOBILE ───────── */
-@media (max-width: 720px) {
-  .mt-paywall-modal {
-    padding: 24px 20px;
-    border-radius: 14px;
-  }
-  
-  .mt-paywall-title {
-    font-size: 20px;
-  }
-  
-  .mt-paywall-icon {
-    font-size: 40px;
-  }
-  
-  .mt-paywall-tiers {
-    grid-template-columns: 1fr;
-  }
-  
-  .mt-paywall-tier-price {
-    font-size: 28px;
-  }
-  
-  .mt-tier-badge {
-    margin: 8px;
-    padding: 8px 10px;
-  }
-  
-  .mt-tier-badge-cta {
-    font-size: 9px;
-    padding: 3px 8px;
-  }
-}
+
 `;
 const STYLES_CSS = SHARED_LANG_CSS + '\n' + CHAPTER_CSS_DELTA;
-const SCRIPTS_JS = `/* ══ SUPABASE CONFIG ══ */
+const SCRIPTS_JS = `${feedbackScript}
+/* ══ SUPABASE CONFIG ══ */
 var SUPABASE_URL = 'https://your-project.supabase.co';
 var SUPABASE_ANON_KEY = 'your-anon-key-here';
 
@@ -6972,7 +6923,7 @@ window.sw=function(n){
   origSw(n);
   clearTimeout(tabTimer);
   tabTimer=setTimeout(()=>{
-    if(n!==5)markTab(n); // don't auto-mark PRO locked
+    markTab(n);
   },8000);
   // Show relevant tip
   showTip(n);
@@ -6986,7 +6937,7 @@ const TIPS=[
   '💡 <strong>Tab 1 tip:</strong> 5 promjenjivih vrsta riječi — zapamti test: promijeni padež/lice. Ako se mijenja → promjenjiva.',
   '💡 <strong>Tab 2 tip:</strong> 5 nepromjenjivih vrsta. Zamke: „da" može biti čestica ili veznik, „ne" je uvijek čestica!',
   '💡 <strong>Tab 3 tip:</strong> Padežni decliner — upiši bilo koju imenicu i dobit ćeš cijelu tablicu sklanjanja. Baza ima 21 iznimku.',
-  '💡 <strong>Tab 4 tip:</strong> 60 pojmova u 7 kategorija — filtriraj po temi. Pojmovi s crvenom zvjezdicom najčešće pitaju.',
+  '💡 <strong>Tab 4 tip:</strong> 60 pojmova u 7 kategorija — filtriraj po temi. Zvjezdica označava ključne pojmove.',
   '💡 <strong>Tab 5 tip:</strong> Morfo Scanner analizira riječ kompletno — morfemi + vrsta + padež + osnovni oblik. Koristi za eseje!',
   '💡 <strong>Tab 6 tip:</strong> 25 kviz pitanja balansirano pokriva sve teme. Cilj: 85%+ prije mature.',
   '💡 <strong>Tab 7 tip:</strong> Referentna tablica — isprintaj i drži uz sebe. A4 optimizirana za crno-bijeli ispis.',
@@ -7440,6 +7391,13 @@ function toggleSidebar(){var s=document.getElementById('sidebar'),o=document.get
 
 let aiAsking = false;
 
+// Iz odgovora propušta samo naglašavanje i prijelom retka.
+function aiSafe(text){
+  return text.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
+    .replace(/&lt;(\\/?)(strong|em)&gt;/g, '<$1$2>')
+    .replace(/\\n/g, '<br>');
+}
+
 async function aiAsk(){
   const input = document.getElementById('ai-input');
   const out = document.getElementById('ai-output');
@@ -7465,27 +7423,7 @@ async function aiAsk(){
   \`;
   
   try {
-    // 🚨 PRODUCTION TODO: Move this fetch to backend proxy (Next.js /api/ai-feedback)
-
-    // Current: API call from browser would expose API key in production.
-
-    // Plan: Next.js API route → Supabase tier check → proxy to Anthropic API → return result
-
-    const response = await fetch("https://api.anthropic.com/v1/messages", {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({
-        model: "claude-sonnet-4-20250514",
-        max_tokens: 1000,
-        messages: [{
-          role: "user",
-          content: \`Ti si AI profesor hrvatskog jezika za srednjoškolce pred maturom. Odgovaraj na hrvatskom, jasno i konkretno. Koristi PRIMJERE. Odgovor neka bude 3-6 rečenica, maksimalno 150 riječi. Koristi oznake <strong> za bitne pojmove i <em> za primjere.\\n\\nPitanje: \${q}\`
-        }]
-      })
-    });
-    
-    const data = await response.json();
-    const answer = data.content?.[0]?.text || 'Greška u odgovoru.';
+    const answer = await procijeniPisanje(\`Ti si AI profesor hrvatskog jezika za srednjoškolce pred maturom. Odgovaraj na hrvatskom, jasno i konkretno. Koristi PRIMJERE. Odgovor neka bude 3-6 rečenica, maksimalno 150 riječi. Koristi oznake <strong> za bitne pojmove i <em> za primjere.\`, q);
     
     out.innerHTML = \`
       <div style="padding:16px;background:var(--bg);border:1px solid var(--bd);border-left:3px solid var(--blue);border-radius:var(--r1);animation:resultFadeIn .4s ease">
@@ -7494,7 +7432,7 @@ async function aiAsk(){
           <button class="nb-btn" style="padding:4px 10px;font-size:10px" onclick="aiCopy(this)">⎘ Kopiraj</button>
           <button class="nb-btn" style="padding:4px 10px;font-size:10px" onclick="aiShare()">📤 Podijeli</button>
         </div>
-        <div id="ai-answer-text" style="font-family:var(--serif);font-size:14px;line-height:1.7;color:var(--t1)">\${answer}</div>
+        <div id="ai-answer-text" style="font-family:var(--serif);font-size:14px;line-height:1.7;color:var(--t1)">\${aiSafe(answer)}</div>
         <div style="margin-top:12px;display:flex;gap:6px;flex-wrap:wrap">
           <button class="nb-btn" style="padding:4px 10px;font-size:10px" onclick="aiFollowup('Daj mi više primjera.')">➕ Više primjera</button>
           <button class="nb-btn" style="padding:4px 10px;font-size:10px" onclick="aiFollowup('Kako se ovo pojavljuje na maturi?')">📝 Na maturi</button>
@@ -7596,536 +7534,6 @@ function updateDashboard(){}
 
 // (Removed: Quick Search Cmd+K — restored to classic H19/H18 style)
 ;
-/* TIER_SYSTEM_JS_INJECTED */
-/**
- * Maturiraj.hr — Tier Helper Module
- * 
- * Globalni JS modul za upravljanje tier sustavom (Free / Standard / Pro).
- * Koristi se u svim chapterima i pricing page-u.
- * 
- * 🚨 PRODUCTION TODO:
- * - Tier provjera mora ići preko Supabase (auth.uid() → user_subscriptions tablica)
- * - Plan dolazi iz računa (window.__mtPlan, postavlja racun.js)
- * - Dnevni limiti se moraju validirati na backendu
- * 
- * Verzija: 1.0
- * Autor: Maturiraj.hr team
- */
-
-(function(window) {
-  'use strict';
-
-  // ════════════════════════════════════════════════
-  // CONFIG — Tier Definicija
-  // ════════════════════════════════════════════════
-  
-  const TIER_CONFIG = {
-    free: {
-      name: 'Free',
-      label: '🆓 Free',
-      price: 0,
-      color: 'var(--t3, #888)',
-      features: {
-        // TEORIJA — sve free
-        all_theory: true,
-        all_quizzes: true,
-        ncvvo_errors: true,
-        glossary: true,
-        cheatsheet: true,
-        diagnostics: true,
-        // ALATI — sve free
-        score_calculator: true,
-        plagiarism_detector: true,
-        objectivity_detector: true,
-        speed_drill: true,
-        proofreading_game: true,
-        // WORKSPACE — limited
-        essay_workspace: true,
-        summary_workspace: true,
-        max_essays: 1,            // 1 esej max
-        max_summaries: 1,         // 1 sažetak max
-        all_essay_models: false,  // 1 vidljiv
-        all_summary_models: false,
-        export_workspace: false,  // bez exporta
-        // SIMULATORI — 0 demo
-        discere_simulators: false,
-        max_simulators: 0,
-        // PLAN UČENJA — pregled
-        study_plan_preview: true,
-        study_plan_full: false,
-        // STATS
-        streak_tracking: false,
-        heatmap: false,
-        progress_analytics: false,
-        // PARENT
-        parent_dashboard: false,
-        // AI — sve zaključano
-        ai_chat: false,
-        ai_feedback: false,
-        ai_personal_plan: false,
-        // PRIJEMNI
-        prijemni: false,
-      },
-      ai_limits: {
-        feedback_per_day: 0,
-        chat_per_day: 0,
-      }
-    },
-    
-    standard: {
-      name: 'Standard',
-      label: '⭐ Standard',
-      price: 9.99,
-      color: 'var(--blue, #4a90d9)',
-      features: {
-        // TEORIJA — sve
-        all_theory: true,
-        all_quizzes: true,
-        ncvvo_errors: true,
-        glossary: true,
-        cheatsheet: true,
-        diagnostics: true,
-        // ALATI — sve
-        score_calculator: true,
-        plagiarism_detector: true,
-        objectivity_detector: true,
-        speed_drill: true,
-        proofreading_game: true,
-        // WORKSPACE — full
-        essay_workspace: true,
-        summary_workspace: true,
-        max_essays: -1,           // unlimited
-        max_summaries: -1,        // unlimited
-        all_essay_models: true,
-        all_summary_models: true,
-        export_workspace: true,
-        // SIMULATORI — svi (70 ispita)
-        discere_simulators: true,
-        max_simulators: -1,
-        // PLAN UČENJA — full
-        study_plan_preview: true,
-        study_plan_full: true,
-        // STATS
-        streak_tracking: true,
-        heatmap: true,
-        progress_analytics: true,
-        // PARENT
-        parent_dashboard: true,
-        // AI — sve zaključano (Standard NEMA AI!)
-        ai_chat: false,
-        ai_feedback: false,
-        ai_personal_plan: false,
-        // PRIJEMNI
-        prijemni: false,
-      },
-      ai_limits: {
-        feedback_per_day: 0,
-        chat_per_day: 0,
-      }
-    },
-    
-    pro: {
-      name: 'Pro',
-      label: '💎 Pro',
-      price: 19.99,
-      color: 'var(--gold, #e9b446)',
-      features: {
-        // Sve iz Standard
-        all_theory: true,
-        all_quizzes: true,
-        ncvvo_errors: true,
-        glossary: true,
-        cheatsheet: true,
-        diagnostics: true,
-        score_calculator: true,
-        plagiarism_detector: true,
-        objectivity_detector: true,
-        speed_drill: true,
-        proofreading_game: true,
-        essay_workspace: true,
-        summary_workspace: true,
-        max_essays: -1,
-        max_summaries: -1,
-        all_essay_models: true,
-        all_summary_models: true,
-        export_workspace: true,
-        discere_simulators: true,
-        max_simulators: -1,
-        study_plan_preview: true,
-        study_plan_full: true,
-        streak_tracking: true,
-        heatmap: true,
-        progress_analytics: true,
-        parent_dashboard: true,
-        // AI — sve unlocked (PRO ONLY)
-        ai_chat: true,
-        ai_feedback: true,
-        ai_personal_plan: true,
-        // PRIJEMNI — Pro only
-        prijemni: true,
-      },
-      ai_limits: {
-        feedback_per_day: 20,    // 2B odluka
-        chat_per_day: 30,        // 2B odluka
-        plan_refresh_per_week: 1,
-      }
-    }
-  };
-
-  // ════════════════════════════════════════════════
-  // STORAGE KEYS
-  // ════════════════════════════════════════════════
-  
-  const STORAGE_KEYS = {
-    daily_usage: 'mt.daily_usage',
-    weekly_usage: 'mt.weekly_usage',
-  };
-
-  // ════════════════════════════════════════════════
-  // CORE API
-  // ════════════════════════════════════════════════
-  
-  /**
-   * Vraća trenutni tier korisnika.
-   * @returns {'free' | 'standard' | 'pro'}
-   */
-  function getTier() {
-    try {
-      const stored = window.__mtPlan;
-      if (stored === 'pro' || stored === 'standard') return stored;
-      return 'free';
-    } catch (e) {
-      return 'free';
-    }
-  }
-
-  /**
-   * Postavlja tier (mock — produkcija ovo radi preko Supabase).
-   */
-
-  /**
-   * Toggle tier (free → standard → pro → free)
-   * Koristi se u dev mode-u.
-   */
-
-  /**
-   * Provjerava ima li korisnik feature.
-   * @param {string} feature - npr 'ai_feedback', 'all_simulators'
-   * @returns {boolean}
-   */
-  function hasFeature(feature) {
-    const tier = getTier();
-    const config = TIER_CONFIG[tier];
-    if (!config) return false;
-    return config.features[feature] === true;
-  }
-
-  /**
-   * Vraća konfiguraciju tier-a (label, cijena, boja).
-   * @param {string} tier - opcionalno; ako nije zadan, vraća za current.
-   */
-  function getTierConfig(tier) {
-    return TIER_CONFIG[tier || getTier()] || TIER_CONFIG.free;
-  }
-
-  /**
-   * Vraća vrijednost numeričkog limita feature-a.
-   * @param {string} feature - npr 'max_essays', 'max_simulators'
-   * @returns {number} -1 = unlimited, 0 = nema, X = točno X
-   */
-  function getLimit(feature) {
-    const tier = getTier();
-    const config = TIER_CONFIG[tier];
-    if (!config) return 0;
-    const val = config.features[feature];
-    if (val === true) return -1; // unlimited
-    if (val === false) return 0;
-    return val;
-  }
-
-  /**
-   * Vraća AI limit (feedback / chat / plan).
-   * @param {string} type - 'feedback' | 'chat' | 'plan'
-   */
-  function getAILimit(type) {
-    const tier = getTier();
-    const config = TIER_CONFIG[tier];
-    if (!config || !config.ai_limits) return 0;
-    
-    const map = {
-      feedback: 'feedback_per_day',
-      chat: 'chat_per_day',
-      plan: 'plan_refresh_per_week'
-    };
-    return config.ai_limits[map[type]] || 0;
-  }
-
-  // ════════════════════════════════════════════════
-  // USAGE TRACKING
-  // ════════════════════════════════════════════════
-  
-  /**
-   * Vraća današnju potrošnju feature-a.
-   */
-  function getDailyUsage(feature) {
-    try {
-      const today = new Date().toISOString().split('T')[0];
-      const stored = localStorage.getItem(STORAGE_KEYS.daily_usage);
-      if (!stored) return 0;
-      const data = JSON.parse(stored);
-      if (data.date !== today) return 0;
-      return data.usage[feature] || 0;
-    } catch (e) {
-      return 0;
-    }
-  }
-
-  /**
-   * Inkrementira potrošnju feature-a.
-   */
-  function incrementDailyUsage(feature) {
-    const today = new Date().toISOString().split('T')[0];
-    let data = { date: today, usage: {} };
-    
-    try {
-      const stored = localStorage.getItem(STORAGE_KEYS.daily_usage);
-      if (stored) {
-        const parsed = JSON.parse(stored);
-        if (parsed.date === today) data = parsed;
-      }
-    } catch (e) {}
-    
-    data.usage[feature] = (data.usage[feature] || 0) + 1;
-    
-    try {
-      localStorage.setItem(STORAGE_KEYS.daily_usage, JSON.stringify(data));
-    } catch (e) {}
-    
-    return data.usage[feature];
-  }
-
-  /**
-   * Provjerava može li korisnik koristiti AI feature (limit + tier check).
-   * @returns {{ allowed: boolean, reason: string, used: number, limit: number }}
-   */
-  function canUseAI(type) {
-    const tier = getTier();
-    const limit = getAILimit(type);
-    const used = getDailyUsage('ai_' + type);
-    
-    if (limit === 0) {
-      return {
-        allowed: false,
-        reason: 'tier_locked',
-        tier_required: 'pro',
-        used: 0,
-        limit: 0
-      };
-    }
-    
-    if (used >= limit) {
-      return {
-        allowed: false,
-        reason: 'daily_limit_reached',
-        tier_required: tier,
-        used,
-        limit
-      };
-    }
-    
-    return {
-      allowed: true,
-      reason: 'ok',
-      used,
-      limit
-    };
-  }
-
-  // ════════════════════════════════════════════════
-  // PAYWALL MODAL
-  // ════════════════════════════════════════════════
-  
-  /**
-   * Prikazuje paywall modal.
-   * @param {object} options
-   * @param {string} options.feature - naziv feature-a
-   * @param {string} options.requiredTier - 'standard' | 'pro'
-   * @param {string} options.reason - razlog (free_limit / tier_locked / daily_limit)
-   */
-  function showPaywall(options) {
-    const opts = options || {};
-    const requiredTier = opts.requiredTier || 'standard';
-    const reason = opts.reason || 'feature_locked';
-    const feature = opts.feature || 'Ovaj feature';
-    
-    // Remove existing modal
-    const existing = document.getElementById('mt-paywall-modal');
-    if (existing) existing.remove();
-    
-    const reasonText = {
-      free_limit: 'Iskoristio si Free limit za ovaj feature.',
-      tier_locked: 'Ovaj feature je dostupan u Standard ili Pro pretplati.',
-      daily_limit: 'Iskoristio si svoj dnevni limit. Vrati se sutra ili upgradaj na viši tier.',
-      feature_locked: 'Ovaj feature zahtijeva pretplatu.'
-    };
-    
-    const modal = document.createElement('div');
-    modal.id = 'mt-paywall-modal';
-    modal.className = 'mt-paywall-overlay';
-    modal.innerHTML = \`
-      <div class="mt-paywall-modal" onclick="event.stopPropagation()">
-        <button type="button" class="mt-paywall-close" onclick="MT.Tier.closePaywall()" aria-label="Zatvori">×</button>
-        
-        <div class="mt-paywall-header">
-          <div class="mt-paywall-icon">\${requiredTier === 'pro' ? '💎' : '⭐'}</div>
-          <div class="mt-paywall-title">\${feature}</div>
-          <div class="mt-paywall-subtitle">\${reasonText[reason] || reasonText.feature_locked}</div>
-        </div>
-        
-        <div class="mt-paywall-tiers">
-          \${requiredTier !== 'pro' ? \`
-          <div class="mt-paywall-tier mt-paywall-tier-standard \${requiredTier === 'standard' ? 'mt-paywall-tier-recommended' : ''}">
-            \${requiredTier === 'standard' ? '<div class="mt-paywall-badge">Preporučeno</div>' : ''}
-            <div class="mt-paywall-tier-name">⭐ Standard</div>
-            <div class="mt-paywall-tier-price">9,99€<span>/mj</span></div>
-            <ul class="mt-paywall-tier-features">
-              <li>✅ Cijela teorija + kvizovi</li>
-              <li>✅ Svi Discere simulatori (70 ispita)</li>
-              <li>✅ Sve modelne eseje (9) + sažetke (10)</li>
-              <li>✅ Neograničeno u Workspace</li>
-              <li>✅ Parent dashboard</li>
-              <li>✅ Streak + heatmap + analitika</li>
-              <li>❌ Bez AI features</li>
-            </ul>
-            <button type="button" class="mt-paywall-cta" onclick="MT.Tier.subscribe('standard')">
-              Pretplati se na Standard
-            </button>
-          </div>
-          \` : ''}
-          
-          <div class="mt-paywall-tier mt-paywall-tier-pro \${requiredTier === 'pro' ? 'mt-paywall-tier-recommended' : ''}">
-            \${requiredTier === 'pro' ? '<div class="mt-paywall-badge">Preporučeno</div>' : ''}
-            <div class="mt-paywall-tier-name">💎 Pro</div>
-            <div class="mt-paywall-tier-price">19,99€<span>/mj</span></div>
-            <ul class="mt-paywall-tier-features">
-              <li>✅ Sve iz Standard</li>
-              <li>✅ <strong>🤖 AI Profesor (chat) — 30/dan</strong></li>
-              <li>✅ <strong>🤖 AI Feedback za eseje + sažetke — 20/dan</strong></li>
-              <li>✅ <strong>Personalizirani plan učenja</strong></li>
-              <li>✅ <strong>Prijemni priprema</strong></li>
-              <li>✅ Priority AI queue</li>
-            </ul>
-            <button type="button" class="mt-paywall-cta mt-paywall-cta-pro" onclick="MT.Tier.subscribe('pro')">
-              Pretplati se na Pro
-            </button>
-          </div>
-        </div>
-        
-        <div class="mt-paywall-footer">
-          <a href="/pretplata" class="mt-paywall-link">Vidi sve tier opcije →</a>
-        </div>
-      </div>
-    \`;
-    
-    modal.addEventListener('click', closePaywall);
-    document.body.appendChild(modal);
-    
-    // Disable body scroll
-    document.body.style.overflow = 'hidden';
-  }
-
-  function closePaywall() {
-    const modal = document.getElementById('mt-paywall-modal');
-    if (modal) {
-      modal.remove();
-      document.body.style.overflow = '';
-    }
-  }
-
-  function subscribe() {
-    location.href = '/pretplata';
-  }
-
-
-  // ════════════════════════════════════════════════
-  // SIDEBAR TIER BADGE
-  // ════════════════════════════════════════════════
-  
-  /**
-   * Injectsa tier badge u sidebar (ako postoji).
-   */
-  function injectSidebarBadge() {
-    const sidebar = document.querySelector('.sidebar') || document.querySelector('nav.sb');
-    if (!sidebar) return;
-    
-    // Check if already exists
-    if (document.getElementById('mt-tier-badge')) return;
-    
-    const tier = getTier();
-    const config = getTierConfig(tier);
-    
-    const badge = document.createElement('div');
-    badge.id = 'mt-tier-badge';
-    badge.className = 'mt-tier-badge mt-tier-badge-' + tier;
-    badge.innerHTML = \`
-      <div class="mt-tier-badge-label">\${config.label}</div>
-      \${tier === 'free' ? '<button type="button" class="mt-tier-badge-cta" onclick="MT.Tier.openPricing()">Upgrade →</button>' : ''}
-    \`;
-    
-    // Insert at top of sidebar
-    const firstChild = sidebar.firstElementChild;
-    if (firstChild) {
-      sidebar.insertBefore(badge, firstChild);
-    } else {
-      sidebar.appendChild(badge);
-    }
-  }
-
-  function openPricing() {
-    location.href = '/pretplata';
-  }
-
-  // ════════════════════════════════════════════════
-  // PUBLIC API
-  // ════════════════════════════════════════════════
-  
-  window.MT = window.MT || {};
-  window.MT.Tier = {
-    // Core
-    getTier,
-    getTierConfig,
-    
-    // Features
-    hasFeature,
-    getLimit,
-    getAILimit,
-    
-    // Usage
-    getDailyUsage,
-    incrementDailyUsage,
-    canUseAI,
-    
-    // Paywall
-    showPaywall,
-    closePaywall,
-    subscribe,
-    
-    // UI
-    injectSidebarBadge,
-    openPricing,
-    
-    // Config (read-only)
-    CONFIG: TIER_CONFIG
-  };
-
-  // Auto-inject sidebar badge on DOM ready
-  if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', injectSidebarBadge);
-  } else {
-    injectSidebarBadge();
-  }
-
-})(window);
 ;
 /* UPDATE_PROGRESS_INJECTED */
 
@@ -8223,33 +7631,12 @@ function initSidebar(){
   if(progBar) progBar.style.width = pct + '%';
   if(progPct) progPct.textContent = pct + '%';
 }
-function detectTier(){
-  var override = null;
-  override = window.__mtPlan;
-  return override || 'free';
-}
-function applyTier(){
-  var tier = detectTier();
-  document.body.setAttribute('data-tier', tier);
-  document.querySelectorAll('.pro-gate').forEach(function(gate){
-    var feat = gate.getAttribute('data-feature') || 'generic';
-    var btn = gate.querySelector('.pro-gate-btn');
-    if(btn && !btn.href.includes('ctx=')){
-      var sep = btn.href.indexOf('?') >= 0 ? '&' : '?';
-      btn.href = btn.href + sep + 'ctx=' + feat + '_' +
-                 ((typeof CURRENT_CHAPTER !== 'undefined' && CURRENT_CHAPTER.code) || 'unknown');
-    }
-    if(tier === 'free'){
-      track('paywall_impression', { feature: feat,
-        chapter: (typeof CURRENT_CHAPTER !== 'undefined' && CURRENT_CHAPTER.code) || '' }, 'conversion');
-    }
-  });
-}
+
+
 if(document.readyState === 'loading'){
-  document.addEventListener('DOMContentLoaded', function(){ initSidebar(); applyTier(); });
+  document.addEventListener('DOMContentLoaded', function(){ initSidebar(); });
 } else {
   initSidebar();
-  applyTier();
 }
 `;
 

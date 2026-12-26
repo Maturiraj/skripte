@@ -12,6 +12,7 @@
 'use client';
 
 import ChapterWrapper from './ChapterWrapper';
+import { feedbackScript } from './hrvPisanje';
 import { SHARED_LANG_CSS } from './shared-lang-styles';
 
 import { lektiraHtml, katalogUrl, prviIspit, esejIspit } from './hrvKatalog';
@@ -1245,435 +1246,114 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
 .audio-lbl{display:inline-block}
 
 
-/* TIER INDICATOR — Workspace badge */
-.ws-tier-indicator {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  padding: 12px 16px;
-  background: var(--ele, #1f1414);
-  border: 1px solid var(--bd, #2c1f1f);
-  border-radius: 12px;
-  margin-bottom: 16px;
-  flex-wrap: wrap;
-}
 
-.ws-tier-indicator.ws-tier-free {
-  border-left: 3px solid var(--t3, #888);
-}
 
-.ws-tier-indicator.ws-tier-free.ws-tier-full {
-  border-left: 3px solid var(--gold, #e9b446);
-  background: linear-gradient(135deg, rgba(233,180,70,0.06), var(--ele, #1f1414));
-}
 
-.ws-tier-indicator.ws-tier-standard {
-  border-left: 3px solid var(--blue, #4a90d9);
-  background: linear-gradient(135deg, rgba(74,144,217,0.04), var(--ele, #1f1414));
-}
 
-.ws-tier-indicator.ws-tier-pro {
-  border-left: 3px solid var(--gold, #e9b446);
-  background: linear-gradient(135deg, rgba(233,180,70,0.06), var(--ele, #1f1414));
-}
 
-.ws-tier-indicator .ws-tier-icon {
-  font-size: 18px;
-  flex-shrink: 0;
-}
 
-.ws-tier-indicator .ws-tier-text {
-  flex: 1;
-  font-size: 13px;
-  color: var(--t2, #c5b8aa);
-  line-height: 1.4;
-  font-family: var(--mono, monospace);
-}
 
-.ws-tier-indicator .ws-tier-text strong {
-  color: var(--t1, #f4ede5);
-}
 
-.ws-tier-indicator .ws-tier-cta {
-  background: var(--gold, #e9b446);
-  color: #0F0605;
-  border: none;
-  padding: 6px 12px;
-  border-radius: 8px;
-  font-family: var(--mono, monospace);
-  font-size: 11px;
-  font-weight: 800;
-  letter-spacing: 0.8px;
-  cursor: pointer;
-  transition: all 0.15s ease;
-  flex-shrink: 0;
-}
 
-.ws-tier-indicator .ws-tier-cta:hover {
-  background: var(--gold-hover, #d4a13e);
-  transform: translateY(-1px);
-}
 
-@media (max-width: 720px) {
-  .ws-tier-indicator {
-    padding: 10px 12px;
-    gap: 8px;
-  }
-  .ws-tier-indicator .ws-tier-text {
-    font-size: 12px;
-  }
-}
 
-/* TIER_SYSTEM_CSS_INJECTED */
-/* ═══════════════════════════════════════════════════
-   MATURIRAJ.HR — TIER SYSTEM CSS
-   Paywall modal + sidebar badge + tier indicators
-   ═══════════════════════════════════════════════════ */
 
-/* ───────── PAYWALL OVERLAY ───────── */
-.mt-paywall-overlay {
-  position: fixed;
-  inset: 0;
-  background: rgba(0, 0, 0, 0.85);
-  backdrop-filter: blur(8px);
-  -webkit-backdrop-filter: blur(8px);
-  z-index: 99999;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  padding: 20px;
-  animation: mt-fade-in 0.2s ease;
-}
+
+
+
+
+
+
+
+
+
+
+
 
 @keyframes mt-fade-in {
   from { opacity: 0; }
   to { opacity: 1; }
 }
 
-/* ───────── PAYWALL MODAL ───────── */
-.mt-paywall-modal {
-  position: relative;
-  background: var(--bg2, #1a1a1a);
-  border: 1px solid var(--bd, #333);
-  border-radius: 18px;
-  max-width: 920px;
-  width: 100%;
-  max-height: 90vh;
-  overflow-y: auto;
-  box-shadow: 0 20px 80px rgba(0, 0, 0, 0.5);
-  padding: 32px 28px;
-  animation: mt-slide-up 0.3s ease;
-}
+
 
 @keyframes mt-slide-up {
   from { transform: translateY(20px); opacity: 0; }
   to { transform: translateY(0); opacity: 1; }
 }
 
-.mt-paywall-close {
-  position: absolute;
-  top: 16px;
-  right: 16px;
-  width: 36px;
-  height: 36px;
-  border-radius: 50%;
-  background: rgba(0, 0, 0, 0.4);
-  border: 1px solid var(--bd, #333);
-  color: var(--t2, #aaa);
-  font-size: 22px;
-  font-weight: 300;
-  cursor: pointer;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  transition: all 0.15s ease;
-  line-height: 1;
-}
 
-.mt-paywall-close:hover {
-  background: rgba(255, 255, 255, 0.1);
-  color: var(--t1, #fff);
-  border-color: var(--gold, #e9b446);
-}
 
-/* ───────── PAYWALL HEADER ───────── */
-.mt-paywall-header {
-  text-align: center;
-  margin-bottom: 28px;
-  padding-bottom: 22px;
-  border-bottom: 1px solid var(--bd, #333);
-}
 
-.mt-paywall-icon {
-  font-size: 48px;
-  margin-bottom: 8px;
-}
 
-.mt-paywall-title {
-  font-family: var(--display, 'Fraunces', serif);
-  font-size: 24px;
-  font-weight: 800;
-  color: var(--t1, #fff);
-  margin-bottom: 6px;
-  letter-spacing: -0.01em;
-}
 
-.mt-paywall-subtitle {
-  font-size: 14px;
-  color: var(--t2, #aaa);
-  line-height: 1.5;
-  max-width: 520px;
-  margin: 0 auto;
-}
 
-/* ───────── PAYWALL TIERS ───────── */
-.mt-paywall-tiers {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-  gap: 16px;
-  margin-bottom: 24px;
-}
 
-.mt-paywall-tier {
-  position: relative;
-  padding: 24px 22px;
-  background: var(--ele, #222);
-  border: 2px solid var(--bd, #333);
-  border-radius: 14px;
-  transition: all 0.2s ease;
-}
 
-.mt-paywall-tier:hover {
-  transform: translateY(-2px);
-  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.3);
-}
 
-.mt-paywall-tier-recommended {
-  border-color: var(--gold, #e9b446);
-  background: linear-gradient(135deg, rgba(233, 180, 70, 0.06), var(--ele, #222));
-  box-shadow: 0 0 0 4px rgba(233, 180, 70, 0.08);
-}
 
-.mt-paywall-badge {
-  position: absolute;
-  top: -10px;
-  left: 50%;
-  transform: translateX(-50%);
-  background: var(--gold, #e9b446);
-  color: #0F0605;
-  padding: 4px 12px;
-  border-radius: 12px;
-  font-family: var(--mono, monospace);
-  font-size: 10px;
-  font-weight: 800;
-  letter-spacing: 1.2px;
-  text-transform: uppercase;
-}
 
-.mt-paywall-tier-name {
-  font-family: var(--display, 'Fraunces', serif);
-  font-size: 22px;
-  font-weight: 800;
-  margin-bottom: 8px;
-  color: var(--t1, #fff);
-}
 
-.mt-paywall-tier-standard .mt-paywall-tier-name {
-  color: var(--blue, #4a90d9);
-}
 
-.mt-paywall-tier-pro .mt-paywall-tier-name {
-  color: var(--gold, #e9b446);
-}
 
-.mt-paywall-tier-price {
-  font-family: var(--mono, monospace);
-  font-size: 32px;
-  font-weight: 800;
-  color: var(--t1, #fff);
-  margin-bottom: 14px;
-  line-height: 1;
-}
 
-.mt-paywall-tier-price span {
-  font-size: 14px;
-  color: var(--t3, #888);
-  font-weight: 400;
-  margin-left: 4px;
-}
 
-.mt-paywall-tier-features {
-  list-style: none;
-  margin: 0 0 18px 0;
-  padding: 0;
-  font-size: 13px;
-  line-height: 1.7;
-  color: var(--t2, #ccc);
-}
 
-.mt-paywall-tier-features li {
-  padding: 4px 0;
-  padding-left: 4px;
-}
 
-.mt-paywall-tier-features li strong {
-  color: var(--t1, #fff);
-}
 
-/* ───────── CTA BUTTONS ───────── */
-.mt-paywall-cta {
-  width: 100%;
-  padding: 12px 20px;
-  background: var(--blue, #4a90d9);
-  color: #fff;
-  border: none;
-  border-radius: 10px;
-  font-family: var(--display, 'Fraunces', serif);
-  font-size: 15px;
-  font-weight: 700;
-  cursor: pointer;
-  transition: all 0.15s ease;
-  letter-spacing: 0.2px;
-}
 
-.mt-paywall-cta:hover {
-  background: var(--blue-hover, #3578bf);
-  transform: translateY(-1px);
-  box-shadow: 0 6px 18px rgba(74, 144, 217, 0.3);
-}
 
-.mt-paywall-cta-pro {
-  background: var(--gold, #e9b446);
-  color: #0F0605;
-}
 
-.mt-paywall-cta-pro:hover {
-  background: var(--gold-hover, #d4a13e);
-  box-shadow: 0 6px 18px rgba(233, 180, 70, 0.3);
-}
 
-/* ───────── PAYWALL FOOTER ───────── */
-.mt-paywall-footer {
-  text-align: center;
-  font-size: 12px;
-  color: var(--t3, #888);
-  padding-top: 18px;
-  border-top: 1px solid var(--bd, #333);
-}
 
-.mt-paywall-link {
-  color: var(--blue, #4a90d9);
-  text-decoration: none;
-  font-family: var(--mono, monospace);
-  font-size: 11px;
-  letter-spacing: 0.5px;
-}
 
-.mt-paywall-link:hover {
-  color: var(--gold, #e9b446);
-  text-decoration: underline;
-}
 
-.mt-paywall-link-btn {
-  background: none;
-  border: none;
-  cursor: pointer;
-  padding: 0;
-}
 
-.mt-paywall-divider {
-  margin: 0 8px;
-  color: var(--t3, #888);
-}
 
-/* ───────── SIDEBAR TIER BADGE ───────── */
-.mt-tier-badge {
-  margin: 12px;
-  padding: 10px 12px;
-  background: var(--ele, #222);
-  border: 1px solid var(--bd, #333);
-  border-radius: 10px;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 8px;
-  flex-wrap: wrap;
-}
 
-.mt-tier-badge-free {
-  border-left: 3px solid var(--t3, #888);
-}
 
-.mt-tier-badge-standard {
-  border-left: 3px solid var(--blue, #4a90d9);
-}
 
-.mt-tier-badge-pro {
-  border-left: 3px solid var(--gold, #e9b446);
-  background: linear-gradient(135deg, rgba(233, 180, 70, 0.04), var(--ele, #222));
-}
 
-.mt-tier-badge-label {
-  font-family: var(--mono, monospace);
-  font-size: 11px;
-  font-weight: 700;
-  letter-spacing: 0.8px;
-  color: var(--t1, #fff);
-}
 
-.mt-tier-badge-cta {
-  background: var(--gold, #e9b446);
-  color: #0F0605;
-  border: none;
-  padding: 4px 10px;
-  border-radius: 12px;
-  font-family: var(--mono, monospace);
-  font-size: 10px;
-  font-weight: 800;
-  letter-spacing: 0.8px;
-  cursor: pointer;
-  transition: all 0.15s ease;
-}
 
-.mt-tier-badge-cta:hover {
-  background: var(--gold-hover, #d4a13e);
-  transform: translateY(-1px);
-  box-shadow: 0 4px 12px rgba(233, 180, 70, 0.3);
-}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 /* ───────── MOBILE ───────── */
-@media (max-width: 720px) {
-  .mt-paywall-modal {
-    padding: 24px 20px;
-    border-radius: 14px;
-  }
-  
-  .mt-paywall-title {
-    font-size: 20px;
-  }
-  
-  .mt-paywall-icon {
-    font-size: 40px;
-  }
-  
-  .mt-paywall-tiers {
-    grid-template-columns: 1fr;
-  }
-  
-  .mt-paywall-tier-price {
-    font-size: 28px;
-  }
-  
-  .mt-tier-badge {
-    margin: 8px;
-    padding: 8px 10px;
-  }
-  
-  .mt-tier-badge-cta {
-    font-size: 9px;
-    padding: 3px 8px;
-  }
-}
+
 
 
 /* CHEAT-CARD (auto-injected) */
@@ -2369,7 +2049,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
 
   <div class="layer" id="l6" role="tabpanel" tabindex="0">
     <!-- DISCERE TOUCHPOINT 4 -->
-    <div class="discere-banner" id="discere-kviz" onclick="window.location.href='#discere'">
+    <div class="discere-banner" id="discere-kviz" onclick="window.location.href='/discere/hrvatski'">
       <div class="discere-ico">🏆</div>
       <div class="discere-txt">
         <div class="discere-ttl">Discere · Pravi ispit mode</div>
@@ -2678,7 +2358,7 @@ const CHAPTER_CSS_DELTA = `
 @media print{
   body{background:white!important;color:black!important}
   body::before,body::after{display:none!important}
-  .sidebar,.tabs,.sb-hamburger,.tip-bar,.discere-banner,.reveal-lock-btn,
+  .sidebar,.tabs,.sb-hamburger,.tip-bar,.discere-banner,
   .main{width:100%!important;max-width:100%!important;padding:0!important}
   .content-wrap{max-width:100%!important;padding:10px!important}
   .layer{display:block!important;page-break-after:always}
@@ -5387,15 +5067,7 @@ hr:not([class]){
 .audio-lbl{display:inline-block}
 
 
-@media (max-width: 720px) {
-  .ws-tier-indicator {
-    padding: 10px 12px;
-    gap: 8px;
-  }
-  .ws-tier-indicator .ws-tier-text {
-    font-size: 12px;
-  }
-}
+
 
 
 @keyframes mt-fade-in {
@@ -5411,41 +5083,11 @@ hr:not([class]){
 
 
 /* ───────── MOBILE ───────── */
-@media (max-width: 720px) {
-  .mt-paywall-modal {
-    padding: 24px 20px;
-    border-radius: 14px;
-  }
-  
-  .mt-paywall-title {
-    font-size: 20px;
-  }
-  
-  .mt-paywall-icon {
-    font-size: 40px;
-  }
-  
-  .mt-paywall-tiers {
-    grid-template-columns: 1fr;
-  }
-  
-  .mt-paywall-tier-price {
-    font-size: 28px;
-  }
-  
-  .mt-tier-badge {
-    margin: 8px;
-    padding: 8px 10px;
-  }
-  
-  .mt-tier-badge-cta {
-    font-size: 9px;
-    padding: 3px 8px;
-  }
-}
+
 `;
 const STYLES_CSS = SHARED_LANG_CSS + '\n' + CHAPTER_CSS_DELTA;
-const SCRIPTS_JS = `/* ══ SUPABASE CONFIG ══ */
+const SCRIPTS_JS = `${feedbackScript}
+/* ══ SUPABASE CONFIG ══ */
 var SUPABASE_URL = 'https://your-project.supabase.co';
 var SUPABASE_ANON_KEY = 'your-anon-key-here';
 
@@ -9475,7 +9117,7 @@ function parserRenderResult(result){
           <div class="prs-info-card">
             <div class="prs-info-lbl">CONFIDENCE</div>
             <div class="prs-info-val" style="color:\${confColor}">\${Math.round(conf*100)}% · \${confLabel}</div>
-            <div class="prs-info-detail">\${conf >= 0.8 ? 'Pouzdano!' : conf >= 0.6 ? 'Provjeri ručno.' : 'Niska — koristi AI tutora.'}</div>
+            <div class="prs-info-detail">\${conf >= 0.8 ? 'Pouzdano!' : conf >= 0.6 ? 'Provjeri ručno.' : 'Niska. Provjeri ručno.'}</div>
           </div>
         </div>
       </div>
@@ -9503,7 +9145,7 @@ function parserRenderResult(result){
       
       <!-- Disclaimer -->
       <div style="margin-top:14px;padding:10px 12px;background:rgba(74,144,217,.05);border-left:3px solid var(--blue);border-radius:var(--r1);font-size:11.5px;color:var(--t2);line-height:1.5">
-        <strong style="color:var(--blue)">⚠ Napomena:</strong> Parser radi heuristički — nije savršen. Za teške rečenice koristi AI tutora ispod ili provjeri ručno koristeći Tab 1-3.
+        <strong style="color:var(--blue)">⚠ Napomena:</strong> Parser radi heuristički — nije savršen. Teške rečenice provjeri ručno koristeći Tab 1-3.
       </div>
       
     </div>
@@ -9647,32 +9289,7 @@ async function aiAsk(){
   answerEl.scrollIntoView({behavior:'smooth', block:'nearest'});
   
   try {
-    // 🚨 PRODUCTION TODO: Move this fetch to backend proxy (Next.js /api/ai-feedback)
-
-    // Current: API call from browser would expose API key in production.
-
-    // Plan: Next.js API route → Supabase tier check → proxy to Anthropic API → return result
-
-    const response = await fetch("https://api.anthropic.com/v1/messages", {
-      method: "POST",
-      headers: {"Content-Type": "application/json"},
-      body: JSON.stringify({
-        model: "claude-sonnet-4-20250514",
-        max_tokens: 1000,
-        system: \`Ti si AI profesor hrvatskog jezika specijaliziran za SINTAKSU za srednjoškolce pred maturom. Odgovaraj točno, jasno, s konkretnim primjerima na hrvatskom. Strukturiraj odgovor: 1) kratka definicija, 2) ključno pravilo, 3) 2-3 primjera s objašnjenjima, 4) trik za maturu. Maksimalno 200 riječi. Koristi <strong> za naglašavanje, <em> za primjere. Ne koristi markdown ## ili **. Specijalizacija: rečenični članovi (SPO-AAP), vrste rečenica, složene rečenice (nezavisno + zavisno, 6+12 vrsta), interpunkcija, veznici.\`,
-        messages: [{role: "user", content: question}]
-      })
-    });
-    
-    if(!response.ok){
-      throw new Error(\`API error: \${response.status}\`);
-    }
-    
-    const data = await response.json();
-    const text = data.content
-      .filter(b => b.type === 'text')
-      .map(b => b.text)
-      .join('\\n');
+    const text = await procijeniPisanje(\`Ti si AI profesor hrvatskog jezika specijaliziran za POVIJEST HRVATSKOGA JEZIKA za srednjoškolce pred maturom. Odgovaraj točno, jasno, s konkretnim primjerima na hrvatskom. Strukturiraj odgovor: 1) kratka definicija, 2) ključno pravilo, 3) 2-3 primjera s objašnjenjima, 4) trik za maturu. Maksimalno 200 riječi. Koristi <strong> za naglašavanje, <em> za primjere. Ne koristi markdown ## ili **. Specijalizacija: rečenični članovi (SPO-AAP), vrste rečenica, složene rečenice (nezavisno + zavisno, 6+12 vrsta), interpunkcija, veznici.\`, question);
     
     // Safe render — only allow specific HTML tags
     const safe = text
@@ -10315,7 +9932,7 @@ window.sw=function(n){
   origSw(n);
   clearTimeout(tabTimer);
   tabTimer=setTimeout(()=>{
-    if(n!==5)markTab(n); // don't auto-mark PRO locked
+    markTab(n);
   },8000);
   // Show relevant tip
   showTip(n);
@@ -10331,7 +9948,7 @@ const TIPS=[
   '💡 <strong>Tab 3 tip:</strong> Nezavisno složene: ravnopravne (i, ali, ili). Zavisno složene: jedna ovisi o drugoj (da, jer, ako).',
   '💡 <strong>Tab 4 tip:</strong> 70 pojmova — filtriraj po kategoriji. Crvene zvjezdice = najčešće NCVVO pitanja.',
   '💡 <strong>Tab 5 tip:</strong> Sintaktički parser identificira rečenične članove i tip rečenice. Tree visualizer daje vizualni prikaz!',
-  '💡 <strong>Tab 6 tip:</strong> 30 kviz pitanja pokrivaju sve teme sintakse. Cilj: 85%+ prije mature.',
+  '💡 <strong>Tab 6 tip:</strong> 30 kviz pitanja pokriva teme ovoga poglavlja. Cilj: 85%+ prije mature.',
   '💡 <strong>Tab 7 tip:</strong> Referentna tablica s razdobljima, pismima i ključnim spomenicima — isprintaj i drži uz sebe.',
 ];
 let tipShown={};
@@ -11515,536 +11132,6 @@ if(typeof _origSwAudio === 'function'){
   };
 }
 ;
-/* TIER_SYSTEM_JS_INJECTED */
-/**
- * Maturiraj.hr — Tier Helper Module
- * 
- * Globalni JS modul za upravljanje tier sustavom (Free / Standard / Pro).
- * Koristi se u svim chapterima i pricing page-u.
- * 
- * 🚨 PRODUCTION TODO:
- * - Tier provjera mora ići preko Supabase (auth.uid() → user_subscriptions tablica)
- * - Plan dolazi iz računa (window.__mtPlan, postavlja racun.js)
- * - Dnevni limiti se moraju validirati na backendu
- * 
- * Verzija: 1.0
- * Autor: Maturiraj.hr team
- */
-
-(function(window) {
-  'use strict';
-
-  // ════════════════════════════════════════════════
-  // CONFIG — Tier Definicija
-  // ════════════════════════════════════════════════
-  
-  const TIER_CONFIG = {
-    free: {
-      name: 'Free',
-      label: '🆓 Free',
-      price: 0,
-      color: 'var(--t3, #888)',
-      features: {
-        // TEORIJA — sve free
-        all_theory: true,
-        all_quizzes: true,
-        ncvvo_errors: true,
-        glossary: true,
-        cheatsheet: true,
-        diagnostics: true,
-        // ALATI — sve free
-        score_calculator: true,
-        plagiarism_detector: true,
-        objectivity_detector: true,
-        speed_drill: true,
-        proofreading_game: true,
-        // WORKSPACE — limited
-        essay_workspace: true,
-        summary_workspace: true,
-        max_essays: 1,            // 1 esej max
-        max_summaries: 1,         // 1 sažetak max
-        all_essay_models: false,  // 1 vidljiv
-        all_summary_models: false,
-        export_workspace: false,  // bez exporta
-        // SIMULATORI — 0 demo
-        discere_simulators: false,
-        max_simulators: 0,
-        // PLAN UČENJA — pregled
-        study_plan_preview: true,
-        study_plan_full: false,
-        // STATS
-        streak_tracking: false,
-        heatmap: false,
-        progress_analytics: false,
-        // PARENT
-        parent_dashboard: false,
-        // AI — sve zaključano
-        ai_chat: false,
-        ai_feedback: false,
-        ai_personal_plan: false,
-        // PRIJEMNI
-        prijemni: false,
-      },
-      ai_limits: {
-        feedback_per_day: 0,
-        chat_per_day: 0,
-      }
-    },
-    
-    standard: {
-      name: 'Standard',
-      label: '⭐ Standard',
-      price: 9.99,
-      color: 'var(--blue, #4a90d9)',
-      features: {
-        // TEORIJA — sve
-        all_theory: true,
-        all_quizzes: true,
-        ncvvo_errors: true,
-        glossary: true,
-        cheatsheet: true,
-        diagnostics: true,
-        // ALATI — sve
-        score_calculator: true,
-        plagiarism_detector: true,
-        objectivity_detector: true,
-        speed_drill: true,
-        proofreading_game: true,
-        // WORKSPACE — full
-        essay_workspace: true,
-        summary_workspace: true,
-        max_essays: -1,           // unlimited
-        max_summaries: -1,        // unlimited
-        all_essay_models: true,
-        all_summary_models: true,
-        export_workspace: true,
-        // SIMULATORI — svi (70 ispita)
-        discere_simulators: true,
-        max_simulators: -1,
-        // PLAN UČENJA — full
-        study_plan_preview: true,
-        study_plan_full: true,
-        // STATS
-        streak_tracking: true,
-        heatmap: true,
-        progress_analytics: true,
-        // PARENT
-        parent_dashboard: true,
-        // AI — sve zaključano (Standard NEMA AI!)
-        ai_chat: false,
-        ai_feedback: false,
-        ai_personal_plan: false,
-        // PRIJEMNI
-        prijemni: false,
-      },
-      ai_limits: {
-        feedback_per_day: 0,
-        chat_per_day: 0,
-      }
-    },
-    
-    pro: {
-      name: 'Pro',
-      label: '💎 Pro',
-      price: 19.99,
-      color: 'var(--gold, #e9b446)',
-      features: {
-        // Sve iz Standard
-        all_theory: true,
-        all_quizzes: true,
-        ncvvo_errors: true,
-        glossary: true,
-        cheatsheet: true,
-        diagnostics: true,
-        score_calculator: true,
-        plagiarism_detector: true,
-        objectivity_detector: true,
-        speed_drill: true,
-        proofreading_game: true,
-        essay_workspace: true,
-        summary_workspace: true,
-        max_essays: -1,
-        max_summaries: -1,
-        all_essay_models: true,
-        all_summary_models: true,
-        export_workspace: true,
-        discere_simulators: true,
-        max_simulators: -1,
-        study_plan_preview: true,
-        study_plan_full: true,
-        streak_tracking: true,
-        heatmap: true,
-        progress_analytics: true,
-        parent_dashboard: true,
-        // AI — sve unlocked (PRO ONLY)
-        ai_chat: true,
-        ai_feedback: true,
-        ai_personal_plan: true,
-        // PRIJEMNI — Pro only
-        prijemni: true,
-      },
-      ai_limits: {
-        feedback_per_day: 20,    // 2B odluka
-        chat_per_day: 30,        // 2B odluka
-        plan_refresh_per_week: 1,
-      }
-    }
-  };
-
-  // ════════════════════════════════════════════════
-  // STORAGE KEYS
-  // ════════════════════════════════════════════════
-  
-  const STORAGE_KEYS = {
-    daily_usage: 'mt.daily_usage',
-    weekly_usage: 'mt.weekly_usage',
-  };
-
-  // ════════════════════════════════════════════════
-  // CORE API
-  // ════════════════════════════════════════════════
-  
-  /**
-   * Vraća trenutni tier korisnika.
-   * @returns {'free' | 'standard' | 'pro'}
-   */
-  function getTier() {
-    try {
-      const stored = window.__mtPlan;
-      if (stored === 'pro' || stored === 'standard') return stored;
-      return 'free';
-    } catch (e) {
-      return 'free';
-    }
-  }
-
-  /**
-   * Postavlja tier (mock — produkcija ovo radi preko Supabase).
-   */
-
-  /**
-   * Toggle tier (free → standard → pro → free)
-   * Koristi se u dev mode-u.
-   */
-
-  /**
-   * Provjerava ima li korisnik feature.
-   * @param {string} feature - npr 'ai_feedback', 'all_simulators'
-   * @returns {boolean}
-   */
-  function hasFeature(feature) {
-    const tier = getTier();
-    const config = TIER_CONFIG[tier];
-    if (!config) return false;
-    return config.features[feature] === true;
-  }
-
-  /**
-   * Vraća konfiguraciju tier-a (label, cijena, boja).
-   * @param {string} tier - opcionalno; ako nije zadan, vraća za current.
-   */
-  function getTierConfig(tier) {
-    return TIER_CONFIG[tier || getTier()] || TIER_CONFIG.free;
-  }
-
-  /**
-   * Vraća vrijednost numeričkog limita feature-a.
-   * @param {string} feature - npr 'max_essays', 'max_simulators'
-   * @returns {number} -1 = unlimited, 0 = nema, X = točno X
-   */
-  function getLimit(feature) {
-    const tier = getTier();
-    const config = TIER_CONFIG[tier];
-    if (!config) return 0;
-    const val = config.features[feature];
-    if (val === true) return -1; // unlimited
-    if (val === false) return 0;
-    return val;
-  }
-
-  /**
-   * Vraća AI limit (feedback / chat / plan).
-   * @param {string} type - 'feedback' | 'chat' | 'plan'
-   */
-  function getAILimit(type) {
-    const tier = getTier();
-    const config = TIER_CONFIG[tier];
-    if (!config || !config.ai_limits) return 0;
-    
-    const map = {
-      feedback: 'feedback_per_day',
-      chat: 'chat_per_day',
-      plan: 'plan_refresh_per_week'
-    };
-    return config.ai_limits[map[type]] || 0;
-  }
-
-  // ════════════════════════════════════════════════
-  // USAGE TRACKING
-  // ════════════════════════════════════════════════
-  
-  /**
-   * Vraća današnju potrošnju feature-a.
-   */
-  function getDailyUsage(feature) {
-    try {
-      const today = new Date().toISOString().split('T')[0];
-      const stored = localStorage.getItem(STORAGE_KEYS.daily_usage);
-      if (!stored) return 0;
-      const data = JSON.parse(stored);
-      if (data.date !== today) return 0;
-      return data.usage[feature] || 0;
-    } catch (e) {
-      return 0;
-    }
-  }
-
-  /**
-   * Inkrementira potrošnju feature-a.
-   */
-  function incrementDailyUsage(feature) {
-    const today = new Date().toISOString().split('T')[0];
-    let data = { date: today, usage: {} };
-    
-    try {
-      const stored = localStorage.getItem(STORAGE_KEYS.daily_usage);
-      if (stored) {
-        const parsed = JSON.parse(stored);
-        if (parsed.date === today) data = parsed;
-      }
-    } catch (e) {}
-    
-    data.usage[feature] = (data.usage[feature] || 0) + 1;
-    
-    try {
-      localStorage.setItem(STORAGE_KEYS.daily_usage, JSON.stringify(data));
-    } catch (e) {}
-    
-    return data.usage[feature];
-  }
-
-  /**
-   * Provjerava može li korisnik koristiti AI feature (limit + tier check).
-   * @returns {{ allowed: boolean, reason: string, used: number, limit: number }}
-   */
-  function canUseAI(type) {
-    const tier = getTier();
-    const limit = getAILimit(type);
-    const used = getDailyUsage('ai_' + type);
-    
-    if (limit === 0) {
-      return {
-        allowed: false,
-        reason: 'tier_locked',
-        tier_required: 'pro',
-        used: 0,
-        limit: 0
-      };
-    }
-    
-    if (used >= limit) {
-      return {
-        allowed: false,
-        reason: 'daily_limit_reached',
-        tier_required: tier,
-        used,
-        limit
-      };
-    }
-    
-    return {
-      allowed: true,
-      reason: 'ok',
-      used,
-      limit
-    };
-  }
-
-  // ════════════════════════════════════════════════
-  // PAYWALL MODAL
-  // ════════════════════════════════════════════════
-  
-  /**
-   * Prikazuje paywall modal.
-   * @param {object} options
-   * @param {string} options.feature - naziv feature-a
-   * @param {string} options.requiredTier - 'standard' | 'pro'
-   * @param {string} options.reason - razlog (free_limit / tier_locked / daily_limit)
-   */
-  function showPaywall(options) {
-    const opts = options || {};
-    const requiredTier = opts.requiredTier || 'standard';
-    const reason = opts.reason || 'feature_locked';
-    const feature = opts.feature || 'Ovaj feature';
-    
-    // Remove existing modal
-    const existing = document.getElementById('mt-paywall-modal');
-    if (existing) existing.remove();
-    
-    const reasonText = {
-      free_limit: 'Iskoristio si Free limit za ovaj feature.',
-      tier_locked: 'Ovaj feature je dostupan u Standard ili Pro pretplati.',
-      daily_limit: 'Iskoristio si svoj dnevni limit. Vrati se sutra ili upgradaj na viši tier.',
-      feature_locked: 'Ovaj feature zahtijeva pretplatu.'
-    };
-    
-    const modal = document.createElement('div');
-    modal.id = 'mt-paywall-modal';
-    modal.className = 'mt-paywall-overlay';
-    modal.innerHTML = \`
-      <div class="mt-paywall-modal" onclick="event.stopPropagation()">
-        <button type="button" class="mt-paywall-close" onclick="MT.Tier.closePaywall()" aria-label="Zatvori">×</button>
-        
-        <div class="mt-paywall-header">
-          <div class="mt-paywall-icon">\${requiredTier === 'pro' ? '💎' : '⭐'}</div>
-          <div class="mt-paywall-title">\${feature}</div>
-          <div class="mt-paywall-subtitle">\${reasonText[reason] || reasonText.feature_locked}</div>
-        </div>
-        
-        <div class="mt-paywall-tiers">
-          \${requiredTier !== 'pro' ? \`
-          <div class="mt-paywall-tier mt-paywall-tier-standard \${requiredTier === 'standard' ? 'mt-paywall-tier-recommended' : ''}">
-            \${requiredTier === 'standard' ? '<div class="mt-paywall-badge">Preporučeno</div>' : ''}
-            <div class="mt-paywall-tier-name">⭐ Standard</div>
-            <div class="mt-paywall-tier-price">9,99€<span>/mj</span></div>
-            <ul class="mt-paywall-tier-features">
-              <li>✅ Cijela teorija + kvizovi</li>
-              <li>✅ Svi Discere simulatori (70 ispita)</li>
-              <li>✅ Sve modelne eseje (9) + sažetke (10)</li>
-              <li>✅ Neograničeno u Workspace</li>
-              <li>✅ Parent dashboard</li>
-              <li>✅ Streak + heatmap + analitika</li>
-              <li>❌ Bez AI features</li>
-            </ul>
-            <button type="button" class="mt-paywall-cta" onclick="MT.Tier.subscribe('standard')">
-              Pretplati se na Standard
-            </button>
-          </div>
-          \` : ''}
-          
-          <div class="mt-paywall-tier mt-paywall-tier-pro \${requiredTier === 'pro' ? 'mt-paywall-tier-recommended' : ''}">
-            \${requiredTier === 'pro' ? '<div class="mt-paywall-badge">Preporučeno</div>' : ''}
-            <div class="mt-paywall-tier-name">💎 Pro</div>
-            <div class="mt-paywall-tier-price">19,99€<span>/mj</span></div>
-            <ul class="mt-paywall-tier-features">
-              <li>✅ Sve iz Standard</li>
-              <li>✅ <strong>🤖 AI Profesor (chat) — 30/dan</strong></li>
-              <li>✅ <strong>🤖 AI Feedback za eseje + sažetke — 20/dan</strong></li>
-              <li>✅ <strong>Personalizirani plan učenja</strong></li>
-              <li>✅ <strong>Prijemni priprema</strong></li>
-              <li>✅ Priority AI queue</li>
-            </ul>
-            <button type="button" class="mt-paywall-cta mt-paywall-cta-pro" onclick="MT.Tier.subscribe('pro')">
-              Pretplati se na Pro
-            </button>
-          </div>
-        </div>
-        
-        <div class="mt-paywall-footer">
-          <a href="/pretplata" class="mt-paywall-link">Vidi sve tier opcije →</a>
-        </div>
-      </div>
-    \`;
-    
-    modal.addEventListener('click', closePaywall);
-    document.body.appendChild(modal);
-    
-    // Disable body scroll
-    document.body.style.overflow = 'hidden';
-  }
-
-  function closePaywall() {
-    const modal = document.getElementById('mt-paywall-modal');
-    if (modal) {
-      modal.remove();
-      document.body.style.overflow = '';
-    }
-  }
-
-  function subscribe() {
-    location.href = '/pretplata';
-  }
-
-
-  // ════════════════════════════════════════════════
-  // SIDEBAR TIER BADGE
-  // ════════════════════════════════════════════════
-  
-  /**
-   * Injectsa tier badge u sidebar (ako postoji).
-   */
-  function injectSidebarBadge() {
-    const sidebar = document.querySelector('.sidebar') || document.querySelector('nav.sb');
-    if (!sidebar) return;
-    
-    // Check if already exists
-    if (document.getElementById('mt-tier-badge')) return;
-    
-    const tier = getTier();
-    const config = getTierConfig(tier);
-    
-    const badge = document.createElement('div');
-    badge.id = 'mt-tier-badge';
-    badge.className = 'mt-tier-badge mt-tier-badge-' + tier;
-    badge.innerHTML = \`
-      <div class="mt-tier-badge-label">\${config.label}</div>
-      \${tier === 'free' ? '<button type="button" class="mt-tier-badge-cta" onclick="MT.Tier.openPricing()">Upgrade →</button>' : ''}
-    \`;
-    
-    // Insert at top of sidebar
-    const firstChild = sidebar.firstElementChild;
-    if (firstChild) {
-      sidebar.insertBefore(badge, firstChild);
-    } else {
-      sidebar.appendChild(badge);
-    }
-  }
-
-  function openPricing() {
-    location.href = '/pretplata';
-  }
-
-  // ════════════════════════════════════════════════
-  // PUBLIC API
-  // ════════════════════════════════════════════════
-  
-  window.MT = window.MT || {};
-  window.MT.Tier = {
-    // Core
-    getTier,
-    getTierConfig,
-    
-    // Features
-    hasFeature,
-    getLimit,
-    getAILimit,
-    
-    // Usage
-    getDailyUsage,
-    incrementDailyUsage,
-    canUseAI,
-    
-    // Paywall
-    showPaywall,
-    closePaywall,
-    subscribe,
-    
-    // UI
-    injectSidebarBadge,
-    openPricing,
-    
-    // Config (read-only)
-    CONFIG: TIER_CONFIG
-  };
-
-  // Auto-inject sidebar badge on DOM ready
-  if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', injectSidebarBadge);
-  } else {
-    injectSidebarBadge();
-  }
-
-})(window);
 ;
 /* UPDATE_PROGRESS_INJECTED */
 
@@ -12142,33 +11229,12 @@ function initSidebar(){
   if(progBar) progBar.style.width = pct + '%';
   if(progPct) progPct.textContent = pct + '%';
 }
-function detectTier(){
-  var override = null;
-  override = window.__mtPlan;
-  return override || 'free';
-}
-function applyTier(){
-  var tier = detectTier();
-  document.body.setAttribute('data-tier', tier);
-  document.querySelectorAll('.pro-gate').forEach(function(gate){
-    var feat = gate.getAttribute('data-feature') || 'generic';
-    var btn = gate.querySelector('.pro-gate-btn');
-    if(btn && !btn.href.includes('ctx=')){
-      var sep = btn.href.indexOf('?') >= 0 ? '&' : '?';
-      btn.href = btn.href + sep + 'ctx=' + feat + '_' +
-                 ((typeof CURRENT_CHAPTER !== 'undefined' && CURRENT_CHAPTER.code) || 'unknown');
-    }
-    if(tier === 'free'){
-      track('paywall_impression', { feature: feat,
-        chapter: (typeof CURRENT_CHAPTER !== 'undefined' && CURRENT_CHAPTER.code) || '' }, 'conversion');
-    }
-  });
-}
+
+
 if(document.readyState === 'loading'){
-  document.addEventListener('DOMContentLoaded', function(){ initSidebar(); applyTier(); });
+  document.addEventListener('DOMContentLoaded', function(){ initSidebar(); });
 } else {
   initSidebar();
-  applyTier();
 }
 `;
 

@@ -1890,7 +1890,7 @@ const CHAPTER_CSS_DELTA = `
 @media print{
   body{background:white!important;color:black!important}
   body::before,body::after{display:none!important}
-  .sidebar,.tabs,.sb-hamburger,.tip-bar,.discere-banner,.reveal-lock-btn,
+  .sidebar,.tabs,.sb-hamburger,.tip-bar,.discere-banner,
   .main{width:100%!important;max-width:100%!important;padding:0!important}
   .content-wrap{max-width:100%!important;padding:10px!important}
   .layer{display:block!important;page-break-after:always}
@@ -6621,15 +6621,7 @@ hr:not([class]){
 }
 
 
-@media (max-width: 720px) {
-  .ws-tier-indicator {
-    padding: 10px 12px;
-    gap: 8px;
-  }
-  .ws-tier-indicator .ws-tier-text {
-    font-size: 12px;
-  }
-}
+
 
 
 @keyframes mt-fade-in {
@@ -6645,38 +6637,7 @@ hr:not([class]){
 
 
 /* ───────── MOBILE ───────── */
-@media (max-width: 720px) {
-  .mt-paywall-modal {
-    padding: 24px 20px;
-    border-radius: 14px;
-  }
-  
-  .mt-paywall-title {
-    font-size: 20px;
-  }
-  
-  .mt-paywall-icon {
-    font-size: 40px;
-  }
-  
-  .mt-paywall-tiers {
-    grid-template-columns: 1fr;
-  }
-  
-  .mt-paywall-tier-price {
-    font-size: 28px;
-  }
-  
-  .mt-tier-badge {
-    margin: 8px;
-    padding: 8px 10px;
-  }
-  
-  .mt-tier-badge-cta {
-    font-size: 9px;
-    padding: 3px 8px;
-  }
-}
+
 `;
 const STYLES_CSS = SHARED_LANG_CSS + '\n' + CHAPTER_CSS_DELTA;
 const SCRIPTS_JS = `${feedbackScript}\nconst ESSAY_TARGET_WORDS = ${ESSAY_TARGET_WORDS};
@@ -10496,7 +10457,7 @@ window.sw=function(n){
   origSw(n);
   clearTimeout(tabTimer);
   tabTimer=setTimeout(()=>{
-    if(n!==5)markTab(n); // don't auto-mark PRO locked
+    markTab(n);
   },8000);
   // Show relevant tip
   showTip(n);
@@ -10512,7 +10473,7 @@ const TIPS=[
   '💡 <strong>Tab 3 tip:</strong> Nezavisno složene: ravnopravne (i, ali, ili). Zavisno složene: jedna ovisi o drugoj (da, jer, ako).',
   '💡 <strong>Tab 4 tip:</strong> 70 pojmova — filtriraj po kategoriji. Crvene zvjezdice = najčešće NCVVO pitanja.',
   '💡 <strong>Tab 5 tip:</strong> Sintaktički parser identificira rečenične članove i tip rečenice. Tree visualizer daje vizualni prikaz!',
-  '💡 <strong>Tab 6 tip:</strong> 30 kviz pitanja pokrivaju sve teme sintakse. Cilj: 85%+ prije mature.',
+  '💡 <strong>Tab 6 tip:</strong> Kviz pokriva teme ovoga poglavlja. Cilj: 85%+ prije mature.',
   '💡 <strong>Tab 7 tip:</strong> Pojmovnik + cheat sheet za esej — koristi ga za brzu reviziju strukture, stila i najčešćih pravila.',
 ];
 let tipShown={};
@@ -12305,44 +12266,7 @@ function wsInit(){
 }
 
 
-function wsTierIndicator(){
-  if (typeof window.MT === 'undefined' || !window.MT.Tier) return '';
-  const tier = window.MT.Tier.getTier();
-  const limit = window.MT.Tier.getLimit('max_essays');
-  
-  if (limit === -1) {
-    const config = window.MT.Tier.getTierConfig(tier);
-    return \`<div class="ws-tier-indicator ws-tier-\${tier}">
-      <span class="ws-tier-icon">\${tier === 'pro' ? '💎' : '⭐'}</span>
-      <span class="ws-tier-text"><strong>\${config.label}</strong> · Neograničeno eseja</span>
-    </div>\`;
-  }
-  
-  let savedCount = 0;
-  try {
-    for (let i = 0; i < localStorage.length; i++) {
-      const key = localStorage.key(i);
-      if (key && key.startsWith('mt.hrv.h27.essay_')) {
-        const data = localStorage.getItem(key);
-        if (data) {
-          try {
-            const parsed = JSON.parse(data);
-            if (parsed.text && parsed.text.trim().length > 0) savedCount++;
-          } catch(e){}
-        }
-      }
-    }
-  } catch(e){}
-  
-  const remaining = Math.max(0, limit - savedCount);
-  const usedClass = savedCount >= limit ? 'ws-tier-full' : 'ws-tier-ok';
-  
-  return \`<div class="ws-tier-indicator ws-tier-free \${usedClass}">
-    <span class="ws-tier-icon">🆓</span>
-    <span class="ws-tier-text"><strong>Free</strong> · \${savedCount}/\${limit} eseja iskorišteno\${remaining === 0 ? ' — pretplati se za više' : ''}</span>
-    <button type="button" class="ws-tier-cta" onclick="window.MT.Tier.openPricing()">Upgrade</button>
-  </div>\`;
-}
+
 
 function wsRenderTopicBrowser(){
   const wrap = document.getElementById('ws-wrap');
@@ -12363,8 +12287,6 @@ function wsRenderTopicBrowser(){
         <div class="ws-intro-title">Esej Workspace</div>
         <div class="ws-intro-sub">Teme prema godišnjem izboru · spremanje · mjerač vremena</div>
       </div>
-      
-      \${wsTierIndicator()}
       \${inProgress.length > 0 ? \`
         <div class="ws-section">
           <div class="ws-section-title">📂 U radu (\${inProgress.length})</div>
@@ -12476,47 +12398,6 @@ function wsGetInProgress(){
 }
 
 function wsOpenTopic(topicId){
-  // MT.Tier check — Free users limited to 1 esej max
-  if (typeof window.MT !== 'undefined' && window.MT.Tier) {
-    const limit = window.MT.Tier.getLimit('max_essays');
-    if (limit !== -1) {
-      let savedCount = 0;
-      try {
-        for (let i = 0; i < localStorage.length; i++) {
-          const key = localStorage.key(i);
-          if (key && key.startsWith('mt.hrv.h27.essay_')) {
-            const data = localStorage.getItem(key);
-            if (data) {
-              try {
-                const parsed = JSON.parse(data);
-                if (parsed.text && parsed.text.trim().length > 0) savedCount++;
-              } catch(e){}
-            }
-          }
-        }
-      } catch(e){}
-      
-      const alreadySaved = (() => {
-        try {
-          const data = localStorage.getItem('mt.hrv.h27.essay_' + topicId);
-          if (data) {
-            const parsed = JSON.parse(data);
-            return parsed.text && parsed.text.trim().length > 0;
-          }
-        } catch(e){}
-        return false;
-      })();
-      
-      if (savedCount >= limit && !alreadySaved) {
-        window.MT.Tier.showPaywall({
-          feature: 'Više eseja u Workspaceu',
-          requiredTier: 'standard',
-          reason: 'free_limit'
-        });
-        return;
-      }
-    }
-  }
   
   wsState.currentTopicId = topicId;
   try { localStorage.setItem(WS_CURRENT_KEY, topicId); } catch(e){}
@@ -13224,74 +13105,24 @@ if(document.readyState === 'loading'){
 // ═══════════════════════════════════
 
 const AI_FEEDBACK_STORAGE_KEY = 'mt.hrv.h27.ai_feedback_history';
-const AI_DAILY_USAGE_KEY = 'mt.hrv.h27.ai_daily_usage';
 
-// Tier limits (mock-up)
-const TIER_LIMITS = {
-  free: 0,        // No AI feedback
-  standard: 0,    // Official feedback requires Pro
-  pro: 30         // 30 calls/day
-};
 
-function aiIsProMode(){
-  return window.__mtPlan === 'pro';
-}
 
 function aiGetTier(){
   return window.__mtPlan || 'free';
 }
 
-function aiGetTodayUsage(){
-  try {
-    const stored = localStorage.getItem(AI_DAILY_USAGE_KEY);
-    if(!stored) return {date: '', count: 0};
-    const parsed = JSON.parse(stored);
-    const today = new Date().toISOString().split('T')[0];
-    if(parsed.date !== today) return {date: today, count: 0};
-    return parsed;
-  } catch(e){ return {date: '', count: 0}; }
-}
 
-function aiIncrementUsage(){
-  const today = new Date().toISOString().split('T')[0];
-  const usage = aiGetTodayUsage();
-  if(usage.date !== today){
-    usage.date = today;
-    usage.count = 0;
-  }
-  usage.count++;
-  try {
-    localStorage.setItem(AI_DAILY_USAGE_KEY, JSON.stringify(usage));
-  } catch(e){}
-  return usage.count;
-}
 
-function aiToggleProMode(){
-  // Open paywall via MT.Tier if available
-  if (typeof window.MT !== 'undefined' && window.MT.Tier) {
-    if (window.MT.Tier.getTier() === 'pro') {
-      // Already Pro — re-render
-      if (typeof aiRenderPanel === 'function') aiRenderPanel();
-      return;
-    }
-    window.MT.Tier.showPaywall({
-      feature: 'AI Feedback za esej',
-      requiredTier: 'pro',
-      reason: 'tier_locked'
-    });
-    return;
-  }
-  if (typeof aiRenderPanel === 'function') aiRenderPanel();
-}
+
+
+
 
 function aiRenderPanel(){
   const wrap = document.getElementById('ai-feedback-wrap');
   if(!wrap) return;
   
   const tier = aiGetTier();
-  const usage = aiGetTodayUsage();
-  const limit = TIER_LIMITS[tier] || 0;
-  const remaining = limit - usage.count;
   
   if(tier !== 'pro'){
     wrap.innerHTML = \`
@@ -13307,12 +13138,7 @@ function aiRenderPanel(){
           <div class="ai-cta-feature">✓ Opisna povratna informacija kad AI nema polazni tekst</div>
           <div class="ai-cta-feature">✓ Zasebna procjena svake sastavnice</div>
         </div>
-        <button type="button" class="nb-btn primary ai-cta-btn" onclick="alert('🚧 Pretplata u izradi.\\n\\nUskoro: Standard 9.99€/mj · Pro 19.99€/mj')">
-          ⭐ Pretplati se za Pro
-        </button>
-        <button type="button" class="ai-cta-test-btn" onclick="aiToggleProMode()">
-          🧪 Test: Toggle Pro mode (developer)
-        </button>
+        <a class="nb-btn primary ai-cta-btn" href="/pretplata">Pogledaj plan Pro</a>
       </div>
     \`;
     return;
@@ -13325,17 +13151,11 @@ function aiRenderPanel(){
     <div class="ai-panel">
       <div class="ai-panel-header">
         <div class="ai-panel-tier" style="color:\${tierColor}">\${tierLabel}</div>
-        <div class="ai-panel-usage">
-          \${usage.count} / \${limit} feedback-ova danas
-        </div>
       </div>
       
       <div class="ai-panel-action">
-        <button type="button" class="nb-btn primary ai-panel-btn" onclick="aiRunFeedback()" \${remaining <= 0 ? 'disabled' : ''}>
-          \${remaining > 0 ? '🤖 Pokreni AI feedback' : '⛔ Iskorišten dnevni limit'}
-        </button>
-        <button type="button" class="ai-cta-test-btn" onclick="aiToggleProMode()">
-          🧪 Toggle tier (developer)
+        <button type="button" class="nb-btn primary ai-panel-btn" onclick="aiRunFeedback()" >
+          🤖 Pokreni AI feedback
         </button>
       </div>
       
@@ -13435,7 +13255,6 @@ Esej slijedi u nastavku.\`;
     }
     
     // Increment usage
-    aiIncrementUsage();
     
     // Save to history
     aiSaveToHistory({
@@ -13558,536 +13377,6 @@ if(document.readyState === 'loading'){
   aiAutoInit();
 }
 ;
-/* TIER_SYSTEM_JS_INJECTED */
-/**
- * Maturiraj.hr — Tier Helper Module
- * 
- * Globalni JS modul za upravljanje tier sustavom (Free / Standard / Pro).
- * Koristi se u svim chapterima i pricing page-u.
- * 
- * 🚨 PRODUCTION TODO:
- * - Tier provjera mora ići preko Supabase (auth.uid() → user_subscriptions tablica)
- * - Plan dolazi iz računa (window.__mtPlan, postavlja racun.js)
- * - Dnevni limiti se moraju validirati na backendu
- * 
- * Verzija: 1.0
- * Autor: Maturiraj.hr team
- */
-
-(function(window) {
-  'use strict';
-
-  // ════════════════════════════════════════════════
-  // CONFIG — Tier Definicija
-  // ════════════════════════════════════════════════
-  
-  const TIER_CONFIG = {
-    free: {
-      name: 'Free',
-      label: '🆓 Free',
-      price: 0,
-      color: 'var(--t3, #888)',
-      features: {
-        // TEORIJA — sve free
-        all_theory: true,
-        all_quizzes: true,
-        ncvvo_errors: true,
-        glossary: true,
-        cheatsheet: true,
-        diagnostics: true,
-        // ALATI — sve free
-        score_calculator: true,
-        plagiarism_detector: true,
-        objectivity_detector: true,
-        speed_drill: true,
-        proofreading_game: true,
-        // WORKSPACE — limited
-        essay_workspace: true,
-        summary_workspace: true,
-        max_essays: 1,            // 1 esej max
-        max_summaries: 1,         // 1 sažetak max
-        all_essay_models: false,  // 1 vidljiv
-        all_summary_models: false,
-        export_workspace: false,  // bez exporta
-        // SIMULATORI — 0 demo
-        discere_simulators: false,
-        max_simulators: 0,
-        // PLAN UČENJA — pregled
-        study_plan_preview: true,
-        study_plan_full: false,
-        // STATS
-        streak_tracking: false,
-        heatmap: false,
-        progress_analytics: false,
-        // PARENT
-        parent_dashboard: false,
-        // AI — sve zaključano
-        ai_chat: false,
-        ai_feedback: false,
-        ai_personal_plan: false,
-        // PRIJEMNI
-        prijemni: false,
-      },
-      ai_limits: {
-        feedback_per_day: 0,
-        chat_per_day: 0,
-      }
-    },
-    
-    standard: {
-      name: 'Standard',
-      label: '⭐ Standard',
-      price: 9.99,
-      color: 'var(--blue, #4a90d9)',
-      features: {
-        // TEORIJA — sve
-        all_theory: true,
-        all_quizzes: true,
-        ncvvo_errors: true,
-        glossary: true,
-        cheatsheet: true,
-        diagnostics: true,
-        // ALATI — sve
-        score_calculator: true,
-        plagiarism_detector: true,
-        objectivity_detector: true,
-        speed_drill: true,
-        proofreading_game: true,
-        // WORKSPACE — full
-        essay_workspace: true,
-        summary_workspace: true,
-        max_essays: -1,           // unlimited
-        max_summaries: -1,        // unlimited
-        all_essay_models: true,
-        all_summary_models: true,
-        export_workspace: true,
-        // SIMULATORI — svi (70 ispita)
-        discere_simulators: true,
-        max_simulators: -1,
-        // PLAN UČENJA — full
-        study_plan_preview: true,
-        study_plan_full: true,
-        // STATS
-        streak_tracking: true,
-        heatmap: true,
-        progress_analytics: true,
-        // PARENT
-        parent_dashboard: true,
-        // AI — sve zaključano (Standard NEMA AI!)
-        ai_chat: false,
-        ai_feedback: false,
-        ai_personal_plan: false,
-        // PRIJEMNI
-        prijemni: false,
-      },
-      ai_limits: {
-        feedback_per_day: 0,
-        chat_per_day: 0,
-      }
-    },
-    
-    pro: {
-      name: 'Pro',
-      label: '💎 Pro',
-      price: 19.99,
-      color: 'var(--gold, #e9b446)',
-      features: {
-        // Sve iz Standard
-        all_theory: true,
-        all_quizzes: true,
-        ncvvo_errors: true,
-        glossary: true,
-        cheatsheet: true,
-        diagnostics: true,
-        score_calculator: true,
-        plagiarism_detector: true,
-        objectivity_detector: true,
-        speed_drill: true,
-        proofreading_game: true,
-        essay_workspace: true,
-        summary_workspace: true,
-        max_essays: -1,
-        max_summaries: -1,
-        all_essay_models: true,
-        all_summary_models: true,
-        export_workspace: true,
-        discere_simulators: true,
-        max_simulators: -1,
-        study_plan_preview: true,
-        study_plan_full: true,
-        streak_tracking: true,
-        heatmap: true,
-        progress_analytics: true,
-        parent_dashboard: true,
-        // AI — sve unlocked (PRO ONLY)
-        ai_chat: true,
-        ai_feedback: true,
-        ai_personal_plan: true,
-        // PRIJEMNI — Pro only
-        prijemni: true,
-      },
-      ai_limits: {
-        feedback_per_day: 20,    // 2B odluka
-        chat_per_day: 30,        // 2B odluka
-        plan_refresh_per_week: 1,
-      }
-    }
-  };
-
-  // ════════════════════════════════════════════════
-  // STORAGE KEYS
-  // ════════════════════════════════════════════════
-  
-  const STORAGE_KEYS = {
-    daily_usage: 'mt.daily_usage',
-    weekly_usage: 'mt.weekly_usage',
-  };
-
-  // ════════════════════════════════════════════════
-  // CORE API
-  // ════════════════════════════════════════════════
-  
-  /**
-   * Vraća trenutni tier korisnika.
-   * @returns {'free' | 'standard' | 'pro'}
-   */
-  function getTier() {
-    try {
-      const stored = window.__mtPlan;
-      if (stored === 'pro' || stored === 'standard') return stored;
-      return 'free';
-    } catch (e) {
-      return 'free';
-    }
-  }
-
-  /**
-   * Postavlja tier (mock — produkcija ovo radi preko Supabase).
-   */
-
-  /**
-   * Toggle tier (free → standard → pro → free)
-   * Koristi se u dev mode-u.
-   */
-
-  /**
-   * Provjerava ima li korisnik feature.
-   * @param {string} feature - npr 'ai_feedback', 'all_simulators'
-   * @returns {boolean}
-   */
-  function hasFeature(feature) {
-    const tier = getTier();
-    const config = TIER_CONFIG[tier];
-    if (!config) return false;
-    return config.features[feature] === true;
-  }
-
-  /**
-   * Vraća konfiguraciju tier-a (label, cijena, boja).
-   * @param {string} tier - opcionalno; ako nije zadan, vraća za current.
-   */
-  function getTierConfig(tier) {
-    return TIER_CONFIG[tier || getTier()] || TIER_CONFIG.free;
-  }
-
-  /**
-   * Vraća vrijednost numeričkog limita feature-a.
-   * @param {string} feature - npr 'max_essays', 'max_simulators'
-   * @returns {number} -1 = unlimited, 0 = nema, X = točno X
-   */
-  function getLimit(feature) {
-    const tier = getTier();
-    const config = TIER_CONFIG[tier];
-    if (!config) return 0;
-    const val = config.features[feature];
-    if (val === true) return -1; // unlimited
-    if (val === false) return 0;
-    return val;
-  }
-
-  /**
-   * Vraća AI limit (feedback / chat / plan).
-   * @param {string} type - 'feedback' | 'chat' | 'plan'
-   */
-  function getAILimit(type) {
-    const tier = getTier();
-    const config = TIER_CONFIG[tier];
-    if (!config || !config.ai_limits) return 0;
-    
-    const map = {
-      feedback: 'feedback_per_day',
-      chat: 'chat_per_day',
-      plan: 'plan_refresh_per_week'
-    };
-    return config.ai_limits[map[type]] || 0;
-  }
-
-  // ════════════════════════════════════════════════
-  // USAGE TRACKING
-  // ════════════════════════════════════════════════
-  
-  /**
-   * Vraća današnju potrošnju feature-a.
-   */
-  function getDailyUsage(feature) {
-    try {
-      const today = new Date().toISOString().split('T')[0];
-      const stored = localStorage.getItem(STORAGE_KEYS.daily_usage);
-      if (!stored) return 0;
-      const data = JSON.parse(stored);
-      if (data.date !== today) return 0;
-      return data.usage[feature] || 0;
-    } catch (e) {
-      return 0;
-    }
-  }
-
-  /**
-   * Inkrementira potrošnju feature-a.
-   */
-  function incrementDailyUsage(feature) {
-    const today = new Date().toISOString().split('T')[0];
-    let data = { date: today, usage: {} };
-    
-    try {
-      const stored = localStorage.getItem(STORAGE_KEYS.daily_usage);
-      if (stored) {
-        const parsed = JSON.parse(stored);
-        if (parsed.date === today) data = parsed;
-      }
-    } catch (e) {}
-    
-    data.usage[feature] = (data.usage[feature] || 0) + 1;
-    
-    try {
-      localStorage.setItem(STORAGE_KEYS.daily_usage, JSON.stringify(data));
-    } catch (e) {}
-    
-    return data.usage[feature];
-  }
-
-  /**
-   * Provjerava može li korisnik koristiti AI feature (limit + tier check).
-   * @returns {{ allowed: boolean, reason: string, used: number, limit: number }}
-   */
-  function canUseAI(type) {
-    const tier = getTier();
-    const limit = getAILimit(type);
-    const used = getDailyUsage('ai_' + type);
-    
-    if (limit === 0) {
-      return {
-        allowed: false,
-        reason: 'tier_locked',
-        tier_required: 'pro',
-        used: 0,
-        limit: 0
-      };
-    }
-    
-    if (used >= limit) {
-      return {
-        allowed: false,
-        reason: 'daily_limit_reached',
-        tier_required: tier,
-        used,
-        limit
-      };
-    }
-    
-    return {
-      allowed: true,
-      reason: 'ok',
-      used,
-      limit
-    };
-  }
-
-  // ════════════════════════════════════════════════
-  // PAYWALL MODAL
-  // ════════════════════════════════════════════════
-  
-  /**
-   * Prikazuje paywall modal.
-   * @param {object} options
-   * @param {string} options.feature - naziv feature-a
-   * @param {string} options.requiredTier - 'standard' | 'pro'
-   * @param {string} options.reason - razlog (free_limit / tier_locked / daily_limit)
-   */
-  function showPaywall(options) {
-    const opts = options || {};
-    const requiredTier = opts.requiredTier || 'standard';
-    const reason = opts.reason || 'feature_locked';
-    const feature = opts.feature || 'Ovaj feature';
-    
-    // Remove existing modal
-    const existing = document.getElementById('mt-paywall-modal');
-    if (existing) existing.remove();
-    
-    const reasonText = {
-      free_limit: 'Iskoristio si Free limit za ovaj feature.',
-      tier_locked: 'Ovaj feature je dostupan u Standard ili Pro pretplati.',
-      daily_limit: 'Iskoristio si svoj dnevni limit. Vrati se sutra ili upgradaj na viši tier.',
-      feature_locked: 'Ovaj feature zahtijeva pretplatu.'
-    };
-    
-    const modal = document.createElement('div');
-    modal.id = 'mt-paywall-modal';
-    modal.className = 'mt-paywall-overlay';
-    modal.innerHTML = \`
-      <div class="mt-paywall-modal" onclick="event.stopPropagation()">
-        <button type="button" class="mt-paywall-close" onclick="MT.Tier.closePaywall()" aria-label="Zatvori">×</button>
-        
-        <div class="mt-paywall-header">
-          <div class="mt-paywall-icon">\${requiredTier === 'pro' ? '💎' : '⭐'}</div>
-          <div class="mt-paywall-title">\${feature}</div>
-          <div class="mt-paywall-subtitle">\${reasonText[reason] || reasonText.feature_locked}</div>
-        </div>
-        
-        <div class="mt-paywall-tiers">
-          \${requiredTier !== 'pro' ? \`
-          <div class="mt-paywall-tier mt-paywall-tier-standard \${requiredTier === 'standard' ? 'mt-paywall-tier-recommended' : ''}">
-            \${requiredTier === 'standard' ? '<div class="mt-paywall-badge">Preporučeno</div>' : ''}
-            <div class="mt-paywall-tier-name">⭐ Standard</div>
-            <div class="mt-paywall-tier-price">9,99€<span>/mj</span></div>
-            <ul class="mt-paywall-tier-features">
-              <li>✅ Cijela teorija + kvizovi</li>
-              <li>✅ Svi Discere simulatori (70 ispita)</li>
-              <li>✅ Sve modelne eseje (9) + sažetke (10)</li>
-              <li>✅ Neograničeno u Workspace</li>
-              <li>✅ Parent dashboard</li>
-              <li>✅ Streak + heatmap + analitika</li>
-              <li>❌ Bez AI features</li>
-            </ul>
-            <button type="button" class="mt-paywall-cta" onclick="MT.Tier.subscribe('standard')">
-              Pretplati se na Standard
-            </button>
-          </div>
-          \` : ''}
-          
-          <div class="mt-paywall-tier mt-paywall-tier-pro \${requiredTier === 'pro' ? 'mt-paywall-tier-recommended' : ''}">
-            \${requiredTier === 'pro' ? '<div class="mt-paywall-badge">Preporučeno</div>' : ''}
-            <div class="mt-paywall-tier-name">💎 Pro</div>
-            <div class="mt-paywall-tier-price">19,99€<span>/mj</span></div>
-            <ul class="mt-paywall-tier-features">
-              <li>✅ Sve iz Standard</li>
-              <li>✅ <strong>🤖 AI Profesor (chat) — 30/dan</strong></li>
-              <li>✅ <strong>🤖 AI Feedback za eseje + sažetke — 20/dan</strong></li>
-              <li>✅ <strong>Personalizirani plan učenja</strong></li>
-              <li>✅ <strong>Prijemni priprema</strong></li>
-              <li>✅ Priority AI queue</li>
-            </ul>
-            <button type="button" class="mt-paywall-cta mt-paywall-cta-pro" onclick="MT.Tier.subscribe('pro')">
-              Pretplati se na Pro
-            </button>
-          </div>
-        </div>
-        
-        <div class="mt-paywall-footer">
-          <a href="/pretplata" class="mt-paywall-link">Vidi sve tier opcije →</a>
-        </div>
-      </div>
-    \`;
-    
-    modal.addEventListener('click', closePaywall);
-    document.body.appendChild(modal);
-    
-    // Disable body scroll
-    document.body.style.overflow = 'hidden';
-  }
-
-  function closePaywall() {
-    const modal = document.getElementById('mt-paywall-modal');
-    if (modal) {
-      modal.remove();
-      document.body.style.overflow = '';
-    }
-  }
-
-  function subscribe() {
-    location.href = '/pretplata';
-  }
-
-
-  // ════════════════════════════════════════════════
-  // SIDEBAR TIER BADGE
-  // ════════════════════════════════════════════════
-  
-  /**
-   * Injectsa tier badge u sidebar (ako postoji).
-   */
-  function injectSidebarBadge() {
-    const sidebar = document.querySelector('.sidebar') || document.querySelector('nav.sb');
-    if (!sidebar) return;
-    
-    // Check if already exists
-    if (document.getElementById('mt-tier-badge')) return;
-    
-    const tier = getTier();
-    const config = getTierConfig(tier);
-    
-    const badge = document.createElement('div');
-    badge.id = 'mt-tier-badge';
-    badge.className = 'mt-tier-badge mt-tier-badge-' + tier;
-    badge.innerHTML = \`
-      <div class="mt-tier-badge-label">\${config.label}</div>
-      \${tier === 'free' ? '<button type="button" class="mt-tier-badge-cta" onclick="MT.Tier.openPricing()">Upgrade →</button>' : ''}
-    \`;
-    
-    // Insert at top of sidebar
-    const firstChild = sidebar.firstElementChild;
-    if (firstChild) {
-      sidebar.insertBefore(badge, firstChild);
-    } else {
-      sidebar.appendChild(badge);
-    }
-  }
-
-  function openPricing() {
-    location.href = '/pretplata';
-  }
-
-  // ════════════════════════════════════════════════
-  // PUBLIC API
-  // ════════════════════════════════════════════════
-  
-  window.MT = window.MT || {};
-  window.MT.Tier = {
-    // Core
-    getTier,
-    getTierConfig,
-    
-    // Features
-    hasFeature,
-    getLimit,
-    getAILimit,
-    
-    // Usage
-    getDailyUsage,
-    incrementDailyUsage,
-    canUseAI,
-    
-    // Paywall
-    showPaywall,
-    closePaywall,
-    subscribe,
-    
-    // UI
-    injectSidebarBadge,
-    openPricing,
-    
-    // Config (read-only)
-    CONFIG: TIER_CONFIG
-  };
-
-  // Auto-inject sidebar badge on DOM ready
-  if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', injectSidebarBadge);
-  } else {
-    injectSidebarBadge();
-  }
-
-})(window);
 ;
 /* UPDATE_PROGRESS_INJECTED */
 
@@ -14185,33 +13474,12 @@ function initSidebar(){
   if(progBar) progBar.style.width = pct + '%';
   if(progPct) progPct.textContent = pct + '%';
 }
-function detectTier(){
-  var override = null;
-  override = window.__mtPlan;
-  return override || 'free';
-}
-function applyTier(){
-  var tier = detectTier();
-  document.body.setAttribute('data-tier', tier);
-  document.querySelectorAll('.pro-gate').forEach(function(gate){
-    var feat = gate.getAttribute('data-feature') || 'generic';
-    var btn = gate.querySelector('.pro-gate-btn');
-    if(btn && !btn.href.includes('ctx=')){
-      var sep = btn.href.indexOf('?') >= 0 ? '&' : '?';
-      btn.href = btn.href + sep + 'ctx=' + feat + '_' +
-                 ((typeof CURRENT_CHAPTER !== 'undefined' && CURRENT_CHAPTER.code) || 'unknown');
-    }
-    if(tier === 'free'){
-      track('paywall_impression', { feature: feat,
-        chapter: (typeof CURRENT_CHAPTER !== 'undefined' && CURRENT_CHAPTER.code) || '' }, 'conversion');
-    }
-  });
-}
+
+
 if(document.readyState === 'loading'){
-  document.addEventListener('DOMContentLoaded', function(){ initSidebar(); applyTier(); });
+  document.addEventListener('DOMContentLoaded', function(){ initSidebar(); });
 } else {
   initSidebar();
-  applyTier();
 }
 `;
 

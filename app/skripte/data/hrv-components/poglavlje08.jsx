@@ -543,7 +543,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskoči na sadržaj</a>
               <div class="cheat-mini-ttl">3 ključne scene</div>
               <div class="cheat-mini-txt">
                 1. <em>Buđenje kao kukac</em> (početak)<br>
-                2. <em>Otac baca jabuku</em> — rana koja gnoji<br>
+                2. <em>Otac baca jabuku</em> — rana koja dugo ne zacjeljuje<br>
                 3. <em>Gretina violina → Gregorova smrt</em>; obitelj odahne
               </div>
             </div>
@@ -677,7 +677,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskoči na sadržaj</a>
           <!-- II -->
           <circle cx="380" cy="190" r="22" fill="#e0a077" opacity="0.85" class="svg-hs comp-hs" tabindex="0"
                   data-tt-ttl="II. dio · Jabuka u leđa"
-                  data-tt-txt="Greta preuzima brigu. Otac u uniformi. Majka kolapsom reagira. Kad Greta želi ukloniti namještaj, Gregor brani sliku dame. Otac gađa jabukama — jedna ostaje u leđima i ognoji se."/>
+                  data-tt-txt="Greta preuzima brigu. Otac u uniformi. Majka kolapsom reagira. Kad Greta želi ukloniti namještaj, Gregor brani sliku dame. Otac gađa jabukama — jedna ostaje u leđima i dugo mu otežava kretanje."/>
           <text x="380" y="195" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="14" fill="#fff" font-weight="700" pointer-events="none">🔹</text>
           
           <!-- III -->
@@ -736,7 +736,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskoči na sadržaj</a>
       <div class="sc">
         <span class="sc-ico hchip re">AUTORITET</span>
         <div class="sc-name">Otac (Hermann Samsa)</div>
-        <div class="sc-desc">Gregorov otac. Prije preobrazbe: <em>star, debeo, sporobudan</em>, neuspjeli poduzetnik, živi od Gregorova rada. <b>Nakon Gregorove preobrazbe prolazi svoju vlastitu transformaciju</b> — uniformu portira, fizički se ispravlja, postaje <em>autoritativan, moćan, okrutan</em>. <b>Gađa Gregora jabukama</b> — jedna ostaje u leđima i ognoji se. <em>Uzorak iz Kafkina stvarnog odnosa s ocem Hermannom</em>. Pokreće Gregorovu smrt.</div>
+        <div class="sc-desc">Gregorov otac. Prije preobrazbe: <em>star, debeo, sporobudan</em>, neuspjeli poduzetnik, živi od Gregorova rada. <b>Nakon Gregorove preobrazbe prolazi svoju vlastitu transformaciju</b> — uniformu portira, fizički se ispravlja, postaje <em>autoritativan, moćan, okrutan</em>. <b>Gađa Gregora jabukama</b> — jedna ostaje u leđima i dugo mu otežava kretanje. <em>Uzorak iz Kafkina stvarnog odnosa s ocem Hermannom</em>. Pokreće Gregorovu smrt.</div>
       </div>
 
       <div class="sc">
@@ -1079,7 +1079,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskoči na sadržaj</a>
         </summary>
         <div class="scene-body">
           <div class="scene-quote">„Sledeća jabuka udari ga doslovno u leđa; Gregor je htio da se odvuče dalje…"</div>
-          <div class="scene-why"><b>Zašto važno:</b> Otac gađa Gregora jabukama iz košare. Jedna se <b>zabija duboko u leđa</b> i ognoji se — Gregor umire od te upale. <em>Biblijska aluzija</em> (Genesis · jabuka grijeha) + <b>anti-Edipov motiv</b> (otac kažnjava sina). Najjača scena fizičkog nasilja.</div>
+          <div class="scene-why"><b>Zašto važno:</b> Otac gađa Gregora jabukama iz zdjele za voće na kredencu. Jedna se <b>zabija duboko u leđa</b> i dugo mu otežava kretanje. Gregor umire oslabljen, s ranom koja i dalje traje. <em>Biblijska aluzija</em> (Genesis · jabuka grijeha) + <b>anti-Edipov motiv</b> (otac kažnjava sina). Najjača scena fizičkog nasilja.</div>
         </div>
       </details>
 
@@ -6456,7 +6456,7 @@ var FC_CARDS=[
   {front:'Tko je Greta?',back:'<b>Gregorova 17-godišnja sestra.</b> Najvažniji lik uz Gregora. <em>Paralelna preobrazba</em> — dok Gregor odumire, ona sazrijeva. Isprva ga voli, donosi mu hranu, čisti sobu. Svira violinu. <b>U III. dijelu donosi presudu</b>: „Moramo se riješiti toga." Na kraju — odrasla, spremna za udaju.'},
   {front:'Koja je prva rečenica Preobražaja?',back:'<em>„Kad se Gregor Samsa jednoga jutra probudio iz nemirnih snova, nađe se u svom krevetu preobražen u golemog kukca."</em> <b>Najpoznatiji početak modernističke proze.</b> <em>In medias res</em>, bez objašnjenja. Mora se znati napamet.'},
   {front:'Što znači riječ „Ungeziefer"?',back:'Njemačka riječ koju Kafka koristi — <em>„gamad, štetnik"</em>. Životinja koja nije za jelo (ne-zebar, <b>ne-žrtvena</b>). <em>Nije specifična vrsta</em> kukca. Najbolje koristiti <b>„kukac" / „insekt" / „gamad"</b>; izbjegavati „buba" (umanjuje grotesknost).'},
-  {front:'Čime otac gađa Gregora?',back:'<b>Jabukama</b> (II. dio). Iz vaze na bifeju, <em>jabuku za jabukom</em>. Jedna ulazi <b>duboko u leđa i ognoji se</b> — Gregor umire od te upale. <em>Biblijska aluzija</em> — jabuka kao simbol grijeha. <b>Anti-Edipov motiv</b>: otac kažnjava sina.'},
+  {front:'Čime otac gađa Gregora?',back:'<b>Jabukama</b> (II. dio). Iz zdjele za voće na kredencu, <em>jabuku za jabukom</em>. Jedna ulazi <b>duboko u leđa</b> i dugo mu otežava kretanje. Gregor umire oslabljen, s ranom koja i dalje traje. <em>Biblijska aluzija</em> — jabuka kao simbol grijeha. <b>Anti-Edipov motiv</b>: otac kažnjava sina.'},
   {front:'Tko je prokurist?',back:'<b>Zamjenik ravnatelja Gregorove firme.</b> Dolazi ujutro nakon preobrazbe — <em>provjerava zašto Gregor kasni</em>. Formalno uljudan, ali prijeteći. Kad ugleda Gregora-kukca — <em>pobjegne užasnuto</em>. <b>Simbol birokratske dehumanizacije</b> — čovjek-funkcija koji ne vidi čovjeka.'},
   {front:'Što se događa s ocem nakon preobrazbe?',back:'Otac prolazi <b>obrnutu transformaciju</b>. Prije: star, debeo, sporobudan, neuspješan. <em>Nakon</em>: postaje portir, nosi plavu uniformu, fizički se ispravlja, postaje <b>autoritativan i okrutan</b>. <em>Sin mora umrijeti da bi otac uskrsnuo.</em>'},
   {front:'Što je glazba u Preobražaju?',back:'U III. dijelu <b>Greta svira violinu</b> podstanarima. Gregor izlazi iz sobe — privučen glazbom. Razmišlja: <em>„Je li bio životinja, kad ga je glazba tako dirala?"</em> <b>Glazba = posljednji znak Gregorove ljudskosti.</b> Tragična ironija — upravo dok dokazuje dušu, obitelj ga odbacuje.'},
@@ -6661,7 +6661,7 @@ var QUIZ=[
   {q:'Što se događa Gregoru jednog jutra?', opts:['Gubi posao','Pretvara se u kukca','Otputuje','Razbolijeva se'], correct:1, exp:'„Kad se Gregor Samsa jednoga jutra probudio iz nemirnih snova, nađe se u svom krevetu <b>preobražen u golemog kukca</b>." Najpoznatija prva rečenica modernističke proze.'},
   {q:'Koje je Gregorovo zanimanje?', opts:['Bankar','Trgovački putnik','Liječnik','Učitelj'], correct:1, exp:'<b>Trgovački putnik</b>. Mrzi posao — putovanja, neredovita hrana, površna poznanstva. Trpi ga jer otplaćuje očev dug.'},
   {q:'Tko prvi dolazi nakon preobrazbe Gregora?', opts:['Liječnik','Prokurist (zamjenik ravnatelja)','Susjed','Policija'], correct:1, exp:'<b>Prokurist</b> dolazi ujutro provjeriti zašto Gregor kasni na vlak. Simbol birokratske dehumanizacije.'},
-  {q:'Čime otac gađa Gregora u II. dijelu?', opts:['Knjigama','Štapom','Jabukama','Cipelama'], correct:2, exp:'<b>Jabukama</b>. Jedna ostaje duboko u leđima i ognoji se — Gregor umire od te upale. Biblijska aluzija + anti-Edipov motiv (otac kažnjava sina).'},
+  {q:'Čime otac gađa Gregora u II. dijelu?', opts:['Knjigama','Štapom','Jabukama','Cipelama'], correct:2, exp:'<b>Jabukama</b>. Jedna ostaje duboko u leđima i dugo mu otežava kretanje. Gregor umire oslabljen, s ranom koja i dalje traje. Biblijska aluzija + anti-Edipov motiv (otac kažnjava sina).'},
   {q:'Što njemačka riječ „Ungeziefer" znači?', opts:['Kornjaš','Pauk','Gamad / štetnik','Leptir'], correct:2, exp:'<b>Gamad, štetnik</b> — životinja koja nije za jelo (ne-žrtvena). Nije specifična vrsta. Nabokov hipotetizira: kornjaš s krilima ispod oklopa.'},
   {q:'Tko je Greta?', opts:['Gregorova djevojka','Gregorova sestra','Susjeda','Majka'], correct:1, exp:'<b>17-godišnja sestra</b>. Najvažniji lik uz Gregora. <em>Paralelna preobrazba</em> — dok Gregor odumire, ona sazrijeva. U III. dijelu donosi presudu: „Moramo se riješiti toga."'},
   {q:'Što Greta svira u III. dijelu?', opts:['Klavir','Violinu','Gitaru','Flautu'], correct:1, exp:'<b>Violinu</b>. Gregor izlazi iz sobe — privučen glazbom. „Je li bio životinja, kad ga je glazba tako dirala?" — glazba kao posljednji znak Gregorove ljudskosti.'},

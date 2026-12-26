@@ -684,6 +684,19 @@
   "h22": {
     "title": "Leksikologija",
     "intro": "Odredi značenje iz okoline riječi. Ključ može otvarati bravu ili označavati rješenje zadatka. Prenesena uporaba zadržava ideju pristupa nečemu zatvorenom. Za razliku od višeznačnosti, homonimi imaju nepovezana značenja.",
+    "lekcije": [
+      {
+        "naslov": "Odaberi pravu riječ u kontekstu",
+        "zahtjevi": [
+          "HRV-19-006"
+        ],
+        "odlomci": [
+          "Riječ mora odgovarati značenjem, ali i spojem u kojemu stoji. Provjeri što rečenica govori, koja se riječ uobičajeno slaže s drugom i je li stil primjeren. Slične riječi često nisu zamjenjive.",
+          "Uvrsti svaku mogućnost u cijelu rečenicu. Zatim objasni zašto ostale ne odgovaraju."
+        ],
+        "primjer": "Rečenica: Odbor je donio odluku. Glagol napraviti razumljiv je, ali se u službenom stilu uz odluku rabi donijeti. Paronimi se razlikuju značenjem: osobni podatak pripada osobi, a osobit podatak poseban je."
+      }
+    ],
     "texts": [],
     "tasks": [
       {
@@ -1097,6 +1110,20 @@
   "h28": {
     "title": "Sažetak",
     "intro": "Za sažetak imaš 80 minuta. Cilj je 200–250 riječi. Podcrtaj temu, svrhu i stav autora. Svaki odlomak svedi na tvrdnju i potporu. Spoji srodne tvrdnje, preoblikuj ih vlastitim riječima i provjeri da nisi dodao osobni stav. Tri sastavnice nose do 3 boda svaka uz ponder 2, ukupno 18.",
+    "lekcije": [
+      {
+        "naslov": "Od namjene do važnih pojedinosti",
+        "zahtjevi": [
+          "HRV-20-002",
+          "HRV-20-005"
+        ],
+        "odlomci": [
+          "Prije sažimanja dovrši rečenicu: autor ovim tekstom želi. Glagol koji upišeš, primjerice upozoriti ili objasniti, imenuje namjenu.",
+          "Za svaku osnovnu misao odaberi samo pojedinost bez koje ona ne bi bila jasna ili uvjerljiva. Ako dvije pojedinosti dokazuju isto, zadrži onu koja govori više."
+        ],
+        "primjer": "Osnovna misao: dulji rad knjižnice pomaže učenicima druge smjene. Važna pojedinost: trećina posjeta bila je nakon 18 sati. Manje važna pojedinost: promijenjeni su zastori. Prva podupire misao, a druga ne mijenja njezino značenje."
+      }
+    ],
     "texts": [
       "Urednica školskog lista u članku „Još jedan sat” zagovara produljenje rada knjižnice. Slijedi tekst N za vježbanje pojedinih koraka sažimanja. Urednica školskog lista predlaže da knjižnica utorkom ostane otvorena do 19 sati. Učenici druge smjene izlaze u 18 sati, upravo kad knjižnica zatvara vrata. U rujnu je zato njih 30 zatražilo dulje radno vrijeme. U listopadu je knjižnica probno radila sat dulje. Broj posjeta utorkom porastao je s 80 na 120. Oko trećine listopadskih posjeta bilo je nakon 18 sati. Učenici prve smjene i dalje dolaze češće od učenika druge smjene. Dok su učenici druge smjene ujutro na treningu, učenici prve smjene imaju stanku između sati. Njima odgovara jutarnji termin. U čitaonici su u listopadu promijenjeni zastori. „Zar bi raspored trebao odlučivati o tome tko može do knjige?” pita urednica. Smatra da je produljenje najpravednije rješenje. Predlaže još mjesec dana praćenja jer su u listopadu počele i pripreme za natjecanja. Prije glasovanja pošaljite vijeću svoje iskustvo.",
       "Probni rad knjižnice · posjeti utorkom\nMjesec | Prije 18 h | Od 18 h | Ukupno\nRujan | 80 | zatvoreno | 80\nListopad | 80 | 40 | 120"
@@ -1275,6 +1302,88 @@
   "h31": {
     "title": "Čitanje neknjiževnih tekstova i grafičkih prikaza",
     "intro": "Urednica predlaže dulje radno vrijeme knjižnice. Knjižničar traži podatke o broju različitih korisnika. U rujnu je zabilježeno 80 posjeta, u listopadu 120. Od listopadskih posjeta 40 se dogodilo nakon 18 sati. Pročitaj što je brojeno prije nego što izračunaš promjenu.",
+    "lekcije": [
+      {
+        "naslov": "Pronađi ono što piše",
+        "zahtjevi": [
+          "HRV-17-001",
+          "HRV-17-002",
+          "HRV-17-003",
+          "HRV-17-004"
+        ],
+        "odlomci": [
+          "Najprije odredi vrstu podatka koju pitanje traži. Može biti riječ, broj, uzrok, posljedica, usporedba ili uputa. Zatim pronađi rečenicu koja to izrijekom kaže i usporedi je sa svakim ponuđenim odgovorom.",
+          "Uzrok uvode jer i zbog. Riječ zato uvodi posljedicu, pa uzrok potraži ispred nje. Usporedbu najavljuju kao, češće od ili manje nego. Postupak često stoji u glagolu koji nekomu govori što treba učiniti ili što je odlučeno."
+        ],
+        "primjer": "Pitanje: zašto su učenici zatražili dulje radno vrijeme? Dokaz: „izlaze u 18 sati, upravo kad knjižnica zatvara vrata”. Odgovor: jer nakon nastave više ne mogu ući. Rečenica o zastorima nije uzrok, iako je u istom tekstu."
+      },
+      {
+        "naslov": "Tema, namjena i osnovna ideja",
+        "zahtjevi": [
+          "HRV-17-005",
+          "HRV-17-006",
+          "HRV-17-007",
+          "HRV-17-008",
+          "HRV-17-009"
+        ],
+        "odlomci": [
+          "Tema odgovara na pitanje o čemu tekst govori. Namjena kaže što autor želi postići, primjerice obavijestiti, uvjeriti ili uputiti. Osnovna je ideja misao koju tekst o temi zastupa.",
+          "Neizravan uzrok nema veznik koji ga otkriva. Izvodiš ga povezivanjem više rečenica. Parafraza čuva sve bitne odnose, ali mijenja riječi i građu rečenice. Ne dodaje novo mišljenje."
+        ],
+        "primjer": "Tema: radno vrijeme školske knjižnice. Namjena: uvjeriti vijeće. Ideja: raspored ne smije uskratiti pristup knjigama. Provjera: ako tvrdnju možeš osporiti, vjerojatno je riječ o ideji, a ne o temi."
+      },
+      {
+        "naslov": "Riječi, zamjenice i podatci u tablici",
+        "zahtjevi": [
+          "HRV-17-010",
+          "HRV-17-011",
+          "HRV-17-012"
+        ],
+        "odlomci": [
+          "Značenje riječi provjeri u rečenici i u vrsti teksta. Isti izraz u zapisniku i u reklami može imati drukčiju ulogu. Za zamjenicu pronađi riječ na koju upućuje. Zatim je uvrsti umjesto zamjenice i provjeri ima li rečenica smisla.",
+          "U tablici prvo pročitaj naslov, jedinicu i nazive stupaca. Tek tada usporedi brojeve. Pazi što se broji i što podatak ne govori."
+        ],
+        "primjer": "U listopadu je 40 od 120 posjeta bilo nakon 18 sati. To je trećina posjeta, a ne trećina učenika. Ista je osoba mogla doći više puta. Tablica zato potvrđuje korištenje dodatnoga sata, ali ne i broj korisnika."
+      },
+      {
+        "naslov": "Činjenica, stav i potpora stavu",
+        "zahtjevi": [
+          "HRV-17-013",
+          "HRV-17-014",
+          "HRV-17-015"
+        ],
+        "odlomci": [
+          "Činjenicu možeš provjeriti. Stav izražava prosudbu, želju ili ocjenu. Prepoznaješ ga po riječima poput najpravednije, trebalo bi ili nažalost. Stav može biti i neizravan, u izboru podataka ili pitanju na koje autor ne čeka odgovor.",
+          "Kad znaš stav, pronađi čime je poduprt. To može biti podatak, primjer, iskustvo ili mišljenje stručnjaka. Provjeri podupire li navedeni dokaz baš tu tvrdnju."
+        ],
+        "primjer": "Činjenica: posjeti su porasli s 80 na 120. Stav: produljenje je najpravednije rješenje. Potpora: učenici druge smjene prije nisu mogli doći nakon nastave. Porast posjeta pokazuje zanimanje, ali sam ne dokazuje pravednost."
+      },
+      {
+        "naslov": "Kako stil i raspored ostvaruju namjenu",
+        "zahtjevi": [
+          "HRV-17-016",
+          "HRV-17-017",
+          "HRV-17-018",
+          "HRV-17-019"
+        ],
+        "odlomci": [
+          "Kod zaključivanja objašnjavaš što postupak čini. Kod procjene dodaješ koliko je uspješan za određenu publiku i svrhu. Zato u procjeni uvijek navedi mjerilo.",
+          "Raspored provjeri zamišljenom promjenom. Što bi čitatelj izgubio da završna poruka stoji na početku ili da izostane prigovor?"
+        ],
+        "primjer": "Zaključak: pitanje „Zar bi raspored trebao odlučivati” poziva čitatelja da se složi. Procjena: u članku koji uvjerava pitanje je primjereno, a u službenom zapisniku ne bi bilo jer zapisnik treba neutralno zabilježiti raspravu."
+      },
+      {
+        "naslov": "Je li tekst vjerodostojan?",
+        "zahtjevi": [
+          "HRV-17-020"
+        ],
+        "odlomci": [
+          "Provjeri tko govori, odakle su podatci, kako su prikupljeni i slaže li se zaključak s njima. Riječi svi, uvijek i dokazano traže snažniji dokaz nego neki ili moguće.",
+          "Točan broj ne jamči točan zaključak. Potraži i druga objašnjenja te podatak koji autor prešućuje."
+        ],
+        "primjer": "Tvrdnja: dulje radno vrijeme uzrok je svih novih posjeta. Provjera: u listopadu su počele i pripreme za natjecanja. Zaključak: produljenje je moglo pridonijeti, ali jedan mjesec i dvije istodobne promjene nisu dovoljan dokaz."
+      }
+    ],
     "texts": [
       "Urednica školskog lista predlaže da knjižnica utorkom ostane otvorena do 19 sati. Učenici druge smjene izlaze u 18 sati, upravo kad knjižnica zatvara vrata. U rujnu je zato njih 30 zatražilo dulje radno vrijeme. U listopadu je knjižnica probno radila sat dulje. Broj posjeta utorkom porastao je s 80 na 120. Oko trećine listopadskih posjeta bilo je nakon 18 sati. Učenici prve smjene i dalje dolaze češće od učenika druge smjene. Dok su učenici druge smjene ujutro na treningu, učenici prve smjene imaju stanku između sati. Njima odgovara jutarnji termin. U čitaonici su u listopadu promijenjeni zastori. „Zar bi raspored trebao odlučivati o tome tko može do knjige?” pita urednica. Smatra da je produljenje najpravednije rješenje. Predlaže još mjesec dana praćenja jer su u listopadu počele i pripreme za natjecanja. Prije glasovanja pošaljite vijeću svoje iskustvo.",
       "Probni rad knjižnice · posjeti utorkom\nMjesec | Prije 18 h | Od 18 h | Ukupno\nRujan | 80 | zatvoreno | 80\nListopad | 80 | 40 | 120",
@@ -1609,6 +1718,62 @@
   "h32": {
     "title": "Čitanje nepoznatog književnog ulomka",
     "intro": "Na peronu djevojka drži zatvoreno pismo. Sinoć ga je otac gurnuo pod vrata. Boji se nove zabrane. Ujutro joj otac nosi kovčeg do vagona. Tek kad vlak krene, otvara pismo i nalazi povratnu kartu. Razdvoji kronološki red, red pripovijedanja i trenutak spoznaje.",
+    "lekcije": [
+      {
+        "naslov": "Podatak, uzrok, tema i misao",
+        "zahtjevi": [
+          "HRV-15-001",
+          "HRV-15-002",
+          "HRV-15-003",
+          "HRV-15-004",
+          "HRV-15-005"
+        ],
+        "odlomci": [
+          "Prvo odvoji ono što piše od onoga što zaključuješ. Izravno naveden podatak možeš podcrtati. Za uzrok pronađi vezu između događaja, a za posljedicu ono što se zbog njega promijenilo.",
+          "Temu izreci kratko i bez prepričavanja. Osnovna misao puna je tvrdnja o toj temi. Namjenu i ideju traži izrijekom samo ako ih tekst doista imenuje, primjerice u pismu."
+        ],
+        "primjer": "Podatak: u omotnici je karta za povratak. Uzrok: pripovjedačica se boji zabrane. Posljedica: ne otvara pismo. Tema: rastanak kćeri i oca. Osnovna misao: ljubav se može pokazati i bez izravnih riječi."
+      },
+      {
+        "naslov": "Značenje motiva, riječi i iskaza",
+        "zahtjevi": [
+          "HRV-15-006",
+          "HRV-15-007",
+          "HRV-15-008",
+          "HRV-15-009",
+          "HRV-15-010"
+        ],
+        "odlomci": [
+          "Za motiv zapiši gdje se pojavljuje i što se tada mijenja. Značenje riječi zaključi iz njezine rečenice i susjednih rečenica. Kod prenesenoga značenja objasni koju osobinu slika prenosi. Ime figure nije dovoljno.",
+          "Pri parafrazi replike sačuvaj ono što lik govori i ono što time daje naslutiti. Za zamjenicu potraži lik ili predmet koji joj po rodu, broju i smislu odgovara."
+        ],
+        "primjer": "Iskaz: „Samo do vlaka.” Izravno značenje: otac ne putuje. Neizravno značenje: pristaje na kćerin odlazak i prati je do granice koju poštuje. U rečenici „On ga je odnio” riječ ga upućuje na kovčeg."
+      },
+      {
+        "naslov": "Struktura i književne sastavnice",
+        "zahtjevi": [
+          "HRV-15-011",
+          "HRV-16-001",
+          "HRV-16-003"
+        ],
+        "odlomci": [
+          "Poredaj događaje kako su se zbili, a zatim kako su ispripovijedani. Razlika otkriva povratak u prošlost ili odgodu važnoga podatka. Provjeri tko pripovijeda i što ne može znati.",
+          "Učinak strukture procijeni usporedbom. Zamisli drugi redoslijed ili drugoga pripovjedača i objasni što bi se u značenju promijenilo."
+        ],
+        "primjer": "Priča počinje na peronu, vraća se na prethodnu večer i tek na kraju otkriva kartu. Zato čitatelj dijeli strah pripovjedačice. Kad bi karta bila otkrivena na početku, nestala bi napetost, a očeva bi šutnja odmah djelovala nježno."
+      },
+      {
+        "naslov": "Razdoblje u nepoznatom ulomku",
+        "zahtjevi": [
+          "HRV-16-002"
+        ],
+        "odlomci": [
+          "Ne pogađaj po jednoj riječi. Pronađi najmanje dva obilježja, primjerice temu, tip lika, način pripovijedanja ili odnos prema društvu. Za svako navedi pojedinost iz ulomka.",
+          "Obilježje mora razlikovati razdoblja. Opis prirode sam po sebi ne dokazuje romantizam. Važno je kakvu ulogu priroda ima."
+        ],
+        "primjer": "Lik kojega ograničavaju novac i smjena na poslu te precizno prikazana svakodnevica upućuju na realističku poetiku. Tvrdnja „djelo je realističko jer je uvjerljivo” nije dovoljna jer ne pokazuje kako je uvjerljivost postignuta."
+      }
+    ],
     "texts": [
       "Na kraju perona držala sam neotvoreno pismo. Sinoć ga je otac gurnuo pod vrata. Nisam ga otvorila jer sam se bojala još jedne zabrane. Jutros sam na kolodvoru vidjela kako otac podiže moj kovčeg. „Ideš sa mnom?” pitala sam. „Samo do vlaka.” On ga je odnio do vrata vagona. Kad je vlak krenuo, otvorila sam omotnicu. Iz nje je ispala karta za povratak. Pruga je zašila našu šutnju.",
       "Pišem ti o odlasku od kuće da te ohrabrim. Želim da znaš da odlazak ne prekida bliskost.",
@@ -1902,6 +2067,306 @@
         "text": 11,
         "kind": "Čitanje s dokazima",
         "hint": "U svakom ulomku izdvoji predmet iz omotnice i postupak osobe koja ga šalje. Iz tih postupaka izvedi što predmet omogućuje primatelju i što govori o odnosu."
+      }
+    ]
+  },
+  "h33": {
+    "title": "Baudelaire, Kranjčević, Nazor i Ujević • izbor iz poezije",
+    "intro": "Četiri pjesnika na popisu su obvezatnih tekstova za maturu 2027. Za svakoga prvo pročitaj kratku lekciju, zatim pjesmu u svojem izdanju. U zadatcima poveži stih, pjesničku sliku i misao cijele pjesme.",
+    "lekcije": [
+      {
+        "naslov": "Charles Baudelaire · Cvjetovi zla",
+        "odlomci": [
+          "Francuski pjesnik (1821. – 1867.) smatra se pretečom modernoga pjesništva. Zbirka Cvjetovi zla izašla je 1857. Zbog nje je vođen sudski postupak za povredu javnoga morala, a šest je pjesama zabranjeno. Pjesnik ljepotu traži i u gradu, bolesti, prolaznosti i smrti.",
+          "Zbirku drži na okupu suprotnost ideala i spleena, to jest težnje za uzvišenim i teške tjeskobe. U pjesmi Albatros, dodanoj u izdanju iz 1861., mornari na palubi rugaju se velikoj morskoj ptici. U Suglasjima priroda govori simbolima, a mirisi, boje i zvukovi dozivaju jedni druge. Takvo povezivanje osjeta zovemo sinestezija."
+        ],
+        "primjer": "Tvrdnja: pjesnik je među ljudima nespretan zbog onoga što ga u visini čini moćnim. Dokaz: albatrosu na palubi smetaju upravo golema krila. Objašnjenje: ista osobina mijenja značenje kad se promijeni prostor. Zato završna usporedba pjesnika i ptice nije samo pohvala.",
+        "izvori": [
+          [
+            "LZMK · Baudelaire",
+            "https://www.enciklopedija.hr/clanak/baudelaire-charles"
+          ],
+          [
+            "Albatros · francuski izvornik",
+            "https://fr.wikisource.org/wiki/Les_Fleurs_du_mal_(1861)/L%E2%80%99Albatros"
+          ]
+        ]
+      },
+      {
+        "naslov": "Silvije Strahimir Kranjčević · Mojsije i Gospodskomu Kastoru",
+        "odlomci": [
+          "Kranjčević (Senj, 1865. – Sarajevo, 1908.) objavio je zbirke Bugarkinje (1885.), Izabrane pjesme (1898.) i Trzaji (1902.). Domoljubnu poeziju proširio je socijalnim temama i pitanjima o smislu, vjeri i žrtvi. Piše strogim oblicima, a u nekim pjesmama i satirom.",
+          "Mojsije je građen kao razgovor. Vođa moli Jehovu da oslobodi narod, a Jehova ga upozorava na cijenu ideala. Narod mu se na kraju ruga. U pjesmi Gospodskomu Kastoru govornik se ljubazno obraća razmaženom kućnom psu. Pohvala je ironična jer pas udobnost plaća poniznošću."
+        ],
+        "primjer": "Tvrdnja: u Mojsiju se tragedija ne svodi na smrt vođe. Dokaz: isto upozorenje čuje se tri puta, posljednji put nad mrtvim Mojsijem. Objašnjenje: prvo je najava, zatim opomena, a na kraju presuda. Ponavljanje tako prati put od vjere do sumnje.",
+        "izvori": [
+          [
+            "LZMK · Kranjčević",
+            "https://www.enciklopedija.hr/clanak/kranjcevic-silvije-strahimir"
+          ],
+          [
+            "Mojsije · cijela pjesma",
+            "https://www.knjizevnost.hr/mojsije-silvije-strahimir-kranjcevic/"
+          ],
+          [
+            "Gospodskomu Kastoru · cijela pjesma",
+            "https://www.knjizevnost.hr/gospodskomu-kastoru-silvije-strahimir-kranjcevic/"
+          ]
+        ]
+      },
+      {
+        "naslov": "Vladimir Nazor · Cvrčak",
+        "odlomci": [
+          "Nazor (Postira, 1876. – Zagreb, 1949.) objavio je niz pjesničkih zbirki, među njima Slavenske legende, Liriku i Nove pjesme. U ranijoj poeziji slavi prirodu, mit i životnu snagu. Pisao je i čakavske pjesme.",
+          "U Cvrčku je podne. Kukac pjeva o suncu, moru i šumi kao da su dio njegova tijela. Obraća se zemniku, čovjeku vezanom za zemlju, i poziva ga da izađe na svjetlo. Glasovi pritom oponašaju ono o čemu pjesma govori."
+        ],
+        "primjer": "Tvrdnja: zvuk pjesme dočarava cvrčka prije nego što ga pjesma opiše. Dokaz: u prvome se stihu ponavljaju c, v i r. Objašnjenje: ponavljanje suglasnika je aliteracija, a oponašanje zvuka iz prirode onomatopeja. Ovdje djeluju zajedno.",
+        "izvori": [
+          [
+            "LZMK · Nazor",
+            "https://www.enciklopedija.hr/clanak/nazor-vladimir"
+          ],
+          [
+            "Cvrčak · cijela pjesma",
+            "https://www.knjizevnost.hr/cvrcak-vladimir-nazor/"
+          ]
+        ]
+      },
+      {
+        "naslov": "Tin Ujević · Svakidašnja jadikovka",
+        "odlomci": [
+          "Ujević (Vrgorac, 1891. – Zagreb, 1955.) objavio je zbirke Lelek sebra (1920.) i Kolajna (1926.). U njima strogim stihom piše o ljubavi, osamljenosti i patnji. Poslije piše i slobodnim stihom.",
+          "Svakidašnja jadikovka sastavljena je od tercina u osmercu, bez pravilne rime. Govornik se tuži na slabost i samoću, zatim se obraća Bogu. Kratki stihovi i ponavljanja približavaju pjesmu molitvi, ali molitva prelazi u zahtjev za odgovorom."
+        ],
+        "primjer": "Tvrdnja: jednostavne riječi ovdje ne umanjuju patnju. Dokaz: prva dva stiha počinju jednako, a treći spaja starost i mladost. Objašnjenje: anafora daje dojam jadanja koje se ne može prekinuti, a antiteza pokazuje da govornik ne pripada nijednoj dobi.",
+        "izvori": [
+          [
+            "LZMK · Ujević",
+            "https://www.enciklopedija.hr/clanak/ujevic-tin"
+          ],
+          [
+            "Svakidašnja jadikovka · cijela pjesma",
+            "https://hr.wikisource.org/wiki/Svakida%C5%A1nja_jadikovka"
+          ]
+        ]
+      }
+    ],
+    "texts": [
+      "Silvije Strahimir Kranjčević, Mojsije · ulomak\n\nI tebi baš, što goriš plamenom\nOd ideala silnih, vječitih,\nTa sjajna vatra crna bit će smrt,\nMrijeti ti ćeš, kada počneš sam\nU ideale svoje sumnjati!",
+      "Silvije Strahimir Kranjčević, Mojsije · ulomak\n\n– Aj, to je dakle zemlja Hanaan?!\nI zato si nas vuko pustarom,\nDa još nam za nju valja strmoglav\nNiz ovo gadno brdo srnuti,\nDa panemo na hladna ognjišta!",
+      "Silvije Strahimir Kranjčević, Gospodskomu Kastoru · ulomak\n\nPrvi vam korak bješe da svojoj gospođi bajnoj\nLaznete skromno gospodsku petu.\nZlatna metoda! Cjelovom tijem shvatiste život!",
+      "Vladimir Nazor, Cvrčak · početak\n\nI cvrči, cvrči cvrčak na čvoru crne smrče\nSvoj trohej zaglušljivi, svoj zvučni, teški jamb…\nPodne je. – Kao voda tišinom razl’jeva se.\nSunčani ditiramb.",
+      "Vladimir Nazor, Cvrčak · ulomci\n\n… Zaprznio te mrak,\nPo zemlji sipaš žuč.\nA tebe zemlja rodi da budeš čil i jak,\nDa nosiš u njedrima radosti zlatni ključ.\n\n[…]\n\nI pjeva: “Sv’jet je lijep, a život dar je s neba,\nAl žeđa nek ti bude velika, ljuta glad.",
+      "Tin Ujević, Svakidašnja jadikovka · početak\n\nKako je teško biti slab,\nKako je teško biti sam,\nI biti star, a biti mlad!\n\nI biti slab, i nemoćan,\nI sam bez igdje ikoga,\nI nemiran, i očajan.",
+      "Tin Ujević, Svakidašnja jadikovka · ulomak\n\nJer meni treba moćna riječ,\nJer meni treba odgovor,\nI ljubav, ili sveta smrt.",
+      "Charles Baudelaire, Albatros · sadržaj pjesme\n\nMornari radi zabave love albatrose. Ptica koja je u zraku kraljevala na palubi nespretno vuče velika bijela krila. Jedan joj mornar draži kljun lulom, a drugi šepajući oponaša njezin hod. U posljednjoj strofi pjesnik je uspoređen s njom. Na zemlji, među porugama, golema mu krila smetaju pri hodu."
+    ],
+    "tasks": [
+      {
+        "id": "H33-BAU1",
+        "q": "Usporedi albatrosa u zraku i na palubi. Što ta promjena govori o položaju pjesnika?",
+        "a": "U zraku je ptica moćna i slobodna, a na palubi smiješna i spora. Nije se promijenila ptica, nego prostor u kojemu je drugi promatraju. Pjesnika na sličan način sputava ono što mu u stvaralaštvu daje snagu. Zajednica koja mu se ruga ne razumije njegov dar. Usporedba zato govori i o pjesniku i o publici.",
+        "kind": "Obvezatno djelo",
+        "text": 7,
+        "hint": "Napravi dva stupca, zrak i palubu. U svaki upiši što ptica može i kako je drugi vide. Tek zatim objasni završnu usporedbu."
+      },
+      {
+        "id": "H33-BAU2",
+        "q": "U Suglasjima se mirisi uspoređuju s bojama i zvukovima. Imenuj postupak i objasni kako pridonosi slici svijeta u pjesmi.",
+        "a": "Postupak je sinestezija, povezivanje dojmova različitih osjetila. Ne služi samo ukrašavanju. Pokazuje da su pojave u prirodi povezane i da jedna može upućivati na drugu. Pjesnik te veze prepoznaje i pretvara u simbole. Zato se pjesma često uzima kao polazište simbolizma.",
+        "kind": "Obvezatno djelo",
+        "hint": "U svojem prijevodu podcrtaj riječi za miris, boju i zvuk. Provjeri koja se dva osjetila spajaju u istoj slici."
+      },
+      {
+        "id": "H33-KRA1",
+        "q": "Upozorenje iz ulomka u pjesmi se čuje tri puta. Objasni kako mu se značenje mijenja od molitve do Mojsijeve smrti.",
+        "a": "Prvi put Jehova njime odgovara na molitvu i najavljuje cijenu ideala. Drugi put grmi sa Sinaja, a odmah zatim Mojsije vidi narod koji slavi zlatno tele. Treći put čuje se nakon njegove smrti. Riječi ostaju gotovo iste, ali se najava pretvara u opomenu pa u presudu. Mojsija ne uništava ideal, nego trenutak u kojemu počne sumnjati.",
+        "kind": "Obvezatno djelo",
+        "text": 0,
+        "hint": "Pronađi sva tri mjesta u cijeloj pjesmi. Uz svako zapiši što se dogodilo neposredno prije."
+      },
+      {
+        "id": "H33-KRA2",
+        "q": "Kako narod u ulomku vidi obećanu zemlju, a kako je vidi Mojsije? Izdvoji riječi koje pokazuju razliku.",
+        "a": "Mojsije zemlju naziva rajevnom i vidi u njoj slobodu za buduće naraštaje. Narod vidi gadno brdo i hladna ognjišta, dakle napor koji ga još čeka. Pitanje i uzvik nose porugu. Isti prizor vođi znači ostvarenje, a narodu razočaranje. Sukob nastaje jer slobodu mjere različitim mjerilima.",
+        "kind": "Obvezatno djelo",
+        "text": 1,
+        "hint": "Podcrtaj pridjeve uz brdo i ognjišta. Zatim u pjesmi pronađi pridjev kojim Mojsije opisuje istu zemlju."
+      },
+      {
+        "id": "H33-KRA3",
+        "q": "Govornik psa naizgled hvali. Dokaži da je pohvala ironična i objasni na koga se zapravo odnosi.",
+        "a": "Uzvik o zlatnoj metodi dolazi odmah nakon slike lizanja pete. Uzvišen izraz opisuje ponizan čin pa se izrečeno i mišljeno razilaze. To je ironija. Pas predstavlja ljude koji se dodvoravaju moćnima da bi živjeli udobno. Klasična strofa i svečan ton dodatno ističu nesklad.",
+        "kind": "Obvezatno djelo",
+        "text": 2,
+        "hint": "Usporedi što pas čini s riječima kojima govornik taj čin ocjenjuje. Zapitaj se bi li pohvala vrijedila i bez te suprotnosti."
+      },
+      {
+        "id": "H33-NAZ1",
+        "q": "Koji se glasovi ponavljaju u prvome stihu? Razlikuj aliteraciju od onomatopeje i objasni njihov zajednički učinak.",
+        "a": "Ponavljaju se c, v, r i č. Ponavljanje suglasnika zovemo aliteracija. Riječi cvrči i cvrčak pritom oponašaju stvarni zvuk pa su onomatopejske. Zajedno stvaraju dojam upornoga podnevnog cvrčanja. Govornik u drugome stihu imenuje trohej i jamb, pa i sam zvuk opisuje kao pjesmu.",
+        "kind": "Obvezatno djelo",
+        "text": 3,
+        "hint": "Pročitaj stih naglas i zaokruži suglasnike koji se vraćaju. Zatim izdvoji riječi koje bi zvučale kao kukac i izvan pjesme."
+      },
+      {
+        "id": "H33-NAZ2",
+        "q": "Usporedi zemnika i cvrčka prema ulomcima. Kakav odnos prema životu cvrčak predlaže?",
+        "a": "Zemnik živi u mraku i ogorčenju, a rođen je da bude snažan i radostan. Cvrčak život naziva darom i poziva na veliku žeđ i glad, dakle na strastveno prihvaćanje svijeta. Suprotnost mraka i sunca prati suprotnost gorčine i radosti. Kukac je pritom personificiran jer govori i savjetuje čovjeka.",
+        "kind": "Obvezatno djelo",
+        "text": 4,
+        "hint": "Uz riječi mrak i žuč pronađi u pjesmi njihove suprotnosti. Objasni tko govori, a komu se obraća."
+      },
+      {
+        "id": "H33-UJE1",
+        "q": "Odredi vrstu stiha i strofe te dvije figure u početnim strofama. Objasni kako oblik pridonosi tonu pjesme.",
+        "a": "Stih ima osam slogova, a strofa tri stiha. To su osmerac i tercina. Anafora je ponavljanje početka Kako je teško biti. Antiteza suprotstavlja star i mlad. Ponavljanje veznika i u drugoj strofi zovemo polisindeton. Kratki stihovi i nabrajanje daju ton umornoga, gotovo molitvenog jadanja.",
+        "kind": "Obvezatno djelo",
+        "text": 5,
+        "hint": "Prebroji slogove u prvome stihu. Zatim označi riječi kojima stihovi počinju i pronađi dva pridjeva suprotna značenja."
+      },
+      {
+        "id": "H33-UJE2",
+        "q": "Kako se u ovome ulomku mijenja odnos govornika prema Bogu? Potkrijepi odgovor izborom riječi.",
+        "a": "Na početku se govornik tuži, a ovdje traži. Dvaput kaže da mu nešto treba i imenuje riječ i odgovor. Izbor između ljubavi i svete smrti pokazuje da ne prihvaća sredinu. Obraćanje je i dalje molitva, ali sadrži nestrpljenje i zahtjev. Zato pjesma nije samo izraz nemoći.",
+        "kind": "Obvezatno djelo",
+        "text": 6,
+        "hint": "Usporedi glagole u prvim strofama i u ovom ulomku. Koji od njih izriču stanje, a koji potrebu?"
+      },
+      {
+        "id": "H33-POV",
+        "q": "Mojsije i govornik Svakidašnje jadikovke obraćaju se Bogu. Usporedi što traže i kakav odgovor dobivaju.",
+        "a": "Mojsije prvo moli za narod, a govornik Jadikovke za sebe. Mojsiju Jehova odgovara i jasno izriče cijenu njegova ideala. U Jadikovci govornik luta pod svodom koji ne čuje i ne dobiva odgovor. U prvoj je pjesmi patnja posljedica vodstva, a u drugoj osamljenosti. Obje povezuju vjeru i sumnju.",
+        "kind": "Obvezatno djelo",
+        "hint": "U svakoj pjesmi označi izravno obraćanje i zamjenice. Provjeri ima li druga strana svoj glas u tekstu."
+      }
+    ]
+  },
+  "h34": {
+    "title": "Novak • Posljednji Stipančići i Marinković • Kiklop",
+    "intro": "Dva romana na popisu su obvezatnih djela za čitanje na maturi 2027. Mogu se ispitivati i podatci o djelu u cjelini. Lekcije povezuju ključne događaje, likove i postupke, ali ne zamjenjuju čitanje romana.",
+    "lekcije": [
+      {
+        "naslov": "Vjenceslav Novak · Posljednji Stipančići",
+        "odlomci": [
+          "Roman iz 1899. pripada hrvatskomu realizmu. Radnja je smještena u Senj u prvoj polovici 19. stoljeća. Slabi pomorska trgovina, stari patriciji gube moć, a javlja se ilirski pokret. Na toj pozadini propada obitelj Stipančić.",
+          "Otac Ante ulaže novac i nadu u sina Jurja, koji studira u Beču. Kći Lucija ostaje zatvorena u kući i nema isto pravo na školovanje. Juraj godinama odgađa ispite, troši obiteljski novac i jednom piše da je napustio studij. Poslije javi da je položio posljednji ispit, zaposli se u Zagrebu i mijenja ime u György Istvánffy. Nakon očeve smrti Valpurga i Lucija osiromaše.",
+          "Luciju zavede i napusti Alfred, Jurjev prijatelj. Bolesna čeka njegova pisma. Majka joj želi sačuvati nadu pa nagovori mladoga Martina Tintora da piše pisma u Alfredovo ime. Lucija posumnja i sama piše Alfredu, a iz njegova odgovora dozna da je već godinu dana oženjen. Majka joj tada prizna prijevaru. Lucija umire uz Martina. Gotovo dvije godine poslije Valpurga na Veliki petak prosi na Nehaju, skrivena pod bijelom plahtom. Kad drugi prosjaci odu, nađu je mrtvu."
+        ],
+        "primjer": "Tvrdnja: roman pokazuje i društvene i obiteljske uzroke propasti. Dokaz: u Senju novo doba potiskuje patricije, a u kući otac sav novac usmjerava na sina. Objašnjenje: vanjska promjena pogađa obitelj, ali nejednakost među djecom odlučuje tko će je najteže platiti.",
+        "izvori": [
+          [
+            "LZMK · Novak",
+            "https://www.enciklopedija.hr/clanak/novak-vjenceslav"
+          ],
+          [
+            "Posljednji Stipančići · cijeli roman",
+            "https://www.knjizevnost.hr/posljednji-stipancici-vjenceslav-novak/"
+          ],
+          [
+            "Jerčinović i Reljac Fajs · roman u nastavi",
+            "https://hrcak.srce.hr/file/357230"
+          ]
+        ]
+      },
+      {
+        "naslov": "Ranko Marinković · Kiklop",
+        "odlomci": [
+          "Kiklop je modernistički roman iz 1965. Prikazuje zagrebačke boeme i intelektualce uoči travanjskoga rata 1941. Pripovijedanje je razlomljeno na prizore, zamišljene priče, esejističke odlomke i citate iz svjetske književnosti.",
+          "Kazališni kritičar Melkior Tresić izgladnjuje se da bi izbjegao mobilizaciju. Ipak dospije u vojarnu, a zatim u bolnicu. Proglase ga nesposobnim i vrati se kući. U gradu ga okružuju Ugo, Maestro i drugi likovi čija šala skriva tjeskobu. Kad rat počne, pokuša se sam prijaviti u vojsku, a zatim četveronoške odlazi prema Zoopolisu, zoološkom vrtu.",
+          "Naslov podsjeća na Polifema iz Odiseje, diva koji jede ljude. U romanu ta slika predstavlja rat i svijet u kojemu ljudi proždiru jedni druge. Istu misao nosi Melkiorova zamišljena priča o brodolomcima među kanibalima."
+        ],
+        "primjer": "Tvrdnja: Melkior se od rata brani onim što ga i samoga uništava. Dokaz: gladuje da ga vojska ne bi uzela i zbog slabosti dospije u bolnicu. Objašnjenje: strah od gubitka tijela navodi ga da ga sam troši. Vojsci izmakne, ali strahu ne.",
+        "izvori": [
+          [
+            "LZMK · Marinković",
+            "https://www.enciklopedija.hr/clanak/marinkovic-ranko"
+          ],
+          [
+            "Mihaljević · Strah od rata Melkiora Tresića",
+            "https://hrcak.srce.hr/file/311207"
+          ]
+        ]
+      }
+    ],
+    "texts": [
+      "Vjenceslav Novak, Posljednji Stipančići · otac o Jurju\n\n– Genijalna glava! Ako se meni što dogodi, prodaj i krevet ispod sebe da dovrši nauke. Od toga ćeš dječaka doživjeti više nego možeš i pomisliti.",
+      "Vjenceslav Novak, Posljednji Stipančići · o dopisivanju\n\nSvako Lucijino pismo otvorila bi mati i pročitala pa dala mladomu Tintoru. A on je odgovarao u ime drugoga, ali pisao o sebi.",
+      "Vjenceslav Novak, Posljednji Stipančići · dva ulomka\n\nNo subotom bile bi do samoga podneva pune stube domaćih i stranih prosjaka; svaki bi dobio svoj darak\n\n[…]\n\nNa takvu je prosjačiju pošla bila i Valpurga pred drugim Uskrsom iza Lucijine smrti."
+    ],
+    "tasks": [
+      {
+        "id": "H34-NOV1",
+        "q": "Što otac u ulomku traži od Valpurge i što time otkriva o položaju Jurja i Lucije?",
+        "a": "Ante traži da majka žrtvuje i posljednje što ima za sinovo školovanje. Sina vidi kao jamstvo budućnosti obitelji. O Lucijinim potrebama ne govori. Uspoređena s Jurjevim studijem u Beču, njezina zatvorenost u kući pokazuje da obitelj sinu daje priliku, a kćeri zabranu. Jurjevo kasnije udaljavanje od obitelji takvu nejednakost čini još težom.",
+        "kind": "Obvezatno djelo",
+        "text": 0,
+        "hint": "Podcrtaj što se žrtvuje i za koga. Zatim se sjeti što otac u romanu dopušta Luciji."
+      },
+      {
+        "id": "H34-NOV2",
+        "q": "Objasni rečenicu da je Martin „odgovarao u ime drugoga, ali pisao o sebi”. Zašto je dopisivanje i utjeha i prijevara?",
+        "a": "Martin se potpisuje kao Alfred, ali u pisma unosi vlastitu ljubav prema Luciji. Osjećaj je stvaran, a pošiljatelj lažan. Lucija dobiva nadu koju joj Alfred više ne daje. Istodobno joj se skriva istina o obojici muškaraca. Majka vara iz suosjećanja, pa čitatelj njezin postupak ne može procijeniti jednostavno.",
+        "kind": "Obvezatno djelo",
+        "text": 1,
+        "hint": "Odgovori na tri pitanja. Tko piše, čije je ime na pismu i čiji su osjećaji u njemu?"
+      },
+      {
+        "id": "H34-NOV3",
+        "q": "Juraj mijenja ime u György Istvánffy. Poveži taj postupak s naslovom romana.",
+        "a": "Promjenom imena Juraj se odriče obiteljskoga prezimena i pristaje uz mađarsku stranu u doba hrvatskoga narodnog buđenja. Obitelj tako gubi nasljednika premda on živi. Lucija umire bez potomstva, a Valpurga ostaje sama. Pridjev posljednji zato označava kraj loze, ali i kraj svijeta senjskih patricija.",
+        "kind": "Obvezatno djelo",
+        "hint": "Zapiši što se na kraju dogodi sa svakim članom obitelji. Tko od njih još nosi prezime Stipančić?"
+      },
+      {
+        "id": "H34-NOV4",
+        "q": "Usporedi dva ulomka. Kako se promijenio položaj Valpurge i kako to pokazuje propast obitelji?",
+        "a": "Nekoć su prosjaci stajali na stubama kuće Stipančića i dobivali darove. Na kraju Valpurga sama prosi, skrivena pod plahtom, i ondje umire. U oba se prizora daje milostinja, ali Valpurga prelazi sa strane koja daje na stranu koja prima. Pripovjedač tako bez dugog objašnjenja pokazuje pad od ugleda do sramote. Suprotnost je snažna jer čitatelj pamti prvi prizor.",
+        "kind": "Obvezatno djelo",
+        "text": 2,
+        "hint": "U svakom ulomku odredi tko daje, a tko prima. Zatim usporedi mjesto na kojemu se prizor odvija."
+      },
+      {
+        "id": "H34-NOV5",
+        "q": "Navedi tri obilježja realizma i za svako izdvoji pojedinost iz romana.",
+        "a": "Prvo je točno određeno mjesto i vrijeme, ovdje Senj u prvoj polovici 19. stoljeća. Drugo je veza lika i društva. Lucijinu sudbinu određuju patrijarhalni odgoj i osiromašenje. Treće je uvjerljivo prikazivanje svakodnevice, novca i staleških odnosa. Uz naziv obilježja uvijek navedi prizor. Sama tvrdnja da je djelo realistično nije dokaz.",
+        "kind": "Obvezatno djelo",
+        "hint": "Kreni od pitanja gdje, kada, od čega likovi žive i tko o njima odlučuje. Uz svaki odgovor zapiši jedan prizor."
+      },
+      {
+        "id": "H34-MAR1",
+        "q": "Zašto Melkior gladuje i po čemu je njegov plan ironičan?",
+        "a": "Želi biti preslab za vojsku i tako izbjeći rat. Zbog slabosti završi u bolnici i proglase ga nesposobnim. Ironija je u tome što se na kraju, kad rat počne, sam pokuša prijaviti. Od nasilja se branio nasiljem nad vlastitim tijelom. Time roman pokazuje da rat mijenja ljude i prije nego što počne.",
+        "kind": "Obvezatno djelo",
+        "hint": "Odvoji cilj od posljedice. Što Melkior očekuje od gladovanja, a što se zaista dogodi?"
+      },
+      {
+        "id": "H34-MAR2",
+        "q": "Objasni naslov romana. U odgovoru poveži Polifema, rat i priču o kanibalima.",
+        "a": "Polifem u Odiseji zatvara ljude i jede ih. Marinković tu sliku prenosi na rat koji proždire pojedince. U Melkiorovoj zamišljenoj priči brodolomci čekaju da ih pojedu kanibali, kao što građani čekaju poziv u vojsku. Mit i zamišljena priča tako imenuju isti strah. Kiklop nije jedan lik iz radnje, nego simbol.",
+        "kind": "Obvezatno djelo",
+        "hint": "Zapiši što Polifem čini zarobljenicima. Potom pronađi radnju proždiranja u drugim dijelovima romana."
+      },
+      {
+        "id": "H34-MAR3",
+        "q": "Protumači kraj romana. Što znači da Melkior četveronoške odlazi prema Zoopolisu?",
+        "a": "Zoopolis je zoološki vrt, a naziv spaja životinju i grad. Čovjek koji je pokušavao sačuvati tijelo i razum kreće se kao životinja. Prizor se može čitati kao odustajanje od svijeta koji je i sam postao zvjerski. Može se čitati i kao njegov slom. Za oba tumačenja treba navesti pojedinosti iz završnih stranica. Pripovjedač ne daje jedno objašnjenje.",
+        "kind": "Obvezatno djelo",
+        "hint": "Rastavi riječ Zoopolis na dva dijela. Zatim usporedi Melkiorovo kretanje s njegovim ponašanjem na početku romana."
+      },
+      {
+        "id": "H34-MAR4",
+        "q": "Poredaj događaje i objasni uzročnu vezu: bolnica, gladovanje, odlazak prema Zoopolisu, poziv u vojsku, početak rata.",
+        "a": "Redoslijed je gladovanje, poziv u vojsku, bolnica, početak rata i odlazak prema Zoopolisu. Melkior gladuje jer se boji poziva. Kad ipak dođe u vojarnu, zbog iscrpljenosti završi u bolnici. Proglase ga nesposobnim i vrati se kući. Rat zatim ispuni ono čega se bojao, pa se njegov dotadašnji način obrane raspada.",
+        "kind": "Obvezatno djelo",
+        "hint": "Prvo pronađi događaj koji Melkior poduzima iz straha. Zatim provjeri što je posljedica njegove slabosti."
+      },
+      {
+        "id": "H34-POV",
+        "q": "Usporedi kako Novak i Marinković prikazuju pojedinca kojega zahvaća povijesna promjena.",
+        "a": "Novak u trećem licu prati obitelj kroz godine i pokazuje kako promjene u Senju utječu na novac, ugled i brakove. Marinković radnju zbija uoči rata i ulazi u Melkiorove misli. Lucija nema moć odlučivanja, a Melkior je ima, ali ga koči strah. Realistički roman promjenu objašnjava društvom, a modernistički je prikazuje kao stanje svijesti.",
+        "kind": "Obvezatno djelo",
+        "hint": "Za svako djelo odredi razdoblje, pripovijedanje i ono što lika sprječava da djeluje. Tek zatim poveži odgovore."
       }
     ]
   }

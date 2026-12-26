@@ -26,7 +26,7 @@ const GROUPS = [
   { id: 'stilistika', title: 'Stilistika i versifikacija', subtitle: 'Tropi · figure · vrste stiha · strofa', range: [17, 18], eye: 'III' },
   { id: 'jezik', title: 'Jezikoslovlje', subtitle: 'Fonetika · morfologija · sintaksa · leksikologija', range: [19, 24], eye: 'IV' },
   { id: 'pisanje', title: 'Pravopis i pisanje', subtitle: 'Pravopis · interpunkcija · školski esej · sažetak', range: [25, 28], eye: 'V' },
-  { id: 'citanje', title: 'Djela i čitanje s razumijevanjem', subtitle: 'Matoš · Šimić · čitanje s dokazima', range: [29, 32], eye: 'VI' },
+  { id: 'citanje', title: 'Djela i čitanje s razumijevanjem', subtitle: 'Obvezatna djela · poezija · čitanje s dokazima', range: [29, 34], eye: 'VI' },
 ];
 
 const CHAPTER_META = {
@@ -34,6 +34,8 @@ const CHAPTER_META = {
   h30:{"short": "Šimić · izbor iz poezije", "sub": "Slobodni stih, motivi i pjesničke slike"},
   h31:{"short": "Čitanje neknjiževnih tekstova", "sub": "Tablice, usporedba izvora i vjerodostojnost"},
   h32:{"short": "Nepoznati književni ulomak", "sub": "Pripovjedač, motivi i zaključivanje"},
+  h33:{"short": "Četiri pjesnika s popisa", "sub": "Baudelaire · Kranjčević · Nazor · Ujević"},
+  h34:{"short": "Stipančići i Kiklop", "sub": "Novak · Marinković"},
 
   h01:{short:'Antika',sub:'Homer · Sofoklo · Biblija · Vergilije'},
   h02:{short:'Srednji vijek',sub:'Bašćanska ploča · glagoljica'},
@@ -774,7 +776,7 @@ export default function HrvatskiIndexPage() {
                 backgroundClip: 'text',
                 animation: 'hrv-shimmer 8s ease-in-out infinite',
                 display: 'inline-block',
-              }}>32 poglavlja</span>
+              }}>34 poglavlja</span>
             </h1>
 
             <p style={{
@@ -792,7 +794,7 @@ export default function HrvatskiIndexPage() {
             }}>
               <span className="hchip br">198 zadataka za vježbu</span>
               <span className="hchip go">📜 Književnost · jezik · pisanje</span>
-              <span className="hchip pa">★ 32 poglavlja</span>
+              <span className="hchip pa">★ 34 poglavlja</span>
             </div>
           </div>
 

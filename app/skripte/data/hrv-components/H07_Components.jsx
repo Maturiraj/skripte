@@ -1,6 +1,6 @@
 /* ============================================================
    H07 — Realizam · Dostojevski · Zločin i kazna
-   ⚠️  OBVEZATNO ISPITNO DJELO 2026
+   ⚠️  OBVEZATNO ISPITNO DJELO 2027
 
    Svaki komponent self-contained — nosi vlastiti <style>.
    Nema vanjskih CSS dependencyja osim CSS varijabli teme.
@@ -177,7 +177,7 @@ export function AuthorCardDostojevski({context='l0'}) {
               <span className="pill p-r" style={{fontSize:10}}>psihološki realizam</span>
               <span className="pill p-br" style={{fontSize:10}}>polifonija</span>
               <span className="pill p-go" style={{fontSize:10}}>pravoslavlje</span>
-              {context==='l1'&&<div className="ac7-star">⭐ OBVEZATNO DJELO 2026</div>}
+              {context==='l1'&&<div className="ac7-star">⭐ OBVEZATNO DJELO 2027</div>}
             </div>
           </div>
         </div>
@@ -191,7 +191,7 @@ export function AuthorCardDostojevski({context='l0'}) {
               <div>
                 <div className="ac7-work-title">Zločin i kazna</div>
                 <div className="ac7-work-meta">1866. · PSIHOLOŠKI ROMAN · 6 DIJELOVA + EPILOG</div>
-                <div className="ac7-work-desc">Raskoljnikov, teorija nadčovjeka, Sonja, Porfirije. <strong>Obvezatno čitanje 2026.</strong></div>
+                <div className="ac7-work-desc">Raskoljnikov, teorija nadčovjeka, Sonja, Porfirije. <strong>Obvezatno čitanje 2027.</strong></div>
               </div>
             </div>
             <div className="ac7-work">
@@ -295,7 +295,7 @@ const REALIZAM_TL = [
   {date:'1848.', major:true,  title:'Revolucije — kraj romantizma',         desc:'„Proljeće naroda" — revolucije u Parizu, Beču, Berlinu, Pragu. Romantički ideali postaju politika i gube. Razočaranje → realizam kao književni odgovor.'},
   {date:'1857.', major:true,  title:'Madame Bovary — Flaubert',             desc:'Emma Bovary mašta o romantičarskim ljubavima i strada u sivoj provincijalnoj stvarnosti. Flaubert = stilistički savršenstvo realizma. Emma Bovary = žrtva romantičnih iluzija.'},
   {date:'1859.', major:false, title:'Darwin — O podrijetlu vrsta',          desc:'Evolucija i prirodna selekcija mijenjaju sliku čovjeka. Pozitivizam (Comte) traži da se i čovjek analizira kao prirodni fenomen. Realizam = literarni pozitivizam.'},
-  {date:'1866.', major:true,  title:'Zločin i kazna — Dostojevski ★ 2026', desc:'Psihološki realizam na vrhuncu: unutarnji monolog, paranoja, grižnja. Raskoljnikov = ne produkt društva, nego produkt vlastite filozofije. Revolucija u realizmu.'},
+  {date:'1866.', major:true,  title:'Zločin i kazna — Dostojevski ★ 2027', desc:'Psihološki realizam na vrhuncu: unutarnji monolog, paranoja, grižnja. Raskoljnikov = ne produkt društva, nego produkt vlastite filozofije. Revolucija u realizmu.'},
   {date:'1877.', major:false, title:'Ana Karenjina — Tolstoj',              desc:'„Sve sretne obitelji su jednake; svaka nesretna obitelj je nesretna na svoj način." Tolstoj = moralna psihologija. Ana = žrtva društvenih konvencija.'},
   {date:'1895.', major:false, title:'Čehov — kraj klasičnog realizma',      desc:'Kratka priča i drama bez dramske napetosti. Čehov = realizam minimalizma. Moderna (H08) nastaje kao reakcija.'},
 ];
@@ -369,7 +369,7 @@ const POP_DOST = [
   {film:'📚 Nietzsche — Übermensch (1883.)',   title:'Dostojevski anticipira Nietzschea', source:'Raskoljnikov razvija teoriju nadčovjeka 17 godina PRIJE Nietzscheovog Zaratustre. Dostojevski je bio svjestan opasnosti te ideje — Nietzsche ju je slavio. Dostojevski je Nietzsche koji se kaje.'},
   {film:'🧠 Freud čita Dostojevskog',          title:'Psihoanaliza i Braća Karamazovi',  source:'Freud: „Braća Karamazovi su najveći roman ikad napisan." Freud čita Dostojevskog kao predanalitički opis id-a, ega i superega. Raskoljnikov = id koji pobjeđuje superego i strada.'},
   {film:'📖 Kafka, Camus, Sartre',             title:'Svi polaze od Dostojevskog',       source:'Kafka (H08) = apsurd bez Boga. Camus = Stranac kao Raskoljnikov bez grižnje. Sartre = egzistencijalizam slobodne volje. Sva moderna europska literatura 20. st. počinje s Dostojevskim.'},
-  {film:'🇭🇷 „Dostojevski u HR lektiri"',      title:'Zašto je na maturi 2026',         source:'NCVVO: Zločin i kazna je obvezatno djelo jer „psihološkim realizmom propituje temeljne moralne dileme koje su relevantne za svakog čovjeka." To je jedini roman na HR maturi koji Freud citira.'},
+  {film:'🇭🇷 „Dostojevski u HR lektiri"',      title:'Zašto je na maturi 2027',         source:'NCVVO: Zločin i kazna je obvezatno djelo jer „psihološkim realizmom propituje temeljne moralne dileme koje su relevantne za svakog čovjeka." To je jedini roman na HR maturi koji Freud citira.'},
 ];
 
 export function PopKulturaDostojevski() {

@@ -126,7 +126,7 @@ const HR_REN_EVENTS = [
   { date: '1501.', major: true, title: 'Judita dovršena', desc: 'Prvi veliki hrvatski ep. Alegorija otpora i temelj renesansne poetike na narodnom jeziku.' },
   { date: '1507.', major: false, title: 'Ranjinin zbornik', desc: '820 pjesama dubrovačkih petrarkista — ključni izvor za razumijevanje rane lirike.' },
   { date: '1530.', major: false, title: 'Robinja — Lucić', desc: 'Prva hrvatska drama s razrađenom radnjom; važan most prema Držićevoj dramskoj liniji.' },
-  { date: '1550.', major: true, title: 'Novela od Stanca ★', desc: 'Farsa u 1 činu, 7 prizora. Obvezatno djelo 2026., pokladni kod kao ključ čitanja.' },
+  { date: '1551.', major: true, title: 'Novela od Stanca tiskana', desc: 'Farsa u sedam prizora, tiskana u knjizi Pjesni Marina Držića. Djelo s popisa za esej 2026./2027.' },
   { date: '1551.', major: false, title: 'Dundo Maroje', desc: 'Najstarija hrvatska prozna komedija; Dubrovnik ulazi u zrelu dramsku fazu.' },
   { date: '1556.', major: true, title: 'Ribanje + Skup', desc: 'Iste godine izlaze ključni tekstovi Hektorovića i Držića — vrhunac renesansne raznolikosti.' },
   { date: '1569.', major: false, title: 'Planine tiskane', desc: 'Prvi hrvatski roman potvrđuje zadarsku liniju renesanse i alegorijski diskurs.' },
@@ -161,7 +161,7 @@ export function CompareMarulićDržić() {
     ['Publika', 'Lokalna + europska (lat.)', 'Dubrovačka gradska publika'],
     ['Tradicija', 'Začinjavci + antički ep', "Commedia dell'arte + Plaut"],
     ['Stih', 'Dvostruko rim. dvanaesterac', 'Dvanaesterac + proza'],
-    ['Ispit', 'Judita za kontekst', 'Novela ★ obvezatno 2026.'],
+    ['Ispit', 'Judita za kontekst', 'Novela ★ na popisu za esej 2026./2027.'],
   ];
 
   return (
@@ -252,10 +252,10 @@ export function PopKulturaDržić() {
 
 export function StatCardsNovelaStan() {
   const stats = [
-    { ico: '📅', val: '1550.', lbl: 'Godina', sub: 'Dubrovačke poklade' },
+    { ico: '📅', val: '1551.', lbl: 'Prvi tisak', sub: 'Pjesni Marina Držića' },
     { ico: '🎭', val: '1 čin', lbl: 'Kompozicija', sub: '7 prizora · farsa' },
     { ico: '🧓', val: 'Stanac', lbl: 'Lik', sub: 'naivni seljak · žrtva' },
-    { ico: '💧', val: 'Voda mladosti', lbl: 'Motiv', sub: 'farsalna prevara' },
+    { ico: '🎭', val: 'Pomlađivanje', lbl: 'Motiv', sub: 'maškare glume vile' },
   ];
 
   return (
@@ -298,7 +298,7 @@ const TEZE_NOVELA = [
     tag: 'DRUŠTVO',
     teza: 'Držićev humor funkcionira i kao društvena dijagnoza klasne i kulturne asimetrije u urbanom Dubrovniku.',
     args: ['Vlastela imaju znanje prostora i igre.', 'Stanac je outsider bez kapitala.', 'Nema eksplicitne osude, ali je hijerarhija razotkrivena.'],
-    scena: 'Završni ishod: mladi odlaze, Stanac ostaje. ',
+    scena: 'Maškare uzimaju kozle i torbu, ostavljaju novac i bježe. Stanac doziva pomoć.',
   },
   {
     br: 'T4',
@@ -306,7 +306,7 @@ const TEZE_NOVELA = [
     tag: 'ŽANR',
     teza: 'Žanrovska ekonomija farse (tipizacija, brzina, situacijska komika) razlikuje Novelu od Držićevih složenijih komedija.',
     args: ['1 čin i 7 prizora = visoka kondenzacija.', 'Likovi su funkcionalni tipovi.', 'Primat ima situacija, ne psihološka dubina.'],
-    scena: 'Središnji komični obrat oko „vode mladosti”.',
+    scena: 'Lažni obred pomlađivanja u sedmom prizoru.',
   },
   {
     br: 'T5',
@@ -320,8 +320,8 @@ const TEZE_NOVELA = [
     br: 'T6',
     naslov: 'Mit o podmlađivanju',
     tag: 'MOTIV',
-    teza: 'Motiv „vode mladosti” istovremeno proizvodi smijeh i patos, jer aktivira univerzalni strah od starenja i gubitka.',
-    args: ['Renesansni motiv ima široku ikonografiju.', 'Stanac vjeruje jer želi vjerovati.', 'Komika i tuga egzistiraju zajedno.'],
+    teza: 'Obećanje pomlađivanja proizvodi komiku i otkriva Stančevu želju da se Mioni vrati mlad.',
+    args: ['Dživo izmišlja priču o vilama.', 'Stanac se želi vratiti Mioni mlađi.', 'Maškare izvode lažni obred pred publikom.'],
     scena: 'Stančevo prihvaćanje lažnog rituala podmlađivanja.',
   },
 ];
@@ -403,7 +403,7 @@ export function AccordionEsejTezeH11() {
     <>
       <style>{CSS_SC11}</style>
       <div className="box-int" style={{ marginBottom: 14 }}>
-        <div className="box-int-lbl">Novela od Stanca je obvezatna za 2026., Judita je korisna za usporedni argument.</div>
+        <div className="box-int-lbl">Novela od Stanca je na popisu za esej 2026./2027., Judita je korisna za usporedni argument.</div>
         <div className="box-int-txt">Prebaci tab ovisno o tome radiš li standardni esej, usporedni argument ili napredni model razrade.</div>
       </div>
 
@@ -845,7 +845,7 @@ const H11A_AUTHORPROFILEMARINDRZICH11_HTML = `        <div class="author-card">
             <div class="ac-monogram">V</div>
             <div class="ac-meta">
               <div class="ac-name">Marin Držić — „Vidra"</div>
-              <div class="ac-dates">Dubrovnik · 1508.–1567. · ★ OBVEZATNO 2026.</div>
+              <div class="ac-dates">Dubrovnik · 1508.–1567. · ★ NA POPISU ZA ESEJ 2026./2027.</div>
               <div class="ac-tags">
                 <span class="hchip re" style="font-size:8px">★ obvezatno</span>
                 <span class="hchip go" style="font-size:8px">komedija · farsa</span>
@@ -855,13 +855,13 @@ const H11A_AUTHORPROFILEMARINDRZICH11_HTML = `        <div class="author-card">
           <div class="ac-body">
             <p>Marin Držić smatra se <strong>najvećim hrvatskim dramaturgom i komediografom</strong>. Živio je burnim životom — student u Sieni, organist u Dubrovniku, putovao po Europi. Pisao je za dubrovačke pokladne svečanosti. Znan je i po tajnoj <b>Kosmografskoj poslanici</b> (1566.) — pismo Cosimu de' Medici u kojem traži vojnu pomoć za prevrat u Dubrovniku.</p>
             <div class="ac-works">
-              <div class="ac-works-lbl">Ključna djela — ★ Novela od Stanca obvezatna 2026.</div>
+              <div class="ac-works-lbl">Ključna djela — ★ Novela od Stanca na popisu za esej 2026./2027.</div>
               <div class="ac-work-item">
                 <div class="ac-badge">🎭</div>
                 <div>
                   <div class="ac-work-title">Novela od Stanca ★</div>
-                  <div class="ac-work-meta">Praizvedena 1550. · 1 čin · 7 prizora · dvostruko rim. dvanaesterci</div>
-                  <div class="ac-work-desc"><strong>Farsa i pokladna igra</strong>. Radnja: dubrovački mladići nasamare starog seljaka Stanca iz Trebinja — obmanjuju ga da je podmladio i napojen „vodom mladosti". Ključne opreke: <em>mlado vs. staro, vlastela vs. seljak, grad vs. selo, pamet vs. naivnost</em>. Stanac = tip „glupog seljaka" iz kazalj. tradicije. Sva zbivanja direktna slika dubrovačke svakodnevice i društvenih odnosa u pokladno doba.</div>
+                  <div class="ac-work-meta">Tiskana 1551. · 1 čin · 7 prizora · dvostruko rim. dvanaesterci</div>
+                  <div class="ac-work-desc"><strong>Farsa i pokladna igra.</strong> Dživo uvjerava Stanca s rijeke Pive da ga vile mogu pomladiti. Prerušene maškare izvode lažni obred. Ključne su opreke mladosti i starosti, grada i sela te znanja publike i Stančeva vjerovanja.</div>
                 </div>
               </div>
               <div class="ac-work-item">
@@ -949,9 +949,9 @@ const H11A_NCVVO_AUTH_BOX_HTML = `        <div class="auth-box">
           <div class="auth-ico">📋</div>
           <div class="auth-body">
             <div class="auth-ttl">Što ispit traži od H11</div>
-            <div class="auth-txt">NCVVO provjerava: <strong>Marin Držić (Novela od Stanca)</strong> kao obvezatno djelo 2025./2026. Uz njega mogu se pojaviti pitanja o Marku Maruliću (<em>Judita</em>), Petru Hektoroviću (<em>Ribanje</em>), Petru Zoraniću (<em>Planine</em>) i petrarkistima (Menčetić, Džore Držić). Za esej: Novela od Stanca je ključan tekst — farsa, pokladna igra, kritika.</div>
+            <div class="auth-txt"><strong>Novela od Stanca</strong> na popisu je djela za školski esej 2026./2027. U pripremi poveži ulomak s radnjom, pokladnim okvirom, oprekom mladosti i starosti te dramskom ironijom.</div>
             <div class="auth-links">
-              <a href="https://www.ncvvo.hr" target="_blank" rel="noopener" class="auth-link">ncvvo.hr</a>
+              <a href="https://www.ncvvo.hr/wp-content/uploads/2026/09/HRV-2027.pdf#page=22" target="_blank" rel="noopener" class="auth-link">Ispitni katalog, str. 22</a>
               <a href="/skripte/hrv" class="auth-link">D11 · Novela od Stanca →</a>
             </div>
           </div>

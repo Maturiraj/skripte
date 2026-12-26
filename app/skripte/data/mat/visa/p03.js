@@ -685,7 +685,7 @@ const _bodyHTML = `<div class="shell">
   <div class="sb-lbl">// Kalkulus</div>
   <button class="sb-item" onclick="navigateChapter('p16')" style="background:transparent;border:none;cursor:pointer;text-align:left;width:100%"><span class="sb-dot"></span>16 · Granice</button>
   <button class="sb-item" onclick="navigateChapter('p17')" style="background:transparent;border:none;cursor:pointer;text-align:left;width:100%"><span class="sb-dot"></span>17 · Derivacije</button>
-  <button class="sb-item" onclick="navigateChapter('p18')" style="background:transparent;border:none;cursor:pointer;text-align:left;width:100%"><span class="sb-dot"></span>18 · Integrali</button>
+  <button class="sb-item" onclick="navigateChapter('p18')" style="background:transparent;border:none;cursor:pointer;text-align:left;width:100%"><span class="sb-dot"></span>18 · Integrali (dodatno)</button>
   <button class="sb-item" onclick="navigateChapter('p19')" style="background:transparent;border:none;cursor:pointer;text-align:left;width:100%"><span class="sb-dot"></span>19 · Složeni maturalni zadaci</button>
   <button class="sb-item" onclick="navigateChapter('p20')" style="background:transparent;border:none;cursor:pointer;text-align:left;width:100%"><span class="sb-dot"></span>20 · Završna sistematizacija</button>
   <div class="sb-lbl">// Bonus</div>
@@ -1388,31 +1388,31 @@ const _bodyHTML = `<div class="shell">
 
   <!-- NCVVO BLOK -->
   <div class="ncvvo-real">
-    <div class="ncvvo-real-hd">📊 stvarni NCVVO zadaci — gdje učenici gube bodove</div>
+    <div class="ncvvo-real-hd">📊 Provjeri postupak i otkrij pogrešku</div>
     <div class="ncvvo-real-body">
       <div class="ncvvo-real-item">
-        <div class="ncvvo-real-meta"><span class="ncvvo-real-year">A razina · tipično</span>Uvjet definiranosti · ~55% netočnih<span class="ncvvo-live-stat neutral" id="nlive-uvjet">uvjet</span></div>
+        <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Vježba</span>Uvjet definiranosti<span class="ncvvo-live-stat neutral" id="nlive-uvjet">uvjet</span></div>
         <div class="ncvvo-real-q">Nađi domenu: f(x) = √(2x−1) / (x²−x−6)</div>
         <div class="ncvvo-real-stat">Najčešća greška: <strong>zaborave uvjet iz nazivnika ili pogrešno postave presjek</strong></div>
         <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
         <div class="ncvvo-real-ans">Uvjet 1 (√): 2x−1 ≥ 0 → x ≥ 1/2<br>Uvjet 2 (nazivnik): x²−x−6=(x−3)(x+2)≠0 → x≠3 i x≠−2<br>Presjek: x ≥ <span class="frac"><span class="num">1</span><span class="den">2</span></span> i x ≠ 3 → <strong>D = ⟨<span class="frac"><span class="num">1</span><span class="den">2</span></span>, 3) ∪ (3, +∞)</strong></div>
       </div>
       <div class="ncvvo-real-item">
-        <div class="ncvvo-real-meta"><span class="ncvvo-real-year">A razina · tipično</span>Horner · ~40% netočnih<span class="ncvvo-live-stat neutral" id="nlive-horn">horner</span></div>
+        <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Vježba</span>Horner<span class="ncvvo-live-stat neutral" id="nlive-horn">horner</span></div>
         <div class="ncvvo-real-q">P(x) = 2x³ − 3x² − 11x + 6. Faktoriziraj potpuno.</div>
         <div class="ncvvo-real-stat">Najčešća greška: <strong>ne traže prvu nultočku metodično — gube previše vremena</strong></div>
         <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
         <div class="ncvvo-real-ans">Pokušaj x=1: P(1)=2−3−11+6=−6≠0. x=−1: P(−1)=−2−3+11+6=12≠0. x=3: P(3)=54−27−33+6=0 ✓<br>Horner za x=3: 2|−3|−11|6 → 2|3|−2|0 → kvocijent: 2x²+3x−2=(2x−1)(x+2)<br><strong>P(x) = (x−3)(2x−1)(x+2)</strong></div>
       </div>
       <div class="ncvvo-real-item">
-        <div class="ncvvo-real-meta"><span class="ncvvo-real-year">A razina · tipično</span>Skraćivanje · ~50% netočnih<span class="ncvvo-live-stat neutral" id="nlive-skrac">skraćivanje</span></div>
+        <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Vježba</span>Skraćivanje<span class="ncvvo-live-stat neutral" id="nlive-skrac">skraćivanje</span></div>
         <div class="ncvvo-real-q">Pojednostavni: (x²+x−6) / (x²−4)</div>
         <div class="ncvvo-real-stat">Najčešća greška: <strong>izostavljaju uvjet definiranosti nakon skraćivanja</strong></div>
         <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
         <div class="ncvvo-real-ans">Brojevnik: x²+x−6=(x+3)(x−2). Nazivnik: x²−4=(x−2)(x+2)<br>Skraćujemo (x−2) → (x+3)/(x+2)<br><strong>Rezultat: (x+3)/(x+2), za x ≠ 2 i x ≠ −2</strong></div>
       </div>
       <div class="ncvvo-real-item">
-        <div class="ncvvo-real-meta"><span class="ncvvo-real-year">A razina · tipično</span>Domena iracionalnog · ~45% netočnih<span class="ncvvo-live-stat neutral" id="nlive-dom">domena</span></div>
+        <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Vježba</span>Domena iracionalnog<span class="ncvvo-live-stat neutral" id="nlive-dom">domena</span></div>
         <div class="ncvvo-real-q">Nađi domenu: f(x) = √(x+2) + 1/(x−3)</div>
         <div class="ncvvo-real-stat">Najčešća greška: <strong>ne uočavaju oba uvjeta ili pogrešno pišu presjek</strong></div>
         <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
@@ -1488,7 +1488,7 @@ const _bodyHTML = `<div class="shell">
         <div class="em-icon">📖</div><div class="em-name">Standardni</div><div class="em-desc">s objašnjenjima · bez pritiska</div>
       </div>
       <div class="exam-mode-opt" onclick="setExamMode('timed',this)">
-        <div class="em-icon">⏱</div><div class="em-name">Ispitni</div><div class="em-desc">90 sek po pitanju · kao NCVVO</div>
+        <div class="em-icon">⏱</div><div class="em-name">Ispitni</div><div class="em-desc">Vježba s ograničenjem od 90 s po pitanju</div>
       </div>
       <div class="exam-mode-opt" onclick="setExamMode('blitz',this)">
         <div class="em-icon">⚡</div><div class="em-name">Blitz</div><div class="em-desc">30 sek po pitanju · maksimalni pritisak</div>
@@ -1529,7 +1529,7 @@ const _bodyHTML = `<div class="shell">
     <div>
       <div class="cta-e">discere archive</div>
       <div class="cta-t">Vježbaj sa stvarnim zadacima mature</div>
-      <div class="cta-s">Svi NCVVO zadaci 2010.–2026. uz detaljna objašnjenja.</div>
+      <div class="cta-s">Odaberi dostupan rok i provjeri što možeš riješiti samostalno.</div>
     </div>
     <a href="https://maturiraj.hr" class="cta-btn">Otvori Discere →</a>
   </div>

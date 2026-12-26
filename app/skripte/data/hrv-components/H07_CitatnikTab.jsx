@@ -208,7 +208,7 @@ const CITATI = [
   { id:"h07c32", cat:"kontekst", diff:"advanced", tez:[3],   mustKnow:false,
     author:"Albert Camus", work:"Pobunjeni čovjek (1951.)",
     txt:`„Ivan Karamazov i Raskoljnikov — dva lica iste pobune. Ali Dostojevski zna da pobuna bez ljubavi postaje destrukcija."`,
-    useHtml:`Camus <em>povezuje Dostojevskog s egzistencijalizmom 20. st</em>. <b>Stranac</b> (Camus, obvezatno 2026 za maturu) ima slične teme. Za Tezu 3 i 7 — Dostojevski kao proročanski pisac. Napredno za esejsku širinu.` },
+    useHtml:`Camus <em>povezuje Dostojevskog s egzistencijalizmom 20. st</em>. <b>Stranac</b> (Camus, obvezatno 2027 za maturu) ima slične teme. Za Tezu 3 i 7 — Dostojevski kao proročanski pisac. Napredno za esejsku širinu.` },
 ];
 
 /* ── helpers ── */

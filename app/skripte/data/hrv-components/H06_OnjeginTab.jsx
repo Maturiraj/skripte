@@ -603,7 +603,7 @@ export default function H06OnjeginTab({ onPrev, onNext }) {
             <b>Gogolj</b> (Mrtve duše — 1842.), <b>Ljermontov</b> (Heroj našeg
             vremena — 1840., Pečorin = drugi Onjegin), <b>Dostojevski</b>
             (Raskoljnikov kao duhovni nasljednik Onjegina —{' '}
-            <em>obvezatno čitanje 2026!</em>), <b>Tolstoj</b> (Ana Karenjina —
+            <em>obvezatno čitanje 2027!</em>), <b>Tolstoj</b> (Ana Karenjina —
             kompozicija paralelnih linija naslijeđena je od Puškina), <b>Turgenjev</b>
             (svi „suvišni ljudi"). Bez Onjegina ne postoji ruska književnost 19. st.
           </div>
@@ -634,12 +634,12 @@ export default function H06OnjeginTab({ onPrev, onNext }) {
               color:'var(--bronze-l)',letterSpacing:'.5px',marginBottom:8,
               textTransform:'uppercase'
             }}>
-              Zašto je ovo bitno za maturu 2026
+              Zašto je ovo bitno za maturu 2027
             </div>
             <div style={{fontFamily:'var(--serif)',fontSize:13.5,color:'var(--t2)',lineHeight:1.7}}>
               <strong>Puškinov Onjegin je genetski predak Dostojevskog Raskoljnikova</strong>
               {' '}— a <em>Zločin i kazna</em> je{' '}
-              <b>obvezatno ispitno čitanje 2026</b>. U eseju o Dostojevskom možeš
+              <b>obvezatno ispitno čitanje 2027</b>. U eseju o Dostojevskom možeš
               citirati Onjegina kao prvo izvorište „suvišnog čovjeka" u ruskoj
               književnosti.<br /><br />
               <em>Linija razvoja:</em> Werther (osjećajni individualac, H05) →{' '}

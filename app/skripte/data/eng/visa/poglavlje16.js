@@ -1,12 +1,12 @@
 // Maturiraj.hr — Engleski viša razina
-// Poglavlje 16: Članak iRecenzija
+// Poglavlje 16: Članak i recenzija
 // Auto-generirano — ne editirati ručno
 
 export const meta = {
   id: 16,
   slug: "poglavlje16",
-  title: "\u010clanak iRecenzija",
-  subtitle: "Cjeline 2 i 3 \u00b7 180\u2013200 words \u00b7 engaging stil \u00b7 hook \u00b7 evaluacija \u00b7 preporuka",
+  title: "Članak i recenzija",
+  subtitle: "Dodatna vježba · hook · evaluacija · preporuka",
   blok: 4,
   blokNaziv: "Writing",
   prev: 15,
@@ -285,6 +285,9 @@ a{color:inherit;text-decoration:none}
 .paywall-cta:hover{transform:translateY(-1px);box-shadow:0 4px 18px rgba(201,162,39,0.4)}
 .paywall-note{text-align:center;font-family:var(--mono);font-size:10px;color:var(--t3);margin-top:10px}
 .paywall-note strong{color:#4CAF7D}
+
+/* Uski zasloni: kartice i tablice klize unutar sebe, stranica se ne širi. */
+@media(max-width:640px){.tabs-wrap{max-width:100%;overflow-x:auto}.layer table{display:block;max-width:100%;overflow-x:auto}.layer>div{max-width:100%;overflow-x:auto}}
 </style>
 </head>
 <body>
@@ -298,31 +301,31 @@ a{color:inherit;text-decoration:none}
     <span>←</span> Sva poglavlja
   </div>
   <div class="sb-label">// Blok 1 — Start + Ispit</div>
-  <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(1)" style="cursor:pointer"><span class="sb-dot"></span> 01 · Kako izgleda Engleski A</div>
+  <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(1)" style="cursor:pointer"><span class="sb-dot"></span> 01 · Engleski na državnoj maturi</div>
   <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(2)" style="cursor:pointer"><span class="sb-dot"></span> 02 · Kako koristiti skriptu</div>
   <div class="sb-label">// Blok 2 — Grammar Core</div>
   <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(3)" style="cursor:pointer"><span class="sb-dot"></span> 03 · Vremena koja se miješaju</div>
   <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(4)" style="cursor:pointer"><span class="sb-dot"></span> 04 · Perfect vremena</div>
   <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(5)" style="cursor:pointer"><span class="sb-dot"></span> 05 · Conditionals</div>
-  <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(6)" style="cursor:pointer"><span class="sb-dot"></span> 06 · Passive, Reported Speech</div>
-  <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(7)" style="cursor:pointer"><span class="sb-dot"></span> 07 · Modals, Articles, Quantifiers</div>
-  <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(8)" style="cursor:pointer"><span class="sb-dot"></span> 08 · Prepositions i Linkers</div>
+  <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(6)" style="cursor:pointer"><span class="sb-dot"></span> 06 · Passive i Reported Speech</div>
+  <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(7)" style="cursor:pointer"><span class="sb-dot"></span> 07 · Modali, članovi, kvantifikatori</div>
+  <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(8)" style="cursor:pointer"><span class="sb-dot"></span> 08 · Prijedlozi, linkeri, relative clauses</div>
   <div class="sb-label">// Blok 3 — Use of English</div>
-  <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(9)" style="cursor:pointer"><span class="sb-dot"></span> 09 · Što zadatak testira</div>
-  <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(10)" style="cursor:pointer"><span class="sb-dot"></span> 10 · Gap fill i MCQ</div>
-  <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(11)" style="cursor:pointer"><span class="sb-dot"></span> 11 · Word formation</div>
-  <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(12)" style="cursor:pointer"><span class="sb-dot"></span> 12 · Najčešće zamke</div>
+  <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(9)" style="cursor:pointer"><span class="sb-dot"></span> 09 · Word formation</div>
+  <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(10)" style="cursor:pointer"><span class="sb-dot"></span> 10 · Dopunjavanje ponuđenim riječima</div>
+  <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(11)" style="cursor:pointer"><span class="sb-dot"></span> 11 · Key word transformation</div>
+  <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(12)" style="cursor:pointer"><span class="sb-dot"></span> 12 · Multiple choice cloze</div>
   <div class="sb-label">// Blok 4 — Writing</div>
-  <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(13)" style="cursor:pointer"><span class="sb-dot"></span> 13 · Dobar maturalni esej</div>
-  <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(14)" style="cursor:pointer"><span class="sb-dot"></span> 14 · Struktura eseja</div>
-  <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(15)" style="cursor:pointer"><span class="sb-dot"></span> 15 · Linking words i vocabulary</div>
-  <div class="sb-item active" onclick="closeMobDrawer();navigateChapter(16)" style="cursor:pointer"><span class="sb-dot"></span> 16 · Greške + model essay</div>
+  <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(13)" style="cursor:pointer"><span class="sb-dot"></span> 13 · Esej — argumentacija</div>
+  <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(14)" style="cursor:pointer"><span class="sb-dot"></span> 14 · Esej — bodovanje i greške</div>
+  <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(15)" style="cursor:pointer"><span class="sb-dot"></span> 15 · E-mail i formalno pismo</div>
+  <div class="sb-item active" onclick="closeMobDrawer();navigateChapter(16)" style="cursor:pointer"><span class="sb-dot"></span> 16 · Članak i recenzija</div>
   <div class="sb-label">// Blok 5 — Reading + Listening</div>
-  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(17)" style="cursor:pointer"><span class="sb-dot"></span> 17 · Reading strategije</div>
-  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(18)" style="cursor:pointer"><span class="sb-dot"></span> 18 · Listening strategije</div>
+  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(17)" style="cursor:pointer"><span class="sb-dot"></span> 17 · Reading i listening — strategija</div>
+  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(18)" style="cursor:pointer"><span class="sb-dot"></span> 18 · Reading — tipovi pitanja</div>
   <div class="sb-label">// Blok 6 — Vocab + Exam</div>
-  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(19)" style="cursor:pointer"><span class="sb-dot"></span> 19 · Vocabulary for Matura</div>
-  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(20)" style="cursor:pointer"><span class="sb-dot"></span> 20 · Final Exam Survival</div>
+  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(19)" style="cursor:pointer"><span class="sb-dot"></span> 19 · Vokabular i frazalni glagoli</div>
+  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(20)" style="cursor:pointer"><span class="sb-dot"></span> 20 · Završna priprema</div>
 </div>
 
 
@@ -338,32 +341,32 @@ a{color:inherit;text-decoration:none}
     <span style="font-size:10px">←</span> Sva poglavlja
   </div>
   <div class="sb-label">// Blok 1 — Start + Ispit</div>
-  <div class="sb-item done-ch" onclick="navigateChapter(1)" style="cursor:pointer"><span class="sb-dot"></span>01 · Kako izgleda Engleski A</div>
+  <div class="sb-item done-ch" onclick="navigateChapter(1)" style="cursor:pointer"><span class="sb-dot"></span>01 · Engleski na državnoj maturi</div>
   <div class="sb-item done-ch" onclick="navigateChapter(2)" style="cursor:pointer"><span class="sb-dot"></span>02 · Kako koristiti skriptu</div>
   <div class="sb-label">// Blok 2 — Grammar Core</div>
   <div class="sb-item done-ch" onclick="navigateChapter(3)" style="cursor:pointer"><span class="sb-dot"></span>03 · Vremena koja se miješaju</div>
   <div class="sb-item done-ch" onclick="navigateChapter(4)" style="cursor:pointer"><span class="sb-dot"></span>04 · Perfect vremena</div>
   <div class="sb-item done-ch" onclick="navigateChapter(5)" style="cursor:pointer"><span class="sb-dot"></span>05 · Conditionals</div>
-  <div class="sb-item done-ch" onclick="navigateChapter(6)" style="cursor:pointer"><span class="sb-dot"></span>06 · Passive, Reported Speech</div>
-  <div class="sb-item done-ch" onclick="navigateChapter(7)" style="cursor:pointer"><span class="sb-dot"></span>07 · Modals, Articles, Quantifiers</div>
-  <div class="sb-item done-ch" onclick="navigateChapter(8)" style="cursor:pointer"><span class="sb-dot"></span>08 · Prepositions i Linkers</div>
+  <div class="sb-item done-ch" onclick="navigateChapter(6)" style="cursor:pointer"><span class="sb-dot"></span>06 · Passive i Reported Speech</div>
+  <div class="sb-item done-ch" onclick="navigateChapter(7)" style="cursor:pointer"><span class="sb-dot"></span>07 · Modali, članovi, kvantifikatori</div>
+  <div class="sb-item done-ch" onclick="navigateChapter(8)" style="cursor:pointer"><span class="sb-dot"></span>08 · Prijedlozi, linkeri, relative clauses</div>
   <div class="sb-label">// Blok 3 — Use of English</div>
-  <div class="sb-item done-ch" onclick="navigateChapter(9)" style="cursor:pointer"><span class="sb-dot"></span>09 · Što zadatak testira</div>
-  <div class="sb-item done-ch" onclick="navigateChapter(10)" style="cursor:pointer"><span class="sb-dot"></span>10 · Gap fill i MCQ</div>
-  <div class="sb-item done-ch" onclick="navigateChapter(11)" style="cursor:pointer"><span class="sb-dot"></span>11 · Word formation</div>
-  <div class="sb-item done-ch" onclick="navigateChapter(12)" style="cursor:pointer"><span class="sb-dot"></span>12 · Najčešće zamke</div>
+  <div class="sb-item done-ch" onclick="navigateChapter(9)" style="cursor:pointer"><span class="sb-dot"></span>09 · Word formation</div>
+  <div class="sb-item done-ch" onclick="navigateChapter(10)" style="cursor:pointer"><span class="sb-dot"></span>10 · Dopunjavanje ponuđenim riječima</div>
+  <div class="sb-item done-ch" onclick="navigateChapter(11)" style="cursor:pointer"><span class="sb-dot"></span>11 · Key word transformation</div>
+  <div class="sb-item done-ch" onclick="navigateChapter(12)" style="cursor:pointer"><span class="sb-dot"></span>12 · Multiple choice cloze</div>
   <div class="sb-label">// Blok 4 — Writing</div>
-  <div class="sb-item done-ch" onclick="navigateChapter(13)" style="cursor:pointer"><span class="sb-dot"></span>13 · Dobar maturalni esej</div>
-  <div class="sb-item done-ch" onclick="navigateChapter(14)" style="cursor:pointer"><span class="sb-dot"></span>14 · Struktura eseja</div>
-  <div class="sb-item done-ch" onclick="navigateChapter(15)" style="cursor:pointer"><span class="sb-dot"></span>15 · Linking words i vocabulary</div>
-  <div class="sb-item active" onclick="navigateChapter(16)" style="cursor:pointer"><span class="sb-dot"></span>16 · Greške + model essay</div>
+  <div class="sb-item done-ch" onclick="navigateChapter(13)" style="cursor:pointer"><span class="sb-dot"></span>13 · Esej — argumentacija</div>
+  <div class="sb-item done-ch" onclick="navigateChapter(14)" style="cursor:pointer"><span class="sb-dot"></span>14 · Esej — bodovanje i greške</div>
+  <div class="sb-item done-ch" onclick="navigateChapter(15)" style="cursor:pointer"><span class="sb-dot"></span>15 · E-mail i formalno pismo</div>
+  <div class="sb-item active" onclick="navigateChapter(16)" style="cursor:pointer"><span class="sb-dot"></span>16 · Članak i recenzija</div>
   <div class="sb-label">// Blok 5 — Reading + Listening</div>
-  <div class="sb-item" onclick="navigateChapter(17)" style="cursor:pointer"><span class="sb-dot"></span>17 · Reading strategije</div>
-  <div class="sb-item" onclick="navigateChapter(18)" style="cursor:pointer"><span class="sb-dot"></span>18 · Listening strategije</div>
+  <div class="sb-item" onclick="navigateChapter(17)" style="cursor:pointer"><span class="sb-dot"></span>17 · Reading i listening — strategija</div>
+  <div class="sb-item" onclick="navigateChapter(18)" style="cursor:pointer"><span class="sb-dot"></span>18 · Reading — tipovi pitanja</div>
   <div class="sb-label">// Blok 6 — Vocab + Exam</div>
-  <div class="sb-item" onclick="navigateChapter(19)" style="cursor:pointer"><span class="sb-dot"></span>19 · Vocabulary for Matura</div>
-  <div class="sb-item" onclick="navigateChapter(20)" style="cursor:pointer"><span class="sb-dot"></span>20 · Final Exam Survival</div>
-<div class="sb-footer">16 / 20 · greške + model essay<br>maturiraj.hr</div>
+  <div class="sb-item" onclick="navigateChapter(19)" style="cursor:pointer"><span class="sb-dot"></span>19 · Vokabular i frazalni glagoli</div>
+  <div class="sb-item" onclick="navigateChapter(20)" style="cursor:pointer"><span class="sb-dot"></span>20 · Završna priprema</div>
+<div class="sb-footer">16 / 20 · članak i recenzija<br>maturiraj.hr</div>
 </nav>
 
 
@@ -401,7 +404,7 @@ a{color:inherit;text-decoration:none}
         <span class="hero-badge hb-level">viša razina</span>
         <span class="hero-badge hb-chapter">16 / 20</span>
       </div>
-      <p class="hero-sub">Cjeline 2 i 3 · 180–200 words · engaging stil · hook · evaluacija · preporuka</p>
+      <p class="hero-sub">Dodatna vježba · 150–200 riječi · engaging stil · hook · evaluacija · preporuka</p>
       <div class="progress-track"><div class="progress-bar" style="width:80%"></div></div>
     </div>
     <div class="tags">
@@ -412,10 +415,17 @@ a{color:inherit;text-decoration:none}
       <span class="pill pill-amber">Preporuka</span>
       <span class="pill pill-red">Razlika esej vs članak</span>
     </div>
+    <div class="callout callout-info">
+      <div class="callout-icon">ℹ️</div>
+      <div class="callout-body">
+        <div class="callout-title">Dodatna vježba, nije na ispitu</div>
+        <div class="callout-text">Prema katalogu NCVVO-a za 2026./2027. na višoj razini pišeš samo jedan zadatak: raspravljački esej od 200 do 250 riječi. Ovo poglavlje proširuje vokabular i osjećaj za registar. Ako imaš malo vremena, vrati se na P13 i P14.</div>
+      </div>
+    </div>
     <div class="sec-label">// članak vs recenzija — ključne razlike</div>
     <div class="stat-grid">
-      <div class="stat-card"><div class="stat-icon blue">članak</div><div class="stat-name">Članak (article)</div><div class="stat-desc">Pišeš za časopis, blog ili školu. <b>Naslova obavezan.</b> Ton može biti živahniji, s pitanjima i izravnim obraćanjem čitatelju</div></div>
-      <div class="stat-card"><div class="stat-icon green">recenz.</div><div class="stat-name">Recenzija (review)</div><div class="stat-desc">Ocjenjuješ film, restoran, knjigu, igru... <b>Naslova obavezan.</b> Mora sadržavati opis + evaluaciju + preporuku</div></div>
+      <div class="stat-card"><div class="stat-icon blue">članak</div><div class="stat-name">Članak (article)</div><div class="stat-desc">Pišeš za časopis, blog ili školu. <b>Naslov obavezan.</b> Ton može biti živahniji, s pitanjima i izravnim obraćanjem čitatelju</div></div>
+      <div class="stat-card"><div class="stat-icon green">recenz.</div><div class="stat-name">Recenzija (review)</div><div class="stat-desc">Ocjenjuješ film, restoran, knjigu, igru... <b>Naslov obavezan.</b> Mora sadržavati opis + evaluaciju + preporuku</div></div>
       <div class="stat-card"><div class="stat-icon gold">hook</div><div class="stat-name">Hook rečenica</div><div class="stat-desc">I članak i recenzija počinju udarnom rečenicom koja privlači pažnju — pitanje, iznenađujuća tvrdnja, ili živa slika</div></div>
       <div class="stat-card"><div class="stat-icon violet">≠ esej</div><div class="stat-name">Nije esej!</div><div class="stat-desc">Za razliku od eseja, članak/recenzija može koristiti <b>upitne rečenice</b>, <b>"you"</b>, <b>živopisan vokabular</b> i osoban ton</div></div>
     </div>
@@ -423,11 +433,11 @@ a{color:inherit;text-decoration:none}
     <div class="panic-box">
       <div class="panic-hd">🇬🇧 članak i recenzija — 5 ključnih pravila</div>
       <div class="panic-body">
-        <div class="panic-step"><div class="panic-num">1</div><div class="panic-text"><b>Naslov je obavezan.</b> Bez naslova = automatski -1 za zadatak. Naslov mora biti upečatljiv i ne smije biti ista rečenica kao uvod.</div></div>
+        <div class="panic-step"><div class="panic-num">1</div><div class="panic-text"><b>Naslov je obavezan.</b> Bez naslova tekst ne izgleda kao članak. Naslov mora biti upečatljiv i ne smije biti ista rečenica kao uvod.</div></div>
         <div class="panic-step"><div class="panic-num">2</div><div class="panic-text"><b>Počni s hook rečenicom.</b> "Have you ever wondered...?" / "Imagine..." / "Every year, millions of people..." — privlači pažnju odmah. Dosadan uvod = loš dojam.</div></div>
         <div class="panic-step"><div class="panic-num">3</div><div class="panic-text"><b>Za recenziju: uvijek opis + evaluacija + preporuka.</b> Bez evaluacije (je li dobro ili loše i zašto?) nemaš recenziju — imaš samo opis.</div></div>
-        <div class="panic-step"><div class="panic-num">4</div><div class="panic-text"><b>Smije se koristiti "you" i upitne rečenice.</b> "What makes this film so special?" / "You might be surprised to learn..." — to je stil koji ocjenjivači nagrađuju.</div></div>
-        <div class="panic-step"><div class="panic-num">5</div><div class="panic-text"><b>180–200 words uključuje naslov.</b> Naslov broji kao dio ukupnog broja. Uračunaj ga u planiranje.</div></div>
+        <div class="panic-step"><div class="panic-num">4</div><div class="panic-text"><b>Smije se koristiti "you" i upitne rečenice.</b> "What makes this film so special?" / "You might be surprised to learn..." — to je stil koji odgovara članku.</div></div>
+        <div class="panic-step"><div class="panic-num">5</div><div class="panic-text"><b>150–200 riječi uključuje naslov.</b> Naslov broji kao dio ukupnog broja. Uračunaj ga u planiranje.</div></div>
       </div>
     </div>
     <div class="sec-label">// brzi pregled</div>
@@ -449,7 +459,7 @@ a{color:inherit;text-decoration:none}
         <b>Uvod/opis:</b> O čemu je? Tko je stvorio? Kada/gdje?<br>
         <b>Evaluacija:</b> Što je dobro? Što je loše? Zašto? Ovo je srce recenzije!<br>
         <b>Preporuka:</b> Komu biste preporučili? Vrijedi li gledati/čitati/posjetiti?<br><br>
-        <span class="bad">Bez preporuke</span> = nepotpuna recenzija → gubiš bodove za sadržaj<br>
+        <span class="bad">Bez preporuke</span> = nepotpuna recenzija → čitatelj ne zna što zaključiti<br>
         <span class="note">Možeš imati i negativnu preporuku: "Unless you enjoy confusing plots, I would not recommend this film."</span>
       </div>
     </div>
@@ -480,7 +490,7 @@ a{color:inherit;text-decoration:none}
       </div>
     </div>
     <div class="nav-row">
-      <a href="poglavlje15.html" class="nav-btn">← Poglavlje 15</a>
+      <button type="button" class="nav-btn" onclick="navigateChapter(15)">← Poglavlje 15</button>
       <span class="nav-btn primary" onclick="switchTab(1)">Strategija i fraze →</span>
     </div>
   </div><!-- /l0 -->
@@ -575,10 +585,10 @@ a{color:inherit;text-decoration:none}
     <div class="callout callout-warn">
       <div class="callout-icon">⚠️</div>
       <div class="callout-body">
-        <div class="callout-title">Recenzija bez evaluacije = samo opis = loš sadržaj</div>
+        <div class="callout-title">Recenzija bez evaluacije = samo opis = nepotpun tekst</div>
         <div class="callout-text">
-          <b>Samo opis:</b> "The restaurant is located in the city centre. It serves Italian food. There are many dishes on the menu." → 2/5 za sadržaj<br>
-          <b>Evaluacija:</b> "The pasta dishes were exceptional — cooked to perfection and seasoned with remarkable precision. However, the desserts were disappointingly ordinary." → 4–5/5
+          <b>Samo opis:</b> "The restaurant is located in the city centre. It serves Italian food. There are many dishes on the menu." → samo nabraja činjenice<br>
+          <b>Evaluacija:</b> "The pasta dishes were exceptional — cooked to perfection and seasoned with remarkable precision. However, the desserts were disappointingly ordinary." → ocjenjuje i obrazlaže
         </div>
       </div>
     </div>
@@ -726,7 +736,7 @@ a{color:inherit;text-decoration:none}
             <span style="font-size:12px;color:var(--t3);font-family:var(--mono)">vrijedi svake lipe</span>
           </div>
       </div>
-      <div style="padding:8px 16px;background:var(--bg-input);border-top:1px solid var(--bd);font-family:var(--mono);font-size:11px;color:var(--t3)">10 izraza za živopisan, engažiran stil</div>
+      <div style="padding:8px 16px;background:var(--bg-input);border-top:1px solid var(--bd);font-family:var(--mono);font-size:11px;color:var(--t3)">10 izraza za živopisan, angažiran stil</div>
     </div>
 
     <div class="nav-row">
@@ -775,7 +785,7 @@ a{color:inherit;text-decoration:none}
     <div class="text-mockup">
       <div class="tm-header">
         <div class="tm-pub">School Magazine · Review Section · ~155 words</div>
-        <div class="tm-title">Konoba Stari Grad — A Hidden Gem Worth Every Kuna</div>
+        <div class="tm-title">Konoba Stari Grad — A Hidden Gem Worth Every Cent</div>
         <div class="tm-meta">
           <span>Restaurant review</span>
           <span class="tm-stars">★★★★★</span>
@@ -867,11 +877,11 @@ a{color:inherit;text-decoration:none}
     <div class="checklist" id="writingChecklist">
       <div class="cl-item" onclick="toggleCheck(this)"><div class="cl-box">✓</div><div class="cl-text"><b>Naslov</b> — postoji, upečatljiv, nije ista rečenica kao uvod</div></div>
       <div class="cl-item" onclick="toggleCheck(this)"><div class="cl-box">✓</div><div class="cl-text"><b>Hook</b> — prva rečenica privlači pažnju (pitanje, imaginacija, statistika...)</div></div>
-      <div class="cl-item" onclick="toggleCheck(this)"><div class="cl-box">✓</div><div class="cl-text"><b>180–200 words</b> uključujući naslov — prebrojano</div></div>
+      <div class="cl-item" onclick="toggleCheck(this)"><div class="cl-box">✓</div><div class="cl-text"><b>150–200 riječi</b> uključujući naslov — prebrojano</div></div>
       <div class="cl-item" onclick="toggleCheck(this)"><div class="cl-box">✓</div><div class="cl-text"><b>Za recenziju:</b> opis + evaluacija (+ i −) + preporuka — sve tri komponente</div></div>
       <div class="cl-item" onclick="toggleCheck(this)"><div class="cl-box">✓</div><div class="cl-text"><b>Za članak:</b> tema jasna, razvoj s elaboracijom, zaključak s porukom</div></div>
       <div class="cl-item" onclick="toggleCheck(this)"><div class="cl-box">✓</div><div class="cl-text"><b>Vokabular</b> — raznolik i živopisan, ne ponavljanje istih pridjeva</div></div>
-      <div class="cl-item" onclick="toggleCheck(this)"><div class="cl-box">✓</div><div class="cl-text"><b>Tonu odgovarajuće</b> — "you", upitne rečenice, osoban ton</div></div>
+      <div class="cl-item" onclick="toggleCheck(this)"><div class="cl-box">✓</div><div class="cl-text"><b>Ton odgovara tekstu</b> — "you", upitne rečenice, osoban ton</div></div>
       <div class="cl-item" onclick="toggleCheck(this)"><div class="cl-box">✓</div><div class="cl-text"><b>Jasni odlomci</b> s praznim redom između</div></div>
       <div class="cl-item" onclick="toggleCheck(this)"><div class="cl-box">✓</div><div class="cl-text"><b>Gramatička točnost</b> — provjeri subject-verb agreement, tense konzistentnost</div></div>
     </div>
@@ -922,7 +932,7 @@ a{color:inherit;text-decoration:none}
     </div>
 
     <div class="q-block" id="q5">
-      <div class="q-head"><div class="q-meta">pitanje 05 · preporuka u recenziji</div><div class="q-text">Koja je NAJBOLJА formulacija za preporuku na kraju recenzije?</div></div>
+      <div class="q-head"><div class="q-meta">pitanje 05 · preporuka u recenziji</div><div class="q-text">Koja je NAJBOLJA formulacija za preporuku na kraju recenzije?</div></div>
       <div class="q-opts">
         <div class="q-opt" onclick="answer(this,'q5','wrong')"><div class="q-letter">A</div>I think you should watch this film.</div>
         <div class="q-opt" onclick="answer(this,'q5','wrong')"><div class="q-letter">B</div>This film is recommended.</div>
@@ -938,14 +948,14 @@ a{color:inherit;text-decoration:none}
         <div style="background:var(--blue-dim);padding:10px 16px;border-bottom:1px solid var(--blue-border);font-family:var(--mono);font-size:9.5px;font-weight:700;letter-spacing:2px;color:var(--blue);text-transform:uppercase">Zadatak A — Članak</div>
         <div style="padding:14px 16px">
           <div style="font-size:13.5px;font-weight:600;color:var(--t1);font-family:var(--serif);margin-bottom:10px;line-height:1.5">Write an article for your school magazine about the importance of learning foreign languages.</div>
-          <div style="font-family:var(--mono);font-size:11px;color:var(--t3)">180–200 words · naslov · hook · osoban ton</div>
+          <div style="font-family:var(--mono);font-size:11px;color:var(--t3)">150–200 riječi · naslov · hook · osoban ton</div>
         </div>
       </div>
       <div style="background:var(--bg-card);border:2px solid var(--gold-bd);border-radius:var(--r4);overflow:hidden">
         <div style="background:var(--gold-dim);padding:10px 16px;border-bottom:1px solid var(--gold-bd);font-family:var(--mono);font-size:9.5px;font-weight:700;letter-spacing:2px;color:var(--gold);text-transform:uppercase">Zadatak B — Recenzija</div>
         <div style="padding:14px 16px">
           <div style="font-size:13.5px;font-weight:600;color:var(--t1);font-family:var(--serif);margin-bottom:10px;line-height:1.5">Write a review of a book you have read recently for an English-language website.</div>
-          <div style="font-family:var(--mono);font-size:11px;color:var(--t3)">180–200 words · opis + evaluacija + preporuka</div>
+          <div style="font-family:var(--mono);font-size:11px;color:var(--t3)">150–200 riječi · opis + evaluacija + preporuka</div>
         </div>
       </div>
     </div>
@@ -953,7 +963,7 @@ a{color:inherit;text-decoration:none}
     <div class="discere-box">
       <div class="discere-hd"><div class="discere-hd-icon">🏆</div><div class="discere-hd-text">Blok 4 — Writing završen!</div></div>
       <div class="discere-body">
-        <div class="discere-desc">Svladao si sva 4 Writing formata: <b>Esej · E-mail/Pismo · Članak · Recenzija</b>. Sljedeći je Blok 5 — Reading i Listening.</div>
+        <div class="discere-desc">Za ispit je ključan esej (P13 i P14), a e-mail, članak i recenzija su dodatna vježba. Sljedeći je Blok 5 — Reading i Listening.</div>
         <button class="discere-btn" onclick="navigateChapter(17)">Poglavlje 17 →</button>
       </div>
     </div>
@@ -1153,13 +1163,14 @@ function navigateChapter(n){
   if(window.parent && window.parent !== window){
     window.parent.postMessage({type:'maturiraj:navigateChapter',chapter:n},'*');
   }
+}
 
 function backToList(){
   if(window.parent && window.parent !== window){
     window.parent.postMessage({type:'maturiraj:backToList'},'*');
   }
 }
-}
+
 </script>
 
 <div class="paywall-modal" id="paywall-modal" onclick="if(event.target===this)closePaywall()" role="dialog" aria-modal="true" aria-labelledby="pw-h">

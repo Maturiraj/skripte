@@ -351,7 +351,7 @@ const ERROR_ITEMS = [
   {sent:'If I was you, I would apologise immediately.',correct:'If I were you, I would apologise immediately.',explain:'U Second Conditional na ispitu uvijek "were" za sve subjekte, ne "was". "If I were you" je standardna idiomatska fraza.'},
   {sent:'If I would have known about the party, I would have come.',correct:'If I had known about the party, I would have come.',explain:'Would se ne stavlja u if-klauzulu ni u Third Conditional. If-klauzula = Past Perfect (had known).'},
   {sent:'She would pass the exam if she will study more.',correct:'She would pass the exam if she studied more.',explain:'Would u glavnoj klauzuli signalizira Second Conditional → if-klauzula treba Past Simple (studied), ne will study.'},
-  {sent:'If you heat water, it will boil.',correct:'If you heat water, it boils.',explain:'Ovo je opća istina / zakon prirode → Zero Conditional (Present Simple, Present Simple). "Will boil" bi bio First Conditional — realna mogućnost, ne opća istina.'},
+  {sent:'If you will heat water to 100°C, it boils.',correct:'If you heat water to 100°C, it boils.',explain:'Opća istina → Zero Conditional: Present Simple u obje klauzule. Will ne ide u if-klauzulu.'},
   {sent:'If I would be richer, I could travel more often.',correct:'If I were richer, I could travel more often.',explain:'Second Conditional: if-klauzula treba Past Simple, ne "would be". Would se nikad ne stavlja u if-klauzulu. Uz to: "were", ne "was" (premda je ovdje "would be" veći problem).'},
 ];
 
@@ -597,31 +597,31 @@ export default function EngP05Conditionals({ onBack, onNext, onPrev, onDiscere, 
         <button className="mob-drawer-close" onClick={() => setMobDrawerOpen(false)}>✕ Zatvori</button>
         <div onClick={() => {setMobDrawerOpen(false); onBack?.()}} style={{display:'flex',alignItems:'center',gap:'8px',padding:'10px 0',fontSize:'12px',fontFamily:'var(--mono)',color:'var(--t3)',cursor:'pointer',borderBottom:'1px solid var(--bd)',marginBottom:'8px'}}><span>←</span> Sva poglavlja</div>
         <div className="sb-label">// Blok 1 — Start + Ispit</div>
-        <div className="sb-item done-ch" onClick={() => {setMobDrawerOpen(false); onNavigate?.(1)}}><span className="sb-dot"></span>01 · Kako izgleda Engleski A</div>
+        <div className="sb-item done-ch" onClick={() => {setMobDrawerOpen(false); onNavigate?.(1)}}><span className="sb-dot"></span>01 · Engleski na državnoj maturi</div>
         <div className="sb-item done-ch" onClick={() => {setMobDrawerOpen(false); onNavigate?.(2)}}><span className="sb-dot"></span>02 · Kako koristiti skriptu</div>
         <div className="sb-label">// Blok 2 — Grammar Core</div>
         <div className="sb-item done-ch" onClick={() => {setMobDrawerOpen(false); onNavigate?.(3)}}><span className="sb-dot"></span>03 · Vremena koja se miješaju</div>
         <div className="sb-item done-ch" onClick={() => {setMobDrawerOpen(false); onNavigate?.(4)}}><span className="sb-dot"></span>04 · Perfect vremena</div>
         <div className="sb-item active"><span className="sb-dot"></span>05 · Conditionals</div>
-        <div className="sb-item" onClick={() => {setMobDrawerOpen(false); onNavigate?.(6)}}><span className="sb-dot"></span>06 · Passive, Reported Speech</div>
-        <div className="sb-item" onClick={() => {setMobDrawerOpen(false); onNavigate?.(7)}}><span className="sb-dot"></span>07 · Modals, Articles, Quantifiers</div>
-        <div className="sb-item" onClick={() => {setMobDrawerOpen(false); onNavigate?.(8)}}><span className="sb-dot"></span>08 · Prepositions i Linkers</div>
+        <div className="sb-item" onClick={() => {setMobDrawerOpen(false); onNavigate?.(6)}}><span className="sb-dot"></span>06 · Passive i Reported Speech</div>
+        <div className="sb-item" onClick={() => {setMobDrawerOpen(false); onNavigate?.(7)}}><span className="sb-dot"></span>07 · Modali, članovi, kvantifikatori</div>
+        <div className="sb-item" onClick={() => {setMobDrawerOpen(false); onNavigate?.(8)}}><span className="sb-dot"></span>08 · Prijedlozi, linkeri, relative clauses</div>
         <div className="sb-label">// Blok 3 — Use of English</div>
-        <div className="sb-item" onClick={() => {setMobDrawerOpen(false); onNavigate?.(9)}}><span className="sb-dot"></span>09 · Što zadatak testira</div>
-        <div className="sb-item" onClick={() => {setMobDrawerOpen(false); onNavigate?.(10)}}><span className="sb-dot"></span>10 · Gap fill i MCQ</div>
-        <div className="sb-item" onClick={() => {setMobDrawerOpen(false); onNavigate?.(11)}}><span className="sb-dot"></span>11 · Word formation</div>
-        <div className="sb-item" onClick={() => {setMobDrawerOpen(false); onNavigate?.(12)}}><span className="sb-dot"></span>12 · Najčešće zamke</div>
+        <div className="sb-item" onClick={() => {setMobDrawerOpen(false); onNavigate?.(9)}}><span className="sb-dot"></span>09 · Word formation</div>
+        <div className="sb-item" onClick={() => {setMobDrawerOpen(false); onNavigate?.(10)}}><span className="sb-dot"></span>10 · Dopunjavanje ponuđenim riječima</div>
+        <div className="sb-item" onClick={() => {setMobDrawerOpen(false); onNavigate?.(11)}}><span className="sb-dot"></span>11 · Key word transformation</div>
+        <div className="sb-item" onClick={() => {setMobDrawerOpen(false); onNavigate?.(12)}}><span className="sb-dot"></span>12 · Multiple choice cloze</div>
         <div className="sb-label">// Blok 4 — Writing</div>
-        <div className="sb-item" onClick={() => {setMobDrawerOpen(false); onNavigate?.(13)}}><span className="sb-dot"></span>13 · Dobar maturalni esej</div>
-        <div className="sb-item" onClick={() => {setMobDrawerOpen(false); onNavigate?.(14)}}><span className="sb-dot"></span>14 · Struktura eseja</div>
-        <div className="sb-item" onClick={() => {setMobDrawerOpen(false); onNavigate?.(15)}}><span className="sb-dot"></span>15 · Linking words i vocabulary</div>
-        <div className="sb-item" onClick={() => {setMobDrawerOpen(false); onNavigate?.(16)}}><span className="sb-dot"></span>16 · Greške + model essay</div>
+        <div className="sb-item" onClick={() => {setMobDrawerOpen(false); onNavigate?.(13)}}><span className="sb-dot"></span>13 · Esej — argumentacija</div>
+        <div className="sb-item" onClick={() => {setMobDrawerOpen(false); onNavigate?.(14)}}><span className="sb-dot"></span>14 · Esej — bodovanje i greške</div>
+        <div className="sb-item" onClick={() => {setMobDrawerOpen(false); onNavigate?.(15)}}><span className="sb-dot"></span>15 · E-mail i formalno pismo</div>
+        <div className="sb-item" onClick={() => {setMobDrawerOpen(false); onNavigate?.(16)}}><span className="sb-dot"></span>16 · Članak i recenzija</div>
         <div className="sb-label">// Blok 5 — Reading + Listening</div>
-        <div className="sb-item" onClick={() => {setMobDrawerOpen(false); onNavigate?.(17)}}><span className="sb-dot"></span>17 · Reading strategije</div>
-        <div className="sb-item" onClick={() => {setMobDrawerOpen(false); onNavigate?.(18)}}><span className="sb-dot"></span>18 · Listening strategije</div>
+        <div className="sb-item" onClick={() => {setMobDrawerOpen(false); onNavigate?.(17)}}><span className="sb-dot"></span>17 · Reading i listening — strategija</div>
+        <div className="sb-item" onClick={() => {setMobDrawerOpen(false); onNavigate?.(18)}}><span className="sb-dot"></span>18 · Reading — tipovi pitanja</div>
         <div className="sb-label">// Blok 6 — Vocab + Exam</div>
-        <div className="sb-item" onClick={() => {setMobDrawerOpen(false); onNavigate?.(19)}}><span className="sb-dot"></span>19 · Vocabulary for Matura</div>
-        <div className="sb-item" onClick={() => {setMobDrawerOpen(false); onNavigate?.(20)}}><span className="sb-dot"></span>20 · Final Exam Survival</div>
+        <div className="sb-item" onClick={() => {setMobDrawerOpen(false); onNavigate?.(19)}}><span className="sb-dot"></span>19 · Vokabular i frazalni glagoli</div>
+        <div className="sb-item" onClick={() => {setMobDrawerOpen(false); onNavigate?.(20)}}><span className="sb-dot"></span>20 · Završna priprema</div>
       </div>
 
       {/* Sidebar */}
@@ -633,32 +633,32 @@ export default function EngP05Conditionals({ onBack, onNext, onPrev, onDiscere, 
         </div>
         <div onClick={() => onBack?.()} style={{display:'flex',alignItems:'center',gap:'8px',padding:'9px 18px',fontSize:'11.5px',fontFamily:'var(--mono)',color:'var(--t3)',cursor:'pointer',borderBottom:'1px solid var(--bd)',transition:'color .12s'}} onMouseOver={e=>e.currentTarget.style.color='var(--t1)'} onMouseOut={e=>e.currentTarget.style.color='var(--t3)'}><span style={{fontSize:'10px'}}>←</span> Sva poglavlja</div>
         <div className="sb-label">// Blok 1 — Start + Ispit</div>
-        <div className="sb-item done-ch" style={{cursor:'pointer'}} onClick={() => onNavigate?.(1)}><span className="sb-dot"></span>01 · Kako izgleda Engleski A</div>
+        <div className="sb-item done-ch" style={{cursor:'pointer'}} onClick={() => onNavigate?.(1)}><span className="sb-dot"></span>01 · Engleski na državnoj maturi</div>
         <div className="sb-item done-ch" style={{cursor:'pointer'}} onClick={() => onNavigate?.(2)}><span className="sb-dot"></span>02 · Kako koristiti skriptu</div>
         <div className="sb-label">// Blok 2 — Grammar Core</div>
         <div className="sb-item done-ch" style={{cursor:'pointer'}} onClick={() => onNavigate?.(3)}><span className="sb-dot"></span>03 · Vremena koja se miješaju</div>
         <div className="sb-item done-ch" style={{cursor:'pointer'}} onClick={() => onNavigate?.(4)}><span className="sb-dot"></span>04 · Perfect vremena</div>
         <div className="sb-item active"><span className="sb-dot"></span>05 · Conditionals</div>
-        <div className="sb-item" style={{cursor:'pointer'}} onClick={() => onNavigate?.(6)}><span className="sb-dot"></span>06 · Passive, Reported Speech</div>
-        <div className="sb-item" style={{cursor:'pointer'}} onClick={() => onNavigate?.(7)}><span className="sb-dot"></span>07 · Modals, Articles, Quantifiers</div>
-        <div className="sb-item" style={{cursor:'pointer'}} onClick={() => onNavigate?.(8)}><span className="sb-dot"></span>08 · Prepositions i Linkers</div>
+        <div className="sb-item" style={{cursor:'pointer'}} onClick={() => onNavigate?.(6)}><span className="sb-dot"></span>06 · Passive i Reported Speech</div>
+        <div className="sb-item" style={{cursor:'pointer'}} onClick={() => onNavigate?.(7)}><span className="sb-dot"></span>07 · Modali, članovi, kvantifikatori</div>
+        <div className="sb-item" style={{cursor:'pointer'}} onClick={() => onNavigate?.(8)}><span className="sb-dot"></span>08 · Prijedlozi, linkeri, relative clauses</div>
         <div className="sb-label">// Blok 3 — Use of English</div>
-        <div className="sb-item" style={{cursor:'pointer'}} onClick={() => onNavigate?.(9)}><span className="sb-dot"></span>09 · Što zadatak testira</div>
-        <div className="sb-item" style={{cursor:'pointer'}} onClick={() => onNavigate?.(10)}><span className="sb-dot"></span>10 · Gap fill i MCQ</div>
-        <div className="sb-item" style={{cursor:'pointer'}} onClick={() => onNavigate?.(11)}><span className="sb-dot"></span>11 · Word formation</div>
-        <div className="sb-item" style={{cursor:'pointer'}} onClick={() => onNavigate?.(12)}><span className="sb-dot"></span>12 · Najčešće zamke</div>
+        <div className="sb-item" style={{cursor:'pointer'}} onClick={() => onNavigate?.(9)}><span className="sb-dot"></span>09 · Word formation</div>
+        <div className="sb-item" style={{cursor:'pointer'}} onClick={() => onNavigate?.(10)}><span className="sb-dot"></span>10 · Dopunjavanje ponuđenim riječima</div>
+        <div className="sb-item" style={{cursor:'pointer'}} onClick={() => onNavigate?.(11)}><span className="sb-dot"></span>11 · Key word transformation</div>
+        <div className="sb-item" style={{cursor:'pointer'}} onClick={() => onNavigate?.(12)}><span className="sb-dot"></span>12 · Multiple choice cloze</div>
         <div className="sb-label">// Blok 4 — Writing</div>
-        <div className="sb-item" style={{cursor:'pointer'}} onClick={() => onNavigate?.(13)}><span className="sb-dot"></span>13 · Dobar maturalni esej</div>
-        <div className="sb-item" style={{cursor:'pointer'}} onClick={() => onNavigate?.(14)}><span className="sb-dot"></span>14 · Struktura eseja</div>
-        <div className="sb-item" style={{cursor:'pointer'}} onClick={() => onNavigate?.(15)}><span className="sb-dot"></span>15 · Linking words i vocabulary</div>
-        <div className="sb-item" style={{cursor:'pointer'}} onClick={() => onNavigate?.(16)}><span className="sb-dot"></span>16 · Greške + model essay</div>
+        <div className="sb-item" style={{cursor:'pointer'}} onClick={() => onNavigate?.(13)}><span className="sb-dot"></span>13 · Esej — argumentacija</div>
+        <div className="sb-item" style={{cursor:'pointer'}} onClick={() => onNavigate?.(14)}><span className="sb-dot"></span>14 · Esej — bodovanje i greške</div>
+        <div className="sb-item" style={{cursor:'pointer'}} onClick={() => onNavigate?.(15)}><span className="sb-dot"></span>15 · E-mail i formalno pismo</div>
+        <div className="sb-item" style={{cursor:'pointer'}} onClick={() => onNavigate?.(16)}><span className="sb-dot"></span>16 · Članak i recenzija</div>
         <div className="sb-label">// Blok 5 — Reading + Listening</div>
-        <div className="sb-item" style={{cursor:'pointer'}} onClick={() => onNavigate?.(17)}><span className="sb-dot"></span>17 · Reading strategije</div>
-        <div className="sb-item" style={{cursor:'pointer'}} onClick={() => onNavigate?.(18)}><span className="sb-dot"></span>18 · Listening strategije</div>
+        <div className="sb-item" style={{cursor:'pointer'}} onClick={() => onNavigate?.(17)}><span className="sb-dot"></span>17 · Reading i listening — strategija</div>
+        <div className="sb-item" style={{cursor:'pointer'}} onClick={() => onNavigate?.(18)}><span className="sb-dot"></span>18 · Reading — tipovi pitanja</div>
         <div className="sb-label">// Blok 6 — Vocab + Exam</div>
-        <div className="sb-item" style={{cursor:'pointer'}} onClick={() => onNavigate?.(19)}><span className="sb-dot"></span>19 · Vocabulary for Matura</div>
-        <div className="sb-item" style={{cursor:'pointer'}} onClick={() => onNavigate?.(20)}><span className="sb-dot"></span>20 · Final Exam Survival</div>
-        <div className="sb-footer">05 / 20 · grammar core<br/>maturiraj.hr</div>
+        <div className="sb-item" style={{cursor:'pointer'}} onClick={() => onNavigate?.(19)}><span className="sb-dot"></span>19 · Vokabular i frazalni glagoli</div>
+        <div className="sb-item" style={{cursor:'pointer'}} onClick={() => onNavigate?.(20)}><span className="sb-dot"></span>20 · Završna priprema</div>
+        <div className="sb-footer">05 / 20 · conditionals<br/>maturiraj.hr</div>
       </nav>
       
       {/* Back to top */}
@@ -831,7 +831,7 @@ export default function EngP05Conditionals({ onBack, onNext, onPrev, onDiscere, 
                 <tr><td className="type-cell first">First</td><td><code>if + Present Simple</code></td><td><code>will + infinitiv</code></td><td className="meaning">Realna mogućnost u budućnosti</td></tr>
                 <tr><td className="type-cell second">Second</td><td><code>if + Past Simple</code></td><td><code>would + infinitiv</code></td><td className="meaning">Hipotetično, nerealno SADA</td></tr>
                 <tr><td className="type-cell third">Third</td><td><code>if + Past Perfect</code></td><td><code>would have + 3. st.</code></td><td className="meaning">Nerealno u PROŠLOSTI, žaljenje</td></tr>
-                <tr><td className="type-cell mixed">Mixed</td><td><code>if + Past Perfect</code></td><td><code>would + infinitiv</code></td><td className="meaning">Prošla uzrok → sadašnja posljedica</td></tr>
+                <tr><td className="type-cell mixed">Mixed</td><td><code>if + Past Perfect</code></td><td><code>would + infinitiv</code></td><td className="meaning">Prošli uzrok → sadašnja posljedica</td></tr>
               </tbody>
             </table>
 
@@ -1021,7 +1021,7 @@ export default function EngP05Conditionals({ onBack, onNext, onPrev, onDiscere, 
               <div className="cond-head">
                 <div className="cond-type mixed">MIXED A</div>
                 <div className="cond-head-text">
-                  <div className="cond-title">Tip A: prošla uzrok → sadašnja posljedica</div>
+                  <div className="cond-title">Tip A: prošli uzrok → sadašnja posljedica</div>
                   <div className="cond-sub">if + Past Perfect (3rd) → would + inf (2nd)</div>
                 </div>
               </div>
@@ -1103,7 +1103,7 @@ export default function EngP05Conditionals({ onBack, onNext, onPrev, onDiscere, 
                 <div style={{fontFamily:'var(--mono)',fontSize:11,color:'var(--t3)',marginBottom:6}}>DA →</div>
                 <div style={{background:'var(--blue-dim)',border:'1px solid var(--blue-border)',borderRadius:'var(--r3)',padding:'11px 14px',color:'var(--blue)',fontSize:13,fontWeight:600}}>→ <b>Zero Conditional</b>: if + Present Simple, Present Simple</div>
               </div>
-              <div style={{background:'var(--violet-dim)',border:'1px solid var(--violet-border)',borderRadius:'var(--r3)',padding:'11px 14px',color:'var(--violet)',fontSize:13,fontWeight:600,marginTop:4}}>⚡ Prošla uzrok + sadašnja posljedica (ili obratno)? → <b>Mixed Conditional</b></div>
+              <div style={{background:'var(--violet-dim)',border:'1px solid var(--violet-border)',borderRadius:'var(--r3)',padding:'11px 14px',color:'var(--violet)',fontSize:13,fontWeight:600,marginTop:4}}>⚡ Prošli uzrok + sadašnja posljedica (ili obratno)? → <b>Mixed Conditional</b></div>
             </div>
 
             <div className="discere-box">

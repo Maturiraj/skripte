@@ -16,6 +16,8 @@ import { SHARED_LIT_CSS } from './shared-lit-styles';
 
 import H05ReactLayers from './H05_Components';
 
+import { lektiraHtml, katalogUrl, prviIspit } from './hrvKatalog';
+
 const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
 <!-- Scroll progress bar (v2 upgrade) -->
 <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
@@ -142,32 +144,9 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
   <a class="sb-item" data-code="h27" href="/skripte/hrv/h27"><span class="sb-dot"></span>H27 · Školski esej</a>
   <a class="sb-item" data-code="h28" href="/skripte/hrv/h28"><span class="sb-dot"></span>H28 · Sažetak</a>
 
-  <!-- == DODATNO — obvezatna djela (deep-dive za esej 2026 + čitanje) == -->
-  <div class="sb-era sb-era-d">// Dodatno · obvezatna djela</div>
-  <div class="sb-d-meta">Deep-dive za esej (30 bod) + čitanje (20 bod)</div>
-
-  <a class="sb-item sb-d" data-code="d01" href="/skripte/hrv"><span class="sb-dot"></span>D01 · Sofoklo · Antigona</a>
-  <a class="sb-item sb-d" data-code="d02" data-star="2026" href="/skripte/hrv"><span class="sb-dot"></span>D02 · Petrarca · izbor</a>
-  <a class="sb-item sb-d" data-code="d03" href="/skripte/hrv"><span class="sb-dot"></span>D03 · Shakespeare · Hamlet</a>
-  <a class="sb-item sb-d" data-code="d04" data-star="2026" href="/skripte/hrv"><span class="sb-dot"></span>D04 · Calderón · Život je san</a>
-  <a class="sb-item sb-d" data-code="d05" href="/skripte/hrv"><span class="sb-dot"></span>D05 · Moliere · Škrtac</a>
-  <a class="sb-item sb-d" data-code="d06" data-star="2026" href="/skripte/hrv"><span class="sb-dot"></span>D06 · Goethe · Werther</a>
-  <a class="sb-item sb-d" data-code="d07" href="/skripte/hrv"><span class="sb-dot"></span>D07 · Dostojevski · Zločin i kazna</a>
-  <a class="sb-item sb-d" data-code="d08" href="/skripte/hrv"><span class="sb-dot"></span>D08 · Kafka · Preobražaj</a>
-  <a class="sb-item sb-d" data-code="d09" href="/skripte/hrv"><span class="sb-dot"></span>D09 · Camus · Stranac</a>
-  <a class="sb-item sb-d" data-code="d10" href="/skripte/hrv"><span class="sb-dot"></span>D10 · Baudelaire · Cvjetovi zla</a>
-  <a class="sb-item sb-d" data-code="d11" href="/skripte/hrv"><span class="sb-dot"></span>D11 · Držić · Novela od Stanca</a>
-  <a class="sb-item sb-d" data-code="d12" href="/skripte/hrv"><span class="sb-dot"></span>D12 · Marulić · Judita</a>
-  <a class="sb-item sb-d" data-code="d13" href="/skripte/hrv"><span class="sb-dot"></span>D13 · Gundulić · Dubravka</a>
-  <a class="sb-item sb-d" data-code="d14" href="/skripte/hrv"><span class="sb-dot"></span>D14 · Mažuranić · Smail-aga</a>
-  <a class="sb-item sb-d" data-code="d15" href="/skripte/hrv"><span class="sb-dot"></span>D15 · Šenoa · Prijan Lovro</a>
-  <a class="sb-item sb-d" data-code="d16" data-star="2026" href="/skripte/hrv"><span class="sb-dot"></span>D16 · Novak · Posljednji Stipančići</a>
-  <a class="sb-item sb-d" data-code="d17" href="/skripte/hrv"><span class="sb-dot"></span>D17 · Kranjčević · poezija</a>
-  <a class="sb-item sb-d" data-code="d18" href="/skripte/hrv"><span class="sb-dot"></span>D18 · Matoš · izbor</a>
-  <a class="sb-item sb-d" data-code="d19" href="/skripte/hrv"><span class="sb-dot"></span>D19 · Nazor · poezija</a>
-  <a class="sb-item sb-d" data-code="d20" href="/skripte/hrv"><span class="sb-dot"></span>D20 · Šimić · poezija</a>
-  <a class="sb-item sb-d" data-code="d21" data-star="2026" href="/skripte/hrv"><span class="sb-dot"></span>D21 · Krleža · Glembajevi</a>
-  <a class="sb-item sb-d" data-code="d22" data-star="2026" href="/skripte/hrv"><span class="sb-dot"></span>D22 · Marinković · Kiklop</a>
+  <div class="sb-era sb-era-d">Djela za čitanje</div>
+  <div class="sb-d-meta">★ Izbor za esej 2026./2027. · Otvori vježbu u simulatoru</div>
+  ${lektiraHtml}
 
   <div class="sb-footer" id="sb-footer">
     <span id="sb-footer-pos">05 / 28</span> · <span id="sb-footer-title">prosvjetiteljstvo</span>
@@ -200,7 +179,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
     <div class="hero-orb-a"></div><div class="hero-orb-b"></div>
     <div class="hero-chapter">H05 &nbsp;·&nbsp; Svjetska književnost &nbsp;·&nbsp; Prosvjetiteljstvo i predromantizam</div>
     <div class="hero-title">Od razuma<br><span>do osjećaja</span></div>
-    <div class="hero-sub">Od <strong>Voltaireovog Candida</strong> do <strong>Goetheovih Patnji mladog Werthera</strong>. 18. stoljeće počinje kao <em>doba razuma</em> i završava <em>pobunom osjećaja</em> — Sturm und Drang uvodi emociju, prirodu i pojedinca kao vrhunac književne vrijednosti. <b>Werther (1774.) je ispitno djelo za esej 2026.</b></div>
+    <div class="hero-sub">Od <strong>Voltaireovog Candida</strong> do <strong>Goetheovih Patnji mladog Werthera</strong>. 18. stoljeće počinje kao <em>doba razuma</em> i završava <em>pobunom osjećaja</em> — Sturm und Drang uvodi emociju, prirodu i pojedinca kao vrhunac književne vrijednosti. <b>Werther (1774.) je djelo za čitanje</b></div>
     <div class="hero-meta">
       <span class="hchip br">⏱️ 60 min</span>
       <span class="hchip go">🎯 Fokus: Werther (Goethe)</span>
@@ -258,7 +237,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
     <div class="box-int">
       <div class="box-int-lbl">💡 Prosvjetiteljstvo i predromantizam — od razuma do osjećaja</div>
       <div class="box-int-txt">
-        18. stoljeće ima <em>dvije strane medalje</em>. <strong>Prvi dio</strong> je <b>prosvjetiteljstvo</b> — razum kao mjerilo svega (Voltaire, Rousseau, Diderot, Enciklopedija). <strong>Drugi dio</strong> je <b>predromantizam</b> — reakcija protiv hladnog razuma koja postavlja osjećaj, prirodu i pojedinca u središte (Goethe, Sturm und Drang). <em>Goetheov Werther (1774.)</em> je <strong>kulminacija predromantizma i obavezno ispitno djelo za esej 2026.</strong>
+        18. stoljeće ima <em>dvije strane medalje</em>. <strong>Prvi dio</strong> je <b>prosvjetiteljstvo</b> — razum kao mjerilo svega (Voltaire, Rousseau, Diderot, Enciklopedija). <strong>Drugi dio</strong> je <b>predromantizam</b> — reakcija protiv hladnog razuma koja postavlja osjećaj, prirodu i pojedinca u središte (Goethe, Sturm und Drang). <em>Goetheov Werther (1774.)</em> je <strong>kulminacija predromantizma i djelo za čitanje</strong>
       </div>
     </div>
 
@@ -266,7 +245,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
       <div class="bw-ico">⚠️</div>
       <div class="bw-body">
         <div class="bw-title">Gdje to ulazi na maturi</div>
-        <div class="bw-txt"><strong>Goetheov <em>Werther</em></strong> je <b>ispitno djelo za esej 2026.</b> (30 bodova, 27%). Može dobiti i u čitanju književnog teksta kao ulomak. U <b>teoriji književnosti</b> (12 bodova) traže se pojmovi: racionalizam, empirizam, filozofski roman, Enciklopedija, <em>Sturm und Drang</em>, <em>predromantizam</em>, epistolarni roman, Weltschmerz, verterizam.</div>
+        <div class="bw-txt"><strong>Goetheov <em>Werther</em></strong> je <b>djelo za čitanje</b>. Može dobiti i u čitanju književnog teksta kao ulomak. U <b>teoriji književnosti</b> (12 bodova) traže se pojmovi: racionalizam, empirizam, filozofski roman, Enciklopedija, <em>Sturm und Drang</em>, <em>predromantizam</em>, epistolarni roman, Weltschmerz, verterizam.</div>
       </div>
     </div>
 
@@ -274,7 +253,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
     <div class="soft-hint">
       <div class="soft-hint-ico">💡</div>
       <div class="soft-hint-body">
-        Tema <b>Werther i Sturm und Drang</b> te pojam <b>predromantizam</b> pojavljuju se na većini matura iz hrvatskog — Werther je jedno od 6 obveznih esejskih djela 2026.
+        <b>Patnje mladoga Werthera</b> poveži s razdobljem i potkrijepi zaključak primjerom iz djela. Za esej 2026./2027. vrijedi zaseban izbor od šest autora.
       </div>
       <a href="/discere?q=werther&ctx=h05_soft_hint" class="soft-hint-link" onclick="track('upsell_click',{ctx:'soft_hint_werther',target:'discere'},'conversion')">Pogledaj u Discere ›</a>
     </div>
@@ -323,13 +302,13 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
     <!-- BODOVI NA MATURI -->
     <div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">02 · Bodovi na maturi iz Hrvatskog</div><div class="sec-line"></div></div>
 
-    <div class="prose">Ukupno <strong>110 bodova</strong>. <b>Goetheov Werther</b> je ispitno djelo za <em>školski esej (30 bodova, 27%)</em> i može doći kao ulomak u čitanju književnog teksta. Prosvjetiteljstvo i predromantizam pojavljuju se i u teoriji književnosti te čitanju neknjiževnog teksta.</div>
+    <div class="prose">Na ispitu možeš ostvariti <strong>110 bodova</strong>. Uz djelo <em>Patnje mladoga Werthera</em> uvježbaj čitanje ulomka i primjenu književnih pojmova.</div>
 
     <div class="tbl">
       <table>
         <thead><tr><th>Cjelina</th><th>Bodovi</th><th>%</th><th>Gdje ulazi ovo poglavlje</th></tr></thead>
         <tbody>
-          <tr><td><b>Školski esej</b></td><td>30</td><td>27%</td><td><strong>Werther (Goethe) — ispitno djelo 2026</strong></td></tr>
+          <tr><td><b>Školski esej</b></td><td>30</td><td>27%</td><td><a href="/skripte/hrv/h27">Godišnji izbor za esej</a></td></tr>
           <tr><td><b>Čitanje knjiž. teksta</b></td><td>20</td><td>18%</td><td>Ulomci iz Werthera, Voltaireova Candida</td></tr>
           <tr><td>Sažetak</td><td>18</td><td>16%</td><td>—</td></tr>
           <tr><td>Ustroj hrv. jezika</td><td>15</td><td>14%</td><td>—</td></tr>
@@ -370,7 +349,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
 
     <div id="h05-react-author-goethe"></div>
 
-    <div class="prose"><strong>Johann Wolfgang von Goethe (1749.–1832.)</strong> je najveći njemački pjesnik svih vremena. Razdoblje njegovog djelovanja zove se <em>„Goetheovo doba”</em>. S 24 godine piše <strong>Patnje mladog Werthera (1774.)</strong> i preko noći postaje europska književna zvijezda. Werther je <strong>obavezno ispitno djelo za esej na maturi 2026.</strong></div>
+    <div class="prose"><strong>Johann Wolfgang von Goethe (1749.–1832.)</strong> je najveći njemački pjesnik svih vremena. Razdoblje njegovog djelovanja zove se <em>„Goetheovo doba”</em>. S 24 godine piše <strong>Patnje mladog Werthera (1774.)</strong> i preko noći postaje europska književna zvijezda. Werther je <strong>djelo za čitanje</strong></div>
 
     <div class="sg">
       <div class="sc"><span class="sc-ico si-br">ŽIVOT</span><div class="sc-name">83 godine svjestranosti</div><div class="sc-desc">Rođen u Frankfurtu 1749. u bogatoj građanskoj obitelji. Studirao pravo u Leipzigu i Strasbourgu. 1772. ljeto u Wetzlaru — zaljubi se u Charlotte Buff › izvor Werthera. 1775. seli u Weimar na poziv vojvode Karla Augusta, postaje ministar. 1786.–88. putovanje u Italiju — <em>prekretnica iz Sturm und Drang u Weimarsku klasiku</em>. Druguje sa Schillerom 1794.–1805. Umire 1832.</div></div>
@@ -385,7 +364,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
       <div class="b20-lbl">📌 Goetheova najvažnija djela — sažetak</div>
       <ol class="b20-list b20-numbered">
         <li class="b20-item"><span class="b20-num">1</span><div class="b20-txt"><b>GÖTZ VON BERLICHINGEN (1773.).</b> Drama o njemačkom vitezu iz 16. st. Manifest Sturm und Drang pokreta — junak se bori protiv apsolutizma. Pisana u nehomogenom stilu, krši klasicistička pravila.</div></li>
-        <li class="b20-item"><span class="b20-num">2</span><div class="b20-txt"><b>PATNJE MLADOG WERTHERA (1774.).</b> <em>Najpoznatije rano Goetheovo djelo.</em> Epistolarni roman o tragičnoj ljubavi mladog umjetnika. Detaljno obrađeno u Tabu 1. <b>Ispitno djelo za esej 2026.</b></div></li>
+        <li class="b20-item"><span class="b20-num">2</span><div class="b20-txt"><b>PATNJE MLADOG WERTHERA (1774.).</b> <em>Najpoznatije rano Goetheovo djelo.</em> Epistolarni roman o tragičnoj ljubavi mladog umjetnika. Detaljno obrađeno u Tabu 1. <b>djelo za čitanje</b></div></li>
         <li class="b20-item"><span class="b20-num">3</span><div class="b20-txt"><b>IFIGENIJA NA TAURIDI (1787.).</b> Drama u stihovima — Weimarska klasika. Preuzeto iz Euripida. Tema: moralna čistoća Ifigenije pobjeđuje barbarske običaje. Antiteza Wertheru — klasicistička harmonija.</div></li>
         <li class="b20-item"><span class="b20-num">4</span><div class="b20-txt"><b>NAUKOVANJE WILHELMA MEISTERA (1796.).</b> <em>Bildungsroman</em> — roman o sazrijevanju. Mladi Wilhelm Meister putuje svijetom, sazrijeva kroz iskustvo. Tip romana koji postaje standard njemačke književnosti.</div></li>
         <li class="b20-item"><span class="b20-num">5</span><div class="b20-txt"><b>FAUST I/II (1808./1832.).</b> Životno djelo. Učenjak Faust, razočaran jalovošću znanja, sklapa pogodbu s Mefistom. <em>Obrađuje se u H06.</em></div></li>
@@ -470,10 +449,10 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
         <div class="auth-ttl">Usklađeno s NCVVO ispitnim katalogom</div>
         <div class="auth-txt">Sadržaj ove skripte prati službeni <strong>Ispitni katalog za državnu maturu — Hrvatski jezik</strong> koji izdaje Nacionalni centar za vanjsko vrednovanje obrazovanja.</div>
         <div class="auth-links">
-          <a href="https://www.ncvvo.hr/ispitni-katalozi-za-drzavnu-maturu-2025-2026/" target="_blank" rel="noopener noreferrer" class="auth-link" onclick="track('ext_link_click',{target:'ncvvo_katalozi'},'engagement')">
-            Svi katalozi 2025/2026 ›
+          <a href="${katalogUrl}" target="_blank" rel="noopener noreferrer" class="auth-link" onclick="track('ext_link_click',{target:'ncvvo_katalozi'},'engagement')">
+            Katalog za Hrvatski 2026./2027. ›
           </a>
-          <a href="https://www.ncvvo.hr/wp-content/uploads/2025/09/HRV-2026.pdf" target="_blank" rel="noopener noreferrer" class="auth-link" onclick="track('ext_link_click',{target:'ncvvo_hrv_pdf'},'engagement')">
+          <a href="${katalogUrl}" target="_blank" rel="noopener noreferrer" class="auth-link" onclick="track('ext_link_click',{target:'ncvvo_hrv_pdf'},'engagement')">
             Hrvatski jezik · PDF ›
           </a>
         </div>
@@ -662,7 +641,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
     <div class="box-int">
       <div class="box-int-lbl">💡 Zašto Werther zaslužuje poseban tab</div>
       <div class="box-int-txt">
-        <strong>Patnje mladog Werthera</strong> (1774.) je <strong>obavezno ispitno djelo za esej na maturi 2026.</strong> Napisan u četiri tjedna od 24-godišnjeg Goethea, epistolarni roman o tragičnoj ljubavi mladog umjetnika prema zaručenoj Lotte pokrenuo je <em>Sturm und Drang</em>, izazvao europsku „Werther groznicu” i val samoubojstava (<b>verterizam</b>). Roman je <b>antiteza prosvjetiteljskom razumu</b> — pobjedonosno postavlja osjećaj, prirodu i pojedinca iznad društvenih konvencija. Ako postoji jedno djelo koje moraš znati u dubinu iz ovog poglavlja — <strong>neka to bude ovo</strong>.
+        <strong>Patnje mladog Werthera</strong> (1774.) je <strong>djelo za čitanje</strong> Napisan u četiri tjedna od 24-godišnjeg Goethea, epistolarni roman o tragičnoj ljubavi mladog umjetnika prema zaručenoj Lotte pokrenuo je <em>Sturm und Drang</em>, izazvao europsku „Werther groznicu” i val samoubojstava (<b>verterizam</b>). Roman je <b>antiteza prosvjetiteljskom razumu</b> — pobjedonosno postavlja osjećaj, prirodu i pojedinca iznad društvenih konvencija. Ako postoji jedno djelo koje moraš znati u dubinu iz ovog poglavlja — <strong>neka to bude ovo</strong>.
       </div>
     </div>
 
@@ -875,7 +854,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
     <div class="box-int">
       <div class="box-int-lbl">💡 Kako se piše esej o Wertheru</div>
       <div class="box-int-txt">
-        <strong>Werther je ispitno djelo za esej 2026 (30 bodova, 27%).</strong> Ovdje imaš <em>5 provjerenih teza</em> koje pokrivaju gotovo sve tipove zadataka, <em>model uvoda</em> koji možeš adaptirati, i <em>5 tipičnih grešaka</em> koje gube bodove. Esej mora imati <strong>minimum 440 riječi</strong>, trodijelnu strukturu (uvod-razrada-zaključak) i jasno razrađenu središnju tvrdnju.
+        <strong>Werther je djelo za čitanje. Slijedi dodatna vježba pisanja.</strong> Ovdje imaš <em>5 provjerenih teza</em> koje pokrivaju gotovo sve tipove zadataka, <em>model uvoda</em> koji možeš adaptirati, i <em>5 tipičnih grešaka</em> koje gube bodove. Esej mora imati <strong>minimum 440 riječi</strong>, trodijelnu strukturu (uvod-razrada-zaključak) i jasno razrađenu središnju tvrdnju.
       </div>
     </div>
 
@@ -1118,7 +1097,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
     <div class="box-int">
       <div class="box-int-lbl">💡 Kviz — testiraj znanje iz cijelog poglavlja</div>
       <div class="box-int-txt">
-        Format identičan maturi — zadaci višestrukog izbora s 4 odgovora. Pokriva sve dijelove: Werther (Goethe, ispitno djelo 2026), Sturm und Drang i predromantizam, Weltschmerz i verterizam, prosvjetiteljski kontekst (Voltaire, Rousseau, Diderot, Kant, Enciklopedija). Na kraju dobivaš ocjenu + pregled promašenih pitanja.
+        Format identičan maturi — zadaci višestrukog izbora s 4 odgovora. Pokriva sve dijelove: Werther (Goethe, djelo za čitanje), Sturm und Drang i predromantizam, Weltschmerz i verterizam, prosvjetiteljski kontekst (Voltaire, Rousseau, Diderot, Kant, Enciklopedija). Na kraju dobivaš ocjenu + pregled promašenih pitanja.
       </div>
     </div>
 
@@ -1853,7 +1832,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
       <div class="cp-final-ico">🎉</div>
       <div class="cp-final-title">H05 ZAVRŠENO!</div>
       <div class="cp-final-msg">
-        Savladao si prosvjetiteljstvo i predromantizam. <strong>Werther — ispitno djelo za esej 2026 — u džepu.</strong> Spreman si za H06 — romantizam, razdoblje u kojem se osjećaj, priroda i pojedinac bore protiv hladnog razuma. Goethe <em>(Faust)</em>, Byron, Shelley, Puškin, Heine — europska književnost ulazi u svoju najemotivniju fazu.
+        Savladao si prosvjetiteljstvo i predromantizam. <strong>Werther — djelo za čitanje — u džepu.</strong> Spreman si za H06 — romantizam, razdoblje u kojem se osjećaj, priroda i pojedinac bore protiv hladnog razuma. Goethe <em>(Faust)</em>, Byron, Shelley, Puškin, Heine — europska književnost ulazi u svoju najemotivniju fazu.
       </div>
       <div class="cp-actions">
         <button class="fcb primary">H06 · Romantizam ›</button>
@@ -1867,7 +1846,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
         <div class="upsell-ico wordmark">Discere</div>
         <div class="upsell-body">
           <div class="upsell-title">Simulator mature <span class="upsell-badge standard">STANDARD</span> <span class="upsell-badge" style="color:var(--t3);border-color:var(--bdm);background:transparent;font-size:8px">9,99 €/mj · uklj. u PRO</span></div>
-          <div class="upsell-desc"><strong>Završio si H05 — sada testiraj u stvarnim uvjetima.</strong> Werther, Sturm und Drang i prosvjetiteljski pojmovi pojavljuju se u školskom eseju (<em>Werther je obavezno ispitno djelo 2026</em>), teoriji književnosti i čitanju književnog teksta. Riješi ih s timerom i automatskim ocjenjivanjem.</div>
+          <div class="upsell-desc"><strong>Završio si H05 — sada testiraj u stvarnim uvjetima.</strong> Werther, Sturm und Drang i prosvjetiteljski pojmovi pojavljuju se u školskom eseju (<em>Werther je obavezno djelo za čitanje</em>), teoriji književnosti i čitanju književnog teksta. Riješi ih s timerom i automatskim ocjenjivanjem.</div>
         </div>
         <a href="/discere?subject=hrvatski&topic=werther&ctx=h05_checkpoint" class="upsell-cta" onclick="track('upsell_click',{ctx:'checkpoint_finale',target:'discere'},'conversion')">Isprobaj ›</a>
       </div>
@@ -1923,7 +1902,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
   <!-- == MODULE FOOTER (v3.6) == -->
   <footer class="mod-foot" role="contentinfo">
     <div class="foot-line"><b>Maturiraj.hr</b> · Hrvatski · H01 Temelji civilizacije i antika</div>
-    <div class="foot-line">Autorski sadržaj · Usklađeno s <a href="https://www.ncvvo.hr/ispitni-katalozi-za-drzavnu-maturu-2025-2026/" target="_blank" rel="noopener noreferrer" onclick="track('ext_link_click',{target:'ncvvo_footer'},'engagement')">NCVVO</a> ispitnim katalogom · Ažurirano <time datetime="2026-04-18">travanj 2026.</time></div>
+    <div class="foot-line">Autorski sadržaj · Usklađeno s <a href="${katalogUrl}" target="_blank" rel="noopener noreferrer" onclick="track('ext_link_click',{target:'ncvvo_footer'},'engagement')">NCVVO</a> ispitnim katalogom · Školska godina 2026./2027.</div>
     <div class="foot-line foot-feedback">
       <span class="foot-fb-q">Imaš prijedlog ili si uočio grešku?</span>
       <button type="button" class="foot-fb-btn" onclick="openFeedbackModal()">📝 Prijavi ›</button>
@@ -2810,10 +2789,10 @@ var CURRENT_CHAPTER = {
 
 /* == COUNTDOWN — sljedeći maturalni rok ==
    Konfigurabilno: promijeni datum ovdje za različite sezone.
-   Ljetni rok 2026: 8. lipnja 2026 (približno — NCVVO objavljuje točan datum)
+   Prvi rok 2027. prema kalendaru NCVVO-a
 ============================================= */
-var MATURA_NEXT = new Date('2026-06-08T08:00:00+02:00');
-var MATURA_LABEL = 'Ljetna matura 2026';
+var MATURA_NEXT = new Date('${prviIspit}');
+var MATURA_LABEL = 'Hrvatski jezik 2027';
 
 function daysToMatura(){
   var now = new Date();
@@ -3514,7 +3493,7 @@ function initSidebar(){
   items.forEach(function(item){
     var code = item.getAttribute('data-code');
     var isCurrent = code === currentCode;
-    var isPublished = PUBLISHED_CHAPTERS[code] === true;
+    var isPublished = item.classList.contains('sb-d') || PUBLISHED_CHAPTERS[code] === true;
 
     /* Active state */
     if(isCurrent){

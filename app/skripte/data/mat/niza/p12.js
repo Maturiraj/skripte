@@ -1724,7 +1724,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
     <h1 class="ch-title"><span class="acc">Trigonometrija</span> — kutovi i funkcije</h1>
   </div>
   <div class="topbar-R">
-    <span class="pill pts">6-10 BODOVA</span>
+    <span class="pill pts">Omjeri</span>
     <span class="pill time">~55 MIN</span>
     <span class="pill prio">★★★★★</span>
   </div>
@@ -1735,7 +1735,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
     <h2 class="welcome-h">📐 Trigonometrija — jedinična kružnica i sin/cos/tan</h2>
     <button class="welcome-x" onclick="closeWelcome()" aria-label="Zatvori">✕</button>
   </div>
-  <p class="welcome-t">Trigonometrija — jedinična kružnica, kutovi u radijanima, sin, cos, tan. <strong>6–10 bodova svake mature</strong>. Pojavljuju se u fizici (valovi, titranje), geometriji (kutovi, duljine) i analizi funkcija. Dobit ćeš <strong>Jedinična Kružnica Visualizer 2.0</strong> s drag-kuta, 3-mod kalkulator (konverzija / vrijednosti / jednadžbe), 12 Challenge taskova, 9 SR primjera.</p>
+  <p class="welcome-t">U pravokutnom trokutu najprije označi hipotenuzu. Zatim prema zadanom oštrom kutu odredi nasuprotnu i priležeću katetu.</p>
 </div>
 
 <div class="restore" id="restore">
@@ -1771,7 +1771,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
     <span class="hero-prio">⭐⭐⭐⭐⭐</span>
   </div>
   <h2 class="hero-h"><span class="acc">Trigonometrija</span> — <span class="acc2">sin, cos, tan</span></h2>
-  <p class="hero-sub">Radijani, stupnjevi, jedinična kružnica, trigonometrijske funkcije, osnovne jednadžbe — <strong>6–10 bodova svake mature</strong>. Temelj za fiziku (titranje), analizu i kompleksne brojeve.</p>
+  <p class="hero-sub">Ako je nasuprotna kateta duga 3 cm, a hipotenuza 5 cm, onda je sin α = 3/5. Za račun u stupnjevima provjeri postavku DEG.</p>
   
   <div class="hero-chips">
     <span class="hero-chip"><span class="ci">📐</span> Jedinična kružnica, sin/cos/tan</span>
@@ -2266,7 +2266,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 <!-- 10: NCVVO -->
 <div class="sec-head">
   <span class="sec-badge">10 / 12</span>
-  <h3 class="sec-h">📝 NCVVO stvarni zadaci iz mature</h3>
+  <h3 class="sec-h">📝 Zadatci za vježbu</h3>
 </div>
 <div class="sec-body">
   <p>Autentični zadaci iz MAT B mature — konverzije, specijalni kutovi, identiteti, jednadžbe.</p>
@@ -2274,7 +2274,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
     <div class="ncvvo-item">
       <div class="ncvvo-no">1</div>
       <div class="ncvvo-content">
-        <div style="font-family:var(--mono);font-size:9px;color:var(--amber);font-weight:700;margin-bottom:4px">MAT B 2024 LJETO · Zadatak 8 · 4 boda</div>
+        <div style="font-family:var(--mono);font-size:9px;color:var(--amber);font-weight:700;margin-bottom:4px">Vježba za samoprovjeru</div>
         <div style="font-size:13.5px;color:var(--t1);font-weight:600;line-height:1.6">Izračunaj sin 150° + cos 240°.<br>
         <span style="font-family:var(--mono);font-size:11px;color:var(--t2);line-height:1.7">→ sin 150° = sin(180° − 30°) = sin 30° = 1/2. cos 240° = −cos(240° − 180°) = −cos 60° = −1/2.<br>Zbroj: 1/2 − 1/2 = <strong style="color:var(--green)">0</strong>.</span></div>
       </div>
@@ -2282,7 +2282,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
     <div class="ncvvo-item">
       <div class="ncvvo-no">2</div>
       <div class="ncvvo-content">
-        <div style="font-family:var(--mono);font-size:9px;color:var(--amber);font-weight:700;margin-bottom:4px">MAT B 2023 LJETO · Zadatak 11 · 5 bodova</div>
+        <div style="font-family:var(--mono);font-size:9px;color:var(--amber);font-weight:700;margin-bottom:4px">Vježba za samoprovjeru</div>
         <div style="font-size:13.5px;color:var(--t1);font-weight:600;line-height:1.6">Pretvori 135° u radijane.<br>
         <span style="font-family:var(--mono);font-size:11px;color:var(--t2);line-height:1.7">→ 135° · π/180 = 135π/180 = <strong style="color:var(--cyan)">3π/4</strong> rad.</span></div>
       </div>
@@ -2290,7 +2290,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
     <div class="ncvvo-item">
       <div class="ncvvo-no">3</div>
       <div class="ncvvo-content">
-        <div style="font-family:var(--mono);font-size:9px;color:var(--amber);font-weight:700;margin-bottom:4px">MAT B 2022 JESEN · Zadatak 13 · 5 bodova</div>
+        <div style="font-family:var(--mono);font-size:9px;color:var(--amber);font-weight:700;margin-bottom:4px">Vježba za samoprovjeru</div>
         <div style="font-size:13.5px;color:var(--t1);font-weight:600;line-height:1.6">Ako sin α = 3/5 i α je u II. kvadrantu, odredi cos α.<br>
         <span style="font-family:var(--mono);font-size:11px;color:var(--t2);line-height:1.7">→ cos² α = 1 − 9/25 = 16/25 → cos α = ±4/5. U II. kvadrantu cos &lt; 0 → <strong style="color:var(--pink)">cos α = −4/5</strong>.</span></div>
       </div>
@@ -2298,7 +2298,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
     <div class="ncvvo-item">
       <div class="ncvvo-no">4</div>
       <div class="ncvvo-content">
-        <div style="font-family:var(--mono);font-size:9px;color:var(--amber);font-weight:700;margin-bottom:4px">MAT B 2021 LJETO · Zadatak 12 · 5 bodova</div>
+        <div style="font-family:var(--mono);font-size:9px;color:var(--amber);font-weight:700;margin-bottom:4px">Vježba za samoprovjeru</div>
         <div style="font-size:13.5px;color:var(--t1);font-weight:600;line-height:1.6">Riješi jednadžbu 2 sin x = 1 na intervalu [0, 2π].<br>
         <span style="font-family:var(--mono);font-size:11px;color:var(--t2);line-height:1.7">→ sin x = 1/2 → x = π/6 (I) ili x = π − π/6 = 5π/6 (II). Rješenja: <strong style="color:var(--cyan)">x = π/6, 5π/6</strong>.</span></div>
       </div>
@@ -2367,7 +2367,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
     <div class="pg-disc-ico">🎯</div>
     <div style="flex:1;min-width:0">
       <div class="pg-disc-ttl">Discere Simulator <span class="pg-disc-badge">STANDARD</span></div>
-      <div class="pg-disc-sub">Pravi ispit uvjeti — tajmer, bodovi, feedback. Vjeruj svojoj pripremi pod pritiskom.</div>
+      <div class="pg-disc-sub">Vježbaj uz mjerenje vremena i provjeru bodova. Vjeruj svojoj pripremi pod pritiskom.</div>
     </div>
   </div>
   <div class="pg-disc-split">
@@ -2384,7 +2384,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
     </div>
   </div>
   <div class="pg-disc-stats">
-    <div class="pg-disc-stat"><span class="pg-disc-stat-n">70+</span><span class="pg-disc-stat-l">ispita MAT A+B</span></div>
+    <div class="pg-disc-stat"><span class="pg-disc-stat-n">A i B</span><span class="pg-disc-stat-l">razine ispita</span></div>
     <div class="pg-disc-stat"><span class="pg-disc-stat-n">100%</span><span class="pg-disc-stat-l">feedback</span></div>
     <div class="pg-disc-stat"><span class="pg-disc-stat-n">9,99€</span><span class="pg-disc-stat-l">/mjesec</span></div>
   </div>
@@ -2584,7 +2584,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
       <div class="sr-step" data-s="2">sin 75° = sin(45° + 30°) = sin 45° · cos 30° + cos 45° · sin 30° = (√2/2)(√3/2) + (√2/2)(1/2) = (√6 + √2) / 4 ≈ <strong>0.966</strong>.</div>
       <div class="sr-step" data-s="3"><strong>Korak 2 — sinusov poučak</strong> (poveznica s P13 Geometrija): a / sin A = b / sin B → b = a · sin B / sin A = 10 · sin 45° / sin 75°.</div>
       <div class="sr-step" data-s="4">b = 10 · (√2/2) / ((√6 + √2)/4) = 20√2 / (√6 + √2). Racionalizacija (×(√6 − √2)/(√6 − √2)): b = 20√2(√6 − √2) / 4 = 5√2(√6 − √2) = 5(√12 − 2) = <strong>10√3 − 10 ≈ 7.32</strong>.</div>
-      <div class="sr-step" data-s="5"><em>Odgovor: <strong>sin 75° = (√6 + √2)/4 ≈ 0.966</strong>, b ≈ 7.32. Ovaj zadatak povezuje <strong>tri područja</strong>: trigonometrija (adicijska formula), algebra (racionalizacija), geometrija (sinusov poučak iz P13). <strong>Često se javlja na maturi 4-5 bodova.</strong></em></div>
+      <div class="sr-step" data-s="5"><em>Odgovor: <strong>sin 75° = (√6 + √2)/4 ≈ 0.966</strong>, b ≈ 7.32. Ovaj zadatak povezuje <strong>tri područja</strong>: trigonometrija (adicijska formula), algebra (racionalizacija), geometrija (sinusov poučak iz P13). </em></div>
       <div class="sr-steps-ctrl"><button class="sr-next" onclick="nxtStep(10)">Sljedeći →</button><button class="sr-rst" onclick="rstStep(10)">Reset</button></div>
     </div>
   </div>

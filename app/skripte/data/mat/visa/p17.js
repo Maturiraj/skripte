@@ -690,7 +690,7 @@ const _bodyHTML = `<div class="shell">
   <div class="sb-lbl">// Kalkulus</div>
   <button class="sb-item" onclick="navigateChapter('p16')" style="background:transparent;border:none;cursor:pointer;text-align:left;width:100%"><span class="sb-dot"></span>16 · Granice</button>
   <button class="sb-item active" style="background:transparent;border:none;cursor:default;text-align:left;width:100%"><span class="sb-dot"></span>17 · Derivacije</button>
-  <button class="sb-item" onclick="navigateChapter('p18')" style="background:transparent;border:none;cursor:pointer;text-align:left;width:100%"><span class="sb-dot"></span>18 · Integrali</button>
+  <button class="sb-item" onclick="navigateChapter('p18')" style="background:transparent;border:none;cursor:pointer;text-align:left;width:100%"><span class="sb-dot"></span>18 · Integrali (dodatno)</button>
   <button class="sb-item" onclick="navigateChapter('p19')" style="background:transparent;border:none;cursor:pointer;text-align:left;width:100%"><span class="sb-dot"></span>19 · Složeni maturalni zadaci</button>
   <button class="sb-item" onclick="navigateChapter('p20')" style="background:transparent;border:none;cursor:pointer;text-align:left;width:100%"><span class="sb-dot"></span>20 · Završna sistematizacija</button>
   <div class="sb-lbl">// Bonus</div>
@@ -717,7 +717,7 @@ const _bodyHTML = `<div class="shell">
   <div class="tags">
     <span class="pill p-b">Definicija derivacije</span><span class="pill p-c">Pravila deriviranja</span>
     <span class="pill p-i">Tangenta i normala</span><span class="pill p-a">Monotonost i ekstremi</span>
-    <span class="pill p-v">Optimizacija</span><span class="pill p-r">Najčešće NCVVO zamke</span>
+    <span class="pill p-v">Optimizacija</span><span class="pill p-r">Provjeri postupak</span>
   </div>
   <div class="slbl">// zašto je ovo kritično za A razinu</div>
   <div class="box-int"><div class="box-int-lbl">HOOK — pročitaj ovo prvo</div>
@@ -1043,30 +1043,30 @@ const _bodyHTML = `<div class="shell">
   </div>
 </div>
 
-<div class="ncvvo-real"><div class="ncvvo-real-hd">📊 stvarni tipovi zadataka — gdje učenici gube bodove</div><div class="ncvvo-real-body">
+<div class="ncvvo-real"><div class="ncvvo-real-hd">📊 Provjeri postupak i otkrij pogrešku</div><div class="ncvvo-real-body">
   <div class="ncvvo-real-item">
-    <div class="ncvvo-real-meta"><span class="ncvvo-real-year">A razina · tipično</span>Polinom · ~45% netočnih<span class="ncvvo-live-stat neutral" id="nlive-pol">polinom</span></div>
+    <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Vježba</span>Polinom<span class="ncvvo-live-stat neutral" id="nlive-pol">polinom</span></div>
     <div class="ncvvo-real-q">Deriviraj f(x)=3x⁴-2x+7.</div>
     <div class="ncvvo-real-stat">Najčešća greška: <strong>konstantu 7 ne ostave na 0, nego je prepisuju dalje</strong>.</div>
     <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
     <div class="ncvvo-real-ans">f′(x)=12x³-2. Konstanta nestaje.</div>
   </div>
   <div class="ncvvo-real-item">
-    <div class="ncvvo-real-meta"><span class="ncvvo-real-year">A razina · tipično</span>Tangenta · ~50% netočnih<span class="ncvvo-live-stat neutral" id="nlive-tan">tangenta</span></div>
+    <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Vježba</span>Tangenta<span class="ncvvo-live-stat neutral" id="nlive-tan">tangenta</span></div>
     <div class="ncvvo-real-q">Odredi tangentu na f(x)=x² u točki x₀=2.</div>
     <div class="ncvvo-real-stat">Najčešća greška: <strong>nađu nagib, ali zaborave točku na grafu</strong>.</div>
     <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
     <div class="ncvvo-real-ans">f′(x)=2x, pa je m=f′(2)=4. Točka je (2,4). Tangenta: y-4=4(x-2) → y=4x-4.</div>
   </div>
   <div class="ncvvo-real-item">
-    <div class="ncvvo-real-meta"><span class="ncvvo-real-year">A razina · tipično</span>Ekstrem · ~55% netočnih<span class="ncvvo-live-stat neutral" id="nlive-ext">ekstrem</span></div>
+    <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Vježba</span>Ekstrem<span class="ncvvo-live-stat neutral" id="nlive-ext">ekstrem</span></div>
     <div class="ncvvo-real-q">Nađi lokalni minimum funkcije f(x)=x²-6x+8.</div>
     <div class="ncvvo-real-stat">Najčešća greška: <strong>riješe f′(x)=0, ali ne izračunaju vrijednost funkcije u toj točki</strong>.</div>
     <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
     <div class="ncvvo-real-ans">f′(x)=2x-6=0 → x=3. f(3)=9-18+8=-1. Minimum je u točki (3,-1).</div>
   </div>
   <div class="ncvvo-real-item">
-    <div class="ncvvo-real-meta"><span class="ncvvo-real-year">A razina · tipično</span>Optimizacija · ~60% netočnih<span class="ncvvo-live-stat neutral" id="nlive-opt">optimizacija</span></div>
+    <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Vježba</span>Optimizacija<span class="ncvvo-live-stat neutral" id="nlive-opt">optimizacija</span></div>
     <div class="ncvvo-real-q">Pravokutnik opsega 24 ima najveću površinu kad je:</div>
     <div class="ncvvo-real-stat">Najčešća greška: <strong>ne izraze jednu varijablu preko druge prije deriviranja</strong>.</div>
     <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
@@ -1131,7 +1131,7 @@ const _bodyHTML = `<div class="shell">
 <div class="layer" id="l2">
   <div class="exam-mode-wrap" id="exam-mode-wrap"><div class="exam-mode-head">// odaberi mod vježbanja</div><div class="exam-mode-opts">
     <div class="exam-mode-opt active" onclick="setExamMode('normal',this)"><div class="em-icon">📖</div><div class="em-name">Standardni</div><div class="em-desc">s objašnjenjima · bez pritiska</div></div>
-    <div class="exam-mode-opt" onclick="setExamMode('timed',this)"><div class="em-icon">⏱</div><div class="em-name">Ispitni</div><div class="em-desc">90 sek po pitanju · kao NCVVO</div></div>
+    <div class="exam-mode-opt" onclick="setExamMode('timed',this)"><div class="em-icon">⏱</div><div class="em-name">Ispitni</div><div class="em-desc">Vježba s ograničenjem od 90 s po pitanju</div></div>
     <div class="exam-mode-opt" onclick="setExamMode('blitz',this)"><div class="em-icon">⚡</div><div class="em-name">Blitz</div><div class="em-desc">30 sek po pitanju · maksimalni pritisak</div></div>
   </div></div>
   <div class="adaptive-banner" id="adaptive-banner" style="display:none"><div class="ab-icon">🎯</div><div class="ab-body"><div class="ab-title" id="ab-title">Prijedlog za ponavljanje</div><div class="ab-text" id="ab-text"></div></div><button class="ab-close" onclick="document.getElementById('adaptive-banner').style.display='none'">×</button></div>
@@ -1139,7 +1139,7 @@ const _bodyHTML = `<div class="shell">
   <div class="quiz-intro"><strong>// ispitni mod</strong> · 12 pitanja · svako s objašnjenjem · target: <strong>10/12</strong></div>
   <div id="quiz-container"></div>
   <div class="score-box" id="score"><div class="score-num" id="snum">0/12</div><div class="score-lbl" id="slbl"></div></div>
-  <div class="cta"><div><div class="cta-e">discere archive</div><div class="cta-t">Vježbaj sa stvarnim zadacima mature</div><div class="cta-s">Svi NCVVO zadaci 2010.–2026. uz detaljna objašnjenja.</div></div><a href="https://maturiraj.hr" class="cta-btn">Otvori Discere →</a></div>
+  <div class="cta"><div><div class="cta-e">discere archive</div><div class="cta-t">Vježbaj sa stvarnim zadacima mature</div><div class="cta-s">Odaberi dostupan rok i provjeri što možeš riješiti samostalno.</div></div><a href="https://maturiraj.hr" class="cta-btn">Otvori Discere →</a></div>
   <div class="slbl" style="margin-top:28px">// bonus — popuni prazninu</div>
   <div class="fitb"><div class="fitb-h"><div class="fitb-meta">01 · polinom</div><div class="fitb-sent">Derivacija funkcije x³ je ___</div></div><div class="fitb-row"><input class="fitb-in" id="fi1" type="text" placeholder="f′(x)=?" autocomplete="off" spellcheck="false"><button class="fitb-btn" onclick="chkf('fi1','f1f','3x²','f1')">Provjeri</button></div><div class="fitb-fb" id="f1f"></div></div>
   <div class="fitb"><div class="fitb-h"><div class="fitb-meta">02 · tangenta</div><div class="fitb-sent">Za f(x)=x² vrijedi f′(2)= ___</div></div><div class="fitb-row"><input class="fitb-in" id="fi2" type="text" placeholder="m=?" autocomplete="off" spellcheck="false"><button class="fitb-btn" onclick="chkf('fi2','f2f','4','f2')">Provjeri</button></div><div class="fitb-fb" id="f2f"></div></div>

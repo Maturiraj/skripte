@@ -1,7 +1,8 @@
 // Maturiraj.hr — Engleski niža razina · Poglavlje 10
 // Auto-generated JS modul — sadržaj identičan originalnom HTML fajlu
 "use client";
-import { useEffect, useRef } from "react";
+import { createElement, useEffect, useRef } from "react";
+import { pokreniSkriptu } from "../pokreniSkriptu";
 
 export default function ENG_NIZA_CH10({ onBack, onNext, onPrev, onNavigate }) {
   const navRef = useRef(null);
@@ -16,10 +17,7 @@ export default function ENG_NIZA_CH10({ onBack, onNext, onPrev, onNavigate }) {
       document.head.appendChild(s);
     }
 
-    const scriptEl = document.createElement("script");
-    scriptEl.id = "skripta-ch10-js";
-    scriptEl.textContent = CH10_JS;
-    document.body.appendChild(scriptEl);
+    const zaustavi = pokreniSkriptu("skripta-ch10-js", CH10_JS);
 
     function navInterceptor(e) {
       const el = e.target.closest('a[href], [onclick]');
@@ -49,17 +47,15 @@ export default function ENG_NIZA_CH10({ onBack, onNext, onPrev, onNavigate }) {
 
     return () => {
       document.removeEventListener('click', navInterceptor, true);
-      const el = document.getElementById("skripta-ch10-js");
-      if (el) el.remove();
+      zaustavi();
+      document.getElementById(styleId)?.remove();
     };
   }, []);
 
-  return (
-    <div
-      className="skripta-ch10-root"
-      dangerouslySetInnerHTML={{ __html: CH10_BODY }}
-    />
-  );
+  return createElement("div", {
+    className: "skripta-ch10-root",
+    dangerouslySetInnerHTML: { __html: CH10_BODY },
+  });
 }
 
 /* ─── CONTENT ─────────────────────────────────────────────── */
@@ -1109,13 +1105,13 @@ const CH10_BODY = `<div class="shell">
   <div class="sb-label">// Vještine</div>
   <div class="sb-item" onclick="closeMobDrawer();window.location='chapter08.html'"><span class="sb-dot"></span> 08 &middot; Vokabular — život</div>
   <div class="sb-item" onclick="closeMobDrawer();window.location='chapter09.html'"><span class="sb-dot"></span> 09 &middot; Čitanje s razumijevanjem</div>
-  <div class="sb-item active" onclick="closeMobDrawer()"><span class="sb-dot"></span> 10 &middot; Pisanje — kratki tekst</div>
+  <div class="sb-item active" onclick="closeMobDrawer()"><span class="sb-dot"></span> 10 &middot; Pisanje — poruka</div>
   <div class="sb-item" onclick="closeMobDrawer();window.location='chapter11.html'"><span class="sb-dot"></span> 11 &middot; Strategije slušanja</div>
   <div class="sb-item" onclick="closeMobDrawer();window.location='chapter12.html'"><span class="sb-dot"></span> 12 &middot; Višestruki izbor — taktika</div>
   <div class="sb-label">// Prošireno</div>
   <div class="sb-item" onclick="closeMobDrawer();window.location='chapter13.html'"><span class="sb-dot"></span> 13 &middot; Neupravni govor</div>
   <div class="sb-item" onclick="closeMobDrawer();window.location='chapter14.html'"><span class="sb-dot"></span> 14 &middot; Članovi: a / an / the</div>
-  <div class="sb-item" onclick="closeMobDrawer();window.location='chapter15.html'"><span class="sb-dot"></span> 15 &middot; Komparativ i tag pitanja</div>
+  <div class="sb-item" onclick="closeMobDrawer();window.location='chapter15.html'"><span class="sb-dot"></span> 15 &middot; Pridjevi i tag pitanja</div>
 </div>
 <nav class="sidebar">
   <div class="sb-brand">
@@ -1133,13 +1129,13 @@ const CH10_BODY = `<div class="shell">
   <div class="sb-label">// Vještine</div>
   <div class="sb-item" onclick="window.location='chapter08.html'" style="cursor:pointer"><span class="sb-dot"></span> 08 &middot; Vokabular — život</div>
   <div class="sb-item" onclick="window.location='chapter09.html'" style="cursor:pointer"><span class="sb-dot"></span> 09 &middot; Čitanje s razumijevanjem</div>
-  <div class="sb-item active"><span class="sb-dot"></span> 10 &middot; Pisanje — kratki tekst</div>
+  <div class="sb-item active"><span class="sb-dot"></span> 10 &middot; Pisanje — poruka</div>
   <div class="sb-item" onclick="window.location='chapter11.html'" style="cursor:pointer"><span class="sb-dot"></span> 11 &middot; Strategije slušanja</div>
   <div class="sb-item" onclick="window.location='chapter12.html'" style="cursor:pointer"><span class="sb-dot"></span> 12 &middot; Višestruki izbor — taktika</div>
   <div class="sb-label">// Prošireno</div>
   <div class="sb-item" onclick="window.location='chapter13.html'" style="cursor:pointer"><span class="sb-dot"></span> 13 &middot; Neupravni govor</div>
   <div class="sb-item" onclick="window.location='chapter14.html'" style="cursor:pointer"><span class="sb-dot"></span> 14 &middot; Članovi: a / an / the</div>
-  <div class="sb-item" onclick="window.location='chapter15.html'" style="cursor:pointer"><span class="sb-dot"></span> 15 &middot; Komparativ i tag pitanja</div>
+  <div class="sb-item" onclick="window.location='chapter15.html'" style="cursor:pointer"><span class="sb-dot"></span> 15 &middot; Pridjevi i tag pitanja</div>
   <div class="sb-footer">10 / 15 &middot; maturiraj.hr</div>
 </nav>
 
@@ -1175,7 +1171,7 @@ const CH10_BODY = `<div class="shell">
       <div style="font-size:20px;flex-shrink:0">&#x270D;&#xFE0F;</div>
       <div>
         <div style="font-family:var(--mono);font-size:9.5px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:var(--sky);margin-bottom:3px">ch09 → ch10 &middot; od &#269;itanja prema pisanju</div>
-        <div style="font-size:12.5px;color:var(--t2)">Do sada si analizirao tu&#240;e tekstove. Sada pi&#353;e&#353; sam. Drugi mod &mdash; iste strategije: jasna struktura, signal words, ton.</div>
+        <div style="font-size:12.5px;color:var(--t2)">Do sada si analizirao tuđe tekstove. Sada pi&#353;e&#353; sam. Drugi mod &mdash; iste strategije: jasna struktura, signal words, ton.</div>
       </div>
     </div>
 <div class="hero">
@@ -1184,7 +1180,7 @@ const CH10_BODY = `<div class="shell">
       <div class="hero-meta">
         <span class="hero-badge hb-time">&#9201; ~40 min</span>
         <span class="hero-badge hb-level">ni&#382;a razina</span>
-        <span class="hero-badge hb-chapter">10 / 12</span>
+        <span class="hero-badge hb-chapter">10 / 15</span>
       </div>
       <p class="hero-sub">Maturalna poruka (80–100 riječi) &middot; Primjer i provjera &middot; Dodatne vježbe pisanja</p>
       <div class="progress-track"><div class="progress-bar" style="width:83%"></div></div>
@@ -1200,7 +1196,7 @@ const CH10_BODY = `<div class="shell">
 
     <div class="sec-label">// maturalna poruka i dodatne vježbe pisanja</div>
     <div class="stat-grid">
-      <div class="stat-card"><div class="stat-icon lime">MAT</div><div class="stat-name">Maturalna poruka</div><div class="stat-desc">80–100 riječi &middot; odgovori na sve odrednice &middot; prilagodi ton primatelju</div></div>
+      <div class="stat-card"><div class="stat-icon lime">MAT</div><div class="stat-name">Maturalna poruka</div><div class="stat-desc">80–100 riječi · odgovori na sva 3 pitanja iz poruke · neformalan ton</div></div>
       <div class="stat-card"><div class="stat-icon sky">ESE</div><div class="stat-name">Dodatna vježba &middot; esej</div><div class="stat-desc">120–180 riječi &middot; uvod + argumenti + zaključak</div></div>
       <div class="stat-card"><div class="stat-icon violet">OPN</div><div class="stat-name">Dodatna vježba &middot; mišljenje</div><div class="stat-desc">Stav + argumenti + primjeri + zaklju&#269;ak</div></div>
       <div class="stat-card"><div class="stat-icon amber">REP</div><div class="stat-name">Dodatna vježba &middot; izvješće</div><div class="stat-desc">Neutralan ton &middot; &#269;injenice &middot; bez osobnih stavova</div></div>
@@ -1210,7 +1206,7 @@ const CH10_BODY = `<div class="shell">
     <div class="concepts">
       <div class="concept-row"><div class="ck lime">Struktura</div><div class="cv">Uvod (hook + teza) &rarr; Body (1&ndash;2 odlomka s argumentima) &rarr; Zaklju&#269;ak (summary + finale)</div></div>
       <div class="concept-row"><div class="ck sky">Signal words</div><div class="cv">Kontrast: however, although &middot; Dodavanje: furthermore, in addition &middot; Uzrok: therefore, as a result</div></div>
-      <div class="concept-row"><div class="ck violet">Topic sentence</div><div class="cv">Svaki odlomak po&#269;inje s topic sentence &mdash; navajuje glavnu ideju odlomka</div></div>
+      <div class="concept-row"><div class="ck violet">Topic sentence</div><div class="cv">Svaki odlomak po&#269;inje s topic sentence &mdash; najavljuje glavnu ideju odlomka</div></div>
       <div class="concept-row"><div class="ck amber">Formalno</div><div class="cv">Bez skra&#263;enica (don&#39;t &rarr; do not) &middot; bez slanga &middot; pasiv &#269;est &middot; akademski vokabular</div></div>
       <div class="concept-row"><div class="ck red">Gre&#353;ka #1</div><div class="cv">Novi argument u zaklju&#269;ku &rarr; uvijek samo summary &middot; zaklju&#269;ak ne uvodi novu ideju!</div></div>
     </div>
@@ -1250,7 +1246,7 @@ const CH10_BODY = `<div class="shell">
     </div>
     <div class="reveal-card" onclick="toggleReveal(this)" role="button" aria-expanded="false" tabindex="0">
       <div class="reveal-q"><span>&#268;esta gre&#353;ka: novi argument u zaklju&#269;ku</span><span class="reveal-arrow">&#x25BC;</span></div>
-      <div class="reveal-ans">Zaključak = ponovi + synthesiziraj, <b>ne uvodi novo!</b><br>&#x274C; New idea in conclusion: "Also, we should consider..."<br>&#x2713; Synthesis: <span class="ok">"In conclusion, both sides have merit, but..."</span></div>
+      <div class="reveal-ans">Zaključak = ponovi + sintetiziraj, <b>ne uvodi novo!</b><br>&#x274C; New idea in conclusion: "Also, we should consider..."<br>&#x2713; Synthesis: <span class="ok">"In conclusion, both sides have merit, but..."</span></div>
     </div>
     <div class="reveal-card" onclick="toggleReveal(this)" role="button" aria-expanded="false" tabindex="0">
       <div class="reveal-q"><span>Veza s ch09 &mdash; kako &#269;itanje poma&#382;e pisanju?</span><span class="reveal-arrow">&#x25BC;</span></div>
@@ -1446,8 +1442,24 @@ const CH10_BODY = `<div class="shell">
 
     <!-- USEFUL PHRASES -->
     <hr class="divider">
-        <div class="sec-label" id="poruka-b-model">// ogled maturalne poruke &mdash; primjer formalne e-pošte</div>
-    <p class="prose" style="margin-bottom:8px">Prvo pokušaj napisati svoju poruku. Zatim usporedi kako primjer pokriva svaku odrednicu i prilagođava ton primatelju.</p>
+        <div class="sec-label" id="poruka-b-model">// ogled maturalne poruke — odgovor na poruku prijatelja</div>
+    <p class="prose" style="margin-bottom:8px">Na ispitu dobiješ kratku poruku s <b>tri pitanja</b> i pišeš odgovor od 80 do 100 riječi. Prvo pokušaj sam, a zatim usporedi.</p>
+    <div class="sample-text">
+      <div class="sample-title">Read the message from Luka. Write Luka a reply. Answer all his questions. Write 80–100 words.<br><br><i>Hi! I hear your class has just come back from Vienna, and we are going there next month. What did you like best and why? What was your biggest problem? What should we take with us or do before the trip? Luka</i></div>
+      <p>Hi Luka!</p>
+      <p>It’s great to hear from you. You asked about my school trip to Vienna. <b style="color:var(--lime)">The best part was the science museum because we could try all the experiments ourselves.</b> I was also surprised by how friendly people were. <b style="color:var(--sky)">My biggest problem was the weather. It rained for two days, so we got wet and couldn’t visit the zoo.</b> <b style="color:var(--violet)">If you go there, you should take warm clothes and comfortable shoes, because you will walk a lot. You should also buy tickets online, as the queues are really long.</b> Have a great time and send me some photos!</p>
+      <p>Love,<br>Ana</p>
+    </div>
+    <div style="background:var(--bg-card);border:1px solid var(--bd-mid);border-radius:var(--r3);padding:14px 18px;margin:12px 0 24px;font-size:13px;color:var(--t2);line-height:1.75">
+      <div style="font-family:var(--mono);font-size:10px;font-weight:700;letter-spacing:1.2px;text-transform:uppercase;color:var(--lime);margin-bottom:8px">// kako se boduje (najviše 10 bodova)</div>
+      ✓ <b>Tri jasna odgovora</b> → možeš dobiti do 10 bodova · dva → najviše 7 · jedan → najviše 4.<br>
+      ✓ Ako pitanje ima dva dijela („what... and why?”), odgovori na oba.<br>
+      ✓ <b>Broj riječi:</b> 65–79 → −1 bod · 50–64 → −2 · 36–49 → −3 · 35 i manje → 0 bodova. Pozdravi se ne broje.<br>
+      ✓ Neformalan ton: <b>I’m, it’s, couldn’t</b> su ovdje u redu. Ne prepisuj rečenice iz zadatka.
+    </div>
+
+        <div class="sec-label" id="formalni-email">// dodatni primjer — formalna e-pošta</div>
+    <p class="prose" style="margin-bottom:8px">Na ispitu odgovaraš na neformalnu poruku (primjer iznad). Ovaj primjer pokazuje kako se ton mijenja kad pišeš nepoznatoj osobi.</p>
 
     <div class="anno-legend">
       <div class="al-item"><div class="al-dot" style="background:var(--lime)"></div> Pozdrav / uvod</div>
@@ -1458,7 +1470,7 @@ const CH10_BODY = `<div class="shell">
     </div>
 
     <div class="sample-text">
-      <div class="sample-title">VJEŽBA U MATURALNOM FORMATU: You saw an advertisement for a summer English course. Write an email to the school in 80–100 words. Explain why you want to take the course, ask about dates and fees, and ask about accommodation.</div>
+      <div class="sample-title">DODATNA VJEŽBA: You saw an advertisement for a summer English course. Write an email to the school in 80–100 words. Explain why you want to take the course, ask about dates and fees, and ask about accommodation.</div>
       <div class="sample-meta">
         <span class="sm-tag" style="background:var(--sky-dim);color:var(--sky);border-color:var(--sky-border)">Formalni email</span>
         <span class="sm-tag" style="background:var(--lime-dim);color:var(--lime);border-color:var(--lime-border)">80–100 words</span>
@@ -1503,7 +1515,7 @@ const CH10_BODY = `<div class="shell">
       <div class="radar-hd">&#x1F4E1; matura radar &mdash; pisanje na ispitu</div>
       <div class="radar-body">
         <div class="radar-item"><div class="radar-badge rb-trap">GRE&#352;KA 1</div><div class="radar-text"><b>Novi argument u zaklju&#269;ku</b><br>Zaklju&#269;ak = SAMO summary + restate teze. Ovaj savjet primijeni u dodatnoj vježbi eseja.</div></div>
-        <div class="radar-item"><div class="radar-badge rb-trap">GRE&#352;KA 2</div><div class="radar-text"><b>Skra&#263;enice u formalnom tekstu</b><br>U formalnoj poruci radije piši pune oblike: do not, it is, I am.</div></div>
+        <div class="radar-item"><div class="radar-badge rb-trap">GRE&#352;KA 2</div><div class="radar-text"><b>Skra&#263;enice u formalnom tekstu</b><br>U formalnoj poruci piši pune oblike: do not, it is, I am. U poruci prijatelju stegnuti oblici su u redu.</div></div>
         <div class="radar-item"><div class="radar-badge rb-trap">GRE&#352;KA 3</div><div class="radar-text"><b>Nema signal words</b><br>Poveži misli tako da primatelj može lako pratiti poruku. Veznike biraj prema smislu.</div></div>
         <div class="radar-item"><div class="radar-badge rb-trap">GRE&#352;KA 4</div><div class="radar-text"><b>Prekratak / predugi tekst</b><br>Na osnovnoj razini napiši od 80 do 100 riječi.</div></div>
         <div class="radar-item"><div class="radar-badge rb-trap">GRE&#352;KA 5</div><div class="radar-text"><b>Nedovoljno odgovoreno na zadatak</b><br>Pro&#269;itaj zadatak 2x &mdash; odgovori na SVE to&#269;ke koje se tra&#382;e. Provjeri odgovara li svaki dio tvoje poruke na konkretnu odrednicu.</div></div>
@@ -1536,7 +1548,7 @@ const CH10_BODY = `<div class="shell">
     <div class="quiz-intro"><strong>// dodatni kviz &mdash; vještine pisanja</strong> &middot; 10 pitanja o pisanju, strukturi i signal words. Target: <strong>8/10</strong> ili bolje.</div>
     <div class="kbd-hint">&#x2328;&#xFE0F; Tipke <span class="kbd">1</span><span class="kbd">2</span><span class="kbd">3</span><span class="kbd">4</span> biraju odgovor</div>
 
-    <div class="writing-q" id="q1"><div class="wq-num">01 / 10 &middot; struktura &middot; uvod</div><div class="wq-q">&#352;to treba sadr&#382;avati dobar uvodni odlomak kratkog eseja?</div><div class="wq-opts"><div class="wq-opt" onclick="ans(this,'q1',false)" tabindex="0"><span class="wq-letter">A</span> Svi argumenti koje &#263;e&#353; koristiti u tekstu.</div><div class="wq-opt" onclick="ans(this,'q1',true)" tabindex="0"><span class="wq-letter">B</span> Hook rje&#269;enica, kratki kontekst i teza (stav/svrha).</div><div class="wq-opt" onclick="ans(this,'q1',false)" tabindex="0"><span class="wq-letter">C</span> Zaklju&#269;ak i summary tema koje &#263;e&#353; obra&#273;iti.</div><div class="wq-opt" onclick="ans(this,'q1',false)" tabindex="0"><span class="wq-letter">D</span> Detaljni primjeri i statisti&#269;ki podaci.</div></div><div class="wq-expl" id="q1e"></div></div>
+    <div class="writing-q" id="q1"><div class="wq-num">01 / 10 &middot; struktura &middot; uvod</div><div class="wq-q">&#352;to treba sadr&#382;avati dobar uvodni odlomak kratkog eseja?</div><div class="wq-opts"><div class="wq-opt" onclick="ans(this,'q1',false)" tabindex="0"><span class="wq-letter">A</span> Svi argumenti koje &#263;e&#353; koristiti u tekstu.</div><div class="wq-opt" onclick="ans(this,'q1',true)" tabindex="0"><span class="wq-letter">B</span> Hook rje&#269;enica, kratki kontekst i teza (stav/svrha).</div><div class="wq-opt" onclick="ans(this,'q1',false)" tabindex="0"><span class="wq-letter">C</span> Zaklju&#269;ak i summary tema koje &#263;e&#353; obraditi.</div><div class="wq-opt" onclick="ans(this,'q1',false)" tabindex="0"><span class="wq-letter">D</span> Detaljni primjeri i statisti&#269;ki podaci.</div></div><div class="wq-expl" id="q1e"></div></div>
 
     <div class="writing-q" id="q2"><div class="wq-num">02 / 10 &middot; signal words &middot; kontrast</div><div class="wq-q">Koji signal word izra&#382;ava <em>kontrast</em> (suprotnost prethodnoj ideji)?</div><div class="wq-opts"><div class="wq-opt" onclick="ans(this,'q2',false)" tabindex="0"><span class="wq-letter">A</span> Furthermore</div><div class="wq-opt" onclick="ans(this,'q2',true)" tabindex="0"><span class="wq-letter">B</span> However</div><div class="wq-opt" onclick="ans(this,'q2',false)" tabindex="0"><span class="wq-letter">C</span> Therefore</div><div class="wq-opt" onclick="ans(this,'q2',false)" tabindex="0"><span class="wq-letter">D</span> In addition</div></div><div class="wq-expl" id="q2e"></div></div>
 
@@ -1570,13 +1582,13 @@ const CH10_BODY = `<div class="shell">
     <!-- ERROR CORRECTION -->
     <hr class="divider">
     <div class="sec-label">// gre&#353;ke u pisanju &mdash; prona&#273;i i ispravi</div>
-    <p class="prose" style="margin-bottom:14px">Svaka re&#269;enica / odlomak sadr&#382;i tipi&#269;nu gre&#353;ku iz pisanog zadatka. Klikni da vidI&#353; objasnjenje.</p>
+    <p class="prose" style="margin-bottom:14px">Svaka re&#269;enica / odlomak sadr&#382;i tipi&#269;nu gre&#353;ku iz pisanog zadatka. Klikni da vidiš objasnjenje.</p>
 
     <div class="err-drill">
       <div class="err-item">
         <div class="error-sent">"<span class="wrong-part">I don't think</span> that technology is always beneficial. <span class="wrong-part">It's</span> clear that some people misuse it."</div>
         <button class="err-btn" onclick="showErrFix('ef1',this)">&#x25B6; Otkrij gre&#353;ku</button>
-        <div class="err-fix" id="ef1">&#x2705; <span class="correct">It is not believed that technology is always beneficial. It is clear that some people misuse it.</span><span class="explain">Formalni tekst: bez skra&#263;enica (<b>don't &rarr; do not, It's &rarr; It is</b>) i bez 1. lica (<b>I don't think &rarr; It is not believed / Some argue</b>).</span></div>
+        <div class="err-fix" id="ef1">&#x2705; <span class="correct">I do not think that technology is always beneficial. It is clear that some people misuse it.</span><span class="explain">Formalni tekst: bez stegnutih oblika (don't → do not, It's → It is). Prvo lice je u redu kad iznosiš mišljenje.</span></div>
       </div>
       <div class="err-item">
         <div class="error-sent">"In conclusion, <span class="wrong-part">another important reason why exercise is beneficial is that it improves sleep quality.</span>"</div>
@@ -1795,170 +1807,7 @@ const CH10_BODY = `<div class="shell">
   </div>
 </div>
 
-
-<script>
-// TRACKER: bilježi pogreške
-function trackAnswer(chKey, ok){
-  try{
-    var wa=JSON.parse(localStorage.getItem('maturix_weak')||'{}');
-    if(!wa[chKey]) wa[chKey]={w:0,t:0};
-    wa[chKey].t++;
-    if(!ok) wa[chKey].w++;
-    localStorage.setItem('maturix_weak',JSON.stringify(wa));
-  }catch(e){}
-}
-var tabDone=[false,false,false];
-function switchTab(i){
-  tabDone[i]=true;saveProgress();
-  document.querySelectorAll('.tab').forEach(function(t,j){t.classList.toggle('active',j===i)});
-  document.querySelectorAll('.layer').forEach(function(l,j){l.classList.toggle('active',j===i)});
-  for(var k=0;k<3;k++){var tp=document.getElementById('tp'+k);if(!tp)continue;tp.classList.remove('active','done');if(k<i&&tabDone[k])tp.classList.add('done');else if(k===i)tp.classList.add('active');}
-  window.scrollTo({top:0,behavior:'smooth'});
-}
-
-// WRITING KNOWLEDGE QUIZ
-var answered={},correct=0,total=10;
-var E={
-  q1:{c:"✓ Točno. Uvodni odlomak treba: hook (uvod), background info i jasnu teza/svrhu. Nikad ne počinjaj s 'In my opinion' — premalo snažno za uvod.",w:"✗ Netočno. Uvod treba: hook rečenicu, kratki kontekst, i najavu svrhe/teze. Točan odgovor: B."},
-  q2:{c:"✓ Točno. 'However' izražava kontrast — suprotno onome što prethodi. Koristi se kad uvodi suprotnu informaciju ili ograničenje.",w:"✗ Netočno. 'However' = kontrast/suprotno. furthermore/in addition = dodavanje. therefore = posljedica. Točan odgovor: B."},
-  q3:{c:"✓ Točno. Zaključak = preformulacija teze + summary + završna misao. Nikad nova informacija! Uvođenje novog argumenta u zaključku = tipična greška koja gubi bodove.",w:"✗ Netočno. Zaključak NIKAD ne uvodi novu informaciju. Samo sažima ono što je već rečeno. Točan odgovor: C — novi argument u zaključku."},
-  q4:{c:"✓ Točno. 'In addition' = osim toga, dodaje informaciju. Koristi se za dodavanje drugog argumenta ili primjera.",w:"✗ Netočno. 'In addition' / 'Furthermore' = dodavanje informacije. 'However' = kontrast. Točan odgovor: A."},
-  q5:{c:"✓ Točno. Svaki body odlomak: glavna rečenica (topic sentence) → dokazi i primjeri (supporting details) → zaključna rečenica. Uvijek tim redoslijedom!",w:"✗ Netočno. Redoslijed je uvijek: glavna rečenica → dokazi/primjeri → zaključna rečenica. Točan odgovor: B."},
-  q6:{c:"✓ Točno. 'Therefore' = dakle, stoga — pokazuje uzrok-posljedicu. Koristi se kad zaključak logički slijedi iz prethodnog.",w:"✗ Netočno. 'Therefore' = uzrok → posljedica. 'However' = kontrast. 'In addition' = dodavanje. Točan odgovor: C."},
-  q7:{c:"✓ Točno. Formalno pisanje izbjegava skraćenice (don't → do not), kolokvijalnost i prvo lice (I think → It is argued). Pasiv je čest.",w:"✗ Netočno. Formalno pisanje: bez skraćenica, bez kolokvijalizma, akademski rječnik. Točan odgovor: D."},
-  q8:{c:"✓ Točno. 'To sum up' / 'In conclusion' = signali zaključka. Dolaze na početku zadnjeg odlomka.",w:"✗ Netočno. 'To sum up' i 'In conclusion' signaliziraju zaključni odlomak. Točan odgovor: A."},
-  q9:{c:"✓ Točno. Topic sentence dolazi na POČETKU odlomka i najavljuje njegovu glavnu ideju. Sve ostalo u odlomku podržava tu rečenicu.",w:"✗ Netočno. Topic sentence je uvijek PRVA rečenica odlomka — najavljuje temu. Točan odgovor: A."},
-  q10:{c:"✓ Točno. Neformalni email/pismo: pozdrav (Dear/Hi), uvod koji objašnjava svrhu, body, zaključak s CTA, pozdrav na kraju (Best/Regards).",w:"✗ Netočno. Neformalni tekst ima: pozdrav → svrha → body → zaključak → pozdrav. Točan odgovor: B."}
-};
-var QORDER=['q1','q2','q3','q4','q5','q6','q7','q8','q9','q10'];
-
-function ans(el,qid,ok){
-  if(answered[qid]!==undefined)return;
-  answered[qid]=ok;if(ok)correct++;trackAnswer('ch10',ok);
-  el.closest('.wq-opts').querySelectorAll('.wq-opt').forEach(function(o){o.classList.add('disabled')});
-  el.classList.add(ok?'correct':'wrong');
-  if(!ok){el.closest('.wq-opts').querySelectorAll('.wq-opt').forEach(function(o){if(o.getAttribute('onclick')&&o.getAttribute('onclick').indexOf(',true)')>-1)o.classList.add('correct');});}
-  var expl=document.getElementById(qid+'e');
-  expl.innerHTML='<div class="'+(ok?'expl-ok':'expl-no')+'">'+E[qid][ok?'c':'w']+'</div>';
-  expl.classList.add('show');
-  if(Object.keys(answered).length===total){
-    document.getElementById('snum').textContent=correct+'/'+total;
-    document.getElementById('slbl').textContent=
-      correct===total?'Savršeno! Pisanje ti je jasno. 🎉':
-      correct>=9?'Odlično! Skoro savršeno.':
-      correct>=7?'Good. Ponovi signal words i strukturu odlomka.':
-      correct>=5?'Vrati se na Learn — struktura i signal words.':
-      'Vrati se na Learn tab i idi polako.';
-    document.getElementById('score').classList.add('show');
-    if(correct>=8){document.getElementById('completionBadge').style.display='block';tabDone[2]=true;saveProgress();document.querySelectorAll('.tab')[2].classList.add('done-tab');}
-  }
-}
-
-document.addEventListener('keydown',function(e){
-  var layer=document.querySelector('.layer.active');
-  if(!layer||layer.id!=='l2')return;
-  var k=parseInt(e.key);
-  if(k>=1&&k<=4){
-    for(var i=0;i<QORDER.length;i++){
-      if(answered[QORDER[i]]===undefined){
-        var opts=document.querySelectorAll('#'+QORDER[i]+' .wq-opt:not(.disabled)');
-        if(opts[k-1])opts[k-1].click();break;
-      }
-    }
-  }
-});
-
-function retryQuiz(){
-  answered={};correct=0;
-  QORDER.forEach(function(qid){
-    var b=document.getElementById(qid);if(!b)return;
-    b.querySelectorAll('.wq-opt').forEach(function(o){o.classList.remove('correct','wrong','disabled')});
-    var e=document.getElementById(qid+'e');if(e){e.innerHTML='';e.classList.remove('show');}
-  });
-  document.getElementById('score').classList.remove('show');
-  document.getElementById('completionBadge').style.display='none';
-  tabDone[2]=false;saveProgress();
-  document.getElementById('l2').scrollIntoView({behavior:'smooth'});
-}
-
-// STRUCTURE DRILL
-var sdAnswered={},sdCorrect=0,sdTotal=5;
-function sdAns(el,id,isCorrect,correctForm){
-  if(sdAnswered[id])return;
-  sdAnswered[id]=true;if(isCorrect)sdCorrect++;
-  var opts=el.closest('.sv-opts').querySelectorAll('.sv-opt');
-  opts.forEach(function(o){o.style.pointerEvents='none'});
-  var fb=document.getElementById(id+'fb');
-  if(isCorrect){el.classList.add('sv-correct');if(fb){fb.className='sv-fb ok show';fb.innerHTML='✓ Točno! <strong>'+correctForm+'</strong>';}}
-  else{el.classList.add('sv-wrong');opts.forEach(function(o){if(o!==el)o.classList.add('sv-reveal');});if(fb){fb.className='sv-fb no show';fb.innerHTML='✗ Netočno. Točno: <strong>'+correctForm+'</strong>';}}
-  if(Object.keys(sdAnswered).length===sdTotal){
-    var box=document.getElementById('sv-score-box');
-    if(box){
-      document.getElementById('sv-score-num').textContent=sdCorrect+'/'+sdTotal;
-      document.getElementById('sv-score-lbl').textContent=sdCorrect===5?'Savršen! 🎉':sdCorrect>=4?'Odlično!':sdCorrect>=3?'Dobro — ponovi signal words.':'Vrati se na Learn tab.';
-      box.classList.add('show');
-    }
-  }
-}
-
-function showErrFix(id,btn){
-  document.getElementById(id).classList.add('show');
-  if(btn){btn.setAttribute('aria-expanded','true');btn.style.display='none';}
-}
-function toggleReveal(card){
-  var isOpen=card.classList.contains('open');
-  card.classList.toggle('open');
-  card.setAttribute('aria-expanded',!isOpen?'true':'false');
-}
-function openMobDrawer(){var d=document.getElementById('mobDrawer');if(d){d.classList.add('open');document.body.style.overflow='hidden';}}
-function closeMobDrawer(){var d=document.getElementById('mobDrawer');if(d){d.classList.remove('open');document.body.style.overflow='';}}
-function saveProgress(){try{localStorage.setItem('maturix_ch10_tabs',JSON.stringify(tabDone));}catch(e){}}
-function loadProgress(){
-  try{var saved=JSON.parse(localStorage.getItem('maturix_ch10_tabs')||'null');
-    if(saved&&Array.isArray(saved)){saved.forEach(function(done,i){if(done){tabDone[i]=true;var tab=document.querySelectorAll('.tab')[i];if(tab)tab.classList.add('done-tab');var tp=document.getElementById('tp'+i);if(tp)tp.classList.add('done');}});}
-  }catch(e){}
-}
-loadProgress();
-(function(){var d=document.getElementById('mobDrawer');if(d)d.addEventListener('click',function(e){if(e.target===d)closeMobDrawer();});})();
-
-// SENTENCE BUILDING KEYWORD CHECK
-var SB_KEYS={
-  sb1:{ta:0, keys:['social media','debate','increasingly','young people','however'],
-       hint:'Provjeri: sadr&#382;i li re&#269;enica temu (social media/young people) i element debate/rasprave?'},
-  sb2:{ta:1, keys:['however','on the other hand','although','nevertheless'],
-       hint:'Provjeri: koristi li re&#269;enica signal rije&#269; kontrasta (However / On the other hand)?'},
-  sb3:{ta:2, keys:['could you','would be grateful','would like to','i am writing','please'],
-       hint:'Provjeri: sadr&#382;i li re&#269;enica formalni zahtjev (Could you please / I would be grateful if)?'}
-};
-function checkSB(btn, sbId){
-  var cfg=SB_KEYS[sbId];
-  var ta=btn.closest('div[style]').querySelectorAll('textarea')[0];
-  var fb=document.getElementById(sbId+'-fb');
-  var ans=document.getElementById(sbId+'-ans');
-  if(!ta||!fb||!ans)return;
-  var val=ta.value.trim().toLowerCase();
-  if(!val){
-    fb.style.display='block';
-    fb.style.background='var(--amber-dim)';
-    fb.style.color='var(--amber)';
-    fb.innerHTML='&#x26A0; Napi&#353;i svoju re&#269;enicu prije nego pogledas primjer.';
-    return;
-  }
-  var found=cfg.keys.some(function(k){return val.includes(k);});
-  fb.style.display='block';
-  if(found){
-    fb.style.background='var(--lime-dim)';
-    fb.style.color='var(--lime)';
-    fb.innerHTML='&#x2713; Dobro! Prepoznat klju&#269;ni element. Usporedi s modelom:';
-  }else{
-    fb.style.background='var(--amber-dim)';
-    fb.style.color='var(--amber)';
-    fb.innerHTML='&#x26A0; '+cfg.hint;
-  }
-  ans.style.display='block';
-}
-
-</script>`;
+`;
 
 const CH10_JS = `// TRACKER: bilježi pogreške
 function trackAnswer(chKey, ok){
@@ -2058,7 +1907,7 @@ function sdAns(el,id,isCorrect,correctForm){
     var box=document.getElementById('sv-score-box');
     if(box){
       document.getElementById('sv-score-num').textContent=sdCorrect+'/'+sdTotal;
-      document.getElementById('sv-score-lbl').textContent=sdCorrect===5?'Savršen! 🎉':sdCorrect>=4?'Odlično!':sdCorrect>=3?'Dobro — ponovi signal words.':'Vrati se na Learn tab.';
+      document.getElementById('sv-score-lbl').textContent=sdCorrect===5?'Savršeno! 🎉':sdCorrect>=4?'Odlično!':sdCorrect>=3?'Dobro — ponovi signal words.':'Vrati se na Learn tab.';
       box.classList.add('show');
     }
   }
@@ -2131,7 +1980,7 @@ function openDiscereModal(){var m=document.getElementById('disc-modal');if(m)m.c
 function closeDiscModal(){var m=document.getElementById('disc-modal');if(m)m.classList.remove('show');}
 function goCheckout(){
   closePwModal();closeDiscModal();
-  if(window.parent&&window.parent!==window){window.parent.postMessage({type:'maturiraj:navigateUrl',url:'/pro'},'*');}
+  window.postMessage({type:'maturiraj:navigateUrl',url:'/pro'},window.location.origin);
 }
 document.addEventListener('keydown',function(e){if(e.key==='Escape'){closePwModal();closeDiscModal();}});
 `;

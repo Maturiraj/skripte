@@ -15,6 +15,8 @@ import H06ReactLayers from './H06_Components';
 import ChapterWrapper from './ChapterWrapper';
 import { SHARED_LIT_CSS } from './shared-lit-styles';
 
+import { lektiraHtml, katalogUrl, prviIspit } from './hrvKatalog';
+
 const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
 <!-- Scroll progress bar (v2 upgrade) -->
 <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
@@ -141,32 +143,9 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
   <a class="sb-item" data-code="h27" href="/skripte/hrv/h27"><span class="sb-dot"></span>H27 · Školski esej</a>
   <a class="sb-item" data-code="h28" href="/skripte/hrv/h28"><span class="sb-dot"></span>H28 · Sažetak</a>
 
-  <!-- == DODATNO — obvezatna djela (deep-dive za esej 2026 + čitanje) == -->
-  <div class="sb-era sb-era-d">// Dodatno · obvezatna djela</div>
-  <div class="sb-d-meta">Deep-dive za esej (30 bod) + čitanje (20 bod)</div>
-
-  <a class="sb-item sb-d" data-code="d01" href="/skripte/hrv"><span class="sb-dot"></span>D01 · Sofoklo · Antigona</a>
-  <a class="sb-item sb-d" data-code="d02" data-star="2026" href="/skripte/hrv"><span class="sb-dot"></span>D02 · Petrarca · izbor</a>
-  <a class="sb-item sb-d" data-code="d03" href="/skripte/hrv"><span class="sb-dot"></span>D03 · Shakespeare · Hamlet</a>
-  <a class="sb-item sb-d" data-code="d04" data-star="2026" href="/skripte/hrv"><span class="sb-dot"></span>D04 · Calderón · Život je san</a>
-  <a class="sb-item sb-d" data-code="d05" href="/skripte/hrv"><span class="sb-dot"></span>D05 · Moliere · Škrtac</a>
-  <a class="sb-item sb-d" data-code="d06" data-star="2026" href="/skripte/hrv"><span class="sb-dot"></span>D06 · Goethe · Werther</a>
-  <a class="sb-item sb-d" data-code="d07" href="/skripte/hrv"><span class="sb-dot"></span>D07 · Dostojevski · Zločin i kazna</a>
-  <a class="sb-item sb-d" data-code="d08" href="/skripte/hrv"><span class="sb-dot"></span>D08 · Kafka · Preobražaj</a>
-  <a class="sb-item sb-d" data-code="d09" href="/skripte/hrv"><span class="sb-dot"></span>D09 · Camus · Stranac</a>
-  <a class="sb-item sb-d" data-code="d10" href="/skripte/hrv"><span class="sb-dot"></span>D10 · Baudelaire · Cvjetovi zla</a>
-  <a class="sb-item sb-d" data-code="d11" href="/skripte/hrv"><span class="sb-dot"></span>D11 · Držić · Novela od Stanca</a>
-  <a class="sb-item sb-d" data-code="d12" href="/skripte/hrv"><span class="sb-dot"></span>D12 · Marulić · Judita</a>
-  <a class="sb-item sb-d" data-code="d13" href="/skripte/hrv"><span class="sb-dot"></span>D13 · Gundulić · Dubravka</a>
-  <a class="sb-item sb-d" data-code="d14" href="/skripte/hrv"><span class="sb-dot"></span>D14 · Mažuranić · Smail-aga</a>
-  <a class="sb-item sb-d" data-code="d15" href="/skripte/hrv"><span class="sb-dot"></span>D15 · Šenoa · Prijan Lovro</a>
-  <a class="sb-item sb-d" data-code="d16" data-star="2026" href="/skripte/hrv"><span class="sb-dot"></span>D16 · Novak · Posljednji Stipančići</a>
-  <a class="sb-item sb-d" data-code="d17" href="/skripte/hrv"><span class="sb-dot"></span>D17 · Kranjčević · poezija</a>
-  <a class="sb-item sb-d" data-code="d18" href="/skripte/hrv"><span class="sb-dot"></span>D18 · Matoš · izbor</a>
-  <a class="sb-item sb-d" data-code="d19" href="/skripte/hrv"><span class="sb-dot"></span>D19 · Nazor · poezija</a>
-  <a class="sb-item sb-d" data-code="d20" href="/skripte/hrv"><span class="sb-dot"></span>D20 · Šimić · poezija</a>
-  <a class="sb-item sb-d" data-code="d21" data-star="2026" href="/skripte/hrv"><span class="sb-dot"></span>D21 · Krleža · Glembajevi</a>
-  <a class="sb-item sb-d" data-code="d22" data-star="2026" href="/skripte/hrv"><span class="sb-dot"></span>D22 · Marinković · Kiklop</a>
+  <div class="sb-era sb-era-d">Djela za čitanje</div>
+  <div class="sb-d-meta">★ Izbor za esej 2026./2027. · Otvori vježbu u simulatoru</div>
+  ${lektiraHtml}
 
   <div class="sb-footer" id="sb-footer">
     <span id="sb-footer-pos">06 / 28</span> · <span id="sb-footer-title">romantizam</span>
@@ -265,7 +244,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
       <div class="bw-ico">⚠️</div>
       <div class="bw-body">
         <div class="bw-title">Gdje to ulazi na maturi</div>
-        <div class="bw-txt">U <b>teoriji književnosti (12 bodova)</b> redovito se traže pojmovi: <em>romantizam, byronizam, oneginski stih, suvišan čovjek, Sturm und Drang › romantizam, roman u stihovima, demonski junak, weltschmerz</em>. Puškinov <em>Evgenij Onjegin</em> i Byronove poeme pojavljuju se u <b>čitanju književnog teksta (20 bodova)</b>. Iako romantizam <em>nije obavezno čitanje na maturi 2026</em>, pojmovi i konteksti epohe čine okosnicu cijele moderne književnosti — preko Dostojevskog (obvezatno) i Baudelairea (obvezatno).</div>
+        <div class="bw-txt">U <b>teoriji književnosti (12 bodova)</b> redovito se traže pojmovi: <em>romantizam, byronizam, oneginski stih, suvišan čovjek, Sturm und Drang › romantizam, roman u stihovima, demonski junak, weltschmerz</em>. Puškinov <em>Evgenij Onjegin</em> i Byronove poeme pojavljuju se u <b>čitanju književnog teksta (20 bodova)</b>. Iako romantizam <em>nije obavezno čitanje na maturi 2027</em>, pojmovi i konteksti epohe čine okosnicu cijele moderne književnosti — preko Dostojevskog (obvezatno) i Baudelairea (obvezatno).</div>
       </div>
     </div>
 
@@ -323,7 +302,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
     <!-- SEKCIJA 02: BODOVI NA MATURI -->
     <div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">02 · Bodovi na maturi iz Hrvatskog</div><div class="sec-line"></div></div>
 
-    <div class="prose">Ukupno <strong>110 bodova</strong>. Iako romantizam nije obavezno ispitno djelo 2026, pojmovi i kontekst pojavljuju se u <em>teoriji književnosti</em>, <em>čitanju književnog teksta</em> i <em>školskom eseju</em> (kao kontekst ili paralela).</div>
+    <div class="prose">Ukupno <strong>110 bodova</strong>. Iako romantizam nije obavezno ispitno djelo 2027, pojmovi i kontekst pojavljuju se u <em>teoriji književnosti</em>, <em>čitanju književnog teksta</em> i <em>školskom eseju</em> (kao kontekst ili paralela).</div>
 
     <div class="tbl">
       <table>
@@ -566,7 +545,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
     <div class="box-signal">
       <div class="box-signal-lbl">🇭🇷 HRVATSKA PARALELA — ilirski preporod (› H14)</div>
       <div class="box-signal-txt">
-        Europski romantizam (Puškin, Byron, Hugo) i <strong>hrvatski narodni preporod</strong> odvijaju se paralelno — oba 1830-ih godina. Ilirci preuzimaju romantičarske ideje (narod, jezik, sloboda) i pretvaraju ih u nacionalni projekt. Ključno djelo: <strong>Mažuranić · Smrt Smail-age Čengijića</strong> (1846) — <b>jedino obvezatno 2026. djelo iz ovog perioda</b>, ep s tematikom turske opasnosti i heroizma.<br><br>
+        Europski romantizam (Puškin, Byron, Hugo) i <strong>hrvatski narodni preporod</strong> odvijaju se paralelno — oba 1830-ih godina. Ilirci preuzimaju romantičarske ideje (narod, jezik, sloboda) i pretvaraju ih u nacionalni projekt. Ključno djelo: <strong>Mažuranić · Smrt Smail-age Čengijića</strong> (1846) — <b>jedino obvezatno 2027. djelo iz ovog perioda</b>, ep s tematikom turske opasnosti i heroizma.<br><br>
         <b>Ključna razlika:</b> u Europi romantičar bježi od stvarnosti u snove i prirodu; u Hrvatskoj romantičar <em>mobilizira narod</em> za konkretan nacionalni cilj. Detaljno: <b>H14 · Preporod</b>.
       </div>
     </div>
@@ -819,18 +798,18 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
     <div class="sg">
       <div class="sc"><span class="sc-ico si-br">ROMANTIČKI ELEMENTI</span><div class="sc-name">U djelu</div><div class="sc-desc"><b>Byronski junak</b> (Onjegin). <b>Sentimentalna junakinja</b> (Tatjana piše pismo). <b>Duel kao romantički topos</b>. <b>Priroda kao ogledalo duše</b>. <b>Sanje i natprirodno</b> (Tatjanin san). <b>Lirske digresije</b>. <b>Melankolija i weltschmerz</b> kao glavna atmosfera.</div></div>
       <div class="sc"><span class="sc-ico si-go">REALISTIČKI ELEMENTI</span><div class="sc-name">U djelu</div><div class="sc-desc"><b>Psihološka preciznost</b> (Onjeginov razvoj). <b>Kritika društva</b> (prazna peterburška aristokracija). <b>Svakodnevica</b> (opisi imenadana, balova, ruske kuhinje, odjeće). <b>Razotkrivanje romantičkih iluzija</b> (Tatjana uviđa da je Onjegin „parodija”). <b>Otvoreni kraj</b>. <em>Belinski:</em> „<b>enciklopedija ruskog života</b>”.</div></div>
-      <div class="sc"><span class="sc-ico si-r">UTJECAJ</span><div class="sc-name">Na kasnije autore</div><div class="sc-desc"><b>Gogolj</b> (Mrtve duše — 1842.), <b>Ljermontov</b> (Heroj našeg vremena — 1840., Pečorin = drugi Onjegin), <b>Dostojevski</b> (Raskoljnikov kao duhovni nasljednik Onjegina — <em>obvezatno čitanje 2026!</em>), <b>Tolstoj</b> (Ana Karenjina — kompozicija paralelnih linija naslijeđena je od Puškina), <b>Turgenjev</b> (svi „suvišni ljudi”). Bez Onjegina ne postoji ruska književnost 19. st.</div></div>
+      <div class="sc"><span class="sc-ico si-r">UTJECAJ</span><div class="sc-name">Na kasnije autore</div><div class="sc-desc"><b>Gogolj</b> (Mrtve duše — 1842.), <b>Ljermontov</b> (Heroj našeg vremena — 1840., Pečorin = drugi Onjegin), <b>Dostojevski</b> (Raskoljnikov kao duhovni nasljednik Onjegina — <em>obvezatno čitanje 2027!</em>), <b>Tolstoj</b> (Ana Karenjina — kompozicija paralelnih linija naslijeđena je od Puškina), <b>Turgenjev</b> (svi „suvišni ljudi”). Bez Onjegina ne postoji ruska književnost 19. st.</div></div>
       <div class="sc"><span class="sc-ico si-t">ADAPTACIJE</span><div class="sc-name">Opera · film · balet</div><div class="sc-desc">Puškinov roman trajni izvor inspiracije — tri glavne adaptacije za poznavanje:<br><br>• <b>Čajkovski — opera „Evgenij Onjegin"</b> (1879.). Najpopularnije rusko operno djelo. <em>Tatjanino pismo</em> i <em>Onjeginov monolog</em> — operni klasici.<br>• <b>Ralph Fiennes — film</b> (1999.). Fiennes kao Onjegin, Liv Tyler kao Tatjana. Režija Martha Fiennes.<br>• <b>John Cranko — balet</b> (1965.). Stuttgart Ballet. Glazba: Čajkovski (ali NE iz opere — orkestracija iz drugih Čajkovskog djela).</div></div>
     </div>
 
-    <!-- FEATURE CALLOUT: bridge to H07 Dostoevsky (obvezatno 2026) -->
+    <!-- FEATURE CALLOUT: bridge to H07 Dostoevsky (obvezatno 2027) -->
     <div class="feature-callout" role="complementary">
       <div style="display:flex;gap:16px;align-items:flex-start">
         <div style="flex-shrink:0;font-size:38px;line-height:1">🧠</div>
         <div>
-          <div style="font-family:var(--display);font-size:15px;font-weight:700;color:var(--bronze-l);letter-spacing:.5px;margin-bottom:8px;text-transform:uppercase">Zašto je ovo bitno za maturu 2026</div>
+          <div style="font-family:var(--display);font-size:15px;font-weight:700;color:var(--bronze-l);letter-spacing:.5px;margin-bottom:8px;text-transform:uppercase">Zašto je ovo bitno za maturu 2027</div>
           <div style="font-family:var(--serif);font-size:13.5px;color:var(--t2);line-height:1.7">
-            <strong>Puškinov Onjegin je genetski predak Dostojevskog Raskoljnikova</strong> — a <em>Zločin i kazna</em> je <b>obvezatno ispitno čitanje 2026</b>. U eseju o Dostojevskom možeš citirati Onjegina kao prvo izvorište „suvišnog čovjeka" u ruskoj književnosti. <br><br>
+            <strong>Puškinov Onjegin je genetski predak Dostojevskog Raskoljnikova</strong> — a <em>Zločin i kazna</em> je <b>obvezatno ispitno čitanje 2027</b>. U eseju o Dostojevskom možeš citirati Onjegina kao prvo izvorište „suvišnog čovjeka" u ruskoj književnosti. <br><br>
             <em>Linija razvoja:</em> Werther (osjećajni individualac, H05) › <b>Onjegin (ciničan, dosadan plemić, H06)</b> › Pečorin (Ljermontov) › Oblomov (Gončarov) › <b>Raskoljnikov (krivi, idealist-ubojica, H07)</b>. Isti psihološki arhetip kroz 80 godina — svaki sljedeći dublji i tamniji.
           </div>
         </div>
@@ -916,7 +895,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
     <div class="box-int">
       <div class="box-int-lbl">💡 Kako se piše esej o Evgeniju Onjeginu</div>
       <div class="box-int-txt">
-        Iako <em>Evgenij Onjegin nije na popisu obaveznih ispitnih djela 2026</em>, pojavljuje se u teoriji književnosti (oneginski stih, suvišan čovjek, roman u stihovima) i u čitanju književnog teksta kao ulomak. <strong>Puškin može biti paralela u eseju o Dostojevskom</strong> (H07 — obvezatno), o Wertheru (H05 — obvezatno, suvišan čovjek kao tip), ili o romantizmu općenito. <em>7 teza</em> koje slijede pokrivaju glavne pristupe Puškinu.
+        Iako <em>Evgenij Onjegin nije na popisu obaveznih ispitnih djela 2027</em>, pojavljuje se u teoriji književnosti (oneginski stih, suvišan čovjek, roman u stihovima) i u čitanju književnog teksta kao ulomak. <strong>Puškin može biti paralela u eseju o Dostojevskom</strong> (H07 — obvezatno), o Wertheru (H05 — obvezatno, suvišan čovjek kao tip), ili o romantizmu općenito. <em>7 teza</em> koje slijede pokrivaju glavne pristupe Puškinu.
       </div>
     </div>
 
@@ -1881,7 +1860,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
       <div class="cp-item" onclick="cpToggle(this)"><div class="cp-box">?</div><div>Znam tko je napisao <b>Evgenij Onjegin</b> i kada (Puškin, 1823.–1831., roman u stihovima)</div><span class="cp-hint">Onjegin</span></div>
       <div class="cp-item" onclick="cpToggle(this)"><div class="cp-box">?</div><div>Mogu ispričati <b>radnju u 8 poglavlja</b> (SPB › selo › pismo › odbijanje › san › imendan › duel › finale)</div><span class="cp-hint">Onjegin</span></div>
       <div class="cp-item" onclick="cpToggle(this)"><div class="cp-box">?</div><div>Znam ključne likove — <b>Onjegin, Tatjana, Lenski, Olga</b> — i Puškina kao pripovjedača</div><span class="cp-hint">Onjegin</span></div>
-      <div class="cp-item" onclick="cpToggle(this)"><div class="cp-box">?</div><div>Razumijem <b>„suvišnog čovjeka”</b> — zašto je Onjegin arhetip i kako utječe na Dostojevskog (obvezatno 2026)</div><span class="cp-hint">Onjegin</span></div>
+      <div class="cp-item" onclick="cpToggle(this)"><div class="cp-box">?</div><div>Razumijem <b>„suvišnog čovjeka”</b> — zašto je Onjegin arhetip i kako utječe na Dostojevskog (obvezatno 2027)</div><span class="cp-hint">Onjegin</span></div>
       <div class="cp-item" onclick="cpToggle(this)"><div class="cp-box">?</div><div>Znam što je <b>oneginski stih</b> (14-stih AbAbCCddEffEgg, jampski tetrametar) i <b>roman u stihovima</b></div><span class="cp-hint">Pojmovnik</span></div>
       <div class="cp-item" onclick="cpToggle(this)"><div class="cp-box">?</div><div>Razumijem <b>byronizam</b>, <b>demonski junak</b>, <b>weltschmerz</b> kao temeljne pojmove romantizma</div><span class="cp-hint">Pojmovnik</span></div>
       <div class="cp-item" onclick="cpToggle(this)"><div class="cp-box">?</div><div>Imam <b>barem 2 teze</b> za esej o Puškinu (suvišan čovjek, Tatjana vertikala, 2 lica romantizma, roman u stihovima, most prema realizmu)</div><span class="cp-hint">Esej</span></div>
@@ -1903,7 +1882,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
       <div class="cp-final-ico">🎉</div>
       <div class="cp-final-title">H06 ZAVRŠENO!</div>
       <div class="cp-final-msg">
-        Savladao si europski romantizam. <strong>Puškin — Evgenij Onjegin, byronski heroj, oneginski stih, „suvišan čovjek” — u džepu.</strong> Spreman si za <b>H07 — Realizam</b>, razdoblje u kojem se romantička mašta povlači pred <em>objektivnim promatranjem društva</em>. Balzac (<em>Ljudska komedija</em>), Flaubert (<em>Madame Bovary</em>), Dostojevski (<em>Zločin i kazna</em> — <strong>obvezatno čitanje 2026</strong>, duhovni nasljednik Onjegina) i Tolstoj preuzimaju scenu. Onjeginov „suvišan čovjek” postaje Raskoljnikov.
+        Savladao si europski romantizam. <strong>Puškin — Evgenij Onjegin, byronski heroj, oneginski stih, „suvišan čovjek” — u džepu.</strong> Spreman si za <b>H07 — Realizam</b>, razdoblje u kojem se romantička mašta povlači pred <em>objektivnim promatranjem društva</em>. Balzac (<em>Ljudska komedija</em>), Flaubert (<em>Madame Bovary</em>), Dostojevski (<em>Zločin i kazna</em> — <strong>obvezatno čitanje 2027</strong>, duhovni nasljednik Onjegina) i Tolstoj preuzimaju scenu. Onjeginov „suvišan čovjek” postaje Raskoljnikov.
       </div>
       <div class="cp-actions">
         <button class="fcb primary" onclick="/* signup uklonjen */">H07 · Realizam ›</button>
@@ -1917,7 +1896,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
         <div class="upsell-ico wordmark">Discere</div>
         <div class="upsell-body">
           <div class="upsell-title">Simulator mature <span class="upsell-badge standard">STANDARD</span> <span class="upsell-badge" style="color:var(--t3);border-color:var(--bdm);background:transparent;font-size:8px">9,99 €/mj · uklj. u PRO</span></div>
-          <div class="upsell-desc"><strong>Završio si H06 — sada testiraj u stvarnim uvjetima.</strong> Puškin, romantizam, byronizam, oneginski stih i „suvišan čovjek” pojavljuju se u teoriji književnosti i čitanju književnog teksta. Puškinov Onjegin je baza za razumijevanje Dostojevskog (obvezatno 2026). Riješi ih s timerom i automatskim ocjenjivanjem.</div>
+          <div class="upsell-desc"><strong>Završio si H06 — sada testiraj u stvarnim uvjetima.</strong> Puškin, romantizam, byronizam, oneginski stih i „suvišan čovjek” pojavljuju se u teoriji književnosti i čitanju književnog teksta. Puškinov Onjegin je baza za razumijevanje Dostojevskog (obvezatno 2027). Riješi ih s timerom i automatskim ocjenjivanjem.</div>
         </div>
         <a href="/discere?subject=hrvatski&topic=onjegin&ctx=h06_checkpoint" class="upsell-cta" onclick="track('upsell_click',{ctx:'checkpoint_finale',target:'discere'},'conversion')">Isprobaj ›</a>
       </div>
@@ -1932,7 +1911,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
   <!-- == MODULE FOOTER (v3.6) == -->
   <footer class="mod-foot" role="contentinfo">
     <div class="foot-line"><b>Maturiraj.hr</b> · Hrvatski · H06 Romantizam (europski)</div>
-    <div class="foot-line">Autorski sadržaj · Usklađeno s <a href="https://www.ncvvo.hr/ispitni-katalozi-za-drzavnu-maturu-2025-2026/" target="_blank" rel="noopener noreferrer" onclick="track('ext_link_click',{target:'ncvvo_footer'},'engagement')">NCVVO</a> ispitnim katalogom · Ažurirano <time datetime="2026-04-18">travanj 2026.</time></div>
+    <div class="foot-line">Autorski sadržaj · Usklađeno s <a href="${katalogUrl}" target="_blank" rel="noopener noreferrer" onclick="track('ext_link_click',{target:'ncvvo_footer'},'engagement')">NCVVO</a> ispitnim katalogom · Školska godina 2026./2027.</div>
     <div class="foot-line foot-feedback">
       <span class="foot-fb-q">Imaš prijedlog ili si uočio grešku?</span>
       <button type="button" class="foot-fb-btn" onclick="openFeedbackModal()">📝 Prijavi ›</button>
@@ -2485,7 +2464,7 @@ body.pdf-exporting .content-wrap{max-width:100%!important;padding:0!important;ma
   .yt-card, .reveal-lock-item, .cp-item{page-break-inside:avoid}
   /* Print-only helper — instrukcija za studenta */
   body::before{
-    content:"Maturiraj.hr · H06 Romantizam (europski) · 8 tabova · Svrha: priprema za državnu maturu iz Hrvatskog jezika 2025/2026";
+    content:"Maturiraj.hr · H06 Romantizam (europski) · 8 tabova · Svrha: priprema za državnu maturu iz Hrvatskog jezika 2026./2027.";
     display:block;
     font-family:sans-serif;
     font-size:8.5pt;
@@ -2943,13 +2922,13 @@ button:focus-visible,a:focus-visible,.tab:focus-visible,.cp-item:focus-visible,.
 
 .sb-item.sb-d.active .sb-dot{background:var(--gold);opacity:1}
 
-.sb-item[data-star="2026"]{padding-right:58px}
+.sb-item[data-star="2027"]{padding-right:58px}
 
 
 /* Mobile — sidebar je u drawer-u, padding treba biti veći za tap target */
 @media(max-width:900px){
   .sb-item.sb-d{padding:7px 14px;font-size:12px}
-  .sb-item[data-star="2026"]::after{font-size:7px;padding:2px 4px}
+  .sb-item[data-star="2027"]::after{font-size:7px;padding:2px 4px}
 }
 
 
@@ -3940,10 +3919,10 @@ var CURRENT_CHAPTER = {
 
 /* == COUNTDOWN — sljedeći maturalni rok ==
    Konfigurabilno: promijeni datum ovdje za različite sezone.
-   Ljetni rok 2026: 8. lipnja 2026 (približno — NCVVO objavljuje točan datum)
+   Prvi rok 2027. prema kalendaru NCVVO-a
 ============================================= */
-var MATURA_NEXT = new Date('2026-06-08T08:00:00+02:00');
-var MATURA_LABEL = 'Ljetna matura 2026';
+var MATURA_NEXT = new Date('${prviIspit}');
+var MATURA_LABEL = 'Hrvatski jezik 2027';
 
 function daysToMatura(){
   var now = new Date();
@@ -4957,7 +4936,7 @@ function initSidebar(){
   items.forEach(function(item){
     var code = item.getAttribute('data-code');
     var isCurrent = code === currentCode;
-    var isPublished = PUBLISHED_CHAPTERS[code] === true;
+    var isPublished = item.classList.contains('sb-d') || PUBLISHED_CHAPTERS[code] === true;
 
     /* Active state */
     if(isCurrent){
@@ -5552,7 +5531,7 @@ var QUIZ=[
   {q:\`Što Onjegin čini Lenskom u VI. poglavlju?\`,opts:[\`Oženjuje ga za svoju sestru\`,\`Spašava mu život u požaru\`,\`Ubija ga u dvoboju\`,\`Piše mu oproštajno pismo\`],correct:2,exp:\`Onjegin ubija Lenskog u dvoboju (V-VI poglavlje). Povod: Onjegin je iz dosade i osvete Lenskom (koji ga je natjerao doći na Tatjanin imendan) cijelu večer plesao s Lenskovom zaručnicom Olgom. Lenski izaziva na dvoboj. Onjegin puca i ubija prijatelja.\`},
   {q:\`Koja je reakcija Onjegina na Tatjanino pismo?\`,opts:[\`Odmah je zaprosi\`,\`Hladno je odbija u vrtu s moralizirajućim razlozima\`,\`Piše joj jednako strastveno pismo\`,\`Bježi iz sela bez odgovora\`],correct:1,exp:\`Onjegin u IV. poglavlju dolazi Tatjani u vrt i hladno ju odbija: „Nisam stvoren za blaženstvo braka”, „brzo ćete me zaboraviti”. Poslovno, moralizirajući, bez topline. Ironija: u finalu (VIII. poglavlje) Onjegin sam pada ničice pred Tatjanom.\`},
   {q:\`Što Tatjana odgovara Onjeginu u finalnom susretu (VIII. poglavlje)?\`,opts:[\`Prihvaća njegovu ljubav i bježi s njim\`,\`„Ja vas ljubim, ali drugomu sam dana — i vjerna ću mu biti zauvijek”\`,\`Šuti i okreće mu leđa bez riječi\`,\`Ubija ga vlastitom rukom\`],correct:1,exp:\`U VIII. poglavlju Onjegin pada na koljena pred Tatjanom (sada udanom kneginjom). Ona priznaje da ga još voli („Ja vas ljubim, zašto bih lagala?”), ali slijedi moralnu obvezu: „drugomu sam dana i vjerna ću mu biti zauvijek”. Izlazi. Roman završava.\`},
-  {q:\`Što znači pojam „suvišan čovjek” u ruskoj književnosti?\`,opts:[\`Lik koji umire u prvoj polovici djela\`,\`Talentiran plemić koji nema svrhu u društvu — tip: Onjegin, Pečorin, Raskoljnikov\`,\`Sporedni lik koji ne utječe na radnju\`,\`Sluga koji prati glavnog junaka\`],correct:1,exp:\`„Suvišan čovjek” (ruski: „lišnij čelovek”) — tip u ruskoj književnosti 19. st. Talentiran, obrazovan plemić bez svrhe u društvu. Onjegin je prvi. Slijede: Pečorin (Ljermontov, 1840.), Oblomov (Gončarov), Raskoljnikov (Dostojevski — obvezatno 2026).\`},
+  {q:\`Što znači pojam „suvišan čovjek” u ruskoj književnosti?\`,opts:[\`Lik koji umire u prvoj polovici djela\`,\`Talentiran plemić koji nema svrhu u društvu — tip: Onjegin, Pečorin, Raskoljnikov\`,\`Sporedni lik koji ne utječe na radnju\`,\`Sluga koji prati glavnog junaka\`],correct:1,exp:\`„Suvišan čovjek” (ruski: „lišnij čelovek”) — tip u ruskoj književnosti 19. st. Talentiran, obrazovan plemić bez svrhe u društvu. Onjegin je prvi. Slijede: Pečorin (Ljermontov, 1840.), Oblomov (Gončarov), Raskoljnikov (Dostojevski — obvezatno 2027).\`},
   {q:\`Koji je lik Onjeginov najbolji prijatelj na selu?\`,opts:[\`Zareckij\`,\`Vladimir Lenski\`,\`Fra Lorenzo\`,\`Wilhelm\`],correct:1,exp:\`Vladimir Lenski — mladi pjesnik-romantičar, 18 godina, školovan u Göttingenu (njemački idealizam — Kant, Schiller). Antiteza Onjeginu — vjeruje u ljubav, prijateljstvo, ideju. Zaručen za Olgu Larinu. Unatoč različitostima, Onjegin i Lenski postaju bliski prijatelji.\`},
   {q:\`Koliko poglavlja ima Evgenij Onjegin?\`,opts:[\`4 poglavlja\`,\`6 poglavlja\`,\`8 poglavlja\`,\`12 poglavlja\`],correct:2,exp:\`Evgenij Onjegin ima 8 poglavlja (originalno pisano 9, ali „Onjeginovo putovanje” je izbačeno). 389 onegainskih strofa čini cijeli roman. Puškin ga piše 8 godina (1823.–1831.), a objavljuje ga postupno po poglavljima. Cjelovito izdanje 1833.\`},
   {q:\`Tko je bio glavni inspirativni uzor za mladog Puškina u romantičkoj fazi?\`,opts:[\`Johann Wolfgang von Goethe\`,\`Lord Byron\`,\`William Shakespeare\`,\`Voltaire\`],correct:1,exp:\`Lord Byron (1788.–1824.) — engleski romantičar, arhetip romantičarskog genija. Njegov utjecaj na Puškina (byronizam) je eksplicitan: Onjegin čak nosi portret Byrona u sobi. Puškin piše „Južne poeme” (1821.–1824.) kao puškinski odgovor na Byronovog Childe Harolda.\`},

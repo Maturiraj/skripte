@@ -1,11 +1,11 @@
 // Maturiraj.hr — Engleski viša razina
-// Poglavlje 01: Engleski Ana državnoj maturi
+// Poglavlje 01: Engleski na državnoj maturi
 // Auto-generirano — ne editirati ručno
 
 export const meta = {
   id: 1,
   slug: "poglavlje01",
-  title: "Engleski Ana dr\u017eavnoj maturi",
+  title: "Engleski na državnoj maturi",
   subtitle: "Reading \u00b7 Listening \u00b7 Writing \u00b7 bodovni sustav \u00b7 kako pametno u\u0107i u ispit",
   blok: 1,
   blokNaziv: "Uvod i orijentacija",
@@ -654,6 +654,9 @@ td b{color:var(--t1)}
 .paywall-cta:hover{transform:translateY(-1px);box-shadow:0 4px 18px rgba(201,162,39,0.4)}
 .paywall-note{text-align:center;font-family:var(--mono);font-size:10px;color:var(--t3);margin-top:10px}
 .paywall-note strong{color:#4CAF7D}
+
+/* Uski zasloni: kartice i tablice klize unutar sebe, stranica se ne širi. */
+@media(max-width:640px){.tabs-wrap{max-width:100%;overflow-x:auto}.layer table{display:block;max-width:100%;overflow-x:auto}.layer>div{max-width:100%;overflow-x:auto}}
 </style>
 </head>
 <body>
@@ -672,31 +675,31 @@ td b{color:var(--t1)}
     <span>←</span> Sva poglavlja
   </div>
   <div class="sb-label">// Blok 1 — Start + Ispit</div>
-  <div class="sb-item active" onclick="closeMobDrawer();navigateChapter(1)" style="cursor:pointer"><span class="sb-dot"></span> 01 · Kako izgleda Engleski A</div>
+  <div class="sb-item active" onclick="closeMobDrawer();navigateChapter(1)" style="cursor:pointer"><span class="sb-dot"></span> 01 · Engleski na državnoj maturi</div>
   <div class="sb-item" onclick="closeMobDrawer();navigateChapter(2)" style="cursor:pointer"><span class="sb-dot"></span> 02 · Kako koristiti skriptu</div>
   <div class="sb-label">// Blok 2 — Grammar Core</div>
   <div class="sb-item" onclick="closeMobDrawer();navigateChapter(3)" style="cursor:pointer"><span class="sb-dot"></span> 03 · Vremena koja se miješaju</div>
   <div class="sb-item" onclick="closeMobDrawer();navigateChapter(4)" style="cursor:pointer"><span class="sb-dot"></span> 04 · Perfect vremena</div>
   <div class="sb-item" onclick="closeMobDrawer();navigateChapter(5)" style="cursor:pointer"><span class="sb-dot"></span> 05 · Conditionals</div>
-  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(6)" style="cursor:pointer"><span class="sb-dot"></span> 06 · Passive, Reported Speech</div>
-  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(7)" style="cursor:pointer"><span class="sb-dot"></span> 07 · Modals, Articles, Quantifiers</div>
-  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(8)" style="cursor:pointer"><span class="sb-dot"></span> 08 · Prepositions i Linkers</div>
+  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(6)" style="cursor:pointer"><span class="sb-dot"></span> 06 · Passive i Reported Speech</div>
+  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(7)" style="cursor:pointer"><span class="sb-dot"></span> 07 · Modali, članovi, kvantifikatori</div>
+  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(8)" style="cursor:pointer"><span class="sb-dot"></span> 08 · Prijedlozi, linkeri, relative clauses</div>
   <div class="sb-label">// Blok 3 — Use of English</div>
-  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(9)" style="cursor:pointer"><span class="sb-dot"></span> 09 · Što zadatak testira</div>
-  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(10)" style="cursor:pointer"><span class="sb-dot"></span> 10 · Gap fill i MCQ</div>
-  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(11)" style="cursor:pointer"><span class="sb-dot"></span> 11 · Word formation</div>
-  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(12)" style="cursor:pointer"><span class="sb-dot"></span> 12 · Najčešće zamke</div>
+  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(9)" style="cursor:pointer"><span class="sb-dot"></span> 09 · Word formation</div>
+  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(10)" style="cursor:pointer"><span class="sb-dot"></span> 10 · Dopunjavanje ponuđenim riječima</div>
+  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(11)" style="cursor:pointer"><span class="sb-dot"></span> 11 · Key word transformation</div>
+  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(12)" style="cursor:pointer"><span class="sb-dot"></span> 12 · Multiple choice cloze</div>
   <div class="sb-label">// Blok 4 — Writing</div>
-  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(13)" style="cursor:pointer"><span class="sb-dot"></span> 13 · Dobar maturalni esej</div>
-  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(14)" style="cursor:pointer"><span class="sb-dot"></span> 14 · Struktura eseja</div>
-  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(15)" style="cursor:pointer"><span class="sb-dot"></span> 15 · Linking words i vocabulary</div>
-  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(16)" style="cursor:pointer"><span class="sb-dot"></span> 16 · Greške + model essay</div>
+  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(13)" style="cursor:pointer"><span class="sb-dot"></span> 13 · Esej — argumentacija</div>
+  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(14)" style="cursor:pointer"><span class="sb-dot"></span> 14 · Esej — bodovanje i greške</div>
+  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(15)" style="cursor:pointer"><span class="sb-dot"></span> 15 · E-mail i formalno pismo</div>
+  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(16)" style="cursor:pointer"><span class="sb-dot"></span> 16 · Članak i recenzija</div>
   <div class="sb-label">// Blok 5 — Reading + Listening</div>
-  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(17)" style="cursor:pointer"><span class="sb-dot"></span> 17 · Reading strategije</div>
-  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(18)" style="cursor:pointer"><span class="sb-dot"></span> 18 · Listening strategije</div>
+  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(17)" style="cursor:pointer"><span class="sb-dot"></span> 17 · Reading i listening — strategija</div>
+  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(18)" style="cursor:pointer"><span class="sb-dot"></span> 18 · Reading — tipovi pitanja</div>
   <div class="sb-label">// Blok 6 — Vocab + Exam</div>
-  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(19)" style="cursor:pointer"><span class="sb-dot"></span> 19 · Vocabulary for Matura</div>
-  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(20)" style="cursor:pointer"><span class="sb-dot"></span> 20 · Final Exam Survival</div>
+  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(19)" style="cursor:pointer"><span class="sb-dot"></span> 19 · Vokabular i frazalni glagoli</div>
+  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(20)" style="cursor:pointer"><span class="sb-dot"></span> 20 · Završna priprema</div>
 </div>
 
 
@@ -716,32 +719,32 @@ td b{color:var(--t1)}
     <span style="font-size:10px">←</span> Sva poglavlja
   </div>
   <div class="sb-label">// Blok 1 — Start + Ispit</div>
-  <div class="sb-item active" onclick="navigateChapter(1)" style="cursor:pointer"><span class="sb-dot"></span>01 · Kako izgleda Engleski A</div>
+  <div class="sb-item active" onclick="navigateChapter(1)" style="cursor:pointer"><span class="sb-dot"></span>01 · Engleski na državnoj maturi</div>
   <div class="sb-item" onclick="navigateChapter(2)" style="cursor:pointer"><span class="sb-dot"></span>02 · Kako koristiti skriptu</div>
   <div class="sb-label">// Blok 2 — Grammar Core</div>
   <div class="sb-item" onclick="navigateChapter(3)" style="cursor:pointer"><span class="sb-dot"></span>03 · Vremena koja se miješaju</div>
   <div class="sb-item" onclick="navigateChapter(4)" style="cursor:pointer"><span class="sb-dot"></span>04 · Perfect vremena</div>
   <div class="sb-item" onclick="navigateChapter(5)" style="cursor:pointer"><span class="sb-dot"></span>05 · Conditionals</div>
-  <div class="sb-item" onclick="navigateChapter(6)" style="cursor:pointer"><span class="sb-dot"></span>06 · Passive, Reported Speech</div>
-  <div class="sb-item" onclick="navigateChapter(7)" style="cursor:pointer"><span class="sb-dot"></span>07 · Modals, Articles, Quantifiers</div>
-  <div class="sb-item" onclick="navigateChapter(8)" style="cursor:pointer"><span class="sb-dot"></span>08 · Prepositions i Linkers</div>
+  <div class="sb-item" onclick="navigateChapter(6)" style="cursor:pointer"><span class="sb-dot"></span>06 · Passive i Reported Speech</div>
+  <div class="sb-item" onclick="navigateChapter(7)" style="cursor:pointer"><span class="sb-dot"></span>07 · Modali, članovi, kvantifikatori</div>
+  <div class="sb-item" onclick="navigateChapter(8)" style="cursor:pointer"><span class="sb-dot"></span>08 · Prijedlozi, linkeri, relative clauses</div>
   <div class="sb-label">// Blok 3 — Use of English</div>
-  <div class="sb-item" onclick="navigateChapter(9)" style="cursor:pointer"><span class="sb-dot"></span>09 · Što zadatak testira</div>
-  <div class="sb-item" onclick="navigateChapter(10)" style="cursor:pointer"><span class="sb-dot"></span>10 · Gap fill i MCQ</div>
-  <div class="sb-item" onclick="navigateChapter(11)" style="cursor:pointer"><span class="sb-dot"></span>11 · Word formation</div>
-  <div class="sb-item" onclick="navigateChapter(12)" style="cursor:pointer"><span class="sb-dot"></span>12 · Najčešće zamke</div>
+  <div class="sb-item" onclick="navigateChapter(9)" style="cursor:pointer"><span class="sb-dot"></span>09 · Word formation</div>
+  <div class="sb-item" onclick="navigateChapter(10)" style="cursor:pointer"><span class="sb-dot"></span>10 · Dopunjavanje ponuđenim riječima</div>
+  <div class="sb-item" onclick="navigateChapter(11)" style="cursor:pointer"><span class="sb-dot"></span>11 · Key word transformation</div>
+  <div class="sb-item" onclick="navigateChapter(12)" style="cursor:pointer"><span class="sb-dot"></span>12 · Multiple choice cloze</div>
   <div class="sb-label">// Blok 4 — Writing</div>
-  <div class="sb-item" onclick="navigateChapter(13)" style="cursor:pointer"><span class="sb-dot"></span>13 · Dobar maturalni esej</div>
-  <div class="sb-item" onclick="navigateChapter(14)" style="cursor:pointer"><span class="sb-dot"></span>14 · Struktura eseja</div>
-  <div class="sb-item" onclick="navigateChapter(15)" style="cursor:pointer"><span class="sb-dot"></span>15 · Linking words i vocabulary</div>
-  <div class="sb-item" onclick="navigateChapter(16)" style="cursor:pointer"><span class="sb-dot"></span>16 · Greške + model essay</div>
+  <div class="sb-item" onclick="navigateChapter(13)" style="cursor:pointer"><span class="sb-dot"></span>13 · Esej — argumentacija</div>
+  <div class="sb-item" onclick="navigateChapter(14)" style="cursor:pointer"><span class="sb-dot"></span>14 · Esej — bodovanje i greške</div>
+  <div class="sb-item" onclick="navigateChapter(15)" style="cursor:pointer"><span class="sb-dot"></span>15 · E-mail i formalno pismo</div>
+  <div class="sb-item" onclick="navigateChapter(16)" style="cursor:pointer"><span class="sb-dot"></span>16 · Članak i recenzija</div>
   <div class="sb-label">// Blok 5 — Reading + Listening</div>
-  <div class="sb-item" onclick="navigateChapter(17)" style="cursor:pointer"><span class="sb-dot"></span>17 · Reading strategije</div>
-  <div class="sb-item" onclick="navigateChapter(18)" style="cursor:pointer"><span class="sb-dot"></span>18 · Listening strategije</div>
+  <div class="sb-item" onclick="navigateChapter(17)" style="cursor:pointer"><span class="sb-dot"></span>17 · Reading i listening — strategija</div>
+  <div class="sb-item" onclick="navigateChapter(18)" style="cursor:pointer"><span class="sb-dot"></span>18 · Reading — tipovi pitanja</div>
   <div class="sb-label">// Blok 6 — Vocab + Exam</div>
-  <div class="sb-item" onclick="navigateChapter(19)" style="cursor:pointer"><span class="sb-dot"></span>19 · Vocabulary for Matura</div>
-  <div class="sb-item" onclick="navigateChapter(20)" style="cursor:pointer"><span class="sb-dot"></span>20 · Final Exam Survival</div>
-<div class="sb-footer">01 / 20 · kako izgleda engleski a<br>maturiraj.hr</div>
+  <div class="sb-item" onclick="navigateChapter(19)" style="cursor:pointer"><span class="sb-dot"></span>19 · Vokabular i frazalni glagoli</div>
+  <div class="sb-item" onclick="navigateChapter(20)" style="cursor:pointer"><span class="sb-dot"></span>20 · Završna priprema</div>
+<div class="sb-footer">01 / 20 · engleski na državnoj maturi<br>maturiraj.hr</div>
 </nav>
 
 
@@ -802,9 +805,9 @@ td b{color:var(--t1)}
     <!-- 3 cards: the game in 30 seconds -->
     <div class="sec-label">// ispit u 30 sekundi — što te čeka</div>
     <div class="stat-grid">
-      <div class="stat-card"><div class="stat-icon blue">RD</div><div class="stat-name">Reading</div><div class="stat-desc">Više tipova teksta · skimming · inference · parafraziranje · <b style="color:var(--blue)">~35% bodova</b></div></div>
-      <div class="stat-card"><div class="stat-icon red">WR</div><div class="stat-name">Writing</div><div class="stat-desc">Esej <b style="color:var(--union-red)">200–250 riječi</b> · raspravljački tekst · 4 kriterija · <b style="color:var(--union-red)">~40% bodova</b></div></div>
-      <div class="stat-card"><div class="stat-icon gold">LI</div><div class="stat-name">Listening</div><div class="stat-desc">Snimke · specifične informacije · distractori · <b style="color:var(--gold)">~25% bodova</b></div></div>
+      <div class="stat-card"><div class="stat-icon blue">RD</div><div class="stat-name">Reading</div><div class="stat-desc"><b style="color:var(--blue)">5 skupina zadataka · 40 bodova · 70 minuta · trećina rezultata</b></div></div>
+      <div class="stat-card"><div class="stat-icon red">WR</div><div class="stat-name">Writing</div><div class="stat-desc"><b style="color:var(--union-red)">Raspravljački esej 200–250 riječi · 20 bodova · 75 minuta · trećina rezultata</b></div></div>
+      <div class="stat-card"><div class="stat-icon gold">LI</div><div class="stat-name">Listening</div><div class="stat-desc"><b style="color:var(--gold)">4 skupine zadataka · 25 bodova · oko 35 minuta · trećina rezultata</b></div></div>
     </div>
 
     <!-- 3 rules -->
@@ -812,9 +815,9 @@ td b{color:var(--t1)}
     <div class="panic-box">
       <div class="panic-hd">🇬🇧 exam essentials — zapamti ovo prije svega drugog</div>
       <div class="panic-body">
-        <div class="panic-step"><div class="panic-num">1</div><div class="panic-text"><b>Writing nosi najviše bodova</b> — esej se vrednuje prema 4 kriterija. Bez dobre strukture izgubiš bodove na dva kriterija odjednom. Ovdje je najveći lift.</div></div>
-        <div class="panic-step"><div class="panic-num">2</div><div class="panic-text"><b>Reading nije "čitanje" — to je pretraživanje</b>. Trebaš prepoznati parafrazu i ignorirati distractore. Odgovor nikad nije doslovno prepisan iz teksta.</div></div>
-        <div class="panic-step"><div class="panic-num">3</div><div class="panic-text"><b>Listening: čitaj pitanja PRIJE snimke</b>. Znaš što tražiš → slušaš s ciljem. Speaker često mijenja mišljenje — točan odgovor je uvijek finalni, ne inicijalni.</div></div>
+        <div class="panic-step"><div class="panic-num">1</div><div class="panic-text"><b>Svaka cjelina nosi trećinu rezultata</b> — ali cijela trećina pisanja ovisi o jednom eseju koji se boduje prema 4 kriterija. Zato se struktura eseja isplati uvježbati.</div></div>
+        <div class="panic-step"><div class="panic-num">2</div><div class="panic-text"><b>Reading nije "čitanje" — to je pretraživanje</b>. Trebaš prepoznati parafrazu i ignorirati distractore. Provjeri odgovara li opcija smislu teksta. Može upotrijebiti iste riječi ili parafrazu.</div></div>
+        <div class="panic-step"><div class="panic-num">3</div><div class="panic-text"><b>Listening: čitaj pitanja PRIJE snimke</b>. Znaš što tražiš → slušaš s ciljem. Ako govornik promijeni mišljenje, provjeri traži li pitanje prvotni ili završni stav.</div></div>
       </div>
     </div>
 
@@ -829,12 +832,12 @@ td b{color:var(--t1)}
         </div>
       </div>
       <div class="cg-body">
-        <div class="cg-question">Koja cjelina ispita nosi <b>najviše bodova</b> na višoj razini Engleskog?</div>
+        <div class="cg-question">Koliki udio u rezultatu nosi pisanje na višoj razini Engleskog?</div>
         <div class="cg-opts" role="group" aria-label="Odaberi odgovor">
-          <div class="cg-opt" role="button" tabindex="0" onclick="cgAnswer(this,false)" onkeydown="if(event.key==='Enter')cgAnswer(this,false)"><div class="cg-letter">A</div>Reading — jer ima najviše zadataka</div>
-          <div class="cg-opt" role="button" tabindex="0" onclick="cgAnswer(this,true)" onkeydown="if(event.key==='Enter')cgAnswer(this,true)"><div class="cg-letter">B</div>Writing — esej donosi ~40% ukupnih bodova</div>
-          <div class="cg-opt" role="button" tabindex="0" onclick="cgAnswer(this,false)" onkeydown="if(event.key==='Enter')cgAnswer(this,false)"><div class="cg-letter">C</div>Listening — jer ga ne možeš ponoviti</div>
-          <div class="cg-opt" role="button" tabindex="0" onclick="cgAnswer(this,false)" onkeydown="if(event.key==='Enter')cgAnswer(this,false)"><div class="cg-letter">D</div>Sve cjeline nose jednako</div>
+          <div class="cg-opt" role="button" tabindex="0" onclick="cgAnswer(this,false)" onkeydown="if(event.key==='Enter')cgAnswer(this,false)"><div class="cg-letter">A</div>Najmanji, jer donosi samo 20 bodova</div>
+          <div class="cg-opt" role="button" tabindex="0" onclick="cgAnswer(this,true)" onkeydown="if(event.key==='Enter')cgAnswer(this,true)"><div class="cg-letter">B</div>Trećinu, jednako kao čitanje i slušanje</div>
+          <div class="cg-opt" role="button" tabindex="0" onclick="cgAnswer(this,false)" onkeydown="if(event.key==='Enter')cgAnswer(this,false)"><div class="cg-letter">C</div>Oko 40 %, više od ostalih cjelina</div>
+          <div class="cg-opt" role="button" tabindex="0" onclick="cgAnswer(this,false)" onkeydown="if(event.key==='Enter')cgAnswer(this,false)"><div class="cg-letter">D</div>Polovicu, jer ima četiri kriterija</div>
         </div>
         <div class="cg-feedback" id="cgFb" aria-live="polite"></div>
         <button class="cg-unlock" id="cgBtn" onclick="unlockNext()">Nastavi na Razumjeti ispit →</button>
@@ -878,32 +881,32 @@ td b{color:var(--t1)}
     <div id="sec-mjeri" class="sec-label">// što ispit zapravo mjeri</div>
     <div class="bq">
       "The higher level examination tests not just knowledge of English, but the ability to use it effectively under time pressure — to read between the lines, to structure an argument, and to select the right word, not just a correct one."
-      <cite>— princip više razine ispita (NCVVO)</cite>
+      <cite>— ideja ove skripte</cite>
     </div>
     <p class="prose">Viša razina nije teža samo zbog gramatike. Teža je jer zahtijeva <strong>jezičnu fleksibilnost</strong>: čitanje implicitnog, prepoznavanje nijansi, pisanje strukturiranog argumenta — sve pod vremenskim pritiskom. Ova skripta te priprema za točno to.</p>
 
     <!-- DONUT + BAR CHARTS -->
     <div id="sec-bodovi" class="sec-label" style="margin-top:32px">// raspodjela bodova + gdje učenici gube poene</div>
     <div class="donut-wrap">
-      <svg class="donut-svg" width="140" height="140" viewBox="0 0 140 140" role="img" aria-label="Kružni grafikon raspodjele bodova: Reading 35%, Writing 40%, Listening 25%">
+      <svg class="donut-svg" width="140" height="140" viewBox="0 0 140 140" role="img" aria-label="Kružni grafikon udjela cjelina: čitanje, pisanje i slušanje nose po jednu trećinu">
         <circle cx="70" cy="70" r="54" fill="none" stroke="var(--bg-card)" stroke-width="22"/>
         <circle cx="70" cy="70" r="54" fill="none" stroke="var(--blue)" stroke-width="22"
-          stroke-dasharray="125.4 213.6" stroke-dashoffset="0" stroke-linecap="butt"
+          stroke-dasharray="113.1 226.2" stroke-dashoffset="0" stroke-linecap="butt"
           style="transform:rotate(-90deg);transform-origin:70px 70px"/>
         <circle cx="70" cy="70" r="54" fill="none" stroke="var(--union-red)" stroke-width="22"
-          stroke-dasharray="135.7 203.3" stroke-dashoffset="-125.4" stroke-linecap="butt"
+          stroke-dasharray="113.1 226.2" stroke-dashoffset="-113.1" stroke-linecap="butt"
           style="transform:rotate(-90deg);transform-origin:70px 70px"/>
         <circle cx="70" cy="70" r="54" fill="none" stroke="var(--gold)" stroke-width="22"
-          stroke-dasharray="77.9 261.1" stroke-dashoffset="-261.1" stroke-linecap="butt"
+          stroke-dasharray="113.1 226.2" stroke-dashoffset="-226.2" stroke-linecap="butt"
           style="transform:rotate(-90deg);transform-origin:70px 70px"/>
-        <text x="70" y="66" text-anchor="middle" font-family="'Playfair Display',serif" font-size="20" font-weight="900" fill="var(--t1)">100</text>
+        <text x="70" y="66" text-anchor="middle" font-family="'Playfair Display',serif" font-size="20" font-weight="900" fill="var(--t1)">85</text>
         <text x="70" y="80" text-anchor="middle" font-family="'DM Mono',monospace" font-size="9" fill="var(--t3)" letter-spacing="1">BODOVA</text>
       </svg>
       <div class="donut-legend">
-        <div class="donut-item"><div class="donut-swatch" style="background:var(--blue)"></div><div class="donut-name">Reading (čitanje)</div><div class="donut-num">~35%</div></div>
-        <div class="donut-item"><div class="donut-swatch" style="background:var(--union-red)"></div><div class="donut-name">Writing (pisanje)</div><div class="donut-num">~40%</div></div>
-        <div class="donut-item"><div class="donut-swatch" style="background:var(--gold)"></div><div class="donut-name">Listening (slušanje)</div><div class="donut-num">~25%</div></div>
-        <div style="margin-top:12px;font-family:var(--mono);font-size:11px;color:var(--t3);line-height:1.7">Pisanje nosi <b style="color:var(--union-red)">najviše bodova po zadatku</b>.<br>Ne možeš ga preskočiti ili naknadno riješiti.</div>
+        <div class="donut-item"><div class="donut-swatch" style="background:var(--blue)"></div><div class="donut-name">Reading (čitanje)</div><div class="donut-num">40 bod. · 1/3</div></div>
+        <div class="donut-item"><div class="donut-swatch" style="background:var(--union-red)"></div><div class="donut-name">Writing (pisanje)</div><div class="donut-num">20 bod. · 1/3</div></div>
+        <div class="donut-item"><div class="donut-swatch" style="background:var(--gold)"></div><div class="donut-name">Listening (slušanje)</div><div class="donut-num">25 bod. · 1/3</div></div>
+        <div style="margin-top:12px;font-family:var(--mono);font-size:11px;color:var(--t3);line-height:1.7">Bod u pisanju vrijedi dvostruko više od boda u čitanju, jer 20 bodova pisanja vrijedi koliko i 40 bodova čitanja.<br>Formula: (čitanje/40 + slušanje/25 + pisanje/20) × 85/3. Izvor: ispitni katalog NCVVO-a 2026./2027.</div>
       </div>
     </div>
     <div class="bar-chart" id="barChart">
@@ -914,7 +917,7 @@ td b{color:var(--t1)}
       <div class="bar-row"><div class="bar-label">Collocations</div><div class="bar-track"><div class="bar-fill green" style="width:0%" data-w="47%"><span class="bar-pct">srednji rizik</span></div></div><div class="bar-val" style="color:var(--brit-green)">srednji</div></div>
       <div class="bar-row"><div class="bar-label">Articles</div><div class="bar-track"><div class="bar-fill amber" style="width:0%" data-w="38%"><span class="bar-pct">manji rizik</span></div></div><div class="bar-val" style="color:var(--amber)">↓ manji</div></div>
     </div>
-    <div style="font-family:var(--mono);font-size:10.5px;color:var(--t3);margin-top:-10px;margin-bottom:28px">* Relativna procjena rizičnosti na temelju analize NCVVO ispitnih obrazaca i iskustva predavača — poredak je konzistentan, proporcije su indikativne.</div>
+    <div style="font-family:var(--mono);font-size:10.5px;color:var(--t3);margin-top:-10px;margin-bottom:28px">* Orijentacijska procjena autora skripte, a ne službeni podatak NCVVO-a.</div>
 
     <!-- WRITING score card -->
     <div id="sec-writing" class="sec-label" style="margin-top:32px">// cjelina 1 — writing · 4 kriterija bodovanja</div>
@@ -924,7 +927,7 @@ td b{color:var(--t1)}
         <div class="sc-badge">200–250 words</div>
       </div>
       <div class="score-grid">
-        <div class="score-item"><div class="si-pct" style="color:var(--union-red)">25%</div><div class="si-label">kriterij 1</div><div class="si-name">Task Achievement</div><div class="si-desc">Jesi li odgovorio na temu? Jesi li zauzeo jasan stav? Jesi li pisao u pravom žanru i dužini?</div></div>
+        <div class="score-item"><div class="si-pct" style="color:var(--union-red)">25%</div><div class="si-label">kriterij 1</div><div class="si-name">Task Achievement</div><div class="si-desc">Imaš li uvod, obje strane i zaključak? Jesu li gledišta obrazložena i potkrijepljena? Jesi li iznio vlastito mišljenje i napisao najmanje 200 riječi?</div></div>
         <div class="score-item"><div class="si-pct" style="color:var(--blue)">25%</div><div class="si-label">kriterij 2</div><div class="si-name">Coherence &amp; Cohesion</div><div class="si-desc">Logički slijed misli, jasna struktura odlomaka, linking words, referencing — čitatelj ne smije biti zbunjen.</div></div>
         <div class="score-item"><div class="si-pct" style="color:var(--gold)">25%</div><div class="si-label">kriterij 3</div><div class="si-name">Vocabulary</div><div class="si-desc">Raznolik i precizan vokabular. Nije dovoljno samo "correct" — treba biti "appropriate". Kolokacije, register, napredni glagoli.</div></div>
         <div class="score-item"><div class="si-pct" style="color:var(--brit-green)">25%</div><div class="si-label">kriterij 4</div><div class="si-name">Grammar Accuracy</div><div class="si-desc">Točnost i raspon gramatičkih struktura. Sustavne greške spuštaju razinu. Raznolikost diže — complex sentences, passive, conditionals.</div></div>
@@ -934,7 +937,7 @@ td b{color:var(--t1)}
       <div class="callout-icon">🎯</div>
       <div class="callout-body">
         <div class="callout-title">Task Achievement — najčešća greška</div>
-        <div class="callout-text">Učenici pišu dobro, ali <b>ne odgovaraju na temu</b>. Ili pišu opis umjesto rasprave. Ili ne zauzmu stav. Ili napišu 180 riječi. U svim tim slučajevima automatski padaju bodovi za kriterij 1 — a loša ocjena na jednom kriteriju povlači i pad ukupne ocjene. Uvijek čitaj temu dva puta.</div>
+        <div class="callout-text">Učenici pišu dobro, ali <b>ne odgovaraju na temu</b>. Ili pišu opis umjesto rasprave. Ili ne iznesu vlastito mišljenje. Ili napišu 180 riječi. U svim tim slučajevima padaju bodovi za kriterij 1, a nizak rezultat na kriteriju 1 (0–2 boda) ograničava i bodove na ostalim kriterijima. Uvijek čitaj temu dva puta.</div>
       </div>
     </div>
 
@@ -949,11 +952,11 @@ td b{color:var(--t1)}
       <div class="gram-body">
         <div class="concepts" style="margin:0">
           <div class="concept-row"><div class="ck blue">Main idea / gist</div><div class="cv">Skim tekst prije čitanja pitanja. Odgovor je u <b>cijelom odlomku</b>, ne u jednoj rečenici. Distractori su točni za <em>detalj</em>, ali ne za <em>glavnu misao</em>.</div></div>
-          <div class="concept-row"><div class="ck gold">Detail questions</div><div class="cv">Scan tekst za ključnu riječ iz pitanja. Pronađi rečenicu — provjeri <b>prije i poslije</b> za kontekst. Odgovor je parafraziran, nikad doslovan.</div></div>
+          <div class="concept-row"><div class="ck gold">Detail questions</div><div class="cv">Scan tekst za ključnu riječ iz pitanja. Pronađi rečenicu — provjeri <b>prije i poslije</b> za kontekst. Odgovor može preuzeti riječi iz teksta ili ih parafrazirati. Provjeri značenje u kontekstu.</div></div>
           <div class="concept-row"><div class="ck red">Inference questions</div><div class="cv">Odgovor <b>nije napisan</b> u tekstu. Izvodi se iz tona, izbora riječi, konteksta. Traži: "Što ovo implicira?" ne "Što piše?"</div></div>
           <div class="concept-row"><div class="ck amber">Vocabulary in context</div><div class="cv">Zamijeni podvučenu riječ s opcijama — <b>u istoj rečenici</b>. Pitaj se: Mijenja li se smisao? Jedna opcija savršeno "sjeda" u kontekst.</div></div>
-          <div class="concept-row"><div class="ck green">Matching / headings</div><div class="cv">Čitaj <b>samo prvu i posljednju rečenicu</b> svakog odlomka. Tema odlomka je tamo. Nemoj čitati cijeli tekst za svako pitanje.</div></div>
-          <div class="concept-row"><div class="ck cream">True/False/Not given</div><div class="cv"><b>Not given ≠ False.</b> False = tekst kaže suprotno. Not given = tekst <em>uopće ne spominje</em> tu informaciju. To je najteži tip — ne nagađaj!</div></div>
+          <div class="concept-row"><div class="ck green">Povezivanje (matching)</div><div class="cv">Prva skupina na ispitu: 12 pitanja povezuješ s kratkim tekstovima. Prvo pročitaj pitanja i podvuci ključne pojmove, zatim u svakom tekstu traži parafrazu.</div></div>
+          <div class="concept-row"><div class="ck cream">Umetanje rečenica</div><div class="cv"><b>U tekst vraćaš 6 izvađenih rečenica. Gledaj zamjenice (this, they, such), linkere i ponovljene pojmove neposredno prije i poslije praznine.</b></div></div>
         </div>
       </div>
     </div>
@@ -973,7 +976,7 @@ td b{color:var(--t1)}
       <div class="cmp-card">
         <div class="cmp-head gold">🎧 Listening — snimka</div>
         <div class="cmp-body">
-          <div class="cmp-row"><b>Nema povratka</b>Propustiš li informaciju — otišla je (ili trebaš 2. slušanje)</div>
+          <div class="cmp-row"><b>Nema povratka</b>Svaki se tekst sluša dvaput. Propuštenu informaciju traži u drugom slušanju.</div>
           <div class="cmp-row"><b>Tempo govora</b>Speaker određuje tempo — moraš pratiti</div>
           <div class="cmp-row"><b>Zvučni signali</b>However, but, actually = signal promjene smjera</div>
           <div class="cmp-row"><b>Distractori su zvučni</b>Čuješ prvu opciju — ali speaker je može opovrgnuti</div>
@@ -994,37 +997,37 @@ td b{color:var(--t1)}
       <div class="sig-card"><div class="sig-head blue">Reading — discourse signals</div><div class="chips"><span class="chip blue">however</span><span class="chip blue">despite</span><span class="chip blue">although</span><span class="chip blue">whereas</span><span class="chip blue">on the other hand</span><span class="chip blue">in contrast</span><span class="chip blue">therefore</span><span class="chip blue">as a result</span><span class="chip blue">consequently</span><span class="chip blue">furthermore</span></div></div>
       <div class="sig-card"><div class="sig-head gold">Listening — speaker signals</div><div class="chips"><span class="chip gold">actually</span><span class="chip gold">in fact</span><span class="chip gold">but</span><span class="chip gold">well</span><span class="chip gold">I mean</span><span class="chip gold">to be honest</span><span class="chip gold">having said that</span><span class="chip gold">mind you</span><span class="chip gold">then again</span><span class="chip gold">what I really think</span></div></div>
       <div class="sig-card"><div class="sig-head red">Writing — essay connectors</div><div class="chips"><span class="chip red">firstly</span><span class="chip red">furthermore</span><span class="chip red">in addition</span><span class="chip red">moreover</span><span class="chip red">nevertheless</span><span class="chip red">in conclusion</span><span class="chip red">to sum up</span><span class="chip red">while it is true that</span><span class="chip red">it can be argued that</span></div></div>
-      <div class="sig-card"><div class="sig-head green">Exam — upozorenja koja ne smiješ propustiti</div><div class="chips"><span class="chip green">NOT GIVEN</span><span class="chip green">EXCEPT</span><span class="chip green">ALL OF THE FOLLOWING</span><span class="chip green">BEST</span><span class="chip green">MAIN idea</span><span class="chip green">MOST likely</span><span class="chip green">ACCORDING to</span><span class="chip green">IMPLIES</span></div></div>
+      <div class="sig-card"><div class="sig-head green">Exam — upozorenja koja ne smiješ propustiti</div><div class="chips"><span class="chip green">NOT</span><span class="chip green">EXCEPT</span><span class="chip green">ALL OF THE FOLLOWING</span><span class="chip green">BEST</span><span class="chip green">MAIN idea</span><span class="chip green">MOST likely</span><span class="chip green">ACCORDING to</span><span class="chip green">IMPLIES</span></div></div>
     </div>
 
     <!-- MATURA RADAR -->
     <div class="radar">
       <div class="radar-hd">🎯 Exam traps — zamke specifične za višu razinu</div>
       <div class="radar-body">
-        <div class="radar-item"><div class="radar-badge rb-trap">TRAP</div><div class="radar-text"><b>Doslovna parafraziranost u MCQ</b> — Opcija koja <em>doslovno ponavlja</em> frazu iz teksta često je distractor. Točan odgovor je <em>parafraziran drukčijim riječima</em>.</div></div>
+        <div class="radar-item"><div class="radar-badge rb-trap">TRAP</div><div class="radar-text"><b>Doslovna parafraziranost u MCQ</b> — Opcija koja <em>doslovno ponavlja</em> frazu iz teksta često je distractor. Usporedi značenje svake opcije s kontekstom, i kad se riječi podudaraju.</div></div>
         <div class="radar-item"><div class="radar-badge rb-trap">TRAP</div><div class="radar-text"><b>Esej koji je priča umjesto rasprave</b> — Tema: "Should social media be regulated?" → pisati primjere nije rasprava. Treba <b>argument + protuargument + zaključak</b>.</div></div>
         <div class="radar-item"><div class="radar-badge rb-trap">TRAP</div><div class="radar-text"><b>Listening: prvi odgovor = distractor</b> — Speaker često <em>prvo kaže nešto</em>, pa se <b>ispravlja ili modificira</b> stavom. Točan odgovor je onaj <em>finalni</em>, ne inicijalni.</div></div>
-        <div class="radar-item"><div class="radar-badge rb-where">WHERE</div><div class="radar-text"><b>Inference pitanja su u Reading</b> — pojavljuju se u svakom setu reading pitanja, obično kao <em>posljednje 1–2 pitanja</em>. Formulirano kao: <em>"It can be inferred that..."</em></div></div>
-        <div class="radar-item"><div class="radar-badge rb-mark">MARKS</div><div class="radar-text"><b>Esej — dužina je kriterij</b> — ispod 200 ili iznad 250 riječi direktno utječe na <b>task achievement</b>. Procjenjuj dužinu bez brojanja (~1 odlomak = 60–80 riječi).</div></div>
+        <div class="radar-item"><div class="radar-badge rb-where">WHERE</div><div class="radar-text"><b>Inference pitanja su u Reading</b> — Katalog traži da zaključuješ „iz implicitne poruke”. Primjer formulacije: <em>"It can be inferred that..."</em></div></div>
+        <div class="radar-item"><div class="radar-badge rb-mark">MARKS</div><div class="radar-text"><b>Esej — dužina je kriterij</b> — 170–199 riječi: −1 bod, 140–169: −2, 110–139: −3, 70–109: −4, manje od 70: 0 bodova. Više od 250 riječi je dopušteno, ali ne donosi dodatne bodove.</div></div>
       </div>
     </div>
 
     <!-- TIMER SIMULATOR -->
-    <div id="sec-timer" class="sec-label" style="margin-top:36px">// raspodjeli 120 minuta — interaktivni simulator</div>
+    <div id="sec-timer" class="sec-label" style="margin-top:36px">// 75 minuta za esej — kako ih rasporediti</div>
     <div class="timer-sim">
       <div class="timer-sim-hd">
-        <div class="tsim-title">Exam Time Manager</div>
-        <div class="tsim-badge">⏱ 120 min ukupno</div>
+        <div class="tsim-title">Pisanje: 75 minuta</div>
+        <div class="tsim-badge">⏱ ispit ukupno 180 min</div>
       </div>
       <div class="timer-sim-body">
-        <p style="font-size:13px;color:var(--t2);margin-bottom:18px;font-family:var(--mono)">Povuci klizače i vidi koliko vremena ostaje — i što savjetujemo za svaki raspored.</p>
+        <p style="font-size:13px;color:var(--t2);margin-bottom:18px;font-family:var(--mono)">Svaka cjelina ima svoje vrijeme: čitanje 70 min, slušanje oko 35 min, pisanje 75 min. Vrijeme rasporedi unutar pisanja.</p>
         <div class="tsim-sliders">
-          <div class="tsim-row"><div class="tsim-label" style="color:var(--blue)">📖 Reading</div><input type="range" class="tsim-slider rd" id="slRd" min="20" max="70" value="45" aria-label="Reading minutaze" oninput="updateTimer()"><div class="tsim-val rd" id="valRd">45 min</div></div>
-          <div class="tsim-row"><div class="tsim-label" style="color:var(--union-red)">✍️ Writing</div><input type="range" class="tsim-slider wr" id="slWr" min="20" max="70" value="50" aria-label="Writing minutaze" oninput="updateTimer()"><div class="tsim-val wr" id="valWr">50 min</div></div>
-          <div class="tsim-row"><div class="tsim-label" style="color:var(--gold)">🎧 Listening</div><input type="range" class="tsim-slider li" id="slLi" min="10" max="40" value="25" aria-label="Listening minutaze" oninput="updateTimer()"><div class="tsim-val li" id="valLi">25 min</div></div>
+          <div class="tsim-row"><div class="tsim-label" style="color:var(--blue)">📝 Plan</div><input type="range" class="tsim-slider rd" id="slRd" min="0" max="30" value="10" aria-label="Minute za plan" oninput="updateTimer()"><div class="tsim-val rd" id="valRd">10 min</div></div>
+          <div class="tsim-row"><div class="tsim-label" style="color:var(--union-red)">✍️ Pisanje</div><input type="range" class="tsim-slider wr" id="slWr" min="20" max="75" value="50" aria-label="Minute za pisanje" oninput="updateTimer()"><div class="tsim-val wr" id="valWr">50 min</div></div>
+          <div class="tsim-row"><div class="tsim-label" style="color:var(--gold)">🔎 Provjera</div><input type="range" class="tsim-slider li" id="slLi" min="0" max="30" value="15" aria-label="Minute za provjeru" oninput="updateTimer()"><div class="tsim-val li" id="valLi">15 min</div></div>
         </div>
-        <div class="tsim-total"><span>Ukupno iskorišteno:</span><span class="tsim-total-num ok" id="timerTotal">120 / 120 min</span></div>
-        <div class="tsim-feedback" id="timerFb" aria-live="polite"><span class="ok">✓ Savršen raspored!</span> Reading 45 min, Writing 50 min, Listening 25 min — preporučena distribucija za višu razinu.</div>
+        <div class="tsim-total"><span>Ukupno iskorišteno:</span><span class="tsim-total-num ok" id="timerTotal">75 / 75 min</span></div>
+        <div class="tsim-feedback" id="timerFb" aria-live="polite"><span class="ok">✓ Dobar raspored.</span></div>
       </div>
     </div>
 
@@ -1036,66 +1039,66 @@ td b{color:var(--t1)}
       <div class="fc-arrow">↓ korak 1</div>
       <div class="fc-node question" role="listitem">Čitam temu — koje su ključne riječi? <span style="color:var(--blue);font-family:var(--mono);font-weight:700">"regulated" · "governments" · "social media"</span></div>
       <div class="fc-arrow">↓ korak 2</div>
-      <div class="fc-node question" role="listitem">Je li ovo rasprava (za/protiv) ili diskusija (prednosti/nedostaci)?</div>
+      <div class="fc-node question" role="listitem">Jesu li u uputi zadana dva gledišta ili jedno?</div>
       <div class="fc-branch">
-        <div><div class="fc-arrow"><span>za/protiv → zauzmi stav</span></div><div class="fc-node action" role="listitem">Odlučujem: JA sam ZA ili PROTIV regulacije → biram jasniji stav</div></div>
-        <div><div class="fc-arrow"><span>diskusija → obje strane</span></div><div class="fc-node action gold" role="listitem">Navodim prednosti I nedostatke — ne moram birati stranu</div></div>
+        <div><div class="fc-arrow"><span>dva gledišta → obradi oba</span></div><div class="fc-node action" role="listitem">Uputa „Discuss both these views and give your own opinion” → jedan odlomak za svako gledište</div></div>
+        <div><div class="fc-arrow"><span>jedno gledište → za i protiv</span></div><div class="fc-node action gold" role="listitem">Uputa „Discuss arguments for and against this view” → odlomak za, odlomak protiv, a mišljenje u zaključku</div></div>
       </div>
-      <div class="fc-arrow">↓ korak 3 — 3 minute planiranja</div>
-      <div class="fc-node question" role="listitem">Smislim <b>2 argumenta</b> + <b>1 protuargument</b> + kratki zaključak</div>
+      <div class="fc-arrow">↓ korak 3 — oko 10 minuta planiranja</div>
+      <div class="fc-node question" role="listitem">Smislim po 2 argumenta za svaku stranu + vlastito mišljenje</div>
       <div class="fc-branch">
         <div><div class="fc-node action" role="listitem">Argument 1:<br>→ spreads misinformation</div></div>
         <div><div class="fc-node action" role="listitem">Argument 2:<br>→ mental health impact</div></div>
       </div>
       <div class="fc-arrow">↓ korak 4</div>
-      <div class="fc-node action red" role="listitem">Protuargument: Freedom of speech — ali odmah ga pobijam</div>
+      <div class="fc-node action red" role="listitem">Druga strana: freedom of speech, risk of censorship — u zasebnom odlomku</div>
       <div class="fc-arrow">↓ korak 5 — počinjem pisati</div>
-      <div class="fc-node result" role="listitem">✓ Uvod (stav) → Body 1 (arg 1) → Body 2 (arg 2 + counterarg) → Zaključak</div>
+      <div class="fc-node result" role="listitem">✓ Uvod (najava) → odlomak ZA → odlomak PROTIV → zaključak s vlastitim mišljenjem</div>
     </div>
 
     <!-- 5-SECOND RECALL -->
     <div id="sec-recall" class="sec-label" style="margin-top:36px">// 5-second recall — klikni i provjeri</div>
-    <div class="reveal-card" onclick="toggleReveal(this)" role="button" aria-expanded="false"><div class="reveal-q"><span class="rq-icon">📝</span><span>Koliko cjelina ima Engleski A ispit?</span><span class="reveal-arrow">▼</span></div><div class="reveal-ans"><b>Tri cjeline:</b> <span class="ok">Reading</span>, <span class="note">Listening</span>, <span style="color:var(--union-red)">Writing</span>.<br>Gramatika i vokabular prožimaju sve zadatke — nisu zasebna cjelina, ali greške u gramatici i vokabularu padaju u svaku sekciju bodovanja. Ukupno ~100 bodova.</div></div>
-    <div class="reveal-card" onclick="toggleReveal(this)" role="button" aria-expanded="false"><div class="reveal-q"><span class="rq-icon">✍️</span><span>Što točno znači "raspravljački esej" na maturi?</span><span class="reveal-arrow">▼</span></div><div class="reveal-ans">Esej mora imati <b>jasno mišljenje (stance)</b>, argumentaciju s primjerima i logički slijed — uvod → razrada (2 body paragrafa) → zaključak.<br>Nije priča ni opis. <b>Svaki odlomak ima jednu jasnu misao.</b><br><span class="ok">200–250 riječi</span> — previše ili premalo = gubitak bodova za task achievement.</div></div>
+    <div class="reveal-card" onclick="toggleReveal(this)" role="button" aria-expanded="false"><div class="reveal-q"><span class="rq-icon">📝</span><span>Koliko cjelina ima Engleski A ispit?</span><span class="reveal-arrow">▼</span></div><div class="reveal-ans"><b>Tri cjeline:</b> <span class="ok">Reading</span>, <span class="note">Listening</span>, <span style="color:var(--union-red)">Writing</span>.<br>Gramatika i vokabular prožimaju sve zadatke — nisu zasebna cjelina, ali greške u gramatici i vokabularu padaju u svaku sekciju bodovanja. Ukupno 85 bodova, a svaka cjelina vrijedi trećinu rezultata.</div></div>
+    <div class="reveal-card" onclick="toggleReveal(this)" role="button" aria-expanded="false"><div class="reveal-q"><span class="rq-icon">✍️</span><span>Što točno znači "raspravljački esej" na maturi?</span><span class="reveal-arrow">▼</span></div><div class="reveal-ans">Esej raspravlja o obje strane teme, potkrepljuje ih primjerima i u zaključku iznosi vlastito mišljenje — uvod → jedna strana → druga strana → zaključak.<br>Nije priča ni opis. <b>Svaki odlomak ima jednu jasnu misao.</b><br><span class="ok">200–250 riječi. Manje od 200 oduzima bodove; više je dopušteno, ali bez dodatnih bodova.</span></div></div>
     <div class="reveal-card" onclick="toggleReveal(this)" role="button" aria-expanded="false"><div class="reveal-q"><span class="rq-icon">🎧</span><span>Kako pristupiti Listening cjelini pametno?</span><span class="reveal-arrow">▼</span></div><div class="reveal-ans"><b>Prije snimke:</b> Čitaj pitanja. Podvuci ključne riječi. Predvidi što ćeš čuti.<br><b>Za vrijeme:</b> Slušaj signal words — <span class="ok">however, but, actually, in fact</span> (promjena smjera!).<br><b>Zamka:</b> Distractori — prvi odgovor koji čuješ često <span class="bad">nije točan</span>. Speaker može promijeniti mišljenje. Čekaj do kraja iskaza.</div></div>
     <div class="reveal-card" onclick="toggleReveal(this)" role="button" aria-expanded="false"><div class="reveal-q"><span class="rq-icon">📖</span><span>Što je "inference" i zašto pada toliko učenika?</span><span class="reveal-arrow">▼</span></div><div class="reveal-ans">Inference = <b>zaključak koji nije doslovno napisan</b> u tekstu, ali logički slijedi iz onoga što jest.<br>Primjer: tekst kaže "She hesitated before answering." → pitanje "How did she feel?" → odgovor <span class="ok">nervous/uncertain</span> nigdje nije napisan, ali se <b>mora izvesti iz konteksta</b>.<br>Zamka: učenici traže <span class="bad">doslovan odgovor</span>. Viša razina = manje doslovnih, više zaključivanja.</div></div>
 
     <!-- ESSAY COMPARE -->
     <div id="sec-essay" class="sec-label" style="margin-top:36px">// slab uvod vs jak uvod — razlika na prvu rečenicu</div>
-    <p style="font-size:13px;color:var(--t2);margin-bottom:16px;font-family:var(--mono)">Tema: <b style="color:var(--t1)">"Should homework be banned in schools?"</b> — isti učenik, isti stav, dva pristupa</p>
+    <p style="font-size:13px;color:var(--t2);margin-bottom:16px;font-family:var(--mono)">Tema: <b style="color:var(--t1)">"Should homework be banned in schools?"</b> — isti učenik, dva pristupa</p>
     <div class="essay-compare">
       <div class="essay-card">
         <div class="essay-card-hd weak">✗ Slab uvod — gubi bodove</div>
         <div class="essay-card-body">
           <div class="essay-text"><span class="hl-bad">In my essay I will write about</span> homework and whether it should be banned. <span class="hl-bad">I think</span> homework is a very important topic. <span class="hl-bad">There are many opinions</span> about this. <span class="hl-bad">Some people think</span> it is good and some people think it is bad. <span class="hl-bad">In this essay I will discuss</span> both sides.</div>
-          <div class="essay-note"><b>Problemi:</b><br>— "In my essay I will write about" = nosi 0 informacija<br>— "I think" = neformalan registar, prenizak za višu razinu<br>— Nema jasnog stava — ispitivač ne zna što autor misli<br>— Ponavljanje "some people think" = nema vlastitog glasa<br>— 48 riječi, a ništa nije rečeno</div>
+          <div class="essay-note"><b>Problemi:</b><br>— "In my essay I will write about" = nosi 0 informacija<br>— "I will discuss both sides" bez ijednog konkretnog gledišta<br>— Ne piše koja su to dva gledišta<br>— Ponavljanje "some people think" = nema vlastitog glasa<br>— puno riječi, malo sadržaja</div>
         </div>
       </div>
       <div class="essay-card">
         <div class="essay-card-hd strong">✓ Jak uvod — osvaja bodove</div>
         <div class="essay-card-body">
-          <div class="essay-text"><span class="hl-good">The debate over whether homework should be abolished</span> has gained significant attention in recent years. <span class="hl-good">While proponents argue</span> that it reinforces learning, <span class="hl-good">I strongly believe</span> that the negative impact on students' well-being far outweighs any academic benefits. <span class="hl-good">This essay will examine</span> the key arguments on both sides before presenting a clear conclusion.</div>
-          <div class="essay-note"><b>Zašto radi:</b><br>— Odmah uvodi temu bez "In my essay..."<br>— "I strongly believe" = jasan stav, akademski ton<br>— "far outweighs" = precizna kolokacija, diže vocabulary ocjenu<br>— Anticipira strukturu eseja<br>— 52 riječi, svaka nosi informaciju</div>
+          <div class="essay-text"><span class="hl-good">The debate over whether homework should be abolished</span> has gained significant attention in recent years. <span class="hl-good">While some people claim that homework reinforces learning, others argue that its negative impact on students' well-being far outweighs any academic benefits. This essay will discuss both views before presenting a clear conclusion.</span></div>
+          <div class="essay-note"><b>Zašto radi:</b><br>— Odmah uvodi temu bez "In my essay..."<br>— "some people claim... others argue" = najavljuje oba gledišta<br>— "far outweighs" = precizna kolokacija, diže vocabulary ocjenu<br>— Anticipira strukturu eseja<br>— svaka rečenica nosi informaciju</div>
         </div>
       </div>
     </div>
-    <div class="callout callout-royal"><div class="callout-icon">📐</div><div class="callout-body"><div class="callout-title">Formula jakog uvoda — 3 elementa</div><div class="callout-text"><b>1. Hook/kontekstualizacija</b> — uvedi temu (ne "In my essay")<br><b>2. Stav</b> — jasno reci što misliš (I strongly believe / It is my firm conviction...)<br><b>3. Road map</b> — najavi strukturu (This essay will examine / argue / explore...)</div></div></div>
-    <div class="callout callout-info"><div class="callout-icon">🇬🇧</div><div class="callout-body"><div class="callout-title">Oxford Rule of Thumb — pisanje je nepovratno</div><div class="callout-text">Za razliku od readinga, esej ne možeš retroaktivno dopuniti. <b>Planiranju eseja posveti 3–5 minuta — ta ulaganja vraćaju se višestruko</b> jer pišeš ravno, bez zastajkivanja i bez rušenja strukture usred pisanja.</div></div></div>
+    <div class="callout callout-royal"><div class="callout-icon">📐</div><div class="callout-body"><div class="callout-title">Formula jakog uvoda — 3 elementa</div><div class="callout-text"><b>1. Hook/kontekstualizacija</b> — uvedi temu (ne "In my essay")<br><b>2. Gledišta — najavi obje strane (While some claim that..., others argue that...)</b><br><b>3. Road map</b> — najavi strukturu (This essay will examine / argue / explore...)</div></div></div>
+    <div class="callout callout-info"><div class="callout-icon">🇬🇧</div><div class="callout-body"><div class="callout-title">Planiraj prije pisanja</div><div class="callout-text">Za razliku od readinga, esej ne možeš retroaktivno dopuniti. <b>Od 75 minuta posveti planu oko 10 minuta — ta ulaganja vraćaju se višestruko</b> jer pišeš bez zastajkivanja i ne mijenjaš strukturu usred pisanja.</div></div></div>
 
     <!-- SCORE CALCULATOR -->
     <div id="sec-calc" class="sec-label" style="margin-top:36px">// kalkulator bodova — procijeni svoj potencijal</div>
     <div class="calc-wrap">
       <div class="calc-hd"><div class="calc-title">Bodovni kalkulator</div><div class="calc-badge">procjena · nije službeno</div></div>
       <div class="calc-body">
-        <p style="font-size:12.5px;color:var(--t2);margin-bottom:18px;font-family:var(--mono)">Koliko bodova misliš da možeš skupiti iz svakog dijela? Pomakni klizač — vidi ukupnu ocjenu i gdje je tvoj potencijal rasta najveći.</p>
+        <p style="font-size:12.5px;color:var(--t2);margin-bottom:18px;font-family:var(--mono)">Pomakni klizače i vidi ponderirani rezultat prema formuli iz kataloga. Pragove za ocjene NCVVO objavljuje nakon svakog ispita, zato ih ovdje ne procjenjujemo.</p>
         <div class="calc-sliders">
-          <div class="calc-row"><div class="calc-label" style="color:var(--blue)">Reading<span class="calc-sub">max ~35 bod.</span></div><input type="range" class="calc-slider" id="cRd" min="0" max="35" value="22" aria-label="Reading bodovi" oninput="updateCalc()"><div class="calc-pct" id="cRdV">22</div></div>
-          <div class="calc-row"><div class="calc-label" style="color:var(--union-red)">Writing<span class="calc-sub">max ~40 bod.</span></div><input type="range" class="calc-slider" id="cWr" min="0" max="40" value="24" aria-label="Writing bodovi" oninput="updateCalc()"><div class="calc-pct" id="cWrV">24</div></div>
-          <div class="calc-row"><div class="calc-label" style="color:var(--gold)">Listening<span class="calc-sub">max ~25 bod.</span></div><input type="range" class="calc-slider" id="cLi" min="0" max="25" value="16" aria-label="Listening bodovi" oninput="updateCalc()"><div class="calc-pct" id="cLiV">16</div></div>
+          <div class="calc-row"><div class="calc-label" style="color:var(--blue)">Reading<span class="calc-sub">max 40 bod.</span></div><input type="range" class="calc-slider" id="cRd" min="0" max="40" value="25" aria-label="Reading bodovi" oninput="updateCalc()"><div class="calc-pct" id="cRdV">25</div></div>
+          <div class="calc-row"><div class="calc-label" style="color:var(--union-red)">Writing<span class="calc-sub">max 20 bod.</span></div><input type="range" class="calc-slider" id="cWr" min="0" max="20" value="12" aria-label="Writing bodovi" oninput="updateCalc()"><div class="calc-pct" id="cWrV">12</div></div>
+          <div class="calc-row"><div class="calc-label" style="color:var(--gold)">Listening<span class="calc-sub">max 25 bod.</span></div><input type="range" class="calc-slider" id="cLi" min="0" max="25" value="16" aria-label="Listening bodovi" oninput="updateCalc()"><div class="calc-pct" id="cLiV">16</div></div>
         </div>
         <div class="calc-result">
           <div class="calc-grade-num" id="calcGrade" style="color:var(--amber)">62%</div>
-          <div class="calc-grade-lbl" id="calcLabel">Dobar (3) · 62/100 bodova</div>
+          <div class="calc-grade-lbl" id="calcLabel">53/85 ponderiranih bodova</div>
         </div>
         <div class="calc-tips" id="calcTips"></div>
       </div>
@@ -1154,7 +1157,7 @@ td b{color:var(--t1)}
         <div class="q-opt" onclick="answer(this,'q2','wrong')"><div class="q-letter">D</div>Nije određeno — pišeš koliko hoćeš</div>
       </div>
       <div class="q-expl" id="qe2">
-        <div class="expl-ok">✓ Točno — 200–250 riječi. Previše ili premalo direktno ugrožava kriterij Task Achievement. Nauči procijeniti dužinu otprilike — 1 odlomak ≈ 60–80 riječi.</div>
+        <div class="expl-ok">✓ Točno — 200–250 riječi. Manje od 200 riječi oduzima bodove na kriteriju Izvršenje zadatka. Nauči procijeniti dužinu otprilike — 1 odlomak ≈ 60–80 riječi.</div>
       </div>
     </div>
 
@@ -1368,9 +1371,9 @@ function answer(opt, qId, result){
 /* ─── SPEED DRILL ─────────────────────────────── */
 const drillData = [
   {q:"Koji tip pitanja u Reading zadatku testira implicitnu poruku?", opts:["Detail question","Vocabulary question","Inference question","True/False"], correct:2},
-  {q:"Esej na višoj razini treba imati koliko odlomaka minimalno?", opts:["Jedan dugačak odlomak","Tri — uvod, body, zaključak","Dva — uvod i zaključak","Pet odlomaka"], correct:1},
+  {q:"Esej na višoj razini treba imati koliko odlomaka minimalno?", opts:["Jedan dugačak odlomak","Četiri — uvod, dvije strane, zaključak","Dva — uvod i zaključak","Pet odlomaka"], correct:1},
   {q:"Koji signal word u Listeningu najčešće najavljuje PROMJENU mišljenja?", opts:["furthermore","therefore","actually","similarly"], correct:2},
-  {q:"Što znači 'Not Given' u True/False/Not Given zadatku?", opts:["Tekst kaže suprotno","Tekst ne spominje tu informaciju","Autor ne zna odgovor","Pitanje je neispravno"], correct:1},
+  {q:"Kako rješavaš zadatak umetanja rečenica u tekst?", opts:["Biraš najdužu rečenicu","Pratiš zamjenice i linkere oko praznine","Umećeš redom kako su ponuđene","Čitaš samo ponuđene rečenice"], correct:1},
   {q:"Koji kriterij pisanja se odnosi na logički slijed i connecting words?", opts:["Task Achievement","Grammar Accuracy","Vocabulary","Coherence & Cohesion"], correct:3}
 ];
 
@@ -1469,23 +1472,15 @@ function updateTimer(){
     el.style.setProperty('--pct',pct);
   });
   const numEl=document.getElementById('timerTotal');
-  numEl.textContent=total+' / 120 min';
-  numEl.className='tsim-total-num '+(total===120?'ok':total<110?'warn':'over');
+  numEl.textContent=total+' / 75 min';
+  numEl.className='tsim-total-num '+(total===75?'ok':total<75?'warn':'over');
   const fb=document.getElementById('timerFb');
   let msg='';
-  if(total<100){
-    msg=\`<span class="warn">⚠ Ostaje ti \${120-total} minuta neiskorištenih.</span> Razmisli — možeš li više vremena dati writingu ili readingu? Ne ostavljaj prazan prostor.\`;
-  } else if(total>125){
-    msg=\`<span class="bad">✗ Prekoračuješ za \${total-120} minuta.</span> Nešto moraš skratiti. Najčešća greška: previše vremena na reading → premalo za esej.\`;
-  } else if(wr<35){
-    msg=\`<span class="warn">⚠ Writing ima samo \${wr} minuta.</span> Esej od 200–250 riječi zahtijeva planiranje + pisanje + provjeru. Manje od 35 minuta za writing je rizično — tu su najveći bodovi.\`;
-  } else if(rd>55){
-    msg=\`<span class="warn">⚠ Reading ima \${rd} minuta</span> — to je previše. Nema smisla trošiti više od 50 minuta na reading kad writing nosi više bodova. Prerasporedi.\`;
-  } else if(total===120 && wr>=40 && rd>=40 && li>=20){
-    msg=\`<span class="ok">✓ Odličan raspored!</span> Writing \${wr} min, Reading \${rd} min, Listening \${li} min — ovo dobro pokriva sve cjeline uz prikladnu težinu.\`;
-  } else {
-    msg=\`<span class="ok">✓ Prihvatljiv raspored</span> (\${total}/120 min). Provjeri još: esej treba minimalno 40 minuta, reading može ići brže s dobrom strategijom.\`;
-  }
+  if(total>75) msg='<span class="bad">✗ Prekoračuješ za '+(total-75)+' min.</span> Skrati pisanje ili plan.';
+  else if(rd<5) msg='<span class="warn">⚠ Premalo vremena za plan.</span> Zabilježi argumente za obje strane i svoje mišljenje prije prve rečenice.';
+  else if(li<10) msg='<span class="warn">⚠ Premalo vremena za provjeru.</span> Boduje se samo tekst na listu za čistopis, zato ostavi vrijeme za prijepis i ispravke.';
+  else if(wr<35) msg='<span class="warn">⚠ Za 200–250 riječi treba više od '+wr+' min.</span>';
+  else msg='<span class="ok">✓ Dobar raspored.</span> Plan '+rd+' min, pisanje '+wr+' min, provjera i čistopis '+li+' min.'+(total<75?' Ostaje ti još '+(75-total)+' min.':'');
   fb.innerHTML=msg;
 }
 updateTimer();
@@ -1537,11 +1532,11 @@ tipSections.forEach(id=>{const el=document.getElementById(id);if(el)tipObs.obser
 
 /* ─── SCORE CALCULATOR + LOCALSTORAGE ─────────────── */
 const grades=[
-  {min:90,label:'Odličan (5)',color:'var(--green)'},
-  {min:75,label:'Vrlo dobar (4)',color:'var(--blue)'},
-  {min:55,label:'Dobar (3)',color:'var(--amber)'},
-  {min:40,label:'Dovoljan (2)',color:'var(--gold)'},
-  {min:0, label:'Nedovoljan (1)',color:'var(--red)'}
+  {min:90,label:'Izvrsno',color:'var(--green)'},
+  {min:75,label:'Vrlo dobro',color:'var(--blue)'},
+  {min:55,label:'Dobro',color:'var(--amber)'},
+  {min:40,label:'Dovoljno za početak',color:'var(--gold)'},
+  {min:0, label:'Treba još vježbe',color:'var(--red)'}
 ];
 
 function updateCalc(save){
@@ -1551,18 +1546,18 @@ function updateCalc(save){
   document.getElementById('cRdV').textContent=rd;
   document.getElementById('cWrV').textContent=wr;
   document.getElementById('cLiV').textContent=li;
-  const total=rd+wr+li;
-  const pct=Math.round(total);
+  const udio=(rd/40+wr/20+li/25)/3;
+  const pct=Math.round(udio*100);
   const g=grades.find(g=>pct>=g.min)||grades[grades.length-1];
   document.getElementById('calcGrade').textContent=pct+'%';
   document.getElementById('calcGrade').style.color=g.color;
-  document.getElementById('calcLabel').textContent=g.label+' · '+total+'/100 bodova';
-  const rdMax=35,wrMax=40,liMax=25;
+  document.getElementById('calcLabel').textContent=g.label+' · '+(udio*85).toFixed(1).replace('.',',')+'/85 ponderiranih bodova';
+  const rdMax=40,wrMax=20,liMax=25;
   const rdPct=Math.round(rd/rdMax*100),wrPct=Math.round(wr/wrMax*100),liPct=Math.round(li/liMax*100);
   const tips=[];
   const weakest=[['Reading',rdPct,'Poglavlje 17 — Reading strategije: inference i parafraziranje su tvoji prioriteti.'],
                   ['Writing',wrPct,'Poglavlje 13–16 — Writing modul: esej struktura + linking words + model essay.'],
-                  ['Listening',liPct,'Poglavlje 18 — Listening strategije: čitanje pitanja unaprijed i prepoznavanje distractora.']];
+                  ['Listening',liPct,'Poglavlje 17 — Listening: čitanje pitanja unaprijed i prepoznavanje distraktora.']];
   weakest.sort((a,b)=>a[1]-b[1]);
   weakest.slice(0,2).forEach(([name,pct,tip])=>{
     const icon=pct<50?'🔴':pct<70?'🟡':'🟢';
@@ -1674,13 +1669,14 @@ function navigateChapter(n){
   if(window.parent && window.parent !== window){
     window.parent.postMessage({type:'maturiraj:navigateChapter',chapter:n},'*');
   }
+}
 
 function backToList(){
   if(window.parent && window.parent !== window){
     window.parent.postMessage({type:'maturiraj:backToList'},'*');
   }
 }
-}
+
 </script>
 
 <div class="paywall-modal" id="paywall-modal" onclick="if(event.target===this)closePaywall()" role="dialog" aria-modal="true" aria-labelledby="pw-h">

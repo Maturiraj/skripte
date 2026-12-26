@@ -25,6 +25,8 @@ import {
 import H01CitatnikTab from './H01_CitatnikTab';
 import H01PojmovnikTab from './H01_PojmovnikTab';
 
+import { lektiraHtml, katalogUrl, prviIspit } from './hrvKatalog';
+
 const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
 <!-- SVG tooltip (v3.5) -->
 <div class="svg-tt" id="svg-tt" role="tooltip" aria-hidden="true">
@@ -148,32 +150,9 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
   <a class="sb-item" data-code="h27" href="/skripte/hrv/h27"><span class="sb-dot"></span>H27 · Školski esej</a>
   <a class="sb-item" data-code="h28" href="/skripte/hrv/h28"><span class="sb-dot"></span>H28 · Sažetak</a>
 
-  <!-- == DODATNO — obvezatna djela (deep-dive za esej 2026 + čitanje) == -->
-  <div class="sb-era sb-era-d">// Dodatno · obvezatna djela</div>
-  <div class="sb-d-meta">Deep-dive za esej (30 bod) + čitanje (20 bod)</div>
-
-  <a class="sb-item sb-d" data-code="d01" href="/skripte/hrv"><span class="sb-dot"></span>D01 · Sofoklo · Antigona</a>
-  <a class="sb-item sb-d" data-code="d02" data-star="2026" href="/skripte/hrv"><span class="sb-dot"></span>D02 · Petrarca · izbor</a>
-  <a class="sb-item sb-d" data-code="d03" href="/skripte/hrv"><span class="sb-dot"></span>D03 · Shakespeare · Hamlet</a>
-  <a class="sb-item sb-d" data-code="d04" data-star="2026" href="/skripte/hrv"><span class="sb-dot"></span>D04 · Calderón · Život je san</a>
-  <a class="sb-item sb-d" data-code="d05" href="/skripte/hrv"><span class="sb-dot"></span>D05 · Moliere · Škrtac</a>
-  <a class="sb-item sb-d" data-code="d06" data-star="2026" href="/skripte/hrv"><span class="sb-dot"></span>D06 · Goethe · Werther</a>
-  <a class="sb-item sb-d" data-code="d07" href="/skripte/hrv"><span class="sb-dot"></span>D07 · Dostojevski · Zločin i kazna</a>
-  <a class="sb-item sb-d" data-code="d08" href="/skripte/hrv"><span class="sb-dot"></span>D08 · Kafka · Preobražaj</a>
-  <a class="sb-item sb-d" data-code="d09" href="/skripte/hrv"><span class="sb-dot"></span>D09 · Camus · Stranac</a>
-  <a class="sb-item sb-d" data-code="d10" href="/skripte/hrv"><span class="sb-dot"></span>D10 · Baudelaire · Cvjetovi zla</a>
-  <a class="sb-item sb-d" data-code="d11" href="/skripte/hrv"><span class="sb-dot"></span>D11 · Držić · Novela od Stanca</a>
-  <a class="sb-item sb-d" data-code="d12" href="/skripte/hrv"><span class="sb-dot"></span>D12 · Marulić · Judita</a>
-  <a class="sb-item sb-d" data-code="d13" href="/skripte/hrv"><span class="sb-dot"></span>D13 · Gundulić · Dubravka</a>
-  <a class="sb-item sb-d" data-code="d14" href="/skripte/hrv"><span class="sb-dot"></span>D14 · Mažuranić · Smail-aga</a>
-  <a class="sb-item sb-d" data-code="d15" href="/skripte/hrv"><span class="sb-dot"></span>D15 · Šenoa · Prijan Lovro</a>
-  <a class="sb-item sb-d" data-code="d16" data-star="2026" href="/skripte/hrv"><span class="sb-dot"></span>D16 · Novak · Posljednji Stipančići</a>
-  <a class="sb-item sb-d" data-code="d17" href="/skripte/hrv"><span class="sb-dot"></span>D17 · Kranjčević · poezija</a>
-  <a class="sb-item sb-d" data-code="d18" href="/skripte/hrv"><span class="sb-dot"></span>D18 · Matoš · izbor</a>
-  <a class="sb-item sb-d" data-code="d19" href="/skripte/hrv"><span class="sb-dot"></span>D19 · Nazor · poezija</a>
-  <a class="sb-item sb-d" data-code="d20" href="/skripte/hrv"><span class="sb-dot"></span>D20 · Šimić · poezija</a>
-  <a class="sb-item sb-d" data-code="d21" data-star="2026" href="/skripte/hrv"><span class="sb-dot"></span>D21 · Krleža · Glembajevi</a>
-  <a class="sb-item sb-d" data-code="d22" data-star="2026" href="/skripte/hrv"><span class="sb-dot"></span>D22 · Marinković · Kiklop</a>
+  <div class="sb-era sb-era-d">Djela za čitanje</div>
+  <div class="sb-d-meta">★ Izbor za esej 2026./2027. · Otvori vježbu u simulatoru</div>
+  ${lektiraHtml}
 
   <div class="sb-footer" id="sb-footer">
     <span id="sb-footer-pos">01 / 28</span> · <span id="sb-footer-title">temelji i antika</span>
@@ -206,10 +185,10 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
     <div class="hero-orb-a"></div><div class="hero-orb-b"></div>
     <div class="hero-chapter">H01 &nbsp;·&nbsp; Svjetska književnost &nbsp;·&nbsp; Antika</div>
     <div class="hero-title">Temelji civilizacije<br><span>i antika</span></div>
-    <div class="hero-sub">Od Gilgameša i klinastog pisma do Sofoklove Antigone i Vergilijeve Eneide. Sve što moraš znati iz prvog velikog razdoblja — s fokusom na <strong>Antigonu</strong>, ispitno djelo 2025/2026.</div>
+    <div class="hero-sub">Od Gilgameša i klinastog pisma do Sofoklove Antigone i Vergilijeve Eneide. Sve što moraš znati iz prvog velikog razdoblja — s fokusom na <strong>Antigonu</strong>, djelo za čitanje.</div>
     <div class="hero-meta">
       <span class="hchip br">⏱️ 60 min</span>
-      <span class="hchip go">🎯 Ispitno djelo: Antigona</span>
+      <span class="hchip go">Čitanje · Antigona</span>
       <span class="hchip te">📚 H02 srednji vijek</span>
     </div>
     <div class="hero-progress-row">
@@ -273,8 +252,8 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
     <div class="box-warn">
       <div class="bw-ico">⚠️</div>
       <div class="bw-body">
-        <div class="bw-title">Ispitno djelo 2025/2026</div>
-        <div class="bw-txt"><strong>Antigona</strong> je jedno od 6 djela za školski esej. Vjerojatnost da dobiješ baš nju — <strong>~17%</strong>. Plus ulomci iz Ilijade, Odiseje i Biblije često u čitanju književnog teksta.</div>
+        <div class="bw-title">djelo za čitanje.</div>
+        <div class="bw-txt"><strong>Antigona</strong> je na popisu za čitanje. Za esej 2026./2027. među dramama pripremi <em>Hamleta</em> i <em>Novelu od Stanca</em>.</div>
       </div>
     </div>
 
@@ -337,7 +316,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
       <table>
         <thead><tr><th>Cjelina</th><th>Bodovi</th><th>%</th><th>Gdje ulazi antika</th></tr></thead>
         <tbody>
-          <tr><td><b>Školski esej</b></td><td>30</td><td>27%</td><td>Antigona (ispitno djelo)</td></tr>
+          <tr><td><b>Školski esej</b></td><td>30</td><td>27%</td><td>Godišnji izbor u H27</td></tr>
           <tr><td><b>Čitanje knjiž. teksta</b></td><td>20</td><td>18%</td><td>Ulomci iz Ilijade, Odiseje, Biblije</td></tr>
           <tr><td>Sažetak</td><td>18</td><td>16%</td><td>—</td></tr>
           <tr><td>Ustroj hrv. jezika</td><td>15</td><td>14%</td><td>—</td></tr>
@@ -472,7 +451,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
         <div style="padding:14px 18px;font-family:var(--serif);font-size:13.5px;line-height:1.7;color:var(--t2)">
           496.–406. pr. Kr.<br>Uveo 3. glumca.<br>
           <b style="color:var(--gold)">Antigona, Kralj Edip, Elektra.</b><br>
-          <em style="color:var(--bronze-l)">Ispitno djelo 2025/2026.</em>
+          <em style="color:var(--bronze-l)">djelo za čitanje.</em>
         </div>
       </div>
       <div class="cmp-c">
@@ -551,10 +530,10 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
         <div class="auth-ttl">Usklađeno s NCVVO ispitnim katalogom</div>
         <div class="auth-txt">Sadržaj ove skripte prati službeni <strong>Ispitni katalog za državnu maturu — Hrvatski jezik</strong> koji izdaje Nacionalni centar za vanjsko vrednovanje obrazovanja.</div>
         <div class="auth-links">
-          <a href="https://www.ncvvo.hr/ispitni-katalozi-za-drzavnu-maturu-2025-2026/" target="_blank" rel="noopener noreferrer" class="auth-link" onclick="track('ext_link_click',{target:'ncvvo_katalozi'},'engagement')">
-            Svi katalozi 2025/2026 ›
+          <a href="${katalogUrl}" target="_blank" rel="noopener noreferrer" class="auth-link" onclick="track('ext_link_click',{target:'ncvvo_katalozi'},'engagement')">
+            Katalog za Hrvatski 2026./2027. ›
           </a>
-          <a href="https://www.ncvvo.hr/wp-content/uploads/2025/09/HRV-2026.pdf" target="_blank" rel="noopener noreferrer" class="auth-link" onclick="track('ext_link_click',{target:'ncvvo_hrv_pdf'},'engagement')">
+          <a href="${katalogUrl}" target="_blank" rel="noopener noreferrer" class="auth-link" onclick="track('ext_link_click',{target:'ncvvo_hrv_pdf'},'engagement')">
             Hrvatski jezik · PDF ›
           </a>
         </div>
@@ -765,7 +744,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
   <div class="layer" id="l1" role="tabpanel" tabindex="0">
     <div class="tags">
       <span class="pill p-br">sofoklo</span>
-      <span class="pill p-go">ispitno djelo 2025/2026</span>
+      <span class="pill p-go">djelo za čitanje.</span>
       <span class="pill p-r">tragedija</span>
       <span class="pill p-t">441. pr. Kr.</span>
       <span class="pill p-pa">teba</span>
@@ -774,9 +753,9 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
     <div class="box-int">
       <div class="box-int-lbl">💡 Zašto ovo djelo zaslužuje poseban tab</div>
       <div class="box-int-txt">
-        <strong>Antigona</strong> je jedno od 6 obaveznih djela za školski esej 2025/2026.
-        Vjerojatnost da je dobiješ kao esejski zadatak: <em>~1 od 6</em>.
-        Ako samo jedno djelo iz ovog poglavlja znaš u dubinu — neka to bude ova.
+        <strong>Antigona</strong> je djelo za čitanje i vježbu interpretacije.
+        Za godišnji izbor otvori <a href="/skripte/hrv/h27">Školski esej</a>.
+        Usporedi zakone na koje se pozivaju Antigona i Kreont.
       </div>
     </div>
 
@@ -946,7 +925,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
     <div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">05 · Antigona vs Kreont — usporedba</div><div class="sec-line"></div></div>
 
     <div class="cmp-tbl-wrap">
-      <div class="cmp-tbl-hint">💡 Idealno za esejski zadatak — esej skoro <b>uvijek traži usporedbu</b> dva glavna lika.</div>
+      <div class="cmp-tbl-hint">Usporedi kako svaki lik opravdava svoju odluku. Pronađi dokaz u tekstu za oba stava.</div>
       <table class="cmp-tbl">
         <thead>
           <tr>
@@ -2265,7 +2244,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
   <!-- == MODULE FOOTER (v3.6) == -->
   <footer class="mod-foot" role="contentinfo">
     <div class="foot-line"><b>Maturiraj.hr</b> · Hrvatski · H01 Temelji civilizacije i antika</div>
-    <div class="foot-line">Autorski sadržaj · Usklađeno s <a href="https://www.ncvvo.hr/ispitni-katalozi-za-drzavnu-maturu-2025-2026/" target="_blank" rel="noopener noreferrer" onclick="track('ext_link_click',{target:'ncvvo_footer'},'engagement')">NCVVO</a> ispitnim katalogom · Ažurirano <time datetime="2026-04-18">travanj 2026.</time></div>
+    <div class="foot-line">Autorski sadržaj · Usklađeno s <a href="${katalogUrl}" target="_blank" rel="noopener noreferrer" onclick="track('ext_link_click',{target:'ncvvo_footer'},'engagement')">NCVVO</a> ispitnim katalogom · Školska godina 2026./2027.</div>
     <div class="foot-line foot-feedback">
       <span class="foot-fb-q">Imaš prijedlog ili si uočio grešku?</span>
       <button type="button" class="foot-fb-btn" onclick="openFeedbackModal()">📝 Prijavi ›</button>
@@ -2313,10 +2292,10 @@ var CURRENT_CHAPTER = {
 
 /* == COUNTDOWN — sljedeći maturalni rok ==
    Konfigurabilno: promijeni datum ovdje za različite sezone.
-   Ljetni rok 2026: 8. lipnja 2026 (približno — NCVVO objavljuje točan datum)
+   Prvi rok 2027. prema kalendaru NCVVO-a
 ============================================= */
-var MATURA_NEXT = new Date('2026-06-08T08:00:00+02:00');
-var MATURA_LABEL = 'Ljetna matura 2026';
+var MATURA_NEXT = new Date('${prviIspit}');
+var MATURA_LABEL = 'Hrvatski jezik 2027';
 
 function daysToMatura(){
   var now = new Date();
@@ -2495,7 +2474,7 @@ if(typeof window !== 'undefined'){
    Cilj: korisnik za 60s zna gdje stoji prije nego krene učiti. */
 var DIAG_QUESTIONS = [
   {
-    q: "Koje je djelo Sofoklo napisao i koje je ispitno djelo za maturu 2025/2026?",
+    q: "Koje je djelo Sofoklo napisao i koje je djelo za čitanje.?",
     opts: ["Medeja", "Antigona", "Edip na Kolonu", "Okovani Prometej"],
     correct: 1,
     topic: "Antigona — autor"
@@ -3149,7 +3128,7 @@ function initSidebar(){
   items.forEach(function(item){
     var code = item.getAttribute('data-code');
     var isCurrent = code === currentCode;
-    var isPublished = PUBLISHED_CHAPTERS[code] === true;
+    var isPublished = item.classList.contains('sb-d') || PUBLISHED_CHAPTERS[code] === true;
 
     /* Active state */
     if(isCurrent){

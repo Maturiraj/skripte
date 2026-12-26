@@ -284,13 +284,15 @@ export const SKRIPTE = [
     razine: [
       {
         id: "V",
-        label: "Jedinstvenoj razini",
+        label: "Jedinstvena razina",
         poglavlja: [
-          { naziv: "Algoritmi i programiranje", teme: ["Pseudokod", "Algoritamsko razmišljanje", "Složenost"] },
-          { naziv: "Python / programski jezik", teme: ["Varijable i tipovi", "Uvjeti i petlje", "Funkcije", "Liste i rječnici"] },
-          { naziv: "Baze podataka", teme: ["Relacijski model", "SQL osnove", "Normalizacija"] },
-          { naziv: "Računalne mreže", teme: ["Protokoli", "TCP/IP", "Sigurnost na internetu"] },
-          { naziv: "Digitalni sustavi", teme: ["Brojevni sustavi", "Logička vrata", "Kodiranje podataka"] },
+          { naziv: "Računalo, datoteke i sažimanje", teme: ["Građa računala i memorije", "Operacijski sustav, mape i datoteke", "Sažimanje podataka"] },
+          { naziv: "Brojevni sustavi i zapis podataka", teme: ["Brojevni sustavi", "Binarno zbrajanje i dvojni komplement", "Memorija, adresiranje i zapis teksta", "Slika i boje", "Prijenos podataka"] },
+          { naziv: "Logički izrazi", teme: ["Logički operatori i tablica istinitosti", "Logički uvjet iz teksta"] },
+          { naziv: "Osnove programiranja", teme: ["Varijable, operatori i tablica praćenja", "Matematički izrazi u programu", "Grananje"] },
+          { naziv: "Petlje i algoritmi", teme: ["Petlja for", "Petlja while", "Znamenke broja", "Ugniježđene petlje", "Djeljivost i tipični algoritmi"] },
+          { naziv: "Pisanje programa", teme: ["Kornjačina grafika", "Program iz priče: računanje i grananje", "Program iz priče: petlja"] },
+          { naziv: "Digitalna pismenost i e-društvo", teme: ["Tekst, tablice i grafikoni", "Internet, suradnja i e-pošta", "Autorska prava i licence", "Sigurnost na internetu"] },
         ],
       },
     ],

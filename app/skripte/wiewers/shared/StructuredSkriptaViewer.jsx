@@ -73,6 +73,24 @@ function QuickConcept({ text }) {
   )
 }
 
+// Programski kôd: { python, cpp }. Dva jezika stoje usporedno, kao u ispitu iz informatike.
+const CODE_LANGS = [['python', 'Python'], ['cpp', 'C++']]
+
+function CodeBlock({ code }) {
+  const langs = CODE_LANGS.filter(([key]) => code?.[key])
+  if (langs.length === 0) return null
+  return (
+    <div style={{ display: 'grid', gap: 10, gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 240px), 1fr))', margin: '0 0 12px' }}>
+      {langs.map(([key, label]) => (
+        <div key={key} style={{ minWidth: 0, background: 'var(--surface-2)', border: '1px solid var(--border)', borderRadius: 10, overflow: 'hidden' }}>
+          <div style={{ fontSize: 11, fontWeight: 700, letterSpacing: '.06em', color: 'var(--muted)', padding: '7px 12px', borderBottom: '1px solid var(--border)' }}>{label}</div>
+          <pre tabIndex={0} aria-label={`${label} kôd`} style={{ margin: 0, padding: '10px 12px', overflowX: 'auto', fontFamily: 'ui-monospace, SFMono-Regular, Menlo, Consolas, monospace', fontSize: 13, lineHeight: 1.6, tabSize: 4, color: 'var(--text)' }}><code>{code[key]}</code></pre>
+        </div>
+      ))}
+    </div>
+  )
+}
+
 function Theory({ blocks }) {
   return (
     <div style={card({})}>
@@ -82,6 +100,7 @@ function Theory({ blocks }) {
           <div key={i}>
             <div style={{ fontWeight: 700, fontSize: 14, marginBottom: 8 }}>{block.heading}</div>
             <p style={{ fontSize: 13.5, lineHeight: 1.7, color: 'rgba(228,237,255,.82)', margin: '0 0 12px' }}>{block.content}</p>
+            {block.code && <CodeBlock code={block.code} />}
             {block.table && (
               <div style={{ overflowX: 'auto' }}>
                 <table style={{ width: '100%', borderCollapse: 'collapse', fontSize: 13 }}>
@@ -182,6 +201,7 @@ function Tasks({ tasks }) {
               <span style={{ fontSize: 13.5, lineHeight: 1.6, fontWeight: 600 }}>{t.q}</span>
               <span style={{ fontSize: 18, color: 'var(--muted)', flexShrink: 0, marginTop: 2, display: 'inline-block', transform: open[i] ? 'rotate(180deg)' : 'none', transition: 'transform .2s' }}>⌄</span>
             </button>
+            {t.code && <div style={{ padding: '0 16px 4px' }}><CodeBlock code={t.code} /></div>}
             {open[i] && (
               <div style={{ padding: '0 16px 16px' }}>
                 <div style={{ fontSize: 11, fontWeight: 700, letterSpacing: '.08em', textTransform: 'uppercase', color: '#60a5fa', marginBottom: 10 }}>Rješenje korak po korak:</div>
@@ -193,6 +213,7 @@ function Tasks({ tasks }) {
                 <div style={{ marginTop: 14, padding: '10px 14px', background: 'rgba(52,211,153,.08)', border: '1px solid rgba(52,211,153,.25)', borderRadius: 10, fontSize: 13.5, fontWeight: 700, color: '#34d399' }}>
                   ✓ Odgovor: {t.answer}
                 </div>
+                {t.solutionCode && <div style={{ marginTop: 12 }}><CodeBlock code={t.solutionCode} /></div>}
               </div>
             )}
           </div>
@@ -242,6 +263,7 @@ function MiniQuiz({ questions }) {
               <div style={{ fontSize: 14, fontWeight: 600, lineHeight: 1.6, marginBottom: 12 }}>
                 <span style={{ color: '#60a5fa', fontWeight: 800, marginRight: 8 }}>{qi + 1}.</span>{q.q}
               </div>
+              {q.code && <CodeBlock code={q.code} />}
               <div style={{ display: 'flex', flexDirection: 'column', gap: 8 }}>
                 {q.opts.map((opt, oi) => {
                   let bg = 'var(--surface-2)', border = '1px solid var(--border)', color = 'var(--text)'

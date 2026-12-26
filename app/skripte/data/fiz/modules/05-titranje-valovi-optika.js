@@ -2,7 +2,7 @@
  * Fizika, modul 05: Titranje, valovi i optika (20 % ispita).
  * Ishodi prema NCVVO ispitnom katalogu za 2026./2027., tablica 5. Zadatci su vlastiti.
  */
-import { figStojni, figLeca, figYoung } from '../figures.js'
+import { figDvaGrafaVala, figStojni, figOdbijanjeLom, figLeca, figYoung } from '../figures.js'
 
 const harmonijskoTitranje = {
   slug: 'harmonijsko-titranje',
@@ -150,6 +150,7 @@ const valovi = {
     {
       heading: 'Dva grafa koja se lako zamijene',
       content: 'Oba izgledaju kao sinusoida. Pogledaj što piše na vodoravnoj osi.',
+      figure: figDvaGrafaVala,
       table: {
         headers: ['Graf', 'Os x', 'Razmak dvaju brjegova je'],
         rows: [
@@ -161,7 +162,7 @@ const valovi = {
     {
       heading: 'Jednadžba vala',
       content:
-        'y = A sin(ωt − 2πx/λ). Uz t stoji ω = 2π/T, uz x stoji 2π/λ. Minus znači širenje u smjeru +x. Brzina vala λ/T nije isto što i brzina titranja čestice 2πA/T.',
+        'y = A sin(ωt − 2πx/λ). Uz t stoji ω = 2π/T, uz x stoji 2π/λ. Minus znači širenje u smjeru +x. Brzina širenja vala iznosi λ/T. Brzina titranja čestice ovisi o fazi, a njezin najveći iznos je 2πA/T.',
       table: null,
     },
   ],
@@ -362,6 +363,12 @@ const geometrijskaOptika = {
 
   theory: [
     {
+      heading: 'Jedna granica, dvije zrake',
+      content:
+        'Na granici dvaju prozirnih sredstava dio svjetlosti može se odbiti, a dio proći u drugo sredstvo. Najprije nacrtaj normalu. Kut odbijanja jednak je upadnom, a kut loma ovisi o indeksima loma obaju sredstava.',
+      figure: figOdbijanjeLom,
+    },
+    {
       heading: 'Slike konvergentne leće',
       content: 'Divergentna leća uvijek daje virtualnu, uspravnu i umanjenu sliku, a f joj je negativan.',
       figure: figLeca,
@@ -496,7 +503,7 @@ const valnaOptika = {
         headers: ['Pojava', 'Primjer'],
         rows: [
           ['interferencija', 'boje mjehura od sapunice'],
-          ['ogib', 'širenje svjetlosti iza uske pukotine'],
+          ['ogib', 'središnja pruga širi se kad suzimo jednu pukotinu pri istoj valnoj duljini'],
           ['polarizacija', 'sunčane naočale koje uklanjaju odsjaj s vode'],
           ['disperzija', 'razlaganje svjetlosti u prizmi, duga'],
           ['raspršenje', 'plavo nebo, crveni zalazak'],

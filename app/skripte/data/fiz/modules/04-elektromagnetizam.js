@@ -2,7 +2,7 @@
  * Fizika, modul 04: Elektromagnetizam (25 % ispita).
  * Ishodi prema NCVVO ispitnom katalogu za 2026./2027., tablica 5. Zadatci su vlastiti.
  */
-import { figPolje, figKrug, figLorentz } from '../figures.js'
+import { figPolje, figRadijalnoPolje, figKrug, figSerijskiParalelni, figLorentz, figEfektivniNapon } from '../figures.js'
 
 const coulomb = {
   slug: 'naboj-i-coulombov-zakon',
@@ -128,6 +128,12 @@ const elektricnoPolje = {
     'Naboj mijenja prostor oko sebe, a drugi naboj to „osjeti” kao silu. Napon je energija po jedinici naboja: 12 V znači da svaki kulon dobije 12 J. Zato nabijena čestica koja prođe napon U dobije energiju qU, bez obzira na put.',
 
   theory: [
+    {
+      heading: 'Smjer polja točkastog naboja',
+      content:
+        'Polje točkastog naboja je radijalno. Pozitivan probni naboj odbija se od pozitivnog naboja i privlači prema negativnom naboju. Tako određuješ smjer svakog doprinosa prije zbrajanja polja.',
+      figure: figRadijalnoPolje,
+    },
     {
       heading: 'Polje dvaju naboja na spojnici',
       content:
@@ -345,6 +351,12 @@ const strujniKrugovi = {
     'Struja je kao voda u cijevima. U seriji sva voda prolazi kroz svaku cijev, pa je struja svugdje ista. U paraleli se dijeli, i više je ide tamo gdje je otpor manji. Dodavanje paralelne grane uvijek smanjuje ukupni otpor jer otvara novi put.',
 
   theory: [
+    {
+      heading: 'Serija i paralela prije mješovitog spoja',
+      content:
+        'Otpornici u istoj negranatoj putanji nose istu struju. Otpornici između istih dviju točaka imaju isti napon. Ta dva pravila vrijede i za dijelove većeg kruga.',
+      figure: figSerijskiParalelni,
+    },
     {
       heading: 'Kako riješiti mješoviti spoj',
       content:
@@ -785,6 +797,12 @@ const izmjenicnaStruja = {
       content:
         'Usporedi zadanu jednadžbu s i = i₀ sin(ωt). U i = 2 A · sin(314 s⁻¹ · t) najveća je struja 2 A, a ω = 314 s⁻¹, pa je f = 314/(2π) = 50 Hz. Na otporniku je najveći napon u₀ = R · i₀.',
       table: null,
+    },
+    {
+      heading: 'Najveći i efektivni napon',
+      content:
+        'U sinusnom signalu u₀ je najveći iznos napona, a Uₑꜰ = u₀/√2. Efektivna vrijednost opisuje snagu zagrijavanja na otporniku, dok period čitaš između ponavljanja iste faze.',
+      figure: figEfektivniNapon,
     },
     {
       heading: 'Elementi u izmjeničnom krugu',

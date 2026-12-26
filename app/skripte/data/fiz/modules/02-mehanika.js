@@ -2,7 +2,11 @@
  * Fizika, modul 02: Mehanika (25 % ispita).
  * Ishodi prema NCVVO ispitnom katalogu za 2026./2027., tablica 5. Zadatci su vlastiti.
  */
-import { figVtGraf, figKosina } from '../figures.js'
+import {
+  figVtGraf, figVtPovratak, figVtKocenje, figKosina, figHorizontalniHitac,
+  figRavnotezaSila, figSilaOpruge, figProjekcijaRada, figImpulsPovrsina,
+  figKruznaBrzina, figUzgonTlak,
+} from '../figures.js'
 
 const pravocrtnoGibanje = {
   slug: 'pravocrtno-gibanje',
@@ -16,36 +20,48 @@ const pravocrtnoGibanje = {
 
   mustKnow: [
     'Put je duljina putanje (uvijek ≥ 0), pomak je vektor od početka do kraja gibanja',
-    'Jednoliko gibanje: v = stalna, a = 0, s = vt',
-    'Jednoliko ubrzano: a = stalna, v = v₀ + at, s = v₀t + ½at²',
-    'Bez vremena: v² = v₀² + 2as',
+    'Jednoliko pravocrtno gibanje: a = 0, pomak Δx = vt, put s = |v|t',
+    'Stalna akceleracija: v = v₀ + at, Δx = v₀t + ½at²',
+    'Bez vremena: v² = v₀² + 2aΔx',
     'Usporavanje: akceleracija ima predznak suprotan brzini',
-    'v,t graf: nagib je akceleracija, površina je pomak (ispod osi t negativan)',
+    'v,t graf: nagib je akceleracija, predznačena površina je pomak',
   ],
 
   quickConcept:
-    'Akceleracija kaže koliko se brzina promijeni svake sekunde. Ako je a = 2 m/s², brzina svake sekunde poraste za 2 m/s. Put zato ne raste jednoliko nego sve brže, s kvadratom vremena: iz mirovanja za dvostruko vrijeme prijeđeš četverostruki put.',
+    'Akceleracija kaže koliko se brzina promijeni svake sekunde. Ako je a = 2 m/s², brzina svake sekunde poraste za 2 m/s. Pri stalnoj akceleraciji iz mirovanja za dvostruko vrijeme prijeđeš četverostruki put.',
 
   theory: [
     {
       heading: 'Grafovi gibanja',
       content:
-        'Na v,t grafu vodoravna crta znači jednoliko gibanje, kosa crta jednoliko ubrzano ili usporeno. Ako graf prijeđe ispod osi t, tijelo se giba unatrag: put se zbraja, a pomak oduzima.',
+        'Vodoravna crta na v,t grafu znači stalnu brzinu. Kosa crta znači stalnu akceleraciju. Kada brzina promijeni predznak, tijelo se okrene. Predznačene površine daju pomak, a površine zbrojene po iznosu daju put.',
       figure: figVtGraf,
       table: {
-        headers: ['Gibanje', 's,t graf', 'v,t graf', 'a,t graf'],
+        headers: ['Akceleracija', 'x,t graf', 'v,t graf', 'a,t graf'],
         rows: [
-          ['jednoliko', 'kosi pravac', 'vodoravni pravac', 'na osi t'],
-          ['jednoliko ubrzano', 'parabola prema gore', 'pravac koji raste', 'vodoravni pravac iznad osi'],
-          ['jednoliko usporeno', 'parabola koja se izravnava', 'pravac koji pada', 'vodoravni pravac ispod osi'],
+          ['a = 0', 'pravac', 'vodoravni pravac', 'na osi t'],
+          ['stalna a > 0', 'parabola otvorena prema gore', 'pravac koji raste', 'vodoravni pravac iznad osi'],
+          ['stalna a < 0', 'parabola otvorena prema dolje', 'pravac koji pada', 'vodoravni pravac ispod osi'],
         ],
       },
     },
     {
+      heading: 'Put i pomak pri promjeni smjera',
+      content:
+        'Za prve tri sekunde graf daje pomak +12 m, a za sljedeće tri sekunde −6 m. Tijelo je ukupno prešlo 18 m i završilo 6 m od početne točke u prvotnom smjeru. Skica zanemaruje kratko vrijeme potrebno za promjenu smjera.',
+      figure: figVtPovratak,
+    },
+    {
       heading: 'Srednja brzina',
       content:
-        'Srednja brzina je ukupni put podijeljen ukupnim vremenom. Nije prosjek brzina, osim ako su vremenski odsječci jednaki. Samo kod jednoliko promjenljivog gibanja vrijedi v̄ = (v₀ + v)/2.',
+        'Srednju putnu brzinu dobiješ dijeljenjem ukupnog puta s ukupnim vremenom. Obična aritmetička sredina dviju stalnih brzina vrijedi za dionice jednakog trajanja. Kod stalne akceleracije izraz (v₀ + v)/2 daje srednju predznačenu brzinu, odnosno pomak po jedinici vremena.',
       table: null,
+    },
+    {
+      heading: 'Kočenje na grafu brzine',
+      content:
+        'Ako odabereš početni smjer gibanja kao pozitivan, brzina pri kočenju pada prema nuli. Nagib daje negativnu akceleraciju, a trokut ispod grafa daje put do zaustavljanja.',
+      figure: figVtKocenje,
     },
   ],
 
@@ -54,26 +70,26 @@ const pravocrtnoGibanje = {
 
   taskPatterns: [
     { pattern: 'v,t graf s dijelom ispod osi t', howToSolve: 'Izračunaj površine odvojeno. Put = zbroj apsolutnih vrijednosti, pomak = zbroj s predznakom.' },
-    { pattern: 'Kočenje do zaustavljanja', howToSolve: 'Uvrsti v = 0. Ako vrijeme nije zadano, odmah koristi v² = v₀² + 2as s negativnim a.' },
+    { pattern: 'Kočenje do zaustavljanja', howToSolve: 'Odaberi početni smjer kao pozitivan i uvrsti v = 0. Bez vremena koristi v² = v₀² + 2aΔx s negativnim a.' },
     { pattern: 'Dva tijela s različitim početnim brzinama i jednakim vremenom kočenja', howToSolve: 'Usporedi nagibe (akceleracije) i površine trokuta (putove) ispod v,t grafa.' },
   ],
 
   shortcuts: [
-    '🛑 Zaustavni put raste s kvadratom brzine: dvostruka brzina, četverostruki put',
-    '🔍 Nema t u zadatku? v² = v₀² + 2as. Nema konačne brzine? s = v₀t + ½at²',
+    '🛑 Pri istom stalnom iznosu akceleracije kočenja dvostruka početna brzina daje četverostruki zaustavni put',
+    '🔍 Nema t u zadatku? v² = v₀² + 2aΔx. Nema konačne brzine? Δx = v₀t + ½at²',
   ],
 
   formulas: [
-    { label: 'Brzina i akceleracija', formula: 'v = Δs/Δt,  a = Δv/Δt', desc: 'U knjižici formula.' },
-    { label: 'Put', formula: 's = v₀t + ½at²', desc: 'U knjižici. Za a = 0 ostaje s = vt.' },
+    { label: 'Srednja putna brzina i akceleracija', formula: 'v̄ = s/Δt, ā = Δv/Δt', desc: 's je ukupni put u vremenskom intervalu Δt.' },
+    { label: 'Pomak', formula: 'Δx = v₀t + ½at²', desc: 'Za a = 0 ostaje Δx = vt.' },
     { label: 'Brzina', formula: 'v = v₀ + at', desc: 'U knjižici.' },
-    { label: 'Bez vremena', formula: 'v² = v₀² + 2as', desc: 'U knjižici.' },
+    { label: 'Bez vremena', formula: 'v² = v₀² + 2aΔx', desc: 'Vrijedi pri stalnoj akceleraciji.' },
   ],
 
   tasks: [
     {
       q: 'Vlak vozi 20 m/s i počne kočiti akceleracijom iznosa 2,5 m/s². Koliki put prijeđe do zaustavljanja i koliko to traje?',
-      steps: ['v = 0, a = −2,5 m/s²', 'v² = v₀² + 2as → 0 = 400 − 5s', 's = 80 m', 't = v₀ / |a| = 20 / 2,5'],
+      steps: ['Početni smjer je pozitivan: v = 0, a = −2,5 m/s²', 'v² = v₀² + 2aΔx → 0 = 400 − 5Δx', 'Δx = s = 80 m', 't = v₀ / |a| = 20 / 2,5'],
       answer: 's = 80 m, t = 8 s',
     },
     {
@@ -86,11 +102,16 @@ const pravocrtnoGibanje = {
       steps: ['Prvi dio: 12 m, drugi dio: 6 m unatrag', 'Put: 12 + 6 = 18 m', 'Pomak: 12 − 6 = 6 m'],
       answer: 'put 18 m, pomak 6 m u početnom smjeru',
     },
+    {
+      q: 'Autobus vozi 30 km brzinom 60 km/h, a sljedećih 30 km brzinom 30 km/h. Kolika je srednja putna brzina?',
+      steps: ['Prva dionica traje 30/60 = 0,5 h', 'Druga dionica traje 30/30 = 1 h', 'Podijeli ukupan put ukupnim vremenom: 60 km / 1,5 h'],
+      answer: '40 km/h',
+    },
   ],
 
   mistakes: [
     '❌ Izjednačavanje puta i pomaka kad se smjer gibanja mijenja',
-    '❌ Pozitivna akceleracija kod kočenja: rezultat je tada brzina koja raste',
+    '❌ Zaključak da negativna akceleracija uvijek znači kočenje: pogledaj i predznak brzine',
     '❌ Srednja brzina kao (v₁ + v₂)/2 kad vremena nisu jednaka',
   ],
 
@@ -104,8 +125,8 @@ const pravocrtnoGibanje = {
   ultraSummary: [
     'Put ≥ iznos pomaka',
     'v,t graf: nagib = a, površina = pomak',
-    's = v₀t + ½at², v = v₀ + at, v² = v₀² + 2as',
-    'Kočenje: v = 0 i negativna akceleracija',
+    'Δx = v₀t + ½at², v = v₀ + at, v² = v₀² + 2aΔx',
+    'Pri kočenju v i a imaju suprotne predznake. Pri zaustavljanju je v = 0.',
   ],
 
   connections: [
@@ -130,13 +151,19 @@ const newtonoviZakoni = {
     'Trenje: Fₜᵣ = μFₚ; Fₚ je pritisna sila, a ne uvijek mg',
     'Vodoravna podloga i vodoravna sila: Fₚ = mg',
     'Kosina: niz kosinu mg sin α, pritisna sila mg cos α',
-    'Elastična sila: F = kx',
+    'Elastična sila: iznos je k|Δx|, a smjer prema ravnotežnom položaju',
   ],
 
   quickConcept:
     'Sila ne održava gibanje, nego ga mijenja. Ako kutiju guraš stalnom brzinom, ukupna sila je nula: tvoja sila i trenje su izjednačeni. Tek ono što ostane kad zbrojiš sve sile daje akceleraciju.',
 
   theory: [
+    {
+      heading: 'Sile koje se poništavaju',
+      content:
+        'Dvije suprotne vodoravne sile jednakog iznosa daju nultu rezultantu. Ako tijelo već ima brzinu, I. Newtonov zakon kaže da je zadržava dok se rezultanta ne promijeni.',
+      figure: figRavnotezaSila,
+    },
     {
       heading: 'Postupak: dijagram sila',
       content:
@@ -158,6 +185,12 @@ const newtonoviZakoni = {
         'Silu težu rastavi na komponentu niz kosinu mg sin α i komponentu okomitu na kosinu mg cos α. Kad tijelo klizi niz kosinu: a = g(sin α − μ cos α). Kad se tijelo giba uz kosinu bez vučne sile, trenje i mg sin α djeluju u istom smjeru pa usporava s a = g(sin α + μ cos α). Masa se pokrati.',
       figure: figKosina,
       table: null,
+    },
+    {
+      heading: 'Smjer sile opruge',
+      content:
+        'Pomak mjeri od ravnotežnog položaja. Ako je pomak pozitivan, sila opruge je negativna. Pri stiskanju je obratno. Za idealnu oprugu iznos sile raste linearno s iznosom pomaka.',
+      figure: figSilaOpruge,
     },
     {
       heading: 'Povezana tijela',
@@ -260,7 +293,7 @@ const hitci = {
   theory: [
     {
       heading: 'Tri gibanja, iste formule',
-      content: 'Sve proizlazi iz s = v₀t + ½at² i v = v₀ + at uz a = g prema dolje.',
+      content: 'Koristi Δx = v₀t + ½at² i v = v₀ + at za svaku komponentu. Okomita akceleracija iznosi g prema dolje, a predznak ovisi o odabiru pozitivnog smjera.',
       table: {
         headers: ['Gibanje', 'Brzina', 'Visina ili položaj'],
         rows: [
@@ -270,6 +303,12 @@ const hitci = {
           ['horizontalni hitac, okomito', 'v_y = gt', 'pad y = ½gt²'],
         ],
       },
+    },
+    {
+      heading: 'Što se događa istodobno',
+      content:
+        'U istom vremenu horizontalno bačeno i ispušteno tijelo s iste visine prijeđu jednak okomiti put. Točke spojene crtkano na skici zato su na istoj visini u istom trenutku.',
+      figure: figHorizontalniHitac,
     },
     {
       heading: 'Najveća visina i brzina pri udaru',
@@ -289,11 +328,11 @@ const hitci = {
 
   shortcuts: [
     '⏳ Uz g = 10: pad traje 1 s s 5 m, 2 s s 20 m, 3 s s 45 m',
-    '🪞 Vertikalni hitac: vrijeme gore = vrijeme dolje, brzina na povratku jednaka v₀',
+    '🪞 Pri povratku na visinu izbačaja penjanje i spuštanje traju jednako, a iznos brzine jednak je početnom',
   ],
 
   formulas: [
-    { label: 'Put pri stalnoj akceleraciji', formula: 's = v₀t + ½at²', desc: 'U knjižici formula. Za pad uvrsti v₀ = 0, a = g.' },
+    { label: 'Pomak pri stalnoj akceleraciji', formula: 'Δx = v₀t + ½at²', desc: 'Za slobodni pad iz mirovanja uzmi a = g ako je smjer prema dolje pozitivan.' },
     { label: 'Vrijeme pada', formula: 't = √(2h/g)', desc: 'Nije u knjižici, slijedi iz h = ½gt².' },
     { label: 'Domet horizontalnog hica', formula: 'D = v₀ · √(2h/g)', desc: 'Nije u knjižici.' },
     { label: 'Najveća visina', formula: 'h = v₀² / (2g)', desc: 'Nije u knjižici, slijedi iz v² = v₀² + 2as.' },
@@ -309,6 +348,11 @@ const hitci = {
       q: 'Lopta je bačena uvis brzinom 12 m/s. Koliku visinu dosegne i kada?',
       steps: ['Na vrhu v = 0: t = v₀/g = 1,2 s', 'h = v₀²/(2g) = 144 / 20'],
       answer: 'h = 7,2 m nakon 1,2 s',
+    },
+    {
+      q: 'Kuglica se ispusti s visine 45 m. Koliko traje pad i koliki je iznos brzine neposredno prije dodira s tlom? Uzmi g = 10 m/s² i zanemari otpor zraka.',
+      steps: ['Odaberi smjer prema dolje kao pozitivan: v₀ = 0, a = g', 'Iz h = ½gt² slijedi t = √(2 · 45 / 10) = 3 s', 'Iznos brzine na tlu je gt = 10 · 3'],
+      answer: 't = 3 s, brzina 30 m/s prema dolje',
     },
   ],
 
@@ -365,6 +409,12 @@ const kolicinaGibanja = {
       content:
         'Odaberi pozitivan smjer i svakoj brzini daj predznak. Lopta koja udari o zid brzinom v i odbije se istom brzinom ima promjenu količine gibanja 2mv, a ne nula: brzina je promijenila smjer.',
       table: null,
+    },
+    {
+      heading: 'Jednak impuls pri različitom trajanju',
+      content:
+        'Na F,t grafu impuls je površina između krivulje i vremenske osi uz predznak sile. Jednaki impulsi mogu nastati kraćim djelovanjem veće sile ili duljim djelovanjem manje sile.',
+      figure: figImpulsPovrsina,
     },
     {
       heading: 'Vrste sudara',
@@ -477,9 +527,15 @@ const radIEnergija = {
       },
     },
     {
+      heading: 'Kako kut utječe na rad',
+      content:
+        'Prvo izaberi smjer pomaka. Projekcija sile na taj smjer određuje iznos i predznak rada. Rad je pozitivan za šiljasti, nula za pravi, a negativan za tupi kut između sile i pomaka.',
+      figure: figProjekcijaRada,
+    },
+    {
       heading: 'Rad na kosini i snaga',
       content:
-        'Bez trenja je rad potreban za podizanje tereta na visinu h uvijek mgh, bilo ravno uvis ili uz kosinu. Kosina smanjuje silu, ali produljuje put. Pri stalnoj brzini snaga je P = Fv.',
+        'Bez trenja je rad potreban za podizanje tereta na visinu h uvijek mgh, bilo ravno uvis ili uz kosinu. Kosina smanjuje silu, ali produljuje put. Snaga je P = Fv cos α, gdje je α kut između sile i brzine.',
       table: null,
     },
   ],
@@ -578,6 +634,7 @@ const kruznoGibanje = {
     {
       heading: 'Koja sila je centripetalna',
       content: 'Prvo odgovori što tijelo drži na kružnici, a zatim tu silu izjednači s mv²/r.',
+      figure: figKruznaBrzina,
       table: {
         headers: ['Primjer', 'Uloga centripetalne sile', 'Izraz'],
         rows: [
@@ -790,6 +847,7 @@ const statikaFluida = {
     {
       heading: 'Pliva, lebdi ili tone',
       content: 'Dok tijelo potpuno uronjeno držiš rukom ili niti, dodaj i tu silu u ravnotežu.',
+      figure: figUzgonTlak,
       table: {
         headers: ['Stanje', 'Uvjet za gustoće', 'Ravnoteža sila'],
         rows: [

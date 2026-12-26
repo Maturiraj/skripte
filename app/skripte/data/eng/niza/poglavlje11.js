@@ -1933,19 +1933,19 @@ const CH11_BODY = `<div class="shell">
   <div class="pg-ai-hd">
     <div class="pg-ai-ico">&#129302;</div>
     <div style="flex:1;min-width:0">
-      <div class="pg-ai-ttl">AI Profesor <span class="pg-ai-badge">PRO &middot; 200 msg/dan</span></div>
+      <div class="pg-ai-ttl">AI Profesor <span class="pg-ai-badge">PRO &middot; 150 poruka mjesečno</span></div>
       <div class="pg-ai-sub">Imaš pitanje o gramatici ili ispitnoj strategiji? Pitaj me odmah — objasnim korak po korak.</div>
     </div>
   </div>
   <div class="pg-ai-chips">
-    <span class="pg-ai-chip" onclick="openPaywall('ai')">&#128172; Kako vježbati gramatiku učinkovito?</span>
-    <span class="pg-ai-chip" onclick="openPaywall('ai')">&#128172; Koje su najčešće greške na ispitu?</span>
-    <span class="pg-ai-chip" onclick="openPaywall('ai')">&#128172; Plan učenja za zadnji tjedan</span>
+    <span class="pg-ai-chip" onclick="window.parent.postMessage({type:'maturiraj:navigateUrl',url:'/pro'},'*')">&#128172; Kako vježbati gramatiku učinkovito?</span>
+    <span class="pg-ai-chip" onclick="window.parent.postMessage({type:'maturiraj:navigateUrl',url:'/pro'},'*')">&#128172; Koje su najčešće greške na ispitu?</span>
+    <span class="pg-ai-chip" onclick="window.parent.postMessage({type:'maturiraj:navigateUrl',url:'/pro'},'*')">&#128172; Plan učenja za zadnji tjedan</span>
   </div>
   <div class="pg-ai-bubble">
     Gramatika, vokabular, ispitna taktika — <strong>AI profesor odgovara 24/7</strong><span class="pg-ai-typing"><span></span><span></span><span></span></span>
   </div>
-  <button class="pg-ai-cta" onclick="openPaywall('ai')">Otključaj AI profesora &#8594;</button>
+  <button class="pg-ai-cta" onclick="window.parent.postMessage({type:'maturiraj:navigateUrl',url:'/pro'},'*')">Otključaj AI profesora &#8594;</button>
 </div>
 
 <!-- ═══ PREMIUM GATE: DISCERE SIMULATOR ═══ -->
@@ -1953,16 +1953,16 @@ const CH11_BODY = `<div class="shell">
   <div class="pg-disc-hd">
     <div class="pg-disc-ico">&#127919;</div>
     <div style="flex:1;min-width:0">
-      <div class="pg-disc-ttl">Discere Simulator <span class="pg-disc-badge">STANDARD</span></div>
+      <div class="pg-disc-ttl">Discere Simulator <span class="pg-disc-badge">BESPLATNO UZ RAČUN</span></div>
       <div class="pg-disc-sub">Stvarni NCVVO zadaci iz arhive uz tajmer i detaljni feedback. Više od 35+ ENJ niža ispita.</div>
     </div>
   </div>
   <div class="pg-disc-stats">
     <div class="pg-disc-stat"><span class="pg-disc-stat-n">35+</span><span class="pg-disc-stat-l">ispita ENJ niža</span></div>
     <div class="pg-disc-stat"><span class="pg-disc-stat-n">2010</span><span class="pg-disc-stat-l">–2026 NCVVO</span></div>
-    <div class="pg-disc-stat"><span class="pg-disc-stat-n">9,99&#8364;</span><span class="pg-disc-stat-l">/mj</span></div>
+    <div class="pg-disc-stat"><span class="pg-disc-stat-n">Besplatno</span><span class="pg-disc-stat-l">uz račun</span></div>
   </div>
-  <button class="pg-disc-cta" onclick="openDiscereModal()">Pokreni simulator &#8594;</button>
+  <button class="pg-disc-cta" onclick="window.parent.postMessage({type:'maturiraj:navigateUrl',url:'/discere'},'*')">Pokreni simulator &#8594;</button>
 </div>
 
 <div class="nav-row">
@@ -1974,41 +1974,9 @@ const CH11_BODY = `<div class="shell">
 </main>
 </div>
 <!-- ═══ PAYWALL MODAL ═══ -->
-<div class="pw-overlay" id="pw-modal" onclick="if(event.target===this)closePwModal()" role="dialog" aria-modal="true">
-  <div class="pw-card">
-    <button class="pw-close" onclick="closePwModal()" aria-label="Zatvori">&#215;</button>
-    <div class="pw-title">&#9889; Otključaj <span style="background:linear-gradient(135deg,#9BF73A,#38BDF8);-webkit-background-clip:text;-webkit-text-fill-color:transparent">Pro</span></div>
-    <div class="pw-sub" id="pw-sub-txt">Pristupi AI profesoru, Discere simulatoru i personaliziranom planu učenja. Otkazivanje bilo kad.</div>
-    <div class="pw-tiers">
-      <div class="pw-tier">
-        <div class="pw-tier-lbl">Standard</div>
-        <div class="pw-tier-price">9,99&#8364;<span class="per"> /mj</span></div>
-        <div class="pw-tier-feat">&#8226; Svi Discere simulatori<br>&#8226; Sva gradiva<br>&#8226; AI: 30 msg/dan</div>
-      </div>
-      <div class="pw-tier featured">
-        <div class="pw-tier-lbl">Pro</div>
-        <div class="pw-tier-price">19,99&#8364;<span class="per"> /mj</span></div>
-        <div class="pw-tier-feat">&#8226; Sve iz Standard<br>&#8226; AI: 200 msg/dan<br>&#8226; AI plan učenja<br>&#8226; Prijemni priprema</div>
-      </div>
-    </div>
-    <button class="pw-cta pro-btn" onclick="goCheckout()">Nastavi s Pro &#8594;</button>
-    <div class="pw-note"><strong>7 dana besplatno</strong> &middot; otkaži bilo kada &middot; bez obveze</div>
-  </div>
-</div>
+
 <!-- ═══ DISCERE MODAL ═══ -->
-<div class="pw-overlay" id="disc-modal" onclick="if(event.target===this)closeDiscModal()" role="dialog" aria-modal="true">
-  <div class="pw-card" style="border-color:rgba(155,247,58,0.3)">
-    <button class="pw-close" onclick="closeDiscModal()">&#215;</button>
-    <div class="pw-title">&#127919; Discere <span style="background:linear-gradient(135deg,#9BF73A,#4ADE80);-webkit-background-clip:text;-webkit-text-fill-color:transparent">Simulator</span></div>
-    <div class="pw-sub">Simuliraj pravi ENJ niža ispit uz NCVVO arhivu zadataka. Dostupno uz Standard plan.</div>
-    <div class="pw-tiers">
-      <div class="pw-tier featured"><div class="pw-tier-lbl">Standard</div><div class="pw-tier-price">9,99&#8364;<span class="per"> /mj</span></div></div>
-      <div class="pw-tier"><div class="pw-tier-lbl">Pro</div><div class="pw-tier-price">19,99&#8364;<span class="per"> /mj</span></div></div>
-    </div>
-    <button class="pw-cta disc-btn" onclick="goCheckout()">Otključaj Discere &#8594;</button>
-    <div class="pw-note"><strong>7 dana besplatno</strong> &middot; otkaži bilo kada</div>
-  </div>
-</div>
+
 `;
 
 const CH11_JS = `// Ujednacava odgovor: tipografski apostrof, razmaci, zavrsna interpunkcija i stegnuti oblici.
@@ -2263,17 +2231,10 @@ function checkGF2(id,inputId,correct){
   if(fb){fb.innerHTML=ok?'&#x2713; Točno!':'&#x2717; Točan odgovor: <b>'+correct.split('|')[0]+'</b>';fb.className='fitb-fb '+(ok?'ok':'no');}
 }
 // ═══ PREMIUM GATES ═══
-function openPaywall(feature){
-  var sub=document.getElementById('pw-sub-txt');
-  if(sub){var msgs={'ai':'AI profesor objašnjava gramatiku, ispravlja greške i sastavlja plan učenja prilagođen tebi.','default':'Pristupi AI profesoru, Discere simulatoru i personaliziranom planu učenja.'};sub.textContent=msgs[feature]||msgs['default'];}
-  var m=document.getElementById('pw-modal');if(m)m.classList.add('show');
-}
+
 function closePwModal(){var m=document.getElementById('pw-modal');if(m)m.classList.remove('show');}
-function openDiscereModal(){var m=document.getElementById('disc-modal');if(m)m.classList.add('show');}
+
 function closeDiscModal(){var m=document.getElementById('disc-modal');if(m)m.classList.remove('show');}
-function goCheckout(){
-  closePwModal();closeDiscModal();
-  window.postMessage({type:'maturiraj:navigateUrl',url:'/pro'},window.location.origin);
-}
+
 document.addEventListener('keydown',function(e){if(e.key==='Escape'){closePwModal();closeDiscModal();}});
 `;

@@ -25,7 +25,7 @@ export default {
       { savjet: ["Tehnologija: dvije strane", "**Prednosti** GMO-a, dronova i vertikalnih farmi: veći prinosi, manje vode i rada. **Nedostaci:** visoka cijena, ovisnost o velikim tvrtkama, nepoznat utjecaj na okoliš."] }],
   ],
   greske: ["Tropska tla pod prašumom **nisu trajno plodna**: hranjive su tvari u biljkama i brzo se isperu.", "**Najveći proizvođač nije uvijek najveći izvoznik**: Kina velik dio pšenice i riže troši sama.", "**Dezertifikacija** nije samo suša, nego trajno pogoršanje tla uz utjecaj čovjeka."],
-  bilo: [["2025./26., 1. rok", "Tla na karti, naziv i objašnjenje dezertifikacije, bilanca trgovine vinom, tehnologije u poljoprivredi."], ["2025./26., 2. rok", "Podzoli i tajga, vodeći proizvođači pšenice, posljedice suše u Južnoj Europi."], ["2021.–2024.", "Marikultura, crvenica, crnica, proizvodnja riže, mjere protiv gladi u Nigeriji."]],
+  bilo: [["2025./26., 1. rok", "Tla na karti, naziv i objašnjenje dezertifikacije, bilanca trgovine vinom, tehnologije u poljoprivredi."], ["2025./26., 2. rok", "Tlo i biom, vodeći proizvođači pšenice, posljedice suše u Južnoj Europi."], ["2021.–2024.", "Marikultura, vrste tala, proizvodnja riže, mjere protiv gladi u Nigeriji."]],
   primjeri: [
     { tip: "Višestruki izbor", bod: "1 bod", q: "Koje je tlo najpogodnije za uzgoj pšenice i prevladava u stepama?", opts: ["crnica", "laterit", "podzol", "crvenica"], a: "Bogata je humusom." },
     { tip: "Kratki odgovor", bod: "1 bod", q: "Država izvozi 15, a uvozi 6 milijuna hektolitara vina. Kolika je bilanca?", a: "15 − 6 = **+9 milijuna hektolitara** (suficit)." },

@@ -22,7 +22,7 @@ export default {
       { mreza: [["DRŽAVA", "Propisi i nadzor", "Zaštićena područja, dozvole, kazne."], ["GRAD", "Infrastruktura", "Javni prijevoz, reciklažna dvorišta, pročistači."], ["TVRTKE", "Čistija proizvodnja", "Filtri, manje ambalaže, obnovljiva energija."], ["POJEDINAC", "Navike", "Odvajanje otpada, manje jednokratne plastike."]] }],
   ],
   greske: ["U nacionalnom je parku gospodarsko iskorištavanje **zabranjeno**, a u parku prirode ograničeno.", "**Recikliranje nije prva mjera**: važnije su sprečavanje i ponovna uporaba.", "**Kisele kiše** uzrokuju SO₂ i NOₓ, a ne ponajprije CO₂."],
-  bilo: [["2025./26., 1. rok", "Logotip NP-a Brijuni; tri mjere za smanjenje otpada."], ["2025./26., 2. rok", "Kategorije zaštite na karti, prosvjedi zbog Marišćine i prijedlozi rješenja."], ["2021.–2024.", "Kisele kiše, NP Plitvička jezera, svjetlosno onečišćenje, mjere protiv prevelikoga broja posjetitelja."]],
+  bilo: [["2025./26., 1. rok", "Logotip nacionalnoga parka; tri mjere za smanjenje otpada."], ["2025./26., 2. rok", "Kategorije zaštite na karti, prosvjedi zbog Marišćine i prijedlozi rješenja."], ["2021.–2024.", "Kisele kiše, NP Plitvička jezera, svjetlosno onečišćenje, mjere protiv prevelikoga broja posjetitelja."]],
   primjeri: [
     { tip: "Višestruki izbor", bod: "1 bod", q: "U kojemu se nacionalnom parku nalazi otočić Visovac?", opts: ["NP Krka", "NP Mljet", "NP Kornati", "NP Brijuni"], a: "Visovac s franjevačkim samostanom nalazi se na rijeci Krki." },
     { tip: "Kratki odgovor", bod: "1 bod", q: "Koji spojevi u atmosferi uzrokuju kisele kiše?", a: "**Sumporovi i dušikovi oksidi** (SO₂ i NOₓ)." },

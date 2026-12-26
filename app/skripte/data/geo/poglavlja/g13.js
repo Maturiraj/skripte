@@ -19,7 +19,7 @@ export default {
       { tablica: [["Prijetnja", "Mjera"], ["eksploatacija kamena, gradnja", "zakonska zaštita i prostorni planovi"], ["prevelik broj posjetitelja", "ograničen ulaz, staze, vodiči"], ["odnošenje fosila i siga, vandalizam", "nadzor i kazne"], ["otpad i onečišćena voda u kršu", "čišćenje, zaštitne zone, edukacija"]] }],
   ],
   greske: ["**Georaznolikost** je neživa, a **bioraznolikost** živa priroda.", "**Geopark** nije isto što i nacionalni park: naglasak je na geobaštini, obrazovanju i lokalnom razvoju.", "Rupnica je **geološki**, a Hušnjakovo **paleontološki** lokalitet."],
-  bilo: [["2025./26., 1. rok", "Prepoznati Rupnicu na fotografiji."], ["2025./26., 2. rok", "Udjeli kategorija zaštićenih lokaliteta geobaštine."], ["2022./23., 2. rok", "Geopark Papuk; 2024./25. smještaj geoparka na karti."]],
+  bilo: [["2025./26., 1. rok", "Prepoznati geolokalitet na fotografiji."], ["2025./26., 2. rok", "Udjeli kategorija zaštićenih lokaliteta geobaštine."], ["2022./23., 2. rok", "Geoparkovi; 2024./25. smještaj geoparka na karti."]],
   primjeri: [
     { tip: "Višestruki izbor", bod: "1 bod", q: "Koji je hrvatski lokalitet poznat po stupastom lučenju vulkanskih stijena?", opts: ["Rupnica", "Hušnjakovo", "Crveno jezero", "Cerovačke špilje"], a: "Nalazi se u geoparku Papuk." },
     { tip: "Kratki odgovor", bod: "1 bod", q: "Jednom rečenicom objasni razliku između georaznolikosti i geobaštine.", a: "Georaznolikost je **ukupna raznolikost** nežive prirode, a geobaština njezin **posebno vrijedan dio** koji treba zaštititi." },

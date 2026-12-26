@@ -24,7 +24,7 @@ export default {
       { mreza: [["NIZINE", "Panonska Hrvatska", "Naplavne ravnice i praporni ravnjaci: plodna tla, promet, gusta naseljenost."], ["KRŠ", "Gorska i Primorska Hrvatska", "Propusni vapnenac, malo površinske vode; život je vezan uz **krška polja**."], ["OBALA", "Dalmatinski tip", "Otoci i kanali usporedni s obalom nastali potapanjem reljefa."], ["VRH", "Dinara 1831 m", "Najviši vrh Hrvatske."]] }],
   ],
   greske: ["**Hipocentar** je u dubini, a **epicentar** na površini.", "**U-dolina** je ledenjačka, **V-dolina** riječna.", "**Abrazija** je rad valova, **korazija** rad vjetra s pijeskom, a **korozija** kemijsko otapanje."],
-  bilo: [["2025./26., 1. rok", "Određivanje starosti Zemlje, istočnoafrički rasjed, epicentar i hipocentar, uzrok potresa i cunamija, marinski oblici."], ["2025./26., 2. rok", "Metoda ugljika, izumiranje na prijelazu iz perma u trijas, promjena visine cunamija, procesi u meandru."], ["2024./25., 1. rok", "Gur i korazija, krško polje, tip otoka."]],
+  bilo: [["2025./26., 1. rok", "Određivanje starosti Zemlje, istočnoafrički rasjed, epicentar i hipocentar, uzrok potresa i cunamija, marinski oblici."], ["2025./26., 2. rok", "Metoda ugljika, izumiranje na prijelazu iz perma u trijas, svojstva cunamija, procesi u meandru."], ["2024./25., 1. rok", "Gur i korazija, krško polje, tip otoka."]],
   primjeri: [
     { tip: "Višestruki izbor", bod: "1 bod", q: "Koja je stijena nastala preobrazbom vapnenca?", opts: ["mramor", "bazalt", "pješčenjak", "granit"], a: "Mramor je **metamorfna** stijena nastala od vapnenca." },
     { tip: "Kratki odgovor", bod: "1 bod", q: "Kako se naziva točka na površini Zemlje u kojoj se potres najjače osjeti?", a: "**Epicentar.**" },

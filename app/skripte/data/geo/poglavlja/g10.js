@@ -23,7 +23,7 @@ export default {
       { p: "**Kina** je vodeća industrijska država svijeta. U razvijenim državama broj zaposlenih u industriji može **padati**, a vrijednost proizvodnje **rasti** zbog automatizacije. U Hrvatskoj su udio industrije smanjili rat, privatizacija i gubitak tržišta." }],
   ],
   greske: ["**Obnovljivi** i **čisti** izvori nisu istoznačnice. Nuklearna energija nije obnovljiva iako ima niske emisije.", "Velik broj zaposlenih u sektoru ne znači da on daje najveći dio BDP-a.", "**BDP** pokazuje veličinu gospodarstva, a **BDP po stanovniku** prosječnu razvijenost."],
-  bilo: [["2025./26., 1. rok", "Udio primarnoga sektora u državama Afrike, stopa rasta industrijske proizvodnje, zalihe plina u podmorju."], ["2024./25., 1. rok", "Struktura proizvodnje struje u EU-u, utjecaj akumulacija, rast hrvatske tvrtke."], ["2023./24.", "Kina kao vodeća industrijska država; zaposleni i vrijednost industrije u SAD-u."]],
+  bilo: [["2025./26., 1. rok", "Udio primarnoga sektora u državama Afrike, stopa rasta industrijske proizvodnje, zalihe plina u podmorju."], ["2024./25., 1. rok", "Struktura proizvodnje struje u EU-u, utjecaj akumulacija, rast hrvatske tvrtke."], ["2023./24.", "Vodeća industrijska država; zaposleni i vrijednost industrije u SAD-u."]],
   primjeri: [
     { tip: "Višestruki izbor", bod: "1 bod", q: "Koji je čimbenik najvažniji za smještaj industrije visokih tehnologija?", opts: ["visokoobrazovana radna snaga", "nalazišta ugljena", "plodno tlo", "veliki riječni pad"], a: "Zato nastaju uz sveučilišta i istraživačke centre." },
     { tip: "Kratki odgovor", bod: "1 bod", q: "Kako se naziva smanjenje važnosti industrije u zapošljavanju i BDP-u?", a: "**Deindustrijalizacija.**" },

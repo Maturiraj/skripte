@@ -22,7 +22,7 @@ export default {
       { savjet: ["Svemirski otpad", "Neaktivni sateliti i dijelovi raketa ugrožavaju aktivne letjelice. Navedi ga kao negativnu posljedicu istraživanja svemira."] }],
   ],
   greske: ["Godišnja doba uzrokuju **nagib osi i revolucija**, a ne udaljenost od Sunca.", "**Meteor** svijetli u zraku, a **meteorit** je na tlu.", "Zemlja rotira od **zapada prema istoku**, zato Sunce prividno izlazi na istoku."],
-  bilo: [["2025./26., 1. rok", "Zvjezdarnica u Tičanu."], ["2025./26., 2. rok", "Teleskop James Webb prepoznat prema opisu."], ["2024./25., 1. rok", "Datum ljetnoga suncostaja u prijestupnoj godini (20. lipnja)."]],
+  bilo: [["2025./26., 1. rok", "Zvjezdarnica u Hrvatskoj."], ["2025./26., 2. rok", "Svemirski teleskop prema opisu."], ["2024./25., 1. rok", "Datum ljetnoga suncostaja u prijestupnoj godini."]],
   primjeri: [
     { tip: "Višestruki izbor", bod: "1 bod", q: "Gdje je Sunce u zenitu oko 21. prosinca?", opts: ["na južnoj obratnici", "na sjevernoj obratnici", "na ekvatoru", "na sjevernoj polarnici"], a: "Tada na sjevernoj polutki počinje zima." },
     { tip: "Kratki odgovor", bod: "1 bod", q: "Između kojih se planeta nalazi glavni asteroidni pojas?", a: "Između **Marsa i Jupitera**." },

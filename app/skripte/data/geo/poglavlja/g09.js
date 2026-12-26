@@ -21,7 +21,7 @@ export default {
       { p: "Megagradovi u razvoju imaju probleme s vodom, kanalizacijom, strujom, prometom i otpadom. **Polarizaciju** ublažavaju ulaganja u siromašnije četvrti, javni prijevoz i priuštivo mješovito stanovanje." }],
   ],
   greske: ["**Aglomeracija** ima jedno, a **konurbacija** više jakih središta.", "**Gentrifikacija** je povezana s postindustrijskim gradom, ne s industrijskom etapom.", "Glavni grad **nije uvijek najveći**: Canberra, Brasília, Ottawa, Ankara."],
-  bilo: [["2025./26., 1. rok", "Obilježja industrijske etape (gentrifikacija ne pripada), mjere protiv polarizacije."], ["2025./26., 2. rok", "Karta središnjih naselja Hrvatske, industrijska urbanizacija."], ["2024./25., 1. rok", "Canberra kao glavni grad; islamski (orijentalni) tip grada."]],
+  bilo: [["2025./26., 1. rok", "Obilježja industrijske etape, mjere protiv polarizacije."], ["2025./26., 2. rok", "Karta središnjih naselja Hrvatske, industrijska urbanizacija."], ["2024./25., 1. rok", "Glavni gradovi; kulturno-genetski tip grada."]],
   primjeri: [
     { tip: "Višestruki izbor", bod: "1 bod", q: "Kako se naziva doseljavanje imućnijih u obnovljenu gradsku četvrt uz odlazak dotadašnjih stanovnika?", opts: ["gentrifikacija", "suburbanizacija", "konurbacija", "deagrarizacija"], a: "Raste vrijednost nekretnina pa se mijenja socijalna struktura." },
     { tip: "Kratki odgovor", bod: "1 bod", q: "Navedi dva grada koji su uz Zagreb makroregionalna središta Hrvatske.", a: "Bilo koja dva: **Split, Rijeka, Osijek**." },

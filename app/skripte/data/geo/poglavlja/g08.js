@@ -26,7 +26,7 @@ export default {
       { redovi: [["WHO", "Prati epidemije, usklađuje cijepljenje i preporuke."], ["Liječnici bez granica (MSF)", "Hitna medicinska pomoć u ratovima i katastrofama."], ["Čimbenici zdravlja", "Prirodni: klima i prijenosnici (malarija). Društveni: dohodak, pitka voda, obrazovanje, zdravstvo."]] }],
   ],
   greske: ["**Prirodna** promjena ne uključuje migracije.", "Stope nataliteta i mortaliteta su u **promilima**, ne postocima.", "Razvijena država može imati **viši mortalitet** od mlađe, slabije razvijene države jer ima više starih."],
-  bilo: [["2025./26., 1. rok", "Etapa tranzicije i posljedice, uzrok migracija prikazanih na dijagramu, logotip WHO-a."], ["2025./26., 2. rok", "Interkontinentalne migracije, uloga Liječnika bez granica, natalitet i mortalitet Hrvatske od 1861."], ["2024./25., 1. rok", "Tip kretanja E4 u Zagrebačkoj županiji, očekivano trajanje života."]],
+  bilo: [["2025./26., 1. rok", "Etapa tranzicije i posljedice, uzrok migracija prikazanih na dijagramu, logotip međunarodne organizacije."], ["2025./26., 2. rok", "Interkontinentalne migracije, uloga Liječnika bez granica, natalitet i mortalitet Hrvatske od 1861."], ["2024./25., 1. rok", "Tip općega kretanja u županiji, očekivano trajanje života."]],
   primjeri: [
     { tip: "Višestruki izbor", bod: "1 bod", q: "U kojoj je etapi demografske tranzicije porast broja stanovnika najbrži?", opts: ["u ranoj tranzicijskoj", "u predtranzicijskoj", "u posttranzicijskoj", "u svima je jednak"], a: "Mortalitet je već pao, a natalitet je još visok." },
     { tip: "Kratki odgovor", bod: "1 bod", q: "U općini s 20 000 stanovnika rođeno je 160 djece. Kolika je stopa nataliteta?", a: "160 / 20 000 × 1000 = **8 ‰**." },

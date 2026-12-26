@@ -22,7 +22,7 @@ export default {
       { savjet: ["Oprez s aktualnim statusom", "Priznanja se mijenjaju. Na ispitu se osloni na podatak iz zadatka i katalog, a pojmove objasni općenito."] }],
   ],
   greske: ["**Enklava** i **eksklava** nisu sinonimi: Kalinjingrad je eksklava Rusije, ali nije enklava jer graniči s dvjema državama i ima izlaz na more.", "Ulazak u **Schengen** (2023.) nije isto što i ulazak u **EU** (2013.).", "Ne zaboravi **Crnu Goru** među susjedima Hrvatske."],
-  bilo: [["2025./26., 1. rok", "Prepoznati Zapadnu Saharu na karti."], ["2025./26., 2. rok", "Tri države koje se spore oko granice u označenoj regiji (Pakistan, Indija i Kina)."], ["2021./22.", "Lesoto (ljeto), Melilla (jesen); 2022./23. Hrvatska i Srbija; 2023./24. dvojni gradovi."]],
+  bilo: [["2025./26., 1. rok", "Prepoznati sporno područje na karti."], ["2025./26., 2. rok", "Tri države koje se spore oko granice u označenoj regiji."], ["2021./22.", "Enklave i eksklave; 2022./23. granica Hrvatske i Srbije; 2023./24. dvojni gradovi."]],
   primjeri: [
     { tip: "Višestruki izbor", bod: "1 bod", q: "Koje je područje eksklava Ruske Federacije na Baltiku?", opts: ["Kalinjingradska oblast", "Pridnjestrovlje", "Nahičevan", "Cabinda"], a: "Smještena je između Poljske i Litve." },
     { tip: "Kratki odgovor", bod: "1 bod", q: "Koja je država enklava u Južnoafričkoj Republici?", a: "**Lesoto.** (Esvatini graniči i s Mozambikom pa nije enklava.)" },

@@ -28,7 +28,7 @@ export const figVtGraf = {
     '<path d="M50,150 L150,60 L300,60 L300,150 Z" fill="#fbbf24" fill-opacity=".15" stroke="none"/>' +
     axes(50, 150, 340, 20, 't / s', 'v') + text(60, 24, '/ (m/s)', 'currentColor', 'start') +
     `<path d="M50,150 L150,60 L300,60" stroke="${A}" stroke-width="3"/><path d="M150,60 V150 M300,60 V150 M50,60 H150" stroke-dasharray="4 4" opacity=".5"/>` +
-    text(150, 168, '4') + text(300, 168, '10') + text(40, 64, '8', 'currentColor', 'end') + text(112, 72, 'nagib = a', A, 'end') + text(210, 112, 'površina = pomak')),
+    text(150, 168, '4') + text(300, 168, '10') + text(40, 64, '8', 'currentColor', 'end') + text(110, 50, 'nagib = a', A) + text(226, 112, 'površina = pomak')),
   alt: 'Graf brzine u vremenu: brzina jednoliko raste od 0 do 8 m/s u 4 s, zatim je stalna do 10 s. Površina ispod grafa je pomak.',
   caption: 'Nagib v,t grafa je akceleracija, a površina ispod njega pomak.',
 }
@@ -200,11 +200,11 @@ export const figOdbijanjeLom = {
 
 export const figKosina = {
   svg: svg(360, 210,
-    '<path d="M40,180 H320 L320,40 Z"/><path d="M160,120 l36,-18 l14,28 l-36,18 z" fill="#fbbf24" fill-opacity=".2"/>' +
-    arrow(185, 125, 185, 195, R) + text(196, 200, 'mg', R, 'start') +
-    arrow(185, 125, 155, 65, B) + text(150, 60, 'Fₚ', B) +
-    arrow(206, 114, 256, 89, A) + text(262, 82, 'F<tspan font-size="9" dy="4">tr</tspan>', A) +
-    arrow(164, 136, 112, 162, R) + text(112, 122, 'mg sin α', R, 'end') +
+    '<path d="M40,180 H320 L320,40 Z"/><path d="M160,120 l36,-18 l-14,-28 l-36,18 z" fill="#fbbf24" fill-opacity=".2"/>' +
+    arrow(171, 97, 171, 177, R) + text(180, 168, 'mg', R, 'start') +
+    arrow(171, 97, 139, 33, B) + text(126, 32, 'Fₚ', B) +
+    arrow(189, 88, 212, 76, A) + text(226, 72, 'F<tspan font-size="9" dy="4">tr</tspan>', A) +
+    arrow(153, 106, 121, 122, R) + text(114, 116, 'mg sin α', R, 'end') +
     text(82, 175, 'α')),
   alt: 'Tijelo koje klizi niz kosinu: sila teža prema dolje, sila podloge okomito na kosinu, trenje uz kosinu i komponenta mg sin α niz kosinu.',
   caption: 'Tijelo klizi niz kosinu: niz kosinu ga vuče mg sin α, podloga ga pritišće s Fₚ = mg cos α, a trenje djeluje suprotno od gibanja.',
@@ -294,15 +294,15 @@ export const figRazine = {
   svg: svg(360, 210,
     [[185, 'n = 1', '−13,6 eV'], [105, 'n = 2', '−3,4 eV'], [70, 'n = 3', '−1,51 eV'], [50, 'n = 4', '−0,85 eV'], [25, 'n = ∞', '0 eV']]
       .map(([y, n, e]) => `<path d="M80,${y} H270"/>` + text(70, y + 4, n, 'currentColor', 'end') + text(280, y + 4, e, 'currentColor', 'start')).join('') +
-    arrow(120, 105, 120, 183, B) + arrow(155, 70, 155, 103, R) + arrow(220, 50, 220, 103, A) +
-    text(126, 150, 'UV', B, 'start') + text(161, 92, '656 nm', R, 'start') + text(226, 82, '486 nm', A, 'start')),
+    arrow(100, 105, 100, 183, B) + arrow(135, 70, 135, 103, R) + arrow(205, 50, 205, 103, A) +
+    text(106, 150, 'UV', B, 'start') + text(141, 92, '656 nm', R, 'start') + text(211, 92, '486 nm', A, 'start')),
   alt: 'Energijske razine vodika od n = 1 do beskonačno s prijelazima na n = 1 i n = 2.',
   caption: 'Energijske razine vodika: dulja strelica znači veću energiju, veću frekvenciju i manju valnu duljinu fotona.',
 }
 
 export const figRaspad = {
   svg: svg(360, 190,
-    axes(55, 155, 335, 20, 't', 'N') +
+    axes(55, 155, 335, 20, 't', '') + text(64, 26, 'N', 'currentColor', 'start') +
     `<polyline points="${Array.from({ length: 61 }, (_, i) => `${55 + i * 4},${(155 - 120 * 2 ** (-i / 15)).toFixed(1)}`).join(' ')}" stroke="${A}" stroke-width="3"/>` +
     '<path d="M55,95 H115 V155 M55,125 H175 V155 M55,140 H235 V155" stroke-dasharray="4 4" opacity=".55"/>' +
     text(48, 39, 'N₀', 'currentColor', 'end') + text(48, 99, 'N₀/2', 'currentColor', 'end') + text(48, 129, 'N₀/4', 'currentColor', 'end') +

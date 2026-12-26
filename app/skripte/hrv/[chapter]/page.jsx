@@ -39,7 +39,7 @@ export default async function HrvatskiChapterPage({ params }) {
   const prompt = <Register path={'/skripte/hrv/' + slug} />
   if (slug === 'h01') return <><FirstChapter />{prompt}</>
   return <main style={{maxWidth:720, margin:'48px auto', padding:20}}>
-    <a href="/skripte/hrv">← Hrvatski jezik</a>
+    <a style={{color:'#efb04a'}} href="/skripte/hrv">← Hrvatski jezik</a>
     <h1>{ch.title}</h1><p>{ch.description}</p>{prompt}
   </main>
 }

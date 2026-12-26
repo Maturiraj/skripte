@@ -24,6 +24,7 @@ const first = {
   mat: async () => (await import('./data/mat/visa/p01')).html,
   soc: async () => SOC_RAZINA.chapters['poglavlje-01'],
 }
+const back = { color:'#efb04a', textDecoration:'none' }
 const card = { display:'block', padding:'16px 18px', margin:'10px 0', border:'1px solid #8885', borderRadius:14, color:'inherit', textDecoration:'none' }
 const shell = { maxWidth:880, margin:'32px auto', padding:'0 18px', lineHeight:1.6 }
 
@@ -42,14 +43,14 @@ export default async function Page({ searchParams }) {
   const available = levels[sub]
   const entries = Object.entries(available).flatMap(([key, list]) =>
     list.filter(c => c.implemented).map(c => ({ ...c, level:key })))
-  const open = entries.find(c => c.broj === 1) || entries[0]
+  const open = sub === 'kem' ? entries[0] : entries.find(c => c.broj === 1 && c.level !== 'niza')
   const path = c => '/skripte?'+new URLSearchParams({sub,level:c.level,chapter:c.id})
   const member = await signedIn()
   const selected = entries.find(c => c.id === chapter && c.level === level)
   if (chapter && !selected) notFound()
   if (member && sub !== 'kem') return <Reader initialSubject={sub} level={selected?.level} chapter={selected?.id} />
   if (!chapter) return <main style={shell}>
-    <a href="/skripte">← Sve skripte</a><h1>{subject.name}</h1>
+    <a style={back} href="/skripte">← Sve skripte</a><h1>{subject.name}</h1>
     {entries.map(c => <a key={path(c)} href={path(c)} style={card}>
       {c.level !== 'single' && (c.level === 'visa' ? 'A · ' : 'B · ')}
       <strong>{c.naslov}</strong>{!member && c !== open && ' · Uz besplatan račun'}
@@ -57,8 +58,8 @@ export default async function Page({ searchParams }) {
   </main>
   const locked = !member && selected !== open
   return <main style={shell}>
-    <a href={'/skripte?sub='+sub}>← {subject.name}</a>
-    <h1>{selected.naslov}</h1><p>{selected.opis}</p>
+    <a style={back} href={'/skripte?sub='+sub}>← {subject.name}</a>
+    {(sub !== 'kem' || locked) && <><h1>{selected.naslov}</h1><p>{selected.opis}</p></>}
     {!locked && <Content sub={sub} subject={subject} id={chapter} />}
     {!member && <Register path={path(selected)} />}
   </main>

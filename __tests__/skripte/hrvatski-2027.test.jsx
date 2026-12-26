@@ -143,3 +143,26 @@ it('H27 i H28 nude provjeru kriterija i objašnjenje graničnih slučajeva', () 
   expect(esej.bodyHtml).not.toContain('Ogledni primjer · ocjena 5')
   expect(sazetak.bodyHtml).not.toContain('80% bodova')
 })
+
+it('čuva duljine polazišta i pisanih primjera te skriva objašnjenja do otvaranja', () => {
+  for (const [html, naziv, min, max] of [
+    [esej.bodyHtml, 'Hamlet', 440, Infinity],
+    [sazetak.bodyHtml, 'Knjiznica', 200, 250],
+  ]) {
+    const template = document.createElement('template')
+    template.innerHTML = html
+    const section = template.content.querySelector('[data-primjer="' + naziv + '"]')
+    const parts = section.querySelectorAll('details')
+    expect(parts).toHaveLength(6)
+    expect(section.querySelector('details[open]')).toBeNull()
+    const size = part => [...part.querySelectorAll('p')].map(p => p.textContent).join(' ').trim().split(/\s+/).length
+    const n = size(parts[1])
+    expect(n).toBeGreaterThanOrEqual(min)
+    expect(n).toBeLessThanOrEqual(max)
+    expect(parts[1].querySelector('summary').textContent).toContain(String(n))
+    if (naziv === 'Knjiznica') {
+      expect(size(parts[0])).toBeGreaterThanOrEqual(600)
+      expect(size(parts[0])).toBeLessThanOrEqual(800)
+    }
+  }
+})

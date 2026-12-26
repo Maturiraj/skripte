@@ -11,6 +11,7 @@
  */
 'use client';
 
+import { primjerPisanja } from './primjerPisanja';
 import ChapterWrapper from './ChapterWrapper';
 import { SHARED_LANG_CSS } from './shared-lang-styles';
 
@@ -307,6 +308,8 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
       </div>
     </div>
     
+    ${primjerPisanja('Hamlet')}
+
     <div style="display:grid;gap:8px;margin:16px 0">
       
       <details class="ncvvo-detail">

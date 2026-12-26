@@ -1,0 +1,25 @@
+import primjeri from './primjeriPisanja.json'
+
+const encode = value => value.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;')
+const tekst = paragraphs => paragraphs.map(p => '<p style="margin:12px 0">' + encode(p) + '</p>').join('')
+function otkrij(naslov, tijelo) {
+  return `<details class="ncvvo-detail" style="border-left-color:var(--gold)">
+    <summary class="ncvvo-summary">${encode(naslov)}</summary>
+    <div style="font-size:15px;line-height:1.75;color:var(--t1);overflow-wrap:anywhere">${tijelo}</div>
+  </details>`
+}
+
+export function primjerPisanja(naziv) {
+  const {title, kind, prompt, paragraphs, size, checks} = primjeri[naziv]
+  const uputa = kind === 'Esej'
+    ? 'Zapiši svoju tvrdnju i dva argumenta prije nego što otvoriš primjer.'
+    : 'Odredi temu, namjenu i autorov stav. Napiši od 200 do 250 riječi pa usporedi svoj sažetak s primjerom.'
+  return `<section data-primjer="${naziv}" style="display:grid;grid-template-columns:minmax(0,1fr);gap:10px;margin:22px 0">
+    <strong style="font-size:18px;color:var(--gold)">${encode(title)}</strong>
+    <p class="prose">${uputa}</p>
+    ${otkrij(kind === 'Esej' ? 'Prizori za čitanje' : 'Pročitaj polazni tekst', tekst(prompt))}
+    ${otkrij(kind + ' · ' + size + ' riječi', tekst(paragraphs))}
+    <strong>Provjeri svoj tekst</strong>
+    ${checks.map(([q,a]) => otkrij(q, tekst([a]))).join('')}
+  </section>`
+}

@@ -2,7 +2,7 @@
 // Broj se upisuje u GOTOVA tek kad poglavlje pokriva sve svoje zahtjeve.
 import { CJELINE, poglavljaJezika, znakJezika } from '../jezici/predlozak'
 
-const GOTOVA = [1, 2, 3, 4, 5]
+const GOTOVA = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
 const BOJA = '#a78bfa'
 
 export const PREDMET = {

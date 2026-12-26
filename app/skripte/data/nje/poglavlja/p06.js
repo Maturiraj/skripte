@@ -1,3 +1,4 @@
+// @autorski: zadatci i obrazloženja izvorni su i nisu službeni ispitni zadatci ni ključevi.
 const poglavlje = {
   broj: 6,
   oznaka: 'A06',
@@ -85,7 +86,7 @@ const poglavlje = {
         { kljuc: ['Procjena o prošlosti', '**modalni glagol** + **particip perfekta** + **haben / sein**: **Sie muss den Zug verpasst haben.** (Sigurno je propustila vlak.) Usporedi: **Sie musste den Zug nehmen.** (Morala je ići vlakom.)'] },
         { savjet: ['soll i will', 'Pitaj tko tvrdi. **Er soll reich sein** = ljudi kažu da je bogat. **Er will reich sein** može značiti da sam tvrdi da je bogat; uz infinitiv perfekta to je značenje jasno: **Er will reich gewesen sein.**'] },
         { primjer: { id: 'pr-vjerojatnost', pokriva: ['NJEM-A-G21'], q: 'Drücke mit einem Modalverb aus: Man sagt, dass die Sängerin in Wien gewohnt hat.', koraci: ['Prenosimo tuđu tvrdnju, pa biramo **sollen**.', 'Radnja je prošla: particip **gewohnt** i infinitiv **haben**.'], odgovor: 'Die Sängerin soll in Wien gewohnt haben.' } },
-        { provjera: { q: 'Die Straße ist ganz nass. Es ___ in der Nacht geregnet haben, daran zweifle ich nicht.', o: ['soll', 'will', 'darf', 'muss'], t: 3, exp: 'Govornik iz vidljivog traga zaključuje i ne sumnja, pa stoji muss. Soll prenosi tuđe riječi, a will tvrdnju subjekta.' } },
+        { provjera: { q: 'Die Straße ist ganz nass. Es ___ in der Nacht geregnet haben, anders kann ich mir das nicht erklären.', o: ['soll', 'will', 'darf', 'muss'], t: 3, exp: 'Govornik iz vidljivog traga sam zaključuje i ne vidi drugo objašnjenje, pa stoji muss. Soll prenosi tuđe riječi, a will tvrdnju subjekta.' } },
       ],
     },
   ],
@@ -127,7 +128,7 @@ const poglavlje = {
       ['Wenn er gelernt hätte, hätte er bestanden.', 2, 'Hätte + particip: propušten uvjet u prošlosti.'],
       ['Wäre ich früher gegangen, hätte ich sie getroffen.', 2, 'Wäre gegangen i hätte getroffen odnose se na prošlost.'],
     ] },
-    { id: 'v-niz', vrsta: 'poredaj', naslov: 'Od nagađanja do sigurnosti', pokriva: ['NJEM-A-G21'], q: 'Poredaj rečenice od najmanje do najveće sigurnosti.', niz: ['Er kann unmöglich im Büro sein.', 'Er könnte im Büro sein.', 'Er dürfte im Büro sein.', 'Er muss im Büro sein.'], exp: 'Kann unmöglich isključuje, könnte dopušta mogućnost, dürfte izriče vjerojatnost, a muss gotovo siguran zaključak.' },
+    { id: 'v-niz', vrsta: 'poredaj', naslov: 'Je li on u uredu?', pokriva: ['NJEM-A-G21'], q: 'Poredaj rečenice prema tome koliko je, po govorniku, vjerojatno da je on u uredu: od najmanje do najveće vjerojatnosti.', niz: ['Er kann unmöglich im Büro sein.', 'Er könnte im Büro sein.', 'Er dürfte im Büro sein.', 'Er muss im Büro sein.'], exp: 'Kann unmöglich isključuje, könnte dopušta mogućnost, dürfte izriče vjerojatnost, a muss gotovo siguran zaključak.' },
     { id: 'v-procjena', vrsta: 'razvrstaj', naslov: 'Tko što tvrdi?', pokriva: ['NJEM-A-G21'], q: 'Razvrstaj rečenice prema značenju.', skupine: ['Govornikov zaključak ili nagađanje', 'Tuđa tvrdnja (kažu)', 'Tvrdnja samoga subjekta'], stavke: [
       ['Sie muss sehr müde sein, sie gähnt dauernd.', 0, 'Muss uz vidljiv razlog izriče zaključak govornika.'],
       ['Das dürfte ein Irrtum sein.', 0, 'Dürfte izriče govornikovu procjenu vjerojatnosti.'],
@@ -147,8 +148,8 @@ const poglavlje = {
     { q: 'Welcher Satz ist richtig?', o: ['Wenn ich hätte Zeit, ich käme.', 'Wenn ich Zeit hätte, ich käme.', 'Wenn ich Zeit hätte, käme ich.', 'Wenn hätte ich Zeit, käme ich.'], t: 2, pokriva: ['NJEM-A-G19'], exp: 'Glagol je na kraju wenn-rečenice, a glavna rečenica iza nje počinje glagolom.' },
     { q: 'Ergänze höflich: ___ du mir kurz dein Wörterbuch leihen?', o: ['Würdest', 'Wurdest', 'Würdet', 'Wärest'], t: 0, pokriva: ['NJEM-A-G18', 'NJEM-A-G20'], exp: 'Uljudna molba glasi Würdest du ... leihen? Wurdest je preterit, a wärest pripada glagolu sein.' },
     { q: 'Du sagst zu deiner Schwester:', o: ['Nehme den Schirm mit!', 'Nimmst den Schirm mit!', 'Nehmt den Schirm mit!', 'Nimm den Schirm mit!'], t: 3, pokriva: ['NJEM-A-G20'], exp: 'Jedna osoba koju oslovljavamo s du: nimm, s promjenom e u i i bez nastavka.' },
-    { q: 'Ergänze: ___ ich doch nicht so viel Kuchen gegessen!', o: ['Habe', 'Hätte', 'Hatte', 'Wäre'], t: 1, pokriva: ['NJEM-A-G20', 'NJEM-A-G18'], exp: 'Žaljenje zbog prošlosti traži konjunktiv II, a essen tvori perfekt s haben: hätte.' },
-    { q: 'Ergänze: An seiner Stelle ___ ich mehr Sport treiben.', o: ['werde', 'wurde', 'würde', 'worden'], t: 2, pokriva: ['NJEM-A-G18'], exp: 'An seiner Stelle uvodi zamišljenu situaciju, pa stoji würde + infinitiv.' },
+    { q: 'Mir ist schlecht. Ergänze den Wunsch: ___ ich doch bloß nicht so viel Kuchen gegessen!', o: ['Habe', 'Hätte', 'Hatte', 'Wäre'], t: 1, pokriva: ['NJEM-A-G20', 'NJEM-A-G18'], exp: 'Žaljenje zbog prošlosti traži konjunktiv II, a essen tvori perfekt s haben: hätte.' },
+    { q: 'Ergänze: An seiner Stelle ___ ich mehr Sport treiben.', o: ['würden', 'wurde', 'würde', 'worden'], t: 2, pokriva: ['NJEM-A-G18'], exp: 'An seiner Stelle uvodi zamišljenu situaciju, pa stoji würde + infinitiv. Würden ne odgovara subjektu ich, a wurde je preterit.' },
     { q: '„Man erzählt, dass Frau Berg sehr reich ist.“ Das bedeutet:', o: ['Frau Berg soll sehr reich sein.', 'Frau Berg will sehr reich sein.', 'Frau Berg muss sehr reich sein.', 'Frau Berg darf sehr reich sein.'], t: 0, pokriva: ['NJEM-A-G21'], exp: 'Prenesena tuđa tvrdnja izriče se glagolom sollen.' },
     { q: 'Ergänze: Paul ist nicht ans Telefon gegangen. Ich bin sicher, er ___ geschlafen haben.', o: ['soll', 'will', 'darf', 'muss'], t: 3, pokriva: ['NJEM-A-G21'], exp: 'Siguran zaključak o prošlosti: muss + particip + haben.' },
     { q: '„Er will den Unfall gesehen haben.“ Was bedeutet das?', o: ['Er möchte den Unfall sehen.', 'Er sagt, er habe ihn gesehen.', 'Er musste den Unfall sehen.', 'Er hat ihn sicher gesehen.'], t: 1, pokriva: ['NJEM-A-G21'], exp: 'Will + infinitiv perfekta prenosi tvrdnju samoga subjekta, a govornik za nju ne jamči.' },

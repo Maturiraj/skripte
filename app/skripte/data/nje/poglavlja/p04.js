@@ -1,3 +1,4 @@
+// @autorski: zadatci i obrazloženja izvorni su i nisu službeni ispitni zadatci ni ključevi.
 const poglavlje = {
   broj: 4,
   oznaka: 'A04',

@@ -4,6 +4,7 @@ Oblik i opća pravila: `app/skripte/wiewers/lekcija/README.md`. Ovdje je ono št
 
 Jedna datoteka `app/skripte/data/<predmet>/poglavlja/p<nn>.js`: samo podaci, bez uvoza,
 `const poglavlje = { ... }; export default poglavlje`.
+Prvi redak: `// @autorski: zadatci i obrazloženja izvorni su i nisu službeni ispitni zadatci ni ključevi.`
 
 ## Oblik
 

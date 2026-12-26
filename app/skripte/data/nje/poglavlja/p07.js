@@ -1,3 +1,4 @@
+// @autorski: zadatci i obrazloženja izvorni su i nisu službeni ispitni zadatci ni ključevi.
 const poglavlje = {
   broj: 7,
   oznaka: 'A07',
@@ -70,10 +71,10 @@ const poglavlje = {
         { tablica: { naslov: 'Glavne vrste priloga', zaglavlje: ['Vrsta', 'Pitanje', 'Primjeri'], redci: [
           ['vremenski (temporal)', 'Wann? Wie oft?', 'heute, gestern, oft, bald'],
           ['mjesni (lokal)', 'Wo? Wohin?', 'hier, dort, oben, dorthin'],
-          ['načinski (modal)', 'Wie? Wie sehr?', 'gern, sehr, leider, kaum'],
+          ['načinski (modal)', 'Wie? Wie sehr?', 'gern, sehr, anders, kaum'],
           ['uzročni i posljedični (kausal)', 'Warum?', 'deshalb, darum, deswegen, daher'],
         ] } },
-        { kljuc: ['Komparacija', 'Komparativ ima **-er**, a superlativ priloga uvijek **am …-sten**. Komparira se samo dio priloga, a mnogi (heute, hier, deshalb) uopće nemaju stupnjeve.'] },
+        { kljuc: ['Komparacija', 'Komparativ ima **-er**, a superlativ priloga u pravilu **am …-(e)sten**. Komparira se samo dio priloga, a mnogi (heute, hier, deshalb) uopće nemaju stupnjeve.'] },
         { tablica: { naslov: 'Važni nepravilni oblici', zaglavlje: ['Pozitiv', 'Komparativ', 'Superlativ'], redci: [
           ['gern', 'lieber', 'am liebsten'],
           ['viel', 'mehr', 'am meisten'],
@@ -89,14 +90,14 @@ const poglavlje = {
 
   kartice: [
     ['der Relativsatz', 'odnosna rečenica; glagol je na kraju'],
-    ['der Antecedent / das Bezugswort', 'imenica na koju se zamjenica odnosi; daje rod i broj'],
+    ['das Bezugswort', 'antecedent: imenica na koju se zamjenica odnosi; daje rod i broj'],
     ['denen', 'odnosna zamjenica u dativu množine'],
     ['dessen', 'čiji (posjednik muškog ili srednjeg roda)'],
     ['deren', 'čija, čiji (posjednik ženskog roda ili množina)'],
     ['alles, was …', 'sve što …'],
     ['worüber', 'o čemu, zbog čega; odnosi se na cijelu rečenicu'],
     ['so … wie', 'tako … kao (jednakost)'],
-    ['komparativ + als', 'više, veći … nego'],
+    ['Komparativ + als', 'više, veći … nego'],
     ['als ob / als wenn', 'kao da; glagol na kraju, najčešće konjunktiv II'],
     ['je … desto / umso', 'što … to'],
     ['deshalb', 'zato'],
@@ -126,7 +127,7 @@ const poglavlje = {
     { id: 'v-prilozi', vrsta: 'razvrstaj', naslov: 'Vrste priloga', pokriva: ['NJEM-A-G24'], q: 'Razvrstaj priloge.', skupine: ['temporal', 'lokal', 'modal', 'kausal'], stavke: [
       ['vorgestern', 0, 'Odgovara na pitanje Wann: prekjučer.'],
       ['draußen', 1, 'Odgovara na pitanje Wo: vani.'],
-      ['leider', 2, 'Izriče stav ili način: nažalost.'],
+      ['gern', 2, 'Odgovara na pitanje Wie: rado.'],
       ['deswegen', 3, 'Odgovara na pitanje Warum: zbog toga.'],
       ['selten', 0, 'Odgovara na pitanje Wie oft: rijetko.'],
       ['überall', 1, 'Odgovara na pitanje Wo: posvuda.'],
@@ -149,7 +150,7 @@ const poglavlje = {
     { q: 'Ergänze: Die Reise war nicht so teuer, ___ wir befürchtet hatten.', o: ['wie', 'als ob', 'desto', 'denn'], t: 0, pokriva: ['NJEM-A-G23'], exp: 'So s pozitivom traži wie, i kad je rečenica zanijekana.' },
     { q: 'Ergänze: Von allen Fächern lerne ich Biologie am ___.', o: ['lieber', 'liebsten', 'gernsten', 'liebste'], t: 1, pokriva: ['NJEM-A-G24'], exp: 'Superlativ priloga gern glasi am liebsten.' },
     { q: 'Ergänze: Es hat stark geregnet, ___ bleiben wir zu Hause.', o: ['weil', 'dorthin', 'obwohl', 'deshalb'], t: 3, pokriva: ['NJEM-A-G24'], exp: 'Deshalb je prilog posljedice iza kojeg odmah slijedi glagol. Weil i obwohl traže glagol na kraju.' },
-    { q: 'Ergänze: Paul arbeitet viel, aber seine Schwester arbeitet noch ___.', o: ['vieler', 'am meisten', 'mehr', 'meiste'], t: 2, pokriva: ['NJEM-A-G24'], exp: 'Komparativ od viel je nepravilan: mehr. Uz noch ne ide superlativ.' },
+    { q: 'Ergänze: Paul arbeitet viel, aber seine Schwester arbeitet noch ___ als er.', o: ['vieler', 'am meisten', 'mehr', 'meiste'], t: 2, pokriva: ['NJEM-A-G24'], exp: 'Komparativ od viel je nepravilan: mehr. Als er pokazuje da treba komparativ, a ne superlativ.' },
   ],
 
   sazetak: [

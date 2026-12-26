@@ -1,3 +1,4 @@
+// @autorski: zadatci i obrazloženja izvorni su i nisu službeni ispitni zadatci ni ključevi.
 const poglavlje = {
   broj: 10,
   oznaka: 'A10',
@@ -43,9 +44,9 @@ const poglavlje = {
         ] } },
         { kljuc: ['Bez člana', 'Najčešće stoje bez člana: zanimanja i nacionalnosti uz **sein / werden** (Er wird Koch.), neodređene količine tvari (Ich trinke Wasser.), imena gradova i većine država (in Berlin, nach Kroatien) i mnogi ustaljeni izrazi (Angst haben, zu Hause, per Post, ohne Geld).'] },
         { p: 'Neke države imaju član: **die Schweiz, die Türkei, die USA, die Niederlande**. Zato se kaže **in die Schweiz**, ali **nach Österreich**. Ako je uz zanimanje pridjev, član se vraća: **Sie ist eine gute Ärztin.**' },
-        { greske: ['U dativu množine imenica dobiva **-n**: mit den Kinder**n**.', 'Imenice muškoga roda na -e (der Junge, der Kollege) imaju u svim padežima osim nominativa **-n**: Ich frage den Kollege**n**.'] },
+        { greske: ['U dativu množine imenica dobiva **-n**: mit den Kinder**n**. Nastavka nema ako množina već završava na -n ili -s: mit den Frauen, mit den Autos.', 'Većina imenica muškoga roda na -e (der Junge, der Kollege) ima u svim padežima osim nominativa jednine **-n**: Ich frage den Kollege**n**.'] },
         { primjer: { id: 'pr-clan', pokriva: ['NJEM-A-G36'], q: 'Ergänze die Artikel, wo nötig: Mein Bruder ist ___ Student. Er wohnt bei ___ netten Familie.', koraci: ['Zanimanje ili status uz **ist** bez pridjeva stoji bez člana.', '**bei** traži dativ, a Familie je ženskoga roda i spominje se prvi put: **einer**.'], odgovor: 'Mein Bruder ist Student. Er wohnt bei einer netten Familie.' } },
-        { provjera: { q: 'Ergänze: Im Sommer fahren wir ___ Schweiz.', o: ['nach', 'in die', 'in der', 'zu'], t: 1, exp: 'Die Schweiz ima član. Za smjer kamo dolazi in s akuzativom: in die Schweiz.' } },
+        { provjera: { q: 'Ergänze: Im Sommer fahren wir ___ Schweiz.', o: ['nach', 'in die', 'an die', 'zu'], t: 1, exp: 'Die Schweiz ima član. Za smjer kamo dolazi in s akuzativom: in die Schweiz.' } },
       ],
     },
     {
@@ -142,7 +143,7 @@ const poglavlje = {
       ['Mein Onkel ist ___ Pilot.', 0, 'Zanimanje uz sein stoji bez člana.'],
       ['Ich habe ___ Hund. Er heißt Bobo.', 1, 'Hund se uvodi prvi put i jedan je od mnogih.'],
       ['___ Sonne scheint heute stark.', 2, 'Sunce je jedinstveno, pa dolazi određeni član.'],
-      ['Zum Frühstück trinke ich gern ___ Milch.', 0, 'Neodređena količina tvari nema član.'],
+      ['Ich trinke meinen Kaffee mit ___ Milch.', 0, 'Neodređena količina tvari nema član.'],
       ['Wir wohnen seit Mai in ___ Zagreb.', 0, 'Imena gradova stoje bez člana.'],
       ['Er ist ___ fleißiger Schüler.', 1, 'Uz pridjev se kod opisa osobe vraća neodređeni član.'],
     ] },

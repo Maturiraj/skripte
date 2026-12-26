@@ -1,3 +1,4 @@
+// @autorski: zadatci i obrazloženja izvorni su i nisu službeni ispitni zadatci ni ključevi.
 const poglavlje = {
   broj: 8,
   oznaka: 'A08',
@@ -43,7 +44,7 @@ const poglavlje = {
           ['najavna riječ', 'sich darauf freuen', 'Ich freue mich darauf, dich zu sehen.'],
         ] } },
         { kljuc: ['Red riječi', 'Infinitiv sa zu stoji na **kraju** grupe. Objekti i priložne oznake dolaze ispred njega: **Er hat Angst, im Dunkeln allein nach Hause zu gehen.**'] },
-        { savjet: ['Zarez', 'Zarez je obvezan kad grupa ovisi o imenici ili o najavnoj riječi kao što je **darauf** ili **es**. U mnogim drugim slučajevima nije obvezan, ali ga smiješ pisati radi preglednosti.'] },
+        { savjet: ['Zarez', 'Prema pravopisnim pravilima iz 2024. infinitivna grupa odvaja se zarezom: **Er beschloss, mehr Sport zu treiben.** Ako infinitiv sa zu nema dodataka, zarez se smije izostaviti: **Er versprach zu helfen.** Uz **brauchen** i **scheinen** zareza nema: **Du brauchst nicht lange zu warten.**'] },
         { greske: ['Infinitiv ne stoji odmah iza zu ako grupa ima objekt: ne „zu lernen Deutsch“, nego **Deutsch zu lernen**.', 'Uz **Lust, Zeit, Angst** ne dolazi goli infinitiv: **Ich habe keine Zeit zu kochen.**'] },
         { primjer: { id: 'pr-dopuna', pokriva: ['NJEM-A-G25'], q: 'Ergänze den Satz mit diesen Wörtern: Es ist gesund, ... (jeden Tag / spazieren gehen)', koraci: ['Izraz **es ist gesund** traži infinitiv sa zu.', 'U spoju **spazieren gehen** čestica zu dolazi ispred gehen.', 'Vremenska oznaka jeden Tag stoji ispred glagolskoga dijela.'], odgovor: 'Es ist gesund, jeden Tag spazieren zu gehen.' } },
         { provjera: { q: 'Ergänze: Wir haben keine Lust, den ganzen Abend ___.', o: ['fernzusehen', 'zu fernsehen', 'fernsehen', 'ferngesehen'], t: 0, exp: 'Lust haben traži infinitiv sa zu, a kod djeljivoga fernsehen nastaje oblik fernzusehen.' } },
@@ -168,13 +169,13 @@ const poglavlje = {
   kviz: [
     { q: 'Ergänze: Kannst du mir bitte ___?', o: ['helfen', 'zu helfen', 'geholfen', 'um zu helfen'], t: 0, pokriva: ['NJEM-A-G25'], exp: 'Iza modalnoga glagola können stoji infinitiv bez zu.' },
     { q: 'Ergänze: Vergiss nicht, die Oma ___!', o: ['anrufen', 'anzurufen', 'zu anrufen', 'angerufen'], t: 1, pokriva: ['NJEM-A-G25'], exp: 'Vergessen traži infinitiv sa zu, koji kod anrufen stoji između prefiksa i osnove.' },
-    { q: 'Ergänze: Du brauchst morgen nicht ___.', o: ['kommen', 'gekommen', 'zu kommen', 'um zu kommen'], t: 2, pokriva: ['NJEM-A-G25'], exp: 'Nicht brauchen u značenju ne morati traži infinitiv sa zu.' },
+    { q: 'Ergänze: Du brauchst morgen nicht ___.', o: ['zu gekommen', 'gekommen', 'zu kommen', 'um zu kommen'], t: 2, pokriva: ['NJEM-A-G25'], exp: 'Nicht brauchen u značenju ne morati traži infinitiv sa zu.' },
     { q: 'Welcher Satz ist richtig?', o: ['Er hat Angst, zu fliegen allein.', 'Er hat Angst, allein fliegen.', 'Er hat Angst, allein zu fliegt.', 'Er hat Angst, allein zu fliegen.'], t: 3, pokriva: ['NJEM-A-G25'], exp: 'Imenica Angst traži grupu sa zu, a infinitiv sa zu stoji na njezinu kraju.' },
     { q: 'Ergänze: Ich trage eine Brille, ___ besser zu sehen.', o: ['um', 'damit', 'für', 'dass'], t: 0, pokriva: ['NJEM-A-G26'], exp: 'Isti subjekt i infinitiv sa zu traže konstrukciju um ... zu.' },
     { q: 'Ergänze: Der Trainer pfeift laut, ___ alle Spieler ihn hören.', o: ['um', 'damit', 'ohne', 'statt'], t: 1, pokriva: ['NJEM-A-G26'], exp: 'Druga rečenica ima vlastiti subjekt i osobni glagol, pa namjeru uvodi damit.' },
     { q: 'Welcher Satz drückt eine Absicht richtig aus?', o: ['Sie spart, um sie ein Zelt zu kaufen.', 'Sie spart, damit ein Zelt zu kaufen.', 'Sie spart, um ein Zelt zu kaufen.', 'Sie spart, zu ein Zelt kaufen.'], t: 2, pokriva: ['NJEM-A-G26'], exp: 'Um otvara grupu bez subjekta, a zu kaufen dolazi na kraj. Damit traži osobni glagolski oblik.' },
     { q: 'Ergänze: Er nahm mein Wörterbuch, ___ mich zu fragen.', o: ['damit', 'dass', 'weil', 'ohne'], t: 3, pokriva: ['NJEM-A-G27'], exp: 'Ohne ... zu kaže da je uzeo rječnik, a nije pitao.' },
-    { q: 'Ergänze: ___ zu lernen, spielt Luka den ganzen Abend Videospiele.', o: ['Statt', 'Um', 'Damit', 'Dass'], t: 0, pokriva: ['NJEM-A-G27'], exp: 'Videoigre zamjenjuju učenje, pa grupu uvodi statt.' },
+    { q: 'Ergänze: ___ zu lernen, spielt Luka den ganzen Abend Videospiele.', o: ['Statt', 'Weil', 'Damit', 'Dass'], t: 0, pokriva: ['NJEM-A-G27'], exp: 'Videoigre zamjenjuju učenje, pa grupu uvodi statt. Ostali veznici traže subjekt i osobni glagolski oblik.' },
     { q: 'Wie verkürzt man: „Er behauptet, dass er den Film gesehen hat“?', o: ['Er behauptet, den Film zu sehen.', 'Er behauptet, den Film gesehen zu haben.', 'Er behauptet, den Film gesehen zu sein.', 'Er behauptet, den Film zu gesehen haben.'], t: 1, pokriva: ['NJEM-A-G27'], exp: 'Gledanje je prethodilo tvrdnji, pa treba infinitiv perfekta s haben.' },
     { q: 'Welche Verkürzung passt zu: „Ich bitte dich, dass du das Fenster zumachst“?', o: ['Ich bitte dich, das Fenster zu zumachen.', 'Ich bitte, dich das Fenster zumachen.', 'Ich bitte dich, das Fenster zuzumachen.', 'Ich bitte dich, um das Fenster zuzumachen.'], t: 2, pokriva: ['NJEM-A-G27'], exp: 'Subjekt du jednak je objektu dich, a zumachen dobiva zu u sredini: zuzumachen. Um bi izricao namjeru.' },
     { q: 'Ergänze: Maria ist froh, die Prüfung bestanden ___.', o: ['zu sein', 'haben', 'zu werden', 'zu haben'], t: 3, pokriva: ['NJEM-A-G27', 'NJEM-A-G25'], exp: 'Bestehen tvori perfekt s haben, pa infinitiv perfekta glasi bestanden zu haben.' },

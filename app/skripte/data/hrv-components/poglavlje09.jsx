@@ -445,7 +445,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskoči na sadržaj</a>
       <li><b>Komunistička partija (1935.–1937.)</b> — kratko član, izbačen zbog kritike Sovjeta. Cijeli život anti-totalitarian, ne-marksist, ali socijalno angažiran.</li>
       <li><b>Otpor (1941.–1944.)</b> — uređuje ilegalni list <em>Combat</em> u nacistički okupiranom Parizu. <em>Stranac</em> piše tijekom okupacije, izlazi 1942. u Gallimardu.</li>
       <li><b>Trilogija apsurda</b> (1942.) — <em>Stranac</em> (roman), <em>Mit o Sizifu</em> (esej), <em>Caligula</em> (drama). <b>Tri žanra, jedna tema</b>: kako živjeti bez metafizičke utjehe.</li>
-      <li><b>Sukob sa Sartreom (1952.)</b> — <em>Pobunjeni čovjek</em> (1951.) kritizira marksistički teror. Sartre ga napada u <em>Les Temps Modernes</em>. Prijateljstvo gotovo. <em>Camus je sad sam — ali u pravu o GULAG-u</em>.</li>
+      <li><b>Sukob sa Sartreom (1952.)</b> — <em>Pobunjeni čovjek</em> (1951.) kritizira marksistički teror. U časopisu <em>Les Temps modernes</em> Francis Jeanson objavljuje kritiku <em>Pobunjenog čovjeka</em>. Camus zatim piše uredniku, a Sartre mu odgovara. Polemika o odnosu revolucije i nasilja završava prekidom prijateljstva.</li>
       <li><b>Nobelova nagrada (1957.)</b> — <em>„za vidovitu književnu produkciju koja s jasnom ozbiljnošću osvjetljava probleme ljudske savjesti našeg vremena"</em>. Drugi najmlađi laureat ikad (44 god.).</li>
       <li><b>Smrt u prometnoj nesreći (4. siječnja 1960.)</b> — auto Michela Gallimarda kod sela Villeblevin, Francuska. Imao je 46 godina. <em>U džepu mu je bila neiskorištena karta za vlak.</em> Apsurdna smrt — tragično ironična.</li>
     </ol>
@@ -1857,7 +1857,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskoči na sadržaj</a>
 
       <div class="pojm" data-cat="autor" data-kw="kuga 1947 oran solidarnost pobuna"><span class="pojm-cat">autor</span><div class="pojm-word">Kuga (La Peste), 1947.</div><div class="pojm-def">Drugi Camusov veliki roman. Smještena u Oran tijekom kuge. <em>Alegorija nacističke okupacije</em>. Otvara <b>ciklus pobune</b> — od „što činiti pred apsurdom" do „<em>kako živjeti zajedno bez Boga, ali bez tiranije</em>". Odgovor: <b>solidarnost u patnji</b>. Doktor Rieux: „Borim se protiv kuge."</div></div>
 
-      <div class="pojm" data-cat="autor" data-kw="pobunjeni čovjek 1951 sukob sartre"><span class="pojm-cat">autor</span><div class="pojm-word">Pobunjeni čovjek (1951.)</div><div class="pojm-def">Camusov drugi veliki esej. <em>Kritika revolucionarne nasilnosti</em> — od jakobinaca do Staljina. Slavna rečenica: „<em>Pobunjujem se, dakle jesmo.</em>" <b>Knjiga koja je raskinula prijateljstvo sa Sartreom (1952.)</b> — Sartre ga napada u <em>Les Temps Modernes</em>. Camus je sad sam — ali u pravu o GULAG-u.</div></div>
+      <div class="pojm" data-cat="autor" data-kw="pobunjeni čovjek 1951 sukob sartre"><span class="pojm-cat">autor</span><div class="pojm-word">Pobunjeni čovjek (1951.)</div><div class="pojm-def">Camusov drugi veliki esej. <em>Kritika revolucionarne nasilnosti</em> — od jakobinaca do Staljina. Slavna rečenica: „<em>Pobunjujem se, dakle jesmo.</em>" <b>Knjiga koja je raskinula prijateljstvo sa Sartreom (1952.)</b> — U časopisu <em>Les Temps modernes</em> Francis Jeanson objavljuje kritiku <em>Pobunjenog čovjeka</em>. Camus zatim piše uredniku, a Sartre mu odgovara. Polemika o odnosu revolucije i nasilja završava prekidom prijateljstva.</div></div>
 
       <div class="pojm" data-cat="autor" data-kw="caligula drama 1944"><span class="pojm-cat">autor</span><div class="pojm-word">Caligula (drama, 1944.)</div><div class="pojm-def">Drama o rimskom caru Caliguli koji nakon smrti sestre/ljubavnice Druzille shvaća da „<em>ljudi umiru i nisu sretni</em>". Pretvara apsurd u tiraniju. <b>Treći dio Camusovog ciklusa apsurda</b> uz Stranca i Mit o Sizifu. <em>Što se događa kad apsurd postane politička program?</em> — Caligula odgovara: tiranija.</div></div>
 
@@ -1919,7 +1919,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskoči na sadržaj</a>
 
       <div class="pojm" data-cat="kontekst" data-kw="hladni rat nuklearno egzistencijalizam"><span class="pojm-cat">kontekst</span><div class="pojm-word">Hladni rat</div><div class="pojm-def">Globalni sukob između SAD-a i SSSR-a (1947.–1991.). <em>Egzistencijalizam je dijelom reakcija na nuklearnu prijetnju</em> — egzistencija postaje krhka u doslovnom smislu. <b>Camus je anti-totalitarian</b> — odbija i marksizam i kapitalizam. <em>Pobunjeni čovjek</em> je njegov anti-staljinistički manifest.</div></div>
 
-      <div class="pojm" data-cat="kontekst" data-kw="sartre camus sukob 1952 prijateljstvo"><span class="pojm-cat">kontekst</span><div class="pojm-word">Sukob Sartre–Camus (1952.)</div><div class="pojm-def">Sartre objavljuje u <em>Les Temps Modernes</em> oštru kritiku Camusovog <em>Pobunjenog čovjeka</em>. <b>Razlog: Camus odbija opravdati revolucionarno nasilje</b>. Sartre brani SSSR; Camus optužuje GULAG. <em>Prijateljstvo se prekida zauvijek</em>. Povijesna pravda na Camusovoj strani — ali Sartre je dominirao kulturom.</div></div>
+      <div class="pojm" data-cat="kontekst" data-kw="sartre camus sukob 1952 prijateljstvo"><span class="pojm-cat">kontekst</span><div class="pojm-word">Sukob Sartre–Camus (1952.)</div><div class="pojm-def">U časopisu <em>Les Temps modernes</em> Francis Jeanson objavljuje kritiku <em>Pobunjenog čovjeka</em>. Camus zatim piše uredniku, a Sartre mu odgovara. Polemika o odnosu revolucije i nasilja završava prekidom prijateljstva.</div></div>
 
       <div class="pojm" data-cat="kontekst" data-kw="hemingway minimalizam stil utjecaj"><span class="pojm-cat">kontekst</span><div class="pojm-word">Ernest Hemingway (1899.–1961.)</div><div class="pojm-def">Američki pisac. <em>Američki minimalizam</em> — kratke rečenice, konkretni glagoli, malo pridjeva. <b>Camus je čitao Hemingwaya</b> i utkao njegov stil u francuski jezik. <em>Stranac je francuska verzija „Sunce također izlazi"</em> ili „Zbogom oružje". Ovaj utjecaj formira <b>écriture blanche</b>.</div></div>
 
@@ -6097,7 +6097,7 @@ var QUIZ=[
     'Jean-Paulom Sartreom',
     'Simoneom de Beauvoir',
     'Albertom Schweitzerom'
-  ],c:1,e:'Sartre objavljuje u <em>Les Temps Modernes</em> oštru kritiku Camusovog <b>Pobunjenog čovjeka</b>. Razlog: Camus odbija opravdati revolucionarno nasilje. <em>Sartre brani SSSR; Camus optužuje GULAG.</em> Prijateljstvo se prekida zauvijek.'},
+  ],c:1,e:'U časopisu <em>Les Temps modernes</em> Francis Jeanson objavljuje kritiku <em>Pobunjenog čovjeka</em>. Camus zatim piše uredniku, a Sartre mu odgovara. Polemika o odnosu revolucije i nasilja završava prekidom prijateljstva.'},
   
   {q:'Što Meursault i Marie rade sutradan nakon sahrane majke?',a:[
     'Idu u crkvu',

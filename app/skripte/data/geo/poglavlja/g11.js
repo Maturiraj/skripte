@@ -14,7 +14,7 @@ export default {
       { tablica: [["", "Pozitivni", "Negativni"], ["Gospodarstvo", "prihodi, zapošljavanje, razvoj prometa", "ovisnost o turizmu, sezonski rad, rast cijena"], ["Stanovništvo", "ostanak ljudi na otocima, očuvanje običaja", "gužve, skupi stanovi, iseljavanje iz jezgri"], ["Okoliš", "ulaganje u zaštitu", "otpad, potrošnja vode, betonizacija obale"]] },
       { p: "**Prihvatni kapacitet** je najveći broj posjetitelja koji prostor može primiti bez trajne štete. **Overtourism** (prekomjerni turizam) prelazi taj prag, npr. u Dubrovniku i Veneciji." }],
     ["Turizam u Hrvatskoj i svijetu", 3,
-      { p: "Hrvatska bilježi oko **20 milijuna dolazaka** i više od **100 milijuna noćenja** godišnje, pretežno u **srpnju i kolovozu**. Vodeća je **Istarska županija**. Pad 1991. uzrokovao je rat, a 2020. pandemija." },
+      { p: "U komercijalnom smještaju u Hrvatskoj 2025. zabilježeno je oko **20,7 milijuna dolazaka** i **94,8 milijuna noćenja** (DZS), pretežno u **srpnju i kolovozu**. Vodeća je **Istarska županija**. Pad 1991. uzrokovao je rat, a 2020. pandemija." },
       { tablica: [["Turistička regija", "Prednosti"], ["Istra", "blizina tržišta (Njemačka, Austrija, Slovenija, Italija), gastronomija"], ["Kvarner", "tradicija (Opatija), prometna dostupnost"], ["Dalmacija", "otoci, kulturna baština, nautika"], ["Gorska Hrvatska", "Plitvička jezera, planine"], ["Panonska Hrvatska i Zagreb", "toplice, vino, dvorci, gradski turizam"]] },
       { p: "Najposjećenije države svijeta su **Francuska** i **Španjolska**. Razvoj ovisi o klimi, moru, baštini, prometu, sigurnosti i blizini bogatoga tržišta." }],
     ["Promet i svjetska trgovina", 4,

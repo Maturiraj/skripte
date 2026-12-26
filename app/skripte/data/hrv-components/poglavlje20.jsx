@@ -2055,7 +2055,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
           <p><strong>📜 Funkcija:</strong> V je padež <strong>dozivanja</strong> i <strong>obraćanja</strong>. Nema drugu sintaktičku funkciju u rečenici.</p>
           <p><strong>🔑 Tipični V oblici:</strong></p>
           <ul style="font-family:var(--mono);font-size:13px">
-            <li>Ivan → <strong>Ivane!</strong> (1. palatalizacija: N → Ivan-e)</li>
+            <li>Ivan → <strong>Ivane!</strong> (osnova Ivan- i nastavak -e)</li>
             <li>čovjek → <strong>čovječe!</strong> (k → č + -e)</li>
             <li>Bog → <strong>Bože!</strong> (g → ž + -e)</li>
             <li>majka → <strong>majko!</strong> (ž.r. → -o)</li>
@@ -2428,8 +2428,8 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
           <p><strong>📜 Definicija:</strong> skraćivanje riječi ili izraza — nastaju <strong>skraćenice</strong> (čitane po slovima ili kao riječ).</p>
           <p><strong>🔑 Tipovi:</strong></p>
           <ul>
-            <li><strong>Slogovne skraćenice</strong> (čitaju se kao riječ): <em>HAZU, HEP, INA</em></li>
-            <li><strong>Alfabetske / inicijalne</strong> (čitaju se po slovima): <em>SAD (Es-A-De), EU (E-U)</em></li>
+            <li><strong>Pokrate od početnih slova</strong> koje se izgovaraju kao riječi: <em>HAZU, HEP, INA</em></li>
+            <li><strong>Pokrate od početnih slova</strong> koje se mogu izgovarati po slovima: <em>EU (E-U)</em></li>
             <li><strong>Djelomične skraćenice:</strong> <em>prof. (profesor), dr. (doktor), g. (gospodin/godina)</em></li>
             <li><strong>Složene skraćenice:</strong> <em>Nogometni klub → NK</em></li>
           </ul>
@@ -2962,7 +2962,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
         <tbody>
           <tr><td><strong>1. Izvođenje</strong><br>(derivacija)</td><td>prefiks + korijen + sufiks</td><td>prefiksalna · sufiksalna · prefiks.-sufiks.</td><td>na-pisati · ljep-ota · ubrzanje</td></tr>
           <tr><td><strong>2. Slaganje</strong><br>(kompozicija)</td><td>2 korijena → složenica</td><td>s spojnikom · bez spojnika · polusloženice · sraslice</td><td>knjig-o-vodstvo · spomen-ploča · brzojav</td></tr>
-          <tr><td><strong>3. Kraćenje</strong></td><td>skraćivanje</td><td>slogovne · inicijalne · djelomične</td><td>HAZU (riječ) · SAD (slova) · prof.</td></tr>
+          <tr><td><strong>3. Kraćenje</strong></td><td>skraćivanje</td><td>pokrate · kratice</td><td>HAZU · EU · prof.</td></tr>
         </tbody>
       </table>
 
@@ -4337,7 +4337,7 @@ const KVIZ_Q = [
   {q:'U rečenici „Šetam se s prijateljem po parku." riječi „prijateljem" i „parku" su u:',o:['G i L','D i L','I i L','I i A'],t:2,e:'„Prijateljem" je instrumental (s kim?), „parku" je lokativ (po čemu? — gdje mirujemo).'},
   {q:'Koji padež koriste prijedlozi „od, do, iz, bez"?',o:['nominativ','dativ','akuzativ','genitiv'],t:3,e:'Svi ti prijedlozi dolaze uz genitiv (G). Pitaj: od koga? od čega? → G.'},
   {q:'Razlika između „Idem u školu" i „U školi sam" je u tome što:',o:['prvi je A, drugi L','prvi je L, drugi A','oba su L','oba su A'],t:0,e:'Prvi: „u školu" (A — kretanje, kamo?). Drugi: „u školi" (L — mirovanje, gdje?). Isti prijedlog, različit padež.'},
-  {q:'Oblik „Ivane!" u „Ivane, dođi!" je:',o:['N jd.','V jd.','D jd.','G jd.'],t:1,e:'„Ivane!" je vokativ (V) jd. — dozivanje. Nastao 1. palatalizacijom (Ivan → Ivane).'},
+  {q:'Oblik „Ivane!" u „Ivane, dođi!" je:',o:['N jd.','V jd.','D jd.','G jd.'],t:1,e:'„Ivane!" je vokativ (V) jd. — dozivanje. Tvori se dodavanjem nastavka -e nepromijenjenoj osnovi Ivan-.'},
 
   // === GLAGOLSKI OBLICI (6) ===
   {q:'Oblik „napisat ću" je:',o:['prezent','perfekt','futur I','futur II'],t:2,e:'„Napisat ću" je futur I — buduće vrijeme. Tvorba: infinitiv (bez -i) + nenaglašeni „htjeti" (ću).'},
@@ -4349,14 +4349,14 @@ const KVIZ_Q = [
 
   // === SKLANJANJE (4) ===
   {q:'Koja je deklinacijska vrsta imenice „kost"?',o:['a-vrsta','e-vrsta','i-vrsta','ne sklanja se'],t:2,e:'„Kost" je i-vrsta (ž.r. na suglasnik). G jd. „kosti", G mn. „kostiju".'},
-  {q:'U D jd. „noga" postaje „nozi". Koja je glasovna promjena?',o:['sibilarizacija','1. palatalizacija','jotacija','jednačenje'],t:0,e:'Sibilarizacija (2. palat.): k + i → c (noga → nozi, ruka → ruci). H19 tema.'},
-  {q:'Koji je G mn. imenice „žena"?',o:['ženi','ženama','žena','žene'],t:2,e:'G mn. „žena" (identično s N jd.!). E-vrsta u G mn. gubi -a (žen- + Ø).'},
+  {q:'U D jd. „noga" postaje „nozi". Koja je glasovna promjena?',o:['sibilarizacija','palatalizacija','jotacija','jednačenje po zvučnosti'],t:0,e:'U paru noga – nozi sibilarizacijom g prelazi u z ispred nastavka -i. U paru ruka – ruci istom promjenom k prelazi u c.'},
+  {q:'Koji je G mn. imenice „žena"?',o:['ženi','ženama','žena','žene'],t:2,e:'Nominativ jednine i genitiv množine jednako se zapisuju. U obama je oblicima osnova žen- i nastavak -a.'},
   {q:'Imenica „djeca" je:',o:['regularna množina od „dijete"','zbirna imenica (sklanja se u jd.)','pluralia tantum','i-vrsta ž.r.'],t:1,e:'„Djeca" je zbirna imenica — iako znači množinu, sklanja se kao jednina e-vrste (djece, djeci, djecu).'},
 
   // === TVORBA (3) ===
   {q:'U riječi „ljepota" morfem „-ot-" je:',o:['sufiks','prefiks','korijen','nastavak'],t:0,e:'„-ot-" je sufiks koji od pridjeva („lijep") tvori apstraktnu imenicu ž.r. Korijen je „ljep-", nastavak je „-a" (N jd.).'},
   {q:'Riječ „knjigovodstvo" nastala je:',o:['izvođenjem','prefiksacijom','slaganjem (kompozicijom)','kraćenjem'],t:2,e:'Slaganje: knjig- + -o- (spojnik) + vodstvo. Dva korijena + spojnik = složenica.'},
-  {q:'Koja je tvorbena skupina „HAZU" (Hrvatska akademija znanosti i umjetnosti)?',o:['polusloženica','izvedenica','složenica','slogovna skraćenica'],t:3,e:'„HAZU" je slogovna skraćenica — čita se kao riječ (ne po slovima). Alfabetska skraćenica bi se čitala „Ha-A-Ze-U".'},
+  {q:'Kako je nastala pokrata HAZU (Hrvatska akademija znanosti i umjetnosti)?',o:['slaganjem dviju riječi','dodavanjem sufiksa','spajanjem početnih slogova','uzimanjem početnih slova'],t:3,e:'Pokrata HAZU sastavljena je od početnih slova Hrvatske akademije znanosti i umjetnosti. Pri tvorbi se gledaju početna slova, a izgovor pokrate može biti kao riječ.'},
 ];
 
 const CP_ITEMS=[
@@ -4377,8 +4377,8 @@ const DIAG0_Q=[
   {q:'U kojoj skupini je glagol „pisati"?',o:['nepromjenjiva riječ','promjenjiva riječ','prijedlog','veznik'],t:1,e:'Glagoli su promjenjiva vrsta riječi — konjugiraju se po vremenu, licu, broju, vidu.'},
   {q:'Koji je ovo morfem: ljep-OT-a?',o:['korijen','prefiks','sufiks','nastavak'],t:2,e:'„-ot-" je sufiks — od pridjeva „lijep" tvori imenicu „ljepota". Korijen je „ljep-", nastavak je „-a" (N jd.).'},
   {q:'U rečenici „Dao sam joj knjigu." koji je padež riječi „knjigu"?',o:['nominativ','genitiv','akuzativ','instrumental'],t:2,e:'Akuzativ (A) — označava izravni objekt radnje (koga/što dajem). „Knjigu" = ono što dajem.'},
-  {q:'Koji je glagolski oblik „pročitat ću"?',o:['prezent','perfekt','futur I','aorist'],t:2,e:'Futur I (buduće vrijeme) — tvori se od svršenog glagola infinitiva + nenaglašenih oblika glagola „htjeti" (ću, ćeš, će, ćemo, ćete, će).'},
-  {q:'„Teško" iz „Teško je živjeti" je:',o:['prilog','imenica (preobrazba)','pridjev','čestica'],t:0,e:'PRILOG — opisuje kako je živjeti („teško je"). Ali u „Učinio je teško" → može biti imenica (preobrazba). Ovisi o kontekstu!'},
+  {q:'Koji je glagolski oblik „pročitat ću"?',o:['prezent','perfekt','futur I','aorist'],t:2,e:'Futur I (buduće vrijeme) — tvori se od infinitiva i nenaglašenoga prezenta glagola htjeti. Može se tvoriti od svršenih i nesvršenih glagola, primjerice pročitat ću i čitat ću.'},
+  {q:'„Teško" iz „Teško je živjeti" je:',o:['prilog','imenica (preobrazba)','pridjev','čestica'],t:0,e:'Teško je prilog u bezličnoj konstrukciji teško je živjeti. Način može izricati i u rečenici Teško hoda.'},
   {q:'Imenica „stvar" pripada kojoj deklinaciji?',o:['a-deklinacija','e-deklinacija','i-deklinacija','ne deklinira se'],t:2,e:'i-deklinacija — ženske imenice koje u N završavaju na suglasnik. Sklonimo: stvar, stvari, stvari, stvar, stvari!, stvari, stvarju/i.'},
   {q:'Komparativ pridjeva „dobar" je:',o:['dobriji','bolji','dobreći','dobrosi'],t:1,e:'BOLJI — supletivna komparacija (mijenja korijen). Pozitiv: dobar · komp: bolji · superlativ: najbolji. Slično: zao → gori, mali → manji, velik → veći.'},
   {q:'„Knjigovodstvo" je nastalo:',o:['izvođenjem','slaganjem','preobrazbom','srastanjem'],t:1,e:'SLAGANJE — dva korijena (knjig + vodstvo) povezana spojnikom „-o-". Tipičan primjer složenice. Izvođenje bi bilo lijep+ota, preobrazba bi bila bez ikakve promjene oblika.'},
@@ -4559,7 +4559,7 @@ const POJM_DATA2 = [
   {kat:'padezi', term:'Genitiv (G)', def:'2. padež. Pitanja: koga? čega? Značenja: pripadnost (knjiga učenika), dio (litra vode), negacija (nema vode), vrijeme. Prijedlozi: od, do, iz, bez, kod.'},
   {kat:'padezi', term:'Dativ (D)', def:'3. padež. Pitanja: komu? čemu? Značenja: primatelj (dao sam prijatelju), smjer (prema moru). Prijedlozi: k, prema, nasuprot.'},
   {kat:'padezi', term:'Akuzativ (A)', def:'4. padež. Pitanja: koga? što? Značenja: izravni objekt (čitam knjigu), cilj kretanja (u školu). Prijedlozi: u, na, za, kroz.'},
-  {kat:'padezi', term:'Vokativ (V)', def:'5. padež — dozivanje. Često s 1. palatalizacijom (Ivan → Ivane, Bog → Bože). Nema prijedloga, stoji izolirano.'},
+  {kat:'padezi', term:'Vokativ (V)', def:'5. padež — dozivanje. Često s 1. palatalizacijom (učenik → učeniče, Bog → Bože). Nema prijedloga, stoji izolirano.'},
   {kat:'padezi', term:'Lokativ (L)', def:'6. padež. Pitanja: o kome? o čemu? Značenja: mjesto mirovanja (u školi), tema (o knjizi). UVIJEK s prijedlogom: u, na, o, po, pri.'},
   {kat:'padezi', term:'Instrumental (I)', def:'7. padež. Pitanja: s kim? s čim? Značenja: sredstvo (pišem olovkom), društvo (s prijateljem). Prijedlozi: s, za, pod, nad, pred.'},
   
@@ -4589,7 +4589,7 @@ const POJM_DATA2 = [
   // === 6. TVORBA (6) ===
   {kat:'tvorba', term:'Izvođenje (derivacija)', def:'Tvorba nove riječi dodavanjem prefiksa i/ili sufiksa. Najproduktivniji način. Primjer: pisati → napisati (prefiks), rad → radnik (sufiks).'},
   {kat:'tvorba', term:'Slaganje (kompozicija)', def:'Tvorba spajanjem dvaju korijena → složenica. Tipovi: sa spojnikom (knjigovodstvo), bez spojnika (vatrogasac), polusloženice (spomen-ploča), sraslice (brzojav).'},
-  {kat:'tvorba', term:'Kraćenje', def:'Tvorba skraćenica. Tipovi: slogovne (HAZU — čita se kao riječ), inicijalne/alfabetske (SAD, EU — po slovima), djelomične (prof., dr.).'},
+  {kat:'tvorba', term:'Kraćenje', def:'Kraćenjem nastaju pokrate od početnih slova (HAZU, EU) i kratice (prof., dr.). Pokrate se mogu izgovarati kao riječi ili po slovima.'},
   {kat:'tvorba', term:'Složenica', def:'Riječ nastala slaganjem dvaju korijena. Primjeri: knjigovodstvo, staro-sjedilac, parobrod. Obično s spojnikom -o- ili -e-.'},
   {kat:'tvorba', term:'Polusloženica', def:'Dvije riječi spojene crticom, svaki dio zadržava svoje značenje i naglasak. Primjeri: spomen-ploča, brat-sestra, radio-postaja.'},
   {kat:'tvorba', term:'Tvorbena osnova', def:'Dio riječi od kojeg se tvori nova riječ — obično korijen bez nastavaka. Primjer: rad- (od raditi) → radnik, radnica, radni.'},
@@ -7228,7 +7228,7 @@ const FC_DATA=[
   {t:'7 padeža (NADIVLA)',d:'N (tko?), G (čega? posvojni), D (komu?), A (koga? objekt), V (dozivanje), L (gdje? tema), I (čime?). Mnemotehnika: NADIVLA.',kat:'padez'},
   {t:'A vs. L razlika',d:'Isti prijedlozi (u, na, pod, nad): A = kretanje (u ŠKOLU, kamo?), L = mirovanje (u ŠKOLI, gdje?).',kat:'padez'},
   {t:'Prijedlozi uz G',d:'od, do, iz, bez, kod, preko, pokraj, poslije, prije, radi, zbog, protiv, između. G je najbogatiji padež prijedlozima.',kat:'padez'},
-  {t:'Vokativ (V)',d:'Padež dozivanja. Često s 1. palatalizacijom: Ivan → Ivane, čovjek → čovječe, Bog → Bože, majka → majko!',kat:'padez'},
+  {t:'Vokativ (V)',d:'Padež dozivanja. Često s 1. palatalizacijom: učenik → učeniče, čovjek → čovječe, Bog → Bože. U primjerima Ivane i majko dodaje se nastavak bez palatalizacije.',kat:'padez'},
   {t:'Instrumental (I)',d:'Sredstvo (BEZ prijedloga: pišem OLOVKOM) vs. društvo (S + I: s PRIJATELJEM). Različito značenje!',kat:'padez'},
   
   // === GLAGOLI (5) ===

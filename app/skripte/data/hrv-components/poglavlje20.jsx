@@ -2725,6 +2725,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
     </div>
 
     <!-- UPGRADE: AI TUTOR — ASK CLAUDE ABOUT MORPHOLOGY -->
+    <div data-samo-pro hidden>
     <div class="sec-hdr" style="margin-top:32px"><div class="sec-line"></div><div class="sec-badge">🤖 AI tutor — pitaj o morfologiji</div><div class="sec-line"></div></div>
     
     <div style="padding:18px;background:linear-gradient(135deg,rgba(74,144,217,.05),transparent);border:1px solid var(--bd);border-left:3px solid var(--blue);border-radius:var(--r2);margin:16px 0">
@@ -2752,8 +2753,9 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
       <div id="ai-output" style="display:none;margin-top:14px"></div>
       
       <div style="margin-top:10px;font-family:var(--mono);font-size:10px;color:var(--t3);text-align:center">
-        ⚡ Powered by Anthropic Claude · Besplatno za osnovna pitanja · <strong style="color:var(--gold)">Pro</strong> za neograničena
+        AI može pogriješiti. Provjeri odgovor u lekciji ili pravopisu.
       </div>
+    </div>
     </div>
     
     <div class="nav-row">

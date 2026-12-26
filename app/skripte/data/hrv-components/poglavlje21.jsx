@@ -188,7 +188,6 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
       <span class="hchip br">🏗️ 6 rečeničnih članova</span>
       <span class="hchip go">🌳 12 zavisnih</span>
       <span class="hchip te">🔬 Sintaktički parser</span>
-      <span class="hchip pa">🤖 AI tutor</span>
       <span class="hchip re">★ NCVVO ključna tema</span>
     </div>
   </header>
@@ -2293,6 +2292,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
     <!-- ═══════════════════════════════════
          AI TUTOR
     ═══════════════════════════════════ -->
+    <div data-samo-pro hidden>
     <div class="sec-hdr" style="margin-top:32px"><div class="sec-line"></div><div class="sec-badge">🤖 AI Profesor — Sintaksa</div><div class="sec-line"></div></div>
     
     <div style="padding:14px 16px;background:rgba(74,144,217,.04);border:1px solid var(--bd);border-left:3px solid var(--blue);border-radius:var(--r1);margin:16px 0">
@@ -2329,6 +2329,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
         </div>
         <div id="ai-answer-text" style="font-family:var(--serif);font-size:14px;line-height:1.7;color:var(--t1)"></div>
       </div>
+    </div>
     </div>
 
     <!-- NAV ROW -->
@@ -9063,7 +9064,7 @@ function parserRenderResult(result){
           <div class="prs-info-card">
             <div class="prs-info-lbl">CONFIDENCE</div>
             <div class="prs-info-val" style="color:\${confColor}">\${Math.round(conf*100)}% · \${confLabel}</div>
-            <div class="prs-info-detail">\${conf >= 0.8 ? 'Pouzdano!' : conf >= 0.6 ? 'Provjeri ručno.' : 'Niska — koristi AI tutora.'}</div>
+            <div class="prs-info-detail">\${conf >= 0.8 ? 'Pouzdano!' : conf >= 0.6 ? 'Provjeri ručno.' : 'Niska. Provjeri ručno.'}</div>
           </div>
         </div>
       </div>
@@ -9091,7 +9092,7 @@ function parserRenderResult(result){
       
       <!-- Disclaimer -->
       <div style="margin-top:14px;padding:10px 12px;background:rgba(74,144,217,.05);border-left:3px solid var(--blue);border-radius:var(--r1);font-size:11.5px;color:var(--t2);line-height:1.5">
-        <strong style="color:var(--blue)">⚠ Napomena:</strong> Parser radi heuristički — nije savršen. Za teške rečenice koristi AI tutora ispod ili provjeri ručno koristeći Tab 1-3.
+        <strong style="color:var(--blue)">⚠ Napomena:</strong> Parser radi heuristički — nije savršen. Teške rečenice provjeri ručno koristeći Tab 1-3.
       </div>
       
     </div>

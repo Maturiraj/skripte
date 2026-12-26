@@ -2262,6 +2262,11 @@ export default function ChapterWrapper({ chapterId, bodyHtml, stylesCss, scripts
         const exposeDeclared = uniqueDeclaredFunctions
           .map((name) => `if(typeof ${name}==='function'&&typeof window.${name}!=='function')window.${name}=${name};`)
           .join('\n');
+        // Async funkcije unutar try bloka nisu vidljive izvan njega, pa ih izlažemo ondje.
+        const exposeAsync = [...new Set(Array.from(
+          scriptsJs.matchAll(/\basync\s+function\s+([A-Za-z_$][\w$]*)\s*\(/g),
+          (m) => m[1]
+        ))].map((name) => `if(typeof ${name}==='function')window.${name}=${name};`).join('\n');
 
         // Wrap in IIFE so each chapter's const/let declarations stay in their
         // own scope and don't collide when navigating between chapters.
@@ -2319,7 +2324,7 @@ if(typeof dismissRestore==='function')window.dismissRestore=dismissRestore;
 if(document.readyState!=='loading'){document.dispatchEvent(new Event('DOMContentLoaded'));}
 `;
         const consistencyPatch = buildHrvConsistencyPatch(chapterId);
-  scriptEl.textContent = `(function(){\ntry{\n${scriptsJs}\n${consistencyPatch}\n}catch(__chapterRuntimeErr){try{window.__mtChapterRuntimeErrors=window.__mtChapterRuntimeErrors||{};window.__mtChapterRuntimeErrors['${chapterId}']=String(__chapterRuntimeErr&&(__chapterRuntimeErr.stack||__chapterRuntimeErr.message)||__chapterRuntimeErr);}catch(__errStore){};console.error('[${chapterId}] Chapter runtime error:', __chapterRuntimeErr);}\n${exposeAll}\n${exposeDeclared}\n})();`;
+  scriptEl.textContent = `(function(){\ntry{\n${scriptsJs}\n${consistencyPatch}\n${exposeAsync}\n}catch(__chapterRuntimeErr){try{window.__mtChapterRuntimeErrors=window.__mtChapterRuntimeErrors||{};window.__mtChapterRuntimeErrors['${chapterId}']=String(__chapterRuntimeErr&&(__chapterRuntimeErr.stack||__chapterRuntimeErr.message)||__chapterRuntimeErr);}catch(__errStore){};console.error('[${chapterId}] Chapter runtime error:', __chapterRuntimeErr);}\n${exposeAll}\n${exposeDeclared}\n})();`;
         document.body.appendChild(scriptEl);
         scriptsExecutedRef.current = true;
       } catch (err) {

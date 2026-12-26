@@ -3303,6 +3303,8 @@ function scannerClear(){
   const ta = document.getElementById('scanner-in');
   const out = document.getElementById('scanner-out');
   if(ta){ ta.value=''; scannerCount(); }
+  if(out) out.innerHTML = '';
+}
 
 function scannerDemo(){
   const ta = document.getElementById('scanner-in');
@@ -3311,8 +3313,7 @@ function scannerDemo(){
   scannerCount();
   scannerGo();
 }
-  if(out) out.innerHTML = '';
-}
+
 
 function scannerGo(){
   const ta = document.getElementById('scanner-in');

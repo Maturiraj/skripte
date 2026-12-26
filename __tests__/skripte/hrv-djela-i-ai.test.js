@@ -65,3 +65,28 @@ it('ne navodi udjele ni učestalost ispitnih pitanja bez izvora', () => {
     expect(izvor(n), `H${n}`).not.toMatch(/\d ?% (ispitnih pitanja|ispita<|maturaln|maturnih|sintaktičkih pitanja|pitanja iz)|na gotovo svakoj maturi|gotovo svake mature/)
   }
 })
+
+it('AI profesor vidi se samo u planu Pro', async () => {
+  const { postaviPlan } = await import('@/app/skripte/data/hrv-components/racun')
+  for (const n of [20, 21]) {
+    const s = izvor(n)
+    expect(s.indexOf('<div data-samo-pro hidden>'), `H${n}`).toBeGreaterThan(0)
+    expect(s.indexOf('<div data-samo-pro hidden>'), `H${n}`).toBeLessThan(s.indexOf('id="ai-input"'))
+  }
+  const blok = { hidden: true }
+  vi.stubGlobal('window', {})
+  vi.stubGlobal('localStorage', { removeItem() {} })
+  vi.stubGlobal('document', { getElementById: () => null, querySelectorAll: sel => sel === '[data-samo-pro]' ? [blok] : [] })
+  for (const [plan, skriveno] of [['pro', false], ['starter', true], ['free', true], [undefined, true]]) {
+    postaviPlan(plan)
+    expect(blok.hidden, String(plan)).toBe(skriveno)
+  }
+  vi.unstubAllGlobals()
+})
+
+it('gumbi u H17 pozivaju zasebne funkcije za uzorak i brisanje', () => {
+  const s = izvor(17)
+  const brisanje = s.slice(s.indexOf('function scannerClear(){'), s.indexOf('function scannerDemo(){'))
+  expect(brisanje).toContain("out.innerHTML = ''")
+  expect(brisanje.trim().endsWith('}')).toBe(true)
+})

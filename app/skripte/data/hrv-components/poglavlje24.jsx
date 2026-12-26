@@ -8400,7 +8400,7 @@ function parserRenderResult(result){
           <div class="prs-info-card">
             <div class="prs-info-lbl">CONFIDENCE</div>
             <div class="prs-info-val" style="color:\${confColor}">\${Math.round(conf*100)}% · \${confLabel}</div>
-            <div class="prs-info-detail">\${conf >= 0.8 ? 'Pouzdano!' : conf >= 0.6 ? 'Provjeri ručno.' : 'Niska — koristi AI tutora.'}</div>
+            <div class="prs-info-detail">\${conf >= 0.8 ? 'Pouzdano!' : conf >= 0.6 ? 'Provjeri ručno.' : 'Niska. Provjeri ručno.'}</div>
           </div>
         </div>
       </div>
@@ -8428,7 +8428,7 @@ function parserRenderResult(result){
       
       <!-- Disclaimer -->
       <div style="margin-top:14px;padding:10px 12px;background:rgba(74,144,217,.05);border-left:3px solid var(--blue);border-radius:var(--r1);font-size:11.5px;color:var(--t2);line-height:1.5">
-        <strong style="color:var(--blue)">⚠ Napomena:</strong> Parser radi heuristički — nije savršen. Za teške rečenice koristi AI tutora ispod ili provjeri ručno koristeći Tab 1-3.
+        <strong style="color:var(--blue)">⚠ Napomena:</strong> Parser radi heuristički — nije savršen. Teške rečenice provjeri ručno koristeći Tab 1-3.
       </div>
       
     </div>

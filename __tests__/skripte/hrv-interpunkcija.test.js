@@ -1,12 +1,9 @@
-import { readFileSync } from 'node:fs'
 import { runInNewContext, Script } from 'node:vm'
-import { describe, expect, it } from 'vitest'
-import { esejIspit, prviIspit } from '../../app/skripte/data/hrv-components/hrvKatalog.js'
+import { describe, expect, it, vi } from 'vitest'
+import H26 from '@/app/skripte/data/hrv-components/poglavlje26'
 
-const source = readFileSync(new URL('../../app/skripte/data/hrv-components/poglavlje26.jsx', import.meta.url), 'utf8')
-const scriptStart = source.indexOf('const SCRIPTS_JS = ')
-const scriptEnd = source.lastIndexOf('`;', source.indexOf('export default function H26Chapter'))
-const script = runInNewContext(source.slice(scriptStart, scriptEnd + 2) + '\nSCRIPTS_JS', { esejIspit, prviIspit })
+vi.mock('@/app/skripte/data/hrv-components/ChapterWrapper', () => ({ default: () => null }))
+const { scriptsJs: script, bodyHtml: source } = H26().props
 
 function readArray(name) {
   const start = script.indexOf(`const ${name} = [`)
@@ -36,6 +33,8 @@ describe('H26 · interpunkcija', () => {
   })
 
   it('primjenjuje pravila o navodnicima, rasponu, uskličnicima i dvotočki', () => {
+    expect(source).toContain('2 – 3 dana')
+    expect(source).toContain('dva-tri dana')
     const correctFor = fragment => {
       const row = questions.find(item => item.q.includes(fragment))
       return row?.opts[row.correct]

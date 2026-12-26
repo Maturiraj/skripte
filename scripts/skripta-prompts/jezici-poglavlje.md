@@ -45,6 +45,8 @@ U tekstu je dopušten samo `**podebljani**` dio (ne u `o`, `niz`, `kartice`, `ko
 - Netočni odgovori: uvjerljivi (tipične pogreške učenika), slične duljine kao točan i jednoznačno
   netočni. Nijedan distraktor ne smije biti obranjiv u drugom registru ili čitanju rečenice.
   Točan odgovor ravnomjerno po A–D i najčešće nije najdulji.
+- Česte zamke distraktora: razgovorni dativ uz genitivne prijedloge, pripovjedački prezent, oblik koji prolazi uz drugo značenje (suradnja, drugi veznik). Rečenica mora isključiti sve osim ključa.
+- Ogledni odgovor mora ispunjavati sve vlastite kriterije, a primjeri moraju poštovati pravilo koje poglavlje uči.
 - Zadatak mora biti rješiv iz onoga što učenik vidi. Kod slušanja pitanje vježbe ne ponavlja prijepis.
 - Snimke: vlastiti dijalog ili monolog, prirodan govorni jezik, 80–250 riječi.
 - Čitanje: vlastiti tekst kao `{p}` blokovi na ciljnom jeziku (A dulji, B kraći).

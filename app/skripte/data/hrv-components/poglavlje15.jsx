@@ -3884,11 +3884,11 @@ const CP_ITEMS=[
 ];
 
 const DIAG0_Q=[
-  {q:'U kojoj godini je objavljena pripovijetka Prijan Lovro?',o:['1846.','1865.','1873.','1881.'],t:2},
-  {q:'Tko je autor Prijana Lovre?',o:['Ivan Mažuranić','August Šenoa','Ksaver Šandor Gjalski','Ante Kovačić'],t:1},
-  {q:'Koji je žanr djela?',o:['Roman','Drama','Uokvirena pripovijetka','Spjev'],t:2},
-  {q:'Tko je glavni lik?',o:['August Šenoa','Grof i njegov sin','Lovro','Kanonik'],t:2},
-  {q:'Kojem stilskom pravcu pripada djelo?',o:['Barok','Romantizam','Moderna','Protorealizam (prijelaz romantizma u realizam)'],t:3}
+  {q:'U kojoj godini je objavljena pripovijetka Prijan Lovro?',o:['1846.','1865.','1873.','1881.'],t:2,e:'Prijan Lovro izlazio je 1873. u časopisu Vijenac, u razdoblju koje po autoru nazivamo Šenoinim dobom.'},
+  {q:'Tko je autor Prijana Lovre?',o:['Ivan Mažuranić','August Šenoa','Ksaver Šandor Gjalski','Ante Kovačić'],t:1,e:'Šenoa je u pripovijetki prikazao prepreke na koje nailazi darovit mladić seoskoga podrijetla.'},
+  {q:'Kako je pripovjedno oblikovan Prijan Lovro?',o:['Roman','Drama','Uokvirena pripovijetka','Spjev'],t:2,e:'Razgovor pripovjedača i čitateljice čini okvir u kojem pripovjedač iznosi priču o Lovrinu životu.'},
+  {q:'Tko je glavni lik?',o:['August Šenoa','Grof i njegov sin','Lovro','Kanonik'],t:2,e:'Pripovjedač prati Lovrine pokušaje da se obrazuje i osamostali. Upravo Lovrine odluke i tragičan ishod povezuju epizode.'},
+  {q:'Kojem stilskom pravcu pripada djelo?',o:['Barok','Romantizam','Moderna','Protorealizam (prijelaz romantizma u realizam)'],t:3,e:'Uz naglašene osjećaje i tragičnu sudbinu junaka Šenoa prikazuje kako siromaštvo i društveni položaj ograničavaju njegove mogućnosti.'}
 ];
 const TAB_NAMES=['Teorija','5 nastavnih cjelina','Esej alat','Citatnik','Pojmovnik','Drill','Kviz','Checkpoint'];
 function sw(n){

@@ -4038,11 +4038,11 @@ const CP_ITEMS=[
 ];
 
 const DIAG0_Q=[
-  {q:'Tko je autor drame Gospoda Glembajevi?',o:['August Šenoa','Antun Gustav Matoš','Miroslav Krleža','Ranko Marinković'],t:2},
-  {q:'Kada je drama Gospoda Glembajevi praizvedena?',o:['1873. u Vijencu','1913. u Beču','14. veljače 1929. u zagrebačkom HNK','1965. u dramskom kazalištu'],t:2},
-  {q:'Koji je žanr Gospodi Glembajevih?',o:['Roman u 5 svezaka','Pripovijetka','Drama u 3 čina (psihološko-socijalna)','Spjev u stihu'],t:2},
-  {q:'Tko je glavni lik?',o:['Ignjat Glembay','Barunica Castelli','Leone Glembay','Sestra Angelika'],t:2},
-  {q:'Što je Krležin uzor za dramu?',o:['Shakespeare','Henrik Ibsen (skandinavska dramaturgija)','Sofoklo','Molière'],t:1}
+  {q:'Tko je autor drame Gospoda Glembajevi?',o:['August Šenoa','Antun Gustav Matoš','Miroslav Krleža','Ranko Marinković'],t:2,e:'Drama je dio Krležina glembajevskog ciklusa, kojem pripadaju i U agoniji te Leda.'},
+  {q:'Kada je drama Gospoda Glembajevi praizvedena?',o:['1873. u Vijencu','1913. u Beču','14. veljače 1929. u zagrebačkom HNK','1965. u dramskom kazalištu'],t:2,e:'Praizvedba je održana u zagrebačkome Hrvatskom narodnom kazalištu 1929. Razlikuj izvedbu od nastanka drame 1928.'},
+  {q:'Kako je oblikovano djelo Gospoda Glembajevi?',o:['Roman u 5 svezaka','Pripovijetka','Drama u 3 čina (psihološko-socijalna)','Spjev u stihu'],t:2,e:'Tri čina prikazuju obiteljske sukobe kroz dijalog. Osobni prijepori otkrivaju kako je obitelj stekla i održavala društveni položaj.'},
+  {q:'Tko je glavni lik?',o:['Ignjat Glembay','Barunica Castelli','Leone Glembay','Sestra Angelika'],t:2,e:'Leone se nakon dugog izbivanja vraća obitelji. Njegov sukob s ocem i barunicom pokreće dramsku radnju.'},
+  {q:'Čiji se model analitičke drame prepoznaje u djelu Gospoda Glembajevi?',o:['Shakespeare','Henrik Ibsen (skandinavska dramaturgija)','Sofoklo','Molière'],t:1,e:'U Ibsenovoj analitičkoj drami prošli događaji izlaze na vidjelo u sadašnjem razgovoru. Tako i sukobi Glembajevih postupno otkrivaju obiteljske tajne.'}
 ];
 const TAB_NAMES=['Teorija','3 čina','Esej alat','Citatnik','Pojmovnik','Drill','Kviz','Checkpoint'];
 function sw(n){

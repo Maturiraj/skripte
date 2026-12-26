@@ -11,6 +11,8 @@
  */
 'use client';
 
+import { DIJAGNOSTIKA } from './dijagnostika';
+
 import { useEffect } from 'react';
 import { createRoot } from 'react-dom/client';
 import ChapterWrapper from './ChapterWrapper';
@@ -248,17 +250,20 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
       <div class="diag" data-state="intro" id="diag0">
         <div class="diag-intro">
           <div class="diag-intro-title">Koliko znaš o Marulićevoj Juditi?</div>
-          <div class="diag-intro-desc">5 pitanja koja pokrivaju ključne pojmove H12. Dobit ćeš preporuku na kojim tabovima se fokusirati.</div>
+          <div class="diag-intro-desc">Odgovori na pet pitanja i pročitaj obrazloženja. Rezultat se ne sprema.</div>
           <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:4px">
             <button class="diag-btn diag-btn-primary" onclick="diag0Start()">▶ Pokreni dijagnostiku</button>
             <button class="diag-btn diag-btn-ghost" onclick="diag0Skip()">Preskoči — odmah na sadržaj ↓</button>
           </div>
         </div>
-        <div class="diag-quiz">
-          <div class="diag-prog"><div class="diag-prog-fill" id="d0fill" style="width:0%"></div></div>
-          <div class="diag-q-num" id="d0num">Pitanje 1 / 5</div>
-          <div class="diag-q-text" id="d0text"></div>
-          <div class="diag-opts" id="d0opts"></div>
+        <div class="diag-quiz" id="diag0-quiz">
+          <div class="diag-q" id="diag0-q"></div>
+          <div class="diag-opts" id="diag0-opts"></div>
+          <div class="diag-prog-wrap">
+            <div class="diag-prog-txt">Pitanje <span id="diag0-idx">1</span> / 5</div>
+            <div class="diag-bar"><div class="diag-prog-bar" id="diag0-bar" style="width:0%"></div></div>
+            <div class="diag-prog-num"><span id="diag0-correct">0</span> točno</div>
+          </div>
         </div>
         <div class="diag-result">
           <div class="diag-res-msg" id="d0rtitle">Rezultat</div>
@@ -2591,11 +2596,11 @@ const KVIZ_Q=[
 ];
 
 const DIAG0_Q=[
-  {q:'Koji je stih Judite?',o:['Deseterac','Dvanaesterac','Osmerac','Heksametar'],t:1},
-  {q:'Na koju silu Marulićeva doba može podsjećati Holofern?',o:['Mletačku vlast','Turke/Osmanlije','Rimsko Carstvo','Ugarsku'],t:1},
-  {q:'Koliko pjevanja ima Judita?',o:['4','5','6','8'],t:2},
-  {q:'U kojoj je godini nastala Judita?',o:['1453.','1493.','1501.','1600.'],t:2},
-  {q:'Što je "in medias res"?',o:['Kraj epa','Početi usred radnje','Molitva junaka','Invokacija'],t:1},
+  {q:'Koji je stih Judite?',o:['Deseterac','Dvanaesterac','Osmerac','Heksametar'],t:1,e:'Marulićev dvostruko rimovani dvanaesterac ima dvije polovice po šest slogova. Rima povezuje i polustihove i završetke stihova.'},
+  {q:'Na koju silu Marulićeva doba može podsjećati Holofern?',o:['Mletačku vlast','Turke/Osmanlije','Rimsko Carstvo','Ugarsku'],t:1,e:'U biblijskoj priči Holofern predvodi asirsku vojsku. Opsada Betulije Marulićeve je suvremenike mogla podsjetiti na osmansku opasnost.'},
+  {q:'Koliko pjevanja ima Judita?',o:['4','5','6','8'],t:2,e:'Marulić pjevanja naziva librima. U petome Judita ubija Holoferna, a u šestome se opisuje rasplet nakon njegove smrti.'},
+  {q:'U kojoj je godini nastala Judita?',o:['1453.','1493.','1501.','1600.'],t:2,e:'Marulić na kraju spjeva bilježi da ga je dovršio 1501. Prvo tiskano izdanje pojavilo se dvadeset godina poslije, 1521.'},
+  {q:'Što je "in medias res"?',o:['Kraj epa','Početi usred radnje','Molitva junaka','Invokacija'],t:1,e:'Latinski izraz znači „usred stvari”. Čitatelj ulazi u već započetu radnju, a prethodne događaje može doznati naknadno.'},
 ];
 
 /* ═══════════════════════════════════
@@ -2698,55 +2703,7 @@ function togScene(card){
 /* ═══════════════════════════════════
    DIAG0
 ═══════════════════════════════════ */
-let d0idx=0,d0score=0;
-function diag0Skip(){
-  document.getElementById('diag0').dataset.state='dismissed';
-}
-function diag0Start(){
-  d0idx=0;d0score=0;
-  document.getElementById('diag0').dataset.state='quiz';
-  d0Show();
-}
-function d0Show(){
-  if(d0idx>=DIAG0_Q.length){diag0End();return;}
-  const q=DIAG0_Q[d0idx];
-  document.getElementById('d0fill').style.width=((d0idx/DIAG0_Q.length)*100)+'%';
-  document.getElementById('d0num').textContent=\`Pitanje \${d0idx+1} / \${DIAG0_Q.length}\`;
-  document.getElementById('d0text').textContent=q.q;
-  const opts=document.getElementById('d0opts');
-  opts.innerHTML='';
-  q.o.forEach((o,i)=>{
-    const btn=document.createElement('button');
-    btn.className='diag-opt';btn.textContent=o;
-    btn.onclick=()=>{
-      opts.querySelectorAll('.diag-opt').forEach(b=>b.onclick=null);
-      if(i===q.t){btn.classList.add('correct');d0score++;}
-      else{btn.classList.add('wrong');opts.querySelectorAll('.diag-opt')[q.t].classList.add('correct');}
-      setTimeout(()=>{d0idx++;d0Show();},900);
-    };
-    opts.appendChild(btn);
-  });
-}
-function diag0End(){
-  document.getElementById('diag0').dataset.state='result';
-  const pct=Math.round(d0score/DIAG0_Q.length*100);
-  let msg='', btnTxt='', btnTab=1;
-  if(pct>=80){
-    msg='<strong>Odlično!</strong> Osnove H12 imaš savladane. Preporučujem Esej alat — tamo su gotove teze za eseje o Petrarci i Calderónu.';
-    btnTxt='✍ Esej alat →'; btnTab=2;
-  } else if(pct>=60){
-    msg='<strong>Dobro!</strong> Nekoliko rupa postoji — provjeri Judita: 6 pjevanja za detalje o svakom pjevanju i alegorijskoj shemi.';
-    btnTxt='📖 Judita: 6 pjevanja →'; btnTab=1;
-  } else {
-    msg='<strong>Kreni od osnova.</strong> Preporučujem: Teorija (Sec 01-07) + Pojmovnik (Tab 4). Alegorijska shema i dvanaesterac su ključni — zapis ih napamet.';
-    btnTxt='📖 Teorija →'; btnTab=0;
-  }
-  document.getElementById('d0rtitle').textContent=\`\${d0score} / \${DIAG0_Q.length} — \${pct}%\`;
-  document.getElementById('d0rdesc').innerHTML=msg;
-  const btn=document.getElementById('d0rbtn');
-  if(btn){btn.textContent=btnTxt;btn.onclick=()=>sw(btnTab);}
-}
-function diag0Reset(){document.getElementById('diag0').dataset.state='intro';}
+
 
 /* ═══════════════════════════════════
    CITATNIK
@@ -4528,7 +4485,7 @@ export default function H12Chapter() {
       chapterId="H12"
       bodyHtml={BODY_HTML}
       stylesCss={STYLES_CSS}
-      scriptsJs={SCRIPTS_JS}
+      scriptsJs={SCRIPTS_JS + DIJAGNOSTIKA}
     />
   );
 }

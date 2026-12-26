@@ -2970,11 +2970,11 @@ const CP_ITEMS=[
 ];
 
 const DIAG0_Q=[
-  {q:'U kojoj godini je izvedena Dubravka?',o:['1501.','1568.','1628.','1701.'],t:2},
-  {q:'Tko je autor Dubravke?',o:['Marko Marulić','Ivan Gundulić','Marin Držić','Petar Zoranić'],t:1},
-  {q:'Što simbolizira Dubrava (mjesto radnje)?',o:['Hrvatska u cjelini','Dubrovačka Republika','Split','Mitsko pogansko doba'],t:1},
-  {q:'Koji je žanr Dubravke?',o:['Ep','Pastorala','Tragedija','Roman'],t:1},
-  {q:'Koji lik simbolizira bogatu pučansku klasu koja prijeti Dubrovniku?',o:['Miljenko','Grdan','Ljubdrag','Radmio'],t:1}
+  {q:'U kojoj godini je izvedena Dubravka?',o:['1501.','1568.','1628.','1701.'],t:2,e:'Prva poznata izvedba u Dubrovniku vezana je uz 1628. godinu, u razdoblju hrvatskoga baroka.'},
+  {q:'Tko je autor Dubravke?',o:['Marko Marulić','Ivan Gundulić','Marin Držić','Petar Zoranić'],t:1,e:'Gundulić je napisao i ep Osman. S pastoralom Dubravkom povezuje ga i motiv slobode Dubrovnika.'},
+  {q:'Što simbolizira Dubrava (mjesto radnje)?',o:['Hrvatska u cjelini','Dubrovačka Republika','Split','Mitsko pogansko doba'],t:1,e:'Pastirski svijet Dubrave upućuje na Dubrovnik. Proslava slobode u drami ističe vrijednost političke samostalnosti Republike.'},
+  {q:'Koji je žanr Dubravke?',o:['Ep','Pastorala','Tragedija','Roman'],t:1,e:'Pastiri i pastirice u idealiziranu krajoliku te ljubav Miljenka i Dubravke obilježja su pastorale.'},
+  {q:'Tko podmićuje suce kako bi dobio Dubravku?',o:['Miljenko','Grdan','Ljubdrag','Radmio'],t:1,e:'Grdan podmićuje suce kako bi dobio Dubravku. Tako novcem pokušava steći pravo koje mu po običaju ne pripada.'}
 ]
 
 /* ═══════════════════════════════════

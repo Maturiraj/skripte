@@ -3823,11 +3823,11 @@ const CP_ITEMS=[
 ];
 
 const DIAG0_Q=[
-  {q:'U kojoj godini je objavljena Smrt Smail-age Čengića?',o:['1835.','1846.','1848.','1890.'],t:1},
-  {q:'Tko je autor Smrti Smail-age Čengića?',o:['Ljudevit Gaj','Stanko Vraz','Ivan Mažuranić','August Šenoa'],t:2},
-  {q:'Koliko pjevanja ima Smrt Smail-age Čengića?',o:['3','4','5','6'],t:2},
-  {q:'Koje je najduže pjevanje?',o:['Agovanje','Noćnik','Četa','Harač'],t:3},
-  {q:'Koje stihove Mažuranić koristi u djelu?',o:['Dvanaesterac i osmerac','Osmerac i deseterac','Heksametar','Sonet'],t:1}
+  {q:'U kojoj godini je objavljena Smrt Smail-age Čengića?',o:['1835.','1846.','1848.','1890.'],t:1,e:'Spjev je prvi put tiskan 1846. u almanahu Iskra. Godina objave razlikuje se od godine povijesnog događaja, 1840.'},
+  {q:'Tko je autor Smrti Smail-age Čengića?',o:['Ljudevit Gaj','Stanko Vraz','Ivan Mažuranić','August Šenoa'],t:2,e:'Ivan Mažuranić oblikovao je priču o pogibiji Smail-age u romantičarski spjev. Napisao je i dopunu Gundulićeva Osmana.'},
+  {q:'Koliko pjevanja ima Smrt Smail-age Čengića?',o:['3','4','5','6'],t:2,e:'Redoslijed je Agovanje, Noćnik, Četa, Harač i Kob. Naslov svakoga pjevanja upućuje na njegov ključni motiv.'},
+  {q:'Koje je pjevanje spjeva Smrt Smail-age Čengića najdulje?',o:['Agovanje','Noćnik','Četa','Harač'],t:3,e:'Četvrto pjevanje, Harač, obuhvaća prikupljanje danka, mučenje raje i napad čete. Opsežnije je od ostalih četiriju.'},
+  {q:'Koje se dvije vrste stiha izmjenjuju u spjevu Smrt Smail-age Čengića?',o:['Dvanaesterac i osmerac','Osmerac i deseterac','Heksametar','Sonet'],t:1,e:'„Sluge zove / Smail-aga” ima osam slogova (4 + 4), a „Je li hajduk / il uhoda turska” deset (4 + 6).'}
 ]
 
 /* ═══════════════════════════════════
@@ -5088,7 +5088,7 @@ const POJM_DATA2 = [
   {kat:'stih',term:'Osmerac (4+4)',def:'Stih od <strong>8 slogova</strong> s cezurom iza 4. sloga. U Smail-agi koristi se za <em>lirske i refleksivne dionice</em>. Narodno-epska tradicija.'},
   {kat:'stih',term:'Deseterac (4+6)',def:'Stih od <strong>10 slogova</strong> s cezurom iza 4. sloga. U Smail-agi za <em>narativne i svečane dijelove</em>. Junački stih hrv. i srpske narodne epike.'},
   {kat:'stih',term:'Štokavski deseterac',def:'Stil deseterca vezan uz štokavsko narječje i narodnu pjesmu. Mažuranić ga koristi kao <strong>znak nacionalne pripadnosti</strong> djela.'},
-  {kat:'stih',term:'Cezura',def:"Ritmička granica unutar stiha. U epskom desetercu dijeli stih na 4 + 6 slogova, primjerice <em>Sluge zove / Smail-aga</em>."},
+  {kat:'stih',term:'Cezura',def:"Ritmička granica unutar stiha. U epskom desetercu dijeli stih na 4 + 6 slogova, primjerice <em>Je li hajduk / il uhoda turska</em>."},
   {kat:'stih',term:'Rima',def:'U Smail-agi <strong>rijetka i neregularna</strong> — povremeno se pojavljuje, ne kao pravilo. Često parna AABB. Glavna zvukovna snaga djela u ritmu, ne rimi.'},
   {kat:'stih',term:'Strofa',def:'U djelu nema strogih strofa — stihovi teku u narativnim blokovima. <em>Kob</em> je najsažetije pjevanje s 34 stiha kao cjelinom.'},
   {kat:'stih',term:'Ritam',def:'Dinamička izmjena osmerca (ubrzani) i deseterca (svečani). Ritam prati emocionalnu temperaturu scene. <em>Harač</em> ima najdramatičniji ritam.'},

@@ -1,8 +1,8 @@
+import { razineZaPopis } from './wiewers/lekcija/poglavlje'
+import { PREDMET as M_NJEA } from './data/nje-a/meta'
 import { HRV_POGAVLJA_META } from './data/hrv-components/index'
 import { CHAPTER_LIST } from './data/hrv-components/chapters'
 import { SOC_POGLAVLJA_META } from './data/sociologija/index'
-import { PREDMET as NJE } from './data/nje/meta'
-import { razineJezika } from './data/jezici/predlozak'
 
 export const SKRIPTE = [
   // ── OBVEZNI ────────────────────────────────────────────
@@ -100,7 +100,7 @@ export const SKRIPTE = [
     sym: "De",
     color: "#a78bfa",
     obvezno: true,
-    razine: razineJezika(NJE),
+    razine: razineZaPopis(M_NJEA),
   },
 
   {

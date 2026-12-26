@@ -1174,7 +1174,7 @@ const _bodyHTML = `<div class="shell">
       <div class="icp-q" id="icp3q2">
         <div class="icp-q-text">Što je <span class="frac"><span class="num">1</span><span class="den">√2</span></span> u racionaliziranom obliku?</div>
         <div class="icp-opts">
-          <div class="icp-opt" onclick="icp('icp3','q2',this,false,'icp3q2fb')">√<span class="frac"><span class="num">2</span><span class="den">2</span></span> je pogrešno</div>
+          <div class="icp-opt" onclick="icp('icp3','q2',this,false,'icp3q2fb')"><span class="frac"><span class="num">√2</span><span class="den">2</span></span> je pogrešno</div>
           <div class="icp-opt" onclick="icp('icp3','q2',this,true,'icp3q2fb')">√2/2</div>
           <div class="icp-opt" onclick="icp('icp3','q2',this,false,'icp3q2fb')">2/√2</div>
           <div class="icp-opt" onclick="icp('icp3','q2',this,false,'icp3q2fb')">1/2</div>

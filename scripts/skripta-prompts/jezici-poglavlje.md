@@ -23,6 +23,14 @@ Opseg: dijagnostika 5, lekcije 3–4 (svaka s primjerom i provjerom), kartice 14
 - Pisanje: segment `pisanje`, provjerljivi kriteriji i ogledni tekst tražene duljine.
 - Imena i podatci u primjerima izmišljeni su.
 
+- Tekst pitanja mora biti svojstven poglavlju (ne „Welcher Satz ist richtig?”): pitanja se ne smiju ponavljati među poglavljima.
+
+## Segmenti i zajednički zahtjevi
+
+- Datoteka n<nn>.js već postoji s popisom zahtjeva u zaglavlju; prepiši je cijelu (prvi redak `@autorski`, popis zahtjeva smiješ izostaviti). `broj` i `naslov` zadrži, `oznaka` 'A<nn>' ili 'B<nn>'.
+- Stavke segmenata (`citanje`, `slusanje`, `pisanje`) imaju `id`, `naslov`, `pokriva`; pitanja u njima kao ostala pitanja.
+- Zahtjev koji dijeli više poglavlja: pokrij ga i ovdje (lekcija, primjer, vježba, cilj), osim ako ne pristaje temi.
+
 ## Provjera
 
 `node app/skripte/wiewers/lekcija/provjeri.mjs <predmet> <nn>` mora ispisati „U redu”.

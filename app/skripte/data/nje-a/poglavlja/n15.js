@@ -1,31 +1,159 @@
-// NJEMA-15 · Kratke izjave i namjera. Oblik polja: wiewers/lekcija/README.md, primjer: __tests__/skripte/primjeri/jezici.js
-// Zahtjevi
-//   NJEM-A-11-008 (zajedno s 16, 17. poglavljem): globalno, selektivno i detaljno razumije duge i složene autentične i prilagođene tekstove
-//   NJEM-A-11-009 (zajedno s 16, 17. poglavljem): globalno razumije stručne tekstove od osobnoga interesa
-//   NJEM-A-11-010 (zajedno s 16, 17. poglavljem): kritički procjenjuje sadržaj teksta
-//   NJEM-A-11-011 (zajedno s 16, 17. poglavljem): izvodi zaključke na temelju konkretnoga i implicitnoga značenja
-//   NJEM-A-11-012 (zajedno s 16, 17. poglavljem): razumije sadržaje od osobnoga interesa u tradicionalnim i suvremenim medijima
-//   NJEM-A-11-013 (zajedno s 16, 17. poglavljem): razumije sadržaje izgovorene jasno i uobičajenim tempom na standardnome jeziku (SŠ (1) NJ A.4.1.).
-//   NJEM-A-11-014 (zajedno s 16, 17. poglavljem): odrediti osnovni smisao teksta
-//   NJEM-A-11-015 (zajedno s 16, 17. poglavljem): utvrditi glavne misli
-//   NJEM-A-11-016 (zajedno s 16, 17. poglavljem): razlikovati pojedine informacije
-//   NJEM-A-11-017 (zajedno s 16, 17. poglavljem): zaključiti iz implicitne poruke.
+// @autorski: zadatci i obrazloženja izvorni su i nisu službeni ispitni zadatci ni ključevi.
 const poglavlje = {
   broj: 15,
-  oznaka: 'N15',
+  oznaka: 'A15',
   naslov: 'Kratke izjave i namjera',
-  uvod: '',
-  trajanje: '',
-  dijagnostika: [],
-  lekcije: [],
+  uvod: 'Kratka izjava traje nekoliko sekundi, a otkriva tko govori, kome se obraća i što želi postići. Naučit ćeš to prepoznati po oslovljavanju, česticama, glagolskim oblicima i onome što nije izravno rečeno.',
+  trajanje: '40 min',
+  dijagnostika: [
+    { q: 'Netko kaže: „An deiner Stelle würde ich noch eine Nacht darüber schlafen.” Što govornik čini?', o: ['daje savjet', 'daje dopuštenje', 'izriče pohvalu', 'traži ispriku'], t: 0, exp: '„An deiner Stelle würde ich …” tipičan je okvir za savjet: govornik se stavlja na tvoje mjesto.', lekcija: 'funkcije' },
+    { q: 'Gdje ćeš najvjerojatnije čuti: „Wir bitten alle Fahrgäste, ihr Gepäck nicht unbeaufsichtigt zu lassen”?', o: ['u učionici', 'na kolodvoru', 'u liječničkoj ordinaciji', 'na obiteljskom ručku'], t: 1, exp: 'Riječi *Fahrgäste* i *Gepäck* te službeni ton upućuju na javnu obavijest u prometu.', lekcija: 'situacija' },
+    { q: 'Kome se obraća rečenica „Könnten Sie mir bitte kurz Ihren Ausweis zeigen?”', o: ['bliskom prijatelju', 'mlađem bratu', 'nepoznatoj odrasloj osobi', 'skupini male djece'], t: 2, exp: 'Oslovljavanje *Sie* i kondicional *könnten* pokazuju službeni, uljudan odnos prema odrasloj osobi.', lekcija: 'situacija' },
+    { q: '„Na, du hast dir ja wirklich Zeit gelassen!” Što se najvjerojatnije podrazumijeva?', o: ['Imaš još dovoljno vremena.', 'Lijepo je što se odmaraš.', 'Trebao bi uzeti slobodno.', 'Predugo smo te čekali.'], t: 3, exp: 'Čestica *ja* i naglašeno *wirklich* daju rečenici prigovor: kašnjenje je smetalo.', lekcija: 'implicitno' },
+    { q: 'Koja izjava izražava dopuštenje?', o: ['Von mir aus kannst du das Auto nehmen.', 'Du solltest das Auto lieber stehen lassen.', 'Pass auf, das Auto hat Sommerreifen.', 'Toll, wie du das Auto eingeparkt hast!'], t: 0, exp: '„Von mir aus kannst du …” znači: što se mene tiče, smiješ.', lekcija: 'funkcije' },
+  ],
+  lekcije: [
+    { id: 'situacija', naslov: 'Tko govori i kome', pokriva: ['NJEM-A-11-013', 'NJEM-A-11-014', 'NJEM-A-11-016', 'NJEM-A-11-012'], blokovi: [
+      { p: 'Pri prvom slušanju ne hvataj svaku riječ. Najprije odredi **situaciju**: tko govori, kome, gdje i preko kojeg medija (razglas, radio, glasovna poruka, podcast). Tek zatim traži pojedine podatke: vrijeme, mjesto, broj, uvjet.' },
+      { tablica: { naslov: 'Tragovi situacije', zaglavlje: ['Trag', 'Primjer', 'Na što upućuje'], redci: [
+        ['oslovljavanje', '*Liebe Hörerinnen und Hörer*', 'radio ili podcast'],
+        ['du / ihr', '*Meldet euch bei mir!*', 'blizak ili neformalan odnos'],
+        ['Sie + Konjunktiv II', '*Würden Sie bitte …?*', 'službeni, uljudan odnos'],
+        ['stručne riječi', '*Rezept, Beipackzettel*', 'ljekarna ili liječnik'],
+        ['pasiv i infinitiv', '*Bitte nicht einsteigen!*', 'javna obavijest'],
+      ] } },
+      { savjet: ['Dva koraka', 'Prvi put pitaj „O čemu se uglavnom radi?”, a drugi put „Koji mi točno podatak treba?”. Tako ne gubiš cjelinu zbog jedne nepoznate riječi.'] },
+      { primjer: { id: 'pr-situacija', pokriva: ['NJEM-A-11-013', 'NJEM-A-11-014', 'NJEM-A-11-016', 'NJEM-A-11-012'], q: 'Iz radija čuješ: „Und noch ein Hinweis für alle, die heute Abend zum Stadtfest wollen: Die Linie 3 fährt ab 18 Uhr nur bis zum Rathaus.” Tko govori, kome i koji je ključni podatak?', koraci: ['Medij i uloga: *Hinweis für alle* i tema prometa upućuju na radijsku voditeljicu ili voditelja.', 'Primatelji su određeni rečenicom *alle, die heute Abend zum Stadtfest wollen*.', 'Pojedinačni podatak: od 18 sati linija 3 vozi samo do vijećnice.'], odgovor: 'Radijski voditelj obavještava posjetitelje gradske svečanosti da linija 3 od 18 sati ima skraćenu trasu.' } },
+      { provjera: { q: '„Bitte legen Sie Ihr Rezept hier auf die Theke, ich schaue gleich nach.” Tko to najvjerojatnije kaže?', o: ['konobarica gostu u kavani', 'ljekarnica kupcu u ljekarni', 'učiteljica učeniku na satu', 'kuharica pomoćniku u kuhinji'], t: 1, exp: '*Rezept* je ovdje liječnički recept, a *nachschauen* znači provjeriti ima li lijeka.' } },
+    ] },
+    { id: 'funkcije', naslov: 'Namjera: dopuštenje, savjet, upozorenje, pohvala', pokriva: ['NJEM-A-G39', 'NJEM-A-11-008', 'NJEM-A-11-015', 'NJEM-A-11-009', 'NJEM-A-11-013'], blokovi: [
+      { p: 'Ista gramatička forma može imati različite **namjere**. *Du kannst gehen* može biti dopuštenje, prijedlog ili hladno otpuštanje. Zato slušaj uvod rečenice, čestice i ono što slijedi.' },
+      { tablica: { naslov: 'Jezične funkcije', zaglavlje: ['Namjera', 'Tipični izrazi', 'Znak za uho'], redci: [
+        ['društveni odnosi', '*Freut mich.; Vielen Dank!; Entschuldigung.*', 'pozdrav, zahvala, isprika'],
+        ['dopuštenje', '*Du darfst …; Meinetwegen.; Nur zu!*', 'uklanja se zabrana'],
+        ['savjet', '*Du solltest …; Wie wäre es, wenn …?*', 'prijedlog za tvoje dobro'],
+        ['upozorenje', '*Pass auf!; Vorsicht!; Sonst …*', 'prijeti neugodna posljedica'],
+        ['pohvala', '*Alle Achtung!; Das hast du super gemacht.*', 'pozitivna ocjena učinka'],
+        ['zabrana', '*Hier darf man nicht …*', 'nešto nije dopušteno'],
+      ] } },
+      { kljuc: ['Savjet ili upozorenje?', 'Savjet predlaže što bi bilo dobro. Upozorenje ističe **opasnost ili posljedicu**, često uz *sonst*, *nicht dass* ili *aufpassen*.'] },
+      { primjer: { id: 'pr-funkcije', pokriva: ['NJEM-A-G39', 'NJEM-A-11-008', 'NJEM-A-11-015', 'NJEM-A-11-009', 'NJEM-A-11-013'], q: 'Trenerica u podcastu o trčanju kaže: „Steigert euer Pensum langsam. Wer von null auf zehn Kilometer springt, riskiert Probleme mit den Knien.” Koja je glavna misao i namjera?', koraci: ['Stručni pojam *Pensum* ovdje znači opseg treninga; obraća se slušateljima s *euer*.', 'Prva rečenica daje preporuku, a druga posljedicu ako se ona zanemari.', 'Glavna misao je postupno povećanje opterećenja; primjer o deset kilometara samo je potkrepljuje.'], odgovor: 'Savjetuje postupno povećavati trening i upozorava na moguće tegobe s koljenima.' } },
+      { provjera: { q: '„Alle Achtung, so sauber habe ich die Werkstatt noch nie gesehen!” Koja je namjera?', o: ['upozoriti na nered', 'dati dopuštenje', 'pohvaliti trud', 'ponuditi savjet'], t: 2, exp: '*Alle Achtung!* izražava priznanje, a usporedba *noch nie* pojačava pohvalu.' } },
+    ] },
+    { id: 'implicitno', naslov: 'Ono što nije izravno rečeno', pokriva: ['NJEM-A-11-011', 'NJEM-A-11-017', 'NJEM-A-11-010', 'NJEM-A-11-015'], blokovi: [
+      { p: 'Govornici često ne imenuju namjeru. **Zaključak** gradiš iz konteksta: *Es zieht hier ganz schön* može značiti *Mach bitte das Fenster zu*. Zaključak mora imati oslonac u izjavi; ne dodaj priču koje u njoj nema.' },
+      { usporedba: { zaglavlje: ['Rečeno', 'Doslovno', 'Vjerojatna poruka'], redci: [
+        ['*Der Müll steht immer noch da.*', 'smeće je još tu', 'iznesi ga napokon'],
+        ['*Du bist ja früh dran!*', 'rano si došao', 'iznenađenje, a uz ironiju prigovor zbog kašnjenja'],
+        ['*Ich hätte da noch eine Frage.*', 'imam pitanje', 'molim još malo pozornosti'],
+      ] } },
+      { p: 'Sadržaj ujedno **kritički procijeni**: razlikuj provjerljiv podatak (*Der Kurs dauert acht Wochen*) od mišljenja ili reklamne tvrdnje (*Das ist garantiert der beste Kurs der Stadt*).' },
+      { greske: ['Jedna poznata riječ u odgovoru ne znači da je odgovor točan.', 'Uljudan oblik ne znači da nema kritike.', 'Osobno neslaganje s govornikom nije podatak o njegovoj namjeri.'] },
+      { primjer: { id: 'pr-implicitno', pokriva: ['NJEM-A-11-011', 'NJEM-A-11-017', 'NJEM-A-11-010', 'NJEM-A-11-015'], q: 'Cimer kaže: „Schön, dass wenigstens einer in dieser WG weiß, wo die Spülbürste ist.” Što zaključuješ i je li to čista pohvala?', koraci: ['*Wenigstens einer* znači da drugi to, po govornikovu mišljenju, ne znaju.', '*Spülbürste* upućuje na pranje posuđa u zajedničkom stanu.', 'Procjena: to je subjektivan, ironičan sud, a ne provjerljiv dokaz da nitko drugi ne pere.'], odgovor: 'Govornik kroz prividnu pohvalu prigovara ostalim cimerima što ne peru posuđe.' } },
+      { provjera: { q: '„Die Bibliothek schließt in zehn Minuten.” Knjižničarka to kaže posjetitelju koji još čita. Što time želi?', o: ['da pomalo spremi stvari', 'da posudi još knjiga', 'da ostane i nakon zatvaranja', 'da joj preporuči knjigu'], t: 0, exp: 'Podatak o skorom zatvaranju u toj je situaciji uljudan poziv na odlazak.' } },
+    ] },
+  ],
   citanje: [],
-  slusanje: [],
+  slusanje: [
+    { id: 's-sprachnachricht', naslov: 'Nachricht vor der Klassenfahrt', jezik: 'de-DE', opis: 'Poslušaj glasovnu poruku i odredi odnos, namjeru i pojedinosti.', pokriva: ['NJEM-A-11-013', 'NJEM-A-11-016', 'NJEM-A-11-011', 'NJEM-A-11-017', 'NJEM-A-11-014'],
+      prijepis: [['Oma Gerda', 'Hallo Jonas, hier ist Oma. Deine Mutter hat mir erzählt, dass ihr morgen früh in die Berge fahrt. Ich will dich gar nicht lange aufhalten, du packst bestimmt noch. Nur eins: Da oben kann das Wetter ganz schnell umschlagen, auch wenn unten die Sonne scheint. Also nimm bitte die dicke Jacke mit, nicht nur diesen dünnen Kapuzenpulli, sonst liegst du am Wochenende mit Fieber im Bett. Ach, und meine alte Kamera, die kannst du ruhig mitnehmen. Sie liegt ja sowieso nur bei euch im Regal. Pass aber gut auf den Riemen auf, der ist schon ein bisschen locker. Und was ich noch sagen wollte: Dein Vortrag letzte Woche, davon schwärmt deine Mutter immer noch. Ganz toll, mein Junge. Schick mir mal ein Foto von oben, ja? Tschüss!']],
+      pitanja: [
+        { q: 'Warum erwähnt die Großmutter das Fieber?', o: ['Jonas ist seit dem Wochenende krank.', 'Sie will vor den Folgen der Kälte warnen.', 'Die Klasse soll die Fahrt verschieben.', 'Sie selbst hat sich in den Bergen erkältet.'], t: 1, exp: '*Sonst liegst du … mit Fieber im Bett* pokazuje posljedicu ako ne ponese toplu jaknu: riječ je o upozorenju.' },
+        { q: 'Was bedeutet in dieser Nachricht der Satz über die Kamera?', o: ['Jonas soll die Kamera reparieren lassen.', 'Jonas muss die Kamera zurückbringen.', 'Jonas darf die Kamera benutzen.', 'Jonas soll eine neue Kamera kaufen.'], t: 2, exp: '*Die kannst du ruhig mitnehmen* je dopuštenje; upozorenje se odnosi samo na labav remen.' },
+      ] },
+    { id: 's-radio', naslov: 'Verbrauchertipp im Radio', jezik: 'de-DE', opis: 'Poslušaj prilog s radija. Razlikuj glavnu misao, savjet i tvrdnje koje treba provjeriti.', pokriva: ['NJEM-A-11-008', 'NJEM-A-11-009', 'NJEM-A-11-010', 'NJEM-A-11-012', 'NJEM-A-11-015'],
+      prijepis: [['Moderatorin', 'Und jetzt unser Verbrauchertipp. Vielleicht kennen Sie das: Sie scrollen abends durch Ihr Handy, und plötzlich verspricht Ihnen eine Lern-App, dass Sie in nur zehn Tagen fließend Spanisch sprechen. Klingt verlockend, oder? Sprachforscher sind da deutlich vorsichtiger. Eine App kann beim Wiederholen von Wörtern wirklich helfen, vor allem, wenn man sie täglich kurz nutzt. Freies Sprechen lernt man aber hauptsächlich, indem man mit anderen Menschen spricht. Unser Rat: Testen Sie zuerst die kostenlose Version. Schauen Sie ganz genau hin, ob sich das Abo automatisch verlängert, und wie Sie es wieder kündigen können. Und lassen Sie sich nicht von Sternchen und begeisterten Kommentaren blenden, denn nicht jede Bewertung ist echt. Wenn Sie das beachten, spricht überhaupt nichts gegen ein paar Vokabeln in der Straßenbahn.']],
+      pitanja: [
+        { q: 'Welche Haltung hat die Moderatorin zu Lern-Apps?', o: ['Sie lehnt Apps grundsätzlich ab.', 'Sie hält Apps für besser als jeden Kurs.', 'Sie wirbt für eine bestimmte spanische App.', 'Sie findet sie nützlich, aber begrenzt.'], t: 3, exp: 'Priznaje korist za ponavljanje riječi, ali slobodan govor veže uz razgovor s ljudima.' },
+        { q: 'Welche Aussage sollte man nach diesem Beitrag besonders kritisch prüfen?', o: ['das Versprechen, in zehn Tagen fließend zu sprechen', 'den Hinweis, dass man Wörter wiederholen kann', 'den Tipp, die Gratisversion auszuprobieren', 'die Frage, wie man ein Abo kündigen kann'], t: 0, exp: 'Obećanje o tečnom govoru za deset dana reklamna je tvrdnja prema kojoj prilog izražava izričit oprez.' },
+      ] },
+    { id: 's-buero', naslov: 'Am Ende der ersten Praktikumswoche', jezik: 'de-DE', opis: 'Poslušaj razgovor. Obrati pozornost na odnos među govornicima i na ono što se samo daje naslutiti.', pokriva: ['NJEM-A-11-008', 'NJEM-A-11-011', 'NJEM-A-11-013', 'NJEM-A-11-016', 'NJEM-A-11-017'],
+      prijepis: [
+        ['Frau Berger', 'Herr Novak, haben Sie kurz Zeit? Ihre erste Woche ist ja fast vorbei.'],
+        ['Luka', 'Natürlich, Frau Berger. Ich wollte nur noch die Einladungen fertig machen.'],
+        ['Frau Berger', 'Die habe ich schon gesehen. Sehr sorgfältig, wirklich. Sogar den Fehler in der alten Adressliste haben Sie entdeckt.'],
+        ['Luka', 'Danke, das freut mich.'],
+        ['Frau Berger', 'Eine Kleinigkeit noch. Unsere Besprechung am Montag beginnt um neun. Um neun, nicht kurz danach.'],
+        ['Luka', 'Ja, das tut mir leid. Mein Bus hatte Verspätung.'],
+        ['Frau Berger', 'Das kann passieren. Vielleicht nehmen Sie dann lieber einen früheren. Oder Sie rufen kurz an.'],
+        ['Luka', 'Mache ich. Dürfte ich nächste Woche auch einmal beim Kundengespräch dabei sein?'],
+        ['Frau Berger', 'Gern, am Donnerstag. Hören Sie aber zunächst nur zu.'],
+      ],
+      pitanja: [
+        { q: 'Was will Frau Berger mit „Um neun, nicht kurz danach” erreichen?', o: ['Die Besprechung soll später beginnen.', 'Luka soll künftig pünktlich sein.', 'Luka soll die Besprechung leiten.', 'Der Bus soll anders fahren.'], t: 1, exp: 'Ponavljanje sata i dodatak *nicht kurz danach* blaga su, ali jasna kritika kašnjenja.' },
+        { q: 'Unter welcher Bedingung darf Luka am Donnerstag teilnehmen?', o: ['Er muss vorher die Einladungen verschicken.', 'Er soll das Gespräch selbst beginnen.', 'Er soll sich zunächst aufs Zuhören beschränken.', 'Er muss am Montag früher anrufen.'], t: 2, exp: '*Gern* daje dopuštenje, a *Hören Sie aber zunächst nur zu* postavlja ograničenje.' },
+      ] },
+  ],
   pisanje: [],
-  kartice: [],
-  vjezbe: [],
-  kviz: [],
-  sazetak: [],
-  ciljevi: [],
+  kartice: [
+    ['die Absicht', 'namjera; *Welche Absicht hat der Sprecher?*'],
+    ['die Erlaubnis', 'dopuštenje; *Er bittet um Erlaubnis.*'],
+    ['der Ratschlag', 'savjet; *Danke für den Ratschlag.*'],
+    ['die Warnung', 'upozorenje; *eine Warnung vor Glatteis*'],
+    ['das Lob', 'pohvala; *Das Lob hat sie gefreut.*'],
+    ['der Vorwurf', 'prigovor; *Das sollte kein Vorwurf sein.*'],
+    ['meinetwegen', 'što se mene tiče, može; *Meinetwegen kannst du bleiben.*'],
+    ['Nur zu!', 'samo izvoli; poticaj i dopuštenje'],
+    ['an deiner Stelle', 'da sam na tvom mjestu; uvodi savjet'],
+    ['Pass auf!', 'pazi; *Pass auf, die Stufe ist nass!*'],
+    ['Alle Achtung!', 'svaka čast'],
+    ['jemanden aufhalten', 'zadržavati koga; *Ich will Sie nicht aufhalten.*'],
+    ['die Durchsage', 'obavijest preko razglasa'],
+    ['der Zuhörer', 'slušatelj; *Der Sender hat viele Zuhörer.*'],
+    ['andeuten', 'nagovijestiti; *Sie deutet Kritik an.*'],
+    ['die Werbung', 'reklama; *Werbung verspricht oft viel.*'],
+  ],
+  vjezbe: [
+    { id: 'v-namjere', vrsta: 'razvrstaj', naslov: 'Koja je namjera?', pokriva: ['NJEM-A-G39', 'NJEM-A-11-013', 'NJEM-A-11-015'], q: 'Svaku izjavu svrstaj prema namjeri.', skupine: ['dopuštenje', 'savjet', 'upozorenje', 'pohvala', 'društveni odnosi'], stavke: [
+      ['Schön, Sie endlich persönlich kennenzulernen.', 4, 'Uljudnom frazom pri upoznavanju uspostavlja se odnos.'],
+      ['Nur zu, bedien dich ruhig!', 0, 'Govornik dopušta i potiče da se sugovornik posluži.'],
+      ['Wie wäre es, wenn du vorher anrufst?', 1, 'Pitanjem se blago predlaže postupak.'],
+      ['Finger weg, die Platte ist noch heiß!', 2, 'Ističe se neposredna opasnost.'],
+      ['Das hätte ich selbst nicht besser gekonnt.', 3, 'Govornik visoko ocjenjuje učinak.'],
+    ] },
+    { id: 'v-situacije', vrsta: 'razvrstaj', naslov: 'Tko se kome obraća?', pokriva: ['NJEM-A-11-014', 'NJEM-A-11-016', 'NJEM-A-11-012'], q: 'Odredi medij ili situaciju u kojoj bi se izjava mogla čuti.', skupine: ['razglas', 'radio ili podcast', 'privatna poruka'], stavke: [
+      ['Der kleine Paul wartet an der Information auf seine Eltern.', 0, 'Obavijest javno traži roditelje u trgovini ili na događaju.'],
+      ['Schön, dass ihr auch bei dieser Folge wieder reinhört.', 1, '*Folge* i *reinhören* upućuju na epizodu podcasta.'],
+      ['Ich bin’s, ruf mich zurück, wenn du Feierabend hast.', 2, '*Ich bin’s* pretpostavlja da primatelj prepoznaje glas.'],
+      ['Wegen Bauarbeiten hält der Zug heute nicht in Neustadt.', 0, 'Službena prometna obavijest za putnike.'],
+    ] },
+    { id: 'v-redoslijed', vrsta: 'poredaj', naslov: 'Kako pristupiti kratkoj izjavi', pokriva: ['NJEM-A-11-014', 'NJEM-A-11-016', 'NJEM-A-11-008'], q: 'Poredaj korake od prvoga do posljednjega.', niz: ['Iz pitanja odredi što trebaš slušati.', 'Pri slušanju uhvati situaciju i glavni smisao.', 'Zatim potraži traženu pojedinost.', 'Na kraju provjeri ima li odgovor oslonac u izjavi.'], exp: 'Od cilja slušanja ide se preko cjeline prema pojedinosti, a zatim slijedi provjera.' },
+    { id: 'v-zakljucak', vrsta: 'otvoreni', naslov: 'Što se zapravo traži?', pokriva: ['NJEM-A-11-011', 'NJEM-A-11-017'], q: 'Susjed kaže: „Ihre Musik kann man wirklich im ganzen Treppenhaus genießen.” Napiši na hrvatskom što želi poručiti i po čemu to zaključuješ.', kriteriji: ['Prepoznata je molba ili prigovor da se glazba stiša.', 'Objašnjeno je da je *genießen* ironično jer se glazba čuje po cijelom stubištu.'], ogledni: 'Susjed uljudno i ironično prigovara da je glazba preglasna. Ne hvali je, nego ističe da se čuje po cijelom stubištu, pa očekuje da je stišam.' },
+    { id: 'v-procjena', vrsta: 'razvrstaj', naslov: 'Podatak ili procjena?', pokriva: ['NJEM-A-11-010', 'NJEM-A-11-009'], q: 'Razvrstaj tvrdnje iz priloga o zdravlju i sportu.', skupine: ['provjerljiv podatak', 'mišljenje ili reklama'], stavke: [
+      ['Der Kurs findet zweimal pro Woche statt.', 0, 'Raspored se može provjeriti.'],
+      ['Yoga ist einfach der schönste Sport überhaupt.', 1, 'Superlativ izražava osobni ukus.'],
+      ['Eine Einheit dauert 45 Minuten.', 0, 'Trajanje se može izmjeriti.'],
+      ['Mit diesem Gerät werden Sie garantiert sofort fit!', 1, 'Jamstvo trenutačnog učinka reklamna je tvrdnja.'],
+    ] },
+    { id: 'v-reakcija', vrsta: 'otvoreni', naslov: 'Ista tema, druga namjera', pokriva: ['NJEM-A-11-015', 'NJEM-A-11-008', 'NJEM-A-11-012'], q: 'Prijatelj objavljuje svoj prvi video o kuhanju. Napiši na njemačkom jednu pohvalu i jedan savjet.', kriteriji: ['Jedna rečenica jasno hvali konkretan dio videa.', 'Druga rečenica uljudno savjetuje poboljšanje, npr. uz *du könntest* ili *an deiner Stelle*.'], ogledni: 'Super, wie ruhig du jeden Schritt erklärst! Beim nächsten Video könntest du die Kamera etwas näher an den Topf stellen.' },
+    { id: 'v-strucni', vrsta: 'otvoreni', naslov: 'Glavna misao stručnog savjeta', pokriva: ['NJEM-A-11-009', 'NJEM-A-11-010', 'NJEM-A-11-011', 'NJEM-A-11-017'], q: 'Pročitaj izjavu: „Wer bis kurz vor dem Einschlafen auf den Bildschirm schaut, kommt oft schwerer zur Ruhe. Unsere Wunderbrille löst dieses Problem in jedem Fall.” Na hrvatskom navedi glavnu poruku, namjeru govornika i tvrdnju u koju sumnjaš.', kriteriji: ['Navedeno je da gledanje u zaslon prije spavanja može otežati smirivanje.', 'Prepoznata je reklamna namjera i sporno obećanje da naočale pomažu u svakom slučaju.'], ogledni: 'Poruka je da zaslon prije spavanja često otežava smirivanje. Govornik želi prodati naočale. Sumnjiva je tvrdnja da rješavaju problem u svakom slučaju jer za to nema dokaza.' },
+  ],
+  kviz: [
+    { q: '„Meinetwegen könnt ihr im Garten zelten.” Was tut die Sprecherin?', o: ['Sie verbietet das Zelten.', 'Sie erlaubt das Zelten.', 'Sie lobt das neue Zelt.', 'Sie warnt vor dem Wetter.'], t: 1, exp: '*Meinetwegen könnt ihr* znači da nema ništa protiv.', pokriva: ['NJEM-A-11-013'] },
+    { q: '„Zieh die Schuhe aus, sonst gibt es Ärger mit dem Vermieter.” Welche Funktion überwiegt?', o: ['Anerkennung', 'Einladung', 'Warnung', 'Entschuldigung'], t: 2, exp: '*Sonst gibt es Ärger* najavljuje neugodnu posljedicu.', pokriva: ['NJEM-A-11-015'] },
+    { q: '„Meine Damen und Herren, unser Flug nach Hamburg ist nun zum Einsteigen bereit.” Wer wird angesprochen?', o: ['die Passagiere', 'die Piloten', 'die Kofferträger', 'die Reisebüros'], t: 0, exp: 'Poziv na ukrcaj uz službeno oslovljavanje namijenjen je putnicima.', pokriva: ['NJEM-A-11-014'] },
+    { q: '„Ab Freitag läuft unsere Sendung eine halbe Stunde früher, also um halb sieben.” Wann lief sie bisher?', o: ['um sechs Uhr', 'um halb acht', 'um halb sechs', 'um sieben Uhr'], t: 3, exp: 'Pola sata ranije od dosadašnjeg termina jest 6.30, pa je dosad počinjala u 7.00.', pokriva: ['NJEM-A-11-016'] },
+    { q: '„Ich will ja nichts sagen, aber dein Fahrrad blockiert seit Montag die Kellertür.” Was ist gemeint?', o: ['Die Tür soll repariert werden.', 'Das Rad soll dort weg.', 'Das Rad gefällt dem Sprecher.', 'Der Keller ist seit Montag offen.'], t: 1, exp: 'Unatoč uvodu *ich will ja nichts sagen* slijedi prigovor i molba da se bicikl makne.', pokriva: ['NJEM-A-11-017'] },
+    { q: '„Na toll, der Akku ist leer, und das Ladegerät liegt zu Hause.” Wie ist „Na toll” zu verstehen?', o: ['als echte Begeisterung', 'als höfliche Bitte', 'als ironischer Ärger', 'als stolzes Selbstlob'], t: 2, exp: 'Nepovoljne okolnosti pokazuju da je *Na toll* ironičan izraz ljutnje.', pokriva: ['NJEM-A-11-011'] },
+    { q: '„Neun von zehn Kunden sind begeistert”, sagt eine Werbung, nennt aber keine Umfrage. Was ist richtig?', o: ['Die Zahl ist ohne Quelle fraglich.', 'Die Zahl ist sicher amtlich geprüft.', 'Zehn Kunden haben nichts gekauft.', 'Die Werbung warnt vor dem Produkt.'], t: 0, exp: 'Broj bez navedenog istraživanja ne može se provjeriti.', pokriva: ['NJEM-A-11-010'] },
+    { q: '„Bei Muskelkater raten viele Sportärzte zu lockerer Bewegung statt zu hartem Training.” Was ist die Kernaussage?', o: ['Sport ist danach verboten.', 'Hartes Training heilt am besten.', 'Ärzte sollen mehr trainieren.', 'Leichte Aktivität ist die bessere Wahl.'], t: 3, exp: 'Suprotstavljaju se lagano kretanje i naporan trening, a prednost ima lagano kretanje.', pokriva: ['NJEM-A-11-009'] },
+    { q: '„In der heutigen Folge testen wir drei Kopfhörer, die ihr euch gewünscht habt.” Was für ein Medium ist das wahrscheinlich?', o: ['eine Bahnhofsansage', 'ein Podcast oder Videokanal', 'ein amtlicher Brief', 'ein Kochbuch'], t: 1, exp: '*Folge*, testiranje po željama publike i *ihr* upućuju na podcast ili video-kanal.', pokriva: ['NJEM-A-11-012'] },
+    { q: '„Wir müssen leider mitteilen, dass das Konzert entfällt; die Karten behalten aber für den 3. Mai ihre Gültigkeit.” Was fasst die Durchsage am besten zusammen?', o: ['Das Konzert beginnt heute später.', 'Alle Karten werden heute ungültig.', 'Der Termin wird auf Mai verlegt.', 'Im Mai gibt es neue, teurere Karten.'], t: 2, exp: 'Koncert se danas ne održava, a iste ulaznice vrijede za novi datum.', pokriva: ['NJEM-A-11-008'] },
+    { q: '„Respekt! Nach nur drei Proben sitzt dein Solo schon.” Was drückt der Chorleiter aus?', o: ['Anerkennung für die Leistung', 'Zweifel an der nächsten Probe', 'die Erlaubnis, früher zu gehen', 'den Rat, leiser zu singen'], t: 0, exp: '*Respekt!* i *sitzt schon* pohvala su brzo savladane dionice.', pokriva: ['NJEM-A-11-015'] },
+    { q: '„Du, der Chef hat heute richtig schlechte Laune. Frag ihn lieber erst morgen nach dem Urlaub.” Was macht die Kollegin?', o: ['Sie genehmigt den Urlaub.', 'Sie rät, noch abzuwarten.', 'Sie lobt den Chef.', 'Sie lädt zu einer Reise ein.'], t: 1, exp: '*Frag ihn lieber erst morgen* savjet je da se s molbom pričeka.', pokriva: ['NJEM-A-11-013'] },
+  ],
+  sazetak: [
+    ['Situacija', 'Najprije odredi tko govori, kome, gdje i kojim medijem, zatim traži pojedinosti.'],
+    ['Namjera', 'Dopuštenje uklanja zabranu, savjet predlaže, upozorenje ističe posljedicu, pohvala pozitivno ocjenjuje.'],
+    ['Implicitno značenje', 'Zaključuj iz konteksta, čestica i ironije, ali uvijek s osloncem u izjavi.'],
+    ['Procjena', 'Razlikuj provjerljiv podatak od mišljenja i reklamnog obećanja.'],
+  ],
+  ciljevi: [
+    ['Prepoznajem društvene odnose, dopuštenje, savjet i upozorenje.', ['NJEM-A-G39']],
+    ['Razumijem standardni govor i složene kratke izjave, globalno i u pojedinostima.', ['NJEM-A-11-008', 'NJEM-A-11-013', 'NJEM-A-11-016']],
+    ['Određujem smisao i glavne misli, i u stručnim i medijskim sadržajima.', ['NJEM-A-11-009', 'NJEM-A-11-012', 'NJEM-A-11-014', 'NJEM-A-11-015']],
+    ['Zaključujem o namjeri i kritički procjenjujem ono što čujem.', ['NJEM-A-11-010', 'NJEM-A-11-011', 'NJEM-A-11-017']],
+  ],
 }
 
 export default poglavlje

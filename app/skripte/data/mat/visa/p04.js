@@ -693,7 +693,7 @@ const _bodyHTML = `<div class="shell">
   <div class="sb-lbl">// Kalkulus</div>
   <button class="sb-item" onclick="navigateChapter('p16')" style="background:transparent;border:none;cursor:pointer;text-align:left;width:100%"><span class="sb-dot"></span>16 · Granice</button>
   <button class="sb-item" onclick="navigateChapter('p17')" style="background:transparent;border:none;cursor:pointer;text-align:left;width:100%"><span class="sb-dot"></span>17 · Derivacije</button>
-  <button class="sb-item" onclick="navigateChapter('p18')" style="background:transparent;border:none;cursor:pointer;text-align:left;width:100%"><span class="sb-dot"></span>18 · Integrali</button>
+  <button class="sb-item" onclick="navigateChapter('p18')" style="background:transparent;border:none;cursor:pointer;text-align:left;width:100%"><span class="sb-dot"></span>18 · Integrali (dodatno)</button>
   <button class="sb-item" onclick="navigateChapter('p19')" style="background:transparent;border:none;cursor:pointer;text-align:left;width:100%"><span class="sb-dot"></span>19 · Složeni maturalni zadaci</button>
   <button class="sb-item" onclick="navigateChapter('p20')" style="background:transparent;border:none;cursor:pointer;text-align:left;width:100%"><span class="sb-dot"></span>20 · Završna sistematizacija</button>
   <div class="sb-lbl">// Bonus</div>
@@ -722,7 +722,7 @@ const _bodyHTML = `<div class="shell">
     <div class="hero-orb"></div><div class="hero-orb2"></div>
     <div class="hero-eyebrow">poglavlje 04 od 21 · A razina · temelji</div>
     <h1 class="hero-title">Jednadžbe,<br><span>Nejednadžbe i Sustavi</span></h1>
-    <p class="hero-sub">Srce algebre — rješavanje jednadžbi je vještina koja se pojavljuje na svakom ispitu</p>
+    <p class="hero-sub">Prevedi zadane uvjete u jednadžbu i provjeri ima li rješenje smisla u kontekstu zadatka.</p>
     <div class="hero-meta">
       <span class="hchip b">5 tipova</span>
       <span class="hchip a">⭐ Najveća maturalna frekvencija</span>
@@ -1770,31 +1770,31 @@ const _bodyHTML = `<div class="shell">
 
   <!-- NCVVO BLOK -->
   <div class="ncvvo-real">
-    <div class="ncvvo-real-hd">📊 stvarni NCVVO zadaci — gdje učenici gube bodove</div>
+    <div class="ncvvo-real-hd">📊 Provjeri postupak i otkrij pogrešku</div>
     <div class="ncvvo-real-body">
       <div class="ncvvo-real-item">
-        <div class="ncvvo-real-meta"><span class="ncvvo-real-year">A razina · tipično</span>Kvadratna jednadžba · ~35% netočnih<span class="ncvvo-live-stat neutral" id="nlive-kv">kvadratna</span></div>
+        <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Vježba</span>Kvadratna jednadžba<span class="ncvvo-live-stat neutral" id="nlive-kv">kvadratna</span></div>
         <div class="ncvvo-real-q">Riješi: 3x² − 2x − 1 = 0</div>
         <div class="ncvvo-real-stat">Najčešća greška: <strong>računaju D = 4 − 12 = −8 umjesto 4 + 12 = 16 (zaborave c = −1)</strong></div>
         <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
         <div class="ncvvo-real-ans">a=3, b=−2, c=−1. D = 4+12 = 16. x₁,₂ = (2±4)/6<br>x₁ = 1, x₂ = −1/3<br>Provjera Viète: x₁+x₂ = <span class="frac"><span class="num">2</span><span class="den">3</span></span> = −<span class="frac"><span class="num">b</span><span class="den">a</span></span> ✓ · x₁·x₂ = −<span class="frac"><span class="num">1</span><span class="den">3</span></span> = <span class="frac"><span class="num">c</span><span class="den">a</span></span> ✓</div>
       </div>
       <div class="ncvvo-real-item">
-        <div class="ncvvo-real-meta"><span class="ncvvo-real-year">A razina · tipično</span>Apsolutna vrijednost · ~50% netočnih<span class="ncvvo-live-stat neutral" id="nlive-abs">|x|</span></div>
+        <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Vježba</span>Apsolutna vrijednost<span class="ncvvo-live-stat neutral" id="nlive-abs">|x|</span></div>
         <div class="ncvvo-real-q">Riješi: |3x − 1| = 2x + 4</div>
         <div class="ncvvo-real-stat">Najčešća greška: <strong>ne provjeravaju rješenja u originalnoj jednadžbi</strong></div>
         <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
         <div class="ncvvo-real-ans">Slučaj 1: 3x−1 = 2x+4 → x = 5. Provjera: |14|=14=14 ✓<br>Slučaj 2: 3x−1 = −(2x+4) → 5x = −3 → x = −<span class="frac"><span class="num">3</span><span class="den">5</span></span>. Provjera: |−<span class="frac"><span class="num">9</span><span class="den">5</span></span>−1|=14/5, 2(−<span class="frac"><span class="num">3</span><span class="den">5</span></span>)+4=14/5 ✓<br><strong>Rješenja: x = 5 i x = −3/5</strong></div>
       </div>
       <div class="ncvvo-real-item">
-        <div class="ncvvo-real-meta"><span class="ncvvo-real-year">A razina · tipično</span>Kvadratna nejednadžba · ~55% netočnih<span class="ncvvo-live-stat neutral" id="nlive-nj">nejednadžba</span></div>
+        <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Vježba</span>Kvadratna nejednadžba<span class="ncvvo-live-stat neutral" id="nlive-nj">nejednadžba</span></div>
         <div class="ncvvo-real-q">Riješi: −2x² + 8x − 6 &lt; 0</div>
         <div class="ncvvo-real-stat">Najčešća greška: <strong>ne obraćaju pažnju na negativan a — obrću interval</strong></div>
         <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
         <div class="ncvvo-real-ans">a=−2 &lt; 0 (parabola ∩). Nultočke: D=64−48=16 → x=(−8±4)/(−4) → x₁=1, x₂=3<br>a&lt;0, &lt;0 je IZVANA nultočaka → <strong>x ∈ (−∞,1) ∪ (3,+∞)</strong></div>
       </div>
       <div class="ncvvo-real-item">
-        <div class="ncvvo-real-meta"><span class="ncvvo-real-year">A razina · tipično</span>Sustav jednadžbi · ~30% netočnih<span class="ncvvo-live-stat neutral" id="nlive-sust">sustav</span></div>
+        <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Vježba</span>Sustav jednadžbi<span class="ncvvo-live-stat neutral" id="nlive-sust">sustav</span></div>
         <div class="ncvvo-real-q">Sustav: x² + y = 5 i x + y = 3</div>
         <div class="ncvvo-real-stat">Najčešća greška: <strong>ne provjere oba rješenja u obje jednadžbe</strong></div>
         <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
@@ -1870,7 +1870,7 @@ const _bodyHTML = `<div class="shell">
         <div class="em-icon">📖</div><div class="em-name">Standardni</div><div class="em-desc">s objašnjenjima · bez pritiska</div>
       </div>
       <div class="exam-mode-opt" onclick="setExamMode('timed',this)">
-        <div class="em-icon">⏱</div><div class="em-name">Ispitni</div><div class="em-desc">90 sek po pitanju · kao NCVVO</div>
+        <div class="em-icon">⏱</div><div class="em-name">Ispitni</div><div class="em-desc">Vježba s ograničenjem od 90 s po pitanju</div>
       </div>
       <div class="exam-mode-opt" onclick="setExamMode('blitz',this)">
         <div class="em-icon">⚡</div><div class="em-name">Blitz</div><div class="em-desc">30 sek po pitanju · maksimalni pritisak</div>
@@ -1911,7 +1911,7 @@ const _bodyHTML = `<div class="shell">
     <div>
       <div class="cta-e">discere archive</div>
       <div class="cta-t">Vježbaj sa stvarnim zadacima mature</div>
-      <div class="cta-s">Svi NCVVO zadaci 2010.–2026. uz detaljna objašnjenja.</div>
+      <div class="cta-s">Odaberi dostupan rok i provjeri što možeš riješiti samostalno.</div>
     </div>
     <a href="https://maturiraj.hr" class="cta-btn">Otvori Discere →</a>
   </div>

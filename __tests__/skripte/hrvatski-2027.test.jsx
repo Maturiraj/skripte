@@ -127,3 +127,50 @@ describe('Hrvatski jezik 2026./2027.', () => {
     for (const chapter of [esej, sazetak]) expect(chapter.scriptsJs).toContain(feedbackScript)
   })
 })
+
+it('H27 i H28 nude provjeru kriterija i objašnjenje graničnih slučajeva', () => {
+  for (const [html, pitanje, odgovor] of [
+    [esej.bodyHtml, 'nejasno izrečena tvrdnja', 'cijela je razrada usmjerena na zadatak'],
+    [sazetak.bodyHtml, '190 riječi', 'Sačuvani su uzrok'],
+  ]) {
+    const template = document.createElement('template')
+    template.innerHTML = html
+    const details = [...template.content.querySelectorAll('details')].find(el =>
+      el.querySelector('summary')?.textContent.includes(pitanje))
+    expect(details?.textContent).toContain(odgovor)
+  }
+  expect(esej.bodyHtml).toContain('HRV-2027.pdf#page=26')
+  expect(esej.bodyHtml).not.toContain('Ogledni primjer · ocjena 5')
+  expect(sazetak.bodyHtml).not.toContain('80% bodova')
+})
+
+it('čuva duljine polazišta i pisanih primjera te skriva objašnjenja do otvaranja', () => {
+  for (const [html, naziv, min, max] of [
+    ...['Hamlet','Stranac','Zlocin','Stanac','Matos','Simic'].map(k => [esej.bodyHtml, k, 440, Infinity]),
+    [sazetak.bodyHtml, 'Knjiznica', 200, 250],
+  ]) {
+    const template = document.createElement('template')
+    template.innerHTML = html
+    const section = template.content.querySelector('[data-primjer="' + naziv + '"]')
+    const parts = section.querySelectorAll('details')
+    expect(parts).toHaveLength(6)
+    expect(section.querySelector('details[open]')).toBeNull()
+    const size = part => [...part.querySelectorAll('p')].map(p => p.textContent).join(' ').trim().split(/\s+/).length
+    const n = size(parts[1])
+    expect(n).toBeGreaterThanOrEqual(min)
+    expect(n).toBeLessThanOrEqual(max)
+    expect(parts[1].querySelector('summary').textContent).toContain(String(n))
+    if (naziv === 'Knjiznica') {
+      expect(size(parts[0])).toBeGreaterThanOrEqual(600)
+      expect(size(parts[0])).toBeLessThanOrEqual(800)
+    }
+  }
+})
+
+it('razlikuje ovogodišnji esej od dodatnih vježbi u lekciji i kvizu', () => {
+  expect(esej.bodyHtml).toContain('Raspravljački esej izvan formata mature 2026./2027.')
+  expect(esej.bodyHtml).toContain('Format mature 2026./2027.')
+  expect(esej.scriptsJs).toContain('Uključuje i usporedni esej.')
+  expect(esej.scriptsJs).toContain('Među dodatne vježbe argumentacije')
+  expect(esej.scriptsJs).not.toMatch(/najmoćnija stilska figura|najčešći tip na maturi|Koji esej zahtjeva/i)
+})

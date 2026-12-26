@@ -683,7 +683,7 @@ const _bodyHTML = `<div class="shell">
   <div class="sb-lbl">// Kalkulus</div>
   <button class="sb-item" onclick="navigateChapter('p16')" style="background:transparent;border:none;cursor:pointer;text-align:left;width:100%"><span class="sb-dot"></span>16 · Granice</button>
   <button class="sb-item" onclick="navigateChapter('p17')" style="background:transparent;border:none;cursor:pointer;text-align:left;width:100%"><span class="sb-dot"></span>17 · Derivacije</button>
-  <button class="sb-item" onclick="navigateChapter('p18')" style="background:transparent;border:none;cursor:pointer;text-align:left;width:100%"><span class="sb-dot"></span>18 · Integrali</button>
+  <button class="sb-item" onclick="navigateChapter('p18')" style="background:transparent;border:none;cursor:pointer;text-align:left;width:100%"><span class="sb-dot"></span>18 · Integrali (dodatno)</button>
   <button class="sb-item" onclick="navigateChapter('p19')" style="background:transparent;border:none;cursor:pointer;text-align:left;width:100%"><span class="sb-dot"></span>19 · Složeni maturalni zadaci</button>
   <button class="sb-item" onclick="navigateChapter('p20')" style="background:transparent;border:none;cursor:pointer;text-align:left;width:100%"><span class="sb-dot"></span>20 · Završna sistematizacija</button>
   <div class="sb-lbl">// Bonus</div>
@@ -1174,7 +1174,7 @@ const _bodyHTML = `<div class="shell">
       <div class="icp-q" id="icp3q2">
         <div class="icp-q-text">Što je <span class="frac"><span class="num">1</span><span class="den">√2</span></span> u racionaliziranom obliku?</div>
         <div class="icp-opts">
-          <div class="icp-opt" onclick="icp('icp3','q2',this,false,'icp3q2fb')">√<span class="frac"><span class="num">2</span><span class="den">2</span></span> je pogrešno</div>
+          <div class="icp-opt" onclick="icp('icp3','q2',this,false,'icp3q2fb')"><span class="frac"><span class="num">√2</span><span class="den">2</span></span> je pogrešno</div>
           <div class="icp-opt" onclick="icp('icp3','q2',this,true,'icp3q2fb')">√2/2</div>
           <div class="icp-opt" onclick="icp('icp3','q2',this,false,'icp3q2fb')">2/√2</div>
           <div class="icp-opt" onclick="icp('icp3','q2',this,false,'icp3q2fb')">1/2</div>
@@ -1432,31 +1432,31 @@ const _bodyHTML = `<div class="shell">
 
   <!-- NCVVO STVARNI ISPIT -->
   <div class="ncvvo-real">
-    <div class="ncvvo-real-hd">📊 stvarni NCVVO zadaci — gdje učenici gube bodove</div>
+    <div class="ncvvo-real-hd">📊 Provjeri postupak i otkrij pogrešku</div>
     <div class="ncvvo-real-body">
       <div class="ncvvo-real-item">
-        <div class="ncvvo-real-meta"><span class="ncvvo-real-year">A razina · tipično</span>Potencije · ~45% netočnih<span class="ncvvo-live-stat neutral" id="nlive-eksp">potencije</span></div>
+        <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Vježba</span>Potencije<span class="ncvvo-live-stat neutral" id="nlive-eksp">potencije</span></div>
         <div class="ncvvo-real-q">Pojednostavni: (2x²y⁻¹)³ / (4x⁻¹y²)</div>
         <div class="ncvvo-real-stat">Najčešća greška: <strong>zaboravljaju primijeniti potenciju na sve faktore</strong></div>
         <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
         <div class="ncvvo-real-ans">(2x²y⁻¹)³ = 8x⁶y⁻³. Dijeli s 4x⁻¹y²: 8x⁶y⁻³ / 4x⁻¹y² = 2x⁷y⁻⁵ = 2x⁷/y⁵ ✓</div>
       </div>
       <div class="ncvvo-real-item">
-        <div class="ncvvo-real-meta"><span class="ncvvo-real-year">A razina · tipično</span>Algebarska manipulacija · ~55% netočnih<span class="ncvvo-live-stat neutral" id="nlive-alg">algebra</span></div>
+        <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Vježba</span>Algebarska manipulacija<span class="ncvvo-live-stat neutral" id="nlive-alg">algebra</span></div>
         <div class="ncvvo-real-q">Faktoriziraj: x⁴ − 16</div>
         <div class="ncvvo-real-stat">Najčešća greška: <strong>staju na (x²+4)(x²−4) — ne faktoriziraju dalje!</strong></div>
         <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
         <div class="ncvvo-real-ans">x⁴−16 = (x²+4)(x²−4) = (x²+4)(x+2)(x−2). x²+4 ne može dalje (nema realnih korijena) ✓</div>
       </div>
       <div class="ncvvo-real-item">
-        <div class="ncvvo-real-meta"><span class="ncvvo-real-year">A razina · tipično</span>Negativni eksponenti · ~50% netočnih<span class="ncvvo-live-stat neutral" id="nlive-neg">neg. eksponent</span></div>
+        <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Vježba</span>Negativni eksponenti<span class="ncvvo-live-stat neutral" id="nlive-neg">neg. eksponent</span></div>
         <div class="ncvvo-real-q">Zapiši bez negativnih eksponenata: (x²−y⁻²)/(x⁻¹+y⁻¹)</div>
         <div class="ncvvo-real-stat">Najčešća greška: <strong>tretiraju a⁻ⁿ kao −aⁿ umjesto 1/aⁿ</strong></div>
         <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
         <div class="ncvvo-real-ans">Brojevnik: x²−<span class="frac"><span class="num">1</span><span class="den">y²</span></span>. Nazivnik: <span class="frac"><span class="num">1</span><span class="den">x</span></span>+<span class="frac"><span class="num">1</span><span class="den">y</span></span> = (x+y)/xy. Rezultat: xy(x²y²−1)/((x+y)y²) ✓</div>
       </div>
       <div class="ncvvo-real-item">
-        <div class="ncvvo-real-meta"><span class="ncvvo-real-year">A razina · tipično</span>Korijeni · ~40% netočnih<span class="ncvvo-live-stat neutral" id="nlive-kor">korijeni</span></div>
+        <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Vježba</span>Korijeni<span class="ncvvo-live-stat neutral" id="nlive-kor">korijeni</span></div>
         <div class="ncvvo-real-q">Racionaliziraj: (√3+1)/(√3−1)</div>
         <div class="ncvvo-real-stat">Najčešća greška: <strong>ne prepoznaju konjugat ili pogrešno računaju razliku kvadrata</strong></div>
         <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
@@ -1515,7 +1515,7 @@ const _bodyHTML = `<div class="shell">
         <div class="em-icon">📖</div><div class="em-name">Standardni</div><div class="em-desc">s objašnjenjima · bez pritiska</div>
       </div>
       <div class="exam-mode-opt" onclick="setExamMode('timed',this)">
-        <div class="em-icon">⏱</div><div class="em-name">Ispitni</div><div class="em-desc">90 sek po pitanju · kao NCVVO</div>
+        <div class="em-icon">⏱</div><div class="em-name">Ispitni</div><div class="em-desc">Vježba s ograničenjem od 90 s po pitanju</div>
       </div>
       <div class="exam-mode-opt" onclick="setExamMode('blitz',this)">
         <div class="em-icon">⚡</div><div class="em-name">Blitz</div><div class="em-desc">30 sek po pitanju · maksimalni pritisak</div>
@@ -1556,7 +1556,7 @@ const _bodyHTML = `<div class="shell">
     <div>
       <div class="cta-e">discere archive</div>
       <div class="cta-t">Vježbaj sa stvarnim zadacima mature</div>
-      <div class="cta-s">Svi NCVVO zadaci 2010.–2026. uz detaljna objašnjenja.</div>
+      <div class="cta-s">Odaberi dostupan rok i provjeri što možeš riješiti samostalno.</div>
     </div>
     <a href="https://maturiraj.hr" class="cta-btn">Otvori Discere →</a>
   </div>

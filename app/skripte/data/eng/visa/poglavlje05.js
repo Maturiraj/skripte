@@ -608,7 +608,7 @@ export default function EngP05Conditionals({ onBack, onNext, onPrev, onDiscere, 
         <div className="sb-item" onClick={() => {setMobDrawerOpen(false); onNavigate?.(8)}}><span className="sb-dot"></span>08 · Prijedlozi, linkeri, relative clauses</div>
         <div className="sb-label">// Blok 3 — Use of English</div>
         <div className="sb-item" onClick={() => {setMobDrawerOpen(false); onNavigate?.(9)}}><span className="sb-dot"></span>09 · Word formation</div>
-        <div className="sb-item" onClick={() => {setMobDrawerOpen(false); onNavigate?.(10)}}><span className="sb-dot"></span>10 · Open cloze</div>
+        <div className="sb-item" onClick={() => {setMobDrawerOpen(false); onNavigate?.(10)}}><span className="sb-dot"></span>10 · Dopunjavanje ponuđenim riječima</div>
         <div className="sb-item" onClick={() => {setMobDrawerOpen(false); onNavigate?.(11)}}><span className="sb-dot"></span>11 · Key word transformation</div>
         <div className="sb-item" onClick={() => {setMobDrawerOpen(false); onNavigate?.(12)}}><span className="sb-dot"></span>12 · Multiple choice cloze</div>
         <div className="sb-label">// Blok 4 — Writing</div>
@@ -644,7 +644,7 @@ export default function EngP05Conditionals({ onBack, onNext, onPrev, onDiscere, 
         <div className="sb-item" style={{cursor:'pointer'}} onClick={() => onNavigate?.(8)}><span className="sb-dot"></span>08 · Prijedlozi, linkeri, relative clauses</div>
         <div className="sb-label">// Blok 3 — Use of English</div>
         <div className="sb-item" style={{cursor:'pointer'}} onClick={() => onNavigate?.(9)}><span className="sb-dot"></span>09 · Word formation</div>
-        <div className="sb-item" style={{cursor:'pointer'}} onClick={() => onNavigate?.(10)}><span className="sb-dot"></span>10 · Open cloze</div>
+        <div className="sb-item" style={{cursor:'pointer'}} onClick={() => onNavigate?.(10)}><span className="sb-dot"></span>10 · Dopunjavanje ponuđenim riječima</div>
         <div className="sb-item" style={{cursor:'pointer'}} onClick={() => onNavigate?.(11)}><span className="sb-dot"></span>11 · Key word transformation</div>
         <div className="sb-item" style={{cursor:'pointer'}} onClick={() => onNavigate?.(12)}><span className="sb-dot"></span>12 · Multiple choice cloze</div>
         <div className="sb-label">// Blok 4 — Writing</div>

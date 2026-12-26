@@ -323,7 +323,7 @@ a{color:inherit;text-decoration:none}
   <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(8)" style="cursor:pointer"><span class="sb-dot"></span> 08 · Prijedlozi, linkeri, relative clauses</div>
   <div class="sb-label">// Blok 3 — Use of English</div>
   <div class="sb-item active" onclick="closeMobDrawer();navigateChapter(9)" style="cursor:pointer"><span class="sb-dot"></span> 09 · Word formation</div>
-  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(10)" style="cursor:pointer"><span class="sb-dot"></span> 10 · Open cloze</div>
+  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(10)" style="cursor:pointer"><span class="sb-dot"></span> 10 · Dopunjavanje ponuđenim riječima</div>
   <div class="sb-item" onclick="closeMobDrawer();navigateChapter(11)" style="cursor:pointer"><span class="sb-dot"></span> 11 · Key word transformation</div>
   <div class="sb-item" onclick="closeMobDrawer();navigateChapter(12)" style="cursor:pointer"><span class="sb-dot"></span> 12 · Multiple choice cloze</div>
   <div class="sb-label">// Blok 4 — Writing</div>
@@ -363,7 +363,7 @@ a{color:inherit;text-decoration:none}
   <div class="sb-item done-ch" onclick="navigateChapter(8)" style="cursor:pointer"><span class="sb-dot"></span>08 · Prijedlozi, linkeri, relative clauses</div>
   <div class="sb-label">// Blok 3 — Use of English</div>
   <div class="sb-item active" onclick="navigateChapter(9)" style="cursor:pointer"><span class="sb-dot"></span>09 · Word formation</div>
-  <div class="sb-item" onclick="navigateChapter(10)" style="cursor:pointer"><span class="sb-dot"></span>10 · Open cloze</div>
+  <div class="sb-item" onclick="navigateChapter(10)" style="cursor:pointer"><span class="sb-dot"></span>10 · Dopunjavanje ponuđenim riječima</div>
   <div class="sb-item" onclick="navigateChapter(11)" style="cursor:pointer"><span class="sb-dot"></span>11 · Key word transformation</div>
   <div class="sb-item" onclick="navigateChapter(12)" style="cursor:pointer"><span class="sb-dot"></span>12 · Multiple choice cloze</div>
   <div class="sb-label">// Blok 4 — Writing</div>
@@ -909,7 +909,7 @@ a{color:inherit;text-decoration:none}
     <div class="discere-box" style="margin-top:32px">
       <div class="discere-hd"><div class="discere-hd-icon">🚀</div><div class="discere-hd-text">Spreman za više vježbe</div></div>
       <div class="discere-body">
-        <div class="discere-desc">Završio si Poglavlje 9. Poglavlje 10 pokriva <b>Open Cloze</b> — gramatičke praznine bez ponuđenih odgovora.</div>
+        <div class="discere-desc">Završio si Poglavlje 9. U 10. poglavlju vježbaš dopunjavanje teksta ponuđenim riječima, kao u petoj skupini čitanja.</div>
         <button class="discere-btn" onclick="openDiscere()">Otvori Discere →</button>
       </div>
     </div>
@@ -966,7 +966,7 @@ a{color:inherit;text-decoration:none}
 
 <div class="nav-row">
       <span class="nav-btn" onclick="switchTab(1)">← Strategija</span>
-      <button class="nav-btn primary" onclick="navigateChapter(10)">Poglavlje 10: Open Cloze →</button>
+      <button class="nav-btn primary" onclick="navigateChapter(10)">Poglavlje 10: Dopunjavanje ponuđenim riječima →</button>
     </div>
   </div><!-- /l2 -->
 </div>

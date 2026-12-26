@@ -72,7 +72,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
       <input type="email" id="fb-email" class="modal-input" placeholder="tvoj@email.hr" autocomplete="email">
 
       <button type="submit" class="modal-submit" id="fb-submit" style="width:100%;margin-top:14px">Pošalji ›</button>
-      <div class="modal-small" style="margin-top:10px">Tvoj e-mail čuvamo samo za odgovor. Ne šaljemo ništa drugo.</div>
+      <div class="modal-small" style="margin-top:10px">Poruka se šalje iz tvojeg programa za e-poštu na maturirajgreske@gmail.com.</div>
     </form>
   </div>
 </div>
@@ -152,32 +152,32 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
   <a class="sb-item" data-code="h27" href="/skripte/hrv/h27"><span class="sb-dot"></span>H27 · Školski esej</a>
   <a class="sb-item" data-code="h28" href="/skripte/hrv/h28"><span class="sb-dot"></span>H28 · Sažetak</a>
 
-  <!-- == DODATNO — obvezatna djela (deep-dive za esej 2026 + čitanje) == -->
+  <!-- == DODATNO — obvezatna djela (deep-dive za esej 2027 + čitanje) == -->
   <div class="sb-era sb-era-d">// Dodatno · obvezatna djela</div>
   <div class="sb-d-meta">Deep-dive za esej (30 bod) + čitanje (20 bod)</div>
 
   <a class="sb-item sb-d" data-code="d01" href="/skripte/hrv"><span class="sb-dot"></span>D01 · Sofoklo · Antigona</a>
-  <a class="sb-item sb-d" data-code="d02" data-star="2026" href="/skripte/hrv"><span class="sb-dot"></span>D02 · Petrarca · izbor</a>
-  <a class="sb-item sb-d" data-code="d03" href="/skripte/hrv"><span class="sb-dot"></span>D03 · Shakespeare · Hamlet</a>
-  <a class="sb-item sb-d" data-code="d04" data-star="2026" href="/skripte/hrv"><span class="sb-dot"></span>D04 · Calderón · Život je san</a>
+  <a class="sb-item sb-d" data-code="d02" href="/skripte/hrv"><span class="sb-dot"></span>D02 · Petrarca · izbor</a>
+  <a class="sb-item sb-d" data-code="d03" data-star="2027" href="/skripte/hrv"><span class="sb-dot"></span>D03 · Shakespeare · Hamlet</a>
+  <a class="sb-item sb-d" data-code="d04" href="/skripte/hrv"><span class="sb-dot"></span>D04 · Calderón · Život je san</a>
   <a class="sb-item sb-d" data-code="d05" href="/skripte/hrv"><span class="sb-dot"></span>D05 · Moliere · Škrtac</a>
-  <a class="sb-item sb-d" data-code="d06" data-star="2026" href="/skripte/hrv"><span class="sb-dot"></span>D06 · Goethe · Werther</a>
-  <a class="sb-item sb-d" data-code="d07" href="/skripte/hrv"><span class="sb-dot"></span>D07 · Dostojevski · Zločin i kazna</a>
+  <a class="sb-item sb-d" data-code="d06" href="/skripte/hrv"><span class="sb-dot"></span>D06 · Goethe · Werther</a>
+  <a class="sb-item sb-d" data-code="d07" data-star="2027" href="/skripte/hrv"><span class="sb-dot"></span>D07 · Dostojevski · Zločin i kazna</a>
   <a class="sb-item sb-d" data-code="d08" href="/skripte/hrv"><span class="sb-dot"></span>D08 · Kafka · Preobražaj</a>
-  <a class="sb-item sb-d" data-code="d09" href="/skripte/hrv"><span class="sb-dot"></span>D09 · Camus · Stranac</a>
+  <a class="sb-item sb-d" data-code="d09" data-star="2027" href="/skripte/hrv"><span class="sb-dot"></span>D09 · Camus · Stranac</a>
   <a class="sb-item sb-d" data-code="d10" href="/skripte/hrv"><span class="sb-dot"></span>D10 · Baudelaire · Cvjetovi zla</a>
-  <a class="sb-item sb-d" data-code="d11" href="/skripte/hrv"><span class="sb-dot"></span>D11 · Držić · Novela od Stanca</a>
+  <a class="sb-item sb-d" data-code="d11" data-star="2027" href="/skripte/hrv"><span class="sb-dot"></span>D11 · Držić · Novela od Stanca</a>
   <a class="sb-item sb-d" data-code="d12" href="/skripte/hrv"><span class="sb-dot"></span>D12 · Marulić · Judita</a>
   <a class="sb-item sb-d" data-code="d13" href="/skripte/hrv"><span class="sb-dot"></span>D13 · Gundulić · Dubravka</a>
   <a class="sb-item sb-d" data-code="d14" href="/skripte/hrv"><span class="sb-dot"></span>D14 · Mažuranić · Smail-aga</a>
   <a class="sb-item sb-d" data-code="d15" href="/skripte/hrv"><span class="sb-dot"></span>D15 · Šenoa · Prijan Lovro</a>
-  <a class="sb-item sb-d" data-code="d16" data-star="2026" href="/skripte/hrv"><span class="sb-dot"></span>D16 · Novak · Posljednji Stipančići</a>
+  <a class="sb-item sb-d" data-code="d16" href="/skripte/hrv"><span class="sb-dot"></span>D16 · Novak · Posljednji Stipančići</a>
   <a class="sb-item sb-d" data-code="d17" href="/skripte/hrv"><span class="sb-dot"></span>D17 · Kranjčević · poezija</a>
-  <a class="sb-item sb-d" data-code="d18" href="/skripte/hrv"><span class="sb-dot"></span>D18 · Matoš · izbor</a>
+  <a class="sb-item sb-d" data-code="d18" data-star="2027" href="/skripte/hrv"><span class="sb-dot"></span>D18 · Matoš · izbor</a>
   <a class="sb-item sb-d" data-code="d19" href="/skripte/hrv"><span class="sb-dot"></span>D19 · Nazor · poezija</a>
-  <a class="sb-item sb-d" data-code="d20" href="/skripte/hrv"><span class="sb-dot"></span>D20 · Šimić · poezija</a>
-  <a class="sb-item sb-d" data-code="d21" data-star="2026" href="/skripte/hrv"><span class="sb-dot"></span>D21 · Krleža · Glembajevi</a>
-  <a class="sb-item sb-d" data-code="d22" data-star="2026" href="/skripte/hrv"><span class="sb-dot"></span>D22 · Marinković · Kiklop</a>
+  <a class="sb-item sb-d" data-code="d20" data-star="2027" href="/skripte/hrv"><span class="sb-dot"></span>D20 · Šimić · poezija</a>
+  <a class="sb-item sb-d" data-code="d21" href="/skripte/hrv"><span class="sb-dot"></span>D21 · Krleža · Glembajevi</a>
+  <a class="sb-item sb-d" data-code="d22" href="/skripte/hrv"><span class="sb-dot"></span>D22 · Marinković · Kiklop</a>
 
   <div class="sb-footer" id="sb-footer">
     <span id="sb-footer-pos">03 / 28</span> · <span id="sb-footer-title">renesansa</span>
@@ -210,7 +210,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
     <div class="hero-orb-a"></div><div class="hero-orb-b"></div>
     <div class="hero-chapter">H03 &nbsp;·&nbsp; Svjetska književnost &nbsp;·&nbsp; Renesansa</div>
     <div class="hero-title">Renesansa<br><span>(europska)</span></div>
-    <div class="hero-sub">Od <strong>Shakespeareova Hamleta</strong>, preko <em>Romea i Julije</em>, do Cervantesova Don Quijotea i Petrarcine lirike. Epoha u kojoj se svijet okreće od Boga prema čovjeku — i u kojoj nastaje najdublja tragedija europske književnosti. <b>Hamlet je obvezatno čitanje po NCVVO katalogu 2026.</b></div>
+    <div class="hero-sub">Od <strong>Shakespeareova Hamleta</strong>, preko <em>Romea i Julije</em>, do Cervantesova Don Quijotea i Petrarcine lirike. Epoha u kojoj se svijet okreće od Boga prema čovjeku — i u kojoj nastaje najdublja tragedija europske književnosti. <b>Hamlet je obvezatno čitanje po NCVVO katalogu 2027.</b></div>
     <div class="hero-meta">
       <span class="hchip br">⏱️ 60 min</span>
       <span class="hchip go">🎯 Fokus: Hamlet (Shakespeare)</span>
@@ -259,7 +259,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
       <span class="pill p-br">hamlet</span>
       <span class="pill p-go">shakespeare</span>
       <span class="pill p-t">tragedija</span>
-      <span class="pill p-r">obvezatno čitanje 2026</span>
+      <span class="pill p-r">obvezatno čitanje 2027</span>
       <span class="pill p-pa">humanizam · sonet</span>
     </div>
 
@@ -270,7 +270,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
       <div class="box-int-txt">
         Renesansa (14.–17. st.) nije samo „razdoblje književnosti” — to je <em>prijelom u načinu mišljenja</em>.
         Bog se povlači iz središta, čovjek preuzima scenu. U srcu epohe stoji <strong>Shakespeareov Hamlet</strong> —
-        najutjecajnija tragedija europske književnosti i <em>obvezatno čitanje po NCVVO ispitnom katalogu za 2026.</em>
+        najutjecajnija tragedija europske književnosti i <em>obvezatno čitanje po NCVVO ispitnom katalogu za 2027.</em>
         Oko njega: <em>Romeo i Julija</em> (najpoznatija ljubavna tragedija), <em>Don Quijote</em> (prvi moderni roman),
         Petrarcini soneti i Boccacciov Dekameron. <strong>Sve kasnije književnosti grade se na temeljima koje ovdje postavljaju.</strong>
       </div>
@@ -279,8 +279,8 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
     <div class="box-warn">
       <div class="bw-ico">⚠️</div>
       <div class="bw-body">
-        <div class="bw-title">Hamlet — obvezatno čitanje za maturu 2026</div>
-        <div class="bw-txt"><strong>Hamlet</strong> je <em>obvezatno čitanje</em> po NCVVO ispitnom katalogu za 2026. godinu. To znači da <b>može biti ispitno djelo za školski esej (30 bodova, 27% mature)</b>, a pojmovi vezani uz Hamleta (revenge tragedy, blank verse, solilokvij, antic disposition, Elsinor) redovito ulaze u <b>teoriju književnosti (12 bodova)</b>. Uz Hamleta, korisno je znati i Shakespeareova ostala djela (R&J, Othello, Macbeth), Cervantesova Don Quijotea i Petrarcine sonete.</div>
+        <div class="bw-title">Hamlet — obvezatno čitanje za maturu 2027</div>
+        <div class="bw-txt"><strong>Hamlet</strong> je <em>obvezatno čitanje</em> po NCVVO ispitnom katalogu za 2027. godinu. To znači da <b>može biti ispitno djelo za školski esej (30 bodova, 27% mature)</b>, a pojmovi vezani uz Hamleta (revenge tragedy, blank verse, solilokvij, antic disposition, Elsinor) redovito ulaze u <b>teoriju književnosti (12 bodova)</b>. Uz Hamleta, korisno je znati i Shakespeareova ostala djela (R&J, Othello, Macbeth), Cervantesova Don Quijotea i Petrarcine sonete.</div>
       </div>
     </div>
 
@@ -343,7 +343,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
       <table>
         <thead><tr><th>Cjelina</th><th>Bodovi</th><th>%</th><th>Gdje ulazi renesansa</th></tr></thead>
         <tbody>
-          <tr><td><b>Školski esej</b></td><td>30</td><td>27%</td><td><strong>Hamlet (Shakespeare) — obvezatno čitanje 2026</strong></td></tr>
+          <tr><td><b>Školski esej</b></td><td>30</td><td>27%</td><td><strong>Hamlet (Shakespeare) — jedno od šest djela za esej 2027.</strong></td></tr>
           <tr><td><b>Čitanje knjiž. teksta</b></td><td>20</td><td>18%</td><td>Ulomci iz Shakespearea, Cervantesa, Petrarce</td></tr>
           <tr><td>Sažetak</td><td>18</td><td>16%</td><td>—</td></tr>
           <tr><td>Ustroj hrv. jezika</td><td>15</td><td>14%</td><td>—</td></tr>
@@ -407,7 +407,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
     <!-- SEKCIJA 05: SHAKESPEARE — OSTALE VELIKE DRAME I SONETI -->
     <div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">05 · Shakespeareova druga velika djela</div><div class="sec-line"></div></div>
 
-    <div class="prose">Hamlet dobiva poseban tab (Tab 1) jer je obvezatno čitanje 2026. Ovdje je pregled <em>ostalih Shakespeareovih djela</em> koja su korisna za kontekst i komparaciju u eseju:</div>
+    <div class="prose">Hamlet dobiva poseban tab (Tab 1) jer je obvezatno čitanje 2027. Ovdje je pregled <em>ostalih Shakespeareovih djela</em> koja su korisna za kontekst i komparaciju u eseju:</div>
 
     <div id="h03-react-cetiri-tragedije"></div>
 
@@ -450,10 +450,10 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
         <div class="auth-ttl">Usklađeno s NCVVO ispitnim katalogom</div>
         <div class="auth-txt">Sadržaj ove skripte prati službeni <strong>Ispitni katalog za državnu maturu — Hrvatski jezik</strong> koji izdaje Nacionalni centar za vanjsko vrednovanje obrazovanja.</div>
         <div class="auth-links">
-          <a href="https://www.ncvvo.hr/ispitni-katalozi-za-drzavnu-maturu-2025-2026/" target="_blank" rel="noopener noreferrer" class="auth-link" onclick="track('ext_link_click',{target:'ncvvo_katalozi'},'engagement')">
-            Svi katalozi 2025/2026 ›
+          <a href="https://www.ncvvo.hr/ispitni-katalozi-za-drzavnu-maturu-2026-2027/" target="_blank" rel="noopener noreferrer" class="auth-link" onclick="track('ext_link_click',{target:'ncvvo_katalozi'},'engagement')">
+            Svi katalozi 2026/2027 ›
           </a>
-          <a href="https://www.ncvvo.hr/wp-content/uploads/2025/09/HRV-2026.pdf" target="_blank" rel="noopener noreferrer" class="auth-link" onclick="track('ext_link_click',{target:'ncvvo_hrv_pdf'},'engagement')">
+          <a href="https://www.ncvvo.hr/wp-content/uploads/2026/09/HRV-2027.pdf" target="_blank" rel="noopener noreferrer" class="auth-link" onclick="track('ext_link_click',{target:'ncvvo_hrv_pdf'},'engagement')">
             Hrvatski jezik · PDF ›
           </a>
         </div>
@@ -511,7 +511,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
 
         <!-- Hamlet — esencijalno -->
         <div class="cheat-col cheat-col-wide">
-          <div class="cheat-col-ttl">📖 Hamlet — esencijalno za esej (obvezatno 2026)</div>
+          <div class="cheat-col-ttl">📖 Hamlet — esencijalno za esej (obvezatno 2027)</div>
           <div class="cheat-grid-inner">
             <div>
               <div class="cheat-mini-ttl">Autor · godina · vrsta</div>
@@ -599,7 +599,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
       <div class="box-signal-lbl">🇭🇷 HRVATSKA PARALELA — renesansa u Dalmaciji (› H12)</div>
       <div class="box-signal-txt">
         Dok Shakespeare piše <em>Hamleta</em> u Londonu (1601.), <strong>Marulić</strong> je sto godina ranije napisao <strong>Juditu</strong> (1501.) u Splitu — prvi veliki ep na hrvatskom jeziku i najranije djelo europskog humanizma nastalo u Hrvatskoj. Hrvatska renesansa nije zakašnjela kopija; razvija se paralelno, s vlastitim temama: <b>kršćanska etika + turska prijetnja + dubrovačka sloboda</b>.<br><br>
-        <b>Za esej:</b> Judita nije na popisu 2026. ispitnih djela — ali kao kontekstualni argument uz Petrarcu ili Shakespearea nosi bonus bodove. Detaljno: <b>H12 · Marulić i hrvatska renesansa</b>.
+        <b>Za esej:</b> Judita nije na popisu 2027. ispitnih djela — ali kao kontekstualni argument uz Petrarcu ili Shakespearea nosi bonus bodove. Detaljno: <b>H12 · Marulić i hrvatska renesansa</b>.
       </div>
     </div>
 
@@ -618,14 +618,14 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
       <span class="pill p-br">~1601. godina</span>
       <span class="pill p-go">tragedija · 5 činova</span>
       <span class="pill p-r">blank verse</span>
-      <span class="pill p-t">obvezatno čitanje 2026</span>
+      <span class="pill p-t">obvezatno čitanje 2027</span>
       <span class="pill p-pa">Shakespeare</span>
     </div>
 
     <div class="box-int">
       <div class="box-int-lbl">💡 Zašto Hamlet zaslužuje poseban tab</div>
       <div class="box-int-txt">
-        <strong>Hamlet</strong> (oko 1600./1601.) je <strong>obvezatno čitanje po NCVVO ispitnom katalogu za 2026.</strong> Najpoznatija i najutjecajnija tragedija Williama Shakespearea, i vjerojatno najčešće analizirano djelo svjetske književnosti. Kroz sudbinu danskog kraljevića koji mora osvetiti ubijenoga oca, Shakespeare postavlja pitanja <em>osvete i moralne odgovornosti, smrti i besmrtnosti, razuma i strasti, ludila i pretvaranja</em>. Monolog „<b>Biti ili ne biti</b>” postao je sinonim za egzistencijalnu dilemu čovjeka uopće. Ovaj tab je tvoj kompletan vodič kroz sve što moraš znati za maturu.
+        <strong>Hamlet</strong> (oko 1600./1601.) je <strong>obvezatno čitanje po NCVVO ispitnom katalogu za 2027.</strong> Najpoznatija i najutjecajnija tragedija Williama Shakespearea, i vjerojatno najčešće analizirano djelo svjetske književnosti. Kroz sudbinu danskog kraljevića koji mora osvetiti ubijenoga oca, Shakespeare postavlja pitanja <em>osvete i moralne odgovornosti, smrti i besmrtnosti, razuma i strasti, ludila i pretvaranja</em>. Monolog „<b>Biti ili ne biti</b>” postao je sinonim za egzistencijalnu dilemu čovjeka uopće. Ovaj tab je tvoj kompletan vodič kroz sve što moraš znati za maturu.
       </div>
     </div>
 
@@ -851,7 +851,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
     <div class="box-int">
       <div class="box-int-lbl">💡 Kako se piše esej o Hamletu</div>
       <div class="box-int-txt">
-        <strong>Hamlet je obvezatno čitanje po NCVVO ispitnom katalogu 2026.</strong> Najčešće ispitno djelo za školski esej (30 bodova, 27%). Ovdje imaš <em>5 provjerenih teza</em> koje pokrivaju gotovo sve tipove zadataka, <em>model uvoda</em> koji možeš adaptirati, i <em>5 tipičnih grešaka</em> koje gube bodove. Esej mora imati <strong>minimum 440 riječi</strong>, trodijelnu strukturu (uvod-razrada-zaključak) i jasno razrađenu središnju tvrdnju.
+        <strong>Hamlet je jedno od šest djela za školski esej 2027. (30 bodova, 27%).</strong> Ovdje imaš <em>5 provjerenih teza</em> koje pokrivaju gotovo sve tipove zadataka, <em>model uvoda</em> koji možeš adaptirati, i <em>5 tipičnih grešaka</em> koje gube bodove. Esej mora imati <strong>minimum 440 riječi</strong>, trodijelnu strukturu (uvod-razrada-zaključak) i jasno razrađenu središnju tvrdnju.
       </div>
     </div>
 
@@ -1090,7 +1090,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
     <div class="box-int">
       <div class="box-int-lbl">💡 Kviz — testiraj znanje iz cijelog poglavlja</div>
       <div class="box-int-txt">
-        Format identičan maturi — zadaci višestrukog izbora s 4 odgovora. Pokriva sve dijelove: Hamlet (obvezatno čitanje 2026), renesansa kao epoha, humanizam, Shakespeare (Hamlet, R&J, Othello, soneti), Cervantes (Don Quijote), Petrarca i Boccaccio. Na kraju dobivaš ocjenu + pregled promašenih pitanja.
+        Format identičan maturi — zadaci višestrukog izbora s 4 odgovora. Pokriva sve dijelove: Hamlet (obvezatno čitanje 2027), renesansa kao epoha, humanizam, Shakespeare (Hamlet, R&J, Othello, soneti), Cervantes (Don Quijote), Petrarca i Boccaccio. Na kraju dobivaš ocjenu + pregled promašenih pitanja.
       </div>
     </div>
 
@@ -1783,7 +1783,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
       <div class="minirev-head"><div class="minirev-ttl">🧭 Mini-revizija — sve u 3 minute</div><div class="minirev-time">~3 min čitanja</div></div>
       <div class="minirev-body">
         <div class="minirev-grid">
-          <div class="minirev-card"><div class="minirev-card-lbl">📌 Djelo i korpus</div><div class="minirev-card-val"><b>Hamlet</b> (obvezatno 2026), Petrarkini soneti i renesansni modeli čovjeka i svijeta.</div></div>
+          <div class="minirev-card"><div class="minirev-card-lbl">📌 Djelo i korpus</div><div class="minirev-card-val"><b>Hamlet</b> (obvezatno 2027), Petrarkini soneti i renesansni modeli čovjeka i svijeta.</div></div>
           <div class="minirev-card"><div class="minirev-card-lbl">📌 Kontekst</div><div class="minirev-card-val"><b>Renesansa</b> vraća antiku, afirmira iskustvo i čovjeka kao mjeru razumijevanja stvarnosti.</div></div>
           <div class="minirev-card"><div class="minirev-card-lbl">📌 Likovi</div><div class="minirev-card-val"><b>Hamlet, Klaudije, Gertruda, Ofelija, Laert, Horacije</b> — mreža moći, savjesti i osvete.</div></div>
           <div class="minirev-card"><div class="minirev-card-lbl">📌 Središnji sukob</div><div class="minirev-card-val"><b>Dužnost osvete vs moralna savjest</b>; djelovanje i oklijevanje kao jezgra Hamletove tragedije.</div></div>
@@ -1829,7 +1829,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
       <div class="cp-final-ico">🎉</div>
       <div class="cp-final-title">H03 ZAVRŠENO!</div>
       <div class="cp-final-msg">
-        Savladao si europsku renesansu. <strong>Hamlet — obvezatno čitanje 2026 — u džepu.</strong> Spreman si za H04 — barok i klasicizam, razdoblje u kojem nastaju Calderón i njegov <em>Život je san</em> (ispitno djelo 2026) te Moliere, Racine i francuski klasicistički teatar s pravilima 3 jedinstava.
+        Savladao si europsku renesansu. <strong>Hamlet — obvezatno čitanje 2027 — u džepu.</strong> Spreman si za H04 — barok i klasicizam, razdoblje u kojem nastaju Calderón i njegov <em>Život je san</em> (obvezatno čitanje 2027) te Moliere, Racine i francuski klasicistički teatar s pravilima 3 jedinstava.
       </div>
       <div class="cp-actions">
         <button class="fcb primary">H04 · Barok i klasicizam ›</button>
@@ -1843,7 +1843,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
         <div class="upsell-ico wordmark">Discere</div>
         <div class="upsell-body">
           <div class="upsell-title">Simulator mature <span class="upsell-badge standard">STANDARD</span> <span class="upsell-badge" style="color:var(--t3);border-color:var(--bdm);background:transparent;font-size:8px">9,99 €/mj · uklj. u PRO</span></div>
-          <div class="upsell-desc"><strong>Završio si H03 — sada testiraj u stvarnim uvjetima.</strong> Hamlet je <em>obvezatno čitanje 2026</em>. Renesansa i Shakespeare pojavljuju se u školskom eseju, teoriji književnosti i čitanju književnog teksta. Riješi ih s timerom i automatskim ocjenjivanjem.</div>
+          <div class="upsell-desc"><strong>Završio si H03 — sada testiraj u stvarnim uvjetima.</strong> Hamlet je <em>obvezatno čitanje 2027</em>. Renesansa i Shakespeare pojavljuju se u školskom eseju, teoriji književnosti i čitanju književnog teksta. Riješi ih s timerom i automatskim ocjenjivanjem.</div>
         </div>
         <a href="/discere?subject=hrvatski&topic=hamlet&ctx=h03_checkpoint" class="upsell-cta" onclick="track('upsell_click',{ctx:'checkpoint_finale',target:'discere'},'conversion')">Isprobaj ›</a>
       </div>
@@ -1899,7 +1899,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
   <!-- == MODULE FOOTER (v3.6) == -->
   <footer class="mod-foot" role="contentinfo">
     <div class="foot-line"><b>Maturiraj.hr</b> · Hrvatski · H01 Temelji civilizacije i antika</div>
-    <div class="foot-line">Autorski sadržaj · Usklađeno s <a href="https://www.ncvvo.hr/ispitni-katalozi-za-drzavnu-maturu-2025-2026/" target="_blank" rel="noopener noreferrer" onclick="track('ext_link_click',{target:'ncvvo_footer'},'engagement')">NCVVO</a> ispitnim katalogom · Ažurirano <time datetime="2026-04-18">travanj 2026.</time></div>
+    <div class="foot-line">Autorski sadržaj · Usklađeno s <a href="https://www.ncvvo.hr/ispitni-katalozi-za-drzavnu-maturu-2026-2027/" target="_blank" rel="noopener noreferrer" onclick="track('ext_link_click',{target:'ncvvo_footer'},'engagement')">NCVVO</a> ispitnim katalogom · Ažurirano <time datetime="2026-12-26">prosinac 2026.</time></div>
     <div class="foot-line foot-feedback">
       <span class="foot-fb-q">Imaš prijedlog ili si uočio grešku?</span>
       <button type="button" class="foot-fb-btn" onclick="openFeedbackModal()">📝 Prijavi ›</button>
@@ -2087,9 +2087,9 @@ button:focus-visible,a:focus-visible,.tab:focus-visible,.cp-item:focus-visible,.
 .sb-item.sb-d.active{color:var(--gold);background:var(--dim-go);border-left-color:var(--gold);font-weight:600}
 .sb-item.sb-d.active .sb-dot{background:var(--gold);opacity:1}
 
-/* ★ marker za esejska djela 2026 */
-.sb-item[data-star="2026"]::after{
-  content:'★ 2026';
+/* ★ marker za esejska djela 2027 */
+.sb-item[data-star="2027"]::after{
+  content:'★ 2027';
   position:absolute;
   right:10px;top:50%;
   transform:translateY(-50%);
@@ -2105,7 +2105,7 @@ button:focus-visible,a:focus-visible,.tab:focus-visible,.cp-item:focus-visible,.
   line-height:1;
   pointer-events:none;
 }
-.sb-item[data-star="2026"]{padding-right:58px}
+.sb-item[data-star="2027"]{padding-right:58px}
 
 /* Mobile — sidebar je u drawer-u, padding treba biti veći za tap target */
 @media(max-width:900px){
@@ -2671,15 +2671,6 @@ const SCRIPTS_JS = `/* ===========================================
    Email capture · Back-to-top · Event tracking
    =========================================== */
 
-/* == SUPABASE CONFIG ==
-   ZAMIJENITI prije deploya u production:
-   1. SUPABASE_URL      › tvoj Supabase project URL
-   2. SUPABASE_ANON_KEY › anon public key iz Settings > API
-
-   Za lokalni test — ostavi placeholder, modal/track će raditi u offline modu.
-============================================= */
-var SUPABASE_URL = 'https://your-project.supabase.co';
-var SUPABASE_ANON_KEY = 'your-anon-key-here';
 
 var CURRENT_CHAPTER = {
   subject: 'hrvatski',
@@ -2689,10 +2680,10 @@ var CURRENT_CHAPTER = {
 
 /* == COUNTDOWN — sljedeći maturalni rok ==
    Konfigurabilno: promijeni datum ovdje za različite sezone.
-   Ljetni rok 2026: 8. lipnja 2026 (približno — NCVVO objavljuje točan datum)
+   Ljetni rok 2027.: test i sažetak 16. lipnja, esej 17. lipnja (izvor: NCVVO)
 ============================================= */
-var MATURA_NEXT = new Date('2026-06-08T08:00:00+02:00');
-var MATURA_LABEL = 'Ljetna matura 2026';
+var MATURA_NEXT = new Date((window.__MT_MATURA||{}).dan1||'2027-06-16T09:00:00+02:00');
+var MATURA_LABEL = 'Ljetna matura 2027';
 
 function daysToMatura(){
   var now = new Date();
@@ -2791,43 +2782,8 @@ function _initTracking(){
   }
 }
 
-function track(eventName, props, category){
-  if(!TRACK_SESSION_ID) _initTracking();
-  var payload = {
-    p_session_id: TRACK_SESSION_ID,
-    p_event_name: eventName,
-    p_event_category: category || 'general',
-    p_subject: CURRENT_CHAPTER.subject,
-    p_chapter_code: CURRENT_CHAPTER.code,
-    p_tab_index: (typeof props === 'object' && props && 'tab' in props) ? props.tab : null,
-    p_props: props || {},
-    p_anon_id: TRACK_ANON_ID,
-    p_url: window.location.href,
-    p_viewport_width: window.innerWidth,
-    p_viewport_height: window.innerHeight
-  };
-
-  // Offline mode: samo log u console kad nije deployano
-  if(SUPABASE_URL.indexOf('your-project') >= 0){
-    // Tiho — previše noisy u konzoli inače
-    // console.debug('[track]', eventName, props);
-    return;
-  }
-
-  // Fire-and-forget — ne blokiraj UI ako network padne
-  try{
-    fetch(SUPABASE_URL + '/rest/v1/rpc/track_event', {
-      method: 'POST',
-      headers: {
-        'apikey': SUPABASE_ANON_KEY,
-        'Authorization': 'Bearer ' + SUPABASE_ANON_KEY,
-        'Content-Type': 'application/json'
-      },
-      body: JSON.stringify(payload),
-      keepalive: true  // omogućuje slanje čak i ako user napusti stranicu
-    }).catch(function(){}); // tiho propasti
-  }catch(e){}
-}
+// Analitika nema odredište; pozivi ostaju radi postojećih handlera.
+function track(){}
 
 /* == SUPABASE SIGNUP == */
 
@@ -3040,7 +2996,7 @@ function diagFinish(){
     rec = 'Ne brini — zato si tu. Idi <b>tab po tab redom</b> (Teorija › Hamlet › Esej alat). Ne preskači. Završi s <b>Drillom i Kvizom</b> kao provjera.';
   } else {
     msg = '🎯 Početna točka — sve je pred tobom.';
-    rec = 'Hamlet je obvezatno čitanje 2026 — vrijedi se potruditi. Prati redoslijed tabova, ne žuri. <b>Cilj #1:</b> razumjeti Hamletovu dilemu i 5 centralnih sukoba (sekcija 02–04 u Hamlet tabu). Kad to imaš, sve ostalo dolazi prirodno.';
+    rec = 'Hamlet je obvezatno čitanje 2027 — vrijedi se potruditi. Prati redoslijed tabova, ne žuri. <b>Cilj #1:</b> razumjeti Hamletovu dilemu i 5 centralnih sukoba (sekcija 02–04 u Hamlet tabu). Kad to imaš, sve ostalo dolazi prirodno.';
   }
   if(msgEl) msgEl.textContent = msg;
   if(recEl) recEl.innerHTML = rec;
@@ -3112,89 +3068,7 @@ function closeFeedbackModal(){
 }
 
 function submitFeedback(ev){
-  ev.preventDefault();
-  var msgEl = document.getElementById('fb-message');
-  var emailEl = document.getElementById('fb-email');
-  var btn = document.getElementById('fb-submit');
-  var fbMsg = document.getElementById('fb-msg');
-  var typeEl = document.querySelector('input[name="fb-type"]:checked');
-
-  var message = (msgEl && msgEl.value || '').trim();
-  var email = (emailEl && emailEl.value || '').trim().toLowerCase();
-  var feedbackType = (typeEl && typeEl.value) || 'general';
-
-  // Validacija
-  if(message.length < 3){
-    if(fbMsg){fbMsg.className='modal-msg show error'; fbMsg.textContent='✗ Poruka mora imati barem 3 znaka.'}
-    return false;
-  }
-  if(message.length > 5000){
-    if(fbMsg){fbMsg.className='modal-msg show error'; fbMsg.textContent='✗ Poruka ne smije biti duža od 5000 znakova.'}
-    return false;
-  }
-  if(email && !/^[a-z0-9._%+-]+@[a-z0-9.-]+\\.[a-z]{2,}$/i.test(email)){
-    if(fbMsg){fbMsg.className='modal-msg show error'; fbMsg.textContent='✗ E-mail adresa nije valjana (ostavi prazno ako ne želiš odgovor).'}
-    return false;
-  }
-
-  btn.disabled = true;
-  btn.textContent = 'Šaljem...';
-  if(fbMsg){fbMsg.className='modal-msg'}
-
-  var payload = {
-    p_message: message,
-    p_feedback_type: feedbackType,
-    p_email: email || null,
-    p_subject: CURRENT_CHAPTER.subject,
-    p_chapter_code: CURRENT_CHAPTER.code,
-    p_tab_index: lsLoad('mt.hrv.h03.tab', 0),
-    p_url: window.location.href,
-    p_viewport_width: window.innerWidth,
-    p_viewport_height: window.innerHeight
-  };
-
-  // Offline / placeholder mode — simulate success
-  if(SUPABASE_URL.indexOf('your-project') >= 0){
-    setTimeout(function(){
-      if(fbMsg){fbMsg.className='modal-msg show success'; fbMsg.textContent='✓ Hvala! Poruka primljena. (Offline način — nije stvarno poslano)'}
-      var form = document.getElementById('fb-form');
-      if(form) form.style.display = 'none';
-      track('feedback_submit', {type: feedbackType, offline: true}, 'engagement');
-      soundOk();
-      setTimeout(closeFeedbackModal, 2400);
-    }, 600);
-    return false;
-  }
-
-  fetch(SUPABASE_URL + '/rest/v1/rpc/submit_feedback', {
-    method: 'POST',
-    headers: {
-      'apikey': SUPABASE_ANON_KEY,
-      'Authorization': 'Bearer ' + SUPABASE_ANON_KEY,
-      'Content-Type': 'application/json'
-    },
-    body: JSON.stringify(payload)
-  }).then(function(r){return r.json()}).then(function(res){
-    if(res && res.success){
-      if(fbMsg){fbMsg.className='modal-msg show success'; fbMsg.textContent='✓ '+(res.message || 'Hvala! Primili smo tvoju poruku.')}
-      var form = document.getElementById('fb-form');
-      if(form) form.style.display = 'none';
-      track('feedback_submit', {type: feedbackType, has_email: !!email}, 'engagement');
-      soundOk();
-      setTimeout(closeFeedbackModal, 2400);
-    } else {
-      if(fbMsg){fbMsg.className='modal-msg show error'; fbMsg.textContent='✗ '+((res && res.message) || 'Nešto je pošlo krivo. Pokušaj ponovo ili pošalji e-mail direktno.')}
-      btn.disabled = false;
-      btn.textContent = 'Pošalji ›';
-      soundNg();
-    }
-  }).catch(function(){
-    if(fbMsg){fbMsg.className='modal-msg show error'; fbMsg.textContent='✗ Greška u mreži. Pošalji e-mail na maturirajgreske@gmail.com'}
-    btn.disabled = false;
-    btn.textContent = 'Pošalji ›';
-  });
-
-  return false;
+  return window.__mtSubmitFeedback(ev);
 }
 
 /* == LOCKED SIDEBAR LINK › OPEN MODAL == */
@@ -4147,7 +4021,7 @@ function renderQuizIntro(){
     <div class="qz-start">
       <div class="qz-start-ico">🧠</div>
       <h3>20 pitanja · bez vremena</h3>
-      <p>Pitanja pokrivaju cijelo poglavlje: Hamlet (obvezatno čitanje 2026), renesansa, humanizam, Shakespeare, Cervantes, Petrarca i Boccaccio. Na kraju dobivaš ocjenu i objašnjenja.</p>
+      <p>Pitanja pokrivaju cijelo poglavlje: Hamlet (obvezatno čitanje 2027), renesansa, humanizam, Shakespeare, Cervantes, Petrarca i Boccaccio. Na kraju dobivaš ocjenu i objašnjenja.</p>
       <button class="fcb primary" onclick="qzStart()">Započni kviz ›</button>
     </div>
   \`;
@@ -4744,17 +4618,6 @@ document.addEventListener('DOMContentLoaded',function(){
   }
 
   /**
-   * Toggle tier (free › standard › pro › free)
-   * Koristi se u dev mode-u.
-   */
-  function toggleTier() {
-    const current = getTier();
-    const next = current === 'free' ? 'standard' : (current === 'standard' ? 'pro' : 'free');
-    setTier(next);
-    return next;
-  }
-
-  /**
    * Provjerava ima li korisnik feature.
    * @param {string} feature - npr 'ai_feedback', 'all_simulators'
    * @returns {boolean}
@@ -4969,9 +4832,6 @@ document.addEventListener('DOMContentLoaded',function(){
         
         <div class="mt-paywall-footer">
           <a href="/pretplata" class="mt-paywall-link">Vidi sve tier opcije ›</a>
-          <span class="mt-paywall-divider">·</span>
-          <button type="button" class="mt-paywall-link mt-paywall-link-btn" onclick="MT.Tier.toggleTierDevMode()">📌 Dev: Toggle tier (trenutno: \${getTier().toUpperCase()})
-          </button>
         </div>
       </div>
     \`;
@@ -4991,19 +4851,8 @@ document.addEventListener('DOMContentLoaded',function(){
     }
   }
 
-  function subscribe(tier) {
-    // TODO: Stripe Checkout integration
-    alert(\`Info: Pretplata u izradi.\\n\\nUskoro: Stripe Checkout za \${tier === 'pro' ? 'Pro 19,99€' : 'Standard 9,99€'}/mj\\n\\n(Mock: postavljen tier na \${tier.toUpperCase()})\`);
-    setTier(tier);
-    closePaywall();
-    location.reload();
-  }
-
-  function toggleTierDevMode() {
-    const next = toggleTier();
-    alert(\`Info: Dev mode — tier postavljen na: \${next.toUpperCase()}\`);
-    closePaywall();
-    location.reload();
+  function subscribe() {
+    window.location.href = '/pretplata';
   }
 
   // ================================================
@@ -5053,7 +4902,6 @@ document.addEventListener('DOMContentLoaded',function(){
     // Core
     getTier,
     setTier,
-    toggleTier,
     getTierConfig,
     
     // Features
@@ -5070,7 +4918,6 @@ document.addEventListener('DOMContentLoaded',function(){
     showPaywall,
     closePaywall,
     subscribe,
-    toggleTierDevMode,
     
     // UI
     injectSidebarBadge,

@@ -30,7 +30,7 @@ const poglavlje = {
           ['letzterer', 'drugi od dvaju spomenutih', 'Bus und Bahn: Letztere ist pünktlicher.'],
         ] } },
         { savjet: ['Sinonim kao trag', 'Ista se stvar često pojavljuje pod drugim imenom: *das Fahrrad* postaje *dieses Verkehrsmittel*. Nepoznatu riječ tada možeš odgonetnuti iz onoga na što upućuje.'] },
-        { primjer: { id: 'pr-zamjenice', pokriva: Z('10-001', '11-001', '11-004', '11-006'), q: 'Tekst: „Die Stadt hat einen Leihladen eröffnet. ___ Wer etwas braucht, gibt es nach einer Woche zurück.” Koja rečenica pristaje: a) „Dort kann man Werkzeuge und Zelte ausleihen.” ili b) „Er wurde deshalb teuer verkauft.”?', koraci: ['U rečenici a) „dort” traži mjesto, a ispred praznine stoji *ein Leihladen*.', 'U rečenici b) „er” bi gramatički mogao biti *Leihladen*, ali o prodaji nema ni riječi, a „deshalb” nema uzroka.', 'Rečenica iza praznine govori o vraćanju, što se nadovezuje na *ausleihen*.'], odgovor: 'Pristaje a): „Dort kann man Werkzeuge und Zelte ausleihen.”' } },
+        { primjer: { id: 'pr-zamjenice', pokriva: Z('10-001', '11-001', '11-004', '11-006'), q: 'Tekst: „Die Stadt hat einen Leihladen eröffnet. ___ Wer etwas mitnimmt, gibt es nach einer Woche zurück.” Koja rečenica pristaje: a) „Dort kann man Werkzeuge und Zelte ausleihen.” ili b) „Er wurde deshalb teuer verkauft.”?', koraci: ['U rečenici a) „dort” traži mjesto, a ispred praznine stoji *ein Leihladen*.', 'U rečenici b) „er” bi gramatički mogao biti *Leihladen*, ali o prodaji nema ni riječi, a „deshalb” nema uzroka.', 'Rečenica iza praznine govori o vraćanju, što se nadovezuje na *ausleihen*.'], odgovor: 'Pristaje a): „Dort kann man Werkzeuge und Zelte ausleihen.”' } },
         { provjera: P('„Mein Bruder hat eine Kamera und ein Stativ gekauft. ___ war leider schon kaputt.” Koji početak pokazuje da je pokvaren stativ?', ['Diese', 'Letzteres', 'Er', 'Dort'], 1, '„Letzteres” upućuje na drugu spomenutu stvar, a to je „das Stativ”.') },
       ],
     },
@@ -50,7 +50,7 @@ const poglavlje = {
         { greske: ['**nämlich** ne stoji na početku rečenice: *Er fehlt, er ist nämlich krank.*', '**trotzdem** nije isto što i **deshalb**: prvo ruši očekivanje, drugo ga potvrđuje.', '**denn** ne mijenja red riječi, a iza **deshalb** na prvom mjestu odmah slijedi glagol.'] },
         { p: 'Katkad veznika nema. Tada odnos zaključuješ sam: „Die Bibliothek war voll. Man stand bis auf die Straße.” Druga rečenica pokazuje koliko je bila puna, premda to ništa izričito ne kaže.' },
         { primjer: { id: 'pr-veze', pokriva: Z('10-004', '11-005', '11-006'), q: '„Viele Gäste hatten das neue Café gelobt. ___ Nach drei Monaten musste es schließen.” Koja rečenica ide u prazninu: a) „Trotzdem blieben die Tische meistens leer.” ili b) „Außerdem blieben die Tische meistens leer.”?', koraci: ['Pohvale stvaraju očekivanje da posao ide dobro.', 'Prazni stolovi ruše to očekivanje, pa treba suprotnost, a ne dopuna.', 'Zatvaranje iza praznine posljedica je praznih stolova i potvrđuje izbor.'], odgovor: 'Ide a): „Trotzdem blieben die Tische meistens leer.”' } },
-        { provjera: P('„Wir fahren nicht ans Meer. ___ wandern wir in den Bergen.” Koji konektor povezuje rečenice?', ['Folglich', 'Nämlich', 'Stattdessen', 'Zudem'], 2, 'Prvi je plan zanijekan, a drugi ga zamjenjuje, što izražava „stattdessen”.') },
+        { provjera: P('„Wir fahren nicht ans Meer. ___ wandern wir in den Bergen.” Koji konektor pokazuje da drugi plan zamjenjuje prvi?', ['Folglich', 'Nämlich', 'Stattdessen', 'Zudem'], 2, 'Prvi je plan zanijekan, a drugi ga zamjenjuje, što izražava „stattdessen”.') },
       ],
     },
     {
@@ -80,12 +80,12 @@ const poglavlje = {
       odlomci: [
         'Auf dem Flachdach einer ehemaligen Druckerei wachsen heute Tomaten, Salat und Kräuter. Eine Gruppe von Nachbarn hat dort vor drei Jahren rund achtzig Hochbeete aufgestellt. **[1]** Schwere Gartenerde hätte das alte Gebäude nämlich nicht getragen.',
         'Der Garten liefert mehr als Gemüse. An heißen Tagen bleiben die Räume unter dem Dach spürbar kühler als früher. **[2]** Sie verdunsten außerdem Wasser und kühlen so die Luft in ihrer Umgebung.',
-        'Ganz ohne Probleme läuft das Projekt allerdings nicht. Im Sommer trocknen die flachen Beete sehr schnell aus, und jemand muss täglich gießen. **[3]** Seitdem hängt im Treppenhaus ein Plan, in den sich jedes Mitglied für zwei Abende im Monat einträgt.',
+        'Ganz ohne Probleme läuft das Projekt allerdings nicht. Im Sommer trocknen die nur flach gefüllten Beete sehr schnell aus, und jemand muss täglich gießen. **[3]** Inzwischen hängt im Treppenhaus ein Plan, in den sich jedes Mitglied für zwei Abende im Monat einträgt.',
       ],
       pitanja: [
-        P('Welcher Satz gehört in Lücke 1 des Textes über den Dachgarten?', ['Dafür wählten sie eine besonders leichte Mischung als Erde.', 'Deshalb füllten sie die Kästen mit feuchtem Lehm vom Feld.', 'Trotzdem verkauften sie die Druckmaschinen an ein Museum.', 'Dort wurden früher vor allem Zeitungen und Plakate gedruckt.'], 0, 'Rečenica iza praznine s „nämlich” objašnjava zašto nije uzeta teška zemlja, pa prije mora stajati izbor lagane mješavine.'),
+        P('Welcher Satz gehört in Lücke 1 des Textes über den Dachgarten?', ['Dafür wählten sie eine besonders leichte Erdmischung.', 'Deshalb füllten sie die Kästen mit feuchtem Lehm vom Feld.', 'Trotzdem verkauften sie die Druckmaschinen an ein Museum.', 'Dort wurden früher vor allem Zeitungen und Plakate gedruckt.'], 0, 'Rečenica iza praznine s „nämlich” objašnjava zašto nije uzeta teška zemlja, pa prije mora stajati izbor lagane mješavine.'),
         P('Welcher Satz ergänzt Lücke 2 über die Wirkung der Pflanzen?', ['Er öffnet seine Türen aber erst am späten Nachmittag.', 'Deshalb müssen die Bewohner im Winter weniger gießen.', 'Die Pflanzen beschatten nämlich die dunkle Dachfläche.', 'Diese Maschinen erzeugten früher sehr viel Wärme.'], 2, 'Sljedeća rečenica počinje sa „Sie verdunsten außerdem”, pa „sie” mora biti „die Pflanzen”, a prva njihova zasluga je sjena.'),
-        P('Welcher Satz schließt die Lücke 3 im Absatz über das Gießen?', ['Darum hat der Regen die Gruppe von aller Arbeit befreit.', 'Anfangs blieb diese Aufgabe an wenigen Personen hängen.', 'Außerdem schmecken die Tomaten allen Kindern im Haus.', 'Letztere wurde schon vor Jahren vollständig abgerissen.'], 1, '„Diese Aufgabe” upućuje na svakodnevno zalijevanje, a „seitdem” i raspored pokazuju da je problem riješen podjelom posla.'),
+        P('Welcher Satz schließt die Lücke 3 im Absatz über das Gießen?', ['Darum hat der Regen die Gruppe von aller Arbeit befreit.', 'Anfangs blieb diese Aufgabe an wenigen Personen hängen.', 'Außerdem schmecken die Tomaten allen Kindern im Haus.', 'Letztere wurde schon vor Jahren vollständig abgerissen.'], 1, '„Diese Aufgabe” upućuje na svakodnevno zalijevanje, a „inzwischen” i raspored pokazuju da je problem riješen podjelom posla.'),
       ],
     },
     {
@@ -108,12 +108,12 @@ const poglavlje = {
       odlomci: [
         'Die Uhr stand seit dem Winter still. Jonas hatte sie auf das Regal gestellt, ganz nach hinten, wo er sie nicht sehen musste. **[1]** Doch an diesem Morgen nahm er sie herunter.',
         'Der Uhrmacher war ein schmaler Mann mit einer Lupe an der Stirn. Er öffnete das Gehäuse und schwieg lange. **[2]** Darin stand in winziger Schrift: „Für die Zeit, die du noch hast.“',
-        'Jonas schluckte. Draußen fuhr die Straßenbahn vorbei, als wäre nichts geschehen. **[3]** Er zog die Uhr selbst auf, langsam, so wie er es als Kind gesehen hatte.',
+        'Jonas schluckte. Draußen fuhr die Straßenbahn vorbei, als wäre nichts geschehen. **[3]** Jonas zog die Uhr selbst auf, langsam, so wie er es als Kind gesehen hatte.',
       ],
       pitanja: [
         P('Welcher Satz passt vor den Moment, in dem Jonas die Uhr herunternimmt?', ['Deshalb trug er sie jeden Tag stolz am Handgelenk.', 'Ihr Anblick erinnerte ihn zu sehr an den Großvater.', 'Außerdem hatte er sie gestern teuer verkauft.', 'Er wollte sie allen Besuchern sofort zeigen.'], 1, 'Sat je namjerno sklonjen s očiju. Rečenica to objašnjava, a „doch” zatim uvodi preokret.'),
         P('Welcher Satz steht zwischen dem Schweigen des Uhrmachers und der Inschrift?', ['Dann verließ er grußlos und für immer seine Werkstatt.', 'Trotzdem fuhr die Straßenbahn an diesem Tag nicht.', 'Schließlich drehte er den Deckel zu Jonas hin.', 'Damals lernte Jonas in der Schule das Rechnen.'], 2, '„Darin” traži predmet u kojem se može čitati natpis, a to je poklopac sata koji urar pokazuje.'),
-        P('Welcher Satz bereitet das Aufziehen der Uhr am Ende vor?', ['„Sie ist nicht kaputt“, sagte der Mann, „sie wartet nur.“', '„Die Bahn ist kaputt“, sagte der Mann, „gehen Sie zu Fuß.“', '„Werfen Sie alles weg“, rief der Mann, „es lohnt sich nicht.“', '„Ich behalte das Stück“, sagte der Mann und schloss ab.'], 0, 'Jonas potom sam navija sat, dakle urar je upravo rekao da nije pokvaren. Ostale tri mogućnosti to isključuju.'),
+        P('Welcher Satz bereitet das Aufziehen der Uhr am Ende vor?', ['„Sie ist nicht kaputt“, sagte der Mann, „sie wartet nur.“', '„Die Bahn ist kaputt“, sagte der Mann, „gehen Sie zu Fuß.“', '„Werfen Sie alles weg“, rief der Mann, „es lohnt sich nicht.“', '„Ich behalte das Stück“, sagte der Mann und schloss ab.'], 0, 'Jonas potom sam navija sat, dakle urar je upravo rekao da nije pokvaren. Ostale tri mogućnosti proturječe tekstu ili njegovu nastavku.'),
       ],
     },
   ],

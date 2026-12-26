@@ -35,7 +35,7 @@ const poglavlje = {
     { id: 'veze', naslov: 'Veznici i logičke veze', pokriva: [Z('10-004'), Z('11-005'), Z('11-006'), Z('11-007')], blokovi: [
       { p: 'Ako nedostaje veznik ili vezni prilog, odredi **odnos** među dijelovima (razlog, posljedica, suprotnost, uvjet, svrha), a zatim provjeri **mjesto glagola**. Glagol na kraju traži subjunkciju, a glagol odmah iza praznine prilog.' },
       { tablica: { naslov: 'Odnos i red riječi', zaglavlje: ['Odnos', 'glagol na kraju', 'glagol odmah iza', 'glagol iza subjekta'], redci: [
-        ['razlog', 'weil, da', 'nämlich rijetko na početku', 'denn'],
+        ['razlog', 'weil, da', '— (nämlich stoji iza glagola)', 'denn'],
         ['posljedica', 'sodass', 'deshalb, deswegen, daher', '—'],
         ['suprotnost', 'obwohl, während', 'trotzdem, dennoch', 'aber, doch'],
         ['uvjet i vrijeme', 'falls, wenn, sobald', 'dann', '—'],
@@ -54,7 +54,7 @@ const poglavlje = {
         ['sich beschäftigen mit + D', 'baviti se'],
         ['Einfluss haben auf + A', 'utjecati na'],
       ] } },
-      { greske: ['Doslovan prijevod: ovisiti *o* nije „abhängen über”, nego „abhängen **von**”.', 'Uz „Entscheidung” ne dolazi „machen”, nego „treffen”.', '„Teilnehmen **an**” traži dativ, a ne „in”.'] },
+      { greske: ['Doslovan prijevod: ovisiti *o* nije „abhängen über”, nego „abhängen **von**”.', 'Uz „Entscheidung” ne dolazi „machen”, nego „treffen”.', 'Uz „teilnehmen” stoji „**an**” s dativom, a ne „in”.'] },
       { primjer: { id: 'pr-kolokacije', pokriva: [Z('10-002'), Z('11-001'), Z('11-004')], q: 'Aus einem Fachbericht: „Die Temperatur im Raum hat großen Einfluss ___ die Konzentration.” Welche Präposition fehlt?', koraci: ['Nađi nositelja prijedloga: *Einfluss haben*.', 'Uz „Einfluss” stoji „auf” s akuzativom; „die Konzentration” je akuzativ.'], odgovor: 'auf' } },
       { provjera: P('„Beim Lernen in der Gruppe spielt das Vertrauen eine große ___.” Was passt?', ['Aufgabe', 'Rolle', 'Stelle', 'Seite'], 1, '„Eine Rolle spielen” je ustaljeni izraz, imati ulogu.') },
     ] },
@@ -84,25 +84,25 @@ const poglavlje = {
       P('Welche Schlussfolgerung lässt sich aus dem Text über Lernpausen ziehen?', ['Wer lange sitzt, merkt Müdigkeit immer sofort.', 'Entscheidend ist auch, was man in der Pause macht.', 'Videos sind die beste Erholung für den Kopf.', 'Vor Prüfungen sollte man auf Schlaf verzichten.'], 1, 'Tekst kaže da ne djeluje svaka pauza jednako i navodi videe kao lošiji primjer.'),
     ] },
     { id: 'c-tausch', naslov: 'Tauschen statt kaufen', jezik: 'de', podrijetlo: 'Autorski tekst (članak školskoga portala)', pokriva: SVI.filter(x => x !== Z('10-006') && x !== Z('10-002')), odlomci: [
-      'Seit dem Herbst gibt es an unserer Schule jeden ersten Freitag im Monat einen Tauschtisch. Wer ein Buch, ein Spiel oder einen Pullover nicht mehr braucht, legt die Sachen dort ab und darf sich etwas anderes (1) ___. Geld spielt dabei keine Rolle.',
+      'Seit dem Herbst gibt es an unserer Schule jeden ersten Freitag im Monat einen Tauschtisch. Wer Bücher, Spiele oder Pullover nicht mehr braucht, legt sie dort ab und darf sich etwas anderes (1) ___. Geld spielt dabei keine Rolle.',
       'Am Anfang waren viele skeptisch. „Wer will schon meine alten Sachen?“, fragte sich auch Nika aus der elften Klasse. Inzwischen ist sie eine der eifrigsten Helferinnen. „Ich war überrascht, (2) ___ schnell alles weg war“, erzählt sie.',
       'Natürlich löst ein Tisch im Schulflur nicht das Problem des Konsums. Er regt aber dazu an, vor dem nächsten Einkauf kurz (3) ___ überlegen. Die Gruppe plant nun, auch Eltern einzuladen, (4) ___ das Angebot größer wird.',
     ], pitanja: [
       P('Lücke (1) im Artikel über den Tauschtisch:', ['ausgeben', 'aussuchen', 'ausfüllen', 'ausschalten'], 1, '„Sich etwas aussuchen” znači odabrati za sebe.'),
-      P('Lücke (2) im Artikel über den Tauschtisch:', ['was', 'dass', 'wie', 'ob'], 2, 'Uz pridjev „schnell” stoji „wie”: koliko brzo.'),
+      P('Lücke (2) im Artikel über den Tauschtisch:', ['was', 'so', 'wie', 'ob'], 2, 'Uz pridjev „schnell” stoji „wie”: koliko brzo.'),
       P('Lücke (3) im Artikel über den Tauschtisch:', ['zu', 'um', 'für', 'am'], 0, '„Dazu anregen” dopunjava se infinitivom sa „zu”: zu überlegen.'),
-      P('Lücke (4) im Artikel über den Tauschtisch:', ['obwohl', 'nachdem', 'während', 'damit'], 3, 'Roditelji se pozivaju sa svrhom da ponuda bude veća.'),
+      P('Lücke (4) im Artikel über den Tauschtisch:', ['obwohl', 'nachdem', 'deshalb', 'damit'], 3, 'Roditelji se pozivaju sa svrhom da ponuda bude veća.'),
       P('Wie bewertet die Autorin oder der Autor den Tauschtisch?', ['als völlig nutzlos für die Schule', 'als kleinen, aber sinnvollen Schritt', 'als Lösung aller Konsumprobleme', 'als Idee, die nur Eltern nützt'], 1, 'Tekst priznaje da problem nije riješen, ali ističe da stol potiče na razmišljanje.'),
     ] },
     { id: 'c-koffer', naslov: 'Der Koffer auf dem Dachboden', jezik: 'de', podrijetlo: 'Autorska kratka priča', pokriva: SVI.filter(x => x !== Z('10-002') && x !== Z('10-005')), odlomci: [
-      'Als Jonas den Koffer auf dem Dachboden fand, war er ganz mit Staub bedeckt. Er (1) ___ ihn vorsichtig. Darin lagen Briefe, ein Kompass und ein Foto von einem jungen Mann, (2) ___ er nicht kannte.',
+      'Als Jonas den Koffer auf dem Dachboden fand, war dieser ganz mit Staub bedeckt. Er (1) ___ ihn vorsichtig. Darin lagen Briefe, ein Kompass und ein Foto von einem jungen Mann, (2) ___ er nicht kannte.',
       'Beim Abendessen legte er das Foto wortlos auf den Tisch. Seine Großmutter sah lange darauf. Dann stellte sie ihre Tasse so langsam ab, (3) ___ könnte sie zerbrechen. „Das war mein Bruder“, sagte sie schließlich. „Er wollte nur für einen Sommer fort.“',
       'Mehr erzählte sie an diesem Abend nicht. Doch als Jonas später das Licht ausmachte, hörte er, wie oben auf dem Dachboden leise die Dielen knarrten.',
     ], pitanja: [
       P('Lücke (1) in der Koffer-Geschichte:', ['öffnet', 'öffnete', 'geöffnet', 'öffnen'], 1, 'Priča teče u preteritu (fand, war, lagen), a subjekt je „er”.'),
       P('Lücke (2) in der Koffer-Geschichte:', ['der', 'dem', 'den', 'dessen'], 2, 'Odnosi se na „einem jungen Mann”, a u odnosnoj je rečenici izravni objekt glagola „kennen”.'),
       P('Lücke (3) in der Koffer-Geschichte:', ['als', 'wie', 'ob', 'dass'], 0, '„So …, als könnte sie zerbrechen” je nestvarna poredba s glagolom odmah iza „als”.'),
-      P('Was lässt die Reaktion der Großmutter vermuten?', ['Sie hat das Foto noch nie gesehen.', 'Sie ist über das Abendessen verärgert.', 'Sie freut sich auf den Besuch des Bruders.', 'Die Erinnerung an den Bruder ist schmerzlich.'], 3, 'Dugo gledanje, spora kretnja i rečenica da je otišao „samo na jedno ljeto” upućuju na bolan gubitak.'),
+      P('Was lässt die Reaktion der Großmutter vermuten?', ['Sie erkennt den Mann auf dem Foto nicht.', 'Sie ist über das Abendessen verärgert.', 'Sie freut sich auf den Besuch des Bruders.', 'Die Erinnerung an den Bruder ist schmerzlich.'], 3, 'Dugo gledanje, spora kretnja i rečenica da je otišao „samo na jedno ljeto” upućuju na bolan gubitak.'),
     ] },
   ],
   slusanje: [],

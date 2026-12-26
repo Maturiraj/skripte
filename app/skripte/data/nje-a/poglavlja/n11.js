@@ -15,7 +15,7 @@ const poglavlje = {
   dijagnostika: [
     P('Welcher Satz drückt eine Meinung aus und keine Tatsache?', ['Die Bibliothek öffnet um neun Uhr.', 'Die Bibliothek sollte länger öffnen.', 'Die Bibliothek hat drei Stockwerke.', 'Die Bibliothek wurde neu gestrichen.'], 1, 'Riječ „sollte” izražava ono što autor smatra poželjnim. Ostale se rečenice mogu jednostavno provjeriti.', { lekcija: 'l-glavna' }),
     P('Womit kündigt ein Autor meistens ein Gegenargument an?', ['außerdem', 'deshalb', 'zwar … aber', 'zum Beispiel'], 2, '„Zwar … aber” najprije priznaje drugu stranu, a zatim joj suprotstavlja autorov stav.', { lekcija: 'l-argumenti' }),
-    P('„Na toll, schon wieder Stau.“ Wie ist das gemeint?', ['als echtes Lob', 'als neutrale Meldung', 'als höfliche Bitte', 'als ironische Klage'], 3, '„Na toll” uz neugodnu vijest znači suprotno od pohvale: govornik se ironično žali.', { lekcija: 'l-implicitno' }),
+    P('„Herrlich, mein Zug hat schon wieder Verspätung.“ Wie ist das gemeint?', ['als echtes Lob', 'als neutrale Meldung', 'als höfliche Bitte', 'als ironische Klage'], 3, '„Herrlich” uz neugodnu vijest znači suprotno od pohvale: govornik se ironično žali.', { lekcija: 'l-implicitno' }),
     P('Wo steht in einem Kommentar oft die Position des Autors?', ['am Anfang oder am Ende', 'nur in den Zahlen', 'nur in den Zitaten anderer', 'ausschließlich im Bildtext'], 0, 'Komentar obično najavljuje stav u uvodu ili ga sažima u zaključku.', { lekcija: 'l-glavna' }),
     P('Was bedeutet „Die Studie ist mit Vorsicht zu genießen“?', ['Die Studie ist sehr unterhaltsam.', 'Man sollte ihr nicht blind vertrauen.', 'Man darf sie nicht weitergeben.', 'Sie handelt von gesundem Essen.'], 1, 'Izraz „mit Vorsicht zu genießen” znači da nešto treba uzeti s oprezom. Nema veze s jelom.', { lekcija: 'l-implicitno' }),
   ],
@@ -67,7 +67,7 @@ const poglavlje = {
         ] } },
         { p: 'Nepoznatu riječ pogodi po **sastavnicama** (die Spar + maßnahme), po **suprotnosti** u rečenici i po onome što o temi već znaš. Zatim provjeri uklapa li se pretpostavka u cijelu rečenicu.' },
         { savjet: ['Književni tekst', 'Osjećaji se rijetko imenuju. Promatraj **što lik radi i prešućuje**: tko tri puta gleda na sat, nestrpljiv je iako to ne kaže.'] },
-        { primjer: { id: 'pr-implicitno', pokriva: L3, q: 'Was erfährt man indirekt? „Opa stellte zwei Tassen auf den Tisch. Dann hielt er kurz inne und räumte eine wieder weg.“', koraci: ['**innehalten** znači zastati; to potvrđuje i sljedeća radnja.', 'Najprije priprema dvije šalice, dakle navikao je da je netko s njim.', 'Vraća jednu: sjetio se da te osobe više nema uz njega.'], odgovor: 'Opa ist jetzt allein und vermisst jemanden, mit dem er früher getrunken hat.' } },
+        { primjer: { id: 'pr-implicitno', pokriva: L3, q: 'Was erfährt man indirekt? „Vor dem Vorstellungsgespräch richtete Emir zum vierten Mal seine Krawatte. ‚Ich bin ganz ruhig‘, sagte er und ließ den Schlüssel fallen.“', koraci: ['Emir tvrdi da je miran: *Ich bin ganz ruhig*.', 'Radnje govore suprotno: četvrti put namješta kravatu i ispušta ključ.', 'Kad se riječi i postupci razilaze, vjeruj postupcima.'], odgovor: 'Emir ist vor dem Gespräch nervös, will es aber nicht zugeben.' } },
         { provjera: P('„Die neue Kantine ist natürlich ein Traum, wenn man gern eine halbe Stunde ansteht.“ Was meint die Schreiberin?', ['Sie ärgert sich über die Wartezeit.', 'Sie lobt die Kantine ohne Vorbehalt.', 'Sie steht wirklich gern in Schlangen.', 'Sie kennt die neue Kantine noch nicht.'], 0, 'Pohvala „ein Traum” uz neugodan uvjet ironična je: smeta joj dugo čekanje.') },
       ],
     },
@@ -93,7 +93,7 @@ const poglavlje = {
       id: 'c-pausen', naslov: 'Lernen mit Pausen', jezik: 'de', podrijetlo: 'Autorski tekst (izmišljeni popularnoznanstveni članak)', pokriva: z('10-001', '10-002', '11-001', '11-004', '11-007'),
       odlomci: [
         'Wer kennt das nicht: Am Abend vor der Prüfung wird stundenlang gebüffelt, und eine Woche später ist fast alles wieder weg. Die Lernforschung bietet dafür eine Erklärung und zugleich einen Ausweg, das sogenannte verteilte Lernen. Dabei wird derselbe Stoff nicht an einem Stück, sondern in mehreren kurzen Einheiten mit Abständen wiederholt.',
-        'Eine erfundene, aber typische Versuchsanordnung zeigt das Prinzip. Zwei Gruppen lernen vierzig Vokabeln. Die erste übt zwei Stunden ohne Unterbrechung, die zweite viermal eine halbe Stunde an verschiedenen Tagen. Direkt danach schneiden beide ähnlich ab. Nach zwei Wochen jedoch erinnert sich die zweite Gruppe an deutlich mehr Wörter.',
+        'Ein ausgedachter Versuch zeigt das Prinzip. Zwei Gruppen lernen vierzig Vokabeln. Die erste übt zwei Stunden ohne Unterbrechung, die zweite viermal eine halbe Stunde an verschiedenen Tagen. Direkt danach schneiden beide ähnlich ab. Nach zwei Wochen jedoch erinnert sich die zweite Gruppe an deutlich mehr Wörter.',
         'Offenbar muss das Gehirn beim erneuten Abrufen arbeiten, und gerade diese Mühe festigt das Gelernte. Ein Wundermittel ist die Methode allerdings nicht. Sie verlangt Planung, und wer den Stoff nicht verstanden hat, dem helfen auch viele Wiederholungen wenig. Außerdem fühlt sich das Lernen mit Abständen zunächst anstrengender an, weshalb manche zu früh aufgeben.',
         'Für den Schulalltag heißt das: Lieber früh anfangen und den Stoff auf mehrere Tage verteilen. Schon zehn Minuten am Ende eines Nachmittags können reichen, um die Begriffe der letzten Woche zu wiederholen. Hilfreich ist es dabei, sich selbst abzufragen, statt die Seiten nur noch einmal zu lesen.',
       ],
@@ -142,7 +142,7 @@ const poglavlje = {
   vjezbe: [
     { id: 'v-signali', vrsta: 'razvrstaj', naslov: 'Za, protiv ili ograda', pokriva: z('10-001', '11-002', '11-003', '11-006'), q: 'Ordne die Sätze über den neuen Schulgarten nach der Haltung.', skupine: ['dafür', 'dagegen', 'abwägend'], stavke: [
       ['Der Garten lohnt sich auf jeden Fall.', 0, '„Lohnt sich auf jeden Fall” jasna je podrška.'],
-      ['Von diesem Beet-Projekt halte ich gar nichts.', 1, '„Gar nichts von etwas halten” znači odbijati.'],
+      ['Von diesem Gartenprojekt halte ich gar nichts.', 1, '„Gar nichts von etwas halten” znači odbijati.'],
       ['Schön wäre er, aber wer gießt im Sommer?', 2, 'Priznaje vrijednost i otvara prigovor.'],
       ['Ich kann die Idee nur unterstützen.', 0, '„Unterstützen” znači podržavati.'],
       ['Das Geld wäre anderswo viel besser angelegt.', 1, 'Trošak za vrt smatra pogrešnim.'],
@@ -163,12 +163,12 @@ const poglavlje = {
     ], exp: 'Pitanje otvara temu, slijedi stav, zatim argument, priznati prigovor (zwar), njegovo pobijanje (doch) i zaključak (deshalb).' },
     { id: 'v-ton', vrsta: 'razvrstaj', naslov: 'Ton čitateljskih komentara', pokriva: z('10-004', '10-005', '11-005'), q: 'Ordne die Online-Kommentare zum neuen Busfahrplan nach ihrem Ton.', skupine: ['zufrieden', 'ironisch', 'sachlich'], stavke: [
       ['Endlich komme ich ohne Hetze zum Training!', 0, '„Endlich” i „ohne Hetze” pokazuju olakšanje.'],
-      ['Großartig, jetzt fährt der Bus genau nach Schulbeginn.', 1, 'Pohvala za očito loše rješenje ironična je.'],
+      ['Großartig, jetzt kommt der Bus genau fünf Minuten nach Schulbeginn an.', 1, 'Pohvala za očito loše rješenje ironična je.'],
       ['Ab Montag verkehrt die Linie 4 alle 20 Minuten.', 2, 'Samo podatak, bez vrednovanja.'],
       ['Wer braucht schon einen Bus am Abend? Wir laufen doch so gern.', 1, 'Retoričko pitanje i tobožnji užitak izražavaju kritiku.'],
     ] },
     { id: 'v-wort', vrsta: 'razvrstaj', naslov: 'Značenje iz konteksta', pokriva: z('11-001', '11-005', '10-002'), q: 'Erschließe das fett gedruckte Wort: Ist es positiv, negativ oder neutral gemeint?', skupine: ['positiv', 'negativ', 'neutral'], stavke: [
-      ['Die Ergebnisse sind **wegweisend**: Andere Labore wollen ihnen folgen.', 0, 'Drugi ih žele slijediti, dakle pokazuju dobar put.'],
+      ['Die Ergebnisse sind **wegweisend**: Andere Labore wollen darauf aufbauen.', 0, 'Drugi žele graditi na njima, dakle pokazuju dobar put.'],
       ['Die Methode ist **fragwürdig**, weil nur drei Personen getestet wurden.', 1, 'Premalen uzorak razlog je za sumnju.'],
       ['Die Studie **umfasst** vier Klassen aus zwei Schulen.', 2, 'Riječ samo navodi opseg.'],
       ['Der **Fehlschlag** kostete das Team ein ganzes Jahr.', 1, 'Izgubljena godina pokazuje neuspjeh.'],
@@ -180,7 +180,7 @@ const poglavlje = {
   kviz: [
     P('Welcher Ausdruck leitet eine eigene Meinung ein?', ['meines Erachtens', 'laut Fahrplan', 'wie bereits gemessen', 'dem Kalender nach'], 0, '„Meines Erachtens” znači po mojem sudu.', { pokriva: z('11-003') }),
     P('„Er befürwortet den Plan.“ Er ist also …', ['unsicher', 'dafür', 'dagegen', 'gleichgültig'], 1, '„Befürworten” znači zagovarati, biti za.', { pokriva: z('11-002') }),
-    P('Das Konzert fiel aus, ___ die Sängerin krank war.', ['obwohl', 'sodass', 'weil', 'während'], 2, 'Bolest je uzrok otkazivanja, pa dolazi „weil”.', { pokriva: z('11-006') }),
+    P('Das Konzert fiel aus, ___ die Sängerin krank war.', ['obwohl', 'sodass', 'weil', 'damit'], 2, 'Bolest je uzrok otkazivanja, pa dolazi „weil”.', { pokriva: z('11-006') }),
     P('„Ich habe nachgezählt: Es waren zwölf.“ Um was für eine Aussage handelt es sich?', ['eine Vermutung', 'eine Empfehlung', 'ein Werturteil', 'eine Tatsachenangabe'], 3, 'Prebrojeni se broj može provjeriti; to nije ocjena ni savjet.', { pokriva: z('10-001', '11-004') }),
     P('Welche Quelle stützt die Behauptung über Schlaf am besten?', ['eine Studie mit genannter Methode', 'ein Werbespruch eines Bettenhändlers', 'der Traum eines unbekannten Users', 'ein Gerücht aus dem Gruppenchat'], 0, 'Navedena metoda omogućuje provjeru; ostali izvori nemaju dokaz ili imaju interes.', { pokriva: z('10-003', '10-005') }),
     P('Ein Fachartikel schreibt: „Dies dürfte die Ursache sein.“ Der Autor ist …', ['völlig sicher', 'eher vorsichtig', 'klar dagegen', 'deutlich verärgert'], 1, '„Dürfte” izražava vjerojatnost, ne sigurnost.', { pokriva: z('10-002', '10-004') }),
@@ -188,7 +188,7 @@ const poglavlje = {
     P('„Sie sah auf die Uhr, zum dritten Mal.“ Was lässt sich daraus schließen?', ['Sie ist sehr müde.', 'Sie mag ihre Uhr.', 'Sie hat viel Zeit.', 'Sie wird ungeduldig.'], 3, 'Ponovljeno gledanje na sat odaje nestrpljenje.', { pokriva: z('10-006', '11-005') }),
     P('„Der Lärm war unerträglich, geradezu ohrenbetäubend.“ „Ohrenbetäubend“ bedeutet …', ['extrem laut', 'angenehm leise', 'kaum hörbar', 'sehr musikalisch'], 0, 'Sastavnice (Ohr, betäuben) i „unerträglich” upućuju na zaglušujuću buku.', { pokriva: z('11-001') }),
     P('Was leistet „dennoch“ in einem Argumentationstext?', ['Es nennt eine Ursache.', 'Es setzt etwas entgegen.', 'Es führt ein Beispiel an.', 'Es zählt Punkte auf.'], 1, '„Dennoch” znači unatoč tome i uvodi suprotnost prema prethodnom.', { pokriva: z('11-006') }),
-    P('„Wer will schon stundenlang warten?“ Die Frage bedeutet:', ['Bitte melde dich, wer warten will.', 'Ich suche jemanden mit Geduld.', 'Niemand wartet gern so lange.', 'Das Warten dauert nur kurz.'], 2, 'Retoričko pitanje zapravo tvrdi da to nitko ne želi.', { pokriva: z('10-004', '11-005') }),
+    P('„Wer will schon stundenlang warten?“ Die Frage bedeutet:', ['Wer warten will, soll sich melden.', 'Ich suche jemanden mit Geduld.', 'Niemand wartet gern so lange.', 'Das Warten dauert nur kurz.'], 2, 'Retoričko pitanje zapravo tvrdi da to nitko ne želi.', { pokriva: z('10-004', '11-005') }),
     P('Welcher Satz räumt zuerst etwas ein und widerspricht dann?', ['Ich bin dafür, weil es hilft.', 'Es hilft, deshalb bin ich dafür.', 'Falls es hilft, bin ich dafür.', 'Es mag helfen, trotzdem bin ich dagegen.'], 3, '„Es mag helfen” dopušta, a „trotzdem” suprotstavlja stav.', { pokriva: z('10-001', '11-003') }),
   ],
 

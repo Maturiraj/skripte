@@ -1,3 +1,5 @@
+import { razineZaPopis } from './wiewers/lekcija/poglavlje'
+import { PREDMET as M_PIG } from './data/pig/meta'
 import { HRV_POGAVLJA_META } from './data/hrv-components/index'
 import { CHAPTER_LIST } from './data/hrv-components/chapters'
 import { SOC_POGLAVLJA_META } from './data/sociologija/index'
@@ -411,18 +413,7 @@ export const SKRIPTE = [
     name: "Politika i gospodarstvo",
     sym: "🏛",
     color: "#fda4af",
-    razine: [
-      {
-        id: "V",
-        label: "Jedinstvenoj razini",
-        poglavlja: [
-          { naziv: "Politički sustavi", teme: ["Demokracija", "Parlamentarizam", "Predsjednički sustav", "Autoritarizam"] },
-          { naziv: "Institucije RH i EU", teme: ["Sabor i Vlada", "EU institucije", "Lokalna samouprava"] },
-          { naziv: "Osnove ekonomije", teme: ["Tržišni mehanizmi", "Inflacija", "BDP", "Fiskalna politika"] },
-          { naziv: "Međunarodni odnosi", teme: ["UN", "NATO", "Globalizacija", "Geopolitika"] },
-        ],
-      },
-    ],
+    razine: razineZaPopis(M_PIG),
   },
 
   {

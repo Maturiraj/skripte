@@ -50,7 +50,7 @@ const gradaAtoma = {
   ],
 
   maturaPattern:
-    'Na maturi se pojavljuje kao uvod u gotovo svaki tematski blok. Tipični zadaci: popunjavanje tablice čestica za zadani atom/ion, prepoznavanje elementa iz Z, ili izračun broja čestica. Dolazi u obliku kratkih zadataka u prvom dijelu ispita. Uvijek je baza za teže teme (izotopi, elektronska konfiguracija, veze).',
+    'Tipični zadaci: popunjavanje tablice čestica za zadani atom/ion, prepoznavanje elementa iz Z, ili izračun broja čestica. Dolazi u obliku kratkih zadataka u prvom dijelu ispita. Uvijek je baza za teže teme (izotopi, elektronska konfiguracija, veze).',
 
   taskPatterns: [
     {
@@ -728,7 +728,7 @@ const kemijskeVeze = {
   ],
 
   maturaPattern:
-    'Na maturi najčešće: (1) Odredi vrstu veze između zadanih elemenata (koristeći ΔEN ili položaj u PS), (2) Nacrtaj Lewisovu strukturu molekule (H₂O, CO₂, NH₃, N₂...), (3) Razloži zašto su svojstva tvari takva kakva jesu (visoko vrelište vode → vodikova veza), (4) Usporedi energije i duljine veza (trostruka veza: kraća i jača od dvostruke).',
+    'Uvježbaj: (1) Odredi vrstu veze između zadanih elemenata (koristeći ΔEN ili položaj u PS), (2) Nacrtaj Lewisovu strukturu molekule (H₂O, CO₂, NH₃, N₂...), (3) Razloži zašto su svojstva tvari takva kakva jesu (visoko vrelište vode → vodikova veza), (4) Usporedi energije i duljine veza (trostruka veza: kraća i jača od dvostruke).',
 
   taskPatterns: [
     {

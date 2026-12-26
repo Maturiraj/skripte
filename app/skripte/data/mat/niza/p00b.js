@@ -1100,7 +1100,7 @@ a{color:inherit;text-decoration:none}
     <div class="pg-disc-ico">🎯</div>
     <div style="flex:1;min-width:0">
       <div class="pg-disc-ttl">Discere Simulator <span class="pg-disc-badge">STANDARD</span></div>
-      <div class="pg-disc-sub">Provjeri se u pravim ispit uvjetima. Tajmer, bodovi, feedback. 70+ stvarnih MAT B ispita.</div>
+      <div class="pg-disc-sub">Odaberi dostupan ispit i vježbaj uz mjerenje vremena.</div>
     </div>
   </div>
   <div class="pg-disc-split">
@@ -1117,7 +1117,7 @@ a{color:inherit;text-decoration:none}
     </div>
   </div>
   <div class="pg-disc-stats">
-    <div class="pg-disc-stat"><span class="pg-disc-stat-n">70+</span><span class="pg-disc-stat-l">ispita MAT A+B</span></div>
+    <div class="pg-disc-stat"><span class="pg-disc-stat-n">A i B</span><span class="pg-disc-stat-l">razine ispita</span></div>
     <div class="pg-disc-stat"><span class="pg-disc-stat-n">100%</span><span class="pg-disc-stat-l">feedback</span></div>
     <div class="pg-disc-stat"><span class="pg-disc-stat-n">9,99€</span><span class="pg-disc-stat-l">/mjesec</span></div>
   </div>

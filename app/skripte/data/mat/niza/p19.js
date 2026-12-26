@@ -1835,7 +1835,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
     <li><strong>1 dan prije:</strong> Lagani pregled formula. Spavanje do 22h. Ništa novo.</li>
     <li><strong>Jutro D-dana:</strong> Doručak + 15 min šetnje + brzi pregled. Stigni 20 min ranije.</li>
     <li><strong>Ispit (${trajanje} min bez stanke):</strong> 0–5 pregled → 5–135 rješavanje → 135–${trajanje} završna provjera</li>
-    <li><strong>Nakon ispita:</strong> Rezultati za ~4 tjedna na NCVVO-u. Prigovor u roku 3 dana.</li>
+    <li><strong>Nakon ispita:</strong> Datum rezultata i rok za prigovor provjeri u službenom kalendaru za svoj ispitni rok.</li>
   </ul>
 </div>
 
@@ -1878,7 +1878,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
     </div>
   </div>
   <div class="pg-disc-stats">
-    <div class="pg-disc-stat"><span class="pg-disc-stat-n">70+</span><span class="pg-disc-stat-l">ispita MAT A+B</span></div>
+    <div class="pg-disc-stat"><span class="pg-disc-stat-n">A i B</span><span class="pg-disc-stat-l">razine ispita</span></div>
     <div class="pg-disc-stat"><span class="pg-disc-stat-n">100%</span><span class="pg-disc-stat-l">feedback</span></div>
     <div class="pg-disc-stat"><span class="pg-disc-stat-n">9,99€</span><span class="pg-disc-stat-l">/mjesec</span></div>
   </div>
@@ -2292,7 +2292,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
     </div>
   </div>
   <div class="pg-disc-stats">
-    <div class="pg-disc-stat"><span class="pg-disc-stat-n">70+</span><span class="pg-disc-stat-l">ispita MAT A+B</span></div>
+    <div class="pg-disc-stat"><span class="pg-disc-stat-n">A i B</span><span class="pg-disc-stat-l">razine ispita</span></div>
     <div class="pg-disc-stat"><span class="pg-disc-stat-n">100%</span><span class="pg-disc-stat-l">feedback</span></div>
     <div class="pg-disc-stat"><span class="pg-disc-stat-n">9,99€</span><span class="pg-disc-stat-l">/mjesec</span></div>
   </div>
@@ -2438,7 +2438,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
     </div>
   </div>
   <div class="pg-disc-stats">
-    <div class="pg-disc-stat"><span class="pg-disc-stat-n">70+</span><span class="pg-disc-stat-l">ispita MAT A+B</span></div>
+    <div class="pg-disc-stat"><span class="pg-disc-stat-n">A i B</span><span class="pg-disc-stat-l">razine ispita</span></div>
     <div class="pg-disc-stat"><span class="pg-disc-stat-n">100%</span><span class="pg-disc-stat-l">feedback</span></div>
     <div class="pg-disc-stat"><span class="pg-disc-stat-n">9,99€</span><span class="pg-disc-stat-l">/mjesec</span></div>
   </div>

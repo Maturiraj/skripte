@@ -720,7 +720,7 @@ const _bodyHTML = `<div class="shell">
   <div class="sb-lbl">// Kalkulus</div>
   <button class="sb-item" onclick="navigateChapter('p16')" style="background:transparent;border:none;cursor:pointer;text-align:left;width:100%"><span class="sb-dot"></span>16 · Granice</button>
   <button class="sb-item" onclick="navigateChapter('p17')" style="background:transparent;border:none;cursor:pointer;text-align:left;width:100%"><span class="sb-dot"></span>17 · Derivacije</button>
-  <button class="sb-item" onclick="navigateChapter('p18')" style="background:transparent;border:none;cursor:pointer;text-align:left;width:100%"><span class="sb-dot"></span>18 · Integrali</button>
+  <button class="sb-item" onclick="navigateChapter('p18')" style="background:transparent;border:none;cursor:pointer;text-align:left;width:100%"><span class="sb-dot"></span>18 · Integrali (dodatno)</button>
   <button class="sb-item active" style="background:transparent;border:none;cursor:default;text-align:left;width:100%"><span class="sb-dot"></span>19 · Složeni maturalni zadaci</button>
   <button class="sb-item" onclick="navigateChapter('p20')" style="background:transparent;border:none;cursor:pointer;text-align:left;width:100%"><span class="sb-dot"></span>20 · Završna sistematizacija</button>
   <div class="sb-lbl">// Bonus</div>
@@ -771,7 +771,7 @@ const _bodyHTML = `<div class="shell">
     <div class="cr"><div class="ck v">Provjera</div><div class="cv">Na kraju vrati rezultat u tekst zadatka: je li duljina pozitivna, je li ekstrem na traženom intervalu?</div></div>
     <div class="cr"><div class="ck r">Zamka</div><div class="cv">Dobiti broj nije dosta — moraš provjeriti je li to odgovor koji je zadatak tražio.</div></div>
   </div>
-  <div class="nav-row"><button onclick="navigateChapter('p18')" class="nb">← P18 · Integrali</button><span class="nb primary" onclick="sw(1)">Uči detaljno →</span></div>
+  <div class="nav-row"><button onclick="navigateChapter('p18')" class="nb">← P18 · Integrali (dodatno)</button><span class="nb primary" onclick="sw(1)">Uči detaljno →</span></div>
 </div>
 <!-- ═══ L1 ═══ -->
 <div class="layer" id="l1">
@@ -990,30 +990,30 @@ const _bodyHTML = `<div class="shell">
   </div>
 </div>
 
-<div class="ncvvo-real"><div class="ncvvo-real-hd">📊 stvarni NCVVO obrasci — gdje učenici gube bodove</div><div class="ncvvo-real-body">
+<div class="ncvvo-real"><div class="ncvvo-real-hd">📊 Provjeri postupak i otkrij pogrešku</div><div class="ncvvo-real-body">
   <div class="ncvvo-real-item">
-    <div class="ncvvo-real-meta"><span class="ncvvo-real-year">A razina · tipično</span>ekstrem · ~50% netočnih<span class="ncvvo-live-stat neutral" id="nlive-ext">ekstrem</span></div>
+    <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Vježba</span>ekstrem<span class="ncvvo-live-stat neutral" id="nlive-ext">ekstrem</span></div>
     <div class="ncvvo-real-q">Zadatak traži najveću vrijednost funkcije na intervalu, a učenik ne provjeri rubove intervala.</div>
     <div class="ncvvo-real-stat">Najčešća greška: <strong>nađe stacionarnu točku i zaključi bez provjere krajeva</strong></div>
     <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
     <div class="ncvvo-real-ans">Na zatvorenom intervalu uspoređuješ vrijednosti u svim kandidatima: rubovi + unutarnje stacionarne točke.</div>
   </div>
   <div class="ncvvo-real-item">
-    <div class="ncvvo-real-meta"><span class="ncvvo-real-year">A razina · tipično</span>površina · ~45% netočnih<span class="ncvvo-live-stat neutral" id="nlive-area">površina</span></div>
+    <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Vježba</span>površina<span class="ncvvo-live-stat neutral" id="nlive-area">površina</span></div>
     <div class="ncvvo-real-q">Površina između dvaju grafova ispadne negativna.</div>
     <div class="ncvvo-real-stat">Najčešća greška: <strong>kriv redoslijed funkcija u integralu</strong></div>
     <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
     <div class="ncvvo-real-ans">Za površinu uzimaš gornja − donja. Ako treba, interval razdvoji po sjecištima.</div>
   </div>
   <div class="ncvvo-real-item">
-    <div class="ncvvo-real-meta"><span class="ncvvo-real-year">A razina · tipično</span>parametar · ~40% netočnih<span class="ncvvo-live-stat neutral" id="nlive-par">parametar</span></div>
+    <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Vježba</span>parametar<span class="ncvvo-live-stat neutral" id="nlive-par">parametar</span></div>
     <div class="ncvvo-real-q">U zadatku s parametrom m učenik računa "napamet" bez postavljanja uvjeta.</div>
     <div class="ncvvo-real-stat">Najčešća greška: <strong>ne napišu jednadžbu koja opisuje zadani uvjet</strong></div>
     <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
     <div class="ncvvo-real-ans">Prvo prevedeš tekst u uvjet: npr. f′(1)=4, diskriminanta=0, presjek u jednoj točki, maksimum u x=a...</div>
   </div>
   <div class="ncvvo-real-item">
-    <div class="ncvvo-real-meta"><span class="ncvvo-real-year">A razina · tipično</span>geometrija · ~35% netočnih<span class="ncvvo-live-stat neutral" id="nlive-geo">geometrija</span></div>
+    <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Vježba</span>geometrija<span class="ncvvo-live-stat neutral" id="nlive-geo">geometrija</span></div>
     <div class="ncvvo-real-q">Kod zadatka s volumenom ili kutom nema skice ni oznaka.</div>
     <div class="ncvvo-real-stat">Najčešća greška: <strong>izgube pregled nad odnosima među duljinama i kutovima</strong></div>
     <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
@@ -1094,7 +1094,7 @@ const _bodyHTML = `<div class="shell">
 
   <div class="exam-mode-wrap" id="exam-mode-wrap"><div class="exam-mode-head">// odaberi mod vježbanja</div><div class="exam-mode-opts">
     <div class="exam-mode-opt active" onclick="setExamMode('normal',this)"><div class="em-icon">📖</div><div class="em-name">Standardni</div><div class="em-desc">s objašnjenjima · bez pritiska</div></div>
-    <div class="exam-mode-opt" onclick="setExamMode('timed',this)"><div class="em-icon">⏱</div><div class="em-name">Ispitni</div><div class="em-desc">90 sek po pitanju · kao NCVVO</div></div>
+    <div class="exam-mode-opt" onclick="setExamMode('timed',this)"><div class="em-icon">⏱</div><div class="em-name">Ispitni</div><div class="em-desc">Vježba s ograničenjem od 90 s po pitanju</div></div>
     <div class="exam-mode-opt" onclick="setExamMode('blitz',this)"><div class="em-icon">⚡</div><div class="em-name">Blitz</div><div class="em-desc">30 sek po pitanju · maksimalni pritisak</div></div>
   </div></div>
   <div class="adaptive-banner" id="adaptive-banner" style="display:none"><div class="ab-icon">🎯</div><div class="ab-body"><div class="ab-title" id="ab-title">Prijedlog za ponavljanje</div><div class="ab-text" id="ab-text"></div></div><button class="ab-close" onclick="document.getElementById('adaptive-banner').style.display='none'">×</button></div>
@@ -1102,7 +1102,7 @@ const _bodyHTML = `<div class="shell">
   <div class="quiz-intro"><strong>// završni miks</strong> · 12 pitanja · cilj: <strong>10/12</strong> · fokus na prepoznavanje alata i završnih NCVVO zamki</div>
   <div id="quiz-container"></div>
   <div class="score-box" id="score"><div class="score-num" id="snum">0/12</div><div class="score-lbl" id="slbl"></div></div>
-  <div class="cta"><div><div class="cta-e">discere archive</div><div class="cta-t">Uvježbaj stvarne kombinirane zadatke</div><div class="cta-s">Svi NCVVO zadaci 2010.–2026. uz rješenja i filtre po temi.</div></div><a href="https://maturiraj.hr" class="cta-btn">Otvori Discere →</a></div>
+  <div class="cta"><div><div class="cta-e">discere archive</div><div class="cta-t">Uvježbaj stvarne kombinirane zadatke</div><div class="cta-s">Odaberi dostupan rok i provjeri što možeš riješiti samostalno.</div></div><a href="https://maturiraj.hr" class="cta-btn">Otvori Discere →</a></div>
   <div class="slbl" style="margin-top:28px">// bonus — popuni prazninu</div>
   <div class="fitb"><div class="fitb-h"><div class="fitb-meta">01 · ekstrem</div><div class="fitb-sent">Za maksimum na intervalu provjeravaš stacionarne točke i ___</div></div><div class="fitb-row"><input class="fitb-in" id="fi1" type="text" placeholder="upiši" autocomplete="off" spellcheck="false"><button class="fitb-btn" onclick="chkf('fi1','f1f','rubove intervala','f1')">Provjeri</button></div><div class="fitb-fb" id="f1f"></div></div>
   <div class="fitb"><div class="fitb-h"><div class="fitb-meta">02 · površina</div><div class="fitb-sent">Površina između dvaju grafova računa se kao integral: ___ minus donja</div></div><div class="fitb-row"><input class="fitb-in" id="fi2" type="text" placeholder="upiši" autocomplete="off" spellcheck="false"><button class="fitb-btn" onclick="chkf('fi2','f2f','gornja','f2')">Provjeri</button></div><div class="fitb-fb" id="f2f"></div></div>

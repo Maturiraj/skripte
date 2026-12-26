@@ -690,7 +690,7 @@ const _bodyHTML = `<div class="shell">
   <div class="sb-lbl">// Kalkulus</div>
   <button class="sb-item" onclick="navigateChapter('p16')" style="background:transparent;border:none;cursor:pointer;text-align:left;width:100%"><span class="sb-dot"></span>16 · Granice</button>
   <button class="sb-item" onclick="navigateChapter('p17')" style="background:transparent;border:none;cursor:pointer;text-align:left;width:100%"><span class="sb-dot"></span>17 · Derivacije</button>
-  <button class="sb-item active" style="background:transparent;border:none;cursor:default;text-align:left;width:100%"><span class="sb-dot"></span>18 · Integrali</button>
+  <button class="sb-item active" style="background:transparent;border:none;cursor:default;text-align:left;width:100%"><span class="sb-dot"></span>18 · Integrali (dodatno)</button>
   <button class="sb-item" onclick="navigateChapter('p19')" style="background:transparent;border:none;cursor:pointer;text-align:left;width:100%"><span class="sb-dot"></span>19 · Složeni maturalni zadaci</button>
   <button class="sb-item" onclick="navigateChapter('p20')" style="background:transparent;border:none;cursor:pointer;text-align:left;width:100%"><span class="sb-dot"></span>20 · Završna sistematizacija</button>
   <div class="sb-lbl">// Bonus</div>
@@ -710,18 +710,18 @@ const _bodyHTML = `<div class="shell">
   <div class="hero"><div class="hero-orb"></div><div class="hero-orb2"></div>
     <div class="hero-eyebrow">poglavlje 18 od 21 · A razina · kalkulus</div>
     <h1 class="hero-title">Integrali<br><span>Površina i akumulacija</span></h1>
-    <p class="hero-sub">Od antiderivacije do određenog integrala — kako zbrojiti beskonačno mnogo sitnih dijelova i pretvoriti nagib natrag u funkciju</p>
+    <p class="hero-sub">Dodatno gradivo. Integrali nisu navedeni kao ishod u katalogu Matematike za 2026./2027. Za pripremu derivacija vrati se na P17.</p>
     <div class="hero-meta"><span class="hchip b">5 tema</span><span class="hchip a">⭐ Ključno poglavlje poslije derivacija</span><span class="hchip c">~55 min</span></div>
     <div class="pt"><div class="pb" style="width:88%"></div></div>
   </div>
   <div class="tags">
     <span class="pill p-b">Neodređeni integral</span><span class="pill p-c">Osnovne formule</span>
     <span class="pill p-i">Određeni integral</span><span class="pill p-a">Površina ispod grafa</span>
-    <span class="pill p-v">Newton-Leibniz</span><span class="pill p-r">Najčešće NCVVO zamke</span>
+    <span class="pill p-v">Newton-Leibniz</span><span class="pill p-r">Provjeri postupak</span>
   </div>
   <div class="slbl">// zašto je ovo kritično za A razinu</div>
   <div class="box-int"><div class="box-int-lbl">HOOK — pročitaj ovo prvo</div>
-    <div class="box-int-txt">Ako je derivacija odgovor na pitanje <em>koliko brzo se nešto mijenja</em>, integral odgovara na pitanje <em>što se ukupno nakupilo</em>. Zato integral povezuje nagib s funkcijom i lokalnu promjenu s ukupnom površinom.<br><br>Na maturi integral se najčešće pojavljuje kao: pronalazak <strong>primitivne funkcije</strong>, računanje <strong>određenog integrala</strong> i tumačenje <strong>površine ispod grafa</strong>.<br><br><strong>Najveća zamka: zaboraviti +C kod neodređenog integrala ili krivo promijeniti granice kod određenog.</strong></div>
+    <div class="box-int-txt">Ako je derivacija odgovor na pitanje <em>koliko brzo se nešto mijenja</em>, integral odgovara na pitanje <em>što se ukupno nakupilo</em>. Zato integral povezuje nagib s funkcijom i lokalnu promjenu s ukupnom površinom.<br><br>U ovoj dopunskoj cjelini slijede pronalazak <strong>primitivne funkcije</strong>, računanje <strong>određenog integrala</strong> i tumačenje <strong>površine ispod grafa</strong>.<br><br><strong>Najveća zamka: zaboraviti +C kod neodređenog integrala ili krivo promijeniti granice kod određenog.</strong></div>
   </div>
   <div class="slbl">// pregled u 30 sekundi</div>
   <div class="sg">
@@ -1061,7 +1061,7 @@ const _bodyHTML = `<div class="shell">
 
 
 <div class="combo" style="margin-top:10px;margin-bottom:10px">
-  <div class="combo-head"><div class="combo-badge">MATURA TIP · PO DIJELOVIMA A5 — polinom × eksponencijala</div></div>
+  <div class="combo-head"><div class="combo-badge">DODATNA VJEŽBA · PO DIJELOVIMA A5 — polinom × eksponencijala</div></div>
   <div class="combo-body">
     <div class="combo-task">Izračunaj ∫ x · eˣ dx metodom integracije po dijelovima.</div>
     <div class="combo-steps">
@@ -1073,7 +1073,7 @@ const _bodyHTML = `<div class="shell">
   </div>
 </div>
 <div class="combo" style="margin-top:10px;margin-bottom:10px">
-  <div class="combo-head"><div class="combo-badge">MATURA TIP · PO DIJELOVIMA A6 — samo ln(x)</div></div>
+  <div class="combo-head"><div class="combo-badge">DODATNA VJEŽBA · PO DIJELOVIMA A6 — samo ln(x)</div></div>
   <div class="combo-body">
     <div class="combo-task">Izračunaj ∫ ln(x) dx.</div>
     <div class="combo-steps">
@@ -1089,12 +1089,12 @@ const _bodyHTML = `<div class="shell">
 <div class="box-warn" style="margin-bottom:10px">
   <span class="bw-ico">🔑</span>
   <div class="bw-body">
-    <div class="bw-title">MATURA TIP — supstitucija (≈30% integrala na A razini)</div>
+    <div class="bw-title">DODATNA VJEŽBA — supstitucija</div>
     <div class="bw-txt">Prepoznaj obrazac: <strong>∫ f(g(x)) · g′(x) dx</strong> — unutarnja funkcija g(x) i njezina derivacija g′(x) su oba u integrandu. Supstitucija: u = g(x), du = g′(x) dx.</div>
   </div>
 </div>
 <div class="combo" style="margin-top:0;margin-bottom:10px">
-  <div class="combo-head"><div class="combo-badge">MATURA TIP · SUPSTITUCIJA — kompletan workthrough</div></div>
+  <div class="combo-head"><div class="combo-badge">DODATNA VJEŽBA · SUPSTITUCIJA — postupak po koracima</div></div>
   <div class="combo-body">
     <div class="combo-task">Izračunaj ∫ 3x² · sin(x³) dx &nbsp; metodom supstitucije.</div>
     <div class="combo-steps">
@@ -1107,7 +1107,7 @@ const _bodyHTML = `<div class="shell">
   </div>
 </div>
 <div class="combo" style="margin-top:10px;margin-bottom:16px">
-  <div class="combo-head"><div class="combo-badge">MATURA TIP · SUPSTITUCIJA — određeni integral</div></div>
+  <div class="combo-head"><div class="combo-badge">DODATNA VJEŽBA · SUPSTITUCIJA — određeni integral</div></div>
   <div class="combo-body">
     <div class="combo-task">Izračunaj ∫₀¹ 2x(x²+1)⁴ dx metodom supstitucije.</div>
     <div class="combo-steps">
@@ -1122,13 +1122,13 @@ const _bodyHTML = `<div class="shell">
 <div class="box-warn" style="margin-bottom:10px">
   <span class="bw-ico">🗺</span>
   <div class="bw-body">
-    <div class="bw-title">MATURA ALGORITAM — kako odabrati metodu integracije</div>
+    <div class="bw-title">POSTUPAK — kako odabrati metodu integracije</div>
     <div class="bw-txt">
       <strong>1.</strong> Provjeri tablicu direktno: xⁿ, eˣ, sin(x), cos(x), 1/x → integracija iz tablice (bez metode)<br>
       <strong>2.</strong> Vidiš li f(g(x)) · g′(x)? → <strong>supstitucija</strong> · postavi u = g(x)<br>
       <strong>3.</strong> Vidiš li polinom × (eˣ ili trig) ili samo ln(x)? → <strong>po dijelovima</strong> · u = polinom ili ln<br>
       <strong>4.</strong> Vidiš li razlomak trig/trig ili složen razlomak? → razbij na parcijalne razlomke<br>
-      <em>~90% maturalnih integrala spada u slučaj 1, 2 ili 3</em>
+      <em>Najprije provjeri odgovara li izraz jednom od prva tri slučaja.</em>
     </div>
   </div>
 </div>
@@ -1144,30 +1144,30 @@ const _bodyHTML = `<div class="shell">
   </div>
 </div>
 
-<div class="ncvvo-real"><div class="ncvvo-real-hd">📊 stvarni NCVVO tipovi zadataka — gdje učenici gube bodove</div><div class="ncvvo-real-body">
+<div class="ncvvo-real"><div class="ncvvo-real-hd">📊 Provjeri postupak i otkrij pogrešku</div><div class="ncvvo-real-body">
   <div class="ncvvo-real-item">
-    <div class="ncvvo-real-meta"><span class="ncvvo-real-year">A razina · tipično</span>+C · ~45% netočnih<span class="ncvvo-live-stat neutral" id="nlive-c">+C</span></div>
+    <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Dodatno</span>+C<span class="ncvvo-live-stat neutral" id="nlive-c">+C</span></div>
     <div class="ncvvo-real-q">Izračunaj ∫(4x−1)dx.</div>
     <div class="ncvvo-real-stat">Najčešća greška: <strong>zaborave dodati +C</strong></div>
     <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
     <div class="ncvvo-real-ans">∫(4x−1)dx = 2x²−x + <strong>C</strong></div>
   </div>
   <div class="ncvvo-real-item">
-    <div class="ncvvo-real-meta"><span class="ncvvo-real-year">A razina · tipično</span>Newton-Leibniz · ~50% netočnih<span class="ncvvo-live-stat neutral" id="nlive-nl">NL</span></div>
+    <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Dodatno</span>Newton-Leibniz<span class="ncvvo-live-stat neutral" id="nlive-nl">NL</span></div>
     <div class="ncvvo-real-q">Izračunaj ∫₀² 3x² dx.</div>
     <div class="ncvvo-real-stat">Najčešća greška: <strong>nađu primitvnu funkciju, ali krivo uvrste granice</strong></div>
     <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
     <div class="ncvvo-real-ans">F(x)=x³ pa je F(2)−F(0)=8−0=<strong>8</strong></div>
   </div>
   <div class="ncvvo-real-item">
-    <div class="ncvvo-real-meta"><span class="ncvvo-real-year">A razina · tipično</span>Površina · ~55% netočnih<span class="ncvvo-live-stat neutral" id="nlive-area">Površina</span></div>
+    <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Dodatno</span>Površina<span class="ncvvo-live-stat neutral" id="nlive-area">Površina</span></div>
     <div class="ncvvo-real-q">Objasni razliku između ∫₀¹ (−x)dx i geometrijske površine između grafa i osi x.</div>
     <div class="ncvvo-real-stat">Najčešća greška: <strong>miješaju integral i geometrijsku površinu</strong></div>
     <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
     <div class="ncvvo-real-ans">Integral je −<span class="frac"><span class="num">1</span><span class="den">2</span></span>, ali geometrijska površina je <strong>1/2</strong></div>
   </div>
   <div class="ncvvo-real-item">
-    <div class="ncvvo-real-meta"><span class="ncvvo-real-year">A razina · tipično</span>1/x · ~40% netočnih<span class="ncvvo-live-stat neutral" id="nlive-ln">ln|x|</span></div>
+    <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Dodatno</span>1/x<span class="ncvvo-live-stat neutral" id="nlive-ln">ln|x|</span></div>
     <div class="ncvvo-real-q">Izračunaj ∫(<span class="frac"><span class="num">1</span><span class="den">x</span></span>)dx.</div>
     <div class="ncvvo-real-stat">Najčešća greška: <strong>pišu <span class="frac"><span class="num">x⁰</span><span class="den">0</span></span> ili ln x bez apsolutne vrijednosti</strong></div>
     <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
@@ -1211,7 +1211,7 @@ const _bodyHTML = `<div class="shell">
   <div class="cr"><div class="ck r">Zamke</div><div class="cv">Zaboraviti +C! &nbsp; Površina ispod x-osi: uzmi apsolutnu vrijednost integrala! &nbsp; Granice: ne miješaj x i u.</div></div>
 </div>
 
-<div class="slbl" style="margin-top:28px">// ncvvo anti-primjeri — najčešće greške u integralima</div>
+<div class="slbl" style="margin-top:28px">// primjeri za provjeru — najčešće greške u integralima</div>
 <div class="anti-wrap">
   <div class="anti-hdr">❌ 3 greške koje najčešće koštaju bodova</div>
   <div class="anti-item">
@@ -1243,7 +1243,7 @@ const _bodyHTML = `<div class="shell">
 <div class="layer" id="l2">
   <div class="exam-mode-wrap" id="exam-mode-wrap"><div class="exam-mode-head">// odaberi mod vježbanja</div><div class="exam-mode-opts">
     <div class="exam-mode-opt active" onclick="setExamMode('normal',this)"><div class="em-icon">📖</div><div class="em-name">Standardni</div><div class="em-desc">s objašnjenjima · bez pritiska</div></div>
-    <div class="exam-mode-opt" onclick="setExamMode('timed',this)"><div class="em-icon">⏱</div><div class="em-name">Ispitni</div><div class="em-desc">90 sek po pitanju · kao NCVVO</div></div>
+    <div class="exam-mode-opt" onclick="setExamMode('timed',this)"><div class="em-icon">⏱</div><div class="em-name">Ispitni</div><div class="em-desc">Vježba s ograničenjem od 90 s po pitanju</div></div>
     <div class="exam-mode-opt" onclick="setExamMode('blitz',this)"><div class="em-icon">⚡</div><div class="em-name">Blitz</div><div class="em-desc">30 sek po pitanju · maksimalni pritisak</div></div>
   </div></div>
   <div class="adaptive-banner" id="adaptive-banner" style="display:none"><div class="ab-icon">🎯</div><div class="ab-body"><div class="ab-title" id="ab-title">Prijedlog za ponavljanje</div><div class="ab-text" id="ab-text"></div></div><button class="ab-close" onclick="document.getElementById('adaptive-banner').style.display='none'">×</button></div>
@@ -1251,7 +1251,7 @@ const _bodyHTML = `<div class="shell">
   <div class="quiz-intro"><strong>// ispitni mod</strong> · 12 pitanja · svako s objašnjenjem · target: <strong>10/12</strong></div>
   <div id="quiz-container"></div>
   <div class="score-box" id="score"><div class="score-num" id="snum">0/12</div><div class="score-lbl" id="slbl"></div></div>
-  <div class="cta"><div><div class="cta-e">discere archive</div><div class="cta-t">Vježbaj sa stvarnim zadacima mature</div><div class="cta-s">Svi NCVVO zadaci 2010.–2026. uz detaljna objašnjenja.</div></div><a href="https://maturiraj.hr" class="cta-btn">Otvori Discere →</a></div>
+  <div class="cta"><div><div class="cta-e">discere archive</div><div class="cta-t">Vježbaj sa stvarnim zadacima mature</div><div class="cta-s">Odaberi dostupan rok i provjeri što možeš riješiti samostalno.</div></div><a href="https://maturiraj.hr" class="cta-btn">Otvori Discere →</a></div>
   <div class="slbl" style="margin-top:28px">// bonus — popuni prazninu</div>
   <div class="fitb"><div class="fitb-h"><div class="fitb-meta">01 · osnovno</div><div class="fitb-sent">∫x² dx = ___</div></div><div class="fitb-row"><input class="fitb-in" id="fi1" type="text" placeholder="rezultat" autocomplete="off" spellcheck="false"><button class="fitb-btn" onclick="chkf('fi1','f1f','x³/3+C','f1')">Provjeri</button></div><div class="fitb-fb" id="f1f"></div></div>
   <div class="fitb"><div class="fitb-h"><div class="fitb-meta">02 · Newton-Leibniz</div><div class="fitb-sent">∫₀¹ 2x dx = ___</div></div><div class="fitb-row"><input class="fitb-in" id="fi2" type="text" placeholder="vrijednost" autocomplete="off" spellcheck="false"><button class="fitb-btn" onclick="chkf('fi2','f2f','1','f2')">Provjeri</button></div><div class="fitb-fb" id="f2f"></div></div>
@@ -1326,7 +1326,7 @@ const _bodyHTML = `<div class="shell">
   <div class="box-warn">
     <span class="bw-ico">⚡</span>
     <div class="bw-body">
-      <div class="bw-title">MATURA LOGIKA — odabir metode integracije</div>
+      <div class="bw-title">VJEŽBA — odabir metode integracije</div>
       <div class="bw-txt">
         Vidiš li unutar integrala <em>derivaciju unutarnje funkcije</em>? → supstitucija.<br>
         Vidiš li <em>ln x</em> ili <em>polinom · trig/eˣ</em>? → po dijelovima (LIATE).<br>

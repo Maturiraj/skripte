@@ -30,3 +30,23 @@ describe('Matematika · katalog 2026./2027.', () => {
     expect(doc.querySelector('#mat-total').textContent).toBe('60/60 · 100 %')
   })
 })
+
+import { MAT_NIZA_RAZINA } from '@/app/skripte/data/mat/niza'
+import { MAT_VISA_RAZINA } from '@/app/skripte/data/mat/visa'
+
+describe('Matematika · izvori i opseg', () => {
+  it('odvaja primjere od službenih zadataka i učestalosti', () => {
+    const b = Object.values(MAT_NIZA_RAZINA.chapters).join('\n')
+    const a = Object.values(MAT_VISA_RAZINA.chapters).join('\n')
+    expect(b.match(/Vježba za samoprovjeru<\/div>/g)).toHaveLength(72)
+    expect(b).not.toMatch(/MAT B 20\d\d (LJETO|JESEN) · Zadatak|bodova svake mature|70\+ stvarnih/)
+    expect(a).not.toMatch(/% netočnih|NCVVO ne da kalkulator|~50 bodova|90 sek po pitanju · kao NCVVO/)
+    expect(MAT_VISA_RAZINA.chapters.p18).toContain('Integrali nisu navedeni kao ishod')
+  })
+  it('prikazuje primjere iz odgovarajućega poglavlja', () => {
+    const b = MAT_NIZA_RAZINA.chapters
+    expect(b.p02).toContain('tri četvrtine početne cijene')
+    expect(b.p06).toContain('36 − 36 = 0')
+    expect(b.p16).toContain('medijan je 4')
+  })
+})

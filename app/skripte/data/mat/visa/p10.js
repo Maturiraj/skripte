@@ -678,7 +678,7 @@ const _bodyHTML = `<div class="shell">
   <div class="sb-lbl">// Kalkulus</div>
   <button class="sb-item" onclick="navigateChapter('p16')" style="background:transparent;border:none;cursor:pointer;text-align:left;width:100%"><span class="sb-dot"></span>16 · Granice</button>
   <button class="sb-item" onclick="navigateChapter('p17')" style="background:transparent;border:none;cursor:pointer;text-align:left;width:100%"><span class="sb-dot"></span>17 · Derivacije</button>
-  <button class="sb-item" onclick="navigateChapter('p18')" style="background:transparent;border:none;cursor:pointer;text-align:left;width:100%"><span class="sb-dot"></span>18 · Integrali</button>
+  <button class="sb-item" onclick="navigateChapter('p18')" style="background:transparent;border:none;cursor:pointer;text-align:left;width:100%"><span class="sb-dot"></span>18 · Integrali (dodatno)</button>
   <button class="sb-item" onclick="navigateChapter('p19')" style="background:transparent;border:none;cursor:pointer;text-align:left;width:100%"><span class="sb-dot"></span>19 · Složeni maturalni zadaci</button>
   <button class="sb-item" onclick="navigateChapter('p20')" style="background:transparent;border:none;cursor:pointer;text-align:left;width:100%"><span class="sb-dot"></span>20 · Završna sistematizacija</button>
   <div class="sb-lbl">// Bonus</div>
@@ -698,7 +698,7 @@ const _bodyHTML = `<div class="shell">
     <div class="hero-eyebrow">poglavlje 10 od 21 · A razina · geometrija</div>
     <h1 class="hero-title">Analitička<br><span>Geometrija</span></h1>
     <p class="hero-sub">Pravac, kružnica i njihovi međusobni odnosi — koordinatna geometrija koja spaja algebru i geometriju u jedno</p>
-    <div class="hero-meta"><span class="hchip b">3 teme</span><span class="hchip a">⭐ Redovito na NCVVO ispitu</span><span class="hchip c">~40 min</span></div>
+    <div class="hero-meta"><span class="hchip b">3 teme</span><span class="hchip a">⭐ Za ponavljanje</span><span class="hchip c">~40 min</span></div>
     <div class="pt"><div class="pb" style="width:53%"></div></div>
   </div>
   <div class="tags">
@@ -708,7 +708,7 @@ const _bodyHTML = `<div class="shell">
   </div>
   <div class="slbl">// zašto je ovo kritično za A razinu</div>
   <div class="box-int"><div class="box-int-lbl">HOOK — pročitaj ovo prvo</div>
-    <div class="box-int-txt">Analitička geometrija je most između algebre i geometrije. Svaka geometrijska figura ima svoju jednadžbu, svaka jednadžba ima geometrijsku interpretaciju.<br><br>Jednadžba pravca je temelj iz P07 koji se sada primjenjuje u prostoru — udaljenost točke od pravca, sjecišta, tangente na kružnicu.<br><br><strong>Na maturi: jednadžba tangente na kružnicu i udaljenost točke od pravca pojavljuju se u gotovo svakom ispitu A razine.</strong></div>
+    <div class="box-int-txt">Analitička geometrija je most između algebre i geometrije. Svaka geometrijska figura ima svoju jednadžbu, svaka jednadžba ima geometrijsku interpretaciju.<br><br>U koordinatnoj ravnini primijeni jednadžbu pravca — udaljenost točke od pravca, sjecišta, tangente na kružnicu.<br><br><strong>Za provjeru tangente usporedi udaljenost središta kružnice od pravca s polumjerom kružnice.</strong></div>
   </div>
   <div class="slbl">// pregled u 30 sekundi</div>
   <div class="sg">
@@ -1137,30 +1137,30 @@ const _bodyHTML = `<div class="shell">
   </div>
 
   <!-- NCVVO -->
-  <div class="ncvvo-real"><div class="ncvvo-real-hd">📊 stvarni NCVVO zadaci — gdje učenici gube bodove</div><div class="ncvvo-real-body">
+  <div class="ncvvo-real"><div class="ncvvo-real-hd">📊 Provjeri postupak i otkrij pogrešku</div><div class="ncvvo-real-body">
     <div class="ncvvo-real-item">
-      <div class="ncvvo-real-meta"><span class="ncvvo-real-year">A razina · tipično</span>Udaljenost točke od pravca · ~45% netočnih<span class="ncvvo-live-stat neutral" id="nlive-ud">udaljenost</span></div>
+      <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Vježba</span>Udaljenost točke od pravca<span class="ncvvo-live-stat neutral" id="nlive-ud">udaljenost</span></div>
       <div class="ncvvo-real-q">Nađi udaljenost T(2,3) od pravca 4x−3y+1=0</div>
       <div class="ncvvo-real-stat">Najčešća greška: <strong>ne kvadriraju koeficijente u nazivniku — pišu √(4+3) umjesto √(16+9)</strong></div>
       <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
       <div class="ncvvo-real-ans">d=|4·2−3·3+1|/√(16+9)=|8−9+1|/5=|0|/5=<strong>0</strong><br>T(2,3) leži NA pravcu! (provjera: 8−9+1=0 ✓)</div>
     </div>
     <div class="ncvvo-real-item">
-      <div class="ncvvo-real-meta"><span class="ncvvo-real-year">A razina · tipično</span>Jednadžba kružnice · ~50% netočnih<span class="ncvvo-live-stat neutral" id="nlive-kru">kružnica</span></div>
+      <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Vježba</span>Jednadžba kružnice<span class="ncvvo-live-stat neutral" id="nlive-kru">kružnica</span></div>
       <div class="ncvvo-real-q">Odredi centar i polumjer: x²+y²−6x+8y+9=0</div>
       <div class="ncvvo-real-stat">Najčešća greška: <strong>centar čitaju kao (6,−8) umjesto (3,−4)</strong></div>
       <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
       <div class="ncvvo-real-ans">(x²−6x+9)+(y²+8y+16)=−9+9+16=16<br>(x−3)²+(y+4)²=16 → <strong>S(3,−4), r=4</strong></div>
     </div>
     <div class="ncvvo-real-item">
-      <div class="ncvvo-real-meta"><span class="ncvvo-real-year">A razina · tipično</span>Tangenta na kružnicu · ~55% netočnih<span class="ncvvo-live-stat neutral" id="nlive-tan">tangenta</span></div>
+      <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Vježba</span>Tangenta na kružnicu<span class="ncvvo-live-stat neutral" id="nlive-tan">tangenta</span></div>
       <div class="ncvvo-real-q">Jednadžba tangente na x²+y²=10 u točki T(1,3)</div>
       <div class="ncvvo-real-stat">Najčešća greška: <strong>ne primjenjuju formulu x₁x+y₁y=r² nego pokušavaju naći nagib</strong></div>
       <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
       <div class="ncvvo-real-ans">Provjera: 1+9=10 ✓. Tangenta: 1·x+3·y=10 → <strong>x+3y=10</strong><br>Ili: x+3y−10=0. d(O,t)=|−10|/√10=√10=r ✓</div>
     </div>
     <div class="ncvvo-real-item">
-      <div class="ncvvo-real-meta"><span class="ncvvo-real-year">A razina · tipično</span>Sjecište pravca i kružnice · ~40% netočnih<span class="ncvvo-live-stat neutral" id="nlive-sj">sjecište</span></div>
+      <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Vježba</span>Sjecište pravca i kružnice<span class="ncvvo-live-stat neutral" id="nlive-sj">sjecište</span></div>
       <div class="ncvvo-real-q">Ispitaj položaj pravca x+y−5=0 i kružnice x²+y²=9</div>
       <div class="ncvvo-real-stat">Najčešća greška: <strong>uvršatavaju y=5−x i griješe u razvijanju kvadrata</strong></div>
       <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
@@ -1208,7 +1208,7 @@ const _bodyHTML = `<div class="shell">
 <div class="layer" id="l2">
   <div class="exam-mode-wrap" id="exam-mode-wrap"><div class="exam-mode-head">// odaberi mod vježbanja</div><div class="exam-mode-opts">
     <div class="exam-mode-opt active" onclick="setExamMode('normal',this)"><div class="em-icon">📖</div><div class="em-name">Standardni</div><div class="em-desc">s objašnjenjima · bez pritiska</div></div>
-    <div class="exam-mode-opt" onclick="setExamMode('timed',this)"><div class="em-icon">⏱</div><div class="em-name">Ispitni</div><div class="em-desc">90 sek po pitanju · kao NCVVO</div></div>
+    <div class="exam-mode-opt" onclick="setExamMode('timed',this)"><div class="em-icon">⏱</div><div class="em-name">Ispitni</div><div class="em-desc">Vježba s ograničenjem od 90 s po pitanju</div></div>
     <div class="exam-mode-opt" onclick="setExamMode('blitz',this)"><div class="em-icon">⚡</div><div class="em-name">Blitz</div><div class="em-desc">30 sek po pitanju · maksimalni pritisak</div></div>
   </div></div>
   <div class="adaptive-banner" id="adaptive-banner" style="display:none"><div class="ab-icon">🎯</div><div class="ab-body"><div class="ab-title" id="ab-title">Prijedlog za ponavljanje</div><div class="ab-text" id="ab-text"></div></div><button class="ab-close" onclick="document.getElementById('adaptive-banner').style.display='none'">×</button></div>
@@ -1216,7 +1216,7 @@ const _bodyHTML = `<div class="shell">
   <div class="quiz-intro"><strong>// ispitni mod</strong> · 12 pitanja · svako s objašnjenjem · target: <strong>10/12</strong></div>
   <div id="quiz-container"></div>
   <div class="score-box" id="score"><div class="score-num" id="snum">0/12</div><div class="score-lbl" id="slbl"></div></div>
-  <div class="cta"><div><div class="cta-e">discere archive</div><div class="cta-t">Vježbaj sa stvarnim zadacima mature</div><div class="cta-s">Svi NCVVO zadaci 2010.–2026. uz detaljna objašnjenja.</div></div><a href="https://maturiraj.hr" class="cta-btn">Otvori Discere →</a></div>
+  <div class="cta"><div><div class="cta-e">discere archive</div><div class="cta-t">Vježbaj sa stvarnim zadacima mature</div><div class="cta-s">Odaberi dostupan rok i provjeri što možeš riješiti samostalno.</div></div><a href="https://maturiraj.hr" class="cta-btn">Otvori Discere →</a></div>
   <div class="slbl" style="margin-top:28px">// bonus — popuni prazninu</div>
   <div class="fitb"><div class="fitb-h"><div class="fitb-meta">01 · udaljenost</div><div class="fitb-sent">d(A(0,0), B(5,12)) = ___</div></div><div class="fitb-row"><input class="fitb-in" id="fi1" type="text" placeholder="d=?" autocomplete="off" spellcheck="false"><button class="fitb-btn" onclick="chkf('fi1','f1f','13','ud2')">Provjeri</button></div><div class="fitb-fb" id="f1f"></div></div>
   <div class="fitb"><div class="fitb-h"><div class="fitb-meta">02 · centar kružnice</div><div class="fitb-sent">Centar (x−4)²+(y+2)²=9 je S(___, ___)</div></div><div class="fitb-row"><input class="fitb-in" id="fi2" type="text" placeholder="(p,q)" autocomplete="off" spellcheck="false"><button class="fitb-btn" onclick="chkf('fi2','f2f','(4,-2)','kru2')">Provjeri</button></div><div class="fitb-fb" id="f2f"></div></div>

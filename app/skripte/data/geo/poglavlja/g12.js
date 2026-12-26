@@ -1,3 +1,5 @@
+import { suncevSustav, godisnjaDoba, koordinate, vremenskeZone } from '../crtezi.js'
+
 export default {
   id: "g12", broj: 12, kategorija: "Prostorne organizacije i procesi", potpodrucje: "Zemlja u svemiru", katalog: "2.8", trajanje: 20,
   naslov: "Zemlja u svemiru", velikiNaslov: ["Zemlja", "u svemiru"],
@@ -9,11 +11,15 @@ export default {
       { redovi: [["Zvijezda", "Užareno plinovito tijelo koje stvara energiju nuklearnom fuzijom."], ["Planet", "Kruži oko zvijezde i „očistio” je svoju putanju."], ["Asteroid", "Stjenovito tijelo; najviše ih je između **Marsa i Jupitera**."], ["Komet", "Ledeno i prašnjavo tijelo koje u blizini Sunca razvija rep."], ["Meteor i meteorit", "Meteor je svjetlosni trag u atmosferi, a **meteorit** ostatak koji padne na tlo."]] }],
     ["Planeti", 2,
       { tablica: [["Stjenoviti (unutarnji)", "Plinoviti i ledeni divovi (vanjski)"], ["Merkur, Venera, Zemlja, Mars", "Jupiter, Saturn, Uran, Neptun"], ["manji, gušći, malo ili nimalo mjeseca", "veliki, manje gustoće, mnogo mjeseca i prstenovi"]] },
-      { p: "Pluton je od **2006.** patuljasti planet. **Astronomska jedinica** je srednja udaljenost Zemlje i Sunca, oko **150 milijuna km**." }],
+      { p: "Pluton je od **2006.** patuljasti planet. **Astronomska jedinica** je srednja udaljenost Zemlje i Sunca, oko **150 milijuna km**." },
+      { crtez: suncevSustav }],
     ["Gibanja Zemlje", 4,
       { redovi: [["Rotacija", "Okretanje oko osi za oko 24 sata, **od zapada prema istoku**. Posljedice: dan i noć, Coriolisova sila, vremenske zone."], ["Revolucija", "Obilazak oko Sunca za 365 dana i 6 sati. Zbog **nagiba osi** izmjenjuju se godišnja doba."], ["Nagib osi", "**23,5°** (23° 27′) prema okomici na ravninu putanje."]] },
       { tablica: [["Datum", "Sunce je u zenitu na", "Sjeverna polutka"], ["oko 21. 3.", "ekvatoru", "proljetna ravnodnevica"], ["oko 21. 6.", "**sjevernoj obratnici**", "ljetni suncostaj, najdulji dan"], ["oko 23. 9.", "ekvatoru", "jesenska ravnodnevica"], ["oko 21. 12.", "južnoj obratnici", "zimski suncostaj, najkraći dan"]] },
-      { p: "U prijestupnoj godini datumi mogu biti **dan ranije**. Zemlja je Suncu najbliža početkom **siječnja** (perihel), pa udaljenost nije uzrok godišnjih doba." }],
+      { p: "U prijestupnoj godini datumi mogu biti **dan ranije**. Zemlja je Suncu najbliža početkom **siječnja** (perihel), pa udaljenost nije uzrok godišnjih doba." },
+      { crtez: godisnjaDoba },
+      { crtez: koordinate },
+      { crtez: vremenskeZone }],
     ["Istraživanje svemira", 3,
       { crta: [["1957.", "Sputnjik 1", "Prvi umjetni satelit (SSSR)."], ["1961.", "Jurij Gagarin", "Prvi čovjek u svemiru."], ["1969.", "Apollo 11", "Prvi ljudi na Mjesecu."], ["1990.", "Hubble", "Svemirski teleskop."], ["2021.", "James Webb", "Teleskop koji u infracrvenom području opaža vrlo rane galaksije."]] },
       { p: "Sateliti služe za **prognozu vremena, navigaciju (GPS, Galileo), komunikaciju i praćenje okoliša**. U Hrvatskoj je važna **Zvjezdarnica Višnjan** (opservatorij **Tičan** u Istri), poznata po praćenju asteroida." }],

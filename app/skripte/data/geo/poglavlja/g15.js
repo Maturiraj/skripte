@@ -1,3 +1,5 @@
+import { triStupa } from '../crtezi.js'
+
 export default {
   id: "g15", broj: 15, kategorija: "Održivost", potpodrucje: "More, tlo i hrana", katalog: "3.3 (1)", trajanje: 35,
   naslov: "Održivi resursi: more, tlo i hrana", velikiNaslov: ["Održivi resursi:", "more, tlo i hrana"],
@@ -6,7 +8,8 @@ export default {
   gradivo: [
     ["Što je održivi razvoj", 2,
       { uvod: ["Definicija", "**Održivi razvoj** zadovoljava današnje potrebe ne ugrožavajući mogućnost budućih naraštaja da zadovolje svoje."] },
-      { mreza: [["OKOLIŠ", "Ekološki", "Čuvanje tla, voda, zraka i bioraznolikosti."], ["LJUDI", "Društveni", "Jednakost, zdravlje, obrazovanje."], ["NOVAC", "Ekonomski", "Stabilna zarada bez trošenja prirodne osnove."]] }],
+      { mreza: [["OKOLIŠ", "Ekološki", "Čuvanje tla, voda, zraka i bioraznolikosti."], ["LJUDI", "Društveni", "Jednakost, zdravlje, obrazovanje."], ["NOVAC", "Ekonomski", "Stabilna zarada bez trošenja prirodne osnove."]] },
+      { crtez: triStupa }],
     ["More i podmorje", 4,
       { redovi: [["Kontinentski plićak (šelf)", "Potopljeni rub kontinenta do oko **200 m** dubine: najviše ribe, nafte i plina."], ["Offshore vađenje", "Donosi energiju i prihod, ali je skupo i opasno: izlijevanja poput Deepwater Horizona u Meksičkom zaljevu 2010."], ["Prelov", "Lovi se više nego što se riblji fond može obnoviti. Mjere: kvote, zabrane lova u mrijestu, veća oka mreža, zaštićena područja."], ["Marikultura", "Uzgoj u moru: tuna, lubin, orada, školjkaši (Malostonski zaljev). Rasterećuje ribolov, ali može onečistiti zaljeve."]] },
       { kljuc: ["Koraljni grebeni i mangrove", "**Grebeni** su staništa goleme bioraznolikosti i štite obalu; zagrijavanje mora izaziva **izbjeljivanje**. **Mangrove** učvršćuju tropske obale, ublažavaju oluje i cunamije i rastilišta su riba; krče se zbog uzgoja račića i gradnje."] }],

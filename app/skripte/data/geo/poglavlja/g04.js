@@ -1,3 +1,5 @@
+import { toplinskiPojasi } from '../crtezi.js'
+
 export default {
   id: "g04", broj: 4, kategorija: "Prostorne organizacije i procesi", potpodrucje: "Klima", katalog: "2.2 (1)", trajanje: 40,
   naslov: "Atmosfera, vrijeme i klima", velikiNaslov: ["Atmosfera,", "vrijeme i klima"],
@@ -21,7 +23,8 @@ export default {
       { redovi: [["Topla fronta", "Topli zrak polako klizi iznad hladnoga: dugotrajna, umjerena kiša. Oznaka: **polukrugovi**."], ["Hladna fronta", "Hladni zrak prodire pod topli: pljuskovi, grmljavina, pad temperature. Oznaka: **trokuti**."], ["Okludirana fronta", "Hladna sustigne toplu. Oznaka: **polukrugovi i trokuti** zajedno."], ["Tropska ciklona", "Nastaje nad morem toplijim od oko **26,5 °C**. Uragan (Atlantik), tajfun (zapadni Pacifik), ciklon (Indijski ocean). Slabi nad kopnom."]] }],
     ["Tipovi klima", 4,
       { tablica: [["Köppen", "Naziv", "Prepoznaj po"], ["**Af**", "prašumska", "cijele godine oko 25 °C i mnogo kiše"], ["**Aw**", "savanska", "vruće, izrazito suho doba godine"], ["**BWh / BWk**", "vruća / hladna pustinjska", "vrlo malo padalina"], ["**Csa**", "sredozemna, vruće ljeto", "**suho ljeto**, blaga i kišna zima"], ["**Cfa / Cfb**", "umjereno topla vlažna, vruće / toplo ljeto", "kiša cijele godine; najtopliji mjesec iznad / ispod 22 °C"], ["**Df**", "snježno-šumska", "najhladniji mjesec ispod −3 °C"], ["**ET / EF**", "tundra / vječni mraz", "najtopliji mjesec ispod 10 / ispod 0 °C"]] },
-      { savjet: ["Koja je polutka?", "Najviše temperature u **VI.–VIII.** mjesecu znače sjevernu, a u **XII.–II.** južnu polutku."] }],
+      { savjet: ["Koja je polutka?", "Najviše temperature u **VI.–VIII.** mjesecu znače sjevernu, a u **XII.–II.** južnu polutku."] },
+      { crtez: toplinskiPojasi }],
   ],
   greske: ["U ciklonama se zrak **izdiže**, a u anticiklonama **spušta**.", "Vjetar se naziva po strani **s koje** puše: bura je sjeveroistočni vjetar.", "Ujutro je relativna vlaga najveća jer je zrak **najhladniji**, a ne zato što je para nastala noću."],
   bilo: [["2025./26., 1. rok", "Padaline u Hrvatskoj, utjecaj Golfske struje, ishodišni vjetar monsuna."], ["2025./26., 2. rok", "Strujanje u ciklonama i anticiklonama, računanje temperature na Sljemenu i u Zagrebu."], ["2024./25., 1. rok", "Obilježja ciklone, naziv i smjer bure sa sinoptičke karte."]],

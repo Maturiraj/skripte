@@ -30,6 +30,7 @@ import {
 } from './H10_Components';
 
 import { lektiraHtml, katalogUrl, prviIspit } from './hrvKatalog';
+import { DIAG_TEMA_PRESKOK, DIAG_TEMA_OBRAZLOZENJE, DIAG_TEMA_SCRIPT } from './hrvDijagnostikaTeme';
 
 const BODY_HTML = `<a href="#main" class="skip-link">Preskoči na sadržaj</a>
 
@@ -296,12 +297,14 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskoči na sadržaj</a>
           <div class="diag-prog-num"><span id="diag-correct">0</span> točno</div>
         </div>
         <div class="diag-topic" id="diag-topic">—</div>
-        <div class="diag-q" id="diag-q">—</div>
+        <div class="diag-q" id="diag-q" tabindex="-1">—</div>
         <div class="diag-opts" id="diag-opts"></div>
+${DIAG_TEMA_PRESKOK}
+${DIAG_TEMA_OBRAZLOZENJE}
       </div>
       <div class="diag-result">
         <div class="diag-res" id="diag-res">
-          <div class="diag-res-msg" id="diag-res-msg"></div>
+          <div class="diag-res-msg" id="diag-res-msg" tabindex="-1"></div>
           <div class="diag-rec" id="diag-rec"></div>
           <button type="button" class="diag-btn diag-btn-ghost" style="margin-top:12px" onclick="diagRestart()">🔁 Ponovi dijagnostiku</button>
         </div>
@@ -4412,10 +4415,11 @@ var DIAG_QUESTIONS = [
       "Proza pisana u 3. licu"
     ],
     correct: 0,
-    topic: "Pojam — metafikcija"
+    topic: "Pojam — metafikcija",
+    exp: "Metafikcija skreće pozornost na vlastito nastajanje i pripovjedne postupke. Pripovjedač, primjerice, može prekinuti radnju kako bi objasnio zašto je prikazuje upravo tako."
   },
   {
-    q: "Tko je skovao pojam intertekstualnosti 1966. godine?",
+    q: "Tko je 1960-ih uveo pojam intertekstualnosti?",
     opts: [
       "Roland Barthes",
       "Jacques Derrida",
@@ -4423,29 +4427,32 @@ var DIAG_QUESTIONS = [
       "Umberto Eco"
     ],
     correct: 2,
-    topic: "Teoretičari"
+    topic: "Teoretičari",
+    exp: "Julia Kristeva u raspravi iz 1960-ih razvija pojam intertekstualnosti u dijalogu s Bahtinovim idejama. Pojam pomaže opisati kako se u tekstu prepoznaju i preoblikuju drugi tekstovi."
   },
   {
     q: "Koja je razlika između pastiša i parodije?",
     opts: [
       "Nema razlike — sinonimi",
       "Pastiš je komično ismijavanje, parodija ozbiljno oponašanje",
-      "Pastiš je ozbiljno oponašanje, parodija komično ismijavanje",
+      "Pastiš oponaša stil, a parodija ga preoblikuje s odmakom",
       "Pastiš je povijesni, parodija suvremeni pojam"
     ],
     correct: 2,
-    topic: "Pojmovi — pastiš vs parodija"
+    topic: "Pojmovi — pastiš vs parodija",
+    exp: "Pastiš oponaša prepoznatljiv stil, a parodija ga preoblikuje s kritičkim ili komičnim odmakom. Samo prepoznavanje tuđega stila još nije dovoljno da imitaciju nazovemo parodijom."
   },
   {
-    q: "Kada i gdje započinje hrvatska postmoderna?",
+    q: "Koja su dva primjera hrvatske postmoderne objavljena 1981. godine?",
     opts: [
-      "Oko 1950. — Zagreb, časopis Krugovi",
-      "1979.–1981. — Pavličićev Večernji akt, Ugrešićina Štefica Cvek",
-      "Nakon 1990. — ratni i postratni pisci",
-      "Postmoderna ne postoji u hrvatskoj književnosti"
+      "Krležina Leda i Marinkovićev Kiklop",
+      "Pavličićev Večernji akt i Ugrešićina Štefica Cvek u raljama života",
+      "Novakov Posljednji Stipančići i Šenoin Prijan Lovro",
+      "Matoševa Camao i Gjalskijev Pod starim krovovima"
     ],
     correct: 1,
-    topic: "Hrvatska postmoderna"
+    topic: "Hrvatska postmoderna",
+    exp: "Večernji akt Pavla Pavličića i Štefica Cvek u raljama života Dubravke Ugrešić objavljeni su 1981. godine. U prvome se propituju izvornik i krivotvorina, a u drugome obrasci trivijalnih romana."
   },
   {
     q: "Što znači 'kraj velikih naracija' (Lyotard, 1979.)?",
@@ -4456,7 +4463,8 @@ var DIAG_QUESTIONS = [
       "Politika je važnija od književnosti"
     ],
     correct: 1,
-    topic: "Teorija — Lyotard"
+    topic: "Teorija — Lyotard",
+    exp: "Lyotard u Postmodernom stanju iz 1979. opisuje nepovjerenje prema sveobuhvatnim pričama koje legitimiraju znanje i društveni poredak. Primjer je uvjerenje da će napredak znanosti nužno donijeti opće oslobođenje."
   }
 ];
 
@@ -4492,65 +4500,7 @@ function diagRestart(){
   diagStart();
 }
 
-function diagRender(){
-  var q = DIAG_QUESTIONS[diagState.idx];
-  if(!q) return diagFinish();
-  var qEl = document.getElementById('diag-q');
-  var optsEl = document.getElementById('diag-opts');
-  var idxEl = document.getElementById('diag-idx');
-  var topicEl = document.getElementById('diag-topic');
-  var barEl = document.getElementById('diag-prog-bar');
-  if(qEl) qEl.textContent = q.q;
-  if(idxEl) idxEl.textContent = (diagState.idx + 1);
-  if(topicEl) topicEl.textContent = q.topic || '—';
-  if(barEl) barEl.style.width = (diagState.idx / DIAG_QUESTIONS.length * 100) + '%';
-  if(optsEl){
-    optsEl.innerHTML = '';
-    q.opts.forEach(function(opt, i){
-      var btn = document.createElement('button');
-      btn.type = 'button';
-      btn.className = 'diag-opt';
-      btn.textContent = opt;
-      btn.onclick = function(){ diagAnswer(i) };
-      optsEl.appendChild(btn);
-    });
-  }
-}
-
-function diagAnswer(answerIdx){
-  var q = DIAG_QUESTIONS[diagState.idx];
-  var isCorrect = (answerIdx === q.correct);
-  diagState.answered.push({
-    topic: q.topic,
-    correct: isCorrect,
-    skipped: (answerIdx === null)
-  });
-  if(isCorrect) diagState.correct++;
-
-  // Visual feedback
-  var optsEl = document.getElementById('diag-opts');
-  if(optsEl && answerIdx !== null){
-    var buttons = optsEl.querySelectorAll('.diag-opt');
-    buttons.forEach(function(b, i){
-      b.disabled = true;
-      if(i === q.correct) b.classList.add('diag-correct');
-      else if(i === answerIdx) b.classList.add('diag-wrong');
-    });
-    if(isCorrect) soundOk(); else soundNg();
-    // 1.2s delay pa sljedeće
-    setTimeout(function(){
-      diagState.idx++;
-      diagRender();
-      if(diagState.idx >= DIAG_QUESTIONS.length) diagFinish();
-    }, 1200);
-  } else {
-    // Skipped — odmah sljedeće
-    diagState.idx++;
-    if(diagState.idx >= DIAG_QUESTIONS.length) diagFinish();
-    else diagRender();
-  }
-}
-
+${DIAG_TEMA_SCRIPT}
 function diagFinish(){
   var n = diagState.correct;
   var msgEl = document.getElementById('diag-res-msg');

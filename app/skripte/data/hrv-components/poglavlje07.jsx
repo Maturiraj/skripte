@@ -29,6 +29,7 @@ import {
 } from './H07_Components';
 
 import { lektiraHtml, katalogUrl, prviIspit } from './hrvKatalog';
+import { DIAG_TEMA_PRESKOK, DIAG_TEMA_OBRAZLOZENJE, DIAG_TEMA_SCRIPT } from './hrvDijagnostikaTeme';
 
 const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
 <!-- Scroll progress bar (v2 upgrade) -->
@@ -265,24 +266,22 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
           <button type="button" class="diag-btn diag-btn-ghost" onclick="diagSkip()">Preskoči — odmah na sadržaj ↓</button>
         </div>
       </div>
-      <div class="diag-question" hidden>
+      <div class="diag-quiz diag-question">
         <div class="diag-q-head">
           <span class="diag-q-count">Pitanje <span id="diag-idx">1</span>/<span id="diag-total">5</span></span>
           <span class="diag-q-topic" id="diag-topic">—</span>
         </div>
-        <div class="diag-q-text" id="diag-q">—</div>
+        <div class="diag-q-text" id="diag-q" tabindex="-1">—</div>
         <div class="diag-opts" id="diag-opts"></div>
-        <div class="diag-skip-q-row">
-          <button type="button" class="diag-skip-q" onclick="diagAnswer(null)">Ne znam — sljedeće</button>
-        </div>
-        <div class="diag-explain" id="diag-explain" hidden></div>
+${DIAG_TEMA_PRESKOK}
+${DIAG_TEMA_OBRAZLOZENJE}
       </div>
-      <div class="diag-result" hidden>
+      <div class="diag-result">
         <div class="diag-res-header">
           <div class="diag-res-ico" id="diag-res-ico">🎯</div>
           <div>
             <div class="diag-res-title" id="diag-res-title">Tvoj rezultat</div>
-            <div class="diag-res-msg" id="diag-res-msg">—</div>
+            <div class="diag-res-msg" id="diag-res-msg" tabindex="-1">—</div>
           </div>
           <div class="diag-res-num"><span id="diag-correct">0</span>/5</div>
         </div>
@@ -2724,7 +2723,8 @@ var DIAG_QUESTIONS = [
     q: "Tko je autor romana Zločin i kazna?",
     opts: ["Lav Tolstoj", "Ivan Turgenjev", "Fjodor Dostojevski", "Nikolaj Gogolj"],
     correct: 2,
-    topic: "Dostojevski — autor"
+    topic: "Dostojevski — autor",
+    exp: "Zločin i kazna roman je Fjodora Dostojevskog. Prati Raskoljnikova od pripreme ubojstva do istrage, priznanja i kazne."
   },
   {
     q: "Koja je kompozicija Zločina i kazne?",
@@ -2735,7 +2735,8 @@ var DIAG_QUESTIONS = [
       "8 knjiga u stihovima"
     ],
     correct: 1,
-    topic: "Kompozicija romana"
+    topic: "Kompozicija romana",
+    exp: "Nakon šest dijelova slijedi epilog. On prikazuje Raskoljnikovljev život na robiji u Sibiru i naznačuje početak njegove promjene."
   },
   {
     q: "Na koje dvije skupine Raskoljnikov dijeli ljude u članku O zločinu?",
@@ -2746,7 +2747,8 @@ var DIAG_QUESTIONS = [
       "Na krivce i svjedoke"
     ],
     correct: 2,
-    topic: "Obični i neobični ljudi"
+    topic: "Obični i neobični ljudi",
+    exp: "U razgovoru s Porfirijem Raskoljnikov obrazlaže da obični ljudi poštuju postojeći poredak. Prema njegovoj teoriji, neobični mogu prijeći preko zakona ako je to nužno za ostvarenje njihove ideje."
   },
   {
     q: 'Koju scenu Sonja čita Raskoljnikovu?',
@@ -2757,10 +2759,11 @@ var DIAG_QUESTIONS = [
       "Posljednju večeru"
     ],
     correct: 1,
-    topic: "Biblijska simbolika"
+    topic: "Biblijska simbolika",
+    exp: "Sonja u četvrtom dijelu čita iz Ivanova evanđelja o Lazarovu uskrsnuću. Prizor povezuje njihov razgovor s mogućnošću Raskoljnikovljeve moralne obnove."
   },
   {
-    q: "Tko je Raskoljnikovljev 'dvojnik' u romanu?",
+    q: "Koji se lik može tumačiti kao Raskoljnikovljev dvojnik zbog svojih prijestupa i samoubojstva?",
     opts: [
       "Porfirij Petrovič",
       "Razumihin",
@@ -2768,7 +2771,8 @@ var DIAG_QUESTIONS = [
       "Marmeladov"
     ],
     correct: 2,
-    topic: "Dvojnik"
+    topic: "Dvojnik",
+    exp: "Svidrigajlov je jedan od likova koji se mogu čitati kao Raskoljnikovljevi dvojnici. Njegovi prijestupi i samoubojstvo omogućuju usporedbu s putom koji Raskoljnikov nastavlja nakon priznanja."
   }
 ];
 
@@ -2799,63 +2803,7 @@ function diagRestart(){
   diagStart();
 }
 
-function diagRender(){
-  var q = DIAG_QUESTIONS[diagState.idx];
-  if(!q) return diagFinish();
-  var qEl = document.getElementById('diag-q');
-  var optsEl = document.getElementById('diag-opts');
-  var idxEl = document.getElementById('diag-idx');
-  var topicEl = document.getElementById('diag-topic');
-  if(qEl) qEl.textContent = q.q;
-  if(idxEl) idxEl.textContent = (diagState.idx + 1);
-  if(topicEl) topicEl.textContent = q.topic || '—';
-  if(optsEl){
-    optsEl.innerHTML = '';
-    q.opts.forEach(function(opt, i){
-      var btn = document.createElement('button');
-      btn.type = 'button';
-      btn.className = 'diag-opt';
-      btn.textContent = opt;
-      btn.onclick = function(){ diagAnswer(i) };
-      optsEl.appendChild(btn);
-    });
-  }
-}
-
-function diagAnswer(answerIdx){
-  var q = DIAG_QUESTIONS[diagState.idx];
-  var isCorrect = (answerIdx === q.correct);
-  diagState.answered.push({
-    topic: q.topic,
-    correct: isCorrect,
-    skipped: (answerIdx === null)
-  });
-  if(isCorrect) diagState.correct++;
-
-  // Visual feedback
-  var optsEl = document.getElementById('diag-opts');
-  if(optsEl && answerIdx !== null){
-    var buttons = optsEl.querySelectorAll('.diag-opt');
-    buttons.forEach(function(b, i){
-      b.disabled = true;
-      if(i === q.correct) b.classList.add('diag-correct');
-      else if(i === answerIdx) b.classList.add('diag-wrong');
-    });
-    if(isCorrect) soundOk(); else soundNg();
-    // 1.2s delay pa sljedeće
-    setTimeout(function(){
-      diagState.idx++;
-      diagRender();
-      if(diagState.idx >= DIAG_QUESTIONS.length) diagFinish();
-    }, 1200);
-  } else {
-    // Skipped — odmah sljedeće
-    diagState.idx++;
-    if(diagState.idx >= DIAG_QUESTIONS.length) diagFinish();
-    else diagRender();
-  }
-}
-
+${DIAG_TEMA_SCRIPT}
 function diagFinish(){
   var n = diagState.correct;
   var msgEl = document.getElementById('diag-res-msg');

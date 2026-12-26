@@ -30,6 +30,7 @@ import CitatnikH09 from './H09_CitatnikTab';
 import PojmovnikH09 from './H09_PojmovnikTab';
 
 import { lektiraHtml, katalogUrl, prviIspit } from './hrvKatalog';
+import { DIAG_TEMA_PRESKOK, DIAG_TEMA_OBRAZLOZENJE, DIAG_TEMA_SCRIPT } from './hrvDijagnostikaTeme';
 
 const BODY_HTML = `<a href="#main" class="skip-link">Preskoči na sadržaj</a>
 
@@ -300,14 +301,16 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskoči na sadržaj</a>
           <div class="diag-prog-num"><span id="diag-correct">0</span> točno</div>
         </div>
         <div class="diag-topic" id="diag-topic">—</div>
-        <div class="diag-q" id="diag-q">—</div>
+        <div class="diag-q" id="diag-q" tabindex="-1">—</div>
         <div class="diag-opts" id="diag-opts"></div>
+${DIAG_TEMA_PRESKOK}
+${DIAG_TEMA_OBRAZLOZENJE}
       </div>
 
       <!-- STANJE 3: RESULT -->
       <div class="diag-result">
         <div class="diag-res" id="diag-res">
-          <div class="diag-res-msg" id="diag-res-msg"></div>
+          <div class="diag-res-msg" id="diag-res-msg" tabindex="-1"></div>
           <div class="diag-rec" id="diag-rec"></div>
           <button type="button" class="diag-btn diag-btn-ghost" style="margin-top:12px" onclick="diagRestart()">🔁 Ponovi dijagnostiku</button>
         </div>
@@ -4687,7 +4690,8 @@ var DIAG_QUESTIONS = [
     q: "Tko je autor romana Stranac?",
     opts: ["Jean-Paul Sartre", "Albert Camus", "André Malraux", "Marcel Proust"],
     correct: 1,
-    topic: "Camus — autor"
+    topic: "Camus — autor",
+    exp: "Stranac je roman Alberta Camusa. Meursault u prvom licu pripovijeda o događajima prije i poslije ubojstva."
   },
   {
     q: "Kada je objavljen Stranac (L'Étranger)?",
@@ -4698,7 +4702,8 @@ var DIAG_QUESTIONS = [
       "1957. godine"
     ],
     correct: 1,
-    topic: "Datacija djela"
+    topic: "Datacija djela",
+    exp: "Stranac je prvi put objavljen na francuskome 1942. godine. Iste je godine objavljen i Camusov esej Mit o Sizifu."
   },
   {
     q: "Koliko dijelova ima roman Stranac?",
@@ -4709,10 +4714,11 @@ var DIAG_QUESTIONS = [
       "5 dijelova"
     ],
     correct: 0,
-    topic: "Kompozicija"
+    topic: "Kompozicija",
+    exp: "Prvi dio počinje viješću o majčinoj smrti i završava ubojstvom na plaži. Drugi prati uhićenje, suđenje i Meursaultovo čekanje smaknuća."
   },
   {
-    q: 'Što Meursault navodi kao razlog ubojstva Arapina?',
+    q: 'Na što se Meursault poziva kada na suđenju pokušava objasniti ubojstvo?',
     opts: [
       "Ljubomoru",
       "Politički sukob",
@@ -4720,7 +4726,8 @@ var DIAG_QUESTIONS = [
       "Samoobranu"
     ],
     correct: 2,
-    topic: "Ključna scena"
+    topic: "Ključna scena",
+    exp: "Na suđenju se Meursault poziva na sunce. U prizoru na plaži naglašava vrućinu i zasljepljujući odsjaj, a njegovo objašnjenje sudu zvuči neuvjerljivo."
   },
   {
     q: "Tko dolazi u Meursaultovu ćeliju u finalu romana?",
@@ -4731,7 +4738,8 @@ var DIAG_QUESTIONS = [
       "Svećenik"
     ],
     correct: 3,
-    topic: "Finale"
+    topic: "Finale",
+    exp: "U završnom dijelu Meursault razgovara sa zatvorskim svećenikom. Odbija njegovu vjersku utjehu i razmišlja o smrti koja ga čeka."
   }
 ];
 
@@ -4767,65 +4775,7 @@ function diagRestart(){
   diagStart();
 }
 
-function diagRender(){
-  var q = DIAG_QUESTIONS[diagState.idx];
-  if(!q) return diagFinish();
-  var qEl = document.getElementById('diag-q');
-  var optsEl = document.getElementById('diag-opts');
-  var idxEl = document.getElementById('diag-idx');
-  var topicEl = document.getElementById('diag-topic');
-  var barEl = document.getElementById('diag-prog-bar');
-  if(qEl) qEl.textContent = q.q;
-  if(idxEl) idxEl.textContent = (diagState.idx + 1);
-  if(topicEl) topicEl.textContent = q.topic || '—';
-  if(barEl) barEl.style.width = (diagState.idx / DIAG_QUESTIONS.length * 100) + '%';
-  if(optsEl){
-    optsEl.innerHTML = '';
-    q.opts.forEach(function(opt, i){
-      var btn = document.createElement('button');
-      btn.type = 'button';
-      btn.className = 'diag-opt';
-      btn.textContent = opt;
-      btn.onclick = function(){ diagAnswer(i) };
-      optsEl.appendChild(btn);
-    });
-  }
-}
-
-function diagAnswer(answerIdx){
-  var q = DIAG_QUESTIONS[diagState.idx];
-  var isCorrect = (answerIdx === q.correct);
-  diagState.answered.push({
-    topic: q.topic,
-    correct: isCorrect,
-    skipped: (answerIdx === null)
-  });
-  if(isCorrect) diagState.correct++;
-
-  // Visual feedback
-  var optsEl = document.getElementById('diag-opts');
-  if(optsEl && answerIdx !== null){
-    var buttons = optsEl.querySelectorAll('.diag-opt');
-    buttons.forEach(function(b, i){
-      b.disabled = true;
-      if(i === q.correct) b.classList.add('diag-correct');
-      else if(i === answerIdx) b.classList.add('diag-wrong');
-    });
-    if(isCorrect) soundOk(); else soundNg();
-    // 1.2s delay pa sljedeće
-    setTimeout(function(){
-      diagState.idx++;
-      diagRender();
-      if(diagState.idx >= DIAG_QUESTIONS.length) diagFinish();
-    }, 1200);
-  } else {
-    // Skipped — odmah sljedeće
-    diagState.idx++;
-    if(diagState.idx >= DIAG_QUESTIONS.length) diagFinish();
-    else diagRender();
-  }
-}
-
+${DIAG_TEMA_SCRIPT}
 function diagFinish(){
   var n = diagState.correct;
   var msgEl = document.getElementById('diag-res-msg');

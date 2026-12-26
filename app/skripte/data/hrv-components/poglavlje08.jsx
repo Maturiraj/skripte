@@ -29,6 +29,7 @@ import {
 } from './H08_Components';
 
 import { lektiraHtml, katalogUrl, prviIspit } from './hrvKatalog';
+import { DIAG_TEMA_PRESKOK, DIAG_TEMA_OBRAZLOZENJE, DIAG_TEMA_SCRIPT } from './hrvDijagnostikaTeme';
 
 const BODY_HTML = `<a href="#main" class="skip-link">Preskoči na sadržaj</a>
 
@@ -281,24 +282,22 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskoči na sadržaj</a>
           <button type="button" class="diag-btn diag-btn-ghost" onclick="diagSkip()">Preskoči — odmah na sadržaj ↓</button>
         </div>
       </div>
-      <div class="diag-question" hidden>
+      <div class="diag-quiz diag-question">
         <div class="diag-q-head">
           <span class="diag-q-count">Pitanje <span id="diag-idx">1</span>/<span id="diag-total">5</span></span>
           <span class="diag-q-topic" id="diag-topic">—</span>
         </div>
-        <div class="diag-q-text" id="diag-q">—</div>
+        <div class="diag-q-text" id="diag-q" tabindex="-1">—</div>
         <div class="diag-opts" id="diag-opts"></div>
-        <div class="diag-skip-q-row">
-          <button type="button" class="diag-skip-q" onclick="diagAnswer(null)">Ne znam — sljedeće</button>
-        </div>
-        <div class="diag-explain" id="diag-explain" hidden></div>
+${DIAG_TEMA_PRESKOK}
+${DIAG_TEMA_OBRAZLOZENJE}
       </div>
-      <div class="diag-result" hidden>
+      <div class="diag-result">
         <div class="diag-res-header">
           <div class="diag-res-ico" id="diag-res-ico">📊</div>
           <div>
             <div class="diag-res-title" id="diag-res-title">Tvoj rezultat</div>
-            <div class="diag-res-msg" id="diag-res-msg">—</div>
+            <div class="diag-res-msg" id="diag-res-msg" tabindex="-1">—</div>
           </div>
           <div class="diag-res-num"><span id="diag-correct">0</span>/5</div>
         </div>
@@ -5351,7 +5350,8 @@ var DIAG_QUESTIONS = [
     q: "Tko je autor pripovijetke Preobražaj?",
     opts: ["Thomas Mann", "Franz Kafka", "Hermann Hesse", "Robert Musil"],
     correct: 1,
-    topic: "Kafka — autor"
+    topic: "Kafka — autor",
+    exp: "Franz Kafka autor je pripovijetke o Gregoru Samsi. Obiteljski odnosi postupno se mijenjaju nakon Gregorove preobrazbe."
   },
   {
     q: "Kada je objavljen Preobražaj?",
@@ -5362,7 +5362,8 @@ var DIAG_QUESTIONS = [
       "1932. godine"
     ],
     correct: 1,
-    topic: "Datacija djela"
+    topic: "Datacija djela",
+    exp: "Kafka je pripovijetku napisao 1912. godine. Prvi je put objavljena 1915., dok je autor još bio živ."
   },
   {
     q: "Koliko dijelova ima pripovijetka Preobražaj?",
@@ -5373,7 +5374,8 @@ var DIAG_QUESTIONS = [
       "5 dijela"
     ],
     correct: 1,
-    topic: "Kompozicija"
+    topic: "Kompozicija",
+    exp: "U prvom se dijelu otkriva Gregorova preobrazba, u drugom se zaoštrava obiteljski sukob, a u trećem slijede Gregorova smrt i reakcija obitelji."
   },
   {
     q: 'Čime otac gađa Gregora u II. dijelu?',
@@ -5384,7 +5386,8 @@ var DIAG_QUESTIONS = [
       "Cipelama"
     ],
     correct: 2,
-    topic: "Ključna scena"
+    topic: "Ključna scena",
+    exp: "Otac baca jabuke dok tjera Gregora natrag u sobu. Jedna mu ostaje zabijena u leđima, a rana mu nakon toga otežava kretanje."
   },
   {
     q: "Što Gregora privlači iz sobe u III. dijelu?",
@@ -5395,7 +5398,8 @@ var DIAG_QUESTIONS = [
       "Glas majke"
     ],
     correct: 0,
-    topic: "Glazba i ljudskost"
+    topic: "Glazba i ljudskost",
+    exp: "U trećem dijelu Grete svira pred podstanarima. Gregor izlazi iz sobe privučen njezinom svirkom."
   }
 ];
 
@@ -5426,63 +5430,7 @@ function diagRestart(){
   diagStart();
 }
 
-function diagRender(){
-  var q = DIAG_QUESTIONS[diagState.idx];
-  if(!q) return diagFinish();
-  var qEl = document.getElementById('diag-q');
-  var optsEl = document.getElementById('diag-opts');
-  var idxEl = document.getElementById('diag-idx');
-  var topicEl = document.getElementById('diag-topic');
-  if(qEl) qEl.textContent = q.q;
-  if(idxEl) idxEl.textContent = (diagState.idx + 1);
-  if(topicEl) topicEl.textContent = q.topic || '—';
-  if(optsEl){
-    optsEl.innerHTML = '';
-    q.opts.forEach(function(opt, i){
-      var btn = document.createElement('button');
-      btn.type = 'button';
-      btn.className = 'diag-opt';
-      btn.textContent = opt;
-      btn.onclick = function(){ diagAnswer(i) };
-      optsEl.appendChild(btn);
-    });
-  }
-}
-
-function diagAnswer(answerIdx){
-  var q = DIAG_QUESTIONS[diagState.idx];
-  var isCorrect = (answerIdx === q.correct);
-  diagState.answered.push({
-    topic: q.topic,
-    correct: isCorrect,
-    skipped: (answerIdx === null)
-  });
-  if(isCorrect) diagState.correct++;
-
-  // Visual feedback
-  var optsEl = document.getElementById('diag-opts');
-  if(optsEl && answerIdx !== null){
-    var buttons = optsEl.querySelectorAll('.diag-opt');
-    buttons.forEach(function(b, i){
-      b.disabled = true;
-      if(i === q.correct) b.classList.add('diag-correct');
-      else if(i === answerIdx) b.classList.add('diag-wrong');
-    });
-    if(isCorrect) soundOk(); else soundNg();
-    // 1.2s delay pa sljedeće
-    setTimeout(function(){
-      diagState.idx++;
-      diagRender();
-      if(diagState.idx >= DIAG_QUESTIONS.length) diagFinish();
-    }, 1200);
-  } else {
-    // Skipped — odmah sljedeće
-    diagState.idx++;
-    if(diagState.idx >= DIAG_QUESTIONS.length) diagFinish();
-    else diagRender();
-  }
-}
-
+${DIAG_TEMA_SCRIPT}
 function diagFinish(){
   var n = diagState.correct;
   var msgEl = document.getElementById('diag-res-msg');

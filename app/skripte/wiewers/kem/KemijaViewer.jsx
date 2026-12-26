@@ -69,8 +69,8 @@ function SkriptaPoPoglavljima({ onOpen }) {
 }
 
 // Prikaz modula je u ../shared/StructuredSkriptaViewer.jsx; K01–K20 su zasebna cjelina iznad modula.
-export default function KemijaViewer({ subject, onBack }) {
-  const [poglavlje, setPoglavlje] = useState(null)
+export default function KemijaViewer({ subject, onBack, chapter }) {
+  const [poglavlje, setPoglavlje] = useState(() => KEM_POGLAVLJA_META.find((p) => p.id === chapter) || null)
 
   if (poglavlje) return <Poglavlje key={poglavlje.id} meta={poglavlje} onBack={() => setPoglavlje(null)} />
 

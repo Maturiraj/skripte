@@ -8617,18 +8617,42 @@ function d0Show(){
   const cnt=document.getElementById('d0correct');
   if(cnt)cnt.textContent=\`\${d0score} točno\`;
   const text=document.getElementById('d0text');
-  if(text)text.textContent=q.q;
+  if(text){
+    text.textContent=q.q;
+    text.tabIndex=-1;
+    text.focus();
+  }
   const opts=document.getElementById('d0opts');
   if(!opts)return;
-  opts.innerHTML='';
+  opts.replaceChildren();
   q.o.forEach((o,i)=>{
     const btn=document.createElement('button');
+    btn.type='button';
     btn.className='diag-opt';btn.textContent=o;
     btn.onclick=()=>{
-      opts.querySelectorAll('.diag-opt').forEach(b=>b.onclick=null);
-      if(i===q.t){btn.classList.add('correct');d0score++;}
-      else{btn.classList.add('wrong');opts.querySelectorAll('.diag-opt')[q.t].classList.add('correct');}
-      setTimeout(()=>{d0idx++;d0Show();},900);
+      if(btn.disabled)return;
+      const choices=opts.querySelectorAll('.diag-opt');
+      choices.forEach(choice=>choice.disabled=true);
+      choices[q.t].classList.add('correct');
+      if(i===q.t)d0score++;
+      else btn.classList.add('wrong');
+      if(cnt)cnt.textContent=\`\${d0score} točno\`;
+
+      const feedback=document.createElement('p');
+      feedback.setAttribute('role','status');
+      feedback.textContent=(i===q.t?'Točno! ':'Točan odgovor je „'+q.o[q.t]+'”. ')+(q.e||'');
+      const next=document.createElement('button');
+      next.type='button';
+      next.className='nb-btn primary';
+      next.textContent=d0idx+1===DIAG0_Q.length?'Prikaži rezultat':'Sljedeće pitanje';
+      next.onclick=()=>{
+        if(next.disabled)return;
+        next.disabled=true;
+        d0idx++;
+        d0Show();
+      };
+      opts.append(feedback,next);
+      next.focus({preventScroll:true});
     };
     opts.appendChild(btn);
   });
@@ -8650,7 +8674,10 @@ function diag0End(){
     msg='💪 Nije panika — leksikologija ima logiku. Krećemo s <strong>Teorijom (Tab 0)</strong>. Najbitniji su frazemi i slojevi leksika — sigurno se traže na maturi.';
     btnTxt='📖 Teorija →'; btnTab=0;
   }
-  document.getElementById('d0rtitle').textContent=\`\${d0score} / \${DIAG0_Q.length} — \${pct}%\`;
+  const title=document.getElementById('d0rtitle');
+  title.textContent=\`\${d0score} / \${DIAG0_Q.length} — \${pct}%\`;
+  title.tabIndex=-1;
+  title.focus();
   document.getElementById('d0rdesc').innerHTML=msg;
   const btn=document.getElementById('d0rbtn');
   if(btn){btn.textContent=btnTxt;btn.onclick=()=>sw(btnTab);}

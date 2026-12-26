@@ -4,6 +4,7 @@ import { useEffect, useRef, useState } from 'react'
 import Link from 'next/link'
 import { katalogUrl } from '../data/hrv-components/hrvKatalog'
 import styles from './Vjezbe.module.css'
+import Dokaz from './Dokaz'
 
 function Passage({ text }) {
   const rows = text.split('\n').filter(line => line.includes('|') && !line.startsWith('|---'))
@@ -126,6 +127,7 @@ export default function Vjezbe({ slug, chapter }) {
         </div>
         {repeat !== -1 && repeat !== index && <button type="button" onClick={() => go(repeat)}>Ponovi zadatak {repeat+1}</button>}
       </article>
+      <Dokaz key={task.id} id={task.id} />
       <a href={katalogUrl} target="_blank" rel="noopener noreferrer">NCVVO · Ispitni katalog 2026./2027.</a>
     </div>
   </main>

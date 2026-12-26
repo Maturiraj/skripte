@@ -1,0 +1,253 @@
+// S-D02 · Razine analize i razvoj društava.
+// Tekst, primjeri i zadatci su autorski; brojke u primjerima su izmišljene.
+const poglavlje = {
+  broj: 2,
+  oznaka: 'S-D02',
+  naslov: 'Razine analize i razvoj društava',
+  uvod: 'Šutnja za obiteljskim stolom i nezaposlenost u cijeloj zemlji mogu biti dio iste priče. Ovdje učiš promatrati društvo izbliza i iz daljine, povezati ta dva pogleda i pratiti kako su se društva mijenjala od skupina lovaca do umreženoga svijeta.',
+  trajanje: '75 min',
+
+  dijagnostika: [
+    { q: 'Koje se istraživanje ponajprije bavi mikrorazinom?', o: ['usporedba stope nezaposlenosti u državama', 'promatranje kako učenici zauzimaju mjesta u razredu', 'analiza promjena obrazovnoga sustava kroz stoljeće', 'usporedba raspodjele dohotka u dvjema državama'], t: 1, exp: 'Mikrorazina obuhvaća neposredne odnose među ljudima u svakodnevnim situacijama. Ostala pitanja odnose se na velike sustave.', lekcija: 'razine' },
+    { q: 'Što je društveni status?', o: ['položaj koji osoba zauzima u društvu', 'ponašanje koje se očekuje od osobe', 'skup ljudi koji se trenutačno okupio', 'mišljenje koje osoba ima o sebi'], t: 0, exp: 'Status je položaj, primjerice učenik ili majka. Uloga je ponašanje koje se od nositelja toga položaja očekuje.', lekcija: 'struktura' },
+    { q: 'Nezaposlena osoba prestane se viđati s prijateljima. Kako sociolog to može povezati sa širim društvom?', o: ['Povlačenje je samo stvar njezina karaktera.', 'Šire društvo ne utječe na prijateljstva.', 'Gubitak posla u regiji može mijenjati i svakodnevne odnose.', 'Jedan slučaj dokazuje stanje cijeloga gospodarstva.'], t: 2, exp: 'Promjene na tržištu rada mogu utjecati na novac, vrijeme i samopouzdanje, a time i na odnose. Jedan slučaj pritom ništa ne dokazuje o cijelom društvu.', lekcija: 'veza' },
+    { q: 'Od čega su ljudi živjeli najveći dio svoje povijesti?', o: ['od ratarstva s plugom', 'od stočarstva na pašnjacima', 'od rada u manufakturama', 'od lova i sakupljanja'], t: 3, exp: 'Poljoprivreda se pojavila prije otprilike 12 000 godina, a naša vrsta postoji približno 300 000 godina.', lekcija: 'predindustrijska' },
+    { q: 'Što je ponajprije obilježilo prijelaz u industrijsko društvo?', o: ['pripitomljavanje prvih životinja', 'strojna proizvodnja u tvornicama', 'prevlast usluga nad proizvodnjom', 'povezivanje svijeta internetom'], t: 1, exp: 'Industrijsko društvo temelji se na strojevima, novim izvorima energije i tvorničkom radu.', lekcija: 'moderna' },
+  ],
+
+  lekcije: [
+    {
+      id: 'razine',
+      naslov: 'Izbliza i iz daljine: mikrorazina i makrorazina',
+      pokriva: ['SOC-09-007'],
+      blokovi: [
+        { p: '**Razina analize** govori koliko široko sociolog gleda. Na **mikrorazini** proučava neposredne odnose pojedinaca i malih skupina: razgovore, geste, pravila ponašanja u dizalu, dogovor među prijateljima. Na **makrorazini** proučava velike cjeline i dugotrajne procese: gospodarstvo, obrazovni sustav, klase, državu, globalizaciju.' },
+        { p: 'Razlika nije u važnosti teme. Ljubav, nasilje, zdravlje ili obrazovanje mogu se proučavati na obje razine. Mijenjaju se **pitanje**, **jedinica promatranja** i najčešće **metoda**.' },
+        { tablica: { zaglavlje: ['', 'Mikrorazina', 'Makrorazina'], redci: [
+          ['što promatra', 'interakciju licem u lice i značenja koja joj ljudi pridaju', 'institucije, društvene slojeve, velike skupine i cijela društva'],
+          ['tipično pitanje', 'Kako se ljudi ponašaju i sporazumijevaju u ovoj situaciji?', 'Kako je društvo ustrojeno i kako se mijenja?'],
+          ['česte metode', 'promatranje, intervju', 'anketa na velikom uzorku, službena statistika, povijesna usporedba'],
+          ['pristupi', 'simbolički interakcionizam', 'funkcionalizam, konfliktne teorije'],
+          ['ograničenje', 'iz nekoliko situacija teško je zaključivati o cijelom društvu', 'lako se izgubi iz vida kako ljudi stvarno doživljavaju i tumače pravila'],
+        ] } },
+        { p: 'Metode iz tablice su česte, ali nisu obvezne. Anketa može ispitivati i ponašanje u maloj skupini, a promatranjem se može istraživati kako velika ustanova radi iznutra. Između dviju razina često se izdvaja i **mezorazina**: organizacije i lokalne zajednice, primjerice škola, poduzeće ili gradska četvrt.' },
+        { kljuc: ['Ista pojava, dva pitanja', 'Obrazovanje na mikrorazini: kako nastavnikova pohvala utječe na to javlja li se učenica na satu? Obrazovanje na makrorazini: koliko je upis na fakultet povezan s obrazovanjem roditelja u cijeloj državi?'] },
+        { primjer: {
+          id: 'pr-nasilje', pokriva: ['SOC-09-007'],
+          q: 'Zadana je tema „internetska komunikacija mladih”. Oblikuj jedno istraživačko pitanje za mikrorazinu i jedno za makrorazinu te za svako predloži metodu.',
+          koraci: ['Za mikrorazinu odabiremo konkretne osobe i njihovu interakciju: kako prijatelji u razrednoj grupi tumače kad netko pročita poruku, a ne odgovori?', 'To pitanje traži značenja, pa je prikladan intervju ili analiza razgovora uz pristanak sudionika.', 'Za makrorazinu odabiremo veliku skupinu i društvene razlike: razlikuje li se pristup internetu među mladima iz različitih regija i dohodovnih skupina?', 'To pitanje traži raširenost i razlike, pa je prikladna anketa na velikom uzorku ili službena statistika.'],
+          odgovor: 'Mikro: značenje neodgovorene poruke među prijateljima (intervju). Makro: razlike u pristupu internetu među skupinama mladih u državi (anketa ili statistika).',
+        } },
+        { greske: ['„Mikrorazina proučava nevažne sitnice.” I mali susreti pokazuju pravila, moć i očekivanja.', '„Makrorazina je svako istraživanje s mnogo ispitanika.” Presudno je pita li se o velikim strukturama i procesima, a ne samo broj ljudi.'] },
+        { provjera: { q: 'Istraživačica promatra kako se gosti i konobar dogovaraju tko sljedeći naručuje u punom kafiću. Na kojoj je to razini?', o: ['na makrorazini, jer je kafić dio gospodarstva', 'na makrorazini, jer pravila vrijede za sve', 'na mikrorazini, jer prati neposrednu interakciju', 'ni na jednoj, jer je situacija svakodnevna'], t: 2, exp: 'Predmet su neposredni dogovori sudionika u jednoj situaciji. To što je kafić dio gospodarstva ne mijenja razinu postavljenoga pitanja.' } },
+      ],
+    },
+    {
+      id: 'struktura',
+      naslov: 'Društvena struktura: od položaja do institucija',
+      pokriva: ['SOC-11-014', 'SOC-11-018'],
+      blokovi: [
+        { p: '**Društvena struktura** je razmjerno trajan uzorak položaja i odnosa među ljudima. Ne vidi se kao zgrada, ali se prepoznaje po tome što se ponašanje ponavlja i kad se ljudi zamijene: dođu novi učenici i nastavnici, a i dalje postoje sat, ocjena i očekivanja.' },
+        { tablica: { zaglavlje: ['Sastavnica', 'Što znači', 'Kako se vidi izbliza', 'Kako se vidi iz daljine'], redci: [
+          ['status', 'položaj u društvu', 'ti si u razredu učenik ili učenica', 'udio stanovništva koji se školuje'],
+          ['uloga', 'očekivano ponašanje uz status', 'pišeš zadaću i pitaš kad ne razumiješ', 'opća pravila o pravima i obvezama učenika'],
+          ['skupina i mreža', 'ljudi povezani odnosima', 'društvo iz klupe koje razmjenjuje bilješke', 'raširene veze koje nekima olakšavaju put do posla'],
+          ['institucija', 'ustaljen sustav pravila za važnu društvenu potrebu', 'ispitivanje i ocjenjivanje na satu', 'obrazovni sustav države'],
+          ['slojevitost', 'nejednak pristup bogatstvu, moći i ugledu', 'tko si može platiti dodatne instrukcije', 'raspodjela dohotka i obrazovanja po slojevima'],
+        ] } },
+        { p: 'Mikrostrukturu čine odnosi u malom krugu, primjerice tko u skupini predlaže, tko odlučuje, a koga se rijetko pita. Makrostrukturu čine odnosi među institucijama, slojevima i drugim velikim skupinama. To nisu dva odvojena svijeta: učenik u klupi istodobno je dio prijateljske skupine, škole i obrazovnoga sustava.' },
+        { savjet: ['Test zamjene osoba', 'Zamisli da sve sudionike zamijene drugi ljudi. Ono što bi se i dalje očekivalo, poput pravila, položaja i uloga, pripada strukturi.'] },
+        { primjer: {
+          id: 'pr-bolnica', pokriva: ['SOC-11-014', 'SOC-11-018'],
+          q: 'Pacijent u ambulanti ustane kad uđe liječnica i ne prekida je, iako nešto nije razumio. Pokaži kako se u toj sceni susreću mikrorazina i makrorazina.',
+          koraci: ['Mikrorazina: dvoje ljudi razgovara; držanje, ton i šutnja pokazuju tko vodi razgovor.', 'Status i uloga: od pacijenta se očekuje da sluša, a od liječnice da procjenjuje i savjetuje.', 'Makrorazina: zdravstveni i obrazovni sustav daju liječnicima stručne ovlasti i ugled.', 'Povratni učinak: kad pacijent ne pita, takav se neravnopravan odnos ponavlja. Kad pacijenti redovito pitaju, a ustanove to potiču, odnos se može mijenjati.'],
+          odgovor: 'Šutnja u ambulanti nije samo osobna sramežljivost. Šire uređeni položaji i ugled struke oblikuju razgovor, a razgovor te položaje potvrđuje ili postupno mijenja.',
+        } },
+        { provjera: { q: 'Što od navedenoga najbolje pokazuje da škola ima društvenu strukturu?', o: ['Jedan je učenik danas neraspoložen.', 'Novi učenici preuzimaju postojeće uloge i pravila.', 'Dvoje prijatelja slučajno nosi istu majicu.', 'Jednom je zbog kvara izostalo zvono.'], t: 1, exp: 'Struktura je trajan uzorak položaja i očekivanja koji nadživljuje pojedine članove.' } },
+      ],
+    },
+    {
+      id: 'veza',
+      naslov: 'Kako se razine povezuju',
+      pokriva: ['SOC-11-014', 'SOC-11-018'],
+      blokovi: [
+        { p: 'Povezati razine znači pokazati **mehanizam**: kojim putem nešto veliko dolazi do svakodnevice i kako ono što ljudi svakodnevno čine utječe na veliko. Nije dovoljno navesti jedan mikroprimjer i jedan makroprimjer jedan pokraj drugoga.' },
+        { p: '**Od makrorazine prema mikrorazini:** struktura otvara i sužava mogućnosti. Zakoni, tržište rada, dohodak i kulturna očekivanja utječu na to koje izbore osoba ima, koliko oni stoje i što joj se čini uobičajenim. Struktura pritom ne određuje svaki postupak: ljudi u sličnim okolnostima mogu postupiti različito.' },
+        { p: '**Od mikrorazine prema makrorazini:** institucije postoje dok ljudi u skladu s njima djeluju. Svakim poštovanjem pravila ono se učvršćuje, a kad mnogi počnu postupati drukčije, udruže se i ishode nova pravila, struktura se mijenja. Jedan postupak rijetko je dovoljan. Sociolog Anthony Giddens to uzajamno djelovanje naziva **strukturacijom**: struktura je i uvjet i posljedica djelovanja.' },
+        { kljuc: ['Lanac za odgovor', 'šira okolnost → položaj i mogućnosti osobe → svakodnevno ponašanje → mnogo sličnih postupaka → učvršćivanje ili promjena šire okolnosti'] },
+        { p: 'C. Wright Mills razlikuje **osobne nevolje** i **javna pitanja**. Kad jedna osoba ne može platiti stanarinu, uzroci mogu biti osobni. Kad si to ne može priuštiti velik dio mladih u gradu, treba pitati o plaćama, ponudi stanova i stambenoj politici. Sociološka imaginacija povezuje te dvije razine.' },
+        { primjer: {
+          id: 'pr-reciklaza', pokriva: ['SOC-11-014', 'SOC-11-018'],
+          q: 'Izmišljeni primjer: grad uvede naplatu miješanoga otpada po količini. U jednoj zgradi susjedi počnu odvajati otpad i opominjati one koji to ne čine, a poslije zajedno zatraže više spremnika. Poveži razine u oba smjera.',
+          koraci: ['Makrookolnost: gradsko pravilo mijenja trošak bacanja neodvojenoga otpada.', 'Mikrorazina: ukućani mijenjaju navike, a susjedi razgovorom i opomenama stvaraju novo očekivanje.', 'Smjer prema gore: kad se slično događa u mnogim zgradama, odvajanje postaje uobičajeno ponašanje u gradu.', 'Zajednički zahtjev susjeda može promijeniti gradsku odluku o spremnicima.'],
+          odgovor: 'Pravilo grada mijenja ponašanje u zgradi, a udruženi postupci stanara učvršćuju pravilo i mogu ga doraditi. Veza zato ide u oba smjera.',
+        } },
+        { greske: ['„Struktura određuje sve.” Ona oblikuje mogućnosti, ali ljudi tumače pravila, prilagođavaju se i opiru im se.', '„Sve ovisi o osobnom izboru.” Izbori se donose među mogućnostima koje nisu svima jednake.', '„Poznajem jednu takvu osobu, dakle tako je u cijelom društvu.” Za tvrdnju o makrorazini trebaju podatci o mnogima.'] },
+        { provjera: { q: 'Koja rečenica zaista povezuje mikrorazinu i makrorazinu?', o: ['Ana već dugo traži posao, a država ima tržište rada i zakone.', 'Ana je uporna, pa ishod razgovora za posao ovisi samo o njoj.', 'Nezaposlenost je statistički broj, a Anina briga nema veze s njim.', 'Manjak radnih mjesta produljuje Anino traženje posla i život s roditeljima.'], t: 3, exp: 'Rečenica pokazuje put od šire okolnosti do svakodnevnoga života. Prva samo stavlja dvije činjenice jednu uz drugu.' } },
+      ],
+    },
+    {
+      id: 'predindustrijska',
+      naslov: 'Od lovaca i sakupljača do agrarnih društava',
+      pokriva: ['SOC-09-008'],
+      blokovi: [
+        { p: 'Društva se često razvrstavaju prema tome kako **pribavljaju hranu i druga dobra**, jer o tome ovise veličina zajednice, stalnost naselja, podjela rada i nejednakost. Takvu je podjelu razradio, među ostalima, sociolog Gerhard Lenski, koji je naglasio ulogu tehnologije.' },
+        { p: '**Lovačko-sakupljačka društva** žive od lova, ribolova i skupljanja plodova. To su uglavnom male pokretne skupine povezane srodstvom. Podjela rada najčešće se oslanja na dob i spol, a razlike u imovini i moći razmjerno su male jer se malo toga gomila, a dijeljenje hrane važno je za preživljavanje.' },
+        { p: 'Prije otprilike 12 000 godina na nekim se područjima, najprije na Bliskom istoku, počinju uzgajati biljke i pripitomljavati životinje. Ta se promjena zove **neolitska (poljoprivredna) revolucija**. Trajala je tisućama godina i događala se neovisno na više mjesta.' },
+        { p: '**Vrtlarska (hortikulturna) društva** uzgajaju biljke ručnim alatom, poput motike i štapa za sadnju. **Pastirska (stočarska) društva** žive od stada, često se sele za pašom i nastaju ondje gdje je ratarstvo teško. Ta dva tipa nisu nužno jedan poslije drugoga, nego su dvije prilagodbe različitom okolišu. Oba mogu stvarati viškove, pa rastu broj stanovnika i razlike među ljudima.' },
+        { p: '**Agrarna društva** obrađuju velika polja plugom koji vuče životinja, a često i natapanjem. Veći **višak** hrane omogućuje da dio ljudi ne obrađuje zemlju: nastaju obrtnici, trgovci, vojnici, svećenici i činovnici, rastu gradovi i države. Istodobno se vlasništvo nad zemljom i moć skupljaju u rukama manjine, pa nejednakost postaje izrazita.' },
+        { tablica: { zaglavlje: ['Tip društva', 'Glavni način opstanka', 'Naselja', 'Nejednakost'], redci: [
+          ['lovačko-sakupljačko', 'lov, ribolov, sakupljanje', 'mahom privremena', 'mala'],
+          ['vrtlarsko', 'uzgoj biljaka ručnim alatom', 'sela, katkad se premještaju', 'veća'],
+          ['pastirsko', 'uzgoj stada', 'često seljenje', 'veća, mjeri se i brojem grla'],
+          ['agrarno', 'ratarstvo s plugom', 'stalna sela i gradovi', 'izrazita'],
+        ] } },
+        { savjet: ['Ne kao stube', 'Tipovi su pojednostavljeni modeli. Nisu sva društva prošla isti slijed, različiti tipovi postoje istodobno, a „tehnološki složenije” ne znači „vrednije”. Bilo je i lovaca i ribara koji su živjeli u stalnim naseljima.'] },
+        { primjer: {
+          id: 'pr-visak', pokriva: ['SOC-09-008'],
+          q: 'Objasni kako je višak hrane mogao pridonijeti nastanku novih zanimanja i veće nejednakosti.',
+          koraci: ['Plug, vučna životinja i natapanje povećavaju urod.', 'Kad zemljoradnici proizvode više nego što sami troše, dio ljudi može se baviti drugim poslovima.', 'Višak se može pohraniti, oporezovati i prisvojiti.', 'Tko nadzire zemlju i zalihe, dobiva moć nad drugima, a ta se prednost može naslijediti.'],
+          odgovor: 'Višak je oslobodio dio ljudi za obrt, upravu, vjerske i vojne poslove, ali je omogućio i da manjina nadzire zalihe i zemlju.',
+        } },
+        { provjera: { q: 'Po čemu se agrarno društvo najjasnije razlikuje od vrtlarskoga?', o: ['po tome što tek agrarno uzgaja biljke', 'po obradi velikih polja plugom', 'po tome što nema vlasništva nad zemljom', 'po životu isključivo od stada'], t: 1, exp: 'Biljke uzgajaju oba tipa. Plug i životinjska vuča omogućuju obradu većih površina i veći višak.' } },
+      ],
+    },
+    {
+      id: 'moderna',
+      naslov: 'Industrijsko, postindustrijsko i informacijsko društvo',
+      pokriva: ['SOC-09-008'],
+      blokovi: [
+        { p: '**Industrijsko društvo** nastaje s industrijskom revolucijom, koja počinje u Velikoj Britaniji u drugoj polovici 18. stoljeća i širi se nejednakom brzinom. Strojevi i novi izvori energije sele proizvodnju u tvornice. Ljudi odlaze sa sela u gradove (**urbanizacija**), rad i dom sve se više razdvajaju, podjela rada postaje složenija, a šire se plaćeni rad i javno školovanje.' },
+        { p: 'U **postindustrijskom društvu**, koje se u razvijenim zemljama oblikuje u drugoj polovici 20. stoljeća, većina zaposlenih radi u **uslugama**, a teorijsko znanje i stručnjaci dobivaju sve veću važnost (Daniel Bell). Industrija ne nestaje: velik dio proizvodnje automatizira se ili seli u druge zemlje.' },
+        { p: 'Naziv **informacijsko društvo** naglašava da obrada i prijenos informacija digitalnim mrežama prožimaju gospodarstvo i svakodnevicu (Manuel Castells govori i o umreženom društvu). Pojmovi postindustrijsko i informacijsko velikim se dijelom preklapaju: prvi ističe usluge i znanje, a drugi informacijsku tehnologiju i mreže.' },
+        { p: 'Povijesni razvoj pokazuje i vezu dviju razina. Tvornica je makropromjena gospodarstva, ali mijenja i obiteljski dan: vrijeme sve više određuje sat i smjena, a ne godišnje doba. Mreže su pak mnogima vratile dio posla u stan i ponovno približile rad i dom.' },
+        { primjer: {
+          id: 'pr-obitelj', pokriva: ['SOC-09-008'],
+          q: 'Izmišljeni primjer: prabaka je s obitelji obrađivala vlastito polje, djed je radio u smjenama u tvornici, a unuka od kuće održava mrežne stranice. Odredi kojim tipovima društva odgovaraju njihovi poslovi i što se pritom mijenjalo.',
+          koraci: ['Obiteljsko polje odgovara agrarnom načinu života: obitelj je proizvodna jedinica, a zemlja glavni resurs.', 'Smjena u tvornici odgovara industrijskom društvu: rad za plaću, stroj i strogo radno vrijeme izvan doma.', 'Održavanje mrežnih stranica usluga je temeljena na znanju i digitalnim mrežama, što odgovara postindustrijskom, odnosno informacijskom društvu.', 'Promijenili su se glavni resurs, mjesto rada i vještine koje se traže.'],
+          odgovor: 'Slijed je agrarno, industrijsko pa postindustrijsko (informacijsko) društvo; glavni resurs pomiče se od zemlje preko strojeva i kapitala prema znanju i informacijama.',
+        } },
+        { greske: ['„U postindustrijskom društvu ništa se ne proizvodi.” Hrana i stvari i dalje se proizvode, ali to zapošljava manji udio radnika.', '„Cijeli svijet danas živi u istom tipu društva.” Načini rada razlikuju se među zemljama i unutar njih.'] },
+        { provjera: { q: 'U zamišljenoj zemlji većina zaposlenih radi u obrazovanju, zdravstvu, financijama i drugim uslugama. Na što to upućuje?', o: ['na agrarno društvo', 'na industrijsko društvo', 'na postindustrijsko društvo', 'na pastirsko društvo'], t: 2, exp: 'Prevlast uslužnih djelatnosti i stručnoga znanja glavno je obilježje postindustrijskoga društva.' } },
+      ],
+    },
+  ],
+
+  vjezbe: [
+    {
+      id: 'v-razine', vrsta: 'razvrstaj', naslov: 'S koje udaljenosti gledaš?', pokriva: ['SOC-09-007'],
+      q: 'Odredi na kojoj je razini postavljeno svako istraživačko pitanje.',
+      skupine: ['mikrorazina', 'makrorazina'],
+      stavke: [
+        ['Kako članovi obitelji za večerom odlučuju tko će pospremiti stol?', 0, 'Prati se neposredni dogovor u maloj skupini.'],
+        ['Kako se tijekom pedeset godina mijenjao udio razvedenih brakova u državi?', 1, 'Riječ je o dugotrajnoj promjeni u cijelom društvu.'],
+        ['Što za putnike znači kad netko sjedne tik do njih u praznom autobusu?', 0, 'Zanimaju nas značenja u neposrednoj situaciji.'],
+        ['Jesu li razlike u dohotku povezane s razlikama u zdravlju među regijama?', 1, 'Uspoređuju se velike skupine i društvene nejednakosti.'],
+        ['Kako nova učenica ulazi u razgovor skupine na odmoru?', 0, 'Predmet je interakcija licem u lice.'],
+        ['Kako automatizacija mijenja strukturu zanimanja u gospodarstvu?', 1, 'Promatra se velik proces koji mijenja cijelo tržište rada.'],
+      ],
+    },
+    {
+      id: 'v-slijed', vrsta: 'poredaj', naslov: 'Glavni slijed razvoja', pokriva: ['SOC-09-008'],
+      q: 'Poredaj tipove društva prema tome kad su se prvi put pojavili, od najstarijega.',
+      niz: ['lovačko-sakupljačko', 'vrtlarsko', 'agrarno', 'industrijsko', 'postindustrijsko'],
+      exp: 'Ljudi su najprije lovili i sakupljali, zatim uzgajali biljke ručnim alatom, a potom plugom. Industrija se javlja u 18. stoljeću, a prevlast usluga u 20. Pastirska društva nisu u nizu jer su usporedan put prilagodbe, a ni sva društva nisu prošla sve korake.',
+    },
+    {
+      id: 'v-tipovi', vrsta: 'razvrstaj', naslov: 'Prepoznaj tip društva', pokriva: ['SOC-09-008'],
+      q: 'Svaki izmišljeni opis pridruži tipu društva.',
+      skupine: ['lovačko-sakupljačko', 'pastirsko', 'agrarno', 'industrijsko'],
+      stavke: [
+        ['Mala skupina svakih nekoliko tjedana seli logor i dijeli ulov i plodove.', 0, 'Živi od onoga što nađe u prirodi i malo gomila.'],
+        ['Obitelji sele koze i ovce na ljetnu pašu, a bogatstvo mjere grlima.', 1, 'Opstanak se temelji na stadima.'],
+        ['Seljaci oru volovima, a dio uroda predaju vlasniku zemlje.', 2, 'Plug, višak i nejednako vlasništvo nad zemljom obilježja su agrarnoga društva.'],
+        ['Radnici dolaze u grad i u smjenama rade uz parne strojeve.', 3, 'Strojna proizvodnja u tvornici obilježje je industrijskoga društva.'],
+        ['Grad živi od žita s okolnih natapanih polja, a u njemu rade pisari i obrtnici.', 2, 'Poljoprivredni višak hrani ljude koji ne obrađuju zemlju.'],
+      ],
+    },
+    {
+      id: 'v-udjeli', vrsta: 'racun', naslov: 'Gdje ljudi rade?', pokriva: ['SOC-09-008'],
+      q: 'U izmišljenoj zemlji ima 400 000 zaposlenih: 20 000 u poljoprivredi, 100 000 u industriji i ostali u uslugama. Koliki je udio usluga, a koliki industrije?',
+      polja: [['usluge', 70, '%'], ['industrija', 25, '%']],
+      koraci: ['usluge: 400 000 − 20 000 − 100 000 = 280 000', '280 000 : 400 000 = 0,70 = 70 %', 'industrija: 100 000 : 400 000 = 0,25 = 25 %'],
+      exp: 'Velika većina radi u uslugama, što upućuje na postindustrijsko društvo. Industrija i dalje postoji i zapošljava četvrtinu radnika.',
+    },
+    {
+      id: 'v-san', vrsta: 'otvoreni', naslov: 'Premalo sna', pokriva: ['SOC-09-007'],
+      q: 'Tema je „spavanje učenika”. Postavi jedno pitanje na mikrorazini i jedno na makrorazini te objasni po čemu se razlikuju.',
+      kriteriji: ['mikropitanje odnosi se na neposredne odnose ili značenja u maloj skupini', 'makropitanje odnosi se na veliku skupinu, instituciju ili širi proces', 'razliku objašnjava širinom promatranja, a ne važnošću teme'],
+      ogledni: 'Mikro: kako dopisivanje u razrednoj grupi stvara očekivanje da se odgovara i kasno navečer? Makro: je li vrijeme početka nastave u školama u državi povezano s trajanjem sna učenika? Prvo pitanje prati odnose u maloj skupini, a drugo ustroj obrazovnoga sustava i mnogo ljudi.',
+    },
+    {
+      id: 'v-dostava', vrsta: 'otvoreni', naslov: 'Dostavljač i aplikacija', pokriva: ['SOC-11-014', 'SOC-11-018'],
+      q: 'Izmišljeni primjer: dostavljač posao dobiva preko aplikacije, plaćen je po dostavi i zato preskače odmor. Kolege se počnu dogovarati u zajedničkoj skupini. Poveži mikrorazinu i makrorazinu u oba smjera.',
+      kriteriji: ['navodi širu okolnost: način plaćanja, pravila platforme, tržište rada ili zakone', 'pokazuje kako ta okolnost oblikuje svakodnevno ponašanje i odnose dostavljača', 'pokazuje kako zajedničko djelovanje može potvrditi ili promijeniti širu okolnost', 'ne tvrdi da struktura određuje sve niti da sve ovisi samo o pojedincu'],
+      ogledni: 'Plaćanje po dostavi i pravila platforme potiču dostavljača da preskače odmor, iako o tempu donekle sam odlučuje. Dok svi tako rade, brz tempo postaje očekivan. Ako se dostavljači dogovore, zajednički zatraže drukčija pravila i dobiju potporu sindikata ili zakonodavca, njihovi svakodnevni razgovori mogu promijeniti uvjete rada u cijeloj djelatnosti.',
+    },
+    {
+      id: 'v-pitanje', vrsta: 'razvrstaj', naslov: 'Kojim smjerom ide utjecaj?', pokriva: ['SOC-11-014', 'SOC-11-018'],
+      q: 'Odredi pokazuje li primjer utjecaj šire strukture na svakodnevicu ili utjecaj djelovanja ljudi na strukturu.',
+      skupine: ['makro → mikro', 'mikro → makro'],
+      stavke: [
+        ['Zbog skupih stanova par dulje živi s roditeljima i s njima dogovara kućna pravila.', 0, 'Stambeno tržište mijenja odnose u domu.'],
+        ['Roditelji iz mnogih škola udruže se i ishode promjenu pravila o prijevozu učenika.', 1, 'Zajedničko djelovanje mijenja institucionalno pravilo.'],
+        ['Novi zakon o radnom vremenu trgovina mijenja kako obitelj provodi nedjelju.', 0, 'Zakon kao šira okolnost mijenja svakodnevne navike.'],
+        ['Sve više ljudi u svakodnevnom govoru odbija pogrdan naziv, pa ga napuste i ustanove.', 1, 'Mnogo sličnih postupaka mijenja širu normu.'],
+        ['Zatvaranje tvornice potakne svađe oko novca u mnogim domovima u gradu.', 0, 'Gospodarska promjena zahvaća odnose u obiteljima.'],
+      ],
+    },
+    {
+      id: 'v-prijelaz', vrsta: 'otvoreni', naslov: 'Od polja do tvornice', pokriva: ['SOC-09-008'],
+      q: 'Opiši dvije promjene koje donosi prijelaz iz agrarnoga u industrijsko društvo i jednu od njih poveži sa svakodnevnim životom obitelji.',
+      kriteriji: ['navodi promjenu u proizvodnji: strojevi, tvornice ili novi izvori energije', 'navodi društvenu promjenu, primjerice urbanizaciju, plaćeni rad, složeniju podjelu rada ili javno školovanje', 'jednu promjenu konkretno povezuje s obiteljskim životom'],
+      ogledni: 'Proizvodnja se seli s polja i iz radionica u tvornice sa strojevima, a mnogi odlaze u gradove. Rad se odvaja od doma: roditelji u određeno vrijeme odlaze na posao, pa se obiteljski dan uređuje prema smjeni, a sve više djece vrijeme provodi u školi.',
+    },
+  ],
+
+  kviz: [
+    { q: 'Što je glavno obilježje analize na mikrorazini?', o: ['usporedba gospodarstava velikih država svijeta', 'promatranje neposrednih odnosa među ljudima', 'praćenje promjena kroz više stoljeća', 'analiza raspodjele moći među slojevima'], t: 1, pokriva: ['SOC-09-007'], exp: 'Mikrorazina se bavi interakcijom licem u lice i malim skupinama. Ostale mogućnosti opisuju makrorazinu.' },
+    { q: 'Koje je pitanje o zdravlju postavljeno na makrorazini?', o: ['Kako se pacijent obraća liječniku tijekom pregleda?', 'Kako ukućani dogovaraju brigu o bolesnoj baki?', 'Kako se dostupnost liječnika razlikuje među regijama?', 'Što prijateljima znači kad netko taji bolest?'], t: 2, pokriva: ['SOC-09-007'], exp: 'Usporedba regija bavi se ustrojem zdravstvenoga sustava i velikim skupinama.' },
+    { q: 'Koja teorijska perspektiva ponajprije polazi od mikrorazine?', o: ['simbolički interakcionizam', 'strukturalni funkcionalizam', 'marksistička teorija klasa', 'teorija industrijskoga društva'], t: 0, pokriva: ['SOC-09-007'], exp: 'Simbolički interakcionizam proučava značenja koja nastaju u neposrednom međudjelovanju.' },
+    { q: 'Što pripada društvenoj strukturi?', o: ['trenutačno raspoloženje jedne osobe', 'slučajan susret dvoje neznanaca', 'boja zidova u školskoj učionici', 'trajni položaji i uloge u školi'], t: 3, pokriva: ['SOC-11-014', 'SOC-11-018'], exp: 'Struktura je razmjerno trajan uzorak položaja i odnosa koji ostaje i kad se ljudi zamijene.' },
+    { q: 'Koji odgovor pokazuje vezu od makrorazine prema mikrorazini?', o: ['Susjedi svojim zahtjevom mijenjaju gradsko pravilo.', 'Dvoje kolega dogovara tko će uzeti koju smjenu.', 'Rast stanarina tjera cimere na nova kućna pravila.', 'Država objavljuje podatke o broju stanovnika.'], t: 2, pokriva: ['SOC-11-014', 'SOC-11-018'], exp: 'Šira gospodarska okolnost mijenja odnose u kućanstvu. Prvi primjer ide u suprotnom smjeru.' },
+    { q: 'Kako svakodnevno djelovanje može utjecati na strukturu?', o: ['Jedan izbor odmah mijenja sve institucije.', 'Mnogo sličnih postupaka učvršćuje ili mijenja pravila.', 'Svakodnevno djelovanje nema širih posljedica.', 'Pravila se mijenjaju samo bez sudjelovanja ljudi.'], t: 1, pokriva: ['SOC-11-014', 'SOC-11-018'], exp: 'Institucije se održavaju ponovljenim djelovanjem, a mijenjaju kad ljudi trajnije i zajednički postupaju drukčije.' },
+    { q: 'Zašto učestalo zapošljavanje preko poznanstava povezuje dvije razine?', o: ['Osobne veze u zbroju utječu na to tko dolazi do kojih položaja.', 'Poznanstva su privatna stvar bez ikakva šireg učinka.', 'Zapošljavanje ovisi isključivo o zakonima države.', 'Svaka osoba ima jednako korisnu mrežu poznanika.'], t: 0, pokriva: ['SOC-11-014', 'SOC-11-018'], exp: 'Preporuke se događaju među pojedincima, ali kad su česte i nejednako dostupne, održavaju društvene nejednakosti.' },
+    { q: 'Zašto su lovačko-sakupljačka društva uglavnom imala male razlike u imovini?', o: ['jer su imala stroge pisane zakone o jednakosti', 'jer su obrađivala zajednička polja plugom', 'jer su sve dobivala trgovinom s gradovima', 'jer se malo gomilalo, a hrana se dijelila'], t: 3, pokriva: ['SOC-09-008'], exp: 'Pokretan način života i malen višak ograničavali su gomilanje, a dijeljenje je bilo važno za opstanak.' },
+    { q: 'Što obilježava vrtlarska društva?', o: ['uzgoj biljaka ručnim alatom', 'oranje plugom i životinjskom vučom', 'stalno seljenje sa stadima', 'strojna proizvodnja hrane'], t: 0, pokriva: ['SOC-09-008'], exp: 'Hortikulturna društva koriste motiku i štap za sadnju. Plug je obilježje agrarnih društava.' },
+    { q: 'Koja je tvrdnja o povijesnom razvoju društava točna?', o: ['Sva su društva prošla iste faze istim redom.', 'Danas postoji samo jedan tip društva na svijetu.', 'Tipovi su modeli, a društva se mijenjaju različitim putovima.', 'Pastirsko je društvo izravan nasljednik industrijskoga.'], t: 2, pokriva: ['SOC-09-008'], exp: 'Podjela pojednostavljuje stvarnost: različiti tipovi postoje istodobno i ne slijede nužno isti put.' },
+    { q: 'Koja promjena najbolje opisuje prijelaz iz industrijskoga u postindustrijsko društvo?', o: ['od sakupljanja plodova prema ratarstvu', 'od tvorničkoga rada prema uslugama i znanju', 'od ručnoga alata prema plugu i natapanju', 'od gradskoga života prema nomadskom'], t: 1, pokriva: ['SOC-09-008'], exp: 'U postindustrijskom društvu većina radi u uslugama, a stručno i teorijsko znanje dobiva veću ulogu.' },
+  ],
+
+  kartice: [
+    ['mikrorazina', 'proučavanje neposrednih odnosa pojedinaca i malih skupina'],
+    ['makrorazina', 'proučavanje institucija, velikih skupina, cijelih društava i dugotrajnih procesa'],
+    ['mezorazina', 'srednja razina: organizacije i lokalne zajednice'],
+    ['društvena struktura', 'razmjerno trajan uzorak položaja i odnosa među ljudima'],
+    ['status i uloga', 'status je položaj, a uloga ponašanje koje se uz njega očekuje'],
+    ['strukturacija', 'Giddensov pojam: struktura je i uvjet i posljedica djelovanja'],
+    ['osobna nevolja i javno pitanje', 'Millsovo razlikovanje teškoće pojedinca i problema povezanoga s ustrojem društva'],
+    ['lovačko-sakupljačko društvo', 'male, uglavnom pokretne skupine; lov, ribolov i sakupljanje'],
+    ['neolitska revolucija', 'prijelaz na uzgoj biljaka i životinja, od prije otprilike 12 000 godina'],
+    ['vrtlarsko i pastirsko društvo', 'uzgoj biljaka ručnim alatom; život od stada'],
+    ['agrarno društvo', 'ratarstvo s plugom, veliki višak, gradovi i izrazita nejednakost'],
+    ['industrijsko društvo', 'strojna tvornička proizvodnja i urbanizacija, od 18. stoljeća'],
+    ['postindustrijsko i informacijsko društvo', 'prevlast usluga i znanja; važnost informacijske tehnologije i mreža'],
+  ],
+
+  sazetak: [
+    ['Dvije razine', '**Mikro**: interakcije i značenja u malom krugu. **Makro**: institucije, slojevi, cijela društva i veliki procesi. Ista se tema može gledati na obje.'],
+    ['Struktura', 'Trajni statusi, uloge, skupine, institucije i slojevitost, vidljivi i u svakodnevnom susretu i u cijelom društvu.'],
+    ['Povezivanje razina', 'Makro → mikro: struktura otvara i sužava mogućnosti. Mikro → makro: ponovljeno i zajedničko djelovanje učvršćuje ili mijenja strukturu.'],
+    ['Predindustrijska društva', 'Lovačko-sakupljačko, vrtlarsko i pastirsko, agrarno. Veći višak donosi veće zajednice, nova zanimanja i veću nejednakost.'],
+    ['Moderna društva', 'Industrijsko: strojevi i tvornice. Postindustrijsko: usluge i znanje. Informacijsko: digitalne mreže.'],
+    ['Oprez', 'Tipovi su modeli, a ne obvezne stube ni ljestvica vrijednosti.'],
+  ],
+
+  ciljevi: [
+    ['Mogu opisati mikrorazinu i makrorazinu te istu pojavu promotriti na obje.', ['SOC-09-007']],
+    ['Mogu opisati povijesni razvoj društava od lovačko-sakupljačkih do informacijskih.', ['SOC-09-008']],
+    ['Mogu povezati mikrorazinu i makrorazinu društvene strukture u oba smjera na konkretnom primjeru.', ['SOC-11-014', 'SOC-11-018']],
+  ],
+}
+
+export default poglavlje

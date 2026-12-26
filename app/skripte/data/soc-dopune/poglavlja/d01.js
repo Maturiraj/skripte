@@ -1,0 +1,210 @@
+// S-D01 · Znanstveni pristup i etape istraživanja. Oznake u `pokriva` su ID-ovi zahtjeva.
+// Tekst, primjeri i zadatci su autorski. Svi brojčani podatci su izmišljeni primjeri.
+const poglavlje = {
+  broj: 1,
+  oznaka: 'S-D01',
+  naslov: 'Znanstveni pristup i etape istraživanja',
+  uvod: 'O društvu svatko ima neko mišljenje, jer u njemu živi. Sociologija polazi od istih pojava, ali traži provjerljiv odgovor. U ovom poglavlju učiš po čemu se znanstveni pristup razlikuje od zdravorazumskoga i kojim etapama teče sociološko istraživanje, od pitanja do zaključka.',
+  trajanje: '45 min',
+
+  dijagnostika: [
+    { q: 'Što je najvjerojatnije zdravorazumska tvrdnja?', o: ['„U anketi našega razreda 14 od 25 učenika putuje autobusom.”', '„Svi znaju da su mladi danas sebičniji nego prije.”', '„Provjerit ćemo razlikuju li se dvije skupine po navikama čitanja.”', '„Na temelju ovih podataka zasad ne možemo zaključiti uzrok.”'], t: 1, exp: 'Tvrdnja se poziva na to da „svi znaju”, uopćava na sve mlade i ne navodi podatke ni način provjere.', lekcija: 'pristupi' },
+    { q: 'Što znanstveniku znači da je tvrdnja provjerljiva?', o: ['da je iznosi stručna i ugledna osoba', 'da se s njom slaže većina ljudi', 'da se može usporediti s podatcima', 'da zvuči logično i poznato'], t: 2, exp: 'Provjerljiva tvrdnja govori što bismo trebali opaziti ako je točna, pa je podatci mogu poduprijeti ili opovrgnuti.', lekcija: 'pristupi' },
+    { q: 'Čime sociološko istraživanje počinje?', o: ['određivanjem problema', 'prikupljanjem podataka', 'obradom rezultata', 'pisanjem zaključka'], t: 0, exp: 'Najprije treba znati što se istražuje. Tek se tada mogu birati metoda, ispitanici i pitanja.', lekcija: 'etape' },
+    { q: 'Što je hipoteza?', o: ['konačan i dokazan odgovor istraživanja', 'popis svih prikupljenih podataka', 'način na koji se biraju ispitanici', 'pretpostavljen odgovor koji treba provjeriti'], t: 3, exp: 'Hipoteza se postavlja prije prikupljanja podataka, a istraživanje pokazuje podupiru li je podatci.', lekcija: 'etape' },
+    { q: 'Što istraživač radi ako podatci ne podupru njegovu hipotezu?', o: ['mijenja podatke dok se ne slože', 'pošteno to navede u zaključku', 'prešuti istraživanje', 'proglasi hipotezu točnom'], t: 1, exp: 'Nepotvrđena hipoteza valjan je rezultat. Iz nje se uči i ona može otvoriti novo pitanje.', lekcija: 'primjena' },
+  ],
+
+  lekcije: [
+    {
+      id: 'pristupi',
+      naslov: 'Zdrav razum i znanstveni pristup',
+      pokriva: ['SOC-09-004'],
+      blokovi: [
+        { p: '**Zdravorazumski pristup** je način na koji u svakodnevici tumačimo svijet: na temelju vlastitoga iskustva, onoga što smo čuli od drugih, običaja, medija i dojma da je nešto „očito”. Bez takva znanja ne bismo se mogli snalaziti. Problem nastaje kad ga uzmemo kao dokaz o tome kakvo je društvo.' },
+        { p: '**Znanstveni pristup** pitanje postavlja tako da se može provjeriti, podatke prikuplja planski, pokazuje kako je došao do zaključka i dopušta da se taj zaključak preispita. Sociologija je znanost ponajprije po tom postupku, a ne po tome što bi svaki njezin nalaz morao biti iznenađujuć.' },
+        { tablica: { zaglavlje: ['Obilježje', 'Zdravorazumski pristup', 'Znanstveni pristup'], redci: [
+          ['izvor znanja', 'osobno iskustvo, predaja, dojam, „svi to znaju”', 'sustavno prikupljeni podatci i dosadašnja istraživanja'],
+          ['postupak', 'slučajan i neplaniran', 'unaprijed planiran i opisan, pa ga drugi mogu ponoviti ili provjeriti'],
+          ['uopćavanje', 'iz nekoliko slučajeva na sve', 'samo onoliko koliko dopuštaju uzorak i podatci'],
+          ['odnos prema suprotnim primjerima', 'često se zanemare ili proglase iznimkom', 'namjerno se uzimaju u obzir'],
+          ['pojmovi', 'neodređeni („mladi”, „puno”, „loše”)', 'jasno određeni prije mjerenja'],
+          ['vrijednosni sud', 'lako se miješa s opisom', 'nastoji se odvojiti ono što jest od onoga što bi trebalo biti'],
+          ['zaključak', 'doživljava se kao siguran', 'privremen: vrijedi dok ga bolji podatci ne promijene'],
+        ] } },
+        { p: 'Zdrav razum nije uvijek u krivu. Neka se svakodnevna uvjerenja istraživanjem potvrde, neka samo djelomično, a neka nikako. Razlika je u tome što **prije provjere ne znamo** koja su koja. Osim toga, zdravorazumska uvjerenja mogu biti međusobno suprotna, poput „Suprotnosti se privlače” i „Svaka ptica svome jatu leti”. Obje zvuče mudro, ali ne kažu kada koja vrijedi.' },
+        { p: 'Sociološki pogled pritom pita i o **društvenim okolnostima**. Zdrav razum nezaposlenost jedne osobe lako objasni njezinom lijenošću. Sociolog će pitati i koliko ljudi u tom kraju traži posao, kakva se radna mjesta nude i kakvo obrazovanje traže.' },
+        { savjet: ['Četiri pitanja za svaku tvrdnju', '**Odakle to znamo? Na koga se odnosi? Kako bi se moglo provjeriti? Što bi pokazalo da nije točno?** Ako tvrdnja nema odgovor ni na jedno od njih, riječ je o dojmu, a ne o znanstvenom nalazu.'] },
+        { primjer: {
+          id: 'pr-pristupi', pokriva: ['SOC-09-004'],
+          q: 'Izmišljeni primjer: Marko kaže: „Mladi više ne čitaju. Moj brat nije otvorio knjigu cijelu godinu.” Pretvori to u znanstveni pristup.',
+          koraci: ['Prepoznaj slabost: jedan poznati slučaj uopćen je na sve mlade.', 'Odredi pojmove: „mladi” su, primjerice, učenici od 15 do 19 godina jedne škole, a „čitati” znači pročitati barem jednu knjigu izvan lektire u posljednjih 12 mjeseci.', 'Postavi provjerljivo pitanje: koliki je udio tih učenika čitao u tom smislu? Riječ „više” traži i usporedbu s ranijim podatcima prikupljenima na isti način.', 'Isplaniraj prikupljanje: anonimna anketa na učenicima odabranima iz svih razreda i smjerova.'],
+          odgovor: 'Umjesto suda o svim mladima dobivamo određeno pitanje, skupinu, mjeru i postupak. Zaključak smije vrijediti za istraženu školu, a tvrdnja o padu čitanja tek ako postoji usporediv raniji podatak.',
+        } },
+        { greske: ['„Znanstveno je sve što kaže stručnjak.” I stručnjak može iznijeti osobni dojam. Važni su postupak i dokazi.', '„Zdrav razum uvijek griješi.” Može biti točan, ali to se tek treba provjeriti.', '„Jedan primjer dokazuje pravilo.” Primjer može potaknuti pitanje, ali ne pokazuje koliko je pojava raširena.'] },
+        { provjera: { q: 'Koja rečenica najbolje pokazuje znanstveni pristup?', o: ['„Iz iskustva znam da je tako i nema potrebe za provjerom.”', '„Tako se oduvijek govorilo, pa je to sigurno provjereno.”', '„Poznajem dvoje takvih, dakle to vrijedi za cijelu skupinu.”', '„Prikupit ćemo podatke i vidjeti slažu li se s pretpostavkom.”'], t: 3, exp: 'Samo ta rečenica predviđa provjeru i dopušta da pretpostavka ne bude potvrđena.' } },
+      ],
+    },
+    {
+      id: 'etape',
+      naslov: 'Šest osnovnih etapa istraživanja',
+      pokriva: ['SOC-09-005'],
+      blokovi: [
+        { p: 'Sociološko istraživanje slijedi logičan red. Udžbenici etape ponekad dijele ili spajaju na različite načine, ali **osnovni tijek** je isti: problem → hipoteza → metoda i plan → prikupljanje podataka → analiza → zaključak.' },
+        { tablica: { zaglavlje: ['Etapa', 'Što se radi', 'Pitanje koje si postavljaš'], redci: [
+          ['1. određivanje problema', 'bira se tema, sužava u istraživačko pitanje i proučava što se o njoj već zna', 'Što točno želim saznati?'],
+          ['2. postavljanje hipoteze', 'iznosi se provjerljiv pretpostavljeni odgovor i određuju pojmovi', 'Što očekujem i kako ću to izmjeriti?'],
+          ['3. izbor metode i plan', 'bira se metoda (npr. anketa, intervju, promatranje, analiza dokumenata), uzorak i pribor', 'Od koga i kako ću doći do podataka?'],
+          ['4. prikupljanje podataka', 'plan se provodi, svima po istim pravilima', 'Bilježim li točno i pošteno?'],
+          ['5. obrada i analiza', 'podatci se sređuju, broje, uspoređuju i tumače', 'Što podatci pokazuju?'],
+          ['6. zaključak i izvještaj', 'odgovara se na pitanje, ocjenjuje hipoteza, navode ograničenja i objavljuju rezultati', 'Što smijem tvrditi, a što ne?'],
+        ] } },
+        { p: '**Problem** nije isto što i tema. „Mladi i mediji” je tema. „Provode li učenici naše škole koji navečer dulje koriste mobitel manje vremena spavajući?” istraživačko je pitanje. Pregled ranijih istraživanja pomaže da se pitanje dobro postavi i da se ne ponavljaju tuđe pogreške.' },
+        { p: '**Hipoteza** obično povezuje dvije varijable, to jest dvije osobine koje mogu imati različite vrijednosti. **Nezavisna** varijabla ona je za koju pretpostavljamo da utječe, a **zavisna** ona na koju se utječe. U hipotezi „Učenici koji navečer dulje koriste mobitel kraće spavaju” nezavisna je trajanje korištenja mobitela, a zavisna trajanje sna. Neka opisna i kvalitativna istraživanja ne počinju čvrstom hipotezom, nego istraživačkim pitanjem.' },
+        { p: '**Operacionalizacija** je pretvaranje pojma u nešto što se može opaziti ili izmjeriti: „korištenje mobitela” postaje broj minuta od 21 sat do odlaska na spavanje, a „san” broj sati od uspavljivanja do buđenja.' },
+        { p: '**Populacija** su svi na koje se pitanje odnosi, a **uzorak** dio populacije koji ispitujemo. Ako uzorak po važnim obilježjima dobro predstavlja populaciju, nazivamo ga **reprezentativnim**. Sto odgovora prijatelja nije dobar uzorak svih učenika samo zato što ih je sto.' },
+        { p: 'Kroz sve etape vrijede **etička pravila**: sudionici znaju u čemu sudjeluju i na to pristaju (za maloljetnike se prema potrebi traži i suglasnost roditelja), mogu odustati, njihovi se podatci čuvaju, a rezultati se ne krivotvore.' },
+        { kljuc: ['Lanac etapa', '**Problem → hipoteza → metoda → podatci → analiza → zaključak.** Svaka etapa oslanja se na prethodnu, a zaključak često otvara novi problem, pa se istraživanje nastavlja.'] },
+        { primjer: {
+          id: 'pr-etape', pokriva: ['SOC-09-005'],
+          q: 'Koraci jednoga zamišljenog istraživanja zapisani su bez reda: (a) podijeljena je anketa; (b) zapisano je očekivanje da učenici putnici rjeđe sudjeluju u izvannastavnim aktivnostima; (c) izračunani su udjeli po skupinama; (d) postavljeno je pitanje povezuje li se putovanje u školu sa sudjelovanjem; (e) odlučeno je anketirati po jedan razred svake godine; (f) napisano je što nalaz pokazuje i gdje su mu granice. Poredaj ih i imenuj etape.',
+          koraci: ['Pitanje kojim sve počinje je (d): određivanje problema.', 'Očekivani odgovor je (b): hipoteza.', 'Izbor ispitanika i postupka je (e): metoda i plan.', 'Provedba ankete je (a): prikupljanje podataka.', 'Računanje i usporedba su (c): obrada i analiza.', 'Odgovor s ograničenjima je (f): zaključak i izvještaj.'],
+          odgovor: 'd → b → e → a → c → f, to jest problem, hipoteza, metoda, prikupljanje, analiza, zaključak.',
+        } },
+        { greske: ['„Hipoteza se piše nakon što vidimo rezultate.” Tada se ništa ne provjerava, nego se pretpostavka prilagođava podatcima.', '„Metoda se bira prva, a pitanje poslije.” Metoda se bira prema pitanju.', '„Prikupljanje podataka je cijelo istraživanje.” Bez analize i zaključka podatci ne odgovaraju na pitanje.'] },
+        { provjera: { q: 'Istraživačica određuje da će „druženje s prijateljima” mjeriti brojem susreta izvan škole u tjedan dana. Što radi?', o: ['piše konačni zaključak', 'operacionalizira pojam', 'analizira prikupljene podatke', 'objavljuje izvještaj'], t: 1, exp: 'Općem pojmu daje mjerljiv oblik. To se mora učiniti prije prikupljanja podataka.' } },
+      ],
+    },
+    {
+      id: 'primjena',
+      naslov: 'Jedno istraživanje od početka do kraja',
+      pokriva: ['SOC-09-005', 'SOC-09-004'],
+      blokovi: [
+        { p: 'Sljedeći primjer je **izmišljen**, a brojke služe samo za vježbu. Učenička skupina često čuje: „Tko radi preko vikenda, sigurno ima lošije ocjene.” Umjesto da u to povjeruje ili to odbaci, odluči provjeriti u svojoj školi.' },
+        { tablica: { zaglavlje: ['Etapa', 'Što je skupina učinila'], redci: [
+          ['problem', 'pitala je razlikuju li se po uspjehu učenici trećih i četvrtih razreda koji rade vikendom od onih koji ne rade'],
+          ['hipoteza', 'među učenicima koji rade manji je udio onih s prosjekom 4,00 ili više'],
+          ['metoda i plan', 'anonimna anketa; iz popisa svih učenika tih razreda slučajnim je izborom izvučeno njih 100'],
+          ['prikupljanje', 'svi su odgovorili na ista pitanja o radu vikendom i prosjeku na kraju prošle godine'],
+          ['analiza', 'radi 40 učenika, a 14 ih ima prosjek 4,00 ili više (35 %); ne radi 60, a 33 ih ima takav prosjek (55 %)'],
+          ['zaključak', 'podatci ovoga uzorka u skladu su s hipotezom, ali ne pokazuju da je rad uzrok slabijeg uspjeha'],
+        ] } },
+        { p: 'Zašto ne pokazuju uzrok? **Povezanost nije isto što i uzročnost.** Moguće je da rad oduzima vrijeme za učenje. Moguće je i obrnuto, da se učenici slabijega uspjeha češće odlučuju raditi. Može djelovati i treći čimbenik, primjerice novčane prilike obitelji. Uz to, ocjene su učenici sami naveli, a rezultat vrijedi ponajprije za tu školu.' },
+        { p: 'Usporedi to s početnom rečenicom. „Sigurno ima lošije ocjene” tvrdi nešto o **svakome**. Podatci u primjeru govore o **udjelima**: i među onima koji rade ima učenika s visokim prosjekom. Znanstveni zaključak zato je uži i oprezniji od zdravorazumskoga.' },
+        { primjer: {
+          id: 'pr-zakljucak', pokriva: ['SOC-09-005', 'SOC-09-004'],
+          q: 'U drugom zamišljenom istraživanju pretpostavljeno je da članovi školskih klubova češće volontiraju. Volontiralo je 12 od 48 članova i 18 od 72 učenika koji nisu članovi. Provedi analizu i zaključi.',
+          koraci: ['Udio među članovima: 12 : 48 = 0,25, to jest 25 %.', 'Udio među ostalima: 18 : 72 = 0,25, to jest 25 %.', 'Udjeli su jednaki, iako su brojevi volontera različiti.', 'Hipoteza predviđa veći udio među članovima, a takva razlika nije nađena.'],
+          odgovor: 'Podatci ne podupiru hipotezu. To treba navesti u zaključku i ograničiti ga na ispitane učenike. Usporedba samih brojeva 12 i 18 bila bi pogrešna.',
+        } },
+        { greske: ['„Hipoteza nije potvrđena, pa je istraživanje propalo.” I takav je nalaz odgovor na pitanje.', '„Hipoteza je potvrđena, pa je dokazana zauvijek i za sve.” Jedno istraživanje daje potporu u određenim uvjetima.'] },
+        { provjera: { q: 'Anketa pokaže da učenici koji češće doručkuju imaju i veći prosjek. Koji je zaključak opravdan?', o: ['Doručak sigurno povisuje prosjek svakom učeniku.', 'Visok prosjek sigurno je uzrok redovitoga doručka.', 'Dvije su pojave povezane, a uzrok još nije utvrđen.', 'Povezanost dokazuje da drugi čimbenici nisu važni.'], t: 2, exp: 'Sama povezanost ne određuje smjer utjecaja i ne isključuje treći čimbenik.' } },
+      ],
+    },
+  ],
+
+  kartice: [
+    ['zdravorazumski pristup', 'tumačenje na temelju svakodnevnoga iskustva, predaje i dojma, bez planske provjere'],
+    ['znanstveni pristup', 'provjerljivo pitanje, planski prikupljeni podatci, opisan postupak i zaključak otvoren preispitivanju'],
+    ['istraživački problem', 'jasno i dovoljno usko pitanje na koje se istraživanjem traži odgovor'],
+    ['hipoteza', 'provjerljiv pretpostavljeni odgovor postavljen prije prikupljanja podataka'],
+    ['nezavisna varijabla', 'osobina za koju pretpostavljamo da utječe na drugu'],
+    ['zavisna varijabla', 'osobina na koju se pretpostavlja utjecaj'],
+    ['operacionalizacija', 'pretvaranje pojma u nešto što se može opaziti ili izmjeriti'],
+    ['populacija', 'svi na koje se istraživačko pitanje odnosi'],
+    ['uzorak', 'dio populacije koji se istražuje'],
+    ['reprezentativan uzorak', 'uzorak koji po važnim obilježjima dobro predstavlja populaciju'],
+    ['osnovne etape istraživanja', 'problem, hipoteza, metoda i plan, prikupljanje, analiza, zaključak'],
+    ['povezanost i uzročnost', 'dvije se pojave mogu zajedno mijenjati, a da jedna ne uzrokuje drugu'],
+  ],
+
+  vjezbe: [
+    {
+      id: 'v-pristupi', vrsta: 'razvrstaj', naslov: 'Dojam ili provjera?', pokriva: ['SOC-09-004'],
+      q: 'Za svaki postupak ili tvrdnju odredi kojem je pristupu bliži.',
+      skupine: ['zdravorazumski', 'znanstveni'],
+      stavke: [
+        ['„Susjed je dobio otkaz jer se nije trudio, to je jasno.”', 0, 'Uzrok je pripisan osobi bez ikakvih podataka i bez razmatranja okolnosti.'],
+        ['Prije ankete zapisuje se što točno znači „redovito vježbati”.', 1, 'Pojam se određuje unaprijed, pa svi mjere isto.'],
+        ['„Svi moji prijatelji tako misle, dakle tako misli cijela generacija.”', 0, 'Iz uskoga i neslučajno odabranoga kruga uopćava se na sve.'],
+        ['U izvještaju se navode i odgovori koji ne idu u prilog očekivanju.', 1, 'Suprotni se podatci ne skrivaju, a zaključak im se prilagođava.'],
+        ['„Tako je oduvijek bilo, ne treba to provjeravati.”', 0, 'Predaja se uzima kao dokaz, a provjera se odbija.'],
+        ['Postupak je opisan tako da ga druga skupina može ponoviti.', 1, 'Javno opisan postupak omogućuje provjeru zaključka.'],
+      ],
+    },
+    {
+      id: 'v-etape', vrsta: 'poredaj', naslov: 'Od pitanja do zaključka', pokriva: ['SOC-09-005'],
+      q: 'Poredaj osnovne etape sociološkoga istraživanja.',
+      niz: ['određivanje problema', 'postavljanje hipoteze', 'izbor metode i plan', 'prikupljanje podataka', 'obrada i analiza podataka', 'zaključak i izvještaj'],
+      exp: 'Pitanje određuje pretpostavku, ona pomaže izabrati metodu, a tek se prikupljeni podatci mogu analizirati i iz njih zaključivati.',
+    },
+    {
+      id: 'v-prepoznaj', vrsta: 'razvrstaj', naslov: 'Koja je ovo etapa?', pokriva: ['SOC-09-005'],
+      q: 'Zamišljeno istraživanje o korištenju školske knjižnice: svaku radnju svrstaj u etapu.',
+      skupine: ['problem i hipoteza', 'metoda i prikupljanje', 'analiza i zaključak'],
+      stavke: [
+        ['Skupina pretpostavlja da učenici putnici češće borave u knjižnici.', 0, 'To je pretpostavljeni odgovor koji tek treba provjeriti.'],
+        ['Odlučuje se da će se posjeti bilježiti dva tjedna.', 1, 'Planira se način dolaska do podataka.'],
+        ['Uspoređuju se udjeli putnika i ostalih među posjetiteljima.', 2, 'Sređeni podatci uspoređuju se i tumače.'],
+        ['Tema „knjižnica” sužava se na pitanje tko je najčešće koristi.', 0, 'Određuje se istraživački problem.'],
+        ['Učenici ispunjavaju anonimni upitnik.', 1, 'Provodi se prikupljanje podataka.'],
+        ['Navodi se da nalaz vrijedi samo za tu školu.', 2, 'Ograničenja se iznose uz zaključak.'],
+      ],
+    },
+    {
+      id: 'v-udjeli', vrsta: 'racun', naslov: 'Analiziraj zamišljenu anketu', pokriva: ['SOC-09-005'],
+      q: 'Hipoteza: djevojke i mladići iz jedne zamišljene škole razlikuju se po udjelu članova sportskih klubova. Od 80 ispitanih djevojaka članica je 28, a od 60 ispitanih mladića članova je 27. Izračunaj udjele i razliku.',
+      polja: [['djevojke', 35, '%'], ['mladići', 45, '%'], ['razlika', 10, 'postotnih bodova']],
+      koraci: ['djevojke: 28 : 80 · 100 = 35 %', 'mladići: 27 : 60 · 100 = 45 %', 'razlika: 45 − 35 = 10 postotnih bodova'],
+      exp: 'Uspoređuju se udjeli jer skupine nisu jednako velike. U ovim podatcima razlika postoji, ali bez dodatne provjere ne znamo vrijedi li za širu populaciju ni što je uzrokuje.',
+    },
+    {
+      id: 'v-teretana', vrsta: 'otvoreni', naslov: 'Što kaže „zdrav razum”?', pokriva: ['SOC-09-004'],
+      q: 'Netko tvrdi: „Ljudi iz manjih mjesta druželjubiviji su, vidio sam to kad sam bio kod bake.” Objasni zašto je to zdravorazumska tvrdnja i kako bi joj se pristupilo znanstveno.',
+      kriteriji: ['navodi da se tvrdnja temelji na osobnom iskustvu ili malom broju slučajeva i uopćava na sve', 'predlaže kako odrediti i mjeriti „druželjubivost”', 'predlaže plansku usporedbu odgovarajućih uzoraka iz manjih i većih mjesta', 'dopušta da podatci tvrdnju potvrde ili ne potvrde'],
+      ogledni: 'Tvrdnja se temelji na jednom osobnom iskustvu i iz njega uopćava na sve stanovnike manjih mjesta. Znanstveno bi se druželjubivost odredila, primjerice, brojem susreta sa susjedima i prijateljima u tjedan dana. Isto bi se pitalo po mogućnosti slučajno odabrane stanovnike manjih i većih mjesta, usporedili bi se rezultati i tek tada zaključilo, uz mogućnost da razlike nema.',
+    },
+    {
+      id: 'v-plan', vrsta: 'otvoreni', naslov: 'Isplaniraj istraživanje', pokriva: ['SOC-09-005'],
+      q: 'Zanima te je li dulje putovanje do škole povezano s manje sna. Kratko isplaniraj istraživanje i navedi sve osnovne etape.',
+      kriteriji: ['oblikuje istraživački problem kao jasno pitanje', 'postavlja provjerljivu hipotezu', 'bira metodu i uzorak', 'opisuje prikupljanje podataka o putovanju i snu', 'navodi analizu, primjerice usporedbu skupina', 'navodi zaključak o hipotezi i barem jedno ograničenje'],
+      ogledni: 'Problem: spavaju li učenici naše škole s duljim putovanjem kraće? Hipoteza: učenici koji putuju više od 45 minuta u jednom smjeru prosječno spavaju manje od ostalih. Metoda: anonimna anketa na slučajnom uzorku iz svih razreda. Prikupljanje: tjedan dana učenici bilježe trajanje puta i sna. Analiza: usporedba prosječnoga sna dviju skupina. Zaključak: navodim podupiru li podatci hipotezu, uz ograničenje da sami bilježe san i da povezanost ne dokazuje uzrok.',
+    },
+    {
+      id: 'v-pogreska', vrsta: 'otvoreni', naslov: 'Pronađi pogreške', pokriva: ['SOC-09-005', 'SOC-09-004'],
+      q: 'Učenik želi znati vole li učenici njegove škole čitati. Ispitao je samo pet članova čitateljskoga kluba, a hipotezu „Svi vole čitati” zapisao je nakon što je vidio odgovore. Navedi dvije pogreške i predloži ispravke.',
+      kriteriji: ['uočava da uzorak ne predstavlja učenike škole jer su ispitani samo članovi kluba', 'predlaže izbor učenika iz različitih razreda, najbolje slučajan', 'uočava da se hipoteza mora postaviti prije prikupljanja i uvida u podatke', 'ograničava zaključak na ono što podatci pokazuju'],
+      ogledni: 'Prva je pogreška uzorak: članovi čitateljskoga kluba vjerojatno vole čitati više od ostalih, pa treba slučajno odabrati učenike iz svih razreda. Druga je što je hipoteza nastala nakon odgovora, a treba je zapisati prije ankete. Zaključak mora govoriti o udjelu ispitanih koji vole čitati, a ne tvrditi da to vrijedi za sve.',
+    },
+  ],
+
+  kviz: [
+    { q: 'Koje je obilježje zdravorazumskoga pristupa?', o: ['unaprijed opisan postupak provjere', 'uopćavanje iz nekoliko poznatih slučajeva', 'traženje podataka protiv vlastite pretpostavke', 'jasno određivanje pojmova prije mjerenja'], t: 1, pokriva: ['SOC-09-004'], exp: 'Zdravorazumsko zaključivanje često iz vlastitoga iskustva izvodi opće pravilo. Ostalo su obilježja znanstvenoga postupka.' },
+    { q: 'Po čemu se znanstveni zaključak najviše razlikuje od dojma?', o: ['Temelji se na provjerljivom postupku i podatcima.', 'Uvijek je suprotan onome što ljudi misle.', 'Izražen je stručnim i teško razumljivim riječima.', 'Nakon objave više se ne smije preispitivati.'], t: 0, pokriva: ['SOC-09-004'], exp: 'Znanstvenim ga čini način na koji je dobiven. Može se poklopiti s uvriježenim mišljenjem i ostaje otvoren provjeri.' },
+    { q: 'Istraživanje potvrdi uvjerenje koje je „svima jasno”. Što to znači?', o: ['Istraživanje je bilo nepotrebno i neznanstveno.', 'Zdrav razum uvijek je jednako pouzdan.', 'Uvjerenje sada ima potporu u podatcima.', 'Uvjerenje vrijedi za sva društva i vremena.'], t: 2, pokriva: ['SOC-09-004'], exp: 'Prije provjere nismo imali dokaz. Potpora vrijedi za uvjete istraživanja, ne nužno za sve.' },
+    { q: 'Kako bi sociolog pristupio tvrdnji da su nezaposleni jednostavno lijeni?', o: ['Prihvatio bi je ako je često ponavlja mnogo ljudi.', 'Potražio bi jedan primjer koji je dokazuje.', 'Odbacio bi je bez ikakve provjere.', 'Istražio bi i okolnosti na tržištu rada.'], t: 3, pokriva: ['SOC-09-004'], exp: 'Znanstveni pristup tvrdnju provjerava i razmatra društvene uvjete, umjesto da pojavu unaprijed pripiše osobinama pojedinaca.' },
+    { q: 'Koji je od navedenih zapisa istraživačko pitanje, a ne samo tema?', o: ['Slobodno vrijeme mladih u današnjem gradu', 'Volontiraju li gimnazijalci češće od strukovnjaka?', 'Volontiranje mladih u suvremenom društvu', 'Škola, mladi i lokalna zajednica u promjeni'], t: 1, pokriva: ['SOC-09-005'], exp: 'Pitanje određuje skupine i pojavu koju treba usporediti. Ostalo su široke teme.' },
+    { q: 'U hipotezi „Učenici koji više vježbaju bolje spavaju” zavisna je varijabla:', o: ['kvaliteta sna', 'količina vježbanja', 'dob učenika', 'broj ispitanika'], t: 0, pokriva: ['SOC-09-005'], exp: 'Pretpostavlja se da vježbanje utječe na san, pa je san zavisna, a vježbanje nezavisna varijabla.' },
+    { q: 'Što slijedi neposredno nakon prikupljanja podataka?', o: ['određivanje istraživačkog problema', 'postavljanje hipoteze', 'obrada i analiza podataka', 'izbor istraživačke metode'], t: 2, pokriva: ['SOC-09-005'], exp: 'Prikupljene podatke treba srediti i usporediti prije zaključka. Ostale navedene etape prethode prikupljanju.' },
+    { q: 'U kojoj se etapi odlučuje hoće li se provesti anketa i tko će biti u uzorku?', o: ['u zaključku', 'u analizi podataka', 'u određivanju teme izvještaja', 'u planiranju metode'], t: 3, pokriva: ['SOC-09-005'], exp: 'Metoda i uzorak biraju se prema problemu i hipotezi, prije prikupljanja podataka.' },
+    { q: 'Što pripada etapi zaključivanja?', o: ['dijeljenje upitnika odabranim ispitanicima', 'ocjena hipoteze uz navođenje ograničenja', 'određivanje načina mjerenja glavnoga pojma', 'slučajni izbor učenika s popisa'], t: 1, pokriva: ['SOC-09-005'], exp: 'Zaključak odgovara na pitanje, kaže podupiru li podatci hipotezu i dokle nalaz vrijedi.' },
+    { q: 'Upitnik o navikama svih građana ispuni samo publika jednoga portala. Koji je glavni problem?', o: ['Uzorak vjerojatno ne predstavlja sve građane.', 'Upitnik se ne smije koristiti u sociologiji.', 'Hipoteza se postavlja tek nakon ankete.', 'Podatci s interneta ne mogu se analizirati.'], t: 0, pokriva: ['SOC-09-005'], exp: 'Publika portala može se po dobi, interesima i navikama razlikovati od ostalih građana.' },
+    { q: 'Podatci pokažu povezanost dviju pojava. Što istraživač ne smije samo iz toga zaključiti?', o: ['da se pojave u uzorku zajedno mijenjaju', 'da nalaz treba opisati u izvještaju', 'da jedna pojava sigurno uzrokuje drugu', 'da se može postaviti novo pitanje'], t: 2, pokriva: ['SOC-09-005', 'SOC-09-004'], exp: 'Smjer utjecaja može biti obrnut ili obje pojave može oblikovati treći čimbenik.' },
+  ],
+
+  sazetak: [
+    ['Zdrav razum', 'Osobno iskustvo, predaja i dojam; brzo uopćavanje. Može biti točan, ali nije provjeren.'],
+    ['Znanstveni pristup', 'Provjerljivo pitanje, planski podatci, jasni pojmovi, javan postupak i privremen zaključak.'],
+    ['Šest etapa', '**Problem → hipoteza → metoda i plan → prikupljanje → analiza → zaključak.**'],
+    ['Hipoteza i varijable', 'Provjerljiva pretpostavka prije podataka. Nezavisna varijabla utječe, na zavisnu se utječe.'],
+    ['Uzorak', 'Dio populacije. Zaključak o cjelini traži da je dobro predstavlja.'],
+    ['Zaključak', 'Hipoteza može biti poduprta ili ne. Navode se ograničenja; povezanost sama ne dokazuje uzrok.'],
+  ],
+
+  ciljevi: [
+    ['Razlikujem zdravorazumski od znanstvenoga pristupa i tvrdnju pretvaram u provjerljivo pitanje.', ['SOC-09-004']],
+    ['Navodim osnovne etape sociološkoga istraživanja, ređam ih i prepoznajem na primjeru.', ['SOC-09-005']],
+  ],
+}
+
+export default poglavlje

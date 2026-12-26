@@ -68,7 +68,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
       <input type="email" id="fb-email" class="modal-input" placeholder="tvoj@email.hr" autocomplete="email">
 
       <button type="submit" class="modal-submit" id="fb-submit" style="width:100%;margin-top:14px">Pošalji →</button>
-      <div class="modal-small" style="margin-top:10px">Tvoj e-mail čuvamo samo za odgovor. Ne šaljemo ništa drugo.</div>
+      <div class="modal-small" style="margin-top:10px">Poruka se šalje iz tvojeg programa za e-poštu na maturirajgreske@gmail.com.</div>
     </form>
   </div>
 </div>
@@ -148,32 +148,32 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
   <a class="sb-item" data-code="h27" href="/skripte/hrv/h27"><span class="sb-dot"></span>H27 · Školski esej</a>
   <a class="sb-item" data-code="h28" href="/skripte/hrv/h28"><span class="sb-dot"></span>H28 · Sažetak</a>
 
-  <!-- ══ DODATNO — obvezatna djela (deep-dive za esej 2026 + čitanje) ══ -->
+  <!-- ══ DODATNO — obvezatna djela (deep-dive za esej 2027 + čitanje) ══ -->
   <div class="sb-era sb-era-d">// Dodatno · obvezatna djela</div>
   <div class="sb-d-meta">Deep-dive za esej (30 bod) + čitanje (20 bod)</div>
 
   <a class="sb-item sb-d" data-code="d01" href="/skripte/hrv"><span class="sb-dot"></span>D01 · Sofoklo · Antigona</a>
-  <a class="sb-item sb-d" data-code="d02" data-star="2026" href="/skripte/hrv"><span class="sb-dot"></span>D02 · Petrarca · izbor</a>
-  <a class="sb-item sb-d" data-code="d03" href="/skripte/hrv"><span class="sb-dot"></span>D03 · Shakespeare · Hamlet</a>
-  <a class="sb-item sb-d" data-code="d04" data-star="2026" href="/skripte/hrv"><span class="sb-dot"></span>D04 · Calderón · Život je san</a>
+  <a class="sb-item sb-d" data-code="d02" href="/skripte/hrv"><span class="sb-dot"></span>D02 · Petrarca · izbor</a>
+  <a class="sb-item sb-d" data-code="d03" data-star="2027" href="/skripte/hrv"><span class="sb-dot"></span>D03 · Shakespeare · Hamlet</a>
+  <a class="sb-item sb-d" data-code="d04" href="/skripte/hrv"><span class="sb-dot"></span>D04 · Calderón · Život je san</a>
   <a class="sb-item sb-d" data-code="d05" href="/skripte/hrv"><span class="sb-dot"></span>D05 · Molière · Škrtac</a>
-  <a class="sb-item sb-d" data-code="d06" data-star="2026" href="/skripte/hrv"><span class="sb-dot"></span>D06 · Goethe · Werther</a>
-  <a class="sb-item sb-d" data-code="d07" href="/skripte/hrv"><span class="sb-dot"></span>D07 · Dostojevski · Zločin i kazna</a>
+  <a class="sb-item sb-d" data-code="d06" href="/skripte/hrv"><span class="sb-dot"></span>D06 · Goethe · Werther</a>
+  <a class="sb-item sb-d" data-code="d07" data-star="2027" href="/skripte/hrv"><span class="sb-dot"></span>D07 · Dostojevski · Zločin i kazna</a>
   <a class="sb-item sb-d" data-code="d08" href="/skripte/hrv"><span class="sb-dot"></span>D08 · Kafka · Preobražaj</a>
-  <a class="sb-item sb-d" data-code="d09" href="/skripte/hrv"><span class="sb-dot"></span>D09 · Camus · Stranac</a>
+  <a class="sb-item sb-d" data-code="d09" data-star="2027" href="/skripte/hrv"><span class="sb-dot"></span>D09 · Camus · Stranac</a>
   <a class="sb-item sb-d" data-code="d10" href="/skripte/hrv"><span class="sb-dot"></span>D10 · Baudelaire · Cvjetovi zla</a>
-  <a class="sb-item sb-d" data-code="d11" href="/skripte/hrv"><span class="sb-dot"></span>D11 · Držić · Novela od Stanca</a>
+  <a class="sb-item sb-d" data-code="d11" data-star="2027" href="/skripte/hrv"><span class="sb-dot"></span>D11 · Držić · Novela od Stanca</a>
   <a class="sb-item sb-d" data-code="d12" href="/skripte/hrv"><span class="sb-dot"></span>D12 · Marulić · Judita</a>
   <a class="sb-item sb-d active" data-code="d13" href="/skripte/hrv"><span class="sb-dot"></span>D13 · Gundulić · Dubravka</a>
   <a class="sb-item sb-d" data-code="d14" href="/skripte/hrv"><span class="sb-dot"></span>D14 · Mažuranić · Smail-aga</a>
   <a class="sb-item sb-d" data-code="d15" href="/skripte/hrv"><span class="sb-dot"></span>D15 · Šenoa · Prijan Lovro</a>
-  <a class="sb-item sb-d" data-code="d16" data-star="2026" href="/skripte/hrv"><span class="sb-dot"></span>D16 · Novak · Posljednji Stipančići</a>
+  <a class="sb-item sb-d" data-code="d16" href="/skripte/hrv"><span class="sb-dot"></span>D16 · Novak · Posljednji Stipančići</a>
   <a class="sb-item sb-d" data-code="d17" href="/skripte/hrv"><span class="sb-dot"></span>D17 · Kranjčević · poezija</a>
-  <a class="sb-item sb-d" data-code="d18" href="/skripte/hrv"><span class="sb-dot"></span>D18 · Matoš · izbor</a>
+  <a class="sb-item sb-d" data-code="d18" data-star="2027" href="/skripte/hrv"><span class="sb-dot"></span>D18 · Matoš · izbor</a>
   <a class="sb-item sb-d" data-code="d19" href="/skripte/hrv"><span class="sb-dot"></span>D19 · Nazor · poezija</a>
-  <a class="sb-item sb-d" data-code="d20" href="/skripte/hrv"><span class="sb-dot"></span>D20 · Šimić · poezija</a>
-  <a class="sb-item sb-d" data-code="d21" data-star="2026" href="/skripte/hrv"><span class="sb-dot"></span>D21 · Krleža · Glembajevi</a>
-  <a class="sb-item sb-d" data-code="d22" data-star="2026" href="/skripte/hrv"><span class="sb-dot"></span>D22 · Marinković · Kiklop</a>
+  <a class="sb-item sb-d" data-code="d20" data-star="2027" href="/skripte/hrv"><span class="sb-dot"></span>D20 · Šimić · poezija</a>
+  <a class="sb-item sb-d" data-code="d21" href="/skripte/hrv"><span class="sb-dot"></span>D21 · Krleža · Glembajevi</a>
+  <a class="sb-item sb-d" data-code="d22" href="/skripte/hrv"><span class="sb-dot"></span>D22 · Marinković · Kiklop</a>
 
   <div class="sb-footer" id="sb-footer">
     <span id="sb-footer-pos">13 / 28</span> · <span id="sb-footer-title">gundulić · dubravka</span>
@@ -198,7 +198,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
   <!-- COUNTDOWN + ACTIONS -->
   <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:20px">
     <div class="countdown" style="margin-bottom:0">
-      ⏳ Do ispita HRV: <strong id="cd-days">—</strong> dana &nbsp;<span style="font-size:9px;color:var(--t3)">(15. 6. 2026.)</span>
+      ⏳ Do ispita HRV: <strong id="cd-days">—</strong> dana &nbsp;<span style="font-size:9px;color:var(--t3)">(16. 6. 2027.)</span>
     </div>
     <button class="fcb" onclick="window.print()" style="font-size:10px" title="Print / PDF (Ctrl+P)">🖨 Print</button>
     <button class="fcb" onclick="navigator.share?navigator.share({title:'H13 · Gundulić · Dubravka',url:window.location.href}):navigator.clipboard.writeText(window.location.href)" style="font-size:10px" title="Podijeli">📤 Dijeli</button>
@@ -212,14 +212,14 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
     <div class="hero-chapter">H13 &nbsp;·&nbsp; Hrvatska književnost &nbsp;·&nbsp; Barok (17. st.) · Deep-dive</div>
     <h1 class="hero-title">Ivan Gundulić<br><span>i Dubravka</span></h1>
     <p class="hero-sub">
-      <strong>Gundulićeva Dubravka (1628.) — pastoralno-alegorijska drama o dubrovačkoj slobodi.</strong> Tri činjenja, 28 skazanja, pastirski likovi kao nositelji patriotske poruke. Dubinska analiza teme slobode, pastorale i barokne alegorije. <strong>★ ispitno djelo za maturu 2026.</strong>
+      <strong>Gundulićeva Dubravka (1628.) — pastoralno-alegorijska drama o dubrovačkoj slobodi.</strong> Tri činjenja, 28 skazanja, pastirski likovi kao nositelji patriotske poruke. Dubinska analiza teme slobode, pastorale i barokne alegorije. <strong>★ obvezatno djelo za čitanje 2027.</strong>
     </p>
     <div class="hero-chips">
       <span class="hchip br">▶ H13 deep-dive</span>
       <span class="hchip go">🎭 Dubravka 1628.</span>
       <span class="hchip te">🏛 Dubrovačka Republika</span>
       <span class="hchip pa">📖 Obvezatno čitanje</span>
-      <span class="hchip re">★ ispitno djelo 2026</span>
+      <span class="hchip re">★ obvezatno djelo za čitanje 2027</span>
     </div>
   </header>
 
@@ -252,7 +252,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
     <div class="tags">
       <span class="pill p-pa">Gundulić</span>
       <span class="pill p-br">Dubravka 1628.</span>
-      <span class="pill p-go">★ Esejsko 2026</span>
+      <span class="pill p-go">★ Obvezatno čitanje 2027.</span>
       <span class="pill p-t">Pastorala · alegorija</span>
       <span class="pill p-r">Hrv. barok</span>
     </div>
@@ -263,7 +263,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
     <div class="soft-hint">
       <div class="soft-hint-ico">💡</div>
       <div class="soft-hint-body">
-        Tema <b>Ivan Gundulić / Dubravka i Osman</b> pojavila se na MAT 2023. — Alegorična sloboda Dubravke i <b>anti-osmanski ep Osman</b> su ključne esejske kombinacije 2026.
+        Tema <b>Ivan Gundulić / Dubravka i Osman</b> pojavila se na MAT 2023. — Alegorična sloboda Dubravke i <b>anti-osmanski ep Osman</b> ključne su točke za ovoga autora.
       </div>
     </div>
 
@@ -1023,7 +1023,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
     </div>
 
     <!-- SEC 06: Likovi u 3 sloja -->
-    <div class="soft-hint"><div class="soft-hint-ico">💡</div><div class="soft-hint-body">Osman (Gundulićev ep, 1621.–26.) NIJE ispitno djelo 2026. — ali se može pojaviti kao <b>kontekstualni argument</b> u eseju o Dubravki ili hr. baroku. Usmjeri energiju na Dubravku!</div></div>
+    <div class="soft-hint"><div class="soft-hint-ico">💡</div><div class="soft-hint-body">Osman (Gundulićev ep, 1621.–26.) NIJE obvezatno djelo za čitanje 2027. — ali se može pojaviti kao <b>kontekstualni argument</b> u eseju o Dubravki ili hr. baroku. Usmjeri energiju na Dubravku!</div></div>
     <div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">06 · Likovi — 3 socijalna sloja Dubrave</div><div class="sec-line"></div></div>
 
     <p>Gundulić je likove strukturirao u <strong>3 socijalna sloja</strong>, svaki sa svojim stilom govora i stihom:</p>
@@ -1090,7 +1090,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
       <div class="scene-card" onclick="togScene(this)">
         <div class="scene-hdr"><div class="scene-num">C</div><div class="scene-ttl">Tip C — ★ Školski esej o Dubravki</div><div class="scene-arr">▶</div></div>
         <div class="scene-body">
-          <div class="scene-why"><strong>★ Dubravka JE ispitno djelo 2026.</strong> Esej će biti interpretacijski — s ulomkom i polaznim pitanjem. Moguće teme: <em>alegorija</em> (Dubravka = Dubrovnik), <em>žanr</em> (pastorala s elementima melodrame), <em>ljubav vs. politika</em>, <em>sloboda kao vrhovna vrijednost</em>, <em>suprotnost Miljenka i Grdana</em>.<br><br><strong>Kako odgovoriti:</strong> Uvod (teza) + 2-3 argumenta s analizom ulomka + zaključak koji povezuje s alegorijskom dimenzijom. CILJ: 440+ riječi.</div>
+          <div class="scene-why"><strong>★ Dubravka je obvezatno djelo za čitanje 2027., ali nije među šest djela za esej.</strong> Može doći kao ulomak. Za vježbu interpretacijskoga eseja koristi teme: <em>alegorija</em> (Dubravka = Dubrovnik), <em>žanr</em> (pastorala s elementima melodrame), <em>ljubav vs. politika</em>, <em>sloboda kao vrhovna vrijednost</em>, <em>suprotnost Miljenka i Grdana</em>.<br><br><strong>Kako odgovoriti:</strong> Uvod (teza) + 2-3 argumenta s analizom ulomka + zaključak koji povezuje s alegorijskom dimenzijom. CILJ: 440+ riječi.</div>
         </div>
       </div>
     </div>
@@ -1157,7 +1157,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
           <tr><td>Grdan simbolizira?</td><td>Bogate pučane koji kupuju vlast</td></tr>
           <tr><td>Ključni stih?</td><td>„O lijepa, o draga, o slatka slobodo..." (završna himna)</td></tr>
           <tr><td>Uzori?</td><td>Tasso (<em>Aminta</em>), Guarini (<em>Il pastor fido</em>), Sannazzaro (<em>Arcadia</em>)</td></tr>
-          <tr><td>ispitno djelo 2026?</td><td><strong>★ DA</strong> — jedno od 21 obvezatnog djela za školski esej</td></tr>
+          <tr><td>obvezatno djelo za čitanje 2027?</td><td><strong>★ DA</strong> — jedno od 21 djela za cjelovito čitanje; nije za esej 2027.</td></tr>
         </tbody>
       </table>
     </div>
@@ -1208,8 +1208,8 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
       <div class="sc-desc">HNK postavlja Dubravku 1888. za 300. obljetnicu Gundulićeva rođenja. Uz Dubravku pišu glazbu Ivan Zajc, Jakov Gotovac. Od 1990-ih dio stalnog repertoara HNK. Tumačenje 1990-ih (Petar Selem): paralela s ratom u Hrvatskoj — borba za slobodu nije nova.</div>
     </div>
     <div class="sc">
-      <div class="sc-name">📚 Dubravka na državnoj maturi 2026.</div>
-      <div class="sc-desc">Dubravka je <strong>jedno od 21 obvezatnog djela za školski esej 2025./2026.</strong> Učenici moraju poznavati djelo u cjelini — pročitati ga, ne samo sažetak. Može se pojaviti u: (1) ulomku za analizu, (2) esejskom pitanju, (3) teorijskim pitanjima o baroku i pastorali.</div>
+      <div class="sc-name">📚 Dubravka na državnoj maturi 2027.</div>
+      <div class="sc-desc">Dubravka je <strong>jedno od 21 obvezatnoga djela za cjelovito čitanje 2026./2027.</strong> Učenici moraju poznavati djelo u cjelini — pročitati ga, ne samo sažetak. Može se pojaviti u: (1) ulomku za analizu, (2) teorijskim pitanjima o baroku i pastorali. Nije među šest djela za esej 2027.</div>
     </div>
 
     <div class="box-key">
@@ -1579,7 +1579,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
 
   <div class="layer" id="l2" role="tabpanel" tabindex="0">
     <div class="tags">
-      <span class="pill p-go">★ Esejsko 2026</span>
+      <span class="pill p-go">★ Obvezatno čitanje 2027.</span>
       <span class="pill p-br">Teze</span>
       <span class="pill p-t">Struktura eseja</span>
       <span class="pill p-pa">Scanner ulomka</span>
@@ -1588,9 +1588,9 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
 
     <!-- STATUS BOX -->
     <div class="box-key" style="margin-bottom:20px">
-      <div class="box-key-lbl">★ Dubravka JE ispitno djelo 2026./2027.</div>
+      <div class="box-key-lbl">★ Dubravka je obvezatno djelo za čitanje 2026./2027.</div>
       <div class="box-key-txt">
-        <strong>Dubravka je jedno od 21 obvezatnog djela</strong> za školski esej na državnoj maturi 2025./2026. To znači da možeš <strong>direktno pisati esej o Dubravki</strong> — ne samo koristiti je kao kontekst. Trenutni tip eseja: <strong>interpretacijski</strong> (polazno pitanje + ulomak + analiza + teza).<br><br>
+        <strong>Dubravka je jedno od 21 obvezatnoga djela</strong> za cjelovito čitanje na državnoj maturi 2026./2027. <strong>Nije među šest djela za esej te godine</strong>, pa teze koristi za razumijevanje i vježbu. Tip eseja: <strong>interpretacijski</strong> (polazno pitanje + ulomak + analiza + teza).<br><br>
         Ovaj Tab daje ti: (1) <b>5 gotovih teza</b> za najvjerojatnije teme eseja, (2) <b>strukturu interpretacijskog eseja</b>, (3) <b>Scanner ulomka</b> (AI analiza), (4) <b>konektore i fraze</b> za pisanje, (5) <b>checklist</b> što ne smiješ zaboraviti, (6) <b>5 najčešćih grešaka</b>.
       </div>
     </div>
@@ -2199,7 +2199,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
   <!-- ══ MODULE FOOTER (v3.6) ══ -->
   <footer class="mod-foot" role="contentinfo">
     <div class="foot-line"><b>Maturiraj.hr</b> · Hrvatski · H13 Avangarda i ekspresionizam — hrvatska književnost (1914.–1952.)</div>
-    <div class="foot-line">Autorski sadržaj · Usklađeno s <a href="https://www.ncvvo.hr/ispitni-katalozi-za-drzavnu-maturu-2025-2026/" target="_blank" rel="noopener noreferrer">NCVVO</a> ispitnim katalogom · Ažurirano <time datetime="2026-04-18">travanj 2026.</time></div>
+    <div class="foot-line">Autorski sadržaj · Usklađeno s <a href="https://www.ncvvo.hr/ispitni-katalozi-za-drzavnu-maturu-2026-2027/" target="_blank" rel="noopener noreferrer">NCVVO</a> ispitnim katalogom · Ažurirano <time datetime="2026-12-26">prosinac 2026.</time></div>
     <div class="foot-line foot-feedback">
       <span class="foot-fb-q">Imaš prijedlog ili si uočio grešku?</span>
       <button type="button" class="foot-fb-btn" onclick="openFeedbackModal()">📝 Prijavi →</button>
@@ -2251,11 +2251,11 @@ body{font-family:var(--font);background:var(--bg);color:var(--t1);min-height:100
   display:none;position:fixed;top:6px;left:6px;z-index:300;
 .sb-overlay{display:none;position:fixed;inset:0;background:rgba(0,0,0,.75);z-index:150;backdrop-filter:blur(3px)}
 .sb-item.sb-d .sb-dot{background:var(--gold);opacity:.5}
-  content:'★ 2026';position:absolute;right:10px;
+  content:'★ 2027';position:absolute;right:10px;
   font-family:var(--mono);font-size:8px;font-weight:700;letter-spacing:.5px;
   color:var(--gold);background:var(--dim-go);border:1px solid var(--bd-go);
   border-radius:3px;padding:2px 5px;
-.sb-item[data-star="2026"]{padding-right:58px;position:relative}
+.sb-item[data-star="2027"]{padding-right:58px;position:relative}
 .content-wrap{max-width:860px;width:100%;margin:0 auto;padding:32px 44px 120px;animation:fadeUp .4s ease both;box-sizing:border-box}
 .hero{margin-bottom:28px;padding-bottom:20px;border-bottom:1px solid var(--bdm);position:relative}
 .hero::after{content:'';position:absolute;bottom:-1px;left:0;width:60px;height:2px;background:linear-gradient(90deg,var(--bronze),var(--gold));border-radius:1px}
@@ -2789,10 +2789,7 @@ ul li strong,ol li strong{color:var(--t1)}
 .cheat-grid{display:grid;grid-template-columns:1fr;gap:12px}
 .cheat-col-wide{grid-column:1/-1}`;
 const STYLES_CSS = SHARED_LIT_CSS + '\n' + CHAPTER_CSS_DELTA;
-const SCRIPTS_JS = `/* ══ SUPABASE CONFIG ══ */
-var SUPABASE_URL = 'https://your-project.supabase.co';
-var SUPABASE_ANON_KEY = 'your-anon-key-here';
-
+const SCRIPTS_JS = `
 var CURRENT_CHAPTER = {
   subject: 'hrvatski',
   code: 'h13',
@@ -2824,10 +2821,10 @@ if(typeof window !== 'undefined'){
 }
 /* ══ COUNTDOWN — sljedeći maturalni rok ══
    Konfigurabilno: promijeni datum ovdje za različite sezone.
-   Ljetni rok 2026: 8. lipnja 2026 (približno — NCVVO objavljuje točan datum)
+   Ljetni rok 2027.: test i sažetak 16. lipnja, esej 17. lipnja (izvor: NCVVO)
 ═════════════════════════════════════════════ */
-var MATURA_NEXT = new Date('2026-06-08T08:00:00+02:00');
-var MATURA_LABEL = 'Ljetna matura 2026';
+var MATURA_NEXT = new Date((window.__MT_MATURA||{}).dan1||'2027-06-16T09:00:00+02:00');
+var MATURA_LABEL = 'Ljetna matura 2027';
 
 function daysToMatura(){
   var now = new Date();
@@ -2941,84 +2938,7 @@ function closeFeedbackModal(){
 }
 
 function submitFeedback(ev){
-  ev.preventDefault();
-  var msgEl = document.getElementById('fb-message');
-  var emailEl = document.getElementById('fb-email');
-  var btn = document.getElementById('fb-submit');
-  var fbMsg = document.getElementById('fb-msg');
-  var typeEl = document.querySelector('input[name="fb-type"]:checked');
-
-  var message = (msgEl && msgEl.value || '').trim();
-  var email = (emailEl && emailEl.value || '').trim().toLowerCase();
-  var feedbackType = (typeEl && typeEl.value) || 'general';
-
-  if(message.length < 3){
-    if(fbMsg){fbMsg.className='modal-msg show error'; fbMsg.textContent='✗ Poruka mora imati barem 3 znaka.'}
-    return false;
-  }
-  if(message.length > 5000){
-    if(fbMsg){fbMsg.className='modal-msg show error'; fbMsg.textContent='✗ Poruka ne smije biti dulja od 5000 znakova.'}
-    return false;
-  }
-  if(email && !/^[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}$/i.test(email)){
-    if(fbMsg){fbMsg.className='modal-msg show error'; fbMsg.textContent='✗ E-mail adresa nije valjana.'}
-    return false;
-  }
-
-  btn.disabled = true;
-  btn.textContent = 'Šaljem...';
-  if(fbMsg) fbMsg.className = 'modal-msg';
-
-  var payload = {
-    p_message: message,
-    p_feedback_type: feedbackType,
-    p_email: email || null,
-    p_subject: CURRENT_CHAPTER.subject,
-    p_chapter_code: CURRENT_CHAPTER.code,
-    p_tab_index: (function(){ try{ return JSON.parse(localStorage.getItem('mt.hrv.h13.tab') || '0') }catch(e){return 0} })(),
-    p_url: window.location.href,
-    p_viewport_width: window.innerWidth,
-    p_viewport_height: window.innerHeight
-  };
-
-  if(SUPABASE_URL.indexOf('your-project') >= 0){
-    setTimeout(function(){
-      if(fbMsg){fbMsg.className='modal-msg show success'; fbMsg.textContent='✓ Hvala! Poruka primljena.'}
-      var form = document.getElementById('fb-form');
-      if(form) form.style.display = 'none';
-      if(typeof track === 'function') track('feedback_submit', {type: feedbackType, offline: true}, 'engagement');
-      setTimeout(closeFeedbackModal, 2400);
-    }, 600);
-    return false;
-  }
-
-  fetch(SUPABASE_URL + '/rest/v1/rpc/submit_feedback', {
-    method: 'POST',
-    headers: {
-      'apikey': SUPABASE_ANON_KEY,
-      'Authorization': 'Bearer ' + SUPABASE_ANON_KEY,
-      'Content-Type': 'application/json'
-    },
-    body: JSON.stringify(payload)
-  }).then(function(r){ return r.json() }).then(function(res){
-    if(res && res.success){
-      if(fbMsg){fbMsg.className='modal-msg show success'; fbMsg.textContent='✓ '+(res.message || 'Hvala! Primili smo tvoju poruku.')}
-      var form = document.getElementById('fb-form');
-      if(form) form.style.display = 'none';
-      if(typeof track === 'function') track('feedback_submit', {type: feedbackType, has_email: !!email}, 'engagement');
-      setTimeout(closeFeedbackModal, 2400);
-    } else {
-      if(fbMsg){fbMsg.className='modal-msg show error'; fbMsg.textContent='✗ '+((res && res.message) || 'Nešto je pošlo krivo. Pokušaj ponovo ili pošalji e-mail direktno.')}
-      btn.disabled = false;
-      btn.textContent = 'Pošalji →';
-    }
-  }).catch(function(){
-    if(fbMsg){fbMsg.className='modal-msg show error'; fbMsg.textContent='✗ Greška u mreži. Pošalji e-mail na maturirajgreske@gmail.com'}
-    btn.disabled = false;
-    btn.textContent = 'Pošalji →';
-  });
-
-  return false;
+  return window.__mtSubmitFeedback(ev);
 }
 const CITATI=[]; /* Legacy H12 array - dead code, replaced by CIT_DATA2 */
 
@@ -3048,7 +2968,7 @@ const KVIZ_Q=[
   {q:'Što simboliziraju satiri (Divjak, Gorštak, Vuk) u Dubravki?',o:['Ljudske poroke — taštinu, pohlepu, raskalaš','Vojnike Turaka','Stranačku borbu','Anđele čuvare'],t:0,e:'Satiri su pohotni, komični likovi koji simboliziraju ljudske poroke. Služe i za komiku i za satiru novih dubrovačkih običaja.'},
   {q:'Koji termin Gundulić koristi za „scenu" u drami?',o:['Prizor','Skazanje','Slika','Pojavak'],t:1,e:'Gundulić koristi stare slavenske termine: „činjenje" za čin i „skazanje" za scenu. Dubravka ima 3 činjenja i ukupno 28 skazanja.'},
   {q:'Koja je glavna tema završne himne Dubravke?',o:['Ljubav Miljenka i Dubravke','Kletva Grdanu','Povratak u idilu','Sloboda kao dar Boga'],t:3,e:'Završna himna slobodi („O lijepa, o draga, o slatka slobodo...") sažima glavnu temu — sloboda kao najviša vrijednost, dar Boga, čuvana tradicijom.'},
-  {q:'Zašto je Dubravka važno djelo na maturi 2025./2026.?',o:['Najduže je djelo u katalogu','Napisano je prije Judite','Jedno je od 21 obvezatnog djela za školski esej','Ima najviše likova'],t:2,e:'Dubravka je jedno od 21 obvezatnog djela za školski esej na državnoj maturi 2025./2026. To znači da se o njoj može direktno pisati interpretacijski esej.'},
+  {q:'Zašto je Dubravka važno djelo na maturi 2026./2027.?',o:['Najduže je djelo u katalogu','Napisano je prije Judite','Jedno je od 21 obvezatnoga djela za cjelovito čitanje','Ima najviše likova'],t:2,e:'Dubravka je jedno od 21 obvezatnoga djela za cjelovito čitanje na državnoj maturi 2026./2027. Nije među šest djela za esej te godine.'},
   {q:'Koja je ključna razlika Dubravke i Marulićeve Judite?',o:['Obje su epovi u dvanaestercu','Obje su renesansne tragedije','Dubravka je drama (barok), Judita ep (renesansa)','Judita je kasnija od Dubravke'],t:2,e:'Dubravka je barokna drama (1628.), Marulićeva Judita renesansni ep (1501.). Gundulić = Dubrovnik, Marulić = Split. Oba su hrv. alegorijska djela, ali drugog roda i razdoblja.'},
 ];
 
@@ -3138,14 +3058,14 @@ function closeSb(){
    COUNTDOWN
 ═══════════════════════════════════ */
 (function(){
-  // Datum ispita Hrv. jezik — ljetni rok 2025./2026.
-  // Dan 1 (test + sažetak): 15. lipnja 2026.
-  // Dan 2 (esej):           16. lipnja 2026.
-  // Izvor: NCVVO kalendar 2025./2026.
+  // Datum ispita Hrv. jezik — ljetni rok 2026./2027.
+  // Dan 1 (test + sažetak): 16. lipnja 2027.
+  // Dan 2 (esej): 17. lipnja 2027.
+  // Izvor: NCVVO kalendar 2026./2027.
   const now=new Date();
   const todayLocal=new Date(now.getFullYear(),now.getMonth(),now.getDate());
-  const dan1=new Date(2026,5,15); // 15. lipnja 2026. — lokalno (month je 0-indexed!)
-  const dan2=new Date(2026,5,16); // 16. lipnja 2026.
+  const dan1=new Date((window.__MT_MATURA||{}).dan1||'2027-06-16T09:00:00+02:00'); // 16. lipnja 2027., 9.00
+  const dan2=new Date((window.__MT_MATURA||{}).dan2||'2027-06-17T09:00:00+02:00'); // 17. lipnja 2027., 9.00
   const target=todayLocal<=dan1?dan1:dan2; // Prikaži dan 1, pa dan 2
   const diff=Math.round((target-todayLocal)/(1000*60*60*24));
   const el=document.getElementById('cd-days');
@@ -4882,17 +4802,6 @@ function toggleSidebar(){var s=document.getElementById('sidebar'),o=document.get
   }
 
   /**
-   * Toggle tier (free → standard → pro → free)
-   * Koristi se u dev mode-u.
-   */
-  function toggleTier() {
-    const current = getTier();
-    const next = current === 'free' ? 'standard' : (current === 'standard' ? 'pro' : 'free');
-    setTier(next);
-    return next;
-  }
-
-  /**
    * Provjerava ima li korisnik feature.
    * @param {string} feature - npr 'ai_feedback', 'all_simulators'
    * @returns {boolean}
@@ -5107,10 +5016,6 @@ function toggleSidebar(){var s=document.getElementById('sidebar'),o=document.get
         
         <div class="mt-paywall-footer">
           <a href="/pretplata" class="mt-paywall-link">Vidi sve tier opcije →</a>
-          <span class="mt-paywall-divider">·</span>
-          <button type="button" class="mt-paywall-link mt-paywall-link-btn" onclick="MT.Tier.toggleTierDevMode()">
-            🧪 Dev: Toggle tier (trenutno: \${getTier().toUpperCase()})
-          </button>
         </div>
       </div>
     \`;
@@ -5130,24 +5035,8 @@ function toggleSidebar(){var s=document.getElementById('sidebar'),o=document.get
     }
   }
 
-  function subscribe(tier) {
-    // 🚨 PRODUCTION TODO: Stripe Checkout integration
-    // Plan: Stripe Checkout Session → success_url: /pretplata/success?tier=X
-    // Backend writes to Supabase user_subscriptions, then redirects back
-    
-    // For now: mock behavior — set tier, close paywall, reload
-    if (confirm(\`🚧 Pretplata u izradi (Stripe checkout uskoro).\\n\\nMock: Postaviti tier na \${tier === 'pro' ? 'Pro 19,99€' : 'Standard 9,99€'}/mj?\\n\\nKliknite OK za mock pretplatu.\`)) {
-      setTier(tier);
-      closePaywall();
-      location.reload();
-    }
-  }
-
-  function toggleTierDevMode() {
-    const next = toggleTier();
-    alert(\`🧪 Dev mode — tier postavljen na: \${next.toUpperCase()}\`);
-    closePaywall();
-    location.reload();
+  function subscribe() {
+    window.location.href = '/pretplata';
   }
 
   // ════════════════════════════════════════════════
@@ -5197,7 +5086,6 @@ function toggleSidebar(){var s=document.getElementById('sidebar'),o=document.get
     // Core
     getTier,
     setTier,
-    toggleTier,
     getTierConfig,
     
     // Features
@@ -5214,7 +5102,6 @@ function toggleSidebar(){var s=document.getElementById('sidebar'),o=document.get
     showPaywall,
     closePaywall,
     subscribe,
-    toggleTierDevMode,
     
     // UI
     injectSidebarBadge,

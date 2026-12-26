@@ -2,6 +2,8 @@
 import { useEffect, useRef, useState } from 'react'
 import { SOC_RAZINA, ucitajPoglavlje } from '../../data/sociologija/index'
 
+import { posaljiFontove } from './fontovi'
+
 const COLOR = '#e9b446'
 const COLOR_DIM = 'rgba(233,180,70,.10)'
 const COLOR_BORDER = 'rgba(233,180,70,.25)'
@@ -29,6 +31,7 @@ export default function SociologijaViewer({ subject, onBack }) {
 
   const [ucitano, setUcitano] = useState(null) // { id, html } | { id, greska }
   const okvir = useRef(null)
+  const otvoriPojmovnik = useRef(false)
 
   const razina = SOC_RAZINA
   const poglavlje = ucitano?.id === selectedChapterId ? ucitano : null
@@ -48,7 +51,9 @@ export default function SociologijaViewer({ subject, onBack }) {
       if (!okvir.current || source !== okvir.current.contentWindow) return
       if (data?.tip === 'soc-spremi') return spremi(data)
       if (data?.tip !== 'soc-poglavlje') return
-      if (SOC_RAZINA.poglavlja.some((p) => p.id === data.id)) setSelectedChapterId(data.id)
+      if (!SOC_RAZINA.poglavlja.some((p) => p.id === data.id)) return
+      otvoriPojmovnik.current = data.id === 'poglavlje-01' && data.tab === 8
+      setSelectedChapterId(data.id)
     }
     window.addEventListener('message', naPoruku)
     return () => window.removeEventListener('message', naPoruku)
@@ -106,6 +111,13 @@ export default function SociologijaViewer({ subject, onBack }) {
             key={selectedChapterId}
             ref={okvir}
             srcDoc={poglavlje.html}
+            onLoad={(event) => {
+              posaljiFontove(event.currentTarget)
+              if (otvoriPojmovnik.current && selectedChapterId === 'poglavlje-01') {
+                otvoriPojmovnik.current = false
+                event.currentTarget.contentWindow?.postMessage({ tip: 'soc-pojmovnik' }, '*')
+              }
+            }}
             style={{ flex: 1, width: '100%', border: 'none', display: 'block' }}
             sandbox="allow-scripts allow-forms allow-modals allow-popups allow-popups-to-escape-sandbox"
             title={`Sociologija · ${chapterMeta?.naslov}`}

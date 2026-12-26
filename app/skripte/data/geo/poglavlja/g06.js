@@ -1,3 +1,5 @@
+import { vrsteJezera } from '../crtezi.js'
+
 export default {
   id: "g06", broj: 6, kategorija: "Prostorne organizacije i procesi", potpodrucje: "Vode", katalog: "2.3", trajanje: 35,
   naslov: "Vode na Zemlji", velikiNaslov: ["Vode", "na Zemlji"],
@@ -19,7 +21,8 @@ export default {
       { redovi: [["Porječje i slijev", "Porječje je prostor s kojega vodu skuplja jedna rijeka sa svim pritocima. Slijev obuhvaća sva porječja koja vodu odvode u isto more."], ["Slijevovi Hrvatske", "**Crnomorski** (Sava, Drava, Dunav, Kupa, Una) i **jadranski** (Neretva, Cetina, Krka, Zrmanja, Mirna, Raša). Jadranske su rijeke kraće, s većim padom."], ["Egzoreička područja", "Voda otječe u more."], ["Endoreička područja", "Voda ne stiže do mora, npr. Kaspijsko jezero."], ["Areička područja", "Nema stalnih tekućica, npr. dijelovi Sahare."]] },
       { tablica: [["Protočni režim", "Kad je voda visoka", "Primjer"], ["**Snježno-ledenjački i snježno-kišni (alpski)**", "kasno proljeće i ljeto (otapanje)", "Drava, Mura"], ["**Kišno-snježni panonski i peripanonski**", "proljeće i kasna jesen", "rijeke središnje Hrvatske"], ["**Kišno-snježni dinarski**", "jesen/zima i proljeće", "Lika, Gacka"], ["**Sredozemni kišno-snježni**", "zima; ljeti nizak vodostaj", "Mirna, Raša, Zrmanja"]] },
       { tablica: [["Podjela jezera", "Primjeri"], ["tektonska", "Bajkalsko, Tanganjika"], ["ledenjačka", "Velika jezera Sjeverne Amerike"], ["krška", "**Vransko (najveće prirodno u Hrvatskoj)**, Crveno, Modro"], ["riječna (mrtvaje)", "Kopačko jezero"], ["umjetna", "Peruća, Dubrava, Varaždinsko"]] },
-      { p: "Prema organskoj produkciji jezera su **oligotrofna** (siromašna hranjivima, bistra) i **eutrofna** (bogata hranjivima). **Eutrofikaciju** ubrzavaju gnojiva i otpadne vode. **Močvare** pročišćavaju vodu, ublažavaju poplave i staništa su ptica (Kopački rit, Lonjsko polje, delta Neretve)." }],
+      { p: "Prema organskoj produkciji jezera su **oligotrofna** (siromašna hranjivima, bistra) i **eutrofna** (bogata hranjivima). **Eutrofikaciju** ubrzavaju gnojiva i otpadne vode. **Močvare** pročišćavaju vodu, ublažavaju poplave i staništa su ptica (Kopački rit, Lonjsko polje, delta Neretve)." },
+      { crtez: vrsteJezera }],
     ["Vode i čovjek", 4,
       { tablica: [["Hidroakumulacija donosi", "ali i"], ["obnovljivu električnu energiju", "potapanje naselja i tla"], ["obranu od poplava i zalihe vode", "zadržavanje nanosa i promjenu ekosustava"], ["navodnjavanje, turizam", "sporove među državama u porječju"]] },
       { redovi: [["Uzroci poplava", "Dugotrajna ili obilna kiša, naglo otapanje snijega, betonirane površine, uklanjanje šuma i poplavnih područja."], ["Obrana", "Nasipi, oteretni kanali (Sava–Odra kod Zagreba), retencije poput Lonjskoga polja, čuvanje poplavnih nizina."], ["Natapanje", "Površinsko troši najviše vode; **kap po kap** najštedljivije je."], ["Vode u Hrvatskoj", "Među vodom bogatijim državama EU-a, ali je znatan dio dotok iz susjednih država, a krš je osjetljiv na onečišćenje."]] }],

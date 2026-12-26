@@ -1,3 +1,5 @@
+import { graniceploca, krskiOblici } from '../crtezi.js'
+
 export default {
   id: "g03", broj: 3, kategorija: "Prostorne organizacije i procesi", potpodrucje: "Reljef", katalog: "2.1", trajanje: 40,
   naslov: "Reljef na Zemlji", velikiNaslov: ["Reljef", "na Zemlji"],
@@ -16,10 +18,12 @@ export default {
     ["Tektonika ploča, vulkani i potresi", 5,
       { redovi: [["Razmicanje", "Nastaje nova kora: srednjooceanski hrptovi, Istočnoafrički tektonski jarak."], ["Primicanje", "**Subdukcija** oceanske ploče stvara dubokomorski jarak i vulkane; **sudar** dviju kontinentskih ploča nabire gorja (Himalaja)."], ["Smicanje", "Ploče klize jedna uz drugu: rasjed San Andreas."]] },
       { kljuc: ["Potres", "**Hipocentar** je mjesto nastanka u unutrašnjosti, a **epicentar** točka na površini iznad njega. **Richterova ljestvica** izražava magnitudu, odnosno oslobođenu energiju. **Mercalli-Cancani-Siebergova** opisuje učinke."] },
-      { p: "Najviše je potresa i vulkana uz granice ploča: **Pacifički vatreni prsten** i mediteransko-himalajski pojas. Potres na morskom dnu može izazvati **cunami**, koji je na pučini nizak, a raste prema plitkoj obali. Hrvatska: Zagreb (22. ožujka 2020.) i Petrinja (29. prosinca 2020.)." }],
+      { p: "Najviše je potresa i vulkana uz granice ploča: **Pacifički vatreni prsten** i mediteransko-himalajski pojas. Potres na morskom dnu može izazvati **cunami**, koji je na pučini nizak, a raste prema plitkoj obali. Hrvatska: Zagreb (22. ožujka 2020.) i Petrinja (29. prosinca 2020.)." },
+      { crtez: graniceploca }],
     ["Egzogeni procesi i oblici", 5,
       { tablica: [["Proces", "Uzročnik", "Oblici"], ["**Fluvijalni**", "tekuća voda", "V-dolina, meandar, naplavna ravnica, riječna terasa, delta"], ["**Krški (korozija)**", "otapanje vapnenca", "škrape, ponikve, uvale, polja, špilje i jame"], ["**Marinski (abrazija)**", "valovi", "klif, abrazijska terasa, ostjenjak"], ["**Glacijalni (egzaracija)**", "led", "cirk, U-dolina (valov), morena, fjord"], ["**Eolski**", "vjetar", "dine (akumulacija), gur (korazija), les ili prapor"], ["**Padinski**", "gravitacija i voda", "klizište, odron, sipar, jaruga"], ["**Biogeni**", "organizmi", "koraljni greben, atol"], ["**Antropogeni**", "čovjek", "kamenolom, terase, nasip"]] },
-      { savjet: ["Formula za reljefne oblike", "Napiši **naziv oblika + proces + kako djeluje**: „Gur nastaje korazijom: vjetar nošenim pijeskom jače troši donji dio stijene.”"] }],
+      { savjet: ["Formula za reljefne oblike", "Napiši **naziv oblika + proces + kako djeluje**: „Gur nastaje korazijom: vjetar nošenim pijeskom jače troši donji dio stijene.”"] },
+      { crtez: krskiOblici }],
     ["Reljef Hrvatske i naseljenost", 2,
       { mreza: [["NIZINE", "Panonska Hrvatska", "Naplavne ravnice i praporni ravnjaci: plodna tla, promet, gusta naseljenost."], ["KRŠ", "Gorska i Primorska Hrvatska", "Propusni vapnenac, malo površinske vode; život je vezan uz **krška polja**."], ["OBALA", "Dalmatinski tip", "Otoci i kanali usporedni s obalom nastali potapanjem reljefa."], ["VRH", "Dinara 1831 m", "Najviši vrh Hrvatske."]] }],
   ],

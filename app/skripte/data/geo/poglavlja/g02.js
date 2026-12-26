@@ -1,3 +1,5 @@
+import { popisiStanovnistva } from '../crtezi.js'
+
 export default {
   id: "g02", broj: 2, kategorija: "Prostorni identitet", potpodrucje: "Demografija Hrvatske", katalog: "1.2", trajanje: 25,
   naslov: "Demografska (ne)održivost Hrvatske", velikiNaslov: ["Demografska", "(ne)održivost Hrvatske"],
@@ -7,7 +9,8 @@ export default {
     ["Koliko nas ima", 3,
       { uvod: ["Popis 2021.", "Hrvatska je imala **3 871 833** stanovnika. To je oko **413 000 manje** nego 2011., odnosno pad od **9,6 %**."] },
       { p: "Prosječna gustoća naseljenosti je oko **68 stan./km²**. Najgušće su naseljeni Grad Zagreb i sjeverozapad, a najrjeđe **Ličko-senjska županija**." },
-      { kljuc: ["Kako se računa", "**Gustoća naseljenosti** = broj stanovnika / površina (km²). **Relativna promjena** = (novo − staro) / staro × 100. Pazi traži li zadatak **apsolutnu** (broj ljudi) ili **relativnu** (%) promjenu."] }],
+      { kljuc: ["Kako se računa", "**Gustoća naseljenosti** = broj stanovnika / površina (km²). **Relativna promjena** = (novo − staro) / staro × 100. Pazi traži li zadatak **apsolutnu** (broj ljudi) ili **relativnu** (%) promjenu."] },
+      { crtez: popisiStanovnistva }],
     ["Zašto broj stanovnika pada", 3,
       { p: "Ukupna promjena = **prirodna promjena** (rođeni − umrli) + **migracijski saldo** (doseljeni − odseljeni). U Hrvatskoj su u međupopisnom razdoblju 2011.–2021. obje sastavnice bile negativne." },
       { redovi: [["Nizak natalitet", "Kasnije stupanje u brak, dulje školovanje, nesigurnost posla i stanovanja, manje djece po obitelji."], ["Visok mortalitet", "Posljedica velikog udjela starih, a ne nužno lošega zdravstva."], ["Iseljavanje", "Nakon ulaska u EU mnogi mladi odlaze u Njemačku, Irsku i Austriju."], ["Rat 1991.–1995.", "Izravni gubici, prognanici i iseljavanje."]] }],

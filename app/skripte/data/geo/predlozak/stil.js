@@ -500,6 +500,11 @@ body::after{content:'';position:fixed;inset:0;background:radial-gradient(ellipse
 .geo-izvor a{color:var(--amber-l)}
 .geo-graf{overflow-x:auto}.geo-graf svg{display:block;width:100%;min-width:480px;height:auto}
 .geo-graf:focus-visible{outline:2px solid #38bdf8;outline-offset:-2px}
+.geo-graf-usko svg{min-width:0;max-width:460px;margin:0 auto}
+.geo-graf .k-t{fill:var(--t1);font:600 14px var(--font)}.geo-graf .k-s{fill:var(--t2);font:12px var(--font)}
+.geo-graf .k-l{fill:none;stroke:var(--t3);stroke-width:1.5}.geo-graf .k-la{fill:none;stroke:var(--amber);stroke-width:3}.geo-graf .k-lh{fill:none;stroke:var(--honey);stroke-width:3}
+.geo-graf .k-kut{fill:var(--card);stroke:var(--t3);stroke-width:1.5}.geo-graf .k-a{fill:var(--amber)}.geo-graf .k-h{fill:var(--honey)}.geo-graf .k-r{fill:var(--red)}.geo-graf .k-b{fill:var(--blue)}
+.geo-graf .k-pa{fill:var(--amber);fill-opacity:.18;stroke:var(--amber);stroke-width:1.5}.geo-graf .k-ph{fill:var(--honey);fill-opacity:.18;stroke:var(--honey);stroke-width:1.5}.geo-graf .k-pr{fill:var(--red);fill-opacity:.2;stroke:var(--red);stroke-width:1.5}
 .geo-graf-uputa{display:none;color:var(--t2);font-size:12px;margin:0 0 8px}
 @media(max-width:590px){.geo-graf-uputa{display:block}}
 .geo-tab{width:100%;border-collapse:collapse;font-size:13px;margin:12px 0;color:var(--t1)}

@@ -1,8 +1,8 @@
 // Jednostavni SVG prikazi za karticu "Karte i grafovi". Bez vanjskih slika i ovisnosti.
 const BOJE = ['#38BDF8', '#2DD4BF', '#F59E0B', '#A78BFA', '#F87171']
 const T = 'fill="#A3C1D1" font-size="12" font-family="sans-serif"'
-const okvir = (w, h, opis, tijelo) =>
-  '<span class="geo-graf-uputa">Pomakni graf vodoravno za cijeli prikaz.</span><div class="geo-graf" tabindex="0"><svg viewBox="0 0 ' + w + ' ' + h + '" role="img" aria-label="' + opis.replace(/"/g, '') + '">' + tijelo + '</svg></div>'
+const okvir = (w, h, opis, tijelo, usko) =>
+  (usko ? '<div class="geo-graf geo-graf-usko"' : '<span class="geo-graf-uputa">Pomakni graf vodoravno za cijeli prikaz.</span><div class="geo-graf"') + ' tabindex="0"><svg viewBox="0 0 ' + w + ' ' + h + '" role="img" aria-label="' + opis.replace(/"/g, '') + '">' + tijelo + '</svg></div>'
 const broj = (v) => String(v).replace('.', ',')
 
 /** Grupirani stupci. serije: [[naziv, [vrijednosti]]] */
@@ -56,5 +56,5 @@ export function linije({ naslov, x, serije, jedinica = '' }) {
   return okvir(W, H, naslov, t)
 }
 
-/** Vlastiti crtež: kod = sadržaj <svg> elementa. */
-export const crtez = ({ naslov, w = 640, h = 280, kod }) => okvir(w, h, naslov, kod)
+/** Vlastiti crtež: kod = sadržaj <svg> elementa. Crteži širine do 400 stanu na mobitel bez pomicanja. */
+export const crtez = ({ naslov, opis, w = 640, h = 280, kod }) => okvir(w, h, opis || naslov, kod, w <= 400)

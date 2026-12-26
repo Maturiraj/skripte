@@ -114,7 +114,7 @@ const TIMELINE = [
   { date: '1813.', major: false, title: 'Vrhovac poziva na čuvanje pjesama', desc: 'Rani impuls jezičnog i kulturnog buđenja.' },
   { date: '1814.', major: true, title: 'Rođenje Ivana Mažuranića', desc: 'Novi Vinodolski.' },
   { date: '1835.', major: true, title: 'Danica i preporod', desc: 'Početak snažnije kulturne mobilizacije.' },
-  { date: '1846.', major: true, title: 'Objava Smail-age', desc: 'Ključno djelo hrvatskog romantizma.' },
+  { date: '1846.', major: true, title: 'Prva objava spjeva', desc: 'Zagrebačka Iskra objavljuje djelo pod naslovom Smert Čengić-age.' },
   { date: '1873.', major: true, title: 'Ban Hrvatske', desc: 'Pučki ban i reformator.' },
 ];
 
@@ -194,8 +194,8 @@ export function HeroQuoteSmail() {
       <style>{CSS_QUOTE}</style>
       <div className="h14q">
         <div className="h14q-eye">Najpoznatiji citat djela</div>
-        <div className="h14q-text">"Boj se onoga tko je viko bez golema mrijet jada!"</div>
-        <div className="h14q-meta">Durakov savjet Smail-agi uvodi glavnu moralnu os djela: tiranija ignorira mudrost i ubrzava vlastiti pad.</div>
+        <div className="h14q-text">„Boj se onoga tko je viko / Bez golema mrijet jada.“</div>
+        <div className="h14q-meta">Pripovjedač u Agovanju upozorava na postojanost zatočenika pred smrću.</div>
       </div>
     </>
   );
@@ -248,7 +248,7 @@ export function AccordionLikovi() {
   const items = [
     { n: '⚔️', t: 'Smail-aga — antagonist', m: 'ANTAGONIST', q: 'Tiranska figura.', x: 'Lik nasilja i oholosti; pad ima moralnu funkciju.' },
     { n: '🔄', t: 'Novica — preobrazba', m: 'TRANSFORMACIJA', q: 'Od kavaza do osvetnika.', x: 'Središnji moralni luk pojedinca.' },
-    { n: '🧓', t: 'Durak — mudri glas', m: 'MUDROST', q: 'Boj se onoga...', x: 'Ignorirani savjet pokreće katastrofu.' },
+    { n: '🧓', t: 'Durak — mudri glas', m: 'MUDROST', q: 'Savjetuje da se Brđane pusti.', x: 'Aga ga daje objesiti; Novica uzalud moli za oca.' },
   ];
   return <Accordion items={items} />;
 }
@@ -275,7 +275,7 @@ export function SimboliGridSmail() {
   const simboli = [
     { i: '🏔️', n: 'Planina/Crna Gora', d: 'Prostor slobode i otpora.' },
     { i: '🌙', n: 'Noć', d: 'Prijelaz i preobrazba.' },
-    { i: '⛈️', n: 'Oluja', d: 'Priroda kao moralni sudac.' },
+    { i: '⛈️', n: 'Mrak i tuča', d: 'Mrak zaklanja borce, a tuča dolazi nakon pucnjave.' },
     { i: '💰', n: 'Harač', d: 'Simbol tiranije.' },
     { i: '⚖️', n: 'Kob', d: 'Sudbinski pad nepravde.' },
     { i: '🕍', n: 'Lovćen', d: 'Visina kao perspektiva istine.' },
@@ -382,7 +382,7 @@ export function HeroQuoteNocnik() {
       <div className="h14q" style={{ margin: '10px 0 16px' }}>
         <div className="h14q-eye">Slavenska antiteza</div>
         <div className="h14q-text" style={{ fontSize: 14 }}>
-          "Je li hajduk, il' uhoda turska... Nit je hajduk, nit uhoda turska, već Novica..."
+          „Je li hajduk, il uhoda turska,“ · U Noćniku slijede negacija i otkrivanje Novice.
         </div>
       </div>
     </>
@@ -391,11 +391,11 @@ export function HeroQuoteNocnik() {
 
 export function AccordionPjevanja() {
   const items = [
-    { n: 'I', t: 'Agovanje', m: 'Početak', q: 'Tiranija na vrhuncu.', x: 'Durakov savjet i ignoriranje mudrosti.' },
-    { n: 'II', t: 'Noćnik', m: 'Prijelaz', q: 'Novičin bijeg.', x: 'Transformacija identiteta.' },
-    { n: 'III', t: 'Četa', m: 'Priprema', q: 'Moralna legitimacija.', x: 'Bez ovog dijela IV bi bio puka osveta.' },
-    { n: 'IV', t: 'Harač', m: 'Kulminacija', q: 'Bitka i pad Smail-age.', x: 'Središnje, najopsežnije pjevanje.' },
-    { n: 'V', t: 'Kob', m: 'Epilog', q: 'Filozofski završetak.', x: 'Poanta djela je značenje borbe.' },
+    { n: 'I', t: 'Agovanje', m: 'Početak', q: 'Tiranija na vrhuncu.', x: 'Smrt zarobljenih Brđana i Duraka u Stolcu.' },
+    { n: 'II', t: 'Noćnik', m: 'Prijelaz', q: 'Novičin noćni put.', x: 'Stiže na Cetinje i razgovara sa stražom.' },
+    { n: 'III', t: 'Četa', m: 'Priprema', q: 'Četa polazi s Cetinja.', x: 'Na Morači svećenik govori, krsti Novicu i pričešćuje četu.' },
+    { n: 'IV', t: 'Harač', m: 'Kulminacija', q: 'Bitka i pad Smail-age.', x: 'Hasan ubija Novicu kraj mrtvog age. Bauk se izvlači iz bitke.' },
+    { n: 'V', t: 'Kob', m: 'Epilog', q: 'Završna slika.', x: 'Agin lik klanja se pred križem u pustinjačkoj izbi kraj Lovćena.' },
   ];
   return (
     <>
@@ -413,7 +413,7 @@ export function SVGNovicaArc() {
         <div className="h14w-l">Novičina transformacija</div>
         <svg viewBox="0 0 660 200" xmlns="http://www.w3.org/2000/svg" style={{ maxWidth: '100%', height: 'auto', display: 'block' }}>
           <line x1="60" y1="100" x2="600" y2="100" stroke="rgba(255,255,255,.12)" strokeWidth="2" />
-          {[{ x: 60, c: '#DC322F', l: 'KRVNIK' }, { x: 180, c: '#e9b446', l: 'BOL' }, { x: 300, c: '#e9b446', l: 'BJEGUNAC' }, { x: 420, c: '#3ecf6e', l: 'POKRŠTENIK' }, { x: 540, c: '#3ecf6e', l: 'OSVETNIK' }].map((s, i) => (
+          {[{ x: 60, c: '#DC322F', l: 'KRVNIK' }, { x: 180, c: '#e9b446', l: 'BOL' }, { x: 300, c: '#e9b446', l: 'BJEGUNAC' }, { x: 420, c: '#3ecf6e', l: 'POKRŠTENIK' }, { x: 540, c: '#3ecf6e', l: 'POGIBIJA' }].map((s, i) => (
             <g key={i}>
               <circle cx={s.x} cy="100" r="18" fill={s.c} opacity=".85" />
               <text x={s.x} y="84" textAnchor="middle" fontFamily="monospace" fontSize="9" fontWeight="700" fill={s.c}>{s.l}</text>

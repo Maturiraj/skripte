@@ -11,6 +11,8 @@
  */
 'use client';
 
+import { DIJAGNOSTIKA } from './dijagnostika';
+
 import { useEffect } from 'react';
 import { createRoot } from 'react-dom/client';
 import ChapterWrapper from './ChapterWrapper';
@@ -893,7 +895,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
       <div class="bw-ico">🇭🇷</div>
       <div class="bw-body">
         <div class="bw-title">Zašto je preporod važan za cijelu hrv. književnost?</div>
-        <div class="bw-txt"><strong>Hrvatski književni jezik</strong> kakav danas koristimo <em>nastaje u preporodu</em>. Gaj prihvaća štokavštinu i uvodi latinicu. Ivanu Mažuraniću to je omogućilo da napiše <em>Smrt Smail-age Čengića</em> — spjev koji objedinjuje sve tri vrste u zreloj umjetničkoj formi. <strong>Prije preporoda: regionalni pisci. Poslije: nacionalna književnost.</strong></div>
+        <div class="bw-txt"><strong>Hrvatski književni jezik</strong> u preporodu dobiva snažan poticaj standardizaciji. Gaj predlaže reformu postojeće hrvatske latinice, a ilirci prihvaćaju štokavsku osnovicu. Ivanu Mažuraniću to je omogućilo da napiše <em>Smrt Smail-age Čengića</em> — spjev koji objedinjuje sve tri vrste u zreloj umjetničkoj formi. <strong>Prije preporoda: regionalni pisci. Poslije: nacionalna književnost.</strong></div>
       </div>
     </div>
 
@@ -906,10 +908,10 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
       <div class="tl-event"><div class="tl-year">1830.</div><div class="tl-title">Ljudevit Gaj objavljuje <em>Kratku osnovu horvatsko-slavenskog pravopisanja</em></div><div class="tl-desc">Temelj za novu latiničku grafiju. Buduća „Gajica".</div></div>
       <div class="tl-event milestone"><div class="tl-year">1835.</div><div class="tl-title">★ POČETAK PREPORODA</div><div class="tl-desc"><em>Danica horvatska, slavonska i dalmatinska</em> — Gajev časopis. Tiska ilirica + budnice. Mažuranić doprinosi od prvih brojeva.</div></div>
       <div class="tl-event"><div class="tl-year">1836.</div><div class="tl-title">Časopis mijenja ime u <em>Danica ilirska</em></div><div class="tl-desc">Prihvaćanje ilirskog imena — šira južnoslavenska ideja.</div></div>
-      <div class="tl-event"><div class="tl-year">1840.</div><div class="tl-title">Smail-aga Čengić ubijen u stvarnosti</div><div class="tl-desc">Stvarni povijesni događaj — Crnogorci iz Drobnjaka ubijaju bosansko-hercegovačkog muselima. Povod za Mažuranićev spjev.</div></div>
+      <div class="tl-event"><div class="tl-year">1840.</div><div class="tl-title">Smail-aga Čengić ubijen u stvarnosti</div><div class="tl-desc">Stvarni povijesni događaj — Drobnjaci i Moračani ubijaju osmanskog muselima. Povod za Mažuranićev spjev.</div></div>
       <div class="tl-event"><div class="tl-year">1842.</div><div class="tl-title">Mažuranić dopunjava Gundulićev <em>Osman</em></div><div class="tl-desc">Piše 14. i 15. pjevanje — dokaz poetske zrelosti prije glavnog djela.</div></div>
       <div class="tl-event"><div class="tl-year">1843.</div><div class="tl-title">Zabrana ilirskog imena</div><div class="tl-desc">Mađarska Dieta zabranjuje „ilirsko" ime. Pokret nastavlja pod hrv. imenom.</div></div>
-      <div class="tl-event milestone"><div class="tl-year">1846.</div><div class="tl-title">★ <em>SMRT SMAIL-AGE ČENGIĆA</em> objavljena</div><div class="tl-desc">U almanahu <em>Iskra</em> (Zadar). 1134 stiha, 5 pjevanja. Najveći domet hrv. književnosti 19. st.</div></div>
+      <div class="tl-event milestone"><div class="tl-year">1846.</div><div class="tl-title">★ <em>SMRT SMAIL-AGE ČENGIĆA</em> objavljena</div><div class="tl-desc">Prvotisak, naslov <em>Smert Čengić-age</em>, u zagrebačkom almanahu <em>Iskra</em>. Spjev ima 1134 stiha u pet pjevanja.</div></div>
       <div class="tl-event"><div class="tl-year">1847.</div><div class="tl-title">Hrvatski jezik uveden u službu</div><div class="tl-desc">Zamjenjuje latinski u Hrv. saboru — povijesni politički uspjeh preporoda.</div></div>
       <div class="tl-event"><div class="tl-year">1848.</div><div class="tl-title">Revolucija i kraj preporoda kao pokreta</div><div class="tl-desc">Ban Jelačić, ukidanje feudalizma. Ilirski pokret se transformira u moderne političke stranke.</div></div>
       <div class="tl-event"><div class="tl-year">1873.–1880.</div><div class="tl-title">Mažuranić ban Hrvatske</div><div class="tl-desc">„Pučki ban" — reforme u prosvjeti, sudstvu, upravi. Od književnika do državnika.</div></div>
@@ -924,7 +926,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
     <!-- SEC 04: Smrt Smail-age Čengića — nastanak i karakter -->
     <div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">04 · Smrt Smail-age Čengića — nastanak i karakter</div><div class="sec-line"></div></div>
 
-    <p>Spjev je nastao <strong>1845.–1846.</strong> djelomično <em>po narudžbi</em> Dimitrija Demetra za almanah <em>Iskra</em>. Osnovna građa: stvarni događaj iz <strong>listopada 1840.</strong> — Crnogorci iz Drobnjaka ubijaju hercegovačkog muselima Smail-agu Čengića na <strong>Mljetičkom polju</strong> (ne Gackom kao u spjevu). Mažuranić odstupa od povijesnih činjenica u smislu pjesničke slobode.</p>
+    <p>Spjev je nastao <strong>1845.–1846.</strong> djelomično <em>po narudžbi</em> Dimitrija Demetra za almanah <em>Iskra</em>. Osnovna građa: stvarni događaj iz <strong>listopada 1840.</strong> — Crnogorci iz Drobnjaka ubijaju hercegovačkog muselima Smail-agu Čengića na <strong>Mljetičku</strong> (ne Gackom kao u spjevu). Mažuranić odstupa od povijesnih činjenica u smislu pjesničke slobode.</p>
 
     <div class="tbl-wrap">
       <table class="tbl">
@@ -954,18 +956,18 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
     </div>
 
     <!-- SEC 05: 5 pjevanja — kompozicija -->
-    <div class="soft-hint"><div class="soft-hint-ico">💡</div><div class="soft-hint-body">5 pjevanja = 5 pitanja na ispitu! Pjevanje <b>Noćnik</b> je lirski vrhunac (crnogorski vojnici pred bitku), <b>Haranje</b> je dramatično, <b>Smrt</b> je katarza. Za esej: poveži strukturu s temom slobode vs. tiranije.</div></div>
+    <div class="soft-hint"><div class="soft-hint-ico">💡</div><div class="soft-hint-body">Prati slijed pjevanja: u <b>Noćniku</b> Novica stiže na Cetinje, u <b>Četi</b> se krsti na Morači, u <b>Haraču</b> pada aga, a <b>Kob</b> završava slikom njegova lika pred križem.</div></div>
     <div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">05 · 5 pjevanja — kompozicija djela</div><div class="sec-line"></div></div>
 
     <div class="tbl-wrap">
       <table class="tbl">
-        <thead><tr><th>Pjevanje</th><th>Stihovi</th><th>Radnja (sažetak)</th><th>Mjesto</th></tr></thead>
+        <thead><tr><th>Pjevanje</th><th>Uloga ili opseg</th><th>Radnja (sažetak)</th><th>Mjesto</th></tr></thead>
         <tbody>
-          <tr><td><strong>I. Agovanje</strong></td><td>~180</td><td>Smail-aga u Stolcu muči i ubija Crnogorce; starac Durak pokušava ga odgovoriti; aga ga pogubljuje</td><td>Stolac (Hercegovina)</td></tr>
-          <tr><td><strong>II. Noćnik</strong></td><td>~160</td><td>Durakov sin Novica bježi u Crnu Goru, pokršćava se, pridružuje četi radi osvete</td><td>Put od Stolca do Cetinja</td></tr>
-          <tr><td><strong>III. Četa</strong></td><td>~145</td><td>Crnogorci se pripremaju na osvetu; svećenik drži domoljubni govor; moralna priprema bitke</td><td>Cetinje · Crna Gora</td></tr>
-          <tr><td><strong>IV. Harač</strong></td><td><strong>623</strong> (najduže)</td><td>Aga na Gackom polju skuplja harač (porez); stiže oluja; bitka; aga pogibije</td><td>Gacko polje (Hercegovina)</td></tr>
-          <tr><td><strong>V. Kob</strong></td><td><strong>34</strong> (najkraće)</td><td>Kratka alegorijska slika pada tiranije; pustinjak na Lovćenu refleksira o pravednoj osveti</td><td>Lovćen · Crna Gora</td></tr>
+          <tr><td><strong>I. Agovanje</strong></td><td>Uvod</td><td>Smail-aga u Stolcu muči i ubija Crnogorce; starac Durak pokušava ga odgovoriti; aga ga pogubljuje</td><td>Stolac (Hercegovina)</td></tr>
+          <tr><td><strong>II. Noćnik</strong></td><td>Prijelaz</td><td>Novica izbjegava straže, stiže na Cetinje i nakon razgovora sa stražom ulazi kroz dvorsku kapiju.</td><td>Put prema Cetinju</td></tr>
+          <tr><td><strong>III. Četa</strong></td><td>Priprema</td><td>Četa s Mirkom polazi s Cetinja. Na Morači sluša starca svećenika, koji krsti Novicu i pričešćuje četu.</td><td>Cetinje, put prema Morači i Morača</td></tr>
+          <tr><td><strong>IV. Harač</strong></td><td><strong>623</strong> (najduže)</td><td>Aga skuplja harač; Bauk pjeva o Rizvan-agi; četa napada i aga pada.</td><td>Gacko polje (Hercegovina)</td></tr>
+          <tr><td><strong>V. Kob</strong></td><td><strong>34</strong> (najkraće)</td><td>U pustinjačkoj izbi prikazan je lik age koji se klanja pred križem. Prizor se može čitati kao slika prolaznosti moći.</td><td>U polju nadomak Lovćena</td></tr>
         </tbody>
       </table>
     </div>
@@ -973,7 +975,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
     <div class="box-signal">
       <div class="box-signal-lbl">💡 Kompozicijski ključevi</div>
       <div class="box-signal-txt">
-        <strong>1. Asimetrija</strong> — IV. Harač (623 stiha) je 5x duži od V. Kob (34 stiha). Namjerno: <em>središte djela je bitka, ne kraj.</em> <br>
+        <strong>1. Asimetrija</strong> — <em>Harač</em> ima 623 stiha, a <em>Kob</em> 34. Opsežan prikaz priprema, harača i boja slijedi kratka završna slika. <br>
         <strong>2. Inverzna struktura</strong> — Agovanje otvara moć tiranije; Kob je zatvara alegorijski. <em>Srednja 3 pjevanja su priprema za Harač.</em> <br>
         <strong>3. Tri strane</strong> — I: Turci; II-III: Crnogorci + Novica; IV: sukob; V: piščev komentar. <strong>Mažuranić svjesno balansira.</strong>
       </div>
@@ -986,14 +988,14 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
       <table class="tbl">
         <thead><tr><th>Lik</th><th>Opis</th><th>Karakterizacija</th><th>Ključni moment</th></tr></thead>
         <tbody>
-          <tr><td><strong>Smail-aga Čengić</strong></td><td>Bosansko-hercegovački muselim, tiranski vladar</td><td>Demonski lik — ohol, krvnik, sadist, tašt. <em>„Boj se onoga tko je viko bez golema mrijet jada."</em> Pojavljuje se samo u Agovanju i Haraču, ali je prisutan u cijelom djelu</td><td>Pogibije u IV. Haraču tijekom napada čete</td></tr>
-          <tr><td><strong>Novica</strong></td><td>Durakov sin, agin kavaz (stražar)</td><td>Duboka unutarnja transformacija. <em>Od krvnika („krvnik Crne Gore") do osvetnika.</em> Individualni lik, ne kolektiv — motiviran osobnom boli</td><td>Bijeg u Crnu Goru (II. Noćnik), pokrštenje, osveta (IV. Harač)</td></tr>
-          <tr><td><strong>Durak</strong></td><td>Stariji Turčin, agin savjetnik, otac Novice</td><td>Mudar starac — savjetuje agi da ne izazove osvetu. U stvarnosti se zvao Milutin (Mažuranić ga turči radi pjesničke slobode)</td><td>Aga ga daje pogubiti u I. Agovanju — pokretač Novice u osvetu</td></tr>
+          <tr><td><strong>Smail-aga Čengić</strong></td><td>Bosansko-hercegovački muselim, tiranski vladar</td><td>U <em>Agovanju</em> naređuje pogubljenja, a u <em>Haraču</em> nasilno skuplja namet. Njegov se lik pojavljuje i u završnoj slici <em>Kobi</em>.</td><td>Pogibije u IV. Haraču tijekom napada čete</td></tr>
+          <tr><td><strong>Novica</strong></td><td>Durakov sin, agin kavaz (stražar)</td><td>Nakon očeve smrti traži osvetu. U <em>Četi</em> moli za krštenje. U <em>Haraču</em> prilazi mrtvom agi i pogiba od Hasanove ruke.</td></tr>
+          <tr><td><strong>Durak</strong></td><td>Starac i Novicin otac</td><td>Savjetuje da aga oslobodi Brđane jer će osvetiti svoje ljude. Aga ga zbog straha koji mu pripisuje daje objesiti.</td></tr>
           <tr><td><strong>Crnogorci (kolektiv)</strong></td><td>Brđani, junaci koji pate pod tiranijom</td><td>Kolektivni lik — hrabri, šute pred mukama, junački umiru. <em>Nisu individualizirani</em> — simbol slobodarskog naroda općenito</td><td>Četa na Cetinju (III), napad (IV), osveta</td></tr>
           <tr><td><strong>Svećenik (starac)</strong></td><td>Crnogorski pravoslavni svećenik</td><td>Glas moralnog autoriteta. Domoljubni monolog u III. Četi — poziv na borbu u ime Boga i slobode</td><td>Blagoslov čete, priprema bitke</td></tr>
-          <tr><td><strong>Agine sluge (Omer, Jašar, Mujo, Safer, Bauk)</strong></td><td>Individualizirani Turci iz aginog logora</td><td>„Loše sluge lošeg gospodara" — spremni ga napustiti. Safer je ulizica i nasilnik; Bauk pjeva rugalicu i preživi bitku</td><td>Pojavljuju se u Haraču; Bauk kao svjedok raspleta</td></tr>
-          <tr><td><strong>Mirko</strong></td><td>Mladi Crnogorac ubijen na početku aginih mučenja</td><td>Prvi simbol nevinih žrtava. Ime čitatelju ostaje — izaziva emocionalnu motivaciju za osvetu</td><td>Pogibija na rijeci Morači u I. Agovanju</td></tr>
-          <tr><td><strong>Pustinjak na Lovćenu</strong></td><td>Refleksivni lik u V. Kobi</td><td>Piščev glas — filozofska refleksija o prolaznosti sile i konačnoj pravdi</td><td>Jedini monolog V. Kobi — zaključak djela</td></tr>
+          <tr><td><strong>Agini ljudi (Hasan, Safer, Mujo, Omer, Jašar, Bauk)</strong></td><td>Imenovani sporedni likovi u <em>Haraču</em></td><td>Safer zlostavlja raju, Hasan dovodi agi konja i smakne Novicu, dok vojvoda Bauk pjeva o Rizvan-agi prije napada i preživi.</td></tr>
+          <tr><td><strong>Mirko</strong></td><td>Predvodi četu</td><td>U <em>Haraču</em> pripovjedač kaže da Mirko puca blizu age, a zbog mraka ostavlja otvorenim tko ga je pogodio.</td></tr>
+          <tr><td><strong>Pustinjak</strong></td><td>Njegova izba smještena je u polju nadomak Lovćena.</td><td>Pripovjedač opisuje agin lik u izbi i razgovara s pobratimom.</td></tr>
         </tbody>
       </table>
     </div>
@@ -1036,7 +1038,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
         <tbody>
           <tr><td><strong>Osmerac (4+4)</strong></td><td>Lirske dionice, refleksije, unutarnji monolozi</td><td>Melodičan, pogodan za emociju — tipičan stih narodne pjesme i romantizma</td></tr>
           <tr><td><strong>Deseterac (4+6)</strong></td><td>Narativne i dramske dionice, bitke, dijalozi</td><td>Tradicionalni junački stih hrv. i srpske narodne epike — autoritet i autentičnost</td></tr>
-          <tr><td><strong>Slavenska antiteza</strong></td><td>Početak II. Noćnika: <em>„Je li hajduk, il' uhoda turska... Nit je hajduk, nit uhoda turska..."</em></td><td>Pitanje–negacija–odgovor — preuzeto iz narodne poezije</td></tr>
+          <tr><td><strong>Slavenska antiteza</strong></td><td>Početak II. Noćnika: <em>„Je li hajduk, il uhoda turska... Nit je hajduk, nit uhoda turska..."</em></td><td>Pitanje–negacija–odgovor — preuzeto iz narodne poezije</td></tr>
         </tbody>
       </table>
     </div>
@@ -1045,10 +1047,10 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
       <span class="fq-napamet">★ NAPAMET</span>
       <div class="fq-mark">«</div>
       <div class="fq-body">
-        <div class="fq-text">Boj se onoga, tko je viko<br>Bez golema mrijet jada!</div>
-        <div class="fq-meta">— Mažuranić, <em>Smrt Smail-age Čengića</em>, I. Agovanje · NAJPOZNATIJI CITAT · <strong>Tiranin se boji pravedne kazne</strong></div>
+        <div class="fq-text">Boj se onoga tko je viko<br>Bez golema mrijet jada.</div>
+        <div class="fq-meta">— Mažuranić, <em>Smrt Smail-age Čengića</em>, I. Agovanje · NAJPOZNATIJI CITAT · <strong>Postojanost zatočenika uznemiruje agu</strong></div>
       </div>
-      <button type="button" class="fq-copy" onclick="fqCopy(this,'Boj se onoga, tko je viko bez golema mrijet jada! — Mažuranić, Smrt Smail-age Čengića, I. Agovanje')">⎘</button>
+      <button type="button" class="fq-copy" aria-label="Kopiraj zapis" onclick="fqCopy(this,'Boj se onoga tko je viko bez golema mrijet jada. — Mažuranić, Smrt Smail-age Čengića, I. Agovanje')">⎘</button>
     </div>
 
     <div class="box-int">
@@ -1057,7 +1059,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
         Štokavština ijekavica + slojevi:<br>
         <strong>Turcizmi:</strong> kidisati, delija, kapija, toke, fišek, kulaš, sofra, jatagan, harač, aga, kavaz<br>
         <strong>Arhaizmi:</strong> tudijer, jerbo, vaj, prik, cić<br>
-        <strong>Biblijski izrazi:</strong> kerv (krv), serce (srce), kerst (krst) — u izvornom pravopisu Mažuranić piše <em>er</em> umjesto vokalnog <em>r</em><br>
+        <strong>Biblijski izrazi:</strong> zapisi s e uz slogotvorno r, primjerice kerstu (krstu) — u izvornom pravopisu Mažuranić piše <em>er</em> umjesto vokalnog <em>r</em><br>
         <strong>Talijanizmi + arabizmi + grecizmi</strong> u rijetkim slučajevima<br><br>
         <em>Ovaj jezični miks nije slučajnost — Mažuranić svjesno spaja orijentalne elemente s hrv. književnom tradicijom kako bi dočarao povijesni i kulturni okvir radnje.</em>
       </div>
@@ -1088,7 +1090,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
       <div class="sc">
         <span class="sc-ico hchip go">R4</span>
         <div class="sc-name">Priroda kao sudionik</div>
-        <div class="sc-desc">Oluja u Haraču — priroda se svrstava protiv tiranina. Planinski krajolik Crne Gore kao simbol slobode.</div>
+        <div class="sc-desc">U Haraču mrak zaklanja sudionike boja, a tuča nakon pucnjave označuje prijelaz u tišinu. Planinski krajolik može se čitati kao simbol slobode.</div>
       </div>
       <div class="sc">
         <span class="sc-ico hchip pa">R5</span>
@@ -1098,7 +1100,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
       <div class="sc">
         <span class="sc-ico hchip br">R6</span>
         <div class="sc-name">Moralni patos i snažne emocije</div>
-        <div class="sc-desc">Dramatska napetost, moralna dilema (Novica), patetični monolozi (svećenik, pustinjak). Patos u službi ideje.</div>
+        <div class="sc-desc">Dramatska napetost, moralna dilema (Novica), patetični svećenikov govor. Patos u službi ideje.</div>
       </div>
     </div>
 
@@ -1109,16 +1111,16 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
       <table class="tbl">
         <thead><tr><th>Stilsko sredstvo</th><th>Primjer iz Smrti Smail-age</th><th>Učinak</th></tr></thead>
         <tbody>
-          <tr><td><strong>Slavenska antiteza</strong></td><td>„Je li hajduk, il' uhoda turska? Nit je hajduk, nit uhoda turska, već Novica..."</td><td>Narodno-epska tehnika — pitanje, negacija, odgovor. Gradi napetost.</td></tr>
-          <tr><td><strong>Epiteti</strong></td><td>„mrki vuk" (aga), „sviloruna krda", „krvnik Crne Gore" (Novica), „oholi silnik"</td><td>Karakterizacija u narodno-epskom duhu</td></tr>
-          <tr><td><strong>Metafora</strong></td><td>„S planinskoga gladna miša" (o Novici), „vranom vranu plijen"</td><td>Slikovita osobina lika/stanja</td></tr>
+          <tr><td><strong>Slavenska antiteza</strong></td><td>„Je li hajduk, il uhoda turska? Nit je hajduk, nit uhoda turska, već Novica..."</td><td>Narodno-epska tehnika — pitanje, negacija, odgovor. Gradi napetost.</td></tr>
+          <tr><td><strong>Epiteti</strong></td><td>„mrki vuče" (aga), „sviloruna krda", „krvnik Gore Crne" (Novica), oholi silnik</td><td>Karakterizacija u narodno-epskom duhu</td></tr>
+          <tr><td><strong>Poredba</strong></td><td>Agin govor o „mrkom vuku“ i „gladnom mišu“ (I. Agovanje)</td><td>Aga usporedbom naglašava moć i podcjenjuje opasnost od osvete.</td></tr>
           <tr><td><strong>Kontrast / antiteza</strong></td><td>Smail-aga (tiranija) vs. Crnogorci (sloboda); Novica (prije) vs. Novica (poslije)</td><td>Polariziranje svijeta — tipično romantično</td></tr>
-          <tr><td><strong>Kletva / blagoslov</strong></td><td>„Boj se onoga tko je viko bez golema mrijet jada!"</td><td>Patos, moralna poruka, apel</td></tr>
-          <tr><td><strong>Hiperbola</strong></td><td>Opisi aginog bijesa, opisi oluje u Haraču</td><td>Romantičarsko pojačanje emocije</td></tr>
-          <tr><td><strong>Personifikacija</strong></td><td>Oluja koja se svrstava protiv aga; noć kao pomoć Novici</td><td>Priroda kao moralno aktivna sila</td></tr>
+          <tr><td><strong>Pripovjedačeva opomena</strong></td><td>„Boj se onoga tko je viko / Bez golema mrijet jada.“ (I. Agovanje)</td><td>Pripovjedač komentira postojanost zatočenika.</td></tr>
+          <tr><td><strong>Hiperbola</strong></td><td>Namjerno pretjerivanje u opisu osobine ili događaja.</td><td>Romantičarsko pojačanje emocije</td></tr>
+          <tr><td><strong>Personifikacija</strong></td><td>U Haraču personificirana smrt gleda i ima glas.</td><td>Prikaz apstraktnog pojma kao živog bića</td></tr>
           <tr><td><strong>Apostrofa</strong></td><td>Svećenikove obraćanja vojnicima u III. Četi</td><td>Retorička napetost monologa</td></tr>
           <tr><td><strong>Nabrajanje</strong></td><td>Nabrajanje mučenja u I. Agovanju (kolac, vješanje, odrubljivanje)</td><td>Pojačanje užasa tiranije</td></tr>
-          <tr><td><strong>Biblijske aluzije</strong></td><td>„Sve je grijeh, sve su djela prika; Bez kajanja nema oprosnika"</td><td>Spajanje s kršćanskom moralnom tradicijom</td></tr>
+          <tr><td><strong>Biblijske aluzije</strong></td><td>„Vjeru vjeruj, spasit će te vjera!“</td><td>Spajanje s kršćanskom moralnom tradicijom</td></tr>
         </tbody>
       </table>
     </div>
@@ -1174,7 +1176,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
         <thead><tr><th>Pitanje</th><th>Odgovor</th></tr></thead>
         <tbody>
           <tr><td>Tko je autor Smrti Smail-age Čengića?</td><td><strong>Ivan Mažuranić</strong> (1814.–1890.), Novi Vinodolski → Zagreb</td></tr>
-          <tr><td>Kada je djelo nastalo?</td><td>Objavljeno <strong>1846.</strong> u almanahu <em>Iskra</em> (Zadar)</td></tr>
+          <tr><td>Kada je djelo nastalo?</td><td>Objavljeno <strong>1846.</strong> u almanahu <em>Iskra</em> (Zagreb)</td></tr>
           <tr><td>Na temelju čega?</td><td>Stvarna pogibija Smail-age Čengića (listopad 1840.)</td></tr>
           <tr><td>Vrsta djela?</td><td><strong>Romantičarski spjev</strong> (ne ep, ne balada) — hibridna forma</td></tr>
           <tr><td>Struktura?</td><td>5 pjevanja (Agovanje, Noćnik, Četa, Harač, Kob) · 1134 stiha</td></tr>
@@ -1182,7 +1184,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
           <tr><td>Najkraće pjevanje?</td><td><strong>V. Kob</strong> — 34 stiha</td></tr>
           <tr><td>Stihovi?</td><td>Štokavski osmerac (4+4) + deseterac (4+6)</td></tr>
           <tr><td>Glavni protagonist/antagonist?</td><td>Smail-aga Čengić (antagonist) · Novica (protagonist)</td></tr>
-          <tr><td>Ključni citat?</td><td>„Boj se onoga tko je viko bez golema mrijet jada!"</td></tr>
+          <tr><td>Ključni citat?</td><td>„Boj se onoga tko je viko / Bez golema mrijet jada.“</td></tr>
           <tr><td>Glavna ideja?</td><td>Prolaznost sile, pobjeda pravde, sloboda vs. tiranija</td></tr>
           <tr><td>Pripada razdoblju?</td><td>Hrv. romantizam / narodni preporod</td></tr>
           <tr><td>Obvezatno čitanje 2027?</td><td><strong>★ DA</strong> — obvezatno djelo za cjelovito čitanje na državnoj maturi</td></tr>
@@ -1210,8 +1212,8 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
         <strong>1.</strong> <strong>Hrvatski narodni preporod</strong> (1835.–1848.) je kulturno-politički pokret koji standardizira hrv. književni jezik (Gaj, štokavština, latinica). <br>
         <strong>2.</strong> <strong>Ivan Mažuranić</strong> (1814.–1890.) najvažniji je pjesnik preporoda i kasniji ban Hrvatske (1873.–1880.). <br>
         <strong>3.</strong> <strong>Smrt Smail-age Čengića</strong> (1846.) je romantičarski spjev u 5 pjevanja (Agovanje, Noćnik, Četa, Harač, Kob) · 1134 stiha · osmerac + deseterac. <br>
-        <strong>4.</strong> <strong>Radnja:</strong> Smail-aga Čengić muči Crnogorce; Novica (sin ubijenog Duraka) se osvetom priključuje četi koja ubija tiranina u Haraču; Kob reflektira o prolaznosti sile. <br>
-        <strong>5.</strong> <strong>Ideja:</strong> <em>prolaznost sile i konačna pobjeda pravde</em> — alegorija nacionalne borbe za slobodu, ključni citat „Boj se onoga tko je viko bez golema mrijet jada!"
+        <strong>4.</strong> <strong>Radnja:</strong> Aga pogubljuje Brđane i Duraka. Novica stiže na Cetinje, a na Morači se krsti pred četom. U napadu na Gackom polju pada aga, zatim i Novica. <em>Kob</em> završava slikom agina lika koji se klanja pred križem.<br>
+        <strong>5.</strong> <strong>Ideja:</strong> <em>prolaznost sile i konačna pobjeda pravde</em> — alegorija nacionalne borbe za slobodu, ključni citat „Boj se onoga tko je viko / Bez golema mrijet jada.“
       </div>
     </div>
 
@@ -1352,43 +1354,30 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
       <div class="scene-card" onclick="togScene(this)">
         <div class="scene-hdr">
           <div class="scene-num">I</div>
-          <div class="scene-ttl">I. Agovanje — Smail-aga u Stolcu · ~180 stihova</div>
+          <div class="scene-ttl">I. Agovanje — Smail-aga u Stolcu</div>
           <div class="scene-arr">▶</div>
         </div>
         <div class="scene-body">
           <div class="scene-why">
-            <b>Radnja:</b> Smail-aga Čengić stoluje u svojoj kuli u <em>Stolcu (Hercegovina)</em>. Kako bi pokazao moć, naređuje svojim slugama da muče i pobiju zarobljene Crnogorce (kršćane). Zatvorenici su natjerani na kolac, vješanje, odrubljivanje glave — ali <em>šute i junački umiru</em>. Aga bjesni jer ga njihova hrabrost deklasira. Starac <strong>Durak</strong>, dugogodišnji aginov savjetnik, pokušava ga odgovoriti — savjetuje mu da ne izaziva osvetu. Aga u bijesu naređuje da se i <em>Durak pogubi</em>. Durakov sin <strong>Novica</strong> uzalud moli za oca.<br><br>
+            <b>Radnja:</b> Aga u kuli u Stolcu naređuje da izvedu Brđane zarobljene na Morači i starca Duraka. Brđani podnose mučenje bez uzmaka. Durak je prije savjetovao agi da ih pusti zbog moguće osvete. Aga ga daje objesiti, a Durakov sin Novica uzalud moli da ga poštedi.<br><br>
             
             <b>🎯 Ključni trenutci Agovanja:</b><br>
             <table style="width:100%;border-collapse:collapse;margin:8px 0;font-size:13px">
-              <tr style="background:var(--dim-br)"><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700;width:130px">Otvaranje</td><td style="padding:6px 10px;border:1px solid var(--bd)">Aga u Stolcu, opis moći, naredba mučenja. Narativni ulazak u svijet tiranije.</td></tr>
-              <tr><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700">Mučenja</td><td style="padding:6px 10px;border:1px solid var(--bd)">Kolac, vješanje, odsijecanje glava. Hrabar šut Crnogoraca. <strong>Mirko</strong> pogine.</td></tr>
-              <tr style="background:var(--dim-br)"><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700">Durakov savjet</td><td style="padding:6px 10px;border:1px solid var(--bd)">Starac Durak upozorava agu na osvetu. <em>„Boj se onoga tko je viko bez golema mrijet jada"</em> — najpoznatiji citat djela.</td></tr>
-              <tr><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700">Agin bijes</td><td style="padding:6px 10px;border:1px solid var(--bd)">Aga ubija Duraka radi savjetovanja. <strong>Novica</strong>, sin, uzalud moli za oca. <em>Trenutak unutarnje transformacije Novice.</em></td></tr>
-              <tr style="background:var(--dim-br)"><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700">Zatvaranje</td><td style="padding:6px 10px;border:1px solid var(--bd)">Aginov vrhunac moći. Narativ naglašava <em>krhkost te moći</em> — svi daju naslutiti osvetu.</td></tr>
+              <tr style="background:var(--dim-br)"><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700;width:130px">Otvaranje</td><td style="padding:6px 10px;border:1px solid var(--bd)">Aga iznosi naredbu u kuli u Stolcu. Zarobljenici su dovedeni s Morače.</td></tr>
+              <tr><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700">Mučenja</td><td style="padding:6px 10px;border:1px solid var(--bd)">Kolac, konopac i sablja. Pripovjedač ističe postojanost neimenovanih zatočenika.</td></tr>
+              <tr style="background:var(--dim-br)"><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700">Durakov savjet</td><td style="padding:6px 10px;border:1px solid var(--bd)">Durak je predložio da aga pusti Brđane kući jer bi mogli osvetiti svoje ljude.</td></tr>
+              <tr><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700">Pogubljenje Duraka</td><td style="padding:6px 10px;border:1px solid var(--bd)">Aga mu se ruga zbog straha i naređuje da ga objese. Novica moli za oca.</td></tr>
+              <tr style="background:var(--dim-br)"><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700">Zatvaranje</td><td style="padding:6px 10px;border:1px solid var(--bd)">Durak umire. Završna šutnja slijedi nakon njegove i Novičine molbe.</td></tr>
             </table>
             
-            <b>Ključni likovi:</b> Smail-aga, Durak, Novica, Crnogorski zarobljenici (Mirko), Turske sluge.<br><br>
-            
-            <b>Ključni motivi:</b><br>
-            • <em>Tiranija na vrhuncu</em> — prikaz demonstracijske moći<br>
-            • <em>Hrabra šutnja</em> — Crnogorci umiru bez jauka<br>
-            • <em>Glas savjeta</em> — Durak kao moralna tradicija<br>
-            • <em>Pogibelj nevinih</em> — Mirko, drugi zarobljenici<br>
-            • <em>Obiteljska tragedija</em> — Novica gubi oca<br><br>
-            
-            <b>Stih i stil:</b><br>
-            • Prevladava <strong>osmerac</strong> (4+4) — narodno-epski ritam<br>
-            • Epiteti karakterizacije: aga „mrki vuk", „oholi silnik"<br>
-            • Slikovita opisna tehnika mučenja — patos<br>
-            • Dijalozi aga–Durak: dramska napetost<br><br>
-            
-            <b>📜 Ključni citat iz Agovanja:</b><br>
-            <em>„Boj se onoga, tko je viko / Bez golema mrijet jada!"</em> — Durak opominje agu da se tiranin uvijek boji pravedne kazne onoga tko nema što izgubiti.<br><br>
-            
-            <b>Dramska funkcija:</b> Klasična <em>ekspozicija</em> — uvedene su sve strane sukoba (aga vs. Crnogorci + Novica kao kasnija veza). Sukob je najavljen, ali još nije akcija.<br><br>
-            
-            <b>🎯 Esejski signal:</b> Agovanje nije samo scena nasilja — ono je <strong>moralni portret tiranije na vrhuncu</strong>. Mažuranić svjesno ne individualizira Crnogorce da bi oni postali simbol. Kroz Durakov savjet autor ubacuje <em>vlastitu filozofsku tezu</em>: tiranija uvijek izaziva osvetu. Ta teza je moto djela.
+            <b>Ključni likovi:</b> Smail-aga, Durak, Novica i neimenovani zarobljenici.<br><br>
+            <b>Motivi:</b> nasilje, postojanost pred smrću i slutnja odmazde.<br><br>
+
+            <b>Stih i stil:</b> U aginu se govoru pojavljuje slika vuka i miša. Nabrajanje sredstava mučenja i sarkastični prikaz kazne kao dara pojačavaju okrutnost.<br><br>
+
+            <b>Kratki izvod:</b> „Boj se onoga tko je viko / Bez golema mrijet jada.“ Pripovjedač tako komentira držanje zatočenika.<br><br>
+
+            <b>Dramska funkcija:</b> Uvod u sukob. Durakova smrt pokreće Novičin odlazak, a hrabrost zatočenika izaziva aginu uznemirenost.
           </div>
         </div>
       </div>
@@ -1397,43 +1386,30 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
       <div class="scene-card" onclick="togScene(this)">
         <div class="scene-hdr">
           <div class="scene-num">II</div>
-          <div class="scene-ttl">II. Noćnik — Novičino putovanje · ~160 stihova</div>
+          <div class="scene-ttl">II. Noćnik — Novičino putovanje</div>
           <div class="scene-arr">▶</div>
         </div>
         <div class="scene-body">
           <div class="scene-why">
-            <b>Radnja:</b> Nakon ubojstva oca, <strong>Novica odlučuje osvetiti Durakovu smrt</strong>. Noću bježi iz Stolca prema Crnoj Gori. <em>Prikrada se kroz noć</em> — otud naslov „Noćnik". Narator postavlja <strong>slavensku antitezu</strong> na početku: <em>„Je li hajduk, il' uhoda turska? Nit je hajduk, nit uhoda turska, već Novica, Čengića kavazu..."</em> — stvara napetost kroz pitanje i negaciju. Novica stiže na Cetinje, <strong>pokrštava se</strong> (prelazi na pravoslavlje), i priključuje se crnogorskoj četi koja priprema osvetu.<br><br>
+            <b>Radnja:</b> Novica putuje noću i krije se danju. Pripovjedač ga otkriva slavenskom antitezom. Na Cetinju Novica stražarima navodi troje jada, među njima pogubljenje oca, te traži pristup gospodaru. Straža traži da odloži oružje, a Novica potom ide prema dvorskoj kapiji.<br><br>
             
             <b>🎯 Ključni trenutci Noćnika:</b><br>
             <table style="width:100%;border-collapse:collapse;margin:8px 0;font-size:13px">
-              <tr style="background:var(--dim-br)"><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700;width:130px">Otvaranje</td><td style="padding:6px 10px;border:1px solid var(--bd)"><strong>Slavenska antiteza</strong> — narator ne identificira nokćnika odmah, gradi napetost pitanjem–negacijom–odgovorom.</td></tr>
-              <tr><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700">Bijeg</td><td style="padding:6px 10px;border:1px solid var(--bd)">Novica bježi kroz <em>planinske klance</em>, „kršnijeh Ćeklića". Priroda kao saveznik pravednima.</td></tr>
-              <tr style="background:var(--dim-br)"><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700">Dolazak na Cetinje</td><td style="padding:6px 10px;border:1px solid var(--bd)">„Novica pade na Cetinje" — simbolički pad starih identiteta. <em>Moralni korak.</em></td></tr>
-              <tr><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700">Pokrštenje</td><td style="padding:6px 10px;border:1px solid var(--bd)"><strong>Prelazak na pravoslavlje</strong> — simbol moralnog preobraćenja od krvnika do osvetnika.</td></tr>
-              <tr style="background:var(--dim-br)"><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700">Priključenje četi</td><td style="padding:6px 10px;border:1px solid var(--bd)">Novica se priključuje crnogorskoj četi. <em>Individualna bol postaje kolektivni pokret.</em></td></tr>
+              <tr style="background:var(--dim-br)"><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700;width:130px">Otvaranje</td><td style="padding:6px 10px;border:1px solid var(--bd)">Pripovjedač opisuje putnika bez imena, zatim ga otkriva slijedom pitanja, negacije i odgovora.</td></tr>
+              <tr><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700">Putovanje</td><td style="padding:6px 10px;border:1px solid var(--bd)">Novica prolazi Cuce, Bjelice i krševito područje Ćeklića.</td></tr>
+              <tr style="background:var(--dim-br)"><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700">Dolazak</td><td style="padding:6px 10px;border:1px solid var(--bd)">Nakon noćnog puta stiže na Cetinje i javlja se straži.</td></tr>
+              <tr><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700">Novičin govor</td><td style="padding:6px 10px;border:1px solid var(--bd)">Predstavlja se kao junak iz Tušine i govori o pogubljenim Moračanima, ocu i još živom agi.</td></tr>
+              <tr style="background:var(--dim-br)"><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700">Dvorska kapija</td><td style="padding:6px 10px;border:1px solid var(--bd)">Stražari traže da odloži oružje. Krštenje je opisano u sljedećem pjevanju.</td></tr>
             </table>
             
-            <b>Ključni likovi:</b> Novica (u središtu), crnogorski pustahija/svećenik koji ga prima.<br><br>
-            
-            <b>Ključni motivi:</b><br>
-            • <em>Nočna anonimnost</em> — maska, tajnovitost, prikradanje<br>
-            • <em>Preobraćenje</em> — od krvnika Crne Gore do krsnog osvetnika<br>
-            • <em>Priroda kao zaštitnik</em> — planina, noć, vjetar<br>
-            • <em>Individualna motivacija</em> — Novica je jedini individualni lik<br>
-            • <em>Identitetski prijelaz</em> — pokrštenje kao simbol moralne odluke<br><br>
-            
-            <b>Stih i stil:</b><br>
-            • Prevladava <strong>osmerac</strong> — tempo dinamičan<br>
-            • <strong>Slavenska antiteza</strong> na početku — narodno-epska tehnika<br>
-            • Slikoviti opisi krajolika — romantičarska priroda<br>
-            • Unutarnji monolog Novice — psihološka složenost<br><br>
-            
-            <b>📜 Ključni citat iz Noćnika:</b><br>
-            <em>„Je li hajduk, il' uhoda turska, / Što uhodi sviloruna krda, / Il' volova stada vitoroga? / Nit je hajduk, nit uhoda turska, / Već Novica, Čengića kavazu..."</em> — klasična <strong>slavenska antiteza</strong>.<br><br>
-            
-            <b>Dramska funkcija:</b> <em>Prelazak</em> — radnja se seli s turskog tabora na crnogorski. Novica je jedini lik koji premošćuje oba svijeta — njegova priča je priča cijelog djela.<br><br>
-            
-            <b>🎯 Esejski signal:</b> Novica je <strong>jedini individualizirani lik</strong> u spjevu. Dok su Crnogorci kolektiv, a Smail-aga apstraktno zlo, Novica ima <em>unutarnju borbu, preobraćenje, osobnu motivaciju</em>. To ga čini modernim romantičarskim junakom — <em>pojedincem koji prolazi moralnu transformaciju</em>. Mažuranić kroz njega propituje: može li zli čovjek postati pravedan?
+            <b>Ključni likovi:</b> Novica i cetinjska straža.<br><br>
+            <b>Motivi:</b> noćni put, strah, osveta i granica između dviju strana.<br><br>
+
+            <b>Stih i stil:</b> Deseterci nose opis noćnog puta. Slavenska antiteza i ponavljanje usporavaju otkrivanje putnikova identiteta.<br><br>
+
+            <b>Kratki izvod:</b> „Je li hajduk, il uhoda turska,“ otvara pitanje o identitetu putnika. Pripovjedač zatim imenuje Novicu.<br><br>
+
+            <b>Dramska funkcija:</b> Radnja prelazi na crnogorsku stranu. Novica govori izravno u razgovoru sa stražom.
           </div>
         </div>
       </div>
@@ -1442,43 +1418,30 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
       <div class="scene-card" onclick="togScene(this)">
         <div class="scene-hdr">
           <div class="scene-num">III</div>
-          <div class="scene-ttl">III. Četa — Priprema osvete · ~145 stihova</div>
+          <div class="scene-ttl">III. Četa — Priprema osvete</div>
           <div class="scene-arr">▶</div>
         </div>
         <div class="scene-body">
           <div class="scene-why">
-            <b>Radnja:</b> Na Cetinju se okuplja <strong>crnogorska četa</strong> koja se priprema za osvetu Smail-age. <em>Svećenik (starac)</em> drži domoljubni govor, blagosilja borce, poziva na borbu u ime Boga i slobode. Četa se moralno i duhovno priprema. Ovo je <em>najmirnije</em> pjevanje — nema akcije, samo moralne pripreme i izražavanje kolektivne volje. Pjevanje završava odlaskom čete prema Hercegovini.<br><br>
+            <b>Radnja:</b> Četa se okuplja na Cetinju i noću polazi s Mirkom na čelu. Zaustavlja se na Morači, gdje starac svećenik govori o zemlji predaka, vjeri i slobodi. Novica pristupa okupljenima i traži krštenje. Svećenik ga krsti, zatim četi oprašta grijehe i pričešćuje borce. Starac odlazi, a četa nastavlja put.<br><br>
             
             <b>🎯 Ključni trenutci Čete:</b><br>
             <table style="width:100%;border-collapse:collapse;margin:8px 0;font-size:13px">
-              <tr style="background:var(--dim-br)"><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700;width:130px">Otvaranje</td><td style="padding:6px 10px;border:1px solid var(--bd)">Opis čete — <em>kolektivni portret</em> junaka. Narator naglašava jednaki moralni status svih boraca.</td></tr>
-              <tr><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700">Svećenikov govor</td><td style="padding:6px 10px;border:1px solid var(--bd)"><strong>⭐ Domoljubni monolog</strong> — najvažnija dionica pjevanja. Poziv na borbu u ime Boga i slobode.</td></tr>
-              <tr style="background:var(--dim-br)"><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700">Blagoslov</td><td style="padding:6px 10px;border:1px solid var(--bd)">Svećenik pričešćuje borce. <em>Duhovno posvećenje pravedne osvete.</em></td></tr>
-              <tr><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700">Pričest i prisega</td><td style="padding:6px 10px;border:1px solid var(--bd)">Borci zajednički polaze. Crnogorci kao <em>kolektiv jednakih</em>. Novica među njima.</td></tr>
-              <tr style="background:var(--dim-br)"><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700">Odlazak</td><td style="padding:6px 10px;border:1px solid var(--bd)">Četa odlazi prema Gackom polju — susret s agom. Pjevanje završava u tišini prije oluje.</td></tr>
+              <tr style="background:var(--dim-br)"><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700;width:130px">Polazak</td><td style="padding:6px 10px;border:1px solid var(--bd)">Četa nastaje na Cetinju i kreće u noć. Na čelu je Mirko.</td></tr>
+              <tr><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700">Govor na Morači</td><td style="padding:6px 10px;border:1px solid var(--bd)">Svećenik povezuje zavičaj, pretke, vjeru i slobodu.</td></tr>
+              <tr style="background:var(--dim-br)"><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700">Novičin dolazak</td><td style="padding:6px 10px;border:1px solid var(--bd)">Četa posegne za oružjem. Novica izjavljuje da joj se pridružuje i traži krštenje.</td></tr>
+              <tr><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700">Krštenje i pričest</td><td style="padding:6px 10px;border:1px solid var(--bd)">Svećenik krsti Novicu pred okupljenima. Zatim četi oprašta grijehe i pričešćuje borce.</td></tr>
+              <tr style="background:var(--dim-br)"><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700">Nastavak puta</td><td style="padding:6px 10px;border:1px solid var(--bd)">Borci se izljube, sunce zalazi, starac odlazi i četa nastavlja put.</td></tr>
             </table>
             
-            <b>Ključni likovi:</b> Crnogorska četa (kolektiv), Svećenik (glas autoriteta), Novica (skriven u masi).<br><br>
-            
-            <b>Ključni motivi:</b><br>
-            • <em>Kolektiv junaka</em> — prikaz čete kao jedne cjeline<br>
-            • <em>Moralna priprema bitke</em> — nije nasumična osveta<br>
-            • <em>Religiozni blagoslov</em> — Bog je na strani pravednih<br>
-            • <em>Domoljubni patos</em> — svećenikov govor kao ideološki vrhunac<br>
-            • <em>Tišina prije bure</em> — kontrast s Haračom<br><br>
-            
-            <b>Stih i stil:</b><br>
-            • Dominira <strong>deseterac</strong> — svečan, dostojanstven ton<br>
-            • Svećenikov govor: <em>patos, apostrofa, retoričko pitanje</em><br>
-            • Biblijske aluzije — „Sve je grijeh, sve su djela prika; Bez kajanja nema oprosnika"<br>
-            • Slikoviti opisi čete — kolektivna ljepota junaštva<br><br>
-            
-            <b>📜 Ključni citat iz Čete:</b><br>
-            <em>„Sve je grijeh, sve su djela prika; / Bez kajanja nema oprosnika."</em> — svećenikova moralna formula, ideološki centar djela.<br><br>
-            
-            <b>Dramska funkcija:</b> <em>Moralna priprema</em> — usporavanje tempa prije vrhunca. Narator uvodi ideološko opravdanje osvete prije nego ona stigne.<br><br>
-            
-            <b>🎯 Esejski signal:</b> Četa nije samo narativ — ona je <strong>ideološki centar djela</strong>. Mažuranić kroz svećenikov glas ustanovljuje <em>pravedan rat kao moralno opravdan čin</em>. Osveta koja slijedi u IV. Haraču nije osobna, nego <strong>kolektivna i sveta</strong>. Ovaj religiozno-politički stav je ključ za razumijevanje kako djelo funkcionira u preporodnom kontekstu: nacionalna borba za slobodu je <em>sveti zadatak</em>.
+            <b>Ključni likovi:</b> četa, Mirko, starac svećenik i Novica.<br><br>
+            <b>Motivi:</b> zemlja predaka, zajedništvo, sloboda i krštenje.<br><br>
+
+            <b>Stih i stil:</b> U pjevanju se izmjenjuju osmerci i deseterci. Svećenikov govor razvija se izravnim obraćanjem četi i ponavljanjima.<br><br>
+
+            <b>Kratki izvod:</b> „Vjeru vjeruj, spasit će te vjera!“ govori svećenik pri Novičinu krštenju.<br><br>
+
+            <b>Dramska funkcija:</b> Četa dobiva duhovnu pripremu, a Novica javno mijenja stranu. Poveži osobni motiv osvete s kolektivnim motivom obrane slobode.
           </div>
         </div>
       </div>
@@ -1492,41 +1455,26 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
         </div>
         <div class="scene-body">
           <div class="scene-why">
-            <b>Radnja:</b> Aga se nalazi na <em>Gackom polju</em> — tu je stigao kako bi prikupio <strong>harač</strong> (godišnji porez od pučanstva). Prikuplja se narod, aga opet pokazuje moć, izvrše se nova zlostavljanja. Iznenada stiže <strong>strašna oluja</strong> — <em>priroda se svrstava protiv tiranina</em>. Pod krovom oluje, crnogorska četa napada. <em>Slijedi kaotična bitka</em> u kojoj pogine mnogo ljudi. Agine sluge pokušavaju mu pomoći, ali bez uspjeha. Novica direktno napada agu. <strong>Smail-aga pogibije</strong> od crnogorskog pravednog udara. Ostaje <em>Bauk</em>, jedan od aginih sluga, kao svjedok događaja koji će to ispričati.<br><br>
+            <b>Radnja:</b> Na Gackom polju aga skuplja harač i zlostavlja pučanstvo. U nadmetanju džilitom promaši cilj i ozlijedi vlastitoga čovjeka. Na agin zahtjev Bauk pjeva o Rizvan-agi, u čijoj sudbini Smail-aga prepoznaje vlastitu sramotu. Uslijedi noćni napad čete. Aga pada dok Hasan dovodi konja. Narator ne određuje tko ga je pogodio. Novica prilazi mrtvom agi, a Hasan ga smakne. Bauk se izvuče s drugima kojima uspije bijeg.<br><br>
             
             <b>🎯 Ključni trenutci Harača (6 faza):</b><br>
             <table style="width:100%;border-collapse:collapse;margin:8px 0;font-size:13px">
-              <tr style="background:var(--dim-br)"><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700;width:100px">1. Priprema</td><td style="padding:6px 10px;border:1px solid var(--bd)">Aga na Gackom polju skuplja harač. Opis aginog tabora, ponovno pokazivanje moći.</td></tr>
-              <tr><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700">2. Zlostavljanja</td><td style="padding:6px 10px;border:1px solid var(--bd)">Nova mučenja pučanstva. Aga ne uči iz prošlosti — ohol ostaje do kraja.</td></tr>
-              <tr style="background:var(--dim-br)"><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700">3. ★ Oluja</td><td style="padding:6px 10px;border:1px solid var(--bd)"><strong>Romantičarski vrhunac</strong>: priroda se buri, nebo grmi, kiša lije. <em>Priroda kao moralni sudac.</em></td></tr>
-              <tr><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700">4. Napad čete</td><td style="padding:6px 10px;border:1px solid var(--bd)">Crnogorci napadaju pod zaklonom oluje. Kaotična bitka — narator ne imenuje boraca, prikaz kolektivne akcije.</td></tr>
-              <tr style="background:var(--dim-br)"><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700">5. ★ Agina smrt</td><td style="padding:6px 10px;border:1px solid var(--bd)"><strong>Vrhunac djela.</strong> Smail-aga pogibije. Novica sudjeluje u bitci. Tiranija pada.</td></tr>
-              <tr><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700">6. Rasap</td><td style="padding:6px 10px;border:1px solid var(--bd)">Aginove sluge bježe. <strong>Bauk</strong> preživi kao svjedok — pjeva rugalicu mrtvom agi.</td></tr>
+              <tr style="background:var(--dim-br)"><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700;width:100px">1. Harač</td><td style="padding:6px 10px;border:1px solid var(--bd)">Aga traži od raje zlato i hranu. Haračlije dovode vezane ljude.</td></tr>
+              <tr><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700">2. Nasilje i ruganje</td><td style="padding:6px 10px;border:1px solid var(--bd)">Safer zlostavlja raju, a agin neuspjeh u bacanju džilita izaziva smijeh.</td></tr>
+              <tr style="background:var(--dim-br)"><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700">3. Baukova pjesma</td><td style="padding:6px 10px;border:1px solid var(--bd)">Na agin zahtjev vojvoda pjeva o Rizvan-agi. Priča o njegovu padu pojačava Smail-aginu uznemirenost.</td></tr>
+              <tr><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700">4. Napad čete</td><td style="padding:6px 10px;border:1px solid var(--bd)">Pucnjava prekida aginu naredbu. Četa napada s više strana.</td></tr>
+              <tr style="background:var(--dim-br)"><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700">5. Agin pad</td><td style="padding:6px 10px;border:1px solid var(--bd)">Aga pada dok se pokušava popeti na konja. U mraku se ne vidi tko ga je srušio, a Mirko puca u blizini.</td></tr>
+              <tr><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700">6. Pogibije i rasap</td><td style="padding:6px 10px;border:1px solid var(--bd)">Hasan smakne Novicu kraj mrtvog age. Bauk pobjegne. Nakon pucnjave počinje tuča.</td></tr>
             </table>
             
-            <b>Ključni likovi:</b> Smail-aga (u zadnjem pojavljivanju), Crnogorska četa, Novica, agine sluge (Omer, Jašar, Mujo, Safer, Bauk).<br><br>
-            
-            <b>Ključni motivi:</b><br>
-            • <em>Harač kao simbol tiranije</em> — porez = eksploatacija<br>
-            • <em>Oluja kao moralna kazna</em> — priroda protiv nasilja<br>
-            • <em>Pravedna bitka</em> — kolektiv nad pojedincom<br>
-            • <em>Pad tiranina</em> — konačni trijumf pravde<br>
-            • <em>Rugalica kao kazna</em> — Bauk kao ironični svjedok<br>
-            • <em>Novica kao izvršitelj osvete</em> — osobni krug zatvaranja<br><br>
-            
-            <b>Stih i stil:</b><br>
-            • Mješavina <strong>osmerca i deseterca</strong> — tempo dinamičan<br>
-            • Hiperbole u opisu oluje i bitke<br>
-            • Personifikacija prirode — moralno aktivna<br>
-            • Kontrast tišine i buke, dana i noći<br>
-            • Živopisni opisi akcije — romantičarski patos<br><br>
-            
-            <b>📜 Ključni citat iz Harača:</b><br>
-            <em>„A u zemlji hercegovoj... / Tu nek plijen vranom vranu stoji."</em> — nakon agine smrti, Bauk pjeva rugalicu — tiranin postaje plijen gavrana.<br><br>
-            
-            <b>Dramska funkcija:</b> <em>Kulminacija</em> — sva priprema vodi u ovo pjevanje. Zato je toliko dugo (623 stiha): Mažuranić detaljno razrađuje svaku fazu bitke.<br><br>
-            
-            <b>🎯 Esejski signal:</b> Harač je <strong>književni vrhunac djela</strong>. Oluja nije samo pozadina — ona je <em>moralni sudac</em>. Mažuranić svjesno spaja prirodu i pravdu: Crnogorci napadaju pod zaklonom kiše jer <strong>sama priroda sudjeluje u pravednoj osveti</strong>. To je čisto romantičarski motiv — <em>priroda kao svjestan sudionik morala</em>. Za esej: oluja u Haraču je jedan od najljepših primjera hrv. romantičarskog opisa prirode.
+            <b>Ključni likovi:</b> Smail-aga, crnogorska četa, Mirko, Novica, Hasan, Safer i vojvoda Bauk.<br><br>
+            <b>Motivi:</b> harač, sramota i glas pjesme, noćni metež, pogibija i tuča.<br><br>
+
+            <b>Stih i stil:</b> U noćnom prizoru izmjenjuju se pucnjava, bljeskovi i glasovi. Pripovjedač personificira smrt koja zahvaća obje strane.<br><br>
+
+            <b>Kratki izvod:</b> „Noć je mračna; ne znaš tko ga svali,“ pripovjedačeva je napomena kod agina pada.<br><br>
+
+            <b>Dramska funkcija:</b> Pjesma u pjesmi prethodi preokretu. Usporedi aginu zabrinutost za vlastito ime s nesigurnošću pripovjedača o tom tko ga ruši.
           </div>
         </div>
       </div>
@@ -1540,37 +1488,23 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
         </div>
         <div class="scene-body">
           <div class="scene-why">
-            <b>Radnja:</b> Najkraće pjevanje, bez konkretnog narativnog razvoja. Na <em>Lovćenu</em> (crnogorska sveta planina), <strong>pustinjak</strong> refleksira o kobi (sudbini) — prolaznosti svake sile. Ovo je <em>filozofski epilog</em> djela: moralna poanta o tome da svaka tiranija prođe, svaka nepravda dočeka svoj kraj. Pustinjakov monolog je jedini sadržaj pjevanja. Spjev završava alegorijski — slikom pada tiranije.<br><br>
+            <b>Radnja:</b> U polju nadomak Lovćena stoji pustinjačka izba. U njoj je odjeven agin lik s oružjem, koji se pri udarcu nogom klanja pred križem. Pripovjedni glas postavlja pitanja pobratimu, a odgovori pojedinosti povezuju s agom. Iz prizora se može iščitati prolaznost nekadašnje moći.<br><br>
             
             <b>🎯 Struktura Kobi:</b><br>
             <table style="width:100%;border-collapse:collapse;margin:8px 0;font-size:13px">
-              <tr style="background:var(--dim-br)"><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700;width:130px">Postavka</td><td style="padding:6px 10px;border:1px solid var(--bd)">Pustinjak na Lovćenu — kontemplativni prostor, najviša planina Crne Gore.</td></tr>
-              <tr><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700">Refleksija</td><td style="padding:6px 10px;border:1px solid var(--bd)"><strong>Filozofski monolog</strong> o prolaznosti sile. Aga je prah — samo sila pravde ostaje.</td></tr>
-              <tr style="background:var(--dim-br)"><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700">Alegorijska slika</td><td style="padding:6px 10px;border:1px solid var(--bd)">Slika pada velikog carstva (Turskog) izgrađenog na „pljački, nepravdi i zločinu".</td></tr>
-              <tr><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700">Poanta</td><td style="padding:6px 10px;border:1px solid var(--bd)"><em>„Svaka sila za vremena"</em> — narodna mudrost potvrđena kroz spjev.</td></tr>
+              <tr style="background:var(--dim-br)"><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700;width:130px">Postavka</td><td style="padding:6px 10px;border:1px solid var(--bd)">Pustinjačka izba nalazi se u polju nadomak Lovćena.</td></tr>
+              <tr><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700">Prizor</td><td style="padding:6px 10px;border:1px solid var(--bd)">Agin lik u odjeći i s oružjem na udarac nogom sklapa ruke i prigiba glavu.</td></tr>
+              <tr style="background:var(--dim-br)"><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700">Pitanja i odgovori</td><td style="padding:6px 10px;border:1px solid var(--bd)">Pitanja pobratimu izdvajaju čalmu, glavu, sablju, oružje i odijelo.</td></tr>
+              <tr><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700">Poanta</td><td style="padding:6px 10px;border:1px solid var(--bd)">Nekadašnja sila pretvorena je u izloženi lik. Prolaznost moći može se obrazložiti tom promjenom.</td></tr>
             </table>
             
-            <b>Ključni lik:</b> Pustinjak (Mažuranićev autorski glas).<br><br>
-            
-            <b>Ključni motivi:</b><br>
-            • <em>Prolaznost sile</em> — glavna poruka cijelog djela<br>
-            • <em>Lovćen kao sveti prostor</em> — crnogorska planina slobode<br>
-            • <em>Pustinjak kao glas mudrosti</em> — filozofska refleksija<br>
-            • <em>Alegorija pada tiranije</em> — šira povijesna perspektiva<br>
-            • <em>Pravda kao trajna sila</em> — za razliku od sile tiranije<br><br>
-            
-            <b>Stih i stil:</b><br>
-            • <strong>Deseterac</strong> — svečan, biblijski ton<br>
-            • Sažetost — svaki stih nosi težinu<br>
-            • Alegorijski jezik — konkretna slika pustinjaka kao filozofski glas<br>
-            • Kontrast s akcijom Harača — tišina nakon bure<br><br>
-            
-            <b>📜 Glavna poruka Kobi:</b><br>
-            <em>Svaka tiranija je prolazna. Pravda je trajna. To je kob — sudbina — svake sile.</em><br><br>
-            
-            <b>Dramska funkcija:</b> <em>Epilog/refleksija</em> — autorski komentar o značenju prethodne radnje. Kompozicijski okvir: Mažuranić završava djelo ne u bitci, nego u mirnoj filozofskoj poanti.<br><br>
-            
-            <b>🎯 Esejski signal:</b> Kob je <strong>najkraće pjevanje, ali ideološki najteže</strong>. 34 stiha nose <em>cijelo filozofsko značenje djela</em>. Mažuranić namjerno odstupa od tradicionalnog epa koji završava pobjedom — on završava <em>refleksijom</em>. To je romantičarski potez: književnost nije samo narativ, ona je <strong>moralna poduka</strong>. Za esej: asimetrija Harač (623) vs. Kob (34) je strukturni ključ djela. Težište nije na bitci, nego na <em>njezinom značenju</em>.
+            <b>Ključni motivi:</b> pustinjačka izba, križ, agina odjeća i oružje, spuštena glava.<br><br>
+
+            <b>Stih i stil:</b> Deseterci, apostrofa pobratimu i niz ponovljenih pitanja usmjeravaju pozornost na detalje agina lika.<br><br>
+
+            <b>Kratki izvod:</b> „U polju je stanak pustinjakov,“ označuje mjesto završnoga prizora.<br><br>
+
+            <b>Dramska funkcija:</b> Epilog slikom, nakon buke Harača. Alegorijsko značenje proizlazi iz konteksta i opisa agina lika.
           </div>
         </div>
       </div>
@@ -1583,16 +1517,16 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
       <table class="tbl">
         <thead><tr><th>Stilsko sredstvo</th><th>Primjer iz djela</th><th>Učinak / esejska primjena</th></tr></thead>
         <tbody>
-          <tr><td><strong>Slavenska antiteza</strong></td><td>„Je li hajduk, il' uhoda turska? Nit je hajduk..." (II. Noćnik)</td><td>Narodno-epska tehnika pitanja–negacije–odgovora — gradi napetost</td></tr>
-          <tr><td><strong>Epitet</strong></td><td>„mrki vuk" (aga), „sviloruna krda", „krvnik Crne Gore" (Novica)</td><td>Karakterizacija u narodno-epskom duhu</td></tr>
+          <tr><td><strong>Slavenska antiteza</strong></td><td>„Je li hajduk, il uhoda turska, […] / Nit je hajduk, nit uhoda turska,“ (II. Noćnik)</td><td>Narodno-epska tehnika pitanja–negacije–odgovora — gradi napetost</td></tr>
+          <tr><td><strong>Epitet</strong></td><td>„mrki vuče" (aga), „sviloruna krda", „krvnik Gore Crne" (Novica)</td><td>Karakterizacija u narodno-epskom duhu</td></tr>
           <tr><td><strong>Kontrast / antiteza</strong></td><td>Smail-aga (tiranija) vs. Crnogorci (sloboda); Novica (prije) vs. Novica (poslije)</td><td>Polariziranje svijeta — tipično romantično</td></tr>
-          <tr><td><strong>Hiperbola</strong></td><td>Opisi aginog bijesa, opis oluje u Haraču</td><td>Romantičarsko pojačanje emocije</td></tr>
-          <tr><td><strong>Personifikacija</strong></td><td>Oluja koja se svrstava protiv age; noć kao pomoć Novici</td><td>Priroda kao moralno aktivna sila — romantičarski motiv</td></tr>
+          <tr><td><strong>Hiperbola</strong></td><td>Namjerno pretjerivanje u opisu osobine ili događaja.</td><td>Romantičarsko pojačanje emocije</td></tr>
+          <tr><td><strong>Personifikacija</strong></td><td>U Haraču personificirana smrt gleda i ima glas.</td><td>Prikaz apstraktnog pojma kao živog bića</td></tr>
           <tr><td><strong>Apostrofa</strong></td><td>Svećenikova obraćanja vojnicima u III. Četi</td><td>Retorička napetost monologa</td></tr>
-          <tr><td><strong>Kletva / blagoslov</strong></td><td>„Boj se onoga tko je viko bez golema mrijet jada!"</td><td>Moralna poruka izražena kletvom — patos</td></tr>
-          <tr><td><strong>Metafora</strong></td><td>„S planinskoga gladna miša" (o Novici), „vranom vranu plijen" (mrtvom agi)</td><td>Slikovita osobina lika/stanja</td></tr>
+          <tr><td><strong>Pripovjedačeva opomena</strong></td><td>„Boj se onoga tko je viko / Bez golema mrijet jada.“ (I. Agovanje)</td><td>Pripovjedač komentira postojanost zatočenika.</td></tr>
+          <tr><td><strong>Poredba</strong></td><td>Agin govor o „mrkom vuku“ i „gladnom mišu“ (I. Agovanje)</td><td>Aga usporedbom naglašava moć i podcjenjuje opasnost od osvete.</td></tr>
           <tr><td><strong>Nabrajanje</strong></td><td>Nabrajanje mučenja u I. Agovanju (kolac, vješanje, odrubljivanje)</td><td>Pojačanje užasa tiranije</td></tr>
-          <tr><td><strong>Biblijske aluzije</strong></td><td>„Sve je grijeh, sve su djela prika; Bez kajanja nema oprosnika" (III. Četa)</td><td>Spajanje s kršćanskom moralnom tradicijom</td></tr>
+          <tr><td><strong>Biblijske aluzije</strong></td><td>„Vjeru vjeruj, spasit će te vjera!“ (III. Četa)</td><td>Spajanje s kršćanskom moralnom tradicijom</td></tr>
         </tbody>
       </table>
     </div>
@@ -1609,7 +1543,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
           <tr><td><strong>Arhaizmi</strong></td><td>tudijer (tu), jerbo (jer), vaj (jao), prik (preko), cić (radi)</td><td>Epski, biblijski ton — spaja djelo s starom tradicijom</td></tr>
           <tr><td><strong>Biblijski izrazi</strong></td><td>„grijeh", „kajanje", „oprosnik" — u svećenikovom govoru</td><td>Moralna težina, religiozna legitimacija osvete</td></tr>
           <tr><td><strong>Talijanizmi / grecizmi / arabizmi</strong></td><td>Rijetki, izolirani — u opisu krajolika</td><td>Kulturna raznolikost prostora radnje</td></tr>
-          <tr><td><strong>Izvorni pravopis (er = r)</strong></td><td>kerv (krv), serce (srce), kerst (krst)</td><td>Predgajevska grafija — Mažuranić piše u tranziciji</td></tr>
+          <tr><td><strong>Izvorni pravopis (er = r)</strong></td><td>zapisi s e uz slogotvorno r, primjerice kerstu (krstu)</td><td>Grafija prvotiska — Mažuranić piše u tranziciji</td></tr>
         </tbody>
       </table>
     </div>
@@ -1626,7 +1560,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
 
     <div class="sc">
       <div class="sc-name">⚔ 1. Konkretna razina — povijesna priča</div>
-      <div class="sc-desc">Smrt Smail-age Čengića (1840.) — bosansko-hercegovački muselim ubijen od Crnogoraca. Mažuranić djelomično prati povijest: mjesto (Gacko polje umjesto Mljetičko), likovi (Durak = stvarno Milutin), Novica kao turski poturica. <em>Povijest je platforma, ne cilj.</em></div>
+      <div class="sc-desc">Povijesni Smail-aga ubijen je 5. listopada 1840. na Mljetičku u Drobnjacima. U spjevu se završni napad odvija na Gackom polju, a povijesni je događaj književno preoblikovan.</div>
     </div>
     <div class="sc">
       <div class="sc-name">🇭🇷 2. Nacionalna razina — preporodna alegorija</div>
@@ -1634,7 +1568,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
     </div>
     <div class="sc">
       <div class="sc-name">🌍 3. Univerzalna razina — filozofska poruka</div>
-      <div class="sc-desc">Pobjeda Dobra nad Zlom, prolaznost sile, pravda kao trajna vrijednost. <em>Svaka tiranija dočeka pravednu kaznu</em> — univerzalna romantičarska etika. Djelo funkcionira kao <strong>moralna poduka</strong> primjenjiva na svaku situaciju nasilja.</div>
+      <div class="sc-desc">Pobjeda Dobra nad Zlom, prolaznost sile, pravda kao trajna vrijednost. <em>Prolaznost nasilno stečene moći</em> — univerzalna romantičarska etika. Djelo funkcionira kao <strong>moralna poduka</strong> primjenjiva na svaku situaciju nasilja.</div>
     </div>
 
     <div class="box-key">
@@ -1747,8 +1681,8 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
         <div class="sc-desc">
           <strong>Što je:</strong> Doslovna, narativna razina — priča o stvarnom Smail-agi Čengiću kojeg su Crnogorci ubili 1840. g.<br><br>
           <strong>Kada koristiti:</strong> Pitanja o radnji, likovima, mjestu, događajima.<br><br>
-          <strong>Ključni elementi:</strong> Stolac, Gacko polje, Cetinje, Lovćen, muselim, harač, Durak → Milutin u stvarnosti, Novica kao poturica.<br><br>
-          <strong>Čuvar:</strong> Mažuranić odstupa od povijesti — mjesto (Mljetičko polje → Gacko), ime lika (Milutin → Durak). <em>To su pjesničke slobode, ne greške.</em>
+          <strong>Ključni elementi:</strong> Stolac, Gacko polje, Cetinje, Lovćen, muselim, harač, Durak i Novica kao književni likovi.<br><br>
+          <strong>Čuvar:</strong> Mažuranić odstupa od povijesti — mjesto pogibije (Mljetičak u povijesti, Gacko polje u spjevu). <em>To su pjesničke slobode, ne greške.</em>
         </div>
       </div>
 
@@ -1767,15 +1701,15 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
         <div class="sc-desc">
           <strong>Što je:</strong> Općeljudska razina — svaka tiranija je prolazna, svaka nepravda dočekuje pravednu kaznu.<br><br>
           <strong>Kada koristiti:</strong> Interpretacijska pitanja, moralne dileme, općeljudske teme.<br><br>
-          <strong>Ključ:</strong> „Boj se onoga tko je viko bez golema mrijet jada!" — <em>tiranin se boji onoga tko nema što izgubiti</em>. Univerzalna moralna formula.<br><br>
-          <strong>Poanta V. Kobi:</strong> Prolaznost sile, trajnost pravde. Pustinjak na Lovćenu = glas vječne mudrosti.
+          <strong>Ključ:</strong> „Boj se onoga tko je viko / Bez golema mrijet jada.“ — <em>tiranin se boji onoga tko nema što izgubiti</em>. Univerzalna moralna formula.<br><br>
+          <strong>Poanta V. Kobi:</strong> Prolaznost sile, trajnost pravde. Agin lik u pustinjačkoj izbi prikazuje preokret njegove moći.
         </div>
       </div>
 
       <div class="box-key" style="margin-top:14px">
         <div class="box-key-lbl">🎯 Zlatno pravilo</div>
         <div class="box-key-txt">
-          U dobrom odgovoru <strong>uvijek spoji barem 2 razine</strong>. Na primjer: „Oluja u Haraču je konkretno opis bitke (1), ali i <em>alegorija pada tiranije</em> (2) te romantičarska slika <em>prirode kao moralnog suca</em> (3)." <em>Tri razine u jednoj rečenici</em> = vrhunski odgovor.
+          U dobrom odgovoru <strong>uvijek spoji barem 2 razine</strong>. Na primjer: „Mrak u Haraču zaklanja sudionike bitke (1), pa pripovjedač ne otkriva tko je oborio agu (2). Tuča koja slijedi pucnjavu pojačava dojam naglog završetka boja (3).” <em>Tri razine u jednoj rečenici</em> = vrhunski odgovor.
         </div>
       </div>
     </div>
@@ -1798,8 +1732,8 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
                 <em>Agovanje</em>: Stolac, aga, Durak, mučenja<br>
                 <em>Noćnik</em>: noć, put, Cetinje, bijeg, slavenska antiteza<br>
                 <em>Četa</em>: svećenik, blagoslov, priprema, moral<br>
-                <em>Harač</em>: Gacko, oluja, bitka, smrt age<br>
-                <em>Kob</em>: Lovćen, pustinjak, refleksija
+                <em>Harač</em>: Gacko polje, Baukova pjesma, boj, agina smrt<br>
+                <em>Kob</em>: Lovćen, pustinjačka izba, agin lik pred križem
               </td>
             </tr>
             <tr>
@@ -1838,9 +1772,9 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
       <div class="box-signal">
         <div class="box-signal-lbl">💡 Primjer 5-korak analize</div>
         <div class="box-signal-txt">
-          <strong>Ulomak:</strong> „Je li hajduk, il' uhoda turska? Nit je hajduk, nit uhoda turska, već Novica, Čengića kavazu..."<br><br>
+          <strong>Ulomak:</strong> „Je li hajduk, il uhoda turska, […] / Nit je hajduk, nit uhoda turska, / Već Novica, Čengića kavazu;“<br><br>
           <strong>1. Lokacija:</strong> II. Noćnik — početak (slavenska antiteza je tipična za ovaj pjev).<br>
-          <strong>2. Stih:</strong> Osmerac.<br>
+          <strong>2. Stih:</strong> Epski deseterac, primjerice „Je li hajduk / il uhoda turska,“ (4 + 6).<br>
           <strong>3. Likovi:</strong> Novica (ne govori, narator ga opisuje).<br>
           <strong>4. Sredstva:</strong> Slavenska antiteza (pitanje–negacija–odgovor), epitet „sviloruna krda".<br>
           <strong>5. Interpretacija:</strong> Konkretno — Novica bježi iz Stolca u Crnu Goru. Nacionalno — romantičarska tehnika iz narodne poezije koja posuđuje narodnu mudrost. Univerzalno — ulazak čovjeka u moralnu transformaciju.
@@ -1860,7 +1794,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
           <thead><tr><th>Pitanje</th><th>Kratki odgovor</th></tr></thead>
           <tbody>
             <tr><td>Tko je autor djela?</td><td>Ivan Mažuranić (1814.–1890.)</td></tr>
-            <tr><td>Kada je djelo objavljeno?</td><td>1846., u almanahu <em>Iskra</em> (Zadar)</td></tr>
+            <tr><td>Kada je djelo objavljeno?</td><td>1846., u almanahu <em>Iskra</em> (Zagreb)</td></tr>
             <tr><td>Koja je vrsta djela?</td><td>Romantičarski <strong>spjev</strong> (ne ep)</td></tr>
             <tr><td>Koliko pjevanja ima?</td><td>5 — Agovanje, Noćnik, Četa, Harač, Kob</td></tr>
             <tr><td>Koliko stihova ima?</td><td>1134</td></tr>
@@ -1869,15 +1803,15 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
             <tr><td>Koji su stihovi djela?</td><td>Štokavski <strong>osmerac (4+4)</strong> i <strong>deseterac (4+6)</strong></td></tr>
             <tr><td>Tko je glavni antagonist?</td><td>Smail-aga Čengić — bosansko-hercegovački muselim</td></tr>
             <tr><td>Tko je Novica?</td><td>Durakov sin, agin kavaz (stražar), koji se zbog očeve smrti preobraća i pridružuje Crnogorcima</td></tr>
-            <tr><td>Tko je Durak?</td><td>Stariji Turčin, agin savjetnik, Novicin otac. Aga ga ubija jer ga je savjetovao</td></tr>
+            <tr><td>Tko je Durak?</td><td>Stariji Turčin, agin savjetnik, Novicin otac. Aga ga daje objesiti nakon savjeta da pusti zarobljenike</td></tr>
             <tr><td>Što znači harač?</td><td>Godišnji porez koji su ne-muslimani plaćali turskoj vlasti</td></tr>
             <tr><td>Gdje se odvija radnja?</td><td>Hercegovina (Stolac, Gacko polje) i Crna Gora (Cetinje, Lovćen)</td></tr>
-            <tr><td>Iz kojeg je povijesnog događaja djelo?</td><td>Stvarna pogibelj Smail-age Čengića u listopadu 1840. na Mljetičkom polju</td></tr>
+            <tr><td>Iz kojeg je povijesnog događaja djelo?</td><td>Stvarna pogibelj Smail-age Čengića 5. listopada 1840. na Mljetičku</td></tr>
             <tr><td>Kojem razdoblju pripada djelo?</td><td>Hrvatski romantizam / narodni preporod</td></tr>
             <tr><td>Što je slavenska antiteza?</td><td>Narodno-epska tehnika pitanja–negacije–odgovora. U djelu: početak II. Noćnika</td></tr>
-            <tr><td>Koji je najpoznatiji citat?</td><td>„Boj se onoga, tko je viko bez golema mrijet jada!"</td></tr>
+            <tr><td>Koji je najpoznatiji citat?</td><td>„Boj se onoga tko je viko / Bez golema mrijet jada.“</td></tr>
             <tr><td>Koja je glavna ideja?</td><td>Prolaznost sile i konačna pobjeda pravde</td></tr>
-            <tr><td>Koja je uloga prirode?</td><td>Oluja u IV. Haraču — priroda kao moralni sudac, tipični romantičarski motiv</td></tr>
+            <tr><td>Koja je uloga prirode?</td><td>U IV. Haraču mrak otežava razabiranje tijekom boja, a tuča dolazi nakon pucnjave.</td></tr>
             <tr><td>Je li djelo obvezatno za 2027.?</td><td><strong>Obvezatno za cjelovito čitanje</strong> (I. ispitna cjelina). Nije u godišnjem izboru za esej.</td></tr>
           </tbody>
         </table>
@@ -1997,14 +1931,14 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
       <div class="sc" style="border-left:3px solid var(--red-l)">
         <div class="sc-name">❌ 4. „Djelo je povijesno točno"</div>
         <div class="sc-desc">
-          <strong>Krivo.</strong> Mažuranić <em>odstupa od povijesti</em> u više točaka: mjesto pogibelji (Mljetičko polje → Gacko), ime lika (Milutin → Durak), Novica kao poturica nije povijesna figura. Ove promjene nisu greške — to su <strong>pjesničke slobode</strong> u službi moralne poruke.
+          <strong>Krivo.</strong> Mažuranić <em>odstupa od povijesti</em> u više točaka: mjesto pogibelji (Mljetičak → Gacko), uloge i životopisi likova razrađeni su pjesnički. Ove promjene nisu greške — to su <strong>pjesničke slobode</strong> u službi moralne poruke.
         </div>
       </div>
 
       <div class="sc" style="border-left:3px solid var(--red-l)">
         <div class="sc-name">❌ 5. Zanemariti V. Kob kao „nebitan"</div>
         <div class="sc-desc">
-          <strong>Krivo.</strong> V. Kob ima samo 34 stiha, ali je <em>ideološki najteža</em>. Pustinjakov monolog je <strong>autorska poanta djela</strong> — filozofska refleksija o prolaznosti sile. Bez Kobi, spjev bi bio obična osveta; s Kobi, on postaje <strong>filozofski manifest</strong>. <em>Asimetrija Harač (623) vs. Kob (34) je namjerna kompozicijska odluka.</em>
+          <strong>Krivo.</strong> V. Kob ima samo 34 stiha, ali je <em>ideološki najteža</em>. Agin lik koji se klanja pred križem završna je slika preokreta nekadašnje moći. Bez Kobi, spjev bi bio obična osveta; s Kobi, on postaje <strong>filozofski manifest</strong>. <em>Asimetrija Harač (623) vs. Kob (34) je namjerna kompozicijska odluka.</em>
         </div>
       </div>
     </div>
@@ -3099,7 +3033,7 @@ ul li strong,ol li strong{color:var(--t1)}
   .featured-quote{padding:14px 12px;gap:10px;margin:10px 0}
   .fq-mark{font-size:36px;margin-top:-2px;flex-shrink:0}
   .fq-text{font-size:14px;line-height:1.5}
-  .fq-copy{display:none}
+  .fq-copy{display:inline-flex;align-items:center;justify-content:center;min-height:44px;min-width:44px;font-size:16px}
 }
 
 
@@ -3848,52 +3782,52 @@ const CITATI=[]; /* Legacy H12 array - dead code, replaced by CIT_DATA2 */
 const POJMOVI=[]; /* Legacy H12 array - dead code, replaced by POJM_DATA2 */
 
 const KVIZ_Q=[
-  {q:'Kada je Smrt Smail-age Čengića prvi put objavljena?',o:['1848. u Saboru','1828. u Danici','1846. u almanahu Iskra','1835. u prvom broju Danice'],t:2,e:'Smrt Smail-age objavljena je 1846. godine u almanahu Iskra u Zadru. Urednik je bio Dimitrije Demeter.'},
+  {q:'Kada je Smrt Smail-age Čengića prvi put objavljena?',o:['1848. u Saboru','1828. u Danici','1846. u almanahu Iskra','1835. u prvom broju Danice'],t:2,e:'Prvotisak je objavljen 1846. u zagrebačkom almanahu Iskra pod naslovom Smert Čengić-age.'},
   {q:'Tko je autor Smrti Smail-age Čengića?',o:['Ljudevit Gaj','Stanko Vraz','August Šenoa','Ivan Mažuranić'],t:3,e:'Ivan Mažuranić (1814.–1890.), rođen u Novom Vinodolskom, kasnije ban Hrvatske (1873.–1880.). „Pučki ban" — nije plemić.'},
   {q:'Kojoj vrsti djela pripada Smrt Smail-age Čengića?',o:['Junački ep','Romantičarski spjev','Tragedija','Balada'],t:1,e:'Djelo je spjev — kraće narativno djelo u stihu koje objedinjuje epsku, dramsku i lirsku komponentu. Ep je duži (tisuće stihova).'},
   {q:'Koliko pjevanja ima Smrt Smail-age Čengića?',o:['4 — po ugledu na Osmana','7 — prema hrvatskoj epskoj tradiciji','5 — Agovanje, Noćnik, Četa, Harač, Kob','3 — Agovanje, Harač, Kob'],t:2,e:'Djelo ima 5 pjevanja ukupne duljine 1134 stiha. Akronim za pamćenje: A-N-Č-H-K.'},
   {q:'Koji je stih najviše prisutan u djelu?',o:['Heksametar','Štokavski osmerac (4+4) i deseterac (4+6)','Dvanaesterac (6+6)','Samo deseterac'],t:1,e:'Mažuranić koristi osmerac za lirske dionice, deseterac za narativne i svečane. Obje metrike preuzete su iz narodne epike.'},
   {q:'Koje je najduže pjevanje i koliko ima stihova?',o:['III. Četa — 500 stihova','V. Kob — 234 stiha','IV. Harač — 623 stiha','I. Agovanje — 400 stihova'],t:2,e:'IV. Harač je najduže pjevanje (623 stiha), sadrži bitku i aginu smrt — kulminacija djela. V. Kob je najkraće (34 stiha).'},
-  {q:'Gdje se odvija radnja I. Agovanja?',o:['Na Cetinju u Crnoj Gori','Na Lovćenu','Na Gackom polju','U Stolcu (Hercegovina) — aginoj kuli'],t:3,e:'Stolac je središte aginog kraljevstva. Tu se muče Crnogorci, ubija Durak, i najavljuje Novičino preobraćenje.'},
-  {q:'Što predstavlja II. pjevanje Noćnik?',o:['Obredno uhođenje špijuna','Novičino noćno putovanje iz Stolca na Cetinje','Noćni napad age na selo','Ritual noćnih misterija Crnogoraca'],t:1,e:'Noćnik opisuje Novičinu tajnovitu noćnu seobu iz aginog tabora u Crnu Goru gdje se pokršćava i pridružuje četi radi osvete.'},
-  {q:'Što je glavno zbivanje III. Čete?',o:['Bitka Crnogoraca i Turaka','Pokrštenje Novice','Duhovna priprema čete + svećenikov domoljubni govor','Aginovo sudište'],t:2,e:'III. Četa je najmirnije pjevanje — nema akcije, ali je ideološki centar djela. Svećenik blagoslovi borce i legitimira osvetu.'},
-  {q:'Što se događa u V. pjevanju Kob?',o:['Novica postaje vladar Crne Gore','Agini sinovi traže osvetu','Crnogorci slave pobjedu','Pustinjak na Lovćenu refleksira o prolaznosti sile'],t:3,e:'Kob ima samo 34 stiha. Pustinjak (Mažuranićev autorski glas) filozofski reflektira o tome da svaka tiranija dočekuje pravednu kaznu.'},
-  {q:'Tko je Smail-aga Čengić?',o:['Vođa crnogorske čete','Bosansko-hercegovački muselim (guverner)','Hrvatski ban i plemić','Crnogorski svećenik'],t:1,e:'Smail-aga je bio turski muselim (lokalni guverner) u Hercegovini. Povijesno stvarno ubijen 1840. na Mljetičkom polju u Crnoj Gori.'},
-  {q:'Tko je Novica u djelu?',o:['Mlađi Turčin koji uživa u mučenjima','Crnogorski svećenik koji blagoslovi četu','Aga koji naslijeđuje Smail-agu','Durakov sin, agin kavaz — glavni protagonist'],t:3,e:'Novica je jedini individualizirani lik. Od „krvnika Crne Gore" (agin kavaz) preobraća se u osvetnika nakon očeva ubojstva.'},
-  {q:'Zašto aga ubija Duraka?',o:['Jer je Durak ukrao harač','Jer je Novica pobjegao','Jer ga je Durak savjetovao da ne izaziva osvetu','Jer je Durak bio kršćanski špijun'],t:2,e:'Durak (u stvarnosti Milutin) je dugogodišnji agin savjetnik. Upozorava agu na pravednu osvetu — aga u bijesu ga pogubljuje. To pokreće Novičinu transformaciju.'},
-  {q:'Kako su Crnogorci karakterizirani u djelu?',o:['Kao individualizirani junaci s osobnim linijama','Kao potkupljivi plemići','Kao kolektivni junak — bez individualizacije','Kao mudraci koji izbjegavaju borbu'],t:2,e:'Mažuranić ne individualizira Crnogorce. Oni su simbol slobodarskog naroda općenito — hrabri, šute pred mukama, junački umiru. Tipično romantičarsko.'},
-  {q:'Tko je Bauk u djelu?',o:['Crnogorski svećenik','Aginov brat koji ga osveti','Mladić kojeg aga ubija','Jedan od aginih slugu koji pjeva rugalicu mrtvom agi'],t:3,e:'Bauk je ironični svjedok — preživi bitku u IV. Haraču i pjeva rugalicu mrtvom agi. „Tu nek plijen vranom vranu stoji" — tiranin postaje plijen gavrana.'},
+  {q:'Gdje se odvija radnja I. Agovanja?',o:['Na Cetinju u Crnoj Gori','Na Lovćenu','Na Gackom polju','U Stolcu (Hercegovina) — aginoj kuli'],t:3,e:'U Stolcu se nalazi agina kula. Tu se muče Crnogorci, ubija Durak, i najavljuje Novičino preobraćenje.'},
+  {q:'Što predstavlja II. pjevanje Noćnik?',o:['Obredno uhođenje špijuna','Novičino noćno putovanje iz Stolca na Cetinje','Noćni napad age na selo','Ritual noćnih misterija Crnogoraca'],t:1,e:'Novica putuje noću i na Cetinju razgovara sa stražom. Krštenje i pristup četi slijede u Četi, na Morači.'},
+  {q:'Što je glavno zbivanje III. Čete?',o:['Agina pogibija','Pogubljenje Duraka','Okupljanje čete, svećenikov govor, Novičino krštenje i pričest','Agino prikupljanje harača'],t:2,e:'Četa s Mirkom polazi s Cetinja. Na Morači svećenik govori, krsti Novicu i pričešćuje četu.'},
+  {q:'Što se događa u V. pjevanju Kob?',o:['Novica postaje vladar Crne Gore','Agini sinovi traže osvetu','Crnogorci slave pobjedu','U pustinjačkoj izbi prikazan je agin lik koji se klanja pred križem'],t:3,e:'U polju nadomak Lovćena agin lik sklapa ruke i prigiba glavu. Iz te završne slike može se iščitati prolaznost njegove moći.'},
+  {q:'Tko je Smail-aga Čengić?',o:['Vođa crnogorske čete','Bosansko-hercegovački muselim (guverner)','Hrvatski ban i plemić','Crnogorski svećenik'],t:1,e:'Smail-aga je bio turski muselim (lokalni guverner) u Hercegovini. Povijesno stvarno ubijen 1840. na Mljetičku u Crnoj Gori.'},
+  {q:'Tko je Novica u djelu?',o:['Zarobljenik pogubljen na početku spjeva','Crnogorski svećenik koji pričešćuje četu','Aga koji nasljeđuje Smail-agu','Durakov sin i agin kavaz koji pristupa četi'],t:3,e:'U Noćniku stiže na Cetinje. Na Morači u Četi traži krštenje. U Haraču ga Hasan ubija kraj mrtvog age.'},
+  {q:'Zašto aga daje objesiti Duraka?',o:['Jer je ukrao harač','Jer je Novica ubio agu','Jer je savjetovao da se Brđane pusti zbog moguće osvete','Jer je Durak bio kršćanski špijun'],t:2,e:'Aga mu se ruga zbog opreza i pripisuje mu kukavičluk. Naređuje da ga objese.'},
+  {q:'Kako su Crnogorci karakterizirani u djelu?',o:['Samo kao pojedinci s vlastitim zapletima','Kao potkupljivi plemići','Pretežno kao kolektivni junak, uz imenovane pojedince','Kao mudraci koji izbjegavaju borbu'],t:2,e:'Četa nastupa kao skupina. Pripovjedač izdvaja predvodnika Mirka, koji je živ i puca u Haraču.'},
+  {q:'Tko je Bauk u djelu?',o:['Crnogorski svećenik','Agin brat koji ga osvećuje','Zatočenik koji umire u Agovanju','Agin vojvoda i guslar koji pjeva o Rizvan-agi'],t:3,e:'Bauk izvodi pjesmu prije napada čete. Sramotni pad Rizvan-age Smail-aga povezuje sa sobom. Bauk se poslije izvuče u mraku.'},
   {q:'Što je slavenska antiteza?',o:['Narodno-epska tehnika pitanja–negacije–odgovora','Suprotstavljanje slavenskih i orijentalnih motiva','Stilska figura specifična za baroknu književnost','Oblik rime u štokavskom stihu'],t:0,e:'Slavenska antiteza je tehnika: pitanje → negacija → odgovor. Primjer u II. Noćniku: „Je li hajduk, il\\u2019 uhoda turska? Nit je hajduk... već Novica."'},
-  {q:'Što znači citat „Boj se onoga tko je viko bez golema mrijet jada!"?',o:['Tiranin se boji onoga tko nema što izgubiti','Život je uzaludan ako je bez patnje','Mladi ljudi trebaju izbjegavati smrt','Hrabri umiru šutke'],t:0,e:'Durakova opomena Smail-agi u I. Agovanju. Najpoznatiji citat djela — moralna formula koju Mažuranić stavlja u srce spjeva.'},
-  {q:'Koja je uloga prirode u IV. Haraču?',o:['Simbol aginog bogatstva','Oluja kao moralni sudac — priroda svrstava se protiv age','Pozadinski ukras za opise krajolika','Prepreka za Crnogorce u napadu'],t:1,e:'Oluja u Haraču je romantičarski motiv — priroda moralno aktivna, pravedno kažnjava tiraniju. Crnogorci napadaju pod zaklonom oluje — pravda i priroda u savezu.'},
+  {q:'Tko govori stihove o onome koji je viko bez golema mrijet jada?',o:['Pripovjedač u Agovanju','Durak izravno Smail-agi','Svećenik Novici u Četi','Bauk pred mrtvim agom'],t:0,e:'Pripovjedač komentira postojanost zarobljenika nakon pogubljenja. Durakov savjet da ih se pusti zaseban je trenutak.'},
+  {q:'Koja je uloga prirode u IV. Haraču?',o:['Prikazuje agino bogatstvo','Mrak i bljeskovi pojačavaju zbrku u boju, a tuča slijedi kad pucnjava prestane','Prikazuje nedoličan običaj na aginu dvoru','Ostavlja sve sudionike razgovora na sigurnom'],t:1,e:'Pripovjedač opisuje kako mrak skriva agin pad, uz bljeskove munje i pucnjeve. Tuča slijedi poslije pucnjave.'},
   {q:'Što znače turcizmi u djelu (aga, kavaz, muselim, harač)?',o:['Biblijski izrazi iz svećenikovog govora','Riječi turskoga podrijetla koje dočaravaju orijentalni svijet','Hrvatski dijalektalni izrazi','Staroslovenski arhaizmi'],t:1,e:'Mažuranić koristi turcizme za autentičnost konteksta. Nisu ornament — služe dočaranju turske vlasti i svakodnevice.'},
-  {q:'Što je aga pisao kao „kerv", „serce", „kerst"?',o:['Dijalektalne varijante štokavštine','Turcizmi iz arapskog','Biblijski arhaizmi','Izvorni pravopis prije Gajeve reforme — er umjesto vokalnog r'],t:3,e:'Mažuranić piše u preporodnoj tranziciji — još uvijek koristi stari pravopis s „er" umjesto vokalnog r. To je predgajevska grafija, svjedočanstvo epohe.'},
-  {q:'Kojem razdoblju književnosti pripada djelo?',o:['Hrvatski romantizam / narodni preporod','Realizam 19. st.','Hrvatski barok (17. st.)','Moderna 20. st.'],t:0,e:'Smail-aga je vrhunac hrv. romantizma i narodnog preporoda. Pojavljuje se u istom desetljeću kao Gajeva Danica, standardizacija jezika i nacionalno buđenje.'},
+  {q:'Što pokazuje zapis kerstu u prvotisku?',o:['Osmerački stih','Posuđivanje glasa iz turskoga','Dvije različite riječi za križ','Povijesni način bilježenja slogotvornoga r'],t:3,e:'U prvotisku se uz slogotvorno r pojavljuje zapis s e, primjerice kerstu. Modernizirano izdanje piše krstu.'},
+  {q:'Kojem razdoblju književnosti pripada djelo?',o:['Hrvatski romantizam / narodni preporod','Realizam 19. st.','Hrvatski barok (17. st.)','Moderna 20. st.'],t:0,e:'Smail-aga je vrhunac hrv. romantizma i narodnog preporoda. Objavljen je 1846., jedanaest godina nakon pokretanja Gajeve Danice.'},
   {q:'Tko je pokrenuo hrvatski narodni preporod?',o:['Ivan Mažuranić — Smail-agom 1846.','Ljudevit Gaj — Danicom 1835.','Antun Mihanović — himnom Lijepa naša','Dimitrije Demeter — almanahom Iskra'],t:1,e:'Gaj 1835. pokreće „Danicu horvatsku, slavonsku i dalmatinsku". Mažuranić je sudionik, ali ne pokretač. Mihanović piše Lijepu našu (1835.).'},
-  {q:'Koja je glavna ideja djela?',o:['Individualna sreća u prirodi','Neizbježnost tragičnog ishoda','Religiozna pokora kao put do mira','Prolaznost sile i konačna pobjeda pravde'],t:3,e:'Glavna ideja, izrečena pustinjakom u V. Kobi: svaka tiranija je prolazna, pravda je trajna. Univerzalna romantičarska etika.'},
-  {q:'Što predstavlja preobraćenje Novice?',o:['Uniženje pred crkvom','Moralnu transformaciju — od krvnika do osvetnika','Izgubljeni romantičarski bijeg','Etničku izdaju Turaka'],t:1,e:'Novica je jedini individualizirani lik. Njegova preobrazba (krvnik → pokrštenje → osvetnik) pokazuje romantičarsku temu moralnog buđenja kroz osobnu bol.'},
-  {q:'Na temelju kojeg stvarnog događaja je djelo napisano?',o:['Hoćimske bitke 1621.','Pogibije Smail-age Čengića u listopadu 1840.','Krbavske bitke 1493.','Ustanka u Crnoj Gori 1815.'],t:1,e:'Smail-aga je stvarno ubijen u listopadu 1840. na Mljetičkom polju. Mažuranić premješta radnju na Gacko polje — pjesnička sloboda.'},
+  {q:'Koja je glavna ideja djela?',o:['Individualna sreća u prirodi','Neizbježnost tragičnog ishoda','Religiozna pokora kao put do mira','Prolaznost sile i konačna pobjeda pravde'],t:3,e:'Glavna ideja, vidljiva u završnom prizoru Kobi: svaka tiranija je prolazna, pravda je trajna. Univerzalna romantičarska etika.'},
+  {q:'Što predstavlja preobraćenje Novice?',o:['Uniženje pred crkvom','Moralnu transformaciju — od krvnika do osvetnika','Izgubljeni romantičarski bijeg','Etničku izdaju Turaka'],t:1,e:'Na Morači Novica traži krštenje i pristupa četi, ali osveta ostaje dio njegova motiva. Pokušava prići mrtvom agi i pogiba od Hasanove ruke.'},
+  {q:'Na temelju kojeg stvarnog događaja je djelo napisano?',o:['Hoćimske bitke 1621.','Pogibije Smail-age Čengića u listopadu 1840.','Krbavske bitke 1493.','Ustanka u Crnoj Gori 1815.'],t:1,e:'Smail-aga je stvarno ubijen 5. listopada 1840. na Mljetičku. Mažuranić premješta radnju na Gacko polje — pjesnička sloboda.'},
 ];
 
 const CP_ITEMS=[
-  'Znam godinu i mjesto objave Smrti Smail-age Čengića (1846., almanah Iskra u Zadru).',
+  'Znam godinu i mjesto objave Smrti Smail-age Čengića (1846., almanah Iskra u Zagrebu).',
   'Mogu nabrojati svih 5 pjevanja po redu (Agovanje, Noćnik, Četa, Harač, Kob) i znam duljine (Harač 623, Kob 34).',
   'Razumijem razliku ep / spjev / balada — i zašto je Smail-aga spjev (kratak, lirsko-dramski elementi).',
   'Znam glavne likove i njihove funkcije: Smail-aga (tiranin), Novica (protagonist u preobrazbi), Durak (savjetnik), Crnogorci (kolektiv).',
-  'Razumijem Novičinu moralnu transformaciju — od krvnika Crne Gore do krsnog osvetnika (II. Noćnik).',
+  'Razumijem Novičinu moralnu transformaciju — od krvnika Crne Gore do krsnog osvetnika (II. Noćnik i III. Četa).',
   'Mogu prepoznati stilska sredstva: slavenska antiteza, epitet, personifikacija prirode, kontrast, biblijska aluzija, kletva.',
-  'Znam najpoznatiji citat „Boj se onoga tko je viko bez golema mrijet jada!" i mogu ga interpretirati u preporodnom kontekstu.',
+  'Znam najpoznatiji citat „Boj se onoga tko je viko / Bez golema mrijet jada.“ i mogu ga interpretirati u preporodnom kontekstu.',
   'Razumijem 3 razine čitanja: konkretnu (povijesni događaj 1840.), nacionalnu (preporodna alegorija), univerzalnu (prolaznost sile).',
   'Znam preporodni kontekst: Ljudevit Gaj, Danica (1835.), gajica, štokavština, Mažuranić kao ban Hrvatske (1873.–1880.).',
   'Mogu usporediti Smrt Smail-age s drugim djelima (Judita, Dubravka, Osman) i prepoznati zajedničke alegorijske motive.',
 ];
 
 const DIAG0_Q=[
-  {q:'U kojoj godini je objavljena Smrt Smail-age Čengića?',o:['1835.','1846.','1848.','1890.'],t:1},
-  {q:'Tko je autor Smrti Smail-age Čengića?',o:['Ljudevit Gaj','Stanko Vraz','Ivan Mažuranić','August Šenoa'],t:2},
-  {q:'Koliko pjevanja ima Smrt Smail-age Čengića?',o:['3','4','5','6'],t:2},
-  {q:'Koje je najduže pjevanje?',o:['Agovanje','Noćnik','Četa','Harač'],t:3},
-  {q:'Koje stihove Mažuranić koristi u djelu?',o:['Dvanaesterac i osmerac','Osmerac i deseterac','Heksametar','Sonet'],t:1}
+  {q:'U kojoj godini je objavljena Smrt Smail-age Čengića?',o:['1835.','1846.','1848.','1890.'],t:1,e:'Spjev je prvi put tiskan 1846. u almanahu Iskra. Godina objave razlikuje se od godine povijesnog događaja, 1840.'},
+  {q:'Tko je autor Smrti Smail-age Čengića?',o:['Ljudevit Gaj','Stanko Vraz','Ivan Mažuranić','August Šenoa'],t:2,e:'Ivan Mažuranić oblikovao je priču o pogibiji Smail-age u romantičarski spjev. Napisao je i dopunu Gundulićeva Osmana.'},
+  {q:'Koliko pjevanja ima Smrt Smail-age Čengića?',o:['3','4','5','6'],t:2,e:'Redoslijed je Agovanje, Noćnik, Četa, Harač i Kob. Naslov svakoga pjevanja upućuje na njegov ključni motiv.'},
+  {q:'Koje je pjevanje spjeva Smrt Smail-age Čengića najdulje?',o:['Agovanje','Noćnik','Četa','Harač'],t:3,e:'Četvrto pjevanje, Harač, obuhvaća prikupljanje danka, mučenje raje i napad čete. Opsežnije je od ostalih četiriju.'},
+  {q:'Koje se dvije vrste stiha izmjenjuju u spjevu Smrt Smail-age Čengića?',o:['Dvanaesterac i osmerac','Osmerac i deseterac','Heksametar','Sonet'],t:1,e:'„Sluge zove / Smail-aga” ima osam slogova (4 + 4), a „Je li hajduk / il uhoda turska” deset (4 + 6).'}
 ]
 
 /* ═══════════════════════════════════
@@ -3988,55 +3922,7 @@ function togScene(card){
 /* ═══════════════════════════════════
    DIAG0
 ═══════════════════════════════════ */
-let d0idx=0,d0score=0;
-function diag0Skip(){
-  document.getElementById('diag0').dataset.state='dismissed';
-}
-function diag0Start(){
-  d0idx=0;d0score=0;
-  document.getElementById('diag0').dataset.state='quiz';
-  d0Show();
-}
-function d0Show(){
-  if(d0idx>=DIAG0_Q.length){diag0End();return;}
-  const q=DIAG0_Q[d0idx];
-  document.getElementById('d0fill').style.width=((d0idx/DIAG0_Q.length)*100)+'%';
-  document.getElementById('d0num').textContent=\`Pitanje \${d0idx+1} / \${DIAG0_Q.length}\`;
-  document.getElementById('d0text').textContent=q.q;
-  const opts=document.getElementById('d0opts');
-  opts.innerHTML='';
-  q.o.forEach((o,i)=>{
-    const btn=document.createElement('button');
-    btn.className='diag-opt';btn.textContent=o;
-    btn.onclick=()=>{
-      opts.querySelectorAll('.diag-opt').forEach(b=>b.onclick=null);
-      if(i===q.t){btn.classList.add('correct');d0score++;}
-      else{btn.classList.add('wrong');opts.querySelectorAll('.diag-opt')[q.t].classList.add('correct');}
-      setTimeout(()=>{d0idx++;d0Show();},900);
-    };
-    opts.appendChild(btn);
-  });
-}
-function diag0End(){
-  document.getElementById('diag0').dataset.state='result';
-  const pct=Math.round(d0score/DIAG0_Q.length*100);
-  let msg='', btnTxt='', btnTab=1;
-  if(pct>=80){
-    msg='<strong>Odlično!</strong> Osnove H12 imaš savladane. Preporučujem Esej alat — tamo su gotove teze za eseje o Petrarci i Calderónu.';
-    btnTxt='✍ Esej alat →'; btnTab=2;
-  } else if(pct>=60){
-    msg='<strong>Dobro!</strong> Nekoliko rupa postoji — provjeri Smail-aga: 5 pjevanja za detalje o svakom pjevanju i interpretaciji.';
-    btnTxt='📖 Smail-aga: 5 pjevanja →'; btnTab=1;
-  } else {
-    msg='<strong>Kreni od osnova.</strong> Preporučujem: Teorija (Sec 01-07) + Pojmovnik (Tab 4). Alegorijska shema i dvanaesterac su ključni — zapis ih napamet.';
-    btnTxt='📖 Teorija →'; btnTab=0;
-  }
-  document.getElementById('d0rtitle').textContent=\`\${d0score} / \${DIAG0_Q.length} — \${pct}%\`;
-  document.getElementById('d0rdesc').innerHTML=msg;
-  const btn=document.getElementById('d0rbtn');
-  if(btn){btn.textContent=btnTxt;btn.onclick=()=>sw(btnTab);}
-}
-function diag0Reset(){document.getElementById('diag0').dataset.state='intro';}
+
 
 /* ═══════════════════════════════════
    CITATNIK
@@ -4151,7 +4037,7 @@ function scannerGo(){
   const likovi = [];
   if(/smail|aga\\b|čengić/.test(tl)) likovi.push('Smail-aga Čengić');
   if(/novic/.test(tl)) likovi.push('Novica');
-  if(/durak|milutin/.test(tl)) likovi.push('Durak');
+  if(/durak|durač/.test(tl)) likovi.push('Durak');
   if(/crnogor|brđani/.test(tl)) likovi.push('Crnogorci (kolektiv)');
   if(/svećenik|pop\\b/.test(tl)) likovi.push('Svećenik');
   if(/pustinjak/.test(tl)) likovi.push('Pustinjak');
@@ -4159,22 +4045,24 @@ function scannerGo(){
   if(/bauk/.test(tl)) likovi.push('Bauk');
   if(/omer|jašar|mujo|safer/.test(tl)) likovi.push('Agine sluge');
   
-  // Detekcija pjevanja (po ključnim motivima)
-  let pjevanje = '';
-  if(/stolac|mučenj|kolac|vješanj|lipov|durak|aga\\s+naređ/.test(tl)) pjevanje = 'I. Agovanje (Stolac, mučenja, Durakova smrt)';
-  else if(/noć|hajduk|uhoda|kršnij|ćeklić|cetinj|pokršt/.test(tl)) pjevanje = 'II. Noćnik (Novičino putovanje)';
-  else if(/četa|svećenik|blagoslov|priprem|grijeh|kajanj/.test(tl)) pjevanje = 'III. Četa (moralna priprema)';
-  else if(/gacko|harač|oluja|bitk|gromnj|vran|plijen/.test(tl)) pjevanje = 'IV. Harač (bitka, agina smrt)';
-  else if(/lovćen|pustinjak|prolazn|kob\\b|filozof/.test(tl)) pjevanje = 'V. Kob (refleksija o prolaznosti sile)';
-  
+  // Prepoznatljivi stihovi i prizori imaju prednost pred riječima koje se pojavljuju u više pjevanja.
+  const markers = [
+    ['V. Kob (završni prizor kraj Lovćena)', /lovćen|stanak pustinjakov|krstu klanja|pobratime glava/],
+    ['III. Četa (pristup, krštenje i govor na Morači)', /krstite me|pokršt|vjeru vjeruj|vas je ova zemlja|hljeba nebeskoga|četa mala|mirkom zvao|pričest/],
+    ['II. Noćnik (Novičin put do Cetinja)', /uhoda turska|ćeklić|cetinjski stražaru|pade na cetinje|sunce zađe|sviloruna/],
+    ['IV. Harač (napad i pogibije)', /gack|harač|rizvan|bauk|safer|mirko puške|tko ga svali|hasan smaknu|grad s nebesa/],
+    ['I. Agovanje (Stolac, zatočenici i Durakova pogibija)', /stolac|stolca|durak|durače|vranom vranu|lipovu krstu|golema mrijet jada|planinskoga gladna miša/],
+  ];
+  const pjevanje = markers.find(([, pattern]) => pattern.test(tl))?.[0] || '';
+
   // Detekcija stilskih sredstava
   const stila = [];
   if(/je\\s+li\\s|nit\\s+je/.test(tl)) stila.push('Slavenska antiteza (pitanje–negacija–odgovor)');
   if(/mrki|krvnik|silnik|ohol|svil/.test(tl)) stila.push('Epitet');
-  if(/grijeh|oprosnik|prika|vaj\\b/.test(tl)) stila.push('Biblijska aluzija / arhaizam');
-  if(/oluja|grmi|kiša|tlo\\s+se|priroda/.test(tl)) stila.push('Personifikacija prirode');
-  if(/vranom\\s+vran|gladna\\s+miša|kao\\s+vuk/.test(tl)) stila.push('Metafora');
-  if(/boj\\s+se|proklet|blaž/.test(tl)) stila.push('Kletva / opomena');
+  if(/vjeru vjeruj|hljeba nebeskoga|vina nebeskoga|višnjega oca/.test(tl)) stila.push('Kršćanski motiv');
+  if(/prijeka u krvcu smrt|glasom groma|ruhom oči veže/.test(tl)) stila.push('Personifikacija smrti');
+  if(/ko da strepi mrki vuče|ko ledenijem|ko oblak grada/.test(tl)) stila.push('Poredba');
+  if(/boj se onoga/.test(tl)) stila.push('Pripovjedačeva opomena');
   
   // Detekcija 3 razina čitanja
   const razine = [];
@@ -4182,15 +4070,10 @@ function scannerGo(){
   if(/preporod|ilir|sloboda\\s+narod|hrvatsk|nacional/.test(tl)) razine.push('Nacionalna (preporodna alegorija)');
   if(/tiranij|pravda|prolazn|sila\\s+pad|moral/.test(tl)) razine.push('Univerzalna (filozofska razina)');
   
-  // Vjerojatni stih
-  const lines = txt.split(/[\\n.!?]/).filter(s => s.trim());
-  const avgSyl = lines.length > 0 ? lines.reduce((a,b) => a + b.trim().split(/\\s+/).length, 0) / lines.length : 0;
-  let stih = '';
-  if(/boj\\s+se\\s+onog|sve\\s+je\\s+grijeh/i.test(tl)) stih = 'Osmerac (4+4) — lirski/svečani ton';
-  else if(avgSyl < 4) stih = 'Osmerac (kratki ritam)';
-  else if(avgSyl < 6) stih = 'Osmerac (4+4) — narodno-epski';
-  else stih = 'Deseterac (4+6) — narativni/svečani';
-  
+  // Broj riječi nije broj slogova. Ovdje se navode samo provjerljivi primjeri.
+  let stih = 'Prebroji slogove u izvornom prijelomu stiha: spjev spaja osmerce i deseterce.';
+  if (/je li hajduk,? il uhoda turska/.test(tl)) stih = 'Deseterac: Je li hajduk / il uhoda turska (4 + 6).';
+
   // Render
   let h = '<div class="box-int" style="margin-top:10px"><div class="box-int-lbl">📊 Rezultat analize ulomka</div><div class="box-int-txt">';
   
@@ -4271,7 +4154,7 @@ function qzRender(){
   const el=document.getElementById('qz-inner');
   el.innerHTML=\`<div class="qz-start">
     <div class="qz-start-ico">🧠</div>
-    <h3>20 pitanja · H12 Judita</h3>
+    <h3>Provjera znanja · H14 Mažuranić</h3>
     <p>Pitanja pokrivaju cijelo poglavlje H14: Mažuranić, Smrt Smail-age, romantizam, preporod, 5 pjevanja. Na kraju dobivaš ocjenu i objašnjenja.</p>
     <button class="fcb primary" onclick="qzStart()">Započni kviz →</button>
   </div>\`;
@@ -4317,7 +4200,7 @@ function qzNext(){
 function qzEnd(el){
   const pct=Math.round(qzScore/KVIZ_Q.length*100);
   let grade,msg,ico;
-  if(pct>=90){grade='ODLIČAN';msg='Spreman/na si za maturu iz H12.';ico='🏆';}
+  if(pct>=90){grade='ODLIČAN';msg='Odlično poznaješ H14.';ico='🏆';}
   else if(pct>=75){grade='VRLO DOBAR';msg='Solidno znanje. Provjeri pogreške u Pojmovniku.';ico='💪';}
   else if(pct>=60){grade='DOBAR';msg='Ponoviti: 5 pjevanja i romantičarski kontekst.';ico='📚';}
   else if(pct>=45){grade='DOVOLJAN';msg='Osnove su tu — trebaš više vježbe.';ico='🔁';}
@@ -4548,27 +4431,27 @@ const MATCH_DATA={
   easy:[
     {a:'Smail-aga Čengić',b:'Bosansko-hercegovački muselim (tiranin)'},
     {a:'Novica',b:'Protagonist — od krvnika do osvetnika'},
-    {a:'Durak',b:'Agin savjetnik, Novicin otac'},
-    {a:'Pustinjak',b:'Glas refleksije u V. Kobi'},
+    {a:'Durak',b:'Novicin otac · savjetuje da se puste zarobljenici'},
+    {a:'Pustinjak',b:'Njegova izba kraj Lovćena prostor je završnog prizora'},
   ],
   // MEDIUM — Stilska sredstva + primjeri iz djela
   medium:[
     {a:'Slavenska antiteza',b:'„Je li hajduk, il\\u2019 uhoda turska? Nit je hajduk..."'},
-    {a:'Epitet',b:'„mrki vuk" (aga), „krvnik Crne Gore" (Novica)'},
-    {a:'Personifikacija prirode',b:'Oluja u Haraču — priroda kao moralni sudac'},
-    {a:'Metafora',b:'„S planinskoga gladna miša" — Novica kao glad za osvetom'},
-    {a:'Biblijska aluzija',b:'„Sve je grijeh, sve su djela prika; bez kajanja nema oprosnika"'},
-    {a:'Kletva / opomena',b:'„Boj se onoga tko je viko bez golema mrijet jada!"'},
+    {a:'Epitet',b:'„sviloruna krda“ i „stada vitoroga“'},
+    {a:'Personifikacija',b:'Smrt u Haraču dobiva oči, glas i ruke'},
+    {a:'Poredba',b:'„Ko da strepi mrki vuče“ — aga se u govoru uspoređuje s vukom'},
+    {a:'Biblijska aluzija',b:'„Vjeru vjeruj, spasit će te vjera!“'},
+    {a:'Pripovjedačeva opomena',b:'„Boj se onoga tko je viko / Bez golema mrijet jada.“'},
   ],
   // HARD — Preporod + romantizam + kontekst (napredno)
   hard:[
     {a:'Ljudevit Gaj',b:'Vođa preporoda — pokreće Danicu 1835.'},
     {a:'Danica ilirska',b:'Glavni časopis preporoda (od 1836.)'},
-    {a:'Almanah Iskra',b:'Mjesto objave Smrti Smail-age (Zadar, 1846.)'},
+    {a:'Almanah Iskra',b:'Mjesto objave Smrti Smail-age (Zagreb, 1846.)'},
     {a:'Hoćimska bitka (1621.)',b:'Inspiracija Gundulićevu Osmanu — Mažuranić ga dopunjuje 1842.'},
-    {a:'Stvarna pogibija age',b:'Listopad 1840., Mljetičko polje (Mažuranić mijenja u Gacko)'},
+    {a:'Stvarna pogibija age',b:'Listopad 1840., Mljetičak (Mažuranić mijenja u Gacko)'},
     {a:'Ban Hrvatske 1873.-1880.',b:'Mažuranićeva politička karijera — „pučki ban"'},
-    {a:'Njemačko-ilirski slovar',b:'Mažuranićev rječnik iz 1842. — 40.000 natuknica'},
+    {a:'Njemačko-ilirski slovar',b:'Rječnik Ivana Mažuranića i Jakova Užarevića iz 1842.'},
     {a:'Byron, Mickiewicz, Puškin',b:'Evropski romantizam — paralelni nacionalni spjevovi'},
   ],
 };
@@ -4661,24 +4544,24 @@ function mgClick(el){
 const FC_DATA=[
   {t:'Slavenska antiteza',d:'Narodno-epska tehnika: pitanje-negacija-odgovor. Primjer: „Je li hajduk, il\\u2019 uhoda turska? Nit je hajduk..."',kat:'stil'},
   {t:'Spjev',d:'Kraće narativno djelo u stihu, objedinjuje epsku, dramsku i lirsku komponentu. Smail-aga = 1134 stiha.',kat:'spjev'},
-  {t:'Agovanje',d:'I. pjevanje (~180 stihova). Smail-aga u Stolcu muči Crnogorce, ubija Duraka. Ekspozicija djela.',kat:'spjev'},
-  {t:'Noćnik',d:'II. pjevanje (~160 stihova). Novičino noćno putovanje iz Stolca na Cetinje. Prelazak, preobraćenje.',kat:'spjev'},
-  {t:'Harač',d:'IV. pjevanje — najduže (623 stiha). Aga na Gackom polju; oluja; bitka; agina smrt. Kulminacija.',kat:'spjev'},
-  {t:'Kob',d:'V. pjevanje — najkraće (34 stiha). Pustinjak na Lovćenu. Filozofski epilog o prolaznosti sile.',kat:'spjev'},
+  {t:'Agovanje',d:'I. pjevanje. Smail-aga u Stolcu muči Crnogorce, ubija Duraka. Ekspozicija djela.',kat:'spjev'},
+  {t:'Noćnik',d:'II. pjevanje. Novica noću putuje do Cetinja i razgovara sa stražom. Krštenje je u Četi.',kat:'spjev'},
+  {t:'Harač',d:'IV. pjevanje — najduže (623 stiha). Aga na Gackom polju skuplja harač. Bauk pjeva o Rizvan-agi. Četa napada i aga pogiba.',kat:'spjev'},
+  {t:'Kob',d:'V. pjevanje — najkraće (34 stiha). U pustinjačkoj izbi nadomak Lovćena prilika age klanja se pred križem.',kat:'spjev'},
   {t:'Smail-aga Čengić',d:'Središnji antagonist. Bosansko-hercegovački muselim. Demonski lik — ohol, krvnik, tašt.',kat:'likovi'},
-  {t:'Novica',d:'Glavni protagonist. Durakov sin, agin kavaz. Jedini individualizirani lik — prelazi od krvnika do osvetnika.',kat:'likovi'},
-  {t:'Durak',d:'Stariji Turčin, agin savjetnik, Novicin otac. U stvarnosti zvao se Milutin. Aga ga ubije jer ga savjetovao.',kat:'likovi'},
+  {t:'Novica',d:'Durakov sin i bivši agin kavaz. Na Morači pristupa četi i traži krštenje. Hasan ga ubija kraj mrtvog age.',kat:'likovi'},
+  {t:'Durak',d:'Stariji Turčin, agin savjetnik, Novicin otac. Durak je književni lik. Aga ga ubije jer ga savjetovao.',kat:'likovi'},
   {t:'Ljudevit Gaj',d:'Vođa preporoda. 1835. pokreće Danicu. Standardizira gajicu i štokavštinu kao hrv. književni jezik.',kat:'preporod'},
   {t:'Danica',d:'Gajev časopis — od 1835. „Danica horvatska, slavonska i dalmatinska"; od 1836. „Danica ilirska". Glavno glasilo preporoda.',kat:'preporod'},
-  {t:'Iskra',d:'Almanah u kojem je 1846. objavljena Smrt Smail-age Čengića. Izlazio u Zadru, urednik Dimitrije Demeter.',kat:'preporod'},
+  {t:'Iskra',d:'Almanah u kojem je 1846. objavljena Smrt Smail-age Čengića. Priredio ga je Dimitrije Demeter, a izašao je u Zagrebu.',kat:'preporod'},
   {t:'Romantizam',d:'Europski pokret kraj 18. – sredina 19. st. Obilježja: emocija, nacionalna tema, priroda, patos. Smail-aga = hrv. romantizam.',kat:'romantizam'},
-  {t:'Priroda kao sudionik',d:'Romantičarski motiv — priroda moralno aktivna. Oluja u IV. Haraču svrstava se protiv Smail-age.',kat:'romantizam'},
+  {t:'Priroda kao sudionik',d:'Prirodne pojave sudjeluju u oblikovanju prizora. U Haraču mrak zaklanja sudionike boja, a tuča slijedi pucnjavu.',kat:'romantizam'},
   {t:'Osmerac (4+4)',d:'Stih od 8 slogova s cezurom iza 4. U Smail-agi za lirske i refleksivne dionice. Narodno-epska tradicija.',kat:'stih'},
   {t:'Deseterac (4+6)',d:'Stih od 10 slogova s cezurom iza 4. U Smail-agi za narativne i svečane dijelove. Junački stih narodne epike.',kat:'stih'},
   {t:'Harač (pojam)',d:'Godišnji porez koji su ne-muslimani plaćali turskoj vlasti. Simbol eksploatacije. IV. pjevanje nosi ovo ime.',kat:'jezik'},
   {t:'Kavaz',d:'Turski naziv za agina stražara/čuvara. Novica je bio kavaz prije pokrštenja. Označava odanost tiraninu.',kat:'jezik'},
   {t:'Turcizmi',d:'Riječi turskoga podrijetla: aga, kavaz, muselim, harač, delija, kapija, toke, fišek, kulaš, sofra, jatagan.',kat:'jezik'},
-  {t:'„Boj se onoga..."',d:'Najpoznatiji citat djela. Durakova opomena Smail-agi u I. Agovanju. Tiranin se boji onoga tko nema što izgubiti.',kat:'stil'},
+  {t:'„Boj se onoga..."',d:'Kratki izvod iz djela. Pripovjedačeva opomena u I. Agovanju. Postojanost pred smrću razlog je za strah silnika.',kat:'stil'},
 ];
 
 var H14_DRILL_FC_CARDS = FC_DATA.map(function(item){
@@ -4867,7 +4750,7 @@ function fcNav(dir){
    SELFCHECK (Samoprocjena Tab 0)
 ═══════════════════════════════════ */
 const SC_QS = [
-  {q: 'Znam godinu nastanka i mjesto objave Smrti Smail-age Čengića (1846., almanah Iskra, Zadar).', k: 'kontekst'},
+  {q: 'Znam godinu nastanka i mjesto objave Smrti Smail-age Čengića (1846., almanah Iskra, Zagreb).', k: 'kontekst'},
   {q: 'Mogu nabrojati svih 5 pjevanja (Agovanje, Noćnik, Četa, Harač, Kob) i znam što se u svakom događa.', k: 'struktura'},
   {q: 'Razumijem razliku između epa, balade i spjeva — znam zašto je Smrt Smail-age spjev.', k: 'žanr'},
   {q: 'Mogu opisati glavne likove (Smail-aga, Novica, Durak, Crnogorci, svećenik, pustinjak) i njihove funkcije.', k: 'likovi'},
@@ -4891,9 +4774,9 @@ function scCheck() {
   const el = document.getElementById('sc-result');
   if (!el) return;
   let msg, color;
-  if (pct >= 100) { msg = '🏆 Odlično! Spreman/na si za sve što NCVVO može pitati iz H12.'; color = 'var(--green)'; }
+  if (pct >= 100) { msg = '🏆 Odlično! Označene su sve stavke samoprocjene za H14.'; color = 'var(--green)'; }
   else if (pct >= 60) { msg = '📖 Dobro! Provjeri neoznačene stavke — one su tvoje slabe točke.'; color = 'var(--gold)'; }
-  else { msg = '📚 Još je posla. Počni s Teorijom i 6 pjevanjima — te sekcije su najvažnije.'; color = 'var(--red)'; }
+  else { msg = '📚 Još je posla. Počni s teorijom i pregledom pet pjevanja — te sekcije su najvažnije.'; color = 'var(--red)'; }
   el.style.display = 'block';
   el.innerHTML = \`<div class="box-int" style="border-color:\${color}20">
     <div style="font-family:var(--display);font-size:18px;color:\${color};margin-bottom:8px">\${checked} / \${SC_QS.length} · \${pct}%</div>
@@ -4913,14 +4796,14 @@ scRender();
    CHECKLIST (Esej alat AT7)
 ═══════════════════════════════════ */
 const CL_ITEMS = [
-  'Znam godinu nastanka djela (1846.) i mjesto objave (almanah <em>Iskra</em>, Zadar).',
+  'Znam godinu nastanka djela (1846.) i mjesto objave (almanah <em>Iskra</em>, Zagreb).',
   'Mogu nabrojati svih 5 pjevanja po redu (Agovanje, Noćnik, Četa, Harač, Kob).',
   'Znam najduže (Harač · 623) i najkraće (Kob · 34) pjevanje — i razumijem tu asimetriju.',
   'Razumijem razliku ep / spjev / balada — i zašto je Smail-aga spjev.',
   'Mogu opisati glavne likove: Smail-aga, Novica, Durak, svećenik, pustinjak, Crnogorci, Bauk.',
   'Znam stihove djela (osmerac 4+4 i deseterac 4+6) i funkciju svakog.',
   'Mogu prepoznati stilska sredstva: slavenska antiteza, epitet, kontrast, hiperbola, personifikacija, biblijske aluzije.',
-  'Znam ključni citat „Boj se onoga tko je viko bez golema mrijet jada!" i mogu ga interpretirati.',
+  'Znam ključni citat „Boj se onoga tko je viko / Bez golema mrijet jada.“ i mogu ga interpretirati.',
   'Razumijem 3 razine čitanja: konkretnu, nacionalnu, univerzalnu.',
   'Znam preporodni kontekst: Ljudevit Gaj, Danica (1835.), štokavština, Mažuranić kao ban (1873.–1880.).',
 ];
@@ -4993,167 +4876,185 @@ function cpWriterUpdate(){
 const CIT_DATA2 = [
   // === I. AGOVANJE (8 citata) ===
   {cat:'agovanje',napamet:true,
-   text:'Boj se onoga, tko je viko bez golema mrijet jada!',
-   meta:'— Mažuranić, <em>Smrt Smail-age Čengića</em>, I. Agovanje · NAJPOZNATIJI CITAT · Durakova opomena Smail-agi'},
+   text:"„Boj se onoga tko je viko / Bez golema mrijet jada.“",
+   meta:"Ivan Mažuranić, Smrt Smail-age Čengića · I. Agovanje · Pripovjedač o postojanosti zatočenika"},
   {cat:'agovanje',napamet:true,
-   text:'Tko je mlađi, rado gleda na lipovu krstu muke; a tko starij\\u2019, muke iste sam na sebi s vlaške ruke već unaprijed od strâ ćuti.',
-   meta:'— Mažuranić, <em>Smrt Smail-age Čengića</em>, I. Agovanje · Opis turskog logora · Mladi uživaju u mučenju, stari slute osvetu'},
-  {cat:'agovanje',
-   text:'Štono sam vî Turčin pripravio... Kome britku palu namjenjuje.',
-   meta:'— Mažuranić, <em>Smrt Smail-age Čengića</em>, I. Agovanje · Karakterizacija aginog sadizma · „Britka pala" = oštra sablja'},
-  {cat:'agovanje',
-   text:'Dobar junak — da je čovjek taki.',
-   meta:'— Mažuranić, <em>Smrt Smail-age Čengića</em>, I. Agovanje · Narator o Smail-agi · Ironijska napomena — junak po obliku, ali nečovjek po biti'},
-  {cat:'agovanje',
-   text:'Aga je oličenje zla.',
-   meta:'— Analiza lika · Smail-aga kao demonski lik — ohol silnik, zlotvor, krvnik, kukavica, tašt'},
-  {cat:'agovanje',
-   text:'Ne doživljava agu zadovoljštinu jer junaci nisu poklekli pred mukama.',
-   meta:'— Interpretacija Agovanja · Bijes age proizlazi iz Crnogorske hrabrosti koja ga deklasira'},
-  {cat:'agovanje',
-   text:'Aga naređuje da se Durak pogubi usred bijesa zbog savjeta da odustane od mučenja.',
-   meta:'— Ključni moment Agovanja · Pokretač Novičine osvete · Prikaz aga kao tiranina koji ne podnosi kritiku ni od vlastitih'},
-  {cat:'agovanje',
-   text:'Smail-aga se pojavljuje samo u dva pjevanja (Agovanje, Harač), ali se njegova prisutnost osjeća u cijelom djelu.',
-   meta:'— Tehnika karakterizacije · Sve se događa zbog njega i oko njega'},
+   text:"„Tko je mlađi, rado gleda / Na lipovu krstu muke;“",
+   meta:"Ivan Mažuranić, Smrt Smail-age Čengića · I. Agovanje · Pripovjedač suprotstavlja mlađe i starije promatrače"},
+  {cat:'agovanje',napamet:true,
+   text:"„Ko da strepi mrki vuče / S planinskoga gladna miša.“",
+   meta:"Ivan Mažuranić, Smrt Smail-age Čengića · I. Agovanje · Aga umanjuje opasnost usporedbom vuka i miša"},
+  {cat:'agovanje',napamet:true,
+   text:"„Kome britku palu namjenjuje.“",
+   meta:"Ivan Mažuranić, Smrt Smail-age Čengića · I. Agovanje · Pripovjedačev opis kazni koje aga dijeli kao darove"},
+  {cat:'agovanje',napamet:false,
+   text:"Prepričano. Aga se ruga Durakovu strahu i podcjenjuje mogućnost odmazde.",
+   meta:"Ivan Mažuranić, Smrt Smail-age Čengića · I. Agovanje · Karakterizacija kroz govor"},
+  {cat:'agovanje',napamet:false,
+   text:"Prepričano. Agin gnjev raste jer zatočenici umiru postojano.",
+   meta:"Ivan Mažuranić, Smrt Smail-age Čengića · I. Agovanje · Pripovjedačev opis nakon pogubljenja"},
+  {cat:'agovanje',napamet:false,
+   text:"Prepričano. Durak je predložio da aga pusti zarobljene Brđane. Aga ga daje objesiti.",
+   meta:"Ivan Mažuranić, Smrt Smail-age Čengića · I. Agovanje · Povod Novičinu odlasku"},
+  {cat:'agovanje',napamet:false,
+   text:"Prepričano. Aga osobno nastupa u Agovanju i Haraču. U Kobi se opisuje njegov lik u pustinjačkoj izbi.",
+   meta:"Ivan Mažuranić, Smrt Smail-age Čengića · Kompozicija spjeva"},
 
   // === II. NOĆNIK (7 citata) ===
   {cat:'nocnik',napamet:true,
-   text:'Je li hajduk, il\\u2019 uhoda turska, što uhodi sviloruna krda, il\\u2019 volova stada vitoroga? Nit je hajduk, nit uhoda turska, već Novica, Čengića kavazu...',
-   meta:'— Mažuranić, <em>Smrt Smail-age Čengića</em>, II. Noćnik · Klasična slavenska antiteza · Tehnika pitanja–negacije–odgovora'},
+   text:"„Je li hajduk, il uhoda turska,“",
+   meta:"Ivan Mažuranić, Smrt Smail-age Čengića · II. Noćnik · Pitanje u slavenskoj antitezi; slijede negacija i otkrivanje Novice"},
   {cat:'nocnik',napamet:true,
-   text:'Ter se maša kršnijeh Ćeklića... A Novica pade na Cetinje...',
-   meta:'— Mažuranić, <em>Smrt Smail-age Čengića</em>, II. Noćnik · „Pade" kao simbol pokore i preobraćenja'},
+   text:"„A Novica pade na Cetinje.“",
+   meta:"Ivan Mažuranić, Smrt Smail-age Čengića · II. Noćnik · Dolazak na Cetinje i susret sa stražom"},
   {cat:'nocnik',napamet:true,
-   text:'S planinskoga gladna miša...',
-   meta:'— Mažuranić, <em>Smrt Smail-age Čengića</em>, II. Noćnik · Metaforički opis Novice · Glad za osvetom kao životinjski nagon'},
-  {cat:'nocnik',
-   text:'Bijesan Turčin, krvnik Crne Gore, koga znade i staro i mlado.',
-   meta:'— Mažuranić, <em>Smrt Smail-age Čengića</em>, II. Noćnik · Epitet Novice prije preobraćenja · „Krvnik Crne Gore"'},
-  {cat:'nocnik',
-   text:'Novica „krvnik Crne Gore", agin sluga, ne okreće glavu od mučenja na početku spjeva.',
-   meta:'— Analiza Novice · Moralno stanje prije osobnog udara'},
-  {cat:'nocnik',
-   text:'Tek kada je osobno pogođen očevim ubojstvom, traži osvetu.',
-   meta:'— Psihološki okidač Novičine transformacije · Osobna bol pokreće moralnu odluku'},
-  {cat:'nocnik',
-   text:'I kada prihvaća kršćanstvo i pridružuje se četi, on ne može biti dio kolektiva jer njime upravljaju individualni osjećaji.',
-   meta:'— Interpretacija Novice · Jedini individualizirani lik u djelu · Romantičarski individualist'},
+   text:"„Ter se maša kršnijeh Ćeklića.“",
+   meta:"Ivan Mažuranić, Smrt Smail-age Čengića · II. Noćnik · Etapa noćnoga puta prema Cetinju"},
+  {cat:'nocnik',napamet:true,
+   text:"„Bijesan Turčin, krvnik Gore Crne,“",
+   meta:"Ivan Mažuranić, Smrt Smail-age Čengića · II. Noćnik · Pripovjedač o Novici"},
+  {cat:'nocnik',napamet:false,
+   text:"Prepričano. Straža na Cetinju traži da Novica položi oružje.",
+   meta:"Ivan Mažuranić, Smrt Smail-age Čengića · II. Noćnik · Novičin susret sa stražom"},
+  {cat:'nocnik',napamet:false,
+   text:"Prepričano. Novica kao razloge dolaska navodi pogubljenje Moračana i svojega oca te činjenicu da je aga još živ.",
+   meta:"Ivan Mažuranić, Smrt Smail-age Čengića · II. Noćnik · Razgovor sa stražom"},
+  {cat:'nocnik',napamet:false,
+   text:"Prepričano. Novica traži da ga puste gospodaru, a tek u sljedećem pjevanju izričito nudi svoju desnicu četi i traži krštenje.",
+   meta:"Ivan Mažuranić, Smrt Smail-age Čengića · II. Noćnik i III. Četa · Promjena strane"},
 
   // === III. ČETA (5 citata) ===
   {cat:'ceta',napamet:true,
-   text:'Sve je grijeh, sve su djela prika; Bez kajanja nema oprosnika.',
-   meta:'— Mažuranić, <em>Smrt Smail-age Čengića</em>, III. Četa · Svećenikov govor · Biblijska moralna formula'},
-  {cat:'ceta',
-   text:'Svećenikov govor u III. Četi predstavlja ideološki centar djela — pravedan rat kao sveti čin.',
-   meta:'— Interpretacija Čete · Religiozna legitimacija osvete'},
-  {cat:'ceta',
-   text:'Brđani su prikazani kao junaci koji umiru bez jauka, a junaci iz Čete i Harača kao kolektiv ljudi jednakih u mukama, ali i junaštvu.',
-   meta:'— Karakterizacija Crnogoraca · Kolektivni junak romantizma'},
-  {cat:'ceta',
-   text:'Mažuranić je Crnogorce prikazao kao kolektiv, a među Turcima je izdvojio nekoliko pojedinaca.',
-   meta:'— Tehnika karakterizacije · Narativni balans diferenciranjem likova'},
-  {cat:'ceta',
-   text:'U djelu je Mažuranić iznio ne samo preporodne ideje o slozi i zajedništvu nego i svoje misli o životu i ljudima.',
-   meta:'— Interpretacija · Preporodni sloj djela · Zajedništvo kao ideal'},
+   text:"„Vjeru vjeruj, spasit će te vjera!“",
+   meta:"Ivan Mažuranić, Smrt Smail-age Čengića · III. Četa · Svećenik pri Novičinu krštenju na Morači"},
+  {cat:'ceta',napamet:false,
+   text:"Prepričano. Svećenik govori četi o zemlji u kojoj su živjeli njezini preci te o obrani slobode.",
+   meta:"Ivan Mažuranić, Smrt Smail-age Čengića · III. Četa · Govor na Morači"},
+  {cat:'ceta',napamet:false,
+   text:"Prepričano. Četa se okuplja na Cetinju i noću polazi s Mirkom na čelu.",
+   meta:"Ivan Mažuranić, Smrt Smail-age Čengića · III. Četa · Polazak"},
+  {cat:'ceta',napamet:false,
+   text:"Prepričano. Na Morači Novica najavljuje da pristupa četi. Okupljeni ga isprva dočekuju posezanjem za oružjem.",
+   meta:"Ivan Mažuranić, Smrt Smail-age Čengića · III. Četa · Novičin dolazak"},
+  {cat:'ceta',napamet:false,
+   text:"Prepričano. Nakon krštenja Novice svećenik četi oprašta grijehe i pričešćuje borce.",
+   meta:"Ivan Mažuranić, Smrt Smail-age Čengića · III. Četa · Duhovna priprema"},
 
   // === IV. HARAČ (7 citata) ===
   {cat:'harac',napamet:true,
-   text:'A u zemlji hercegovoj... Tu nek plijen vranom vranu stoji.',
-   meta:'— Mažuranić, <em>Smrt Smail-age Čengića</em>, IV. Harač · Baukova rugalica mrtvom agi · Tiranin = plijen gavrana'},
-  {cat:'harac',
-   text:'Harač (agin harač na Gackom polju; stiže oluja, dolazi do bitke, mnoštvo poginulih).',
-   meta:'— Kompozicija Harača · 6 faza: priprema → zlostavljanja → oluja → napad → agina smrt → rasap'},
-  {cat:'harac',
-   text:'Harač je najdulje pjevanje od 623 stiha — vrhunac djela.',
-   meta:'— Formalna činjenica · Pola djela otpada na Harač'},
-  {cat:'harac',
-   text:'Oluja u IV. Haraču — priroda kao moralni sudac, tipični romantičarski motiv.',
-   meta:'— Interpretacija · Romantičarska personifikacija prirode kao aktivne moralne sile'},
-  {cat:'harac',
-   text:'Hladan je, svirep i grub, ne samo prema Crnogorcima nego i prema Turcima koji imalo posumnjaju u ispravnost njegovih postupaka.',
-   meta:'— Karakterizacija Smail-age · Jedinstveni psihopatski profil lika'},
-  {cat:'harac',
-   text:'Agine sluge Omer, Jašar, Mujo spremni su svakoga časa napustiti agu, Safer je ulizica i nasilnik, Bauk mu pjeva rugalicu i jedan je od rijetkih koji uspijevaju izvući glavu iz borbe.',
-   meta:'— Diferencijacija aginih slugu · „Loše sluge lošeg gospodara"'},
-  {cat:'harac',
-   text:'Bauk preživi bitku možda zato da bi opjevao pad svoga gospodara.',
-   meta:'— Narativna funkcija Bauka · Ironični svjedok kraja tiranije'},
+   text:"„Noć je mračna; ne znaš tko ga svali,“",
+   meta:"Ivan Mažuranić, Smrt Smail-age Čengića · IV. Harač · Pripovjedač ne određuje tko je oborio agu"},
+  {cat:'harac',napamet:false,
+   text:"Prepričano. Bauk na agin zahtjev pjeva o Rizvan-agi. Smail-aga u njegovu padu prepoznaje vlastitu sramotu.",
+   meta:"Ivan Mažuranić, Smrt Smail-age Čengića · IV. Harač · Pjesma u pjesmi prethodi napadu"},
+  {cat:'harac',napamet:false,
+   text:"Prepričano. Harač je najdulje pjevanje. U njemu se pripovijeda o prikupljanju harača, napadu i pogibijama.",
+   meta:"Ivan Mažuranić, Smrt Smail-age Čengića · IV. Harač · Kompozicijska kulminacija"},
+  {cat:'harac',napamet:false,
+   text:"Prepričano. Bljeskovi i mrak otežavaju raspoznavanje u boju. Kad pucnjava prestane, navali tuča.",
+   meta:"Ivan Mažuranić, Smrt Smail-age Čengića · IV. Harač · Izmjena zvukova i slika"},
+  {cat:'harac',napamet:false,
+   text:"Prepričano. Safer zlostavlja ljude vezane uz konje. U noćnom napadu prvi je od aginih ljudi pogođen.",
+   meta:"Ivan Mažuranić, Smrt Smail-age Čengića · IV. Harač · Dvije Saferove dionice"},
+  {cat:'harac',napamet:false,
+   text:"Prepričano. Mirko puca blizu Smail-age. Novica prilazi mrtvom agi da mu skine glavu, a Hasan ga smakne.",
+   meta:"Ivan Mažuranić, Smrt Smail-age Čengića · IV. Harač · Dvije pogibije"},
+  {cat:'harac',napamet:false,
+   text:"Prepričano. Bauk se izvuče s onima koji uspiju pobjeći u mraku.",
+   meta:"Ivan Mažuranić, Smrt Smail-age Čengića · IV. Harač · Rasap aginih ljudi"},
 
   // === V. KOB (3 citata) ===
-  {cat:'kob',napamet:true,
-   text:'U posljednjem pjevanju Ivan Mažuranić daje naslutiti pad turskog carstva uz pomoć alegorijske slike.',
-   meta:'— Analiza V. Kobi · Alegorija pada velikog carstva utemeljenog na pljački, nepravdi i zločinu'},
-  {cat:'kob',
-   text:'Kob je najkraće pjevanje s 34 stiha — ali ideološki najteže.',
-   meta:'— Strukturna paradoks · Kratkoća pojačava težinu filozofske poante'},
-  {cat:'kob',
-   text:'Pustinjak na Lovćenu refleksira o prolaznosti sile — glavna poruka spjeva.',
-   meta:'— Interpretacija Kobi · Pustinjak kao Mažuranićev autorski glas · Lovćen = crnogorska sveta planina'},
+  {cat:'kob',napamet:false,
+   text:"Prepričano. U polju nadomak Lovćena pustinjačka izba čuva prikaz age u odjeći i s oružjem.",
+   meta:"Ivan Mažuranić, Smrt Smail-age Čengića · V. Kob · Završna scena"},
+  {cat:'kob',napamet:false,
+   text:"Prepričano. Kob u 34 stiha prelazi s ratnog prizora na mirnu sliku agina lika.",
+   meta:"Ivan Mažuranić, Smrt Smail-age Čengića · V. Kob · Najkraće pjevanje"},
+  {cat:'kob',napamet:false,
+   text:"Prepričano. Pripovjedni glas obraća se pobratimu. Agin lik na udarac nogom sklapa ruke i prigiba glavu.",
+   meta:"Ivan Mažuranić, Smrt Smail-age Čengića · V. Kob · Slika prolaznosti moći"},
 
   // === LIKOVI — sintetske karakterizacije (6) ===
-  {cat:'likovi',
-   text:'Smail-aga, Novica, Durak, Hasan, Mujo, Mer, Jašar, Bank, Saruk, svećenik — glavni likovi spjeva.',
-   meta:'— Popis likova · Novica je jedini individualizirani protagonist'},
-  {cat:'likovi',
-   text:'Smail-aga je središnji lik spjeva, pojavljuje se u samo dva pjevanja (Agovanje, Harač).',
-   meta:'— Ključna tehnika — aktivna apsentnost · Njegova prisutnost se osjeća cijelo vrijeme'},
-  {cat:'likovi',
-   text:'Novica: od krvnika Crne Gore do krsnog osvetnika — potpuna moralna transformacija.',
-   meta:'— Glavna psihološka linija djela · Individualna priča kroz kolektivnu epopeju'},
-  {cat:'likovi',
-   text:'Durak je bio dugogodišnji Agin savjetnik, pa mu je i sada savjetovao da prestane s ubojstvima Crnogoraca.',
-   meta:'— Uloga Duraka · Glas umjerenosti koji tiranin ne podnosi · U stvarnosti se zvao Milutin'},
-  {cat:'likovi',
-   text:'Crnogorci kao kolektiv simboliziraju sve narode koji se bore protiv tiranije.',
-   meta:'— Alegorijska dimenzija · Kolektivni romantičarski junak'},
-  {cat:'likovi',
-   text:'Svećenik u Četi predstavlja moralnu autoritetnu figuru — blagoslov i duhovnu pripremu pravedne bitke.',
-   meta:'— Uloga svećenika · Religiozno opravdanje osvete u preporodnom kontekstu'},
+  {cat:'likovi',napamet:false,
+   text:"Prepričano. Smail-aga, Novica, Durak, svećenik i Mirko nose glavne prizore. Hasan, Bauk i Safer među imenovanim su aginim ljudima.",
+   meta:"Ivan Mažuranić, Smrt Smail-age Čengića · Likovi spjeva"},
+  {cat:'likovi',napamet:false,
+   text:"Prepričano. Mirko u Četi predvodi Crnogorce, a u Haraču puca blizu age.",
+   meta:"Ivan Mažuranić, Smrt Smail-age Čengića · Mirko · III. Četa i IV. Harač"},
+  {cat:'likovi',napamet:false,
+   text:"Prepričano. Novica izlaže svoje motive na Cetinju, pristupa četi na Morači i pogiba pokraj mrtva age.",
+   meta:"Ivan Mažuranić, Smrt Smail-age Čengića · Novica · II. Noćnik, III. Četa i IV. Harač"},
+  {cat:'likovi',napamet:false,
+   text:"Prepričano. Durak upozorava da će Brđani osvetiti svoje ljude i savjetuje agi da ih pusti.",
+   meta:"Ivan Mažuranić, Smrt Smail-age Čengića · Durak · I. Agovanje"},
+  {cat:'likovi',napamet:false,
+   text:"Prepričano. Zarobljenici i četa često nastupaju kao skupine. Pripovjedač ipak imenom izdvaja predvodnika Mirka.",
+   meta:"Ivan Mažuranić, Smrt Smail-age Čengića · Oblikovanje kolektivnog lika"},
+  {cat:'likovi',napamet:false,
+   text:"Prepričano. Svećenikov govor povezuje zemlju predaka, vjeru i slobodu.",
+   meta:"Ivan Mažuranić, Smrt Smail-age Čengića · Svećenik · III. Četa"},
 
   // === JEZIK / STIH (4 citata) ===
-  {cat:'jezik',
-   text:'Smrt Smail-age Čengića je ep pisan štokavskim narječjem ijekavicom.',
-   meta:'— Jezični okvir djela · Moderna standardna hrv. štokavska osnova'},
-  {cat:'jezik',
-   text:'Mažuranić često rabi arhaične izraze (tudijer, jerbo...) te turcizme (kidisati, delija, kapija, toke, fišek, kulaš, sofra, jatagan).',
-   meta:'— Jezični slojevi · Turcizmi za autentičnost, arhaizmi za epski ton'},
-  {cat:'jezik',
-   text:'Izvorni Mažuranićev tekst pisan je prema tadašnjem pravopisu. Dosljedno je pisao glasovnu skupinu „er" umjesto vokalnoga r (kerv, kerst, serce).',
-   meta:'— Predgajevska grafija · Mažuranić piše u preporodnoj tranziciji između starih i novih pravopisnih rješenja'},
-  {cat:'jezik',
-   text:'Djelo je napisano štokavskim osmercem i desetercem, što je bilo uobičajeno za tadašnje epove.',
-   meta:'— Metrički okvir · Osmerac (4+4) = lirski/refleksivni, Deseterac (4+6) = narativni/svečani'},
+  {cat:'jezik',napamet:false,
+   text:"Prepričano. Štokavska jezična osnova povezuje se s oblicima narodne epike i usmene predaje.",
+   meta:"Ivan Mažuranić, Smrt Smail-age Čengića · Jezik i stil"},
+  {cat:'jezik',napamet:false,
+   text:"Prepričano. U djelu su potvrđene riječi kavaz, delija, kapija i fišek.",
+   meta:"Ivan Mažuranić, Smrt Smail-age Čengića · Primjeri turcizama iz teksta"},
+  {cat:'jezik',napamet:false,
+   text:"Prepričano. U prvotisku se slogotvorno r bilježi starijom grafijom, primjerice kerstu, što se u moderniziranom tekstu piše krstu.",
+   meta:"Ivan Mažuranić, Smrt Smail-age Čengića · Usporedba grafije prvotiska i moderniziranog teksta"},
+  {cat:'jezik',napamet:false,
+   text:"Prepričano. U 1134 stiha izmjenjuju se osmerci i deseterci. Funkcija stiha ovisi o prizoru, ritmu i glasu.",
+   meta:"Ivan Mažuranić, Smrt Smail-age Čengića · Metar spjeva"},
 ];
 
 let cit2Active = 'all';
 
 function renderCit2() {
-  const el = document.getElementById('cit-grid2');
-  if (!el) return;
-  const show = cit2Active === 'all' ? CIT_DATA2 : CIT_DATA2.filter(c => c.cat === cit2Active);
-  el.innerHTML = show.map((c,i) => buildCitHTML(c,i)).join('');
+  const grid = document.getElementById('cit-grid2');
+  if (!grid) return;
+  let stars = [];
+  try {
+    const saved = JSON.parse(localStorage.getItem('mt.hrv.h14.cit_stars') || '[]');
+    if (Array.isArray(saved)) stars = saved;
+  } catch {}
+  const entries = CIT_DATA2.map((entry, index) => ({entry, index})).filter(({entry, index}) =>
+    cit2Active === 'all' || (cit2Active === 'stars' ? stars.includes(index) : entry.cat === cit2Active)
+  );
+  if (!entries.length) {
+    grid.textContent = 'Još nemaš spremljenih zapisa.';
+    return;
+  }
+  grid.innerHTML = entries.map(({entry, index}) => buildCitHTML(entry, index)).join('');
+  grid.querySelectorAll('.featured-quote').forEach((card, position) => {
+    const {entry, index} = entries[position];
+    if (!entry.napamet) card.querySelector('.fq-mark').textContent = '≈';
+    const copy = card.querySelector('.fq-copy');
+    copy.setAttribute('aria-label', 'Kopiraj zapis s izvorom');
+    const star = document.createElement('button');
+    star.type = 'button';
+    star.className = 'fq-copy';
+    const active = stars.includes(index);
+    star.textContent = active ? '★' : '☆';
+    star.setAttribute('aria-label', active ? 'Ukloni iz spremljenih' : 'Spremi zapis');
+    star.setAttribute('aria-pressed', String(active));
+    star.addEventListener('click', () => {
+      const updated = active ? stars.filter(value => value !== index) : [...stars, index];
+      try { localStorage.setItem('mt.hrv.h14.cit_stars', JSON.stringify(updated)); } catch {}
+      renderCit2();
+    });
+    copy.before(star);
+  });
+  const query = document.getElementById('cit-search')?.value;
+  if (query && typeof citSearch === 'function') citSearch(query);
 }
 
 function citFilter2(cat, btn) {
-  document.querySelectorAll('#cit-filter-row .cit-fbt').forEach(b => b.classList.remove('on'));
+  document.querySelectorAll('#cit-filter-row .cit-fbt').forEach(button => button.classList.remove('on'));
   btn.classList.add('on');
   cit2Active = cat;
-  // Handle 'stars' filter — show only starred items
-  if(cat === 'stars'){
-    try{
-      const stars = JSON.parse(localStorage.getItem('mt.hrv.h14.cit_stars')||'[]');
-      const el = document.getElementById('cit-grid2');
-      if(!el) return;
-      const show = CIT_DATA2.filter((c,i)=>stars.includes(i));
-      if(show.length===0){
-        el.innerHTML = '<div class="box-int" style="margin-top:12px"><div class="box-int-txt">Još nemaš označenih citata. Klikni ⭐ na citatu da ga dodaš u favorite.</div></div>';
-        return;
-      }
-      el.innerHTML = show.map((c,i)=>buildCitHTML(c,i)).join('');
-      return;
-    }catch(e){}
-  }
+
   renderCit2();
 }
 
@@ -5166,7 +5067,7 @@ function buildCitHTML(c, i){
         <div class="fq-text">\${c.text}</div>
         <div class="fq-meta">\${c.meta}</div>
       </div>
-      <button type="button" class="fq-copy" onclick="fqCopy(this,'\${safe(c.text)} — \${safe(c.meta.replace(/<[^>]+>/g,''))}')">⎘</button>
+      <button type="button" class="fq-copy" aria-label="Kopiraj zapis" onclick="fqCopy(this,'\${safe(c.text)} — \${safe(c.meta.replace(/<[^>]+>/g,''))}')">⎘</button>
     </div>\`;
 }
 
@@ -5187,7 +5088,7 @@ const POJM_DATA2 = [
   {kat:'stih',term:'Osmerac (4+4)',def:'Stih od <strong>8 slogova</strong> s cezurom iza 4. sloga. U Smail-agi koristi se za <em>lirske i refleksivne dionice</em>. Narodno-epska tradicija.'},
   {kat:'stih',term:'Deseterac (4+6)',def:'Stih od <strong>10 slogova</strong> s cezurom iza 4. sloga. U Smail-agi za <em>narativne i svečane dijelove</em>. Junački stih hrv. i srpske narodne epike.'},
   {kat:'stih',term:'Štokavski deseterac',def:'Stil deseterca vezan uz štokavsko narječje i narodnu pjesmu. Mažuranić ga koristi kao <strong>znak nacionalne pripadnosti</strong> djela.'},
-  {kat:'stih',term:'Cezura',def:'Obvezatna pauza unutar stiha. U osmercu iza 4. sloga (4+4), u desetercu iza 4. sloga (4+6). <em>„Boj se onoga / tko je viko"</em> — cezura nakon „onoga".'},
+  {kat:'stih',term:'Cezura',def:"Ritmička granica unutar stiha. U epskom desetercu dijeli stih na 4 + 6 slogova, primjerice <em>Je li hajduk / il uhoda turska</em>."},
   {kat:'stih',term:'Rima',def:'U Smail-agi <strong>rijetka i neregularna</strong> — povremeno se pojavljuje, ne kao pravilo. Često parna AABB. Glavna zvukovna snaga djela u ritmu, ne rimi.'},
   {kat:'stih',term:'Strofa',def:'U djelu nema strogih strofa — stihovi teku u narativnim blokovima. <em>Kob</em> je najsažetije pjevanje s 34 stiha kao cjelinom.'},
   {kat:'stih',term:'Ritam',def:'Dinamička izmjena osmerca (ubrzani) i deseterca (svečani). Ritam prati emocionalnu temperaturu scene. <em>Harač</em> ima najdramatičniji ritam.'},
@@ -5198,38 +5099,38 @@ const POJM_DATA2 = [
   {kat:'spjev',term:'Spjev',def:'<strong>Kraće narativno djelo u stihu</strong>, objedinjuje epsku, dramsku i lirsku komponentu. Kraće od epa, ali zreliji po motivu i formi. Smail-aga = 1134 stiha.'},
   {kat:'spjev',term:'Ep',def:'<strong>Dugo narativno djelo u stihu</strong> (tisuće stihova). Primjeri: Ilijada, Osman, Judita. Smail-aga <em>nije ep</em> — kraća i s jačim lirsko-dramskim komponentama.'},
   {kat:'spjev',term:'Pjevanje',def:'<strong>Veća kompozicijska cjelina</strong> u epu/spjevu. Smail-aga ima <strong>5 pjevanja</strong> (Agovanje, Noćnik, Četa, Harač, Kob). Svako ima vlastitu dramsku funkciju.'},
-  {kat:'spjev',term:'Agovanje',def:'<strong>I. pjevanje</strong> (~180 stihova). Smail-aga u Stolcu muči Crnogorce, ubija Duraka. <em>Ekspozicija</em> — uvedeni svi likovi.'},
-  {kat:'spjev',term:'Noćnik',def:'<strong>II. pjevanje</strong> (~160 stihova). Novičino noćno putovanje iz Stolca na Cetinje. <em>Prelazak</em> — od krvnika do osvetnika.'},
-  {kat:'spjev',term:'Četa',def:'<strong>III. pjevanje</strong> (~145 stihova). Crnogorska četa na Cetinju se duhovno priprema. <em>Svećenikov govor = ideološki centar djela.</em>'},
-  {kat:'spjev',term:'Harač',def:'<strong>IV. pjevanje</strong> — najduže (623 stiha). Aga na Gackom polju prikuplja porez; stiže oluja; bitka; <em>agina smrt</em>. Kulminacija.'},
-  {kat:'spjev',term:'Kob',def:'<strong>V. pjevanje</strong> — najkraće (34 stiha). Pustinjak na Lovćenu. <em>Filozofski epilog</em> — refleksija o prolaznosti sile.'},
+  {kat:'spjev',term:'Agovanje',def:"I. pjevanje. Aga u Stolcu daje pogubiti zarobljene Brđane i objesiti Duraka."},
+  {kat:'spjev',term:'Noćnik',def:"II. pjevanje. Novica noću putuje do Cetinja i prolazi kroz dvorsku kapiju nakon razgovora sa stražarima."},
+  {kat:'spjev',term:'Četa',def:"III. pjevanje. Četa s Mirkom polazi s Cetinja. Svećenik na Morači govori četi, krsti Novicu i pričešćuje borce."},
+  {kat:'spjev',term:'Harač',def:"IV. i najdulje pjevanje (623 stiha). Aga skuplja harač na Gackom polju. Bauk pjeva o Rizvan-agi prije napada. U boju pogibaju aga i Novica."},
+  {kat:'spjev',term:'Kob',def:"V. i najkraće pjevanje (34 stiha). U izbi kraj Lovćena prikazan je agin lik koji se klanja pred križem."},
   {kat:'spjev',term:'Romantičarski spjev',def:'<strong>Žanrovski tip</strong> — 19. st., srednja duljina, naglasak na <em>emociji, nacionalnoj temi, moralnom patosu</em>. Smail-aga je prototipski primjer.'},
-  {kat:'spjev',term:'Kompozicijski okvir',def:'Djelo otvara Agovanje (moć tiranije), zatvara Kob (pad tiranije). <strong>Simetrična struktura</strong> — tiranija podiže i pada.'},
+  {kat:'spjev',term:'Kompozicijski okvir',def:'Djelo otvara Agovanje (moć tiranije), zatvara Kob (pad tiranije). Završna slika klanjanja suprotstavlja se početnom pokazivanju moći.'},
 
   // === STILSKA SREDSTVA (12 pojmova) ===
-  {kat:'stil',term:'Slavenska antiteza',def:'<strong>Narodno-epska tehnika:</strong> pitanje → negacija → odgovor. <em>„Je li hajduk, il\\u2019 uhoda turska? Nit je hajduk, nit uhoda turska, već Novica..."</em> (II. Noćnik).'},
-  {kat:'stil',term:'Epitet',def:'Pridjev koji opisuje karakter. U Smail-agi: <em>„mrki vuk"</em> (aga), <em>„krvnik Crne Gore"</em> (Novica), <em>„sviloruna krda"</em>, <em>„oholi silnik"</em>.'},
-  {kat:'stil',term:'Metafora',def:'Preneseno značenje. <em>„S planinskoga gladna miša"</em> — Novica kao glad za osvetom. <em>„Vranom vranu plijen"</em> — agina smrt.'},
+  {kat:'stil',term:'Slavenska antiteza',def:"Pitanje, negacija i odgovor. U Noćniku pripovjedač pita je li putnik hajduk ili uhoda, odbacuje obje mogućnosti i imenuje Novicu."},
+  {kat:'stil',term:'Epitet',def:"Pridjev kojim se ističe obilježje, primjerice <em>sviloruna krda</em> ili <em>stada vitoroga</em> u Noćniku."},
+  {kat:'stil',term:'Metafora',def:"Preneseno značenje. Silnik i protivnik u spjevu katkad se opisuju slikama životinja. Izričito povezivanje riječju <em>ko</em> primjer je poredbe."},
   {kat:'stil',term:'Antiteza / kontrast',def:'Suprotstavljanje. <strong>Smail-aga</strong> (tiranija) ↔ <strong>Crnogorci</strong> (sloboda). <strong>Novica prije</strong> ↔ <strong>Novica poslije</strong> pokrštenja.'},
-  {kat:'stil',term:'Hiperbola',def:'Namjerno pretjerivanje. Opis aginog bijesa u Agovanju; opis oluje u Haraču; opis Crnogorske hrabrosti u III. Četi.'},
-  {kat:'stil',term:'Personifikacija',def:'Apstraktni pojam/priroda kao aktivni subjekt. <strong>Oluja u IV. Haraču</strong> — priroda kao moralni sudac. <strong>Noć</strong> kao pomoć Novici.'},
-  {kat:'stil',term:'Apostrofa',def:'Oslovljavanje odsutne osobe. <strong>Svećenikova obraćanja vojnicima</strong> u III. Četi — retorička napetost monologa.'},
-  {kat:'stil',term:'Kletva / blagoslov',def:'Direktno proklinjanje/blagoslov. <em>„Boj se onoga tko je viko bez golema mrijet jada!"</em> — Durakova kletva/opomena.'},
+  {kat:'stil',term:'Hiperbola',def:'Namjerno pretjerivanje radi naglašavanja osobine, osjećaja ili razmjera događaja.'},
+  {kat:'stil',term:'Personifikacija',def:"Pridavanje ljudskih obilježja neživomu ili apstraktnomu. U Haraču smrt dobiva oči i glas te zahvaća borce obiju strana."},
+  {kat:'stil',term:'Apostrofa',def:"Izravno obraćanje. Pripovjedni glas u Kobi obraća se pobratimu."},
+  {kat:'stil',term:'Kletva / blagoslov',def:"Različiti oblici zaziva. U Četi svećenik zaziva Božju pomoć u krštenju i duhovnoj pripremi boraca."},
   {kat:'stil',term:'Nabrajanje',def:'Niz srodnih pojmova. Nabrajanje mučenja u I. Agovanju (kolac, vješanje, odrubljivanje) — pojačanje užasa tiranije.'},
-  {kat:'stil',term:'Biblijska aluzija',def:'Aluzija na Bibliju/kršćanstvo. <em>„Sve je grijeh, sve su djela prika; Bez kajanja nema oprosnika"</em> (III. Četa) — svećenikov jezik.'},
-  {kat:'stil',term:'Retoričko pitanje',def:'Pitanje bez stvarnog odgovora, za emfazu. <em>„Je li hajduk, il\\u2019 uhoda turska...?"</em> — početak slavenske antiteze.'},
-  {kat:'stil',term:'Ironija',def:'Kaže se jedno, misli drugo. <em>„Dobar junak — da je čovjek taki"</em> — narator o agi: junak po obliku, nečovjek po biti.'},
+  {kat:'stil',term:'Biblijska aluzija',def:"Upućivanje na biblijski tekst, lik ili motiv. U Četi je kršćanski registar izražen riječima o Ocu, Sinu i Duhu te euharistijskom slikom."},
+  {kat:'stil',term:'Retoričko pitanje',def:"Pitanje kojemu cilj može biti poticanje na razmišljanje. Pitanje o hajduku ili uhodi u Noćniku sastavnica je slavenske antiteze, koja daje odgovor."},
+  {kat:'stil',term:'Ironija',def:"Razlika između izrečene ocjene i njezina smisla u prizoru. U Haraču: <em>Dobar junak, da je čovjek taki!</em>"},
 
   // === LIKOVI / RADNJA (11 pojmova) ===
   {kat:'likovi',term:'Smail-aga Čengić',def:'<strong>Središnji antagonist</strong>. Bosansko-hercegovački <em>muselim</em> (turski guverner). Demonski lik — ohol, krvnik, tašt. Pojavljuje se samo u Agovanju i Haraču, ali dominira djelom.'},
-  {kat:'likovi',term:'Novica',def:'<strong>Glavni protagonist.</strong> Durakov sin, agin <em>kavaz</em> (stražar). Prelazi od krvnika Crne Gore do krsnog osvetnika. <em>Jedini individualizirani lik u djelu.</em>'},
-  {kat:'likovi',term:'Durak',def:'<strong>Stariji Turčin</strong>, agin savjetnik, Novicin otac. U stvarnosti se zvao <em>Milutin</em> (Mažuranić ga turči radi pjesničke slobode). Ubije ga aga jer ga savjetovao.'},
-  {kat:'likovi',term:'Crnogorci (kolektiv)',def:'<strong>Kolektivni junak.</strong> Brđani, junaci koji pate pod tiranijom. Hrabri, šute pred mukama, junački umiru. <em>Nisu individualizirani</em> — simbol slobodarskog naroda.'},
-  {kat:'likovi',term:'Svećenik',def:'Crnogorski pravoslavni svećenik. <strong>Glas moralnog autoriteta.</strong> Domoljubni govor u III. Četi — poziv na borbu u ime Boga i slobode.'},
-  {kat:'likovi',term:'Pustinjak',def:'Refleksivni lik u <strong>V. Kobi</strong>. Na <em>Lovćenu</em>. Mažuranićev autorski glas — filozofska refleksija o prolaznosti sile i konačnoj pravdi.'},
-  {kat:'likovi',term:'Mirko',def:'Mladi Crnogorac ubijen na početku aginih mučenja. <em>Prvi simbol nevinih žrtava</em>. Ime čitatelju ostaje — emocionalna motivacija za osvetu.'},
-  {kat:'likovi',term:'Bauk',def:'Jedan od aginih slugu. <strong>Pjeva rugalicu</strong> mrtvom agi. Preživljava bitku — ironični svjedok kraja tiranije.'},
-  {kat:'likovi',term:'Omer, Jašar, Mujo, Safer',def:'Individualizirani Turci iz aginog logora. <em>„Loše sluge lošeg gospodara"</em> — spremni ga napustiti. Safer je ulizica i nasilnik.'},
+  {kat:'likovi',term:'Novica',def:"Durakov sin i agin kavaz. U Noćniku stiže na Cetinje; u Četi se krsti na Morači; u Haraču ga Hasan ubija kada prilazi mrtvomu agi."},
+  {kat:'likovi',term:'Durak',def:"Novicin otac. Savjetuje agi da oslobodi Brđane zbog moguće osvete. Aga ga daje objesiti."},
+  {kat:'likovi',term:'Crnogorci (kolektiv)',def:"Četa je u većem dijelu prikazana kao skupni lik. Mirko je imenovan kao njezin predvodnik."},
+  {kat:'likovi',term:'Svećenik',def:"Na Morači govori četi o zemlji predaka, vjeri i slobodi. Krsti Novicu, četi oprašta grijehe i pričešćuje borce."},
+  {kat:'likovi',term:'Pustinjak',def:"Njegova izba u polju nadomak Lovćena mjesto je završnoga prizora. Pitanja u Kobi pripadaju pripovjednom glasu koji se obraća pobratimu."},
+  {kat:'likovi',term:'Mirko',def:"Predvodnik čete. U Haraču puca blizu Smail-age, a pripovjedač ostavlja otvorenim tko je agu oborio."},
+  {kat:'likovi',term:'Bauk',def:"Agin vojvoda i guslar. Pjeva Smail-agi o Rizvan-agi prije napada. Izvlači se iz bitke u mraku."},
+  {kat:'likovi',term:'Omer, Jašar, Mujo, Safer',def:"Agini ljudi u Haraču. Safer zlostavlja raju i pogiba kad počne napad. Omer, Jašar i Mujo također su među poginulima."},
   {kat:'likovi',term:'Kavaz',def:'Turski naziv za <strong>agina stražara/čuvara</strong>. Novica je bio kavaz prije pokrštenja. Označava odanost tiraninu.'},
   {kat:'likovi',term:'Muselim',def:'Turski naziv za <strong>lokalnog guvernera</strong> (vladara) u provinciji. Smail-aga je bio muselim Hercegovine. Povijesna funkcija pod turskom vlašću.'},
 
@@ -5241,15 +5142,15 @@ const POJM_DATA2 = [
   {kat:'preporod',term:'Gajica',def:'<strong>Moderna hrv. latinica</strong> koju je Gaj standardizirao (1830.). Dijakritike: č, ć, š, ž, đ. Temelj današnjeg hrv. pravopisa.'},
   {kat:'preporod',term:'Štokavština',def:'<strong>Narječje koje preporod prihvaća</strong> kao hrv. književni jezik. Najrasprostranjenije među Južnim Slavenima. Baza Gundulićevog i Mažuranićevog jezika.'},
   {kat:'preporod',term:'Budnica',def:'<strong>Programska pjesma preporoda</strong> s domoljubnom tematikom. Mažuranić piše budnice (<em>Vjekovi Ilirije</em>, <em>Horvatskoj</em>) u <em>Danici</em>.'},
-  {kat:'preporod',term:'Iskra',def:'<strong>Almanah</strong> u kojem je 1846. objavljena <em>Smrt Smail-age Čengića</em>. Izlazio u Zadru, urednik <em>Dimitrije Demeter</em>. Važna publikacija preporoda.'},
+  {kat:'preporod',term:'Iskra',def:"Zagrebački almanah Dimitrija Demetra u kojemu je djelo prvi put objavljeno 1846. pod naslovom Smert Čengić-age."},
 
   // === ROMANTIZAM (9 pojmova) ===
   {kat:'romantizam',term:'Romantizam',def:'<strong>Europski književni pokret</strong> kraj 18. – sredina 19. st. Obilježja: <em>emocija, nacionalna tema, priroda, pojedinac, patos</em>. Smail-aga je hrv. romantizam.'},
   {kat:'romantizam',term:'Hrvatski romantizam',def:'Razvija se u okviru <strong>preporoda</strong> (1835.–1848.). Spaja nacionalnu tematiku s romantičarskom poetikom. Glavni predstavnik: <strong>Ivan Mažuranić</strong>.'},
   {kat:'romantizam',term:'Nacionalna tematika',def:'Borba za slobodu naroda, povijesni motivi, domoljublje. <strong>Ključna za romantizam</strong> — naročito u Slavenskim zemljama pod okupacijom.'},
   {kat:'romantizam',term:'Romantičarski junak',def:'<strong>Individualizirani lik s unutarnjom borbom</strong> (Novica) ili <em>idealizirani kolektivni junak</em> (Crnogorci). Oštro polariziran s antagonistom.'},
-  {kat:'romantizam',term:'Priroda kao sudionik',def:'<strong>Priroda moralno aktivna</strong> — podržava pravedne, kažnjava zle. Oluja u IV. Haraču svrstava se protiv Smail-age. Tipični romantičarski motiv.'},
-  {kat:'romantizam',term:'Moralni patos',def:'<strong>Snažne emocije u službi moralne poruke.</strong> Svećenikov govor, pustinjakov monolog, Durakova opomena. Pojačavaju ideološki učinak.'},
+  {kat:'romantizam',term:'Priroda kao sudionik',def:'Prirodne pojave sudjeluju u oblikovanju prizora. U Haraču mrak zaklanja borce, a tuča pada po završetku pucnjave.'},
+  {kat:'romantizam',term:'Moralni patos',def:"Snažno izražavanje vrijednosnog stava. Primjer je svećenikov govor o vezi zemlje predaka, vjere i slobode u Četi."},
   {kat:'romantizam',term:'Polarizacija likova',def:'<strong>Oštra crno-bijela podjela</strong> na Dobro i Zlo. Smail-aga = Zlo (apsolutno); Crnogorci + Novica = Dobro. Nema sivih zona — tipično romantično.'},
   {kat:'romantizam',term:'Usmena poezija',def:'<strong>Narodna poezija kao inspiracija.</strong> Romantizam okreće pogled k narodu — stihovi (osmerac, deseterac), tehnike (slavenska antiteza), motivi.'},
   {kat:'romantizam',term:'Evropski romantizam',def:'Byron (Engleska), Mickiewicz (Poljska), Puškin (Rusija), Petőfi (Mađarska). Smail-aga se svrstava među ove spjevove o nacionalnoj borbi za slobodu.'},
@@ -5257,10 +5158,10 @@ const POJM_DATA2 = [
   // === JEZIK / TURCIZMI (6 pojmova) ===
   {kat:'jezik',term:'Turcizmi',def:'<strong>Riječi turskoga podrijetla</strong> u djelu: <em>aga, kavaz, muselim, harač, delija, kapija, toke, fišek, kulaš, sofra, jatagan, kidisati</em>. Autentičnost konteksta.'},
   {kat:'jezik',term:'Arhaizmi',def:'<strong>Stare, izašle riječi:</strong> <em>tudijer</em> (tu), <em>jerbo</em> (jer), <em>vaj</em> (jao), <em>prik</em> (preko), <em>cić</em> (radi). Epski, biblijski ton djela.'},
-  {kat:'jezik',term:'Harač',def:'<strong>Godišnji porez</strong> koji su ne-muslimani plaćali turskoj vlasti. IV. pjevanje Smail-age. Simbol eksploatacije i tiranije.'},
+  {kat:'jezik',term:'Harač',def:"IV. i najdulje pjevanje (623 stiha). Aga skuplja harač na Gackom polju. Bauk pjeva o Rizvan-agi prije napada. U boju pogibaju aga i Novica."},
   {kat:'jezik',term:'Aga',def:'<strong>Turski naslov</strong> — starješina, zapovjednik. Smail-aga je bio ne samo aga nego i <em>muselim</em> (guverner). Turcizam ušao u hrv. jezik.'},
   {kat:'jezik',term:'Biblijski izrazi',def:'Riječi religijskog registra u svećenikovom govoru: <em>grijeh, kajanje, oprosnik</em>. Spajaju djelo s kršćanskom moralnom tradicijom.'},
-  {kat:'jezik',term:'Er umjesto vokalnog r',def:'Mažuranićev <strong>izvorni pravopis</strong>: <em>kerv</em> (krv), <em>serce</em> (srce), <em>kerst</em> (krst). Predgajevska grafija — djelo piše u preporodnoj tranziciji.'},
+  {kat:'jezik',term:'Er umjesto vokalnog r',def:"Grafija prvotiska iz 1846. bilježi e uz slogotvorno r, primjerice kerstu. Modernizirano izdanje piše krstu."},
 ];
 
 let pojm2Active = 'all';
@@ -6287,7 +6188,7 @@ export default function H14Chapter() {
       chapterId="H14"
       bodyHtml={BODY_HTML}
       stylesCss={STYLES_CSS}
-      scriptsJs={SCRIPTS_JS}
+      scriptsJs={SCRIPTS_JS + DIJAGNOSTIKA}
     />
   );
 }

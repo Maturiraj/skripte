@@ -205,7 +205,7 @@ export function AuthorCardGoethe({context='l0'}) {
               <div>
                 <div className="ac5-work-title">Patnje mladog Werthera</div>
                 <div className="ac5-work-meta">1774. · EPISTOLARNI ROMAN · 4 TJEDNA PISANJA</div>
-                <div className="ac5-work-desc">98 pisama, ljubav, Weltschmerz, smrt. <strong>Obvezatno djelo 2027.</strong> 1. europski bestseller moderne ere — prouzročio val imitacijskih samoubojstava.</div>
+                <div className="ac5-work-desc">Epistolarni roman o ljubavi, izolaciji i smrti. <strong>Obvezatno djelo 2027.</strong> Po naslovnom je liku nazvan Wertherov učinak.</div>
               </div>
             </div>
             <div className="ac5-work">
@@ -242,7 +242,7 @@ const GOETHE_EVENTS = [
   {date:'1765.', major:false, title:'Studij prava — Leipzig',        desc:'Leipzig, „malo Pariz". Goethe ne voli pravo — pohađa predavanja iz književnosti i slikarstva. Prve ljubavi, prve pjesme.'},
   {date:'1770.', major:false, title:'Strasbourg — Herder i novi svjetovi', desc:'Upoznaje Johanna Herdera — oca Sturm und Drang pokreta. Herder mu pokazuje Shakespearea i narodnu poeziju. Goetheova intelektualna revolucija.'},
   {date:'1772.', major:true,  title:'Wetzlar — Charlotte Buff',     desc:'Pravni stažist u Wetzlaru. Zaljubi se u Charlotte Buff — zaručnicu drugog. Beznadna ljubav postaje izvor Werthera. Prijatelj Christian Jerusalem se ustreli — Goethe spaja dvije priče.'},
-  {date:'1774.', major:true,  title:'Werther — europska senzacija', desc:'Napisano za 4 tjedna u zanosu. Odmah preveden na sve europske jezike. Napoleon ga čita 7 puta. Prouzroči val imitacijskih samoubojstava — neke države zabranjuju roman. 1. globalni pop-kulturni bestseller.'},
+  {date:'1774.', major:true,  title:'Werther — europska senzacija', desc:'Napisano za 4 tjedna u zanosu. Odmah preveden na sve europske jezike. Napoleon ga čita 7 puta. Roman privlači veliku pozornost tadašnje europske publike.'},
   {date:'1775.', major:false, title:'Weimar — ministar i plemstvo',  desc:'Vojvoda Karl August poziva ga u Weimar. Goethe postaje dvorjanin, ministar, upravlja rudnicima i cestama. Weimar postaje kulturna prijestolnica Njemačke.'},
   {date:'1786.', major:false, title:'Italija — preokret prema klasici', desc:'Tajno putovanje u Italiju 1786.–88. Antička umjetnost mijenja ga zauvijek. Napušta Sturm und Drang — ulazi u Weimarsku klasiku. Harmonija, forma, mjera umjesto bunta.'},
   {date:'1808.', major:true,  title:'Faust I — djelo života',       desc:'Objavljuje Faust I nakon 30 godina rada. Napoleon mu kaže: „Vous êtes un homme!" Faust II završit će samo nekoliko tjedana prije smrti.'},
@@ -445,7 +445,7 @@ const H05_18ST = [
   {date:'1748.', major:false, title:'Montesquieu — Duh zakona',              desc:'Teorija podjele vlasti: zakonodavna, izvršna, sudska. Temelj modernih demokratskih ustava — uključujući američki (1787.) i sve kasnije.'},
   {date:'1751.', major:true,  title:'Enciklopedija — Diderot i d\'Alembert', desc:'17 svezaka, 72.000 članaka, 20 godina rada. Codex prosvjetiteljske misli. Svaki članak je napad na praznovjerje i zagovor razuma. Crkva zabranjuje — što samo povećava čitanost.'},
   {date:'1762.', major:false, title:'Rousseau — Društveni ugovor + Emil',   desc:'„Čovjek je rođen slobodan..." — temelj Revolucije. Emil — odgoj u prirodi, bez prisile. Rousseau je ujedno inspiracija za Sturm und Drang: kult prirode i osjećaja.'},
-  {date:'1774.', major:true,  title:'Werther — Goethe',                     desc:'Predromantizam u akciji: epistolarni roman koji zapali Europu. Werther efekt — val samoubojstava. Književnost prvi put ima globalni masovni kulturni utjecaj.'},
+  {date:'1774.', major:true,  title:'Werther — Goethe',                     desc:'Predromantizam u akciji: epistolarni roman koji zapali Europu. Odjek romana u europskoj kulturi ostao je poznat kao verterizam.'},
   {date:'1781.', major:false, title:'Kant — Kritika čistog uma',            desc:'Sinteza racionalizma i empirizma. Prosvjetiteljstvo dostiže filozofski vrhunac — i odmah počinje razgradnja kroz Sturm und Drang i romantizam koji Kant nije predvidio.'},
   {date:'1789.', major:true,  title:'Francuska revolucija — ideje postaju politika', desc:'Prosvjetiteljske ideje (sloboda, jednakost, bratstvo) silaze s knjižnih polica na ulice. Ancien régime pada. Romantizam nastaje kao odgovor na revolucionarni optimizam koji je izneverio.'},
 ];
@@ -480,7 +480,7 @@ const POP_WERTHER = [
   {film:'👔 Plavi frak + žuti prsluk',       title:'Moda kao protest',                   source:"Verterizam 1775.: mladići Europe oblače Wertherovu odjeću s bala. Prvo dokumentirano 'cosplay' iskustvo u povijesti — literatura kao fashion statement."},
   {film:'🎬 The Fault in Our Stars (2014.)', title:'= moderni Werther',                  source:'John Green: mladi s terminalnom bolešću koji vole beznadnom ljubavlju. Weltschmerz, smrt, autentičnost nasuprot društvenim konvencijama — Wertherovi motivi u YA formi.'},
   {film:'🎵 Charlotte Sometimes — The Cure', title:'Wertherova Charlotte u glazbi',      source:'Robert Smith (The Cure) čitao Goethea. Melankolija, neuzvraćena ljubav, depresija kao estetika — gotska glazba 1980-ih = verterizam u rock formatu.'},
-  {film:'📱 Werther efekt (psihologija)',    title:'Znanstveni termin, živi i danas',    source:'Svaki medijsko-spektakularni slučaj samoubojstva uzrokuje porast stopa. WHO i mediji imaju protokole — „Werther protokol" vs „Papageno protokol". Goetheov roman u medicinskim udžbenicima.'},
+  {film:'📱 Werther efekt (psihologija)',    title:'Znanstveni termin, živi i danas',    source:'Određeni načini medijskoga izvještavanja mogu povećati rizik oponašanja. Svjetska zdravstvena organizacija objavljuje smjernice za odgovorno izvještavanje.'},
   {film:'🇭🇷 Šenoa — „Prosjak Luka" (1879.)', title:'Wertherizam u hrvatskoj književnosti', source:'August Šenoa piše hrv. verziju Wertherova motiva: nesretna ljubav, socijalna barijera, melankolija. Most prema H17 (hrvatska moderna) — verterizam dolazi u Zagreb.'},
 ];
 
@@ -537,7 +537,7 @@ export function StatCardsWerther() {
     {ico:'✍️', val:'4 tjedna', lbl:'Pisanje',          sub:'u zanosu, 1774.'},
     {ico:'💌', val:'98 pisama', lbl:'Epistole',         sub:'prijatelju Wilhelmu'},
     {ico:'📖', val:'1. bestseller', lbl:'Europe',       sub:'preveden odmah svuda'},
-    {ico:'💀', val:'Werther efekt', lbl:'Val samoub.',  sub:'Leipzig/Kopenh. zabrana'},
+    {ico:'💀', val:'Wertherov učinak', lbl:'Mediji i oponašanje',  sub:'Rizik povezan s načinom izvještavanja'},
   ];
   return (
     <>
@@ -809,14 +809,13 @@ export function VerterizamInfografika() {
           <div className="vert5-eye">PSIHOLOŠKI POJAM · od 1974.</div>
           <div className="vert5-title">⚠️ Werther efekt</div>
           <div className="vert5-body">
-            Statistički dokumentirani val samoubojstava u Europi nakon 1774. Mladići oponašaju Werthera — čak i u načinu smrti. Neke države (Leipzig, Kopenhagen) <strong>zabranjuju roman</strong>. Goethe je užasnut.<br/><br/>
-            Moderna psihologija (dr. David Phillips, 1974.) imenuje fenomen: medijsko spektakularna prezentacija samoubojstva uzrokuje porast stopa. <strong>WHO ima protokole zaštite</strong> — „Werther protokol" vs „Papageno protokol".
+            Naziv potječe od Goetheova romana. Određeni medijski prikazi ili načini izvještavanja mogu povećati rizik oponašanja samoubojstva. <a href="https://www.who.int/publications/i/item/9789240076846" target="_blank" rel="noopener noreferrer">Smjernice Svjetske zdravstvene organizacije</a> opisuju kako odgovorno izvještavati o toj temi.
           </div>
         </div>
       </div>
       <div className="box-int" style={{marginTop:4}}>
         <div className="box-int-lbl">⚠️ Goethe NE hvali samoubojstvo — pamti ovo</div>
-        <div className="box-int-txt">Površno čitanje tretira roman kao glorifikaciju. Nije. Goethe je 1787. dodao upozorenje: <em>„I ti budi čovjek i ne slijedi njegov primjer."</em> Roman je klinički prikaz emocionalnog sloma — ne recept. Werther efekt ga je trajno užasavao.</div>
+        <div className="box-int-txt">Za interpretaciju romana promotri kako se Wertherova perspektiva u pismima razlikuje od urednikova prikaza završnih događaja.</div>
       </div>
     </>
   );

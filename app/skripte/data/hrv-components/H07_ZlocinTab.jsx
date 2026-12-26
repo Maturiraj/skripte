@@ -28,11 +28,11 @@ import {
 const REL_INFO = {
   raskolj: {
     name: 'Rodion Raskoljnikov',
-    desc: 'Protagonist. 23 godine, bivši student prava. Autor teorije nadčovjeka. Ubija Alonu i Lizavetu. Prolazi kroz paranoju, priznaje Sonji, predaje se, ide u Sibir — iskupljenje.'
+    desc: 'Protagonist. 23 godine, bivši student prava. Autor podjele na obične i neobične ljude. Ubija Alonu i Lizavetu. Prolazi kroz paranoju, priznaje Sonji, predaje se, ide u Sibir — iskupljenje.'
   },
   sonja: {
     name: 'Sonja Marmeladova',
-    desc: 'Moralna vertikala. 18 godina, prostitutka iz nužde, pravoslavna. Čita Raskoljnikovu evanđelje (uskrsnuće Lazara). Zove ga na pokoru („Pati — to je put"). Prati ga u Sibir.'
+    desc: 'Moralna vertikala. 18 godina, prostitutka iz nužde, pravoslavna. Čita Raskoljnikovu evanđelje (uskrsnuće Lazara). Poziva ga na javno priznanje i prihvaćanje patnje. Prati ga u Sibir.'
   },
   porfirije: {
     name: 'Porfirij Petrovič',
@@ -48,7 +48,7 @@ const REL_INFO = {
   },
   razumihin: {
     name: 'Dmitrij Razumihin',
-    desc: 'Raskoljnikovljev odani prijatelj, student. Ime od rus. razum. Zdrav, radišan — antiteza Raskoljnikovu. Ženi se Dunjom. Alternativa teoriji nadčovjeka.'
+    desc: 'Raskoljnikovljev odani prijatelj, student. Ime od rus. razum. Zdrav, radišan — antiteza Raskoljnikovu. Ženi se Dunjom. Alternativa podjeli na obične i neobične ljude.'
   },
   marmeladov: {
     name: 'Semjon Marmeladov',
@@ -197,7 +197,7 @@ export default function H07ZlocinTab({ onPrev, onNext }) {
       <div className="box-int">
         <div className="box-int-lbl">📖 Zašto Zločin i kazna zaslužuje deep dive</div>
         <div className="box-int-txt">
-          <strong>Zločin i kazna</strong> (1866.) je <em>obvezatno čitanje za maturu 2027.</em> Ispit će provjeriti znanje <b>likova</b>, <b>kompozicije (6 dijelova + epilog)</b>, <b>teorije nadčovjeka</b>, <b>simbolike broja 7</b>, <b>Sonjine uloge</b>, <b>kraja (iskupljenje)</b>. Ovo je <em>najvažniji tab cijelog H07</em>. Budi siguran da znaš: zašto Raskoljnikov ubija, što mu Porfirije kaže u 3 susreta, kako Sonja čita Bibliju, zašto se predaje, kako završava roman.
+          <strong>Zločin i kazna</strong> (1866.) je <em>obvezatno čitanje za maturu 2027.</em> Ispit će provjeriti znanje <b>likova</b>, <b>kompozicije (6 dijelova + epilog)</b>, <b>podjele na obične i neobične ljude</b>, <b>simbolike broja 7</b>, <b>Sonjine uloge</b>, <b>kraja (iskupljenje)</b>. Ovo je <em>najvažniji tab cijelog H07</em>. Budi siguran da znaš: zašto Raskoljnikov ubija, što mu Porfirije kaže u 3 susreta, kako Sonja čita Bibliju, zašto se predaje, kako završava roman.
         </div>
       </div>
 
@@ -228,7 +228,7 @@ export default function H07ZlocinTab({ onPrev, onNext }) {
         <div className="sc">
           <span className="sc-ico hchip go">MORALNA VERTIKALA</span>
           <div className="sc-name">Sonja Semjonovna Marmeladova</div>
-          <div className="sc-desc">18 godina. Kći pijanca Marmeladova. <em>Žuta kartica</em> — prisiljena na prostituciju da prehrani obitelj (Katerina Ivanovna + 3 polubrata). Duboko <b>pravoslavna</b>. Raskoljnikovu čita <em>Evanđelje po Ivanu — uskrsnuće Lazara</em>. Njen poziv: <em>„Pati — to je put."</em> <b>Simbol kršćanske ljubavi i iskupljenja.</b> Slijedi Raskoljnikova u Sibir. <em>Moralna vertikala romana</em> (<b>paralela s Tatjanom iz H06 Onjegina</b> — obje moralne vertikale kroz žrtvu).</div>
+          <div className="sc-desc">18 godina. Kći pijanca Marmeladova. <em>Žuta kartica</em> — prisiljena na prostituciju da prehrani obitelj (Katerina Ivanovna + 3 polubrata). Duboko <b>pravoslavna</b>. Raskoljnikovu čita <em>Evanđelje po Ivanu — uskrsnuće Lazara</em>. Nakon priznanja poziva ga da javno prizna zločin i prihvati patnju. <b>Simbol kršćanske ljubavi i iskupljenja.</b> Slijedi Raskoljnikova u Sibir. <em>Moralna vertikala romana</em> (<b>paralela s Tatjanom iz H06 Onjegina</b> — obje moralne vertikale kroz žrtvu).</div>
         </div>
 
         <div className="sc">
@@ -252,7 +252,7 @@ export default function H07ZlocinTab({ onPrev, onNext }) {
         <div className="sc">
           <span className="sc-ico hchip br">PRIJATELJ</span>
           <div className="sc-name">Dmitrij Prokofjič Razumihin</div>
-          <div className="sc-desc">Student, Raskoljnikovljev odani prijatelj. <b>Razum</b> (ruski <em>razum</em> = razum, pamet) — u imenu. Zdrav, radišan, veseo — <em>antiteza Raskoljnikovu</em>. Brine o njemu dok je bolestan. Na kraju se ženi Dunjom. Predstavlja <b>alternativu</b>: što bi Raskoljnikov mogao biti bez teorije nadčovjeka.</div>
+          <div className="sc-desc">Student, Raskoljnikovljev odani prijatelj. <b>Razum</b> (ruski <em>razum</em> = razum, pamet) — u imenu. Zdrav, radišan, veseo — <em>antiteza Raskoljnikovu</em>. Brine o njemu dok je bolestan. Na kraju se ženi Dunjom. Predstavlja <b>alternativu</b>: što bi Raskoljnikov mogao biti bez podjele na obične i neobične ljude.</div>
         </div>
 
         <div className="sc">
@@ -360,13 +360,13 @@ export default function H07ZlocinTab({ onPrev, onNext }) {
         </div>
       </div>
 
-      {/* SEC 03 — Teorija nadčovjeka */}
-      <div className="sec-hdr"><div className="sec-line"></div><div className="sec-badge">03 · Teorija nadčovjeka — Raskoljnikovljev članak</div><div className="sec-line"></div></div>
+      {/* SEC 03 — Obični i neobični ljudi */}
+      <div className="sec-hdr"><div className="sec-line"></div><div className="sec-badge">03 · Obični i neobični ljudi — Raskoljnikovljev članak</div><div className="sec-line"></div></div>
 
       <div className="box-int">
         <div className="box-int-lbl">💡 „O zločinu" — Raskoljnikovljev esej</div>
         <div className="box-int-txt">
-          Raskoljnikov je <em>pol godine prije ubojstva</em> objavio članak <b>„O zločinu"</b> u časopisu. U članku tvrdi: <em>ljudi se dijele na „obične" (većina) i „neobične" (nadčovjeci)</em>. Nadčovjeci imaju pravo <b>prekršiti zakon i moralne norme</b> ako vjeruju da time služe višem cilju. Primjeri: Napoleon, Muhamed, Newton. <em>„Napoleon je preko trupa prešao do svoje ideje — i sad ga zovemo velikim."</em> Raskoljnikov primjenjuje tu logiku na sebe: <b>„Jesam li ja vaš ili sam Napoleon?"</b>
+          Raskoljnikov je <em>prije ubojstva</em> objavio članak <b>„O zločinu"</b> u časopisu. U članku tvrdi: <em>ljudi se dijele na „obične" (većina) i „neobične"</em>. Po toj zamisli neobični mogu dopustiti svojoj savjesti da <b>prijeđe preko prepreke</b> kad je to nužno za ostvarenje njihove ideje. Kao primjere navodi Newtona i Napoleona. Porfirij ga pita bi li tu zamisao primijenio i na sebe.
         </div>
       </div>
 
@@ -374,10 +374,10 @@ export default function H07ZlocinTab({ onPrev, onNext }) {
 
       <div className="tbl">
         <div className="cr"><div className="ck br">UTILITARNI ARGUMENT</div><div className="cv"><em>„Lihvarica Alona je parazit — sisa krv siromasima. Ako je ubijem, imam njen novac → mogu nastaviti studij → mogu služiti društvu. Jedan zločin = stotinu dobrih djela."</em> Utilitarna matematika: 1 loš život &lt; 100 spašenih.</div></div>
-        <div className="cr"><div className="ck go">INTELEKTUALNI ARGUMENT</div><div className="cv"><em>„Je li zakon apsolutan? Ili je napravljen samo za obične ljude?"</em> Raskoljnikov želi <b>testirati sebe</b> — je li nadčovjek ili nije. Ubojstvo nije samo čin, nego <em>filozofski eksperiment</em>.</div></div>
-        <div className="cr"><div className="ck t">POSTNAPOLEONSKI KOMPLEKS</div><div className="cv">Raskoljnikov pri kraju priznaje Sonji: <em>„Želio sam biti Napoleon — to je sve."</em> Zločin nije bio za novac (nije ga ni iskoristio), nego <b>za samopotvrdu</b>. Kad shvati da je <em>obični ubojica</em>, a ne nadčovjek, slama se.</div></div>
-        <div className="cr"><div className="ck re">DOSTOJEVSKIJEV ODGOVOR</div><div className="cv"><b>Teorija ne funkcionira.</b> Raskoljnikov <em>psihološki ne može</em> nositi ubojstvo — savjest ga savladava. Čak i nadčovjek ima dušu koja se buni. <em>Čovjek nije samo intelekt</em> — ima osjećaje, vjeru, grižnju. Odbacivanjem moralnih normi, uništava i sebe (Svidrigajlov = self-destruct).</div></div>
-        <div className="cr"><div className="ck pa">NIETZSCHEOVA VEZA</div><div className="cv"><b>Raskoljnikovljeva teorija anticipira Nietzscheovog Übermensch-a</b> (<em>„Tako je govorio Zaratustra"</em>, 1883.). Ironija: Nietzsche je bio obožavatelj Dostojevskog („najdublji psiholog"). <em>Dostojevski kritizira nadčovjeka PRIJE nego ga Nietzsche formulira.</em></div></div>
+        <div className="cr"><div className="ck go">INTELEKTUALNI ARGUMENT</div><div className="cv"><em>„Je li zakon apsolutan? Ili je napravljen samo za obične ljude?"</em> Raskoljnikov želi <b>testirati sebe</b> — pripada li po svojem shvaćanju neobičnim ljudima. Ubojstvo nije samo čin, nego <em>filozofski eksperiment</em>.</div></div>
+        <div className="cr"><div className="ck t">POSTNAPOLEONSKI KOMPLEKS</div><div className="cv">Raskoljnikov pri kraju priznaje Sonji: <em>„Želio sam biti Napoleon — to je sve."</em> Zločin nije bio za novac (nije ga ni iskoristio), nego <b>za samopotvrdu</b>. Iskustvo zločina i krivnje dovodi u pitanje sliku koju ima o sebi.</div></div>
+        <div className="cr"><div className="ck re">DOSTOJEVSKIJEV ODGOVOR</div><div className="cv"><b>Teorija ne funkcionira.</b> Raskoljnikov <em>psihološki ne može</em> nositi ubojstvo — savjest ga savladava. <em>Čovjek nije samo intelekt</em> — ima osjećaje, vjeru, grižnju. Odbacivanjem moralnih normi, uništava i sebe (Svidrigajlov = self-destruct).</div></div>
+        <div className="cr"><div className="ck pa">NIETZSCHEOVA VEZA</div><div className="cv">Ovu podjelu možeš usporediti s Nietzscheovim kasnijim pojmom <em>Übermensch</em> iz djela <em>Tako je govorio Zaratustra</em>. Raskoljnikov u svojem članku razmatra kada pojedinac smije prijeći preko prepreke radi ideje. Nietzscheov pojam otvara pitanje prevrednovanja vrijednosti.</div></div>
       </div>
 
       {/* 3 PORFIRIJEVA SUSRETA */}

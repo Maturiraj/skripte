@@ -145,7 +145,7 @@ const GUND_TL = [
   { date: '1608.', major: false, title: 'Član Velikog vijeća - politički Gundulić', desc: 'Ulazi u dubrovačku političku aristokraciju. Gundulić nije samo pjesnik - on je aktivni branitelj slobode koju pjeva u Dubravki.' },
   { date: '1621.', major: true, title: 'Bitka kod Hoćima - slavenska pobjeda', desc: 'Poljsko-Litvanski savez pobjeđuje Turke. Sultan Osman II. ubijen u pobuni janjicara. Gundulić počinje pisati ep Osman.' },
   { date: '1622.', major: false, title: 'Suze sina razmetnoga - Venecija', desc: 'Religiozna poema o izgubljenom sinu. Barokni spoj kontrasta grijeha i milosti, prolaznosti i vjecnosti.' },
-  { date: '1628.', major: true, title: 'Dubravka - praizvedba pred Dvorom', desc: 'Napisana za vlastitu svadbu s Nikom Sorkočević. Izvedena pred Dvorom u Dubrovniku, na dan sv. Vlaha, blagdan slobode Republike.' },
+  { date: '1628.', major: true, title: 'Dubravka pred Kneževim dvorom', desc: 'Izvedba u Dubrovniku. Djelo je prvi put tiskano 1837.' },
   { date: '1638.', major: false, title: 'Gundulić umire - Osman nedovršen', desc: 'Umire u 49. godini. Osman ostaje bez XIV. i XV. pjevanja (izgubljena).' },
 ];
 
@@ -154,26 +154,26 @@ const CINJENJA13 = [
     br: 'I',
     naslov: 'Ekspozicija - Svetkovina, ljubav, opasnost',
     tag: '10 SKAZANJA',
-    stih: "\"Zudena Danice, objav' se, objavi! / Dubrava ova plemenita.\"",
-    funk: 'In medias res otvaranje (Radmijev monolog). Uvedeni svi likovi: Miljenko i Dubravka, satiri Divjak/Gorstak/Vuk, ribar iz Dalmacije.',
-    kljucno: 'Svetkovina sv. Vlaha (3.2.) = realni dubrovacki blagdan slobode. Veza fikcija - politicka stvarnost od prve scene.',
-    esej: 'I. činjenje pokazuje stilsku hijerarhiju: Radmio u dvanaestercima, Miljenko i Dubravka u osmercima, satiri u grubim dvanaestercima.'
+    stih: '„Objavi, Danice, jasni zrak objavi” (Radmio, I.1)',
+    funk: 'Radmio i skup zazivaju Danicu. Ribar hvali slobodu Dubrave. Miljenko i Dubravka te komični likovi pojavljuju se u odvojenim prizorima.',
+    kljucno: 'Radmio predstavlja izmišljenu godišnju svetkovinu slobode u mitskoj Dubravi.',
+    esej: 'Usporedi svečani zaziv i Ribarovu pohvalu slobodi s komičnim prepirkama Divjaka i Gorštaka.'
   },
   {
     br: 'II',
-    naslov: 'Zaplet - Grdanova prevara, Dubravka u opasnosti',
+    naslov: 'Zakoni Dubrave, Miljenkova pohvala i prerušavanja',
     tag: '9 SKAZANJA',
-    stih: '"Grdan je bogat, Grdan je gospodar, / a Miljenko - tko je on?"',
-    funk: 'Grdan potkupljuje suce i zadobiva pravo vjencanja s Dubravkom. Miljenko je nemocan - plemenitost bez novca gubi.',
-    kljucno: 'Sudačka korupcija: suci biraju Grdana jer ih je platio. Gundulić kritizira pokvareni sudbeni sustav.',
-    esej: 'II. činjenje je srž alegorije: ekonomska sila ugrožava aristokratski poredak. Sukob nije romantičan - on je politički.'
+    stih: '„Dubravko gizdava, na ures rajski tvoj” (Miljenko, II.5)',
+    funk: 'Pastiri govore o zakonima. Miljenko u razgovoru s Pelinkom hvali Dubravku. Divjak se preodijeva u vilu, Jeljenka u pastira.',
+    kljucno: 'O ishodu izbora i Grdanovu mitu doznaje se iz Ljubdragova govora u III.3.',
+    esej: 'Razgovor o zakonima u II.1 može se povezati s njihovim narušavanjem koje osuđuje Ljubdrag u III.3.'
   },
   {
     br: 'III',
     naslov: 'Rasplet - Čudo boga Lera, himna slobodi',
-    tag: '9 SKAZANJA + HIMNA',
+    tag: '9 SKAZANJA',
     stih: '"O lijepa, o draga, o slatka slobodo, / dar u kom sva blaga višnji nam Bog je do."',
-    funk: 'U trenutku obreda u hramu boga Lera tlo se trese, plam tamni, kip se znoji. Miljenko ulazi, Grdan bježi, slijedi himna slobodi.',
+    funk: 'Ljubdrag govori o mitu u III.3, a Glasnik u III.6 prepričava čudo i preokret u Lerovoj crkvi. III.9 završava darovima i himnom slobodi.',
     kljucno: 'Himna slobodi ima tri dimenzije: dramska, alegorijska i teološka.',
     esej: 'Deus ex machina: Bog intervenira kad bi pravda pala. Himna nije ukras - ona je ideološki manifest pastoralne alegorije.'
   },
@@ -182,15 +182,15 @@ const CINJENJA13 = [
 const ESEJ_TEZE_H13 = [
   {
     br: 'T1',
-    naslov: 'Alegorijska razina - Dubravka = Dubrovačka Republika',
+    naslov: 'Alegorijska razina — Dubrava i Dubrovačka Republika',
     tag: 'ALEGORIJA - POLITIKA',
     teza: 'Gundulićeva Dubravka (1628.) nije samo pastirska igra o ljubavi Miljenka i Dubravke - ona je pažljivo konstruirana alegorija dubrovačke slobode: Dubrava = Dubrovačka Republika, Dubravka = sloboda i vlast, Miljenko = legitimno plemstvo, Grdan = korumpirana nova ekonomska elita.',
     args: [
-      'Svaki lik ima tocno odgovarajuce alegorijsko znacenje - to nije slucajno, nego programatski.',
-      'Ribar iz Dalmacije pod Turcima/Mlecima pojačava vrijednost dubrovačke slobode: ona postoji u okruženju ropstva.',
+      'Razlikuj radnju od uobičajenog alegorijskog čitanja koje povezuje Dubravu i Dubrovačku Republiku.',
+      'Ribar opisuje podložnost svojega primorja i suprotstavlja joj slobodu Dubrave.',
       'Gundulić, sam plemić, pise manifest aristokratskog poretka - djelo je osobno i politički angažirano.'
     ],
-    scena: 'Grdanovo potkupljivanje sudaca u II. cinjenju: ekonomska moc ugrozava aristokratski poredak.'
+    scena: 'III.3: Ljubdrag objašnjava da je Dubravka pripala Grdanu zbog mita.'
   },
   {
     br: 'T2',
@@ -202,7 +202,7 @@ const ESEJ_TEZE_H13 = [
       'Melodrama: pjevne dionice i harmoničan zvuk - Gundulić spaja tekst i glazbu.',
       'Politicka drama: alegorijska dimenzija nadilazi zanr pastoralne igre - Dubravka nije samo ljubavna prica.'
     ],
-    scena: 'III. činjenje: deus ex machina + himna slobodi + komični epilog (satir Divjak) - tri žanra u jednoj cjelini.'
+    scena: 'U III.6 Glasnik pripovijeda o čudu, a u III.9 himna daje raspletu svečan i zajednički glas.'
   },
   {
     br: 'T3',
@@ -211,10 +211,10 @@ const ESEJ_TEZE_H13 = [
     teza: 'Središnja ideja Dubravke nije ljubav, nego sloboda. Završna himna - "O lijepa, o draga, o slatka slobodo" - najsažetiji je izraz dubrovackog slobodarskog ideala.',
     args: [
       'Sloboda je teološki utemeljena: "dar u kom sva blaga višnji nam Bog je do" - nije politički konstrukt, nego Božji dar.',
-      'Svaka scena suprostavlja slobodu i ropstvo: Dubrava slobodna vs. Dalmacija pod Turcima, Dubravka slobodna vs. Dubravka prodana Grdanu.',
+      'Suprotnost između slobode i podložnosti vidi se u Ribarovu govoru, a između slobode i moći zlata u Ljubdragovoj osudi mita.',
       'Himna slobodi nije lirski ukras - ona je ideološki manifest Republike.'
     ],
-    scena: 'Završna himna (III. činjenje, scena 9): zbor svih likova - kolektivni glas slobode.'
+    scena: 'III.9: Redovnik uvodi pjevanje, a Skup ponavlja refren i pjeva završnu himnu.'
   },
   {
     br: 'T4',
@@ -226,19 +226,19 @@ const ESEJ_TEZE_H13 = [
       'Gundulić otvoreno zauzima stranu: vrlina + porijeklo > novac. To je konzervativni manifest maskiran pastoralom.',
       'Grdan ne može trajno dobiti Dubravku (slobodu) - božanska pravda intervenira.'
     ],
-    scena: 'II. činjenje: Grdan pred sucima - "Grdan je bogat" kao jedini argument.'
+    scena: 'III.3 i III.4: Ljubdrag opisuje podmićivanje, a Miljenko reagira na vijest o izboru Grdana.'
   },
   {
     br: 'T5',
     naslov: 'Stilska hijerarhija - barokna estetika u jeziku',
     tag: 'STIL - JEZIK',
-    teza: 'Dubravka pokazuje zrelu baroknu poetiku kroz trostruku stilsku hijerarhiju: visoki stil (osmerac), srednji (dvanaesterac) i niski (pučki dvanaesterac).',
+    teza: 'Dubravka mijenja stih i registar prema različitim funkcijama govora.',
     args: [
-      'Kroz jezik Gundulić karakterizira likove: osmerac = viši i emotivniji, dvanaesterac = narativni/didakticki, pučki dvanaesterac = humor i niska drama.',
-      'Stilska razlika prati alegorijsku: Miljenko govori elegantnim osmercima, Grdan grubim dvanaestercima.',
+      'Usporedi dvanaesterce Radmijeva zaziva s Ljubdragovim osmercima o mitu.',
+      'Divjak u II.6 započinje osmercima, a Miljenko u II.5 dvanaestercima. Grdan nema replika.',
       'Barokni ideal: variety unutar unity - raznolikost i jedinstvo istodobno.'
     ],
-    scena: 'Satiri u I. činjenju: grubi humor i pučki jezik nasuprot Miljenkovim lirskim osmercima.'
+    scena: 'Usporedi govor Miljenka u II.5 i Divjakov samogovor u II.6 prema stihu i registru.'
   },
 ];
 
@@ -269,10 +269,10 @@ export function HeroQuoteGundulic() {
 
 export function StatCardsDubravka() {
   const stats = [
-    { ico: '📅', val: '1628.', lbl: 'Praizvedba', sub: 'na Gundulićevu svadbu' },
-    { ico: '🎭', val: '3 cinjenja', lbl: 'Kompozicija', sub: '28 skazanja - 1696 st.' },
-    { ico: '🎵', val: 'Osmerac', lbl: '+ dvanaesterac', sub: 'trostruka stilska razina' },
-    { ico: '🕊️', val: 'Slobodo!', lbl: 'Himna - napamet', sub: 'obvezatan citat' },
+    { ico: '📅', val: '1628.', lbl: 'Izvedba', sub: 'pred Kneževim dvorom' },
+    { ico: '🎭', val: '3 činjenja', lbl: 'Kompozicija', sub: '28 skazanja (10 + 9 + 9)' },
+    { ico: '🎵', val: 'Osmerac', lbl: '+ dvanaesterac', sub: 'polimetrična pastorala' },
+    { ico: '🕊️', val: 'Slobodo!', lbl: 'Himna slobodi', sub: 'odabrani stihovi' },
   ];
 
   return (
@@ -318,9 +318,9 @@ export function CompareAlegorijaGundulic() {
     ['Junak', 'Miljenko - dobar pastir', 'Dubrovacko plemstvo (vlastela)'],
     ['Antagonist', 'Grdan - bogati ruzan gospodin', 'Bogati pucani - nova elita'],
     ['Suci', 'Kupljivi suci svetkovine', 'Korumpirana politička elita'],
-    ['Ribar', 'Ribar iz Dalmacije u bjegu', 'Ostali hrv. krajevi pod Turcima'],
+    ['Ribar', 'Ribar iz dalmatinskoga primorja', 'Tuđa vlast kao kontrast slobodi Dubrave'],
     ['Bog Lero', 'Bog koji čudom popravi stvar', 'Božja pravda / dubrovačka tradicija'],
-    ['Svetkovina', 'Svetkovina sv. Vlaha', 'Blagdan slobode 3.2. - politički simbol'],
+    ['Svetkovina', 'Godišnja svetkovina slobode', 'Izmišljeni običaj mitske Dubrave'],
   ];
 
   return (
@@ -477,7 +477,7 @@ export function AuthorProfileGundulic() {
         </div>
 
         <div className="h13a-author-body">
-          <p>Rođen u Dubrovniku <strong>1589.</strong> u plemićkoj obitelji (otac Frano Gundulić, majka Dživa Gradić). Obrazovao se kod jezuita. <strong>1608.</strong> postaje član Velikog vijeća. Dva puta knez Konavala (1615., 1619.). Pravnik i političar. <strong>1628.</strong> oženio se Nikom Sorkočević - za vjenčanje piše <em>Dubravku</em>. Umro 1638. u 49. godini, od upale porebrice.</p>
+          <p>Ivan Gundulić rođen je 1589. u Dubrovniku u plemićkoj obitelji. Obnašao je javne službe u Dubrovačkoj Republici. Njegova je <em>Dubravka</em> izvedena 1628. u Dubrovniku. Umro je 1638.</p>
           <p>Dobio nadimak <em>Mačica</em>. Kasnije proglašen kanonskim piscem starije hrv. književnosti. Rana djela sam je zvao <strong>porod od tmine</strong>.</p>
 
           <div className="h13a-author-works">
@@ -487,8 +487,8 @@ export function AuthorProfileGundulic() {
               <div className="h13a-author-work-ico">🎭</div>
               <div>
                 <div className="h13a-author-work-title">Dubravka</div>
-                <div className="h13a-author-work-meta">Izvedena 1628. - Pastorala - 3 činjenja - 28 skazanja - 1696 stihova</div>
-                <div className="h13a-author-work-desc">Alegorijska pastorala, napisana za Gundulićevu svadbu. Dubravka = sloboda Dubrovnika, Miljenko = plemstvo, Grdan = bogati pucani.</div>
+                <div className="h13a-author-work-meta">Izvedena 1628. · Pastorala · 3 činjenja · 28 skazanja</div>
+                <div className="h13a-author-work-desc">Alegorijska pastorala o ljubavi i slobodi. U uobičajenom čitanju Dubrava upućuje na Dubrovačku Republiku.</div>
               </div>
             </div>
 

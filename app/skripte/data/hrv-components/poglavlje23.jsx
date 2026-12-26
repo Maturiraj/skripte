@@ -275,13 +275,13 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
     <div style="display:grid;gap:8px;margin:16px 0">
       
       <details style="padding:12px 14px;background:var(--ele);border:1px solid var(--bd);border-left:3px solid var(--red);border-radius:var(--r1)">
-        <summary style="cursor:pointer;font-family:var(--display);font-weight:700;color:var(--t1);font-size:13.5px"><span style="color:var(--red);margin-right:8px">1.</span>Bašćanska ploča ≠ Vinodolski zakonik</summary>
-        <div style="margin-top:8px;font-size:12.5px;line-height:1.6;color:var(--t2)"><strong>Bašćanska ploča</strong> (oko 1100., otok Krk) — najstariji spomenik na hrvatskom, glagoljica. <strong>Vinodolski zakonik</strong> (1288.) — najstariji pravni spomenik, glagoljica. RAZLIČITI dokumenti!</div>
+        <summary style="cursor:pointer;font-family:var(--display);font-weight:700;color:var(--t1);font-size:13.5px"><span style="color:var(--red);margin-right:8px">1.</span>Bašćanska ploča i Vinodolski zakonik</summary>
+        <div style="margin-top:8px;font-size:12.5px;line-height:1.6;color:var(--t2)"><strong>Bašćanska ploča</strong> (oko 1100., otok Krk) bilježi darovanje kralja Zvonimira. <strong>Vinodolski zakonik</strong> zbornik je običajnoga prava iz 1288. Oba su spomenika pisana glagoljicom.</div>
       </details>
       
       <details style="padding:12px 14px;background:var(--ele);border:1px solid var(--bd);border-left:3px solid var(--red);border-radius:var(--r1)">
         <summary style="cursor:pointer;font-family:var(--display);font-weight:700;color:var(--t1);font-size:13.5px"><span style="color:var(--red);margin-right:8px">2.</span>Glagoljica ≠ ćirilica — različiti tvorci ⭐</summary>
-        <div style="margin-top:8px;font-size:12.5px;line-height:1.6;color:var(--t2)"><strong>Glagoljicu</strong> stvorili Ćiril i Metod (~863.). <strong>Ćirilicu</strong> nije stvorio Ćiril! Stvorili su je njegovi učenici (Klement Ohridski) krajem 9. st. nazvavši je po učitelju.</div>
+        <div style="margin-top:8px;font-size:12.5px;line-height:1.6;color:var(--t2)"><strong>Glagoljicu</strong> je prema prevladavajućem mišljenju sastavio Konstantin Filozof (sv. Ćiril) za misiju u Velikoj Moravskoj. <strong>Ćirilica</strong> je nastala prilagodbom grčkoga pisma u slavenskoj pismenosti i nosi Ćirilovo ime.</div>
       </details>
       
       <details style="padding:12px 14px;background:var(--ele);border:1px solid var(--bd);border-left:3px solid var(--red);border-radius:var(--r1)">
@@ -351,7 +351,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
       
       <details style="padding:12px 14px;background:var(--ele);border:1px solid var(--bd);border-left:3px solid var(--red);border-radius:var(--r1)">
         <summary style="cursor:pointer;font-family:var(--display);font-weight:700;color:var(--t1);font-size:13.5px"><span style="color:var(--red);margin-right:8px">16.</span>Vinodolski zakonik 1288. — pravo na hrvatskom</summary>
-        <div style="margin-top:8px;font-size:12.5px;line-height:1.6;color:var(--t2)"><strong>Vinodolski zakonik</strong> (1288.) — najstariji slavenski pravni spomenik na narodnom jeziku. Pisan glagoljicom, čakavskom hrvatskom. Sadrži zakonik vinodolske gospode.</div>
+        <div style="margin-top:8px;font-size:12.5px;line-height:1.6;color:var(--t2)"><strong>Vinodolski zakonik</strong> (1288.) zbornik je pretežno običajnoga prava vinodolskih općina. Najstariji sačuvani glagoljični prijepis potječe iz druge polovice XVI. stoljeća.</div>
       </details>
       
       <details style="padding:12px 14px;background:var(--ele);border:1px solid var(--bd);border-left:3px solid var(--red);border-radius:var(--r1)">
@@ -389,7 +389,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
         <div style="font-family:var(--mono);font-size:10px;letter-spacing:2px;color:var(--gold);margin-bottom:6px">1100. = BAŠĆA</div>
         <div style="font-family:var(--display);font-size:14px;font-weight:700;color:var(--gold);margin-bottom:8px">Bašćanska ploča</div>
         <div style="font-size:12px;color:var(--t2);line-height:1.6">
-          <strong>1100. = okruglo tisuću sto</strong>. Pamti kao "JEDAN-JEDAN-NULA-NULA". Najstariji hrvatski spomenik, otok Krk.
+          <strong>1100. = okruglo tisuću sto</strong>. Pamti kao "JEDAN-JEDAN-NULA-NULA". Glagoljični natpis s imenom kralja Zvonimira na Krku.
         </div>
       </div>
       
@@ -552,7 +552,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
             <li><strong>863.</strong> — Ćiril i Metod dolaze u Veliku Moravsku, donose <strong>glagoljicu</strong> i staroslavenski jezik</li>
             <li><strong>879.</strong> — Papa Ivan VIII. odobrava staroslavensku liturgiju (jedinstveno u zapadnoj crkvi!)</li>
             <li>Hrvati prihvaćaju glagoljicu i razvijaju <strong>hrvatsku redakciju staroslavenskog</strong> (HCSJ)</li>
-            <li><strong>~1100.</strong> — Bašćanska ploča (otok Krk) — najstariji hrvatski spomenik</li>
+            <li><strong>~1100.</strong> — Bašćanska ploča (otok Krk) — bilježi darovanje kralja Zvonimira i gradnju crkve</li>
           </ul>
           <p><strong>📝 Hrvatski crkvenoslavenski jezik (HCSJ):</strong></p>
           <ul>
@@ -576,7 +576,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
           <p><strong>📜 Razdoblje:</strong> procvat hrvatske glagoljaške književnosti, rana pravna djela.</p>
           <p><strong>🔑 Ključni spomenici:</strong></p>
           <ul>
-            <li><strong>1288. — Vinodolski zakonik</strong> — najstariji slavenski pravni spomenik na narodnom jeziku, glagoljica, čakavski</li>
+            <li><strong>1288. — Vinodolski zakonik</strong> — zapis običajnoga prava vinodolskih općina, sačuvan u glagoljičnom prijepisu iz druge polovice XVI. stoljeća</li>
             <li><strong>1483. — Misal po zakonu rimskoga dvora</strong> — prva tiskana hrvatska knjiga, glagoljica</li>
             <li><strong>Bosančica</strong> — bosanska redakcija ćirilice, koristila se u Bosni i Dubrovniku</li>
             <li>Razvija se <strong>narodni jezik</strong> u književnosti — pjesme, romani, putopisi</li>
@@ -599,7 +599,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
           <p><strong>🔑 Ključna djela:</strong></p>
           <ul>
             <li><strong>1604. — Bartol Kašić: „Institutionum linguae illyricae"</strong> — prva hrvatska gramatika</li>
-            <li><strong>1631. — Faust Vrančić: „Dictionarium..."</strong> — peterojezični rječnik</li>
+            <li><strong>1595. — Faust Vrančić: „Dictionarium..."</strong> — peterojezični rječnik</li>
             <li><strong>1740. — Pavao Ritter Vitezović: „Lexicon"</strong> — etimološki rječnik</li>
             <li><strong>1740-ih — Andrija Della Bella, Ardelio Della Bella</strong> — gramatika i rječnik</li>
             <li><strong>1801. — Joakim Stulli: „Lexicon"</strong> — najveći rječnik 18. st.</li>
@@ -725,12 +725,12 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
             <th style="padding:10px;text-align:left;color:var(--gold);font-size:10.5px">PISMO</th>
             <th style="padding:10px;text-align:left;color:var(--gold);font-size:10.5px">VRIJEME</th>
             <th style="padding:10px;text-align:left;color:var(--gold);font-size:10.5px">TVORAC</th>
-            <th style="padding:10px;text-align:left;color:var(--gold);font-size:10.5px">NAJSTARIJI HRV. SPOMENIK</th>
+            <th style="padding:10px;text-align:left;color:var(--gold);font-size:10.5px">PRIMJER HRV. SPOMENIKA</th>
           </tr>
         </thead>
         <tbody>
-          <tr style="border-bottom:1px solid var(--bd)"><td style="padding:8px 10px;color:var(--green);font-weight:700">Glagoljica</td><td style="padding:8px 10px">~863. — danas u liturgiji</td><td style="padding:8px 10px;font-style:italic">Ćiril i Metod</td><td style="padding:8px 10px;font-style:italic">Bašćanska ploča (~1100.)</td></tr>
-          <tr style="border-bottom:1px solid var(--bd)"><td style="padding:8px 10px;color:var(--blue);font-weight:700">Bosančica</td><td style="padding:8px 10px">12.–19. st.</td><td style="padding:8px 10px;font-style:italic">učenici Ćirila i Metoda</td><td style="padding:8px 10px;font-style:italic">Povaljska listina (~1185.)</td></tr>
+          <tr style="border-bottom:1px solid var(--bd)"><td style="padding:8px 10px;color:var(--green);font-weight:700">Glagoljica</td><td style="padding:8px 10px">od sredine IX. st.</td><td style="padding:8px 10px;font-style:italic">Konstantin Filozof (sv. Ćiril)</td><td style="padding:8px 10px;font-style:italic">Bašćanska ploča (~1100.)</td></tr>
+          <tr style="border-bottom:1px solid var(--bd)"><td style="padding:8px 10px;color:var(--blue);font-weight:700">Bosančica</td><td style="padding:8px 10px">12.–19. st.</td><td style="padding:8px 10px;font-style:italic">učenici Ćirila i Metoda</td><td style="padding:8px 10px;font-style:italic">Povaljska listina (prijepis iz 1250.)</td></tr>
           <tr><td style="padding:8px 10px;color:var(--bronze);font-weight:700">Latinica</td><td style="padding:8px 10px">12. st. — danas (jedino)</td><td style="padding:8px 10px;font-style:italic">Rim (klasično)</td><td style="padding:8px 10px;font-style:italic">Red i zakon sestara dominikanki (1345.)</td></tr>
         </tbody>
       </table>
@@ -809,7 +809,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
         </div>
         <div class="abc-meta">
           <div><strong>38 znakova</strong> · originalna slavenska</div>
-          <div style="color:var(--t3);font-size:11px">Tvorci: Ćiril i Metod, ~863.</div>
+          <div style="color:var(--t3);font-size:11px">Konstantin Filozof (sv. Ćiril), sredina IX. st.</div>
         </div>
       </div>
 
@@ -854,7 +854,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
         </div>
         <div class="abc-meta">
           <div><strong>43 znaka</strong> · iz grčkog uncijala</div>
-          <div style="color:var(--t3);font-size:11px">Klement Ohridski, kraj 9. st.</div>
+          <div style="color:var(--t3);font-size:11px">Rana slavenska ćirilica</div>
         </div>
       </div>
 
@@ -1734,12 +1734,12 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
           <div class="scene-badge" style="background:var(--green);color:#fff">1</div>
           <div class="scene-ttl">
             <div class="scene-name">GLAGOLJICA</div>
-            <div class="scene-sub">Najstarije slavensko pismo · Ćiril i Metod, ~863.</div>
+            <div class="scene-sub">Najstarije slavensko pismo · Konstantin Filozof</div>
           </div>
           <div class="scene-arrow">▾</div>
         </div>
         <div class="scene-body">
-          <p><strong>📜 Tvorci:</strong> braća <strong>Ćiril (Konstantin)</strong> i <strong>Metod</strong>, bizantski misionari, sredinom 9. st. — za potrebe pokrštavanja Slavena u Velikoj Moravskoj.</p>
+          <p><strong>📜 Nastanak:</strong> <strong>Konstantin Filozof (sv. Ćiril)</strong> sastavio je glagoljicu sredinom IX. stoljeća za slavenske prijevode liturgijskih tekstova. Pismo se širilo djelovanjem Ćirila i Metoda te njihovih učenika.</p>
           <p><strong>🔑 Karakteristike:</strong></p>
           <ul>
             <li><strong>Originalna slavenska abeceda</strong> — nije izvedena iz grčkog ili latinskog</li>
@@ -1773,7 +1773,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
           <div class="scene-arrow">▾</div>
         </div>
         <div class="scene-body">
-          <p><strong>📜 Tvorci:</strong> NIJE Ćiril! Stvorili su je <strong>Ćirilovi učenici</strong> (Klement Ohridski) krajem 9. st. u Bugarskoj, nazvavši pismo po učitelju Ćirilu.</p>
+          <p><strong>📜 Nastanak:</strong> Ćirilica se oblikovala prilagodbom grčkoga pisma u slavenskoj pismenosti. Ime nosi po sv. Ćirilu.</p>
           <p><strong>🔑 Karakteristike:</strong></p>
           <ul>
             <li>Bazirana na <strong>grčkom uncijalnom pismu</strong> + dodatni znakovi za slavenske glasove</li>
@@ -1783,11 +1783,11 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
           <p><strong>📚 Bosančica (hrvatska redakcija ćirilice):</strong></p>
           <ul>
             <li>Koristila se u <strong>Bosni, južnoj Hrvatskoj, Dubrovniku</strong></li>
-            <li><strong>Povaljska listina</strong> (~1185., otok Brač) — najstariji hrvatski bosaničkim pismom</li>
-            <li>Ima specifične <strong>hrvatske jezične crte</strong> — različita od srpske ćirilice</li>
+            <li><strong>Povaljska listina</strong> (1250., otok Brač) — prijepis posjedovne isprave samostana u Povljima, sastavljen hrvatskom ćirilicom. Podloga prvoga dijela jest Brečkova isprava iz 1184.</li>
+            <li>Prepoznaje se po posebnim oblicima znakova i načinima zapisivanja</li>
             <li>Koristila se do 19. st., posebno kod katoličkih franjevaca u Bosni</li>
           </ul>
-          <p><strong>⚠ NCVVO test:</strong> bosančica = HRVATSKA redakcija ćirilice, NE srpska. Razlika u jezičnim crtama i kulturnom kontekstu.</p>
+          <p>Bosančica je jedna od inačica ćirilice. Naziv se često rabi i za hrvatsku zapadnu ćirilicu.</p>
         </div>
       </div>
 
@@ -1832,7 +1832,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
     
     <div style="padding:18px;background:linear-gradient(135deg,rgba(80,200,120,.06),transparent);border:1px solid var(--bd);border-left:3px solid var(--green);border-radius:var(--r2);margin:14px 0">
       <div style="font-size:13px;line-height:1.7;color:var(--t2);font-family:var(--serif)">
-        <strong style="color:var(--green)">Bašćanska ploča</strong> (oko 1100., otok Krk, crkva sv. Lucije u Jurandvoru) najstariji je očuvani spomenik na hrvatskom jeziku. Kameni natpis, dimenzija 199×99 cm, glagoljica.
+        <strong style="color:var(--green)">Bašćanska ploča</strong> (oko 1100., otok Krk, crkva sv. Lucije u Jurandvoru) jedan je od najstarijih hrvatskih kamenih natpisa. Pisan je prijelaznim tipom glagoljice i hrvatskostaroslavenskim jezikom.
       </div>
     </div>
 
@@ -1847,18 +1847,18 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
         <tbody>
           <tr style="border-bottom:1px solid var(--bd)"><td style="padding:8px 10px;font-weight:700">Vrijeme nastanka</td><td style="padding:8px 10px">oko 1100.</td></tr>
           <tr style="border-bottom:1px solid var(--bd)"><td style="padding:8px 10px;font-weight:700">Mjesto</td><td style="padding:8px 10px">otok Krk, crkva sv. Lucije u Jurandvoru, Baška</td></tr>
-          <tr style="border-bottom:1px solid var(--bd)"><td style="padding:8px 10px;font-weight:700">Pismo</td><td style="padding:8px 10px">hrvatska (uglata) glagoljica</td></tr>
-          <tr style="border-bottom:1px solid var(--bd)"><td style="padding:8px 10px;font-weight:700">Jezik</td><td style="padding:8px 10px">hrvatski crkvenoslavenski + čakavski</td></tr>
-          <tr style="border-bottom:1px solid var(--bd)"><td style="padding:8px 10px;font-weight:700">Sadržaj</td><td style="padding:8px 10px">darovnica kralja Zvonimira sv. Luciji (zemljište Baška)</td></tr>
-          <tr style="border-bottom:1px solid var(--bd)"><td style="padding:8px 10px;font-weight:700">Dimenzije</td><td style="padding:8px 10px">199 × 99,5 × 9 cm</td></tr>
-          <tr style="border-bottom:1px solid var(--bd)"><td style="padding:8px 10px;font-weight:700">Otkriće</td><td style="padding:8px 10px">1851., otkrio I. Crnčić</td></tr>
+          <tr style="border-bottom:1px solid var(--bd)"><td style="padding:8px 10px;font-weight:700">Pismo</td><td style="padding:8px 10px">glagoljica prijelaznoga tipa između oble i uglate</td></tr>
+          <tr style="border-bottom:1px solid var(--bd)"><td style="padding:8px 10px;font-weight:700">Jezik</td><td style="padding:8px 10px">hrvatskostaroslavenski jezik</td></tr>
+          <tr style="border-bottom:1px solid var(--bd)"><td style="padding:8px 10px;font-weight:700">Sadržaj</td><td style="padding:8px 10px">zapis o Zvonimirovu darovanju zemlje crkvi sv. Lucije i o gradnji crkve</td></tr>
+          <tr style="border-bottom:1px solid var(--bd)"><td style="padding:8px 10px;font-weight:700">Dimenzije</td><td style="padding:8px 10px">199 × 99,5 cm, debljina 7,5–9 cm</td></tr>
+          <tr style="border-bottom:1px solid var(--bd)"><td style="padding:8px 10px;font-weight:700">Otkriće</td><td style="padding:8px 10px">1851., domaći svećenici upozorili su Ivana Kukuljevića Sakcinskoga na ploču</td></tr>
           <tr><td style="padding:8px 10px;font-weight:700">Trenutna lokacija</td><td style="padding:8px 10px">Hrvatska akademija znanosti i umjetnosti, Zagreb</td></tr>
         </tbody>
       </table>
     </div>
 
     <p style="margin-top:14px;font-size:13px;color:var(--t2);line-height:1.6;font-family:var(--serif)">
-      <strong>📝 Zašto je važna:</strong> Bašćanska ploča prvi je dokument u kojem se javlja <strong>ime hrvatskoga kralja na hrvatskom jeziku</strong> („Zъvъnimirъ kralъ hrъvatъskъi"). Predstavlja simbol kontinuiteta hrvatske državnosti i jezika.
+      <strong>📝 Zašto je važna:</strong> U natpisu se <strong>Zvonimir</strong> spominje kao hrvatski kralj. Natpis bilježi njegovo darovanje zemlje i gradnju crkve.
     </p>
 
     <!-- BAŠĆANSKA PLOČA · Vizualna reprezentacija (NEW) -->
@@ -1915,7 +1915,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
                 <circle cx="142" cy="2" r="3"/><circle cx="142" cy="10" r="3"/>
                 <path d="M156,2 L160,10 M156,6 L160,6"/>
               </g>
-              <!-- Row 3 (highlighted Zvonimir) -->
+              <!-- Third line in the schematic -->
               <g transform="translate(34,80)" stroke="#e9b446" stroke-width="2">
                 <circle cx="6" cy="6" r="4"/>
                 <path d="M16,2 L20,10 L24,2"/>
@@ -1942,22 +1942,20 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
               </g>
             </g>
             
-            <!-- Highlighted Zvonimir region -->
-            <rect x="48" y="76" width="180" height="14" fill="none" stroke="#e9b446" stroke-width="1" stroke-dasharray="3,2" opacity="0.7"/>
-            <text x="150" y="156" font-family="var(--mono)" font-size="9" fill="#e9b446" text-anchor="middle">↑ „Zъvъnimirъ kralъ hrъvatъskъi"</text>
+            <text x="150" y="156" font-family="var(--mono)" font-size="9" fill="#e9b446" text-anchor="middle">Spomen hrvatskoga kralja Zvonimira</text>
           </svg>
-          <div style="text-align:center;margin-top:8px;font-family:var(--mono);font-size:10px;letter-spacing:1.5px;color:var(--t3)">STILIZIRANA REKONSTRUKCIJA · 199 × 99,5 cm</div>
+          <div style="text-align:center;margin-top:8px;font-family:var(--mono);font-size:10px;letter-spacing:1.5px;color:var(--t3)">SHEMATSKI PRIKAZ · 199 × 99,5 cm</div>
         </div>
         
         <div>
           <div style="font-family:var(--display);font-size:14px;font-weight:700;color:var(--gold);margin-bottom:10px">Karakteristike kao spomenik:</div>
           <ul style="margin:0;padding-left:18px;font-size:12.5px;color:var(--t2);line-height:1.7">
-            <li><strong>Materijal:</strong> bijeli vapnenac (krčki)</li>
-            <li><strong>Dimenzije:</strong> 199 × 99,5 × 9 cm</li>
-            <li><strong>Pismo:</strong> hrvatska uglata glagoljica</li>
-            <li><strong>13 redaka</strong> teksta, ~400 znakova</li>
-            <li><strong>Klesari:</strong> opat Držiha + sin Dabar</li>
-            <li><strong>Otkriveno:</strong> 1851., I. Crnčić u crkvi sv. Lucije, Jurandvor (otok Krk)</li>
+            <li><strong>Materijal:</strong> vapnenac</li>
+            <li><strong>Dimenzije:</strong> 199 × 99,5 cm, debljina 7,5–9 cm</li>
+            <li><strong>Pismo:</strong> glagoljica prijelaznoga tipa između oble i uglate</li>
+            <li><strong>13 redaka</strong> uklesanog teksta</li>
+            <li><strong>U tekstu:</strong> opat Držiha zapisuje darovanje, a opat Dobrovit gradnju crkve</li>
+            <li><strong>Otkriveno:</strong> 1851., domaći svećenici upozorili su Ivana Kukuljevića Sakcinskoga na ploču</li>
             <li><strong>Trenutno u:</strong> HAZU, Zagreb (replika u sv. Luciji)</li>
           </ul>
           
@@ -2006,19 +2004,32 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
           </tr>
         </thead>
         <tbody>
-          <tr style="border-bottom:1px solid var(--bd)"><td style="padding:6px 9px;color:var(--green);font-weight:700">~1000.</td><td style="padding:6px 9px"><strong>Plominski natpis</strong></td><td style="padding:6px 9px">glagoljica</td><td style="padding:6px 9px;font-style:italic">jedan od najstarijih glagoljskih natpisa</td></tr>
-          <tr style="border-bottom:1px solid var(--bd)"><td style="padding:6px 9px;color:var(--green);font-weight:700">~1075.</td><td style="padding:6px 9px"><strong>Valunska ploča</strong></td><td style="padding:6px 9px">glagoljica + latinica</td><td style="padding:6px 9px;font-style:italic">otok Cres, dvojezični natpis</td></tr>
+          <tr style="border-bottom:1px solid var(--bd)"><td style="padding:6px 9px;color:var(--green);font-weight:700">XI. st.</td><td style="padding:6px 9px"><strong>Plominski natpis</strong></td><td style="padding:6px 9px">glagoljica</td><td style="padding:6px 9px;font-style:italic">jedan od najstarijih glagoljskih natpisa</td></tr>
+          <tr style="border-bottom:1px solid var(--bd)"><td style="padding:6px 9px;color:var(--green);font-weight:700">XI. st.</td><td style="padding:6px 9px"><strong>Valunska ploča</strong></td><td style="padding:6px 9px">glagoljica + latinica</td><td style="padding:6px 9px;font-style:italic">otok Cres, dvojezični natpis</td></tr>
           <tr style="border-bottom:1px solid var(--bd)" id="basc-row"><td style="padding:6px 9px;color:var(--gold);font-weight:700">~1100. ⭐</td><td style="padding:6px 9px"><strong>Bašćanska ploča</strong></td><td style="padding:6px 9px">glagoljica</td><td style="padding:6px 9px;font-style:italic">najpoznatiji hrv. jezični spomenik</td></tr>
-          <tr style="border-bottom:1px solid var(--bd)"><td style="padding:6px 9px;color:var(--blue);font-weight:700">~1185.</td><td style="padding:6px 9px"><strong>Povaljska listina</strong></td><td style="padding:6px 9px">bosančica</td><td style="padding:6px 9px;font-style:italic">otok Brač, najstariji hrv. bosaničkim</td></tr>
-          <tr style="border-bottom:1px solid var(--bd)"><td style="padding:6px 9px;color:var(--bronze);font-weight:700">1288. ⭐</td><td style="padding:6px 9px"><strong>Vinodolski zakonik</strong></td><td style="padding:6px 9px">glagoljica</td><td style="padding:6px 9px;font-style:italic">najstariji slav. pravni spomenik</td></tr>
+          <tr style="border-bottom:1px solid var(--bd)"><td style="padding:6px 9px;color:var(--blue);font-weight:700">1250.</td><td style="padding:6px 9px"><strong>Povaljska listina</strong></td><td style="padding:6px 9px">hrvatska ćirilica</td><td style="padding:6px 9px;font-style:italic">Brač, prijepis posjedovne isprave s podlogom iz 1184.</td></tr>
+          <tr style="border-bottom:1px solid var(--bd)"><td style="padding:6px 9px;color:var(--bronze);font-weight:700">1288. ⭐</td><td style="padding:6px 9px"><strong>Vinodolski zakonik</strong></td><td style="padding:6px 9px">glagoljica</td><td style="padding:6px 9px;font-style:italic">običajno pravo vinodolskih općina, najstariji sačuvani prijepis iz druge polovice XVI. st.</td></tr>
           <tr style="border-bottom:1px solid var(--bd)"><td style="padding:6px 9px;color:var(--bronze);font-weight:700">1345.</td><td style="padding:6px 9px"><strong>Red i zakon sestara dominikanki</strong></td><td style="padding:6px 9px">latinica</td><td style="padding:6px 9px;font-style:italic">jedan od prvih hrv. latinskih</td></tr>
           <tr style="border-bottom:1px solid var(--bd)"><td style="padding:6px 9px;color:var(--bronze);font-weight:700">~1375.</td><td style="padding:6px 9px"><strong>Šibenska molitva</strong></td><td style="padding:6px 9px">latinica</td><td style="padding:6px 9px;font-style:italic">najstarija hrv. latinička pjesma</td></tr>
           <tr style="border-bottom:1px solid var(--bd)"><td style="padding:6px 9px;color:var(--red);font-weight:700">1483. ⭐</td><td style="padding:6px 9px"><strong>Misal po zakonu rimskoga dvora</strong></td><td style="padding:6px 9px">glagoljica</td><td style="padding:6px 9px;font-style:italic">prva tiskana hrv. knjiga</td></tr>
+          <tr><td style="padding:6px 9px;color:#9b59b6;font-weight:700">1595.</td><td style="padding:6px 9px"><strong>Vrančićev rječnik</strong></td><td style="padding:6px 9px">latinica</td><td style="padding:6px 9px;font-style:italic">peterojezični rječnik (Faust Vrančić)</td></tr>
           <tr style="border-bottom:1px solid var(--bd)"><td style="padding:6px 9px;color:#9b59b6;font-weight:700">1604. ⭐</td><td style="padding:6px 9px"><strong>Kašićeva gramatika</strong></td><td style="padding:6px 9px">latinica (na lat.)</td><td style="padding:6px 9px;font-style:italic">prva hrvatska gramatika</td></tr>
-          <tr><td style="padding:6px 9px;color:#9b59b6;font-weight:700">1631.</td><td style="padding:6px 9px"><strong>Vrančićev rječnik</strong></td><td style="padding:6px 9px">latinica</td><td style="padding:6px 9px;font-style:italic">peterojezični rječnik (Faust Vrančić)</td></tr>
         </tbody>
       </table>
     </div>
+
+    <p style="font-size:12px;color:var(--t2);line-height:1.6">
+      <strong>Izvori</strong> · Hrvatska enciklopedija. Natuknice o
+      <a href="https://www.enciklopedija.hr/clanak/glagoljica" target="_blank" rel="noopener noreferrer">glagoljici</a>,
+      <a href="https://www.enciklopedija.hr/clanak/cirilica" target="_blank" rel="noopener noreferrer">ćirilici</a> i
+      <a href="https://www.enciklopedija.hr/clanak/bosancica" target="_blank" rel="noopener noreferrer">bosančici</a> opisuju nastanak i uporabu tih pisama. Enciklopedija donosi čitanje trećeg retka <a href="https://www.enciklopedija.hr/clanak/bascanska-ploca" target="_blank" rel="noopener noreferrer">Bašćanske ploče</a> i datira
+      <a href="https://www.enciklopedija.hr/clanak/plominski-natpis" target="_blank" rel="noopener noreferrer">Plominski natpis</a> i
+      <a href="https://www.enciklopedija.hr/clanak/valunska-ploca" target="_blank" rel="noopener noreferrer">Valunsku ploču</a> u XI. stoljeće.
+      U natuknicama o <a href="https://www.enciklopedija.hr/clanak/povaljska-listina" target="_blank" rel="noopener noreferrer">Povaljskoj listini</a> i
+      <a href="https://www.enciklopedija.hr/clanak/vinodolski-zakon" target="_blank" rel="noopener noreferrer">Vinodolskom zakoniku</a> razlikuje datume ranijih isprava od datuma sačuvanih prijepisa. Zasebnu natuknicu imaju
+      <a href="https://www.enciklopedija.hr/clanak/povaljski-prag" target="_blank" rel="noopener noreferrer">Povaljski prag</a> i
+      <a href="https://www.enciklopedija.hr/clanak/vrancic-faust" target="_blank" rel="noopener noreferrer">Vrančićev rječnik</a>.
+    </p>
 
     <!-- ─────────────── DETALJI SPOMENIKA ─────────────── -->
     <div class="sec-hdr" style="margin-top:32px"><div class="sec-line"></div><div class="sec-badge">🔍 Detalji najvažnijih spomenika · klikni karticu</div><div class="sec-line"></div></div>
@@ -2030,7 +2041,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
           <div class="scene-badge" style="background:var(--gold);color:#0F0605">⭐</div>
           <div class="scene-ttl">
             <div class="scene-name">BAŠĆANSKA PLOČA · ~1100.</div>
-            <div class="scene-sub">Najstariji spomenik na hrvatskom · NCVVO ⭐</div>
+            <div class="scene-sub">Glagoljični natpis sa spomenom kralja Zvonimira</div>
           </div>
           <div class="scene-arrow">▾</div>
         </div>
@@ -2038,14 +2049,14 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
           <p><strong>📜 Lokacija:</strong> otok Krk, crkva sv. Lucije u Jurandvoru pokraj Baške.</p>
           <p><strong>🔑 Karakteristike:</strong></p>
           <ul>
-            <li><strong>Pismo:</strong> hrvatska (uglata) glagoljica</li>
-            <li><strong>Jezik:</strong> hrvatski crkvenoslavenski + čakavski elementi</li>
-            <li><strong>Dimenzije:</strong> 199 × 99,5 × 9 cm (kameni natpis)</li>
-            <li><strong>Sadržaj:</strong> darovnica kralja Zvonimira sv. Luciji (zemljište Baška)</li>
-            <li><strong>Otkriveno:</strong> 1851., I. Crnčić</li>
+            <li><strong>Pismo:</strong> glagoljica prijelaznoga tipa između oble i uglate</li>
+            <li><strong>Jezik:</strong> hrvatskostaroslavenski jezik</li>
+            <li><strong>Dimenzije:</strong> 199 × 99,5 cm, debljina 7,5–9 cm (kameni natpis)</li>
+            <li><strong>Sadržaj:</strong> zapis o Zvonimirovu darovanju zemlje crkvi sv. Lucije i o gradnji crkve</li>
+            <li><strong>Otkriveno:</strong> 1851., domaći svećenici upozorili su Ivana Kukuljevića Sakcinskoga na ploču</li>
             <li><strong>Trenutno:</strong> HAZU, Zagreb</li>
           </ul>
-          <p><strong>📝 Zašto je važna:</strong> prvi dokument u kojem se javlja <strong>ime hrvatskoga kralja na hrvatskom jeziku</strong>. Simbol kontinuiteta hrvatske državnosti i jezika.</p>
+          <p><strong>📝 Zašto je važna:</strong> U natpisu su zabilježeni ime hrvatskoga kralja Zvonimira, darovanje zemlje i gradnja crkve.</p>
         </div>
       </div>
 
@@ -2054,21 +2065,21 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
           <div class="scene-badge" style="background:var(--bronze);color:#fff">⭐</div>
           <div class="scene-ttl">
             <div class="scene-name">VINODOLSKI ZAKONIK · 1288.</div>
-            <div class="scene-sub">Najstariji slavenski pravni spomenik</div>
+            <div class="scene-sub">Zbornik običajnoga prava vinodolskih općina</div>
           </div>
           <div class="scene-arrow">▾</div>
         </div>
         <div class="scene-body">
-          <p><strong>📜 Lokacija:</strong> Vinodol (sjeverni Hrvatsko primorje, oko Crikvenice).</p>
+          <p><strong>📜 Lokacija:</strong> Vinodol u Hrvatskom primorju.</p>
           <p><strong>🔑 Karakteristike:</strong></p>
           <ul>
             <li><strong>Pismo:</strong> hrvatska glagoljica</li>
             <li><strong>Jezik:</strong> čakavsko narječje s elementima crkvenoslavenskoga</li>
-            <li><strong>Sadržaj:</strong> 75 članaka feudalnog zakona vinodolske gospode</li>
-            <li><strong>Datum:</strong> 6. siječnja 1288. (datiran u samom dokumentu)</li>
-            <li><strong>Trenutno:</strong> Nacionalna i sveučilišna knjižnica, Zagreb</li>
+            <li><strong>Sadržaj:</strong> odredbe o kneževim ovlastima, ustroju općina, kaznama i sudskom postupku</li>
+            <li><strong>Godina zapisa prava:</strong> 1288., prema uvodu zakonika</li>
+            <li><strong>Najstariji sačuvani prijepis:</strong> druga polovica XVI. st., Nacionalna i sveučilišna knjižnica u Zagrebu</li>
           </ul>
-          <p><strong>📝 Zašto je važan:</strong> najstariji slavenski pravni spomenik na narodnom jeziku. Pokazuje da je hrvatski u 13. st. bio razvijen do razine koja omogućuje pisanje pravnih dokumenata.</p>
+          <p><strong>📝 Zašto je važan:</strong> svjedoči o uporabi hrvatskoga u srednjovjekovnoj pravnoj praksi.</p>
         </div>
       </div>
 
@@ -2150,7 +2161,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
         <div class="text-card-hdr">
           <div>
             <div class="text-card-lbl" style="background:rgba(233,180,70,.12);color:var(--gold);border-color:var(--gold)">⭐ BAŠĆANSKA PLOČA · ~1100.</div>
-            <div class="text-card-sub">Hrvatska glagoljica · hrvatski crkvenoslavenski</div>
+            <div class="text-card-sub">Glagoljica prijelaznoga tipa · hrvatskostaroslavenski</div>
           </div>
           <button class="text-audio-btn" onclick="audioPlay(this, 'bascanska')">
             <span class="audio-icon">▶</span>
@@ -2158,13 +2169,13 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
           </button>
         </div>
         <div class="text-card-original">
-          „A·ZЪ·V·IM·E·OTCA·I·SI·NA·I·SVE·TAGO·DUHA·AZ·OPAT·DRŽIHA·PISAH·SE·O·LEDINĚ·JUŽE·DA·ZЪVЪNIMIRЪ·KRALЪ·HRЪVATЪSKЪI·V·DNI·SVOJE·V·SVET·OJ·LUCIJI"
+          <strong>Kratki izvod iz 3. retka prema čitanju Branka Fučića:</strong> „DA ZЪVЪNIMIRЪ KRALЪ HRЪVATЪSKЪÏ”
         </div>
         <div class="text-card-modern">
-          <strong>Suvremeno:</strong> <em>„Ja, u ime Oca i Sina i Svetoga Duha. Ja, opat Držiha, pisah ovo o ledini koju dade Zvonimir, kralj hrvatski u svoje dane svetoj Luciji."</em>
+          <strong>Prepričano:</strong> Opat Držiha zapisuje darovanje zemlje koju je hrvatski kralj Zvonimir dao crkvi sv. Lucije.
         </div>
         <div class="text-card-hl">
-          🔑 <strong>Ključno:</strong> prvi put se javlja ime hrvatskoga kralja na hrvatskom jeziku — <em>„Zъvъnimirъ kralъ hrъvatъskъi"</em>.
+          🔑 <strong>Ključno:</strong> Uz Zvonimirovo darovanje natpis poslije bilježi i gradnju crkve.
         </div>
       </div>
 
@@ -2181,13 +2192,13 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
           </button>
         </div>
         <div class="text-card-original">
-          „V IME OTCA I SINA I DUHA SVETAGO. AMЪN. LĚTA OD ROJEN·JA HRЪSTOVA TISUĆA I DVĚSTA OSAMЪDESETЪ I OSAMЪ, MĚSECA ZENVARJA DAN·6, NA BOGOJAVLENJE GOSPODNJE..."
+          <strong>Sadržaj uvoda:</strong> Uvod datira sastanak vinodolskih općina u 1288. godinu.
         </div>
         <div class="text-card-modern">
-          <strong>Suvremeno:</strong> <em>„U ime Oca i Sina i Duha Svetoga. Amen. Godine od rođenja Hristova tisuću dvjesto osamdeset i osme, mjeseca siječnja dan 6, na Bogojavljanje Gospodnje..."</em>
+          <strong>Prepričano:</strong> Vinodolci su odabrali ljude koji poznaju njihovo pravo kako bi utvrdili i zapisali običaje.
         </div>
         <div class="text-card-hl">
-          🔑 <strong>Ključno:</strong> najstariji slavenski pravni spomenik na narodnom jeziku — 75 članaka feudalnog zakona vinodolske gospode.
+          🔑 <strong>Ključno:</strong> Godina 1288. datira zapis prava. Najstariji sačuvani rukopis nastao je u drugoj polovici XVI. stoljeća.
         </div>
       </div>
 
@@ -2204,13 +2215,13 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
           </button>
         </div>
         <div class="text-card-original">
-          „O blažena! O prislavna!<br>O presvitla zvizdo morskaja, <br>Mati božja, Marija!<br>Vladaočeva goro pridragaja..."
+          <strong>Motiv:</strong> pjesma zaziva Mariju i slavi je slikom morske zvijezde.
         </div>
         <div class="text-card-modern">
-          <strong>Suvremeno:</strong> <em>„O blažena! O preslavna! O presvijetla zvijezdo morska, Majko Božja Marijo, gospodareva gora predraga..."</em>
+          <strong>Jezično obilježje:</strong> molitva čuva ikavske oblike, primjerice <em>zvizdo</em>.
         </div>
         <div class="text-card-hl">
-          🔑 <strong>Ključno:</strong> najstarija hrvatska latinička pjesma — značajna jer pokazuje da je hrvatski jezik 14. st. dovoljno razvijen za poetsku formu.
+          🔑 <strong>Ključno:</strong> Rani hrvatski latinički zapis marijanske molitve.
         </div>
       </div>
 
@@ -2227,10 +2238,10 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
           </button>
         </div>
         <div class="text-card-original">
-          „LĚTA GOSPODЪNJA 1483, MĚSECA FEBRUARA 22 DAN, TISKANЪ B·E SЪJ MISALЪ PO ZAKONU RIMЪSKAGO DVORA..."
+          <strong>Sadržaj:</strong> Misal po zakonu rimskoga dvora sadrži tekstove za misu.
         </div>
         <div class="text-card-modern">
-          <strong>Suvremeno:</strong> <em>„Godine Gospodnje 1483., mjeseca veljače 22. dana, tiskan je ovaj misal po zakonu rimskoga dvora..."</em>
+          <strong>Podatak iz kolofona:</strong> tisak je završen 22. veljače 1483.
         </div>
         <div class="text-card-hl">
           🔑 <strong>Ključno:</strong> 22. veljače 1483. — datum prve tiskane hrvatske knjige. Samo 28 godina nakon Gutenbergove Biblije!
@@ -2421,7 +2432,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
           <div class="ref-mini">
             <div class="ref-mini-ttl">Glagoljica</div>
             <ul>
-              <li>Tvorci: Ćiril i Metod, ~863.</li>
+              <li>Konstantin Filozof (sv. Ćiril), sredina IX. st.</li>
               <li>38 znakova, originalno slav.</li>
               <li>Hrv. spomenik: Bašćanska ploča</li>
               <li>U liturgiji do 20. st.</li>
@@ -2430,10 +2441,10 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
           <div class="ref-mini">
             <div class="ref-mini-ttl">Ćirilica · bosančica</div>
             <ul>
-              <li>Tvorci: <strong>učenici</strong> Ćirila</li>
-              <li>Klement Ohridski, kraj 9. st.</li>
+              <li>Nastala prilagodbom grčkoga pisma</li>
+              <li>Rana slavenska ćirilica</li>
               <li>Bosančica = hrv. redakcija</li>
-              <li>Spomenik: Povaljska listina</li>
+              <li>Spomenik: Povaljska listina (prijepis iz 1250., predložak prvoga dijela iz 1184.)</li>
             </ul>
           </div>
           <div class="ref-mini">
@@ -2454,8 +2465,9 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
         <table class="ref-tbl">
           <thead><tr><th>Godina</th><th>Događaj</th><th>Pismo / Autor</th></tr></thead>
           <tbody>
-            <tr><td><strong>~863.</strong></td><td>Ćiril i Metod stvaraju glagoljicu</td><td>glagoljica</td></tr>
+            <tr><td><strong>~863.</strong></td><td>Ćiril i Metod donose glagoljicu u Veliku Moravsku</td><td>glagoljica</td></tr>
             <tr><td><strong>~1100.</strong></td><td>Bašćanska ploča ⭐</td><td>glagoljica · otok Krk</td></tr>
+            <tr><td><strong>1250.</strong></td><td>Sačuvani prijepis Povaljske listine</td><td>hrvatska ćirilica · Brečkova isprava iz 1184. u prvom dijelu</td></tr>
             <tr><td><strong>1288.</strong></td><td>Vinodolski zakonik ⭐</td><td>glagoljica · čakavski</td></tr>
             <tr><td><strong>1483.</strong></td><td>Misal po zakonu rim. dvora ⭐</td><td>1. tiskana hrv. knjiga</td></tr>
             <tr><td><strong>1604.</strong></td><td>Kašićeva gramatika ⭐</td><td>latinica · Bartol Kašić</td></tr>
@@ -2511,7 +2523,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
           <tbody>
             <tr><td><strong>Ćiril i Metod</strong></td><td>9. st.</td><td>glagoljica · staroslav. jezik</td></tr>
             <tr><td><strong>Bartol Kašić</strong></td><td>1604.</td><td>1. hrv. gramatika</td></tr>
-            <tr><td><strong>Faust Vrančić</strong></td><td>1595./1631.</td><td>peterojezični rječnik</td></tr>
+            <tr><td><strong>Faust Vrančić</strong></td><td>1595.</td><td>peterojezični rječnik</td></tr>
             <tr><td><strong>Joakim Stulli</strong></td><td>1801.</td><td>najveći hrv. rječnik 18. st.</td></tr>
             <tr><td><strong>Ljudevit Gaj</strong></td><td>1830-ih</td><td>narodni preporod · gajica</td></tr>
             <tr><td><strong>Veber-Tkalčević</strong></td><td>19. st.</td><td>Zagrebačka filološka škola</td></tr>
@@ -2527,8 +2539,8 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
       <div class="ref-section">
         <div class="ref-section-ttl">⚠ TOP NCVVO zamke</div>
         <div class="ref-zamke">
-          <div><strong>Bašćanska ploča ≠ Vinodolski zakonik:</strong> Bašćanska (~1100., najstariji spomenik). Vinodolski (1288., najstariji pravni spomenik). Različiti dokumenti!</div>
-          <div><strong>Glagoljicu</strong> stvorili Ćiril i Metod. <strong>Ćirilicu</strong> stvorili NJEGOVI UČENICI (Klement Ohridski, kraj 9. st.).</div>
+          <div><strong>Bašćanska ploča i Vinodolski zakonik:</strong> Bašćanska ploča oko 1100. bilježi Zvonimirovo darovanje. Vinodolski zakonik iz 1288. bilježi običajno pravo vinodolskih općina.</div>
+          <div>Glagoljica se pripisuje Konstantinu Filozofu (sv. Ćirilu). Ćirilica nosi njegovo ime i nastala je prilagodbom grčkoga pisma.</div>
           <div><strong>Bosančica = hrv. redakcija ćirilice</strong> (NIJE srpska). Specifične hrvatske jezične crte.</div>
           <div><strong>Bečki dogovor 1850.</strong>: hrv. + srp. književnici, štokavska osnova. Hrvati zadržali latinicu, Srbi ćirilicu.</div>
           <div><strong>Gaj 1830.</strong> reformirao SAMO LATINICU (uveo dijakritike). NIJE stvorio glagoljicu ni ćirilicu.</div>
@@ -5566,17 +5578,17 @@ function submitFeedback(ev){
 
 
 const KVIZ_Q = [
-  {q:'Najstariji spomenik na hrvatskom jeziku je:',o:['Vinodolski zakonik','Bašćanska ploča','Misal po zakonu rimskoga dvora','Kašićeva gramatika'],t:1,e:'Bašćanska ploča (~1100., otok Krk) — najstariji očuvani spomenik na hrvatskom, glagoljica.'},
-  {q:'Bašćanska ploča pisana je:',o:['latinicom','glagoljicom','ćirilicom','grčkim pismom'],t:1,e:'Bašćanska ploča pisana je hrvatskom (uglatom) glagoljicom.'},
-  {q:'Glagoljicu su stvorili:',o:['Ćiril i Metod (~863.)','Klement Ohridski','Kašić','Gaj'],t:0,e:'Glagoljicu su stvorili Ćiril i Metod oko 863. za potrebe pokrštavanja Slavena.'},
-  {q:'Ćirilicu je stvorio:',o:['Ćiril sam','Klement Ohridski (kraj 9. st.)','Metod','Vuk Karadžić'],t:1,e:'Ćirilicu nije stvorio Ćiril! Stvorili su je njegovi učenici (Klement Ohridski) krajem 9. st. nazvavši pismo po učitelju.'},
-  {q:'Hrvatska redakcija ćirilice naziva se:',o:['gajica','glagoljica','bosančica','grčko pismo'],t:2,e:'Bosančica je hrvatska redakcija ćirilice — koristila se u Bosni, južnoj Hrvatskoj, Dubrovniku.'},
-  {q:'Vinodolski zakonik nastao je:',o:['1100.','1288.','1483.','1604.'],t:1,e:'Vinodolski zakonik je iz 1288. — najstariji slavenski pravni spomenik na narodnom jeziku.'},
+  {q:'Koji glagoljični kameni natpis spominje kralja Zvonimira i darovanje zemlje crkvi sv. Lucije?',o:['Vinodolski zakonik','Bašćanska ploča','Misal po zakonu rimskoga dvora','Kašićeva gramatika'],t:1,e:'Bašćanska ploča (oko 1100., Krk) među najstarijim je hrvatskim kamenim natpisima. U njoj opat Držiha bilježi darovanje kralja Zvonimira.'},
+  {q:'Bašćanska ploča pisana je:',o:['latinicom','glagoljicom','ćirilicom','grčkim pismom'],t:1,e:'Bašćanska ploča pisana je glagoljicom prijelaznoga tipa između oble i uglate.'},
+  {q:'Komu se prema prevladavajućem mišljenju pripisuje sastavljanje glagoljice?',o:['Konstantinu Filozofu (sv. Ćirilu)','Klementu Ohridskom','Bartolu Kašiću','Ljudevitu Gaju'],t:0,e:'Konstantin Filozof sastavio je glagoljicu sredinom IX. stoljeća za potrebe slavenskih prijevoda liturgijskih tekstova.'},
+  {q:'Koji je naziv slavenskoga pisma izveden iz imena sv. Ćirila?',o:['glagoljica','ćirilica','latinica','gajica'],t:1,e:'Ćirilica nosi ime sv. Ćirila. Nastala je prilagodbom grčkoga pisma u slavenskoj pismenosti.'},
+  {q:'Hrvatska redakcija ćirilice naziva se:',o:['gajica','glagoljica','bosančica','grčko pismo'],t:2,e:'Bosančica je naziv za osobitu inačicu ćirilice, često i za hrvatsku zapadnu ćirilicu. Rabila se u Bosni, Dubrovniku i Dalmaciji.'},
+  {q:'Vinodolski zakonik nastao je:',o:['1100.','1288.','1483.','1604.'],t:1,e:'Vinodolski zakonik bilježi običajno pravo vinodolskih općina 1288. Najstariji sačuvani glagoljični prijepis potječe iz druge polovice XVI. stoljeća.'},
   {q:'Prva tiskana hrvatska knjiga je:',o:['Bašćanska ploča','Vinodolski zakonik','Misal po zakonu rimskoga dvora (1483.)','Kašićeva gramatika'],t:2,e:'Misal po zakonu rimskoga dvora (1483.) — prva tiskana hrvatska knjiga, samo 28 godina nakon Gutenbergove Biblije.'},
   {q:'Bartol Kašić poznat je po:',o:['glagoljici','prvoj hrvatskoj gramatici (1604.)','Bašćanskoj ploči','Vinodolskom zakoniku'],t:1,e:'Bartol Kašić, „Institutionum linguae illyricae" (1604., Rim) — prva hrvatska gramatika.'},
   {q:'Hrvatski narodni preporod (Ilirski pokret) odvija se:',o:['1700-ih','1830-ih i 1840-ih','1870-ih','1900-ih'],t:1,e:'Hrvatski narodni preporod traje 1830-ih i 1840-ih pod vodstvom Ljudevita Gaja.'},
-  {q:'Ljudevit Gaj reformirao je 1830.:',o:['glagoljicu','ćirilicu','hrvatsku latinicu','staroslavenski'],t:2,e:'Gaj je 1830. uveo jedinstvenu hrvatsku latinicu s dijakritičkim znakovima (gajica).'},
-  {q:'Bečki dogovor potpisan je:',o:['1810.','1850.','1892.','1967.'],t:1,e:'Bečki dogovor (1850.) potpisali hrvatski i srpski književnici — zajednički književni jezik na štokavskoj osnovi.'},
+  {q:"Kojega se pisma tiče Gajeva „Kratka osnova” iz 1830.?",o:["glagoljice", "ćirilice", "hrvatske latinice", "grčkog pisma"],t:2,e:"Gaj je 1830. predložio jednoslovni sustav s nadslovnim znakovima. Prijedlog je 1835. izmijenio u članku „Pravopisz” i djelomice se vratio dvoslovima."},
+  {q:"Koje je godine sklopljen Bečki književni dogovor?",o:["1810.", "1850.", "1892.", "1967."],t:1,e:"Dogovor je sklopljen 1850. Potpisali su ga hrvatski i srpski književnici te slovenski filolog Franc Miklošič."},
   {q:'Brozov hrvatski pravopis nastao je:',o:['1848.','1850.','1892.','1899.'],t:2,e:'Ivan Broz, „Hrvatski pravopis" (1892.) — fonetska načela, temelj svih kasnijih pravopisa.'},
   {q:'Tomislav Maretić poznat je po:',o:['Bašćanskoj ploči','„Gramatici i stilistici" (1899.)','Brozovom pravopisu','Vinodolskom zakoniku'],t:1,e:'Maretić, „Gramatika i stilistika hrvatskoga ili srpskoga književnog jezika" (1899.) — učvršćenje (i)jekavskog standarda.'},
   {q:'Deklaracija o nazivu i položaju hrvatskoga književnoga jezika nastala je:',o:['1850.','1892.','1954.','1967.'],t:3,e:'Deklaracija je objavljena 17. ožujka 1967. kao odgovor na unitarističke pritiske u Jugoslaviji. NCVVO TOP TEMA.'},
@@ -5585,15 +5597,15 @@ const KVIZ_Q = [
   {q:'Refleks „jat" u hrvatskom standardu je:',o:['ekavski (mleko)','ijekavski (mlijeko)','ikavski (mliko)','svi tri'],t:1,e:'Hrvatski standard koristi ijekavski refleks (mlijeko, vrijeme). Ekavski je srpski, ikavski dijalektalni.'},
   {q:'Misal po zakonu rimskoga dvora pisan je:',o:['glagoljicom','ćirilicom','latinicom','grčkim'],t:0,e:'Misal je pisan glagoljicom, hrvatskim crkvenoslavenskim jezikom.'},
   {q:'Hrvatska latinica (gajica) ima:',o:['25 slova','30 slova','38 slova','42 slova'],t:1,e:'Hrvatska latinica (gajica) ima 30 slova — latinski alfabet + dijakritički znakovi (č, ć, dž, đ, lj, nj, š, ž).'},
-  {q:'Faust Vrančić objavio je:',o:['gramatiku','peterojezični rječnik','prevod Biblije','pravopis'],t:1,e:'Faust Vrančić, „Dictionarium quinque nobilissimarum Europae linguarum" (1595./1631.) — peterojezični rječnik.'},
+  {q:'Faust Vrančić objavio je:',o:['gramatiku','peterojezični rječnik','prevod Biblije','pravopis'],t:1,e:'Faust Vrančić, „Dictionarium quinque nobilissimarum Europae linguarum" (1595.) — peterojezični rječnik.'},
   {q:'Najstarija hrvatska latinička pjesma je:',o:['Bašćanska ploča','Šibenska molitva (~1375.)','Marulićeva Judita','Vinodolski zakonik'],t:1,e:'Šibenska molitva (~1375.) je najstarija hrvatska latinička pjesma, marijanska molitva u stihovima.'},
-  {q:'Marko Marulić, „Judita" (1501.) napisana je:',o:['kajkavskim','čakavskim','štokavskim','staroslavenskim'],t:1,e:'Marulićeva Judita je čakavska — primjer rane hrvatske renesanse, prvi hrvatski roman u stihovima.'},
-  {q:'Glagoljska liturgija u Hrvatskoj zadržala se:',o:['do 16. st.','do 18. st.','do 20. st.','do danas'],t:2,e:'Hrvati su jedinstveno koristili HCSJ u rimokatoličkoj liturgiji do 20. st. (do II. vatikanskog koncila 1962.-65.).'},
+  {q:'Marko Marulić, „Judita" (1501.) napisana je:',o:['kajkavskim','čakavskim','štokavskim','staroslavenskim'],t:1,e:'Marulićeva Judita je čakavska — primjer rane hrvatske renesanse, prvi umjetnički ep hrvatske književnosti na hrvatskom jeziku.'},
+  {q:'Koji se jezik upotrebljavao u hrvatskom glagoljaškom bogoslužju?',o:['latinski','grčki','hrvatski crkvenoslavenski','njemački'],t:2,e:'Hrvatski crkvenoslavenski jezik služio je u glagoljaškom bogoslužju.'},
   {q:'Novosadski dogovor (1954.) bio je:',o:['Bečki dogovor','Pokušaj zajedničkog srpskohrvatskog','Pravopisna reforma','Hrvatska deklaracija'],t:1,e:'Novosadski dogovor htio je nametnuti zajednički „srpskohrvatski" jezik. Hrvati protestirali, Deklaracija 1967. ga odbacila.'},
-  {q:'Pavel Jozef Šafárik bio je:',o:['Hrvat','Slovak','Slovenac','Srbin'],t:1,e:'Šafárik je bio slovački slavist (1795.-1861.), utjecao na razvoj slavenskih književnosti.'},
+  {q:'Kada je ovjeren sačuvani prijepis Povaljske listine?',o:['1184.','1250.','1288.','1483.'],t:1,e:'Ivan je prijepis ovjerio 1. prosinca 1250. Brečkova isprava iz 1184. bila je predložak prvoga dijela.'},
   {q:'Zagrebačka filološka škola branila je:',o:['fonetski pravopis','morfonološki pravopis','glagoljicu','staroslavenski'],t:1,e:'Zagrebačka filološka škola (sredina 19. st.) — branila morfonološki pravopis i hrvatsku jezičnu tradiciju.'},
   {q:'IHJJ je:',o:['stara gramatika','Institut za hrvatski jezik i jezikoslovlje','povijesni dokument','staroslavensko djelo'],t:1,e:'IHJJ — Institut za hrvatski jezik i jezikoslovlje (Zagreb), objavio službeni „Hrvatski pravopis" 2013.'},
-  {q:'Bosančica = hrvatska redakcija ćirilice. Točno?',o:['da','ne, to je srpska','to je glagoljica','to je latinica'],t:0,e:'Točno. Bosančica je hrvatska redakcija ćirilice s posebnim hrv. jezičnim crtama, koristila se u Bosni i južnoj Hrvatskoj.'},
+  {q:'U kojim se krajevima rabila bosančica?',o:['u Bosni, Dubrovniku i Dalmaciji','samo u Moravskoj','samo u sjevernoj Italiji','samo u sjevernoj Hrvatskoj'],t:0,e:'Bosančica je posebna inačica ćirilice kojom se pisalo u Bosni, Dubrovniku i Dalmaciji.'},
   {q:'Adolfo Veber-Tkalčević bio je predstavnik:',o:['Vukove škole','Zagrebačke filološke škole','Ilirskoga pokreta','Bečkog dogovora'],t:1,e:'Veber-Tkalčević — predstavnik Zagrebačke filološke škole, branitelj morfonološkog pravopisa.'},
   {q:'Kraljevina Jugoslavija nametala je:',o:['hrvatski standard','srpski standard','„srpskohrvatski" jezik','staroslavenski'],t:2,e:'Kraljevina i potom socijalistička Jugoslavija unitaristički su nametale „srpskohrvatski" jezik. Otpor je vrhunac dosegnuo Deklaracijom 1967.'},
 ];const CP_ITEMS=[
@@ -5610,15 +5622,15 @@ const KVIZ_Q = [
 ];
 
 const DIAG0_Q=[
-  {q:'Najstariji spomenik na hrvatskom jeziku je:',o:['Vinodolski zakonik','Bašćanska ploča','Misal po zakonu rimskoga dvora','Kašićeva gramatika'],t:1,e:'Bašćanska ploča (oko 1100., otok Krk) najstariji je očuvani spomenik na hrvatskom jeziku, pisan glagoljicom.'},
-  {q:'Glagoljica je nastala:',o:['u 7. st. (Ćiril i Metod)','u 9. st. (Ćiril i Metod)','u 12. st.','prije Krista'],t:1,e:'Glagoljicu su stvorili braća Ćiril i Metod oko 863. godine za potrebe pokrštavanja Slavena (misija u Velikoj Moravskoj).'},
-  {q:'Hrvatska latinica koristi se od:',o:['9. st.','12. st.','14. st.','16. st.'],t:1,e:'Latinica se u hrvatskom prostoru koristi od 12. st. (najstariji latinski tekstovi), no postaje dominantna od 14. st.'},
-  {q:'Bečki dogovor (1850.) potpisali su:',o:['Hrvati i Slovenci','Hrvati i Srbi','Hrvati i Bošnjaci','samo Hrvati'],t:1,e:'Bečki dogovor potpisali su hrvatski i srpski književnici radi zajedničkog standarda. Označava početak procesa srbohrvatskoga.'},
+  {q:'Koji glagoljični kameni natpis spominje kralja Zvonimira i darovanje zemlje crkvi sv. Lucije?',o:['Vinodolski zakonik','Bašćanska ploča','Misal po zakonu rimskoga dvora','Kašićeva gramatika'],t:1,e:'Bašćanska ploča (oko 1100., Krk) među najstarijim je hrvatskim kamenim natpisima. U njoj opat Držiha bilježi darovanje kralja Zvonimira.'},
+  {q:'Glagoljica je nastala:',o:['u 7. st. (Ćiril i Metod)','u 9. st. (Ćiril i Metod)','u 12. st.','prije Krista'],t:1,e:'Glagoljicu je sredinom IX. stoljeća sastavio Konstantin Filozof za potrebe slavenskih prijevoda liturgijskih tekstova. Ćiril i Metod donijeli su je u Veliku Moravsku.'},
+  {q:"Koji se podatak odnosi na najraniju uporabu latinice u Hrvatskoj?",o:["Njome su se pisali latinski natpisi i isprave u doba hrvatskih narodnih vladara.", "Prvi se put rabi u XII. stoljeću.", "Uvedena je Gajevim prijedlogom 1830.", "Prvi se put rabi u tiskanom hrvatskom misalu iz 1483."],t:0,e:"Latinski natpisi i isprave iz doba hrvatskih narodnih vladara pisani su latinicom. Hrvatski se tekstovi u latinici javljaju poslije."},
+  {q:"Tko je uz hrvatske i srpske književnike potpisao Bečki književni dogovor 1850.?",o:["Ljudevit Gaj", "Franc Miklošič", "Bartol Kašić", "Ivan Broz"],t:1,e:"Među potpisnicima je bio slovenski filolog Franc Miklošič."},
   {q:'Hrvatski narodni preporod traje:',o:['1700.–1750.','1830-ih i 1840-ih','1870-ih','1900-ih'],t:1,e:'Hrvatski narodni preporod (Ilirski pokret) odvija se 1830-ih i 1840-ih godina pod vodstvom Ljudevita Gaja.'},
   {q:'Prva tiskana hrvatska knjiga je:',o:['Bašćanska ploča','Vinodolski zakonik','Misal po zakonu rimskoga dvora (1483.)','Kašićeva gramatika'],t:2,e:'Misal po zakonu rimskoga dvora tiskan je 1483., samo 28 godina nakon Gutenbergove Biblije. Pisan glagoljicom.'},
   {q:'Bartol Kašić poznat je po:',o:['Bašćanskoj ploči','Prvoj hrvatskoj gramatici (1604.)','prvom hrvatskom rječniku','Vinodolskom zakoniku'],t:1,e:'Bartol Kašić objavio je 1604. „Institutionum linguae illyricae" — prvu gramatiku hrvatskog jezika.'},
   {q:'Deklaracija o nazivu i položaju hrvatskoga književnoga jezika nastala je:',o:['1850.','1892.','1967.','1991.'],t:2,e:'Deklaracija je objavljena 1967. kao odgovor na unitarističke pritiske u Jugoslaviji. Branjila je samostalnost hrvatskoga jezika.'},
-  {q:'Glagoljska redakcija staroslavenskog jezika u Hrvatskoj naziva se:',o:['hrvatska redakcija','hrvatskostaroslavenski jezik','crkvenoslavenski','hrvatski crkvenoslavenski jezik'],t:3,e:'Hrvatski crkvenoslavenski jezik (HCSJ) — hrvatska redakcija staroslavenskog s domaćim jezičnim crtama, koristio se u liturgiji.'},
+  {q:"Koji je naziv hrvatske redakcije staroslavenskoga jezika u glagoljaškom bogoslužju?",o:["latinski jezik", "hrvatski standardni jezik", "grčki jezik", "hrvatski crkvenoslavenski jezik"],t:3,e:"Riječ je o hrvatskom crkvenoslavenskom, koji se naziva i hrvatskostaroslavenskim jezikom."},
   {q:'Glagoljica je zamijenjena latinicom u Hrvatskoj zbog:',o:['ratova','crkvenih reformi','razvoja tiska i utjecaja Vatikana','političkih razloga'],t:2,e:'Razvoj tiska, utjecaj Zapadne crkve (Vatikana) i sve veća dominacija latinice u europskim zemljama postupno su istisnuli glagoljicu (od 16. st.).'},
 ];
 const TAB_NAMES=['Teorija','Rečenični članovi','Vrste rečenica','Složene rečenice','Pojmovnik','Sintaktički parser','Kviz','Referentna tablica'];
@@ -5770,7 +5782,7 @@ const POJM_DATA2 = [
   {kat:'razdoblja', term:'Predknjiževno razdoblje', def:'Razdoblje do 9. st. — Hrvati doseljavaju (7. st.), govori se praslavenski, nema pisanih spomenika.', star:false, tag:''},
   {kat:'razdoblja', term:'Staroslavensko razdoblje', def:'9.-11. st. — dolazak Ćirila i Metoda (863.), glagoljica, hrvatska redakcija staroslavenskog. Najstariji spomenici.', star:true, tag:'NCVVO'},
   {kat:'razdoblja', term:'Srednjovjekovno razdoblje', def:'12.-15. st. — procvat glagoljaške književnosti, Vinodolski zakonik (1288.), Misal (1483.).', star:true, tag:'NCVVO'},
-  {kat:'razdoblja', term:'Predstandardno razdoblje', def:'16.-18. st. — prve gramatike (Kašić 1604.), rječnici (Vrančić 1631., Stulli 1801.), prijelaz na latinicu.', star:true, tag:'NCVVO'},
+  {kat:'razdoblja', term:'Predstandardno razdoblje', def:'16.-18. st. — prve gramatike (Kašić 1604.), rječnici (Vrančić 1595., Stulli 1801.), prijelaz na latinicu.', star:true, tag:'NCVVO'},
   {kat:'razdoblja', term:'Standardno razdoblje', def:'19. st. - danas — Hrvatski narodni preporod, Bečki dogovor 1850., Brozov pravopis 1892., Deklaracija 1967.', star:true, tag:'NCVVO ⭐'},
   {kat:'razdoblja', term:'Hrvatski narodni preporod', def:'1830-ih i 1840-ih — Ilirski pokret, buđenje nacionalne svijesti, jezična reforma. Vodilac: Ljudevit Gaj.', star:true, tag:'NCVVO'},
   {kat:'razdoblja', term:'Ilirski pokret', def:'Drugi naziv za Hrvatski narodni preporod — pokret 1830-1840-ih za nacionalnu i jezičnu emancipaciju.', tag:''},
@@ -5779,11 +5791,11 @@ const POJM_DATA2 = [
   {kat:'razdoblja', term:'Staroslavenski jezik', def:'Najstariji slavenski književni jezik, koji su Ćiril i Metod stvorili za potrebe pokrštavanja Slavena (~863.).', star:true, tag:'NCVVO'},
 
   // PISMA (10)
-  {kat:'pisma', term:'Glagoljica', def:'Najstarije slavensko pismo, stvorili Ćiril i Metod ~863. Originalna abeceda, 38 znakova, brojčane vrijednosti slova.', star:true, tag:'NCVVO ⭐'},
+  {kat:'pisma', term:'Glagoljica', def:'Najstarije slavensko pismo. Pripisuje se Konstantinu Filozofu (sv. Ćirilu), sredinom IX. stoljeća. Slova su imala i brojčane vrijednosti.', star:true, tag:'NCVVO ⭐'},
   {kat:'pisma', term:'Obla glagoljica', def:'Istočna varijanta glagoljice (zaobljeni oblici) — Bugarska, Makedonija. Stariji tip.', tag:''},
   {kat:'pisma', term:'Uglata (hrvatska) glagoljica', def:'Hrvatska varijanta glagoljice (pravokutni oblici) — koristila se u Hrvatskoj od ~10. st.', star:true, tag:'NCVVO'},
-  {kat:'pisma', term:'Ćirilica', def:'Druga slavenska abeceda, stvorili učenici Ćirila (Klement Ohridski) krajem 9. st. po grčkom uncijalnom pismu.', star:true, tag:'NCVVO'},
-  {kat:'pisma', term:'Bosančica', def:'Hrvatska redakcija ćirilice — koristila se u Bosni, južnoj Hrvatskoj, Dubrovniku. Različita od srpske ćirilice.', star:true, tag:'NCVVO'},
+  {kat:'pisma', term:'Ćirilica', def:'Slavensko pismo oblikovano prilagodbom grčkoga pisma. Ime nosi po sv. Ćirilu.', star:true, tag:'NCVVO'},
+  {kat:'pisma', term:'Bosančica', def:'Inačica ćirilice koja se rabila u Bosni, Dubrovniku i Dalmaciji. Naziv se često rabi i za hrvatsku zapadnu ćirilicu.', star:true, tag:'NCVVO'},
   {kat:'pisma', term:'Latinica', def:'Pismo bazirano na latinskom alfabetu. U Hrvatskoj od 12. st., dominantna od 16. st., danas isključivo pismo.', star:true, tag:'NCVVO'},
   {kat:'pisma', term:'Hrvatska latinica (gajica)', def:'Hrvatska varijanta latinice s dijakritičkim znakovima (č, ć, dž, đ, lj, nj, š, ž). Reformirao Ljudevit Gaj 1830.', star:true, tag:'NCVVO'},
   {kat:'pisma', term:'Dijakritički znakovi', def:'Dodatni znakovi koji modificiraju izgovor osnovnog slova: kvačice (č, š, ž), križići (đ), digrafi (lj, nj, dž).', tag:''},
@@ -5791,16 +5803,16 @@ const POJM_DATA2 = [
   {kat:'pisma', term:'Inkunabula', def:'Knjiga tiskana prije 1500. „Misal po zakonu rimskoga dvora" (1483.) je hrvatska inkunabula.', tag:''},
 
   // SPOMENICI (15)
-  {kat:'spomenici', term:'Bašćanska ploča', def:'Najstariji očuvani spomenik na hrvatskom (~1100., otok Krk). Glagoljica, hrvatski crkvenoslavenski. Sadrži ime kralja Zvonimira.', star:true, tag:'NCVVO ⭐'},
-  {kat:'spomenici', term:'Vinodolski zakonik', def:'Najstariji slavenski pravni spomenik na narodnom jeziku (1288.). Glagoljica, čakavski. 75 članaka feudalnog zakona.', star:true, tag:'NCVVO ⭐'},
+  {kat:'spomenici', term:'Bašćanska ploča', def:'Jedan od najstarijih hrvatskih kamenih natpisa (oko 1100., Krk). Pisan prijelaznom glagoljicom i hrvatskostaroslavenskim jezikom. Spominje kralja Zvonimira.', star:true, tag:'NCVVO ⭐'},
+  {kat:'spomenici', term:'Vinodolski zakonik', def:'Zbornik običajnoga prava vinodolskih općina iz 1288. Najstariji sačuvani glagoljični prijepis potječe iz druge polovice XVI. stoljeća.', star:true, tag:'NCVVO ⭐'},
   {kat:'spomenici', term:'Misal po zakonu rimskoga dvora', def:'Prva tiskana hrvatska knjiga (22. veljače 1483.). Glagoljica, hrvatski crkvenoslavenski. Liturgijska knjiga.', star:true, tag:'NCVVO ⭐'},
-  {kat:'spomenici', term:'Plominski natpis', def:'Jedan od najstarijih glagoljskih natpisa (~1000., Plomin u Istri).', tag:''},
-  {kat:'spomenici', term:'Valunska ploča', def:'Otok Cres, ~1075. — dvojezični natpis (glagoljica + latinica).', tag:''},
-  {kat:'spomenici', term:'Povaljska listina', def:'Najstariji hrv. bosaničkim pismom (~1185., otok Brač).', star:true, tag:'NCVVO'},
+  {kat:'spomenici', term:'Plominski natpis', def:'Jedan od najstarijih hrvatskih glagoljskih natpisa (XI. stoljeće, Plomin u Istri).', tag:''},
+  {kat:'spomenici', term:'Valunska ploča', def:'Nadgrobna ploča iz XI. stoljeća s Cresa. Hrvatski je natpis glagoljični, a latinski latinični.', tag:''},
+  {kat:'spomenici', term:'Povaljska listina', def:'Prijepis posjedovne isprave samostana u Povljima, ovjeren 1. prosinca 1250. Pisan hrvatskom ćirilicom. Podloga prvoga dijela jest Brečkova isprava iz 1184.', star:true, tag:'NCVVO'},
   {kat:'spomenici', term:'Red i zakon sestara dominikanki', def:'Jedan od prvih hrvatskih latiničkih spomenika (1345., Zadar).', tag:''},
   {kat:'spomenici', term:'Šibenska molitva', def:'Najstarija hrvatska latinička pjesma (~1375.). Marijanska molitva u stihovima.', star:true, tag:'NCVVO'},
   {kat:'spomenici', term:'Kašićeva gramatika', def:'„Institutionum linguae illyricae" (1604., Rim) — prva hrvatska gramatika. Bartol Kašić, isusovac.', star:true, tag:'NCVVO ⭐'},
-  {kat:'spomenici', term:'Vrančićev rječnik', def:'Faust Vrančić: „Dictionarium quinque nobilissimarum Europae linguarum" (1595./1631.) — peterojezični rječnik.', tag:''},
+  {kat:'spomenici', term:'Vrančićev rječnik', def:'Faust Vrančić: „Dictionarium quinque nobilissimarum Europae linguarum" (1595.) — peterojezični rječnik.', tag:''},
   {kat:'spomenici', term:'Stullijev Lexicon', def:'Joakim Stulli, „Lexicon" (1801.) — najveći hrvatski rječnik 18. st.', tag:''},
   {kat:'spomenici', term:'Brozov pravopis', def:'Ivan Broz, „Hrvatski pravopis" (1892.) — temelj suvremenog hrvatskog pravopisa, fonetska načela.', star:true, tag:'NCVVO ⭐'},
   {kat:'spomenici', term:'Vukov pravopis', def:'Vuk Stefanović Karadžić — radikalna fonetska reforma srpskog pravopisa („Piši kao što govoriš"). Utjecala na hrv. pravopise.', tag:''},
@@ -5822,9 +5834,9 @@ const POJM_DATA2 = [
   // OSOBE (15)
   {kat:'osobe', term:'Ćiril (Konstantin)', def:'Bizantski misionar (827.-869.), zajedno s bratom Metodom stvorio glagoljicu i staroslavenski jezik (~863.).', star:true, tag:'NCVVO ⭐'},
   {kat:'osobe', term:'Metod', def:'Bizantski misionar (815.-885.), brat Ćirila. Zajedno s Ćirilom širio kršćanstvo među Slavenima.', star:true, tag:'NCVVO'},
-  {kat:'osobe', term:'Klement Ohridski', def:'Učenik Ćirila i Metoda. Pripisuje mu se stvaranje ćirilice (kraj 9. st., Bugarska).', tag:''},
+  {kat:'osobe', term:'Klement Ohridski', def:'Učenik Ćirila i Metoda, crkveni pisac i učitelj slavenske pismenosti u Ohridu.', tag:''},
   {kat:'osobe', term:'Bartol Kašić', def:'Hrvatski isusovac (1575.-1650.) iz Paga. Autor prve hrvatske gramatike (1604.) i prvog prijevoda Biblije na hrvatski.', star:true, tag:'NCVVO ⭐'},
-  {kat:'osobe', term:'Faust Vrančić', def:'Hrvatski polihistor (1551.-1617.). Autor peterojezičnog rječnika (1595./1631.).', tag:''},
+  {kat:'osobe', term:'Faust Vrančić', def:'Hrvatski polihistor (1551.-1617.). Autor peterojezičnog rječnika (1595.).', tag:''},
   {kat:'osobe', term:'Pavao Ritter Vitezović', def:'Hrvatski povjesničar i jezikoslovac (1652.-1713.). Autor „Lexicon latino-illyricum" (rukopis, oko 1700.-1710.) — etimološki rječnik.', tag:''},
   {kat:'osobe', term:'Joakim Stulli', def:'Hrvatski leksikograf (1730.-1817.). Autor najvećeg hrv. rječnika 18. st. — „Lexicon" (1801.).', tag:''},
   {kat:'osobe', term:'Ljudevit Gaj', def:'Vodilac Hrvatskog narodnog preporoda (1809.-1872.). Reformirao hrvatsku latinicu (1830.) — uveo dijakritičke znakove.', star:true, tag:'NCVVO ⭐'},
@@ -9980,18 +9992,42 @@ function d0Show(){
   const cnt=document.getElementById('d0correct');
   if(cnt)cnt.textContent=\`\${d0score} točno\`;
   const text=document.getElementById('d0text');
-  if(text)text.textContent=q.q;
+  if(text){
+    text.textContent=q.q;
+    text.tabIndex=-1;
+    text.focus();
+  }
   const opts=document.getElementById('d0opts');
   if(!opts)return;
-  opts.innerHTML='';
+  opts.replaceChildren();
   q.o.forEach((o,i)=>{
     const btn=document.createElement('button');
+    btn.type='button';
     btn.className='diag-opt';btn.textContent=o;
     btn.onclick=()=>{
-      opts.querySelectorAll('.diag-opt').forEach(b=>b.onclick=null);
-      if(i===q.t){btn.classList.add('correct');d0score++;}
-      else{btn.classList.add('wrong');opts.querySelectorAll('.diag-opt')[q.t].classList.add('correct');}
-      setTimeout(()=>{d0idx++;d0Show();},900);
+      if(btn.disabled)return;
+      const choices=opts.querySelectorAll('.diag-opt');
+      choices.forEach(choice=>choice.disabled=true);
+      choices[q.t].classList.add('correct');
+      if(i===q.t)d0score++;
+      else btn.classList.add('wrong');
+      if(cnt)cnt.textContent=\`\${d0score} točno\`;
+
+      const feedback=document.createElement('p');
+      feedback.setAttribute('role','status');
+      feedback.textContent=(i===q.t?'Točno! ':'Točan odgovor je „'+q.o[q.t]+'”. ')+(q.e||'');
+      const next=document.createElement('button');
+      next.type='button';
+      next.className='nb-btn primary';
+      next.textContent=d0idx+1===DIAG0_Q.length?'Prikaži rezultat':'Sljedeće pitanje';
+      next.onclick=()=>{
+        if(next.disabled)return;
+        next.disabled=true;
+        d0idx++;
+        d0Show();
+      };
+      opts.append(feedback,next);
+      next.focus({preventScroll:true});
     };
     opts.appendChild(btn);
   });
@@ -10013,7 +10049,10 @@ function diag0End(){
     msg='💪 Nije panika — povijest jezika ima logiku kroz timeline. Krećemo s <strong>Teorijom (Tab 0)</strong>. Najbitnije: Bašćanska ploča, glagoljica, narodni preporod, Bečki dogovor.';
     btnTxt='📖 Teorija →'; btnTab=0;
   }
-  document.getElementById('d0rtitle').textContent=\`\${d0score} / \${DIAG0_Q.length} — \${pct}%\`;
+  const title=document.getElementById('d0rtitle');
+  title.textContent=\`\${d0score} / \${DIAG0_Q.length} — \${pct}%\`;
+  title.tabIndex=-1;
+  title.focus();
   document.getElementById('d0rdesc').innerHTML=msg;
   const btn=document.getElementById('d0rbtn');
   if(btn){btn.textContent=btnTxt;btn.onclick=()=>sw(btnTab);}
@@ -11177,24 +11216,24 @@ function fsClearInput(){
 // IDENTIFIKACIJA PISMA · 20 spomenika
 // ═══════════════════════════════════
 const IP_SPOMENICI = [
-  {name:'Plominski natpis', year:'~1000.', pismo:'glagoljica', context:'Jedan od najstarijih glagoljskih natpisa, Plomin u Istri.', diff:'easy'},
-  {name:'Bašćanska ploča', year:'~1100.', pismo:'glagoljica', context:'Najstariji očuvani spomenik na hrvatskom jeziku, otok Krk. Kameni natpis sa imenom kralja Zvonimira.', diff:'easy'},
-  {name:'Povaljska listina', year:'~1185.', pismo:'cirilica', context:'Otok Brač, najstariji hrvatski bosaničkim pismom (hrvatska redakcija ćirilice).', diff:'medium'},
-  {name:'Vinodolski zakonik', year:'1288.', pismo:'glagoljica', context:'Najstariji slavenski pravni spomenik na narodnom jeziku, čakavski.', diff:'easy'},
+  {name:'Plominski natpis', year:'XI. st.', pismo:'glagoljica', context:'Jedan od najstarijih glagoljskih natpisa, Plomin u Istri.', diff:'easy'},
+  {name:'Bašćanska ploča', year:'~1100.', pismo:'glagoljica', context:'Rani kameni natpis s Krka. Bilježi darovanje kralja Zvonimira i gradnju crkve sv. Lucije.', diff:'easy'},
+  {name:'Povaljska listina', year:'1250.', pismo:'cirilica', context:'Prijepis posjedovne isprave samostana u Povljima na Braču. Predložak prvoga dijela jest Brečkova isprava iz 1184.', diff:'medium'},
+  {name:'Vinodolski zakonik', year:'1288.', pismo:'glagoljica', context:'Zbornik običajnoga prava vinodolskih općina. Najstariji sačuvani prijepis potječe iz druge polovice XVI. stoljeća.', diff:'easy'},
   {name:'Red i zakon sestara dominikanki', year:'1345.', pismo:'latinica', context:'Zadar, jedan od prvih hrvatskih latiničkih spomenika.', diff:'medium'},
   {name:'Šibenska molitva', year:'~1375.', pismo:'latinica', context:'Najstarija hrvatska latinička pjesma, marijanska molitva u stihovima.', diff:'medium'},
   {name:'Misal po zakonu rimskoga dvora', year:'1483.', pismo:'glagoljica', context:'Prva tiskana hrvatska knjiga, samo 28 godina nakon Gutenberga. Liturgijska knjiga.', diff:'easy'},
   {name:'Kašićeva gramatika', year:'1604.', pismo:'latinica', context:'Bartol Kašić, prva hrvatska gramatika. Tiskana u Rimu na latinskom jeziku.', diff:'easy'},
-  {name:'Vrančićev rječnik', year:'1631.', pismo:'latinica', context:'Faust Vrančić, peterojezični rječnik (latinski-talijanski-njemački-hrvatski-mađarski).', diff:'medium'},
+  {name:'Vrančićev rječnik', year:'1595.', pismo:'latinica', context:'Faust Vrančić, peterojezični rječnik (latinski-talijanski-njemački-hrvatski-mađarski).', diff:'medium'},
   {name:'Kašićeva Biblija', year:'1631.', pismo:'latinica', context:'Bartol Kašić, prvi prijevod cijele Biblije na hrvatski jezik (dovršen, ne objavljen u to vrijeme).', diff:'medium'},
   {name:'Stullijev Lexicon', year:'1801.', pismo:'latinica', context:'Joakim Stulli, najveći hrvatski rječnik 18. st.', diff:'easy'},
   {name:'Brozov pravopis', year:'1892.', pismo:'latinica', context:'Ivan Broz, Hrvatski pravopis — temelj suvremenog hrvatskog pravopisa, fonetska načela.', diff:'easy'},
   {name:'Maretićeva gramatika', year:'1899.', pismo:'latinica', context:'Tomislav Maretić, Gramatika i stilistika — učvršćenje (i)jekavskog standarda.', diff:'medium'},
   {name:'Hrvojev misal', year:'1404.', pismo:'glagoljica', context:'Bogato iluminirani glagoljski misal, naručio Hrvoje Vukčić Hrvatinić.', diff:'hard'},
   {name:'Mihanovićev odlomak apostola', year:'12. st.', pismo:'glagoljica', context:'Najstariji očuvani fragment hrvatskog crkvenoslavenskog teksta na pergameni.', diff:'hard'},
-  {name:'Konavoski zakonik', year:'1431.', pismo:'cirilica', context:'Pravni dokument iz Konavla, pisan bosaničkim pismom (hrv. redakcija ćirilice).', diff:'hard'},
+  {name:'Povaljski prag', year:'nakon 1184.', pismo:'cirilica', context:'Natpis na nadvratniku samostanske crkve u Povljima. Spominje majstora Radonju i kneza Brečka.', diff:'hard'},
   {name:'Senjski misal', year:'1494.', pismo:'glagoljica', context:'Druga hrvatska tiskana glagoljska knjiga, tiskan u Senju.', diff:'medium'},
-  {name:'Marulićeva Judita', year:'1501.', pismo:'latinica', context:'Marko Marulić, prvi hrvatski roman u stihovima na hrvatskom (čakavski). Tiskana 1521.', diff:'medium'},
+  {name:'Marulićeva Judita', year:'1501.', pismo:'latinica', context:'Marko Marulić, prvi umjetnički ep hrvatske književnosti na hrvatskom jeziku (čakavski). Tiskana 1521.', diff:'medium'},
   {name:'Gajeva Danica', year:'1835.', pismo:'latinica', context:'Ljudevit Gaj, prvi hrvatski književni časopis u doba narodnog preporoda.', diff:'medium'},
   {name:'Deklaracija 1967.', year:'1967.', pismo:'latinica', context:'Deklaracija o nazivu i položaju hrvatskoga književnoga jezika — povijesni dokument suvremenosti.', diff:'easy'},
 ];
@@ -11379,10 +11418,10 @@ function abcZoom(el){
 // (real audio files can replace later)
 // ═══════════════════════════════════
 const AUDIO_TEXTS = {
-  bascanska: 'Ja, u ime Oca i Sina i Svetoga Duha. Ja, opat Držiha, pisah ovo o ledini koju dade Zvonimir, kralj hrvatski u svoje dane svetoj Luciji.',
-  vinodolski: 'U ime Oca i Sina i Duha Svetoga. Amen. Godine od rođenja Hristova tisuću dvjesto osamdeset i osme, mjeseca siječnja, dan šesti, na Bogojavljanje Gospodnje.',
-  sibenska: 'O blažena, o preslavna, o presvijetla zvijezdo morska, Majko Božja Marijo, gospodareva goro predraga.',
-  misal: 'Godine Gospodnje tisuću četiristo osamdeset i treće, mjeseca veljače, dvadeset i drugog dana, tiskan je ovaj misal po zakonu rimskoga dvora.',
+  bascanska: 'Opat Držiha zapisuje darovanje zemlje koju je hrvatski kralj Zvonimir dao crkvi svete Lucije.',
+  vinodolski: 'Uvod datira sastanak vinodolskih općina u 1288. godinu. Vinodolci su odabrali ljude koji poznaju njihovo pravo kako bi utvrdili i zapisali običaje.',
+  sibenska: 'Šibenska molitva zaziva Mariju. Jedna je od slika kojom je slavi morska zvijezda.',
+  misal: 'Tisak Misala po zakonu rimskoga dvora završen je 22. veljače 1483. Misal sadrži tekstove za misu.',
 };
 
 let _currentUtterance = null;

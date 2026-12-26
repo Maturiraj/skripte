@@ -2042,7 +2042,7 @@ const prviSvjetskiRat = {
       def: "predstavničko tijelo Države SHS sa sjedištem u Zagrebu"
     }
   ],
-  maturaPattern: "Zadatak 47 u ljetnome roku 2022. tražio je imperijalizam, saveze, Londonski ugovor i Centralne sile.",
+  maturaPattern: "Zadatak 47 u ljetnome roku 2022. bio je iz ove teme. Uvježbaj uzroke rata, saveze i ugovore.",
   taskPatterns: [
     {
       pattern: "Tekst ultimatuma",

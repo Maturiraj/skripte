@@ -7,7 +7,7 @@ const find = code => tasks.find(t => t.id === 'HRV-'+code)
 
 describe('Kurikulumski ishodi Hrvatskoga', () => {
   it('čuva identifikatore i daje upute za svih 40 ishoda', () => {
-    expect(new Set(tasks.map(t=>t.id)).size).toBe(206)
+    expect(new Set(tasks.map(t=>t.id)).size).toBe(226)
     for (const [page,count] of [[13,27],[14,13]]) {
       for (let n=1;n<=count;n++) {
         const t=find('D'+page+'-'+String(n).padStart(3,'0'))
@@ -26,7 +26,7 @@ describe('Kurikulumski ishodi Hrvatskoga', () => {
 
 it('odvaja čitanje teksta, vježbu argumentacije i godišnji izbor', () => {
   const withHints = tasks.filter(t=>t.hint)
-  expect(withHints).toHaveLength(206)
+  expect(withHints).toHaveLength(226)
   for(const [kind,count] of [['Književni tekst',21],['Širi popis za esej',21],['Esej 2026./27.',6]]){
     const group=withHints.filter(t=>t.kind===kind)
     expect(group).toHaveLength(count)

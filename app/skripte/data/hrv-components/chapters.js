@@ -203,7 +203,9 @@ export const CHAPTERS = {
   "h29": {"title": "Matoš · tri novele", "description": "Camao, Cvijet sa raskršća i Kip domovine leta 188*", "slug": "h29", "number": 29},
   "h30": {"title": "Šimić · izbor iz poezije", "description": "Slobodni stih, motivi i pjesničke slike", "slug": "h30", "number": 30},
   "h31": {"title": "Čitanje neknjiževnih tekstova", "description": "Tablice, usporedba izvora i vjerodostojnost", "slug": "h31", "number": 31},
-  "h32": {"title": "Nepoznati književni ulomak", "description": "Pripovjedač, motivi i zaključivanje", "slug": "h32", "number": 32}
+  "h32": {"title": "Nepoznati književni ulomak", "description": "Pripovjedač, motivi i zaključivanje", "slug": "h32", "number": 32},
+  "h33": {"title": "Baudelaire, Kranjčević, Nazor i Ujević · poezija", "description": "Mojsije, Cvrčak, Svakidašnja jadikovka i Cvjetovi zla", "slug": "h33", "number": 33},
+  "h34": {"title": "Posljednji Stipančići i Kiklop", "description": "Novakov realistički i Marinkovićev modernistički roman", "slug": "h34", "number": 34}
 };
 
 for (const chapter of Object.values(CHAPTERS)) {

@@ -26,7 +26,7 @@ function Passage({ text }) {
 }
 
 export default function Vjezbe({ slug, chapter }) {
-  const { title, intro, tasks, texts } = chapter
+  const { title, intro, tasks, texts, lekcije = [] } = chapter
   const root = '/skripte/hrv'
   const original = Number(slug.slice(1)) <= 28
   const prefix = 'mt.hrv.2027.vjezbe.' + slug + '.'
@@ -118,6 +118,15 @@ export default function Vjezbe({ slug, chapter }) {
           </div>
         )}
       </section>}
+      {lekcije.map(({ naslov, odlomci, primjer, izvori }) => <section aria-label={naslov} className={styles.exercise} key={naslov}>
+        <h2>{naslov}</h2>
+        {odlomci.map(odlomak => <p key={odlomak}>{odlomak}</p>)}
+        <div className={styles.passage}>
+          <small>KAKO OBLIKOVATI ODGOVOR</small>
+          <p>{primjer}</p>
+        </div>
+        <p>{izvori.map(([naziv, url], i) => <span key={url}>{i > 0 && ' · '}<a href={url} target="_blank" rel="noopener noreferrer">{naziv} ↗</a></span>)}</p>
+      </section>)}
       <div className={styles.tools}>
         <label>Zadatak
           <select aria-label="Odaberi zadatak" value={index} disabled={!ready} onChange={e => go(Number(e.target.value))}>

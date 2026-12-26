@@ -1,0 +1,281 @@
+// PIG-06 · Vlast u Hrvatskoj. Oznake u `pokriva` su iz ../katalog.json.
+// Tekst, primjeri i zadatci su autorski. Nadležnosti su provjerene prema pročišćenom tekstu Ustava.
+const poglavlje = {
+  broj: 6,
+  oznaka: 'PIG-06',
+  naslov: 'Vlast u Hrvatskoj',
+  uvod: 'Tko donosi zakon, tko ga provodi, a tko sudi kad nastane spor? U Hrvatskoj te poslove ne obavlja ista ruka. U ovom poglavlju upoznaješ institucije vlasti, njihove nadležnosti, načine na koje jedna drugu provjeravaju i razloge zbog kojih naš sustav nazivamo parlamentarnim.',
+  trajanje: '45 min',
+
+  dijagnostika: [
+    { q: 'Koje tijelo u Hrvatskoj donosi zakone?', o: ['Vlada Republike Hrvatske', 'Hrvatski sabor', 'Ustavni sud', 'Predsjednik Republike'], t: 1, exp: 'Sabor je nositelj zakonodavne vlasti. Vlada zakone najčešće predlaže, ali ih ne donosi.', lekcija: 'sabor' },
+    { q: 'Na koje se tri grane dijeli državna vlast?', o: ['državnu, županijsku i gradsku', 'predsjedničku, saborsku i ministarsku', 'zakonodavnu, izvršnu i sudbenu', 'političku, gospodarsku i medijsku'], t: 2, exp: 'Ustav propisuje diobu na zakonodavnu, izvršnu i sudbenu vlast.', lekcija: 'nacela' },
+    { q: 'Komu je Vlada Republike Hrvatske odgovorna?', o: ['Predsjedniku Republike', 'Vrhovnom sudu', 'Ustavnom sudu', 'Hrvatskom saboru'], t: 3, exp: 'Vlada stupa na dužnost uz povjerenje Sabora i Saboru odgovara za svoj rad.', lekcija: 'parlament' },
+    { q: 'Tko je vrhovni zapovjednik oružanih snaga?', o: ['Predsjednik Republike', 'ministar obrane', 'predsjednik Vlade', 'predsjednik Sabora'], t: 0, exp: 'To je jedna od ustavnih ovlasti Predsjednika Republike.', lekcija: 'izvrsna' },
+    { q: 'Tko odlučuje je li neki zakon u skladu s Ustavom?', o: ['Vlada Republike Hrvatske', 'Ustavni sud', 'općinski sud', 'pučki pravobranitelj'], t: 1, exp: 'Ustavni sud može ukinuti zakon za koji utvrdi da je neustavan.', lekcija: 'pravosude' },
+  ],
+
+  lekcije: [
+    {
+      id: 'nacela',
+      naslov: 'Odakle vlast i zašto je podijeljena',
+      pokriva: ['PIG-09-011', 'PIG-12-004'],
+      blokovi: [
+        { p: 'Prema Ustavu vlast u Republici Hrvatskoj **proizlazi iz naroda i pripada narodu**. Narod je ostvaruje na dva načina: izborom svojih predstavnika i neposrednim odlučivanjem, na primjer na referendumu.' },
+        { p: '**Načelo legitimnosti** znači da vlast ima opravdan temelj za upravljanje. U demokraciji taj temelj daju građani na slobodnim izborima. No izbori nisu dovoljni. Izabrana vlast mora djelovati u granicama Ustava i zakona i nakon mandata ponovno tražiti povjerenje.' },
+        { p: '**Načelo diobe vlasti** znači da se državna vlast dijeli na **zakonodavnu, izvršnu i sudbenu**. Tako nitko ne može sam donijeti pravilo, provesti ga i još presuditi je li ga smio provesti.' },
+        { tablica: { zaglavlje: ['Grana', 'Glavni posao', 'Tko je obavlja ili u njoj djeluje'], redci: [
+          ['zakonodavna', 'donosi zakone i državni proračun', 'Hrvatski sabor'],
+          ['izvršna', 'provodi zakone i vodi politiku države', 'Vlada; dio izvršnih ovlasti ima i Predsjednik Republike'],
+          ['sudbena', 'rješava sporove i sudi prema pravu', 'sudovi'],
+        ] } },
+        { p: 'Grane nisu odvojene zidom. Ustav kaže da dioba uključuje **međusobnu suradnju i uzajamne provjere**. Primjer: Sabor nadzire Vladu, a Ustavni sud može ukinuti zakon koji je Sabor donio.' },
+        { kljuc: ['Zapamti razliku', '**Legitimnost** odgovara na pitanje: na temelju čega netko smije vladati? **Dioba vlasti** odgovara na pitanje: kako spriječiti da tko god vlada prisvoji svu moć?'] },
+        { primjer: {
+          id: 'pr-nacela', pokriva: ['PIG-09-011'],
+          q: 'Zamisli da stranka koja je pobijedila na izborima želi sama odlučivati u sudskim sporovima, uz obrazloženje da su je birali građani. Objasni što nije u redu.',
+          koraci: ['Izbori daju legitimnost za obavljanje određenih funkcija, ne za sve.', 'Sudbena vlast pripada sudovima, koji su samostalni i neovisni.', 'Kad bi većina sudila u sporovima, mogla bi presuđivati i u vlastitu korist.'],
+          odgovor: 'Izborna pobjeda ne ukida diobu vlasti. Legitimna vlast djeluje samo u granicama koje joj daje Ustav.',
+        } },
+        { primjer: {
+          id: 'pr-grane', pokriva: ['PIG-12-004'],
+          q: 'Odredi granu vlasti: a) Sabor donosi zakon o sigurnosti prometa, b) Vlada donosi uredbu za njegovo izvršenje, c) sud odlučuje u sporu nakon prometne nesreće.',
+          koraci: ['Donošenje zakona je stvaranje općeg pravila: zakonodavna vlast.', 'Uredba za izvršenje zakona služi njegovoj provedbi: izvršna vlast.', 'Odluka u konkretnom sporu je suđenje: sudbena vlast.'],
+          odgovor: 'a) zakonodavna, b) izvršna, c) sudbena',
+        } },
+        { provjera: { q: 'Koja rečenica najbolje opisuje uzajamne provjere?', o: ['Svaka grana radi bez ikakva utjecaja drugih.', 'Jedna grana vodi i ispravlja sve ostale.', 'Ovlasti jedne grane ograničavaju i nadziru druge.', 'Sve grane zajedno donose svaku sudsku presudu.'], t: 2, exp: 'Smisao provjera jest da nijedna grana ne djeluje bez ograničenja, ali svaka zadržava svoj posao.' } },
+      ],
+    },
+    {
+      id: 'sabor',
+      naslov: 'Hrvatski sabor i njegovi pomoćnici u nadzoru',
+      pokriva: ['PIG-09-009', 'PIG-09-010', 'PIG-12-001', 'PIG-12-002'],
+      blokovi: [
+        { p: 'Glavne su institucije vlasti Republike Hrvatske **Hrvatski sabor, Predsjednik Republike, Vlada i sudovi**. Uz njih ćeš upoznati **Ustavni sud**, koji čuva Ustav, te Državno odvjetništvo i pučkog pravobranitelja. Krenimo od Sabora.' },
+        { p: '**Hrvatski sabor** je predstavničko tijelo građana i nositelj zakonodavne vlasti. Ima jedan dom. Ustav propisuje od 100 do 160 zastupnika, a po važećim izbornim propisima bira ih se 151. Biraju se neposredno i tajno, na četiri godine. Sabor vodi predsjednik Sabora.' },
+        { tablica: { naslov: 'Važne nadležnosti Sabora', zaglavlje: ['Područje', 'Što Sabor čini'], redci: [
+          ['pravila', 'donosi zakone, odlučuje o donošenju i promjeni Ustava'],
+          ['novac', 'donosi državni proračun'],
+          ['nadzor', 'nadzire Vladu, može joj uskratiti povjerenje, osniva istražna povjerenstva'],
+          ['izbori i imenovanja', 'bira, među ostalim, suce Ustavnog suda i pučkog pravobranitelja'],
+          ['rat, mir i granice', 'odlučuje o ratu i miru te o promjeni granica'],
+          ['ostalo', 'raspisuje referendum, daje amnestiju, potvrđuje važne međunarodne ugovore'],
+        ] } },
+        { p: 'Zastupnici nemaju **obvezujući mandat**: birači ili stranka ne mogu im pravno narediti kako glasovati. Uživaju i **imunitet**, pa ne mogu kazneno odgovarati za mišljenje ili glasovanje u Saboru.' },
+        { p: '**Pučki pravobranitelj** opunomoćenik je Sabora za promicanje i zaštitu ljudskih prava. Bira ga Sabor na osam godina, a u radu je samostalan i neovisan. Može mu se obratiti svatko tko smatra da su mu prava povrijeđena nezakonitim ili nepravilnim radom državnih, lokalnih ili regionalnih tijela i tijela s javnim ovlastima. On nije sud i ne donosi presude.' },
+        { kljuc: ['Većine', 'Za mnoge odluke dovoljna je većina prisutnih, ako je na sjednici većina zastupnika. Proračun traži **većinu svih** zastupnika. Za neke odluke, primjerice izbor sudaca Ustavnog suda, traži se **dvotrećinska većina svih**.'] },
+        { primjer: {
+          id: 'pr-sabor', pokriva: ['PIG-09-010', 'PIG-12-002'],
+          q: 'Javnost traži da se ispita kako su potrošena sredstva za obnovu jedne škole. Koje ovlasti Sabor ima i kako bi ih mogao upotrijebiti?',
+          koraci: ['Zastupnici mogu postaviti pitanje Vladi ili nadležnom ministru.', 'Sabor može osnovati istražno povjerenstvo za pitanje od javnog interesa.', 'Ako je nadzor pokazao propuste u radu Vlade ili ministra, zastupnici mogu pokrenuti pitanje povjerenja.'],
+          odgovor: 'Sabor ima nadzorne ovlasti: zastupnička pitanja, istražno povjerenstvo i glasovanje o povjerenju. Kaznenu krivnju pritom ne utvrđuje Sabor, nego sud.',
+        } },
+        { primjer: {
+          id: 'pr-imena', pokriva: ['PIG-09-009', 'PIG-12-001'],
+          q: 'Imenuj instituciju: a) donosi državni proračun, b) vodi ga predsjednik Vlade, c) bira se neposredno na pet godina, d) rješava sporove među građanima.',
+          koraci: ['Proračun donosi predstavničko tijelo: Hrvatski sabor.', 'Predsjednik Vlade vodi Vladu Republike Hrvatske.', 'Mandat od pet godina ima Predsjednik Republike.', 'Sporove rješavaju tijela sudbene vlasti: sudovi.'],
+          odgovor: 'a) Hrvatski sabor, b) Vlada, c) Predsjednik Republike, d) sudovi',
+        } },
+        { provjera: { q: 'Komu se građanin može pritužiti ako smatra da mu je nepravilan rad državnog tijela povrijedio prava?', o: ['pučkom pravobranitelju', 'predsjedniku Sabora kao sucu', 'Hrvatskoj narodnoj banci', 'Državnom sudbenom vijeću'], t: 0, exp: 'Upravo je to zadaća pučkog pravobranitelja. Državno sudbeno vijeće bavi se sucima.' } },
+      ],
+    },
+    {
+      id: 'izvrsna',
+      naslov: 'Predsjednik Republike i Vlada',
+      pokriva: ['PIG-09-009', 'PIG-09-010', 'PIG-12-001', 'PIG-12-002'],
+      blokovi: [
+        { p: '**Predsjednik Republike** predstavlja i zastupa Hrvatsku u zemlji i inozemstvu. Brine se za redovito i usklađeno djelovanje i stabilnost državne vlasti te odgovara za obranu neovisnosti i cjelovitosti države. Građani ga biraju neposredno na pet godina, najviše dva puta. Nakon izbora podnosi ostavku na članstvo u stranci.' },
+        { p: '**Vlada** obavlja izvršnu vlast. Čine je predsjednik Vlade, jedan ili više potpredsjednika i ministri. Ministri vode pojedina područja, a članovi Vlade zajedno odgovaraju za njezine odluke. Svaki od njih osobno odgovara za svoje područje.' },
+        { tablica: { zaglavlje: ['Predsjednik Republike', 'Vlada'], redci: [
+          ['raspisuje izbore za Sabor i saziva prvo zasjedanje', 'predlaže zakone, državni proračun i završni račun'],
+          ['povjerava mandat za sastav Vlade', 'provodi zakone i druge odluke Sabora'],
+          ['vrhovni je zapovjednik oružanih snaga', 'donosi uredbe za izvršenje zakona'],
+          ['daje pomilovanja i dodjeljuje odlikovanja', 'usmjerava i nadzire državnu upravu'],
+          ['surađuje s Vladom u vanjskoj politici', 'vodi vanjsku i unutarnju politiku, brine o gospodarskom razvitku'],
+        ] } },
+        { p: 'U nekim poslovima Predsjednik Republike i Vlada moraju surađivati: u vanjskoj politici i u usmjeravanju rada sigurnosnih službi. Za dio predsjednikovih akata potreban je **supotpis** predsjednika Vlade, odnosno njegov dodatni potpis.' },
+        { p: 'Predsjednik Republike **proglašava zakone** u roku od osam dana od izglasavanja. Ako smatra da zakon nije u skladu s Ustavom, može pokrenuti postupak pred Ustavnim sudom. Sam ga ne može ukinuti.' },
+        { greske: ['„Predsjednik Republike vodi Vladu.” Vladu vodi predsjednik Vlade.', '„Pomilovanje i amnestija isto su.” Pomilovanje daje Predsjednik Republike, a amnestiju Sabor.', '„Vlada donosi zakone.” Vlada ih predlaže i provodi, a donosi ih Sabor. Uredbama Vlada može urediti neka pitanja iz djelokruga Sabora samo uz njegovo posebno ovlaštenje i u ustavnim granicama.'] },
+        { primjer: {
+          id: 'pr-izvrsna', pokriva: ['PIG-09-010', 'PIG-12-002'],
+          q: 'Ministarstvo pripremi prijedlog novog zakona o obrazovanju. Opiši put od prijedloga do provedbe i ulogu svake institucije.',
+          koraci: ['Vlada prijedlog utvrdi i uputi ga Saboru.', 'Sabor o njemu raspravlja i glasuje.', 'Predsjednik Republike proglašava izglasani zakon, a zakon se objavljuje u Narodnim novinama.', 'Vlada i državna uprava provode ga te prema potrebi donose provedbene propise.'],
+          odgovor: 'Vlada predlaže i provodi, Sabor donosi, a Predsjednik Republike proglašava zakon.',
+        } },
+        { primjer: {
+          id: 'pr-tko', pokriva: ['PIG-09-009', 'PIG-12-001'],
+          q: 'Koja institucija: a) povjerava mandat za sastav Vlade, b) predlaže državni proračun?',
+          koraci: ['Mandat za sastav Vlade ustavna je dužnost šefa države.', 'Proračun priprema i predlaže tijelo koje vodi izvršnu vlast.'],
+          odgovor: 'a) Predsjednik Republike, b) Vlada Republike Hrvatske',
+        } },
+        { provjera: { q: 'Predsjednik Republike misli da je upravo izglasani zakon neustavan. Što može učiniti?', o: ['Trajno zaustaviti zakon svojim vetom.', 'Sam izmijeniti sporne članke zakona.', 'Zatražiti ocjenu pred Ustavnim sudom nakon proglašenja.', 'Predati zakon Vladi da ga ukine.'], t: 2, exp: 'Ustav mu ne daje veto. Zakon proglašava, a zatim može pokrenuti ocjenu ustavnosti.' } },
+      ],
+    },
+    {
+      id: 'pravosude',
+      naslov: 'Sudovi, Ustavni sud i Državno odvjetništvo',
+      pokriva: ['PIG-09-009', 'PIG-09-010', 'PIG-12-001', 'PIG-12-002', 'PIG-12-004'],
+      blokovi: [
+        { p: '**Sudbenu vlast obavljaju sudovi.** Ona je samostalna i neovisna. Sudovi sude na temelju Ustava, zakona, međunarodnih ugovora i drugih važećih izvora prava. Postoje redovni sudovi (općinski i županijski), specijalizirani sudovi (primjerice trgovački i upravni) te **Vrhovni sud** kao najviši sud. On osigurava jedinstvenu primjenu prava.' },
+        { p: 'Sudačka je dužnost stalna, do sedamdesete godine, uz iznimke propisane Ustavom. Suce i predsjednike sudova imenuje i razrješava **Državno sudbeno vijeće**. Iznimka je predsjednik Vrhovnog suda: bira ga Sabor na prijedlog Predsjednika Republike.' },
+        { p: '**Ustavni sud** nije dio sudbene vlasti: Ustav ga uređuje u posebnom poglavlju, izvan triju grana. Ima 13 sudaca, koje Sabor bira dvotrećinskom većinom svih zastupnika na osam godina. Ocjenjuje jesu li zakoni u skladu s Ustavom, odlučuje o ustavnim tužbama, rješava sukobe nadležnosti među granama vlasti i nadzire ustavnost i zakonitost izbora.' },
+        { p: '**Državno odvjetništvo** samostalno je i neovisno pravosudno tijelo. Postupa protiv počinitelja kaznenih i drugih kažnjivih djela, štiti imovinu države i podnosi pravna sredstva za zaštitu Ustava i prava. Ono **ne sudi**. Glavnog državnog odvjetnika imenuje Sabor na prijedlog Vlade, na četiri godine.' },
+        { tablica: { zaglavlje: ['Tijelo', 'Glavno pitanje kojim se bavi', 'Donosi li presudu u kaznenom predmetu?'], redci: [
+          ['sud', 'Tko je u sporu u pravu i je li optuženik kriv?', 'da'],
+          ['Državno odvjetništvo', 'Treba li nekoga kazneno goniti?', 'ne'],
+          ['Ustavni sud', 'Poštuje li se Ustav?', 'ne vodi kaznena suđenja'],
+          ['pučki pravobranitelj', 'Jesu li tijela vlasti povrijedila nečija prava?', 'ne'],
+        ] } },
+        { primjer: {
+          id: 'pr-sud', pokriva: ['PIG-09-010', 'PIG-12-002', 'PIG-12-004'],
+          q: 'Policija sumnja da je službenik primio mito. Objasni ulogu Državnog odvjetništva i suda te odredi kojoj grani vlasti pripada presuda.',
+          koraci: ['Državno odvjetništvo vodi kazneni progon i pred sudom zastupa optužbu.', 'Sud izvodi i ocjenjuje dokaze.', 'O krivnji i kazni odlučuje sud presudom. Do pravomoćne presude osoba se smatra nedužnom.'],
+          odgovor: 'Odvjetništvo progoni, sud sudi. Presuda je akt sudbene vlasti.',
+        } },
+        { primjer: {
+          id: 'pr-cuvari', pokriva: ['PIG-09-009', 'PIG-12-001'],
+          q: 'Imenuj tijelo: a) najviši sud, b) tijelo koje može ukinuti neustavan zakon, c) tijelo koje imenuje suce.',
+          koraci: ['Jedinstvenu primjenu prava na vrhu sudskog sustava osigurava Vrhovni sud.', 'Ustavnost zakona ocjenjuje Ustavni sud.', 'O imenovanju sudaca odlučuje Državno sudbeno vijeće.'],
+          odgovor: 'a) Vrhovni sud, b) Ustavni sud, c) Državno sudbeno vijeće',
+        } },
+        { provjera: { q: 'Koja je tvrdnja o Ustavnom sudu točna?', o: ['To je najviši sud za sve kaznene žalbe.', 'Može ukinuti zakon koji nije u skladu s Ustavom.', 'Predlaže Saboru zakone i državni proračun.', 'Njegove suce imenuje Državno sudbeno vijeće.'], t: 1, exp: 'Ustavni sud čuva ustavnost. Njegove suce bira Sabor, a najviši je sud Vrhovni.' } },
+      ],
+    },
+    {
+      id: 'parlament',
+      naslov: 'Parlamentarni sustav u praksi',
+      pokriva: ['PIG-12-005', 'PIG-12-004', 'PIG-09-011'],
+      blokovi: [
+        { p: 'U **parlamentarnom sustavu** Vlada opstaje dok ima povjerenje parlamenta. Hrvatska ima takav sustav, osobito od ustavnih promjena 2000. godine. Predsjednika Republike ipak biraju građani neposredno, ali Vlada za svoj rad odgovara Saboru, a ne njemu.' },
+        { p: 'Vlada nastaje u nekoliko koraka. Građani biraju Sabor. Predsjednik Republike nakon konzultacija povjerava mandat osobi koja uživa potporu većine svih zastupnika. Mandatar predlaže članove Vlade i program. Vlada stupa na dužnost kad joj povjerenje iskaže **većina svih zastupnika**.' },
+        { p: 'Povjerenje se može i izgubiti. Najmanje **jedna petina** zastupnika može pokrenuti pitanje povjerenja predsjedniku Vlade, pojedinom ministru ili cijeloj Vladi. Glasovanje može zatražiti i sam predsjednik Vlade. Nepovjerenje je izglasano ako za njega glasa većina svih zastupnika.' },
+        { p: 'Sabor se može sam raspustiti odlukom većine svih zastupnika. Predsjednik Republike raspušta ga samo u slučajevima koje određuje Ustav. Mora to učiniti ako se nakon pada Vlade u roku od 30 dana ne izglasa povjerenje novoj. Može to učiniti i ako proračun nije donesen u roku od 120 dana od predlaganja, ali tada na prijedlog Vlade i uz supotpis njezina predsjednika, nakon savjetovanja s klubovima zastupnika.' },
+        { kljuc: ['Lanac legitimnosti i odgovornosti', 'Birači → Sabor → Vlada. Legitimnost ide od birača prema vlasti, a odgovornost se vraća istim putem: Vlada odgovara Saboru, a zastupnici na izborima biračima.'] },
+        { savjet: ['Kako prepoznati parlamentarni sustav', 'Ne pitaj samo bira li se predsjednik neposredno. Pitaj: **tko može srušiti Vladu?** Ako je to parlament, to je ključno parlamentarno obilježje.'] },
+        { primjer: {
+          id: 'pr-povjerenje', pokriva: ['PIG-12-005', 'PIG-09-011'],
+          q: 'Sabor ima 151 zastupnika. Na sjednici je 140 zastupnika, a za nepovjerenje Vladi glasa ih 72, protiv 68. Je li Vlada izgubila povjerenje i što to pokazuje?',
+          koraci: ['Većina svih od 151 zastupnika iznosi najmanje 76.', 'Za nepovjerenje je glasalo 72, što je manje od 76.', 'Nije dovoljno imati više glasova za nego protiv.'],
+          odgovor: 'Vlada ostaje. Primjer pokazuje da njezin opstanak ovisi o Saboru, koji legitimnost ima od birača.',
+        } },
+        { primjer: {
+          id: 'pr-trodioba', pokriva: ['PIG-12-004', 'PIG-12-005'],
+          q: 'U parlamentarnom sustavu Vladu obično podupire ista većina koja donosi zakone. Znači li to da nema diobe vlasti?',
+          koraci: ['Zakonodavna i izvršna vlast politički su povezane, ali imaju različite nadležnosti.', 'Oporba i Sabor mogu nadzirati Vladu.', 'Sudovi su neovisni, a Ustavni sud može ukinuti neustavan zakon.'],
+          odgovor: 'Ne. Trodioba postoji, uz suradnju i uzajamne provjere.',
+        } },
+        { savjet: ['Provjereno 26. 12. 2026.', 'Izvori: Ustav Republike Hrvatske (pročišćeni tekst NN 85/10 s promjenom NN 5/14), Zakon o Vladi Republike Hrvatske (NN 150/11, 119/14, 93/16, 116/18, 80/22, 78/24), Zakon o sudovima (NN 28/13 s izmjenama do NN 136/25). Prije ispita provjeri je li bilo izmjena.'] },
+      ],
+    },
+  ],
+
+  vjezbe: [
+    {
+      id: 'vj-imenuj', vrsta: 'razvrstaj', naslov: 'Imenuj instituciju', q: 'Za svaki opis imenuj instituciju vlasti Republike Hrvatske.',
+      pokriva: ['PIG-09-009', 'PIG-12-001'],
+      skupine: ['Hrvatski sabor', 'Predsjednik Republike', 'Vlada', 'Sudovi'],
+      stavke: [
+        ['Daje amnestiju za kaznena djela.', 0, 'Amnestija je nadležnost Sabora, za razliku od pomilovanja.'],
+        ['Daje pomilovanja.', 1, 'Pomilovanje je ustavna ovlast Predsjednika Republike.'],
+        ['Usmjerava i nadzire rad državne uprave.', 2, 'Državna uprava pripada izvršnoj vlasti koju vodi Vlada.'],
+        ['Presuđuje u sporu dvoje susjeda.', 3, 'Konkretne sporove rješava sudbena vlast.'],
+        ['Predlaže državni proračun.', 2, 'Vlada ga predlaže, a Sabor donosi.'],
+        ['Donosi državni proračun.', 0, 'Proračun donosi Sabor većinom svih zastupnika.'],
+      ],
+    },
+    {
+      id: 'vj-opisi', vrsta: 'otvoreni', naslov: 'Opiši i objasni', q: 'Opiši Hrvatski sabor, Vladu i sudove: za svaku instituciju navedi sastav ili način izbora i objasni dvije nadležnosti.',
+      pokriva: ['PIG-09-010', 'PIG-12-002'],
+      kriteriji: ['Sabor: predstavničko tijelo izabrano na četiri godine i dvije nadležnosti, primjerice zakoni i proračun.', 'Vlada: predsjednik, potpredsjednici i ministri, uz povjerenje Sabora, i dvije nadležnosti, primjerice provedba zakona i vođenje politike.', 'Sudovi: samostalni i neovisni, suce imenuje Državno sudbeno vijeće, sude i osiguravaju primjenu prava.', 'Nadležnosti nisu pripisane krivoj instituciji.'],
+      ogledni: 'Sabor je predstavničko tijelo koje građani biraju na četiri godine. Donosi zakone i državni proračun. Vladu čine predsjednik, potpredsjednici i ministri, a treba povjerenje Sabora. Provodi zakone i predlaže proračun. Sudovi su samostalni i neovisni, a suce imenuje Državno sudbeno vijeće. Rješavaju sporove i odlučuju o krivnji u kaznenim predmetima, na temelju Ustava i zakona.',
+    },
+    {
+      id: 'vj-trodioba', vrsta: 'razvrstaj', naslov: 'Koja je to grana', q: 'Identificiraj kojoj grani vlasti pripada svaka radnja.',
+      pokriva: ['PIG-12-004'],
+      skupine: ['zakonodavna', 'izvršna', 'sudbena'],
+      stavke: [
+        ['Sabor mijenja zakon o radu.', 0, 'Mijenjanje zakona je stvaranje općih pravila.'],
+        ['Vlada donosi uredbu za izvršenje zakona.', 1, 'Uredba služi provedbi zakona.'],
+        ['Županijski sud odlučuje o žalbi na presudu.', 2, 'Odlučivanje o žalbi dio je suđenja.'],
+        ['Ministarstvo provodi program obnove cesta.', 1, 'Ministarstva su dio izvršne vlasti i državne uprave.'],
+        ['Trgovački sud presuđuje u sporu dvaju poduzeća.', 2, 'Trgovački je sud specijalizirani sud.'],
+      ],
+    },
+    {
+      id: 'vj-vlada', vrsta: 'poredaj', naslov: 'Put do nove Vlade', q: 'Poredaj korake od izbora do Vlade na dužnosti i prati kako radi parlamentarni sustav.',
+      pokriva: ['PIG-12-005', 'PIG-09-011'],
+      niz: ['Građani biraju zastupnike u Sabor', 'Novi se Sabor konstituira', 'Predsjednik Republike povjerava mandat za sastav Vlade', 'Mandatar Saboru predstavlja Vladu i program', 'Većina svih zastupnika iskazuje povjerenje', 'Donose se rješenja o imenovanju'],
+      exp: 'Legitimnost kreće od birača, a Vlada stupa na dužnost tek uz povjerenje Sabora. Predsjednik Republike povjerava mandat, ali Vladu ne može postaviti bez te većine. Izniman put, privremena nestranačka vlada i novi izbori, slijedi samo ako Vladu nije moguće sastaviti.',
+    },
+    {
+      id: 'vj-vecine', vrsta: 'racun', naslov: 'Koliko je glasova dovoljno', q: 'Sabor ima 151 zastupnika. Izračunaj najmanji cijeli broj zastupnika za svaku radnju.',
+      pokriva: ['PIG-09-010', 'PIG-12-005'],
+      polja: [['povjerenje Vladi', 76, 'zastupnika', 0], ['pokretanje pitanja povjerenja', 31, 'zastupnika', 0], ['izbor suca Ustavnog suda', 101, 'glasova', 0]],
+      koraci: ['Većina svih: više od polovice od 151, dakle 76.', 'Jedna petina od 151 iznosi 30,2, pa treba najmanje 31 zastupnik.', 'Dvije trećine od 151 iznose približno 100,7, pa treba najmanje 101 glas.'],
+      exp: 'Zaokružuje se naviše, jer manji broj ne doseže propisani udio. Što je odluka osjetljivija, to je potrebna šira potpora.',
+    },
+    {
+      id: 'vj-nacela', vrsta: 'otvoreni', naslov: 'Objasni dva načela', q: 'Vlada ima čvrstu većinu u Saboru. Objasni zašto to nije dovoljno da radi što god želi. Upotrijebi načelo legitimnosti i načelo diobe vlasti.',
+      pokriva: ['PIG-09-011', 'PIG-12-004', 'PIG-12-005'],
+      kriteriji: ['Legitimnost potječe od naroda preko izbora i povjerenja Sabora, ali vrijedi u granicama Ustava i zakona.', 'Navedene su tri grane vlasti i neovisnost sudova.', 'Naveden je barem jedan mehanizam provjere, primjerice Ustavni sud, pitanje povjerenja ili istražno povjerenstvo.'],
+      ogledni: 'Vlada je legitimna jer ima povjerenje Sabora, koji su izabrali građani. To joj ne daje neograničenu moć. Vlast je podijeljena na zakonodavnu, izvršnu i sudbenu. Vlada mora poštovati zakone, Sabor je nadzire, sudovi neovisno sude, a Ustavni sud može ukinuti neustavan zakon.',
+    },
+  ],
+
+  kviz: [
+    { q: 'Što znači da vlast u Hrvatskoj proizlazi iz naroda?', o: ['Narod sve državne odluke donosi izravno, i to isključivo na referendumu.', 'Temelj vlasti je volja građana, izražena izborom i odlučivanjem.', 'Suci moraju presuditi onako kako traži većina.', 'Vlada ne mora odgovarati Saboru.'], t: 1, pokriva: ['PIG-09-011'], exp: 'Narod vlast ostvaruje izborom predstavnika i neposrednim odlučivanjem, u granicama Ustava.' },
+    { q: 'Koja je svrha diobe vlasti?', o: ['ubrzati svaku odluku države', 'dati Vladi nadzor nad sudskim presudama', 'spriječiti da se sva moć skupi na jednom mjestu', 'potpuno ukinuti svaku suradnju među državnim tijelima'], t: 2, pokriva: ['PIG-09-011'], exp: 'Dioba ograničava moć, a pritom predviđa suradnju i uzajamne provjere.' },
+    { q: 'Koji niz sadrži samo institucije s ovlastima na državnoj razini?', o: ['Sabor, Vlada, Vrhovni sud', 'gradsko vijeće, gradonačelnik, Sabor', 'županija, općina, Ustavni sud', 'Vlada, župan, općinski načelnik'], t: 0, pokriva: ['PIG-09-009', 'PIG-12-001'], exp: 'Gradska, općinska i županijska tijela pripadaju lokalnoj i područnoj samoupravi.' },
+    { q: 'Tko donosi državni proračun?', o: ['Vlada', 'Predsjednik Republike', 'Hrvatska narodna banka', 'Hrvatski sabor'], t: 3, pokriva: ['PIG-09-010'], exp: 'Vlada proračun predlaže, a Sabor ga donosi većinom svih zastupnika.' },
+    { q: 'Koja je ovlast Predsjednika Republike?', o: ['donošenje zakona većinom glasova zastupnika', 'vrhovno zapovijedanje oružanim snagama', 'imenovanje sudaca općinskih sudova', 'ukidanje neustavnih zakona'], t: 1, pokriva: ['PIG-09-010'], exp: 'Zakone donosi Sabor, suce imenuje Državno sudbeno vijeće, a zakone ukida Ustavni sud.' },
+    { q: 'Koji opis odgovara Vladi Republike Hrvatske?', o: ['predstavničko tijelo koje ima od 100 do 160 članova', 'trinaest sudaca koje Sabor bira na osam godina', 'predsjednik, potpredsjednici i ministri koji obavljaju izvršnu vlast', 'samostalno tijelo koje kazneno goni počinitelje'], t: 2, pokriva: ['PIG-12-002'], exp: 'Ostali opisi odnose se na Sabor, Ustavni sud i Državno odvjetništvo.' },
+    { q: 'Što radi Državno odvjetništvo?', o: ['postupa protiv počinitelja kaznenih djela', 'presuđuje je li optuženik kriv', 'bira suce Ustavnog suda', 'donosi uredbe za izvršenje zakona'], t: 0, pokriva: ['PIG-12-002', 'PIG-09-010'], exp: 'Odvjetništvo je samostalno pravosudno tijelo koje progoni, a krivnju utvrđuje sud.' },
+    { q: 'Sud presuđuje u sporu o naknadi štete. Koja je to vlast?', o: ['zakonodavna', 'izvršna', 'predstavnička', 'sudbena'], t: 3, pokriva: ['PIG-12-004'], exp: 'Rješavanje konkretnog spora zadaća je sudbene vlasti.' },
+    { q: 'Što najjasnije pokazuje parlamentarni sustav u Hrvatskoj?', o: ['Predsjednika biraju građani.', 'Vlada ovisi o povjerenju Sabora.', 'Sudovi su neovisni u suđenju.', 'Županije imaju svoje skupštine.'], t: 1, pokriva: ['PIG-12-005'], exp: 'Odgovornost Vlade parlamentu bitno je obilježje parlamentarizma.' },
+    { q: 'Koliko je zastupnika potrebno da pokrene pitanje povjerenja Vladi?', o: ['najmanje jedna desetina', 'većina prisutnih', 'najmanje jedna petina', 'dvije trećine svih'], t: 2, pokriva: ['PIG-12-005'], exp: 'Za pokretanje treba petina zastupnika, a za izglasavanje nepovjerenja većina svih. Desetina je dovoljna za interpelaciju.' },
+    { q: 'Koje tijelo imenuje i razrješava većinu sudaca?', o: ['Državno sudbeno vijeće', 'Ministarstvo pravosuđa', 'Predsjednik Republike', 'Državno odvjetništvo'], t: 0, pokriva: ['PIG-09-009', 'PIG-12-002'], exp: 'Državno sudbeno vijeće samostalno je tijelo koje čuva neovisnost sudbene vlasti.' },
+    { q: 'Koja institucija nije sud, a štiti prava građana kao opunomoćenik Sabora?', o: ['Ustavni sud', 'Vrhovni sud', 'Državno sudbeno vijeće', 'pučki pravobranitelj'], t: 3, pokriva: ['PIG-12-001', 'PIG-09-009'], exp: 'Pučki pravobranitelj promiče i štiti ljudska prava i samostalan je u radu.' },
+  ],
+
+  kartice: [
+    ['legitimnost', 'opravdan temelj vlasti; u demokraciji pristanak građana i djelovanje u skladu s Ustavom'],
+    ['dioba vlasti', 'podjela na zakonodavnu, izvršnu i sudbenu, uz suradnju i uzajamne provjere'],
+    ['Hrvatski sabor', 'predstavničko tijelo građana i nositelj zakonodavne vlasti'],
+    ['Vlada', 'nositelj izvršne vlasti: predsjednik, potpredsjednici i ministri'],
+    ['Predsjednik Republike', 'šef države, neposredno biran na pet godina; vrhovni zapovjednik oružanih snaga'],
+    ['Vrhovni sud', 'najviši sud; osigurava jedinstvenu primjenu prava'],
+    ['Ustavni sud', 'trinaest sudaca; štiti Ustav i može ukinuti neustavan zakon'],
+    ['Državno sudbeno vijeće', 'neovisno tijelo koje imenuje i razrješava suce, osim izbora predsjednika Vrhovnog suda'],
+    ['Državno odvjetništvo', 'samostalno pravosudno tijelo koje kazneno goni i štiti imovinu države'],
+    ['pučki pravobranitelj', 'opunomoćenik Sabora za zaštitu ljudskih prava'],
+    ['parlamentarni sustav', 'Vlada ovisi o povjerenju parlamenta i njemu odgovara'],
+    ['supotpis', 'dodatni potpis kojim predsjednik Vlade ili Sabora sudjeluje u aktu'],
+  ],
+
+  sazetak: [
+    ['Dva načela', '**Legitimnost:** vlast proizlazi iz naroda. **Dioba:** zakonodavna, izvršna i sudbena vlast međusobno se provjeravaju.'],
+    ['Sabor', 'Donosi Ustav i zakone te proračun, nadzire Vladu, odlučuje o ratu i miru. Mandat traje četiri godine.'],
+    ['Predsjednik i Vlada', 'Predsjednik predstavlja državu i zapovijeda vojskom. Vlada predlaže i provodi zakone i vodi politiku.'],
+    ['Sudovi i čuvari prava', 'Sudovi sude. Ustavni sud čuva Ustav. Državno odvjetništvo progoni. Pučki pravobranitelj štiti prava, ali ne presuđuje.'],
+    ['Parlamentarizam', 'Vlada treba povjerenje većine svih zastupnika i odgovara Saboru.'],
+  ],
+
+  ciljevi: [
+    ['Imenujem institucije vlasti Republike Hrvatske.', ['PIG-09-009', 'PIG-12-001']],
+    ['Opisujem institucije i objašnjavam njihove nadležnosti.', ['PIG-09-010', 'PIG-12-002']],
+    ['Objašnjavam načelo diobe i načelo legitimnosti vlasti.', ['PIG-09-011']],
+    ['Identificiram trodiobu vlasti na primjerima iz Hrvatske.', ['PIG-12-004']],
+    ['Objašnjavam parlamentarni politički sustav Republike Hrvatske.', ['PIG-12-005']],
+  ],
+
+  provjera: {
+    datum: '2026-12-26',
+    izvori: [
+      ['Ustav Republike Hrvatske, pročišćeni tekst', 'https://www.zakon.hr/z/94/ustav-republike-hrvatske'],
+      ['Zakon o Vladi Republike Hrvatske, pročišćeni tekst', 'https://www.zakon.hr/z/170/zakon-o-vladi-republike-hrvatske'],
+      ['Zakon o sudovima', 'https://www.zakon.hr/z/122/zakon-o-sudovima'],
+    ],
+  },
+}
+
+export default poglavlje

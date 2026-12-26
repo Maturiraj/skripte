@@ -54,7 +54,19 @@ export default function Vjezbe({ slug, chapter }) {
     const selected = tasks.findIndex(t => t.id === (location.hash.slice(1) || last))
     setIndex(Math.max(0, selected))
     setWork(saved)
+    setShow(false)
     setReady(true)
+
+    function followLink() {
+      const next = tasks.findIndex(t => t.id === location.hash.slice(1))
+      if (next < 0) return
+      setIndex(next)
+      setShow(false)
+      heading.current?.focus()
+      heading.current?.scrollIntoView({ block: 'start' })
+    }
+    window.addEventListener('hashchange', followLink)
+    return () => window.removeEventListener('hashchange', followLink)
   }, [tasks, prefix])
 
   function go(next) {

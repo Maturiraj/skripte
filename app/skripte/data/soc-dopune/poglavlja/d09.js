@@ -1,0 +1,257 @@
+// S-D09 · Čimbenici socijalizacije i njihov utjecaj. Oznake u `pokriva` su iz ../katalog.json.
+// Tekst, primjeri i zadatci su autorski; osobe i situacije u primjerima su izmišljene.
+const poglavlje = {
+  broj: 9,
+  oznaka: 'S-D09',
+  naslov: 'Čimbenici socijalizacije i njihov utjecaj',
+  uvod: 'Dvoje djece iz iste ulice mogu odrasti u vrlo različite ljude. Na njih djeluju nasljedne osobine, obitelj, škola, vršnjaci, mediji, religija, posao i širi društveni uvjeti. U ovom poglavlju učiš razlikovati te čimbenike i objasniti kako oblikuju pojedinca, zajedno ili jedan protiv drugoga.',
+  trajanje: '75 min',
+
+  dijagnostika: [
+    { q: 'Što od navedenoga pripada biološkim čimbenicima razvoja pojedinca?', o: ['kućni red u obitelji', 'nasljedne dispozicije', 'pravila školskoga ponašanja', 'običaji lokalne zajednice'], t: 1, exp: 'Nasljedne dispozicije osoba dobiva biološki. Ostalo se uči u društvenoj okolini.', lekcija: 'cimbenici' },
+    { q: 'Koji pojam označuje ono što škola prenosi a da to nije zapisano u nastavnom planu?', o: ['skriveni kurikulum', 'obvezni kurikulum', 'resocijalizacija', 'primarna skupina'], t: 0, exp: 'Skriveni kurikulum obuhvaća nenapisana očekivanja, primjerice točnost, čekanje na red i odnos prema autoritetu.', lekcija: 'obitelj-skola' },
+    { q: 'Po čemu se skupina vršnjaka bitno razlikuje od obitelji i škole?', o: ['Nema nikakva pravila ponašanja.', 'Djeluje samo u ranom djetinjstvu.', 'Članovi su u njoj uglavnom ravnopravni.', 'Članstvo se u njoj stječe rođenjem.'], t: 2, exp: 'Među vršnjacima nema zadanoga odraslog autoriteta, pa se pravila češće dogovaraju i provjeravaju među jednakima.', lekcija: 'vrsnjaci-mediji' },
+    { q: 'Što čovjek ponajprije usvaja socijalizacijom na radnome mjestu?', o: ['materinski jezik', 'prve emocionalne veze', 'nasljedne osobine', 'očekivanja profesionalne uloge'], t: 3, exp: 'Na poslu se uče pravila struke, odnos prema hijerarhiji i suradnja s kolegama.', lekcija: 'religija-rad' },
+    { q: 'Obitelj djetetu govori jedno, a društvo vršnjaka suprotno. Što je sociološki najtočnije očekivati?', o: ['Uvijek prevlada obitelj jer je bila prva.', 'Ishod ovisi o okolnostima i o samoj osobi.', 'Uvijek prevladaju vršnjaci jer su bliži dobi.', 'Oba se utjecaja u potpunosti ponište.'], t: 1, exp: 'Čimbenici ne djeluju mehanički. Važni su bliskost odnosa, životno razdoblje, tema i izbor same osobe.', lekcija: 'utjecaj' },
+  ],
+
+  lekcije: [
+    {
+      id: 'cimbenici',
+      naslov: 'Što sve sudjeluje u socijalizaciji',
+      pokriva: ['SOC-11-010', 'SOC-11-011'],
+      blokovi: [
+        { p: '**Čimbenici socijalizacije** su sve ono što utječe na to kako će pojedinac usvojiti jezik, norme, vrijednosti i uloge i kakav će identitet razviti. Pritom razlikujemo dvije velike skupine: **biološke** i **društvene** čimbenike.' },
+        { p: '**Biološki čimbenici** su nasljeđe i tjelesne osobine: građa mozga, temperament, neke sposobnosti, zdravlje i tempo sazrijevanja. Oni postavljaju mogućnosti i ograničenja. **Društveni čimbenici** su ljudi, skupine, institucije i uvjeti života u kojima se te mogućnosti razvijaju. Dijete se rađa sa sposobnošću da nauči govoriti, ali hoće li govoriti hrvatski, japanski ili znakovni jezik ovisi o okolini.' },
+        { p: 'Ljude, skupine i ustanove koji izravno prenose obrasce ponašanja nazivamo **agensima** (nositeljima) socijalizacije. To su primjerice obitelj, škola, vršnjaci, mediji, vjerska zajednica i radna sredina. Pojam čimbenika je širi: uključuje i ono što nije nositelj, poput nasljeđa, imovinskoga stanja obitelji ili mjesta stanovanja.' },
+        { tablica: { zaglavlje: ['Vrsta utjecaja', 'Što znači', 'Primjer'], redci: [
+          ['namjeran', 'netko želi nekoga nečemu naučiti', 'otac uči kćer da pozdravi susjede'],
+          ['nenamjeran', 'uči se promatranjem i oponašanjem', 'dijete preuzme način na koji se roditelji svađaju i mire'],
+          ['formalan', 'u ustanovi, po propisanim pravilima i programu', 'sat u školi, obuka za novoga zaposlenika'],
+          ['neformalan', 'u svakodnevnim odnosima, bez programa', 'razgovor s prijateljima na odmoru'],
+        ] } },
+        { p: 'Nijedna skupina čimbenika ne djeluje sama. Istraživanja, među njima i istraživanja blizanaca, pokazuju da na mnoge osobine utječu i geni i okolina, a njihovi se učinci isprepleću. Primjerice, dijete s izrazitim sluhom za glazbu može tu sposobnost razviti ako ga netko potiče i ako ima pristup instrumentu. Bez toga ona može ostati neprimijećena.' },
+        { kljuc: ['Nasljeđe i okolina', 'Pitanje nije „geni **ili** društvo”, nego **kako zajedno djeluju**. Biologija daje mogućnost, a društveni čimbenici utječu na to hoće li se i u kojem obliku ona razviti.'] },
+        { primjer: {
+          id: 'pr-blizanci', pokriva: ['SOC-11-010', 'SOC-11-011'],
+          q: 'Izmišljeni primjer: jednojajčani blizanci Luka i Filip odvojeni su kao bebe. Luka odrasta u obitelji glazbenika, a Filip u obitelji koja vodi ribarski obrt. Obojica su živahni i brzo uče melodije, ali Luka svira violinu, a Filip odlično popravlja mreže i upravlja brodicom. Koji se čimbenici vide i kako djeluju?',
+          koraci: ['Sličnosti (živahnost, lako pamćenje melodija) mogu se povezati s istim nasljeđem.', 'Razlike u vještinama povezane su s obitelji: svaka je poticala i pokazivala drukčije aktivnosti.', 'Ista se sklonost kod jednoga razvila u glazbeno umijeće, a kod drugoga je ostala uglavnom neiskorištena.'],
+          odgovor: 'Vide se biološki čimbenik (nasljedne dispozicije) i društveni čimbenik (obiteljska okolina). Nasljeđe pridonosi sličnostima, a okolina usmjerava razvoj, pa nijedno samo ne objašnjava kakvi su blizanci postali.',
+        } },
+        { greske: ['„Temperament dijete uči u školi.” Temperament ima snažnu biološku osnovu, a okolina utječe na to kako se on izražava.', '„Agens i čimbenik su posve isto.” Svaki je agens čimbenik, ali nije svaki čimbenik agens: nasljeđe ili prihod obitelji ništa sami ne poučavaju.'] },
+        { provjera: { q: 'Što je od navedenoga čimbenik socijalizacije, ali nije njezin agens?', o: ['učiteljica razredne nastave', 'skupina prijatelja iz kvarta', 'visina prihoda u kućanstvu', 'trener u sportskome klubu'], t: 2, exp: 'Prihod utječe na uvjete odrastanja, ali nije osoba, skupina ni ustanova koja prenosi norme.' } },
+      ],
+    },
+    {
+      id: 'obitelj-skola',
+      naslov: 'Obitelj i škola',
+      pokriva: ['SOC-11-010', 'SOC-11-011'],
+      blokovi: [
+        { p: '**Obitelj** je u pravilu prvi i vrlo snažan agens. U njoj dijete stječe jezik, osjećaj sigurnosti, prve predodžbe o dobrom i lošem te o tome što znači biti dijete, brat ili sestra. Utječe izravnim poukama, nagradama i kaznama, ali i primjerom koji odrasli daju. Ulogu obitelji mogu imati i udomiteljska obitelj ili druge osobe koje trajno skrbe o djetetu.' },
+        { p: 'Obitelji se međusobno razlikuju, pa se razlikuje i ono što djeca iz njih nose. Važni su **način odgoja**, odnosi među članovima, obrazovanje roditelja, vrijeme i novac kojima obitelj raspolaže. Znanja, navike i način izražavanja stečeni kod kuće zovemo **kulturnim kapitalom**. U školi se dijete naviknuto na čitanje i raspravu često lakše snalazi, iako nije nužno sposobnije od drugih.' },
+        { autor: { ime: 'Pierre Bourdieu', razdoblje: '1930–2002', djelo: '*Reprodukcija* (s Jean-Claudeom Passeronom, 1970.)', teza: 'Škola cijeni kulturni kapital koji djeca iz povlaštenijih obitelji već donose od kuće, pa može obnavljati društvene nejednakosti.', pojmovi: ['kulturni kapital', 'habitus', 'reprodukcija'], prigovor: 'Naglašava prenošenje nejednakosti, a slabije objašnjava učenike koji uspiju unatoč nepovoljnim uvjetima.' } },
+        { p: '**Škola** je glavni agens formalnoga obrazovanja. U njoj dijete prvi put dugotrajno djeluje u ustanovi u kojoj za sve vrijede ista pravila i u kojoj ga se procjenjuje po uspjehu, a ne samo voli zato što je „naše”. Uz znanja iz predmeta, koja čine **službeni kurikulum**, škola prenosi i **skriveni kurikulum**: točnost, čekanje na red, natjecanje i suradnju, odnos prema autoritetu.' },
+        { usporedba: { zaglavlje: ['Obilježje', 'Obitelj', 'Škola'], redci: [
+          ['odnosi', 'bliski i emocionalni', 'više službeni i usmjereni na ulogu'],
+          ['način prenošenja', 'ponajviše neformalan', 'formalan, po programu, ali i neformalan'],
+          ['mjerilo vrijednosti', 'dijete je važno kao osoba', 'ocjenjuje se postignuće prema zajedničkim mjerilima'],
+          ['što se osobito uči', 'jezik, povjerenje, temeljne navike i vrijednosti', 'znanja, pravila javnoga ponašanja, rad u skupini'],
+        ] } },
+        { p: 'Perspektive školu tumače različito. Funkcionalistička ističe da ona prenosi zajedničke vrijednosti i priprema za uloge u društvu. Konfliktna upozorava da škola može i ponavljati postojeće nejednakosti, primjerice kada nagrađuje navike koje djeca iz povlaštenijih obitelji već donose od kuće.' },
+        { primjer: {
+          id: 'pr-skola', pokriva: ['SOC-11-010', 'SOC-11-011'],
+          q: 'Izmišljeni primjer: Ema je kod kuće navikla da odluke predlaže i obrazlaže. Dino je naviknut da se roditeljima ne proturječi. Na satu nastavnica traži da učenici javno ospore jednu tvrdnju. Ema se odmah javlja, Dino šuti, iako se oboje dobro pripremilo. Objasni.',
+          koraci: ['Prepoznaj agense: obitelj (stečene navike) i škola (novo očekivanje).', 'Emine navike odgovaraju onome što nastavnica traži, pa se njezino znanje lako vidi.', 'Dino je kod kuće usvojio drukčiju normu odnosa prema autoritetu, pa mu javno osporavanje nije blisko.', 'Ako nastava trajno potiče obrazlaganje i nudi sigurne prilike, Dino tu vještinu može usvojiti.'],
+          odgovor: 'Razlika se može objasniti različitom obiteljskom socijalizacijom, a ne nužno razlikom u znanju. Škola može nagraditi ono što učenik donosi od kuće, ali ga može i naučiti novim obrascima.',
+        } },
+        { greske: ['„Škola samo prenosi gradivo.” Ona svakodnevnim redom i odnosima prenosi i norme i vrijednosti.', '„Kada krene škola, obitelj prestaje utjecati.” Ti agensi djeluju istodobno.'] },
+        { provjera: { q: 'Učenici nauče da se za riječ javlja rukom i čeka red, premda to nije tema nijednoga predmeta. Što je to?', o: ['primjer skrivenoga kurikuluma', 'primjer službenoga kurikuluma', 'primjer nasljedne dispozicije', 'primjer medijskoga utjecaja'], t: 0, exp: 'Pravilo se usvaja svakodnevnim životom škole, a nije sadržaj predmetnoga programa.' } },
+      ],
+    },
+    {
+      id: 'vrsnjaci-mediji',
+      naslov: 'Vršnjaci i mediji',
+      pokriva: ['SOC-11-010', 'SOC-11-011'],
+      blokovi: [
+        { p: '**Vršnjačka skupina** okuplja osobe slične dobi i položaja. Odnosi su u njoj ravnopravniji nego u obitelji i školi, pa se u njoj uči dogovarati, sklapati i prekidati prijateljstva, braniti mišljenje i živjeti s neslaganjem. Posebno je važna u adolescenciji, kada mladi grade samostalnost. Utječe pripadanjem i isključivanjem: tko slijedi norme skupine, dobiva priznanje, a tko ih krši, može biti ismijan ili odbačen. To zovemo **vršnjačkim pritiskom**.' },
+        { p: 'Utjecaj vršnjaka nije sam po sebi ni dobar ni loš. Ista potreba za pripadanjem može potaknuti volontiranje i učenje, ali i rizično ponašanje.' },
+        { p: '**Mediji** uključuju tisak, radio, televiziju i digitalne medije. Prikazuju uzore, životne stilove i predodžbe o tome što je normalno, uspješno ili lijepo, i o skupinama ljudi koje publika možda nikad nije srela. Ponavljanje istih prikaza može učvrstiti **stereotipe**. Mediji utječu i na to o čemu se uopće razgovara.' },
+        { p: 'Na **društvenim mrežama** korisnik nije samo primatelj. Objavljuje, komentira i dobiva brzu povratnu informaciju, pa se tu spajaju utjecaj medija i vršnjaka. Uz to sustavi preporučivanja odabiru sadržaj prema dotadašnjem ponašanju korisnika, zbog čega netko može stalno vidjeti slična stajališta i steći dojam da tako misle gotovo svi.' },
+        { kljuc: ['Publika nije prazna ploča', 'Isti sadržaj ne djeluje jednako na sve. Važni su dob, iskustvo, **medijska pismenost** i ljudi s kojima osoba o sadržaju razgovara.'] },
+        { izvor: { naslov: 'Iz dnevnika jedne maturantice', podrijetlo: 'Autorski tekst za vježbu; osoba je izmišljena.', tekst: 'Cijelo ljeto mi mreža nudi snimke s planina. U lipnju sam mislila da je to dosadno. U srpnju je ekipa krenula na Učku i nitko me nije pitao idem li, nego kad dolazim. Sad i ja objavljujem snimke s vrha.', pitanja: [['Kako djeluju mediji, a kako vršnjaci?', 'Mreža ponavlja iste prikaze i nudi uzor. Vršnjaci odlazak na izlet pretvaraju u očekivanje i nude pripadanje.'], ['Po čemu se vidi da autorica nije samo primateljica sadržaja?', 'I sama objavljuje snimke, pa postaje dio utjecaja na druge.']] } },
+        { primjer: {
+          id: 'pr-mreze', pokriva: ['SOC-11-010', 'SOC-11-011'],
+          q: 'Izmišljeni primjer: Nika prati videozapise o „savršenoj jutarnjoj rutini”. Prijateljice je počinju slijediti i jedna drugoj šalju snimke. Nika se osjeća lošom kad ne ustane u pet sati. Razdvoji utjecaj medija od utjecaja vršnjaka.',
+          koraci: ['Mediji nude uzor i predodžbu o tome kako izgleda „uspješna” osoba.', 'Sustav preporučivanja ponavlja slične snimke, pa se takva rutina čini uobičajenom.', 'Vršnjakinje od uzora stvaraju normu skupine: dijeljenje snimki donosi priznanje, a odstupanje nelagodu.', 'Razgovor s nekom drugom osobom ili provjera sadržaja mogli bi ublažiti učinak.'],
+          odgovor: 'Mediji daju obrazac i ponavljaju ga, a vršnjakinje mu daju društvenu težinu. Zajedno djeluju jače nego svaki zasebno, ali Nika ga može i kritički preispitati.',
+        } },
+        { greske: ['„Vršnjački je utjecaj uvijek negativan.” Skupina može poticati i poželjno ponašanje.', '„Mediji svakoga mijenjaju na isti način.” Publika sadržaj tumači, prihvaća ga djelomično ili ga odbacuje.'] },
+        { provjera: { q: 'Mladić prestane nositi omiljenu jaknu jer mu se društvo zbog nje ruga. Koji se mehanizam najjasnije vidi?', o: ['formalna pouka u ustanovi', 'nasljeđivanje temperamenta', 'profesionalna obuka na poslu', 'pritisak vršnjačke skupine'], t: 3, exp: 'Skupina ruganjem kažnjava odstupanje, a mladić se prilagođava da bi ostao prihvaćen.' } },
+      ],
+    },
+    {
+      id: 'religija-rad',
+      naslov: 'Religija, rad i druge sredine',
+      pokriva: ['SOC-11-010', 'SOC-11-011'],
+      blokovi: [
+        { p: '**Religija** socijalizira preko vjerske zajednice, obreda, pouke i obiteljske prakse. Nudi odgovore na pitanja smisla, moralne norme, blagdanski ritam godine i osjećaj pripadnosti. Njezin utjecaj može biti vidljiv i kod ljudi koji nisu vjernici, primjerice kroz običaje i neradne dane. Koliko će biti snažan, ovisi o tome koliko je religija prisutna u obitelji i zajednici te o osobnom odnosu prema vjeri. Proces u kojem religija gubi dio utjecaja na javni i svakodnevni život naziva se **sekularizacija**.' },
+        { p: '**Rad i radna sredina** socijaliziraju uglavnom odrasle. Novi zaposlenik uči zadatke, ali i ono što nitko možda nije zapisao: kako se obraća nadređenima, koliko se smije šaliti, kako se dijeli odgovornost. Time oblikuje **profesionalni identitet**. Gubitak posla ili umirovljenje zato mogu značiti i potrebu za novim navikama i drukčijom slikom o sebi.' },
+        { p: 'Utjecaj imaju i sportski klubovi, udruge, umjetničke skupine te država, koja zakonima i obveznim obrazovanjem određuje okvir u kojem drugi agensi djeluju. **Totalne institucije**, poput zatvora, nadziru gotovo cijeli dan štićenika i mogu poticati **resocijalizaciju**, to jest napuštanje dijela starih obrazaca i usvajanje novih.' },
+        { tablica: { zaglavlje: ['Čimbenik', 'Kako djeluje', 'Što osobito oblikuje'], redci: [
+          ['obitelj', 'bliskost, primjer, pohvala i kazna', 'jezik, povjerenje, temeljne vrijednosti'],
+          ['škola', 'program, ocjene, svakodnevna pravila', 'znanje, odnos prema pravilima i postignuću'],
+          ['vršnjaci', 'prihvaćanje i isključivanje među jednakima', 'samostalnost, stil, odnose s drugima'],
+          ['mediji', 'uzori, ponavljanje prikaza, odabir tema', 'predodžbe o svijetu i o sebi'],
+          ['religija', 'obredi, pouka, zajednica', 'moralne norme, smisao, pripadnost'],
+          ['rad', 'obuka, hijerarhija, primjer kolega', 'profesionalnu ulogu i identitet'],
+        ] } },
+        { primjer: {
+          id: 'pr-posao', pokriva: ['SOC-11-010', 'SOC-11-011'],
+          q: 'Izmišljeni primjer: Marta se zaposli u pekarnici. Od kuće je navikla da se posao obavlja temeljito, pa makar trajao dulje. U pekarnici su redovi dugi i kolege cijene brzinu. Nakon dva mjeseca Marta radi znatno brže. U župnom zboru, gdje pjeva, i dalje strpljivo uvježbava. Objasni.',
+          koraci: ['Prva navika potječe iz obiteljske socijalizacije.', 'Radna sredina novim očekivanjima, primjerom kolega i povratnom informacijom potiče brzinu.', 'Vjerska zajednica i zbor druga su sredina s drukčijim očekivanjima, pa ondje Marta postupa drukčije.'],
+          odgovor: 'Radna sredina promijenila je Martino ponašanje u profesionalnoj ulozi, ali nije izbrisala ranije obrasce. Pojedinac može prilagoditi ponašanje ulozi i sredini u kojoj se nalazi.',
+        } },
+        { provjera: { q: 'Nova medicinska sestra od kolegica nauči kako se mirno razgovara s uzrujanom obitelji. Koji je čimbenik ovdje u prvom planu?', o: ['radna sredina', 'biološko nasljeđe', 'masovni mediji', 'obitelj podrijetla'], t: 0, exp: 'Uči obrasce profesionalne uloge od ljudi s kojima radi.' } },
+      ],
+    },
+    {
+      id: 'utjecaj',
+      naslov: 'Kako čimbenici zajedno oblikuju pojedinca',
+      pokriva: ['SOC-11-011', 'SOC-11-010'],
+      blokovi: [
+        { p: 'Na istu osobu djeluje više čimbenika. Oni se mogu **nadopunjavati** (obitelj i sportski klub potiču upornost) ili **sukobljavati** (kod kuće se traži štedljivost, a oglasi i društvo potiču trošenje). Kad se poruke slažu, obrazac se lakše učvrsti. Kad se sukobe, osoba mora birati, pregovarati ili se ponašati različito u različitim sredinama.' },
+        { p: 'Snaga utjecaja mijenja se sa **životnom dobi**. U ranom djetinjstvu obitelj ima veliku prednost, u adolescenciji raste važnost vršnjaka i medija, a u odrasloj dobi rada, partnerskih odnosa i roditeljstva. To su česti obrasci, a ne pravila koja vrijede za svakoga.' },
+        { p: 'Svi agensi djeluju unutar širih uvjeta:' },
+        { tablica: { zaglavlje: ['Širi uvjet', 'Kako mijenja socijalizaciju', 'Primjer'], redci: [
+          ['društveni i imovinski položaj', 'određuje koje su prilike i iskustva dostupni', 'jedno dijete može plaćati tečaj jezika, drugo ne'],
+          ['rod', 'od djevojčica i dječaka često se očekuju različite stvari', 'dječaka se odvraća od plača, a djevojčicu od glasnoga proturječenja'],
+          ['mjesto života', 'mijenja ponudu ustanova i bliskost zajednice', 'u manjem mjestu susjedi više znaju i komentiraju'],
+          ['kultura i povijesno vrijeme', 'određuje što se smatra poželjnim', 'mladi danas odrastaju uz internet, a njihovi djedovi i bake nisu'],
+        ] } },
+        { p: 'Čovjek pritom nije samo proizvod okoline. Sebe učimo gledati očima drugih, ali te poglede i tumačimo: neke prihvaćamo, a neke odbijamo. I dijete utječe na roditelje, pa je socijalizacija **dvosmjeran** proces.' },
+        { autor: { ime: 'George Herbert Mead', razdoblje: '1863–1931', djelo: '*Um, osoba i društvo* (objavljeno posmrtno, 1934.)', teza: 'Vlastito „ja” nije urođeno, nego se razvija u interakciji, preuzimanjem uloga i stajališta drugih.', pojmovi: ['preuzimanje uloge', 'značajni drugi', 'generalizirani drugi'], prigovor: 'Usredotočen je na interakciju, a manje govori o nejednakosti i moći u kojima se ona odvija.' } },
+        { savjet: ['Kako objasniti utjecaj na primjeru', 'Napiši četiri stvari: **koji** čimbenik djeluje, **kako** djeluje (primjer, pravilo, nagrada, pritisak, prilika), **što** se kod osobe mijenja i **o čemu ovisi** jačina utjecaja. Samo nabrajanje „obitelj i mediji” još nije objašnjenje.'] },
+        { primjer: {
+          id: 'pr-sukob', pokriva: ['SOC-11-011'],
+          q: 'Izmišljeni primjer: Ivanovi roditelji smatraju da je sigurno zanimanje najvažnije. Nastavnica informatike i prijatelji potiču ga da izrađuje računalne igre, a na internetu prati samostalne autore igara. Ivan upisuje studij računarstva i vikendom radi na igri. Objasni ishod.',
+          koraci: ['Obitelj prenosi vrijednost sigurnosti.', 'Škola (nastavnica), vršnjaci i mediji potiču zanimanje za stvaranje igara i nude uzore.', 'Utjecaji se djelomično sukobljavaju: sigurnost nasuprot neizvjesnom samostalnom radu.', 'Ivan bira put koji spaja oba zahtjeva: studij daje sigurniju kvalifikaciju, a igru razvija uz njega.'],
+          odgovor: 'Na Ivanov izbor djelovalo je više čimbenika. Nije samo preuzeo jednu poruku, nego je sam uskladio vrijednost naučenu u obitelji s interesom koji su poticali škola, prijatelji i mediji.',
+        } },
+        { greske: ['„Dijete iz siromašnije obitelji sigurno će slabije uspjeti.” Položaj mijenja izglede i prilike, ali ne određuje sudbinu pojedinca.', '„Jedan čimbenik sve objašnjava.” Ponašanje obično nastaje međudjelovanjem više njih.'] },
+        { provjera: { q: 'Koji primjer pokazuje da se dva čimbenika sukobljavaju?', o: ['Obitelj i klub jednako potiču redovito vježbanje.', 'Škola i knjižnica zajedno potiču čitanje.', 'Kod kuće se traži skromnost, a u društvu razmetanje.', 'Roditelji i djed djetetu govore isti jezik.'], t: 2, exp: 'Skromnost i razmetanje suprotna su očekivanja, pa osoba među njima mora birati ili ih uskladiti.' } },
+      ],
+    },
+  ],
+
+  kartice: [
+    ['čimbenici socijalizacije', 'sve što utječe na usvajanje normi, vrijednosti i uloga te na razvoj identiteta'],
+    ['agens socijalizacije', 'osoba, skupina ili ustanova koja prenosi obrasce ponašanja'],
+    ['biološki čimbenici', 'nasljeđe i tjelesne osobine koji daju mogućnosti i ograničenja'],
+    ['društveni čimbenici', 'ljudi, skupine, ustanove i uvjeti života koji utječu na pojedinca'],
+    ['skriveni kurikulum', 'norme i vrijednosti koje škola prenosi izvan službenoga programa'],
+    ['kulturni kapital', 'znanja, navike i izražavanje stečeni ponajprije kod kuće, koji donose prednost'],
+    ['vršnjački pritisak', 'poticaj skupine na prilagodbu njezinim normama'],
+    ['medijska pismenost', 'sposobnost pronalaženja, razumijevanja i kritičke procjene medijskih sadržaja te njihova stvaranja'],
+    ['sekularizacija', 'slabljenje utjecaja religije na javni i svakodnevni život'],
+    ['profesionalni identitet', 'slika o sebi povezana sa strukom i radnom ulogom'],
+    ['resocijalizacija', 'napuštanje dijela ranijih obrazaca i usvajanje novih'],
+  ],
+
+  vjezbe: [
+    {
+      id: 'v-bio-drustvo', vrsta: 'razvrstaj', naslov: 'Biološko ili društveno?', pokriva: ['SOC-11-010'],
+      q: 'Razvrstaj čimbenike.',
+      skupine: ['biološki', 'društveni'],
+      stavke: [
+        ['urođeni temperament', 0, 'Ima biološku osnovu, iako okolina utječe na to kako se izražava.'],
+        ['obrazovanje roditelja', 1, 'Dio je društvenih uvjeta u kojima dijete odrasta.'],
+        ['tempo tjelesnoga sazrijevanja', 0, 'Ponajprije je tjelesni proces, premda na njega utječu i životni uvjeti.'],
+        ['pravila vršnjačke skupine', 1, 'Nastaju među ljudima i uče se sudjelovanjem.'],
+        ['nasljedna sklonost određenoj visini tijela', 0, 'Prenosi se genima, a na konačnu visinu utječe i prehrana.'],
+        ['ponuda knjižnica i klubova u mjestu', 1, 'To su prilike koje pruža društvena okolina.'],
+      ],
+    },
+    {
+      id: 'v-agensi', vrsta: 'razvrstaj', naslov: 'Tko ovdje socijalizira?', pokriva: ['SOC-11-010'],
+      q: 'Svakoj situaciji pridruži agens koji je u njoj u prvom planu.',
+      skupine: ['škola', 'vršnjaci', 'mediji', 'religija', 'rad'],
+      stavke: [
+        ['Učenik nauči predati zadaću u roku jer se kašnjenje bilježi.', 0, 'Pravilo dolazi iz školske ustanove i njezina načina vrednovanja.'],
+        ['Djevojka počne slušati glazbu koju slušaju svi u njezinu društvu.', 1, 'Prilagođava se ukusu skupine jednakih po dobi.'],
+        ['Gledatelj nakon niza reportaža misli da je neki kvart vrlo opasan.', 2, 'Predodžbu je stvorio ponovljeni medijski prikaz, a ne vlastito iskustvo.'],
+        ['Dječak na vjerskoj pouci uči zašto se za blagdan pomaže potrebitima.', 3, 'Vjerska zajednica prenosi moralnu normu i povezuje je sa smislom.'],
+        ['Pripravnik usvoji da se svaka pogreška odmah prijavi voditelju smjene.', 4, 'To je pravilo profesionalne uloge i radne hijerarhije.'],
+      ],
+    },
+    {
+      id: 'v-zivot', vrsta: 'poredaj', naslov: 'Ulazak u nove sredine', pokriva: ['SOC-11-010', 'SOC-11-011'],
+      q: 'Poredaj sredine onim redoslijedom kojim u njih obično prvi put ulazi osoba koja ide u vrtić, a poslije radi i ode u mirovinu.',
+      niz: ['obitelj', 'dječji vrtić', 'osnovna škola', 'radno mjesto', 'klub umirovljenika'],
+      exp: 'Obitelj djeluje od početka, zatim slijede vrtić i škola, a rad i mirovinske skupine dolaze u odrasloj i starijoj dobi. Ranije sredine pritom ne moraju prestati utjecati, pa je socijalizacija cjeloživotna.',
+    },
+    {
+      id: 'v-nacin', vrsta: 'razvrstaj', naslov: 'Namjerno ili nenamjerno?', pokriva: ['SOC-11-011'],
+      q: 'Odredi kako utjecaj djeluje u svakoj situaciji.',
+      skupine: ['namjerna pouka', 'nenamjerni primjer'],
+      stavke: [
+        ['Majka objašnjava sinu zašto treba vratiti posuđenu stvar.', 0, 'Majka želi prenijeti normu i izravno je tumači.'],
+        ['Kći počne psovati u prometu kao i otac, koji je tome nije učio.', 1, 'Obrazac je preuzet promatranjem i oponašanjem.'],
+        ['Trener uvježbava s igračima pozdrav protivniku.', 0, 'Ponašanje se svjesno i ciljano uči.'],
+        ['Novi radnik primijeti da nitko ne odlazi prije voditelja pa i sam ostaje.', 1, 'Nitko mu to nije rekao; uči iz ponašanja drugih.'],
+      ],
+    },
+    {
+      id: 'v-tena', vrsta: 'otvoreni', naslov: 'Tena i sport', pokriva: ['SOC-11-011', 'SOC-11-010'],
+      q: 'Izmišljeni primjer: Tena od malena brzo trči. Roditelji nemaju vremena voditi je na treninge, nastavnik tjelesne kulture uključi je u školski tim, a prijateljice iz tima postanu joj najbliže društvo. Imenuj jedan biološki i tri društvena čimbenika i za svaki objasni kako utječe na Tenin razvoj.',
+      kriteriji: ['brzinu povezuje s tjelesnim, nasljednim dispozicijama i objašnjava da one same nisu dovoljne', 'objašnjava da škola ili nastavnik stvaraju priliku i poticaj', 'objašnjava da vršnjakinje pripadanjem i priznanjem učvršćuju interes', 'navodi kako obiteljske okolnosti ograničavaju ili oblikuju mogućnosti'],
+      ogledni: 'Brzina ima biološku osnovu, ali bi bez vježbanja mogla ostati neiskorištena. Nastavnik joj uključivanjem u tim daje priliku, pouku i priznanje. Prijateljice sport povezuju s pripadanjem, pa Teni postaje dio identiteta. Manjak vremena roditelja ograničio je prilike kod kuće, a školska ih je ponuda djelomično nadoknadila.',
+    },
+    {
+      id: 'v-usporedba', vrsta: 'otvoreni', naslov: 'Kod kuće i među prijateljima', pokriva: ['SOC-11-010', 'SOC-11-011'],
+      q: 'Usporedi obitelj i vršnjačku skupinu kao čimbenike socijalizacije. Navedi jednu razliku u odnosima i jednu u načinu utjecaja, a zatim na primjeru pokaži kako se mogu sukobiti.',
+      kriteriji: ['navodi razliku u odnosima: u obitelji postoji odrasli autoritet i ovisnost, među vršnjacima veća ravnopravnost', 'navodi razliku u načinu utjecaja, primjerice skrb, pravila i primjer roditelja nasuprot prihvaćanju i isključivanju u skupini', 'daje primjer suprotnih očekivanja i objašnjava što osoba može učiniti'],
+      ogledni: 'U obitelji dijete ovisi o odraslima, a među vršnjacima su odnosi ravnopravniji. Roditelji utječu skrbi, pravilima i primjerom, a društvo prihvaćanjem i isključivanjem. Roditelji mogu tražiti povratak do deset sati, a društvo ostajati do ponoći. Mladi tada mogu pregovarati s roditeljima, otići ranije ili prekršiti dogovor.',
+    },
+    {
+      id: 'v-tvrdnja', vrsta: 'otvoreni', naslov: '„Sve je u genima”', pokriva: ['SOC-11-011'],
+      q: 'Netko tvrdi: „Hoće li tko voljeti čitati, određeno je rođenjem.” Ocijeni tvrdnju i potkrijepi ocjenu s dva društvena čimbenika.',
+      kriteriji: ['ocjenjuje tvrdnju kao prejednostranu, uz mogućnost da urođene sposobnosti imaju neki udio', 'objašnjava utjecaj prvoga društvenog čimbenika na čitanje', 'objašnjava utjecaj drugoga društvenog čimbenika na čitanje'],
+      ogledni: 'Tvrdnja je prejednostrana. Sposobnosti mogu olakšati ili otežati čitanje, ali navika se razvija u okolini. U obitelji u kojoj se čita naglas dijete knjigu povezuje s bliskošću i ima uzor. Škola može ponuditi knjige i razgovor o njima, pa potaknuti i dijete koje ih kod kuće nema.',
+    },
+    {
+      id: 'v-polozaj', vrsta: 'otvoreni', naslov: 'Ista škola, različiti uvjeti', pokriva: ['SOC-11-011'],
+      q: 'Izmišljeni primjer: dvoje učenika ide u isti razred. Jedan ima svoju sobu, računalo i roditelje koji mogu pomoći u učenju. Drugi dijeli sobu s dvojicom braće i poslijepodne čuva mlađega. Objasni kako širi uvjeti mogu utjecati na socijalizaciju obojice, bez zaključka da im je ishod unaprijed određen.',
+      kriteriji: ['povezuje imovinski i obiteljski položaj s razlikama u prilikama za učenje', 'navodi da drugi učenik može razviti i drukčije vještine ili uloge, primjerice odgovornost za brata', 'ističe da položaj ne određuje ishod i navodi nešto što ga može promijeniti, primjerice školsku potporu ili vlastite izbore'],
+      ogledni: 'Prvi učenik ima više mira, pomoći i sredstava pa mu je lakše ispuniti školska očekivanja. Drugi ima manje vremena za učenje, ali u brizi o bratu uči odgovornost i organizaciju. Ishod nije zadan: produženi boravak, knjižnica, poticaj nastavnika i vlastita upornost mogu proširiti njegove prilike.',
+    },
+  ],
+
+  kviz: [
+    { q: 'Koji par čine jedan biološki i jedan društveni čimbenik socijalizacije?', o: ['nasljeđe i obitelj', 'škola i vjerska zajednica', 'temperament i tjelesna građa', 'mediji i radna sredina'], t: 0, pokriva: ['SOC-11-010'], exp: 'Nasljeđe je biološki, a obitelj društveni čimbenik. U ostalim su parovima oba člana iste vrste.' },
+    { q: 'Što najbolje opisuje odnos nasljeđa i okoline?', o: ['Nasljeđe određuje ponašanje, a okolina ga samo prati.', 'Njihovi se učinci na razvoj pojedinca isprepleću.', 'Okolina može iz svakoga razviti bilo koju sposobnost.', 'Nasljeđe djeluje u djetinjstvu, a okolina poslije.'], t: 1, pokriva: ['SOC-11-011'], exp: 'Oba djeluju cijelo vrijeme i utječu jedno na drugo u konačnom ishodu.' },
+    { q: 'Koji je primjer skrivenoga kurikuluma?', o: ['učenje formule na satu fizike', 'popis lektire u predmetnom programu', 'navika da se na nastavu dolazi točno', 'ispitivanje gradiva iz povijesti'], t: 2, pokriva: ['SOC-11-010'], exp: 'Točnost se uči svakodnevnim školskim redom, a nije gradivo nekoga predmeta.' },
+    { q: 'Dijete iz obitelji u kojoj se mnogo raspravlja lakše se snalazi na usmenom ispitu. Kako se to može objasniti?', o: ['biološkim sazrijevanjem koje je kod njega završilo', 'resocijalizacijom u totalnoj instituciji', 'pritiskom skupine vršnjaka u razredu', 'kulturnim kapitalom stečenim kod kuće'], t: 3, pokriva: ['SOC-11-011'], exp: 'Način izražavanja naučen u obitelji ovdje donosi prednost u školi.' },
+    { q: 'Po čemu se društvene mreže kao čimbenik razlikuju od klasične televizije?', o: ['Na njima nema nikakvih uzora ni stereotipa.', 'Korisnik i sam objavljuje te dobiva odgovore drugih.', 'Njihov sadržaj svi korisnici vide istim redom.', 'Na stavove korisnika one ne mogu utjecati.'], t: 1, pokriva: ['SOC-11-010'], exp: 'Društvene mreže omogućuju dvosmjernu komunikaciju, pa se utjecaj medija spaja s utjecajem drugih ljudi.' },
+    { q: 'Osoba na mreži stalno dobiva slične objave i zaključi da gotovo svi misle kao ona. Što je tome pridonijelo?', o: ['urođeni temperament same osobe', 'formalna pravila u radnoj sredini', 'obredi vjerske zajednice kojoj pripada', 'odabir sadržaja prema ranijem ponašanju'], t: 3, pokriva: ['SOC-11-011'], exp: 'Sustav preporučivanja nudi slično onome što je korisnik već gledao, pa drugačija stajališta rjeđe vidi.' },
+    { q: 'Što je primjer socijalizacije u radnoj sredini?', o: ['Konobar uči kako postupiti s nezadovoljnim gostom.', 'Beba nakon nekoliko tjedana prepoznaje majčin glas i na njega se smiri.', 'Učenica s prijateljicama bira odjeću za izlazak.', 'Dječak s djedom na blagdan posjećuje rodbinu.'], t: 0, pokriva: ['SOC-11-010'], exp: 'Usvaja očekivanja svoje profesionalne uloge.' },
+    { q: 'Kada je obrazac ponašanja najlakše učvrstiti?', o: ['kada ga zagovara samo jedan udaljeni izvor', 'kada se obitelj i vršnjaci o njemu oštro spore', 'kada ga više važnih čimbenika dosljedno potiče', 'kada se za njegovo kršenje i poštovanje ne mari'], t: 2, pokriva: ['SOC-11-011'], exp: 'Usklađene poruke iz više važnih sredina međusobno se potkrepljuju.' },
+    { q: 'Brat dobiva pohvalu kad se popne na stablo, a sestru zbog istoga opominju. Koji se utjecaj najjasnije vidi?', o: ['različite biološke potrebe djece za kretanjem', 'skriveni kurikulum njihove osnovne škole', 'sekularizacija obiteljskoga života u društvu', 'različita očekivanja povezana s rodom'], t: 3, pokriva: ['SOC-11-011'], exp: 'Isto se ponašanje različito vrednuje ovisno o tome čini li ga dječak ili djevojčica.' },
+    { q: 'Koja tvrdnja o religiji kao čimbeniku socijalizacije stoji?', o: ['Djeluje samo na odrasle koji je sami odaberu.', 'Može prenositi norme i osjećaj pripadnosti zajednici.', 'Jednako snažno oblikuje sve članove svakoga društva.', 'Prestaje djelovati čim dijete krene u osnovnu školu.'], t: 1, pokriva: ['SOC-11-010'], exp: 'Obredima, poukom i zajednicom religija prenosi norme i pripadnost, a jačina utjecaja razlikuje se među ljudima.' },
+    { q: 'Zašto pojedinac nije samo pasivan proizvod socijalizacije?', o: ['Poruke tumači te ih prihvaća, mijenja ili odbija.', 'Na njega nakon djetinjstva nitko više ne utječe.', 'Sve njegove izbore unaprijed određuje nasljeđe.', 'Agensi mu uvijek šalju posve iste poruke.'], t: 0, pokriva: ['SOC-11-011'], exp: 'Osoba aktivno sudjeluje u socijalizaciji i može utjecati i na one koji utječu na nju.' },
+  ],
+
+  sazetak: [
+    ['Čimbenici', 'Biološki (nasljeđe, tjelesne osobine) i društveni (agensi i životni uvjeti) djeluju zajedno.'],
+    ['Obitelj i škola', 'Obitelj daje temelje u bliskim odnosima; škola prenosi znanje i pravila javnoga života, i službeno i skriveno.'],
+    ['Vršnjaci i mediji', 'Vršnjaci utječu prihvaćanjem i pritiskom; mediji uzorima, ponavljanjem i odabirom sadržaja.'],
+    ['Religija i rad', 'Religija nudi norme, smisao i pripadnost; radna sredina oblikuje profesionalnu ulogu i identitet.'],
+    ['Utjecaj', 'Čimbenici se nadopunjuju ili sukobljavaju, a jačina im ovisi o dobi, okolnostima i samoj osobi.'],
+  ],
+
+  ciljevi: [
+    ['Razlikovati biološke i društvene čimbenike socijalizacije te prepoznati pojedine agense na primjeru.', ['SOC-11-010']],
+    ['Objasniti kako različiti čimbenici, sami i u međudjelovanju, utječu na socijalizaciju pojedinca.', ['SOC-11-011']],
+  ],
+}
+
+export default poglavlje

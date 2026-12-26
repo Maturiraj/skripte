@@ -589,7 +589,7 @@ body::after{content:'';position:fixed;inset:0;background:radial-gradient(ellipse
         <div class="mat-ex-q">Profesor koji je i otac treba odgojnu mjeru izreći svom sinu u školi, ali kao roditelj želi ga zaštititi. Koji je sociološki pojam?</div>
         <div style="font-family:var(--mono);font-size:11px;color:var(--amber-l);padding:8px 14px;background:var(--dim-am);border:1px solid var(--bd-am);border-radius:var(--r2);display:inline-block;margin-bottom:12px">Odgovor: konflikt uloga (role conflict)</div>
         <button class="mat-ex-reveal" onclick="this.style.display='none';document.getElementById('mx3').classList.add('show')">Prikaži analizu →</button>
-        <div class="mat-ex-analysis" id="mx3"><div class="mat-ex-analysis-title">Prepoznaj:</div><div class="mat-ex-analysis-txt">Konflikt uloga = dvije ili više uloga jednog statusa su u međusobnom sukobu. Profesor zahtijeva disciplinu, otac želi zaštitu. Osoba ne može istovremeno biti savršeni profesor I savršeni otac u toj situaciji. Razlika: konflikt uloga (unutar jedne osobe) vs statusna nekonzistentnost (statusovi iz različitih dimenzija).</div></div>
+        <div class="mat-ex-analysis" id="mx3"><div class="mat-ex-analysis-title">Prepoznaj:</div><div class="mat-ex-analysis-txt">Konflikt uloga = sukobljeni su zahtjevi uloga iz dvaju ili više statusa iste osobe (ovdje profesor i otac). Sukob zahtjeva unutar jednog statusa naziva se napetost uloge. Profesor zahtijeva disciplinu, otac želi zaštitu. Osoba ne može istovremeno biti savršeni profesor I savršeni otac u toj situaciji. Razlika: konflikt uloga (unutar jedne osobe) vs statusna nekonzistentnost (statusovi iz različitih dimenzija).</div></div>
       </div>
     </div>
 
@@ -809,7 +809,7 @@ var DRILL=[
   {q:"Back stage (Goffman) =",opts:["Nastupamo pred publikom","Stigma","Odmor od uloge","Pripisani status"],ok:2,fb:"Back stage = odmor od uloge, možemo biti sami sebi."},
   {q:"Impression management =",opts:["Konflikt uloga","Generalizirani drugi","Upravljanje dojmovima koje ostavljamo","Resocijalizacija"],ok:2,fb:"Impression management = aktivno upravljanje dojmovima — odjeća, govor, geste."},
   {q:"Pripisani status =",opts:["Vlastitim naporom","Bez napora, nascenjem","Krovni status","Anticipacijska socijalizacija"],ok:1,fb:"Pripisani status = dobivamo bez napora (spol, etnicitet, dob). Suprotno: postignuti."},
-  {q:"Konflikt uloga =",opts:["Jedan status, više uloga u sukobu","Dvije osobe sukoba","Stigma","Back stage"],ok:0,fb:"Konflikt uloga = dvije uloge iste osobe u sukobu (liječnik + prijatelj)."},
+  {q:"Konflikt uloga =",opts:["Uloge iz različitih statusa u sukobu","Dvije osobe sukoba","Stigma","Back stage"],ok:0,fb:"Konflikt uloga = dvije uloge iste osobe u sukobu (liječnik + prijatelj)."},
   {q:"Krovni status =",opts:["Najniži status","Dominira svim ostalim statusima","Pripisani status","Generalizirani drugi"],ok:1,fb:"Krovni status = status koji nadjačava sve ostale (npr. kriminalna prošlost)."},
   {q:"Referentna grupa =",opts:["Primarna emotivna grupa","Sekundarna formalna grupa","Grupa s kojom se uspoređujemo","Totalna institucija"],ok:2,fb:"Referentna grupa = uspoređujemo se i prihvaćamo njene norme, ne moramo biti njeni članovi."},
   {q:"Totalna institucija (Goffman) =",opts:["Svaka škola","Obitelj","Potpuna kontrola života štićenika → resocijalizacija","Sekundarna socijalizacija"],ok:2,fb:"Totalna institucija = totalnu kontrolu, nestanak osobnosti → resocijalizacija (zatvor, bolnica)."},

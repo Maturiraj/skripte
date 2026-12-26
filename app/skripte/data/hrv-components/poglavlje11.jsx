@@ -4166,13 +4166,13 @@ document.addEventListener('keydown',function(e){
 var DIAG_Q = [
   {topic:'Marulić',q:'Koja je godina dovršetka epa Judita?',opts:['1501.','1521.','1507.','1550.'],ans:0,exp:'Judita je dovršena 1501., tiskana 1521. — dvadeset godina poslije.'},
   {topic:'Držić',q:'Koji je žanr Novele od Stanca?',opts:['Farsa / pokladna igra','Pastoralna drama','Povijesni ep','Ljubavna lirika'],ans:0,exp:'Novela od Stanca je farsa i pokladna igra — 1 čin, 7 prizora, dvanaesterci.'},
-  {topic:'Petrarkizam',q:'Pišu li hrv. petrarkisti sonete?',opts:['Ne — pišu dvostruko rim. dvanaesterce','Da — po uzoru na Petrarcu','Da — Menčetić piše sonete','Samo Lucić piše sonete'],ans:0,exp:'Hrv. petrarkisti NE pišu sonete nego dvostruko rimovane dvanaesterce. Lucić piše osmerce — ali i to nije sonet.'},
-  {topic:'Zoranić',q:'Što je Perivoj od Slave u Planinama?',opts:['Alegorija hrv. književnosti kroz 4 vile','Opis planinarskog puta','Ljubavna priča o Zoranu','Katalog starih pisaca'],ans:0,exp:'4 vile (Latinka, Kaldejka, Grkinja, Hrvatica) = 4 nac. književnosti. Hrvatica se žali na loše jabuke.'},
+  {topic:'Petrarkizam',q:'Koji je naziv za stih od dvanaest slogova u kojem se rimuju i polustihovi i završetci susjednih stihova?',opts:['Dvostruko rimovani dvanaesterac', 'Sonet', 'Jedanaesterac', 'Nerimovani dvanaesterac'],ans:0,exp:'Dvanaesterac se određuje prema broju slogova, a dvostruka rima povezuje i sredine i krajeve stihova. Sonet je oblik cijele pjesme.'},
+  {topic:'Zoranić',q:'Na što u Zoranićevu Perivoju od Slave upućuju jabuke koje čuvaju vile?',opts:['Na književna djela', 'Na prijeđene planinske putove', 'Na Zoranove suputnike', 'Na godišnja doba'],ans:0,exp:'Jabuke su plodovi književnog stvaranja. Razgovor s Hrvaticom otvara pitanje pisanja na vlastitom jeziku.'},
   {topic:'Hektorović',q:'Što Hektorović zapisuje u Ribanju?',opts:['Bugarštice i narodne pjesme ribarâ','Latinske epigrame','Ljubavne petrarkističke sonete','Alegorijske pastorale'],ans:0,exp:'Hektorović bilježi bugarštice i narodne pjesme koje pjevaju ribari — dragocjen izvor za hrv. usm. tradiciju.'},
-  {topic:'Marulić',q:'Tko je u Juditi alegorijski prikaz turske sile?',opts:['Holoferno','Ozija','Abra','David'],ans:0,exp:'Holoferno = turska vojska/sultan. Judita = Hrvatska. Betulija = hrv. gradovi pod opsadom.'},
+  {topic:'Marulić',q:'Koji se lik u aktualizacijskom čitanju Judite može povezati s osmanskom prijetnjom Marulićeva doba?',opts:['Holoferno', 'Ozija', 'Abra', 'David'],ans:0,exp:'Holoferno u biblijskoj priči zapovijeda asirskom vojskom. Povezivanje opsade Betulije s osmanskom opasnošću moguće je povijesno tumačenje epa.'},
   {topic:'Držić',q:'Odakle dolazi Stanac u Noveli od Stanca?',opts:['S rijeke Pive','Iz Splita','Iz Zadra','S Hvara'],ans:0,exp:'Stanac se predstavlja kao čovjek s rijeke Pive. U Dubrovnik dolazi trgovati.'},
   {topic:'Književnost',q:'Koji je autor prvog hrvatskog romana?',opts:['Petar Zoranić','Petar Hektorović','Hanibal Lucić','Brne Krnarutić'],ans:0,exp:'Petar Zoranić autor je Planina (~1536./1569.) — prvog hrv. romana (mješavina proze i stiha, 24 poglavlja).'},
-  {topic:'Petrarkizam',q:'Koja je razlika između I. i II. generacije hrv. petrarkista?',opts:['I. gen. = čisti petrarkizam; II. gen. = neoplatonizacija','I. gen. piše sonete; II. gen. piše dvanaesterce','I. gen. je iz Splita; II. gen. iz Dubrovnika','I. gen. piše na latinskom; II. gen. na hrvatskom'],ans:0,exp:'I. gen. (Menčetić, Džore Držić) = čisti petrarkistički motivi. II. gen. (Lucić) = neoplatonizacija, širi interes za čovjeka.'},
+  {topic:'Petrarkizam',q:'Koji su pjesnici predstavnici prvoga dubrovačkog petrarkizma?',opts:['Šiško Menčetić i Džore Držić', 'Petar Zoranić i Petar Hektorović', 'Ivan Gundulić i Ivan Bunić Vučić', 'Marko Marulić i Marin Držić'],ans:0,exp:'Menčetić i Džore Držić pripadaju najranijemu dubrovačkom naraštaju petrarkista. Njihove pjesme nalazimo u Ranjininu zborniku.'},
   {topic:'Kontekst',q:'Zašto hrv. renesansa procvjetava upravo u Dalmaciji i na otocima?',opts:['Geografska blizina Italije i razvijene trgovačke veze','Turci nisu dopirali do primorja','Habsburzi su financirali kulturu','Katolička Crkva tiskala je knjige u Splitu'],ans:0,exp:'Geografska blizina Italije, razvijene trgovačke veze i slobodna dubrovačka republika — to su uvjeti koji su omogućili procvat hrv. renesanse na obali.'}
 ];
 var DIAG_N=DIAG_Q.length;
@@ -4207,10 +4207,22 @@ function diagAnswer(i,q,btn){
   var correct=i===q.ans;
   if(correct){diagScore++;btn.classList.add('correct');}
   else{btn.classList.add('wrong');document.querySelectorAll('.diag-opt')[q.ans].classList.add('correct');}
-  setTimeout(function(){
+  var opts=document.getElementById('diag-opts');
+  document.getElementById('diag-correct').textContent=diagScore;
+  document.getElementById('diag-prog-bar').style.width=((diagIdx+1)/DIAG_N*100)+'%';
+  var note=document.createElement('p');
+  note.setAttribute('role','status');
+  note.textContent=(correct?'Točno! ':'Točan odgovor je „'+q.opts[q.ans]+'”. ')+q.exp;
+  var next=document.createElement('button');
+  next.className='diag-btn diag-btn-primary';
+  next.textContent=diagIdx<DIAG_N-1?'Sljedeće pitanje':'Prikaži rezultat';
+  next.onclick=function(){
+    next.disabled=true;
     if(diagIdx<DIAG_N-1){diagIdx++;diagRender();}
     else{diagShowResult();}
-  },900);
+  };
+  opts.append(note,next);
+  next.focus({preventScroll:true});
 }
 function diagShowResult(){
   document.getElementById('diag').setAttribute('data-state','result');
@@ -4219,7 +4231,7 @@ function diagShowResult(){
     {ico:'📚',col:'var(--bronze)',msg:'Ponovi osnove — kreni s Teorijom i Pisci renesanse.'},
     {ico:'💪',col:'var(--sienna)',msg:'Dobro! Fokusiraj se na Držića, Zoranića i petrarkiste.'},
     {ico:'🌟',col:'var(--gold)',msg:'Jako dobro! Provjeri pojmovnik i citate za maturu.'},
-    {ico:'🏆',col:'var(--green)',msg:'Odlično! Spreman/na si za maturu iz H11!'}
+    {ico:'🏆',col:'var(--green)',msg:'Odlično! Provjeri znanje i u kvizu cijelog poglavlja.'}
   ];
   var d=data[pct<40?0:pct<70?1:pct<90?2:3];
   var ico=document.getElementById('diag-res-ico');

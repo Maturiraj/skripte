@@ -3,7 +3,7 @@
 // Nastaju data/<id>/{meta.js,katalog.json,poglavlja/*}. Postojeća se datoteka nikad ne prepisuje.
 //   … --upisi      kad je gotovo barem jedno poglavlje: izrađuje wiewers/<predmet>/Skripta<Predmet>.jsx i
 //                  upisuje predmet u data.js i wiewers/index.js. Do tada učenik vidi dosadašnji sadržaj.
-//   … --objavi     nakon pregleda sadržaja: izrađuje pristup/<predmet>.js. Tek tada predmet je na popisu skripti,
+//   … --objavi     nakon pregleda sadržaja: izrađuje pristup/<predmet>.js i wiewers/<predmet>/Prvo<Predmet>.jsx. Tek tada predmet je na popisu skripti,
 //                  a prvo poglavlje čita i gost.
 //   … --zamijeni   uz --upisi, kad predmet već ima vlastiti prikaz (npr. kemija ili sociologija).
 import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from 'node:fs'
@@ -143,12 +143,25 @@ export default function Prikaz(props) {
 }
 
 /** Datoteka pristupa. Prva navedena razina je ona koju čita gost. */
-export function pristup(ids) {
+export function pristup(predmet, ids) {
   const ime = i => i.replace(/[^a-z0-9]/g, '').toUpperCase()
   return `${ids.map(i => `import { PREDMET as ${ime(i)} } from '../data/${i}/meta'\nimport { UCITAJ as ${ime(i)}_UCITAJ } from '../data/${i}/poglavlja'`).join('\n')}
+import Prikaz from '../wiewers/${predmet}/Prvo${veliko(predmet)}'
 import { lekcija } from './lekcija'
 
-export const { poglavlja, prvo, ucitajPrvo } = lekcija([${ids.map(i => `{ predmet: ${ime(i)}, ucitaj: ${ime(i)}_UCITAJ }`).join(', ')}])
+export const { poglavlja, prvo, ucitajPrvo } = lekcija([${ids.map(i => `{ predmet: ${ime(i)}, ucitaj: ${ime(i)}_UCITAJ }`).join(', ')}], Prikaz)
+`
+}
+
+/** Prvo poglavlje za gosta: klijentska datoteka s izravnim uvozom crteža predmeta. */
+export function prvi(ids) {
+  return `'use client'
+import PrvoPoglavlje from '../lekcija/PrvoPoglavlje'
+import { UCITAJ } from '../../data/${ids[0]}/poglavlja'
+
+export default function Prvo(props) {
+  return <PrvoPoglavlje {...props} ucitaj={UCITAJ} />
+}
 `
 }
 
@@ -233,7 +246,8 @@ async function glavno() {
   }
   if (process.argv.includes('--objavi')) {
     if (!readFileSync(prikazi, 'utf8').includes(`  ${predmet}: Skripta${veliko(predmet)},`)) throw new Error('Prvo upiši prikaz: --upisi.')
-    pisi(`app/skripte/pristup/${predmet}.js`, pristup(ids))
+    pisi(`app/skripte/pristup/${predmet}.js`, pristup(predmet, ids))
+    pisi(`app/skripte/wiewers/${predmet}/Prvo${veliko(predmet)}.jsx`, prvi(ids))
   }
   console.log(`${plan}: ${podaci.poglavlja.length} poglavlja, ${podaci.zahtjevi.length} zahtjeva, obitelj ${obitelj}.`)
 }

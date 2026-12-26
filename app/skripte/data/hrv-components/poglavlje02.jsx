@@ -488,7 +488,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
         <div class="cheat-col">
           <div class="cheat-col-ttl">📌 Datumi & spomenici</div>
           <table class="cheat-tbl">
-            <tr><td><b>9. st.</b></td><td>Ćiril i Metod · <em>glagoljica</em></td></tr>
+            <tr><td><b>9. st.</b></td><td>Konstantin (Ćiril) · <em>glagoljica</em></td></tr>
             <tr><td><b>~1100.</b></td><td><em>Bašćanska ploča</em> · Krk</td></tr>
             <tr><td><b>~1100.</b></td><td>Pjesma o Rolandu · Francuska</td></tr>
             <tr><td><b>1189.</b></td><td>Povelja Kulina bana · bosančica</td></tr>
@@ -509,7 +509,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
             <li><b>Glagoljaš</b> = svećenik koji služi liturgiju na glagoljici</li>
             <li><b>Plutej</b> = pregradna ploča u crkvi</li>
             <li><b>Kartular</b> = samostanska knjiga darovnica i zapisa</li>
-            <li><b>Viteški roman</b> = pripovjedno djelo o junaštvu i vjernosti</li>
+            <li><b>Viteški roman</b> prati viteške pustolovine i ljubav, primjerice u <em>Lancelotu</em> Chrétiena de Troyesa</li>
             <li><b>Chanson de geste</b> = „pjesma junačkih djela” (Roland)</li>
             <li><b>Trubadur / minnesinger</b> = pjesnici kurtoazne ljubavi</li>
             <li><b>Tercina</b> = strofa 3 stiha s rimom ABA BCB CDC (Dante)</li>
@@ -564,7 +564,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
             </div>
             <div>
               <div class="cheat-mini-ttl">Najpoznatija scena</div>
-              <div class="cheat-mini-txt"><b>Paolo i Francesca</b> — 5. krug Pakla (požuda). Ljubavnici kažnjeni vječno zajedno u vjetru.</div>
+              <div class="cheat-mini-txt"><b>Paolo i Francesca</b> — 2. krug Pakla (požuda), V. pjevanje. Ljubavnike nosi vječni vihor.</div>
             </div>
           </div>
         </div>
@@ -587,7 +587,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
           <div class="cheat-col-ttl">📌 Što NE smiješ na ispitu</div>
           <ul class="cheat-list cheat-list-warn">
             <li>Brkati <b>Bašćansku ploču</b> (glagoljica, ~1100.) s <b>Poveljom Kulina bana</b> (bosančica, 1189.)</li>
-            <li>Reći da je glagoljica <em>„pismo Srba”</em> ili da su ju izmislili Hrvati — nastala je kao slavensko pismo (Ćiril i Metod, 9. st.)</li>
+            <li>Reći da je glagoljica <em>„pismo Srba”</em> ili da su ju izmislili Hrvati — sastavljanje toga slavenskog pisma pripisuje se Konstantinu (Ćirilu) u 9. stoljeću</li>
             <li>Tvrditi da je Dante pisao na latinskom — <b>pisao je na talijanskom</b></li>
             <li>Svrstati Petrarcu i Boccaccia u renesansu — oni su <em>pretece renesanse</em>, na granici</li>
             <li>Pisati esej kraći od 440 riječi (esej se NE vrednuje)</li>
@@ -761,8 +761,8 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
     <div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">06 · Glagoljica — pismo Hrvata</div><div class="sec-line"></div></div>
 
     <p class="prose">
-      Bašćanska ploča napisana je <strong>glagoljicom</strong> — najstarijim slavenskim pismom koje su u 9. stoljeću stvorili
-      braća <em>Ćiril i Metod</em> da bi Slaveni mogli imati Bibliju i liturgiju na vlastitom jeziku.
+      Bašćanska ploča napisana je <strong>glagoljicom</strong> — najstarijim slavenskim pismom. Prema najraširenijem tumačenju sastavio ga je u 9. stoljeću <em>Konstantin Filozof (Ćiril)</em> za slavenske prijevode liturgijskih tekstova.
+      Zajedno s bratom Metodom širio je slavensku pismenost.
       Glagoljica je u Hrvatskoj ostala u upotrebi <strong>dulje nego u bilo kojem drugom slavenskom narodu</strong> —
       dokumentirana je od 9. do 19. stoljeća, posebno u Istri i Kvarneru.
     </p>
@@ -785,7 +785,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
           <text x="120" y="45" text-anchor="middle" font-family="var(--display)" font-size="14" font-weight="700" fill="var(--gold)">GLAGOLJICA</text>
           <text x="120" y="65" text-anchor="middle" font-family="var(--mono)" font-size="9" fill="var(--t3)" letter-spacing="1">9.–19. ST.</text>
           <text x="120" y="108" text-anchor="middle" font-family="serif" font-size="32" fill="var(--gold)">ⰀⰁⰂⰃⰄ</text>
-          <text x="120" y="138" text-anchor="middle" font-family="var(--serif)" font-size="11" fill="var(--t2)">Ćiril i Metod · 9. st.</text>
+          <text x="120" y="138" text-anchor="middle" font-family="var(--serif)" font-size="11" fill="var(--t2)">Konstantin (Ćiril) · 9. st.</text>
           <text x="120" y="156" text-anchor="middle" font-family="var(--serif)" font-size="11" fill="var(--t2)" font-style="italic">Hrvatska redakcija</text>
           <text x="120" y="172" text-anchor="middle" font-family="var(--mono)" font-size="9" fill="var(--bronze-l)" letter-spacing="1">BAŠĆANSKA PLOČA</text>
         </g>
@@ -996,7 +996,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
       <div class="bw-body">
         <div class="bw-title">GREŠKA 2 · „Glagoljicu su izmislili Hrvati”</div>
         <div class="bw-txt">
-          Glagoljica je <strong>slavensko pismo</strong> koje su u 9. stoljeću napravili braća <em>Ćiril i Metod</em> za sve Slavene. Hrvatska je posebnost to što je glagoljicu <em>čuvala najdulje</em> — od 9. do 19. stoljeća — posebno u Istri i Kvarneru. Razvila se hrvatska varijanta (uglata glagoljica), ali <b>ne hrvatski izum pisma</b>.
+          Glagoljica je <strong>slavensko pismo</strong> čije se sastavljanje u 9. stoljeću pripisuje <em>Konstantinu Filozofu (Ćirilu)</em>. Hrvatska je posebnost to što je glagoljicu <em>čuvala najdulje</em> — od 9. do 19. stoljeća — posebno u Istri i Kvarneru. Razvila se hrvatska varijanta (uglata glagoljica), ali <b>ne hrvatski izum pisma</b>.
         </div>
       </div>
     </div>
@@ -1026,7 +1026,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
       <div class="bw-body">
         <div class="bw-title">GREŠKA 5 · Prepričavanje Paola i Francesce bez analize</div>
         <div class="bw-txt">
-          Paolo i Francesca su u 5. krugu Pakla jer su <em>zajedno čitali o Lancelotu i ljubili se</em> — ali <strong>nije dovoljno prepričati</strong>. Analiziraj <em>zašto</em> Dante njima daje toliki prostor: oni predstavljaju <b>požudu</b>, ali Dante ih čini <em>simpatičnim</em> — nije jednostavno osudljiv, pokazuje i tragiku ljubavi koja vodi u pogrešku. Konflikt sažaljenja i pravde u Danteovoj osobi je sama poanta scene.
+          Dante u V. pjevanju susreće Paola i Francescu u <em>drugome krugu Pakla</em>, među dušama kažnjenima zbog požude — ali <strong>nije dovoljno prepričati</strong>. Analiziraj <em>zašto</em> Dante njima daje toliki prostor: oni predstavljaju <b>požudu</b>, ali Dante ih čini <em>simpatičnim</em> — nije jednostavno osudljiv, pokazuje i tragiku ljubavi koja vodi u pogrešku. Konflikt sažaljenja i pravde u Danteovoj osobi je sama poanta scene.
         </div>
       </div>
     </div>
@@ -2497,7 +2497,7 @@ var DIAG_QUESTIONS = [
     q: "Što je viteški roman?",
     opts: [
       "Dramski žanr srednjeg vijeka — izvodi se u crkvama",
-      "Pripovjedno djelo o vitezovima, junaštvu i ljubavi (Roland, Cid)",
+      "Pripovjedno djelo o viteškim pustolovinama i ljubavi, primjerice Lancelot Chrétiena de Troyesa",
       "Lirska pjesma o neuzvraćenoj ljubavi",
       "Pravni zapis srednjovjekovnih zakona"
     ],
@@ -3823,7 +3823,7 @@ var QUIZ=[
   {q:\`Gdje je pronađena Bašćanska ploča?\`,opts:[\`U Saboru u Zagrebu\`,\`U crkvi sv. Lucije u Jurandvoru kod Baške, otok Krk\`,\`U manastiru na Hvaru\`,\`U katedrali u Splitu\`],correct:1,exp:\`Ploča je bila plutej (pregradna ploča) u benediktinskoj crkvi sv. Lucije u Jurandvoru kod Baške na otoku Krku.\`},
   {q:\`Kojim je pismom pisana Bašćanska ploča?\`,opts:[\`Latinicom\`,\`Ćirilicom\`,\`Prijelaznom glagoljicom (iz oble u uglatu)\`,\`Grčkim alfabetom\`],correct:2,exp:\`Bašćanska ploča pisana je prijelaznim tipom glagoljice — između starije oble i mlađe uglate varijante.\`},
   {q:\`Zašto se Bašćanska ploča naziva „krsnim listom hrvatske kulture”?\`,opts:[\`Jer je pronađena ispod oltara\`,\`Jer se prvi put u pisanom obliku na hrvatskom spominje „kralj hrvatski”\`,\`Jer su je potpisali hrvatski biskupi\`,\`Jer je najstariji sačuvani hrvatski pergament\`],correct:1,exp:\`U ploči se u trećem retku prvi put pisano na hrvatskom jeziku spominje sintagma „Zvonimir, kralj hrvatski”.\`},
-  {q:\`Tko je napravio glagoljicu?\`,opts:[\`Hrvatski benediktinci u 11. stoljeću\`,\`Ćiril i Metod u 9. stoljeću\`,\`Papa Stjepan V.\`,\`Kralj Tomislav\`],correct:1,exp:\`Glagoljicu su u 9. stoljeću stvorili solunska braća Ćiril i Metod za prevođenje liturgijskih tekstova na staroslavenski jezik.\`},
+  {q:\`Komu se prema najraširenijem tumačenju pripisuje sastavljanje glagoljice?\`,opts:[\`Hrvatskim benediktincima\`,\`Konstantinu Filozofu (Ćirilu)\`,\`Papi Stjepanu V.\`,\`Kralju Tomislavu\`],correct:1,exp:\`Konstantin Filozof, poznat kao Ćiril, sastavio je glagoljicu u 9. stoljeću za slavenske prijevode liturgijskih tekstova. Njegov brat Metod s njim je širio slavensku pismenost.\`},
   {q:\`Koja je najstarija hrvatska pravna knjiga?\`,opts:[\`Statut grada Zagreba\`,\`Vinodolski zakonik (1288.)\`,\`Povelja Kulina bana (1189.)\`,\`Bašćanska ploča (~1100.)\`],correct:1,exp:\`Vinodolski zakonik iz 1288. godine najstariji je hrvatski pravni kodeks. Pisan je glagoljicom i regulira život u 9 općina Vinodola.\`},
   {q:\`Tko je autor Božanstvene komedije?\`,opts:[\`Francesco Petrarca\`,\`Giovanni Boccaccio\`,\`Dante Alighieri\`,\`Geoffrey Chaucer\`],correct:2,exp:\`Dante Alighieri (1265.–1321.) napisao je Božanstvenu komediju između 1307. i 1321. godine.\`},
   {q:\`U koliko pjevanja je podijeljena Božanstvena komedija?\`,opts:[\`33\`,\`66\`,\`100\`,\`144\`],correct:2,exp:\`Božanstvena komedija ima 100 pjevanja: 34 u Paklu, 33 u Čistilištu, 33 u Raju (3 × 33 + 1 uvodno pjevanje).\`},
@@ -3837,7 +3837,7 @@ var QUIZ=[
   {q:\`Tko je njemački ekvivalent trubadura?\`,opts:[\`Skaldi\`,\`Minnesingeri\`,\`Meistersingeri\`,\`Goliardi\`],correct:1,exp:\`Minnesingeri (od „Minne” = plemenita ljubav) su njemački pjesnici kurtoazne ljubavi. Najpoznatiji je Walther von der Vogelweide.\`},
   {q:\`Koja su dva pisca poznata kao pretece renesanse u Italiji?\`,opts:[\`Dante i Vergilije\`,\`Petrarca i Boccaccio\`,\`Machiavelli i Ariosto\`,\`Shakespeare i Cervantes\`],correct:1,exp:\`Petrarca (Kanconijer) i Boccaccio (Decameron) su pretece renesanse — pišu u 14. st., ali još imaju srednjovjekovni okvir. Zajedno s Danteom čine „tre corone”.\`},
   {q:\`Što je Decameron?\`,opts:[\`Zbirka religijskih himni\`,\`Zbirka od 100 novela koje 10 mladih ljudi priča u 10 dana dok se skrivaju od kuge\`,\`Filozofski dijalog o bogu\`,\`Zbirka soneta posvećenih Lauri\`],correct:1,exp:\`Decameron (1348.–1353.) Giovannija Boccaccia — 100 novela o običnom ljudskom životu, bez religijske pouke. Otvara put renesansnom humanizmu.\`},
-  {q:\`Koja je najpoznatija ljubavna scena iz Inferna (Pakla)?\`,opts:[\`Ulisov brodolom\`,\`Paolo i Francesca u 5. krugu (požuda)\`,\`Dante susreće vlastitu dušu\`,\`Judin pad u središtu Pakla\`],correct:1,exp:\`Paolo i Francesca u 5. krugu Pakla — ljubavnici kažnjeni vječnim vjetrom zbog požude. Njihova priča je jedna od najslavnijih scena svjetske književnosti.\`},
+  {q:\`Koje ljubavnike Dante susreće u drugome krugu Pakla?\`,opts:[\`Tristana i Izoldu\`,\`Paola i Francescu\`,\`Orfeja i Euridiku\`,\`Romea i Juliju\`],correct:1,exp:\`Paola i Francescu Dante susreće u V. pjevanju Pakla. Oni su u drugome krugu, gdje duše kažnjene zbog požude nosi vječni vihor.\`},
   {q:\`Koja sintagma često otvara opis hrvatske književne povijesti?\`,opts:[\`„Od Marulića do danas”\`,\`„Od Bašćanske ploče do danas”\`,\`„Od glagoljice do latinice”\`,\`„Od Dubrovnika do Zagreba”\`],correct:1,exp:\`„Od Bašćanske ploče do danas” — tradicionalna formulacija koja označava kontinuitet hrvatske pismenosti kroz 900 godina.\`}
 ];
 var QUIZ_SHUFFLED=QUIZ.slice();

@@ -232,7 +232,7 @@ const POJMOVI = [
 
   { id:"p54", cat:"kontekst", kw:"sartre camus sukob 1952 pobunjeni čovjek les temps modernes",
     word:"Sukob Sartre–Camus (1952.)",
-    def:`Sartre objavljuje u <em>Les Temps Modernes</em> oštru kritiku <em>Pobunjenog čovjeka</em>. <b>Razlog: Camus odbija opravdati revolucionarno nasilje</b>. Sartre brani SSSR; Camus optužuje GULAG. <em>Prijateljstvo se prekida zauvijek.</em> Historijska pravda na Camusovoj strani.` },
+    def:`U časopisu <em>Les Temps modernes</em> Francis Jeanson objavljuje kritiku <em>Pobunjenog čovjeka</em>. Camus zatim piše uredniku, a Sartre mu odgovara. Polemika o odnosu revolucije i nasilja završava prekidom prijateljstva.` },
 
   { id:"p55", cat:"kontekst", kw:"hemingway minimalizam stil utjecaj američki",
     word:"Ernest Hemingway (1899.–1961.)",

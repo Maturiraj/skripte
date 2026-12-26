@@ -16,20 +16,23 @@ import { useEffect, useRef, useCallback } from 'react'
 import { useRouter } from 'next/navigation'
 import { useMatProgress } from '@/hooks/useMatProgress'
 
-export default function MatChapterViewer({ chapterId, htmlContent, onNavigate, onBack, onProgress }) {
+export default function MatChapterViewer({ level = 'visa', chapterId, htmlContent, onNavigate, onBack, onProgress }) {
   const iframeRef = useRef(null)
   const router = useRouter()
-  const { progress, saveProgress } = useMatProgress(chapterId)
+  // useMatProgress sprema podatke isključivo pod mat-a.
+  const higher = level === 'visa'
+  const { progress, saveProgress } = useMatProgress(higher ? chapterId : null)
 
   // Send current progress into the iframe once it loads, so it can restore state
   const handleIframeLoad = useCallback(() => {
+    if (!higher) return
     try {
       iframeRef.current?.contentWindow?.postMessage(
         { type: 'maturiraj:restoreProgress', progress },
         '*'
       )
     } catch {}
-  }, [progress])
+  }, [progress, higher])
 
   // postMessage bridge: iframe → parent
   useEffect(() => {
@@ -53,6 +56,7 @@ export default function MatChapterViewer({ chapterId, htmlContent, onNavigate, o
           break
         }
         case 'maturiraj:saveProgress': {
+          if (!higher) return
           // Chapters can post { type: 'maturiraj:saveProgress', pct: 70 }
           const pct = typeof e.data.pct === 'number' ? e.data.pct : null
           if (pct !== null) {
@@ -68,7 +72,7 @@ export default function MatChapterViewer({ chapterId, htmlContent, onNavigate, o
 
     window.addEventListener('message', handler)
     return () => window.removeEventListener('message', handler)
-  }, [onNavigate, onBack, saveProgress, onProgress, router])
+  }, [onNavigate, onBack, saveProgress, onProgress, router, higher])
 
   if (!htmlContent) return null
 
@@ -79,7 +83,7 @@ export default function MatChapterViewer({ chapterId, htmlContent, onNavigate, o
       onLoad={handleIframeLoad}
       style={{ width: '100%', flex: 1, minHeight: 0, border: 'none', display: 'block' }}
       sandbox="allow-scripts allow-same-origin allow-forms allow-popups"
-      title={`MAT-A · ${chapterId}`}
+      title={`MAT-${higher ? 'A' : 'B'} · ${chapterId}`}
     />
   )
 }

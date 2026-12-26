@@ -711,7 +711,7 @@ const _bodyHTML = `<div class="shell">
   </div>
   <div class="slbl">// što je cilj ovog poglavlja</div>
   <div class="box-int"><div class="box-int-lbl">FINALNI HOOK — ovo nije novo gradivo</div>
-    <div class="box-int-txt">P20 nije poglavlje u kojem učiš novu formulu. Ovo je poglavlje u kojem <em>zaključavaš sustav</em>: prepoznaješ tip zadatka, biraš pravi alat i smanjuješ broj glupih grešaka na minimum.<br><br><strong>Na maturi često ne pobjeđuje onaj koji zna najviše, nego onaj koji brže prepozna što zadatak stvarno traži.</strong></div>
+    <div class="box-int-txt">P20 nije poglavlje u kojem učiš novu formulu. Ovo je poglavlje u kojem <em>zaključavaš sustav</em>: prepoznaješ tip zadatka, biraš pravi alat i smanjuješ broj glupih grešaka na minimum.<br><br><strong>Pomaže prepoznati što zadatak stvarno traži.</strong></div>
   </div>
   <div class="slbl">// pregled u 30 sekundi</div>
   <div class="sg">
@@ -899,28 +899,28 @@ const _bodyHTML = `<div class="shell">
   <div class="ncvvo-real-item">
     <div class="ncvvo-real-meta"><span class="ncvvo-real-year">A razina · sintetski</span>Derivacije<span class="ncvvo-live-stat neutral" id="nlive-der">derivacije</span></div>
     <div class="ncvvo-real-q">f(x)=x³−6x²+9x. Nađi lokalni minimum.</div>
-    <div class="ncvvo-real-stat">Najčešća greška: <strong>ne provjeravaju f″ ili ne testiraju rubove intervala</strong></div>
+    <div class="ncvvo-real-stat">Moguća greška: <strong>ne provjeravaju f″ ili ne testiraju rubove intervala</strong></div>
     <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
     <div class="ncvvo-real-ans">f′=3x²−12x+9=3(x−1)(x−3)=0 → x=1,3<br>f″=6x−12. f″(3)=6>0 → <strong>x=3 lok. minimum, f(3)=0</strong></div>
   </div>
   <div class="ncvvo-real-item">
     <div class="ncvvo-real-meta"><span class="ncvvo-real-year">A razina · sintetski</span>Integrali<span class="ncvvo-live-stat neutral" id="nlive-int">integrali</span></div>
     <div class="ncvvo-real-q">Izračunaj ∫₁⁴ (2x+<span class="frac"><span class="num">1</span><span class="den">√x</span></span>) dx</div>
-    <div class="ncvvo-real-stat">Najčešća greška: <strong>zaborave integrirati <span class="frac"><span class="num">1</span><span class="den">√x</span></span>=x^(−<span class="frac"><span class="num">1</span><span class="den">2</span></span>) kao 2√x</strong></div>
+    <div class="ncvvo-real-stat">Moguća greška: <strong>zaborave integrirati <span class="frac"><span class="num">1</span><span class="den">√x</span></span>=x^(−<span class="frac"><span class="num">1</span><span class="den">2</span></span>) kao 2√x</strong></div>
     <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
     <div class="ncvvo-real-ans">∫(2x+x^(−<span class="frac"><span class="num">1</span><span class="den">2</span></span>))dx=x²+2√x+C<br>[x²+2√x]₁⁴=(16+4)−(1+2)=<strong>17</strong></div>
   </div>
   <div class="ncvvo-real-item">
     <div class="ncvvo-real-meta"><span class="ncvvo-real-year">A razina · sintetski</span>Granice<span class="ncvvo-live-stat neutral" id="nlive-lim">granice</span></div>
     <div class="ncvvo-real-q">lim(x→2) (x³−8)/(x²−4)</div>
-    <div class="ncvvo-real-stat">Najčešća greška: <strong>uvrštavaju x=2 bez faktorizacije (<span class="frac"><span class="num">0</span><span class="den">0</span></span>)</strong></div>
+    <div class="ncvvo-real-stat">Moguća greška: <strong>uvrštavaju x=2 bez faktorizacije (<span class="frac"><span class="num">0</span><span class="den">0</span></span>)</strong></div>
     <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
     <div class="ncvvo-real-ans">x³−8=(x−2)(x²+2x+4), x²−4=(x−2)(x+2)<br>lim=(x²+2x+4)/(x+2)→<span class="frac"><span class="num">12</span><span class="den">4</span></span>=<strong>3</strong></div>
   </div>
   <div class="ncvvo-real-item">
     <div class="ncvvo-real-meta"><span class="ncvvo-real-year">A razina · sintetski</span>Trig. jednadžbe<span class="ncvvo-live-stat neutral" id="nlive-trig">trigonometrija</span></div>
     <div class="ncvvo-real-q">Riješi: 2sin²x − sinx − 1 = 0 za x ∈ [0, 2π]</div>
-    <div class="ncvvo-real-stat">Najčešća greška: <strong>zaborave drugi skup rješenja ili ne provjere interval</strong></div>
+    <div class="ncvvo-real-stat">Moguća greška: <strong>zaborave drugi skup rješenja ili ne provjere interval</strong></div>
     <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
     <div class="ncvvo-real-ans">Supstitucija t=sinx: 2t²−t−1=(2t+1)(t−1)=0<br>sinx=1→x=π/2; sinx=−<span class="frac"><span class="num">1</span><span class="den">2</span></span>→x=7π/6, x=11π/6<br><strong>x=π/2, <span class="frac"><span class="num">7π</span><span class="den">6</span></span>, 11π/6</strong></div>
   </div>

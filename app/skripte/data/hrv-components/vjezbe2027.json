@@ -3,7 +3,11 @@
     "title": "Antika",
     "intro": "U tragediji sukob pokreću nespojive obveze. Odvoji odluku lika od posljedice koju nije predvidio. U Antigoni zabrana pokopa proizlazi iz Kreontova razlikovanja branitelja grada i napadača. Antigona obvezu prema mrtvome bratu smatra trajnijom od vladareve naredbe.",
     "texts": [
-      "Sofoklo, Antigona"
+      "Sofoklo, Antigona",
+      "Prepričan prizor\n\nStarac dolazi u šator ratnika koji mu je ubio sina. Moli ga da se sjeti vlastita oca i dopusti pokop poginuloga. Obojica plaču, svaki za svojim gubitkom.",
+      "Prepričan prizor\n\nNakon dugoga izbivanja muž se vraća kući. Žena traži da se bračna postelja iznese iz sobe. On se uznemiri jer je jedan njezin oslonac izradio od stabla koje je ostalo ukorijenjeno u zemlji.",
+      "Prepričan prizor\n\nJunak na odlasku iz gorućega grada nosi oca na ramenima, a sina vodi za ruku. Preživjeli tek trebaju pronaći novu domovinu.",
+      "Prepričan prizor\n\nPutnika su opljačkali i ostavili ranjenoga. Dvojica prolaznika zaobišla su ga. Pripadnik zajednice prema kojoj su slušatelji mogli osjećati nepovjerenje zaustavio se, povio mu rane i platio smještaj."
     ],
     "tasks": [
       {
@@ -18,19 +22,64 @@
         "a": "Suprotstaviti obiteljsku i vjersku dužnost Kreontovoj naredbi.",
         "kind": "Književni tekst",
         "text": 0
+      },
+      {
+        "id": "H01-E1",
+        "q": "Koji su likovi u prizoru i kako se njihov susret povezuje s motivom srdžbe na početku epa?",
+        "a": "U Homerovoj Ilijadi Prijam dolazi Ahileju po Hektorovo tijelo. Ahilej je u srdžbi zbog Patroklove smrti uskraćivao Hektoru dostojan pokop. Sjećanje na oca Peleja omogućuje mu da u neprijatelju vidi ožalošćena oca pa vraća tijelo. Time se mijenja njegov odnos prema protivniku, premda rat traje.",
+        "text": 1,
+        "kind": "Prepoznaj djelo"
+      },
+      {
+        "id": "H01-E2",
+        "q": "Zašto je nalog o premještanju postelje uspješniji dokaz identiteta od prepoznavanja po izgledu? Imenuj djelo i likove.",
+        "a": "U Homerovoj Odiseji Penelopa iskušava Odiseja. Njegov prigovor otkriva da poznaje način na koji je načinio postelju oko masline. Povjerljivo znanje o zajedničkome domu potvrđuje identitet čak i kad izgled može zavarati. Prizor prepoznavanja tako zaključuje važan dio priče o povratku.",
+        "text": 2,
+        "kind": "Prepoznaj djelo"
+      },
+      {
+        "id": "H01-E3",
+        "q": "Koji je to rimski ep? Usporedi cilj junakova putovanja s ciljem Odisejeva povratka.",
+        "a": "U Vergilijevoj Eneidi Eneja iz Troje spašava oca Anhiza i sina Askanija. Slika triju naraštaja povezuje dužnost prema precima i odgovornost za potomstvo. Odisej se vraća na svoju Itaku, a Eneja putuje u Italiju kako bi ondje osigurao budućnost svojem narodu. Rim će osnovati tek njegovi potomci.",
+        "text": 3,
+        "kind": "Prepoznaj djelo"
+      },
+      {
+        "id": "H01-E4",
+        "q": "Koju novozavjetnu prispodobu prepoznaješ? Objasni kako izbor pomagača mijenja smisao pitanja o tome tko je bližnji.",
+        "a": "U prispodobi o milosrdnom Samarijancu iz Evanđelja po Luki svećenik i levit prolaze pokraj ranjenika. Pomaže mu Samarijanac. Pripovijedanje usmjerava slušatelja na pitanje tko je postupio kao bližnji. Pripadnost zajednici sama ne jamči milosrđe, a konkretna pomoć pokazuje ga na djelu.",
+        "text": 4,
+        "kind": "Prepoznaj djelo"
       }
     ]
   },
   "h02": {
     "title": "Srednji vijek",
     "intro": "Srednjovjekovni zapis čitaj prema tome tko ga sastavlja, čemu služi i kako se čuva. Bašćanska ploča bilježi darovanje zemlje i gradnju crkve. Zapis o zemlji ujedno čuva podatke o imenu vladara i zajednici koja pamti darovanje.",
-    "texts": [],
+    "texts": [
+      "Prepričan prizor\n\nZaštitnica vojske našla se pred brojnijim neprijateljem. Junakov suborac traži da rogom pozove pomoć. Junak strahuje da bi time osramotio svoj rod. Kad napokon zatrubi, mnogi su već poginuli.",
+      "Prepričan prizor\n\nJunakovo tijelo postalo je gotovo neranjivo nakon kupanja u zmajevoj krvi. Jedno je mjesto bilo prekriveno listom. Supruga označuje to mjesto na odjeći vjerujući da će tako pomoći njegovoj zaštiti."
+    ],
     "tasks": [
       {
         "id": "H02-uvod",
         "q": "Možemo li proglasiti tekst pjesmom zato što je podijeljen u retke na kamenu?",
         "a": "Ne. Granice redaka mogu ovisiti o prostoru. Za zaključak o vrsti važniji su sadržaj, ustroj i funkcija svjedočenja. Razlikuj materijal, pismo i jezik.",
         "kind": "Primjena"
+      },
+      {
+        "id": "H02-E5",
+        "q": "Prepoznaj francuski srednjovjekovni ep. U čemu se razlikuju shvaćanja junaštva dvojice ratnika?",
+        "a": "U Pjesni o Rolandu Roland povezuje čast s hrabrošću i odbijanjem uzmaka. Olivier smatra da je razborito zatražiti pomoć kako bi spasili ljude. Odgođeni poziv pokazuje cijenu Rolandova shvaćanja časti. To je primjer nacionalnoga epa u kojem se ispituju odanost vladaru i odgovornost prema suborcima.",
+        "text": 0,
+        "kind": "Prepoznaj djelo"
+      },
+      {
+        "id": "H02-E6",
+        "q": "Kako isti znak dobiva dvije suprotne funkcije? Odredi ep i objasni posljedicu izdaje.",
+        "a": "U njemačkoj Pjesmi o Nibelunzima Kriemhilda otkriva Hagenu Siegfriedovu ranjivu točku. Za nju oznaka služi zaštiti, a Hagenu pokazuje kamo usmjeriti koplje. Ubojstvo pokreće Kriemhildinu osvetu. Razlika između namjere i učinka pojačava tragičnost njezina povjerenja.",
+        "text": 1,
+        "kind": "Prepoznaj djelo"
       }
     ]
   },
@@ -39,7 +88,8 @@
     "intro": "Renesansna komedija može preokrenuti očekivanja o tome tko ima moć. U Držićevoj Noveli od Stanca mladi Dubrovčani nadziru prostor i izvedbu, a starac vjeruje tuđem tumačenju onoga što vidi. Naziv novela ovdje upućuje na šalu ili podvalu.",
     "texts": [
       "Petrarca, Francesco, izbor iz poezije",
-      "Shakespeare, William, Hamlet"
+      "Shakespeare, William, Hamlet",
+      "Prepričan prizor\n\nOpsjednutomu gradu ponestaje vode. Dok gradski prvaci pristaju pričekati još samo nekoliko dana prije predaje, udovica im prigovara što određuju rok Božjoj pomoći. Zatim sama odlazi u neprijateljski tabor."
     ],
     "tasks": [
       {
@@ -74,6 +124,13 @@
         "a": "Povezati Duhovu optužbu s kraljevom reakcijom i odlukama koje slijede.",
         "kind": "Književni tekst",
         "text": 1
+      },
+      {
+        "id": "H03-E7",
+        "q": "Prepoznaj hrvatski ep i poveži biblijski predložak s dvjema značajkama Marulićeve obrade.",
+        "a": "U Juditi Marka Marulića junakinja spašava Betuliju ubivši Holoferna. Radnja potječe iz starozavjetne Knjige o Juditi. Marulić priču oblikuje u šest pjevanja na hrvatskome jeziku, u dvostruko rimovanim dvanaestercima. Prigovor prvacima povezuje pouzdanje u Boga s osobnom inicijativom junakinje.",
+        "text": 2,
+        "kind": "Prepoznaj djelo"
       }
     ]
   },
@@ -81,7 +138,8 @@
     "title": "Barok i klasicizam",
     "intro": "Barokna pjesma često sučeljava trajno i prolazno. U izmišljenom primjeru „Jutros kruna, večeras prah” najprije poveži dva vremena, zatim dva predmeta. Brza izmjena sažima gubitak moći.",
     "texts": [
-      "Calderón de la Barca, Pedro, Život je san"
+      "Calderón de la Barca, Pedro, Život je san",
+      "Prepričan prizor\n\nPripovjedač na početku razmišlja o tome kako onaj tko je danas na vrhu može već sutra pasti. Zatim pripovijeda o sudbini mladoga sultana nakon pohoda na sjever."
     ],
     "tasks": [
       {
@@ -96,6 +154,13 @@
         "a": "Povezati iskustvo u palači s kasnijom odlukom o odgovornom djelovanju.",
         "kind": "Književni tekst",
         "text": 0
+      },
+      {
+        "id": "H04-E8",
+        "q": "Koja slika povezuje uvodnu misao s povijesnom radnjom epa? Odredi autora, djelo i razdoblje.",
+        "a": "U baroknome epu Osman Ivana Gundulića kolo sreće prikazuje nestalnost svjetovne moći. Osmana II. nakon pohoda na Hoćim u pobuni svrgavaju i ubijaju janjičari. Suprotnost između vladareve nekadašnje moći i njegova pada razvija baroknu temu prolaznosti.",
+        "text": 1,
+        "kind": "Prepoznaj djelo"
       }
     ]
   },

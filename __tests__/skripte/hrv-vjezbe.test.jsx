@@ -34,8 +34,20 @@ describe('Hrvatski · vježbe', () => {
         ids.add(t.id)
       }
     }
-    expect(ids.size).toBe(198)
+    expect(ids.size).toBe(206)
     expect([...ids].filter(k => /^HRV-\d\d-\d{3}$/.test(k))).toHaveLength(65)
+  })
+
+  it('nudi osam prepričanih prizora bez naslova djela u polazištu', () => {
+    const scenes = Object.values(chapters).flatMap(c => c.tasks
+      .filter(t => t.kind === 'Prepoznaj djelo')
+      .map(t => [c.texts[t.text], t.a]))
+    expect(scenes).toHaveLength(8)
+    for (const [source, solution] of scenes) {
+      expect(source).toMatch(/^Prepričan prizor\n\n/)
+      expect(source).not.toMatch(/Ilijad|Odisej|Eneid|Samarijan|Roland|Nibelunz|Judit|Osman/)
+      expect(solution.length).toBeGreaterThan(180)
+    }
   })
 
   it('uz svih šest vježbi za Matoša i Šimića prikazuje tekst i razradu odgovora', () => {

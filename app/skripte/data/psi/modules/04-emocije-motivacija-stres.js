@@ -236,8 +236,8 @@ const motivacija = {
 
   tasks: [
     {
-      q: '„Nakon selidbe Karlo je prvo našao stalan posao i stan. Pridružio se zboru i stekao prijatelje. Danas sklada, a kolege ga cijene.” Navedi tri potrebe prema Maslowu i potkrijepi ih. (3 boda)',
-      steps: ['Sigurnost — stalan posao i stan.', 'Ljubav i pripadanje — zbor i prijatelji.', 'Poštovanje — kolege ga cijene.', 'Moguće i: samoaktualizacija — sklada.'],
+      q: '„Nakon selidbe Karlo je prvo našao stalan posao i stan. Pridružio se zboru i stekao prijatelje. Danas ga kolege cijene.” Navedi tri potrebe prema Maslowu i potkrijepi ih. (3 boda)',
+      steps: ['Sigurnost — stalan posao i stan.', 'Ljubav i pripadanje — zbor i prijatelji.', 'Poštovanje — kolege ga cijene.'],
       answer: 'npr. sigurnost, ljubav i pripadanje, poštovanje, svaka uz dio teksta',
     },
     {

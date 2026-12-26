@@ -209,7 +209,7 @@ export function TimelineAntika() {
     {god:'2100. pr. Kr.', ev:'Ep o Gilgamešu', note:'Prvo veliko književno djelo', star:false},
     {god:'800. pr. Kr.', ev:'Homer — Ilijada i Odiseja', note:'Temelj zapadne književnosti', star:false},
     {god:'6. st. pr. Kr.', ev:'Nastanak grčke tragedije', note:'Dionizova proslava → kor → glumci', star:false},
-    {god:'~441. pr. Kr.', ev:'Sofoklo — Antigona ⭐', note:'Uvodi 3. glumca · ispitno djelo 2025/26', star:true},
+    {god:'~441. pr. Kr.', ev:'Sofoklo — Antigona ⭐', note:'Uvodi 3. glumca · obvezatno djelo za čitanje 2026/27', star:true},
     {god:'~429. pr. Kr.', ev:'Sofoklo — Kralj Edip', note:'Aristotel: savršena tragedija', star:false},
     {god:'19. st.–danas', ev:'Antigona živi dalje', note:'Brecht, Anouilh — 60+ verzija', star:false},
   ];
@@ -344,7 +344,7 @@ export function SVGTragedija() {
 
 export function SVGBodoviMaturi() {
   const cjeline = [
-    {n:'Školski esej',       b:30, color:'#DC322F',             note:'Antigona ispitno djelo ⭐'},
+    {n:'Školski esej',       b:30, color:'#DC322F',             note:'Antigona nije na popisu za 2027.'},
     {n:'Čit. knj. teksta',   b:20, color:'#e9b446',             note:'Ilijada, Odiseja, Biblija ⭐'},
     {n:'Sažetak',            b:18, color:'#6b9bff',             note:'—'},
     {n:'Ustroj hrv. jez.',   b:15, color:'#3ecf6e',             note:'—'},

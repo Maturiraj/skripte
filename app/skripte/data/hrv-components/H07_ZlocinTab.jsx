@@ -188,7 +188,7 @@ export default function H07ZlocinTab({ onPrev, onNext }) {
       <style>{H07_CSS}</style>
 
       <div className="tags">
-        <span className="pill p-br">obvezatno 2026</span>
+        <span className="pill p-br">obvezatno 2027</span>
         <span className="pill p-go">psihološki roman</span>
         <span className="pill p-r">6 dijelova + epilog</span>
         <span className="pill p-t">Raskoljnikov · Sonja · Porfirije</span>
@@ -197,7 +197,7 @@ export default function H07ZlocinTab({ onPrev, onNext }) {
       <div className="box-int">
         <div className="box-int-lbl">📖 Zašto Zločin i kazna zaslužuje deep dive</div>
         <div className="box-int-txt">
-          <strong>Zločin i kazna</strong> (1866.) je <em>obvezatno čitanje za maturu 2026.</em> Ispit će provjeriti znanje <b>likova</b>, <b>kompozicije (6 dijelova + epilog)</b>, <b>teorije nadčovjeka</b>, <b>simbolike broja 7</b>, <b>Sonjine uloge</b>, <b>kraja (iskupljenje)</b>. Ovo je <em>najvažniji tab cijelog H07</em>. Budi siguran da znaš: zašto Raskoljnikov ubija, što mu Porfirije kaže u 3 susreta, kako Sonja čita Bibliju, zašto se predaje, kako završava roman.
+          <strong>Zločin i kazna</strong> (1866.) je <em>obvezatno čitanje za maturu 2027.</em> Ispit će provjeriti znanje <b>likova</b>, <b>kompozicije (6 dijelova + epilog)</b>, <b>teorije nadčovjeka</b>, <b>simbolike broja 7</b>, <b>Sonjine uloge</b>, <b>kraja (iskupljenje)</b>. Ovo je <em>najvažniji tab cijelog H07</em>. Budi siguran da znaš: zašto Raskoljnikov ubija, što mu Porfirije kaže u 3 susreta, kako Sonja čita Bibliju, zašto se predaje, kako završava roman.
         </div>
       </div>
 
@@ -462,7 +462,7 @@ export default function H07ZlocinTab({ onPrev, onNext }) {
         <div className="cheat-grid">
           <div className="cheat-col cheat-col-wide" style={{fontFamily:"Georgia,'Times New Roman',serif", fontSize:'13.5px', color:'#B09684', lineHeight:'1.65'}}>
             <p style={{margin: 0}}><em>Dostojevski je most između realizma i moderne.</em> Psihološki realizam (unutarnji monolog, paranoja, savjest kao protagonist) <b>prethodi stream of consciousness</b> (Joyce), <b>freudovskoj psihoanalizi</b> (Freud ga čita), <b>egzistencijalizmu</b> (Camus, Sartre), <b>Kafkinoj paranoji</b>.</p>
-            <p style={{margin: '10px 0 0'}}><em>Kad čitaš Kafkin Preobražaj (obvezatno 2026),</em> pitaj se: <b>Gregor Samsa i Raskoljnikov — što imaju zajedničko?</b> (Alijenacija, neprepoznavanje sebe, transformacija iznutra, svijet koji ih više ne razumije.)</p>
+            <p style={{margin: '10px 0 0'}}><em>Kad čitaš Kafkin Preobražaj (obvezatno 2027),</em> pitaj se: <b>Gregor Samsa i Raskoljnikov — što imaju zajedničko?</b> (Alijenacija, neprepoznavanje sebe, transformacija iznutra, svijet koji ih više ne razumije.)</p>
           </div>
         </div>
       </div>

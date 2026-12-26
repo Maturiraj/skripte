@@ -67,20 +67,22 @@ describe.each(poglavlja)('%s: ispravnost zadataka', (_, m, p) => {
       expect(q.o[q.t], q.q).toBeTruthy()
       expect(q.exp.length, q.q).toBeGreaterThan(PUNO)
     }
-    // Točan odgovor nije stalno na istom mjestu.
-    expect(new Set(p.kviz.map(q => q.t)).size).toBe(4)
+    // Točni odgovori ravnomjerno su raspoređeni i ne odaju se duljinom.
+    for (const t of [0, 1, 2, 3]) expect(p.kviz.filter(q => q.t === t).length, 'ABCD'[t]).toBeGreaterThanOrEqual(2)
+    const najdulji = p.kviz.filter(q => q.o.every((o, i) => i === q.t || o.length < q.o[q.t].length))
+    expect(najdulji.length).toBeLessThanOrEqual(p.kviz.length / 2)
   })
 
   it('oznake, slike, skupine i računi upućuju na ono što postoji', () => {
     const ids = [...p.lekcije, ...blokovi(p, 'primjer'), ...p.vjezbe].map(x => x.id)
     expect(new Set(ids).size).toBe(ids.length)
     for (const d of p.dijagnostika) expect(p.lekcije.map(l => l.id)).toContain(d.lekcija)
-    for (const s of blokovi(p, 'slika')) expect(SLIKE[s], s).toBeTruthy()
+    for (const s of blokovi(p, 'slika')) expect({ ...SLIKE, ...p.slike }[s], s).toBeTruthy()
     for (const t of blokovi(p, 'tablica')) for (const r of t.redci) expect(r).toHaveLength(t.zaglavlje.length)
     for (const v of p.vjezbe) {
       if (v.vrsta === 'razvrstaj') for (const [x, t] of v.stavke) expect(v.skupine[t], x).toBeTruthy()
       if (v.vrsta === 'oznaci') {
-        expect(SLIKE[v.slika]).toBeTruthy()
+        expect({ ...SLIKE, ...p.slike }[v.slika]).toBeTruthy()
         expect([...v.ponuda].sort()).toEqual(Object.values(v.rjesenje).sort())
       }
       if (v.vrsta === 'racun') for (const f of v.polja) expect(Number.isFinite(f[1])).toBe(true)

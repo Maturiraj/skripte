@@ -30,7 +30,7 @@ export default function PredmetViewer({ predmet, subject, onBack, chapter, meta,
       <button type="button" className={s.glavni} style={{ '--a': boja }} onClick={() => setPokusaj(pokusaj + 1)}>Učitaj ponovno</button></div>
     if (!p) return <p className={s.poruka} role="status">Učitavam poglavlje…</p>
     const i = gotova.indexOf(m)
-    return <Lekcija key={m.id} predmet={predmet} p={p} slike={slike} boja={boja} Znak={Znak} onBack={() => otvori(null)}
+    return <Lekcija key={m.id} predmet={predmet} p={p} slike={{ ...slike, ...p.slike }} boja={boja} Znak={Znak} onBack={() => otvori(null)}
       prev={gotova[i - 1]} next={gotova[i + 1]} onOtvori={otvori} />
   }
 

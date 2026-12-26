@@ -61,6 +61,29 @@ describe('Hrvatski · vježbe', () => {
     }
   })
 
+  it('prati promjenu poveznice u poglavlju bez gubitka nacrta ili otkrivanja rješenja', () => {
+    const link = id => {
+      history.replaceState(null, '', '#' + id)
+      fireEvent(window, new Event('hashchange'))
+    }
+    history.replaceState(null, '', '#HRV-15-001')
+    open('h32')
+    const answer = () => screen.getByRole('textbox')
+    fireEvent.change(answer(), { target: { value: 'Prvi nacrt' } })
+    fireEvent.click(screen.getByText('Provjeri odgovor'))
+    link('HRV-15-002')
+    expect(screen.getByRole('combobox').value).toBe('2')
+    expect(screen.queryByText('Sakrij objašnjenje')).toBeNull()
+    expect(answer().value).toBe('')
+    fireEvent.change(answer(), { target: { value: 'Drugi nacrt' } })
+    link('nepoznato')
+    expect(answer().value).toBe('Drugi nacrt')
+    link('HRV-15-001')
+    expect(answer().value).toBe('Prvi nacrt')
+    link('HRV-15-002')
+    expect(answer().value).toBe('Drugi nacrt')
+  })
+
   it('vraća posljednju vježbu i tekst te razlikuje samoprocjenu i unos', () => {
     const view=open('h31')
     fireEvent.change(screen.getByRole('combobox'), {target:{value:'1'}})

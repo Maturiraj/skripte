@@ -440,7 +440,7 @@ const geometrijskaOptika = {
 
   quiz: [
     { q: 'Predmet je na a = 2f od konvergentne leće. Slika je:', opts: ['uvećana', 'virtualna', 'jednako velika i obrnuta', 'u beskonačnosti'], answer: 2, exp: 'b = 2f, m = −1.' },
-    { q: 'Svjetlost prelazi iz stakla u zrak. Kut loma je:', opts: ['veći od kuta upada', 'manji od kuta upada', 'jednak', 'uvijek 90°'], answer: 0, exp: 'U rjeđem sredstvu lomi se od okomice.' },
+    { q: 'Svjetlost iz stakla u zrak prelazi koso, pod kutom manjim od graničnoga. Kut loma je:', opts: ['veći od kuta upada', 'manji od kuta upada', 'jednak', 'uvijek 90°'], answer: 0, exp: 'U rjeđem sredstvu lomi se od okomice.' },
     { q: 'Leća ima jakost 4 m⁻¹. Žarišna daljina je:', opts: ['4 cm', '40 cm', '2,5 cm', '25 cm'], answer: 3, exp: 'f = 1/4 m.' },
     { q: 'Svjetlovod vodi svjetlost zahvaljujući:', opts: ['ogibu', 'totalnoj refleksiji', 'polarizaciji', 'interferenciji'], answer: 1, exp: 'Jezgra ima veći indeks loma od plašta.' },
   ],

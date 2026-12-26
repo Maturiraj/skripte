@@ -213,7 +213,7 @@ const fotoefekt = {
 
   quiz: [
     { q: 'Fotoni od 3 eV izbacuju elektrone najveće energije 1 eV. S fotonima od 5 eV ona je:', opts: ['1,7 eV', '3 eV', '5 eV', '2 eV'], answer: 1, exp: 'Wᵢ = 2 eV, 5 − 2 = 3 eV.' },
-    { q: 'Broj izbačenih elektrona smanjit ćemo ako:', opts: ['povećamo frekvenciju', 'smanjimo zaustavni napon', 'smanjimo intenzitet zračenja', 'zagrijemo zrak'], answer: 2, exp: 'Manje fotona, manje elektrona.' },
+    { q: 'Uz stalnu frekvenciju zračenja broj izbačenih elektrona smanjit ćemo ako:', opts: ['povećamo frekvenciju', 'smanjimo zaustavni napon', 'smanjimo intenzitet zračenja', 'zagrijemo zrak'], answer: 2, exp: 'Manje fotona, manje elektrona.' },
     { q: 'Količina gibanja čestice udvostruči se. De Broglieva λ:', opts: ['prepolovi se', 'udvostruči se', 'ostane ista', 'učetverostruči se'], answer: 0, exp: 'λ = h/p.' },
     { q: 'Metal A ima veću graničnu frekvenciju od metala B. Vrijedi:', opts: ['Wₐ < W_b', 'Wₐ = W_b', 'ovisi o svjetlosti', 'Wₐ > W_b'], answer: 3, exp: 'Wᵢ = hf_g.' },
   ],

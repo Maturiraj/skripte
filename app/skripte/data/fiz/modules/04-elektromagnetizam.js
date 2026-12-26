@@ -308,7 +308,7 @@ const kondenzatori = {
 
   quiz: [
     { q: 'Kondenzator ostaje spojen na bateriju, a razmak ploča se udvostruči. Napon:', opts: ['ostaje isti', 'udvostruči se', 'prepolovi se', 'padne na nulu'], answer: 0, exp: 'Napon određuje baterija.' },
-    { q: 'Isti slučaj: naboj na pločama:', opts: ['ostaje isti', 'udvostruči se', 'prepolovi se', 'učetverostruči se'], answer: 2, exp: 'C se prepolovi, a q = CU.' },
+    { q: 'Kondenzator ostaje spojen na izvor, a razmak ploča se udvostruči. Naboj na pločama:', opts: ['ostaje isti', 'udvostruči se', 'prepolovi se', 'učetverostruči se'], answer: 2, exp: 'C se prepolovi, a q = CU.' },
     { q: 'Odspojenom kondenzatoru umetnemo dielektrik. Energija:', opts: ['poraste', 'smanji se', 'ostane ista', 'nestane'], answer: 1, exp: 'W = q²/(2C), a C poraste.' },
     { q: 'Kapacitet ne ovisi o:', opts: ['površini ploča', 'razmaku ploča', 'dielektriku', 'naponu'], answer: 3, exp: 'C je svojstvo građe kondenzatora.' },
   ],

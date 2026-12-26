@@ -281,7 +281,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskoči na sadržaj</a>
           <button type="button" class="diag-btn diag-btn-ghost" onclick="diagSkip()">Preskoči — odmah na sadržaj ↓</button>
         </div>
       </div>
-      <div class="diag-question" hidden>
+      <div class="diag-quiz diag-question">
         <div class="diag-q-head">
           <span class="diag-q-count">Pitanje <span id="diag-idx">1</span>/<span id="diag-total">5</span></span>
           <span class="diag-q-topic" id="diag-topic">—</span>
@@ -293,7 +293,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskoči na sadržaj</a>
         </div>
         <div class="diag-explain" id="diag-explain" hidden></div>
       </div>
-      <div class="diag-result" hidden>
+      <div class="diag-result">
         <div class="diag-res-header">
           <div class="diag-res-ico" id="diag-res-ico">📊</div>
           <div>

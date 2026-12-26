@@ -1,6 +1,7 @@
 import { HRV_POGAVLJA_META } from './data/hrv-components/index'
 import { CHAPTER_LIST } from './data/hrv-components/chapters'
 import { BIO_POGLAVLJA_META } from './data/bio/meta'
+import { FIL_POGLAVLJA_META } from './data/fil/meta'
 import { SOC_POGLAVLJA_META } from './data/sociologija/index'
 
 export const SKRIPTE = [
@@ -371,14 +372,9 @@ export const SKRIPTE = [
     color: "#94a3b8",
     razine: [
       {
-        id: "V",
-        label: "Jedinstvenoj razini",
-        poglavlja: [
-          { naziv: "Uvod u filozofiju", teme: ["Što je filozofija", "Antička filozofija", "Sokrat i Platon", "Aristotel"] },
-          { naziv: "Spoznajna teorija", teme: ["Racionalizam vs empirizam", "Kant", "Suvremena epistemologija"] },
-          { naziv: "Etika", teme: ["Metaetika", "Normativna etika", "Primijenjena etika"] },
-          { naziv: "Filozofija uma", teme: ["Tijelo i um", "Slobodna volja", "Osobni identitet"] },
-        ],
+        id: "SKR",
+        label: "Skripta za maturu",
+        poglavlja: FIL_POGLAVLJA_META.filter(m => m.implemented).map(({ id, naslov, opis }) => ({ id, naziv: naslov, teme: [opis] })),
       },
     ],
   },

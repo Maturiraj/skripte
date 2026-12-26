@@ -23,3 +23,17 @@ describe('Kurikulumski ishodi Hrvatskoga', () => {
     expect(find('D13-011').passage).toContain('pismom')
   })
 })
+
+it('odvaja čitanje teksta, vježbu argumentacije i godišnji izbor', () => {
+  const withHints = tasks.filter(t=>t.hint)
+  expect(withHints).toHaveLength(153)
+  for(const [kind,count] of [['Književni tekst',21],['Širi popis za esej',21],['Esej 2026./27.',6]]){
+    const group=withHints.filter(t=>t.kind===kind)
+    expect(group).toHaveLength(count)
+    for (const t of group) {
+      expect(t.a.trim().length,t.id).toBeGreaterThan(60)
+      expect(t.hint.trim().length,t.id).toBeGreaterThan(40)
+      expect(t.passage,t.id).toBeTruthy()
+    }
+  }
+})

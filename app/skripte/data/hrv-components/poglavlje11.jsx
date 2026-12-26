@@ -4184,8 +4184,19 @@ function diagStart(){
 }
 function diagSkip(){document.getElementById('diag').setAttribute('data-state','dismissed');}
 function diagRestart(){diagIdx=0;diagScore=0;document.getElementById('diag').setAttribute('data-state','quiz');diagRender();}
+function diagChoices(item){
+  var order=item.opts.map(function(_,i){return i;});
+  for(var i=order.length-1;i>0;i--){
+    var j=Math.floor(Math.random()*(i+1));
+    var tmp=order[i];order[i]=order[j];order[j]=tmp;
+  }
+  var copy=Object.assign({},item);
+  copy.opts=order.map(function(i){return item.opts[i];});
+  copy.ans=order.indexOf(item.ans);
+  return copy;
+}
 function diagRender(){
-  var q=DIAG_Q[diagIdx];
+  var q=diagChoices(DIAG_Q[diagIdx]);
   document.getElementById('diag-idx').textContent=diagIdx+1;
   var progEl=document.getElementById('diag-prog-bar');
   if(progEl) progEl.style.width=(diagIdx/DIAG_N*100)+'%';
@@ -4565,7 +4576,7 @@ function qzShuffle(){
     var j=Math.floor(Math.random()*(i+1));
     var t=QZ_SHUFFLED[i];QZ_SHUFFLED[i]=QZ_SHUFFLED[j];QZ_SHUFFLED[j]=t;
   }
-  QZ_SHUFFLED=QZ_SHUFFLED.slice(0,QZ_TOTAL);
+  QZ_SHUFFLED=QZ_SHUFFLED.slice(0,QZ_TOTAL).map(diagChoices);
 }
 function qzShowIntro(){
   qzStarted=false;

@@ -10304,7 +10304,10 @@ function diag0Start(){
 }
 function d0Show(){
   if(d0idx>=DIAG0_Q.length){diag0End();return;}
-  const q=DIAG0_Q[d0idx];
+  const item=DIAG0_Q[d0idx];
+  const q=item.o.length===2 && Math.random()<0.5
+    ? {...item,o:[item.o[1],item.o[0]],t:1-item.t}
+    : item;
   const fill=document.getElementById('d0fill');
   if(fill)fill.style.width=(((d0idx+1)/DIAG0_Q.length)*100)+'%';
   const num=document.getElementById('d0num');

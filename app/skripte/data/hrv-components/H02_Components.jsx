@@ -240,7 +240,7 @@ export function SVGDanteStruktura() {
 const KANTIKE = [
   {br:'I', naslov:'Inferno — Pakao', tag:'34 PJEVANJA',
    citat:'„Lasciate ogne speranza, voi ch\'intrate" — Natpis na ulazu u Pakao. (Napustite svaku nadu, vi koji ulazite.)',
-   esej:'Pakao je obrnuti stožac s 9 krugova — svaki krug kažnjava drugi grijeh po težini. Kazna je kontrapasso: odgovara grijehu (požuda = vječni vjetar koji nosi duše). Najpoznatija scena: Paolo i Francesca (5. krug — požuda) — ljubavna tragedija, jedna od najčitanijih epizoda u svjetskoj književnosti.',
+   esej:'Pakao je obrnuti stožac s 9 krugova — svaki krug kažnjava drugi grijeh po težini. Kazna je kontrapasso: odgovara grijehu (požuda = vječni vjetar koji nosi duše). Najpoznatija scena: Paolo i Francesca (2. krug — požuda, V. pjevanje) — ljubavna tragedija, jedna od najčitanijih epizoda u svjetskoj književnosti.',
    args:['Vodič Vergilije simbolizira ljudski razum koji može prepoznati grijeh, ali ne može doseći Boga','Lucifer je na samom dnu, zatvoren u ledu — poraz zla kroz njegovu vlastitu statičnost','Dante sreće i antičke i biblijske i suvremene mu Talijane — Pakao je enciklopedija epohe']},
   {br:'II', naslov:'Purgatorio — Čistilište', tag:'33 PJEVANJA',
    citat:'„E quindi uscimmo a riveder le stelle" — Kraj Pakla. (I odatle izađosmo da opet vidimo zvijezde.)',
@@ -419,7 +419,7 @@ export function AuthorCardPretece() {
    → Razlog: kronološki pregled završava sekciju o kontekstu epohe
 ============================================================ */
 const PISMENOST_EVENTS = [
-  {date:'863.',      major:false, title:'Ćiril i Metod — glagoljica',          desc:'Braća iz Soluna stvaraju glagoljicu za slavensku Bibliju i liturgiju. Temelj slavenske pismenosti.'},
+  {date:'863.',      major:false, title:'Glagoljica i slavenska misija', desc:'Sastavljanje glagoljice pripisuje se Konstantinu Filozofu (Ćirilu). Zajedno s Metodom širi slavensku pismenost.'},
   {date:'~925.',     major:false, title:'Hrvatska kneževina → Kraljevina',      desc:'Tomislav postaje prvi kralj. Hrvatska je samostalna država s vlastitom Crkvom i kulturom.'},
   {date:'~1100.',    major:true,  title:'Bašćanska ploča',                      desc:'„Krsni list hrvatske kulture." Crkva sv. Lucije, Jurandvor/Krk. Prijelazna glagoljica — oblata → uglata.'},
   {date:'1189.',     major:false, title:'Povelja Kulina bana',                  desc:'Najstariji dokument pisan bosančicom (varijanta ćirilice). Trgovački ugovor s Dubrovnikom.'},
@@ -565,7 +565,7 @@ export function TimelineOtkrice() {
 ============================================================ */
 export function TablicaPisama() {
   const rows = [
-    {pismo:'Glagoljica', period:'9.–19. st.', tag:'gl', nastanak:'Ćiril i Metod, 863.', regija:'Istra, Kvarner, Dalmacija', primjer:'Bašćanska ploča, Vinodolski zakonik, Hrvojev misal', napomena:'Hrvatska je čuvala glagoljicu najdulje od svih slavenskih naroda.'},
+    {pismo:'Glagoljica', period:'9.–19. st.', tag:'gl', nastanak:'Konstantin (Ćiril), 9. st.', regija:'Istra, Kvarner, Dalmacija', primjer:'Bašćanska ploča, Vinodolski zakonik, Hrvojev misal', napomena:'Hrvatska je čuvala glagoljicu najdulje od svih slavenskih naroda.'},
     {pismo:'Ćirilica / bosančica', period:'10.–17. st.', tag:'ci', nastanak:'Kliment Ohridski, ~9. st.', regija:'Bosna, Hercegovina, jug Dalmacije', primjer:'Povelja Kulina bana (1189.), Miroslavljevo evanđelje', napomena:'U Bosni se razvija lokalna varijanta — bosančica (brzopis).'},
     {pismo:'Latinica', period:'od 12. st.', tag:'la', nastanak:'Rimska tradicija', regija:'Cijela Hrvatska (crkva, administracija)', primjer:'Diplomatski dokumenti, crkveni tekstovi', napomena:'Postaje dominantno pismo od humanizma nadalje (H03).'},
   ];
@@ -690,7 +690,7 @@ export function GlagoljicaPanel() {
         <div className="glag2-note">
           💡 <strong style={{color:'var(--t2)'}}>Zanimljivost:</strong> Glagoljica ima 41 slovo —
           latinica 26. Slavenski jezici imaju glasove kojih nema u latinici (Č, Š, Ž, Ć, DŽ...) —
-          zato Ćiril i Metod moraju stvoriti <em>novo</em> pismo, ne samo posuditi latinično.
+          glagoljica je oblikovana za potrebe slavenskih prijevoda liturgijskih tekstova.
         </div>
       </div>
     </>
@@ -741,7 +741,7 @@ const ESEJ_TEZE = [
    teza:'„Božanstvena komedija je alegorijska mapa puta duše od grijeha do Boga."',
    args:['Pakao → Čistilište → Raj nije geografija — to je duhovna dijagnoza ljudske duše','Vergilije (razum) te vodi dokle razum može; Beatrice (vjera) preuzima jer samo vjera može doseći Boga','Vrhunac je vizija Trojstva — spoznaja koja nadilazi jezik i logiku'],
    citat:'„L\'amor che move il sole e l\'altre stelle" — Dante, Paradiso, XXXIII'},
-  {br:'T3',naslov:'Viteški roman kao zrcalo feudalnog društva',tag:'VITEŠTVO',
+  {br:'T3',naslov:'Viteški ep kao zrcalo feudalnoga društva',tag:'VITEŠTVO',
    teza:'„Viteški ep nije bajka — to je udžbenik feudalne etike u pjesničkoj formi."',
    args:['Roland umire zbog časti, ne zbog taktičke nužnosti — feudalna vjernost je vrijednija od života','Kurtoazna ljubav je stilizacija feudalnog odnosa vazala prema gospodaru','Cid osvaja Valenciju Bogu i kralju — religiozni i feudalni motivi su nerazdvojni'],
    citat:'Teme časti, vjernosti i vjere u viteškim epovima (Roland, Cid, Nibelunzi)'},

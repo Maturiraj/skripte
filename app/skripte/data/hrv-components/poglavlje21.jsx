@@ -11,6 +11,8 @@
  */
 'use client';
 
+import { DIJAGNOSTIKA } from './dijagnostika';
+
 import ChapterWrapper from './ChapterWrapper';
 import { SHARED_LANG_CSS } from './shared-lang-styles';
 
@@ -216,6 +218,35 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
        TAB 0 · TEORIJA
   ══════════════════════════════════════ -->
   <div class="layer on" id="l0" role="tabpanel" tabindex="0">
+      <div class="diag" data-state="intro" id="diag0" style="">
+      <style>#diag0[data-state="dismissed"]{display:none}</style>
+        <div class="diag-intro">
+          <div class="diag-intro-icon">🎯</div>
+          <div class="diag-intro-body">
+            <h4>Provjeri gdje si s sintaksom</h4>
+            <p>5 pitanja (&lt;2 min). Na kraju: personalizirana preporuka gdje započeti učiti. Rezultat se ne sprema.</p>
+          </div>
+          <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:4px">
+            <button class="diag-btn diag-btn-primary" onclick="diag0Start()">▶ Pokreni dijagnostiku</button>
+            <button class="diag-btn diag-btn-ghost" onclick="diag0Skip()">Preskoči — odmah na sadržaj ↓</button>
+          </div>
+        </div>
+        <div class="diag-quiz" id="diag0-quiz">
+          <div class="diag-q" id="diag0-q"></div>
+          <div class="diag-opts" id="diag0-opts"></div>
+          <div class="diag-prog-wrap">
+            <div class="diag-prog-txt">Pitanje <span id="diag0-idx">1</span> / 5</div>
+            <div class="diag-bar"><div class="diag-prog-bar" id="diag0-bar" style="width:0%"></div></div>
+            <div class="diag-prog-num"><span id="diag0-correct">0</span> točno</div>
+          </div>
+        </div>
+        <div class="diag-result">
+          <div class="diag-res-msg" id="d0rtitle">Rezultat</div>
+          <div class="diag-rec" id="d0rdesc"></div>
+          <button class="fcb" onclick="diag0Reset()" style="margin-right:8px">↩ Ponovi</button>
+          <button class="fcb primary" id="d0rbtn" onclick="sw(1)">→ Nastavi</button>
+        </div>
+      </div>
     <!-- ═══════════════════════════════════
          20 NAJČEŠĆIH NCVVO GREŠAKA · SINTAKSA
     ═══════════════════════════════════ -->
@@ -9528,59 +9559,7 @@ function togScene(card){
 /* ═══════════════════════════════════
    DIAG0
 ═══════════════════════════════════ */
-let d0idx=0,d0score=0;
-function diag0Skip(){
-  const _d0=document.getElementById('diag0');if(_d0)_d0.dataset.state='dismissed';
-}
-function diag0Start(){
-  d0idx=0;d0score=0;
-  const _d0=document.getElementById('diag0');if(_d0)_d0.dataset.state='quiz';
-  d0Show();
-}
-function d0Show(){
-  if(d0idx>=DIAG0_Q.length){diag0End();return;}
-  const q=DIAG0_Q[d0idx];
-  const fill=document.getElementById('d0fill');
-  if(fill)fill.style.width=((d0idx/DIAG0_Q.length)*100)+'%';
-  const num=document.getElementById('d0num');
-  if(num)num.textContent=\`Pitanje \${d0idx+1} / \${DIAG0_Q.length}\`;
-  const text=document.getElementById('d0text');
-  if(text)text.textContent=q.q;
-  const opts=document.getElementById('d0opts');
-  if(!opts)return;
-  opts.innerHTML='';
-  q.o.forEach((o,i)=>{
-    const btn=document.createElement('button');
-    btn.className='diag-opt';btn.textContent=o;
-    btn.onclick=()=>{
-      opts.querySelectorAll('.diag-opt').forEach(b=>b.onclick=null);
-      if(i===q.t){btn.classList.add('correct');d0score++;}
-      else{btn.classList.add('wrong');opts.querySelectorAll('.diag-opt')[q.t].classList.add('correct');}
-      setTimeout(()=>{d0idx++;d0Show();},900);
-    };
-    opts.appendChild(btn);
-  });
-}
-function diag0End(){
-  const _d0=document.getElementById('diag0');if(_d0)_d0.dataset.state='result';
-  const pct=Math.round(d0score/DIAG0_Q.length*100);
-  let msg='', btnTxt='', btnTab=1;
-  if(pct>=80){
-    msg='<strong>Odlično!</strong> Osnove H21 imaš savladane. Preporučujem Referentnu tablicu — svi ključni podaci o morfologiji na jednom mjestu za brzu provjeru.';
-    btnTxt='📊 Referentna tablica →'; btnTab=7;
-  } else if(pct>=60){
-    msg='<strong>Dobro!</strong> Nekoliko rupa postoji — provjeri Tab 1-4 za vrste riječi, padeže, glagolske oblike i tvorbu.';
-    btnTxt='📚 Promjenjive riječi →'; btnTab=1;
-  } else {
-    msg='<strong>Kreni od osnova.</strong> Preporučujem: Teorija (Tab 0) + Promjenjive riječi (Tab 1). 6 rečeničnih članova (SPO-AAP), vrste rečenica i veznici su temelj sintakse — sigurno ih nauči napamet.';
-    btnTxt='📖 Teorija →'; btnTab=0;
-  }
-  (document.getElementById('d0rtitle')||{}).textContent=\`\${d0score} / \${DIAG0_Q.length} — \${pct}%\`;
-  (document.getElementById('d0rdesc')||{}).innerHTML=msg;
-  const btn=document.getElementById('d0rbtn');
-  if(btn){btn.textContent=btnTxt;btn.onclick=()=>sw(btnTab);}
-}
-function diag0Reset(){const _d0=document.getElementById('diag0');if(_d0)_d0.dataset.state='intro';}
+
 
 /* ═══════════════════════════════════
    CITATNIK
@@ -10978,7 +10957,7 @@ export default function H21Chapter() {
       chapterId="H21"
       bodyHtml={BODY_HTML}
       stylesCss={STYLES_CSS}
-      scriptsJs={SCRIPTS_JS}
+      scriptsJs={SCRIPTS_JS + DIJAGNOSTIKA}
     />
   );
 }

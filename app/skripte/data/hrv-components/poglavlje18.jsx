@@ -11,6 +11,8 @@
  */
 'use client';
 
+import { DIJAGNOSTIKA } from './dijagnostika';
+
 import ChapterWrapper from './ChapterWrapper';
 import { SHARED_LANG_CSS } from './shared-lang-styles';
 
@@ -3388,55 +3390,7 @@ function togScene(card){
 /* ═══════════════════════════════════
    DIAG0
 ═══════════════════════════════════ */
-let d0idx=0,d0score=0;
-function diag0Skip(){
-  document.getElementById('diag0').dataset.state='dismissed';
-}
-function diag0Start(){
-  d0idx=0;d0score=0;
-  document.getElementById('diag0').dataset.state='quiz';
-  d0Show();
-}
-function d0Show(){
-  if(d0idx>=DIAG0_Q.length){diag0End();return;}
-  const q=DIAG0_Q[d0idx];
-  document.getElementById('d0fill').style.width=((d0idx/DIAG0_Q.length)*100)+'%';
-  document.getElementById('d0num').textContent=\`Pitanje \${d0idx+1} / \${DIAG0_Q.length}\`;
-  document.getElementById('d0text').textContent=q.q;
-  const opts=document.getElementById('d0opts');
-  opts.innerHTML='';
-  q.o.forEach((o,i)=>{
-    const btn=document.createElement('button');
-    btn.className='diag-opt';btn.textContent=o;
-    btn.onclick=()=>{
-      opts.querySelectorAll('.diag-opt').forEach(b=>b.onclick=null);
-      if(i===q.t){btn.classList.add('correct');d0score++;}
-      else{btn.classList.add('wrong');opts.querySelectorAll('.diag-opt')[q.t].classList.add('correct');}
-      setTimeout(()=>{d0idx++;d0Show();},900);
-    };
-    opts.appendChild(btn);
-  });
-}
-function diag0End(){
-  document.getElementById('diag0').dataset.state='result';
-  const pct=Math.round(d0score/DIAG0_Q.length*100);
-  let msg='', btnTxt='', btnTab=1;
-  if(pct>=80){
-    msg='<strong>Odlično!</strong> Osnove H18 imaš savladane. Preporučujem Povijesnu tablicu — pregled hrv. stiha kroz 5 stoljeća.';
-    btnTxt='📊 Povijesna tablica →'; btnTab=7;
-  } else if(pct>=60){
-    msg='<strong>Dobro!</strong> Nekoliko rupa postoji — provjeri Tab 1-4 za detalje o stihovima, metru, rimi i strofi.';
-    btnTxt='🎨 Tropi →'; btnTab=1;
-  } else {
-    msg='<strong>Kreni od osnova.</strong> Preporučujem: Teorija (Tab 0) + Tipovi stihova (Tab 1). Deseterac, dvanaesterac i osmerac su ključni — sigurno ih nauči napamet.';
-    btnTxt='📖 Teorija →'; btnTab=0;
-  }
-  document.getElementById('d0rtitle').textContent=\`\${d0score} / \${DIAG0_Q.length} — \${pct}%\`;
-  document.getElementById('d0rdesc').innerHTML=msg;
-  const btn=document.getElementById('d0rbtn');
-  if(btn){btn.textContent=btnTxt;btn.onclick=()=>sw(btnTab);}
-}
-function diag0Reset(){document.getElementById('diag0').dataset.state='intro';}
+
 
 /* ═══════════════════════════════════
    CITATNIK
@@ -5006,7 +4960,7 @@ export default function H18Chapter() {
       chapterId="H18"
       bodyHtml={BODY_HTML}
       stylesCss={STYLES_CSS}
-      scriptsJs={SCRIPTS_JS}
+      scriptsJs={SCRIPTS_JS + DIJAGNOSTIKA}
     />
   );
 }

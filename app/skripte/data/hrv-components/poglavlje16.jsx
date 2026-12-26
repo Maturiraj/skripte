@@ -11,6 +11,8 @@
  */
 'use client';
 
+import { DIJAGNOSTIKA } from './dijagnostika';
+
 import { useEffect } from 'react';
 import { createRoot } from 'react-dom/client';
 import ChapterWrapper from './ChapterWrapper';
@@ -4131,55 +4133,7 @@ function togScene(card){
 /* ═══════════════════════════════════
    DIAG0
 ═══════════════════════════════════ */
-let d0idx=0,d0score=0;
-function diag0Skip(){
-  document.getElementById('diag0').dataset.state='dismissed';
-}
-function diag0Start(){
-  d0idx=0;d0score=0;
-  document.getElementById('diag0').dataset.state='quiz';
-  d0Show();
-}
-function d0Show(){
-  if(d0idx>=DIAG0_Q.length){diag0End();return;}
-  const q=DIAG0_Q[d0idx];
-  document.getElementById('d0fill').style.width=((d0idx/DIAG0_Q.length)*100)+'%';
-  document.getElementById('d0num').textContent=\`Pitanje \${d0idx+1} / \${DIAG0_Q.length}\`;
-  document.getElementById('d0text').textContent=q.q;
-  const opts=document.getElementById('d0opts');
-  opts.innerHTML='';
-  q.o.forEach((o,i)=>{
-    const btn=document.createElement('button');
-    btn.className='diag-opt';btn.textContent=o;
-    btn.onclick=()=>{
-      opts.querySelectorAll('.diag-opt').forEach(b=>b.onclick=null);
-      if(i===q.t){btn.classList.add('correct');d0score++;}
-      else{btn.classList.add('wrong');opts.querySelectorAll('.diag-opt')[q.t].classList.add('correct');}
-      setTimeout(()=>{d0idx++;d0Show();},900);
-    };
-    opts.appendChild(btn);
-  });
-}
-function diag0End(){
-  document.getElementById('diag0').dataset.state='result';
-  const pct=Math.round(d0score/DIAG0_Q.length*100);
-  let msg='', btnTxt='', btnTab=1;
-  if(pct>=80){
-    msg='<strong>Odlično!</strong> Osnove H16 imaš savladane. Preporučujem Esej alat — tamo su 5 gotovih teza za školski esej i model esej (Glembajevi su djelo za čitanje).';
-    btnTxt='✍ Esej alat →'; btnTab=2;
-  } else if(pct>=60){
-    msg='<strong>Dobro!</strong> Nekoliko rupa postoji — provjeri 3 čina drame za detalje o svakom činu i interpretaciji.';
-    btnTxt='🎭 3 čina drame →'; btnTab=1;
-  } else {
-    msg='<strong>Kreni od osnova.</strong> Preporučujem: Teorija (Sec 01-07) + Pojmovnik (Tab 4). Alegorijska shema i dvanaesterac su ključni — zapis ih napamet.';
-    btnTxt='📖 Teorija →'; btnTab=0;
-  }
-  document.getElementById('d0rtitle').textContent=\`\${d0score} / \${DIAG0_Q.length} — \${pct}%\`;
-  document.getElementById('d0rdesc').innerHTML=msg;
-  const btn=document.getElementById('d0rbtn');
-  if(btn){btn.textContent=btnTxt;btn.onclick=()=>sw(btnTab);}
-}
-function diag0Reset(){document.getElementById('diag0').dataset.state='intro';}
+
 
 /* ═══════════════════════════════════
    CITATNIK
@@ -6246,7 +6200,7 @@ export default function H16Chapter() {
       chapterId="H16"
       bodyHtml={BODY_HTML}
       stylesCss={STYLES_CSS}
-      scriptsJs={SCRIPTS_JS}
+      scriptsJs={SCRIPTS_JS + DIJAGNOSTIKA}
     />
   );
 }

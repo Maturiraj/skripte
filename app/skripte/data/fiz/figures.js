@@ -7,7 +7,7 @@ const B = '#60a5fa'
 const R = '#f87171'
 
 const svg = (w, h, body) =>
-  `<svg viewBox="0 0 ${w} ${h}" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" font-family="inherit" font-size="13">${body}</svg>`
+  `<svg viewBox="0 0 ${w} ${h}" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" font-family="inherit" font-size="15">${body}</svg>`
 const text = (x, y, s, fill = 'currentColor', anchor = 'middle') =>
   `<text x="${x}" y="${y}" fill="${fill}" stroke="none" text-anchor="${anchor}">${s}</text>`
 const arrow = (x1, y1, x2, y2, color = 'currentColor') => {

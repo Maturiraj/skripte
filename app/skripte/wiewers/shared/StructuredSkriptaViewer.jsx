@@ -76,7 +76,7 @@ function QuickConcept({ text }) {
 // Skica uz teoriju: { svg, alt, caption }. SVG dolazi isključivo iz datoteka skripte.
 function Figure({ figure }) {
   return (
-    <figure style={{ margin: '0 0 14px', padding: '14px 16px', background: 'var(--surface-2)', border: '1px solid var(--border)', borderRadius: 12 }}>
+    <figure style={{ margin: '0 0 14px', padding: '14px 8px', background: 'var(--surface-2)', border: '1px solid var(--border)', borderRadius: 12 }}>
       <div role="img" aria-label={figure.alt} style={{ maxWidth: 440, margin: '0 auto' }} dangerouslySetInnerHTML={{ __html: figure.svg }} />
       {figure.caption && <figcaption style={{ fontSize: 12.5, color: 'var(--muted)', lineHeight: 1.55, marginTop: 8 }}>{figure.caption}</figcaption>}
     </figure>

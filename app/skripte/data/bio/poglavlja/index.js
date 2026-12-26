@@ -12,4 +12,10 @@ export const UCITAJ = {
   'poglavlje-08': () => spoji(import('./b08'), import('../../../wiewers/bio/slike/b08')),
   'poglavlje-09': () => spoji(import('./b09'), import('../../../wiewers/bio/slike/b09')),
   'poglavlje-10': () => spoji(import('./b10'), import('../../../wiewers/bio/slike/b10')),
+  'poglavlje-11': () => spoji(import('./b11'), import('../../../wiewers/bio/slike/b11')),
+  'poglavlje-12': () => spoji(import('./b12'), import('../../../wiewers/bio/slike/b12')),
+  'poglavlje-13': () => spoji(import('./b13'), import('../../../wiewers/bio/slike/b13')),
+  'poglavlje-14': () => spoji(import('./b14'), import('../../../wiewers/bio/slike/b14')),
+  'poglavlje-15': () => spoji(import('./b15'), import('../../../wiewers/bio/slike/b15')),
+  'poglavlje-16': () => spoji(import('./b16'), import('../../../wiewers/bio/slike/b16')),
 }

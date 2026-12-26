@@ -1240,7 +1240,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
       <div class="box-key-lbl">⚡ Vjenceslav Novak / Posljednji Stipančići — ključni podaci</div>
       <div class="box-key-txt">
         <b>Autor:</b> Vjenceslav Novak, rođen u Senju 1859., umro u Zagrebu 1905. <b>Djelo:</b> roman <em>Posljednji Stipančići</em> (1899.). <b>Razdoblje:</b> hrvatski realizam. <b>Mjesto i vrijeme:</b> Senj, u prvoj polovici 19. stoljeća.<br><br>
-        <b>Radnja:</b> Ante Stipančić, senjski patricij, ulaže u školovanje sina Jurja u Beču i zanemaruje kćer Luciju. Juraj ostavlja studij, a poslije mijenja ime u György Istvánffy. Nakon Antine smrti Valpurga i Lucija žive u sve većoj oskudici. Bolesna Lucija čeka Alfreda, koji joj više ne piše. Da bi je utješila, majka nagovara Martina Tintora da odgovara u Alfredovo ime. Lucija umire, a Valpurga na Veliki petak prosi na Nehaju.<br><br>
+        <b>Radnja:</b> Ante Stipančić, senjski patricij, ulaže u školovanje sina Jurja u Beču i zanemaruje kćer Luciju. Juraj ostavlja studij, a poslije mijenja ime u György Istvánffy. Nakon Antine smrti Valpurga i Lucija žive u sve većoj oskudici. Bolesna Lucija čeka Alfreda, koji joj više ne piše. Da bi je utješila, majka nagovara Martina Tintora da odgovara u Alfredovo ime. Stigne i pravo Alfredovo pismo, iz kojega Lucija dozna da je on oženjen. Lucija umire, a Valpurgu nakon gotovo dvije godine nađu mrtvu među prosjacima na Nehaju.<br><br>
         <b>Teme:</b> propadanje patricijske obitelji, nejednak položaj sina i kćeri, odnos prema narodnom preporodu. <b>Usporedba s Prijanom Lovrom:</b> Šenoa prati pojedinca koji školovanjem pokušava promijeniti položaj. Novak prati obitelj koja položaj gubi.
       </div>
     </div>

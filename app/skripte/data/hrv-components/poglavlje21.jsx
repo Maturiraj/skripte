@@ -251,7 +251,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
       
       <details style="padding:12px 14px;background:var(--ele);border:1px solid var(--bd);border-left:3px solid var(--red);border-radius:var(--r1)">
         <summary style="cursor:pointer;font-family:var(--display);font-weight:700;color:var(--t1);font-size:13.5px"><span style="color:var(--red);margin-right:8px">5.</span>Atribut vs. apozicija — kad zarezi</summary>
-        <div style="margin-top:8px;font-size:12.5px;line-height:1.6;color:var(--t2)"><strong>Atribut</strong> = pridjev (lijepa knjiga) — bez zareza. <strong>Apozicija</strong> = imenica koja objašnjava drugu imenicu (Ivan, moj prijatelj, čita) — UVIJEK zarezi sa obje strane!</div>
+        <div style="margin-top:8px;font-size:12.5px;line-height:1.6;color:var(--t2)"><strong>Atribut</strong> određuje imenicu, primjerice u izrazu „lijepa knjiga”. <strong>Apozicija</strong> je imenski dodatak. U izrazu „učiteljica Ana” nema zareza. U rečenici „Ana, moja učiteljica, čita” zarezima se odvaja naknadno objašnjenje.</div>
       </details>
       
       <details style="padding:12px 14px;background:var(--ele);border:1px solid var(--bd);border-left:3px solid var(--red);border-radius:var(--r1)">
@@ -275,18 +275,18 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
       </details>
       
       <details style="padding:12px 14px;background:var(--ele);border:1px solid var(--bd);border-left:3px solid var(--red);border-radius:var(--r1)">
-        <summary style="cursor:pointer;font-family:var(--display);font-weight:700;color:var(--t1);font-size:13.5px"><span style="color:var(--red);margin-right:8px">10.</span>Atributna se uvodi „koji" — zarez OBAVEZAN</summary>
-        <div style="margin-top:8px;font-size:12.5px;line-height:1.6;color:var(--t2)"><strong>UVIJEK piši zarez pred „koji/koja/koje/koju"</strong> kad uvodi atributnu zavisnu! „Knjiga, koju čitam, je odlična." Bez zareza je interpunkcijska greška. Atributna 99% slučajeva ima „koji".</div>
+        <summary style="cursor:pointer;font-family:var(--display);font-weight:700;color:var(--t1);font-size:13.5px"><span style="color:var(--red);margin-right:8px">10.</span>Atributna surečenica — zarez mijenja značenje</summary>
+        <div style="margin-top:8px;font-size:12.5px;line-height:1.6;color:var(--t2)">Atributnu surečenicu odvoji zarezima kada dodaje objašnjenje o već određenoj imenici. Ako sužava značenje imenice, piše se bez zareza. Usporedi: „Jabuke koje su bile zelene nismo brali.” i „Jabuke, koje su bile zelene, nismo brali.”</div>
       </details>
       
       <details style="padding:12px 14px;background:var(--ele);border:1px solid var(--bd);border-left:3px solid var(--red);border-radius:var(--r1)">
-        <summary style="cursor:pointer;font-family:var(--display);font-weight:700;color:var(--t1);font-size:13.5px"><span style="color:var(--red);margin-right:8px">11.</span>Suprotna (a/ali) — UVIJEK zarez</summary>
-        <div style="margin-top:8px;font-size:12.5px;line-height:1.6;color:var(--t2)">Pred „a, ali, no, nego, već" UVIJEK zarez (suprotne nezavisno složene). „Učim, ali sam umoran." „Nije pisao, nego je crtao." Bez zareza = greška.</div>
+        <summary style="cursor:pointer;font-family:var(--display);font-weight:700;color:var(--t1);font-size:13.5px"><span style="color:var(--red);margin-right:8px">11.</span>Suprotni veznici i usporedba</summary>
+        <div style="margin-top:8px;font-size:12.5px;line-height:1.6;color:var(--t2)">Pred <em>a, ali, no, nego, već</em> piše se zarez kad imaju suprotnu ulogu. „Nije pisao, nego je crtao.” U usporedbi „Bolje je pisati nego čekati” riječ <em>nego</em> nema tu ulogu i nema zareza.</div>
       </details>
       
       <details style="padding:12px 14px;background:var(--ele);border:1px solid var(--bd);border-left:3px solid var(--red);border-radius:var(--r1)">
         <summary style="cursor:pointer;font-family:var(--display);font-weight:700;color:var(--t1);font-size:13.5px"><span style="color:var(--red);margin-right:8px">12.</span>Sastavna (i/pa/te) — BEZ zareza</summary>
-        <div style="margin-top:8px;font-size:12.5px;line-height:1.6;color:var(--t2)">Pred „i, pa, te, ni, niti, ili" obično <strong>NEMA zareza</strong>. „Učim i pišem zadaću." „Otišao je pa došao." Iznimke: ako su rečenice duge ili treba pauza za jasnoću.</div>
+        <div style="margin-top:8px;font-size:12.5px;line-height:1.6;color:var(--t2)">Pred <em>i, pa, te, ni, niti, ili</em> u običnom sastavljanju ili rastavljanju nema zareza. Ispred <em>pa</em> i <em>te</em> piše se zarez kad izriču odnos uzroka i posljedice. „Nije došla na sastanak, pa je zaključio da je bolesna.”</div>
       </details>
       
       <details style="padding:12px 14px;background:var(--ele);border:1px solid var(--bd);border-left:3px solid var(--red);border-radius:var(--r1)">
@@ -336,7 +336,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
     <div class="box-int">
       <div class="box-int-lbl">🎯 Što učiš u H21</div>
       <div class="box-int-txt">
-        <strong>Sintaksa</strong> je grana gramatike koja proučava <strong>odnose riječi u rečenici</strong> — kako se riječi slažu u sintagme, kako sintagme tvore rečenice, i kako se rečenice povezuju u složene cjeline. Dok je <strong>morfologija (H20)</strong> bila o <em>oblicima riječi</em>, sintaksa je o <em>položaju i ulozi</em> tih riječi u rečenici.
+        <strong>Sintaksa</strong> je grana gramatike koja proučava <strong>odnose riječi u rečenici</strong> — kako se riječi slažu u sintagme, kako sintagme tvore rečenice i kako se rečenice povezuju u složene cjeline. Dok je <strong>morfologija (H20)</strong> bila o <em>oblicima riječi</em>, sintaksa je o <em>položaju i ulozi</em> tih riječi u rečenici.
       </div>
     </div>
 
@@ -511,11 +511,9 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
             <span style="color:var(--t3)">▾</span>
           </summary>
           <div style="margin-top:10px;font-size:13px;line-height:1.65;color:var(--t2)">
-            <strong>Uvijek</strong> piše se zarez pred zamjenicama koji/koja/koje/što kad uvode <strong>atributnu zavisnu rečenicu</strong>.<br><br>
-            ❌ <em>„Čitam knjigu koju mi je dala."</em> — NEMA zareza<br>
-            ✅ <em>„Čitam knjigu<strong>,</strong> koju mi je dala."</em><br>
-            ✅ <em>„Dječak<strong>,</strong> koji sjedi u klupi<strong>,</strong> uči."</em> (obje strane zarez, umetnuta atribut.)<br><br>
-            <strong style="color:var(--gold)">Iznimka:</strong> ako je ograničavajuća (essentialna) → može BEZ zareza. Ali na maturi — <strong>uvijek stavi zarez</strong>.
+            <strong>Zarez ovisi o značenju atributne surečenice.</strong><br><br>
+            <em>„Jabuke koje su bile zelene nismo brali.”</em> — zelene su ostale neubrane.<br>
+            <em>„Jabuke, koje su bile zelene, nismo brali.”</em> — sve su jabuke bile zelene i ostale su neubrane.
           </div>
         </details>
         
@@ -525,12 +523,11 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
             <span style="color:var(--t3)">▾</span>
           </summary>
           <div style="margin-top:10px;font-size:13px;line-height:1.65;color:var(--t2)">
-            Kad zavisna rečenica dolazi <strong>IZA</strong> glavne — <strong>uvijek zarez</strong> pred veznikom.<br><br>
-            ✅ <em>„Učim<strong>,</strong> jer želim položiti maturu."</em> (uzročna)<br>
-            ✅ <em>„Reći ću ti<strong>,</strong> da si zaboravio ključeve."</em> (objektna)<br>
-            ✅ <em>„Doći ću<strong>,</strong> ako budeš tamo."</em> (pogodbena)<br><br>
-            Kad zavisna dolazi <strong>PRIJE</strong> glavne — zarez <strong>između</strong> njih:<br>
-            ✅ <em>„Ako budeš tamo<strong>,</strong> doći ću."</em>
+            Kad zavisna surečenica slijedi glavnu u uobičajenom poretku, između njih se u pravilu ne piše zarez.<br><br>
+            <em>„Učim jer želim položiti maturu.”</em> (uzročna)<br>
+            <em>„Vjerujem da si u pravu.”</em> (objektna)<br>
+            <em>„Doći ću ako budeš tamo.”</em> (pogodbena)<br><br>
+            Kad zavisna prethodi glavnoj, odvoji ih zarezom. <em>„Ako budeš tamo, doći ću.”</em>
           </div>
         </details>
         
@@ -573,8 +570,8 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
             <strong>Apozicija</strong> = IMENICA koja bliže objašnjava drugu imenicu (s istim padežom).<br><br>
             ✅ <em>„<strong>Visoki</strong> dječak" — atribut (pridjev)</em><br>
             ✅ <em>„Ivan, <strong>moj prijatelj</strong>, dolazi." — apozicija (imenica + atribut)</em><br>
-            ✅ <em>„Zagreb, <strong>glavni grad Hrvatske</strong>, ima 800,000 stanovnika." — apozicija</em><br><br>
-            <strong style="color:var(--gold)">Znak:</strong> apozicija je odvojena zarezima. Atribut nije.
+            ✅ <em>„Zagreb, <strong>glavni grad Hrvatske</strong>, leži uz Savu." — apozicija</em><br><br>
+            <strong style="color:var(--gold)">Znak:</strong> zarezima se odvaja naknadno objašnjenje. U izrazu „učiteljica Ana” apozicija stoji bez zareza.
           </div>
         </details>
         
@@ -587,7 +584,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
             <strong>Nezavisno složene</strong> — obje rečenice su ravnopravne, mogu stajati samostalno.<br>
             <strong>Zavisno složene</strong> — jedna ovisi o drugoj (zavisna se ne može sama).<br><br>
             ✅ <em>„Učim, A moj brat spava."</em> (obje samostalne = <strong>nezav.</strong> suprotna)<br>
-            ✅ <em>„Učim, DA položim."</em> (druga ovisi o prvoj = <strong>zav.</strong> namjerna)<br><br>
+            ✅ <em>„Učim DA položim."</em> (druga ovisi o prvoj = <strong>zav.</strong> namjerna)<br><br>
             <strong style="color:var(--gold)">Trik:</strong> nezavisne se povezuju s <strong>nezavisnim veznicima</strong> (i, a, ali, ili, pa, te, no). Zavisne s <strong>zavisnim veznicima</strong> (jer, da, ako, kad, dok, iako...).
           </div>
         </details>
@@ -666,10 +663,10 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
         </div>
         
         <div style="padding:14px;background:var(--ele);border:1px solid var(--bd);border-radius:var(--r1)">
-          <div style="font-family:var(--mono);font-size:10px;letter-spacing:2px;color:var(--green);margin-bottom:6px">APOZICIJA = ZAREZ</div>
-          <div style="font-family:var(--display);font-size:14px;font-weight:700;color:var(--gold);margin-bottom:8px">imenicom pred-zarezi</div>
+          <div style="font-family:var(--mono);font-size:10px;letter-spacing:2px;color:var(--green);margin-bottom:6px">ZAREZ UZ NAKNADNO OBJAŠNJENJE</div>
+          <div style="font-family:var(--display);font-size:14px;font-weight:700;color:var(--gold);margin-bottom:8px">zarez uz naknadno objašnjenje</div>
           <div style="font-size:12px;color:var(--t2);line-height:1.6">
-            Apozicija je uvijek odvojena zarezima. Atribut nije. Obje su imenski dodatci.<br>
+            Apozicija kao naknadno objašnjenje odvaja se zarezima. Apozicija u izrazu „učiteljica Ana” sastavni je dio naziva i piše se bez zareza.<br>
             <em style="font-size:11px;color:var(--t3)">„Ivan, moj prijatelj, ..." (zarezi = apozicija)</em>
           </div>
         </div>
@@ -809,7 +806,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
         
         <div class="box-signal">
           <div class="box-signal-lbl">💡 Trik</div>
-          <div class="box-signal-txt">Subjekt može biti imenica, zamjenica, broj, pridjev (u ulozi imenice), pa čak i cijela rečenica (zavisna subjektna). Primjer: <em>„<strong>Tko rano rani</strong> dvije sreće grabi." — zavisna rečenica je subjekt.</em></div>
+          <div class="box-signal-txt">Subjekt može biti imenica, zamjenica, broj, pridjev (u ulozi imenice), pa čak i cijela rečenica (zavisna subjektna). Primjer: <em>„<strong>Tko rano rani</strong>, dvije sreće grabi." — zavisna rečenica je subjekt.</em></div>
         </div>
       </div>
     </div>
@@ -966,19 +963,19 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
         <div class="scene-badge" style="background:#9b59b6;color:#fff">5</div>
         <div class="scene-ttl">
           <div class="scene-name">APOZICIJA (imenica uz imenicu)</div>
-          <div class="scene-sub">tko je to? što je to? · uvijek odvojena zarezima</div>
+          <div class="scene-sub">tko je to? što je to? · zarez ovisi o ulozi</div>
         </div>
         <div class="scene-arrow">▾</div>
       </div>
       <div class="scene-body">
-        <p><strong>📜 Definicija:</strong> <strong>Apozicija</strong> je imenica (ili imenska sintagma) koja bliže objašnjava drugu imenicu. Stoji uz nju i <strong>uvijek je u istom padežu</strong> kao i imenica koju objašnjava. Odvojena je zarezima.</p>
+        <p><strong>📜 Definicija:</strong> <strong>Apozicija</strong> je imenica (ili imenska sintagma) koja bliže objašnjava drugu imenicu. Stoji uz nju i <strong>uvijek je u istom padežu</strong> kao i imenica koju objašnjava. Zarezima se odvaja kad je naknadno objašnjenje. Nema zareza kad je dio imena ili naziva.</p>
         
         <p><strong>🔑 Pitanje:</strong> <em>tko je to? što je to?</em></p>
         
         <p><strong>📝 Primjeri:</strong></p>
         <ul style="font-family:var(--mono);font-size:13px;line-height:1.9">
           <li>Marija<strong>, moja sestra,</strong> čita knjigu.</li>
-          <li>Zagreb<strong>, glavni grad Hrvatske,</strong> ima 800,000 stanovnika.</li>
+          <li>Zagreb<strong>, glavni grad Hrvatske,</strong> leži uz Savu.</li>
           <li>Vidio sam Ivana<strong>, mog prijatelja.</strong></li>
           <li>Knjiga Ratovi zvijezda<strong>, svjetski bestseler,</strong> rasprodana je.</li>
         </ul>
@@ -991,7 +988,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
           </div>
           <div style="padding:10px;background:var(--bg);border:1px solid var(--bd);border-radius:var(--r1)">
             <div style="font-family:var(--mono);font-size:10px;color:#9b59b6;letter-spacing:1px;margin-bottom:4px">APOZICIJA</div>
-            <div style="font-size:12px;color:var(--t2)"><strong>Imenica</strong> (+ može atribut) uz imenicu.<br>SA zarezima.<br><em>„Ivan, moj brat, trči."</em></div>
+            <div style="font-size:12px;color:var(--t2)"><strong>Imenica</strong> (+ može atribut) uz imenicu.<br>Naknadno objašnjenje odvaja se zarezima.<br><em>„Ivan, moj brat, trči."</em></div>
           </div>
         </div>
         
@@ -1196,7 +1193,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
           <div style="font-size:12px;color:var(--t2);line-height:1.6">
             <strong>Glavna + zavisna</strong> rečenica. Zavisna ne može stajati samostalno. Povezane <strong>zavisnim veznicima</strong> (jer, da, ako, kad, dok, koji).<br><br>
             <strong style="color:var(--bronze)">Primjer:</strong><br>
-            <em>„Učim, <strong>jer</strong> želim položiti."</em><br>
+            <em>„Učim <strong>jer</strong> želim položiti."</em><br>
             (glavna + zavisna uzročna)
           </div>
         </div>
@@ -1236,7 +1233,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
           </div>
           
           <div style="padding:10px 14px;background:var(--bg);border:1px solid var(--bd);border-radius:var(--r1)">
-            <div style="font-family:var(--mono);font-size:13px;color:var(--t1);margin-bottom:4px"><em>„Učim, jer želim položiti maturu."</em></div>
+            <div style="font-family:var(--mono);font-size:13px;color:var(--t1);margin-bottom:4px"><em>„Učim jer želim položiti maturu."</em></div>
             <div style="font-size:11px;color:var(--t3)">2 predikata (učim, želim) + zav. veznik „jer" → <strong style="color:var(--bronze)">SLOŽENA ZAVISNA UZROČNA</strong></div>
           </div>
           
@@ -1246,7 +1243,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
           </div>
           
           <div style="padding:10px 14px;background:var(--bg);border:1px solid var(--bd);border-radius:var(--r1)">
-            <div style="font-family:var(--mono);font-size:13px;color:var(--t1);margin-bottom:4px"><em>„Knjiga koju čitam je odlična."</em></div>
+            <div style="font-family:var(--mono);font-size:13px;color:var(--t1);margin-bottom:4px"><em>„Knjiga koju čitam odlična je."</em></div>
             <div style="font-size:11px;color:var(--t3)">2 predikata (čitam, je) + zav. zamjenica „koju" → <strong style="color:var(--bronze)">SLOŽENA ZAVISNA ATRIBUTNA</strong></div>
           </div>
           
@@ -1551,7 +1548,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
         <div class="box-warn" style="margin-top:10px">
           <div class="bw-body">
             <div class="bw-ttl" style="color:var(--red)">⚠ Zarez OBAVEZAN</div>
-            <div class="bw-txt">Pred „a, ali, no, nego, već" UVIJEK ide zarez (suprotnost zahtijeva pauzu).</div>
+            <div class="bw-txt">Pred tim veznicima piše se zarez u suprotnome značenju. U usporedbi „Danas je toplije nego jučer” i u vezi „ne samo… nego i” zarez izostaje.</div>
           </div>
         </div>
       </div>
@@ -1579,7 +1576,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
         </ul>
         <div class="box-signal">
           <div class="box-signal-lbl">💡 Razlika od UZROČNE zavisne</div>
-          <div class="box-signal-txt">„Pada kiša<strong>, zato</strong> ne idem." = NEZAVISNA zaključna (gleda iz uzroka prema posljedici)<br>„Ne idem<strong>, jer</strong> pada kiša." = ZAVISNA uzročna (gleda iz posljedice prema uzroku)</div>
+          <div class="box-signal-txt">„Pada kiša<strong>, zato</strong> ne idem." = NEZAVISNA zaključna (gleda iz uzroka prema posljedici)<br>„Ne idem <strong>jer</strong> pada kiša." = ZAVISNA uzročna (gleda iz posljedice prema uzroku)</div>
         </div>
       </div>
     </div>
@@ -1683,7 +1680,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
         </div>
         <div style="font-size:12.5px;color:var(--t2);line-height:1.7">
           <strong>Pitanje:</strong> tko? što? · <strong>Veznici:</strong> <em>tko, što, da, koji</em><br>
-          <strong>Primjer:</strong> <em>„<strong style="color:var(--blue)">Tko rano rani</strong> dvije sreće grabi."</em><br>
+          <strong>Primjer:</strong> <em>„<strong style="color:var(--blue)">Tko rano rani</strong>, dvije sreće grabi."</em><br>
           (zavisna „tko rano rani" = subjekt glavne rečenice „grabi")
         </div>
       </div>
@@ -1713,7 +1710,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
         <div style="font-size:12.5px;color:var(--t2);line-height:1.7">
           <strong>Pitanje:</strong> koga? što? komu? čemu? · <strong>Veznici:</strong> <em>da, što, kako, gdje, tko</em>, „li"<br>
           <strong>Primjeri:</strong><br>
-          <em>• Vjerujem <strong style="color:var(--green)">da si u pravu</strong>." (vjerujem ŠTO?)</em><br>
+          <em>• Vjerujem <strong style="color:var(--green)">da si u pravu</strong>." (u što vjerujem?)</em><br>
           <em>• „Pitao sam ga <strong style="color:var(--green)">gdje je bio</strong>."</em><br>
           <em>• „Reci mi <strong style="color:var(--green)">tko je to rekao</strong>."</em>
         </div>
@@ -1730,10 +1727,10 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
         <div style="font-size:12.5px;color:var(--t2);line-height:1.7">
           <strong>Pitanje:</strong> kakav? čiji? koji? · <strong>Veznici:</strong> <em>koji, koja, koje, što, kakav, čiji</em><br>
           <strong>Primjeri:</strong><br>
-          <em>• „Knjiga, <strong style="color:var(--bronze)">koju mi je dala</strong>, je odlična." (koja knjiga?)</em><br>
+          <em>• „Knjiga <strong style="color:var(--bronze)">koju mi je dala</strong> odlična je." (koja knjiga?)</em><br>
           <em>• „Vidio sam dječaka <strong style="color:var(--bronze)">koji trči</strong>." (koji dječak?)</em>
         </div>
-        <div style="font-size:11px;color:var(--bronze);margin-top:6px;font-style:italic">⭐ Druga najčešća — uvijek zarez pred „koji/koja/koje".</div>
+        <div style="font-size:11px;color:var(--bronze);margin-top:6px;font-style:italic">Ako atributna surečenica određuje o kojem je dječaku riječ, ostaje bez zareza.</div>
       </div>
       
     </div>
@@ -1885,7 +1882,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
     
     <div style="padding:18px;background:linear-gradient(135deg,rgba(224,82,82,.04),transparent);border:1px solid var(--bd);border-left:3px solid var(--red);border-radius:var(--r2);margin:16px 0">
       <div style="font-size:13px;color:var(--t2);line-height:1.6;margin-bottom:14px">
-        Zarez u složenim rečenicama nije slučajan — postoji <strong>nekoliko jasnih pravila</strong>. Većinu maturnih pitanja o zarezu možeš riješiti znajući ova 4 pravila.
+        Zarez u složenim rečenicama nije slučajan — postoji <strong>nekoliko jasnih pravila</strong>. Pri odabiru zareza provjeri poredak surečenica i odnos koji među njima izražavaš.
       </div>
       
       <div style="display:grid;gap:12px">
@@ -1893,10 +1890,10 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
         <div style="padding:14px;background:var(--ele);border:1px solid var(--bd);border-radius:var(--r1)">
           <div style="display:flex;align-items:baseline;gap:8px;margin-bottom:6px">
             <span style="display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;background:var(--gold);color:#0F0605;border-radius:50%;font-family:var(--mono);font-weight:800;font-size:11px">1</span>
-            <div style="font-family:var(--display);font-weight:700;color:var(--t1);font-size:14px">Suprotne nezavisne — UVIJEK zarez</div>
+            <div style="font-family:var(--display);font-weight:700;color:var(--t1);font-size:14px">Suprotne nezavisne — zarez</div>
           </div>
           <div style="font-size:12.5px;color:var(--t2);line-height:1.6">
-            Pred <strong>a, ali, no, nego, već</strong> uvijek zarez.<br>
+            Pred <strong>a, ali, no, nego, već</strong> piše se zarez kad povezuju suprotne sadržaje.<br>
             ✅ <em>„Učim<strong>,</strong> a ti spavaš."</em>
           </div>
         </div>
@@ -1904,11 +1901,11 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
         <div style="padding:14px;background:var(--ele);border:1px solid var(--bd);border-radius:var(--r1)">
           <div style="display:flex;align-items:baseline;gap:8px;margin-bottom:6px">
             <span style="display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;background:var(--gold);color:#0F0605;border-radius:50%;font-family:var(--mono);font-weight:800;font-size:11px">2</span>
-            <div style="font-family:var(--display);font-weight:700;color:var(--t1);font-size:14px">Zavisna NAKON glavne — zarez pred veznikom</div>
+            <div style="font-family:var(--display);font-weight:700;color:var(--t1);font-size:14px">Zavisna iza glavne — u pravilu bez zareza</div>
           </div>
           <div style="font-size:12.5px;color:var(--t2);line-height:1.6">
-            Kad zavisna dolazi iza glavne, zarez pred <strong>jer, da, ako, kad, dok, koji, što, iako...</strong><br>
-            ✅ <em>„Učim<strong>,</strong> jer želim položiti." · „Vjerujem<strong>,</strong> da si u pravu."</em>
+            U uobičajenom poretku ne odvajaj zavisnu surečenicu od glavne samo zbog veznika.<br>
+            ✅ <em>„Učim jer želim položiti." · „Vjerujem da si u pravu."</em>
           </div>
         </div>
         
@@ -1926,11 +1923,11 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
         <div style="padding:14px;background:var(--ele);border:1px solid var(--bd);border-radius:var(--r1)">
           <div style="display:flex;align-items:baseline;gap:8px;margin-bottom:6px">
             <span style="display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;background:var(--gold);color:#0F0605;border-radius:50%;font-family:var(--mono);font-weight:800;font-size:11px">4</span>
-            <div style="font-family:var(--display);font-weight:700;color:var(--t1);font-size:14px">Umetnuta zavisna — zarezi sa OBJE strane</div>
+            <div style="font-family:var(--display);font-weight:700;color:var(--t1);font-size:14px">Atributna surečenica — objašnjenje ili sužavanje</div>
           </div>
           <div style="font-size:12.5px;color:var(--t2);line-height:1.6">
-            Kad je zavisna umetnuta unutar glavne, ZAREZI sa obje strane.<br>
-            ✅ <em>„Knjiga<strong>,</strong> koju mi je dala<strong>,</strong> je odlična."</em>
+            Zarezima odvoji dodatno objašnjenje. Ako surečenica sužava značenje imenice, zareza nema.<br>
+            <em>„Jabuke, koje su bile zelene, nismo brali.” · „Jabuke koje su bile zelene nismo brali.”</em>
           </div>
         </div>
         
@@ -1942,7 +1939,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
           <div style="font-size:12.5px;color:var(--t2);line-height:1.6">
             Pred <strong>i, pa, te, ili, niti, ni</strong> obično <strong>NEMA zareza</strong>.<br>
             ✅ <em>„Učim i pišem zadaću." · „Idem ili ostajem." · „Otišao je pa došao."</em><br>
-            <em style="color:var(--t3);font-size:11px">Iznimka: ako se zareze koristi za jasnoću u dugim rečenicama.</em>
+            <em style="color:var(--t3);font-size:11px">Ispred <em>pa</em> i <em>te</em> piši zarez ako povezuju uzrok i posljedicu.</em>
           </div>
         </div>
         
@@ -1991,15 +1988,15 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
         </thead>
         <tbody>
           <tr style="border-bottom:1px solid var(--bd)"><td style="padding:8px;color:var(--blue);font-weight:700">Subjektna</td><td style="padding:8px">tko, što, da, koji</td><td style="padding:8px;font-style:italic"><strong>Tko</strong> rano rani, dva grabi.</td></tr>
-          <tr style="border-bottom:1px solid var(--bd)"><td style="padding:8px;color:var(--red);font-weight:700">Predikatna</td><td style="padding:8px">kakav, koji, što</td><td style="padding:8px;font-style:italic">Ona je, <strong>kakvu</strong> sam tražio.</td></tr>
-          <tr style="border-bottom:1px solid var(--bd)"><td style="padding:8px;color:var(--green);font-weight:700">Objektna</td><td style="padding:8px">da, što, kako, gdje, tko, „li"</td><td style="padding:8px;font-style:italic">Vjerujem, <strong>da</strong> si tu.</td></tr>
-          <tr style="border-bottom:1px solid var(--bd)"><td style="padding:8px;color:var(--bronze);font-weight:700">Atributna</td><td style="padding:8px">koji, koja, koje, što, kakav, čiji</td><td style="padding:8px;font-style:italic">Knjiga, <strong>koju</strong> čitam, je dobra.</td></tr>
+          <tr style="border-bottom:1px solid var(--bd)"><td style="padding:8px;color:var(--red);font-weight:700">Predikatna</td><td style="padding:8px">kakav, koji, što</td><td style="padding:8px;font-style:italic">On je <strong>kakav</strong> je i prije bio.</td></tr>
+          <tr style="border-bottom:1px solid var(--bd)"><td style="padding:8px;color:var(--green);font-weight:700">Objektna</td><td style="padding:8px">da, što, kako, gdje, tko, „li"</td><td style="padding:8px;font-style:italic">Vjerujem <strong>da</strong> si tu.</td></tr>
+          <tr style="border-bottom:1px solid var(--bd)"><td style="padding:8px;color:var(--bronze);font-weight:700">Atributna</td><td style="padding:8px">koji, koja, koje, što, kakav, čiji</td><td style="padding:8px;font-style:italic">Knjiga <strong>koju</strong> čitam dobra je.</td></tr>
           <tr style="border-bottom:1px solid var(--bd)"><td style="padding:8px;color:#e67e22;font-weight:700">Mjesna</td><td style="padding:8px">gdje, kamo, kuda, odakle</td><td style="padding:8px;font-style:italic">Idem, <strong>kamo</strong> me zoveš.</td></tr>
-          <tr style="border-bottom:1px solid var(--bd)"><td style="padding:8px;color:#e67e22;font-weight:700">Vremenska</td><td style="padding:8px">kad, dok, otkad, čim, prije nego</td><td style="padding:8px;font-style:italic">Dođi, <strong>kad</strong> stigneš.</td></tr>
-          <tr style="border-bottom:1px solid var(--bd)"><td style="padding:8px;color:#e67e22;font-weight:700">Načinska</td><td style="padding:8px">kako, kao da, kao što</td><td style="padding:8px;font-style:italic">Radi, <strong>kako</strong> sam rekao.</td></tr>
-          <tr style="border-bottom:1px solid var(--bd)"><td style="padding:8px;color:#e67e22;font-weight:700">Uzročna</td><td style="padding:8px">jer, zato što, budući da, kako</td><td style="padding:8px;font-style:italic">Učim, <strong>jer</strong> moram.</td></tr>
-          <tr style="border-bottom:1px solid var(--bd)"><td style="padding:8px;color:#e67e22;font-weight:700">Posljedična</td><td style="padding:8px">da (uz „toliko/tako"), te</td><td style="padding:8px;font-style:italic">Tako sam umoran, <strong>da</strong> spavam.</td></tr>
-          <tr style="border-bottom:1px solid var(--bd)"><td style="padding:8px;color:#e67e22;font-weight:700">Namjerna</td><td style="padding:8px">da, kako (bi)</td><td style="padding:8px;font-style:italic">Učim, <strong>da</strong> položim.</td></tr>
+          <tr style="border-bottom:1px solid var(--bd)"><td style="padding:8px;color:#e67e22;font-weight:700">Vremenska</td><td style="padding:8px">kad, dok, otkad, čim, prije nego</td><td style="padding:8px;font-style:italic">Dođi <strong>kad</strong> stigneš.</td></tr>
+          <tr style="border-bottom:1px solid var(--bd)"><td style="padding:8px;color:#e67e22;font-weight:700">Načinska</td><td style="padding:8px">kako, kao da, kao što</td><td style="padding:8px;font-style:italic">Radi <strong>kako</strong> sam rekao.</td></tr>
+          <tr style="border-bottom:1px solid var(--bd)"><td style="padding:8px;color:#e67e22;font-weight:700">Uzročna</td><td style="padding:8px">jer, zato što, budući da, kako</td><td style="padding:8px;font-style:italic">Učim <strong>jer</strong> moram.</td></tr>
+          <tr style="border-bottom:1px solid var(--bd)"><td style="padding:8px;color:#e67e22;font-weight:700">Posljedična</td><td style="padding:8px">da (uz „toliko/tako"), te</td><td style="padding:8px;font-style:italic">Tako sam umoran <strong>da</strong> spavam.</td></tr>
+          <tr style="border-bottom:1px solid var(--bd)"><td style="padding:8px;color:#e67e22;font-weight:700">Namjerna</td><td style="padding:8px">da, kako (bi)</td><td style="padding:8px;font-style:italic">Učim <strong>da</strong> položim.</td></tr>
           <tr style="border-bottom:1px solid var(--bd)"><td style="padding:8px;color:#e67e22;font-weight:700">Pogodbena</td><td style="padding:8px">ako, kad bi, da</td><td style="padding:8px;font-style:italic"><strong>Ako</strong> učiš, položiš.</td></tr>
           <tr><td style="padding:8px;color:#e67e22;font-weight:700">Dopusna</td><td style="padding:8px">iako, premda, mada, makar</td><td style="padding:8px;font-style:italic"><strong>Iako</strong> ne znam, idem.</td></tr>
         </tbody>
@@ -2022,10 +2019,10 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
             <span style="color:var(--t3)">▾</span>
           </summary>
           <div style="margin-top:10px;font-size:12.5px;line-height:1.7;color:var(--t2)">
-            • <strong>Objektna:</strong> <em>„Vjerujem, <strong>da</strong> si u pravu."</em> — pitanje: vjerujem ŠTO?<br>
-            • <strong>Subjektna:</strong> <em>„Žao mi je, <strong>da</strong> ne dolaziš."</em> — što mi je žao?<br>
-            • <strong>Posljedična:</strong> <em>„Toliko je umoran, <strong>da</strong> spava."</em> — uz „toliko/tako"<br>
-            • <strong>Namjerna:</strong> <em>„Učim, <strong>da</strong> položim."</em> — pitanje: zašto učim?<br>
+            • <strong>Objektna:</strong> <em>„Vjerujem <strong>da</strong> si u pravu."</em> — pitanje: u što vjerujem?<br>
+            • <strong>Subjektna:</strong> <em>„Važno je <strong>da</strong> dođeš."</em> — što je važno?<br>
+            • <strong>Posljedična:</strong> <em>„Toliko je umoran <strong>da</strong> spava."</em> — uz „toliko/tako"<br>
+            • <strong>Namjerna:</strong> <em>„Učim <strong>da</strong> položim."</em> — pitanje: zašto učim?<br>
             • <strong>Pogodbena:</strong> <em>„<strong>Da</strong> imam novca, putovao bih."</em> — uz kondicional
           </div>
         </details>
@@ -2037,9 +2034,9 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
           </summary>
           <div style="margin-top:10px;font-size:12.5px;line-height:1.7;color:var(--t2)">
             • <strong>Subjektna:</strong> <em>„<strong>Što</strong> traži, to nalazi."</em><br>
-            • <strong>Objektna:</strong> <em>„Pitao je, <strong>što</strong> radim."</em><br>
-            • <strong>Atributna:</strong> <em>„Knjiga, <strong>što</strong> mi je dala, je dobra." (rijetko, češće „koju")</em><br>
-            • <strong>Uzročna:</strong> <em>„Sretna sam, <strong>što</strong> si došao."</em>
+            • <strong>Objektna:</strong> <em>„Pitao je <strong>što</strong> radim."</em><br>
+            • <strong>Atributna:</strong> <em>„Knjiga <strong>što</strong> mi je dala dobra je." (rijetko, češće „koju")</em><br>
+            • <strong>Uzročna:</strong> <em>„Sretna sam <strong>što</strong> si došao."</em>
           </div>
         </details>
         
@@ -2049,8 +2046,8 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
             <span style="color:var(--t3)">▾</span>
           </summary>
           <div style="margin-top:10px;font-size:12.5px;line-height:1.7;color:var(--t2)">
-            • <strong>Načinska:</strong> <em>„Radi, <strong>kako</strong> sam ti rekao." — pitanje: kako radi?</em><br>
-            • <strong>Objektna:</strong> <em>„Pitao je, <strong>kako</strong> si." — pitanje: pitao ŠTO?</em><br>
+            • <strong>Načinska:</strong> <em>„Radi <strong>kako</strong> sam ti rekao." — pitanje: kako radi?</em><br>
+            • <strong>Objektna:</strong> <em>„Pitao je <strong>kako</strong> si." — pitanje: pitao ŠTO?</em><br>
             • <strong>Uzročna:</strong> <em>„<strong>Kako</strong> si već došao, ostani." — pitanje: zašto?</em>
           </div>
         </details>
@@ -2061,10 +2058,9 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
             <span style="color:var(--t3)">▾</span>
           </summary>
           <div style="margin-top:10px;font-size:12.5px;line-height:1.7;color:var(--t2)">
-            <strong>Skoro UVIJEK uvodi atributnu zavisnu</strong> — opisuje imenicu u glavnoj rečenici.<br><br>
-            ✅ <em>„Knjiga, <strong>koju</strong> čitam, je odlična." — koja knjiga?</em><br>
-            ✅ <em>„Vidio sam dječaka, <strong>koji</strong> trči." — koji dječak?</em><br><br>
-            <strong style="color:var(--gold)">UVIJEK zarez pred „koji/koja/koje".</strong>
+            <strong>Odnosne zamjenice mogu uvesti atributnu surečenicu.</strong><br><br>
+            <em>„Vidio sam dječaka koji trči.”</em> — surečenica određuje kojega sam dječaka vidio.<br>
+            <em>„Vidio sam Marka, koji je trčao.”</em> — surečenica dodaje informaciju o Marku.
           </div>
         </details>
         
@@ -2117,15 +2113,15 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
           </thead>
           <tbody>
             <tr style="border-bottom:1px solid var(--bd)"><td style="padding:8px;color:var(--blue);font-weight:700">Subjektna</td><td style="padding:8px">tko, što, da, koji</td><td style="padding:8px;font-style:italic"><strong>Tko</strong> rano rani, dva grabi.</td></tr>
-            <tr style="border-bottom:1px solid var(--bd)"><td style="padding:8px;color:var(--red);font-weight:700">Predikatna</td><td style="padding:8px">kakav, koji, što</td><td style="padding:8px;font-style:italic">Ona je, <strong>kakvu</strong> sam tražio.</td></tr>
-            <tr style="border-bottom:1px solid var(--bd)"><td style="padding:8px;color:var(--green);font-weight:700">Objektna ⭐</td><td style="padding:8px">da, što, kako, gdje, tko, „li"</td><td style="padding:8px;font-style:italic">Vjerujem, <strong>da</strong> si tu.</td></tr>
-            <tr style="border-bottom:1px solid var(--bd)"><td style="padding:8px;color:var(--bronze);font-weight:700">Atributna ⭐</td><td style="padding:8px">koji, koja, koje, što, kakav, čiji</td><td style="padding:8px;font-style:italic">Knjiga, <strong>koju</strong> čitam, je dobra.</td></tr>
+            <tr style="border-bottom:1px solid var(--bd)"><td style="padding:8px;color:var(--red);font-weight:700">Predikatna</td><td style="padding:8px">kakav, koji, što</td><td style="padding:8px;font-style:italic">On je <strong>kakav</strong> je i prije bio.</td></tr>
+            <tr style="border-bottom:1px solid var(--bd)"><td style="padding:8px;color:var(--green);font-weight:700">Objektna ⭐</td><td style="padding:8px">da, što, kako, gdje, tko, „li"</td><td style="padding:8px;font-style:italic">Vjerujem <strong>da</strong> si tu.</td></tr>
+            <tr style="border-bottom:1px solid var(--bd)"><td style="padding:8px;color:var(--bronze);font-weight:700">Atributna ⭐</td><td style="padding:8px">koji, koja, koje, što, kakav, čiji</td><td style="padding:8px;font-style:italic">Knjiga <strong>koju</strong> čitam dobra je.</td></tr>
             <tr style="border-bottom:1px solid var(--bd)"><td style="padding:8px;color:#e67e22;font-weight:700">Mjesna</td><td style="padding:8px">gdje, kamo, kuda, odakle</td><td style="padding:8px;font-style:italic">Idem, <strong>kamo</strong> me zoveš.</td></tr>
-            <tr style="border-bottom:1px solid var(--bd)"><td style="padding:8px;color:#e67e22;font-weight:700">Vremenska</td><td style="padding:8px">kad, dok, otkad, čim, prije nego</td><td style="padding:8px;font-style:italic">Dođi, <strong>kad</strong> stigneš.</td></tr>
-            <tr style="border-bottom:1px solid var(--bd)"><td style="padding:8px;color:#e67e22;font-weight:700">Načinska</td><td style="padding:8px">kako, kao da, kao što</td><td style="padding:8px;font-style:italic">Radi, <strong>kako</strong> sam rekao.</td></tr>
-            <tr style="border-bottom:1px solid var(--bd)"><td style="padding:8px;color:#e67e22;font-weight:700">Uzročna ⭐</td><td style="padding:8px">jer, zato što, budući da, kako</td><td style="padding:8px;font-style:italic">Učim, <strong>jer</strong> moram.</td></tr>
-            <tr style="border-bottom:1px solid var(--bd)"><td style="padding:8px;color:#e67e22;font-weight:700">Posljedična</td><td style="padding:8px">da (uz „toliko/tako"), te</td><td style="padding:8px;font-style:italic">Tako sam umoran, <strong>da</strong> spavam.</td></tr>
-            <tr style="border-bottom:1px solid var(--bd)"><td style="padding:8px;color:#e67e22;font-weight:700">Namjerna</td><td style="padding:8px">da, kako (bi)</td><td style="padding:8px;font-style:italic">Učim, <strong>da</strong> položim.</td></tr>
+            <tr style="border-bottom:1px solid var(--bd)"><td style="padding:8px;color:#e67e22;font-weight:700">Vremenska</td><td style="padding:8px">kad, dok, otkad, čim, prije nego</td><td style="padding:8px;font-style:italic">Dođi <strong>kad</strong> stigneš.</td></tr>
+            <tr style="border-bottom:1px solid var(--bd)"><td style="padding:8px;color:#e67e22;font-weight:700">Načinska</td><td style="padding:8px">kako, kao da, kao što</td><td style="padding:8px;font-style:italic">Radi <strong>kako</strong> sam rekao.</td></tr>
+            <tr style="border-bottom:1px solid var(--bd)"><td style="padding:8px;color:#e67e22;font-weight:700">Uzročna ⭐</td><td style="padding:8px">jer, zato što, budući da, kako</td><td style="padding:8px;font-style:italic">Učim <strong>jer</strong> moram.</td></tr>
+            <tr style="border-bottom:1px solid var(--bd)"><td style="padding:8px;color:#e67e22;font-weight:700">Posljedična</td><td style="padding:8px">da (uz „toliko/tako"), te</td><td style="padding:8px;font-style:italic">Tako sam umoran <strong>da</strong> spavam.</td></tr>
+            <tr style="border-bottom:1px solid var(--bd)"><td style="padding:8px;color:#e67e22;font-weight:700">Namjerna</td><td style="padding:8px">da, kako (bi)</td><td style="padding:8px;font-style:italic">Učim <strong>da</strong> položim.</td></tr>
             <tr style="border-bottom:1px solid var(--bd)"><td style="padding:8px;color:#e67e22;font-weight:700">Pogodbena ⭐</td><td style="padding:8px">ako, kad bi, da</td><td style="padding:8px;font-style:italic"><strong>Ako</strong> učiš, položiš.</td></tr>
             <tr><td style="padding:8px;color:#e67e22;font-weight:700">Dopusna</td><td style="padding:8px">iako, premda, mada, makar</td><td style="padding:8px;font-style:italic"><strong>Iako</strong> ne znam, idem.</td></tr>
           </tbody>
@@ -2251,7 +2247,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
           <button class="nb-btn" style="padding:4px 10px;font-size:10.5px" onclick="parserExample('Učim, ali sam umoran.')">nezav. suprotna</button>
           <button class="nb-btn" style="padding:4px 10px;font-size:10.5px" onclick="parserExample('Pada kiša, zato ostajem doma.')">zaključna</button>
           <button class="nb-btn" style="padding:4px 10px;font-size:10.5px" onclick="parserExample('Vjerujem da si u pravu.')">zav. objektna</button>
-          <button class="nb-btn" style="padding:4px 10px;font-size:10.5px" onclick="parserExample('Knjiga koju mi je dala je odlična.')">zav. atributna</button>
+          <button class="nb-btn" style="padding:4px 10px;font-size:10.5px" onclick="parserExample('Knjiga koju mi je dala odlična je.')">zav. atributna</button>
           <button class="nb-btn" style="padding:4px 10px;font-size:10.5px" onclick="parserExample('Ako budeš učio, položit ćeš.')">pogodbena</button>
           <button class="nb-btn" style="padding:4px 10px;font-size:10.5px" onclick="parserExample('Iako sam umoran, idem na trening.')">dopusna</button>
           <button class="nb-btn" style="padding:4px 10px;font-size:10.5px" onclick="parserExample('Toliko sam umoran da spavam stojeći.')">posljedična</button>
@@ -2438,16 +2434,16 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
           <tbody>
             <tr><td colspan="4" style="background:#eee;padding:3px 6px;font-size:9px;font-weight:700">IMENSKE (4)</td></tr>
             <tr><td><strong>Subjektna</strong></td><td>tko? što?</td><td>tko, što, da</td><td><em>Tko rani</em>, dvije sreće grabi.</td></tr>
-            <tr><td><strong>Predikatna</strong></td><td>kakav je?</td><td>kakav, koji</td><td>Ona je, <em>kakvu sam tražio</em>.</td></tr>
-            <tr><td><strong>Objektna ⭐</strong></td><td>koga? što?</td><td>da, što, kako, gdje, „li"</td><td>Vjerujem, <em>da si u pravu</em>.</td></tr>
-            <tr><td><strong>Atributna ⭐</strong></td><td>kakav? koji?</td><td>koji, koja, koje, što, čiji</td><td>Knjiga, <em>koju čitam</em>, je dobra.</td></tr>
+            <tr><td><strong>Predikatna</strong></td><td>kakav je?</td><td>kakav, koji</td><td>On je <em>kakav je i prije bio</em>.</td></tr>
+            <tr><td><strong>Objektna ⭐</strong></td><td>koga? što?</td><td>da, što, kako, gdje, „li"</td><td>Vjerujem <em>da si u pravu</em>.</td></tr>
+            <tr><td><strong>Atributna ⭐</strong></td><td>kakav? koji?</td><td>koji, koja, koje, što, čiji</td><td>Knjiga <em>koju čitam</em> dobra je.</td></tr>
             <tr><td colspan="4" style="background:#eee;padding:3px 6px;font-size:9px;font-weight:700">PRILOŽNE (8)</td></tr>
             <tr><td><strong>Mjesna</strong></td><td>gdje?</td><td>gdje, kamo, kuda, odakle</td><td>Idem, <em>kamo me zoveš</em>.</td></tr>
-            <tr><td><strong>Vremenska</strong></td><td>kada?</td><td>kad, dok, otkad, čim, prije nego</td><td>Dođi, <em>kad stigneš</em>.</td></tr>
-            <tr><td><strong>Načinska</strong></td><td>kako?</td><td>kako, kao da, kao što</td><td>Radi, <em>kako sam rekao</em>.</td></tr>
-            <tr><td><strong>Uzročna ⭐</strong></td><td>zašto?</td><td>jer, zato što, budući da, što</td><td>Učim, <em>jer moram</em>.</td></tr>
-            <tr><td><strong>Posljedična</strong></td><td>posljedica?</td><td>da (uz „toliko/tako")</td><td>Toliko sam umoran, <em>da spavam</em>.</td></tr>
-            <tr><td><strong>Namjerna</strong></td><td>s kojom svrhom?</td><td>da, kako bi</td><td>Učim, <em>da položim</em>.</td></tr>
+            <tr><td><strong>Vremenska</strong></td><td>kada?</td><td>kad, dok, otkad, čim, prije nego</td><td>Dođi <em>kad stigneš</em>.</td></tr>
+            <tr><td><strong>Načinska</strong></td><td>kako?</td><td>kako, kao da, kao što</td><td>Radi <em>kako sam rekao</em>.</td></tr>
+            <tr><td><strong>Uzročna ⭐</strong></td><td>zašto?</td><td>jer, zato što, budući da, što</td><td>Učim <em>jer moram</em>.</td></tr>
+            <tr><td><strong>Posljedična</strong></td><td>posljedica?</td><td>da (uz „toliko/tako")</td><td>Toliko sam umoran <em>da spavam</em>.</td></tr>
+            <tr><td><strong>Namjerna</strong></td><td>s kojom svrhom?</td><td>da, kako bi</td><td>Učim <em>da položim</em>.</td></tr>
             <tr><td><strong>Pogodbena ⭐</strong></td><td>uvjet?</td><td>ako, kad bi, da</td><td><em>Ako učiš</em>, položiš.</td></tr>
             <tr><td><strong>Dopusna</strong></td><td>iako?</td><td>iako, premda, mada, makar</td><td><em>Iako pada kiša</em>, idem.</td></tr>
           </tbody>
@@ -2459,21 +2455,21 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
         <div class="ref-section-ttl">📜 PRAVILA ZAREZA · KOMPLETNO</div>
         <div class="ref-grid-2">
           <div class="ref-mini">
-            <div class="ref-mini-ttl">UVIJEK ZAREZ ✅</div>
+            <div class="ref-mini-ttl">KADA SE PIŠE ZAREZ</div>
             <ul>
-              <li>Pred <strong>a, ali, no, nego, već</strong></li>
-              <li>Pred <strong>koji/koja/koje/koju</strong></li>
-              <li>Pred <strong>jer, da, ako, kad, dok, iako, premda</strong> (kad zavisna iza glavne)</li>
-              <li>Iza zavisne (kad ide pred glavnu)</li>
-              <li>Sa OBJE strane umetnute zavisne</li>
-              <li>Apozicija: zarezi sa obje strane</li>
+              <li>Pred <strong>a, ali, no, nego, već</strong> u suprotnoj vezi</li>
+              <li>Iza zavisne surečenice koja prethodi glavnoj</li>
+              <li>Uz atributnu surečenicu koja dodaje objašnjenje</li>
+              <li>Uz apoziciju koja dodaje naknadno objašnjenje</li>
+              <li>Ispred <strong>pa</strong> i <strong>te</strong> kad povezuju uzrok i posljedicu</li>
             </ul>
           </div>
           <div class="ref-mini">
-            <div class="ref-mini-ttl">BEZ ZAREZA ❌</div>
+            <div class="ref-mini-ttl">KADA SE ZAREZ U PRAVILU NE PIŠE</div>
             <ul>
               <li>Pred <strong>i, pa, te, ili, niti</strong> (sastavni i rastavni)</li>
-              <li>Atribut bez apozicijske funkcije</li>
+              <li>Ispred zavisne surečenice iza glavne u uobičajenom poretku</li>
+              <li>Uz atributnu surečenicu koja sužava značenje imenice</li>
               <li>Između subjekta i predikata</li>
               <li>Između predikata i objekta</li>
             </ul>
@@ -2506,8 +2502,8 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
             <div>= broj rečenica u složenoj. Infinitiv NE računa!</div>
           </div>
           <div class="ref-mini">
-            <div class="ref-mini-ttl">Apozicija = zarez</div>
-            <div>Imenica koja objašnjava drugu = uvijek zarezi.</div>
+            <div class="ref-mini-ttl">Apozicija i zarez</div>
+            <div>Naknadno objašnjenje odvaja se zarezima. Kad je dio imena ili naziva, ne odvaja se zarezom.</div>
           </div>
         </div>
       </div>
@@ -2516,10 +2512,10 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
       <div class="ref-section">
         <div class="ref-section-ttl">⚠ KLJUČNE ZAMKE · DA, ŠTO, KAKO, KOJI</div>
         <div class="ref-zamke">
-          <div><strong>DA → 5 vrsta!</strong> Objektna („vjerujem da"), Posljedična („tako da"), Namjerna („učim da"), Pogodbena („da imam novca"), Subjektna („žao mi je da").</div>
+          <div><strong>DA → 5 vrsta!</strong> Objektna („vjerujem da"), Posljedična („tako da"), Namjerna („učim da"), Pogodbena („da imam novca"), Subjektna („važno je da").</div>
           <div><strong>ŠTO → 4 vrste:</strong> Subjektna, Objektna, Atributna, Uzročna („sretna sam što").</div>
           <div><strong>KAKO → 3 vrste:</strong> Načinska („kako sam rekao"), Objektna („pitao kako si"), Uzročna („kako si već došao").</div>
-          <div><strong>KOJI/KOJA/KOJE → 99% atributna.</strong> Uvijek zarez pred njim!</div>
+          <div><strong>KOJI/KOJA/KOJE:</strong> uz atributnu surečenicu provjeri zarez prema značenju surečenice.</div>
           <div><strong>Subjekt nije u I:</strong> „Prijateljem je došao" → „prijateljem" je P.O. društva (I), ne subjekt.</div>
           <div><strong>Glagoli s D ne A:</strong> pomoći, vjerovati, prijetiti — „pomažem mu" (D), ne „ga"!</div>
         </div>
@@ -5080,13 +5076,13 @@ const KVIZ_Q = [
   {q:'Predikat rečenice „Ivan je otišao u školu." je:',o:['Ivan','je otišao','u školu','otišao'],t:1,e:'„Je otišao" — perfekt (pomoćni glagol „biti" + glag. pridjev radni). Predikat je cijeli glagolski oblik, ne samo jedan dio.'},
   {q:'Subjekt rečenice UVIJEK je u padežu:',o:['genitivu','nominativu','dativu','akuzativu'],t:1,e:'Nominativ (N, 1. padež). Pitanje: TKO? ŠTO? Ako riječ nije u N, nije gramatički subjekt.'},
   {q:'U rečenici „Pomažem svom bratu." „bratu" je:',o:['subjekt','izravni objekt','neizravni objekt','priložna oznaka'],t:2,e:'„Bratu" je u dativu (D). Glagol „pomagati" zahtijeva DATIV (ne A!). Dakle NEIZRAVNI objekt, ne izravni.'},
-  {q:'U rečenici „Ivan, moj prijatelj, čita." „moj prijatelj" je:',o:['atribut','apozicija','priložna oznaka','objekt'],t:1,e:'Apozicija — imenica + atribut „moj" koja bliže objašnjava drugu imenicu. Uvijek odvojena zarezima i u istom padežu.'},
+  {q:'U rečenici „Ivan, moj prijatelj, čita." „moj prijatelj" je:',o:['atribut','apozicija','priložna oznaka','objekt'],t:1,e:'Apozicija — imenica + atribut „moj" koja bliže objašnjava drugu imenicu. U istom je padežu kao imenica koju objašnjava. Zarezima se odvaja kao naknadno objašnjenje.'},
   {q:'Veznici „i, pa, te, ni" povezuju:',o:['zavisne rečenice','sastavne nezavisne rečenice','suprotne','rastavne'],t:1,e:'Sastavne nezavisno složene rečenice — dvije ravnopravne rečenice u odnosu zbrajanja. Najčešći nezavisni veznici.'},
   {q:'Glagoli „sjećati se" i „bojati se" zahtijevaju objekt u:',o:['akuzativu','nominativu','genitivu','lokativu'],t:2,e:'GENITIV (G). „Sjećam se ljeta." „Bojim se mraka." Ovi glagoli ne idu sa A! Neizravni objekt u G.'},
   {q:'U rečenici „Plače od sreće." „od sreće" je:',o:['objekt','priložna oznaka uzroka','atribut','apozicija'],t:1,e:'Priložna oznaka uzroka („zašto plače?"). Prijedlog „od" + G uvodi uzrok.'},
   
   // ═══ VRSTE REČENICA (7) ═══
-  {q:'Koliko rečenica ima u „Učim i pišem, dok moji prijatelji spavaju."?',o:['1','2','3','4'],t:2,e:'3 rečenice (3 predikata: učim, pišem, spavaju). „Učim i pišem" = dvije nezavisne (sastavne), „dok spavaju" = zavisna (vremenska).'},
+  {q:'Koliko rečenica ima u „Učim i pišem dok moji prijatelji spavaju."?',o:['1','2','3','4'],t:2,e:'3 rečenice (3 predikata: učim, pišem, spavaju). „Učim i pišem" = dvije nezavisne (sastavne), „dok spavaju" = zavisna (vremenska).'},
   {q:'Rečenica „Hoćeš li doći sutra?" je:',o:['izjavna','usklična','zapovjedna','upitna'],t:3,e:'Upitna (potpuna) — traži DA/NE odgovor uz česticu „li". Nepotpuna bi počela s „kada/gdje/tko/što...".'},
   {q:'„Ili učiš ili se ne trudiš." je:',o:['sastavna','rastavna','suprotna','zaključna'],t:1,e:'Rastavna nezavisno složena — veznik „ili" iskazuje izbor između dviju mogućnosti.'},
   {q:'Rečenica „Hoću čokoladu." je:',o:['složena nezavisna','složena zavisna','prosta','asindetska'],t:2,e:'PROSTA — 1 predikat (hoću), inf. „čokoladu" je objekt, nije drugi predikat.'},
@@ -5095,17 +5091,17 @@ const KVIZ_Q = [
   {q:'„Nikad nisam ništa rekao." po značenju je:',o:['potvrdna','niječna','upitna','dvostruka'],t:1,e:'Niječna — više negacija (nikad, nisam, ništa) POJAČAVAJU nijek (specifičnost hrvatskog). Engleski to ukida, hrvatski to pojačava.'},
   
   // ═══ SLOŽENE — NEZAVISNE (5) ═══
-  {q:'„Učim, ali sam jako umoran." je:',o:['sastavna','suprotna','zaključna','izuzetna'],t:1,e:'Suprotna — veznik „ali" izriče suprotnost. Pred „a, ali, no, nego, već" UVIJEK zarez.'},
+  {q:'„Učim, ali sam jako umoran." je:',o:['sastavna','suprotna','zaključna','izuzetna'],t:1,e:'Suprotna — veznik „ali" izriče suprotnost. Pred suprotnim veznikom ovdje se piše zarez.'},
   {q:'„Pada kiša, zato ostajem doma." je:',o:['suprotna','zaključna','uzročna zavisna','sastavna'],t:1,e:'Zaključna NEZAVISNO složena — „zato" izvodi posljedicu/zaključak. Ne brkati s uzročnom zavisnom („jer").'},
   {q:'„Mislim, dakle jesam." je:',o:['nezavisno složena zaključna','zavisno složena uzročna','prosta','rastavna'],t:0,e:'Nezavisno složena ZAKLJUČNA — Descartesova. „Dakle" je nezavisni veznik koji izvodi zaključak.'},
   {q:'„Sve smo prošli, samo ovo poglavlje nismo." je:',o:['suprotna','zaključna','izuzetna','sastavna'],t:2,e:'Izuzetna — „samo" iznosi iznimku od onoga što je rečeno u prvoj rečenici.'},
   {q:'„Ulazim u sobu, naime tražim knjigu." je:',o:['sastavna','objasnidbena','uzročna zavisna','suprotna'],t:1,e:'Objasnidbena — „naime" iznosi pojašnjenje, dopunu prve rečenice. Najrjeđa nezavisna vrsta.'},
   
   // ═══ SLOŽENE — ZAVISNE (8) ═══
-  {q:'Rečenica „Vjerujem da si u pravu." je:',o:['atributna','objektna','uzročna','vremenska'],t:1,e:'Zavisno složena objektna — druga rečenica zamjenjuje objekt u glavnoj (vjerujem ŠTO? → da si u pravu).'},
+  {q:'Rečenica „Vjerujem da si u pravu." je:',o:['atributna','objektna','uzročna','vremenska'],t:1,e:'Zavisno složena objektna — druga rečenica zamjenjuje objekt u glavnoj (u što vjerujem? → da si u pravu).'},
   {q:'Kako glasi rečenica iz „Kupit ću knjigu ___ ona stigne."?',o:['ali','jer','kada','ili'],t:2,e:'„Kada" uvodi vremensku zavisnu rečenicu (kad? — označuje vrijeme).'},
-  {q:'U „Knjiga koju čitam je odlična." drugi dio je:',o:['objektna','priložna','atributna','uzročna'],t:2,e:'Atributna zavisna — uvodi je odnosna zamjenica „koju" i opisuje imenicu „knjiga" (koja knjiga?).'},
-  {q:'Zarez pred veznikom „jer":',o:['nikad','samo u knjigama','kad je zavisna na kraju','uvijek'],t:2,e:'Uvijek se piše zarez pred „jer" kad zavisna uzročna dolazi NAKON glavne. Npr: „Učim, jer želim."'},
+  {q:'U „Knjiga koju čitam odlična je." drugi dio je:',o:['objektna','priložna','atributna','uzročna'],t:2,e:'Atributna zavisna — uvodi je odnosna zamjenica „koju" i opisuje imenicu „knjiga" (koja knjiga?).'},
+  {q:'Koja je rečenica pravilno napisana?',o:['Učim, jer želim položiti.','Učim jer želim položiti.','Jer želim položiti učim.','Jer želim, položiti učim.'],t:1,e:'U uobičajenom poretku iza glavne surečenice nema zareza. U inverziji pišemo: „Jer želim položiti, učim.”'},
   {q:'„Iako sam umorna, idem trčati." je:',o:['vremenska','dopusna','pogodbena','uzročna'],t:1,e:'Dopusna (koncesivna) — „iako" iznosi dopust („usprkos čemu"). Druga radnja se događa unatoč prvoj.'},
   {q:'„Učim da položim maturu." je:',o:['posljedična','namjerna','objektna','uzročna'],t:1,e:'Namjerna — „da" iznosi cilj/svrhu („zašto učim?" → da bih položio). Razlika od posljedične: namjera = svrha, posljedica = rezultat.'},
   {q:'„Toliko sam umoran da spavam stojeći." je:',o:['namjerna','posljedična','uzročna','dopusna'],t:1,e:'Posljedična — „da" uz „toliko/tako" iznosi posljedicu prve radnje. Klasičan signal: „toliko/tako ___ da".'},
@@ -5121,23 +5117,23 @@ const KVIZ_Q = [
   'Znam svih 6 rečeničnih članova (SPO-AAP): subjekt, predikat, objekt, atribut, apozicija, priložne oznake.',
   'Razumijem razliku izravnog (A) i neizravnog (D/G/I/L) objekta, te glagole koji idu s D (pomoći, vjerovati).',
   'Znam 4 vrste priložnih oznaka (MVNU): mjesta, vremena, načina, uzroka.',
-  'Razumijem razliku atributa (pridjev, bez zareza) i apozicije (imenica, sa zarezima).',
+  'Razumijem razliku atributa i apozicije te znam kad naknadno objašnjenje treba odvojiti zarezima.',
   'Znam 5 vrsta rečenica po priopćajnoj svrsi: izjavne, upitne, usklične, zapovjedne, želje.',
   'Znam 6 tipova nezavisno složenih (sastavne, rastavne, suprotne, zaključne, izuzetne, objasnidbene) + veznike.',
-  'Znam glavne zavisno složene (objektne, atributne, priložne) i znam staviti zarez pred „koji/da/jer/ako".',
+  'Znam glavne zavisno složene (objektne, atributne, priložne) i znam odrediti zarez prema poretku i značenju surečenica.',
 ];
 
 const DIAG0_Q=[
   {q:'U rečenici „Marija čita knjigu." koliko ima rečeničnih članova?',o:['2','3','4','1'],t:1,e:'3 člana: Marija (subjekt), čita (predikat), knjigu (izravni objekt u A).'},
-  {q:'Rečenica „Učim, jer želim položiti." je:',o:['prosta','nezavisno složena (suprotna)','zavisno složena (uzročna)','nepotpuna'],t:2,e:'Zavisno složena uzročna — druga rečenica („jer želim položiti") uvjetuje prvu. Veznik „jer" uvodi uzročnu.'},
+  {q:'Rečenica „Učim jer želim položiti." je:',o:['prosta','nezavisno složena (suprotna)','zavisno složena (uzročna)','nepotpuna'],t:2,e:'Zavisno složena uzročna — druga rečenica („jer želim položiti") uvjetuje prvu. Veznik „jer" uvodi uzročnu.'},
   {q:'Subjekt rečenice uvijek je u padežu:',o:['genitivu','dativu','nominativu','akuzativu'],t:2,e:'Subjekt je UVIJEK u nominativu (N, 1. padež). Pitanje: TKO? ŠTO? Ako nije N, nije gramatički subjekt.'},
-  {q:'U „Ivan, moj prijatelj, čita." „moj prijatelj" je:',o:['atribut','apozicija','priložna oznaka','objekt'],t:1,e:'Apozicija — imenica (+atribut „moj") koja bliže objašnjava drugu imenicu. Uvijek odvojena zarezima.'},
+  {q:'U „Ivan, moj prijatelj, čita." „moj prijatelj" je:',o:['atribut','apozicija','priložna oznaka','objekt'],t:1,e:'Apozicija — imenica (+atribut „moj") koja bliže objašnjava drugu imenicu. Odvojena je zarezima jer dodaje objašnjenje.'},
   {q:'Veznici „i, pa, te, ni" povezuju:',o:['zavisne rečenice','sastavne nezavisne rečenice','suprotne','rastavne'],t:1,e:'Sastavne nezavisno složene rečenice — dvije ravnopravne rečenice u odnosu zbrajanja. Najčešći nezavisni veznici.'},
-  {q:'„Knjiga, koju mi je dala, je odlična." je:',o:['nezavisna sastavna','zavisna objektna','zavisna atributna','zavisna mjesna'],t:2,e:'Zavisna atributna — uvodi je odnosna zamjenica „koju" i opisuje imenicu „knjiga". UVIJEK zarezi sa obje strane (umetnuta zavisna).'},
+  {q:'Koja rečenica znači da sve spomenute jabuke imaju istu osobinu?',o:['Jabuke koje su bile zelene nismo brali.','Jabuke, koje su bile zelene, nismo brali.','Zelene jabuke nismo brali.','Brali smo samo crvene jabuke.'],t:1,e:'U odgovoru sa zarezima atributna surečenica dodaje podatak o svim spomenutim jabukama. Bez zareza odnosi se samo na zelene jabuke.'},
   {q:'Glagoli „pomagati", „vjerovati", „prijetiti" zahtijevaju objekt u kojem padežu?',o:['nominativ','akuzativ','dativ','genitiv'],t:2,e:'DATIV (D). „Pomažem bratu (D)", „Vjerujem prijatelju (D)". Ovi glagoli ne uzimaju izravni objekt u akuzativu!'},
   {q:'Rečenica „Iako pada kiša, idem trčati." je:',o:['nezavisna suprotna','zavisna uzročna','zavisna dopusna','zavisna pogodbena'],t:2,e:'Zavisna dopusna (koncesivna) — veznik „iako" iznosi dopust („usprkos čemu"). Pogodbena bi imala „ako": „Ako pada kiša, idem trčati."'},
   {q:'„Toliko sam umoran da spavam stojeći." veznik „da" uvodi:',o:['objektnu zavisnu','namjernu zavisnu','posljedičnu zavisnu','pogodbenu zavisnu'],t:2,e:'Posljedična zavisna — „da" iza „toliko/tako" ALWAYS uvodi posljedičnu. Razlika od namjerne („Učim da položim") = posljedica je rezultat, namjera je svrha.'},
-  {q:'Pravilo zareza: pred „jer/da/ako/kad" kad zavisna IZA glavne:',o:['nikad zarez','samo u književnosti','UVIJEK zarez','samo kratke rečenice'],t:2,e:'UVIJEK zarez. „Učim, jer želim", „Vjerujem, da si tu", „Idem, ako stigneš". Bez zareza je interpunkcijska greška na maturi.'},
+  {q:'Koja je rečenica u inverziji pravilno napisana?',o:['Ako budeš tamo doći ću.','Ako, budeš tamo doći ću.','Ako budeš tamo, doći ću.','Ako budeš, tamo doći ću.'],t:2,e:'Zavisna surečenica „Ako budeš tamo” prethodi glavnoj i nakon nje dolazi zarez.'},
 ];
 const TAB_NAMES=['Teorija','Rečenični članovi','Vrste rečenica','Složene rečenice','Pojmovnik','Sintaktički parser','Kviz','Referentna tablica'];
 function sw(n){
@@ -5294,7 +5290,7 @@ const POJM_DATA2 = [
   {kat:'clanovi', term:'Izravni objekt', def:'Objekt u akuzativu (A) bez prijedloga. Pitanje: koga? što? Primjeri: „Čitam knjigu (A)." „Vidim Ivana (A)."', star:true, tag:'NCVVO'},
   {kat:'clanovi', term:'Neizravni objekt', def:'Objekt u G, D, I ili L padežu — sa ili bez prijedloga. Glagoli s D: pomagati, vjerovati, prijetiti. Glagoli s G: sjećati se, bojati se. Glagoli s I: upravljati.', star:true, tag:'NCVVO'},
   {kat:'clanovi', term:'Atribut', def:'Rečenični član koji bliže opisuje imenicu. Pitanje: kakav? čiji? koji? Sročni (slaže se: „lijepa knjiga") ili nesročni (genitiv: „knjiga stoljeća").', star:true, tag:'NCVVO'},
-  {kat:'clanovi', term:'Apozicija', def:'Imenica koja bliže objašnjava drugu imenicu, u istom je padežu. UVIJEK odvojena zarezima. Primjer: „Ivan, moj prijatelj, dolazi."', star:true, tag:'NCVVO'},
+  {kat:'clanovi', term:'Apozicija', def:'Imenica koja pobliže određuje drugu imenicu. Naknadno objašnjenje odvaja se zarezima: „Ana, moja učiteljica, dolazi.” U izrazu „učiteljica Ana” nema zareza.', star:true, tag:'NCVVO'},
   {kat:'clanovi', term:'Priložna oznaka (P.O.)', def:'Rečenični član koji označava okolnosti radnje. 4 glavne (MVNU): mjesta, vremena, načina, uzroka + dodatne (namjere, količine, društva, uvjeta, dopuštenja).', star:true, tag:'NCVVO'},
   {kat:'clanovi', term:'Logički subjekt', def:'Stvarni izvršitelj radnje koji nije u nominativu. Primjer: „Nama (D logički) se spava." Gramatički subjekt je podrazumijevan.', star:false, tag:''},
 
@@ -5314,7 +5310,7 @@ const POJM_DATA2 = [
   {kat:'nezavisno', term:'Nezavisno složena rečenica', def:'Dvije ili više rečenica koje su RAVNOPRAVNE — svaka može stajati samostalno. Povezane nezavisnim veznicima ili zarezom.', star:true, tag:'NCVVO'},
   {kat:'nezavisno', term:'Sastavna (kopulativna)', def:'Druga rečenica nadovezuje, dodaje, zbraja sadržaj prve. Veznici: i, pa, te, ni, niti. „Marija čita i Ivan piše."', star:true, tag:''},
   {kat:'nezavisno', term:'Rastavna (disjunktivna)', def:'Izriče izbor između dvije mogućnosti. Veznik: ili (samostalno ili u paru). „Ili učiš ili se ne trudiš."', star:false, tag:''},
-  {kat:'nezavisno', term:'Suprotna (adverzativna)', def:'Druga rečenica iznosi sadržaj suprotan ili ispravak prvoj. Veznici: a, ali, no, nego, već. UVIJEK zarez pred njima!', star:true, tag:'NCVVO'},
+  {kat:'nezavisno', term:'Suprotna (adverzativna)', def:'Druga surečenica donosi suprotan sadržaj ili ispravak. Pred a, ali, no, nego, već piše se zarez kada imaju suprotnu ulogu.', star:true, tag:'NCVVO'},
   {kat:'nezavisno', term:'Zaključna (konkluzivna)', def:'Druga rečenica zaključuje, izvodi posljedicu iz prve. Veznici: zato, stoga, dakle, prema tome. „Pada kiša, zato ostajem doma."', star:true, tag:''},
   {kat:'nezavisno', term:'Izuzetna (ekscepcijska)', def:'Druga rečenica iznosi iznimku od prve. Veznici: samo, jedino, osim što. „Sve smo prošli, samo ovo nismo."', star:false, tag:''},
   {kat:'nezavisno', term:'Objasnidbena (eksplikativna)', def:'Druga rečenica objašnjava ili precizira prvu. Veznici: i to, naime, to jest. Najrjeđa nezavisna vrsta.', star:false, tag:''},
@@ -5322,12 +5318,12 @@ const POJM_DATA2 = [
 
   // === KAT 4: ZAVISNO SLOŽENE (16) ===
   {kat:'zavisno', term:'Zavisno složena rečenica', def:'Glavna + zavisna rečenica. Zavisna NE može stajati samostalno. Povezuju se zavisnim veznicima ili odnosnim/upitnim zamjenicama.', star:true, tag:'NCVVO'},
-  {kat:'zavisno', term:'Glavna rečenica', def:'Rečenica koja stoji samostalno — nosi glavnu poruku. Zavisna se na nju nadovezuje. „Učim, jer želim položiti." (glavna: „Učim").', star:true, tag:''},
+  {kat:'zavisno', term:'Glavna rečenica', def:'Rečenica koja stoji samostalno — nosi glavnu poruku. Zavisna se na nju nadovezuje. „Učim jer želim položiti." (glavna: „Učim").', star:true, tag:''},
   {kat:'zavisno', term:'Zavisna rečenica', def:'Rečenica koja ovisi o glavnoj. Zamjenjuje neki rečenični član glavne (subjekt, predikat, objekt, atribut, P.O.).', star:true, tag:''},
   {kat:'zavisno', term:'Subjektna zavisna', def:'Zamjenjuje subjekt glavne. Veznici: tko, što, da. „Tko rano rani, dvije sreće grabi." Cijela zavisna = subjekt.', star:true, tag:'NCVVO'},
-  {kat:'zavisno', term:'Predikatna zavisna', def:'Zamjenjuje imenski dio predikata. Veznici: kakav, koji. NAJRJEĐA. „Ona je, kakvu sam tražio."', star:false, tag:'rijetka'},
-  {kat:'zavisno', term:'Objektna zavisna', def:'Zamjenjuje objekt glavne. Veznici: da, što, kako, gdje, „li". NAJČEŠĆA. „Vjerujem da si u pravu." (vjerujem ŠTO?)', star:true, tag:'NCVVO'},
-  {kat:'zavisno', term:'Atributna zavisna', def:'Opisuje imenicu u glavnoj — uvodi je odnosna zamjenica koji/koja/koje. UVIJEK zarez pred „koji"! „Knjiga, koju čitam, je odlična."', star:true, tag:'NCVVO'},
+  {kat:'zavisno', term:'Predikatna zavisna', def:'Zamjenjuje imenski dio predikata. Veznici: kakav, koji. NAJRJEĐA. „On je kakav je i prije bio."', star:false, tag:'rijetka'},
+  {kat:'zavisno', term:'Objektna zavisna', def:'Zamjenjuje objekt glavne. Veznici: da, što, kako, gdje, „li". NAJČEŠĆA. „Vjerujem da si u pravu." (u što vjerujem?)', star:true, tag:'NCVVO'},
+  {kat:'zavisno', term:'Atributna zavisna', def:'Bliže određuje imenicu. Zarezima se izdvaja kada dodaje objašnjenje. Ako sužava značenje imenice, piše se bez zareza.', star:true, tag:'NCVVO'},
   {kat:'zavisno', term:'Mjesna zavisna', def:'Iznosi mjesto/smjer radnje. Veznici: gdje, kamo, kuda, odakle. „Idem gdje me vode."', star:false, tag:''},
   {kat:'zavisno', term:'Vremenska zavisna', def:'Iznosi vrijeme radnje. Veznici: kad, dok, otkad, čim, prije nego, nakon što. „Dođi kad budeš mogao."', star:true, tag:''},
   {kat:'zavisno', term:'Načinska zavisna', def:'Iznosi način radnje. Veznici: kako, kao da, kao što. „Radi kako sam rekao." „Pleše kao da nikad nije naučio."', star:false, tag:''},
@@ -5342,13 +5338,13 @@ const POJM_DATA2 = [
   {kat:'veznici', term:'Veznik', def:'Nepromjenjiva vrsta riječi koja povezuje rečenice ili dijelove rečenica. Dijele se na nezavisne (i, ali, ili...) i zavisne (jer, da, ako...).', star:true, tag:''},
   {kat:'veznici', term:'Nezavisni veznici', def:'Spajaju 2 ravnopravne rečenice. 6 grupa: sastavni (i, pa, te), rastavni (ili), suprotni (a, ali, no), zaključni (zato, dakle), izuzetni (samo), objasnidbeni (naime).', star:true, tag:''},
   {kat:'veznici', term:'Zavisni veznici', def:'Uvode zavisnu rečenicu. Najčešći: jer, da, ako, kad, dok, iako, premda, koji, što, kako, gdje. Određuju vrstu zavisne.', star:true, tag:''},
-  {kat:'veznici', term:'Odnosna zamjenica', def:'Zamjenica koja uvodi zavisnu rečenicu (uglavnom atributnu): koji, koja, koje, čiji, kakav. „Knjiga koju čitam je odlična."', star:true, tag:''},
+  {kat:'veznici', term:'Odnosna zamjenica', def:'Zamjenica koja uvodi zavisnu rečenicu (uglavnom atributnu): koji, koja, koje, čiji, kakav. „Knjiga koju čitam odlična je."', star:true, tag:''},
   {kat:'veznici', term:'Upitna zamjenica (u zavisnoj)', def:'Tko, što, koji u funkciji veznika u zavisnoj rečenici. „Pitao je tko je došao." (objektna)', star:false, tag:''},
-  {kat:'veznici', term:'Pravilo zareza pred „a/ali/no/nego"', def:'UVIJEK piše se zarez pred suprotnim veznicima. „Učim, ali sam umoran." „Nije pisao, nego je crtao."', star:true, tag:'pravopis'},
-  {kat:'veznici', term:'Pravilo zareza pred „koji"', def:'UVIJEK zarez pred odnosnom zamjenicom „koji/koja/koje/koju" kad uvodi atributnu zavisnu. „Knjiga, koju čitam, je odlična."', star:true, tag:'pravopis'},
-  {kat:'veznici', term:'Pravilo zareza pred „jer/da/ako"', def:'Kad zavisna dolazi NAKON glavne — uvijek zarez. „Učim, jer želim položiti."', star:true, tag:'pravopis'},
+  {kat:'veznici', term:'Pravilo zareza pred „a/ali/no/nego"', def:'Zarez se piše kad veznik izriče suprotnost. „Učim, ali sam umoran." „Nije pisao, nego je crtao."', star:true, tag:'pravopis'},
+  {kat:'veznici', term:'Zarez uz atributnu surečenicu', def:'U rečenici „Jabuke koje su bile zelene nismo brali” izostanak zareza sužava iskaz na zelene jabuke. U rečenici „Jabuke, koje su bile zelene, nismo brali” surečenica dodaje podatak o svim spomenutim jabukama.', star:true, tag:'pravopis'},
+  {kat:'veznici', term:'Redoslijed zavisne i glavne surečenice', def:'U redovitom poretku pišemo „Doći ću ako stignem”. U inverziji pišemo „Ako stignem, doći ću”.', star:true, tag:'pravopis'},
   {kat:'veznici', term:'Pravilo BEZ zareza („i, pa, te, ili")', def:'Pred sastavnim veznicima i, pa, te i rastavnim ili — obično NEMA zareza. „Učim i pišem zadaću." „Idem ili ostajem."', star:true, tag:'pravopis'},
-  {kat:'veznici', term:'Umetnuta zavisna', def:'Zavisna unutar glavne — zarezi sa OBJE strane. „Knjiga, koju mi je dala, je odlična."', star:true, tag:'pravopis'},
+  {kat:'veznici', term:'Umetnuta atributna surečenica', def:'Ako je dodatno objašnjenje, odvaja se dvama zarezima kao u „Ana, koja živi u Zadru, stiže sutra”. Ako sužava značenje imenske riječi, ostaje bez zareza.', star:true, tag:'pravopis'},
 
   // === KAT 6: SINTAGME I OSTALO (14) ===
   {kat:'sintagme', term:'Sintagma', def:'Skupina riječi koja čini značenjsku cjelinu, ali nije rečenica (NEMA predikat). „Lijepa knjiga", „vrlo brzo", „u školi".', star:true, tag:''},
@@ -7688,7 +7684,7 @@ function rcResult(){
   if(pct >= 90){ msg = 'Izvrsno! Spreman/na si za maturu iz rečeničnih članova.'; emoji = '🏆'; color = 'var(--gold)'; }
   else if(pct >= 70){ msg = 'Dobro! Pogledaj objašnjenja za pogreške i ponovi.'; emoji = '🎯'; color = 'var(--green)'; }
   else if(pct >= 50){ msg = 'OK, ali treba još rada. Vrati se na scene cards iznad i ponovi vježbu.'; emoji = '📚'; color = 'var(--bronze)'; }
-  else { msg = 'Treba više učenja. Pažljivo prouči svih 6 članova (SPO-AAP), pa ponovi.'; emoji = '💪'; color = 'var(--red)'; }
+  else { msg = 'Treba više učenja. Pažljivo prouči svih šest članova (SPO-AAP) pa ponovi.'; emoji = '💪'; color = 'var(--red)'; }
   
   // Achievement check
   if(pct === 100 && typeof addXP === 'function') addXP(50, '15/15 — perfektno!');
@@ -7795,7 +7791,7 @@ const VR_SENTENCES = [
   {text:'Tko je zadnji izašao?', sastav:'prosta', svrha:'upitna', exp_s:'1 predikat (je izašao) → prosta.', exp_v:'Upitna riječ „tko" + upitnik → upitna nepotpuna.'},
   {text:'Idi i kupi mi mlijeko!', sastav:'nezavisna', svrha:'zapovjedna', exp_s:'2 predikata (idi, kupi) + veznik „i" → složena nezavisna sastavna.', exp_v:'Imperativ + uskličnik → zapovjedna.'},
   {text:'Ne vidim ga nigdje.', sastav:'prosta', svrha:'izjavna', exp_s:'1 predikat (vidim) → prosta. Niječna (ne, nigdje), ali to je značenje.', exp_v:'Točka + obavijest → izjavna.'},
-  {text:'Knjiga koju čitam je odlična.', sastav:'zavisna', svrha:'izjavna', exp_s:'2 predikata (čitam, je) + zav. zamjenica „koju" → složena zavisna atributna.', exp_v:'Točka + obavijest → izjavna.'},
+  {text:'Knjiga koju čitam odlična je.', sastav:'zavisna', svrha:'izjavna', exp_s:'2 predikata (čitam, je) + zav. zamjenica „koju" → složena zavisna atributna.', exp_v:'Točka + obavijest → izjavna.'},
   {text:'Hoću čokoladu!', sastav:'prosta', svrha:'usklicna', exp_s:'1 predikat (hoću) → prosta.', exp_v:'Uskličnik + zahtjev s emocijom → usklična.'},
   {text:'Kad budeš išao u trgovinu, kupi i kruh.', sastav:'zavisna', svrha:'zapovjedna', exp_s:'2 predikata (budeš išao, kupi) + zav. veznik „kad" → složena zavisna vremenska.', exp_v:'Glavna je u imperativu („kupi") → zapovjedna.'},
   {text:'Ili ćeš učiti ili nećeš položiti.', sastav:'nezavisna', svrha:'izjavna', exp_s:'2 predikata (ćeš učiti, nećeš položiti) + nezav. veznik „ili" → složena nezavisna rastavna.', exp_v:'Točka + tvrdnja → izjavna.'},
@@ -8083,11 +8079,11 @@ const SS_SENTENCES = [
   // === EASY (8) — basic recognition ===
   {text:'Učim, ali sam umoran.', tip:'nezavisna', vrsta:'suprotna', exp_t:'2 predikata (učim, sam) + nezav. veznik „ali" → nezavisna.', exp_v:'„Ali" iznosi suprotnost → suprotna.'},
   {text:'Marija piše i Ivan čita.', tip:'nezavisna', vrsta:'sastavna', exp_t:'2 predikata + nezav. veznik „i" → nezavisna.', exp_v:'„I" zbraja/dodaje → sastavna.'},
-  {text:'Učim, jer želim položiti.', tip:'zavisna', vrsta:'uzrocna', exp_t:'2 predikata + zav. veznik „jer" → zavisna.', exp_v:'„Jer" iznosi uzrok („zašto učim?") → uzročna.'},
+  {text:'Učim jer želim položiti.', tip:'zavisna', vrsta:'uzrocna', exp_t:'2 predikata + zav. veznik „jer" → zavisna.', exp_v:'„Jer" iznosi uzrok („zašto učim?") → uzročna.'},
   {text:'Idem ili ostajem.', tip:'nezavisna', vrsta:'rastavna', exp_t:'2 predikata + nezav. veznik „ili" → nezavisna.', exp_v:'„Ili" iznosi izbor → rastavna.'},
   {text:'Pada kiša, zato ne idem van.', tip:'nezavisna', vrsta:'zakljucna', exp_t:'2 predikata + nezav. veznik „zato" → nezavisna.', exp_v:'„Zato" iznosi zaključak/posljedicu → zaključna.'},
   {text:'Vjerujem da si u pravu.', tip:'zavisna', vrsta:'objektna', exp_t:'2 predikata + zav. veznik „da" → zavisna.', exp_v:'Pitanje: vjerujem ŠTO? → objektna („da" zamjenjuje objekt).'},
-  {text:'Knjiga koju čitam je odlična.', tip:'zavisna', vrsta:'atributna', exp_t:'2 predikata + zav. zamj. „koju" → zavisna.', exp_v:'Opisuje imenicu „knjiga" — koja knjiga? → atributna.'},
+  {text:'Knjiga koju čitam odlična je.', tip:'zavisna', vrsta:'atributna', exp_t:'2 predikata + zav. zamj. „koju" → zavisna.', exp_v:'Opisuje imenicu „knjiga" — koja knjiga? → atributna.'},
   {text:'Ako budeš učio, položit ćeš.', tip:'zavisna', vrsta:'pogodbena', exp_t:'2 predikata + zav. veznik „ako" → zavisna.', exp_v:'„Ako" iznosi uvjet → pogodbena.'},
   
   // === MEDIUM (10) — discrimination needed ===
@@ -8095,7 +8091,7 @@ const SS_SENTENCES = [
   {text:'Dođi kad budeš mogao.', tip:'zavisna', vrsta:'vremenska', exp_t:'2 predikata + zav. veznik „kad" → zavisna.', exp_v:'„Kad" iznosi vrijeme („kada dođi?") → vremenska.'},
   {text:'Učim da položim maturu.', tip:'zavisna', vrsta:'namjerna', exp_t:'2 predikata + zav. veznik „da" → zavisna.', exp_v:'Pitanje: zašto učim? — radi cilja/namjere → namjerna.'},
   {text:'Toliko sam umoran da spavam stojeći.', tip:'zavisna', vrsta:'posljedicna', exp_t:'2 predikata + zav. veznik „da" uz „toliko" → zavisna.', exp_v:'„Da" uz „toliko/tako" iznosi posljedicu → posljedična.'},
-  {text:'Otišao sam u kino, pa sam večerao.', tip:'nezavisna', vrsta:'sastavna', exp_t:'2 predikata + nezav. veznik „pa" → nezavisna.', exp_v:'„Pa" iznosi redoslijed/dodavanje → sastavna.'},
+  {text:'Otišao sam u kino pa sam večerao.', tip:'nezavisna', vrsta:'sastavna', exp_t:'2 predikata + nezav. veznik „pa" → nezavisna.', exp_v:'„Pa" iznosi redoslijed/dodavanje → sastavna.'},
   {text:'Idem gdje me vode.', tip:'zavisna', vrsta:'mjesna', exp_t:'2 predikata + zav. zamj. „gdje" → zavisna.', exp_v:'„Gdje" iznosi mjesto („kamo idem?") → mjesna.'},
   {text:'Radi kako sam ti rekao.', tip:'zavisna', vrsta:'nacinska', exp_t:'2 predikata + zav. veznik „kako" → zavisna.', exp_v:'„Kako" iznosi način („kako radi?") → načinska.'},
   {text:'Sve je dobro, samo me boli glava.', tip:'nezavisna', vrsta:'izuzetna', exp_t:'2 predikata + nezav. veznik „samo" → nezavisna.', exp_v:'„Samo" iznosi iznimku → izuzetna.'},
@@ -9120,7 +9116,7 @@ const PARSER_RANDOM_SENTENCES = [
   // MEDIUM (15) — zavisno složene, jasne
   {text:'Vjerujem da si u pravu.', diff:'medium', type:'objektna'},
   {text:'Učim jer želim položiti maturu.', diff:'medium', type:'uzročna'},
-  {text:'Knjiga koju mi je dala je odlična.', diff:'medium', type:'atributna'},
+  {text:'Knjiga koju mi je dala odlična je.', diff:'medium', type:'atributna'},
   {text:'Ako budeš učio, položit ćeš.', diff:'medium', type:'pogodbena'},
   {text:'Iako sam umoran, idem na trening.', diff:'medium', type:'dopusna'},
   {text:'Dok si učio, ja sam spavao.', diff:'medium', type:'vremenska'},
@@ -9143,15 +9139,15 @@ const PARSER_RANDOM_SENTENCES = [
   {text:'Naime, situacija je drugačija nego što misliš.', diff:'hard', type:'objasnidbena'},
   {text:'Iako pada kiša, ostajemo na klupi gdje se uvijek nalazimo.', diff:'hard', type:'višestruka zavisna'},
   {text:'Tko rano rani, dvije sreće grabi, kažu naši stari.', diff:'hard', type:'višestruka'},
-  {text:'Učim, jer želim položiti, da se mama ne mora brinuti.', diff:'hard', type:'lančana zavisna'},
+  {text:'Želim položiti ispit zato što mi je stalo do toga da nastavim školovanje.', diff:'hard', type:'lančana zavisna'},
   {text:'Marija, koja je moja najbolja prijateljica, sutra ide u Zagreb.', diff:'hard', type:'umetnuta atributna'},
   
   // EXPERT (5) — vrlo teške, klasici
   {text:'Tko bi rekao da će se to dogoditi.', diff:'expert', type:'subjektna+objektna'},
-  {text:'Premda je oblačno, ljudi se kupaju, jer je vruće.', diff:'expert', type:'dopusna+uzročna'},
+  {text:'Premda je oblačno, ljudi se kupaju jer je vruće.', diff:'expert', type:'dopusna+uzročna'},
   {text:'Kupio sam knjigu o kojoj sam ti pričao.', diff:'expert', type:'atributna+P.O.'},
   {text:'Onaj koji puno radi, taj puno i postiže.', diff:'expert', type:'subjektna+atributna'},
-  {text:'Govorim ti to, kako bi razumio, što sam htio reći.', diff:'expert', type:'namjerna+objektna'},
+  {text:'Govorim ti to kako bi razumio što sam htio reći.', diff:'expert', type:'namjerna+objektna'},
 ];
 
 let parserRandomHistory = [];

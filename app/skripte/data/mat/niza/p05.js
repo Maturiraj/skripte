@@ -1,4 +1,3 @@
-import { getPrice, PLANS } from '@/lib/billing/plans'
 ﻿// Maturiraj MatB — P05 · Linearne jednadžbe
 // Auto-generated from Maturiraj_MatB_P05_FIXED.html
 // Sadrži: cijeli HTML, CSS, JS runtime, sve podatke
@@ -2210,7 +2209,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
     <div class="pg-plan-day f">P</div><div class="pg-plan-day f">U</div><div class="pg-plan-day f">S</div><div class="pg-plan-day f">Č</div><div class="pg-plan-day f">P</div><div class="pg-plan-day">S</div><div class="pg-plan-day">N</div>
     <div class="pg-plan-day">P</div><div class="pg-plan-day">U</div><div class="pg-plan-day">S</div><div class="pg-plan-day">Č</div><div class="pg-plan-day">P</div><div class="pg-plan-day">S</div><div class="pg-plan-day">N</div>
   </div>
-  <button class="pg-plan-cta" onclick="openPaywall('plan')">🎯 Kreiraj moj plan →</button>
+  <button class="pg-plan-cta" onclick="window.parent.postMessage({type:'maturiraj:navigateUrl',url:'/pro'},'*')">🎯 Kreiraj moj plan →</button>
 </div><div class="pg-plan">
   <div class="pg-plan-hd">
     <div class="pg-plan-ico">📅</div>
@@ -2228,7 +2227,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
     <div class="pg-plan-day f">P</div><div class="pg-plan-day f">U</div><div class="pg-plan-day f">S</div><div class="pg-plan-day f">Č</div><div class="pg-plan-day f">P</div><div class="pg-plan-day">S</div><div class="pg-plan-day">N</div>
     <div class="pg-plan-day">P</div><div class="pg-plan-day">U</div><div class="pg-plan-day">S</div><div class="pg-plan-day">Č</div><div class="pg-plan-day">P</div><div class="pg-plan-day">S</div><div class="pg-plan-day">N</div>
   </div>
-  <button class="pg-plan-cta" onclick="openPaywall('plan')">🎯 Kreiraj moj plan →</button>
+  <button class="pg-plan-cta" onclick="window.parent.postMessage({type:'maturiraj:navigateUrl',url:'/pro'},'*')">🎯 Kreiraj moj plan →</button>
 </div><div class="pg-plan">
   <div class="pg-plan-hd">
     <div class="pg-plan-ico">📅</div>
@@ -2246,7 +2245,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
     <div class="pg-plan-day f">P</div><div class="pg-plan-day f">U</div><div class="pg-plan-day f">S</div><div class="pg-plan-day f">Č</div><div class="pg-plan-day f">P</div><div class="pg-plan-day">S</div><div class="pg-plan-day">N</div>
     <div class="pg-plan-day">P</div><div class="pg-plan-day">U</div><div class="pg-plan-day">S</div><div class="pg-plan-day">Č</div><div class="pg-plan-day">P</div><div class="pg-plan-day">S</div><div class="pg-plan-day">N</div>
   </div>
-  <button class="pg-plan-cta" onclick="openPaywall('plan')">🎯 Kreiraj moj plan →</button>
+  <button class="pg-plan-cta" onclick="window.parent.postMessage({type:'maturiraj:navigateUrl',url:'/pro'},'*')">🎯 Kreiraj moj plan →</button>
 </div>
 
 <div class="discere-cta">
@@ -2259,7 +2258,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
   <div>
     <div style="font-size:14px;font-weight:700;color:var(--t1);margin-bottom:4px">AI Profesor</div>
     <div style="font-size:12.5px;color:var(--t2);line-height:1.55;margin-bottom:10px">Pitaj o gradivu — objašnjenje korak-po-korak prilagođeno tvom tempu.</div>
-    <button class="paywall-cta" onclick="openPaywall('ai')" style="padding:7px 16px;font-size:12px">Otključaj AI Profesora →</button>
+    <button class="paywall-cta" onclick="window.parent.postMessage({type:'maturiraj:navigateUrl',url:'/pro'},'*')" style="padding:7px 16px;font-size:12px">Otključaj AI Profesora →</button>
   </div>
 </div>
 <div style="font-size:12.5px;color:var(--t2);line-height:1.55;margin-bottom:10px">Pitaj o faktorizaciji, razlici kvadrata, binomnom teoremu — odgovor prilagođen tvom tempu.</div>
@@ -4175,59 +4174,13 @@ function matchReset() {
 
 /* ═══ PREMIUM GATES JS ═══ */
 window.__pwTier = 'pro';
-function openPaywall(feature) {
-  const sub = document.getElementById('pw-sub');
-  if (sub) {
-    const msgs = {
-      'ai': 'AI profesor objašnjava svaki korak, rješava tvoje zadatke i prilagođava se tvom ritmu.',
-      'test': 'Generiraj personalizirani test iz P09 s AI-om. 10 pitanja po tvojim slabostima, full feedback.',
-      'plan': 'AI kreira plan učenja baš za tebe — po slabostima iz vježbanja i rokovima.',
-      'default': 'Pristupi AI profesoru, generatorima testova i personaliziranom planu učenja.'
-    };
-    sub.textContent = msgs[feature] || msgs['default'];
-  }
-  const m = document.getElementById('paywall-modal');
-  if (m) m.classList.add('show');
-  try {
-    window._pwEvents = window._pwEvents || [];
-    window._pwEvents.push({type: 'open', feature: feature || 'default', ts: Date.now()});
-    try {
-      const ls = lsLoad();
-      ls.pwImpressions = (ls.pwImpressions || 0) + 1;
-      lsSave(ls);
-    } catch(e) {}
-  } catch(e) {}
-}
+
 function closePaywall() {
   const m = document.getElementById('paywall-modal');
   if (m) m.classList.remove('show');
 }
-function selectTier(t) {
-  window.__pwTier = t;
-  document.querySelectorAll('.paywall-tier').forEach(el => el.classList.remove('selected'));
-  document.querySelectorAll('.paywall-tier').forEach(el => {
-    if (el.textContent.toLowerCase().includes(t)) el.classList.add('pro');
-    else el.classList.remove('pro');
-  });
-  const n = document.getElementById('pw-tier-name');
-  if (n) n.textContent = t === 'pro' ? 'Pro' : 'Standard';
-}
-function goCheckout() {
-  // Track conversion intent
-  try {
-    window._pwEvents = window._pwEvents || [];
-    window._pwEvents.push({type: 'checkout_click', tier: window.__pwTier, ts: Date.now()});
-    try {
-      const ls = lsLoad();
-      ls.pwCheckoutClicks = (ls.pwCheckoutClicks || 0) + 1;
-      lsSave(ls);
-    } catch(e) {}
-  } catch(e) {}
-  closePaywall();
-  if (window.parent && window.parent !== window) {
-    window.parent.postMessage({type: 'maturiraj:navigateUrl', url: '/pro'}, '*');
-  }
-}
+
+
 // ESC key closes paywall
 document.addEventListener('keydown', (e) => {
   if (e.key === 'Escape') closePaywall();
@@ -4400,7 +4353,6 @@ function decodeSym(el, idx, symBtn) {
 
 /* === INJECTED FUNCTIONS === */
 
-function openDiscereModal(){const m=document.getElementById('discere-modal');if(m)m.classList.add('show');}
 
 function closeDiscereModal(){const m=document.getElementById('discere-modal');if(m)m.classList.remove('show');}
 
@@ -4415,51 +4367,9 @@ setTimeout(function(){ if(typeof drShow==="function")drShow(); if(typeof renderQ
 
 
 
-<div class="paywall-modal" id="paywall-modal" onclick="if(event.target===this)closePaywall()" role="dialog" aria-modal="true" aria-labelledby="pw-h">
-  <div class="paywall-card">
-    <button class="paywall-close" onclick="closePaywall()" aria-label="Zatvori">×</button>
-    <div class="paywall-h" id="pw-h">💎 Otključaj <span style="background:linear-gradient(135deg,#F59E0B,#F472B6);-webkit-background-clip:text;-webkit-text-fill-color:transparent">Pro</span></div>
-    <div class="paywall-sub" id="pw-sub">Pristupi AI profesoru, generatorima testova i personaliziranom planu učenja. Otkazivanje bilo kad.</div>
-    <div class="paywall-tiers">
-      <div class="paywall-tier" onclick="selectTier('standard')">
-        <div class="paywall-tier-lbl">Standard</div>
-        <div class="paywall-tier-name">Za samostalno učenje</div>
-        <div class="paywall-tier-price">${getPrice('starter').perMonth} €<span class="per"> /mj</span></div>
-        <div class="paywall-tier-feat">• Svi Discere simulatori<br>• Sva gradiva u skriptama<br>• AI profesor: 30 poruka/dan</div>
-      </div>
-      <div class="paywall-tier pro" onclick="selectTier('pro')">
-        <div class="paywall-tier-lbl">Pro</div>
-        <div class="paywall-tier-name">Za maksimalan uspjeh</div>
-        <div class="paywall-tier-price">${getPrice('pro').perMonth} €<span class="per"> /mj</span></div>
-        <div class="paywall-tier-feat">• Sve iz Standard<br>• AI: 200 poruka/dan<br>• Prijemni priprema<br>• AI plan učenja</div>
-      </div>
-    </div>
-    <button class="paywall-cta" onclick="goCheckout()">Nastavi s <span id="pw-tier-name">Pro</span> →</button>
-    <div class="paywall-note"><strong>7 dana besplatno</strong> · otkaži bilo kada · bez obveze</div>
-  </div>
-</div>
 
-<div class="paywall-modal" id="discere-modal" onclick="if(event.target===this)closeDiscereModal()" role="dialog" aria-modal="true">
-  <div class="paywall-card" style="border-top:3px solid #34D399;max-width:480px">
-    <button class="paywall-close" onclick="closeDiscereModal()">×</button>
-    <div style="display:flex;align-items:center;gap:12px;margin-bottom:16px">
-      <div style="width:44px;height:44px;background:linear-gradient(135deg,#34D399,#10B981);border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:22px">🎯</div>
-      <div>
-        <div style="font-size:20px;font-weight:800;color:var(--t1)">Discere Simulator</div>
-        <div style="font-family:var(--mono);font-size:11px;color:var(--t3)">Standard · ${PLANS.starter.priceLabel}</div>
-      </div>
-    </div>
-    <div style="color:var(--t2);font-size:13.5px;line-height:1.65;margin-bottom:16px">Odaberi dostupan ispit osnovne razine i provjeri svoje znanje.</div>
-    <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:18px">
-      <div style="background:rgba(52,211,153,0.07);border:1px solid rgba(52,211,153,0.2);border-radius:8px;padding:10px 12px;font-size:12px"><div style="color:var(--green);font-weight:700;margin-bottom:3px">✓ Pravi ispiti</div><div style="color:var(--t2)">70+ roka od 2010.</div></div>
-      <div style="background:rgba(52,211,153,0.07);border:1px solid rgba(52,211,153,0.2);border-radius:8px;padding:10px 12px;font-size:12px"><div style="color:var(--green);font-weight:700;margin-bottom:3px">✓ Auto feedback</div><div style="color:var(--t2)">Svaki korak objašnjen</div></div>
-      <div style="background:rgba(52,211,153,0.07);border:1px solid rgba(52,211,153,0.2);border-radius:8px;padding:10px 12px;font-size:12px"><div style="color:var(--green);font-weight:700;margin-bottom:3px">✓ Statistike</div><div style="color:var(--t2)">Napredak po temama</div></div>
-      <div style="background:rgba(52,211,153,0.07);border:1px solid rgba(52,211,153,0.2);border-radius:8px;padding:10px 12px;font-size:12px"><div style="color:var(--green);font-weight:700;margin-bottom:3px">✓ Timer + bodovi</div><div style="color:var(--t2)">Kao pravi ispit</div></div>
-    </div>
-    <button onclick="closeDiscereModal()" style="width:100%;padding:13px;background:linear-gradient(135deg,#34D399,#10B981);color:#000;font-weight:800;font-size:14px;border:none;border-radius:10px;cursor:pointer;font-family:var(--mono)">Otključaj Discere → ${PLANS.starter.priceLabel}</button>
-    <div style="text-align:center;margin-top:10px;font-family:var(--mono);font-size:10px;color:var(--t3)">Standard plan · otkaži bilo kad</div>
-  </div>
-</div>
+
+
 </body>`;
 
 export const P05_META = {

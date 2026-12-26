@@ -1,7 +1,6 @@
 'use client'
 import { useState, useEffect, useRef } from 'react'
 import { useRouter } from 'next/navigation'
-import { useAuth } from '@/lib/hooks/useAuth'
 import { ENG_NIZA_RAZINA } from '../../data/eng/niza'
 import { ENG_VISA_RAZINA } from '../../data/eng/visa'
 import { omoguciTipkovnicu } from '../../data/eng/tipkovnica'
@@ -129,10 +128,9 @@ export default function EngleskiViewer({ subject, onBack }) {
   const [selectedRazina, setSelectedRazina] = useState(null)
   const [selectedChapterId, setSelectedChapterId] = useState(null)
   const router = useRouter()
-  const { isPaid } = useAuth()
 
   const handleDiscere = () => {
-    router.push(isPaid ? '/discere' : '/pro')
+    router.push('/pro')
   }
 
   // Poglavlja šalju poruke: viša razina iz iframea, niža iz istog prozora.
@@ -145,7 +143,7 @@ export default function EngleskiViewer({ subject, onBack }) {
 
       switch (e.data.type) {
         case 'maturiraj:openDiscere':
-          router.push(isPaid ? '/discere' : '/pro')
+          router.push('/pro')
           break
         case 'maturiraj:navigateUrl': {
           const { url } = e.data
@@ -165,7 +163,7 @@ export default function EngleskiViewer({ subject, onBack }) {
     }
     window.addEventListener('message', handler)
     return () => window.removeEventListener('message', handler)
-  }, [isPaid, router])
+  }, [router])
 
   const razina = selectedRazina ? RAZINE_DATA[selectedRazina] : null
   const poglavlje = selectedChapterId && razina ? razina.chapters?.[selectedChapterId] : null

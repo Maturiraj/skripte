@@ -1,4 +1,3 @@
-import { getPrice } from '@/lib/billing/plans'
 // Maturiraj.hr — Engleski viša razina
 // Poglavlje 20: Završna priprema
 // Auto-generirano — ne editirati ručno
@@ -765,7 +764,7 @@ a{color:inherit;text-decoration:none}
       <div class="discere-hd"><div class="discere-hd-icon">🚀</div><div class="discere-hd-text">Vježbaj na Discere</div></div>
       <div class="discere-body">
         <div class="discere-desc">Završio/la si cijelu skriptu. Pravi test je <b>simulator ispita na Discere</b> — pravo rješavanje pod vremenskim pritiskom.</div>
-        <button class="discere-btn" onclick="openDiscere()">Otvori Discere →</button>
+        <button class="discere-btn" onclick="window.parent.postMessage({type:'maturiraj:navigateUrl',url:'/pro'},'*')">Otvori Discere →</button>
       </div>
     </div>
     
@@ -774,19 +773,19 @@ a{color:inherit;text-decoration:none}
   <div class="pg-ai-hd">
     <div class="pg-ai-ico">🤖</div>
     <div style="flex:1;min-width:0">
-      <div class="pg-ai-ttl">AI Profesor <span class="pg-ai-badge">PRO · 200 msg/dan</span></div>
+      <div class="pg-ai-ttl">AI Profesor <span class="pg-ai-badge">PRO · 150 poruka mjesečno</span></div>
       <div class="pg-ai-sub">Imaš pitanje o gramatici, pisanju eseja ili strategiji ispita? Pitaj me — odgovorim odmah, korak po korak.</div>
     </div>
   </div>
   <div class="pg-ai-chips">
-    <span class="pg-ai-chip" onclick="openPaywall('ai')">&#128172; Kako pisati esej na C1/C2 razini?</span>
-    <span class="pg-ai-chip" onclick="openPaywall('ai')">&#128172; Top 5 grešaka na engleskom ispitu</span>
-    <span class="pg-ai-chip" onclick="openPaywall('ai')">&#128172; Plan učenja za 3 tjedna do mature</span>
+    <span class="pg-ai-chip" onclick="window.parent.postMessage({type:'maturiraj:navigateUrl',url:'/pro'},'*')">&#128172; Kako pisati esej na C1/C2 razini?</span>
+    <span class="pg-ai-chip" onclick="window.parent.postMessage({type:'maturiraj:navigateUrl',url:'/pro'},'*')">&#128172; Top 5 grešaka na engleskom ispitu</span>
+    <span class="pg-ai-chip" onclick="window.parent.postMessage({type:'maturiraj:navigateUrl',url:'/pro'},'*')">&#128172; Plan učenja za 3 tjedna do mature</span>
   </div>
   <div class="pg-ai-bubble">
     Gramatika, esej struktura, linking words, strategija za reading i listening — <strong>AI profesor odgovara 24/7</strong><span class="pg-ai-typing"><span></span><span></span><span></span></span>
   </div>
-  <button class="pg-ai-cta" onclick="openPaywall('ai')">Otključaj AI profesora &#8594;</button>
+  <button class="pg-ai-cta" onclick="window.parent.postMessage({type:'maturiraj:navigateUrl',url:'/pro'},'*')">Otključaj AI profesora &#8594;</button>
 </div>
 
 <!-- ═══ PREMIUM GATE: DISCERE SIMULATOR ═══ -->
@@ -794,7 +793,7 @@ a{color:inherit;text-decoration:none}
   <div class="pg-disc-hd">
     <div class="pg-disc-ico">&#127919;</div>
     <div style="flex:1;min-width:0">
-      <div class="pg-disc-ttl">Discere Simulator <span class="pg-disc-badge">STANDARD</span></div>
+      <div class="pg-disc-ttl">Discere Simulator <span class="pg-disc-badge">BESPLATNO UZ RAČUN</span></div>
       <div class="pg-disc-sub">Pravi ispit uvjeti — tajmer, bodovi, feedback. Provjeri se na 40+ stvarnih ENJ ispita.</div>
     </div>
   </div>
@@ -814,9 +813,9 @@ a{color:inherit;text-decoration:none}
   <div class="pg-disc-stats">
     <div class="pg-disc-stat"><span class="pg-disc-stat-n">40+</span><span class="pg-disc-stat-l">ispita ENJ viša</span></div>
     <div class="pg-disc-stat"><span class="pg-disc-stat-n">100%</span><span class="pg-disc-stat-l">feedback</span></div>
-    <div class="pg-disc-stat"><span class="pg-disc-stat-n">${getPrice('starter').perMonth} €</span><span class="pg-disc-stat-l">/mjesec</span></div>
+    <div class="pg-disc-stat"><span class="pg-disc-stat-n">Besplatno</span><span class="pg-disc-stat-l">uz račun</span></div>
   </div>
-  <button class="pg-disc-cta" onclick="openDiscereModal()">Pokreni simulator &#8594;</button>
+  <button class="pg-disc-cta" onclick="window.parent.postMessage({type:'maturiraj:navigateUrl',url:'/pro'},'*')">Usporedi planove &#8594;</button>
 </div>
 
 <div class="nav-row">
@@ -926,51 +925,23 @@ setTimeout(()=>{
   if(done>0&&done===items.length)launchConfetti(40);
 },600);
 
-function openDiscere(){ openDiscereModal(); }
+
 
 
 /* ═══ PREMIUM GATES JS ═══ */
 window.__pwTier = 'pro';
-function openPaywall(feature) {
-  var sub = document.getElementById('pw-sub');
-  if (sub) {
-    var msgs = {
-      'ai': 'AI profesor pomaže s gramatikom, strukturom eseja i strategijom ispita — personalizirano za tebe.',
-      'default': 'Pristupi AI profesoru, Discere simulatoru i personaliziranom planu učenja.'
-    };
-    sub.textContent = msgs[feature] || msgs['default'];
-  }
-  var m = document.getElementById('paywall-modal');
-  if (m) m.classList.add('show');
-}
+
 function closePaywall() {
   var m = document.getElementById('paywall-modal');
   if (m) m.classList.remove('show');
 }
-function openDiscereModal() {
-  var m = document.getElementById('discere-modal');
-  if (m) m.classList.add('show');
-}
+
 function closeDiscereModal() {
   var m = document.getElementById('discere-modal');
   if (m) m.classList.remove('show');
 }
-function selectTier(t) {
-  window.__pwTier = t;
-  document.querySelectorAll('.paywall-tier').forEach(function(el) {
-    if (el.textContent.toLowerCase().indexOf(t) !== -1) el.classList.add('pro');
-    else el.classList.remove('pro');
-  });
-  var n = document.getElementById('pw-tier-name');
-  if (n) n.textContent = t === 'pro' ? 'Pro' : 'Standard';
-}
-function goCheckout() {
-  closePaywall();
-  closeDiscereModal();
-  if (window.parent && window.parent !== window) {
-    window.parent.postMessage({type: 'maturiraj:navigateUrl', url: '/pro'}, '*');
-  }
-}
+
+
 document.addEventListener('keydown', function(e) {
   if (e.key === 'Escape') { closePaywall(); closeDiscereModal(); }
 });
@@ -989,42 +960,8 @@ function backToList(){
 
 </script>
 
-<div class="paywall-modal" id="paywall-modal" onclick="if(event.target===this)closePaywall()" role="dialog" aria-modal="true" aria-labelledby="pw-h">
-  <div class="paywall-card">
-    <button class="paywall-close" onclick="closePaywall()" aria-label="Zatvori">&#215;</button>
-    <div class="paywall-h" id="pw-h">&#128142; Otključaj <span style="background:linear-gradient(135deg,#C9A227,#CF142B);-webkit-background-clip:text;-webkit-text-fill-color:transparent">Pro</span></div>
-    <div class="paywall-sub" id="pw-sub">Pristupi AI profesoru, Discere simulatoru i personaliziranom planu učenja. Otkazivanje bilo kad.</div>
-    <div class="paywall-tiers">
-      <div class="paywall-tier" onclick="selectTier('standard')">
-        <div class="paywall-tier-lbl">Standard</div>
-        <div class="paywall-tier-name">Za samostalno učenje</div>
-        <div class="paywall-tier-price">${getPrice('starter').perMonth} €<span class="per"> /mj</span></div>
-        <div class="paywall-tier-feat">&#8226; Svi Discere simulatori<br>&#8226; Sva gradiva u skriptama<br>&#8226; AI profesor: 30 poruka/dan</div>
-      </div>
-      <div class="paywall-tier pro" onclick="selectTier('pro')">
-        <div class="paywall-tier-lbl">Pro</div>
-        <div class="paywall-tier-name">Za maksimalan uspjeh</div>
-        <div class="paywall-tier-price">${getPrice('pro').perMonth} €<span class="per"> /mj</span></div>
-        <div class="paywall-tier-feat">&#8226; Sve iz Standard<br>&#8226; AI: 200 poruka/dan<br>&#8226; Prijemni priprema<br>&#8226; AI plan učenja</div>
-      </div>
-    </div>
-    <button class="paywall-cta" onclick="goCheckout()">Nastavi s <span id="pw-tier-name">Pro</span> &#8594;</button>
-    <div class="paywall-note"><strong>7 dana besplatno</strong> &#183; otkaži bilo kada &#183; bez obveze</div>
-  </div>
-</div>
-<div class="paywall-modal" id="discere-modal" onclick="if(event.target===this)closeDiscereModal()" role="dialog" aria-modal="true">
-  <div class="paywall-card">
-    <button class="paywall-close" onclick="closeDiscereModal()">&#215;</button>
-    <div class="paywall-h">&#127919; Discere &#8212; <span style="background:linear-gradient(135deg,#4CAF7D,#34D399);-webkit-background-clip:text;-webkit-text-fill-color:transparent">Simulator</span></div>
-    <div class="paywall-sub">Simuliraj pravi ENJ viša ispit. Dostupno uz Standard plan.</div>
-    <div class="paywall-tiers">
-      <div class="paywall-tier pro"><div class="paywall-tier-lbl">Standard</div><div class="paywall-tier-price">${getPrice('starter').perMonth} €<span class="per"> /mj</span></div></div>
-      <div class="paywall-tier"><div class="paywall-tier-lbl">Pro</div><div class="paywall-tier-price">${getPrice('pro').perMonth} €<span class="per"> /mj</span></div></div>
-    </div>
-    <button class="paywall-cta" style="background:linear-gradient(135deg,#4CAF7D,#34D399)" onclick="goCheckout()">Otključaj Discere &#8594;</button>
-    <div class="paywall-note"><strong>7 dana besplatno</strong> &#183; otkaži bilo kada</div>
-  </div>
-</div>
+
+
 </body>
 </html>
 `;

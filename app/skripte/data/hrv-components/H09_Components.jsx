@@ -1,6 +1,6 @@
 /* ============================================================
    H09 — Egzistencijalizam · Albert Camus · Stranac
-   ⚠️  OBVEZATNO ISPITNO DJELO 2026
+   ⚠️  OBVEZATNO ISPITNO DJELO 2027
 
    H09 već ima: 3 SVG-a, 7 accordion scena, simbolika text,
    5 interpretacija, citatnik, pojmovnik, matching game.
@@ -169,7 +169,7 @@ export function AuthorCardCamus({context='l0'}) {
               <span className="pill p-br" style={{fontSize:10}}>apsurd</span>
               <span className="pill p-r" style={{fontSize:10}}>pied-noir</span>
               <span className="pill p-go" style={{fontSize:10}}>Nobel 1957.</span>
-              {context==='l1'&&<div className="ac9-star">⭐ OBVEZATNO DJELO 2026</div>}
+              {context==='l1'&&<div className="ac9-star">⭐ OBVEZATNO DJELO 2027</div>}
             </div>
           </div>
         </div>
@@ -182,7 +182,7 @@ export function AuthorCardCamus({context='l0'}) {
               <div className="ac9-badge">☀️</div>
               <div>
                 <div className="ac9-work-title">Stranac (L'Étranger)</div>
-                <div className="ac9-work-meta">1942. · ROMAN · 2 DIJELA · OBVEZATNO 2026</div>
+                <div className="ac9-work-meta">1942. · ROMAN · 2 DIJELA · OBVEZATNO 2027</div>
                 <div className="ac9-work-desc">Meursault ne plače na sahrani majke, ubije Arapina „zbog sunca". <strong>Najčitanija francuska knjiga 20. st.</strong></div>
               </div>
             </div>

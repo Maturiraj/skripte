@@ -166,7 +166,7 @@ export function AuthorCardShakespeare({ context = 'l0' }) {
               <span className="pill p-br" style={{fontSize:10}}>blank verse</span>
               <span className="pill p-go" style={{fontSize:10}}>elizabetanska era</span>
               <span className="pill p-r" style={{fontSize:10}}>tragičar</span>
-              {context==='l1'&&<div className="ac3-star">⭐ OBVEZATNO DJELO 2026</div>}
+              {context==='l1'&&<div className="ac3-star">⭐ OBVEZATNO DJELO 2027</div>}
             </div>
           </div>
         </div>
@@ -180,7 +180,7 @@ export function AuthorCardShakespeare({ context = 'l0' }) {
               <div>
                 <div className="ac3-work-title">Hamlet</div>
                 <div className="ac3-work-meta">~1600./1601. · TRAGEDIJA · 5 ČINOVA · ~4000 STIHOVA</div>
-                <div className="ac3-work-desc">Osveta, oklijevanje, egzistencijalna dilema. <strong>Obvezatno čitanje 2026.</strong> Najdulja Shakespeareova drama.</div>
+                <div className="ac3-work-desc">Osveta, oklijevanje, egzistencijalna dilema. <strong>Obvezatno čitanje 2027.</strong> Najdulja Shakespeareova drama.</div>
               </div>
             </div>
             <div className="ac3-work">
@@ -240,7 +240,7 @@ export function TimelineShakespeare() {
 const CETIRI_TRAGEDIJE = [
   {br:'I', naslov:'Hamlet', tag:'~1601.', podnaslov:'oklijevanje · osveta · egzistencija',
    citat:'\u201eByti ili ne biti \u2014 to je pitanje.\u201c (III/1)',
-   esej:'Obvezatno djelo 2026. Junak koji ne može djelovati zbog prekomjernog razmišljanja. Hamartia = oklijevanje. Jedina tragedija gdje je pitanje "zašto junak ne djeluje" važnije od pitanja "što se događa". Tema: osveta, egzistencijalna dilema, korumpirani svijet.',
+   esej:'Obvezatno djelo 2027. Junak koji ne može djelovati zbog prekomjernog razmišljanja. Hamartia = oklijevanje. Jedina tragedija gdje je pitanje "zašto junak ne djeluje" važnije od pitanja "što se događa". Tema: osveta, egzistencijalna dilema, korumpirani svijet.',
    razlika:'Hamlet je intelektualna tragedija — sve je u glavi junaka. Ostale tri tragedije imaju junake koji DJELUJU (pa griješe).'},
   {br:'II', naslov:'Othello', tag:'~1603.', podnaslov:'ljubomora · manipulacija · rasizam',
    citat:'"Green-eyed monster" — Shakespeareova metafora za ljubomoru. (III/3)',
@@ -261,7 +261,7 @@ export function AccordionCetiriTragedije() {
     <>
       <style>{CSS_SC3}</style>
       <SH3 label="05 · Četiri velike tragedije — usporedba"/>
-      <p className="prose" style={{marginBottom:12}}>Hamlet je najvažniji za 2026. — ali ova četiri zajedno čine Shakespeareov vrhunac. Klikni za razliku i esejske napomene.</p>
+      <p className="prose" style={{marginBottom:12}}>Hamlet je najvažniji za 2027. — ali ova četiri zajedno čine Shakespeareov vrhunac. Klikni za razliku i esejske napomene.</p>
       <div className="sc3s">
         {CETIRI_TRAGEDIJE.map(t=>(
           <details className="sc3" key={t.br}>

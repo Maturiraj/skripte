@@ -74,7 +74,7 @@ export default function EsejAlat({ onTabSwitch }) {
   return (
     <div>
       <div className="tags">
-        <span className="pill p-go">★ Novela od Stanca 2026</span>
+        <span className="pill p-go">★ Novela od Stanca 2027</span>
         <span className="pill p-br">6 teza</span>
         <span className="pill p-r">model uvoda</span>
         <span className="pill p-t">440+ riječi · brojač</span>
@@ -157,7 +157,7 @@ export default function EsejAlat({ onTabSwitch }) {
       <div className="box-int">
         <div className="box-int-lbl">📖 Kad esejsko pitanje dođe iz Judite</div>
         <div className="box-int-txt">
-          Judita nije obvezatno djelo za esej 2026. (<em>esej se piše o: Calderón, Goethe, Krleža, Marinković, Novak, Petrarca</em>), ali može se pojaviti u <strong>pitanjima čitanja ili teorije književnosti</strong>. Ove teze korisne su i za usporedni argument u eseju kad pišeš o Držiću ili Zoraniću.
+          Judita nije među djelima za esej 2027. (<em>esej se piše o: Camus, Dostojevski, Držić, Matoš, Shakespeare, Šimić</em>), ali može se pojaviti u <strong>pitanjima čitanja ili teorije književnosti</strong>. Ove teze korisne su i za usporedni argument u eseju kad pišeš o Držiću ili Zoraniću.
         </div>
       </div>
 
@@ -470,7 +470,7 @@ export default function EsejAlat({ onTabSwitch }) {
       <div className="box-int">
         <div className="box-int-lbl">📋 H11 kao kontekst za eseje o drugim djelima</div>
         <div className="box-int-txt">
-          Esej za maturu 2026. nije o Noveli od Stanca niti o Juditi direktno — ali hrv. renesansa može biti <strong>kontekstualni argument</strong> kad pišeš o djelima s popisa. Evo kako:
+          Novela od Stanca je među šest djela za esej 2027., pa o njoj možeš pisati izravno. Judita nije na tom popisu. Ostala djela hrv. renesanse mogu biti <strong>kontekstualni argument</strong>. Evo kako:
         </div>
       </div>
 
@@ -543,7 +543,7 @@ export default function EsejAlat({ onTabSwitch }) {
           </summary>
           <div className="scene-body">
             <div className="scene-quote">Dobiješ ulomak iz Novele od Stanca (ili Judite, ili Planina) i 5 pitanja višestrukoga izbora. Pitat će: tko govori, kojeg je prizora, što znači određena rečenica, koje stilsko sredstvo je upotrijebljeno, što lik osjeća.</div>
-            <div className="scene-why"><b>Taktika:</b> (1) Identificiraj tko govori i u kom kontekstu. (2) Provjeri stilska sredstva: anafora, metafora, ironija, dvanaesterac. (3) Poveži ulomak s cjelinom — kojeg je prizora, koja opreka je aktivna. (4) Nikad ne gubiš bod na višestrukome izboru ako pažljivo čitaš. <b>H11 = Novela od Stanca je obvezatno čitanje 2026.</b></div>
+            <div className="scene-why"><b>Taktika:</b> (1) Identificiraj tko govori i u kom kontekstu. (2) Provjeri stilska sredstva: anafora, metafora, ironija, dvanaesterac. (3) Poveži ulomak s cjelinom — kojeg je prizora, koja opreka je aktivna. (4) Nikad ne gubiš bod na višestrukome izboru ako pažljivo čitaš. <b>H11 = Novela od Stanca je obvezatno čitanje 2027.</b></div>
           </div>
         </details>
 

@@ -62,7 +62,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
       <input type="email" id="fb-email" class="modal-input" placeholder="tvoj@email.hr" autocomplete="email">
 
       <button type="submit" class="modal-submit" id="fb-submit" style="width:100%;margin-top:14px">Pošalji ›</button>
-      <div class="modal-small" style="margin-top:10px">Tvoj e-mail čuvamo samo za odgovor. Ne šaljemo ništa drugo.</div>
+      <div class="modal-small" style="margin-top:10px">Poruka se šalje iz tvojeg programa za e-poštu na maturirajgreske@gmail.com.</div>
     </form>
   </div>
 </div>
@@ -142,32 +142,32 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
   <a class="sb-item" data-code="h27" href="/skripte/hrv/h27"><span class="sb-dot"></span>H27 · Školski esej</a>
   <a class="sb-item" data-code="h28" href="/skripte/hrv/h28"><span class="sb-dot"></span>H28 · Sažetak</a>
 
-  <!-- == DODATNO — obvezatna djela (deep-dive za esej 2026 + čitanje) == -->
+  <!-- == DODATNO — obvezatna djela (deep-dive za esej 2027 + čitanje) == -->
   <div class="sb-era sb-era-d">// Dodatno · obvezatna djela</div>
   <div class="sb-d-meta">Deep-dive za esej (30 bod) + čitanje (20 bod)</div>
 
   <a class="sb-item sb-d" data-code="d01" href="/skripte/hrv"><span class="sb-dot"></span>D01 · Sofoklo · Antigona</a>
-  <a class="sb-item sb-d" data-code="d02" data-star="2026" href="/skripte/hrv"><span class="sb-dot"></span>D02 · Petrarca · izbor</a>
-  <a class="sb-item sb-d" data-code="d03" href="/skripte/hrv"><span class="sb-dot"></span>D03 · Shakespeare · Hamlet</a>
-  <a class="sb-item sb-d" data-code="d04" data-star="2026" href="/skripte/hrv"><span class="sb-dot"></span>D04 · Calderón · Život je san</a>
+  <a class="sb-item sb-d" data-code="d02" href="/skripte/hrv"><span class="sb-dot"></span>D02 · Petrarca · izbor</a>
+  <a class="sb-item sb-d" data-code="d03" data-star="2027" href="/skripte/hrv"><span class="sb-dot"></span>D03 · Shakespeare · Hamlet</a>
+  <a class="sb-item sb-d" data-code="d04" href="/skripte/hrv"><span class="sb-dot"></span>D04 · Calderón · Život je san</a>
   <a class="sb-item sb-d" data-code="d05" href="/skripte/hrv"><span class="sb-dot"></span>D05 · Moliere · Škrtac</a>
-  <a class="sb-item sb-d" data-code="d06" data-star="2026" href="/skripte/hrv"><span class="sb-dot"></span>D06 · Goethe · Werther</a>
-  <a class="sb-item sb-d" data-code="d07" href="/skripte/hrv"><span class="sb-dot"></span>D07 · Dostojevski · Zločin i kazna</a>
+  <a class="sb-item sb-d" data-code="d06" href="/skripte/hrv"><span class="sb-dot"></span>D06 · Goethe · Werther</a>
+  <a class="sb-item sb-d" data-code="d07" data-star="2027" href="/skripte/hrv"><span class="sb-dot"></span>D07 · Dostojevski · Zločin i kazna</a>
   <a class="sb-item sb-d" data-code="d08" href="/skripte/hrv"><span class="sb-dot"></span>D08 · Kafka · Preobražaj</a>
-  <a class="sb-item sb-d" data-code="d09" href="/skripte/hrv"><span class="sb-dot"></span>D09 · Camus · Stranac</a>
+  <a class="sb-item sb-d" data-code="d09" data-star="2027" href="/skripte/hrv"><span class="sb-dot"></span>D09 · Camus · Stranac</a>
   <a class="sb-item sb-d" data-code="d10" href="/skripte/hrv"><span class="sb-dot"></span>D10 · Baudelaire · Cvjetovi zla</a>
-  <a class="sb-item sb-d" data-code="d11" href="/skripte/hrv"><span class="sb-dot"></span>D11 · Držić · Novela od Stanca</a>
+  <a class="sb-item sb-d" data-code="d11" data-star="2027" href="/skripte/hrv"><span class="sb-dot"></span>D11 · Držić · Novela od Stanca</a>
   <a class="sb-item sb-d" data-code="d12" href="/skripte/hrv"><span class="sb-dot"></span>D12 · Marulić · Judita</a>
   <a class="sb-item sb-d" data-code="d13" href="/skripte/hrv"><span class="sb-dot"></span>D13 · Gundulić · Dubravka</a>
   <a class="sb-item sb-d" data-code="d14" href="/skripte/hrv"><span class="sb-dot"></span>D14 · Mažuranić · Smail-aga</a>
   <a class="sb-item sb-d" data-code="d15" href="/skripte/hrv"><span class="sb-dot"></span>D15 · Šenoa · Prijan Lovro</a>
-  <a class="sb-item sb-d" data-code="d16" data-star="2026" href="/skripte/hrv"><span class="sb-dot"></span>D16 · Novak · Posljednji Stipančići</a>
+  <a class="sb-item sb-d" data-code="d16" href="/skripte/hrv"><span class="sb-dot"></span>D16 · Novak · Posljednji Stipančići</a>
   <a class="sb-item sb-d" data-code="d17" href="/skripte/hrv"><span class="sb-dot"></span>D17 · Kranjčević · poezija</a>
-  <a class="sb-item sb-d" data-code="d18" href="/skripte/hrv"><span class="sb-dot"></span>D18 · Matoš · izbor</a>
+  <a class="sb-item sb-d" data-code="d18" data-star="2027" href="/skripte/hrv"><span class="sb-dot"></span>D18 · Matoš · izbor</a>
   <a class="sb-item sb-d" data-code="d19" href="/skripte/hrv"><span class="sb-dot"></span>D19 · Nazor · poezija</a>
-  <a class="sb-item sb-d" data-code="d20" href="/skripte/hrv"><span class="sb-dot"></span>D20 · Šimić · poezija</a>
-  <a class="sb-item sb-d" data-code="d21" data-star="2026" href="/skripte/hrv"><span class="sb-dot"></span>D21 · Krleža · Glembajevi</a>
-  <a class="sb-item sb-d" data-code="d22" data-star="2026" href="/skripte/hrv"><span class="sb-dot"></span>D22 · Marinković · Kiklop</a>
+  <a class="sb-item sb-d" data-code="d20" data-star="2027" href="/skripte/hrv"><span class="sb-dot"></span>D20 · Šimić · poezija</a>
+  <a class="sb-item sb-d" data-code="d21" href="/skripte/hrv"><span class="sb-dot"></span>D21 · Krleža · Glembajevi</a>
+  <a class="sb-item sb-d" data-code="d22" href="/skripte/hrv"><span class="sb-dot"></span>D22 · Marinković · Kiklop</a>
 
   <div class="sb-footer" id="sb-footer">
     <span id="sb-footer-pos">04 / 28</span> · <span id="sb-footer-title">barok i klasicizam</span>
@@ -200,7 +200,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
     <div class="hero-orb-a"></div><div class="hero-orb-b"></div>
     <div class="hero-chapter">H04 &nbsp;·&nbsp; Svjetska književnost &nbsp;·&nbsp; Barok i klasicizam</div>
     <div class="hero-title">Barok<br><span>i klasicizam</span></div>
-    <div class="hero-sub">Od <strong>Calderónova <em>Života je san</em></strong>, preko Moliereovog <em>Škrtca</em>, do Racineove klasicističke tragedije. Epoha u kojoj se europsko kazalište raspinje između <em>baroknog vanitas</em> (život kao san) i <em>klasicističke discipline</em> (3 jedinstva). <b>Život je san (1635.) je ispitno djelo za esej 2026.</b></div>
+    <div class="hero-sub">Od <strong>Calderónova <em>Života je san</em></strong>, preko Moliereovog <em>Škrtca</em>, do Racineove klasicističke tragedije. Epoha u kojoj se europsko kazalište raspinje između <em>baroknog vanitas</em> (život kao san) i <em>klasicističke discipline</em> (3 jedinstva). <b>Život je san (1635.) je obvezatno djelo za čitanje 2027.</b></div>
     <div class="hero-meta">
       <span class="hchip br">⏱️ 60 min</span>
       <span class="hchip go">🎯 Fokus: Život je san (Calderón)</span>
@@ -258,7 +258,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
     <div class="box-int">
       <div class="box-int-lbl">💡 Barok i klasicizam — san i disciplina</div>
       <div class="box-int-txt">
-        17. stoljeće donosi <em>dvije paralelne estetike</em>: <strong>barok</strong> (raskošno, patetično, filozofsko, opterećeno prolaznošću — Calderón, Góngora, Milton) i <strong>klasicizam</strong> (disciplinirano, razumsko, svjetovno — Moliere, Racine, Corneille). Dvije su strane iste medalje — traženja reda nakon renesansne slobode. <strong>Calderónov <em>Život je san</em> (1635.) je obavezno ispitno djelo za esej 2026</strong> — vrhunac španjolskog baroka i filozofska drama o sudbini, snu i slobodnoj volji.
+        17. stoljeće donosi <em>dvije paralelne estetike</em>: <strong>barok</strong> (raskošno, patetično, filozofsko, opterećeno prolaznošću — Calderón, Góngora, Milton) i <strong>klasicizam</strong> (disciplinirano, razumsko, svjetovno — Moliere, Racine, Corneille). Dvije su strane iste medalje — traženja reda nakon renesansne slobode. <strong>Calderónov <em>Život je san</em> (1635.) je obvezatno djelo za čitanje 2027</strong> — vrhunac španjolskog baroka i filozofska drama o sudbini, snu i slobodnoj volji.
       </div>
     </div>
 
@@ -266,7 +266,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
       <div class="bw-ico">⚠️</div>
       <div class="bw-body">
         <div class="bw-title">Gdje to ulazi na maturi</div>
-        <div class="bw-txt"><strong>Calderónov <em>Život je san</em></strong> je <b>ispitno djelo za esej 2026.</b> (30 bodova, 27%). Može doći i kao ulomak u čitanju književnog teksta. U <b>teoriji književnosti</b> (12 bodova) pitaju se: vanitas, barok vs klasicizam, 3 jedinstva, komedija karaktera, aleksandrinac, memento mori, Siglo de Oro. Moliereov <em>Škrtac</em>, Racineova <em>Fedra</em> i Corneilleov <em>Cid</em> dolaze u teorijskim pitanjima.</div>
+        <div class="bw-txt"><strong>Calderónov <em>Život je san</em></strong> je <b>obvezatno djelo za čitanje 2027.</b>, ali nije među šest djela za esej. Može doći kao ulomak u čitanju književnog teksta. U <b>teoriji književnosti</b> (12 bodova) pitaju se: vanitas, barok vs klasicizam, 3 jedinstva, komedija karaktera, aleksandrinac, memento mori, Siglo de Oro. Moliereov <em>Škrtac</em>, Racineova <em>Fedra</em> i Corneilleov <em>Cid</em> dolaze u teorijskim pitanjima.</div>
       </div>
     </div>
 
@@ -274,7 +274,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
     <div class="soft-hint">
       <div class="soft-hint-ico">💡</div>
       <div class="soft-hint-body">
-        Tema <b>Život je san</b> i pojam <b>vanitas</b> pojavljuju se na gotovo svakoj maturi iz hrvatskog — Život je san je jedno od 6 obveznih esejskih djela 2026.
+        Tema <b>Život je san</b> i pojam <b>vanitas</b> pojavljuju se na gotovo svakoj maturi iz hrvatskog — Život je san je obvezatno djelo za čitanje 2027.
       </div>
       <a href="/discere?q=zivot_je_san&ctx=h04_soft_hint" class="soft-hint-link" onclick="track('upsell_click',{ctx:'soft_hint_zivot_je_san',target:'discere'},'conversion')">Pogledaj u Discere ›</a>
     </div>
@@ -323,13 +323,13 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
     <!-- BODOVI NA MATURI -->
     <div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">02 · Bodovi na maturi iz Hrvatskog</div><div class="sec-line"></div></div>
 
-    <div class="prose">Ukupno <strong>110 bodova</strong>. <b>Calderónov Život je san</b> je ispitno djelo za <em>školski esej (30 bodova, 27%)</em> i može doći kao ulomak u čitanju književnog teksta. Barokni i klasicistički pojmovi pojavljuju se u teoriji književnosti.</div>
+    <div class="prose">Ukupno <strong>110 bodova</strong>. <b>Calderónov Život je san</b> može doći kao ulomak u čitanju književnog teksta, ali 2027. nije među djelima za <em>školski esej</em>. Barokni i klasicistički pojmovi pojavljuju se u teoriji književnosti.</div>
 
     <div class="tbl">
       <table>
         <thead><tr><th>Cjelina</th><th>Bodovi</th><th>%</th><th>Gdje ulazi ovo poglavlje</th></tr></thead>
         <tbody>
-          <tr><td><b>Školski esej</b></td><td>30</td><td>27%</td><td><strong>Život je san (Calderón) — ispitno djelo 2026</strong></td></tr>
+          <tr><td><b>Školski esej</b></td><td>30</td><td>27%</td><td><strong>Za 2027.: Stranac, Zločin i kazna, Novela od Stanca, Matoševe novele (Camao, Cvijet sa raskršća, Kip domovine leta 188*), Hamlet i Šimićeva poezija</strong></td></tr>
           <tr><td><b>Čitanje knjiž. teksta</b></td><td>20</td><td>18%</td><td>Ulomci iz Calderóna, Molierea, Racineove Fedre, Miltona</td></tr>
           <tr><td>Sažetak</td><td>18</td><td>16%</td><td>—</td></tr>
           <tr><td>Ustroj hrv. jezika</td><td>15</td><td>14%</td><td>—</td></tr>
@@ -386,7 +386,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
     <div class="box-20">
       <div class="b20-lbl">📌 Calderónova najvažnija djela — sažetak</div>
       <ol class="b20-list b20-numbered">
-        <li class="b20-item"><span class="b20-num">1</span><div class="b20-txt"><b>ŽIVOT JE SAN</b> (<em>La vida es sueno</em>, 1635.). Filozofska drama o sudbini, snu i slobodnoj volji. Poljski kraljević Sigismund kroz 3 čina prolazi put od zvijeri preko tiranina do mudrog vladara. <b>Ispitno djelo za esej 2026.</b> Detaljno obrađeno u Tabu 1.</div></li>
+        <li class="b20-item"><span class="b20-num">1</span><div class="b20-txt"><b>ŽIVOT JE SAN</b> (<em>La vida es sueno</em>, 1635.). Filozofska drama o sudbini, snu i slobodnoj volji. Poljski kraljević Sigismund kroz 3 čina prolazi put od zvijeri preko tiranina do mudrog vladara. <b>Obvezatno djelo za čitanje 2027.</b> Detaljno obrađeno u Tabu 1.</div></li>
         <li class="b20-item"><span class="b20-num">2</span><div class="b20-txt"><b>ZALAMEJSKI SUDAC</b> (<em>El alcalde de Zalamea</em>, ~1640.). Drama časti i demokracije. Seljak Pedro Crespo postaje sudac vlastitog sela i <em>osuđuje plemića na smrt</em> zbog silovanja kćeri. Jedna od rijetkih španjolskih drama u kojoj seljak ima moralnu prednost nad plemstvom.</div></li>
         <li class="b20-item"><span class="b20-num">3</span><div class="b20-txt"><b>LIJEČNIK SVOJE ČASTI</b> (<em>El médico de su honra</em>, 1635.). Mračna drama časti. Plemić Gutierre ubija svoju ženu Mencíju zbog sumnje u izdaju — iako je nevina. <em>Calderónova kritika ekstremnog kodeksa časti</em>, koji zahtijeva smrt radi sumnje.</div></li>
         <li class="b20-item"><span class="b20-num">4</span><div class="b20-txt"><b>STALNI PRINC</b> (<em>El príncipe constante</em>, 1629.). Religiozno-povijesna drama. Portugalski princ Fernando biva zarobljen u Maroku i mučenički umire za vjeru. Obrada teme mučeništva — <em>duhovna pobjeda kroz tjelesni gubitak</em>.</div></li>
@@ -473,10 +473,10 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
         <div class="auth-ttl">Usklađeno s NCVVO ispitnim katalogom</div>
         <div class="auth-txt">Sadržaj ove skripte prati službeni <strong>Ispitni katalog za državnu maturu — Hrvatski jezik</strong> koji izdaje Nacionalni centar za vanjsko vrednovanje obrazovanja.</div>
         <div class="auth-links">
-          <a href="https://www.ncvvo.hr/ispitni-katalozi-za-drzavnu-maturu-2025-2026/" target="_blank" rel="noopener noreferrer" class="auth-link" onclick="track('ext_link_click',{target:'ncvvo_katalozi'},'engagement')">
-            Svi katalozi 2025/2026 ›
+          <a href="https://www.ncvvo.hr/ispitni-katalozi-za-drzavnu-maturu-2026-2027/" target="_blank" rel="noopener noreferrer" class="auth-link" onclick="track('ext_link_click',{target:'ncvvo_katalozi'},'engagement')">
+            Svi katalozi 2026/2027 ›
           </a>
-          <a href="https://www.ncvvo.hr/wp-content/uploads/2025/09/HRV-2026.pdf" target="_blank" rel="noopener noreferrer" class="auth-link" onclick="track('ext_link_click',{target:'ncvvo_hrv_pdf'},'engagement')">
+          <a href="https://www.ncvvo.hr/wp-content/uploads/2026/09/HRV-2027.pdf" target="_blank" rel="noopener noreferrer" class="auth-link" onclick="track('ext_link_click',{target:'ncvvo_hrv_pdf'},'engagement')">
             Hrvatski jezik · PDF ›
           </a>
         </div>
@@ -504,7 +504,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
             <tr><td><b>1606.–1684.</b></td><td>Pierre Corneille</td></tr>
             <tr><td><b>1622.–1673.</b></td><td>Moliere · Jean-Baptiste Poquelin</td></tr>
             <tr><td><b>1639.–1699.</b></td><td>Jean Racine</td></tr>
-            <tr><td><b>1635.</b></td><td><strong>Calderón · Život je san</strong> (esej 2026)</td></tr>
+            <tr><td><b>1635.</b></td><td><strong>Calderón · Život je san</strong> (čitanje 2027.)</td></tr>
             <tr><td><b>1636.</b></td><td>Corneille · <em>Cid</em></td></tr>
             <tr><td><b>1664.</b></td><td>Moliere · <em>Tartuffe</em></td></tr>
             <tr><td><b>1667.</b></td><td>Milton · <em>Izgubljeni raj</em></td></tr>
@@ -539,7 +539,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
           <div class="cheat-grid-inner">
             <div>
               <div class="cheat-mini-ttl">Autor · godina · vrsta</div>
-              <div class="cheat-mini-txt"><b>Calderón, 1635.</b> Filozofska drama u <b>3 čina</b>, u stihu (<em>osmerac</em>). <b>Ispitno djelo 2026.</b> Siglo de Oro.</div>
+              <div class="cheat-mini-txt"><b>Calderón, 1635.</b> Filozofska drama u <b>3 čina</b>, u stihu (<em>osmerac</em>). <b>Obvezatno djelo za čitanje 2027.</b> Siglo de Oro.</div>
             </div>
             <div>
               <div class="cheat-mini-ttl">Mjesto · vrijeme radnje</div>
@@ -569,7 +569,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
           <div class="cheat-grid-inner">
             <div>
               <div class="cheat-mini-ttl">Calderón — 5 djela</div>
-              <div class="cheat-mini-txt">Život je san (1635., esej 2026), Zalamejski sudac, Liječnik svoje časti, Stalni princ, <em>Veliki svjetski teatar</em> (auto sacramental).</div>
+              <div class="cheat-mini-txt">Život je san (1635., obvezatno 2027.), Zalamejski sudac, Liječnik svoje časti, Stalni princ, <em>Veliki svjetski teatar</em> (auto sacramental).</div>
             </div>
             <div>
               <div class="cheat-mini-ttl">Moliere — komedija karaktera</div>
@@ -644,7 +644,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
     <div class="box-int">
       <div class="box-int-lbl">💡 Zašto Život je san zaslužuje poseban tab</div>
       <div class="box-int-txt">
-        <strong>Život je san</strong> (španj. <em>La vida es sueno</em>, 1635.) je <strong>obavezno ispitno djelo za esej na maturi 2026.</strong> Najveće djelo Pedra Calderóna de la Barce i vrhunac španjolskog baroknog kazališta (Zlatno doba, <em>Siglo de Oro</em>). Filozofska drama u 3 čina postavlja najdublja pitanja baroka — <b>što je java, a što san; je li sudbina predodređena ili je čovjek slobodan; kakvu ulogu ima odgoj u oblikovanju čovjeka</b>. Kroz sudbinu poljskog kraljevića Sigismunda, Calderón dramatizira baroknu ideju vanitasa i protupostavlja je renesansnom slavljenju čovjeka.
+        <strong>Život je san</strong> (španj. <em>La vida es sueno</em>, 1635.) je <strong>obvezatno djelo za čitanje 2027.</strong> Najveće djelo Pedra Calderóna de la Barce i vrhunac španjolskog baroknog kazališta (Zlatno doba, <em>Siglo de Oro</em>). Filozofska drama u 3 čina postavlja najdublja pitanja baroka — <b>što je java, a što san; je li sudbina predodređena ili je čovjek slobodan; kakvu ulogu ima odgoj u oblikovanju čovjeka</b>. Kroz sudbinu poljskog kraljevića Sigismunda, Calderón dramatizira baroknu ideju vanitasa i protupostavlja je renesansnom slavljenju čovjeka.
       </div>
     </div>
 
@@ -816,7 +816,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
     <div class="box-key">
       <div class="box-key-lbl">💡 Calderónov opus — 5 najvažnijih djela</div>
       <div class="box-key-txt">
-        <strong>1. Život je san</strong> (<em>La vida es sueno</em>, 1635.) — filozofska drama, vrhunac. <b>Ispitno djelo 2026.</b><br>
+        <strong>1. Život je san</strong> (<em>La vida es sueno</em>, 1635.) — filozofska drama, vrhunac. <b>Obvezatno djelo za čitanje 2027.</b><br>
         <strong>2. Zalamejski sudac</strong> (<em>El alcalde de Zalamea</em>, ~1640.) — drama časti, demokratska poruka. Seljak-sudac osudi plemića na smrt zbog silovanja.<br>
         <strong>3. Liječnik svoje časti</strong> (<em>El médico de su honra</em>, 1635.) — drama časti. Plemić ubija ženu zbog sumnje u izdaju (iako je nevina). Sumorna kritika kodeksa časti.<br>
         <strong>4. Stalni princ</strong> (<em>El príncipe constante</em>, 1629.) — religijska drama. Portugalski princ mučenik.<br>
@@ -882,7 +882,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
     <div class="box-int">
       <div class="box-int-lbl">💡 Kako se piše esej o Životu je san</div>
       <div class="box-int-txt">
-        <strong>Život je san je ispitno djelo za esej 2026 (30 bodova, 27%).</strong> Ovdje imaš <em>5 provjerenih teza</em> koje pokrivaju gotovo sve tipove zadataka, <em>model uvoda</em> koji možeš adaptirati, i <em>5 tipičnih grešaka</em> koje gube bodove. Esej mora imati <strong>minimum 440 riječi</strong>, trodijelnu strukturu (uvod-razrada-zaključak) i jasno razrađenu središnju tvrdnju.
+        <strong>Život je san nije među šest djela za esej 2027.</strong> Teze koristi za razumijevanje djela i vježbu pisanja. Ovdje imaš <em>5 provjerenih teza</em> koje pokrivaju gotovo sve tipove zadataka, <em>model uvoda</em> koji možeš adaptirati, i <em>5 tipičnih grešaka</em> koje gube bodove. Esej mora imati <strong>minimum 440 riječi</strong>, trodijelnu strukturu (uvod-razrada-zaključak) i jasno razrađenu središnju tvrdnju.
       </div>
     </div>
 
@@ -1125,7 +1125,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
     <div class="box-int">
       <div class="box-int-lbl">💡 Kviz — testiraj znanje iz cijelog poglavlja</div>
       <div class="box-int-txt">
-        Format identičan maturi — zadaci višestrukog izbora s 4 odgovora. Pokriva sve dijelove: Život je san (Calderón, ispitno djelo 2026), barok i Siglo de Oro, vanitas, culteranismo, te kontekst francuskog klasicizma (Moliere, Racine, Corneille) i engleskog baroka (Milton). Na kraju dobivaš ocjenu + pregled promašenih pitanja.
+        Format identičan maturi — zadaci višestrukog izbora s 4 odgovora. Pokriva sve dijelove: Život je san (Calderón, obvezatno djelo za čitanje 2027), barok i Siglo de Oro, vanitas, culteranismo, te kontekst francuskog klasicizma (Moliere, Racine, Corneille) i engleskog baroka (Milton). Na kraju dobivaš ocjenu + pregled promašenih pitanja.
       </div>
     </div>
 
@@ -1860,7 +1860,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
       <div class="cp-final-ico">🎉</div>
       <div class="cp-final-title">H04 ZAVRŠENO!</div>
       <div class="cp-final-msg">
-        Savladao si barok i klasicizam. <strong>Život je san — ispitno djelo za esej 2026 — u džepu.</strong> Spreman si za H05 — prosvjetiteljstvo, razdoblje u kojem razum postaje mjerilo svega, a književnost služi društvenoj reformi (Voltaire, Rousseau, Diderot). A Calderónovo pitanje o odgoju i slobodnoj volji postat će glavni program nove epohe.
+        Savladao si barok i klasicizam. <strong>Život je san — obvezatno djelo za čitanje 2027 — u džepu.</strong> Spreman si za H05 — prosvjetiteljstvo, razdoblje u kojem razum postaje mjerilo svega, a književnost služi društvenoj reformi (Voltaire, Rousseau, Diderot). A Calderónovo pitanje o odgoju i slobodnoj volji postat će glavni program nove epohe.
       </div>
       <div class="cp-actions">
         <button class="fcb primary">H05 · Prosvjetiteljstvo ›</button>
@@ -1874,7 +1874,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
         <div class="upsell-ico wordmark">Discere</div>
         <div class="upsell-body">
           <div class="upsell-title">Simulator mature <span class="upsell-badge standard">STANDARD</span> <span class="upsell-badge" style="color:var(--t3);border-color:var(--bdm);background:transparent;font-size:8px">9,99 €/mj · uklj. u PRO</span></div>
-          <div class="upsell-desc"><strong>Završio si H04 — sada testiraj u stvarnim uvjetima.</strong> Život je san je <em>obavezno ispitno djelo 2026</em>. Barok i klasicistički pojmovi, Calderón, Moliere, Racine — pojavljuju se u školskom eseju, teoriji književnosti i čitanju književnog teksta. Riješi ih s timerom i automatskim ocjenjivanjem.</div>
+          <div class="upsell-desc"><strong>Završio si H04 — sada testiraj u stvarnim uvjetima.</strong> Život je san je <em>obvezatno djelo za čitanje 2027</em>. Barok i klasicistički pojmovi, Calderón, Moliere, Racine — pojavljuju se u teoriji književnosti i čitanju književnog teksta. Riješi ih s timerom i automatskim ocjenjivanjem.</div>
         </div>
         <a href="/discere?subject=hrvatski&topic=zivot_je_san&ctx=h04_checkpoint" class="upsell-cta" onclick="track('upsell_click',{ctx:'checkpoint_finale',target:'discere'},'conversion')">Isprobaj ›</a>
       </div>
@@ -1930,7 +1930,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
   <!-- == MODULE FOOTER (v3.6) == -->
   <footer class="mod-foot" role="contentinfo">
     <div class="foot-line"><b>Maturiraj.hr</b> · Hrvatski · H01 Temelji civilizacije i antika</div>
-    <div class="foot-line">Autorski sadržaj · Usklađeno s <a href="https://www.ncvvo.hr/ispitni-katalozi-za-drzavnu-maturu-2025-2026/" target="_blank" rel="noopener noreferrer" onclick="track('ext_link_click',{target:'ncvvo_footer'},'engagement')">NCVVO</a> ispitnim katalogom · Ažurirano <time datetime="2026-04-18">travanj 2026.</time></div>
+    <div class="foot-line">Autorski sadržaj · Usklađeno s <a href="https://www.ncvvo.hr/ispitni-katalozi-za-drzavnu-maturu-2026-2027/" target="_blank" rel="noopener noreferrer" onclick="track('ext_link_click',{target:'ncvvo_footer'},'engagement')">NCVVO</a> ispitnim katalogom · Ažurirano <time datetime="2026-12-26">prosinac 2026.</time></div>
     <div class="foot-line foot-feedback">
       <span class="foot-fb-q">Imaš prijedlog ili si uočio grešku?</span>
       <button type="button" class="foot-fb-btn" onclick="openFeedbackModal()">📝 Prijavi ›</button>
@@ -2799,15 +2799,6 @@ const SCRIPTS_JS = `/* ===========================================
    Email capture · Back-to-top · Event tracking
    =========================================== */
 
-/* == SUPABASE CONFIG ==
-   ZAMIJENITI prije deploya u production:
-   1. SUPABASE_URL      › tvoj Supabase project URL
-   2. SUPABASE_ANON_KEY › anon public key iz Settings > API
-
-   Za lokalni test — ostavi placeholder, modal/track će raditi u offline modu.
-============================================= */
-var SUPABASE_URL = 'https://your-project.supabase.co';
-var SUPABASE_ANON_KEY = 'your-anon-key-here';
 
 var CURRENT_CHAPTER = {
   subject: 'hrvatski',
@@ -2817,10 +2808,10 @@ var CURRENT_CHAPTER = {
 
 /* == COUNTDOWN — sljedeći maturalni rok ==
    Konfigurabilno: promijeni datum ovdje za različite sezone.
-   Ljetni rok 2026: 8. lipnja 2026 (približno — NCVVO objavljuje točan datum)
+   Ljetni rok 2027.: test i sažetak 16. lipnja, esej 17. lipnja (izvor: NCVVO)
 ============================================= */
-var MATURA_NEXT = new Date('2026-06-08T08:00:00+02:00');
-var MATURA_LABEL = 'Ljetna matura 2026';
+var MATURA_NEXT = new Date((window.__MT_MATURA||{}).dan1||'2027-06-16T09:00:00+02:00');
+var MATURA_LABEL = 'Ljetna matura 2027';
 
 function daysToMatura(){
   var now = new Date();
@@ -2919,43 +2910,8 @@ function _initTracking(){
   }
 }
 
-function track(eventName, props, category){
-  if(!TRACK_SESSION_ID) _initTracking();
-  var payload = {
-    p_session_id: TRACK_SESSION_ID,
-    p_event_name: eventName,
-    p_event_category: category || 'general',
-    p_subject: CURRENT_CHAPTER.subject,
-    p_chapter_code: CURRENT_CHAPTER.code,
-    p_tab_index: (typeof props === 'object' && props && 'tab' in props) ? props.tab : null,
-    p_props: props || {},
-    p_anon_id: TRACK_ANON_ID,
-    p_url: window.location.href,
-    p_viewport_width: window.innerWidth,
-    p_viewport_height: window.innerHeight
-  };
-
-  // Offline mode: samo log u console kad nije deployano
-  if(SUPABASE_URL.indexOf('your-project') >= 0){
-    // Tiho — previše noisy u konzoli inače
-    // console.debug('[track]', eventName, props);
-    return;
-  }
-
-  // Fire-and-forget — ne blokiraj UI ako network padne
-  try{
-    fetch(SUPABASE_URL + '/rest/v1/rpc/track_event', {
-      method: 'POST',
-      headers: {
-        'apikey': SUPABASE_ANON_KEY,
-        'Authorization': 'Bearer ' + SUPABASE_ANON_KEY,
-        'Content-Type': 'application/json'
-      },
-      body: JSON.stringify(payload),
-      keepalive: true  // omogućuje slanje čak i ako user napusti stranicu
-    }).catch(function(){}); // tiho propasti
-  }catch(e){}
-}
+// Analitika nema odredište; pozivi ostaju radi postojećih handlera.
+function track(){}
 
 /* == SUPABASE SIGNUP == */
 
@@ -3163,7 +3119,7 @@ function diagFinish(){
     rec = 'Ne brini — zato si tu. Idi <b>tab po tab redom</b> (Teorija › Život je san › Esej alat). Ne preskači. Završi s <b>Drillom i Kvizom</b> kao provjera.';
   } else {
     msg = '🎯 Početna točka — sve je pred tobom.';
-    rec = 'Život je san je ispitno djelo 2026 — vrijedi se potruditi. Prati redoslijed tabova, ne žuri. <b>Cilj #1:</b> razumjeti Sigismundovu transformaciju i 4 centralna sukoba (sekcija 02–04 u Životu je san tabu). Kad to imaš, sve ostalo dolazi prirodno.';
+    rec = 'Život je san je obvezatno djelo za čitanje 2027 — vrijedi se potruditi. Prati redoslijed tabova, ne žuri. <b>Cilj #1:</b> razumjeti Sigismundovu transformaciju i 4 centralna sukoba (sekcija 02–04 u Životu je san tabu). Kad to imaš, sve ostalo dolazi prirodno.';
   }
   if(msgEl) msgEl.textContent = msg;
   if(recEl) recEl.innerHTML = rec;
@@ -3235,89 +3191,7 @@ function closeFeedbackModal(){
 }
 
 function submitFeedback(ev){
-  ev.preventDefault();
-  var msgEl = document.getElementById('fb-message');
-  var emailEl = document.getElementById('fb-email');
-  var btn = document.getElementById('fb-submit');
-  var fbMsg = document.getElementById('fb-msg');
-  var typeEl = document.querySelector('input[name="fb-type"]:checked');
-
-  var message = (msgEl && msgEl.value || '').trim();
-  var email = (emailEl && emailEl.value || '').trim().toLowerCase();
-  var feedbackType = (typeEl && typeEl.value) || 'general';
-
-  // Validacija
-  if(message.length < 3){
-    if(fbMsg){fbMsg.className='modal-msg show error'; fbMsg.textContent='✗ Poruka mora imati barem 3 znaka.'}
-    return false;
-  }
-  if(message.length > 5000){
-    if(fbMsg){fbMsg.className='modal-msg show error'; fbMsg.textContent='✗ Poruka ne smije biti duža od 5000 znakova.'}
-    return false;
-  }
-  if(email && !/^[a-z0-9._%+-]+@[a-z0-9.-]+\\.[a-z]{2,}$/i.test(email)){
-    if(fbMsg){fbMsg.className='modal-msg show error'; fbMsg.textContent='✗ E-mail adresa nije valjana (ostavi prazno ako ne želiš odgovor).'}
-    return false;
-  }
-
-  btn.disabled = true;
-  btn.textContent = 'Šaljem...';
-  if(fbMsg){fbMsg.className='modal-msg'}
-
-  var payload = {
-    p_message: message,
-    p_feedback_type: feedbackType,
-    p_email: email || null,
-    p_subject: CURRENT_CHAPTER.subject,
-    p_chapter_code: CURRENT_CHAPTER.code,
-    p_tab_index: lsLoad('mt.hrv.h04.tab', 0),
-    p_url: window.location.href,
-    p_viewport_width: window.innerWidth,
-    p_viewport_height: window.innerHeight
-  };
-
-  // Offline / placeholder mode — simulate success
-  if(SUPABASE_URL.indexOf('your-project') >= 0){
-    setTimeout(function(){
-      if(fbMsg){fbMsg.className='modal-msg show success'; fbMsg.textContent='✓ Hvala! Poruka primljena. (Offline način — nije stvarno poslano)'}
-      var form = document.getElementById('fb-form');
-      if(form) form.style.display = 'none';
-      track('feedback_submit', {type: feedbackType, offline: true}, 'engagement');
-      soundOk();
-      setTimeout(closeFeedbackModal, 2400);
-    }, 600);
-    return false;
-  }
-
-  fetch(SUPABASE_URL + '/rest/v1/rpc/submit_feedback', {
-    method: 'POST',
-    headers: {
-      'apikey': SUPABASE_ANON_KEY,
-      'Authorization': 'Bearer ' + SUPABASE_ANON_KEY,
-      'Content-Type': 'application/json'
-    },
-    body: JSON.stringify(payload)
-  }).then(function(r){return r.json()}).then(function(res){
-    if(res && res.success){
-      if(fbMsg){fbMsg.className='modal-msg show success'; fbMsg.textContent='✓ '+(res.message || 'Hvala! Primili smo tvoju poruku.')}
-      var form = document.getElementById('fb-form');
-      if(form) form.style.display = 'none';
-      track('feedback_submit', {type: feedbackType, has_email: !!email}, 'engagement');
-      soundOk();
-      setTimeout(closeFeedbackModal, 2400);
-    } else {
-      if(fbMsg){fbMsg.className='modal-msg show error'; fbMsg.textContent='✗ '+((res && res.message) || 'Nešto je pošlo krivo. Pokušaj ponovo ili pošalji e-mail direktno.')}
-      btn.disabled = false;
-      btn.textContent = 'Pošalji ›';
-      soundNg();
-    }
-  }).catch(function(){
-    if(fbMsg){fbMsg.className='modal-msg show error'; fbMsg.textContent='✗ Greška u mreži. Pošalji e-mail na maturirajgreske@gmail.com'}
-    btn.disabled = false;
-    btn.textContent = 'Pošalji ›';
-  });
-
-  return false;
+  return window.__mtSubmitFeedback(ev);
 }
 
 /* == LOCKED SIDEBAR LINK › OPEN MODAL == */
@@ -4270,7 +4144,7 @@ var FC_CARDS=[
   {cat:'STIL',term:'Culteranismo',def:'Stilski pravac španjolskog baroka (Góngora). Ukrašen, metaforičan stil. Calderón je pod utjecajem culteranisma — otuda metaforička gustoća njegovih monologa.'},
   {cat:'STIL',term:'Auto sacramental',def:'Španjolska religiozna drama-jednoaktovka za Corpus Christi. Alegorijski likovi. Calderón napisao ~80 autosa — najpoznatiji Veliki svjetski teatar.'},
   {cat:'STIL',term:'Comedia nueva',def:'„Nova komedija” — španjolska dramska forma koju je kodificirao Lope de Vega. 3 čina, stih (osmerac), miješa tragično i komično. Calderón usavršava.'},
-  {cat:'AUTOR',term:'Calderón de la Barca',def:'(1600.–1681.) Najveći španjolski barokni dramatičar, posljednji velikan Siglo de Oro. ~120 drama + ~80 autos. Glavno djelo: Život je san (1635., ispitno djelo 2026).'},
+  {cat:'AUTOR',term:'Calderón de la Barca',def:'(1600.–1681.) Najveći španjolski barokni dramatičar, posljednji velikan Siglo de Oro. ~120 drama + ~80 autos. Glavno djelo: Život je san (1635., obvezatno djelo za čitanje 2027).'},
   {cat:'EPOHA',term:'Barok',def:'Stilska epoha 17. st. Raskošan, religiozan, patetičan. Centri: Španjolska, Italija, Engleska. Reakcija na renesansu i protureformacija.'},
   {cat:'EPOHA',term:'Klasicizam',def:'Stilska epoha 17.–18. st. Discipliniran, razumski, svjetovni. Centar: Francuska, dvor Luja XIV. Moliere, Racine, Corneille.'},
   {cat:'DRAMA',term:'Tri jedinstva',def:'Klasicistička pravila drame: jedinstvo mjesta, vremena (24h) i radnje (jedna priča). Strogo se poštuju u francuskoj tragediji; Calderónov barok ih labavo slijedi.'},
@@ -4490,7 +4364,7 @@ function renderQuizIntro(){
     <div class="qz-start">
       <div class="qz-start-ico">🧠</div>
       <h3>20 pitanja · bez vremena</h3>
-      <p>Pitanja pokrivaju cijelo poglavlje: Život je san (Calderón, ispitno djelo 2026), barok i Siglo de Oro, vanitas, culteranismo, francuski klasicizam (Moliere, Racine, Corneille) i engleski barok (Milton). Na kraju dobivaš ocjenu i objašnjenja.</p>
+      <p>Pitanja pokrivaju cijelo poglavlje: Život je san (Calderón, obvezatno djelo za čitanje 2027), barok i Siglo de Oro, vanitas, culteranismo, francuski klasicizam (Moliere, Racine, Corneille) i engleski barok (Milton). Na kraju dobivaš ocjenu i objašnjenja.</p>
       <button class="fcb primary" onclick="qzStart()">Započni kviz ›</button>
     </div>
   \`;
@@ -5087,17 +4961,6 @@ document.addEventListener('DOMContentLoaded',function(){
   }
 
   /**
-   * Toggle tier (free › standard › pro › free)
-   * Koristi se u dev mode-u.
-   */
-  function toggleTier() {
-    const current = getTier();
-    const next = current === 'free' ? 'standard' : (current === 'standard' ? 'pro' : 'free');
-    setTier(next);
-    return next;
-  }
-
-  /**
    * Provjerava ima li korisnik feature.
    * @param {string} feature - npr 'ai_feedback', 'all_simulators'
    * @returns {boolean}
@@ -5312,9 +5175,6 @@ document.addEventListener('DOMContentLoaded',function(){
         
         <div class="mt-paywall-footer">
           <a href="/pretplata" class="mt-paywall-link">Vidi sve tier opcije ›</a>
-          <span class="mt-paywall-divider">·</span>
-          <button type="button" class="mt-paywall-link mt-paywall-link-btn" onclick="MT.Tier.toggleTierDevMode()">📌 Dev: Toggle tier (trenutno: \${getTier().toUpperCase()})
-          </button>
         </div>
       </div>
     \`;
@@ -5334,19 +5194,8 @@ document.addEventListener('DOMContentLoaded',function(){
     }
   }
 
-  function subscribe(tier) {
-    // TODO: Stripe Checkout integration
-    alert(\`Info: Pretplata u izradi.\\n\\nUskoro: Stripe Checkout za \${tier === 'pro' ? 'Pro 19,99€' : 'Standard 9,99€'}/mj\\n\\n(Mock: postavljen tier na \${tier.toUpperCase()})\`);
-    setTier(tier);
-    closePaywall();
-    location.reload();
-  }
-
-  function toggleTierDevMode() {
-    const next = toggleTier();
-    alert(\`Info: Dev mode — tier postavljen na: \${next.toUpperCase()}\`);
-    closePaywall();
-    location.reload();
+  function subscribe() {
+    window.location.href = '/pretplata';
   }
 
   // ================================================
@@ -5396,7 +5245,6 @@ document.addEventListener('DOMContentLoaded',function(){
     // Core
     getTier,
     setTier,
-    toggleTier,
     getTierConfig,
     
     // Features
@@ -5413,7 +5261,6 @@ document.addEventListener('DOMContentLoaded',function(){
     showPaywall,
     closePaywall,
     subscribe,
-    toggleTierDevMode,
     
     // UI
     injectSidebarBadge,

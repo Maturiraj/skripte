@@ -11,7 +11,7 @@ const POJMOVNIK_HTML = `    <div class="tags">
     <div class="box-int">
       <div class="box-int-lbl">💡 Pojmovnik — teorija književnosti 18. stoljeća</div>
       <div class="box-int-txt">
-        Visoka vjerojatnost pojavljivanja u <strong>12 bodova teorije i povijesti književnosti</strong> te u zadacima čitanja neknjiževnog teksta. Pokrivamo i <em>Werther pojmove</em> (ispitno djelo) i <em>prosvjetiteljske pojmove</em> (teorija epohe). Pretraži po riječi ili kategoriji.
+        Visoka vjerojatnost pojavljivanja u <strong>12 bodova teorije i povijesti književnosti</strong> te u zadacima čitanja neknjiževnog teksta. Pokrivamo i <em>Werther pojmove</em> (obvezatno čitanje) i <em>prosvjetiteljske pojmove</em> (teorija epohe). Pretraži po riječi ili kategoriji.
       </div>
     </div>
 

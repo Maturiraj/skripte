@@ -55,7 +55,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
       <input type="email" id="fb-email" class="modal-input" placeholder="tvoj@email.hr" autocomplete="email">
 
       <button type="submit" class="modal-submit" id="fb-submit" style="width:100%;margin-top:14px">Pošalji →</button>
-      <div class="modal-small" style="margin-top:10px">Tvoj e-mail čuvamo samo za odgovor. Ne šaljemo ništa drugo.</div>
+      <div class="modal-small" style="margin-top:10px">Poruka se šalje iz tvojeg programa za e-poštu na maturirajgreske@gmail.com.</div>
     </form>
   </div>
 </div>
@@ -135,32 +135,32 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
   <a class="sb-item" data-code="h27" href="/skripte/hrv/h27"><span class="sb-dot"></span>H27 · Školski esej</a>
   <a class="sb-item" data-code="h28" href="/skripte/hrv/h28"><span class="sb-dot"></span>H28 · Sažetak</a>
 
-  <!-- ══ DODATNO — obvezatna djela (deep-dive za esej 2026 + čitanje) ══ -->
+  <!-- ══ DODATNO — obvezatna djela (deep-dive za esej 2027 + čitanje) ══ -->
   <div class="sb-era sb-era-d">// Dodatno · obvezatna djela</div>
   <div class="sb-d-meta">Deep-dive za esej (30 bod) + čitanje (20 bod)</div>
 
   <a class="sb-item sb-d" data-code="d01" href="/skripte/hrv"><span class="sb-dot"></span>D01 · Sofoklo · Antigona</a>
-  <a class="sb-item sb-d" data-code="d02" data-star="2026" href="/skripte/hrv"><span class="sb-dot"></span>D02 · Petrarca · izbor</a>
-  <a class="sb-item sb-d" data-code="d03" href="/skripte/hrv"><span class="sb-dot"></span>D03 · Shakespeare · Hamlet</a>
-  <a class="sb-item sb-d" data-code="d04" data-star="2026" href="/skripte/hrv"><span class="sb-dot"></span>D04 · Calderón · Život je san</a>
+  <a class="sb-item sb-d" data-code="d02" href="/skripte/hrv"><span class="sb-dot"></span>D02 · Petrarca · izbor</a>
+  <a class="sb-item sb-d" data-code="d03" data-star="2027" href="/skripte/hrv"><span class="sb-dot"></span>D03 · Shakespeare · Hamlet</a>
+  <a class="sb-item sb-d" data-code="d04" href="/skripte/hrv"><span class="sb-dot"></span>D04 · Calderón · Život je san</a>
   <a class="sb-item sb-d" data-code="d05" href="/skripte/hrv"><span class="sb-dot"></span>D05 · Molière · Škrtac</a>
-  <a class="sb-item sb-d" data-code="d06" data-star="2026" href="/skripte/hrv"><span class="sb-dot"></span>D06 · Goethe · Werther</a>
-  <a class="sb-item sb-d" data-code="d07" href="/skripte/hrv"><span class="sb-dot"></span>D07 · Dostojevski · Zločin i kazna</a>
+  <a class="sb-item sb-d" data-code="d06" href="/skripte/hrv"><span class="sb-dot"></span>D06 · Goethe · Werther</a>
+  <a class="sb-item sb-d" data-code="d07" data-star="2027" href="/skripte/hrv"><span class="sb-dot"></span>D07 · Dostojevski · Zločin i kazna</a>
   <a class="sb-item sb-d" data-code="d08" href="/skripte/hrv"><span class="sb-dot"></span>D08 · Kafka · Preobražaj</a>
-  <a class="sb-item sb-d" data-code="d09" href="/skripte/hrv"><span class="sb-dot"></span>D09 · Camus · Stranac</a>
+  <a class="sb-item sb-d" data-code="d09" data-star="2027" href="/skripte/hrv"><span class="sb-dot"></span>D09 · Camus · Stranac</a>
   <a class="sb-item sb-d" data-code="d10" href="/skripte/hrv"><span class="sb-dot"></span>D10 · Baudelaire · Cvjetovi zla</a>
-  <a class="sb-item sb-d" data-code="d11" href="/skripte/hrv"><span class="sb-dot"></span>D11 · Držić · Novela od Stanca</a>
+  <a class="sb-item sb-d" data-code="d11" data-star="2027" href="/skripte/hrv"><span class="sb-dot"></span>D11 · Držić · Novela od Stanca</a>
   <a class="sb-item sb-d" data-code="d12" href="/skripte/hrv"><span class="sb-dot"></span>D12 · Marulić · Judita</a>
   <a class="sb-item sb-d" data-code="d13" href="/skripte/hrv"><span class="sb-dot"></span>D13 · Gundulić · Dubravka</a>
   <a class="sb-item sb-d" data-code="d14" href="/skripte/hrv"><span class="sb-dot"></span>D14 · Mažuranić · Smail-aga</a>
   <a class="sb-item sb-d active" data-code="d15" href="/skripte/hrv"><span class="sb-dot"></span>D15 · Šenoa · Prijan Lovro</a>
-  <a class="sb-item sb-d" data-code="d16" data-star="2026" href="/skripte/hrv"><span class="sb-dot"></span>D16 · Novak · Posljednji Stipančići</a>
+  <a class="sb-item sb-d" data-code="d16" href="/skripte/hrv"><span class="sb-dot"></span>D16 · Novak · Posljednji Stipančići</a>
   <a class="sb-item sb-d" data-code="d17" href="/skripte/hrv"><span class="sb-dot"></span>D17 · Kranjčević · poezija</a>
-  <a class="sb-item sb-d" data-code="d18" href="/skripte/hrv"><span class="sb-dot"></span>D18 · Matoš · izbor</a>
+  <a class="sb-item sb-d" data-code="d18" data-star="2027" href="/skripte/hrv"><span class="sb-dot"></span>D18 · Matoš · izbor</a>
   <a class="sb-item sb-d" data-code="d19" href="/skripte/hrv"><span class="sb-dot"></span>D19 · Nazor · poezija</a>
-  <a class="sb-item sb-d" data-code="d20" href="/skripte/hrv"><span class="sb-dot"></span>D20 · Šimić · poezija</a>
-  <a class="sb-item sb-d" data-code="d21" data-star="2026" href="/skripte/hrv"><span class="sb-dot"></span>D21 · Krleža · Glembajevi</a>
-  <a class="sb-item sb-d" data-code="d22" data-star="2026" href="/skripte/hrv"><span class="sb-dot"></span>D22 · Marinković · Kiklop</a>
+  <a class="sb-item sb-d" data-code="d20" data-star="2027" href="/skripte/hrv"><span class="sb-dot"></span>D20 · Šimić · poezija</a>
+  <a class="sb-item sb-d" data-code="d21" href="/skripte/hrv"><span class="sb-dot"></span>D21 · Krleža · Glembajevi</a>
+  <a class="sb-item sb-d" data-code="d22" href="/skripte/hrv"><span class="sb-dot"></span>D22 · Marinković · Kiklop</a>
 
   <div class="sb-footer" id="sb-footer">
     <span id="sb-footer-pos">15 / 28</span> · <span id="sb-footer-title">šenoa · prijan lovro</span>
@@ -185,7 +185,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
   <!-- COUNTDOWN + ACTIONS -->
   <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:20px">
     <div class="countdown" style="margin-bottom:0">
-      ⏳ Do ispita HRV: <strong id="cd-days">—</strong> dana &nbsp;<span style="font-size:9px;color:var(--t3)">(15. 6. 2026.)</span>
+      ⏳ Do ispita HRV: <strong id="cd-days">—</strong> dana &nbsp;<span style="font-size:9px;color:var(--t3)">(16. 6. 2027.)</span>
     </div>
     <button class="fcb" onclick="window.print()" style="font-size:10px" title="Print / PDF (Ctrl+P)">🖨 Print</button>
     <button class="fcb" onclick="navigator.share?navigator.share({title:'H15 · Šenoa · Prijan Lovro',url:window.location.href}):navigator.clipboard.writeText(window.location.href)" style="font-size:10px" title="Podijeli">📤 Dijeli</button>
@@ -199,7 +199,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
     <div class="hero-chapter">H15 &nbsp;·&nbsp; Hrvatska književnost &nbsp;·&nbsp; Realizam (19. st.) · Deep-dive</div>
     <h1 class="hero-title">August Šenoa<br><span>i Prijan Lovro</span></h1>
     <p class="hero-sub">
-      <strong>Otac hrvatskog realizma i njegov Werther.</strong> Šenoina pripovijetka <em>Prijan Lovro</em> (1873., <em>Vijenac</em>) — tragična priča o seoskom intelektualcu kojeg društvo guši. Uokvirena pripovijetka u 5 dijelova, spoj romantizma i realizma. <strong>Obvezatno djelo za cjelovito čitanje 2026.</strong>
+      <strong>Otac hrvatskog realizma i njegov Werther.</strong> Šenoina pripovijetka <em>Prijan Lovro</em> (1873., <em>Vijenac</em>) — tragična priča o seoskom intelektualcu kojeg društvo guši. Uokvirena pripovijetka u 5 dijelova, spoj romantizma i realizma. <strong>Obvezatno djelo za cjelovito čitanje 2027.</strong>
     </p>
     <div class="hero-chips">
       <span class="hchip br">▶ H15 deep-dive</span>
@@ -239,7 +239,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
     <div class="tags">
       <span class="pill p-pa">August Šenoa</span>
       <span class="pill p-br">Prijan Lovro 1873.</span>
-      <span class="pill p-go">★ Obvezatno čitanje 2026</span>
+      <span class="pill p-go">★ Obvezatno čitanje 2027</span>
       <span class="pill p-t">Pripovijetka · 5 dijelova</span>
       <span class="pill p-r">Hrvatski realizam</span>
     </div>
@@ -906,7 +906,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
       <div class="tl-event milestone"><div class="tl-year">1866.</div><div class="tl-title">★ Povratak u Zagreb · Šenoino doba počinje</div><div class="tl-desc">Šenoa postaje urednik Pozora, kasnije Vijenca. Gradski bilježnik, dramaturg HNK-a. Središte hrv. kulturnog života.</div></div>
       <div class="tl-event"><div class="tl-year">1871.</div><div class="tl-title">Zlatarevo zlato objavljeno</div><div class="tl-desc">Prvi hrv. povijesni roman. Uzima temu iz stare zagrebačke povijesti (16. st.). Pokreće modu povijesnog romana.</div></div>
       <div class="tl-event"><div class="tl-year">1872.</div><div class="tl-title">Povjestice — zbirka lirsko-epskih pjesama</div><div class="tl-desc">Smrt Petra Svačića, Propast Venecije, Kameni svatovi, Kugina kuća, Anka Neretkinja. Pjesnički pandan povijesnim romanima.</div></div>
-      <div class="tl-event milestone"><div class="tl-year">1873.</div><div class="tl-title">★ PRIJAN LOVRO objavljen u Vijencu</div><div class="tl-desc">„Praška novela" — Šenoa koristi uspomene iz Praga. Uokvirena pripovijetka o tragičnoj sudbini seoskog intelektualca. <strong>Obvezatno čitanje 2026.</strong></div></div>
+      <div class="tl-event milestone"><div class="tl-year">1873.</div><div class="tl-title">★ PRIJAN LOVRO objavljen u Vijencu</div><div class="tl-desc">„Praška novela" — Šenoa koristi uspomene iz Praga. Uokvirena pripovijetka o tragičnoj sudbini seoskog intelektualca. <strong>Obvezatno čitanje 2027.</strong></div></div>
       <div class="tl-event"><div class="tl-year">1874.</div><div class="tl-title">Šenoa preuzima uredništvo Vijenca</div><div class="tl-desc">Vijenac postaje <em>glavno književno glasilo epohe</em>. Šenoa objavljuje sve nove hrv. autore: Kovačića, Gjalskog, Kumičića.</div></div>
       <div class="tl-event"><div class="tl-year">1876.</div><div class="tl-title">Čuvaj se senjske ruke</div><div class="tl-desc">Povijesni roman o uskocima Senjskima. Još jedan povijesni bestseller.</div></div>
       <div class="tl-event"><div class="tl-year">1877.</div><div class="tl-title">Seljačka buna</div><div class="tl-desc">Možda najvažniji Šenoin povijesni roman — o Matiji Gupcu i seljačkoj buni 1573.</div></div>
@@ -1131,7 +1131,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
       <div class="sc">
         <span class="sc-ico hchip te">D16</span>
         <div class="sc-name">H15 ↔ D16 (Novak · Posljednji Stipančići)</div>
-        <div class="sc-desc">Novak piše nakon Šenoe (1899.), u razvijenom hrv. realizmu. <strong>Obje su tragedije propadanja</strong> — Lovro propada pojedinačno, Stipančići kao obitelj. ispitno djelo 2026.</div>
+        <div class="sc-desc">Novak piše nakon Šenoe (1899.), u razvijenom hrv. realizmu. <strong>Obje su tragedije propadanja</strong> — Lovro propada pojedinačno, Stipančići kao obitelj. obvezatno djelo za čitanje 2027.</div>
       </div>
       <div class="sc">
         <span class="sc-ico hchip pa">H17</span>
@@ -1176,7 +1176,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
           <tr><td>Zašto se zove „Werther hrvatske književnosti"?</td><td>Tragedija mladog intelektualca koji si oduzima život — paralela s Goetheovim Wertherom</td></tr>
           <tr><td>Koja je glavna tema?</td><td>Propast intelektualca sa sela u malograđanskom društvu</td></tr>
           <tr><td>Što je „Šenoino doba"?</td><td>Razdoblje 1865.–1881. kada Šenoa dominira hrv. književnošću</td></tr>
-          <tr><td>Obvezatno čitanje 2026?</td><td><strong>★ DA</strong> — obvezatno djelo za cjelovito čitanje</td></tr>
+          <tr><td>Obvezatno čitanje 2027?</td><td><strong>★ DA</strong> — obvezatno djelo za cjelovito čitanje</td></tr>
         </tbody>
       </table>
     </div>
@@ -1231,7 +1231,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
       <div class="sc-desc">Nakon Šenoe dolaze <strong>Ante Kovačić, Josip Kozarac, Vjenceslav Novak, Eugen Kumičić, Ksaver Šandor Gjalski, Janko Leskovar</strong>. Svi su pisali u realističkom duhu — Šenoin prodor im je otvorio put. <em>Bez Šenoe nema Kiklopa, Glembajevih, Stipančića.</em></div>
     </div>
     <div class="sc">
-      <div class="sc-name">📖 Prijan Lovro na maturi 2026.</div>
+      <div class="sc-name">📖 Prijan Lovro na maturi 2027.</div>
       <div class="sc-desc"><strong>Obvezatno djelo za cjelovito čitanje.</strong> Može doći kao: (1) ulomak za analizu (uvodni okvir, Lovrina dvojba o Minki, tragični kraj), (2) pitanja o strukturi, žanru, likovima, (3) komparacija s Wertherom, Stipančićima, drugim realistima.</div>
     </div>
 
@@ -1245,13 +1245,13 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
     </div>
 
     <!-- SEC 17: Vjenceslav Novak / Posljednji Stipančići -->
-    <div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">17 · Vjenceslav Novak — Posljednji Stipančići (2026. ispitno djelo ★)</div><div class="sec-line"></div></div>
+    <div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">17 · Vjenceslav Novak — Posljednji Stipančići (2027. obvezatno djelo za čitanje ★)</div><div class="sec-line"></div></div>
 
     <div class="box-warn">
       <div class="bw-ico">⚠️</div>
       <div class="bw-body">
-        <div class="bw-title">VISOK RIZIK — 2026. ispitno djelo</div>
-        <div class="bw-txt">Posljednji Stipančići su ispitno djelo za maturu 2026. (~17% vjerojatnost esejskog zadatka = 30 bodova). Deep dive ostaje u <b>D16 · Novak · Posljednji Stipančići</b> — ova sekcija daje teorijski minimum za H15.</div>
+        <div class="bw-title">Obvezatno djelo za čitanje 2027.</div>
+        <div class="bw-txt">Posljednji Stipančići su obvezatno djelo za čitanje 2027. Nisu među šest djela za esej. Deep dive ostaje u <b>D16 · Novak · Posljednji Stipančići</b> — ova sekcija daje teorijski minimum za H15.</div>
       </div>
     </div>
 
@@ -1277,8 +1277,8 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
       </div>
       <div class="sc">
         <span class="sc-ico si-t">NCVVO STATUS</span>
-        <div class="sc-name">Stipančići na maturi 2026.</div>
-        <div class="sc-desc">★ <strong>ispitno djelo 2026.</strong> (D16). Može doći kao: (1) ulomak za analizu (Lucijine scene, Jurjeva degeneracija), (2) pitanje o liku/temama/žanru, (3) školski esej — puna obrada u <b>D16 · Novak · Posljednji Stipančići</b>.</div>
+        <div class="sc-name">Stipančići na maturi 2027.</div>
+        <div class="sc-desc">★ <strong>obvezatno djelo za čitanje 2027.</strong> (D16). Može doći kao: (1) ulomak za analizu (Lucijine scene, Jurjeva degeneracija), (2) pitanje o liku/temama/žanru, (3) usporedba s drugim djelom — puna obrada u <b>D16 · Novak · Posljednji Stipančići</b>.</div>
       </div>
     </div>
 
@@ -1700,7 +1700,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
 
   <div class="layer" id="l2" role="tabpanel" tabindex="0">
     <div class="tags">
-      <span class="pill p-go">📖 Obvezatno čitanje 2026</span>
+      <span class="pill p-go">📖 Obvezatno čitanje 2027</span>
       <span class="pill p-br">Analiza ulomka</span>
       <span class="pill p-te">3 razine čitanja</span>
       <span class="pill p-pa">Scanner</span>
@@ -1711,9 +1711,9 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
     <div class="box-warn" style="margin-bottom:20px;display:flex;gap:14px;align-items:flex-start">
       <div class="bw-ico">ℹ</div>
       <div class="bw-body">
-        <div class="bw-title">Prijan Lovro — obvezatno čitanje, <u>ne</u> školski esej 2026.</div>
+        <div class="bw-title">Prijan Lovro — obvezatno čitanje, <u>ne</u> školski esej 2027.</div>
         <div class="bw-txt">
-          <strong>Djelo je na popisu obvezatnih djela za cjelovito čitanje</strong> (I. ispitna cjelina — Čitanje književnoga teksta). <u>Nije</u> na popisu 21 djela za školski esej. Ipak, vrlo je <strong>vjerojatno da ti se pojavi kao ulomak</strong> s pitanjima o: likovima, strukturi, stilu, protorealizmu, Šenoinom dobu, uokvirenoj pripovijetki. <br><br>
+          <strong>Djelo je na popisu obvezatnih djela za cjelovito čitanje</strong> (I. ispitna cjelina — Čitanje književnoga teksta). <u>Nije</u> među šest djela za školski esej 2027. Ipak, vrlo je <strong>vjerojatno da ti se pojavi kao ulomak</strong> s pitanjima o: likovima, strukturi, stilu, protorealizmu, Šenoinom dobu, uokvirenoj pripovijetki. <br><br>
           Ovaj Tab daje ti: (1) <b>Scanner ulomka</b> (AI analiza), (2) <b>3 razine čitanja</b>, (3) <b>20 kratkih odgovora</b>, (4) <b>Strategija ulomka</b> — 5 koraka, (5) <b>Komparacije</b> s drugim djelima, (6) <b>Konektori</b>, (7) <b>5 čestih grešaka</b>, (8) <b>Checklist</b>.
         </div>
       </div>
@@ -1893,7 +1893,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
             <tr><td>Koja Šenoina djela nisu novele?</td><td>Povijesni romani (Zlatarevo zlato, Seljačka buna), povjestice, drame</td></tr>
             <tr><td>Što je uokvirena pripovijetka?</td><td>Priča u priči — vanjski pripovjedač uvodi unutarnju pripovijest</td></tr>
             <tr><td>Što je protorealizam?</td><td>Prijelazna faza između romantizma i realizma — realistički sadržaj + romantičarski stil</td></tr>
-            <tr><td>Obvezatno za 2026.?</td><td><strong>Obvezatno za cjelovito čitanje</strong>. Nije ispitno djelo</td></tr>
+            <tr><td>Obvezatno za 2027.?</td><td><strong>Obvezatno za cjelovito čitanje</strong>. Nije među šest djela za esej 2027.</td></tr>
           </tbody>
         </table>
       </div>
@@ -1942,7 +1942,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
             </tr>
             <tr>
               <td><strong>Mažuranić · Smrt Smail-age</strong> (1846.)</td>
-              <td>Hrv. klasika s tragičnim motivom; oba obvezatna za čitanje 2026.</td>
+              <td>Hrv. klasika s tragičnim motivom; oba obvezatna za čitanje 2027.</td>
               <td>Mažuranić = romantizam, spjev, nacionalni; Šenoa = <strong>protorealizam, pripovijetka, individualni</strong></td>
             </tr>
           </tbody>
@@ -1952,7 +1952,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
       <div class="box-signal">
         <div class="box-signal-lbl">💡 Zlatni par komparacija</div>
         <div class="box-signal-txt">
-          Ako ti traže <em>jednu usporedbu</em>, najlakše je <strong>Prijan Lovro ↔ Patnje mladog Werthera</strong> (oba tragični intelektualci, samoubojstvo) ili <strong>Prijan Lovro ↔ Posljednji Stipančići</strong> (obje propadanja u hrv. realizmu, esejska djela 2026.).
+          Ako ti traže <em>jednu usporedbu</em>, najlakše je <strong>Prijan Lovro ↔ Patnje mladog Werthera</strong> (oba tragični intelektualci, samoubojstvo) ili <strong>Prijan Lovro ↔ Posljednji Stipančići</strong> (obje propadanja u hrv. realizmu).
         </div>
       </div>
     </div>
@@ -2340,7 +2340,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
   <!-- ══ MODULE FOOTER (v3.6) ══ -->
   <footer class="mod-foot" role="contentinfo">
     <div class="foot-line"><b>Maturiraj.hr</b> · Hrvatski · H15 Druga moderna — hrvatska književnost (1952.–1969.)</div>
-    <div class="foot-line">Autorski sadržaj · Usklađeno s <a href="https://www.ncvvo.hr/ispitni-katalozi-za-drzavnu-maturu-2025-2026/" target="_blank" rel="noopener noreferrer">NCVVO</a> ispitnim katalogom · Ažurirano <time datetime="2026-04-18">travanj 2026.</time></div>
+    <div class="foot-line">Autorski sadržaj · Usklađeno s <a href="https://www.ncvvo.hr/ispitni-katalozi-za-drzavnu-maturu-2026-2027/" target="_blank" rel="noopener noreferrer">NCVVO</a> ispitnim katalogom · Ažurirano <time datetime="2026-12-26">prosinac 2026.</time></div>
     <div class="foot-line foot-feedback">
       <span class="foot-fb-q">Imaš prijedlog ili si uočio grešku?</span>
       <button type="button" class="foot-fb-btn" onclick="openFeedbackModal()">📝 Prijavi →</button>
@@ -2398,7 +2398,7 @@ img,video,iframe,embed,object{max-width:100%;height:auto}
 
 .sb-item.sb-d:hover:not(.disabled){color:var(--gold);background:var(--dim-go)}
 
-.sb-item[data-star="2026"]{padding-right:58px;position:relative}
+.sb-item[data-star="2027"]{padding-right:58px;position:relative}
 
 .hero-sub strong{color:var(--t1)}
 
@@ -3703,10 +3703,7 @@ ul li strong,ol li strong{color:var(--t1)}
 }
 `;
 const STYLES_CSS = SHARED_LIT_CSS + '\n' + CHAPTER_CSS_DELTA;
-const SCRIPTS_JS = `/* ══ SUPABASE CONFIG ══ */
-var SUPABASE_URL = 'https://your-project.supabase.co';
-var SUPABASE_ANON_KEY = 'your-anon-key-here';
-
+const SCRIPTS_JS = `
 var CURRENT_CHAPTER = {
   subject: 'hrvatski',
   code: 'h15',
@@ -3738,10 +3735,10 @@ if(typeof window !== 'undefined'){
 }
 /* ══ COUNTDOWN — sljedeći maturalni rok ══
    Konfigurabilno: promijeni datum ovdje za različite sezone.
-   Ljetni rok 2026: 8. lipnja 2026 (približno — NCVVO objavljuje točan datum)
+   Ljetni rok 2027.: test i sažetak 16. lipnja, esej 17. lipnja (izvor: NCVVO)
 ═════════════════════════════════════════════ */
-var MATURA_NEXT = new Date('2026-06-08T08:00:00+02:00');
-var MATURA_LABEL = 'Ljetna matura 2026';
+var MATURA_NEXT = new Date((window.__MT_MATURA||{}).dan1||'2027-06-16T09:00:00+02:00');
+var MATURA_LABEL = 'Ljetna matura 2027';
 
 function daysToMatura(){
   var now = new Date();
@@ -3855,84 +3852,7 @@ function closeFeedbackModal(){
 }
 
 function submitFeedback(ev){
-  ev.preventDefault();
-  var msgEl = document.getElementById('fb-message');
-  var emailEl = document.getElementById('fb-email');
-  var btn = document.getElementById('fb-submit');
-  var fbMsg = document.getElementById('fb-msg');
-  var typeEl = document.querySelector('input[name="fb-type"]:checked');
-
-  var message = (msgEl && msgEl.value || '').trim();
-  var email = (emailEl && emailEl.value || '').trim().toLowerCase();
-  var feedbackType = (typeEl && typeEl.value) || 'general';
-
-  if(message.length < 3){
-    if(fbMsg){fbMsg.className='modal-msg show error'; fbMsg.textContent='✗ Poruka mora imati barem 3 znaka.'}
-    return false;
-  }
-  if(message.length > 5000){
-    if(fbMsg){fbMsg.className='modal-msg show error'; fbMsg.textContent='✗ Poruka ne smije biti dulja od 5000 znakova.'}
-    return false;
-  }
-  if(email && !/^[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}$/i.test(email)){
-    if(fbMsg){fbMsg.className='modal-msg show error'; fbMsg.textContent='✗ E-mail adresa nije valjana.'}
-    return false;
-  }
-
-  btn.disabled = true;
-  btn.textContent = 'Šaljem...';
-  if(fbMsg) fbMsg.className = 'modal-msg';
-
-  var payload = {
-    p_message: message,
-    p_feedback_type: feedbackType,
-    p_email: email || null,
-    p_subject: CURRENT_CHAPTER.subject,
-    p_chapter_code: CURRENT_CHAPTER.code,
-    p_tab_index: (function(){ try{ return JSON.parse(localStorage.getItem('mt.hrv.h15.tab') || '0') }catch(e){return 0} })(),
-    p_url: window.location.href,
-    p_viewport_width: window.innerWidth,
-    p_viewport_height: window.innerHeight
-  };
-
-  if(SUPABASE_URL.indexOf('your-project') >= 0){
-    setTimeout(function(){
-      if(fbMsg){fbMsg.className='modal-msg show success'; fbMsg.textContent='✓ Hvala! Poruka primljena.'}
-      var form = document.getElementById('fb-form');
-      if(form) form.style.display = 'none';
-      if(typeof track === 'function') track('feedback_submit', {type: feedbackType, offline: true}, 'engagement');
-      setTimeout(closeFeedbackModal, 2400);
-    }, 600);
-    return false;
-  }
-
-  fetch(SUPABASE_URL + '/rest/v1/rpc/submit_feedback', {
-    method: 'POST',
-    headers: {
-      'apikey': SUPABASE_ANON_KEY,
-      'Authorization': 'Bearer ' + SUPABASE_ANON_KEY,
-      'Content-Type': 'application/json'
-    },
-    body: JSON.stringify(payload)
-  }).then(function(r){ return r.json() }).then(function(res){
-    if(res && res.success){
-      if(fbMsg){fbMsg.className='modal-msg show success'; fbMsg.textContent='✓ '+(res.message || 'Hvala! Primili smo tvoju poruku.')}
-      var form = document.getElementById('fb-form');
-      if(form) form.style.display = 'none';
-      if(typeof track === 'function') track('feedback_submit', {type: feedbackType, has_email: !!email}, 'engagement');
-      setTimeout(closeFeedbackModal, 2400);
-    } else {
-      if(fbMsg){fbMsg.className='modal-msg show error'; fbMsg.textContent='✗ '+((res && res.message) || 'Nešto je pošlo krivo. Pokušaj ponovo ili pošalji e-mail direktno.')}
-      btn.disabled = false;
-      btn.textContent = 'Pošalji →';
-    }
-  }).catch(function(){
-    if(fbMsg){fbMsg.className='modal-msg show error'; fbMsg.textContent='✗ Greška u mreži. Pošalji e-mail na maturirajgreske@gmail.com'}
-    btn.disabled = false;
-    btn.textContent = 'Pošalji →';
-  });
-
-  return false;
+  return window.__mtSubmitFeedback(ev);
 }
 const CITATI=[]; /* Legacy H12 array - dead code, replaced by CIT_DATA2 */
 
@@ -4023,14 +3943,14 @@ function closeSb(){
    COUNTDOWN
 ═══════════════════════════════════ */
 (function(){
-  // Datum ispita Hrv. jezik — ljetni rok 2025./2026.
-  // Dan 1 (test + sažetak): 15. lipnja 2026.
-  // Dan 2 (esej):           16. lipnja 2026.
-  // Izvor: NCVVO kalendar 2025./2026.
+  // Datum ispita Hrv. jezik — ljetni rok 2026./2027.
+  // Dan 1 (test + sažetak): 16. lipnja 2027.
+  // Dan 2 (esej): 17. lipnja 2027.
+  // Izvor: NCVVO kalendar 2026./2027.
   const now=new Date();
   const todayLocal=new Date(now.getFullYear(),now.getMonth(),now.getDate());
-  const dan1=new Date(2026,5,15); // 15. lipnja 2026. — lokalno (month je 0-indexed!)
-  const dan2=new Date(2026,5,16); // 16. lipnja 2026.
+  const dan1=new Date((window.__MT_MATURA||{}).dan1||'2027-06-16T09:00:00+02:00'); // 16. lipnja 2027., 9.00
+  const dan2=new Date((window.__MT_MATURA||{}).dan2||'2027-06-17T09:00:00+02:00'); // 17. lipnja 2027., 9.00
   const target=todayLocal<=dan1?dan1:dan2; // Prikaži dan 1, pa dan 2
   const diff=Math.round((target-todayLocal)/(1000*60*60*24));
   const el=document.getElementById('cd-days');
@@ -4645,7 +4565,7 @@ const MATCH_DATA={
     {a:'Šenoino doba',b:'Razdoblje 1865.-1881. — Šenoa dominira hrv. književnošću'},
     {a:'Protorealizam',b:'Prijelazna faza — realističke teme + romantičarski stil'},
     {a:'Ante Kovačić',b:'Realist nakon Šenoe — U registraturi (1888.)'},
-    {a:'Vjenceslav Novak',b:'Posljednji Stipančići (1899.) — ispitno djelo 2026.'},
+    {a:'Vjenceslav Novak',b:'Posljednji Stipančići (1899.) — obvezatno djelo za čitanje 2027.'},
     {a:'Potres 1880.',b:'Šenoa ozlijeđen — umire 1881. od posljedica'},
     {a:'Vjekoslav Klaić',b:'Dovršio Šenoinu Kletvu nakon njegove smrti'},
   ],
@@ -4755,7 +4675,7 @@ const FC_DATA=[
   {t:'Šenoino doba',d:'Razdoblje 1865.-1881. kada Šenoa dominira hrv. književnošću. Period nazvan po njemu.',kat:'senoa'},
   {t:'Otac hrv. realizma',d:'Šenoin nadimak. Postavlja temelje hrv. realizmu — psihologija, društvena kritika, vjerodostojnost.',kat:'senoa'},
   {t:'Ante Kovačić — U registraturi',d:'Realist nakon Šenoe. Tema slična Lovri — propast seoskog intelektualca u gradu, ali oštrija kritika.',kat:'autori'},
-  {t:'Vjenceslav Novak — Posljednji Stipančići',d:'Realist 1899. ispitno djelo 2026. Propast hrv. građanske obitelji.',kat:'autori'},
+  {t:'Vjenceslav Novak — Posljednji Stipančići',d:'Realist 1899. obvezatno djelo za čitanje 2027. Propast hrv. građanske obitelji.',kat:'autori'},
   {t:'„Boj se onoga..." vs. „Bio je veliki idealist..."',d:'Mažuranić = romantizam, kletva u stihu. Šenoa = realizam, karakterizacija u prozi. Stilska razlika preporod-realizam.',kat:'kontekst'},
 ];
 
@@ -5335,7 +5255,7 @@ const POJM_DATA2 = [
 
   // === HRV. REALISTI (7) ===
   {kat:'autori',term:'Ante Kovačić',def:'<strong>1854.–1889.</strong> Hrv. realist nakon Šenoe. Glavno djelo: <em>U registraturi</em> (1888.). Tema slična Lovri — propast seoskog intelektualca u gradu, ali oštrija kritika.'},
-  {kat:'autori',term:'Vjenceslav Novak',def:'<strong>1859.–1905.</strong> Hrv. realist. Glavno djelo: <em>Posljednji Stipančići</em> (1899., D16). ispitno djelo 2026. Propast hrv. građanske obitelji.'},
+  {kat:'autori',term:'Vjenceslav Novak',def:'<strong>1859.–1905.</strong> Hrv. realist. Glavno djelo: <em>Posljednji Stipančići</em> (1899., D16). obvezatno djelo za čitanje 2027. Propast hrv. građanske obitelji.'},
   {kat:'autori',term:'Eugen Kumičić',def:'<strong>1850.–1904.</strong> Hrv. realist. <em>Začuđeni svatovi, Olga i Lina, Urota Zrinsko-Frankopanska</em>. Više publicistički, naturalističke tendencije.'},
   {kat:'autori',term:'Ksaver Šandor Gjalski',def:'<strong>1854.–1935.</strong> Hrv. realist. <em>Pod starim krovovima</em> (zbirka pripovjedaka). Tema propasti staroga plemstva.'},
   {kat:'autori',term:'Josip Kozarac',def:'<strong>1858.–1906.</strong> Hrv. realist. <em>Mrtvi kapitali, Tena, Tri dana kod sina</em>. Slavonski realizam — tema gospodarskog propadanja.'},
@@ -5762,17 +5682,6 @@ function toggleSidebar(){var s=document.getElementById('sidebar'),o=document.get
   }
 
   /**
-   * Toggle tier (free → standard → pro → free)
-   * Koristi se u dev mode-u.
-   */
-  function toggleTier() {
-    const current = getTier();
-    const next = current === 'free' ? 'standard' : (current === 'standard' ? 'pro' : 'free');
-    setTier(next);
-    return next;
-  }
-
-  /**
    * Provjerava ima li korisnik feature.
    * @param {string} feature - npr 'ai_feedback', 'all_simulators'
    * @returns {boolean}
@@ -5987,10 +5896,6 @@ function toggleSidebar(){var s=document.getElementById('sidebar'),o=document.get
         
         <div class="mt-paywall-footer">
           <a href="/pretplata" class="mt-paywall-link">Vidi sve tier opcije →</a>
-          <span class="mt-paywall-divider">·</span>
-          <button type="button" class="mt-paywall-link mt-paywall-link-btn" onclick="MT.Tier.toggleTierDevMode()">
-            🧪 Dev: Toggle tier (trenutno: \${getTier().toUpperCase()})
-          </button>
         </div>
       </div>
     \`;
@@ -6010,24 +5915,8 @@ function toggleSidebar(){var s=document.getElementById('sidebar'),o=document.get
     }
   }
 
-  function subscribe(tier) {
-    // 🚨 PRODUCTION TODO: Stripe Checkout integration
-    // Plan: Stripe Checkout Session → success_url: /pretplata/success?tier=X
-    // Backend writes to Supabase user_subscriptions, then redirects back
-    
-    // For now: mock behavior — set tier, close paywall, reload
-    if (confirm(\`🚧 Pretplata u izradi (Stripe checkout uskoro).\\n\\nMock: Postaviti tier na \${tier === 'pro' ? 'Pro 19,99€' : 'Standard 9,99€'}/mj?\\n\\nKliknite OK za mock pretplatu.\`)) {
-      setTier(tier);
-      closePaywall();
-      location.reload();
-    }
-  }
-
-  function toggleTierDevMode() {
-    const next = toggleTier();
-    alert(\`🧪 Dev mode — tier postavljen na: \${next.toUpperCase()}\`);
-    closePaywall();
-    location.reload();
+  function subscribe() {
+    window.location.href = '/pretplata';
   }
 
   // ════════════════════════════════════════════════
@@ -6077,7 +5966,6 @@ function toggleSidebar(){var s=document.getElementById('sidebar'),o=document.get
     // Core
     getTier,
     setTier,
-    toggleTier,
     getTierConfig,
     
     // Features
@@ -6094,7 +5982,6 @@ function toggleSidebar(){var s=document.getElementById('sidebar'),o=document.get
     showPaywall,
     closePaywall,
     subscribe,
-    toggleTierDevMode,
     
     // UI
     injectSidebarBadge,

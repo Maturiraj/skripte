@@ -11,7 +11,7 @@ const POJMOVNIK_HTML = `    <div class="tags">
     <div class="box-int">
       <div class="box-int-lbl">💡 Pojmovnik — teorija renesanse + Hamlet pojmovi</div>
       <div class="box-int-txt">
-        Visoka vjerojatnost pojavljivanja u <strong>12 bodova teorije i povijesti književnosti</strong> te u zadacima čitanja neknjiževnog teksta. Pokrivamo <em>Hamlet pojmove</em> (obvezatno čitanje 2026) i <em>renesansne pojmove</em> (humanizam, sonet, blank verse). Pretraži po riječi ili kategoriji.
+        Visoka vjerojatnost pojavljivanja u <strong>12 bodova teorije i povijesti književnosti</strong> te u zadacima čitanja neknjiževnog teksta. Pokrivamo <em>Hamlet pojmove</em> (obvezatno čitanje 2027) i <em>renesansne pojmove</em> (humanizam, sonet, blank verse). Pretraži po riječi ili kategoriji.
       </div>
     </div>
 

@@ -1,6 +1,6 @@
 /* ============================================================
    H08 — Moderna · Franz Kafka · Preobražaj
-   ⚠️  OBVEZATNO ISPITNO DJELO 2026
+   ⚠️  OBVEZATNO ISPITNO DJELO 2027
 
    NAPOMENA: H08 već ima 5 SVG-a, 7 accordion scena,
    citatnik, pojmovnik, matching game. Ove additions
@@ -169,7 +169,7 @@ export function AuthorCardKafka({context='l0'}) {
               <span className="pill p-br" style={{fontSize:10}}>kafkijanski</span>
               <span className="pill p-t" style={{fontSize:10}}>ekspresionizam</span>
               <span className="pill p-go" style={{fontSize:10}}>parabola · apsurd</span>
-              {context==='l1'&&<div className="ac8-star">⭐ OBVEZATNO DJELO 2026</div>}
+              {context==='l1'&&<div className="ac8-star">⭐ OBVEZATNO DJELO 2027</div>}
             </div>
           </div>
         </div>
@@ -183,7 +183,7 @@ export function AuthorCardKafka({context='l0'}) {
               <div>
                 <div className="ac8-work-title">Preobražaj (Die Verwandlung)</div>
                 <div className="ac8-work-meta">1915. · PRIPOVIJETKA · 3 DIJELA</div>
-                <div className="ac8-work-desc">Gregor Samsa se budi kao kukac. Alijenacija, obiteljski raspad, smrt. <strong>Obvezatno 2026.</strong> Napisano za jednu noć 1912.</div>
+                <div className="ac8-work-desc">Gregor Samsa se budi kao kukac. Alijenacija, obiteljski raspad, smrt. <strong>Obvezatno 2027.</strong> Napisano za jednu noć 1912.</div>
               </div>
             </div>
             <div className="ac8-work">

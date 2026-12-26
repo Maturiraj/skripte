@@ -14,7 +14,9 @@
 import { useState, useEffect, useRef } from 'react';
 import Link from 'next/link';
 import { useRouter } from 'next/navigation';
+import { useAuth } from '@/lib/hooks/useAuth';
 import { CHAPTER_LIST } from '@/app/skripte/data/hrv-components/chapters';
+import { MATURA_HRV, skriptaTier, syncTier } from '@/app/skripte/data/hrv-components/hrvRuntime';
 
 const GROUPS = [
   { id: 'svjetska', title: 'Svjetska književnost', subtitle: 'Antika · srednji vijek · novi vijek · 20. st.', range: [1, 10], eye: 'I' },
@@ -80,7 +82,7 @@ const RECENT_ACTIVITY_PRO = [
 ];
 
 function calcDaysToMatura() {
-  const target = new Date('2026-06-08');
+  const target = new Date(MATURA_HRV.dan1);
   const now = new Date();
   return Math.max(0, Math.ceil((target - now) / 86400000));
 }
@@ -438,12 +440,11 @@ export default function HrvatskiIndexPage() {
   const [activityIdx, setActivityIdx] = useState(0);
   const [streak, setStreak] = useState(0);
   const [days, setDays] = useState(120);
-  const [tier, setTier] = useState('free'); // 'free' | 'standard' | 'pro'
+  const { userTier, planResolved, planError } = useAuth();
+  const tier = skriptaTier(userTier); // 'free' | 'standard' | 'pro'
   const [proVariant, setProVariant] = useState('A'); // A/B test
   const [exitOpen, setExitOpen] = useState(false);
-  const [devMode, setDevMode] = useState(false);
   const [showBtt, setShowBtt] = useState(false);
-  const footerClicks = useRef(0);
   const sessionStart = useRef(Date.now());
   const exitArmed = useRef(false);
 
@@ -463,15 +464,16 @@ export default function HrvatskiIndexPage() {
     return () => clearTimeout(t);
   }, []); // eslint-disable-line react-hooks/exhaustive-deps
 
-  // Init: tier + A/B + matura countdown + streak
+  // Stvarni plan iz računa
+  useEffect(() => {
+    if (planResolved && !planError) syncTier(userTier);
+  }, [userTier, planResolved, planError]);
+
+  // Init: A/B + matura countdown + streak
   useEffect(() => {
     setDays(calcDaysToMatura());
 
     try {
-      // Tier detection
-      const t = localStorage.getItem('mt.tier') || 'free';
-      setTier(t);
-
       // A/B variant — sticky
       let v = localStorage.getItem('mt.hrv.proVariant');
       if (!v) {
@@ -553,20 +555,6 @@ export default function HrvatskiIndexPage() {
     window.addEventListener('scroll', onScroll, { passive: true });
     return () => window.removeEventListener('scroll', onScroll);
   }, []);
-
-  // Dev mode (5× click na footer)
-  const handleFooterClick = () => {
-    footerClicks.current += 1;
-    if (footerClicks.current >= 5) {
-      setDevMode(true);
-      footerClicks.current = 0;
-    }
-  };
-
-  const setTierAndStore = (t) => {
-    try { localStorage.setItem('mt.tier', t); } catch (e) {}
-    setTier(t);
-  };
 
   // Pick activity feed po tier-u
   const activityList = tier === 'pro' ? RECENT_ACTIVITY_PRO
@@ -970,7 +958,6 @@ export default function HrvatskiIndexPage() {
 
           {/* CLOSING — clickable for dev mode */}
           <div
-            onClick={handleFooterClick}
             style={{
               marginTop: 56, paddingTop: 32, textAlign: 'center',
               animation: 'hrv-up .6s cubic-bezier(.16,1,.3,1) .8s both',
@@ -1034,7 +1021,7 @@ export default function HrvatskiIndexPage() {
                   <div style={{
                     fontFamily: 'var(--serif)', fontSize: 11, fontStyle: 'italic',
                     color: 'var(--t3)', marginTop: 2,
-                  }}>aktivno do 30.6.2026.</div>
+                  }}>aktivno</div>
                 </div>
               </div>
             </div>
@@ -1512,71 +1499,6 @@ export default function HrvatskiIndexPage() {
         </aside>
       </div>
 
-      {/* DEV MODE OVERLAY */}
-      {devMode && (
-        <div style={{
-          position: 'fixed', bottom: 20, right: 20, zIndex: 9998,
-          padding: '14px 18px',
-          background: 'var(--card)',
-          border: '1px solid var(--bdl)',
-          borderRadius: 12,
-          boxShadow: '0 8px 30px rgba(0,0,0,.5)',
-          animation: 'hrv-up .3s ease both',
-        }}>
-          <div style={{
-            fontFamily: 'var(--mono)', fontSize: 9, fontWeight: 700,
-            color: 'var(--bronze)', letterSpacing: 2, textTransform: 'uppercase',
-            marginBottom: 8,
-          }}>DEV · TIER PICKER</div>
-          <div style={{ display: 'flex', gap: 6 }}>
-            {['free', 'standard', 'pro'].map((t) => (
-              <button
-                key={t}
-                onClick={() => setTierAndStore(t)}
-                style={{
-                  padding: '6px 12px',
-                  background: tier === t ? 'var(--bronze)' : 'var(--sur)',
-                  border: '1px solid ' + (tier === t ? 'var(--bronze)' : 'var(--bd)'),
-                  borderRadius: 6,
-                  color: tier === t ? 'var(--t1)' : 'var(--t2)',
-                  fontFamily: 'var(--mono)', fontSize: 10, fontWeight: 700,
-                  letterSpacing: 1, textTransform: 'uppercase', cursor: 'pointer',
-                }}
-              >{t}</button>
-            ))}
-          </div>
-          <div style={{
-            marginTop: 8, paddingTop: 8, borderTop: '1px solid var(--bd)',
-            fontFamily: 'var(--mono)', fontSize: 10, color: 'var(--t3)',
-          }}>A/B variant: <strong style={{ color: 'var(--gold)' }}>{proVariant}</strong></div>
-          <button
-            onClick={() => {
-              try {
-                sessionStorage.removeItem('mt.hrv.exitShown');
-                exitArmed.current = true;
-              } catch (e) {}
-              setExitOpen(true);
-            }}
-            style={{
-              marginTop: 8, padding: '6px 12px',
-              background: 'var(--sur)', border: '1px solid var(--bd)',
-              borderRadius: 6, color: 'var(--t2)',
-              fontFamily: 'var(--mono)', fontSize: 10, fontWeight: 700,
-              letterSpacing: 1, textTransform: 'uppercase', cursor: 'pointer',
-              width: '100%',
-            }}
-          >Test exit modal</button>
-          <button
-            onClick={() => setDevMode(false)}
-            style={{
-              marginTop: 6, padding: '4px 10px',
-              background: 'transparent', border: 'none',
-              color: 'var(--t3)', fontFamily: 'var(--mono)', fontSize: 9,
-              cursor: 'pointer', width: '100%',
-            }}
-          >zatvori</button>
-        </div>
-      )}
 
       {/* Back to top — fiksni crveni gumb */}
       {showBtt && (

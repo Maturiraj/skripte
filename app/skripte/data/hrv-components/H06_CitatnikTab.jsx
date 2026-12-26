@@ -63,7 +63,7 @@ const CITATI = [
   { id:"h06c09", cat:"onjegin", diff:"advanced", tez:[4,5], mustKnow:false,
     author:"Puškin", work:"Evgenij Onjegin — opis Onjeginove dosade",
     txt:`„Sve je pogledao — i sve mu je dosadilo."`,
-    useHtml:`sažetak Onjeginovog stanja. <em>Zasićenost, splin, dosada</em> — glavni simptom suvišnog čovjeka. Za Tezu 1 — veza s kasnijim Baudelaireovim <em>splinom</em> i egzistencijalističkim apsurdom (Camus — <b>obvezatno 2026</b>).` },
+    useHtml:`sažetak Onjeginovog stanja. <em>Zasićenost, splin, dosada</em> — glavni simptom suvišnog čovjeka. Za Tezu 1 — veza s kasnijim Baudelaireovim <em>splinom</em> i egzistencijalističkim apsurdom (Camus — <b>obvezatno 2027</b>).` },
 
   { id:"h06c19", cat:"onjegin", diff:"advanced", tez:[],    mustKnow:false,
     author:"Puškin", work:"Evgenij Onjegin, I poglavlje — Onjeginova dosada",
@@ -78,7 +78,7 @@ const CITATI = [
   { id:"h06c21", cat:"onjegin", diff:"advanced", tez:[],    mustKnow:false,
     author:"Puškin", work:"Evgenij Onjegin, VI poglavlje — nakon duela",
     txt:`„Ubio si prijatelja — to je najveća krivica koja se može imati."`,
-    useHtml:`Puškinov moralni komentar nakon Lenskove smrti. <em>Ne bijesni napad, nego tiha konstatacija</em>. Onjegin ne može pobjeći od ove krivice — ona ga progoni kroz ostatak romana. Za povezivanje s Dostojevskim (<b>Zločin i kazna</b> — obvezatno 2026), gdje je krivica centralna tema.` },
+    useHtml:`Puškinov moralni komentar nakon Lenskove smrti. <em>Ne bijesni napad, nego tiha konstatacija</em>. Onjegin ne može pobjeći od ove krivice — ona ga progoni kroz ostatak romana. Za povezivanje s Dostojevskim (<b>Zločin i kazna</b> — obvezatno 2027), gdje je krivica centralna tema.` },
 
   { id:"h06c31", cat:"onjegin", diff:"advanced", tez:[3],   mustKnow:false,
     author:"Puškin", work:"Evgenij Onjegin, II poglavlje — o Lenskom",
@@ -172,7 +172,7 @@ const CITATI = [
   { id:"h06c26", cat:"ruski", diff:"advanced", tez:[2], mustKnow:false,
     author:"Fjodor Dostojevski", work:"Puškinova govor (1880.)",
     txt:`„Tatjana je apoteoza ruske žene, tipična je do savršenstva… Ona je savršenija od Onjegina."`,
-    useHtml:`Dostojevski (autor <b>Zločina i kazne</b> — obvezatno 2026) eksplicitno komentira Puškinove likove u svom slavnom govoru u Moskvi. <em>Ključ za most H06 i Tezu 2.</em> Tatjanin moralni integritet antecedent je Sonji Marmeladove u Zločinu i kazni.` },
+    useHtml:`Dostojevski (autor <b>Zločina i kazne</b> — obvezatno 2027) eksplicitno komentira Puškinove likove u svom slavnom govoru u Moskvi. <em>Ključ za most H06 i Tezu 2.</em> Tatjanin moralni integritet antecedent je Sonji Marmeladove u Zločinu i kazni.` },
 
   { id:"h06c27", cat:"ruski", diff:"basic",    tez:[], mustKnow:false,
     author:"Apollon Grigorjev", work:"o Puškinu (1859.)",

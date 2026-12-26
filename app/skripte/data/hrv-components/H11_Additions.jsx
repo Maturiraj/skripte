@@ -126,7 +126,7 @@ const HR_REN_EVENTS = [
   { date: '1501.', major: true, title: 'Judita dovršena', desc: 'Prvi veliki hrvatski ep. Alegorija otpora i temelj renesansne poetike na narodnom jeziku.' },
   { date: '1507.', major: false, title: 'Ranjinin zbornik', desc: '820 pjesama dubrovačkih petrarkista — ključni izvor za razumijevanje rane lirike.' },
   { date: '1530.', major: false, title: 'Robinja — Lucić', desc: 'Prva hrvatska drama s razrađenom radnjom; važan most prema Držićevoj dramskoj liniji.' },
-  { date: '1550.', major: true, title: 'Novela od Stanca ★', desc: 'Farsa u 1 činu, 7 prizora. Obvezatno djelo 2026., pokladni kod kao ključ čitanja.' },
+  { date: '1550.', major: true, title: 'Novela od Stanca ★', desc: 'Farsa u 1 činu, 7 prizora. Obvezatno djelo 2027., pokladni kod kao ključ čitanja.' },
   { date: '1551.', major: false, title: 'Dundo Maroje', desc: 'Najstarija hrvatska prozna komedija; Dubrovnik ulazi u zrelu dramsku fazu.' },
   { date: '1556.', major: true, title: 'Ribanje + Skup', desc: 'Iste godine izlaze ključni tekstovi Hektorovića i Držića — vrhunac renesansne raznolikosti.' },
   { date: '1569.', major: false, title: 'Planine tiskane', desc: 'Prvi hrvatski roman potvrđuje zadarsku liniju renesanse i alegorijski diskurs.' },
@@ -161,7 +161,7 @@ export function CompareMarulićDržić() {
     ['Publika', 'Lokalna + europska (lat.)', 'Dubrovačka gradska publika'],
     ['Tradicija', 'Začinjavci + antički ep', "Commedia dell'arte + Plaut"],
     ['Stih', 'Dvostruko rim. dvanaesterac', 'Dvanaesterac + proza'],
-    ['Ispit', 'Judita za kontekst', 'Novela ★ obvezatno 2026.'],
+    ['Ispit', 'Judita za kontekst', 'Novela ★ obvezatno 2027.'],
   ];
 
   return (
@@ -403,7 +403,7 @@ export function AccordionEsejTezeH11() {
     <>
       <style>{CSS_SC11}</style>
       <div className="box-int" style={{ marginBottom: 14 }}>
-        <div className="box-int-lbl">Novela od Stanca je obvezatna za 2026., Judita je korisna za usporedni argument.</div>
+        <div className="box-int-lbl">Novela od Stanca je obvezatna za 2027., Judita je korisna za usporedni argument.</div>
         <div className="box-int-txt">Prebaci tab ovisno o tome radiš li standardni esej, usporedni argument ili napredni model razrade.</div>
       </div>
 
@@ -845,7 +845,7 @@ const H11A_AUTHORPROFILEMARINDRZICH11_HTML = `        <div class="author-card">
             <div class="ac-monogram">V</div>
             <div class="ac-meta">
               <div class="ac-name">Marin Držić — „Vidra"</div>
-              <div class="ac-dates">Dubrovnik · 1508.–1567. · ★ OBVEZATNO 2026.</div>
+              <div class="ac-dates">Dubrovnik · 1508.–1567. · ★ OBVEZATNO 2027.</div>
               <div class="ac-tags">
                 <span class="hchip re" style="font-size:8px">★ obvezatno</span>
                 <span class="hchip go" style="font-size:8px">komedija · farsa</span>
@@ -855,7 +855,7 @@ const H11A_AUTHORPROFILEMARINDRZICH11_HTML = `        <div class="author-card">
           <div class="ac-body">
             <p>Marin Držić smatra se <strong>najvećim hrvatskim dramaturgom i komediografom</strong>. Živio je burnim životom — student u Sieni, organist u Dubrovniku, putovao po Europi. Pisao je za dubrovačke pokladne svečanosti. Znan je i po tajnoj <b>Kosmografskoj poslanici</b> (1566.) — pismo Cosimu de' Medici u kojem traži vojnu pomoć za prevrat u Dubrovniku.</p>
             <div class="ac-works">
-              <div class="ac-works-lbl">Ključna djela — ★ Novela od Stanca obvezatna 2026.</div>
+              <div class="ac-works-lbl">Ključna djela — ★ Novela od Stanca obvezatna 2027.</div>
               <div class="ac-work-item">
                 <div class="ac-badge">🎭</div>
                 <div>
@@ -949,7 +949,7 @@ const H11A_NCVVO_AUTH_BOX_HTML = `        <div class="auth-box">
           <div class="auth-ico">📋</div>
           <div class="auth-body">
             <div class="auth-ttl">Što ispit traži od H11</div>
-            <div class="auth-txt">NCVVO provjerava: <strong>Marin Držić (Novela od Stanca)</strong> kao obvezatno djelo 2025./2026. Uz njega mogu se pojaviti pitanja o Marku Maruliću (<em>Judita</em>), Petru Hektoroviću (<em>Ribanje</em>), Petru Zoraniću (<em>Planine</em>) i petrarkistima (Menčetić, Džore Držić). Za esej: Novela od Stanca je ključan tekst — farsa, pokladna igra, kritika.</div>
+            <div class="auth-txt">NCVVO provjerava: <strong>Marin Držić (Novela od Stanca)</strong> kao obvezatno djelo 2026./2027. Uz njega mogu se pojaviti pitanja o Marku Maruliću (<em>Judita</em>), Petru Hektoroviću (<em>Ribanje</em>), Petru Zoraniću (<em>Planine</em>) i petrarkistima (Menčetić, Džore Držić). Za esej: Novela od Stanca je ključan tekst — farsa, pokladna igra, kritika.</div>
             <div class="auth-links">
               <a href="https://www.ncvvo.hr" target="_blank" rel="noopener" class="auth-link">ncvvo.hr</a>
               <a href="/skripte/hrv" class="auth-link">D11 · Novela od Stanca →</a>

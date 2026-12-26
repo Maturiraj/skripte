@@ -209,11 +209,11 @@ const POJMOVI = [
   /* ── DJELO (10) ── */
   { id:"h11p48", cat:"djelo", kw:"judita ep marulić 1501 1521 šest pjevanja 2126 dvanaesterac splitska čakavština alegorija",
     word:"Judita",
-    def:`Ep Marka Marulića. Dovršena <b>1501.</b>, tiskana 1521. 6 pjevanja, 2126 dvanaesteraca, splitska čakavština. Alegorija: Judita = Hrvatska; Oloferno = Turci. <em>★ OBVEZATNO 2026.</em>` },
+    def:`Ep Marka Marulića. Dovršena <b>1501.</b>, tiskana 1521. 6 pjevanja, 2126 dvanaesteraca, splitska čakavština. Alegorija: Judita = Hrvatska; Oloferno = Turci.` },
 
   { id:"h11p49", cat:"djelo", kw:"novela od stanca marin držić 1550 farsa pokladna igra čin prizori dvanaesterci",
     word:"Novela od Stanca",
-    def:`Marin Držić, <b>1550.</b> Farsa / pokladna igra. 1 čin, 7 prizora, dvanaesterci. Mladi nasamare Stanca. Opreke: mlado–staro, vlastela–seljak. <em>★ OBVEZATNO 2026.</em>` },
+    def:`Marin Držić, <b>1550.</b> Farsa / pokladna igra. 1 čin, 7 prizora, dvanaesterci. Mladi nasamare Stanca. Opreke: mlado–staro, vlastela–seljak. <em>★ OBVEZATNO 2027.</em>` },
 
   { id:"h11p50", cat:"djelo", kw:"planine zoranić roman mješavina proza stihovi 24 poglavlja perivoj od slave",
     word:"Planine (Zoranić)",

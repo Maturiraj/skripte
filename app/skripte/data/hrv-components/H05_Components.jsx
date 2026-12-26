@@ -191,7 +191,7 @@ export function AuthorCardGoethe({context='l0'}) {
               <span className="pill p-br" style={{fontSize:10}}>Sturm und Drang</span>
               <span className="pill p-go" style={{fontSize:10}}>Goetheovo doba</span>
               <span className="pill p-t" style={{fontSize:10}}>Faust · Werther</span>
-              {context==='l1'&&<div className="ac5-star">⭐ OBVEZATNO DJELO 2026</div>}
+              {context==='l1'&&<div className="ac5-star">⭐ OBVEZATNO DJELO 2027</div>}
             </div>
           </div>
         </div>
@@ -205,7 +205,7 @@ export function AuthorCardGoethe({context='l0'}) {
               <div>
                 <div className="ac5-work-title">Patnje mladog Werthera</div>
                 <div className="ac5-work-meta">1774. · EPISTOLARNI ROMAN · 4 TJEDNA PISANJA</div>
-                <div className="ac5-work-desc">98 pisama, ljubav, Weltschmerz, smrt. <strong>Obvezatno djelo 2026.</strong> 1. europski bestseller moderne ere — prouzročio val imitacijskih samoubojstava.</div>
+                <div className="ac5-work-desc">98 pisama, ljubav, Weltschmerz, smrt. <strong>Obvezatno djelo 2027.</strong> 1. europski bestseller moderne ere — prouzročio val imitacijskih samoubojstava.</div>
               </div>
             </div>
             <div className="ac5-work">

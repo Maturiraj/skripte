@@ -56,7 +56,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
       <input type="email" id="fb-email" class="modal-input" placeholder="tvoj@email.hr" autocomplete="email">
 
       <button type="submit" class="modal-submit" id="fb-submit" style="width:100%;margin-top:14px">Pošalji →</button>
-      <div class="modal-small" style="margin-top:10px">Tvoj e-mail čuvamo samo za odgovor. Ne šaljemo ništa drugo.</div>
+      <div class="modal-small" style="margin-top:10px">Poruka se šalje iz tvojeg programa za e-poštu na maturirajgreske@gmail.com.</div>
     </form>
   </div>
 </div>
@@ -136,32 +136,32 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
   <a class="sb-item" data-code="h27" href="/skripte/hrv/h27"><span class="sb-dot"></span>H27 · Školski esej</a>
   <a class="sb-item" aria-current="page" data-code="h28" href="/skripte/hrv/h28"><span class="sb-dot"></span>H28 · Sažetak</a>
 
-  <!-- ══ DODATNO — obvezatna djela (deep-dive za esej 2026 + čitanje) ══ -->
+  <!-- ══ DODATNO — obvezatna djela (deep-dive za esej 2027 + čitanje) ══ -->
   <div class="sb-era sb-era-d">// Dodatno · obvezatna djela</div>
   <div class="sb-d-meta">Deep-dive za esej (30 bod) + čitanje (20 bod)</div>
 
   <a class="sb-item sb-d" data-code="d01" href="/skripte/hrv"><span class="sb-dot"></span>D01 · Sofoklo · Antigona</a>
-  <a class="sb-item sb-d" data-code="d02" data-star="2026" href="/skripte/hrv"><span class="sb-dot"></span>D02 · Petrarca · izbor</a>
-  <a class="sb-item sb-d" data-code="d03" href="/skripte/hrv"><span class="sb-dot"></span>D03 · Shakespeare · Hamlet</a>
-  <a class="sb-item sb-d" data-code="d04" data-star="2026" href="/skripte/hrv"><span class="sb-dot"></span>D04 · Calderón · Život je san</a>
+  <a class="sb-item sb-d" data-code="d02" href="/skripte/hrv"><span class="sb-dot"></span>D02 · Petrarca · izbor</a>
+  <a class="sb-item sb-d" data-code="d03" data-star="2027" href="/skripte/hrv"><span class="sb-dot"></span>D03 · Shakespeare · Hamlet</a>
+  <a class="sb-item sb-d" data-code="d04" href="/skripte/hrv"><span class="sb-dot"></span>D04 · Calderón · Život je san</a>
   <a class="sb-item sb-d" data-code="d05" href="/skripte/hrv"><span class="sb-dot"></span>D05 · Molière · Škrtac</a>
-  <a class="sb-item sb-d" data-code="d06" data-star="2026" href="/skripte/hrv"><span class="sb-dot"></span>D06 · Goethe · Werther</a>
-  <a class="sb-item sb-d" data-code="d07" href="/skripte/hrv"><span class="sb-dot"></span>D07 · Dostojevski · Zločin i kazna</a>
+  <a class="sb-item sb-d" data-code="d06" href="/skripte/hrv"><span class="sb-dot"></span>D06 · Goethe · Werther</a>
+  <a class="sb-item sb-d" data-code="d07" data-star="2027" href="/skripte/hrv"><span class="sb-dot"></span>D07 · Dostojevski · Zločin i kazna</a>
   <a class="sb-item sb-d" data-code="d08" href="/skripte/hrv"><span class="sb-dot"></span>D08 · Kafka · Preobražaj</a>
-  <a class="sb-item sb-d" data-code="d09" href="/skripte/hrv"><span class="sb-dot"></span>D09 · Camus · Stranac</a>
+  <a class="sb-item sb-d" data-code="d09" data-star="2027" href="/skripte/hrv"><span class="sb-dot"></span>D09 · Camus · Stranac</a>
   <a class="sb-item sb-d" data-code="d10" href="/skripte/hrv"><span class="sb-dot"></span>D10 · Baudelaire · Cvjetovi zla</a>
-  <a class="sb-item sb-d" data-code="d11" href="/skripte/hrv"><span class="sb-dot"></span>D11 · Držić · Novela od Stanca</a>
+  <a class="sb-item sb-d" data-code="d11" data-star="2027" href="/skripte/hrv"><span class="sb-dot"></span>D11 · Držić · Novela od Stanca</a>
   <a class="sb-item sb-d" data-code="d12" href="/skripte/hrv"><span class="sb-dot"></span>D12 · Marulić · Judita</a>
   <a class="sb-item sb-d" data-code="d13" href="/skripte/hrv"><span class="sb-dot"></span>D13 · Gundulić · Dubravka</a>
   <a class="sb-item sb-d" data-code="d14" href="/skripte/hrv"><span class="sb-dot"></span>D14 · Mažuranić · Smail-aga</a>
   <a class="sb-item sb-d" data-code="d15" href="/skripte/hrv"><span class="sb-dot"></span>D15 · Šenoa · Prijan Lovro</a>
-  <a class="sb-item sb-d" data-code="d16" data-star="2026" href="/skripte/hrv"><span class="sb-dot"></span>D16 · Novak · Posljednji Stipančići</a>
+  <a class="sb-item sb-d" data-code="d16" href="/skripte/hrv"><span class="sb-dot"></span>D16 · Novak · Posljednji Stipančići</a>
   <a class="sb-item sb-d" data-code="d17" href="/skripte/hrv"><span class="sb-dot"></span>D17 · Kranjčević · poezija</a>
-  <a class="sb-item sb-d" data-code="d18" href="/skripte/hrv"><span class="sb-dot"></span>D18 · Matoš · izbor</a>
+  <a class="sb-item sb-d" data-code="d18" data-star="2027" href="/skripte/hrv"><span class="sb-dot"></span>D18 · Matoš · izbor</a>
   <a class="sb-item sb-d" data-code="d19" href="/skripte/hrv"><span class="sb-dot"></span>D19 · Nazor · poezija</a>
-  <a class="sb-item sb-d" data-code="d20" href="/skripte/hrv"><span class="sb-dot"></span>D20 · Šimić · poezija</a>
-  <a class="sb-item sb-d" data-code="d21" data-star="2026" href="/skripte/hrv"><span class="sb-dot"></span>D21 · Krleža · Glembajevi</a>
-  <a class="sb-item sb-d" data-code="d22" data-star="2026" href="/skripte/hrv"><span class="sb-dot"></span>D22 · Marinković · Kiklop</a>
+  <a class="sb-item sb-d" data-code="d20" data-star="2027" href="/skripte/hrv"><span class="sb-dot"></span>D20 · Šimić · poezija</a>
+  <a class="sb-item sb-d" data-code="d21" href="/skripte/hrv"><span class="sb-dot"></span>D21 · Krleža · Glembajevi</a>
+  <a class="sb-item sb-d" data-code="d22" href="/skripte/hrv"><span class="sb-dot"></span>D22 · Marinković · Kiklop</a>
 
   <div class="sb-footer" id="sb-footer">
     <span id="sb-footer-pos">28 / 28</span> · <span id="sb-footer-title">sažetak</span>
@@ -186,7 +186,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
   <!-- COUNTDOWN + ACTIONS -->
   <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:20px">
     <div class="countdown" style="margin-bottom:0">
-      ⏳ Do ispita HRV: <strong id="cd-days">—</strong> dana &nbsp;<span style="font-size:9px;color:var(--t3)">(15. 6. 2026.)</span>
+      ⏳ Do ispita HRV: <strong id="cd-days">—</strong> dana &nbsp;<span style="font-size:9px;color:var(--t3)">(16. 6. 2027.)</span>
     </div>
     <button type="button" class="fcb" onclick="window.print()" style="font-size:10px" title="Print / PDF (Ctrl+P)">🖨 Print</button>
     <button type="button" class="fcb" onclick="navigator.share?navigator.share({title:'H28 · Sažetak',url:window.location.href}):navigator.clipboard.writeText(window.location.href)" style="font-size:10px" title="Podijeli">📤 Dijeli</button>
@@ -636,7 +636,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
       </ul>
     </div>
 
-    <div class="sec-hdr mt-32"><div class="sec-line"></div><div class="sec-badge">⏱ Vremenska podjela · 60 min</div><div class="sec-line"></div></div>
+    <div class="sec-hdr mt-32"><div class="sec-line"></div><div class="sec-badge">⏱ Plan rada · oko 60 min (ispit traje 80 min)</div><div class="sec-line"></div></div>
     
     <div class="table-wrap">
       <table style="width:100%;border-collapse:collapse;font-family:var(--mono);font-size:12px">
@@ -1367,7 +1367,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
   <!-- ══ MODULE FOOTER (v3.6) ══ -->
   <footer class="mod-foot" role="contentinfo">
     <div class="foot-line"><b>Maturiraj.hr</b> · Hrvatski · H28 Sažetak</div>
-    <div class="foot-line">Autorski sadržaj · Usklađeno s <a href="https://www.ncvvo.hr/ispitni-katalozi-za-drzavnu-maturu-2025-2026/" target="_blank" rel="noopener noreferrer">NCVVO</a> ispitnim katalogom · Ažurirano <time datetime="2026-04-18">travanj 2026.</time></div>
+    <div class="foot-line">Autorski sadržaj · Usklađeno s <a href="https://www.ncvvo.hr/ispitni-katalozi-za-drzavnu-maturu-2026-2027/" target="_blank" rel="noopener noreferrer">NCVVO</a> ispitnim katalogom · Ažurirano <time datetime="2026-12-26">prosinac 2026.</time></div>
     <div class="foot-line foot-feedback">
       <span class="foot-fb-q">Imaš prijedlog ili si uočio grešku?</span>
       <button type="button" class="foot-fb-btn" onclick="openFeedbackModal()">📝 Prijavi →</button>
@@ -7004,10 +7004,7 @@ hr:not([class]){
 }
 `;
 const STYLES_CSS = SHARED_LANG_CSS + '\n' + CHAPTER_CSS_DELTA;
-const SCRIPTS_JS = `/* ══ SUPABASE CONFIG ══ */
-var SUPABASE_URL = 'https://your-project.supabase.co';
-var SUPABASE_ANON_KEY = 'your-anon-key-here';
-
+const SCRIPTS_JS = `
 var CURRENT_CHAPTER = {
   subject: 'hrvatski',
   code: 'h28',
@@ -7015,10 +7012,10 @@ var CURRENT_CHAPTER = {
 };
 /* ══ COUNTDOWN — sljedeći maturalni rok ══
    Konfigurabilno: promijeni datum ovdje za različite sezone.
-   Ljetni rok 2026: 8. lipnja 2026 (približno — NCVVO objavljuje točan datum)
+   Ljetni rok 2027.: test i sažetak 16. lipnja, esej 17. lipnja (izvor: NCVVO)
 ═════════════════════════════════════════════ */
-var MATURA_NEXT = new Date('2026-06-08T08:00:00+02:00');
-var MATURA_LABEL = 'Ljetna matura 2026';
+var MATURA_NEXT = new Date((window.__MT_MATURA||{}).dan1||'2027-06-16T09:00:00+02:00');
+var MATURA_LABEL = 'Ljetna matura 2027';
 
 function daysToMatura(){
   var now = new Date();
@@ -7132,84 +7129,7 @@ function closeFeedbackModal(){
 }
 
 function submitFeedback(ev){
-  ev.preventDefault();
-  var msgEl = document.getElementById('fb-message');
-  var emailEl = document.getElementById('fb-email');
-  var btn = document.getElementById('fb-submit');
-  var fbMsg = document.getElementById('fb-msg');
-  var typeEl = document.querySelector('input[name="fb-type"]:checked');
-
-  var message = (msgEl && msgEl.value || '').trim();
-  var email = (emailEl && emailEl.value || '').trim().toLowerCase();
-  var feedbackType = (typeEl && typeEl.value) || 'general';
-
-  if(message.length < 3){
-    if(fbMsg){fbMsg.className='modal-msg show error'; fbMsg.textContent='✗ Poruka mora imati barem 3 znaka.'}
-    return false;
-  }
-  if(message.length > 5000){
-    if(fbMsg){fbMsg.className='modal-msg show error'; fbMsg.textContent='✗ Poruka ne smije biti dulja od 5000 znakova.'}
-    return false;
-  }
-  if(email && !/^[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}$/i.test(email)){
-    if(fbMsg){fbMsg.className='modal-msg show error'; fbMsg.textContent='✗ E-mail adresa nije valjana.'}
-    return false;
-  }
-
-  btn.disabled = true;
-  btn.textContent = 'Šaljem...';
-  if(fbMsg) fbMsg.className = 'modal-msg';
-
-  var payload = {
-    p_message: message,
-    p_feedback_type: feedbackType,
-    p_email: email || null,
-    p_subject: CURRENT_CHAPTER.subject,
-    p_chapter_code: CURRENT_CHAPTER.code,
-    p_tab_index: (function(){ try{ return JSON.parse(localStorage.getItem('mt.hrv.h28.tab') || '0') }catch(e){return 0} })(),
-    p_url: window.location.href,
-    p_viewport_width: window.innerWidth,
-    p_viewport_height: window.innerHeight
-  };
-
-  if(SUPABASE_URL.indexOf('your-project') >= 0){
-    setTimeout(function(){
-      if(fbMsg){fbMsg.className='modal-msg show success'; fbMsg.textContent='✓ Hvala! Poruka primljena.'}
-      var form = document.getElementById('fb-form');
-      if(form) form.style.display = 'none';
-      if(typeof track === 'function') track('feedback_submit', {type: feedbackType, offline: true}, 'engagement');
-      setTimeout(closeFeedbackModal, 2400);
-    }, 600);
-    return false;
-  }
-
-  fetch(SUPABASE_URL + '/rest/v1/rpc/submit_feedback', {
-    method: 'POST',
-    headers: {
-      'apikey': SUPABASE_ANON_KEY,
-      'Authorization': 'Bearer ' + SUPABASE_ANON_KEY,
-      'Content-Type': 'application/json'
-    },
-    body: JSON.stringify(payload)
-  }).then(function(r){ return r.json() }).then(function(res){
-    if(res && res.success){
-      if(fbMsg){fbMsg.className='modal-msg show success'; fbMsg.textContent='✓ '+(res.message || 'Hvala! Primili smo tvoju poruku.')}
-      var form = document.getElementById('fb-form');
-      if(form) form.style.display = 'none';
-      if(typeof track === 'function') track('feedback_submit', {type: feedbackType, has_email: !!email}, 'engagement');
-      setTimeout(closeFeedbackModal, 2400);
-    } else {
-      if(fbMsg){fbMsg.className='modal-msg show error'; fbMsg.textContent='✗ '+((res && res.message) || 'Nešto je pošlo krivo. Pokušaj ponovo ili pošalji e-mail direktno.')}
-      btn.disabled = false;
-      btn.textContent = 'Pošalji →';
-    }
-  }).catch(function(){
-    if(fbMsg){fbMsg.className='modal-msg show error'; fbMsg.textContent='✗ Greška u mreži. Pošalji e-mail na maturirajgreske@gmail.com'}
-    btn.disabled = false;
-    btn.textContent = 'Pošalji →';
-  });
-
-  return false;
+  return window.__mtSubmitFeedback(ev);
 }
 
 
@@ -7227,8 +7147,8 @@ const CP_ITEMS=[
 ];
 
 const DIAG0_Q=[
-  {q:\`Koliko vremena imaš za pisanje sažetka na maturi?\`,o:[\`oko 60 minuta\`,\`4 sata\`],t:0,e:\`Sažetak ima zasebno vrijeme od oko 60 minuta. Esej dobiva 4 sata.\`},
-  {q:\`Koliko riječi treba imati sažetak na državnoj maturi 2026./2027.?\`,o:[\`200–250 riječi\`,\`350-450 riječi\`],t:0,e:\`Ispitna uputa za sažetak traži od 200 do 250 riječi.\`},
+  {q:\`Koliko vremena imaš za pisanje sažetka na maturi?\`,o:[\`80 minuta\`,\`4 sata\`],t:0,e:\`Druga ispitna cjelina, sažetak, traje 80 minuta. Esej traje 160 minuta.\`},
+  {q:\`Koliko riječi treba imati sažetak na državnoj maturi 2026./2027.?\`,o:[\`200–250 riječi\`,\`najmanje 440 riječi\`],t:0,e:\`Ispitna uputa za sažetak traži od 200 do 250 riječi.\`},
   {q:\`Koja je glavna razlika između sažetka i prepričavanja?\`,o:[\`Sažetak komprimira ključne ideje, prepričavanje slijedi originalnu strukturu\`,\`Nema razlike\`],t:0,e:\`Sažetak izvlači SAMO ključne ideje, ne slijedi original rečenicu po rečenicu.\`},
   {q:\`Smije li sažetak imati subjektivne komentare?\`,o:[\`NE — sažetak je objektivan\`,\`DA — moraš dati svoje mišljenje\`],t:0,e:\`Sažetak je strogo OBJEKTIVAN. Bez „mislim da", „po mom mišljenju", „autor je u pravu".\`},
   {q:\`Što je „plagijat" u sažetku?\`,o:[\`Doslovno preuzimanje 5+ riječi iz originala\`,\`Korištenje sinonima\`],t:0,e:\`Plagijat = kopiranje 5+ uzastopnih riječi. Sažetak mora biti tvojim riječima.\`},
@@ -7278,14 +7198,14 @@ function closeSb(){
    COUNTDOWN
 ═══════════════════════════════════ */
 (function(){
-  // Datum ispita Hrv. jezik — ljetni rok 2025./2026.
-  // Dan 1 (test + sažetak): 15. lipnja 2026.
-  // Dan 2 (esej):           16. lipnja 2026.
-  // Izvor: NCVVO kalendar 2025./2026.
+  // Datum ispita Hrv. jezik — ljetni rok 2026./2027.
+  // Dan 1 (test + sažetak): 16. lipnja 2027.
+  // Dan 2 (esej): 17. lipnja 2027.
+  // Izvor: NCVVO kalendar 2026./2027.
   const now=new Date();
   const todayLocal=new Date(now.getFullYear(),now.getMonth(),now.getDate());
-  const dan1=new Date(2026,5,15); // 15. lipnja 2026. — lokalno (month je 0-indexed!)
-  const dan2=new Date(2026,5,16); // 16. lipnja 2026.
+  const dan1=new Date((window.__MT_MATURA||{}).dan1||'2027-06-16T09:00:00+02:00'); // 16. lipnja 2027., 9.00
+  const dan2=new Date((window.__MT_MATURA||{}).dan2||'2027-06-17T09:00:00+02:00'); // 17. lipnja 2027., 9.00
   const target=todayLocal<=dan1?dan1:dan2; // Prikaži dan 1, pa dan 2
   const diff=Math.round((target-todayLocal)/(1000*60*60*24));
   const el=document.getElementById('cd-days');
@@ -7427,15 +7347,15 @@ const POJM_DATA2 = [
   {kat:'pismenost', term:\`Pravopis\`, def:\`Pravila o pisanju riječi. 20% bodova. Vidi H25.\`, star:true},
   {kat:'pismenost', term:\`Interpunkcija\`, def:\`Pravila o znakovima (zarez, točka, navodnici). Vidi H26.\`, star:true},
   {kat:'pismenost', term:\`Hrvatski navodnici\`, def:\`Standard: „..." (dolje gore). Engleski "..." je greška.\`, star:true},
-  {kat:'pismenost', term:\`Lektura\`, def:\`Pažljiva revizija sažetka prije predaje. 10 min od 60 min.\`, star:true},
+  {kat:'pismenost', term:\`Lektura\`, def:\`Pažljiva revizija sažetka prije predaje. Ostavi barem 10 od 80 minuta.\`, star:true},
   {kat:'pismenost', term:\`Citiranje\`, def:\`Doslovno preuzimanje samo iznimno, u navodnicima „...". Default: parafraziraj.\`, star:false},
   
   // OCJENJIVANJE (5)
   {kat:'ocjena', term:\`NCVVO\`, def:\`Nacionalni centar za vanjsko vrednovanje obrazovanja. Provodi maturu.\`, star:false},
   {kat:'ocjena', term:\`Bodovi za sažetak\`, def:\`Sažetak nosi ~15-20% bodova mature iz hrvatskog. Esej 40%.\`, star:true},
-  {kat:'ocjena', term:\`Vrijeme za sažetak\`, def:\`60 minuta na maturi. Podjela: 15 min čitanje + 35 min pisanje + 10 min revizija.\`, star:true},
+  {kat:'ocjena', term:\`Vrijeme za sažetak\`, def:\`80 minuta na maturi. Prijedlog: 15 min čitanje + 10 min bilješke + 35 min pisanje + 20 min revizija.\`, star:true},
   {kat:'ocjena', term:\`Kriteriji ocjenjivanja\`, def:\`Vjernost (25%) + Parafraziranje (25%) + Objektivnost (20%) + Kompresija (15%) + Stil (15%).\`, star:true},
-  {kat:'ocjena', term:\`Sažetak vs esej\`, def:\`Sažetak = TUĐE ideje, objektivno, 200–250r, 1h. Esej = VLASTITE ideje, argumentirano, 350-450r, 4h.\`, star:true},
+  {kat:'ocjena', term:\`Sažetak vs esej\`, def:\`Sažetak = TUĐE ideje, objektivno, 200–250r, 80 min. Esej = VLASTITE ideje, argumentirano, najmanje 440r, 160 min.\`, star:true},
 ];let pojm2Active = 'all';
 let pojm2Mode = 'grid';
 let pj2Data = [];
@@ -10373,36 +10293,11 @@ async function aiAsk(){
   answerEl.scrollIntoView({behavior:'smooth', block:'nearest'});
   
   try {
-    const response = await fetch("https://api.anthropic.com/v1/messages", {
-      method: "POST",
-      headers: {"Content-Type": "application/json"},
-      body: JSON.stringify({
-        model: "claude-sonnet-4-20250514",
-        max_tokens: 1000,
-        system: \`Ti si AI profesor hrvatskog jezika specijaliziran za SINTAKSU za srednjoškolce pred maturom. Odgovaraj točno, jasno, s konkretnim primjerima na hrvatskom. Strukturiraj odgovor: 1) kratka definicija, 2) ključno pravilo, 3) 2-3 primjera s objašnjenjima, 4) trik za maturu. Maksimalno 200 riječi. Koristi <strong> za naglašavanje, <em> za primjere. Ne koristi markdown ## ili **. Specijalizacija: rečenični članovi (SPO-AAP), vrste rečenica, složene rečenice (nezavisno + zavisno, 6+12 vrsta), interpunkcija, veznici.\`,
-        messages: [{role: "user", content: question}]
-      })
+    const text = await window.__mtAiAsk({
+      system: \`Ti si AI profesor hrvatskog jezika specijaliziran za SINTAKSU za srednjoškolce pred maturom. Odgovaraj točno, jasno, s konkretnim primjerima na hrvatskom. Strukturiraj odgovor: 1) kratka definicija, 2) ključno pravilo, 3) 2-3 primjera s objašnjenjima, 4) trik za maturu. Maksimalno 200 riječi. Koristi <strong> za naglašavanje, <em> za primjere. Ne koristi markdown ## ili **. Specijalizacija: rečenični članovi (SPO-AAP), vrste rečenica, složene rečenice (nezavisno + zavisno, 6+12 vrsta), interpunkcija, veznici.\`,
+      content: question
     });
-    
-    if(!response.ok){
-      throw new Error(\`API error: \${response.status}\`);
-    }
-    
-    const data = await response.json();
-    const text = data.content
-      .filter(b => b.type === 'text')
-      .map(b => b.text)
-      .join('\\n');
-    
-    // Safe render — only allow specific HTML tags
-    const safe = text
-      .replace(/&/g, '&amp;')
-      .replace(/</g, '&lt;')
-      .replace(/>/g, '&gt;')
-      .replace(/&lt;strong&gt;/g, '<strong>').replace(/&lt;\\/strong&gt;/g, '</strong>')
-      .replace(/&lt;em&gt;/g, '<em>').replace(/&lt;\\/em&gt;/g, '</em>')
-      .replace(/&lt;br\\s*\\/?&gt;/g, '<br>')
-      .replace(/\\n/g, '<br>');
+    const safe = window.__mtSafeHtml(text);
     
     answerTextEl.innerHTML = safe;
     
@@ -10417,8 +10312,8 @@ async function aiAsk(){
     
   } catch(err){
     answerTextEl.innerHTML = \`<div style="color:var(--red);padding:12px;background:rgba(224,82,82,.06);border-left:3px solid var(--red);border-radius:var(--r1)">
-      <strong>⚠ Greška:</strong> AI tutor trenutno nije dostupan. Pokušaj ponovo za nekoliko sekundi.<br>
-      Ako problem potraje, koristi <strong>Sintaktički parser</strong> iznad ili se obrati na Maturiraj.hr help.
+      <strong>⚠ Greška:</strong> \${window.__mtSafeHtml(err.message)}<br>
+      U međuvremenu koristi <strong>Sintaktički parser</strong> iznad.
     </div>\`;
     console.error('AI error:', err);
   }
@@ -12005,9 +11900,9 @@ if(document.readyState === 'loading'){
 // ═══════════════════════════════════
 const INTERP_QS = [
   // ━━━ 4 KORAKA (10) ━━━
-  {cat:'koraci', q:\`Koliko vremena ide na čitanje polaznog teksta?\`, opts:[\`15 minuta od 60\`, \`5 minuta od 60\`], correct:0, e:\`15 min za 2 čitanja: brzo + sporo s podvlačenjem.\`},
+  {cat:'koraci', q:\`Koliko vremena ide na čitanje polaznog teksta?\`, opts:[\`Oko 15 minuta od 80\`, \`Oko 5 minuta od 80\`], correct:0, e:\`15 min za 2 čitanja: brzo + sporo s podvlačenjem.\`},
   {cat:'koraci', q:\`Koje je 2. čitanje?\`, opts:[\`Sporo, s olovkom, podvlačenje ključnog\`, \`Brzo skeniranje za glavni dojam\`], correct:0, e:\`1. = brzo za smisao, 2. = sporo s podvlačenjem.\`},
-  {cat:'koraci', q:\`Koliko ide na pisanje samog sažetka?\`, opts:[\`30 minuta\`, \`60 minuta\`], correct:0, e:\`Pisanje 30 min, ostaje 10 min za reviziju.\`},
+  {cat:'koraci', q:\`Koliko ide na pisanje samog sažetka?\`, opts:[\`30 minuta\`, \`60 minuta\`], correct:0, e:\`Pisanje 30 min, a na ispitu od 80 minuta ostaje dovoljno i za reviziju.\`},
   {cat:'koraci', q:\`Što je 5W + H tehnika?\`, opts:[\`Tko/što/kad/gdje/zašto/kako\`, \`Stilske figure u tekstu\`], correct:0, e:\`5W+H je standardna tehnika identifikacije glavnih ideja.\`},
   {cat:'koraci', q:\`Najpodcijenjeni korak je:\`, opts:[\`Revizija (10 min)\`, \`Pisanje (30 min)\`], correct:0, e:\`10 min revizije ispravlja većinu pravopisnih i interpunkcijskih grešaka.\`},
   {cat:'koraci', q:\`Što identificiraš u 2. koraku?\`, opts:[\`Glavne ideje (vs sporedne)\`, \`Stilske figure originala\`], correct:0, e:\`Selekcija glavnih od sporednih ideja je ključna vještina.\`},
@@ -12262,7 +12157,7 @@ let wsState = {
   currentTopicId: null,
   timerActive: false,
   timerStart: null,
-  timerDuration: 3600,
+  timerDuration: 4800,
   timerInterval: null,
   autoSaveInterval: null
 };
@@ -12580,7 +12475,7 @@ function wsRenderWorkspace(topicId){
           
           <!-- TIMER CONTROLS -->
           <div class="ws-timer-buttons">
-            <button type="button" class="ws-timer-btn" onclick="wsSetTimer(3600, this)">1h</button>
+            <button type="button" class="ws-timer-btn" onclick="wsSetTimer(4800, this)">80min</button>
             <button type="button" class="ws-timer-btn" onclick="wsSetTimer(2400, this)">40min</button>
             <button type="button" class="ws-timer-btn" onclick="wsSetTimer(1800, this)">30min</button>
             <button type="button" class="ws-timer-btn" id="ws-timer-toggle" onclick="wsToggleTimer()">▶ Start</button>
@@ -12954,7 +12849,7 @@ function wsLoadTimer(){
     if(stored){
       const state = JSON.parse(stored);
       if(state.topicId === wsState.currentTopicId){
-        wsState.timerDuration = state.duration || 3600;
+        wsState.timerDuration = state.duration || 4800;
         wsState.timerStart = state.start;
         wsState.timerActive = state.active;
         if(wsState.timerActive){
@@ -13331,13 +13226,13 @@ if(document.readyState === 'loading'){
 // ═══════════════════════════════════
 
 const AI_FEEDBACK_STORAGE_KEY = 'mt.hrv.h28.ai_feedback_history';
-const PRO_MODE_KEY = 'mt.hrv.pro_mode';
+const PRO_MODE_KEY = 'mt.pro_mode';
 const AI_DAILY_USAGE_KEY = 'mt.hrv.h28.ai_daily_usage';
 
-// Tier limits (mock-up)
+// Lokalni dnevni limit; stvarni provjerava /api/ai
 const TIER_LIMITS = {
   free: 0,        // No AI feedback
-  standard: 10,   // 10 calls/day
+  standard: 0,    // /api/ai traži Pro
   pro: 30         // 30 calls/day
 };
 
@@ -13348,7 +13243,7 @@ function aiIsProMode(){
   }
   // Fallback to legacy localStorage
   try {
-    return localStorage.getItem(PRO_MODE_KEY) === 'true' || localStorage.getItem(PRO_MODE_KEY) === 'standard';
+    return ['standard', 'pro'].includes(localStorage.getItem(PRO_MODE_KEY));
   } catch(e) { return false; }
 }
 
@@ -13386,32 +13281,6 @@ function aiIncrementUsage(){
   return usage.count;
 }
 
-function aiToggleProMode(){
-  // Open paywall via MT.Tier if available
-  if (typeof window.MT !== 'undefined' && window.MT.Tier) {
-    if (window.MT.Tier.getTier() === 'pro') {
-      // Already Pro — re-render
-      if (typeof aiRenderPanel === 'function') aiRenderPanel();
-      return;
-    }
-    window.MT.Tier.showPaywall({
-      feature: 'AI Feedback za sažetak',
-      requiredTier: 'pro',
-      reason: 'tier_locked'
-    });
-    return;
-  }
-  // Legacy fallback
-  const isPro = aiIsProMode();
-  try {
-    if(isPro){
-      localStorage.removeItem(PRO_MODE_KEY);
-    } else {
-      localStorage.setItem(PRO_MODE_KEY, 'true');
-    }
-  } catch(e){}
-  if (typeof aiRenderPanel === 'function') aiRenderPanel();
-}
 
 function aiRenderPanel(){
   const wrap = document.getElementById('ai-feedback-wrap');
@@ -13422,8 +13291,8 @@ function aiRenderPanel(){
   const limit = TIER_LIMITS[tier] || 0;
   const remaining = limit - usage.count;
   
-  if(tier === 'free'){
-    // FREE — show Pro CTA
+  if(tier !== 'pro'){
+    // Bez paketa Pro
     wrap.innerHTML = \`
       <div class="ai-cta">
         <div class="ai-cta-pill">⭐ PRO FEATURE</div>
@@ -13435,13 +13304,10 @@ function aiRenderPanel(){
           <div class="ai-cta-feature">✓ Detaljna analiza po 5 kategorija</div>
           <div class="ai-cta-feature">✓ Konkretne preporuke (ne samo generike)</div>
           <div class="ai-cta-feature">✓ Procjena ocjene</div>
-          <div class="ai-cta-feature">✓ Standard: 10 / Pro: 30 feedback-ova dnevno</div>
+          <div class="ai-cta-feature">✓ Uključeno u paket Pro</div>
         </div>
-        <button type="button" class="nb-btn primary ai-cta-btn" onclick="alert('🚧 Pretplata u izradi.\\n\\nUskoro: Standard 9.99€/mj · Pro 19.99€/mj')">
+        <button type="button" class="nb-btn primary ai-cta-btn" onclick="window.location.href='/pretplata'">
           ⭐ Pretplati se za Pro
-        </button>
-        <button type="button" class="ai-cta-test-btn" onclick="aiToggleProMode()">
-          🧪 Test: Toggle Pro mode (developer)
         </button>
       </div>
     \`;
@@ -13464,9 +13330,6 @@ function aiRenderPanel(){
       <div class="ai-panel-action">
         <button type="button" class="nb-btn primary ai-panel-btn" onclick="aiRunFeedback()" \${remaining <= 0 ? 'disabled' : ''}>
           \${remaining > 0 ? '🤖 Pokreni AI feedback' : '⛔ Iskorišten dnevni limit'}
-        </button>
-        <button type="button" class="ai-cta-test-btn" onclick="aiToggleProMode()">
-          🧪 Toggle tier (developer)
         </button>
       </div>
       
@@ -13592,34 +13455,15 @@ Word count: \${wordCount}
 ESEJ:
 \${essay.text}
 
-Daj feedback po kriterijima. SAMO JSON u traženom formatu.\`;
+Daj feedback po kriterijima. SAMO JSON u traženom formatu, ukupno najviše 250 riječi.\`;
 
-    // 🚨 PRODUCTION TODO: Move this fetch to backend proxy (Next.js /api/ai-feedback)
-    // Current: API call from browser would expose API key in production.
-    // Plan: Next.js API route → Supabase tier check → proxy to Anthropic API → return result
-    const response = await fetch('https://api.anthropic.com/v1/messages', {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({
-        model: 'claude-sonnet-4-20250514',
-        max_tokens: 1500,
-        system: systemPrompt,
-        messages: [{ role: 'user', content: userPrompt }]
-      })
-    });
-    
-    if(!response.ok){
-      throw new Error('API request failed: ' + response.status);
-    }
-    
-    const data = await response.json();
-    const rawText = data.content.map(b => b.text || '').join('').trim();
+    const rawText = await window.__mtAiAsk({ system: systemPrompt, content: userPrompt });
     
     // Extract JSON
     let feedback;
     try {
       const cleanedText = rawText.replace(/\`\`\`json|\`\`\`/g, '').trim();
-      feedback = JSON.parse(cleanedText);
+      feedback = JSON.parse(cleanedText, (key, value) => typeof value === 'string' ? window.__mtSafeHtml(value) : value);
     } catch(parseErr){
       throw new Error('Ne mogu parsirati AI odgovor: ' + parseErr.message);
     }
@@ -13651,7 +13495,7 @@ Daj feedback po kriterijima. SAMO JSON u traženom formatu.\`;
     resultEl.innerHTML = \`
       <div class="ai-error">
         <div class="ai-error-title">❌ Greška pri AI feedback-u</div>
-        <div class="ai-error-msg">\${err.message}</div>
+        <div class="ai-error-msg">\${window.__mtSafeHtml(err.message)}</div>
         <div class="ai-error-hint">Provjeri internet vezu ili pokušaj kasnije.</div>
       </div>
     \`;
@@ -14145,7 +13989,7 @@ let sumState = {
   showOriginal: true,
   timerActive: false,
   timerStart: null,
-  timerDuration: 3600,
+  timerDuration: 4800,
   timerInterval: null,
   autoSaveInterval: null,
   plagiarismCheck: null,
@@ -14383,7 +14227,7 @@ function sumRenderWorkspace(textId){
           </div>
           
           <div class="sum-timer-row">
-            <span class="sum-timer-label">⏱ Timer (1h):</span>
+            <span class="sum-timer-label">⏱ Timer (80 min):</span>
             <span class="sum-timer-display" id="sum-timer-display">00:00</span>
             <button type="button" class="sum-timer-btn" id="sum-timer-toggle" onclick="sumToggleTimer()">▶ Start</button>
           </div>
@@ -14732,7 +14576,7 @@ function sumCloseModel(){
   if(modal) modal.style.display = 'none';
 }
 
-// TIMER (1h optional)
+// TIMER (80 min)
 function sumToggleTimer(){
   if(sumState.timerActive){
     if(sumState.timerInterval){ clearInterval(sumState.timerInterval); sumState.timerInterval = null; }
@@ -14795,7 +14639,7 @@ function sumLoadTimer(){
     if(stored){
       const state = JSON.parse(stored);
       if(state.textId === sumState.currentTextId){
-        sumState.timerDuration = state.duration || 3600;
+        sumState.timerDuration = state.duration || 4800;
         sumState.timerStart = state.start;
         sumState.timerActive = state.active;
         if(sumState.timerActive){
@@ -15051,17 +14895,6 @@ if(document.readyState === 'loading'){
   }
 
   /**
-   * Toggle tier (free → standard → pro → free)
-   * Koristi se u dev mode-u.
-   */
-  function toggleTier() {
-    const current = getTier();
-    const next = current === 'free' ? 'standard' : (current === 'standard' ? 'pro' : 'free');
-    setTier(next);
-    return next;
-  }
-
-  /**
    * Provjerava ima li korisnik feature.
    * @param {string} feature - npr 'ai_feedback', 'all_simulators'
    * @returns {boolean}
@@ -15276,10 +15109,6 @@ if(document.readyState === 'loading'){
         
         <div class="mt-paywall-footer">
           <a href="/pretplata" class="mt-paywall-link">Vidi sve tier opcije →</a>
-          <span class="mt-paywall-divider">·</span>
-          <button type="button" class="mt-paywall-link mt-paywall-link-btn" onclick="MT.Tier.toggleTierDevMode()">
-            🧪 Dev: Toggle tier (trenutno: \${getTier().toUpperCase()})
-          </button>
         </div>
       </div>
     \`;
@@ -15299,24 +15128,8 @@ if(document.readyState === 'loading'){
     }
   }
 
-  function subscribe(tier) {
-    // 🚨 PRODUCTION TODO: Stripe Checkout integration
-    // Plan: Stripe Checkout Session → success_url: /pretplata/success?tier=X
-    // Backend writes to Supabase user_subscriptions, then redirects back
-    
-    // For now: mock behavior — set tier, close paywall, reload
-    if (confirm(\`🚧 Pretplata u izradi (Stripe checkout uskoro).\\n\\nMock: Postaviti tier na \${tier === 'pro' ? 'Pro 19,99€' : 'Standard 9,99€'}/mj?\\n\\nKliknite OK za mock pretplatu.\`)) {
-      setTier(tier);
-      closePaywall();
-      location.reload();
-    }
-  }
-
-  function toggleTierDevMode() {
-    const next = toggleTier();
-    alert(\`🧪 Dev mode — tier postavljen na: \${next.toUpperCase()}\`);
-    closePaywall();
-    location.reload();
+  function subscribe() {
+    window.location.href = '/pretplata';
   }
 
   // ════════════════════════════════════════════════
@@ -15366,7 +15179,6 @@ if(document.readyState === 'loading'){
     // Core
     getTier,
     setTier,
-    toggleTier,
     getTierConfig,
     
     // Features
@@ -15383,7 +15195,6 @@ if(document.readyState === 'loading'){
     showPaywall,
     closePaywall,
     subscribe,
-    toggleTierDevMode,
     
     // UI
     injectSidebarBadge,

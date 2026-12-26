@@ -53,7 +53,7 @@ const H16A_AUTHORPROFILEH16KRLEZA_HTML = `    <div class="author-card">
             <div>
               <div class="ac-work-title">Gospoda Glembajevi</div>
               <div class="ac-work-meta">1928., DHK · Drama u 3 čina · Praizvedba HNK 14.II.1929.</div>
-              <div class="ac-work-desc">„Drama u tri čina iz života jedne agramerske patricijske obitelji". Psihološko-socijalna drama o jednoj noći 1913. — propast bankarske obitelji Glembay. Glavni lik: <strong>Leone Glembay</strong>. Klasično jedinstvo mjesta/vremena/radnje. Uzor: Henrik Ibsen. <strong>★ ispitno djelo za maturu 2026.</strong></div>
+              <div class="ac-work-desc">„Drama u tri čina iz života jedne agramerske patricijske obitelji". Psihološko-socijalna drama o jednoj noći 1913. — propast bankarske obitelji Glembay. Glavni lik: <strong>Leone Glembay</strong>. Klasično jedinstvo mjesta/vremena/radnje. Uzor: Henrik Ibsen. <strong>★ obvezatno djelo za čitanje 2027.</strong></div>
             </div>
           </div>
           <div class="ac-work-item">

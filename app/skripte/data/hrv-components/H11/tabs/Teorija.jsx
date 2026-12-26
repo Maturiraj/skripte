@@ -155,7 +155,7 @@ export default function Teorija({ onTabSwitch }) {
           <div className="auth-ico">📋</div>
           <div className="auth-body">
             <div className="auth-ttl">Što ispit traži od H11</div>
-            <div className="auth-txt">NCVVO provjerava: <strong>Marin Držić (Novela od Stanca)</strong> kao obvezatno djelo 2025./2026. Uz njega mogu se pojaviti pitanja o Marku Maruliću (<em>Judita</em>), Petru Hektoroviću (<em>Ribanje</em>), Petru Zoraniću (<em>Planine</em>) i petrarkistima (Menčetić, Džore Držić). Za esej: Novela od Stanca je ključan tekst — farsa, pokladna igra, kritika.</div>
+            <div className="auth-txt">NCVVO provjerava: <strong>Marin Držić (Novela od Stanca)</strong> kao obvezatno djelo 2026./2027. Uz njega mogu se pojaviti pitanja o Marku Maruliću (<em>Judita</em>), Petru Hektoroviću (<em>Ribanje</em>), Petru Zoraniću (<em>Planine</em>) i petrarkistima (Menčetić, Džore Držić). Za esej: Novela od Stanca je ključan tekst — farsa, pokladna igra, kritika.</div>
             <div className="auth-links">
               <a href="https://www.ncvvo.hr" target="_blank" rel="noopener" className="auth-link">ncvvo.hr</a>
               <a href="Maturiraj_Hrvatski_D11.html" className="auth-link">D11 · Novela od Stanca →</a>
@@ -170,7 +170,7 @@ export default function Teorija({ onTabSwitch }) {
           <div style={{'fontFamily':'var(--display)','fontSize':'10px','fontWeight':'700','letterSpacing':'2px','textTransform':'uppercase','color':'var(--bronze)','marginBottom':'12px'}}>⚡ MUST-KNOW — Minimalni set za maturu</div>
           <div style={{'display':'grid','gridTemplateColumns':'1fr 1fr','gap':'8px','fontFamily':'var(--serif)','fontSize':'13px','color':'var(--t2)','lineHeight':'1.5'}}>
             <div><b style={{'color':'var(--gold)'}}>Marulić</b> · Split · 1450.–1524.<br />Judita 1501./1521. · 6 pjevanja · 2126 dvanaesteraca<br /><em>Oloferno = Turci; Judita = Hrvatska</em></div>
-            <div><b style={{'color':'var(--gold)'}}>Marin Držić</b> · Dubrovnik · 1508.–1567.<br />Novela od Stanca 1550. · 1 čin 7 prizora<br /><em>farsa · mlado vs staro · obvezatno 2026.</em></div>
+            <div><b style={{'color':'var(--gold)'}}>Marin Držić</b> · Dubrovnik · 1508.–1567.<br />Novela od Stanca 1550. · 1 čin 7 prizora<br /><em>farsa · mlado vs staro · obvezatno 2027.</em></div>
             <div><b style={{'color':'var(--gold)'}}>Hektorović</b> · Hvar · 1487.–1572.<br />Ribanje 1556. · ep/putopis/ekloga/poslanica<br /><em>bugarštice · realizam · Hvar→Brač→Šolta</em></div>
             <div><b style={{'color':'var(--gold)'}}>Zoranić</b> · Zadar · ~1508.–1569.<br />Planine ~1543./1569. · 24 poglavlja · proza+stih<br /><em>Perivoj od Slave · rasuta bašćina · prvi hrv. roman</em></div>
             <div><b style={{'color':'var(--gold)'}}>Menčetić</b> · Dubrovnik · 1457.–1527.<br />Blažen čas i hip · I. gen. petrarkizma<br /><em>svi stadiji ljubavi · dvostruki dvanaesterac</em></div>
@@ -275,7 +275,7 @@ export default function Teorija({ onTabSwitch }) {
             <div className="tl-body">
               <div className="tl-year">1508.–1567.</div>
               <div className="tl-title">Marin Držić — „Vidra" — najveći hrv. dramaturg</div>
-              <div className="tl-desc">Dubrovnik. <em>Novela od Stanca</em> (1550.) — farsa, pokladna igra. <em>Dundo Maroje</em> (1551.) — najstarija hrv. prozna drama. <em>Skup</em> (1556.) — komedija po uzoru na Plauta. <strong>Obvezatno 2026.</strong></div>
+              <div className="tl-desc">Dubrovnik. <em>Novela od Stanca</em> (1550.) — farsa, pokladna igra. <em>Dundo Maroje</em> (1551.) — najstarija hrv. prozna drama. <em>Skup</em> (1556.) — komedija po uzoru na Plauta. <strong>Obvezatno 2027.</strong></div>
             </div>
           </div>
 
@@ -575,7 +575,7 @@ export default function Teorija({ onTabSwitch }) {
           <div className="cr"><div className="ck go" style={{'minWidth':'80px'}}>PISAC</div><div className="cv"><b>Petar Hektorović</b> · Hvar · 1487.–1572.<br /><em>Ribanje i ribarsko prigovaranje</em> (1556.) — ep/putopis/ekloga/poslanica. Zapisuje bugarštice i narodne pjesme. Put Hvar–Brač–Šolta.</div></div>
           <div className="cr"><div className="ck t" style={{'minWidth':'80px'}}>PISAC</div><div className="cv"><b>Petar Zoranić</b> · Zadar · ~1508.–1569.<br /><em>Planine</em> (nastale oko 1543., tisk. 1569.) — prvi hrv. roman. 24 poglavlja, mješavina proze i stiha. <em>Perivoj od Slave</em> — alegorija hrv. književnosti. Motiv „rasute bašćine".</div></div>
           <div className="cr"><div className="ck pa" style={{'minWidth':'80px'}}>PISAC</div><div className="cv"><b>Hanibal Lucić</b> · Hvar · 1485.–1553.<br /><em>Jur nijedna na svit vila</em> — lirika u osmercima, 10 strofa. <em>Robinja</em> (1530.) — prva hrv. svjetovna drama, 3 čina.</div></div>
-          <div className="cr"><div className="ck re" style={{'minWidth':'80px'}}>PISAC</div><div className="cv"><b>Marin Držić</b> · Dubrovnik · 1508.–1567. · zvan „Vidra"<br /><em>Novela od Stanca</em> (1550.) — farsa/pokladna igra, 1 čin 7 prizora, dvanaesterci. <em>Dundo Maroje</em> (1551.) — prozna komedija, 5 činova. <em>Skup</em> (1556.) — po Plautu. <strong>★ OBVEZATNO 2026.</strong></div></div>
+          <div className="cr"><div className="ck re" style={{'minWidth':'80px'}}>PISAC</div><div className="cv"><b>Marin Držić</b> · Dubrovnik · 1508.–1567. · zvan „Vidra"<br /><em>Novela od Stanca</em> (1550.) — farsa/pokladna igra, 1 čin 7 prizora, dvanaesterci. <em>Dundo Maroje</em> (1551.) — prozna komedija, 5 činova. <em>Skup</em> (1556.) — po Plautu. <strong>★ OBVEZATNO 2027.</strong></div></div>
         </div>
 
         {/* SEC 05a — Književna središta */}
@@ -782,7 +782,7 @@ export default function Teorija({ onTabSwitch }) {
           <div className="box-int-txt">
             <b>Čitanje književnog teksta:</b> Ulomak iz Novele od Stanca (obvezatno!), eventualno ulomak iz Judite ili Planina. 5 pitanja višestrukoga izbora — razumijevanje, preneseno značenje, stilska sredstva.<br />
             <b>Teorija i povijest književnosti:</b> Definicija petrarkizma, bugarštica, pastorala, farsa, dvostruki dvanaesterac. Tko je autor kojeg djela. Koje je književno razdoblje.<br />
-            <b>Školski esej:</b> Za 2026. esej NE može biti o Juditi (nije na popisu). Ali Novela od Stanca <em>nije</em> na popisu eseja — esej je o: Calderón, Goethe, Krleža, Marinković, Novak, Petrarca. H11 se može koristiti za <em>kontekstualizaciju</em> (usporedba s Marulićem ili Zoranićem unutar eseja o drugom djelu).
+            <b>Školski esej:</b> Novela od Stanca <strong>jest</strong> među šest djela za esej 2027. Judita nije. Ostala su djela: Stranac, Zločin i kazna, Matoševe novele, Hamlet i Šimićeva poezija. Marulića i Zoranića iz H11 možeš koristiti za <em>kontekstualizaciju</em> u eseju o Držiću.
           </div>
         </div>
 
@@ -974,7 +974,7 @@ export default function Teorija({ onTabSwitch }) {
             </div>
           </details>
           <details className="scene">
-            <summary className="scene-sum"><div className="scene-num">D</div><div className="scene-ttl">Marin Držić — <em>Vidra · ★ obvezatno 2026.</em></div><div className="scene-meta">DUBROVNIK · 1508.–1567.</div></summary>
+            <summary className="scene-sum"><div className="scene-num">D</div><div className="scene-ttl">Marin Držić — <em>Vidra · ★ obvezatno 2027.</em></div><div className="scene-meta">DUBROVNIK · 1508.–1567.</div></summary>
             <div className="scene-body">
               <div className="scene-quote">Dubrovački komediograf (nadimak „Vidra"). Novela od Stanca (1550.): farsa, 1 čin, 7 prizora, dvanaesterci, ★ obvezatno. Dundo Maroje (1551.): najstarija hrv. prozna drama, 5 čin., kraj nedostaje (Kombol). Skup (1556.): po Plautovoj Aululariji. Kosmografska poslanica (1566.): tajna poruka Medicijima. Umire sam u Veneciji 1567.</div>
               <div className="scene-why"><b>Na prstu:</b> Dubrovnik · Vidra · Novela 1550. ★ · 1 čin 7 prizora · Dundo 1551. proza · Skup Plaut · Kosmografska · Venecija 1567.</div>
@@ -1049,7 +1049,7 @@ export default function Teorija({ onTabSwitch }) {
           <div className="cr"><div className="ck pa">Lucić — Robinja + lirika</div><div className="cv">Robinja (1530.): prva hrv. drama s razrađenom radnjom, tema ropstva, moral. Jur nijedna: osmesterac, II. gen.</div><div className="cv">II. gen., osmesterac, prva hrv. drama, neoplatonizam</div></div>
           <div className="cr"><div className="ck g">Hektorović — Ribanje</div><div className="cv">Trodnevni putopis Hvar→Brač→Šolta. Bilježi bugarštice (Nikola Zet). Realizam ne alegorija. Ep+putopis+ekloga+poslanica.</div><div className="cv">Bugarštica, realizam, otium, Tvrdalj, Nikola Zet</div></div>
           <div className="cr"><div className="ck br">Zoranić — Planine</div><div className="cv">Prvi hrv. roman (~1543./1569.). Perivoj od Slave: Hrvatska vila = loše jabuke = loše stanje hrv. knj. Rasuta bašćina = domovina pod Turcima.</div><div className="cv">Perivoj od Slave, rasuta bašćina, književni manifest, alter ego</div></div>
-          <div className="cr"><div className="ck go">Marin Držić — Novela od Stanca ★</div><div className="cv">Farsa, 1 čin, 7 prizora, 1550. Poklade kao dramski uvjet. Stanec = naivni seljak. Bez moralne osude. ★ OBVEZATNO 2026.</div><div className="cv">Farsa, pokladna igra, komika situacije, dramska ironija, Vidra</div></div>
+          <div className="cr"><div className="ck go">Marin Držić — Novela od Stanca ★</div><div className="cv">Farsa, 1 čin, 7 prizora, 1550. Poklade kao dramski uvjet. Stanec = naivni seljak. Bez moralne osude. ★ OBVEZATNO 2027.</div><div className="cv">Farsa, pokladna igra, komika situacije, dramska ironija, Vidra</div></div>
           <div className="cr"><div className="ck t">Krnarutić — Vazetje Sigeta</div><div className="cv">Prvi hrv. povijesni ep (1584.). Opsada Sigeta 1566., Zrinski. Bez alegorije — direktni opis stvarnog događaja.</div><div className="cv">Povijesni ep, Nikola Šubić Zrinski, Siget 1566.</div></div>
         </div>
 

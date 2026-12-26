@@ -563,7 +563,7 @@ export default function CitatnikH04({onBack, onNext}){
         </div>
         <div style={{fontFamily:"var(--serif,Georgia)",fontSize:13.5,color:"var(--t2,#c5b8aa)",lineHeight:1.65}}>
           <em>Citat u pravom trenutku vrijedi 1–2 boda</em> u argumentaciji eseja.{" "}
-          <b>18 probranih citata</b>: <em>Život je san</em> (9 — Calderón, obvezatno 2026), Molière (3), Racine · Corneille · Boileau (3), Milton · Góngora · Donne (3).{" "}
+          <b>18 probranih citata</b>: <em>Život je san</em> (9 — Calderón, obvezatno 2027), Molière (3), Racine · Corneille · Boileau (3), Milton · Góngora · Donne (3).{" "}
           <strong>Filtriraj po tezi</strong> (T1–T7), <strong>po razini</strong> (osnovno/napredno), ili pokreni <em>🎲 Random</em>.{" "}
           <b>9 must-know citata</b> označeno je <em>★ Napamet</em> — počni s njima.
         </div>

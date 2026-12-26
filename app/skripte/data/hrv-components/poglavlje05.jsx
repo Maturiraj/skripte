@@ -62,7 +62,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
       <input type="email" id="fb-email" class="modal-input" placeholder="tvoj@email.hr" autocomplete="email">
 
       <button type="submit" class="modal-submit" id="fb-submit" style="width:100%;margin-top:14px">Pošalji ›</button>
-      <div class="modal-small" style="margin-top:10px">Tvoj e-mail čuvamo samo za odgovor. Ne šaljemo ništa drugo.</div>
+      <div class="modal-small" style="margin-top:10px">Poruka se šalje iz tvojeg programa za e-poštu na maturirajgreske@gmail.com.</div>
     </form>
   </div>
 </div>
@@ -142,32 +142,32 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
   <a class="sb-item" data-code="h27" href="/skripte/hrv/h27"><span class="sb-dot"></span>H27 · Školski esej</a>
   <a class="sb-item" data-code="h28" href="/skripte/hrv/h28"><span class="sb-dot"></span>H28 · Sažetak</a>
 
-  <!-- == DODATNO — obvezatna djela (deep-dive za esej 2026 + čitanje) == -->
+  <!-- == DODATNO — obvezatna djela (deep-dive za esej 2027 + čitanje) == -->
   <div class="sb-era sb-era-d">// Dodatno · obvezatna djela</div>
   <div class="sb-d-meta">Deep-dive za esej (30 bod) + čitanje (20 bod)</div>
 
   <a class="sb-item sb-d" data-code="d01" href="/skripte/hrv"><span class="sb-dot"></span>D01 · Sofoklo · Antigona</a>
-  <a class="sb-item sb-d" data-code="d02" data-star="2026" href="/skripte/hrv"><span class="sb-dot"></span>D02 · Petrarca · izbor</a>
-  <a class="sb-item sb-d" data-code="d03" href="/skripte/hrv"><span class="sb-dot"></span>D03 · Shakespeare · Hamlet</a>
-  <a class="sb-item sb-d" data-code="d04" data-star="2026" href="/skripte/hrv"><span class="sb-dot"></span>D04 · Calderón · Život je san</a>
+  <a class="sb-item sb-d" data-code="d02" href="/skripte/hrv"><span class="sb-dot"></span>D02 · Petrarca · izbor</a>
+  <a class="sb-item sb-d" data-code="d03" data-star="2027" href="/skripte/hrv"><span class="sb-dot"></span>D03 · Shakespeare · Hamlet</a>
+  <a class="sb-item sb-d" data-code="d04" href="/skripte/hrv"><span class="sb-dot"></span>D04 · Calderón · Život je san</a>
   <a class="sb-item sb-d" data-code="d05" href="/skripte/hrv"><span class="sb-dot"></span>D05 · Moliere · Škrtac</a>
-  <a class="sb-item sb-d" data-code="d06" data-star="2026" href="/skripte/hrv"><span class="sb-dot"></span>D06 · Goethe · Werther</a>
-  <a class="sb-item sb-d" data-code="d07" href="/skripte/hrv"><span class="sb-dot"></span>D07 · Dostojevski · Zločin i kazna</a>
+  <a class="sb-item sb-d" data-code="d06" href="/skripte/hrv"><span class="sb-dot"></span>D06 · Goethe · Werther</a>
+  <a class="sb-item sb-d" data-code="d07" data-star="2027" href="/skripte/hrv"><span class="sb-dot"></span>D07 · Dostojevski · Zločin i kazna</a>
   <a class="sb-item sb-d" data-code="d08" href="/skripte/hrv"><span class="sb-dot"></span>D08 · Kafka · Preobražaj</a>
-  <a class="sb-item sb-d" data-code="d09" href="/skripte/hrv"><span class="sb-dot"></span>D09 · Camus · Stranac</a>
+  <a class="sb-item sb-d" data-code="d09" data-star="2027" href="/skripte/hrv"><span class="sb-dot"></span>D09 · Camus · Stranac</a>
   <a class="sb-item sb-d" data-code="d10" href="/skripte/hrv"><span class="sb-dot"></span>D10 · Baudelaire · Cvjetovi zla</a>
-  <a class="sb-item sb-d" data-code="d11" href="/skripte/hrv"><span class="sb-dot"></span>D11 · Držić · Novela od Stanca</a>
+  <a class="sb-item sb-d" data-code="d11" data-star="2027" href="/skripte/hrv"><span class="sb-dot"></span>D11 · Držić · Novela od Stanca</a>
   <a class="sb-item sb-d" data-code="d12" href="/skripte/hrv"><span class="sb-dot"></span>D12 · Marulić · Judita</a>
   <a class="sb-item sb-d" data-code="d13" href="/skripte/hrv"><span class="sb-dot"></span>D13 · Gundulić · Dubravka</a>
   <a class="sb-item sb-d" data-code="d14" href="/skripte/hrv"><span class="sb-dot"></span>D14 · Mažuranić · Smail-aga</a>
   <a class="sb-item sb-d" data-code="d15" href="/skripte/hrv"><span class="sb-dot"></span>D15 · Šenoa · Prijan Lovro</a>
-  <a class="sb-item sb-d" data-code="d16" data-star="2026" href="/skripte/hrv"><span class="sb-dot"></span>D16 · Novak · Posljednji Stipančići</a>
+  <a class="sb-item sb-d" data-code="d16" href="/skripte/hrv"><span class="sb-dot"></span>D16 · Novak · Posljednji Stipančići</a>
   <a class="sb-item sb-d" data-code="d17" href="/skripte/hrv"><span class="sb-dot"></span>D17 · Kranjčević · poezija</a>
-  <a class="sb-item sb-d" data-code="d18" href="/skripte/hrv"><span class="sb-dot"></span>D18 · Matoš · izbor</a>
+  <a class="sb-item sb-d" data-code="d18" data-star="2027" href="/skripte/hrv"><span class="sb-dot"></span>D18 · Matoš · izbor</a>
   <a class="sb-item sb-d" data-code="d19" href="/skripte/hrv"><span class="sb-dot"></span>D19 · Nazor · poezija</a>
-  <a class="sb-item sb-d" data-code="d20" href="/skripte/hrv"><span class="sb-dot"></span>D20 · Šimić · poezija</a>
-  <a class="sb-item sb-d" data-code="d21" data-star="2026" href="/skripte/hrv"><span class="sb-dot"></span>D21 · Krleža · Glembajevi</a>
-  <a class="sb-item sb-d" data-code="d22" data-star="2026" href="/skripte/hrv"><span class="sb-dot"></span>D22 · Marinković · Kiklop</a>
+  <a class="sb-item sb-d" data-code="d20" data-star="2027" href="/skripte/hrv"><span class="sb-dot"></span>D20 · Šimić · poezija</a>
+  <a class="sb-item sb-d" data-code="d21" href="/skripte/hrv"><span class="sb-dot"></span>D21 · Krleža · Glembajevi</a>
+  <a class="sb-item sb-d" data-code="d22" href="/skripte/hrv"><span class="sb-dot"></span>D22 · Marinković · Kiklop</a>
 
   <div class="sb-footer" id="sb-footer">
     <span id="sb-footer-pos">05 / 28</span> · <span id="sb-footer-title">prosvjetiteljstvo</span>
@@ -200,7 +200,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
     <div class="hero-orb-a"></div><div class="hero-orb-b"></div>
     <div class="hero-chapter">H05 &nbsp;·&nbsp; Svjetska književnost &nbsp;·&nbsp; Prosvjetiteljstvo i predromantizam</div>
     <div class="hero-title">Od razuma<br><span>do osjećaja</span></div>
-    <div class="hero-sub">Od <strong>Voltaireovog Candida</strong> do <strong>Goetheovih Patnji mladog Werthera</strong>. 18. stoljeće počinje kao <em>doba razuma</em> i završava <em>pobunom osjećaja</em> — Sturm und Drang uvodi emociju, prirodu i pojedinca kao vrhunac književne vrijednosti. <b>Werther (1774.) je ispitno djelo za esej 2026.</b></div>
+    <div class="hero-sub">Od <strong>Voltaireovog Candida</strong> do <strong>Goetheovih Patnji mladog Werthera</strong>. 18. stoljeće počinje kao <em>doba razuma</em> i završava <em>pobunom osjećaja</em> — Sturm und Drang uvodi emociju, prirodu i pojedinca kao vrhunac književne vrijednosti. <b>Werther (1774.) je obvezatno djelo za čitanje 2027.</b></div>
     <div class="hero-meta">
       <span class="hchip br">⏱️ 60 min</span>
       <span class="hchip go">🎯 Fokus: Werther (Goethe)</span>
@@ -258,7 +258,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
     <div class="box-int">
       <div class="box-int-lbl">💡 Prosvjetiteljstvo i predromantizam — od razuma do osjećaja</div>
       <div class="box-int-txt">
-        18. stoljeće ima <em>dvije strane medalje</em>. <strong>Prvi dio</strong> je <b>prosvjetiteljstvo</b> — razum kao mjerilo svega (Voltaire, Rousseau, Diderot, Enciklopedija). <strong>Drugi dio</strong> je <b>predromantizam</b> — reakcija protiv hladnog razuma koja postavlja osjećaj, prirodu i pojedinca u središte (Goethe, Sturm und Drang). <em>Goetheov Werther (1774.)</em> je <strong>kulminacija predromantizma i obavezno ispitno djelo za esej 2026.</strong>
+        18. stoljeće ima <em>dvije strane medalje</em>. <strong>Prvi dio</strong> je <b>prosvjetiteljstvo</b> — razum kao mjerilo svega (Voltaire, Rousseau, Diderot, Enciklopedija). <strong>Drugi dio</strong> je <b>predromantizam</b> — reakcija protiv hladnog razuma koja postavlja osjećaj, prirodu i pojedinca u središte (Goethe, Sturm und Drang). <em>Goetheov Werther (1774.)</em> je <strong>kulminacija predromantizma i obvezatno djelo za čitanje 2027.</strong>
       </div>
     </div>
 
@@ -266,7 +266,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
       <div class="bw-ico">⚠️</div>
       <div class="bw-body">
         <div class="bw-title">Gdje to ulazi na maturi</div>
-        <div class="bw-txt"><strong>Goetheov <em>Werther</em></strong> je <b>ispitno djelo za esej 2026.</b> (30 bodova, 27%). Može dobiti i u čitanju književnog teksta kao ulomak. U <b>teoriji književnosti</b> (12 bodova) traže se pojmovi: racionalizam, empirizam, filozofski roman, Enciklopedija, <em>Sturm und Drang</em>, <em>predromantizam</em>, epistolarni roman, Weltschmerz, verterizam.</div>
+        <div class="bw-txt"><strong>Goetheov <em>Werther</em></strong> je <b>obvezatno djelo za čitanje 2027.</b>, ali nije među šest djela za esej. Može doći kao ulomak u čitanju književnog teksta. U <b>teoriji književnosti</b> (12 bodova) traže se pojmovi: racionalizam, empirizam, filozofski roman, Enciklopedija, <em>Sturm und Drang</em>, <em>predromantizam</em>, epistolarni roman, Weltschmerz, verterizam.</div>
       </div>
     </div>
 
@@ -274,7 +274,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
     <div class="soft-hint">
       <div class="soft-hint-ico">💡</div>
       <div class="soft-hint-body">
-        Tema <b>Werther i Sturm und Drang</b> te pojam <b>predromantizam</b> pojavljuju se na većini matura iz hrvatskog — Werther je jedno od 6 obveznih esejskih djela 2026.
+        Tema <b>Werther i Sturm und Drang</b> te pojam <b>predromantizam</b> pojavljuju se na većini matura iz hrvatskog — Werther je obvezatno djelo za čitanje 2027.
       </div>
       <a href="/discere?q=werther&ctx=h05_soft_hint" class="soft-hint-link" onclick="track('upsell_click',{ctx:'soft_hint_werther',target:'discere'},'conversion')">Pogledaj u Discere ›</a>
     </div>
@@ -323,13 +323,13 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
     <!-- BODOVI NA MATURI -->
     <div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">02 · Bodovi na maturi iz Hrvatskog</div><div class="sec-line"></div></div>
 
-    <div class="prose">Ukupno <strong>110 bodova</strong>. <b>Goetheov Werther</b> je ispitno djelo za <em>školski esej (30 bodova, 27%)</em> i može doći kao ulomak u čitanju književnog teksta. Prosvjetiteljstvo i predromantizam pojavljuju se i u teoriji književnosti te čitanju neknjiževnog teksta.</div>
+    <div class="prose">Ukupno <strong>110 bodova</strong>. <b>Goetheov Werther</b> može doći kao ulomak u čitanju književnog teksta, ali 2027. nije među djelima za <em>školski esej</em>. Prosvjetiteljstvo i predromantizam pojavljuju se i u teoriji književnosti te čitanju neknjiževnog teksta.</div>
 
     <div class="tbl">
       <table>
         <thead><tr><th>Cjelina</th><th>Bodovi</th><th>%</th><th>Gdje ulazi ovo poglavlje</th></tr></thead>
         <tbody>
-          <tr><td><b>Školski esej</b></td><td>30</td><td>27%</td><td><strong>Werther (Goethe) — ispitno djelo 2026</strong></td></tr>
+          <tr><td><b>Školski esej</b></td><td>30</td><td>27%</td><td><strong>Za 2027.: Stranac, Zločin i kazna, Novela od Stanca, Matoševe novele (Camao, Cvijet sa raskršća, Kip domovine leta 188*), Hamlet i Šimićeva poezija</strong></td></tr>
           <tr><td><b>Čitanje knjiž. teksta</b></td><td>20</td><td>18%</td><td>Ulomci iz Werthera, Voltaireova Candida</td></tr>
           <tr><td>Sažetak</td><td>18</td><td>16%</td><td>—</td></tr>
           <tr><td>Ustroj hrv. jezika</td><td>15</td><td>14%</td><td>—</td></tr>
@@ -370,7 +370,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
 
     <div id="h05-react-author-goethe"></div>
 
-    <div class="prose"><strong>Johann Wolfgang von Goethe (1749.–1832.)</strong> je najveći njemački pjesnik svih vremena. Razdoblje njegovog djelovanja zove se <em>„Goetheovo doba”</em>. S 24 godine piše <strong>Patnje mladog Werthera (1774.)</strong> i preko noći postaje europska književna zvijezda. Werther je <strong>obavezno ispitno djelo za esej na maturi 2026.</strong></div>
+    <div class="prose"><strong>Johann Wolfgang von Goethe (1749.–1832.)</strong> je najveći njemački pjesnik svih vremena. Razdoblje njegovog djelovanja zove se <em>„Goetheovo doba”</em>. S 24 godine piše <strong>Patnje mladog Werthera (1774.)</strong> i preko noći postaje europska književna zvijezda. Werther je <strong>obvezatno djelo za čitanje 2027.</strong></div>
 
     <div class="sg">
       <div class="sc"><span class="sc-ico si-br">ŽIVOT</span><div class="sc-name">83 godine svjestranosti</div><div class="sc-desc">Rođen u Frankfurtu 1749. u bogatoj građanskoj obitelji. Studirao pravo u Leipzigu i Strasbourgu. 1772. ljeto u Wetzlaru — zaljubi se u Charlotte Buff › izvor Werthera. 1775. seli u Weimar na poziv vojvode Karla Augusta, postaje ministar. 1786.–88. putovanje u Italiju — <em>prekretnica iz Sturm und Drang u Weimarsku klasiku</em>. Druguje sa Schillerom 1794.–1805. Umire 1832.</div></div>
@@ -385,7 +385,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
       <div class="b20-lbl">📌 Goetheova najvažnija djela — sažetak</div>
       <ol class="b20-list b20-numbered">
         <li class="b20-item"><span class="b20-num">1</span><div class="b20-txt"><b>GÖTZ VON BERLICHINGEN (1773.).</b> Drama o njemačkom vitezu iz 16. st. Manifest Sturm und Drang pokreta — junak se bori protiv apsolutizma. Pisana u nehomogenom stilu, krši klasicistička pravila.</div></li>
-        <li class="b20-item"><span class="b20-num">2</span><div class="b20-txt"><b>PATNJE MLADOG WERTHERA (1774.).</b> <em>Najpoznatije rano Goetheovo djelo.</em> Epistolarni roman o tragičnoj ljubavi mladog umjetnika. Detaljno obrađeno u Tabu 1. <b>Ispitno djelo za esej 2026.</b></div></li>
+        <li class="b20-item"><span class="b20-num">2</span><div class="b20-txt"><b>PATNJE MLADOG WERTHERA (1774.).</b> <em>Najpoznatije rano Goetheovo djelo.</em> Epistolarni roman o tragičnoj ljubavi mladog umjetnika. Detaljno obrađeno u Tabu 1. <b>Obvezatno djelo za čitanje 2027.</b></div></li>
         <li class="b20-item"><span class="b20-num">3</span><div class="b20-txt"><b>IFIGENIJA NA TAURIDI (1787.).</b> Drama u stihovima — Weimarska klasika. Preuzeto iz Euripida. Tema: moralna čistoća Ifigenije pobjeđuje barbarske običaje. Antiteza Wertheru — klasicistička harmonija.</div></li>
         <li class="b20-item"><span class="b20-num">4</span><div class="b20-txt"><b>NAUKOVANJE WILHELMA MEISTERA (1796.).</b> <em>Bildungsroman</em> — roman o sazrijevanju. Mladi Wilhelm Meister putuje svijetom, sazrijeva kroz iskustvo. Tip romana koji postaje standard njemačke književnosti.</div></li>
         <li class="b20-item"><span class="b20-num">5</span><div class="b20-txt"><b>FAUST I/II (1808./1832.).</b> Životno djelo. Učenjak Faust, razočaran jalovošću znanja, sklapa pogodbu s Mefistom. <em>Obrađuje se u H06.</em></div></li>
@@ -470,10 +470,10 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
         <div class="auth-ttl">Usklađeno s NCVVO ispitnim katalogom</div>
         <div class="auth-txt">Sadržaj ove skripte prati službeni <strong>Ispitni katalog za državnu maturu — Hrvatski jezik</strong> koji izdaje Nacionalni centar za vanjsko vrednovanje obrazovanja.</div>
         <div class="auth-links">
-          <a href="https://www.ncvvo.hr/ispitni-katalozi-za-drzavnu-maturu-2025-2026/" target="_blank" rel="noopener noreferrer" class="auth-link" onclick="track('ext_link_click',{target:'ncvvo_katalozi'},'engagement')">
-            Svi katalozi 2025/2026 ›
+          <a href="https://www.ncvvo.hr/ispitni-katalozi-za-drzavnu-maturu-2026-2027/" target="_blank" rel="noopener noreferrer" class="auth-link" onclick="track('ext_link_click',{target:'ncvvo_katalozi'},'engagement')">
+            Svi katalozi 2026/2027 ›
           </a>
-          <a href="https://www.ncvvo.hr/wp-content/uploads/2025/09/HRV-2026.pdf" target="_blank" rel="noopener noreferrer" class="auth-link" onclick="track('ext_link_click',{target:'ncvvo_hrv_pdf'},'engagement')">
+          <a href="https://www.ncvvo.hr/wp-content/uploads/2026/09/HRV-2027.pdf" target="_blank" rel="noopener noreferrer" class="auth-link" onclick="track('ext_link_click',{target:'ncvvo_hrv_pdf'},'engagement')">
             Hrvatski jezik · PDF ›
           </a>
         </div>
@@ -507,7 +507,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
             <tr><td><b>1755.</b></td><td>Lisabonski potres</td></tr>
             <tr><td><b>1759.</b></td><td>Voltaire · <em>Candide</em></td></tr>
             <tr><td><b>1762.</b></td><td>Rousseau · <em>Društveni ugovor</em></td></tr>
-            <tr><td><b>1774.</b></td><td><b>Goethe · <em>Werther</em> (ispitno djelo)</b></td></tr>
+            <tr><td><b>1774.</b></td><td><b>Goethe · <em>Werther</em> (obvezatno čitanje)</b></td></tr>
             <tr><td><b>1789.</b></td><td>Francuska revolucija</td></tr>
           </table>
         </div>
@@ -662,7 +662,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
     <div class="box-int">
       <div class="box-int-lbl">💡 Zašto Werther zaslužuje poseban tab</div>
       <div class="box-int-txt">
-        <strong>Patnje mladog Werthera</strong> (1774.) je <strong>obavezno ispitno djelo za esej na maturi 2026.</strong> Napisan u četiri tjedna od 24-godišnjeg Goethea, epistolarni roman o tragičnoj ljubavi mladog umjetnika prema zaručenoj Lotte pokrenuo je <em>Sturm und Drang</em>, izazvao europsku „Werther groznicu” i val samoubojstava (<b>verterizam</b>). Roman je <b>antiteza prosvjetiteljskom razumu</b> — pobjedonosno postavlja osjećaj, prirodu i pojedinca iznad društvenih konvencija. Ako postoji jedno djelo koje moraš znati u dubinu iz ovog poglavlja — <strong>neka to bude ovo</strong>.
+        <strong>Patnje mladog Werthera</strong> (1774.) je <strong>obvezatno djelo za čitanje 2027.</strong> Napisan u četiri tjedna od 24-godišnjeg Goethea, epistolarni roman o tragičnoj ljubavi mladog umjetnika prema zaručenoj Lotte pokrenuo je <em>Sturm und Drang</em>, izazvao europsku „Werther groznicu” i val samoubojstava (<b>verterizam</b>). Roman je <b>antiteza prosvjetiteljskom razumu</b> — pobjedonosno postavlja osjećaj, prirodu i pojedinca iznad društvenih konvencija. Ako postoji jedno djelo koje moraš znati u dubinu iz ovog poglavlja — <strong>neka to bude ovo</strong>.
       </div>
     </div>
 
@@ -875,7 +875,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
     <div class="box-int">
       <div class="box-int-lbl">💡 Kako se piše esej o Wertheru</div>
       <div class="box-int-txt">
-        <strong>Werther je ispitno djelo za esej 2026 (30 bodova, 27%).</strong> Ovdje imaš <em>5 provjerenih teza</em> koje pokrivaju gotovo sve tipove zadataka, <em>model uvoda</em> koji možeš adaptirati, i <em>5 tipičnih grešaka</em> koje gube bodove. Esej mora imati <strong>minimum 440 riječi</strong>, trodijelnu strukturu (uvod-razrada-zaključak) i jasno razrađenu središnju tvrdnju.
+        <strong>Werther nije među šest djela za esej 2027.</strong> Teze koristi za razumijevanje djela i vježbu pisanja. Ovdje imaš <em>5 provjerenih teza</em> koje pokrivaju gotovo sve tipove zadataka, <em>model uvoda</em> koji možeš adaptirati, i <em>5 tipičnih grešaka</em> koje gube bodove. Esej mora imati <strong>minimum 440 riječi</strong>, trodijelnu strukturu (uvod-razrada-zaključak) i jasno razrađenu središnju tvrdnju.
       </div>
     </div>
 
@@ -1118,7 +1118,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
     <div class="box-int">
       <div class="box-int-lbl">💡 Kviz — testiraj znanje iz cijelog poglavlja</div>
       <div class="box-int-txt">
-        Format identičan maturi — zadaci višestrukog izbora s 4 odgovora. Pokriva sve dijelove: Werther (Goethe, ispitno djelo 2026), Sturm und Drang i predromantizam, Weltschmerz i verterizam, prosvjetiteljski kontekst (Voltaire, Rousseau, Diderot, Kant, Enciklopedija). Na kraju dobivaš ocjenu + pregled promašenih pitanja.
+        Format identičan maturi — zadaci višestrukog izbora s 4 odgovora. Pokriva sve dijelove: Werther (Goethe, obvezatno djelo za čitanje 2027), Sturm und Drang i predromantizam, Weltschmerz i verterizam, prosvjetiteljski kontekst (Voltaire, Rousseau, Diderot, Kant, Enciklopedija). Na kraju dobivaš ocjenu + pregled promašenih pitanja.
       </div>
     </div>
 
@@ -1853,7 +1853,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
       <div class="cp-final-ico">🎉</div>
       <div class="cp-final-title">H05 ZAVRŠENO!</div>
       <div class="cp-final-msg">
-        Savladao si prosvjetiteljstvo i predromantizam. <strong>Werther — ispitno djelo za esej 2026 — u džepu.</strong> Spreman si za H06 — romantizam, razdoblje u kojem se osjećaj, priroda i pojedinac bore protiv hladnog razuma. Goethe <em>(Faust)</em>, Byron, Shelley, Puškin, Heine — europska književnost ulazi u svoju najemotivniju fazu.
+        Savladao si prosvjetiteljstvo i predromantizam. <strong>Werther — obvezatno djelo za čitanje 2027 — u džepu.</strong> Spreman si za H06 — romantizam, razdoblje u kojem se osjećaj, priroda i pojedinac bore protiv hladnog razuma. Goethe <em>(Faust)</em>, Byron, Shelley, Puškin, Heine — europska književnost ulazi u svoju najemotivniju fazu.
       </div>
       <div class="cp-actions">
         <button class="fcb primary">H06 · Romantizam ›</button>
@@ -1867,7 +1867,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
         <div class="upsell-ico wordmark">Discere</div>
         <div class="upsell-body">
           <div class="upsell-title">Simulator mature <span class="upsell-badge standard">STANDARD</span> <span class="upsell-badge" style="color:var(--t3);border-color:var(--bdm);background:transparent;font-size:8px">9,99 €/mj · uklj. u PRO</span></div>
-          <div class="upsell-desc"><strong>Završio si H05 — sada testiraj u stvarnim uvjetima.</strong> Werther, Sturm und Drang i prosvjetiteljski pojmovi pojavljuju se u školskom eseju (<em>Werther je obavezno ispitno djelo 2026</em>), teoriji književnosti i čitanju književnog teksta. Riješi ih s timerom i automatskim ocjenjivanjem.</div>
+          <div class="upsell-desc"><strong>Završio si H05 — sada testiraj u stvarnim uvjetima.</strong> Werther, Sturm und Drang i prosvjetiteljski pojmovi pojavljuju se u teoriji književnosti i čitanju književnog teksta. Riješi ih s timerom i automatskim ocjenjivanjem.</div>
         </div>
         <a href="/discere?subject=hrvatski&topic=werther&ctx=h05_checkpoint" class="upsell-cta" onclick="track('upsell_click',{ctx:'checkpoint_finale',target:'discere'},'conversion')">Isprobaj ›</a>
       </div>
@@ -1923,7 +1923,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
   <!-- == MODULE FOOTER (v3.6) == -->
   <footer class="mod-foot" role="contentinfo">
     <div class="foot-line"><b>Maturiraj.hr</b> · Hrvatski · H01 Temelji civilizacije i antika</div>
-    <div class="foot-line">Autorski sadržaj · Usklađeno s <a href="https://www.ncvvo.hr/ispitni-katalozi-za-drzavnu-maturu-2025-2026/" target="_blank" rel="noopener noreferrer" onclick="track('ext_link_click',{target:'ncvvo_footer'},'engagement')">NCVVO</a> ispitnim katalogom · Ažurirano <time datetime="2026-04-18">travanj 2026.</time></div>
+    <div class="foot-line">Autorski sadržaj · Usklađeno s <a href="https://www.ncvvo.hr/ispitni-katalozi-za-drzavnu-maturu-2026-2027/" target="_blank" rel="noopener noreferrer" onclick="track('ext_link_click',{target:'ncvvo_footer'},'engagement')">NCVVO</a> ispitnim katalogom · Ažurirano <time datetime="2026-12-26">prosinac 2026.</time></div>
     <div class="foot-line foot-feedback">
       <span class="foot-fb-q">Imaš prijedlog ili si uočio grešku?</span>
       <button type="button" class="foot-fb-btn" onclick="openFeedbackModal()">📝 Prijavi ›</button>
@@ -2792,15 +2792,6 @@ const SCRIPTS_JS = `/* ===========================================
    Email capture · Back-to-top · Event tracking
    =========================================== */
 
-/* == SUPABASE CONFIG ==
-   ZAMIJENITI prije deploya u production:
-   1. SUPABASE_URL      › tvoj Supabase project URL
-   2. SUPABASE_ANON_KEY › anon public key iz Settings > API
-
-   Za lokalni test — ostavi placeholder, modal/track će raditi u offline modu.
-============================================= */
-var SUPABASE_URL = 'https://your-project.supabase.co';
-var SUPABASE_ANON_KEY = 'your-anon-key-here';
 
 var CURRENT_CHAPTER = {
   subject: 'hrvatski',
@@ -2810,10 +2801,10 @@ var CURRENT_CHAPTER = {
 
 /* == COUNTDOWN — sljedeći maturalni rok ==
    Konfigurabilno: promijeni datum ovdje za različite sezone.
-   Ljetni rok 2026: 8. lipnja 2026 (približno — NCVVO objavljuje točan datum)
+   Ljetni rok 2027.: test i sažetak 16. lipnja, esej 17. lipnja (izvor: NCVVO)
 ============================================= */
-var MATURA_NEXT = new Date('2026-06-08T08:00:00+02:00');
-var MATURA_LABEL = 'Ljetna matura 2026';
+var MATURA_NEXT = new Date((window.__MT_MATURA||{}).dan1||'2027-06-16T09:00:00+02:00');
+var MATURA_LABEL = 'Ljetna matura 2027';
 
 function daysToMatura(){
   var now = new Date();
@@ -2912,43 +2903,8 @@ function _initTracking(){
   }
 }
 
-function track(eventName, props, category){
-  if(!TRACK_SESSION_ID) _initTracking();
-  var payload = {
-    p_session_id: TRACK_SESSION_ID,
-    p_event_name: eventName,
-    p_event_category: category || 'general',
-    p_subject: CURRENT_CHAPTER.subject,
-    p_chapter_code: CURRENT_CHAPTER.code,
-    p_tab_index: (typeof props === 'object' && props && 'tab' in props) ? props.tab : null,
-    p_props: props || {},
-    p_anon_id: TRACK_ANON_ID,
-    p_url: window.location.href,
-    p_viewport_width: window.innerWidth,
-    p_viewport_height: window.innerHeight
-  };
-
-  // Offline mode: samo log u console kad nije deployano
-  if(SUPABASE_URL.indexOf('your-project') >= 0){
-    // Tiho — previše noisy u konzoli inače
-    // console.debug('[track]', eventName, props);
-    return;
-  }
-
-  // Fire-and-forget — ne blokiraj UI ako network padne
-  try{
-    fetch(SUPABASE_URL + '/rest/v1/rpc/track_event', {
-      method: 'POST',
-      headers: {
-        'apikey': SUPABASE_ANON_KEY,
-        'Authorization': 'Bearer ' + SUPABASE_ANON_KEY,
-        'Content-Type': 'application/json'
-      },
-      body: JSON.stringify(payload),
-      keepalive: true  // omogućuje slanje čak i ako user napusti stranicu
-    }).catch(function(){}); // tiho propasti
-  }catch(e){}
-}
+// Analitika nema odredište; pozivi ostaju radi postojećih handlera.
+function track(){}
 
 /* == SUPABASE SIGNUP == */
 
@@ -3233,89 +3189,7 @@ function closeFeedbackModal(){
 }
 
 function submitFeedback(ev){
-  ev.preventDefault();
-  var msgEl = document.getElementById('fb-message');
-  var emailEl = document.getElementById('fb-email');
-  var btn = document.getElementById('fb-submit');
-  var fbMsg = document.getElementById('fb-msg');
-  var typeEl = document.querySelector('input[name="fb-type"]:checked');
-
-  var message = (msgEl && msgEl.value || '').trim();
-  var email = (emailEl && emailEl.value || '').trim().toLowerCase();
-  var feedbackType = (typeEl && typeEl.value) || 'general';
-
-  // Validacija
-  if(message.length < 3){
-    if(fbMsg){fbMsg.className='modal-msg show error'; fbMsg.textContent='✗ Poruka mora imati barem 3 znaka.'}
-    return false;
-  }
-  if(message.length > 5000){
-    if(fbMsg){fbMsg.className='modal-msg show error'; fbMsg.textContent='✗ Poruka ne smije biti duža od 5000 znakova.'}
-    return false;
-  }
-  if(email && !/^[a-z0-9._%+-]+@[a-z0-9.-]+\\.[a-z]{2,}$/i.test(email)){
-    if(fbMsg){fbMsg.className='modal-msg show error'; fbMsg.textContent='✗ E-mail adresa nije valjana (ostavi prazno ako ne želiš odgovor).'}
-    return false;
-  }
-
-  btn.disabled = true;
-  btn.textContent = 'Šaljem...';
-  if(fbMsg){fbMsg.className='modal-msg'}
-
-  var payload = {
-    p_message: message,
-    p_feedback_type: feedbackType,
-    p_email: email || null,
-    p_subject: CURRENT_CHAPTER.subject,
-    p_chapter_code: CURRENT_CHAPTER.code,
-    p_tab_index: lsLoad('mt.hrv.h05.tab', 0),
-    p_url: window.location.href,
-    p_viewport_width: window.innerWidth,
-    p_viewport_height: window.innerHeight
-  };
-
-  // Offline / placeholder mode — simulate success
-  if(SUPABASE_URL.indexOf('your-project') >= 0){
-    setTimeout(function(){
-      if(fbMsg){fbMsg.className='modal-msg show success'; fbMsg.textContent='✓ Hvala! Poruka primljena. (Offline način — nije stvarno poslano)'}
-      var form = document.getElementById('fb-form');
-      if(form) form.style.display = 'none';
-      track('feedback_submit', {type: feedbackType, offline: true}, 'engagement');
-      soundOk();
-      setTimeout(closeFeedbackModal, 2400);
-    }, 600);
-    return false;
-  }
-
-  fetch(SUPABASE_URL + '/rest/v1/rpc/submit_feedback', {
-    method: 'POST',
-    headers: {
-      'apikey': SUPABASE_ANON_KEY,
-      'Authorization': 'Bearer ' + SUPABASE_ANON_KEY,
-      'Content-Type': 'application/json'
-    },
-    body: JSON.stringify(payload)
-  }).then(function(r){return r.json()}).then(function(res){
-    if(res && res.success){
-      if(fbMsg){fbMsg.className='modal-msg show success'; fbMsg.textContent='✓ '+(res.message || 'Hvala! Primili smo tvoju poruku.')}
-      var form = document.getElementById('fb-form');
-      if(form) form.style.display = 'none';
-      track('feedback_submit', {type: feedbackType, has_email: !!email}, 'engagement');
-      soundOk();
-      setTimeout(closeFeedbackModal, 2400);
-    } else {
-      if(fbMsg){fbMsg.className='modal-msg show error'; fbMsg.textContent='✗ '+((res && res.message) || 'Nešto je pošlo krivo. Pokušaj ponovo ili pošalji e-mail direktno.')}
-      btn.disabled = false;
-      btn.textContent = 'Pošalji ›';
-      soundNg();
-    }
-  }).catch(function(){
-    if(fbMsg){fbMsg.className='modal-msg show error'; fbMsg.textContent='✗ Greška u mreži. Pošalji e-mail na maturirajgreske@gmail.com'}
-    btn.disabled = false;
-    btn.textContent = 'Pošalji ›';
-  });
-
-  return false;
+  return window.__mtSubmitFeedback(ev);
 }
 
 /* == LOCKED SIDEBAR LINK › OPEN MODAL == */
@@ -5090,17 +4964,6 @@ document.addEventListener('DOMContentLoaded',function(){
   }
 
   /**
-   * Toggle tier (free › standard › pro › free)
-   * Koristi se u dev mode-u.
-   */
-  function toggleTier() {
-    const current = getTier();
-    const next = current === 'free' ? 'standard' : (current === 'standard' ? 'pro' : 'free');
-    setTier(next);
-    return next;
-  }
-
-  /**
    * Provjerava ima li korisnik feature.
    * @param {string} feature - npr 'ai_feedback', 'all_simulators'
    * @returns {boolean}
@@ -5315,9 +5178,6 @@ document.addEventListener('DOMContentLoaded',function(){
         
         <div class="mt-paywall-footer">
           <a href="/pretplata" class="mt-paywall-link">Vidi sve tier opcije ›</a>
-          <span class="mt-paywall-divider">·</span>
-          <button type="button" class="mt-paywall-link mt-paywall-link-btn" onclick="MT.Tier.toggleTierDevMode()">📌 Dev: Toggle tier (trenutno: \${getTier().toUpperCase()})
-          </button>
         </div>
       </div>
     \`;
@@ -5337,19 +5197,8 @@ document.addEventListener('DOMContentLoaded',function(){
     }
   }
 
-  function subscribe(tier) {
-    // TODO: Stripe Checkout integration
-    alert(\`Info: Pretplata u izradi.\\n\\nUskoro: Stripe Checkout za \${tier === 'pro' ? 'Pro 19,99€' : 'Standard 9,99€'}/mj\\n\\n(Mock: postavljen tier na \${tier.toUpperCase()})\`);
-    setTier(tier);
-    closePaywall();
-    location.reload();
-  }
-
-  function toggleTierDevMode() {
-    const next = toggleTier();
-    alert(\`Info: Dev mode — tier postavljen na: \${next.toUpperCase()}\`);
-    closePaywall();
-    location.reload();
+  function subscribe() {
+    window.location.href = '/pretplata';
   }
 
   // ================================================
@@ -5399,7 +5248,6 @@ document.addEventListener('DOMContentLoaded',function(){
     // Core
     getTier,
     setTier,
-    toggleTier,
     getTierConfig,
     
     // Features
@@ -5416,7 +5264,6 @@ document.addEventListener('DOMContentLoaded',function(){
     showPaywall,
     closePaywall,
     subscribe,
-    toggleTierDevMode,
     
     // UI
     injectSidebarBadge,

@@ -107,9 +107,10 @@
       },
       {
         "id": "HRV-D14-012",
-        "q": "Usporedi Petrarkin ljubavni izraz s pjesmom hrvatskoga petrarkista po izboru.",
-        "a": "Navesti oba teksta, zajedničku sliku i hrvatsku prilagodbu europske tradicije.",
-        "kind": "Kurikulumski ishod"
+        "q": "Usporedi Petrarkin sonet 61 i pjesmu „Blaženi čas i hip” Šiška Menčetića. Kako se europska tradicija prilagođuje hrvatskomu izrazu? Pronađi dokaz u svojem izdanju obaju tekstova.",
+        "a": "Usporedi primjerice tekst Petrarkina soneta 61 i Menčetićeve pjesme „Blaženi čas i hip”. Ponavljanje blagoslova uz trenutak susreta povezuje pjesme. Menčetić motiv oblikuje hrvatskim dvostruko rimovanim dvanaestercem. Objasni kako domaći stih pridonosi prilagodbi europske pjesničke tradicije.",
+        "kind": "Kurikulumski ishod",
+        "hint": "U oba teksta označi što lirski subjekt blagoslivlja. Provjeri razlikuju li se stih i raspored strofa. Kako promjena oblika utječe na ritam?"
       },
       {
         "id": "HRV-D16-003",
@@ -232,8 +233,9 @@
       {
         "id": "HRV-D14-004",
         "q": "Protumači Lucijinu sudbinu u Posljednjim Stipančićima u svjetlu obiteljske hijerarhije.",
-        "a": "Povezati obrazovanje, položaj sina i kćeri te društvenu kritiku realizma.",
-        "kind": "Kurikulumski ishod"
+        "a": "Ante Stipančić polaže obiteljske nade u Jurjevo školovanje, dok se Lucijin život sužava na kućni prostor. Novak obiteljskim odlukama pokazuje posljedice neravnopravnosti. Povezivanje sudbine pojedinca s društvenim okolnostima obilježje je realizma.",
+        "kind": "Kurikulumski ishod",
+        "hint": "Usporedi što otac očekuje od Jurja, a što dopušta Luciji. Uoči kako raspodjela obiteljskoga novca mijenja mogućnosti obrazovanja."
       },
       {
         "id": "HRV-D15-009",
@@ -332,14 +334,16 @@
       {
         "id": "HRV-D14-002",
         "q": "Po čemu se u Noveli od Stanca prepoznaje renesansni Dubrovnik?",
-        "a": "Objasniti uloge gradske mladeži, došljaka i pokladne zabave.",
-        "kind": "Kurikulumski ishod"
+        "a": "Dubrovački mladići koriste se pokladnim običajima i maskama kako bi uvjerili došljaka u mogućnost pomlađivanja. Različito poznavanje gradskih običaja stvara komičnu neravnopravnost. To povezuje renesansnu komediju sa životom grada.",
+        "kind": "Kurikulumski ishod",
+        "hint": "Prouči kako se mladići koriste noćnim gradskim prostorom i prerušavanjem. Objasni zašto šala uspijeva upravo u pokladno vrijeme."
       },
       {
         "id": "HRV-D14-005",
         "q": "Poredaj Držića, Gundulića i Novaka pa objasni promjene prikaza društva.",
-        "a": "Renesansa, barok, realizam. Usporediti komički, alegorijski i društveno-analitički prikaz na djelima.",
-        "kind": "Kurikulumski ishod"
+        "a": "Držić u renesansi komikom otkriva razliku između gradskih mladića i došljaka. Gundulić u baroku alegorijom Dubrave brani slobodu zajednice. U realizmu Novak prikazuje kako obiteljska hijerarhija i materijalne prilike ograničavaju Luciju.",
+        "kind": "Kurikulumski ishod",
+        "hint": "U svakom djelu odaberi prizor u kojem se vidi odnos pojedinca i zajednice. Objasni što postižu komika, alegorija i pripovjedni prikaz društvenih odnosa."
       },
       {
         "id": "HRV-D15-001",
@@ -379,14 +383,16 @@
       {
         "id": "HRV-D14-003",
         "q": "Usporedi ulogu grada u Dubravki i Noveli od Stanca.",
-        "a": "Razlikovati alegorijsku slobodu i svakodnevnu pokladnu šalu te barokni i renesansni kontekst.",
-        "kind": "Kurikulumski ishod"
+        "a": "U renesansnoj Noveli od Stanca Dubrovnik je prostor noćne šale i društvenih razlika. U baroknoj Dubravki idealizirana se Dubrava čita i kao slika dubrovačke zajednice. Sukob oko izbora ženika otvara pitanje odnosa javne slobode i privatne koristi.",
+        "kind": "Kurikulumski ishod",
+        "hint": "Usporedi tko ugrožava slobodu izbora i kakvu ulogu ima zajednica. U jednom djelu razlikuj stvarni grad od alegorijskoga prostora."
       },
       {
         "id": "HRV-D14-011",
         "q": "Objasni što ti danas znači motiv slobode u Dubravki.",
-        "a": "Navesti prizor, obilježje dubrovačke baštine i osobni odnos prema njemu.",
-        "kind": "Kurikulumski ishod"
+        "a": "Pokušaj da Grdan stekne prednost bogatstvom pokazuje zašto slobodu iz završne pjesme povezujem s pravednošću. U dubrovačkoj književnoj baštini prepoznajem pitanje koje me i danas zanima. Mogu li članovi zajednice odlučivati bez kupovanja povlastica?",
+        "kind": "Kurikulumski ishod",
+        "hint": "Pronađi svečani završni govor o slobodi i suprotstavi ga ranijem pokušaju da se na odluku utječe bogatstvom. Koje bi značenje slobode primijenio na vlastitu zajednicu?"
       },
       {
         "id": "HRV-D15-002",
@@ -545,8 +551,9 @@
       {
         "id": "HRV-D13-012",
         "q": "Usporedi glasove p i b u paru piti i biti.",
-        "a": "Oba su dvousneni zapornici. Razlikuju se po zvučnosti i mijenjaju značenje riječi.",
-        "kind": "Kurikulumski ishod"
+        "a": "Glasovi p i b nastaju zatvaranjem obiju usana. Oba su zapornici. Pri b glasnice titraju, a pri p ne titraju. Zato se razlikuju kao zvučni i bezvučni glas, a zamjena u primjeru mijenja značenje.",
+        "kind": "Kurikulumski ishod",
+        "hint": "Izgovori riječi tako da promijeniš samo početni glas. Pri izgovoru prati položaj usana i titranje glasnica. Ako zamjena mijenja značenje, glasovi razlikuju riječi."
       }
     ]
   },
@@ -554,7 +561,8 @@
     "title": "Morfologija",
     "intro": "Vrstu riječi odredi iz uporabe, zatim navedi obilježja oblika. U „Na stolu je pismo” imenica pismo u nominativu je jednine. U „Čitam pismo” isti oblik ima ulogu objekta i stoji u akuzativu.",
     "texts": [
-      "Na kraju perona držala sam neotvoreno pismo. Sinoć ga je otac gurnuo pod vrata. Nisam ga otvorila jer sam se bojala još jedne zabrane. Jutros sam na kolodvoru vidjela kako otac podiže moj kovčeg. „Ideš sa mnom?” pitala sam. „Samo do vlaka.” On ga je odnio do vrata vagona. Kad je vlak krenuo, otvorila sam omotnicu. Iz nje je ispala karta za povratak. Pruga je zašila našu šutnju."
+      "Na kraju perona držala sam neotvoreno pismo. Sinoć ga je otac gurnuo pod vrata. Nisam ga otvorila jer sam se bojala još jedne zabrane. Jutros sam na kolodvoru vidjela kako otac podiže moj kovčeg. „Ideš sa mnom?” pitala sam. „Samo do vlaka.” On ga je odnio do vrata vagona. Kad je vlak krenuo, otvorila sam omotnicu. Iz nje je ispala karta za povratak. Pruga je zašila našu šutnju.",
+      "Pripovjedačica odlazi kući s očevim pismom."
     ],
     "tasks": [
       {
@@ -587,9 +595,10 @@
       {
         "id": "HRV-D13-011",
         "q": "Odredi obilježja oblika „pismom” i upotrijebi ga u drugoj rečenici.",
-        "a": "Imenica srednjega roda, instrumental jednine. Iznenadio me pismom.",
+        "a": "Riječ „pismom” oblik je imenice pismo, srednjega roda, u instrumentalu jednine. U rečenici „Vijest mi je javila pismom” oblik označuje sredstvo kojim je vijest prenesena.",
         "kind": "Kurikulumski ishod",
-        "text": 0
+        "text": 1,
+        "hint": "Vrati riječ na natuknicu u nominativu jednine. Usporedi „pismo”, „pisma” i „pismom”. U vlastitoj rečenici provjeri možeš li na istome mjestu upotrijebiti oblik „porukom”."
       }
     ]
   },
@@ -609,16 +618,18 @@
       {
         "id": "HRV-D13-009",
         "q": "Odredi padež i službu riječi „kovčeg” u rečenici o ocu pa zamijeni imenicu zamjenicom.",
-        "a": "Akuzativ, izravni objekt. Otac ga podiže.",
+        "a": "U rečenici „Otac podiže moj kovčeg” otac obavlja radnju. Kovčeg je u akuzativu jednine i ima službu izravnog objekta. Zamjenom cijele skupine dobiva se „Otac ga podiže”.",
         "kind": "Kurikulumski ishod",
-        "text": 0
+        "text": 0,
+        "hint": "Usporedi „Vlak stiže” i „Čekam vlak”. Isti oblik može biti subjekt ili objekt. Zamijeni imenicu osobnom zamjenicom i potraži glagol o kojem ovisi."
       },
       {
         "id": "HRV-D13-010",
         "q": "Premjesti zavisnu surečenicu o polasku vlaka iza glavne.",
         "a": "Otvorila sam omotnicu kad je vlak krenuo. U neutralnom poretku izostavlja se zarez.",
         "kind": "Kurikulumski ishod",
-        "text": 0
+        "text": 0,
+        "hint": "U rečenici „Dok je padala kiša, čitali smo” zavisna surečenica dolazi prva. Promijeni redoslijed i provjeri je li vrijeme radnje ostalo isto."
       }
     ]
   },
@@ -651,19 +662,22 @@
         "id": "HRV-D13-013",
         "q": "U rječniku provjeri odnos riječi „hrabar”, „odvažan” i „plašljiv”.",
         "a": "Navesti rječnik i značenja. Prve su dvije bliskoznačne, treća je suprotna u kontekstu opisivanja osobe.",
-        "kind": "Kurikulumski ishod"
+        "kind": "Kurikulumski ishod",
+        "hint": "Na Hrvatskom jezičnom portalu potraži natuknice u osnovnom obliku. Usporedi značenja vezana uz ponašanje osobe u opasnosti. Provjeri možeš li u istoj rečenici zamijeniti pridjeve bez bitne promjene smisla."
       },
       {
         "id": "HRV-D13-014",
         "q": "Razvrstaj „dar”, „poklon” i „kompjutor” prema podrijetlu i uporabi uz rječničku potvrdu.",
-        "a": "Razlikovati domaće riječi i prilagođenu posuđenicu iz engleskog. Podrijetlo odvojiti od čestote uporabe.",
-        "kind": "Kurikulumski ishod"
+        "a": "Dar i poklon domaće su riječi. Kompjutor je prilagođena posuđenica iz engleskoga. U službenoj obavijesti možeš upotrijebiti riječ računalo. Navedi korišteni rječnik i uz svaku tvrdnju odgovarajući podatak iz natuknice.",
+        "kind": "Kurikulumski ishod",
+        "hint": "U rječniku razlikuj podatak o podrijetlu od odrednice o stilu uporabe. Usporedi riječi „računalo” i „kompjutor”. Sama učestalost u razgovoru ne dokazuje domaće podrijetlo."
       },
       {
         "id": "HRV-D13-015",
         "q": "Usporedi tvorbu riječi „prepisati” i „radnik”.",
         "a": "Prefiks pre- uz pisati, a sufiks -nik uz osnovu rad-. Navesti oba tvorbena načina.",
-        "kind": "Kurikulumski ishod"
+        "kind": "Kurikulumski ishod",
+        "hint": "Polazna riječ i izvedenica dijele dio značenja. Usporedi „čitati” i „pročitati” te „vrt” i „vrtlar”. Odredi je li tvorbeni dodatak ispred ili iza osnove."
       }
     ]
   },
@@ -689,7 +703,8 @@
         "id": "HRV-D13-020",
         "q": "Smjesti Kašićevu gramatiku i Gajev pravopisni prijedlog u razvoj hrvatske norme.",
         "a": "Gramatika iz 1604. opisuje jezik, a prijedlog iz 1830. odnosi se na ujednačavanje latiničnog pisanja.",
-        "kind": "Kurikulumski ishod"
+        "kind": "Kurikulumski ishod",
+        "hint": "Razdvoji pravila o oblicima riječi od pravila o pisanju. Oba pridonose normiranju jezika, ali ne uređuju istu razinu. Usporedi godinu, vrstu priručnika i cilj autora."
       }
     ]
   },
@@ -708,19 +723,22 @@
         "id": "HRV-D13-016",
         "q": "Usporedi riječ „ča” u lokalnom razgovoru i standardnom službenom dopisu.",
         "a": "Objasniti područnu ograničenost. U dijalogu može ostati ča, u standardnom pitanju upotrijebiti što.",
-        "kind": "Kurikulumski ishod"
+        "kind": "Kurikulumski ishod",
+        "hint": "Zamisli repliku lika u priči i službeni upit ravnateljstvu. Razmisli gdje mjesni izraz pridonosi uvjerljivosti, a gdje je važno da svi čitatelji odmah razumiju pitanje."
       },
       {
         "id": "HRV-D13-017",
         "q": "Objasni zašto govornik koji kod kuće govori kajkavski može pisati standardnim jezikom.",
-        "a": "Razlikovati jezik s različitim govorima i normirani oblik za zajedničke komunikacijske potrebe.",
-        "kind": "Kurikulumski ishod"
+        "a": "Kajkavski je dio hrvatskoga jezika. Govornik može u obitelji govoriti svojim mjesnim govorom, a u školskom izlaganju odabrati standardni jezik sa zajedničkom normom. Promjena izraza pokazuje prilagodbu situaciji.",
+        "kind": "Kurikulumski ishod",
+        "hint": "Usporedi razgovor u obitelji s izlaganjem pred učenicima iz više krajeva. Isti govornik može mijenjati izraz zbog sugovornika i svrhe."
       },
       {
         "id": "HRV-D13-018",
         "q": "Usporedi „Kaj delaš?” i „Što radiš?” prema riječima i prilici uporabe.",
-        "a": "Opisati razliku u zamjenici i glagolu te primjerenost mjesnom razgovoru i standardnom izrazu.",
-        "kind": "Kurikulumski ishod"
+        "a": "U tom primjeru kajkavskomu „kaj” odgovara standardno „što”, a glagolskomu obliku „delaš” odgovara „radiš”. Prvi izraz može dočarati mjesni govor u dijalogu, drugi je prikladan za upitnik namijenjen učenicima iz cijele Hrvatske.",
+        "kind": "Kurikulumski ishod",
+        "hint": "Uspoređuj riječ s riječju na istoj poziciji. Odvoji upitnu riječ od glagola. Objasni bi li istu rečenicu izabrao u dijalogu likova i u školskom upitniku."
       }
     ]
   },
@@ -863,9 +881,10 @@
       {
         "id": "HRV-D13-005",
         "q": "Napiši opis perona za vodič i kratku priču o rastanku za školski list.",
-        "a": "Opis organizirati prostorno, priču vremenski. Razlikovati neutralan i osoban stil.",
+        "a": "Mogući opis za vodič glasi „Na peronu su uz vlak vrata kroz koja putnici ulaze u vagon.” U priči je važna promjena doživljaja. „Otac je spustio kovčeg uz vrata. Tek kad smo krenuli, shvatila sam zašto je u pismu bila povratna karta.” Prihvatljiv je i drukčiji rastanak uz dosljedan pripovjedni glas.",
         "kind": "Kurikulumski ishod",
-        "text": 3
+        "text": 3,
+        "hint": "U vodiču čitatelja usmjeri prostornim izrazima. U priči izaberi gledište i trenutak preokreta. Usporedi učinak izraza „uz vrata vagona” i „kad su se vrata zatvorila”."
       },
       {
         "id": "HRV-D21-001",
@@ -1091,9 +1110,10 @@
       {
         "id": "HRV-D13-006",
         "q": "Izloži rezultate vijeću u trima rečenicama.",
-        "a": "Imenovati mjesece, navesti ukupne vrijednosti i objasniti što tablica ne mjeri.",
+        "a": "Utorkom u rujnu knjižnica je zabilježila 80 posjeta. U listopadu ih je bilo 120, od toga 40 od 18 sati nadalje. Tablica ne govori jesu li se pridružili novi korisnici.",
         "kind": "Kurikulumski ishod",
-        "text": 1
+        "text": 1,
+        "hint": "Prva rečenica neka navede polazište, druga promjenu, a treća ograničenje zaključka. Oznaka „zatvoreno” opisuje dostupnost usluge."
       }
     ]
   },
@@ -1179,7 +1199,9 @@
       "Anonimna objava · SVI ŽELE DULJI RAD!\nZa dulji rad  ██████████  100 %\nKupite člansku iskaznicu već danas!\nSitnim slovima ispod oglasa piše da se svih deset dobrovoljnih sudionika ankete u grupi „Čitam navečer” izjasnilo za dulji rad knjižnice.\n\nŠkolski list donosi broj posjeta iz evidencije knjižnice i navodi datume mjerenja.",
       "Urednica školskog lista predlaže da knjižnica utorkom ostane otvorena do 19 sati. Učenici druge smjene izlaze u 18 sati, upravo kad knjižnica zatvara vrata. U rujnu je zato njih 30 zatražilo dulje radno vrijeme. U listopadu je knjižnica probno radila sat dulje. Broj posjeta utorkom porastao je s 80 na 120. Oko trećine listopadskih posjeta bilo je nakon 18 sati. Učenici prve smjene i dalje dolaze češće od učenika druge smjene. Dok su učenici druge smjene ujutro na treningu, učenici prve smjene imaju stanku između sati. Njima odgovara jutarnji termin. U čitaonici su u listopadu promijenjeni zastori. „Zar bi raspored trebao odlučivati o tome tko može do knjige?” pita urednica. Smatra da je produljenje najpravednije rješenje. Predlaže još mjesec dana praćenja jer su u listopadu počele i pripreme za natjecanja. Prije glasovanja pošaljite vijeću svoje iskustvo. Probni rad knjižnice · posjeti utorkom\nMjesec | Prije 18 h | Od 18 h | Ukupno\nRujan | 80 | zatvoreno | 80\nListopad | 80 | 40 | 120",
       "Shakespeare, Hamlet. Kako Hamletova potreba za provjerom istine utječe na njegovo djelovanje? Osloni se na susret s Duhom i predstavu pred dvorom. Za citate se služi svojim izdanjem drame. Slijede vježbe pojedinih kriterija.",
-      "Treba li uvesti još jednu autobusnu liniju?\n\nA · Pismo učenice gradskome vijeću\n\nNakon zadnjega sata imam sedam minuta do autobusa. Od učionice do stanice treba mi deset. U prosincu je prijevoznik srijedom uveo dodatni polazak u 14.20. Izbrojila sam po dvadesetak učenika koji više ne čekaju do 15 sati. Zar je razumljivo da četvrtkom ponovno izgubimo gotovo cijeli sat? Molim vas da dodatni polazak zadržite i dva mjeseca iskušate isti raspored četvrtkom.\n\nB · Bilješka prijevoznika\n\nU studenome i prosincu pratili smo po četiri nastavne srijede. Prosječan broj ulazaka u autobuse na dvjema stanicama prikazan je po polasku. U prosincu je privremeno zatvorena pješačka staza od škole do centra. Brojimo ulaske, a identitet putnika i svrhu vožnje ne bilježimo. Odluku o četvrtku donijet ćemo nakon dodatnog brojanja.\n\n| Mjesec | 14.07 | 14.20 | 15.00 | Ukupno po srijedi |\n|---|---:|---:|---:|---:|\n| Studeni | 32 | bez linije | 48 | 80 |\n| Prosinac | 30 | 22 | 38 | 90 |"
+      "Treba li uvesti još jednu autobusnu liniju?\n\nA · Pismo učenice gradskome vijeću\n\nNakon zadnjega sata imam sedam minuta do autobusa. Od učionice do stanice treba mi deset. U prosincu je prijevoznik srijedom uveo dodatni polazak u 14.20. Izbrojila sam po dvadesetak učenika koji više ne čekaju do 15 sati. Zar je razumljivo da četvrtkom ponovno izgubimo gotovo cijeli sat? Molim vas da dodatni polazak zadržite i dva mjeseca iskušate isti raspored četvrtkom.\n\nB · Bilješka prijevoznika\n\nU studenome i prosincu pratili smo po četiri nastavne srijede. Prosječan broj ulazaka u autobuse na dvjema stanicama prikazan je po polasku. U prosincu je privremeno zatvorena pješačka staza od škole do centra. Brojimo ulaske, a identitet putnika i svrhu vožnje ne bilježimo. Odluku o četvrtku donijet ćemo nakon dodatnog brojanja.\n\n| Mjesec | 14.07 | 14.20 | 15.00 | Ukupno po srijedi |\n|---|---:|---:|---:|---:|\n| Studeni | 32 | bez linije | 48 | 80 |\n| Prosinac | 30 | 22 | 38 | 90 |",
+      "Članak\nUrednica školskog lista predlaže da knjižnica utorkom ostane otvorena do 19 sati. Učenici druge smjene izlaze u 18 sati, upravo kad knjižnica zatvara vrata. U rujnu je zato njih 30 zatražilo dulje radno vrijeme. U listopadu je knjižnica probno radila sat dulje. Broj posjeta utorkom porastao je s 80 na 120. Oko trećine listopadskih posjeta bilo je nakon 18 sati. Učenici prve smjene i dalje dolaze češće od učenika druge smjene. Dok su učenici druge smjene ujutro na treningu, učenici prve smjene imaju stanku između sati. Njima odgovara jutarnji termin. U čitaonici su u listopadu promijenjeni zastori. „Zar bi raspored trebao odlučivati o tome tko može do knjige?” pita urednica. Smatra da je produljenje najpravednije rješenje. Predlaže još mjesec dana praćenja jer su u listopadu počele i pripreme za natjecanja. Prije glasovanja pošaljite vijeću svoje iskustvo. Probni rad knjižnice · posjeti utorkom\nMjesec | Prije 18 h | Od 18 h | Ukupno\nRujan | 80 | zatvoreno | 80\nListopad | 80 | 40 | 120\n\nTablica T\nProbni rad knjižnice · posjeti utorkom\nMjesec | Prije 18 h | Od 18 h | Ukupno\nRujan | 80 | zatvoreno | 80\nListopad | 80 | 40 | 120",
+      "Autorska preradba za društvene mreže\n„Duh mi je poslao vijest. Prije dijeljenja čekam reakciju iz prvog reda. #ProvjeriIzvor”\n\nPrizor iz Hamleta, prepričan za usporedbu\nPrinc je od Duha čuo da mu je stric ubio oca. Glumci će pred dvorom odigrati prizor nalik ubojstvu. Hamlet moli Horacija da s njim prati kraljevu reakciju."
     ],
     "tasks": [
       {
@@ -1351,85 +1373,97 @@
       {
         "id": "HRV-D13-002",
         "q": "Pripremi bilješku o ishodu probnog rada za ravnatelja.",
-        "a": "Izdvojiti razdoblje, broj posjeta prije i poslije promjene te ograničenje zaključka.",
+        "a": "Utorkom je u rujnu zabilježeno 80 posjeta, a u listopadu, uz produljeno radno vrijeme, 120. Porast nije moguće pripisati samo promjeni radnog vremena jer su počele i pripreme za natjecanja.",
         "kind": "Kurikulumski ishod",
-        "text": 0
+        "text": 0,
+        "hint": "Ravnatelju treba usporedba istoga dana u tjednu prije promjene i poslije nje. Razlikuj broj posjeta od broja osoba. Isti učenik može doći više puta."
       },
       {
         "id": "HRV-D13-003",
         "q": "Odvoji uputu učenicima od dijela kojim se zagovara produljenje.",
-        "a": "Poziv na slanje iskustava uputa je, a obrazloženje pravednosti argumentacija.",
+        "a": "Učenici trebaju prije glasovanja poslati vijeću svoje iskustvo. To je uputa. Urednica zagovara produljenje iz razloga pravednosti jer učenici druge smjene izlaze upravo kad knjižnica zatvara vrata.",
         "kind": "Kurikulumski ishod",
-        "text": 0
+        "text": 0,
+        "hint": "U uputi možeš označiti tko što treba učiniti i kada. U raspravi pronađi tvrdnju koju bi čitatelj mogao osporiti i razlog koji joj ide u prilog."
       },
       {
         "id": "HRV-D13-004",
         "q": "Procijeni je li dostupno dovoljno dokaza da se odobri produljenje.",
-        "a": "Objava može biti razlog da se ispita interes, ali deset dobrovoljaca nije dovoljno za trajnu odluku. Provjerio bih koliko različitih učenika zaista dolazi poslije 18 sati i koliki bi bili troškovi dodatnoga rada.",
+        "a": "Svih deset dobrovoljaca podupire prijedlog. Članove grupe okuplja upravo čitanje navečer pa možda imaju drukčije navike od ostalih. Prije trajne odluke zatražio bih mišljenje učenika obiju smjena.",
         "kind": "Kurikulumski ishod",
-        "text": 2
+        "text": 2,
+        "hint": "Razlikuj potporu među sudionicima i potporu u cijeloj školi. Zapitaj se koji bi učenici teže došli do ankete u ovoj grupi."
       },
       {
         "id": "HRV-D13-007",
         "q": "Napiši uputu za slanje prijedloga i obrazloži zašto se prikupljaju.",
-        "a": "Uputa mora imati korake, adresata i rok prije glasovanja. Obrazloženje daje razlog.",
+        "a": "„Navedi kada završava tvoja nastava i kada možeš doći u knjižnicu. Prije glasovanja pošalji prijedlog školskomu vijeću. Iskustva će nam pomoći da odaberemo termin dostupan učenicima obiju smjena.”",
         "kind": "Kurikulumski ishod",
-        "text": 0
+        "text": 0,
+        "hint": "Učeniku koji prvi put čita uputu moraju biti jasni radnja, primatelj i rok. Razlog uvedi posebnom rečenicom koja objašnjava čemu će prilog služiti."
       },
       {
         "id": "HRV-D13-008",
         "q": "Napiši kratak odgovor autoru objave i razmotri protuargument.",
         "a": "„Svih deset sudionika podupire prijedlog, što vrijedi uzeti u obzir. Ipak, u grupi za večernje čitanje najlakše ćemo pronaći upravo učenike kojima taj termin odgovara. Prije zaključka o cijeloj školi pitajmo učenike obiju smjena, uključujući one koji rijetko posuđuju knjige.” Odgovor priznaje što anketa pokazuje i objašnjava zašto je potreban širi uzorak.",
         "kind": "Kurikulumski ishod",
-        "text": 2
+        "text": 2,
+        "hint": "U odgovoru najprije priznaj podatak koji ide autoru u prilog. Zatim odredi dokle taj podatak vrijedi. Predloži provjeru koju bi prihvatila i druga strana."
       },
       {
         "id": "HRV-D13-019",
-        "q": "Usporedi stil zadnje rečenice s tabličnim prikazom T.",
-        "a": "Izravno obraćanje i poticaj razlikuju se od sažetoga brojčanog prikaza. Objasniti svrhu.",
+        "q": "Usporedi način obraćanja u posljednjoj rečenici članka s prikazom podataka u tablici T. Objasni svrhu svakoga prikaza.",
+        "a": "U članku publicističkoga stila imperativ „pošaljite” potiče čitatelje na djelovanje. Tablica naslovima stupaca i brojkama omogućuje brzu usporedbu. Sama tablica može se pojaviti u različitim funkcionalnim stilovima.",
         "kind": "Kurikulumski ishod",
-        "text": 3
+        "text": 6,
+        "hint": "Pronađi glagol kojim se urednica obraća učenicima. Usporedi ga s imenima stupaca. Razlikuj stil članka od načina na koji su podatci grafički organizirani."
       },
       {
         "id": "HRV-D14-006",
         "q": "Kako objava može utjecati na odluku o kupnji iskaznice?",
         "a": "Poruka da svi podupiru produljenje može stvoriti pritisak da se kupnjom pridruži većini. Anketa se odnosi na radno vrijeme, a ne na kupnju iskaznice. Prije plaćanja valja provjeriti izdavatelja i što je u cijenu uključeno.",
         "kind": "Kurikulumski ishod",
-        "text": 2
+        "text": 2,
+        "hint": "Odvoji podatak iz ankete od radnje koju oglas traži. Bi li isti podatak bio dovoljan za zaključak o osobnoj isplativosti kupnje?"
       },
       {
         "id": "HRV-D14-007",
         "q": "Kako bi ponavljanje poruke o večernjem čitanju moglo mijenjati navike?",
         "a": "Ponavljanje može učenika podsjetiti da odvoji vrijeme za knjigu. Ako se uz poruku stalno pojavljuje riječ „svi”, može steći pogrešan dojam da mora čitati navečer čak i kad mu bolje odgovara jutro.",
         "kind": "Kurikulumski ishod",
-        "text": 2
+        "text": 2,
+        "hint": "Razdvoji jednu odluku od navike koja se ponavlja. Predloži pokazatelj po kojem bi nakon mjesec dana mogao zaključiti da se nečija rutina promijenila."
       },
       {
         "id": "HRV-D14-008",
         "q": "Kako izraz „100 %” može utjecati na stav o učenicima koji se ne slažu?",
         "a": "Netko tko ne želi produljenje mogao bi pomisliti da je jedini i prešutjeti prigovor. Postotak opisuje samo odgovore ljudi iz grupe pa se iz njega ne može zaključiti koliko je učenika izvan grupe protiv prijedloga.",
         "kind": "Kurikulumski ishod",
-        "text": 2
+        "text": 2,
+        "hint": "U naslovu potraži riječ koja proširuje zaključak s malog uzorka na širu skupinu. Razmisli kako bi se mogao osjećati netko tko ne dijeli to mišljenje."
       },
       {
         "id": "HRV-D14-009",
         "q": "Kako bi zaključak ankete mogao oblikovati predodžbu o „pravom čitatelju”?",
         "a": "Ako se grupa „Čitam navečer” prikaže kao glas svih čitatelja, večernji termin može postati navodno mjerilo ozbiljnoga čitanja. Učenik koji svakoga jutra čita sat vremena pokazuje zašto termin nije mjera čitateljske navike.",
         "kind": "Kurikulumski ishod",
-        "text": 2
+        "text": 2,
+        "hint": "Usporedi vrijednosnu poruku oglasa i podatke koje bi morao prikupiti da znaš kako čitaju i učenici izvan grupe. Razlikuj vlastitu naviku od pravila za sve."
       },
       {
         "id": "HRV-D14-010",
-        "q": "Usporedi kratku popularnu preradbu Hamleta po izboru s izvornom dramom i svojim doživljajem.",
-        "a": "Imenovati preradbu, prepoznati promjenu značenja i povezati je s vlastitim kulturnim navikama.",
+        "q": "Usporedi učinak dosjetke iz objave s Hamletovom dvojbom u drami. Koji bi prikaz odabrao za svoj čitateljski klub i zašto?",
+        "a": "U objavi Hamlet zvuči poput korisnika koji provjerava vijest prije dijeljenja. U drami provjera može odlučiti o nečijem životu. Objavu bih podijelio zbog dosjetke, ali za razumijevanje težine odluke izabrao bih prizor iz drame. Obrazložen drukčiji izbor također je valjan.",
         "kind": "Kurikulumski ishod",
-        "text": 4
+        "text": 7,
+        "hint": "Usporedi što kratka poruka zadržava, a što izostavlja. Provjeri vidi li se u njoj moralna dvojba koju drama povezuje s odlukom o osveti."
       },
       {
         "id": "HRV-D14-013",
         "q": "Procijeni kako hrvatsko i europsko nasljeđe oblikuju tvoj izbor čitanja.",
-        "a": "Usporediti jedan hrvatski i jedan drugi europski tekst i obrazložiti vlastiti sud.",
-        "kind": "Kurikulumski ishod"
+        "a": "Uz Antigoninu obranu pokopa brata drukčije čitam Dubravku. Sad se uz slavljenje zajedničke slobode pitam i koliko slobodno pojedinac može birati. Takvo čitanje povezuje moje iskustvo hrvatske književnosti s antičkom tradicijom, premda se sukobi u djelima različito razrješuju.",
+        "kind": "Kurikulumski ishod",
+        "hint": "Odaberi jednu temu, primjerice sukob obiteljske i javne dužnosti. Usporedi dva prizora i objasni kako ti je čitanje jednog djela promijenilo razumijevanje drugoga."
       },
       {
         "id": "H31-B1",
@@ -1497,7 +1531,8 @@
       "Nazor, Vladimir, izbor iz poezije",
       "Ujević, Tin, izbor iz poezije",
       "Rezervni ključ\n\nKad je majstor odložio ključ na pult, gurnula sam mu još jedan novčić. Trebala su mi dva primjerka.\n\n„Za svaki slučaj?” upitao je.\n\nJučer sam na stolu našla poruku svoje sestre. U tri je kratka retka uspjela smjestiti adresu novoga stana, vozni red i napomenu da mi više neće smetati. Nije napisala da sam joj tjedan dana ranije u svađi rekla neka ode. To sam dopisala sama, u mislima.\n\n„Za svaki slučaj”, rekla sam.\n\nIspred njezine nove zgrade jedan sam primjerak spustila u omotnicu. Na papiru je već stajalo „Vrati mi ključ”. Precrtala sam riječ „mi”, zatim i „ključ”. Ostala je samo zapovijed. Dugo sam tražila kako joj dodati dvije male riječi. Na kraju sam napisala „Vrati se, molim”.",
-      "Rezervni ključ\n\nKad je majstor odložio ključ na pult, gurnula sam mu još jedan novčić. Trebala su mi dva primjerka.\n\n„Za svaki slučaj?” upitao je.\n\nJučer sam na stolu našla poruku svoje sestre. U tri je kratka retka uspjela smjestiti adresu novoga stana, vozni red i napomenu da mi više neće smetati. Nije napisala da sam joj tjedan dana ranije u svađi rekla neka ode. To sam dopisala sama, u mislima.\n\n„Za svaki slučaj”, rekla sam.\n\nIspred njezine nove zgrade jedan sam primjerak spustila u omotnicu. Na papiru je već stajalo „Vrati mi ključ”. Precrtala sam riječ „mi”, zatim i „ključ”. Ostala je samo zapovijed. Dugo sam tražila kako joj dodati dvije male riječi. Na kraju sam napisala „Vrati se, molim”.\n\nNa peronu\n\nNa kraju perona držala sam neotvoreno pismo. Sinoć ga je otac gurnuo pod vrata. Nisam ga otvorila jer sam se bojala još jedne zabrane. Jutros sam na kolodvoru vidjela kako otac podiže moj kovčeg. „Ideš sa mnom?” pitala sam. „Samo do vlaka.” On ga je odnio do vrata vagona. Kad je vlak krenuo, otvorila sam omotnicu. Iz nje je ispala karta za povratak. Pruga je zašila našu šutnju."
+      "Rezervni ključ\n\nKad je majstor odložio ključ na pult, gurnula sam mu još jedan novčić. Trebala su mi dva primjerka.\n\n„Za svaki slučaj?” upitao je.\n\nJučer sam na stolu našla poruku svoje sestre. U tri je kratka retka uspjela smjestiti adresu novoga stana, vozni red i napomenu da mi više neće smetati. Nije napisala da sam joj tjedan dana ranije u svađi rekla neka ode. To sam dopisala sama, u mislima.\n\n„Za svaki slučaj”, rekla sam.\n\nIspred njezine nove zgrade jedan sam primjerak spustila u omotnicu. Na papiru je već stajalo „Vrati mi ključ”. Precrtala sam riječ „mi”, zatim i „ključ”. Ostala je samo zapovijed. Dugo sam tražila kako joj dodati dvije male riječi. Na kraju sam napisala „Vrati se, molim”.\n\nNa peronu\n\nNa kraju perona držala sam neotvoreno pismo. Sinoć ga je otac gurnuo pod vrata. Nisam ga otvorila jer sam se bojala još jedne zabrane. Jutros sam na kolodvoru vidjela kako otac podiže moj kovčeg. „Ideš sa mnom?” pitala sam. „Samo do vlaka.” On ga je odnio do vrata vagona. Kad je vlak krenuo, otvorila sam omotnicu. Iz nje je ispala karta za povratak. Pruga je zašila našu šutnju.",
+      "Tekst L\nNa kraju perona držala sam neotvoreno pismo. Sinoć ga je otac gurnuo pod vrata. Nisam ga otvorila jer sam se bojala još jedne zabrane. Jutros sam na kolodvoru vidjela kako otac podiže moj kovčeg. „Ideš sa mnom?” pitala sam. „Samo do vlaka.” On ga je odnio do vrata vagona. Kad je vlak krenuo, otvorila sam omotnicu. Iz nje je ispala karta za povratak. Pruga je zašila našu šutnju. U šest se pred tvornicom skupilo dvadeset krojačica. Za dvanaest sati rada svaka je primala jedva koliko je stajao kruh. Ana nije mogla odbiti još jednu smjenu. Dvije su stanarine već dospjele, a vlasnik je sobe svako jutro provjeravao sandučić.\n\nTekst R\nU šest se pred tvornicom skupilo dvadeset krojačica. Za dvanaest sati rada svaka je primala jedva koliko je stajao kruh. Ana nije mogla odbiti još jednu smjenu. Dvije su stanarine već dospjele, a vlasnik je sobe svako jutro provjeravao sandučić."
     ],
     "tasks": [
       {
@@ -1629,64 +1664,73 @@
       {
         "id": "HRV-D13-001",
         "q": "Pročitaj priču da bi rekonstruirao jutro i opiši peron koristeći samo dostupne podatke.",
-        "a": "Odvojiti radnje od opisa mjesta. Ne izmišljati vrijeme polaska ni boje predmeta.",
+        "a": "Ujutro otac podiže kovčeg i nosi ga do vrata vagona. Kad vlak krene, pripovjedačica otvara omotnicu. Na kraju perona stoji s pismom u ruci. O boji vlaka i izgledu kolodvorske zgrade nema podataka.",
         "kind": "Kurikulumski ishod",
-        "text": 0
+        "text": 0,
+        "hint": "Pri čitanju radi rekonstrukcije potraži vremenske oznake. „Sinoć” razdvaja predaju pisma od odlaska. Za opis prostora izdvoji samo predmete i mjesta koja pripovjedačica vidi."
       },
       {
         "id": "HRV-D13-021",
         "q": "Koji osjećaj u tebi izaziva karta? Obrazloži.",
-        "a": "Povezati osobnu reakciju s jednim postupkom oca.",
+        "a": "Osjećam olakšanje jer sam, poput pripovjedačice, očekivao zabranu. Otac joj nosi kovčeg i ostavlja mogućnost povratka. Prihvatljiv je drukčiji osjećaj uz jasno uporište u prizoru.",
         "kind": "Kurikulumski ishod",
-        "text": 0
+        "text": 0,
+        "hint": "Ne postoji jedan propisani osjećaj. Odaberi detalj koji ti je promijenio očekivanje i objasni što si ranije pretpostavljao o očevu stavu."
       },
       {
         "id": "HRV-D13-022",
         "q": "Smatraš li da Ana može slobodno birati smjenu?",
-        "a": "Potkrijepiti stav cijenom kruha i dugom za stanarinu.",
+        "a": "Anin izbor doživljavam kao iznuđen. Dvanaest sati rada jedva pokriva kruh, a duguje dvije stanarine. Odbijanje smjene dodatno bi ugrozilo njezin smještaj.",
         "kind": "Kurikulumski ishod",
-        "text": 2
+        "text": 2,
+        "hint": "Razlikuj formalnu mogućnost odbijanja i cijenu takve odluke. Koliko rada treba za najosnovniju hranu? Koja novčana obveza još čeka Anu?"
       },
       {
         "id": "HRV-D13-023",
         "q": "Drugi čitatelj u karti vidi nadzor. Usporedi taj stav sa svojim.",
-        "a": "Navesti dodirnu točku ili razliku i za svaki stav uporište u tekstu.",
+        "a": "Drugi čitatelj u već kupljenoj karti vidi očev pokušaj da odredi povratak. Ja u njoj vidim potporu jer otac nosi kovčeg do vlaka i ne zaustavlja odlazak. Razlikujemo se u procjeni namjere iste geste.",
         "kind": "Kurikulumski ishod",
-        "text": 0
+        "text": 0,
+        "hint": "Zadrži isti predmet u oba tumačenja. Što se mijenja ako povratak razumiješ kao mogućnost, a što ako ga razumiješ kao očekivanje?"
       },
       {
         "id": "HRV-D13-024",
         "q": "Izaziva li Hamletovo oklijevanje u tebi povjerenje ili nelagodu?",
-        "a": "Povezati reakciju s prizorom provjere i obrazložiti vrijednosni sud.",
+        "a": "Oprez mi ulijeva povjerenje jer Hamlet želi provjeriti optužbu prije osvete. Predstava mu omogućuje promatranje kraljeve reakcije. Moguće je obrazložiti i nelagodu zbog cijene daljnjeg čekanja.",
         "kind": "Kurikulumski ishod",
-        "text": 4
+        "text": 4,
+        "hint": "Odvoji informaciju koju Hamlet dobiva od Duha od onoga što pokušava provjeriti predstavom. Opiši kako to mijenja tvoje povjerenje u njegov sud."
       },
       {
         "id": "HRV-D13-025",
         "q": "Odredi temu, oblik i pripovjednu perspektivu.",
-        "a": "Odlazak, kratki pripovjedni prozni tekst i prvo lice. Navesti jezični dokaz.",
+        "a": "Kratki pripovjedni prozni tekst tematizira odlazak i odnos s ocem. Oblik „držala sam” upućuje na pripovijedanje u prvome licu. Očeve namjere zaključujemo iz postupaka.",
         "kind": "Kurikulumski ishod",
-        "text": 0
+        "text": 0,
+        "hint": "Razlikuj događaj od načina pripovijedanja. Podcrtaj glagole koji otkrivaju tko govori i provjeri ima li taj glas izravan pristup mislima drugoga lika."
       },
       {
         "id": "HRV-D13-026",
         "q": "Usporedi prozne tekstove L i R po pritisku na likove i pripovjedaču.",
-        "a": "Osobni strah nasuprot ekonomskom pritisku, prvo nasuprot trećemu licu.",
+        "a": "U tekstu L pripovjedačica sama imenuje strah od zabrane. U tekstu R pripovjedač u trećem licu navodi iznos zarade i dugove koji sužavaju Anin izbor. Prvi postupak približava unutarnji strah, drugi naglašava društvene okolnosti.",
         "kind": "Kurikulumski ishod",
-        "text": 5
+        "text": 12,
+        "hint": "Usporedi što sprječava svaku junakinju da slobodno odluči. U oba teksta zatim izdvoji gramatičko lice i objasni kako ono usmjerava čitateljevu pozornost."
       },
       {
         "id": "HRV-D13-027",
         "q": "Usporedi Antigonu i Hamleta kao tragedije dvaju razdoblja.",
-        "a": "Usporediti sukobe i izraz. Povezati kor s antičkom tragedijom i Hamletove monologe s renesansnom dramom.",
-        "kind": "Kurikulumski ishod"
+        "a": "Antigona brani obvezu pokopa usprkos zabrani vladara, a Hamlet preispituje obvezu osvete. Kor u antičkoj tragediji komentira zbivanja iz perspektive zajednice. Hamletovi monolozi u renesansnoj drami iznose njegove unutarnje dvojbe.",
+        "kind": "Kurikulumski ishod",
+        "hint": "Za oba djela postavi isto pitanje o obvezi prema mrtvomu članu obitelji. Istraži tko u drami iznosi dvojbe i na koji se način one izgovaraju."
       },
       {
         "id": "HRV-D14-001",
         "q": "Usporedi tumačenje Hamletove odgode kao opreza i kao slabosti.",
-        "a": "Razlikovati čitateljski sud i analizu dramske strukture. Oba tumačenja provjeriti na prizorima.",
+        "a": "Organiziranje predstave može upućivati na oprez jer se optužba provjerava. Čitatelj koji nakon kraljeve reakcije očekuje djelovanje može odgodu u prizoru molitve doživjeti kao slabost. Hamlet tada razmatra posljedice osvete pa odgoda dopušta i drugo tumačenje.",
         "kind": "Kurikulumski ishod",
-        "text": 4
+        "text": 4,
+        "hint": "Čitateljski pristup polazi od tvoje reakcije, a analiza drame od rasporeda događaja i govora likova. Ispitaj kako se mijenja tumačenje kad uključiš prizor nakon predstave."
       },
       {
         "id": "HRV-D15-003",

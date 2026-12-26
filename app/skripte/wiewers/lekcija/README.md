@@ -17,7 +17,7 @@ Nastaju `meta.js`, `tema.js`, `katalog.json`, `poglavlja/index.js` i prazna pogl
 4. U `meta.js` upiši opis za učenika i postavi `implemented` na `true`. Uvod mijenjaj ondje, a izgled u `tema.js`.
 5. Kad je gotovo prvo poglavlje, ponovi naredbu iz 1. koraka uz `--upisi`. Izrađuje prikaz i upisuje predmet u `data.js` i `wiewers/index.js`. Predmet koji već ima vlastiti prikaz traži i `--zamijeni`.
 
-6. Nakon pregleda sadržaja ponovi naredbu uz `--objavi`. Nastaje `pristup/<predmet>.js`: predmet tada dolazi na popis skripti, prvo poglavlje čita i gost, a ostala traže besplatan račun. Bez te datoteke učenik predmet ne vidi.
+6. Nakon pregleda sadržaja ponovi naredbu uz `--objavi`. Nastaju `pristup/<predmet>.js` i `wiewers/<predmet>/Prvo<Predmet>.jsx`: predmet tada dolazi na popis skripti, prvo poglavlje čita i gost, a ostala traže besplatan račun. Bez te datoteke učenik predmet ne vidi.
 
 Test po predmetu nije potreban: `__tests__/skripte/predmeti.test.js` sam pronalazi svaku mapu s datotekom `katalog.json`.
 

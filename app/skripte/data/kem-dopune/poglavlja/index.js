@@ -7,4 +7,9 @@ export const UCITAJ = {
   'dopuna-03': () => spoji(import('./d03')),
   'dopuna-04': () => spoji(import('./d04')),
   'dopuna-05': () => spoji(import('./d05')),
+  'dopuna-06': () => spoji(import('./d06')),
+  'dopuna-07': () => spoji(import('./d07')),
+  'dopuna-08': () => spoji(import('./d08')),
+  'dopuna-09': () => spoji(import('./d09')),
+  'dopuna-10': () => spoji(import('./d10')),
 }

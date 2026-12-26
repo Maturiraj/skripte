@@ -1,8 +1,10 @@
 'use client'
-import PredmetViewer from '../lekcija/PredmetViewer'
+import Skripta from '../lekcija/Skripta'
 import { PREDMET } from '../../data/bio/meta'
 import { UCITAJ } from '../../data/bio/poglavlja'
 
+const RAZINE = [{ predmet: PREDMET, ucitaj: UCITAJ }]
+
 export default function BiologijaViewer(props) {
-  return <PredmetViewer {...props} predmet={PREDMET} ucitaj={UCITAJ} />
+  return <Skripta {...props} razine={RAZINE} />
 }

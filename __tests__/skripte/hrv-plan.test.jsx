@@ -39,6 +39,20 @@ describe('plan u skriptama iz hrvatskoga', () => {
     expect(window.__mtPlan).toBe('free')
   })
 
+  it('ne briše stanje poglavlja kad stigne plan', () => {
+    vi.useFakeTimers()
+    const el = () => <ChapterWrapper chapterId="H05" bodyHtml="<p id='kartica'>x</p>" stylesCss="" scriptsJs="" />
+    auth.value = { userTier: 'free', planResolved: false, planError: false }
+    const { rerender } = render(el())
+    const kartica = document.getElementById('kartica')
+    kartica.dataset.otvorena = '1'
+    act(() => vi.advanceTimersByTime(2600))
+    auth.value = { userTier: 'pro', planResolved: true, planError: false }
+    rerender(el())
+    expect(document.getElementById('kartica')).toBe(kartica)
+    expect(kartica.dataset.otvorena).toBe('1')
+  })
+
   it('pokreće poglavlje i kad se plan dugo ne razriješi', () => {
     vi.useFakeTimers()
     auth.value = { userTier: 'free', planResolved: false, planError: false }

@@ -19,6 +19,14 @@ function open(slug) {
 }
 
 describe('Hrvatski · vježbe', () => {
+  it('u usporedbi članka i tablice T prikazuje svaki mjesec samo jednom', () => {
+    history.replaceState(null, '', '#HRV-D13-019')
+    open('h31')
+    const table = screen.getByRole('table')
+    expect(table.rows.length).toBe(3)
+    expect(Array.from(table.rows, row => row.cells[0].textContent)).toEqual(['Mjesec', 'Rujan', 'Listopad'])
+  })
+
   it('povezuje sva 32 poglavlja i 65 zahtjeva s jedinstvenim vježbama', () => {
     expect(CHAPTER_LIST.map(c => c.slug)).toEqual(Object.keys(chapters))
     expect(generateStaticParams().map(p => p.chapter)).toEqual(CHAPTER_LIST.slice(0,28).map(c => c.slug))
@@ -61,6 +69,29 @@ describe('Hrvatski · vježbe', () => {
     }
   })
 
+  it('prati promjenu poveznice u poglavlju bez gubitka nacrta ili otkrivanja rješenja', () => {
+    const link = id => {
+      history.replaceState(null, '', '#' + id)
+      fireEvent(window, new Event('hashchange'))
+    }
+    history.replaceState(null, '', '#HRV-15-001')
+    open('h32')
+    const answer = () => screen.getByRole('textbox')
+    fireEvent.change(answer(), { target: { value: 'Prvi nacrt' } })
+    fireEvent.click(screen.getByText('Provjeri odgovor'))
+    link('HRV-15-002')
+    expect(screen.getByRole('combobox').value).toBe('2')
+    expect(screen.queryByText('Sakrij objašnjenje')).toBeNull()
+    expect(answer().value).toBe('')
+    fireEvent.change(answer(), { target: { value: 'Drugi nacrt' } })
+    link('nepoznato')
+    expect(answer().value).toBe('Drugi nacrt')
+    link('HRV-15-001')
+    expect(answer().value).toBe('Prvi nacrt')
+    link('HRV-15-002')
+    expect(answer().value).toBe('Drugi nacrt')
+  })
+
   it('vraća posljednju vježbu i tekst te razlikuje samoprocjenu i unos', () => {
     const view=open('h31')
     fireEvent.change(screen.getByRole('combobox'), {target:{value:'1'}})
@@ -75,6 +106,30 @@ describe('Hrvatski · vježbe', () => {
     fireEvent.change(screen.getByRole('textbox'), {target:{value:''}})
     expect(screen.getByRole('progressbar').value).toBe(0)
     expect(screen.queryByText('Sakrij objašnjenje')).toBeNull()
+  })
+
+  it.each([
+    ['h31','HRV-17-018',1], ['h31','HRV-17-019',0], ['h31','HRV-17-020',2],
+    ['h28','HRV-20-006',1], ['h27','HRV-21-007',0], ['h27','HRV-21-008',2],
+  ])('čuva obrazloženi izbor uz nacrt za %s %s', (slug,id,correct) => {
+    history.replaceState(null, '', '#' + id)
+    const view = open(slug)
+    fireEvent.change(screen.getByRole('textbox'), { target: { value:'Nacrt' } })
+    fireEvent.click(screen.getByText('Provjeri odgovor'))
+    const choices = () => [...screen.getByRole('region').querySelectorAll('button')]
+    expect(choices()).toHaveLength(3)
+    for (const i of [(correct+1)%3,(correct+2)%3,correct]) {
+      fireEvent.click(choices()[i])
+      expect(screen.getByRole('region').textContent).toContain(i===correct ? 'Točno.' : 'Pokušaj ponovno.')
+      expect(screen.getByRole('progressbar').value).toBe(0)
+    }
+    fireEvent.click(screen.getByText('Svladano'))
+    view.unmount()
+    open(slug)
+    expect(screen.getByRole('textbox').value).toBe('Nacrt')
+    fireEvent.click(screen.getByText('Provjeri odgovor'))
+    expect(choices()[correct].getAttribute('aria-pressed')).toBe('true')
+    expect(screen.getByRole('progressbar').value).toBe(1)
   })
 
   it('otvara pitanje s tablicom prema identifikatoru i radi kad je pohrana blokirana', () => {

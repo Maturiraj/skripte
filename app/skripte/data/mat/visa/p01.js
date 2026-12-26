@@ -1,3 +1,5 @@
+import { napredakKviza } from './napredak'
+
 /**
  * Maturiraj.hr — Matematika A razina
  * Poglavlje: P01 — Skupovi, Brojevi, Apsolutna Vrijednost
@@ -713,7 +715,7 @@ const _bodyHTML = `<div class="shell">
 <!-- ── SIDEBAR ── -->
 <nav class="sidebar" id="sidebar">
   <div class="sb-brand"><div class="sb-logo"><svg viewBox="0 0 14 14" fill="none"><path d="M2 7h10M7 2l5 5-5 5" stroke="#060910" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div><div class="sb-name">Maturiraj.hr</div><div class="sb-sub">MAT A razina</div></div></div>
-  <div class="sb-prog-wrap"><div class="sb-prog-label"><span>napredak</span><span id="prog-pct">0%</span></div><div class="sb-prog-track"><div class="sb-prog-bar" id="prog-bar" style="width:0%"></div></div></div>
+  <div class="sb-prog-wrap"><div class="sb-prog-label"><span>Svladano u kvizu</span><span id="prog-pct">0%</span></div><div class="sb-prog-track"><div class="sb-prog-bar" id="prog-bar" style="width:0%"></div></div></div>
   <button class="sb-item" onclick="backToList()" style="padding:7px 14px;border:none;border-bottom:1px solid var(--bd);font-size:11px;color:var(--t3);font-family:var(--mono);letter-spacing:.3px;background:transparent;cursor:pointer;width:100%;text-align:left">← Sva poglavlja</button>
   <div class="sb-lbl">// Uvod</div>
   <button class="sb-item" onclick="navigateChapter('p00a')" style="background:transparent;border:none;cursor:pointer;text-align:left;width:100%"><span class="sb-dot"></span>00A · Kako koristiti skripte</button>
@@ -1830,14 +1832,9 @@ function closeSidebar(){
 }
 
 /* ── TABS + PROGRESS ── */
-var tabProgress=[6,45,85];
 function sw(i){
   document.querySelectorAll('.tab').forEach(function(t,j){t.classList.toggle('on',j===i)});
   document.querySelectorAll('.layer').forEach(function(l,j){l.classList.toggle('on',j===i)});
-  var p=tabProgress[i];
-  document.getElementById('prog-bar').style.width=p+'%';
-  document.getElementById('prog-pct').textContent=p+'%';
-  try{localStorage.setItem('maturiraj_p01_prog',p);}catch(e){}
   try{sessionStorage.setItem('p01_tab',i);}catch(e){}
 }
 
@@ -2168,7 +2165,7 @@ var E={
 };
 function qa(el,qid,ok){
   if(answered[qid]!==undefined)return;
-  answered[qid]=ok;if(ok)correct++;
+  answered[qid]=ok;if(ok)svladanoUKvizu(qid);if(ok)correct++;
   el.closest('.qb-opts').querySelectorAll('.qo').forEach(function(o){o.classList.add('dis')});
   el.classList.add(ok?'correct':'wrong');
   var e=document.getElementById(qid+'e');
@@ -2184,7 +2181,6 @@ function qa(el,qid,ok){
       correct>=7?'Vrati se u Uči tab i prođi sporije kroz primjere.':
       'Prođi polako kroz sve step-by-step primjere u Uči tabu.';
     s.classList.add('show');
-    tabProgress[2]=Math.round(70+correct/total*30);
   }
 }
 
@@ -2403,8 +2399,7 @@ function retryIcp(icpId){
 
 function showAns(btn){var ans=btn.nextElementSibling;ans.classList.add('show');btn.style.display='none';}
 
-/* ── RESTORE PROGRESS (localStorage) ── */
-(function(){try{var saved=localStorage.getItem('maturiraj_p01_prog');if(saved!==null){var pct=parseInt(saved);if(pct>0){var bar=document.getElementById('prog-bar');var lbl=document.getElementById('prog-pct');if(bar)bar.style.width=pct+'%';if(lbl)lbl.textContent=pct+'%';}}}catch(e){}})();
+${napredakKviza('p01')}
 /* ── RESTORE TAB (mora biti na kraju) ── */
 (function(){try{var s=sessionStorage.getItem('p01_tab');if(s!==null){var i=parseInt(s);if(i>=0&&i<=2)sw(i);}}catch(e){}})();
 

@@ -6,9 +6,18 @@ import { SKRIPTE } from '@/app/skripte/data'
 import { SOC_POGLAVLJA_META, ucitajPoglavlje } from '@/app/skripte/data/sociologija'
 import SociologijaViewer from '@/app/skripte/wiewers/soc/SociologijaViewer'
 
+import { rezovi } from '@/app/skripte/wiewers/soc/fontovi'
+
 afterEach(cleanup)
 
 describe('sociologija', () => {
+  it('uzima oba fonta s hrvatskim znakovima iz aplikacije', () => {
+    const urls = rezovi.map(r => r.url)
+    expect(urls).toContain('/fonts/instrument-sans-normal-latin-ext.woff2')
+    expect(urls).toContain('/fonts/dm-serif-display-normal-latin-ext.woff2')
+    expect(urls.every(u => u.startsWith('/fonts/'))).toBe(true)
+  })
+
   it('ima 12 poglavlja i isti popis u katalogu predmeta', () => {
     expect(SOC_POGLAVLJA_META).toHaveLength(12)
     expect(SKRIPTE.find((s) => s.id === 'soc').razine[0].poglavlja.map((p) => p.naziv))
@@ -22,6 +31,21 @@ describe('sociologija', () => {
     expect(html).toContain("new Date('2027-06-04T14:00:00+02:00')")
     expect(html).not.toMatch(/2026-06-|lipnja 2026|SOC-2026|your-project|Poruka primljena|discere\.app|localStorage\.getItem\('mt\.(user\.)?tier/)
     expect(new Set([...html.matchAll(/id:'(poglavlje-\d\d)'/g)].map((m) => m[1])).size).toBe(12)
+    expect(html).not.toMatch(/fonts\.(googleapis|gstatic)|@import/)
+    const doc = new DOMParser().parseFromString(html, 'text/html')
+    expect(doc.querySelectorAll('.pojm')).toHaveLength(broj === 1 ? 70 : 0)
+    expect(doc.querySelectorAll('#l1 .cmp')).toHaveLength(broj === 1 ? 1 : 0)
+    expect(doc.querySelectorAll('.tab')).toHaveLength(broj === 1 ? 9 : 8)
+    expect(doc.querySelectorAll('.layer')).toHaveLength(doc.querySelectorAll('.tab').length)
+    if (broj !== 1) {
+      expect(doc.querySelectorAll('#l1 .box-key')).toHaveLength(3)
+      expect(html).not.toContain('sw(8)')
+    }
+    if ([3, 12].includes(broj)) {
+      expect(html).toContain('https://www.enciklopedija.hr/clanak/demografska-tranzicija')
+      expect(html).toContain('posttranzicijsku etapu ušla 1980-ih')
+      expect(html).not.toMatch(/faza 4|4 faze demografske|fazi 4|1\.4 djece po zeni/i)
+    }
     expect(html).not.toMatch(/localStorage|sessionStorage|document\.cookie/)
     expect(html).not.toMatch(/data-search="demografska tranzicija [34] faze|Hrvatska je u FAZI 3|FAZI 3 demografske/)
     const skripte = [...html.matchAll(/<script(?![^>]*src=)[^>]*>([\s\S]*?)<\/script>/g)]

@@ -6,12 +6,9 @@ export default `<!DOCTYPE html>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Maturiraj.hr — Sociologija · S03 · Razvoj društava</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;500;700&family=Outfit:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
 <style>
-@media print{body{background:#fff!important;color:#111!important}body::before,body::after,.sidebar,.sb-hamburger,.sb-overlay,.tabs-wrap,.tabs,.nav-row,.hero,.scroll-top,.confetti-piece{display:none!important}.shell{display:block!important}.main{width:100%!important}.content-wrap{padding:0!important;max-width:100%!important;animation:none!important}.layer{display:none!important}.layer.print-target{display:block!important;animation:none!important}.box-20{background:#f8f6f0!important;border:2px solid #DAA520!important;padding:20px!important;page-break-inside:avoid}.box-20 *{color:#111!important}.b20-lbl{color:#8B6914!important;font-size:14px!important}.b20-item{font-size:14px!important;color:#111!important}.b20-dot{background:#DAA520!important}.print-header{display:block!important;text-align:center;margin-bottom:20px;padding-bottom:14px;border-bottom:2px solid #DAA520}.print-header h1{font-family:'Outfit',sans-serif;font-size:22px;color:#8B6914;margin-bottom:4px}.print-header p{font-family:'Lora',serif;font-size:12px;color:#666}.no-print{display:none!important}}
-:root{--bg:#0C0A04;--sur:#141008;--ele:#1C160A;--card:#221A0B;--hov:#2E2210;--inp:#141008;--bd:rgba(218,165,32,.10);--bdm:rgba(218,165,32,.18);--bdl:rgba(218,165,32,.32);--amber:#DAA520;--amber-l:#F0C040;--amber-d:#8B6914;--bd-am:rgba(218,165,32,.26);--dim-am:rgba(218,165,32,.09);--glow-am:rgba(218,165,32,.045);--honey:#E8B830;--bd-ho:rgba(232,184,48,.24);--dim-ho:rgba(232,184,48,.09);--cream:#D4C088;--bd-cr:rgba(212,192,136,.22);--dim-cr:rgba(212,192,136,.07);--violet:#7C5CBF;--bd-v:rgba(124,92,191,.22);--dim-v:rgba(124,92,191,.09);--red:#C0392B;--bd-r:rgba(192,57,43,.22);--dim-r:rgba(192,57,43,.10);--green:#27AE60;--bd-g:rgba(39,174,96,.22);--dim-g:rgba(39,174,96,.09);--blue:#2980B9;--bd-b:rgba(41,128,185,.22);--dim-b:rgba(41,128,185,.10);--t1:#F0E0B0;--t2:#A89860;--t3:#5A4828;--t4:#3A2810;--font:'Space Grotesk',system-ui,sans-serif;--serif:'Lora',Georgia,serif;--display:'Outfit',sans-serif;--mono:'JetBrains Mono',monospace;--r1:4px;--r2:8px;--r3:12px;--r4:16px;--r5:24px;--sb:258px}
+@media print{body{background:#fff!important;color:#111!important}body::before,body::after,.sidebar,.sb-hamburger,.sb-overlay,.tabs-wrap,.tabs,.nav-row,.hero,.scroll-top,.confetti-piece{display:none!important}.shell{display:block!important}.main{width:100%!important}.content-wrap{padding:0!important;max-width:100%!important;animation:none!important}.layer{display:none!important}.layer.print-target{display:block!important;animation:none!important}.box-20{background:#f8f6f0!important;border:2px solid #DAA520!important;padding:20px!important;page-break-inside:avoid}.box-20 *{color:#111!important}.b20-lbl{color:#8B6914!important;font-size:14px!important}.b20-item{font-size:14px!important;color:#111!important}.b20-dot{background:#DAA520!important}.print-header{display:block!important;text-align:center;margin-bottom:20px;padding-bottom:14px;border-bottom:2px solid #DAA520}.print-header h1{font-family:'Instrument Sans',sans-serif;font-size:22px;color:#8B6914;margin-bottom:4px}.print-header p{font-family:'DM Serif Display',serif;font-size:12px;color:#666}.no-print{display:none!important}}
+:root{--bg:#0C0A04;--sur:#141008;--ele:#1C160A;--card:#221A0B;--hov:#2E2210;--inp:#141008;--bd:rgba(218,165,32,.10);--bdm:rgba(218,165,32,.18);--bdl:rgba(218,165,32,.32);--amber:#DAA520;--amber-l:#F0C040;--amber-d:#8B6914;--bd-am:rgba(218,165,32,.26);--dim-am:rgba(218,165,32,.09);--glow-am:rgba(218,165,32,.045);--honey:#E8B830;--bd-ho:rgba(232,184,48,.24);--dim-ho:rgba(232,184,48,.09);--cream:#D4C088;--bd-cr:rgba(212,192,136,.22);--dim-cr:rgba(212,192,136,.07);--violet:#7C5CBF;--bd-v:rgba(124,92,191,.22);--dim-v:rgba(124,92,191,.09);--red:#C0392B;--bd-r:rgba(192,57,43,.22);--dim-r:rgba(192,57,43,.10);--green:#27AE60;--bd-g:rgba(39,174,96,.22);--dim-g:rgba(39,174,96,.09);--blue:#2980B9;--bd-b:rgba(41,128,185,.22);--dim-b:rgba(41,128,185,.10);--t1:#F0E0B0;--t2:#A89860;--t3:#5A4828;--t4:#3A2810;--font:'Instrument Sans',system-ui,sans-serif;--serif:'DM Serif Display',Georgia,serif;--display:'Instrument Sans',sans-serif;--mono:'ui-monospace',monospace;--r1:4px;--r2:8px;--r3:12px;--r4:16px;--r5:24px;--sb:258px}
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}html{font-size:16px;scroll-behavior:smooth}body{font-family:var(--font);background:var(--bg);color:var(--t1);min-height:100vh;-webkit-font-smoothing:antialiased;overflow-x:hidden}a{color:inherit;text-decoration:none}
 body::before{content:'';position:fixed;inset:0;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80'%3E%3Ccircle cx='40' cy='40' r='30' fill='none' stroke='%23DAA520' stroke-width='.25' opacity='.04'/%3E%3Ccircle cx='40' cy='40' r='15' fill='none' stroke='%23DAA520' stroke-width='.2' opacity='.03'/%3E%3Cline x1='10' y1='40' x2='70' y2='40' stroke='%23DAA520' stroke-width='.15' opacity='.02'/%3E%3Cline x1='40' y1='10' x2='40' y2='70' stroke='%23DAA520' stroke-width='.15' opacity='.02'/%3E%3C/svg%3E");background-size:80px 80px;pointer-events:none;z-index:0}
 body::after{content:'';position:fixed;inset:0;background:radial-gradient(ellipse 60% 50% at 50% 0%,rgba(218,165,32,.06) 0%,transparent 70%);pointer-events:none;z-index:0}
@@ -206,37 +203,7 @@ body::after{content:'';position:fixed;inset:0;background:radial-gradient(ellipse
 /* ══════════════════════════════════════════════════════════ */
 
 /* ══════════════════════════════════════════════════════════ */
-/* ══ POJMOVNIK TAB 7 — sociologijski rječnik                ══ */
-/* ══════════════════════════════════════════════════════════ */
-.pojm-tools{background:var(--card);border:1px solid var(--bdm);border-radius:var(--r3);padding:14px 16px;margin:16px 0 18px}
-.pojm-search-row{display:flex;gap:8px;align-items:center;margin-bottom:12px}
-.pojm-search{flex:1;padding:11px 14px;background:var(--inp);border:1px solid var(--bdm);border-radius:var(--r2);color:var(--t1);font-family:var(--serif);font-size:14px;outline:none;transition:border-color .18s;box-sizing:border-box}
-.pojm-search:focus{border-color:var(--bd-am)}
-.pojm-search::placeholder{color:var(--t3);font-style:italic}
-.pojm-clear{padding:10px 14px;background:transparent;border:1px solid var(--bdm);color:var(--t3);border-radius:var(--r2);font-family:var(--mono);font-size:11px;font-weight:700;cursor:pointer;transition:all .15s}
-.pojm-clear:hover{background:var(--dim-am);color:var(--amber-l);border-color:var(--bd-am)}
-.pojm-filters{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px}
-.pojm-filter{padding:6px 12px;background:transparent;border:1px solid var(--bdm);color:var(--t2);border-radius:20px;font-family:var(--mono);font-size:10.5px;font-weight:600;letter-spacing:.4px;cursor:pointer;transition:all .15s;white-space:nowrap}
-.pojm-filter:hover{border-color:var(--bd-am);color:var(--amber-l)}
-.pojm-filter.on{background:linear-gradient(135deg,var(--amber-d),var(--amber));color:#0C0A04;border-color:var(--amber);font-weight:700}
-.pojm-filter .n{margin-left:4px;opacity:.7;font-weight:500}
-.pojm-filter.on .n{opacity:.85}
-.pojm-stats{font-family:var(--mono);font-size:10.5px;color:var(--t3);letter-spacing:.3px}
-.pojm-stats b{color:var(--amber-l);font-weight:700}
-.pojm-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px;margin-top:12px}
-.pojm{background:var(--card);border:1px solid var(--bdm);border-radius:var(--r3);padding:14px 16px;transition:all .2s ease;position:relative;min-height:98px;display:flex;flex-direction:column}
-.pojm:hover{border-color:var(--bd-am);transform:translateY(-2px);box-shadow:0 6px 18px rgba(218,165,32,.12)}
-.pojm.hidden{display:none}
-.pojm-head{display:flex;justify-content:space-between;align-items:flex-start;gap:8px;margin-bottom:6px}
-.pojm-word{font-family:var(--display);font-size:14.5px;font-weight:700;color:var(--amber-l);letter-spacing:.2px;line-height:1.25;flex:1;min-width:0}
-.pojm-chip{flex-shrink:0;font-family:var(--mono);font-size:8.5px;color:var(--t3);padding:3px 8px;background:var(--ele);border:1px solid var(--bd);border-radius:var(--r1);text-decoration:none;letter-spacing:.5px;font-weight:700;transition:all .15s}
-.pojm-chip:hover{background:var(--dim-am);color:var(--amber-l);border-color:var(--bd-am)}
-.pojm-def{font-family:var(--serif);font-size:13px;color:var(--t2);line-height:1.55;flex:1}
-.pojm-def b,.pojm-def strong{color:var(--t1);font-weight:600}
-.pojm-empty{text-align:center;padding:36px 18px;font-family:var(--serif);color:var(--t3);font-style:italic;font-size:14px;background:var(--sur);border:1px dashed var(--bd);border-radius:var(--r3);margin-top:16px}
-.pojm-highlight{background:rgba(218,165,32,.28);color:#F0E0B0;padding:0 2px;border-radius:2px}
-@media(max-width:560px){.pojm-grid{grid-template-columns:1fr;gap:10px}.pojm-search-row{flex-direction:column;align-items:stretch}.pojm-clear{width:100%}}
-/* ══ END POJMOVNIK ══ */
+
 
 /* ══ LENS BOX — embedded perspektive reminder in Gradivo ══ */
 .lens-box{display:flex;align-items:center;gap:14px;padding:14px 18px;background:linear-gradient(135deg,rgba(124,92,191,.08),rgba(124,92,191,.02));border:1px solid rgba(124,92,191,.25);border-left:3px solid #7C5CBF;border-radius:var(--r3);margin:18px 0}
@@ -262,7 +229,7 @@ body::after{content:'';position:fixed;inset:0;background:radial-gradient(ellipse
 /* ══ END RESTORED ══ */
 </style>
 <style>@media(max-width:560px){.sec-badge,.read-time{white-space:normal;min-width:0;flex-shrink:1}}</style>
-</head>
+<style>@media(max-width:720px){.tabs-wrap{padding-left:58px!important}.sb-hamburger{top:5px;left:8px}.sec-hdr,.slbl,.bc{flex-wrap:wrap}.sec-badge{max-width:100%;overflow-wrap:anywhere}}</style></head>
 <body>
 <div class="shell">
 <div class="sb-hamburger" onclick="toggleSidebar()"><span></span><span></span><span></span></div>
@@ -293,7 +260,7 @@ body::after{content:'';position:fixed;inset:0;background:radial-gradient(ellipse
       <div><div style="font-family:var(--display);font-size:9px;font-weight:700;color:#DAA520;letter-spacing:1px">DISCERE</div><div style="font-family:var(--mono);font-size:8px;color:var(--t3)">Zadaci s matura 2010.–2025.</div></div>
     </a>
   </div>
-  <div class="sb-footer">03 / 18 · razvoj društava<br>maturiraj.hr · sociologija · v1</div>
+  <div class="sb-footer">03 / 12 · razvoj društava<br>maturiraj.hr · sociologija · v1</div>
 </nav>
 
 <main class="main">
@@ -339,7 +306,7 @@ body::after{content:'';position:fixed;inset:0;background:radial-gradient(ellipse
     <div class="tab" onclick="sw(5)" id="tab-5">🎯 Poveži<span class="tab-badge">✓</span></div>
     <div class="tab" onclick="sw(6)" id="tab-6">🧠 Kviz<span class="tab-badge">✓</span></div>
     <div class="tab" onclick="sw(7)" id="tab-7">✅ Checkpoint<span class="tab-badge">✓</span></div>
-    <div class="tab" onclick="sw(8)" id="tab-8">📚 Pojmovnik<span class="tab-badge">✓</span></div>
+
 
   </div>
   </div>
@@ -377,22 +344,22 @@ body::after{content:'';position:fixed;inset:0;background:radial-gradient(ellipse
       <svg viewBox="0 0 680 160" xmlns="http://www.w3.org/2000/svg" style="max-width:100%;height:auto">
         <g class="svg-hotspot" onclick="showSvgTt(event,'Gemeinschaft','<strong>Predindustrijsko, seosko društvo.</strong> Bliske, osobne veze, tradicija i zajednički moral kao temelj integracije. Malobrojni, svi se poznaju. Obitelj i crkva su ključne institucije. Primjer: malo selo, pleme, vjerska zajednica.')">
           <rect x="20" y="15" width="290" height="130" rx="14" fill="rgba(218,165,32,.06)" stroke="rgba(218,165,32,.22)" stroke-width="1.5"/>
-          <text x="165" y="42" text-anchor="middle" font-family="Outfit" font-size="13" fill="#F0C040" font-weight="700">GEMEINSCHAFT</text>
-          <text x="165" y="60" text-anchor="middle" font-family="Lora" font-size="10" fill="#A89860">(zajednica) — tradicionalno, selo</text>
-          <text x="165" y="80" text-anchor="middle" font-family="Lora" font-size="10" fill="#F0E0B0">Bliske, osobne veze</text>
-          <text x="165" y="97" text-anchor="middle" font-family="Lora" font-size="10" fill="#F0E0B0">Tradicija i moral</text>
-          <text x="165" y="114" text-anchor="middle" font-family="Lora" font-size="10" fill="#F0E0B0">Mala zajednica, obitelj</text>
-          <text x="165" y="135" text-anchor="middle" font-family="JetBrains Mono" font-size="9" fill="#5A4828">↗ klikni za detalje</text>
+          <text x="165" y="42" text-anchor="middle" font-family="Instrument Sans" font-size="13" fill="#F0C040" font-weight="700">GEMEINSCHAFT</text>
+          <text x="165" y="60" text-anchor="middle" font-family="DM Serif Display" font-size="10" fill="#A89860">(zajednica) — tradicionalno, selo</text>
+          <text x="165" y="80" text-anchor="middle" font-family="DM Serif Display" font-size="10" fill="#F0E0B0">Bliske, osobne veze</text>
+          <text x="165" y="97" text-anchor="middle" font-family="DM Serif Display" font-size="10" fill="#F0E0B0">Tradicija i moral</text>
+          <text x="165" y="114" text-anchor="middle" font-family="DM Serif Display" font-size="10" fill="#F0E0B0">Mala zajednica, obitelj</text>
+          <text x="165" y="135" text-anchor="middle" font-family="ui-monospace" font-size="9" fill="#5A4828">↗ klikni za detalje</text>
         </g>
-        <text x="335" y="88" text-anchor="middle" font-family="Outfit" font-size="22" fill="#5A4828">→</text>
+        <text x="335" y="88" text-anchor="middle" font-family="Instrument Sans" font-size="22" fill="#5A4828">→</text>
         <g class="svg-hotspot" onclick="showSvgTt(event,'Gesellschaft','<strong>Moderno, urbano, industrijsko društvo.</strong> Formalni ugovori umjesto tradicije. Racionalni interesi. Anonimnost — ne poznaješ susjede. Birokratske organizacije. Prema Tönniesovim suvremenicima: zastrašujuće otuđenje. Primjer: moderni grad, korporacija, tržišna ekonomija.')">
           <rect x="370" y="15" width="290" height="130" rx="14" fill="rgba(124,92,191,.06)" stroke="rgba(124,92,191,.22)" stroke-width="1.5"/>
-          <text x="515" y="42" text-anchor="middle" font-family="Outfit" font-size="13" fill="#9B59B6" font-weight="700">GESELLSCHAFT</text>
-          <text x="515" y="60" text-anchor="middle" font-family="Lora" font-size="10" fill="#A89860">(društvo) — moderno, grad</text>
-          <text x="515" y="80" text-anchor="middle" font-family="Lora" font-size="10" fill="#F0E0B0">Formalni ugovori, anonimnost</text>
-          <text x="515" y="97" text-anchor="middle" font-family="Lora" font-size="10" fill="#F0E0B0">Racionalni interesi</text>
-          <text x="515" y="114" text-anchor="middle" font-family="Lora" font-size="10" fill="#F0E0B0">Birokratske organizacije</text>
-          <text x="515" y="135" text-anchor="middle" font-family="JetBrains Mono" font-size="9" fill="#5A4828">↗ klikni za detalje</text>
+          <text x="515" y="42" text-anchor="middle" font-family="Instrument Sans" font-size="13" fill="#9B59B6" font-weight="700">GESELLSCHAFT</text>
+          <text x="515" y="60" text-anchor="middle" font-family="DM Serif Display" font-size="10" fill="#A89860">(društvo) — moderno, grad</text>
+          <text x="515" y="80" text-anchor="middle" font-family="DM Serif Display" font-size="10" fill="#F0E0B0">Formalni ugovori, anonimnost</text>
+          <text x="515" y="97" text-anchor="middle" font-family="DM Serif Display" font-size="10" fill="#F0E0B0">Racionalni interesi</text>
+          <text x="515" y="114" text-anchor="middle" font-family="DM Serif Display" font-size="10" fill="#F0E0B0">Birokratske organizacije</text>
+          <text x="515" y="135" text-anchor="middle" font-family="ui-monospace" font-size="9" fill="#5A4828">↗ klikni za detalje</text>
         </g>
       </svg>
     </div>
@@ -432,31 +399,31 @@ body::after{content:'';position:fixed;inset:0;background:radial-gradient(ellipse
       <svg viewBox="0 0 680 170" xmlns="http://www.w3.org/2000/svg" style="max-width:100%;height:auto">
         <!-- Center box: MODERNIZACIJA -->
         <rect x="265" y="60" width="150" height="50" rx="10" fill="rgba(218,165,32,.15)" stroke="rgba(218,165,32,.4)" stroke-width="2"/>
-        <text x="340" y="81" text-anchor="middle" font-family="Outfit" font-size="11" fill="#F0C040" font-weight="700">MODERNIZACIJA</text>
-        <text x="340" y="98" text-anchor="middle" font-family="Lora" font-size="9" fill="#A89860">epohalna promjena</text>
+        <text x="340" y="81" text-anchor="middle" font-family="Instrument Sans" font-size="11" fill="#F0C040" font-weight="700">MODERNIZACIJA</text>
+        <text x="340" y="98" text-anchor="middle" font-family="DM Serif Display" font-size="9" fill="#A89860">epohalna promjena</text>
         <!-- 4 satellite boxes -->
         <rect x="15" y="10" width="148" height="58" rx="8" fill="rgba(218,165,32,.06)" stroke="rgba(218,165,32,.2)" stroke-width="1"/>
-        <text x="89" y="30" text-anchor="middle" font-family="Outfit" font-size="10" fill="#F0C040" font-weight="700">TÖNNIES</text>
-        <text x="89" y="46" text-anchor="middle" font-family="Lora" font-size="9" fill="#A89860">Gemeinschaft</text>
-        <text x="89" y="60" text-anchor="middle" font-family="Lora" font-size="9" fill="#A89860">→ Gesellschaft</text>
+        <text x="89" y="30" text-anchor="middle" font-family="Instrument Sans" font-size="10" fill="#F0C040" font-weight="700">TÖNNIES</text>
+        <text x="89" y="46" text-anchor="middle" font-family="DM Serif Display" font-size="9" fill="#A89860">Gemeinschaft</text>
+        <text x="89" y="60" text-anchor="middle" font-family="DM Serif Display" font-size="9" fill="#A89860">→ Gesellschaft</text>
         <line x1="163" y1="39" x2="265" y2="75" stroke="rgba(218,165,32,.2)" stroke-width="1" stroke-dasharray="4,3"/>
 
         <rect x="517" y="10" width="148" height="58" rx="8" fill="rgba(39,174,96,.06)" stroke="rgba(39,174,96,.2)" stroke-width="1"/>
-        <text x="591" y="30" text-anchor="middle" font-family="Outfit" font-size="10" fill="#27AE60" font-weight="700">DURKHEIM</text>
-        <text x="591" y="46" text-anchor="middle" font-family="Lora" font-size="9" fill="#A89860">Mehanička</text>
-        <text x="591" y="60" text-anchor="middle" font-family="Lora" font-size="9" fill="#A89860">→ Organska solidar.</text>
+        <text x="591" y="30" text-anchor="middle" font-family="Instrument Sans" font-size="10" fill="#27AE60" font-weight="700">DURKHEIM</text>
+        <text x="591" y="46" text-anchor="middle" font-family="DM Serif Display" font-size="9" fill="#A89860">Mehanička</text>
+        <text x="591" y="60" text-anchor="middle" font-family="DM Serif Display" font-size="9" fill="#A89860">→ Organska solidar.</text>
         <line x1="517" y1="39" x2="415" y2="75" stroke="rgba(39,174,96,.2)" stroke-width="1" stroke-dasharray="4,3"/>
 
         <rect x="15" y="105" width="148" height="58" rx="8" fill="rgba(192,57,43,.06)" stroke="rgba(192,57,43,.2)" stroke-width="1"/>
-        <text x="89" y="125" text-anchor="middle" font-family="Outfit" font-size="10" fill="#C0392B" font-weight="700">MARX</text>
-        <text x="89" y="141" text-anchor="middle" font-family="Lora" font-size="9" fill="#A89860">Nastanak</text>
-        <text x="89" y="155" text-anchor="middle" font-family="Lora" font-size="9" fill="#A89860">kapitalizma</text>
+        <text x="89" y="125" text-anchor="middle" font-family="Instrument Sans" font-size="10" fill="#C0392B" font-weight="700">MARX</text>
+        <text x="89" y="141" text-anchor="middle" font-family="DM Serif Display" font-size="9" fill="#A89860">Nastanak</text>
+        <text x="89" y="155" text-anchor="middle" font-family="DM Serif Display" font-size="9" fill="#A89860">kapitalizma</text>
         <line x1="163" y1="134" x2="265" y2="95" stroke="rgba(192,57,43,.2)" stroke-width="1" stroke-dasharray="4,3"/>
 
         <rect x="517" y="105" width="148" height="58" rx="8" fill="rgba(41,128,185,.06)" stroke="rgba(41,128,185,.2)" stroke-width="1"/>
-        <text x="591" y="125" text-anchor="middle" font-family="Outfit" font-size="10" fill="#2980B9" font-weight="700">WEBER</text>
-        <text x="591" y="141" text-anchor="middle" font-family="Lora" font-size="9" fill="#A89860">Racionalizacija</text>
-        <text x="591" y="155" text-anchor="middle" font-family="Lora" font-size="9" fill="#A89860">+ birokratizacija</text>
+        <text x="591" y="125" text-anchor="middle" font-family="Instrument Sans" font-size="10" fill="#2980B9" font-weight="700">WEBER</text>
+        <text x="591" y="141" text-anchor="middle" font-family="DM Serif Display" font-size="9" fill="#A89860">Racionalizacija</text>
+        <text x="591" y="155" text-anchor="middle" font-family="DM Serif Display" font-size="9" fill="#A89860">+ birokratizacija</text>
         <line x1="517" y1="134" x2="415" y2="95" stroke="rgba(41,128,185,.2)" stroke-width="1" stroke-dasharray="4,3"/>
       </svg>
     </div>
@@ -486,20 +453,20 @@ body::after{content:'';position:fixed;inset:0;background:radial-gradient(ellipse
       <div class="av-title">⚙️ Fordizam vs Postfordizam</div>
       <svg viewBox="0 0 680 180" xmlns="http://www.w3.org/2000/svg" style="max-width:100%;height:auto">
         <rect x="20" y="15" width="295" height="150" rx="12" fill="rgba(192,57,43,.06)" stroke="rgba(192,57,43,.2)" stroke-width="1.5"/>
-        <text x="167" y="40" text-anchor="middle" font-family="Outfit" font-size="13" fill="#E74C3C" font-weight="700">🏭 FORDIZAM</text>
-        <text x="167" y="62" text-anchor="middle" font-family="Lora" font-size="10" fill="#F0E0B0">Tekuća vrpca</text>
-        <text x="167" y="80" text-anchor="middle" font-family="Lora" font-size="10" fill="#F0E0B0">Masovna standardizirana prod.</text>
-        <text x="167" y="98" text-anchor="middle" font-family="Lora" font-size="10" fill="#F0E0B0">Jedan radnik — jedan zadatak</text>
-        <text x="167" y="116" text-anchor="middle" font-family="Lora" font-size="10" fill="#F0E0B0">Rigidno, predvidljivo</text>
-        <text x="167" y="136" text-anchor="middle" font-family="JetBrains Mono" font-size="9" fill="#5A4828">Henry Ford / masovno tržište</text>
-        <text x="335" y="88" text-anchor="middle" font-family="Outfit" font-size="18" fill="#5A4828">↔</text>
+        <text x="167" y="40" text-anchor="middle" font-family="Instrument Sans" font-size="13" fill="#E74C3C" font-weight="700">🏭 FORDIZAM</text>
+        <text x="167" y="62" text-anchor="middle" font-family="DM Serif Display" font-size="10" fill="#F0E0B0">Tekuća vrpca</text>
+        <text x="167" y="80" text-anchor="middle" font-family="DM Serif Display" font-size="10" fill="#F0E0B0">Masovna standardizirana prod.</text>
+        <text x="167" y="98" text-anchor="middle" font-family="DM Serif Display" font-size="10" fill="#F0E0B0">Jedan radnik — jedan zadatak</text>
+        <text x="167" y="116" text-anchor="middle" font-family="DM Serif Display" font-size="10" fill="#F0E0B0">Rigidno, predvidljivo</text>
+        <text x="167" y="136" text-anchor="middle" font-family="ui-monospace" font-size="9" fill="#5A4828">Henry Ford / masovno tržište</text>
+        <text x="335" y="88" text-anchor="middle" font-family="Instrument Sans" font-size="18" fill="#5A4828">↔</text>
         <rect x="365" y="15" width="295" height="150" rx="12" fill="rgba(39,174,96,.06)" stroke="rgba(39,174,96,.2)" stroke-width="1.5"/>
-        <text x="512" y="40" text-anchor="middle" font-family="Outfit" font-size="13" fill="#27AE60" font-weight="700">🔧 POSTFORDIZAM</text>
-        <text x="512" y="62" text-anchor="middle" font-family="Lora" font-size="10" fill="#F0E0B0">Fleksibilna produkcija</text>
-        <text x="512" y="80" text-anchor="middle" font-family="Lora" font-size="10" fill="#F0E0B0">Kvaliteta, raznolikost, inovacija</text>
-        <text x="512" y="98" text-anchor="middle" font-family="Lora" font-size="10" fill="#F0E0B0">Višestruke vještine radnika</text>
-        <text x="512" y="116" text-anchor="middle" font-family="Lora" font-size="10" fill="#F0E0B0">Prilagodljivo, kreativno</text>
-        <text x="512" y="136" text-anchor="middle" font-family="JetBrains Mono" font-size="9" fill="#5A4828">Globalna, informacijska era</text>
+        <text x="512" y="40" text-anchor="middle" font-family="Instrument Sans" font-size="13" fill="#27AE60" font-weight="700">🔧 POSTFORDIZAM</text>
+        <text x="512" y="62" text-anchor="middle" font-family="DM Serif Display" font-size="10" fill="#F0E0B0">Fleksibilna produkcija</text>
+        <text x="512" y="80" text-anchor="middle" font-family="DM Serif Display" font-size="10" fill="#F0E0B0">Kvaliteta, raznolikost, inovacija</text>
+        <text x="512" y="98" text-anchor="middle" font-family="DM Serif Display" font-size="10" fill="#F0E0B0">Višestruke vještine radnika</text>
+        <text x="512" y="116" text-anchor="middle" font-family="DM Serif Display" font-size="10" fill="#F0E0B0">Prilagodljivo, kreativno</text>
+        <text x="512" y="136" text-anchor="middle" font-family="ui-monospace" font-size="9" fill="#5A4828">Globalna, informacijska era</text>
       </svg>
     </div>
     <div class="box-warn"><div class="bw-ico">⚠️</div><div class="bw-body"><div class="bw-title">Najčešća zabuna — fordizam vs tejlorizam</div><div class="bw-txt"><strong>Tejlorizam</strong> = Taylor, minimalni zadaci + mjerenje + isključivo plaća kao motivator. <strong>Fordizam</strong> = Ford, tekuća vrpca + masovna standardizirana produkcija. Tejlorizam je PRINCIP, fordizam je IMPLEMENTACIJA.</div></div></div>
@@ -517,20 +484,20 @@ body::after{content:'';position:fixed;inset:0;background:radial-gradient(ellipse
       <svg viewBox="0 0 680 130" xmlns="http://www.w3.org/2000/svg" style="max-width:100%;height:auto">
         <g class="svg-hotspot" onclick="showSvgTt(event,&#x27;Vojno društvo (Spencer)&#x27;,&#x27;Karakteristike: PRISILNA suradnja, hijerarhija, centralizacija moći, status nasljedjuje se. Pojedinci podredjeni kolektivu. Karakteristicšno za predindustrijska društva. Spencer ga koristi kao IDEALNI TIP za usporedbu.&#x27;)">
           <rect x="20" y="15" width="305" height="100" rx="14" fill="rgba(192,57,43,.07)" stroke="rgba(192,57,43,.22)" stroke-width="1.5"/>
-          <text x="172" y="40" text-anchor="middle" font-family="Outfit" font-size="11" fill="#C0392B" font-weight="700">VOJNO DRUSTVO</text>
-          <text x="172" y="58" text-anchor="middle" font-family="Lora" font-size="9.5" fill="#F0E0B0">Prisilna suradnja</text>
-          <text x="172" y="74" text-anchor="middle" font-family="Lora" font-size="9.5" fill="#F0E0B0">Hijerarhija, centralizacija</text>
-          <text x="172" y="90" text-anchor="middle" font-family="Lora" font-size="9.5" fill="#F0E0B0">Pojedinac podredjen</text>
-          <text x="172" y="108" text-anchor="middle" font-family="JetBrains Mono" font-size="8" fill="#5A4828">klikni &#8599;</text>
+          <text x="172" y="40" text-anchor="middle" font-family="Instrument Sans" font-size="11" fill="#C0392B" font-weight="700">VOJNO DRUSTVO</text>
+          <text x="172" y="58" text-anchor="middle" font-family="DM Serif Display" font-size="9.5" fill="#F0E0B0">Prisilna suradnja</text>
+          <text x="172" y="74" text-anchor="middle" font-family="DM Serif Display" font-size="9.5" fill="#F0E0B0">Hijerarhija, centralizacija</text>
+          <text x="172" y="90" text-anchor="middle" font-family="DM Serif Display" font-size="9.5" fill="#F0E0B0">Pojedinac podredjen</text>
+          <text x="172" y="108" text-anchor="middle" font-family="ui-monospace" font-size="8" fill="#5A4828">klikni &#8599;</text>
         </g>
-        <text x="340" y="68" text-anchor="middle" font-family="Outfit" font-size="22" fill="#5A4828">VS</text>
+        <text x="340" y="68" text-anchor="middle" font-family="Instrument Sans" font-size="22" fill="#5A4828">VS</text>
         <g class="svg-hotspot" onclick="showSvgTt(event,&#x27;Industrijsko društvo (Spencer)&#x27;,&#x27;Karakteristike: DOBROVOLJNA suradnja, decentralizacija, ugovorni odnosi, status se postize, sloboda pojedinca. Razvija se kroz industrijalizaciju. Spencer smatra to PROGRESOM — sirenje slobode i racionalnosti.&#x27;)">
           <rect x="355" y="15" width="305" height="100" rx="14" fill="rgba(39,174,96,.07)" stroke="rgba(39,174,96,.22)" stroke-width="1.5"/>
-          <text x="507" y="40" text-anchor="middle" font-family="Outfit" font-size="11" fill="#27AE60" font-weight="700">INDUSTRIJSKO DRUSTVO</text>
-          <text x="507" y="58" text-anchor="middle" font-family="Lora" font-size="9.5" fill="#F0E0B0">Dobrovoljna suradnja</text>
-          <text x="507" y="74" text-anchor="middle" font-family="Lora" font-size="9.5" fill="#F0E0B0">Decentralizacija, ugovori</text>
-          <text x="507" y="90" text-anchor="middle" font-family="Lora" font-size="9.5" fill="#F0E0B0">Sloboda pojedinca</text>
-          <text x="507" y="108" text-anchor="middle" font-family="JetBrains Mono" font-size="8" fill="#5A4828">klikni &#8599;</text>
+          <text x="507" y="40" text-anchor="middle" font-family="Instrument Sans" font-size="11" fill="#27AE60" font-weight="700">INDUSTRIJSKO DRUSTVO</text>
+          <text x="507" y="58" text-anchor="middle" font-family="DM Serif Display" font-size="9.5" fill="#F0E0B0">Dobrovoljna suradnja</text>
+          <text x="507" y="74" text-anchor="middle" font-family="DM Serif Display" font-size="9.5" fill="#F0E0B0">Decentralizacija, ugovori</text>
+          <text x="507" y="90" text-anchor="middle" font-family="DM Serif Display" font-size="9.5" fill="#F0E0B0">Sloboda pojedinca</text>
+          <text x="507" y="108" text-anchor="middle" font-family="ui-monospace" font-size="8" fill="#5A4828">klikni &#8599;</text>
         </g>
       </svg>
     </div>
@@ -564,39 +531,37 @@ body::after{content:'';position:fixed;inset:0;background:radial-gradient(ellipse
       <svg viewBox="0 0 680 155" xmlns="http://www.w3.org/2000/svg" style="max-width:100%;height:auto">
         <g class="svg-hotspot" onclick="showSvgTt(event,&#39;Faza 1 — Visoki natalitet i mortalitet&#39;,&#39;&lt;strong&gt;Predindustrijska društva.&lt;/strong&gt; Visoka dječja smrtnost. Kratki životni vijek. Djeca = radna snaga. Populacija relativno stabilna ali oscilira. Karakteristično za nerazvijene zemlje.&#39;)">
           <rect x="15" y="15" width="195" height="115" rx="10" fill="rgba(192,57,43,.07)" stroke="rgba(192,57,43,.2)" stroke-width="1.5"/>
-          <text x="112" y="38" text-anchor="middle" font-family="Outfit" font-size="10" fill="#C0392B" font-weight="700">1. FAZA</text>
-          <text x="112" y="56" text-anchor="middle" font-family="Lora" font-size="10" fill="#F0E0B0">Visoki natalitet</text>
-          <text x="112" y="73" text-anchor="middle" font-family="Lora" font-size="10" fill="#F0E0B0">Visoki mortalitet</text>
-          <text x="112" y="91" text-anchor="middle" font-family="Lora" font-size="9" fill="#A89860">Stabilna populacija</text>
-          <text x="112" y="120" text-anchor="middle" font-family="JetBrains Mono" font-size="8" fill="#5A4828">↗ klikni</text>
+          <text x="112" y="38" text-anchor="middle" font-family="Instrument Sans" font-size="10" fill="#C0392B" font-weight="700">1. FAZA</text>
+          <text x="112" y="56" text-anchor="middle" font-family="DM Serif Display" font-size="10" fill="#F0E0B0">Visoki natalitet</text>
+          <text x="112" y="73" text-anchor="middle" font-family="DM Serif Display" font-size="10" fill="#F0E0B0">Visoki mortalitet</text>
+          <text x="112" y="91" text-anchor="middle" font-family="DM Serif Display" font-size="9" fill="#A89860">Stabilna populacija</text>
+          <text x="112" y="120" text-anchor="middle" font-family="ui-monospace" font-size="8" fill="#5A4828">↗ klikni</text>
         </g>
-        <text x="223" y="76" text-anchor="middle" font-family="Outfit" font-size="16" fill="#5A4828">→</text>
-        <g class="svg-hotspot" onclick="showSvgTt(event,&#39;Faza 2 — Populacijska eksplozija&#39;,&#39;&lt;strong&gt;Visoki natalitet + nagli pad mortaliteta = eksplozija!&lt;/strong&gt; Razvoj medicine, higijena, bolji uvjeti. Djeca još uvijek potrebna. EU/SAD rano 19. st., neke afričke države danas.&#39;)">
+        <text x="223" y="76" text-anchor="middle" font-family="Instrument Sans" font-size="16" fill="#5A4828">→</text>
+        <g class="svg-hotspot" onclick="showSvgTt(event,&#39;Tranzicijska etapa&#39;,&#39;Najprije se snizuje smrtnost. Dok je rodnost još visoka, prirodni prirast raste. Kad se i ona smanji, prirast se usporava.&#39;)">
           <rect x="242" y="15" width="195" height="115" rx="10" fill="rgba(232,184,48,.07)" stroke="rgba(232,184,48,.2)" stroke-width="1.5"/>
-          <text x="339" y="38" text-anchor="middle" font-family="Outfit" font-size="10" fill="#E8B830" font-weight="700">2. FAZA</text>
-          <text x="339" y="56" text-anchor="middle" font-family="Lora" font-size="10" fill="#F0E0B0">Visoki natalitet</text>
-          <text x="339" y="73" text-anchor="middle" font-family="Lora" font-size="10" fill="#F0E0B0">Nagli pad mortaliteta</text>
-          <text x="339" y="91" text-anchor="middle" font-family="Lora" font-size="9" fill="#A89860">Populacijska eksplozija!</text>
-          <text x="339" y="120" text-anchor="middle" font-family="JetBrains Mono" font-size="8" fill="#5A4828">↗ klikni</text>
+          <text x="339" y="38" text-anchor="middle" font-family="Instrument Sans" font-size="10" fill="#E8B830" font-weight="700">2. FAZA</text>
+          <text x="339" y="56" text-anchor="middle" font-family="DM Serif Display" font-size="10" fill="#F0E0B0">Prvo pada mortalitet</text>
+          <text x="339" y="73" text-anchor="middle" font-family="DM Serif Display" font-size="10" fill="#F0E0B0">Zatim pada natalitet</text>
+          <text x="339" y="91" text-anchor="middle" font-family="DM Serif Display" font-size="9" fill="#A89860">Prirast raste pa se smanjuje</text>
+          <text x="339" y="120" text-anchor="middle" font-family="ui-monospace" font-size="8" fill="#5A4828">↗ klikni</text>
         </g>
-        <text x="450" y="76" text-anchor="middle" font-family="Outfit" font-size="16" fill="#5A4828">→</text>
-        <g class="svg-hotspot" onclick="showSvgTt(event,&#39;Faza 3 — Niski natalitet i mortalitet&#39;,&#39;&lt;strong&gt;Niski natalitet + niski mortalitet.&lt;/strong&gt; Populacija se ustaljuje i stari. Padne li natalitet ispod razine zamjene, počinje faza 4.&#39;)">
+        <text x="450" y="76" text-anchor="middle" font-family="Instrument Sans" font-size="16" fill="#5A4828">→</text>
+        <g class="svg-hotspot" onclick="showSvgTt(event,&#39;Faza 3 — Razvijene države danas&#39;,&#39;&lt;strong&gt;Niski natalitet + niski mortalitet.&lt;/strong&gt; Populacija stagnira ili stari. Udio starih raste, manje radno sposobnih — socijalni problem. HR, DE, JP, IT. Potrebna imigracija.&#39;)">
           <rect x="469" y="15" width="195" height="115" rx="10" fill="rgba(39,174,96,.07)" stroke="rgba(39,174,96,.2)" stroke-width="1.5"/>
-          <text x="566" y="38" text-anchor="middle" font-family="Outfit" font-size="10" fill="#27AE60" font-weight="700">3. FAZA</text>
-          <text x="566" y="56" text-anchor="middle" font-family="Lora" font-size="10" fill="#F0E0B0">Niski natalitet</text>
-          <text x="566" y="73" text-anchor="middle" font-family="Lora" font-size="10" fill="#F0E0B0">Niski mortalitet</text>
-          <text x="566" y="91" text-anchor="middle" font-family="Lora" font-size="9" fill="#A89860">Populacija stari</text>
-          <text x="566" y="120" text-anchor="middle" font-family="JetBrains Mono" font-size="8" fill="#5A4828">↗ klikni</text>
+          <text x="566" y="38" text-anchor="middle" font-family="Instrument Sans" font-size="10" fill="#27AE60" font-weight="700">3. FAZA</text>
+          <text x="566" y="56" text-anchor="middle" font-family="DM Serif Display" font-size="10" fill="#F0E0B0">Niski natalitet</text>
+          <text x="566" y="73" text-anchor="middle" font-family="DM Serif Display" font-size="10" fill="#F0E0B0">Niski mortalitet</text>
+          <text x="566" y="91" text-anchor="middle" font-family="DM Serif Display" font-size="9" fill="#A89860">Populacija stari</text>
+          <text x="566" y="120" text-anchor="middle" font-family="ui-monospace" font-size="8" fill="#5A4828">↗ klikni</text>
         </g>
       </svg>
     </div>
 
     <div class="box-key">
-      <div class="box-key-lbl">📊 Moderni 4-fazni model i Hrvatska</div>
+      <div class="box-key-lbl">Tri etape razvoja stanovništva</div>
       <div class="box-key-body">
-        <p><strong>Klasični model (3 faze)</strong> završava "niskim i natalitetom i mortalitetom" — populacija stabilna. <strong>Prošireni model (4 faze)</strong> dodaje:</p>
-        <p><strong>Faza 4 — Demografska implozija:</strong> natalitet pada <em>ispod</em> razine zamjene (2.1 djece po ženi), populacija se smanjuje i stari. Posljedica: manje radno sposobnih + više starijih → pritisak na mirovinski i zdravstveni sustav.</p>
-        <p><strong>🇭🇷 Hrvatska = faza 4.</strong> Fertilitet ~1.5 (ispod razine zamjene), masovno iseljavanje od 2013. (ulazak u EU). Od 2011.-2021. Hrvatska izgubila ~400.000 stanovnika. Kombinacija niskog nataliteta + iseljavanja = <strong>dvostruka implozija</strong>.</p>
+        <p>Tri etape razvoja stanovništva su predtranzicijska (visoka rodnost i smrtnost), tranzicijska (prvo pada smrtnost, zatim rodnost) i posttranzicijska (niska rodnost i smrtnost).</p><p>Hrvatska je u posttranzicijsku etapu ušla 1980-ih. Kad broj umrlih premaši broj živorođenih, bilježimo prirodni pad. Ukupna promjena stanovništva ovisi i o migracijama.</p><p>Izvor · <a href="https://www.enciklopedija.hr/clanak/demografska-tranzicija" target="_blank" rel="noopener noreferrer" style="color:var(--honey)">Hrvatska enciklopedija · Demografska tranzicija</a></p>
       </div>
     </div>
 
@@ -627,20 +592,20 @@ body::after{content:'';position:fixed;inset:0;background:radial-gradient(ellipse
       <svg viewBox="0 0 680 130" xmlns="http://www.w3.org/2000/svg" style="max-width:100%;height:auto">
         <g class="svg-hotspot" onclick="showSvgTt(event,&#x27;Bell — Postindustrijsko društvo&#x27;,&#x27;Daniel Bell (1973): nakon industrijskog dolazi POSTINDUSTRIJSKO drustvo. Karakteristike: dominacija USLUŽNE EKONOMIJE (uslge umjesto proizvodnje), TEORIJSKO ZNANJE kao glavni izvor inovacija, novi sloj profesionalaca i strucnjaka. Tipicno za SAD/Japan/EU od 1970-ih.&#x27;)">
           <rect x="20" y="15" width="305" height="100" rx="14" fill="rgba(124,92,191,.07)" stroke="rgba(124,92,191,.22)" stroke-width="1.5"/>
-          <text x="172" y="40" text-anchor="middle" font-family="Outfit" font-size="11" fill="#9B59B6" font-weight="700">BELL — POSTINDUSTRIJSKO</text>
-          <text x="172" y="58" text-anchor="middle" font-family="Lora" font-size="9.5" fill="#F0E0B0">Uslužna ekonomija</text>
-          <text x="172" y="74" text-anchor="middle" font-family="Lora" font-size="9.5" fill="#F0E0B0">Teorijsko znanje = resurs</text>
-          <text x="172" y="90" text-anchor="middle" font-family="Lora" font-size="9.5" fill="#F0E0B0">Strucnjaci dominiraju</text>
-          <text x="172" y="108" text-anchor="middle" font-family="JetBrains Mono" font-size="8" fill="#5A4828">klikni &#8599;</text>
+          <text x="172" y="40" text-anchor="middle" font-family="Instrument Sans" font-size="11" fill="#9B59B6" font-weight="700">BELL — POSTINDUSTRIJSKO</text>
+          <text x="172" y="58" text-anchor="middle" font-family="DM Serif Display" font-size="9.5" fill="#F0E0B0">Uslužna ekonomija</text>
+          <text x="172" y="74" text-anchor="middle" font-family="DM Serif Display" font-size="9.5" fill="#F0E0B0">Teorijsko znanje = resurs</text>
+          <text x="172" y="90" text-anchor="middle" font-family="DM Serif Display" font-size="9.5" fill="#F0E0B0">Strucnjaci dominiraju</text>
+          <text x="172" y="108" text-anchor="middle" font-family="ui-monospace" font-size="8" fill="#5A4828">klikni &#8599;</text>
         </g>
-        <text x="340" y="68" text-anchor="middle" font-family="Outfit" font-size="22" fill="#5A4828">VS</text>
+        <text x="340" y="68" text-anchor="middle" font-family="Instrument Sans" font-size="22" fill="#5A4828">VS</text>
         <g class="svg-hotspot" onclick="showSvgTt(event,&#x27;Castells — Informacijsko društvo&#x27;,&#x27;Manuel Castells (1996, &quot;The Network Society&quot;): predlaže da to nazovemo INFORMACIJSKIM drustvom. INFORMACIJA postaje glavni resurs (vrijednost ne dolazi iz materije, vec iz informacije). MREZE (network) postaju dominantna struktura organizacije — i ekonomske i drustvene. Internet ubrzava taj prelaz.&#x27;)">
           <rect x="355" y="15" width="305" height="100" rx="14" fill="rgba(41,128,185,.07)" stroke="rgba(41,128,185,.22)" stroke-width="1.5"/>
-          <text x="507" y="40" text-anchor="middle" font-family="Outfit" font-size="11" fill="#2980B9" font-weight="700">CASTELLS — INFORMACIJSKO</text>
-          <text x="507" y="58" text-anchor="middle" font-family="Lora" font-size="9.5" fill="#F0E0B0">Informacija = resurs</text>
-          <text x="507" y="74" text-anchor="middle" font-family="Lora" font-size="9.5" fill="#F0E0B0">Mreže dominantna struktura</text>
-          <text x="507" y="90" text-anchor="middle" font-family="Lora" font-size="9.5" fill="#F0E0B0">The Network Society</text>
-          <text x="507" y="108" text-anchor="middle" font-family="JetBrains Mono" font-size="8" fill="#5A4828">klikni &#8599;</text>
+          <text x="507" y="40" text-anchor="middle" font-family="Instrument Sans" font-size="11" fill="#2980B9" font-weight="700">CASTELLS — INFORMACIJSKO</text>
+          <text x="507" y="58" text-anchor="middle" font-family="DM Serif Display" font-size="9.5" fill="#F0E0B0">Informacija = resurs</text>
+          <text x="507" y="74" text-anchor="middle" font-family="DM Serif Display" font-size="9.5" fill="#F0E0B0">Mreže dominantna struktura</text>
+          <text x="507" y="90" text-anchor="middle" font-family="DM Serif Display" font-size="9.5" fill="#F0E0B0">The Network Society</text>
+          <text x="507" y="108" text-anchor="middle" font-family="ui-monospace" font-size="8" fill="#5A4828">klikni &#8599;</text>
         </g>
       </svg>
     </div>
@@ -712,12 +677,12 @@ body::after{content:'';position:fixed;inset:0;background:radial-gradient(ellipse
         <li class="b20-item"><span class="b20-dot"></span><strong>Postindustrijsko</strong> = Daniel Bell (usluge + znanje) · <strong>Informacijsko</strong> = Castells (mreže)</li>
         <li class="b20-item"><span class="b20-dot"></span><strong>Fordizam</strong> = tekuća vrpca, masovna prod. · <strong>Tejlorizam</strong> = Taylor, mjerenje i individualizam</li>
         <li class="b20-item"><span class="b20-dot"></span><strong>Globalizacija</strong> = kompresija svijeta, TNK = djeluju u 2+ zemalja</li>
-        <li class="b20-item"><span class="b20-dot"></span><strong>Demografska tranzicija</strong>: faza 1 (visoki oba) → 2 (visoki natalitet + pad mort.) → 3 (niski oba) → 4 (pad stanovništva)</li>
+        <li class="b20-item"><span class="b20-dot"></span><strong>Demografska tranzicija</strong> · Tri etape razvoja stanovništva su predtranzicijska (visoka rodnost i smrtnost), tranzicijska (prvo pada smrtnost, zatim rodnost) i posttranzicijska (niska rodnost i smrtnost).</li>
         <li class="b20-item"><span class="b20-dot"></span><strong>Gentrifikacija</strong> = bogati se vraćaju u centar, obnavljaju zapuštene dijelove</li>
         <li class="b20-item"><span class="b20-dot"></span><strong>Suburbanizacija</strong> = odlazak u predgradja · <strong>Megalopolis</strong> = neprekinuti niz naselja</li>
         <li class="b20-item"><span class="b20-dot"></span><strong>Simmel</strong> = blasiranost u gradu · <strong>Wirth</strong> = anomija u gradu · <strong>Gans</strong> = 5 tipova</li>
               <li class="b20-item"><span class="b20-dot"></span><strong>Spencer</strong>: vojno drustvo (prisila, hijerarhija) vs industrijsko (dobrovoljna suradnja, decentralizacija)</li>
-        <li class="b20-item"><span class="b20-dot"></span><strong>Demografska tranzicija</strong>: 4 faze — Hrvatska je u fazi 4 (implozija: pad populacije, starenje)</li>
+        <li class="b20-item"><span class="b20-dot"></span><strong>Prirodni pad</strong> znači da je umrlih više nego živorođenih.</li>
       </ul>
     </div>
 
@@ -752,54 +717,16 @@ body::after{content:'';position:fixed;inset:0;background:radial-gradient(ellipse
   
   <!-- TAB 1 · PERSPEKTIVE -->
   <div class="layer" id="l1">
-        <div class="slbl">01 · Tri perspektive — dolazi gotovo SVAKI put na maturi</div>
-    <div class="prose">Ovo je <strong>najvažnija tablica u cijeloj sociologiji</strong>. Tri perspektive se provlače kroz SVAKU temu — obrazovanje, obitelj, religiju, stratifikaciju. Moraš ih znati napamet.</div>
-
-    <!-- FULL 4-COLUMN TABLE -->
-    <div style="overflow-x:auto;margin:14px 0" class="scroll-hint">
-    <div class="cmp" style="grid-template-columns:minmax(100px,22%) 1fr 1fr 1fr;min-width:640px">
-      <div class="cmp-cell cmp-hd">Aspekt</div><div class="cmp-cell cmp-hd">⚙️ Funkcionalizam</div><div class="cmp-cell cmp-hd">⚡ Konfliktna</div><div class="cmp-cell cmp-hd">🎭 Interakcionizam</div>
-      <div class="cmp-cell"><strong>Ključno pitanje</strong></div><div class="cmp-cell">Kako društvo <em>funkcionira</em> kao cjelina?</div><div class="cmp-cell">Tko ima <em>moć</em> i tko je potlačen?</div><div class="cmp-cell">Kako ljudi <em>stvaraju značenja</em> u interakciji?</div>
-      <div class="cmp-cell"><strong>Razina</strong></div><div class="cmp-cell"><em>Makro</em></div><div class="cmp-cell"><em>Makro</em></div><div class="cmp-cell"><em>Mikro</em></div>
-      <div class="cmp-cell"><strong>Metafora</strong></div><div class="cmp-cell">Društvo = <em>organizam</em></div><div class="cmp-cell">Društvo = <em>arena borbe</em></div><div class="cmp-cell">Društvo = <em>pozornica</em></div>
-      <div class="cmp-cell"><strong>Autori</strong></div><div class="cmp-cell"><em>Spencer, Durkheim, Parsons, Merton, Gans</em></div><div class="cmp-cell"><em>Marx, Coser</em></div><div class="cmp-cell"><em>Weber, Goffman, Mead, Cooley, Garfinkel</em></div>
-      <div class="cmp-cell"><strong>O školi</strong></div><div class="cmp-cell">Selekcija najsposobnijih, prenosi vrijednosti</div><div class="cmp-cell">Ideološki aparat države, reproducira nejednakost</div><div class="cmp-cell">Tipiziranje i etiketiranje učenika, samoispunjujuće proročanstvo</div>
-      <div class="cmp-cell"><strong>O religiji</strong></div><div class="cmp-cell">Integracija društva, socijalna kontrola</div><div class="cmp-cell">„Opijum za mase" — opravdava nejednakost</div><div class="cmp-cell">Kako vjernici pridaju značenje ritualima</div>
-      <div class="cmp-cell"><strong>O obitelji</strong></div><div class="cmp-cell">Socijalizacija, emocionalna potpora, stabilizacija ličnosti</div><div class="cmp-cell">Mjesto dominacije muškaraca, klasna borba u malom</div><div class="cmp-cell">Svakodnevna pregovaranja uloga unutar obitelji</div>
-      <div class="cmp-cell"><strong>Promjena</strong></div><div class="cmp-cell">Spora, evolucijska, za stabilnost</div><div class="cmp-cell">Sukob je motor promjene</div><div class="cmp-cell">Promjene nastaju iz interakcija</div>
-      <div class="cmp-cell"><strong>Slabost</strong></div><div class="cmp-cell">Ignorira nejednakost i sukobe</div><div class="cmp-cell">Pretjerano naglašava sukobe</div><div class="cmp-cell">Ignorira šire strukturalne sile</div>
-    </div>
-    </div>
-
-    <div class="box-tip"><div class="bt-ico">💡</div><div class="bt-body"><div class="bt-title">Maturski trick — prepoznaj po ključnim riječima</div><div class="bt-txt"><strong>Funkcionalizam:</strong> „sustav", „funkcija", „stabilnost", „konsenzus", „integracija" → odgovor je funkcionalizam.<br><strong>Konfliktna:</strong> „moć", „nejednakost", „sukob", „eksploatacija", „klasa" → konfliktna perspektiva.<br><strong>Interakcionizam:</strong> „značenje", „interakcija", „svakodnevica", „interpretacija", „simboli" → interakcionistička.</div></div></div>
-
-    
-
-    <div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">02 · Kako 3 perspektive gledaju razvoj društava</div><div class="sec-line"></div></div>
+<div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">01 · Kako 3 perspektive gledaju razvoj društava</div><div class="sec-line"></div></div>
     <div class="prose">Sve 3 perspektive slažu se da se društva razvijaju, ali se <strong>radikalno razilaze</strong> u objašnjenju <em>zašto</em> i <em>kamo</em>.</div>
 
-    <div style="overflow-x:auto;margin:14px 0" class="scroll-hint">
-    <div class="cmp" style="grid-template-columns:minmax(100px,22%) 1fr 1fr 1fr;min-width:640px">
-      <div class="cmp-cell cmp-hd">Aspekt</div>
-      <div class="cmp-cell cmp-hd">⚙️ Funkcionalizam</div>
-      <div class="cmp-cell cmp-hd">⚡ Konfliktna</div>
-      <div class="cmp-cell cmp-hd">🎭 Interakcionizam</div>
-
-      <div class="cmp-cell"><strong>Kako gledaju</strong></div>
-      <div class="cmp-cell">Evolucija · strukturalna diferencijacija · prilagodba · sve više specijalizacije</div>
-      <div class="cmp-cell">Razvoj = klasna borba · kapitalizam → socijalizam · dijalektika</div>
-      <div class="cmp-cell">Značenja se mijenjaju · ljudi reinterpretiraju tradiciju · identiteti se restruktuiraju</div>
-
-      <div class="cmp-cell"><strong>Ključni autori</strong></div>
-      <div class="cmp-cell"><em>Parsons, Spencer, Durkheim (organska solidarnost)</em></div>
-      <div class="cmp-cell"><em>Marx (dijalektički materijalizam), Engels</em></div>
-      <div class="cmp-cell"><em>Weber (racionalizacija), Berger i Luckmann</em></div>
-    </div>
-    </div>
+    <div class="box-key"><div class="box-key-lbl">⚙️ Funkcionalizam</div><div class="box-key-body"><p><strong>Kako gledaju</strong> · Evolucija · strukturalna diferencijacija · prilagodba · sve više specijalizacije</p><p><strong>Ključni autori</strong> · <em>Parsons, Spencer, Durkheim (organska solidarnost)</em></p></div></div>
+<div class="box-key"><div class="box-key-lbl">⚡ Konfliktna</div><div class="box-key-body"><p><strong>Kako gledaju</strong> · Razvoj = klasna borba · kapitalizam → socijalizam · dijalektika</p><p><strong>Ključni autori</strong> · <em>Marx (dijalektički materijalizam), Engels</em></p></div></div>
+<div class="box-key"><div class="box-key-lbl">🎭 Interakcionizam</div><div class="box-key-body"><p><strong>Kako gledaju</strong> · Značenja se mijenjaju · ljudi reinterpretiraju tradiciju · identiteti se restruktuiraju</p><p><strong>Ključni autori</strong> · <em>Weber (racionalizacija), Berger i Luckmann</em></p></div></div>
 
     <div class="box-tip"><div class="bt-ico">💡</div><div class="bt-body"><div class="bt-title">Maturski trick za prepoznavanje</div><div class="bt-txt"><strong>Funk:</strong> „evolucija", „diferencijacija", „prilagodba" → funkcionalizam.<br><strong>Konflikt:</strong> „dijalektika", „klasna borba", „revolucija" → Marxovski.<br><strong>Inter:</strong> „značenja se mijenjaju", „reinterpretacija" → interakcionizam.</div></div></div>
 
-    <div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">03 · Maturski primjer</div><div class="sec-line"></div></div>
+    <div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">02 · Maturski primjer</div><div class="sec-line"></div></div>
     <div class="mat-ex">
       <div class="mat-ex-hd"><div class="mat-ex-title">📝 Primjer — prepoznaj perspektivu</div><div class="mat-ex-type">S03 perspektiva · 1 bod</div></div>
       <div class="mat-ex-body">
@@ -916,7 +843,7 @@ body::after{content:'';position:fixed;inset:0;background:radial-gradient(ellipse
         <div class="cp-item" onclick="cpToggle(this)"><div class="cp-check">✓</div><div class="cp-label">Razumijem što je postindustrijsko društvo (Bell)</div></div>
         <div class="cp-item" onclick="cpToggle(this)"><div class="cp-check">✓</div><div class="cp-label">Znam razliku fordizma i tejlorizma</div></div>
         <div class="cp-item" onclick="cpToggle(this)"><div class="cp-check">✓</div><div class="cp-label">Razumijem globalizaciju i što su transnacionalne kompanije</div></div>
-        <div class="cp-item" onclick="cpToggle(this)"><div class="cp-check">✓</div><div class="cp-label">Znam 4 faze demografske tranzicije</div></div>
+        <div class="cp-item" onclick="cpToggle(this)"><div class="cp-check">✓</div><div class="cp-label">Mogu objasniti tri etape razvoja stanovništva i položaj Hrvatske</div></div>
         <div class="cp-item" onclick="cpToggle(this)"><div class="cp-check">✓</div><div class="cp-label">Razumijem gentrifikaciju, suburbanizaciju i megalopolis</div></div>
         <div class="cp-item" onclick="cpToggle(this)"><div class="cp-check">✓</div><div class="cp-label">Znam što Simmel, Wirth i Gans kažu o životu u gradu</div></div>
         <div class="cp-item" onclick="cpToggle(this)"><div class="cp-check">✓</div><div class="cp-label">Razumijem 4 pogleda na modernizaciju (Tönnies, Durkheim, Marx, Weber)</div></div>
@@ -925,158 +852,10 @@ body::after{content:'';position:fixed;inset:0;background:radial-gradient(ellipse
       </div>
       <div class="cp-footer"><span class="cp-footer-txt" id="cp-footer-txt">0 / 10 završeno</span><div class="cp-bar"><div class="cp-bar-fill" id="cp-bar-fill" style="width:0%"></div></div></div>
     </div>
-    <div class="nav-row"><button class="nb" onclick="sw(6)">← Kviz</button><button class="nb primary" onclick="sw(8)">Pojmovnik →</button></div>
+    <div class="nav-row"><button class="nb" onclick="sw(6)">← Kviz</button><button class="nb primary" onclick="parent.postMessage({tip:'soc-poglavlje',id:'poglavlje-01',tab:8},'*')">Pojmovnik u S01 →</button></div>
   </div>
 
-  <!-- TAB 7 · POJMOVNIK -->
-  <div class="layer" id="l8">
-    <div class="slbl">Pojmovnik — 70 ključnih sociologijskih pojmova</div>
-    <div class="tags"><span class="pill p-am">70 pojmova</span><span class="pill p-ho">12 kategorija</span><span class="pill p-v">maturski vokabular</span></div>
-
-    <div class="box-int">
-      <div class="box-int-lbl">📚 Kako koristiti</div>
-      <div class="box-int-txt">Svaki maturski ispit traži poznavanje definicija. Koristi <strong>pretragu</strong> (pojam, prezime sociologa, ključna riječ) ili <strong>filtere po kategoriji</strong>. Svaki pojam ima oznaku skripte (S01–S12) gdje je detaljno obrađen.</div>
-    </div>
-
-    <div class="pojm-tools">
-      <div class="pojm-search-row">
-        <input type="text" id="pojm-search" class="pojm-search" placeholder="🔍 Pretraži pojmove (npr. otudjenost, Bourdieu, anomija, gentrifikacija...)" aria-label="Pretraži pojmove" autocomplete="off">
-        <button type="button" class="pojm-clear" onclick="pojmClear()" aria-label="Očisti pretragu">✕ Očisti</button>
-      </div>
-      <div class="pojm-filters" role="group" aria-label="Filtriraj po kategoriji">
-        <button class="pojm-filter on" data-cat="all" onclick="pojmFilter('all')">Sve<span class="n">· 70</span></button>
-        <button class="pojm-filter" data-cat="paradigma" onclick="pojmFilter('paradigma')">Paradigme<span class="n">· 5</span></button>
-        <button class="pojm-filter" data-cat="klasici" onclick="pojmFilter('klasici')">Klasici (Marx/Weber/Durkheim)<span class="n">· 13</span></button>
-        <button class="pojm-filter" data-cat="stratifikacija" onclick="pojmFilter('stratifikacija')">Stratifikacija<span class="n">· 7</span></button>
-        <button class="pojm-filter" data-cat="devijantnost" onclick="pojmFilter('devijantnost')">Kultura + devijantnost<span class="n">· 6</span></button>
-        <button class="pojm-filter" data-cat="socijalizacija" onclick="pojmFilter('socijalizacija')">Socijalizacija<span class="n">· 6</span></button>
-        <button class="pojm-filter" data-cat="obitelj" onclick="pojmFilter('obitelj')">Obitelj i brak<span class="n">· 6</span></button>
-        <button class="pojm-filter" data-cat="obrazovanje" onclick="pojmFilter('obrazovanje')">Obrazovanje<span class="n">· 4</span></button>
-        <button class="pojm-filter" data-cat="religija" onclick="pojmFilter('religija')">Religija<span class="n">· 3</span></button>
-        <button class="pojm-filter" data-cat="rad" onclick="pojmFilter('rad')">Rad i ekonomija<span class="n">· 5</span></button>
-        <button class="pojm-filter" data-cat="urbanizam" onclick="pojmFilter('urbanizam')">Urbanizam<span class="n">· 6</span></button>
-        <button class="pojm-filter" data-cat="promjene" onclick="pojmFilter('promjene')">Društvene promjene<span class="n">· 3</span></button>
-        <button class="pojm-filter" data-cat="metode" onclick="pojmFilter('metode')">Metodologija<span class="n">· 6</span></button>
-      </div>
-      <div class="pojm-stats" id="pojm-stats">Prikazano <b>70</b> od <b>70</b> pojmova</div>
-    </div>
-
-    <div class="pojm-grid" id="pojm-grid">
-      <div class="pojm" data-cat="paradigma" data-ch="S01" data-search="sociološka imaginacija millsov pojam — sposobnost povezivanja osobnih problema s širim društvenim strukturama i povijesnim procesima. mills imaginacija osobno drustveno"><div class="pojm-head"><div class="pojm-word">Sociološka imaginacija</div><span class="pojm-chip" title="Obrađeno u S01">S01</span></div><div class="pojm-def">Millsov pojam — sposobnost povezivanja osobnih problema s širim društvenim strukturama i povijesnim procesima.</div></div>
-      <div class="pojm" data-cat="paradigma" data-ch="S01" data-search="funkcionalizam paradigma koja promatra društvo kao sustav međusobno povezanih dijelova, gdje svaki dio ima svoju funkciju. durkheim, parsons. durkheim parsons sustav ravnoteza"><div class="pojm-head"><div class="pojm-word">Funkcionalizam</div><span class="pojm-chip" title="Obrađeno u S01">S01</span></div><div class="pojm-def">Paradigma koja promatra društvo kao sustav međusobno povezanih dijelova, gdje svaki dio ima svoju funkciju. Durkheim, Parsons.</div></div>
-      <div class="pojm" data-cat="paradigma" data-ch="S01" data-search="konfliktna perspektiva paradigma koja naglašava sukobe interesa između društvenih skupina kao motor promjene. marx, dahrendorf. marx klasna borba sukob"><div class="pojm-head"><div class="pojm-word">Konfliktna perspektiva</div><span class="pojm-chip" title="Obrađeno u S01">S01</span></div><div class="pojm-def">Paradigma koja naglašava sukobe interesa između društvenih skupina kao motor promjene. Marx, Dahrendorf.</div></div>
-      <div class="pojm" data-cat="paradigma" data-ch="S01" data-search="simbolički interakcionizam mikro paradigma — ljudi djeluju na osnovu značenja koje pridaju stvarima. mead, blumer, goffman. mead blumer goffman znacenja"><div class="pojm-head"><div class="pojm-word">Simbolički interakcionizam</div><span class="pojm-chip" title="Obrađeno u S01">S01</span></div><div class="pojm-def">Mikro paradigma — ljudi djeluju na osnovu značenja koje pridaju stvarima. Mead, Blumer, Goffman.</div></div>
-      <div class="pojm" data-cat="paradigma" data-ch="S01" data-search="anomija durkheimov pojam — stanje bezakonja ili slabih normi u društvu. merton kasnije primjenjuje na devijantnost. durkheim merton bezakonje norme"><div class="pojm-head"><div class="pojm-word">Anomija</div><span class="pojm-chip" title="Obrađeno u S01">S01</span></div><div class="pojm-def">Durkheimov pojam — stanje bezakonja ili slabih normi u društvu. Merton kasnije primjenjuje na devijantnost.</div></div>
-      <div class="pojm" data-cat="klasici" data-ch="S01" data-search="baza i nadgradnja marxov koncept — ekonomska baza (odnosi proizvodnje) određuje nadgradnju (pravo, politiku, kulturu, religiju). marx ekonomija ideologija"><div class="pojm-head"><div class="pojm-word">Baza i nadgradnja</div><span class="pojm-chip" title="Obrađeno u S01">S01</span></div><div class="pojm-def">Marxov koncept — ekonomska baza (odnosi proizvodnje) određuje nadgradnju (pravo, politiku, kulturu, religiju).</div></div>
-      <div class="pojm" data-cat="klasici" data-ch="S11" data-search="otuđenost marxov pojam — radnik u kapitalizmu otuđen od 4 stvari: procesa rada, proizvoda, drugih radnika, samog sebe. marx rad alienacija"><div class="pojm-head"><div class="pojm-word">Otuđenost</div><span class="pojm-chip" title="Obrađeno u S11">S11</span></div><div class="pojm-def">Marxov pojam — radnik u kapitalizmu otuđen od 4 stvari: procesa rada, proizvoda, drugih radnika, samog sebe.</div></div>
-      <div class="pojm" data-cat="klasici" data-ch="S06" data-search="klasa po sebi / za sebe marx: „klasa po sebi" = objektivno postoji; „klasa za sebe" = svjesna svojih interesa i djeluje politički. marx klasna svijest"><div class="pojm-head"><div class="pojm-word">Klasa po sebi / za sebe</div><span class="pojm-chip" title="Obrađeno u S06">S06</span></div><div class="pojm-def">Marx: „klasa po sebi" = objektivno postoji; „klasa za sebe" = svjesna svojih interesa i djeluje politički.</div></div>
-      <div class="pojm" data-cat="klasici" data-ch="S10" data-search="opijum za narod marx — religija kao sredstvo kojim vladajuća klasa umiruje eksploatirane, preusmjeravajući ih na zagrobni život. marx religija klasa"><div class="pojm-head"><div class="pojm-word">Opijum za narod</div><span class="pojm-chip" title="Obrađeno u S10">S10</span></div><div class="pojm-def">Marx — religija kao sredstvo kojim vladajuća klasa umiruje eksploatirane, preusmjeravajući ih na zagrobni život.</div></div>
-      <div class="pojm" data-cat="klasici" data-ch="S06" data-search="tripartitna stratifikacija weber: društvena nejednakost ima 3 dimenzije — klasa (ekonomska), status (prestiž), moć (politika). protiv marxove jednodimenzionalne klasne analize. weber klasa status moc"><div class="pojm-head"><div class="pojm-word">Tripartitna stratifikacija</div><span class="pojm-chip" title="Obrađeno u S06">S06</span></div><div class="pojm-def">Weber: društvena nejednakost ima 3 dimenzije — klasa (ekonomska), status (prestiž), moć (politika). Protiv Marxove jednodimenzionalne klasne analize.</div></div>
-      <div class="pojm" data-cat="klasici" data-ch="S03" data-search="racionalizacija weberov pojam — proces u kojem racionalnost i kalkulacija zamjenjuju tradiciju i magiju u modernom društvu. weber birokracija modernost"><div class="pojm-head"><div class="pojm-word">Racionalizacija</div><span class="pojm-chip" title="Obrađeno u S03">S03</span></div><div class="pojm-def">Weberov pojam — proces u kojem racionalnost i kalkulacija zamjenjuju tradiciju i magiju u modernom društvu.</div></div>
-      <div class="pojm" data-cat="klasici" data-ch="S10" data-search="protestantska etika weber: kalvinistička etika (poziv, štednja, rad) nehotično stvorila kapitalizam. iz „protestantska etika i duh kapitalizma" (1905). weber kalvin kapitalizam"><div class="pojm-head"><div class="pojm-word">Protestantska etika</div><span class="pojm-chip" title="Obrađeno u S10">S10</span></div><div class="pojm-def">Weber: kalvinistička etika (poziv, štednja, rad) nehotično stvorila kapitalizam. Iz „Protestantska etika i duh kapitalizma" (1905).</div></div>
-      <div class="pojm" data-cat="klasici" data-ch="S03" data-search="birokracija weber: idealno-tipska organizacija modernog društva — hijerarhija, pravila, specijalizacija, impersonalnost. weber organizacija modernost"><div class="pojm-head"><div class="pojm-word">Birokracija</div><span class="pojm-chip" title="Obrađeno u S03">S03</span></div><div class="pojm-def">Weber: idealno-tipska organizacija modernog društva — hijerarhija, pravila, specijalizacija, impersonalnost.</div></div>
-      <div class="pojm" data-cat="klasici" data-ch="S01" data-search="idealni tip weberov metodološki alat — apstraktni model stvarnosti za usporedbu, ne realan opis. „čista" birokracija, „čisti" kapitalizam. weber metoda model"><div class="pojm-head"><div class="pojm-word">Idealni tip</div><span class="pojm-chip" title="Obrađeno u S01">S01</span></div><div class="pojm-def">Weberov metodološki alat — apstraktni model stvarnosti za usporedbu, ne realan opis. „Čista" birokracija, „čisti" kapitalizam.</div></div>
-      <div class="pojm" data-cat="klasici" data-ch="S03" data-search="mehanička solidarnost durkheim: integracija tradicionalnog društva — jaka kolektivna svijest, slična iskustva, malo podjele rada. durkheim tradicionalno selo"><div class="pojm-head"><div class="pojm-word">Mehanička solidarnost</div><span class="pojm-chip" title="Obrađeno u S03">S03</span></div><div class="pojm-def">Durkheim: integracija tradicionalnog društva — jaka kolektivna svijest, slična iskustva, malo podjele rada.</div></div>
-      <div class="pojm" data-cat="klasici" data-ch="S03" data-search="organska solidarnost durkheim: integracija modernog društva — razvijena podjela rada, međuovisnost specijaliziranih pojedinaca. durkheim moderno podjela rada"><div class="pojm-head"><div class="pojm-word">Organska solidarnost</div><span class="pojm-chip" title="Obrađeno u S03">S03</span></div><div class="pojm-def">Durkheim: integracija modernog društva — razvijena podjela rada, međuovisnost specijaliziranih pojedinaca.</div></div>
-      <div class="pojm" data-cat="klasici" data-ch="S01" data-search="društvena činjenica durkheim: stvari koje postoje izvan pojedinca i prisiljavaju ga (zakon, moral, jezik). proučavaju se „kao stvari". durkheim metoda objektivno"><div class="pojm-head"><div class="pojm-word">Društvena činjenica</div><span class="pojm-chip" title="Obrađeno u S01">S01</span></div><div class="pojm-def">Durkheim: stvari koje postoje izvan pojedinca i prisiljavaju ga (zakon, moral, jezik). Proučavaju se „kao stvari".</div></div>
-      <div class="pojm" data-cat="klasici" data-ch="S01" data-search="kolektivna svijest durkheim: zajednička vjerovanja i osjećaji članova društva. jaka u tradicionalnom, slaba u modernom. durkheim kolektivno"><div class="pojm-head"><div class="pojm-word">Kolektivna svijest</div><span class="pojm-chip" title="Obrađeno u S01">S01</span></div><div class="pojm-def">Durkheim: zajednička vjerovanja i osjećaji članova društva. Jaka u tradicionalnom, slaba u modernom.</div></div>
-      <div class="pojm" data-cat="stratifikacija" data-ch="S06" data-search="stratifikacija sustavna nejednakost — raspored ljudi u hijerarhijske slojeve prema bogatstvu, statusu, moći. slojevi nejednakost hijerarhija"><div class="pojm-head"><div class="pojm-word">Stratifikacija</div><span class="pojm-chip" title="Obrađeno u S06">S06</span></div><div class="pojm-def">Sustavna nejednakost — raspored ljudi u hijerarhijske slojeve prema bogatstvu, statusu, moći.</div></div>
-      <div class="pojm" data-cat="stratifikacija" data-ch="S06" data-search="socijalna pokretljivost kretanje pojedinaca i skupina između društvenih slojeva. vertikalna (gore/dolje), horizontalna (isti sloj, nova pozicija). vertikalna horizontalna mobilnost"><div class="pojm-head"><div class="pojm-word">Socijalna pokretljivost</div><span class="pojm-chip" title="Obrađeno u S06">S06</span></div><div class="pojm-def">Kretanje pojedinaca i skupina između društvenih slojeva. Vertikalna (gore/dolje), horizontalna (isti sloj, nova pozicija).</div></div>
-      <div class="pojm" data-cat="stratifikacija" data-ch="S06" data-search="davis-moore teza funkcionalistička teza — nejednakost je funkcionalna jer privlači talentirane u važna, zahtjevna zanimanja (liječnike, znanstvenike). funkcionalizam nejednakost zanimanje"><div class="pojm-head"><div class="pojm-word">Davis-Moore teza</div><span class="pojm-chip" title="Obrađeno u S06">S06</span></div><div class="pojm-def">Funkcionalistička teza — nejednakost je funkcionalna jer privlači talentirane u važna, zahtjevna zanimanja (liječnike, znanstvenike).</div></div>
-      <div class="pojm" data-cat="stratifikacija" data-ch="S07" data-search="apsolutno siromaštvo nedostatak osnovnih sredstava za preživljavanje — hrana, voda, smještaj. mjeri se fiksnom linijom. siromastvo prezivljavanje"><div class="pojm-head"><div class="pojm-word">Apsolutno siromaštvo</div><span class="pojm-chip" title="Obrađeno u S07">S07</span></div><div class="pojm-def">Nedostatak osnovnih sredstava za preživljavanje — hrana, voda, smještaj. Mjeri se fiksnom linijom.</div></div>
-      <div class="pojm" data-cat="stratifikacija" data-ch="S07" data-search="relativno siromaštvo životni standard ispod prosjeka društva — ne nužno gladovanje, ali isključenost iz uobičajenih obrazaca. siromastvo prosjek iskljucenost"><div class="pojm-head"><div class="pojm-word">Relativno siromaštvo</div><span class="pojm-chip" title="Obrađeno u S07">S07</span></div><div class="pojm-def">Životni standard ispod prosjeka društva — ne nužno gladovanje, ali isključenost iz uobičajenih obrazaca.</div></div>
-      <div class="pojm" data-cat="stratifikacija" data-ch="S07" data-search="socijalna isključenost šira od siromaštva — onemogućenost sudjelovanja u ekonomskom, političkom i društvenom životu (romi, beskućnici, invalidi). iskljucenost marginalizacija"><div class="pojm-head"><div class="pojm-word">Socijalna isključenost</div><span class="pojm-chip" title="Obrađeno u S07">S07</span></div><div class="pojm-def">Šira od siromaštva — onemogućenost sudjelovanja u ekonomskom, političkom i društvenom životu (Romi, beskućnici, invalidi).</div></div>
-      <div class="pojm" data-cat="stratifikacija" data-ch="S04" data-search="kulturni kapital bourdieuov pojam — znanje, ukusi, načini ponašanja koje baština djeca srednje klase, a koji im otvaraju vrata u obrazovanju i karijeri. bourdieu obrazovanje ukus"><div class="pojm-head"><div class="pojm-word">Kulturni kapital</div><span class="pojm-chip" title="Obrađeno u S04">S04</span></div><div class="pojm-def">Bourdieuov pojam — znanje, ukusi, načini ponašanja koje baština djeca srednje klase, a koji im otvaraju vrata u obrazovanju i karijeri.</div></div>
-      <div class="pojm" data-cat="devijantnost" data-ch="S04" data-search="kultura način života neke zajednice — jezik, vjerovanja, norme, vrijednosti, rituali, materijalni predmeti. vrijednosti norme jezik"><div class="pojm-head"><div class="pojm-word">Kultura</div><span class="pojm-chip" title="Obrađeno u S04">S04</span></div><div class="pojm-def">Način života neke zajednice — jezik, vjerovanja, norme, vrijednosti, rituali, materijalni predmeti.</div></div>
-      <div class="pojm" data-cat="devijantnost" data-ch="S04" data-search="etnocentrizam procjena drugih kultura iz perspektive vlastite (koja se smatra „normalnom"). suprotno: kulturni relativizam. kultura procjena"><div class="pojm-head"><div class="pojm-word">Etnocentrizam</div><span class="pojm-chip" title="Obrađeno u S04">S04</span></div><div class="pojm-def">Procjena drugih kultura iz perspektive vlastite (koja se smatra „normalnom"). Suprotno: kulturni relativizam.</div></div>
-      <div class="pojm" data-cat="devijantnost" data-ch="S04" data-search="subkultura skupina unutar šire kulture s vlastitim normama, stilom, vrijednostima (hipsteri, gameri, gotharska subkultura). potkultura stilovi"><div class="pojm-head"><div class="pojm-word">Subkultura</div><span class="pojm-chip" title="Obrađeno u S04">S04</span></div><div class="pojm-def">Skupina unutar šire kulture s vlastitim normama, stilom, vrijednostima (hipsteri, gameri, gotharska subkultura).</div></div>
-      <div class="pojm" data-cat="devijantnost" data-ch="S04" data-search="devijantnost ponašanje koje krši društvene norme. relativno — što je devijantno u jednom društvu može biti normalno u drugom. norme krsenje"><div class="pojm-head"><div class="pojm-word">Devijantnost</div><span class="pojm-chip" title="Obrađeno u S04">S04</span></div><div class="pojm-def">Ponašanje koje krši društvene norme. Relativno — što je devijantno u jednom društvu može biti normalno u drugom.</div></div>
-      <div class="pojm" data-cat="devijantnost" data-ch="S04" data-search="mertonova tipologija 5 načina adaptacije na jaz između kulturnih ciljeva i legalnih sredstava: konformist, inovator, ritualist, povlačeni, buntovnik. merton anomija adaptacija"><div class="pojm-head"><div class="pojm-word">Mertonova tipologija</div><span class="pojm-chip" title="Obrađeno u S04">S04</span></div><div class="pojm-def">5 načina adaptacije na jaz između kulturnih ciljeva i legalnih sredstava: konformist, inovator, ritualist, povlačeni, buntovnik.</div></div>
-      <div class="pojm" data-cat="devijantnost" data-ch="S04" data-search="labeling teorija becker: devijantnost nastaje kad moćniji etiketiraju (označe) ponašanje kao takvo. „outsajderi" postaju devijantni kroz etiketu. becker etikete outsideri"><div class="pojm-head"><div class="pojm-word">Labeling teorija</div><span class="pojm-chip" title="Obrađeno u S04">S04</span></div><div class="pojm-def">Becker: devijantnost nastaje kad moćniji etiketiraju (označe) ponašanje kao takvo. „Outsajderi" postaju devijantni kroz etiketu.</div></div>
-      <div class="pojm" data-cat="socijalizacija" data-ch="S05" data-search="socijalizacija proces učenja kulture vlastitog društva — vrijednosti, norme, uloge. traje cijeli život. ucenje kultura uloge"><div class="pojm-head"><div class="pojm-word">Socijalizacija</div><span class="pojm-chip" title="Obrađeno u S05">S05</span></div><div class="pojm-def">Proces učenja kulture vlastitog društva — vrijednosti, norme, uloge. Traje cijeli život.</div></div>
-      <div class="pojm" data-cat="socijalizacija" data-ch="S05" data-search="primarna socijalizacija najranija faza — u obitelji, u djetinjstvu. temeljna — oblikuje osobnost. obitelj djetinjstvo"><div class="pojm-head"><div class="pojm-word">Primarna socijalizacija</div><span class="pojm-chip" title="Obrađeno u S05">S05</span></div><div class="pojm-def">Najranija faza — u obitelji, u djetinjstvu. Temeljna — oblikuje osobnost.</div></div>
-      <div class="pojm" data-cat="socijalizacija" data-ch="S05" data-search="sekundarna socijalizacija kasnija faza — u školi, s vršnjacima, na poslu, kroz medije. nadogradnja primarne. skola vrsnjaci mediji"><div class="pojm-head"><div class="pojm-word">Sekundarna socijalizacija</div><span class="pojm-chip" title="Obrađeno u S05">S05</span></div><div class="pojm-def">Kasnija faza — u školi, s vršnjacima, na poslu, kroz medije. Nadogradnja primarne.</div></div>
-      <div class="pojm" data-cat="socijalizacija" data-ch="S05" data-search="i i me (mead) mead: „i" = spontano, kreativno ja. „me" = socijalizirano ja, unutarnji glas društva. self = interakcija i i me. mead self identitet"><div class="pojm-head"><div class="pojm-word">I i Me (Mead)</div><span class="pojm-chip" title="Obrađeno u S05">S05</span></div><div class="pojm-def">Mead: „I" = spontano, kreativno ja. „Me" = socijalizirano ja, unutarnji glas društva. Self = interakcija I i Me.</div></div>
-      <div class="pojm" data-cat="socijalizacija" data-ch="S05" data-search="goffmanova dramaturgija život kao predstava — „prednja pozornica" (javni performans) i „stražnja" (privatno ja). instagram je prednja pozornica. goffman predstava instagram"><div class="pojm-head"><div class="pojm-word">Goffmanova dramaturgija</div><span class="pojm-chip" title="Obrađeno u S05">S05</span></div><div class="pojm-def">Život kao predstava — „prednja pozornica" (javni performans) i „stražnja" (privatno ja). Instagram je prednja pozornica.</div></div>
-      <div class="pojm" data-cat="socijalizacija" data-ch="S05" data-search="značajni drugi osobe važne za izgradnju identiteta — roditelji, prijatelji, učitelji. mead: preko njih učimo „generaliziranog drugog". mead roditelji identitet"><div class="pojm-head"><div class="pojm-word">Značajni drugi</div><span class="pojm-chip" title="Obrađeno u S05">S05</span></div><div class="pojm-def">Osobe važne za izgradnju identiteta — roditelji, prijatelji, učitelji. Mead: preko njih učimo „generaliziranog drugog".</div></div>
-      <div class="pojm" data-cat="obitelj" data-ch="S08" data-search="nuklearna obitelj roditelji + djeca pod istim krovom. tipična za industrijska društva (parsons: funkcionalna za kapitalizam — mobilna). parsons industrijsko mala"><div class="pojm-head"><div class="pojm-word">Nuklearna obitelj</div><span class="pojm-chip" title="Obrađeno u S08">S08</span></div><div class="pojm-def">Roditelji + djeca pod istim krovom. Tipična za industrijska društva (Parsons: funkcionalna za kapitalizam — mobilna).</div></div>
-      <div class="pojm" data-cat="obitelj" data-ch="S08" data-search="proširena obitelj tri ili više generacija zajedno — djedovi, roditelji, djeca, stričevi. tipična za tradicionalna društva. tradicionalno tri generacije"><div class="pojm-head"><div class="pojm-word">Proširena obitelj</div><span class="pojm-chip" title="Obrađeno u S08">S08</span></div><div class="pojm-def">Tri ili više generacija zajedno — djedovi, roditelji, djeca, stričevi. Tipična za tradicionalna društva.</div></div>
-      <div class="pojm" data-cat="obitelj" data-ch="S08" data-search="monoparentalna jedan roditelj + djeca. posljedica razvoda, smrti partnera, izbora. rastući tip u modernom društvu. samohrana razvod"><div class="pojm-head"><div class="pojm-word">Monoparentalna</div><span class="pojm-chip" title="Obrađeno u S08">S08</span></div><div class="pojm-def">Jedan roditelj + djeca. Posljedica razvoda, smrti partnera, izbora. Rastući tip u modernom društvu.</div></div>
-      <div class="pojm" data-cat="obitelj" data-ch="S08" data-search="parsonsove funkcije parsons: 2 ključne funkcije obitelji u modernom društvu: (1) primarna socijalizacija djece, (2) stabilizacija odraslih osobnosti. parsons funkcionalizam"><div class="pojm-head"><div class="pojm-word">Parsonsove funkcije</div><span class="pojm-chip" title="Obrađeno u S08">S08</span></div><div class="pojm-def">Parsons: 2 ključne funkcije obitelji u modernom društvu: (1) primarna socijalizacija djece, (2) stabilizacija odraslih osobnosti.</div></div>
-      <div class="pojm" data-cat="obitelj" data-ch="S08" data-search="čisti odnos (giddens) moderna veza temeljena na emocionalnom zadovoljstvu — traje dok oboje uživaju. suprotno tradicionalnom braku „dok smrt nas ne rastavi". giddens moderna veza"><div class="pojm-head"><div class="pojm-word">Čisti odnos (Giddens)</div><span class="pojm-chip" title="Obrađeno u S08">S08</span></div><div class="pojm-def">Moderna veza temeljena na emocionalnom zadovoljstvu — traje dok oboje uživaju. Suprotno tradicionalnom braku „dok smrt nas ne rastavi".</div></div>
-      <div class="pojm" data-cat="obitelj" data-ch="S08" data-search="incest tabu univerzalna zabrana seksualnih odnosa između bliskih srodnika. lévi-strauss: temelj za razmjenu i savezništvo između grupa. levi-strauss zabrana"><div class="pojm-head"><div class="pojm-word">Incest tabu</div><span class="pojm-chip" title="Obrađeno u S08">S08</span></div><div class="pojm-def">Univerzalna zabrana seksualnih odnosa između bliskih srodnika. Lévi-Strauss: temelj za razmjenu i savezništvo između grupa.</div></div>
-      <div class="pojm" data-cat="obrazovanje" data-ch="S09" data-search="skriveni kurikulum implicitne lekcije koje škola uči osim eksplicitnog gradiva — poslušnost, hijerarhija, natjecanje, točnost. bowles/gintis. bowles gintis poslusnost"><div class="pojm-head"><div class="pojm-word">Skriveni kurikulum</div><span class="pojm-chip" title="Obrađeno u S09">S09</span></div><div class="pojm-def">Implicitne lekcije koje škola uči osim eksplicitnog gradiva — poslušnost, hijerarhija, natjecanje, točnost. Bowles/Gintis.</div></div>
-      <div class="pojm" data-cat="obrazovanje" data-ch="S09" data-search="teorija podudaranja bowles/gintis: škola odgovara potrebama kapitalizma — uči discipline, hijerarhiju, prihvaćanje autoriteta. reproducira klasne nejednakosti. bowles gintis reprodukcija"><div class="pojm-head"><div class="pojm-word">Teorija podudaranja</div><span class="pojm-chip" title="Obrađeno u S09">S09</span></div><div class="pojm-def">Bowles/Gintis: škola odgovara potrebama kapitalizma — uči discipline, hijerarhiju, prihvaćanje autoriteta. Reproducira klasne nejednakosti.</div></div>
-      <div class="pojm" data-cat="obrazovanje" data-ch="S09" data-search="meritokracija ideal društva gdje uspjeh ovisi o zaslugama (talent + trud), ne porijeklu. kritičari: mit koji legitimira nejednakost. zasluge talent"><div class="pojm-head"><div class="pojm-word">Meritokracija</div><span class="pojm-chip" title="Obrađeno u S09">S09</span></div><div class="pojm-def">Ideal društva gdje uspjeh ovisi o zaslugama (talent + trud), ne porijeklu. Kritičari: mit koji legitimira nejednakost.</div></div>
-      <div class="pojm" data-cat="obrazovanje" data-ch="S09" data-search="deschooling (illich) illich: radikalna kritika — škole zatvaraju pamet i stvaraju ovisnost o „stručnjacima". predlaže „učeće mreže" umjesto institucija. illich kritika škole"><div class="pojm-head"><div class="pojm-word">Deschooling (Illich)</div><span class="pojm-chip" title="Obrađeno u S09">S09</span></div><div class="pojm-def">Illich: radikalna kritika — škole zatvaraju pamet i stvaraju ovisnost o „stručnjacima". Predlaže „učeće mreže" umjesto institucija.</div></div>
-      <div class="pojm" data-cat="religija" data-ch="S10" data-search="sekularizacija opadanje utjecaja religije u društvu — manja vjera, manje prakse, manja uloga religije u javnom životu. zapadna europa, hrvatska. opadanje vjera"><div class="pojm-head"><div class="pojm-word">Sekularizacija</div><span class="pojm-chip" title="Obrađeno u S10">S10</span></div><div class="pojm-def">Opadanje utjecaja religije u društvu — manja vjera, manje prakse, manja uloga religije u javnom životu. Zapadna Europa, Hrvatska.</div></div>
-      <div class="pojm" data-cat="religija" data-ch="S10" data-search="civilna religija bellah: „religija nacije" — zajednički simboli, rituali, mitovi (zastava, himna, predsjednici kao figure). primjer: sad. bellah nacija simboli"><div class="pojm-head"><div class="pojm-word">Civilna religija</div><span class="pojm-chip" title="Obrađeno u S10">S10</span></div><div class="pojm-def">Bellah: „religija nacije" — zajednički simboli, rituali, mitovi (zastava, himna, predsjednici kao figure). Primjer: SAD.</div></div>
-      <div class="pojm" data-cat="religija" data-ch="S10" data-search="denominacija veća religijska skupina u pluralističkom društvu, tolerantna prema drugima. nije dominantna crkva, nije sekta. crkva sekta"><div class="pojm-head"><div class="pojm-word">Denominacija</div><span class="pojm-chip" title="Obrađeno u S10">S10</span></div><div class="pojm-def">Veća religijska skupina u pluralističkom društvu, tolerantna prema drugima. Nije dominantna crkva, nije sekta.</div></div>
-      <div class="pojm" data-cat="rad" data-ch="S11" data-search="tayloristički menadžment taylor: „znanstveni menadžment" — raščlaniti zadatak na najmanje dijelove, mjeriti vrijeme, kontrolirati radnika. tekuća vrpca. taylor vrpca kontrola"><div class="pojm-head"><div class="pojm-word">Tayloristički menadžment</div><span class="pojm-chip" title="Obrađeno u S11">S11</span></div><div class="pojm-def">Taylor: „znanstveni menadžment" — raščlaniti zadatak na najmanje dijelove, mjeriti vrijeme, kontrolirati radnika. Tekuća vrpca.</div></div>
-      <div class="pojm" data-cat="rad" data-ch="S11" data-search="fordizam proizvodni sustav henryja forda — tekuća vrpca, masovna proizvodnja, visoke plaće radnicima da kupuju vlastite proizvode. ford masovna vrpca"><div class="pojm-head"><div class="pojm-word">Fordizam</div><span class="pojm-chip" title="Obrađeno u S11">S11</span></div><div class="pojm-def">Proizvodni sustav Henryja Forda — tekuća vrpca, masovna proizvodnja, visoke plaće radnicima da kupuju vlastite proizvode.</div></div>
-      <div class="pojm" data-cat="rad" data-ch="S11" data-search="postfordizam fleksibilna proizvodnja — mali šarže, personalizacija, outsourcing, prekarni rad. apple, zara, uber. fleksibilna prekarni uber"><div class="pojm-head"><div class="pojm-word">Postfordizam</div><span class="pojm-chip" title="Obrađeno u S11">S11</span></div><div class="pojm-def">Fleksibilna proizvodnja — mali šarže, personalizacija, outsourcing, prekarni rad. Apple, Zara, Uber.</div></div>
-      <div class="pojm" data-cat="rad" data-ch="S11" data-search="informacijski kapitalizam castells: nova faza kapitalizma — informacija je ključni resurs, mreža ključna organizacija, digitalna podjela rada. castells informacija mreza"><div class="pojm-head"><div class="pojm-word">Informacijski kapitalizam</div><span class="pojm-chip" title="Obrađeno u S11">S11</span></div><div class="pojm-def">Castells: nova faza kapitalizma — informacija je ključni resurs, mreža ključna organizacija, digitalna podjela rada.</div></div>
-      <div class="pojm" data-cat="rad" data-ch="S11" data-search="društvo rizika beck: moderno društvo proizvodi nove rizike (klima, nuklearna, genetika) koje ne možemo kontrolirati ni izračunati. beck klima rizik"><div class="pojm-head"><div class="pojm-word">Društvo rizika</div><span class="pojm-chip" title="Obrađeno u S11">S11</span></div><div class="pojm-def">Beck: moderno društvo proizvodi nove rizike (klima, nuklearna, genetika) koje ne možemo kontrolirati ni izračunati.</div></div>
-      <div class="pojm" data-cat="urbanizam" data-ch="S12" data-search="urbanizacija proces porasta gradskog stanovništva i nastanka urbanog načina života. mjeri se postotkom stanovništva u gradovima. grad stanovnistvo"><div class="pojm-head"><div class="pojm-word">Urbanizacija</div><span class="pojm-chip" title="Obrađeno u S12">S12</span></div><div class="pojm-def">Proces porasta gradskog stanovništva i nastanka urbanog načina života. Mjeri se postotkom stanovništva u gradovima.</div></div>
-      <div class="pojm" data-cat="urbanizam" data-ch="S12" data-search="gemeinschaft tönnies: „zajednica" — tradicionalne, bliske veze, povjerenje, mala sela. temelj ljudske interakcije u predmodernim društvima. tonnies zajednica selo"><div class="pojm-head"><div class="pojm-word">Gemeinschaft</div><span class="pojm-chip" title="Obrađeno u S12">S12</span></div><div class="pojm-def">Tönnies: „zajednica" — tradicionalne, bliske veze, povjerenje, mala sela. Temelj ljudske interakcije u predmodernim društvima.</div></div>
-      <div class="pojm" data-cat="urbanizam" data-ch="S12" data-search="gesellschaft tönnies: „društvo" — formalni ugovori, anonimnost, racionalnost. moderni grad. prijelaz g→g = modernizacija. tonnies drustvo grad"><div class="pojm-head"><div class="pojm-word">Gesellschaft</div><span class="pojm-chip" title="Obrađeno u S12">S12</span></div><div class="pojm-def">Tönnies: „društvo" — formalni ugovori, anonimnost, racionalnost. Moderni grad. Prijelaz G→G = modernizacija.</div></div>
-      <div class="pojm" data-cat="urbanizam" data-ch="S12" data-search="gentrifikacija „urbano recikliranje" — bogati se vraćaju u zapuštene dijelove grada, obnavljaju zgrade, istiskuju siromašne stanovnike. bogati centar istiskivanje"><div class="pojm-head"><div class="pojm-word">Gentrifikacija</div><span class="pojm-chip" title="Obrađeno u S12">S12</span></div><div class="pojm-def">„Urbano recikliranje" — bogati se vraćaju u zapuštene dijelove grada, obnavljaju zgrade, istiskuju siromašne stanovnike.</div></div>
-      <div class="pojm" data-cat="urbanizam" data-ch="S12" data-search="megalopolis neprekinuti niz povezanih gradova i naselja. tokyo-yokohama-kawasaki (38 mil), boswash (boston-washington). povezani gradovi tokyo"><div class="pojm-head"><div class="pojm-word">Megalopolis</div><span class="pojm-chip" title="Obrađeno u S12">S12</span></div><div class="pojm-def">Neprekinuti niz povezanih gradova i naselja. Tokyo-Yokohama-Kawasaki (38 mil), BosWash (Boston-Washington).</div></div>
-      <div class="pojm" data-cat="urbanizam" data-ch="S12" data-search="wirthov urbanizam wirth: grad = velicina + gustoca + heterogenost → površna poznanstva, anomija, tolerancija prema različitostima. wirth anomija velicina"><div class="pojm-head"><div class="pojm-word">Wirthov urbanizam</div><span class="pojm-chip" title="Obrađeno u S12">S12</span></div><div class="pojm-def">Wirth: grad = velicina + gustoca + heterogenost → površna poznanstva, anomija, tolerancija prema različitostima.</div></div>
-      <div class="pojm" data-cat="promjene" data-ch="S12" data-search="modernizacija proces epohalne promjene — prijelaz iz tradicionalnog u moderno društvo. pokrenut industrijskom i demokratskom revolucijom. moderno industrijska revolucija"><div class="pojm-head"><div class="pojm-word">Modernizacija</div><span class="pojm-chip" title="Obrađeno u S12">S12</span></div><div class="pojm-def">Proces epohalne promjene — prijelaz iz tradicionalnog u moderno društvo. Pokrenut industrijskom i demokratskom revolucijom.</div></div>
-      <div class="pojm" data-cat="promjene" data-ch="S12" data-search="ogburnovo kulturno zaostajanje materijalna kultura (tehnologija) napreduje brže od nematerijalne (vrijednosti, zakoni). npr. društvene mreže prije normi. ogburn tehnologija zakoni"><div class="pojm-head"><div class="pojm-word">Ogburnovo kulturno zaostajanje</div><span class="pojm-chip" title="Obrađeno u S12">S12</span></div><div class="pojm-def">Materijalna kultura (tehnologija) napreduje brže od nematerijalne (vrijednosti, zakoni). Npr. društvene mreže prije normi.</div></div>
-      <div class="pojm" data-cat="promjene" data-ch="S12" data-search="demografska tranzicija faze klasični prošireni model natalitet mortalitet eksplozija implozija hrvatska"><div class="pojm-head"><div class="pojm-word">Demografska tranzicija</div><span class="pojm-chip" title="Obrađeno u S12">S12</span></div><div class="pojm-def">Klasični model ima 3 faze: (1) visoki natalitet i mortalitet → (2) visoki natalitet, nagli pad mortaliteta (eksplozija) → (3) niski natalitet i mortalitet. Prošireni model dodaje (4): natalitet ispod razine zamjene, pad stanovništva (implozija). <strong>Hrvatska = faza 4</strong>.</div></div>
-      <div class="pojm" data-cat="metode" data-ch="S02" data-search="kvantitativne metode mjere i brojevi — ankete, statistike, eksperiment. velik uzorak, generalizacija, objektivnost. anketa brojevi uzorak"><div class="pojm-head"><div class="pojm-word">Kvantitativne metode</div><span class="pojm-chip" title="Obrađeno u S02">S02</span></div><div class="pojm-def">Mjere i brojevi — ankete, statistike, eksperiment. Velik uzorak, generalizacija, objektivnost.</div></div>
-      <div class="pojm" data-cat="metode" data-ch="S02" data-search="kvalitativne metode dubinsko razumijevanje — intervju, etnografija, promatranje, analiza sadržaja. mali uzorak, značenja, kontekst. intervju etnografija"><div class="pojm-head"><div class="pojm-word">Kvalitativne metode</div><span class="pojm-chip" title="Obrađeno u S02">S02</span></div><div class="pojm-def">Dubinsko razumijevanje — intervju, etnografija, promatranje, analiza sadržaja. Mali uzorak, značenja, kontekst.</div></div>
-      <div class="pojm" data-cat="metode" data-ch="S02" data-search="uzorkovanje odabir dijela populacije za istraživanje. slučajni, sistematski, stratificirani. reprezentativnost = ključ generalizacije. uzorak reprezentativnost"><div class="pojm-head"><div class="pojm-word">Uzorkovanje</div><span class="pojm-chip" title="Obrađeno u S02">S02</span></div><div class="pojm-def">Odabir dijela populacije za istraživanje. Slučajni, sistematski, stratificirani. Reprezentativnost = ključ generalizacije.</div></div>
-      <div class="pojm" data-cat="metode" data-ch="S02" data-search="kuhnova paradigma kuhn: znanost ne napreduje linearno nego kroz revolucije — stari okvir zamjenjuje se novim (kopernik, einstein). „paradigmatski pomak". kuhn revolucija"><div class="pojm-head"><div class="pojm-word">Kuhnova paradigma</div><span class="pojm-chip" title="Obrađeno u S02">S02</span></div><div class="pojm-def">Kuhn: znanost ne napreduje linearno nego kroz revolucije — stari okvir zamjenjuje se novim (Kopernik, Einstein). „Paradigmatski pomak".</div></div>
-      <div class="pojm" data-cat="metode" data-ch="S02" data-search="mertonov etos znanosti 4 norme: cudos — komunalizam, univerzalizam, dezinteresiranost, organizirani skepticizam. ideal znanstvene zajednice. merton cudos norme"><div class="pojm-head"><div class="pojm-word">Mertonov etos znanosti</div><span class="pojm-chip" title="Obrađeno u S02">S02</span></div><div class="pojm-def">4 norme: CUDOS — komunalizam, univerzalizam, dezinteresiranost, organizirani skepticizam. Ideal znanstvene zajednice.</div></div>
-      <div class="pojm" data-cat="metode" data-ch="S02" data-search="totalna institucija (goffman) goffman: zatvor, bolnica, samostan — odsječeno mjesto gdje se život „resetira". uniforma, rutina, pokoravanje, gubitak identiteta. goffman zatvor bolnica"><div class="pojm-head"><div class="pojm-word">Totalna institucija (Goffman)</div><span class="pojm-chip" title="Obrađeno u S02">S02</span></div><div class="pojm-def">Goffman: zatvor, bolnica, samostan — odsječeno mjesto gdje se život „resetira". Uniforma, rutina, pokoravanje, gubitak identiteta.</div></div>
-    </div>
-
-    <div class="pojm-empty" id="pojm-empty" style="display:none">Nema rezultata za tvoju pretragu. Probaj drugačije ključne riječi ili resetiraj filter.</div>
-
-    
-    <div class="mat-ex">
-      <div class="mat-ex-hd">
-        <div class="mat-ex-title">📝 Primjer 4 — Skupni zadatak</div>
-        <div class="mat-ex-type">Područje 1 · Razvoj društava · 2+5 boda</div>
-      </div>
-      <div class="mat-ex-body">
-        <div class="box-int" style="margin-bottom:14px">
-          <div class="box-int-lbl">📄 Polazni tekst — pažljivo pročitaj</div>
-          <div class="box-int-txt" style="font-style:italic">"Prema Danielu Bellu, postindustrijsko društvo temeljno se razlikuje od industrijskog. Dok industrija proizvodi dobra, postindustrijsko društvo proizvodi usluge i znanje. Teorijsko znanje postaje ključni resurs, a stručnjaci i tehničari nova vladajuća klasa. Istovremeno, Ferdinand Tönnies upozorava da modernizacija nosi i gubitak: tradicionale zajednice (Gemeinschaft) s bliskim osobnim vezama raspadaju se u formalno organizirana, anonimna društva (Gesellschaft). Sociolog može pitati: je li postindustrijsko društvo Tönniesov Gesellschaft u svom najrazvijenijim obliku?"</div>
-        </div>
-        <div class="box-tip" style="margin:10px 0"><div class="bt-ico">💡</div><div class="bt-body"><div class="bt-title">Kako riješiti skupni zadatak</div><div class="bt-txt">Čitaj tekst pažljivo — odgovori dolaze IZ TEKSTA ili kombinacijom teksta i znanja. Produženi odgovor (zadatak 5) = <strong>navedi + objasni</strong>. Sam naziv bez objašnjenja = 0 bodova za produženi.</div></div></div>
-        <div class="mat-ex-q">Bell · Postindustrijsko + Tönnies · Pitanja uz polazni tekst:</div>
-        <div style="margin:10px 0;font-family:var(--serif);font-size:13px;color:var(--t2)">
-          <p style="margin:6px 0"><strong>1.</strong> Koji je ključni resurs postindustrijskog društva prema Bellu?</p>
-          <p style="margin:6px 0"><strong>2.</strong> Koji pojam Tönnies koristi za tradicijsku zajednicu s bliskim osobnim vezama?</p>
-          <p style="margin:6px 0"><strong>3.</strong> Kakva je razlika između Gesellschafta i Gemeinschafta u tipu međuljudskih veza?</p>
-          <p style="margin:6px 0"><strong>4.</strong> Što razlikuje Bellovo postindustrijsko društvo od Castellsovog informacijskog društva?</p>
-          <p style="margin:6px 0"><strong>5. (produženi — 2 boda)</strong> Na temelju teksta objasnite što autor misli pitanjem "je li postindustrijsko društvo Tönniesov Gesellschaft u najrazvijenijim obliku?" Navedite argument za i argument protiv. (2 boda)</p>
-        </div>
-        <button class="mat-ex-reveal" onclick="this.style.display='none';document.getElementById('skupni-s03-ans').classList.add('show')">Prikaži model odgovore →</button>
-        <div class="mat-ex-analysis" id="skupni-s03-ans">
-          <div class="mat-ex-analysis-title">Model odgovori:</div>
-          <div class="mat-ex-analysis-txt">
-            <p><strong>1.</strong> Teorijsko znanje (i usluge — ekonomija se temelji na uslugama i znanju, ne industrijskoj produkciji).</p>
-            <p><strong>2.</strong> Gemeinschaft (zajednica).</p>
-            <p><strong>3.</strong> Gemeinschaft = bliske, osobne, trajne veze temeljene na tradiciji, emocijama i zajedničkom identitetu. Gesellschaft = formalne, ugovorne, racionalne veze temeljene na interesu i anonimnosti.</p>
-            <p><strong>4.</strong> Bell (1970-ih): fokus na uslužnoj ekonomiji i teorijskom znanju. Castells (1990-ih): fokus na mreži kao organizacijskoj formi i informaciji kao resursu — mrežno / informacijsko društvo. Castells predlaže "informacijsko" kao zamjenu za "postindustrijsko".</p>
-            <p><strong>5 (produženi — 2 boda).</strong> Pitanje sugerira da postindustrijsko društvo maksimizira obilježja Gesellschafta: anonimnost, formalne ugovore, stručnu specijalizaciju, racionalne odnose. ZA: postindustrijsko jest formalizirano, profesionalizirano, anonimno (gradovi, uredi, mreže). PROTIV: postindustrijsko stvara i nove zajednice (online zajednice, hobbyisti, profesionalne mreže) — nije čisti Gesellschaft. Za 2 boda: (1) razumijevanje pitanja + (2) oba argumenta navedena.</p>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <div class="discere-mini"><div style="width:24px;height:24px;border-radius:6px;background:linear-gradient(135deg,#DAA520,#f5d170);display:flex;align-items:center;justify-content:center;font-family:var(--display);font-size:12px;font-weight:900;color:#120900;flex-shrink:0">D</div><span><strong>Discere:</strong> Vježbaj prepoznavanje pojmova na pravim maturskim zadacima</span><a href="/discere/sociologija" target="_blank" rel="noopener">Otvori →</a></div>
-
-    <div class="nav-row"><button class="nb" onclick="sw(7)">← Checkpoint</button><button class="nb off">Kraj ✓</button></div>
-  </div>
-
-
-</div></main></div>
+  </div></main></div>
 <button class="scroll-top" id="scroll-top" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
 
 <script>
@@ -1098,12 +877,12 @@ function sw(n){
   document.querySelectorAll('.tab').forEach(function(t,i){t.classList.toggle('on',i===n)});
   document.querySelectorAll('.layer').forEach(function(l,i){l.classList.toggle('on',i===n)});
   window.scrollTo({top:0,behavior:'smooth'});scrollTabIntoView(n);
-  if(n===1&&!scnInit)initScenarios();
-  if(n===2&&!fcInitDone){fcRender();fcInitDone=true;}
-  if(n===3)drillInit();
-  if(n===4)matchInit();
-  if(n===5&&!quizRendered){renderQuiz();quizRendered=true;loadHistory();}
-  if(n===6)loadCheckpoints();
+  if(n===2&&!scnInit)initScenarios();
+  if(n===3&&!fcInitDone){fcRender();fcInitDone=true;}
+  if(n===4)drillInit();
+  if(n===5)matchInit();
+  if(n===6&&!quizRendered){renderQuiz();quizRendered=true;loadHistory();}
+  if(n===7)loadCheckpoints();
 }
 
 /* ══ SCENARIOS ══ */
@@ -1117,7 +896,7 @@ var SCENARIOS=[
   {text:'Daniel Bell tvrdi da se moderno društvo temeljito promijenilo od 1970-ih. Umjesto radnika u tvornicama, dominiraju stručnjaci, tehničari i intelektualci. Teorijsko znanje postaje glavni izvor inovacija.',q:'O kakvom tipu društva govori Bell?',opts:['Industrijskom','Gemeinschaft','Postindustrijskom','Informacijskom (Castells)'],ok:2,fb:'Postindustrijsko društvo (Daniel Bell) — dominacija uslužne ekonomije, teorijskog znanja i stručnjaka. Za razliku od toga, Castells predlaže da to nazovemo informacijskim društvom.'},
   {text:'Georg Simmel piše o životu u velegradu. Toliko je podražaja, buke i informacija svugdje da stanovnici moraju razviti poseban psihološki obrambeni mehanizam — postaju ravnodušni i indiferentni.',q:'Koji je Simmelov pojam za ovu pojavu?',opts:['Anomija','Gentrifikacija','Blasiranost','Suburbanizacija'],ok:2,fb:'Blasiranost (Georg Simmel) — grad donosi presnažnu nervnu stimulaciju, pa stanovnici moraju zauzeti stav ravnodušnosti, selektivno primati podražaje. Wirth je pak smatrao da blasiranost vodi anomiji.'},
   {text:'Profesor sociologije objasnjava razliku izmedju lovacko-skupljackih, agrarnih i industrijskih drustava. Spencer je analizirao slicnu evoluciju, ali on smatra da industrijsko drustvo ne pociva na prisilnoj nego DOBROVOLJNOJ suradnji slobodnih pojedinaca.',q:'Koji tip drustva, prema Spenceru, pociva na dobrovoljnoj suradnji?',opts:['Vojno drustvo','Industrijsko drustvo','Agrarno drustvo','Lovacko-skupljacko'],ok:1,fb:'Spencer: vojno drustvo (prisila, hijerarhija, centralizacija) vs INDUSTRIJSKO (dobrovoljna suradnja, decentralizacija, slobodni pojedinci, ugovori). Spencerova evolucijska teorija drustva.'},
-  {text:'Hrvatska 2024.: nizak natalitet (1.4 djece po zeni), produzen zivotni vijek, demografsko starenje, masovna iseljavanja mladih u Njemacku i Irsku. Populacija pada svake godine.',q:'U kojoj je fazi demografske tranzicije Hrvatska?',opts:['Faza 1 — visoki natalitet i mortalitet','Faza 2 — visoki natalitet, pad mortaliteta','Faza 3 — niski natalitet i mortalitet','Faza 4 — demografska implozija'],ok:3,fb:'Hrvatska je u FAZI 4 demografske tranzicije — demografska implozija (jos manje radjanja od umiranja, populacija pada). Karakteristika razvijenih zemalja s niskim natalitetom i starenjem stanovnistva.'}
+  {text:'U zemlji se u jednoj godini rodilo 35 000 djece, a umrlo je 49 000 osoba. Ne znamo koliko se ljudi doselilo ili odselilo.',q:'Koji zaključak sigurno slijedi?',opts:['Ukupan broj stanovnika pao je točno za 14 000.','Migracijski saldo je negativan.','Prirodni pad iznosi 14 000.','Stopa fertiliteta je porasla.'],ok:2,fb:'Prirodna promjena iznosi 35 000 − 49 000 = −14 000. Za ukupnu promjenu treba znati i migracijski saldo.'}
 ];
 var scnIdx=0,scnInit=false,scnScore=0;
 function initScenarios(){scnInit=true;scnIdx=0;scnScore=0;shuffle(SCENARIOS);showScenario();}
@@ -1140,7 +919,7 @@ var FC_DATA=[
   {e:'⏱',term:'Tejlorizam',def:'Taylor: znanstveno upravljanje — minimalni zadaci, mjerenje, selekcija, isključivo plaća kao motivator, individualizam.',author:'Organizacija rada'},
   {e:'🌍',term:'Globalizacija',def:'Proces u kojem čitav svijet postaje jednim sustavom — kompresija (sažimanje) svijeta.',author:'Sociologija promjene'},
   {e:'🏢',term:'Transnacionalna korporacija (TNK)',def:'Kompanija koja djeluje u 2+ zemalja, geografski fleksibilna, iskorištava komparativne prednosti.',author:'Globalizacija'},
-  {e:'📉',term:'Demografska tranzicija',def:'4 faze: 1) visoki oba → 2) eksplozija (pad mort.) → 3) niski oba → 4) natalitet ispod razine zamjene, pad populacije (implozija). HR = faza 4. Klasični model staje na fazi 3.',author:'Demografija'},
+  {e:'📉',term:'Demografska tranzicija',def:'Tri etape razvoja stanovništva su predtranzicijska (visoka rodnost i smrtnost), tranzicijska (prvo pada smrtnost, zatim rodnost) i posttranzicijska (niska rodnost i smrtnost).',author:'Demografija'},
   {e:'🏙',term:'Gentrifikacija',def:'Bogati se vraćaju u zapušteni centar, obnavljaju ga — ali istiskuju siromašne. Urbano recikliranje.',author:'Urbanizacija'},
   {e:'🏘',term:'Suburbanizacija',def:'Stanovništvo seli u predgradja zbog bolje kvalitete života. Suprotno: gentrifikacija.',author:'Urbanizacija'},
   {e:'😶',term:'Blasiranost (Simmel)',def:'Presnažna nervna stimulacija u gradu → stanovnici razvijaju ravnodušnost i selektivno primaju podražaje.',author:'Georg Simmel'},
@@ -1162,7 +941,7 @@ var DRILL=[
   {q:"Tejlorizam = ",opts:["Tekuća vrpca","Kolektivna potrošnja","Minimalni zadaci + plaća motivator","Gentrifikacija"],ok:2,fb:"Taylor: minimalni zadaci, mjerenje, individualizam, motivacija plaćom."},
   {q:"Globalizacija = ",opts:["Urbanizacija","Kompresija (sažimanje) svijeta","Gentrifikacija","Suburbanizacija"],ok:1,fb:"Čitav svijet postaje jednim sustavom — kompresija."},
   {q:"TNK = transnacionalna korporacija djeluje u:",opts:["Jednoj zemlji","2+ zemalja","Samo EU","Razvijenim zemljama"],ok:1,fb:"TNK djeluju u 2 ili više zemalja."},
-  {q:"Demografska tranzicija — faza 2 znači:",opts:["Niski oba","Visoki natalitet + pad mortaliteta","Visoki oba","Populacijska implozija"],ok:1,fb:"Faza 2: visoki natalitet + nagli pad mortaliteta → populacijska eksplozija."},
+  {q:"Početak tranzicijske etape znači:",opts:["Niski oba","Visoki natalitet + pad mortaliteta","Visoki oba","Porast smrtnosti uz pad rodnosti"],ok:1,fb:"Smrtnost počinje padati prije rodnosti pa se prirodni prirast privremeno povećava."},
   {q:"Gentrifikacija =",opts:["Odlazak u predgradja","Bogati se vraćaju u centar, obnavljaju","Globalni grad","Demografska tranzicija"],ok:1,fb:"Gentrifikacija = urbano recikliranje, ali istiskuje siromašne stanare."},
   {q:"Simmelova blasiranost =",opts:["Anomija","Ravnodušnost zbog previše podražaja","Gentrifikacija","Megalopolis"],ok:1,fb:"Presnažna nervna stimulacija → blasiranost (ravnodušnost)."},
   {q:"Castells predlaže da postindustrijsko preimenujem u:",opts:["Postmoderno","Globalno","Informacijsko","Menadžersko"],ok:2,fb:"Manuel Castells: informacijsko društvo (mreže, informacije)."},
@@ -1174,7 +953,7 @@ var DRILL=[
 ,
   {q:"Spencer — industrijsko drustvo =",opts:["Prisila i hijerarhija","Dobrovoljna suradnja, decentralizacija","Tradicija","Robovlasnistvo"],ok:1,fb:"Spencer: industrijsko drustvo = dobrovoljna suradnja slobodnih pojedinaca, decentralizacija, ugovorni odnosi. Suprotno vojnom drustvu (prisila, hijerarhija)."},
   {q:"Castells — informacijsko drustvo =",opts:["Bell ga je tako nazvao","Drustvo gdje je informacija glavni resurs","Drustvo bez ekonomske aktivnosti","Postapokalipticno drustvo"],ok:1,fb:"Manuel Castells: INFORMACIJSKO drustvo — informacija postaje glavni resurs, mreze postaju dominantna struktura. Proširenje Bellove teorije postindustrijskog drustva."},
-  {q:"Demografska tranzicija — faza 4 =",opts:["Visoki natalitet i mortalitet","Eksplozija stanovnistva","Niski natalitet, niski mortalitet, pad populacije","Stagnacija"],ok:2,fb:"Faza 4 (demografska implozija): niski natalitet (manje od 2.1 djece), niski mortalitet, starenje stanovnistva, pad populacije. Hrvatska, Italija, Njemacka, Japan."}
+  {q:"Koja etapa slijedi nakon tranzicijske?",opts:["Industrijska","Predtranzicijska","Posttranzicijska","Urbanizacija"],ok:2,fb:"Hrvatska je u posttranzicijsku etapu ušla 1980-ih. Kad broj umrlih premaši broj živorođenih, bilježimo prirodni pad. Ukupna promjena stanovništva ovisi i o migracijama."},
 ];
 var DRILL_MASTER=DRILL.slice();var di=0,dScore=0,dTotal=DRILL.length,dTimerInt=null,dSeconds=0,drillWrongQ=[];
 function drillInit(){di=0;dScore=0;dSeconds=0;drillWrongQ=[];DRILL=DRILL_MASTER.slice();dTotal=DRILL.length;document.getElementById('drill-retry-wrong').style.display='none';updateDrillWrongBadge();shuffle(DRILL);clearInterval(dTimerInt);dTimerInt=setInterval(function(){dSeconds++;var m=Math.floor(dSeconds/60);var s=dSeconds%60;document.getElementById('drill-timer').textContent=m+':'+(s<10?'0':'')+s},1000);loadDrillBest();drillShow();}
@@ -1190,7 +969,7 @@ var PAIRS=[
   {id:'m4',left:'Manuel Castells',right:'Informacijsko društvo i samoprogramirajući rad'},
   {id:'m5',left:'Fordizam',right:'Tekuća vrpca, masovna standardizirana produkcija'},
   {id:'m6',left:'Gentrifikacija',right:'Bogati obnavljaju centar, istiskuju siromašne'},
-  {id:'m7',left:'Demografska tranzicija 2. faza',right:'Visoki natalitet + nagli pad mortaliteta'},
+  {id:'m7',left:'Početak tranzicijske etape',right:'Visoki natalitet + nagli pad mortaliteta'},
   {id:'m8',left:'Blasiranost (Simmel)',right:'Ravnodušnost zbog previše gradskih podražaja'}
 ];
 var mSel=null,mMatched=0,mTotal=6,matchDiff=6;
@@ -1205,7 +984,7 @@ var ALL_Q=[
   {id:'q2',meta:'Bell · Postindustrijsko',text:'Koji je sociolog uveo pojam postindustrijskog društva?',opts:[{t:'Manuel Castells',ok:false},{t:'Daniel Bell',ok:true},{t:'Ferdinand Tönnies',ok:false},{t:'Frederick Taylor',ok:false}],c:'✓ Daniel Bell (70-ih): postindustrijsko društvo = dominacija uslužne ekonomije, teorijsko znanje kao izvor inovacija, sve veći značaj stručnjaka i tehničara. Castells ga preimenovuje u informacijsko.',w:'✗ Daniel Bell. Castells predlaže preime informacijsko, Taylor je fordizam/tejlorizam, Tönnies je Gemeinschaft/Gesellschaft.'},
   {id:'q3',meta:'Fordizam · Organizacija rada',text:'Henry Ford uvodi organizaciju rada na tekućoj vrpci. Što je temeljna karakteristika fordizma?',opts:[{t:'Mjerenje i minimalni zadaci (tejlorizam)',ok:false},{t:'Masovna produkcija standardiziranih proizvoda',ok:true},{t:'Kvaliteta i raznolikost (postfordizam)',ok:false},{t:'Humani odnosi i grupna dinamika',ok:false}],c:'✓ Fordizam = tekuća vrpca + masovna produkcija standardiziranih proizvoda za masovno tržište. Svaki radnik jedan mali zadatak neprestano.',w:'✗ Fordizam = tekuća vrpca, masovna standardizirana produkcija. Tejlorizam je minimalni zadaci i mjerenje (česta zabuna!).'},
   {id:'q4',meta:'Globalizacija · TNK',text:'Transnacionalna korporacija (TNK) djeluje u:',opts:[{t:'Samo jednoj zemlji',ok:false},{t:'Dvije ili više zemalja',ok:true},{t:'Isključivo razvijenim državama',ok:false},{t:'Globalnim gradovima',ok:false}],c:'✓ TNK = kompanija koja djeluje u 2 ili više zemalja, geografski fleksibilna, iskorištava komparativne prednosti (jeftina rad. snaga, porezni zakoni...).',w:'✗ TNK = 2 ili više zemalja. Ne mora biti samo u razvijenim — tvornice su upravo u nerazvijenim (niže plaće).'},
-  {id:'q5',meta:'Demografija · Tranzicija',text:'Demografska tranzicija u 2. fazi označava:',opts:[{t:'Niski natalitet i mortalitet',ok:false},{t:'Visoki natalitet i visoki mortalitet',ok:false},{t:'Visoki natalitet i nagli pad mortaliteta',ok:true},{t:'Populacijska implozija',ok:false}],c:'✓ Faza 2: visoki natalitet ostaje (djeca su i dalje radna snaga) + nagli pad mortaliteta (medicina, higijena) → populacijska eksplozija! Karakteristična za rano 19. st. u Europi.',w:'✗ Faza 2 = visoki natalitet + nagli pad mortaliteta = populacijska eksplozija. Niski oba = faza 3.'},
+  {id:'q5',meta:'Demografija · Tranzicija',text:'Početak tranzicijske etape obilježava:',opts:[{t:'Niski natalitet i mortalitet',ok:false},{t:'Visoki natalitet i visoki mortalitet',ok:false},{t:'Visoki natalitet i nagli pad mortaliteta',ok:true},{t:'Porast smrtnosti uz pad rodnosti',ok:false}],c:'Pad smrtnosti prethodi padu rodnosti. Zato se prirodni prirast najprije povećava.',w:'Razlikuj početak tranzicije od njezina kraja. Na kraju su obje stope niske.'},
   {id:'q6',meta:'Urbanizacija · Gentrifikacija',text:'Gentrifikacija označava:',opts:[{t:'Odlazak bogatih u predgradja',ok:false},{t:'Povratak bogatih u centar i obnovu zapuštenih dijelova',ok:true},{t:'Neprekinuti niz metropola',ok:false},{t:'Stanje blasiranosti u gradu',ok:false}],c:'✓ Gentrifikacija (urbano recikliranje) = bogati se vraćaju u zapušteni centar, renoviraju, ali time DIŽU stanarine i istiskuju siromašne stanare. Suprotno od suburbanizacije.',w:'✗ Gentrifikacija = bogati se vraćaju u centar i obnavljaju. Odlazak u predgradja = suburbanizacija.'},
   {id:'q7',meta:'Simmel · Urbanizacija',text:'Georg Simmel smatra da stanovnici velegrada razvijaju blasiranost. Što to znači?',opts:[{t:'Osjećaj zajedništva i solidarnosti',ok:false},{t:'Ravnodušnost zbog previše nervnih podražaja',ok:true},{t:'Anonymnost i anomija (Wirth)',ok:false},{t:'Gentrifikacijski proces',ok:false}],c:'✓ Blasiranost (Simmel) = presnažna nervna stimulacija u gradu → stanovnici MORAJU zauzeti stav ravnodušnosti i selektivno primati podražaje. Psihološki obrambeni mehanizam.',w:'✗ Blasiranost (Simmel) = ravnodušnost zbog previše podražaja. Anomija je Wirthov pojam za slabu integraciju u gradu.'},
   {id:'q8',meta:'Castells · Informacijsko',text:'Manuel Castells predlaže da umjesto postindustrijskog koristimo naziv:',opts:[{t:'Postmoderno',ok:false},{t:'Postkapitalističko',ok:false},{t:'Informacijsko društvo',ok:true},{t:'Gesellschaft',ok:false}],c:'✓ Castells smatra da je naziv postindustrijsko neprecizan. Predlaže informacijsko društvo — mreže i informacije su temelj. Razlikuje i dva tipa rada: generički (zamjenjiv) i samoprogramirajući.',w:'✗ Informacijsko društvo (Castells). Ne postmoderno (to je Baudrillard, Lyotard...) niti Gesellschaft (Tönnies).'},
@@ -1216,7 +995,7 @@ var ALL_Q=[
 ,
   {id:'q13',meta:'Spencer · Tipovi društava',text:'Herbert Spencer razlikuje vojno i industrijsko društvo. Sto je glavna karakteristika INDUSTRIJSKOG društva?',opts:[{t:'Prisilna suradnja i hijerarhija',ok:false},{t:'Dobrovoljna suradnja, decentralizacija, ugovorni odnosi',ok:true},{t:'Robovlasnistvo i feudalizam',ok:false},{t:'Komunizam i centralno planiranje',ok:false}],c:'Spencer: vojno drustvo (prisilna suradnja, hijerarhija, centralizacija) vs INDUSTRIJSKO (dobrovoljna suradnja, decentralizacija, slobodni pojedinci, ugovorni odnosi). Spencerova evolucijska teorija drustva.',w:'Industrijsko (Spencer) = DOBROVOLJNA suradnja. Vojno = prisilna. Ne mijesati s Marxovim klasnim pristupom.'},
   {id:'q14',meta:'Bell vs Castells',text:'Daniel Bell je svoje teoretsko drustvo postindustrijskim. Manuel Castells predlozi alternativni naziv. Koji?',opts:[{t:'Postmoderno drustvo',ok:false},{t:'Globalno drustvo',ok:false},{t:'Informacijsko drustvo',ok:true},{t:'Drustvo rizika',ok:false}],c:'Castells: INFORMACIJSKO drustvo. Smatra da je informacija glavni resurs, a mreze (network society) dominantna struktura. Castells nadilazi Bellovu postindustrijsku teoriju.',w:'Castells = INFORMACIJSKO. Bell = postindustrijsko. Beck = drustvo rizika.'},
-  {id:'q15',meta:'Demografska tranzicija',text:'Hrvatska ima nizak natalitet (1.4), produzen zivotni vijek i pad populacije. U kojoj je fazi demografske tranzicije?',opts:[{t:'Faza 1 — visoki natalitet i mortalitet',ok:false},{t:'Faza 2 — visoki natalitet, pad mortaliteta',ok:false},{t:'Faza 3 — niski natalitet i mortalitet',ok:false},{t:'Faza 4 — demografska implozija',ok:true}],c:'Faza 4 (demografska implozija): natalitet ispod razine reprodukcije (2.1), starenje stanovnistva, pad populacije. Karakteristika razvijenih zapadnih zemalja — Hrvatska, Njemacka, Italija, Japan.',w:'Pad populacije = faza 4 (implozija). Faza 3 = stabilizacija. Faza 2 = eksplozija (jos uvijek visok natalitet, ali pao mortalitet).'},
+  {id:'q15',meta:'Demografska tranzicija',text:'U koju je etapu razvoja stanovništva Hrvatska ušla 1980-ih prema Hrvatskoj enciklopediji?',opts:[{t:'Predtranzicijsku',ok:false},{t:'Tranzicijsku',ok:false},{t:'Posttranzicijsku',ok:true},{t:'Ranu tranzicijsku podetapu',ok:false}],c:'Hrvatska je u posttranzicijsku etapu ušla 1980-ih. Kad broj umrlih premaši broj živorođenih, bilježimo prirodni pad. Ukupna promjena stanovništva ovisi i o migracijama.',w:'U trećoj su etapi stope rodnosti i smrtnosti niske. Prirodni pad može se javiti unutar te etape.'},
   {id:'q16',meta:'Wirth · Urbanizam',text:'Sto je prema Louisu Wirthu &quot;urbanizam kao nacin zivota&quot;?',opts:[{t:'Bogati gradski stil zivota',ok:false},{t:'Karakteristike grada — velika gustoća, anonimnost, površne veze',ok:true},{t:'Poljoprivredna tradicija u predgradju',ok:false},{t:'Preseljenje iz grada u selo',ok:false}],c:'Wirth: urbanizam kao način zivota — grad ima 3 obiljezja: VELIČINA (puno ljudi), GUSTOĆA (puno na malom prostoru), HETEROGENOST (raznolikost). Posljedice: anonimnost, površne veze, anomija.',w:'Wirth: urbanizam = NACIN ZIVOTA s anonimnoscu i povrsnim vezama. Nije bogatstvo ni stil.'}
 ];
 var answered={},correct=0,total=ALL_Q.length,quizRendered=false,wrongIds=[],retryMode=false,retryPool=[];
@@ -1304,12 +1083,6 @@ function daysToMatura(){var now=new Date(),ms=MATURA_NEXT-now;return Math.max(0,
 function renderCountdown(targetId){var el=document.getElementById(targetId);if(!el)return;var d=daysToMatura(),urg=d<=60;var noun=d===1?'dan':(d<5?'dana':'dana');el.innerHTML='<div class="cd-ico">'+(urg?'⏰':'🎯')+'</div><div class="cd-body"><div class="cd-label">'+(urg?'Zavr\\u0161ni sprint':'Do sociologije')+'</div><div class="cd-main"><b>'+d+'</b> '+noun+'</div><div class="cd-sub">'+MATURA_LABEL+' · '+(urg?'svaki dan bez vje\\u017ebe = izgubljeni bodovi':'jo\\u0161 ima vremena \\u2014 pametno u\\u010di')+'</div></div>';}
 (function(){var d=daysToMatura();if(d>0&&d<=120){var cd=document.getElementById('countdown');if(cd){cd.style.display='flex';renderCountdown('countdown');}}})();
 
-// ══ POJMOVNIK ══
-var POJM_STATE={q:'',cat:'all'};
-function pojmFilter(cat){POJM_STATE.cat=cat;document.querySelectorAll('.pojm-filter').forEach(function(b){b.classList.toggle('on',b.dataset.cat===cat);});pojmApply();track('pojm_filter',{cat:cat},'engagement');}
-function pojmClear(){POJM_STATE.q='';document.getElementById('pojm-search').value='';pojmApply();}
-function pojmApply(){var q=POJM_STATE.q.toLowerCase().trim(),cat=POJM_STATE.cat,cards=document.querySelectorAll('.pojm'),visible=0,total=cards.length;cards.forEach(function(c){var matchCat=(cat==='all'||c.dataset.cat===cat);var matchQ=(!q||c.dataset.search.indexOf(q)>=0);if(matchCat&&matchQ){c.classList.remove('hidden');visible++;}else c.classList.add('hidden');});var stats=document.getElementById('pojm-stats');if(stats)stats.innerHTML='Prikazano <b>'+visible+'</b> od <b>'+total+'</b> pojmova';var empty=document.getElementById('pojm-empty'),grid=document.getElementById('pojm-grid');if(visible===0){if(empty)empty.style.display='block';if(grid)grid.style.display='none';}else{if(empty)empty.style.display='none';if(grid)grid.style.display='';}}
-document.addEventListener('DOMContentLoaded',function(){var s=document.getElementById('pojm-search');if(s){s.addEventListener('input',function(){POJM_STATE.q=s.value;pojmApply();if(s.value.length>2)track('pojm_search',{q_length:s.value.length},'engagement');});}});
 // ══ END TRACKING + FEEDBACK ══
 
 </script>
@@ -1346,6 +1119,18 @@ document.addEventListener('DOMContentLoaded',function(){var s=document.getElemen
 </div>
 <button type="button" class="fb-float" onclick="openFeedbackModal()" aria-label="Javi grešku ili prijedlog" title="Prijavi grešku / prijedlog">📝</button>
 
-</body>
+<script>
+window.addEventListener('message', function(event) {
+  if (event.source !== parent) return;
+  const data = event.data;
+  if (data?.tip === 'soc-pojmovnik') document.getElementById('tab-8')?.click();
+  if (data?.tip !== 'soc-fontovi' || !Array.isArray(data.fonts)) return;
+  for (const font of data.fonts) {
+    const face = new FontFace(font.family, font.bytes, font.options);
+    document.fonts.add(face);
+    face.load().catch(() => document.fonts.delete(face));
+  }
+});
+</script></body>
 </html>
 `

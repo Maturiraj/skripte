@@ -26,8 +26,8 @@ function spremi({ kljuc, vrijednost }) {
   try { localStorage.setItem(kljuc, vrijednost) } catch { /* pohrana je puna ili nije dostupna */ }
 }
 
-export default function SociologijaViewer({ subject, onBack }) {
-  const [selectedChapterId, setSelectedChapterId] = useState(null)
+export default function SociologijaViewer({ subject, onBack, chapter }) {
+  const [selectedChapterId, setSelectedChapterId] = useState(chapter || null)
 
   const [ucitano, setUcitano] = useState(null) // { id, html } | { id, greska }
   const okvir = useRef(null)

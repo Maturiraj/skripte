@@ -3,6 +3,7 @@
 import { novele } from '../data/hrv-components/matosCitanje'
 import { useEffect, useRef, useState } from 'react'
 import Link from 'next/link'
+import Primjena from './Primjena'
 import { katalogUrl } from '../data/hrv-components/hrvKatalog'
 import styles from './Vjezbe.module.css'
 
@@ -137,14 +138,16 @@ export default function Vjezbe({ slug, chapter }) {
           <p>{task.hint}</p>
         </details>}
         <textarea id="hrv-odgovor" rows={4} disabled={!ready} placeholder="Napiši svoj odgovor i obrazloži ga…" value={current.text || ''}
-          onChange={e => { save({ text:e.target.value }); setShow(false) }} />
+          onChange={e => { save({ text:e.target.value, primjena:current.primjena }); setShow(false) }} />
         <div className={styles.status} role="status">{failed ? 'Spremanje nije dostupno. Kopiraj odgovor prije izlaska.' : ready && (current.text != null ? 'Spremljeno u ovom pregledniku' : 'Odgovor se sprema u ovom pregledniku')}</div>
         <button type="button" className={styles.primary} aria-expanded={show} disabled={!ready} onClick={() => setShow(!show)}>{show ? 'Sakrij objašnjenje' : 'Provjeri odgovor'}</button>
         {show && <div className={styles.solution}>
           <small>OGLEDNI ODGOVOR ILI KRITERIJ</small>
           <p>{task.a}</p>
+          <Primjena id={task.id} odabir={current.primjena}
+            odaberi={primjena => save({ ...current, text: current.text || '', primjena })} />
           <div className={styles.actions}>{[['done','Svladano'],['repeat','Ponovi kasnije']].map(([key,label]) =>
-            <button type="button" key={key} aria-pressed={current.mark === key} onClick={() => save({text:current.text || '',mark:current.mark === key ? '' : key})}>{label}</button>
+            <button type="button" key={key} aria-pressed={current.mark === key} onClick={() => save({...current,text:current.text || '',mark:current.mark === key ? '' : key})}>{label}</button>
           )}</div>
         </div>}
         <div className={styles.actions}>

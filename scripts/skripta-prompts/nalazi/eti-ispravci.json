@@ -1,0 +1,2368 @@
+[
+ {
+  "f": "poglavlje04.js",
+  "staro": "(24 stranice)",
+  "novo": "(19 stranica)",
+  "razlog": "Philosophy 33(124), str. 1-19",
+  "izvor": "https://doi.org/10.1017/S0031819100037943"
+ },
+ {
+  "f": "poglavlje05.js",
+  "staro": " (10M+ kopija prodano 2000-2024)",
+  "novo": "",
+  "razlog": "neprovjerljiva brojka",
+  "izvor": "bez izvora"
+ },
+ {
+  "f": "poglavlje05.js",
+  "staro": "<strong>2400 godina kasnije, Akvinski",
+  "novo": "<strong>I nakon više od 700 godina, Akvinski",
+  "razlog": "Akvinski je živio u 13. st.",
+  "izvor": "opće poznato"
+ },
+ {
+  "f": "poglavlje05.js",
+  "staro": "Akvinski 2400 godina kasnije",
+  "novo": "Akvinski u 13. stoljeću",
+  "razlog": "Akvinski je živio u 13. st.",
+  "izvor": "opće poznato"
+ },
+ {
+  "f": "poglavlje06.js",
+  "staro": "eksplicitno koristi kantijanske principe za regulaciju AI",
+  "novo": "štiti ljudsko dostojanstvo i temeljna prava, što je blisko Kantovoj 2. formuli",
+  "razlog": "Akt ne spominje Kanta; poziva se na ljudsko dostojanstvo i temeljna prava (uvodna izjava 1., čl. 1.)",
+  "izvor": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+ },
+ {
+  "f": "poglavlje06.js",
+  "staro": "živio tu cijeli život. Nikad nije napustio grad",
+  "novo": "živio tu gotovo cijeli život. Istočnu Prusku nikad nije napustio",
+  "razlog": "Kant je kao kućni učitelj više godina živio izvan Königsberga (Judtschen, Groß-Arnsdorf)",
+  "izvor": "https://plato.stanford.edu/entries/kant/"
+ },
+ {
+  "f": "poglavlje06.js",
+  "staro": "eksplicitno koristi kantovske principe za regulaciju AI",
+  "novo": "poziva se na ljudsko dostojanstvo i temeljna prava, što je blisko Kantu",
+  "razlog": "Akt ne spominje Kanta; poziva se na ljudsko dostojanstvo i temeljna prava (uvodna izjava 1., čl. 1.)",
+  "izvor": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+ },
+ {
+  "f": "poglavlje06.js",
+  "staro": "eksplicitno koristi kantovske principe —",
+  "novo": "poziva se na ljudsko dostojanstvo i temeljna prava, što je blisko Kantu —",
+  "razlog": "Akt ne spominje Kanta; poziva se na ljudsko dostojanstvo i temeljna prava (uvodna izjava 1., čl. 1.)",
+  "izvor": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+ },
+ {
+  "f": "poglavlje06.js",
+  "staro": "živio je tu cijeli život — nikad nije napustio grad",
+  "novo": "živio je tu gotovo cijeli život, a Istočnu Prusku nikad nije napustio",
+  "razlog": "Kant je kao kućni učitelj više godina živio izvan Königsberga (Judtschen, Groß-Arnsdorf)",
+  "izvor": "https://plato.stanford.edu/entries/kant/"
+ },
+ {
+  "f": "poglavlje06.js",
+  "staro": "\\\"Persons, Character and Morality\\\" (1973)",
+  "novo": "\\\"Persons, Character and Morality\\\" (1976)",
+  "razlog": "esej je objavljen 1976.",
+  "izvor": "https://plato.stanford.edu/entries/williams-bernard/"
+ },
+ {
+  "f": "poglavlje07.js",
+  "staro": "velik — $30+ milijardi usmjereno kroz",
+  "novo": "velik — milijarde dolara usmjerene kroz",
+  "razlog": "iznos od 30 mlrd. nema izvora",
+  "izvor": "bez izvora"
+ },
+ {
+  "f": "poglavlje07.js",
+  "staro": "Globalno siromaštvo se može iskorijeniti uz 0.7% svjetskog BDP-a.",
+  "novo": "Cilj je UN-a da bogate zemlje za razvojnu pomoć izdvajaju 0,7% bruto nacionalnog dohotka.",
+  "razlog": "0,7 % BND-a je cilj razvojne pomoći bogatih zemalja, ne cijena iskorjenjivanja siromaštva",
+  "izvor": "https://www.oecd.org/en/topics/official-development-assistance-oda.html"
+ },
+ {
+  "f": "poglavlje07.js",
+  "staro": "alat — $30+ milijardi usmjereno kroz",
+  "novo": "alat — milijarde dolara usmjerene kroz",
+  "razlog": "iznos od 30 mlrd. nema izvora",
+  "izvor": "bez izvora"
+ },
+ {
+  "f": "poglavlje07.js",
+  "staro": "GiveWell. Mreže protiv malarije imaju 1000× veći impact od emocionalno bližeg dobročinstva ",
+  "novo": "GiveWell. Mreže protiv malarije imaju znatno veći impact od emocionalno bližeg dobročinstva ",
+  "razlog": "brojka nema izvora",
+  "izvor": "bez izvora"
+ },
+ {
+  "f": "poglavlje07.js",
+  "staro": "$30+ milijardi, milijuni spašenih života",
+  "novo": "milijarde dolara, mnogi spašeni životi",
+  "razlog": "iznos od 30 mlrd. usmjerenih dolara i „milijuni života” nemaju izvora",
+  "izvor": "bez izvora"
+ },
+ {
+  "f": "poglavlje07.js",
+  "staro": ">: $30+ milijardi usmjereno kroz EA pokret, milijuni stvarno spasenih života. <",
+  "novo": ">: milijarde dolara usmjerene kroz EA pokret, mnogi spašeni životi. <",
+  "razlog": "iznos od 30 mlrd. usmjerenih dolara i „milijuni života” nemaju izvora",
+  "izvor": "bez izvora"
+ },
+ {
+  "f": "poglavlje07.js",
+  "staro": ">: $30+ milijardi usmjereno kroz EA pokret, milijuni stvarno spasenih života. Praktična",
+  "novo": ">: milijarde dolara usmjerene kroz EA pokret, mnogi spašeni životi. Praktična",
+  "razlog": "iznos od 30 mlrd. usmjerenih dolara i „milijuni života” nemaju izvora",
+  "izvor": "bez izvora"
+ },
+ {
+  "f": "poglavlje07.js",
+  "staro": "GiveWell. Mreže protiv malarije imaju 1000× veći impact od emocionalno bližeg dobročinstva.",
+  "novo": "GiveWell. Mreže protiv malarije imaju znatno veći impact od emocionalno bližeg dobročinstva.",
+  "razlog": "brojka nema izvora",
+  "izvor": "bez izvora"
+ },
+ {
+  "f": "poglavlje07.js",
+  "staro": ", $30+ milijardi,",
+  "novo": ",",
+  "razlog": "iznos od 30 mlrd. nema izvora",
+  "izvor": "bez izvora"
+ },
+ {
+  "f": "poglavlje07.js",
+  "staro": "\\\"Persons, Character and Morality\\\" (1973)",
+  "novo": "\\\"A Critique of Utilitarianism\\\" (1973)",
+  "razlog": "negativna odgovornost je iz „A Critique of Utilitarianism” (1973.)",
+  "izvor": "https://plato.stanford.edu/entries/williams-bernard/"
+ },
+ {
+  "f": "poglavlje07.js",
+  "staro": ". $30+ milijardi usmjereno kroz",
+  "novo": ". Milijarde dolara usmjerene kroz",
+  "razlog": "iznos od 30 mlrd. nema izvora",
+  "izvor": "bez izvora"
+ },
+ {
+  "f": "poglavlje08.js",
+  "staro": " 28. listopada 1945.",
+  "novo": " 29. listopada 1945.",
+  "razlog": "predavanje u Club Maintenant održano je 29. 10. 1945.",
+  "izvor": "https://en.wikipedia.org/wiki/Existentialism_Is_a_Humanism"
+ },
+ {
+  "f": "poglavlje08.js",
+  "staro": " 28. listopada 1945,",
+  "novo": " 29. listopada 1945,",
+  "razlog": "predavanje u Club Maintenant održano je 29. 10. 1945.",
+  "izvor": "https://en.wikipedia.org/wiki/Existentialism_Is_a_Humanism"
+ },
+ {
+  "f": "poglavlje08.js",
+  "staro": " (~40% klinička anksioznost)",
+  "novo": "",
+  "razlog": "postotak kliničke anksioznosti nema izvora",
+  "izvor": "bez izvora"
+ },
+ {
+  "f": "poglavlje10.js",
+  "staro": "<strong>AI dijagnoza</strong> nadmašuje radiologe",
+  "novo": "<strong>AI dijagnoza</strong> u pojedinim zadacima dostiže liječnike",
+  "razlog": "Esteva 2017. pokazuje razinu dermatologa, ne nadmašivanje; tvrdnja vrijedi samo za pojedine zadatke",
+  "izvor": "https://www.nature.com/articles/nature21056"
+ },
+ {
+  "f": "poglavlje10.js",
+  "staro": ", Portugal (2023). <br>",
+  "novo": ". Portugal je zakon donio 2023, ali se ne primjenjuje (Ustavni sud 2025. osporio dio odredaba).<br>",
+  "razlog": "zakon 22/2023 nije se primjenjivao: nije donesen provedbeni propis, a Ustavni je sud 2025. dio odredaba proglasio neustavnima",
+  "izvor": "https://portugaldecoded.substack.com/p/constitutional-court-strikes-down ; https://rr.pt/noticia/politica/2026/05/01/governo-mantem-falta-de-seguranca-juridica-para-avancar-com-regulamentacao-da-eutanasia/469089/"
+ },
+ {
+  "f": "poglavlje10.js",
+  "staro": "(Dignitas — 1980-te)",
+  "novo": "(Exit od 1982, Dignitas od 1998)",
+  "razlog": "Dignitas je osnovan 1998., Exit 1982.",
+  "izvor": "https://en.wikipedia.org/wiki/Dignitas_(non-profit_organisation) ; https://exit.ch/"
+ },
+ {
+  "f": "poglavlje10.js",
+  "staro": "algoritmi nadmašuju radiologe",
+  "novo": "algoritmi uz bok liječnicima",
+  "razlog": "Esteva 2017. pokazuje razinu dermatologa, ne nadmašivanje; tvrdnja vrijedi samo za pojedine zadatke",
+  "izvor": "https://www.nature.com/articles/nature21056"
+ },
+ {
+  "f": "poglavlje10.js",
+  "staro": "algoritmi nadmašuju liječnike u specifičnim dijagnostičkim zadacima",
+  "novo": "algoritmi u pojedinim dijagnostičkim zadacima dostižu razinu liječnika",
+  "razlog": "Esteva 2017. pokazuje razinu dermatologa, ne nadmašivanje; tvrdnja vrijedi samo za pojedine zadatke",
+  "izvor": "https://www.nature.com/articles/nature21056"
+ },
+ {
+  "f": "poglavlje10.js",
+  "staro": "<em>slippery slope nije se ostvario</em>; stope ostaju stabilne, ~4% smrti je MAID, većina su terminalni karcinomi.",
+  "novo": "udio eutanazije u svim smrtima raste (5,8% u 2024.), a najčešća je dijagnoza rak; je li to <em>slippery slope</em>, sporno je.",
+  "razlog": "udio je porastao s 5,4 % (2023.) na 5,8 % (2024.) i 6 % (2025.), pa nije ni stabilan ni oko 4 %",
+  "izvor": "https://nltimes.nl/2026/03/26/10341-euthanasia-deaths-last-year-38-fifth-fewer-mental-health-related-requests ; https://nltimes.nl/2025/03/24/nearly-10000-opted-euthanasia-2024-10-2023"
+ },
+ {
+  "f": "poglavlje10.js",
+  "staro": "čak ako empirijski podatak iz Nizozemske ne pokazuje",
+  "novo": "čak ako podaci iz Nizozemske ne dokazuju",
+  "razlog": "udio je porastao s 5,4 % (2023.) na 5,8 % (2024.) i 6 % (2025.), pa nije ni stabilan ni oko 4 %",
+  "izvor": "https://nltimes.nl/2026/03/26/10341-euthanasia-deaths-last-year-38-fifth-fewer-mental-health-related-requests ; https://nltimes.nl/2025/03/24/nearly-10000-opted-euthanasia-2024-10-2023"
+ },
+ {
+  "f": "poglavlje10.js",
+  "staro": "<em>Beta-talasemija</em> (Casgevy 2023)",
+  "novo": "<em>Beta-talasemija</em> (Casgevy, FDA 2024)",
+  "razlog": "FDA je Casgevy za beta-talasemiju odobrila 16. 1. 2024.",
+  "izvor": "https://www.statnews.com/2024/01/16/fda-approval-beta-thalassemia-casgevy/"
+ },
+ {
+  "f": "poglavlje10.js",
+  "staro": "doktorima (Mengele, Brandt, Brack —",
+  "novo": "doktorima (Brandt, Brack —",
+  "razlog": "Mengeleu nije suđeno; od 23 optuženika 20 su bili liječnici",
+  "izvor": "https://encyclopedia.ushmm.org/content/en/article/the-doctors-trial-the-medical-case-of-the-subsequent-nuremberg-proceedings"
+ },
+ {
+  "f": "poglavlje10.js",
+  "staro": "Casgevy (2023, FDA) za sickle cell anemia i beta-talasemiju",
+  "novo": "Casgevy (FDA: 2023. za anemiju srpastih stanica, 2024. za beta-talasemiju)",
+  "razlog": "FDA je Casgevy za beta-talasemiju odobrila 16. 1. 2024.",
+  "izvor": "https://www.statnews.com/2024/01/16/fda-approval-beta-thalassemia-casgevy/"
+ },
+ {
+  "f": "poglavlje10.js",
+  "staro": "sudilo je 23 nacističkih liječnika (Mengele, Brandt, Brack i drugi)",
+  "novo": "sudilo se 23 optuženika, od kojih 20 liječnika (Karl Brandt i drugi; Mengele je izbjegao suđenje),",
+  "razlog": "Mengeleu nije suđeno; od 23 optuženika 20 su bili liječnici",
+  "izvor": "https://encyclopedia.ushmm.org/content/en/article/the-doctors-trial-the-medical-case-of-the-subsequent-nuremberg-proceedings"
+ },
+ {
+  "f": "poglavlje10.js",
+  "staro": "Habermas</strong> (1929-)",
+  "novo": "Habermas</strong> (1929-2026)",
+  "razlog": "Habermas je umro 14. 3. 2026.",
+  "izvor": "https://www.pbs.org/newshour/world/influential-german-philosopher-jurgen-habermas-dies-at-96"
+ },
+ {
+  "f": "poglavlje10.js",
+  "staro": "legalizacija) do Portugala 2023. (najsuvremenija), 10",
+  "novo": "legalizacija) do Španjolske 2021. (Portugal je zakon donio 2023, ali se ne primjenjuje), 10",
+  "razlog": "zakon 22/2023 nije se primjenjivao: nije donesen provedbeni propis, a Ustavni je sud 2025. dio odredaba proglasio neustavnima",
+  "izvor": "https://portugaldecoded.substack.com/p/constitutional-court-strikes-down ; https://rr.pt/noticia/politica/2026/05/01/governo-mantem-falta-de-seguranca-juridica-para-avancar-com-regulamentacao-da-eutanasia/469089/"
+ },
+ {
+  "f": "poglavlje10.js",
+  "staro": "stope ostaju stabilne (~4% smrti je MAID), većina su terminalni karcinomi, slippery slope <em>nije se ostvario</em>.",
+  "novo": "udio u svim smrtima raste (5,8% u 2024.), najčešća je dijagnoza rak, a zagovornici ističu strogi nadzor.",
+  "razlog": "udio je porastao s 5,4 % (2023.) na 5,8 % (2024.) i 6 % (2025.), pa nije ni stabilan ni oko 4 %",
+  "izvor": "https://nltimes.nl/2026/03/26/10341-euthanasia-deaths-last-year-38-fifth-fewer-mental-health-related-requests ; https://nltimes.nl/2025/03/24/nearly-10000-opted-euthanasia-2024-10-2023"
+ },
+ {
+  "f": "poglavlje10.js",
+  "staro": "Switzerland Dignitas funkcionira od 1980-ih bez skandala",
+  "novo": "U Švicarskoj asistirani suicid omogućuju Exit (od 1982) i Dignitas (od 1998)",
+  "razlog": "Dignitas je osnovan 1998.; „bez skandala” nije točna ni provjerljiva tvrdnja",
+  "izvor": "https://en.wikipedia.org/wiki/Dignitas_(non-profit_organisation) ; https://exit.ch/"
+ },
+ {
+  "f": "poglavlje10.js",
+  "staro": ", Portugal (2023). <strong>(2)",
+  "novo": ". Portugal je zakon donio 2023, ali se ne primjenjuje. <strong>(2)",
+  "razlog": "zakon 22/2023 nije se primjenjivao: nije donesen provedbeni propis, a Ustavni je sud 2025. dio odredaba proglasio neustavnima",
+  "izvor": "https://portugaldecoded.substack.com/p/constitutional-court-strikes-down ; https://rr.pt/noticia/politica/2026/05/01/governo-mantem-falta-de-seguranca-juridica-para-avancar-com-regulamentacao-da-eutanasia/469089/"
+ },
+ {
+  "f": "poglavlje10.js",
+  "staro": "zakon iz 2001. dopušta DNR + palijativnu sedaciju, ali ne aktivnu eutanaziju. Javna debata raste — udruga <em>Eutanazija</em> traži promjenu.",
+  "novo": "Zakon o zaštiti prava pacijenata (NN 169/2004) priznaje pravo na odbijanje postupka, a aktivna eutanazija je zabranjena.",
+  "razlog": "zakon je iz 2004., ne 2001.; udruga se ne može potvrditi",
+  "izvor": "https://www.zakon.hr/z/255/zakon-o-zastiti-prava-pacijenata"
+ },
+ {
+  "f": "poglavlje10.js",
+  "staro": "<em>kronične bolesti, mentalne bolesti, čak siromašne</em>",
+  "novo": "<em>kronične bolesti</em>; proširenje na same mentalne bolesti odgođeno je do 2027",
+  "razlog": "mentalna bolest kao jedini razlog još je isključena (odgoda do 17. 3. 2027.)",
+  "izvor": "https://lop.parl.ca/en/researchpublications/201943e"
+ },
+ {
+  "f": "poglavlje10.js",
+  "staro": "20+ godina pokazuje da slippery slope nije se ostvario",
+  "novo": "20+ godina pokazuje da je moguć strogo nadziran sustav",
+  "razlog": "udio je porastao s 5,4 % (2023.) na 5,8 % (2024.) i 6 % (2025.), pa nije ni stabilan ni oko 4 %",
+  "izvor": "https://nltimes.nl/2026/03/26/10341-euthanasia-deaths-last-year-38-fifth-fewer-mental-health-related-requests ; https://nltimes.nl/2025/03/24/nearly-10000-opted-euthanasia-2024-10-2023"
+ },
+ {
+  "f": "poglavlje10.js",
+  "staro": "(Mengele, Brandt — eksperimenti u Auschwitzu)",
+  "novo": "(Karl Brandt i drugi — eksperimenti u logorima)",
+  "razlog": "Mengeleu nije suđeno; od 23 optuženika 20 su bili liječnici",
+  "izvor": "https://encyclopedia.ushmm.org/content/en/article/the-doctors-trial-the-medical-case-of-the-subsequent-nuremberg-proceedings"
+ },
+ {
+  "f": "poglavlje10.js",
+  "staro": "23 nacistička liječnika za eksperimente na zatvorenicima",
+  "novo": "23 optuženika (20 liječnika) zbog eksperimenata na zatvorenicima",
+  "razlog": "Mengeleu nije suđeno; od 23 optuženika 20 su bili liječnici",
+  "izvor": "https://encyclopedia.ushmm.org/content/en/article/the-doctors-trial-the-medical-case-of-the-subsequent-nuremberg-proceedings"
+ },
+ {
+  "f": "poglavlje10.js",
+  "staro": "Španjolska 2021, Portugal 2023)",
+  "novo": "Španjolska 2021)",
+  "razlog": "zakon 22/2023 nije se primjenjivao: nije donesen provedbeni propis, a Ustavni je sud 2025. dio odredaba proglasio neustavnima",
+  "izvor": "https://portugaldecoded.substack.com/p/constitutional-court-strikes-down ; https://rr.pt/noticia/politica/2026/05/01/governo-mantem-falta-de-seguranca-juridica-para-avancar-com-regulamentacao-da-eutanasia/469089/"
+ },
+ {
+  "f": "poglavlje10.js",
+  "staro": "<em>(1) stope ostaju stabilne</em> (~4% smrti je MAID), <em>(2) većina su terminalni karcinomi</em>, <em>(3) slippery slope nije se ostvario na empirijskoj razini</em>",
+  "novo": "<em>(1) udio u svim smrtima raste</em> (5,8% u 2024.), <em>(2) najčešća je dijagnoza rak</em>, <em>(3) sporno je znači li rast slippery slope</em>",
+  "razlog": "udio je porastao s 5,4 % (2023.) na 5,8 % (2024.) i 6 % (2025.), pa nije ni stabilan ni oko 4 %",
+  "izvor": "https://nltimes.nl/2026/03/26/10341-euthanasia-deaths-last-year-38-fifth-fewer-mental-health-related-requests ; https://nltimes.nl/2025/03/24/nearly-10000-opted-euthanasia-2024-10-2023"
+ },
+ {
+  "f": "poglavlje10.js",
+  "staro": "Španjolska 2021, Portugal 2023. <strong>Pouka",
+  "novo": "Španjolska 2021 (portugalski zakon iz 2023. ne primjenjuje se). <strong>Pouka",
+  "razlog": "zakon 22/2023 nije se primjenjivao: nije donesen provedbeni propis, a Ustavni je sud 2025. dio odredaba proglasio neustavnima",
+  "izvor": "https://portugaldecoded.substack.com/p/constitutional-court-strikes-down ; https://rr.pt/noticia/politica/2026/05/01/governo-mantem-falta-de-seguranca-juridica-para-avancar-com-regulamentacao-da-eutanasia/469089/"
+ },
+ {
+  "f": "poglavlje10.js",
+  "staro": "mentalne bolesti (planiran 2024, odgođen)",
+  "novo": "mentalne bolesti (planirano 2024, odgođeno do 2027)",
+  "razlog": "točan rok odgode",
+  "izvor": "https://lop.parl.ca/en/researchpublications/201943e"
+ },
+ {
+  "f": "poglavlje10.js",
+  "staro": "Slučaj Amy Lou Archambault (2022) — žena s MS-om koja je tražila MAID jer nije mogla pronaći dostupan stan; oduzela se od inicijative nakon medijskog pritiska.",
+  "novo": "Poznat je slučaj Sophije (2022) — 51-godišnjakinje s višestrukom kemijskom osjetljivošću koja je MAID dobila nakon neuspješne potrage za odgovarajućim stanom.",
+  "razlog": "imenovani slučaj ne može se potvrditi; dokumentiran je slučaj „Sophia”",
+  "izvor": "https://cjds.uwaterloo.ca/index.php/cjds/article/download/1121/1280/3903"
+ },
+ {
+  "f": "poglavlje10.js",
+  "staro": "<strong>Hrvatska zakon iz 2001.</strong> (Zakon o pravima pacijenata) dopušta DNR + palijativnu sedaciju, ali ne aktivnu eutanaziju ni asistirani suicid.",
+  "novo": "<strong>Zakon o zaštiti prava pacijenata</strong> (NN 169/2004) priznaje pravo na odbijanje postupka, ali aktivna eutanazija nije dopuštena, a asistirani suicid nije zakonski uređen.",
+  "razlog": "zakon je iz 2004., ne 2001.",
+  "izvor": "https://www.zakon.hr/z/255/zakon-o-zastiti-prava-pacijenata"
+ },
+ {
+  "f": "poglavlje10.js",
+  "staro": "(1-8 godina zatvora)",
+  "novo": "(do tri godine zatvora)",
+  "razlog": "KZ čl. 112. st. 3.: usmrćenje na zahtjev iz suosjećanja — zatvor do tri godine",
+  "izvor": "https://www.zakon.hr/z/98/kazneni-zakon"
+ },
+ {
+  "f": "poglavlje10.js",
+  "staro": "udruga <em>Eutanazija</em> (osnovana 2019) traži zakonsku promjenu; podržava ju oko 60% građana po anketama (2023).",
+  "novo": "zagovornici ističu autonomiju pacijenta, a protivnici zaštitu života.",
+  "razlog": "udruga i anketa ne mogu se potvrditi",
+  "izvor": "bez izvora"
+ },
+ {
+  "f": "poglavlje10.js",
+  "staro": "Hrvatska je 86% katolička",
+  "novo": "prema popisu iz 2021. katolika je oko 79%",
+  "razlog": "86,28 % je podatak iz 2011.; popis 2021. bilježi 78,97 %",
+  "izvor": "https://podaci.dzs.hr/2021/hr/39849"
+ },
+ {
+  "f": "poglavlje10.js",
+  "staro": "Belgija, Španjolska, Portugal — pro",
+  "novo": "Belgija, Španjolska — pro",
+  "razlog": "zakon 22/2023 nije se primjenjivao: nije donesen provedbeni propis, a Ustavni je sud 2025. dio odredaba proglasio neustavnima",
+  "izvor": "https://portugaldecoded.substack.com/p/constitutional-court-strikes-down ; https://rr.pt/noticia/politica/2026/05/01/governo-mantem-falta-de-seguranca-juridica-para-avancar-com-regulamentacao-da-eutanasia/469089/"
+ },
+ {
+  "f": "poglavlje10.js",
+  "staro": "eutanazije) do Portugala 2023. (najsuvremenija), <",
+  "novo": "eutanazije) do Španjolske 2021. (Portugal je zakon donio 2023, ali se ne primjenjuje), <",
+  "razlog": "zakon 22/2023 nije se primjenjivao: nije donesen provedbeni propis, a Ustavni je sud 2025. dio odredaba proglasio neustavnima",
+  "izvor": "https://portugaldecoded.substack.com/p/constitutional-court-strikes-down ; https://rr.pt/noticia/politica/2026/05/01/governo-mantem-falta-de-seguranca-juridica-para-avancar-com-regulamentacao-da-eutanasia/469089/"
+ },
+ {
+  "f": "poglavlje10.js",
+  "staro": "Nizozemska 2002 → Portugal 2023",
+  "novo": "Nizozemska 2002 → Španjolska 2021",
+  "razlog": "zakon 22/2023 nije se primjenjivao: nije donesen provedbeni propis, a Ustavni je sud 2025. dio odredaba proglasio neustavnima",
+  "izvor": "https://portugaldecoded.substack.com/p/constitutional-court-strikes-down ; https://rr.pt/noticia/politica/2026/05/01/governo-mantem-falta-de-seguranca-juridica-para-avancar-com-regulamentacao-da-eutanasia/469089/"
+ },
+ {
+  "f": "poglavlje10.js",
+  "staro": "pokazuje da slippery slope nije se ostvario na društvenoj razini; ~4% smrti je MAID, većina terminalni karcinomi",
+  "novo": "pokazuje da je strog nadzor moguć; udio u svim smrtima ipak raste (5,8% u 2024.), a najčešća je dijagnoza rak",
+  "razlog": "udio je porastao s 5,4 % (2023.) na 5,8 % (2024.) i 6 % (2025.), pa nije ni stabilan ni oko 4 %",
+  "izvor": "https://nltimes.nl/2026/03/26/10341-euthanasia-deaths-last-year-38-fifth-fewer-mental-health-related-requests ; https://nltimes.nl/2025/03/24/nearly-10000-opted-euthanasia-2024-10-2023"
+ },
+ {
+  "f": "poglavlje10.js",
+  "staro": "rizike preširokih kriterija (siromaštvo, mentalne bolesti)",
+  "novo": "rizike preširokih kriterija",
+  "razlog": "siromaštvo i mentalna bolest nisu kriteriji",
+  "izvor": "https://lop.parl.ca/en/researchpublications/201943e"
+ },
+ {
+  "f": "poglavlje10.js",
+  "staro": "Španjolska 2021, Portugal 2023, Hrvatska 2001 zakon",
+  "novo": "Španjolska 2021, Hrvatska NN 169/2004",
+  "razlog": "zakon 22/2023 nije se primjenjivao: nije donesen provedbeni propis, a Ustavni je sud 2025. dio odredaba proglasio neustavnima",
+  "izvor": "https://portugaldecoded.substack.com/p/constitutional-court-strikes-down ; https://rr.pt/noticia/politica/2026/05/01/governo-mantem-falta-de-seguranca-juridica-para-avancar-com-regulamentacao-da-eutanasia/469089/"
+ },
+ {
+  "f": "poglavlje10.js",
+  "staro": "Trial (Mengele, Brandt, Brack —",
+  "novo": "Trial (Brandt, Brack —",
+  "razlog": "Mengeleu nije suđeno; od 23 optuženika 20 su bili liječnici",
+  "izvor": "https://encyclopedia.ushmm.org/content/en/article/the-doctors-trial-the-medical-case-of-the-subsequent-nuremberg-proceedings"
+ },
+ {
+  "f": "poglavlje10.js",
+  "staro": ", Portugal (2023). Asistirani",
+  "novo": ". Asistirani",
+  "razlog": "zakon 22/2023 nije se primjenjivao: nije donesen provedbeni propis, a Ustavni je sud 2025. dio odredaba proglasio neustavnima",
+  "izvor": "https://portugaldecoded.substack.com/p/constitutional-court-strikes-down ; https://rr.pt/noticia/politica/2026/05/01/governo-mantem-falta-de-seguranca-juridica-para-avancar-com-regulamentacao-da-eutanasia/469089/"
+ },
+ {
+  "f": "poglavlje11.js",
+  "staro": "(95% mesa u SAD-u + EU iz tvorničke proizvodnje)",
+  "novo": "(većina mesa u SAD-u i EU iz intenzivnog uzgoja)",
+  "razlog": "postotak nema izvora",
+  "izvor": "bez izvora"
+ },
+ {
+  "f": "poglavlje11.js",
+  "staro": "COP26 Glasgow 2021 (loss and damage), COP28",
+  "novo": "COP26 Glasgow 2021 (postupno smanjenje uporabe ugljena), COP27 Sharm el-Sheikh 2022 (fond za gubitke i štetu), COP28",
+  "razlog": "fond za gubitke i štetu dogovoren je na COP27 (2022.)",
+  "izvor": "https://unfccc.int/loss-and-damage-fund-joint-interim-secretariat"
+ },
+ {
+  "f": "poglavlje11.js",
+  "staro": "Intergovernmental Panel on Biodiversity Services",
+  "novo": "Međuvladina platforma o bioraznolikosti i uslugama ekosustava",
+  "razlog": "pogrešan naziv IPBES-a",
+  "izvor": "https://www.ipbes.net/global-assessment"
+ },
+ {
+  "f": "poglavlje11.js",
+  "staro": "<em>1000 puta veća</em> od prirodne",
+  "novo": "<em>desecima do stotinama puta veća</em> od prosjeka u posljednjih 10 milijuna godina",
+  "razlog": "IPBES 2019. navodi najmanje desetke do stotine puta",
+  "izvor": "https://www.ipbes.net/global-assessment"
+ },
+ {
+  "f": "poglavlje11.js",
+  "staro": " Pekleni Donja Stubica — Greta Thunberg \\\"Fridays for Future\\\" hrvatski ogranak.",
+  "novo": "",
+  "razlog": "organizacija se ne može potvrditi",
+  "izvor": "bez izvora"
+ },
+ {
+  "f": "poglavlje11.js",
+  "staro": "95% mesa u SAD-u i EU dolazi iz <em>tvorničke proizvodnje</em> — pilići u kavezima 0,06 m²,",
+  "novo": "Većina mesa u SAD-u i EU dolazi iz <em>tvorničke proizvodnje</em> — životinje na vrlo malom prostoru,",
+  "razlog": "postotak nema izvora; tovni se pilići u EU uglavnom ne drže u kavezima",
+  "izvor": "https://www.lovguiden.dk/en/det-offentlige/europa-kommissionen-press-corner/2026-12-09-eu-commission-proposes-cage-ban-for-hens-and-end-to-killing-of-male-chicks"
+ },
+ {
+  "f": "poglavlje11.js",
+  "staro": "— EU 2027 zabrana kaveznog uzgoja.",
+  "novo": "— prijedlog EU-a o zabrani kaveza (2026).",
+  "razlog": "zabrana kaveza 2027. nije na snazi: Komisija je prijedlog objavila tek 9. 12. 2026., s prijelaznim rokom od 12 godina",
+  "izvor": "https://brusselssignal.eu/2026/12/european-commission-proposes-poultry-cage-ban-and-end-to-male-chick-culling/ ; https://citizens-initiative.europa.eu/reply-and-follow-end-cage-age-european-citizens-initiative_en"
+ },
+ {
+  "f": "poglavlje11.js",
+  "staro": "prosjek SAD-Amerikanca tijekom života izaziva smrt ~7000 životinja kroz prehranu (FAO podaci). Globalno:",
+  "novo": "globalno se za hranu ubije više od",
+  "razlog": "brojka ~7000 nije podatak FAO-a",
+  "izvor": "bez izvora"
+ },
+ {
+  "f": "poglavlje11.js",
+  "staro": "<em>70 milijardi kopnenih životinja godišnje</em> ubijenih za hranu (90% iz factory farminga). Singer u \\\"Practical Ethics\\\" (1979): industrijalizacija mesa je \\\"moralno katastrofa naših vremena, analogno robovstvu\\\".",
+  "novo": "<em>70 milijardi kopnenih životinja godišnje</em>, velikim dijelom iz intenzivnog uzgoja. Singer intenzivni uzgoj smatra jednim od najvećih moralnih problema našeg doba.",
+  "razlog": "postotak 90 % bez izvora; navodni citat nije potvrđen u Practical Ethics",
+  "izvor": "bez izvora"
+ },
+ {
+  "f": "poglavlje11.js",
+  "staro": "<strong>EU 2027</strong> zabrana kaveznog uzgoja kokoši nesilica (postupna implementacija); <em>End the Cage Age</em> inicijativa (1.4 milijuna potpisa, prva uspješna EU ECI 2018)",
+  "novo": "<strong>Europska komisija</strong> u prosincu 2026. predložila je zabranu kaveza za kokoši nesilice s dugim prijelaznim rokom; povod je građanska inicijativa <em>End the Cage Age</em> (1.4 milijuna potpisa, pokrenuta 2018)",
+  "razlog": "zabrana kaveza 2027. nije na snazi: Komisija je prijedlog objavila tek 9. 12. 2026., s prijelaznim rokom od 12 godina",
+  "izvor": "https://brusselssignal.eu/2026/12/european-commission-proposes-poultry-cage-ban-and-end-to-male-chick-culling/ ; https://citizens-initiative.europa.eu/reply-and-follow-end-cage-age-european-citizens-initiative_en"
+ },
+ {
+  "f": "poglavlje11.js",
+  "staro": "Izrael 2022, SAD FDA 2023",
+  "novo": "SAD 2023, Izrael 2024",
+  "razlog": "Izrael je odobrenje dao u siječnju 2024.",
+  "izvor": "https://www.timesofisrael.com/liveblog_entry/israel-first-in-world-to-approve-cultivated-beef-for-sale-to-general-public/"
+ },
+ {
+  "f": "poglavlje11.js",
+  "staro": " <strong>Hrvatska kontekst</strong>: 2024 godina hrvatski potrošačsko-istraživački pokazatelj — 8% Hrvata se izjasnilo kao vegetarijanci/vegani (prema 4% 2018); rast 100% u 6 godina.",
+  "novo": "",
+  "razlog": "neprovjerljiv podatak",
+  "izvor": "bez izvora"
+ },
+ {
+  "f": "poglavlje11.js",
+  "staro": " 2009, Climate Leadership Council) ",
+  "novo": " 2009) ",
+  "razlog": "Climate Leadership Council osnovan je tek 2017. i zagovara drugi prijedlog",
+  "izvor": "https://clcouncil.org/"
+ },
+ {
+  "f": "poglavlje11.js",
+  "staro": "semenja, 1 milijun vrsta u zamrznutom skladištu na 130m dubine pod ledom. Otvoren 2015 i 2022 za obnovu sirijskih i ukrajinskih semenja.",
+  "novo": "sjemena, više od milijun uzoraka u skladištu duboko u smrznutoj planini. Prvo povlačenje sjemena bilo je 2015, radi obnove zbirke iz Alepa u Siriji.",
+  "razlog": "pohranjeno je više od milijun uzoraka, ne vrsta; sjeme je u planini, ne pod ledom; povlačenja 2015. i 2017. bila su za ICARDA-u, a povlačenje za Ukrajinu 2022. nije potvrđeno",
+  "izvor": "https://www.croptrust.org/news-events/news/more-than-50000-seeds-withdrawn-from-seed-vault-1/"
+ },
+ {
+  "f": "poglavlje11.js",
+  "staro": "Hrvatske (najviše u EU); ",
+  "novo": "Hrvatske (među najvišima u EU); ",
+  "razlog": "Slovenija ima usporediv ili veći udio",
+  "izvor": "https://ec.europa.eu/eurostat/web/products-eurostat-news/-/edn-20200521-1"
+ },
+ {
+  "f": "poglavlje11.js",
+  "staro": "EU 2027 kavezni uzgoj,",
+  "novo": "prijedlog EU-a o zabrani kaveza,",
+  "razlog": "zabrana kaveza 2027. nije na snazi: Komisija je prijedlog objavila tek 9. 12. 2026., s prijelaznim rokom od 12 godina",
+  "izvor": "https://brusselssignal.eu/2026/12/european-commission-proposes-poultry-cage-ban-and-end-to-male-chick-culling/ ; https://citizens-initiative.europa.eu/reply-and-follow-end-cage-age-european-citizens-initiative_en"
+ },
+ {
+  "f": "poglavlje11.js",
+  "staro": ", 90% iz factory farminga",
+  "novo": ", velikim dijelom iz intenzivnog uzgoja",
+  "razlog": "postotak 90 % bez izvora",
+  "izvor": "bez izvora"
+ },
+ {
+  "f": "poglavlje11.js",
+  "staro": "PETA + EU 2027 zabrana kaveznog uzgoja → izravan utjecaj",
+  "novo": "Utjecaj je vidljiv u radu udruga poput PETA-e i u raspravama o zabrani kaveza u EU",
+  "razlog": "zabrana kaveza 2027. nije na snazi: Komisija je prijedlog objavila tek 9. 12. 2026., s prijelaznim rokom od 12 godina",
+  "izvor": "https://brusselssignal.eu/2026/12/european-commission-proposes-poultry-cage-ban-and-end-to-male-chick-culling/ ; https://citizens-initiative.europa.eu/reply-and-follow-end-cage-age-european-citizens-initiative_en"
+ },
+ {
+  "f": "poglavlje11.js",
+  "staro": "(5 mj. kasnije)",
+  "novo": "(više od 6 mj. kasnije)",
+  "razlog": "od 24. 5. do 12. 12. 2015. prošlo je više od 6 mjeseci",
+  "izvor": "opće poznato"
+ },
+ {
+  "f": "poglavlje11.js",
+  "staro": "njemački original · prijevod Suhrkamp 1984",
+  "novo": "njemački original · engleski prijevod 1984",
+  "razlog": "Suhrkamp je njemački nakladnik; prijevod iz 1984. je engleski (University of Chicago Press)",
+  "izvor": "https://press.uchicago.edu/ucp/books/book/chicago/I/bo5953283.html"
+ },
+ {
+  "f": "poglavlje11.js",
+  "staro": "Bergoglio, 1936-)",
+  "novo": "Bergoglio, 1936-2025)",
+  "razlog": "papa Franjo umro je 21. 4. 2025.",
+  "izvor": "https://www.vaticannews.va/en/pope/news/2025-04/pope-francis-dies-on-easter-monday-aged-88.html"
+ },
+ {
+  "f": "poglavlje11.js",
+  "staro": ", najduža enciklika u suvremenoj povijesti",
+  "novo": "",
+  "razlog": "Fratelli tutti (2020.) ima 287 točaka",
+  "izvor": "https://www.vatican.va/content/francesco/en/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.html"
+ },
+ {
+  "f": "poglavlje11.js",
+  "staro": "Hrvatska je 86% katolička",
+  "novo": "prema popisu iz 2021. katolika je oko 79%",
+  "razlog": "86,28 % je podatak iz 2011.; popis 2021. bilježi 78,97 %",
+  "izvor": "https://podaci.dzs.hr/2021/hr/39849"
+ },
+ {
+  "f": "poglavlje11.js",
+  "staro": "premašiti će 1.5°C do 2030., a 2-3°C do 2100",
+  "novo": "vjerojatno će premašiti 1.5°C u 2030-ima, a do 2100. i 2-3°C",
+  "razlog": "AR6: prag od 1,5 °C vjerojatno se doseže u razdoblju 2021.-2040., u prvoj polovici 2030-ih",
+  "izvor": "https://www.ipcc.ch/report/ar6/syr/"
+ },
+ {
+  "f": "poglavlje11.js",
+  "staro": "\\\" (2009, Climate Leadership Council) — ",
+  "novo": "\\\" (2009) — ",
+  "razlog": "Climate Leadership Council osnovan je tek 2017. i zagovara drugi prijedlog",
+  "izvor": "https://clcouncil.org/"
+ },
+ {
+  "f": "poglavlje11.js",
+  "staro": "COP26 Glasgow 2021 (loss and damage), COP27",
+  "novo": "COP26 Glasgow 2021 (postupno smanjenje uporabe ugljena), COP27",
+  "razlog": "fond za gubitke i štetu dogovoren je na COP27 (2022.)",
+  "izvor": "https://unfccc.int/loss-and-damage-fund-joint-interim-secretariat"
+ },
+ {
+  "f": "poglavlje11.js",
+  "staro": "Glasgow 2021 (loss and damage) →",
+  "novo": "Glasgow 2021 (postupno smanjenje uporabe ugljena) →",
+  "razlog": "fond za gubitke i štetu dogovoren je na COP27 (2022.)",
+  "izvor": "https://unfccc.int/loss-and-damage-fund-joint-interim-secretariat"
+ },
+ {
+  "f": "poglavlje11.js",
+  "staro": " — najduža enciklika u suvremenoj povijesti",
+  "novo": "",
+  "razlog": "Fratelli tutti (2020.) ima 287 točaka",
+  "izvor": "https://www.vatican.va/content/francesco/en/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.html"
+ },
+ {
+  "f": "poglavlje11.js",
+  "staro": "> (2009, Climate Leadership Council) — ",
+  "novo": "> (2009) — ",
+  "razlog": "Climate Leadership Council osnovan je tek 2017. i zagovara drugi prijedlog",
+  "izvor": "https://clcouncil.org/"
+ },
+ {
+  "f": "poglavlje11.js",
+  "staro": " (najviše u EU).",
+  "novo": " (među najvišima u EU).",
+  "razlog": "Slovenija ima usporediv ili veći udio",
+  "izvor": "https://ec.europa.eu/eurostat/web/products-eurostat-news/-/edn-20200521-1"
+ },
+ {
+  "f": "poglavlje11.js",
+  "staro": "— cilj 36.6% OIE do 2030; ETS već",
+  "novo": "— cilj 42.5% OIE do 2030; ETS već",
+  "razlog": "ažurirani NECP iz 2025. povisio je cilj na 42,5 %",
+  "izvor": "https://balkangreenenergynews.com/croatia-raises-2030-renewables-target-to-42-5"
+ },
+ {
+  "f": "poglavlje11.js",
+  "staro": " <em>Pekleni Donja Stubica</em> — hrvatski ogranak Fridays for Future.",
+  "novo": "",
+  "razlog": "organizacija se ne može potvrditi",
+  "izvor": "bez izvora"
+ },
+ {
+  "f": "poglavlje11.js",
+  "staro": "premašiti će 1.5°C do 2030;",
+  "novo": "vjerojatno će premašiti 1.5°C u 2030-ima;",
+  "razlog": "AR6: prag od 1,5 °C vjerojatno se doseže u razdoblju 2021.-2040., u prvoj polovici 2030-ih",
+  "izvor": "https://www.ipcc.ch/report/ar6/syr/"
+ },
+ {
+  "f": "poglavlje11.js",
+  "staro": "(1.5°C do 2030, 1M",
+  "novo": "(1.5°C u 2030-ima, 1M",
+  "razlog": "AR6: prag od 1,5 °C vjerojatno se doseže u razdoblju 2021.-2040., u prvoj polovici 2030-ih",
+  "izvor": "https://www.ipcc.ch/report/ar6/syr/"
+ },
+ {
+  "f": "poglavlje11.js",
+  "staro": "> (2009, Climate Leadership Council) varijanta",
+  "novo": "> (2009) varijanta",
+  "razlog": "Climate Leadership Council osnovan je tek 2017. i zagovara drugi prijedlog",
+  "izvor": "https://clcouncil.org/"
+ },
+ {
+  "f": "poglavlje11.js",
+  "staro": "NECP cilj 36.6% OIE do 2030; ETS već",
+  "novo": "NECP cilj 42.5% OIE do 2030; ETS već",
+  "razlog": "ažurirani NECP iz 2025. povisio je cilj na 42,5 %",
+  "izvor": "https://balkangreenenergynews.com/croatia-raises-2030-renewables-target-to-42-5"
+ },
+ {
+  "f": "poglavlje11.js",
+  "staro": "% (najviše u EU); ",
+  "novo": "% (među najvišima u EU); ",
+  "razlog": "Slovenija ima usporediv ili veći udio",
+  "izvor": "https://ec.europa.eu/eurostat/web/products-eurostat-news/-/edn-20200521-1"
+ },
+ {
+  "f": "poglavlje11.js",
+  "staro": "(36.6% OIE do 2030)",
+  "novo": "(42.5% OIE do 2030)",
+  "razlog": "ažurirani NECP iz 2025. povisio je cilj na 42,5 %",
+  "izvor": "https://balkangreenenergynews.com/croatia-raises-2030-renewables-target-to-42-5"
+ },
+ {
+  "f": "poglavlje11.js",
+  "staro": "+ EU 2027 zabrana kaveznog uzgoja.",
+  "novo": "+ prijedlog EU-a o zabrani kaveza.",
+  "razlog": "zabrana kaveza 2027. nije na snazi: Komisija je prijedlog objavila tek 9. 12. 2026., s prijelaznim rokom od 12 godina",
+  "izvor": "https://brusselssignal.eu/2026/12/european-commission-proposes-poultry-cage-ban-and-end-to-male-chick-culling/ ; https://citizens-initiative.europa.eu/reply-and-follow-end-cage-age-european-citizens-initiative_en"
+ },
+ {
+  "f": "poglavlje11.js",
+  "staro": " (90% iz factory farminga). Posljedice",
+  "novo": ", velikim dijelom iz intenzivnog uzgoja. Posljedice",
+  "razlog": "postotak 90 % bez izvora",
+  "izvor": "bez izvora"
+ },
+ {
+  "f": "poglavlje11.js",
+  "staro": "\\\" (2009, Climate Leadership Council) varijante",
+  "novo": "\\\" (2009) varijante",
+  "razlog": "Climate Leadership Council osnovan je tek 2017. i zagovara drugi prijedlog",
+  "izvor": "https://clcouncil.org/"
+ },
+ {
+  "f": "poglavlje12.js",
+  "staro": "p>\",\n  \"\",\n  \"    <div class=\\\"box-key\\\">\",\n  \"      <div class=\\\"box-key-lbl\\\">⭐ Bayles 3 nužne značajke profesije · kanonski test</div>\",\n  \"      <div class=\\\"box-key-txt\\\"><strong>Michael Bayles · Professional Ethics · 1981</strong> postavio je <em>kanonski test</em> za razlikovanje <em>profesije</em> od <em>zanimanja</em>. <strong>3 nužne značajke</strong>: <em>(1) Ekstenzivno obrazovanje</em> · 5-8 godina formalnog studija + kontinuirano usavršavanje (CME, CLE, CPE). <em>(2) Intelektualne vještine</em> · primjena teorijskog znanja na pojedinačne slučajeve, ne mehanički postupak. <em>(3) Bitne društvene usluge</em> · djelatnosti od kojih ovisi život/zdravlje/pravo/sigurnost zajednice. <strong>Izvedene (sekundarne) značajke</strong> · autonomija, monopol, licenciranje i etička samoregulacija (vlastiti kod + disciplinski postupci: HLK 1903, HOK 1929, HND 1910, HKI 1991). <strong>Empirijska primjena</strong>: liječništvo + pravo + novinarstvo + inženjerstvo pokrivaju sva 4 kriterija; nastavnička struka 3/4 (slabija samoregulacija); IT 2/4 (slaba samoregulacija + nepostojeći kod). <strong>Hrvatska kontekst</strong>: 4 strukovne komore + Etička povjerenstva po regulativi NN 121/2003.</div>\",",
+  "novo": "p>\",\n  \"\",\n  \"    <div class=\\\"box-key\\\">\",\n  \"      <div class=\\\"box-key-lbl\\\">⭐ Bayles 3 nužne značajke profesije · kanonski test</div>\",\n  \"      <div class=\\\"box-key-txt\\\"><strong>Michael Bayles · Professional Ethics · 1981</strong> postavio je <em>kanonski test</em> za razlikovanje <em>profesije</em> od <em>zanimanja</em>. <strong>3 nužne značajke</strong>: <em>(1) Ekstenzivno obrazovanje</em> · 5-8 godina formalnog studija + kontinuirano usavršavanje (CME, CLE, CPE). <em>(2) Intelektualne vještine</em> · primjena teorijskog znanja na pojedinačne slučajeve, ne mehanički postupak. <em>(3) Bitne društvene usluge</em> · djelatnosti od kojih ovisi život/zdravlje/pravo/sigurnost zajednice. <strong>Izvedene (sekundarne) značajke</strong> · autonomija, monopol, licenciranje i etička samoregulacija (vlastiti kod + disciplinski postupci: HLK 1903, HOK 1929, HND 1910, HKI 1991). <strong>Empirijska primjena</strong>: liječništvo + pravo + novinarstvo + inženjerstvo pokrivaju sva 4 kriterija; nastavnička struka 3/4 (slabija samoregulacija); IT 2/4 (slaba samoregulacija + nepostojeći kod). <strong>Hrvatska kontekst</strong>: strukovne komore imaju etičke kodekse i disciplinske postupke (za liječnike Zakon o liječništvu, NN 121/2003).</div>\",",
+  "razlog": "HND je udruga, ne komora, a NN 121/2003 je Zakon o liječništvu i vrijedi samo za liječnike",
+  "izvor": "https://www.zakon.hr/z/405/zakon-o-lijecnistvu"
+ },
+ {
+  "f": "poglavlje12.js",
+  "staro": "21-godišnja studentica",
+  "novo": "20-godišnja studentica",
+  "razlog": "Tarasoff je imala 20 godina",
+  "izvor": "https://en.wikipedia.org/wiki/Tarasoff_v._Regents_of_the_University_of_California"
+ },
+ {
+  "f": "poglavlje12.js",
+  "staro": "svom psihijatru (Dr. Lawrence Moore) da planira ubiti Tatianu. Psihijatar obavijestio",
+  "novo": "svom psihologu (Dr. Lawrence Moore) da planira ubiti Tatianu. Psiholog je obavijestio",
+  "razlog": "Lawrence Moore bio je psiholog, ne psihijatar",
+  "izvor": "https://en.wikipedia.org/wiki/Tarasoff_v._Regents_of_the_University_of_California"
+ },
+ {
+  "f": "poglavlje12.js",
+  "staro": "GDPR + Zakon o pravima pacijenata — tajnost može biti prekršena za zaštitu treće osobe (čl. 26 ZPP)",
+  "novo": "povjerljivost jamči čl. 25 Zakona o zaštiti prava pacijenata, a liječnik tajnu smije otkriti samo uz odobrenje pacijenta ili kad to propisuje poseban zakon (čl. 21 Zakona o liječništvu)",
+  "razlog": "čl. 26 uređuje posjete; povjerljivost je čl. 25, a liječnička tajna čl. 21 Zakona o liječništvu, bez izričite iznimke za treću osobu",
+  "izvor": "https://www.zakon.hr/z/405/zakon-o-lijecnistvu ; https://www.zakon.hr/z/255/zakon-o-zastiti-prava-pacijenata"
+ },
+ {
+  "f": "poglavlje12.js",
+  "staro": "Tijela pronađena tek u prosincu 1973 (jedno) i ožujak 1974 (drugo) — kad je Garrow odlučio iskoristiti tajnu kao pregovaračku polugu.",
+  "novo": "Tijela su pronađena mjesecima poslije, a javnost je tek na suđenju 1974. doznala da su branitelji za njih znali.",
+  "razlog": "smrt Belgea 1981. „u depresiji” i razlozi otkrića tijela ne mogu se potvrditi",
+  "izvor": "https://en.wikipedia.org/wiki/Buried_Bodies_Case"
+ },
+ {
+  "f": "poglavlje12.js",
+  "staro": ", Belge umire u depresiji 1981. Armani godinama prima prijetnje smrću",
+  "novo": ". Obojica su bila izložena javnom gnjevu",
+  "razlog": "smrt Belgea 1981. „u depresiji” i razlozi otkrića tijela ne mogu se potvrditi",
+  "izvor": "https://en.wikipedia.org/wiki/Buried_Bodies_Case"
+ },
+ {
+  "f": "poglavlje12.js",
+  "staro": "(ograničenje PRISM-a)",
+  "novo": "(kraj masovnog prikupljanja telefonskih metapodataka)",
+  "razlog": "USA Freedom Act ukinuo je masovno prikupljanje telefonskih metapodataka (Section 215); PRISM se temelji na Section 702 i nije ograničen",
+  "izvor": "https://www.congress.gov/bill/114th-congress/house-bill/2048"
+ },
+ {
+  "f": "poglavlje12.js",
+  "staro": " · zaštita od retaliation 6 mjeseci",
+  "novo": " · zabrana osvete prema prijavitelju",
+  "razlog": "rok od 6 mjeseci ne postoji kao trajanje zaštite; zakon zabranjuje osvetu",
+  "izvor": "https://narodne-novine.nn.hr/clanci/sluzbeni/2022_04_46_572.html"
+ },
+ {
+  "f": "poglavlje12.js",
+  "staro": "CEO Martin Winterkorn ostavka, 2024 osuđen na 4.5 godine zatvora; ostali inženjeri/managers osuđeni;",
+  "novo": "CEO Martin Winterkorn dao je ostavku, a suđenje mu je prekinuto zbog bolesti; četvorica bivših menadžera osuđena su 2025;",
+  "razlog": "Winterkorn nije osuđen: suđenje je počelo u rujnu 2024. i prekinuto zbog bolesti; u svibnju 2025. osuđena su četvorica bivših menadžera",
+  "izvor": "https://en.wikipedia.org/wiki/Martin_Winterkorn ; https://www.yahoo.com/news/four-former-vw-managers-guilty-145432285.html"
+ },
+ {
+  "f": "poglavlje12.js",
+  "staro": "Tisuće inženjera znalo + sudjelovalo — niti jedan whistleblower iznutra (otkriće EPA testovima)",
+  "novo": "Više je inženjera i menadžera znalo i sudjelovalo — prijevaru nije otkrio nitko iznutra, nego neovisna mjerenja (ICCT i Sveučilište West Virginia), nakon čega je reagirala EPA",
+  "razlog": "broj uključenih inženjera ne može se potvrditi; varanje su otkrila mjerenja ICCT-a i WVU-a",
+  "izvor": "https://theicct.org/"
+ },
+ {
+  "f": "poglavlje12.js",
+  "staro": "AI deepfakes</em> u 2024 izborima (Slovačka, SAD)",
+  "novo": "AI deepfakes</em> u izborima (Slovačka 2023, SAD 2024)",
+  "razlog": "slovački su izbori održani 30. 9. 2023., ne 2024.",
+  "izvor": "https://en.wikipedia.org/wiki/2023_Slovak_parliamentary_election"
+ },
+ {
+  "f": "poglavlje12.js",
+  "staro": " (UAI — Ured za AI)",
+  "novo": "",
+  "razlog": "U Hrvatskoj nije osnovan „Ured za AI” (UAI) 2024.; ministarstvo je Komisiji prijavilo tijela za zaštitu temeljnih prava",
+  "izvor": "https://mpudt.gov.hr/news-25399/list-of-competent-authorities-under-artificial-inteligence-act-notified/29658 ; https://artificialintelligenceact.eu/national-implementation-plans/"
+ },
+ {
+  "f": "poglavlje12.js",
+  "staro": "Psihijatar (Dr. Lawrence Moore",
+  "novo": "Psiholog (Dr. Lawrence Moore",
+  "razlog": "Lawrence Moore bio je psiholog, ne psihijatar",
+  "izvor": "https://en.wikipedia.org/wiki/Tarasoff_v._Regents_of_the_University_of_California"
+ },
+ {
+  "f": "poglavlje12.js",
+  "staro": "Mora li psihijatar upozoriti Tatianu",
+  "novo": "Mora li psiholog upozoriti Tatianu",
+  "razlog": "Lawrence Moore bio je psiholog, ne psihijatar",
+  "izvor": "https://en.wikipedia.org/wiki/Tarasoff_v._Regents_of_the_University_of_California"
+ },
+ {
+  "f": "poglavlje12.js",
+  "staro": "GDPR + Hrvatska Zakon o pravima pacijenata · čl. 26 ZPP dozvoljava proboj tajnosti za zaštitu treće osobe.",
+  "novo": "u Hrvatskoj liječnik tajnu smije otkriti uz odobrenje pacijenta ili kad to propisuje poseban zakon (čl. 21 Zakona o liječništvu).",
+  "razlog": "čl. 26 uređuje posjete; povjerljivost je čl. 25, a liječnička tajna čl. 21 Zakona o liječništvu, bez izričite iznimke za treću osobu",
+  "izvor": "https://www.zakon.hr/z/405/zakon-o-lijecnistvu ; https://www.zakon.hr/z/255/zakon-o-zastiti-prava-pacijenata"
+ },
+ {
+  "f": "poglavlje12.js",
+  "staro": "Zakon o pravima pacijenata RH čl. 26 (proboj tajnosti za zaštitu treće osobe)",
+  "novo": "Zakon o liječništvu čl. 21 (tajna se otkriva uz odobrenje pacijenta ili kad to propisuje poseban zakon)",
+  "razlog": "čl. 26 uređuje posjete; povjerljivost je čl. 25, a liječnička tajna čl. 21 Zakona o liječništvu, bez izričite iznimke za treću osobu",
+  "izvor": "https://www.zakon.hr/z/405/zakon-o-lijecnistvu ; https://www.zakon.hr/z/255/zakon-o-zastiti-prava-pacijenata"
+ },
+ {
+  "f": "poglavlje12.js",
+  "staro": " <em>Studija Stanford 1986</em>: 40% terapeuta priznaje da ne prijavljuju jasno nasilne misli iz straha za pacijenta + zbog teškoće dokazivanja \\\"reasonable cause\\\".",
+  "novo": "",
+  "razlog": "neprovjerljiva studija i postotak",
+  "izvor": "bez izvora"
+ },
+ {
+  "f": "poglavlje12.js",
+  "staro": "<em>Zakon o pravima pacijenata RH</em> (NN 169/2004, 37/2008, 14/2014) čl. 26: liječnik smije probiti tajnost \\\"<em>radi zaštite života i zdravlja trećih osoba</em>\\\" — ali samo kad je opasnost <em>konkretna i imenovana</em>.",
+  "novo": "<em>Zakon o zaštiti prava pacijenata</em> (NN 169/2004, 37/2008) čl. 25 jamči povjerljivost podataka, a <em>Zakon o liječništvu</em> (NN 121/2003, 117/2008) čl. 21 dopušta otkrivanje liječničke tajne samo uz odobrenje pacijenta ili kad to propisuje poseban zakon. Čl. 22 obvezuje liječnika da policiji ili državnom odvjetništvu prijavi sumnju da je smrt ili ozljeda nastala nasilno.",
+  "razlog": "čl. 26 uređuje posjete; povjerljivost je čl. 25, a liječnička tajna čl. 21 Zakona o liječništvu, bez izričite iznimke za treću osobu; navodni citat ne postoji u zakonu",
+  "izvor": "https://www.zakon.hr/z/405/zakon-o-lijecnistvu ; https://www.zakon.hr/z/255/zakon-o-zastiti-prava-pacijenata"
+ },
+ {
+  "f": "poglavlje12.js",
+  "staro": " <strong>Hrvatska Tarasoff-tip primjeri</strong>: 2018 zagrebački psihijatar prijavio policiji pacijenta koji je opetovano prijetio bivšoj djevojci. Policija ispitala — pacijent se primirio, kasnije se javio terapeutu (nije bilo daljnjih problema).",
+  "novo": "",
+  "razlog": "neprovjerljiv slučaj bez izvora",
+  "izvor": "bez izvora"
+ },
+ {
+  "f": "poglavlje12.js",
+  "staro": " — Susan Petz otac umro od raka 1974 ne znajući gdje je kći (rak možda izazvan stresom?)",
+  "novo": "",
+  "razlog": "smrt Belgea 1981. „u depresiji” i razlozi otkrića tijela ne mogu se potvrditi",
+  "izvor": "https://en.wikipedia.org/wiki/Buried_Bodies_Case"
+ },
+ {
+  "f": "poglavlje12.js",
+  "staro": "<em>Belge umro u depresiji 1981</em>, Armani godinama prima prijetnje smrću — sami",
+  "novo": "Armani i Belge bili su izloženi javnom gnjevu — sami",
+  "razlog": "smrt Belgea 1981. „u depresiji” i razlozi otkrića tijela ne mogu se potvrditi",
+  "izvor": "https://en.wikipedia.org/wiki/Buried_Bodies_Case"
+ },
+ {
+  "f": "poglavlje12.js",
+  "staro": "odvjetnička tajna apsolutna; iznimke za \\\"<em>obranu od optužbe da je sudjelovao u kaznenom djelu</em>\\\". Lake Pleasant ne bi prošao u Hrvatskoj 2024 — manje stroga primjena privilege-a.",
+  "novo": "odvjetnik je dužan, sukladno zakonu, čuvati kao tajnu sve što mu je stranka povjerila ili što je u zastupanju saznao.",
+  "razlog": "navodna iznimka nije u čl. 13; zakon ne kaže da je tajna apsolutna",
+  "izvor": "https://www.zakon.hr/z/176/zakon-o-odvjetnistvu"
+ },
+ {
+  "f": "poglavlje12.js",
+  "staro": "2015 ograničava PRISM);",
+  "novo": "2015 ukida masovno prikupljanje telefonskih metapodataka);",
+  "razlog": "USA Freedom Act ukinuo je masovno prikupljanje telefonskih metapodataka (Section 215); PRISM se temelji na Section 702 i nije ograničen",
+  "izvor": "https://www.congress.gov/bill/114th-congress/house-bill/2048"
+ },
+ {
+  "f": "poglavlje12.js",
+  "staro": " NSA inspektor generalni \\\"<em>Edward Snowden didn't go through proper channels</em>\\\" je u suprotnosti s podacima — Snowden je svjedočio Senate Intelligence Committee 2014 da je probao više puta interno;",
+  "novo": " Snowden je 2014. u pisanom svjedočenju Europskom parlamentu izjavio da je interno upozoravao više službenika, što NSA osporava;",
+  "razlog": "svjedočio je Europskom parlamentu (ožujak 2014.), ne odboru Senata",
+  "izvor": "https://www.lawfaremedia.org/snowden-testimony-european-parliament"
+ },
+ {
+  "f": "poglavlje12.js",
+  "staro": "Snowden zatražio rusko državljanstvo 2022 (mjesec dana nakon invazije Ukrajine)",
+  "novo": "Snowden je rusko državljanstvo dobio u rujnu 2022 (sedam mjeseci nakon početka invazije na Ukrajinu)",
+  "razlog": "državljanstvo je dobio 26. 9. 2022., sedam mjeseci nakon početka invazije; zahtjev je podnio 2020.",
+  "izvor": "https://www.pbs.org/newshour/world/president-vladimir-putin-grants-russian-citizenship-to-edward-snowden"
+ },
+ {
+  "f": "poglavlje12.js",
+  "staro": "New York Times Co. v. United States 1971 — vrhovni sud, 6-3, presudio mu pravo; (3) povijesna distanca — Vietnamski rat je",
+  "novo": "New York Times Co. v. United States 1971 — vrhovni sud, 6-3, presudio u korist novina; (3) povijesna distanca — Vietnamski rat je",
+  "razlog": "stranka je bio New York Times, ne Ellsberg",
+  "izvor": "https://www.oyez.org/cases/1970/1873"
+ },
+ {
+  "f": "poglavlje12.js",
+  "staro": " čl. 6(1)(d) + ZPP čl. 26",
+  "novo": " čl. 6(1)(d) + Zakon o liječništvu čl. 21",
+  "razlog": "čl. 26 uređuje posjete; povjerljivost je čl. 25, a liječnička tajna čl. 21 Zakona o liječništvu, bez izričite iznimke za treću osobu",
+  "izvor": "https://www.zakon.hr/z/405/zakon-o-lijecnistvu ; https://www.zakon.hr/z/255/zakon-o-zastiti-prava-pacijenata"
+ },
+ {
+  "f": "poglavlje12.js",
+  "staro": "odvjetnička tajna apsolutna.",
+  "novo": "odvjetnik je dužan čuvati odvjetničku tajnu.",
+  "razlog": "čl. 13 propisuje dužnost čuvanja „sukladno zakonu”",
+  "izvor": "https://www.zakon.hr/z/176/zakon-o-odvjetnistvu"
+ },
+ {
+  "f": "poglavlje12.js",
+  "staro": "(48 država 2024)",
+  "novo": "(u većini saveznih država)",
+  "razlog": "broj 48 ne može se potvrditi",
+  "izvor": "bez izvora"
+ },
+ {
+  "f": "poglavlje12.js",
+  "staro": ": čl. 10 EU Charter +",
+  "novo": ": čl. 11 Povelje EU-a o temeljnim pravima +",
+  "razlog": "sloboda izražavanja i medija je čl. 11 Povelje; čl. 10 je u Europskoj konvenciji",
+  "izvor": "https://eur-lex.europa.eu/legal-content/HR/TXT/?uri=CELEX:12016P/TXT"
+ },
+ {
+  "f": "poglavlje12.js",
+  "staro": "+ čl. 10 EU Charter +",
+  "novo": "+ čl. 11 Povelje EU-a o temeljnim pravima +",
+  "razlog": "sloboda izražavanja i medija je čl. 11 Povelje; čl. 10 je u Europskoj konvenciji",
+  "izvor": "https://eur-lex.europa.eu/legal-content/HR/TXT/?uri=CELEX:12016P/TXT"
+ },
+ {
+  "f": "poglavlje12.js",
+  "staro": "Hrvatska 36. mjesto",
+  "novo": "Hrvatska 48. mjesto",
+  "razlog": "RSF 2024: Hrvatska je 48.",
+  "izvor": "https://n1info.hr/english/news/rsf-press-freedom-in-croatia-is-declining-government-is-a-threat/"
+ },
+ {
+  "f": "poglavlje12.js",
+  "staro": "Usvojen 13.3.2024 (Europski parlament)",
+  "novo": "Izglasan 13.3.2024 (Europski parlament), na snazi od 1.8.2024",
+  "razlog": "Akt je stupio na snagu 1. 8. 2024. (dvadeseti dan od objave 12. 7. 2024.); 13. 3. 2024. bilo je glasovanje u Parlamentu",
+  "izvor": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+ },
+ {
+  "f": "poglavlje12.js",
+  "staro": "Hrvatska UAI (Ured za AI) implementacija do 2026",
+  "novo": "U Hrvatskoj se primjenjuje izravno, većinom od 2.8.2026",
+  "razlog": "U Hrvatskoj nije osnovan „Ured za AI” (UAI) 2024.; ministarstvo je Komisiji prijavilo tijela za zaštitu temeljnih prava",
+  "izvor": "https://mpudt.gov.hr/news-25399/list-of-competent-authorities-under-artificial-inteligence-act-notified/29658 ; https://artificialintelligenceact.eu/national-implementation-plans/"
+ },
+ {
+  "f": "poglavlje12.js",
+  "staro": "<em>Hrvatska Zakon o pravima pacijenata</em> (2004, NN 169/2004) čl. 26",
+  "novo": "<em>hrvatski Zakon o zaštiti prava pacijenata</em> (NN 169/2004) čl. 25 i <em>Zakon o liječništvu</em> čl. 21",
+  "razlog": "čl. 26 uređuje posjete; povjerljivost je čl. 25, a liječnička tajna čl. 21 Zakona o liječništvu, bez izričite iznimke za treću osobu",
+  "izvor": "https://www.zakon.hr/z/405/zakon-o-lijecnistvu ; https://www.zakon.hr/z/255/zakon-o-zastiti-prava-pacijenata"
+ },
+ {
+  "f": "poglavlje12.js",
+  "staro": "div>\",\n  \"\",\n  \"    <div class=\\\"box-key\\\">\",\n  \"      <div class=\\\"box-key-lbl\\\">⭐ Bayles 3 nužne značajke profesije · kanonski test</div>\",\n  \"      <div class=\\\"box-key-txt\\\"><strong>Michael Bayles · Professional Ethics · 1981</strong> postavio je <em>kanonski test</em> za razlikovanje <em>profesije</em> od <em>zanimanja</em>. <strong>3 nužne značajke</strong>: <em>(1) Ekstenzivno obrazovanje</em> · 5-8 godina formalnog studija + kontinuirano usavršavanje (CME, CLE, CPE). <em>(2) Intelektualne vještine</em> · primjena teorijskog znanja na pojedinačne slučajeve, ne mehanički postupak. <em>(3) Bitne društvene usluge</em> · djelatnosti od kojih ovisi život/zdravlje/pravo/sigurnost zajednice. <strong>Izvedene (sekundarne) značajke</strong> · autonomija, monopol, licenciranje i etička samoregulacija (vlastiti kod + disciplinski postupci: HLK 1903, HOK 1929, HND 1910, HKI 1991). <strong>Empirijska primjena</strong>: liječništvo + pravo + novinarstvo + inženjerstvo pokrivaju sva 4 kriterija; nastavnička struka 3/4 (slabija samoregulacija); IT 2/4 (slaba samoregulacija + nepostojeći kod). <strong>Hrvatska kontekst</strong>: 4 strukovne komore + Etička povjerenstva po regulativi NN 121/2003.</div>\",",
+  "novo": "div>\",\n  \"\",\n  \"    <div class=\\\"box-key\\\">\",\n  \"      <div class=\\\"box-key-lbl\\\">⭐ Bayles 3 nužne značajke profesije · kanonski test</div>\",\n  \"      <div class=\\\"box-key-txt\\\"><strong>Michael Bayles · Professional Ethics · 1981</strong> postavio je <em>kanonski test</em> za razlikovanje <em>profesije</em> od <em>zanimanja</em>. <strong>3 nužne značajke</strong>: <em>(1) Ekstenzivno obrazovanje</em> · 5-8 godina formalnog studija + kontinuirano usavršavanje (CME, CLE, CPE). <em>(2) Intelektualne vještine</em> · primjena teorijskog znanja na pojedinačne slučajeve, ne mehanički postupak. <em>(3) Bitne društvene usluge</em> · djelatnosti od kojih ovisi život/zdravlje/pravo/sigurnost zajednice. <strong>Izvedene (sekundarne) značajke</strong> · autonomija, monopol, licenciranje i etička samoregulacija (vlastiti kod + disciplinski postupci: HLK 1903, HOK 1929, HND 1910, HKI 1991). <strong>Empirijska primjena</strong>: liječništvo + pravo + novinarstvo + inženjerstvo pokrivaju sva 4 kriterija; nastavnička struka 3/4 (slabija samoregulacija); IT 2/4 (slaba samoregulacija + nepostojeći kod). <strong>Hrvatska kontekst</strong>: strukovne komore imaju etičke kodekse i disciplinske postupke (za liječnike Zakon o liječništvu, NN 121/2003).</div>\",",
+  "razlog": "HND je udruga, ne komora, a NN 121/2003 je Zakon o liječništvu i vrijedi samo za liječnike",
+  "izvor": "https://www.zakon.hr/z/405/zakon-o-lijecnistvu"
+ },
+ {
+  "f": "poglavlje12.js",
+  "staro": ">: Tatiana Tarasoff (21) ubijena",
+  "novo": ">: Tatiana Tarasoff (20) ubijena",
+  "razlog": "Tarasoff je imala 20 godina",
+  "izvor": "https://en.wikipedia.org/wiki/Tarasoff_v._Regents_of_the_University_of_California"
+ },
+ {
+  "f": "poglavlje12.js",
+  "staro": "psihijatru Dr. Lawrenceu Mooreu",
+  "novo": "psihologu Dr. Lawrenceu Mooreu",
+  "razlog": "Lawrence Moore bio je psiholog, ne psihijatar",
+  "izvor": "https://en.wikipedia.org/wiki/Tarasoff_v._Regents_of_the_University_of_California"
+ },
+ {
+  "f": "poglavlje12.js",
+  "staro": "psihijatar nije upozorio Tatianu",
+  "novo": "psiholog nije upozorio Tatianu",
+  "razlog": "Lawrence Moore bio je psiholog, ne psihijatar",
+  "izvor": "https://en.wikipedia.org/wiki/Tarasoff_v._Regents_of_the_University_of_California"
+ },
+ {
+  "f": "poglavlje12.js",
+  "staro": "presudio za roditelje, 6-1.",
+  "novo": "presudio za roditelje.",
+  "razlog": "omjer 6-1 nije točan (izdvojena mišljenja Mosk i Clark)",
+  "izvor": "https://en.wikipedia.org/wiki/Tarasoff_v._Regents_of_the_University_of_California"
+ },
+ {
+  "f": "poglavlje12.js",
+  "staro": " + ZPP RH čl. 26. <",
+  "novo": " + Zakon o liječništvu čl. 21. <",
+  "razlog": "čl. 26 uređuje posjete; povjerljivost je čl. 25, a liječnička tajna čl. 21 Zakona o liječništvu, bez izričite iznimke za treću osobu",
+  "izvor": "https://www.zakon.hr/z/405/zakon-o-lijecnistvu ; https://www.zakon.hr/z/255/zakon-o-zastiti-prava-pacijenata"
+ },
+ {
+  "f": "poglavlje12.js",
+  "staro": " ograničava PRISM;",
+  "novo": " ukida masovno prikupljanje telefonskih metapodataka;",
+  "razlog": "USA Freedom Act ukinuo je masovno prikupljanje telefonskih metapodataka (Section 215); PRISM se temelji na Section 702 i nije ograničen",
+  "izvor": "https://www.congress.gov/bill/114th-congress/house-bill/2048"
+ },
+ {
+  "f": "poglavlje12.js",
+  "staro": "usvojen 13.3.2024 · Europski parlament · stupa na snagu 2.8.2024",
+  "novo": "izglasan u Europskom parlamentu 13.3.2024 · na snazi od 1.8.2024",
+  "razlog": "Akt je stupio na snagu 1. 8. 2024. (dvadeseti dan od objave 12. 7. 2024.); 13. 3. 2024. bilo je glasovanje u Parlamentu",
+  "izvor": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+ },
+ {
+  "f": "poglavlje12.js",
+  "staro": "EU AI Act</strong> usvojen 13. ožujka 2024. (Europski parlament,",
+  "novo": "EU AI Act</strong> izglasan je 13. ožujka 2024. (Europski parlament,",
+  "razlog": "Akt je stupio na snagu 1. 8. 2024. (dvadeseti dan od objave 12. 7. 2024.); 13. 3. 2024. bilo je glasovanje u Parlamentu",
+  "izvor": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+ },
+ {
+  "f": "poglavlje12.js",
+  "staro": "stupio na snagu 2. kolovoza 2024",
+  "novo": "stupio na snagu 1. kolovoza 2024",
+  "razlog": "Akt je stupio na snagu 1. 8. 2024. (dvadeseti dan od objave 12. 7. 2024.); 13. 3. 2024. bilo je glasovanje u Parlamentu",
+  "izvor": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+ },
+ {
+  "f": "poglavlje12.js",
+  "staro": "slobodno (94% AI sustava",
+  "novo": "slobodno (većina AI sustava",
+  "razlog": "postotak 94% nema izvora u Aktu; Komisija govori o velikoj većini sustava",
+  "izvor": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+ },
+ {
+  "f": "poglavlje12.js",
+  "staro": "AI deepfakes u 2024 izborima (Slovačka, SAD)",
+  "novo": "AI deepfakes u izborima (Slovačka 2023, SAD 2024)",
+  "razlog": "slovački su izbori održani 30. 9. 2023., ne 2024.",
+  "izvor": "https://en.wikipedia.org/wiki/2023_Slovak_parliamentary_election"
+ },
+ {
+  "f": "poglavlje12.js",
+  "staro": "UAI (Ured za AI) osnovan 2024; implementacija do 2.8.2026. Hrvatska zakon o AI usklađen s EU Act-om.",
+  "novo": "Akt je uredba pa se u Hrvatskoj primjenjuje izravno; većina odredaba od 2.8.2026.",
+  "razlog": "U Hrvatskoj nije osnovan „Ured za AI” (UAI) 2024.; ministarstvo je Komisiji prijavilo tijela za zaštitu temeljnih prava",
+  "izvor": "https://mpudt.gov.hr/news-25399/list-of-competent-authorities-under-artificial-inteligence-act-notified/29658 ; https://artificialintelligenceact.eu/national-implementation-plans/"
+ },
+ {
+  "f": "poglavlje12.js",
+  "staro": "od 2.8.2024 (s prijelaznim razdobljem do 2.8.2026)",
+  "novo": "od 1.8.2024 (primjenjuje se postupno: zabrane od 2.2.2025, većina odredaba od 2.8.2026, a obveze za visokorizične sustave od 2.12.2027, odnosno 2.8.2028)",
+  "razlog": "Akt je stupio na snagu 1. 8. 2024. (dvadeseti dan od objave 12. 7. 2024.); 13. 3. 2024. bilo je glasovanje u Parlamentu; izmjena iz 2026. odgodila je obveze za visokorizične sustave",
+  "izvor": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj ; https://www.whitecase.com/insight-alert/eu-ai-omnibus-enters-force-amending-ai-act"
+ },
+ {
+  "f": "poglavlje12.js",
+  "staro": "). <strong>(2) Mill harm principle</strong> (E09) — sloboda profesionalne lojalnosti ide do točke štete drugima. NSA masovni nadzor američkih građana bez sudske kontrole krši 4. amandman; kasnije potvrđeno (USA Freedom Act 2015 ograničava PRISM). <strong>(3) Iscrpljeni legalni kanali</strong> — Thomas Drake (NSA 2010), William Binney, John Kiriakou — svi prethodni unutarnji whistleblower-i progonjeni po Espionage Act 1917. Snowden je svjedočio Senate Intelligence Committee 2014 da je probao više puta interno ",
+  "novo": "). <strong>(2) Mill harm principle</strong> (E09) — sloboda profesionalne lojalnosti ide do točke štete drugima. NSA masovni nadzor američkih građana bez sudske kontrole krši 4. amandman; kasnije potvrđeno (USA Freedom Act 2015 ukida masovno prikupljanje telefonskih metapodataka). <strong>(3) Iscrpljeni legalni kanali</strong> — Thomas Drake (NSA 2010), William Binney, John Kiriakou — raniji whistleblower-i pod istragom ili kazneno gonjeni. Snowden je 2014. u pisanom svjedočenju Europskom parlamentu izjavio da je interno upozoravao više službenika ",
+  "razlog": "USA Freedom Act ukinuo je masovno prikupljanje telefonskih metapodataka (Section 215); PRISM se temelji na Section 702 i nije ograničen; Binney nikad nije optužen; svjedočio je Europskom parlamentu (ožujak 2014.), ne odboru Senata",
+  "izvor": "https://www.congress.gov/bill/114th-congress/house-bill/2048 ; https://en.wikipedia.org/wiki/William_Binney_(intelligence_official) ; https://www.lawfaremedia.org/snowden-testimony-european-parliament"
+ },
+ {
+  "f": "poglavlje12.js",
+  "staro": "Mike Pompeo (CIA direktor, kasnije državni tajnik): \\\"<em>Snowden je naškodio državi više nego itko u modernoj povijesti</em>\\\"",
+  "novo": "Kritičari poput Mikea Pompea (direktor CIA-e 2017-2018, kasnije državni tajnik) smatraju da je Snowden teško naškodio nacionalnoj sigurnosti",
+  "razlog": "navedeni citat ne može se potvrditi",
+  "izvor": "bez izvora"
+ },
+ {
+  "f": "poglavlje12.js",
+  "staro": "Pro: USA Freedom Act 2015 (ograničava PRISM), Pulitzer Guardian + Washington",
+  "novo": "Pro: USA Freedom Act 2015 (ukida masovno prikupljanje telefonskih metapodataka), Pulitzer Guardian + Washington",
+  "razlog": "USA Freedom Act ukinuo je masovno prikupljanje telefonskih metapodataka (Section 215); PRISM se temelji na Section 702 i nije ograničen",
+  "izvor": "https://www.congress.gov/bill/114th-congress/house-bill/2048"
+ },
+ {
+  "f": "poglavlje12.js",
+  "staro": "2022 (mjesec dana nakon invazije Ukrajine — ",
+  "novo": "2022 (sedam mjeseci nakon početka invazije na Ukrajinu — ",
+  "razlog": "državljanstvo je dobio 26. 9. 2022., sedam mjeseci nakon početka invazije; zahtjev je podnio 2020.",
+  "izvor": "https://www.pbs.org/newshour/world/president-vladimir-putin-grants-russian-citizenship-to-edward-snowden"
+ },
+ {
+  "f": "poglavlje12.js",
+  "staro": " 2024 prvi slučajevi: prijavitelj fraud u Hrvatskoj agenciji za malo poduzetništvo (HAMAG-BICRO) zaštićen.",
+  "novo": "",
+  "razlog": "slučaj se ne može potvrditi",
+  "izvor": "bez izvora"
+ },
+ {
+  "f": "poglavlje12.js",
+  "staro": "Kontekst: Tatiana Tarasoff (21) ubijena",
+  "novo": "Kontekst: Tatiana Tarasoff (20) ubijena",
+  "razlog": "Tarasoff je imala 20 godina",
+  "izvor": "https://en.wikipedia.org/wiki/Tarasoff_v._Regents_of_the_University_of_California"
+ },
+ {
+  "f": "poglavlje12.js",
+  "staro": "Poddara; psihijatar Dr. Moore znao",
+  "novo": "Poddara; psiholog Dr. Moore znao",
+  "razlog": "Lawrence Moore bio je psiholog, ne psihijatar",
+  "izvor": "https://en.wikipedia.org/wiki/Tarasoff_v._Regents_of_the_University_of_California"
+ },
+ {
+  "f": "poglavlje12.js",
+  "staro": " + ZPP RH čl. 26. Mill",
+  "novo": " + Zakon o liječništvu čl. 21. Mill",
+  "razlog": "čl. 26 uređuje posjete; povjerljivost je čl. 25, a liječnička tajna čl. 21 Zakona o liječništvu, bez izričite iznimke za treću osobu",
+  "izvor": "https://www.zakon.hr/z/405/zakon-o-lijecnistvu ; https://www.zakon.hr/z/255/zakon-o-zastiti-prava-pacijenata"
+ },
+ {
+  "f": "poglavlje12.js",
+  "staro": " ali Belge umro u depresiji 1981, Armani primao prijetnje smrću.",
+  "novo": " ali obojica su bila izložena javnom gnjevu.",
+  "razlog": "smrt Belgea 1981. „u depresiji” i razlozi otkrića tijela ne mogu se potvrditi",
+  "izvor": "https://en.wikipedia.org/wiki/Buried_Bodies_Case"
+ },
+ {
+  "f": "poglavlje12.js",
+  "staro": "vrhovni sud presudio mu pravo",
+  "novo": "suočio se s optužnicom, koja je odbačena 1973",
+  "razlog": "presuda se odnosila na novine, ne na Ellsberga",
+  "izvor": "https://www.oyez.org/cases/1970/1873"
+ },
+ {
+  "f": "poglavlje12.js",
+  "staro": "tisuće inženjera znale + sudjelovali 7 godina (2008-15)",
+  "novo": "više inženjera i menadžera znalo i sudjelovalo godinama",
+  "razlog": "broj uključenih inženjera ne može se potvrditi",
+  "izvor": "bez izvora"
+ },
+ {
+  "f": "poglavlje12.js",
+  "staro": "> (otkriće EPA testovima). ",
+  "novo": "> (prijevaru su otkrila neovisna mjerenja). ",
+  "razlog": "varanje su otkrila mjerenja ICCT-a i WVU-a",
+  "izvor": "https://theicct.org/"
+ },
+ {
+  "f": "poglavlje12.js",
+  "staro": "Winterkorn 4.5 godine zatvora 2024.",
+  "novo": "četvorica bivših menadžera osuđena 2025.",
+  "razlog": "Winterkorn nije osuđen: suđenje je počelo u rujnu 2024. i prekinuto zbog bolesti; u svibnju 2025. osuđena su četvorica bivših menadžera",
+  "izvor": "https://en.wikipedia.org/wiki/Martin_Winterkorn ; https://www.yahoo.com/news/four-former-vw-managers-guilty-145432285.html"
+ },
+ {
+  "f": "poglavlje12.js",
+  "staro": "(Winterkorn 2024 osuđen 4.5 godine zatvora)",
+  "novo": "(četvorica bivših menadžera osuđena 2025)",
+  "razlog": "Winterkorn nije osuđen: suđenje je počelo u rujnu 2024. i prekinuto zbog bolesti; u svibnju 2025. osuđena su četvorica bivših menadžera",
+  "izvor": "https://en.wikipedia.org/wiki/Martin_Winterkorn ; https://www.yahoo.com/news/four-former-vw-managers-guilty-145432285.html"
+ },
+ {
+  "f": "poglavlje12.js",
+  "staro": "usvojen 13.3.2024 · 4 razine",
+  "novo": "izglasan u Parlamentu 13.3.2024 · 4 razine",
+  "razlog": "Akt je stupio na snagu 1. 8. 2024. (dvadeseti dan od objave 12. 7. 2024.); 13. 3. 2024. bilo je glasovanje u Parlamentu",
+  "izvor": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+ },
+ {
+  "f": "poglavlje12.js",
+  "staro": "2024/1689 · 13.3.2024 · stupio na snagu 2.8.2024",
+  "novo": "2024/1689 · izglasan 13.3.2024 · stupio na snagu 1.8.2024",
+  "razlog": "Akt je stupio na snagu 1. 8. 2024. (dvadeseti dan od objave 12. 7. 2024.); 13. 3. 2024. bilo je glasovanje u Parlamentu",
+  "izvor": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+ },
+ {
+  "f": "poglavlje12.js",
+  "staro": "). Hrvatska implementacija do 2.8.2026 (UAI - Ured za AI). Suvremena rezonancija: Cambridge Analytica",
+  "novo": "). Hrvatska implementacija do 2.8.2026. Suvremena rezonancija: Cambridge Analytica",
+  "razlog": "U Hrvatskoj nije osnovan „Ured za AI” (UAI) 2024.; ministarstvo je Komisiji prijavilo tijela za zaštitu temeljnih prava",
+  "izvor": "https://mpudt.gov.hr/news-25399/list-of-competent-authorities-under-artificial-inteligence-act-notified/29658 ; https://artificialintelligenceact.eu/national-implementation-plans/"
+ },
+ {
+  "f": "poglavlje12.js",
+  "staro": " Slovačka/SAD izbori 2024.",
+  "novo": " Slovačka 2023 i SAD 2024.",
+  "razlog": "slovački su izbori održani 30. 9. 2023., ne 2024.",
+  "izvor": "https://en.wikipedia.org/wiki/2023_Slovak_parliamentary_election"
+ },
+ {
+  "f": "poglavlje12.js",
+  "staro": ">: USA Freedom Act 2015 (ograničava PRISM), Pulitzer Guardian + Washington",
+  "novo": ">: USA Freedom Act 2015 (ukida masovno prikupljanje telefonskih metapodataka), Pulitzer Guardian + Washington",
+  "razlog": "USA Freedom Act ukinuo je masovno prikupljanje telefonskih metapodataka (Section 215); PRISM se temelji na Section 702 i nije ograničen",
+  "izvor": "https://www.congress.gov/bill/114th-congress/house-bill/2048"
+ },
+ {
+  "f": "poglavlje12.js",
+  "staro": "> (mjesec dana nakon invazije Ukrajine — ",
+  "novo": "> (sedam mjeseci nakon početka invazije na Ukrajinu — ",
+  "razlog": "državljanstvo je dobio 26. 9. 2022., sedam mjeseci nakon početka invazije; zahtjev je podnio 2020.",
+  "izvor": "https://www.pbs.org/newshour/world/president-vladimir-putin-grants-russian-citizenship-to-edward-snowden"
+ },
+ {
+  "f": "poglavlje12.js",
+  "staro": "razrađuju. <strong>(2) Mill harm principle</strong> (E09) — sloboda profesionalne lojalnosti ide do točke štete drugima. NSA masovni nadzor američkih građana bez sudske kontrole krši 4. amandman; kasnije potvrđeno (USA Freedom Act 2015 ograničava PRISM). <strong>(3) Iscrpljeni legalni kanali</strong> — Thomas Drake (NSA 2010), William Binney, John Kiriakou — svi prethodni unutarnji whistleblower-i progonjeni po Espionage Act 1917. Snowden je svjedočio Senate Intelligence Committee 2014 da je probao više puta interno.",
+  "novo": "razrađuju. <strong>(2) Mill harm principle</strong> (E09) — sloboda profesionalne lojalnosti ide do točke štete drugima. NSA masovni nadzor američkih građana bez sudske kontrole krši 4. amandman; kasnije potvrđeno (USA Freedom Act 2015 ukida masovno prikupljanje telefonskih metapodataka). <strong>(3) Iscrpljeni legalni kanali</strong> — Thomas Drake (NSA 2010), William Binney, John Kiriakou — raniji whistleblower-i pod istragom ili kazneno gonjeni. Snowden je 2014. u pisanom svjedočenju Europskom parlamentu izjavio da je interno upozoravao više službenika.",
+  "razlog": "USA Freedom Act ukinuo je masovno prikupljanje telefonskih metapodataka (Section 215); PRISM se temelji na Section 702 i nije ograničen; Binney nikad nije optužen; svjedočio je Europskom parlamentu (ožujak 2014.), ne odboru Senata",
+  "izvor": "https://www.congress.gov/bill/114th-congress/house-bill/2048 ; https://en.wikipedia.org/wiki/William_Binney_(intelligence_official) ; https://www.lawfaremedia.org/snowden-testimony-european-parliament"
+ },
+ {
+  "f": "poglavlje12.js",
+  "staro": "Mike Pompeo (CIA direktor 2017-2018, kasnije državni tajnik): \\\"<em>Snowden je naškodio državi više nego itko u modernoj povijesti</em>\\\"",
+  "novo": "Kritičari poput Mikea Pompea (direktor CIA-e 2017-2018, kasnije državni tajnik) smatraju da je Snowden teško naškodio nacionalnoj sigurnosti",
+  "razlog": "navedeni citat ne može se potvrditi",
+  "izvor": "bez izvora"
+ },
+ {
+  "f": "poglavlje12.js",
+  "staro": "New York Times Co. v. United States 1971 — vrhovni sud, 6-3, presudio mu pravo; (3) povijesna distanca — Vietnamski rat retrospektivno",
+  "novo": "New York Times Co. v. United States 1971 — vrhovni sud, 6-3, presudio u korist novina; (3) povijesna distanca — Vietnamski rat retrospektivno",
+  "razlog": "stranka je bio New York Times, ne Ellsberg",
+  "izvor": "https://www.oyez.org/cases/1970/1873"
+ },
+ {
+  "f": "poglavlje12.js",
+  "staro": " 2024 prvi slučajevi: prijavitelj fraud u HAMAG-BICRO zaštićen.",
+  "novo": "",
+  "razlog": "slučaj se ne može potvrditi",
+  "izvor": "bez izvora"
+ },
+ {
+  "f": "poglavlje12.js",
+  "staro": "1969; psihijatar Dr. Moore znao",
+  "novo": "1969; psiholog Dr. Moore znao",
+  "razlog": "Lawrence Moore bio je psiholog, ne psihijatar",
+  "izvor": "https://en.wikipedia.org/wiki/Tarasoff_v._Regents_of_the_University_of_California"
+ },
+ {
+  "f": "poglavlje12.js",
+  "staro": "+ ZPP RH čl. 26.'",
+  "novo": "+ Zakon o liječništvu čl. 21.'",
+  "razlog": "čl. 26 uređuje posjete; povjerljivost je čl. 25, a liječnička tajna čl. 21 Zakona o liječništvu, bez izričite iznimke za treću osobu",
+  "izvor": "https://www.zakon.hr/z/405/zakon-o-lijecnistvu ; https://www.zakon.hr/z/255/zakon-o-zastiti-prava-pacijenata"
+ },
+ {
+  "f": "poglavlje12.js",
+  "staro": "vrhovni sud SAD-a 1971 presudio za njega",
+  "novo": "vrhovni sud SAD-a 1971 presudio u korist novina",
+  "razlog": "stranka je bio New York Times, ne Ellsberg",
+  "izvor": "https://www.oyez.org/cases/1970/1873"
+ },
+ {
+  "f": "poglavlje12.js",
+  "staro": "ali Belge umro u depresiji 1981, Armani primao prijetnje smrću godinama",
+  "novo": "ali obojica su bila izložena javnom gnjevu",
+  "razlog": "smrt Belgea 1981. „u depresiji” i razlozi otkrića tijela ne mogu se potvrditi",
+  "izvor": "https://en.wikipedia.org/wiki/Buried_Bodies_Case"
+ },
+ {
+  "f": "poglavlje12.js",
+  "staro": "tisuće inženjera znale, nitko",
+  "novo": "više je inženjera znalo, nitko",
+  "razlog": "broj uključenih inženjera ne može se potvrditi",
+  "izvor": "bez izvora"
+ },
+ {
+  "f": "poglavlje12.js",
+  "staro": "Usvojen 13.3.2024, stupio na snagu 2.8.2024",
+  "novo": "Izglasan u Europskom parlamentu 13.3.2024, stupio na snagu 1.8.2024",
+  "razlog": "Akt je stupio na snagu 1. 8. 2024. (dvadeseti dan od objave 12. 7. 2024.); 13. 3. 2024. bilo je glasovanje u Parlamentu",
+  "izvor": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+ },
+ {
+  "f": "poglavlje12.js",
+  "staro": "regulacija. Hrvatska implementacija do 2.8.2026 (UAI - Ured za AI). Suvremena rezonancija: Cambridge Analytica",
+  "novo": "regulacija. Hrvatska implementacija do 2.8.2026. Suvremena rezonancija: Cambridge Analytica",
+  "razlog": "U Hrvatskoj nije osnovan „Ured za AI” (UAI) 2024.; ministarstvo je Komisiji prijavilo tijela za zaštitu temeljnih prava",
+  "izvor": "https://mpudt.gov.hr/news-25399/list-of-competent-authorities-under-artificial-inteligence-act-notified/29658 ; https://artificialintelligenceact.eu/national-implementation-plans/"
+ },
+ {
+  "f": "poglavlje12.js",
+  "staro": " Slovačka/SAD izbori 2024 ",
+  "novo": " Slovačka 2023 i SAD 2024 ",
+  "razlog": "slovački su izbori održani 30. 9. 2023., ne 2024.",
+  "izvor": "https://en.wikipedia.org/wiki/2023_Slovak_parliamentary_election"
+ },
+ {
+  "f": "poglavlje12.js",
+  "staro": " (mjesec dana nakon invazije Ukrajine).",
+  "novo": " (sedam mjeseci nakon početka invazije na Ukrajinu).",
+  "razlog": "državljanstvo je dobio 26. 9. 2022., sedam mjeseci nakon početka invazije; zahtjev je podnio 2020.",
+  "izvor": "https://www.pbs.org/newshour/world/president-vladimir-putin-grants-russian-citizenship-to-edward-snowden"
+ },
+ {
+  "f": "poglavlje12.js",
+  "staro": "tisuće inženjera znale + sudjelovali kroz 7 godina",
+  "novo": "više inženjera i menadžera znalo i sudjelovalo godinama",
+  "razlog": "broj uključenih inženjera ne može se potvrditi",
+  "izvor": "bez izvora"
+ },
+ {
+  "f": "poglavlje12.js",
+  "staro": "(Winterkorn ostavka, 2024 osuđen 4.5 godine zatvora,",
+  "novo": "(Winterkorn ostavka, četvorica bivših menadžera osuđena 2025,",
+  "razlog": "Winterkorn nije osuđen: suđenje je počelo u rujnu 2024. i prekinuto zbog bolesti; u svibnju 2025. osuđena su četvorica bivših menadžera",
+  "izvor": "https://en.wikipedia.org/wiki/Martin_Winterkorn ; https://www.yahoo.com/news/four-former-vw-managers-guilty-145432285.html"
+ },
+ {
+  "f": "poglavlje13.js",
+  "staro": "> (Musk prvi human implant), ",
+  "novo": "> (prvi Neuralinkov implant u čovjeka), ",
+  "razlog": "nije prvi BCI implant u čovjeka (BrainGate 2004.), nego prvi Neuralinkov",
+  "izvor": "https://www.nature.com/articles/nature04970"
+ },
+ {
+  "f": "poglavlje13.js",
+  "staro": "<strong>Hrvatska kontekst</strong>: UAI 2024 + EU AI Act prati Floridijev okvir",
+  "novo": "<strong>Hrvatska kontekst</strong>: EU AI Act primjenjuje se izravno i u Hrvatskoj",
+  "razlog": "U Hrvatskoj nije osnovan „Ured za AI” (UAI) 2024.; ministarstvo je Komisiji prijavilo tijela za zaštitu temeljnih prava",
+  "izvor": "https://mpudt.gov.hr/news-25399/list-of-competent-authorities-under-artificial-inteligence-act-notified/29658 ; https://artificialintelligenceact.eu/national-implementation-plans/"
+ },
+ {
+  "f": "poglavlje13.js",
+  "staro": "Floridi predsjednik EU High-Level Expert Group on AI</strong> (2018-2020) — direktno utjecao na nacrt Act-a",
+  "novo": "Floridi član EU High-Level Expert Group on AI</strong> (2018-2020), čije su smjernice prethodile AI Actu",
+  "razlog": "predsjednik HLEG-a bio je Pekka Ala-Pietilä; Floridi je bio član",
+  "izvor": "https://futurium.ec.europa.eu/sk/node/29 ; https://philarchive.org/archive/FLOETR"
+ },
+ {
+  "f": "poglavlje13.js",
+  "staro": "Floridi predavao u Zagrebu 2019 (Filozofski fakultet); UAI (Ured za AI Hrvatska) prati Floridijev okvir.",
+  "novo": "EU AI Act primjenjuje se izravno i u Hrvatskoj.",
+  "razlog": "U Hrvatskoj nije osnovan „Ured za AI” (UAI) 2024.; ministarstvo je Komisiji prijavilo tijela za zaštitu temeljnih prava",
+  "izvor": "https://mpudt.gov.hr/news-25399/list-of-competent-authorities-under-artificial-inteligence-act-notified/29658 ; https://artificialintelligenceact.eu/national-implementation-plans/"
+ },
+ {
+  "f": "poglavlje13.js",
+  "staro": "2024 (Musk prvi human implant), ",
+  "novo": "2024 (prvi Neuralinkov implant u čovjeka), ",
+  "razlog": "nije prvi BCI implant u čovjeka (BrainGate 2004.), nego prvi Neuralinkov",
+  "izvor": "https://www.nature.com/articles/nature04970"
+ },
+ {
+  "f": "poglavlje13.js",
+  "staro": "implementacija do 2.8.2026 kroz UAI.",
+  "novo": "implementacija do 2.8.2026.",
+  "razlog": "U Hrvatskoj nije osnovan „Ured za AI” (UAI) 2024.; ministarstvo je Komisiji prijavilo tijela za zaštitu temeljnih prava",
+  "izvor": "https://mpudt.gov.hr/news-25399/list-of-competent-authorities-under-artificial-inteligence-act-notified/29658 ; https://artificialintelligenceact.eu/national-implementation-plans/"
+ },
+ {
+  "f": "poglavlje13.js",
+  "staro": "(Steve Bannon CEO Breitbart bio supredsjednik CA), <em>Brexit Leave kampanju 2016</em> (povezana s AggregateIQ), <em>Cruz kampanju 2015-16</em>",
+  "novo": "(Steve Bannon, čelnik Breitbarta, bio je potpredsjednik CA) i <em>Cruz kampanju 2015-16</em>; za Brexit britanski je regulator ICO 2020. utvrdio da CA nije sudjelovala u kampanji",
+  "razlog": "ICO je 2020. utvrdio da Cambridge Analytica nije sudjelovala u referendumskoj kampanji; za Leave je radio AggregateIQ; Bannon je bio potpredsjednik tvrtke",
+  "izvor": "https://www.research-live.com/article/news/cambridge-analytica-not-involved-in-eu-referendum-finds-ico/id/5075052"
+ },
+ {
+  "f": "poglavlje13.js",
+  "staro": "<strong>Bartoszewicz + Awad et al.</strong> publikacija",
+  "novo": "<strong>Awad i sur.</strong>,",
+  "razlog": "„Bartoszewicz” nije među autorima rada",
+  "izvor": "https://www.nature.com/articles/s41586-018-0637-6"
+ },
+ {
+  "f": "poglavlje13.js",
+  "staro": "49-godišnju ženu na biciklu",
+  "novo": "49-godišnju ženu koja je preko ceste gurala bicikl",
+  "razlog": "Herzberg je bicikl gurala",
+  "izvor": "https://en.wikipedia.org/wiki/Death_of_Elaine_Herzberg"
+ },
+ {
+  "f": "poglavlje13.js",
+  "staro": "Cruise robotaxi suspendiran</em> (San Francisco 2.10.2023)",
+  "novo": "Cruise robotaxi suspendiran</em> (San Francisco, nakon nesreće 2.10.2023)",
+  "razlog": "2. 10. bila je nesreća, dozvola je suspendirana 24. 10.",
+  "izvor": "https://en.wikipedia.org/wiki/Cruise_(autonomous_vehicle)"
+ },
+ {
+  "f": "poglavlje13.js",
+  "staro": "klasificira autonomna vozila kao <em>high risk</em> AI — obvezna procjena rizika, ljudski nadzor, transparentnost.",
+  "novo": "smatra AI u vozilima visokorizičnim, ali za njega ponajprije vrijede posebni propisi o homologaciji vozila (čl. 2. st. 2.).",
+  "razlog": "vozila su u Prilogu I. odjeljku B; prema čl. 2. st. 2. obveze za visokorizične sustave ne primjenjuju se izravno",
+  "izvor": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+ },
+ {
+  "f": "poglavlje13.js",
+  "staro": "raspušten travanj 2024 zbog kontroverzi)",
+  "novo": "zatvoren u travnju 2024. nakon administrativnih sporova sa Sveučilištem)",
+  "razlog": "FHI je zatvoren zbog spora s Filozofskim fakultetom u Oxfordu („administrative headwinds”), ne zbog e-maila iz 1996.",
+  "izvor": "https://www.futureofhumanityinstitute.org/ ; https://dailynous.com/2024/04/18/end-future-of-humanity-institute/"
+ },
+ {
+  "f": "poglavlje13.js",
+  "staro": " (Ured za AI 2024)",
+  "novo": "",
+  "razlog": "U Hrvatskoj nije osnovan „Ured za AI” (UAI) 2024.; ministarstvo je Komisiji prijavilo tijela za zaštitu temeljnih prava",
+  "izvor": "https://mpudt.gov.hr/news-25399/list-of-competent-authorities-under-artificial-inteligence-act-notified/29658 ; https://artificialintelligenceact.eu/national-implementation-plans/"
+ },
+ {
+  "f": "poglavlje13.js",
+  "staro": "Transhumanist FAQ\\\" 1999, \\\"Letter from Utopia\\\" 2005) — akademski temelj. <",
+  "novo": "Transhumanist FAQ\\\" 1999, \\\"Letter from Utopia\\\" 2008) — akademski temelj. <",
+  "razlog": "objavljeno 2008.",
+  "izvor": "https://www.fhi.ox.ac.uk/bostrom-n-letter-from-utopia-studies-in-ethics-law-and-technology-vol-2-no-1-2008-pp-1-7"
+ },
+ {
+  "f": "poglavlje13.js",
+  "staro": "Francis Fukuyama (\\\"Our Posthuman Future\\\" 2002) tvrdi",
+  "novo": "Francis Fukuyama (članak \\\"Transhumanism\\\", Foreign Policy 2004) tvrdi",
+  "razlog": "izraz je iz članka „Transhumanism”, Foreign Policy 2004., ne iz knjige iz 2002.",
+  "izvor": "https://foreignpolicy.com/2009/10/23/transhumanism/"
+ },
+ {
+  "f": "poglavlje13.js",
+  "staro": "(2011-2022, ugašen zbog neuspjeha — ",
+  "novo": "(odjel osnovan 2015, prodan 2022 — ",
+  "razlog": "Watson Health osnovan je 2015., a 2022. prodan (danas Merative)",
+  "izvor": "https://en.wikipedia.org/wiki/Merative"
+ },
+ {
+  "f": "poglavlje13.js",
+  "staro": "KBC Zagreb koristi Aidoc (AI za CT analizu) od 2022; potreba za nacionalnim AI medicinskim okvirom",
+  "novo": "za medicinski AI vrijede isti zahtjevi EU AI Acta",
+  "razlog": "podatak o KBC-u ne može se potvrditi",
+  "izvor": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+ },
+ {
+  "f": "poglavlje13.js",
+  "staro": "Neuralink · prvi human implant · 29.1.2024",
+  "novo": "Neuralink · prvi pacijent · objavljeno 29.1.2024",
+  "razlog": "nije prvi BCI implant u čovjeka (BrainGate 2004.), nego prvi Neuralinkov",
+  "izvor": "https://www.nature.com/articles/nature04970"
+ },
+ {
+  "f": "poglavlje13.js",
+  "staro": "izveo <em>prvi humani BCI implant</em> 29.1.2024 — Noland Arbaugh (29-godišnji paraplegičar, ozljeda 2016). Implant N1 ima 1024 elektrode",
+  "novo": "objavio je 29.1.2024 <em>prvu ugradnju svojeg implantata u čovjeka</em> — Noland Arbaugh (29-godišnji tetraplegičar, ozljeda 2016). Implant N1 ima 1024 elektrode",
+  "razlog": "nije prvi BCI implant u čovjeka (BrainGate 2004.), nego prvi Neuralinkov; Arbaugh je tetraplegičar",
+  "izvor": "https://www.nature.com/articles/nature04970 ; https://en.wikipedia.org/wiki/Noland_Arbaugh"
+ },
+ {
+  "f": "poglavlje13.js",
+  "staro": " (15-35% studenata Ivy League prema Wadleyju 2020)",
+  "novo": "",
+  "razlog": "postotak pripisan Wadleyju nema provjerljiv izvor",
+  "izvor": "bez izvora"
+ },
+ {
+  "f": "poglavlje13.js",
+  "staro": "> · prvi human BCI implant · neuro",
+  "novo": "> · prvi Neuralinkov implant u čovjeka · neuro",
+  "razlog": "nije prvi BCI implant u čovjeka (BrainGate 2004.), nego prvi Neuralinkov",
+  "izvor": "https://www.nature.com/articles/nature04970"
+ },
+ {
+  "f": "poglavlje13.js",
+  "staro": "> · prvi human BCI implant · Noland",
+  "novo": "> · prvi Neuralinkov implant u čovjeka · Noland",
+  "razlog": "nije prvi BCI implant u čovjeka (BrainGate 2004.), nego prvi Neuralinkov",
+  "izvor": "https://www.nature.com/articles/nature04970"
+ },
+ {
+  "f": "poglavlje13.js",
+  "staro": " paraplegičar<",
+  "novo": " tetraplegičar<",
+  "razlog": "Arbaugh je tetraplegičar",
+  "izvor": "https://en.wikipedia.org/wiki/Noland_Arbaugh"
+ },
+ {
+  "f": "poglavlje13.js",
+  "staro": "76% sudionika MIT Moral Machine birali bi 5 > 1.",
+  "novo": "Sudionici MIT Moral Machine u pravilu su birali spasiti više života.",
+  "razlog": "76 % nije nalaz Moral Machinea",
+  "izvor": "https://www.nature.com/articles/s41586-018-0637-6"
+ },
+ {
+  "f": "poglavlje13.js",
+  "staro": "4 Tesla Autopilot smrti",
+  "novo": "Tesla Autopilot smrti",
+  "razlog": "navedena su tri imena, ne četiri slučaja",
+  "izvor": "opće poznato"
+ },
+ {
+  "f": "poglavlje13.js",
+  "staro": "Cruise SF suspendiran 2.10.2023",
+  "novo": "Cruise SF nesreća 2.10.2023, suspendiran 24.10.2023",
+  "razlog": "2. 10. bila je nesreća, dozvola je suspendirana 24. 10.",
+  "izvor": "https://en.wikipedia.org/wiki/Cruise_(autonomous_vehicle)"
+ },
+ {
+  "f": "poglavlje13.js",
+  "staro": "<em>više osoba > manje</em> (76%)",
+  "novo": "<em>više osoba > manje</em>",
+  "razlog": "76 % nije nalaz Moral Machinea",
+  "izvor": "https://www.nature.com/articles/s41586-018-0637-6"
+ },
+ {
+  "f": "poglavlje13.js",
+  "staro": "obvezuje transparentnost za high-risk AI (uključujući autonomna vozila)",
+  "novo": "obvezuje transparentnost za high-risk AI (za vozila ponajprije vrijede posebni propisi o homologaciji)",
+  "razlog": "vozila su u Prilogu I. odjeljku B; prema čl. 2. st. 2. obveze za visokorizične sustave ne primjenjuju se izravno",
+  "izvor": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+ },
+ {
+  "f": "poglavlje13.js",
+  "staro": "klasificira autonomna vozila kao <em>high risk</em> AI — zahtjeva:",
+  "novo": "za visokorizičan AI zahtijeva (za vozila kroz posebne propise o homologaciji):",
+  "razlog": "vozila su u Prilogu I. odjeljku B; prema čl. 2. st. 2. obveze za visokorizične sustave ne primjenjuju se izravno",
+  "izvor": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+ },
+ {
+  "f": "poglavlje13.js",
+  "staro": "Mercedes Level 3 SAD 2021",
+  "novo": "Mercedes Level 3, Njemačka 2021, SAD 2023",
+  "razlog": "homologacija 2021. bila je njemačka; SAD 2023.",
+  "izvor": "https://group.mercedes-benz.com/innovation/product-innovation/autonomous-driving/"
+ },
+ {
+  "f": "poglavlje13.js",
+  "staro": " Test ride: Zagreb 2023 (HŽ-Putnički Adriacar autonomni shuttle testirani na Bundeku).",
+  "novo": "",
+  "razlog": "testiranje se ne može potvrditi",
+  "izvor": "bez izvora"
+ },
+ {
+  "f": "poglavlje13.js",
+  "staro": "Trump kampanji 2016 + Brexit Leave",
+  "novo": "Trump kampanji 2016",
+  "razlog": "ICO je 2020. utvrdio da Cambridge Analytica nije sudjelovala u referendumskoj kampanji; za Leave je radio AggregateIQ",
+  "izvor": "https://www.research-live.com/article/news/cambridge-analytica-not-involved-in-eu-referendum-finds-ico/id/5075052"
+ },
+ {
+  "f": "poglavlje13.js",
+  "staro": "zabranjuje obradu osobnih podataka bez pristanka",
+  "novo": "zabranjuje obradu osobnih podataka bez zakonite osnove, npr. pristanka",
+  "razlog": "pristanak je jedna od šest osnova iz čl. 6. GDPR-a",
+  "izvor": "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+ },
+ {
+  "f": "poglavlje13.js",
+  "staro": "<em>Brexit 2016</em> referendum (51.9% Leave) je <em>vjerojatno</em> bio pod utjecajem CA + AIQ; <em>Trump 2016</em> izgubio glasove ali dobio Electoral College zbog mikrociljanja u 3 ključne države (Michigan, Pennsylvania, Wisconsin)",
+  "novo": "stvarni učinak nije dokazan: za <em>Brexit 2016</em> regulator ICO nije utvrdio sudjelovanje CA, a za <em>Trump 2016</em> nije izmjereno koliko je mikrociljanje utjecalo na ishod",
+  "razlog": "ICO je 2020. utvrdio da Cambridge Analytica nije sudjelovala u referendumskoj kampanji; za Leave je radio AggregateIQ",
+  "izvor": "https://www.research-live.com/article/news/cambridge-analytica-not-involved-in-eu-referendum-finds-ico/id/5075052"
+ },
+ {
+  "f": "poglavlje13.js",
+  "staro": "čl. 5(b)</strong>",
+  "novo": "čl. 5. st. 1. (a)</strong>",
+  "razlog": "podsvjesne tehnike su točka (a), ne (b)",
+  "izvor": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+ },
+ {
+  "f": "poglavlje13.js",
+  "staro": " UAI (Ured za AI) priprema AI Act implementaciju do 2.8.2026;",
+  "novo": " većina odredaba AI Acta primjenjuje se od 2.8.2026;",
+  "razlog": "U Hrvatskoj nije osnovan „Ured za AI” (UAI) 2024.; ministarstvo je Komisiji prijavilo tijela za zaštitu temeljnih prava",
+  "izvor": "https://mpudt.gov.hr/news-25399/list-of-competent-authorities-under-artificial-inteligence-act-notified/29658 ; https://artificialintelligenceact.eu/national-implementation-plans/"
+ },
+ {
+  "f": "poglavlje13.js",
+  "staro": "TikTok privremeno zabranio sve političke oglase nakon Rumunjske kontroverze 2024 (Călin Georgescu romanian presidential izbori poništeni)",
+  "novo": "krajem 2024. u Rumunjskoj je poništen prvi krug predsjedničkih izbora (Călin Georgescu), a Komisija je pokrenula postupak protiv TikToka",
+  "razlog": "TikTok političke oglase zabranjuje od 2019., ne zbog Rumunjske",
+  "izvor": "https://ec.europa.eu/commission/presscorner/detail/en/ip_24_6487"
+ },
+ {
+  "f": "poglavlje13.js",
+  "staro": "raspušten travanj 2024 (Oxford kontroverze) — pokazuje da pauza nije realna",
+  "novo": "zatvoren je u travnju 2024",
+  "razlog": "FHI je zatvoren zbog spora s Filozofskim fakultetom u Oxfordu („administrative headwinds”), ne zbog e-maila iz 1996.",
+  "izvor": "https://www.futureofhumanityinstitute.org/ ; https://dailynous.com/2024/04/18/end-future-of-humanity-institute/"
+ },
+ {
+  "f": "poglavlje13.js",
+  "staro": "FHI raspušten travanj 2024 — Bostrom napustio Oxford zbog kontroverza (rasistička e-mail iz 1996)",
+  "novo": "FHI je zatvoren u travnju 2024. nakon administrativnih sporova s Oxfordom",
+  "razlog": "FHI je zatvoren zbog spora s Filozofskim fakultetom u Oxfordu („administrative headwinds”), ne zbog e-maila iz 1996.",
+  "izvor": "https://www.futureofhumanityinstitute.org/ ; https://dailynous.com/2024/04/18/end-future-of-humanity-institute/"
+ },
+ {
+  "f": "poglavlje13.js",
+  "staro": ": UAI (Ured za AI) osnovan 2024; HRZZ (Hrvatska zaklada za znanost) financira AI safety research; Hrvatska potpisnica Bletchley Declaration. <",
+  "novo": ": EU AI Act primjenjuje se izravno, a Deklaraciju iz Bletchleyja potpisala je Europska unija. <",
+  "razlog": "Hrvatska nije među 28 država potpisnica Deklaracije iz Bletchleyja, „Ured za AI” ne postoji, a financiranje AI safety istraživanja nema izvora",
+  "izvor": "https://www.gov.uk/government/publications/ai-safety-summit-2023-the-bletchley-declaration ; https://mpudt.gov.hr/news-25399/list-of-competent-authorities-under-artificial-inteligence-act-notified/29658 ; https://artificialintelligenceact.eu/national-implementation-plans/"
+ },
+ {
+  "f": "poglavlje13.js",
+  "staro": "Floridi predsjednik EU HLEG AI 2018-2020.",
+  "novo": "Floridi član EU HLEG AI 2018-2020.",
+  "razlog": "predsjednik HLEG-a bio je Pekka Ala-Pietilä; Floridi je bio član",
+  "izvor": "https://futurium.ec.europa.eu/sk/node/29 ; https://philarchive.org/archive/FLOETR"
+ },
+ {
+  "f": "poglavlje13.js",
+  "staro": ": Trump 2016, Brexit Leave 2016, Cruz 2015",
+  "novo": ": Trump 2016, Cruz 2015",
+  "razlog": "ICO je 2020. utvrdio da Cambridge Analytica nije sudjelovala u referendumskoj kampanji; za Leave je radio AggregateIQ",
+  "izvor": "https://www.research-live.com/article/news/cambridge-analytica-not-involved-in-eu-referendum-finds-ico/id/5075052"
+ },
+ {
+  "f": "poglavlje13.js",
+  "staro": "(kasnije optužena negligent homicide, suspended sentence 2023)",
+  "novo": "(kasnije optužena; 2023. priznala je ugrožavanje i dobila tri godine uvjetnog nadzora)",
+  "razlog": "kazna: tri godine probacije za ugrožavanje",
+  "izvor": "https://en.wikipedia.org/wiki/Death_of_Elaine_Herzberg"
+ },
+ {
+  "f": "poglavlje13.js",
+  "staro": "implant 29.1.2024 — Noland Arbaugh (29-godišnji paraplegičar, ozljeda 2016). Implant N1 ima 1024 elektrode",
+  "novo": "implant 29.1.2024 — Noland Arbaugh (29-godišnji tetraplegičar, ozljeda 2016). Implant N1 ima 1024 elektrode",
+  "razlog": "Arbaugh je tetraplegičar",
+  "izvor": "https://en.wikipedia.org/wiki/Noland_Arbaugh"
+ },
+ {
+  "f": "poglavlje13.js",
+  "staro": "Fukuyama (Our Posthuman Future 2002)",
+  "novo": "Fukuyama (Foreign Policy 2004)",
+  "razlog": "izraz je iz članka „Transhumanism”, Foreign Policy 2004., ne iz knjige iz 2002.",
+  "izvor": "https://foreignpolicy.com/2009/10/23/transhumanism/"
+ },
+ {
+  "f": "poglavlje13.js",
+  "staro": "Transhumanist FAQ\\\" 1999, \\\"Letter from Utopia\\\" 2005) — akademski temelj. World",
+  "novo": "Transhumanist FAQ\\\" 1999, \\\"Letter from Utopia\\\" 2008) — akademski temelj. World",
+  "razlog": "objavljeno 2008.",
+  "izvor": "https://www.fhi.ox.ac.uk/bostrom-n-letter-from-utopia-studies-in-ethics-law-and-technology-vol-2-no-1-2008-pp-1-7"
+ },
+ {
+  "f": "poglavlje13.js",
+  "staro": "raspušten travanj 2024 zbog kontroverza (Bostromov rasistički e-mail iz 1996 procurio 2023)",
+  "novo": "zatvoren je u travnju 2024. nakon administrativnih sporova s Oxfordom; Bostrom je 2023. bio kritiziran i zbog rasističkog e-maila iz 1996",
+  "razlog": "FHI je zatvoren zbog spora s Filozofskim fakultetom u Oxfordu („administrative headwinds”), ne zbog e-maila iz 1996.",
+  "izvor": "https://www.futureofhumanityinstitute.org/ ; https://dailynous.com/2024/04/18/end-future-of-humanity-institute/"
+ },
+ {
+  "f": "poglavlje13.js",
+  "staro": "Asilomar prevode HRZZ + UAI; svi temelji nacionalne AI strategije.",
+  "novo": "načela iz Asilomara nisu obvezujuća, ali se spominju u raspravama o etici AI-a.",
+  "razlog": "U Hrvatskoj nije osnovan „Ured za AI” (UAI) 2024.; ministarstvo je Komisiji prijavilo tijela za zaštitu temeljnih prava",
+  "izvor": "https://mpudt.gov.hr/news-25399/list-of-competent-authorities-under-artificial-inteligence-act-notified/29658 ; https://artificialintelligenceact.eu/national-implementation-plans/"
+ },
+ {
+  "f": "poglavlje13.js",
+  "staro": "usvojen 13.3.2024 · stupa na snagu 2.8.2024",
+  "novo": "izglasan u Europskom parlamentu 13.3.2024 · na snazi od 1.8.2024",
+  "razlog": "Akt je stupio na snagu 1. 8. 2024. (dvadeseti dan od objave 12. 7. 2024.); 13. 3. 2024. bilo je glasovanje u Parlamentu",
+  "izvor": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+ },
+ {
+  "f": "poglavlje13.js",
+  "staro": "EU AI Act</strong> usvojen 13.3.2024 (Europski parlament,",
+  "novo": "EU AI Act</strong> izglasan je 13.3.2024 (Europski parlament,",
+  "razlog": "Akt je stupio na snagu 1. 8. 2024. (dvadeseti dan od objave 12. 7. 2024.); 13. 3. 2024. bilo je glasovanje u Parlamentu",
+  "izvor": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+ },
+ {
+  "f": "poglavlje13.js",
+  "staro": "čl. 5(d) <em>real-time biometric ID</em> — Clearview AI",
+  "novo": "čl. 5. st. 1. (h) <em>real-time biometric ID</em> i (e) <em>baze lica prikupljene s interneta</em> — Clearview AI",
+  "razlog": "biometrijska identifikacija je točka (h), prikupljanje slika lica točka (e)",
+  "izvor": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+ },
+ {
+  "f": "poglavlje13.js",
+  "staro": "UAI (Ured za AI) implementacija do 2.8.2026",
+  "novo": "većina odredaba AI Acta primjenjuje se od 2.8.2026",
+  "razlog": "U Hrvatskoj nije osnovan „Ured za AI” (UAI) 2024.; ministarstvo je Komisiji prijavilo tijela za zaštitu temeljnih prava",
+  "izvor": "https://mpudt.gov.hr/news-25399/list-of-competent-authorities-under-artificial-inteligence-act-notified/29658 ; https://artificialintelligenceact.eu/national-implementation-plans/"
+ },
+ {
+  "f": "poglavlje13.js",
+  "staro": "nakon GPT-4 8.3.2023",
+  "novo": "nakon GPT-4 14.3.2023",
+  "razlog": "GPT-4 objavljen je 14. 3. 2023. (kako piše i drugdje u poglavlju)",
+  "izvor": "https://openai.com/index/gpt-4-research/"
+ },
+ {
+  "f": "poglavlje13.js",
+  "staro": "2023, Hrvatska UAI 2024).<",
+  "novo": "2023, primjena u Hrvatskoj).<",
+  "razlog": "U Hrvatskoj nije osnovan „Ured za AI” (UAI) 2024.; ministarstvo je Komisiji prijavilo tijela za zaštitu temeljnih prava",
+  "izvor": "https://mpudt.gov.hr/news-25399/list-of-competent-authorities-under-artificial-inteligence-act-notified/29658 ; https://artificialintelligenceact.eu/national-implementation-plans/"
+ },
+ {
+  "f": "poglavlje13.js",
+  "staro": "Hrvatska bi trebala slijediti EU model (UAI implementacija do 2.8.2026), ne SAD laissez-faire pristup.<",
+  "novo": "Hrvatska bi trebala slijediti EU model (primjena većine odredaba od 2.8.2026), ne SAD laissez-faire pristup.<",
+  "razlog": "U Hrvatskoj nije osnovan „Ured za AI” (UAI) 2024.; ministarstvo je Komisiji prijavilo tijela za zaštitu temeljnih prava",
+  "izvor": "https://mpudt.gov.hr/news-25399/list-of-competent-authorities-under-artificial-inteligence-act-notified/29658 ; https://artificialintelligenceact.eu/national-implementation-plans/"
+ },
+ {
+  "f": "poglavlje13.js",
+  "staro": "tvrde da je AI \\\"nuklearno oružje 21. stoljeća\\\" — tko",
+  "novo": "uspoređuju strateške posljedice AI-a s nuklearnim oružjem — tko",
+  "razlog": "navodni citat iz knjige The Age of AI ne može se potvrditi",
+  "izvor": "bez izvora"
+ },
+ {
+  "f": "poglavlje13.js",
+  "staro": ": UAI (Ured za AI) osnovan 2024; HRZZ (Hrvatska zaklada za znanost) financira AI safety research; Hrvatska potpisnica Bletchley Declaration. Implementacija",
+  "novo": ": EU AI Act primjenjuje se izravno, a Deklaraciju iz Bletchleyja potpisala je Europska unija. Implementacija",
+  "razlog": "Hrvatska nije među 28 država potpisnica Deklaracije iz Bletchleyja, „Ured za AI” ne postoji, a financiranje AI safety istraživanja nema izvora",
+  "izvor": "https://www.gov.uk/government/publications/ai-safety-summit-2023-the-bletchley-declaration ; https://mpudt.gov.hr/news-25399/list-of-competent-authorities-under-artificial-inteligence-act-notified/29658 ; https://artificialintelligenceact.eu/national-implementation-plans/"
+ },
+ {
+  "f": "poglavlje13.js",
+  "staro": " + Hrvatska UAI</div",
+  "novo": " + primjena u Hrvatskoj</div",
+  "razlog": "U Hrvatskoj nije osnovan „Ured za AI” (UAI) 2024.; ministarstvo je Komisiji prijavilo tijela za zaštitu temeljnih prava",
+  "izvor": "https://mpudt.gov.hr/news-25399/list-of-competent-authorities-under-artificial-inteligence-act-notified/29658 ; https://artificialintelligenceact.eu/national-implementation-plans/"
+ },
+ {
+  "f": "poglavlje13.js",
+  "staro": "raspušten travanj 2024 zbog Bostromova rasističkog e-maila iz 1996",
+  "novo": "zatvoren je u travnju 2024. nakon administrativnih sporova, a Bostrom je kritiziran i zbog rasističkog e-maila iz 1996",
+  "razlog": "FHI je zatvoren zbog spora s Filozofskim fakultetom u Oxfordu („administrative headwinds”), ne zbog e-maila iz 1996.",
+  "izvor": "https://www.futureofhumanityinstitute.org/ ; https://dailynous.com/2024/04/18/end-future-of-humanity-institute/"
+ },
+ {
+  "f": "poglavlje13.js",
+  "staro": "Empirijski: Kineski AI je 1-2 generacije iza Zapada (Stanford AI Index 2024), pa pauza zapada ne bi automatski premjestila vodstvo.",
+  "novo": "Pauza Zapada ne bi nužno automatski premjestila vodstvo.",
+  "razlog": "procjena „1-2 generacije” ne može se potvrditi i zastarjela je",
+  "izvor": "bez izvora"
+ },
+ {
+  "f": "poglavlje13.js",
+  "staro": "Act do 2.8.2026 (UAI - Ured za AI 2024); jačanje HRZZ-",
+  "novo": "Act do 2.8.2026; jačanje HRZZ-",
+  "razlog": "U Hrvatskoj nije osnovan „Ured za AI” (UAI) 2024.; ministarstvo je Komisiji prijavilo tijela za zaštitu temeljnih prava",
+  "izvor": "https://mpudt.gov.hr/news-25399/list-of-competent-authorities-under-artificial-inteligence-act-notified/29658 ; https://artificialintelligenceact.eu/national-implementation-plans/"
+ },
+ {
+  "f": "poglavlje13.js",
+  "staro": "ovog AI safety researcha; izgradnja UAI kapaciteta; sudjelovanje u Bletchley",
+  "novo": "ovog AI safety researcha; izgradnja kapaciteta nadležnih tijela; sudjelovanje u Bletchley",
+  "razlog": "U Hrvatskoj nije osnovan „Ured za AI” (UAI) 2024.; ministarstvo je Komisiji prijavilo tijela za zaštitu temeljnih prava",
+  "izvor": "https://mpudt.gov.hr/news-25399/list-of-competent-authorities-under-artificial-inteligence-act-notified/29658 ; https://artificialintelligenceact.eu/national-implementation-plans/"
+ },
+ {
+  "f": "poglavlje13.js",
+  "staro": "· Hrvatska UAI ·",
+  "novo": "· primjena u Hrvatskoj ·",
+  "razlog": "U Hrvatskoj nije osnovan „Ured za AI” (UAI) 2024.; ministarstvo je Komisiji prijavilo tijela za zaštitu temeljnih prava",
+  "izvor": "https://mpudt.gov.hr/news-25399/list-of-competent-authorities-under-artificial-inteligence-act-notified/29658 ; https://artificialintelligenceact.eu/national-implementation-plans/"
+ },
+ {
+  "f": "poglavlje13.js",
+  "staro": "Bletchley + Hrvatska UAI).<br><br>Svaka",
+  "novo": "Bletchley + primjena u Hrvatskoj).<br><br>Svaka",
+  "razlog": "U Hrvatskoj nije osnovan „Ured za AI” (UAI) 2024.; ministarstvo je Komisiji prijavilo tijela za zaštitu temeljnih prava",
+  "izvor": "https://mpudt.gov.hr/news-25399/list-of-competent-authorities-under-artificial-inteligence-act-notified/29658 ; https://artificialintelligenceact.eu/national-implementation-plans/"
+ },
+ {
+  "f": "poglavlje13.js",
+  "staro": "2023 + Hrvatska UAI).</",
+  "novo": "2023 + primjena u Hrvatskoj).</",
+  "razlog": "U Hrvatskoj nije osnovan „Ured za AI” (UAI) 2024.; ministarstvo je Komisiji prijavilo tijela za zaštitu temeljnih prava",
+  "izvor": "https://mpudt.gov.hr/news-25399/list-of-competent-authorities-under-artificial-inteligence-act-notified/29658 ; https://artificialintelligenceact.eu/national-implementation-plans/"
+ },
+ {
+  "f": "poglavlje13.js",
+  "staro": "Predsjednik EU HLEG AI 2018-2020 — direktno utjecao na EU AI Act 2024",
+  "novo": "Član EU HLEG AI 2018-2020, čije su smjernice prethodile EU AI Actu 2024",
+  "razlog": "predsjednik HLEG-a bio je Pekka Ala-Pietilä; Floridi je bio član",
+  "izvor": "https://futurium.ec.europa.eu/sk/node/29 ; https://philarchive.org/archive/FLOETR"
+ },
+ {
+  "f": "poglavlje13.js",
+  "staro": "raspušten travanj 2024 zbog kontroverza)",
+  "novo": "zatvoren u travnju 2024)",
+  "razlog": "FHI je zatvoren zbog spora s Filozofskim fakultetom u Oxfordu („administrative headwinds”), ne zbog e-maila iz 1996.",
+  "izvor": "https://www.futureofhumanityinstitute.org/ ; https://dailynous.com/2024/04/18/end-future-of-humanity-institute/"
+ },
+ {
+  "f": "poglavlje13.js",
+  "staro": "Trump 2016 + Brexit Leave 2016 + Cruz",
+  "novo": "Trump 2016 + Cruz",
+  "razlog": "ICO je 2020. utvrdio da Cambridge Analytica nije sudjelovala u referendumskoj kampanji; za Leave je radio AggregateIQ",
+  "izvor": "https://www.research-live.com/article/news/cambridge-analytica-not-involved-in-eu-referendum-finds-ico/id/5075052"
+ },
+ {
+  "f": "poglavlje13.js",
+  "staro": " paraplegičar)",
+  "novo": " tetraplegičar)",
+  "razlog": "Arbaugh je tetraplegičar",
+  "izvor": "https://en.wikipedia.org/wiki/Noland_Arbaugh"
+ },
+ {
+  "f": "poglavlje13.js",
+  "staro": "\\\"najopasnija ideja\\\" 2002)",
+  "novo": "\\\"najopasnija ideja\\\" 2004)",
+  "razlog": "izraz je iz članka „Transhumanism”, Foreign Policy 2004., ne iz knjige iz 2002.",
+  "izvor": "https://foreignpolicy.com/2009/10/23/transhumanism/"
+ },
+ {
+  "f": "poglavlje13.js",
+  "staro": "· prvi humani BCI implant.",
+  "novo": "· prvi Neuralinkov implant u čovjeka.",
+  "razlog": "nije prvi BCI implant u čovjeka (BrainGate 2004.), nego prvi Neuralinkov",
+  "izvor": "https://www.nature.com/articles/nature04970"
+ },
+ {
+  "f": "poglavlje13.js",
+  "staro": " (15-35% Ivy League studenata)",
+  "novo": "",
+  "razlog": "postotak pripisan Wadleyju nema provjerljiv izvor",
+  "izvor": "bez izvora"
+ },
+ {
+  "f": "poglavlje13.js",
+  "staro": "kontekst</strong> (UAI 2024)",
+  "novo": "kontekst</strong>",
+  "razlog": "U Hrvatskoj nije osnovan „Ured za AI” (UAI) 2024.; ministarstvo je Komisiji prijavilo tijela za zaštitu temeljnih prava",
+  "izvor": "https://mpudt.gov.hr/news-25399/list-of-competent-authorities-under-artificial-inteligence-act-notified/29658 ; https://artificialintelligenceact.eu/national-implementation-plans/"
+ },
+ {
+  "f": "poglavlje13.js",
+  "staro": "2023, Hrvatska UAI 2024). ",
+  "novo": "2023, primjena u Hrvatskoj). ",
+  "razlog": "U Hrvatskoj nije osnovan „Ured za AI” (UAI) 2024.; ministarstvo je Komisiji prijavilo tijela za zaštitu temeljnih prava",
+  "izvor": "https://mpudt.gov.hr/news-25399/list-of-competent-authorities-under-artificial-inteligence-act-notified/29658 ; https://artificialintelligenceact.eu/national-implementation-plans/"
+ },
+ {
+  "f": "poglavlje13.js",
+  "staro": "Bletchley + Hrvatska UAI).<br><br><",
+  "novo": "Bletchley + primjena u Hrvatskoj).<br><br><",
+  "razlog": "U Hrvatskoj nije osnovan „Ured za AI” (UAI) 2024.; ministarstvo je Komisiji prijavilo tijela za zaštitu temeljnih prava",
+  "izvor": "https://mpudt.gov.hr/news-25399/list-of-competent-authorities-under-artificial-inteligence-act-notified/29658 ; https://artificialintelligenceact.eu/national-implementation-plans/"
+ },
+ {
+  "f": "poglavlje13.js",
+  "staro": "+ Hrvatska UAI ·",
+  "novo": "+ primjena u Hrvatskoj ·",
+  "razlog": "U Hrvatskoj nije osnovan „Ured za AI” (UAI) 2024.; ministarstvo je Komisiji prijavilo tijela za zaštitu temeljnih prava",
+  "izvor": "https://mpudt.gov.hr/news-25399/list-of-competent-authorities-under-artificial-inteligence-act-notified/29658 ; https://artificialintelligenceact.eu/national-implementation-plans/"
+ },
+ {
+  "f": "poglavlje13.js",
+  "staro": "<em>UAI (Ured za AI)</em> osnovan 2024; <em>HRZZ</em> (Hrvatska zaklada za znanost) financira AI safety research; Hrvatska potpisnica Bletchley Declaration.",
+  "novo": "EU AI Act primjenjuje se izravno, a Deklaraciju iz Bletchleyja potpisala je Europska unija.",
+  "razlog": "Hrvatska nije među 28 država potpisnica Deklaracije iz Bletchleyja, „Ured za AI” ne postoji, a financiranje AI safety istraživanja nema izvora",
+  "izvor": "https://www.gov.uk/government/publications/ai-safety-summit-2023-the-bletchley-declaration ; https://mpudt.gov.hr/news-25399/list-of-competent-authorities-under-artificial-inteligence-act-notified/29658 ; https://artificialintelligenceact.eu/national-implementation-plans/"
+ },
+ {
+  "f": "poglavlje13.js",
+  "staro": "Hrvatska bi trebala slijediti EU model (UAI implementacija do 2.8.2026), ne SAD laissez-faire pristup.\\\"",
+  "novo": "Hrvatska bi trebala slijediti EU model (primjena većine odredaba od 2.8.2026), ne SAD laissez-faire pristup.\\\"",
+  "razlog": "U Hrvatskoj nije osnovan „Ured za AI” (UAI) 2024.; ministarstvo je Komisiji prijavilo tijela za zaštitu temeljnih prava",
+  "izvor": "https://mpudt.gov.hr/news-25399/list-of-competent-authorities-under-artificial-inteligence-act-notified/29658 ; https://artificialintelligenceact.eu/national-implementation-plans/"
+ },
+ {
+  "f": "poglavlje13.js",
+  "staro": " + Hrvatska UAI</em",
+  "novo": " + primjena u Hrvatskoj</em",
+  "razlog": "U Hrvatskoj nije osnovan „Ured za AI” (UAI) 2024.; ministarstvo je Komisiji prijavilo tijela za zaštitu temeljnih prava",
+  "izvor": "https://mpudt.gov.hr/news-25399/list-of-competent-authorities-under-artificial-inteligence-act-notified/29658 ; https://artificialintelligenceact.eu/national-implementation-plans/"
+ },
+ {
+  "f": "poglavlje13.js",
+  "staro": "— \\\"AI je nuklearno oružje 21. stoljeća\\\"; tko",
+  "novo": "uspoređuju strateške posljedice AI-a s nuklearnim oružjem; tko",
+  "razlog": "navodni citat iz knjige The Age of AI ne može se potvrditi",
+  "izvor": "bez izvora"
+ },
+ {
+  "f": "poglavlje13.js",
+  "staro": "28 zemalja + EU + <em>Kina</em> potpisali",
+  "novo": "potpisali 28 zemalja, među njima <em>Kina</em>, i EU",
+  "razlog": "Kina je među 28 zemalja",
+  "izvor": "https://www.gov.uk/government/publications/ai-safety-summit-2023-the-bletchley-declaration"
+ },
+ {
+  "f": "poglavlje13.js",
+  "staro": "UAI (Ured za AI) osnovan 2024; HRZZ financira AI safety research; ",
+  "novo": "",
+  "razlog": "Hrvatska nije među 28 država potpisnica Deklaracije iz Bletchleyja, „Ured za AI” ne postoji, a financiranje AI safety istraživanja nema izvora",
+  "izvor": "https://www.gov.uk/government/publications/ai-safety-summit-2023-the-bletchley-declaration ; https://mpudt.gov.hr/news-25399/list-of-competent-authorities-under-artificial-inteligence-act-notified/29658 ; https://artificialintelligenceact.eu/national-implementation-plans/"
+ },
+ {
+  "f": "poglavlje13.js",
+  "staro": "Act do 2.8.2026 (UAI - Ured za AI 2024); jačanje HRZZ AI safety researcha; izgradnja UAI kapaciteta; sudjelovanje u Bletchley",
+  "novo": "Act do 2.8.2026; jačanje HRZZ AI safety researcha; izgradnja kapaciteta nadležnih tijela; sudjelovanje u Bletchley",
+  "razlog": "U Hrvatskoj nije osnovan „Ured za AI” (UAI) 2024.; ministarstvo je Komisiji prijavilo tijela za zaštitu temeljnih prava",
+  "izvor": "https://mpudt.gov.hr/news-25399/list-of-competent-authorities-under-artificial-inteligence-act-notified/29658 ; https://artificialintelligenceact.eu/national-implementation-plans/"
+ },
+ {
+  "f": "poglavlje13.js",
+  "staro": " Hrvatska UAI 2024 ",
+  "novo": " primjena u Hrvatskoj ",
+  "razlog": "U Hrvatskoj nije osnovan „Ured za AI” (UAI) 2024.; ministarstvo je Komisiji prijavilo tijela za zaštitu temeljnih prava",
+  "izvor": "https://mpudt.gov.hr/news-25399/list-of-competent-authorities-under-artificial-inteligence-act-notified/29658 ; https://artificialintelligenceact.eu/national-implementation-plans/"
+ },
+ {
+  "f": "poglavlje13.js",
+  "staro": "Floridi predsjednik EU HLEG AI 2018-2020 — direktno utjecao na EU AI Act 2024",
+  "novo": "Floridi član EU HLEG AI 2018-2020, čije su smjernice prethodile EU AI Actu 2024",
+  "razlog": "predsjednik HLEG-a bio je Pekka Ala-Pietilä; Floridi je bio član",
+  "izvor": "https://futurium.ec.europa.eu/sk/node/29 ; https://philarchive.org/archive/FLOETR"
+ },
+ {
+  "f": "poglavlje13.js",
+  "staro": "raspušten travanj 2024 zbog Bostromovih kontroverza",
+  "novo": "zatvoren je u travnju 2024",
+  "razlog": "FHI je zatvoren zbog spora s Filozofskim fakultetom u Oxfordu („administrative headwinds”), ne zbog e-maila iz 1996.",
+  "izvor": "https://www.futureofhumanityinstitute.org/ ; https://dailynous.com/2024/04/18/end-future-of-humanity-institute/"
+ },
+ {
+  "f": "poglavlje13.js",
+  "staro": "slobodno — 94% AI sustava",
+  "novo": "slobodno — većina AI sustava",
+  "razlog": "postotak 94% nema izvora u Aktu; Komisija govori o velikoj većini sustava",
+  "izvor": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+ },
+ {
+  "f": "poglavlje13.js",
+  "staro": "implementacija do 2.8.2026 (UAI)",
+  "novo": "implementacija do 2.8.2026",
+  "razlog": "U Hrvatskoj nije osnovan „Ured za AI” (UAI) 2024.; ministarstvo je Komisiji prijavilo tijela za zaštitu temeljnih prava",
+  "izvor": "https://mpudt.gov.hr/news-25399/list-of-competent-authorities-under-artificial-inteligence-act-notified/29658 ; https://artificialintelligenceact.eu/national-implementation-plans/"
+ },
+ {
+  "f": "poglavlje13.js",
+  "staro": "EU AI Act 2024 obvezuje transparentnost algoritma autonomnih vozila (high-risk AI)",
+  "novo": "EU AI Act 2024 obvezuje transparentnost visokorizičnog AI-a (za vozila kroz posebne propise o homologaciji)",
+  "razlog": "vozila su u Prilogu I. odjeljku B; prema čl. 2. st. 2. obveze za visokorizične sustave ne primjenjuju se izravno",
+  "izvor": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+ },
+ {
+  "f": "poglavlje13.js",
+  "staro": ": Trump 2016, Brexit Leave 2016, Cruz primaries",
+  "novo": ": Trump 2016, Cruz primaries",
+  "razlog": "ICO je 2020. utvrdio da Cambridge Analytica nije sudjelovala u referendumskoj kampanji; za Leave je radio AggregateIQ",
+  "izvor": "https://www.research-live.com/article/news/cambridge-analytica-not-involved-in-eu-referendum-finds-ico/id/5075052"
+ },
+ {
+  "f": "poglavlje13.js",
+  "staro": "Fukuyama Our Posthuman Future 2002",
+  "novo": "Fukuyama, Foreign Policy 2004",
+  "razlog": "izraz je iz članka „Transhumanism”, Foreign Policy 2004., ne iz knjige iz 2002.",
+  "izvor": "https://foreignpolicy.com/2009/10/23/transhumanism/"
+ },
+ {
+  "f": "poglavlje13.js",
+  "staro": "(paraplegičar,",
+  "novo": "(tetraplegičar,",
+  "razlog": "Arbaugh je tetraplegičar",
+  "izvor": "https://en.wikipedia.org/wiki/Noland_Arbaugh"
+ },
+ {
+  "f": "poglavlje13.js",
+  "staro": " (15-35% Ivy League studenata, Wadleyju 2020)",
+  "novo": "",
+  "razlog": "postotak pripisan Wadleyju nema provjerljiv izvor",
+  "izvor": "bez izvora"
+ },
+ {
+  "f": "poglavlje16.js",
+  "staro": " Pinker (post-2023): \\\"<em>Critical thinking je sad pitanje preživljavanja demokracije</em>\\\".",
+  "novo": "",
+  "razlog": "riječi pripisane Pinkeru kao citat ne mogu se potvrditi",
+  "izvor": "bez izvora"
+ },
+ {
+  "f": "poglavlje16.js",
+  "staro": " <strong>Hrvatska kontekst</strong>: ESET i Avast (suradnja s Hrvatskom kibernetičkom agencijom) razvijaju AI deepfake detektore",
+  "novo": "",
+  "razlog": "neprovjerljiva tvrdnja bez izvora",
+  "izvor": "bez izvora"
+ },
+ {
+  "f": "poglavlje16.js",
+  "staro": "; UAI (Ured za AI) priprema regulaciju.",
+  "novo": ".",
+  "razlog": "U Hrvatskoj nije osnovan „Ured za AI” (UAI) 2024.; ministarstvo je Komisiji prijavilo tijela za zaštitu temeljnih prava",
+  "izvor": "https://mpudt.gov.hr/news-25399/list-of-competent-authorities-under-artificial-inteligence-act-notified/29658 ; https://artificialintelligenceact.eu/national-implementation-plans/"
+ },
+ {
+  "f": "poglavlje16.js",
+  "staro": "Bannon (CA supredsjednik)",
+  "novo": "Bannon (potpredsjednik CA)",
+  "razlog": "Bannon je bio potpredsjednik tvrtke",
+  "izvor": "https://www.britannica.com/biography/Steve-Bannon"
+ },
+ {
+  "f": "poglavlje16.js",
+  "staro": "Trump 2016 + Brexit 2016 (cross",
+  "novo": "Trump 2016 (cross",
+  "razlog": "ICO je 2020. utvrdio da Cambridge Analytica nije sudjelovala u referendumskoj kampanji; za Leave je radio AggregateIQ",
+  "izvor": "https://www.research-live.com/article/news/cambridge-analytica-not-involved-in-eu-referendum-finds-ico/id/5075052"
+ },
+ {
+  "f": "poglavlje16.js",
+  "staro": " + Brexit + Cruz",
+  "novo": " + Cruz",
+  "razlog": "ICO je 2020. utvrdio da Cambridge Analytica nije sudjelovala u referendumskoj kampanji; za Leave je radio AggregateIQ",
+  "izvor": "https://www.research-live.com/article/news/cambridge-analytica-not-involved-in-eu-referendum-finds-ico/id/5075052"
+ },
+ {
+  "f": "poglavlje16.js",
+  "staro": "<strong>Hrvatska kontekst</strong>: 2024 Ured za sprečavanje korupcije postavlja <em>witness credibility kriterija</em> u skladu s EU Directive 2019/1937 (Whistleblower Protection, NN 46/2022, cross-ref E12).",
+  "novo": "<strong>Hrvatska kontekst</strong>: prijavitelje nepravilnosti štiti Zakon o zaštiti prijavitelja nepravilnosti (NN 46/2022, cross-ref E12), koji provodi EU Directive 2019/1937.",
+  "razlog": "navodno tijelo i kriteriji ne mogu se potvrditi; zakon postoji",
+  "izvor": "https://narodne-novine.nn.hr/clanci/sluzbeni/2022_04_46_572.html"
+ },
+ {
+  "f": "poglavlje16.js",
+  "staro": "(200.000+ ubijenih)",
+  "novo": "(oko 70.000 ubijenih do kolovoza 1941.)",
+  "razlog": "u službenoj fazi do kolovoza 1941. ubijeno je oko 70 000 ljudi; veće brojke obuhvaćaju i kasnije razdoblje",
+  "izvor": "https://encyclopedia.ushmm.org/content/en/article/euthanasia-program"
+ },
+ {
+  "f": "poglavlje16.js",
+  "staro": ", <em>Portugal</em> 2023 (Marcelo veto, parlament nadglasao).",
+  "novo": " (portugalski zakon iz 2023. ne primjenjuje se: Ustavni sud 2025. osporio je dio odredaba).",
+  "razlog": "zakon 22/2023 nije se primjenjivao: nije donesen provedbeni propis, a Ustavni je sud 2025. dio odredaba proglasio neustavnima",
+  "izvor": "https://portugaldecoded.substack.com/p/constitutional-court-strikes-down ; https://rr.pt/noticia/politica/2026/05/01/governo-mantem-falta-de-seguranca-juridica-para-avancar-com-regulamentacao-da-eutanasia/469089/"
+ },
+ {
+  "f": "poglavlje16.js",
+  "staro": "<em>(1) Veteran Allan Nichols</em> ponuđen MAID umjesto smještaja (2022, Trudeau ministar odbio)",
+  "novo": "<em>(1) Alan Nichols</em> dobio je MAID 2019, a u zahtjevu je naveden gubitak sluha",
+  "razlog": "Alan Nichols nije bio veteran; MAID je dobio 2019. uz naveden gubitak sluha; veteranov slučaj iz 2022. je drugi",
+  "izvor": "https://www.washingtontimes.com/news/2022/aug/11/experts-see-canadas-euthanasia-laws-as-threat-to-d/ ; https://parl.ca/DocumentViewer/en/44-1/AMAD/meeting-13/evidence"
+ },
+ {
+  "f": "poglavlje16.js",
+  "staro": "(multifocal akathisia)",
+  "novo": "(cerebelarna ataksija)",
+  "razlog": "Foley ima cerebelarnu ataksiju",
+  "izvor": "https://www.ewtnnews.com/world/americas/ottawa-man-offered-euthanasia-multiple-times-i-don-t-want-to-give-up-my-life"
+ },
+ {
+  "f": "poglavlje16.js",
+  "staro": "<em>(3) AMAD audit 2022</em> — 173 slučaja gdje pacijent <em>nije bio terminalan</em>, prihvaćen MAID",
+  "novo": "<em>(3) Health Canada 2022</em> — 463 slučaja u kojima smrt <em>nije bila razumno predvidljiva</em>",
+  "razlog": "broj 173 ne može se potvrditi; Health Canada bilježi 463 slučaja u 2022. (3,5 %)",
+  "izvor": "https://www.canada.ca/en/health-canada/services/publications/health-system-services/annual-report-medical-assistance-dying-2022.html"
+ },
+ {
+  "f": "poglavlje16.js",
+  "staro": "Zagrebački liječnički zbor + UAI 2024 + Etička komisija za istraživanja sa zdravstvenim podacima MZ-a 2008+.",
+  "novo": "rasprava mora krenuti od podataka, ne od straha.",
+  "razlog": "U Hrvatskoj nije osnovan „Ured za AI” (UAI) 2024.; ministarstvo je Komisiji prijavilo tijela za zaštitu temeljnih prava",
+  "izvor": "https://mpudt.gov.hr/news-25399/list-of-competent-authorities-under-artificial-inteligence-act-notified/29658 ; https://artificialintelligenceact.eu/national-implementation-plans/"
+ },
+ {
+  "f": "poglavlje16.js",
+  "staro": "<em>raspušten travanj 2024</em> nakon kontroverza (rasistički e-mail 1996 procurio 2023)",
+  "novo": "<em>zatvoren je u travnju 2024</em> nakon administrativnih sporova",
+  "razlog": "FHI je zatvoren zbog spora s Filozofskim fakultetom u Oxfordu („administrative headwinds”), ne zbog e-maila iz 1996.",
+  "izvor": "https://www.futureofhumanityinstitute.org/ ; https://dailynous.com/2024/04/18/end-future-of-humanity-institute/"
+ },
+ {
+  "f": "poglavlje16.js",
+  "staro": "UAI (Ured za AI 2024) i HRZZ kao institucionalni autoriteti za AI rizik — koriste se istim kriterijima",
+  "novo": "domaće institucije koje govore o AI riziku procjenjuju se istim kriterijima",
+  "razlog": "U Hrvatskoj nije osnovan „Ured za AI” (UAI) 2024.; ministarstvo je Komisiji prijavilo tijela za zaštitu temeljnih prava",
+  "izvor": "https://mpudt.gov.hr/news-25399/list-of-competent-authorities-under-artificial-inteligence-act-notified/29658 ; https://artificialintelligenceact.eu/national-implementation-plans/"
+ },
+ {
+  "f": "poglavlje16.js",
+  "staro": " (uveo Aristotelov učenik Andronik s Roda u 1. st. BC, ne sam Aristotel — Aristotel koristio \\\"<em>Coriscus je čovjek</em>\\\")",
+  "novo": " (kasniji školski primjer, ne potječe iz Aristotelovih Analitika)",
+  "razlog": "Andronik je živio tri stoljeća poslije Aristotela i nije mu bio učenik",
+  "izvor": "https://www.enciklopedija.hr/clanak/andronik-s-roda"
+ },
+ {
+  "f": "poglavlje16.js",
+  "staro": "HRT u suradnji s ESET-om i Avastom razvija deepfake detektore 2024; Filozofski fakultet Zagreb od 1995 predaje \\\"Klasične retorike\\\" (prof. Senker, Pavličić).",
+  "novo": "obveza označavanja AI sadržaja vrijedi i u Hrvatskoj jer se uredba primjenjuje izravno.",
+  "razlog": "neprovjerljiva tvrdnja bez izvora",
+  "izvor": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+ },
+ {
+  "f": "poglavlje16.js",
+  "staro": " <strong>Hrvatski kontekst</strong>: Carroll naveden u Šenoinom <em>Pamfletu o knjizi</em> 1879; suvremeni hrvatski filozof Nenad Miščević (Filozofski fakultet Zagreb) razvija Carrollov regress u <em>Filozofija znanosti</em> 2003.",
+  "novo": "",
+  "razlog": "Šenoa je umro 1881., a Carrollov je tekst iz 1895.; ostalo neprovjerljivo",
+  "izvor": "https://www.enciklopedija.hr/clanak/senoa-august"
+ },
+ {
+  "f": "poglavlje16.js",
+  "staro": "profesor USC od 1965",
+  "novo": "profesor USC od 1990-ih",
+  "razlog": "na USC je došao 1992./1993.",
+  "izvor": "https://dornsife.usc.edu/news/?p=12462"
+ },
+ {
+  "f": "poglavlje16.js",
+  "staro": " Pinker post-2023: \\\"<em>Critical thinking je sad pitanje preživljavanja demokracije</em>\\\".",
+  "novo": "",
+  "razlog": "riječi pripisane Pinkeru kao citat ne mogu se potvrditi",
+  "izvor": "bez izvora"
+ },
+ {
+  "f": "poglavlje16.js",
+  "staro": " <strong>Hrvatski kontekst</strong>: Pinker <em>Bolji anđeli naše naravi</em> u prijevodu 2016 (Algoritam); Filozofski fakultet Zagreb predaje (prof. Brečić, Lacković). UAI (Ured za AI 2024) + HRT + HAKOM razvijaju strategiju protiv dezinformacija u skladu s Pinkerovim okvirom.",
+  "novo": "",
+  "razlog": "neprovjerljiva tvrdnja bez izvora; „Ured za AI” ne postoji",
+  "izvor": "https://mpudt.gov.hr/news-25399/list-of-competent-authorities-under-artificial-inteligence-act-notified/29658 ; https://artificialintelligenceact.eu/national-implementation-plans/"
+ },
+ {
+  "f": "poglavlje16.js",
+  "staro": "nekako između — UAI 2024 + HAKOM + AZOP grade institucije",
+  "novo": "nekako između — HAKOM + AZOP grade institucije",
+  "razlog": "U Hrvatskoj nije osnovan „Ured za AI” (UAI) 2024.; ministarstvo je Komisiji prijavilo tijela za zaštitu temeljnih prava",
+  "izvor": "https://mpudt.gov.hr/news-25399/list-of-competent-authorities-under-artificial-inteligence-act-notified/29658 ; https://artificialintelligenceact.eu/national-implementation-plans/"
+ },
+ {
+  "f": "poglavlje16.js",
+  "staro": " (UAI 2024 + obrazovanje)<",
+  "novo": " (EU AI Act + obrazovanje)<",
+  "razlog": "U Hrvatskoj nije osnovan „Ured za AI” (UAI) 2024.; ministarstvo je Komisiji prijavilo tijela za zaštitu temeljnih prava",
+  "izvor": "https://mpudt.gov.hr/news-25399/list-of-competent-authorities-under-artificial-inteligence-act-notified/29658 ; https://artificialintelligenceact.eu/national-implementation-plans/"
+ },
+ {
+  "f": "poglavlje16.js",
+  "staro": "Trump 2016 + Brexit)",
+  "novo": "Trump 2016)",
+  "razlog": "ICO je 2020. utvrdio da Cambridge Analytica nije sudjelovala u referendumskoj kampanji; za Leave je radio AggregateIQ",
+  "izvor": "https://www.research-live.com/article/news/cambridge-analytica-not-involved-in-eu-referendum-finds-ico/id/5075052"
+ },
+ {
+  "f": "poglavlje16.js",
+  "staro": "tvrdi: \\\"<em>Critical thinking je sad pitanje preživljavanja demokracije</em>\\\"",
+  "novo": "tvrdi da je racionalnost važna i za javni život i demokraciju",
+  "razlog": "riječi pripisane Pinkeru kao citat ne mogu se potvrditi",
+  "izvor": "bez izvora za citat"
+ },
+ {
+  "f": "poglavlje16.js",
+  "staro": "2024 + Hrvatska UAI 2024 + AI",
+  "novo": "2024 + primjena u Hrvatskoj + AI",
+  "razlog": "U Hrvatskoj nije osnovan „Ured za AI” (UAI) 2024.; ministarstvo je Komisiji prijavilo tijela za zaštitu temeljnih prava",
+  "izvor": "https://mpudt.gov.hr/news-25399/list-of-competent-authorities-under-artificial-inteligence-act-notified/29658 ; https://artificialintelligenceact.eu/national-implementation-plans/"
+ },
+ {
+  "f": "poglavlje16.js",
+  "staro": " Allan Nichols 2022, AMAD audit 2022 (173 ne-terminalna slučaja). <",
+  "novo": " Alan Nichols 2019, Health Canada 2022 (463 neterminalna slučaja). <",
+  "razlog": "Alan Nichols nije bio veteran; MAID je dobio 2019. uz naveden gubitak sluha; veteranov slučaj iz 2022. je drugi; broj 173 ne može se potvrditi; Health Canada bilježi 463 slučaja u 2022. (3,5 %)",
+  "izvor": "https://www.washingtontimes.com/news/2022/aug/11/experts-see-canadas-euthanasia-laws-as-threat-to-d/ ; https://parl.ca/DocumentViewer/en/44-1/AMAD/meeting-13/evidence ; https://www.canada.ca/en/health-canada/services/publications/health-system-services/annual-report-medical-assistance-dying-2022.html"
+ },
+ {
+  "f": "poglavlje16.js",
+  "staro": "2026 (UAI - Ured za AI 2024);",
+  "novo": "2026;",
+  "razlog": "U Hrvatskoj nije osnovan „Ured za AI” (UAI) 2024.; ministarstvo je Komisiji prijavilo tijela za zaštitu temeljnih prava",
+  "izvor": "https://mpudt.gov.hr/news-25399/list-of-competent-authorities-under-artificial-inteligence-act-notified/29658 ; https://artificialintelligenceact.eu/national-implementation-plans/"
+ },
+ {
+  "f": "poglavlje16.js",
+  "staro": "2021 + Aristotel ~350 BC kao temelj); HAKOM provedba DSA + EU Media Freedom Act; AZOP provedba GDPR + AI Act; HRT + ESET + Avast razvoj deepfake detektora; <em>obrazovanje</em> — uvođenje kritičkog mišljenja u srednjoškolski kurikul kroz Etiku (ovaj chapter E16 ",
+  "novo": "2021 + Aristotel ~350 BC kao temelj); HAKOM provedba DSA + EU Media Freedom Act; AZOP provedba GDPR + AI Act; <em>obrazovanje</em> — uvođenje kritičkog mišljenja u srednjoškolski kurikul kroz Etiku (ovaj chapter E16 ",
+  "razlog": "neprovjerljiva tvrdnja bez izvora",
+  "izvor": "bez izvora"
+ },
+ {
+  "f": "poglavlje16.js",
+  "staro": "Hrvatska UAI 2024 + obrazovanje +",
+  "novo": "Hrvatska EU AI Act + obrazovanje +",
+  "razlog": "U Hrvatskoj nije osnovan „Ured za AI” (UAI) 2024.; ministarstvo je Komisiji prijavilo tijela za zaštitu temeljnih prava",
+  "izvor": "https://mpudt.gov.hr/news-25399/list-of-competent-authorities-under-artificial-inteligence-act-notified/29658 ; https://artificialintelligenceact.eu/national-implementation-plans/"
+ },
+ {
+  "f": "poglavlje16.js",
+  "staro": "Hrvatska UAI 2024 + HAKOM + AZOP gradimo institucije",
+  "novo": "U Hrvatskoj institucije grade HAKOM i AZOP",
+  "razlog": "U Hrvatskoj nije osnovan „Ured za AI” (UAI) 2024.; ministarstvo je Komisiji prijavilo tijela za zaštitu temeljnih prava",
+  "izvor": "https://mpudt.gov.hr/news-25399/list-of-competent-authorities-under-artificial-inteligence-act-notified/29658 ; https://artificialintelligenceact.eu/national-implementation-plans/"
+ },
+ {
+  "f": "poglavlje16.js",
+  "staro": " Hrvatska UAI)",
+  "novo": " primjena u Hrvatskoj)",
+  "razlog": "U Hrvatskoj nije osnovan „Ured za AI” (UAI) 2024.; ministarstvo je Komisiji prijavilo tijela za zaštitu temeljnih prava",
+  "izvor": "https://mpudt.gov.hr/news-25399/list-of-competent-authorities-under-artificial-inteligence-act-notified/29658 ; https://artificialintelligenceact.eu/national-implementation-plans/"
+ },
+ {
+  "f": "poglavlje16.js",
+  "staro": "+ Nichols + AMAD audit 2022). Logički FALLACY",
+  "novo": "+ Nichols + Health Canada 2022). Logički FALLACY",
+  "razlog": "broj 173 ne može se potvrditi; Health Canada bilježi 463 slučaja u 2022. (3,5 %)",
+  "izvor": "https://www.canada.ca/en/health-canada/services/publications/health-system-services/annual-report-medical-assistance-dying-2022.html"
+ },
+ {
+  "f": "poglavlje16.js",
+  "staro": " (UAI 2024 + obrazovanje).",
+  "novo": " (EU AI Act + obrazovanje).",
+  "razlog": "U Hrvatskoj nije osnovan „Ured za AI” (UAI) 2024.; ministarstvo je Komisiji prijavilo tijela za zaštitu temeljnih prava",
+  "izvor": "https://mpudt.gov.hr/news-25399/list-of-competent-authorities-under-artificial-inteligence-act-notified/29658 ; https://artificialintelligenceact.eu/national-implementation-plans/"
+ },
+ {
+  "f": "poglavlje16.js",
+  "staro": " Slovačka/SAD/Tajvan 2024, Hrvatska UAI 2024).",
+  "novo": " Slovačka 2023, SAD i Tajvan 2024, primjena u Hrvatskoj).",
+  "razlog": "slovački su izbori održani 30. 9. 2023., ne 2024.; U Hrvatskoj nije osnovan „Ured za AI” (UAI) 2024.; ministarstvo je Komisiji prijavilo tijela za zaštitu temeljnih prava",
+  "izvor": "https://en.wikipedia.org/wiki/2023_Slovak_parliamentary_election ; https://mpudt.gov.hr/news-25399/list-of-competent-authorities-under-artificial-inteligence-act-notified/29658 ; https://artificialintelligenceact.eu/national-implementation-plans/"
+ },
+ {
+  "f": "poglavlje16.js",
+  "staro": "Trump 2016, Brexit Leave 2016, Cruz",
+  "novo": "Trump 2016, Cruz",
+  "razlog": "ICO je 2020. utvrdio da Cambridge Analytica nije sudjelovala u referendumskoj kampanji; za Leave je radio AggregateIQ",
+  "izvor": "https://www.research-live.com/article/news/cambridge-analytica-not-involved-in-eu-referendum-finds-ico/id/5075052"
+ },
+ {
+  "f": "poglavlje16.js",
+  "staro": "Allan Nichols 2022 (veteran ponuđen MAID umjesto smještaja), AMAD audit 2022 (173 ne-terminalna slučaja). <",
+  "novo": "Alan Nichols 2019, Health Canada 2022 (463 neterminalna slučaja). <",
+  "razlog": "Alan Nichols nije bio veteran; MAID je dobio 2019. uz naveden gubitak sluha; veteranov slučaj iz 2022. je drugi; broj 173 ne može se potvrditi; Health Canada bilježi 463 slučaja u 2022. (3,5 %)",
+  "izvor": "https://www.washingtontimes.com/news/2022/aug/11/experts-see-canadas-euthanasia-laws-as-threat-to-d/ ; https://parl.ca/DocumentViewer/en/44-1/AMAD/meeting-13/evidence ; https://www.canada.ca/en/health-canada/services/publications/health-system-services/annual-report-medical-assistance-dying-2022.html"
+ },
+ {
+  "f": "poglavlje16.js",
+  "staro": "2023 + Hrvatska UAI 2024). FLI",
+  "novo": "2023 + primjena u Hrvatskoj). FLI",
+  "razlog": "U Hrvatskoj nije osnovan „Ured za AI” (UAI) 2024.; ministarstvo je Komisiji prijavilo tijela za zaštitu temeljnih prava",
+  "izvor": "https://mpudt.gov.hr/news-25399/list-of-competent-authorities-under-artificial-inteligence-act-notified/29658 ; https://artificialintelligenceact.eu/national-implementation-plans/"
+ },
+ {
+  "f": "poglavlje16.js",
+  "staro": ", ne individualna; <em>\\\"Critical thinking je sad pitanje preživljavanja demokracije\\\"</em>",
+  "novo": ", ne individualna",
+  "razlog": "riječi pripisane Pinkeru kao citat ne mogu se potvrditi",
+  "izvor": "bez izvora"
+ },
+ {
+  "f": "poglavlje16.js",
+  "staro": "Hrvatska UAI 2024 + obrazovanje (",
+  "novo": "Hrvatska EU AI Act + obrazovanje (",
+  "razlog": "U Hrvatskoj nije osnovan „Ured za AI” (UAI) 2024.; ministarstvo je Komisiji prijavilo tijela za zaštitu temeljnih prava",
+  "izvor": "https://mpudt.gov.hr/news-25399/list-of-competent-authorities-under-artificial-inteligence-act-notified/29658 ; https://artificialintelligenceact.eu/national-implementation-plans/"
+ },
+ {
+  "f": "poglavlje16.js",
+  "staro": " Hrvatska UAI 2024<",
+  "novo": " primjena u Hrvatskoj<",
+  "razlog": "U Hrvatskoj nije osnovan „Ured za AI” (UAI) 2024.; ministarstvo je Komisiji prijavilo tijela za zaštitu temeljnih prava",
+  "izvor": "https://mpudt.gov.hr/news-25399/list-of-competent-authorities-under-artificial-inteligence-act-notified/29658 ; https://artificialintelligenceact.eu/national-implementation-plans/"
+ },
+ {
+  "f": "poglavlje16.js",
+  "staro": "Bannon supredsjednik CA",
+  "novo": "Bannon potpredsjednik CA",
+  "razlog": "Bannon je bio potpredsjednik tvrtke",
+  "izvor": "https://www.britannica.com/biography/Steve-Bannon"
+ },
+ {
+  "f": "poglavlje16.js",
+  "staro": "Allan Nichols 2022 (veteran)",
+  "novo": "Alan Nichols 2019",
+  "razlog": "Alan Nichols nije bio veteran; MAID je dobio 2019. uz naveden gubitak sluha; veteranov slučaj iz 2022. je drugi",
+  "izvor": "https://www.washingtontimes.com/news/2022/aug/11/experts-see-canadas-euthanasia-laws-as-threat-to-d/ ; https://parl.ca/DocumentViewer/en/44-1/AMAD/meeting-13/evidence"
+ },
+ {
+  "f": "poglavlje16.js",
+  "staro": "AMAD audit 2022 (173 ne-terminalna)",
+  "novo": "Health Canada 2022 (463 neterminalna slučaja)",
+  "razlog": "broj 173 ne može se potvrditi; Health Canada bilježi 463 slučaja u 2022. (3,5 %)",
+  "izvor": "https://www.canada.ca/en/health-canada/services/publications/health-system-services/annual-report-medical-assistance-dying-2022.html"
+ },
+ {
+  "f": "poglavlje16.js",
+  "staro": "2023 + Hrvatska UAI 2024). <",
+  "novo": "2023 + primjena u Hrvatskoj). <",
+  "razlog": "U Hrvatskoj nije osnovan „Ured za AI” (UAI) 2024.; ministarstvo je Komisiji prijavilo tijela za zaštitu temeljnih prava",
+  "izvor": "https://mpudt.gov.hr/news-25399/list-of-competent-authorities-under-artificial-inteligence-act-notified/29658 ; https://artificialintelligenceact.eu/national-implementation-plans/"
+ },
+ {
+  "f": "poglavlje16.js",
+  "staro": "> (UAI - Ured za AI 2024);",
+  "novo": ">;",
+  "razlog": "U Hrvatskoj nije osnovan „Ured za AI” (UAI) 2024.; ministarstvo je Komisiji prijavilo tijela za zaštitu temeljnih prava",
+  "izvor": "https://mpudt.gov.hr/news-25399/list-of-competent-authorities-under-artificial-inteligence-act-notified/29658 ; https://artificialintelligenceact.eu/national-implementation-plans/"
+ },
+ {
+  "f": "poglavlje16.js",
+  "staro": "2021 + Aristotel ~350 BC kao temelj); HAKOM provedba DSA + EU Media Freedom Act; AZOP provedba GDPR + AI Act; HRT + ESET + Avast razvoj deepfake detektora; <em>obrazovanje</em> — uvođenje kritičkog mišljenja u srednjoškolski kurikul kroz Etiku (ovaj chapter E16)",
+  "novo": "2021 + Aristotel ~350 BC kao temelj); HAKOM provedba DSA + EU Media Freedom Act; AZOP provedba GDPR + AI Act; <em>obrazovanje</em> — uvođenje kritičkog mišljenja u srednjoškolski kurikul kroz Etiku (ovaj chapter E16)",
+  "razlog": "neprovjerljiva tvrdnja bez izvora",
+  "izvor": "bez izvora"
+ },
+ {
+  "f": "poglavlje16.js",
+  "staro": "(Slovačka/SAD/Tajvan 2024)",
+  "novo": "(Slovačka 2023, SAD i Tajvan 2024)",
+  "razlog": "slovački su izbori održani 30. 9. 2023., ne 2024.",
+  "izvor": "https://en.wikipedia.org/wiki/2023_Slovak_parliamentary_election"
+ },
+ {
+  "f": "poglavlje16.js",
+  "staro": "Bez UAI 2024 + HAKOM + AZOP + HRT/ESET/Avast deepfake detektori + obrazovanje",
+  "novo": "Bez HAKOM + AZOP + obrazovanje",
+  "razlog": "U Hrvatskoj nije osnovan „Ured za AI” (UAI) 2024.; ministarstvo je Komisiji prijavilo tijela za zaštitu temeljnih prava",
+  "izvor": "https://mpudt.gov.hr/news-25399/list-of-competent-authorities-under-artificial-inteligence-act-notified/29658 ; https://artificialintelligenceact.eu/national-implementation-plans/"
+ },
+ {
+  "f": "poglavlje16.js",
+  "staro": "+ Nichols + AMAD audit 2022). Logički primjer",
+  "novo": "+ Nichols + Health Canada 2022). Logički primjer",
+  "razlog": "broj 173 ne može se potvrditi; Health Canada bilježi 463 slučaja u 2022. (3,5 %)",
+  "izvor": "https://www.canada.ca/en/health-canada/services/publications/health-system-services/annual-report-medical-assistance-dying-2022.html"
+ },
+ {
+  "f": "poglavlje16.js",
+  "staro": "Hrvatska: UAI 2024 + HAKOM + AZOP + HRT/ESET/Avast deepfake detektori",
+  "novo": "Hrvatska: HAKOM + AZOP",
+  "razlog": "U Hrvatskoj nije osnovan „Ured za AI” (UAI) 2024.; ministarstvo je Komisiji prijavilo tijela za zaštitu temeljnih prava",
+  "izvor": "https://mpudt.gov.hr/news-25399/list-of-competent-authorities-under-artificial-inteligence-act-notified/29658 ; https://artificialintelligenceact.eu/national-implementation-plans/"
+ },
+ {
+  "f": "poglavlje17.js",
+  "staro": "UAI 2024 raspravljanje + ",
+  "novo": "javna rasprava + ",
+  "razlog": "U Hrvatskoj nije osnovan „Ured za AI” (UAI) 2024.; ministarstvo je Komisiji prijavilo tijela za zaštitu temeljnih prava",
+  "izvor": "https://mpudt.gov.hr/news-25399/list-of-competent-authorities-under-artificial-inteligence-act-notified/29658 ; https://artificialintelligenceact.eu/national-implementation-plans/"
+ },
+ {
+  "f": "poglavlje17.js",
+  "staro": "AMAD audit 2022 173 sluč.",
+  "novo": "Health Canada 2022: 463 sluč.",
+  "razlog": "broj 173 ne može se potvrditi; Health Canada bilježi 463 slučaja u 2022. (3,5 %)",
+  "izvor": "https://www.canada.ca/en/health-canada/services/publications/health-system-services/annual-report-medical-assistance-dying-2022.html"
+ },
+ {
+  "f": "poglavlje17.js",
+  "staro": "(prvi humani BCI implant Noland Arbaugh)",
+  "novo": "(prvi Neuralinkov implant u čovjeka, Noland Arbaugh)",
+  "razlog": "nije prvi BCI implant u čovjeka (BrainGate 2004.), nego prvi Neuralinkov",
+  "izvor": "https://www.nature.com/articles/nature04970"
+ },
+ {
+  "f": "poglavlje17.js",
+  "staro": "<em>(9) Frances Haugen</em> 6.10.2021",
+  "novo": "<em>(9) Frances Haugen</em> 3.10.2021",
+  "razlog": "emisija 60 Minutes emitirana je 3. 10. 2021.",
+  "izvor": "https://en.wikipedia.org/wiki/Frances_Haugen"
+ },
+ {
+  "f": "poglavlje17.js",
+  "staro": "28 zemalja + EU + Kina",
+  "novo": "28 zemalja, među njima Kina, i EU",
+  "razlog": "Kina je među 28 zemalja",
+  "izvor": "https://www.gov.uk/government/publications/ai-safety-summit-2023-the-bletchley-declaration"
+ },
+ {
+  "f": "poglavlje17.js",
+  "staro": "UAI 2024 + HRZZ + HAKOM",
+  "novo": "HAKOM",
+  "razlog": "U Hrvatskoj nije osnovan „Ured za AI” (UAI) 2024.; ministarstvo je Komisiji prijavilo tijela za zaštitu temeljnih prava",
+  "izvor": "https://mpudt.gov.hr/news-25399/list-of-competent-authorities-under-artificial-inteligence-act-notified/29658 ; https://artificialintelligenceact.eu/national-implementation-plans/"
+ },
+ {
+  "f": "poglavlje17.js",
+  "staro": "(UAI 2024, HAKOM",
+  "novo": "(HAKOM",
+  "razlog": "U Hrvatskoj nije osnovan „Ured za AI” (UAI) 2024.; ministarstvo je Komisiji prijavilo tijela za zaštitu temeljnih prava",
+  "izvor": "https://mpudt.gov.hr/news-25399/list-of-competent-authorities-under-artificial-inteligence-act-notified/29658 ; https://artificialintelligenceact.eu/national-implementation-plans/"
+ }
+]

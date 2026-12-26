@@ -38,6 +38,17 @@ describe('Hrvatski · vježbe', () => {
     expect([...ids].filter(k => /^HRV-\d\d-\d{3}$/.test(k))).toHaveLength(65)
   })
 
+  it('uz svih šest vježbi za Matoša i Šimića prikazuje tekst i razradu odgovora', () => {
+    for (const chapter of [chapters.h29, chapters.h30]) {
+      const tasks = chapter.tasks.filter(t => t.kind !== 'Primjena')
+      expect(tasks).toHaveLength(3)
+      for (const task of tasks) {
+        expect(chapter.texts[task.text]).toContain(chapter === chapters.h29 ? 'dvocijevke' : '\nČeka\n')
+        expect(task.a.length).toBeGreaterThan(200)
+      }
+    }
+  })
+
   it('vraća posljednju vježbu i tekst te razlikuje samoprocjenu i unos', () => {
     const view=open('h31')
     fireEvent.change(screen.getByRole('combobox'), {target:{value:'1'}})

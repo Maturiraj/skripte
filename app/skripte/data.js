@@ -1,6 +1,7 @@
 import { HRV_POGAVLJA_META } from './data/hrv-components/index'
 import { CHAPTER_LIST } from './data/hrv-components/chapters'
 import { ETIKA_POGLAVLJA } from './data/etika/meta'
+import { SOC_POGLAVLJA_META } from './data/sociologija/index'
 
 export const SKRIPTE = [
   // ── OBVEZNI ────────────────────────────────────────────
@@ -364,12 +365,7 @@ export const SKRIPTE = [
       {
         id: "V",
         label: "Jedinstvenoj razini",
-        poglavlja: [
-          { naziv: "Uvod u sociologiju", teme: ["Predmet i metode", "Teorijski pristupi", "Socijalizacija"] },
-          { naziv: "Društvena struktura", teme: ["Socijalni slojevi", "Mobilnost", "Nejednakost"] },
-          { naziv: "Institucije", teme: ["Obitelj", "Obrazovanje", "Religija", "Politika"] },
-          { naziv: "Socijalne promjene", teme: ["Globalizacija", "Modernizacija", "Urbano i ruralno"] },
-        ],
+        poglavlja: SOC_POGLAVLJA_META.map(({ id, naslov, opis }) => ({ id, naziv: naslov, teme: opis.split(' · ') })),
       },
     ],
   },

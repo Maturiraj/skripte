@@ -10,22 +10,17 @@ export default function EtikaViewer({ subject, onBack, chapter }) {
   const [otvoreno, setOtvoreno] = useState(chapter ? { id: chapter } : null) // { id, html, greska }
   const boja = subject?.color || '#86efac'
 
-  async function otvori(id) {
-    setOtvoreno({ id })
-    let novo
-    try {
-      novo = { id, html: (await ETIKA_UCITAJ[id]()).html }
-    } catch {
-      novo = { id, greska: true }
-    }
-    // odgovor za poglavlje koje je korisnik u međuvremenu napustio se odbacuje
-    setOtvoreno((trenutno) => (trenutno?.id === id ? novo : trenutno))
-  }
-
-  // Poglavlje iz poveznice.
+  // Dohvaća odabrano poglavlje, i ono iz poveznice. Odgovor za napušteno poglavlje se odbacuje.
+  const id = otvoreno?.id
   useEffect(() => {
-    if (chapter) otvori(chapter)
-  }, [chapter])
+    if (!id) return
+    let vrijedi = true
+    ETIKA_UCITAJ[id]().then(
+      ({ html }) => vrijedi && setOtvoreno({ id, html }),
+      () => vrijedi && setOtvoreno({ id, greska: true }),
+    )
+    return () => { vrijedi = false }
+  }, [id])
 
   if (otvoreno) {
     const meta = ETIKA_POGLAVLJA.find((p) => p.id === otvoreno.id)
@@ -71,7 +66,7 @@ export default function EtikaViewer({ subject, onBack, chapter }) {
           <button
             key={p.id}
             type="button"
-            onClick={() => otvori(p.id)}
+            onClick={() => setOtvoreno({ id: p.id })}
             style={{ display: 'flex', alignItems: 'center', gap: 14, width: '100%', textAlign: 'left', cursor: 'pointer', color: 'var(--text)', background: 'var(--surface)', border: `1px solid ${boja}44`, borderRadius: 12, padding: '14px 16px' }}
           >
             <span style={{ minWidth: 44, fontSize: 12, fontWeight: 700, color: boja, fontFamily: 'monospace' }}>{oznaka(p.broj)}</span>

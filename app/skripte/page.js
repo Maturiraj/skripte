@@ -10,6 +10,7 @@ import { chemistryModules } from './data/kem/modules'
 import { ChapterView } from './wiewers/shared/StructuredSkriptaViewer'
 import { signedIn, Register } from './access'
 import Reader from './Reader'
+import GuestChapter from './GuestChapter'
 
 // Novi predmet objavljujemo tek nakon pregleda sadržaja.
 const levels = {
@@ -77,8 +78,7 @@ async function Content({ sub, subject, id }) {
   const body = parse(html).querySelector('body')
   body?.querySelectorAll('script,style,noscript').forEach(el => el.remove())
   return <>
-    <iframe title={subject.name} srcDoc={html} sandbox="allow-scripts allow-forms allow-modals"
-      style={{width:'100%',height:'78dvh',border:0,borderRadius:14}} />
+    <GuestChapter title={subject.name} html={html} />
     <details><summary>Tekst poglavlja</summary><article style={{whiteSpace:'pre-line',overflowWrap:'anywhere'}}>{body?.structuredText}</article></details>
   </>
 }

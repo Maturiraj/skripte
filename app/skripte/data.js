@@ -1,3 +1,4 @@
+import { KEM_POGLAVLJA_META } from './data/kem/skripta/meta'
 import { HRV_POGAVLJA_META } from './data/hrv-components/index'
 import { CHAPTER_LIST } from './data/hrv-components/chapters'
 
@@ -233,24 +234,9 @@ export const SKRIPTE = [
     color: "#34d399",
     razine: [
       {
-        id: "V",
-        label: "Viša razina",
-        poglavlja: [
-          { naziv: "Građa tvari", teme: ["Atomska struktura", "Periodni sustav", "Kemijska veza", "VSEPR"] },
-          { naziv: "Stehiometrija", teme: ["Mol i molarna masa", "Stehiometrija reakcija", "Otopine", "Oksido-redukcija"] },
-          { naziv: "Anorganska kemija", teme: ["Kiseline i baze", "Soli", "Metali i nemetali"] },
-          { naziv: "Organska kemija", teme: ["Ugljikovodici", "Funkcionalne skupine", "Biomolekule"] },
-          { naziv: "Fizikalna kemija", teme: ["Kemijska ravnoteža", "Kinetika", "Elektrokemija"] },
-        ],
-      },
-      {
-        id: "O",
-        label: "Osnovna razina",
-        poglavlja: [
-          { naziv: "Osnove kemije", teme: ["Atomi i molekule", "Kemijske formule", "Jednadžbe"] },
-          { naziv: "Anorganska (osnove)", teme: ["Kiseline, baze, soli", "Oksidi"] },
-          { naziv: "Organska (uvod)", teme: ["Ugljikovodici", "Alkoholi i kiseline"] },
-        ],
+        id: "SKR",
+        label: "Skripta po poglavljima",
+        poglavlja: KEM_POGLAVLJA_META.map((p) => ({ id: p.id, naziv: p.naslov, teme: [p.opis] })),
       },
     ],
   },

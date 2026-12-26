@@ -139,7 +139,7 @@ export default function Vjezbe({ slug, chapter }) {
           <p>{task.hint}</p>
         </details>}
         <textarea id="hrv-odgovor" rows={4} disabled={!ready} placeholder="Napiši svoj odgovor i obrazloži ga…" value={current.text || ''}
-          onChange={e => { save({ text:e.target.value, primjena:current.primjena }); setShow(false) }} />
+          onChange={e => { save({ ...current, text:e.target.value, mark:e.target.value.trim() ? current.mark : '' }); setShow(false) }} />
         <div className={styles.status} role="status">{failed ? 'Spremanje nije dostupno. Kopiraj odgovor prije izlaska.' : ready && (current.text != null ? 'Spremljeno u ovom pregledniku' : 'Odgovor se sprema u ovom pregledniku')}</div>
         <button type="button" className={styles.primary} aria-expanded={show} disabled={!ready} onClick={() => setShow(!show)}>{show ? 'Sakrij objašnjenje' : 'Provjeri odgovor'}</button>
         {show && <div className={styles.solution}>

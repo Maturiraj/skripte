@@ -191,14 +191,13 @@ export function HeroQuoteJudita() {
     <>
       <style>{CSS_QUOTE12}</style>
       <div className="hq12">
-        <div className="hq12-eye">INVOKACIJA JUDITE - NAPAMET ZA ANALIZU ULOMKA</div>
+        <div className="hq12-eye">POČETAK JUDITE ZA ANALIZU ULOMKA</div>
         <div className="hq12-text">
-          "Ki hoće slišati čudesa Božja starim,
-          neka posluša <em>Judite kriposti harim</em>."
+          „Dike ter hvaljen’ja presvetoj Juditi, / smina nje stvoren’ja hoću govoriti;”
         </div>
         <ul className="hq12-list">
-          <li>Invokacija čitatelja - antička epska tehnika (Vergilije: <em>"Arma virumque cano"</em>)</li>
-          <li>Invokacija Boga - kršćanski ep, ne antički</li>
+          <li>Najava teme: pjesnik će slaviti Juditina djela.</li>
+          <li>Invokacija slijedi u trećem stihu: „zato ću moliti, Bože, tvoju svitlost,”</li>
           <li>Subjekt: Judita - ženska heroina, neobičan izbor za ep</li>
         </ul>
         <div className="hq12-note">
@@ -215,7 +214,7 @@ export function StatCardsJudita() {
     { ico: '📖', val: '6 pjevanja', lbl: 'Kompozicija', sub: 'nejednake duljine' },
     { ico: '📝', val: '2126', lbl: 'Dvanaesteraca', sub: 'dvostruko rimovanih' },
     { ico: '📅', val: '1501./1521.', lbl: 'Pisana/Tiskana', sub: '20 god. razlike' },
-    { ico: '🌍', val: '100+', lbl: 'Institucija u Europi', sub: 'lat. izdanja do 17. st.' },
+    { ico: '🌍', val: '1507.', lbl: 'Institucija', sub: 'latinski jezik' },
   ];
   return (
     <>
@@ -235,11 +234,11 @@ export function StatCardsJudita() {
 }
 
 const MARULIC_TL = [
-  { date: '1440.', major: false, title: 'Gutenbergov tisak - preduvjet svega', desc: 'Bez tiska ne bi bilo europske recepcije Marulića. Institucija doživljava 100+ izdanja upravo jer postoji tisak. Judita bi ostala rukopis.' },
+  { date: '15. st.', major: false, title: 'Tisak u Europi', desc: 'Tisak olakšava širenje humanističkih djela.' },
   { date: '1450.', major: true, title: 'Marulić rođen u Splitu', desc: 'Humanistička obitelj, Split kao most između Dalmacije i Italije. Iste godine Petrarca je mrtav 76 godina - humanizam je već etabliran u Europi. Marulić ga prima kao normalan intelektualni okvir.' },
   { date: '1453.', major: false, title: 'Pad Carigrada - kontekst cijele misije', desc: 'Turci osvajaju Bizant. Za Marulića i Split - ovo je egzistencijalna prijetnja koja oblikuje sve što piše. Judita nastaje iz tog straha.' },
-  { date: '1478.', major: false, title: 'Marulić u Padovi (vjerojatno)', desc: 'Studira u Italiji, upija humanizam, uči latinski, upoznaje Petrarcu i antičku književnost. Formira se kao kršćanski humanist.' },
-  { date: '1493.', major: true, title: 'Krbavska bitka - hrv. katastrofa', desc: 'Katastrofalan poraz hrvatske vojske pred Turcima. Neposredni povod za pisanje Judite. Marulić ne može ratovati - može pisati alegoriju nade.' },
+  { date: 'Mladost', major: false, title: 'Split', desc: 'Humanistička škola i učenje latinskoga jezika.' },
+  { date: '1493.', major: true, title: 'Krbavska bitka', desc: 'Poraz hrvatske vojske dio je povijesnog konteksta u kojem se čitala Judita.' },
   { date: '1501.', major: true, title: 'Judita napisana - prvi veliki hrv. ep', desc: '6 pjevanja, 2126 dvanaesteraca. Posveta don Dujmu Balistriliću. Marulić u posveti objašnjava vlastitu poetiku: začinjavci + antički ep.' },
   { date: '1507.', major: false, title: 'Institucija - europski bestseller', desc: 'De institutione bene vivendi per exempla sanctorum - moralno-teološka proza na latinskom. Prevodi se na talijanski, njemački, francuski, engleski, španjolski. Marulić postaje europski pisac.' },
   { date: '1521.', major: true, title: 'Judita tiskana u Veneciji', desc: '20 godina nakon pisanja. Kod Guglielma da Fontanetto. Počinje javna recepcija Judite. Marulić ima 71 godinu.' },
@@ -268,10 +267,10 @@ export function TimelineMarulic() {
 export function CompareAlegorijaJudita() {
   const rows = [
     ['Protagonist', 'Judita - udovica iz Betulije', 'Hrvatska / hrv. vjera / kršćanstvo'],
-    ['Antagonist', 'Holofern - asirski vojskovoda', 'Turci / Osmanlije / antikrist'],
+    ['Antagonist', 'Holofern - asirski vojskovođa', 'Turci / Osmanlije'],
     ['Grad', 'Betulija - opsjednuta', 'Hrv. gradovi / Dalmacija / Split'],
-    ['Vrhovni zli', 'Nabukodonosor - asirski car', 'Sultan / Mehmed II. i nasljednici'],
-    ['Oružje', 'Holofernov mač', 'Vjera / Božja providnost'],
+    ['Vladar', 'Nabukodonosor', 'Osvajačka vlast'],
+    ['Oružje', 'Bičag (nož), stih 1566.', 'Vjera / Božja providnost'],
     ['Ishod', 'Judita odsijeca glavu', 'Pobjeda vjere nad silom'],
     ['Poruka', 'Biblijska heroina pobjeđuje', 'Hrvatska s Bogom može pobijediti'],
   ];
@@ -281,7 +280,7 @@ export function CompareAlegorijaJudita() {
       <SH12 label="05b - Judita - dvostruko čitanje" />
       <div className="h12i" style={{ marginBottom: 12 }}>
         <div className="h12i-lbl">⚠️ Za ispit - tri razine čitanja</div>
-        <div className="h12i-txt">NCVVO može pitati: "Što Judita simbolizira?" Odgovor mora sadržavati sve tri razine: (1) <strong>Doslovna</strong> = biblijska priča, (2) <strong>Alegorijska</strong> = Hrvatska vs. Turci, (3) <strong>Moralna</strong> = vjera pobjeđuje silu. Marulić sam u posveti objašnjava alegorijsku dimenziju - jedinstven slučaj autorske interpretacije u to doba.</div>
+        <div className="h12i-txt">Doslovno pratimo biblijsku priču. Moralno pitanje možemo povezati s ohološću i poniznošću. Usporedba s osmanskim prodorima jedno je moguće povijesno čitanje. U posveti Marulić obrazlaže izbor jezika i pjesničkih uzora.</div>
       </div>
       <div className="cmp12">
         <div className="cmp12-side left">
@@ -305,12 +304,12 @@ export function CompareAlegorijaJudita() {
 }
 
 const POP_MARULIC = [
-  { film: '🗿 Kip na Peristilu - Split', title: 'Najfotografiranije mjesto Splita', source: 'Ivan Meštrović je 1924. postavio Marulićev kip na Voćnom trgu u Splitu. Jedna od najpoznatijih javnih skulptura u RH. Turisti ga fotografiraju ne znajući tko je - ali Split bi bez njega bio drugačiji.' },
-  { film: '📚 Institucija - 100+ europskih izdanja', title: 'Jedini hrv. renesansni međunarodni bestseller', source: 'De institutione bene vivendi per exempla sanctorum (1507.) preveden na sve europske jezike za Marulićeva života. Jedini hrv. pisac tog doba poznat u Europi. Erasmo ga citira - svjedočanstvo prvog reda.' },
+  { film: 'Spomenik u Splitu', title: 'Voćni trg', source: 'Na Voćnom trgu nalazi se Meštrovićev spomenik Marku Maruliću.' },
+  { film: 'Institucija', title: 'Europska recepcija', source: 'Latinsko djelo De institutione bene vivendi per exempla sanctorum donosi primjere kreposnoga života svetaca.' },
   { film: '🏆 Marulićevi dani - Split', title: 'Književna nagrada i festival', source: 'Marulićevi dani - godišnji festival hrv. drame u Splitu od 1991. Dodjeljuje se nagrada "Marul" za najbolju hrv. dramu. Marulić je identitetski simbol splitske kulturne scene.' },
   { film: '🇭🇷 "Otac hrv. književnosti"', title: 'Naslov koji traje 500 godina', source: 'Naziv koji je dobio od suvremenika i zadržao do danas. Nije PR konstrukt - Marulić je zaista bio prvi koji je na hrvatskom postigao ep europske razine i koji je bio preveden u Europu.' },
   { film: '📖 Judita na suvremenom HR jeziku', title: 'Modernizacije i kritička izdanja', source: 'Judita je višestruko modernizirana - najpoznatije HAZU kritičko izdanje (1950., 1988., 2001.). Dostupna na internetu. Jedini renesansni hrv. ep koji se redovito čita u školama.' },
-  { film: '🌍 Judita i europski ep - uz Tassa', title: 'Marulić anticipira Tassa za 80 godina', source: 'Tasso piše Oslobođeni Jeruzalem (1581.) - 80 godina poslije Judite - isti žanr, ista tema (kršćani vs. muslimani). Marulić anticipira jednu od ključnih europskih tradicija.' },
+  { film: 'Judita i europski ep', title: 'Usporedba s Tassom', source: 'Judita pripovijeda o obrani Betulije. Tassov Oslobođeni Jeruzalem tematizira Prvi križarski rat.' },
 ];
 
 export function PopKulturaMarulic() {
@@ -332,12 +331,12 @@ export function PopKulturaMarulic() {
 }
 
 const PJEVANJA = [
-  { br: 'I', naslov: 'Ekspozicija - Nabukodonosor šalje Holoferna', tag: 'IN MEDIAS RES', stih: '"Ki hoće slišati čudesa Božja starim, / neka posluša Judite kriposti harim."', funk: 'Invokacija + ekspozicija. In medias res - Marulić počinje od slanja Holoferna, ne od Nabukodonosorova podrijetla. Antička epska tehnika.', esej: 'Uspostavljanje temeljne napetosti: golema sila (Holofern) vs. mali vjernički narod (Betulija). Teološki i politički argument istovremeno. Čitatelj 1501. odmah razumije - Holofernova vojska = osmanski prodori.' },
-  { br: 'II', naslov: 'Kriza - Judita se pojavljuje', tag: 'UVOD PROTAGONISTICE', stih: '"Biše tada udova, ka živi u gradu, / po imenu Judita u lipu porodu."', funk: 'Holofern opsijeda Betuliju. Starešine planiraju predaju ako ne dođe pomoć. U tom momentu krize - Judita.', esej: 'Uvođenje heroine u trenutku najveće krize je dramatski genij. Judita je suprotnost Holofernu: mala fizički, golema moralno. Alegorija: Hrvatska je mala zemlja, ali vjera je čini jakom.' },
-  { br: 'III', naslov: 'Kulminacija - Molitva i odlazak', tag: 'EKFRAZA - PSIHOLOGIZACIJA', stih: '"Gospode svemogi, ki si stvor nebesa, / pogledaj na tugu i plač naroda svoga."', funk: 'Judita se moli - dugo i žarko. Zatim se uljepšava: svečana odjeća, miris, nakit. Odlazi s Abrom u Holofernov tabor.', esej: 'III. pjevanje sadrži najljepša mjesta u hrv. renesansnoj lirici - ekfraza Juditina tijela. Molitva + uljepšavanje = paradoks koji Marulić razrješuje: ljepota kao oružje Božje providnosti, ne taština.' },
-  { br: 'IV', naslov: 'Holofernova gozba - dramska ironija', tag: 'IRONIJA - UBOJSTVO', stih: '"I u tomzi času nožem mu odsiče / s tila glavu, ka mu niz skalice stiče."', funk: 'Holofern priređuje gozbu, Judita pleše. Holofern se opija, gosti odlaze. Judita uzima Holofernov mač - dva udarca, glava je u torbi.', esej: 'Dramski vrhunac - ironija: zavojevač cijelog poznatog svijeta pobijeđen vinom i ženom. Marulić naglašava: tjelesna moć i oholost vode u propast. Teološki problem: ubojstvo je grijeh - ali Bog odobrava.' },
-  { br: 'V', naslov: 'Povratak - peripetija', tag: 'PERIPETIJA - KOLEKTIV', stih: '"Ovo vam glava je tiranina zla, / ka je hotila nas dat pod jaram zla."', funk: 'Judita i Abra ulaze u Betuliju s glavom. Vojska izlazi, neprijatelji bez vojskovođe bježe. Betulija spašena.', esej: 'V. pjevanje je trijumf kolektiva - Judita je bila instrument, cijeli narod sudjeluje u pobjedi. Kolektivna dimenzija alegorije: svi Hrvati trebaju biti Judite. Klasična epska peripetija (usp. Ilijada).' },
-  { br: 'VI', naslov: 'Epilog - Zahvala i moralna pouka', tag: 'MORAL - ANTITURSKI APEL', stih: '"Blagovsi, duše moja, Gospoda svemoga, / ki meni pomaga u trudu svakoga."', funk: 'Svečana procesija, himne, zahvale. Marulić umeće moralnu pouku. Eksplicitni antiturski apel - jedini trenutak gdje izlazi iz alegorijskog registra.', esej: 'Kraj Judite je istovremeno kraj alegorije i početak direktnog govora Marulića čitatelju (Hrvatu 16. st.). Raritet u renesansnoj književnosti: autor rupturira fikciju da govori izravno. Za esej: VI. pjevanje dokazuje da je Judita pisana s konkretnim političkim ciljem, ne samo literarnim.' },
+  {"br": "I", "naslov": "Pohod", "tag": "Zaziv", "stih": "„zato ću moliti, Bože, tvoju svitlost,” (str. 9)", "funk": "Nakon pobjede nad Arfaksatom Nabukodonosor šalje Holoferna da pokori druge zemlje.", "esej": "Pjesnik najprije najavljuje Juditina djela, zatim zaziva Boga. Opiši kontrast najavljene junakinje i mnoštva vojnika."},
+  {"br": "II", "naslov": "Akiorovo upozorenje", "tag": "Govor", "stih": "„Asirijom jur svom prošal biše hituć.” (str. 20)", "funk": "Vijest o osvajanjima izaziva strah u Jeruzalemu. Akior upozorava da narod koji je vjeran Bogu uživa njegovu zaštitu.", "esej": "Zašto govor izaziva bijes? Akior dovodi u pitanje uvjerenje da brojnost vojske jamči pobjedu."},
+  {"br": "III", "naslov": "Žeđ u Betuliji", "tag": "Opsada", "stih": "„Utišen’je toga čekajmo tarpljivo,” (str. 44)", "funk": "Vezani Akior dospijeva u Betuliju. Zbog žeđi Ozija pristaje na predaju ako pomoć ne stigne za pet dana. Judita kori starješine.", "esej": "Usporedi rok od pet dana s pozivom na strpljenje. Judita prigovara ljudima što propisuju rok Bogu."},
+  {"br": "IV", "naslov": "Izlazak iz grada", "tag": "Molitva", "stih": "„na nogah napravi čizmice s podvezmi.” (str. 50)", "funk": "Judita se moli, odijeva i s Abrom odlazi u tabor. Holoferna očara njezina ljepota.", "esej": "Uoči pojedinosti odjeće. Opis usporava radnju i priprema susret s vojskovođom."},
+  {"br": "V", "naslov": "Gozba i Holofernova smrt", "tag": "Obrat", "stih": "„Tako t’ zgibe junak, tako spusti obarv.” (str. 69)", "funk": "Nakon gozbe pijani Holofern zaspi. Judita se moli i odsijeca mu glavu. S Abrom se vraća u grad. Akior ugleda glavu i blagoslivlja Juditu.", "esej": "Usporedi vojskovođu u pohodu s bespomoćnim čovjekom nakon gozbe. Pripovjedač digresijom o neumjerenosti tumači njegov pad."},
+  {"br": "VI", "naslov": "Bijeg vojske i zahvala", "tag": "Rasplet", "stih": "„Vesela družina mnogu čini radost,” (str. 87)", "funk": "Akior prihvaća vjeru Izraelaca (stihovi 1711–1717). Betulijani izlaze s oružjem. Asirci otkrivaju smrt zapovjednika i bježe. Judita odlazi u Jeruzalem zahvaliti Bogu.", "esej": "Razlikuj pobjedu od epiloga. Judita živi 105 godina, a narod je nakon smrti oplakuje sedam dana."},
 ];
 
 export function AccordionPjevanja() {
@@ -421,8 +420,8 @@ export function AccordionEsejBridgeH12() {
     <>
       <style>{`${CSS_SC12}${CSS_INFO12}`}</style>
       <div className="h12i" style={{ marginBottom: 14 }}>
-        <div className="h12i-lbl">📌 Judita NIJE esejsko djelo 2027. - ali je moćan kontekstualni argument</div>
-        <div className="h12i-txt">Svaki esej o obvezatnim djelima može dobiti bonus bod ako se Judita navede kao kontekstualni primjer. Formula: "[Obvezatno djelo] + Marulić Judita = pokazuješ da razumiješ širi kontekst hrv. i europske književnosti."</div>
+        <div className="h12i-lbl">Usporedbe za vježbu izvan izbora za školski esej 2026./2027.</div>
+        <div className="h12i-txt">Usporedbu upotrijebi samo ako pomaže odgovoriti na polazno pitanje. Samo navođenje drugog djela ne donosi dodatni bod.</div>
       </div>
       <div className="sc12s">
         {ESEJ_BRIDGE.map((b, i) => (
@@ -519,7 +518,7 @@ const H12A_AUTHORPROFILEMARULICH12_HTML = `    <div class="author-card">
             <div class="ac-badge">🌍</div>
             <div>
               <div class="ac-work-title">Evangelistarium</div>
-              <div class="ac-work-meta">Latinsko djelo · 1516. · 100+ europskih izdanja</div>
+              <div class="ac-work-meta">Latinsko djelo · 1516.</div>
               <div class="ac-work-desc">Moralno-teološka proza na latinskom. <strong>Europski bestseller 16. st.</strong> — po broju izdanja jedan od najpopularnijih hrv. autora u Europi. Marulić je europski intelektualac, ne samo lokalni pisac.</div>
             </div>
           </div>
@@ -564,7 +563,7 @@ const H12A_NCVVO_AUTH_BOX_HTML = `    <div class="auth-box">
         Prema ispitnom katalogu 2026./2027., <strong>Judita Marka Marulića</strong> navodi se u popisu propisanih djela (ishod B.3.2.) za Teoriju i povijest književnosti.
         Može se pojaviti: <em>(a)</em> ulomak Judite za čitanje i analizu u višestrukom izboru, <em>(b)</em> pitanje o žanru, stihu ili alegoriji,
         <em>(c)</em> smještanje u književnopovijesno razdoblje. <strong>Judita NIJE na popisu esejskih djela 2026./2027.</strong>
-        Ali poznavanje Marulića i Judite pomaže u eseju o Petrarci (hrv. recepcija petrarkizma), Calderónu (ep vs. drama) ili Krleži (tradicija epike).
+        Usporedbe s Petrarcom, Calderónom i Krležom služe za vježbu. Ni ti autori nisu u ovogodišnjem izboru za školski esej.
       </div>
     </div>`;
 

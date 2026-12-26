@@ -84,13 +84,13 @@ const QUOTES = [
 
   /* ── DRŽIĆ (3) ── */
   { cat:'držić', napamet:false,
-    text:'Dundo Maroje — najstarija je poznata hrvatska prozna drama, kronika dubrovačke pohlepe i obiteljskog rasapa smještena u Rim.',
+    text:'Dundo Maroje — komedija u prozi čija se radnja odvija u Rimu. Pomet-družina izvela ju je 1551. u dubrovačkoj Vijećnici.',
     meta:'— sintetska karakterizacija · Marin Držić, <em>Dundo Maroje</em> (1551.)',
     use:'Za esej o <strong>Držićevom opusu</strong> šire od Novele. Dundo Maroje = pohlepa, Rim = univerzalna scena, obiteljski rasap = moralna kritika.' },
 
   { cat:'držić', napamet:false,
     text:'Skup pohlepi posvećuje sve — blago, zdravlje, kćerinu sreću. Držić nam pokazuje kako novac postaje bog kada nestanu svi ostali bogovi.',
-    meta:'— interpretacijska tvrdnja · Marin Držić, <em>Skup</em> (1556.)',
+    meta:'— interpretacijska tvrdnja · Marin Držić, <em>Skup</em> (1555.)',
     use:'Za argument o <strong>kritici dubrovačke merkantilne kulture</strong>. Skup = Plautova Aulularija u dubrovačkom kontekstu. Pohlepa kao tema Držićevog opusa.' },
 
   { cat:'držić', napamet:true,

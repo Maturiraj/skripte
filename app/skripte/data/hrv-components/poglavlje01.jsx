@@ -480,7 +480,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
       <div class="cr"><div class="ck re">HYBRIS</div><div class="cv">Bahata oholost, prekoračenje granica koje postavljaju bogovi. Glavni uzrok tragičkog pada.</div></div>
       <div class="cr"><div class="ck go">PERIPETIJA</div><div class="cv">Nagli obrat u radnji — od sreće prema nesreći (ili obrnuto).</div></div>
       <div class="cr"><div class="ck go">ANAGNORIZIS</div><div class="cv">Prepoznavanje, otkriće istine. Često povezano s peripetijom.</div></div>
-      <div class="cr"><div class="ck pa">3 JEDINSTVA</div><div class="cv">Jedinstvo radnje, vremena (24h) i mjesta. Aristotel opisuje, francuski klasicizam čini pravilom.</div></div>
+      <div class="cr"><div class="ck pa">3 JEDINSTVA</div><div class="cv">Klasicističko pravilo o jedinstvu radnje, vremena i mjesta. Aristotel u <em>Poetici</em> razrađuje jedinstvo radnje i opisuje uobičajeno trajanje tragedije. Kasniji teoretičari oblikuju pravilo triju jedinstava.</div></div>
     </div>
 
     <!-- Frustration hint — playbook P4.3 -->
@@ -662,7 +662,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
             <li><b>In medias res</b> = radnja počinje u središtu</li>
             <li><b>Epiteton ornans</b> = ustaljeni pridjev („brzonogi Ahilej")</li>
             <li><b>Parabola</b> = alegorijska priča s poukom (Biblija)</li>
-            <li><b>Tri jedinstva</b> = mjesto, vrijeme, radnja (Aristotel)</li>
+            <li><b>Tri jedinstva</b> = mjesto, vrijeme i radnja (klasicističko pravilo)</li>
           </ul>
         </div>
 
@@ -2474,7 +2474,7 @@ if(typeof window !== 'undefined'){
    Cilj: korisnik za 60s zna gdje stoji prije nego krene učiti. */
 var DIAG_QUESTIONS = [
   {
-    q: "Koje je djelo Sofoklo napisao i koje je djelo za čitanje.?",
+    q: "Koje je Sofoklovo djelo u ispitnome katalogu 2026./2027. navedeno za čitanje književnoga teksta?",
     opts: ["Medeja", "Antigona", "Edip na Kolonu", "Okovani Prometej"],
     correct: 1,
     topic: "Antigona — autor"
@@ -3638,12 +3638,12 @@ function mgClick(el){
    =========================================== */
 var QUIZ=[
   {q:\`Koje je djelo smatrano prvim velikim književnim djelom svjetske književnosti?\`,opts:[\`Ilijada\`,\`Ep o Gilgamešu\`,\`Eneida\`,\`Biblija\`],correct:1,exp:\`Ep o Gilgamešu (oko 2100. pr. Kr., Mezopotamija) stariji je od Homerovih epova za više od tisuću godina.\`},
-  {q:\`Koji je stih standard antičke epike (Homer, Vergilije)?\`,opts:[\`Pentametar\`,\`Dvanaesterac\`,\`Heksametar\`,\`Deseterac\`],correct:2,exp:\`Heksametar — šestostopni stih. Homer, Vergilije i kasnije Marulić (Judita) koriste se heksametrom.\`},
+  {q:\`Koji je stih standard antičke epike (Homer, Vergilije)?\`,opts:[\`Pentametar\`,\`Dvanaesterac\`,\`Heksametar\`,\`Deseterac\`],correct:2,exp:\`Heksametar je šestostopni stih Homerovih epova i Vergilijeve Eneide. Marulićeva Judita ispjevana je dvostruko srokovanim dvanaestercem.\`},
   {q:\`Koje djelo je napisao Sofoklo?\`,opts:[\`Medeja\`,\`Okovani Prometej\`,\`Antigona\`,\`Ćelava pjevačica\`],correct:2,exp:\`Antigona (oko 441. pr. Kr.) je Sofoklova tragedija. Medeja je Euripidova, Okovani Prometej Eshilov.\`},
   {q:\`Što je katarza?\`,opts:[\`Prvi dio tragedije prije ulaska zbora\`,\`Pročišćenje koje publika doživljava gledajući tragediju\`,\`Oholost koja vodi u propast junaka\`,\`Nagli obrat u radnji\`],correct:1,exp:\`Katarza (Aristotel, Poetika) = pročišćenje emocija kroz strah i sažaljenje tijekom gledanja tragedije.\`},
   {q:\`Koji je lik u Antigoni predstavnik državnog/ljudskog zakona?\`,opts:[\`Hemon\`,\`Tirezija\`,\`Kreont\`,\`Polinik\`],correct:2,exp:\`Kreont, novi tebanski kralj, izdaje naredbu o zabrani pokopa Polinika — predstavlja državni autoritet.\`},
   {q:\`Koja je tragička greška (hamartia) Kreonta?\`,opts:[\`Ljubav prema Antigoni\`,\`Hybris — oholost i vjerovanje da njegova riječ natkriljuje bogove\`,\`Strah od smrti\`,\`Pohlepa za zlatom\`],correct:1,exp:\`Kreontova hybris — bahata oholost prema božanskim zakonima. Klasični uzrok tragičkog pada.\`},
-  {q:\`Koje je Aristotelovo djelo najutjecajnija teorija drame ikad napisana?\`,opts:[\`Država\`,\`Metafizika\`,\`Poetika\`,\`Nikomahova etika\`],correct:2,exp:\`Poetika (4. st. pr. Kr.) — uspostavlja pojmove tragedije, katarze, hamartije, tri jedinstva.\`},
+  {q:\`U kojem djelu Aristotel razmatra tragediju i katarzu?\`,opts:[\`Država\`,\`Metafizika\`,\`Poetika\`,\`Nikomahova etika\`],correct:2,exp:\`U Poetici Aristotel opisuje učinak tragedije i razrađuje jedinstvo radnje. Pravilo triju jedinstava oblikovano je u kasnijim tumačenjima Poetike.\`},
   {q:\`Koji epitet NIJE tipičan Homerov epiteton?\`,opts:[\`brzonogi Ahilej\`,\`sivooki Atena\`,\`ružoprsta Zora\`,\`crvena Antigona\`],correct:3,exp:\`Homerovski epiteti su ustaljeni pridjevi uz likove u Ilijadi i Odiseji. "Crvena Antigona" ne postoji.\`},
   {q:\`Koji grčki pjesnik je napisao Ilijadu i Odiseju?\`,opts:[\`Homer\`,\`Hesiod\`,\`Sapfa\`,\`Anakreont\`],correct:0,exp:\`Homer (oko 8. st. pr. Kr.) — autor/sastavljač najvećih grčkih epova.\`},
   {q:\`Što je parabola u Bibliji?\`,opts:[\`Duga pripovjedna pjesma\`,\`Alegorijska priča s moralnom poukom\`,\`Svečana lirska pjesma\`,\`Proročka vizija o kraju svijeta\`],correct:1,exp:\`Parabola = alegorijska priča s moralnom poukom. Najpoznatije: Milosrdni Samaritanac, Izgubljeni sin.\`},
@@ -3653,7 +3653,7 @@ var QUIZ=[
   {q:\`Što znači "in medias res"?\`,opts:[\`Na kraju priče\`,\`Usred stvari — radnja počinje u središtu događaja\`,\`Retoričko pitanje\`,\`Preneseno značenje\`],correct:1,exp:\`Usred stvari — pripovjedni postupak gdje radnja počinje in medias res, prethodno se priča retrospektivno.\`},
   {q:\`Koja vrsta pisma se smatra prvim pismom u povijesti?\`,opts:[\`Hijeroglifi\`,\`Klinasto pismo\`,\`Glagoljica\`,\`Grčki alfabet\`],correct:1,exp:\`Klinasto pismo — oko 3200. pr. Kr. u Sumeru. Pisano trstikom na glinenim pločicama.\`},
   {q:\`Koliko pjevanja ima Ilijada?\`,opts:[\`12\`,\`16\`,\`24\`,\`36\`],correct:2,exp:\`24 pjevanja (rapsodije). Isti broj ima i Odiseja — obje su podijeljene na 24 knjige.\`},
-  {q:\`Na koga je najviše utjecala Aristotelova Poetika?\`,opts:[\`Samo na grčke tragedije\`,\`Na sve kasnije drame, posebno klasicističke\`,\`Na komediju\`,\`Na epiku\`],correct:1,exp:\`Aristotelova Poetika je temelj za sve kasnije drame — osobito francuski klasicizam (17. st.) koji strogo primjenjuje tri jedinstva.\`},
+  {q:\`U kojem je razdoblju Aristotelova Poetika poslužila kao važan uzor za oblikovanje dramskih pravila?\`,opts:[\`U Homerovo doba\`,\`U francuskome klasicizmu\`,\`U dadaizmu\`,\`U kazalištu apsurda\`],correct:1,exp:\`Poetika je bila važan uzor francuskom klasicizmu. U 17. stoljeću klasicisti primjenjuju tri jedinstva, uključujući jedinstvo mjesta.\`},
   {q:\`Koja je uloga zbora (kora) u grčkoj tragediji?\`,opts:[\`Samo pjevati između činova\`,\`Kolektivni glas koji komentira radnju i donosi moralne sudove\`,\`Glumiti manje uloge\`,\`Uvoditi nove likove\`],correct:1,exp:\`Kor je moralna vaga drame — kolektivni glas koji komentira, savjetuje likove i dijeli moralne sudove s publikom.\`},
   {q:\`Koji događaj je vrhunac Kreontove tragedije u Antigoni?\`,opts:[\`Smrt Polinika\`,\`Tirezijino proročanstvo\`,\`Smrt Antigone, Hemona i Euridike — Kreont ostaje sam\`,\`Kažnjavanje Ismene\`],correct:2,exp:\`Kreontova tragedija vrhunac je kad gubi sina Hemona i ženu Euridiku zbog vlastite tvrdoglavosti — ostaje živ da pati.\`},
   {q:\`Što je, prema Aristotelovoj definiciji tragedije, središnji element koji izaziva katarzu?\`,opts:[\`Sreća i smijeh publike\`,\`Strah i sažaljenje koje junak izaziva\`,\`Retorička virtuoznost\`,\`Jakost glumca\`],correct:1,exp:\`Aristotel: tragedija izaziva strah (fobos) i sažaljenje (éleos) — osjećaje koji publiku vode kroz katarzu (pročišćenje).\`}

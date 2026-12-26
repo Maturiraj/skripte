@@ -6,9 +6,6 @@ export default `<!DOCTYPE html>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Maturiraj.hr — Sociologija · S01 · Sociološka imaginacija</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;500;700&family=Outfit:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
 <style>
 
 /* ══ PRINT MODE ══ */
@@ -25,8 +22,8 @@ export default `<!DOCTYPE html>
   .b20-item{font-size:14px!important;color:#111!important}
   .b20-dot{background:#DAA520!important}
   .print-header{display:block!important;text-align:center;margin-bottom:20px;padding-bottom:14px;border-bottom:2px solid #DAA520}
-  .print-header h1{font-family:'Outfit',sans-serif;font-size:22px;color:#8B6914;margin-bottom:4px}
-  .print-header p{font-family:'Lora',serif;font-size:12px;color:#666}
+  .print-header h1{font-family:'Instrument Sans',sans-serif;font-size:22px;color:#8B6914;margin-bottom:4px}
+  .print-header p{font-family:'DM Serif Display',serif;font-size:12px;color:#666}
   .no-print{display:none!important}
 }
 :root{
@@ -41,10 +38,10 @@ export default `<!DOCTYPE html>
   --green:#27AE60;--bd-g:rgba(39,174,96,.22);--dim-g:rgba(39,174,96,.09);
   --blue:#2980B9;--bd-b:rgba(41,128,185,.22);--dim-b:rgba(41,128,185,.10);
   --t1:#F0E0B0;--t2:#A89860;--t3:#5A4828;--t4:#3A2810;
-  --font:'Space Grotesk',system-ui,sans-serif;
-  --serif:'Lora',Georgia,serif;
-  --display:'Outfit',sans-serif;
-  --mono:'JetBrains Mono',monospace;
+  --font:'Instrument Sans',system-ui,sans-serif;
+  --serif:'DM Serif Display',Georgia,serif;
+  --display:'Instrument Sans',sans-serif;
+  --mono:'ui-monospace',monospace;
   --r1:4px;--r2:8px;--r3:12px;--r4:16px;--r5:24px;--sb:258px;
 }
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
@@ -649,7 +646,7 @@ body::after{content:'';position:fixed;inset:0;background:radial-gradient(ellipse
 /* ══ END RESTORED ══ */
 </style>
 <style>@media(max-width:560px){.sec-badge,.read-time{white-space:normal;min-width:0;flex-shrink:1}}</style>
-</head>
+<style>@media(max-width:720px){.tabs-wrap{padding-left:58px!important}.sb-hamburger{top:5px;left:8px}.sec-hdr,.slbl,.bc{flex-wrap:wrap}.sec-badge{max-width:100%;overflow-wrap:anywhere}}</style></head>
 <body>
 <div class="shell">
 <div class="sb-hamburger" onclick="toggleSidebar()"><span></span><span></span><span></span></div>
@@ -686,7 +683,7 @@ body::after{content:'';position:fixed;inset:0;background:radial-gradient(ellipse
       </div>
     </a>
   </div>
-  <div class="sb-footer">01 / 18 · sociološka imaginacija<br>maturiraj.hr · sociologija · final</div>
+  <div class="sb-footer">01 / 12 · sociološka imaginacija<br>maturiraj.hr · sociologija · final</div>
 </nav>
 
 <main class="main">
@@ -774,51 +771,51 @@ body::after{content:'';position:fixed;inset:0;background:radial-gradient(ellipse
         <line x1="40" y1="178" x2="640" y2="178" stroke="rgba(218,165,32,.15)" stroke-width="1" stroke-dasharray="4,4"/>
 
         <!-- Top axis: INTEGRACIJA -->
-        <text x="170" y="28" text-anchor="middle" font-family="Outfit" font-size="10" fill="#5A4828" letter-spacing="1">← preslaba INTEGRACIJA</text>
-        <text x="510" y="28" text-anchor="middle" font-family="Outfit" font-size="10" fill="#5A4828" letter-spacing="1">presnažna INTEGRACIJA →</text>
+        <text x="170" y="28" text-anchor="middle" font-family="Instrument Sans" font-size="10" fill="#5A4828" letter-spacing="1">← preslaba INTEGRACIJA</text>
+        <text x="510" y="28" text-anchor="middle" font-family="Instrument Sans" font-size="10" fill="#5A4828" letter-spacing="1">presnažna INTEGRACIJA →</text>
 
         <!-- Left axis: REGULACIJA (vertical, outside cards) -->
-        <text x="28" y="110" text-anchor="middle" font-family="Outfit" font-size="8" fill="#5A4828" letter-spacing="1">preslaba</text>
-        <text x="28" y="122" text-anchor="middle" font-family="Outfit" font-size="8" fill="#5A4828" letter-spacing="1">REGULAC.</text>
-        <text x="28" y="134" text-anchor="middle" font-family="Outfit" font-size="10" fill="#5A4828">↑</text>
-        <text x="28" y="240" text-anchor="middle" font-family="Outfit" font-size="8" fill="#5A4828" letter-spacing="1">presnažna</text>
-        <text x="28" y="252" text-anchor="middle" font-family="Outfit" font-size="8" fill="#5A4828" letter-spacing="1">REGULAC.</text>
-        <text x="28" y="264" text-anchor="middle" font-family="Outfit" font-size="10" fill="#5A4828">↓</text>
+        <text x="28" y="110" text-anchor="middle" font-family="Instrument Sans" font-size="8" fill="#5A4828" letter-spacing="1">preslaba</text>
+        <text x="28" y="122" text-anchor="middle" font-family="Instrument Sans" font-size="8" fill="#5A4828" letter-spacing="1">REGULAC.</text>
+        <text x="28" y="134" text-anchor="middle" font-family="Instrument Sans" font-size="10" fill="#5A4828">↑</text>
+        <text x="28" y="240" text-anchor="middle" font-family="Instrument Sans" font-size="8" fill="#5A4828" letter-spacing="1">presnažna</text>
+        <text x="28" y="252" text-anchor="middle" font-family="Instrument Sans" font-size="8" fill="#5A4828" letter-spacing="1">REGULAC.</text>
+        <text x="28" y="264" text-anchor="middle" font-family="Instrument Sans" font-size="10" fill="#5A4828">↓</text>
 
         <!-- Egoistično (preslaba integracija, preslaba regulacija) -->
         <g class="svg-hotspot" onclick="showSvgTt(event,'Egoistično samoubojstvo','&lt;strong&gt;Preslaba integracija.&lt;/strong&gt; Pojedinac slabo povezan s grupom. Tipično za moderna društva — usamljenost, individualizam. Primjer: samac bez obitelji i zajednice.')">
           <rect x="55" y="55" width="260" height="100" rx="12" fill="rgba(218,165,32,.06)" stroke="rgba(218,165,32,.2)" stroke-width="1"/>
           <circle cx="185" cy="78" r="8" fill="url(#g1)" opacity=".8"/>
-          <text x="185" y="100" text-anchor="middle" font-family="Outfit" font-size="14" fill="#F0C040" font-weight="700">EGOISTIČNO</text>
-          <text x="185" y="120" text-anchor="middle" font-family="Lora" font-size="11" fill="#A89860">preslaba integracija</text>
-          <text x="185" y="142" text-anchor="middle" font-family="JetBrains Mono" font-size="8" fill="#5A4828">↗ klikni</text>
+          <text x="185" y="100" text-anchor="middle" font-family="Instrument Sans" font-size="14" fill="#F0C040" font-weight="700">EGOISTIČNO</text>
+          <text x="185" y="120" text-anchor="middle" font-family="DM Serif Display" font-size="11" fill="#A89860">preslaba integracija</text>
+          <text x="185" y="142" text-anchor="middle" font-family="ui-monospace" font-size="8" fill="#5A4828">↗ klikni</text>
         </g>
 
         <!-- Altruistično (presnažna integracija, preslaba regulacija) -->
         <g class="svg-hotspot" onclick="showSvgTt(event,'Altruistično samoubojstvo','&lt;strong&gt;Presnažna integracija.&lt;/strong&gt; Žrtvovanje za grupu. Primjer: kamikaza piloti, sati u Indiji. Grupa je sve, pojedinac je ništa.')">
           <rect x="365" y="55" width="260" height="100" rx="12" fill="rgba(124,92,191,.06)" stroke="rgba(124,92,191,.2)" stroke-width="1"/>
           <circle cx="495" cy="78" r="8" fill="url(#g3)" opacity=".8"/>
-          <text x="495" y="100" text-anchor="middle" font-family="Outfit" font-size="14" fill="#9B59B6" font-weight="700">ALTRUISTIČNO</text>
-          <text x="495" y="120" text-anchor="middle" font-family="Lora" font-size="11" fill="#A89860">presnažna integracija</text>
-          <text x="495" y="142" text-anchor="middle" font-family="JetBrains Mono" font-size="8" fill="#5A4828">↗ klikni</text>
+          <text x="495" y="100" text-anchor="middle" font-family="Instrument Sans" font-size="14" fill="#9B59B6" font-weight="700">ALTRUISTIČNO</text>
+          <text x="495" y="120" text-anchor="middle" font-family="DM Serif Display" font-size="11" fill="#A89860">presnažna integracija</text>
+          <text x="495" y="142" text-anchor="middle" font-family="ui-monospace" font-size="8" fill="#5A4828">↗ klikni</text>
         </g>
 
         <!-- Anomično (preslaba integracija, presnažna regulacija) -->
         <g class="svg-hotspot" onclick="showSvgTt(event,'Anomično samoubojstvo','&lt;strong&gt;Preslaba regulacija.&lt;/strong&gt; Norme se raspadaju, želje su nekontrolirane. U ekonomskim krizama — i pozitivnim i negativnim! Brza promjena → anomija.')">
           <rect x="55" y="200" width="260" height="100" rx="12" fill="rgba(192,57,43,.06)" stroke="rgba(192,57,43,.2)" stroke-width="1"/>
           <circle cx="185" cy="223" r="8" fill="url(#g2)" opacity=".8"/>
-          <text x="185" y="245" text-anchor="middle" font-family="Outfit" font-size="14" fill="#E74C3C" font-weight="700">ANOMIČNO</text>
-          <text x="185" y="265" text-anchor="middle" font-family="Lora" font-size="11" fill="#A89860">preslaba regulacija</text>
-          <text x="185" y="285" text-anchor="middle" font-family="JetBrains Mono" font-size="8" fill="#5A4828">↗ klikni</text>
+          <text x="185" y="245" text-anchor="middle" font-family="Instrument Sans" font-size="14" fill="#E74C3C" font-weight="700">ANOMIČNO</text>
+          <text x="185" y="265" text-anchor="middle" font-family="DM Serif Display" font-size="11" fill="#A89860">preslaba regulacija</text>
+          <text x="185" y="285" text-anchor="middle" font-family="ui-monospace" font-size="8" fill="#5A4828">↗ klikni</text>
         </g>
 
         <!-- Fatalističko (presnažna integracija, presnažna regulacija) -->
         <g class="svg-hotspot" onclick="showSvgTt(event,'Fatalističko samoubojstvo','&lt;strong&gt;Presnažna regulacija.&lt;/strong&gt; Pretjerana kontrola guši svaki izbor. Primjer: rob, zatvorenik bez nade. Norme su toliko jake da nema izlaza.')">
           <rect x="365" y="200" width="260" height="100" rx="12" fill="rgba(39,174,96,.06)" stroke="rgba(39,174,96,.2)" stroke-width="1"/>
           <circle cx="495" cy="223" r="8" fill="url(#g4)" opacity=".8"/>
-          <text x="495" y="245" text-anchor="middle" font-family="Outfit" font-size="14" fill="#2ECC71" font-weight="700">FATALISTIČKO</text>
-          <text x="495" y="265" text-anchor="middle" font-family="Lora" font-size="11" fill="#A89860">presnažna regulacija</text>
-          <text x="495" y="285" text-anchor="middle" font-family="JetBrains Mono" font-size="8" fill="#5A4828">↗ klikni</text>
+          <text x="495" y="245" text-anchor="middle" font-family="Instrument Sans" font-size="14" fill="#2ECC71" font-weight="700">FATALISTIČKO</text>
+          <text x="495" y="265" text-anchor="middle" font-family="DM Serif Display" font-size="11" fill="#A89860">presnažna regulacija</text>
+          <text x="495" y="285" text-anchor="middle" font-family="ui-monospace" font-size="8" fill="#5A4828">↗ klikni</text>
         </g>
       </svg>
     </div>
@@ -873,22 +870,22 @@ body::after{content:'';position:fixed;inset:0;background:radial-gradient(ellipse
         <!-- Nadgradnja (top) -->
         <g class="svg-hotspot" onclick="showSvgTt(event,'Nadgradnja (superstruktura)','&lt;strong&gt;Sve institucije koje proizlaze iz ekonomske baze:&lt;/strong&gt; pravo, religija, obrazovanje, obitelj, država, politika, kultura, moral. Marx to naziva IDEOLOGIJOM — služi za opravdavanje postojećeg poretka i održavanje vlasti vladajuće klase.')">
           <rect x="90" y="15" width="500" height="130" rx="16" fill="rgba(192,57,43,.06)" stroke="rgba(192,57,43,.22)" stroke-width="1.5"/>
-          <text x="340" y="42" text-anchor="middle" font-family="Outfit" font-size="12" fill="#E74C3C" font-weight="700" letter-spacing="2">NADGRADNJA (SUPERSTRUKTURA)</text>
-          <text x="340" y="65" text-anchor="middle" font-family="Lora" font-size="12" fill="#F0E0B0">= ideologija</text>
-          <rect x="115" y="80" width="80" height="46" rx="8" fill="rgba(192,57,43,.1)"/><text x="155" y="100" text-anchor="middle" font-family="Outfit" font-size="10" fill="#E74C3C" font-weight="600">Pravo</text><text x="155" y="118" text-anchor="middle" font-family="Lora" font-size="9" fill="#A89860">zakoni</text>
-          <rect x="210" y="80" width="80" height="46" rx="8" fill="rgba(192,57,43,.1)"/><text x="250" y="100" text-anchor="middle" font-family="Outfit" font-size="10" fill="#E74C3C" font-weight="600">Religija</text><text x="250" y="118" text-anchor="middle" font-family="Lora" font-size="9" fill="#A89860">moral</text>
-          <rect x="305" y="80" width="80" height="46" rx="8" fill="rgba(192,57,43,.1)"/><text x="345" y="100" text-anchor="middle" font-family="Outfit" font-size="10" fill="#E74C3C" font-weight="600">Škola</text><text x="345" y="118" text-anchor="middle" font-family="Lora" font-size="9" fill="#A89860">obrazov.</text>
-          <rect x="400" y="80" width="80" height="46" rx="8" fill="rgba(192,57,43,.1)"/><text x="440" y="100" text-anchor="middle" font-family="Outfit" font-size="10" fill="#E74C3C" font-weight="600">Obitelj</text><text x="440" y="118" text-anchor="middle" font-family="Lora" font-size="9" fill="#A89860">srodstvo</text>
-          <rect x="495" y="80" width="80" height="46" rx="8" fill="rgba(192,57,43,.1)"/><text x="535" y="100" text-anchor="middle" font-family="Outfit" font-size="10" fill="#E74C3C" font-weight="600">Država</text><text x="535" y="118" text-anchor="middle" font-family="Lora" font-size="9" fill="#A89860">politika</text>
+          <text x="340" y="42" text-anchor="middle" font-family="Instrument Sans" font-size="12" fill="#E74C3C" font-weight="700" letter-spacing="2">NADGRADNJA (SUPERSTRUKTURA)</text>
+          <text x="340" y="65" text-anchor="middle" font-family="DM Serif Display" font-size="12" fill="#F0E0B0">= ideologija</text>
+          <rect x="115" y="80" width="80" height="46" rx="8" fill="rgba(192,57,43,.1)"/><text x="155" y="100" text-anchor="middle" font-family="Instrument Sans" font-size="10" fill="#E74C3C" font-weight="600">Pravo</text><text x="155" y="118" text-anchor="middle" font-family="DM Serif Display" font-size="9" fill="#A89860">zakoni</text>
+          <rect x="210" y="80" width="80" height="46" rx="8" fill="rgba(192,57,43,.1)"/><text x="250" y="100" text-anchor="middle" font-family="Instrument Sans" font-size="10" fill="#E74C3C" font-weight="600">Religija</text><text x="250" y="118" text-anchor="middle" font-family="DM Serif Display" font-size="9" fill="#A89860">moral</text>
+          <rect x="305" y="80" width="80" height="46" rx="8" fill="rgba(192,57,43,.1)"/><text x="345" y="100" text-anchor="middle" font-family="Instrument Sans" font-size="10" fill="#E74C3C" font-weight="600">Škola</text><text x="345" y="118" text-anchor="middle" font-family="DM Serif Display" font-size="9" fill="#A89860">obrazov.</text>
+          <rect x="400" y="80" width="80" height="46" rx="8" fill="rgba(192,57,43,.1)"/><text x="440" y="100" text-anchor="middle" font-family="Instrument Sans" font-size="10" fill="#E74C3C" font-weight="600">Obitelj</text><text x="440" y="118" text-anchor="middle" font-family="DM Serif Display" font-size="9" fill="#A89860">srodstvo</text>
+          <rect x="495" y="80" width="80" height="46" rx="8" fill="rgba(192,57,43,.1)"/><text x="535" y="100" text-anchor="middle" font-family="Instrument Sans" font-size="10" fill="#E74C3C" font-weight="600">Država</text><text x="535" y="118" text-anchor="middle" font-family="DM Serif Display" font-size="9" fill="#A89860">politika</text>
         </g>
         <!-- Arrow -->
-        <text x="340" y="170" text-anchor="middle" font-family="Outfit" font-size="16" fill="#DAA520">▲ ODREĐUJE ▲</text>
+        <text x="340" y="170" text-anchor="middle" font-family="Instrument Sans" font-size="16" fill="#DAA520">▲ ODREĐUJE ▲</text>
         <!-- Baza (bottom) -->
         <g class="svg-hotspot" onclick="showSvgTt(event,'Baza (osnovica)','&lt;strong&gt;Ukupnost proizvodnih odnosa&lt;/strong&gt; — tko posjeduje sredstva za proizvodnju (tvornice, zemlju, kapital)? Vlasnici (buržoazija) vs radnici (proletarijat). Ekonomski odnosi su TEMELJ svega — sve ostalo je nadgradnja.')">
           <rect x="140" y="190" width="400" height="90" rx="16" fill="rgba(218,165,32,.08)" stroke="rgba(218,165,32,.3)" stroke-width="2"/>
-          <text x="340" y="218" text-anchor="middle" font-family="Outfit" font-size="14" fill="#F0C040" font-weight="800" letter-spacing="2">BAZA (OSNOVICA)</text>
-          <text x="340" y="242" text-anchor="middle" font-family="Lora" font-size="13" fill="#F0E0B0">= proizvodni odnosi (ekonomija)</text>
-          <text x="340" y="265" text-anchor="middle" font-family="Lora" font-size="11" fill="#A89860">Buržoazija (vlasnici) ⚔ Proletarijat (radnici)</text>
+          <text x="340" y="218" text-anchor="middle" font-family="Instrument Sans" font-size="14" fill="#F0C040" font-weight="800" letter-spacing="2">BAZA (OSNOVICA)</text>
+          <text x="340" y="242" text-anchor="middle" font-family="DM Serif Display" font-size="13" fill="#F0E0B0">= proizvodni odnosi (ekonomija)</text>
+          <text x="340" y="265" text-anchor="middle" font-family="DM Serif Display" font-size="11" fill="#A89860">Buržoazija (vlasnici) ⚔ Proletarijat (radnici)</text>
         </g>
       </svg>
     </div>
@@ -906,22 +903,22 @@ body::after{content:'';position:fixed;inset:0;background:radial-gradient(ellipse
       <svg viewBox="0 0 680 200" xmlns="http://www.w3.org/2000/svg" style="max-width:100%;height:auto">
         <g class="svg-hotspot" onclick="showSvgTt(event,'Mehanička solidarnost','&lt;strong&gt;Tradicionalna društva s manje razvijenom podjelom rada.&lt;/strong&gt; Ljudi obavljaju slične poslove → slična iskustva → snažan osjećaj pripadnosti zajednici. Kolektivna svijest je jaka. Primjer: selo gdje svi rade na polju.')">
           <rect x="20" y="15" width="300" height="170" rx="14" fill="rgba(218,165,32,.06)" stroke="rgba(218,165,32,.22)" stroke-width="1.5"/>
-          <text x="170" y="42" text-anchor="middle" font-family="Outfit" font-size="13" fill="#F0C040" font-weight="700">MEHANIČKA SOLIDARNOST</text>
-          <text x="170" y="66" text-anchor="middle" font-family="Lora" font-size="11" fill="#A89860">Tradicionalna društva</text>
+          <text x="170" y="42" text-anchor="middle" font-family="Instrument Sans" font-size="13" fill="#F0C040" font-weight="700">MEHANIČKA SOLIDARNOST</text>
+          <text x="170" y="66" text-anchor="middle" font-family="DM Serif Display" font-size="11" fill="#A89860">Tradicionalna društva</text>
           <circle cx="130" cy="100" r="12" fill="rgba(218,165,32,.2)"/><circle cx="160" cy="100" r="12" fill="rgba(218,165,32,.2)"/><circle cx="190" cy="100" r="12" fill="rgba(218,165,32,.2)"/>
-          <text x="170" y="130" text-anchor="middle" font-family="Lora" font-size="10" fill="#F0E0B0">Slični poslovi → slična iskustva</text>
-          <text x="170" y="148" text-anchor="middle" font-family="Lora" font-size="10" fill="#A89860">Jaka kolektivna svijest</text>
-          <text x="170" y="172" text-anchor="middle" font-family="JetBrains Mono" font-size="8" fill="#5A4828">↗ klikni za detalje</text>
+          <text x="170" y="130" text-anchor="middle" font-family="DM Serif Display" font-size="10" fill="#F0E0B0">Slični poslovi → slična iskustva</text>
+          <text x="170" y="148" text-anchor="middle" font-family="DM Serif Display" font-size="10" fill="#A89860">Jaka kolektivna svijest</text>
+          <text x="170" y="172" text-anchor="middle" font-family="ui-monospace" font-size="8" fill="#5A4828">↗ klikni za detalje</text>
         </g>
-        <text x="340" y="105" text-anchor="middle" font-family="Outfit" font-size="20" fill="#5A4828">→</text>
+        <text x="340" y="105" text-anchor="middle" font-family="Instrument Sans" font-size="20" fill="#5A4828">→</text>
         <g class="svg-hotspot" onclick="showSvgTt(event,'Organska solidarnost','&lt;strong&gt;Moderna društva s razvijenom podjelom rada i specijalizacijom.&lt;/strong&gt; Ljudi rade RAZLIČITE poslove → trebaju jedni druge za usluge → međuovisnost je temelj solidarnosti. Primjer: liječnik treba pekara, pekar treba mehaničara...')">
           <rect x="360" y="15" width="300" height="170" rx="14" fill="rgba(124,92,191,.06)" stroke="rgba(124,92,191,.22)" stroke-width="1.5"/>
-          <text x="510" y="42" text-anchor="middle" font-family="Outfit" font-size="13" fill="#9B59B6" font-weight="700">ORGANSKA SOLIDARNOST</text>
-          <text x="510" y="66" text-anchor="middle" font-family="Lora" font-size="11" fill="#A89860">Moderna društva</text>
+          <text x="510" y="42" text-anchor="middle" font-family="Instrument Sans" font-size="13" fill="#9B59B6" font-weight="700">ORGANSKA SOLIDARNOST</text>
+          <text x="510" y="66" text-anchor="middle" font-family="DM Serif Display" font-size="11" fill="#A89860">Moderna društva</text>
           <circle cx="470" cy="100" r="12" fill="rgba(192,57,43,.2)"/><circle cx="500" cy="100" r="12" fill="rgba(39,174,96,.2)"/><circle cx="530" cy="100" r="12" fill="rgba(41,128,185,.2)"/>
-          <text x="510" y="130" text-anchor="middle" font-family="Lora" font-size="10" fill="#F0E0B0">Različiti poslovi → međuovisnost</text>
-          <text x="510" y="148" text-anchor="middle" font-family="Lora" font-size="10" fill="#A89860">Specijalizacija i suradnja</text>
-          <text x="510" y="172" text-anchor="middle" font-family="JetBrains Mono" font-size="8" fill="#5A4828">↗ klikni za detalje</text>
+          <text x="510" y="130" text-anchor="middle" font-family="DM Serif Display" font-size="10" fill="#F0E0B0">Različiti poslovi → međuovisnost</text>
+          <text x="510" y="148" text-anchor="middle" font-family="DM Serif Display" font-size="10" fill="#A89860">Specijalizacija i suradnja</text>
+          <text x="510" y="172" text-anchor="middle" font-family="ui-monospace" font-size="8" fill="#5A4828">↗ klikni za detalje</text>
         </g>
       </svg>
     </div>
@@ -1071,8 +1068,8 @@ body::after{content:'';position:fixed;inset:0;background:radial-gradient(ellipse
 
   <!-- ═══════ TAB 1 · PERSPEKTIVE ═══════ -->
   <div class="layer" id="l1">
-    <div class="slbl">01 · Tri perspektive — dolazi gotovo SVAKI put na maturi</div>
-    <div class="prose">Ovo je <strong>najvažnija tablica u cijeloj sociologiji</strong>. Tri perspektive se provlače kroz SVAKU temu — obrazovanje, obitelj, religiju, stratifikaciju. Moraš ih znati napamet.</div>
+    <div class="slbl">01 · Tri sociološke perspektive</div>
+    <div class="prose">Usporedi što svaka perspektiva pokušava objasniti i na koje pojave usmjerava pozornost.</div>
 
     <!-- FULL 4-COLUMN TABLE -->
     <div style="overflow-x:auto;margin:14px 0" class="scroll-hint">
@@ -1109,31 +1106,31 @@ body::after{content:'';position:fixed;inset:0;background:radial-gradient(ellipse
       <div class="av-title">🏫 Tri perspektive o obrazovanju</div>
       <svg viewBox="0 0 680 220" xmlns="http://www.w3.org/2000/svg" style="max-width:100%;height:auto">
         <rect x="10" y="15" width="210" height="190" rx="12" fill="rgba(218,165,32,.05)" stroke="rgba(218,165,32,.18)" stroke-width="1"/>
-        <text x="115" y="40" text-anchor="middle" font-family="Outfit" font-size="11" fill="#DAA520" font-weight="700">⚙️ FUNKCIONALIZAM</text>
-        <text x="115" y="62" text-anchor="middle" font-family="Lora" font-size="11" fill="#F0E0B0">Selekcija najsposobnijih</text>
-        <text x="115" y="82" text-anchor="middle" font-family="Lora" font-size="10" fill="#A89860">Prenosi norme i vrijednosti</text>
-        <text x="115" y="100" text-anchor="middle" font-family="Lora" font-size="10" fill="#A89860">Alokacijska funkcija</text>
-        <text x="115" y="118" text-anchor="middle" font-family="Lora" font-size="10" fill="#A89860">Univerzalistička mjerila</text>
-        <text x="115" y="145" text-anchor="middle" font-family="JetBrains Mono" font-size="8" fill="#8B6914">Durkheim · Parsons</text>
-        <text x="115" y="175" text-anchor="middle" font-family="Lora" font-size="9" fill="#5A4828" font-style="italic">Manifestne + latentne funkcije</text>
+        <text x="115" y="40" text-anchor="middle" font-family="Instrument Sans" font-size="11" fill="#DAA520" font-weight="700">⚙️ FUNKCIONALIZAM</text>
+        <text x="115" y="62" text-anchor="middle" font-family="DM Serif Display" font-size="11" fill="#F0E0B0">Selekcija najsposobnijih</text>
+        <text x="115" y="82" text-anchor="middle" font-family="DM Serif Display" font-size="10" fill="#A89860">Prenosi norme i vrijednosti</text>
+        <text x="115" y="100" text-anchor="middle" font-family="DM Serif Display" font-size="10" fill="#A89860">Alokacijska funkcija</text>
+        <text x="115" y="118" text-anchor="middle" font-family="DM Serif Display" font-size="10" fill="#A89860">Univerzalistička mjerila</text>
+        <text x="115" y="145" text-anchor="middle" font-family="ui-monospace" font-size="8" fill="#8B6914">Durkheim · Parsons</text>
+        <text x="115" y="175" text-anchor="middle" font-family="DM Serif Display" font-size="9" fill="#5A4828" font-style="italic">Manifestne + latentne funkcije</text>
 
         <rect x="235" y="15" width="210" height="190" rx="12" fill="rgba(192,57,43,.05)" stroke="rgba(192,57,43,.18)" stroke-width="1"/>
-        <text x="340" y="40" text-anchor="middle" font-family="Outfit" font-size="11" fill="#E74C3C" font-weight="700">⚡ KONFLIKTNA</text>
-        <text x="340" y="62" text-anchor="middle" font-family="Lora" font-size="11" fill="#F0E0B0">Ideološki aparat države</text>
-        <text x="340" y="82" text-anchor="middle" font-family="Lora" font-size="10" fill="#A89860">Princip korespondencije</text>
-        <text x="340" y="100" text-anchor="middle" font-family="Lora" font-size="10" fill="#A89860">Latentni nastavni program</text>
-        <text x="340" y="118" text-anchor="middle" font-family="Lora" font-size="10" fill="#A89860">Kredencijalizam (Collins)</text>
-        <text x="340" y="145" text-anchor="middle" font-family="JetBrains Mono" font-size="8" fill="#8B6914">Althusser · Bowles &amp; Gintis</text>
-        <text x="340" y="175" text-anchor="middle" font-family="Lora" font-size="9" fill="#5A4828" font-style="italic">Reproducira klasnu nejednakost</text>
+        <text x="340" y="40" text-anchor="middle" font-family="Instrument Sans" font-size="11" fill="#E74C3C" font-weight="700">⚡ KONFLIKTNA</text>
+        <text x="340" y="62" text-anchor="middle" font-family="DM Serif Display" font-size="11" fill="#F0E0B0">Ideološki aparat države</text>
+        <text x="340" y="82" text-anchor="middle" font-family="DM Serif Display" font-size="10" fill="#A89860">Princip korespondencije</text>
+        <text x="340" y="100" text-anchor="middle" font-family="DM Serif Display" font-size="10" fill="#A89860">Latentni nastavni program</text>
+        <text x="340" y="118" text-anchor="middle" font-family="DM Serif Display" font-size="10" fill="#A89860">Kredencijalizam (Collins)</text>
+        <text x="340" y="145" text-anchor="middle" font-family="ui-monospace" font-size="8" fill="#8B6914">Althusser · Bowles &amp; Gintis</text>
+        <text x="340" y="175" text-anchor="middle" font-family="DM Serif Display" font-size="9" fill="#5A4828" font-style="italic">Reproducira klasnu nejednakost</text>
 
         <rect x="460" y="15" width="210" height="190" rx="12" fill="rgba(124,92,191,.05)" stroke="rgba(124,92,191,.18)" stroke-width="1"/>
-        <text x="565" y="40" text-anchor="middle" font-family="Outfit" font-size="11" fill="#9B59B6" font-weight="700">🎭 INTERAKCIONIZAM</text>
-        <text x="565" y="62" text-anchor="middle" font-family="Lora" font-size="11" fill="#F0E0B0">Tipiziranje učenika</text>
-        <text x="565" y="82" text-anchor="middle" font-family="Lora" font-size="10" fill="#A89860">Etiketiranje (negativno tip.)</text>
-        <text x="565" y="100" text-anchor="middle" font-family="Lora" font-size="10" fill="#A89860">Samoispunjujuće proročanstvo</text>
-        <text x="565" y="118" text-anchor="middle" font-family="Lora" font-size="10" fill="#A89860">Učeničke strategije (Woods)</text>
-        <text x="565" y="145" text-anchor="middle" font-family="JetBrains Mono" font-size="8" fill="#8B6914">Goffman · Woods</text>
-        <text x="565" y="175" text-anchor="middle" font-family="Lora" font-size="9" fill="#5A4828" font-style="italic">Značenja u učionici</text>
+        <text x="565" y="40" text-anchor="middle" font-family="Instrument Sans" font-size="11" fill="#9B59B6" font-weight="700">🎭 INTERAKCIONIZAM</text>
+        <text x="565" y="62" text-anchor="middle" font-family="DM Serif Display" font-size="11" fill="#F0E0B0">Tipiziranje učenika</text>
+        <text x="565" y="82" text-anchor="middle" font-family="DM Serif Display" font-size="10" fill="#A89860">Etiketiranje (negativno tip.)</text>
+        <text x="565" y="100" text-anchor="middle" font-family="DM Serif Display" font-size="10" fill="#A89860">Samoispunjujuće proročanstvo</text>
+        <text x="565" y="118" text-anchor="middle" font-family="DM Serif Display" font-size="10" fill="#A89860">Učeničke strategije (Woods)</text>
+        <text x="565" y="145" text-anchor="middle" font-family="ui-monospace" font-size="8" fill="#8B6914">Goffman · Woods</text>
+        <text x="565" y="175" text-anchor="middle" font-family="DM Serif Display" font-size="9" fill="#5A4828" font-style="italic">Značenja u učionici</text>
       </svg>
     </div>
 
@@ -1408,7 +1405,7 @@ body::after{content:'';position:fixed;inset:0;background:radial-gradient(ellipse
       <div class="pojm" data-cat="urbanizam" data-ch="S12" data-search="wirthov urbanizam wirth: grad = velicina + gustoca + heterogenost → površna poznanstva, anomija, tolerancija prema različitostima. wirth anomija velicina"><div class="pojm-head"><div class="pojm-word">Wirthov urbanizam</div><span class="pojm-chip" title="Obrađeno u S12">S12</span></div><div class="pojm-def">Wirth: grad = velicina + gustoca + heterogenost → površna poznanstva, anomija, tolerancija prema različitostima.</div></div>
       <div class="pojm" data-cat="promjene" data-ch="S12" data-search="modernizacija proces epohalne promjene — prijelaz iz tradicionalnog u moderno društvo. pokrenut industrijskom i demokratskom revolucijom. moderno industrijska revolucija"><div class="pojm-head"><div class="pojm-word">Modernizacija</div><span class="pojm-chip" title="Obrađeno u S12">S12</span></div><div class="pojm-def">Proces epohalne promjene — prijelaz iz tradicionalnog u moderno društvo. Pokrenut industrijskom i demokratskom revolucijom.</div></div>
       <div class="pojm" data-cat="promjene" data-ch="S12" data-search="ogburnovo kulturno zaostajanje materijalna kultura (tehnologija) napreduje brže od nematerijalne (vrijednosti, zakoni). npr. društvene mreže prije normi. ogburn tehnologija zakoni"><div class="pojm-head"><div class="pojm-word">Ogburnovo kulturno zaostajanje</div><span class="pojm-chip" title="Obrađeno u S12">S12</span></div><div class="pojm-def">Materijalna kultura (tehnologija) napreduje brže od nematerijalne (vrijednosti, zakoni). Npr. društvene mreže prije normi.</div></div>
-      <div class="pojm" data-cat="promjene" data-ch="S12" data-search="demografska tranzicija 3 faze: (1) visoki natalitet/mortalitet, (2) pad mortaliteta (eksplozija), (3) niski oba (stagnacija). hrvatska = faza 3. natalitet mortalitet faze"><div class="pojm-head"><div class="pojm-word">Demografska tranzicija</div><span class="pojm-chip" title="Obrađeno u S12">S12</span></div><div class="pojm-def">3 faze: (1) visoki natalitet/mortalitet, (2) pad mortaliteta (eksplozija), (3) niski oba (stagnacija). Hrvatska = faza 3.</div></div>
+      <div class="pojm" data-cat="promjene" data-ch="S12" data-search="demografska tranzicija Tri etape razvoja stanovništva su predtranzicijska (visoka rodnost i smrtnost), tranzicijska (prvo pada smrtnost, zatim rodnost) i posttranzicijska (niska rodnost i smrtnost). Hrvatska je u trećoj etapi."><div class="pojm-head"><div class="pojm-word">Demografska tranzicija</div><span class="pojm-chip" title="Obrađeno u S12">S12</span></div><div class="pojm-def">Tri etape razvoja stanovništva su predtranzicijska (visoka rodnost i smrtnost), tranzicijska (prvo pada smrtnost, zatim rodnost) i posttranzicijska (niska rodnost i smrtnost). Hrvatska je u trećoj etapi.</div></div>
       <div class="pojm" data-cat="metode" data-ch="S02" data-search="kvantitativne metode mjere i brojevi — ankete, statistike, eksperiment. velik uzorak, generalizacija, objektivnost. anketa brojevi uzorak"><div class="pojm-head"><div class="pojm-word">Kvantitativne metode</div><span class="pojm-chip" title="Obrađeno u S02">S02</span></div><div class="pojm-def">Mjere i brojevi — ankete, statistike, eksperiment. Velik uzorak, generalizacija, objektivnost.</div></div>
       <div class="pojm" data-cat="metode" data-ch="S02" data-search="kvalitativne metode dubinsko razumijevanje — intervju, etnografija, promatranje, analiza sadržaja. mali uzorak, značenja, kontekst. intervju etnografija"><div class="pojm-head"><div class="pojm-word">Kvalitativne metode</div><span class="pojm-chip" title="Obrađeno u S02">S02</span></div><div class="pojm-def">Dubinsko razumijevanje — intervju, etnografija, promatranje, analiza sadržaja. Mali uzorak, značenja, kontekst.</div></div>
       <div class="pojm" data-cat="metode" data-ch="S02" data-search="uzorkovanje odabir dijela populacije za istraživanje. slučajni, sistematski, stratificirani. reprezentativnost = ključ generalizacije. uzorak reprezentativnost"><div class="pojm-head"><div class="pojm-word">Uzorkovanje</div><span class="pojm-chip" title="Obrađeno u S02">S02</span></div><div class="pojm-def">Odabir dijela populacije za istraživanje. Slučajni, sistematski, stratificirani. Reprezentativnost = ključ generalizacije.</div></div>
@@ -1435,8 +1432,8 @@ body::after{content:'';position:fixed;inset:0;background:radial-gradient(ellipse
 <script>
 var LS_PREFIX='soc_s01_';
 /* ══ UTILS ══ */
-function lsSave(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}
-function lsLoad(k,d){try{var v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(e){return d}}
+function lsSave(k,v){var p=window.__socPohrana||(window.__socPohrana={});p[k]=JSON.stringify(v);parent.postMessage({tip:'soc-spremi',kljuc:k,vrijednost:p[k]},'*');}
+function lsLoad(k,d){try{var v=(window.__socPohrana||{})[k];return v&&v!=="null"?JSON.parse(v):d}catch(e){return d}}
 function shuffle(a){for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t}}
 function beep(f,d,v,t){try{var c=new(window.AudioContext||window.webkitAudioContext)(),o=c.createOscillator(),g=c.createGain();o.connect(g);g.connect(c.destination);o.frequency.value=f;o.type=t||'sine';g.gain.setValueAtTime(v||0.08,c.currentTime);g.gain.exponentialRampToValueAtTime(0.001,c.currentTime+d);o.start(c.currentTime);o.stop(c.currentTime+d)}catch(e){}}
 function soundOk(){beep(660,.1,.08);setTimeout(function(){beep(880,.14,.07)},110)}
@@ -1595,7 +1592,7 @@ function startRetry(){retryPool=ALL_Q.filter(function(q){return wrongIds.indexOf
 /* ══ SCORE HISTORY ══ */
 function saveHistory(c,t){var h=lsLoad('soc_s01_history',[]);var now=new Date();h.unshift({date:now.getDate()+'.'+(now.getMonth()+1)+'. '+now.getHours()+':'+String(now.getMinutes()).padStart(2,'0'),score:c,total:t,pct:Math.round(c/t*100)});if(h.length>5)h=h.slice(0,5);lsSave('soc_s01_history',h);}
 function loadHistory(){var h=lsLoad('soc_s01_history',[]);var body=document.getElementById('qh-body');var empty=document.getElementById('qh-empty');if(!h||!h.length){if(empty)empty.style.display='block';return;}if(empty)empty.style.display='none';var html='';h.forEach(function(r){var cls=r.pct>=80?'great':r.pct>=60?'good':'poor';html+='<div class="qh-row"><span class="qh-date">'+r.date+'</span><div class="qh-bar-wrap"><div class="qh-bar '+cls+'" style="width:'+r.pct+'%"></div></div><span class="qh-pct '+cls+'">'+r.score+'/'+r.total+'</span></div>';});body.innerHTML=html;}
-function clearHistory(){try{localStorage.removeItem('soc_s01_history')}catch(e){}document.getElementById('qh-body').innerHTML='<div class="qh-empty" id="qh-empty">Još nema rezultata.</div>';}
+function clearHistory(){lsSave('soc_s01_history',null);document.getElementById('qh-body').innerHTML='<div class="qh-empty" id="qh-empty">Još nema rezultata.</div>';}
 
 /* ══ FLASHCARD SYSTEM ══ */
 var FC_DATA=[
@@ -1795,7 +1792,7 @@ function checkSessionComplete(){if(typeof tabCompleted==='undefined')return;var 
 var CURRENT_CHAPTER={subject:'sociologija',code:'s01'};
 var TRACK_SESSION_ID=null,TRACK_ANON_ID=null;
 function _uuid(){return'xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx'.replace(/[xy]/g,function(c){var r=Math.random()*16|0,v=c==='x'?r:(r&0x3|0x8);return v.toString(16);});}
-function _initTracking(){TRACK_SESSION_ID=sessionStorage.getItem('mt.session_id');if(!TRACK_SESSION_ID){TRACK_SESSION_ID=_uuid();try{sessionStorage.setItem('mt.session_id',TRACK_SESSION_ID);}catch(e){}}TRACK_ANON_ID=lsLoad('mt.anon_id',null);if(!TRACK_ANON_ID){TRACK_ANON_ID=_uuid();lsSave('mt.anon_id',TRACK_ANON_ID);}}
+function _initTracking(){}
 function track(){}
 function openFeedbackModal(){var bd=document.getElementById('fb-modal-backdrop');if(!bd)return;var form=document.getElementById('fb-form');if(form){form.reset();form.style.display='flex';}var def=document.querySelector('input[name="fb-type"][value="content_error"]');if(def)def.checked=true;var msg=document.getElementById('fb-msg');if(msg){msg.className='modal-msg';msg.textContent='';}var c=document.getElementById('fb-char-count');if(c)c.textContent='0';var btn=document.getElementById('fb-submit');if(btn){btn.disabled=false;btn.textContent='Pošalji →';}bd.classList.add('show');setTimeout(function(){var ta=document.getElementById('fb-message');if(ta)ta.focus();},100);track('feedback_modal_open',{},'engagement');}
 function closeFeedbackModal(){var bd=document.getElementById('fb-modal-backdrop');if(bd)bd.classList.remove('show');}
@@ -1851,6 +1848,18 @@ document.addEventListener('DOMContentLoaded',function(){var s=document.getElemen
 </div>
 <button type="button" class="fb-float" onclick="openFeedbackModal()" aria-label="Javi grešku ili prijedlog" title="Prijavi grešku / prijedlog">📝</button>
 
-</body>
+<script>
+window.addEventListener('message', function(event) {
+  if (event.source !== parent) return;
+  const data = event.data;
+  if (data?.tip === 'soc-pojmovnik') document.getElementById('tab-8')?.click();
+  if (data?.tip !== 'soc-fontovi' || !Array.isArray(data.fonts)) return;
+  for (const font of data.fonts) {
+    const face = new FontFace(font.family, font.bytes, font.options);
+    document.fonts.add(face);
+    face.load().catch(() => document.fonts.delete(face));
+  }
+});
+</script></body>
 </html>
 `

@@ -32,3 +32,6 @@
 .hint { margin:12px 0; color:#efbd76; }
 .hint summary { cursor:pointer; padding:6px 0; }
 .hint p { padding:10px 0; font-size:17px }
+.primjena { border-top:1px solid #856448; padding-top:18px; margin-top:20px }
+.primjena h3 { font:700 1.15em/1.4 Georgia,serif; margin:16px 0 12px }
+.primjena button { display:block; width:100%; margin-top:8px; text-align:left }

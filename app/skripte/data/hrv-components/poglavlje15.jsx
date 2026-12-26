@@ -11,6 +11,8 @@
  */
 'use client';
 
+import { DIJAGNOSTIKA } from './dijagnostika';
+
 import { useEffect } from 'react';
 import { createRoot } from 'react-dom/client';
 import ChapterWrapper from './ChapterWrapper';
@@ -178,7 +180,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
     <div class="hero-chapter">H15 &nbsp;·&nbsp; Hrvatska književnost &nbsp;·&nbsp; Realizam (19. st.) · Deep-dive</div>
     <h1 class="hero-title">August Šenoa<br><span>i Prijan Lovro</span></h1>
     <p class="hero-sub">
-      <strong>Otac hrvatskog realizma i njegov Werther.</strong> Šenoina pripovijetka <em>Prijan Lovro</em> (1873., <em>Vijenac</em>) — tragična priča o seoskom intelektualcu kojeg društvo guši. Uokvirena pripovijetka u 5 dijelova, spoj romantizma i realizma. <strong>Obvezatno djelo za cjelovito čitanje 2027.</strong>
+      <strong>August Šenoa i sudbina seoskog intelektualca.</strong> Šenoina pripovijetka <em>Prijan Lovro</em> (1873., <em>Vijenac</em>) — tragična priča o seoskom intelektualcu kojeg društvo guši. Uokvirena pripovijetka obrađena u pet nastavnih cjelina, spoj romantizma i realizma. <strong>Obvezatno djelo za cjelovito čitanje 2027.</strong>
     </p>
     <div class="hero-chips">
       <span class="hchip br">▶ H15 deep-dive</span>
@@ -202,7 +204,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
   <!-- TABS -->
   <div class="tabs" role="tablist" aria-label="Dijelovi poglavlja">
     <button class="tab on" id="tab0" onclick="sw(0)" role="tab" aria-selected="true" aria-controls="l0">📖 Teorija<span class="tab-done" id="td0"></span></button>
-    <button class="tab" id="tab1" onclick="sw(1)" role="tab" aria-selected="false" aria-controls="l1">📖 5 dijelova<span class="tab-done" id="td1"></span></button>
+    <button class="tab" id="tab1" onclick="sw(1)" role="tab" aria-selected="false" aria-controls="l1">📖 5 nastavnih cjelina<span class="tab-done" id="td1"></span></button>
     <button class="tab" id="tab2" onclick="sw(2)" role="tab" aria-selected="false" aria-controls="l2">✍️ Esej alat<span class="tab-done" id="td2"></span></button>
     <button class="tab" id="tab3" onclick="sw(3)" role="tab" aria-selected="false" aria-controls="l3">💬 Citatnik<span class="tab-done" id="td3"></span></button>
     <button class="tab" id="tab4" onclick="sw(4)" role="tab" aria-selected="false" aria-controls="l4">📚 Pojmovnik<span class="tab-done" id="td4"></span></button>
@@ -219,7 +221,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
       <span class="pill p-pa">August Šenoa</span>
       <span class="pill p-br">Prijan Lovro 1873.</span>
       <span class="pill p-go">★ Obvezatno čitanje 2027</span>
-      <span class="pill p-t">Pripovijetka · 5 dijelova</span>
+      <span class="pill p-t">Pripovijetka · 5 nastavnih cjelina</span>
       <span class="pill p-r">Hrvatski realizam</span>
     </div>
 
@@ -843,7 +845,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
           <div class="diag-res-msg" id="d0rtitle">Rezultat</div>
           <div class="diag-rec" id="d0rdesc"></div>
           <button class="fcb" onclick="diag0Reset()" style="margin-right:8px">↩ Ponovi</button>
-          <button class="fcb primary" id="d0rbtn" onclick="sw(1)">→ 5 dijelova pripovijetke</button>
+          <button class="fcb primary" id="d0rbtn" onclick="sw(1)">→ 5 nastavnih cjelina</button>
         </div>
       </div>
     </div>
@@ -889,7 +891,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
       <div class="tl-event"><div class="tl-year">1874.</div><div class="tl-title">Šenoa preuzima uredništvo Vijenca</div><div class="tl-desc">Vijenac postaje <em>glavno književno glasilo epohe</em>. Šenoa objavljuje sve nove hrv. autore: Kovačića, Gjalskog, Kumičića.</div></div>
       <div class="tl-event"><div class="tl-year">1876.</div><div class="tl-title">Čuvaj se senjske ruke</div><div class="tl-desc">Povijesni roman o uskocima Senjskima. Još jedan povijesni bestseller.</div></div>
       <div class="tl-event"><div class="tl-year">1877.</div><div class="tl-title">Seljačka buna</div><div class="tl-desc">Možda najvažniji Šenoin povijesni roman — o Matiji Gupcu i seljačkoj buni 1573.</div></div>
-      <div class="tl-event"><div class="tl-year">1881.</div><div class="tl-title">Smrt Augusta Šenoe (43 god.)</div><div class="tl-desc">Umire u 43. godini od neriješene kontuzije dobivene u potresu. Ostavlja nedovršen roman <em>Kletva</em> (dovršava Vjekoslav Klaić).</div></div>
+      <div class="tl-event"><div class="tl-year">1881.</div><div class="tl-title">Smrt Augusta Šenoe (43 god.)</div><div class="tl-desc">Umire u 43. godini od bolesti nakon zagrebačkoga potresa. Ostavlja nedovršen roman <em>Kletva</em> (dovršava Vjekoslav Klaić).</div></div>
       <div class="tl-event"><div class="tl-year">1884.–1900.</div><div class="tl-title">Hrv. realizam nakon Šenoe</div><div class="tl-desc">Procvat — Ante Kovačić (U registraturi), Ksaver Šandor Gjalski, Josip Kozarac, Vjenceslav Novak (Posljednji Stipančići), Eugen Kumičić.</div></div>
     </div>
 
@@ -899,7 +901,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
     <div id="h15-react-author-senoa"></div>
 
     <!-- SEC 04: Prijan Lovro — nastanak i karakter -->
-    <div class="soft-hint"><div class="soft-hint-ico">💡</div><div class="soft-hint-body">Prijan Lovro (1873.) je <b>pripovijetka</b> (ne roman!) u 5 dijelova. Prati silazni luk glavnog lika: od ambicije i nade do poraza i odricanja. Tip ispitnog pitanja: zašto Lovro ne uspijeva? (Društvo vs. karakter)</div></div>
+    <div class="soft-hint"><div class="soft-hint-ico">💡</div><div class="soft-hint-body">Prijan Lovro (1873.) je <b>pripovijetka</b> (ne roman!) obrađena u pet nastavnih cjelina. Prati silazni luk glavnog lika: od ambicije i nade do poraza i odricanja. Tip ispitnog pitanja: zašto Lovro ne uspijeva? (Društvo vs. karakter)</div></div>
     <div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">04 · Prijan Lovro — nastanak i karakter djela</div><div class="sec-line"></div></div>
 
     <p>Pripovijetka je nastala <strong>1873.</strong> i objavljena u <em>Vijencu</em>. Poznata kao <strong>„praška novela"</strong> — Šenoa koristi uspomene iz svog studija u Pragu (1859.–1865.). <em>Autobiografski elementi</em>: Šenoin stvarni cimer u Pragu služi kao model za lik Lovre. Šenoa u djelu je <strong>pripovjedač</strong>, ne glavni lik.</p>
@@ -912,11 +914,11 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
           <tr><td><strong>Mjesto objave</strong></td><td>Časopis <em>Vijenac</em> (Zagreb, glavno hrv. glasilo)</td></tr>
           <tr><td><strong>Žanr</strong></td><td><strong>Pripovijetka / novela</strong> (kraća, više dijelova — bliska romanu)</td></tr>
           <tr><td><strong>Tehnika pripovijedanja</strong></td><td><strong>Uokvirena pripovijetka</strong> (priča u priči)</td></tr>
-          <tr><td><strong>Struktura</strong></td><td><strong>5 dijelova</strong> — uvodni okvir + 4 dijela Lovrine priče</td></tr>
+          <tr><td><strong>Kompozicija</strong></td><td><strong>Uokvirena pripovijest.</strong> Skripta radi učenja prati pet cjelina. Okvir se vraća na završetku.</td></tr>
           <tr><td><strong>Nadimak djela</strong></td><td>„Praška novela", „Werther hrvatske književnosti"</td></tr>
           <tr><td><strong>Stilski pravac</strong></td><td><strong>Protorealizam</strong> — miks realizma (tematika, društvena kritika) + romantizma (opisi, emocije)</td></tr>
-          <tr><td><strong>Autobiografska dimenzija</strong></td><td>Lovro je baziran na Šenoinom stvarnom cimeru iz Praga. Šenoa u djelu je pripovjedač.</td></tr>
-          <tr><td><strong>Mjesto radnje</strong></td><td>Selo (okvir) → selo gdje Lovro živi → Zagreb → Prag → povratak</td></tr>
+          <tr><td><strong>Autobiografska dimenzija</strong></td><td>Pripovjedač u prvome licu Lovrin je prijatelj i sustanar u Pragu. Praško studentsko iskustvo daje autobiografsku osnovu, a pripovjedač je književni lik.</td></tr>
+          <tr><td><strong>Mjesto radnje</strong></td><td>Seosko imanje (okvir) → okolica Postojne i Ljubljana → Beč i hrvatsko Primorje → Prag → hrvatska gimnazija i dalmatinski grad S.</td></tr>
           <tr><td><strong>Vrijeme radnje</strong></td><td>Sredina 19. st. — doba Šenoinog studija</td></tr>
         </tbody>
       </table>
@@ -931,19 +933,19 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
       </div>
     </div>
 
-    <!-- SEC 05: 5 dijelova pripovijetke -->
-    <div class="soft-hint"><div class="soft-hint-ico">💡</div><div class="soft-hint-body">5 dijelova Prijana Lovre: <b>Mladost → Ljubav → Karijera → Slom → Poraz</b> (općenito). Svaki dio je korak prema propasti. Na ispitu može doći ulomak iz bilo kojeg dijela — prepoznaj koji je i objašnjeni kontekst.</div></div>
-    <div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">05 · 5 dijelova pripovijetke — kompozicija</div><div class="sec-line"></div></div>
+    <!-- SEC 05: 5 nastavnih cjelina -->
+    <div class="soft-hint"><div class="soft-hint-ico">💡</div><div class="soft-hint-body">Skripta prati pet nastavnih cjelina. Poveži ulomak s okvirom ili određenim razdobljem Lovrina života i objasni što ulomak otkriva.</div></div>
+    <div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">05 · 5 nastavnih cjelina — kompozicija</div><div class="sec-line"></div></div>
 
     <div class="tbl-wrap">
       <table class="tbl">
         <thead><tr><th>Dio</th><th>Radnja</th><th>Funkcija</th></tr></thead>
         <tbody>
           <tr><td><strong>I. Uvodni okvir</strong></td><td>Šenoa dolazi kod prijatelja u berbu na selo. Susjedno društvo. Udovica Hrvatica traži priču. Šenoa počinje pričati o Lovri</td><td>Okvir — uvodi pripovjedača i motiv pripovijedanja</td></tr>
-          <tr><td><strong>II. Lovrino djetinjstvo</strong></td><td>Lovro odrasta u siromašnoj seoskoj obitelji. Roditelji žele da postane svećenik — školuju ga uz velike žrtve</td><td>Ekspozicija glavnog lika + društveni kontekst</td></tr>
-          <tr><td><strong>III. Škola i odustanak od svećenstva</strong></td><td>Lovro uvida da svećenstvo ne odgovara njegovom slobodnom duhu. Odustaje. Postaje učitelj kod grofa. Upoznaje <em>Malvinu</em> (prva ljubav, grofova kći) — ona ga odbija zbog klasnog porijekla</td><td>Prva borba s društvenim preprekama</td></tr>
-          <tr><td><strong>IV. Prag i Minka</strong></td><td>Lovro odlazi u Prag na studij. Tu se Šenoa i Lovro upoznaju kao cimeri. Lovro razmišlja oženiti se bogatom <em>Minkom</em> radi miraza — Šenoa mu otvara oči. Lovro se vraća kući</td><td>Središnji dio — tema novca i ljubavi</td></tr>
-          <tr><td><strong>V. Anđelija i tragedija</strong></td><td>Lovro se zaljubljuje u <em>Anđeliju</em>. Žele se vjenčati. Obitelj ga optužuje da je pohlepnik (hoće novac Minke). Anđelija odustaje. <strong>Lovro si prereže grkljan pred njom.</strong></td><td>Tragični kraj — razaranje idealista</td></tr>
+          <tr><td><strong>II. Lovrino djetinjstvo</strong></td><td>Lovro odrasta u skromnoj seljačkoj obitelji kod Postojne. Roditelji ga šalju kumu zvonaru u Ljubljanu kako bi se školovao za svećenika.</td><td>Ekspozicija glavnog lika + društveni kontekst</td></tr>
+          <tr><td><strong>III. Bogoslovija, Malvina i učiteljstvo</strong></td><td>Malvinu upozna dok je bogoslov. Nakon razgovora s dobronamjernim kanonikom napušta sjemenište i uz njegovu pomoć postaje učitelj grofova sina. Poslije se ne uspijeva upisati u Orijentalnu akademiju u Beču, gdje zatim studira uz očevu pomoć.</td><td>Prva borba s društvenim preprekama</td></tr>
+          <tr><td><strong>IV. Prag i Minka</strong></td><td>Nakon studija u Beču i rada na hrvatskoj primorskoj gimnaziji odlazi u Prag dovršiti studij i položiti učiteljske ispite. S pripovjedačem dijeli stan. Pokušava ženidbom s Minkom riješiti obiteljske dugove.</td><td>Središnji dio — tema novca i ljubavi</td></tr>
+          <tr><td><strong>V. Anđelija i tragedija</strong></td><td>U Dalmaciji se Lovro i Anđelija zaruče. Nakon anonimnog pisma o njegovim dugovima i navodnom braku iz računa stric joj zabrani udaju. Ona ga pokušava razuvjeriti. Kad Lovri donese vijest, on pred njom počini samoubojstvo.</td><td>Tragični kraj — razaranje idealista</td></tr>
         </tbody>
       </table>
     </div>
@@ -951,7 +953,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
     <div class="box-signal">
       <div class="box-signal-lbl">💡 Kompozicijski ključevi</div>
       <div class="box-signal-txt">
-        <strong>1. Uokvirena pripovijetka</strong> — priča u priči. Šenoa je <em>vanjski pripovjedač</em>, priča o Lovri koje je poznavao. Tehnika stvara <em>emocionalnu distancu</em> i autoritet svjedoka. <br>
+        <strong>1. Uokvirena pripovijetka</strong> — priča u priči. pripovjedač o Lovri govori u prvome licu, kao njegov prijatelj. Tehnika stvara <em>emocionalnu distancu</em> i autoritet svjedoka. <br>
         <strong>2. Retrospektivna naracija</strong> — Lovrina priča se iznosi nakon njegove smrti. Čitatelj zna da priča neće dobro završiti — raste napetost. <br>
         <strong>3. Psihosocijalni kontrasti</strong> — <em>želja vs. mogućnost</em> (glavni), grad vs. selo, duhovno vs. svjetovno, bogatstvo vs. siromaštvo. Šenoa gradi sukobe na tim osima.
       </div>
@@ -965,13 +967,13 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
         <thead><tr><th>Lik</th><th>Opis</th><th>Karakterizacija</th></tr></thead>
         <tbody>
           <tr><td><strong>Prijan Lovro</strong></td><td>Glavni lik, seoski mladić</td><td>Inteligentan, idealist, slobodouman; <em>želi biti ravnopravan građanin</em>; voli poeziju (iako sam ne piše); tragični junak; psihološki složen</td></tr>
-          <tr><td><strong>August (Šenoa)</strong></td><td>Pripovjedač, Lovrin prijatelj i cimer u Pragu</td><td>Razborit, svjetovan, kritičan; služi kao <em>Lovrin glas razuma</em>; svjedok njegove propasti</td></tr>
-          <tr><td><strong>Malvina</strong></td><td>Grofova kći (prva Lovrina ljubav)</td><td>Plemenitaška djevojka; <em>odbija Lovru zbog klasnog porijekla</em>; simbol nepremostivih društvenih granica</td></tr>
-          <tr><td><strong>Minka</strong></td><td>Bogata djevojka u Pragu (potencijalni brak iz računa)</td><td>Stara usidjelica; Lovro ju razmatra radi miraza; Šenoa ga odgovara (otac ima šest djece)</td></tr>
-          <tr><td><strong>Anđelija</strong></td><td>Posljednja Lovrina ljubav</td><td>Voli Lovru; <em>odustaje od braka</em> kad joj kažu da je Lovro u ljubavnom skandalu s Minkom; nevine žrtva spletki</td></tr>
+          <tr><td><strong>Pripovjedač u prvome licu</strong></td><td>Lovrin prijatelj i sustanar u Pragu</td><td>Poznaje Lovru iz zajedničkih dana. O završnim događajima izvješćuje prema riječima pravnika iz Postojne.</td></tr>
+          <tr><td><strong>Malvina</strong></td><td>Vlastelinova kći i prva Lovrina ljubav</td><td>Lovro joj se povjerava dok je bogoslov. Malvina ističe da zbog njegove crne haljine o toj ljubavi nije smjela ni misliti. Klasnu razliku poslije naglašava Lovro.</td></tr>
+          <tr><td><strong>Minka</strong></td><td>Kći činovnika u Pragu</td><td>Lovro se nada mirazu koji bi pomogao njemu i ocu. Minkini roditelji žure s vjenčanjem. Kad otac ponudi samo privremenu godišnju potporu i budući dio ostavštine, Lovro raskida.</td></tr>
+          <tr><td><strong>Anđelija</strong></td><td>Dalmatinska sirota pod skrbništvom strica</td><td>Voli Lovru i pokušava ishoditi dopuštenje za brak. Stric ga uskrati nakon anonimnog pisma. Lovro si oduzme život pred njom.</td></tr>
           <tr><td><strong>Lovrin otac</strong></td><td>Siromašan seljak</td><td>Tvrd, radišan; ulaže u sinovo školovanje velike žrtve; simbol seljačke ambicije za djecu</td></tr>
-          <tr><td><strong>Kanonik</strong></td><td>Crkveni autoritet koji školuje Lovru</td><td>Nastoji zadržati Lovru u svećenstvu; predstavlja institucionalne pritiske</td></tr>
-          <tr><td><strong>Udovica Hrvatica</strong></td><td>Slušateljica Šenoine priče (u okviru)</td><td>Lijepa, mlada, crnokosa, udovica; <em>potiče Šenou na pripovijedanje</em>; refleksivna strana okvirne priče</td></tr>
+          <tr><td><strong>Kanonik</strong></td><td>Dobronamjerni crkveni dostojanstvenik</td><td>Sasluša Lovru tijekom bolesti, podupire njegov izlazak iz sjemeništa i pomogne mu postati učiteljem grofova sina.</td></tr>
+          <tr><td><strong>Udovica Hrvatica</strong></td><td>Slušateljica Šenoine priče (u okviru)</td><td>Lijepa, mlada, crnooka udovica; <em>potiče Šenou na pripovijedanje</em>; refleksivna strana okvirne priče</td></tr>
           <tr><td><strong>Grof i obitelj</strong></td><td>Lovrini poslodavci (kod kojih je učitelj)</td><td>Primaju ga s toplinom i jednakosti; <em>ali sam Lovro se ne uklapa</em> zbog unutarnjeg stigme</td></tr>
         </tbody>
       </table>
@@ -984,12 +986,12 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
       <div class="sc">
         <span class="sc-ico hchip go">TEMA 1</span>
         <div class="sc-name">Propast intelektualca sa sela</div>
-        <div class="sc-desc">Težnja čovjeka da se iz <em>primitivne seoske sredine</em> uzdigne do ravnopravnog građanina. Lovrov put: siromah → svećenik (odustaje) → učitelj → student u Pragu → tragični kraj. Tema univerzalna: klasno propinjanje.</div>
+        <div class="sc-desc">Lovru obrazovanje otvara više putova, od škole u Ljubljani do učiteljskih ispita u Pragu. Dugovi i pogodovanje drugom kandidatu za Orijentalnu akademiju ograničavaju njegove mogućnosti.</div>
       </div>
       <div class="sc">
         <span class="sc-ico hchip br">TEMA 2</span>
         <div class="sc-name">Sukob s malograđanskim društvom</div>
-        <div class="sc-desc">Društvo (plemstvo, crkva, građanstvo) <em>guši individualni talent</em>. Malvina ga odbija zbog klase; društvo ga optužuje za pohlepu. Šenoa kritizira <strong>institucije koje guše pojedinca</strong>.</div>
+        <div class="sc-desc">Različite sredine Lovri istodobno otvaraju i zatvaraju prilike. Kanonik mu pomaže, a prednost drugoga kandidata u Beču pokazuje ulogu društvenih veza. Lovro nakon susreta s Malvinom sam naglašava stalešku razliku.</div>
       </div>
       <div class="sc">
         <span class="sc-ico hchip te">TEMA 3</span>
@@ -1030,7 +1032,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
         <div class="fq-text">Inteligentan seoski mladić koji se bori i gubi u ratu s malograđanskim društvom.</div>
         <div class="fq-meta">— Sinteza interpretacije Prijana Lovre · <strong>Ključna teza</strong> za esej / ulomak</div>
       </div>
-      <button type="button" class="fq-copy" onclick="fqCopy(this,'Inteligentan seoski mladić koji se bori i gubi u ratu s malograđanskim društvom. — Sinteza interpretacije Prijana Lovre')">⎘</button>
+      <button type="button" class="fq-copy" aria-label="Kopiraj zapis" onclick="fqCopy(this,'Inteligentan seoski mladić koji se bori i gubi u ratu s malograđanskim društvom. — Sinteza interpretacije Prijana Lovre')">⎘</button>
     </div>
 
     <!-- SEC 09: Realizam vs. protorealizam -->
@@ -1053,7 +1055,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
       <div class="sc">
         <span class="sc-ico hchip te">REALIZAM 3</span>
         <div class="sc-name">Autobiografska osnova</div>
-        <div class="sc-desc">Lovro je bazen na stvarnom Šenoinom cimeru u Pragu. <em>„Sve što je Lovro doživio Šenoa je vjerodostojno prepričao."</em></div>
+        <div class="sc-desc">Praški studentski život jedna je od autobiografskih sastavnica pripovijetke. Pripovjedač sudjeluje u studentskim epizodama, a završetak poznaje iz tuđeg iskaza.</div>
       </div>
       <div class="sc">
         <span class="sc-ico hchip pa">ROMANTIZAM 1</span>
@@ -1131,7 +1133,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
           <tr><td><strong>Duhovno ↔ Svjetovno</strong></td><td>Svećenstvo, crkva</td><td>Obrazovanje, književnost, ljubav</td><td>Institucionalni pritisak</td></tr>
           <tr><td><strong>Bogatstvo ↔ Siromaštvo</strong></td><td>Plemstvo, Minka</td><td>Lovrina obitelj, sam Lovro</td><td>Klasna nejednakost</td></tr>
           <tr><td><strong>Ideal ↔ Stvarnost</strong></td><td>Ljubav, sloboda, jednakost</td><td>Brak iz računa, staleška pravila</td><td>Moralna disonanca</td></tr>
-          <tr><td><strong>Malvina ↔ Anđelija</strong></td><td>Prva ljubav — odbija</td><td>Posljednja — odustaje</td><td>Dvije tragedije u životu Lovre</td></tr>
+          <tr><td><strong>Malvina ↔ Anđelija</strong></td><td>Prva ljubav iz doba bogoslovije</td><td>Zaručnica kojoj stric zabrani brak</td><td>Različite prepreke uzajamnom odnosu</td></tr>
         </tbody>
       </table>
     </div>
@@ -1147,8 +1149,8 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
           <tr><td>Kada je nastala pripovijetka?</td><td>Objavljena <strong>1873.</strong> u časopisu <em>Vijenac</em></td></tr>
           <tr><td>Koji je žanr djela?</td><td>Pripovijetka (novela) · uokvirena · protorealistička</td></tr>
           <tr><td>Koji stilski pravac?</td><td><strong>Protorealizam</strong> — miks realizma i romantizma</td></tr>
-          <tr><td>Koliko dijelova?</td><td><strong>5 dijelova</strong> — uvodni okvir + 4 dijela Lovrine priče</td></tr>
-          <tr><td>Tko je pripovjedač?</td><td><strong>August Šenoa sam</strong> — u okvirnoj priči, kao Lovrin prijatelj</td></tr>
+          <tr><td>Kako skripta dijeli radnju?</td><td>Pet nastavnih cjelina. Okvir uvodi Lovrinu priču i zatvara je.</td></tr>
+          <tr><td>Tko pripovijeda?</td><td>Lovrin prijatelj i sustanar pripovijeda u prvome licu. Završne događaje saznaje od pravnika iz Postojne.</td></tr>
           <tr><td>Zašto se zove „praška novela"?</td><td>Šenoa koristi uspomene iz svog studija u Pragu (1859.–1865.)</td></tr>
           <tr><td>Tko je glavni lik?</td><td>Lovro — seoski intelektualac, Šenoin cimer u Pragu</td></tr>
           <tr><td>Kako Lovro umire?</td><td>Samoubojstvom — britvom si prereže grkljan pred Anđelijom</td></tr>
@@ -1178,8 +1180,8 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
       <div class="box-key-lbl">⚡ Recap — sve ključno u 5 rečenica</div>
       <div class="box-key-txt">
         <strong>1.</strong> <strong>August Šenoa</strong> (1838.–1881.) je otac hrvatskog realizma i dominantna figura <em>Šenoinog doba</em> (1865.–1881.). <br>
-        <strong>2.</strong> <strong>Prijan Lovro</strong> (1873., Vijenac) je uokvirena pripovijetka u 5 dijelova — „praška novela" s autobiografskom osnovom. <br>
-        <strong>3.</strong> <strong>Radnja:</strong> Seoski mladić Lovro se bori protiv klasnih prepreka (crkva, plemstvo, siromaštvo); odustaje od svećenstva, odlazi u Prag, razmatra brak iz računa s Minkom; konačno se zaljubljuje u Anđeliju koja ga odbija — Lovro si oduzima život. <br>
+        <strong>2.</strong> <strong>Prijan Lovro</strong> (1873., Vijenac) je uokvirena pripovijetka — „praška novela" s autobiografskom osnovom. <br>
+        <strong>3.</strong> <strong>Radnja.</strong> Lovro iz okolice Postojne školuje se u Ljubljani, napušta sjemenište, radi kao učitelj i polaže ispite u Pragu. Brak s Minkom propada, a Anđelijin stric u Dalmaciji zabrani njihov brak nakon anonimnog pisma. <br>
         <strong>4.</strong> <strong>Ideja:</strong> <em>tragedija idealista u malograđanskom društvu</em> — društvo guši talentirane pojedince. <br>
         <strong>5.</strong> <strong>Stil:</strong> <em>protorealizam</em> — realistička tematika i psihologija, romantičarski opisi i patetični kraj. Djelo je zvano „<em>Werther hrvatske književnosti</em>".
       </div>
@@ -1189,7 +1191,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
       <div class="box-signal-lbl">✍ Tri gotove teze za rad o Prijanu Lovri</div>
       <div class="box-signal-txt">
         <em>1. „Prijan Lovro je protorealistička pripovijetka — realistička tema (klasna nejednakost, društveni pritisak) obojena je romantičarskim stilskim sredstvima (patetični kraj, idealizirani junak), što ga čini tipičnim djelom Šenoinog doba na granici dva književna smjera."</em><br><br>
-        <em>2. „Lovrova tragedija nije osobna slabost, nego posljedica sustavnih društvenih ograničenja — crkva mu ne dopušta sloboduman duh, plemstvo odbija seoskog učitelja, a ljubavne veze propadaju zbog klasnih i materijalnih prepreka; Šenoa time pruža oštru kritiku malograđanskog hrv. društva."</em><br><br>
+        <em>2. Društvene veze i novac sužavaju Lovrine mogućnosti. To pokazuju izbor drugog kandidata u Beču, pregovori o mirazu u Pragu i anonimno pismo koje prekida pripremu posljednjeg vjenčanja.</em>
         <em>3. „Tehnika uokvirene pripovijetke i retrospektivne naracije služi stvaranju <em>emocionalne distance</em> i <em>moralnog autoriteta</em> pripovjedača Šenoe — čitatelj unaprijed zna da Lovro neće preživjeti, što pojačava tragičnu napetost i pretvara priču u svjedočanstvo o jednoj izgubljenoj generaciji intelektualaca."</em>
       </div>
     </div>
@@ -1320,7 +1322,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
 
     <div class="nav-row">
       <span class="nb-btn off">← Početak</span>
-      <span class="nb-btn primary" onclick="sw(1)">📖 5 dijelova pripovijetke →</span>
+      <span class="nb-btn primary" onclick="sw(1)">📖 5 nastavnih cjelina →</span>
     </div>
 
   
@@ -1328,12 +1330,12 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
       <div class="cheat-hdr">
         <div class="cheat-hdr-l">
           <div class="cheat-eye">SLJEDEĆE</div>
-          <div class="cheat-ttl">Tab 1 · Šenoa — Prijan Lovro (5 dijelova)</div>
+          <div class="cheat-ttl">Tab 1 · Šenoa — Prijan Lovro (5 nastavnih cjelina)</div>
         </div>
       </div>
       <div class="cheat-grid">
         <div class="cheat-col cheat-col-wide" style="font-family:var(--serif,Fraunces,serif);font-size:13.5px;color:var(--t2,#c5b8aa);line-height:1.65">
-          <p style="margin:0">Sad imaš pregled hrvatskog realizma — <b>Tab 1</b> donosi <em>Prijana Lovru</em>. 5 dijelova, društvena podloga i analiza likova.</p>
+          <p style="margin:0">Sad imaš pregled hrvatskog realizma — <b>Tab 1</b> donosi <em>Prijana Lovru</em>. 5 nastavnih cjelina, društvena podloga i analiza likova.</p>
         </div>
       </div>
     </div>
@@ -1342,14 +1344,14 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
 
   <div class="layer" id="l1" role="tabpanel" tabindex="0">
     <div class="tags">
-      <span class="pill p-br">5 dijelova</span>
+      <span class="pill p-br">5 nastavnih cjelina</span>
       <span class="pill p-go">Uokvirena pripovijetka</span>
       <span class="pill p-te">Likovi</span>
       <span class="pill p-pa">Protorealizam</span>
       <span class="pill p-r">Šenoino doba</span>
     </div>
 
-    <p style="margin-bottom:20px">Šenoina pripovijetka koristi tehniku <strong>uokvirene priče</strong> — Šenoa je pripovjedač koji udovici Hrvatici priča sudbinu svog cimera iz Praga. Struktura ima <strong>5 dijelova</strong>: <em>uvodni okvir</em> (berba) + <em>4 kronološka dijela Lovrine priče</em> (djetinjstvo → škola → Prag → tragedija). Klikni na dio za detalje.</p>
+    <p style="margin-bottom:20px">Šenoina pripovijetka koristi tehniku <strong>uokvirene priče</strong> — Lovrin prijatelj pripovijeda udovici sudbinu svog cimera iz Praga. Ova je lekcija podijeljena na <strong>5 nastavnih cjelina</strong>: <em>uvodni okvir</em> (berba) + <em>4 kronološka dijela Lovrine priče</em> (djetinjstvo → škola → Prag → tragedija). Klikni na dio za detalje.</p>
 
     <!-- TIP BAR -->
     <div class="box-int" style="margin-bottom:18px">
@@ -1357,7 +1359,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
       <div class="box-int-txt">Lovrina priča je <strong>gradualna propast idealista</strong>: započinje sa svijetlom budućnošću (talent, ambicija), završava tragedijom (samoubojstvo). Svaki dio donosi <em>novu prepreku</em> koju sustav postavlja — svećenstvo, plemstvo, novac, ljubav. Šenoa prikazuje <strong>kumulativni efekt</strong> društvenih ograničenja na talentiranog pojedinca.</div>
     </div>
 
-    <!-- SCENE-LIST — 5 dijelova -->
+    <!-- SCENE-LIST — 5 nastavnih cjelina -->
     <div class="scene-list">
       <!-- I. Uvodni okvir -->
       <div class="scene-card" onclick="togScene(this)">
@@ -1379,7 +1381,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
               <tr style="background:var(--dim-br)"><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700">Šenoa počinje</td><td style="padding:6px 10px;border:1px solid var(--bd)">Odlučuje pričati o Lovri — njegovom cimeru u Pragu. <strong>Tu se aktivira glavna pripovijest.</strong></td></tr>
             </table>
             
-            <b>Ključni likovi u okviru:</b> August Šenoa (pripovjedač), udovica Hrvatica (slušateljica), župnik, sudac, sudinja, vlastelin-prijatelj.<br><br>
+            <b>Ključni likovi u okviru:</b> pripovjedač u prvome licu, udovica Hrvatica (slušateljica), župnik, sudac, sudinja, vlastelin-prijatelj.<br><br>
             
             <b>Ključni motivi okvira:</b><br>
             • <em>Berba kao društveni prostor</em> — neformalno okupljanje gdje se priča<br>
@@ -1399,7 +1401,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
             
             <b>Dramska funkcija:</b> <em>Ekspozicija okvira</em> — uvodi pripovjedača (Šenoa), slušateljicu (udovica), povod pričanja i atmosferu. Klasičan otvor uokvirene pripovijetke.<br><br>
             
-            <b>🎯 Esejski signal:</b> Uvodni okvir nije sporedan — on je <strong>umjetnička izjava</strong>. Šenoa ulaže 5 stranica u atmosferu i društvo prije nego počne „pravu" priču. Zašto? Jer <em>okvir pruža autoritet i distancu</em>. Šenoa nije sveznajući pripovjedač — on je svjedok, prijatelj koji svjedoči o tragediji. To je <strong>realistička moralna pozicija</strong>: priča o Lovri je stvarnost, ne fikcija. Uočite i <em>udovicu Hrvaticu</em> — ona je nositeljica kritike („kritizira hrv. književnost"), a Šenoa njezinim pitanjem propituje što hrv. književnost treba biti: <strong>vjerodostojna, realistička, o životu kakav jest.</strong>
+            <b>🎯 Esejski signal:</b> Pitanje kakav bi lik mogao biti junak hrvatskoga romana pokreće priču. Povratak udovici na kraju daje odgovor na isto pitanje.
           </div>
         </div>
       </div>
@@ -1413,24 +1415,24 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
         </div>
         <div class="scene-body">
           <div class="scene-why">
-            <b>Radnja:</b> Lovro se rađa u <strong>siromašnoj seljačkoj obitelji</strong>. Roditelji (otac i majka) su težaci; tu je sestra i svak. <em>Siromaštvo je materijalna stvarnost</em>. Ali Lovro je od djetinjstva bistar, inteligentan, pokazuje <em>ljubav prema knjizi i učenju</em>. Roditelji, unatoč oskudici, <strong>odlučuju ga školovati za svećenika</strong> — to je jedini put „gore" za seoskog dječaka. <em>Svećeništvo = izlaz iz siromaštva + društveni status.</em> Kanonik preuzima skrb nad Lovrom, školuje ga. Obitelj ulaže posljednje u tu ambiciju.<br><br>
+            <b>Radnja:</b> Lovro odrasta u skromnoj seljačkoj obitelji kod Postojne. Roditelji primjećuju njegovu bistrinu i odlučuju ga školovati za svećenika. Smještaju ga u Ljubljanu kod kuma zvonara. U školi se ističe unatoč predrasudama prema seoskoj djeci.
             
             <b>🎯 Ključni trenuci Djetinjstva:</b><br>
             <table style="width:100%;border-collapse:collapse;margin:8px 0;font-size:13px">
               <tr style="background:var(--dim-br)"><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700;width:130px">Obiteljski kontekst</td><td style="padding:6px 10px;border:1px solid var(--bd)"><strong>Siromaštvo</strong>, težački život, borba za opstanak. Majka, otac, sestra, svak.</td></tr>
               <tr><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700">Lovrin talent</td><td style="padding:6px 10px;border:1px solid var(--bd)">Inteligencija, bistrina, <em>ljubav prema knjigama</em>. Dijete različito od okoline.</td></tr>
               <tr style="background:var(--dim-br)"><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700">Odluka roditelja</td><td style="padding:6px 10px;border:1px solid var(--bd)"><strong>Svećenik</strong> — jedini put izlaska iz siromaštva za seoskog dječaka 19. st.</td></tr>
-              <tr><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700">Kanonik preuzima</td><td style="padding:6px 10px;border:1px solid var(--bd)">Crkvena institucija postaje Lovrin mentor i pokrovitelj. <em>Institucionalni put.</em></td></tr>
+              <tr><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700">Kum zvonar</td><td style="padding:6px 10px;border:1px solid var(--bd)">Kum prima Lovru u Ljubljani. Lovro polazi školu, a uvečer katkad zvoni umjesto kuma.</td></tr>
               <tr style="background:var(--dim-br)"><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700">Školovanje počinje</td><td style="padding:6px 10px;border:1px solid var(--bd)">Lovro odlazi iz sela u školu. Prva seoba — <em>prva promjena identiteta</em>.</td></tr>
             </table>
             
-            <b>Ključni likovi:</b> Lovro (mladi), otac, majka, sestra, svak, <strong>kanonik</strong>.<br><br>
+            <b>Ključni likovi:</b> Lovro, roditelji i kum zvonar. Sestra Kata i njezin muž pojavljuju se u obiteljskim prizorima.<br><br>
             
             <b>Ključni motivi:</b><br>
             • <em>Siromaštvo kao polazna točka</em> — Lovro nema ništa osim talenta<br>
             • <em>Roditeljska žrtva</em> — ulaganje u školovanje znači odricanje<br>
             • <em>Svećenstvo kao društvena mobilnost</em> — povijesno realna strategija seljaka<br>
-            • <em>Institucionalna skrbništvo</em> — kanonik kao pokrovitelj-disciplinar<br>
+            • <em>Obiteljska i kumovska pomoć</em> — roditelji se za smještaj i školovanje obraćaju kumu zvonaru.<br>
             • <em>Prva seoba iz sela</em> — djelomičan gubitak identiteta<br><br>
             
             <b>Stil i tehnika:</b><br>
@@ -1440,7 +1442,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
             • Socio-ekonomska preciznost — sve je dokumentirano, ne idealizirano<br><br>
             
             <b>📜 Tematska formulacija:</b><br>
-            <em>„Na sreću ne stajaše dvor moga pobratima na osami..."</em> (iz okvira, ali aluzija na socijalnu realnost). Lovro je iz <em>sela u osami</em>, bez infrastrukture za uspjeh.<br><br>
+            <em>„Lovro rodio se od seljaka, malo imućnih, kod Postojne.”</em> Mjesto i podrijetlo uvode njegovu životnu priču (izdanje Hrvatska književnost na CD-u, PDF str. 5).<br><br>
             
             <b>Dramska funkcija:</b> <em>Ekspozicija glavnog lika</em> — uvodi Lovru kao tragičnog idealista i postavlja polazne društvene prepreke. Siromaštvo je prva prepreka; svećenstvo je prvi (neuspješan) pokušaj rješenja.<br><br>
             
@@ -1458,27 +1460,27 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
         </div>
         <div class="scene-body">
           <div class="scene-why">
-            <b>Radnja:</b> Lovro dolazi u školu i počinje studij za svećenstvo. Ali — <strong>uviđa da mu svećenstvo ne odgovara</strong>. Njegov <em>slobodouman duh</em> ne može podnijeti disciplinske stege crkve. Voli poeziju (iako ne piše), mašta o širokom svijetu, razmišlja slobodno o vjeri i društvu. <strong>Odustaje od svećenstva.</strong> Kanonik je razočaran. Obitelj je u šoku — ulozi su bili veliki. Lovro nalazi novo zanimanje: postaje <strong>učitelj kod grofa</strong> (podučava grofova sina). Grofova obitelj ga prima <em>s toplinom i jednakosti</em> — ali Lovro se <em>sam ne uklapa</em>, osjeća stigmu seoskog porijekla. Ovdje se zaljubljuje u <strong>Malvinu</strong> — grofovu kćer. <em>Ona ga odbija jer je seljak.</em> Prvi veliki udarac.<br><br>
+            <b>Radnja:</b> Dok je bogoslov u Ljubljani, Lovro tijekom praznika upozna Malvinu, vlastelinovu kćer. Ona mu kaže da joj njegova crna haljina nije dopustila razmišljati o ljubavi. Lovro se razboli. Dobronamjerni kanonik sasluša ga i obećava ishoditi otpust. Nakon povratka kući i prijepora s ocem, kanonik mu pomogne postati privatnim učiteljem grofova sina.<br><br>
             
             <b>🎯 Ključni trenuci u Školi:</b><br>
             <table style="width:100%;border-collapse:collapse;margin:8px 0;font-size:13px">
               <tr style="background:var(--dim-br)"><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700;width:130px">Škola</td><td style="padding:6px 10px;border:1px solid var(--bd)">Lovro u bogosloviji. <strong>Sukob s disciplinom</strong> — njegov duh ne pristaje na stege.</td></tr>
-              <tr><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700">Odustanak</td><td style="padding:6px 10px;border:1px solid var(--bd)"><strong>Prekretnica.</strong> Lovro napušta svećenstvo. Kanonik je razočaran. Obitelj iznevjerena.</td></tr>
+              <tr><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700">Odustanak</td><td style="padding:6px 10px;border:1px solid var(--bd)">Nakon razgovora s bolesnim Lovrom kanonik podupire njegov izlazak iz sjemeništa i nudi mu pomoć.</td></tr>
               <tr style="background:var(--dim-br)"><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700">Učitelj kod grofa</td><td style="padding:6px 10px;border:1px solid var(--bd)">Nalazi posao: podučava grofova sina. Dobar odnos s grofovom obitelji.</td></tr>
-              <tr><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700">Unutarnji osjećaj stigme</td><td style="padding:6px 10px;border:1px solid var(--bd)">Iako ga primaju dobro, Lovro se <em>sam osjeća obilježen</em>. <strong>Internalizirana klasna razlika.</strong></td></tr>
-              <tr style="background:var(--dim-br)"><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700">Zaljubljivanje u Malvinu</td><td style="padding:6px 10px;border:1px solid var(--bd)">Grofova kćer. Prva ljubav. <em>Romantičarski idealizirana.</em></td></tr>
-              <tr><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700">Odbijanje</td><td style="padding:6px 10px;border:1px solid var(--bd)"><strong>Malvina ga odbija — jer je seljak.</strong> Prvi veliki udarac. Klasa nadjačava osjećaj.</td></tr>
+              <tr><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700">Unutarnji osjećaj stigme</td><td style="padding:6px 10px;border:1px solid var(--bd)">Grof želi slobodoumnoga učitelja za sina. U okolini se ipak šapće o Lovrinu izlasku iz sjemeništa.</td></tr>
+              <tr style="background:var(--dim-br)"><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700">Zaljubljivanje u Malvinu</td><td style="padding:6px 10px;border:1px solid var(--bd)">Lovro upozna vlastelinovu kćer prije rada kod grofa, dok je još bogoslov.</td></tr>
+              <tr><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700">Odbijanje</td><td style="padding:6px 10px;border:1px solid var(--bd)">Malvina spominje crnu haljinu. Lovro poslije njihov odnos tumači i kroz stalešku razliku.</td></tr>
             </table>
             
-            <b>Ključni likovi:</b> Lovro (adolescent/mladić), <strong>kanonik</strong> (razočaran), <strong>grof i obitelj</strong> (prihvaćajući), <strong>Malvina</strong> (odbija), grofov sin (Lovrin učenik).<br><br>
+            <b>Ključni likovi:</b> Lovro, <strong>Malvina</strong>, kanonik koji mu pomaže te grof, vladin predsjednik, i njegov sin.<br><br>
             
             <b>Ključni motivi:</b><br>
             • <em>Slobodoumnost protiv discipline</em> — duh vs. institucija<br>
             • <em>Napuštanje unaprijed određenog puta</em> — prva pobuna<br>
             • <em>Učiteljstvo kao privremeno rješenje</em> — nije jasan put<br>
-            • <em>Interna stigma</em> — internalizirano klasno osjećaj<br>
+            • <em>Lovrina dvojba između poziva i slobode</em> — razgovor s kanonikom otkriva što smatra iskrenom odlukom.<br><br>
             • <em>Neuzvraćena ljubav kao klasni sudar</em> — Malvina kao granica<br>
-            • <em>„Jednakost i sloboda bili su njegovi ideali"</em> — Lovrovi moralni aksiomi<br><br>
+            • <em>Odgovornost prema obitelji i vjeri</em> — Lovro kanoniku objašnjava zašto ne može potpuno prihvatiti svećenički poziv.<br><br>
             
             <b>Stil i tehnika:</b><br>
             • <strong>Psihološki realizam</strong> — ulaženje u Lovrove dvojbe, strahove<br>
@@ -1487,11 +1489,11 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
             • Analitička karakterizacija kanonika i grofa — <em>likovi kao društvene tipove</em><br><br>
             
             <b>📜 Tematska formulacija:</b><br>
-            <em>„Bio je veliki intelektualac i idealist, jednakost i sloboda bili su njegovi ideali u koje je vjerovao."</em> Lovro nije samo pametan — on je <strong>ideološki idealist</strong>. Zato ne može pristati na kompromise.<br><br>
+            <em>„Bolje da budeš valjan svjetovnjak negoli nevrijedan svećenik.”</em> Kanonik priznaje ozbiljnost Lovrine dvojbe (izdanje Hrvatska književnost na CD-u, PDF str. 9).<br><br>
             
             <b>Dramska funkcija:</b> <em>Prva velika kriza</em> — odustanak od sigurnog puta + odbijanje ljubavi. Ovdje se Lovro prvi put sukobljava s činjenicom da svijet <em>ne priznaje njegovu vrijednost</em>.<br><br>
             
-            <b>🎯 Esejski signal:</b> Malvinovo odbijanje nije ljubavna drama — to je <strong>simbol nepremostivih klasnih granica</strong>. Malvina ne odbija Lovra zato što je loš čovjek, nego zato što je <em>seljak</em>. Šenoa time oštro kritizira plemstvo kao sustav — <em>čak i kad je ljubazno, ono ne propušta</em>. Ovo je <strong>realistička kritika klasnog društva</strong>, ali izražena kroz romantičarski motiv „neuzvraćene ljubavi". Tipični <em>protorealizam</em>.
+            <b>🎯 Esejski signal:</b> Malvina govori o Lovrinoj crnoj haljini. Nakon izlaska iz sjemeništa Lovro je ugleda u kolima s drugim muškarcem i sam ističe razliku između vlastelinove kćeri i seljačkoga sina. U eseju razlikuj ta dva iskaza.
           </div>
         </div>
       </div>
@@ -1505,20 +1507,20 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
         </div>
         <div class="scene-body">
           <div class="scene-why">
-            <b>Radnja:</b> Nakon učiteljstva, Lovro <strong>odlazi u Prag na studij</strong>. Tu se smjestio i <strong>August Šenoa</strong> (pripovjedač) — postali su <em>cimeri</em>. Sprijateljili su se. Prag je intelektualna oaza — knjige, debate, studenti. Ali Lovrova ambicija i dalje ga muči. <em>Roditelji su u dugovima</em> zbog njegovog školovanja. Lovro razmišlja: <strong>oženiti bogatu djevojku radi miraza</strong>. Upoznaje <strong>Minku</strong> u Pragu — bogatu, ali <em>staru usidjelicu</em>. Razmišlja je li to rješenje. <strong>Šenoa mu otvara oči</strong> — Minka nije toliko bogata, otac ima <em>šestero djece</em> preko kojih dijeli imetak. Lovro odustaje. Jedan <em>debeli gospodin</em> u kavani savjetuje Lovri da traži bogatu djevojku u Splitu (živi sa stricem). Lovro se priprema povratiti u Hrvatsku.<br><br>
+            <b>Radnja:</b> Lovro sjajno položi prijamni za Orijentalnu akademiju u Beču, no jedino mjesto dobije drugi kandidat uz moćniju preporuku. Uz očevu pomoć ipak studira u Beču. Zatim radi na primorskoj hrvatskoj gimnaziji, a u Prag odlazi dovršiti studij i položiti učiteljske ispite. Ondje s pripovjedačem dijeli stan. Ženidbom s Minkom nada se riješiti dugove.<br><br>
             
             <b>🎯 Ključni trenuci u Pragu:</b><br>
             <table style="width:100%;border-collapse:collapse;margin:8px 0;font-size:13px">
-              <tr style="background:var(--dim-br)"><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700;width:130px">Dolazak u Prag</td><td style="padding:6px 10px;border:1px solid var(--bd)">Lovro se upisuje na sveučilište. <em>Strani grad, nove mogućnosti.</em></td></tr>
+              <tr style="background:var(--dim-br)"><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700;width:130px">Dolazak u Prag</td><td style="padding:6px 10px;border:1px solid var(--bd)">U Prag odlazi kao filolog nakon rada u primorskoj hrvatskoj gimnaziji. Želi dovršiti studij i steći učiteljsku kvalifikaciju.</td></tr>
               <tr><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700">Cimerovanje sa Šenoom</td><td style="padding:6px 10px;border:1px solid var(--bd)"><strong>Ključno prijateljstvo.</strong> Šenoa postaje Lovrin svjedok i savjetnik. Autobiografska osnova.</td></tr>
               <tr style="background:var(--dim-br)"><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700">Financijski pritisak</td><td style="padding:6px 10px;border:1px solid var(--bd)"><em>Roditelji u dugovima.</em> Lovro mora naći rješenje.</td></tr>
               <tr><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700">Ideja o Minki</td><td style="padding:6px 10px;border:1px solid var(--bd)"><strong>Moralna kriza.</strong> Razmatra brak iz računa — moralno iznevjerenje.</td></tr>
-              <tr style="background:var(--dim-br)"><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700">Šenoa otvara oči</td><td style="padding:6px 10px;border:1px solid var(--bd)">Saznaje da Minka nije bogata kako se činilo. Lovro odustaje — <em>spašen je za sada.</em></td></tr>
-              <tr><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700">Debeli gospodin</td><td style="padding:6px 10px;border:1px solid var(--bd)">Savjet: traži djevojku u Splitu. <em>Ironijski element</em> — svođenje braka na posao.</td></tr>
+              <tr style="background:var(--dim-br)"><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700">Šenoa otvara oči</td><td style="padding:6px 10px;border:1px solid var(--bd)">Pripovjedač upozori na nejasan miraz. Lovro raskida kad Minkin otac razjasni da će šestero djece dijeliti ostavštinu tek nakon njegove smrti.</td></tr>
+              <tr><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700">Profesor Antun L.</td><td style="padding:6px 10px;border:1px solid var(--bd)">Šjor Antun L., svećenik i profesor, u Pragu spomene imućnu djevojku iz mjesta S. u Dalmaciji.</td></tr>
               <tr style="background:var(--dim-br)"><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700">Povratak</td><td style="padding:6px 10px;border:1px solid var(--bd)">Lovro završava studij, priprema se vratiti u Hrvatsku.</td></tr>
             </table>
             
-            <b>Ključni likovi:</b> Lovro, <strong>Šenoa</strong> (cimer, savjetnik), <strong>Minka</strong> (bogata usidjelica), debeli gospodin (ironijska figura).<br><br>
+            <b>Ključni likovi:</b> Lovro, pripovjedač, Minka i njezini roditelji te svećenik i profesor Antun L.<br><br>
             
             <b>Ključni motivi:</b><br>
             • <em>Prag kao intelektualni centar</em> — knjige, studenti, debate<br>
@@ -1526,7 +1528,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
             • <em>Roditeljski dugovi</em> — materijalni pritisak zbog ambicije<br>
             • <em>Ljubav vs. novac</em> — središnja moralna dilema djela<br>
             • <em>Minka kao iskušenje</em> — nije zla, ali predstavlja kompromis<br>
-            • <em>Debeli gospodin</em> — satirična figura društvene cinične praktičnosti<br><br>
+            • <em>Profesor Antun L.</em> — satirična figura društvene cinične praktičnosti<br><br>
             
             <b>Stil i tehnika:</b><br>
             • <strong>Dijalog Lovra i Šenoe</strong> — intimni, raspravni, prijateljski<br>
@@ -1535,7 +1537,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
             • Blaga ironija u opisu debelog gospodina — <em>socijalna satira</em><br><br>
             
             <b>📜 Tematska formulacija:</b><br>
-            <em>„Lovro je u Pragu upoznao djevojku po imenu Minka, kroz razgovor je doznao da je ona bogata a to je upravo njemu trebalo, bogata djevojka koja će izbaviti njegove roditelje iz dugova."</em> Moralna kriza u jednoj rečenici.<br><br>
+            <em>„U njegovim rukama. Minkin otac ima više djece, ima šestero djece”</em> Pripovjedač upozorava da novac koji je Lovro vidio nije isto što i obećani miraz (PDF str. 27).<br><br>
             
             <b>Dramska funkcija:</b> <em>Središnji dio</em> — Lovro se nalazi na moralnoj raskrsnici. Tema novca vs. ljubavi. Šenoa ga spašava ovaj put — ali <strong>pripovijest najavljuje</strong> da će se sljedeći put ta dilema ponoviti, i tada neće biti spasa.<br><br>
             
@@ -1553,21 +1555,21 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
         </div>
         <div class="scene-body">
           <div class="scene-why">
-            <b>Radnja:</b> Lovro se vraća u Hrvatsku. Položi sve ispite, čeka mjesto u nekoj gimnaziji. Dobiva <em>priliku</em>. Upoznaje <strong>Anđeliju</strong> — posljednju, najdublju ljubav. Žele se vjenčati. Anđelijin otac pristaje. Ali... <em>stižu glasine</em>: Lovro je bio u vezi s Minkom u Pragu radi njenog novca. <strong>Malograđanske spletke.</strong> Anđeliju upozoravaju: <em>„Lovro nema novca, uvučen je u ljubavni skandal"</em>. Ona <strong>odustaje</strong>. Lovro dolazi k njoj. Kada joj to sazna iz njezinih usta — <strong>britvom si prereže grkljan pred njom</strong>. Pripovjedač (Šenoa) tako <em>gubi prijatelja</em>, Anđelija ljubav, čitatelj nadu. <em>Kraj priče — povratak u okvir (berbu)</em>.<br><br>
+            <b>Radnja:</b> Lovro položi ispite i postane učitelj hrvatske gimnazije. Na prvome mjestu uplete se u sukob zbog druge, neimenovane djevojke. Poslije dobije mjesto profesora u gradu S. u Dalmaciji i zaljubi se u Anđeliju. Njezin stric i skrbnik najprije podupire brak, a nakon anonimnog pisma o Lovrinim dugovima zabrani udaju. Anđelija se tomu protivi. Lovro si oduzme život kad mu javi da sutradan mora otići u Zadar. Pripovjedač o tome čuje od pravnika iz Postojne.<br><br>
             
             <b>🎯 Ključni trenuci tragedije:</b><br>
             <table style="width:100%;border-collapse:collapse;margin:8px 0;font-size:13px">
-              <tr style="background:var(--dim-br)"><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700;width:130px">Povratak</td><td style="padding:6px 10px;border:1px solid var(--bd)">Lovro u Hrvatskoj, čeka posao u gimnaziji. <em>Konačno blizu cilja.</em></td></tr>
-              <tr><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700">Anđelija</td><td style="padding:6px 10px;border:1px solid var(--bd)"><strong>Posljednja ljubav.</strong> Uzajamna, duboka. Anđelijin otac pristaje na brak.</td></tr>
-              <tr style="background:var(--dim-br)"><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700">Priprema vjenčanja</td><td style="padding:6px 10px;border:1px solid var(--bd)">Lovro misli da je napokon uspio. <em>Prvi trenutak nade u cijeloj priči.</em></td></tr>
-              <tr><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700">Glasine</td><td style="padding:6px 10px;border:1px solid var(--bd)"><strong>Malograđanske spletke.</strong> Priča o Minki iz Praga — iskrivljena kao skandal.</td></tr>
-              <tr style="background:var(--dim-br)"><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700">Optužba za pohlepu</td><td style="padding:6px 10px;border:1px solid var(--bd)">Anđeliji kažu: Lovro nema novca, u skandalu je. <em>Njegova moralna slabost se koristi protiv njega.</em></td></tr>
-              <tr><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700">Odustajanje</td><td style="padding:6px 10px;border:1px solid var(--bd)"><strong>Anđelija odustaje od braka.</strong> Ljubav ne preživljava društvene glasine.</td></tr>
+              <tr style="background:var(--dim-br)"><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700;width:130px">Povratak</td><td style="padding:6px 10px;border:1px solid var(--bd)">Nakon položenih ispita Lovro dobije mjesto u hrvatskoj gimnaziji. Ljubavni sukob na tome prvom radnom mjestu prethodi odlasku u Dalmaciju.</td></tr>
+              <tr><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700">Anđelija</td><td style="padding:6px 10px;border:1px solid var(--bd)">U dalmatinskom gradu S. Lovro i Anđelija uzajamno se zaljube. Njezin stric i skrbnik isprva podupire vjenčanje.</td></tr>
+              <tr style="background:var(--dim-br)"><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700">Priprema vjenčanja</td><td style="padding:6px 10px;border:1px solid var(--bd)">Za vjenčanje je već sve pripremljeno. Mlade treba vjenčati profesor Antonio L.</td></tr>
+              <tr><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700">Glasine</td><td style="padding:6px 10px;border:1px solid var(--bd)">Anonimno pismo tvrdi da je Lovro propao i da se Anđelijom ženi kako bi se izvukao iz dugova.</td></tr>
+              <tr style="background:var(--dim-br)"><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700">Optužba za pohlepu</td><td style="padding:6px 10px;border:1px solid var(--bd)">Anđelija se zauzima za Lovru, a stric joj uskrati dopuštenje za udaju.</td></tr>
+              <tr><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700">Odustajanje</td><td style="padding:6px 10px;border:1px solid var(--bd)">Odlazi Lovri s viješću da sutradan mora otputovati u Zadar.</td></tr>
               <tr style="background:var(--dim-br)"><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700">★ Samoubojstvo</td><td style="padding:6px 10px;border:1px solid var(--bd)"><strong>Vrhunac drame.</strong> Lovro saznaje iz Anđelijinih usta. Britvom si prereže grkljan <em>pred njom</em>.</td></tr>
               <tr><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700">Povratak u okvir</td><td style="padding:6px 10px;border:1px solid var(--bd)">Šenoa završava priču. Udovica Hrvatica slušala je sudbinu propalog intelektualca.</td></tr>
             </table>
             
-            <b>Ključni likovi:</b> Lovro (na vrhuncu tragedije), <strong>Anđelija</strong> (posljednja ljubav), Anđelijin otac, <em>malograđanski krug</em> (anonimni tračari), Šenoa (svjedok).<br><br>
+            <b>Ključni likovi:</b> Lovro, <strong>Anđelija</strong>, njezin stric i skrbnik te pravnik iz Postojne koji pripovjedaču prenosi događaj.<br><br>
             
             <b>Ključni motivi:</b><br>
             • <em>Anđelija kao simbol posljednje nade</em> — ime je aluzija na anđela<br>
@@ -1585,7 +1587,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
             • Suzdržan završetak — Šenoa ne moralizira, puk daje dojam težine<br><br>
             
             <b>📜 Tematska formulacija:</b><br>
-            <em>„Saznavši tu vijest iz Anđelijinih usta, Lovro si je pred njom britvom prerezao grkljan. I tako je pripovjedač izgubio prijatelja, Anđelija ljubav, a čitatelji još jednom nadu."</em><br><br>
+            <em>„Stric me ne da. Zaklinjala sam ga. Badava.”</em> Anđelija prenosi stričevu odluku. Pripovjedač o prizoru čuje od pravnika iz Postojne (PDF str. 31).<br><br>
             
             <b>Dramska funkcija:</b> <em>Kulminacija i rasplet</em> — svi prethodni pritisci (siromaštvo, klasa, novac, društvene spletke) kulminiraju u jednom trenu. <strong>Lovro bira smrt jer život više nije mogućan pod tim uvjetima.</strong><br><br>
             
@@ -1607,8 +1609,8 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
           <tr><td><strong>Psihološka karakterizacija</strong></td><td>Lovrove dvojbe o Minki, njegov osjećaj stigme kod grofa</td><td>Realistička tehnika — unutarnji život lika</td></tr>
           <tr><td><strong>Realistička deskripcija</strong></td><td>Detaljni opisi seoskog berbanja, praške kavane, Lovrina izgleda</td><td>Stvarnost kroz detalj — obilježje realizma</td></tr>
           <tr><td><strong>Romantičarski opis</strong></td><td>Opisi Anđelije, ljubavnih scena, prirode oko Praga</td><td>Emocionalni intenzitet — obilježje romantizma</td></tr>
-          <tr><td><strong>Kontrast</strong></td><td>Lovro (selo) ↔ Malvina (grad); želja ↔ mogućnost; ideal ↔ stvarnost</td><td>Tematska gradnja društvenih sukoba</td></tr>
-          <tr><td><strong>Ironija</strong></td><td>Župnik „velik politik", sudac „bijesan voćar", debeli gospodin u Pragu</td><td>Socijalna ironija — Šenoa blaga prema svojim likovima</td></tr>
+          <tr><td><strong>Kontrast</strong></td><td>Lovrova očekivanja ↔ stvarne mogućnosti. Seljačko podrijetlo ↔ vlastelinski svijet.</td><td>Tematska gradnja društvenih sukoba</td></tr>
+          <tr><td><strong>Ironija</strong></td><td>Župnik „velik politik", sudac „bijesan voćar", profesor Antun L. u Pragu</td><td>Socijalna ironija — Šenoa blaga prema svojim likovima</td></tr>
           <tr><td><strong>Dijalog s registrima</strong></td><td>Kanonik u crkvenom registru, Minka i Šenoa u studentskom, seljaci u seoskom</td><td>Socio-lingvistička autentičnost</td></tr>
           <tr><td><strong>Aluzija</strong></td><td>Werther (Goethe), Napoleonove misli, Praški studentski svijet</td><td>Kulturni kontekst — Šenoa kao obrazovan pisac</td></tr>
           <tr><td><strong>Simbolički predmeti</strong></td><td>Britva (smrt), knjige (Lovrov identitet), berba (zajednica)</td><td>Simbolistička dimenzija realizma</td></tr>
@@ -1742,8 +1744,8 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
         <div class="sc-desc">
           <strong>Što je:</strong> Doslovna razina — tragična biografija Lovre od siromašne obitelji do samoubojstva.<br><br>
           <strong>Kada koristiti:</strong> Pitanja o radnji, likovima, mjestima, događajima.<br><br>
-          <strong>Ključni elementi:</strong> Lovro, kanonik, grof, Malvina, Prag, Minka, Šenoa-cimer, Anđelija, britva.<br><br>
-          <strong>Čuvar:</strong> Pamti <em>5 dijelova</em> kronološki (Okvir → Djetinjstvo → Škola → Prag → Tragedija).
+          <strong>Ključni elementi:</strong> Lovro, kanonik, grof, Malvina, Prag, Minka, pripovjedač-sustanar, Anđelija, britva.<br><br>
+          <strong>Čuvar:</strong> Pamti <em>pet nastavnih cjelina</em> kronološki (Okvir → Djetinjstvo → Škola → Prag → Tragedija).
         </div>
       </div>
 
@@ -1770,7 +1772,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
       <div class="box-key" style="margin-top:14px">
         <div class="box-key-lbl">🎯 Zlatno pravilo</div>
         <div class="box-key-txt">
-          U dobrom odgovoru <strong>uvijek spoji barem 2 razine</strong>. Na primjer: „Samoubojstvo Lovre je konkretno reakcija na Anđelijino odustajanje (1), ali i <em>optužnica malograđanskom društvu koje ga je kleveturalo</em> (2), te <em>univerzalni simbol propasti idealista</em> (3)." <em>Tri razine u jednoj rečenici</em> = vrhunski odgovor.
+          U dobrom odgovoru <strong>uvijek spoji barem 2 razine</strong>. Na primjer: „Samoubojstvo Lovre je konkretno reakcija na stričeva zabrana braka (1), ali i <em>optužnica malograđanskom društvu koje ga je kleveturalo</em> (2), te <em>univerzalni simbol propasti idealista</em> (3)." <em>Tri razine u jednoj rečenici</em> = vrhunski odgovor.
         </div>
       </div>
     </div>
@@ -1793,7 +1795,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
                 <em>Okvir</em>: berba, udovica, župnik, sudac, mutno popodne<br>
                 <em>Djetinjstvo</em>: siromaštvo, kanonik, svećenstvo, seoska obitelj<br>
                 <em>Škola</em>: Malvina, grof, učiteljstvo, odustanak od svećenstva<br>
-                <em>Prag</em>: Minka, cimer, kavana, debeli gospodin, miraz<br>
+                <em>Prag</em>: Minka, cimer, kavana, profesor Antun L., miraz<br>
                 <em>Tragedija</em>: Anđelija, britva, spletke, samoubojstvo
               </td>
             </tr>
@@ -1808,7 +1810,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
               <td><strong>3. Likovi</strong><br>30 sek</td>
               <td>Tko govori? Tko djeluje?</td>
               <td>
-                Lovro, Šenoa-pripovjedač, Malvina, Minka, Anđelija, kanonik, otac, majka, grof, udovica Hrvatica, župnik, sudac
+                Lovro, pripovjedač, Malvina, Minka, Anđelija, kanonik, otac, majka, grof, udovica Hrvatica, župnik, sudac
               </td>
             </tr>
             <tr>
@@ -1832,12 +1834,12 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
       <div class="box-signal">
         <div class="box-signal-lbl">💡 Primjer 5-korak analize</div>
         <div class="box-signal-txt">
-          <strong>Ulomak:</strong> „Bio je veliki intelektualac i idealist, jednakost i sloboda bili su njegovi ideali u koje je vjerovao. Nije uspio upisati akademiju iako je to stvarno jako želio."<br><br>
-          <strong>1. Lokacija:</strong> Vjerojatno III. Škola — Lovro odustaje od svećenstva, gradi se njegova intelektualna karakterizacija.<br>
-          <strong>2. Tehnika:</strong> Naratorski komentar (karakterizacija) + naznaka društvene prepreke.<br>
-          <strong>3. Likovi:</strong> Lovro (u fokusu narativnog glasa).<br>
-          <strong>4. Sredstva:</strong> Apstraktna imenica („idealist"), paralelizam („jednakost i sloboda"), kontrast želja/neuspjeh.<br>
-          <strong>5. Interpretacija:</strong> Konkretno — Lovrina psihološka karakterizacija. Socijalno — akademija kao zatvorena institucija. Univerzalno — tip modernog idealista koji se ne uklapa u sustav.
+          <strong>Ulomak.</strong> „Stric me ne da. Zaklinjala sam ga. Badava.” (PDF str. 31)<br><br>
+          <strong>1.</strong> Ulomak pripada završnoj epizodi. Anđelija javlja da skrbnik brani brak.<br>
+          <strong>2.</strong> Anđelijin izravni govor prenosi pravnik iz Postojne, čije riječi prenosi pripovjedač.<br>
+          <strong>3.</strong> Anđelija je pokušala razuvjeriti strica. Lovro sluša njezinu vijest.<br>
+          <strong>4.</strong> Kratke, odsječene rečenice pokazuju koliko je odluka konačna, a Anđelijin položaj nemoćan.<br>
+          <strong>5.</strong> Anonimno pismo uspije prekinuti već pripremljeno vjenčanje jer je skrbnikova odluka presudna.
         </div>
       </div>
     </div>
@@ -1855,14 +1857,14 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
           <tbody>
             <tr><td>Tko je autor djela?</td><td>August Šenoa (1838.–1881.), Zagreb</td></tr>
             <tr><td>Kada je pripovijetka objavljena?</td><td>1873., u časopisu <em>Vijenac</em></td></tr>
-            <tr><td>Koji je žanr?</td><td><strong>Pripovijetka (novela)</strong> — uokvirena, s 5 dijelova</td></tr>
+            <tr><td>Koji je žanr?</td><td><strong>Pripovijetka (novela)</strong> — uokvirena</td></tr>
             <tr><td>Kojem stilu pripada?</td><td><strong>Protorealizam</strong> — spoj realizma i romantizma</td></tr>
             <tr><td>Tko je pripovjedač?</td><td>August Šenoa sam — u ulozi Lovrinog prijatelja iz Praga</td></tr>
             <tr><td>Zašto „praška novela"?</td><td>Šenoa koristi uspomene iz svog studija u Pragu (1859.–1865.)</td></tr>
             <tr><td>Tko je glavni lik?</td><td>Lovro — seoski mladić, Šenoin cimer u Pragu</td></tr>
-            <tr><td>Tko je Malvina?</td><td>Grofova kći — prva ljubav, odbija Lovru zbog klasnog porijekla</td></tr>
+            <tr><td>Tko je Malvina?</td><td>Vlastelinova kći u koju se Lovro zaljubi dok je bogoslov. Njegovu crnu haljinu spominje kao prepreku.</td></tr>
             <tr><td>Tko je Minka?</td><td>Bogata (naizgled) djevojka u Pragu — Lovro razmatra brak iz računa</td></tr>
-            <tr><td>Tko je Anđelija?</td><td>Posljednja ljubav — Lovro se ubije pred njom nakon njezinog odustajanja</td></tr>
+            <tr><td>Tko je Anđelija?</td><td>Lovrina je zaručnica. Stric i skrbnik zabrani joj udaju nakon anonimnoga pisma.</td></tr>
             <tr><td>Kako Lovro umire?</td><td>Samoubojstvom — britvom prereže grkljan pred Anđelijom</td></tr>
             <tr><td>Zašto „Werther hrvatske književnosti"?</td><td>Paralela s Goetheovim Wertherom — samoubojstvo mladog intelektualca iz ljubavi</td></tr>
             <tr><td>Koja je glavna tema?</td><td>Propast intelektualca sa sela u malograđanskom društvu</td></tr>
@@ -1977,7 +1979,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
       <div class="sc" style="border-left:3px solid var(--red-l)">
         <div class="sc-name">❌ 2. „Šenoa je glavni lik"</div>
         <div class="sc-desc">
-          <strong>Krivo.</strong> Šenoa je <strong>pripovjedač</strong>, ne glavni lik. Glavni lik je <strong>Lovro</strong>. Šenoa je njegov prijatelj i svjedok. Uokvirena pripovijetka: Šenoa priča o Lovri u okviru (berba); Lovro je junak unutarnje priče.
+          <strong>Krivo.</strong> Šenoa je <strong>pripovjedač</strong>, ne glavni lik. Glavni lik je <strong>Lovro</strong>. Pripovjedač je Lovrin prijatelj. Uokvirena pripovijetka: Šenoa priča o Lovri u okviru (berba); Lovro je junak unutarnje priče.</b> Lovro je glavni lik, a pripovjedač u prvome licu njegov je prijatelj iz Praga. Završetak prenosi prema riječima pravnika iz Postojne.
         </div>
       </div>
 
@@ -2025,7 +2027,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
     </div>
 
     <div class="nav-row">
-      <span class="nb-btn" onclick="sw(1)">← 5 dijelova</span>
+      <span class="nb-btn" onclick="sw(1)">← 5 nastavnih cjelina</span>
       <span class="nb-btn primary" onclick="sw(3)">💬 Citatnik →</span>
     </div>
 
@@ -2221,7 +2223,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
     <div class="cp-final" id="cp-final">
       <div class="cp-final-ico">🏆</div>
       <div class="cp-final-title">H15 Završeno!</div>
-      <div class="cp-final-msg">Izvrsno! Savladao/la si Šenou i Prijan Lovro — uokvirenu pripovijetku, 5 dijelova, protorealizam i hrvatsko Šenoino doba.<br>Sljedeće: <strong>H16 · Krleža i moderna</strong>.</div>
+      <div class="cp-final-msg">Izvrsno! Savladao/la si Šenou i Prijan Lovro — uokvirenu pripovijetku, 5 nastavnih cjelina, protorealizam i hrvatsko Šenoino doba.<br>Sljedeće: <strong>H16 · Krleža i moderna</strong>.</div>
       <a href="Maturiraj_Hrvatski_H16.html?from=H15" class="reveal-lock-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:8px">→ H16 · Krleža i moderna</a>
       <br><br>
       <button class="nb-btn" onclick="cpReset()">↩ Resetiraj</button>
@@ -2243,7 +2245,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
         </div>
       </div>
       <div class="wc-body">
-        <textarea id="cp-writer" class="wc-ta" style="min-height:100px" placeholder="Npr: Šenoa u Prijanu Lovri (1873., Vijenac) gradi protorealističnu uokvirenu pripovijetku u 5 dijelova — kroz Lovrovu tragičnu sudbinu intelektualca sa sela koji se gubi u psihosocijalnim kontrastima (želja vs. mogućnost) — kritizira hrvatsko malograđansko društvo Šenoinog doba..." rows="4" oninput="cpWriterUpdate()"></textarea>
+        <textarea id="cp-writer" class="wc-ta" style="min-height:100px" placeholder="Npr: Šenoa u Prijanu Lovri (1873., Vijenac) gradi protorealističnu uokvirenu pripovijetku obrađena u pet nastavnih cjelina — kroz Lovrovu tragičnu sudbinu intelektualca sa sela koji se gubi u psihosocijalnim kontrastima (želja vs. mogućnost) — kritizira hrvatsko malograđansko društvo Šenoinog doba..." rows="4" oninput="cpWriterUpdate()"></textarea>
         <div class="wc-prog" id="cpw-prog"><div class="wc-prog-bar" id="cpw-bar"></div></div>
         <div class="wc-prog-lbl" id="cpw-lbl">CILJ 20 RIJEČI · 0 / 20</div>
         <div class="wc-actions">
@@ -2257,7 +2259,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
     <div class="box-signal" style="margin-top:24px">
       <div class="box-signal-lbl">📎 Poveznice između tabova H15</div>
       <div class="box-signal-txt">
-        <b>Teorija (0)</b> → kontekst i pojmovi → <b>5 dijelova (1)</b> → detaljna analiza → <b>Esej alat (2)</b> → primjena u eseju → <b>Citatnik (3)</b> → gotovi citati → <b>Pojmovnik (4)</b> → precizni pojmovi → <b>Kviz (6)</b> → provjera → <b>Checkpoint (7)</b> → potvrda. <strong>Za ispit: počni s Kvizom (brza dijagnoza), zatim nadopuni slabe točke.</strong>
+        <b>Teorija (0)</b> → kontekst i pojmovi → <b>5 nastavnih cjelina (1)</b> → detaljna analiza → <b>Esej alat (2)</b> → primjena u eseju → <b>Citatnik (3)</b> → gotovi citati → <b>Pojmovnik (4)</b> → precizni pojmovi → <b>Kviz (6)</b> → provjera → <b>Checkpoint (7)</b> → potvrda. <strong>Za ispit: počni s Kvizom (brza dijagnoza), zatim nadopuni slabe točke.</strong>
       </div>
     </div>
   </div>
@@ -3092,7 +3094,7 @@ ul li strong,ol li strong{color:var(--t1)}
   .featured-quote{padding:14px 12px;gap:10px;margin:10px 0}
   .fq-mark{font-size:36px;margin-top:-2px;flex-shrink:0}
   .fq-text{font-size:14px;line-height:1.5}
-  .fq-copy{display:none}
+  .fq-copy{display:inline-flex;align-items:center;justify-content:center;min-height:44px;min-width:44px;font-size:16px}
 }
 
 
@@ -3844,24 +3846,24 @@ const KVIZ_Q=[
   {q:'Tko je autor pripovijetke Prijan Lovro?',o:['Ksaver Šandor Gjalski','Vjenceslav Novak','August Šenoa','Ante Kovačić'],t:2,e:'August Šenoa (1838.–1881.), rođen u Zagrebu, otac hrvatskog realizma. Po njemu se cijela epoha 1865.–1881. zove „Šenoino doba".'},
   {q:'Kada je objavljen Prijan Lovro?',o:['1881. u Obzoru','1871. u časopisu Pozor','1873. u časopisu Vijenac','1846. u almanahu Iskra'],t:2,e:'Prijan Lovro objavljen je 1873. u Vijencu — glavnom časopisu Šenoinog doba. Šenoa je urednik Vijenca od 1874.'},
   {q:'Koji je žanr Prijana Lovre?',o:['Povijesni roman','Spjev','Dramska pjesma','Pripovijetka (uokvirena, novela)'],t:3,e:'Prijan Lovro je pripovijetka (novela) — kraće prozno djelo s jednom glavnom radnjom. Šenoa piše i romane (Zlatarevo zlato, Seljačka buna), ali Prijan Lovro je pripovijetka.'},
-  {q:'Koliko dijelova ima pripovijetka?',o:['3 — početak, sredina, kraj','10 — po europskoj noveli','5 — uvodni okvir + 4 dijela Lovrine priče','7 — kao broj sakramenata'],t:2,e:'Pripovijetka ima 5 dijelova: I. Uvodni okvir (berba), II. Djetinjstvo, III. Škola/Malvina, IV. Prag/Minka, V. Tragedija/Anđelija. Akronim: O-D-Š-P-T.'},
+  {q:'Na koliko nastavnih cjelina skripta dijeli radnju?',o:['Tri','Deset','Pet — od okvira do završetka','Sedam'],t:2,e:'Pet je nastavnih cjelina. U izvorniku pripovjedački okvir uvodi Lovrinu priču i vraća se na kraju.'},
   {q:'Kojem stilskom pravcu pripada djelo?',o:['Protorealizam (prijelaz romantizam-realizam)','Moderna','Čisti realizam','Romantizam'],t:0,e:'Šenoa je „utemeljitelj i najznačajniji predstavnik hrv. protorealizma". Realističke teme + romantičarski stilski elementi.'},
   {q:'Što je uokvirena pripovijetka?',o:['Priča u priči — vanjski pripovjedač uvodi unutarnju pripovijest','Priča bez kraja','Priča s ilustracijama','Priča pisana iz dva ugla'],t:0,e:'Uokvirena pripovijetka: u Prijanu Lovri Šenoa (okvir, berba) priča udovici o Lovri (unutarnja priča). Klasična europska tehnika.'},
-  {q:'Tko je pripovjedač u djelu?',o:['Sveznajući anonimni pripovjedač','Anđelija u retrospekciji','August Šenoa sam — kao Lovrin prijatelj','Lovro u 1. licu'],t:2,e:'Šenoa je pripovjedač u 1. licu — Lovrin cimer iz Praga. Realistička pozicija: svjedok, ne sveznajući.'},
+  {q:'Tko pripovijeda o Lovri?',o:['Sveznajući pripovjedač','Anđelija','Lovrin prijatelj i sustanar u Pragu','Lovro od početka do kraja'],t:2,e:'Pripovjedač u prvome licu zna dio događaja iz zajedničkoga života. Završetak mu prenese pravnik iz Postojne.'},
   {q:'Što znači „retrospektivna naracija" u Prijanu Lovri?',o:['Priča se piše unatrag','Šenoa priča o Lovri koji je već mrtav','Priča se događa u snu','Priča ima više vremenskih nivoa'],t:1,e:'Retrospekcija: Šenoa pripovijeda o već mrtvom Lovri. Čitatelj zna kraj — gradi se tragična napetost kroz slutnju.'},
   {q:'Što je „praška novela"?',o:['Nadimak Prijana Lovre — nastao u Pragu','Tip drame iz Praga','Šenoin rani roman','Žanr češke književnosti'],t:0,e:'„Praška novela" — Šenoa koristi uspomene iz svog studija u Pragu (1859.–1865.). Lovro je baziran na stvarnom Šenoinom cimeru.'},
   {q:'Gdje se odvija I. Uvodni okvir?',o:['Na seoskom imanju vlastelina, za vrijeme berbe','Na crkvenom imanju','U zagrebačkom HNK','U praškoj kavani'],t:0,e:'I. Uvodni okvir: Šenoa kod prijatelja u berbi. Susjedno društvo, mutno popodne, udovica Hrvatica traži priču.'},
   {q:'Tko je Lovro u djelu?',o:['Mladi grof','Inteligentan seoski mladić, Šenoin cimer u Pragu','Šenoin učitelj iz Zagreba','Češki student koji se družio sa Šenoom'],t:1,e:'Lovro je glavni lik — siromašni seljak koji se kroz obrazovanje pokušava uzdići, ali ga društvo ne propušta. „Werther hrvatske književnosti".'},
-  {q:'Tko je Malvina i kakvu ulogu ima?',o:['Grofova kći, Lovrina prva ljubav koja ga odbija zbog klase','Lovrina sestra','Anđelijina majka','Šenoina supruga'],t:0,e:'Malvina je grofova kći. Lovro joj je učitelj brata. Ona ga odbija jer je seljak — simbol nepremostivih klasnih granica.'},
-  {q:'Tko je Minka?',o:['Bogata (naizgled) djevojka u Pragu — Lovro razmatra brak iz računa','Šenoina prva ljubav','Anđelijina sestra','Lovrina majka'],t:0,e:'Minka je „stara usidjelica" u Pragu. Lovro je razmatra radi miraza. Šenoa otvara oči — Minka nije bogata, otac ima 6 djece.'},
-  {q:'Kako Lovro umire?',o:['Pada s konja u Hrvatskoj','Britvom prereže grkljan pred Anđelijom','Otrovom u Pragu','Umre od bolesti'],t:1,e:'V. Tragedija: Anđelija odustaje od braka zbog malograđanskih spletki. Lovro se ubije pred njom — patetični vrhunac.'},
-  {q:'Tko je udovica Hrvatica?',o:['Lovrina majka','Malvinina rođakinja','Lijepa crnokosa slušateljica Šenoine priče u okviru','Šenoina supruga'],t:2,e:'Udovica Hrvatica u crnini je u uvodnom okviru — traži Šenou da ispriča priču. Kritizira hrv. književnost. Pokretač pripovijesti.'},
+  {q:'Tko je Malvina?',o:['Vlastelinova kći koju Lovro upozna dok je bogoslov','Lovrina sestra','Anđelijina majka','Pripovjedačeva supruga'],t:0,e:'Malvina kaže da joj Lovrina crna haljina nije dopuštala razmišljati o ljubavi. Lovro kasnije naglašava i stalešku razliku.'},
+  {q:'Tko je Minka?',o:['Kći činovnika u Pragu s kojom Lovro planira brak','Pripovjedačeva prva ljubav','Anđelijina sestra','Lovrina majka'],t:0,e:'Lovro se nada mirazu. Minkin otac govori o podjeli ostavštine na šestero djece i nudi godišnju potporu, a Lovro raskida zaruke.'},
+  {q:'Što Anđelija javlja Lovri pred završetak pripovijetke?',o:['Da je umro kanonik','Da stric brani brak i da sutra mora u Zadar','Da se vraća u Prag','Da mu je odobrena akademija'],t:1,e:'Stric i skrbnik zabranio je brak nakon anonimnoga pisma o dugovima. Anđelija ga je pokušala razuvjeriti. Nakon vijesti Lovro si oduzme život.'},
+  {q:'Koju ulogu ima udovica u okviru pripovijetke?',o:['Lovrina je majka','Pomaže Lovri dobiti posao','Razgovorom o književnosti potiče pripovjedača na priču o Lovri','Daje Lovri novac za studij'],t:2,e:'Mlada crnooka udovica izaziva pripovjedača da pokaže živ primjer junaka književnoga djela. Na kraju prihvaća Lovru kao takav lik.'},
   {q:'Koji je glavni psihosocijalni kontrast u djelu?',o:['Život ↔ smrt','Želja ↔ mogućnost','Sloboda ↔ tiranija','Dobro ↔ zlo'],t:1,e:'Šenoa je svjesno gradio fabulu na psihosocijalnim kontrastima. Glavni: želja-mogućnost. Sporedni: grad-selo, duhovno-svjetovno, bogatstvo-siromaštvo.'},
   {q:'Što čini djelo „protorealističnim"?',o:['Jambski stih','Korištenje turcizama','Stari pravopis sa „kerv" i „serce"','Spoj realističke tematike i romantičarskih stilskih sredstava'],t:3,e:'Protorealizam: realističke teme (klasna nejednakost, psihologija) + romantičarski stil (patetični kraj, idealizirani junak, opisi).'},
   {q:'Što simbolizira britva u djelu?',o:['Crkveni sakrament','Lovrinu mušku snagu','Sredstvo smrti i moralna optužba malograđanskog društva','Bogatstvo Lovre'],t:2,e:'Britva je svakodnevni predmet — postaje simbol tragedije. Lovrovo samoubojstvo pred Anđelijom je simbolička optužba društvu.'},
   {q:'Kako se nazivaju kratke karakterizacije iz okvira („župnik velik politik; sudac bijesan voćar")?',o:['Slavenska antiteza','Hiperbola','Socijalna ironija s paralelizmom','Apostrofa'],t:2,e:'Šenoa koristi ironične paralelizme za karakterizaciju seoskog društva — blaga socijalna satira tipična za realističku prozu.'},
-  {q:'Zašto se djelo zove „Werther hrvatske književnosti"?',o:['Paralela s Goetheovim Wertherom — samoubojstvo mladog intelektualca iz ljubavi','Šenoa je preveo Werthera','Lovro čita Werthera','Werther je Lovrov uzor'],t:0,e:'Werther (Goethe, 1774.) — mladi intelektualac se ubija zbog ljubavi prema Lotte. Razlika: Werther = individualna; Lovro = socijalna tragedija.'},
-  {q:'Što je „Šenoino doba"?',o:['Doba njegovih studija u Pragu','Razdoblje 1865.–1881. kada Šenoa dominira hrv. književnošću','Doba bana Mažuranića','Razdoblje hrvatskog baroka'],t:1,e:'Šenoino doba: od povratka iz Praga 1865. do smrti 1881. Šenoa je urednik Vijenca, dominantna figura kulturnog života.'},
+  {q:'Zašto Lovro nije primljen u Orijentalnu akademiju?',o:['Jedino mjesto dobije drugi kandidat uz moćniju preporuku','Lovro nije položio prijamni','Odustao je prije prijemnoga','Akademija je preseljena u Prag'],t:0,e:'Prijamni položi sjajno i predložen je na prvome mjestu. Prednost ipak dobije drugi kandidat uz snažniju političku preporuku.'},
+  {q:'Što je „Šenoino doba"?',o:['Doba njegovih studija u Pragu','Razdoblje 1865.–1881. kada Šenoa dominira hrv. književnošću','Doba bana Mažuranića','Razdoblje hrvatskog baroka'],t:1,e:'Šenoino doba: od sredine 1860-ih do smrti 1881. Šenoa je urednik Vijenca, dominantna figura kulturnog života.'},
   {q:'Koji je glavni časopis Šenoinog doba?',o:['Vijenac (Zagreb) — Šenoa urednik od 1874.','Hrvatska vila','Iskra (Zadar)','Danica ilirska'],t:0,e:'Vijenac je glavni časopis hrv. realizma. Tu su objavljena ključna djela — Prijan Lovro 1873., kasnije sva nova hrv. realista.'},
   {q:'Koje je Šenoino djelo prvi hrvatski povijesni roman?',o:['Prijan Lovro (1873.)','Seljačka buna (1877.)','Čuvaj se senjske ruke (1876.)','Zlatarevo zlato (1871.)'],t:3,e:'Zlatarevo zlato je prvi hrv. povijesni roman. Pokreće modu povijesnog romana. Tema: Zagreb 16. st., zlatar Pavao Gregorijanec.'},
   {q:'Tko nastavlja hrv. realizam nakon Šenoe?',o:['Krešić, Kožičić, Lucić, Hektorović','Mažuranić, Vraz, Preradović, Demeter','Kovačić, Novak, Kumičić, Gjalski, Kozarac, Leskovar','Krleža, Marinković, Šimić, Ujević'],t:2,e:'Hrv. realisti nakon Šenoe: Ante Kovačić (U registraturi), Vjenceslav Novak (Stipančići), Eugen Kumičić, Ksaver Šandor Gjalski, Josip Kozarac, Janko Leskovar.'},
@@ -3870,9 +3872,9 @@ const KVIZ_Q=[
 
 const CP_ITEMS=[
   'Znam godinu i mjesto objave Prijana Lovre (1873., časopis Vijenac).',
-  'Razumijem strukturu pripovijetke — uokvirena priča s 5 dijelova (Okvir → Djetinjstvo → Škola → Prag → Tragedija).',
+  'Razumijem strukturu pripovijetke — uokvirena priča obrađena u pet nastavnih cjelina (Okvir → Djetinjstvo → Škola → Prag → Tragedija).',
   'Razumijem što je protorealizam i mogu prepoznati realističke i romantičarske elemente u djelu.',
-  'Mogu opisati glavne likove: Lovro, Šenoa-pripovjedač, Malvina, Minka, Anđelija, kanonik, otac, udovica Hrvatica.',
+  'Mogu opisati glavne likove: Lovro, pripovjedač, Malvina, Minka, Anđelija, kanonik, otac, udovica Hrvatica.',
   'Razumijem tehnike pripovijedanja: uokvirena pripovijetka, retrospekcija, pripovjedač u 1. licu, psihološka karakterizacija.',
   'Mogu identificirati psihosocijalne kontraste: želja ↔ mogućnost (glavni), grad ↔ selo, ideal ↔ stvarnost.',
   'Znam zašto se djelo zove „praška novela" i „Werther hrvatske književnosti" te razumijem paralelu s Goetheom.',
@@ -3882,13 +3884,13 @@ const CP_ITEMS=[
 ];
 
 const DIAG0_Q=[
-  {q:'U kojoj godini je objavljena pripovijetka Prijan Lovro?',o:['1846.','1865.','1873.','1881.'],t:2},
-  {q:'Tko je autor Prijana Lovre?',o:['Ivan Mažuranić','August Šenoa','Ksaver Šandor Gjalski','Ante Kovačić'],t:1},
-  {q:'Koji je žanr djela?',o:['Roman','Drama','Uokvirena pripovijetka','Spjev'],t:2},
-  {q:'Tko je glavni lik?',o:['August Šenoa','Grof i njegov sin','Lovro','Kanonik'],t:2},
-  {q:'Kojem stilskom pravcu pripada djelo?',o:['Barok','Romantizam','Moderna','Protorealizam (prijelaz romantizma u realizam)'],t:3}
+  {q:'U kojoj godini je objavljena pripovijetka Prijan Lovro?',o:['1846.','1865.','1873.','1881.'],t:2,e:'Prijan Lovro izlazio je 1873. u časopisu Vijenac, u razdoblju koje po autoru nazivamo Šenoinim dobom.'},
+  {q:'Tko je autor Prijana Lovre?',o:['Ivan Mažuranić','August Šenoa','Ksaver Šandor Gjalski','Ante Kovačić'],t:1,e:'Šenoa je u pripovijetki prikazao prepreke na koje nailazi darovit mladić seoskoga podrijetla.'},
+  {q:'Kako je pripovjedno oblikovan Prijan Lovro?',o:['Roman','Drama','Uokvirena pripovijetka','Spjev'],t:2,e:'Razgovor pripovjedača i čitateljice čini okvir u kojem pripovjedač iznosi priču o Lovrinu životu.'},
+  {q:'Tko je glavni lik?',o:['August Šenoa','Grof i njegov sin','Lovro','Kanonik'],t:2,e:'Pripovjedač prati Lovrine pokušaje da se obrazuje i osamostali. Upravo Lovrine odluke i tragičan ishod povezuju epizode.'},
+  {q:'Kojem stilskom pravcu pripada djelo?',o:['Barok','Romantizam','Moderna','Protorealizam (prijelaz romantizma u realizam)'],t:3,e:'Uz naglašene osjećaje i tragičnu sudbinu junaka Šenoa prikazuje kako siromaštvo i društveni položaj ograničavaju njegove mogućnosti.'}
 ];
-const TAB_NAMES=['Teorija','5 dijelova','Esej alat','Citatnik','Pojmovnik','Drill','Kviz','Checkpoint'];
+const TAB_NAMES=['Teorija','5 nastavnih cjelina','Esej alat','Citatnik','Pojmovnik','Drill','Kviz','Checkpoint'];
 function sw(n){
   document.querySelectorAll('.tab').forEach((t,i)=>{
     t.classList.toggle('on',i===n);
@@ -3977,55 +3979,7 @@ function togScene(card){
 /* ═══════════════════════════════════
    DIAG0
 ═══════════════════════════════════ */
-let d0idx=0,d0score=0;
-function diag0Skip(){
-  document.getElementById('diag0').dataset.state='dismissed';
-}
-function diag0Start(){
-  d0idx=0;d0score=0;
-  document.getElementById('diag0').dataset.state='quiz';
-  d0Show();
-}
-function d0Show(){
-  if(d0idx>=DIAG0_Q.length){diag0End();return;}
-  const q=DIAG0_Q[d0idx];
-  document.getElementById('d0fill').style.width=((d0idx/DIAG0_Q.length)*100)+'%';
-  document.getElementById('d0num').textContent=\`Pitanje \${d0idx+1} / \${DIAG0_Q.length}\`;
-  document.getElementById('d0text').textContent=q.q;
-  const opts=document.getElementById('d0opts');
-  opts.innerHTML='';
-  q.o.forEach((o,i)=>{
-    const btn=document.createElement('button');
-    btn.className='diag-opt';btn.textContent=o;
-    btn.onclick=()=>{
-      opts.querySelectorAll('.diag-opt').forEach(b=>b.onclick=null);
-      if(i===q.t){btn.classList.add('correct');d0score++;}
-      else{btn.classList.add('wrong');opts.querySelectorAll('.diag-opt')[q.t].classList.add('correct');}
-      setTimeout(()=>{d0idx++;d0Show();},900);
-    };
-    opts.appendChild(btn);
-  });
-}
-function diag0End(){
-  document.getElementById('diag0').dataset.state='result';
-  const pct=Math.round(d0score/DIAG0_Q.length*100);
-  let msg='', btnTxt='', btnTab=1;
-  if(pct>=80){
-    msg='<strong>Odlično!</strong> Osnove H15 imaš savladane. Preporučujem Esej alat — tamo su 3 razine čitanja i komparacije s Wertherom i Stipančićima.';
-    btnTxt='✍ Esej alat →'; btnTab=2;
-  } else if(pct>=60){
-    msg='<strong>Dobro!</strong> Nekoliko rupa postoji — provjeri 5 dijelova pripovijetke za detalje o svakom dijelu i interpretaciji.';
-    btnTxt='📖 5 dijelova pripovijetke →'; btnTab=1;
-  } else {
-    msg='<strong>Kreni od osnova.</strong> Preporučujem: Teorija (Sec 01-07) + Pojmovnik (Tab 4). Alegorijska shema i dvanaesterac su ključni — zapis ih napamet.';
-    btnTxt='📖 Teorija →'; btnTab=0;
-  }
-  document.getElementById('d0rtitle').textContent=\`\${d0score} / \${DIAG0_Q.length} — \${pct}%\`;
-  document.getElementById('d0rdesc').innerHTML=msg;
-  const btn=document.getElementById('d0rbtn');
-  if(btn){btn.textContent=btnTxt;btn.onclick=()=>sw(btnTab);}
-}
-function diag0Reset(){document.getElementById('diag0').dataset.state='intro';}
+
 
 /* ═══════════════════════════════════
    CITATNIK
@@ -4139,23 +4093,23 @@ function scannerGo(){
   // Detekcija likova
   const likovi = [];
   if(/lovr/.test(tl)) likovi.push('Lovro');
-  if(/šenoa|pripovjedač|august/.test(tl)) likovi.push('Šenoa (pripovjedač)');
-  if(/malvin/.test(tl)) likovi.push('Malvina (grofova kći)');
-  if(/mink/.test(tl)) likovi.push('Minka (bogata djevojka, Prag)');
-  if(/anđeli/.test(tl)) likovi.push('Anđelija (posljednja ljubav)');
+  if(/šenoa|pripovjedač|sustan/.test(tl)) likovi.push('Pripovjedač (Lovrin prijatelj)');
+  if(/malvin/.test(tl)) likovi.push('Malvina (vlastelinova kći)');
+  if(/mink/.test(tl)) likovi.push('Minka (činovnikova kći u Pragu)');
+  if(/anđelij/.test(tl)) likovi.push('Anđelija (Lovrina zaručnica)');
   if(/kanonik/.test(tl)) likovi.push('Kanonik');
   if(/grof/.test(tl)) likovi.push('Grof i obitelj');
   if(/udovic|hrvatic/.test(tl)) likovi.push('Udovica Hrvatica (okvir)');
   if(/župnik|sudac|sudinj/.test(tl)) likovi.push('Seosko društvo (okvir)');
-  if(/otac|majk|sestr|svak/.test(tl)) likovi.push('Lovrina obitelj');
+  if(/otac|majk|sestr|svak/.test(tl) && !/mink|anđelij/.test(tl)) likovi.push('Mogući spomen Lovrine obitelji');
   
   // Detekcija dijela pripovijetke
   let dio = '';
-  if(/berb|udovic|hrvatic|mutno|popodne|župnik|sudac|neka\\s+lijepa|crnook/.test(tl)) dio = 'I. Uvodni okvir (berba, udovica Hrvatica, seosko društvo)';
-  else if(/siromaš|seljak|kanonik|svećen|škola\\s+za|djet/.test(tl)) dio = 'II. Djetinjstvo (siromaštvo, svećenički put)';
-  else if(/malvin|grof|učitelj|odusta|bogosl|ideali|slobod/.test(tl)) dio = 'III. Škola (odustanak, Malvina, učiteljstvo)';
-  else if(/prag|mink|cimer|kavan|miraz|bogat|debel/.test(tl)) dio = 'IV. Prag i Minka (studij, brak iz računa)';
-  else if(/anđel|britv|grklj|samoubo|optuž|skandal|kleveta/.test(tl)) dio = 'V. Tragedija (Anđelija, samoubojstvo)';
+  if(/anđelij|britv|grklj|samoubo|tajnim pismom|stric me ne da/.test(tl)) dio = 'V. Anđelija i tragedija (zabrana braka i rasplet)';
+  else if(/berb|udovic|hrvatic|mutno\s+popodne|župnik|sudac/.test(tl)) dio = 'I. Uvodni okvir (berba, udovica, seosko društvo)';
+  else if(/prag|mink|cimer|kavan|miraz|šjor antonio/.test(tl)) dio = 'IV. Prag i Minka (studij, zaruke i miraz)';
+  else if(/malvin|grof|učitelj|bogosl|kanonik|akademij/.test(tl)) dio = 'III. Bogoslovija, Malvina i učiteljstvo';
+  else if(/postojn|zvonar|kumč|djet/.test(tl)) dio = 'II. Djetinjstvo i školovanje u Ljubljani';
   
   // Detekcija stilskih sredstava
   const stila = [];
@@ -4252,7 +4206,7 @@ function qzRender(){
   el.innerHTML=\`<div class="qz-start">
     <div class="qz-start-ico">🧠</div>
     <h3>25 pitanja · H15 Šenoa · Prijan Lovro</h3>
-    <p>Pitanja pokrivaju cijelo poglavlje H15: August Šenoa, Prijan Lovro, hrv. realizam, Šenoino doba, 5 dijelova pripovijetke. Na kraju dobivaš ocjenu i objašnjenja.</p>
+    <p>Pitanja pokrivaju cijelo poglavlje H15: August Šenoa, Prijan Lovro, hrv. realizam, Šenoino doba, 5 nastavnih cjelina. Na kraju dobivaš ocjenu i objašnjenja.</p>
     <button class="fcb primary" onclick="qzStart()">Započni kviz →</button>
   </div>\`;
 }
@@ -4299,7 +4253,7 @@ function qzEnd(el){
   let grade,msg,ico;
   if(pct>=90){grade='ODLIČAN';msg='Spreman/na si za maturu iz H15.';ico='🏆';}
   else if(pct>=75){grade='VRLO DOBAR';msg='Solidno znanje. Provjeri pogreške u Pojmovniku.';ico='💪';}
-  else if(pct>=60){grade='DOBAR';msg='Ponoviti: 5 dijelova pripovijetke i protorealistički kontekst.';ico='📚';}
+  else if(pct>=60){grade='DOBAR';msg='Ponoviti: 5 nastavnih cjelina i protorealistički kontekst.';ico='📚';}
   else if(pct>=45){grade='DOVOLJAN';msg='Osnove su tu — trebaš više vježbe.';ico='🔁';}
   else{grade='NEDOVOLJAN';msg='Vrati se na Teoriju i ponovi korak po korak.';ico='🎯';}
 
@@ -4378,7 +4332,7 @@ function cpUpdateProgress(){
     let msg;
     if(pct===100)msg='<strong>Kompletan!</strong> Sve je savladano — spreman/na si za maturu.';
     else if(pct>=70)msg='<strong>Odlično!</strong> Neoznačene tvrdnje su tvoje slabe točke — fokusiraj se na njih.';
-    else if(pct>=40)msg='<strong>Napredak!</strong> Nastavak: provjeri 5 dijelova i Esej alat za neoznačene stavke.';
+    else if(pct>=40)msg='<strong>Napredak!</strong> Nastavak: provjeri 5 nastavnih cjelina i Esej alat za neoznačene stavke.';
     else msg='Još je posla. Počni s Teorijom (Tab 0) i prođi sve sekcije.';
     sumTxt.innerHTML=msg;
   }
@@ -4528,8 +4482,8 @@ const MATCH_DATA={
   easy:[
     {a:'Lovro',b:'Glavni lik — seoski intelektualac'},
     {a:'August Šenoa',b:'Pripovjedač i Lovrin cimer u Pragu'},
-    {a:'Malvina',b:'Grofova kći — prva ljubav, odbija Lovru'},
-    {a:'Anđelija',b:'Posljednja ljubav — odustaje zbog spletki'},
+    {a:'Malvina',b:'Vlastelinova kći — Lovro je upozna dok je bogoslov'},
+    {a:'Anđelija',b:'Lovrina zaručnica kojoj stric zabrani brak'},
   ],
   // MEDIUM — Stilska sredstva i tehnike s primjerima
   medium:[
@@ -4645,12 +4599,12 @@ const FC_DATA=[
   {t:'Vijenac',d:'Glavni časopis Šenoinog doba. Šenoa urednik od 1874. Tu objavljen Prijan Lovro 1873.',kat:'zanr'},
   {t:'Uokvirena pripovijetka',d:'Priča u priči. Šenoa (okvir, berba) priča udovici o Lovri. Klasična europska tehnika.',kat:'tehnika'},
   {t:'Retrospekcija',d:'Pripovijedanje prošlih događaja. Šenoa priča o Lovri koji je već mrtav — gradi tragičnu napetost.',kat:'tehnika'},
-  {t:'Pripovjedač-svjedok',d:'Šenoa nije sveznajući — on je svjedok i prijatelj. Realistička pozicija, ne moralni sudac.',kat:'tehnika'},
+  {t:'Pripovjedač-svjedok',d:'Lovrin prijatelj iz Praških dana pripovijeda u prvome licu. Vijest o smrti i okolnostima prenosi prema riječima pravnika iz Postojne.',kat:'tehnika'},
   {t:'Lovro',d:'Glavni lik. Inteligentan seoski idealist, ljubitelj poezije. Bori se i gubi u ratu s malograđanskim društvom.',kat:'likovi'},
-  {t:'Šenoa (u djelu)',d:'Pripovjedač, Lovrin cimer u Pragu. Razborit, savjetnik, svjedok njegove propasti.',kat:'likovi'},
-  {t:'Malvina',d:'Grofova kći, prva ljubav. Odbija Lovru zbog klasnog porijekla — simbol nepremostivih staleških granica.',kat:'likovi'},
+  {t:'Pripovjedač',d:'Lovrin prijatelj i sustanar u Pragu. Upozorava ga na nejasan miraz, a završetak priče saznaje od pravnika iz Postojne.',kat:'likovi'},
+  {t:'Malvina',d:'Vlastelinova kći koju Lovro upozna dok je bogoslov. U razgovoru spominje crnu haljinu kao prepreku ljubavi.',kat:'likovi'},
   {t:'Minka',d:'Bogata (naizgled) djevojka u Pragu. Lovro je razmatra radi miraza. Šenoa otvara oči — otac ima 6 djece.',kat:'likovi'},
-  {t:'Anđelija',d:'Posljednja Lovrina ljubav. Odustaje zbog malograđanskih spletki. Lovro se ubija pred njom.',kat:'likovi'},
+  {t:'Anđelija',d:'Voli Lovru i pokušava ishoditi dopuštenje za brak. Stric i skrbnik zabrani udaju nakon anonimnoga pisma.',kat:'likovi'},
   {t:'Realizam',d:'Europski književni pokret 2. polovice 19. st. Vjeran prikaz svakodnevnog života, psihologija, društvena kritika.',kat:'realizam'},
   {t:'Protorealizam',d:'Prijelazna faza romantizam-realizam. Realističke teme + romantičarska stilska sredstva. Šenoa = utemeljitelj.',kat:'realizam'},
   {t:'Psihosocijalni kontrasti',d:'Šenoin ključ djela: glavni želja-mogućnost; sporedni grad-selo, duhovno-svjetovno, bogatstvo-siromaštvo.',kat:'realizam'},
@@ -4658,7 +4612,7 @@ const FC_DATA=[
   {t:'Otac hrv. realizma',d:'Šenoin nadimak. Postavlja temelje hrv. realizmu — psihologija, društvena kritika, vjerodostojnost.',kat:'senoa'},
   {t:'Ante Kovačić — U registraturi',d:'Realist nakon Šenoe. Tema slična Lovri — propast seoskog intelektualca u gradu, ali oštrija kritika.',kat:'autori'},
   {t:'Vjenceslav Novak — Posljednji Stipančići',d:'Realist 1899. djelo za čitanje. Propast hrv. građanske obitelji.',kat:'autori'},
-  {t:'„Boj se onoga..." vs. „Bio je veliki idealist..."',d:'Mažuranić = romantizam, kletva u stihu. Šenoa = realizam, karakterizacija u prozi. Stilska razlika preporod-realizam.',kat:'kontekst'},
+  {t:'Usporedba stihova i proznoga dijaloga',d:'U Mažuranića obrati pozornost na stih, a u Šenoe na karakterizaciju u razgovoru Lovre i kanonika.',kat:'tehnika'},
 ];
 
 var H15_DRILL_FC_CARDS = FC_DATA.map(function(item){
@@ -4848,9 +4802,9 @@ function fcNav(dir){
 ═══════════════════════════════════ */
 const SC_QS = [
   {q: 'Znam godinu i mjesto objave Prijana Lovre (1873., časopis Vijenac).', k: 'kontekst'},
-  {q: 'Mogu opisati strukturu pripovijetke (uokvirena, 5 dijelova) i što je uvodni okvir.', k: 'struktura'},
+  {q: 'Mogu opisati strukturu pripovijetke (uokvirena, 5 nastavnih cjelina) i što je uvodni okvir.', k: 'struktura'},
   {q: 'Razumijem protorealizam — kako se realistički i romantičarski elementi spajaju u djelu.', k: 'žanr'},
-  {q: 'Mogu opisati glavne likove (Lovro, Šenoa-pripovjedač, Malvina, Minka, Anđelija, roditelji) i njihove funkcije.', k: 'likovi'},
+  {q: 'Mogu opisati glavne likove (Lovro, pripovjedač, Malvina, Minka, Anđelija, roditelji) i njihove funkcije.', k: 'likovi'},
   {q: 'Znam kontekst Šenoinog doba: Vijenac, povijesni romani, „otac hrv. realizma", utjecaj na generaciju realista.', k: 'kontekst'}
 ];
 
@@ -4894,9 +4848,9 @@ scRender();
 ═══════════════════════════════════ */
 const CL_ITEMS = [
   'Znam godinu i mjesto objave Prijana Lovre (1873., Vijenac).',
-  'Razumijem strukturu pripovijetke — uokvirena priča s 5 dijelova (Okvir → Djetinjstvo → Škola → Prag → Tragedija).',
+  'Razumijem strukturu pripovijetke — uokvirena priča obrađena u pet nastavnih cjelina (Okvir → Djetinjstvo → Škola → Prag → Tragedija).',
   'Razumijem što je protorealizam i mogu prepoznati realističke i romantičarske elemente u djelu.',
-  'Mogu opisati glavne likove: Lovro, Šenoa-pripovjedač, Malvina, Minka, Anđelija, kanonik, otac, udovica Hrvatica.',
+  'Mogu opisati glavne likove: Lovro, pripovjedač, Malvina, Minka, Anđelija, kanonik, otac, udovica Hrvatica.',
   'Razumijem tehniku uokvirene pripovijetke i retrospektivne naracije — i zašto ih Šenoa koristi.',
   'Mogu identificirati psihosocijalne kontraste: želja ↔ mogućnost, grad ↔ selo, ideal ↔ stvarnost, bogatstvo ↔ siromaštvo.',
   'Znam zašto se djelo zove „praška novela" i „Werther hrvatske književnosti".',
@@ -4973,139 +4927,139 @@ function cpWriterUpdate(){
 const CIT_DATA2 = [
   // === I. UVODNI OKVIR (6) ===
   {cat:'okvir',napamet:true,
-   text:'Jednoga mutnoga popodneva bilo se skupilo baš vrlo društvance. Župnik, velik politik; sudac, bijesan voćar; sudinja, dobra duša premda ponešto spore pameti...',
-   meta:'— Šenoa, <em>Prijan Lovro</em>, I. Uvodni okvir · Galerija seoskog društva s blagom ironijom'},
+   text:'„Jednoga mutnoga popodneva bilo se skupilo baš vrlo društvance.”',
+   meta:'Izvornik, uvodni okvir, PDF str. 2. Dolazak susjednog društva.'},
   {cat:'okvir',
-   text:'Neka lijepa, crnooka mlada gospođa u crno zavita, udova susjednoga vlastelina, kako mi poslije rekoše.',
-   meta:'— Šenoa, <em>Prijan Lovro</em>, I. Uvodni okvir · Karakterizacija udovice Hrvatice — ključna slušateljica'},
+   text:'„neka lijepa, crnooka mlada gospođa u crno zavita, udova susjednoga vlastelina, kako mi poslije rekoše.”',
+   meta:'Izvornik, uvodni okvir, PDF str. 2. Portret slušateljice.'},
   {cat:'okvir',
-   text:'Velečasni gospodin župnik stao je naširoko razvijati Napoleonove misli, poglaviti gospodin sudac dokazivao ushićenim glasom kako mu je rodila kruška...',
-   meta:'— Šenoa, <em>Prijan Lovro</em>, I. Uvodni okvir · Socijalna ironija u prikazu seoskog društva'},
+   text:'„Velečasni gospodin župnik stao je naširoko razvijati Napoleonove misli”',
+   meta:'Izvornik, uvodni okvir, PDF str. 2. Ironija salonskoga razgovora.'},
   {cat:'okvir',
-   text:'Na sreću ne stajaše dvor moga pobratima na osami, bijaše susjeda dosta i kako je moj prijatelj bio veseljak...',
-   meta:'— Šenoa, <em>Prijan Lovro</em>, I. Uvodni okvir · Atmosfera berbe — društveni prostor za pripovijedanje'},
+   text:'„Na sreću ne stajaše dvor moga pobratima na osami”',
+   meta:'Izvornik, uvodni okvir, PDF str. 2. Prostor pripovjednoga okvira.'},
   {cat:'okvir',
-   text:'Pripovijetka započinje okvirnom pričom u kojoj pripovjedač August Šenoa dolazi na selo tijekom berbe.',
-   meta:'— Strukturna analiza · I. Uvodni okvir uspostavlja autoritet pripovjedača-svjedoka'},
+   text:'Prijatelj, vlastelin, poziva pripovjedača na berbu. Kiša zadržava društvo u kući.',
+   meta:'Parafraza. Početak okvirne pripovijesti.'},
   {cat:'okvir',
-   text:'Kroz razgovor s udovicom Hrvaticom o književnosti stvara se prirodan uvod u glavnu priču o Lovri.',
-   meta:'— Strukturna analiza · Kritika hrv. književnosti kroz dijalog s udovicom · Uvod glavne priče'},
+   text:'Razgovor s udovicom o hrvatskoj književnosti potakne pripovjedača da ispriča Lovrinu sudbinu.',
+   meta:'Parafraza. Povod unutarnje pripovijesti.'},
 
   // === II. DJETINJSTVO (5) ===
   {cat:'djetinjstvo',
-   text:'On je svoj život podigao od siromašnog seljaka pa sve do učenog čovjeka.',
-   meta:'— Sinteza Lovrinog uspona · Tema društvene mobilnosti kroz obrazovanje'},
+   text:'Lovro je rođen u seljačkoj obitelji kod Postojne. Školovanje otvara mogućnost društvenoga uspona.',
+   meta:'Parafraza. Obrazovanje i podrijetlo.'},
   {cat:'djetinjstvo',
-   text:'Dolazi iz siromašne obitelji i živi na selu. Roditelji mu žele omogućiti bolji život od onog koji su oni imali pa mu predlažu da postane svećenik.',
-   meta:'— Karakterizacija Lovre · Roditeljska žrtva i institucionalni put svećenstva'},
+   text:'Lovrini roditelji nadaju se da će postati svećenik. Šalju ga na školovanje kumu zvonaru u Ljubljanu.',
+   meta:'Parafraza. Roditeljska očekivanja.'},
   {cat:'djetinjstvo',
-   text:'Likovi: Lovro, August, kanonik, otac, majka, sestra, svak, Malvina, Anđelija, Minka sa obitelji...',
-   meta:'— Popis glavnih likova djela · Lovro u središtu obiteljske mreže'},
+   text:'Lovro, roditelji, sestra Kata i njezin muž, kum zvonar i stariji kanonik pomažu razumjeti Lovrin rani život.',
+   meta:'Parafraza. Obitelj i školovanje.'},
   {cat:'djetinjstvo',
-   text:'Šenoa kroz lik Lovre progovara o važnosti obrazovanja i osobnog integriteta.',
-   meta:'— Tematska interpretacija · Obrazovanje kao centralni motiv djela'},
+   text:'Obrazovanje Lovri otvara nove mogućnosti, ali ga i dovodi pred teške odluke.',
+   meta:'Parafraza. Obrazovanje kao motiv.'},
   {cat:'djetinjstvo',
-   text:'Siromaštvo predstavlja prepreku koja ograničava mogućnosti napredovanja u društvu.',
-   meta:'— Socio-ekonomska tematika · Prva strukturna prepreka za Lovru'},
+   text:'Nedostatak novca i društvenih veza ograničava Lovrine mogućnosti.',
+   meta:'Parafraza. Društveni uvjeti uspona.'},
 
   // === III. ŠKOLA / MALVINA (6) ===
   {cat:'skola',napamet:true,
-   text:'Bio je veliki intelektualac i idealist, jednakost i sloboda bili su njegovi ideali u koje je vjerovao.',
-   meta:'— Karakterizacija Lovre · Ideološki temelj lika · Razlog tragedije'},
+   text:'„Bolje da budeš valjan svjetovnjak negoli nevrijedan svećenik.”',
+   meta:'Izvornik, razgovor u sjemeništu, PDF str. 9. Kanonik podupire Lovrinu odluku.'},
   {cat:'skola',
-   text:'Kada se školovao za svećenika uvidio je da to nije za njega jer je svećenstvo sputavalo njegov slobodni duh.',
-   meta:'— Karakterizacija Lovre · Sukob slobodoumnosti i institucionalne discipline'},
+   text:'Lovro kao bogoslov otvoreno razgovara s kanonikom o tome zašto ne može prihvatiti svećenički poziv.',
+   meta:'Parafraza. Osobni izbor i roditeljska očekivanja.'},
   {cat:'skola',
-   text:'Imao je veće ambicije od stvarnosti u kojoj ih nije mogao ostvariti.',
-   meta:'— Tragična formula · Nesrazmjer želje i mogućnosti — glavni Šenoin kontrast'},
+   text:'Lovrova očekivanja stalno se sudaraju s mogućnostima koje mu nude novac i društvene veze.',
+   meta:'Parafraza. Nesrazmjer želje i mogućnosti.'},
   {cat:'skola',
-   text:'Volio je čitati poeziju, iako sam nije pisao pjesme.',
-   meta:'— Karakterizacija Lovre · Prijemljiv za književnost, ne kreativni autor — receptivni intelektualac'},
+   text:'Lovro u sjemeništu čita Tomu od Kempisa i Prešernove sonete, a zaokuplja ga i Petrarka.',
+   meta:'Parafraza. Različiti književni utjecaji.'},
   {cat:'skola',
-   text:'Odustao je od svećenstva i postao je učitelj jednom mladom grofu.',
-   meta:'— Životni preokret · Druga karijera nakon prve odluke'},
+   text:'Kanonik pomaže Lovri nakon izlaska iz sjemeništa. Lovro postaje privatni učitelj grofova sina.',
+   meta:'Parafraza. Životni preokret.'},
   {cat:'skola',
-   text:'Iako ga je grofova obitelj primila s jednakosti i toplinom, nikako se nije mogao uklopiti jer se osjećao kao da je obilježen zbog svog seoskog podrijetla.',
-   meta:'— Psihološka karakterizacija · Internalizirana klasna stigma — nije objektivna nego subjektivna'},
+   text:'Grof ga prima kao učitelja, iako dio okoline zazire od njegova izlaska iz sjemeništa.',
+   meta:'Parafraza. Društvene predrasude.'},
 
   // === IV. PRAG / MINKA (6) ===
   {cat:'prag',napamet:true,
-   text:'Lovro je u Pragu upoznao djevojku po imenu Minka, kroz razgovor je doznao da je ona bogata a to je upravo njemu trebalo, bogata djevojka koja će izbaviti njegove roditelje iz dugova.',
-   meta:'— Šenoa, <em>Prijan Lovro</em>, IV. Prag · Lovrova moralna kriza · Tema novca vs. ljubavi'},
+   text:'„U njegovim rukama. Minkin otac ima više djece, ima šestero djece”',
+   meta:'Izvornik, razgovor o mirazu, PDF str. 27. Pripovjedač dovodi u pitanje Lovrina očekivanja.'},
   {cat:'prag',
-   text:'I on je imao na umu da se oženi tom djevojkom sve dok mu Šenoa nije otvorio oči i rekao da je to stara usidjelica koja neće donijeti miraz udajom...',
-   meta:'— Šenoa, <em>Prijan Lovro</em>, IV. Prag · Šenoa kao razboriti svjedok i savjetnik'},
+   text:'Pripovjedač Lovru upozorava da nema jasnoga obećanja o mirazu, iako Minkini roditelji žure s vjenčanjem.',
+   meta:'Parafraza. Prijateljstvo i sumnja u računicu.'},
   {cat:'prag',
-   text:'Otac ima još šestero djece na koje treba podijeliti svoje bogatstvo.',
-   meta:'— Šenoa, <em>Prijan Lovro</em>, IV. Prag · Konkretna razloga zašto Minka nije rješenje'},
+   text:'Minkin otac kaže da će njegovu ostavštinu tek nakon njegove smrti podijeliti šestero djece. Lovri nudi godišnju potporu.',
+   meta:'Parafraza. Razjašnjenje financijskih uvjeta.'},
   {cat:'prag',
-   text:'Poslije tog saznanja Lovro je odustao od nje.',
-   meta:'— Šenoa, <em>Prijan Lovro</em>, IV. Prag · Lovro privremeno spašen od moralnog kompromisa'},
+   text:'Lovro raskida zaruke i Minki baca svadbeni vijenac pred noge.',
+   meta:'Parafraza. Rasplet epizode s Minkom.'},
   {cat:'prag',
-   text:'Nakon završenog trećeg tečaja sveučilišta Lovro odluči otići u Zlatni Prag.',
-   meta:'— Šenoa, <em>Prijan Lovro</em>, IV. Prag · Prag kao intelektualna meta'},
+   text:'Nakon studija u Beču i rada na hrvatskoj primorskoj gimnaziji Lovro odlazi u Prag dovršiti studij i položiti učiteljske ispite.',
+   meta:'Parafraza. Slijed školovanja i rada.'},
   {cat:'prag',
-   text:'Dok su jednog dana Lovro i Šenoa bili u jednoj kavani priđe im jedan debeli čovjek... savjetova mu neka ide u Split jer on pozna jednu mladu djevojku koja živi sa stricem a bogata je.',
-   meta:'— Šenoa, <em>Prijan Lovro</em>, IV. Prag · Debeli gospodin — satirična figura cinične praktičnosti'},
+   text:'Antun L., dalmatinski svećenik i profesor, u praškoj kavani spomene imućnu djevojku iz mjesta S. pod skrbi strica.',
+   meta:'Parafraza. Najava Anđelijine priče.'},
 
   // === V. TRAGEDIJA / ANĐELIJA (6) ===
   {cat:'tragedija',napamet:true,
-   text:'Saznavši tu vijest iz Anđelijinih usta, Lovro si je pred njom britvom prerezao grkljan.',
-   meta:'— Šenoa, <em>Prijan Lovro</em>, V. Tragedija · Vrhunac drame · Samoubojstvo pred voljenom osobom'},
+   text:'„Stric me ne da. Zaklinjala sam ga. Badava.”',
+   meta:'Izvornik, završni razgovor, PDF str. 31. Anđelija prenosi stričevu odluku.'},
   {cat:'tragedija',
-   text:'I tako je pripovjedač izgubio prijatelja, Anđelija ljubav, a čitatelji još jednom nadu u bilo koji uspjeh povezan s ljubavlju, završetkom školovanja i Hrvatskom.',
-   meta:'— Šenoa, <em>Prijan Lovro</em>, V. Tragedija · Trostruki gubitak — moralni epilog djela'},
+   text:'Pripovjedač saznaje za Lovrinu smrt od pravnika iz Postojne. Priča se zatim vraća u okvir i završava udovičinom reakcijom.',
+   meta:'Parafraza. Uokvireni završetak.'},
   {cat:'tragedija',
-   text:'Trebali su i oni pred oltar, no Anđeliju su upozorili da Lovro nema novaca i da je uvučen u ljubavni skandal.',
-   meta:'— Šenoa, <em>Prijan Lovro</em>, V. Tragedija · Malograđanske spletke kao oružje uništenja'},
+   text:'Anonimno pismo tvrdi da je Lovro propao i Anđelijom se ženi zbog novca. Stric zabrani brak, a Anđelija ga uzalud moli da promijeni odluku.',
+   meta:'Parafraza. Povod završnog događaja.'},
   {cat:'tragedija',
-   text:'Okrutna realistična novela, u kojoj je on glavni lik, donosi priču o još jednoj propasti još jednog intelektualca sa sela koji se bori i gubi u tzv. ratu s malograđanskim društvom.',
-   meta:'— Sinteza interpretacije · Žanrovska klasifikacija + tematska poanta'},
+   text:'Rasplet dovodi u vezu Lovrine dugove, nesiguran društveni položaj i gubitak mogućnosti braka.',
+   meta:'Parafraza. Društvena dimenzija tragedije.'},
   {cat:'tragedija',
-   text:'Plemenitaška djevojka ne prihvaća njegovu ljubav jer je seljak, u nevolji se želi oženiti bogatom djevojkom te ga zbog toga optužuju za pohlepnika, a on se ubije.',
-   meta:'— Sinteza tragične putanje · Tri prepreke koje vode u samoubojstvo'},
+   text:'Malvina spominje crnu haljinu, brak s Minkom propada zbog računice, a brak s Anđelijom zaustavlja njezin stric.',
+   meta:'Parafraza. Različite prepreke u trima odnosima.'},
   {cat:'tragedija',
-   text:'Eto nam prijana Lovre. Okrutna realistična novela.',
-   meta:'— Suvremena interpretacija · Klasifikacija djela kao realističke novele s okrutnim tonom'},
+   text:'Udovica nakon Lovrine priče priznaje da je njegov život vrijedan književne obrade.',
+   meta:'Parafraza. Završetak razgovora o književnosti.'},
 
   // === LOVRO — psihološka karakterizacija (4) ===
   {cat:'lovro',
-   text:'Lovro je glavni lik priče. Dolazi iz siromašne obitelji i živi na selu.',
-   meta:'— Karakterizacija · Glavni lik s preciziranim socijalnim porijeklom'},
+   text:'Lovro je rođen u seljačkoj obitelji kod Postojne. O svojoj mladosti govori pripovjedaču tijekom zajedničkoga života u Pragu.',
+   meta:'Parafraza. Podrijetlo i pripovjedna perspektiva.'},
   {cat:'lovro',
-   text:'Lovro - glavni je lik priče.',
-   meta:'— Strukturna napomena · Lovro u središtu unutarnje pripovijesti, Šenoa pripovjedač'},
+   text:'Pripovjedač poznaje Lovru iz Praga. O pojedinim događajima izvješćuje prema riječima drugih.',
+   meta:'Parafraza. Granice pripovjedačeva znanja.'},
   {cat:'lovro',
-   text:'Nije uspio upisati akademiju iako je to stvarno jako želio.',
-   meta:'— Tragična formula · Sustavni neuspjeh u institucionalnom putu'},
+   text:'Lovro sjajno položi prijamni za Orijentalnu akademiju u Beču, ali mjesto dobije drugi kandidat uz moćniju preporuku.',
+   meta:'Parafraza. Društvene veze i pristup zvanju.'},
   {cat:'lovro',
-   text:'Dosta pažnje je u noveli posvećeno karakterizaciji glavnog lika, kako vanjskoj (opisi Lovrinog izgleda i prostora u kojima obitava i živi), tako i unutarnjoj, psihološkoj.',
-   meta:'— Strukturna analiza · Šenoina protorealistička tehnika karakterizacije — vanjska + unutarnja'},
+   text:'Lovrovu vanjštinu dopunjuju njegovi razgovori s kanonikom i prijateljem te odluke o budućnosti.',
+   meta:'Parafraza. Vanjska i unutarnja karakterizacija.'},
 
   // === TEME / IDEJE (4) ===
-  {cat:'tema',napamet:true,
-   text:'Tema ovog djela je težnja čovjeka da se iz primitivne, seoske sredine uzdigne do ravnopravnog građanina.',
-   meta:'— Tematska formulacija · Glavna teza za bilo koji odgovor o djelu'},
-  {cat:'tema',napamet:true,
-   text:'Šenoa je fabulu gradio na psihosocijalnim kontrastima. Glavni kontrast je želja - mogućnost, a sporedni su grad - selo, duhovno - svjetovno, bogatstvo - siromaštvo.',
-   meta:'— Strukturni ključ djela · Šenoin svjesni kompozicijski princip'},
-  {cat:'tema',napamet:true,
-   text:'Inteligentan seoski mladić koji se bori i gubi u ratu s malograđanskim društvom.',
-   meta:'— Najsažetija definicija · Uvodna teza za odgovore'},
   {cat:'tema',
-   text:'Djelo kritizira društvene institucije koje guše individualni razvoj talentiranih pojedinaca.',
-   meta:'— Tematska interpretacija · Realistička socijalna kritika'},
+   text:'Lovro nastoji obrazovanjem i radom poboljšati vlastiti položaj i pomoći obitelji.',
+   meta:'Parafraza. Tematska sinteza.'},
+  {cat:'tema',
+   text:'Usporedi Lovrine želje s mogućnostima koje mu daju novac, obrazovanje i društvene veze.',
+   meta:'Parafraza. Strukturni kontrasti.'},
+  {cat:'tema',
+   text:'Lovrina priča prikazuje ambicioznog seoskog mladića koji ne uspijeva učvrstiti svoj društveni položaj.',
+   meta:'Parafraza. Sinteza interpretacije.'},
+  {cat:'tema',
+   text:'Pomoć koju Lovro dobiva od kanonika i grofa postoji uz prepreke koje mu postavljaju dugovi i pogodovanje.',
+   meta:'Parafraza. Ambivalentni učinci institucija.'},
 
   // === KONTEKST (3) ===
-  {cat:'kontekst',napamet:true,
-   text:'Šenoa je bio i utemeljitelj i najznačajniji predstavnik protorealizma. Upravo zato se ono i zove „Šenoino doba".',
-   meta:'— Književno-povijesna interpretacija · Šenoina pozicija u hrv. književnosti'},
   {cat:'kontekst',
-   text:'Ima odlike djela iz književnog realizma, ali i romantizma. Kombinacija ova dva književna smjera odlika je protorealizma.',
-   meta:'— Stilska klasifikacija · Definicija protorealizma kao spoja dvaju pokreta'},
+   text:'Šenoa je središnji pisac hrvatske književnosti u razdoblju koje se često naziva Šenoinim dobom.',
+   meta:'Parafraza. Književnopovijesni kontekst.'},
   {cat:'kontekst',
-   text:'Prijan Lovro pripovijetka je nazvana i „praška novela", nastala dok je Šenoa studirao u Pragu, napisana 1873. godine.',
-   meta:'— Bibliografska činjenica · Nadimak djela i okolnosti nastanka'},
+   text:'U pripovijetki se društveno uvjetovani događaji spajaju s patosom i snažnim osjećajima.',
+   meta:'Parafraza. Realistične i romantičarske značajke.'},
+  {cat:'kontekst',
+   text:'Prijan Lovro objavljen je 1873. u Viencu. Praški studentski život jedna je od važnih etapa pripovijesti.',
+   meta:'Parafraza. Bibliografska činjenica.'},
 ];
 
 let cit2Active = 'all';
@@ -5148,7 +5102,7 @@ function buildCitHTML(c, i){
         <div class="fq-text">\${c.text}</div>
         <div class="fq-meta">\${c.meta}</div>
       </div>
-      <button type="button" class="fq-copy" onclick="fqCopy(this,'\${safe(c.text)} — \${safe(c.meta.replace(/<[^>]+>/g,''))}')">⎘</button>
+      <button type="button" class="fq-copy" aria-label="Kopiraj zapis" onclick="fqCopy(this,'\${safe(c.text)} — \${safe(c.meta.replace(/<[^>]+>/g,''))}')">⎘</button>
     </div>\`;
 }
 
@@ -5181,8 +5135,8 @@ const POJM_DATA2 = [
   {kat:'tehnika',term:'Uokvirena pripovijetka',def:'<strong>Priča u priči</strong> — vanjski pripovjedač uvodi unutarnju pripovijest. U Prijanu Lovri: Šenoa (okvir, berba) priča udovici o Lovri (unutarnja priča). Klasična europska tehnika (Boccaccio, Chaucer, Goethe).'},
   {kat:'tehnika',term:'Okvirna priča',def:'<strong>Vanjski sloj uokvirene pripovijetke.</strong> U Prijanu Lovri: berba kod prijatelja vlastelina, susjedno društvo, udovica Hrvatica koja traži priču. Stvara <em>autoritet svjedoka</em>.'},
   {kat:'tehnika',term:'Retrospekcija',def:'<strong>Pripovijedanje prošlih događaja.</strong> Šenoa priča o Lovri koji je već mrtav — čitatelj zna kraj, raste tragična napetost kroz slutnju.'},
-  {kat:'tehnika',term:'Pripovjedač u 1. licu',def:'<strong>Šenoa kao Ja-pripovjedač.</strong> U Prijanu Lovri Šenoa je <em>sam pripovjedač</em>, ne sveznajući. Realističnu poziciju — svjedok, prijatelj, ne moralni sudac.'},
-  {kat:'tehnika',term:'Sveznajući pripovjedač',def:'Pripovjedač koji zna sve o likovima. Šenoa <em>nije</em> sveznajući u Prijanu Lovri — on je svjedok. To je realistička tehnika za razliku od romantičarske.'},
+  {kat:'tehnika',term:'Pripovjedač u 1. licu',def:'<strong>Lovrin prijatelj pripovijeda u prvome licu.</strong> Poznaje Lovrine praške dane iz vlastita iskustva, a dio životopisa i rasplet saznaje iz razgovora s drugima.'},
+  {kat:'tehnika',term:'Sveznajući pripovjedač',def:'Pripovjedač slobodno pristupa iskustvima i mislima likova. U Prijanu Lovri okvir naglašava ograničeno znanje prijatelja koji priču sastavlja iz više izvora.'},
   {kat:'tehnika',term:'Karakterizacija — vanjska',def:'<strong>Opisi izgleda, prostora, navike.</strong> U Prijanu Lovri: opisi Lovrinog izgleda, kavane u Pragu, seoskog dvora. Realistička tehnika.'},
   {kat:'tehnika',term:'Karakterizacija — unutarnja',def:'<strong>Psihološko ulaženje u lik.</strong> Lovrove dvojbe o Minki, osjećaj stigme kod grofa, moralna kriza. <em>Obilježje protorealizma.</em>'},
   {kat:'tehnika',term:'Unutarnji monolog',def:'<strong>Misli lika prikazane neposredno.</strong> Lovrove dileme o Anđeliji i Minki. Tehnika koja ulazi u modernu prozu (Krleža, Marinković).'},
@@ -5203,15 +5157,15 @@ const POJM_DATA2 = [
 
   // === LIKOVI / RADNJA (10) ===
   {kat:'likovi',term:'Lovro (Prijan Lovro)',def:'<strong>Glavni lik.</strong> Inteligentan seoski mladić, idealist, slobodouman. Voli poeziju (ne piše). <em>Tragični junak</em> — bori se i gubi u ratu s malograđanskim društvom.'},
-  {kat:'likovi',term:'August Šenoa (u djelu)',def:'<strong>Pripovjedač</strong>, Lovrin prijatelj i cimer u Pragu. Razborit, kritičan svjedok. <em>Lovrin glas razuma</em> — pokušava ga spasiti od greške s Minkom.'},
-  {kat:'likovi',term:'Malvina',def:'<strong>Grofova kći.</strong> Prva Lovrina ljubav. <em>Odbija ga zbog klasnog porijekla.</em> Simbol nepremostivih društvenih granica.'},
+  {kat:'likovi',term:'Pripovjedač',def:'<strong>Lovrin prijatelj i sustanar u Pragu.</strong> Upozorava ga da novac koji je vidio nije isto što i obećani miraz. O raspletu sluša priču pravnika iz Postojne.'},
+  {kat:'likovi',term:'Malvina',def:'<strong>Vlastelinova kći.</strong> Prva Lovrina ljubav. Ona govori o njegovoj crnoj haljini, a Lovro poslije i o staleškoj razlici.'},
   {kat:'likovi',term:'Minka',def:'<strong>Bogata (naizgled) djevojka u Pragu.</strong> Stara usidjelica. Lovro je razmatra radi miraza. Šenoa otkriva: otac ima 6 djece, podijeljeni imetak.'},
-  {kat:'likovi',term:'Anđelija',def:'<strong>Lovrova posljednja ljubav.</strong> Voli ga uzajamno, otac pristaje na brak. <em>Odustaje zbog malograđanskih spletki o Minki.</em> Pred njom Lovro počini samoubojstvo.'},
-  {kat:'likovi',term:'Kanonik',def:'<strong>Crkveni autoritet</strong> koji preuzima skrb nad mladim Lovrom za svećeničko obrazovanje. Razočaran kad Lovro odustane.'},
+  {kat:'likovi',term:'Anđelija',def:'<strong>Lovrova zaručnica.</strong> Stric i skrbnik nakon anonimnog pisma zabrani joj udaju. Ona ga moli da promijeni odluku i o zabrani izvijesti Lovru.'},
+  {kat:'likovi',term:'Kanonik',def:'<strong>Crkveni dostojanstvenik koji pomaže Lovri.</strong> Sasluša ga, podupre izlazak iz sjemeništa i posreduje pri zapošljavanju kod grofa.'},
   {kat:'likovi',term:'Lovrov otac',def:'<strong>Siromašan seljak.</strong> Tvrd, radišan; ulaže posljednje u Lovrino školovanje. Simbol seljačke ambicije za djecu.'},
-  {kat:'likovi',term:'Udovica Hrvatica',def:'<strong>Slušateljica priče u okviru.</strong> Lijepa, mlada, crnokosa, u crnini. Traži Šenou da ispriča priču. <em>Kritizira hrv. književnost.</em>'},
+  {kat:'likovi',term:'Udovica Hrvatica',def:'<strong>Slušateljica priče u okviru.</strong> Lijepa, mlada, crnooka, u crnini. Traži Šenou da ispriča priču. <em>Kritizira hrv. književnost.</em>'},
   {kat:'likovi',term:'Grof i obitelj',def:'<strong>Lovrini poslodavci.</strong> Lovro im je učitelj sina. Primaju ga s toplinom, ali se on sam ne uklapa zbog internalizirane stigme.'},
-  {kat:'likovi',term:'Debeli gospodin',def:'<strong>Satirični lik u Pragu.</strong> Savjetuje Lovri da ide u Split tražiti bogatu djevojku. <em>Predstavlja cinizam društva</em> — brak kao posao.'},
+  {kat:'likovi',term:'Antun L. (šjor Antonio)',def:'<strong>Dalmatinski svećenik i profesor.</strong> U praškoj kavani spomene imućnu sirotu u dalmatinskom gradu S. Poslije upravo on treba vjenčati Lovru i Anđeliju.'},
 
   // === REALIZAM (10) ===
   {kat:'realizam',term:'Realizam',def:'<strong>Europski književni pokret 2. polovice 19. st.</strong> Cilj: vjeran prikaz svakodnevnog života, psihologija likova, društvena kritika. Nasljeđuje romantizam.'},
@@ -5220,7 +5174,7 @@ const POJM_DATA2 = [
   {kat:'realizam',term:'Psihološka karakterizacija',def:'<strong>Realistička tehnika</strong> — ulaženje u unutarnji život lika, prikaz dvojbi, motiva, strahova. U Prijanu Lovri: Lovrove dvojbe o Minki.'},
   {kat:'realizam',term:'Društvena kritika',def:'<strong>Obilježje realizma</strong> — analiza i kritika socijalnih nejednakosti, institucija, klasnih odnosa. Šenoa kritizira <em>malograđansko hrv. društvo 19. st.</em>'},
   {kat:'realizam',term:'Vjerodostojnost',def:'<strong>Realistička vrijednost</strong> — likovi i situacije moraju biti uvjerljivi, životni. Lovro je baziran na stvarnoj osobi (Šenoinom cimeru).'},
-  {kat:'realizam',term:'Tipizacija',def:'<strong>Lik kao društveni tip</strong> — predstavlja širi sloj/kategoriju. Lovro = tip seoskog intelektualca. Kanonik = tip crkvene institucije. Debeli gospodin = tip cinika.'},
+  {kat:'realizam',term:'Tipizacija',def:'Lik može predstavljati širi društveni sloj. Lovro je primjer obrazovanog mladića sa sela, a priča mu daje i vlastite proturječne želje i odluke.'},
   {kat:'realizam',term:'Detaljnost / detaljizam',def:'<strong>Realistička tehnika</strong> — kroz konkretni detalj se ostvaruje stvarnost. Šenoa: detaljni opisi seoskog dvora, praške kavane, Lovrinog izgleda.'},
   {kat:'realizam',term:'Pripovjedač-svjedok',def:'<strong>Realistička pozicija</strong> — pripovjedač nije sveznajući, nego svjedok. Šenoa u Prijanu Lovri = prijatelj koji svjedoči, ne moralni sudac.'},
   {kat:'realizam',term:'Socijalna mobilnost',def:'<strong>Tema realizma</strong> — pokušaj uspona iz nižeg sloja u viši. Lovro želi biti „ravnopravni građanin" — i propada u tom pokušaju.'},
@@ -6144,7 +6098,7 @@ export default function H15Chapter() {
       chapterId="H15"
       bodyHtml={BODY_HTML}
       stylesCss={STYLES_CSS}
-      scriptsJs={SCRIPTS_JS}
+      scriptsJs={SCRIPTS_JS + DIJAGNOSTIKA}
     />
   );
 }

@@ -47,28 +47,8 @@ import { html as engVisaP20Html } from './poglavlje20'
 // Blok 6 (P19–P20): Finalni prep
 // ─────────────────────────────────────────────────────────────────────────────
 
-export const ENG_VISA_POGLAVLJA_META = [
-  { id: 'poglavlje-01', broj: 1,  blok: 1, blokNaziv: 'Uvod i orijentacija', kategorija: 'Uvod i orijentacija', naslov: 'Engleski na državnoj maturi', opis: 'Struktura ispita · bodovanje · strategija pristupa', implemented: true },
-  { id: 'poglavlje-02', broj: 2,  blok: 1, blokNaziv: 'Uvod i orijentacija', kategorija: 'Uvod i orijentacija', naslov: 'Kako koristiti skriptu', opis: 'Redoslijed učenja · drillovi · plan i navike', implemented: true },
-  { id: 'poglavlje-03', broj: 3,  blok: 2, blokNaziv: 'Gramatika',           kategorija: 'Gramatika',     naslov: 'Vremena koja se miješaju', opis: 'Simple i Continuous · Present Perfect · budućnost', implemented: true },
-  { id: 'poglavlje-04', broj: 4,  blok: 2, blokNaziv: 'Gramatika',           kategorija: 'Gramatika',     naslov: 'Perfect vremena', opis: 'Present Perfect Simple i Continuous · Past Perfect · for/since', implemented: true },
-  { id: 'poglavlje-05', broj: 5,  blok: 2, blokNaziv: 'Gramatika',           kategorija: 'Gramatika',     naslov: 'Conditionals', opis: 'Zero, First, Second, Third, Mixed · inverzija', implemented: true },
-  { id: 'poglavlje-06', broj: 6,  blok: 2, blokNaziv: 'Gramatika',           kategorija: 'Gramatika',     naslov: 'Passive i Reported Speech', opis: 'Pasiv po vremenima · backshift · reporting verbs', implemented: true },
-  { id: 'poglavlje-07', broj: 7,  blok: 2, blokNaziv: 'Gramatika',           kategorija: 'Gramatika',     naslov: 'Modali, članovi, kvantifikatori', opis: 'Modal + have · a/an/the · some/any · few/little', implemented: true },
-  { id: 'poglavlje-08', broj: 8,  blok: 2, blokNaziv: 'Gramatika',           kategorija: 'Gramatika',     naslov: 'Prijedlozi, linkeri, relative clauses', opis: 'at/in/on · although/despite · who/which/whose', implemented: true },
-  { id: 'poglavlje-09', broj: 9,  blok: 3, blokNaziv: 'Use of English',      kategorija: 'Use of English',naslov: 'Word formation', opis: 'Sufiksi · prefiksi · nepravilna tvorba (dodatna vježba)', implemented: true },
-  { id: 'poglavlje-10', broj: 10, blok: 3, blokNaziv: 'Use of English',      kategorija: 'Use of English',naslov: 'Dopunjavanje ponuđenim riječima', opis: 'Čitanje · 8 praznina · zajednički popis riječi', implemented: true },
-  { id: 'poglavlje-11', broj: 11, blok: 3, blokNaziv: 'Use of English',      kategorija: 'Use of English',naslov: 'Key word transformation', opis: 'Preoblikovanje rečenica (dodatna vježba)', implemented: true },
-  { id: 'poglavlje-12', broj: 12, blok: 3, blokNaziv: 'Use of English',      kategorija: 'Use of English',naslov: 'Multiple choice cloze', opis: 'Kolokacije · bliskoznačnice · frazalni glagoli', implemented: true },
-  { id: 'poglavlje-13', broj: 13, blok: 4, blokNaziv: 'Writing',             kategorija: 'Writing',       naslov: 'Esej — argumentacija', opis: 'Raspravljački esej 200–250 riječi · struktura · linkeri', implemented: true },
-  { id: 'poglavlje-14', broj: 14, blok: 4, blokNaziv: 'Writing',             kategorija: 'Writing',       naslov: 'Esej — bodovanje i greške', opis: 'Ljestvica 4 × 5 · broj riječi · anotiran esej', implemented: true },
-  { id: 'poglavlje-15', broj: 15, blok: 4, blokNaziv: 'Writing',             kategorija: 'Writing',       naslov: 'E-mail i formalno pismo', opis: 'Registar · otvaranje i zatvaranje (dodatna vježba)', implemented: true },
-  { id: 'poglavlje-16', broj: 16, blok: 4, blokNaziv: 'Writing',             kategorija: 'Writing',       naslov: 'Članak i recenzija', opis: 'Hook · evaluacija · preporuka (dodatna vježba)', implemented: true },
-  { id: 'poglavlje-17', broj: 17, blok: 5, blokNaziv: 'Reading i Listening', kategorija: 'Reading i Listening', naslov: 'Reading i listening — strategija', opis: 'Skimming · scanning · povezivanje i umetanje rečenica', implemented: true },
-  { id: 'poglavlje-18', broj: 18, blok: 5, blokNaziv: 'Reading i Listening', kategorija: 'Reading i Listening', naslov: 'Reading — tipovi pitanja', opis: 'Višestruki izbor · distraktori · parafraza', implemented: true },
-  { id: 'poglavlje-19', broj: 19, blok: 6, blokNaziv: 'Finalni prep',        kategorija: 'Finalni prep',        naslov: 'Vokabular i frazalni glagoli', opis: 'Frazalni glagoli · kolokacije · lažni prijatelji', implemented: true },
-  { id: 'poglavlje-20', broj: 20, blok: 6, blokNaziv: 'Finalni prep',        kategorija: 'Finalni prep',        naslov: 'Završna priprema', opis: 'Plan za dan ispita · kartice · checklist', implemented: true },
-]
+import { ENG_VISA_POGLAVLJA_META } from './meta'
+export { ENG_VISA_POGLAVLJA_META }
 
 export const ENG_VISA_RAZINA = {
   id: 'visa',

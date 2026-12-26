@@ -89,7 +89,7 @@ const predmetPsihologije = {
   ],
 
   maturaPattern:
-    'Područje A nosi 8 od 54 boda. Prvi zadatci u ispitu redovito traže prepoznavanje čimbenika, cilja ili grane na kratkom primjeru. Zadatak 40 (3 boda) u obama ljetnim rokovima 2022. i 2026. tražio je tri grane i istraživački problem za svaku od njih, a 2025. (drugi rok) obilježja znanstvenoga pristupa.',
+    'Prema katalogu, područje A nosi 8 od 54 boda. Na kratkom primjeru prepoznaj čimbenik, cilj ili granu. Za produženi odgovor uvježbaj tri grane s istraživačkim problemom za svaku te obilježja znanstvenoga pristupa.',
 
   taskPatterns: [
     {
@@ -206,7 +206,7 @@ const metodeIstrazivanja = {
   theory: [
     {
       heading: 'Usporedba metoda',
-      content: 'Za svaku metodu nauči po jednu prednost i jedan nedostatak: to je najčešći oblik pitanja višestrukoga izbora iz ovoga gradiva.',
+      content: 'Za svaku metodu nauči po jednu prednost i jedan nedostatak.',
       table: {
         headers: ['Metoda', 'Prednost', 'Nedostatak'],
         rows: [
@@ -240,7 +240,7 @@ const metodeIstrazivanja = {
   ],
 
   maturaPattern:
-    'Korelacija se spominje u svih 10 ispita od 2022. do 2026. Najčešće trebaš odrediti najjaču ili najslabiju povezanost, imenovati vrstu korelacije ili prepoznati metodu iz opisa. Zadatak 40 tražio je 2023. tri metode primijenjene na isti problem, a 2024. tumačenje triju grafova korelacije.',
+    'Odredi najjaču ili najslabiju povezanost, imenuj vrstu korelacije ili prepoznaj metodu iz opisa. Za produženi odgovor uvježbaj tri metode primijenjene na isti problem i tumačenje grafova korelacije.',
 
   taskPatterns: [
     {
@@ -399,7 +399,7 @@ const nacrtIstrazivanja = {
   ],
 
   maturaPattern:
-    'Prvi kratki odgovor u ispitu (zadatak 28) redovito dolazi iz ovoga poglavlja: imenuj varijablu, formuliraj hipotezu ili objasni reprezentativan uzorak. U zadatku 40 tražili su se populacija i uzorak (2022.), grana, hipoteza i varijable (2023.), etička načela (2024.) te koraci istraživanja (2025. i 2026.).',
+    'Za kratki odgovor imenuj varijablu, formuliraj hipotezu ili objasni reprezentativan uzorak. Za produženi odgovor uvježbaj populaciju i uzorak, granu, hipotezu i varijable, etička načela te korake istraživanja.',
 
   taskPatterns: [
     {

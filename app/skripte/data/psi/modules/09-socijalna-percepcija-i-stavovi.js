@@ -61,7 +61,7 @@ const socijalnaPercepcija = {
   ],
 
   maturaPattern:
-    'Pogreške pri stvaranju dojma i atribucija pojavljuju se u 9 od 10 ispita od 2022. Zadatak je najčešće kratka priča i pitanje o nazivu pojave. Za neverbalnu komunikaciju na drugom roku 2023. trebalo je iz teksta izdvojiti primjere i objasniti što se njome izražava.',
+    'Uz kratku priču imenuj pogrešku pri stvaranju dojma ili vrstu atribucije. Za neverbalnu komunikaciju iz teksta izdvoji primjere i objasni što se njome izražava.',
 
   taskPatterns: [
     {
@@ -207,7 +207,7 @@ const stavoviIPredrasude = {
   ],
 
   maturaPattern:
-    'Stereotip ili predrasuda pojavljuju se u svih 10 ispita od 2022. Često se traži sastavnica stava iz izjave te razlika triju pojmova. Zadatak 44 tražio je na prvom roku 2022. sastavnice predrasude, a na drugom roku 2024. odnos predrasude i diskriminacije te dva načina suzbijanja.',
+    'Prepoznaj sastavnicu stava iz izjave i razlikuj stav, stereotip i predrasudu. Za produženi odgovor uvježbaj sastavnice predrasude, odnos predrasude i diskriminacije te dva načina suzbijanja.',
 
   taskPatterns: [
     {
@@ -360,7 +360,7 @@ const sukobiIEmocionalna = {
   ],
 
   maturaPattern:
-    'Emocionalna inteligencija najčešće se ispituje izborom najboljega odgovora u konfliktnoj situaciji. Tražili su se i strategija iz modela dvostruke brige (2026.), Sherif (2024.), asertivnost kao kratki odgovor (2024.) te najbolji način smanjenja sukoba dviju skupina.',
+    'Emocionalnu inteligenciju uvježbaj izborom najboljega odgovora u konfliktnoj situaciji. Ponovi i model dvostruke brige, Sherifov pokus, asertivnost te smanjenje sukoba dviju skupina.',
 
   taskPatterns: [
     {

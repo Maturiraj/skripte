@@ -217,7 +217,7 @@ const modeliInteligencije = {
   ],
 
   maturaPattern:
-    'Cattellov model pojavljuje se u 7 od 10 ispita od 2022., pa je najvažniji. Na drugom roku 2022. trebalo je imenovati krivulje na grafu i opisati njihov tijek po razdobljima (3 boda). Ostali se modeli ispituju prepoznavanjem na primjeru osobe ili zadatka.',
+    'Za Cattellov model imenuj krivulje na grafu i opiši njihov tijek po razdobljima. Ostale modele prepoznaj na primjeru osobe ili zadatka.',
 
   taskPatterns: [
     {

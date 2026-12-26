@@ -57,7 +57,7 @@ const vrstePamcenja = {
   ],
 
   maturaPattern:
-    'Najčešći je oblik kratak odlomak iz romana ili intervjua uz pitanje o vrsti pamćenja; tako je bilo u 8 od 10 ispita od 2022. Zadatak 41 na drugom roku 2023. i drugom roku 2026. tražio je da se u jednom tekstu pronađu sve tri vrste dugoročnoga pamćenja.',
+    'Uz kratak odlomak iz romana ili intervjua odredi vrstu pamćenja. Uvježbaj i zadatak u kojemu u jednom tekstu tražiš sve tri vrste dugoročnoga pamćenja.',
 
   taskPatterns: [
     {
@@ -173,7 +173,7 @@ const zaboravljanjeIStrategije = {
   theory: [
     {
       heading: 'Uzroci zaboravljanja i kako im doskočiti',
-      content: 'Na drugom roku 2025. za 3 boda tražila su se tri uzroka i za svaki specifičan savjet. Uz svaki uzrok zato nauči i protumjeru.',
+      content: 'Produženi odgovor može tražiti tri uzroka i za svaki savjet. Uz svaki uzrok zato nauči i protumjeru.',
       table: {
         headers: ['Uzrok', 'Što se događa', 'Savjet'],
         rows: [
@@ -200,7 +200,7 @@ const zaboravljanjeIStrategije = {
   ],
 
   maturaPattern:
-    'Interferencija je najčešća tema: situacija iz života i pitanje je li proaktivna ili retroaktivna. Tražili su se i represija, mnemotehnika te vrijeme najbržega zaboravljanja. Zadatak 41 na drugom roku 2025. povezao je uzroke zaboravljanja sa savjetima za učenje.',
+    'Na situaciji iz života odredi je li interferencija proaktivna ili retroaktivna. Ponovi i represiju, mnemotehnike te vrijeme najbržega zaboravljanja. Za produženi odgovor poveži uzroke zaboravljanja sa savjetima za učenje.',
 
   taskPatterns: [
     {
@@ -349,7 +349,7 @@ const klasicnoUvjetovanje = {
   ],
 
   maturaPattern:
-    'Klasično uvjetovanje pojavljuje se u svih 10 ispita od 2022. do 2026. Pitanja višestrukoga izbora traže da odrediš što je u primjeru UP, NUP, UR ili NUR ili da imenuješ generalizaciju, odnosno diskriminaciju, a zadatak produženoga odgovora traži cijelu shemu.',
+    'U pitanjima višestrukoga izbora odredi što je u primjeru UP, NUP, UR ili NUR ili imenuj generalizaciju, odnosno diskriminaciju. Zadatak produženoga odgovora traži cijelu shemu.',
 
   taskPatterns: [
     {
@@ -512,7 +512,7 @@ const operantnoISocijalnoUcenje = {
   ],
 
   maturaPattern:
-    'Kod negativnog potkrepljenja obrati pozornost na opis posljedice. Ponašanje se javlja „kako bi se izbjeglo” nešto neugodno. Uvid se redovito opisuje pričom o izumitelju ili slaganju dijelova.',
+    'Kod negativnog potkrepljenja obrati pozornost na opis posljedice. Ponašanje se javlja „kako bi se izbjeglo” nešto neugodno. Uvid se može opisati pričom o izumitelju ili slaganju dijelova.',
 
   taskPatterns: [
     {

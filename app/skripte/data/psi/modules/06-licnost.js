@@ -53,7 +53,7 @@ const pristupiLicnosti = {
   ],
 
   maturaPattern:
-    'Zadatak 43 dva je puta tražio objašnjenje istoga ponašanja iz triju perspektiva: na prvom roku 2023. psihoanalitičke, socijalno-kognitivne i osobinske, a na drugom roku 2024. psihoanalitičke, osobinske i biheviorističke. U pitanjima višestrukoga izbora često se pita koje je pristupe najteže ili najlakše znanstveno provjeriti.',
+    'Zadatak 43 dva je puta tražio objašnjenje istoga ponašanja iz triju perspektiva: na prvom roku 2023. psihoanalitičke, socijalno-kognitivne i osobinske, a na drugom roku 2024. psihoanalitičke, osobinske i biheviorističke. Ponovi koje je pristupe najteže ili najlakše znanstveno provjeriti.',
 
   taskPatterns: [
     {
@@ -196,7 +196,7 @@ const osobineIIspitivanje = {
   ],
 
   maturaPattern:
-    'Najčešći je oblik opis osobe ili posla uz pitanje o položaju na dimenziji petofaktorskoga modela. Projektivne tehnike spominju se u 5 od 10 ispita od 2022., a uz njih se redovito vežu djeca i nesvjesni sadržaji.',
+    'Uz opis osobe ili posla odredi položaj na dimenziji petofaktorskoga modela. Projektivne tehnike poveži s nesvjesnim sadržajima.',
 
   taskPatterns: [
     {

@@ -62,7 +62,7 @@ const grupaIUtjecaj = {
   ],
 
   maturaPattern:
-    'Ovo je najplodnije poglavlje područja C. Konformizam i deindividuacija pojavljuju se u 9 od 10 ispita od 2022., a facilitacija ili inhibicija u 8. Na prvom roku 2024. zadatak 44 tražio je dva objašnjenja poslušnosti u Milgramovu eksperimentu i primjer iz života.',
+    'Na primjeru razlikuj konformizam, deindividuaciju te socijalnu facilitaciju i inhibiciju. Za produženi odgovor uvježbaj dva objašnjenja poslušnosti u Milgramovu eksperimentu i primjer iz života.',
 
   taskPatterns: [
     {
@@ -182,7 +182,7 @@ const uvjeravanje = {
   theory: [
     {
       heading: 'Dva puta uvjeravanja',
-      content: 'U višestrukom izboru redovito dobiješ četiri slogana i biraš onaj koji koristi zadani put.',
+      content: 'U višestrukom izboru možeš dobiti četiri slogana i birati onaj koji koristi zadani put.',
       table: {
         headers: ['', 'Središnji put', 'Periferni put'],
         rows: [
@@ -216,7 +216,7 @@ const uvjeravanje = {
   ],
 
   maturaPattern:
-    'Uvjeravanje se pojavljuje u 7 od 10 ispita od 2022., najčešće prepoznavanjem središnjega ili perifernoga puta u sloganu. Zadatak 44 na prvom roku 2023. tražio je svrhu persuazije i dva načina uvjeravanja u turističkoj reklami. Cijepljenje stavova bilo je kratki odgovor na drugom roku 2026.',
+    'Prepoznaj središnji ili periferni put u sloganu. Za produženi odgovor uvježbaj svrhu persuazije i dva načina uvjeravanja u reklami. Ponovi i cijepljenje stavova.',
 
   taskPatterns: [
     {
@@ -359,7 +359,7 @@ const prosocijalno = {
   ],
 
   maturaPattern:
-    'Efekt promatrača ili difuzija odgovornosti pojavljuju se u svih 10 ispita od 2022. Na prvom roku 2026. zadatak 44 tražio je definiciju efekta promatrača i dva razloga na zadanom primjeru, a na drugom roku 2025. teorije pomaganja. Altruizam je čest kratki odgovor.',
+    'Za produženi odgovor uvježbaj definiciju efekta promatrača, dva razloga na zadanom primjeru i teorije pomaganja. Ponovi i pojam altruizma.',
 
   taskPatterns: [
     {

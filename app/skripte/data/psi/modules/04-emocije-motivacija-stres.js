@@ -46,7 +46,7 @@ const emocije = {
     },
     {
       heading: 'Utjecaj emocija na druge procese',
-      content: 'Emocije su povezane s cijelim psihičkim životom, zato zadatci često pitaju na koji proces djeluju.',
+      content: 'Emocije su povezane s cijelim psihičkim životom, zato zadatci mogu pitati na koji proces djeluju.',
       table: {
         headers: ['Proces', 'Utjecaj', 'Primjer'],
         rows: [
@@ -213,7 +213,7 @@ const motivacija = {
   ],
 
   maturaPattern:
-    'Maslowljeva hijerarhija pojavljuje se u 8 od 10 ispita od 2022. Često se uz odlomak iz biografije ili filma pita koja je potreba zadovoljena. Zadatak 42 na prvim rokovima 2022. i 2024. tražio je tri potrebe s dokazima iz teksta, a 2025. aktivnosti za autonomiju, kompetenciju i povezanost.',
+    'Uz odlomak iz biografije ili filma može se pitati koja je potreba zadovoljena. Uvježbaj i produženi odgovor: tri potrebe s dokazima iz teksta te aktivnosti za autonomiju, kompetenciju i povezanost.',
 
   taskPatterns: [
     {
@@ -320,7 +320,7 @@ const frustracijaIObrane = {
   theory: [
     {
       heading: 'Vrste sukoba motiva',
-      content: 'Sukob motiva ispituje se u svih 10 ispita od 2022. Izbroji ciljeve i pogledaj privlače li ili odbijaju.',
+      content: 'Izbroji ciljeve i pogledaj privlače li ili odbijaju.',
       table: {
         headers: ['Sukob', 'Situacija', 'Primjer'],
         rows: [
@@ -361,7 +361,7 @@ const frustracijaIObrane = {
   ],
 
   maturaPattern:
-    'I sukob motiva i obrambeni mehanizmi pojavljuju se u svih 10 ispita od 2022., najčešće uz lik iz filma, romana ili mita. Zadatak 42 na drugom roku 2026. tražio je funkciju obrambenih mehanizama, naziv i dio teksta.',
+    'Sukob motiva i obrambeni mehanizmi ispituju se uz lik iz filma, romana ili mita. Za produženi odgovor uvježbaj funkciju obrambenih mehanizama, naziv i dio teksta koji ga pokazuje.',
 
   taskPatterns: [
     {
@@ -509,7 +509,7 @@ const stres = {
   ],
 
   maturaPattern:
-    'Zadatak 42 čak je tri puta tražio tri strategije suočavanja sa stresom s primjerom: na drugom roku 2022. te na prvim rokovima 2023. i 2026. Kratki odgovori tražili su vrstu znakova stresa, naučenu bespomoćnost i otpornost.',
+    'Za produženi odgovor pripremi tri strategije suočavanja sa stresom s primjerom. Za kratke odgovore ponovi vrste znakova stresa, naučenu bespomoćnost i otpornost.',
 
   taskPatterns: [
     {

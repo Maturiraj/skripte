@@ -51,7 +51,7 @@ const osjetIPercepcija = {
   ],
 
   maturaPattern:
-    'Najčešće se traži imenovanje skupine čimbenika iz kratke priče ili naslova iz medija. U zadatku 41 na drugom roku 2024. trebalo je imenovati tri različita psihološka čimbenika i svaki potkrijepiti dijelom teksta. Pojam osjeta tražio se kao kratak odgovor.',
+    'Uvježbaj imenovanje skupine čimbenika iz kratke priče ili naslova iz medija. U zadatku 41 na drugom roku 2024. trebalo je imenovati tri različita psihološka čimbenika i svaki potkrijepiti dijelom teksta. Ponovi i pojam osjeta.',
 
   taskPatterns: [
     {
@@ -204,7 +204,7 @@ const perceptivnaOrganizacija = {
   ],
 
   maturaPattern:
-    'Gotovo svaki ispit sadrži barem jedan zadatak iz ovoga poglavlja, često uz fotografiju. Zadatak 41 tražio je tri geštaltistička načela (2022. drugi rok i 2023. prvi rok), tri monokularna znaka (2022. prvi rok) i dva binokularna znaka (2025. prvi rok).',
+    'Zadatak može imati fotografiju. Za produženi odgovor uvježbaj geštaltistička načela te monokularne i binokularne znakove dubine.',
 
   taskPatterns: [
     {

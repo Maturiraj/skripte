@@ -39,7 +39,7 @@ const nasljedeIPiaget = {
     },
     {
       heading: 'Obilježja dječjega mišljenja',
-      content: 'Tri se pojma lako zamijene, a ispituju se gotovo svake godine.',
+      content: 'Tri se pojma lako zamijene.',
       table: {
         headers: ['Obilježje', 'Objašnjenje', 'Primjer'],
         rows: [
@@ -60,7 +60,7 @@ const nasljedeIPiaget = {
   ],
 
   maturaPattern:
-    'Piaget ili njegove faze pojavljuju se u 8 od 10 ispita od 2022. Uobičajena su pitanja o fazi prema dječjoj izjavi, razlikovanju animizma i artificijelizma te vrsti igre. Kratki je odgovor tražio i pojam sazrijevanja.',
+    'Odredi fazu prema dječjoj izjavi, razlikuj animizam i artificijelizam te vrste igre. Ponovi i pojam sazrijevanja.',
 
   taskPatterns: [
     {
@@ -208,7 +208,7 @@ const pojamOSebi = {
   ],
 
   maturaPattern:
-    'Adolescentski egocentrizam spominje se u 5 od 10 ispita od 2022., dva puta kao zadatak za 3 boda. Kratki odgovori tražili su osobni mit i samopoštovanje, a pitanja višestrukoga izbora privrženost i promjene u starosti.',
+    'Za kratke odgovore ponovi osobni mit i samopoštovanje, a za pitanja višestrukoga izbora adolescentski egocentrizam, privrženost i promjene u starosti.',
 
   taskPatterns: [
     {
@@ -342,7 +342,7 @@ const stiloviRoditeljstva = {
   ],
 
   maturaPattern:
-    'Tema se pojavljuje u 7 od 10 ispita od 2022., a tri je puta bila zadatak 43 za 3 boda: na prvom roku 2022. te na drugim rokovima 2023. i 2025. Traže se naziv stila, položaj na dimenzijama te opis kako bi roditelj ili dijete reagirali u zadanoj situaciji.',
+    'Navedi naziv stila, njegov položaj na dimenzijama te opiši kako bi roditelj ili dijete reagirali u zadanoj situaciji.',
 
   taskPatterns: [
     {

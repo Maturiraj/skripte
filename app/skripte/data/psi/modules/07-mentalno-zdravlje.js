@@ -72,7 +72,7 @@ const psihickiPoremecaji = {
   ],
 
   maturaPattern:
-    'Najčešće je u pitanju kratki opis osobe ili odlomak iz članka i traži se specifičan naziv poremećaja. Ako zadatak kaže „imenuj specifični poremećaj”, odgovor „poremećaj hranjenja” ili „anksiozni poremećaj” nije dovoljno precizan.',
+    'Uz kratki opis osobe ili odlomak iz članka može se tražiti specifičan naziv poremećaja. Ako zadatak kaže „imenuj specifični poremećaj”, odgovor „poremećaj hranjenja” ili „anksiozni poremećaj” nije dovoljno precizan.',
 
   taskPatterns: [
     {

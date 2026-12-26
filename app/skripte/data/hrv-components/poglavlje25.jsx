@@ -11,6 +11,7 @@
  */
 'use client';
 
+import { rasporedOpcija } from './hrvOpcije';
 import ChapterWrapper from './ChapterWrapper';
 import { SHARED_LANG_CSS } from './shared-lang-styles';
 
@@ -9896,6 +9897,7 @@ if(typeof _origSwAudio === 'function'){
 // PRAVOPIS — 200 PITANJA · podijeljena u 5 kategorija
 // vm = veliko/malo, so = spojeno/odvojeno, cc = č/ć i đ/dž, ip = interpunkcija, sr = strane riječi/kratice
 // ═══════════════════════════════════
+${rasporedOpcija}
 const PRAV_QS = [
   // ━━━ VELIKO/MALO (40) ━━━
   {cat:'vm', q:\`Kako se piše naziv naroda?\`, opts:[\`Hrvat\`, \`hrvat\`], correct:0, e:\`Etnonim VELIKO. Pridjev malo: hrvatski.\`},
@@ -10115,12 +10117,12 @@ const PRAV_QS = [
 function pravStartInline(catKey, containerId){
   if(typeof PRAV_QS === 'undefined') return;
   const items = PRAV_QS.filter(q => q.cat === catKey);
-  const shuffled = [...items].sort(() => Math.random() - 0.5);
+  const shuffled = promijesajPoredak(items);
   const limit = catKey === 'sr' ? 15 : 20;
   const sliced = shuffled.slice(0, limit);
   
   window['_pravState_' + containerId] = {
-    items: sliced,
+    items: rasporediOpcije(sliced),
     idx: 0,
     score: 0,
     answered: false,
@@ -10137,13 +10139,13 @@ function pravStartInlineMixed(containerId, count){
   let mixed = [];
   cats.forEach(cat => {
     const items = PRAV_QS.filter(q => q.cat === cat);
-    const shuffled = [...items].sort(() => Math.random() - 0.5);
+    const shuffled = promijesajPoredak(items);
     mixed = mixed.concat(shuffled.slice(0, perCat));
   });
-  mixed = mixed.sort(() => Math.random() - 0.5).slice(0, count);
+  mixed = promijesajPoredak(mixed).slice(0, count);
   
   window['_pravState_' + containerId] = {
-    items: mixed,
+    items: rasporediOpcije(mixed),
     idx: 0,
     score: 0,
     answered: false,

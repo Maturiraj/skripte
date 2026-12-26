@@ -11,6 +11,7 @@
  */
 'use client';
 
+import { rasporedOpcija } from './hrvOpcije';
 import ChapterWrapper from './ChapterWrapper';
 import { SHARED_LANG_CSS } from './shared-lang-styles';
 
@@ -11398,6 +11399,7 @@ if(document.readyState === 'loading'){
 // INTERPUNKCIJA — 95 PITANJA · 5 kategorija
 // zarez (z), cs (crtica/spojnica), nav (navodnici), zz (završni), td (točka-zarez/dvotočje)
 // ═══════════════════════════════════
+${rasporedOpcija}
 const INTERP_QS = [
   // ━━━ ZAREZ (25) ━━━
   {cat:'zarez', q:\`Volim ga ___ ali se ljutim.\`, opts:[\`,\`, \`(bez znaka)\`], correct:0, e:\`Suprotni veznik „ali" — UVIJEK zarez prije.\`},
@@ -11511,12 +11513,12 @@ const INTERP_QS = [
 function interpStartInline(catKey, containerId){
   if(typeof INTERP_QS === 'undefined') return;
   const items = INTERP_QS.filter(q => q.cat === catKey);
-  const shuffled = [...items].sort(() => Math.random() - 0.5);
+  const shuffled = promijesajPoredak(items);
   // No slicing — use all questions per category
   const sliced = shuffled;
   
   window['_interpState_' + containerId] = {
-    items: sliced,
+    items: rasporediOpcije(sliced),
     idx: 0,
     score: 0,
     answered: false,
@@ -11533,13 +11535,13 @@ function interpStartInlineMixed(containerId, count){
   let mixed = [];
   cats.forEach(cat => {
     const items = INTERP_QS.filter(q => q.cat === cat);
-    const shuffled = [...items].sort(() => Math.random() - 0.5);
+    const shuffled = promijesajPoredak(items);
     mixed = mixed.concat(shuffled.slice(0, perCat));
   });
-  mixed = mixed.sort(() => Math.random() - 0.5).slice(0, count);
+  mixed = promijesajPoredak(mixed).slice(0, count);
   
   window['_interpState_' + containerId] = {
-    items: mixed,
+    items: rasporediOpcije(mixed),
     idx: 0,
     score: 0,
     answered: false,

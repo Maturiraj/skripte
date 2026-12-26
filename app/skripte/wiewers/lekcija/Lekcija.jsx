@@ -4,6 +4,7 @@ import Blok, { Formula } from './Blokovi'
 import { PRIKAZ } from './Segmenti'
 import { T } from './Tekst'
 import { Kartice, Kviz, Pitanje, Vjezba } from './Zadaci'
+import { temaPredmeta, urediKartice } from './tema'
 import Znak from './Znak'
 import { formule, karticePoglavlja, SEGMENTI } from './obitelji'
 import { kljucPoglavlja, postotak, useNapredak } from './napredak'
@@ -40,7 +41,8 @@ export function Dijagnostika({ pitanja, onLekcija, lekcije, onKraj }) {
 /** Jedno poglavlje. Radi samostalno, pa ga može prikazati i stranica za goste. */
 export default function Lekcija({ predmet, p, onBack, prev, next, onOtvori }) {
   const slike = p.slike || {}
-  const TABOVI = karticePoglavlja(predmet.obitelj, p)
+  const tema = temaPredmeta(predmet)
+  const TABOVI = urediKartice(karticePoglavlja(predmet.obitelj, p), tema)
   const [tab, setTab] = useState(TABOVI[0][0])
   const [stanje, spremi] = useNapredak(kljucPoglavlja(predmet.id, p.id))
   const vrh = useRef(null)
@@ -59,7 +61,7 @@ export default function Lekcija({ predmet, p, onBack, prev, next, onOtvori }) {
   }
 
   return (
-    <article className={s.lekcija} style={{ '--a': predmet.boja }}>
+    <article className={s.lekcija}>
       <header className={s.naslovnica}>
         <div>
           {onBack && <button type="button" className={s.natrag} onClick={onBack}>← Sva poglavlja</button>}
@@ -68,7 +70,7 @@ export default function Lekcija({ predmet, p, onBack, prev, next, onOtvori }) {
           <p className={s.uvod}>{p.uvod}</p>
           <div className={s.napredak}><div className={s.traka} role="progressbar" aria-label="Napredak u poglavlju" aria-valuenow={post} aria-valuemin={0} aria-valuemax={100}><i style={{ width: post + '%' }} /></div><span>{post} %</span></div>
         </div>
-        <Znak svg={predmet.znak} />
+        <Znak svg={tema.znak} />
       </header>
 
       <div className={s.tabovi} role="tablist" aria-label="Dijelovi poglavlja" ref={vrh} onKeyDown={strelice}>

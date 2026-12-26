@@ -1979,7 +1979,7 @@ export const html = [
   "",
   "    <div class=\"box-signal\">",
   "      <div class=\"box-signal-lbl\">🎯 česte zamke identifikacije</div>",
-  "      <div class=\"box-int-txt\"><strong>\"Kuće gradimo gradeći...\"</strong> zna se pripisati Sokratu jer zvuči narodno-mudro. <strong>Citat je Aristotelov</strong>, NE II, 1.<br><br><strong>\"Modern Moral Philosophy\"</strong> je <em>članak</em> (24 stranice), ne knjiga. Najčešća greška: pripisivanje MacIntyreu (koji je glavnu knjigu \"After Virtue\" napisao 1981, 23 godine nakon Anscombe). <em>Anscombe je prva, MacIntyre je nasljednik.</em></div>",
+  "      <div class=\"box-int-txt\"><strong>\"Kuće gradimo gradeći...\"</strong> zna se pripisati Sokratu jer zvuči narodno-mudro. <strong>Citat je Aristotelov</strong>, NE II, 1.<br><br><strong>\"Modern Moral Philosophy\"</strong> je <em>članak</em> (19 stranica), ne knjiga. Najčešća greška: pripisivanje MacIntyreu (koji je glavnu knjigu \"After Virtue\" napisao 1981, 23 godine nakon Anscombe). <em>Anscombe je prva, MacIntyre je nasljednik.</em></div>",
   "    </div>",
   "",
   "    <div class=\"sec-hdr\"><div class=\"sec-line\"></div><div class=\"sec-badge\">⚠ 6 zamki na ispitu · kako ih prepoznati</div><div class=\"sec-line\"></div></div>",

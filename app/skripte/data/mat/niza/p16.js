@@ -1721,7 +1721,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
     <h1 class="ch-title"><span class="acc">Statistika</span> — srednje vrijednosti i raspršenost</h1>
   </div>
   <div class="topbar-R">
-    <span class="pill pts">4-7 BODOVA</span>
+    <span class="pill pts">Podatci</span>
     <span class="pill time">~40 MIN</span>
     <span class="pill prio">★★★★★</span>
   </div>
@@ -1732,7 +1732,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
     <h2 class="welcome-h">📊 Statistika — sažetak podataka i njihova raspršenost</h2>
     <button class="welcome-x" onclick="closeWelcome()" aria-label="Zatvori">✕</button>
   </div>
-  <p class="welcome-t">Statistika je jezik <strong>podataka</strong> — aritmetička sredina, medijan, mod, raspon, varijanca i standardna devijacija. <strong>4–7 bodova svake mature</strong>. Najlakše bodovi ako znaš formule napamet. Dobit ćeš <strong>Stats Playground 2.0</strong> (interaktivni histogram i box-plot), 3-mod kalkulator (centralne vrijednosti / raspršenost / frekvencije), 12 Challenge taskova, 9 SR primjera.</p>
+  <p class="welcome-t">Uredi podatke po veličini pa usporedi medijan s aritmetičkom sredinom. Koju mjeru više mijenja jedna krajnja vrijednost?</p>
 </div>
 
 <div class="restore" id="restore">
@@ -1768,7 +1768,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
     <span class="hero-prio">⭐⭐⭐⭐⭐</span>
   </div>
   <h2 class="hero-h"><span class="acc">Statistika</span> — <span class="acc2">x̄, Me, σ</span></h2>
-  <p class="hero-sub">Srednje vrijednosti (aritmetička sredina, medijan, mod), raspon, varijanca, standardna devijacija — <strong>4–7 bodova svake mature</strong>. Lako razumljivo, bodovi ako imaš formule pod prstima.</p>
+  <p class="hero-sub">U nizu 2, 3, 4, 5, 26 medijan je 4, a sredina 40/5 = 8. Zamjena broja 26 brojem 6 smanjuje sredinu na 4, dok medijan ostaje isti.</p>
   
   <div class="hero-chips">
     <span class="hero-chip"><span class="ci">📊</span> Srednje vrijednosti i raspršenost</span>
@@ -2276,7 +2276,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 <!-- 10: NCVVO -->
 <div class="sec-head">
   <span class="sec-badge">10 / 12</span>
-  <h3 class="sec-h">📝 NCVVO stvarni zadaci iz mature</h3>
+  <h3 class="sec-h">📝 Zadatci za vježbu</h3>
 </div>
 <div class="sec-body">
   <p>Autentični zadaci iz MAT B mature — x̄, medijan, mod, standardna devijacija.</p>
@@ -2284,7 +2284,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
     <div class="ncvvo-item">
       <div class="ncvvo-no">1</div>
       <div class="ncvvo-content">
-        <div style="font-family:var(--mono);font-size:9px;color:var(--amber);font-weight:700;margin-bottom:4px">MAT B 2024 LJETO · Zadatak 18 · 3 boda</div>
+        <div style="font-family:var(--mono);font-size:9px;color:var(--amber);font-weight:700;margin-bottom:4px">Vježba za samoprovjeru</div>
         <div style="font-size:13.5px;color:var(--t1);font-weight:600;line-height:1.6">Aritmetička sredina niza {4, 6, 7, 9, 10, 12} je?<br>
         <span style="font-family:var(--mono);font-size:11px;color:var(--t2);line-height:1.7">→ x̄ = (4 + 6 + 7 + 9 + 10 + 12)/6 = 48/6 = <strong style="color:var(--green)">8</strong>.</span></div>
       </div>
@@ -2292,7 +2292,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
     <div class="ncvvo-item">
       <div class="ncvvo-no">2</div>
       <div class="ncvvo-content">
-        <div style="font-family:var(--mono);font-size:9px;color:var(--amber);font-weight:700;margin-bottom:4px">MAT B 2023 LJETO · Zadatak 19 · 4 boda</div>
+        <div style="font-family:var(--mono);font-size:9px;color:var(--amber);font-weight:700;margin-bottom:4px">Vježba za samoprovjeru</div>
         <div style="font-size:13.5px;color:var(--t1);font-weight:600;line-height:1.6">Odredi medijan niza {3, 5, 7, 8, 12, 15, 20}.<br>
         <span style="font-family:var(--mono);font-size:11px;color:var(--t2);line-height:1.7">→ n = 7 (neparan). Srednji je 4. član (pozicija (7+1)/2 = 4). Sortiran niz već je sortiran. Me = <strong style="color:var(--pink)">8</strong>.</span></div>
       </div>
@@ -2300,7 +2300,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
     <div class="ncvvo-item">
       <div class="ncvvo-no">3</div>
       <div class="ncvvo-content">
-        <div style="font-family:var(--mono);font-size:9px;color:var(--amber);font-weight:700;margin-bottom:4px">MAT B 2022 JESEN · Zadatak 20 · 5 bodova</div>
+        <div style="font-family:var(--mono);font-size:9px;color:var(--amber);font-weight:700;margin-bottom:4px">Vježba za samoprovjeru</div>
         <div style="font-size:13.5px;color:var(--t1);font-weight:600;line-height:1.6">Odredi mod i standardnu devijaciju za podatke {2, 3, 3, 4, 5, 5, 5, 6}.<br>
         <span style="font-family:var(--mono);font-size:11px;color:var(--t2);line-height:1.7">→ Mo = 5 (f = 3). x̄ = (2+3+3+4+5+5+5+6)/8 = 33/8 = 4.125. σ² = Σ(xᵢ−4.125)²/8 ≈ 1.61. σ ≈ <strong style="color:var(--pink)">1.27</strong>.</span></div>
       </div>
@@ -2308,7 +2308,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
     <div class="ncvvo-item">
       <div class="ncvvo-no">4</div>
       <div class="ncvvo-content">
-        <div style="font-family:var(--mono);font-size:9px;color:var(--amber);font-weight:700;margin-bottom:4px">MAT B 2021 LJETO · Zadatak 17 · 4 boda</div>
+        <div style="font-family:var(--mono);font-size:9px;color:var(--amber);font-weight:700;margin-bottom:4px">Vježba za samoprovjeru</div>
         <div style="font-size:13.5px;color:var(--t1);font-weight:600;line-height:1.6">Aritmetička sredina broja pogodaka za 20 utakmica je 2.5. Koliko je ukupno pogodaka?<br>
         <span style="font-family:var(--mono);font-size:11px;color:var(--t2);line-height:1.7">→ x̄ = Σxᵢ/n → Σxᵢ = x̄ · n = 2.5 · 20 = <strong style="color:var(--cyan)">50</strong> pogodaka.</span></div>
       </div>
@@ -2378,7 +2378,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
     <div class="pg-disc-ico">🎯</div>
     <div style="flex:1;min-width:0">
       <div class="pg-disc-ttl">Discere Simulator <span class="pg-disc-badge">STANDARD</span></div>
-      <div class="pg-disc-sub">Pravi ispit uvjeti — tajmer, bodovi, feedback. Vjeruj svojoj pripremi pod pritiskom.</div>
+      <div class="pg-disc-sub">Vježbaj uz mjerenje vremena i provjeru bodova. Vjeruj svojoj pripremi pod pritiskom.</div>
     </div>
   </div>
   <div class="pg-disc-split">
@@ -2395,7 +2395,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
     </div>
   </div>
   <div class="pg-disc-stats">
-    <div class="pg-disc-stat"><span class="pg-disc-stat-n">70+</span><span class="pg-disc-stat-l">ispita MAT A+B</span></div>
+    <div class="pg-disc-stat"><span class="pg-disc-stat-n">A i B</span><span class="pg-disc-stat-l">razine ispita</span></div>
     <div class="pg-disc-stat"><span class="pg-disc-stat-n">100%</span><span class="pg-disc-stat-l">feedback</span></div>
     <div class="pg-disc-stat"><span class="pg-disc-stat-n">9,99€</span><span class="pg-disc-stat-l">/mjesec</span></div>
   </div>

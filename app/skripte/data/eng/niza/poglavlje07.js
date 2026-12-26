@@ -1,7 +1,8 @@
 // Maturiraj.hr — Engleski niža razina · Poglavlje 7
 // Auto-generated JS modul — sadržaj identičan originalnom HTML fajlu
 "use client";
-import { useEffect, useRef } from "react";
+import { createElement, useEffect, useRef } from "react";
+import { pokreniSkriptu } from "../pokreniSkriptu";
 
 export default function ENG_NIZA_CH07({ onBack, onNext, onPrev, onNavigate }) {
   const navRef = useRef(null);
@@ -16,10 +17,7 @@ export default function ENG_NIZA_CH07({ onBack, onNext, onPrev, onNavigate }) {
       document.head.appendChild(s);
     }
 
-    const scriptEl = document.createElement("script");
-    scriptEl.id = "skripta-ch07-js";
-    scriptEl.textContent = CH07_JS;
-    document.body.appendChild(scriptEl);
+    const zaustavi = pokreniSkriptu("skripta-ch07-js", CH07_JS);
 
     function navInterceptor(e) {
       const el = e.target.closest('a[href], [onclick]');
@@ -49,17 +47,15 @@ export default function ENG_NIZA_CH07({ onBack, onNext, onPrev, onNavigate }) {
 
     return () => {
       document.removeEventListener('click', navInterceptor, true);
-      const el = document.getElementById("skripta-ch07-js");
-      if (el) el.remove();
+      zaustavi();
+      document.getElementById(styleId)?.remove();
     };
   }, []);
 
-  return (
-    <div
-      className="skripta-ch07-root"
-      dangerouslySetInnerHTML={{ __html: CH07_BODY }}
-    />
-  );
+  return createElement("div", {
+    className: "skripta-ch07-root",
+    dangerouslySetInnerHTML: { __html: CH07_BODY },
+  });
 }
 
 /* ─── CONTENT ─────────────────────────────────────────────── */
@@ -903,13 +899,13 @@ const CH07_BODY = `<div class="shell">
   <div class="sb-label">// Vještine</div>
   <div class="sb-item" onclick="closeMobDrawer();window.location='chapter08.html'"><span class="sb-dot"></span> 08 &middot; Vokabular — život</div>
   <div class="sb-item" onclick="closeMobDrawer();window.location='chapter09.html'"><span class="sb-dot"></span> 09 &middot; Čitanje s razumijevanjem</div>
-  <div class="sb-item" onclick="closeMobDrawer();window.location='chapter10.html'"><span class="sb-dot"></span> 10 &middot; Pisanje — kratki tekst</div>
+  <div class="sb-item" onclick="closeMobDrawer();window.location='chapter10.html'"><span class="sb-dot"></span> 10 &middot; Pisanje — poruka</div>
   <div class="sb-item" onclick="closeMobDrawer();window.location='chapter11.html'"><span class="sb-dot"></span> 11 &middot; Strategije slušanja</div>
   <div class="sb-item" onclick="closeMobDrawer();window.location='chapter12.html'"><span class="sb-dot"></span> 12 &middot; Višestruki izbor — taktika</div>
   <div class="sb-label">// Prošireno</div>
   <div class="sb-item" onclick="closeMobDrawer();window.location='chapter13.html'"><span class="sb-dot"></span> 13 &middot; Neupravni govor</div>
   <div class="sb-item" onclick="closeMobDrawer();window.location='chapter14.html'"><span class="sb-dot"></span> 14 &middot; Članovi: a / an / the</div>
-  <div class="sb-item" onclick="closeMobDrawer();window.location='chapter15.html'"><span class="sb-dot"></span> 15 &middot; Komparativ i tag pitanja</div>
+  <div class="sb-item" onclick="closeMobDrawer();window.location='chapter15.html'"><span class="sb-dot"></span> 15 &middot; Pridjevi i tag pitanja</div>
 </div>
 <nav class="sidebar">
   <div class="sb-brand">
@@ -927,13 +923,13 @@ const CH07_BODY = `<div class="shell">
   <div class="sb-label">// Vještine</div>
   <div class="sb-item" onclick="window.location='chapter08.html'" style="cursor:pointer"><span class="sb-dot"></span> 08 &middot; Vokabular — život</div>
   <div class="sb-item" onclick="window.location='chapter09.html'" style="cursor:pointer"><span class="sb-dot"></span> 09 &middot; Čitanje s razumijevanjem</div>
-  <div class="sb-item" onclick="window.location='chapter10.html'" style="cursor:pointer"><span class="sb-dot"></span> 10 &middot; Pisanje — kratki tekst</div>
+  <div class="sb-item" onclick="window.location='chapter10.html'" style="cursor:pointer"><span class="sb-dot"></span> 10 &middot; Pisanje — poruka</div>
   <div class="sb-item" onclick="window.location='chapter11.html'" style="cursor:pointer"><span class="sb-dot"></span> 11 &middot; Strategije slušanja</div>
   <div class="sb-item" onclick="window.location='chapter12.html'" style="cursor:pointer"><span class="sb-dot"></span> 12 &middot; Višestruki izbor — taktika</div>
   <div class="sb-label">// Prošireno</div>
   <div class="sb-item" onclick="window.location='chapter13.html'" style="cursor:pointer"><span class="sb-dot"></span> 13 &middot; Neupravni govor</div>
   <div class="sb-item" onclick="window.location='chapter14.html'" style="cursor:pointer"><span class="sb-dot"></span> 14 &middot; Članovi: a / an / the</div>
-  <div class="sb-item" onclick="window.location='chapter15.html'" style="cursor:pointer"><span class="sb-dot"></span> 15 &middot; Komparativ i tag pitanja</div>
+  <div class="sb-item" onclick="window.location='chapter15.html'" style="cursor:pointer"><span class="sb-dot"></span> 15 &middot; Pridjevi i tag pitanja</div>
   <div class="sb-footer">07 / 15 &middot; maturiraj.hr</div>
 </nav>
 
@@ -971,7 +967,7 @@ const CH07_BODY = `<div class="shell">
       <div class="hero-meta">
         <span class="hero-badge hb-time">⏱ ~35 min</span>
         <span class="hero-badge hb-level">niža razina</span>
-        <span class="hero-badge hb-chapter">07 / 12</span>
+        <span class="hero-badge hb-chapter">07 / 15</span>
       </div>
       <p class="hero-sub">be + past participle · PS / PP / Future / Modal pasiv · by + agent</p>
       <div class="progress-track"><div class="progress-bar" style="width:58%"></div></div>
@@ -1344,7 +1340,7 @@ const CH07_BODY = `<div class="shell">
         <div style="background:var(--bg-elevated);border-radius:var(--r2);padding:10px 12px">
           <div style="font-family:var(--mono);font-size:9.5px;color:var(--sky);font-weight:700;margin-bottom:6px">&#x1F4F0; VIJESTI / NOVINE</div>
           <div style="color:var(--t2);margin-bottom:4px"><em>A man was arrested near the city centre.</em></div>
-          <div style="font-size:11.5px;color:var(--t3)">Tko ga je uhitio? Policija &mdash; o&#269;ito. Va&#382;an je doga&#240;aj, ne vr&#353;itelj.</div>
+          <div style="font-size:11.5px;color:var(--t3)">Tko ga je uhitio? Policija &mdash; o&#269;ito. Va&#382;an je događaj, ne vr&#353;itelj.</div>
         </div>
         <div style="background:var(--bg-elevated);border-radius:var(--r2);padding:10px 12px">
           <div style="font-family:var(--mono);font-size:9.5px;color:var(--sky);font-weight:700;margin-bottom:6px">&#x1F3DB; PLO&#268;ICE U MUZEJU</div>
@@ -1419,7 +1415,7 @@ const CH07_BODY = `<div class="shell">
     <div class="sv-drill">
       <div class="sv-q"><div class="sv-sent">This castle _______ in the 12th century. (build — Past Simple pasiv)</div><div class="sv-opts"><div class="sv-opt" onclick="svAns(this,'p1',false,'was built')">was build</div><div class="sv-opt" onclick="svAns(this,'p1',true,'was built')">was built</div><div class="sv-opt" onclick="svAns(this,'p1',false,'was built')">were built</div></div><div class="sv-fb" id="p1fb"></div></div>
       <div class="sv-q"><div class="sv-sent">All students _______ to attend the meeting. (require — PS pasiv)</div><div class="sv-opts"><div class="sv-opt" onclick="svAns(this,'p2',false,'are required')">is required</div><div class="sv-opt" onclick="svAns(this,'p2',true,'are required')">are required</div><div class="sv-opt" onclick="svAns(this,'p2',false,'are required')">were required</div></div><div class="sv-fb" id="p2fb"></div></div>
-      <div class="sv-q"><div class="sv-sent">The results _______ yet. (not / announce — PP pasiv)</div><div class="sv-opts"><div class="sv-opt" onclick="svAns(this,'p3',false,'haven't been announced')">wasn't announced</div><div class="sv-opt" onclick="svAns(this,'p3',true,'haven't been announced')">haven't been announced</div><div class="sv-opt" onclick="svAns(this,'p3',false,'haven't been announced')">hasn't been announced</div></div><div class="sv-fb" id="p3fb"></div></div>
+      <div class="sv-q"><div class="sv-sent">The results _______ yet. (not / announce — PP pasiv)</div><div class="sv-opts"><div class="sv-opt" onclick="svAns(this,'p3',false,'haven\\'t been announced')">wasn't announced</div><div class="sv-opt" onclick="svAns(this,'p3',true,'haven\\'t been announced')">haven't been announced</div><div class="sv-opt" onclick="svAns(this,'p3',false,'haven\\'t been announced')">hasn't been announced</div></div><div class="sv-fb" id="p3fb"></div></div>
       <div class="sv-q"><div class="sv-sent">The documents _______ before the deadline. (must / sign — modal pasiv)</div><div class="sv-opts"><div class="sv-opt" onclick="svAns(this,'p4',false,'must be signed')">must been signed</div><div class="sv-opt" onclick="svAns(this,'p4',true,'must be signed')">must be signed</div><div class="sv-opt" onclick="svAns(this,'p4',false,'must be signed')">must is signed</div></div><div class="sv-fb" id="p4fb"></div></div>
       <div class="sv-q"><div class="sv-sent">The new hospital _______ next year. (open — Future pasiv)</div><div class="sv-opts"><div class="sv-opt" onclick="svAns(this,'p5',false,'will be opened')">will opened</div><div class="sv-opt" onclick="svAns(this,'p5',true,'will be opened')">will be opened</div><div class="sv-opt" onclick="svAns(this,'p5',false,'will be opened')">is going to opened</div></div><div class="sv-fb" id="p5fb"></div></div>
     </div>
@@ -1553,27 +1549,27 @@ const CH07_BODY = `<div class="shell">
     <div class="sec-label" style="margin-top:32px">// fill in the blank</div>
     <p class="prose" style="margin-bottom:16px">Upiši ispravni pasivni oblik. Pritisni <kbd style="font-family:var(--mono);background:var(--bg-elevated);padding:1px 5px;border-radius:3px;font-size:12px;border:1px solid var(--bd-mid)">Enter</kbd> ili klikni Check.</p>
 
-    <div class="fitb"><div class="fitb-head"><div class="fitb-meta">01 · PS pasiv · irregular · (grow)</div><div class="fitb-sent">Coffee _______ (grow) in Brazil and Colombia.</div></div><div class="fitb-row"><input class="fitb-in" id="fi1" type="text" placeholder="is grown" autocomplete="off" spellcheck="false" onkeydown="if(event.key==='Enter')checkFitb('fi1','f1fb','is grown','ps-pass')"><button class="fitb-btn" onclick="checkFitb('fi1','f1fb','is grown','ps-pass')">Check</button></div><div class="fitb-fb" id="f1fb" aria-live="polite"></div></div>
+    <div class="fitb"><div class="fitb-head"><div class="fitb-meta">01 · PS pasiv · irregular · (grow)</div><div class="fitb-sent">Coffee _______ (grow) in Brazil and Colombia.</div></div><div class="fitb-row"><input class="fitb-in" id="fi1" type="text" placeholder="tvoj odgovor" autocomplete="off" spellcheck="false" onkeydown="if(event.key==='Enter')checkFitb('fi1','f1fb','is grown','ps-pass')"><button class="fitb-btn" onclick="checkFitb('fi1','f1fb','is grown','ps-pass')">Check</button></div><div class="fitb-fb" id="f1fb" aria-live="polite"></div></div>
 
-    <div class="fitb"><div class="fitb-head"><div class="fitb-meta">02 · PSt pasiv · irregular · (build)</div><div class="fitb-sent">The Eiffel Tower _______ (build) between 1887 and 1889.</div></div><div class="fitb-row"><input class="fitb-in" id="fi2" type="text" placeholder="was built" autocomplete="off" spellcheck="false" onkeydown="if(event.key==='Enter')checkFitb('fi2','f2fb','was built','pst-pass')"><button class="fitb-btn" onclick="checkFitb('fi2','f2fb','was built','pst-pass')">Check</button></div><div class="fitb-fb" id="f2fb" aria-live="polite"></div></div>
+    <div class="fitb"><div class="fitb-head"><div class="fitb-meta">02 · PSt pasiv · irregular · (build)</div><div class="fitb-sent">The Eiffel Tower _______ (build) between 1887 and 1889.</div></div><div class="fitb-row"><input class="fitb-in" id="fi2" type="text" placeholder="tvoj odgovor" autocomplete="off" spellcheck="false" onkeydown="if(event.key==='Enter')checkFitb('fi2','f2fb','was built','pst-pass')"><button class="fitb-btn" onclick="checkFitb('fi2','f2fb','was built','pst-pass')">Check</button></div><div class="fitb-fb" id="f2fb" aria-live="polite"></div></div>
 
-    <div class="fitb"><div class="fitb-head"><div class="fitb-meta">03 · PP pasiv · irregular · (send)</div><div class="fitb-sent">The invitation _______ (send) to all guests already.</div></div><div class="fitb-row"><input class="fitb-in" id="fi3" type="text" placeholder="has been sent" autocomplete="off" spellcheck="false" onkeydown="if(event.key==='Enter')checkFitb('fi3','f3fb','has been sent','pp-pass')"><button class="fitb-btn" onclick="checkFitb('fi3','f3fb','has been sent','pp-pass')">Check</button></div><div class="fitb-fb" id="f3fb" aria-live="polite"></div></div>
+    <div class="fitb"><div class="fitb-head"><div class="fitb-meta">03 · PP pasiv · irregular · (send)</div><div class="fitb-sent">The invitation _______ (send) to all guests already.</div></div><div class="fitb-row"><input class="fitb-in" id="fi3" type="text" placeholder="tvoj odgovor" autocomplete="off" spellcheck="false" onkeydown="if(event.key==='Enter')checkFitb('fi3','f3fb','has been sent','pp-pass')"><button class="fitb-btn" onclick="checkFitb('fi3','f3fb','has been sent','pp-pass')">Check</button></div><div class="fitb-fb" id="f3fb" aria-live="polite"></div></div>
 
-    <div class="fitb"><div class="fitb-head"><div class="fitb-meta">04 · Future pasiv · regular · (deliver)</div><div class="fitb-sent">The package _______ (deliver) tomorrow morning.</div></div><div class="fitb-row"><input class="fitb-in" id="fi4" type="text" placeholder="will be delivered" autocomplete="off" spellcheck="false" onkeydown="if(event.key==='Enter')checkFitb('fi4','f4fb','will be delivered','fut-pass')"><button class="fitb-btn" onclick="checkFitb('fi4','f4fb','will be delivered','fut-pass')">Check</button></div><div class="fitb-fb" id="f4fb" aria-live="polite"></div></div>
+    <div class="fitb"><div class="fitb-head"><div class="fitb-meta">04 · Future pasiv · regular · (deliver)</div><div class="fitb-sent">The package _______ (deliver) tomorrow morning.</div></div><div class="fitb-row"><input class="fitb-in" id="fi4" type="text" placeholder="tvoj odgovor" autocomplete="off" spellcheck="false" onkeydown="if(event.key==='Enter')checkFitb('fi4','f4fb','will be delivered','fut-pass')"><button class="fitb-btn" onclick="checkFitb('fi4','f4fb','will be delivered','fut-pass')">Check</button></div><div class="fitb-fb" id="f4fb" aria-live="polite"></div></div>
 
-    <div class="fitb"><div class="fitb-head"><div class="fitb-meta">05 · modal pasiv · should + be · regular</div><div class="fitb-sent">Your homework _______ (check) every day by your teacher.</div></div><div class="fitb-row"><input class="fitb-in" id="fi5" type="text" placeholder="should be checked" autocomplete="off" spellcheck="false" onkeydown="if(event.key==='Enter')checkFitb('fi5','f5fb','should be checked','mod-pass')"><button class="fitb-btn" onclick="checkFitb('fi5','f5fb','should be checked','mod-pass')">Check</button></div><div class="fitb-fb" id="f5fb" aria-live="polite"></div></div>
+    <div class="fitb"><div class="fitb-head"><div class="fitb-meta">05 · modal pasiv · should + be · regular</div><div class="fitb-sent">Your homework _______ (check) every day by your teacher.</div></div><div class="fitb-row"><input class="fitb-in" id="fi5" type="text" placeholder="tvoj odgovor" autocomplete="off" spellcheck="false" onkeydown="if(event.key==='Enter')checkFitb('fi5','f5fb','should be checked','mod-pass')"><button class="fitb-btn" onclick="checkFitb('fi5','f5fb','should be checked','mod-pass')">Check</button></div><div class="fitb-fb" id="f5fb" aria-live="polite"></div></div>
 
-    <div class="fitb"><div class="fitb-head"><div class="fitb-meta">06 · PC pasiv · is being + PP · regular</div><div class="fitb-sent">The bridge _______ (repair) right now — traffic is diverted.</div></div><div class="fitb-row"><input class="fitb-in" id="fi6" type="text" placeholder="is being repaired" autocomplete="off" spellcheck="false" onkeydown="if(event.key==='Enter')checkFitb('fi6','f6fb','is being repaired','pc-pass')"><button class="fitb-btn" onclick="checkFitb('fi6','f6fb','is being repaired','pc-pass')">Check</button></div><div class="fitb-fb" id="f6fb" aria-live="polite"></div></div>
+    <div class="fitb"><div class="fitb-head"><div class="fitb-meta">06 · PC pasiv · is being + PP · regular</div><div class="fitb-sent">The bridge _______ (repair) right now — traffic is diverted.</div></div><div class="fitb-row"><input class="fitb-in" id="fi6" type="text" placeholder="tvoj odgovor" autocomplete="off" spellcheck="false" onkeydown="if(event.key==='Enter')checkFitb('fi6','f6fb','is being repaired','pc-pass')"><button class="fitb-btn" onclick="checkFitb('fi6','f6fb','is being repaired','pc-pass')">Check</button></div><div class="fitb-fb" id="f6fb" aria-live="polite"></div></div>
 
     <hr class="divider">
     <div class="sec-label">// fill in the blank &mdash; modal pasiv</div>
     <p class="prose" style="margin-bottom:16px">Modal + pasiv: <b>modal + be + past participle</b>. Upi&#353;i ispravni oblik. Pritisni <kbd style="font-family:var(--mono);background:var(--bg-elevated);padding:1px 5px;border-radius:3px;font-size:12px;border:1px solid var(--bd-mid)">Enter</kbd> ili klikni Check.</p>
 
-    <div class="fitb"><div class="fitb-head"><div class="fitb-meta">07 · modal pasiv · can + be + solve</div><div class="fitb-sent">The problem with the heating system _______ before winter arrives. (can / solve)</div></div><div class="fitb-row"><input class="fitb-in" id="fi7" type="text" placeholder="can be solved" autocomplete="off" autocorrect="off" spellcheck="false" onkeydown="if(event.key==='Enter')checkFitb('fi7','f7fb','can be solved','modal-pass')"><button class="fitb-btn" onclick="checkFitb('fi7','f7fb','can be solved','modal-pass')">Check</button></div><div class="fitb-fb" id="f7fb" aria-live="polite"></div></div>
+    <div class="fitb"><div class="fitb-head"><div class="fitb-meta">07 · modal pasiv · can + be + solve</div><div class="fitb-sent">The problem with the heating system _______ before winter arrives. (can / solve)</div></div><div class="fitb-row"><input class="fitb-in" id="fi7" type="text" placeholder="tvoj odgovor" autocomplete="off" autocorrect="off" spellcheck="false" onkeydown="if(event.key==='Enter')checkFitb('fi7','f7fb','can be solved','modal-pass')"><button class="fitb-btn" onclick="checkFitb('fi7','f7fb','can be solved','modal-pass')">Check</button></div><div class="fitb-fb" id="f7fb" aria-live="polite"></div></div>
 
-    <div class="fitb"><div class="fitb-head"><div class="fitb-meta">08 · modal pasiv · must + be + close</div><div class="fitb-sent">All windows _______ before leaving the building. It is company policy. (must / close)</div></div><div class="fitb-row"><input class="fitb-in" id="fi8" type="text" placeholder="must be closed" autocomplete="off" autocorrect="off" spellcheck="false" onkeydown="if(event.key==='Enter')checkFitb('fi8','f8fb','must be closed','modal-pass')"><button class="fitb-btn" onclick="checkFitb('fi8','f8fb','must be closed','modal-pass')">Check</button></div><div class="fitb-fb" id="f8fb" aria-live="polite"></div></div>
+    <div class="fitb"><div class="fitb-head"><div class="fitb-meta">08 · modal pasiv · must + be + close</div><div class="fitb-sent">All windows _______ before leaving the building. It is company policy. (must / close)</div></div><div class="fitb-row"><input class="fitb-in" id="fi8" type="text" placeholder="tvoj odgovor" autocomplete="off" autocorrect="off" spellcheck="false" onkeydown="if(event.key==='Enter')checkFitb('fi8','f8fb','must be closed','modal-pass')"><button class="fitb-btn" onclick="checkFitb('fi8','f8fb','must be closed','modal-pass')">Check</button></div><div class="fitb-fb" id="f8fb" aria-live="polite"></div></div>
 
-    <div class="fitb"><div class="fitb-head"><div class="fitb-meta">09 · modal pasiv · should + be + send</div><div class="fitb-sent">The new safety guidelines _______ to all employees by the end of the week. (should / send)</div></div><div class="fitb-row"><input class="fitb-in" id="fi9" type="text" placeholder="should be sent" autocomplete="off" autocorrect="off" spellcheck="false" onkeydown="if(event.key==='Enter')checkFitb('fi9','f9fb','should be sent','modal-pass')"><button class="fitb-btn" onclick="checkFitb('fi9','f9fb','should be sent','modal-pass')">Check</button></div><div class="fitb-fb" id="f9fb" aria-live="polite"></div></div>
+    <div class="fitb"><div class="fitb-head"><div class="fitb-meta">09 · modal pasiv · should + be + send</div><div class="fitb-sent">The new safety guidelines _______ to all employees by the end of the week. (should / send)</div></div><div class="fitb-row"><input class="fitb-in" id="fi9" type="text" placeholder="tvoj odgovor" autocomplete="off" autocorrect="off" spellcheck="false" onkeydown="if(event.key==='Enter')checkFitb('fi9','f9fb','should be sent','modal-pass')"><button class="fitb-btn" onclick="checkFitb('fi9','f9fb','should be sent','modal-pass')">Check</button></div><div class="fitb-fb" id="f9fb" aria-live="polite"></div></div>
 
 
     <!-- CHECKPOINT -->
@@ -1728,8 +1724,16 @@ const CH07_BODY = `<div class="shell">
   </div>
 </div>
 
+`;
 
-<script>
+const CH07_JS = `// Ujednacava odgovor: tipografski apostrof, razmaci, zavrsna interpunkcija i stegnuti oblici.
+function normAns(s){
+  s=String(s).toLowerCase().replace(/[\\u2018\\u2019\\u02bc]/g,"'").replace(/\\s+/g,' ').trim();
+  if(s===''||/^[-\\u2013\\u2014]$/.test(s))return '\\u2014';
+  s=s.replace(/[.!?]+$/,'').trim();
+  return s.replace(/\\bcan't\\b/g,'cannot').replace(/\\bcan not\\b/g,'cannot').replace(/\\bwon't\\b/g,'will not').replace(/n't\\b/g,' not').replace(/'ll\\b/g,' will').replace(/\\bi'm\\b/g,'i am');
+}
+function isAns(val,answer){return String(answer).split('|').some(function(a){return normAns(a)===normAns(val);});}
 // TRACKER: bilježi pogreške
 function trackAnswer(chKey, ok){
   try{
@@ -1755,7 +1759,7 @@ function renderSD(){
     wrap.innerHTML='';
     var sc=sdState.results.filter(function(r){return r}).length;
     document.getElementById('sd-score-num').textContent=sc+'/'+SD.length;
-    document.getElementById('sd-score-lbl').textContent=sc===SD.length?'Savrseno! Pasiv svladan. 🎉':sc>=8?'Odlicno! 💪':sc>=6?'Dobro! Ponovi tablicu pasivnih oblika.':'Vrati se na tablicu oblika.';
+    document.getElementById('sd-score-lbl').textContent=sc===SD.length?'Savršeno! Pasiv svladan. 🎉':sc>=8?'Odlično! 💪':sc>=6?'Dobro! Ponovi tablicu pasivnih oblika.':'Vrati se na tablicu oblika.';
     document.getElementById('sd-score-box').classList.add('show');return;
   }
   var q=SD[sdState.idx];
@@ -1793,8 +1797,8 @@ var E={
   q6:{c:"✓ Točno. Pasiv s modalnim: modal + be + past participle. 'must be checked' = obveza u pasivu.",w:"✗ Netočno. Modalni pasiv: modal + be + PP. must + be + checked. Točan odgovor: must be checked."},
   q7:{c:"✓ Točno. Pitanje u PSt pasivu: Was/Were + subjekt + PP? 'bridge' = jednina → Was. build → built (irregular PP).",w:"✗ Netočno. Pitanje u Past Simple pasivu: Was/Were + subjekt + PP? Jednina → Was. build → built. Točan odgovor: Was … built."},
   q8:{c:"✓ Točno. Present Continuous pasiv: is/are being + past participle. 'The road' = jednina → is being repaired.",w:"✗ Netočno. Present Continuous pasiv: is/are being + PP. 'road' = jednina → is being repaired. Točan odgovor: is being repaired."},
-  q9:{c:"✓ Točno. Past Simple pasiv: was/were + PP. 'They' → were. invite → invited (regular). The party was given for them.",w:"✗ Netočno. Past Simple pasiv: was/were + PP. 'They' = množina → were invited. Točan odgovor: were invited."},
-  q10:{c:"✓ Točno. Present Simple pasiv: is/are + PP. 'Rice' = nebrojiivo → is grown. grow → grown (irregular PP).",w:"✗ Netočno. Present Simple pasiv: is/are + PP. 'Rice' = jednina/nebrojivo → is. grow → grown. Točan odgovor: is grown."}
+  q9:{c:"✓ Točno. Past Simple pasiv: was/were + PP. 'They' → were. invite → invited (regular). The invitation was sent to them.",w:"✗ Netočno. Past Simple pasiv: was/were + PP. 'They' = množina → were invited. Točan odgovor: were invited."},
+  q10:{c:"✓ Točno. Present Simple pasiv: is/are + PP. 'Rice' = nebrojivo → is grown. grow → grown (irregular PP).",w:"✗ Netočno. Present Simple pasiv: is/are + PP. 'Rice' = jednina/nebrojivo → is. grow → grown. Točan odgovor: is grown."}
 };
 var FITB={
   'ps-pass':    "Present Simple pasiv: am/is/are + past participle. 'Coffee' = nebrojivo → is. grow → grown.",
@@ -1865,7 +1869,7 @@ function checkFitb(inputId,fbId,answer,key){
   if(!val)return;
   inp.disabled=true;if(btn)btn.disabled=true;
   fb.classList.add('show');
-  var ok=val===answer.toLowerCase();
+  var ok=isAns(val,answer);
   inp.classList.add(ok?'ok':'fail');fb.classList.add(ok?'ok':'fail');
   var exp=FITB[key]||'';
   fb.innerHTML=ok?'✓ Correct: <strong>'+answer+'</strong>'+(exp?' — '+exp:''):'✗ Your answer: <strong>'+(inp.value.trim()||'—')+'</strong> · Correct: <strong>'+answer+'</strong>'+(exp?' — '+exp:'');
@@ -1894,7 +1898,7 @@ function svAns(el,id,isCorrect,correctForm){
     var box=document.getElementById('sv-score-box');
     if(box){
       document.getElementById('sv-score-num').textContent=drillCorrect+'/'+drillTotal;
-      document.getElementById('sv-score-lbl').textContent=drillCorrect===5?'Savršen! 🎉':drillCorrect>=4?'Odlično!':drillCorrect>=3?'Dobro — ponovi was/were i irregular PP.':'Vrati se na tablicu pasivnih oblika.';
+      document.getElementById('sv-score-lbl').textContent=drillCorrect===5?'Savršeno! 🎉':drillCorrect>=4?'Odlično!':drillCorrect>=3?'Dobro — ponovi was/were i irregular PP.':'Vrati se na tablicu pasivnih oblika.';
       box.classList.add('show');
     }
   }
@@ -1908,217 +1912,14 @@ function copyFormula(btn,text){
 var SD=[
   {s:"English _______ all over the world. (speak — PS pasiv)",        opts:["is spoken","was spoken","is speaking"],   ans:0, exp:"PS pasiv: is/am/are + PP. 'English' = jednina → is. speak → spoken."},
   {s:"The bridge _______ last year. (build — PSt pasiv)",             opts:["is built","was built","has been built"],   ans:1, exp:"'last year' = prošlost → Past Simple pasiv: was/were + PP. build → built."},
-  {s:"The windows _______ just now. (clean — PP pasiv)",              opts:["were cleaned","have been cleaned","are cleaned"], ans:1, exp:"'just now' → Present Perfect pasiv: have been + PP. 'windows' = množina → have been."},
+  {s:"Look! The windows _______. They look new. (clean — PP pasiv)",              opts:["has been cleaned","have been cleaned","are cleaning"], ans:1, exp:"Rezultat je vidljiv sada (they look new) → Present Perfect pasiv: have been + PP. 'windows' = množina → have been."},
   {s:"The report _______ by Friday. (finish — Future pasiv)",         opts:["will finish","will be finished","is finished"], ans:1, exp:"Future pasiv: will be + PP. 'will be finished' — will + be + PP uvijek."},
   {s:"Phones _______ in the exam room. (not / allow — PS pasiv neg)", opts:["aren't allowed","weren't allowed","haven't been allowed"], ans:0, exp:"PS pasiv negativ (generalno pravilo): aren't + PP. 'Phones' = množina."},
   {s:"The car _______ at the moment. (repair — PC pasiv)",            opts:["is repaired","is being repaired","was repaired"], ans:1, exp:"PC pasiv: is/are being + PP. 'at the moment' = u tijeku → is being repaired."},
   {s:"This novel _______ by Tolkien. (write — PSt pasiv)",            opts:["was written","is written","has been written"], ans:0, exp:"Prošlost (specifična radnja) → Past Simple pasiv. write → written (irregular PP)."},
-  {s:"All tickets _______ sold out. (modal pasiv)",                   opts:["must","must be","must been"],              ans:1, exp:"Modalni pasiv: modal + be + PP. 'must be sold' — be (ne been!) uz modalne."},
+  {s:"All tickets _______ shown at the entrance. (modal pasiv)",                   opts:["must","must be","must been"],              ans:1, exp:"Modalni pasiv: modal + be + PP. 'must be shown' — be (ne been!) uz modalne."},
   {s:"Rice _______ in many countries. (grow — PS pasiv)",             opts:["grows","is grown","was grown"],            ans:1, exp:"PS pasiv za opće istine: is/are + PP. grow → grown. 'Rice' → is grown."},
-  {s:"The new school _______ opened last month. Everyone is excited!", opts:["has been","was been","is been"], ans:0, exp:"PP pasiv: has/have been + PP. 'The new school' = jednina → has been. 'was been' i 'is been' ne postoje."}
-];
-
-function openMobDrawer(){var d=document.getElementById('mobDrawer');if(d){d.classList.add('open');document.body.style.overflow='hidden';}}
-function closeMobDrawer(){var d=document.getElementById('mobDrawer');if(d){d.classList.remove('open');document.body.style.overflow='';}}
-
-function saveProgress(){try{localStorage.setItem('maturix_ch07_tabs',JSON.stringify(tabDone));}catch(e){}}
-function loadProgress(){
-  try{var saved=JSON.parse(localStorage.getItem('maturix_ch07_tabs')||'null');
-    if(saved&&Array.isArray(saved)){saved.forEach(function(done,i){if(done){tabDone[i]=true;var tab=document.querySelectorAll('.tab')[i];if(tab)tab.classList.add('done-tab');var tp=document.getElementById('tp'+i);if(tp)tp.classList.add('done');}});}
-  }catch(e){}
-}
-loadProgress();
-(function(){var d=document.getElementById('mobDrawer');if(d)d.addEventListener('click',function(e){if(e.target===d)closeMobDrawer();});})();
-initSpeedDrill();
-
-</script>`;
-
-const CH07_JS = `// TRACKER: bilježi pogreške
-function trackAnswer(chKey, ok){
-  try{
-    var wa=JSON.parse(localStorage.getItem('maturix_weak')||'{}');
-    if(!wa[chKey]) wa[chKey]={w:0,t:0};
-    wa[chKey].t++;
-    if(!ok) wa[chKey].w++;
-    localStorage.setItem('maturix_weak',JSON.stringify(wa));
-  }catch(e){}
-}
-
-var tabDone=[false,false,false];
-
-var sdState={idx:0,results:[]};
-
-function initSpeedDrill(){sdState={idx:0,results:[]};document.getElementById('sd-score-box').classList.remove('show');renderSD();}
-
-function renderSD(){
-  var prog=document.getElementById('sdprog');
-  if(prog){prog.innerHTML='';for(var i=0;i<SD.length;i++){var d=document.createElement('div');d.className='sd-dot'+(i<sdState.results.length?(sdState.results[i]?' ok':' no'):(i===sdState.idx?' cur':''));prog.appendChild(d);}}
-  var wrap=document.getElementById('sdq-wrap');if(!wrap)return;
-  if(sdState.idx>=SD.length){
-    wrap.innerHTML='';
-    var sc=sdState.results.filter(function(r){return r}).length;
-    document.getElementById('sd-score-num').textContent=sc+'/'+SD.length;
-    document.getElementById('sd-score-lbl').textContent=sc===SD.length?'Savrseno! Pasiv svladan. 🎉':sc>=8?'Odlicno! 💪':sc>=6?'Dobro! Ponovi tablicu pasivnih oblika.':'Vrati se na tablicu oblika.';
-    document.getElementById('sd-score-box').classList.add('show');return;
-  }
-  var q=SD[sdState.idx];
-  var btnsHtml=q.opts.map(function(o,i){return '<div class="sd-btn" style="background:var(--bg-input);border:1px solid var(--bd-mid);color:var(--t2);border-radius:var(--r2);padding:10px 16px;font-family:var(--mono);font-size:12.5px;font-weight:700;cursor:pointer;flex:1;text-align:center;transition:all .15s" onclick="sdAns('+i+')" tabindex="0">'+o+' <span style="font-size:10px;opacity:.4">['+(i+1)+']</span></div>';}).join('');
-  wrap.innerHTML='<div class="sd-q"><div class="sd-sent">'+q.s+'</div><div class="sd-btns" style="display:flex;gap:8px;flex-wrap:wrap">'+btnsHtml+'</div><div class="sd-fb" id="sdfb" aria-live="polite"></div></div>';
-}
-
-function sdAns(idx){
-  var q=SD[sdState.idx];var ok=idx===q.ans;sdState.results.push(ok);
-  var btns=document.querySelectorAll('#sdq-wrap .sd-btn');
-  btns.forEach(function(b){b.style.pointerEvents='none';b.setAttribute('tabindex','-1');});
-  btns[idx].style.background=ok?'var(--green)':'var(--red-dim)';
-  btns[idx].style.color=ok?'#080B10':'var(--red)';
-  btns[idx].style.borderColor=ok?'var(--green)':'var(--red-border)';
-  if(!ok){btns[q.ans].style.background='var(--green-dim)';btns[q.ans].style.color='var(--green)';btns[q.ans].style.borderColor='var(--green-border)';}
-  var fb=document.getElementById('sdfb');fb.className='sd-fb show '+(ok?'ok':'no');fb.innerHTML=(ok?'✓ ':'✗ ')+q.exp;
-  setTimeout(function(){sdState.idx++;renderSD();},1700);
-}
-
-function switchTab(i){
-  tabDone[i]=true;saveProgress();
-  document.querySelectorAll('.tab').forEach(function(t,j){t.classList.toggle('active',j===i)});
-  document.querySelectorAll('.layer').forEach(function(l,j){l.classList.toggle('active',j===i)});
-  for(var k=0;k<3;k++){var tp=document.getElementById('tp'+k);if(!tp)continue;tp.classList.remove('active','done');if(k<i&&tabDone[k])tp.classList.add('done');else if(k===i)tp.classList.add('active');}
-  window.scrollTo({top:0,behavior:'smooth'});
-}
-
-var answered={},correct=0,total=10;
-var E={
-  q1:{c:"✓ Točno. Present Simple pasiv: am/is/are + past participle. 'English' = subjekt, 'is spoken' = pasiv PS.",w:"✗ Netočno. Present Simple pasiv = is/am/are + past participle. Točan odgovor: is spoken."},
-  q2:{c:"✓ Točno. Past Simple pasiv: was/were + past participle. 'The letter' = jednina → was. write → written (irregular PP).",w:"✗ Netočno. Past Simple pasiv: was/were + PP. 'The letter' = jednina → was written. Točan odgovor: was written."},
-  q3:{c:"✓ Točno. Present Perfect pasiv: has/have been + past participle. 'The windows' = množina → have been cleaned.",w:"✗ Netočno. PP pasiv: has/have been + PP. 'windows' = množina → have been cleaned. Točan odgovor: have been cleaned."},
-  q4:{c:"✓ Točno. PSt pasiv negativ: wasn't/weren't + PP. 'emails' = množina → weren't. send → sent (irregular PP).",w:"✗ Netočno. PSt pasiv negativ: wasn't (jednina) / weren't (množina) + PP. 'emails' = množina → weren't sent. Točan odgovor: weren't sent."},
-  q5:{c:"✓ Točno. Past Simple pasiv: was/were + PP. 'The cake' = jednina → was made. make → made (irregular PP).",w:"✗ Netočno. Past Simple pasiv: was/were + PP. Jednina → was. make → made. Točan odgovor: was made."},
-  q6:{c:"✓ Točno. Pasiv s modalnim: modal + be + past participle. 'must be checked' = obveza u pasivu.",w:"✗ Netočno. Modalni pasiv: modal + be + PP. must + be + checked. Točan odgovor: must be checked."},
-  q7:{c:"✓ Točno. Pitanje u PSt pasivu: Was/Were + subjekt + PP? 'bridge' = jednina → Was. build → built (irregular PP).",w:"✗ Netočno. Pitanje u Past Simple pasivu: Was/Were + subjekt + PP? Jednina → Was. build → built. Točan odgovor: Was … built."},
-  q8:{c:"✓ Točno. Present Continuous pasiv: is/are being + past participle. 'The road' = jednina → is being repaired.",w:"✗ Netočno. Present Continuous pasiv: is/are being + PP. 'road' = jednina → is being repaired. Točan odgovor: is being repaired."},
-  q9:{c:"✓ Točno. Past Simple pasiv: was/were + PP. 'They' → were. invite → invited (regular). The party was given for them.",w:"✗ Netočno. Past Simple pasiv: was/were + PP. 'They' = množina → were invited. Točan odgovor: were invited."},
-  q10:{c:"✓ Točno. Present Simple pasiv: is/are + PP. 'Rice' = nebrojiivo → is grown. grow → grown (irregular PP).",w:"✗ Netočno. Present Simple pasiv: is/are + PP. 'Rice' = jednina/nebrojivo → is. grow → grown. Točan odgovor: is grown."}
-};
-var FITB={
-  'ps-pass':    "Present Simple pasiv: am/is/are + past participle. 'Coffee' = nebrojivo → is. grow → grown.",
-  'pst-pass':   "Past Simple pasiv: was/were + PP. Jednina → was. build → built (irregular PP).",
-  'pp-pass':    "Present Perfect pasiv: has/have been + PP. Jednina (he/she/it) → has been. send → sent.",
-  'fut-pass':   "Future pasiv: will be + past participle. Isti za sve subjekte.",
-  'mod-pass':   "Modalni pasiv: modal + be + PP. should + be + check = should be checked.",
-  'pc-pass':    "Present Continuous pasiv: is/are being + PP. 'The bridge' = jednina → is being. repair → repaired."
-};
-var QORDER=['q1','q2','q3','q4','q5','q6','q7','q8','q9','q10'];
-
-function ans(el,qid,ok){
-  if(answered[qid]!==undefined)return;
-  answered[qid]=ok;if(ok)correct++;trackAnswer('ch07',ok);
-  el.closest('.q-opts').querySelectorAll('.q-opt').forEach(function(o){o.classList.add('disabled')});
-  el.classList.add(ok?'correct':'wrong');
-  if(!ok){el.closest('.q-opts').querySelectorAll('.q-opt').forEach(function(o){if(o.getAttribute('onclick')&&o.getAttribute('onclick').indexOf(',true)')>-1)o.classList.add('correct');});}
-  var expl=document.getElementById(qid+'e');
-  expl.innerHTML='<div class="'+(ok?'expl-ok':'expl-no')+'">'+E[qid][ok?'c':'w']+'</div>';
-  expl.classList.add('show');
-  if(Object.keys(answered).length===total){
-    document.getElementById('snum').textContent=correct+'/'+total;
-    document.getElementById('slbl').textContent=
-      correct===total?'Perfect score! 🎉':correct>=9?'Excellent!':correct>=7?'Good. Fokusiraj se na was/were i irregular PP.':correct>=5?'Vrati se na Learn — pasivne formule.':'Vrati se na Learn i idi polako.';
-    document.getElementById('score').classList.add('show');
-    if(correct>=8){document.getElementById('completionBadge').style.display='block';tabDone[2]=true;saveProgress();document.querySelectorAll('.tab')[2].classList.add('done-tab');}
-  }
-}
-
-function retryQuiz(){
-  answered={};correct=0;
-  QORDER.forEach(function(qid){
-    var b=document.getElementById(qid);if(!b)return;
-    b.querySelectorAll('.q-opt').forEach(function(o){o.classList.remove('correct','wrong','disabled')});
-    var e=document.getElementById(qid+'e');if(e){e.innerHTML='';e.classList.remove('show');}
-  });
-  document.getElementById('score').classList.remove('show');
-  document.getElementById('completionBadge').style.display='none';
-  tabDone[2]=false;saveProgress();
-  document.getElementById('l2').scrollIntoView({behavior:'smooth'});
-}
-
-document.addEventListener('keydown',function(e){
-  var layer=document.querySelector('.layer.active');
-  if(!layer||layer.id!=='l2')return;
-  var k=parseInt(e.key);
-  if(k>=1&&k<=4){
-    for(var i=0;i<QORDER.length;i++){
-      if(answered[QORDER[i]]===undefined){
-        var opts=document.querySelectorAll('#'+QORDER[i]+' .q-opt:not(.disabled)');
-        if(opts[k-1])opts[k-1].click();break;
-      }
-    }
-  }
-  var wrap=document.getElementById('sdq-wrap');
-  if(!wrap)return;
-  var btns=wrap.querySelectorAll('.sd-btn');
-  if(e.key==='1'&&btns[0])btns[0].click();
-  if(e.key==='2'&&btns[1])btns[1].click();
-  if(e.key==='3'&&btns[2])btns[2].click();
-});
-
-function checkFitb(inputId,fbId,answer,key){
-  var inp=document.getElementById(inputId);var fb=document.getElementById(fbId);
-  if(!inp||inp.disabled)return;
-  var val=inp.value.trim().toLowerCase();
-  var btn=inp.parentElement.querySelector('.fitb-btn');
-  if(!val)return;
-  inp.disabled=true;if(btn)btn.disabled=true;
-  fb.classList.add('show');
-  var ok=val===answer.toLowerCase();
-  inp.classList.add(ok?'ok':'fail');fb.classList.add(ok?'ok':'fail');
-  var exp=FITB[key]||'';
-  fb.innerHTML=ok?'✓ Correct: <strong>'+answer+'</strong>'+(exp?' — '+exp:''):'✗ Your answer: <strong>'+(inp.value.trim()||'—')+'</strong> · Correct: <strong>'+answer+'</strong>'+(exp?' — '+exp:'');
-}
-
-function toggleReveal(card){
-  var isOpen=card.classList.contains('open');
-  card.classList.toggle('open');
-  card.setAttribute('aria-expanded',!isOpen?'true':'false');
-}
-function showErrFix(id,btn){
-  document.getElementById(id).classList.add('show');
-  if(btn){btn.setAttribute('aria-expanded','true');btn.style.display='none';}
-}
-
-var drillAnswered={},drillCorrect=0,drillTotal=5;
-function svAns(el,id,isCorrect,correctForm){
-  if(drillAnswered[id])return;
-  drillAnswered[id]=true;if(isCorrect)drillCorrect++;
-  var opts=el.closest('.sv-opts').querySelectorAll('.sv-opt');
-  opts.forEach(function(o){o.style.pointerEvents='none'});
-  var fb=document.getElementById(id+'fb');
-  if(isCorrect){el.classList.add('sv-correct');if(fb){fb.className='sv-fb ok show';fb.innerHTML='✓ Točno! <strong>'+correctForm+'</strong>';}}
-  else{el.classList.add('sv-wrong');opts.forEach(function(o){if(o!==el)o.classList.add('sv-reveal');});if(fb){fb.className='sv-fb no show';fb.innerHTML='✗ Netočno. Točno: <strong>'+correctForm+'</strong>';}}
-  if(Object.keys(drillAnswered).length===drillTotal){
-    var box=document.getElementById('sv-score-box');
-    if(box){
-      document.getElementById('sv-score-num').textContent=drillCorrect+'/'+drillTotal;
-      document.getElementById('sv-score-lbl').textContent=drillCorrect===5?'Savršen! 🎉':drillCorrect>=4?'Odlično!':drillCorrect>=3?'Dobro — ponovi was/were i irregular PP.':'Vrati se na tablicu pasivnih oblika.';
-      box.classList.add('show');
-    }
-  }
-}
-
-function copyFormula(btn,text){
-  if(!navigator.clipboard){btn.textContent='✗ N/A';return;}
-  navigator.clipboard.writeText(text).then(function(){btn.textContent='✓ Kopirano';btn.classList.add('copied');setTimeout(function(){btn.textContent='copy';btn.classList.remove('copied');},2000);});
-}
-
-var SD=[
-  {s:"English _______ all over the world. (speak — PS pasiv)",        opts:["is spoken","was spoken","is speaking"],   ans:0, exp:"PS pasiv: is/am/are + PP. 'English' = jednina → is. speak → spoken."},
-  {s:"The bridge _______ last year. (build — PSt pasiv)",             opts:["is built","was built","has been built"],   ans:1, exp:"'last year' = prošlost → Past Simple pasiv: was/were + PP. build → built."},
-  {s:"The windows _______ just now. (clean — PP pasiv)",              opts:["were cleaned","have been cleaned","are cleaned"], ans:1, exp:"'just now' → Present Perfect pasiv: have been + PP. 'windows' = množina → have been."},
-  {s:"The report _______ by Friday. (finish — Future pasiv)",         opts:["will finish","will be finished","is finished"], ans:1, exp:"Future pasiv: will be + PP. 'will be finished' — will + be + PP uvijek."},
-  {s:"Phones _______ in the exam room. (not / allow — PS pasiv neg)", opts:["aren't allowed","weren't allowed","haven't been allowed"], ans:0, exp:"PS pasiv negativ (generalno pravilo): aren't + PP. 'Phones' = množina."},
-  {s:"The car _______ at the moment. (repair — PC pasiv)",            opts:["is repaired","is being repaired","was repaired"], ans:1, exp:"PC pasiv: is/are being + PP. 'at the moment' = u tijeku → is being repaired."},
-  {s:"This novel _______ by Tolkien. (write — PSt pasiv)",            opts:["was written","is written","has been written"], ans:0, exp:"Prošlost (specifična radnja) → Past Simple pasiv. write → written (irregular PP)."},
-  {s:"All tickets _______ sold out. (modal pasiv)",                   opts:["must","must be","must been"],              ans:1, exp:"Modalni pasiv: modal + be + PP. 'must be sold' — be (ne been!) uz modalne."},
-  {s:"Rice _______ in many countries. (grow — PS pasiv)",             opts:["grows","is grown","was grown"],            ans:1, exp:"PS pasiv za opće istine: is/are + PP. grow → grown. 'Rice' → is grown."},
-  {s:"The new school _______ opened last month. Everyone is excited!", opts:["has been","was been","is been"], ans:0, exp:"PP pasiv: has/have been + PP. 'The new school' = jednina → has been. 'was been' i 'is been' ne postoje."}
+  {s:"The new school _______ opened last month. Everyone is excited!", opts:["has been","was","is"], ans:1, exp:"'last month' = završeno vrijeme → Past Simple pasiv: was opened. 'has been opened' ne ide uz last month (vidi Ch03)."}
 ];
 
 function openMobDrawer(){var d=document.getElementById('mobDrawer');if(d){d.classList.add('open');document.body.style.overflow='hidden';}}
@@ -2144,7 +1945,7 @@ function openDiscereModal(){var m=document.getElementById('disc-modal');if(m)m.c
 function closeDiscModal(){var m=document.getElementById('disc-modal');if(m)m.classList.remove('show');}
 function goCheckout(){
   closePwModal();closeDiscModal();
-  if(window.parent&&window.parent!==window){window.parent.postMessage({type:'maturiraj:navigateUrl',url:'/pro'},'*');}
+  window.postMessage({type:'maturiraj:navigateUrl',url:'/pro'},window.location.origin);
 }
 document.addEventListener('keydown',function(e){if(e.key==='Escape'){closePwModal();closeDiscModal();}});
 `;

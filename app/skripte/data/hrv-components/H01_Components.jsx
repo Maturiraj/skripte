@@ -162,8 +162,8 @@ export function StatCardsAntigona() {
   const stats = [
     {ico:'🎭', val:'~441. pr. Kr.', lbl:'Antigona nastala', sub:'Periklovo doba'},
     {ico:'⚖️', val:'2 zakona', lbl:'Središnji sukob', sub:'božanski vs. ljudski'},
-    {ico:'🏛️', val:'5 teza', lbl:'Za esej na maturi', sub:'pripremi sve napamet'},
-    {ico:'📖', val:'1 / 6', lbl:'Vjerojatnost ispita', sub:'jedno od 6 ispitnih djela'},
+    {ico:'🏛️', val:'5 teza', lbl:'Vježba interpretacije', sub:'potkrijepi primjerom'},
+    {ico:'📖', val:'Čitanje', lbl:'Antigona', sub:'likovi i sukob'},
   ];
   return (
     <>
@@ -209,7 +209,7 @@ export function TimelineAntika() {
     {god:'2100. pr. Kr.', ev:'Ep o Gilgamešu', note:'Prvo veliko književno djelo', star:false},
     {god:'800. pr. Kr.', ev:'Homer — Ilijada i Odiseja', note:'Temelj zapadne književnosti', star:false},
     {god:'6. st. pr. Kr.', ev:'Nastanak grčke tragedije', note:'Dionizova proslava → kor → glumci', star:false},
-    {god:'~441. pr. Kr.', ev:'Sofoklo — Antigona ⭐', note:'Uvodi 3. glumca · ispitno djelo 2025/26', star:true},
+    {god:'~441. pr. Kr.', ev:'Sofoklo — Antigona ⭐', note:'Uvodi 3. glumca · djelo za čitanje', star:true},
     {god:'~429. pr. Kr.', ev:'Sofoklo — Kralj Edip', note:'Aristotel: savršena tragedija', star:false},
     {god:'19. st.–danas', ev:'Antigona živi dalje', note:'Brecht, Anouilh — 60+ verzija', star:false},
   ];
@@ -344,7 +344,7 @@ export function SVGTragedija() {
 
 export function SVGBodoviMaturi() {
   const cjeline = [
-    {n:'Školski esej',       b:30, color:'#DC322F',             note:'Antigona ispitno djelo ⭐'},
+    {n:'Školski esej',       b:30, color:'#DC322F',             note:'Pogledaj godišnji izbor u H27'},
     {n:'Čit. knj. teksta',   b:20, color:'#e9b446',             note:'Ilijada, Odiseja, Biblija ⭐'},
     {n:'Sažetak',            b:18, color:'#6b9bff',             note:'—'},
     {n:'Ustroj hrv. jez.',   b:15, color:'#3ecf6e',             note:'—'},
@@ -644,7 +644,7 @@ export function AccordionEsejTezeH01() {
 export function AccordionCitatiH01() {
   const citati = [
     {c:'"Nisam mislila da tvoje naredbe imaju toliku moć da smrtnik može pregaziti nepisane i nepropadljive zakone bogova."', tko:'Antigona → Kreontu', za:'T1, T3, T4'},
-    {c:'"Mnogo je čudesa, al\' ništa čudesnije od čovjeka."', tko:'Kor, 1. stasimon', za:'T4 · Obavezan u svakom eseju!'},
+    {c:'"Mnogo je čudesa, al\' ništa čudesnije od čovjeka."', tko:'Kor, 1. stasimon', za:'T4 · Objasni smisao citata u kontekstu.'},
     {c:'"Nisam rođena da mrzim, nego da volim."',             tko:'Antigona',          za:'Karakterizacija, T1, T5'},
     {c:'"Država nije jednog čovjeka posjed."',                tko:'Hemon → Kreontu',  za:'T2, Kreontova hybris'},
     {c:'"Sve su mi ruke pune zla."',                          tko:'Kreont — finale',  za:'T2 · Kreontov anagnorizis'},
@@ -683,7 +683,7 @@ export function CrossChapterH01() {
   const bridges = [
     {ch:'H17 → Stilske figure',       opis:'Antigona prepuna figura: metafora, antiteza (Antigona vs Kreont), ironija Tirezije. H17 arsenal direktno koristiš u stilskoj analizi Antigone.'},
     {ch:'H11–H16 → Hrv. književnost', opis:'Antičke teme žive dalje: Marulićeva Judita (H12) imitira Homera, Krleža (H16) koristi grčku tragičku strukturu, hybris prolazi kroz sve epohe.'},
-    {ch:'H27 → Školski esej',         opis:'H01 je jedno od 6 ispitnih djela. 5 esejnih teza direktno koristiš u H27 UKR formuli. Citati = arsenal za uvod, razradu i zaključak.'},
+    {ch:'H27 → Školski esej', opis:'Na Antigoni uvježbaj kako potkrijepiti tezu primjerom. U H27 pronađi djela za ovogodišnji esej.'},
     {ch:'H23 → Povijest hrv. jezika', opis:'Biblija i antički tekstovi utjecali su na staroslavenski i prve hrv. tekstove. H01 → H23 je kulturno-civilizacijski most kroz 2000 godina.'},
   ];
   return (

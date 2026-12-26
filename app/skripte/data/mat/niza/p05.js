@@ -1744,7 +1744,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
     <h1 class="ch-title"><span class="acc">Linearne</span> jednadžbe i nejednadžbe</h1>
   </div>
   <div class="topbar-R">
-    <span class="pill pts">5-8 BODOVA</span>
+    <span class="pill pts">Nejednadžbe</span>
     <span class="pill time">~45 MIN</span>
     <span class="pill prio">★★★★★</span>
   </div>
@@ -1755,7 +1755,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
     <h2 class="welcome-h">⚖ Linearne jednadžbe i nejednadžbe — temelj algebre</h2>
     <button class="welcome-x" onclick="closeWelcome()" aria-label="Zatvori">✕</button>
   </div>
-  <p class="welcome-t">Linearne jednadžbe i nejednadžbe daju <strong>5–8 bodova mature</strong>. Rješavanje jednadžbi s jednom nepoznanicom, jednadžbi s razlomcima, jednadžbi s apsolutnom vrijednosti, linearne nejednadžbe i intervali. <strong>Kalkulator jednadžbi</strong>, 28 Drill pitanja i 9 SR primjera.</p>
+  <p class="welcome-t">Pri dijeljenju nejednadžbe negativnim brojem obrni znak. Provjeri rješenje vrijednošću s jedne strane granice.</p>
 </div>
 
 <div class="restore" id="restore">
@@ -1791,7 +1791,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
     <span class="hero-prio">⭐⭐⭐⭐⭐</span>
   </div>
   <h2 class="hero-h"><span class="acc">Linearne</span> jednadžbe — <span class="acc2">ax + b = c</span></h2>
-  <p class="hero-sub">ax + b = c, ax + b &lt; c, |x − a| ≤ r. <strong>5–8 bodova mature</strong>. Temelj za kvadratne jednadžbe (P06) i sustave (P07).</p>
+  <p class="hero-sub">Iz −2x &lt; 6 slijedi x &gt; −3. Za x = 0 vrijedi 0 &lt; 6, dok za x = −4 dobivamo netočnu tvrdnju 8 &lt; 6.</p>
   
   <div class="hero-chips">
     <span class="hero-chip"><span class="ci">📐</span> Tjeme, nultočke, diskriminanta</span>
@@ -1948,13 +1948,13 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
   </div>
 </div>
 
-<div class="sec-head"><span class="sec-badge">10 / 12</span><h3 class="sec-h">📝 NCVVO zadaci iz mature</h3></div>
+<div class="sec-head"><span class="sec-badge">10 / 12</span><h3 class="sec-h">📝 Zadatci za vježbu</h3></div>
 <div class="sec-body">
   <div class="ncvvo-wrap">
-    <div class="ncvvo-item"><div class="ncvvo-no">1</div><div class="ncvvo-content"><div style="font-family:var(--mono);font-size:9px;color:var(--amber);font-weight:700;margin-bottom:4px">MAT B 2024 LJETO · Zadatak 3 · 3 boda</div><div style="font-size:13.5px;color:var(--t1);font-weight:600;line-height:1.6">Rijesi: 3(x−2)=2x+1.<br><span style="font-family:var(--mono);font-size:11px;color:var(--t2)">→ 3x−6=2x+1 → <strong>x=7</strong>.</span></div></div></div>
-    <div class="ncvvo-item"><div class="ncvvo-no">2</div><div class="ncvvo-content"><div style="font-family:var(--mono);font-size:9px;color:var(--amber);font-weight:700;margin-bottom:4px">MAT B 2023 JESEN · Zadatak 4 · 3 boda</div><div style="font-size:13.5px;color:var(--t1);font-weight:600;line-height:1.6">Rijesi: −2x+5≥1.<br><span style="font-family:var(--mono);font-size:11px;color:var(--t2)">→ −2x≥−4 → <strong>x≤2</strong>. Rješenje: x∈(−∞,2].</span></div></div></div>
-    <div class="ncvvo-item"><div class="ncvvo-no">3</div><div class="ncvvo-content"><div style="font-family:var(--mono);font-size:9px;color:var(--amber);font-weight:700;margin-bottom:4px">MAT B 2022 LJETO · Zadatak 5 · 4 boda</div><div style="font-size:13.5px;color:var(--t1);font-weight:600;line-height:1.6">Rijesi: |x−3|&lt;4.<br><span style="font-family:var(--mono);font-size:11px;color:var(--t2)">→ <strong>x∈(−1,7)</strong>.</span></div></div></div>
-    <div class="ncvvo-item"><div class="ncvvo-no">4</div><div class="ncvvo-content"><div style="font-family:var(--mono);font-size:9px;color:var(--amber);font-weight:700;margin-bottom:4px">MAT B 2021 JESEN · Zadatak 5 · 3 boda</div><div style="font-size:13.5px;color:var(--t1);font-weight:600;line-height:1.6">Rijesi: x/3−x/4=1.<br><span style="font-family:var(--mono);font-size:11px;color:var(--t2)">→ NZV=12: 4x−3x=12 → <strong>x=12</strong>.</span></div></div></div>
+    <div class="ncvvo-item"><div class="ncvvo-no">1</div><div class="ncvvo-content"><div style="font-family:var(--mono);font-size:9px;color:var(--amber);font-weight:700;margin-bottom:4px">Vježba za samoprovjeru</div><div style="font-size:13.5px;color:var(--t1);font-weight:600;line-height:1.6">Rijesi: 3(x−2)=2x+1.<br><span style="font-family:var(--mono);font-size:11px;color:var(--t2)">→ 3x−6=2x+1 → <strong>x=7</strong>.</span></div></div></div>
+    <div class="ncvvo-item"><div class="ncvvo-no">2</div><div class="ncvvo-content"><div style="font-family:var(--mono);font-size:9px;color:var(--amber);font-weight:700;margin-bottom:4px">Vježba za samoprovjeru</div><div style="font-size:13.5px;color:var(--t1);font-weight:600;line-height:1.6">Rijesi: −2x+5≥1.<br><span style="font-family:var(--mono);font-size:11px;color:var(--t2)">→ −2x≥−4 → <strong>x≤2</strong>. Rješenje: x∈(−∞,2].</span></div></div></div>
+    <div class="ncvvo-item"><div class="ncvvo-no">3</div><div class="ncvvo-content"><div style="font-family:var(--mono);font-size:9px;color:var(--amber);font-weight:700;margin-bottom:4px">Vježba za samoprovjeru</div><div style="font-size:13.5px;color:var(--t1);font-weight:600;line-height:1.6">Rijesi: |x−3|&lt;4.<br><span style="font-family:var(--mono);font-size:11px;color:var(--t2)">→ <strong>x∈(−1,7)</strong>.</span></div></div></div>
+    <div class="ncvvo-item"><div class="ncvvo-no">4</div><div class="ncvvo-content"><div style="font-family:var(--mono);font-size:9px;color:var(--amber);font-weight:700;margin-bottom:4px">Vježba za samoprovjeru</div><div style="font-size:13.5px;color:var(--t1);font-weight:600;line-height:1.6">Rijesi: x/3−x/4=1.<br><span style="font-family:var(--mono);font-size:11px;color:var(--t2)">→ NZV=12: 4x−3x=12 → <strong>x=12</strong>.</span></div></div></div>
   </div>
   <div class="bug-box"><div class="bug-head">🐛 Prepoznaj grešku — dijeljenje nejednadžbe</div><div class="bug-body"><div class="bug-quote">Student: <em>"−2x &gt; 4 → x &gt; −2."</em></div><div class="bug-task">x <span class="wrong">&gt; −2</span></div><div class="bug-opts" id="bug1-opts">
       <div class="bug-opt" onclick="bugAns(1,0,this)">A) Točno — div. s −2 daje x>−2.</div>
@@ -2262,7 +2262,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
   </div>
 </div>
 <div style="font-size:12.5px;color:var(--t2);line-height:1.55;margin-bottom:10px">Pitaj o faktorizaciji, razlici kvadrata, binomnom teoremu — odgovor prilagođen tvom tempu.</div>
-<div style="font-size:12px;color:var(--t2)">Vježbaj faktorizaciju na pravim NCVVO zadacima.</div>
+<div style="font-size:12px;color:var(--t2)">Odaberi zadatke iz ove teme i provjeri postupak.</div>
 
 <div class="cn-wrap">
   <div class="cn-title">→ Nastavi učenje</div>
@@ -4448,7 +4448,7 @@ setTimeout(function(){ if(typeof drShow==="function")drShow(); if(typeof renderQ
         <div style="font-family:var(--mono);font-size:11px;color:var(--t3)">Standard · 9,99€/mj</div>
       </div>
     </div>
-    <div style="color:var(--t2);font-size:13.5px;line-height:1.65;margin-bottom:16px">Pristup <strong style="color:var(--t1)">70+ pravih NCVVO ispita</strong> — MAT B, od 2010. do danas. Automatsko bodovanje, statistike po temama, prikaz grešaka.</div>
+    <div style="color:var(--t2);font-size:13.5px;line-height:1.65;margin-bottom:16px">Odaberi dostupan ispit osnovne razine i provjeri svoje znanje.</div>
     <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:18px">
       <div style="background:rgba(52,211,153,0.07);border:1px solid rgba(52,211,153,0.2);border-radius:8px;padding:10px 12px;font-size:12px"><div style="color:var(--green);font-weight:700;margin-bottom:3px">✓ Pravi ispiti</div><div style="color:var(--t2)">70+ roka od 2010.</div></div>
       <div style="background:rgba(52,211,153,0.07);border:1px solid rgba(52,211,153,0.2);border-radius:8px;padding:10px 12px;font-size:12px"><div style="color:var(--green);font-weight:700;margin-bottom:3px">✓ Auto feedback</div><div style="color:var(--t2)">Svaki korak objašnjen</div></div>

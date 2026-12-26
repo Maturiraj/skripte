@@ -1,8 +1,10 @@
-﻿// Maturiraj.hr — Engleski niža razina · Poglavlje 13
+// Maturiraj.hr — Engleski niža razina · Poglavlje 13
 // Reported Speech
 // Auto-generated JS modul — sadržaj identičan originalnom HTML fajlu
 "use client";
-import { useEffect, useRef } from "react";
+import { createElement, useEffect, useRef } from "react";
+import { pokreniSkriptu } from "../pokreniSkriptu";
+import { N_PAST_PERFECT, VJEZBE_JS } from "../ispitneVjezbe";
 
 export default function EngleskiNizaPoglavlje13({ onBack, onNext, onPrev, onNavigate }) {
   // Keep latest nav callbacks in ref so interceptor never goes stale
@@ -20,10 +22,7 @@ export default function EngleskiNizaPoglavlje13({ onBack, onNext, onPrev, onNavi
     }
 
     // 2. Expose funkcije na window (onclick handlers trebaju globalni scope)
-    const scriptEl = document.createElement("script");
-    scriptEl.id = "skripta-ch13-js";
-    scriptEl.textContent = CH13_JS;
-    document.body.appendChild(scriptEl);
+    const zaustavi = pokreniSkriptu("skripta-ch13-js", CH13_JS);
 
     // 3. Intercept chapterXX.html navigation → delegate to React
     function navInterceptor(e) {
@@ -53,17 +52,15 @@ export default function EngleskiNizaPoglavlje13({ onBack, onNext, onPrev, onNavi
 
     return () => {
       document.removeEventListener('click', navInterceptor, true);
-      const el = document.getElementById("skripta-ch13-js");
-      if (el) el.remove();
+      zaustavi();
+      document.getElementById(styleId)?.remove();
     };
   }, []);
 
-  return (
-    <div
-      className="skripta-ch13-root"
-      dangerouslySetInnerHTML={{ __html: CH13_BODY }}
-    />
-  );
+  return createElement("div", {
+    className: "skripta-ch13-root",
+    dangerouslySetInnerHTML: { __html: CH13_BODY },
+  });
 }
 
 /* ─── CONTENT ─────────────────────────────────────────────── */
@@ -905,13 +902,13 @@ const CH13_BODY = `<div class="shell">
   <div class="sb-label">// Vještine</div>
   <div class="sb-item" onclick="closeMobDrawer();window.location='chapter08.html'"><span class="sb-dot"></span> 08 · Vokabular — život</div>
   <div class="sb-item" onclick="closeMobDrawer();window.location='chapter09.html'"><span class="sb-dot"></span> 09 · Čitanje s razumijevanjem</div>
-  <div class="sb-item" onclick="closeMobDrawer();window.location='chapter10.html'"><span class="sb-dot"></span> 10 · Pisanje — kratki tekst</div>
+  <div class="sb-item" onclick="closeMobDrawer();window.location='chapter10.html'"><span class="sb-dot"></span> 10 · Pisanje — poruka</div>
   <div class="sb-item" onclick="closeMobDrawer();window.location='chapter11.html'"><span class="sb-dot"></span> 11 · Strategije slušanja</div>
   <div class="sb-item" onclick="closeMobDrawer();window.location='chapter12.html'"><span class="sb-dot"></span> 12 · Višestruki izbor — taktika</div>
   <div class="sb-label">// Prošireno</div>
   <div class="sb-item active" onclick="closeMobDrawer()"><span class="sb-dot"></span> 13 · Neupravni govor</div>
   <div class="sb-item" onclick="closeMobDrawer();window.location='chapter14.html'"><span class="sb-dot"></span> 14 · Članovi: a / an / the</div>
-  <div class="sb-item" onclick="closeMobDrawer();window.location='chapter15.html'"><span class="sb-dot"></span> 15 · Komparativ i tag pitanja</div>
+  <div class="sb-item" onclick="closeMobDrawer();window.location='chapter15.html'"><span class="sb-dot"></span> 15 · Pridjevi i tag pitanja</div>
 </div>
 <nav class="sidebar">
   <div class="sb-brand">
@@ -929,13 +926,13 @@ const CH13_BODY = `<div class="shell">
   <div class="sb-label">// Vještine</div>
   <div class="sb-item" onclick="window.location='chapter08.html'" style="cursor:pointer"><span class="sb-dot"></span> 08 · Vokabular — život</div>
   <div class="sb-item" onclick="window.location='chapter09.html'" style="cursor:pointer"><span class="sb-dot"></span> 09 · Čitanje s razumijevanjem</div>
-  <div class="sb-item" onclick="window.location='chapter10.html'" style="cursor:pointer"><span class="sb-dot"></span> 10 · Pisanje — kratki tekst</div>
+  <div class="sb-item" onclick="window.location='chapter10.html'" style="cursor:pointer"><span class="sb-dot"></span> 10 · Pisanje — poruka</div>
   <div class="sb-item" onclick="window.location='chapter11.html'" style="cursor:pointer"><span class="sb-dot"></span> 11 · Strategije slušanja</div>
   <div class="sb-item" onclick="window.location='chapter12.html'" style="cursor:pointer"><span class="sb-dot"></span> 12 · Višestruki izbor — taktika</div>
   <div class="sb-label">// Prošireno</div>
   <div class="sb-item active"><span class="sb-dot"></span> 13 · Neupravni govor</div>
   <div class="sb-item" onclick="window.location='chapter14.html'" style="cursor:pointer"><span class="sb-dot"></span> 14 · Članovi: a / an / the</div>
-  <div class="sb-item" onclick="window.location='chapter15.html'" style="cursor:pointer"><span class="sb-dot"></span> 15 · Komparativ i tag pitanja</div>
+  <div class="sb-item" onclick="window.location='chapter15.html'" style="cursor:pointer"><span class="sb-dot"></span> 15 · Pridjevi i tag pitanja</div>
   <div class="sb-footer">13 / 15 · maturiraj.hr</div>
 </nav>
 
@@ -977,10 +974,10 @@ const CH13_BODY = `<div class="shell">
 
         <div style="margin-bottom:16px;padding:14px 18px;background:var(--amber-dim);border:1px solid var(--amber-border);border-radius:var(--r3)">
       <div style="font-family:var(--mono);font-size:9.5px;font-weight:700;letter-spacing:1.2px;text-transform:uppercase;color:var(--amber);margin-bottom:6px">// pro&#353;ireno gradivo &mdash; za koga je ovo?</div>
-    <div style="padding:7px 12px;background:var(--bg-elevated);border-radius:var(--r2);font-size:12px;color:var(--t3);margin-top:8px;font-family:var(--mono)">&#x1F4CB; Na ispitu: reported speech se pojavljuje u <b style="color:var(--t2)">gap fill formatu</b> &mdash; nije zasebna sekcija nego dio gramatičkih zadataka.</div>
+    <div style="padding:7px 12px;background:var(--bg-elevated);border-radius:var(--r2);font-size:12px;color:var(--t3);margin-top:8px;font-family:var(--mono)">&#x1F4CB; Na ispitu nema zasebnog gramatičkog dijela: neupravni govor može se pojaviti u dopunjavanju teksta, u tekstovima za čitanje i u tvojoj poruci.</div>
 
       <div style="font-size:13px;color:var(--t2);line-height:1.6">
-        <b>Ch13 (Reported Speech)</b> pokriva neizravni govor i backshift glagola. Na ispitu se pojavljuje u <b>1&ndash;3 pitanja u gramatičkom dijelu</b>.<br>
+        <b>Ch13 (Reported Speech)</b> pokriva neizravni govor i backshift glagola. Naveden je u popisu struktura ispitnog kataloga za osnovnu razinu.<br>
         <span style="font-family:var(--mono);font-size:11px;color:var(--t3)">
           &#x2713; Preporu&#269;a se ako ima&scaron; vi&scaron;e od 1 tjedna pripreme &middot;
           &#x26A0; Ako ima&scaron; manje od 1 tjedna &mdash; fokusiraj se na Ch01&ndash;Ch07 i Ch12 prvo
@@ -1028,7 +1025,7 @@ const CH13_BODY = `<div class="shell">
     <div class="reveal-card" onclick="toggleReveal(this)" role="button" aria-expanded="false" tabindex="0">
       <div class="reveal-q"><span>&#352;to je backshift i za&#353;to se dogodi?</span><span class="reveal-arrow">&#x25BC;</span></div>
       <div class="reveal-ans"><b>Backshift = pomicanje glagola jedan korak u pro&#353;lost.</b><br><br>
-      Zasto: jer reporting verb (said/told) je u pro&#353;losti &rarr; i ono &#353;to je re&#269;eno &bdquo;ide&rdquo; u pro&#353;lost.<br><br>
+      Zašto: jer reporting verb (said/told) je u pro&#353;losti &rarr; i ono &#353;to je re&#269;eno &bdquo;ide&rdquo; u pro&#353;lost.<br><br>
       is/am/are &rarr; <b>was/were</b> &middot; do/does &rarr; <b>did</b> &middot; will &rarr; <b>would</b><br>
       can &rarr; <b>could</b> &middot; have/has+PP &rarr; <b>had+PP</b> &middot; must &rarr; <b>had to</b></div>
     </div>
@@ -1063,7 +1060,7 @@ const CH13_BODY = `<div class="shell">
     <div class="panic-box">
       <div class="panic-hd">&#x1F6A8; ako zaglavim &mdash; &#269;ini ovo</div>
       <div class="panic-body">
-        <div class="panic-step"><div class="panic-num">1</div><div class="panic-text">Backshiftaj SVAKI glagol &mdash; ni&#353;ta ne smije ostati u prezentu</div></div>
+        <div class="panic-step"><div class="panic-num">1</div><div class="panic-text">Pomakni svaki glagol u prošlost (iznimka: opće istine, npr. He said that water boils at 100°C)</div></div>
         <div class="panic-step"><div class="panic-num">2</div><div class="panic-text">Provjeri: ima li objekt? Ako da &rarr; <b>told</b>. Ako ne &rarr; <b>said</b>.</div></div>
         <div class="panic-step"><div class="panic-num">3</div><div class="panic-text">Je li pitanje? &rarr; if/whether (yes/no) ili wh-word &rarr; NEMA inverzije &rarr; NEMA upitnika</div></div>
         <div class="panic-step"><div class="panic-num">4</div><div class="panic-text">Zamjenice: I &rarr; he/she, my &rarr; his/her, we &rarr; they</div></div>
@@ -1133,7 +1130,7 @@ const CH13_BODY = `<div class="shell">
           subject + <span class="kw">asked</span> + <span class="val">if/whether</span> + subject + <span class="val">backshift glagol</span><br>
           <span style="font-size:12.5px;color:var(--t2)">
             &bdquo;Are you ready?&rdquo; &rarr; She asked <b>if</b> I <b>was</b> ready.<br>
-            &bdquo;Did he call?&rdquo; &rarr; He asked <b>whether</b> she <b>had called</b>.<br>
+            &bdquo;Did he call?&rdquo; &rarr; She asked <b>whether</b> he <b>had called</b>.<br>
             <span style="color:var(--red)">&#x274C; She asked <b>are you ready</b>? &rarr; &#x2713; She asked <b>if</b> I <b>was</b> ready.</span>
           </span>
         </div>
@@ -1186,7 +1183,7 @@ const CH13_BODY = `<div class="shell">
     <hr class="divider">
         <div style="padding:10px 14px;background:var(--amber-dim);border:1px solid var(--amber-border);border-radius:var(--r3);margin-bottom:14px;font-size:13px;color:var(--t2)">
       <span style="font-family:var(--mono);font-size:9.5px;font-weight:700;color:var(--amber);text-transform:uppercase;letter-spacing:.8px">// ispitna u&#269;estalost</span><br>
-      Reported speech se pojavljuje u <b>1&ndash;3 pitanja</b> u grammati&#269;kom dijelu mature. Ovo poglavlje poma&#382;e osigurati te bodove &mdash; posebno <b>said vs told</b> i <b>backshift zamke</b> koje NCVVO najvi&#353;e testira.
+      Neupravni govor je u popisu struktura za osnovnu razinu. Najviše pazi na said/told i na pomak vremena.
     </div>
 <div class="sec-label">// zna&#269;ajne zamke &mdash; za&#353;to NIJE to&#269;no?</div>
     <div class="why-not">
@@ -1236,9 +1233,9 @@ const CH13_BODY = `<div class="shell">
         <div class="radar-item"><div class="radar-badge rb-trap">ZAMKA 1</div><div class="radar-text"><b>said me &#x274C; &mdash; told me &#x2713;</b><br>Najtipičnija zamka. Pamti: said (bez obj.) vs told (s obj. uvijek!).</div></div>
         <div class="radar-item"><div class="radar-badge rb-trap">ZAMKA 2</div><div class="radar-text"><b>Inverzija u neizravnom pitanju &#x274C;</b><br>He asked where <b>did she live</b>? &rarr; He asked where she <b>lived</b>. Bez inverzije, bez upitnika!</div></div>
         <div class="radar-item"><div class="radar-badge rb-trap">ZAMKA 3</div><div class="radar-text"><b>Zaboraviti backshift</b><br>She said she <b>is</b> &rarr; She said she <b>was</b>. Svaki prezent glagol mora postati prošlost.</div></div>
-        <div class="radar-item"><div class="radar-badge rb-trap">ZAMKA 4</div><div class="radar-text"><b>must ostaje must &#x274C;</b><br>must u reported speech uvijek &rarr; <b>had to</b>. must to = ne postoji!</div></div>
+        <div class="radar-item"><div class="radar-badge rb-trap">ZAMKA 4</div><div class="radar-text"><b>must ostaje must &#x274C;</b><br>must u reported speech najčešće → had to. must to = ne postoji!</div></div>
         <div class="radar-item"><div class="radar-badge rb-trap">ZAMKA 5</div><div class="radar-text"><b>Upitnik u neizravnom pitanju &#x274C;</b><br>She asked if I was ready<b>.</b> (to&#269;ka, ne ?) &mdash; neizravno pitanje je izjavna re&#269;enica!</div></div>
-        <div class="radar-item"><div class="radar-badge rb-where">GDJE</div><div class="radar-text"><b>Na ispitu:</b> gap fill (upi&#353;i backshiftani glagol) &middot; MCQ (odaberi to&#269;nu formu) &middot; error correction<br><b>Uvijek testirano:</b> said vs told &middot; will&rarr;would &middot; can&rarr;could &middot; pitanja bez inverzije</div></div>
+        <div class="radar-item"><div class="radar-badge rb-where">GDJE</div><div class="radar-text"><b>Na ispitu: dopunjavanje teksta s ponuđenim odgovorima ili riječima · čitanje · pisanje</b><br><b>Uvijek testirano:</b> said vs told &middot; will&rarr;would &middot; can&rarr;could &middot; pitanja bez inverzije</div></div>
       </div>
     </div>
 
@@ -1355,7 +1352,7 @@ const CH13_BODY = `<div class="shell">
     <div class="fitb-block" id="fi1">
       <div class="fitb-sent"><span style="color:var(--t3);font-size:12px">"I am tired," she said.</span><br>She said she _______ tired.</div>
       <div class="fitb-inputs">
-        <input class="fitb" id="fi1_inp" placeholder="was" type="text"
+        <input class="fitb" id="fi1_inp" placeholder="tvoj odgovor" type="text"
           onkeydown="if(event.key==='Enter')checkFitb('fi1','f1fb','was','rs')"
           autocomplete="off" autocorrect="off" spellcheck="false">
         <button class="fitb-btn" onclick="checkFitb('fi1','f1fb','was','rs')">Check</button>
@@ -1365,7 +1362,7 @@ const CH13_BODY = `<div class="shell">
     <div class="fitb-block" id="fi2">
       <div class="fitb-sent"><span style="color:var(--t3);font-size:12px">"We will call you," they said.</span><br>They said they _______ call me.</div>
       <div class="fitb-inputs">
-        <input class="fitb" id="fi2_inp" placeholder="would" type="text"
+        <input class="fitb" id="fi2_inp" placeholder="tvoj odgovor" type="text"
           onkeydown="if(event.key==='Enter')checkFitb('fi2','f2fb','would','rs')"
           autocomplete="off" autocorrect="off" spellcheck="false">
         <button class="fitb-btn" onclick="checkFitb('fi2','f2fb','would','rs')">Check</button>
@@ -1375,7 +1372,7 @@ const CH13_BODY = `<div class="shell">
     <div class="fitb-block" id="fi3">
       <div class="fitb-sent"><span style="color:var(--t3);font-size:12px">"He can swim," she said.</span><br>She said he _______ swim.</div>
       <div class="fitb-inputs">
-        <input class="fitb" id="fi3_inp" placeholder="could" type="text"
+        <input class="fitb" id="fi3_inp" placeholder="tvoj odgovor" type="text"
           onkeydown="if(event.key==='Enter')checkFitb('fi3','f3fb','could','rs')"
           autocomplete="off" autocorrect="off" spellcheck="false">
         <button class="fitb-btn" onclick="checkFitb('fi3','f3fb','could','rs')">Check</button>
@@ -1385,7 +1382,7 @@ const CH13_BODY = `<div class="shell">
     <div class="fitb-block" id="fi4">
       <div class="fitb-sent"><span style="color:var(--t3);font-size:12px">"Where do you live?" he asked.</span><br>He asked where I _______.</div>
       <div class="fitb-inputs">
-        <input class="fitb" id="fi4_inp" placeholder="lived" type="text"
+        <input class="fitb" id="fi4_inp" placeholder="tvoj odgovor" type="text"
           onkeydown="if(event.key==='Enter')checkFitb('fi4','f4fb','lived','rs')"
           autocomplete="off" autocorrect="off" spellcheck="false">
         <button class="fitb-btn" onclick="checkFitb('fi4','f4fb','lived','rs')">Check</button>
@@ -1395,7 +1392,7 @@ const CH13_BODY = `<div class="shell">
     <div class="fitb-block" id="fi5">
       <div class="fitb-sent"><span style="color:var(--t3);font-size:12px">"Are you ready?" she asked.</span><br>She asked _______ I was ready.</div>
       <div class="fitb-inputs">
-        <input class="fitb" id="fi5_inp" placeholder="if" type="text"
+        <input class="fitb" id="fi5_inp" placeholder="tvoj odgovor" type="text"
           onkeydown="if(event.key==='Enter')checkFitb('fi5','f5fb','if','rs')"
           autocomplete="off" autocorrect="off" spellcheck="false">
         <button class="fitb-btn" onclick="checkFitb('fi5','f5fb','if','rs')">Check</button>
@@ -1405,7 +1402,7 @@ const CH13_BODY = `<div class="shell">
     <div class="fitb-block" id="fi6">
       <div class="fitb-sent"><span style="color:var(--t3);font-size:12px">"I have finished," Tom said.</span><br>Tom said he _______ finished.</div>
       <div class="fitb-inputs">
-        <input class="fitb" id="fi6_inp" placeholder="had" type="text"
+        <input class="fitb" id="fi6_inp" placeholder="tvoj odgovor" type="text"
           onkeydown="if(event.key==='Enter')checkFitb('fi6','f6fb','had','rs')"
           autocomplete="off" autocorrect="off" spellcheck="false">
         <button class="fitb-btn" onclick="checkFitb('fi6','f6fb','had','rs')">Check</button>
@@ -1415,7 +1412,7 @@ const CH13_BODY = `<div class="shell">
 
     <hr class="divider">
     <div class="sec-label">// error correction &mdash; prona&#273;i gre&#353;ku</div>
-    <p class="prose" style="margin-bottom:14px">Svaka re&#269;enica sadr&#382;i tipi&#269;nu gre&#353;ku u reported speech. Klikni da vidis ispravak.</p>
+    <p class="prose" style="margin-bottom:14px">Svaka re&#269;enica sadr&#382;i tipi&#269;nu gre&#353;ku u reported speech. Klikni da vidiš ispravak.</p>
     <div class="err-drill">
       <div class="err-item">
         <div class="err-sent">""She said me that she was happy.""</div>
@@ -1444,6 +1441,7 @@ const CH13_BODY = `<div class="shell">
       </div>
     </div>
 
+    ${N_PAST_PERFECT}
     <div class="cta">
       <div><div class="cta-eye">discere archive</div><div class="cta-title">Vje&#382;baj sa stvarnim zadacima mature</div><div class="cta-sub">Svi NCVVO zadaci 2010.&ndash;2026. uz detaljna obja&#353;njenja.</div></div>
       <a href="https://maturiraj.hr" class="cta-btn">Open Discere &rarr;</a>
@@ -1482,7 +1480,7 @@ const CH13_BODY = `<div class="shell">
     </div>
     <div class="reveal-card" onclick="toggleReveal(this)" role="button" aria-expanded="false" tabindex="0">
       <div class="reveal-q"><span>Veza s ch06 &mdash; conditionals u reported speech</span><span class="reveal-arrow">&#x25BC;</span></div>
-      <div class="reveal-ans"><b>C1 u reported speech:</b><br>'If it rains, I <b>will</b> stay.' &rarr; She said if it rained, she <b>would</b> stay.<br><br>will&rarr;would (backshift) &middot; if + PS ostaje isti (ne backshifta dalje)<br><br>Na ni&#382;oj razini: C1&rarr;backshifted C1 je najtipičniji.</div>
+      <div class="reveal-ans"><b>C1 u reported speech:</b><br>'If it rains, I <b>will</b> stay.' &rarr; She said if it rained, she <b>would</b> stay.<br><br>will→would · if + Present Simple → if + Past Simple (rains → rained)<br><br>Na ni&#382;oj razini: C1&rarr;backshifted C1 je najtipičniji.</div>
     </div>
 
     <hr class="divider">
@@ -1596,7 +1594,16 @@ const CH13_BODY = `<div class="shell">
 </div>
 `;
 
-const CH13_JS = `var tabDone=[false,false,false];
+const CH13_JS = `${VJEZBE_JS}
+// Ujednacava odgovor: tipografski apostrof, razmaci, zavrsna interpunkcija i stegnuti oblici.
+function normAns(s){
+  s=String(s).toLowerCase().replace(/[\\u2018\\u2019\\u02bc]/g,"'").replace(/\\s+/g,' ').trim();
+  if(s===''||/^[-\\u2013\\u2014]$/.test(s))return '\\u2014';
+  s=s.replace(/[.!?]+$/,'').trim();
+  return s.replace(/\\bcan't\\b/g,'cannot').replace(/\\bcan not\\b/g,'cannot').replace(/\\bwon't\\b/g,'will not').replace(/n't\\b/g,' not').replace(/'ll\\b/g,' will').replace(/\\bi'm\\b/g,'i am');
+}
+function isAns(val,answer){return String(answer).split('|').some(function(a){return normAns(a)===normAns(val);});}
+var tabDone=[false,false,false];
 function switchTab(i){
   tabDone[i]=true;saveProgress();
   document.querySelectorAll('.tab').forEach(function(t,j){t.classList.toggle('active',j===i)});
@@ -1633,8 +1640,8 @@ function ans(el,qid,ok){
   if(Object.keys(answered).length===total){
     document.getElementById('snum').textContent=correct+'/'+total;
     document.getElementById('slbl').textContent=
-      correct===total?'Savrseno! Reported Speech svladan. 🎉':
-      correct>=9?'Odlicno!':correct>=7?'Good. Ponovi backshift tablicu.':
+      correct===total?'Savršeno! Reported Speech svladan. 🎉':
+      correct>=9?'Odlično!':correct>=7?'Good. Ponovi backshift tablicu.':
       correct>=5?'Vrati se na formule.':'Vrati se na Learn tab.';
     document.getElementById('score').classList.add('show');
     if(correct>=8){document.getElementById('completionBadge').style.display='block';tabDone[2]=true;saveProgress();document.querySelectorAll('.tab')[2].classList.add('done-tab');}
@@ -1679,11 +1686,11 @@ function checkFitb(id,fbId,correct,tag){
   var inp=document.getElementById(id+'_inp');
   if(!inp||inp.disabled)return;
   var val=inp.value.trim().toLowerCase();
-  var ok=(val===correct.toLowerCase());
+  var ok=(isAns(val,correct));
   inp.disabled=true;
   inp.style.borderColor=ok?'var(--green)':'var(--red)';
   var fb=document.getElementById(fbId);
-  if(fb){fb.innerHTML=ok?'&#x2713; Tocno!':'&#x2717; Tocan oblik: <b>'+correct+'</b>';fb.className='fitb-fb '+(ok?'ok':'no');}
+  if(fb){fb.innerHTML=ok?'&#x2713; Točno!':'&#x2717; Točan oblik: <b>'+correct+'</b>';fb.className='fitb-fb '+(ok?'ok':'no');}
 }
 
 function svAns(el,id,correct){
@@ -1695,7 +1702,7 @@ function svAns(el,id,correct){
   if(isCorrect){el.classList.add('sv-correct');}
   else{el.classList.add('sv-wrong');opts.forEach(function(o){if(o.textContent.trim()===correct)o.classList.add('sv-reveal');});}
   var fb=document.getElementById(id+'fb');
-  if(fb){fb.className='sv-fb '+(isCorrect?'ok':'no')+' show';fb.innerHTML=(isCorrect?'✓ Tocno! ':'✗ Netocno. Tocno: ')+'<strong>'+correct+'</strong>';}
+  if(fb){fb.className='sv-fb '+(isCorrect?'ok':'no')+' show';fb.innerHTML=(isCorrect?'✓ Točno! ':'✗ Netocno. Tocno: ')+'<strong>'+correct+'</strong>';}
 }
 
 function showErrFix(id,btn){
@@ -1726,7 +1733,7 @@ var SD=[
   {s:"He _______ that the meeting was cancelled.", opts:["said","told","asked"], ans:0, exp:"said (bez objekta). told treba objekt: told us."},
   {s:"She asked what I _______ . (do)", opts:["did","do","was doing"], ans:0, exp:"Backshift: do → did. Bez inverzije u neizravnom pitanju!"},
   {s:"She said she _______ already eaten. (have)", opts:["had","has","was"], ans:0, exp:"Backshift: have (PP) → had (Past Perfect)."},
-  {s:"He said he _______ leave the next day. (must)", opts:["had to","must","should"], ans:0, exp:"Backshift: must → had to (jedini moguc oblik!)."}
+  {s:"He said he _______ leave the next day. (must)", opts:["had to","must","should"], ans:0, exp:"Backshift: must → had to. (Must se može i zadržati, ali na ispitu koristi had to.)"}
 ];
 var sdState={idx:0,results:[]};
 
@@ -1740,7 +1747,7 @@ function renderSD(){
     wrap.innerHTML='';
     var sc=sdState.results.filter(function(r){return r}).length;
     document.getElementById('sd-score-num').textContent=sc+'/'+SD.length;
-    document.getElementById('sd-score-lbl').textContent=sc===SD.length?'Savrseno! Backshift svladan. 🎉':sc>=8?'Odlicno! 💪':sc>=6?'Dobro! Ponovi backshift tablicu.':'Vrati se na formule.';
+    document.getElementById('sd-score-lbl').textContent=sc===SD.length?'Savršeno! Backshift svladan. 🎉':sc>=8?'Odlično! 💪':sc>=6?'Dobro! Ponovi backshift tablicu.':'Vrati se na formule.';
     document.getElementById('sd-score-box').classList.add('show');return;
   }
   var q=SD[sdState.idx];
@@ -1786,7 +1793,7 @@ function openDiscereModal(){var m=document.getElementById('disc-modal');if(m)m.c
 function closeDiscModal(){var m=document.getElementById('disc-modal');if(m)m.classList.remove('show');}
 function goCheckout(){
   closePwModal();closeDiscModal();
-  if(window.parent&&window.parent!==window){window.parent.postMessage({type:'maturiraj:navigateUrl',url:'/pro'},'*');}
+  window.postMessage({type:'maturiraj:navigateUrl',url:'/pro'},window.location.origin);
 }
 document.addEventListener('keydown',function(e){if(e.key==='Escape'){closePwModal();closeDiscModal();}});
 `;

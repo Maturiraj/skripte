@@ -14,6 +14,8 @@
 import ChapterWrapper from './ChapterWrapper';
 import { SHARED_LANG_CSS } from './shared-lang-styles';
 
+import { lektiraHtml, katalogUrl, prviIspit, esejIspit } from './hrvKatalog';
+
 const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
 <div class="read-progress" aria-hidden="true"><div class="read-progress-bar" id="rpbar"></div></div>
 <button class="btt" id="btt" onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="Natrag na vrh" title="Natrag na vrh">↑</button>
@@ -130,32 +132,9 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
   <a class="sb-item" data-code="h27" href="/skripte/hrv/h27"><span class="sb-dot"></span>H27 · Školski esej</a>
   <a class="sb-item" data-code="h28" href="/skripte/hrv/h28"><span class="sb-dot"></span>H28 · Sažetak</a>
 
-  <!-- ══ DODATNO — obvezatna djela (deep-dive za esej 2026 + čitanje) ══ -->
-  <div class="sb-era sb-era-d">// Dodatno · obvezatna djela</div>
-  <div class="sb-d-meta">Deep-dive za esej (30 bod) + čitanje (20 bod)</div>
-
-  <a class="sb-item sb-d" data-code="d01" href="/skripte/hrv"><span class="sb-dot"></span>D01 · Sofoklo · Antigona</a>
-  <a class="sb-item sb-d" data-code="d02" data-star="2026" href="/skripte/hrv"><span class="sb-dot"></span>D02 · Petrarca · izbor</a>
-  <a class="sb-item sb-d" data-code="d03" href="/skripte/hrv"><span class="sb-dot"></span>D03 · Shakespeare · Hamlet</a>
-  <a class="sb-item sb-d" data-code="d04" data-star="2026" href="/skripte/hrv"><span class="sb-dot"></span>D04 · Calderón · Život je san</a>
-  <a class="sb-item sb-d" data-code="d05" href="/skripte/hrv"><span class="sb-dot"></span>D05 · Molière · Škrtac</a>
-  <a class="sb-item sb-d" data-code="d06" data-star="2026" href="/skripte/hrv"><span class="sb-dot"></span>D06 · Goethe · Werther</a>
-  <a class="sb-item sb-d" data-code="d07" href="/skripte/hrv"><span class="sb-dot"></span>D07 · Dostojevski · Zločin i kazna</a>
-  <a class="sb-item sb-d" data-code="d08" href="/skripte/hrv"><span class="sb-dot"></span>D08 · Kafka · Preobražaj</a>
-  <a class="sb-item sb-d" data-code="d09" href="/skripte/hrv"><span class="sb-dot"></span>D09 · Camus · Stranac</a>
-  <a class="sb-item sb-d" data-code="d10" href="/skripte/hrv"><span class="sb-dot"></span>D10 · Baudelaire · Cvjetovi zla</a>
-  <a class="sb-item sb-d" data-code="d11" href="/skripte/hrv"><span class="sb-dot"></span>D11 · Držić · Novela od Stanca</a>
-  <a class="sb-item sb-d" data-code="d12" href="/skripte/hrv"><span class="sb-dot"></span>D12 · Marulić · Judita</a>
-  <a class="sb-item sb-d" data-code="d13" href="/skripte/hrv"><span class="sb-dot"></span>D13 · Gundulić · Dubravka</a>
-  <a class="sb-item sb-d" data-code="d14" href="/skripte/hrv"><span class="sb-dot"></span>D14 · Mažuranić · Smail-aga</a>
-  <a class="sb-item sb-d" data-code="d15" href="/skripte/hrv"><span class="sb-dot"></span>D15 · Šenoa · Prijan Lovro</a>
-  <a class="sb-item sb-d" data-code="d16" data-star="2026" href="/skripte/hrv"><span class="sb-dot"></span>D16 · Novak · Posljednji Stipančići</a>
-  <a class="sb-item sb-d" data-code="d17" href="/skripte/hrv"><span class="sb-dot"></span>D17 · Kranjčević · poezija</a>
-  <a class="sb-item sb-d" data-code="d18" href="/skripte/hrv"><span class="sb-dot"></span>D18 · Matoš · izbor</a>
-  <a class="sb-item sb-d" data-code="d19" href="/skripte/hrv"><span class="sb-dot"></span>D19 · Nazor · poezija</a>
-  <a class="sb-item sb-d" data-code="d20" href="/skripte/hrv"><span class="sb-dot"></span>D20 · Šimić · poezija</a>
-  <a class="sb-item sb-d" data-code="d21" data-star="2026" href="/skripte/hrv"><span class="sb-dot"></span>D21 · Krleža · Glembajevi</a>
-  <a class="sb-item sb-d" data-code="d22" data-star="2026" href="/skripte/hrv"><span class="sb-dot"></span>D22 · Marinković · Kiklop</a>
+  <div class="sb-era sb-era-d">Djela za čitanje</div>
+  <div class="sb-d-meta">★ Izbor za esej 2026./2027. · Otvori vježbu u simulatoru</div>
+  ${lektiraHtml}
 
   <div class="sb-footer" id="sb-footer">
     <span id="sb-footer-pos">18 / 28</span> · <span id="sb-footer-title">versifikacija</span>
@@ -180,7 +159,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
   <!-- COUNTDOWN + ACTIONS -->
   <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:20px">
     <div class="countdown" style="margin-bottom:0">
-      ⏳ Do ispita HRV: <strong id="cd-days">—</strong> dana &nbsp;<span style="font-size:9px;color:var(--t3)">(15. 6. 2026.)</span>
+      ⏳ Do ispita HRV: <strong id="cd-days">—</strong> dana &nbsp;<span style="font-size:9px;color:var(--t3)">(16. i 17. 6. 2027.)</span>
     </div>
     <button class="fcb" onclick="window.print()" style="font-size:10px" title="Print / PDF (Ctrl+P)">🖨 Print</button>
     <button class="fcb" onclick="navigator.share?navigator.share({title:'H18 · Versifikacija',url:window.location.href}):navigator.clipboard.writeText(window.location.href)" style="font-size:10px" title="Podijeli">📤 Dijeli</button>
@@ -297,7 +276,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
         <strong>1. Stih</strong> — koliko slogova ima redak? Gdje je pauza (cezura)?<br>
         <strong>2. Metar</strong> — kakav ritam (naglašeni vs. nenaglašeni slogovi)?<br>
         <strong>3. Rima</strong> — podudaraju li se krajevi stihova? Kojim obrascem?<br>
-        <strong>4. Strofa</strong> — koliko stihova zajedno tvori jedinicu (distih, kvartet, sonet)?
+        <strong>4. Strofa</strong> — koliko stihova zajedno tvori jedinicu (distih, tercet, katren)?
       </div>
     </div>
 
@@ -390,7 +369,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
           <tr><td><strong>1. Broj slogova</strong></td><td>Izbroji slogove u stihu naglas</td><td>Deseterac=10, Dvanaesterac=12, Osmerac=8, itd.</td></tr>
           <tr><td><strong>2. Cezura</strong></td><td>Primijeti gdje prirodno praviš pauzu</td><td>4+6 (deseterac), 6+6 (dvanaesterac), 4+4 (osmerac)</td></tr>
           <tr><td><strong>3. Rima</strong></td><td>Pogledaj krajeve stihova</td><td>AABB, ABAB, ABBA, slobodna</td></tr>
-          <tr><td><strong>4. Strofa</strong></td><td>Koliko stihova tvori jedinicu?</td><td>Distih (2), tercet (3), kvartet (4), sonet (14)...</td></tr>
+          <tr><td><strong>4. Strofa</strong></td><td>Koliko stihova tvori jedinicu?</td><td>Distih (2), tercet (3), katren (4), sestina (6), oktava (8)</td></tr>
           <tr><td><strong>5. Ritam (napredno)</strong></td><td>Označi naglašene i nenaglašene slogove</td><td>Jamb, trohej, daktil — tendencije</td></tr>
         </tbody>
       </table>
@@ -435,7 +414,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
           <tr><td><strong>1. Tipovi stihova</strong></td><td>6 glavnih stihova hrv. tradicije</td><td>Kad analiziraš konkretnu pjesmu</td></tr>
           <tr><td><strong>2. Metar i ritam</strong></td><td>3 metrička sustava + klasične stope</td><td>Kad trebaš objasniti ritam</td></tr>
           <tr><td><strong>3. Rima</strong></td><td>Tipovi rime po poziciji i podudarnosti</td><td>Kad analiziraš rimsku shemu</td></tr>
-          <tr><td><strong>4. Strofa</strong></td><td>Od distiha do soneta</td><td>Kad prepoznaješ formu pjesme</td></tr>
+          <tr><td><strong>4. Strofa</strong></td><td>Distih, tercet, katren i druge strofe</td><td>Kad prepoznaješ građu pjesme</td></tr>
           <tr><td><strong>5. Scanner + Drill</strong></td><td>Metrički scanner, flashcards, matching</td><td>Trening i provjera</td></tr>
           <tr><td><strong>6. Kviz</strong></td><td>25 pitanja s primjerima stihova</td><td>Provjera znanja prije ispita</td></tr>
           <tr><td><strong>7. Povijesna tablica</strong></td><td>Kronološki pregled hrv. stiha</td><td>Referenca za esej ili komparaciju</td></tr>
@@ -2353,7 +2332,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
 
       <!-- FOOTER -->
       <div class="ps-footer">
-        <span>Maturiraj.hr · H18 · Povijesna tablica · matura 2026</span>
+        <span>Maturiraj.hr · H18 · Povijesna tablica · matura 2027</span>
         <span>5 stoljeća hrv. stiha: Marulić → Gundulić → Mažuranić → Kranjčević → Matoš → Ujević → Krleža → suvremeni</span>
       </div>
     </div>
@@ -3084,7 +3063,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
 
   <footer class="mod-foot" role="contentinfo">
     <div class="foot-line"><b>Maturiraj.hr</b> · Hrvatski · H18 Versifikacija</div>
-    <div class="foot-line">Autorski sadržaj · Usklađeno s <a href="https://www.ncvvo.hr/ispitni-katalozi-za-drzavnu-maturu-2025-2026/" target="_blank" rel="noopener noreferrer">NCVVO</a> ispitnim katalogom · Ažurirano <time datetime="2026-04-18">travanj 2026.</time></div>
+    <div class="foot-line">Autorski sadržaj · Usklađeno s <a href="${katalogUrl}" target="_blank" rel="noopener noreferrer">NCVVO</a> ispitnim katalogom · Školska godina 2026./2027.</div>
     <div class="foot-line foot-feedback">
       <span class="foot-fb-q">Imaš prijedlog ili si uočio grešku?</span>
       <button type="button" class="foot-fb-btn" onclick="openFeedbackModal()">📝 Prijavi →</button>
@@ -3178,10 +3157,10 @@ var CURRENT_CHAPTER = {
 };
 /* ══ COUNTDOWN — sljedeći maturalni rok ══
    Konfigurabilno: promijeni datum ovdje za različite sezone.
-   Ljetni rok 2026: 8. lipnja 2026 (približno — NCVVO objavljuje točan datum)
+   Prvi rok 2027. prema kalendaru NCVVO-a
 ═════════════════════════════════════════════ */
-var MATURA_NEXT = new Date('2026-06-08T08:00:00+02:00');
-var MATURA_LABEL = 'Ljetna matura 2026';
+var MATURA_NEXT = new Date('${prviIspit}');
+var MATURA_LABEL = 'Hrvatski jezik 2027';
 
 function daysToMatura(){
   var now = new Date();
@@ -3461,14 +3440,14 @@ function closeSb(){
    COUNTDOWN
 ═══════════════════════════════════ */
 (function(){
-  // Datum ispita Hrv. jezik — ljetni rok 2025./2026.
-  // Dan 1 (test + sažetak): 15. lipnja 2026.
-  // Dan 2 (esej):           16. lipnja 2026.
-  // Izvor: NCVVO kalendar 2025./2026.
+  // Datum ispita Hrv. jezik — ljetni rok 2026./2027.
+  // Dan 1 (test + sažetak): 16. lipnja 2027.
+  // Dan 2 (esej):           17. lipnja 2027.
+  // Izvor: NCVVO kalendar 2026./2027.
   const now=new Date();
   const todayLocal=new Date(now.getFullYear(),now.getMonth(),now.getDate());
-  const dan1=new Date(2026,5,15); // 15. lipnja 2026. — lokalno (month je 0-indexed!)
-  const dan2=new Date(2026,5,16); // 16. lipnja 2026.
+  const dan1=new Date('${prviIspit}'.slice(0,10)+'T00:00:00'); // 16. lipnja 2027. — lokalno (month je 0-indexed!)
+  const dan2=new Date('${esejIspit}'.slice(0,10)+'T00:00:00'); // 17. lipnja 2027.
   const target=todayLocal<=dan1?dan1:dan2; // Prikaži dan 1, pa dan 2
   const diff=Math.round((target-todayLocal)/(1000*60*60*24));
   const el=document.getElementById('cd-days');
@@ -4398,7 +4377,7 @@ const SC_QS = [
   {q: 'Razumijem razliku između 3 metrička sustava: silabički (hrv.), klasični kvantitativni, akcenatski.', k: 'sustavi'},
   {q: 'Znam najvažnija 3 hrv. stiha: deseterac (4+6), dvanaesterac (6+6), osmerac (4+4) — i njihove predstavnike.', k: 'stihovi'},
   {q: 'Razumijem rimske sheme: AABB (parna), ABAB (ukrštena), ABBA (obgrljena), slobodni stih.', k: 'rima'},
-  {q: 'Mogu imenovati strofe od distiha (2) do soneta (14).', k: 'strofa'},
+  {q: 'Mogu razlikovati strofe prema broju stihova i prepoznati sonet kao oblik pjesme.', k: 'strofa'},
   {q: 'Znam 5-korak taktiku za skeniranje stiha (broj slogova → cezura → rima → strofa → ritam).', k: 'taktika'}
 ];
 
@@ -5216,7 +5195,7 @@ function initSidebar(){
   items.forEach(function(item){
     var code = item.getAttribute('data-code');
     var isCurrent = code === currentCode;
-    var isPublished = PUBLISHED_CHAPTERS[code] === true;
+    var isPublished = item.classList.contains('sb-d') || PUBLISHED_CHAPTERS[code] === true;
     if(isCurrent){
       item.classList.add('active');
       item.setAttribute('aria-current','page');

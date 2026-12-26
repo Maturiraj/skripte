@@ -678,7 +678,7 @@ const _bodyHTML = `<div class="shell">
   <div class="sb-lbl">// Kalkulus</div>
   <button class="sb-item" onclick="navigateChapter('p16')" style="background:transparent;border:none;cursor:pointer;text-align:left;width:100%"><span class="sb-dot"></span>16 · Granice</button>
   <button class="sb-item" onclick="navigateChapter('p17')" style="background:transparent;border:none;cursor:pointer;text-align:left;width:100%"><span class="sb-dot"></span>17 · Derivacije</button>
-  <button class="sb-item" onclick="navigateChapter('p18')" style="background:transparent;border:none;cursor:pointer;text-align:left;width:100%"><span class="sb-dot"></span>18 · Integrali</button>
+  <button class="sb-item" onclick="navigateChapter('p18')" style="background:transparent;border:none;cursor:pointer;text-align:left;width:100%"><span class="sb-dot"></span>18 · Integrali (dodatno)</button>
   <button class="sb-item" onclick="navigateChapter('p19')" style="background:transparent;border:none;cursor:pointer;text-align:left;width:100%"><span class="sb-dot"></span>19 · Složeni maturalni zadaci</button>
   <button class="sb-item active" style="background:transparent;border:none;cursor:default;text-align:left;width:100%"><span class="sb-dot"></span>20 · Završna sistematizacija</button>
   <div class="sb-lbl">// Bonus</div>
@@ -698,8 +698,8 @@ const _bodyHTML = `<div class="shell">
   <div class="hero"><div class="hero-orb"></div><div class="hero-orb2"></div>
     <div class="hero-eyebrow">poglavlje 20 od 21 · A razina · završna sistematizacija</div>
     <h1 class="hero-title">Završna sistematizacija<br><span>Zadnji prolaz prije mature</span></h1>
-    <p class="hero-sub">Što moraš znati napamet, kako prepoznati tip zadatka u prvih 10 sekundi i kako izbjeći greške koje najčešće ruše bodove na A razini</p>
-    <div class="hero-meta"><span class="hchip b">6 zona ponavljanja</span><span class="hchip a">⭐ Finalni NCVVO pregled</span><span class="hchip c">~55 min</span></div>
+    <p class="hero-sub"><strong>Za maturu 2026./2027. preskoči primjere s integralima. Oni služe za dodatnu vježbu.</strong> Što moraš znati napamet, kako prepoznati tip zadatka u prvih 10 sekundi i kako izbjeći greške koje najčešće ruše bodove na A razini</p>
+    <div class="hero-meta"><span class="hchip b">6 zona ponavljanja</span><span class="hchip a">⭐ Završno ponavljanje</span><span class="hchip c">~55 min</span></div>
     <div class="pt"><div class="pb" style="width:100%"></div></div>
   </div>
   <div class="tags">
@@ -836,7 +836,7 @@ const _bodyHTML = `<div class="shell">
     <li class="cp-item" id="cp1"><div class="cp-check" onclick="toggleCP(1)"></div>Znam prepoznati temu zadatka u prvih 10 sekundi</li>
     <li class="cp-item" id="cp2"><div class="cp-check" onclick="toggleCP(2)"></div>Provjeravam domenu i uvjete prije računanja</li>
     <li class="cp-item" id="cp3"><div class="cp-check" onclick="toggleCP(3)"></div>Znam kad trebam derivaciju, a kad integral</li>
-    <li class="cp-item" id="cp4"><div class="cp-check" onclick="toggleCP(4)"></div>Prepoznajem najčešće NCVVO zamke</li>
+    <li class="cp-item" id="cp4"><div class="cp-check" onclick="toggleCP(4)"></div>Prepoznajem pogreške u postupku</li>
     <li class="cp-item" id="cp5"><div class="cp-check" onclick="toggleCP(5)"></div>Mogu riješiti zadatak uredno i bez panike</li>
   </ul>
   <div class="cp-footer"><span id="cp-txt">0 / 5 potvrđeno</span><span class="cp-progress-txt" id="cp-ready" style="display:none">→ Spreman si za maturu!</span></div>
@@ -893,30 +893,30 @@ const _bodyHTML = `<div class="shell">
   </div>
 </div>
 
-<div class="ncvvo-real"><div class="ncvvo-real-hd">📊 stvarni NCVVO zadaci — gdje učenici gube bodove</div><div class="ncvvo-real-body">
+<div class="ncvvo-real"><div class="ncvvo-real-hd">📊 Provjeri postupak i otkrij pogrešku</div><div class="ncvvo-real-body">
   <div class="ncvvo-real-item">
-    <div class="ncvvo-real-meta"><span class="ncvvo-real-year">A razina · sintetski</span>Derivacije · ~60% netočnih<span class="ncvvo-live-stat neutral" id="nlive-der">derivacije</span></div>
+    <div class="ncvvo-real-meta"><span class="ncvvo-real-year">A razina · sintetski</span>Derivacije<span class="ncvvo-live-stat neutral" id="nlive-der">derivacije</span></div>
     <div class="ncvvo-real-q">f(x)=x³−6x²+9x. Nađi lokalni minimum.</div>
     <div class="ncvvo-real-stat">Najčešća greška: <strong>ne provjeravaju f″ ili ne testiraju rubove intervala</strong></div>
     <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
     <div class="ncvvo-real-ans">f′=3x²−12x+9=3(x−1)(x−3)=0 → x=1,3<br>f″=6x−12. f″(3)=6>0 → <strong>x=3 lok. minimum, f(3)=0</strong></div>
   </div>
   <div class="ncvvo-real-item">
-    <div class="ncvvo-real-meta"><span class="ncvvo-real-year">A razina · sintetski</span>Integrali · ~55% netočnih<span class="ncvvo-live-stat neutral" id="nlive-int">integrali</span></div>
+    <div class="ncvvo-real-meta"><span class="ncvvo-real-year">A razina · sintetski</span>Integrali<span class="ncvvo-live-stat neutral" id="nlive-int">integrali</span></div>
     <div class="ncvvo-real-q">Izračunaj ∫₁⁴ (2x+<span class="frac"><span class="num">1</span><span class="den">√x</span></span>) dx</div>
     <div class="ncvvo-real-stat">Najčešća greška: <strong>zaborave integrirati <span class="frac"><span class="num">1</span><span class="den">√x</span></span>=x^(−<span class="frac"><span class="num">1</span><span class="den">2</span></span>) kao 2√x</strong></div>
     <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
     <div class="ncvvo-real-ans">∫(2x+x^(−<span class="frac"><span class="num">1</span><span class="den">2</span></span>))dx=x²+2√x+C<br>[x²+2√x]₁⁴=(16+4)−(1+2)=<strong>17</strong></div>
   </div>
   <div class="ncvvo-real-item">
-    <div class="ncvvo-real-meta"><span class="ncvvo-real-year">A razina · sintetski</span>Granice · ~50% netočnih<span class="ncvvo-live-stat neutral" id="nlive-lim">granice</span></div>
+    <div class="ncvvo-real-meta"><span class="ncvvo-real-year">A razina · sintetski</span>Granice<span class="ncvvo-live-stat neutral" id="nlive-lim">granice</span></div>
     <div class="ncvvo-real-q">lim(x→2) (x³−8)/(x²−4)</div>
     <div class="ncvvo-real-stat">Najčešća greška: <strong>uvrštavaju x=2 bez faktorizacije (<span class="frac"><span class="num">0</span><span class="den">0</span></span>)</strong></div>
     <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
     <div class="ncvvo-real-ans">x³−8=(x−2)(x²+2x+4), x²−4=(x−2)(x+2)<br>lim=(x²+2x+4)/(x+2)→<span class="frac"><span class="num">12</span><span class="den">4</span></span>=<strong>3</strong></div>
   </div>
   <div class="ncvvo-real-item">
-    <div class="ncvvo-real-meta"><span class="ncvvo-real-year">A razina · sintetski</span>Trig. jednadžbe · ~45% netočnih<span class="ncvvo-live-stat neutral" id="nlive-trig">trigonometrija</span></div>
+    <div class="ncvvo-real-meta"><span class="ncvvo-real-year">A razina · sintetski</span>Trig. jednadžbe<span class="ncvvo-live-stat neutral" id="nlive-trig">trigonometrija</span></div>
     <div class="ncvvo-real-q">Riješi: 2sin²x − sinx − 1 = 0 za x ∈ [0, 2π]</div>
     <div class="ncvvo-real-stat">Najčešća greška: <strong>zaborave drugi skup rješenja ili ne provjere interval</strong></div>
     <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
@@ -930,7 +930,7 @@ const _bodyHTML = `<div class="shell">
 <div class="layer" id="l2">
   <div class="exam-mode-wrap" id="exam-mode-wrap"><div class="exam-mode-head">// odaberi mod vježbanja</div><div class="exam-mode-opts">
     <div class="exam-mode-opt active" onclick="setExamMode('normal',this)"><div class="em-icon">📖</div><div class="em-name">Standardni</div><div class="em-desc">s objašnjenjima · bez pritiska</div></div>
-    <div class="exam-mode-opt" onclick="setExamMode('timed',this)"><div class="em-icon">⏱</div><div class="em-name">Ispitni</div><div class="em-desc">90 sek po pitanju · kao NCVVO</div></div>
+    <div class="exam-mode-opt" onclick="setExamMode('timed',this)"><div class="em-icon">⏱</div><div class="em-name">Ispitni</div><div class="em-desc">Vježba s ograničenjem od 90 s po pitanju</div></div>
     <div class="exam-mode-opt" onclick="setExamMode('blitz',this)"><div class="em-icon">⚡</div><div class="em-name">Blitz</div><div class="em-desc">30 sek po pitanju · maksimalni pritisak</div></div>
   </div></div>
   <div class="adaptive-banner" id="adaptive-banner" style="display:none"><div class="ab-icon">🎯</div><div class="ab-body"><div class="ab-title" id="ab-title">Prijedlog za ponavljanje</div><div class="ab-text" id="ab-text"></div></div><button class="ab-close" onclick="document.getElementById('adaptive-banner').style.display='none'">×</button></div>
@@ -938,7 +938,7 @@ const _bodyHTML = `<div class="shell">
   <div class="quiz-intro"><strong>// završna sistematizacija</strong> · 12 pitanja · cilj: <strong>10/12</strong> · fokus na prepoznavanje teme, alata i najčešćih završnih zamki</div>
   <div id="quiz-container"></div>
   <div class="score-box" id="score"><div class="score-num" id="snum">0/12</div><div class="score-lbl" id="slbl"></div></div>
-  <div class="cta"><div><div class="cta-e">discere archive</div><div class="cta-t">Završi pripremu stvarnim zadacima</div><div class="cta-s">Svi NCVVO zadaci 2010.–2026. uz rješenja, filtre i završno ponavljanje po temama.</div></div><a href="https://maturiraj.hr" class="cta-btn">Otvori Discere →</a></div>
+  <div class="cta"><div><div class="cta-e">discere archive</div><div class="cta-t">Završi pripremu stvarnim zadacima</div><div class="cta-s">Odaberi dostupan rok i provjeri što možeš riješiti samostalno.</div></div><a href="https://maturiraj.hr" class="cta-btn">Otvori Discere →</a></div>
   <div class="slbl" style="margin-top:28px">// bonus — popuni prazninu</div>
   <div class="fitb"><div class="fitb-h"><div class="fitb-meta">01 · domena</div><div class="fitb-sent">Kod racionalne funkcije prvo provjeravaš ___</div></div><div class="fitb-row"><input class="fitb-in" id="fi1" type="text" placeholder="upiši" autocomplete="off" spellcheck="false"><button class="fitb-btn" onclick="chkf('fi1','f1f','uvjet definiranosti','fin1')">Provjeri</button></div><div class="fitb-fb" id="f1f"></div></div>
   <div class="fitb"><div class="fitb-h"><div class="fitb-meta">02 · derivacije</div><div class="fitb-sent">Za stacionarne točke rješavaš jednadžbu ___</div></div><div class="fitb-row"><input class="fitb-in" id="fi2" type="text" placeholder="upiši" autocomplete="off" spellcheck="false"><button class="fitb-btn" onclick="chkf('fi2','f2f','f′(x)=0','fin2')">Provjeri</button></div><div class="fitb-fb" id="f2f"></div></div>
@@ -978,9 +978,9 @@ function bug(el,id,ok,eid){if(bugDone[id])return;bugDone[id]=true;el.closest('.b
 var icpAnswered={};var icpFeedback={icp1:{q1:{ok:'✓ Točno! Minimum/maksimum najčešće vodi na derivaciju.',ng:'✗ Netočno. Riječi najveća/najmanja vrijednost obično signaliziraju ekstrem i derivaciju.'},q2:{ok:'✓ Točno! Površina omeđena grafom traži određeni integral.',ng:'✗ Netočno. Površina između grafa i osi/grafova računa se određenim integralom.'},q3:{ok:'✓ Točno! Parametar znači da moraš postaviti matematički uvjet.',ng:'✗ Netočno. Kod parametra najprije zapisuješ uvjet koji opisuje situaciju.'}},icp1:{
     q1:{ok:'✓ Točno! Razumijevanje zadatka je pola rješenja. Žurba je najčešći uzrok grešaka.',ng:'✗ Netočno. Uvijek pročitaj pažljivo — identificiraj što je dano i što se traži.'},
     q2:{ok:'✓ Točno! Površina između grafova = ∫(gornja−donja)dx. Integral je pravi alat.',ng:'✗ Netočno. "Površina" → određeni integral ∫(f−g)dx na intervalu presjeka.'},
-    q3:{ok:'✓ Točno! Na zatvorenom intervalu minimum može biti u stac. točki ILI na rubu! Provjeri sve!',ng:'✗ Netočno. Na [a,b] provjeri: stac. točke (f'=0) I rubove f(a), f(b). Uzmi najmanji!'}
+    q3:{ok:'✓ Točno! Na zatvorenom intervalu minimum može biti u stac. točki ILI na rubu! Provjeri sve!',ng:'✗ Netočno. Na [a,b] provjeri: stac. točke (f\\'=0) I rubove f(a), f(b). Uzmi najmanji!'}
   },
-  icp2:{q1:{ok:'✓ Točno! Kad se traži najveća vrijednost, često trebaš izračunati f(x₀).',ng:'✗ Netočno. x₀ je često samo mjesto ekstrema, a traži se funkcijska vrijednost.'},q2:{ok:'✓ Točno! Na zatvorenom intervalu gledaš rubove i stacionarne točke.',ng:'✗ Netočno. Moraš usporediti sve kandidate: rubove i unutarnje stacionarne točke.'},q3:{ok:'✓ Točno! Ako je ekstrem u x=3, tada je f′(3)=0.',ng:'✗ Netočno. U unutarnjoj točki ekstrema vrijedi f′(3)=0.'}}};
+  icp2:{q1:{ok:'✓ Točno! Kad se traži najveća vrijednost, često trebaš izračunati f(x₀).',ng:'✗ Netočno. x₀ je često samo mjesto ekstrema, a traži se funkcijska vrijednost.'},q2:{ok:'✓ Točno! Na zatvorenom intervalu gledaš rubove i stacionarne točke.',ng:'✗ Netočno. Moraš usporediti sve kandidate: rubove i unutarnje stacionarne točke.'},q3:{ok:'✓ Točno! U unutarnjoj točki lokalnog ekstrema derivabilne funkcije tangenta je vodoravna, pa je f′(3) = 0.',ng:'✗ Netočno. Provjeri oba uvjeta. Točka je unutarnja i derivacija postoji, pa mora biti jednaka nuli.'}}};
 function icp(icpId,qId,el,ok,fbId){var key=icpId+'_'+qId;if(icpAnswered[key]!==undefined)return;icpAnswered[key]=ok;el.closest('.icp-opts').querySelectorAll('.icp-opt').forEach(function(o){o.classList.add('dis');});el.classList.add(ok?'ok':'ng');var fb=document.getElementById(fbId),msgs=icpFeedback[icpId][qId];fb.textContent=ok?msgs.ok:msgs.ng;fb.className='icp-fb show '+(ok?'ok':'ng');var allDone=['q1','q2','q3'].every(function(q){return icpAnswered[icpId+'_'+q]!==undefined;});if(allDone){document.getElementById(icpId+'-done').classList.add('show');document.getElementById(icpId+'-retry').classList.add('show');var score=['q1','q2','q3'].filter(function(q){return icpAnswered[icpId+'_'+q]===true;}).length;document.getElementById(icpId+'-sc').textContent=score+' / 3';updateProgress();}}
 function retryIcp(icpId){['q1','q2','q3'].forEach(function(q){delete icpAnswered[icpId+'_'+q];});document.getElementById(icpId+'-done').classList.remove('show');document.getElementById(icpId+'-retry').classList.remove('show');document.getElementById(icpId+'-sc').textContent='0 / 3';document.querySelectorAll('#'+icpId+' .icp-opt').forEach(function(o){o.classList.remove('ok','ng','dis');});document.querySelectorAll('#'+icpId+' .icp-fb').forEach(function(f){f.className='icp-fb';f.textContent='';});}
 var cpState={};
@@ -990,6 +990,8 @@ var drData=[{q:'Na zadatku s maksimumom često treba derivacija',ans:true,tag:'e
 var drIdx=0,drDone=false,drOk=0,drTot=0;
 function drill(el,chosen){if(drDone)return;drDone=true;drTot++;var d=drData[drIdx];var ok=chosen===d.ans;if(ok)drOk++;el.closest('.drill-opts').querySelectorAll('.drill-opt').forEach(function(o){o.classList.add('dis');});el.classList.add(ok?'ok':'ng');var fb=document.getElementById('dr-fb');fb.innerHTML=(ok?'✓ ':'✗ ')+d.exp;fb.className='drill-fb '+(ok?'ok':'ng');document.getElementById('dr-sc').textContent=drOk+' / '+drTot;document.getElementById('dr-next').style.display='inline-flex';document.getElementById('dr-bar').style.width=((drIdx+1)/drData.length*100)+'%';updateProgress();}
 function nextDrill(){drIdx=(drIdx+1)%drData.length;drDone=false;document.getElementById('dr-q').textContent=drData[drIdx].q;document.getElementById('dr-fb').className='drill-fb';document.getElementById('dr-fb').textContent='';document.getElementById('dr-next').style.display='none';document.querySelectorAll('.drill-opt').forEach(function(o){o.classList.remove('ok','ng','dis');});}
+var streak=0,currentQ=1,examMode='normal',timerInterval=null,timerSeconds=90,timerMax=90;
+function showAdaptiveBanner(topic){var b=document.getElementById('adaptive-banner');document.getElementById('ab-title').textContent='Prijedlog — ponovi: '+topic;document.getElementById('ab-text').innerHTML=topicHints[topic];b.style.display='flex';}
 var topicErrors={algebra:0,funkcije:0,geometrija:0,trigonometrija:0,derivacije:0,integrali:0};
 var topicHints={algebra:'Ponovi: sređivanje izraza, uvjet definiranosti i jednadžbe.',funkcije:'Ponovi: domenu, nultočke, presjeke i čitanje grafa.',geometrija:'Ponovi: Pitagoru, površine, volumene i osnovne formule.',trigonometrija:'Ponovi: posebne kutove, identitete i osnovne jednadžbe.',derivacije:'Ponovi: pravila deriviranja, tangentu i uvjet f′(x)=0.',integrali:'Ponovi: primitivne funkcije, granice i površinu na intervalu.'};
 var qTopics={q1:'algebra',q2:'funkcije',q3:'geometrija',q4:'trigonometrija',q5:'derivacije',q6:'integrali',q7:'algebra',q8:'funkcije',q9:'geometrija',q10:'derivacije',q11:'integrali',q12:'trigonometrija'};
@@ -1012,8 +1014,8 @@ var ALL_QUESTIONS=[
   {id:'q5',topic:'anal',meta:'analitička geometrija',text:'Udaljenost točke (3,4) od ishodišta je:',opts:[{t:'3.5',ok:false},{t:'5',ok:true},{t:'7',ok:false},{t:'12',ok:false}],c:'✓ Točno. d=√(3²+4²)=√(9+16)=√25=5.',w:'✗ Netočno. d=√(x²+y²)=√(9+16)=√25=5.',proof:['d=√(x²+y²)','=√(9+16)=√25','=5']},
   {id:'q6',topic:'niz',meta:'nizovi',text:'S∞ geometrijskog niza s a₁=6 i q=1/3 je:',opts:[{t:'6',ok:false},{t:'9',ok:true},{t:'18',ok:false},{t:'3',ok:false}],c:'✓ Točno. S∞=a₁/(1−q)=6/(1−1/3)=6/(2/3)=9.',w:'✗ Netočno. S∞=a₁/(1−q)=6/(2/3)=9.',proof:['S∞=a₁/(1−q)','=6/(1−1/3)=6/(2/3)','=9']},
   {id:'q7',topic:'komb',meta:'kombinatorika',text:'C(8,5) = ?',opts:[{t:'40',ok:false},{t:'56',ok:true},{t:'336',ok:false},{t:'28',ok:false}],c:'✓ Točno. C(8,5)=C(8,3)=8·7·6/6=56.',w:'✗ Netočno. C(8,5)=C(8,3) (simetrija). C(8,3)=8·7·6/(3·2·1)=56.',proof:['C(8,5)=C(8,3) simetrija','8·7·6/(3·2·1)=336/6','=56']},
-  {id:'q8',topic:'dif',meta:'derivacije',text:'(eˣ·sinx)' = ?',opts:[{t:'eˣ·cosx',ok:false},{t:'eˣ(sinx+cosx)',ok:true},{t:'eˣ·sinx',ok:false},{t:'eˣ·cosx−eˣ·sinx',ok:false}],c:'✓ Točno. Pravilo produkta: eˣ·sinx+eˣ·cosx=eˣ(sinx+cosx).',w:'✗ Netočno. (uv)'=u'v+uv'. (eˣ)'sinx+eˣ(sinx)'=eˣsinx+eˣcosx=eˣ(sinx+cosx).',proof:['(uv)'=u'v+uv'','(eˣ)'=eˣ, (sinx)'=cosx','eˣsinx+eˣcosx=eˣ(sinx+cosx)']},
-  {id:'q9',topic:'int',meta:'integrali',text:'∫cos(x) dx = ?',opts:[{t:'sin(x)+C',ok:true},{t:'−sin(x)+C',ok:false},{t:'cos(x)+C',ok:false},{t:'−cos(x)+C',ok:false}],c:'✓ Točno. ∫cosx dx=sinx+C.',w:'✗ Netočno. (sinx)'=cosx → ∫cosx dx=sinx+C.',proof:['(sinx)'=cosx','Obratno: ∫cosx dx=sinx+C','Provjera: d/dx(sinx)=cosx ✓']},
+  {id:'q8',topic:'dif',meta:'derivacije',text:'(eˣ·sinx)\\' = ?',opts:[{t:'eˣ·cosx',ok:false},{t:'eˣ(sinx+cosx)',ok:true},{t:'eˣ·sinx',ok:false},{t:'eˣ·cosx−eˣ·sinx',ok:false}],c:'✓ Točno. Pravilo produkta: eˣ·sinx+eˣ·cosx=eˣ(sinx+cosx).',w:'✗ Netočno. (uv)\\'=u\\'v+uv\\'. (eˣ)\\'sinx+eˣ(sinx)\\'=eˣsinx+eˣcosx=eˣ(sinx+cosx).',proof:['(uv)\\'=u\\'v+uv\\'','(eˣ)\\'=eˣ, (sinx)\\'=cosx','eˣsinx+eˣcosx=eˣ(sinx+cosx)']},
+  {id:'q9',topic:'int',meta:'integrali',text:'∫cos(x) dx = ?',opts:[{t:'sin(x)+C',ok:true},{t:'−sin(x)+C',ok:false},{t:'cos(x)+C',ok:false},{t:'−cos(x)+C',ok:false}],c:'✓ Točno. ∫cosx dx=sinx+C.',w:'✗ Netočno. (sinx)\\'=cosx → ∫cosx dx=sinx+C.',proof:['(sinx)\\'=cosx','Obratno: ∫cosx dx=sinx+C','Provjera: d/dx(sinx)=cosx ✓']},
   {id:'q10',topic:'geom',meta:'geometrija prostora',text:'Volumen sfere polumjera 3 je:',opts:[{t:'12π',ok:false},{t:'36π',ok:true},{t:'108π',ok:false},{t:'9π',ok:false}],c:'✓ Točno. V=4πr³/3=4π·27/3=36π.',w:'✗ Netočno. V=4πr³/3=4π·27/3=36π.',proof:['V=4πr³/3','=4π·3³/3=4π·27/3','=36π']},
   {id:'q11',topic:'exp',meta:'eksponencijalna jednadžba',text:'Rješenje 2ˣ=16 je:',opts:[{t:'3',ok:false},{t:'4',ok:true},{t:'8',ok:false},{t:'2',ok:false}],c:'✓ Točno. 2⁴=16 → x=4.',w:'✗ Netočno. 2ˣ=16=2⁴ → x=4.',proof:['2ˣ=16=2⁴','Iste baze → x=4','Provjera: 2⁴=16 ✓']},
   {id:'q12',topic:'lim',meta:'A razina — granice i derivacije',text:'lim(x→0) sinx/x · eˣ = ?',opts:[{t:'0',ok:false},{t:'e',ok:false},{t:'1',ok:true},{t:'∞',ok:false}],c:'✓ Točno. lim(sinx/x)=1, lim(eˣ)=e⁰=1. Produkt=1·1=1.',w:'✗ Netočno. lim(sinx/x)=1 i lim(eˣ)|_{x→0}=e⁰=1. Produkt=1.',proof:['lim(sinx/x)=1 (fund. limes)','lim(eˣ)=e⁰=1','Produkt=1·1=1']}

@@ -1,7 +1,8 @@
 // Maturiraj.hr — Engleski niža razina · Poglavlje 4
 // Auto-generated JS modul — sadržaj identičan originalnom HTML fajlu
 "use client";
-import { useEffect, useRef } from "react";
+import { createElement, useEffect, useRef } from "react";
+import { pokreniSkriptu } from "../pokreniSkriptu";
 
 export default function ENG_NIZA_CH04({ onBack, onNext, onPrev, onNavigate }) {
   const navRef = useRef(null);
@@ -16,10 +17,7 @@ export default function ENG_NIZA_CH04({ onBack, onNext, onPrev, onNavigate }) {
       document.head.appendChild(s);
     }
 
-    const scriptEl = document.createElement("script");
-    scriptEl.id = "skripta-ch04-js";
-    scriptEl.textContent = CH04_JS;
-    document.body.appendChild(scriptEl);
+    const zaustavi = pokreniSkriptu("skripta-ch04-js", CH04_JS);
 
     function navInterceptor(e) {
       const el = e.target.closest('a[href], [onclick]');
@@ -49,17 +47,15 @@ export default function ENG_NIZA_CH04({ onBack, onNext, onPrev, onNavigate }) {
 
     return () => {
       document.removeEventListener('click', navInterceptor, true);
-      const el = document.getElementById("skripta-ch04-js");
-      if (el) el.remove();
+      zaustavi();
+      document.getElementById(styleId)?.remove();
     };
   }, []);
 
-  return (
-    <div
-      className="skripta-ch04-root"
-      dangerouslySetInnerHTML={{ __html: CH04_BODY }}
-    />
-  );
+  return createElement("div", {
+    className: "skripta-ch04-root",
+    dangerouslySetInnerHTML: { __html: CH04_BODY },
+  });
 }
 
 /* ─── CONTENT ─────────────────────────────────────────────── */
@@ -708,13 +704,13 @@ const CH04_BODY = `<div class="shell">
   <div class="sb-label">// Vještine</div>
   <div class="sb-item" onclick="closeMobDrawer();window.location='chapter08.html'"><span class="sb-dot"></span> 08 &middot; Vokabular — život</div>
   <div class="sb-item" onclick="closeMobDrawer();window.location='chapter09.html'"><span class="sb-dot"></span> 09 &middot; Čitanje s razumijevanjem</div>
-  <div class="sb-item" onclick="closeMobDrawer();window.location='chapter10.html'"><span class="sb-dot"></span> 10 &middot; Pisanje — kratki tekst</div>
+  <div class="sb-item" onclick="closeMobDrawer();window.location='chapter10.html'"><span class="sb-dot"></span> 10 &middot; Pisanje — poruka</div>
   <div class="sb-item" onclick="closeMobDrawer();window.location='chapter11.html'"><span class="sb-dot"></span> 11 &middot; Strategije slušanja</div>
   <div class="sb-item" onclick="closeMobDrawer();window.location='chapter12.html'"><span class="sb-dot"></span> 12 &middot; Višestruki izbor — taktika</div>
   <div class="sb-label">// Prošireno</div>
   <div class="sb-item" onclick="closeMobDrawer();window.location='chapter13.html'"><span class="sb-dot"></span> 13 &middot; Neupravni govor</div>
   <div class="sb-item" onclick="closeMobDrawer();window.location='chapter14.html'"><span class="sb-dot"></span> 14 &middot; Članovi: a / an / the</div>
-  <div class="sb-item" onclick="closeMobDrawer();window.location='chapter15.html'"><span class="sb-dot"></span> 15 &middot; Komparativ i tag pitanja</div>
+  <div class="sb-item" onclick="closeMobDrawer();window.location='chapter15.html'"><span class="sb-dot"></span> 15 &middot; Pridjevi i tag pitanja</div>
 </div>
 <nav class="sidebar">
   <div class="sb-brand">
@@ -732,13 +728,13 @@ const CH04_BODY = `<div class="shell">
   <div class="sb-label">// Vještine</div>
   <div class="sb-item" onclick="window.location='chapter08.html'" style="cursor:pointer"><span class="sb-dot"></span> 08 &middot; Vokabular — život</div>
   <div class="sb-item" onclick="window.location='chapter09.html'" style="cursor:pointer"><span class="sb-dot"></span> 09 &middot; Čitanje s razumijevanjem</div>
-  <div class="sb-item" onclick="window.location='chapter10.html'" style="cursor:pointer"><span class="sb-dot"></span> 10 &middot; Pisanje — kratki tekst</div>
+  <div class="sb-item" onclick="window.location='chapter10.html'" style="cursor:pointer"><span class="sb-dot"></span> 10 &middot; Pisanje — poruka</div>
   <div class="sb-item" onclick="window.location='chapter11.html'" style="cursor:pointer"><span class="sb-dot"></span> 11 &middot; Strategije slušanja</div>
   <div class="sb-item" onclick="window.location='chapter12.html'" style="cursor:pointer"><span class="sb-dot"></span> 12 &middot; Višestruki izbor — taktika</div>
   <div class="sb-label">// Prošireno</div>
   <div class="sb-item" onclick="window.location='chapter13.html'" style="cursor:pointer"><span class="sb-dot"></span> 13 &middot; Neupravni govor</div>
   <div class="sb-item" onclick="window.location='chapter14.html'" style="cursor:pointer"><span class="sb-dot"></span> 14 &middot; Članovi: a / an / the</div>
-  <div class="sb-item" onclick="window.location='chapter15.html'" style="cursor:pointer"><span class="sb-dot"></span> 15 &middot; Komparativ i tag pitanja</div>
+  <div class="sb-item" onclick="window.location='chapter15.html'" style="cursor:pointer"><span class="sb-dot"></span> 15 &middot; Pridjevi i tag pitanja</div>
   <div class="sb-footer">04 / 15 &middot; maturiraj.hr</div>
 </nav>
 
@@ -776,7 +772,7 @@ const CH04_BODY = `<div class="shell">
       <div class="hero-meta">
         <span class="hero-badge hb-time">⏱ ~30 min</span>
         <span class="hero-badge hb-level">niža razina</span>
-        <span class="hero-badge hb-chapter">04 / 12</span>
+        <span class="hero-badge hb-chapter">04 / 15</span>
       </div>
       <p class="hero-sub">Spontana odluka vs plan · predviđanje s dokazom vs bez · obećanja i ponude</p>
       <div class="progress-track"><div class="progress-bar" style="width:33%"></div></div>
@@ -883,7 +879,7 @@ const CH04_BODY = `<div class="shell">
           <span style="color:var(--t3);font-size:12px">⚠ Nema -s za he/she/it! "She will goes" ❌ → "She will go" ✓</span>
         </div>
         <div class="formula" style="border-left-color:var(--sky)">
-          <button class="copy-btn" onclick="copyFormula(this,'will Negativ: won't (will not) + infinitiv')">copy</button>
+          <button class="copy-btn" onclick="copyFormula(this,'will Negativ: won\\'t (will not) + infinitiv')">copy</button>
           <span class="lbl">− Negativ</span><br>
           <span class="sub">Svi subjekti</span> + <span class="kw">won't</span> + <span class="val" style="color:var(--sky)">infinitiv</span> → I <span class="kw">won't tell</span> anyone. · He <span class="kw">won't come</span>.<br>
           <span style="color:var(--red);font-size:12px">won't = will not (skraćenica — uvijek jednom riječju!)</span>
@@ -946,7 +942,7 @@ const CH04_BODY = `<div class="shell">
           <span class="sub">You / We / They</span> + <span class="val">are going to</span> + inf. → They <span class="val">are going to win</span>.
         </div>
         <div class="formula pc">
-          <button class="copy-btn" onclick="copyFormula(this,'going to Negativ: am not / isn't / aren't going to + infinitiv')">copy</button>
+          <button class="copy-btn" onclick="copyFormula(this,'going to Negativ: am not / isn\\'t / aren\\'t going to + infinitiv')">copy</button>
           <span class="lbl">− Negativ</span><br>
           I <span class="kw">am not going to</span> wait. · He <span class="kw">isn't going to</span> come. · They <span class="kw">aren't going to</span> win.
         </div>
@@ -1108,7 +1104,7 @@ const CH04_BODY = `<div class="shell">
     </div>
     <div class="reveal-card" onclick="toggleReveal(this)" role="button" aria-expanded="false" tabindex="0">
       <div class="reveal-q"><span>❓ "She <em style="color:var(--red)">will study</em> French next year. She's already enrolled." — zašto nije will?</span><span class="reveal-arrow">▼</span></div>
-      <div class="reveal-ans"><b style="color:var(--lime)">Točno: She is going to study French next year.</b><br>"Already enrolled" = plan je dogovoren PRIJE trenutka govora → <b>going to</b>. Ključna rič: "already" — ako je nešto već dogovoreno, rezervirano ili plaćeno → going to.</div>
+      <div class="reveal-ans"><b style="color:var(--lime)">Točno: She is going to study French next year.</b><br>"Already enrolled" = plan je dogovoren PRIJE trenutka govora → <b>going to</b>. Ključna riječ: "already" — ako je nešto već dogovoreno, rezervirano ili plaćeno → going to.</div>
     </div>
     <div class="reveal-card" onclick="toggleReveal(this)" role="button" aria-expanded="false" tabindex="0">
       <div class="reveal-q"><span>❓ "'Can you help me move this?' — 'Of course, I <em style="color:var(--red)">am going to help</em> you!'" — zašto nije going to?</span><span class="reveal-arrow">▼</span></div>
@@ -1159,8 +1155,8 @@ const CH04_BODY = `<div class="shell">
       <div class="sv-q">
         <div class="sv-sent">I promise I _______ forget your birthday this year! (obećanje)</div>
         <div class="sv-opts">
-          <div class="sv-opt" onclick="svAns(this,'d5',true,'won't forget')">won't forget</div>
-          <div class="sv-opt" onclick="svAns(this,'d5',false,'won't forget')">am not going to forget</div>
+          <div class="sv-opt" onclick="svAns(this,'d5',true,'won\\'t forget')">won't forget</div>
+          <div class="sv-opt" onclick="svAns(this,'d5',false,'won\\'t forget')">am not going to forget</div>
         </div>
         <div class="sv-fb" id="d5fb"></div>
       </div>
@@ -1177,7 +1173,7 @@ const CH04_BODY = `<div class="shell">
       <div class="callout-body">
         <div class="callout-title">Present Simple za budu&#263;nost &mdash; raspored, vozni red</div>
         <div class="callout-text">
-          Koristimo PS za <b>slu&#382;beni raspored</b> ili <b>vro&#382;ni red</b> &mdash; fiksni, nepromjenjivi doga&#273;aji.<br>
+          Koristimo PS za <b>slu&#382;beni raspored</b> ili <b>vozni red</b> &mdash; fiksni, nepromjenjivi doga&#273;aji.<br>
           <em>The train <b>leaves</b> at 8:15 tomorrow.</em> (vozni red)<br>
           <em>The concert <b>starts</b> at 7 pm on Friday.</em> (program)<br>
           <em>School <b>finishes</b> next week.</em> (slu&#382;beni raspored)<br>
@@ -1257,28 +1253,28 @@ const CH04_BODY = `<div class="shell">
     <div class="quiz-intro"><strong>// exam mode</strong> · Odaberi točan oblik. Svaki odgovor dolazi s objašnjenjem. Target: <strong>8/10</strong> ili bolje.</div>
     <div class="kbd-hint">⌨️ Tipke <span class="kbd">1</span><span class="kbd">2</span><span class="kbd">3</span><span class="kbd">4</span> biraju odgovor · Speed drill: <span class="kbd">W</span> = will · <span class="kbd">G</span> = going to</div>
 
-    <div class="q-block" id="q1"><div class="q-head"><div class="q-meta">01 / 10 · spontana odluka</div><div class="q-text">'The phone is ringing!' — '_____ it.' (get)</div></div><div class="q-opts"><div class="q-opt" onclick="ans(this,'q1',false)" tabindex="0"><span class="q-letter">A</span> I'm going to get</div><div class="q-opt" onclick="ans(this,'q1',true)" tabindex="0"><span class="q-letter">B</span> I'll get</div><div class="q-opt" onclick="ans(this,'q1',false)" tabindex="0"><span class="q-letter">C</span> I get</div><div class="q-opt" onclick="ans(this,'q1',false)" tabindex="0"><span class="q-letter">D</span> I am getting</div></div><div class="q-expl" id="q1e" aria-live="polite"></div></div>
+    <div class="q-block" id="q1"><div class="q-head"><div class="q-meta">01 / 12 · spontana odluka</div><div class="q-text">'The phone is ringing!' — '_____ it.' (get)</div></div><div class="q-opts"><div class="q-opt" onclick="ans(this,'q1',false)" tabindex="0"><span class="q-letter">A</span> I'm going to get</div><div class="q-opt" onclick="ans(this,'q1',true)" tabindex="0"><span class="q-letter">B</span> I'll get</div><div class="q-opt" onclick="ans(this,'q1',false)" tabindex="0"><span class="q-letter">C</span> I get</div><div class="q-opt" onclick="ans(this,'q1',false)" tabindex="0"><span class="q-letter">D</span> I am getting</div></div><div class="q-expl" id="q1e" aria-live="polite"></div></div>
 
-    <div class="q-block" id="q2"><div class="q-head"><div class="q-meta">02 / 10 · plan dogovoren unaprijed</div><div class="q-text">My sister _______ (visit) her friend in Madrid. She's already booked the flight.</div></div><div class="q-opts"><div class="q-opt" onclick="ans(this,'q2',false)" tabindex="0"><span class="q-letter">A</span> will visit</div><div class="q-opt" onclick="ans(this,'q2',true)" tabindex="0"><span class="q-letter">B</span> is going to visit</div><div class="q-opt" onclick="ans(this,'q2',false)" tabindex="0"><span class="q-letter">C</span> visits</div><div class="q-opt" onclick="ans(this,'q2',false)" tabindex="0"><span class="q-letter">D</span> are going to visit</div></div><div class="q-expl" id="q2e" aria-live="polite"></div></div>
+    <div class="q-block" id="q2"><div class="q-head"><div class="q-meta">02 / 12 · plan dogovoren unaprijed</div><div class="q-text">My sister _______ (visit) her friend in Madrid. She's already booked the flight.</div></div><div class="q-opts"><div class="q-opt" onclick="ans(this,'q2',false)" tabindex="0"><span class="q-letter">A</span> will visit</div><div class="q-opt" onclick="ans(this,'q2',true)" tabindex="0"><span class="q-letter">B</span> is going to visit</div><div class="q-opt" onclick="ans(this,'q2',false)" tabindex="0"><span class="q-letter">C</span> visits</div><div class="q-opt" onclick="ans(this,'q2',false)" tabindex="0"><span class="q-letter">D</span> are going to visit</div></div><div class="q-expl" id="q2e" aria-live="polite"></div></div>
 
-    <div class="q-block" id="q3"><div class="q-head"><div class="q-meta">03 / 10 · predviđanje s dokazom</div><div class="q-text">Look at those dark clouds! It _______ (rain).</div></div><div class="q-opts"><div class="q-opt" onclick="ans(this,'q3',false)" tabindex="0"><span class="q-letter">A</span> will rain</div><div class="q-opt" onclick="ans(this,'q3',false)" tabindex="0"><span class="q-letter">B</span> rains</div><div class="q-opt" onclick="ans(this,'q3',true)" tabindex="0"><span class="q-letter">C</span> is going to rain</div><div class="q-opt" onclick="ans(this,'q3',false)" tabindex="0"><span class="q-letter">D</span> are going to rain</div></div><div class="q-expl" id="q3e" aria-live="polite"></div></div>
+    <div class="q-block" id="q3"><div class="q-head"><div class="q-meta">03 / 12 · predviđanje s dokazom</div><div class="q-text">Look at those dark clouds! It _______ (rain).</div></div><div class="q-opts"><div class="q-opt" onclick="ans(this,'q3',false)" tabindex="0"><span class="q-letter">A</span> will rain</div><div class="q-opt" onclick="ans(this,'q3',false)" tabindex="0"><span class="q-letter">B</span> rains</div><div class="q-opt" onclick="ans(this,'q3',true)" tabindex="0"><span class="q-letter">C</span> is going to rain</div><div class="q-opt" onclick="ans(this,'q3',false)" tabindex="0"><span class="q-letter">D</span> are going to rain</div></div><div class="q-expl" id="q3e" aria-live="polite"></div></div>
 
-    <div class="q-block" id="q4"><div class="q-head"><div class="q-meta">04 / 10 · obećanje</div><div class="q-text">Don't worry — I _______ (call) you as soon as I arrive. I promise!</div></div><div class="q-opts"><div class="q-opt" onclick="ans(this,'q4',true)" tabindex="0"><span class="q-letter">A</span> will call</div><div class="q-opt" onclick="ans(this,'q4',false)" tabindex="0"><span class="q-letter">B</span> am going to call</div><div class="q-opt" onclick="ans(this,'q4',false)" tabindex="0"><span class="q-letter">C</span> will to call</div><div class="q-opt" onclick="ans(this,'q4',false)" tabindex="0"><span class="q-letter">D</span> calls</div></div><div class="q-expl" id="q4e" aria-live="polite"></div></div>
+    <div class="q-block" id="q4"><div class="q-head"><div class="q-meta">04 / 12 · obećanje</div><div class="q-text">Don't worry — I _______ (call) you as soon as I arrive. I promise!</div></div><div class="q-opts"><div class="q-opt" onclick="ans(this,'q4',true)" tabindex="0"><span class="q-letter">A</span> will call</div><div class="q-opt" onclick="ans(this,'q4',false)" tabindex="0"><span class="q-letter">B</span> am going to call</div><div class="q-opt" onclick="ans(this,'q4',false)" tabindex="0"><span class="q-letter">C</span> will to call</div><div class="q-opt" onclick="ans(this,'q4',false)" tabindex="0"><span class="q-letter">D</span> calls</div></div><div class="q-expl" id="q4e" aria-live="polite"></div></div>
 
-    <div class="q-block" id="q5"><div class="q-head"><div class="q-meta">05 / 10 · predviđanje bez dokaza</div><div class="q-text">I think our team _______ (win) the championship this year.</div></div><div class="q-opts"><div class="q-opt" onclick="ans(this,'q5',true)" tabindex="0"><span class="q-letter">A</span> will win</div><div class="q-opt" onclick="ans(this,'q5',false)" tabindex="0"><span class="q-letter">B</span> is going to win</div><div class="q-opt" onclick="ans(this,'q5',false)" tabindex="0"><span class="q-letter">C</span> will to win</div><div class="q-opt" onclick="ans(this,'q5',false)" tabindex="0"><span class="q-letter">D</span> wins</div></div><div class="q-expl" id="q5e" aria-live="polite"></div></div>
+    <div class="q-block" id="q5"><div class="q-head"><div class="q-meta">05 / 12 · predviđanje bez dokaza</div><div class="q-text">I think our team _______ (win) the championship this year.</div></div><div class="q-opts"><div class="q-opt" onclick="ans(this,'q5',true)" tabindex="0"><span class="q-letter">A</span> will win</div><div class="q-opt" onclick="ans(this,'q5',false)" tabindex="0"><span class="q-letter">B</span> is going to win</div><div class="q-opt" onclick="ans(this,'q5',false)" tabindex="0"><span class="q-letter">C</span> will to win</div><div class="q-opt" onclick="ans(this,'q5',false)" tabindex="0"><span class="q-letter">D</span> wins</div></div><div class="q-expl" id="q5e" aria-live="polite"></div></div>
 
-    <div class="q-block" id="q6"><div class="q-head"><div class="q-meta">06 / 10 · negacija · obećanje</div><div class="q-text">I _______ (not/tell) anyone your secret. Trust me!</div></div><div class="q-opts"><div class="q-opt" onclick="ans(this,'q6',false)" tabindex="0"><span class="q-letter">A</span> am not going to tell</div><div class="q-opt" onclick="ans(this,'q6',true)" tabindex="0"><span class="q-letter">B</span> won't tell</div><div class="q-opt" onclick="ans(this,'q6',false)" tabindex="0"><span class="q-letter">C</span> will not to tell</div><div class="q-opt" onclick="ans(this,'q6',false)" tabindex="0"><span class="q-letter">D</span> don't tell</div></div><div class="q-expl" id="q6e" aria-live="polite"></div></div>
+    <div class="q-block" id="q6"><div class="q-head"><div class="q-meta">06 / 12 · negacija · obećanje</div><div class="q-text">I _______ (not/tell) anyone your secret. Trust me!</div></div><div class="q-opts"><div class="q-opt" onclick="ans(this,'q6',false)" tabindex="0"><span class="q-letter">A</span> am not going to tell</div><div class="q-opt" onclick="ans(this,'q6',true)" tabindex="0"><span class="q-letter">B</span> won't tell</div><div class="q-opt" onclick="ans(this,'q6',false)" tabindex="0"><span class="q-letter">C</span> will not to tell</div><div class="q-opt" onclick="ans(this,'q6',false)" tabindex="0"><span class="q-letter">D</span> don't tell</div></div><div class="q-expl" id="q6e" aria-live="polite"></div></div>
 
-    <div class="q-block" id="q7"><div class="q-head"><div class="q-meta">07 / 10 · plan s detaljima</div><div class="q-text">We _______ (catch) the 5 o'clock train next Saturday. We've already bought tickets.</div></div><div class="q-opts"><div class="q-opt" onclick="ans(this,'q7',false)" tabindex="0"><span class="q-letter">A</span> will catch</div><div class="q-opt" onclick="ans(this,'q7',false)" tabindex="0"><span class="q-letter">B</span> is going to catch</div><div class="q-opt" onclick="ans(this,'q7',true)" tabindex="0"><span class="q-letter">C</span> are going to catch</div><div class="q-opt" onclick="ans(this,'q7',false)" tabindex="0"><span class="q-letter">D</span> will to catch</div></div><div class="q-expl" id="q7e" aria-live="polite"></div></div>
+    <div class="q-block" id="q7"><div class="q-head"><div class="q-meta">07 / 12 · plan s detaljima</div><div class="q-text">We _______ (catch) the 5 o'clock train next Saturday. We've already bought tickets.</div></div><div class="q-opts"><div class="q-opt" onclick="ans(this,'q7',false)" tabindex="0"><span class="q-letter">A</span> will catch</div><div class="q-opt" onclick="ans(this,'q7',false)" tabindex="0"><span class="q-letter">B</span> is going to catch</div><div class="q-opt" onclick="ans(this,'q7',true)" tabindex="0"><span class="q-letter">C</span> are going to catch</div><div class="q-opt" onclick="ans(this,'q7',false)" tabindex="0"><span class="q-letter">D</span> will to catch</div></div><div class="q-expl" id="q7e" aria-live="polite"></div></div>
 
-    <div class="q-block" id="q8"><div class="q-head"><div class="q-meta">08 / 10 · ponuda · Shall I…?</div><div class="q-text">You look really tired. _______ (carry) those bags for you?</div></div><div class="q-opts"><div class="q-opt" onclick="ans(this,'q8',false)" tabindex="0"><span class="q-letter">A</span> Will I carry</div><div class="q-opt" onclick="ans(this,'q8',false)" tabindex="0"><span class="q-letter">B</span> Am I going to carry</div><div class="q-opt" onclick="ans(this,'q8',true)" tabindex="0"><span class="q-letter">C</span> Shall I carry</div><div class="q-opt" onclick="ans(this,'q8',false)" tabindex="0"><span class="q-letter">D</span> Do I carry</div></div><div class="q-expl" id="q8e" aria-live="polite"></div></div>
+    <div class="q-block" id="q8"><div class="q-head"><div class="q-meta">08 / 12 · ponuda · Shall I…?</div><div class="q-text">You look really tired. _______ (carry) those bags for you?</div></div><div class="q-opts"><div class="q-opt" onclick="ans(this,'q8',false)" tabindex="0"><span class="q-letter">A</span> Will I carry</div><div class="q-opt" onclick="ans(this,'q8',false)" tabindex="0"><span class="q-letter">B</span> Am I going to carry</div><div class="q-opt" onclick="ans(this,'q8',true)" tabindex="0"><span class="q-letter">C</span> Shall I carry</div><div class="q-opt" onclick="ans(this,'q8',false)" tabindex="0"><span class="q-letter">D</span> Do I carry</div></div><div class="q-expl" id="q8e" aria-live="polite"></div></div>
 
-    <div class="q-block" id="q9"><div class="q-head"><div class="q-meta">09 / 10 · vidljivi dokaz · Look!</div><div class="q-text">Look! She's lost her balance — she _______ (fall)!</div></div><div class="q-opts"><div class="q-opt" onclick="ans(this,'q9',false)" tabindex="0"><span class="q-letter">A</span> will fall</div><div class="q-opt" onclick="ans(this,'q9',true)" tabindex="0"><span class="q-letter">B</span> is going to fall</div><div class="q-opt" onclick="ans(this,'q9',false)" tabindex="0"><span class="q-letter">C</span> are going to fall</div><div class="q-opt" onclick="ans(this,'q9',false)" tabindex="0"><span class="q-letter">D</span> falls</div></div><div class="q-expl" id="q9e" aria-live="polite"></div></div>
+    <div class="q-block" id="q9"><div class="q-head"><div class="q-meta">09 / 12 · vidljivi dokaz · Look!</div><div class="q-text">Look! She's lost her balance — she _______ (fall)!</div></div><div class="q-opts"><div class="q-opt" onclick="ans(this,'q9',false)" tabindex="0"><span class="q-letter">A</span> will fall</div><div class="q-opt" onclick="ans(this,'q9',true)" tabindex="0"><span class="q-letter">B</span> is going to fall</div><div class="q-opt" onclick="ans(this,'q9',false)" tabindex="0"><span class="q-letter">C</span> are going to fall</div><div class="q-opt" onclick="ans(this,'q9',false)" tabindex="0"><span class="q-letter">D</span> falls</div></div><div class="q-expl" id="q9e" aria-live="polite"></div></div>
 
-    <div class="q-block" id="q10"><div class="q-head"><div class="q-meta">10 / 10 · prijetnja · kontekst</div><div class="q-text">If you do that one more time, I _______ (tell) Mum!</div></div><div class="q-opts"><div class="q-opt" onclick="ans(this,'q10',true)" tabindex="0"><span class="q-letter">A</span> will tell</div><div class="q-opt" onclick="ans(this,'q10',false)" tabindex="0"><span class="q-letter">B</span> am going to tell</div><div class="q-opt" onclick="ans(this,'q10',false)" tabindex="0"><span class="q-letter">C</span> will to tell</div><div class="q-opt" onclick="ans(this,'q10',false)" tabindex="0"><span class="q-letter">D</span> going to tell</div></div><div class="q-expl" id="q10e" aria-live="polite"></div></div>
+    <div class="q-block" id="q10"><div class="q-head"><div class="q-meta">10 / 12 · prijetnja · kontekst</div><div class="q-text">If you do that one more time, I _______ (tell) Mum!</div></div><div class="q-opts"><div class="q-opt" onclick="ans(this,'q10',true)" tabindex="0"><span class="q-letter">A</span> will tell</div><div class="q-opt" onclick="ans(this,'q10',false)" tabindex="0"><span class="q-letter">B</span> am going to tell</div><div class="q-opt" onclick="ans(this,'q10',false)" tabindex="0"><span class="q-letter">C</span> will to tell</div><div class="q-opt" onclick="ans(this,'q10',false)" tabindex="0"><span class="q-letter">D</span> going to tell</div></div><div class="q-expl" id="q10e" aria-live="polite"></div></div>
 
-    <div class="q-block" id="q11"><div class="q-head"><div class="q-meta">11 / 15 · PC za budu&#263;nost · dogovoreni plan</div><div class="q-text">We _______ friends for dinner at 8. We booked the restaurant last week.</div></div><div class="q-opts"><div class="q-opt" onclick="ans(this,'q11',false)" tabindex="0"><span class="q-letter">A</span> will meet</div><div class="q-opt" onclick="ans(this,'q11',false)" tabindex="0"><span class="q-letter">B</span> are going to meet</div><div class="q-opt" onclick="ans(this,'q11',true)" tabindex="0"><span class="q-letter">C</span> are meeting</div><div class="q-opt" onclick="ans(this,'q11',false)" tabindex="0"><span class="q-letter">D</span> meet</div></div><div class="q-expl" id="q11e" aria-live="polite"></div></div>
-<div class="q-block" id="q12"><div class="q-head"><div class="q-meta">12 / 15 · PC vs going to · razlika</div><div class="q-text">'I can't make it on Friday.' — 'That's fine. We _______ on Saturday instead.' (dogovaramo upravo sada)</div></div><div class="q-opts"><div class="q-opt" onclick="ans(this,'q12',false)" tabindex="0"><span class="q-letter">A</span> are meeting</div><div class="q-opt" onclick="ans(this,'q12',true)" tabindex="0"><span class="q-letter">B</span> are going to meet</div><div class="q-opt" onclick="ans(this,'q12',false)" tabindex="0"><span class="q-letter">C</span> will meet</div><div class="q-opt" onclick="ans(this,'q12',false)" tabindex="0"><span class="q-letter">D</span> meet</div></div><div class="q-expl" id="q12e" aria-live="polite"></div></div>
+    <div class="q-block" id="q11"><div class="q-head"><div class="q-meta">11 / 12 · PC za budu&#263;nost · dogovoreni plan</div><div class="q-text">We _______ friends for dinner at 8. We booked the restaurant last week.</div></div><div class="q-opts"><div class="q-opt" onclick="ans(this,'q11',false)" tabindex="0"><span class="q-letter">A</span> will meet</div><div class="q-opt" onclick="ans(this,'q11',false)" tabindex="0"><span class="q-letter">B</span> met</div><div class="q-opt" onclick="ans(this,'q11',true)" tabindex="0"><span class="q-letter">C</span> are meeting</div><div class="q-opt" onclick="ans(this,'q11',false)" tabindex="0"><span class="q-letter">D</span> meet</div></div><div class="q-expl" id="q11e" aria-live="polite"></div></div>
+<div class="q-block" id="q12"><div class="q-head"><div class="q-meta">12 / 12 · will · odluka u razgovoru</div><div class="q-text">'I can't make it on Friday.' — 'That's fine. We _______ on Saturday instead, then.' (dogovaramo upravo sada)</div></div><div class="q-opts"><div class="q-opt" onclick="ans(this,'q12',false)" tabindex="0"><span class="q-letter">A</span> are meeting</div><div class="q-opt" onclick="ans(this,'q12',false)" tabindex="0"><span class="q-letter">B</span> are going to meet</div><div class="q-opt" onclick="ans(this,'q12',true)" tabindex="0"><span class="q-letter">C</span> will meet</div><div class="q-opt" onclick="ans(this,'q12',false)" tabindex="0"><span class="q-letter">D</span> meet</div></div><div class="q-expl" id="q12e" aria-live="polite"></div></div>
 <div class="score-box" id="score" aria-live="polite">
       <div class="score-num" id="snum">0/12</div>
       <div class="score-lbl" id="slbl"></div>
@@ -1345,17 +1341,17 @@ const CH04_BODY = `<div class="shell">
     <div class="sec-label" style="margin-top:32px">// fill in the blank</div>
     <p class="prose" style="margin-bottom:16px">Upiši ispravni oblik. Pritisni <kbd style="font-family:var(--mono);background:var(--bg-elevated);padding:1px 5px;border-radius:3px;font-size:12px;border:1px solid var(--bd-mid)">Enter</kbd> ili klikni Check.</p>
 
-    <div class="fitb"><div class="fitb-head"><div class="fitb-meta">01 · will · ponuda · spontana</div><div class="fitb-sent">'Can you help me?' — 'Of course! _______ (I / help) you right away!'</div></div><div class="fitb-row"><input class="fitb-in" id="fi1" type="text" placeholder="I'll help" autocomplete="off" spellcheck="false" onkeydown="if(event.key==='Enter')checkFitb('fi1','f1fb','i'll help','will-offer')"><button class="fitb-btn" onclick="checkFitb('fi1','f1fb','i'll help','will-offer')">Check</button></div><div class="fitb-fb" id="f1fb" aria-live="polite"></div></div>
+    <div class="fitb"><div class="fitb-head"><div class="fitb-meta">01 · will · ponuda · spontana</div><div class="fitb-sent">'Can you help me?' — 'Of course! _______ (I / help) you right away!'</div></div><div class="fitb-row"><input class="fitb-in" id="fi1" type="text" placeholder="tvoj odgovor" autocomplete="off" spellcheck="false" onkeydown="if(event.key==='Enter')checkFitb('fi1','f1fb','i\\'ll help','will-offer')"><button class="fitb-btn" onclick="checkFitb('fi1','f1fb','i\\'ll help','will-offer')">Check</button></div><div class="fitb-fb" id="f1fb" aria-live="polite"></div></div>
 
-    <div class="fitb"><div class="fitb-head"><div class="fitb-meta">02 · going to · plan · am/is/are</div><div class="fitb-sent">We _______ (go) camping this weekend. We've already packed our bags.</div></div><div class="fitb-row"><input class="fitb-in" id="fi2" type="text" placeholder="are going to go" autocomplete="off" spellcheck="false" onkeydown="if(event.key==='Enter')checkFitb('fi2','f2fb','are going to go','going-plan')"><button class="fitb-btn" onclick="checkFitb('fi2','f2fb','are going to go','going-plan')">Check</button></div><div class="fitb-fb" id="f2fb" aria-live="polite"></div></div>
+    <div class="fitb"><div class="fitb-head"><div class="fitb-meta">02 · going to · plan · am/is/are</div><div class="fitb-sent">We _______ (go) camping this weekend. We've already packed our bags.</div></div><div class="fitb-row"><input class="fitb-in" id="fi2" type="text" placeholder="tvoj odgovor" autocomplete="off" spellcheck="false" onkeydown="if(event.key==='Enter')checkFitb('fi2','f2fb','are going to go','going-plan')"><button class="fitb-btn" onclick="checkFitb('fi2','f2fb','are going to go','going-plan')">Check</button></div><div class="fitb-fb" id="f2fb" aria-live="polite"></div></div>
 
-    <div class="fitb"><div class="fitb-head"><div class="fitb-meta">03 · will · predviđanje bez dokaza</div><div class="fitb-sent">I think the economy _______ (probably / improve) next year.</div></div><div class="fitb-row"><input class="fitb-in" id="fi3" type="text" placeholder="will probably improve" autocomplete="off" spellcheck="false" onkeydown="if(event.key==='Enter')checkFitb('fi3','f3fb','will probably improve','will-pred')"><button class="fitb-btn" onclick="checkFitb('fi3','f3fb','will probably improve','will-pred')">Check</button></div><div class="fitb-fb" id="f3fb" aria-live="polite"></div></div>
+    <div class="fitb"><div class="fitb-head"><div class="fitb-meta">03 · will · predviđanje bez dokaza</div><div class="fitb-sent">I think the economy _______ (probably / improve) next year.</div></div><div class="fitb-row"><input class="fitb-in" id="fi3" type="text" placeholder="tvoj odgovor" autocomplete="off" spellcheck="false" onkeydown="if(event.key==='Enter')checkFitb('fi3','f3fb','will probably improve','will-pred')"><button class="fitb-btn" onclick="checkFitb('fi3','f3fb','will probably improve','will-pred')">Check</button></div><div class="fitb-fb" id="f3fb" aria-live="polite"></div></div>
 
-    <div class="fitb"><div class="fitb-head"><div class="fitb-meta">04 · going to · dokaz</div><div class="fitb-sent">Look at the traffic! We _______ (be) late for the meeting!</div></div><div class="fitb-row"><input class="fitb-in" id="fi4" type="text" placeholder="are going to be" autocomplete="off" spellcheck="false" onkeydown="if(event.key==='Enter')checkFitb('fi4','f4fb','are going to be','going-evid')"><button class="fitb-btn" onclick="checkFitb('fi4','f4fb','are going to be','going-evid')">Check</button></div><div class="fitb-fb" id="f4fb" aria-live="polite"></div></div>
+    <div class="fitb"><div class="fitb-head"><div class="fitb-meta">04 · going to · dokaz</div><div class="fitb-sent">Look at the traffic! We _______ (be) late for the meeting!</div></div><div class="fitb-row"><input class="fitb-in" id="fi4" type="text" placeholder="tvoj odgovor" autocomplete="off" spellcheck="false" onkeydown="if(event.key==='Enter')checkFitb('fi4','f4fb','are going to be','going-evid')"><button class="fitb-btn" onclick="checkFitb('fi4','f4fb','are going to be','going-evid')">Check</button></div><div class="fitb-fb" id="f4fb" aria-live="polite"></div></div>
 
-    <div class="fitb"><div class="fitb-head"><div class="fitb-meta">05 · will · obećanje · negacija</div><div class="fitb-sent">I _______ (not / forget) to bring your book tomorrow. I promise!</div></div><div class="fitb-row"><input class="fitb-in" id="fi5" type="text" placeholder="won't forget" autocomplete="off" spellcheck="false" onkeydown="if(event.key==='Enter')checkFitb('fi5','f5fb','won't forget','will-prom')"><button class="fitb-btn" onclick="checkFitb('fi5','f5fb','won't forget','will-prom')">Check</button></div><div class="fitb-fb" id="f5fb" aria-live="polite"></div></div>
+    <div class="fitb"><div class="fitb-head"><div class="fitb-meta">05 · will · obećanje · negacija</div><div class="fitb-sent">I _______ (not / forget) to bring your book tomorrow. I promise!</div></div><div class="fitb-row"><input class="fitb-in" id="fi5" type="text" placeholder="tvoj odgovor" autocomplete="off" spellcheck="false" onkeydown="if(event.key==='Enter')checkFitb('fi5','f5fb','won\\'t forget','will-prom')"><button class="fitb-btn" onclick="checkFitb('fi5','f5fb','won\\'t forget','will-prom')">Check</button></div><div class="fitb-fb" id="f5fb" aria-live="polite"></div></div>
 
-    <div class="fitb"><div class="fitb-head"><div class="fitb-meta">06 · going to · namjera donesena ranije</div><div class="fitb-sent">She _______ (study) harder next semester. She's made up her mind.</div></div><div class="fitb-row"><input class="fitb-in" id="fi6" type="text" placeholder="is going to study" autocomplete="off" spellcheck="false" onkeydown="if(event.key==='Enter')checkFitb('fi6','f6fb','is going to study','going-int')"><button class="fitb-btn" onclick="checkFitb('fi6','f6fb','is going to study','going-int')">Check</button></div><div class="fitb-fb" id="f6fb" aria-live="polite"></div></div>
+    <div class="fitb"><div class="fitb-head"><div class="fitb-meta">06 · going to · namjera donesena ranije</div><div class="fitb-sent">She _______ (study) harder next semester. She's made up her mind.</div></div><div class="fitb-row"><input class="fitb-in" id="fi6" type="text" placeholder="tvoj odgovor" autocomplete="off" spellcheck="false" onkeydown="if(event.key==='Enter')checkFitb('fi6','f6fb','is going to study','going-int')"><button class="fitb-btn" onclick="checkFitb('fi6','f6fb','is going to study','going-int')">Check</button></div><div class="fitb-fb" id="f6fb" aria-live="polite"></div></div>
 
     <!-- CHECKPOINT -->
     <hr class="divider">
@@ -1363,7 +1359,7 @@ const CH04_BODY = `<div class="shell">
     <div class="reveal-card" onclick="toggleReveal(this)" role="button" aria-expanded="false" tabindex="0"><div class="reveal-q"><span>Kako brzo odlučim will ili going to?</span><span class="reveal-arrow">▼</span></div><div class="reveal-ans"><b>2 brza pitanja:</b><br>1. Je li odluka donesena SADA? → will · Ranije? → going to<br>2. Ima li vidljivih znakova (Look!/Watch!)? → going to · Samo mišljenje (I think)? → will<br><br>Obećanja i ponude = uvijek will. Spontane reakcije = uvijek will.</div></div>
     <div class="reveal-card" onclick="toggleReveal(this)" role="button" aria-expanded="false" tabindex="0"><div class="reveal-q"><span>Zašto "will to go" uvijek greška?</span><span class="reveal-arrow">▼</span></div><div class="reveal-ans"><b style="color:var(--lime)">will = modalni glagol → naked infinitive uvijek.</b><br>Modalni glagoli (will, can, must, should…) nikad ne idu s "to" ispred infinitiva. ✅ I will go. ✅ I can go. ✅ I must go. — nikad "to" iza modalnog.</div></div>
     <div class="reveal-card" onclick="toggleReveal(this)" role="button" aria-expanded="false" tabindex="0"><div class="reveal-q"><span>Mogu li koristiti going to umjesto will za obećanja?</span><span class="reveal-arrow">▼</span></div><div class="reveal-ans"><b>Tehnički da, ali na maturi niže razine — uvijek will za obećanja.</b><br>NCVVO ispiti gotovo uvijek očekuju will uz "I promise" i "I won't tell". Siguran odgovor: obećanje + won't/will = uvijek will.</div></div>
-    <div class="reveal-card" onclick="toggleReveal(this)" role="button" aria-expanded="false" tabindex="0"><div class="reveal-q"><span>Veza s ch06: will u conditionals?</span><span class="reveal-arrow">▼</span></div><div class="reveal-ans"><b>will se pojavljuje u First Conditional (Conditional 1)!</b><br><em>If it rains, I <b>will stay</b> home.</em> — if + present → will + infinitiv<br>Ovo je direktna veza s poglavljem 06. will u kondicionalu = ista tvorba, isti pravopi (naked infinitive, nema -s).</div></div>
+    <div class="reveal-card" onclick="toggleReveal(this)" role="button" aria-expanded="false" tabindex="0"><div class="reveal-q"><span>Veza s ch06: will u conditionals?</span><span class="reveal-arrow">▼</span></div><div class="reveal-ans"><b>will se pojavljuje u First Conditional (Conditional 1)!</b><br><em>If it rains, I <b>will stay</b> home.</em> — if + present → will + infinitiv<br>Ovo je direktna veza s poglavljem 06. will u kondicionalu = ista tvorba, isti pravopis (naked infinitive, nema -s).</div></div>
     <div class="reveal-card" onclick="toggleReveal(this)" role="button" aria-expanded="false" tabindex="0"><div class="reveal-q"><span>Što je razlika između "She is going to call" i "She is calling" (PC)?</span><span class="reveal-arrow">▼</span></div><div class="reveal-ans"><b>Oboje označavaju dogovoreni plan u budućnosti — na nižoj razini oba su prihvatljiva.</b><br><em>She <b>is going to call</b> me tonight.</em> (namjera/plan)<br><em>She <b>is calling</b> me tonight.</em> (konkretan dogovor, kao iz rasporeda)<br>Present Continuous za budućnost ≈ going to. Na maturi niže razine: prihvaćaju se obje forme za planirane radnje.</div></div>
 
     <!-- QUICK EXAM SUMMARY -->
@@ -1487,8 +1483,16 @@ const CH04_BODY = `<div class="shell">
   </div>
 </div>
 
+`;
 
-<script>
+const CH04_JS = `// Ujednacava odgovor: tipografski apostrof, razmaci, zavrsna interpunkcija i stegnuti oblici.
+function normAns(s){
+  s=String(s).toLowerCase().replace(/[\\u2018\\u2019\\u02bc]/g,"'").replace(/\\s+/g,' ').trim();
+  if(s===''||/^[-\\u2013\\u2014]$/.test(s))return '\\u2014';
+  s=s.replace(/[.!?]+$/,'').trim();
+  return s.replace(/\\bcan't\\b/g,'cannot').replace(/\\bcan not\\b/g,'cannot').replace(/\\bwon't\\b/g,'will not').replace(/n't\\b/g,' not').replace(/'ll\\b/g,' will').replace(/\\bi'm\\b/g,'i am');
+}
+function isAns(val,answer){return String(answer).split('|').some(function(a){return normAns(a)===normAns(val);});}
 // TRACKER: bilježi pogreške
 function trackAnswer(chKey, ok){
   try{
@@ -1529,8 +1533,8 @@ var E={
   q8:{c:"✓ Točno. Ponuda u obliku pitanja → Will you / Shall I. 'Shall I help?' = ponuda.",w:"✗ Netočno. Ponude u obliku pitanja = Will you...? / Shall I...? Točan odgovor: Shall I carry."},
   q9:{c:"✓ Točno. Look! = vidljivi dokaz + predviđanje → going to. She = she is going to fall.",w:"✗ Netočno. 'Look!' + vidljivi znakovi opasnosti → going to za predviđanje s dokazom. Točan odgovor: is going to fall."},
   q10:{c:"✓ Točno. Prijetnja u trenutku (If you do that again...) → will.",w:"✗ Netočno. Prijetnje i upozorenja u trenutku → will. going to bi bio za prethodno planiranu radnju. Točan odgovor: will tell."},
-  q11:{c:"✓ Točno. Present Continuous za budućnost = konkretno dogovoreni plan s točnim detaljima (restaurant, 8 pm). 'We booked' = odlučeno ranije + specifično → PC. 'are meeting' je točno, ne 'will meet' (spontano) ni nužno 'going to' (namjera bez konkretnog dogovora).",w:"✗ Netočno. Ključ je 'We booked the restaurant last week' = konkretan, dogovoreni plan → Present Continuous (are meeting). will = spontana odluka (krivo — već je dogovoreno). going to = namjera (moguće, ali PC je precizniji za fiksni plan s detaljima)."},
-  q12:{c:"✓ Točno. U ovom dijalogu plan se donosi UPRAVO SADA (tek smo saznali da petak ne ide) ali još nije konkretan fiksni termin → going to. Razlika: 'are meeting' (PC) implicira da je već dogovoreno i potvrđeno (restaurant, sat...). 'going to' = namjera/nova odluka.",w:"✗ Netočno. Plan se donosi U OVOM TRENUTKU razgovora, tek sada → going to (nova odluka). 'are meeting' (PC) bi značilo da je već sve konkretno dogovoreno. will = spontana odluka bez plana. Odgovor B (going to) je točan."}
+  q11:{c:"✓ Točno. Dogovoreni plan s detaljima (restoran je rezerviran) → Present Continuous: are meeting. Točno bi bilo i 'are going to meet', ali nije ponuđeno.",w:"✗ Netočno. 'We booked the restaurant' = dogovoren plan → Present Continuous: are meeting. will = odluka u trenutku govora. meet (PS) ide uz vozne redove i rasporede. met je prošlost."},
+  q12:{c:"✓ Točno. Odluka se donosi u trenutku razgovora, kao reakcija na 'I can't make it' → will: We'll meet on Saturday instead.",w:"✗ Netočno. Odluka nastaje upravo sada, u razgovoru → will meet. 'going to' i Present Continuous opisuju plan koji je postojao prije razgovora."}
 };
 var FITB={
   'will-offer':  "Ponuda u trenutku → will. Točan oblik: I'll help (I will help).",
@@ -1614,7 +1618,7 @@ function checkFitb(inputId,fbId,answer,key){
   if(!val)return;
   inp.disabled=true; if(btn)btn.disabled=true;
   fb.classList.add('show');
-  var ok=val===answer.toLowerCase();
+  var ok=isAns(val,answer);
   inp.classList.add(ok?'ok':'fail');
   fb.classList.add(ok?'ok':'fail');
   var exp=FITB[key]||'';
@@ -1656,288 +1660,7 @@ function svAns(el,id,isCorrect,correctForm){
     if(box){
       document.getElementById('sv-score-num').textContent=drillCorrect+'/'+drillTotal;
       document.getElementById('sv-score-lbl').textContent=
-        drillCorrect===5?'Savršen! Razlika ti je jasna. 🎉':
-        drillCorrect>=4?'Odlično! Još malo.':
-        drillCorrect>=3?'Dobro — ponovi spontana odluka vs plan.':
-        'Vrati se na usporednu tablicu i ponovi.';
-      box.classList.add('show');
-    }
-  }
-}
-
-function copyFormula(btn,text){
-  if(!navigator.clipboard){btn.textContent='✗ N/A';return;}
-  navigator.clipboard.writeText(text).then(function(){
-    btn.textContent='✓ Kopirano';
-    btn.classList.add('copied');
-    setTimeout(function(){btn.textContent='copy';btn.classList.remove('copied');},2000);
-  });
-}
-
-var SD=[
-  {s:"The phone is ringing. — 'I ___ answer it!' (will/going to)",                    ans:"will",exp:"Spontana odluka donesena u ovom trenutku → will. Nisi planirao to unaprijed."},
-  {s:"She ___ be a doctor when she grows up. She's already studying biology. (will/going to)", ans:"going",exp:"Unaprijed donesena namjera s dokazom (already studying) → going to."},
-  {s:"'I think it ___ snow tomorrow.' — No visible evidence. (will/going to)",         ans:"will",exp:"'I think' + predviđanje bez dokaza → will. Samo mišljenje, nema vidljivih znakova."},
-  {s:"Look at that car! It ___ crash! (will/going to)",                                ans:"going",exp:"'Look!' + vidljivi neposredni dokaz → going to za predviđanje s dokazom."},
-  {s:"'Can you help me?' — 'Of course, I ___ help you!' (will/going to)",              ans:"will",exp:"Spontana ponuda u odgovoru na zahtjev → will."},
-  {s:"We ___ move to a new house. We've already signed the contract. (will/going to)", ans:"going",exp:"Konkretan plan s dokazom (signed the contract) → going to."},
-  {s:"'I'm hungry.' — 'Don't worry, I ___ make you a sandwich right now!' (will/going to)", ans:"will",exp:"Spontana odluka donesena u ovom trenutku kao reakcija na situaciju → will."},
-  {s:"He ___ be late. Look at the traffic — it's terrible! (will/going to)",           ans:"going",exp:"Vidljivi dokaz (look at the traffic) → going to za predviđanje."},
-  {s:"I promise I ___ tell anyone your secret. (will/going to)",                       ans:"will",exp:"Obećanje → uvijek will (won't tell = will not tell)."},
-  {s:"They ___ get married next spring. They've booked the venue. (will/going to)",    ans:"going",exp:"Konkretan plan dogovoren unaprijed (booked the venue) → going to."}
-];
-var sdState={idx:0,results:[]};
-
-function initSpeedDrill(){
-  sdState={idx:0,results:[]};
-  document.getElementById('sd-score-box').classList.remove('show');
-  renderSD();
-}
-
-function renderSD(){
-  var prog=document.getElementById('sdprog');
-  if(prog){
-    prog.innerHTML='';
-    for(var i=0;i<SD.length;i++){
-      var d=document.createElement('div');
-      d.className='sd-dot'+(i<sdState.results.length?(sdState.results[i]?' ok':' no'):(i===sdState.idx?' cur':''));
-      prog.appendChild(d);
-    }
-  }
-  var wrap=document.getElementById('sdq-wrap');
-  if(!wrap)return;
-  if(sdState.idx>=SD.length){
-    wrap.innerHTML='';
-    var sc=sdState.results.filter(function(r){return r}).length;
-    document.getElementById('sd-score-num').textContent=sc+'/'+SD.length;
-    document.getElementById('sd-score-lbl').textContent=
-      sc===10?'Savršeno! Instinkt ti je odličan. 🎉':
-      sc>=8?'Odlično! Još malo i automatiziraš to. 💪':
-      sc>=6?'Dobro! Fokusiraj se na spontana odluka vs dokaz.':
-      'Ponovi Learn tab — will vs going to razliku.';
-    document.getElementById('sd-score-box').classList.add('show');
-    return;
-  }
-  var q=SD[sdState.idx];
-  wrap.innerHTML='<div class="sd-q">'+
-    '<div class="sd-sent">'+q.s+'</div>'+
-    '<div class="sd-btns">'+
-    '<div class="sd-btn will" onclick="sdAns(\\'will\\')" tabindex="0">will <span style="font-size:10px;opacity:.4">[W]</span></div>'+
-    '<div class="sd-btn going" onclick="sdAns(\\'going\\')" tabindex="0">going to <span style="font-size:10px;opacity:.4">[G]</span></div>'+
-    '</div>'+
-    '<div class="sd-fb" id="sdfb" aria-live="polite"></div>'+
-    '</div>';
-}
-
-function sdAns(choice){
-  var q=SD[sdState.idx];
-  var ok=choice===q.ans;
-  sdState.results.push(ok);
-  var btns=document.querySelectorAll('#sdq-wrap .sd-btn');
-  btns.forEach(function(b){b.style.pointerEvents='none';b.setAttribute('tabindex','-1')});
-  var picked=choice==='will'?btns[0]:btns[1];
-  var correctBtn=q.ans==='will'?btns[0]:btns[1];
-  picked.classList.add(ok?'correct-pick':'wrong-pick');
-  if(!ok)correctBtn.classList.add('reveal-correct');
-  var fb=document.getElementById('sdfb');
-  fb.className='sd-fb show '+(ok?'ok':'no');
-  fb.innerHTML=(ok?'✓ ':'✗ ')+q.exp;
-  setTimeout(function(){sdState.idx++;renderSD();},1600);
-}
-
-function openMobDrawer(){var d=document.getElementById('mobDrawer');if(d){d.classList.add('open');document.body.style.overflow='hidden';}}
-function closeMobDrawer(){var d=document.getElementById('mobDrawer');if(d){d.classList.remove('open');document.body.style.overflow='';}}
-
-function saveProgress(){try{localStorage.setItem('maturix_ch04_tabs',JSON.stringify(tabDone));}catch(e){}}
-function loadProgress(){
-  try{
-    var saved=JSON.parse(localStorage.getItem('maturix_ch04_tabs')||'null');
-    if(saved&&Array.isArray(saved)){
-      saved.forEach(function(done,i){
-        if(done){tabDone[i]=true;
-          var tab=document.querySelectorAll('.tab')[i];
-          if(tab)tab.classList.add('done-tab');
-          var tp=document.getElementById('tp'+i);
-          if(tp)tp.classList.add('done');
-        }
-      });
-    }
-  }catch(e){}
-}
-loadProgress();
-(function(){var d=document.getElementById('mobDrawer');if(d)d.addEventListener('click',function(e){if(e.target===d)closeMobDrawer();});})();
-initSpeedDrill();
-
-</script>`;
-
-const CH04_JS = `// TRACKER: bilježi pogreške
-function trackAnswer(chKey, ok){
-  try{
-    var wa=JSON.parse(localStorage.getItem('maturix_weak')||'{}');
-    if(!wa[chKey]) wa[chKey]={w:0,t:0};
-    wa[chKey].t++;
-    if(!ok) wa[chKey].w++;
-    localStorage.setItem('maturix_weak',JSON.stringify(wa));
-  }catch(e){}
-}
-
-
-var tabDone=[false,false,false];
-
-function switchTab(i){
-  tabDone[i]=true; saveProgress();
-  document.querySelectorAll('.tab').forEach(function(t,j){t.classList.toggle('active',j===i)});
-  document.querySelectorAll('.layer').forEach(function(l,j){l.classList.toggle('active',j===i)});
-  for(var k=0;k<3;k++){
-    var tp=document.getElementById('tp'+k);
-    if(!tp)continue;
-    tp.classList.remove('active','done');
-    if(k<i&&tabDone[k])tp.classList.add('done');
-    else if(k===i)tp.classList.add('active');
-  }
-  window.scrollTo({top:0,behavior:'smooth'});
-}
-
-var answered={},correct=0,total=12;
-var E={
-  q1:{c:"✓ Točno. Spontana odluka donesena u ovom trenutku → will. 'I'll get it' = upravo sam odlučio.",w:"✗ Netočno. Spontana odluka (donesena sada, na temelju situacije) → will. going to koristimo za planove donesene PRIJE. Točan odgovor: I'll get it."},
-  q2:{c:"✓ Točno. Plan dogovoren unaprijed (already booked = dogovoreno prije) → going to.",w:"✗ Netočno. 'Already booked' = plan dogovoren prije trenutka govora → going to. will bi bio za spontanu odluku. Točan odgovor: is going to visit."},
-  q3:{c:"✓ Točno. Predviđanje na temelju vidljivih znakova (look at those clouds!) → going to.",w:"✗ Netočno. Vidljivi znak (tamni oblaci) koji ukazuje na nešto → going to za predviđanje s dokazom. Točan odgovor: is going to rain."},
-  q4:{c:"✓ Točno. Obećanje → will. 'I promise' + will = tipična maturas kombinacija.",w:"✗ Netočno. Obećanja, prijetnje, ponude = uvijek will. Točan odgovor: will call."},
-  q5:{c:"✓ Točno. Predviđanje bez dokaza, osobno mišljenje (I think, probably) → will.",w:"✗ Netočno. 'I think' + predviđanje bez vidljivih dokaza → will. going to koristimo kad imamo konkretan dokaz. Točan odgovor: will win."},
-  q6:{c:"✓ Točno. Negativni oblik will: won't (will not). 'I won't tell' = obećanje/prijetnja.",w:"✗ Netočno. Negativ od will = won't (will not). Točan odgovor: won't tell."},
-  q7:{c:"✓ Točno. Konkretan plan s detaljima (next Saturday, the 5 o'clock train) → going to.",w:"✗ Netočno. Konkretan unaprijed dogovoreni plan s detaljima → going to. will = spontana odluka ili predviđanje. Točan odgovor: are going to catch."},
-  q8:{c:"✓ Točno. Ponuda u obliku pitanja → Will you / Shall I. 'Shall I help?' = ponuda.",w:"✗ Netočno. Ponude u obliku pitanja = Will you...? / Shall I...? Točan odgovor: Shall I carry."},
-  q9:{c:"✓ Točno. Look! = vidljivi dokaz + predviđanje → going to. She = she is going to fall.",w:"✗ Netočno. 'Look!' + vidljivi znakovi opasnosti → going to za predviđanje s dokazom. Točan odgovor: is going to fall."},
-  q10:{c:"✓ Točno. Prijetnja u trenutku (If you do that again...) → will.",w:"✗ Netočno. Prijetnje i upozorenja u trenutku → will. going to bi bio za prethodno planiranu radnju. Točan odgovor: will tell."},
-  q11:{c:"✓ Točno. Present Continuous za budućnost = konkretno dogovoreni plan s točnim detaljima (restaurant, 8 pm). 'We booked' = odlučeno ranije + specifično → PC. 'are meeting' je točno, ne 'will meet' (spontano) ni nužno 'going to' (namjera bez konkretnog dogovora).",w:"✗ Netočno. Ključ je 'We booked the restaurant last week' = konkretan, dogovoreni plan → Present Continuous (are meeting). will = spontana odluka (krivo — već je dogovoreno). going to = namjera (moguće, ali PC je precizniji za fiksni plan s detaljima)."},
-  q12:{c:"✓ Točno. U ovom dijalogu plan se donosi UPRAVO SADA (tek smo saznali da petak ne ide) ali još nije konkretan fiksni termin → going to. Razlika: 'are meeting' (PC) implicira da je već dogovoreno i potvrđeno (restaurant, sat...). 'going to' = namjera/nova odluka.",w:"✗ Netočno. Plan se donosi U OVOM TRENUTKU razgovora, tek sada → going to (nova odluka). 'are meeting' (PC) bi značilo da je već sve konkretno dogovoreno. will = spontana odluka bez plana. Odgovor B (going to) je točan."}
-};
-var FITB={
-  'will-offer':  "Ponuda u trenutku → will. Točan oblik: I'll help (I will help).",
-  'going-plan':  "Plan dogovoren unaprijed (already decided) → going to. We = are going to.",
-  'will-pred':   "'Probably' + predviđanje bez dokaza → will. Točan oblik: will probably be.",
-  'going-evid':  "Vidljivi dokaz (look at the traffic!) → going to za predviđanje. They = are going to be.",
-  'will-prom':   "Obećanje → will. Točan oblik: won't forget (will not forget).",
-  'going-int':   "Namjera donesena unaprijed → going to. She = is going to study."
-};
-var QORDER=['q1','q2','q3','q4','q5','q6','q7','q8','q9','q10'];
-
-function ans(el,qid,ok){
-  if(answered[qid]!==undefined)return;
-  answered[qid]=ok; if(ok)correct++; trackAnswer('ch04',ok);
-  el.closest('.q-opts').querySelectorAll('.q-opt').forEach(function(o){o.classList.add('disabled')});
-  el.classList.add(ok?'correct':'wrong');
-  if(!ok){el.closest('.q-opts').querySelectorAll('.q-opt').forEach(function(o){if(o.getAttribute('onclick')&&o.getAttribute('onclick').indexOf(',true)')>-1)o.classList.add('correct');});}
-  var expl=document.getElementById(qid+'e');
-  expl.innerHTML='<div class="'+(ok?'expl-ok':'expl-no')+'">'+E[qid][ok?'c':'w']+'</div>';
-  expl.classList.add('show');
-  if(Object.keys(answered).length===total){
-    var s=document.getElementById('score');
-    document.getElementById('snum').textContent=correct+'/'+total;
-    document.getElementById('slbl').textContent=
-      correct===total?'Perfect score! 🎉':
-      correct>=9?'Excellent! Provjeri propušteno pitanje.':
-      correct>=7?'Good. Fokusiraj se na spontana odluka vs plan.':
-      correct>=5?'Vrati se na Learn — will vs going to razliku.':
-      'Vrati se na Learn i idi polako. Možeš to!';
-    s.classList.add('show');
-    if(correct>=8){
-      document.getElementById('completionBadge').style.display='block';
-      tabDone[2]=true; saveProgress();
-      document.querySelectorAll('.tab')[2].classList.add('done-tab');
-    }
-  }
-}
-
-function retryQuiz(){
-  answered={}; correct=0;
-  QORDER.forEach(function(qid){
-    var block=document.getElementById(qid);
-    if(!block)return;
-    block.querySelectorAll('.q-opt').forEach(function(o){o.classList.remove('correct','wrong','disabled')});
-    var expl=document.getElementById(qid+'e');
-    if(expl){expl.innerHTML='';expl.classList.remove('show');}
-  });
-  document.getElementById('score').classList.remove('show');
-  document.getElementById('completionBadge').style.display='none';
-  tabDone[2]=false; saveProgress();
-  document.getElementById('l2').scrollIntoView({behavior:'smooth'});
-}
-
-document.addEventListener('keydown',function(e){
-  var layer=document.querySelector('.layer.active');
-  if(!layer||layer.id!=='l2')return;
-  var k=parseInt(e.key);
-  if(k>=1&&k<=4){
-    for(var i=0;i<QORDER.length;i++){
-      if(answered[QORDER[i]]===undefined){
-        var opts=document.querySelectorAll('#'+QORDER[i]+' .q-opt:not(.disabled)');
-        if(opts[k-1])opts[k-1].click();
-        break;
-      }
-    }
-  }
-  var wrap=document.getElementById('sdq-wrap');
-  if(!wrap)return;
-  var wb=wrap.querySelector('.sd-btn.will');
-  var gb=wrap.querySelector('.sd-btn.going');
-  if(e.key.toLowerCase()==='w'&&wb&&wb.style.pointerEvents!=='none')sdAns('will');
-  if(e.key.toLowerCase()==='g'&&gb&&gb.style.pointerEvents!=='none')sdAns('going');
-});
-
-function checkFitb(inputId,fbId,answer,key){
-  var inp=document.getElementById(inputId);
-  var fb=document.getElementById(fbId);
-  if(!inp||inp.disabled)return;
-  var val=inp.value.trim().toLowerCase();
-  var btn=inp.parentElement.querySelector('.fitb-btn');
-  if(!val)return;
-  inp.disabled=true; if(btn)btn.disabled=true;
-  fb.classList.add('show');
-  var ok=val===answer.toLowerCase();
-  inp.classList.add(ok?'ok':'fail');
-  fb.classList.add(ok?'ok':'fail');
-  var exp=FITB[key]||'';
-  fb.innerHTML=ok
-    ?'✓ Correct: <strong>'+answer+'</strong>'+(exp?' — '+exp:'')
-    :'✗ Your answer: <strong>'+(inp.value.trim()||'—')+'</strong> · Correct: <strong>'+answer+'</strong>'+(exp?' — '+exp:'');
-}
-
-function toggleReveal(card){
-  var isOpen=card.classList.contains('open');
-  card.classList.toggle('open');
-  card.setAttribute('aria-expanded',!isOpen?'true':'false');
-}
-
-function showErrFix(id,btn){
-  document.getElementById(id).classList.add('show');
-  if(btn){btn.setAttribute('aria-expanded','true');btn.style.display='none';}
-}
-
-// Uses drill adapted for will vs going to
-var drillAnswered={},drillCorrect=0,drillTotal=5;
-function svAns(el,id,isCorrect,correctForm){
-  if(drillAnswered[id])return;
-  drillAnswered[id]=true;
-  if(isCorrect)drillCorrect++;
-  var opts=el.closest('.sv-opts').querySelectorAll('.sv-opt');
-  opts.forEach(function(o){o.style.pointerEvents='none'});
-  var fb=document.getElementById(id+'fb');
-  if(isCorrect){
-    el.classList.add('sv-correct');
-    if(fb){fb.className='sv-fb ok show';fb.innerHTML='✓ Točno! <strong>'+correctForm+'</strong>';}
-  } else {
-    el.classList.add('sv-wrong');
-    opts.forEach(function(o){if(o!==el)o.classList.add('sv-reveal');});
-    if(fb){fb.className='sv-fb no show';fb.innerHTML='✗ Netočno. Točno: <strong>'+correctForm+'</strong>';}
-  }
-  if(Object.keys(drillAnswered).length===drillTotal){
-    var box=document.getElementById('sv-score-box');
-    if(box){
-      document.getElementById('sv-score-num').textContent=drillCorrect+'/'+drillTotal;
-      document.getElementById('sv-score-lbl').textContent=
-        drillCorrect===5?'Savršen! Razlika ti je jasna. 🎉':
+        drillCorrect===5?'Savršeno! Razlika ti je jasna. 🎉':
         drillCorrect>=4?'Odlično! Još malo.':
         drillCorrect>=3?'Dobro — ponovi spontana odluka vs plan.':
         'Vrati se na usporednu tablicu i ponovi.';
@@ -2059,7 +1782,7 @@ function openDiscereModal(){var m=document.getElementById('disc-modal');if(m)m.c
 function closeDiscModal(){var m=document.getElementById('disc-modal');if(m)m.classList.remove('show');}
 function goCheckout(){
   closePwModal();closeDiscModal();
-  if(window.parent&&window.parent!==window){window.parent.postMessage({type:'maturiraj:navigateUrl',url:'/pro'},'*');}
+  window.postMessage({type:'maturiraj:navigateUrl',url:'/pro'},window.location.origin);
 }
 document.addEventListener('keydown',function(e){if(e.key==='Escape'){closePwModal();closeDiscModal();}});
 `;

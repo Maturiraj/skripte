@@ -293,7 +293,7 @@ export default function CitatnikH03({onBack, onNext}){
       <div style={{background:"var(--sur,#0F0605)",border:"1px solid var(--bdm,#2c1f1f)",borderRadius:12,padding:"16px 20px",marginBottom:20}}>
         <div style={{fontFamily:"var(--mono,monospace)",fontSize:9,fontWeight:700,letterSpacing:"1.5px",textTransform:"uppercase",color:"var(--bronze-l,#cd853f)",marginBottom:8}}>💬 Citati koje morate imati u glavi</div>
         <div style={{fontFamily:"var(--serif,Georgia)",fontSize:13.5,color:"var(--t2,#c5b8aa)",lineHeight:1.65}}>
-          Ocjenjivači eseja <strong>vole citate</strong>. Točan citat u eseju = <em>+1–2 boda u argumentaciji</em>. Ovdje imaš <b>18 citata</b> organiziranih po filterima: Hamlet (9), Romeo i Julija (3), Cervantes (3), Petrarca i Boccaccio (3). <strong>Nauči 3–5 Hamletovih citata napamet</strong> — Hamlet je obvezatno čitanje 2026.
+          Ocjenjivači eseja <strong>vole citate</strong>. Točan citat u eseju = <em>+1–2 boda u argumentaciji</em>. Ovdje imaš <b>18 citata</b> organiziranih po filterima: Hamlet (9), Romeo i Julija (3), Cervantes (3), Petrarca i Boccaccio (3). <strong>Nauči 3–5 Hamletovih citata napamet</strong> — Hamlet je obvezatno čitanje 2027.
         </div>
       </div>
 

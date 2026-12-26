@@ -703,7 +703,7 @@ const _bodyHTML = `<div class="shell">
   <div class="sb-lbl">// Kalkulus</div>
   <button class="sb-item" onclick="navigateChapter('p16')" style="background:transparent;border:none;cursor:pointer;text-align:left;width:100%"><span class="sb-dot"></span>16 · Granice</button>
   <button class="sb-item" onclick="navigateChapter('p17')" style="background:transparent;border:none;cursor:pointer;text-align:left;width:100%"><span class="sb-dot"></span>17 · Derivacije</button>
-  <button class="sb-item" onclick="navigateChapter('p18')" style="background:transparent;border:none;cursor:pointer;text-align:left;width:100%"><span class="sb-dot"></span>18 · Integrali</button>
+  <button class="sb-item" onclick="navigateChapter('p18')" style="background:transparent;border:none;cursor:pointer;text-align:left;width:100%"><span class="sb-dot"></span>18 · Integrali (dodatno)</button>
   <button class="sb-item" onclick="navigateChapter('p19')" style="background:transparent;border:none;cursor:pointer;text-align:left;width:100%"><span class="sb-dot"></span>19 · Složeni maturalni zadaci</button>
   <button class="sb-item" onclick="navigateChapter('p20')" style="background:transparent;border:none;cursor:pointer;text-align:left;width:100%"><span class="sb-dot"></span>20 · Završna sistematizacija</button>
   <div class="sb-lbl">// Bonus</div>
@@ -734,14 +734,14 @@ const _bodyHTML = `<div class="shell">
   </div>
   <div class="slbl">// zašto je ovo kritično za A razinu</div>
   <div class="box-int"><div class="box-int-lbl">HOOK — pročitaj ovo prvo</div>
-    <div class="box-int-txt">Trigonometrija je jedino poglavlje gdje morate znati <em>egzaktne vrijednosti napamet</em> — sin(30°), cos(45°), tan(60°)... NCVVO ne da kalkulator za ove vrijednosti.<br><br>Jednadžbe sin(x)=a i cos(x)=a imaju beskonačno rješenja — morate znati kako ih zapisati kompaktno. Adicijske formule su potrebne za svođenje složenih izraza.<br><br><strong>Bez jedinične kružnice nema ničega — ona je "cheat sheet" za sve vrijednosti i simetrije.</strong></div>
+    <div class="box-int-txt">Trigonometrija je jedino poglavlje gdje morate znati <em>egzaktne vrijednosti napamet</em> — sin(30°), cos(45°), tan(60°)... Znanstveni kalkulator možeš upotrijebiti za provjeru. Kad se traži točna vrijednost, sačuvaj razlomak ili korijen.<br><br>Jednadžbe sin(x)=a i cos(x)=a imaju beskonačno rješenja — morate znati kako ih zapisati kompaktno. Adicijske formule su potrebne za svođenje složenih izraza.<br><br><strong>Bez jedinične kružnice nema ničega — ona je "cheat sheet" za sve vrijednosti i simetrije.</strong></div>
   </div>
   <div class="slbl">// pregled u 30 sekundi</div>
   <div class="sg">
     <div class="sc"><div class="sc-ico si-b">sin α</div><div class="sc-name">Sinus</div><div class="sc-desc">y-koordinata na jediničnoj kružnici. sin²α+cos²α=1. Period 2π.</div></div>
     <div class="sc"><div class="sc-ico si-c">cos α</div><div class="sc-name">Kosinus</div><div class="sc-desc">x-koordinata na jediničnoj kružnici. Parna funkcija: cos(−α)=cos(α).</div></div>
     <div class="sc"><div class="sc-ico si-i">tan α</div><div class="sc-name">Tangens</div><div class="sc-desc">sin/cos. Nije definiran za cos=0 (α=π/2+kπ). Period π.</div></div>
-    <div class="sc"><div class="sc-ico si-a">30-45-60</div><div class="sc-name">Egzaktne vrijednosti</div><div class="sc-desc">Napamet: sin30°=1/2, sin45°=√<span class="frac"><span class="num">2</span><span class="den">2</span></span>, sin60°=√<span class="frac"><span class="num">3</span><span class="den">2</span></span>. Cos ide obratno!</div></div>
+    <div class="sc"><div class="sc-ico si-a">30-45-60</div><div class="sc-name">Egzaktne vrijednosti</div><div class="sc-desc">Napamet: sin30°=1/2, sin45°=<span class="frac"><span class="num">√2</span><span class="den">2</span></span>, sin60°=<span class="frac"><span class="num">√3</span><span class="den">2</span></span>. Cos ide obratno!</div></div>
     <div class="sc"><div class="sc-ico si-v">sin x=a</div><div class="sc-name">Trig. jednadžbe</div><div class="sc-desc">Opće rješenje: x=arcsin(a)+2kπ ili x=π−arcsin(a)+2kπ (k∈ℤ).</div></div>
     <div class="sc"><div class="sc-ico si-r">sin(α+β)</div><div class="sc-name">Adicijske formule</div><div class="sc-desc">sin(α±β)=sinα·cosβ±cosα·sinβ. Za dvostruke kutove i svođenje.</div></div>
   </div>
@@ -765,9 +765,9 @@ const _bodyHTML = `<div class="shell">
     <div class="box-int-txt">Zamislite kazaljku sata koja se vrti suprotno od kazaljke sata, duljine 1. Kut α je mjera rotacije od pozitivne x-osi.<br><br>Gdje god kazaljka stane, njezin <em>x-koordinata je cos α</em>, a <em>y-koordinata je sin α</em>. To je sve što trebate znati!<br><br><strong>Egzaktne vrijednosti nisu za pamćenje — nacrtajte kružnicu i pročitajte koordinate. 30-45-60 dolaze iz jednakostraničnog i jednakokračnog pravokutnog trokuta.</strong></div>
   </div>
   <div class="box-for"><span class="box-for-lbl">EGZAKTNE VRIJEDNOSTI — napamet!</span>
-    <span class="val">sin 0°=0 · sin 30°=1/2 · sin 45°=√<span class="frac"><span class="num">2</span><span class="den">2</span></span> · sin 60°=√<span class="frac"><span class="num">3</span><span class="den">2</span></span> · sin 90°=1</span><br>
-    <span class="val">cos 0°=1 · cos 30°=√<span class="frac"><span class="num">3</span><span class="den">2</span></span> · cos 45°=√<span class="frac"><span class="num">2</span><span class="den">2</span></span> · cos 60°=1/2 · cos 90°=0</span><br>
-    <span class="val">tan 30°=√<span class="frac"><span class="num">3</span><span class="den">3</span></span> · tan 45°=1 · tan 60°=√3</span><br>
+    <span class="val">sin 0°=0 · sin 30°=1/2 · sin 45°=<span class="frac"><span class="num">√2</span><span class="den">2</span></span> · sin 60°=<span class="frac"><span class="num">√3</span><span class="den">2</span></span> · sin 90°=1</span><br>
+    <span class="val">cos 0°=1 · cos 30°=<span class="frac"><span class="num">√3</span><span class="den">2</span></span> · cos 45°=<span class="frac"><span class="num">√2</span><span class="den">2</span></span> · cos 60°=1/2 · cos 90°=0</span><br>
+    <span class="val">tan 30°=<span class="frac"><span class="num">√3</span><span class="den">3</span></span> · tan 45°=1 · tan 60°=√3</span><br>
     <span class="cmt">Trik: sin raste od 0 do 1 (0→30→45→60→90), cos je zrcalo sinu!</span>
   </div>
   <div class="disc-wrap"><div class="disc-head"><span class="disc-title">// Kružnica Explorer — klikni kut</span></div>
@@ -798,7 +798,7 @@ const _bodyHTML = `<div class="shell">
     <input type="range" class="graph-slider" id="uc-slider" min="0" max="360" step="1" value="45" oninput="syncUCSlider()">
     <span class="graph-ctrl-val" id="uc-sl-val">45°</span>
   </div>
-  <div class="graph-info" id="uc-graph-info">α=45° · sin=√<span class="frac"><span class="num">2</span><span class="den">2</span></span>≈0.707 · cos=√<span class="frac"><span class="num">2</span><span class="den">2</span></span>≈0.707 · tan=1</div>
+  <div class="graph-info" id="uc-graph-info">α=45° · sin=<span class="frac"><span class="num">√2</span><span class="den">2</span></span>≈0.707 · cos=<span class="frac"><span class="num">√2</span><span class="den">2</span></span>≈0.707 · tan=1</div>
 </div>
 <div class="box-men"><div class="box-men-lbl">MENTALNI MODEL — kvadranti i predznaci</div>
     <div class="box-men-txt">Pamti: <strong>"SVi SOvi Telefoniraju Crno"</strong> — čita se od I. do IV. kvadranta:<br>I: <b>SV</b>e pozitivno · II: samo <b>S</b>in pozitivan · III: samo <b>T</b>an pozitivan · IV: samo <b>C</b>os pozitivan<br>Za kutove &gt;90°: sin(180°−α)=sinα · cos(180°−α)=−cosα</div>
@@ -919,7 +919,7 @@ const _bodyHTML = `<div class="shell">
     <div class="sr-steps">
       <div class="sr-step" id="sr2s1"><div class="sr-step-in"><div class="sr-num">1</div><div class="sr-body"><div class="sr-stitle">Rastavni na poznate kutove</div><div class="sr-txt">75°=45°+30°</div></div></div></div>
       <div class="sr-step" id="sr2s2"><div class="sr-step-in"><div class="sr-num">2</div><div class="sr-body"><div class="sr-stitle">Primijeni adicijsku formulu</div><div class="sr-txt">sin(45°+30°)=sin45°·cos30°+cos45°·sin30°<br>=(<span class="frac"><span class="num">√2</span><span class="den">2</span></span>)·(<span class="frac"><span class="num">√3</span><span class="den">2</span></span>)+(<span class="frac"><span class="num">√2</span><span class="den">2</span></span>)·(<span class="frac"><span class="num">1</span><span class="den">2</span></span>)</div></div></div></div>
-      <div class="sr-step" id="sr2s3"><div class="sr-step-in"><div class="sr-num">3</div><div class="sr-body"><div class="sr-stitle">Izračunaj</div><div class="sr-txt">=√<span class="frac"><span class="num">6</span><span class="den">4</span></span>+<span class="frac"><span class="num">√2</span><span class="den">4</span></span>=<strong>(√6+√2)/4</strong>
+      <div class="sr-step" id="sr2s3"><div class="sr-step-in"><div class="sr-num">3</div><div class="sr-body"><div class="sr-stitle">Izračunaj</div><div class="sr-txt">=<span class="frac"><span class="num">√6</span><span class="den">4</span></span>+<span class="frac"><span class="num">√2</span><span class="den">4</span></span>=<strong>(√6+√2)/4</strong>
         <div class="sr-tryit"><div class="sr-try-lbl">↳ Izračunaj cos(75°)=cos(45°+30°)</div>
           <div class="sr-try-row"><input class="sr-try-in" id="try2" type="text" placeholder="=?" autocomplete="off"><button class="sr-try-btn" onclick="tryIt('try2','try2-fb','(√6-√2)/4','add1')">Provjeri</button></div>
           <div class="sr-try-fb" id="try2-fb"></div></div></div></div></div></div>
@@ -1033,17 +1033,17 @@ const _bodyHTML = `<div class="shell">
       <div class="sr-step" id="sr3s2"><div class="sr-step-in"><div class="sr-num">2</div><div class="sr-body"><div class="sr-stitle">Riješi sinx=−<span class="frac"><span class="num">1</span><span class="den">2</span></span> na [0,2π)</div><div class="sr-txt">III. i IV. kvadrant (sin negativan)<br>x=π+<span class="frac"><span class="num">π</span><span class="den">6</span></span>=7π/6 · x=2π−<span class="frac"><span class="num">π</span><span class="den">6</span></span>=11π/6</div></div></div></div>
       <div class="sr-step" id="sr3s3"><div class="sr-step-in"><div class="sr-num">3</div><div class="sr-body"><div class="sr-stitle">Riješi sinx=1 na [0,2π)</div><div class="sr-txt">x=π/2
         <div class="sr-tryit"><div class="sr-try-lbl">↳ Ukupno rješenja na [0,2π):</div>
-          <div class="sr-try-row"><input class="sr-try-in" id="try3" type="text" placeholder="x=?" autocomplete="off"><button class="sr-try-btn" onclick="tryIt('try3','try3-fb','π/2,<span class="frac"><span class="num">7π</span><span class="den">6</span></span>,11π/6','trig1')">Provjeri</button></div>
+          <div class="sr-try-row"><input class="sr-try-in" id="try3" type="text" placeholder="x=?" autocomplete="off"><button class="sr-try-btn" onclick="tryIt('try3','try3-fb','π/2,7π/6,11π/6','trig1')">Provjeri</button></div>
           <div class="sr-try-fb" id="try3-fb"></div></div></div></div></div></div>
     </div>
     <div class="sr-foot"><button class="sr-btn" onclick="nxtStep('sr3',3)">Sljedeći korak →</button><button class="sr-btn rst" onclick="rstStep('sr3',3)">↺ Resetiraj</button><span class="sr-prog" id="sr3p">0 / 3</span></div>
   </div>
   <div class="box-bug"><div class="bug-head">🐛 prepoznaj grešku — trig. jednadžba</div><div class="bug-body">
-    <p style="font-size:13px;color:var(--t2);margin-bottom:12px;font-family:var(--mono)">Učenik rješava sinx=√<span class="frac"><span class="num">3</span><span class="den">2</span></span>:</p>
+    <p style="font-size:13px;color:var(--t2);margin-bottom:12px;font-family:var(--mono)">Učenik rješava sinx=<span class="frac"><span class="num">√3</span><span class="den">2</span></span>:</p>
     <div class="bug-task">x=π/3 <span class="wrong">(samo jedno rješenje)</span></div>
     <div class="bug-opts">
       <div class="bug-opt" onclick="bug(this,'b3',false,'b3e')">A) Točno, arcsin(<span class="frac"><span class="num">√3</span><span class="den">2</span></span>)=π/3</div>
-      <div class="bug-opt" onclick="bug(this,'b3',true,'b3e')">B) Greška: sin=√<span class="frac"><span class="num">3</span><span class="den">2</span></span> i u II. kvadrantu → x=π−<span class="frac"><span class="num">π</span><span class="den">3</span></span>=2π/3 je drugo rješenje!</div>
+      <div class="bug-opt" onclick="bug(this,'b3',true,'b3e')">B) Greška: sin=<span class="frac"><span class="num">√3</span><span class="den">2</span></span> i u II. kvadrantu → x=π−<span class="frac"><span class="num">π</span><span class="den">3</span></span>=2π/3 je drugo rješenje!</div>
       <div class="bug-opt" onclick="bug(this,'b3',false,'b3e')">C) Greška: x=π/3+2kπ je jedino opće rješenje</div>
       <div class="bug-opt" onclick="bug(this,'b3',false,'b3e')">D) Greška: x=π/6</div>
     </div><div class="bug-expl" id="b3e"></div>
@@ -1129,7 +1129,7 @@ const _bodyHTML = `<div class="shell">
   </div></div>
   <!-- C-TIP ZADACI -->
   <div class="sec-hdr" style="margin-top:28px"><div class="sec-line"></div><h2 class="sec-badge" style="color:var(--rose);border-color:var(--bd-r);background:var(--dim-r)">C-TIP · TEŽI KOMBINIRANI ZADACI</h2><span class="sec-time">~15 min</span><div class="sec-line"></div></div>
-  <div class="box-warn" style="margin-bottom:16px"><span class="bw-ico">⚠️</span><div class="bw-body"><div class="bw-title">C-tip = rijetko na maturi, ali moguće</div><div class="bw-txt">Ovi zadaci pojavljuju se u 10–15% ispita. Zahtijevaju kombinaciju više tehnika. Preskoci ako nisi siguran u A-tip.</div></div></div>
+  <div class="box-warn" style="margin-bottom:16px"><span class="bw-ico">⚠️</span><div class="bw-body"><div class="bw-title">Složenija vježba</div><div class="bw-txt">Zadatci povezuju više tehnika. Najprije uvježbaj pojedinačne postupke.</div></div></div>
   <div class="combo" style="margin-top:10px"><div class="combo-head"><div class="combo-badge">C-TIP · C1 — trig. jednadžba s dvostrukim kutom</div></div><div class="combo-body">
     <div class="combo-task">Riješi: sin(2x) = sinx, x∈[0, 2π)</div>
     <div class="combo-steps">
@@ -1158,30 +1158,30 @@ const _bodyHTML = `<div class="shell">
       <div class="drill-bar"><div class="drill-bar-fill" id="dr-bar" style="width:0%"></div></div>
     </div>
   </div>
-  <div class="ncvvo-real"><div class="ncvvo-real-hd">📊 stvarni NCVVO zadaci — gdje učenici gube bodove</div><div class="ncvvo-real-body">
+  <div class="ncvvo-real"><div class="ncvvo-real-hd">📊 Provjeri postupak i otkrij pogrešku</div><div class="ncvvo-real-body">
     <div class="ncvvo-real-item">
-      <div class="ncvvo-real-meta"><span class="ncvvo-real-year">A razina · tipično</span>Egzaktne vrijednosti · ~40% netočnih<span class="ncvvo-live-stat neutral" id="nlive-ev">egzaktne vr.</span></div>
+      <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Vježba</span>Egzaktne vrijednosti<span class="ncvvo-live-stat neutral" id="nlive-ev">egzaktne vr.</span></div>
       <div class="ncvvo-real-q">Izračunaj: cos(315°) i sin(−<span class="frac"><span class="num">π</span><span class="den">6</span></span>)</div>
       <div class="ncvvo-real-stat">Najčešća greška: <strong>ne primjenjuju simetrije kružnice, gube predznak</strong></div>
       <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
-      <div class="ncvvo-real-ans">315°=360°−45° (IV.kv.): cos(315°)=cos(45°)=√<span class="frac"><span class="num">2</span><span class="den">2</span></span>.<br>sin(−<span class="frac"><span class="num">π</span><span class="den">6</span></span>)=−sin(<span class="frac"><span class="num">π</span><span class="den">6</span></span>)=−<span class="frac"><span class="num">1</span><span class="den">2</span></span> (sin neparna). <strong>√<span class="frac"><span class="num">2</span><span class="den">2</span></span> i −1/2</strong></div>
+      <div class="ncvvo-real-ans">315°=360°−45° (IV.kv.): cos(315°)=cos(45°)=<span class="frac"><span class="num">√2</span><span class="den">2</span></span>.<br>sin(−<span class="frac"><span class="num">π</span><span class="den">6</span></span>)=−sin(<span class="frac"><span class="num">π</span><span class="den">6</span></span>)=−<span class="frac"><span class="num">1</span><span class="den">2</span></span> (sin neparna). <strong><span class="frac"><span class="num">√2</span><span class="den">2</span></span> i −1/2</strong></div>
     </div>
     <div class="ncvvo-real-item">
-      <div class="ncvvo-real-meta"><span class="ncvvo-real-year">A razina · tipično</span>Trig. jednadžba · ~55% netočnih<span class="ncvvo-live-stat neutral" id="nlive-jed">jednadžba</span></div>
+      <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Vježba</span>Trig. jednadžba<span class="ncvvo-live-stat neutral" id="nlive-jed">jednadžba</span></div>
       <div class="ncvvo-real-q">Opće rješenje: 2cos²x−1=0</div>
       <div class="ncvvo-real-stat">Najčešća greška: <strong>zaboravljaju da cos ima dva presjeka po periodu</strong></div>
       <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
-      <div class="ncvvo-real-ans">cos²x=1/2 → cosx=±√2/2<br>cosx=√<span class="frac"><span class="num">2</span><span class="den">2</span></span> → x=±<span class="frac"><span class="num">π</span><span class="den">4</span></span>+2kπ · cosx=−<span class="frac"><span class="num">√2</span><span class="den">2</span></span> → x=±<span class="frac"><span class="num">3π</span><span class="den">4</span></span>+2kπ<br><strong>x=π/4+<span class="frac"><span class="num">kπ</span><span class="den">2</span></span>, k∈ℤ</strong></div>
+      <div class="ncvvo-real-ans">cos²x=1/2 → cosx=±√2/2<br>cosx=<span class="frac"><span class="num">√2</span><span class="den">2</span></span> → x=±<span class="frac"><span class="num">π</span><span class="den">4</span></span>+2kπ · cosx=−<span class="frac"><span class="num">√2</span><span class="den">2</span></span> → x=±<span class="frac"><span class="num">3π</span><span class="den">4</span></span>+2kπ<br><strong>x=π/4+<span class="frac"><span class="num">kπ</span><span class="den">2</span></span>, k∈ℤ</strong></div>
     </div>
     <div class="ncvvo-real-item">
-      <div class="ncvvo-real-meta"><span class="ncvvo-real-year">A razina · tipično</span>Adicijska formula · ~45% netočnih<span class="ncvvo-live-stat neutral" id="nlive-add">adicijska f.</span></div>
+      <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Vježba</span>Adicijska formula<span class="ncvvo-live-stat neutral" id="nlive-add">adicijska f.</span></div>
       <div class="ncvvo-real-q">sinα=3/5 (I.kv.), sinβ=5/13 (I.kv.). Izračunaj sin(α+β).</div>
       <div class="ncvvo-real-stat">Najčešća greška: <strong>ne nađu cosα i cosβ iz Pitagorinog identiteta</strong></div>
       <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
       <div class="ncvvo-real-ans">cosα=4/5, cosβ=12/13 (I.kv.)<br>sin(α+β)=(<span class="frac"><span class="num">3</span><span class="den">5</span></span>)(<span class="frac"><span class="num">12</span><span class="den">13</span></span>)+(<span class="frac"><span class="num">4</span><span class="den">5</span></span>)(<span class="frac"><span class="num">5</span><span class="den">13</span></span>)=36/65+<span class="frac"><span class="num">20</span><span class="den">65</span></span>=<strong>56/65</strong></div>
     </div>
     <div class="ncvvo-real-item">
-      <div class="ncvvo-real-meta"><span class="ncvvo-real-year">A razina · tipično</span>Identiteti · ~50% netočnih<span class="ncvvo-live-stat neutral" id="nlive-id">identiteti</span></div>
+      <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Vježba</span>Identiteti<span class="ncvvo-live-stat neutral" id="nlive-id">identiteti</span></div>
       <div class="ncvvo-real-q">Pojednostavni: (1−cos²α)/sinα</div>
       <div class="ncvvo-real-stat">Najčešća greška: <strong>ne prepoznaju 1−cos²α=sin²α</strong></div>
       <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
@@ -1199,7 +1199,7 @@ const _bodyHTML = `<div class="shell">
     <div class="cp-footer"><span id="cp-txt">0 / 5 potvrđeno</span><span class="cp-progress-txt" id="cp-ready" style="display:none">→ Spreman si za Poglavlje 10!</span></div>
   </div>
   <div class="matura-block"><div class="matura-hd">⭐ matura fokus — automatski refleks</div><ul class="matura-list">
-    <li class="mi"><div class="mi-dot"></div><span><b>Egzaktne vrijednosti napamet!</b> NCVVO ne da kalkulator.</span></li>
+    <li class="mi"><div class="mi-dot"></div><span><b>Egzaktne vrijednosti napamet!</b> Znanstveni kalkulator možeš upotrijebiti za provjeru.</span></li>
     <li class="mi"><div class="mi-dot"></div><span><b>sin(α+β)≠sinα+sinβ.</b> Adicijska formula!</span></li>
     <li class="mi"><div class="mi-dot"></div><span><b>sinx=a: dva rješenja</b> (arcsin+2kπ i π−arcsin+2kπ).</span></li>
     <li class="mi"><div class="mi-dot"></div><span><b>sin²+cos²=1.</b> Sve ostalo slijedi!</span></li>
@@ -1255,7 +1255,7 @@ const _bodyHTML = `<div class="shell">
 <div class="layer" id="l2">
   <div class="exam-mode-wrap" id="exam-mode-wrap"><div class="exam-mode-head">// odaberi mod vježbanja</div><div class="exam-mode-opts">
     <div class="exam-mode-opt active" onclick="setExamMode('normal',this)"><div class="em-icon">📖</div><div class="em-name">Standardni</div><div class="em-desc">s objašnjenjima · bez pritiska</div></div>
-    <div class="exam-mode-opt" onclick="setExamMode('timed',this)"><div class="em-icon">⏱</div><div class="em-name">Ispitni</div><div class="em-desc">90 sek po pitanju · kao NCVVO</div></div>
+    <div class="exam-mode-opt" onclick="setExamMode('timed',this)"><div class="em-icon">⏱</div><div class="em-name">Ispitni</div><div class="em-desc">Vježba s ograničenjem od 90 s po pitanju</div></div>
     <div class="exam-mode-opt" onclick="setExamMode('blitz',this)"><div class="em-icon">⚡</div><div class="em-name">Blitz</div><div class="em-desc">30 sek po pitanju · maksimalni pritisak</div></div>
   </div></div>
   <div class="adaptive-banner" id="adaptive-banner" style="display:none"><div class="ab-icon">🎯</div><div class="ab-body"><div class="ab-title" id="ab-title">Prijedlog za ponavljanje</div><div class="ab-text" id="ab-text"></div></div><button class="ab-close" onclick="document.getElementById('adaptive-banner').style.display='none'">×</button></div>
@@ -1263,9 +1263,9 @@ const _bodyHTML = `<div class="shell">
   <div class="quiz-intro"><strong>// ispitni mod</strong> · 12 pitanja · svako s objašnjenjem · target: <strong>10/12</strong></div>
   <div id="quiz-container"></div>
   <div class="score-box" id="score"><div class="score-num" id="snum">0/12</div><div class="score-lbl" id="slbl"></div></div>
-  <div class="cta"><div><div class="cta-e">discere archive</div><div class="cta-t">Vježbaj sa stvarnim zadacima mature</div><div class="cta-s">Svi NCVVO zadaci 2010.–2026. uz detaljna objašnjenja.</div></div><a href="https://maturiraj.hr" class="cta-btn">Otvori Discere →</a></div>
+  <div class="cta"><div><div class="cta-e">discere archive</div><div class="cta-t">Vježbaj sa stvarnim zadacima mature</div><div class="cta-s">Odaberi dostupan rok i provjeri što možeš riješiti samostalno.</div></div><a href="https://maturiraj.hr" class="cta-btn">Otvori Discere →</a></div>
   <div class="matura-block"><div class="matura-hd">⭐ za ispit</div><ul class="matura-list">
-    <li class="mi"><div class="mi-dot"></div><span><b>sin30°=1/2 · sin45°=√<span class="frac"><span class="num">2</span><span class="den">2</span></span> · sin60°=√<span class="frac"><span class="num">3</span><span class="den">2</span></span>.</b> Cos je zrcalo!</span></li>
+    <li class="mi"><div class="mi-dot"></div><span><b>sin30°=1/2 · sin45°=<span class="frac"><span class="num">√2</span><span class="den">2</span></span> · sin60°=<span class="frac"><span class="num">√3</span><span class="den">2</span></span>.</b> Cos je zrcalo!</span></li>
     <li class="mi"><div class="mi-dot"></div><span><b>sin²+cos²=1.</b> Predznak iz kvadranta!</span></li>
     <li class="mi"><div class="mi-dot"></div><span><b>sinx=a → dva rješenja.</b> Ne zaboravi x=π−arcsin(a)+2kπ!</span></li>
     <li class="mi"><div class="mi-dot"></div><span><b>sin(α+β)≠sinα+sinβ.</b> Adicijska formula!</span></li>
@@ -1392,7 +1392,6 @@ function setUC(deg,btn){
   var q=deg<90?'I':deg<180?'II':deg<270?'III':'IV';if(deg===0||deg===90||deg===180||deg===270)q='os';
   document.getElementById('uc-vals').innerHTML='sinα=<strong style="color:var(--green)">'+d.sin+'</strong><br>cosα=<strong style="color:var(--blue)">'+d.cos+'</strong><br>tanα=<strong style="color:var(--cyan)">'+d.tan+'</strong><br><span style="color:var(--t3);font-size:10px">Kvadrant: '+q+'</span>';
 }
-setUC(0,document.getElementById('uc-b0'));
 var stepSt={};
 function nxtStep(id,tot){if(!stepSt[id])stepSt[id]=0;stepSt[id]=Math.min(stepSt[id]+1,tot);for(var i=1;i<=tot;i++){var el=document.getElementById(id+'s'+i);if(el)el.classList.toggle('show',i<=stepSt[id]);}var prog=document.getElementById(id+'p');if(prog)prog.textContent=stepSt[id]+' / '+tot;var ns=document.getElementById(id+'s'+stepSt[id]);if(ns){setTimeout(function(){ns.scrollIntoView({behavior:'smooth',block:'nearest'});},60);}}
 function rstStep(id,tot){stepSt[id]=0;for(var i=1;i<=tot;i++){var el=document.getElementById(id+'s'+i);if(el)el.classList.remove('show');}var prog=document.getElementById(id+'p');if(prog)prog.textContent='0 / '+tot;document.querySelectorAll('#'+id+' .sr-try-in').forEach(function(inp){inp.value='';inp.className='sr-try-in';inp.disabled=false;});document.querySelectorAll('#'+id+' .sr-try-btn').forEach(function(b){b.disabled=false;});document.querySelectorAll('#'+id+' .sr-try-fb').forEach(function(f){f.className='sr-try-fb';});}
@@ -1494,6 +1493,7 @@ var UC_EXACT={
   330:{s:'-1/2',   c:'√3/2',    t:'-√3/3'},
   360:{s:'0',      c:'1',       t:'0'}
 };
+setUC(0,document.getElementById('uc-b0'));
 function syncUCSlider(){
   ucDeg=parseInt(document.getElementById('uc-slider').value);
   document.getElementById('uc-sl-val').textContent=ucDeg+'°';
@@ -1601,7 +1601,7 @@ function drawUnitCircle(deg){
   var gi=document.getElementById('uc-graph-info');
   if(gi)gi.innerHTML=infoStr;
 }
-(function(){setTimeout(function(){drawUnitCircle(45);},150);})();
+(function(){setTimeout(function(){drawUnitCircle(ucDeg);},150);})();
 
 /* ── RESTORE TAB (mora biti na kraju) ── */
 (function(){try{var s=sessionStorage.getItem('p09_tab');if(s!==null){var i=parseInt(s);if(i>=0&&i<=2)sw(i);}}catch(e){}})();

@@ -1,8 +1,9 @@
-﻿// Maturiraj.hr — Engleski niža razina · Poglavlje 14
+// Maturiraj.hr — Engleski niža razina · Poglavlje 14
 // Articles & Determiners
 // Auto-generated JS modul — sadržaj identičan originalnom HTML fajlu
 "use client";
-import { useEffect, useRef } from "react";
+import { createElement, useEffect, useRef } from "react";
+import { pokreniSkriptu } from "../pokreniSkriptu";
 
 export default function EngleskiNizaPoglavlje14({ onBack, onNext, onPrev, onNavigate }) {
   const navRef = useRef(null);
@@ -17,10 +18,7 @@ export default function EngleskiNizaPoglavlje14({ onBack, onNext, onPrev, onNavi
       document.head.appendChild(s);
     }
 
-    const scriptEl = document.createElement("script");
-    scriptEl.id = "skripta-ch14-js";
-    scriptEl.textContent = CH14_JS;
-    document.body.appendChild(scriptEl);
+    const zaustavi = pokreniSkriptu("skripta-ch14-js", CH14_JS);
 
     function navInterceptor(e) {
       const el = e.target.closest('a[href], [onclick]');
@@ -49,17 +47,15 @@ export default function EngleskiNizaPoglavlje14({ onBack, onNext, onPrev, onNavi
 
     return () => {
       document.removeEventListener('click', navInterceptor, true);
-      const el = document.getElementById("skripta-ch14-js");
-      if (el) el.remove();
+      zaustavi();
+      document.getElementById(styleId)?.remove();
     };
   }, []);
 
-  return (
-    <div
-      className="skripta-ch14-root"
-      dangerouslySetInnerHTML={{ __html: CH14_BODY }}
-    />
-  );
+  return createElement("div", {
+    className: "skripta-ch14-root",
+    dangerouslySetInnerHTML: { __html: CH14_BODY },
+  });
 }
 
 /* ─── CONTENT ─────────────────────────────────────────────── */
@@ -901,13 +897,13 @@ const CH14_BODY = `<div class="shell">
   <div class="sb-label">// Vještine</div>
   <div class="sb-item" onclick="closeMobDrawer();window.location='chapter08.html'"><span class="sb-dot"></span> 08 · Vokabular — život</div>
   <div class="sb-item" onclick="closeMobDrawer();window.location='chapter09.html'"><span class="sb-dot"></span> 09 · Čitanje s razumijevanjem</div>
-  <div class="sb-item" onclick="closeMobDrawer();window.location='chapter10.html'"><span class="sb-dot"></span> 10 · Pisanje — kratki tekst</div>
+  <div class="sb-item" onclick="closeMobDrawer();window.location='chapter10.html'"><span class="sb-dot"></span> 10 · Pisanje — poruka</div>
   <div class="sb-item" onclick="closeMobDrawer();window.location='chapter11.html'"><span class="sb-dot"></span> 11 · Strategije slušanja</div>
   <div class="sb-item" onclick="closeMobDrawer();window.location='chapter12.html'"><span class="sb-dot"></span> 12 · Višestruki izbor — taktika</div>
   <div class="sb-label">// Prošireno</div>
   <div class="sb-item" onclick="closeMobDrawer();window.location='chapter13.html'"><span class="sb-dot"></span> 13 · Neupravni govor</div>
   <div class="sb-item active" onclick="closeMobDrawer()"><span class="sb-dot"></span> 14 · Članovi: a / an / the</div>
-  <div class="sb-item" onclick="closeMobDrawer();window.location='chapter15.html'"><span class="sb-dot"></span> 15 · Komparativ i tag pitanja</div>
+  <div class="sb-item" onclick="closeMobDrawer();window.location='chapter15.html'"><span class="sb-dot"></span> 15 · Pridjevi i tag pitanja</div>
 </div>
 <nav class="sidebar">
   <div class="sb-brand">
@@ -925,13 +921,13 @@ const CH14_BODY = `<div class="shell">
   <div class="sb-label">// Vještine</div>
   <div class="sb-item" onclick="window.location='chapter08.html'" style="cursor:pointer"><span class="sb-dot"></span> 08 · Vokabular — život</div>
   <div class="sb-item" onclick="window.location='chapter09.html'" style="cursor:pointer"><span class="sb-dot"></span> 09 · Čitanje s razumijevanjem</div>
-  <div class="sb-item" onclick="window.location='chapter10.html'" style="cursor:pointer"><span class="sb-dot"></span> 10 · Pisanje — kratki tekst</div>
+  <div class="sb-item" onclick="window.location='chapter10.html'" style="cursor:pointer"><span class="sb-dot"></span> 10 · Pisanje — poruka</div>
   <div class="sb-item" onclick="window.location='chapter11.html'" style="cursor:pointer"><span class="sb-dot"></span> 11 · Strategije slušanja</div>
   <div class="sb-item" onclick="window.location='chapter12.html'" style="cursor:pointer"><span class="sb-dot"></span> 12 · Višestruki izbor — taktika</div>
   <div class="sb-label">// Prošireno</div>
   <div class="sb-item" onclick="window.location='chapter13.html'" style="cursor:pointer"><span class="sb-dot"></span> 13 · Neupravni govor</div>
   <div class="sb-item active"><span class="sb-dot"></span> 14 · Članovi: a / an / the</div>
-  <div class="sb-item" onclick="window.location='chapter15.html'" style="cursor:pointer"><span class="sb-dot"></span> 15 · Komparativ i tag pitanja</div>
+  <div class="sb-item" onclick="window.location='chapter15.html'" style="cursor:pointer"><span class="sb-dot"></span> 15 · Pridjevi i tag pitanja</div>
   <div class="sb-footer">14 / 15 · maturiraj.hr</div>
 </nav>
 <main class="main"><div class="content-wrap">
@@ -970,7 +966,7 @@ const CH14_BODY = `<div class="shell">
         <div style="margin-bottom:16px;padding:14px 18px;background:var(--amber-dim);border:1px solid var(--amber-border);border-radius:var(--r3)">
       <div style="font-family:var(--mono);font-size:9.5px;font-weight:700;letter-spacing:1.2px;text-transform:uppercase;color:var(--amber);margin-bottom:6px">// pro&#353;ireno gradivo &mdash; za koga je ovo?</div>
       <div style="font-size:13px;color:var(--t2);line-height:1.6">
-        <b>Ch14 (Articles & Determiners)</b> pokriva a/an/the i zero article. Na ispitu se pojavljuje u <b>1&ndash;2 pitanja u gramatičkom dijelu ili gap fill</b>.<br>
+        <b>Ch14 (Articles & Determiners)</b> pokriva a/an/the i zero article. Članovi su u popisu struktura za osnovnu razinu i česti su u dopunjavanju teksta.<br>
         <span style="font-family:var(--mono);font-size:11px;color:var(--t3)">
           &#x2713; Preporu&#269;a se ako ima&scaron; vi&scaron;e od 1 tjedna pripreme &middot;
           &#x26A0; Ako ima&scaron; manje od 1 tjedna &mdash; fokusiraj se na Ch01&ndash;Ch07 i Ch12 prvo
@@ -1022,12 +1018,12 @@ const CH14_BODY = `<div class="shell">
       <div class="reveal-ans"><b>Bez člana (—)</b> za:<br>Jezici: <span class="ok">speak English, learn French</span><br>Obroci: <span class="ok">have breakfast/lunch/dinner</span><br>Prijevoz: <span class="ok">by car/bus/train</span> · Sport: <span class="ok">play football</span></div>
     </div>
     <div class="reveal-card" onclick="toggleReveal(this)" role="button" aria-expanded="false" tabindex="0">
-      <div class="reveal-q"><span>Geografija &mdash; kdy the, kdy bez?</span><span class="reveal-arrow">&#x25BC;</span></div>
+      <div class="reveal-q"><span>Geografija &mdash; kada the, kada bez?</span><span class="reveal-arrow">&#x25BC;</span></div>
       <div class="reveal-ans"><b>the +</b> rijeke · planinski lanci · oceani/mora · The Netherlands/Philippines/UK<br><b>— +</b> gradovi · države (većina) · kontinenti · jezera · pojedine planine<br>&#x26A0; Thames/Nile/Amazon = the · Paris/France/Europe = —</div>
     </div>
     <div class="reveal-card" onclick="toggleReveal(this)" role="button" aria-expanded="false" tabindex="0">
       <div class="reveal-q"><span>a → the: pravilo prve i druge pojave</span><span class="reveal-arrow">&#x25BC;</span></div>
-      <div class="reveal-ans"><b>Prva pojava</b> (nepoznato) → <b>a/an</b>: <span class="ok">I saw <b>a</b> dog.</span><br><b>Druga pojava</b> (već poznato) → <b>the</b>: <span class="ok"><b>The</b> dog was big.</span><br>&#x26A0; Iznimka: već poznat objema stranama pri prvom spomonu → the odmah</div>
+      <div class="reveal-ans"><b>Prva pojava</b> (nepoznato) → <b>a/an</b>: <span class="ok">I saw <b>a</b> dog.</span><br><b>Druga pojava</b> (već poznato) → <b>the</b>: <span class="ok"><b>The</b> dog was big.</span><br>&#x26A0; Iznimka: već poznat objema stranama pri prvom spomenu → the odmah</div>
     </div>
     <div class="reveal-card" onclick="toggleReveal(this)" role="button" aria-expanded="false" tabindex="0">
       <div class="reveal-q"><span>Kada superlativ uvijek ide s 'the'?</span><span class="reveal-arrow">&#x25BC;</span></div>
@@ -1057,7 +1053,7 @@ const CH14_BODY = `<div class="shell">
             a <b>cat</b> &middot; a <b>university</b> (/j/) &middot; a <b>European</b> (/j/)<br>
             an <b>apple</b> &middot; an <b>hour</b> (/aʊ/) &middot; an <b>honest</b> man (/ɒ/)
           </span><br>
-          <span style="color:var(--red);font-size:12px">&#x26A0; Uvijek slušaj ZVUK, ne gle&#273;aj slovo!</span>
+          <span style="color:var(--red);font-size:12px">&#x26A0; Uvijek slušaj ZVUK, ne gledaj slovo!</span>
         </div>
       </div>
     </div>
@@ -1151,8 +1147,8 @@ const CH14_BODY = `<div class="shell">
         <div class="radar-item"><div class="radar-badge rb-trap">ZAMKA 2</div><div class="radar-text"><b>the ispred jezika = gre&#353;ka</b><br>She speaks the English ✗ → speaks English ✓. Jezici nikad ne dobivaju the!</div></div>
         <div class="radar-item"><div class="radar-badge rb-trap">ZAMKA 3</div><div class="radar-text"><b>the ispred gradova = gre&#353;ka</b><br>the Paris ✗ → Paris ✓. Iznimka: the Hague (specifi&#269;an slu&#269;aj).</div></div>
         <div class="radar-item"><div class="radar-badge rb-trap">ZAMKA 4</div><div class="radar-text"><b>a/an ispred superlativa = gre&#353;ka</b><br>a best film ✗ → the best film ✓. Superlativ = jedinstven = the!</div></div>
-        <div class="radar-item"><div class="radar-badge rb-trap">ZAMKA 5</div><div class="radar-text"><b>go to the school (zgrada) vs go to school (u&#269;enik)</b><br>Institucije bez the = funkcija. S the = fizicka zgrada/posjet.</div></div>
-        <div class="radar-item"><div class="radar-badge rb-where">GDJE</div><div class="radar-text"><b>Na ispitu:</b> gap fill (upi&#353;i a/an/the/—) &middot; MCQ &middot; error correction<br><b>Najva&#382;nije:</b> a vs an (zvuk!) &middot; superlativ + the &middot; jezici/gradovi bez the</div></div>
+        <div class="radar-item"><div class="radar-badge rb-trap">ZAMKA 5</div><div class="radar-text"><b>go to the school (zgrada) vs go to school (u&#269;enik)</b><br>Institucije bez the = funkcija. S the = fizička zgrada/posjet.</div></div>
+        <div class="radar-item"><div class="radar-badge rb-where">GDJE</div><div class="radar-text"><b>Na ispitu: dopunjavanje teksta · pisanje poruke</b><br><b>Najva&#382;nije:</b> a vs an (zvuk!) &middot; superlativ + the &middot; jezici/gradovi bez the</div></div>
       </div>
     </div>
 
@@ -1173,12 +1169,12 @@ const CH14_BODY = `<div class="shell">
           <tr style="border-bottom:1px solid var(--bd)">
             <td style="padding:8px 12px;color:var(--t1);font-weight:600">Rijeke</td>
             <td style="padding:8px 12px;color:var(--t2)"><b>the</b> Thames &middot; <b>the</b> Nile &middot; <b>the</b> Amazon &middot; <b>the</b> Danube</td>
-            <td style="padding:8px 12px;color:var(--t3);font-size:12px">Thames, Nile, Amazon, Danube &mdash; svaka rijeka na planeti ima <em>the</em>.</td>
+            <td style="padding:8px 12px;color:var(--t3);font-size:12px">— (rijeke uvijek imaju the)</td>
           </tr>
           <tr style="border-bottom:1px solid var(--bd)">
             <td style="padding:8px 12px;color:var(--t1);font-weight:600">Mora i oceani</td>
             <td style="padding:8px 12px;color:var(--t2)"><b>the</b> Pacific &middot; <b>the</b> Atlantic &middot; <b>the</b> Mediterranean &middot; <b>the</b> Adriatic</td>
-            <td style="padding:8px 12px;color:var(--t3);font-size:12px">Mora i oceani uvijek idu s <em>the</em>.</td>
+            <td style="padding:8px 12px;color:var(--t3);font-size:12px">— (uvijek the)</td>
           </tr>
           <tr style="border-bottom:1px solid var(--bd)">
             <td style="padding:8px 12px;color:var(--t1);font-weight:600">Planinski lanci</td>
@@ -1232,7 +1228,7 @@ const CH14_BODY = `<div class="shell">
 
   <!-- ══ LAYER 2 — PRACTICE ══ -->
   <div class="layer" id="l2">
-    <div class="quiz-intro"><strong>// knowledge quiz</strong> &middot; 10 pitanja o articles. Target: <strong>8/10</strong>.</div>
+    <div class="quiz-intro"><strong>// knowledge quiz · 12 pitanja o članovima. Cilj: 10/12.</strong></div>
     <div class="kbd-hint">&#x2328;&#xFE0F; Tipke <span class="kbd">1</span><span class="kbd">2</span><span class="kbd">3</span><span class="kbd">4</span> biraju odgovor</div>
     <div class="q-block" id="q1"><div class="q-head"><div class="q-meta">01 / 12 &middot; a vs an &middot; zvuk</div><div class="q-text">She is _______ university student.</div></div><div class="q-opts">
       <div class="q-opt" onclick="ans(this,'q1',false)" tabindex="0"><span class="q-letter">A</span> an</div>
@@ -1318,11 +1314,11 @@ const CH14_BODY = `<div class="shell">
 
     <hr class="divider">
     <div class="sec-label">// fill in the blank &mdash; a/an/the ili —</div>
-    <p class="prose" style="margin-bottom:16px">Upi&#353;i to&#269;an &#269;lan. Za zero article upi&#353;i crtu (—) ili ostavi prazno.</p>
+    <p class="prose" style="margin-bottom:16px">Upi&#353;i to&#269;an &#269;lan. Ako član nije potreban, upiši crtu (-) ili ostavi prazno.</p>
     <div class="fitb-block" id="fi1">
       <div class="fitb-sent">She is ___ honest person and everyone trusts her.</div>
       <div class="fitb-inputs">
-        <input class="fitb" id="fi1_inp" placeholder="an" type="text"
+        <input class="fitb" id="fi1_inp" placeholder="tvoj odgovor" type="text"
           onkeydown="if(event.key==='Enter')checkFitb('fi1','f1fb','an','art')"
           autocomplete="off" autocorrect="off" spellcheck="false">
         <button class="fitb-btn" onclick="checkFitb('fi1','f1fb','an','art')">Check</button>
@@ -1332,7 +1328,7 @@ const CH14_BODY = `<div class="shell">
     <div class="fitb-block" id="fi2">
       <div class="fitb-sent">He has been learning ___ Japanese for two years.</div>
       <div class="fitb-inputs">
-        <input class="fitb" id="fi2_inp" placeholder="—" type="text"
+        <input class="fitb" id="fi2_inp" placeholder="tvoj odgovor" type="text"
           onkeydown="if(event.key==='Enter')checkFitb('fi2','f2fb','—','art')"
           autocomplete="off" autocorrect="off" spellcheck="false">
         <button class="fitb-btn" onclick="checkFitb('fi2','f2fb','—','art')">Check</button>
@@ -1342,7 +1338,7 @@ const CH14_BODY = `<div class="shell">
     <div class="fitb-block" id="fi3">
       <div class="fitb-sent">___ Amazon is ___ longest river in South America. (2. blank)</div>
       <div class="fitb-inputs">
-        <input class="fitb" id="fi3_inp" placeholder="the" type="text"
+        <input class="fitb" id="fi3_inp" placeholder="tvoj odgovor" type="text"
           onkeydown="if(event.key==='Enter')checkFitb('fi3','f3fb','the','art')"
           autocomplete="off" autocorrect="off" spellcheck="false">
         <button class="fitb-btn" onclick="checkFitb('fi3','f3fb','the','art')">Check</button>
@@ -1352,7 +1348,7 @@ const CH14_BODY = `<div class="shell">
     <div class="fitb-block" id="fi4">
       <div class="fitb-sent">It was ___ worst day of her life.</div>
       <div class="fitb-inputs">
-        <input class="fitb" id="fi4_inp" placeholder="the" type="text"
+        <input class="fitb" id="fi4_inp" placeholder="tvoj odgovor" type="text"
           onkeydown="if(event.key==='Enter')checkFitb('fi4','f4fb','the','art')"
           autocomplete="off" autocorrect="off" spellcheck="false">
         <button class="fitb-btn" onclick="checkFitb('fi4','f4fb','the','art')">Check</button>
@@ -1362,7 +1358,7 @@ const CH14_BODY = `<div class="shell">
     <div class="fitb-block" id="fi5">
       <div class="fitb-sent">The children go to ___ school by bus every morning.</div>
       <div class="fitb-inputs">
-        <input class="fitb" id="fi5_inp" placeholder="—" type="text"
+        <input class="fitb" id="fi5_inp" placeholder="tvoj odgovor" type="text"
           onkeydown="if(event.key==='Enter')checkFitb('fi5','f5fb','—','art')"
           autocomplete="off" autocorrect="off" spellcheck="false">
         <button class="fitb-btn" onclick="checkFitb('fi5','f5fb','—','art')">Check</button>
@@ -1372,7 +1368,7 @@ const CH14_BODY = `<div class="shell">
     <div class="fitb-block" id="fi6">
       <div class="fitb-sent">I saw ___ interesting film last night.</div>
       <div class="fitb-inputs">
-        <input class="fitb" id="fi6_inp" placeholder="an" type="text"
+        <input class="fitb" id="fi6_inp" placeholder="tvoj odgovor" type="text"
           onkeydown="if(event.key==='Enter')checkFitb('fi6','f6fb','an','art')"
           autocomplete="off" autocorrect="off" spellcheck="false">
         <button class="fitb-btn" onclick="checkFitb('fi6','f6fb','an','art')">Check</button>
@@ -1429,7 +1425,7 @@ const CH14_BODY = `<div class="shell">
     <div class="sec-label">// checkpoint</div>
     <div class="reveal-card" onclick="toggleReveal(this)" role="button" aria-expanded="false" tabindex="0">
       <div class="reveal-q"><span>Za&#353;to 'an university' nije ispravno?</span><span class="reveal-arrow">&#x25BC;</span></div>
-      <div class="reveal-ans"><b>Jer 'university' počinje zvukom /j/ (suglasnik), ne vokalom!</b><br><br>'university' = /juːnɪˈvɜːsɪti/ → počinje suglasnič-kim zvukom /j/<br>Slovo 'u' jest vokal, ali ZVUK je suglasničky → <b>a</b> university<br><br>Isti princip: a European (/j/) · a useful tool (/j/) · an umbrella (/ʌ/)</div>
+      <div class="reveal-ans"><b>Jer 'university' počinje zvukom /j/ (suglasnik), ne vokalom!</b><br><br>'university' = /juːnɪˈvɜːsɪti/ → počinje suglasničkim zvukom /j/<br>Slovo 'u' jest vokal, ali ZVUK je suglasničky → <b>a</b> university<br><br>Isti princip: a European (/j/) · a useful tool (/j/) · an umbrella (/ʌ/)</div>
     </div>
     <div class="reveal-card" onclick="toggleReveal(this)" role="button" aria-expanded="false" tabindex="0">
       <div class="reveal-q"><span>Kada geografski pojam dobiva 'the'?</span><span class="reveal-arrow">&#x25BC;</span></div>
@@ -1546,7 +1542,15 @@ const CH14_BODY = `<div class="shell">
 </div>
 `;
 
-const CH14_JS = `var tabDone=[false,false,false];
+const CH14_JS = `// Ujednacava odgovor: tipografski apostrof, razmaci, zavrsna interpunkcija i stegnuti oblici.
+function normAns(s){
+  s=String(s).toLowerCase().replace(/[\\u2018\\u2019\\u02bc]/g,"'").replace(/\\s+/g,' ').trim();
+  if(s===''||/^[-\\u2013\\u2014]$/.test(s))return '\\u2014';
+  s=s.replace(/[.!?]+$/,'').trim();
+  return s.replace(/\\bcan't\\b/g,'cannot').replace(/\\bcan not\\b/g,'cannot').replace(/\\bwon't\\b/g,'will not').replace(/n't\\b/g,' not').replace(/'ll\\b/g,' will').replace(/\\bi'm\\b/g,'i am');
+}
+function isAns(val,answer){return String(answer).split('|').some(function(a){return normAns(a)===normAns(val);});}
+var tabDone=[false,false,false];
 function switchTab(i){
   tabDone[i]=true;saveProgress();
   document.querySelectorAll('.tab').forEach(function(t,j){t.classList.toggle('active',j===i)});
@@ -1582,7 +1586,7 @@ function ans(el,qid,ok){
   expl.classList.add('show');
   if(Object.keys(answered).length===total){
     document.getElementById('snum').textContent=correct+'/'+total;
-    document.getElementById('slbl').textContent=correct===total?'Savrseno! Articles svladani. 🎉':correct>=9?'Odlicno!':correct>=7?'Good. Ponovi a/an/the/zero tablicu.':correct>=5?'Vrati se na formule.':'Vrati se na Learn tab.';
+    document.getElementById('slbl').textContent=correct===total?'Savršeno! Articles svladani. 🎉':correct>=9?'Odlično!':correct>=7?'Good. Ponovi a/an/the/zero tablicu.':correct>=5?'Vrati se na formule.':'Vrati se na Learn tab.';
     document.getElementById('score').classList.add('show');
     if(correct>=8){document.getElementById('completionBadge').style.display='block';tabDone[2]=true;saveProgress();document.querySelectorAll('.tab')[2].classList.add('done-tab');}
   }
@@ -1601,22 +1605,22 @@ function retryQuiz(){
 }
 function checkFitb(id,fbId,correct,tag){
   var inp=document.getElementById(id+'_inp');if(!inp||inp.disabled)return;
-  var val=inp.value.trim().toLowerCase();var ok=(val===correct.toLowerCase());
+  var val=inp.value.trim().toLowerCase();var ok=(isAns(val,correct));
   inp.disabled=true;inp.style.borderColor=ok?'var(--green)':'var(--red)';
-  var fb=document.getElementById(fbId);if(fb){fb.innerHTML=ok?'&#x2713; Tocno!':'&#x2717; Tocan oblik: <b>'+correct+'</b>';fb.className='fitb-fb '+(ok?'ok':'no');}
+  var fb=document.getElementById(fbId);if(fb){fb.innerHTML=ok?'&#x2713; Točno!':'&#x2717; Točan oblik: <b>'+correct+'</b>';fb.className='fitb-fb '+(ok?'ok':'no');}
 }
 function svAns(el,id,correct){
   if(el.classList.contains('sv-correct')||el.classList.contains('sv-wrong'))return;
   var parent=el.closest('.sv-opts');var opts=parent?parent.querySelectorAll('.sv-opt'):[];var isCorrect=el.textContent.trim()===correct;
   opts.forEach(function(o){o.style.pointerEvents='none';});
   if(isCorrect){el.classList.add('sv-correct');}else{el.classList.add('sv-wrong');opts.forEach(function(o){if(o.textContent.trim()===correct)o.classList.add('sv-reveal');});}
-  var fb=document.getElementById(id+'fb');if(fb){fb.className='sv-fb '+(isCorrect?'ok':'no')+' show';fb.innerHTML=(isCorrect?'✓ Tocno! ':'✗ Netocno. Tocno: ')+'<strong>'+correct+'</strong>';}
+  var fb=document.getElementById(id+'fb');if(fb){fb.className='sv-fb '+(isCorrect?'ok':'no')+' show';fb.innerHTML=(isCorrect?'✓ Točno! ':'✗ Netocno. Tocno: ')+'<strong>'+correct+'</strong>';}
 }
 function showErrFix(id,btn){document.getElementById(id).classList.add('show');if(btn){btn.setAttribute('aria-expanded','true');btn.style.display='none';}}
 function toggleReveal(card){var isOpen=card.classList.contains('open');card.classList.toggle('open');card.setAttribute('aria-expanded',!isOpen?'true':'false');}
 function copyFormula(btn,text){if(navigator.clipboard){navigator.clipboard.writeText(text).then(function(){var orig=btn.textContent;btn.textContent='copied!';btn.style.color='var(--lime)';setTimeout(function(){btn.textContent=orig;btn.style.color='';},1200);});}}
 var SD=[
-  {s:"She is _______ engineer. (prva pojava — pazi na zvuk!)", opts:["a","an","the"], ans:1, exp:"'an engineer' — jer 'engineer' poinje zvukom /ɛ/ (vokal), ne suglasnikom. Slovo 'e' = vokal → an. Zamka: ne gledaj slovo, slušaj ZVUK! an engineer ✓ · a university ✓ (jer /j/ zvuk)"},
+  {s:"She is _______ engineer. (prva pojava — pazi na zvuk!)", opts:["a","an","the"], ans:1, exp:"'an engineer' — jer 'engineer' počinje zvukom /ɛ/ (vokal), ne suglasnikom. Slovo 'e' = vokal → an. Zamka: ne gledaj slovo, slušaj ZVUK! an engineer ✓ · a university ✓ (jer /j/ zvuk)"},
   {s:"He works _______ hospital — he is a surgeon.", opts:["in a","in the","at"], ans:0, exp:"'a hospital' = jedna od bolnica opcenito (ne specificna). Prva pojava, suglasnik h → 'a hospital'."},
   {s:"Have you seen _______ film I mentioned yesterday?", opts:["a","the","—"], ans:1, exp:"'the film' — poznata obojici (I mentioned it = vec znamo o kojoj se radi). Druga pojava / specificna referenca → the."},
   {s:"_______ English is spoken in Australia.", opts:["—","The","An"], ans:0, exp:"Jezici nemaju clan: speak English, learn French, study Croatian. Zero article (—)."},
@@ -1636,7 +1640,7 @@ function renderSD(){
   if(sdState.idx>=SD.length){
     wrap.innerHTML='';var sc=sdState.results.filter(function(r){return r}).length;
     document.getElementById('sd-score-num').textContent=sc+'/'+SD.length;
-    document.getElementById('sd-score-lbl').textContent=sc===SD.length?'Savrseno! Articles svladani. 🎉':sc>=8?'Odlicno! 💪':sc>=6?'Dobro! Ponovi a/an/the/zero tablicu.':'Vrati se na formule.';
+    document.getElementById('sd-score-lbl').textContent=sc===SD.length?'Savršeno! Articles svladani. 🎉':sc>=8?'Odlično! 💪':sc>=6?'Dobro! Ponovi a/an/the/zero tablicu.':'Vrati se na formule.';
     document.getElementById('sd-score-box').classList.add('show');return;
   }
   var q=SD[sdState.idx];
@@ -1678,7 +1682,7 @@ function openDiscereModal(){var m=document.getElementById('disc-modal');if(m)m.c
 function closeDiscModal(){var m=document.getElementById('disc-modal');if(m)m.classList.remove('show');}
 function goCheckout(){
   closePwModal();closeDiscModal();
-  if(window.parent&&window.parent!==window){window.parent.postMessage({type:'maturiraj:navigateUrl',url:'/pro'},'*');}
+  window.postMessage({type:'maturiraj:navigateUrl',url:'/pro'},window.location.origin);
 }
 document.addEventListener('keydown',function(e){if(e.key==='Escape'){closePwModal();closeDiscModal();}});
 `;

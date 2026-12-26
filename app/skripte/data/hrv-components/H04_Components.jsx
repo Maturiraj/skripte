@@ -216,7 +216,7 @@ const EVENTS_17ST = [
   {date:'1616.',   major:false, title:'Shakespeare i Cervantes umiru iste godine',desc:'23. travnja 1616. (različiti kalendari). Renesansa simbolički završava. Europska književnost prelazi u ruke baroka i klasicizma.'},
   {date:'1618.',   major:false, title:'Trideset-godišnji rat počinje',            desc:'Vjerski rat koji pustoši Europu 30 godina. Barokni pesimizam, vanitas i memento mori nisu slučajni — Europa gori. Calderón sam sudjeluje u ratovima (Katalonija, 1640.).'},
   {date:'1629.',   major:false, title:'Calderón — El príncipe constante',         desc:'Calderónov prvi veliki uspjeh. Religiozna drama o mučeništvu. Dvor Filipa IV. ga primjećuje — put prema dvorskom dramatičarskom položaju.'},
-  {date:'1635.',   major:true,  title:'ŽIVOT JE SAN — praizvedba u Madridu',     desc:'Calderón objavljuje La vida es sueño. Iste godine umire Lope de Vega — Calderón preuzima štafetu. Ispitno djelo za maturu 2026.'},
+  {date:'1635.',   major:true,  title:'ŽIVOT JE SAN — praizvedba u Madridu',     desc:'Calderón objavljuje La vida es sueño. Iste godine umire Lope de Vega — Calderón preuzima štafetu. Djelo za čitanje.'},
   {date:'1636.',   major:false, title:'Corneille — Le Cid (tragedija)',           desc:'Pierre Corneille u Parizu piše Le Cid — prvu veliku klasicističku tragediju. Tema: sukob ljubavi i časti. Akademija je kritizira (previše sloboda forme), ali publika je voli. Aleksandrinac, 3 jedinstva — klasicistički kanon u nastajanju.'},
   {date:'1643.',   major:false, title:'Luj XIV. počinje vladati (5 godina)',      desc:'„Kralj Sunce" bit će na vlasti do 1715. Versailles, centralizacija, kulturni apsolutizam. Klasicizam je dvorska estetika — strogost forme odražava strogost monarhije. Akademie française kodificira jezik i stilska pravila.'},
   {date:'1664.',   major:false, title:'Molière — Tartuffe',                       desc:'Jean-Baptiste Poquelin (Molière) piše Tartuffe — komediju o religioznom licemjerju. Crkva traži zabranu 5 godina. Komičar koji kritizira društvene mane kroz karikaturu — komedija karaktera kao klasicistički žanr.'},
@@ -265,7 +265,7 @@ export function AuthorCardCalderon() {
               <span className="pill p-pa" style={{fontSize:10}}>filozofska drama</span>
               <span className="pill p-br" style={{fontSize:10}}>španjolski barok</span>
               <span className="pill p-go" style={{fontSize:10}}>auto sacramental</span>
-              <div className="ac3-star">⭐ ISPITNO DJELO 2026 — ŽIVOT JE SAN</div>
+              <div className="ac3-star">ČITANJE · ŽIVOT JE SAN</div>
             </div>
           </div>
         </div>
@@ -280,7 +280,7 @@ export function AuthorCardCalderon() {
               <div>
                 <div className="ac3-work-title">Život je san (La vida es sueño)</div>
                 <div className="ac3-work-meta">1635. · FILOZOFSKA DRAMA · 3 ČINA · ŠPANJOLSKI</div>
-                <div className="ac3-work-desc">Sigismund: zvijer → tiranin → mudri vladar. San vs java, sudbina vs slobodna volja. <strong>Ispitno djelo 2026.</strong></div>
+                <div className="ac3-work-desc">Sigismund: zvijer → tiranin → mudri vladar. San vs java, sudbina vs slobodna volja. <strong>Djelo za čitanje.</strong></div>
               </div>
             </div>
             <div className="ac3-work">

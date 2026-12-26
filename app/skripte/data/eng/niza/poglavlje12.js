@@ -1,8 +1,9 @@
-﻿// Maturiraj.hr — Engleski niža razina · Poglavlje 12
+// Maturiraj.hr — Engleski niža razina · Poglavlje 12
 // Višestruki izbor — taktika
 // Auto-generated JS modul — sadržaj identičan originalnom HTML fajlu
 "use client";
-import { useEffect, useRef } from "react";
+import { createElement, useEffect, useRef } from "react";
+import { pokreniSkriptu } from "../pokreniSkriptu";
 
 export default function ENG_NIZA_CH12({ onBack, onNext, onPrev, onNavigate }) {
   // Keep latest nav callbacks in ref so interceptor never goes stale
@@ -20,10 +21,7 @@ export default function ENG_NIZA_CH12({ onBack, onNext, onPrev, onNavigate }) {
     }
 
     // 2. Expose funkcije na window (onclick handlers trebaju globalni scope)
-    const scriptEl = document.createElement("script");
-    scriptEl.id = "skripta-ch12-js";
-    scriptEl.textContent = CH12_JS;
-    document.body.appendChild(scriptEl);
+    const zaustavi = pokreniSkriptu("skripta-ch12-js", CH12_JS);
 
     // 3. Intercept chapterXX.html navigation → delegate to React
     function navInterceptor(e) {
@@ -54,17 +52,15 @@ export default function ENG_NIZA_CH12({ onBack, onNext, onPrev, onNavigate }) {
 
     return () => {
       document.removeEventListener('click', navInterceptor, true);
-      const el = document.getElementById("skripta-ch12-js");
-      if (el) el.remove();
+      zaustavi();
+      document.getElementById(styleId)?.remove();
     };
   }, []);
 
-  return (
-    <div
-      className="skripta-ch12-root"
-      dangerouslySetInnerHTML={{ __html: CH12_BODY }}
-    />
-  );
+  return createElement("div", {
+    className: "skripta-ch12-root",
+    dangerouslySetInnerHTML: { __html: CH12_BODY },
+  });
 }
 
 /* ─── CONTENT ─────────────────────────────────────────────── */
@@ -1248,13 +1244,13 @@ const CH12_BODY = `<div class="shell">
   <div class="sb-label">// Vještine</div>
   <div class="sb-item" onclick="closeMobDrawer();window.location='chapter08.html'"><span class="sb-dot"></span> 08 · Vokabular — život</div>
   <div class="sb-item" onclick="closeMobDrawer();window.location='chapter09.html'"><span class="sb-dot"></span> 09 · Čitanje s razumijevanjem</div>
-  <div class="sb-item" onclick="closeMobDrawer();window.location='chapter10.html'"><span class="sb-dot"></span> 10 · Pisanje — kratki tekst</div>
+  <div class="sb-item" onclick="closeMobDrawer();window.location='chapter10.html'"><span class="sb-dot"></span> 10 · Pisanje — poruka</div>
   <div class="sb-item" onclick="closeMobDrawer();window.location='chapter11.html'"><span class="sb-dot"></span> 11 · Strategije slušanja</div>
   <div class="sb-item active" onclick="closeMobDrawer()"><span class="sb-dot"></span> 12 · Višestruki izbor — taktika</div>
   <div class="sb-label">// Prošireno</div>
   <div class="sb-item" onclick="closeMobDrawer();window.location='chapter13.html'"><span class="sb-dot"></span> 13 · Neupravni govor</div>
   <div class="sb-item" onclick="closeMobDrawer();window.location='chapter14.html'"><span class="sb-dot"></span> 14 · Članovi: a / an / the</div>
-  <div class="sb-item" onclick="closeMobDrawer();window.location='chapter15.html'"><span class="sb-dot"></span> 15 · Komparativ i tag pitanja</div>
+  <div class="sb-item" onclick="closeMobDrawer();window.location='chapter15.html'"><span class="sb-dot"></span> 15 · Pridjevi i tag pitanja</div>
 </div>
 <nav class="sidebar">
   <div class="sb-brand">
@@ -1272,13 +1268,13 @@ const CH12_BODY = `<div class="shell">
   <div class="sb-label">// Vještine</div>
   <div class="sb-item" onclick="window.location='chapter08.html'" style="cursor:pointer"><span class="sb-dot"></span> 08 · Vokabular — život</div>
   <div class="sb-item" onclick="window.location='chapter09.html'" style="cursor:pointer"><span class="sb-dot"></span> 09 · Čitanje s razumijevanjem</div>
-  <div class="sb-item" onclick="window.location='chapter10.html'" style="cursor:pointer"><span class="sb-dot"></span> 10 · Pisanje — kratki tekst</div>
+  <div class="sb-item" onclick="window.location='chapter10.html'" style="cursor:pointer"><span class="sb-dot"></span> 10 · Pisanje — poruka</div>
   <div class="sb-item" onclick="window.location='chapter11.html'" style="cursor:pointer"><span class="sb-dot"></span> 11 · Strategije slušanja</div>
   <div class="sb-item active"><span class="sb-dot"></span> 12 · Višestruki izbor — taktika</div>
   <div class="sb-label">// Prošireno</div>
   <div class="sb-item" onclick="window.location='chapter13.html'" style="cursor:pointer"><span class="sb-dot"></span> 13 · Neupravni govor</div>
   <div class="sb-item" onclick="window.location='chapter14.html'" style="cursor:pointer"><span class="sb-dot"></span> 14 · Članovi: a / an / the</div>
-  <div class="sb-item" onclick="window.location='chapter15.html'" style="cursor:pointer"><span class="sb-dot"></span> 15 · Komparativ i tag pitanja</div>
+  <div class="sb-item" onclick="window.location='chapter15.html'" style="cursor:pointer"><span class="sb-dot"></span> 15 · Pridjevi i tag pitanja</div>
   <div class="sb-footer">12 / 15 · maturiraj.hr</div>
 </nav>
 
@@ -1310,12 +1306,12 @@ const CH12_BODY = `<div class="shell">
   <!-- ══ LAYER 0 ══ -->
   <div class="layer active" id="l0">
     <div class="hero">
-      <div class="hero-eyebrow">chapter 12 of 12 &middot; exam</div>
+      <div class="hero-eyebrow">chapter 12 of 15 &middot; exam</div>
       <h1 class="hero-title">MCQ <span>Tactics</span></h1>
       <div class="hero-meta">
         <span class="hero-badge hb-time">&#9201; ~30 min</span>
         <span class="hero-badge hb-level">ni&#382;a razina</span>
-        <span class="hero-badge hb-chapter">12 / 12</span>
+        <span class="hero-badge hb-chapter">12 / 15</span>
       </div>
       <p class="hero-sub">Eliminacija &middot; Distraktori &middot; Parafraziranje &middot; Educated guess &middot; Sve teme na jednom mjestu</p>
       <div class="progress-track"><div class="progress-bar" style="width:100%"></div></div>
@@ -1353,7 +1349,7 @@ const CH12_BODY = `<div class="shell">
         <div class="panic-step"><div class="panic-num">1</div><div class="panic-text"><b>Pro&#269;itaj pitanje</b> &mdash; podvuci klju&#269;nu rije&#269; ili frazu. &#352;to to&#269;no pitanje tra&#382;i?</div></div>
         <div class="panic-step"><div class="panic-num">2</div><div class="panic-text"><b>Scan za odgovor</b> &mdash; na&#273;i dio teksta/audio koji govori o tome. Pro&#269;itaj cijeli odlomak oko toga.</div></div>
         <div class="panic-step"><div class="panic-num">3</div><div class="panic-text"><b>Eliminiraj</b> &mdash; ukloni opcije s: all/never/always &middot; info koje nije u tekstu &middot; iste rije&#269;i kao pitanje</div></div>
-        <div class="panic-step"><div class="panic-num">4</div><div class="panic-text"><b>Provjeri preostale</b> &mdash; koja je parafrazom onoga &#353;to si pro&#269;itao/&#269;uo? Prona&#273;i dokaz!</div></div>
+        <div class="panic-step"><div class="panic-num">4</div><div class="panic-text"><b>Provjeri preostale</b> &mdash; koja je parafraza onoga &#353;to si pro&#269;itao/&#269;uo? Prona&#273;i dokaz!</div></div>
         <div class="panic-step"><div class="panic-num">5</div><div class="panic-text"><b>Nikad prazno</b> &mdash; educated guess &gt; prazan odgovor. Prazno = 0 bodova uvijek.</div></div>
       </div>
     </div>
@@ -1373,7 +1369,7 @@ const CH12_BODY = `<div class="shell">
     </div>
     <div class="reveal-card" onclick="toggleReveal(this)" role="button" aria-expanded="false" tabindex="0">
       <div class="reveal-q"><span>Kvantifikatori &mdash; za&#353;to su klju&#269;ni?</span><span class="reveal-arrow">&#x25BC;</span></div>
-      <div class="reveal-ans">Jedna riječ mijenja točnost: <b>all</b> vs <b>most</b> vs <b>some</b> vs <b>few</b><br>&#x274C; "All students passed." vs &#x2713; "Most students passed."<br>Na ispitu: uvijek provjeri je li kvantifikator u opciji podudaran s tekstom — ne prejudiciraj!</div>
+      <div class="reveal-ans">Jedna riječ mijenja točnost: <b>all</b> vs <b>most</b> vs <b>some</b> vs <b>few</b><br>&#x274C; "All students passed." vs &#x2713; "Most students passed."<br>Na ispitu: uvijek provjeri je li kvantifikator u opciji podudaran s tekstom — ne pretpostavljaj!</div>
     </div>
     <div class="reveal-card" onclick="toggleReveal(this)" role="button" aria-expanded="false" tabindex="0">
       <div class="reveal-q"><span>Koja gramatička zamka se naj&#269;e&#353;&#263;e pojavljuje u MCQ?</span><span class="reveal-arrow">&#x25BC;</span></div>
@@ -1406,14 +1402,14 @@ const CH12_BODY = `<div class="shell">
 
     <div class="tactic-card lime">
       <div class="tc-hd"><div class="tc-step" style="background:var(--lime-dim);color:var(--lime)">1</div><div class="tc-title">Pitanje PRVO &mdash; ciljano traži</div></div>
-      <div class="tc-body">Pro&#269;itaj pitanje i opcije <b>prije</b> teksta/audioa. Podvuci klju&#269;nu rije&#269; ili frazu. Mozak sada aktivno tra&#382;i tu informaciju &mdash; ne &#269;ita sve jednako pa&#382;ljivo. U gramatici: provjeri &#353;to se to&#269;no testira (vreme, oblik, prijedlog...).</div>
+      <div class="tc-body">Pro&#269;itaj pitanje i opcije <b>prije</b> teksta/audioa. Podvuci klju&#269;nu rije&#269; ili frazu. Mozak sada aktivno tra&#382;i tu informaciju &mdash; ne &#269;ita sve jednako pa&#382;ljivo. U gramatici: provjeri &#353;to se to&#269;no testira (vrijeme, oblik, prijedlog...).</div>
       <div class="tc-tip">&rarr; "According to the text, why did she...?" &rarr; tra&#382;i razlog &rarr; scan za "because", "since", "as a result"</div>
     </div>
 
     <div class="tactic-card sky">
       <div class="tc-hd"><div class="tc-step" style="background:var(--sky-dim);color:var(--sky)">2</div><div class="tc-title">Eliminacija &mdash; umanji izbor</div></div>
       <div class="tc-body">Odmah eliminiraj opcije koje su sigurno krive &mdash; ne &#269;ekaj do kraja. Eliminiraj: (a) apsolutne tvrdnje bez dokaza, (b) info koje tekst ne spominje, (c) u gramatici: oblike s o&#269;itim gre&#353;kama (cans, must to, will u if...).</div>
-      <div class="tc-tip">&rarr; Cilj: od 4 opcije do&#263;i na 2 &mdash; tada je educated guess 50/50 (ne 25%).</div>
+      <div class="tc-tip">&rarr; Cilj: doći na 2 opcije — tada je educated guess 50/50.</div>
     </div>
 
     <div class="tactic-card red">
@@ -1422,8 +1418,8 @@ const CH12_BODY = `<div class="shell">
         <b>1. Apsolutna tvrdnja</b>: "all", "never" &rarr; eliminiraj<br>
         <b>2. Iste rije&#269;i kao pitanje</b>: kopira tekst ali mijenja smisao<br>
         <b>3. Djelomi&#269;no to&#269;an</b>: sadr&#382;i pravu informaciju ali neto&#269;no kombinira<br>
-        <b>4. Negacija obrnuta</b>: "not permitted" &rarr; MCQ ka&#382;e "permitted" (izo&#353;tavljena rije&#269;)<br>
-        <b>5. Parafrazna zamka</b>: zvu&#269;i logiki&#269;no ali nije u tekstu<br>
+        <b>4. Negacija obrnuta</b>: "not permitted" &rarr; MCQ ka&#382;e "permitted" (izostavljena rije&#269;)<br>
+        <b>5. Parafrazna zamka</b>: zvu&#269;i logično ali nije u tekstu<br>
         <b>6. Ispravka zamijenjena</b> (listening): govornik ispravlja ali u&#269;enik zadr&#382;ava prvu info
       </div>
       <div class="tc-tip">&rarr; Za svaku opciju pitaj: "Mogu li na&#263;i to&#269;nu re&#269;enicu u tekstu koja to potvr&#273;uje?"</div>
@@ -1431,7 +1427,7 @@ const CH12_BODY = `<div class="shell">
 
     <div class="tactic-card violet">
       <div class="tc-hd"><div class="tc-step" style="background:var(--violet-dim);color:var(--violet)">4</div><div class="tc-title">Parafraziranje &mdash; isti smisao, razli&#269;ite rije&#269;i</div></div>
-      <div class="tc-body">To&#269;an odgovor uvijek koristi sinonime ili preformulira tekst. Vje&#382;baj: uzmi re&#269;enicu iz teksta i zamisli 3 na&#269;ina kako bi je rekao druk&#269;ije. U&#269;e&#353; prepoznati parafraziranje i u &#269;itanju i u slu&#353;anju.</div>
+      <div class="tc-body">Točan odgovor najčešće koristi sinonime ili preformulira tekst. Vje&#382;baj: uzmi re&#269;enicu iz teksta i zamisli 3 na&#269;ina kako bi je rekao druk&#269;ije. Učiš prepoznati parafraziranje i u &#269;itanju i u slu&#353;anju.</div>
       <div class="tc-tip">&rarr; "resigned" = "left the job" = "decided to quit" = "stepped down" &mdash; svi isti smisao!</div>
     </div>
 
@@ -1443,8 +1439,8 @@ const CH12_BODY = `<div class="shell">
 
     <div class="tactic-card lime">
       <div class="tc-hd"><div class="tc-step" style="background:var(--lime-dim);color:var(--lime)">6</div><div class="tc-title">Educated guess &mdash; nikad prazno</div></div>
-      <div class="tc-body">Nakon eliminacije ostale ti 2 opcije: vrati se na tekst, tra&#382;i dokaz. Ako ne mo&#382;e&#353; na&#263;i u 20 sekundi: biraj opciju koja <em>nije</em> apsolutna, <em>nije</em> kopija rije&#269;i iz pitanja, i koja je bri&#382;e formulirana. Zaokru&#382;i i nastavi. Nikad ne ostavljaj prazno!</div>
-      <div class="tc-tip">&rarr; Statistika: 25% &#353;anse za prazno = 0 bodova. Educated guess = 50% &#353;anse = u prosjeku 0.5 boda. Uvijek vrijedi.</div>
+      <div class="tc-body">Nakon eliminacije ostale ti 2 opcije: vrati se na tekst, tra&#382;i dokaz. Ako ne mo&#382;e&#353; na&#263;i u 20 sekundi: biraj opciju koja <em>nije</em> apsolutna, <em>nije</em> kopija rije&#269;i iz pitanja, i koja je opreznije formulirana. Zaokru&#382;i i nastavi. Nikad ne ostavljaj prazno!</div>
+      <div class="tc-tip">&rarr; Prazno = sigurno 0 bodova. Između dvije opcije imaš 50% šanse. Na ispitu osnovne razine ponuđena su 3 odgovora.</div>
     </div>
 
     <!-- DISTRACTOR TYPES DETAILED -->
@@ -1460,7 +1456,7 @@ const CH12_BODY = `<div class="shell">
       <div class="dist-card">
         <div class="dist-type">Tip 2</div>
         <div class="dist-name">Iste rije&#269;i, krivo zna&#269;enje</div>
-        <div class="dist-ex">Tekst: "She doesn't enjoy cooking."<br><em>Zamka: "She enjoys cooking." (izo&#353;tavlja negaciju)</em><br>&rarr; jedna rije&#269; mijenja sve &rarr; pazi na not/never!</div>
+        <div class="dist-ex">Tekst: "She doesn't enjoy cooking."<br><em>Zamka: "She enjoys cooking." (izostavlja negaciju)</em><br>&rarr; jedna rije&#269; mijenja sve &rarr; pazi na not/never!</div>
       </div>
       <div class="dist-card">
         <div class="dist-type">Tip 3</div>
@@ -1470,7 +1466,7 @@ const CH12_BODY = `<div class="shell">
       <div class="dist-card">
         <div class="dist-type">Tip 4</div>
         <div class="dist-name">Parafrazna zamka</div>
-        <div class="dist-ex">Tekst: "He resigned due to the long commute."<br><em>Zamka: "He left because of a salary dispute."</em><br>&rarr; logicky, ali nije u tekstu &rarr; nema dokaza!</div>
+        <div class="dist-ex">Tekst: "He resigned due to the long commute."<br><em>Zamka: "He left because of a salary dispute."</em><br>&rarr; logično, ali nije u tekstu &rarr; nema dokaza!</div>
       </div>
       <div class="dist-card">
         <div class="dist-type">Tip 5</div>
@@ -1566,10 +1562,10 @@ const CH12_BODY = `<div class="shell">
     <div class="sec-label">// taktika drill &mdash; prepoznaj i primijeni</div>
     <p class="prose" style="margin-bottom:14px">5 pitanja. Odaberi to&#269;nu taktiku za svaku situaciju.</p>
     <div class="sv-drill">
-      <div class="sv-q"><div class="sv-sent">MCQ opcija ka&#382;e "All students prefer online learning." Tekst ka&#382;e "many students". &#352;to&#269;ini&#353;?</div><div class="sv-opts"><div class="sv-opt" onclick="sdAns(this,'t1',false,'Odmah eliminiraj &mdash; all &#x2260; many')">Odabire&#353; tu opciju jer postoji veza</div><div class="sv-opt" onclick="sdAns(this,'t1',true,'Odmah eliminiraj &mdash; all &#x2260; many')">Odmah eliminiraj &mdash; all &#x2260; many</div><div class="sv-opt" onclick="sdAns(this,'t1',false,'Odmah eliminiraj &mdash; all &#x2260; many')">Preskači pitanje</div></div><div class="sv-fb" id="t1fb"></div></div>
+      <div class="sv-q"><div class="sv-sent">MCQ opcija ka&#382;e "All students prefer online learning." Tekst ka&#382;e "many students". Što činiš?</div><div class="sv-opts"><div class="sv-opt" onclick="sdAns(this,'t1',false,'Odmah eliminiraj &mdash; all &#x2260; many')">Odabire&#353; tu opciju jer postoji veza</div><div class="sv-opt" onclick="sdAns(this,'t1',true,'Odmah eliminiraj &mdash; all &#x2260; many')">Odmah eliminiraj &mdash; all &#x2260; many</div><div class="sv-opt" onclick="sdAns(this,'t1',false,'Odmah eliminiraj &mdash; all &#x2260; many')">Preskači pitanje</div></div><div class="sv-fb" id="t1fb"></div></div>
       <div class="sv-q"><div class="sv-sent">MCQ opcija koristi to&#269;no iste rije&#269;i kao i klju&#269;na re&#269;enica u tekstu. Obi&#269;no je to...</div><div class="sv-opts"><div class="sv-opt" onclick="sdAns(this,'t2',false,'Distraktor &mdash; iste rije&#269;i = zamka')">Sigurno to&#269;an odgovor</div><div class="sv-opt" onclick="sdAns(this,'t2',true,'Distraktor &mdash; iste rije&#269;i = zamka')">Distraktor &mdash; zamka</div><div class="sv-opt" onclick="sdAns(this,'t2',false,'Distraktor &mdash; iste rije&#269;i = zamka')">Nije va&#382;no</div></div><div class="sv-fb" id="t2fb"></div></div>
       <div class="sv-q"><div class="sv-sent">Gramati&#269;ki MCQ: "If it _____ tomorrow, we will cancel." Opcija A: will rain. Opcija B: rains. &#352;to bira&#353;?</div><div class="sv-opts"><div class="sv-opt" onclick="sdAns(this,'t3',false,'Rains &mdash; nikad will u if klauzuli!')">will rain (A)</div><div class="sv-opt" onclick="sdAns(this,'t3',true,'Rains &mdash; nikad will u if klauzuli!')">rains (B)</div><div class="sv-opt" onclick="sdAns(this,'t3',false,'Rains &mdash; nikad will u if klauzuli!')">Obje su to&#269;ne</div></div><div class="sv-fb" id="t3fb"></div></div>
-      <div class="sv-q"><div class="sv-sent">Ostale su ti 2 MCQ opcije i ne mo&#382;e&#353; na&#263;i dokaz ni za jednu. &#352;to&#269;ini&#353;?</div><div class="sv-opts"><div class="sv-opt" onclick="sdAns(this,'t4',false,'Educated guess: biraj, nikad prazno')">Ostavlja&#353; prazno</div><div class="sv-opt" onclick="sdAns(this,'t4',true,'Educated guess: biraj, nikad prazno')">Educated guess: biraj, nikad prazno</div><div class="sv-opt" onclick="sdAns(this,'t4',false,'Educated guess: biraj, nikad prazno')">Ponavlja&#353; tekst od po&#269;etka</div></div><div class="sv-fb" id="t4fb"></div></div>
+      <div class="sv-q"><div class="sv-sent">Ostale su ti 2 MCQ opcije i ne mo&#382;e&#353; na&#263;i dokaz ni za jednu. Što činiš?</div><div class="sv-opts"><div class="sv-opt" onclick="sdAns(this,'t4',false,'Educated guess: biraj, nikad prazno')">Ostavlja&#353; prazno</div><div class="sv-opt" onclick="sdAns(this,'t4',true,'Educated guess: biraj, nikad prazno')">Educated guess: biraj, nikad prazno</div><div class="sv-opt" onclick="sdAns(this,'t4',false,'Educated guess: biraj, nikad prazno')">Ponavlja&#353; tekst od po&#269;etka</div></div><div class="sv-fb" id="t4fb"></div></div>
       <div class="sv-q"><div class="sv-sent">MCQ opcija: "She has been promoted." Tekst: "She got a promotion." Ovo je primjer...</div><div class="sv-opts"><div class="sv-opt" onclick="sdAns(this,'t5',true,'Parafraziranja &mdash; isti smisao, razli&#269;ite rije&#269;i')">Parafraziranja &mdash; to&#269;no!</div><div class="sv-opt" onclick="sdAns(this,'t5',false,'Parafraziranja &mdash; isti smisao, razli&#269;ite rije&#269;i')">Distraktora &mdash; krivo</div><div class="sv-opt" onclick="sdAns(this,'t5',false,'Parafraziranja &mdash; isti smisao, razli&#269;ite rije&#269;i')">Ispravke govornika</div></div><div class="sv-fb" id="t5fb"></div></div>
     </div>
     <div class="sv-score" id="sv-score-box"><div class="sv-score-num" id="sv-score-num">0/5</div><div class="sv-score-lbl" id="sv-score-lbl"></div></div>
@@ -1598,10 +1594,10 @@ const CH12_BODY = `<div class="shell">
     <div     <div id="weak-tracker" style="background:var(--bg-card);border:1px solid var(--bd-mid);border-radius:var(--r4);padding:16px 18px;margin-bottom:20px">
       <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:12px">
         <div style="font-family:var(--mono);font-size:9.5px;font-weight:700;letter-spacing:1.2px;text-transform:uppercase;color:var(--violet)">// moja slaba podru&#269;ja</div>
-        <button onclick="clearWeakData()" style="font-family:var(--mono);font-size:9px;padding:3px 10px;color:var(--t3);cursor:pointer;border-radius:var(--r2)">Re&#353;etiraj</button>
+        <button onclick="clearWeakData()" style="font-family:var(--mono);font-size:9px;padding:3px 10px;color:var(--t3);cursor:pointer;border-radius:var(--r2)">Resetiraj</button>
       </div>
       <div id="weak-body">
-        <div style="font-size:13px;color:var(--t3);text-align:center;padding:8px 0">Rje&#353;avaj quizove u poglavljima da vidi&#353; svoja slaba podru&#269;ja.</div>
+        <div style="font-size:13px;color:var(--t3);text-align:center;padding:8px 0">Rješavaj kvizove u poglavljima da vidi&#353; svoja slaba podru&#269;ja.</div>
       <div style="font-size:11px;color:var(--t3);margin-top:7px;font-family:var(--mono)">
         * Tracker prati MCQ pitanja u quiz sekcijama. Rije&#353;i kvizove u poglavljima da vidi&#353; podatke.
       </div>
@@ -1619,12 +1615,12 @@ const CH12_BODY = `<div class="shell">
         <div style="color:var(--t2)">Brzo ponavljanje &mdash; 10 re&#269;enica, 3 opcije. <span style="color:var(--t3);font-size:11px">Za zadnji dan.</span></div>
       </div>
     </div>
-class="quiz-intro"><strong>// finale quiz &mdash; sve teme</strong> &middot; 12 pitanja koja pokrivaju sve strategije ch01&ndash;ch11. Target: <strong>10/12</strong> ili bolje. Spreman si za maturu!</div>
+    <div class="quiz-intro"><strong>// finale quiz — sve teme · 15 pitanja</strong> koja pokrivaju sve strategije ch01&ndash;ch11. Cilj: 12/15 ili bolje. Spreman si za maturu!</div>
     <div class="kbd-hint">&#x2328;&#xFE0F; Tipke <span class="kbd">1</span><span class="kbd">2</span><span class="kbd">3</span><span class="kbd">4</span> biraju odgovor</div>
 
     <div class="q-block" id="q1"><div class="q-head"><div class="q-meta">01 / 15 &middot; strategija &middot; ch09 + ch11</div><div class="q-text">Koji je UVIJEK prvi korak pri rje&#353;avanju MCQ zadatka (&#269;itanje ili slu&#353;anje)?</div></div><div class="q-opts"><div class="q-opt" onclick="ans(this,'q1',true)" tabindex="0"><span class="q-letter">A</span> Pro&#269;itati sva pitanja i opcije prije teksta/audioa.</div><div class="q-opt" onclick="ans(this,'q1',false)" tabindex="0"><span class="q-letter">B</span> Pro&#269;itati tekst od po&#269;etka do kraja.</div><div class="q-opt" onclick="ans(this,'q1',false)" tabindex="0"><span class="q-letter">C</span> Odgovoriti na pitanja redoslijedom.</div><div class="q-opt" onclick="ans(this,'q1',false)" tabindex="0"><span class="q-letter">D</span> Prevesti nepoznate rije&#269;i.</div></div><div class="q-expl" id="q1e" aria-live="polite"></div></div>
 
-    <div class="q-block" id="q2"><div class="q-head"><div class="q-meta">02 / 15 &middot; parafraziranje &middot; ch09</div><div class="q-text">To&#269;an MCQ odgovor je uvijek...</div></div><div class="q-opts"><div class="q-opt" onclick="ans(this,'q2',false)" tabindex="0"><span class="q-letter">A</span> Kopija rije&#269;i iz teksta.</div><div class="q-opt" onclick="ans(this,'q2',false)" tabindex="0"><span class="q-letter">B</span> Najdu&#382;a ponudjena opcija.</div><div class="q-opt" onclick="ans(this,'q2',true)" tabindex="0"><span class="q-letter">C</span> Parafraziran &mdash; isti smisao, razli&#269;ite rije&#269;i.</div><div class="q-opt" onclick="ans(this,'q2',false)" tabindex="0"><span class="q-letter">D</span> Opcija koja sadr&#382;i rije&#269;i iz pitanja.</div></div><div class="q-expl" id="q2e" aria-live="polite"></div></div>
+    <div class="q-block" id="q2"><div class="q-head"><div class="q-meta">02 / 15 &middot; parafraziranje &middot; ch09</div><div class="q-text">Točan MCQ odgovor najčešće je...</div></div><div class="q-opts"><div class="q-opt" onclick="ans(this,'q2',false)" tabindex="0"><span class="q-letter">A</span> Kopija rije&#269;i iz teksta.</div><div class="q-opt" onclick="ans(this,'q2',false)" tabindex="0"><span class="q-letter">B</span> Najdu&#382;a ponuđena opcija.</div><div class="q-opt" onclick="ans(this,'q2',true)" tabindex="0"><span class="q-letter">C</span> Parafraziran &mdash; isti smisao, razli&#269;ite rije&#269;i.</div><div class="q-opt" onclick="ans(this,'q2',false)" tabindex="0"><span class="q-letter">D</span> Opcija koja sadr&#382;i rije&#269;i iz pitanja.</div></div><div class="q-expl" id="q2e" aria-live="polite"></div></div>
 
     <div class="q-block" id="q3"><div class="q-head"><div class="q-meta">03 / 15 &middot; gramati&#269;ki MCQ &middot; conditional (ch06)</div><div class="q-text">Odaberi to&#269;an oblik: "If it _______ tomorrow, we will cancel the match."</div></div><div class="q-opts"><div class="q-opt" onclick="ans(this,'q3',false)" tabindex="0"><span class="q-letter">A</span> will rain</div><div class="q-opt" onclick="ans(this,'q3',false)" tabindex="0"><span class="q-letter">B</span> would rain</div><div class="q-opt" onclick="ans(this,'q3',true)" tabindex="0"><span class="q-letter">C</span> rains</div><div class="q-opt" onclick="ans(this,'q3',false)" tabindex="0"><span class="q-letter">D</span> rained</div></div><div class="q-expl" id="q3e" aria-live="polite"></div></div>
 
@@ -1644,9 +1640,9 @@ class="quiz-intro"><strong>// finale quiz &mdash; sve teme</strong> &middot; 12 
 
     <div class="q-block" id="q11"><div class="q-head"><div class="q-meta">11 / 15 &middot; signal words &middot; ch10 + ch11</div><div class="q-text">&#268;uje&#353; "To sum up" na kraju govora ili pro&#269;ita&#353; ga u tekstu. &#352;to to signalizira?</div></div><div class="q-opts"><div class="q-opt" onclick="ans(this,'q11',false)" tabindex="0"><span class="q-letter">A</span> Kraj &mdash; prestani &#269;itati/slu&#353;ati.</div><div class="q-opt" onclick="ans(this,'q11',true)" tabindex="0"><span class="q-letter">B</span> Zaklju&#269;ak &mdash; poja&#269;aj pa&#382;nju, klju&#269;ne info dolaze.</div><div class="q-opt" onclick="ans(this,'q11',false)" tabindex="0"><span class="q-letter">C</span> Kontrast prema prethodnoj ideji.</div><div class="q-opt" onclick="ans(this,'q11',false)" tabindex="0"><span class="q-letter">D</span> Primjer koji podr&#382;ava argument.</div></div><div class="q-expl" id="q11e" aria-live="polite"></div></div>
 
-    <div class="q-block" id="q12"><div class="q-head"><div class="q-meta">12 / 15 &middot; pisanje MCQ &middot; ch10</div><div class="q-text">Koji je gre&#353;ka u zaklju&#269;nom odlomku pisanog teksta?</div></div><div class="q-opts"><div class="q-opt" onclick="ans(this,'q12',false)" tabindex="0"><span class="q-letter">A</span> Koristiti "In conclusion" na po&#269;etku.</div><div class="q-opt" onclick="ans(this,'q12',false)" tabindex="0"><span class="q-letter">B</span> Restatati tezu druk&#269;ijim rije&#269;ima.</div><div class="q-opt" onclick="ans(this,'q12',false)" tabindex="0"><span class="q-letter">C</span> Napisati zavr&#353;nu misao ili prijedlog.</div><div class="q-opt" onclick="ans(this,'q12',true)" tabindex="0"><span class="q-letter">D</span> Uvesti potpuno novi argument koji nije bio u body.</div></div><div class="q-expl" id="q12e" aria-live="polite"></div></div>
+    <div class="q-block" id="q12"><div class="q-head"><div class="q-meta">12 / 15 &middot; pisanje MCQ &middot; ch10</div><div class="q-text">Koji je gre&#353;ka u zaklju&#269;nom odlomku pisanog teksta?</div></div><div class="q-opts"><div class="q-opt" onclick="ans(this,'q12',false)" tabindex="0"><span class="q-letter">A</span> Koristiti "In conclusion" na po&#269;etku.</div><div class="q-opt" onclick="ans(this,'q12',false)" tabindex="0"><span class="q-letter">B</span> Preformulirati tezu druk&#269;ijim rije&#269;ima.</div><div class="q-opt" onclick="ans(this,'q12',false)" tabindex="0"><span class="q-letter">C</span> Napisati zavr&#353;nu misao ili prijedlog.</div><div class="q-opt" onclick="ans(this,'q12',true)" tabindex="0"><span class="q-letter">D</span> Uvesti potpuno novi argument koji nije bio u body.</div></div><div class="q-expl" id="q12e" aria-live="polite"></div></div>
 
-    <div class="q-block" id="q13"><div class="q-head"><div class="q-meta">13 / 15 &middot; listening &middot; parafraziranje u slu&#353;anju</div><div class="q-text">Pitanje: &ldquo;Why did she leave her job?&rdquo;<br>U audio zapisu govorknica ka&#382;e: &ldquo;She decided to resign because the commute was too stressful.&rdquo;<br>Koji MCQ odgovor je to&#269;an?</div></div><div class="q-opts"><div class="q-opt" onclick="ans(this,'q13',false)" tabindex="0"><span class="q-letter">A</span> She left because she found a better-paid job.</div><div class="q-opt" onclick="ans(this,'q13',false)" tabindex="0"><span class="q-letter">B</span> She resigned because she did not like her colleagues.</div><div class="q-opt" onclick="ans(this,'q13',true)" tabindex="0"><span class="q-letter">C</span> She quit her job because travelling to work was too tiring.</div><div class="q-opt" onclick="ans(this,'q13',false)" tabindex="0"><span class="q-letter">D</span> She resigned because the commute was too stressful.</div></div><div class="q-expl" id="q13e" aria-live="polite"></div></div>
+    <div class="q-block" id="q13"><div class="q-head"><div class="q-meta">13 / 15 &middot; listening &middot; parafraziranje u slu&#353;anju</div><div class="q-text">Pitanje: &ldquo;Why did she leave her job?&rdquo;<br>U audio zapisu govorknica ka&#382;e: &ldquo;She decided to resign because the commute was too stressful.&rdquo;<br>Koji MCQ odgovor je to&#269;an?</div></div><div class="q-opts"><div class="q-opt" onclick="ans(this,'q13',false)" tabindex="0"><span class="q-letter">A</span> She left because she found a better-paid job.</div><div class="q-opt" onclick="ans(this,'q13',false)" tabindex="0"><span class="q-letter">B</span> She resigned because she did not like her colleagues.</div><div class="q-opt" onclick="ans(this,'q13',true)" tabindex="0"><span class="q-letter">C</span> She quit her job because travelling to work was too tiring.</div><div class="q-opt" onclick="ans(this,'q13',false)" tabindex="0"><span class="q-letter">D</span> She decided to resign after a stressful meeting.</div></div><div class="q-expl" id="q13e" aria-live="polite"></div></div>
 <div class="q-block" id="q14"><div class="q-head"><div class="q-meta">14 / 15 &middot; listening &middot; iste rije&#269;i = zamka</div><div class="q-text">&#268;uje&#353; &ldquo;However, <b>many</b> students find it useful.&rdquo;<br>MCQ opcija D ka&#382;e: &ldquo;<b>All</b> students find it useful.&rdquo;<br>Za&#353;to je opcija D kriva?</div></div><div class="q-opts"><div class="q-opt" onclick="ans(this,'q14',false)" tabindex="0"><span class="q-letter">A</span> Jer &ldquo;useful&rdquo; nije &#269;ula u audio zapisu.</div><div class="q-opt" onclick="ans(this,'q14',false)" tabindex="0"><span class="q-letter">B</span> Jer govornik ne govori o studentima.</div><div class="q-opt" onclick="ans(this,'q14',true)" tabindex="0"><span class="q-letter">C</span> Jer &ldquo;many&rdquo; i &ldquo;all&rdquo; nisu isto &mdash; apsolutna tvrdnja koju tekst ne podr&#382;ava.</div><div class="q-opt" onclick="ans(this,'q14',false)" tabindex="0"><span class="q-letter">D</span> Jer opcija D koristi razli&#269;ite rije&#269;i od audio zapisa.</div></div><div class="q-expl" id="q14e" aria-live="polite"></div></div>
 <div class="q-block" id="q15"><div class="q-head"><div class="q-meta">15 / 15 &middot; pisanje &middot; formalni email zamka</div><div class="q-text">U formalnom emailu u&#269;enik pi&#353;e: &ldquo;I <b>don't</b> have any experience, but <b>I'm</b> very motivated and <b>I'd</b> like to apply.&rdquo;<br>Koliko gre&#353;aka sadr&#382;i ova re&#269;enica?</div></div><div class="q-opts"><div class="q-opt" onclick="ans(this,'q15',false)" tabindex="0"><span class="q-letter">A</span> Nula &mdash; re&#269;enica je ispravna.</div><div class="q-opt" onclick="ans(this,'q15',false)" tabindex="0"><span class="q-letter">B</span> Jedna &mdash; samo &ldquo;don't&rdquo; je skra&#263;enica.</div><div class="q-opt" onclick="ans(this,'q15',false)" tabindex="0"><span class="q-letter">C</span> Dvije &mdash; &ldquo;don't&rdquo; i &ldquo;I'm&rdquo; su skra&#263;enice.</div><div class="q-opt" onclick="ans(this,'q15',true)" tabindex="0"><span class="q-letter">D</span> Tri &mdash; &ldquo;don't&rdquo;, &ldquo;I'm&rdquo; i &ldquo;I'd&rdquo; su skra&#263;enice koje se ne koriste u formalnom pismu.</div></div><div class="q-expl" id="q15e" aria-live="polite"></div></div>
 <div class="score-box" id="score" aria-live="polite">
@@ -1664,23 +1660,23 @@ class="quiz-intro"><strong>// finale quiz &mdash; sve teme</strong> &middot; 12 
         <div style="background:var(--bg-card);border:1px solid var(--bd-mid);border-radius:var(--r4);padding:18px 20px;margin:24px 0">
       <div style="font-family:var(--mono);font-size:9.5px;font-weight:700;letter-spacing:1.2px;text-transform:uppercase;color:var(--lime);margin-bottom:12px">// &#353;to dalje? &mdash; gramatika i vje&#353;tine zavr&#353;ene</div>
       <div style="font-size:13px;color:var(--t2);margin-bottom:14px">
-        Ch01&ndash;Ch12 pokrivaju sve &#353;to se <b>aktivno testira</b> na maturi iz engleskog (ni&#382;a razina). Ako ima&#353; jo&#353; vremena, postoje tri proširena poglavlja:
+        Ch01–Ch12 pokrivaju glavninu gradiva. Ch13–Ch15 obrađuju neupravni govor, članove, stupnjevanje, pridjeve i odnosne rečenice, koji su također u popisu struktura ispitnog kataloga:
       </div>
       <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;margin-bottom:14px">
         <div style="background:var(--bg-elevated);border:1px solid var(--violet-border);border-radius:var(--r3);padding:11px 13px;cursor:pointer" onclick="window.location='chapter13.html'">
           <div style="font-family:var(--mono);font-size:9px;color:var(--violet);font-weight:700;margin-bottom:4px">CH13 &mdash; opcionalno</div>
           <div style="font-size:12px;font-weight:600;color:var(--t1)">Reported Speech</div>
-          <div style="font-size:11px;color:var(--t3);margin-top:3px">1&ndash;3 pitanja na ispitu</div>
+          <div style="font-size:11px;color:var(--t3);margin-top:3px">dopunjavanje teksta i pisanje</div>
         </div>
         <div style="background:var(--bg-elevated);border:1px solid var(--violet-border);border-radius:var(--r3);padding:11px 13px;cursor:pointer" onclick="window.location='chapter14.html'">
           <div style="font-family:var(--mono);font-size:9px;color:var(--violet);font-weight:700;margin-bottom:4px">CH14 &mdash; opcionalno</div>
           <div style="font-size:12px;font-weight:600;color:var(--t1)">Articles &amp; Determiners</div>
-          <div style="font-size:11px;color:var(--t3);margin-top:3px">1&ndash;2 pitanja na ispitu</div>
+          <div style="font-size:11px;color:var(--t3);margin-top:3px">dopunjavanje teksta</div>
         </div>
         <div style="background:var(--bg-elevated);border:1px solid var(--violet-border);border-radius:var(--r3);padding:11px 13px;cursor:pointer" onclick="window.location='chapter15.html'">
           <div style="font-family:var(--mono);font-size:9px;color:var(--violet);font-weight:700;margin-bottom:4px">CH15 &mdash; opcionalno</div>
           <div style="font-size:12px;font-weight:600;color:var(--t1)">Comparatives &amp; Tags</div>
-          <div style="font-size:11px;color:var(--t3);margin-top:3px">1&ndash;2 pitanja na ispitu</div>
+          <div style="font-size:11px;color:var(--t3);margin-top:3px">dopunjavanje teksta</div>
         </div>
       </div>
       <div style="padding:8px 12px;background:var(--amber-dim);border:1px solid var(--amber-border);border-radius:var(--r2);font-size:12.5px;color:var(--amber)">
@@ -1698,10 +1694,10 @@ class="quiz-intro"><strong>// finale quiz &mdash; sve teme</strong> &middot; 12 
       <div class="fc-item"><div class="fc-check">&#x2713;</div><div class="fc-text"><b>Kvantifikatori</b> &mdash; most &#x2260; all &#x2260; many &#x2260; some &mdash; provjeri uvijek (ch09, ch12)</div></div>
       <div class="fc-item"><div class="fc-check">&#x2713;</div><div class="fc-text"><b>Gramatika: odmah eliminiraj</b> &mdash; cans &middot; must to &middot; will u if &middot; was wrote &middot; must been (ch01&ndash;ch07)</div></div>
       <div class="fc-item"><div class="fc-check">&#x2713;</div><div class="fc-text"><b>Listening ispravka</b> &mdash; zadnji podatak je uvijek to&#269;an (ch11)</div></div>
-      <div class="fc-item"><div class="fc-check">&#x2713;</div><div class="fc-text"><b>Pisanje: zaklju&#269;ak</b> &mdash; nikad novi argument &middot; signal words min. 3 &middot; bez skra&#263;enica (ch10)</div></div>
+      <div class="fc-item"><div class="fc-check">&#x2713;</div><div class="fc-text"><b>Pisanje: tri jasna odgovora, neformalan ton, povezane rečenice (ch10)</b></div></div>
       <div class="fc-item"><div class="fc-check">&#x2713;</div><div class="fc-text"><b>Educated guess</b> &mdash; eliminiraj 2, biraj od 2 &middot; nikad prazno! (ch09, ch11, ch12)</div></div>
       <div class="fc-item"><div class="fc-check">&#x2713;</div><div class="fc-text"><b>Signal words</b> &mdash; However (kontrast) &middot; Furthermore (dodavanje) &middot; Therefore (uzrok) &middot; To sum up (kraj) (ch10, ch11)</div></div>
-      <div class="fc-item"><div class="fc-check">&#x2713;</div><div class="fc-text"><b>Pisanje: broj rije&#269;i</b> &mdash; 120&ndash;180 &middot; provjeri na kraju (ch10)</div></div>
+      <div class="fc-item"><div class="fc-check">&#x2713;</div><div class="fc-text"><b>Pisanje: 80–100 riječi · odgovori na sva 3 pitanja (ch10)</b></div></div>
     </div>
 
         <hr class="divider">
@@ -1735,7 +1731,7 @@ class="quiz-intro"><strong>// finale quiz &mdash; sve teme</strong> &middot; 12 
 
     <div class="q-block" id="ix13"><div class="q-head"><div class="q-meta">13 / 15 &middot; Ch03 &middot; PP — for/since</div><div class="q-text">He _______ this company _______ he graduated in 2018.</div></div><div class="q-opts"><div class="q-opt" onclick="ixAns(this,'ix13',false)" tabindex="0"><span class="q-letter">A</span> works … for</div><div class="q-opt" onclick="ixAns(this,'ix13',false)" tabindex="0"><span class="q-letter">B</span> worked … since</div><div class="q-opt" onclick="ixAns(this,'ix13',true)" tabindex="0"><span class="q-letter">C</span> has worked … since</div><div class="q-opt" onclick="ixAns(this,'ix13',false)" tabindex="0"><span class="q-letter">D</span> has worked … for</div></div><div class="q-expl" id="ix13e" aria-live="polite"></div></div>
 
-    <div class="q-block" id="ix14"><div class="q-head"><div class="q-meta">14 / 15 &middot; Ch02 &middot; when/while + Past</div><div class="q-text">_______ she was cooking dinner, the phone rang.</div></div><div class="q-opts"><div class="q-opt" onclick="ixAns(this,'ix14',false)" tabindex="0"><span class="q-letter">A</span> When</div><div class="q-opt" onclick="ixAns(this,'ix14',true)" tabindex="0"><span class="q-letter">B</span> While</div><div class="q-opt" onclick="ixAns(this,'ix14',false)" tabindex="0"><span class="q-letter">C</span> During</div><div class="q-opt" onclick="ixAns(this,'ix14',false)" tabindex="0"><span class="q-letter">D</span> As soon as</div></div><div class="q-expl" id="ix14e" aria-live="polite"></div></div>
+    <div class="q-block" id="ix14"><div class="q-head"><div class="q-meta">14 / 15 &middot; Ch02 &middot; when/while + Past</div><div class="q-text">_______ she was cooking dinner, the phone rang.</div></div><div class="q-opts"><div class="q-opt" onclick="ixAns(this,'ix14',false)" tabindex="0"><span class="q-letter">A</span> Until</div><div class="q-opt" onclick="ixAns(this,'ix14',true)" tabindex="0"><span class="q-letter">B</span> While</div><div class="q-opt" onclick="ixAns(this,'ix14',false)" tabindex="0"><span class="q-letter">C</span> During</div><div class="q-opt" onclick="ixAns(this,'ix14',false)" tabindex="0"><span class="q-letter">D</span> As soon as</div></div><div class="q-expl" id="ix14e" aria-live="polite"></div></div>
 
     <div class="q-block" id="ix15"><div class="q-head"><div class="q-meta">15 / 15 &middot; Ch05 + Ch07 &middot; Modal pasiv negativ</div><div class="q-text">Phones _______ in the exam hall. Please leave them outside.</div></div><div class="q-opts"><div class="q-opt" onclick="ixAns(this,'ix15',false)" tabindex="0"><span class="q-letter">A</span> shouldn't use</div><div class="q-opt" onclick="ixAns(this,'ix15',false)" tabindex="0"><span class="q-letter">B</span> mustn't use</div><div class="q-opt" onclick="ixAns(this,'ix15',true)" tabindex="0"><span class="q-letter">C</span> cannot be used</div><div class="q-opt" onclick="ixAns(this,'ix15',false)" tabindex="0"><span class="q-letter">D</span> must not use</div></div><div class="q-expl" id="ix15e" aria-live="polite"></div></div>
 
@@ -1762,7 +1758,7 @@ class="quiz-intro"><strong>// finale quiz &mdash; sve teme</strong> &middot; 12 
         <li class="m-item"><div class="m-dot"></div><span><b>ch07:</b> be+PP &middot; was/were &middot; has/have been &middot; modal+be &middot; is/are being &middot; by+agent</span></li>
         <li class="m-item"><div class="m-dot"></div><span><b>ch08:</b> make/do/get/have &middot; apply FOR &middot; phrasal verbs (partikel!) &middot; raise vs rise</span></li>
         <li class="m-item"><div class="m-dot"></div><span><b>ch09:</b> pitanja PRVO &middot; skim+scan &middot; parafraziranje &middot; T/F dokaz &middot; zna&#269;enje iz konteksta</span></li>
-        <li class="m-item"><div class="m-dot"></div><span><b>ch10:</b> struktura &middot; signal words &middot; zaklju&#269;ak=summary &middot; formalno bez skra&#263;enica &middot; 120&ndash;180 rije&#269;i</span></li>
+        <li class="m-item"><div class="m-dot"></div><span><b>ch10: neformalna poruka · signal words</b> &middot; odgovor na sva 3 pitanja · 80–100 riječi</span></li>
         <li class="m-item"><div class="m-dot"></div><span><b>ch11:</b> pitanja PRVO &middot; ispravka=zadnji podatak &middot; iste rije&#269;i=distraktor &middot; blje&#353;ke=klju&#269;ne</span></li>
         <li class="m-item"><div class="m-dot"></div><span><b>ch12:</b> eliminacija &middot; parafraziranje &middot; apsolutne tvrdnje &middot; educated guess &middot; nikad prazno</span></li>
       </ul>
@@ -1773,9 +1769,9 @@ class="quiz-intro"><strong>// finale quiz &mdash; sve teme</strong> &middot; 12 
     <div class="sec-label">// checkpoint &mdash; finale</div>
     <div class="reveal-card" onclick="toggleReveal(this)" role="button" aria-expanded="false" tabindex="0"><div class="reveal-q"><span>Koja je najuniverzalnija MCQ taktika?</span><span class="reveal-arrow">&#x25BC;</span></div><div class="reveal-ans"><b>Eliminacija + parafraziranje &mdash; vrijedi za sve tipove MCQ.</b><br>Eliminiraj: apsolutne tvrdnje &middot; opcije bez dokaza &middot; gramatičke gre&#353;ke<br>Prepoznaj: to&#269;an odgovor = parafraziran (isti smisao, razli&#269;ite rije&#269;i)<br>Nikad: ne ostavljaj prazno &middot; ne biraj po du&#382;ini opcije &middot; ne biraj jer "zvu&#269;i logički"</div></div>
     <div class="reveal-card" onclick="toggleReveal(this)" role="button" aria-expanded="false" tabindex="0"><div class="reveal-q"><span>Koje su 3 gramatičke teme s najvi&#353;e MCQ zamki?</span><span class="reveal-arrow">&#x25BC;</span></div><div class="reveal-ans"><b>1. Conditionals (ch06)</b>: will u if klauzuli &middot; was umjesto were &middot; C1+would/C2+will mije&#353;anje<br><b>2. Modal glagoli (ch05)</b>: mustn't vs don't have to &middot; modal+be (ne been) &middot; cans/musts<br><b>3. Pasiv (ch07)</b>: PS oblik umjesto PP &middot; has repaired (bez been) &middot; must been</div></div>
-    <div class="reveal-card" onclick="toggleReveal(this)" role="button" aria-expanded="false" tabindex="0"><div class="reveal-q"><span>Kako pristupiti ispitu u 3 koraka?</span><span class="reveal-arrow">&#x25BC;</span></div><div class="reveal-ans"><b>Korak 1: Pregled (5 min)</b> &mdash; listaj cijeli ispit, vidi koje su sekcije i koliko bodova nosi svaka.<br><b>Korak 2: Rad (ispitno vrijeme)</b> &mdash; pitanja PRVO, eliminacija, parafraziranje, nikad prazno.<br><b>Korak 3: Provjera (zadnjih 5 min)</b> &mdash; prazna mjesta, skra&#263;enice u formalnom pisanju, educated guess.</div></div>
+    <div class="reveal-card" onclick="toggleReveal(this)" role="button" aria-expanded="false" tabindex="0"><div class="reveal-q"><span>Kako pristupiti ispitu u 3 koraka?</span><span class="reveal-arrow">&#x25BC;</span></div><div class="reveal-ans"><b>Korak 1: Čitanje i pisanje rješavaš zajedno u 75 minuta (30 + 10 bodova). Pisanju ostavi oko 25 minuta.</b><br><b>Korak 2: Slušanje traje oko 30 minuta (20 bodova)</b> &mdash; pitanja PRVO, eliminacija, parafraziranje, nikad prazno.<br><b>Korak 3: Provjera (zadnjih 5 min)</b> &mdash; prazna mjesta, odgovori na sva pitanja u poruci, educated guess.</div></div>
     <div class="reveal-card" onclick="toggleReveal(this)" role="button" aria-expanded="false" tabindex="0"><div class="reveal-q"><span>&#352;to ako ne znam odgovor na pitanje?</span><span class="reveal-arrow">&#x25BC;</span></div><div class="reveal-ans"><b>Nikad ne ostavljaj prazno &mdash; uvijek educated guess:</b><br>1. Eliminiraj apsolutne tvrdnje (all, never, always)<br>2. Eliminiraj opcije s o&#269;itim gre&#353;kama u gramatici<br>3. Eliminiraj opcije bez dokaza u tekstu<br>4. Od preostalih: biraj onu koja je parafrazirana i nema apsolutnih tvrdnji<br>5. Zaokru&#382;i i nastavi &mdash; max 30 sekundi po pitanju!</div></div>
-    <div class="reveal-card" onclick="toggleReveal(this)" role="button" aria-expanded="false" tabindex="0"><div class="reveal-q"><span>Sve si nau&#269;io &mdash; &#353;to je sljede&#263;i korak?</span><span class="reveal-arrow">&#x25BC;</span></div><div class="reveal-ans"><b>Vje&#382;baj s autenti&#269;nim zadacima &mdash; teorija bez prakse nije dovoljna!</b><br><br>1. Discere archive na maturiraj.hr &mdash; svi NCVVO zadaci 2010.&ndash;2026.<br>2. Radi cijele testove pod vremenskim uvjetima (kao pravi ispit)<br>3. Nakon svakog testa: analiziraj gre&#353;ke &rarr; vrati se na relevantno poglavlje<br>4. Ponovi finale quiz ch12 jos jednom kad pro&#273;e tjedan dana<br><br><b style="color:var(--lime)">Sretno na maturi! Pripremio si se dobro. &#x1F4AA;</b></div></div>
+    <div class="reveal-card" onclick="toggleReveal(this)" role="button" aria-expanded="false" tabindex="0"><div class="reveal-q"><span>Sve si nau&#269;io &mdash; &#353;to je sljede&#263;i korak?</span><span class="reveal-arrow">&#x25BC;</span></div><div class="reveal-ans"><b>Vje&#382;baj s autenti&#269;nim zadacima &mdash; teorija bez prakse nije dovoljna!</b><br><br>1. Discere archive na maturiraj.hr &mdash; svi NCVVO zadaci 2010.&ndash;2026.<br>2. Radi cijele testove pod vremenskim uvjetima (kao pravi ispit)<br>3. Nakon svakog testa: analiziraj gre&#353;ke &rarr; vrati se na relevantno poglavlje<br>4. Ponovi finale quiz ch12 još jednom kad pro&#273;e tjedan dana<br><br><b style="color:var(--lime)">Sretno na maturi! Dobro si se pripremio. &#x1F4AA;</b></div></div>
 
     <!-- NEXT STEPS -->
     <hr class="divider">
@@ -1898,7 +1894,7 @@ function switchTab(i){
 var answered={},correct=0,total=15;
 var E={
   q1:{c:"✓ Točno. Uvijek pitanja PRVO — podvuci ključne riječi. Tada znaš što tražiš u tekstu/audiou.",w:"✗ Netočno. Uvijek pitanja PRVO, pa čitanje/slušanje. Točan odgovor: A."},
-  q2:{c:"✓ Točno. Točan MCQ odgovor je uvijek parafraziran — iste riječi iz teksta/pitanja = distraktor (zamka).",w:"✗ Netočno. Točan odgovor je parafraziran — isti smisao, različite riječi. Iste riječi = zamka. Točan odgovor: C."},
+  q2:{c:"✓ Točno. Točan MCQ odgovor je najčešće parafraziran — iste riječi iz teksta/pitanja = distraktor (zamka).",w:"✗ Netočno. Točan odgovor je parafraziran — isti smisao, različite riječi. Iste riječi = zamka. Točan odgovor: C."},
   q3:{c:"✓ Točno. C1 Conditional: If + Present Simple, will + infinitiv. Nikad will u if klauzuli! If it rains (PS), we will cancel.",w:"✗ Netočno. C1 Conditional zahtijeva Present Simple u if klauzuli — ne will, ne would, ne past. If it RAINS → will cancel. Točan odgovor: C."},
   q4:{c:"✓ Točno. Make a great effort = uložiti trud. Kolokacija: make + effort/mistake/decision/progress. Do/get/have effort — ne postoje.",w:"✗ Netočno. Kolokacija great effort ide uz MAKE. Zapamti: make an effort, make a mistake, make progress. Točan odgovor: A."},
   q5:{c:"✓ Točno. Past Simple Passive = was/were + past participle. was built (PP od build) = točno. has built (active), was build (kriva forma), is built (present) — sve krivo.",w:"✗ Netočno. Past Passive = was/were + PAST PARTICIPLE. build → built (nepravilni). was built = točno. Točan odgovor: C."},
@@ -1909,7 +1905,7 @@ var E={
   q10:{c:"✓ Točno. Za educated guess: eliminiraj apsolutne tvrdnje, eliminiraj što sigurno nije u tekstu, biraj između preostalih — statistički bolje od praznog.",w:"✗ Netočno. Educated guess: eliminiraj što možeš, biraj između preostalih. Prazno = sigurno 0. Točan odgovor: A."},
   q11:{c:"✓ Točno. Signal za zaključak (In conclusion, To sum up, Finally) = pojačaj pažnju — dolaze ključne informacije i summary. Ne prestaj slušati!",w:"✗ Netočno. 'To sum up' = signal zaključka — dolaze ključne info, pojačaj pažnju! Točan odgovor: B."},
   q12:{c:"✓ Točno. MCQ za pisanje: 'In conclusion' + novi argument = greška. Zaključak = samo summary + restate teze, nikad nova informacija.",w:"✗ Netočno. Zaključak u pisanju nikad ne uvodi novu informaciju. Točan odgovor: D."},
-  q13:{c:"✓ Točno. 'Resign' = 'leave/quit' (sinonim) · 'commute was stressful' = 'travelling to work was tiring' (parafraziranje). Opcija D je zamka — kopira tačno 'commute was stressful' iz audio zapisa, ali u listening-u tačan odgovor je UVIJEK parafraziran, ne kopija.",w:"✗ Netočno. U listening MCQ tačan odgovor je uvijek parafraziran — iste riječi iz audio zapisa su ZAMKA (Tip 2: iste riječi, krivo ili nije parafrazirano). Odgovor C: 'quit' = 'resign', 'travelling to work was tiring' = 'commute was stressful'."},
+  q13:{c:"✓ Točno. 'Quit' = 'resign', a 'travelling to work was too tiring' = 'the commute was too stressful'. Isti smisao, druge riječi.",w:"✗ Netočno. Opcija D ponavlja riječi 'resign' i 'stressful', ali navodi drugi razlog (sastanak). Točan odgovor C prenosi isti razlog drugim riječima: commute = travelling to work."},
   q14:{c:"✓ Točno. 'Many' ≠ 'all' — apsolutna tvrdnja. Tekst/audio kaže 'many students', opcija D kaže 'all students'. Kvantifikatori su najtipičnija MCQ zamka: many/most/some/all/none — provjeri uvijek točan kvantifikator!",w:"✗ Netočno. Opcija D je kriva jer mijenja kvantifikator: 'many' → 'all'. To je Tip 1 distraktor: apsolutna tvrdnja (all/never/always) koju audio ne podržava. Odgovor C."},
   q15:{c:"✓ Točno. Formalni email: BEZ skraćenica. don't → do not · I'm → I am · I'd → I would. Sve tri su greške. Pravilo: ako pišeš formalni tekst, provjeri SVAKU skraćenicu — sve zamijeni punim oblikom.",w:"✗ Netočno. U formalnom emailu NEMA skraćenica: don't → do not, I'm → I am, I'd → I would. Sve tri su greške. Odgovor D: tri greške."}
 };
@@ -1978,7 +1974,7 @@ function sdAns(el,id,isCorrect,correctForm){
     var box=document.getElementById('sv-score-box');
     if(box){
       document.getElementById('sv-score-num').textContent=sdCorrect+'/'+sdTotal;
-      document.getElementById('sv-score-lbl').textContent=sdCorrect===5?'Savršen! Taktike su ti jasne. 🎉':sdCorrect>=4?'Odlično!':sdCorrect>=3?'Dobro — ponovi taktike.':'Vrati se na Learn tab.';
+      document.getElementById('sv-score-lbl').textContent=sdCorrect===5?'Savršeno! Taktike su ti jasne. 🎉':sdCorrect>=4?'Odlično!':sdCorrect>=3?'Dobro — ponovi taktike.':'Vrati se na Learn tab.';
       box.classList.add('show');
     }
   }
@@ -2020,7 +2016,7 @@ var IXE={
   ix11:{c:"✓ Točno. Modal pasiv: modal + be + PP. must be completed ✓. must been = ne postoji. must complete = aktiv → Ch07.",w:"✗ Netočno. Modal pasiv = modal + be + PP (ne been!). must be completed ✓. must been completed ✗ (been nije ispravno uz modalni). must complete = aktiv (netočno). Odgovor C."},
   ix12:{c:"✓ Točno. 'Look at those clouds' = vidljivi dokaz → predviđanje s dokazom = going to (ne will) → Ch04.",w:"✗ Netočno. Vidljivi dokaz (oblaci) → going to. will = predviđanje bez dokaza (I think, probably). is raining = sada, ne budućnost. rains = PS (rutina). Odgovor B."},
   ix13:{c:"✓ Točno. 'since he graduated' = točka u prošlosti → PP + since. has worked since 2018 → Ch03.",w:"✗ Netočno. 'since he graduated' = točka u prošlosti → PP + since. works/worked = PS (pogrešno). 'for he graduated' ne postoji — for ide s trajanjem. Odgovor C."},
-  ix14:{c:"✓ Točno. 'was cooking' (dulja radnja u tijeku) → while. while + PC (trajanje). when + PS (kratka, završena) → Ch02.",w:"✗ Netočno. Dulja radnja u tijeku (was cooking) → while. When bi išao uz kratku završenu radnju. During = prijedlog (+ imenica, ne rečenica). As soon as = čim (drugačije značenje). Odgovor B."},
+  ix14:{c:"✓ Točno. 'was cooking' (dulja radnja u tijeku) → while. while + PC (trajanje). when + PS (kratka, završena) → Ch02.",w:"✗ Netočno. Dulja radnja u tijeku (was cooking) → while. Until = dok ne (do trenutka kad). During = prijedlog (+ imenica, ne rečenica). As soon as = čim (drugačije značenje). Odgovor B."},
   ix15:{c:"✓ Točno. Pasivna konstrukcija: cannot be used. Subjekt (Phones) ne vrše radnju — radnja se vrši na njima → pasiv → Ch05+07.",w:"✗ Netočno. 'Phones' su objekt radnje (ne koriste se) → pasiv. cannot be used ✓. shouldn't use / mustn't use / must not use = aktiv s pogrešnim subjektom — kao da telefoni sami trebaju ne koristiti sebe. Odgovor C."}
 };
 function ixAns(el,qid,ok){
@@ -2068,7 +2064,7 @@ function renderWeakAreas(){
   try{
     var wa=JSON.parse(localStorage.getItem('maturix_weak')||'{}');
     var keys=Object.keys(wa).filter(function(k){return wa[k].t>0;});
-    if(!keys.length){el.innerHTML='<div style="font-size:13px;color:var(--t3);text-align:center;padding:8px 0">Rješavaj quizove u poglavljima da vidiš svoja slaba područja.</div>';return;}
+    if(!keys.length){el.innerHTML='<div style="font-size:13px;color:var(--t3);text-align:center;padding:8px 0">Rješavaj kvizove u poglavljima da vidiš svoja slaba područja.</div>';return;}
     keys.sort(function(a,b){var ra=wa[a].t?wa[a].w/wa[a].t:0,rb=wa[b].t?wa[b].w/wa[b].t:0;return rb-ra;});
     var html='<div style="display:grid;gap:7px;">';
     keys.forEach(function(k){
@@ -2111,7 +2107,7 @@ function openDiscereModal(){var m=document.getElementById('disc-modal');if(m)m.c
 function closeDiscModal(){var m=document.getElementById('disc-modal');if(m)m.classList.remove('show');}
 function goCheckout(){
   closePwModal();closeDiscModal();
-  if(window.parent&&window.parent!==window){window.parent.postMessage({type:'maturiraj:navigateUrl',url:'/pro'},'*');}
+  window.postMessage({type:'maturiraj:navigateUrl',url:'/pro'},window.location.origin);
 }
 document.addEventListener('keydown',function(e){if(e.key==='Escape'){closePwModal();closeDiscModal();}});
 `; // end CH12_JS

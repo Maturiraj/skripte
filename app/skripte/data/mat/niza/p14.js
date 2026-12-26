@@ -1728,7 +1728,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
     <h1 class="ch-title"><span class="acc">Geometrija</span> prostora — tijela, V i O</h1>
   </div>
   <div class="topbar-R">
-    <span class="pill pts">7-11 BODOVA</span>
+    <span class="pill pts">Volumen</span>
     <span class="pill time">~60 MIN</span>
     <span class="pill prio">★★★★★</span>
   </div>
@@ -1739,7 +1739,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
     <h2 class="welcome-h">🧊 Geometrija prostora — prizme, piramide, kugla</h2>
     <button class="welcome-x" onclick="closeWelcome()" aria-label="Zatvori">✕</button>
   </div>
-  <p class="welcome-t">Geometrija prostora pokriva <strong>3D tijela</strong>: prizme (kvadar, kocka), piramide, valjak, stožac, kuglu. <strong>7–11 bodova svake mature</strong> — kombinira se s Pitagorom (P16), trigonometrijom (P12) i vektorima (P11). Dobit ćeš <strong>Solid Explorer 2.0</strong> s rotacijom tijela, 3-mod kalkulator, 12 Challenge taskova, 9 SR primjera.</p>
+  <p class="welcome-t">Uoči razliku između oplošja i volumena. Crtežom izdvoji bazu i visinu tijela te provjeri mjernu jedinicu.</p>
 </div>
 
 <div class="restore" id="restore">
@@ -1775,7 +1775,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
     <span class="hero-prio">⭐⭐⭐⭐⭐</span>
   </div>
   <h2 class="hero-h"><span class="acc">Geometrija</span> prostora — <span class="acc2">V i O</span></h2>
-  <p class="hero-sub">3D tijela: prizme, piramide, valjak, stožac, kugla — <strong>volumen, oplošje, plašt</strong>. <strong>7–11 bodova svake mature</strong>. Ključno: uvijek prepoznaj tijelo, nacrtaj ga, odredi formule. Nadovezuje se na geometriju ravnine (P16) i Pitagoru.</p>
+  <p class="hero-sub">Kvadar bridova 2, 3 i 4 cm ima volumen 24 cm³, a oplošje 2 · (6 + 8 + 12) = 52 cm².</p>
   
   <div class="hero-chips">
     <span class="hero-chip"><span class="ci">🧊</span> Prizme, piramide, kugla</span>
@@ -2287,7 +2287,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 <!-- 10: NCVVO -->
 <div class="sec-head">
   <span class="sec-badge">10 / 12</span>
-  <h3 class="sec-h">📝 NCVVO stvarni zadaci iz mature</h3>
+  <h3 class="sec-h">📝 Zadatci za vježbu</h3>
 </div>
 <div class="sec-body">
   <p>Autentični zadaci iz MAT B mature — prizme, piramide, valjak, stožac, kugla.</p>
@@ -2295,7 +2295,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
     <div class="ncvvo-item">
       <div class="ncvvo-no">1</div>
       <div class="ncvvo-content">
-        <div style="font-family:var(--mono);font-size:9px;color:var(--amber);font-weight:700;margin-bottom:4px">MAT B 2024 LJETO · Zadatak 22 · 5 bodova</div>
+        <div style="font-family:var(--mono);font-size:9px;color:var(--amber);font-weight:700;margin-bottom:4px">Vježba za samoprovjeru</div>
         <div style="font-size:13.5px;color:var(--t1);font-weight:600;line-height:1.6">Stožac ima polumjer baze 6 cm i visinu 8 cm. Izračunaj oplošje stošca.<br>
         <span style="font-family:var(--mono);font-size:11px;color:var(--t2);line-height:1.7">→ Izvodnica s = √(36+64) = √100 = 10. O = r²π + rπs = 36π + 60π = <strong style="color:var(--green)">96π cm² ≈ 301.59 cm²</strong>.</span></div>
       </div>
@@ -2303,7 +2303,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
     <div class="ncvvo-item">
       <div class="ncvvo-no">2</div>
       <div class="ncvvo-content">
-        <div style="font-family:var(--mono);font-size:9px;color:var(--amber);font-weight:700;margin-bottom:4px">MAT B 2023 LJETO · Zadatak 24 · 4 boda</div>
+        <div style="font-family:var(--mono);font-size:9px;color:var(--amber);font-weight:700;margin-bottom:4px">Vježba za samoprovjeru</div>
         <div style="font-size:13.5px;color:var(--t1);font-weight:600;line-height:1.6">Kocka ima prostornu dijagonalu 6√3 cm. Koliki je volumen kocke?<br>
         <span style="font-family:var(--mono);font-size:11px;color:var(--t2);line-height:1.7">→ D = a√3 = 6√3 → a = 6. V = a³ = <strong style="color:var(--cyan)">216 cm³</strong>.</span></div>
       </div>
@@ -2311,7 +2311,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
     <div class="ncvvo-item">
       <div class="ncvvo-no">3</div>
       <div class="ncvvo-content">
-        <div style="font-family:var(--mono);font-size:9px;color:var(--amber);font-weight:700;margin-bottom:4px">MAT B 2022 LJETO · Zadatak 25 · 6 bodova</div>
+        <div style="font-family:var(--mono);font-size:9px;color:var(--amber);font-weight:700;margin-bottom:4px">Vježba za samoprovjeru</div>
         <div style="font-size:13.5px;color:var(--t1);font-weight:600;line-height:1.6">Kvadratna piramida ima stranicu baze 8 i visinu 3. Izračunaj oplošje.<br>
         <span style="font-family:var(--mono);font-size:11px;color:var(--t2);line-height:1.7">→ Apotema h = √(v² + (a/2)²) = √(9+16) = 5. B = 64. Plašt = 4·(8·5/2) = 80. O = <strong style="color:var(--pink)">64 + 80 = 144</strong>.</span></div>
       </div>
@@ -2319,7 +2319,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
     <div class="ncvvo-item">
       <div class="ncvvo-no">4</div>
       <div class="ncvvo-content">
-        <div style="font-family:var(--mono);font-size:9px;color:var(--amber);font-weight:700;margin-bottom:4px">MAT B 2021 LJETO · Zadatak 27 · 5 bodova</div>
+        <div style="font-family:var(--mono);font-size:9px;color:var(--amber);font-weight:700;margin-bottom:4px">Vježba za samoprovjeru</div>
         <div style="font-size:13.5px;color:var(--t1);font-weight:600;line-height:1.6">Valjak i kugla imaju jednak volumen. Valjak ima r = 3 i v = 4. Koliki je polumjer kugle?<br>
         <span style="font-family:var(--mono);font-size:11px;color:var(--t2);line-height:1.7">→ V<sub>valjak</sub> = 9π·4 = 36π. V<sub>kugla</sub> = 4R³π/3 = 36π → R³ = 27 → R = <strong style="color:var(--amber)">3</strong>.</span></div>
       </div>
@@ -2388,7 +2388,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
     <div class="pg-disc-ico">🎯</div>
     <div style="flex:1;min-width:0">
       <div class="pg-disc-ttl">Discere Simulator <span class="pg-disc-badge">STANDARD</span></div>
-      <div class="pg-disc-sub">Pravi ispit uvjeti — tajmer, bodovi, feedback. Vjeruj svojoj pripremi pod pritiskom.</div>
+      <div class="pg-disc-sub">Vježbaj uz mjerenje vremena i provjeru bodova. Vjeruj svojoj pripremi pod pritiskom.</div>
     </div>
   </div>
   <div class="pg-disc-split">
@@ -2405,7 +2405,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
     </div>
   </div>
   <div class="pg-disc-stats">
-    <div class="pg-disc-stat"><span class="pg-disc-stat-n">70+</span><span class="pg-disc-stat-l">ispita MAT A+B</span></div>
+    <div class="pg-disc-stat"><span class="pg-disc-stat-n">A i B</span><span class="pg-disc-stat-l">razine ispita</span></div>
     <div class="pg-disc-stat"><span class="pg-disc-stat-n">100%</span><span class="pg-disc-stat-l">feedback</span></div>
     <div class="pg-disc-stat"><span class="pg-disc-stat-n">9,99€</span><span class="pg-disc-stat-l">/mjesec</span></div>
   </div>

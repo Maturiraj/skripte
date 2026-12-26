@@ -1,7 +1,8 @@
 // Maturiraj.hr — Engleski niža razina · Poglavlje 6
 // Auto-generated JS modul — sadržaj identičan originalnom HTML fajlu
 "use client";
-import { useEffect, useRef } from "react";
+import { createElement, useEffect, useRef } from "react";
+import { pokreniSkriptu } from "../pokreniSkriptu";
 
 export default function ENG_NIZA_CH06({ onBack, onNext, onPrev, onNavigate }) {
   const navRef = useRef(null);
@@ -16,10 +17,7 @@ export default function ENG_NIZA_CH06({ onBack, onNext, onPrev, onNavigate }) {
       document.head.appendChild(s);
     }
 
-    const scriptEl = document.createElement("script");
-    scriptEl.id = "skripta-ch06-js";
-    scriptEl.textContent = CH06_JS;
-    document.body.appendChild(scriptEl);
+    const zaustavi = pokreniSkriptu("skripta-ch06-js", CH06_JS);
 
     function navInterceptor(e) {
       const el = e.target.closest('a[href], [onclick]');
@@ -49,17 +47,15 @@ export default function ENG_NIZA_CH06({ onBack, onNext, onPrev, onNavigate }) {
 
     return () => {
       document.removeEventListener('click', navInterceptor, true);
-      const el = document.getElementById("skripta-ch06-js");
-      if (el) el.remove();
+      zaustavi();
+      document.getElementById(styleId)?.remove();
     };
   }, []);
 
-  return (
-    <div
-      className="skripta-ch06-root"
-      dangerouslySetInnerHTML={{ __html: CH06_BODY }}
-    />
-  );
+  return createElement("div", {
+    className: "skripta-ch06-root",
+    dangerouslySetInnerHTML: { __html: CH06_BODY },
+  });
 }
 
 /* ─── CONTENT ─────────────────────────────────────────────── */
@@ -852,13 +848,13 @@ const CH06_BODY = `<div class="shell">
   <div class="sb-label">// Vještine</div>
   <div class="sb-item" onclick="closeMobDrawer();window.location='chapter08.html'"><span class="sb-dot"></span> 08 &middot; Vokabular — život</div>
   <div class="sb-item" onclick="closeMobDrawer();window.location='chapter09.html'"><span class="sb-dot"></span> 09 &middot; Čitanje s razumijevanjem</div>
-  <div class="sb-item" onclick="closeMobDrawer();window.location='chapter10.html'"><span class="sb-dot"></span> 10 &middot; Pisanje — kratki tekst</div>
+  <div class="sb-item" onclick="closeMobDrawer();window.location='chapter10.html'"><span class="sb-dot"></span> 10 &middot; Pisanje — poruka</div>
   <div class="sb-item" onclick="closeMobDrawer();window.location='chapter11.html'"><span class="sb-dot"></span> 11 &middot; Strategije slušanja</div>
   <div class="sb-item" onclick="closeMobDrawer();window.location='chapter12.html'"><span class="sb-dot"></span> 12 &middot; Višestruki izbor — taktika</div>
   <div class="sb-label">// Prošireno</div>
   <div class="sb-item" onclick="closeMobDrawer();window.location='chapter13.html'"><span class="sb-dot"></span> 13 &middot; Neupravni govor</div>
   <div class="sb-item" onclick="closeMobDrawer();window.location='chapter14.html'"><span class="sb-dot"></span> 14 &middot; Članovi: a / an / the</div>
-  <div class="sb-item" onclick="closeMobDrawer();window.location='chapter15.html'"><span class="sb-dot"></span> 15 &middot; Komparativ i tag pitanja</div>
+  <div class="sb-item" onclick="closeMobDrawer();window.location='chapter15.html'"><span class="sb-dot"></span> 15 &middot; Pridjevi i tag pitanja</div>
 </div>
 <nav class="sidebar">
   <div class="sb-brand">
@@ -876,13 +872,13 @@ const CH06_BODY = `<div class="shell">
   <div class="sb-label">// Vještine</div>
   <div class="sb-item" onclick="window.location='chapter08.html'" style="cursor:pointer"><span class="sb-dot"></span> 08 &middot; Vokabular — život</div>
   <div class="sb-item" onclick="window.location='chapter09.html'" style="cursor:pointer"><span class="sb-dot"></span> 09 &middot; Čitanje s razumijevanjem</div>
-  <div class="sb-item" onclick="window.location='chapter10.html'" style="cursor:pointer"><span class="sb-dot"></span> 10 &middot; Pisanje — kratki tekst</div>
+  <div class="sb-item" onclick="window.location='chapter10.html'" style="cursor:pointer"><span class="sb-dot"></span> 10 &middot; Pisanje — poruka</div>
   <div class="sb-item" onclick="window.location='chapter11.html'" style="cursor:pointer"><span class="sb-dot"></span> 11 &middot; Strategije slušanja</div>
   <div class="sb-item" onclick="window.location='chapter12.html'" style="cursor:pointer"><span class="sb-dot"></span> 12 &middot; Višestruki izbor — taktika</div>
   <div class="sb-label">// Prošireno</div>
   <div class="sb-item" onclick="window.location='chapter13.html'" style="cursor:pointer"><span class="sb-dot"></span> 13 &middot; Neupravni govor</div>
   <div class="sb-item" onclick="window.location='chapter14.html'" style="cursor:pointer"><span class="sb-dot"></span> 14 &middot; Članovi: a / an / the</div>
-  <div class="sb-item" onclick="window.location='chapter15.html'" style="cursor:pointer"><span class="sb-dot"></span> 15 &middot; Komparativ i tag pitanja</div>
+  <div class="sb-item" onclick="window.location='chapter15.html'" style="cursor:pointer"><span class="sb-dot"></span> 15 &middot; Pridjevi i tag pitanja</div>
   <div class="sb-footer">06 / 15 &middot; maturiraj.hr</div>
 </nav>
 
@@ -920,7 +916,7 @@ const CH06_BODY = `<div class="shell">
       <div class="hero-meta">
         <span class="hero-badge hb-time">⏱ ~35 min</span>
         <span class="hero-badge hb-level">niža razina</span>
-        <span class="hero-badge hb-chapter">06 / 12</span>
+        <span class="hero-badge hb-chapter">06 / 15</span>
       </div>
       <p class="hero-sub">If + PS → PS · If + PS → will · If + PS past → would · unless · were</p>
       <div class="progress-track"><div class="progress-bar" style="width:50%"></div></div>
@@ -1233,7 +1229,7 @@ const CH06_BODY = `<div class="shell">
     <!-- DIREKTNA USPOREDBA C1 vs C2 -->
     <hr class="divider">
     <div class="sec-label">// C1 vs C2 — direktna usporedba (iste teme)</div>
-    <p class="prose">Isti kontekst — drugačiji stav govorinika. C1 = "može se dogoditi" · C2 = "nije realno".</p>
+    <p class="prose">Isti kontekst — drugačiji stav govornika. C1 = "može se dogoditi" · C2 = "nije realno".</p>
     <div class="exs">
       <div class="ex">
         <div class="ex-en">If it <b class="c1">rains</b>, I <b class="c1">will</b> stay home. <span style="font-size:11px;color:var(--lime)">(C1)</span></div>
@@ -1290,7 +1286,7 @@ const CH06_BODY = `<div class="shell">
     </div>
     <div class="reveal-card" onclick="toggleReveal(this)" role="button" aria-expanded="false" tabindex="0">
       <div class="reveal-q"><span>❓ "If I <em style="color:var(--red)">had</em> more money, I <em style="color:var(--red)">will</em> travel the world." — greška?</span><span class="reveal-arrow">▼</span></div>
-      <div class="reveal-ans"><b style="color:var(--lime)">Točno: If I had more money, I would travel the world.</b><br>"had" (Past Simple) u if klauzuli = C2. Glavna rečenica C2 = <b>would</b> (ne will). will = C1, would = C2. Nikad miješaj — određuje tip conditiona koji si odabrao.</div>
+      <div class="reveal-ans"><b style="color:var(--lime)">Točno: If I had more money, I would travel the world.</b><br>"had" (Past Simple) u if klauzuli = C2. Glavna rečenica C2 = <b>would</b> (ne will). will = C1, would = C2. Nikad miješaj — određuje tip conditionala koji si odabrao.</div>
     </div>
     <div class="reveal-card" onclick="toggleReveal(this)" role="button" aria-expanded="false" tabindex="0">
       <div class="reveal-q"><span>❓ "Unless you <em style="color:var(--red)">don't</em> hurry, you'll miss the bus." — greška?</span><span class="reveal-arrow">▼</span></div>
@@ -1454,23 +1450,23 @@ const CH06_BODY = `<div class="shell">
     <div class="sec-label" style="margin-top:32px">// fill in the blank</div>
     <p class="prose" style="margin-bottom:16px">Upiši ispravni oblik glagola. Pritisni <kbd style="font-family:var(--mono);background:var(--bg-elevated);padding:1px 5px;border-radius:3px;font-size:12px;border:1px solid var(--bd-mid)">Enter</kbd> ili klikni Check.</p>
 
-    <div class="fitb"><div class="fitb-head"><div class="fitb-meta">01 · C0 · opća istina · (freeze)</div><div class="fitb-sent">If you cool water below 0°C, it _______ (freeze).</div></div><div class="fitb-row"><input class="fitb-in" id="fi1" type="text" placeholder="freezes" autocomplete="off" spellcheck="false" onkeydown="if(event.key==='Enter')checkFitb('fi1','f1fb','freezes','c0-truth')"><button class="fitb-btn" onclick="checkFitb('fi1','f1fb','freezes','c0-truth')">Check</button></div><div class="fitb-fb" id="f1fb" aria-live="polite"></div></div>
+    <div class="fitb"><div class="fitb-head"><div class="fitb-meta">01 · C0 · opća istina · (freeze)</div><div class="fitb-sent">If you cool water below 0°C, it _______ (freeze).</div></div><div class="fitb-row"><input class="fitb-in" id="fi1" type="text" placeholder="tvoj odgovor" autocomplete="off" spellcheck="false" onkeydown="if(event.key==='Enter')checkFitb('fi1','f1fb','freezes','c0-truth')"><button class="fitb-btn" onclick="checkFitb('fi1','f1fb','freezes','c0-truth')">Check</button></div><div class="fitb-fb" id="f1fb" aria-live="polite"></div></div>
 
-    <div class="fitb"><div class="fitb-head"><div class="fitb-meta">02 · C1 · realna situacija · (call)</div><div class="fitb-sent">If she gets the job, she _______ (call) us immediately.</div></div><div class="fitb-row"><input class="fitb-in" id="fi2" type="text" placeholder="will call" autocomplete="off" spellcheck="false" onkeydown="if(event.key==='Enter')checkFitb('fi2','f2fb','will call','c1-will')"><button class="fitb-btn" onclick="checkFitb('fi2','f2fb','will call','c1-will')">Check</button></div><div class="fitb-fb" id="f2fb" aria-live="polite"></div></div>
+    <div class="fitb"><div class="fitb-head"><div class="fitb-meta">02 · C1 · realna situacija · (call)</div><div class="fitb-sent">If she gets the job, she _______ (call) us immediately.</div></div><div class="fitb-row"><input class="fitb-in" id="fi2" type="text" placeholder="tvoj odgovor" autocomplete="off" spellcheck="false" onkeydown="if(event.key==='Enter')checkFitb('fi2','f2fb','will call','c1-will')"><button class="fitb-btn" onclick="checkFitb('fi2','f2fb','will call','c1-will')">Check</button></div><div class="fitb-fb" id="f2fb" aria-live="polite"></div></div>
 
-    <div class="fitb"><div class="fitb-head"><div class="fitb-meta">03 · C2 · nerealna · (buy)</div><div class="fitb-sent">If I won the lottery, I _______ (buy) a house by the sea.</div></div><div class="fitb-row"><input class="fitb-in" id="fi3" type="text" placeholder="would buy" autocomplete="off" spellcheck="false" onkeydown="if(event.key==='Enter')checkFitb('fi3','f3fb','would buy','c2-would')"><button class="fitb-btn" onclick="checkFitb('fi3','f3fb','would buy','c2-would')">Check</button></div><div class="fitb-fb" id="f3fb" aria-live="polite"></div></div>
+    <div class="fitb"><div class="fitb-head"><div class="fitb-meta">03 · C2 · nerealna · (buy)</div><div class="fitb-sent">If I won the lottery, I _______ (buy) a house by the sea.</div></div><div class="fitb-row"><input class="fitb-in" id="fi3" type="text" placeholder="tvoj odgovor" autocomplete="off" spellcheck="false" onkeydown="if(event.key==='Enter')checkFitb('fi3','f3fb','would buy','c2-would')"><button class="fitb-btn" onclick="checkFitb('fi3','f3fb','would buy','c2-would')">Check</button></div><div class="fitb-fb" id="f3fb" aria-live="polite"></div></div>
 
-    <div class="fitb"><div class="fitb-head"><div class="fitb-meta">04 · unless · C1 · (hurry)</div><div class="fitb-sent">Unless you _______ (hurry), we will be late for the concert.</div></div><div class="fitb-row"><input class="fitb-in" id="fi4" type="text" placeholder="hurry" autocomplete="off" spellcheck="false" onkeydown="if(event.key==='Enter')checkFitb('fi4','f4fb','hurry','c1-unless')"><button class="fitb-btn" onclick="checkFitb('fi4','f4fb','hurry','c1-unless')">Check</button></div><div class="fitb-fb" id="f4fb" aria-live="polite"></div></div>
+    <div class="fitb"><div class="fitb-head"><div class="fitb-meta">04 · unless · C1 · (hurry)</div><div class="fitb-sent">Unless you _______ (hurry), we will be late for the concert.</div></div><div class="fitb-row"><input class="fitb-in" id="fi4" type="text" placeholder="tvoj odgovor" autocomplete="off" spellcheck="false" onkeydown="if(event.key==='Enter')checkFitb('fi4','f4fb','hurry','c1-unless')"><button class="fitb-btn" onclick="checkFitb('fi4','f4fb','hurry','c1-unless')">Check</button></div><div class="fitb-fb" id="f4fb" aria-live="polite"></div></div>
 
-    <div class="fitb"><div class="fitb-head"><div class="fitb-meta">05 · C2 · savjet · If I were you</div><div class="fitb-sent">If I _______ (be) you, I would talk to her honestly.</div></div><div class="fitb-row"><input class="fitb-in" id="fi5" type="text" placeholder="were" autocomplete="off" spellcheck="false" onkeydown="if(event.key==='Enter')checkFitb('fi5','f5fb','were','c2-were')"><button class="fitb-btn" onclick="checkFitb('fi5','f5fb','were','c2-were')">Check</button></div><div class="fitb-fb" id="f5fb" aria-live="polite"></div></div>
+    <div class="fitb"><div class="fitb-head"><div class="fitb-meta">05 · C2 · savjet · If I were you</div><div class="fitb-sent">If I _______ (be) you, I would talk to her honestly.</div></div><div class="fitb-row"><input class="fitb-in" id="fi5" type="text" placeholder="tvoj odgovor" autocomplete="off" spellcheck="false" onkeydown="if(event.key==='Enter')checkFitb('fi5','f5fb','were','c2-were')"><button class="fitb-btn" onclick="checkFitb('fi5','f5fb','were','c2-were')">Check</button></div><div class="fitb-fb" id="f5fb" aria-live="polite"></div></div>
 
-    <div class="fitb"><div class="fitb-head"><div class="fitb-meta">06 · C0 · navika s when · (feel)</div><div class="fitb-sent">When he _______ (feel) stressed, he always goes for a run.</div></div><div class="fitb-row"><input class="fitb-in" id="fi6" type="text" placeholder="feels" autocomplete="off" spellcheck="false" onkeydown="if(event.key==='Enter')checkFitb('fi6','f6fb','feels','c0-when')"><button class="fitb-btn" onclick="checkFitb('fi6','f6fb','feels','c0-when')">Check</button></div><div class="fitb-fb" id="f6fb" aria-live="polite"></div></div>
+    <div class="fitb"><div class="fitb-head"><div class="fitb-meta">06 · C0 · navika s when · (feel)</div><div class="fitb-sent">When he _______ (feel) stressed, he always goes for a run.</div></div><div class="fitb-row"><input class="fitb-in" id="fi6" type="text" placeholder="tvoj odgovor" autocomplete="off" spellcheck="false" onkeydown="if(event.key==='Enter')checkFitb('fi6','f6fb','feels','c0-when')"><button class="fitb-btn" onclick="checkFitb('fi6','f6fb','feels','c0-when')">Check</button></div><div class="fitb-fb" id="f6fb" aria-live="polite"></div></div>
 
     <!-- CHECKPOINT -->
     <hr class="divider">
     <div class="sec-label">// checkpoint</div>
     <div class="reveal-card" onclick="toggleReveal(this)" role="button" aria-expanded="false" tabindex="0"><div class="reveal-q"><span>Kako razlikujem C1 od C2?</span><span class="reveal-arrow">▼</span></div><div class="reveal-ans"><b>C1 = realno/moguće → If + PS → will.</b> <em>If it rains, I will stay.</em> (može kiša)<br><b>C2 = nerealno/hipotetsko → If + Past S → would.</b> <em>If I were rich, I would travel.</em> (nisam bogat)<br><br>Brzi test: "Je li ovo moguće u stvarnosti?" DA = C1, NE/malo vjerojatno = C2.</div></div>
-    <div class="reveal-card" onclick="toggleReveal(this)" role="button" aria-expanded="false" tabindex="0"><div class="reveal-q"><span>Koja su 2 absolutna pravila za if klauzulu?</span><span class="reveal-arrow">▼</span></div><div class="reveal-ans"><b>1. NIKAD will u if klauzuli C1</b> — "If it rains" ✓ · "If it will rain" ❌<br><b>2. NIKAD would u if klauzuli C2</b> — "If I had" ✓ · "If I would have" ❌<br><br>if klauzula = uvijek Present Simple (C1) ili Past Simple (C2) — nikad will ili would!</div></div>
+    <div class="reveal-card" onclick="toggleReveal(this)" role="button" aria-expanded="false" tabindex="0"><div class="reveal-q"><span>Koja su 2 apsolutna pravila za if klauzulu?</span><span class="reveal-arrow">▼</span></div><div class="reveal-ans"><b>1. NIKAD will u if klauzuli C1</b> — "If it rains" ✓ · "If it will rain" ❌<br><b>2. NIKAD would u if klauzuli C2</b> — "If I had" ✓ · "If I would have" ❌<br><br>if klauzula = uvijek Present Simple (C1) ili Past Simple (C2) — nikad will ili would!</div></div>
     <div class="reveal-card" onclick="toggleReveal(this)" role="button" aria-expanded="false" tabindex="0"><div class="reveal-q"><span>Što je "unless" i gdje ga koristim?</span><span class="reveal-arrow">▼</span></div><div class="reveal-ans"><b>unless = if not</b> — C1 obrazac: Unless + PS → will.<br><em>Unless you study</em> = <em>If you don't study</em><br><br>⚠ NIKAD: "Unless you don't study" — dvostruka negacija! unless već sadrži negaciju.</div></div>
     <div class="reveal-card" onclick="toggleReveal(this)" role="button" aria-expanded="false" tabindex="0"><div class="reveal-q"><span>Veza s ch04 i ch05: kako will i would funkcioniraju u conditionals?</span><span class="reveal-arrow">▼</span></div><div class="reveal-ans"><b>will (ch04) = modalni → C1 glavna rečenica</b>: naked infinitive, nema -s<br><b>would (ch05) = modalni → C2 glavna rečenica</b>: naked infinitive, nema -s<br><br>Sve greške modalnih (cans, will to go) vrijede i ovdje: "She will goes" ❌ i u conditionals.</div></div>
     <div class="reveal-card" onclick="toggleReveal(this)" role="button" aria-expanded="false" tabindex="0"><div class="reveal-q"><span>Može li C1 ili C2 imati modal umjesto will/would?</span><span class="reveal-arrow">▼</span></div><div class="reveal-ans"><b>Da — u C1 glavnoj rečenici može biti bilo koji modal:</b><br><em>If it rains, you <b>should</b> take an umbrella.</em> ✓<br><em>If you come early, you <b>can</b> help.</em> ✓<br><em>If she calls, I <b>might</b> answer.</em> ✓<br><br>Ovo je rjeđe na nižoj razini, ali vrijedi znati da nije greška koristiti can/should/might umjesto will u C1.</div></div>
@@ -1481,7 +1477,7 @@ const CH06_BODY = `<div class="shell">
     <div class="qes">
       <div class="qes-item"><div class="qes-tag gap">// gap fill</div><div class="qes-steps"><b>1.</b> Opća istina → C0 (PS→PS) · Realno → C1 (PS→will) · Nerealno → C2 (PastS→would) · <b>2.</b> Provjeri if klauzulu: PS ili Past S? · <b>3.</b> unless = C1 bez negacije · <b>4.</b> were za sve u C2</div></div>
       <div class="qes-item"><div class="qes-tag mcq">// multiple choice</div><div class="qes-steps"><b>1.</b> Odmah eliminiraj "will rain" u if klauzuli · <b>2.</b> had u if → would u glavnoj · <b>3.</b> unless + don't = ❌ · <b>4.</b> "If I was" → "If I were" na ispitu</div></div>
-      <div class="qes-item"><div class="qes-tag err">// error correction</div><div class="qes-steps">Provjeri: <b>will u if klauzuli</b> ❌ · <b>would u if klauzuli C2</b> ❌ · <b>C1+would / C2+will mješanje</b> ❌ · <b>unless + negacija</b> ❌ · <b>was umjesto were u C2</b> ❌</div></div>
+      <div class="qes-item"><div class="qes-tag err">// error correction</div><div class="qes-steps">Provjeri: <b>will u if klauzuli</b> ❌ · <b>would u if klauzuli C2</b> ❌ · <b>C1+would / C2+will miješanje</b> ❌ · <b>unless + negacija</b> ❌ · <b>was umjesto were u C2</b> ❌</div></div>
     </div>
 
     <!-- NEXT CHAPTERS -->
@@ -1596,8 +1592,16 @@ const CH06_BODY = `<div class="shell">
   </div>
 </div>
 
+`;
 
-<script>
+const CH06_JS = `// Ujednacava odgovor: tipografski apostrof, razmaci, zavrsna interpunkcija i stegnuti oblici.
+function normAns(s){
+  s=String(s).toLowerCase().replace(/[\\u2018\\u2019\\u02bc]/g,"'").replace(/\\s+/g,' ').trim();
+  if(s===''||/^[-\\u2013\\u2014]$/.test(s))return '\\u2014';
+  s=s.replace(/[.!?]+$/,'').trim();
+  return s.replace(/\\bcan't\\b/g,'cannot').replace(/\\bcan not\\b/g,'cannot').replace(/\\bwon't\\b/g,'will not').replace(/n't\\b/g,' not').replace(/'ll\\b/g,' will').replace(/\\bi'm\\b/g,'i am');
+}
+function isAns(val,answer){return String(answer).split('|').some(function(a){return normAns(a)===normAns(val);});}
 var tabDone=[false,false,false];
 function switchTab(i){
   tabDone[i]=true;saveProgress();
@@ -1690,7 +1694,7 @@ function checkFitb(inputId,fbId,answer,key){
   if(!val)return;
   inp.disabled=true;if(btn)btn.disabled=true;
   fb.classList.add('show');
-  var ok=val===answer.toLowerCase();
+  var ok=isAns(val,answer);
   inp.classList.add(ok?'ok':'fail');fb.classList.add(ok?'ok':'fail');
   var exp=FITB[key]||'';
   fb.innerHTML=ok?'✓ Correct: <strong>'+answer+'</strong>'+(exp?' — '+exp:''):'✗ Your answer: <strong>'+(inp.value.trim()||'—')+'</strong> · Correct: <strong>'+answer+'</strong>'+(exp?' — '+exp:'');
@@ -1719,198 +1723,7 @@ function svAns(el,id,isCorrect,correctForm){
     var box=document.getElementById('sv-score-box');
     if(box){
       document.getElementById('sv-score-num').textContent=drillCorrect+'/'+drillTotal;
-      document.getElementById('sv-score-lbl').textContent=drillCorrect===5?'Savršen! 🎉':drillCorrect>=4?'Odlično!':drillCorrect>=3?'Dobro — ponovi C1 vs C2.':'Vrati se na formule.';
-      box.classList.add('show');
-    }
-  }
-}
-
-function copyFormula(btn,text){
-  if(!navigator.clipboard){btn.textContent='✗ N/A';return;}
-  navigator.clipboard.writeText(text).then(function(){btn.textContent='✓ Kopirano';btn.classList.add('copied');setTimeout(function(){btn.textContent='copy';btn.classList.remove('copied');},2000);});
-}
-
-var SD=[
-  {s:"If you heat ice, it ___ (melt).",                             opts:["melts","will melt","would melt"],   ans:0, exp:"C0 = opća istina → If + PS → PS. Ice always melts when heated."},
-  {s:"If she ___ harder, she will pass the exam.",                  opts:["studies","will study","studied"],    ans:0, exp:"C1: NIKAD will u if klauzuli! If + PS (studies) → will + inf."},
-  {s:"If I won the lottery, I ___ buy a house.",                    opts:["will","would","should"],             ans:1, exp:"C2 = nerealna (malo vjerojatno da ću dobiti na lutriji) → would."},
-  {s:"If it rains tomorrow, we ___ cancel the picnic.",             opts:["cancel","cancelled","will cancel"],  ans:2, exp:"C1 = realna buduća situacija → If + PS → will + inf."},
-  {s:"Unless you leave now, you ___ miss the train.",               opts:["will miss","would miss","miss"],     ans:0, exp:"unless = if not → C1 obrazac → will + inf. u glavnoj rečenici."},
-  {s:"If I were taller, I ___ be a basketball player.",             opts:["will","would","should"],             ans:1, exp:"C2: 'If I were' (nisam visok) → would + inf. Nerealna situacija."},
-  {s:"When water ___ 100°C, it boils.",                             opts:["reaches","will reach","reached"],    ans:0, exp:"C0 s when: when + PS → PS. Opća/znanstvena istina."},
-  {s:"If he ___ the job, he would move to London.",                 opts:["gets","will get","got"],             ans:2, exp:"C2: If + Past Simple (got) → would. Hipotetska situacija."},
-  {s:"I ___ help you if I have more time.",                         opts:["will","would","should"],             ans:0, exp:"C1: If + PS (have) → will + inf. u glavnoj. Realna buduća situacija."},
-  {s:"If I ___ you, I would apologise to her.",                     opts:["am","was","were"],                   ans:2, exp:"C2: 'If I were you' = standardni savjet. were za sve subjekte u C2."}
-];
-var sdState={idx:0,results:[]};
-
-function initSpeedDrill(){sdState={idx:0,results:[]};document.getElementById('sd-score-box').classList.remove('show');renderSD();}
-
-function renderSD(){
-  var prog=document.getElementById('sdprog');
-  if(prog){prog.innerHTML='';for(var i=0;i<SD.length;i++){var d=document.createElement('div');d.className='sd-dot'+(i<sdState.results.length?(sdState.results[i]?' ok':' no'):(i===sdState.idx?' cur':''));prog.appendChild(d);}}
-  var wrap=document.getElementById('sdq-wrap');if(!wrap)return;
-  if(sdState.idx>=SD.length){
-    wrap.innerHTML='';
-    var sc=sdState.results.filter(function(r){return r}).length;
-    document.getElementById('sd-score-num').textContent=sc+'/'+SD.length;
-    document.getElementById('sd-score-lbl').textContent=sc===10?'Savršeno! 🎉':sc>=8?'Odlično! 💪':sc>=6?'Dobro! Fokusiraj se na will u if klauzuli.':'Ponovi Learn tab — C0/C1/C2 formule.';
-    document.getElementById('sd-score-box').classList.add('show');return;
-  }
-  var q=SD[sdState.idx];
-  var btnsHtml=q.opts.map(function(o,i){return '<div class="sd-btn" style="background:var(--bg-input);border:1px solid var(--bd-mid);color:var(--t2);border-radius:var(--r2);padding:10px 16px;font-family:var(--mono);font-size:12.5px;font-weight:700;cursor:pointer;flex:1;text-align:center;transition:all .15s" onclick="sdAns('+i+')" tabindex="0">'+o+' <span style="font-size:10px;opacity:.4">['+(i)+']</span></div>';}).join('');
-  wrap.innerHTML='<div class="sd-q"><div class="sd-sent">'+q.s+'</div><div class="sd-btns" style="display:flex;gap:8px;flex-wrap:wrap">'+btnsHtml+'</div><div class="sd-fb" id="sdfb" aria-live="polite"></div></div>';
-}
-
-function sdAns(idx){
-  var q=SD[sdState.idx];var ok=idx===q.ans;sdState.results.push(ok);
-  var btns=document.querySelectorAll('#sdq-wrap .sd-btn');
-  btns.forEach(function(b,i){b.style.pointerEvents='none';b.setAttribute('tabindex','-1');});
-  btns[idx].style.background=ok?'var(--green)':'var(--red-dim)';
-  btns[idx].style.color=ok?'#080B10':'var(--red)';
-  btns[idx].style.borderColor=ok?'var(--green)':'var(--red-border)';
-  if(!ok){btns[q.ans].style.background='var(--green-dim)';btns[q.ans].style.color='var(--green)';btns[q.ans].style.borderColor='var(--green-border)';}
-  var fb=document.getElementById('sdfb');fb.className='sd-fb show '+(ok?'ok':'no');fb.innerHTML=(ok?'✓ ':'✗ ')+q.exp;
-  setTimeout(function(){sdState.idx++;renderSD();},1700);
-}
-
-function openMobDrawer(){var d=document.getElementById('mobDrawer');if(d){d.classList.add('open');document.body.style.overflow='hidden';}}
-function closeMobDrawer(){var d=document.getElementById('mobDrawer');if(d){d.classList.remove('open');document.body.style.overflow='';}}
-
-function saveProgress(){try{localStorage.setItem('maturix_ch06_tabs',JSON.stringify(tabDone));}catch(e){}}
-function loadProgress(){
-  try{var saved=JSON.parse(localStorage.getItem('maturix_ch06_tabs')||'null');
-    if(saved&&Array.isArray(saved)){saved.forEach(function(done,i){if(done){tabDone[i]=true;var tab=document.querySelectorAll('.tab')[i];if(tab)tab.classList.add('done-tab');var tp=document.getElementById('tp'+i);if(tp)tp.classList.add('done');}});}
-  }catch(e){}
-}
-loadProgress();
-(function(){var d=document.getElementById('mobDrawer');if(d)d.addEventListener('click',function(e){if(e.target===d)closeMobDrawer();});})();
-initSpeedDrill();
-
-</script>`;
-
-const CH06_JS = `var tabDone=[false,false,false];
-function switchTab(i){
-  tabDone[i]=true;saveProgress();
-  document.querySelectorAll('.tab').forEach(function(t,j){t.classList.toggle('active',j===i)});
-  document.querySelectorAll('.layer').forEach(function(l,j){l.classList.toggle('active',j===i)});
-  for(var k=0;k<3;k++){var tp=document.getElementById('tp'+k);if(!tp)continue;tp.classList.remove('active','done');if(k<i&&tabDone[k])tp.classList.add('done');else if(k===i)tp.classList.add('active');}
-  window.scrollTo({top:0,behavior:'smooth'});
-}
-
-var answered={},correct=0,total=10;
-var E={
-  q1:{c:"✓ Točno. Conditional 0 = opća istina/navika. If + Present Simple → Present Simple. Voda uvijek ključa na 100°C.",w:"✗ Netočno. Conditional 0 za opće istine: If + PS → PS. Točan odgovor: boils."},
-  q2:{c:"✓ Točno. Conditional 1 = realna buduća situacija. If + PS → will + inf. 'If it rains' (PS) → 'I will stay' (will).",w:"✗ Netočno. Conditional 1: If + Present Simple → will + infinitiv. Točan odgovor: will stay."},
-  q3:{c:"✓ Točno. Conditional 2 = hipotetska/nerealna situacija. If + Past Simple → would + inf.",w:"✗ Netočno. Conditional 2 = nerealna situacija (ne živim u Parizu). If + Past Simple → would + infinitiv. Točan odgovor: would visit."},
-  q4:{c:"✓ Točno. Conditional 2 s 'were' — 'If I were' je standardni oblik za sve subjekte u C2 (ne 'If I was' na ispitu).",w:"✗ Netočno. Conditional 2: If + Past Simple → would + inf. U C2 koristimo 'were' za sve subjekte: 'If I were you'. Točan odgovor: would do."},
-  q5:{c:"✓ Točno. 'unless' = 'if not'. Unless you study → if you don't study → will fail. Unless + PS → will.",w:"✗ Netočno. unless = if not → Conditional 1 obrazac: unless + PS → will + inf. Točan odgovor: will fail."},
-  q6:{c:"✓ Točno. Conditional 1 — 'if' klauzula može biti na kraju ili na početku. If + PS → will + inf.",w:"✗ Netočno. Conditional 1: will + inf u glavnoj rečenici. 'If she studies hard' = if klauzula (PS). Točan odgovor: will pass."},
-  q7:{c:"✓ Točno. Conditional 2 = nerealna pretpostavka o sadašnjosti. 'If I had more time' (nemam) → would learn.",w:"✗ Netočno. Conditional 2: nerealna situacija → If + PS (had) → would + inf. Točan odgovor: would learn."},
-  q8:{c:"✓ Točno. Conditional 0 za navike/rutine. When/If + PS → PS. 'When I'm tired' = rutina → 'I go to bed early'.",w:"✗ Netočno. Conditional 0 za navike i rutine: If/When + PS → PS. Točan odgovor: go."},
-  q9:{c:"✓ Točno. Conditional 1 — ne koristimo will u if klauzuli! If + Present Simple (ne will). Glavna rečenica = will.",w:"✗ Netočno. NIKAD will u if klauzuli Conditional 1! If + Present Simple → will + inf. Točan odgovor: comes (ne will come)."},
-  q10:{c:"✓ Točno. Conditional 2 s 'were' za savjete: 'If I were you, I would...' — standardni oblik savjeta u engleskom.",w:"✗ Netočno. 'If I were you' + would = savjet u Conditional 2. 'were' za sve subjekte u C2 (formalno). Točan odgovor: would apologise."}
-};
-var FITB={
-  'c0-truth':  "Conditional 0 = opća istina. If + PS → PS. Glagol u if klauzuli i glavnoj rečenici = PS.",
-  'c1-will':   "Conditional 1 = realna buduća situacija. If + PS → will + infinitiv.",
-  'c2-would':  "Conditional 2 = nerealna situacija. If + PS past → would + infinitiv.",
-  'c1-unless': "unless = if not → Conditional 1 obrazac: unless + PS → will + inf.",
-  'c2-were':   "'If I were you' = standardni C2 savjet. were za sve subjekte u C2.",
-  'c0-when':   "Conditional 0 s when: when/if + PS → PS. Za navike i rutine."
-};
-var QORDER=['q1','q2','q3','q4','q5','q6','q7','q8','q9','q10'];
-
-function ans(el,qid,ok){
-  if(answered[qid]!==undefined)return;
-  answered[qid]=ok;if(ok)correct++;
-  el.closest('.q-opts').querySelectorAll('.q-opt').forEach(function(o){o.classList.add('disabled')});
-  el.classList.add(ok?'correct':'wrong');
-  if(!ok){el.closest('.q-opts').querySelectorAll('.q-opt').forEach(function(o){if(o.getAttribute('onclick')&&o.getAttribute('onclick').indexOf(',true)')>-1)o.classList.add('correct');});}
-  var expl=document.getElementById(qid+'e');
-  expl.innerHTML='<div class="'+(ok?'expl-ok':'expl-no')+'">'+E[qid][ok?'c':'w']+'</div>';
-  expl.classList.add('show');
-  if(Object.keys(answered).length===total){
-    document.getElementById('snum').textContent=correct+'/'+total;
-    document.getElementById('slbl').textContent=
-      correct===total?'Perfect score! 🎉':correct>=9?'Excellent!':correct>=7?'Good. Fokusiraj se na will u if klauzuli (zamka!).':correct>=5?'Vrati se na Learn — C1 vs C2 razliku.':'Vrati se na Learn i idi polako.';
-    document.getElementById('score').classList.add('show');
-    if(correct>=8){document.getElementById('completionBadge').style.display='block';tabDone[2]=true;saveProgress();document.querySelectorAll('.tab')[2].classList.add('done-tab');}
-  }
-}
-
-function retryQuiz(){
-  answered={};correct=0;
-  QORDER.forEach(function(qid){
-    var b=document.getElementById(qid);if(!b)return;
-    b.querySelectorAll('.q-opt').forEach(function(o){o.classList.remove('correct','wrong','disabled')});
-    var e=document.getElementById(qid+'e');if(e){e.innerHTML='';e.classList.remove('show');}
-  });
-  document.getElementById('score').classList.remove('show');
-  document.getElementById('completionBadge').style.display='none';
-  tabDone[2]=false;saveProgress();
-  document.getElementById('l2').scrollIntoView({behavior:'smooth'});
-}
-
-document.addEventListener('keydown',function(e){
-  var layer=document.querySelector('.layer.active');
-  if(!layer||layer.id!=='l2')return;
-  var k=parseInt(e.key);
-  if(k>=1&&k<=4){
-    for(var i=0;i<QORDER.length;i++){
-      if(answered[QORDER[i]]===undefined){
-        var opts=document.querySelectorAll('#'+QORDER[i]+' .q-opt:not(.disabled)');
-        if(opts[k-1])opts[k-1].click();break;
-      }
-    }
-  }
-  var wrap=document.getElementById('sdq-wrap');
-  if(!wrap)return;
-  var btns=wrap.querySelectorAll('.sd-btn');
-  if(e.key==='0'&&btns[0])btns[0].click();
-  if(e.key==='1'&&btns[1])btns[1].click();
-  if(e.key==='2'&&btns[2])btns[2].click();
-});
-
-function checkFitb(inputId,fbId,answer,key){
-  var inp=document.getElementById(inputId);
-  var fb=document.getElementById(fbId);
-  if(!inp||inp.disabled)return;
-  var val=inp.value.trim().toLowerCase();
-  var btn=inp.parentElement.querySelector('.fitb-btn');
-  if(!val)return;
-  inp.disabled=true;if(btn)btn.disabled=true;
-  fb.classList.add('show');
-  var ok=val===answer.toLowerCase();
-  inp.classList.add(ok?'ok':'fail');fb.classList.add(ok?'ok':'fail');
-  var exp=FITB[key]||'';
-  fb.innerHTML=ok?'✓ Correct: <strong>'+answer+'</strong>'+(exp?' — '+exp:''):'✗ Your answer: <strong>'+(inp.value.trim()||'—')+'</strong> · Correct: <strong>'+answer+'</strong>'+(exp?' — '+exp:'');
-}
-
-function toggleReveal(card){
-  var isOpen=card.classList.contains('open');
-  card.classList.toggle('open');
-  card.setAttribute('aria-expanded',!isOpen?'true':'false');
-}
-function showErrFix(id,btn){
-  document.getElementById(id).classList.add('show');
-  if(btn){btn.setAttribute('aria-expanded','true');btn.style.display='none';}
-}
-
-var drillAnswered={},drillCorrect=0,drillTotal=5;
-function svAns(el,id,isCorrect,correctForm){
-  if(drillAnswered[id])return;
-  drillAnswered[id]=true;if(isCorrect)drillCorrect++;
-  var opts=el.closest('.sv-opts').querySelectorAll('.sv-opt');
-  opts.forEach(function(o){o.style.pointerEvents='none'});
-  var fb=document.getElementById(id+'fb');
-  if(isCorrect){el.classList.add('sv-correct');if(fb){fb.className='sv-fb ok show';fb.innerHTML='✓ Točno! <strong>'+correctForm+'</strong>';}}
-  else{el.classList.add('sv-wrong');opts.forEach(function(o){if(o!==el)o.classList.add('sv-reveal');});if(fb){fb.className='sv-fb no show';fb.innerHTML='✗ Netočno. Točno: <strong>'+correctForm+'</strong>';}}
-  if(Object.keys(drillAnswered).length===drillTotal){
-    var box=document.getElementById('sv-score-box');
-    if(box){
-      document.getElementById('sv-score-num').textContent=drillCorrect+'/'+drillTotal;
-      document.getElementById('sv-score-lbl').textContent=drillCorrect===5?'Savršen! 🎉':drillCorrect>=4?'Odlično!':drillCorrect>=3?'Dobro — ponovi C1 vs C2.':'Vrati se na formule.';
+      document.getElementById('sv-score-lbl').textContent=drillCorrect===5?'Savršeno! 🎉':drillCorrect>=4?'Odlično!':drillCorrect>=3?'Dobro — ponovi C1 vs C2.':'Vrati se na formule.';
       box.classList.add('show');
     }
   }
@@ -1988,7 +1801,7 @@ function openDiscereModal(){var m=document.getElementById('disc-modal');if(m)m.c
 function closeDiscModal(){var m=document.getElementById('disc-modal');if(m)m.classList.remove('show');}
 function goCheckout(){
   closePwModal();closeDiscModal();
-  if(window.parent&&window.parent!==window){window.parent.postMessage({type:'maturiraj:navigateUrl',url:'/pro'},'*');}
+  window.postMessage({type:'maturiraj:navigateUrl',url:'/pro'},window.location.origin);
 }
 document.addEventListener('keydown',function(e){if(e.key==='Escape'){closePwModal();closeDiscModal();}});
 `;

@@ -6,7 +6,7 @@ import { getMissingSubjectIds } from '@/lib/data/subjectCategories'
 // files (55 MB) upfront, causing 10-30s compile delay on first visit.
 
 const HrvatskiViewer = dynamic(() => import('./hrv/HrvatskiViewer'), { ssr: false })
-const KemijaViewer = dynamic(() => import('./kem/KemijaViewer'), { ssr: false })
+const KemijaPredmet = dynamic(() => import('./kem/KemijaPredmet'), { ssr: false })
 const EngleskiViewer = dynamic(() => import('./eng/EngleskiViewer'), { ssr: false })
 const SociologijaViewer = dynamic(() => import('./soc/SociologijaViewer'), { ssr: false })
 const MatematikaViewer = dynamic(() => import('./mat/MatematikaViewer'), { ssr: false })
@@ -16,7 +16,7 @@ const BasicSubjectViewer = dynamic(() => import('./fallback/BasicSubjectViewer')
 const SUBJECT_VIEWERS = {
   hrv: HrvatskiViewer,
   mat: MatematikaViewer,
-  kem: KemijaViewer,
+  kem: KemijaPredmet,
   eng: EngleskiViewer,
   soc: SociologijaViewer,
   // Predmeti generirani preko scripts/gen-skripta.mjs (vidi lib/data/subjectCategories.js)

@@ -1,0 +1,297 @@
+// K-D06 · Empirijske formule i plinski zakoni.
+// Tekst, primjeri i zadatci su autorski.
+const poglavlje = {
+  broj: 6,
+  oznaka: 'K-D06',
+  naslov: 'Empirijske formule i plinski zakoni',
+  uvod: 'Laboratorijska analiza ne ispiše formulu spoja, nego mase i udjele. U ovom poglavlju učiš kako iz tih brojeva dobiti empirijsku i molekulsku formulu, a zatim kako jednadžbom stanja idealnoga plina i Daltonovim zakonom povezati tlak, volumen, temperaturu i množinu plinova.',
+  trajanje: '80 min',
+
+  dijagnostika: [
+    { q: 'Molekulska formula benzena je C₆H₆. Koja mu je empirijska formula?', o: ['CH', 'C₂H₂', 'C₃H₃', 'C₆H₆'], t: 0, exp: 'Empirijska formula daje najmanji cjelobrojni omjer atoma. Omjer 6 : 6 krati se na 1 : 1, pa je to CH.', lekcija: 'empirijska' },
+    { q: 'Što uz empirijsku formulu moraš znati da bi odredio ili odredila molekulsku?', o: ['boju spoja', 'molarnu masu spoja', 'masu uzorka za analizu', 'temperaturu tališta'], t: 1, exp: 'Molarna masa pokazuje koliko se puta empirijska jedinica ponavlja u molekuli.', lekcija: 'molekulska' },
+    { q: 'U kojoj se jedinici temperatura uvrštava u jednadžbu pV = nRT?', o: ['u stupnjevima Celzijevima', 'u stupnjevima Fahrenheitovima', 'u kelvinima', 'u džulima'], t: 2, exp: 'U plinske zakone uvrštava se termodinamička temperatura: T/K = t/°C + 273,15.', lekcija: 'jednadzba' },
+    { q: 'Plinu stalne množine pri stalnoj temperaturi prepolovi se volumen. Što se događa s tlakom?', o: ['Prepolovi se.', 'Ostane jednak.', 'Poveća se četiri puta.', 'Udvostruči se.'], t: 3, exp: 'Pri stalnim n i T umnožak pV je stalan, pa dvostruko manji volumen znači dvostruko veći tlak.', lekcija: 'jednadzba' },
+    { q: 'U posudi su dva plina koji međusobno ne reagiraju, s parcijalnim tlakovima 30 kPa i 70 kPa. Koliki je ukupni tlak?', o: ['40 kPa', '50 kPa', '100 kPa', '2100 kPa'], t: 2, exp: 'Prema Daltonovu zakonu parcijalni se tlakovi zbrajaju: 30 kPa + 70 kPa = 100 kPa.', lekcija: 'dalton' },
+  ],
+
+  lekcije: [
+    {
+      id: 'empirijska',
+      naslov: 'Empirijska formula iz sastava spoja',
+      pokriva: ['KEM-11-004'],
+      blokovi: [
+        { p: '**Empirijska formula** pokazuje najmanji cjelobrojni omjer brojeva atoma u spoju. **Molekulska formula** pokazuje koliko je atoma svakog elementa stvarno u jednoj molekuli. Za vodikov peroksid molekulska je formula H₂O₂, a empirijska HO.' },
+        { p: 'Kemijska analiza najčešće daje **masene udjele** elemenata ili mase elemenata u uzorku. Formula pak govori o broju atoma, dakle o **množinama**. Zato se svaka masa najprije dijeli molarnom masom atoma: n = m / M.' },
+        { tablica: { naslov: 'Postupak', zaglavlje: ['Korak', 'Što radiš', 'Na što paziš'], redci: [
+          ['1. mase', 'uzmi 100 g spoja, pa je postotak brojčano jednak masi u gramima', 'udjeli moraju zajedno dati 100 %; razlika do 100 % može biti element koji nije izravno određen'],
+          ['2. množine', 'svaku masu podijeli molarnom masom elementa', 'i za kisik, dušik ili vodik uzmi M atoma, ne molekule'],
+          ['3. omjer', 'sve množine podijeli najmanjom', 'zadrži barem tri značajne znamenke'],
+          ['4. cijeli brojevi', 'ako treba, sve pomnoži istim malim brojem', '1,5 množi s 2; 1,33 ili 1,67 s 3; 1,25 ili 1,75 s 4'],
+        ] } },
+        { kljuc: ['Lanac računa', 'maseni udio → masa u 100 g → množina atoma → omjer množina → empirijska formula'] },
+        { primjer: {
+          id: 'pr-empirijska', pokriva: ['KEM-11-004'],
+          q: 'Analizom željezova oksida dobiveno je w(Fe) = 69,94 %, a ostatak je kisik. Odredi empirijsku formulu. M(Fe) = 55,85 g/mol, M(O) = 16,00 g/mol.',
+          koraci: [
+            'U 100 g oksida ima 69,94 g željeza i 100 − 69,94 = 30,06 g kisika.',
+            'n(Fe) = 69,94 / 55,85 = 1,252 mol; n(O) = 30,06 / 16,00 = 1,879 mol.',
+            'Podijeli manjom množinom: Fe : O = 1 : 1,50.',
+            'Omjer pomnoži s 2: Fe : O = 2 : 3.',
+          ],
+          odgovor: 'Empirijska formula je Fe₂O₃.',
+        } },
+        { greske: ['„Omjer masenih udjela jest omjer atoma.” Atomi različitih elemenata nemaju jednaku masu, pa mase najprije pretvori u množine.', '„1,5 zaokružim na 2.” Zaokružuje se samo mala pogreška mjerenja, primjerice 1,99 na 2. Omjer 1 : 1,5 znači 2 : 3.'] },
+        { provjera: { q: 'Omjer množina u spoju je n(C) : n(H) = 1 : 1,33. Koja je empirijska formula?', o: ['CH', 'C₄H₃', 'C₂H₃', 'C₃H₄'], t: 3, exp: 'Broj 1,33 odgovara četirima trećinama. Množenjem s 3 dobiva se C : H = 3 : 4.' } },
+      ],
+    },
+    {
+      id: 'molekulska',
+      naslov: 'Od empirijske do molekulske formule',
+      pokriva: ['KEM-11-004'],
+      blokovi: [
+        { p: 'Različiti spojevi mogu imati istu empirijsku formulu. Formaldehid CH₂O, octena kiselina C₂H₄O₂ i glukoza C₆H₁₂O₆ imaju jednake masene udjele elemenata, pa ih sama elementarna analiza ne razlikuje. Treba još **molarna masa**, izmjerena primjerice iz podataka o plinu ili spektrometrijom masa.' },
+        { p: 'Molekulska formula višekratnik je empirijske, a koliki je taj višekratnik, pokazuje broj **k**. Svaki se indeks empirijske formule množi s njim. Ionski spojevi i kristalne mreže nemaju molekule, pa se za njih, primjerice za NaCl ili SiO₂, piše samo formulska jedinka.' },
+        { formula: { naziv: 'Od empirijske do molekulske formule', izraz: 'k = M(spoja) / M(empirijske jedinice)', velicine: [['k', 'broj empirijskih jedinica u molekuli', ''], ['M(spoja)', 'molarna masa spoja', 'g/mol'], ['M(empirijske jedinice)', 'zbroj molarnih masa atoma u empirijskoj formuli', 'g/mol']], uvjet: 'k mora biti prirodan broj, uz malo odstupanje zbog pogreške mjerenja' } },
+        { primjer: {
+          id: 'pr-molekulska', pokriva: ['KEM-11-004'],
+          q: 'Spoj sadrži 40,00 % C, 6,71 % H i 53,29 % O po masi, a molarna mu je masa 180 g/mol. Odredi empirijsku i molekulsku formulu. M(C) = 12,01, M(H) = 1,008, M(O) = 16,00 g/mol.',
+          koraci: [
+            'U 100 g spoja: n(C) = 40,00 / 12,01 = 3,33 mol; n(H) = 6,71 / 1,008 = 6,66 mol; n(O) = 53,29 / 16,00 = 3,33 mol.',
+            'Omjer C : H : O = 1 : 2 : 1, pa je empirijska formula CH₂O.',
+            'M(CH₂O) = 12,01 + 2 · 1,008 + 16,00 = 30,03 g/mol.',
+            'k = 180 / 30,03 ≈ 6, pa se svaki indeks množi sa 6.',
+          ],
+          odgovor: 'Empirijska formula je CH₂O, a molekulska C₆H₁₂O₆.',
+        } },
+        { p: 'Organski se spojevi često analiziraju **izgaranjem**. Poznata masa uzorka potpuno izgori u kisiku. Sav ugljik iz uzorka prijeđe u CO₂, a sav vodik u H₂O. Proizvodi se hvataju i važu.' },
+        { tablica: { zaglavlje: ['Element', 'Kako ga dobiješ', 'Zašto tako'], redci: [
+          ['C', 'n(C) = n(CO₂) = m(CO₂) / 44,01 g/mol', 'jedna molekula CO₂ ima jedan atom C'],
+          ['H', 'n(H) = 2 · m(H₂O) / 18,02 g/mol', 'jedna molekula H₂O ima dva atoma H'],
+          ['O', 'm(O) = m(uzorka) − m(C) − m(H)', 'kisik u proizvodima dolazi i iz zraka ili boce, pa se ne može izravno očitati'],
+        ] } },
+        { primjer: {
+          id: 'pr-izgaranje', pokriva: ['KEM-11-004'],
+          q: 'Potpunim izgaranjem 1,50 g spoja koji sadrži samo C, H i O nastalo je 2,20 g CO₂ i 0,900 g H₂O. Molarna masa spoja je 60,0 g/mol. Odredi molekulsku formulu.',
+          koraci: [
+            'n(C) = n(CO₂) = 2,20 / 44,01 = 0,0500 mol, pa je m(C) = 0,0500 · 12,01 = 0,600 g.',
+            'n(H) = 2 · 0,900 / 18,02 = 0,0999 mol, pa je m(H) = 0,0999 · 1,008 = 0,101 g.',
+            'm(O) = 1,50 − 0,600 − 0,101 = 0,799 g, pa je n(O) = 0,799 / 16,00 = 0,0499 mol.',
+            'C : H : O ≈ 1 : 2 : 1. Empirijska formula je CH₂O, s molarnom masom 30,03 g/mol.',
+            'k = 60,0 / 30,03 ≈ 2.',
+          ],
+          odgovor: 'Molekulska formula je C₂H₄O₂. Ona sama ne kaže kako su atomi povezani, pa joj odgovara više spojeva, među njima i octena kiselina.',
+        } },
+        { savjet: ['Provjeri na kraju', 'Izračunaj molarnu masu dobivene molekulske formule i usporedi je sa zadanom. Ako se ne slažu, provjeri množinu vodika i masu kisika.'] },
+        { provjera: { q: 'Empirijska formula spoja je NO₂, a molarna masa 92 g/mol. Koja je molekulska formula? M(N) = 14, M(O) = 16 g/mol.', o: ['NO₂', 'N₂O₄', 'N₂O', 'N₄O₈'], t: 1, exp: 'M(NO₂) = 46 g/mol, a 92 / 46 = 2. Oba se indeksa množe s 2.' } },
+      ],
+    },
+    {
+      id: 'jednadzba',
+      naslov: 'Jednadžba stanja idealnoga plina',
+      pokriva: ['KEM-11-006'],
+      blokovi: [
+        { p: '**Idealni plin** je model: čestice su toliko male u odnosu na razmake da se njihov vlastiti volumen zanemaruje, a među njima nema privlačenja ni odbijanja osim pri sudarima. Stvarni plinovi ponašaju se približno tako pri dovoljno niskom tlaku i visokoj temperaturi, daleko od ukapljivanja.' },
+        { formula: { naziv: 'Jednadžba stanja idealnoga plina', izraz: 'pV = nRT', velicine: [['p', 'tlak', 'Pa ili kPa'], ['V', 'volumen', 'm³ uz Pa, dm³ uz kPa'], ['n', 'množina plina', 'mol'], ['R', 'opća plinska konstanta, 8,314', 'J K⁻¹ mol⁻¹ = kPa dm³ K⁻¹ mol⁻¹'], ['T', 'termodinamička temperatura', 'K']], uvjet: 'za idealni plin; stvarni ga plin dobro slijedi pri niskom tlaku i visokoj temperaturi' } },
+        { tablica: { zaglavlje: ['Veličina', 'Jedinice koje idu zajedno s R = 8,314', 'Pretvorba'], redci: [
+          ['tlak, p', 'Pa uz m³, ili kPa uz dm³', '1 bar = 100 kPa; 1 atm = 101,325 kPa'],
+          ['volumen, V', 'm³ uz Pa, ili dm³ uz kPa', '1 dm³ = 1 L = 0,001 m³; 1 cm³ = 0,001 dm³'],
+          ['množina, n', 'mol', 'n = m / M'],
+          ['temperatura, T', 'K', 'T/K = t/°C + 273,15'],
+        ] } },
+        { p: 'Iz jednadžbe slijede odnosi za zadanu količinu plina. Pri stalnoj temperaturi p i V obrnuto su razmjerni. Pri stalnom tlaku V je razmjeran s T, a pri stalnom volumenu p je razmjeran s T. Ako se mijenja više veličina, a n ostaje isti, vrijedi **p₁V₁ / T₁ = p₂V₂ / T₂**.' },
+        { p: 'Uvrstiš li u jednadžbu stanja n = m / M i gustoću ρ = m / V, možeš iz mjerenja na plinu odrediti molarnu masu, a time i molekulsku formulu.' },
+        { formula: { naziv: 'Molarna masa plina', izraz: 'M = mRT / (pV) = ρRT / p', velicine: [['M', 'molarna masa plina', 'g/mol'], ['m', 'masa plina', 'g'], ['ρ', 'gustoća plina', 'g/dm³'], ['p', 'tlak', 'kPa'], ['V', 'volumen', 'dm³'], ['T', 'termodinamička temperatura', 'K']], uvjet: 'R = 8,314 kPa dm³ K⁻¹ mol⁻¹, uz navedene jedinice' } },
+        { p: 'Poznati molarni volumen 22,4 dm³/mol samo je poseban slučaj iste jednadžbe, pri 0 °C i 101,325 kPa. Pri drugim uvjetima ne smiješ ga upotrijebiti.' },
+        { primjer: {
+          id: 'pr-volumen', pokriva: ['KEM-11-006'],
+          q: 'Koliki volumen zauzima 8,00 g kisika pri 25 °C i 100 kPa? M(O₂) = 32,00 g/mol.',
+          koraci: [
+            'n = 8,00 / 32,00 = 0,250 mol.',
+            'T = 25 + 273,15 = 298,15 K.',
+            'V = nRT / p = 0,250 · 8,314 · 298,15 / 100 = 6,20 dm³.',
+          ],
+          odgovor: 'V ≈ 6,20 dm³.',
+        } },
+        { primjer: {
+          id: 'pr-molarna', pokriva: ['KEM-11-006', 'KEM-11-004'],
+          q: 'Plinoviti ugljikovodik ima empirijsku formulu C₃H₈. Uzorak mase 1,32 g zauzima 0,750 dm³ pri 27 °C i 99,8 kPa. Odredi molarnu masu i molekulsku formulu.',
+          koraci: [
+            'T = 27 + 273,15 = 300,15 K.',
+            'n = pV / (RT) = 99,8 · 0,750 / (8,314 · 300,15) = 0,0300 mol.',
+            'M = m / n = 1,32 / 0,0300 = 44,0 g/mol.',
+            'M(C₃H₈) = 44,1 g/mol, pa je k = 1.',
+          ],
+          odgovor: 'M ≈ 44,0 g/mol, a molekulska je formula C₃H₈ (propan).',
+        } },
+        { greske: ['„Ako se temperatura povisi s 20 °C na 40 °C, tlak se udvostruči.” U kelvinima je to porast s 293 K na 313 K, dakle tek oko 7 %.', '„Tlak je u kPa, a volumen može ostati u cm³.” Uz R = 8,314 i kPa volumen mora biti u dm³.'] },
+        { provjera: { q: 'Plin u zatvorenoj krutoj posudi zagrije se s 300 K na 450 K. Kako se mijenja tlak?', o: ['Poveća se 1,5 puta.', 'Smanji se 1,5 puta.', 'Poveća se za 150 kPa.', 'Ostane nepromijenjen.'], t: 0, exp: 'Volumen i množina su stalni, pa je p razmjeran s T: 450 / 300 = 1,5.' } },
+      ],
+    },
+    {
+      id: 'dalton',
+      naslov: 'Smjese plinova i Daltonov zakon',
+      pokriva: ['KEM-11-006'],
+      blokovi: [
+        { p: '**Parcijalni tlak** sastojka tlak je koji bi taj plin imao da sam zauzima cijeli volumen smjese pri istoj temperaturi. **Daltonov zakon** kaže da je ukupni tlak smjese jednak zbroju parcijalnih tlakova.' },
+        { formula: { naziv: 'Daltonov zakon', izraz: 'p = p₁ + p₂ + p₃ + …', velicine: [['p', 'ukupni tlak smjese', 'kPa'], ['p₁, p₂, p₃', 'parcijalni tlakovi sastojaka', 'kPa']], uvjet: 'za smjesu idealnih plinova koji međusobno ne reagiraju' } },
+        { p: 'Za svaki sastojak vrijedi pᵢV = nᵢRT. Podijeliš li to s pV = nRT za cijelu smjesu, dobivaš vezu parcijalnoga tlaka i množinskoga udjela. Parcijalni tlak ovisi o broju čestica, a ne o njihovoj masi.' },
+        { formula: { naziv: 'Parcijalni tlak sastojka', izraz: 'pᵢ = xᵢ · p', velicine: [['pᵢ', 'parcijalni tlak sastojka', 'kPa'], ['xᵢ', 'množinski udio sastojka, xᵢ = nᵢ / n', ''], ['p', 'ukupni tlak smjese', 'kPa']] } },
+        { primjer: {
+          id: 'pr-dalton', pokriva: ['KEM-11-006'],
+          q: 'U spremniku od 10,0 dm³ pri 27 °C nalazi se 0,200 mol dušika i 0,300 mol helija. Izračunaj ukupni i parcijalne tlakove.',
+          koraci: [
+            'Ukupna množina: n = 0,200 + 0,300 = 0,500 mol.',
+            'p = nRT / V = 0,500 · 8,314 · 300,15 / 10,0 = 124,8 kPa ≈ 125 kPa.',
+            'x(N₂) = 0,200 / 0,500 = 0,400, pa je p(N₂) = 0,400 · 124,8 = 49,9 kPa.',
+            'p(He) = 124,8 − 49,9 = 74,9 kPa.',
+          ],
+          odgovor: 'p ≈ 125 kPa, p(N₂) ≈ 49,9 kPa i p(He) ≈ 74,9 kPa.',
+        } },
+        { p: 'Plin koji je slabo topljiv u vodi često se skuplja **nad vodom**. Tada u posudi uz njega ima i vodene pare, pa je p(plina) = p(ukupni) − p(H₂O). Tlak zasićene vodene pare ovisi o temperaturi i uzima se iz tablice ili zadatka. Ukupni tlak jednak je vanjskom kad su razine vode u posudi i izvan nje izjednačene.' },
+        { primjer: {
+          id: 'pr-voda', pokriva: ['KEM-11-006'],
+          q: 'Nad vodom je skupljeno 0,250 dm³ vodika pri 25 °C i ukupnom tlaku 101,3 kPa. Tlak vodene pare pri 25 °C je 3,17 kPa. Izračunaj množinu i masu vodika. M(H₂) = 2,016 g/mol.',
+          koraci: [
+            'p(H₂) = 101,3 − 3,17 = 98,1 kPa.',
+            'n = p(H₂)V / (RT) = 98,1 · 0,250 / (8,314 · 298,15) = 0,00990 mol.',
+            'm = n · M = 0,00990 · 2,016 = 0,0200 g.',
+          ],
+          odgovor: 'Skupljeno je približno 9,90 mmol, odnosno 20,0 mg vodika.',
+        } },
+        { pokus: { naslov: 'množina vodika skupljenoga nad vodom', cilj: 'Provjeriti slaže li se množina vodika izračunana iz jednadžbe stanja s množinom izračunanom iz mase magnezija.', hipoteza: 'Iz reakcije Mg + 2 HCl → MgCl₂ + H₂ slijedi da su množine magnezija i vodika jednake.', postupak: ['Stavi zaštitne naočale i rukavice, a otvoreni plamen drži podalje jer je vodik zapaljiv.', 'Izvaži približno 0,024 g magnezijeve vrpce.', 'Magnezij stavi u suvišak razrijeđene klorovodične kiseline i odmah zatvori posudu čepom s odvodnom cijevi.', 'Plin skupljaj u graduiranoj cijevi ispunjenoj vodom i uronjenoj u kadicu.', 'Kad razvijanje plina prestane, izjednači razine vode u cijevi i kadici pa očitaj volumen, temperaturu i vanjski tlak.'], rezultat: 'Primjer mjerenja: iz 0,0240 g magnezija pri 25 °C i 101,3 kPa skupljeno je 25,0 cm³ plina.', zakljucak: 'p(H₂) = 101,3 − 3,17 = 98,1 kPa, pa je n(H₂) = 98,1 · 0,0250 / (8,314 · 298,15) = 0,989 mmol. Iz mase magnezija slijedi 0,0240 / 24,31 = 0,987 mmol. Množine se slažu unutar pogreške mjerenja.' } },
+        { greske: ['„Teži plin u smjesi ima veći parcijalni tlak.” Pri istoj množini, volumenu i temperaturi parcijalni su tlakovi jednaki.', '„Maseni udio smijem uvrstiti u pᵢ = xᵢ · p.” U taj izraz ide samo množinski udio; mase najprije pretvori u množine.'] },
+        { provjera: { q: 'Smjesa sadrži 2 mol argona i 6 mol neona pri ukupnom tlaku 200 kPa. Koliki je parcijalni tlak argona?', o: ['25 kPa', '67 kPa', '150 kPa', '50 kPa'], t: 3, exp: 'x(Ar) = 2 / 8 = 0,25, pa je p(Ar) = 0,25 · 200 kPa = 50 kPa.' } },
+      ],
+    },
+  ],
+
+  kartice: [
+    ['empirijska formula', 'najmanji cjelobrojni omjer brojeva atoma u spoju'],
+    ['molekulska formula', 'stvaran broj atoma svakog elementa u jednoj molekuli'],
+    ['broj k', 'molarna masa spoja podijeljena molarnom masom empirijske jedinice'],
+    ['ugljik pri analizi izgaranjem', 'n(C) = n(CO₂)'],
+    ['vodik pri analizi izgaranjem', 'n(H) = 2 · n(H₂O)'],
+    ['kisik pri analizi izgaranjem', 'masa uzorka umanjena za mase ostalih elemenata'],
+    ['jednadžba stanja idealnoga plina', 'pV = nRT'],
+    ['opća plinska konstanta', 'R = 8,314 J K⁻¹ mol⁻¹'],
+    ['termodinamička temperatura', 'T/K = t/°C + 273,15'],
+    ['molarna masa iz gustoće plina', 'M = ρRT / p'],
+    ['Daltonov zakon', 'ukupni tlak jednak je zbroju parcijalnih tlakova'],
+    ['parcijalni tlak sastojka', 'pᵢ = xᵢ · p'],
+    ['plin skupljen nad vodom', 'p(plina) = p(ukupni) − p(H₂O)'],
+  ],
+
+  vjezbe: [
+    {
+      id: 'v-postupak', vrsta: 'poredaj', naslov: 'Od postotaka do molekulske formule', pokriva: ['KEM-11-004'],
+      q: 'Poredaj korake određivanja molekulske formule iz masenih udjela i molarne mase.',
+      niz: ['zamisli uzorak od 100 g', 'mase elemenata pretvori u množine', 'sve množine podijeli najmanjom', 'omjer svedi na cijele brojeve', 'izračunaj k iz molarnih masa', 'indekse empirijske formule pomnoži s k'],
+      exp: 'Uzorak od 100 g pretvara postotke u grame. Omjer množina daje empirijsku formulu, a tek usporedba molarnih masa daje molekulsku.',
+    },
+    {
+      id: 'v-formule', vrsta: 'razvrstaj', naslov: 'Koja je empirijska formula?', pokriva: ['KEM-11-004'],
+      q: 'Svakoj molekulskoj formuli pridruži empirijsku.',
+      skupine: ['CH', 'CH₂', 'CH₂O'],
+      stavke: [
+        ['C₂H₂ (etin)', 0, 'Omjer 2 : 2 krati se na 1 : 1.'],
+        ['C₄H₈ (buten)', 1, 'Omjer 4 : 8 krati se na 1 : 2.'],
+        ['C₂H₄O₂ (octena kiselina)', 2, 'Omjer 2 : 4 : 2 krati se na 1 : 2 : 1.'],
+        ['C₆H₆ (benzen)', 0, 'Omjer 6 : 6 krati se na 1 : 1.'],
+        ['C₃H₆O₃ (mliječna kiselina)', 2, 'Omjer 3 : 6 : 3 krati se na 1 : 2 : 1.'],
+        ['C₃H₆ (propen)', 1, 'Omjer 3 : 6 krati se na 1 : 2.'],
+      ],
+    },
+    {
+      id: 'v-izgaranje', vrsta: 'racun', naslov: 'Analiza izgaranjem', pokriva: ['KEM-11-004'],
+      q: 'Izgaranjem 1,20 g spoja koji sadrži C, H i O nastalo je 2,64 g CO₂ i 1,44 g H₂O. U empirijskoj formuli je jedan atom O. Odredi mase ugljika i kisika u uzorku te brojeve atoma C i H. M(CO₂) = 44,01, M(H₂O) = 18,02, M(C) = 12,01, M(H) = 1,008, M(O) = 16,00 g/mol.',
+      polja: [['m(C)', 0.72, 'g', 0.02], ['m(O)', 0.32, 'g', 0.03], ['broj atoma C', 3, '', 0], ['broj atoma H', 8, '', 0]],
+      koraci: [
+        'n(C) = 2,64 / 44,01 = 0,0600 mol; m(C) = 0,720 g.',
+        'n(H) = 2 · 1,44 / 18,02 = 0,160 mol; m(H) = 0,161 g.',
+        'm(O) = 1,20 − 0,720 − 0,161 = 0,319 g; n(O) = 0,0199 mol.',
+        'C : H : O ≈ 3 : 8 : 1.',
+      ],
+      exp: 'Empirijska formula je C₃H₈O. Kisik se dobiva iz razlike masa jer dio kisika u CO₂ i H₂O potječe iz plina za izgaranje.',
+    },
+    {
+      id: 'v-stanje', vrsta: 'racun', naslov: 'Promjena stanja plina', pokriva: ['KEM-11-006'],
+      q: 'Plin zauzima 2,00 dm³ pri 20 °C i 100 kPa. Koliki volumen ima pri 80 °C i 150 kPa? Množina plina ne mijenja se.',
+      polja: [['V₂', 1.61, 'dm³', 0.01]],
+      koraci: ['T₁ = 293,15 K; T₂ = 353,15 K.', 'V₂ = V₁ · (p₁ / p₂) · (T₂ / T₁).', 'V₂ = 2,00 · (100 / 150) · (353,15 / 293,15) = 1,61 dm³.'],
+      exp: 'Veći tlak smanjuje volumen, a viša temperatura povećava ga. U ovom slučaju jači je učinak tlaka.',
+    },
+    {
+      id: 'v-smjesa', vrsta: 'racun', naslov: 'Smjesa kisika i dušika', pokriva: ['KEM-11-006'],
+      q: 'U posudi od 20,0 dm³ pri 300 K nalazi se 8,00 g O₂ i 21,0 g N₂. Izračunaj množinski udio kisika, ukupni tlak i parcijalni tlak kisika. M(O₂) = 32,00, M(N₂) = 28,02 g/mol.',
+      polja: [['x(O₂)', 0.25, '', 0.01], ['p', 125, 'kPa', 0.01], ['p(O₂)', 31.2, 'kPa', 0.01]],
+      koraci: ['n(O₂) = 0,250 mol; n(N₂) = 0,749 mol; n = 0,999 mol.', 'x(O₂) = 0,250 / 0,999 = 0,250.', 'p = 0,999 · 8,314 · 300 / 20,0 = 125 kPa.', 'p(O₂) = 0,250 · 125 = 31,2 kPa.'],
+      exp: 'Maseni udio kisika bio bi 8 / 29, a u Daltonov zakon ulazi množinski udio.',
+    },
+    {
+      id: 'v-ovisnost', vrsta: 'razvrstaj', naslov: 'Raste, pada ili ostaje isto?', pokriva: ['KEM-11-006'],
+      q: 'Odredi što se događa s ukupnim tlakom idealnoga plina.',
+      skupine: ['raste', 'pada', 'ostaje isti'],
+      stavke: [
+        ['zagrijavanje u krutoj zatvorenoj posudi', 0, 'Pri stalnim n i V tlak je razmjeran s T.'],
+        ['povećanje volumena pri stalnoj temperaturi', 1, 'Pri stalnim n i T tlak je obrnuto razmjeran volumenu.'],
+        ['dodavanje argona u krutu posudu pri stalnoj temperaturi', 0, 'Ukupna množina raste, pa raste i ukupni tlak.'],
+        ['zamjena 1 mol helija s 1 mol argona pri istim V i T', 2, 'Tlak ovisi o broju čestica, a ne o njihovoj masi.'],
+        ['hlađenje krute zatvorene posude', 1, 'Niža temperatura pri stalnom volumenu znači niži tlak.'],
+      ],
+    },
+    {
+      id: 'v-analiza', vrsta: 'otvoreni', naslov: 'Zašto analiza nije dovoljna?', pokriva: ['KEM-11-004'],
+      q: 'Dva spoja imaju jednake masene udjele C, H i O, a različita svojstva. Objasni kako je to moguće i koji ti podatak treba da dobiješ molekulsku formulu.',
+      kriteriji: [
+        'Jednaki maseni udjeli znače jednak omjer atoma, dakle istu empirijsku formulu.',
+        'Molekulske formule mogu biti različiti višekratnici iste empirijske, ili su uz istu molekulsku formulu atomi drukčije povezani.',
+        'Za molekulsku formulu potrebna je molarna masa spoja.',
+      ],
+      ogledni: 'Jednaki maseni udjeli daju isti omjer atoma, pa spojevi imaju istu empirijsku formulu, primjerice CH₂O. Jedan može biti CH₂O, a drugi C₂H₄O₂. Uz poznatu molarnu masu izračunam k i molekulsku formulu. Ako je i ona jednaka, spojevi su izomeri i razlikuju se povezanošću atoma.',
+    },
+    {
+      id: 'v-para', vrsta: 'otvoreni', naslov: 'Zaboravljena vodena para', pokriva: ['KEM-11-006'],
+      q: 'Netko računa množinu kisika skupljenog nad vodom tako da u pV = nRT uvrsti ukupni tlak. Je li dobivena množina prevelika ili premala? Objasni i predloži ispravak.',
+      kriteriji: [
+        'Dobivena množina kisika je prevelika.',
+        'Ukupni tlak zbroj je parcijalnih tlakova kisika i vodene pare.',
+        'Ispravak: od ukupnoga tlaka oduzeti tlak vodene pare pri temperaturi pokusa.',
+      ],
+      ogledni: 'Množina ispada prevelika. Ukupni je tlak prema Daltonovu zakonu zbroj p(O₂) i p(H₂O), pa uvrštavanjem ukupnoga tlaka i molekule vode pribrajam kisiku. Treba izračunati p(O₂) = p(ukupni) − p(H₂O) i tek njega uvrstiti u jednadžbu.',
+    },
+  ],
+
+  kviz: [
+    { pokriva: ['KEM-11-004'], q: 'Spoj sadrži 85,63 % C i 14,37 % H po masi. Koja je empirijska formula? M(C) = 12,01, M(H) = 1,008 g/mol.', o: ['CH₂', 'CH', 'CH₃', 'C₆H'], t: 0, exp: 'n(C) = 7,13 mol i n(H) = 14,26 mol u 100 g, pa je omjer 1 : 2.' },
+    { pokriva: ['KEM-11-004'], q: 'Oksid fosfora ima empirijsku formulu P₂O₅ i molarnu masu 284 g/mol. Koja je molekulska formula? M(P) = 31, M(O) = 16 g/mol.', o: ['P₂O₅', 'P₄O₁₀', 'P₂O₃', 'P₄O₆'], t: 1, exp: 'M(P₂O₅) = 142 g/mol, a 284 / 142 = 2.' },
+    { pokriva: ['KEM-11-004'], q: 'Izgaranjem uzorka ugljikovodika nastalo je 0,30 mol CO₂ i 0,40 mol H₂O. Koja je empirijska formula?', o: ['C₃H₄', 'CH₄', 'C₃H₈', 'C₄H₃'], t: 2, exp: 'n(C) = 0,30 mol, a n(H) = 2 · 0,40 = 0,80 mol. Omjer 3 : 8 daje C₃H₈.' },
+    { pokriva: ['KEM-11-004'], q: 'Zašto se masa kisika pri analizi izgaranjem računa iz razlike?', o: ['Jer kisik ne ulazi ni u jedan od nastalih proizvoda.', 'Jer je molarna masa kisika u spojevima nepoznata.', 'Jer se kisik iz uzorka pri izgaranju pretvara u dušik.', 'Jer kisik u proizvodima potječe i iz plina za izgaranje.'], t: 3, exp: 'Kisik u CO₂ i H₂O dijelom dolazi iz uzorka, a dijelom iz dovedenoga kisika, pa se ta dva udjela ne mogu razlikovati vaganjem.' },
+    { pokriva: ['KEM-11-004'], q: 'Spoj sadrži 50,0 % S i 50,0 % O po masi. Koja je njegova empirijska formula? M(S) = 32, M(O) = 16 g/mol.', o: ['SO₂', 'SO', 'S₂O', 'SO₃'], t: 0, exp: 'U 100 g ima 1,56 mol S i 3,13 mol O, pa je omjer 1 : 2. Jednake mase ne znače jednak broj atoma.' },
+    { pokriva: ['KEM-11-006'], q: 'Koja je množina plina u 4,99 dm³ pri 300 K i 100 kPa?', o: ['0,020 mol', '0,200 mol', '2,00 mol', '200 mol'], t: 1, exp: 'n = pV / (RT) = 100 · 4,99 / (8,314 · 300) = 0,200 mol.' },
+    { pokriva: ['KEM-11-006', 'KEM-11-004'], q: 'Gustoća nekoga plina pri 0 °C i 101,325 kPa iznosi 1,25 g/dm³. Koji bi to plin mogao biti?', o: ['metan, CH₄', 'kisik, O₂', 'eten, C₂H₄', 'propan, C₃H₈'], t: 2, exp: 'M = ρRT / p = 1,25 · 8,314 · 273,15 / 101,325 = 28,0 g/mol, što odgovara etenu.' },
+    { pokriva: ['KEM-11-006'], q: 'Koja kombinacija jedinica daje točan račun uz R = 8,314 J K⁻¹ mol⁻¹?', o: ['p u kPa, V u m³, T u K', 'p u Pa, V u dm³, T u K', 'p u kPa, V u dm³, T u °C', 'p u Pa, V u m³, T u K'], t: 3, exp: 'Pa · m³ = J. Ispravna je i kombinacija kPa i dm³ uz temperaturu u kelvinima.' },
+    { pokriva: ['KEM-11-006'], q: 'Pri stalnom tlaku plin se zagrije s 27 °C na 327 °C. Kako se promijeni volumen?', o: ['Udvostruči se.', 'Poveća se oko 12 puta.', 'Poveća se 1,5 puta.', 'Prepolovi se.'], t: 0, exp: 'Temperature su 300 K i 600 K. Pri stalnim p i n volumen je razmjeran s T.' },
+    { pokriva: ['KEM-11-006'], q: 'Posuda sadrži jednake mase H₂ i He. Koji plin ima veći parcijalni tlak?', o: ['He, jer su mu čestice teže', 'H₂, jer ima veću množinu', 'Jednaki su jer su mase jednake.', 'He, jer je plemeniti plin'], t: 1, exp: 'M(H₂) ≈ 2 g/mol, a M(He) ≈ 4 g/mol. Ista masa daje gotovo dvostruko veću množinu H₂.' },
+    { pokriva: ['KEM-11-006'], q: 'Ukupni tlak plina skupljenog nad vodom je 100,0 kPa, a tlak vodene pare 2,3 kPa. Koliki je tlak suhoga plina?', o: ['102,3 kPa', '100,0 kPa', '97,7 kPa', '43,5 kPa'], t: 2, exp: 'p(plina) = 100,0 − 2,3 = 97,7 kPa.' },
+    { pokriva: ['KEM-11-006'], q: 'U smjesi pri 120 kPa množinski udio metana je 0,75, a ostatak je etan. Koliki je parcijalni tlak etana?', o: ['90 kPa', '45 kPa', '160 kPa', '30 kPa'], t: 3, exp: 'x(etana) = 1 − 0,75 = 0,25, pa je p = 0,25 · 120 = 30 kPa.' },
+  ],
+
+  sazetak: [
+    ['Empirijska formula', 'Mase elemenata pretvori u množine, podijeli najmanjom i svedi na cijele brojeve.'],
+    ['Molekulska formula', 'Empirijsku pomnoži s k = M(spoja) / M(empirijske jedinice).'],
+    ['Izgaranje', 'n(C) = n(CO₂), n(H) = 2 · n(H₂O), a kisik se dobiva iz razlike masa.'],
+    ['Idealni plin', 'pV = nRT; temperatura u kelvinima, tlak i volumen u usklađenim jedinicama.'],
+    ['Molarna masa plina', 'M = mRT / (pV) = ρRT / p.'],
+    ['Daltonov zakon', 'p = zbroj parcijalnih tlakova, a pᵢ = xᵢ · p. Nad vodom oduzmi tlak vodene pare.'],
+  ],
+
+  ciljevi: [
+    ['Mogu iz masenih udjela ili podataka o izgaranju odrediti empirijsku formulu.', ['KEM-11-004']],
+    ['Mogu iz empirijske formule i molarne mase odrediti molekulsku formulu.', ['KEM-11-004']],
+    ['Mogu primijeniti pV = nRT s usklađenim jedinicama i odrediti molarnu masu plina.', ['KEM-11-006']],
+    ['Mogu Daltonovim zakonom izračunati parcijalne i ukupni tlak, i za plin skupljen nad vodom.', ['KEM-11-006']],
+  ],
+}
+
+export default poglavlje

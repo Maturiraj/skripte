@@ -22,6 +22,23 @@ describe('sociologija', () => {
     expect(html).toContain("new Date('2027-06-04T14:00:00+02:00')")
     expect(html).not.toMatch(/2026-06-|lipnja 2026|SOC-2026|your-project|Poruka primljena|discere\.app|localStorage\.getItem\('mt\.(user\.)?tier/)
     expect(new Set([...html.matchAll(/id:'(poglavlje-\d\d)'/g)].map((m) => m[1])).size).toBe(12)
+    expect(html).not.toMatch(/fonts\.(googleapis|gstatic)|@import/)
+    expect(html).toContain('/fonts/instrument-sans-normal-latin-ext.woff2')
+    expect(html).toContain('/fonts/dm-serif-display-normal-latin-ext.woff2')
+    const doc = new DOMParser().parseFromString(html, 'text/html')
+    expect(doc.querySelectorAll('.pojm')).toHaveLength(broj === 1 ? 70 : 0)
+    expect(doc.querySelectorAll('#l1 .cmp')).toHaveLength(broj === 1 ? 1 : 0)
+    expect(doc.querySelectorAll('.tab')).toHaveLength(broj === 1 ? 9 : 8)
+    expect(doc.querySelectorAll('.layer')).toHaveLength(doc.querySelectorAll('.tab').length)
+    if (broj !== 1) {
+      expect(doc.querySelectorAll('#l1 .box-key')).toHaveLength(3)
+      expect(html).not.toContain('sw(8)')
+    }
+    if ([3, 12].includes(broj)) {
+      expect(html).toContain('https://www.enciklopedija.hr/clanak/demografska-tranzicija')
+      expect(html).toContain('posttranzicijsku etapu ušla 1980-ih')
+      expect(html).not.toMatch(/faza 4|4 faze demografske|fazi 4|1\.4 djece po zeni/i)
+    }
     const skripte = [...html.matchAll(/<script(?![^>]*src=)[^>]*>([\s\S]*?)<\/script>/g)]
     expect(skripte.length).toBeGreaterThan(0)
     for (const [, js] of skripte) expect(() => new Script(js)).not.toThrow()

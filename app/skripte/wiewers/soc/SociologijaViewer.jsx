@@ -11,6 +11,7 @@ export default function SociologijaViewer({ subject, onBack }) {
 
   const [ucitano, setUcitano] = useState(null) // { id, html } | { id, greska }
   const okvir = useRef(null)
+  const otvoriPojmovnik = useRef(false)
 
   const razina = SOC_RAZINA
   const poglavlje = ucitano?.id === selectedChapterId ? ucitano : null
@@ -28,7 +29,9 @@ export default function SociologijaViewer({ subject, onBack }) {
   useEffect(() => {
     const naPoruku = ({ source, data }) => {
       if (!okvir.current || source !== okvir.current.contentWindow || data?.tip !== 'soc-poglavlje') return
-      if (SOC_RAZINA.poglavlja.some((p) => p.id === data.id)) setSelectedChapterId(data.id)
+      if (!SOC_RAZINA.poglavlja.some((p) => p.id === data.id)) return
+      otvoriPojmovnik.current = data.id === 'poglavlje-01' && data.tab === 8
+      setSelectedChapterId(data.id)
     }
     window.addEventListener('message', naPoruku)
     return () => window.removeEventListener('message', naPoruku)
@@ -85,6 +88,12 @@ export default function SociologijaViewer({ subject, onBack }) {
             key={selectedChapterId}
             ref={okvir}
             srcDoc={poglavlje.html}
+            onLoad={(event) => {
+              if (otvoriPojmovnik.current && selectedChapterId === 'poglavlje-01') {
+                otvoriPojmovnik.current = false
+                event.currentTarget.contentDocument?.getElementById('tab-8')?.click()
+              }
+            }}
             style={{ flex: 1, width: '100%', border: 'none', display: 'block' }}
             sandbox="allow-scripts allow-same-origin allow-forms allow-popups"
             title={`Sociologija · ${chapterMeta?.naslov}`}

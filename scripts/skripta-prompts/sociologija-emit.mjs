@@ -2,6 +2,7 @@
 //   node scripts/skripta-prompts/sociologija-emit.mjs <mapa s Maturiraj_Sociologija_S01_*.html ... S12_*.html>
 import { readdirSync, readFileSync, writeFileSync } from 'node:fs'
 import path from 'node:path'
+import { obradi } from "./sociologija-2027.mjs"
 
 const izvor = process.argv[2]
 if (!izvor) throw new Error('Navedi mapu s izvornim HTML datotekama.')
@@ -48,6 +49,7 @@ for (let n = 1; n <= 12; n++) {
   h = h.replace(/var SUPABASE_URL='[^']*';\n?/, '').replace(/var SUPABASE_ANON_KEY='[^']*';\n?/, '')
   if (!h.includes("MATURA_NEXT=new Date('2027-06-04") || /your-project|SUPABASE_|Poruka primljena|discere\.app|2025\/09/.test(h)) throw new Error(`S${nn}: ostatak starog koda`)
 
+  h = obradi(h, n)
   const literal = h.replace(/\\/g, '\\\\').replace(/`/g, '\\`').replace(/\$\{/g, '\\${')
   writeFileSync(path.join(cilj, `poglavlje${nn}.js`),
     `// Izrađeno iz ${file} (scripts/skripta-prompts/sociologija-emit.mjs). Ne uređuj ručno.\n\nexport default \`${literal}\`\n`)

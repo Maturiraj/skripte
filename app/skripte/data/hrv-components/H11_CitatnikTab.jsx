@@ -70,12 +70,12 @@ const CITATI = [
 
   /* ── NOVELA (6) ── */
   { id:"h11c10", cat:"novela", diff:"basic",    mustKnow:true,
-    author:"sintetska tvrdnja", loc:"Marin Držić, Novela od Stanca (1550.)",
-    txt:`„Bez poklada nema Novele od Stanca — karnevalske slobode su dramski uvjet koji prevaru čini mogućom, legitimnom i komičnom."`,
+    author:"sintetska tvrdnja", loc:"Marin Držić, Novela od Stanca (tiskana 1551.)",
+    txt:`Pokladno prerušavanje omogućuje Dživu da se predstavi kao trgovac i maškarama da glume vile. Publika unaprijed razumije podvalu.`,
     useHtml:`<b>Teza 1 — pokladni kontekst.</b> Za uvod svakog eseja o Noveli od Stanca. ★ Napamet.` },
 
   { id:"h11c11", cat:"novela", diff:"basic",    mustKnow:true,
-    author:"interpretacija lika", loc:"Marin Držić, Novela od Stanca (1550.)",
+    author:"interpretacija lika", loc:"Marin Držić, Novela od Stanca (tiskana 1551.)",
     txt:`„Stanac gubi jer je star i naivan — mladost u Noveli od Stanca pobjeđuje ne snagom, nego lukavošću i poznavanjem gradskog koda."`,
     useHtml:`<b>Teza 2 — mlado vs. staro.</b> Stanac kao tip naivnog seljaka; mladost kao vrednota renesanse. ★ Napamet.` },
 
@@ -86,17 +86,17 @@ const CITATI = [
 
   { id:"h11c13", cat:"novela", diff:"basic",    mustKnow:false,
     author:"interpretacija društvenih odnosa", loc:"Marin Držić, Novela od Stanca",
-    txt:`„Dubrovački mladići — vlastela. Stanac — seljak iz Trebinja. Klasna nadmoć se iskazuje intelektualnom prijevarom. Dubrovnik 16. st. nagrađuje pamet i poznanstvo."`,
+    txt:`Dubrovački plemićki mladići poznaju grad i običaje bolje od Stanca, seljaka s rijeke Pive. Njihova prednost vidljiva je u lakoći s kojom ga uvlače u igru.`,
     useHtml:`<b>Teza 3 — komentar dubrovačkog društva.</b> Za argument o klasnoj dimenziji Novele. Farsa kao ogledalo društvenih odnosa.` },
 
   { id:"h11c14", cat:"novela", diff:"advanced", mustKnow:true,
     author:"interpretacijska tvrdnja", loc:"Marin Držić, Novela od Stanca",
-    txt:`„Stanec ne gubi jer je loš čovjek — gubi jer je naivan u gradu koji ne prašta naivnost. I upravo ta rečenica — bez moralne osude, bez sućuti — pokazuje Držićevu dramatičarsku zrelost: prikazati zakone društva bez komentara."`,
+    txt:`„Stanac ne gubi jer je loš čovjek — gubi jer je naivan u gradu koji ne prašta naivnost. I upravo ta rečenica — bez moralne osude, bez sućuti — pokazuje Držićevu dramatičarsku zrelost: prikazati zakone društva bez komentara."`,
     useHtml:`<b>Za napredni esejski argument.</b> Naivnost kao krivica vs. Dubrovnikovi zakoni društva. ★ Napamet.` },
 
   { id:"h11c15", cat:"novela", diff:"advanced", mustKnow:true,
     author:"interpretacijska tvrdnja", loc:"Marin Držić, Novela od Stanca",
-    txt:`„Dramska ironija Novele od Stanca nije slučajna — publika zna da nema vode od mladosti; Stanec ne zna. Taj jaz između publicinog i Stančeva znanja jest mehanizam komike, ali i mehanizam empatije: smijemo se, ali i žalimo."`,
+    txt:`Publika zna da su vile prerušene maškare, dok Stanac očekuje pomlađivanje. Ta razlika u znanju izaziva smijeh i može potaknuti suosjećanje sa Stancem.`,
     useHtml:`<b>Za argument o dramskoj ironiji kao etičkom instrumentu farse.</b> Ide dalje od „Novela je komična" — pokazuje suosjećanje unutar smijeha. ★ Napamet.` },
 
   /* ── DRŽIĆ (3) ── */

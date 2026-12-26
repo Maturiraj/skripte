@@ -2125,46 +2125,7 @@ function bindGlobalPaywallOpener() {
 
 // ── Povezivanje sa simulatorom (lektira ↔ skripta) ───────────────────────────
 // (A) Hash sidro: simulator linka na /skripte/hrv/h08#l1 → otvori radni tab djela.
-// (B) D-linkovi u sidebaru (trenutno → /skripte/hrv) → otvori to djelo u simulatoru.
-// Sve preko shared ChapterWrappera → vrijedi za svih 28 poglavlja bez diranja datoteka.
-const HRV_DCODE_LEKTIRA = {
-  d01:{djelo:'Antigona',autor:'Sofoklo'},
-  d02:{djelo:'Izbor iz poezije (Kanconijer)',autor:'Francesco Petrarca'},
-  d03:{djelo:'Hamlet',autor:'William Shakespeare'},
-  d04:{djelo:'Život je san',autor:'Pedro Calderón de la Barca'},
-  d06:{djelo:'Patnje mladoga Werthera',autor:'J. W. Goethe'},
-  d07:{djelo:'Zločin i kazna',autor:'Fjodor Dostojevski'},
-  d08:{djelo:'Preobražaj',autor:'Franz Kafka'},
-  d09:{djelo:'Stranac',autor:'Albert Camus'},
-  d10:{djelo:'Izbor iz poezije (Cvjetovi zla)',autor:'Charles Baudelaire'},
-  d11:{djelo:'Novela od Stanca',autor:'Marin Držić'},
-  d13:{djelo:'Dubravka',autor:'Ivan Gundulić'},
-  d14:{djelo:'Smrt Smail-age Čengića',autor:'Ivan Mažuranić'},
-  d15:{djelo:'Prijan Lovro',autor:'August Šenoa'},
-  d16:{djelo:'Posljednji Stipančići',autor:'Vjenceslav Novak'},
-  d17:{djelo:'Izbor iz poezije',autor:'Silvije Strahimir Kranjčević'},
-  d18:{djelo:'Camao, Cvijet sa raskršća, Kip domovine leta 188*',autor:'Antun Gustav Matoš'},
-  d19:{djelo:'Izbor iz poezije',autor:'Vladimir Nazor'},
-  d20:{djelo:'Izbor iz poezije',autor:'Antun Branko Šimić'},
-  d21:{djelo:'Gospoda Glembajevi',autor:'Miroslav Krleža'},
-  d22:{djelo:'Kiklop',autor:'Ranko Marinković'},
-};
-
-function rewriteLektiraDlinks() {
-  if (typeof document === 'undefined') return;
-  document.querySelectorAll('a.sb-d[data-code]').forEach(function (a) {
-    if (a.dataset.simPatched) return;
-    var code = (a.getAttribute('data-code') || '').toLowerCase();
-    var L = HRV_DCODE_LEKTIRA[code];
-    if (!L) return;
-    a.dataset.simPatched = '1';
-    a.setAttribute('href', '/discere/hrvatski/simulator?lektira=' + encodeURIComponent(L.djelo) + '&autor=' + encodeURIComponent(L.autor));
-    a.setAttribute('target', '_blank');
-    a.setAttribute('rel', 'noopener noreferrer');
-    a.setAttribute('title', 'Vježbaj u simulatoru: ' + L.djelo);
-  });
-}
-
+// Poveznice iz poglavlja u simulator stvara hrvKatalog.js.
 function handleLektiraHash() {
   if (typeof window === 'undefined') return;
   var h = (window.location.hash || '').replace(/^#/, '');
@@ -2346,9 +2307,8 @@ if(document.readyState!=='loading'){document.dispatchEvent(new Event('DOMContent
   useEffect(() => {
     if (typeof window === 'undefined') return;
     const cleanupEmbed = applySkriptaEmbed();
-    rewriteLektiraDlinks();
     // Pričekaj da se SCRIPTS_JS izvrši (definira window.sw) i DOM montira.
-    const t = setTimeout(() => { rewriteLektiraDlinks(); handleLektiraHash(); }, 180);
+    const t = setTimeout(() => { handleLektiraHash(); }, 180);
     window.addEventListener('hashchange', handleLektiraHash);
     return () => { cleanupEmbed(); clearTimeout(t); window.removeEventListener('hashchange', handleLektiraHash); };
   }, [bodyHtml]);
@@ -2387,6 +2347,11 @@ if(document.readyState!=='loading'){document.dispatchEvent(new Event('DOMContent
     <>
       {/* Stilovi poglavlja — SSR-ani da nema FOUC-a (vidi gornji komentar). */}
       <style dangerouslySetInnerHTML={{ __html: stylesCss || '' }} />
+      {/^h(0[1-9]|1\d|2[0-8])$/.test(gameModeChapter) && <div style={{textAlign:'center',padding:'12px 8px'}}>
+        <a href={'/skripte/hrv/' + gameModeChapter + '/vjezbe'} style={{display:'inline-block',background:'#301b14',color:'#efbd76',padding:'12px 18px',borderRadius:12}}>
+          Vježbe s rješenjima →
+        </a>
+      </div>}
       {hasChapterBoost && <aside style={{ maxWidth: 1180, margin: '12px auto', padding: '0 16px' }}>
         <a
           href={`/game?recipe=chapter_boost&chapter=${gameModeChapter}`}

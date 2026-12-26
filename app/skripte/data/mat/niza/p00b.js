@@ -2,12 +2,19 @@
 // Auto-generated from Maturiraj_MatB_P00B_FIXED.html
 // Sadrži: cijeli HTML, CSS, JS runtime, sve podatke
 
+import { MAT_B_ISPIT, MAT_B_BODOVI } from './ispit2027.js';
+
+const { izbor, kratki, trajanje, katalog } = MAT_B_ISPIT;
+const izborRaspon = `${izbor.od}–${izbor.do}`;
+const kratkiRaspon = `${kratki.od}–${kratki.do}`;
+const rasporedMinuta = [60, 75, 15];
+
 export const P00B_HTML = `<!DOCTYPE html>
 <html lang="hr">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Što te čeka na državnoj maturi Mat B — struktura ispita, bodovi po poglavljima, plan učenja. Maturiraj.hr">
+<meta name="description" content="Što te čeka na državnoj maturi Mat B — struktura ispita, bodovanje po područjima, plan učenja. Maturiraj.hr">
 <meta name="theme-color" content="#F59E0B">
 <title>Maturiraj.hr — Mat B · P00B · Kalkulator & alati</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -146,7 +153,7 @@ a{color:inherit;text-decoration:none}
 .bk-total{font-family:var(--mono);font-size:10px;color:var(--t3);margin-left:auto;align-self:center;flex-shrink:0}
 .bk-total span{color:var(--amber);font-weight:700}
 
-/* ── OCJENSKI KALKULATOR ── */
+/* ── CILJ PRIPREME ── */
 .ocj-wrap{background:var(--card);border:1px solid var(--bdm);border-radius:var(--r4);overflow:hidden;margin:16px 0}
 .ocj-head{padding:11px 18px;border-bottom:1px solid var(--bd);display:flex;align-items:center;justify-content:space-between}
 .ocj-title{font-family:var(--mono);font-size:10px;font-weight:700;letter-spacing:1.5px;color:var(--amber);text-transform:uppercase}
@@ -326,7 +333,8 @@ a{color:inherit;text-decoration:none}
 /* ── RESPONSIVE ── */
 @media(max-width:900px){.content-wrap{padding:26px 22px 80px}}
 @media(max-width:720px){
-  .sidebar{display:none;position:fixed;z-index:160;height:100vh;transform:translateX(-100%);transition:transform .25s.main{margin-left:0}}
+  .sidebar{display:none;position:fixed;z-index:160;height:100vh;transform:translateX(-100%);transition:transform .25s}
+  .main{margin-left:0}
   .sidebar.mobile-open{display:flex;transform:translateX(0)}
   .sb-hamburger{display:flex}
   .content-wrap{padding:18px 14px 80px}
@@ -527,7 +535,7 @@ a{color:inherit;text-decoration:none}
   .time-title{font-size:9.5px}
   .time-body{padding:12px 12px}
   .time-bar-row{gap:8px;margin-bottom:8px}
-  .time-lbl{font-size:10px;min-width:55px}
+  .time-lbl{font-size:10px;min-width:55px;max-width:48%}
   .time-bar-outer{height:18px;border-radius:var(--r1)}
   .time-bar-val{font-size:9px}
   .time-total{font-size:11px}
@@ -705,10 +713,10 @@ a{color:inherit;text-decoration:none}
     <h1 class="hero-title">Što te čeka<br><span>na ispitu</span></h1>
     <p class="hero-sub">Sve što trebaš znati o strukturi Mat B ispita — bodovi, teme, vremenski okvir i strategija.</p>
     <div class="hero-meta">
-      <span class="hchip a">80 bodova ukupno</span>
-      <span class="hchip c">150 minuta</span>
-      <span class="hchip r">Kalkulator zabranjen</span>
-      <span class="hchip g">B razina = lakša</span>
+      <span class="hchip a">${MAT_B_BODOVI} bodova ukupno</span>
+      <span class="hchip c">${trajanje} minuta</span>
+      <span class="hchip r">Znanstveni kalkulator</span>
+      <span class="hchip g">Osnovna razina</span>
     </div>
     <div class="pt"><div class="pb" id="hero-pb" style="width:0%"></div></div>
   </div>
@@ -719,13 +727,13 @@ a{color:inherit;text-decoration:none}
       <span class="sc-ico">📋</span>
       <div class="sc-num" style="color:var(--amber)" id="sc-bod">0</div>
       <div class="sc-lbl">max. bodova</div>
-      <div class="sc-sub">40 = prolaz</div>
+      <div class="sc-sub">${izbor.bodovi} + ${kratki.bodovi} po cjelinama</div>
     </div>
     <div class="sc" style="--sc-color:linear-gradient(90deg,var(--cyan),var(--blue))">
       <span class="sc-ico">⏱</span>
       <div class="sc-num" style="color:var(--cyan)" id="sc-min">0</div>
       <div class="sc-lbl">minuta</div>
-      <div class="sc-sub">~6.25 min / zadatak</div>
+      <div class="sc-sub">bez stanke</div>
     </div>
     <div class="sc" style="--sc-color:linear-gradient(90deg,var(--violet),var(--indigo))">
       <span class="sc-ico">📚</span>
@@ -737,7 +745,7 @@ a{color:inherit;text-decoration:none}
       <span class="sc-ico">✏️</span>
       <div class="sc-num" style="color:var(--green)" id="sc-zad">0</div>
       <div class="sc-lbl">zadataka</div>
-      <div class="sc-sub">3 dijela ispita</div>
+      <div class="sc-sub">dvije ispitne cjeline</div>
     </div>
   </div>
 
@@ -746,9 +754,9 @@ a{color:inherit;text-decoration:none}
   <div class="box-int">
     <div class="box-int-lbl">U 2 minute — što znaš nakon ovoga</div>
     <div class="box-int-txt">
-      Mat B ispit traje <em>150 minuta</em> i nosi <em>80 bodova</em>. Kalkulator je <em>zabranjen</em> — sve radiš rukom.<br><br>
-      Ispit ima <em>24 zadatka</em> raspoređena u 3 dijela: višestruki izbor, kratki odgovori i složeni zadaci.<br><br>
-      Za prolaz trebaš <em>50% bodova (40/80)</em>. Za odličan (5) trebaš oko <em>72+ bodova</em>.
+      Matematika B traje <em>${trajanje} minuta bez stanke</em>. U <em>${kratki.do} zadataka</em> možeš osvojiti najviše <em>${MAT_B_BODOVI} bodova</em>.<br><br>
+      Ispit ima dvije cjeline. Zadaci ${izborRaspon} su višestrukoga izbora, a zadaci ${kratkiRaspon} kratkoga odgovora.<br><br>
+      Znanstveni kalkulator dopušten je tijekom cijelog ispita. NCVVO osigurava knjižicu s formulama. Katalog navodi maksimalan broj bodova. Službene pragove provjeri u objavi NCVVO-a za svoj rok. <a href="${katalog}#page=14" target="_blank" rel="noopener noreferrer">Ispitni katalog</a>
     </div>
   </div>
 
@@ -756,7 +764,7 @@ a{color:inherit;text-decoration:none}
     <div class="ab-card">
       <div class="ab-head a">A razina — teža</div>
       <div class="ab-body">
-        <div class="ab-row">Derivacije i integrali (nema na B!)</div>
+        <div class="ab-row">Pojam derivacije i primjene</div>
         <div class="ab-row">Limes i kontinuitet</div>
         <div class="ab-row">Apstrakcija i dokazivanje</div>
         <div class="ab-row">Potrebno za STEM fakultete</div>
@@ -767,17 +775,17 @@ a{color:inherit;text-decoration:none}
       <div class="ab-body">
         <div class="ab-row">Primjenjena matematika iz života</div>
         <div class="ab-row">Postoci, funkcije, statistika</div>
-        <div class="ab-row">Dovoljna za 90%+ studijskih programa</div>
+        <div class="ab-row">Uvjeti upisa ovise o studiju</div>
         <div class="ab-row">Fokus na razumijevanju i primjeni</div>
       </div>
     </div>
   </div>
 
-  <div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">Top teme po bodovima</div><div class="sec-line"></div></div>
+  <div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">Udjeli ispitnih područja</div><div class="sec-line"></div></div>
 
-  <!-- TOP 5 MINI CHART — klikabilni -->
+  <!-- Udjeli ispitnih područja -->
   <div style="background:var(--card);border:1px solid var(--bdm);border-radius:var(--r3);padding:16px 18px;margin-bottom:14px">
-    <div style="font-family:var(--mono);font-size:9px;color:var(--t3);letter-spacing:1px;text-transform:uppercase;margin-bottom:12px">Bodovi po temi — klikni za skriptu</div>
+    <div style="font-family:var(--mono);font-size:9px;color:var(--t3);letter-spacing:1px;text-transform:uppercase;margin-bottom:12px">Udio ukupnih bodova prema katalogu · moguće odstupanje ±5 postotnih bodova</div>
     <div id="top5-chart"></div>
   </div>
 
@@ -791,8 +799,8 @@ a{color:inherit;text-decoration:none}
     </div>
     <div class="padaju-item">
       <div class="padaju-num">#2 GREŠKA</div>
-      <div class="padaju-txt">Ne pišu postupak u 3. dijelu</div>
-      <div class="padaju-sub">Svaki korak = poseban bod. Čak i krivi rezultat s točnim postupkom donosi bodove.</div>
+      <div class="padaju-txt">Upišu odgovor samo na koncept</div>
+      <div class="padaju-sub">Na B razini u drugoj cjelini boduje se svaki točan kratki odgovor upisan na predviđeno mjesto u ispitnoj knjižici.</div>
     </div>
     <div class="padaju-item">
       <div class="padaju-num">#3 GREŠKA</div>
@@ -802,7 +810,7 @@ a{color:inherit;text-decoration:none}
     <div class="padaju-item">
       <div class="padaju-num">#4 GREŠKA</div>
       <div class="padaju-txt">Preskaču provjeru</div>
-      <div class="padaju-sub">NCVVO boduje provjeru posebno u 3. dijelu. 1 bod gratis ako uvrtiš rezultat natrag.</div>
+      <div class="padaju-sub">Uvrsti rezultat u početnu jednadžbu ili provjeri traženu jedinicu prije predaje.</div>
     </div>
     <div class="padaju-item">
       <div class="padaju-num">#5 GREŠKA</div>
@@ -811,8 +819,8 @@ a{color:inherit;text-decoration:none}
     </div>
     <div class="padaju-item">
       <div class="padaju-num">#6 GREŠKA</div>
-      <div class="padaju-txt">Zaborave na 1. dio zaokružiti sve</div>
-      <div class="padaju-sub">Višestruki izbor: nema oduzimanja za krivi odgovor. Zaokruži UVIJEK, čak i ako pogađaš.</div>
+      <div class="padaju-txt">Ne prenesu odgovore na ispitni list</div>
+      <div class="padaju-sub">Na listu za odgovore označi jedan odgovor znakom X. Za netočan odgovor nema negativnih bodova.</div>
     </div>
   </div>
 
@@ -850,18 +858,18 @@ a{color:inherit;text-decoration:none}
 
   <div class="nav-row">
     <span class="nb off">← Nema prethodnog</span>
-    <button class="nb primary" onclick="sw(1)">Bodovna karta →</button>
+    <button class="nb primary" onclick="sw(1)">Karta poglavlja →</button>
   </div>
 </div>
 
 <!-- ════ L1 — ISPIT ════ -->
 <div class="layer" id="l1">
 
-  <div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">01 · BODOVNA KARTA — 20 POGLAVLJA</div><div class="sec-line"></div></div>
+  <div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">01 · KARTA POGLAVLJA</div><div class="sec-line"></div></div>
 
   <div class="bk-wrap">
     <div class="bk-head">
-      <span class="bk-title">Klikni poglavlje za detalje</span>
+      <span class="bk-title">Klikni poglavlje za prijedlog ponavljanja</span>
       <div class="bk-legend">
         <div class="bk-leg"><div class="bk-dot" style="background:var(--red)"></div>Visoki</div>
         <div class="bk-leg"><div class="bk-dot" style="background:var(--amber)"></div>Srednji</div>
@@ -875,41 +883,35 @@ a{color:inherit;text-decoration:none}
         <button class="bk-f-btn" onclick="filterBK('med',this)">🟡 Srednji</button>
         <button class="bk-f-btn" onclick="filterBK('low',this)">🔵 Niži</button>
       </div>
-      <div class="bk-total">Prikazano: <span id="bk-shown">20</span> poglavlja · ukupno <span id="bk-pts-total">~80</span> bodova</div>
+      <div class="bk-total">Prikazano: <span id="bk-shown">18</span> poglavlja · prioriteti za ponavljanje</div>
     </div>
     <div class="bk-list" id="bk-list"></div>
   </div>
 
-  <div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">02 · STRUKTURA ISPITNOG LISTA</div><div class="sec-line"></div></div>
+  <div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">02 · STRUKTURA ISPITA</div><div class="sec-line"></div></div>
 
   <div class="timeline">
     <div class="tl-item">
       <div class="tl-dot"></div>
-      <div class="tl-head">1. dio — Višestruki izbor (1–8)</div>
-      <div class="tl-sub">8 zadataka × 2 boda = 16 bodova. Zaokružuješ jedan od 4 ponuđena odgovora. Nema oduzimanja bodova za krivi odgovor — uvijek zaokruži!</div>
-      <span class="tl-tag">~25 min</span>
+      <div class="tl-head">1. cjelina — Višestruki izbor (${izborRaspon})</div>
+      <div class="tl-sub">${izbor.do} zadataka i ukupno ${izbor.bodovi} bodova. Jedan točan odgovor nosi jedan bod. Na listu za odgovore označi samo jednu mogućnost znakom X.</div>
+      <span class="tl-tag">~${rasporedMinuta[0]} min</span>
     </div>
     <div class="tl-item">
       <div class="tl-dot"></div>
-      <div class="tl-head">2. dio — Kratki odgovori (9–16)</div>
-      <div class="tl-sub">8 zadataka × 3 boda = 24 boda. Pišeš rješenje bez obveze pokazivanja postupka — ali ako napišeš postupak i pogriješiš rezultat, možeš dobiti djelomičan bod.</div>
-      <span class="tl-tag">~50 min</span>
-    </div>
-    <div class="tl-item">
-      <div class="tl-dot"></div>
-      <div class="tl-head">3. dio — Složeni zadaci (17–24)</div>
-      <div class="tl-sub">8 zadataka × 5 bodova = 40 bodova. Pišeš cijeli postupak. NCVVO boduje svaki korak posebno — čak i djelomično točan postupak donosi bodove!</div>
-      <span class="tl-tag">~75 min</span>
+      <div class="tl-head">2. cjelina — Kratki odgovori (${kratkiRaspon})</div>
+      <div class="tl-sub">${kratki.do - kratki.od + 1} zadataka i ukupno ${kratki.bodovi} bodova. Zadaci ${kratki.od}–${kratki.dvaOdgovoraOd - 1} traže jedan odgovor, a zadaci ${kratki.dvaOdgovoraOd}–${kratki.do} dva. Svaki točan odgovor donosi jedan bod. Upiši ih na predviđena mjesta u ispitnoj knjižici.</div>
+      <span class="tl-tag">~${rasporedMinuta[1]} min</span>
     </div>
   </div>
 
   <div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">03 · STRATEGIJA NA ISPITU</div><div class="sec-line"></div></div>
 
-  <!-- OCJENSKI KALKULATOR -->
+  <!-- CILJ PRIPREME -->
   <div class="ocj-wrap">
     <div class="ocj-head">
       <span class="ocj-title">Kakvu ocjenu ciljam?</span>
-      <span style="font-family:var(--mono);font-size:9.5px;color:var(--t3)">klikni ocjenu za plan</span>
+      <span style="font-family:var(--mono);font-size:9.5px;color:var(--t3)">odaberi cilj pripreme</span>
     </div>
     <div class="ocj-body">
       <div class="ocj-grid">
@@ -937,42 +939,34 @@ a{color:inherit;text-decoration:none}
   <!-- TIME MANAGER -->
   <div class="time-wrap">
     <div class="time-head">
-      <span class="time-title">// Rasporedi 150 minuta pametno</span>
+      <span class="time-title">Primjer rasporeda · ${trajanje} minuta</span>
     </div>
     <div class="time-body">
       <div class="time-bar-row">
-        <span class="time-lbl">1. dio · višestruki (1–8)</span>
+        <span class="time-lbl">1. cjelina · izbor (${izborRaspon})</span>
         <div class="time-bar-outer">
           <div class="time-bar-inner" id="tbar1" style="width:0%;background:linear-gradient(90deg,var(--green),#28C870)">
-            <span class="time-bar-val">~25 min</span>
+            <span class="time-bar-val">~${rasporedMinuta[0]} min</span>
           </div>
         </div>
       </div>
       <div class="time-bar-row">
-        <span class="time-lbl">2. dio · kratki (9–16)</span>
+        <span class="time-lbl">2. cjelina · kratki (${kratkiRaspon})</span>
         <div class="time-bar-outer">
           <div class="time-bar-inner" id="tbar2" style="width:0%;background:linear-gradient(90deg,var(--amber),#F0AB30)">
-            <span class="time-bar-val">~50 min</span>
-          </div>
-        </div>
-      </div>
-      <div class="time-bar-row">
-        <span class="time-lbl">3. dio · složeni (17–24)</span>
-        <div class="time-bar-outer">
-          <div class="time-bar-inner" id="tbar3" style="width:0%;background:linear-gradient(90deg,var(--red),#F05050)">
-            <span class="time-bar-val">~65 min</span>
+            <span class="time-bar-val">~${rasporedMinuta[1]} min</span>
           </div>
         </div>
       </div>
       <div class="time-bar-row">
         <span class="time-lbl">Pregled i provjera</span>
         <div class="time-bar-outer">
-          <div class="time-bar-inner" id="tbar4" style="width:0%;background:linear-gradient(90deg,var(--indigo),var(--violet))">
-            <span class="time-bar-val">~10 min</span>
+          <div class="time-bar-inner" id="tbar3" style="width:0%;background:linear-gradient(90deg,var(--indigo),var(--violet))">
+            <span class="time-bar-val">~${rasporedMinuta[2]} min</span>
           </div>
         </div>
       </div>
-      <div class="time-total">Ukupno: 25 + 50 + 65 + 10 = <strong style="color:var(--amber)">150 min ✓</strong></div>
+      <div class="time-total">Ukupno ${rasporedMinuta.join(" + ")} = <strong style="color:var(--amber)">${trajanje} min</strong></div>
     </div>
   </div>
 
@@ -980,7 +974,7 @@ a{color:inherit;text-decoration:none}
     <div class="bw-ico">⚠</div>
     <div class="bw-body">
       <div class="bw-title">Najčešće greške na ispitu</div>
-      <div class="bw-txt"><strong>1.</strong> Preskakanje provjere — uvijek uvrsti rezultat natrag<br><strong>2.</strong> Nepisanje postupka u 3. dijelu — svaki korak = bodovi<br><strong>3.</strong> Zaglavljanje — 5 min po zadatku max, nastavi dalje<br><strong>4.</strong> Žurba na kraju — ostavi 10 min za pregled</div>
+      <div class="bw-txt"><strong>1.</strong> Preskakanje provjere — uvijek uvrsti rezultat natrag<br><strong>2.</strong> Ostavljanje odgovora na listu za koncept — upiši konačan odgovor u knjižicu<br><strong>3.</strong> Zaglavljanje — 5 min po zadatku max, nastavi dalje<br><strong>4.</strong> Žurba na kraju — ostavi 10 min za pregled</div>
     </div>
   </div>
 
@@ -1068,11 +1062,11 @@ a{color:inherit;text-decoration:none}
       <span class="cp-cnt" id="cp-txt">0 / 5 potvrđeno</span>
     </div>
     <div class="cp-items">
-      <div class="cp-item" id="cp1" onclick="toggleCP(1)"><div class="cp-check" id="cpch1">✓</div><span class="cp-txt">Znam da ispit traje 150 min i nosi 80 bodova</span></div>
-      <div class="cp-item" id="cp2" onclick="toggleCP(2)"><div class="cp-check" id="cpch2">✓</div><span class="cp-txt">Razumijem da 3. dio boduje svaki korak — pisati postupak je obavezno</span></div>
-      <div class="cp-item" id="cp3" onclick="toggleCP(3)"><div class="cp-check" id="cpch3">✓</div><span class="cp-txt">Znam koje teme nose najviše bodova (P02, P06, P09...)</span></div>
+      <div class="cp-item" id="cp1" onclick="toggleCP(1)"><div class="cp-check" id="cpch1">✓</div><span class="cp-txt">Znam da ispit traje ${trajanje} min i nosi do ${MAT_B_BODOVI} bodova</span></div>
+      <div class="cp-item" id="cp2" onclick="toggleCP(2)"><div class="cp-check" id="cpch2">✓</div><span class="cp-txt">Znam gdje se upisuju odgovori i da zadaci ${kratki.dvaOdgovoraOd}–${kratki.do} traže dva odgovora</span></div>
+      <div class="cp-item" id="cp3" onclick="toggleCP(3)"><div class="cp-check" id="cpch3">✓</div><span class="cp-txt">Znam koje su udjele bodova kataloški dobila ispitna područja</span></div>
       <div class="cp-item" id="cp4" onclick="toggleCP(4)"><div class="cp-check" id="cpch4">✓</div><span class="cp-txt">Imam plan učenja ili barem znam odakle krenuti</span></div>
-      <div class="cp-item" id="cp5" onclick="toggleCP(5)"><div class="cp-check" id="cpch5">✓</div><span class="cp-txt">Kalkulator je zabranjen — vježbam računanje napamet</span></div>
+      <div class="cp-item" id="cp5" onclick="toggleCP(5)"><div class="cp-check" id="cpch5">✓</div><span class="cp-txt">Znam upotrebljavati znanstveni kalkulator koji ću ponijeti na ispit</span></div>
     </div>
     <div class="cp-foot">
       <span id="cp-ready">🎉 Odličan start! Kreni na P01 ili odmah na P02 →</span>
@@ -1092,7 +1086,7 @@ a{color:inherit;text-decoration:none}
   <div class="pg-ai-chips">
     <span class="pg-ai-chip" onclick="openPaywall('ai')">💭 Koliko bodova trebam za prolaz?</span>
     <span class="pg-ai-chip" onclick="openPaywall('ai')">💭 Koji dio ispita nosi najviše?</span>
-    <span class="pg-ai-chip" onclick="openPaywall('ai')">💭 Je li kalkulator zabranjen?</span>
+    <span class="pg-ai-chip" onclick="openPaywall('ai')">💭 Koji je kalkulator dopušten?</span>
   </div>
   <div class="pg-ai-bubble">
     Struktura ispita, bodovanje, strategija taktike — <strong>AI profesor odgovara 24/7</strong><span class="pg-ai-typing"><span></span><span></span><span></span></span>
@@ -1106,7 +1100,7 @@ a{color:inherit;text-decoration:none}
     <div class="pg-disc-ico">🎯</div>
     <div style="flex:1;min-width:0">
       <div class="pg-disc-ttl">Discere Simulator <span class="pg-disc-badge">STANDARD</span></div>
-      <div class="pg-disc-sub">Provjeri se u pravim ispit uvjetima. Tajmer, bodovi, feedback. 70+ stvarnih MAT B ispita.</div>
+      <div class="pg-disc-sub">Odaberi dostupan ispit i vježbaj uz mjerenje vremena.</div>
     </div>
   </div>
   <div class="pg-disc-split">
@@ -1123,7 +1117,7 @@ a{color:inherit;text-decoration:none}
     </div>
   </div>
   <div class="pg-disc-stats">
-    <div class="pg-disc-stat"><span class="pg-disc-stat-n">70+</span><span class="pg-disc-stat-l">ispita MAT A+B</span></div>
+    <div class="pg-disc-stat"><span class="pg-disc-stat-n">A i B</span><span class="pg-disc-stat-l">razine ispita</span></div>
     <div class="pg-disc-stat"><span class="pg-disc-stat-n">100%</span><span class="pg-disc-stat-l">feedback</span></div>
     <div class="pg-disc-stat"><span class="pg-disc-stat-n">9,99€</span><span class="pg-disc-stat-l">/mjesec</span></div>
   </div>
@@ -1232,7 +1226,7 @@ function markBKDoneRows(){
 /* ── GOAL SUMMARY ── */
 var gradeNames={2:'Dovoljan',3:'Dobar',4:'Vrlo dobar',5:'Odličan'};
 var gradeColors={2:'var(--red)',3:'var(--amber)',4:'var(--cyan)',5:'var(--green)'};
-var gradePts={2:'40/80',3:'52/80',4:'64/80',5:'72/80'};
+var gradeSource='Službene pragove provjeri u objavi NCVVO-a za svoj rok.';
 var planLabels={2:'2 tjedna',4:'4 tjedna',8:'8 tjedana',12:'12 tjedana'};
 function updateGoalSummary(){
   var d=lsLoad();
@@ -1247,13 +1241,13 @@ function updateGoalSummary(){
   }
   gsEmpty.style.display='none';gsInner.style.display='flex';
   gs.classList.add('has-data');
-  if(d.targetGrade){
+  if(gradeNames[d.targetGrade]){
     var g=d.targetGrade;
     var col=gradeColors[g];
     document.getElementById('gs-grade').textContent =g;
     document.getElementById('gs-grade').style.color=col;
     document.getElementById('gs-title').textContent ='Cilj: ocjena '+g+' — '+gradeNames[g];
-    document.getElementById('gs-pts').textContent ='Trebam '+gradePts[g]+' bodova';
+    document.getElementById('gs-pts').textContent =gradeSource;
     gs.style.setProperty('--gs-color','linear-gradient(90deg,'+col+',transparent)');
   }
   if(d.savedPlan){
@@ -1263,42 +1257,43 @@ function updateGoalSummary(){
 }
 
 /* ── BODOVNA KARTA DATA ── */
+var chapterPriorityLabel={high:'visoki',med:'srednji',low:'niži'};
 var chapters=[
-  {id:'p01',name:'01 · Skupovi i realni brojevi',pts:'5–7',prio:'high',
+  {id:'p01',name:'01 · Skupovi i realni brojevi',prio:'high',
    detail:'Skupovi, intervali, apsolutna vrijednost. Temelj za sve ostalo.'},
-  {id:'p02',name:'02 · Razlomci i postoci',pts:'6–8',prio:'high',
-   detail:'Postoci, proporcije, omjeri. Najčešće na ispitu — uvijek pripremi.'},
-  {id:'p03',name:'03 · Potencije i korijeni',pts:'4–6',prio:'high',
+  {id:'p02',name:'02 · Razlomci i postoci',prio:'high',
+   detail:'Postoci, proporcije, omjeri. Vježbaj proporcionalno zaključivanje.'},
+  {id:'p03',name:'03 · Potencije i korijeni',prio:'high',
    detail:'Zakoni potencija, korijeni, racionalni eksponenti. Često u algebri.'},
-  {id:'p04',name:'04 · Algebarski izrazi',pts:'4–5',prio:'med',
+  {id:'p04',name:'04 · Algebarski izrazi',prio:'med',
    detail:'Rastav na faktore, kvadrat razlike, binomni razvoj.'},
-  {id:'p05',name:'05 · Linearne jednadžbe',pts:'4–6',prio:'high',
+  {id:'p05',name:'05 · Linearne jednadžbe',prio:'high',
    detail:'Jednadžbe i nejednadžbe — temelj za sve naprednije teme.'},
-  {id:'p06',name:'06 · Kvadratne jednadžbe',pts:'5–8',prio:'high',
-   detail:'Diskriminanta, Vièteove formule, rastavni oblik. Uvijek na ispitu.'},
-  {id:'p07',name:'07 · Sustavi jednadžbi',pts:'4–6',prio:'high',
-   detail:'Supstitucija, eliminacija. Pojavljuju se u 1. i 2. dijelu.'},
-  {id:'p08',name:'08 · Linearna funkcija',pts:'4–5',prio:'med',
+  {id:'p06',name:'06 · Kvadratne jednadžbe',prio:'high',
+   detail:'Diskriminanta, Vièteove formule, rastavni oblik. Poveži rješenja jednadžbe s nul-točkama funkcije.'},
+  {id:'p07',name:'07 · Sustavi jednadžbi',prio:'high',
+   detail:'Supstitucija, eliminacija. Provjeri rješenje u obje jednadžbe.'},
+  {id:'p08',name:'08 · Linearna funkcija',prio:'med',
    detail:'Graf, nagib, presjeci. Osnova za razumijevanje funkcija.'},
-  {id:'p09',name:'09 · Kvadratna funkcija',pts:'6–9',prio:'high',
-   detail:'Tjeme, nultočke, parabola. Najvažnija funkcija na MatB.'},
-  {id:'p10',name:'10 · Eksp. i log. funkcija',pts:'4–6',prio:'med',
-   detail:'Eksponencijalne i logaritamske jednadžbe — rastuće na ispitu.'},
-  {id:'p11',name:'11 · Vektori',pts:'3–5',prio:'low',
-   detail:'Zbrajanje, skalarni produkt, kutovi. Manji broj bodova.'},
-  {id:'p12',name:'12 · Trigonometrija',pts:'4–6',prio:'med',
-   detail:'Sin, cos, tan, identiteti, jednadžbe. Česti u 2. i 3. dijelu.'},
-  {id:'p13',name:'13 · Geometrija ravnine',pts:'4–6',prio:'med',
+  {id:'p09',name:'09 · Kvadratna funkcija',prio:'high',
+   detail:'Tjeme, nultočke, parabola. Poveži graf i izraz funkcije.'},
+  {id:'p10',name:'10 · Eksp. i log. funkcija',prio:'med',
+   detail:'Eksponencijalne i logaritamske jednadžbe — poveži potenciranje i logaritmiranje.'},
+  {id:'p11',name:'11 · Vektori',prio:'low',
+   detail:'Zbrajanje, skalarni produkt, kutovi. Poveži račun s geometrijskim prikazom.'},
+  {id:'p12',name:'12 · Trigonometrija',prio:'med',
+   detail:'Sin, cos, tan, identiteti, jednadžbe. Vježbaj odabir primjenjivoga trigonometrijskog omjera.'},
+  {id:'p13',name:'13 · Geometrija ravnine',prio:'med',
    detail:'Trokuti, kružnica, površine, Heron, poučci. Geometrijska tema.'},
-  {id:'p14',name:'14 · Geometrija prostora',pts:'3–5',prio:'low',
+  {id:'p14',name:'14 · Geometrija prostora',prio:'low',
    detail:'Volumeni, oplošja, dijagonale. Lakši bodovi ako znaš formule.'},
-  {id:'p15',name:'15 · Kombinatorika',pts:'4–6',prio:'high',
-   detail:'Permutacije, kombinacije, vjerojatnost. Rastući trend na ispitu.'},
-  {id:'p16',name:'16 · Statistika',pts:'3–5',prio:'high',
-   detail:'Srednja vrijednost, medijan, mod. Uvijek na ispitu, relativno lako.'},
-  {id:'p17',name:'17 · Nizovi i redovi',pts:'3–5',prio:'med',
+  {id:'p15',name:'15 · Kombinatorika',prio:'high',
+   detail:'Permutacije, kombinacije, vjerojatnost. Provjeri utječe li redoslijed na broj ishoda.'},
+  {id:'p16',name:'16 · Statistika',prio:'high',
+   detail:'Srednja vrijednost, medijan, mod. Vježbaj čitanje sažetaka podataka.'},
+  {id:'p17',name:'17 · Nizovi i redovi',prio:'med',
    detail:'Aritmetički i geometrijski nizovi. Jasne formule, vrijedi naučiti.'},
-  {id:'p18',name:'18 · Financijska matematika',pts:'4–6',prio:'med',
+  {id:'p18',name:'18 · Financijska matematika',prio:'med',
    detail:'Kamate, postotci, anuitet, tečaj. Praktični zadaci s kalkulatorom.'}
 ];
 
@@ -1306,12 +1301,11 @@ function buildBodovnaKarta(){
   var list=document.getElementById('bk-list');
   if(!list)return;
   list.innerHTML=chapters.map(function(c,i){
-    var pts=c.pts==='—'?0:parseInt(c.pts.split('–')[1])||0;
     return '<div class="bk-row" id="bkr'+i+'" onclick="toggleBK('+i+')" data-prio="'+c.prio+'">'
       +'<div class="bk-prio '+c.prio+'"></div>'
       +'<div class="bk-name">'+c.name+'</div>'
       +'<div class="bk-bar-wrap"><div class="bk-bar"><div class="bk-bar-fill '+c.prio+'" id="bkb'+i+'" style="width:0%"></div></div></div>'
-      +'<div class="bk-pts">'+c.pts+(c.pts==='—'?'':' bod')+'</div>'
+      +'<div class="bk-pts">'+chapterPriorityLabel[c.prio]+'</div>'
       +'<div class="bk-chevron">›</div>'
       +'</div>'
       +'<div class="bk-detail" id="bkd'+i+'">'
@@ -1342,38 +1336,24 @@ function filterBK(prio,btn){
 }
 function updateBKTotal(prio){
   var shown=chapters.filter(function(c){return prio==='all'||c.prio===prio;});
-  var pts=shown.reduce(function(sum,c){
-    if(c.pts==='—')return sum;
-    var p=c.pts.split('–');
-    return sum+Math.round((parseInt(p[0]||0)+parseInt(p[1]||0))/2);
-  },0);
+
   var shownEl=document.getElementById('bk-shown');
-  var ptsEl=document.getElementById('bk-pts-total');
   if(shownEl)shownEl.textContent=shown.length;
-  if(ptsEl)ptsEl.textContent='~'+pts;
 }
 
-/* ── TOP5 CHART ── */
-var top5data=[
-  {id:'p02',name:'P02 · Razlomci/postoci',pts:8,color:'var(--red)'},
-  {id:'p09',name:'P09 · Kvadratna f.',pts:8,color:'var(--amber)'},
-  {id:'p06',name:'P06 · Kvadratne jedn.',pts:7,color:'var(--amber)'},
-  {id:'p07',name:'P07 · Sustavi',pts:6,color:'var(--cyan)'},
-  {id:'p15',name:'P15 · Kombinatorika',pts:6,color:'var(--violet)'},
-  {id:'p16',name:'P16 · Statistika',pts:5,color:'var(--cyan)'},
-];
+/* ── UDJELI ISPITNIH PODRUČJA ── */
+var top5data=${JSON.stringify(MAT_B_ISPIT.podrucja)};
 function buildTop5Chart(){
   var el=document.getElementById('top5-chart');
   if(!el)return;
   el.innerHTML=top5data.map(function(d){
-    return '<a href="#" onclick="navigateChapter(\\\''+d.id+'\\\')" style="display:flex;align-items:center;gap:10px;padding:7px 0;border-bottom:1px solid var(--bd);text-decoration:none;transition:opacity .15s" onmouseover="this.style.opacity=\\'.75\\'" onmouseout="this.style.opacity=\\'1\\'">'
-      +'<div style="font-family:var(--mono);font-size:11px;color:var(--t2);min-width:160px;flex-shrink:0">'+d.name+'</div>'
+    return '<div style="display:flex;align-items:center;gap:10px;padding:7px 0;border-bottom:1px solid var(--bd)">'
+      +'<div style="font-family:var(--mono);font-size:11px;color:var(--t2);min-width:0;flex:0 1 180px;overflow-wrap:anywhere">'+d.naziv+'</div>'
       +'<div style="flex:1;height:16px;background:var(--bd);border-radius:3px;overflow:hidden">'
-      +'<div style="height:100%;background:'+d.color+';border-radius:3px;width:0%;transition:width .7s cubic-bezier(.4,0,.2,1)" class="top5-bar" data-w="'+Math.round(d.pts/8*100)+'%"></div>'
+      +'<div style="height:100%;background:'+d.boja+';border-radius:3px;width:0%;transition:width .7s cubic-bezier(.4,0,.2,1)" class="top5-bar" data-w="'+d.udio+'%"></div>'
       +'</div>'
-      +'<div style="font-family:var(--mono);font-size:11px;font-weight:700;color:'+d.color+';min-width:28px;text-align:right">'+d.pts+'</div>'
-      +'<div style="font-family:var(--mono);font-size:9px;color:var(--amber)">→</div>'
-      +'</a>';
+      +'<div style="font-family:var(--mono);font-size:11px;font-weight:700;color:'+d.boja+';min-width:35px;text-align:right">'+d.udio+' %</div>'
+      +'</div>';
   }).join('');
 }
 function animateTop5(){
@@ -1382,27 +1362,25 @@ function animateTop5(){
   });
 }
 
-/* ── OCJENSKI KALKULATOR ── */
+/* ── CILJ PRIPREME ── */
 var ocjData={
-  2:{pts:'40',color:'var(--red)',pct:'50%',focus:'Savladaj samo visoki prioritet do razine "uvijek točno".',
+  2:{color:'var(--red)',focus:'Savladaj samo visoki prioritet do razine "uvijek točno".',
      poglavlja:'<span onclick="navigateChapter(&#39;p02&#39;)" style="cursor:pointer;color:var(--amber)">P02</span>, <span onclick="navigateChapter(&#39;p05&#39;)" style="cursor:pointer;color:var(--amber)">P05</span>, <span onclick="navigateChapter(&#39;p06&#39;)" style="cursor:pointer;color:var(--amber)">P06</span>, <span onclick="navigateChapter(&#39;p08&#39;)" style="cursor:pointer;color:var(--amber)">P08</span>'},
-  3:{pts:'52',color:'var(--amber)',pct:'65%',focus:'Visoki prioritet + dodaj funkcije i statistiku.',
-     poglavlja:'Gore + <span onclick="navigateChapter(&#39;p09&#39;)" style="cursor:pointer;color:var(--amber)">P09</span>, <span onclick="navigateChapter(&#39;p12&#39;)" style="cursor:pointer;color:var(--amber)">P12</span>, <span onclick="navigateChapter(&#39;p15&#39;)" style="cursor:pointer;color:var(--amber)">P18</span>, <span onclick="navigateChapter(&#39;p16&#39;)" style="cursor:pointer;color:var(--amber)">P16</span>'},
-  4:{pts:'64',color:'var(--cyan)',pct:'80%',focus:'Svi visokog i srednji prioritet, dublja priprema.',
-     poglavlja:'Gore + <span onclick="navigateChapter(&#39;p10&#39;)" style="cursor:pointer;color:var(--amber)">P10</span>, <span onclick="navigateChapter(&#39;p11&#39;)" style="cursor:pointer;color:var(--amber)">P11</span>, <span onclick="navigateChapter(&#39;p15&#39;)" style="cursor:pointer;color:var(--amber)">P13</span>, <span onclick="navigateChapter(&#39;p12&#39;)" style="cursor:pointer;color:var(--amber)">P17</span>'},
-  5:{pts:'72',color:'var(--green)',pct:'90%',focus:'Kompletna priprema svih 18 poglavlja. Barem 2 mock ispita.',
-     poglavlja:'Sva poglavlja P01 – P18 + <span onclick="navigateChapter(&#39;p18&#39;)" style="cursor:pointer;color:var(--amber)">P17 Nizovi i redovi</span>'}
+  3:{color:'var(--amber)',focus:'Visoki prioritet + dodaj funkcije i statistiku.',
+     poglavlja:'Gore + <span onclick="navigateChapter(&#39;p09&#39;)" style="cursor:pointer;color:var(--amber)">P09</span>, <span onclick="navigateChapter(&#39;p12&#39;)" style="cursor:pointer;color:var(--amber)">P12</span>, <span onclick="navigateChapter(&#39;p15&#39;)" style="cursor:pointer;color:var(--amber)">P15</span>, <span onclick="navigateChapter(&#39;p16&#39;)" style="cursor:pointer;color:var(--amber)">P16</span>'},
+  4:{color:'var(--cyan)',focus:'Svi visokog i srednji prioritet, dublja priprema.',
+     poglavlja:'Gore + <span onclick="navigateChapter(&#39;p10&#39;)" style="cursor:pointer;color:var(--amber)">P10</span>, <span onclick="navigateChapter(&#39;p11&#39;)" style="cursor:pointer;color:var(--amber)">P11</span>, <span onclick="navigateChapter(&#39;p15&#39;)" style="cursor:pointer;color:var(--amber)">P15</span>, <span onclick="navigateChapter(&#39;p12&#39;)" style="cursor:pointer;color:var(--amber)">P12</span>'},
+  5:{color:'var(--green)',focus:'Kompletna priprema svih 18 poglavlja. Barem 2 mock ispita.',
+     poglavlja:'Sva poglavlja P01–P18'}
 };
-var currentOcj=null;
 function showOcjena(g,btn){
+  var d=ocjData[g];
+  if(!d)return;
   document.querySelectorAll('.ocj-card').forEach(function(c){c.classList.remove('on')});
   btn.classList.add('on');
-  currentOcj=g;
-  var d=ocjData[g];
   var res=document.getElementById('ocj-result');
-  res.innerHTML='<div class="ocj-result-head">Za ocjenu <strong style="color:'+d.color+'">'+g+'</strong> trebaš:</div>'
-    +'<div class="ocj-result-big" style="color:'+d.color+'">'+d.pts+'/80 bodova</div>'
-    +'<div style="font-family:var(--mono);font-size:11px;color:var(--t3);margin-bottom:10px">'+d.pct+' od maksimuma</div>'
+  res.innerHTML='<div class="ocj-result-head">Cilj pripreme je ocjena <strong style="color:'+d.color+'">'+g+'</strong></div>'
+    +'<div style="font-family:var(--mono);font-size:11px;color:var(--t3);margin-bottom:10px">'+gradeSource+'</div>'
     +'<div class="ocj-result-focus">'+d.focus+'<br><strong style="color:var(--t1)">Fokus:</strong> '+d.poglavlja+'</div>';
   res.classList.add('show');
   tabProgress[1]=Math.max(tabProgress[1],80);updateProg();
@@ -1413,21 +1391,19 @@ function showOcjena(g,btn){
 /* ── TIME MANAGER ANIMATION ── */
 function animateTimeBars(){
   setTimeout(function(){
-    var bars=[['tb1',17],['tb2',33],['tb3',43],['tb4',7]];
-    bars.forEach(function(b,i){
+    ${JSON.stringify(rasporedMinuta)}.forEach(function(minutes,i){
       setTimeout(function(){
-        var el=document.getElementById(b[0]);
-        if(el)el.style.width=b[1]+'%';
+        var el=document.getElementById('tbar'+(i+1));
+        if(el)el.style.width=Math.round(minutes/${trajanje}*100)+'%';
       },i*150);
     });
   },400);
 }
 
 function animateBars(){
-  var maxPts=8;
+  var priorityWidth={high:100,med:66,low:33};
   chapters.forEach(function(c,i){
-    var pts=c.pts==='—'?0:parseInt(c.pts.split('–')[1])||0;
-    var pct=Math.round(pts/maxPts*100);
+    var pct=priorityWidth[c.prio];
     setTimeout(function(){
       var bar=document.getElementById('bkb'+i);
       if(bar)bar.style.width=pct+'%';
@@ -1457,7 +1433,7 @@ function toggleBK(i){
 var plans={
   2:{
     title:'2 tjedna — hitna priprema',
-    desc:'Fokus isključivo na visoki prioritet. Cilj: 40–52 boda (prolaz do dobrog).',
+    desc:'Obnovi temelje i riješi jednu simulaciju uz analizu pogrešaka.',
     weeks:[
       {num:1,focus:'Temelji visokog prioriteta',days:[
         {d:'Pon',t:'P02 Postoci — cijela skripta (L0+L1+L2)',tag:'obavezno'},
@@ -1481,7 +1457,7 @@ var plans={
   },
   4:{
     title:'4 tjedna — solidna priprema',
-    desc:'Visoki + srednji prioritet. Cilj: 52–64 boda (dobar do vrlo dobar).',
+    desc:'Obnovi temelje i proširi vježbu na funkcije, geometriju i rad s podatcima.',
     weeks:[
       {num:1,focus:'Visoki prioritet — temelji',days:[
         {d:'Pon',t:'P02 Postoci — cijela skripta',tag:'obavezno'},
@@ -1503,10 +1479,10 @@ var plans={
       ]},
       {num:3,focus:'Srednji prioritet',days:[
         {d:'Pon',t:'P10 Eksponencijalna funkcija'},
-        {d:'Uto',t:'P11 Logaritamska funkcija'},
-        {d:'Sri',t:'P12 Nizovi'},
-        {d:'Čet',t:'P13 Financijska matematika'},
-        {d:'Pet',t:'P17 Trigonometrija'},
+        {d:'Uto',t:'P10 Logaritamska funkcija'},
+        {d:'Sri',t:'P17 Nizovi'},
+        {d:'Čet',t:'P18 Financijska matematika'},
+        {d:'Pet',t:'P12 Trigonometrija'},
         {d:'Sub',t:'Ponavljanje — L0 svih do sad'},
         {d:'Ned',t:'Odmor'},
       ]},
@@ -1523,29 +1499,29 @@ var plans={
   },
   8:{
     title:'8 tjedana — komforna priprema',
-    desc:'Sve teme, dublja priprema. Cilj: 64–72 boda (vrlo dobar).',
+    desc:'Prođi sva područja i pred kraj odradi dvije vremenski ograničene vježbe.',
     weeks:[
       {num:'1–2',focus:'Temelji — P01 do P07',days:[
         {d:'Tjed 1',t:'P01 Skupovi · P02 Postoci · P03 Potencije · P04 Algebarski izrazi'},
         {d:'Tjed 2',t:'P05 Linearne jednadžbe · P06 Kvadratne jednadžbe · P07 Sustavi'},
       ]},
-      {num:'3–4',focus:'Funkcije — P08 do P11',days:[
+      {num:'3–4',focus:'Funkcije — P08 do P10',days:[
         {d:'Tjed 3',t:'P08 Linearna funkcija · P09 Kvadratna funkcija'},
-        {d:'Tjed 4',t:'P10 Eksponencijalna · P11 Logaritamska'},
+        {d:'Tjed 4',t:'P10 Eksponencijalna i logaritamska funkcija'},
       ]},
       {num:'5–6',focus:'Nizovi, Financije, Geometrija',days:[
-        {d:'Tjed 5',t:'P12 Nizovi · P13 Financijska matematika'},
-        {d:'Tjed 6',t:'P14 Vektori · P15 Pravac · P16 Kružnica'},
+        {d:'Tjed 5',t:'P17 Nizovi · P18 Financijska matematika'},
+        {d:'Tjed 6',t:'P11 Vektori · P13 Geometrija ravnine · P14 Geometrija prostora'},
       ]},
       {num:'7–8',focus:'Trig, Statistika + Finalizacija',days:[
-        {d:'Tjed 7',t:'P17 Trigonometrija · P15 Kombinatorika · P16 Statistika'},
+        {d:'Tjed 7',t:'P12 Trigonometrija · P15 Kombinatorika · P16 Statistika'},
         {d:'Tjed 8',t:'P18 Financijska matematika · 2× simulacija ispita · pregled grešaka'},
       ]},
     ]
   },
   12:{
     title:'12 tjedana — maksimalna priprema',
-    desc:'Kompletan program, sve teme, cijele skripte. Cilj: 72–80 bodova (odličan).',
+    desc:'Rasporedi gradivo na cijelo razdoblje i ostavi dovoljno vremena za simulacije.',
     weeks:[
       {num:'1–3',focus:'Temelji',days:[
         {d:'Tjed 1',t:'P01 · P02 (fokus — najvažnije!)'},
@@ -1559,7 +1535,7 @@ var plans={
       ]},
       {num:'7–9',focus:'Geometrija + Trig',days:[
         {d:'Tjed 7',t:'P14 · P15 · P16'},
-        {d:'Tjed 8',t:'P17 Trigonometrija (više vremena)'},
+        {d:'Tjed 8',t:'P12 Trigonometrija (više vremena)'},
         {d:'Tjed 9',t:'P18 · P16 + ponavljanje'},
       ]},
       {num:'10–12',focus:'Finalizacija',days:[
@@ -1582,10 +1558,10 @@ function animateCounter(id,target,duration){
   },duration/20);
 }
 function animateStatCounters(){
-  animateCounter('sc-bod',80,600);
-  animateCounter('sc-min',150,700);
-  animateCounter('sc-pog',20,500);
-  animateCounter('sc-zad',24,550);
+  animateCounter('sc-bod',${MAT_B_BODOVI},600);
+  animateCounter('sc-min',${trajanje},700);
+  animateCounter('sc-pog',chapters.length,500);
+  animateCounter('sc-zad',${kratki.do},550);
 }
 
 function showPlan(weeks,btn){

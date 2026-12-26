@@ -1,0 +1,245 @@
+{
+  "Hamlet": {
+    "title": "Kako se u Hamletu prepleću gluma i otkrivanje istine?",
+    "kind": "Esej",
+    "prompt": [
+      "U svojem izdanju pročitaj drugi prizor trećega čina, od Hamletova dogovora s Horacijem do prekida predstave. Označi tko govori, tko koga promatra i gdje se izvođenje prekida. Poveži prizor s Hamletovom odlukom na kraju prvoga čina i s Klaudijevim monologom u trećem prizoru trećega čina."
+    ],
+    "paragraphs": [
+      "U tragediji Hamlet engleskoga renesansnog dramatičara Williama Shakespearea danski kraljević suočen je s optužbom koju mu je teško i prihvatiti i odbaciti. Duh koji se predstavlja kao njegov otac tvrdi da ga je ubio vlastiti brat, sadašnji kralj Klaudije. Od Hamleta traži osvetu. Kako se osvetiti čovjeku čija se krivnja ne može dokazati pred dvorom? Hamlet se služi glumom da bi otkrio istinu. Glumeći ludilo prikriva što zna i iskušava ljude oko sebe, a priređujući predstavu pokušava navesti osumnjičenika da se sam oda. U oba slučaja uspjeh njegove zamisli ovisi o tome koliko pouzdano umije protumačiti tuđe ponašanje.",
+      "Na kraju prvoga čina Hamlet upozorava prijatelje da bi se mogao početi neobično ponašati. Ta najava mijenja način na koji gledamo njegov sljedeći susret s Polonijem. Kad ga oslovi kao trgovca ribom, kraljević naizgled ne prepoznaje čovjeka s kojim razgovara. Međutim, čim se u razgovoru spomene Polonijeva kći, Hamlet pokazuje da vrlo dobro zna što njegova sugovornika zaokuplja. Polonije u neobičnim odgovorima naslućuje smisao, ali ih uporno tumači u skladu sa svojom pretpostavkom da je kraljević poludio zbog nesretne ljubavi. Gledatelj koji je čuo Hamletovu najavu može u istim riječima prepoznati porugu. Dramska ironija proizlazi iz te razlike u znanju. Hamletov nastup tako razotkriva koliko je dvorski savjetnik spreman u tuđem govoru pronaći potvrdu vlastita mišljenja.",
+      "U prizoru predstave pred dvorom i sam se Hamlet izlaže opasnosti kojoj je podlegao Polonije. Očekuje da će se Klaudije odati kad na pozornici prepozna način na koji je prema Duhovu iskazu ubijen prijašnji kralj. Stalo mu je do toga da netko neovisno o njemu promatra kraljevo lice pa unaprijed traži Horacijevu pomoć. Dok dvor gleda glumce, dvojica prijatelja gledaju kralja. Kada glumac ulijeva otrov usnulomu čovjeku u uho, Hamlet svojim komentarom dodatno usmjerava pozornost na zločin. Klaudije ustaje, traži svjetlo i odlazi. Naglim prekidom izvedbe mijenjaju se uloge na pozornici. Gledatelj čiju su reakciju prijatelji iščekivali postaje središtem zbivanja, a kratke zapovijedi i uzvici prekidaju dotadašnju izmjenu glumačkih replika i Hamletovih dosjetki. Postupak predstave u predstavi omogućuje publici da istodobno prati prikaz zločina i posljedice koje taj prikaz izaziva na dvoru.",
+      "Za Hamleta je kraljev odlazak dovoljan da povjeruje Duhu. Ipak, prekid izvedbe nije priznanje ubojstva. Gledatelji Shakespeareove tragedije dobit će izravnu potvrdu tek kada u sljedećem prizoru čuju kako Klaudije nasamo govori o bratoubojstvu. Hamlet taj dio njegova monologa ne čuje. Shakespeare tako u tradicionalni zaplet tragedije osvete uvodi pitanje kako pojedinac može provjeriti nalog koji prima od nadnaravnoga bića. U kraljevićevoj potrebi da promatranjem, razgovorom i vlastitom prosudbom ispita vjerodostojnost toga naloga prepoznaje se renesansno povjerenje u čovjekovu sposobnost rasuđivanja, ali i svijest o granicama te sposobnosti.",
+      "Gluma Hamletu omogućuje da otkrije kako drugi zaključuju i što pokušavaju prikriti. Polonije odaje vlastitu predrasudu načinom na koji tumači kraljevićeve riječi, a Klaudije privlači pozornost upravo pokušajem da zaustavi predstavu. Razlika između onoga što Hamlet može opaziti i onoga što kazališna publika na kraju saznaje pokazuje zašto je u ovoj tragediji i najuspjelija gluma tek početak prosudbe o istini."
+    ],
+    "size": 494,
+    "checks": [
+      [
+        "Koju tvrdnju razvija prvi argument?",
+        "Polonije tumači Hamletove riječi prema unaprijed stvorenoj pretpostavci. Najava glume u prvome činu čitatelju daje znanje koje Polonije nema. Time je objašnjena dramska ironija."
+      ],
+      [
+        "Koji dokaz povezuje stil i značenje prizora?",
+        "Nakon igre riječima dolaze kratke zapovijedi i uzvici. Promjena ritma prati prekid izvedbe i premješta pozornost s glumaca na kralja. Provjeri tu promjenu u svojem prijevodu."
+      ],
+      [
+        "Kako bi popravio rečenicu „Hamlet je čuo Klaudijevo priznanje”?",
+        "Razdvoji dvije perspektive. Hamlet opaža kraljev odlazak, a publika poslije čuje priznanje. Razlika između opažanja i sigurnoga znanja povezuje argumente i zaključak."
+      ],
+      [
+        "Kako je uključen književnopovijesni kontekst?",
+        "Od kraljevića u tragediji osvete očekuje se djelovanje. On zastaje kako bi sam prosudio vjerodostojnost Duhova naloga. Tumačenje renesansnoga povjerenja u prosudbu proizlazi iz te odluke."
+      ]
+    ]
+  },
+  "Knjiznica": {
+    "title": "Kome odgovara dulji rad knjižnice?",
+    "kind": "Sažetak",
+    "prompt": [
+      "Maturiraj · izvorni članak za vježbu",
+      "U ponedjeljak u osam navečer pred knjižnicom su ostala tri bicikla. U prizemlju je jedna čitateljica vraćala knjige, a na katu su dvojica učenika spremala bilježnice. Da ste u tom trenutku zavirili u zgradu, možda biste zaključili da je produljeno radno vrijeme privuklo tek troje ljudi. Da ste došli sat prije, u čitaonici biste zatekli gotovo cijeli razred. Koji od tih dvaju prizora bolje opisuje potrebe stanovnika? Zamislimo grad koji je odlučio iskušati novi raspored i pred kojim je upravo takvo pitanje.",
+      "Gradska knjižnica već godinama radnim danom prima posjetitelje od osam do šest. Stanovnici koji rade izvan grada žale se da se ne stižu vratiti s posla prije zatvaranja. Učenici koji pohađaju nastavu u poslijepodnevnoj smjeni mogu doći ujutro, no dio njih tada ima druge obveze. Knjižničari su stoga predložili da knjižnica tijekom šest tjedana ponedjeljkom i srijedom ostane otvorena do osam navečer. Kako bi ukupan broj radnih sati ostao isti, tim bi se danima vrata otvorila dva sata kasnije nego inače.",
+      "Prijedlog se na prvi pogled čini pravednim. Knjižnica bi bila dostupna jednako dugo kao i dosad, a priliku za dolazak dobili bi i oni koji se predvečer tek vraćaju u grad. Međutim, u osam ujutro novine ondje čitaju umirovljenici. Roditelji s malom djecom svraćaju na pričaonicu, a putnici iz okolnih mjesta vraćaju knjige između dolaska autobusa i početka radnoga vremena obližnjih službi. Za nekoga tko se u deset već mora ukrcati u povratni autobus pomicanje početka rada može značiti gubitak jedinoga termina za posjet.",
+      "Kako bi saznali što se promijenilo, knjižničari su prije pokusa tijekom šest tjedana bilježili koliko ljudi svakoga sata ulazi u zgradu. Jednako su postupili tijekom pokusa. Promatrali su iste dane u tjednu i posebno označili posjete organiziranih skupina. Jedan dolazak razreda može znatno povećati broj posjeta u inače mirnom terminu. Takav posjet treba zabilježiti, ali valja znati i koliko ljudi redovito dolazi kad nema posebnih događanja. Usporedba dvaju ponedjeljaka odabranih nasumce teško bi otkrila tu razliku.",
+      "Drugi se problem pojavio kad je trebalo procijeniti što posjetitelji u knjižnici rade. Učenica koja dva sata za istim stolom rješava zadatke iz matematike na izlasku možda neće posuditi nijednu knjigu. Čitatelj koji je unaprijed naručio četiri romana može ih preuzeti za nekoliko minuta. Kad bi se uspjeh pokusa procjenjivao samo prema broju posuđenih knjiga, čitaonica bi se mogla činiti suvišnom i onda kad se u njoj ne može pronaći slobodna stolica. Zato su zaposlenici u određenim razmacima bilježili i broj zauzetih mjesta.",
+      "Ni ulasci ni popunjenost čitaonice ne govore mnogo o onima koji su prestali dolaziti. Knjižničari su na izlazu postavili kutiju za prijedloge. Nakon tjedan dana primijetili su da povoljne komentare ostavljaju pretežno večernji posjetitelji. Kako bi doprli i do drugih stanovnika, podijelili su kratke upitnike na autobusnom kolodvoru, u školama i u mjesnim odborima. Stanovnici su mogli naznačiti u kojim bi terminima dolazili i što ih u tome sprječava. Za odgovor nije bilo potrebno navesti ime ni broj članske iskaznice.",
+      "Iz odgovora se pokazalo da dio stanovnika treba samo mogućnost vraćanja knjiga prije polaska autobusa. Njima bi koristio pretinac za povrat na vanjskom zidu knjižnice. No takav pretinac neće pomoći roditeljima koji žele sudjelovati u jutarnjoj pričaonici. Za njih bi bilo korisnije očuvati barem jedan rani termin usklađen s polascima autobusa. S druge strane, učenicima koji se pripremaju za ispite važno je da mogu unaprijed računati na mirno mjesto za rad barem jedne večeri u tjednu.",
+      "Prije nego što grad trajno promijeni raspored, trebalo bi objaviti što je pokus pokazao i gdje prikupljeni podatci još ostavljaju nedoumice. Večernji termin vrijedi zadržati ako otvara vrata ljudima koji prije nisu mogli dolaziti. Pritom valja osigurati i prikladnu zamjenu za usluge koje su drugi izgubili. Odluka će biti uvjerljivija ako knjižnica nakon nekoliko mjeseci ponovno provjeri mogu li različite skupine stanovnika doista koristiti ono što im je potrebno."
+    ],
+    "paragraphs": [
+      "U članku „Kome odgovara dulji rad knjižnice?” Maturiraj na zamišljenome primjeru gradske knjižnice objašnjava kako procijeniti odgovara li promjena radnoga vremena potrebama različitih skupina stanovnika.",
+      "Zbog poteškoća zaposlenih i učenika s dolaskom prije zatvaranja knjižničari predlažu da tijekom šest tjedana dva dana u tjednu rade dulje navečer. Kako bi zadržali isti broj radnih sati, tih bi dana knjižnicu otvorili kasnije. Time bi nekim jutarnjim posjetiteljima, osobito putnicima ovisnima o voznome redu autobusa, mogli onemogućiti dolazak.",
+      "Knjižničari uspoređuju broj ulazaka po satima tijekom jednakih razdoblja prije promjene i za njezina trajanja. Posebno evidentiraju organizirane posjete kako bi razlikovali povremene dolaske velikih skupina od redovite potražnje. Prate i zauzetost čitaonice jer se korištenje prostora za učenje ne može procijeniti samo prema broju posuđenih knjiga.",
+      "Prijedloge u samoj knjižnici ponajviše ostavljaju večernji korisnici. Kako bi doznali mišljenje ljudi kojima novi raspored otežava dolazak, knjižničari provode anketu i izvan knjižnice, primjerice na autobusnom kolodvoru. Nekim bi putnicima odgovarao vanjski pretinac za povrat knjiga, dok obiteljima koje sudjeluju u jutarnjem programu treba osigurati rani termin. Učenicima je važna predvidljiva dostupnost prostora za večernje učenje.",
+      "Autor podržava večernji rad ako omogućuje dolazak novim korisnicima uz očuvanje pristupa uslugama za ostale. Smatra da rezultate pokusa treba javno obrazložiti i nakon nekoliko mjeseci ponovno ispitati odgovara li raspored potrebama stanovnika."
+    ],
+    "size": 212,
+    "checks": [
+      [
+        "Zašto se bicikli ne spominju u sažetku?",
+        "Uvodni prizor pokazuje koliko je nepouzdano zaključivati na temelju jednoga trenutka. Broj bicikala nije mjera uspjeha pokusa. U sažetku je važnije objasniti usporedbu jednakih razdoblja."
+      ],
+      [
+        "Zašto valja zadržati podatak o anketi izvan knjižnice?",
+        "Upitnik dostupan samo u knjižnici ne bi dopro do ljudi koji više ne mogu doći. Mjesto anketiranja objašnjava kako je uočena slabost prvoga načina prikupljanja mišljenja."
+      ],
+      [
+        "Bi li bilo točno napisati da je knjižnica povećala broj radnih sati?",
+        "Ne. Dva sata večernjega rada zamjenjuju dva jutarnja sata. Ukupno trajanje ostaje isto, a mijenja se dostupnost usluga pojedinim skupinama."
+      ],
+      [
+        "Čiji stav prenosi zaključak?",
+        "Autor pod određenim uvjetima podržava promjenu. Izostavljanjem uvjeta ili dodavanjem prijedloga da se uvede nedjeljni rad promijenio bi se autorov stav."
+      ]
+    ]
+  },
+  "Stranac": {
+    "title": "Je li Meursault osuđen samo zbog onoga što je učinio?",
+    "kind": "Esej",
+    "prompt": [
+      "U svojem izdanju pročitaj prvo i šesto poglavlje prvoga dijela, od dolaska u dom za starije do završetka pogreba te od Meursaultova povratka do izvora do kraja prizora na plaži. Zatim u trećem i četvrtom poglavlju drugoga dijela pronađi svjedočenja ljudi iz doma i Marie te završne govore odvjetnika i tužitelja. U svojim bilješkama usporedi što Meursault primjećuje u trenutku događaja s onim što tužitelj od tih pojedinosti čini na suđenju."
+    ],
+    "paragraphs": [
+      "Meursault u Camusovu romanu Stranac ubija čovjeka na plaži i na kraju biva osuđen na smrt. Na sudu se, međutim, iznova govori o majčinu pogrebu i o tome što je optuženik radio dan poslije. Kako je ponašanje prema majci postalo dokaz protiv njega u postupku zbog ubojstva? Način na koji je Camus rasporedio prizore daje odgovor na to pitanje. Dok Meursault u prvom dijelu romana iznosi događaje onako kako ih je doživio, u drugome dijelu sluša tužitelja kako od istih događaja sastavlja priču o njegovu karakteru. Presuda slijedi nakon suđenja za ubojstvo u kojemu je osjećajna neprilagođenost optuženika imala važnu ulogu.",
+      "Na bdjenju Meursault odbija vidjeti majčino tijelo, pije kavu s mlijekom koju mu nudi vratar i puši. Tijekom pogrebne povorke zaokupljen je vrućinom i tjelesnim naporom. Pripovijedanje u prvome licu daje tim pojedinostima mjesta koliko i razgovorima s ljudima u domu. Čitatelj iz njih može zaključiti da je Meursault umoran i da mu je neugodno, dok njegov odnos prema majci ostaje otvoren tumačenju. Na suđenju se iste pojedinosti povezuju kao znakovi bešćutnosti. Marie potvrđuje da su se dan nakon pogreba kupali i otišli u kino gledati komediju. Iz njezine se izjave izdvaja redoslijed događaja, a tužitelj mu daje moralno značenje. Sud tako dobiva priču o čovjeku koji se nije ponašao onako kako se očekuje od sina nakon majčine smrti.",
+      "Na plaži se Meursault vraća do izvora i ondje ponovno nailazi na čovjeka s kojim se Raymond ranije sukobio. Bljesak s oštrice noža i znoj koji mu se slijeva u oči zauzimaju središnje mjesto u opisu neposredno prije prvoga pucnja. Čitatelj tako zna više o onome što je Meursault osjetio nego o razlogu zbog kojega je povukao okidač. Pritom je važna stanka nakon prvoga pucnja. Meursault zatim još četiri puta puca u nepomično tijelo. Stanka usporava prizor i usmjerava pozornost na ponavljanje čina. Vrućina i zaslijepljenost pomažu razumjeti njegovo pripovijedanje o prvom pucnju, dok ti podaci sami po sebi ne objašnjavaju zašto je nastavio pucati. Zato se pitanje njegove odgovornosti ne iscrpljuje u kritici načina na koji ga sud prikazuje.",
+      "U završnome govoru tužitelj povezuje sinovo ponašanje pri pokopu s načinom na koji je počinio ubojstvo. Optuženiku tako pripisuje postojanu, zločinačku narav koja bi trebala objasniti oba prizora. Roman iz 1942. godine često se povezuje s Camusovim promišljanjem apsurda. U sudnici se dodir s tim pitanjem vidi u raskoraku između potrebe za jasnim objašnjenjem i Meursaultova iskaza koji takvo objašnjenje ne daje. Upečatljivo je i što žrtva u romanu smještenom u kolonijalni Alžir ostaje bez imena. Mnogo više doznajemo o navikama i osjećajima optuženika nego o čovjeku kojemu je oduzeo život. Ta neravnoteža poziva čitatelja da promisli čija je priča u sudnici dobila prostor.",
+      "Meursault je skrivio smrt čovjeka i prizor na plaži daje sudu konkretne razloge za ispitivanje njegove odgovornosti. Presuda ipak dolazi na kraju rasprave u kojoj se prosuđuje i kako je tugovao, s kim se družio i što je radio poslije pogreba. Kad se bdjenje i plaža ponovno pojave u sudnici, razlika između Meursaultova doživljaja i tužiteljeve rekonstrukcije pokazuje koliko se lako prosudba o počinjenom činu može proširiti na prosudbu o cijeloj osobi."
+    ],
+    "size": 516,
+    "checks": [
+      [
+        "Koju tvrdnju razvija prvi argument?",
+        "Tužitelj tumači pojedinosti s bdjenja i iz dana nakon pogreba kao znakove Meursaultove bešćutnosti. Usporedi njegovu uporabu tih podataka s Meursaultovim pripovijedanjem o istim događajima."
+      ],
+      [
+        "Koji dokaz povezuje pripovjedni postupak i značenje prizora?",
+        "U vlastitom izdanju pronađi stanku između prvoga pucnja i četiriju sljedećih. Obrati pozornost na to što Meursault neposredno prije čina opaža te na to kako slijed pucnjeva otežava svođenje ubojstva na jedan podražaj."
+      ],
+      [
+        "Kako bi popravio rečenicu „Meursault je osuđen zato što nije plakao”?",
+        "Zadrži ubojstvo kao predmet suđenja. Objasni kako tužitelj ponašanje na pogrebu koristi da bi izgradio sliku optuženikova karaktera i njome protumačio zločin."
+      ],
+      [
+        "Kako esej povezuje djelo s pojmom apsurda?",
+        "Tužitelj očekuje dosljednu priču o ljudskim pobudama, dok Meursault nudi osjete i pojedinačne događaje. Esej taj raskorak pokazuje usporedbom dvaju načina govora o istim prizorima."
+      ]
+    ]
+  },
+  "Zlocin": {
+    "title": "Kako Raskoljnikovljevi postupci dovode u pitanje njegovu teoriju o iznimnim ljudima?",
+    "kind": "Esej",
+    "prompt": [
+      "U svojem izdanju pročitaj peto poglavlje trećega dijela, od Porfirijeva pitanja o Raskoljnikovljevu članku do završetka njihova razgovora o iznimnim ljudima. Zatim u četvrtom poglavlju petoga dijela pronađi razgovor u kojemu Raskoljnikov priznaje zločin Sonji. Označi mjesta na kojima mijenja objašnjenje svojega postupka. Usporedi završetak toga razgovora s posljednjim poglavljem epiloga, u kojem se Sonja i Raskoljnikov susreću kraj rijeke."
+    ],
+    "paragraphs": [
+      "U romanu Zločin i kazna Fjodora Mihajloviča Dostojevskoga bivši student Rodion Raskoljnikov ubija zalagaoničarku Aljonu Ivanovnu i njezinu sestru Lizavetu. Prije ubojstva razvio je teoriju prema kojoj iznimni ljudi mogu sebi dopustiti da prekrše zakon kad to zahtijeva provedba njihove zamisli. Ubojstvom pokušava utvrditi pripada li i sam toj skupini. Dostojevski njegovu teoriju iskušava kroz ono što Raskoljnikov čini, kroz objašnjenja koja daje Sonji i kroz promjenu koja se nazire u epilogu. U svakom od tih trenutaka sve je teže svesti ljudski život na primjer kojim bi se potvrdilo pravilo.",
+      "Kada ga Porfirije pita o članku koji je objavio, Raskoljnikov izlaže podjelu ljudi s lakoćom kojom govori o povijesnim ličnostima. Može zamisliti da će ljudi poslije opravdati prijestup koji je omogućio neku veliku promjenu. Međutim, u prizoru ubojstva tijek događaja ubrzo izmiče njegovu planu. Lizaveta nailazi neočekivano i on je ubija jer ga je zatekla u stanu. Njezina smrt pokazuje kako se prvotno opravdanje širi čim treba ukloniti posljedice prvoga čina. Predmete koje je uzeo skriva pod kamenom bez provjere njihove vrijednosti. Čitatelj koji prati njegovu žurbu tijekom ubojstva i strah nakon njega teško može prihvatiti predodžbu o čovjeku koji hladno odlučuje čemu će poslužiti njegov postupak. Dostojevski tako ideju koju junak u razgovoru izlaže u općim crtama suočava s nizom pojedinosti koje junak nije kadar nadzirati.",
+      "To se proturječje u razgovoru sa Sonjom čuje u samome načinu na koji Raskoljnikov govori. Kad joj prizna ubojstva, navodi siromaštvo, govori o Napoleonu i naposljetku priznaje koliko mu je bilo važno iskušati vlastitu odvažnost. Smjena motiva pokazuje njegovu potrebu da sebi objasni djelo i nakon što je drugoj osobi otkrio što je učinio. Sonja ga pita ima li pravo ubijati. Njezino pitanje u središte razgovora vraća živote ljudi o kojima on pokušava rasuđivati kao o zaprekama. U ruskom realizmu devetnaestoga stoljeća siromaštvo i društvena nejednakost važni su za razumijevanje položaja likova. Dostojevski im daje konkretnu težinu kroz život bivšega studenta, a u razgovoru sa Sonjom pokazuje kako se taj društveni pritisak prepleće s njegovim ponosom i željom za moći.",
+      "Kazna u Sibiru odvaja priznanje od unutarnje promjene. Raskoljnikov i nakon osude dugo promatra zločin ponajprije kao vlastiti neuspjeh. Nakon bolesti u epilogu susreće Sonju kraj rijeke i baca joj se pred noge. Njegova gesta odgovara na njezinu ustrajnost i blizinu, koje dotad često dočekuje šutnjom ili razdražljivošću. Pripovjedač taj trenutak prikazuje kao početak postupne promjene. Zato mu prethodi tako dugo razdoblje u kojemu je Raskoljnikov svjestan kazne, a još se drži svojih starih sudova. Završetak čitatelju ostavlja da zamisli što će junak učiniti s novim iskustvom vlastite ovisnosti o drugome čovjeku.",
+      "Ubojstvo Lizavete, razgovor sa Sonjom i susret kraj rijeke pokazuju tri trenutka u kojima Raskoljnikov mora uzeti u obzir tuđi život. Najprije ga tuđa prisutnost iznenadi, zatim ga tuđe pitanje prisili da iznova obrazloži svoj postupak, a na kraju mu je upravo tuđa blizina potrebna da bi zamislio drukčiji život. Njegov odnos prema Sonji daje završetku smisao jer otvara mogućnost da prvi put vlastitu vrijednost mjeri prema tome kako se odnosi prema drugima."
+    ],
+    "size": 502,
+    "checks": [
+      [
+        "Kako je tvrdnja o teoriji povezana s prizorom ubojstva?",
+        "Lizavetin nenajavljen dolazak pokazuje koliko brzo ubojica širi odluku koju je unaprijed opravdao. U svojem izdanju provjeri slijed radnji od njezina pojavljivanja do Raskoljnikovljeva izlaska iz stana."
+      ],
+      [
+        "Gdje se u razgovoru sa Sonjom vidi promjena načina govora?",
+        "Prati kako Raskoljnikov prelazi od okolnosti u kojima živi preko primjera Napoleona do vlastite potrebe da iskuša odvažnost. Izmjena objašnjenja pokazuje koliko mu je teško izreći što ga je pokrenulo."
+      ],
+      [
+        "Kako je u argumentaciju uključen ruski realizam?",
+        "Siromaštvo ulazi u argument kroz konkretan položaj bivšeg studenta i kroz način na koji on rabi tu okolnost u razgovoru sa Sonjom. U istom razgovoru provjeri kada se još poziva na društvene okolnosti, a kada počinje govoriti o sebi."
+      ],
+      [
+        "Što bi izgubilo tumačenje da esej završi Raskoljnikovljevim priznanjem?",
+        "Izgubila bi se razlika između prihvaćanja sudske kazne i promjene odnosa prema ljudima. U epilogu provjeri kako se njegovo ponašanje prema Sonji mijenja prije susreta kraj rijeke i za vrijeme toga susreta."
+      ]
+    ]
+  },
+  "Stanac": {
+    "title": "Kako razlika između onoga što Stanac vjeruje i onoga što mladići znaju stvara komiku?",
+    "kind": "Esej",
+    "prompt": [
+      "U svojem izdanju pronađi razgovor kraj fontane u kojem se Dživo Stancu predstavlja kao trgovac govedima iz Gacka. Čitaj do kraja Dživine priče o tome kako su ga vile pomladile. Zatim pročitaj Stančevo zazivanje vila i završni prizor, od dolaska maškara do Stančeva dozivanja pomoći. Vrati se razgovoru Mihe i Vlahe na početku i označi kada čitatelj prvi put dozna da mladići planiraju podvalu."
+    ],
+    "paragraphs": [
+      "U renesansnoj farsi Novela od Stanca Marin Držić prikazuje noćnu zgodu u Dubrovniku. Stanac je došao prodati robu i, budući da nije našao prenoćište, čeka jutro kraj fontane. Ondje mu prilazi mladi Dubrovčanin Dživo Pešica i uvjerava ga da ga vile mogu pomladiti. Stanac priču prima kao obećanje, dok mladići znaju da ju je Dživo izmislio kako bi se zabavili. Publika zato može pratiti kako se Stančeva nada povećava upravo onda kad podvala postaje očitija. Na kraju je taj nesrazmjer smiješan, ali zbog Stančeva straha i poniženja ima i neugodnu stranu.",
+      "Držić publici daje prednost već u razgovoru Mihe i Vlahe. Miho pripovijeda kako se iskrao iz kuće, a zatim prijatelju opisuje stranca kojega je zatekao kraj fontane. Prelazak s jedne zgode na drugu otkriva vještinu koja mladićima omogućuje da pokrenu radnju. Miho uspijeva ocu ostaviti dojam da je otišao spavati, a Dživo će Stancu ostaviti dojam da razgovara s čovjekom kojemu se dogodilo čudo. Budući da unaprijed zna da se sprema podvala, publika u Dživinu ljubaznom pristupu prepoznaje pripremu za prijevaru. Stanac, kojemu jedan od rijetkih noćnih sugovornika nudi pažnju, dobiva razlog da mu se povjeri.",
+      "Dživo se predstavlja kao trgovac govedima iz Gacka. Stančevu iskustvu dolaska u grad približava se pričom da ni sam jednom nije našao konačište. Mjesto na kojem obojica navodno čekaju jutro postaje najjači dokaz za Dživinu izmišljotinu. Ako se čudo već dogodilo kraj iste fontane, Stancu je lakše zamisliti da će se ponoviti. Dživo još dodaje da ga vlastita žena nakon pomlađivanja nije prepoznala. Taj detalj njegovu priču čini naizgled provjerljivom, iako Stanac može vjerovati samo njegovoj riječi. Komika se pojačava kad Stanac kaže da je i sam nekoć plesao s vilama. Isprva se čudi tvrdnji da se čovjek može pomladiti, ali zamišljena mu je prilika dovoljno privlačna da vile poslije zazove kad ostane sam. U njegovu zazivanju publici postaje jasno koliko je ozbiljno shvatio igru u kojoj nije pristao sudjelovati.",
+      "Pokladno prerušavanje omogućuje mladićima da ono što je Dživo ispripovijedao pretvore u prizor pred Stančevim očima. Dolazak maškara njemu izgleda kao potvrda priče, a gledatelji u njima prepoznaju ljude koji su preuzeli uloge vila. Dok u priči gubitak brade najavljuje povratak mladosti, u završnom prizoru maškare privežu Stanca i obriju ga. Tako Držić jedan motiv pretvara u scensku radnju i pokazuje koliko se njezin smisao razlikuje za prevarenoga čovjeka i za one koji vide kako se podvala izvodi. Maškare odnesu robu i ostave novac, a Stanac unatoč tome doziva pomoć. Nasuprot dugoj Dživinoj pripovijesti, Stančevi se uzvici nižu brzo. Ta promjena ritma prati nagli prijelaz od iščekivanja čuda do straha da je izgubio robu. Novac može nadoknaditi robu, ali ne može poništiti poniženje čovjeka čiju su nadu pretvorili u zabavu.",
+      "Komičan učinak farse proizlazi iz toga što isti znak mijenja značenje ovisno o tome tko ga gleda. Stanac u trgovcu, vilama i brijanju redom vidi svjedoka, obećanje i početak pomlađivanja. Publika u istom slijedu prepoznaje prerušavanje, glumu i dovršetak podvale. No završno dozivanje pomoći vraća pozornost Stancu. Mladićima je igra gotova upravo u trenutku kad on shvaća da je prevaren."
+    ],
+    "size": 507,
+    "checks": [
+      [
+        "Koju tvrdnju razvija prvi argument?",
+        "Publika iz početnoga razgovora Mihe i Vlahe doznaje da se sprema podvala. Stanac toga razgovora nije čuo. U vlastitom izdanju pronađi trenutak kad Miho predloži da se pošale sa strancem."
+      ],
+      [
+        "Kako Dživo stječe Stančevo povjerenje?",
+        "Predstavlja se kao trgovac i govori o iskustvu traženja smještaja koje Stanac može prepoznati kao vlastito. Provjeri kako ista fontana povezuje mjesto razgovora s navodnim mjestom čuda."
+      ],
+      [
+        "Kako se motiv brade mijenja od priče do raspleta?",
+        "U Dživinoj priči nestanak brade prati pomlađivanje. U raspletu brijanje je postupak kojim maškare proizvode privid čuda. Pronađi taj detalj u oba prizora i objasni razliku u značenju."
+      ],
+      [
+        "Kako pokladni kontekst podupire zaključak?",
+        "Prerušavanje omogućuje da maškare izvedu ono što je Dživo najavio. Pročitaj zadnje Stančeve replike i objasni kako njegovo dozivanje pomoći mijenja dojam o zabavi."
+      ]
+    ]
+  },
+  "Matos": {
+    "title": "Kako završetci Matoševih novela mijenjaju značenje naizgled običnih pojedinosti?",
+    "kind": "Esej",
+    "prompt": [
+      "U noveli Camao pronađi opis očiju na portretu i prati kako se motiv oružja vraća u završnici. U Cvijetu sa raskršća pročitaj razgovor Solusa i Izabele te posljednje odlomke nakon njezina odlaska. U Kipu domovine leta 188* usporedi Pepičine riječi pred naletom konjice s pripovjedačevim obraćanjem čitatelju na kraju.",
+      "Odaberi dva argumenta koji povezuju različite novele. Objasni kako bi se pojedinost mogla protumačiti pri prvom čitanju i što o njoj doznajemo kad pročitamo kraj. Poveži značenje barem jednoga motiva s načinom pripovijedanja."
+    ],
+    "paragraphs": [
+      "Čitatelj koji se nakon završetka novele Camao vrati opisu jednoga portreta mogao bi se iznenaditi koliko mu je rano Antun Gustav Matoš dao naslutiti rasplet. Što se više približavamo kraju, to važnije postaju i druge pojedinosti koje smo u početku mogli pripisati neobičnom ukusu likova ili slikovitosti pripovijedanja. U novelama Camao, Cvijet sa raskršća i Kip domovine leta 188* završetak mijenja način na koji čitamo znakove opasnosti i sigurnosti. U prvoj noveli usputna usporedba najavljuje nasilje, dok u drugim dvjema tek gubitak otkriva kakve su nade likovi polagali u mjesto na kojem su se zatekli.",
+      "Kad Kamenski u noveli Camao promatra portret, oči sa slike učine mu se poput otvora dviju cijevi puške. Usporedba je neobična već zbog odnosa promatrača i promatranoga. Kamenski bi trebao biti slobodan razgledati sliku, ali ima dojam da netko s nje cilja upravo u njega. Čitatelj u toj nelagodi može prepoznati osjetljivost glazbenika koji se prepustio dojmovima u nepoznatome prostoru. Nakon što Forest oružjem okonča mogućnost zajedničkoga bijega Kamenskoga i Fanny, usporedba dobiva dodatno značenje. Prizor naizgled nepomična lica unaprijed je odredio mjesto buduće žrtve.",
+      "Slično djeluje i govor papige. Ptica može ponoviti riječi premda ne razumije posljedice koje će one imati za ljude. U okolnostima u kojima ljubavnici računaju na tajnost upravo je ta sposobnost opasna. Što su njihove riječi intimnije, to je mučnije čuti ih iz kljuna životinje koja ih može ponoviti pred bilo kime. Tako pojedinost koja bi u drugoj priči mogla izazvati smijeh pridonosi grotesknomu učinku završnice. Uz osjećaje o kojima ovisi nečiji život čuje se njihova ravnodušna jeka.",
+      "U Cvijetu sa raskršća samo mjesto susreta poziva nas da zamislimo nekoliko mogućih nastavaka putovanja. Solus je navikao kretati se sam, no razgovor sa slijepom Izabelom pruža mu priliku da zamisli kako bi izgledao život udvoje. Djevojčina želja da ostane s njim daje toj mogućnosti težinu stvarne odluke. Kad je otac odvede, putniku ostaje sloboda koju je toliko cijenio. Sada se, međutim, uz tu slobodu može osjetiti i cijena samoće. Budući da nam o susretu pripovijeda upravo Solus, djevojčin odlazak ostaje sačuvan u priči čovjeka koji je nastavio svojim putem.",
+      "Mnogo je okrutniji raskorak između očekivanja i ishoda u Kipu domovine leta 188*. Pepica vjeruje da se nema čega bojati jer ništa nije skrivila. Njezino pouzdanje u zaštitu bana Jelačića dobiva osobitu snagu na trgu na kojem se uzdiže njegov spomenik. No pred naletom konjice spomenik ostaje nepomičan. Nakon stradanja Pepice i Joškeca pripovjedač se izravno obraća čitatelju i ponavlja riječ „krišom”. Usred javnoga prostora ističe se spomenik nacionalnomu junaku, a pokop običnih ljudi mora ostati skriven. Iz te suprotnosti proizlazi gorčina naslova novele.",
+      "Matoševi završetci tako potiču čitatelja da još jednom pogleda portret, raskršće i spomenik. U prvoj slici sada vidi prijetnju koja će se ostvariti, u drugoj mogućnost bliskosti koja se izgubila, a u trećoj iznevjereno obećanje zaštite. U tim pomno izabranim pojedinostima prepoznaje se umijeće pripovjedača hrvatske moderne da dojam jednoga trenutka pretvori u ključ za razumijevanje čitave ljudske sudbine."
+    ],
+    "size": 491,
+    "checks": [
+      [
+        "Što povezuje tri novele?",
+        "Završetak potiče ponovno čitanje pojedinosti iz ranijega prizora. Usporedba je preciznija ako razlikuješ najavu opasnosti od iznevjerena očekivanja."
+      ],
+      [
+        "Zašto je govor papige groteskan?",
+        "Ponavljanje može biti smiješno, ali je u kontekstu ugroženih ljubavnika zastrašujuće. Potrebno je objasniti kako nastaju oba učinka."
+      ],
+      [
+        "Kako izbjeći poistovjećivanje Solusa i autora?",
+        "Solus govori o susretu u kojem je sudjelovao i iz svoje perspektive vrednuje slobodu. Matoš je autor koji je pripovijedanje povjerio tom liku."
+      ],
+      [
+        "Kako je protumačeno ponavljanje na kraju treće novele?",
+        "Tajnost pokopa suprotstavljena je javnoj vidljivosti spomenika. Time se pojedinačni gubitak povezuje s odnosom zajednice prema svojim članovima."
+      ]
+    ]
+  },
+  "Simic": {
+    "title": "Kako u Šimićevim pjesmama Opomena i Zapuštena raspored riječi u stihu mijenja doživljaj ljudske malenosti?",
+    "kind": "Esej",
+    "prompt": [
+      "U Opomeni usporedi početno upozorenje sa završnim pozivom. U pjesmi Zapuštena pronađi prizor u kojem žena stojeći po strani čeka da muškarac pojede jelo. Prvo pročitaj pjesme naglas, zatim prepiši svaki odabrani ulomak kao jednu rečenicu u prozi.",
+      "U tekstu označi gdje se pri čitanju stiha zaustavljaš iako rečenica još traje. Poveži zastajanje s mogućnošću djelovanja u svakoj pjesmi. Obrati pozornost na to tko dobiva priliku progovoriti."
+    ],
+    "paragraphs": [
+      "Čovjek koji hoda pod zvijezdama u pjesmi Opomena i žena koja stoji po strani u pjesmi Zapuštena na prvi pogled imaju malo toga zajedničkog. Pred jednim se otvara svemir, a drugoj se pogled zaustavlja na čovjeku koji jede. Ipak, u oba prizora Antun Branko Šimić navodi čitatelja da se zapita koliko prostora čovjek ima za vlastiti život. U Opomeni prijelom stiha omogućuje čitatelju da osjeti svoju malenost i zamisli kako bi je mogao nadići. U Zapuštenoj izdvajanje jedne riječi pokazuje koliko je ženi teško uopće doći na red da učini nešto za sebe.",
+      "Opomena počinje obraćanjem čovjeku. Već se nakon prve dvije riječi moram zaustaviti. Znam da me netko upozorava, ali još ne znam na što. U sljedećem se retku pojavljuje pridjev „malen”, a tek u trećem saznajem ispod čega prolazim. Kad bi se cijela ta misao izgovorila u jednome dahu, lako bi se mogla shvatiti kao jednostavan opis odnosa veličina. Uspoređen sa zvijezdama, svaki je čovjek sićušan. Čemu ga onda upozoravati na nešto što ne može promijeniti? Upravo kratka stanka nakon pridjeva dopušta i drukčije čitanje. Prije nego što podigne pogled prema nebu, čitatelj se mora upitati kakav je čovjek dok prolazi svijetom.",
+      "Završetak pjesme vraća nas zvijezdama, ali mijenja naš položaj prema njima. Na početku su bile iznad čovjeka, a na kraju su ono u što bi se mogao pretvoriti. Između spomena čovjekova kraja i završnoga poziva nalazi se kratak stih „mjesto u prah”. Na trenutak se čini da će pjesma završiti poznatom slikom povratka zemlji. Posljednji redak iznenađuje jer čovjeku koji je upozoren da ne ide malen pruža mogućnost da postane dijelom onoga što ga je veličinom nadilazilo. U tome prepoznajem zahtjev da već za života odlučuje o vrijednosti svojih postupaka.",
+      "U pjesmi Zapuštena o mogućnosti takva izbora saznajemo promatrajući sasvim običan obrok. Za ženu najprije doznajemo gdje stoji. Da bismo saznali što radi, moramo pogledati u novi redak. U njemu nas čeka samo glagol „Čeka”. Čitatelj koji bi htio brzo prijeći na sljedeći događaj prisiljen je na trenutak dijeliti ženino iskustvo. Muškarcu je, naprotiv, dovoljno nekoliko riječi da proguta jelo i ode. Njemu pripadaju dvije dovršene radnje dok se ženi vrijeme proteže u jednoj jedinoj.",
+      "Razliku pojačava slika vučjega lica. Čovjek koji jede sveden je na lice grabežljivca, a obrok, koji bi mogao biti prilika za razgovor, prolazi bez uzajamnosti. Šimićev ekspresionistički postupak očituje se upravo u toj preobrazbi svakodnevnoga prizora. Izobličena slika ljudskoga lica čini vidljivom grubost odnosa koju bismo u običnome izvještaju o obroku mogli previdjeti.",
+      "U objema pjesmama slobodni stih mijenja brzinu kojom razumijevamo prizor. Dok čekamo nastavak upozorenja u Opomeni, otvara nam se mogućnost izbora. Dok zastajemo uz ženu u Zapuštenoj, osjećamo koliko joj je izbora uskraćeno. Nakon toga i početni poziv čovjeku možemo čuti drukčije. Veličina njegova života mogla bi ovisiti i o tome zamjećuje li osobu koja stoji po strani."
+    ],
+    "size": 470,
+    "checks": [
+      [
+        "Koja rečenica iz uvoda najavljuje drugi argument?",
+        "Posljednja rečenica povezuje izdvojenu riječ s mogućnošću žene da djeluje. Tvrdnju razrađuju usporedba glagola i slika obroka."
+      ],
+      [
+        "Zašto je pitanje o čovjekovoj veličini korisno?",
+        "Njime se provjerava doslovno značenje pridjeva. Ako nitko ne može promijeniti omjer svojega tijela i zvijezda, upozorenje treba protumačiti i na drugoj razini."
+      ],
+      [
+        "Kako se slobodni stih povezuje s konkretnim učinkom?",
+        "U Opomeni tek treći redak otkriva prostorni odnos, a u Zapuštenoj izdvojeni glagol usporava čitanje. Uz svaki prijelom naveden je učinak na smisao."
+      ],
+      [
+        "Gdje završava opažanje, a počinje vlastito tumačenje?",
+        "Stajanje po strani i čekanje vidljivi su u pjesmi. Zaključak o odgovornosti prema drugome proizlazi iz usporedbe pjesama i iskazan je kao mogućnost."
+      ]
+    ]
+  }
+}

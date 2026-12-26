@@ -156,7 +156,7 @@ export function AuthorCardMazuranic({ context = 'l0' }) {
               <span className="pill p-br" style={{ fontSize: 10 }}>preporod</span>{' '}
               <span className="pill p-go" style={{ fontSize: 10 }}>pučki ban</span>{' '}
               <span className="pill p-t" style={{ fontSize: 10 }}>romantizam</span>{' '}
-              {context === 'l1' && <span className="pill p-pa" style={{ fontSize: 10 }}>obvezatno čitanje 2026</span>}
+              {context === 'l1' && <span className="pill p-pa" style={{ fontSize: 10 }}>obvezatno čitanje 2027</span>}
             </div>
           </div>
         </div>

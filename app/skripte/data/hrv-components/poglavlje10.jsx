@@ -29,6 +29,8 @@ import {
   AccordionEsejTezeH10,
 } from './H10_Components';
 
+import { lektiraHtml, katalogUrl, prviIspit } from './hrvKatalog';
+
 const BODY_HTML = `<a href="#main" class="skip-link">Preskoči na sadržaj</a>
 
 
@@ -157,32 +159,9 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskoči na sadržaj</a>
   <a class="sb-item" data-code="h27" href="/skripte/hrv/h27"><span class="sb-dot"></span>H27 · Školski esej</a>
   <a class="sb-item" data-code="h28" href="/skripte/hrv/h28"><span class="sb-dot"></span>H28 · Sažetak</a>
 
-  <!-- == DODATNO — obvezatna djela (deep-dive za esej 2026 + čitanje) == -->
-  <div class="sb-era sb-era-d">// Dodatno · obvezatna djela</div>
-  <div class="sb-d-meta">Deep-dive za esej (30 bod) + čitanje (20 bod)</div>
-
-  <a class="sb-item sb-d" data-code="d01" href="/skripte/hrv"><span class="sb-dot"></span>D01 · Sofoklo · Antigona</a>
-  <a class="sb-item sb-d" data-code="d02" data-star="2026" href="/skripte/hrv"><span class="sb-dot"></span>D02 · Petrarca · izbor</a>
-  <a class="sb-item sb-d" data-code="d03" href="/skripte/hrv"><span class="sb-dot"></span>D03 · Shakespeare · Hamlet</a>
-  <a class="sb-item sb-d" data-code="d04" data-star="2026" href="/skripte/hrv"><span class="sb-dot"></span>D04 · Calderón · Život je san</a>
-  <a class="sb-item sb-d" data-code="d05" href="/skripte/hrv"><span class="sb-dot"></span>D05 · Moliere · Škrtac</a>
-  <a class="sb-item sb-d" data-code="d06" data-star="2026" href="/skripte/hrv"><span class="sb-dot"></span>D06 · Goethe · Werther</a>
-  <a class="sb-item sb-d" data-code="d07" href="/skripte/hrv"><span class="sb-dot"></span>D07 · Dostojevski · Zločin i kazna</a>
-  <a class="sb-item sb-d" data-code="d08" href="/skripte/hrv"><span class="sb-dot"></span>D08 · Kafka · Preobražaj</a>
-  <a class="sb-item sb-d" data-code="d09" href="/skripte/hrv"><span class="sb-dot"></span>D09 · Camus · Stranac</a>
-  <a class="sb-item sb-d" data-code="d10" href="/skripte/hrv"><span class="sb-dot"></span>D10 · Baudelaire · Cvjetovi zla</a>
-  <a class="sb-item sb-d" data-code="d11" href="/skripte/hrv"><span class="sb-dot"></span>D11 · Držić · Novela od Stanca</a>
-  <a class="sb-item sb-d" data-code="d12" href="/skripte/hrv"><span class="sb-dot"></span>D12 · Marulić · Judita</a>
-  <a class="sb-item sb-d" data-code="d13" href="/skripte/hrv"><span class="sb-dot"></span>D13 · Gundulić · Dubravka</a>
-  <a class="sb-item sb-d" data-code="d14" href="/skripte/hrv"><span class="sb-dot"></span>D14 · Mažuranić · Smail-aga</a>
-  <a class="sb-item sb-d" data-code="d15" href="/skripte/hrv"><span class="sb-dot"></span>D15 · Šenoa · Prijan Lovro</a>
-  <a class="sb-item sb-d" data-code="d16" data-star="2026" href="/skripte/hrv"><span class="sb-dot"></span>D16 · Novak · Posljednji Stipančići</a>
-  <a class="sb-item sb-d" data-code="d17" href="/skripte/hrv"><span class="sb-dot"></span>D17 · Kranjčević · poezija</a>
-  <a class="sb-item sb-d" data-code="d18" href="/skripte/hrv"><span class="sb-dot"></span>D18 · Matoš · izbor</a>
-  <a class="sb-item sb-d" data-code="d19" href="/skripte/hrv"><span class="sb-dot"></span>D19 · Nazor · poezija</a>
-  <a class="sb-item sb-d" data-code="d20" href="/skripte/hrv"><span class="sb-dot"></span>D20 · Šimić · poezija</a>
-  <a class="sb-item sb-d" data-code="d21" data-star="2026" href="/skripte/hrv"><span class="sb-dot"></span>D21 · Krleža · Glembajevi</a>
-  <a class="sb-item sb-d" data-code="d22" data-star="2026" href="/skripte/hrv"><span class="sb-dot"></span>D22 · Marinković · Kiklop</a>
+  <div class="sb-era sb-era-d">Djela za čitanje</div>
+  <div class="sb-d-meta">★ Izbor za esej 2026./2027. · Otvori vježbu u simulatoru</div>
+  ${lektiraHtml}
 
   <div class="sb-footer" id="sb-footer">
     <span id="sb-footer-pos">10 / 28</span> · <span id="sb-footer-title">postmoderna</span>
@@ -500,8 +479,8 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskoči na sadržaj</a>
       </div>
     </div>
 
-    <!-- SEC 05 — NCVVO 2026 -->
-    <div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">05 · Kontekst NCVVO 2026</div><div class="sec-line"></div></div>
+    <!-- SEC 05 — NCVVO 2027 -->
+    <div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">05 · Kontekst NCVVO 2027</div><div class="sec-line"></div></div>
 
     <div class="box-key">
       <div class="box-key-lbl">🔑 Što ispit traži od H10</div>
@@ -574,7 +553,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskoči na sadržaj</a>
               <div class="cheat-mini-txt"><b>Zagrebački postmoderni krimić</b>; igra žanrom, borgesovska tradicija. Pokazuje iste pojmove u hrvatskom kontekstu.</div>
             </div>
             <div>
-              <div class="cheat-mini-ttl">Status na maturi 2026.</div>
+              <div class="cheat-mini-ttl">Status na maturi 2027.</div>
               <div class="cheat-mini-txt">Oba djela <b>NISU</b> na obvezatnom popisu — služe kao <em>ilustracija pojmova</em>. Pojmove primijeni na obvezatna djela.</div>
             </div>
             <div>
@@ -603,7 +582,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskoči na sadržaj</a>
           <ul class="cheat-list cheat-list-warn">
             <li>Brkati <b>pastiš i parodiju</b> — pastiš je bez kritike, parodija s kritikom</li>
             <li>Reći da je postmoderna samo „nastavak" moderne — ona je <b>ironična sumnja</b> prema njoj</li>
-            <li>Tvrditi da su <em>Ime ruže / Večernji akt</em> obvezatna djela 2026. — <b>nisu</b></li>
+            <li>Tvrditi da su <em>Ime ruže / Večernji akt</em> obvezatna djela 2027. — <b>nisu</b></li>
             <li>Zaboraviti primijeniti pojmove na <b>obvezatna djela</b> (Krleža, Marinković, Brešan)</li>
             <li>Reći da je metafikcija bilo koja fikcija — ona je <b>fikcija svjesna sebe</b></li>
             <li>Izjednačiti postmodernu i nihilizam — ona je <b>igra</b>, ne nužno negacija</li>
@@ -645,7 +624,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskoči na sadržaj</a>
     <div class="box-signal">
       <div class="box-signal-lbl">🧠 NCVVO: postmoderni pojmovi se primjenjuju na OBVEZATNA ispitna djela</div>
       <div class="box-signal-txt">
-        <em>Ime ruže</em> i <em>Večernji akt</em> NISU na obvezatnom popisu 2026. — koriste se kao ilustracija pojmova iz Tab 0. <b>Za ispit</b>: primijeni iste pojmove (metafikcija, intertekstualnost, fragmentacija) na obvezatna djela:<br><br>
+        <em>Ime ruže</em> i <em>Večernji akt</em> NISU na obvezatnom popisu 2027. — koriste se kao ilustracija pojmova iz Tab 0. <b>Za ispit</b>: primijeni iste pojmove (metafikcija, intertekstualnost, fragmentacija) na obvezatna djela:<br><br>
         <b>Marinković · Kiklop (D22)</b> › intertekstualnost (Homer, Shakespeare, Baudelaire u tekstu) + unutarnji monolog<br>
         <b>Kafka · Preobražaj (H09/D23)</b> › groteskna metafikcija + simbolična fragmentacija<br>
         <b>Krleža · Glembajevi (D21)</b> › intertekstualnost (Ibsen) + fragmente obitelji kao simbola raspada
@@ -2859,7 +2838,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskoči na sadržaj</a>
   <!-- == MODULE FOOTER (v3.6) == -->
   <footer class="mod-foot" role="contentinfo">
     <div class="foot-line"><b>Maturiraj.hr</b> · Hrvatski · H10 Postmoderna</div>
-    <div class="foot-line">Autorski sadržaj · Usklađeno s <a href="https://www.ncvvo.hr/ispitni-katalozi-za-drzavnu-maturu-2025-2026/" target="_blank" rel="noopener noreferrer" onclick="track('ext_link_click',{target:'ncvvo_footer'},'engagement')">NCVVO</a> ispitnim katalogom · Ažurirano <time datetime="2026-04-20">travanj 2026.</time></div>
+    <div class="foot-line">Autorski sadržaj · Usklađeno s <a href="${katalogUrl}" target="_blank" rel="noopener noreferrer" onclick="track('ext_link_click',{target:'ncvvo_footer'},'engagement')">NCVVO</a> ispitnim katalogom · Školska godina 2026./2027.</div>
     <div class="foot-line foot-feedback">
       <span class="foot-fb-q">Imaš prijedlog ili si uočio grešku?</span>
       <button type="button" class="foot-fb-btn" onclick="openFeedbackModal()">📝 Prijavi ›</button>
@@ -4255,10 +4234,10 @@ var CURRENT_CHAPTER = {
 
 /* == COUNTDOWN — sljedeći maturalni rok ==
    Konfigurabilno: promijeni datum ovdje za različite sezone.
-   Ljetni rok 2026: 8. lipnja 2026 (približno — NCVVO objavljuje točan datum)
+   Prvi rok 2027. prema kalendaru NCVVO-a
 ============================================= */
-var MATURA_NEXT = new Date('2026-06-08T08:00:00+02:00');
-var MATURA_LABEL = 'Ljetna matura 2026';
+var MATURA_NEXT = new Date('${prviIspit}');
+var MATURA_LABEL = 'Hrvatski jezik 2027';
 
 function daysToMatura(){
   var now = new Date();
@@ -5274,7 +5253,7 @@ function initSidebar(){
   items.forEach(function(item){
     var code = item.getAttribute('data-code');
     var isCurrent = code === currentCode;
-    var isPublished = PUBLISHED_CHAPTERS[code] === true;
+    var isPublished = item.classList.contains('sb-d') || PUBLISHED_CHAPTERS[code] === true;
 
     /* Active state */
     if(isCurrent){

@@ -39,6 +39,8 @@ import {
   TimelineHrRenesansa,
 } from './H11_Additions';
 
+import { lektiraHtml, katalogUrl, prviIspit } from './hrvKatalog';
+
 const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="read-progress-bar" id="rpbar"></div></div>
 <a class="skip-link" href="#main">Preskoči na sadržaj</a>
 <button class="btt" id="btt" onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="Natrag na vrh">↑</button>
@@ -153,32 +155,9 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
   <a class="sb-item" data-code="h27" href="/skripte/hrv/h27"><span class="sb-dot"></span>H27 · Školski esej</a>
   <a class="sb-item" data-code="h28" href="/skripte/hrv/h28"><span class="sb-dot"></span>H28 · Sažetak</a>
 
-  <!-- ══ DODATNO — obvezatna djela (deep-dive za esej 2026 + čitanje) ══ -->
-  <div class="sb-era sb-era-d">// Dodatno · obvezatna djela</div>
-  <div class="sb-d-meta">Deep-dive za esej (30 bod) + čitanje (20 bod)</div>
-
-  <a class="sb-item sb-d" data-code="d01" href="/skripte/hrv"><span class="sb-dot"></span>D01 · Sofoklo · Antigona</a>
-  <a class="sb-item sb-d" data-code="d02" data-star="2026" href="/skripte/hrv"><span class="sb-dot"></span>D02 · Petrarca · izbor</a>
-  <a class="sb-item sb-d" data-code="d03" href="/skripte/hrv"><span class="sb-dot"></span>D03 · Shakespeare · Hamlet</a>
-  <a class="sb-item sb-d" data-code="d04" data-star="2026" href="/skripte/hrv"><span class="sb-dot"></span>D04 · Calderón · Život je san</a>
-  <a class="sb-item sb-d" data-code="d05" href="/skripte/hrv"><span class="sb-dot"></span>D05 · Molière · Škrtac</a>
-  <a class="sb-item sb-d" data-code="d06" data-star="2026" href="/skripte/hrv"><span class="sb-dot"></span>D06 · Goethe · Werther</a>
-  <a class="sb-item sb-d" data-code="d07" href="/skripte/hrv"><span class="sb-dot"></span>D07 · Dostojevski · Zločin i kazna</a>
-  <a class="sb-item sb-d" data-code="d08" href="/skripte/hrv"><span class="sb-dot"></span>D08 · Kafka · Preobražaj</a>
-  <a class="sb-item sb-d" data-code="d09" href="/skripte/hrv"><span class="sb-dot"></span>D09 · Camus · Stranac</a>
-  <a class="sb-item sb-d" data-code="d10" href="/skripte/hrv"><span class="sb-dot"></span>D10 · Baudelaire · Cvjetovi zla</a>
-  <a class="sb-item sb-d" data-code="d11" href="/skripte/hrv"><span class="sb-dot"></span>D11 · Držić · Novela od Stanca</a>
-  <a class="sb-item sb-d" data-code="d12" href="/skripte/hrv"><span class="sb-dot"></span>D12 · Marulić · Judita</a>
-  <a class="sb-item sb-d" data-code="d13" href="/skripte/hrv"><span class="sb-dot"></span>D13 · Gundulić · Dubravka</a>
-  <a class="sb-item sb-d" data-code="d14" href="/skripte/hrv"><span class="sb-dot"></span>D14 · Mažuranić · Smail-aga</a>
-  <a class="sb-item sb-d" data-code="d15" href="/skripte/hrv"><span class="sb-dot"></span>D15 · Šenoa · Prijan Lovro</a>
-  <a class="sb-item sb-d" data-code="d16" data-star="2026" href="/skripte/hrv"><span class="sb-dot"></span>D16 · Novak · Posljednji Stipančići</a>
-  <a class="sb-item sb-d" data-code="d17" href="/skripte/hrv"><span class="sb-dot"></span>D17 · Kranjčević · poezija</a>
-  <a class="sb-item sb-d" data-code="d18" href="/skripte/hrv"><span class="sb-dot"></span>D18 · Matoš · izbor</a>
-  <a class="sb-item sb-d" data-code="d19" href="/skripte/hrv"><span class="sb-dot"></span>D19 · Nazor · poezija</a>
-  <a class="sb-item sb-d" data-code="d20" href="/skripte/hrv"><span class="sb-dot"></span>D20 · Šimić · poezija</a>
-  <a class="sb-item sb-d" data-code="d21" data-star="2026" href="/skripte/hrv"><span class="sb-dot"></span>D21 · Krleža · Glembajevi</a>
-  <a class="sb-item sb-d" data-code="d22" data-star="2026" href="/skripte/hrv"><span class="sb-dot"></span>D22 · Marinković · Kiklop</a>
+  <div class="sb-era sb-era-d">Djela za čitanje</div>
+  <div class="sb-d-meta">★ Izbor za esej 2026./2027. · Otvori vježbu u simulatoru</div>
+  ${lektiraHtml}
 
   <div class="sb-footer" id="sb-footer">
     <span id="sb-footer-pos">11 / 28</span> · <span id="sb-footer-title">stari hrv. pisci</span>
@@ -208,7 +187,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
         <div class="hero-chapter">H11 &nbsp;·&nbsp; Hrvatska književnost &nbsp;·&nbsp; Renesansa (15.–16. st.)</div>
         <h1 class="hero-title">Stari hrv. pisci<br><span>renesansa i petrarkizam</span></h1>
         <div class="hero-sub">
-          Hrvatska renesansa (15.–16. st.) nastaje pod utjecajem talijanske due blizine i trgovinskih veza — kulturna središta su <strong>Split, Hvar, Zadar i Dubrovnik</strong>. Ovo je doba „prvoga": <em>prvi hrv. ep, prvi hrv. roman, prva hrv. svjetovna drama, prvi hrv. pisac poznat van granica</em>. Ključna figura: <strong>Marin Držić</strong> (Novela od Stanca — <b>obvezatno 2026.</b>). Pojmovi: <em>petrarkizam, pastorala, humanizam, dvostruko rimovani dvanaesterac, začinjavci</em>.
+          Hrvatska renesansa (15.–16. st.) nastaje pod utjecajem talijanske kulture zbog blizine i trgovinskih veza — kulturna središta su <strong>Split, Hvar, Zadar i Dubrovnik</strong>. Ovo je doba „prvoga": <em>prvi hrv. ep, prvi hrv. roman, prva hrv. svjetovna drama, prvi hrv. pisac poznat van granica</em>. Ključna figura: <strong>Marin Držić</strong> (Novela od Stanca — <b>za esej 2026./2027.</b>). Pojmovi: <em>petrarkizam, pastorala, humanizam, dvostruko rimovani dvanaesterac, začinjavci</em>.
         </div>
         <div class="hero-progress" id="hero-progress" style="margin-bottom:14px;display:none">
           <div style="display:flex;justify-content:space-between;font-family:var(--mono);font-size:9px;color:var(--t3);letter-spacing:.5px;margin-bottom:5px">
@@ -221,7 +200,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
         </div>
         <div class="hero-chips">
           <span class="hchip br">▶ H11 renesansa</span>
-          <span class="hchip go">★ Novela od Stanca 2026</span>
+          <span class="hchip go">★ Novela od Stanca 2026./2027.</span>
           <span class="hchip te">📜 15.–16. st.</span>
           <span class="hchip pa">Split · Hvar · Dubrovnik</span>
         </div>
@@ -343,7 +322,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
           <div style="font-family:var(--display);font-size:10px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--bronze);margin-bottom:12px">⚡ MUST-KNOW — Minimalni set za maturu</div>
           <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;font-family:var(--serif);font-size:13px;color:var(--t2);line-height:1.5">
             <div><b style="color:var(--gold)">Marulić</b> · Split · 1450.–1524.<br>Judita 1501./1521. · 6 pjevanja · 2126 dvanaesteraca<br><em>Oloferno = Turci; Judita = Hrvatska</em></div>
-            <div><b style="color:var(--gold)">Marin Držić</b> · Dubrovnik · 1508.–1567.<br>Novela od Stanca 1550. · 1 čin 7 prizora<br><em>farsa · mlado vs staro · obvezatno 2026.</em></div>
+            <div><b style="color:var(--gold)">Marin Držić</b> · Dubrovnik · 1508.–1567.<br>Novela od Stanca, tiskana 1551. · 1 čin 7 prizora<br><em>farsa · mlado vs staro · za esej 2026./2027.</em></div>
             <div><b style="color:var(--gold)">Hektorović</b> · Hvar · 1487.–1572.<br>Ribanje 1556. · ep/putopis/ekloga/poslanica<br><em>bugarštice · realizam · Hvar→Brač→Šolta</em></div>
             <div><b style="color:var(--gold)">Zoranić</b> · Zadar · ~1508.–1543.<br>Planine ~1536./1569. · 24 poglavlja · proza+stih<br><em>Perivoj od Slave · rasuta bašćina · prvi hrv. roman</em></div>
             <div><b style="color:var(--gold)">Menčetić</b> · Dubrovnik · 1457.–1527.<br>Blažen čas i hip · I. gen. petrarkizma<br><em>svi stadiji ljubavi · dvostruki dvanaesterac</em></div>
@@ -451,7 +430,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
             <div class="tl-body">
               <div class="tl-year">1508.–1567.</div>
               <div class="tl-title">Marin Držić — „Vidra" — najveći hrv. dramaturg</div>
-              <div class="tl-desc">Dubrovnik. <em>Novela od Stanca</em> (1550.) — farsa, pokladna igra. <em>Dundo Maroje</em> (1551.) — najstarija hrv. prozna drama. <em>Skup</em> (1556.) — komedija po uzoru na Plauta. <strong>Obvezatno 2026.</strong></div>
+              <div class="tl-desc">Dubrovnik. <em>Novela od Stanca</em> (tiskana 1551.) — farsa, pokladna igra. <em>Dundo Maroje</em> (1551.) — najstarija hrv. prozna drama. <em>Skup</em> (1556.) — komedija po uzoru na Plauta. <strong>Za esej 2026./2027.</strong></div>
             </div>
           </div>
         </div>
@@ -461,7 +440,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
             <div class="tl-body">
               <div class="tl-year">1550.–1556.</div>
               <div class="tl-title">Marin Držić — zlatno desetljeće hrv. komedije</div>
-              <div class="tl-desc">U samo 6 godina Držić piše sve što ga čini besmrtnim: <em>Novela od Stanca</em> (1550.), <em>Dundo Maroje</em> (1551.), <em>Skup</em> i <em>Tripče de Utolče</em> (1556.). <strong>Najprodorniji dramski period u hrv. renesansi.</strong></div>
+              <div class="tl-desc">U samo 6 godina Držić piše sve što ga čini besmrtnim: <em>Novela od Stanca</em> (tiskana 1551.), <em>Dundo Maroje</em> (1551.), <em>Skup</em> i <em>Tripče de Utolče</em> (1556.). <strong>Najprodorniji dramski period u hrv. renesansi.</strong></div>
             </div>
           </div>
           <div class="tl-item">
@@ -491,7 +470,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
           <div class="box-key-txt" style="font-size:12.5px;line-height:2">
             <b>1450.</b> Marulić r. · <b>1457.</b> Menčetić r. · <b>1461.</b> Džore Držić r. · <b>1485.</b> Lucić r. · <b>1487.</b> Hektorović r. · <b>~1508.</b> Zoranić r. · <b>1508.</b> Marin Držić r. · <b>1515.</b> Krnarutić r. ·
             <b>1501.</b> Judita dovršena · <b>1507.</b> Ranjinin zbornik + Institucija · <b>1521.</b> Judita tiskana · <b>1526.</b> Bitka kod Mohača ·
-            <b>1530.</b> Robinja (Lucić) · <b>1548.</b> Pomet-družina · <b>1550.</b> Novela od Stanca ★ · <b>1551.</b> Dundo Maroje · <b>1556.</b> Ribanje + Skup · <b>1566.</b> Siget + Kosmografska poslanica · <b>1567.</b> Marin Držić † · <b>~1536./1569.</b> Planine · <b>1584.</b> Vazetje Sigeta
+            <b>1530.</b> Robinja (Lucić) · <b>1548.</b> Pomet-družina · <b>1551.</b> Novela od Stanca ★ · <b>1551.</b> Dundo Maroje · <b>1556.</b> Ribanje + Skup · <b>1566.</b> Siget + Kosmografska poslanica · <b>1567.</b> Marin Držić † · <b>~1536./1569.</b> Planine · <b>1584.</b> Vazetje Sigeta
           </div>
         </div>
 
@@ -584,7 +563,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
             <b>1522.</b> Marulić: Poslanica papi Hadrijanu VI. ·
             <b>1530.</b> Lucić: Robinja (praizvedba) ·
             <b>1548.</b> Pomet-družina — Pomet (izvedba, djelo izgubljeno) ·
-            <b>1550.</b> Marin Držić: Novela od Stanca ·
+            <b>1551.</b> Marin Držić: tiskana Novela od Stanca ·
             <b>1551.</b> Marin Držić: Dundo Maroje · Njarnjas-družina ·
             <b>1556.</b> Hektorović: Ribanje · Marin Držić: Skup ·
             <b>1566.</b> Marin Držić: Kosmografska poslanica ·
@@ -753,7 +732,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
           <div class="cr"><div class="ck go" style="min-width:80px">PISAC</div><div class="cv"><b>Petar Hektorović</b> · Hvar · 1487.–1572.<br><em>Ribanje i ribarsko prigovaranje</em> (1556.) — ep/putopis/ekloga/poslanica. Zapisuje bugarštice i narodne pjesme. Put Hvar–Brač–Šolta.</div></div>
           <div class="cr"><div class="ck t" style="min-width:80px">PISAC</div><div class="cv"><b>Petar Zoranić</b> · Zadar · ~1508.–1543.<br><em>Planine</em> (nastale oko 1536., tisk. 1569.) — prvi hrv. roman. 24 poglavlja, mješavina proze i stiha. <em>Perivoj od Slave</em> — alegorija hrv. književnosti. Motiv „rasute bašćine".</div></div>
           <div class="cr"><div class="ck pa" style="min-width:80px">PISAC</div><div class="cv"><b>Hanibal Lucić</b> · Hvar · 1485.–1553.<br><em>Jur nijedna na svit vila</em> — lirika u osmercima, 10 strofa. <em>Robinja</em> (1530.) — prva hrv. svjetovna drama, 3 čina.</div></div>
-          <div class="cr"><div class="ck re" style="min-width:80px">PISAC</div><div class="cv"><b>Marin Držić</b> · Dubrovnik · 1508.–1567. · zvan „Vidra"<br><em>Novela od Stanca</em> (1550.) — farsa/pokladna igra, 1 čin 7 prizora, dvanaesterci. <em>Dundo Maroje</em> (1551.) — prozna komedija, 5 činova. <em>Skup</em> (1556.) — po Plautu. <strong>★ OBVEZATNO 2026.</strong></div></div>
+          <div class="cr"><div class="ck re" style="min-width:80px">PISAC</div><div class="cv"><b>Marin Držić</b> · Dubrovnik · 1508.–1567. · zvan „Vidra"<br><em>Novela od Stanca</em> (tiskana 1551.) — farsa/pokladna igra, 1 čin 7 prizora, dvanaesterci. <em>Dundo Maroje</em> (1551.) — prozna komedija, 5 činova. <em>Skup</em> (1556.) — po Plautu. <strong>★ ZA ESEJ 2026./2027.</strong></div></div>
         </div>
 
         <!-- SEC 05a — Književna središta -->
@@ -813,7 +792,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
           <div class="bw-ico">🎪</div>
           <div class="bw-body">
             <div class="bw-title">Pokladne svečanosti — kontekst Novele od Stanca</div>
-            <div class="bw-txt">Poklade su <strong>razdoblje karnevalske slobode</strong> prije korizme. Hijerarhija se preokreće, smiju se sve šale, dopušteno je ono što inače nije. <em>Novela od Stanca</em> je <b>pokladna igra</b> — pisana za baš taj kontekst. Dubrovački mladići varaju Stanca jer im to <em>karnevalske slobode</em> dopuštaju. Bez razumijevanja poklada — Novela djeluje grubo. S razumijevanjem — to je farsalna karnevalska komedija.</div>
+            Poklade su <b>vrijeme maskiranja i igre uloga</b>. U <em>Noveli od Stanca</em> prerušavanje omogućuje Dživu da se predstavi kao trgovac i maškarama da glume vile. Pokladni okvir pojačava komiku, a Stančevo poniženje ostavlja prostor za kritičko čitanje podvale.
           </div>
         </div>
 
@@ -962,7 +941,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
           <div class="box-int-txt">
             <b>Čitanje književnog teksta:</b> Ulomak iz Novele od Stanca (obvezatno!), eventualno ulomak iz Judite ili Planina. 5 pitanja višestrukoga izbora — razumijevanje, preneseno značenje, stilska sredstva.<br>
             <b>Teorija i povijest književnosti:</b> Definicija petrarkizma, bugarštica, pastorala, farsa, dvostruki dvanaesterac. Tko je autor kojeg djela. Koje je književno razdoblje.<br>
-            <b>Školski esej:</b> Za 2026. esej NE može biti o Juditi (nije na popisu). Ali Novela od Stanca <em>nije</em> na popisu eseja — esej je o: Calderón, Goethe, Krleža, Marinković, Novak, Petrarca. H11 se može koristiti za <em>kontekstualizaciju</em> (usporedba s Marulićem ili Zoranićem unutar eseja o drugom djelu).
+            <b>Školski esej:</b> <em>Novela od Stanca</em> na popisu je za školsku godinu 2026./2027. U pripremi poveži polazni ulomak s radnjom i obilježjima farse.
           </div>
         </div>
 
@@ -970,7 +949,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
           <div class="sc">
             <span class="sc-ico hchip go">ISPIT</span>
             <div class="sc-name">Pitanja koja se ponavljaju</div>
-            <div class="sc-desc"><em>Tko je autor Judite?</em> <em>Što je bugarštica?</em> <em>Pišu li hrv. petrarkisti sonete?</em> <em>Što je Perivoj od Slave?</em> <em>Što je farsa?</em> <em>Kada je Novela od Stanca praizvedena?</em> <em>Tko je „otac hrv. književnosti"?</em> — sve ovo se pojavljuje redovito.</div>
+            <div class="sc-desc"><em>Tko je autor Judite?</em> <em>Što je bugarštica?</em> <em>Pišu li hrv. petrarkisti sonete?</em> <em>Što je Perivoj od Slave?</em> <em>Što je farsa?</em> <em>Kada je Novela od Stanca prvi put tiskana?</em> <em>Tko je „otac hrv. književnosti"?</em> — sve ovo se pojavljuje redovito.</div>
           </div>
           <div class="sc">
             <span class="sc-ico hchip re">ISPIT</span>
@@ -1010,7 +989,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
           <div class="cr"><div class="ck g" style="min-width:130px">Ljubav vs. domoljublje</div><div class="cv">Menčetić, Lucić: ljubavna tematika kao primarna</div><div class="cv">Zoranić (<em>Planine</em>): ljubav i domoljublje su nerazdvojivi — osobna tuga = nacionalna tuga</div></div>
           <div class="cr"><div class="ck br">Ideal vs. stvarnost</div><div class="cv">Pastoralni ideal: vile, ribari, idiličan krajoliz, ljubavni razgovori</div><div class="cv">Turska stvarnost: rasuta bašćina, opustjeli otoci, ropstvo (Lucić, <em>Robinja</em>)</div></div>
           <div class="cr"><div class="ck go">Sonet vs. dvanaesterac</div><div class="cv">Petrarca: sonet (14 stihova, toscanski idiom, stroga shema)</div><div class="cv">Hrv. petrarkisti: dvostruki dvanaesterac (tradicija začinjavaca, lokalni idiom)</div></div>
-          <div class="cr"><div class="ck t">Mlado vs. staro</div><div class="cv">Mladići: lukavost, gradski kod, pokladna sloboda</div><div class="cv">Stanec: naivnost, tuga, seoska jednostavnost — žrtva karnevala</div></div>
+          <div class="cr"><div class="ck t">Mlado vs. staro</div><div class="cv">Mladići: lukavost, gradski kod, pokladna sloboda</div><div class="cv">Stanac: naivnost, tuga, seoska jednostavnost — žrtva karnevala</div></div>
         </div>
 
         <div class="box-key">
@@ -1100,7 +1079,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
               <div class="scene-meta">USPOREDBA</div>
             </summary>
             <div class="scene-body">
-              <div class="scene-quote">Novela od Stanca (1550.): farsa, 1 čin, 7 prizora, dvostruko rimovani dvanaesterci, pokladna igra, tipski likovi (Stanec = naivni seljak, mladići = lukava vlastela), bez moralne pouke, situacijska komika. Dundo Maroje (1551.): renesansna komedija, 2 prologa + 5 činova, proza, razrađeni likovi (Dundo, Maro, Laura, Pomet, Negromant), filozofski okvir (nazbilji vs. nahvao), radnja u Rimu, kraj nedostaje (Kombol). Zajedničko: dubrovački idiom, Marin Držić kao autor, komičan odnos prema novcu i ljubavi.</div>
+              <div class="scene-quote">Novela od Stanca (tiskana 1551.): farsa, 1 čin, 7 prizora, dvostruko rimovani dvanaesterci, pokladna igra, tipski likovi (Stanac = naivni seljak, mladići = lukava vlastela), bez moralne pouke, situacijska komika. Dundo Maroje (1551.): renesansna komedija, 2 prologa + 5 činova, proza, razrađeni likovi (Dundo, Maro, Laura, Pomet, Negromant), filozofski okvir (nazbilji vs. nahvao), radnja u Rimu, kraj nedostaje (Kombol). Zajedničko: dubrovački idiom, Marin Držić kao autor, komičan odnos prema novcu i ljubavi.</div>
               <div class="scene-why"><b>Ključni razlike:</b> farsa vs. komedija, stih vs. proza, 1 čin vs. 5 činova, tipski vs. razvijeni likovi, Dubrovnik vs. Rim, bez filozofije vs. Negromant.</div>
             </div>
           </details>
@@ -1123,7 +1102,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
           <div class="cr"><div class="ck re" style="min-width:100px">Holoferno</div><div class="cv">Marulić, <em>Judita</em></div><div class="cv">Antagonist — asirski vojvoda; okrutan, arogantan, žudan</div><div class="cv">Alegorija: turska vojska/sultan; njegova žudnja = propast</div></div>
           <div class="cr"><div class="ck pa" style="min-width:100px">Abra</div><div class="cv">Marulić, <em>Judita</em></div><div class="cv">Juditina sluškinja — vjerna pratiteljica; skriva glavu</div><div class="cv">Simbol narodne vjere u Juditino vodstvo</div></div>
           <div class="cr"><div class="ck g" style="min-width:100px">Ozija</div><div class="cv">Marulić, <em>Judita</em></div><div class="cv">Starješina Betulije — kolebljiv, spreman predati grad</div><div class="cv">Kontrast Juditi: on čeka, ona djeluje</div></div>
-          <div class="cr"><div class="ck br" style="min-width:100px">Stanec</div><div class="cv">Držić, <em>Novela od Stanca</em></div><div class="cv">Tip „naivnog seljaka" — star, tužan, iz Trebinja</div><div class="cv">★ Žrtva karnevala; žudi za mladošću; tragični element farse</div></div>
+          <div class="cr"><div class="ck br" style="min-width:100px">Stanac</div><div class="cv">Držić, <em>Novela od Stanca</em></div><div class="cv">Tip „naivnog seljaka" — star, tužan, s rijeke Pive</div><div class="cv">★ Žrtva karnevala; žudi za mladošću; tragični element farse</div></div>
           <div class="cr"><div class="ck go" style="min-width:100px">Vlaho, Miho, Dživo</div><div class="cv">Držić, <em>Novela od Stanca</em></div><div class="cv">Dubrovački mladići-vlastela — lukavci, traže zabavu</div><div class="cv">Tip „lukave vlastele"; bez moralne osude</div></div>
           <div class="cr"><div class="ck t" style="min-width:100px">Dundo Maroje</div><div class="cv">Držić, <em>Dundo Maroje</em></div><div class="cv">Škrti otac — dolazi u Rim po sina Mara i novac</div><div class="cv">Tip „škrtog oca"; pohlepa vs. roditeljska ljubav</div></div>
           <div class="cr"><div class="ck re" style="min-width:100px">Pomet (sluga)</div><div class="cv">Držić, <em>Dundo Maroje</em></div><div class="cv">Lukavi sluga — najinteligentniji lik drame</div><div class="cv">Nasljeđe commedia dell'arte (Arlecchino); pobjeđuje lukavošću</div></div>
@@ -1154,9 +1133,9 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
             </div>
           </details>
           <details class="scene">
-            <summary class="scene-sum"><div class="scene-num">D</div><div class="scene-ttl">Marin Držić — <em>Vidra · ★ obvezatno 2026.</em></div><div class="scene-meta">DUBROVNIK · 1508.–1567.</div></summary>
+            <summary class="scene-sum"><div class="scene-num">D</div><div class="scene-ttl">Marin Držić — <em>Vidra · ★ za esej 2026./2027.</em></div><div class="scene-meta">DUBROVNIK · 1508.–1567.</div></summary>
             <div class="scene-body">
-              <div class="scene-quote">Dubrovački komediograf (nadimak „Vidra"). Novela od Stanca (1550.): farsa, 1 čin, 7 prizora, dvanaesterci, ★ obvezatno. Dundo Maroje (1551.): najstarija hrv. prozna drama, 5 čin., kraj nedostaje (Kombol). Skup (1556.): po Plautovoj Aululariji. Kosmografska poslanica (1566.): tajna poruka Medicijima. Umire sam u Veneciji 1567.</div>
+              <div class="scene-quote">Dubrovački komediograf (nadimak „Vidra"). Novela od Stanca (tiskana 1551.): farsa, 1 čin, 7 prizora, dvanaesterci, ★ obvezatno. Dundo Maroje (1551.): najstarija hrv. prozna drama, 5 čin., kraj nedostaje (Kombol). Skup (1556.): po Plautovoj Aululariji. Kosmografska poslanica (1566.): tajna poruka Medicijima. Umire sam u Veneciji 1567.</div>
               <div class="scene-why"><b>Na prstu:</b> Dubrovnik · Vidra · Novela 1550. ★ · 1 čin 7 prizora · Dundo 1551. proza · Skup Plaut · Kosmografska · Venecija 1567.</div>
             </div>
           </details>
@@ -1229,7 +1208,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
           <div class="cr"><div class="ck pa">Lucić — Robinja + lirika</div><div class="cv">Robinja (1530.): prva hrv. drama s razrađenom radnjom, tema ropstva, moral. Jur nijedna: osmesterac, II. gen.</div><div class="cv">II. gen., osmesterac, prva hrv. drama, neoplatonizam</div></div>
           <div class="cr"><div class="ck g">Hektorović — Ribanje</div><div class="cv">Trodnevni putopis Hvar→Brač→Šolta. Bilježi bugarštice (Nikola Zet). Realizam ne alegorija. Ep+putopis+ekloga+poslanica.</div><div class="cv">Bugarštica, realizam, otium, Tvrdalj, Nikola Zet</div></div>
           <div class="cr"><div class="ck br">Zoranić — Planine</div><div class="cv">Prvi hrv. roman (~1536./1569.). Perivoj od Slave: Hrvatska vila = loše jabuke = loše stanje hrv. knj. Rasuta bašćina = domovina pod Turcima.</div><div class="cv">Perivoj od Slave, rasuta bašćina, književni manifest, alter ego</div></div>
-          <div class="cr"><div class="ck go">Marin Držić — Novela od Stanca ★</div><div class="cv">Farsa, 1 čin, 7 prizora, 1550. Poklade kao dramski uvjet. Stanec = naivni seljak. Bez moralne osude. ★ OBVEZATNO 2026.</div><div class="cv">Farsa, pokladna igra, komika situacije, dramska ironija, Vidra</div></div>
+          <div class="cr"><div class="ck go">Marin Držić — Novela od Stanca ★</div><div class="cv">Farsa, 1 čin, 7 prizora, 1550. Poklade kao dramski uvjet. Stanac = naivni seljak. Bez moralne osude. ★ ZA ESEJ 2026./2027.</div><div class="cv">Farsa, pokladna igra, komika situacije, dramska ironija, Vidra</div></div>
           <div class="cr"><div class="ck t">Krnarutić — Vazetje Sigeta</div><div class="cv">Prvi hrv. povijesni ep (1584.). Opsada Sigeta 1566., Zrinski. Bez alegorije — direktni opis stvarnog događaja.</div><div class="cv">Povijesni ep, Nikola Šubić Zrinski, Siget 1566.</div></div>
         </div>
 
@@ -1309,7 +1288,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
           <div class="sc">
             <span class="sc-ico hchip go">→ CALDERÓN</span>
             <div class="sc-name">Držić ← Calderón</div>
-            <div class="sc-desc">Calderón (<em>Život je san</em>) i Držić su suvremenici. Calderón pita: je li život stvaran ili iluzija? Držić u Noveli od Stanca prikazuje iluziju (Stanec vjeruje da se podmladio). Oboje koriste dramatsku obmanu — Calderón filozofski, Držić komički.</div>
+            <div class="sc-desc">Calderón (<em>Život je san</em>) i Držić su suvremenici. Calderón pita: je li život stvaran ili iluzija? Držić u Noveli od Stanca prikazuje iluziju (Stanac povjeruje da ga vile mogu pomladiti). Oboje koriste dramatsku obmanu — Calderón filozofski, Držić komički.</div>
           </div>
           <div class="sc">
             <span class="sc-ico hchip te">→ GOETHE</span>
@@ -1418,7 +1397,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
             <tr><td><b>1501.</b></td><td>Marulić piše <em>Juditu</em></td></tr>
             <tr><td><b>1521.</b></td><td><em>Judita</em> tiskana u Veneciji</td></tr>
             <tr><td><b>1536.</b></td><td>Zoranić dovršava <em>Planine</em></td></tr>
-            <tr><td><b>1550.</b></td><td>Držić izvodi <em>Novelu od Stanca</em></td></tr>
+            <tr><td><b>1551.</b></td><td>Tiskana Držićeva <em>Novela od Stanca</em></td></tr>
             <tr><td><b>1568.</b></td><td>Hektorovićevo <em>Ribanje</em></td></tr>
           </table>
         </div>
@@ -1480,7 +1459,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
            ════════════════════════ -->
       <div class="layer" id="l1" role="tabpanel" tabindex="0">
         <div class="tags">
-          <span class="pill p-go">★ Novela od Stanca 2026</span>
+          <span class="pill p-go">★ Novela od Stanca 2026./2027.</span>
           <span class="pill p-br">Marulić · Hektorović · Zoranić</span>
           <span class="pill p-t">petrarkisti · Lucić · Držić</span>
         </div>
@@ -1892,7 +1871,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
 
         <div class="box-signal">
           <div>
-            <div class="box-signal-lbl">✍ Za esej — Marin Držić ★ OBVEZATNO 2026.</div>
+            <div class="box-signal-lbl">✍ Za esej — Marin Držić ★ ZA ESEJ 2026./2027.</div>
             <div class="box-signal-txt"><b>Teza 1:</b> „Pokladni kontekst je dramski uvjet — bez poklada nema farse." <b>Teza 2:</b> „Mlado pobjeđuje staro lukavošću, ne snagom." <b>Teza 3:</b> „Novela je socijalna dijagnoza Dubrovnika — bez moralne osude." <b>Ključni pojmovi:</b> farsa, pokladna igra, 1 čin 7 prizora, dvostruki dvanaesterac, komika situacije, dramska ironija, tipski likovi, commedia dell'arte. <b>Pazi:</b> Novela od Stanca je FARSA (1 čin), Dundo Maroje je KOMEDIJA (5 činova). Novela = stihovi; Dundo = proza.</div>
           </div>
         </div>
@@ -1913,84 +1892,84 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
           <details class="scene">
             <summary class="scene-sum">
               <div class="scene-num">I.</div>
-              <div class="scene-ttl">Stanac dolazi u Dubrovnik — <em>uvodna ekspozicija</em></div>
+              <div class="scene-ttl">Vlaho i Miho susreću se noću</div>
               <div class="scene-meta">EKSPOZICIJA</div>
             </summary>
             <div class="scene-body">
-              <div class="scene-quote">Stanac, stari seljak iz Trebinja, dolazi u Dubrovnik prodavati kozliće za poklade. Tugaljiv je — žali se na starost, na to da mu nedavno umrla žena, da je sam u svijetu.</div>
-              <div class="scene-why"><b>Dramska funkcija:</b> Postavlja Stanca kao <em>ranjivog protagonista</em>. Publika upoznaje njegov karakter prije nego ga mladići ugledaju. <b>Ključ za esej:</b> Stanac nije zao — on je naivan i tugaljiv. To čini prevaru još komičnijom (i moralno ambivalentnom).</div>
+              <div class="scene-quote">U mraku se Vlaho i Miho isprva ne prepoznaju. Miho spominje pridošlicu kraj fontane s kojim je već zbijao šale.</div>
+              <div class="scene-why"><b>Dramska funkcija:</b> Nesporazum, noćno skitanje i spomen pridošlice pripremaju podvalu.</div>
             </div>
           </details>
 
           <details class="scene">
             <summary class="scene-sum">
               <div class="scene-num">II.</div>
-              <div class="scene-ttl">Mladići ugledaju Stanca — <em>idejna iskra prevare</em></div>
+              <div class="scene-ttl">Dživo smišlja novelu</div>
               <div class="scene-meta">ZAPLET</div>
             </summary>
             <div class="scene-body">
-              <div class="scene-quote">Mladi dubrovački vlastelini Vlaho, Miho i Dživo prolaze pokladnom noći Dubrovnikom. Vide Stanca kako tuguje. Smišljaju kako da ga zabave i zabave sebe — odluče ga uvjeriti da postoji <em>voda od mladosti</em>.</div>
-              <div class="scene-why"><b>Dramska funkcija:</b> Početak komedije — pokladna noć kao kontekst legitimira igru. <b>Ključ za esej:</b> Prevara je <em>spontana, ne planirana</em>. Karneval je oslobađajući — vlastela u svakodnevici ne bi varala seljaka, ali u poklade smije sve. <b>Bez poklada nema farse.</b></div>
+              <div class="scene-quote">Prijateljima prilazi Dživo Pešica preodjeven u seljačku odjeću. Isprva ni njega ne prepoznaju. Poziva ih da mu se pridruže u podvali.</div>
+              <div class="scene-why"><b>Dramska funkcija:</b> Preodijevanje otvara igru identiteta. Riječ <em>novela</em> u naslovu znači šala ili podvala.</div>
             </div>
           </details>
 
           <details class="scene">
             <summary class="scene-sum">
               <div class="scene-num">III.</div>
-              <div class="scene-ttl">Mladići pristupaju Stancu — <em>obmana počinje</em></div>
-              <div class="scene-meta">RAZVOJ</div>
+              <div class="scene-ttl">Dživo pripovijeda o vilama</div>
+              <div class="scene-meta">OBMANA</div>
             </summary>
             <div class="scene-body">
-              <div class="scene-quote">Mladići, predstavljajući se kao učeni ljudi, govore Stancu o čudesnoj „vodi od mladosti" koja postoji u Dubrovniku. Stanac nesumnjičavo sluša — voli ideju da bi mogao biti mlad.</div>
-              <div class="scene-why"><b>Dramska funkcija:</b> Ulazak u prevaru. <b>Ključ za esej:</b> Stanac <em>želi vjerovati</em> — to je tragičan element unutar komedije. Čovjek koji žudi za podmlatkom je univerzalan. Mladići znaju što prodaju, Stanac kupuje — <b>opreka pamet vs. naivnost</b> u punoj snazi.</div>
+              <div class="scene-quote">Stanac s rijeke Pive kraj fontane čeka jutro jer nije našao prenoćište. Dživo se predstavlja kao trgovac govedima iz Gacka i tvrdi da su ga vile kraj iste fontane pomladile na Ivanjdan. Stanac zamišlja kako bi se njegovoj mladosti obradovala supruga Miona.</div>
+              <div class="scene-why"><b>Dramska funkcija:</b> Dživova priča ponavlja okolnosti u kojima se Stanac zatekao, pa mu obećanje djeluje uvjerljivo. Publika, Vlaho i Miho znaju tko je Dživo.</div>
             </div>
           </details>
 
           <details class="scene">
             <summary class="scene-sum">
               <div class="scene-num">IV.</div>
-              <div class="scene-ttl">Stanac prihvaća — <em>prevara dobiva oblik</em></div>
-              <div class="scene-meta">RAZVOJ</div>
+              <div class="scene-ttl">Dživo susreće maškare</div>
+              <div class="scene-meta">PRIPREMA</div>
             </summary>
             <div class="scene-body">
-              <div class="scene-quote">Mladići uvjeravaju Stanca da legne i pije „vodu od mladosti". Vežu ga, opijaju, spaljuju mu bradu. Sve ovo glumi se kao „magija podmlađivanja".</div>
-              <div class="scene-why"><b>Dramska funkcija:</b> Komika fizičkog tipa — farsalna rituala. <b>Ključ za esej:</b> Vidimo <em>okrutnost komike</em>. Mladići uživaju, Stanac trpi — ali u žanru farse to je legitimno. Farsa ne pita za moral, samo za smijeh. Usporedi s Plautovom komedijom — slična okrutnost.</div>
+              <div class="scene-quote">Dživo se vraća Vlahu i Mihu i spominje Stančevo kozle. Kad naiđu maškare na putu prema piru, odluči ih uključiti u šalu.</div>
+              <div class="scene-why"><b>Dramska funkcija:</b> Susret s maškarama pruža Dživu priliku da se priča o vilama izvede pred Stancem.</div>
             </div>
           </details>
 
           <details class="scene">
             <summary class="scene-sum">
               <div class="scene-num">V.</div>
-              <div class="scene-ttl">Mladići odlaze — <em>vrhunac obmane</em></div>
-              <div class="scene-meta">VRHUNAC</div>
+              <div class="scene-ttl">Stanac zaziva vile</div>
+              <div class="scene-meta">IŠČEKIVANJE</div>
             </summary>
             <div class="scene-body">
-              <div class="scene-quote">Mladići odlaze, ostavljajući svezanog Stanca. Imaju ono što su htjeli — zabavu pokladne noći. Stanac ostaje sam, pijan, opaljene brade, vezan.</div>
-              <div class="scene-why"><b>Dramska funkcija:</b> Vrhunac komike — Stanac kao predmet smijeha. <b>Ključ za esej:</b> Tipičan farsalni preokret — <em>vlastela nestaju, žrtva ostaje</em>. Klasna asimetrija je naglašena: oni se vraćaju u svoje kuće, on ostaje na trgu.</div>
+              <div class="scene-quote">Stanac ostaje kraj fontane i doziva vodene vile da ga pomlade.</div>
+              <div class="scene-why"><b>Dramska funkcija:</b> Molba pokazuje koliko je povjerovao Dživu i zašto će prihvatiti ono što slijedi.</div>
             </div>
           </details>
 
           <details class="scene">
             <summary class="scene-sum">
               <div class="scene-num">VI.</div>
-              <div class="scene-ttl">Stanac dolazi k sebi — <em>spoznaja</em></div>
-              <div class="scene-meta">PREOKRET</div>
+              <div class="scene-ttl">Maškare preuzimaju ulogu vila</div>
+              <div class="scene-meta">IGRA</div>
             </summary>
             <div class="scene-body">
-              <div class="scene-quote">Stanac se osvijesti, vidi da je opaljen i opljačkan. Razumije da ga nema „voda mladosti", da su ga prevarili. Tuga se vraća — ali ne više za umrlu ženu, nego za vlastitu naivnost.</div>
-              <div class="scene-why"><b>Dramska funkcija:</b> Spoznaja žrtve. <b>Ključ za esej:</b> Trenutak kad farsa nakratko dotiče tragediju. Stanac shvaća da je gubitnik <em>i poklada i života</em>. Ali Držić ne dopušta da farsa postane drama — Stanac jadikuje, ali ne osuđuje.</div>
+              <div class="scene-quote">Prerušene maškare Stancu obećavaju pomlađivanje, a zatim predlažu da ga preobraze u različita bića. Stanac moli da ga poštede i govori o želji da se Mioni vrati mlad.</div>
+              <div class="scene-why"><b>Dramska funkcija:</b> Publika zna tko glumi vile. Stančev strah i nada u istom prizoru pojačavaju dramsku ironiju.</div>
             </div>
           </details>
 
           <details class="scene">
             <summary class="scene-sum">
               <div class="scene-num">VII.</div>
-              <div class="scene-ttl">Završetak — <em>prihvaćanje sudbine</em></div>
-              <div class="scene-meta">ZAVRŠNICA</div>
+              <div class="scene-ttl">Podvala i Stančev poziv u pomoć</div>
+              <div class="scene-meta">RASPLET</div>
             </summary>
             <div class="scene-body">
-              <div class="scene-quote">Stanac ostaje sam s tugom, ali se priprema za povratak u Trebinje — sa spoznajom, ali bez gorčine. Karneval prolazi, normalan život se vraća.</div>
-              <div class="scene-why"><b>Dramska funkcija:</b> Otvoren završetak farse — bez moralne pouke, ali s implicitnom opomenom: <em>ne vjeruj svemu što ti grad obeća</em>. <b>Ključ za esej:</b> Držić ne sudi — prikazuje. To je njegova književna snaga. Za razliku od Marulića (alegorija s jasnom porukom), Držić je <b>moralno otvoren</b> — to je modernost njegove poetike.</div>
+              <div class="scene-quote">Pridružuje se još jedna skupina maškara. Nakon lažnog obreda vežu Stanca, ostrigu mu bradu i ocrne lice. Uzimaju kozle i torbu, ostavljaju mu novac za robu i bježe. Stanac shvaća prijevaru i doziva pomoć.</div>
+              <div class="scene-why"><b>Dramska funkcija:</b> Tobožnja obnova mladosti završava poniženjem. Ostavljeni novac dopušta raspravu o granici između pokladne šale i grube podvale.</div>
             </div>
           </details>
         </div>
@@ -1998,10 +1977,11 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
         <div class="box-key">
           <div class="box-key-lbl">🎯 Likovi Novele od Stanca — sažeti vodič</div>
           <div class="box-key-txt">
-            <b>Stanac</b> — <em>tip „glupog seljaka"</em> iz kazališne tradicije. Star, naivan, tugaljiv. Iz Trebinja (= izvan Dubrovačke Republike). Žrtva karnevalske igre.<br>
-            <b>Vlaho, Miho, Dživo</b> — <em>dubrovački mladići, vlastela</em>. Lukavi, dosadni u poklade, traže zabavu. Tipični likovi commedie dell'arte — <em>nisu individue, nego funkcije</em>.<br>
-            <b>Anica</b> (sporedan lik) — <em>djevojka koju mladići spominju</em> kao mamac. Pokazuje da je u igri i ljubavna komponenta, ali Stanac na nju ne pristaje.
+            <b>Stanac</b> — stariji seljak s rijeke Pive koji dolazi trgovati u Dubrovnik. Želja za pomlađivanjem čini ga ranjivim na Dživovu podvalu.<br>
+            <b>Vlaho, Miho i Dživo Pešica</b> — dubrovački mladići. Dživo pokreće podvalu, a završni obred izvode prerušene maškare.<br>
+            <b>Miona</b> — Stančeva mlada supruga. Stanac je spominje kao razlog zbog kojeg se želi vratiti mlađi.
           </div>
+          <p>Izvor za radnju i datiranje izvedbe: <a href="https://leksikon.muzej-marindrzic.eu/novela-od-stanca/" target="_blank" rel="noopener noreferrer">Leksikon Marina Držića</a>.</p>
         </div>
 
 
@@ -2011,7 +1991,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
         <div class="box-int">
           <div class="box-int-lbl">🏛️ Dundo Maroje — zašto je važan za maturu</div>
           <div class="box-int-txt">
-            Dundo Maroje nije obvezatno djelo 2026., ali je <strong>najstarija poznata hrvatska prozna drama</strong> i Držićevo najambicioznije djelo. Pitanja o njemu mogu se pojaviti u cjelini „Teorija i povijest književnosti". Ključno: <em>radnja u Rimu, prozni jezik, dva prologa, Kombolov završetak</em>.
+            Dundo Maroje nije u godišnjem izboru za esej 2026./2027., ali je <strong>renesansna komedija u prozi</strong> i Držićevo najambicioznije djelo. Pitanja o njemu mogu se pojaviti u cjelini „Teorija i povijest književnosti". Ključno: <em>radnja u Rimu, prozni jezik, dva prologa, Kombolov završetak</em>.
           </div>
         </div>
 
@@ -2137,7 +2117,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
           <div class="box-key-txt" style="font-size:13px;line-height:1.9">
             <b>~1548.</b> <em>Tirena</em> — pastoralna drama u stihu; Pomet-družina. Izgubljen izvornik, rekonstrukcija.<br>
             <b>1548./1549.</b> <em>Pripovijes kako se Venere božica užeže u ljubav lijepoga Adona u komediju stavljena</em> — mitološka drama.<br>
-            <b>1550.</b> <em>Novela od Stanca</em> ★ — farsa, 1 čin, 7 prizora, dvanaesterci. <b>Obvezatno 2026.</b><br>
+            <b>1551.</b> Tiskana <em>Novela od Stanca</em> ★ — farsa, 1 čin, 7 prizora, dvanaesterci. <b>Za esej 2026./2027.</b><br>
             <b>1551.</b> <em>Dundo Maroje</em> — 2 prologa + 5 čin., proza. Njarnjas-družina. Kraj nedostaje (Kombol).<br>
             <b>1551.–1555.</b> <em>Mande</em> — izgubljena komedija. Isti likovi kao Dundo Maroje.<br>
             <b>1554.</b> <em>Arkulin</em> — komedija, sačuvana.<br>
@@ -2200,7 +2180,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
           <div class="bw-ico">⚠️</div>
           <div class="bw-body">
             <div class="bw-title">Robinja na maturi — što se pita</div>
-            <div class="bw-txt">Robinja nije obvezatno djelo za esej 2026. Ali može se pojaviti u: <b>(1)</b> teorijskom pitanju (<em>„Što je prva hrv. drama s razrađenom radnjom?"</em> — odgovor: Robinja, Lucić, 1530.). <b>(2)</b> usporednom pitanju (<em>„Usporedi Lucićevu i Držićevu dramu"</em>). <b>(3)</b> kontekstualnom eseju o turskoj opasnosti kao temi hrv. renesanse.</div>
+            <div class="bw-txt">Robinja nije obvezatno djelo za esej 2026./2027. Ali može se pojaviti u: <b>(1)</b> teorijskom pitanju (<em>„Što je prva hrv. drama s razrađenom radnjom?"</em> — odgovor: Robinja, Lucić, 1530.). <b>(2)</b> usporednom pitanju (<em>„Usporedi Lucićevu i Držićevu dramu"</em>). <b>(3)</b> kontekstualnom eseju o turskoj opasnosti kao temi hrv. renesanse.</div>
           </div>
         </div>
 
@@ -2229,7 +2209,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
           <div class="cr"><div class="ck br">FAZA</div><div class="cv b">PISAC / DJELO</div><div class="cv b">NOVOST</div><div class="cv b">OGRANIČENJE</div></div>
           <div class="cr"><div class="ck go">1. Pastoralna drama</div><div class="cv">Džore Držić: <em>Radmio i Ljubmir</em> (kraj 15. st.)</div><div class="cv">Prva hrv. drama s dijalogom i scenskim postavom.</div><div class="cv">Nema razrađene radnje — samo razgovor pastira.</div></div>
           <div class="cr"><div class="ck t">2. Drama s radnjom</div><div class="cv">Lucić: <em>Robinja</em> (1530.)</div><div class="cv">Zaplet, rasplet, individualizirani likovi, 3 čina.</div><div class="cv">Tema realna (ropstvo) ali dramatska forma još jednostavna.</div></div>
-          <div class="cr"><div class="ck re">3. Farsa ★</div><div class="cv">Marin Držić: <em>Novela od Stanca</em> (1550.)</div><div class="cv">Situacijska komika, dramska ironija, bez morala.</div><div class="cv">1 čin, tipski ne individualizirani likovi.</div></div>
+          <div class="cr"><div class="ck re">3. Farsa ★</div><div class="cv">Marin Držić: <em>Novela od Stanca</em> (tiskana 1551.)</div><div class="cv">Situacijska komika, dramska ironija, bez morala.</div><div class="cv">1 čin, tipski ne individualizirani likovi.</div></div>
           <div class="cr"><div class="ck pa">4. Renesansna komedija</div><div class="cv">Marin Držić: <em>Dundo Maroje</em> (1551.)</div><div class="cv">Proza, 5 činova, filozofski okvir (Negromant).</div><div class="cv">Kraj nedostaje. Kompleksnost zahtijeva obrazovanu publiku.</div></div>
           <div class="cr"><div class="ck g">5. Plautovska komedija</div><div class="cv">Marin Držić: <em>Skup</em> (1556.)</div><div class="cv">Adaptacija antike za dubrovački kontekst. Kritika pohlepe.</div><div class="cv">Bliže antičkom predlošku — manje originalno od Dunda.</div></div>
         </div>
@@ -2254,7 +2234,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
           <div class="cr"><div class="ck g">Lirika — II. gen.</div><div class="cv">Lucić</div><div class="cv"><em>Jur nijedna na svit vila</em></div><div class="cv">Osmesterac. Neoplatonizam. Ljubav kao duhovna snaga prema Bogu.</div></div>
           <div class="cr"><div class="ck br">Drama — prva</div><div class="cv">Džore Držić</div><div class="cv"><em>Radmio i Ljubmir</em> (kraj 15. st.)</div><div class="cv">Prva hrv. pastoralna drama. Kratka, bez razvijene radnje.</div></div>
           <div class="cr"><div class="ck go">Drama s radnjom</div><div class="cv">Lucić</div><div class="cv"><em>Robinja</em> (1530.)</div><div class="cv">Prva hrv. drama s razrađenom radnjom. Ropstvo kao tema. Eksplicitan moral.</div></div>
-          <div class="cr"><div class="ck t">Farsa ★</div><div class="cv">Marin Držić</div><div class="cv"><em>Novela od Stanca</em> (1550.)</div><div class="cv">Pokladna igra. 1 čin, 7 prizora. Mlado vs. staro. Bez moralne osude. ★ OBVEZATNO.</div></div>
+          <div class="cr"><div class="ck t">Farsa ★</div><div class="cv">Marin Držić</div><div class="cv"><em>Novela od Stanca</em> (tiskana 1551.)</div><div class="cv">Pokladna igra. 1 čin, 7 prizora. Mlado vs. staro. Bez moralne osude. ★ OBVEZATNO.</div></div>
           <div class="cr"><div class="ck re">Komedija</div><div class="cv">Marin Držić</div><div class="cv"><em>Dundo Maroje</em> (1551.)</div><div class="cv">Prva hrv. prozna drama. 5 čin. Rim. Nazbilji vs. nahvao. Kraj nedostaje.</div></div>
           <div class="cr"><div class="ck pa">Plautovska komed.</div><div class="cv">Marin Držić</div><div class="cv"><em>Skup</em> (1556.)</div><div class="cv">Po Aululariji. Pohlepa kao društv. vrijednost. Škrtac Skup vs. zaljubljenici.</div></div>
         </div>
@@ -2269,7 +2249,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
             <b>Menčetić</b>: Blažen čas i hip · I. gen. petrarkizam · senzualan<br>
             <b>Džore Držić</b>: idealizacija ljubavi · I. gen. petrarkizam · Radmio i Ljubmir (prva pastoralna drama)<br>
             <b>Lucić</b>: Robinja (1530., prva hrv. drama s razrađenom radnjom, 3 čina, tema ropstva, moral: ljubav pobjeđuje pohlepu) · Jur nijedna na svit vila (osmerci, neoplatonizam, II. gen.)<br>
-            <b>Marin Držić</b>: Novela od Stanca (1550., ★ obvezatno, farsa, 1 čin 7 prizora) · Dundo Maroje (1551., najstarija hrv. prozna drama) · Skup (po Plautu) · Kosmografska poslanica (1566.)<br>
+            <b>Marin Držić</b>: Novela od Stanca (tiskana 1551., ★ obvezatno, farsa, 1 čin 7 prizora) · Dundo Maroje (1551., najstarija hrv. prozna drama) · Skup (po Plautu) · Kosmografska poslanica (1566.)<br>
             <b>Krnarutić</b>: Vazetje Sigeta grada (1584., prvi hrv. povijesni ep, opsada Sigeta 1566.)
           </div>
         </div>
@@ -2309,7 +2289,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
            ════════════════════════ -->
       <div class="layer" id="l2" role="tabpanel" tabindex="0">
         <div class="tags">
-          <span class="pill p-go">★ Novela od Stanca 2026</span>
+          <span class="pill p-go">★ Novela od Stanca 2026./2027.</span>
           <span class="pill p-br">6 teza</span>
           <span class="pill p-r">model uvoda</span>
           <span class="pill p-t">440+ riječi · brojač</span>
@@ -2344,7 +2324,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
           <div class="sc">
             <span class="sc-ico hchip t">TEZA 3</span>
             <div class="sc-name">Komentar dubrovačkog društva</div>
-            <div class="sc-desc">Dubrovački mladići = vlastela; Stanac = seljak iz Trebinja. <b>Klasna nadmoć</b> iskazuje se kroz intelektualnu prijevaru, ne nasilje. Držić koristi komediju kao <em>ogledalo dubrovačkog društva</em> — kako vlastela zaista gleda na seljaka. Satira bez eksplicitnog suda.</div>
+            <div class="sc-desc">Dubrovački mladići = vlastela; Stanac = seljak s rijeke Pive. <b>Klasna nadmoć</b> iskazuje se kroz intelektualnu prijevaru, ne nasilje. Držić koristi komediju kao <em>ogledalo dubrovačkog društva</em> — kako vlastela zaista gleda na seljaka. Satira bez eksplicitnog suda.</div>
           </div>
           <div class="sc">
             <span class="sc-ico hchip re">TEZA 4</span>
@@ -2358,8 +2338,8 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
           </div>
           <div class="sc">
             <span class="sc-ico hchip gr">TEZA 6</span>
-            <div class="sc-name">Voda mladosti — mitski motiv</div>
-            <div class="sc-desc">„Voda od mladosti" je renesansni mitski motiv — <em>Fontana della giovinezza</em>. Mladići ga koriste kao instrument prevare, ali Stanac ga prima doslovno. <b>Naivnost vs. sofisticiranost</b>. Motiv otkriva i Stančevu duboku želju za podmlatkom — <em>tragedija unutar komedije</em>: čovjek koji zaista želi biti mlad.</div>
+            <div class="sc-name">Obećanje pomlađivanja</div>
+            <div class="sc-desc">Dživo tvrdi da su ga vile pomladile, a maškare njegovo obećanje pretvaraju u prizor s lažnim obredom. Stančevo spominjanje Mione pokazuje zašto mu je stalo do obećane mladosti.</div>
           </div>
         </div>
 
@@ -2379,12 +2359,12 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
           <div class="sc">
             <span class="sc-ico hchip br">TEZA 7</span>
             <div class="sc-name">Dramska ironija kao motor komike</div>
-            <div class="sc-desc">Publika zna što Stanec ne zna — nema „vode od mladosti". Taj jaz između publicnog i Stančeva znanja je mehanizam smijeha, ali i mehanizam empatije: <b>smijemo se, ali i žalimo</b>. Teza: Novela od Stanca koristi dramsku ironiju kao etički instrument — smijeh nije samo zabava, on je moralna refleksija.</div>
+            <div class="sc-desc">Publika zna da Dživo glumi trgovca i da su „vile” prerušene maškare, dok Stanac očekuje pomlađivanje. Razlika u znanju istodobno stvara komiku i otvara prostor za suosjećanje sa žrtvom podvale.</div>
           </div>
           <div class="sc">
             <span class="sc-ico hchip go">TEZA 8</span>
             <div class="sc-name">Novela od Stanca kao komentar kapitala</div>
-            <div class="sc-desc">Dubrovnik 16. st. je merkantilni grad — novac, trgvina i poslovni um su ključne vrijednosti. Stanec dolazi bez kapitala (ni materijalnog ni socijalnog). Mladići imaju oboje. Teza: <b>Novela od Stanca nije samo komedija — to je ekonomska analiza Dubrovnika u formi farse</b>. Ko ima kapital, pobjeđuje.</div>
+            <div class="sc-desc">Dubrovnik 16. st. je merkantilni grad — novac, trgvina i poslovni um su ključne vrijednosti. Stanac dolazi bez kapitala (ni materijalnog ni socijalnog). Mladići imaju oboje. Teza: <b>Novela od Stanca nije samo komedija — to je ekonomska analiza Dubrovnika u formi farse</b>. Ko ima kapital, pobjeđuje.</div>
           </div>
           <div class="sc">
             <span class="sc-ico hchip te">TEZA 9</span>
@@ -2397,9 +2377,9 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
         <div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">01b · 4 teze za esej o Juditi</div><div class="sec-line"></div></div>
 
         <div class="box-int">
-          <div class="box-int-lbl">📖 Kad esejsko pitanje dođe iz Judite</div>
+          <div class="box-int-lbl">📖 Judita kao književni kontekst</div>
           <div class="box-int-txt">
-            Judita nije obvezatno djelo za esej 2026. (<em>esej se piše o: Calderón, Goethe, Krleža, Marinković, Novak, Petrarca</em>), ali može se pojaviti u <strong>pitanjima čitanja ili teorije književnosti</strong>. Ove teze korisne su i za usporedni argument u eseju kad pišeš o Držiću ili Zoraniću.
+            Judita je važna za teoriju i povijest književnosti. U godišnjem izboru za esej 2026./2027. iz hrvatske renesanse nalazi se <strong>Novela od Stanca</strong>.
           </div>
         </div>
 
@@ -2440,14 +2420,14 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
         <div class="box-key">
           <div class="box-key-lbl">📝 Primjer uvoda (za Tezu 2 — mlado vs. staro)</div>
           <div class="box-key-txt">
-            <em>„Marin Držić (1508.–1567.), dubrovački dramaturg poznat kao <b>„Vidra\\"</b> i najveći hrv. komediograf, napisao je komediju <b>Novela od Stanca</b> (praizvedena 1550.) kao pokladnu igru — kratku farsu u jednom činu namijenjenoj dubrovačkim karnevalskim svečanostima. U djelu koje se odvija jedne pokladne noći, mladi dubrovački vlastelini nasamare Stanca, starog seljaka iz Trebinja, uvjeravajući ga da ga je voda podmladila. Na taj način Držić postavlja temeljnu dramatsku opreku: <em>mlado vs. staro</em>, vlastela vs. seljak, pamet vs. naivnost. U ovom eseju pokazat ću kako Novela od Stanca nije samo zabavna farsa — nego <b>precizni komentar dubrovačkog društva i pokladnog karnevalskog koda</b> u kojemu je prevara legitimna, a naivnost kažnjiva.\\"</em>
+            <em>„Marin Držić (1508.–1567.), dubrovački dramaturg poznat kao <b>„Vidra\\"</b> i najveći hrv. komediograf, napisao je komediju <b>Novela od Stanca</b> (tiskana 1551.) kao pokladnu igru — kratku farsu u jednom činu namijenjenoj dubrovačkim karnevalskim svečanostima. U djelu koje se odvija jedne pokladne noći, mladi dubrovački vlastelini nasamare Stanca, starog seljaka s rijeke Pive, uvjeravajući ga da ga vile mogu pomladiti. Na taj način Držić postavlja temeljnu dramatsku opreku: <em>mlado vs. staro</em>, vlastela vs. seljak, pamet vs. naivnost. U ovom eseju pokazat ću kako Novela od Stanca nije samo zabavna farsa — nego <b>precizni komentar dubrovačkog društva i pokladnog karnevalskog koda</b> u kojemu je prevara legitimna, a naivnost kažnjiva.\\"</em>
           </div>
         </div>
 
         <div class="box-int">
           <div class="box-int-lbl">🎯 Anatomija dobrog uvoda — 5 obaveznih elemenata</div>
           <div class="box-int-txt">
-            <b>(1)</b> <em>Autor + datacija + djelo</em> — „Marin Držić (1508.–1567.), <em>Novela od Stanca</em> (praizvedena 1550.)". <b>(2)</b> <em>Kontekst</em> — pokladna igra, farsa, dubrovačka tradicija. <b>(3)</b> <em>Suženje na temu</em> — „opreka mlado–staro". <b>(4)</b> <em>Središnja tvrdnja</em> — jedna jasna rečenica s tezom. <b>(5)</b> <em>Najava strukture</em> — „u ovom eseju pokazat ću…". <b>Ne počinji s općenitostima. Počinji autorom + djelom + tezom.</b>
+            <b>(1)</b> <em>Autor + datacija + djelo</em> — „Marin Držić (1508.–1567.), <em>Novela od Stanca</em> (tiskana 1551.)". <b>(2)</b> <em>Kontekst</em> — pokladna igra, farsa, dubrovačka tradicija. <b>(3)</b> <em>Suženje na temu</em> — „opreka mlado–staro". <b>(4)</b> <em>Središnja tvrdnja</em> — jedna jasna rečenica s tezom. <b>(5)</b> <em>Najava strukture</em> — „u ovom eseju pokazat ću…". <b>Ne počinji s općenitostima. Počinji autorom + djelom + tezom.</b>
           </div>
         </div>
 
@@ -2491,28 +2471,28 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
         <div class="box-key">
           <div class="box-key-lbl">📄 Uvod (Teza 2 — mlado vs. staro)</div>
           <div class="box-key-txt">
-            <em>„Marin Držić (1508.–1567.), najznačajniji hrv. renesansni dramatičar, u farsi <b>Novela od Stanca</b> (praizvedena 1550.) postavlja jedan od vječnih dramskih sukoba — <b>sudar mladosti i starosti</b>. Stanec, stari seljak iz Trebinja, dolazi u Dubrovnik obilježen tugom i naivnošću; dubrovački mladići — vlastela — dolaze s lukavošću i energijom. Njihov susret u pokladnoj noći nije slučajan — on je dramska slika jednog zakona: u Dubrovniku 16. st., kao i posvuda, <em>pobjeda pripada onima koji znaju pravila igre</em>. U ovom eseju pokazat ću kako Držić koristi opreku mlado–staro kao okvir za širu društvenu sliku."</em>
+            <em>„Marin Držić (1508.–1567.), najznačajniji hrv. renesansni dramatičar, u farsi <b>Novela od Stanca</b> (tiskana 1551.) postavlja jedan od vječnih dramskih sukoba — <b>sudar mladosti i starosti</b>. Stanac, stari seljak s rijeke Pive, dolazi u Dubrovnik obilježen tugom i naivnošću; dubrovački mladići — vlastela — dolaze s lukavošću i energijom. Njihov susret u pokladnoj noći nije slučajan — on je dramska slika jednog zakona: u Dubrovniku 16. st., kao i posvuda, <em>pobjeda pripada onima koji znaju pravila igre</em>. U ovom eseju pokazat ću kako Držić koristi opreku mlado–staro kao okvir za širu društvenu sliku."</em>
           </div>
         </div>
 
         <div class="box-key">
           <div class="box-key-lbl">📄 Razrada — Odlomak 1 (Stanac kao tip)</div>
           <div class="box-key-txt">
-            <em>„Stanec nije individualizirani lik s psihološkom dubinom — on je <b>tip „naivnog seljaka"</b> iz kazališne tradicije commedia dell'arte. To što ga ne poznajemo dublje nije Držićev propust — to je žanrovski zahtjev farse. Stanec funkcionira kao nosač opreke: sve što je staro, naivno, ruralno i neiskusno. <b>Njegova tuga za pokojnom ženom na početku</b> jedini je humanizujući detalj — i upravo on objašnjava zašto tako lako prihvaća mit o „vodi od mladosti". Čovjek koji je izgubio svoju ženu i koji stari bez nje — on <em>zaista želi</em> biti mlad. Farsa iskorištava tu čovjekovu slabost bez grižnje savjesti."</em>
+            <em>„Stanac nije individualizirani lik s psihološkom dubinom — on je <b>tip „naivnog seljaka"</b> iz kazališne tradicije commedia dell'arte. To što ga ne poznajemo dublje nije Držićev propust — to je žanrovski zahtjev farse. Stanac funkcionira kao nosač opreke: sve što je staro, naivno, ruralno i neiskusno. <b>Njegova tuga za pokojnom ženom na početku</b> jedini je humanizujući detalj — i upravo on objašnjava zašto tako lako prihvaća mit o „vodi od mladosti". Čovjek koji je izgubio svoju ženu i koji stari bez nje — on <em>zaista želi</em> biti mlad. Farsa iskorištava tu čovjekovu slabost bez grižnje savjesti."</em>
           </div>
         </div>
 
         <div class="box-key">
           <div class="box-key-lbl">📄 Razrada — Odlomak 2 (Mladići kao tip)</div>
           <div class="box-key-txt">
-            <em>„Nasuprot Stancu, dubrovački mladići — Vlaho, Miho i Dživo — predstavljaju sve što Stanec nije: mladi su, urbani, obrazovani, lukavi. Ali ni oni nisu individualizirani — to su tipovi „lukave vlastele". Njihova prevara nije spontana zlonamjerna odluka; to je <b>karnevalska igra</b> koja u pokladno doba postaje legitimna. Važan je detalj: <em>kada odlaze, odlaze u toplinu svojih domova</em> — Stanec ostaje svežan na trgu. Taj kontrast Držić ne komentira; on ga samo prikazuje. I u toj šutnji leži sva oštrość <b>društvene kritike bez moralne pouke</b>."</em>
+            <em>„Nasuprot Stancu, dubrovački mladići — Vlaho, Miho i Dživo — predstavljaju sve što Stanac nije: mladi su, urbani, obrazovani, lukavi. Ali ni oni nisu individualizirani — to su tipovi „lukave vlastele". Njihova prevara nije spontana zlonamjerna odluka; to je <b>karnevalska igra</b> koja u pokladno doba postaje legitimna. Važan je detalj: <em>maškare bježe nakon lažnog obreda</em> — Stanac ostaje kraj fontane i zaziva pomoć. Taj kontrast Držić ne komentira; on ga samo prikazuje. I u toj šutnji leži sva oštrość <b>društvene kritike bez moralne pouke</b>."</em>
           </div>
         </div>
 
         <div class="box-key">
           <div class="box-key-lbl">📄 Zaključak</div>
           <div class="box-key-txt">
-            <em>„Novela od Stanca nije priča o dobrima i zlima — to je priča o tome kako <b>zakoni društva funkcioniraju bez moralne korekture</b>. Mladi pobjeđuju jer posjeduju ono što stari gube: energiju, znanje, pristup. Stanec gubi jer je stranac u gradu koji ne prašta naivnost. Marin Držić ne osuđuje ni jedne ni druge — on nam prikazuje igru i govori: <em>evo kako to ide</em>. Za razliku od Marulića koji u Juditi eksplicitno poziva na otpor i vjeru, ili Zoranića koji u Planinama tuguje za rasutom bašćinom, Držić se samo smije — ali taj smijeh, pažljivo osluškivan, boli."</em>
+            <em>„Novela od Stanca nije priča o dobrima i zlima — to je priča o tome kako <b>zakoni društva funkcioniraju bez moralne korekture</b>. Mladi pobjeđuju jer posjeduju ono što stari gube: energiju, znanje, pristup. Stanac gubi jer je stranac u gradu koji ne prašta naivnost. Marin Držić ne osuđuje ni jedne ni druge — on nam prikazuje igru i govori: <em>evo kako to ide</em>. Za razliku od Marulića koji u Juditi eksplicitno poziva na otpor i vjeru, ili Zoranića koji u Planinama tuguje za rasutom bašćinom, Držić se samo smije — ali taj smijeh, pažljivo osluškivan, boli."</em>
           </div>
         </div>
 
@@ -2584,7 +2564,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
           <div class="box-key-lbl">📄 TIP A: Djelo iz H11 kao glavni predmet eseja</div>
           <div class="box-key-txt">
             <em>„[Autor], [djelo] ([godina]), [žanr], jedno je od temeljnih djela hrv. renesanse. [Kratki opis djela u 1 rečenici]. U ovom eseju pokazat ću kako [teza — specifična tvrdnja o djelu]."</em><br>
-            Primjer: <em>„Marin Držić, Novela od Stanca (1550.), farsa, jedno je od temeljnih djela hrv. renesanse. Trodnevna pokladna igra u kojoj mladići varaju starog seljaka Stanca obnavlja stari pitanje: tko pobjeđuje u gradu koji ne prašta naivnost? U ovom eseju pokazat ću kako Držić koristi pokladni kontekst kao dramski uvjet koji čini prevaru komičnom, legitimnom i društveno relevantnom."</em>
+            Primjer: <em>„Marin Držić, Novela od Stanca (tiskana 1551.), farsa, jedno je od temeljnih djela hrv. renesanse. Pokladna igra u kojoj mladići varaju starog seljaka Stanca obnavlja stari pitanje: tko pobjeđuje u gradu koji ne prašta naivnost? U ovom eseju pokazat ću kako Držić koristi pokladni kontekst kao dramski uvjet koji čini prevaru komičnom, legitimnom i društveno relevantnom."</em>
           </div>
         </div>
 
@@ -2609,7 +2589,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
         <div class="box-key">
           <div class="box-key-lbl">📝 Primjer odlomka razrade (Teza 3 — komentar društva)</div>
           <div class="box-key-txt">
-            <em>„Novela od Stanca nije samo zabavna farsa — ona je <b>precizni komentar dubrovačkog društva 16. st.</b> Stanac, seljak iz trebinjskog zaleđa, dolazi u Dubrovnik naivan i pun nade. Dubrovački mladići, vlastela kojoj je karnevalska prevara zabava a ne zločin, iskorištavaju ga s lakoćom. Držić ne osuđuje eksplicitno — ali <em>samo prikazivanje</em> dovoljno je da publika vidi klasnu dinamiku. Kao što Machiavelli opisuje politiku kakva jest (a ne kakva bi trebala biti), Držić prikazuje društvo kakvo jest — <b>u kojemu pamet pobjeđuje naivnost, a klasna pozicija određuje tko smije varati koga</b>. Usporedimo li Novelu s <em>Dundom Marojom</em> — u Marojeu je sukob unutar same vlastele. U Noveli seljak gubi jer nema ni klasu ni pamet. Žanr farse to opravdava: farsa ne zahtijeva moral, zahtijeva smijeh.\\"</em>
+            <em>„Novela od Stanca nije samo zabavna farsa — ona je <b>precizni komentar dubrovačkog društva 16. st.</b> Stanac, seljak iz kraja uz rijeku Pivu, dolazi u Dubrovnik naivan i pun nade. Dubrovački mladići, vlastela kojoj je karnevalska prevara zabava a ne zločin, iskorištavaju ga s lakoćom. Držić ne osuđuje eksplicitno — ali <em>samo prikazivanje</em> dovoljno je da publika vidi klasnu dinamiku. Kao što Machiavelli opisuje politiku kakva jest (a ne kakva bi trebala biti), Držić prikazuje društvo kakvo jest — <b>u kojemu pamet pobjeđuje naivnost, a klasna pozicija određuje tko smije varati koga</b>. Usporedimo li Novelu s <em>Dundom Marojom</em> — u Marojeu je sukob unutar same vlastele. U Noveli seljak gubi jer nema ni klasu ni pamet. Žanr farse to opravdava: farsa ne zahtijeva moral, zahtijeva smijeh.\\"</em>
           </div>
         </div>
 
@@ -2640,7 +2620,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
 
         <div class="tbl">
           <div class="cr"><div class="ck br" style="min-width:50px">T</div><div class="cv b">Teza odlomka</div><div class="cv"><em>„Pokladni kontekst u Noveli od Stanca nije dekor — on je dramski uvjet koji čini prevaru mogućom i legitimnom."</em></div></div>
-          <div class="cr"><div class="ck go" style="min-width:50px">I</div><div class="cv b">Ilustracija</div><div class="cv"><em>„U II. prizoru mladići ugledaju Stanca i spontano odlučuju varati ga — poklade su im to dopustile: u karnevalsko doba vriječe se norme."</em></div></div>
+          <div class="cr"><div class="ck go" style="min-width:50px">I</div><div class="cv b">Ilustracija</div><div class="cv"><em>„U II. prizoru prerušeni Dživo poziva prijatelje u podvalu, a u IV. koristi susret s maškarama da pripremi završni obred."</em></div></div>
           <div class="cr"><div class="ck t" style="min-width:50px">P</div><div class="cv b">Pojašnjenje</div><div class="cv"><em>„Da nije poklada, vlastela ne bi pristupila seljaku niti bi prevara bila prihvaćena kao komičan čin — bila bi moralno problematična."</em></div></div>
           <div class="cr"><div class="ck re" style="min-width:50px">S</div><div class="cv b">Sinteza</div><div class="cv"><em>„Time Držić pokazuje da je farsa žanr koji ovisi o kontekstu — bez karnevala nema komedije, bez komedije nema Novele od Stanca."</em></div></div>
         </div>
@@ -2659,14 +2639,14 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
         <div class="box-key">
           <div class="box-key-lbl">📝 Model razrade — Odlomak 2 (klasna dinamika)</div>
           <div class="box-key-txt">
-            <em>„Uz pokladni kontekst, Novela od Stanca otkriva i <b>klasnu asimetriju</b> dubrovačkog društva 16. st. Mladići — vlastela — dolaze iz privilegiranog urbanog okruženja i posjeduju „gradski kod": znanje o pravilima igre, imenima i mjestima. Stanec — seljak iz Trebinja — dolazi bez tog znanja i upravo to ga čini lakom metom. Kada mladići <em>vežu ga, opale mu bradu i odlaze u toplinu svojih domova</em>, a Stanec ostaje sam na trgu, Držić nam ne mora ništa reći eksplicitno — slika sama govori. <b>Dubrovnik 16. st. nagrađuje pamet i poznanstvo, ne dobrotu i naivnost.</b> Ovo nije moralna osuda — to je precizna socijalna dijagnoza u formi farse."</em>
+            <em>„Uz pokladni kontekst, Novela od Stanca otkriva i <b>klasnu asimetriju</b> dubrovačkog društva 16. st. Mladići — vlastela — dolaze iz privilegiranog urbanog okruženja i posjeduju „gradski kod": znanje o pravilima igre, imenima i mjestima. Stanac — seljak s rijeke Pive — dolazi bez tog znanja i upravo to ga čini lakom metom. Kada mladići <em>vežu ga, ostrigu mu bradu i uzmu mu kozle i torbu uz ostavljeni novac</em>, a Stanac ostaje sam na trgu, Držić nam ne mora ništa reći eksplicitno — slika sama govori. <b>Dubrovnik 16. st. nagrađuje pamet i poznanstvo, ne dobrotu i naivnost.</b> Ovo nije moralna osuda — to je precizna socijalna dijagnoza u formi farse."</em>
           </div>
         </div>
 
         <div class="box-key">
           <div class="box-key-lbl">📝 Model razrade — Odlomak 3 (poetika farse)</div>
           <div class="box-key-txt">
-            <em>„Konačno, da bismo razumjeli Novelu od Stanca, moramo razumjeti što je <b>farsa kao žanr</b>. Farsa ne traži moralnu pouku — to je komedija situacije, ne karaktera. Stanec nije moralno loš čovjek koji zaslužuje kaznu; on je samo naivan u pogrešnom trenutku na pogrešnom mjestu. Mladići nisu moralno dobri ni loši — oni su tipovi koji iskorištavaju trenutak. <em>Držić ne sudi — prikazuje.</em> I upravo ta <b>moralna otvorenost</b> razlikuje Novelu od Stanca od Marulićeve Judite (eksplicitan kršćanski moral) i Zoranićevih Planina (patriotski apel). Držić je, od svih hrv. renesansnih pisaca, najslobodniji od didaktike — i upravo zato najbliži modernom kazalištu."</em>
+            <em>„Konačno, da bismo razumjeli Novelu od Stanca, moramo razumjeti što je <b>farsa kao žanr</b>. Farsa ne traži moralnu pouku — to je komedija situacije, ne karaktera. Stanac nije moralno loš čovjek koji zaslužuje kaznu; on je samo naivan u pogrešnom trenutku na pogrešnom mjestu. Mladići nisu moralno dobri ni loši — oni su tipovi koji iskorištavaju trenutak. <em>Držić ne sudi — prikazuje.</em> I upravo ta <b>moralna otvorenost</b> razlikuje Novelu od Stanca od Marulićeve Judite (eksplicitan kršćanski moral) i Zoranićevih Planina (patriotski apel). Držić je, od svih hrv. renesansnih pisaca, najslobodniji od didaktike — i upravo zato najbliži modernom kazalištu."</em>
           </div>
         </div>
 
@@ -2683,22 +2663,22 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
           <div class="sc">
             <span class="sc-ico hchip br">I–II</span>
             <div class="sc-name">Ekspozicija + iskra</div>
-            <div class="sc-desc"><b>Esejska vrijednost:</b> Stanac kao simpatičan, tužan lik — <em>ne zlikovac</em>. Publika zna da će biti prevarena. Napetost je dramatska ironija: <b>mi znamo, Stanac ne zna</b>. Argument: farsa ne mora imati zlog protagonista — samo naivnog.</div>
+            <div class="sc-desc"><b>Esejska vrijednost:</b> Mihove šale i Dživov ulazak u tuđoj odjeći pripremaju podvalu. Publika unaprijed zna da će se u razgovoru sa Stancem Dživo predstaviti lažno.</div>
           </div>
           <div class="sc">
             <span class="sc-ico hchip go">III–IV</span>
             <div class="sc-name">Obmana u akciji</div>
-            <div class="sc-desc"><b>Esejska vrijednost:</b> Stanac <em>želi vjerovati</em> u vodu od mladosti — to je tragična dimenzija unutar komedije. Citirati: <em>„Voda od mladosti"</em> kao renesansni mitski motiv (Fontana della giovinezza). Argument: farsa može sadržavati i dublje antropološke motive.</div>
+            <div class="sc-desc"><b>Esejska vrijednost:</b> Dživo preuzima ulogu trgovca i pripovijeda o vilama. Kad ugleda maškare, odlučuje njihovu pojavu iskoristiti za nastavak podvale.</div>
           </div>
           <div class="sc">
             <span class="sc-ico hchip te">V–VI</span>
-            <div class="sc-name">Vrhunac + spoznaja</div>
-            <div class="sc-desc"><b>Esejska vrijednost:</b> Klasna asimetrija je naglašena — mladići odlaze u toplinu svojih kuća, Stanac ostaje svežan na trgu. <b>Argument o društvenoj kritici:</b> Držić ne osuđuje eksplicitno, ali prikaz je dovoljan.</div>
+            <div class="sc-name">Iščekivanje i dolazak „vila”</div>
+            <div class="sc-desc"><b>Esejska vrijednost:</b> Stanac zaziva vile. Kada dođu maškare, povjerava im se o Mioni. Gledatelji prepoznaju glumu, a Stanac im vjeruje.</div>
           </div>
           <div class="sc">
             <span class="sc-ico hchip pa">VII</span>
-            <div class="sc-name">Otvoreni završetak</div>
-            <div class="sc-desc"><b>Esejska vrijednost:</b> Bez moralne pouke — to je Držićeva <em>modernistička</em> crta. Usporedi s Marulićem: <em>Judita</em> ima eksplicitnu poruku (Božja pomoć pobjeđuje). Novela nema — publika sama zaključuje. Argument: žanr određuje moralnu poziciju autora.</div>
+            <div class="sc-name">Podvala i rasplet</div>
+            <div class="sc-desc"><b>Esejska vrijednost:</b> Maškare ostavljaju novac za robu, a Stanac doziva pomoć. Poveži završni smijeh s poniženjem i pitanjem koliko novac ublažava podvalu.</div>
           </div>
         </div>
 
@@ -2722,7 +2702,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
         <div class="box-int">
           <div class="box-int-lbl">📋 H11 kao kontekst za eseje o drugim djelima</div>
           <div class="box-int-txt">
-            Esej za maturu 2026. nije o Noveli od Stanca niti o Juditi direktno — ali hrv. renesansa može biti <strong>kontekstualni argument</strong> kad pišeš o djelima s popisa. Evo kako:
+            <em>Novela od Stanca</em> na godišnjem je popisu za esej 2026./2027. Usporedbe u nastavku služe vježbi književnoga konteksta.
           </div>
         </div>
 
@@ -2735,7 +2715,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
           <div class="sc">
             <span class="sc-ico hchip go">CALDERÓN</span>
             <div class="sc-name">Esej o Calderónu → H11 kontekst</div>
-            <div class="sc-desc">Calderón (<em>Život je san</em>) i Držić su suvremenici renesansno-baroknog prijelaza. Argument: <b>Calderón pita što je stvarnost; Držić prikazuje iluziju (Stanec vjeruje da se podmladio)</b>. Oba koriste dramatsku obmanu kao filozofski alat — ali u suprotnim smjerovima.</div>
+            <div class="sc-desc">Calderón (<em>Život je san</em>) i Držić su suvremenici renesansno-baroknog prijelaza. Argument: <b>Calderón pita što je stvarnost; Držić prikazuje iluziju (Stanac povjeruje da ga vile mogu pomladiti)</b>. Oba koriste dramatsku obmanu kao filozofski alat — ali u suprotnim smjerovima.</div>
           </div>
           <div class="sc">
             <span class="sc-ico hchip te">GOETHE</span>
@@ -2782,7 +2762,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
         <div class="box-key">
           <div class="box-key-lbl">📝 Primjer zaključka (za Tezu 1 — pokladni kontekst)</div>
           <div class="box-key-txt">
-            <em>„Novela od Stanca Marina Držića nije samo pokladna zabava — ona je <b>precizni xray dubrovačkog društva 16. st.</b> smještena u karnevalski okvir koji tu preciznost čini mogućom i legitimnom. Stanec gubi jer je star, naivan i stranac u gradu koji nagrađuje pamet i poznanstvo. Pokladni kontekst nije dekor — on je <b>dramski uvjet i filozofski okvir</b> cijele farse. Upravo zato Novela od Stanca ostaje živim tekstom: ne govori o pokladama — govori o <em>tome tko pobjeđuje i zašto</em>. Dok Marulić u Juditi poziva na otpor alegorijom, a Zoranić u Planinama tuguje nad rasutom bašćinom, Držić se smije — ali taj smijeh bolno točno pogađa.\\"</em>
+            <em>„Novela od Stanca Marina Držića nije samo pokladna zabava — ona je <b>precizni xray dubrovačkog društva 16. st.</b> smještena u karnevalski okvir koji tu preciznost čini mogućom i legitimnom. Stanac gubi jer je star, naivan i stranac u gradu koji nagrađuje pamet i poznanstvo. Pokladni kontekst nije dekor — on je <b>dramski uvjet i filozofski okvir</b> cijele farse. Upravo zato Novela od Stanca ostaje živim tekstom: ne govori o pokladama — govori o <em>tome tko pobjeđuje i zašto</em>. Dok Marulić u Juditi poziva na otpor alegorijom, a Zoranić u Planinama tuguje nad rasutom bašćinom, Držić se smije — ali taj smijeh bolno točno pogađa.\\"</em>
           </div>
         </div>
 
@@ -2825,7 +2805,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
           <div class="sc">
             <span class="sc-ico hchip go">SAVJET</span>
             <div class="sc-name">Stilska sredstva u Noveli</div>
-            <div class="sc-desc">Irony (Stanac misli da se podmladio — publika zna da laže), <em>komika situacije</em> (ne karaktera — Stanac je tip, ne individua), <em>dijalog</em> kao jedino dramsko sredstvo u farsi, <b>dvostruko rimovani dvanaesterac</b> daje ritmičnost i muzikalnost čak i komičnim scenama.</div>
+            <div class="sc-desc">Irony (Stanac vjeruje maškarama — publika zna da glume vile), <em>komika situacije</em> (ne karaktera — Stanac je tip, ne individua), <em>dijalog</em> kao jedino dramsko sredstvo u farsi, <b>dvostruko rimovani dvanaesterac</b> daje ritmičnost i muzikalnost čak i komičnim scenama.</div>
           </div>
         </div>
 
@@ -2907,7 +2887,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
           <div class="sc">
             <span class="sc-ico hchip pa">STIL</span>
             <div class="sc-name">Komika situacije (farsa)</div>
-            <div class="sc-desc">Ne komika karaktera — Stanac je <em>tip</em>, ne individua. Smijeh dolazi iz situacije (vara ga, opijaju, vežu) a ne iz psihološke dubine lika. <b>Tipično za Držića</b> — razlika od Shakespeareove psihološke komedije.</div>
+            <div class="sc-desc">Ne komika karaktera — Stanac je <em>tip</em>, ne individua. Smijeh dolazi iz situacije (lažni obred i vezivanje Stanca) a ne iz psihološke dubine lika. <b>Tipično za Držića</b> — razlika od Shakespeareove psihološke komedije.</div>
           </div>
           <div class="sc">
             <span class="sc-ico hchip re">STIL</span>
@@ -2996,7 +2976,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
           <div class="box-int-txt">
             <b>Marulić:</b> alegorija (Judita=Hrvatska), epska invokacija, dvostruki dvanaesterac, simile (usporedbe iz prirode i Biblije), apostrofa Bogu.<br>
             <b>Menčetić:</b> anafora (Blažen... blažena...), antiteza (bol i slast), hiperbola (ljepota gospoje nadilazi sve), personifikacija Amora, usporedbe ljepote s prirodom.<br>
-            <b>Držić (Novela):</b> dramska ironija (publika zna, Stanec ne zna), komika situacije (ne karaktera), dijalog kao jedini dramski instrument, dvostruki dvanaesterac koji daje ritmičnost čak i komičnim scenama.<br>
+            <b>Držić (Novela):</b> dramska ironija (publika zna, Stanac ne zna), komika situacije (ne karaktera), dijalog kao jedini dramski instrument, dvostruki dvanaesterac koji daje ritmičnost čak i komičnim scenama.<br>
             <b>Zoranić:</b> alegorija (vile=nacionalne književnosti, jabuke=stanje književnosti), pastoralni opis, lirska jadikovka, simbolika putovanja (liječenje ljubavne boli = potraga za nacionalnim identitetom).<br>
             <b>Hektorović:</b> dokumentarni opis (detalji plovidbe, toponimi, ribarski razgovor), metafora mora kao slobodnog prostora, realizam bez alegorijskog sloja.
           </div>
@@ -3018,7 +2998,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
           <div class="cr"><div class="ck br">STILSKO SREDSTVO</div><div class="cv b">PRIMJER IZ H11</div><div class="cv b">ŠTO POSTIŽE</div></div>
           <div class="cr"><div class="ck go">Anafora</div><div class="cv"><em>„Blažen čas i hip... blažena kolipka... blažena ti ženska..."</em> (Menčetić)</div><div class="cv">Pojačava emocionalni intenzitet — gospoja je sveprisutna u svakom aspektu lirskog iskustva</div></div>
           <div class="cr"><div class="ck t">Alegorija</div><div class="cv">Holoferno = Turci; Judita = Hrvatska (Marulić, <em>Judita</em>)</div><div class="cv">Kodira politički apel u biblijsku naraciju — zaobilazi cenzuru i daje priči vječnost</div></div>
-          <div class="cr"><div class="ck re">Dramska ironija</div><div class="cv">Publika zna da nema „vode od mladosti"; Stanec ne zna (Držić, <em>Novela</em>)</div><div class="cv">Stvara komiku i empatiju istovremeno — publika se smije, ali i žali Stanca</div></div>
+          <div class="cr"><div class="ck re">Dramska ironija</div><div class="cv">Publika zna da je obred pomlađivanja podvala; Stanac vjeruje maškarama (Držić, <em>Novela</em>)</div><div class="cv">Stvara komiku i empatiju istovremeno — publika se smije, ali i žali Stanca</div></div>
           <div class="cr"><div class="ck pa">Antiteza</div><div class="cv"><em>„volim i mrzim"</em>, bol i slast ljubavi (petrarkistička lirika)</div><div class="cv">Prikazuje paradoks ljubavnog iskustva — unutarnji raskorak kao temelj petrarkizma</div></div>
           <div class="cr"><div class="ck g">Metafora</div><div class="cv">Jabuke = stanje nacionalnih književnosti (Zoranić, <em>Perivoj od Slave</em>)</div><div class="cv">Apstraktni pojam (stanje književnosti) postaje konkretan i vidljiv kroz sliku</div></div>
           <div class="cr"><div class="ck br">Apostrofa</div><div class="cv">Lirski subjekt direktno govori Amoru, gospoji ili Bogu u petrarkizmu</div><div class="cv">Monolog postaje živ — lirski subjekt komunicira s apstraktnim entitetom, pojačava drama</div></div>
@@ -3384,7 +3364,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
   <!-- ══ MODULE FOOTER (v3.6) ══ -->
   <footer class="mod-foot" role="contentinfo">
     <div class="foot-line"><b>Maturiraj.hr</b> · Hrvatski · H11 Stari hrv. pisci — renesansa</div>
-    <div class="foot-line">Autorski sadržaj · Usklađeno s <a href="https://www.ncvvo.hr/ispitni-katalozi-za-drzavnu-maturu-2025-2026/" target="_blank" rel="noopener noreferrer">NCVVO</a> ispitnim katalogom · Ažurirano <time datetime="2026-04-18">travanj 2026.</time></div>
+    <div class="foot-line">Autorski sadržaj · Usklađeno s <a href="${katalogUrl}" target="_blank" rel="noopener noreferrer">NCVVO</a> ispitnim katalogom · Školska godina 2026./2027.</div>
     <div class="foot-line foot-feedback">
       <span class="foot-fb-q">Imaš prijedlog ili si uočio grešku?</span>
       <button type="button" class="foot-fb-btn" onclick="openFeedbackModal()">📝 Prijavi →</button>
@@ -3425,7 +3405,7 @@ body{font-family:var(--font);background:var(--bg);color:var(--t1);min-height:100
   .main{width:100%!important;max-width:100%!important;flex:1!important}
   display:none;position:fixed;top:6px;left:6px;z-index:300;
 .sb-overlay{display:none;position:fixed;inset:0;background:rgba(0,0,0,.75);z-index:150;backdrop-filter:blur(3px)}
-  content:'★ 2026';position:absolute;right:10px;
+  content:'★ 2027';position:absolute;right:10px;
   font-family:var(--mono);font-size:8px;font-weight:700;letter-spacing:.5px;
   color:var(--gold);background:var(--dim-go);border:1px solid var(--bd-go);
   border-radius:3px;padding:2px 5px;
@@ -4013,10 +3993,10 @@ if(typeof window !== 'undefined'){
 }
 /* ══ COUNTDOWN — sljedeći maturalni rok ══
    Konfigurabilno: promijeni datum ovdje za različite sezone.
-   Ljetni rok 2026: 8. lipnja 2026 (približno — NCVVO objavljuje točan datum)
+   Prvi rok 2027. prema kalendaru NCVVO-a
 ═════════════════════════════════════════════ */
-var MATURA_NEXT = new Date('2026-06-08T08:00:00+02:00');
-var MATURA_LABEL = 'Ljetna matura 2026';
+var MATURA_NEXT = new Date('${prviIspit}');
+var MATURA_LABEL = 'Hrvatski jezik 2027';
 
 function daysToMatura(){
   var now = new Date();
@@ -4267,7 +4247,7 @@ var DIAG_Q = [
   {topic:'Zoranić',q:'Što je Perivoj od Slave u Planinama?',opts:['Alegorija hrv. književnosti kroz 4 vile','Opis planinarskog puta','Ljubavna priča o Zoranu','Katalog starih pisaca'],ans:0,exp:'4 vile (Latinka, Kaldejka, Grkinja, Hrvatica) = 4 nac. književnosti. Hrvatica se žali na loše jabuke.'},
   {topic:'Hektorović',q:'Što Hektorović zapisuje u Ribanju?',opts:['Bugarštice i narodne pjesme ribarâ','Latinske epigrame','Ljubavne petrarkističke sonete','Alegorijske pastorale'],ans:0,exp:'Hektorović bilježi bugarštice i narodne pjesme koje pjevaju ribari — dragocjen izvor za hrv. usm. tradiciju.'},
   {topic:'Marulić',q:'Tko je u Juditi alegorijski prikaz turske sile?',opts:['Holoferno','Ozija','Abra','David'],ans:0,exp:'Holoferno = turska vojska/sultan. Judita = Hrvatska. Betulija = hrv. gradovi pod opsadom.'},
-  {topic:'Držić',q:'Odakle dolazi Stanac u Noveli od Stanca?',opts:['Iz Trebinja','Iz Splita','Iz Zadra','Iz Hvara'],ans:0,exp:'Stanac je stari seljak iz Trebinja — dolazi u Dubrovnik prodavati kozliće za poklade.'},
+  {topic:'Držić',q:'Odakle dolazi Stanac u Noveli od Stanca?',opts:['S rijeke Pive','Iz Splita','Iz Zadra','S Hvara'],ans:0,exp:'Stanac se predstavlja kao čovjek s rijeke Pive. U Dubrovnik dolazi trgovati.'},
   {topic:'Književnost',q:'Koji je autor prvog hrvatskog romana?',opts:['Petar Zoranić','Petar Hektorović','Hanibal Lucić','Brne Krnarutić'],ans:0,exp:'Petar Zoranić autor je Planina (~1536./1569.) — prvog hrv. romana (mješavina proze i stiha, 24 poglavlja).'},
   {topic:'Petrarkizam',q:'Koja je razlika između I. i II. generacije hrv. petrarkista?',opts:['I. gen. = čisti petrarkizam; II. gen. = neoplatonizacija','I. gen. piše sonete; II. gen. piše dvanaesterce','I. gen. je iz Splita; II. gen. iz Dubrovnika','I. gen. piše na latinskom; II. gen. na hrvatskom'],ans:0,exp:'I. gen. (Menčetić, Džore Držić) = čisti petrarkistički motivi. II. gen. (Lucić) = neoplatonizacija, širi interes za čovjeka.'},
   {topic:'Kontekst',q:'Zašto hrv. renesansa procvjetava upravo u Dalmaciji i na otocima?',opts:['Geografska blizina Italije i razvijene trgovačke veze','Turci nisu dopirali do primorja','Habsburzi su financirali kulturu','Katolička Crkva tiskala je knjige u Splitu'],ans:0,exp:'Geografska blizina Italije, razvijene trgovačke veze i slobodna dubrovačka republika — to su uvjeti koji su omogućili procvat hrv. renesanse na obali.'}
@@ -4435,27 +4415,27 @@ function wcUpdate(){
 /* ══ KVIZ ══ */
 var QZ_DATA=[
   {q:'Koji je nadimak Marina Držića?',opts:['Vidra','Lav','Orao','Sokol'],ans:0,exp:'Marin Držić zvao se „Vidra" — nadimak koji je koristio u Dubrovniku.'},
-  {q:'Koja je godina praizvedbe Novele od Stanca?',opts:['1550.','1501.','1556.','1530.'],ans:0,exp:'Novela od Stanca praizvedena je 1550. godine u Dubrovniku.'},
+  {q:'Koje je godine Novela od Stanca prvi put tiskana?',opts:['1551.','1501.','1556.','1530.'],ans:0,exp:'Djelo je tiskano 1551. godine u knjizi Pjesni Marina Držića. Praizvedba na dubrovačkom piru smješta se u 1550. ili 1551. godinu.'},
   {q:'Koliko činova i prizora ima Novela od Stanca?',opts:['1 čin, 7 prizora','3 čina, 15 prizora','5 činova','2 prologa i 5 činova'],ans:0,exp:'Novela od Stanca ima 1 čin s 7 prizora — najkraće Držićevo dramsko djelo.'},
   {q:'Tko je „otac hrvatske književnosti"?',opts:['Marko Marulić','Marin Držić','Petar Hektorović','Hanibal Lucić'],ans:0,exp:'Marko Marulić iz Splita naziva se „ocem hrvatske književnosti".'},
   {q:'U koliko je pjevanja napisana Judita i koliko ima stihova?',opts:['6 pjevanja, 2126 dvanaesteraca','4 pjevanja, 1056 dvanaesteraca','14 pjevanja, 6765 heksametara','3 pjevanja, 800 stihova'],ans:0,exp:'Judita: 6 pjevanja, 2126 dvostruko rimovanih dvanaesteraca.'},
   {q:'Koji je standardni stih hrv. renesanse?',opts:['Dvostruko rimovani dvanaesterac','Sonet','Deseterac','Heksametar'],ans:0,exp:'Dvostruko rimovani dvanaesterac je stih koji koriste Marulić, Hektorović, Menčetić i Držić.'},
   {q:'Što je Perivoj od Slave u Planinama Petra Zoranića?',opts:['Alegorija hrv. književnosti kroz 4 vile','Opis planinarenja','Ljubavna priča o Zoranu','Katalog pisaca'],ans:0,exp:'4 vile (Latinka, Kaldejka, Grkinju, Hrvatica) = 4 nac. književnosti. Hrvatica se žali na loše stanje hrv. knj.'},
-  {q:'Koja je najstarija poznata hrvatska prozna drama?',opts:['Dundo Maroje','Novela od Stanca','Robinja','Skup'],ans:0,exp:'Dundo Maroje (1551.) najstarija je poznata hrvatska prozna drama.'},
+  {q:'Koja je renesansna komedija u prozi?',opts:['Dundo Maroje','Novela od Stanca','Robinja','Skup'],ans:0,exp:'Dundo Maroje (1551.) najstarija je poznata hrvatska prozna drama.'},
   {q:'Što je bugarštica?',opts:['Vrsta hrv. narodne epske pjesme u dugom stihu','Ljubavna lirika po Petrarci','Pastoralna drama','Kratka komična igra'],ans:0,exp:'Bugarštica je vrsta hrv. narodne epske pjesme u dugom stihu (15–16 slogova). Hektorović ih bilježi u Ribanju.'},
   {q:'Koji je autor prvog hrvatskog romana?',opts:['Petar Zoranić','Petar Hektorović','Hanibal Lucić','Šiško Menčetić'],ans:0,exp:'Petar Zoranić autor je Planina — prvog hrv. romana (nastale ~1536., tiskane 1569.).'},
-  {q:'Tko je žrtva prevare u Noveli od Stanca i odakle dolazi?',opts:['Stanac, seljak iz Trebinja','Dundo Maroje iz Dubrovnika','Skup, stari škrtac','Perivoj, putnik'],ans:0,exp:'Stanac je stari seljak iz Trebinja — žrtva dubrovačkih mladića koji ga uvjeravaju da ga je voda podmladila.'},
+  {q:'Tko je žrtva prijevare u Noveli od Stanca i odakle dolazi?',opts:['Stanac, seljak s rijeke Pive','Dundo Maroje iz Dubrovnika','Skup, stari škrtac','Perivoj, putnik'],ans:0,exp:'Stanac dolazi s rijeke Pive. Dživo ga pričom o vilama navodi da povjeruje u pomlađivanje.'},
   {q:'Gdje se odvija radnja komedije Dundo Maroje?',opts:['U Rimu','U Dubrovniku','U Splitu','U Veneciji'],ans:0,exp:'Radnja Dunda Maroja odvija se u Rimu — neobično za hrv. dramu 16. st.'},
   {q:'Koja je drama Hanibala Lucića — prva hrv. drama s razrađenom radnjom?',opts:['Robinja','Radmio i Ljubmir','Novela od Stanca','Skup'],ans:0,exp:'Robinja Hanibala Lucića (praizvedena 1530.) — prva hrv. drama s razrađenom radnjom, zapletom i rasplatom.'},
   {q:'Što je Ranjinin zbornik?',opts:['Rukopisna zbirka 820 hrv. petrarkističkih pjesama','Ep o bitci kod Sigeta','Putopis kroz Dalmaciju','Plautovska komedija'],ans:0,exp:'Ranjinin zbornik prikupljao je Nikša Ranjina od 1507. — 820 pjesama Menčetića, Džore Držića i dr.'},
   {q:'Pišu li hrvatski petrarkisti sonete?',opts:['Ne — pišu dvostruko rim. dvanaesterce','Da — po uzoru na Petrarcu','Da, Menčetić piše sonete','Lucić jedini piše sonete'],ans:0,exp:'Hrv. petrarkisti NE pišu sonete — pišu dvostruko rimovane dvanaesterce. Iznimka: Lucić piše osmerce (ne sonete!).'},
   {q:'Zašto je Ribanje i ribarsko prigovaranje Hektorovića važno kao kulturno-historijski dokument?',opts:['Zapisuje bugarštice i narodne pjesme ribarâ','Opisuje prvu hrv. mornaričku bitku','Prevodi talijanske renesansne sonete','Sadrži prvu hrv. ljubavnu novelu'],ans:0,exp:'Hektorović zapisuje bugarštice i narodne pjesme — dragocjen izvor za proučavanje hrv. usmene tradicije.'},
   {q:'Što u Juditi alegorički predstavlja vojvoda Oloferno?',opts:['Tursku vojsku i opasnost za Hrvatsku','Mletačku vlast nad Splitom','Vlastelu koja ugnjetava seljake','Rimskog cara'],ans:0,exp:'Oloferno = turska vojska; Judita = Hrvatska uz Božju pomoć. Ep poziva na otpor Turcima.'},
-  {q:'Koja je ključna opreka u Noveli od Stanca?',opts:['Mlado vs. staro, vlastela vs. seljak','Bogatstvo vs. siromaštvo','Kršćanstvo vs. Islam','Sloboda vs. ropstvo'],ans:0,exp:'Novela od Stanca temelji se na opreci mlado–staro i vlastela (grad) vs. seljak (Stanac iz Trebinja).'},
+  {q:'Koja je ključna opreka u Noveli od Stanca?',opts:['Mlado vs. staro, vlastela vs. seljak','Bogatstvo vs. siromaštvo','Kršćanstvo vs. Islam','Sloboda vs. ropstvo'],ans:0,exp:'Novela od Stanca temelji se na opreci mlado–staro i vlastela (grad) vs. seljak (Stanac s rijeke Pive).'},
   {q:'Kada je Marulićeva Judita bila dovršena, a kada tiskana?',opts:['Dovršena 1501., tiskana 1521.','Dovršena i tiskana 1501.','Dovršena 1521., tiskana 1521.','Dovršena 1507., tiskana 1521.'],ans:0,exp:'Judita je dovršena 1501., ali tiskana tek 1521. — dvadeset godina poslije.'},
   {q:'Po čemu se Hektorovićevo Ribanje razlikuje od Marulićeve Judite i Zoranićevih Planina?',opts:['Nema alegorije — realističan je opis putovanja','Pisano je sonetima','Tematizira kršćansku vjeru','Prikazuje dubrovačko društvo'],ans:0,exp:'Hektorović ne alegorijizira — bilježi stvarni put, krajoliz, ljude i pjesme. Realizam nasuprot alegoriji Marulića i Zoranića.'},
   {q:'Što je „Institucija" Marka Marulića?',opts:['Latinska moralno-teološka proza prevedena na sve europske jezike','Hrvatski ep o biblijskoj heroini','Dubrovačka farsa o gradskom životu','Petrarkistička zbirka ljubavnih pjesama'],ans:0,exp:'De institutione bene vivendi (1507.) je latinska proza. Prevedena na sve europske jezike — Marulić je zbog nje poznat u Europi, ne samo zbog Judite.'},
-  {q:'Koji motiv iz Zoranićevih Planina opisuje razdrobljenu hrvatsku domovinu pod Turcima?',opts:['Rasuta bašćina','Perivoj od Slave','Voda od mladosti','Judita i Holoferno'],ans:0,exp:'„Rasuta bašćina" — alegorija razdrobljene hrv. domovine. Zoranić 300 god. prije Preporoda potiče na buđenje nacionalne svijesti.'},
+  {q:'Koji motiv iz Zoranićevih Planina opisuje razdrobljenu hrvatsku domovinu pod Turcima?',opts:['Rasuta bašćina','Perivoj od Slave','Lažno pomlađivanje','Judita i Holoferno'],ans:0,exp:'„Rasuta bašćina" — alegorija razdrobljene hrv. domovine. Zoranić 300 god. prije Preporoda potiče na buđenje nacionalne svijesti.'},
   {q:'Što je commedia dell\\u2019arte i kako utječe na Držića?',opts:['Tal. tradicija tipiziranih likova — Stanac je tip "glupog seljaka"','Žanr pastoralnih drama iz Dubrovnika','Latinski humanistički ep','Petrarkistički zbornik'],ans:0,exp:'Commedia dell\\u2019arte = tal. kazalište tipova. Stanac je tip "naivnog seljaka", mladići su "lukava vlastela" — tipovi, ne individue.'},
   {q:'Koja je ključna razlika između Novele od Stanca i Dunda Maroja?',opts:['Novela je farsa (1 čin), Dundo je složena prozna komedija (5 činova)','Novela je na latinskom, Dundo na hrvatskom','Novela je pisana u Hvaru, Dundo u Splitu','Novela ima više likova od Dunda Maroja'],ans:0,exp:'Novela od Stanca: 1 čin, 7 prizora, dvanaesterci. Dundo Maroje: 2 prologa + 5 činova, proza. Novela je farsa, Dundo razrađena komedija.'},
   {q:'Koji je stih karakterističan za II. generaciju hrv. petrarkizma (Hanibal Lucić)?',opts:['Osmesterac u 10 strofa s ukrštenom + obgrljenom rimom','Dvostruko rimovani dvanaesterac','Sonet (14 stihova)','Heksametar po uzoru na Vergilija'],ans:0,exp:'Lucić u „Jur nijedna na svit vila" piše osmerce u 10 strofa — iznimka od uobičajenog dvanaesterca. Ukrštena rima u prve 4, obgrljena u sljedeće 4 stiha svake strofe.'},
@@ -5558,7 +5538,7 @@ function initSidebar(){
   items.forEach(function(item){
     var code = item.getAttribute('data-code');
     var isCurrent = code === currentCode;
-    var isPublished = PUBLISHED_CHAPTERS[code] === true;
+    var isPublished = item.classList.contains('sb-d') || PUBLISHED_CHAPTERS[code] === true;
     if(isCurrent){
       item.classList.add('active');
       item.setAttribute('aria-current','page');

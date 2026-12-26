@@ -739,7 +739,7 @@ const _bodyHTML = `<div class="shell">
   <div class="sb-lbl">// Kalkulus</div>
   <button class="sb-item" onclick="navigateChapter('p16')" style="background:transparent;border:none;cursor:pointer;text-align:left;width:100%"><span class="sb-dot"></span>16 · Granice</button>
   <button class="sb-item" onclick="navigateChapter('p17')" style="background:transparent;border:none;cursor:pointer;text-align:left;width:100%"><span class="sb-dot"></span>17 · Derivacije</button>
-  <button class="sb-item" onclick="navigateChapter('p18')" style="background:transparent;border:none;cursor:pointer;text-align:left;width:100%"><span class="sb-dot"></span>18 · Integrali</button>
+  <button class="sb-item" onclick="navigateChapter('p18')" style="background:transparent;border:none;cursor:pointer;text-align:left;width:100%"><span class="sb-dot"></span>18 · Integrali (dodatno)</button>
   <button class="sb-item" onclick="navigateChapter('p19')" style="background:transparent;border:none;cursor:pointer;text-align:left;width:100%"><span class="sb-dot"></span>19 · Složeni maturalni zadaci</button>
   <button class="sb-item" onclick="navigateChapter('p20')" style="background:transparent;border:none;cursor:pointer;text-align:left;width:100%"><span class="sb-dot"></span>20 · Završna sistematizacija</button>
   <div class="sb-lbl">// Bonus</div>
@@ -1564,30 +1564,30 @@ const _bodyHTML = `<div class="shell">
   </div>
 
 
-<div class="ncvvo-real"><div class="ncvvo-real-hd">📊 stvarni NCVVO zadaci — gdje učenici gube bodove</div><div class="ncvvo-real-body">
+<div class="ncvvo-real"><div class="ncvvo-real-hd">📊 Provjeri postupak i otkrij pogrešku</div><div class="ncvvo-real-body">
   <div class="ncvvo-real-item">
-    <div class="ncvvo-real-meta"><span class="ncvvo-real-year">A razina · tipično</span>Skupovi brojeva · ~45% netočnih<span class="ncvvo-live-stat neutral" id="nlive-br">skupovi br.</span></div>
+    <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Vježba</span>Skupovi brojeva<span class="ncvvo-live-stat neutral" id="nlive-br">skupovi br.</span></div>
     <div class="ncvvo-real-q">U koji najuži skup pripada broj √49 − 5?</div>
     <div class="ncvvo-real-stat">Najčešća greška: <strong>ne izračunaju √49=7 pa kažu 𝕀 jer vide korijen</strong></div>
     <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
     <div class="ncvvo-real-ans">√49=7. 7−5=2. Broj 2 ∈ ℕ. Najuži skup: <strong>ℕ (prirodni)</strong></div>
   </div>
   <div class="ncvvo-real-item">
-    <div class="ncvvo-real-meta"><span class="ncvvo-real-year">A razina · tipično</span>Apsolutna vrijednost · ~50% netočnih<span class="ncvvo-live-stat neutral" id="nlive-av">aps. vrijednost</span></div>
+    <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Vježba</span>Apsolutna vrijednost<span class="ncvvo-live-stat neutral" id="nlive-av">aps. vrijednost</span></div>
     <div class="ncvvo-real-q">Rijesi jednadžbu: |x + 3| = 5</div>
     <div class="ncvvo-real-stat">Najčešća greška: <strong>nalaze samo jedno rješenje (x=2), zaboravljaju x=−8</strong></div>
     <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
     <div class="ncvvo-real-ans">x+3=5 → x=2 · x+3=−5 → x=−8. Rješenja: <strong>x=2 ili x=−8</strong></div>
   </div>
   <div class="ncvvo-real-item">
-    <div class="ncvvo-real-meta"><span class="ncvvo-real-year">A razina · tipično</span>Intervali · ~40% netočnih<span class="ncvvo-live-stat neutral" id="nlive-int">intervali</span></div>
+    <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Vježba</span>Intervali<span class="ncvvo-live-stat neutral" id="nlive-int">intervali</span></div>
     <div class="ncvvo-real-q">Zapiši skup rješenja nejednakosti |2x − 1| ≤ 5 kao interval.</div>
     <div class="ncvvo-real-stat">Najčešća greška: <strong>krivo postavljaju dvostruku nejednakost ili grube zagrade</strong></div>
     <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
     <div class="ncvvo-real-ans">−5≤2x−1≤5 → −4≤2x≤6 → −2≤x≤3. Rješenje: <strong>⟨−2, 3⟩</strong></div>
   </div>
   <div class="ncvvo-real-item">
-    <div class="ncvvo-real-meta"><span class="ncvvo-real-year">A razina · tipično</span>Skupovi — operacije · ~35% netočnih<span class="ncvvo-live-stat neutral" id="nlive-sk">skupovi</span></div>
+    <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Vježba</span>Skupovi — operacije<span class="ncvvo-live-stat neutral" id="nlive-sk">skupovi</span></div>
     <div class="ncvvo-real-q">A={1,2,3,4,5}, B={2,4,6}. Koliko elemenata ima (A∪B) \\ (A∩B)?</div>
     <div class="ncvvo-real-stat">Najčešća greška: <strong>ne izračunaju presjek i uniju prije razlike</strong></div>
     <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
@@ -1667,7 +1667,7 @@ const _bodyHTML = `<div class="shell">
       <div class="exam-mode-opt" onclick="setExamMode('timed',this)">
         <div class="em-icon">⏱</div>
         <div class="em-name">Ispitni</div>
-        <div class="em-desc">90 sek po pitanju · kao NCVVO</div>
+        <div class="em-desc">Vježba s ograničenjem od 90 s po pitanju</div>
       </div>
       <div class="exam-mode-opt" onclick="setExamMode('blitz',this)">
         <div class="em-icon">⚡</div>
@@ -1735,7 +1735,7 @@ const _bodyHTML = `<div class="shell">
     <div>
       <div class="cta-e">discere archive</div>
       <div class="cta-t">Vježbaj sa stvarnim zadacima mature</div>
-      <div class="cta-s">Svi NCVVO zadaci 2010.–2026. uz detaljna objašnjenja.</div>
+      <div class="cta-s">Odaberi dostupan rok i provjeri što možeš riješiti samostalno.</div>
     </div>
     <a href="https://maturiraj.hr" class="cta-btn">Otvori Discere →</a>
   </div>

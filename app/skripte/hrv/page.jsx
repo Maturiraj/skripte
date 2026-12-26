@@ -13,6 +13,8 @@
 
 import { useState, useEffect, useRef } from 'react';
 import Link from 'next/link';
+import { katalogUrl, prviIspit, izborEseja, lektira, simulatorUrl } from '../data/hrv-components/hrvKatalog';
+import { esejDjela2027 } from '../data/hrv-components/esejDjela2027';
 import { useRouter } from 'next/navigation';
 import { CHAPTER_LIST } from '@/app/skripte/data/hrv-components/chapters';
 
@@ -22,9 +24,15 @@ const GROUPS = [
   { id: 'stilistika', title: 'Stilistika i versifikacija', subtitle: 'Tropi · figure · vrste stiha · strofa', range: [17, 18], eye: 'III' },
   { id: 'jezik', title: 'Jezikoslovlje', subtitle: 'Fonetika · morfologija · sintaksa · leksikologija', range: [19, 24], eye: 'IV' },
   { id: 'pisanje', title: 'Pravopis i pisanje', subtitle: 'Pravopis · interpunkcija · školski esej · sažetak', range: [25, 28], eye: 'V' },
+  { id: 'citanje', title: 'Djela i čitanje s razumijevanjem', subtitle: 'Matoš · Šimić · čitanje s dokazima', range: [29, 32], eye: 'VI' },
 ];
 
 const CHAPTER_META = {
+  h29:{"short": "Matoš · tri novele", "sub": "Camao, Cvijet sa raskršća i Kip domovine leta 188*"},
+  h30:{"short": "Šimić · izbor iz poezije", "sub": "Slobodni stih, motivi i pjesničke slike"},
+  h31:{"short": "Čitanje neknjiževnih tekstova", "sub": "Tablice, usporedba izvora i vjerodostojnost"},
+  h32:{"short": "Nepoznati književni ulomak", "sub": "Pripovjedač, motivi i zaključivanje"},
+
   h01:{short:'Antika',sub:'Homer · Sofoklo · Biblija · Vergilije'},
   h02:{short:'Srednji vijek',sub:'Bašćanska ploča · glagoljica'},
   h03:{short:'Renesansa',sub:'Petrarca · Shakespeare · Cervantes'},
@@ -36,7 +44,7 @@ const CHAPTER_META = {
   h09:{short:'Egzistencijalizam',sub:'Camus · Sartre · Beckett'},
   h10:{short:'Postmoderna',sub:'Eco · Borges · Pavličić'},
   h11:{short:'Stari hrv. pisci',sub:'Marulić · Hektorović · Lucić · Držić'},
-  h12:{short:'Marulić · Judita',sub:'prva hrvatska tiskana knjiga'},
+  h12:{short:'Marulić · Judita',sub:'hrvatski renesansni ep'},
   h13:{short:'Gundulić · Dubravka',sub:'pastoralna alegorija slobode'},
   h14:{short:'Mažuranić · Smail-aga',sub:'romantizam i deseterac'},
   h15:{short:'Šenoa · Prijan Lovro',sub:'realistička novela'},
@@ -51,8 +59,8 @@ const CHAPTER_META = {
   h24:{short:'Hrvatska narječja',sub:'štokavsko · čakavsko · kajkavsko'},
   h25:{short:'Pravopis',sub:'veliko/malo slovo · č/ć · ije/je'},
   h26:{short:'Interpunkcija',sub:'zarez · navodnici · crtica · točka'},
-  h27:{short:'Školski esej',sub:'interpretativni · raspravljački · usporedni'},
-  h28:{short:'Sažetak',sub:'4 koraka · struktura · primjeri'},
+  h27:{short:'Školski esej',sub:'interpretacijski esej · najmanje 440 riječi · 160 min'},
+  h28:{short:'Sažetak',sub:'200–250 riječi · 80 min · primjeri'},
 };
 
 const RECENT_ACTIVITY_FREE = [
@@ -79,8 +87,54 @@ const RECENT_ACTIVITY_PRO = [
   { name: 'Lana K.', city: 'Split', action: 'završila prijemni za PMF', time: 'prije 23 min' },
 ];
 
+function PripremaEseja() {
+  return (
+    <section aria-labelledby="izbor-eseja" className="hrv-izbor">
+      <style>{`
+        .hrv-izbor { margin: 0 0 36px; color: var(--t1); font-family: var(--serif); }
+        .hrv-izbor h2 { font: 700 24px var(--display); margin: 0 0 8px; }
+        .hrv-izbor p,.hrv-izbor li { color:var(--t2); line-height:1.6; margin:8px 0; }
+        .hrv-izbor a { color:var(--gold); text-underline-offset:3px; }
+        .hrv-izbor details { border-bottom:1px solid var(--bd-go, #89704466); }
+        .hrv-izbor summary { cursor:pointer; padding:14px 0; display:flex; gap:12px; align-items:center; }
+        .hrv-izbor summary::-webkit-details-marker { display:none; }
+        .hrv-izbor summary::after { content:'+'; color:var(--gold); margin-left:auto; font-size:22px; }
+        .hrv-izbor details[open] > summary::after { content:'−'; }
+        .hrv-izbor summary:hover,.hrv-izbor summary:focus-visible { color:var(--gold); }
+        .hrv-izbor small { color:var(--t3); font:12px var(--mono); display:block; margin-bottom:4px; }
+        .hrv-izbor ol { padding-left:22px; }
+        .hrv-izbor .hrv-odgovor { padding:0 12px 16px 0; }
+        .hrv-izbor .hrv-izvori { display:flex; flex-wrap:wrap; gap:14px; margin-top:16px; }
+      `}</style>
+      <h2 id="izbor-eseja">Šest izbora za školski esej 2026./2027.</h2>
+      <p>Test i sažetak pišeš 16. lipnja, a esej 17. lipnja 2027. Za esej imaš 160 minuta i trebaš napisati najmanje 440 riječi.</p>
+      <p>Odaberi djelo i odgovori na pitanje jednom rečenicom. Zatim provjeri kako bi mogao potkrijepiti svoju tvrdnju.</p>
+      {esejDjela2027.map(({ autor, djelo, pitanje, argumenti, zamka }, i) => (
+        <details key={autor}>
+          <summary><span><small>{autor}</small><strong>{djelo}</strong></span></summary>
+          <div className="hrv-odgovor">
+            <strong>{pitanje}</strong>
+            <details>
+              <summary>Dva moguća argumenta</summary>
+              <ol>{argumenti.map(a => <li key={a}>{a}</li>)}</ol>
+              <p><strong>Pripazi.</strong> {zamka}</p>
+            </details>
+            <div className="hrv-izvori">
+              <Link href={simulatorUrl(lektira[izborEseja[i]])} prefetch={false}>Vježbaj u simulatoru →</Link>
+            </div>
+          </div>
+        </details>
+      ))}
+      <div className="hrv-izvori">
+        <Link href="/skripte/hrv/h27">Otvori pisanje eseja →</Link>
+        <a href={katalogUrl + '#page=22'} target="_blank" rel="noopener noreferrer">NCVVO · popis djela</a>
+      </div>
+    </section>
+  );
+}
+
 function calcDaysToMatura() {
-  const target = new Date('2026-06-08');
+  const target = new Date(prviIspit);
   const now = new Date();
   return Math.max(0, Math.ceil((target - now) / 86400000));
 }
@@ -791,7 +845,7 @@ export default function HrvatskiIndexPage() {
                 backgroundClip: 'text',
                 animation: 'hrv-shimmer 8s ease-in-out infinite',
                 display: 'inline-block',
-              }}>28 poglavlja</span>
+              }}>32 poglavlja</span>
             </h1>
 
             <p style={{
@@ -807,11 +861,13 @@ export default function HrvatskiIndexPage() {
               display: 'flex', gap: 8, flexWrap: 'wrap',
               position: 'relative', zIndex: 1,
             }}>
-              <span className="hchip br">⏱ ~14h ukupno</span>
+              <span className="hchip br">198 zadataka za vježbu</span>
               <span className="hchip go">📜 Književnost · jezik · pisanje</span>
-              <span className="hchip pa">★ 28 poglavlja</span>
+              <span className="hchip pa">★ 32 poglavlja</span>
             </div>
           </div>
+
+          <PripremaEseja />
 
           {/* GROUPS */}
           {GROUPS.map((group, gi) => {
@@ -848,8 +904,8 @@ export default function HrvatskiIndexPage() {
                     const meta = CHAPTER_META[c.slug] || { short: c.title, sub: '' };
                     const isHov = hovered === c.slug;
                     return (
+                      <div key={c.slug} style={{display:'grid', gap:6}}>
                       <Link
-                        key={c.slug}
                         href={`/skripte/hrv/${c.slug}`}
                         className="hrv-card"
                         onMouseEnter={() => { setHovered(c.slug); router.prefetch(`/skripte/hrv/${c.slug}`); }}
@@ -894,6 +950,8 @@ export default function HrvatskiIndexPage() {
                           }}>→</span>
                         </div>
                       </Link>
+                      {c.number <= 28 && <Link prefetch={false} style={{color:'var(--gold)',fontSize:15,padding:'6px 10px'}} href={'/skripte/hrv/'+c.slug+'/vjezbe'}>Vježbe s rješenjima →</Link>}
+                      </div>
                     );
                   })}
                 </div>
@@ -1034,7 +1092,7 @@ export default function HrvatskiIndexPage() {
                   <div style={{
                     fontFamily: 'var(--serif)', fontSize: 11, fontStyle: 'italic',
                     color: 'var(--t3)', marginTop: 2,
-                  }}>aktivno do 30.6.2026.</div>
+                  }}>Aktivna pretplata</div>
                 </div>
               </div>
             </div>

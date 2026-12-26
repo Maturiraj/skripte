@@ -1724,7 +1724,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
     <h1 class="ch-title"><span class="acc">Vektori</span> u geometriji</h1>
   </div>
   <div class="topbar-R">
-    <span class="pill pts">5-9 BODOVA</span>
+    <span class="pill pts">Vektori</span>
     <span class="pill time">~50 MIN</span>
     <span class="pill prio">★★★★★</span>
   </div>
@@ -1735,7 +1735,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
     <h2 class="welcome-h">➡️ Vektori — smjer, duljina i skalarni produkt</h2>
     <button class="welcome-x" onclick="closeWelcome()" aria-label="Zatvori">✕</button>
   </div>
-  <p class="welcome-t">Vektori su geometrijski objekti — <strong>smjer + duljina</strong>. Pojavljuju se u fizici (sila, brzina) i geometriji (točke, pravci). <strong>5–9 bodova svake mature</strong>. Dobit ćeš <strong>Vektor Visualizer 2.0</strong> s drag-vrhom, 3-mod kalkulator (komponente / zbroj-razlika / skalarni produkt), 12 Challenge taskova, 9 SR primjera. Najvizualnije gradivo matematike.</p>
+  <p class="welcome-t">Pri određivanju vektora od točke A do točke B oduzmi koordinate početne točke od koordinata završne.</p>
 </div>
 
 <div class="restore" id="restore">
@@ -1771,7 +1771,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
     <span class="hero-prio">⭐⭐⭐⭐⭐</span>
   </div>
   <h2 class="hero-h"><span class="acc">Vektori</span> — <span class="acc2">smjer</span> + duljina</h2>
-  <p class="hero-sub">Komponente, duljina, zbrajanje, skalarni produkt, kut između vektora — <strong>5–9 bodova svake mature</strong>. Pojavljuju se u fizici i geometriji. Najintuitivnije gradivo ako razmišljaš geometrijski.</p>
+  <p class="hero-sub">Za A(2, 1) i B(5, 5) pomak je (3, 4), a duljina √(3² + 4²) = 5. Obrnuti smjer mijenja predznake obiju komponenti.</p>
   
   <div class="hero-chips">
     <span class="hero-chip"><span class="ci">➡️</span> Komponente, duljina, kut</span>
@@ -2276,7 +2276,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 <!-- 10: NCVVO -->
 <div class="sec-head">
   <span class="sec-badge">10 / 12</span>
-  <h3 class="sec-h">📝 NCVVO stvarni zadaci iz mature</h3>
+  <h3 class="sec-h">📝 Zadatci za vježbu</h3>
 </div>
 <div class="sec-body">
   <p>Autentični zadaci iz MAT B mature — komponente, duljina, zbroj, skalarni produkt, kut.</p>
@@ -2284,7 +2284,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
     <div class="ncvvo-item">
       <div class="ncvvo-no">1</div>
       <div class="ncvvo-content">
-        <div style="font-family:var(--mono);font-size:9px;color:var(--amber);font-weight:700;margin-bottom:4px">MAT B 2024 LJETO · Zadatak 10 · 4 boda</div>
+        <div style="font-family:var(--mono);font-size:9px;color:var(--amber);font-weight:700;margin-bottom:4px">Vježba za samoprovjeru</div>
         <div style="font-size:13.5px;color:var(--t1);font-weight:600;line-height:1.6">Izračunaj duljinu vektora a⃗ = (−3, 4).<br>
         <span style="font-family:var(--mono);font-size:11px;color:var(--t2);line-height:1.7">→ |a⃗| = √((−3)² + 4²) = √(9 + 16) = √25 = <strong style="color:var(--green)">5</strong>.</span></div>
       </div>
@@ -2292,7 +2292,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
     <div class="ncvvo-item">
       <div class="ncvvo-no">2</div>
       <div class="ncvvo-content">
-        <div style="font-family:var(--mono);font-size:9px;color:var(--amber);font-weight:700;margin-bottom:4px">MAT B 2023 LJETO · Zadatak 12 · 5 bodova</div>
+        <div style="font-family:var(--mono);font-size:9px;color:var(--amber);font-weight:700;margin-bottom:4px">Vježba za samoprovjeru</div>
         <div style="font-size:13.5px;color:var(--t1);font-weight:600;line-height:1.6">Za vektore a⃗ = (2, −1) i b⃗ = (3, 5) izračunaj 2a⃗ + b⃗.<br>
         <span style="font-family:var(--mono);font-size:11px;color:var(--t2);line-height:1.7">→ 2a⃗ = (4, −2). 2a⃗ + b⃗ = (4+3, −2+5) = <strong style="color:var(--cyan)">(7, 3)</strong>.</span></div>
       </div>
@@ -2300,7 +2300,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
     <div class="ncvvo-item">
       <div class="ncvvo-no">3</div>
       <div class="ncvvo-content">
-        <div style="font-family:var(--mono);font-size:9px;color:var(--amber);font-weight:700;margin-bottom:4px">MAT B 2022 JESEN · Zadatak 14 · 5 bodova</div>
+        <div style="font-family:var(--mono);font-size:9px;color:var(--amber);font-weight:700;margin-bottom:4px">Vježba za samoprovjeru</div>
         <div style="font-size:13.5px;color:var(--t1);font-weight:600;line-height:1.6">Izračunaj skalarni produkt vektora a⃗ = (4, 3) i b⃗ = (−1, 2). Jesu li okomiti?<br>
         <span style="font-family:var(--mono);font-size:11px;color:var(--t2);line-height:1.7">→ a⃗·b⃗ = 4·(−1) + 3·2 = −4 + 6 = 2. Nisu okomiti (a⃗·b⃗ ≠ 0). Produkt je <strong style="color:var(--amber)">2</strong>.</span></div>
       </div>
@@ -2308,7 +2308,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
     <div class="ncvvo-item">
       <div class="ncvvo-no">4</div>
       <div class="ncvvo-content">
-        <div style="font-family:var(--mono);font-size:9px;color:var(--amber);font-weight:700;margin-bottom:4px">MAT B 2021 LJETO · Zadatak 11 · 5 bodova</div>
+        <div style="font-family:var(--mono);font-size:9px;color:var(--amber);font-weight:700;margin-bottom:4px">Vježba za samoprovjeru</div>
         <div style="font-size:13.5px;color:var(--t1);font-weight:600;line-height:1.6">Odredi t ∈ ℝ tako da vektori a⃗ = (2, t) i b⃗ = (3, 6) budu okomiti.<br>
         <span style="font-family:var(--mono);font-size:11px;color:var(--t2);line-height:1.7">→ a⃗·b⃗ = 0 → 2·3 + t·6 = 0 → 6 + 6t = 0 → <strong style="color:var(--cyan)">t = −1</strong>.</span></div>
       </div>
@@ -2377,7 +2377,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
     <div class="pg-disc-ico">🎯</div>
     <div style="flex:1;min-width:0">
       <div class="pg-disc-ttl">Discere Simulator <span class="pg-disc-badge">STANDARD</span></div>
-      <div class="pg-disc-sub">Pravi ispit uvjeti — tajmer, bodovi, feedback. Vjeruj svojoj pripremi pod pritiskom.</div>
+      <div class="pg-disc-sub">Vježbaj uz mjerenje vremena i provjeru bodova. Vjeruj svojoj pripremi pod pritiskom.</div>
     </div>
   </div>
   <div class="pg-disc-split">
@@ -2394,7 +2394,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
     </div>
   </div>
   <div class="pg-disc-stats">
-    <div class="pg-disc-stat"><span class="pg-disc-stat-n">70+</span><span class="pg-disc-stat-l">ispita MAT A+B</span></div>
+    <div class="pg-disc-stat"><span class="pg-disc-stat-n">A i B</span><span class="pg-disc-stat-l">razine ispita</span></div>
     <div class="pg-disc-stat"><span class="pg-disc-stat-n">100%</span><span class="pg-disc-stat-l">feedback</span></div>
     <div class="pg-disc-stat"><span class="pg-disc-stat-n">9,99€</span><span class="pg-disc-stat-l">/mjesec</span></div>
   </div>

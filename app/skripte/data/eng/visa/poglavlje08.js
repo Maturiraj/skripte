@@ -1,11 +1,13 @@
 // Maturiraj.hr — Engleski viša razina
-// Poglavlje 08: Prepositionsi Linkers
+// Poglavlje 08: Prijedlozi, linkeri, relative clauses
 // Auto-generirano — ne editirati ručno
+
+import { V_ODNOSNE, VJEZBE_JS } from '../ispitneVjezbe'
 
 export const meta = {
   id: 8,
   slug: "poglavlje08",
-  title: "Prepositionsi Linkers",
+  title: "Prijedlozi, linkeri, relative clauses",
   subtitle: "at / in / on \u00b7 prepositions of movement \u00b7 prepositional phrases \u00b7 linkers po funkciji",
   blok: 2,
   blokNaziv: "Gramatika",
@@ -307,6 +309,9 @@ a{color:inherit;text-decoration:none}
 .paywall-cta:hover{transform:translateY(-1px);box-shadow:0 4px 18px rgba(201,162,39,0.4)}
 .paywall-note{text-align:center;font-family:var(--mono);font-size:10px;color:var(--t3);margin-top:10px}
 .paywall-note strong{color:#4CAF7D}
+
+/* Uski zasloni: kartice i tablice klize unutar sebe, stranica se ne širi. */
+@media(max-width:640px){.tabs-wrap{max-width:100%;overflow-x:auto}.layer table{display:block;max-width:100%;overflow-x:auto}.layer>div{max-width:100%;overflow-x:auto}}
 </style>
 </head>
 <body>
@@ -320,31 +325,31 @@ a{color:inherit;text-decoration:none}
     <span>←</span> Sva poglavlja
   </div>
   <div class="sb-label">// Blok 1 — Start + Ispit</div>
-  <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(1)" style="cursor:pointer"><span class="sb-dot"></span> 01 · Kako izgleda Engleski A</div>
+  <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(1)" style="cursor:pointer"><span class="sb-dot"></span> 01 · Engleski na državnoj maturi</div>
   <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(2)" style="cursor:pointer"><span class="sb-dot"></span> 02 · Kako koristiti skriptu</div>
   <div class="sb-label">// Blok 2 — Grammar Core</div>
   <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(3)" style="cursor:pointer"><span class="sb-dot"></span> 03 · Vremena koja se miješaju</div>
   <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(4)" style="cursor:pointer"><span class="sb-dot"></span> 04 · Perfect vremena</div>
   <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(5)" style="cursor:pointer"><span class="sb-dot"></span> 05 · Conditionals</div>
-  <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(6)" style="cursor:pointer"><span class="sb-dot"></span> 06 · Passive, Reported Speech</div>
-  <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(7)" style="cursor:pointer"><span class="sb-dot"></span> 07 · Modals, Articles, Quantifiers</div>
-  <div class="sb-item active" onclick="closeMobDrawer();navigateChapter(8)" style="cursor:pointer"><span class="sb-dot"></span> 08 · Prepositions i Linkers</div>
+  <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(6)" style="cursor:pointer"><span class="sb-dot"></span> 06 · Passive i Reported Speech</div>
+  <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(7)" style="cursor:pointer"><span class="sb-dot"></span> 07 · Modali, članovi, kvantifikatori</div>
+  <div class="sb-item active" onclick="closeMobDrawer();navigateChapter(8)" style="cursor:pointer"><span class="sb-dot"></span> 08 · Prijedlozi, linkeri, relative clauses</div>
   <div class="sb-label">// Blok 3 — Use of English</div>
-  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(9)" style="cursor:pointer"><span class="sb-dot"></span> 09 · Što zadatak testira</div>
-  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(10)" style="cursor:pointer"><span class="sb-dot"></span> 10 · Gap fill i MCQ</div>
-  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(11)" style="cursor:pointer"><span class="sb-dot"></span> 11 · Word formation</div>
-  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(12)" style="cursor:pointer"><span class="sb-dot"></span> 12 · Najčešće zamke</div>
+  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(9)" style="cursor:pointer"><span class="sb-dot"></span> 09 · Word formation</div>
+  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(10)" style="cursor:pointer"><span class="sb-dot"></span> 10 · Dopunjavanje ponuđenim riječima</div>
+  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(11)" style="cursor:pointer"><span class="sb-dot"></span> 11 · Key word transformation</div>
+  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(12)" style="cursor:pointer"><span class="sb-dot"></span> 12 · Multiple choice cloze</div>
   <div class="sb-label">// Blok 4 — Writing</div>
-  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(13)" style="cursor:pointer"><span class="sb-dot"></span> 13 · Dobar maturalni esej</div>
-  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(14)" style="cursor:pointer"><span class="sb-dot"></span> 14 · Struktura eseja</div>
-  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(15)" style="cursor:pointer"><span class="sb-dot"></span> 15 · Linking words i vocabulary</div>
-  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(16)" style="cursor:pointer"><span class="sb-dot"></span> 16 · Greške + model essay</div>
+  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(13)" style="cursor:pointer"><span class="sb-dot"></span> 13 · Esej — argumentacija</div>
+  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(14)" style="cursor:pointer"><span class="sb-dot"></span> 14 · Esej — bodovanje i greške</div>
+  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(15)" style="cursor:pointer"><span class="sb-dot"></span> 15 · E-mail i formalno pismo</div>
+  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(16)" style="cursor:pointer"><span class="sb-dot"></span> 16 · Članak i recenzija</div>
   <div class="sb-label">// Blok 5 — Reading + Listening</div>
-  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(17)" style="cursor:pointer"><span class="sb-dot"></span> 17 · Reading strategije</div>
-  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(18)" style="cursor:pointer"><span class="sb-dot"></span> 18 · Listening strategije</div>
+  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(17)" style="cursor:pointer"><span class="sb-dot"></span> 17 · Reading i listening — strategija</div>
+  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(18)" style="cursor:pointer"><span class="sb-dot"></span> 18 · Reading — tipovi pitanja</div>
   <div class="sb-label">// Blok 6 — Vocab + Exam</div>
-  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(19)" style="cursor:pointer"><span class="sb-dot"></span> 19 · Vocabulary for Matura</div>
-  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(20)" style="cursor:pointer"><span class="sb-dot"></span> 20 · Final Exam Survival</div>
+  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(19)" style="cursor:pointer"><span class="sb-dot"></span> 19 · Vokabular i frazalni glagoli</div>
+  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(20)" style="cursor:pointer"><span class="sb-dot"></span> 20 · Završna priprema</div>
 </div>
 
 
@@ -360,32 +365,32 @@ a{color:inherit;text-decoration:none}
     <span style="font-size:10px">←</span> Sva poglavlja
   </div>
   <div class="sb-label">// Blok 1 — Start + Ispit</div>
-  <div class="sb-item done-ch" onclick="navigateChapter(1)" style="cursor:pointer"><span class="sb-dot"></span>01 · Kako izgleda Engleski A</div>
+  <div class="sb-item done-ch" onclick="navigateChapter(1)" style="cursor:pointer"><span class="sb-dot"></span>01 · Engleski na državnoj maturi</div>
   <div class="sb-item done-ch" onclick="navigateChapter(2)" style="cursor:pointer"><span class="sb-dot"></span>02 · Kako koristiti skriptu</div>
   <div class="sb-label">// Blok 2 — Grammar Core</div>
   <div class="sb-item done-ch" onclick="navigateChapter(3)" style="cursor:pointer"><span class="sb-dot"></span>03 · Vremena koja se miješaju</div>
   <div class="sb-item done-ch" onclick="navigateChapter(4)" style="cursor:pointer"><span class="sb-dot"></span>04 · Perfect vremena</div>
   <div class="sb-item done-ch" onclick="navigateChapter(5)" style="cursor:pointer"><span class="sb-dot"></span>05 · Conditionals</div>
-  <div class="sb-item done-ch" onclick="navigateChapter(6)" style="cursor:pointer"><span class="sb-dot"></span>06 · Passive, Reported Speech</div>
-  <div class="sb-item done-ch" onclick="navigateChapter(7)" style="cursor:pointer"><span class="sb-dot"></span>07 · Modals, Articles, Quantifiers</div>
-  <div class="sb-item active" onclick="navigateChapter(8)" style="cursor:pointer"><span class="sb-dot"></span>08 · Prepositions i Linkers</div>
+  <div class="sb-item done-ch" onclick="navigateChapter(6)" style="cursor:pointer"><span class="sb-dot"></span>06 · Passive i Reported Speech</div>
+  <div class="sb-item done-ch" onclick="navigateChapter(7)" style="cursor:pointer"><span class="sb-dot"></span>07 · Modali, članovi, kvantifikatori</div>
+  <div class="sb-item active" onclick="navigateChapter(8)" style="cursor:pointer"><span class="sb-dot"></span>08 · Prijedlozi, linkeri, relative clauses</div>
   <div class="sb-label">// Blok 3 — Use of English</div>
-  <div class="sb-item" onclick="navigateChapter(9)" style="cursor:pointer"><span class="sb-dot"></span>09 · Što zadatak testira</div>
-  <div class="sb-item" onclick="navigateChapter(10)" style="cursor:pointer"><span class="sb-dot"></span>10 · Gap fill i MCQ</div>
-  <div class="sb-item" onclick="navigateChapter(11)" style="cursor:pointer"><span class="sb-dot"></span>11 · Word formation</div>
-  <div class="sb-item" onclick="navigateChapter(12)" style="cursor:pointer"><span class="sb-dot"></span>12 · Najčešće zamke</div>
+  <div class="sb-item" onclick="navigateChapter(9)" style="cursor:pointer"><span class="sb-dot"></span>09 · Word formation</div>
+  <div class="sb-item" onclick="navigateChapter(10)" style="cursor:pointer"><span class="sb-dot"></span>10 · Dopunjavanje ponuđenim riječima</div>
+  <div class="sb-item" onclick="navigateChapter(11)" style="cursor:pointer"><span class="sb-dot"></span>11 · Key word transformation</div>
+  <div class="sb-item" onclick="navigateChapter(12)" style="cursor:pointer"><span class="sb-dot"></span>12 · Multiple choice cloze</div>
   <div class="sb-label">// Blok 4 — Writing</div>
-  <div class="sb-item" onclick="navigateChapter(13)" style="cursor:pointer"><span class="sb-dot"></span>13 · Dobar maturalni esej</div>
-  <div class="sb-item" onclick="navigateChapter(14)" style="cursor:pointer"><span class="sb-dot"></span>14 · Struktura eseja</div>
-  <div class="sb-item" onclick="navigateChapter(15)" style="cursor:pointer"><span class="sb-dot"></span>15 · Linking words i vocabulary</div>
-  <div class="sb-item" onclick="navigateChapter(16)" style="cursor:pointer"><span class="sb-dot"></span>16 · Greške + model essay</div>
+  <div class="sb-item" onclick="navigateChapter(13)" style="cursor:pointer"><span class="sb-dot"></span>13 · Esej — argumentacija</div>
+  <div class="sb-item" onclick="navigateChapter(14)" style="cursor:pointer"><span class="sb-dot"></span>14 · Esej — bodovanje i greške</div>
+  <div class="sb-item" onclick="navigateChapter(15)" style="cursor:pointer"><span class="sb-dot"></span>15 · E-mail i formalno pismo</div>
+  <div class="sb-item" onclick="navigateChapter(16)" style="cursor:pointer"><span class="sb-dot"></span>16 · Članak i recenzija</div>
   <div class="sb-label">// Blok 5 — Reading + Listening</div>
-  <div class="sb-item" onclick="navigateChapter(17)" style="cursor:pointer"><span class="sb-dot"></span>17 · Reading strategije</div>
-  <div class="sb-item" onclick="navigateChapter(18)" style="cursor:pointer"><span class="sb-dot"></span>18 · Listening strategije</div>
+  <div class="sb-item" onclick="navigateChapter(17)" style="cursor:pointer"><span class="sb-dot"></span>17 · Reading i listening — strategija</div>
+  <div class="sb-item" onclick="navigateChapter(18)" style="cursor:pointer"><span class="sb-dot"></span>18 · Reading — tipovi pitanja</div>
   <div class="sb-label">// Blok 6 — Vocab + Exam</div>
-  <div class="sb-item" onclick="navigateChapter(19)" style="cursor:pointer"><span class="sb-dot"></span>19 · Vocabulary for Matura</div>
-  <div class="sb-item" onclick="navigateChapter(20)" style="cursor:pointer"><span class="sb-dot"></span>20 · Final Exam Survival</div>
-<div class="sb-footer">08 / 20 · prepositions i linkers<br>maturiraj.hr</div>
+  <div class="sb-item" onclick="navigateChapter(19)" style="cursor:pointer"><span class="sb-dot"></span>19 · Vokabular i frazalni glagoli</div>
+  <div class="sb-item" onclick="navigateChapter(20)" style="cursor:pointer"><span class="sb-dot"></span>20 · Završna priprema</div>
+<div class="sb-footer">08 / 20 · prijedlozi, linkeri, relative clauses<br>maturiraj.hr</div>
 </nav>
 
 
@@ -448,7 +453,7 @@ a{color:inherit;text-decoration:none}
         <div class="panic-step"><div class="panic-num" style="background:var(--blue)">1</div><div class="panic-text"><b>at/in/on za vrijeme:</b> <em>at</em> = točan trenutak (at 3pm, at night, at Christmas). <em>in</em> = dulje razdoblje (in March, in 2020, in the morning). <em>on</em> = dan ili datum (on Monday, on 5th July).</div></div>
         <div class="panic-step"><div class="panic-num" style="background:var(--brit-green)">2</div><div class="panic-text"><b>at/in/on za mjesto:</b> <em>at</em> = točka/adresa (at the bus stop, at school). <em>in</em> = unutar zatvorenog prostora (in the room, in London). <em>on</em> = površina (on the table, on the wall).</div></div>
         <div class="panic-step"><div class="panic-num" style="background:var(--gold)">3</div><div class="panic-text"><b>Prepositional phrases — uči kao cjeline.</b> Nema logičnog pravila za: <em>interested in, good at, depend on, responsible for, married to, aware of</em>. Trebaš ih znati napamet.</div></div>
-        <div class="panic-step"><div class="panic-num" style="background:var(--union-red)">4</div><div class="panic-text"><b>although vs despite:</b> <em>although</em> + rečenica (although it was raining). <em>despite/in spite of</em> + imenica/gerund (despite the rain / despite raining). Nemoj miješati strukture!</div></div>
+        <div class="panic-step"><div class="panic-num" style="background:var(--union-red)">4</div><div class="panic-text"><b>although vs despite:</b> <em>although</em> + rečenica (although it was raining). <em>despite/in spite of</em> + imenica/gerund (despite the rain / despite it raining). Nemoj miješati strukture!</div></div>
         <div class="panic-step"><div class="panic-num" style="background:var(--violet)">5</div><div class="panic-text"><b>because vs because of vs due to:</b> <em>because</em> + rečenica. <em>because of / due to</em> + imenica/gerund. "Because of the storm" ✓ · "Because the storm" ✗ (nema glagola).</div></div>
       </div>
     </div>
@@ -651,10 +656,10 @@ a{color:inherit;text-decoration:none}
           <div style="font-size:13px;color:var(--t2)"><span style="color:var(--t1);font-family:var(--mono);font-weight:600">good/bad/skilled <em style="color:var(--amber)">at</em></span> — sposobnost</div>
           <div style="font-size:13px;color:var(--t2)"><span style="color:var(--t1);font-family:var(--mono);font-weight:600">interested/involved <em style="color:var(--amber)">in</em></span></div>
           <div style="font-size:13px;color:var(--t2)"><span style="color:var(--t1);font-family:var(--mono);font-weight:600">afraid/proud/aware/tired/fond <em style="color:var(--amber)">of</em></span></div>
-          <div style="font-size:13px;color:var(--t2)"><span style="color:var(--t1);font-family:var(--mono);font-weight:600">responsible/ready/famous/famous <em style="color:var(--amber)">for</em></span></div>
+          <div style="font-size:13px;color:var(--t2)"><span style="color:var(--t1);font-family:var(--mono);font-weight:600"><em style="color:var(--amber)">responsible/ready/famous for</em></span></div>
           <div style="font-size:13px;color:var(--t2)"><span style="color:var(--t1);font-family:var(--mono);font-weight:600">married/similar/used <em style="color:var(--amber)">to</em></span></div>
           <div style="font-size:13px;color:var(--t2)"><span style="color:var(--t1);font-family:var(--mono);font-weight:600">familiar/pleased/satisfied <em style="color:var(--amber)">with</em></span></div>
-          <div style="font-size:13px;color:var(--t2)"><span style="color:var(--t1);font-family:var(--mono);font-weight:600">different <em style="color:var(--amber)">from</em></span> (ne "than/to"!)</div>
+          <div style="font-size:13px;color:var(--t2)"><span style="color:var(--t1);font-family:var(--mono);font-weight:600">different from (BrE i "to", u ispitu koristi "from")</span></div>
           <div style="font-size:13px;color:var(--t2)"><span style="color:var(--t1);font-family:var(--mono);font-weight:600">dependent/keen <em style="color:var(--amber)">on</em></span></div>
         </div>
       </div>
@@ -766,7 +771,7 @@ a{color:inherit;text-decoration:none}
         </div>
       </div>
       <div class="linker-card">
-        <div class="linker-head time">Vremenska slijed</div>
+        <div class="linker-head time">Vremenski slijed</div>
         <div class="linker-body">
           <div class="linker-row"><span class="kw amber">firstly / secondly / finally</span> — redoslijed</div>
           <div class="linker-row"><span class="kw amber">meanwhile / at the same time</span> — istodobnost</div>
@@ -840,6 +845,7 @@ a{color:inherit;text-decoration:none}
     </div>
 
     <!-- DECISION TREE -->
+    ${V_ODNOSNE}
     <div id="sec-dtree" class="sec-label" style="margin-top:36px">// decision tree — koji prijedlog / koji linker</div>
     <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:24px">
       <div style="display:flex;flex-direction:column;gap:7px">
@@ -937,7 +943,7 @@ a{color:inherit;text-decoration:none}
     </div>
 
     <div class="sec-label" style="margin-top:36px">// kviz</div>
-    <div class="quiz-intro"><strong>7 pitanja</strong> — at/in/on, prijedlozi mjesta, prepositional phrases, despite/although, because/because of, linkers rezultata, miješano.</div>
+    <div class="quiz-intro"><strong>11 pitanja — at/in/on</strong>, prijedlozi mjesta, prepositional phrases, despite/although, because/because of, linkers rezultata, miješano.</div>
 
     <div class="q-block" id="q1">
       <div class="q-head"><div class="q-meta">pitanje 01 · at / in / on — vrijeme</div><div class="q-text">The concert starts _____ 8 o'clock _____ Friday evening.</div></div>
@@ -1008,12 +1014,12 @@ a{color:inherit;text-decoration:none}
     <div class="q-block" id="q7">
       <div class="q-head"><div class="q-meta">pitanje 07 · linker — rezultat i svrha</div><div class="q-text">She studied very hard _____ pass her driving test.</div></div>
       <div class="q-opts">
-        <div class="q-opt" onclick="answer(this,'q7','wrong')"><div class="q-letter">A</div>so that she could</div>
+        <div class="q-opt" onclick="answer(this,'q7','wrong')"><div class="q-letter">A</div>so that she</div>
         <div class="q-opt" onclick="answer(this,'q7','correct')"><div class="q-letter">B</div>in order to</div>
         <div class="q-opt" onclick="answer(this,'q7','wrong')"><div class="q-letter">C</div>because</div>
         <div class="q-opt" onclick="answer(this,'q7','wrong')"><div class="q-letter">D</div>so as she could</div>
       </div>
-      <div class="q-expl" id="qe7"><div class="expl-ok">✓ Točno — "pass" = infinitiv bez subjekta → in order to + infinitiv. "So that she could pass" bi bila točna opcija A, ali pitanje nastavlja s golim infinitivom "pass" — jedino "in order to" može stajati ispred njega direktno. "So as she could" nije ispravna forma.</div></div>
+      <div class="q-expl" id="qe7"><div class="expl-ok">✓ Točno — "pass" = infinitiv bez subjekta → in order to + infinitiv. Uz "so that" trebaju subjekt i modal: "so that she could pass". Opciji A nedostaje "could". "So as she could" nije ispravna forma.</div></div>
     </div>
 
     <!-- Q8–Q11: Linker drill -->
@@ -1188,7 +1194,7 @@ document.querySelectorAll('.reveal-card').forEach(c=>{
   c.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();toggleReveal(c);}});
 });
 let errOpenCount=0;
-const ERR_TOTAL=11;
+const ERR_TOTAL=7;
 function toggleErr(btn){
   const fix=btn.nextElementSibling;
   const wasOpen=fix.classList.contains('show');
@@ -1244,9 +1250,9 @@ const drillData=[
   {q:'She has been living <code>___</code> Paris <code>___</code> 2019.',opts:['at / since','in / from','in / since','at / from'],correct:2,colors:['gold','blue','green','violet'],fb:'<b>Točan odgovor: in / since</b> — Grad (unutar) → in. Točka početka (2019 = godina) → since. In Paris since 2019. / City → in, starting point → since.'},
   {q:'She is very interested <code>___</code> marine biology.',opts:['in','at','on','about'],correct:0,colors:['blue','green','gold','violet'],fb:'<b>Točan odgovor: in</b> — Interested in = zainteresiran za. Ustaljeni spoj koji se uči napamet. / Fixed collocation: interested in.'},
   {q:'<code>___</code> the heavy traffic, she arrived on time.',opts:['Although','Because of','Despite','Even though'],correct:2,colors:['gold','blue','green','violet'],fb:'<b>Točan odgovor: Despite</b> — "the heavy traffic" = imenica → despite (+ imenica). Although i even though zahtijevaju rečenicu. Because of = uzrok (ne kontrast). / Despite + noun/gerund.'},
-  {q:'The children ran <code>___</code> the park, laughing and shouting.',opts:['through','along','across','past'],correct:2,colors:['blue','green','gold','violet'],fb:'<b>Točan odgovor: across</b> — Ran across the park = pretrčali park poprečno (s jednog ruba na drugi). Through = kroz unutrašnjost. Along = uzduž ruba. Past = mimo bez ulaska. / Across = from one side to the other.'},
+  {q:'The children swam <code>___</code> the river to the opposite bank.',opts:['through','along','across','past'],correct:2,colors:['blue','green','gold','violet'],fb:'<b>Točan odgovor: across</b> — "To the opposite bank" = s jedne obale na drugu → across. Through = kroz unutrašnjost. Along = uzduž obale. Past = mimo. / Across = from one side to the other.'},
   {q:'The delay was <code>___</code> technical problems with the aircraft.',opts:['because','although','due to','however'],correct:2,colors:['gold','blue','green','violet'],fb:'<b>Točan odgovor: due to</b> — "technical problems" = imenica → due to (uzrok + imenica). Because zahtijeva rečenicu. Although i however = kontrast (ne uzrok). / Due to + noun.'},
-  {q:'He got <code>___</code> the bus just before it departed.',opts:['in','into','onto','on'],correct:3,colors:['blue','gold','violet','green'],fb:'<b>Točan odgovor: on</b> — Autobus = javni prijevoz → get on the bus. Taxi/auto = mali osobni → get in. "Got onto" je gramatički OK ali "got on" je standardni idiom. / Public transport → get on.'},
+  {q:'He got <code>___</code> the bus just before it departed.',opts:['in','into','at','on'],correct:3,colors:['blue','gold','violet','green'],fb:'<b>Točan odgovor: on</b> — Autobus = javni prijevoz → get on the bus. Taxi/auto = mali osobni → get in. Get at ovdje nema smisla. / Public transport → get on.'},
   {q:'The company depends heavily <code>___</code> exports for its revenue.',opts:['of','in','from','on'],correct:3,colors:['blue','green','gold','violet'],fb:'<b>Točan odgovor: on</b> — Depend on = ovisiti o. Ustaljeni spoj: depend/rely on. / Fixed collocation: depend on.'},
   {q:'It was <code>___</code> cold that we decided to go home.',opts:['too','very','such','so'],correct:3,colors:['gold','blue','violet','green'],fb:'<b>Točan odgovor: so</b> — So + pridjev + that = toliko...da. Such + imenica + that. "So cold that" je točna struktura. Too cold = previše hladno (bez that-klauzule u ovom kontekstu). / So + adjective + that.'},
 ];
@@ -1372,13 +1378,15 @@ function navigateChapter(n){
   if(window.parent && window.parent !== window){
     window.parent.postMessage({type:'maturiraj:navigateChapter',chapter:n},'*');
   }
+}
 
 function backToList(){
   if(window.parent && window.parent !== window){
     window.parent.postMessage({type:'maturiraj:backToList'},'*');
   }
 }
-}
+
+${VJEZBE_JS}
 </script>
 
 <div class="paywall-modal" id="paywall-modal" onclick="if(event.target===this)closePaywall()" role="dialog" aria-modal="true" aria-labelledby="pw-h">

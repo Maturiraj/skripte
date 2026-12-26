@@ -1,11 +1,11 @@
 // Maturiraj.hr — Engleski viša razina
-// Poglavlje 06: Passive Voicei Reported Speech
+// Poglavlje 06: Passive i Reported Speech
 // Auto-generirano — ne editirati ručno
 
 export const meta = {
   id: 6,
   slug: "poglavlje06",
-  title: "Passive Voicei Reported Speech",
+  title: "Passive i Reported Speech",
   subtitle: "Passive Voice po vremenima \u00b7 by-fraza \u00b7 Reported Speech \u00b7 backshift \u00b7 reporting verbs",
   blok: 2,
   blokNaziv: "Gramatika",
@@ -315,6 +315,9 @@ a{color:inherit;text-decoration:none}
 .paywall-cta:hover{transform:translateY(-1px);box-shadow:0 4px 18px rgba(201,162,39,0.4)}
 .paywall-note{text-align:center;font-family:var(--mono);font-size:10px;color:var(--t3);margin-top:10px}
 .paywall-note strong{color:#4CAF7D}
+
+/* Uski zasloni: kartice i tablice klize unutar sebe, stranica se ne širi. */
+@media(max-width:640px){.tabs-wrap{max-width:100%;overflow-x:auto}.layer table{display:block;max-width:100%;overflow-x:auto}.layer>div{max-width:100%;overflow-x:auto}}
 </style>
 </head>
 <body>
@@ -328,31 +331,31 @@ a{color:inherit;text-decoration:none}
     <span>←</span> Sva poglavlja
   </div>
   <div class="sb-label">// Blok 1 — Start + Ispit</div>
-  <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(1)" style="cursor:pointer"><span class="sb-dot"></span> 01 · Kako izgleda Engleski A</div>
+  <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(1)" style="cursor:pointer"><span class="sb-dot"></span> 01 · Engleski na državnoj maturi</div>
   <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(2)" style="cursor:pointer"><span class="sb-dot"></span> 02 · Kako koristiti skriptu</div>
   <div class="sb-label">// Blok 2 — Grammar Core</div>
   <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(3)" style="cursor:pointer"><span class="sb-dot"></span> 03 · Vremena koja se miješaju</div>
   <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(4)" style="cursor:pointer"><span class="sb-dot"></span> 04 · Perfect vremena</div>
   <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(5)" style="cursor:pointer"><span class="sb-dot"></span> 05 · Conditionals</div>
-  <div class="sb-item active" onclick="closeMobDrawer();navigateChapter(6)" style="cursor:pointer"><span class="sb-dot"></span> 06 · Passive, Reported Speech</div>
-  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(7)" style="cursor:pointer"><span class="sb-dot"></span> 07 · Modals, Articles, Quantifiers</div>
-  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(8)" style="cursor:pointer"><span class="sb-dot"></span> 08 · Prepositions i Linkers</div>
+  <div class="sb-item active" onclick="closeMobDrawer();navigateChapter(6)" style="cursor:pointer"><span class="sb-dot"></span> 06 · Passive i Reported Speech</div>
+  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(7)" style="cursor:pointer"><span class="sb-dot"></span> 07 · Modali, članovi, kvantifikatori</div>
+  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(8)" style="cursor:pointer"><span class="sb-dot"></span> 08 · Prijedlozi, linkeri, relative clauses</div>
   <div class="sb-label">// Blok 3 — Use of English</div>
-  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(9)" style="cursor:pointer"><span class="sb-dot"></span> 09 · Što zadatak testira</div>
-  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(10)" style="cursor:pointer"><span class="sb-dot"></span> 10 · Gap fill i MCQ</div>
-  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(11)" style="cursor:pointer"><span class="sb-dot"></span> 11 · Word formation</div>
-  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(12)" style="cursor:pointer"><span class="sb-dot"></span> 12 · Najčešće zamke</div>
+  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(9)" style="cursor:pointer"><span class="sb-dot"></span> 09 · Word formation</div>
+  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(10)" style="cursor:pointer"><span class="sb-dot"></span> 10 · Dopunjavanje ponuđenim riječima</div>
+  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(11)" style="cursor:pointer"><span class="sb-dot"></span> 11 · Key word transformation</div>
+  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(12)" style="cursor:pointer"><span class="sb-dot"></span> 12 · Multiple choice cloze</div>
   <div class="sb-label">// Blok 4 — Writing</div>
-  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(13)" style="cursor:pointer"><span class="sb-dot"></span> 13 · Dobar maturalni esej</div>
-  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(14)" style="cursor:pointer"><span class="sb-dot"></span> 14 · Struktura eseja</div>
-  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(15)" style="cursor:pointer"><span class="sb-dot"></span> 15 · Linking words i vocabulary</div>
-  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(16)" style="cursor:pointer"><span class="sb-dot"></span> 16 · Greške + model essay</div>
+  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(13)" style="cursor:pointer"><span class="sb-dot"></span> 13 · Esej — argumentacija</div>
+  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(14)" style="cursor:pointer"><span class="sb-dot"></span> 14 · Esej — bodovanje i greške</div>
+  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(15)" style="cursor:pointer"><span class="sb-dot"></span> 15 · E-mail i formalno pismo</div>
+  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(16)" style="cursor:pointer"><span class="sb-dot"></span> 16 · Članak i recenzija</div>
   <div class="sb-label">// Blok 5 — Reading + Listening</div>
-  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(17)" style="cursor:pointer"><span class="sb-dot"></span> 17 · Reading strategije</div>
-  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(18)" style="cursor:pointer"><span class="sb-dot"></span> 18 · Listening strategije</div>
+  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(17)" style="cursor:pointer"><span class="sb-dot"></span> 17 · Reading i listening — strategija</div>
+  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(18)" style="cursor:pointer"><span class="sb-dot"></span> 18 · Reading — tipovi pitanja</div>
   <div class="sb-label">// Blok 6 — Vocab + Exam</div>
-  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(19)" style="cursor:pointer"><span class="sb-dot"></span> 19 · Vocabulary for Matura</div>
-  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(20)" style="cursor:pointer"><span class="sb-dot"></span> 20 · Final Exam Survival</div>
+  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(19)" style="cursor:pointer"><span class="sb-dot"></span> 19 · Vokabular i frazalni glagoli</div>
+  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(20)" style="cursor:pointer"><span class="sb-dot"></span> 20 · Završna priprema</div>
 </div>
 
 
@@ -368,32 +371,32 @@ a{color:inherit;text-decoration:none}
     <span style="font-size:10px">←</span> Sva poglavlja
   </div>
   <div class="sb-label">// Blok 1 — Start + Ispit</div>
-  <div class="sb-item done-ch" onclick="navigateChapter(1)" style="cursor:pointer"><span class="sb-dot"></span>01 · Kako izgleda Engleski A</div>
+  <div class="sb-item done-ch" onclick="navigateChapter(1)" style="cursor:pointer"><span class="sb-dot"></span>01 · Engleski na državnoj maturi</div>
   <div class="sb-item done-ch" onclick="navigateChapter(2)" style="cursor:pointer"><span class="sb-dot"></span>02 · Kako koristiti skriptu</div>
   <div class="sb-label">// Blok 2 — Grammar Core</div>
   <div class="sb-item done-ch" onclick="navigateChapter(3)" style="cursor:pointer"><span class="sb-dot"></span>03 · Vremena koja se miješaju</div>
   <div class="sb-item done-ch" onclick="navigateChapter(4)" style="cursor:pointer"><span class="sb-dot"></span>04 · Perfect vremena</div>
   <div class="sb-item done-ch" onclick="navigateChapter(5)" style="cursor:pointer"><span class="sb-dot"></span>05 · Conditionals</div>
-  <div class="sb-item active" onclick="navigateChapter(6)" style="cursor:pointer"><span class="sb-dot"></span>06 · Passive, Reported Speech</div>
-  <div class="sb-item" onclick="navigateChapter(7)" style="cursor:pointer"><span class="sb-dot"></span>07 · Modals, Articles, Quantifiers</div>
-  <div class="sb-item" onclick="navigateChapter(8)" style="cursor:pointer"><span class="sb-dot"></span>08 · Prepositions i Linkers</div>
+  <div class="sb-item active" onclick="navigateChapter(6)" style="cursor:pointer"><span class="sb-dot"></span>06 · Passive i Reported Speech</div>
+  <div class="sb-item" onclick="navigateChapter(7)" style="cursor:pointer"><span class="sb-dot"></span>07 · Modali, članovi, kvantifikatori</div>
+  <div class="sb-item" onclick="navigateChapter(8)" style="cursor:pointer"><span class="sb-dot"></span>08 · Prijedlozi, linkeri, relative clauses</div>
   <div class="sb-label">// Blok 3 — Use of English</div>
-  <div class="sb-item" onclick="navigateChapter(9)" style="cursor:pointer"><span class="sb-dot"></span>09 · Što zadatak testira</div>
-  <div class="sb-item" onclick="navigateChapter(10)" style="cursor:pointer"><span class="sb-dot"></span>10 · Gap fill i MCQ</div>
-  <div class="sb-item" onclick="navigateChapter(11)" style="cursor:pointer"><span class="sb-dot"></span>11 · Word formation</div>
-  <div class="sb-item" onclick="navigateChapter(12)" style="cursor:pointer"><span class="sb-dot"></span>12 · Najčešće zamke</div>
+  <div class="sb-item" onclick="navigateChapter(9)" style="cursor:pointer"><span class="sb-dot"></span>09 · Word formation</div>
+  <div class="sb-item" onclick="navigateChapter(10)" style="cursor:pointer"><span class="sb-dot"></span>10 · Dopunjavanje ponuđenim riječima</div>
+  <div class="sb-item" onclick="navigateChapter(11)" style="cursor:pointer"><span class="sb-dot"></span>11 · Key word transformation</div>
+  <div class="sb-item" onclick="navigateChapter(12)" style="cursor:pointer"><span class="sb-dot"></span>12 · Multiple choice cloze</div>
   <div class="sb-label">// Blok 4 — Writing</div>
-  <div class="sb-item" onclick="navigateChapter(13)" style="cursor:pointer"><span class="sb-dot"></span>13 · Dobar maturalni esej</div>
-  <div class="sb-item" onclick="navigateChapter(14)" style="cursor:pointer"><span class="sb-dot"></span>14 · Struktura eseja</div>
-  <div class="sb-item" onclick="navigateChapter(15)" style="cursor:pointer"><span class="sb-dot"></span>15 · Linking words i vocabulary</div>
-  <div class="sb-item" onclick="navigateChapter(16)" style="cursor:pointer"><span class="sb-dot"></span>16 · Greške + model essay</div>
+  <div class="sb-item" onclick="navigateChapter(13)" style="cursor:pointer"><span class="sb-dot"></span>13 · Esej — argumentacija</div>
+  <div class="sb-item" onclick="navigateChapter(14)" style="cursor:pointer"><span class="sb-dot"></span>14 · Esej — bodovanje i greške</div>
+  <div class="sb-item" onclick="navigateChapter(15)" style="cursor:pointer"><span class="sb-dot"></span>15 · E-mail i formalno pismo</div>
+  <div class="sb-item" onclick="navigateChapter(16)" style="cursor:pointer"><span class="sb-dot"></span>16 · Članak i recenzija</div>
   <div class="sb-label">// Blok 5 — Reading + Listening</div>
-  <div class="sb-item" onclick="navigateChapter(17)" style="cursor:pointer"><span class="sb-dot"></span>17 · Reading strategije</div>
-  <div class="sb-item" onclick="navigateChapter(18)" style="cursor:pointer"><span class="sb-dot"></span>18 · Listening strategije</div>
+  <div class="sb-item" onclick="navigateChapter(17)" style="cursor:pointer"><span class="sb-dot"></span>17 · Reading i listening — strategija</div>
+  <div class="sb-item" onclick="navigateChapter(18)" style="cursor:pointer"><span class="sb-dot"></span>18 · Reading — tipovi pitanja</div>
   <div class="sb-label">// Blok 6 — Vocab + Exam</div>
-  <div class="sb-item" onclick="navigateChapter(19)" style="cursor:pointer"><span class="sb-dot"></span>19 · Vocabulary for Matura</div>
-  <div class="sb-item" onclick="navigateChapter(20)" style="cursor:pointer"><span class="sb-dot"></span>20 · Final Exam Survival</div>
-<div class="sb-footer">06 / 20 · passive, reported speech<br>maturiraj.hr</div>
+  <div class="sb-item" onclick="navigateChapter(19)" style="cursor:pointer"><span class="sb-dot"></span>19 · Vokabular i frazalni glagoli</div>
+  <div class="sb-item" onclick="navigateChapter(20)" style="cursor:pointer"><span class="sb-dot"></span>20 · Završna priprema</div>
+<div class="sb-footer">06 / 20 · passive i reported speech<br>maturiraj.hr</div>
 </nav>
 
 
@@ -573,7 +576,7 @@ a{color:inherit;text-decoration:none}
         <div class="cmp-body">
           <div class="cmp-row"><b>Agent je poznat i bitan</b>"Hamlet" was written <em>by Shakespeare</em>.</div>
           <div class="cmp-row"><b>Agent je iznenađujući</b>The window was broken <em>by a bird</em>.</div>
-          <div class="cmp-row"><b>Agent je cilj rečenice</b>She was arrested <em>by the police</em>.</div>
+          <div class="cmp-row"><b>Agent je naglašen</b>The novel was translated by the author herself.</div>
         </div>
       </div>
       <div class="cmp-card">
@@ -604,7 +607,7 @@ a{color:inherit;text-decoration:none}
           </div>
         </div>
         <div class="exs">
-          <div class="ex"><div class="ex-en">She <b class="blue">was offered</b> a job in London.</div><div class="ex-arr">→</div><div class="ex-hr">They offered her → she promoted</div></div>
+          <div class="ex"><div class="ex-en">She <b class="blue">was offered</b> a job in London.</div><div class="ex-arr">→</div><div class="ex-hr">They offered her a job → she was offered a job</div></div>
           <div class="ex"><div class="ex-en">He <b class="blue">got promoted</b> last month.</div><div class="ex-arr">→</div><div class="ex-hr">Get-passive = neformalno, naglasak na promjeni stanja</div></div>
           <div class="ex"><div class="ex-en">The car <b class="blue">needs repairing</b> / <b class="blue">needs to be repaired</b>.</div><div class="ex-arr">→</div><div class="ex-hr">Need + -ing ili need + to be + participle</div></div>
         </div>
@@ -614,7 +617,7 @@ a{color:inherit;text-decoration:none}
     <div id="sec-rs-intro" class="sec-label" style="margin-top:36px">// reported speech — direktni vs indirektni govor</div>
     <p class="prose">Reported Speech prenosi tuđe riječi bez izravnog citiranja. Kad reporting verb stoji u prošlosti, sva vremena u citatu se <strong>pomiču unazad — backshift</strong>.</p>
     <div class="exs">
-      <div class="ex"><div class="ex-en">"I <b class="gold">am</b> tired." → She said she <b class="green">was</b> tired.</div><div class="ex-arr">→</div><div class="ex-hr">PS → PS (backshift)</div></div>
+      <div class="ex"><div class="ex-en">"I <b class="gold">am</b> tired." → She said she <b class="green">was</b> tired.</div><div class="ex-arr">→</div><div class="ex-hr">Present Simple → Past Simple (backshift)</div></div>
       <div class="ex"><div class="ex-en">"I <b class="gold">will call</b> you." → He said he <b class="green">would call</b> me.</div><div class="ex-arr">→</div><div class="ex-hr">will → would (backshift)</div></div>
       <div class="ex"><div class="ex-en">"She <b class="gold">has left</b>." → He said she <b class="green">had left</b>.</div><div class="ex-arr">→</div><div class="ex-hr">PP → Past Perfect (backshift)</div></div>
     </div>
@@ -773,7 +776,7 @@ a{color:inherit;text-decoration:none}
         </table>
       </div>
       <div style="padding:10px 16px;background:var(--bg-input);border-top:1px solid var(--bd);font-family:var(--mono);font-size:11px;color:var(--t3);line-height:1.7">
-        🔑 <b style="color:var(--t1)">KWT signal:</b> Kad vidiš key word <span style="color:var(--union-red)">SUGGESTED / DENIED / ADMITTED</span> → trebas <b>-ing</b> oblik iza &nbsp;·&nbsp; Kad vidiš <span style="color:var(--blue)">AGREED / REFUSED / PROMISED / OFFERED</span> → trebas <b>to-infinitiv</b> &nbsp;·&nbsp; Kad vidiš <span style="color:var(--gold)">WARNED / ADVISED</span> → trebas <b>objekt + to-inf</b>
+        🔑 <b style="color:var(--t1)">KWT signal:</b> Kad vidiš key word <span style="color:var(--union-red)">SUGGESTED / DENIED / ADMITTED</span> → <b>trebaš -ing</b> oblik iza &nbsp;·&nbsp; Kad vidiš <span style="color:var(--blue)">AGREED / REFUSED / PROMISED / OFFERED</span> → <b>trebaš to-infinitiv</b> &nbsp;·&nbsp; Kad vidiš <span style="color:var(--gold)">WARNED / ADVISED</span> → <b>trebaš objekt + to-inf</b>
       </div>
     </div>
 
@@ -870,9 +873,9 @@ a{color:inherit;text-decoration:none}
       <div class="err-item"><div class="err-sent">She denied to steal the money.</div><button class="err-btn" onclick="toggleErr(this)">▶ Pokaži ispravak</button><div class="err-fix"><span class="correct">She denied stealing the money.</span><span class="explain">Deny + -ing (gerund), ne to-infinitiv. Isto: admit, suggest, avoid, consider, enjoy.</span></div></div>
     </div>
     <div class="sec-label" style="margin-top:36px">// kviz</div>
-    <div class="quiz-intro"><strong>7 pitanja</strong> — passive, by-fraza, backshift, RS pitanja, say/tell, reporting verbs, deiktici.</div>
-    <div class="q-block" id="q1"><div class="q-head"><div class="q-meta">pitanje 01 · passive · present perfect</div><div class="q-text">The bridge _____ due to bad weather conditions.</div></div><div class="q-opts"><div class="q-opt" onclick="answer(this,'q1','wrong')"><div class="q-letter">A</div>has closed</div><div class="q-opt" onclick="answer(this,'q1','correct')"><div class="q-letter">B</div>has been closed</div><div class="q-opt" onclick="answer(this,'q1','wrong')"><div class="q-letter">C</div>have been closed</div><div class="q-opt" onclick="answer(this,'q1','wrong')"><div class="q-letter">D</div>was closed</div></div><div class="q-expl" id="qe1"><div class="expl-ok">✓ Točno — Present Perfect Passive: has/have been + past participle. "Bridge" = singular → has. "Was closed" = Past Simple Passive (nema vremenskog markera → PP bolje).</div></div></div>
-    <div class="q-block" id="q2"><div class="q-head"><div class="q-meta">pitanje 02 · passive · by-fraza</div><div class="q-text">Koja rečenica ispravno izostavlja by-frazu?</div></div><div class="q-opts"><div class="q-opt" onclick="answer(this,'q2','wrong')"><div class="q-letter">A</div>The novel was written. (bez ikakvih detalja)</div><div class="q-opt" onclick="answer(this,'q2','correct')"><div class="q-letter">B</div>My phone was stolen on the bus.</div><div class="q-opt" onclick="answer(this,'q2','wrong')"><div class="q-letter">C</div>The prize was won by someone.</div><div class="q-opt" onclick="answer(this,'q2','wrong')"><div class="q-letter">D</div>The letter was sent by the manager himself.</div></div><div class="q-expl" id="qe2"><div class="expl-ok">✓ Točno — B izostavlja by-frazu jer agent (lopov) nije poznat → izostaviti je prirodno i ispravno. C i D trebaju by-frazu jer agent donosi informaciju.</div></div></div>
+    <div class="quiz-intro"><strong>9 pitanja — passive, by-fraza</strong>, backshift, RS pitanja, say/tell, reporting verbs, deiktici.</div>
+    <div class="q-block" id="q1"><div class="q-head"><div class="q-meta">pitanje 01 · passive · present perfect</div><div class="q-text">The bridge _____ since Monday due to bad weather conditions.</div></div><div class="q-opts"><div class="q-opt" onclick="answer(this,'q1','wrong')"><div class="q-letter">A</div>has closed</div><div class="q-opt" onclick="answer(this,'q1','correct')"><div class="q-letter">B</div>has been closed</div><div class="q-opt" onclick="answer(this,'q1','wrong')"><div class="q-letter">C</div>have been closed</div><div class="q-opt" onclick="answer(this,'q1','wrong')"><div class="q-letter">D</div>was closed</div></div><div class="q-expl" id="qe1"><div class="expl-ok">✓ Točno — Present Perfect Passive: has/have been + past participle. "Bridge" = singular → has. "Since Monday" traži Present Perfect, zato "was closed" ne odgovara.</div></div></div>
+    <div class="q-block" id="q2"><div class="q-head"><div class="q-meta">pitanje 02 · passive · by-fraza</div><div class="q-text">Koja rečenica ispravno izostavlja by-frazu?</div></div><div class="q-opts"><div class="q-opt" onclick="answer(this,'q2','wrong')"><div class="q-letter">A</div>The novel was written. (bez ikakvih detalja)</div><div class="q-opt" onclick="answer(this,'q2','correct')"><div class="q-letter">B</div>My phone was stolen on the bus.</div><div class="q-opt" onclick="answer(this,'q2','wrong')"><div class="q-letter">C</div>The prize was won by someone.</div><div class="q-opt" onclick="answer(this,'q2','wrong')"><div class="q-letter">D</div>The letter was sent by the manager himself.</div></div><div class="q-expl" id="qe2"><div class="expl-ok">✓ Točno — B izostavlja by-frazu jer agent (lopov) nije poznat → izostaviti je prirodno i ispravno. U C "by someone" ne donosi nikakvu informaciju, a D ima by-frazu jer je agent naglašen. A je gramatički točna, ali bez konteksta ne kaže ništa.</div></div></div>
     <div class="q-block" id="q3"><div class="q-head"><div class="q-meta">pitanje 03 · RS · backshift</div><div class="q-text">"I have never been to Italy." → She said she _____ to Italy.</div></div><div class="q-opts"><div class="q-opt" onclick="answer(this,'q3','wrong')"><div class="q-letter">A</div>has never been</div><div class="q-opt" onclick="answer(this,'q3','correct')"><div class="q-letter">B</div>had never been</div><div class="q-opt" onclick="answer(this,'q3','wrong')"><div class="q-letter">C</div>never was</div><div class="q-opt" onclick="answer(this,'q3','wrong')"><div class="q-letter">D</div>would never go</div></div><div class="q-expl" id="qe3"><div class="expl-ok">✓ Točno — Backshift: Present Perfect → Past Perfect. "Have never been" → "had never been". Reporting verb "said" u prošlosti → backshift obavezan.</div></div></div>
     <div class="q-block" id="q4"><div class="q-head"><div class="q-meta">pitanje 04 · RS pitanje · red rečenice</div><div class="q-text">"What time does the next train leave?" → He asked _____ .</div></div><div class="q-opts"><div class="q-opt" onclick="answer(this,'q4','wrong')"><div class="q-letter">A</div>what time does the next train leave</div><div class="q-opt" onclick="answer(this,'q4','wrong')"><div class="q-letter">B</div>what time did the next train leave</div><div class="q-opt" onclick="answer(this,'q4','correct')"><div class="q-letter">C</div>what time the next train left</div><div class="q-opt" onclick="answer(this,'q4','wrong')"><div class="q-letter">D</div>if the next train left</div></div><div class="q-expl" id="qe4"><div class="expl-ok">✓ Točno — Wh-pitanje u RS: what time + subjekt + glagol (backshift: leaves → left). Nema inverzije, nema does/did. D je pogrešno — "if" samo za yes/no pitanja.</div></div></div>
     <div class="q-block" id="q5"><div class="q-head"><div class="q-meta">pitanje 05 · say vs tell</div><div class="q-text">She _____ that she would be late for the meeting.</div></div><div class="q-opts"><div class="q-opt" onclick="answer(this,'q5','wrong')"><div class="q-letter">A</div>told</div><div class="q-opt" onclick="answer(this,'q5','correct')"><div class="q-letter">B</div>said</div><div class="q-opt" onclick="answer(this,'q5','wrong')"><div class="q-letter">C</div>told to us</div><div class="q-opt" onclick="answer(this,'q5','wrong')"><div class="q-letter">D</div>said us</div></div><div class="q-expl" id="qe5"><div class="expl-ok">✓ Točno — Nema objekta → "say". "Told" zahtijeva objekt (told us/me/him...). "Said us" = greška — say ne ide s objektom.</div></div></div>
@@ -1021,7 +1024,7 @@ document.querySelectorAll('.reveal-card').forEach(c=>{
   c.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();toggleReveal(c);}});
 });
 let errOpenCount=0;
-const ERR_TOTAL=9;
+const ERR_TOTAL=7;
 function toggleErr(btn){
   const fix=btn.nextElementSibling;
   const wasOpen=fix.classList.contains('show');
@@ -1079,7 +1082,7 @@ const drillData=[
   {q:'"I will be late." → She said she <code>___</code> late.',opts:['will be','would be','was','is going to be'],correct:1,colors:['gold','blue','green','violet'],fb:'<b>Točan odgovor: would be (Backshift)</b> — "Said" u prošlosti → backshift. Will → would. / Reporting verb in past → will → would.'},
   {q:'"Can you help me?" → She asked me <code>___</code> her.',opts:['if I can help','if I could help','could I help','whether can I help'],correct:1,colors:['gold','blue','green','violet'],fb:'<b>Točan odgovor: if I could help (RS yes/no pitanje)</b> — Yes/no → if/whether + subjekt + glagol (backshift: can → could). Nema inverzije. / if + subject + verb, no inversion.'},
   {q:'"Where do you work?" → He asked me where <code>___</code>.',opts:['do I work','did I work','I worked','I work'],correct:2,colors:['gold','blue','green','violet'],fb:'<b>Točan odgovor: I worked (RS wh-pitanje)</b> — Wh-pitanje u RS: gdje + subjekt + glagol (backshift PS). Nema do/did, nema inverzije. / wh-word + subject + verb (backshift), no do/did.'},
-  {q:'The manager <code>___</code> us not to discuss the project publicly.',opts:['said','told','asked','advised'],correct:3,colors:['gold','blue','green','violet'],fb:'<b>Točan odgovor: advised (Reporting verb + to-inf)</b> — Advise + objekt + not to-infinitiv. "Told us not to" bila bi naredba; "advised" prenosi savjet. / Advise + object + (not) to-infinitive.'},
+  {q:'The manager <code>___</code> us not to discuss the project publicly.',opts:['said','told','suggested','explained'],correct:1,colors:['gold','blue','green','violet'],fb:'<b>Točan odgovor: told (reporting verb + objekt + to-inf)</b> — Told + objekt + (not) to-infinitiv. Said, suggested i explained ne idu s objektom i infinitivom. / Tell + object + (not) to-infinitive.'},
   {q:'She denied <code>___</code> the money from the safe.',opts:['to take','taking','she took','that took'],correct:1,colors:['gold','blue','green','violet'],fb:'<b>Točan odgovor: taking (deny + gerund)</b> — Deny + -ing. Nikad deny + to-infinitiv. Isto: admit, avoid, consider, enjoy, finish, suggest. / Deny + -ing form, never to-infinitive.'},
   {q:'"I saw him yesterday." → She said she had seen him <code>___</code>.',opts:['yesterday','the day before','the previous morning','last day'],correct:1,colors:['gold','blue','green','violet'],fb:'<b>Točan odgovor: the day before (deiktik)</b> — "Yesterday" u direktnom govoru → "the day before" ili "the previous day" u RS. / "Yesterday" → "the day before" in reported speech.'},
 ];
@@ -1205,13 +1208,14 @@ function navigateChapter(n){
   if(window.parent && window.parent !== window){
     window.parent.postMessage({type:'maturiraj:navigateChapter',chapter:n},'*');
   }
+}
 
 function backToList(){
   if(window.parent && window.parent !== window){
     window.parent.postMessage({type:'maturiraj:backToList'},'*');
   }
 }
-}
+
 </script>
 
 <div class="paywall-modal" id="paywall-modal" onclick="if(event.target===this)closePaywall()" role="dialog" aria-modal="true" aria-labelledby="pw-h">

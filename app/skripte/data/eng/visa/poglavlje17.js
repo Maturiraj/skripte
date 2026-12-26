@@ -1,11 +1,13 @@
 // Maturiraj.hr — Engleski viša razina
-// Poglavlje 17: Reading iListening Strategija
+// Poglavlje 17: Reading i listening — strategija
 // Auto-generirano — ne editirati ručno
+
+import { V_POVEZIVANJE, V_UMETANJE, VJEZBE_JS } from '../ispitneVjezbe'
 
 export const meta = {
   id: 17,
   slug: "poglavlje17",
-  title: "Reading iListening Strategija",
+  title: "Reading i listening — strategija",
   subtitle: "Cjeline 1, 4 i 5 \u00b7 skimming \u00b7 scanning \u00b7 tipovi pitanja \u00b7 listening faze",
   blok: 5,
   blokNaziv: "Reading i Listening",
@@ -272,6 +274,9 @@ a{color:inherit;text-decoration:none}
 .paywall-cta:hover{transform:translateY(-1px);box-shadow:0 4px 18px rgba(201,162,39,0.4)}
 .paywall-note{text-align:center;font-family:var(--mono);font-size:10px;color:var(--t3);margin-top:10px}
 .paywall-note strong{color:#4CAF7D}
+
+/* Uski zasloni: kartice i tablice klize unutar sebe, stranica se ne širi. */
+@media(max-width:640px){.tabs-wrap{max-width:100%;overflow-x:auto}.layer table{display:block;max-width:100%;overflow-x:auto}.layer>div{max-width:100%;overflow-x:auto}}
 </style>
 </head>
 <body>
@@ -285,31 +290,31 @@ a{color:inherit;text-decoration:none}
     <span>←</span> Sva poglavlja
   </div>
   <div class="sb-label">// Blok 1 — Start + Ispit</div>
-  <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(1)" style="cursor:pointer"><span class="sb-dot"></span> 01 · Kako izgleda Engleski A</div>
+  <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(1)" style="cursor:pointer"><span class="sb-dot"></span> 01 · Engleski na državnoj maturi</div>
   <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(2)" style="cursor:pointer"><span class="sb-dot"></span> 02 · Kako koristiti skriptu</div>
   <div class="sb-label">// Blok 2 — Grammar Core</div>
   <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(3)" style="cursor:pointer"><span class="sb-dot"></span> 03 · Vremena koja se miješaju</div>
   <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(4)" style="cursor:pointer"><span class="sb-dot"></span> 04 · Perfect vremena</div>
   <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(5)" style="cursor:pointer"><span class="sb-dot"></span> 05 · Conditionals</div>
-  <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(6)" style="cursor:pointer"><span class="sb-dot"></span> 06 · Passive, Reported Speech</div>
-  <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(7)" style="cursor:pointer"><span class="sb-dot"></span> 07 · Modals, Articles, Quantifiers</div>
-  <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(8)" style="cursor:pointer"><span class="sb-dot"></span> 08 · Prepositions i Linkers</div>
+  <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(6)" style="cursor:pointer"><span class="sb-dot"></span> 06 · Passive i Reported Speech</div>
+  <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(7)" style="cursor:pointer"><span class="sb-dot"></span> 07 · Modali, članovi, kvantifikatori</div>
+  <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(8)" style="cursor:pointer"><span class="sb-dot"></span> 08 · Prijedlozi, linkeri, relative clauses</div>
   <div class="sb-label">// Blok 3 — Use of English</div>
-  <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(9)" style="cursor:pointer"><span class="sb-dot"></span> 09 · Što zadatak testira</div>
-  <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(10)" style="cursor:pointer"><span class="sb-dot"></span> 10 · Gap fill i MCQ</div>
-  <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(11)" style="cursor:pointer"><span class="sb-dot"></span> 11 · Word formation</div>
-  <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(12)" style="cursor:pointer"><span class="sb-dot"></span> 12 · Najčešće zamke</div>
+  <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(9)" style="cursor:pointer"><span class="sb-dot"></span> 09 · Word formation</div>
+  <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(10)" style="cursor:pointer"><span class="sb-dot"></span> 10 · Dopunjavanje ponuđenim riječima</div>
+  <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(11)" style="cursor:pointer"><span class="sb-dot"></span> 11 · Key word transformation</div>
+  <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(12)" style="cursor:pointer"><span class="sb-dot"></span> 12 · Multiple choice cloze</div>
   <div class="sb-label">// Blok 4 — Writing</div>
-  <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(13)" style="cursor:pointer"><span class="sb-dot"></span> 13 · Dobar maturalni esej</div>
-  <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(14)" style="cursor:pointer"><span class="sb-dot"></span> 14 · Struktura eseja</div>
-  <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(15)" style="cursor:pointer"><span class="sb-dot"></span> 15 · Linking words i vocabulary</div>
-  <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(16)" style="cursor:pointer"><span class="sb-dot"></span> 16 · Greške + model essay</div>
+  <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(13)" style="cursor:pointer"><span class="sb-dot"></span> 13 · Esej — argumentacija</div>
+  <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(14)" style="cursor:pointer"><span class="sb-dot"></span> 14 · Esej — bodovanje i greške</div>
+  <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(15)" style="cursor:pointer"><span class="sb-dot"></span> 15 · E-mail i formalno pismo</div>
+  <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(16)" style="cursor:pointer"><span class="sb-dot"></span> 16 · Članak i recenzija</div>
   <div class="sb-label">// Blok 5 — Reading + Listening</div>
-  <div class="sb-item active" onclick="closeMobDrawer();navigateChapter(17)" style="cursor:pointer"><span class="sb-dot"></span> 17 · Reading strategije</div>
-  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(18)" style="cursor:pointer"><span class="sb-dot"></span> 18 · Listening strategije</div>
+  <div class="sb-item active" onclick="closeMobDrawer();navigateChapter(17)" style="cursor:pointer"><span class="sb-dot"></span> 17 · Reading i listening — strategija</div>
+  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(18)" style="cursor:pointer"><span class="sb-dot"></span> 18 · Reading — tipovi pitanja</div>
   <div class="sb-label">// Blok 6 — Vocab + Exam</div>
-  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(19)" style="cursor:pointer"><span class="sb-dot"></span> 19 · Vocabulary for Matura</div>
-  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(20)" style="cursor:pointer"><span class="sb-dot"></span> 20 · Final Exam Survival</div>
+  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(19)" style="cursor:pointer"><span class="sb-dot"></span> 19 · Vokabular i frazalni glagoli</div>
+  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(20)" style="cursor:pointer"><span class="sb-dot"></span> 20 · Završna priprema</div>
 </div>
 
 
@@ -325,32 +330,32 @@ a{color:inherit;text-decoration:none}
     <span style="font-size:10px">←</span> Sva poglavlja
   </div>
   <div class="sb-label">// Blok 1 — Start + Ispit</div>
-  <div class="sb-item done-ch" onclick="navigateChapter(1)" style="cursor:pointer"><span class="sb-dot"></span>01 · Kako izgleda Engleski A</div>
+  <div class="sb-item done-ch" onclick="navigateChapter(1)" style="cursor:pointer"><span class="sb-dot"></span>01 · Engleski na državnoj maturi</div>
   <div class="sb-item done-ch" onclick="navigateChapter(2)" style="cursor:pointer"><span class="sb-dot"></span>02 · Kako koristiti skriptu</div>
   <div class="sb-label">// Blok 2 — Grammar Core</div>
   <div class="sb-item done-ch" onclick="navigateChapter(3)" style="cursor:pointer"><span class="sb-dot"></span>03 · Vremena koja se miješaju</div>
   <div class="sb-item done-ch" onclick="navigateChapter(4)" style="cursor:pointer"><span class="sb-dot"></span>04 · Perfect vremena</div>
   <div class="sb-item done-ch" onclick="navigateChapter(5)" style="cursor:pointer"><span class="sb-dot"></span>05 · Conditionals</div>
-  <div class="sb-item done-ch" onclick="navigateChapter(6)" style="cursor:pointer"><span class="sb-dot"></span>06 · Passive, Reported Speech</div>
-  <div class="sb-item done-ch" onclick="navigateChapter(7)" style="cursor:pointer"><span class="sb-dot"></span>07 · Modals, Articles, Quantifiers</div>
-  <div class="sb-item done-ch" onclick="navigateChapter(8)" style="cursor:pointer"><span class="sb-dot"></span>08 · Prepositions i Linkers</div>
+  <div class="sb-item done-ch" onclick="navigateChapter(6)" style="cursor:pointer"><span class="sb-dot"></span>06 · Passive i Reported Speech</div>
+  <div class="sb-item done-ch" onclick="navigateChapter(7)" style="cursor:pointer"><span class="sb-dot"></span>07 · Modali, članovi, kvantifikatori</div>
+  <div class="sb-item done-ch" onclick="navigateChapter(8)" style="cursor:pointer"><span class="sb-dot"></span>08 · Prijedlozi, linkeri, relative clauses</div>
   <div class="sb-label">// Blok 3 — Use of English</div>
-  <div class="sb-item done-ch" onclick="navigateChapter(9)" style="cursor:pointer"><span class="sb-dot"></span>09 · Što zadatak testira</div>
-  <div class="sb-item done-ch" onclick="navigateChapter(10)" style="cursor:pointer"><span class="sb-dot"></span>10 · Gap fill i MCQ</div>
-  <div class="sb-item done-ch" onclick="navigateChapter(11)" style="cursor:pointer"><span class="sb-dot"></span>11 · Word formation</div>
-  <div class="sb-item done-ch" onclick="navigateChapter(12)" style="cursor:pointer"><span class="sb-dot"></span>12 · Najčešće zamke</div>
+  <div class="sb-item done-ch" onclick="navigateChapter(9)" style="cursor:pointer"><span class="sb-dot"></span>09 · Word formation</div>
+  <div class="sb-item done-ch" onclick="navigateChapter(10)" style="cursor:pointer"><span class="sb-dot"></span>10 · Dopunjavanje ponuđenim riječima</div>
+  <div class="sb-item done-ch" onclick="navigateChapter(11)" style="cursor:pointer"><span class="sb-dot"></span>11 · Key word transformation</div>
+  <div class="sb-item done-ch" onclick="navigateChapter(12)" style="cursor:pointer"><span class="sb-dot"></span>12 · Multiple choice cloze</div>
   <div class="sb-label">// Blok 4 — Writing</div>
-  <div class="sb-item done-ch" onclick="navigateChapter(13)" style="cursor:pointer"><span class="sb-dot"></span>13 · Dobar maturalni esej</div>
-  <div class="sb-item done-ch" onclick="navigateChapter(14)" style="cursor:pointer"><span class="sb-dot"></span>14 · Struktura eseja</div>
-  <div class="sb-item done-ch" onclick="navigateChapter(15)" style="cursor:pointer"><span class="sb-dot"></span>15 · Linking words i vocabulary</div>
-  <div class="sb-item done-ch" onclick="navigateChapter(16)" style="cursor:pointer"><span class="sb-dot"></span>16 · Greške + model essay</div>
+  <div class="sb-item done-ch" onclick="navigateChapter(13)" style="cursor:pointer"><span class="sb-dot"></span>13 · Esej — argumentacija</div>
+  <div class="sb-item done-ch" onclick="navigateChapter(14)" style="cursor:pointer"><span class="sb-dot"></span>14 · Esej — bodovanje i greške</div>
+  <div class="sb-item done-ch" onclick="navigateChapter(15)" style="cursor:pointer"><span class="sb-dot"></span>15 · E-mail i formalno pismo</div>
+  <div class="sb-item done-ch" onclick="navigateChapter(16)" style="cursor:pointer"><span class="sb-dot"></span>16 · Članak i recenzija</div>
   <div class="sb-label">// Blok 5 — Reading + Listening</div>
-  <div class="sb-item active" onclick="navigateChapter(17)" style="cursor:pointer"><span class="sb-dot"></span>17 · Reading strategije</div>
-  <div class="sb-item" onclick="navigateChapter(18)" style="cursor:pointer"><span class="sb-dot"></span>18 · Listening strategije</div>
+  <div class="sb-item active" onclick="navigateChapter(17)" style="cursor:pointer"><span class="sb-dot"></span>17 · Reading i listening — strategija</div>
+  <div class="sb-item" onclick="navigateChapter(18)" style="cursor:pointer"><span class="sb-dot"></span>18 · Reading — tipovi pitanja</div>
   <div class="sb-label">// Blok 6 — Vocab + Exam</div>
-  <div class="sb-item" onclick="navigateChapter(19)" style="cursor:pointer"><span class="sb-dot"></span>19 · Vocabulary for Matura</div>
-  <div class="sb-item" onclick="navigateChapter(20)" style="cursor:pointer"><span class="sb-dot"></span>20 · Final Exam Survival</div>
-<div class="sb-footer">17 / 20 · reading strategije<br>maturiraj.hr</div>
+  <div class="sb-item" onclick="navigateChapter(19)" style="cursor:pointer"><span class="sb-dot"></span>19 · Vokabular i frazalni glagoli</div>
+  <div class="sb-item" onclick="navigateChapter(20)" style="cursor:pointer"><span class="sb-dot"></span>20 · Završna priprema</div>
+<div class="sb-footer">17 / 20 · reading i listening — strategija<br>maturiraj.hr</div>
 </nav>
 
 
@@ -388,7 +393,7 @@ a{color:inherit;text-decoration:none}
         <span class="hero-badge hb-level">viša razina</span>
         <span class="hero-badge hb-chapter">17 / 20</span>
       </div>
-      <p class="hero-sub">Cjeline 1, 4 i 5 · skimming · scanning · tipovi pitanja · listening faze</p>
+      <p class="hero-sub">Čitanje i slušanje · skimming · scanning · tipovi pitanja · listening faze</p>
       <div class="progress-track"><div class="progress-bar" style="width:85%"></div></div>
     </div>
     <div class="tags">
@@ -401,8 +406,8 @@ a{color:inherit;text-decoration:none}
     </div>
     <div class="sec-label">// struktura ispita — reading i listening</div>
     <div class="stat-grid">
-      <div class="stat-card"><div class="stat-icon blue">Cj. 1</div><div class="stat-name">Reading — 3 teksta</div><div class="stat-desc">3 dulja teksta, različiti žanrovi. Multiple choice, T/F/NG, matching headings. Ukupno ~40 min.</div></div>
-      <div class="stat-card"><div class="stat-icon green">Cj. 4+5</div><div class="stat-name">Listening — 4 snimke</div><div class="stat-desc">4 audio snimke, rastuća težina. Multiple choice, sentence completion, short answer. Svaki tekst slušaš dvaput.</div></div>
+      <div class="stat-card"><div class="stat-icon blue">RD</div><div class="stat-name">Čitanje — 5 skupina</div><div class="stat-desc">70 minuta, 40 bodova. Povezivanje (12), višestruki izbor (6), umetanje rečenica (6), dopunjavanje s ponuđenim odgovorima (8) i ponuđenim riječima (8).</div></div>
+      <div class="stat-card"><div class="stat-icon green">LI</div><div class="stat-name">Slušanje — 4 skupine</div><div class="stat-desc">Oko 35 minuta, 25 bodova. Povezivanje (5), višestruki izbor s 3 odgovora (8 i 6) i višestruko povezivanje (6). Svaki tekst slušaš dvaput.</div></div>
       <div class="stat-card"><div class="stat-icon gold">skim</div><div class="stat-name">Skimming = brz pregled</div><div class="stat-desc">Čitaš za opću ideju, ne svaku riječ. Naslovi, prve i zadnje rečenice odlomaka. ~1–2 min po tekstu.</div></div>
       <div class="stat-card"><div class="stat-icon violet">scan</div><div class="stat-name">Scanning = traženje</div><div class="stat-desc">Tražiš specifičnu informaciju (datum, ime, broj). Oči klize po tekstu dok ne nađeš ključnu riječ.</div></div>
     </div>
@@ -410,11 +415,11 @@ a{color:inherit;text-decoration:none}
     <div class="panic-box">
       <div class="panic-hd">🇬🇧 reading i listening — 5 ključnih pravila</div>
       <div class="panic-body">
-        <div class="panic-step"><div class="panic-num">1</div><div class="panic-text"><b>Čitaj pitanja PRIJE teksta.</b> Znaj što tražiš prije nego počneš čitati. Podvuci ključne riječi u pitanjima. To štedi 30–40% vremena.</div></div>
+        <div class="panic-step"><div class="panic-num">1</div><div class="panic-text"><b>Čitaj pitanja PRIJE teksta.</b> Znaj što tražiš prije nego počneš čitati. Podvuci ključne riječi u pitanjima. Tako čitaš ciljano.</div></div>
         <div class="panic-step"><div class="panic-num">2</div><div class="panic-text"><b>Redoslijed pitanja = redoslijed teksta.</b> Za većinu zadataka, odgovor na Q1 je na početku teksta, Q2 malo dalje itd. Ne traži unatrag.</div></div>
         <div class="panic-step"><div class="panic-num">3</div><div class="panic-text"><b>Odgovor je u tekstu, ne u tvom znanju.</b> Ne oslanjaj se na ono što "znaš" o temi. Sve što treba je u tekstu — čak i ako se čini pogrešno.</div></div>
-        <div class="panic-step"><div class="panic-num">4</div><div class="panic-text"><b>Listening: prethodna 30 sekundi = zlato.</b> Uvijek iskoristi pauzu za čitanje sljedećih pitanja. Nikad ne slušaj bez prethodno pročitanih pitanja.</div></div>
-        <div class="panic-step"><div class="panic-num">5</div><div class="panic-text"><b>Zaokruži sve — nikad ne ostavljaj prazno.</b> Nema odbitnih bodova. Ako nisi siguran, pogodi. 25% šansa je bolje od 0%.</div></div>
+        <div class="panic-step"><div class="panic-num">4</div><div class="panic-text"><b>Listening: iskoristi stanku prije snimke.</b> Uvijek iskoristi pauzu za čitanje sljedećih pitanja. Nikad ne slušaj bez prethodno pročitanih pitanja.</div></div>
+        <div class="panic-step"><div class="panic-num">5</div><div class="panic-text"><b>Zaokruži sve — nikad ne ostavljaj prazno.</b> Nema odbitnih bodova. Ako nisi siguran, pogodi. Svaki je pokušaj bolji od praznog odgovora.</div></div>
       </div>
     </div>
     <div class="sec-label">// brzi pregled</div>
@@ -452,7 +457,7 @@ a{color:inherit;text-decoration:none}
         <b>Tipovi distraktora u listeningu:</b><br>
         • Govore prvu opciju, pa je isprave — točan odgovor je ispravak<br>
         • Spominju ključnu riječ ali u krivu kontekstu<br>
-        <span class="note">Pravilo: Točan odgovor je parafraziran, ne doslovan citat iz teksta/snimke.</span>
+        <span class="note">Formulacija može biti doslovna ili parafrazirana. Provjeri odgovara li poruka točno pitanju.</span>
       </div>
     </div>
     <div class="sec-label" style="margin-top:28px">// checkpoint</div>
@@ -506,11 +511,11 @@ a{color:inherit;text-decoration:none}
 
     <!-- READING STRATEGIJA -->
     <div id="sec-reading-strategy" class="sec-label">// reading — 3-koračna strategija</div>
-    <p class="prose">Reading nije pasivno čitanje — to je <em>aktivno pretraživanje</em>. Svaki od 3 teksta ima drukčiji tip pitanja, ali strategija je uvijek ista.</p>
+    <p class="prose">Reading nije pasivno čitanje — to je <em>aktivno pretraživanje</em>. Svaka od 5 skupina ima drukčiji tip zadatka, ali osnovna strategija je ista.</p>
     <div class="task-block">
       <div class="tb-head">
         <span class="tb-badge reading">READING</span>
-        <div><div class="tb-title">3-koračna strategija za svaki tekst</div><div class="tb-sub">Primijeni ovaj redoslijed za svaki od 3 reading teksta</div></div>
+        <div><div class="tb-title">3-koračna strategija za svaki tekst</div><div class="tb-sub">Primijeni ovaj redoslijed u svakoj skupini</div></div>
       </div>
       <div class="tb-body">
         <div class="steps">
@@ -531,7 +536,7 @@ a{color:inherit;text-decoration:none}
           <div class="step">
             <div class="step-num">3</div>
             <div class="step-body">
-              <div class="step-title">Scanning za odgovore <span style="font-family:var(--mono);font-size:11px;color:var(--t3)">(~10 min)</span></div>
+              <div class="step-title"><span style="font-family:var(--mono);font-size:11px;color:var(--t3)">Scanning za odgovore</span></div>
               <div class="step-desc">Za svako pitanje: tražiš ključnu riječ iz pitanja u tekstu → čitaš kontekst oko nje → odabiraš odgovor. Redoslijed pitanja = redoslijed teksta.</div>
             </div>
           </div>
@@ -543,15 +548,15 @@ a{color:inherit;text-decoration:none}
       <div class="callout-body">
         <div class="callout-title">Vremenski plan za reading</div>
         <div class="callout-text">
-          3 teksta, ~40 minuta. To je ~13 minuta po tekstu.<br>
-          Raspodijeli: <b>2 min</b> čitanje pitanja + <b>1.5 min</b> skimming + <b>9.5 min</b> odgovaranje<br>
-          Ako ostaneš zapeo na jednom pitanju — <b>označi ga i nastavi</b>. Vrati se na kraju.
+          70 minuta za 5 skupina i 40 zadataka.<br>
+          Prijedlog: povezivanje 15 min, višestruki izbor 14 min, umetanje rečenica 13 min, dva dopunjavanja po 11 min, a 6 min za prijenos odgovora na list.<br>
+          Ako zapneš na jednom pitanju — <b>označi ga i nastavi</b>. Vrati se na kraju.
         </div>
       </div>
     </div>
 
     <!-- TIPOVI ZADATAKA -->
-    <div id="sec-task-types" class="sec-label" style="margin-top:36px">// reading — tipovi zadataka na maturi</div>
+    <div id="sec-task-types" class="sec-label" style="margin-top:36px">// reading — tipovi zadataka na maturi i dodatni tipovi za vježbu</div>
     <table class="qt-table">
       <thead><tr><th>Tip zadatka</th><th>Što se traži</th><th>Strategija</th></tr></thead>
       <tbody>
@@ -566,19 +571,19 @@ a{color:inherit;text-decoration:none}
           <td style="color:var(--t2);font-size:12.5px"><b>Not Given</b> = tema se uopće ne spominje. False = direktna suprotnost. Ne brkaj Not Given i False.</td>
         </tr>
         <tr>
-          <td class="qtype">Matching Headings</td>
-          <td style="color:var(--t2)">Poveži naslove s odlomcima</td>
-          <td style="color:var(--t2);font-size:12.5px">Čitaj prvu i zadnju rečenicu svakog odlomka. Naslov = tema cijelog odlomka, ne detalj iz sredine.</td>
+          <td class="qtype">Povezivanje (na ispitu)</td>
+          <td style="color:var(--t2)">Poveži 12 pitanja ili tvrdnji s kratkim tekstovima</td>
+          <td style="color:var(--t2);font-size:12.5px">Podvuci ključne pojmove u pitanju, pa u tekstovima traži parafrazu, a ne iste riječi.</td>
         </tr>
         <tr>
-          <td class="qtype">Sentence Completion</td>
-          <td style="color:var(--t2)">Dopuni rečenicu riječima iz teksta</td>
-          <td style="color:var(--t2);font-size:12.5px">Koristiš TOČNE riječi iz teksta (ne parafraziraš). Pazi na broj riječi — ako piše "max 2 words", ne piši 3.</td>
+          <td class="qtype">Umetanje rečenica (na ispitu)</td>
+          <td style="color:var(--t2)">Vrati 6 izvađenih rečenica u tekst</td>
+          <td style="color:var(--t2);font-size:12.5px">Prati zamjenice, linkere i ponovljene pojmove oko praznine. Na kraju provjeri rečenice koje su ostale viška.</td>
         </tr>
         <tr>
-          <td class="qtype">Short Answer</td>
-          <td style="color:var(--t2)">Kratki odgovor na pitanje (1–3 words)</td>
-          <td style="color:var(--t2);font-size:12.5px">Odgovori su direktno u tekstu. Scan za ključnu riječ iz pitanja, pa traži odgovor u tom dijelu.</td>
+          <td class="qtype">Dopunjavanje teksta (na ispitu)</td>
+          <td style="color:var(--t2)">Dva teksta po 8 praznina: jednom biraš A/B/C/D, drugi put biraš iz popisa riječi</td>
+          <td style="color:var(--t2);font-size:12.5px">Odredi vrstu riječi koja nedostaje, provjeri kolokaciju i gramatiku lijevo i desno od praznine.</td>
         </tr>
       </tbody>
     </table>
@@ -587,7 +592,7 @@ a{color:inherit;text-decoration:none}
     <div class="callout callout-warn">
       <div class="callout-icon">⚠️</div>
       <div class="callout-body">
-        <div class="callout-title">Najteži zadatak: True / False / Not Given</div>
+        <div class="callout-title">Dodatna vježba: True / False / Not Given (nije na ispitu)</div>
         <div class="callout-text">
           <b>True</b> = tekst to kaže (ili direktno ili kao parafraz)<br>
           <b>False</b> = tekst kaže suprotno od tvrdnje<br>
@@ -674,7 +679,7 @@ a{color:inherit;text-decoration:none}
             <div class="step-num" style="background:var(--brit-green)">3</div>
             <div class="step-body">
               <div class="step-title">POSLIJE DRUGOG SLUŠANJA — Završna provjera</div>
-              <div class="step-desc">Provjeri spelling u sentence completion. Provjeri gramatički oblik (singular/plural, tense). Provjeri broj riječi ako je naveden limit. Ne mijenjaj odgovor bez konkretnog razloga.</div>
+              <div class="step-desc">Iskoristi završnih pet minuta za prijenos i provjeru odgovora na listu. Za svaki zadatak označi samo jednu opciju.</div>
             </div>
           </div>
         </div>
@@ -688,27 +693,27 @@ a{color:inherit;text-decoration:none}
       <tbody>
         <tr>
           <td class="qtype" style="color:var(--brit-green)">Multiple Choice</td>
-          <td style="color:var(--t2)">Odaberi točan odgovor iz 3–4 opcije</td>
-          <td style="color:var(--t2);font-size:12.5px">Čuj sve opcije. Zvučnici često spominju pogrešnu opciju pa je isprave — čekaj potvrdu.</td>
+          <td style="color:var(--t2)">Odaberi točan odgovor između 3 ponuđena (14 zadataka na ispitu)</td>
+          <td style="color:var(--t2);font-size:12.5px">Pročitaj sve opcije prije snimke. Govornici često spominju pogrešnu opciju pa je isprave — čekaj potvrdu.</td>
         </tr>
         <tr>
           <td class="qtype" style="color:var(--brit-green)">Sentence Completion</td>
-          <td style="color:var(--t2)">Popuni prazninu riječima sa snimke</td>
+          <td style="color:var(--t2)">Dodatna vježba, nije na ispitu: popuni prazninu riječima sa snimke</td>
           <td style="color:var(--t2);font-size:12.5px">Piši TOČNE riječi koje čuješ (ne parafraziraj). Pazi na limit (max 1/2/3 words). Provjeri spelling.</td>
         </tr>
         <tr>
           <td class="qtype" style="color:var(--brit-green)">Short Answer</td>
-          <td style="color:var(--t2)">Kratki odgovor na pitanje</td>
+          <td style="color:var(--t2)">Dodatna vježba, nije na ispitu: kratki odgovor na pitanje</td>
           <td style="color:var(--t2);font-size:12.5px">Odgovor je u obliku koji odgovara pitanju — "How many?" → broj, "Where?" → mjesto.</td>
         </tr>
         <tr>
           <td class="qtype" style="color:var(--brit-green)">Map / Diagram</td>
-          <td style="color:var(--t2)">Označi lokacije ili dopuni dijagram</td>
+          <td style="color:var(--t2)">Dodatna vježba, nije na ispitu: označi lokacije ili dopuni dijagram</td>
           <td style="color:var(--t2);font-size:12.5px">Unaprijed prouči dijagram. Prati smjer opisa (lijevo/desno, gore/dolje, put do lokacije).</td>
         </tr>
         <tr>
           <td class="qtype" style="color:var(--brit-green)">Matching</td>
-          <td style="color:var(--t2)">Poveži osobu/predmet s karakteristikom</td>
+          <td style="color:var(--t2)">Na ispitu: poveži 5 kratkih tekstova s tvrdnjama te 6 tvrdnji s govornicima</td>
           <td style="color:var(--t2);font-size:12.5px">Pročitaj sve opcije unaprijed. Pazi — ista osoba se može pojaviti više puta u razgovoru.</td>
         </tr>
       </tbody>
@@ -729,7 +734,7 @@ a{color:inherit;text-decoration:none}
       <div style="background:var(--bg-card);border:1px solid var(--red-border);border-radius:var(--r3);padding:14px">
         <div style="font-family:var(--mono);font-size:10px;font-weight:700;color:var(--red);margin-bottom:12px;padding-bottom:8px;border-bottom:1px solid var(--bd);letter-spacing:1.5px">LISTENING — ZAMKE</div>
         <div style="display:flex;flex-direction:column;gap:8px;font-size:12.5px;color:var(--t2);line-height:1.6">
-          <div><b style="color:var(--t1)">Prva opcija = mamac</b><br>Zvučnik kaže opciju A, pa je ispravlja — točno je B</div>
+          <div><b style="color:var(--t1)">Prva opcija = mamac</b><br>Govornik kaže opciju A, pa je ispravlja — točno je B</div>
           <div><b style="color:var(--t1)">Ista ključna riječ, kriv smisao</b><br>Čuješ "Tuesday" ali odgovor nije Tuesday</div>
           <div><b style="color:var(--t1)">Spelling greška</b><br>Sentence completion: "recieve" umjesto "receive" = netočno</div>
           <div><b style="color:var(--t1)">Previše riječi</b><br>"max 2 words" → ne piši 3, čak i ako su točne</div>
@@ -741,7 +746,7 @@ a{color:inherit;text-decoration:none}
       <div class="callout-icon">✓</div>
       <div class="callout-body">
         <div class="callout-title">Zlatno pravilo — parafraz</div>
-        <div class="callout-text">I u readingu i u listeningu, <b>točan odgovor je gotovo uvijek parafraziran</b> — ne identičan s tekstom/snimkom. Ako vidiš opciju koja doslovno kopira tekst, budi sumnjičav. Ako vidiš opciju koja znači isto drugačijim riječima — to je najvjerojatnije točno.</div>
+        <div class="callout-text">I u readingu i u listeningu, <b>točan odgovor je gotovo uvijek parafraziran</b> — ne identičan s tekstom/snimkom. Ako opcija ponavlja riječi iz teksta, provjeri i smisao: iste riječi ne znače da je točna, ali ni da je netočna. Ako vidiš opciju koja znači isto drugačijim riječima — to je najvjerojatnije točno.</div>
       </div>
     </div>
 
@@ -760,8 +765,11 @@ a{color:inherit;text-decoration:none}
 
   <!-- ═══ LAYER 2 ═══ -->
   <div class="layer" id="l2">
+    <div class="sec-label">// vježbe u formatu ispita</div>
+    ${V_POVEZIVANJE}
+    ${V_UMETANJE}
     <div class="sec-label">// kviz — strategije i zamke</div>
-    <p style="font-size:13px;color:var(--t2);font-family:var(--mono);margin-bottom:20px">Provjeri razumiješ li ključne razlike. 6 pitanja — dobij sve točno za confetti.</p>
+    <p style="font-size:13px;color:var(--t2);font-family:var(--mono);margin-bottom:20px">Provjeri razumiješ li ključne razlike. Točni odgovori imaju objašnjenje.</p>
 
     <div class="q-block" id="q1">
       <div class="q-head"><div class="q-meta">pitanje 01 · reading strategija</div><div class="q-text">Koji je TOČAN redoslijed koraka za reading zadatak?</div></div>
@@ -771,7 +779,7 @@ a{color:inherit;text-decoration:none}
         <div class="q-opt" onclick="answer(this,'q1','wrong')"><div class="q-letter">C</div>Skim teksta → čitaj pitanja → čitaj tekst od početka</div>
         <div class="q-opt" onclick="answer(this,'q1','wrong')"><div class="q-letter">D</div>Scan za ključne riječi → čitaj pitanja → odgovori</div>
       </div>
-      <div class="q-expl" id="qe1"><div class="expl-ok">✓ Točno — Uvijek prvo pitanja, pa skimming za strukturu, pa scanning za konkretne odgovore. Čitanje pitanja PRIJE teksta je ključno — inaće ne znaš što tražiš i gubljaš vrijeme.</div></div>
+      <div class="q-expl" id="qe1"><div class="expl-ok">✓ Točno — Uvijek prvo pitanja, pa skimming za strukturu, pa scanning za konkretne odgovore. Čitanje pitanja PRIJE teksta je ključno — inače ne znaš što tražiš i gubiš vrijeme.</div></div>
     </div>
 
     <div class="q-block" id="q2">
@@ -786,7 +794,7 @@ a{color:inherit;text-decoration:none}
     </div>
 
     <div class="q-block" id="q3">
-      <div class="q-head"><div class="q-meta">pitanje 03 · listening zamke</div><div class="q-text">U listening zadatku, zvučnik kaže: "We were going to meet on Monday, but actually it ended up being Tuesday." Pitanje: "When did they meet?" Koji je točan odgovor?</div></div>
+      <div class="q-head"><div class="q-meta">pitanje 03 · listening zamke</div><div class="q-text">U listening zadatku, govornik kaže: "We were going to meet on Monday, but actually it ended up being Tuesday." Pitanje: "When did they meet?" Koji je točan odgovor?</div></div>
       <div class="q-opts">
         <div class="q-opt" onclick="answer(this,'q3','wrong')"><div class="q-letter">A</div>Monday</div>
         <div class="q-opt" onclick="answer(this,'q3','correct')"><div class="q-letter">B</div>Tuesday</div>
@@ -804,18 +812,18 @@ a{color:inherit;text-decoration:none}
         <div class="q-opt" onclick="answer(this,'q4','wrong')"><div class="q-letter">C</div>the conference room</div>
         <div class="q-opt" onclick="answer(this,'q4','wrong')"><div class="q-letter">D</div>room</div>
       </div>
-      <div class="q-expl" id="qe4"><div class="expl-ok">✓ Točno — "conference room" = 2 words, unutar limita. "in the conference room" = 4 words, previše. "the conference room" = 3 words, previše. "room" = preosiromaška — nedostaje ključna informacija. Uvijek koristi maksimum dopuštenih riječi za potpun odgovor.</div></div>
+      <div class="q-expl" id="qe4"><div class="expl-ok">✓ Točno — "conference room" = 2 words, unutar limita. "in the conference room" = 4 words, previše. "the conference room" = 3 words, previše. "room" = preopćenito — nedostaje ključna informacija. Uvijek koristi maksimum dopuštenih riječi za potpun odgovor.</div></div>
     </div>
 
     <div class="q-block" id="q5">
       <div class="q-head"><div class="q-meta">pitanje 05 · reading — parafraz</div><div class="q-text">Tekst kaže: "The number of visitors declined sharply." Pitanje: "What happened to visitor numbers?" Koja opcija je TOČNA?</div></div>
       <div class="q-opts">
-        <div class="q-opt" onclick="answer(this,'q5','wrong')"><div class="q-letter">A</div>Visitor numbers declined sharply.</div>
+        <div class="q-opt" onclick="answer(this,'q5','wrong')"><div class="q-letter">A</div>Visitor numbers declined slightly.</div>
         <div class="q-opt" onclick="answer(this,'q5','correct')"><div class="q-letter">B</div>There was a significant drop in the number of visitors.</div>
         <div class="q-opt" onclick="answer(this,'q5','wrong')"><div class="q-letter">C</div>The number of visitors increased.</div>
         <div class="q-opt" onclick="answer(this,'q5','wrong')"><div class="q-letter">D</div>Visitors stopped coming altogether.</div>
       </div>
-      <div class="q-expl" id="qe5"><div class="expl-ok">✓ Točno — B je parafraz: "declined sharply" → "significant drop". A kopira tekst doslovno (to ti neće biti opcija na pravom ispitu, ali B je bolji odgovor jer pokazuje razumijevanje). C je suprotno. D je pretjerivanje ("altogether" nije u tekstu).</div></div>
+      <div class="q-expl" id="qe5"><div class="expl-ok">✓ Točno — B je parafraz: "declined sharply" → "significant drop". A mijenja jačinu: "slightly" nije "sharply". C je suprotno. D je pretjerivanje ("altogether" nije u tekstu).</div></div>
     </div>
 
     <div class="q-block" id="q6">
@@ -917,7 +925,7 @@ a{color:inherit;text-decoration:none}
         <div class="q-opt" onclick="answer(this,'q11','correct')"><div class="q-letter">C</div>weekend workshops</div>
         <div class="q-opt" onclick="answer(this,'q11','wrong')"><div class="q-letter">D</div>rooftop projects</div>
       </div>
-      <div class="q-expl" id="qe11"><div class="expl-ok">&#10003; Točno &mdash; C: <b>weekend workshops</b>. Clara kaže &quot;run weekend workshops there from the autumn.&quot; B je parafraz koji zvuči slično &mdash; SC/SA traži točne ili bliske parafaze Clarinih rije&#269;i.</div></div>
+      <div class="q-expl" id="qe11"><div class="expl-ok">&#10003; Točno &mdash; C: <b>weekend workshops</b>. Clara kaže &quot;run weekend workshops there from the autumn.&quot; B je parafraz koji zvuči slično &mdash; SC/SA traži točne ili bliske parafraze Clarinih rije&#269;i.</div></div>
     </div>
 
     <div style="background:var(--bg-card);border:1px solid var(--union-red-bd);border-radius:var(--r3);padding:14px 16px;margin:20px 0 8px">
@@ -930,7 +938,7 @@ a{color:inherit;text-decoration:none}
       </div>
     </div>
 
-discere-box">
+    <div class="discere-box">
       <div class="discere-hd"><div class="discere-hd-icon">📖</div><div class="discere-hd-text">Nastavi s Blokom 5</div></div>
       <div class="discere-body">
         <div class="discere-desc">Poglavlje 18 donosi <b>tipove reading pitanja</b> s interaktivnim vježbama na primjeru teksta.</div>
@@ -1136,13 +1144,15 @@ function navigateChapter(n){
   if(window.parent && window.parent !== window){
     window.parent.postMessage({type:'maturiraj:navigateChapter',chapter:n},'*');
   }
+}
 
 function backToList(){
   if(window.parent && window.parent !== window){
     window.parent.postMessage({type:'maturiraj:backToList'},'*');
   }
 }
-}
+
+${VJEZBE_JS}
 </script>
 
 <div class="paywall-modal" id="paywall-modal" onclick="if(event.target===this)closePaywall()" role="dialog" aria-modal="true" aria-labelledby="pw-h">

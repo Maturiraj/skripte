@@ -212,7 +212,7 @@ export function AuthorCardPuskin({context='l0'}) {
               <span className="pill p-br" style={{fontSize:10}}>{'\u201E'}naše sve{'\u201C'}</span>
               <span className="pill p-go" style={{fontSize:10}}>oneginski stih</span>
               <span className="pill p-r" style={{fontSize:10}}>suvišan čovjek</span>
-              {context==='l1'&&<div className="ac6-star">⭐ ROMANTIZAM · TEORIJA 2026</div>}
+              {context==='l1'&&<div className="ac6-star">⭐ ROMANTIZAM · TEORIJA 2027</div>}
             </div>
           </div>
         </div>
@@ -766,7 +766,7 @@ export function OnjeginOpera() {
 const ESEJ_TEZE_H06 = [
   {br:'T1',naslov:'Onjegin kao arhetip suvišnog čovjeka',tag:'SUVIŠAN ČOVJEK',
    teza:'\u201EPuškin u Onjeginu stvara prvi tip suvišnog čovjeka koji će dominirati ruskom književnošću cijelog 19. stoljeća: talentiran, obrazovan, bez svrhe — cinik koji ne može voljeti kad bi trebao.\u201C',
-   args:['Onjegin je talentiran, obrazovan ali bez cilja — čita Adama Smitha ali ne radi ništa korisnog','Arhetip koji se razvija: Pečorin (Ljermontov, 1840.) → Oblomov (Gončarov, 1859.) → Raskoljnikov (Dostojevski, H07 — obvezatno)','Za esej: paralela s Dostojevskim — obavezno poglavlje 2026'],
+   args:['Onjegin je talentiran, obrazovan ali bez cilja — čita Adama Smitha ali ne radi ništa korisnog','Arhetip koji se razvija: Pečorin (Ljermontov, 1840.) → Oblomov (Gončarov, 1859.) → Raskoljnikov (Dostojevski, H07 — obvezatno)','Za esej: paralela s Dostojevskim — obavezno poglavlje 2027'],
    scena:'Tatjana u VIII. razotkriva Onjegina: \u201Eparodija, tužna sjena\u201C — Puškinova vlastita kritika svog junaka.'},
   {br:'T2',naslov:'Tatjana Larina kao moralna vertikala',tag:'MORALNI STOŽER',
    teza:'\u201ETatjana je Puškinov uzvišeni ideal — ruska duša koja raste kroz bol i postaje moralni stožer romana. Ne iz osvete odbija — iz integriteta.\u201C',
@@ -786,7 +786,7 @@ const ESEJ_TEZE_H06 = [
    scena:'Tatjana čita Onjeginove knjige (VII.): \u201EOn je parodija.\u201C — psihološka analiza umjesto romantičarskog idealiziranja.'},
   {br:'T6',naslov:'Dosada i splin kao moderna bolest',tag:'SPLIN · MODERNITET',
    teza:'\u201EPuškin u Onjeginu dijagnosticira bezrazložnu zasićenost — splin — koji prethodi Baudelaireu i Dostojevskom. Nije melankolija Werthera niti Byronova demonska bol — to je moderni nihilizam bez uzroka.\u201C',
-   args:["Onjeginova dosada nije uzrokovana konkretnim gubitkom: on ima sve — i upravo zato ne želi ništa",'Most: Onjegin → Baudelaireov spleen (H08) → Camusov Meursault (H09) = linija moderne apatije','Za esej: paralela s Camusovim Strancem — obavezno 2026'],
+   args:["Onjeginova dosada nije uzrokovana konkretnim gubitkom: on ima sve — i upravo zato ne želi ništa",'Most: Onjegin → Baudelaireov spleen (H08) → Camusov Meursault (H09) = linija moderne apatije','Za esej: paralela s Camusovim Strancem — obavezno 2027'],
    scena:'I. poglavlje: Onjegin na balovima, u operi — zijevao čak i kad je Tatjana pjevala.'},
   {br:'T7',naslov:'Finale kao antiklimaks i otvoreni kraj',tag:'MODERNA NARACIJA',
    teza:'\u201EEvgenij Onjegin ne završava — prestaje. Puškinov otvoreni kraj je prvi u modernom romanu: bez katarze, bez morala, bez happy enda. Čitatelj ostaje s pitanjem.\u201C',
@@ -800,7 +800,7 @@ export function AccordionEsejTezeH06() {
       <style>{CSS_SC6}</style>
       <div className="box-int" style={{marginBottom:14}}>
         <div className="box-int-lbl">📌 Napomena o ispitnoj relevantnosti</div>
-        <div className="box-int-txt">Evgenij Onjegin nije obvezatno ispitno djelo 2026, ali pojavljuje se u teoriji (oneginski stih, suvišan čovjek, roman u stihovima) i kao paralela uz <strong>Dostojevskog (H07 — obvezatno)</strong>. Teze T1, T3 i T6 direktno se mogu koristiti u eseju o Dostojevskom.</div>
+        <div className="box-int-txt">Evgenij Onjegin nije obvezatno ispitno djelo 2027, ali pojavljuje se u teoriji (oneginski stih, suvišan čovjek, roman u stihovima) i kao paralela uz <strong>Dostojevskog (H07 — obvezatno)</strong>. Teze T1, T3 i T6 direktno se mogu koristiti u eseju o Dostojevskom.</div>
       </div>
       <div className="sc6s">
         {ESEJ_TEZE_H06.map((t,idx)=>(

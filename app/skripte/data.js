@@ -1,5 +1,6 @@
 import { HRV_POGAVLJA_META } from './data/hrv-components/index'
 import { CHAPTER_LIST } from './data/hrv-components/chapters'
+import { ETIKA_POGLAVLJA } from './data/etika/meta'
 
 export const SKRIPTE = [
   // ── OBVEZNI ────────────────────────────────────────────
@@ -456,11 +457,7 @@ export const SKRIPTE = [
       {
         id: "V",
         label: "Jedinstvenoj razini",
-        poglavlja: [
-          { naziv: "Temelji etike", teme: ["Što je etika", "Moralne norme", "Savjest"] },
-          { naziv: "Etički sustavi", teme: ["Etika vrline", "Deontologija", "Utilitarizam", "Diskursna etika"] },
-          { naziv: "Primijenjena etika", teme: ["Bioetika", "Ekološka etika", "Medijska etika", "Poslovna etika"] },
-        ],
+        poglavlja: ETIKA_POGLAVLJA.map((p) => ({ naziv: p.naslov, teme: [p.opis] })),
       },
     ],
   },

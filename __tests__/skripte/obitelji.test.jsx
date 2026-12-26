@@ -1,5 +1,6 @@
 // @vitest-environment happy-dom
 // Četiri obitelji predmeta i skripta koja iz podataka izrađuje predmet.
+import { readdirSync, readFileSync } from 'node:fs'
 import { cleanup, fireEvent, render, screen, within } from '@testing-library/react'
 import { afterEach, beforeEach, describe, expect, it } from 'vitest'
 import Skripta from '@/app/skripte/wiewers/lekcija/Skripta'
@@ -8,7 +9,7 @@ import PrvoPoglavlje from '@/app/skripte/wiewers/lekcija/PrvoPoglavlje'
 import { lekcija } from '@/app/skripte/pristup/lekcija'
 import { kontrast, pregledajTemu, urediKartice } from '@/app/skripte/wiewers/lekcija/tema'
 import { ponavljanja, pregledajPoglavlje, pregledajPredmet, pregledajZajednicke, zabranjeneTvrdnje } from '@/app/skripte/wiewers/lekcija/provjera'
-import { csv, datoteke, imaPrikaz, prikaz, pristup, razradi, upisiPopis, upisiPrikaz } from '@/app/skripte/wiewers/lekcija/napravi.mjs'
+import { csv, datoteke, imaPrikaz, prikaz, pristup, prvi, razradi, upisiPopis, upisiPrikaz } from '@/app/skripte/wiewers/lekcija/napravi.mjs'
 import jezici from './primjeri/jezici'
 import racunski from './primjeri/racunski'
 import drustveni from './primjeri/drustveni'
@@ -115,16 +116,25 @@ describe('tema predmeta', () => {
 describe('pristup', () => {
   const razine = [{ predmet: predmet('drustveni', { razina: 'A' }), ucitaj: { 'poglavlje-01': async () => ({ ...drustveni, slike: { x: () => null } }) } }]
   it('gostu daje cijelo prvo poglavlje u obliku koji može poslati poslužitelj', async () => {
-    const p = lekcija(razine), o = await p.ucitajPrvo()
+    const Prikaz = props => <PrvoPoglavlje {...props} ucitaj={razine[0].ucitaj} />
+    const p = lekcija(razine, Prikaz), { Prikaz: P, ...o } = await p.ucitajPrvo()
+    expect(P).toBe(Prikaz)
     expect(p.poglavlja).toEqual([{ id: 'poglavlje-01', naslov: 'Podjela vlasti', opis: 'opis', level: 'A', razina: 'A razina' }])
     expect(p.prvo).toBe(p.poglavlja[0])
     expect(JSON.parse(JSON.stringify(o))).toEqual(o)
-    render(<PrvoPoglavlje predmet={o.predmet} poglavlje={o.lekcija} />)
+    render(<P predmet={o.predmet} poglavlje={o.lekcija} />)
     expect(screen.getByRole('heading', { level: 1, name: 'Podjela vlasti' })).toBeTruthy()
     expect(screen.queryByRole('button', { name: /Sva poglavlja/ })).toBeNull()
   })
   it('datoteka pristupa nastaje iz istih razina', () => {
-    expect(pristup(['nje-a', 'nje-b'])).toContain('lekcija([{ predmet: NJEA, ucitaj: NJEA_UCITAJ }, { predmet: NJEB, ucitaj: NJEB_UCITAJ }])')
+    const kod = pristup('nje', ['nje-a', 'nje-b'])
+    expect(kod).toContain('lekcija([{ predmet: NJEA, ucitaj: NJEA_UCITAJ }, { predmet: NJEB, ucitaj: NJEB_UCITAJ }], Prikaz)')
+    expect(kod).toContain("import Prikaz from '../wiewers/nje/PrvoNje'")
+    expect(prvi(['nje-a', 'nje-b'])).toContain("from '../../data/nje-a/poglavlja'")
+  })
+  it('zajednički prikaz ne slaže putanju uvoza od varijable, jer to ruši produkcijski build', () => {
+    const mapa = 'app/skripte/wiewers/lekcija/'
+    for (const f of readdirSync(mapa).filter(f => /\.jsx?$/.test(f))) expect(readFileSync(mapa + f, 'utf8')).not.toMatch(/import\(\s*`/)
   })
 })
 

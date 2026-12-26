@@ -55,7 +55,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
       <input type="email" id="fb-email" class="modal-input" placeholder="tvoj@email.hr" autocomplete="email">
 
       <button type="submit" class="modal-submit" id="fb-submit" style="width:100%;margin-top:14px">Pošalji →</button>
-      <div class="modal-small" style="margin-top:10px">Tvoj e-mail čuvamo samo za odgovor. Ne šaljemo ništa drugo.</div>
+      <div class="modal-small" style="margin-top:10px">Poruka se šalje iz tvojeg programa za e-poštu na maturirajgreske@gmail.com.</div>
     </form>
   </div>
 </div>
@@ -135,32 +135,32 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
   <a class="sb-item" data-code="h27" href="/skripte/hrv/h27"><span class="sb-dot"></span>H27 · Školski esej</a>
   <a class="sb-item" data-code="h28" href="/skripte/hrv/h28"><span class="sb-dot"></span>H28 · Sažetak</a>
 
-  <!-- ══ DODATNO — obvezatna djela (deep-dive za esej 2026 + čitanje) ══ -->
+  <!-- ══ DODATNO — obvezatna djela (deep-dive za esej 2027 + čitanje) ══ -->
   <div class="sb-era sb-era-d">// Dodatno · obvezatna djela</div>
   <div class="sb-d-meta">Deep-dive za esej (30 bod) + čitanje (20 bod)</div>
 
   <a class="sb-item sb-d" data-code="d01" href="/skripte/hrv"><span class="sb-dot"></span>D01 · Sofoklo · Antigona</a>
-  <a class="sb-item sb-d" data-code="d02" data-star="2026" href="/skripte/hrv"><span class="sb-dot"></span>D02 · Petrarca · izbor</a>
-  <a class="sb-item sb-d" data-code="d03" href="/skripte/hrv"><span class="sb-dot"></span>D03 · Shakespeare · Hamlet</a>
-  <a class="sb-item sb-d" data-code="d04" data-star="2026" href="/skripte/hrv"><span class="sb-dot"></span>D04 · Calderón · Život je san</a>
+  <a class="sb-item sb-d" data-code="d02" href="/skripte/hrv"><span class="sb-dot"></span>D02 · Petrarca · izbor</a>
+  <a class="sb-item sb-d" data-code="d03" data-star="2027" href="/skripte/hrv"><span class="sb-dot"></span>D03 · Shakespeare · Hamlet</a>
+  <a class="sb-item sb-d" data-code="d04" href="/skripte/hrv"><span class="sb-dot"></span>D04 · Calderón · Život je san</a>
   <a class="sb-item sb-d" data-code="d05" href="/skripte/hrv"><span class="sb-dot"></span>D05 · Molière · Škrtac</a>
-  <a class="sb-item sb-d" data-code="d06" data-star="2026" href="/skripte/hrv"><span class="sb-dot"></span>D06 · Goethe · Werther</a>
-  <a class="sb-item sb-d" data-code="d07" href="/skripte/hrv"><span class="sb-dot"></span>D07 · Dostojevski · Zločin i kazna</a>
+  <a class="sb-item sb-d" data-code="d06" href="/skripte/hrv"><span class="sb-dot"></span>D06 · Goethe · Werther</a>
+  <a class="sb-item sb-d" data-code="d07" data-star="2027" href="/skripte/hrv"><span class="sb-dot"></span>D07 · Dostojevski · Zločin i kazna</a>
   <a class="sb-item sb-d" data-code="d08" href="/skripte/hrv"><span class="sb-dot"></span>D08 · Kafka · Preobražaj</a>
-  <a class="sb-item sb-d" data-code="d09" href="/skripte/hrv"><span class="sb-dot"></span>D09 · Camus · Stranac</a>
+  <a class="sb-item sb-d" data-code="d09" data-star="2027" href="/skripte/hrv"><span class="sb-dot"></span>D09 · Camus · Stranac</a>
   <a class="sb-item sb-d" data-code="d10" href="/skripte/hrv"><span class="sb-dot"></span>D10 · Baudelaire · Cvjetovi zla</a>
-  <a class="sb-item sb-d" data-code="d11" href="/skripte/hrv"><span class="sb-dot"></span>D11 · Držić · Novela od Stanca</a>
+  <a class="sb-item sb-d" data-code="d11" data-star="2027" href="/skripte/hrv"><span class="sb-dot"></span>D11 · Držić · Novela od Stanca</a>
   <a class="sb-item sb-d" data-code="d12" href="/skripte/hrv"><span class="sb-dot"></span>D12 · Marulić · Judita</a>
   <a class="sb-item sb-d" data-code="d13" href="/skripte/hrv"><span class="sb-dot"></span>D13 · Gundulić · Dubravka</a>
   <a class="sb-item sb-d" data-code="d14" href="/skripte/hrv"><span class="sb-dot"></span>D14 · Mažuranić · Smail-aga</a>
   <a class="sb-item sb-d" data-code="d15" href="/skripte/hrv"><span class="sb-dot"></span>D15 · Šenoa · Prijan Lovro</a>
-  <a class="sb-item sb-d" data-code="d16" data-star="2026" href="/skripte/hrv"><span class="sb-dot"></span>D16 · Novak · Posljednji Stipančići</a>
+  <a class="sb-item sb-d" data-code="d16" href="/skripte/hrv"><span class="sb-dot"></span>D16 · Novak · Posljednji Stipančići</a>
   <a class="sb-item sb-d" data-code="d17" href="/skripte/hrv"><span class="sb-dot"></span>D17 · Kranjčević · poezija</a>
-  <a class="sb-item sb-d" data-code="d18" href="/skripte/hrv"><span class="sb-dot"></span>D18 · Matoš · izbor</a>
+  <a class="sb-item sb-d" data-code="d18" data-star="2027" href="/skripte/hrv"><span class="sb-dot"></span>D18 · Matoš · izbor</a>
   <a class="sb-item sb-d" data-code="d19" href="/skripte/hrv"><span class="sb-dot"></span>D19 · Nazor · poezija</a>
-  <a class="sb-item sb-d" data-code="d20" href="/skripte/hrv"><span class="sb-dot"></span>D20 · Šimić · poezija</a>
-  <a class="sb-item sb-d active" data-code="d21" data-star="2026" href="/skripte/hrv"><span class="sb-dot"></span>D21 · Krleža · Glembajevi</a>
-  <a class="sb-item sb-d" data-code="d22" data-star="2026" href="/skripte/hrv"><span class="sb-dot"></span>D22 · Marinković · Kiklop</a>
+  <a class="sb-item sb-d" data-code="d20" data-star="2027" href="/skripte/hrv"><span class="sb-dot"></span>D20 · Šimić · poezija</a>
+  <a class="sb-item sb-d active" data-code="d21" href="/skripte/hrv"><span class="sb-dot"></span>D21 · Krleža · Glembajevi</a>
+  <a class="sb-item sb-d" data-code="d22" href="/skripte/hrv"><span class="sb-dot"></span>D22 · Marinković · Kiklop</a>
 
   <div class="sb-footer" id="sb-footer">
     <span id="sb-footer-pos">16 / 28</span> · <span id="sb-footer-title">krleža · glembajevi</span>
@@ -185,7 +185,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
   <!-- COUNTDOWN + ACTIONS -->
   <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:20px">
     <div class="countdown" style="margin-bottom:0">
-      ⏳ Do ispita HRV: <strong id="cd-days">—</strong> dana &nbsp;<span style="font-size:9px;color:var(--t3)">(15. 6. 2026.)</span>
+      ⏳ Do ispita HRV: <strong id="cd-days">—</strong> dana &nbsp;<span style="font-size:9px;color:var(--t3)">(16. 6. 2027.)</span>
     </div>
     <button class="fcb" onclick="window.print()" style="font-size:10px" title="Print / PDF (Ctrl+P)">🖨 Print</button>
     <button class="fcb" onclick="navigator.share?navigator.share({title:'H16 · Krleža · Glembajevi',url:window.location.href}):navigator.clipboard.writeText(window.location.href)" style="font-size:10px" title="Podijeli">📤 Dijeli</button>
@@ -199,13 +199,13 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
     <div class="hero-chapter">H16 &nbsp;·&nbsp; Hrvatska književnost &nbsp;·&nbsp; Moderna (20. st.) · Deep-dive</div>
     <h1 class="hero-title">Miroslav Krleža<br><span>i Gospoda Glembajevi</span></h1>
     <p class="hero-sub">
-      <strong>Najveći hrvatski dramatičar 20. st. i njegov vrhunac.</strong> Krležina drama <em>Gospoda Glembajevi</em> (1928., HNK 1929.) — psihološko-socijalna drama o propasti agramerske patricijske obitelji u jednoj noći 1913. Klasično jedinstvo mjesta, vremena, radnje. <strong>★ ispitno djelo za maturu 2026.</strong>
+      <strong>Najveći hrvatski dramatičar 20. st. i njegov vrhunac.</strong> Krležina drama <em>Gospoda Glembajevi</em> (1928., HNK 1929.) — psihološko-socijalna drama o propasti agramerske patricijske obitelji u jednoj noći 1913. Klasično jedinstvo mjesta, vremena, radnje. <strong>★ obvezatno djelo za čitanje 2027.</strong>
     </p>
     <div class="hero-chips">
       <span class="hchip br">▶ H16 deep-dive</span>
       <span class="hchip go">🎭 Glembajevi 1928.</span>
       <span class="hchip te">🏛 Krležino doba</span>
-      <span class="hchip pa">★ ispitno djelo 2026</span>
+      <span class="hchip pa">★ obvezatno djelo za čitanje 2027</span>
       <span class="hchip re">📚 Hrv. moderna</span>
     </div>
   </header>
@@ -239,7 +239,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
     <div class="tags">
       <span class="pill p-pa">Miroslav Krleža</span>
       <span class="pill p-br">Gospoda Glembajevi 1928.</span>
-      <span class="pill p-go">★ ispitno djelo 2026</span>
+      <span class="pill p-go">★ obvezatno djelo za čitanje 2027</span>
       <span class="pill p-t">Drama u 3 čina</span>
       <span class="pill p-r">Hrvatska moderna</span>
     </div>
@@ -248,7 +248,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
     <div class="soft-hint">
       <div class="soft-hint-ico">💡</div>
       <div class="soft-hint-body">
-        Tema <b>Miroslav Krleža / Gospoda Glembajevi</b> pojavila se na MAT 2024. i MAT 2025. — <b>ispitno djelo 2026. (∼17% vjerojatnost)</b> — Leone, Ignjat i lik kao tragik su ključne esejske točke.
+        Tema <b>Miroslav Krleža / Gospoda Glembajevi</b> pojavila se na MAT 2024. i MAT 2025. — <b>obvezatno djelo za čitanje 2027.</b>, ali nije među šest djela za esej — Leone, Ignjat i lik kao tragik ključne su točke.
       </div>
     </div>
 
@@ -905,7 +905,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
       <div class="tl-event"><div class="tl-year">1914.</div><div class="tl-title">Bijeg u Srbiju, povratak u Zagreb</div><div class="tl-desc">Pokušaj prebjega u srpsku vojsku tijekom Balkanskog rata. Vraća se. Mobiliziran u 1. svj. ratu — boravi na fronti.</div></div>
       <div class="tl-event"><div class="tl-year">1914.–1925.</div><div class="tl-title">Simbolističko-ekspresionistička faza (ciklus legendi)</div><div class="tl-desc">Drame: <em>Legenda, Maskerata, Kraljevo, Kristofor Kolumbo, Michelangelo Buonarroti, Adam i Eva</em>. Avangardni eksperiment s formom.</div></div>
       <div class="tl-event"><div class="tl-year">1922.–1932.</div><div class="tl-title">Ekspresionističko-realistička faza (ratni ciklus)</div><div class="tl-desc">Drame: <em>Galicija</em> (kasnije <em>U logoru</em>), <em>Vučjak, Golgota</em>. Tema: ratna trauma, raspad sustava.</div></div>
-      <div class="tl-event milestone"><div class="tl-year">1928.</div><div class="tl-title">★ GOSPODA GLEMBAJEVI objavljeni (DHK)</div><div class="tl-desc">„Drama u tri čina iz života jedne agramerske patricijske obitelji". <strong>Prva Krležina psihološko-realistička drama.</strong> ispitno djelo 2026.</div></div>
+      <div class="tl-event milestone"><div class="tl-year">1928.</div><div class="tl-title">★ GOSPODA GLEMBAJEVI objavljeni (DHK)</div><div class="tl-desc">„Drama u tri čina iz života jedne agramerske patricijske obitelji". <strong>Prva Krležina psihološko-realistička drama.</strong> obvezatno djelo za čitanje 2027.</div></div>
       <div class="tl-event milestone"><div class="tl-year">1929.</div><div class="tl-title">★ Praizvedba u HNK 14. veljače 1929.</div><div class="tl-desc">Režija: A. Verli. Velik kazališni uspjeh — drama postaje klasik hrv. dramske scene.</div></div>
       <div class="tl-event"><div class="tl-year">1928.–1931.</div><div class="tl-title">Glembajevski ciklus dovršen</div><div class="tl-desc">3 drame: <em>Gospoda Glembajevi</em> (1928.), <em>U agoniji</em> (1928.), <em>Leda</em> (1931.) + 11 novela o Glembajevima.</div></div>
       <div class="tl-event"><div class="tl-year">1932.</div><div class="tl-title">Povratak Filipa Latinovicza</div><div class="tl-desc">Najvažniji Krležin roman. Tema: intelektualac koji se vraća u rodni kraj. Ekspresionistička proza.</div></div>
@@ -1127,23 +1127,23 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
       <div class="sc">
         <span class="sc-ico hchip te">D22</span>
         <div class="sc-name">H16 → D22 (Marinković · Kiklop)</div>
-        <div class="sc-desc">Marinković piše nakon Krleže (1965.). Kiklop = <em>neuklopljeni intelektualac</em> kao Leone. Oba esejska djela 2026. <strong>Komparacija na maturi vrlo vjerojatna.</strong></div>
+        <div class="sc-desc">Marinković piše nakon Krleže (1965.). Kiklop = <em>neuklopljeni intelektualac</em> kao Leone. Oba su obvezatna djela za čitanje 2027.</div>
       </div>
       <div class="sc">
         <span class="sc-ico hchip pa">D16</span>
         <div class="sc-name">H16 ↔ D16 (Novak · Posljednji Stipančići)</div>
-        <div class="sc-desc">Stipančići (1899.) su prethodnik Glembajevih — <strong>obje propast hrv. građanskih obitelji</strong>. ispitno djelo 2026. Krleža razvija ono što Novak započinje.</div>
+        <div class="sc-desc">Stipančići (1899.) su prethodnik Glembajevih — <strong>obje propast hrv. građanskih obitelji</strong>. obvezatno djelo za čitanje 2027. Krleža razvija ono što Novak započinje.</div>
       </div>
     </div>
 
-    <!-- SEC 11b: Marinković / Kiklop — ispitno djelo 2026 -->
-    <div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">11b · Ranko Marinković i Kiklop — ispitno djelo 2026 ★</div><div class="sec-line"></div></div>
+    <!-- SEC 11b: Marinković / Kiklop — obvezatno djelo za čitanje 2027 -->
+    <div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">11b · Ranko Marinković i Kiklop — obvezatno djelo za čitanje 2027 ★</div><div class="sec-line"></div></div>
 
     <div class="box-warn">
       <div class="bw-ico">⚠️</div>
       <div class="bw-body">
-        <div class="bw-title">Kiklop je 2026. obvezatno ispitno djelo — istu važnost ima kao i Glembajevi</div>
-        <div class="bw-txt">NCVVO katalog 2025./2026. navodi i <strong>Gospodu Glembajeve</strong> (Krleža) i <strong>Kiklop</strong> (Marinković) kao obvezatna ispitna djela. Komparacija između dva hrv. intelektualca koji ne mogu djelovati (<em>Leone vs. Melkior</em>) je najvjerojatniji tip esejskog zadatka koji kombinira ta dva djela.</div>
+        <div class="bw-title">Kiklop je 2027. obvezatno djelo za čitanje, kao i Glembajevi</div>
+        <div class="bw-txt">NCVVO katalog 2026./2027. navodi i <strong>Gospodu Glembajeve</strong> (Krleža) i <strong>Kiklop</strong> (Marinković) kao obvezatna djela za cjelovito čitanje. Nijedno nije među šest djela za esej 2027. Komparacija između dva hrv. intelektualca koji ne mogu djelovati (<em>Leone vs. Melkior</em>) dobra je vježba za razumijevanje obaju djela.</div>
       </div>
     </div>
 
@@ -1284,7 +1284,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
           <tr><td>Tko je uzor Krleži?</td><td><strong>Henrik Ibsen</strong> — skandinavska dramaturgija</td></tr>
           <tr><td>Kako drama završava?</td><td>Leone ubije barunicu Castelli škarama. „Cvrkut ptica u vrtu."</td></tr>
           <tr><td>Što je Barboczyjeva legenda?</td><td>Prvi Glembay ubio kranjskog zlatara → svi Glembajevi prokleti („ubojice i varalice")</td></tr>
-          <tr><td>ispitno djelo 2026?</td><td><strong>★ DA</strong> — ispitno djelo za maturu</td></tr>
+          <tr><td>obvezatno djelo za čitanje 2027?</td><td><strong>★ DA</strong> — nije među šest djela za esej</td></tr>
         </tbody>
       </table>
     </div>
@@ -1339,8 +1339,8 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
       <div class="sc-desc">Krleža utječe na cijelu generaciju nakon: <strong>Marinković, Šoljan, Slamnig, Mihalić, Kovač</strong>. Njegov esejistički stil i kritička oštrina postaju model za hrv. modernu prozu i dramu.</div>
     </div>
     <div class="sc">
-      <div class="sc-name">📖 Glembajevi na maturi 2026.</div>
-      <div class="sc-desc"><strong>★ ispitno djelo</strong>. Može doći kao: (1) ulomak za analizu (I. čin Leone-Angelika, II. čin sukob s ocem, III. čin ubojstvo barunice), (2) pitanja o strukturi/likovima/temama, (3) <strong>školski esej</strong> s gotovim tezama (vidi Tab 2).</div>
+      <div class="sc-name">📖 Glembajevi na maturi 2027.</div>
+      <div class="sc-desc"><strong>★ obvezatno čitanje</strong>. Može doći kao: (1) ulomak za analizu (I. čin Leone-Angelika, II. čin sukob s ocem, III. čin ubojstvo barunice), (2) pitanja o strukturi/likovima/temama, (3) usporedba s drugim djelom (teze za vježbu: Tab 2).</div>
     </div>
 
     <div class="box-key">
@@ -1373,13 +1373,13 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
     </div>
 
     <!-- SEC 18: Marinković / Kiklop -->
-    <div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">18 · Ranko Marinković / Kiklop — 2026. ispitno djelo ★</div><div class="sec-line"></div></div>
+    <div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">18 · Ranko Marinković / Kiklop — 2027. obvezatno djelo za čitanje ★</div><div class="sec-line"></div></div>
 
     <div class="box-warn">
       <div class="bw-ico">⚠️</div>
       <div class="bw-body">
-        <div class="bw-title">VISOK RIZIK — 2026. ispitno djelo</div>
-        <div class="bw-txt">Kiklop je ispitno djelo za maturu 2026. (~17% vjerojatnost esejskog zadatka = 30 bodova). Deep dive ostaje u <b>D22 · Marinković · Kiklop</b> — ova sekcija daje teorijski minimum za H16.</div>
+        <div class="bw-title">Obvezatno djelo za čitanje 2027.</div>
+        <div class="bw-txt">Kiklop je obvezatno djelo za čitanje 2027. Nije među šest djela za esej. Deep dive ostaje u <b>D22 · Marinković · Kiklop</b> — ova sekcija daje teorijski minimum za H16.</div>
       </div>
     </div>
 
@@ -1395,7 +1395,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
     <div class="sc-grid">
       <div class="sc">
         <span class="sc-ico si-go">VS KRLEŽA</span>
-        <div class="sc-name">Marinković ↔ Krleža — oba obvezatna 2026.</div>
+        <div class="sc-name">Marinković ↔ Krleža — oba obvezatna 2027.</div>
         <div class="sc-desc">Krleža piše o <em>raspadu patricijske klase</em> (1913.); Marinković piše o <em>raspadu intelektualca u ratu</em> (1941.). Oba imaju protagonista koji ne može pobjeći od svoje okoline. <b>Komparativni esej Krleža + Marinković = snažna kombinacija.</b></div>
       </div>
       <div class="sc">
@@ -1405,22 +1405,22 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
       </div>
       <div class="sc">
         <span class="sc-ico si-t">NCVVO STATUS</span>
-        <div class="sc-name">Kiklop na maturi 2026.</div>
-        <div class="sc-desc">★ <strong>ispitno djelo 2026.</strong> (D22). Može doći kao: (1) ulomak za analizu, (2) pitanje o liku, temama, žanru, (3) školski esej — puna obrada u <b>D22 · Marinković · Kiklop</b>.</div>
+        <div class="sc-name">Kiklop na maturi 2027.</div>
+        <div class="sc-desc">★ <strong>obvezatno djelo za čitanje 2027.</strong> (D22). Može doći kao: (1) ulomak za analizu, (2) pitanje o liku, temama, žanru, (3) usporedba s drugim djelom — puna obrada u <b>D22 · Marinković · Kiklop</b>.</div>
       </div>
     </div>
 
-    <!-- SEC 19: Hrvatska moderna — pisci 2026. -->
-    <div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">19 · Hrvatska moderna i avangarda — pisci obvezatni 2026.</div><div class="sec-line"></div></div>
+    <!-- SEC 19: Hrvatska moderna — pisci 2027. -->
+    <div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">19 · Hrvatska moderna i avangarda — pisci obvezatni 2027.</div><div class="sec-line"></div></div>
 
     <div class="box-int">
-      <div class="box-int-lbl">📚 4 pisca hrv. moderne/avangarde — svi obvezatni 2026.</div>
-      <div class="box-int-txt">NCVVO 2026. uključuje 4 hrv. pisca iz moderne i avangarde kao <b>esejska i čitaćka djela</b>. Deep dive u D-seriji, ovdje minimum za teorijsku orjentaciju.</div>
+      <div class="box-int-lbl">📚 4 pisca hrv. moderne/avangarde — svi obvezatni 2027.</div>
+      <div class="box-int-txt">NCVVO 2027. uključuje 4 hrv. pisca iz moderne i avangarde kao <b>obvezatna djela za čitanje</b>. Deep dive u D-seriji, ovdje minimum za teorijsku orijentaciju.</div>
     </div>
 
     <div class="tbl-wrap">
       <table class="tbl">
-        <thead><tr><th>Autor · god.</th><th>Stil / epoha</th><th>Ključno djelo 2026.</th><th>2 ključna motiva</th></tr></thead>
+        <thead><tr><th>Autor · god.</th><th>Stil / epoha</th><th>Ključno djelo 2027.</th><th>2 ključna motiva</th></tr></thead>
         <tbody>
           <tr><td><strong>A. G. Matoš</strong><br>1873.–1914.</td><td>Hrv. moderna · impresionizam · simbolizam</td><td><em>Novele</em> (D18) — Camao, Moći ću, Cvijet sa raskršća</td><td>Melankolija + nemogućnost povratka</td></tr>
           <tr><td><strong>S. S. Kranjčević</strong><br>1865.–1908.</td><td>Hrv. moderna · rodoljubna i socijalna lirika</td><td><em>Poezija</em> (D17) — Radniku, Moja molitva, Lucifer</td><td>Socijalna pravda + metafizički bunt</td></tr>
@@ -1441,7 +1441,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
       <div class="box-signal-lbl">🌍 EUROPSKA PARALELA — moderna i ekspresionizam (→ H08)</div>
       <div class="box-signal-txt">
         Europska moderna (Kafka, Joyce, Proust, 1890.–1940.) i <strong>hrvatska moderna/ekspresionizam</strong> su isti kulturni trenutak. Krleža je čitao Ibsena, Strindberga, Nietzschea — iste autore koji oblikuju Kafku. Gregor Samsa (Preobražaj) i Leone Glembay (Gospoda Glembajevi) dijele istu temu: <em>raspad identiteta u obitelji koja guši</em>.<br><br>
-        <b>Za komparativni esej:</b> Kafka (2026. obvezno) + Krleža ili Marinković = snažna kombinacija. Kafka i europska moderna u detalje: <b>H08 · Moderna</b>.
+        <b>Za komparativni esej:</b> Kafka (2027. obvezno) + Krleža ili Marinković = snažna kombinacija. Kafka i europska moderna u detalje: <b>H08 · Moderna</b>.
       </div>
     </div>
 
@@ -1774,7 +1774,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
 
   <div class="layer" id="l2" role="tabpanel" tabindex="0">
     <div class="tags">
-      <span class="pill p-go">★ ispitno djelo 2026</span>
+      <span class="pill p-go">★ obvezatno djelo za čitanje 2027</span>
       <span class="pill p-br">Školski esej</span>
       <span class="pill p-te">3 razine čitanja</span>
       <span class="pill p-pa">Scanner ulomka</span>
@@ -1785,9 +1785,9 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
     <div class="box-warn" style="margin-bottom:20px;display:flex;gap:14px;align-items:flex-start">
       <div class="bw-ico">★</div>
       <div class="bw-body">
-        <div class="bw-title">Gospoda Glembajevi — ispitno djelo za maturu 2026.</div>
+        <div class="bw-title">Gospoda Glembajevi — obvezatno djelo za čitanje 2027.</div>
         <div class="bw-txt">
-          <strong>Ovo djelo je na popisu 21 djela za školski esej.</strong> Znači: može doći kao (1) <strong>tema školskog eseja</strong> u III. cjelini (Pisanje školskog eseja), (2) ulomak za analizu u I. cjelini, (3) pitanja o likovima/strukturi/temama u II. cjelini. <br><br>
+          <strong>Djelo je obvezatno za cjelovito čitanje, ali nije među šest djela za školski esej 2027.</strong> Može doći kao ulomak u I. cjelini, s pitanjima o likovima, strukturi i temama. Teze u nastavku služe za razumijevanje djela i vježbu pisanja. <br><br>
           Ovaj Tab daje ti: <strong>(1) 5 gotovih teza za esej</strong>, (2) struktura eseja + model eseja, (3) Scanner ulomka, (4) 3 razine čitanja, (5) Strategija ulomka, (6) 20 Q&A, (7) Komparacije, (8) 5 grešaka, (9) Checklist.
         </div>
       </div>
@@ -1809,7 +1809,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
     <div class="alat-pane on" id="at0">
       <div class="alat-card">
         <h4>📝 Školski esej o Glembajevima — kompletna priprema</h4>
-        <p>Glembajevi su <strong>ispitno djelo 2026</strong>. U ovom alatu imaš: <em>5 gotovih teza</em>, <em>strukturu školskog eseja</em>, i <em>model eseja</em> kao referencu.</p>
+        <p>Glembajevi su <strong>obvezatno djelo za čitanje 2027</strong>. U ovom alatu imaš: <em>5 gotovih teza</em>, <em>strukturu školskog eseja</em>, i <em>model eseja</em> kao referencu.</p>
       </div>
 
       <!-- 5 GOTOVIH TEZA -->
@@ -1860,7 +1860,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
       </div>
 
       <!-- STRUKTURA ESEJA -->
-      <div class="sec-hdr" style="margin-top:20px"><div class="sec-line"></div><div class="sec-badge">Struktura školskog eseja (min. 350 riječi)</div><div class="sec-line"></div></div>
+      <div class="sec-hdr" style="margin-top:20px"><div class="sec-line"></div><div class="sec-badge">Struktura školskog eseja (najmanje 440 riječi)</div><div class="sec-line"></div></div>
 
       <div class="tbl-wrap">
         <table class="tbl">
@@ -1868,7 +1868,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
           <tbody>
             <tr>
               <td><strong>UVOD</strong><br>~15%</td>
-              <td>50-70 rij.</td>
+              <td>60–80 rij.</td>
               <td>
                 1. Kontekst (Krleža, moderna/avangarda, 1928., HNK 1929.)<br>
                 2. Kratak opis djela (drama u 3 čina, jedna noć, palača Glembay)<br>
@@ -1877,18 +1877,18 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
             </tr>
             <tr>
               <td><strong>RAZRADA</strong><br>~70%</td>
-              <td>240-280 rij.</td>
+              <td>320–380 rij.</td>
               <td>
                 3 argumentativna odsjeka:<br>
                 <strong>1.</strong> Teza + dokaz iz djela (citat, lik, situacija) + komentar<br>
                 <strong>2.</strong> Teza + dokaz + komentar<br>
                 <strong>3.</strong> Teza + dokaz + komentar<br>
-                (Svaki odsjek 80-90 riječi)
+                (Svaki odsjek 105–125 riječi)
               </td>
             </tr>
             <tr>
               <td><strong>ZAKLJUČAK</strong><br>~15%</td>
-              <td>50-70 rij.</td>
+              <td>60–80 rij.</td>
               <td>
                 1. Sažetak argumenata<br>
                 2. Šira refleksija (suvremeno značenje, univerzalna dimenzija)<br>
@@ -2071,7 +2071,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
             <tr><td>Koji je glavni kontrast?</td><td>Privid (bogatstvo, ljepota, moć) ↔ Istina (laž, krađa, ubojstvo)</td></tr>
             <tr><td>Ključna Leoneova izjava?</td><td>„Od prvog dana... ne radim drugo nego se borim protiv Glembaya u sebi" (I. čin)</td></tr>
             <tr><td>Zadnja rečenica drame?</td><td>„Cvrkut ptica u vrtu." (metafizička ravnodušnost prirode)</td></tr>
-            <tr><td>ispitno djelo 2026?</td><td><strong>★ DA</strong> — ispitno djelo</td></tr>
+            <tr><td>obvezatno djelo za čitanje 2027?</td><td><strong>★ DA</strong> — nije među šest djela za esej</td></tr>
           </tbody>
         </table>
       </div>
@@ -2094,12 +2094,12 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
             </tr>
             <tr>
               <td><strong>Novak · Posljednji Stipančići</strong> (1899., D16)</td>
-              <td>Propast hrv. građanske obitelji, realistička analiza, austrougarski kontekst; <strong>ispitno djelo 2026.</strong></td>
+              <td>Propast hrv. građanske obitelji, realistička analiza, austrougarski kontekst; <strong>obvezatno djelo za čitanje 2027.</strong></td>
               <td>Stipančići = postupno propadanje kroz roman; Glembajevi = koncentrirano u jednu noć kroz dramu</td>
             </tr>
             <tr>
               <td><strong>Marinković · Kiklop</strong> (1965., D22)</td>
-              <td>Intelektualac-autsajder, nemogućnost uklapanja, kritika društva; <strong>ispitno djelo 2026.</strong></td>
+              <td>Intelektualac-autsajder, nemogućnost uklapanja, kritika društva; <strong>obvezatno djelo za čitanje 2027.</strong></td>
               <td>Kiklop = moderni roman; Glembajevi = klasična drama. Marinković razvija ono što Krleža započinje</td>
             </tr>
             <tr>
@@ -2109,12 +2109,12 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
             </tr>
             <tr>
               <td><strong>Dostojevski · Zločin i kazna</strong> (1866., D07)</td>
-              <td>Protagonist postaje ubojica; pitanje moralne krivnje i filozofije; <strong>ispitno djelo 2026.</strong></td>
+              <td>Protagonist postaje ubojica; pitanje moralne krivnje i filozofije; <strong>obvezatno djelo za čitanje 2027.</strong></td>
               <td>Raskoljnikov = intelektualno opravdano ubojstvo + pokajanje; Leone = pasivno-aktivno, bez pokajanja</td>
             </tr>
             <tr>
               <td><strong>Kafka · Preobražaj</strong> (1915., D08)</td>
-              <td>Čovjek koji se raspada pod težinom obiteljskih/društvenih očekivanja; <strong>ispitno djelo 2026.</strong></td>
+              <td>Čovjek koji se raspada pod težinom obiteljskih/društvenih očekivanja; <strong>obvezatno djelo za čitanje 2027.</strong></td>
               <td>Gregor = pasivni zadavljeni; Leone = aktivni ubojica. Obojica propadaju u „obitelji"</td>
             </tr>
             <tr>
@@ -2129,7 +2129,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
       <div class="box-signal">
         <div class="box-signal-lbl">💡 Najjača para komparacija</div>
         <div class="box-signal-txt">
-          Za esej ili pitanje, najsnažnije paralele: <strong>Glembajevi ↔ Stipančići</strong> (oba esejska djela 2026., propast hrv. obitelji), <strong>Glembajevi ↔ Kiklop</strong> (oba esejska, intelektualac-outsider), <strong>Glembajevi ↔ Ibsenovi Duhovi</strong> (izravan uzor, retroaktivnost).
+          Za esej ili pitanje, najsnažnije paralele: <strong>Glembajevi ↔ Stipančići</strong> (propast hrv. obitelji), <strong>Glembajevi ↔ Kiklop</strong> (intelektualac-outsider), <strong>Glembajevi ↔ Ibsenovi Duhovi</strong> (izravan uzor, retroaktivnost).
         </div>
       </div>
     </div>
@@ -2393,7 +2393,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
     <div class="cp-final" id="cp-final">
       <div class="cp-final-ico">🏆</div>
       <div class="cp-final-title">H16 Završeno!</div>
-      <div class="cp-final-msg">Izvrsno! Savladao/la si Krležu i Glembajeve — dramu u 3 čina, klasična jedinstva, psihološko-socijalnu analizu i Krležin opus. <strong>★ ispitno djelo 2026.</strong> Sljedeće: <strong>H17 · Stilske figure</strong>.</div>
+      <div class="cp-final-msg">Izvrsno! Savladao/la si Krležu i Glembajeve — dramu u 3 čina, klasična jedinstva, psihološko-socijalnu analizu i Krležin opus. <strong>★ obvezatno djelo za čitanje 2027.</strong> Sljedeće: <strong>H17 · Stilske figure</strong>.</div>
       <a href="Maturiraj_Hrvatski_H17.html?from=H16" class="reveal-lock-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:8px">→ H17 · Stilske figure</a>
       <br><br>
       <button class="nb-btn" onclick="cpReset()">↩ Resetiraj</button>
@@ -2491,7 +2491,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
   <!-- ══ MODULE FOOTER (v3.6) ══ -->
   <footer class="mod-foot" role="contentinfo">
     <div class="foot-line"><b>Maturiraj.hr</b> · Hrvatski · H16 Postmodernizam i suvremena književnost</div>
-    <div class="foot-line">Autorski sadržaj · Usklađeno s <a href="https://www.ncvvo.hr/ispitni-katalozi-za-drzavnu-maturu-2025-2026/" target="_blank" rel="noopener noreferrer">NCVVO</a> ispitnim katalogom · Ažurirano <time datetime="2026-04-18">travanj 2026.</time></div>
+    <div class="foot-line">Autorski sadržaj · Usklađeno s <a href="https://www.ncvvo.hr/ispitni-katalozi-za-drzavnu-maturu-2026-2027/" target="_blank" rel="noopener noreferrer">NCVVO</a> ispitnim katalogom · Ažurirano <time datetime="2026-12-26">prosinac 2026.</time></div>
     <div class="foot-line foot-feedback">
       <span class="foot-fb-q">Imaš prijedlog ili si uočio grešku?</span>
       <button type="button" class="foot-fb-btn" onclick="openFeedbackModal()">📝 Prijavi →</button>
@@ -2549,7 +2549,7 @@ img,video,iframe,embed,object{max-width:100%;height:auto}
 
 .sb-item.sb-d:hover:not(.disabled){color:var(--gold);background:var(--dim-go)}
 
-.sb-item[data-star="2026"]{padding-right:58px;position:relative}
+.sb-item[data-star="2027"]{padding-right:58px;position:relative}
 
 .hero-sub strong{color:var(--t1)}
 
@@ -3854,10 +3854,7 @@ ul li strong,ol li strong{color:var(--t1)}
 }
 `;
 const STYLES_CSS = SHARED_LIT_CSS + '\n' + CHAPTER_CSS_DELTA;
-const SCRIPTS_JS = `/* ══ SUPABASE CONFIG ══ */
-var SUPABASE_URL = 'https://your-project.supabase.co';
-var SUPABASE_ANON_KEY = 'your-anon-key-here';
-
+const SCRIPTS_JS = `
 var CURRENT_CHAPTER = {
   subject: 'hrvatski',
   code: 'h16',
@@ -3889,10 +3886,10 @@ if(typeof window !== 'undefined'){
 }
 /* ══ COUNTDOWN — sljedeći maturalni rok ══
    Konfigurabilno: promijeni datum ovdje za različite sezone.
-   Ljetni rok 2026: 8. lipnja 2026 (približno — NCVVO objavljuje točan datum)
+   Ljetni rok 2027.: test i sažetak 16. lipnja, esej 17. lipnja (izvor: NCVVO)
 ═════════════════════════════════════════════ */
-var MATURA_NEXT = new Date('2026-06-08T08:00:00+02:00');
-var MATURA_LABEL = 'Ljetna matura 2026';
+var MATURA_NEXT = new Date((window.__MT_MATURA||{}).dan1||'2027-06-16T09:00:00+02:00');
+var MATURA_LABEL = 'Ljetna matura 2027';
 
 function daysToMatura(){
   var now = new Date();
@@ -4006,84 +4003,7 @@ function closeFeedbackModal(){
 }
 
 function submitFeedback(ev){
-  ev.preventDefault();
-  var msgEl = document.getElementById('fb-message');
-  var emailEl = document.getElementById('fb-email');
-  var btn = document.getElementById('fb-submit');
-  var fbMsg = document.getElementById('fb-msg');
-  var typeEl = document.querySelector('input[name="fb-type"]:checked');
-
-  var message = (msgEl && msgEl.value || '').trim();
-  var email = (emailEl && emailEl.value || '').trim().toLowerCase();
-  var feedbackType = (typeEl && typeEl.value) || 'general';
-
-  if(message.length < 3){
-    if(fbMsg){fbMsg.className='modal-msg show error'; fbMsg.textContent='✗ Poruka mora imati barem 3 znaka.'}
-    return false;
-  }
-  if(message.length > 5000){
-    if(fbMsg){fbMsg.className='modal-msg show error'; fbMsg.textContent='✗ Poruka ne smije biti dulja od 5000 znakova.'}
-    return false;
-  }
-  if(email && !/^[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}$/i.test(email)){
-    if(fbMsg){fbMsg.className='modal-msg show error'; fbMsg.textContent='✗ E-mail adresa nije valjana.'}
-    return false;
-  }
-
-  btn.disabled = true;
-  btn.textContent = 'Šaljem...';
-  if(fbMsg) fbMsg.className = 'modal-msg';
-
-  var payload = {
-    p_message: message,
-    p_feedback_type: feedbackType,
-    p_email: email || null,
-    p_subject: CURRENT_CHAPTER.subject,
-    p_chapter_code: CURRENT_CHAPTER.code,
-    p_tab_index: (function(){ try{ return JSON.parse(localStorage.getItem('mt.hrv.h16.tab') || '0') }catch(e){return 0} })(),
-    p_url: window.location.href,
-    p_viewport_width: window.innerWidth,
-    p_viewport_height: window.innerHeight
-  };
-
-  if(SUPABASE_URL.indexOf('your-project') >= 0){
-    setTimeout(function(){
-      if(fbMsg){fbMsg.className='modal-msg show success'; fbMsg.textContent='✓ Hvala! Poruka primljena.'}
-      var form = document.getElementById('fb-form');
-      if(form) form.style.display = 'none';
-      if(typeof track === 'function') track('feedback_submit', {type: feedbackType, offline: true}, 'engagement');
-      setTimeout(closeFeedbackModal, 2400);
-    }, 600);
-    return false;
-  }
-
-  fetch(SUPABASE_URL + '/rest/v1/rpc/submit_feedback', {
-    method: 'POST',
-    headers: {
-      'apikey': SUPABASE_ANON_KEY,
-      'Authorization': 'Bearer ' + SUPABASE_ANON_KEY,
-      'Content-Type': 'application/json'
-    },
-    body: JSON.stringify(payload)
-  }).then(function(r){ return r.json() }).then(function(res){
-    if(res && res.success){
-      if(fbMsg){fbMsg.className='modal-msg show success'; fbMsg.textContent='✓ '+(res.message || 'Hvala! Primili smo tvoju poruku.')}
-      var form = document.getElementById('fb-form');
-      if(form) form.style.display = 'none';
-      if(typeof track === 'function') track('feedback_submit', {type: feedbackType, has_email: !!email}, 'engagement');
-      setTimeout(closeFeedbackModal, 2400);
-    } else {
-      if(fbMsg){fbMsg.className='modal-msg show error'; fbMsg.textContent='✗ '+((res && res.message) || 'Nešto je pošlo krivo. Pokušaj ponovo ili pošalji e-mail direktno.')}
-      btn.disabled = false;
-      btn.textContent = 'Pošalji →';
-    }
-  }).catch(function(){
-    if(fbMsg){fbMsg.className='modal-msg show error'; fbMsg.textContent='✗ Greška u mreži. Pošalji e-mail na maturirajgreske@gmail.com'}
-    btn.disabled = false;
-    btn.textContent = 'Pošalji →';
-  });
-
-  return false;
+  return window.__mtSubmitFeedback(ev);
 }
 const CITATI=[]; /* Legacy H12 array - dead code, replaced by CIT_DATA2 */
 
@@ -4174,14 +4094,14 @@ function closeSb(){
    COUNTDOWN
 ═══════════════════════════════════ */
 (function(){
-  // Datum ispita Hrv. jezik — ljetni rok 2025./2026.
-  // Dan 1 (test + sažetak): 15. lipnja 2026.
-  // Dan 2 (esej):           16. lipnja 2026.
-  // Izvor: NCVVO kalendar 2025./2026.
+  // Datum ispita Hrv. jezik — ljetni rok 2026./2027.
+  // Dan 1 (test + sažetak): 16. lipnja 2027.
+  // Dan 2 (esej): 17. lipnja 2027.
+  // Izvor: NCVVO kalendar 2026./2027.
   const now=new Date();
   const todayLocal=new Date(now.getFullYear(),now.getMonth(),now.getDate());
-  const dan1=new Date(2026,5,15); // 15. lipnja 2026. — lokalno (month je 0-indexed!)
-  const dan2=new Date(2026,5,16); // 16. lipnja 2026.
+  const dan1=new Date((window.__MT_MATURA||{}).dan1||'2027-06-16T09:00:00+02:00'); // 16. lipnja 2027., 9.00
+  const dan2=new Date((window.__MT_MATURA||{}).dan2||'2027-06-17T09:00:00+02:00'); // 17. lipnja 2027., 9.00
   const target=todayLocal<=dan1?dan1:dan2; // Prikaži dan 1, pa dan 2
   const diff=Math.round((target-todayLocal)/(1000*60*60*24));
   const el=document.getElementById('cd-days');
@@ -4260,7 +4180,7 @@ function diag0End(){
   const pct=Math.round(d0score/DIAG0_Q.length*100);
   let msg='', btnTxt='', btnTab=1;
   if(pct>=80){
-    msg='<strong>Odlično!</strong> Osnove H16 imaš savladane. Preporučujem Esej alat — tamo su 5 gotovih teza za školski esej i model esej (Glembajevi su ispitno djelo 2026).';
+    msg='<strong>Odlično!</strong> Osnove H16 imaš savladane. Preporučujem Esej alat — tamo su 5 gotovih teza za školski esej i model esej (Glembajevi su obvezatno djelo za čitanje 2027).';
     btnTxt='✍ Esej alat →'; btnTab=2;
   } else if(pct>=60){
     msg='<strong>Dobro!</strong> Nekoliko rupa postoji — provjeri 3 čina drame za detalje o svakom činu i interpretaciji.';
@@ -4473,7 +4393,7 @@ function qzRender(){
   el.innerHTML=\`<div class="qz-start">
     <div class="qz-start-ico">🧠</div>
     <h3>25 pitanja · H16 Krleža · Glembajevi</h3>
-    <p>Pitanja pokrivaju cijelo poglavlje H16: Miroslav Krleža, Gospoda Glembajevi, hrv. moderna, Krležin opus, 3 čina drame. <strong>Glembajevi su ispitno djelo 2026.</strong> Na kraju dobivaš ocjenu i objašnjenja.</p>
+    <p>Pitanja pokrivaju cijelo poglavlje H16: Miroslav Krleža, Gospoda Glembajevi, hrv. moderna, Krležin opus, 3 čina drame. <strong>Glembajevi su obvezatno djelo za čitanje 2027.</strong> Na kraju dobivaš ocjenu i objašnjenja.</p>
     <button class="fcb primary" onclick="qzStart()">Započni kviz →</button>
   </div>\`;
 }
@@ -4770,7 +4690,7 @@ const MATCH_DATA={
     {a:'Povratak Filipa Latinovicza',b:'Krležin roman iz 1932. — intelektualac se vraća u rodni kraj'},
     {a:'Balade Petrice Kerempuha',b:'Krležina pjesnička zbirka (1936.) — napisana kajkavskim dijalektom'},
     {a:'Leksikografski zavod',b:'Zagrebačka institucija — Krleža direktor od 1950. do smrti (zove se po njemu)'},
-    {a:'Vjenceslav Novak',b:'Posljednji Stipančići (1899., D16) — prethodnik Glembajevih, ispitno djelo 2026'},
+    {a:'Vjenceslav Novak',b:'Posljednji Stipančići (1899., D16) — prethodnik Glembajevih, obvezatno djelo za čitanje 2027'},
   ],
 };
 
@@ -5123,7 +5043,7 @@ const CL_ITEMS = [
   'Znam 6 glavnih tema: propast obitelji, borba s nasljedstvom, privid/istina, austrougarstvo, umjetnost/materijalizam, ženska pozicija.',
   'Razumijem 3 razine čitanja: konkretnu (drama obitelji), socijalnu (propast klase), univerzalnu (borba s nasljedstvom).',
   'Znam Krležin opus: 4 dramske faze (ciklus legendi, ratni ciklus, Glembajevski, Aretej) i ključne romane (Filip Latinovicz, Na rubu pameti, Zastave).',
-  'Mogu usporediti Glembajeve s Ibsenovim Duhovima, Stipančićima, Kiklopom, i drugim esejskim djelima 2026.',
+  'Mogu usporediti Glembajeve s Ibsenovim Duhovima, Stipančićima, Kiklopom, i drugim obvezatnim djelima.',
 ];
 let clDone = {};
 try { clDone = JSON.parse(localStorage.getItem('mt.hrv.h16.cl') || '{}'); } catch(e) {}
@@ -5437,10 +5357,10 @@ const POJM_DATA2 = [
   {kat:'moderna',term:'Ekspresionizam',def:'<strong>Avangardni pokret</strong> ranog 20. st. — naglasak na intenzivnom, deformiranom doživljaju. Krležina rana faza (1914.-1925.) = ekspresionizam. A. B. Šimić = hrv. ekspresionistički pjesnik.'},
   {kat:'moderna',term:'Avangarda',def:'<strong>Književni pokreti 1. polovice 20. st.</strong> koji razbijaju tradicionalnu formu — ekspresionizam, futurizam, dadaizam, nadrealizam. Krleža prolazi kroz avangardu.'},
   {kat:'moderna',term:'Antun Gustav Matoš',def:'<strong>1873.–1914.</strong> Ključna figura hrv. moderne. Pjesme, novele, kritike. Urbanost, estetizam. U katalogu matura: <em>Camao, Cvijet sa raskršća, Kip domovine leta 188*</em>.'},
-  {kat:'moderna',term:'Vladimir Nazor',def:'<strong>1876.–1949.</strong> Pjesnik moderne — poezija prirode, mitologije, heroizma. ispitno djelo 2026 (izbor iz poezije).'},
-  {kat:'moderna',term:'Silvije Strahimir Kranjčević',def:'<strong>1865.–1908.</strong> Prelazni pjesnik između realizma i moderne. Biblijske/filozofske teme. ispitno djelo 2026 (izbor iz poezije).'},
-  {kat:'moderna',term:'Antun Branko Šimić',def:'<strong>1898.–1925.</strong> Hrv. ekspresionistički pjesnik. Kratka poezija, intenzivni doživljaj. ispitno djelo 2026 (izbor iz poezije).'},
-  {kat:'moderna',term:'Tin Ujević',def:'<strong>1891.–1955.</strong> Pjesnik moderne/avangarde. Simbolizam + ekspresionizam. Najveći hrv. pjesnik 20. st. ispitno djelo 2026 (izbor iz poezije).'},
+  {kat:'moderna',term:'Vladimir Nazor',def:'<strong>1876.–1949.</strong> Pjesnik moderne — poezija prirode, mitologije, heroizma. obvezatno djelo za čitanje 2027 (izbor iz poezije).'},
+  {kat:'moderna',term:'Silvije Strahimir Kranjčević',def:'<strong>1865.–1908.</strong> Prelazni pjesnik između realizma i moderne. Biblijske/filozofske teme. obvezatno djelo za čitanje 2027 (izbor iz poezije).'},
+  {kat:'moderna',term:'Antun Branko Šimić',def:'<strong>1898.–1925.</strong> Hrv. ekspresionistički pjesnik. Kratka poezija, intenzivni doživljaj. obvezatno djelo za čitanje 2027 (izbor iz poezije).'},
+  {kat:'moderna',term:'Tin Ujević',def:'<strong>1891.–1955.</strong> Pjesnik moderne/avangarde. Simbolizam + ekspresionizam. Najveći hrv. pjesnik 20. st. obvezatno djelo za čitanje 2027 (izbor iz poezije).'},
 
   // === KRLEŽIN OPUS (9) ===
   {kat:'krleza',term:'Miroslav Krleža',def:'<strong>1893.–1981.</strong> Najznačajniji hrv. književnik 20. st. Rođen i umro u Zagrebu. Opus: 40+ svezaka. Direktor Leksikografskog zavoda od 1950.'},
@@ -5455,11 +5375,11 @@ const POJM_DATA2 = [
 
   // === SUVREMENI AUTORI (8) ===
   {kat:'autori',term:'Henrik Ibsen',def:'<strong>1828.–1906.</strong> Norveški dramatičar. Uzor Krleži za Glembajeve. Drame: <em>Duhovi, Lutkina kuća, Hedda Gabler</em>. Skandinavska škola: retroaktivnost, psihologija.'},
-  {kat:'autori',term:'Ranko Marinković',def:'<strong>1913.–2001.</strong> Hrv. pisac 2. polovice 20. st. ispitno djelo 2026: <em>Kiklop</em> (1965., D22). Intelektualac-outsider kao kod Krleže.'},
-  {kat:'autori',term:'Vjenceslav Novak',def:'<strong>1859.–1905.</strong> Hrv. realist. Glavno djelo: <em>Posljednji Stipančići</em> (1899., D16). Prethodnik Glembajevih — propast hrv. građanske obitelji. ispitno djelo 2026.'},
-  {kat:'autori',term:'Dostojevski',def:'<strong>Fjodor Mihajlovič Dostojevski</strong> (1821.-1881.). Ruski romanopisac. ispitno djelo 2026: <em>Zločin i kazna</em> (1866., D07). Paralela s Glembajevima: pitanje filozofije ubojstva.'},
-  {kat:'autori',term:'Kafka',def:'<strong>Franz Kafka</strong> (1883.-1924.). Praški njemački pisac. ispitno djelo 2026: <em>Preobražaj</em> (1915., D08). Paralela: raspad pojedinca u obitelji.'},
-  {kat:'autori',term:'Camus',def:'<strong>Albert Camus</strong> (1913.-1960.). Francuski pisac. ispitno djelo 2026: <em>Stranac</em> (1942., D09). Paralela s Leoneom: apsurd, otuđenje, ubojstvo.'},
+  {kat:'autori',term:'Ranko Marinković',def:'<strong>1913.–2001.</strong> Hrv. pisac 2. polovice 20. st. obvezatno djelo za čitanje 2027: <em>Kiklop</em> (1965., D22). Intelektualac-outsider kao kod Krleže.'},
+  {kat:'autori',term:'Vjenceslav Novak',def:'<strong>1859.–1905.</strong> Hrv. realist. Glavno djelo: <em>Posljednji Stipančići</em> (1899., D16). Prethodnik Glembajevih — propast hrv. građanske obitelji. obvezatno djelo za čitanje 2027.'},
+  {kat:'autori',term:'Dostojevski',def:'<strong>Fjodor Mihajlovič Dostojevski</strong> (1821.-1881.). Ruski romanopisac. obvezatno djelo za čitanje 2027: <em>Zločin i kazna</em> (1866., D07). Paralela s Glembajevima: pitanje filozofije ubojstva.'},
+  {kat:'autori',term:'Kafka',def:'<strong>Franz Kafka</strong> (1883.-1924.). Praški njemački pisac. obvezatno djelo za čitanje 2027: <em>Preobražaj</em> (1915., D08). Paralela: raspad pojedinca u obitelji.'},
+  {kat:'autori',term:'Camus',def:'<strong>Albert Camus</strong> (1913.-1960.). Francuski pisac. obvezatno djelo za čitanje 2027: <em>Stranac</em> (1942., D09). Paralela s Leoneom: apsurd, otuđenje, ubojstvo.'},
   {kat:'autori',term:'Šoljan, Slamnig, Mihalić',def:'<strong>Hrv. pisci „krugovaši"</strong> (1950.-e). Nasljednici Krležinog modernističkog duha. Prva hrv. generacija nakon Krleže.'},
   {kat:'autori',term:'DHK (Društvo hrvatskih književnika)',def:'<strong>Udruga hrv. pisaca</strong> osnovana 1900. Glembajevi objavljeni 1928. u nakladi DHK. Glavni izdavač hrv. književnosti.'},
 ];
@@ -5883,17 +5803,6 @@ function toggleSidebar(){var s=document.getElementById('sidebar'),o=document.get
   }
 
   /**
-   * Toggle tier (free → standard → pro → free)
-   * Koristi se u dev mode-u.
-   */
-  function toggleTier() {
-    const current = getTier();
-    const next = current === 'free' ? 'standard' : (current === 'standard' ? 'pro' : 'free');
-    setTier(next);
-    return next;
-  }
-
-  /**
    * Provjerava ima li korisnik feature.
    * @param {string} feature - npr 'ai_feedback', 'all_simulators'
    * @returns {boolean}
@@ -6108,10 +6017,6 @@ function toggleSidebar(){var s=document.getElementById('sidebar'),o=document.get
         
         <div class="mt-paywall-footer">
           <a href="/pretplata" class="mt-paywall-link">Vidi sve tier opcije →</a>
-          <span class="mt-paywall-divider">·</span>
-          <button type="button" class="mt-paywall-link mt-paywall-link-btn" onclick="MT.Tier.toggleTierDevMode()">
-            🧪 Dev: Toggle tier (trenutno: \${getTier().toUpperCase()})
-          </button>
         </div>
       </div>
     \`;
@@ -6131,24 +6036,8 @@ function toggleSidebar(){var s=document.getElementById('sidebar'),o=document.get
     }
   }
 
-  function subscribe(tier) {
-    // 🚨 PRODUCTION TODO: Stripe Checkout integration
-    // Plan: Stripe Checkout Session → success_url: /pretplata/success?tier=X
-    // Backend writes to Supabase user_subscriptions, then redirects back
-    
-    // For now: mock behavior — set tier, close paywall, reload
-    if (confirm(\`🚧 Pretplata u izradi (Stripe checkout uskoro).\\n\\nMock: Postaviti tier na \${tier === 'pro' ? 'Pro 19,99€' : 'Standard 9,99€'}/mj?\\n\\nKliknite OK za mock pretplatu.\`)) {
-      setTier(tier);
-      closePaywall();
-      location.reload();
-    }
-  }
-
-  function toggleTierDevMode() {
-    const next = toggleTier();
-    alert(\`🧪 Dev mode — tier postavljen na: \${next.toUpperCase()}\`);
-    closePaywall();
-    location.reload();
+  function subscribe() {
+    window.location.href = '/pretplata';
   }
 
   // ════════════════════════════════════════════════
@@ -6198,7 +6087,6 @@ function toggleSidebar(){var s=document.getElementById('sidebar'),o=document.get
     // Core
     getTier,
     setTier,
-    toggleTier,
     getTierConfig,
     
     // Features
@@ -6215,7 +6103,6 @@ function toggleSidebar(){var s=document.getElementById('sidebar'),o=document.get
     showPaywall,
     closePaywall,
     subscribe,
-    toggleTierDevMode,
     
     // UI
     injectSidebarBadge,

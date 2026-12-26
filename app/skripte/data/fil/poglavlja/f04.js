@@ -21,9 +21,9 @@ const poglavlje = {
       naslov: 'Supstancija i Aristotelove kategorije',
       pokriva: ['1/supstancija', '1/aristotelove-kategorije', '1.2.3'],
       blokovi: [
-        { p: '**Supstancija** je ono što postoji samostalno i što nosi svojstva. Latinska riječ *substantia* doslovno upućuje na ono što „stoji ispod”. Jabuka može biti zelena, a zatim crvena. Boja se mijenja, a jabuka ostaje nositelj promjene.' },
+        { p: '**Supstancija** je ono što postoji samostalno i što nosi svojstva. Latinska riječ substantia doslovno upućuje na ono što „stoji ispod”. Jabuka može biti zelena, a zatim crvena. Boja se mijenja, a jabuka ostaje nositelj promjene.' },
         { p: 'Nasuprot supstanciji stoji **akcident** (prigodak): svojstvo koje postoji samo u nečemu drugome i koje se može promijeniti, a da stvar ne prestane biti to što jest. Crvena boja nikad ne šeće sama po voćnjaku.' },
-        { p: 'Aristotel u spisu *Kategorije* razvrstava najopćenitije načine na koje nešto možemo reći o biću. Tradicija ih nabraja **deset**. Prva je supstancija, a ostalih devet o njoj ovise.' },
+        { p: 'Aristotel u spisu „Kategorije” razvrstava najopćenitije načine na koje nešto možemo reći o biću. Tradicija ih nabraja **deset**. Prva je supstancija, a ostalih devet o njoj ovise.' },
         { tablica: { zaglavlje: ['Kategorija', 'Pitanje', 'Primjer'], redci: [
           ['supstancija', 'Što je to?', 'čovjek, konj'],
           ['kolikoća', 'Koliko?', 'visok dva metra'],
@@ -36,16 +36,16 @@ const poglavlje = {
           ['djelovanje (činjenje)', 'Što čini?', 'reže, grije'],
           ['trpljenje', 'Što mu se čini?', 'biva rezan, grijan'],
         ] } },
-        { p: 'Aristotel razlikuje i dvije razine supstancije. **Prva supstancija** pojedinačno je biće: ovaj čovjek, ovaj konj. **Druge supstancije** su vrste i rodovi: čovjek, životinja. U *Kategorijama* prednost ima pojedinačno, jer bez pojedinačnih bića ne bi bilo ničega o čemu bi se vrste i rodovi izricali. U *Metafizici* Aristotel to pitanje razmatra dalje i veliku važnost daje obliku, pa se tumači ne slažu potpuno u tome kako uskladiti ta dva spisa.' },
-        { p: 'Filozofski se sustavi mogu razvrstati i prema tome **koliko** temeljnih supstancija ili vrsta stvarnosti priznaju. **Monizam** priznaje jednu, **dualizam** dvije, a **pluralizam** više njih. Descartes, primjerice, razlikuje mislecu i protežnu supstanciju, a Spinoza drži da postoji samo jedna.' },
+        { p: 'Aristotel razlikuje i dvije razine supstancije. **Prva supstancija** pojedinačno je biće: ovaj čovjek, ovaj konj. **Druge supstancije** su vrste i rodovi: čovjek, životinja. U „Kategorijama” prednost ima pojedinačno, jer bez pojedinačnih bića ne bi bilo ničega o čemu bi se vrste i rodovi izricali. U „Metafizici” Aristotel to pitanje razmatra dalje i veliku važnost daje obliku, pa se tumači ne slažu potpuno u tome kako uskladiti ta dva spisa.' },
+        { p: 'Filozofski se sustavi mogu razvrstati i prema tome **koliko** temeljnih supstancija ili vrsta stvarnosti priznaju. **Monizam** priznaje jednu, **dualizam** dvije, a **pluralizam** više njih. Descartes, primjerice, razlikuje misleću i protežnu supstanciju, a Spinoza drži da postoji samo jedna.' },
         { kljuc: ['Brzi test', 'Pitaj: može li to postojati samo, ili uvijek postoji kao nečije? „Pas” može biti supstancija, a „brzina”, „bjelina” i „udaljenost” ne mogu.'] },
         { primjer: {
           id: 'pr-kategorije', pokriva: ['1/supstancija', '1/aristotelove-kategorije'],
-          q: 'Razloži po kategorijama zamišljenu rečenicu: „Jučer je visoka Ana u knjižnici sjedeći čitala.”',
-          koraci: ['Pronađi nositelja: Ana je pojedinačno biće, dakle prva supstancija.', 'Pronađi svojstva i okolnosti: „visoka” je kolikoća (veličina), „jučer” vrijeme, „u knjižnici” mjesto.', '„Sjedeći” je položaj, a „čitala” djelovanje.'],
+          q: 'Razloži po kategorijama zamišljenu rečenicu: „Jučer je Ana, visoka 170 centimetara, u knjižnici sjedeći čitala.”',
+          koraci: ['Pronađi nositelja: Ana je pojedinačno biće, dakle prva supstancija.', 'Pronađi svojstva i okolnosti: „visoka 170 centimetara” je kolikoća, „jučer” vrijeme, „u knjižnici” mjesto.', '„Sjedeći” je položaj, a „čitala” djelovanje.'],
           odgovor: 'Ana je supstancija, a sve ostalo su akcidenti iz kategorija kolikoće, vremena, mjesta, položaja i djelovanja.',
         } },
-        { provjera: { q: 'Koji izraz pripada kategoriji odnosa?', o: ['stariji od sestre', 'sjedi na klupi', 'obuven u čizme', 'težak pet kilograma'], t: 0, exp: '„Stariji” ima smisla samo u usporedbi s nekim drugim. Ostalo su položaj i mjesto, posjedovanje te kolikoća.' } },
+        { provjera: { q: 'Koji izraz pripada kategoriji odnosa?', o: ['stariji od sestre', 'sjedi na klupi', 'obuven u čizme', 'dug pet metara'], t: 0, exp: '„Stariji” ima smisla samo u usporedbi s nekim drugim. Ostalo su položaj i mjesto, posjedovanje te kolikoća.' } },
       ],
     },
     {
@@ -53,7 +53,7 @@ const poglavlje = {
       naslov: 'Četiri uzroka, kauzalitet i svrha',
       pokriva: ['1/aristotelovi-uzroci', '1/kauzalitet', '1/svrha-i-teleologija', '1.2.2'],
       blokovi: [
-        { p: '**Kauzalitet** (uzročnost) je odnos između uzroka i učinka. Aristotel pod „uzrokom” ne misli samo na ono što nešto gurne ili pokrene. Uzrok je svaki potpun odgovor na pitanje „**zašto** nešto jest?”, i takvih odgovora ima četiri vrste.' },
+        { p: '**Kauzalitet** (uzročnost) je odnos između uzroka i učinka. Aristotel pod „uzrokom” ne misli samo na ono što nešto gurne ili pokrene. Uzrok je sve ono što odgovara na pitanje „**zašto** nešto jest?”, a takvih odgovora ima četiri vrste.' },
         { tablica: { naslov: 'Četiri uzroka na primjeru kuće', zaglavlje: ['Uzrok', 'Pitanje', 'Kuća'], redci: [
           ['tvarni (materijalni)', 'Od čega?', 'opeke, drvo, beton'],
           ['oblikovni (formalni)', 'Što to jest, kakav ima ustroj?', 'nacrt i raspored koji čine kuću'],
@@ -89,7 +89,7 @@ const poglavlje = {
           ['agnosticizam', 'Ne znamo ili ne možemo znati postoji li Bog.'],
         ] } },
         { p: '**Ontološki dokaz** zaključuje iz samog pojma Boga. Anselmo Canterburyjski, ukratko i parafrazirano: Bog je ono od čega se veće ne može zamisliti; ono što postoji i u stvarnosti veće je od onoga što postoji samo u mislima; dakle, Bog postoji i u stvarnosti. Kant prigovara da „postojanje” nije svojstvo koje pojmu išta dodaje.' },
-        { p: '**Kozmološki dokaz** polazi od činjenice da svijet postoji i da se stvari gibaju, nastaju i nestaju. Niz uzroka ili ovisnih bića ne objašnjava sam sebe, pa mora postojati prvi uzrok ili nužno biće. Aristotel govori o **nepokretnom pokretaču**, koji pokreće kao cilj težnje, a ne kao stvoritelj iz ničega. Toma Akvinski oblikuje „pet putova”, među kojima su put iz gibanja i put iz djelatnog uzroka. Prigovor: ako sve ima uzrok, zašto prvi uzrok nema?' },
+        { p: '**Kozmološki dokaz** polazi od činjenice da svijet postoji i da se stvari gibaju, nastaju i nestaju. Niz uzroka ili ovisnih bića ne objašnjava sam sebe, pa mora postojati prvi uzrok ili nužno biće. Aristotel govori o **nepokretnom pokretaču**, koji pokreće kao cilj težnje, a ne kao stvoritelj iz ničega. Toma Akvinski oblikuje „pet putova”, među kojima su put iz gibanja i put iz djelatnog uzroka. Prigovor: ako sve ima uzrok, zašto ga prvi uzrok nema? Zagovornici odgovaraju da uzrok ne treba sve, nego samo ono što nastaje ili o nečemu ovisi. Tada je sporno zašto niz ne bi mogao biti beskonačan.' },
         { p: '**Teleološki dokaz** (dokaz iz svrhovitosti) iz reda i usklađenosti u prirodi zaključuje na razumnog tvorca. William Paley poslužio se usporedbom sa satom: složen mehanizam upućuje na urara. Hume je propitao koliko je takva analogija jaka, a Darwinova teorija prirodnog odabira ponudila je objašnjenje prilagodbe organizama bez izravnog nacrta.' },
         { kljuc: ['Prigovor nije suprotni dokaz', 'Ako pokažeš da jedan argument ne uspijeva, time još nisi dokazao da je njegov zaključak lažan. Loš dokaz za Božje postojanje nije sam po sebi dokaz da Boga nema.'] },
         { primjer: {
@@ -106,8 +106,8 @@ const poglavlje = {
       naslov: 'Spinoza: jedna supstancija',
       pokriva: ['1/spinoza', '1/panteizam', '1/supstancija'],
       blokovi: [
-        { p: '**Baruch Spinoza** (1632. – 1677.) u djelu *Etika* izlaže filozofiju na „geometrijski način”: definicijama, aksiomima i poučcima. Supstancija je za njega ono što jest u sebi i što se poima po sebi, bez oslanjanja na pojam nečega drugog.' },
-        { p: 'Iz toga zaključuje da postoji samo **jedna** supstancija, beskonačna i nužna. Nju naziva **Bogom ili Prirodom** (*Deus sive Natura*). Ona ima beskonačno mnogo **atributa**, a mi spoznajemo dva: **mišljenje** i **protežnost**. Pojedinačne stvari, pa i ti, nisu samostalne supstancije nego **modusi**, načini na koje ta jedna supstancija postoji.' },
+        { p: '**Baruch Spinoza** (1632. – 1677.) u djelu „Etika” izlaže filozofiju na „geometrijski način”: definicijama, aksiomima i poučcima. Supstancija je za njega ono što jest u sebi i što se poima po sebi, bez oslanjanja na pojam nečega drugog.' },
+        { p: 'Iz toga zaključuje da postoji samo **jedna** supstancija, beskonačna i nužna. Nju naziva **Bogom ili Prirodom** (Deus sive Natura). Ona ima beskonačno mnogo **atributa**, a mi spoznajemo dva: **mišljenje** i **protežnost**. Pojedinačne stvari, pa i ti, nisu samostalne supstancije nego **modusi**, načini na koje ta jedna supstancija postoji.' },
         { p: 'Time se odmiče od Descartesa: um i tijelo nisu dvije supstancije, nego se isto zbivanje shvaća pod dvama atributima. Bog nije osoba koja izvana stvara svijet prema nekom cilju. Sve slijedi iz Božje naravi **nužno**, a Spinoza kritizira uvjerenje da priroda postupa radi svrha; u njemu vidi prenošenje ljudskih želja na prirodu.' },
         { p: 'Njegovo se stajalište obično naziva **panteizmom**. To je ipak tumačenje oko kojega se raspravlja: neki ga čitaju kao naturalizam, pa i ateizam, a neki kao **panenteizam** (sve je u Bogu, ali Bog nije samo zbroj stvari).' },
         { tablica: { zaglavlje: ['Pitanje', 'Descartes', 'Spinoza'], redci: [
@@ -129,7 +129,7 @@ const poglavlje = {
       naslov: 'Bošković: točke i sile',
       pokriva: ['1/boskovic', '1/kauzalitet', '1.2.2'],
       blokovi: [
-        { p: '**Ruđer Josip Bošković** (Dubrovnik, 1711. – Milano, 1787.) bio je isusovac, matematičar, fizičar, astronom i filozof. Glavno mu je djelo iz filozofije prirode *Teorija prirodne filozofije* (Beč, 1758.; prerađeno mletačko izdanje 1763.).' },
+        { p: '**Ruđer Josip Bošković** (Dubrovnik, 1711. – Milano, 1787.) bio je isusovac, matematičar, fizičar, astronom i filozof. Glavno mu je djelo iz filozofije prirode „Teorija prirodne filozofije” (Beč, 1758.; prerađeno mletačko izdanje 1763.).' },
         { p: 'Po Boškoviću temeljni sastojci tvari nisu sitna tvrda i protežna tjelešca, nego **neprotežne točke**. Među svakim dvjema djeluje **sila** koja ovisi o njihovoj udaljenosti. Na vrlo malim udaljenostima ona je **odbojna** i raste toliko da se točke ne mogu dodirnuti. S povećanjem udaljenosti više puta prelazi iz odbijanja u privlačenje i obratno, a na velikim udaljenostima postaje privlačna, približno kao Newtonova gravitacija. Taj se tijek prikazuje neprekinutom **Boškovićevom krivuljom**.' },
         { p: 'Filozofski je to važno jer svojstva tijela, poput čvrstoće i protežnosti, više nisu polazište objašnjenja, nego **učinak** rasporeda točaka i sila među njima. Bošković se pritom oslanja na **načelo kontinuiteta**: u prirodi se promjene ne zbivaju skokom. Kao katolički svećenik svijet je smatrao Božjim djelom, pa njegovu teoriju sila ne treba čitati kao ateistički materijalizam.' },
         { kljuc: ['Usporedi', 'Klasični atomizam: nedjeljiva protežna tjelešca i prazan prostor. Bošković: neprotežne točke i sile koje djeluju na udaljenosti.'] },
@@ -167,7 +167,7 @@ const poglavlje = {
         ['ustroj trupa, vrata i žica', 1, 'Ustroj određuje da je to violina, a ne hrpa drva.'],
         ['graditelj glazbala u radionici', 2, 'On svojim radom proizvodi violinu.'],
         ['da se na njoj može svirati', 3, 'To je ono radi čega se violina izrađuje.'],
-        ['žice i konjska dlaka gudala', 0, 'I to je građa od koje se pribor izrađuje.'],
+        ['ljepilo među dijelovima i lak na površini', 0, 'I to je tvar od koje je gotova violina sastavljena.'],
       ],
     },
     {
@@ -179,7 +179,7 @@ const poglavlje = {
         ['„Božansko i cjelina prirode jedna su stvarnost.”', 2, 'Bog se ne odvaja od sveukupnosti onoga što postoji.'],
         ['„Bog sluša molitve i vodi svoje stvorenje.”', 0, 'Osobni Bog i dalje djeluje u svijetu koji je stvorio.'],
         ['„Ne vidim kako bismo to pitanje ikada mogli riješiti.”', 4, 'Ne tvrdi ni da Bog postoji ni da ne postoji.'],
-        ['„Nema nikakvog Boga, ni u svijetu ni izvan njega.”', 3, 'Izravno nijeće postojanje Boga.'],
+        ['„Nema nikakvog Boga, ni u svijetu ni izvan njega.”', 3, 'Izravno niječe postojanje Boga.'],
       ],
     },
     {
@@ -197,8 +197,8 @@ const poglavlje = {
     {
       id: 'v-spinoza', vrsta: 'otvoreni', naslov: 'Spinoza i Descartes', pokriva: ['1/spinoza', '1/supstancija', '1/panteizam', '1.2.3'],
       q: 'Usporedi Descartesovo i Spinozino shvaćanje supstancije, razvrstaj ih prema broju supstancija ili njihovih vrsta i objasni zašto se Spinozu naziva panteistom.',
-      kriteriji: ['Točno navodi Descartesovu mislecu i protežnu supstanciju te Boga.', 'Točno navodi Spinozinu jednu supstanciju s atributima mišljenja i protežnosti.', 'Razvrstava Descartesovo stajalište kao dualizam uma i tijela, a Spinozino kao monizam.', 'Objašnjava panteizam poistovjećivanjem Boga i Prirode.'],
-      ogledni: 'Descartes razlikuje mislecu i protežnu supstanciju, koje je stvorio Bog, pa u pogledu uma i tijela zastupa dualizam. Spinoza priznaje samo jednu supstanciju, a mišljenje i protežnost njezini su atributi; to je monizam. Panteistom ga nazivaju jer Boga i Prirodu uzima kao istu stvarnost, premda se o toj oznaci raspravlja.',
+      kriteriji: ['Točno navodi Descartesovu misleću i protežnu supstanciju te Boga.', 'Točno navodi Spinozinu jednu supstanciju s atributima mišljenja i protežnosti.', 'Razvrstava Descartesovo stajalište kao dualizam uma i tijela, a Spinozino kao monizam.', 'Objašnjava panteizam poistovjećivanjem Boga i Prirode.'],
+      ogledni: 'Descartes razlikuje misleću i protežnu supstanciju, koje je stvorio Bog, pa u pogledu uma i tijela zastupa dualizam. Spinoza priznaje samo jednu supstanciju, a mišljenje i protežnost njezini su atributi; to je monizam. Panteistom ga nazivaju jer Boga i Prirodu uzima kao istu stvarnost, premda se o toj oznaci raspravlja.',
     },
     {
       id: 'v-boskovic', vrsta: 'otvoreni', naslov: 'Zašto Boškovićeve točke nisu atomi iz udžbenika', pokriva: ['1/boskovic'],
@@ -216,11 +216,11 @@ const poglavlje = {
 
   kviz: [
     { q: 'Što je supstancija u klasičnom filozofskom smislu?', o: ['ono što postoji u drugome kao svojstvo', 'ono što se opaža samo jednim osjetilom', 'ono što postoji samostalno i nosi svojstva', 'ono što se mijenja pri svakom opažanju'], t: 2, pokriva: ['1/supstancija'], exp: 'Supstancija je nositelj svojstava. Ono što postoji samo u drugome naziva se akcident.' },
-    { q: 'Koliko kategorija tradicionalno nabrajamo prema Aristotelovu spisu *Kategorije*?', o: ['deset', 'četiri', 'dvanaest', 'sedam'], t: 0, pokriva: ['1/aristotelove-kategorije'], exp: 'Deset je kategorija. Četiri je uzroka, a tablica s dvanaest kategorija pripada Kantu.' },
-    { q: '„Ovaj konj” u odnosu prema vrsti „konj” za Aristotela je u *Kategorijama*:', o: ['druga supstancija', 'prva supstancija', 'kakvoća vrste', 'odnos prema rodu'], t: 1, pokriva: ['1/aristotelove-kategorije', '1/supstancija'], exp: 'Pojedinačno biće je prva supstancija, a vrste i rodovi su druge supstancije.' },
-    { q: 'Nacrt po kojemu je stolica upravo stolica odgovara kojem uzroku?', o: ['tvarnom uzroku', 'djelatnom uzroku', 'svršnom uzroku', 'oblikovnom uzroku'], t: 3, pokriva: ['1/aristotelovi-uzroci'], exp: 'Oblikovni uzrok je ustroj ili bit onoga što nastaje.' },
+    { q: 'Koliko kategorija tradicionalno nabrajamo prema Aristotelovu spisu „Kategorije”?', o: ['deset', 'četiri', 'dvanaest', 'sedam'], t: 0, pokriva: ['1/aristotelove-kategorije'], exp: 'Deset je kategorija. Četiri je uzroka, a tablica s dvanaest kategorija pripada Kantu.' },
+    { q: '„Ovaj konj” u odnosu prema vrsti „konj” za Aristotela je u „Kategorijama”:', o: ['druga supstancija', 'prva supstancija', 'kakvoća vrste', 'odnos prema rodu'], t: 1, pokriva: ['1/aristotelove-kategorije', '1/supstancija'], exp: 'Pojedinačno biće je prva supstancija, a vrste i rodovi su druge supstancije.' },
+    { q: 'Ustroj po kojemu je stolica upravo stolica odgovara kojem uzroku?', o: ['tvarnom uzroku', 'djelatnom uzroku', 'svršnom uzroku', 'oblikovnom uzroku'], t: 3, pokriva: ['1/aristotelovi-uzroci'], exp: 'Oblikovni uzrok kazuje što nešto jest. Tvarni bi bio drvo, djelatni stolar, a svršni sjedenje.' },
     { q: 'Koja rečenica daje teleološko objašnjenje?', o: ['Srce kuca da bi krv kružila tijelom.', 'Srce kuca jer ga podražuju električni impulsi.', 'Srce je građeno od posebnog mišićnog tkiva.', 'Srce je počelo kucati prije rođenja djeteta.'], t: 0, pokriva: ['1/svrha-i-teleologija', '1/kauzalitet'], exp: 'Izraz „da bi” upućuje na svrhu. Ostale rečenice navode pokretača, građu i vrijeme.' },
-    { q: 'Čime se mehanicizam razlikuje od teleološkog pristupa?', o: ['Prirodu tumači isključivo namjerama svakog bića.', 'Prirodu tumači gibanjem i djelovanjem, bez svrha.', 'Tvrdi da u prirodi ne postoje nikakvi uzroci.', 'Tvrdi da se prirodu uopće ne može objasniti.'], t: 1, pokriva: ['1.2.2', '1/svrha-i-teleologija'], exp: 'Mehanicizam ne nijeće uzroke, nego se oslanja na djelovanje i gibanje, a ne na ciljeve.' },
+    { q: 'Čime se mehanicizam razlikuje od teleološkog pristupa?', o: ['Prirodu tumači isključivo namjerama svakog bića.', 'Prirodu tumači gibanjem i djelovanjem, bez svrha.', 'Tvrdi da u prirodi ne postoje nikakvi uzroci.', 'Tvrdi da se prirodu uopće ne može objasniti.'], t: 1, pokriva: ['1.2.2', '1/svrha-i-teleologija'], exp: 'Mehanicizam ne niječe uzroke, nego se oslanja na djelovanje i gibanje, a ne na ciljeve.' },
     { q: 'Kako bi klasificirao argument: „Sve ovisno ima uzrok, pa mora postojati neovisno prvo biće”?', o: ['ontološki', 'teleološki', 'kozmološki', 'pragmatički'], t: 2, pokriva: ['1/bog-i-dokazi-bozjega-postojanja', '1.2.3'], exp: 'Polazi od ovisnosti i uzročnosti u svijetu te zaključuje na prvi uzrok.' },
     { q: 'Koji je Kantov glavni prigovor ontološkom dokazu?', o: ['Red u prirodi može nastati i posve slučajno.', 'Niz uzroka može se protezati unatrag bez kraja.', 'Iskustvo ne pokazuje nikakvu nužnu vezu.', 'Postojanje nije svojstvo koje se dodaje pojmu.'], t: 3, pokriva: ['1/bog-i-dokazi-bozjega-postojanja'], exp: 'Kant drži da iz pojma ne možemo izvesti postojanje, jer ono pojmu ne dodaje novo obilježje.' },
     { q: 'Tko zastupa panteizam, a tko deizam: A kaže „Bog je Priroda”, B kaže „Bog je stvorio svijet i ne zahvaća u njega”?', o: ['A deizam, a B panteizam', 'A panteizam, a B deizam', 'A teizam, a B ateizam', 'A panteizam, a B teizam'], t: 1, pokriva: ['1/panteizam', '1.2.2', '1.2.3'], exp: 'Panteizam poistovjećuje Boga i stvarnost, a deizam razlikuje stvoritelja koji se poslije ne upleće.' },

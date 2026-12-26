@@ -33,7 +33,7 @@ const poglavlje = {
         { p: '**Biće** je sve ono što na bilo koji način jest: ovaj stol, tvoja prijateljica, broj sedam, sjećanje na ljeto. U svakodnevnom govoru „biće” obično znači živi stvor, no filozofski je pojam mnogo širi.' },
         { p: '**Bitak** je ono po čemu bića jesu, samo „biti”. Biće je ono što jest, a bitak je to da jest. Stol, pas i misao različita su bića, a za sva tri možemo reći da jesu. Grana filozofije koja pita o biću kao biću i o bitku zove se **ontologija**, a dio je metafizike.' },
         { kljuc: ['Biće i bitak', '**Biće** = ono što jest (imenuješ ga i možeš ga razlikovati od drugih). **Bitak** = „jest” toga bića. Bitak nije još jedna stvar pokraj ostalih. Upravo na toj razlici u 20. stoljeću inzistira Heidegger.'] },
-        { p: '**Bit** ili **esencija** (lat. *essentia*) jest ono po čemu je nešto baš to što jest. „Bit” i „esencija” ovdje su dva naziva za isti pojam. Bit trokuta jest da je lik omeđen trima stranicama. Boja kojom je nacrtan ne pripada njegovoj biti: to je **nebitno** ili **akcidentalno** svojstvo, koje se može promijeniti, a trokut ostaje trokut.' },
+        { p: '**Bit** ili **esencija** (lat. essentia) jest ono po čemu je nešto baš to što jest. „Bit” i „esencija” ovdje su dva naziva za isti pojam. Bit trokuta jest da je lik omeđen trima stranicama. Boja kojom je nacrtan ne pripada njegovoj biti: to je **nebitno** ili **akcidentalno** svojstvo, koje se može promijeniti, a trokut ostaje trokut.' },
         { p: 'Bit odgovara na pitanje **što** nešto jest, a **egzistencija** (opstojnost) na pitanje **postoji li** ono. Možeš točno objasniti što bi bio jednorog, a da jednorozi ne postoje. O odnosu biti i egzistencije kod čovjeka posebno raspravlja egzistencijalizam, o kojem učiš u petom poglavlju.' },
         { tablica: { zaglavlje: ['Pojam', 'Pitanje na koje odgovara', 'Primjer'], redci: [
           ['biće', 'Što to jest, o čemu govorimo?', 'ovaj hrast u dvorištu'],
@@ -48,7 +48,7 @@ const poglavlje = {
           odgovor: 'Nema pravo. Promijenila su se nebitna svojstva, a bit je ostala ista. Da bicikl rastavi i pretopi, više ne bi bilo bića s tom biti.',
         } },
         { greske: ['„Biće i bitak su isto.” Biće je ono što jest, a bitak je ono po čemu ono jest.', '„Bit je najupadljivije svojstvo.” Upadljivo svojstvo može biti posve nebitno.'] },
-        { provjera: { q: 'Koja tvrdnja govori o biti, a ne o egzistenciji?', o: ['U našem dvorištu doista raste jedan hrast.', 'Hrast ispred škole posađen je prošle godine.', 'Kvadrat je lik s četiri jednake stranice i prava kuta.', 'Na ploči je upravo sada nacrtan jedan kvadrat.'], t: 2, exp: 'Tvrdnja kaže što kvadrat jest. Ostale govore o tome da nešto postoji ili o okolnostima pojedinog bića.' } },
+        { provjera: { q: 'Koja tvrdnja govori o biti, a ne o egzistenciji?', o: ['U našem dvorištu doista raste jedan hrast.', 'Hrast ispred škole posađen je prošle godine.', 'Kvadrat je lik s četiri jednake stranice i četiri prava kuta.', 'Na ploči je upravo sada nacrtan jedan kvadrat.'], t: 2, exp: 'Tvrdnja kaže što kvadrat jest. Ostale govore o tome da nešto postoji ili o okolnostima pojedinog bića.' } },
       ],
     },
     {
@@ -68,7 +68,7 @@ const poglavlje = {
           ['Anaksagora', 'bezbrojni sastojci; u svemu ima ponešto od svega', 'um (nous) pokreće miješanje i izlučivanje'],
           ['Leukip i Demokrit', 'atomi i praznina', 'atomi se gibaju, spajaju i razdvajaju'],
         ] } },
-        { p: '**Heraklit** ističe da se sve mijenja. U poznatoj slici rijeke kroz koju gaziš teku uvijek nove vode, a rijeka je ipak ista: postojanost postoji upravo kroz mijenu. Uzrečica „sve teče” (*panta rhei*) sažetak je kasnije predaje, a ne njegov zabilježen izričaj.' },
+        { p: '**Heraklit** ističe da se sve mijenja. U poznatoj slici rijeke kroz koju gaziš teku uvijek nove vode, a rijeka je ipak ista: postojanost postoji upravo kroz mijenu. Uzrečica „sve teče” (panta rhei) sažetak je kasnije predaje, a ne njegov zabilježen izričaj.' },
         { p: '**Parmenid** polazi od razuma: ono što jest, jest, a ono što nije ne može se ni misliti ni izreći. Kad bi biće nastalo, moralo bi nastati iz nebića, a to je nemoguće. Zato zaključuje da biće ne nastaje i ne propada, da je jedno, cjelovito i nepokretno. Njegov učenik **Zenon** tu je poziciju branio paradoksima, na primjer da brzonogi Ahilej ne može dostići kornjaču jer najprije mora stići onamo gdje je ona već bila, i tako bez kraja.' },
         { p: 'Kasniji mislioci (Empedoklo, Anaksagora, atomisti) pokušavaju spojiti Parmenidov zahtjev s iskustvom: temeljni sastojci ne nastaju i ne propadaju, a promjena je njihovo **spajanje i razdvajanje**.' },
         { kljuc: ['Heraklit i Parmenid', 'Heraklit polazi od mijene i u njoj nalazi red. Parmenid polazi od toga da nebiće nije i niječe zbiljnost mijene. Prikaz u kojem su oni čista suprotnost korisno je pojednostavnjenje, ali i tumačenje o kojem se raspravlja.'] },
@@ -79,7 +79,7 @@ const poglavlje = {
           odgovor: 'Za Parmenida promjena nije istinski bitak, za Heraklita je temeljna značajka svijeta, a za Demokrita je preraspodjela nepromjenjivih atoma.',
         } },
         { savjet: ['Kako uspoređivati', 'Za svakog mislioca odgovori na dva pitanja: **što uistinu jest** i **kako je moguća promjena**. Samo popis počela još nije usporedba.'] },
-        { provjera: { q: 'Zašto Parmenid odbacuje mogućnost da biće nastane?', o: ['Moralo bi nastati iz nebića, koje nije.', 'Moralo bi nastati iz vode, koje nema dosta.', 'Nastanak bi zahtijevao atome i prazninu.', 'Nastanak bi prekinuo vječni rat suprotnosti.'], t: 0, exp: 'Ono što nije ne može biti izvor ničega. Zato biće nema ni nastanka ni propadanja.' } },
+        { provjera: { q: 'Zašto Parmenid odbacuje mogućnost da biće nastane?', o: ['Moralo bi nastati iz nebića, koje nije.', 'Moralo bi nastati iz zraka, koji se zgušnjava.', 'Nastanak bi zahtijevao atome i prazninu.', 'Nastanak bi prekinuo vječni rat suprotnosti.'], t: 0, exp: 'Ono što nije ne može biti izvor ničega. Zato biće nema ni nastanka ni propadanja.' } },
       ],
     },
     {
@@ -88,7 +88,7 @@ const poglavlje = {
       pokriva: [KRET, MOG, BICE],
       blokovi: [
         { p: 'U filozofiji **kretanje** nije samo premještanje s mjesta na mjesto. Aristotel tim pojmom u širem smislu obuhvaća svaku promjenu: promjenu mjesta, kakvoće (list požuti) i veličine (dijete naraste). Uz to razlikuje i **nastajanje i propadanje** samoga bića. **Mirovanje** je izostanak kretanja u onome što bi se moglo kretati.' },
-        { p: 'Parmenidov je problem: kako nešto može postati ono što nije? Aristotel odgovara da „nije” ima više značenja. Sjeme još nije stablo, ali nije ni puko ništa: ono je stablo **u mogućnosti** (grč. *dynamis*, lat. *potentia*). Izraslo stablo jest stablo **u zbiljnosti** (grč. *energeia* ili *entelecheia*, lat. *actus*).' },
+        { p: 'Parmenidov je problem: kako nešto može postati ono što nije? Aristotel odgovara da „nije” ima više značenja. Sjeme još nije stablo, ali nije ni puko ništa: ono je stablo **u mogućnosti** (grč. dynamis, lat. potentia). Izraslo stablo jest stablo **u zbiljnosti** (grč. energeia ili entelecheia, lat. actus).' },
         { kljuc: ['Promjena', 'Promjena je **prijelaz iz mogućnosti u zbiljnost**. Zato ne nastaje ni iz čega: nastaje iz bića koje to već može postati.'] },
         { p: 'Mogućnost nije isto što i puka zamislivost. Iz žira može izrasti hrast, a ne bukva. Ono što nešto može postati ovisi o tome kakvo jest. Pritom mogućnost ne mora biti ostvarena: žir koji pojede vjeverica nikad ne postane hrast. Aristotel smatra da zbiljnost ima prednost, jer mogućnost razumijemo tek prema onome za što je mogućnost.' },
         { primjer: {
@@ -114,7 +114,7 @@ const poglavlje = {
           ['Hegel', 'razvoj mišljenja i zbilje kroz proturječja'],
           ['Marx', 'dijalektika primijenjena na materijalne, društvene odnose i povijest'],
         ] } },
-        { p: 'Za **Hegela** proturječje nije samo pogreška koju treba izbrisati, nego pokretač razvoja. Jedan pojam, domišljen do kraja, pokazuje svoju jednostranost i prelazi u suprotnost. Viša cjelina ih zatim **ukida** (njem. *aufheben*) u trostrukom smislu: dokida njihovu jednostranost, čuva ono vrijedno i uzdiže ga na višu razinu. Na početku njegove logike čisti bitak, posve neodređen, pokazuje se jednakim ništa, a njihovo je jedinstvo **postajanje**.' },
+        { p: 'Za **Hegela** proturječje nije samo pogreška koju treba izbrisati, nego pokretač razvoja. Jedan pojam, domišljen do kraja, pokazuje svoju jednostranost i prelazi u suprotnost. Viša cjelina ih zatim **ukida** (njem. aufheben) u trostrukom smislu: dokida njihovu jednostranost, čuva ono vrijedno i uzdiže ga na višu razinu. Na početku njegove logike čisti bitak, posve neodređen, pokazuje se istim što i ništa, a njihovo je jedinstvo **postajanje**.' },
         { savjet: ['Teza, antiteza, sinteza', 'Ta trijada dobro pomaže pamćenju, ali je naknadno uvriježena shema. Hegel je ne koristi kao svoju formulu i ne primjenjuje je mehanički.'] },
         { p: 'Misao o jedinstvu suprotnosti ima preteču u Heraklita: put gore i put dolje jedan je te isti put. No Heraklitova mijena i Hegelov sustavni razvoj pojmova nisu ista teorija.' },
         { primjer: {
@@ -143,7 +143,7 @@ const poglavlje = {
         { primjer: {
           id: 'pr-vrijeme', pokriva: [VRP, KRET],
           q: 'Zamisli svemir u kojem se ništa nikad ne mijenja. Teče li u njemu vrijeme? Odgovori iz Aristotelove i Newtonove perspektive.',
-          koraci: ['Aristotel vrijeme veže uz kretanje: ono je mjera promjene po prije i poslije.', 'Bez ikakve promjene nema što brojiti ni razlikovati kao ranije i kasnije.', 'Newtonovo apsolutno vrijeme teče ravnomjerno bez obzira na išta izvanjsko.'],
+          koraci: ['Aristotel vrijeme veže uz kretanje: ono je mjera promjene po prije i poslije.', 'Bez ikakve promjene nema što brojiti ni razlikovati kao ranije i kasnije.', 'Newtonovo apsolutno vrijeme teče ravnomjerno, bez odnosa prema ičemu izvanjskom.'],
           odgovor: 'Prema aristotelovskom shvaćanju u posve nepromjenjivu svemiru ne bi bilo vremena, a prema Newtonovu vrijeme bi i dalje teklo.',
         } },
         { greske: ['„Vrijeme je isto što i sat.” Sat je sprava za mjerenje, a filozofsko je pitanje što se njime mjeri.', '„Kant tvrdi da prostor ne postoji.” On tvrdi da je prostor oblik našega opažanja i da vrijedi za sve pojave.'] },

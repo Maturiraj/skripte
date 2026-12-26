@@ -21,12 +21,12 @@ export const FIL_CJELINE = [
 ]
 
 export const FIL_POGLAVLJA_META = [
-  P(1, 'A', 'Filozofsko pitanje i pojam', 'Svijet, priroda i čovjek, imanentno i transcendentno, problem univerzalija'),
-  P(2, 'A', 'Bitak, biće i postajanje', 'Bit, kretanje, mogućnost i zbiljnost, predsokratovci, dijalektika'),
-  P(3, 'A', 'Zbilja i pojava', 'Ideje i materija, idealizam i materijalizam, monizam, dualizam, pluralizam'),
-  P(4, 'A', 'Supstancija i uzročnost', 'Kategorije, četiri uzroka, svrha, Bog, Spinoza i Bošković'),
-  P(5, 'A', 'Sloboda i nužnost', 'Determinizam, volja i egzistencija od Hegela do Sartrea'),
-  P(6, 'B', 'Mišljenje, vjerovanje i opravdanje', 'Subjekt i objekt, znanje, dokaz, fundacionizam i koherentizam'),
+  P(1, 'A', 'Filozofsko pitanje i pojam', 'Svijet, priroda i čovjek, imanentno i transcendentno, problem univerzalija', true),
+  P(2, 'A', 'Bitak, biće i postajanje', 'Bit, kretanje, mogućnost i zbiljnost, predsokratovci, dijalektika', true),
+  P(3, 'A', 'Zbilja i pojava', 'Ideje i materija, idealizam i materijalizam, monizam, dualizam, pluralizam', true),
+  P(4, 'A', 'Supstancija i uzročnost', 'Kategorije, četiri uzroka, svrha, Bog, Spinoza i Bošković', true),
+  P(5, 'A', 'Sloboda i nužnost', 'Determinizam, volja i egzistencija od Hegela do Sartrea', true),
+  P(6, 'B', 'Mišljenje, vjerovanje i opravdanje', 'Subjekt i objekt, znanje, dokaz, fundacionizam i koherentizam', true),
   P(7, 'B', 'Osjetila i razum', 'Empirizam i racionalizam, a priori i a posteriori, kvalitete'),
   P(8, 'B', 'Skepticizam i granice spoznaje', 'Skeptici, Berkeley, Hume i Kantov obrat'),
   P(9, 'B', 'Istina i mjerila istinitosti', 'Tri teorije istine, znanost, pozitivizam i Popper'),

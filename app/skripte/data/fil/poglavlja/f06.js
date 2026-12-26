@@ -127,15 +127,15 @@ const poglavlje = {
   vjezbe: [
     {
       id: 'v-uloge', vrsta: 'razvrstaj', naslov: 'Subjekt ili objekt?', pokriva: ['2/subjekt-i-objekt', '2/spoznaja'],
-      q: 'U svakom je primjeru istaknuta jedna strana spoznajnog odnosa. Odredi koju ulogu ima.',
+      q: 'Odredi koju ulogu u spoznajnom odnosu ima ono što je imenovano na početku svakoga primjera.',
       skupine: ['subjekt', 'objekt'],
       stavke: [
-        ['**astronomkinja** koja prati komet', 0, 'Ona je ta koja spoznaje.'],
-        ['**komet** koji astronomkinja prati', 1, 'Na njega je usmjerena spoznaja.'],
-        ['**broj 17**, za koji učenik provjerava je li prost', 1, 'Objekt ne mora biti tvarna stvar.'],
-        ['**učenik** koji provjerava djeljivost broja', 0, 'On provodi spoznajnu radnju.'],
-        ['**vlastita ljubomora** o kojoj netko razmišlja', 1, 'I vlastito stanje može postati predmet spoznaje.'],
-        ['**dječak** koji opipom prepoznaje ključ u džepu', 0, 'On opaža i prepoznaje, pa je subjekt.'],
+        ['astronomkinja koja prati komet', 0, 'Ona je ta koja spoznaje.'],
+        ['komet koji astronomkinja prati', 1, 'Na njega je usmjerena spoznaja.'],
+        ['broj 17, za koji učenik provjerava je li prost', 1, 'Objekt ne mora biti tvarna stvar.'],
+        ['učenik koji provjerava djeljivost broja', 0, 'On provodi spoznajnu radnju.'],
+        ['vlastita ljubomora o kojoj netko razmišlja', 1, 'I vlastito stanje može postati predmet spoznaje.'],
+        ['dječak koji opipom prepoznaje ključ u džepu', 0, 'On opaža i prepoznaje, pa je subjekt.'],
       ],
     },
     {
@@ -203,7 +203,7 @@ const poglavlje = {
   kviz: [
     { q: 'Što u spoznajnom odnosu označava pojam „objekt”?', o: ['ono što se spoznaje', 'onoga tko spoznaje', 'postupak dokazivanja', 'osjećaj sigurnosti'], t: 0, pokriva: ['2/subjekt-i-objekt'], exp: 'Objekt je ono na što je spoznaja usmjerena, bila to stvar, događaj, broj ili vlastito stanje.' },
     { q: 'Koja tvrdnja o spoznaji najbolje izražava realističko stajalište?', o: ['Objekt nastaje tek kad ga subjekt zamisli.', 'Subjekt i objekt u svemu su jedno te isto.', 'Objekt postoji i ima svojstva neovisno o subjektu.', 'O objektu vrijedi ono što odluči većina promatrača.'], t: 2, pokriva: ['2.1.1', '2/subjekt-i-objekt'], exp: 'Realist drži da subjekt zahvaća ono što postoji neovisno o njemu.' },
-    { q: 'Spoznaja se kao riječ može odnositi na:', o: ['samo na proces, nikad na rezultat', 'i na proces i na njegov rezultat', 'samo na istine dokazane u matematici', 'samo na ono što opažamo osjetilima'], t: 1, pokriva: ['2/spoznaja'], exp: 'Spoznajom zovemo i dolaženje do uvida i sam stečeni uvid. Ne ograničava se ni na matematiku ni na osjetila.' },
+    { q: 'Na što se može odnositi riječ „spoznaja”?', o: ['samo na proces, nikad na rezultat', 'i na proces i na njegov rezultat', 'samo na istine dokazane u matematici', 'samo na ono što opažamo osjetilima'], t: 1, pokriva: ['2/spoznaja'], exp: 'Spoznajom zovemo i dolaženje do uvida i sam stečeni uvid. Ne ograničava se ni na matematiku ni na osjetila.' },
     { q: 'Koje je pitanje epistemološko?', o: ['Koliko je star ovaj hrast u parku?', 'Treba li uvijek održati zadano obećanje?', 'Zašto nas neka glazba osobito dirne?', 'Kada je sjećanje dobar razlog za tvrdnju?'], t: 3, pokriva: ['2/epistemologija'], exp: 'Pita se o opravdanju, a to je predmet epistemologije. Ostala pitanja pripadaju drugim područjima.' },
     { q: 'Što po tradicionalnom određenju razlikuje znanje od sretnog pogotka?', o: ['jača uvjerenost', 'opravdanje', 'brži odgovor', 'suglasnost drugih'], t: 1, pokriva: ['2/vjerovanje-i-znanje', '2/opravdanje-i-dokaz'], exp: 'I pogodak može biti istinito vjerovanje, ali mu nedostaju dobri razlozi.' },
     { q: 'Netko iskreno i s dobrim razlogom vjeruje nešto neistinito. Koji uvjet znanja nije ispunjen?', o: ['istinitost', 'vjerovanje', 'opravdanje', 'uvjerenost'], t: 0, pokriva: ['2/vjerovanje-i-znanje'], exp: 'Vjerovanje i opravdanje postoje, ali tvrdnja nije istinita.' },

@@ -35,6 +35,22 @@ describe('Etika: poglavlja', () => {
   })
 })
 
+describe('pojmovi iz kataloga za 2027.', () => {
+  it.each([
+    ['poglavlje-01', ['izvanmoralno', 'moralni sud', 'moralni razvoj', 'upućenost na druge']],
+    ['poglavlje-10', ['dehumanizacija', 'dopustivost', 'budućih generacija']],
+    ['poglavlje-11', ['bioraznolikost', 'ekološki holizam', 'bioetički senzibilitet', 'ekološki aktivizam']],
+    ['poglavlje-12', ['odanost', 'međugeneracijska solidarnost']],
+    ['poglavlje-15', ['represija', 'samovolja', 'racionalni autoritet']],
+    ['poglavlje-17', ['perfekcionizam', 'amoralizam', 'etički skepticizam', 'moralni konflikt']],
+  ])('%s ih objašnjava uz vježbu i rješenje', async (id, pojmovi) => {
+    const { html } = await ETIKA_UCITAJ[id]()
+    const dio = html.slice(html.indexOf('id="pojmovi-kataloga"'), html.indexOf('Pojmovnik ·')).toLowerCase()
+    for (const pojam of pojmovi) expect(dio).toContain(pojam)
+    expect(dio).toContain('prikaži obrazloženo rješenje')
+  })
+})
+
 describe('EtikaViewer', () => {
   it('prikazuje popis s prvim rokom i otvara poglavlje u zatvorenom iframeu', async () => {
     render(<EtikaViewer subject={SKRIPTE.find((s) => s.id === 'eti')} onBack={() => {}} />)

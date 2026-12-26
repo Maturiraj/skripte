@@ -1742,7 +1742,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
     <h1 class="ch-title"><span class="acc">Sustavi</span> jednadžbi — supstitucija i eliminacija</h1>
   </div>
   <div class="topbar-R">
-    <span class="pill pts">5-9 BODOVA</span>
+    <span class="pill pts">Sustavi</span>
     <span class="pill time">~50 MIN</span>
     <span class="pill prio">★★★★★</span>
   </div>
@@ -1753,7 +1753,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
     <h2 class="welcome-h">⚖ Sustavi jednadžbi — dvije nepoznanice, dva uvjeta</h2>
     <button class="welcome-x" onclick="closeWelcome()" aria-label="Zatvori">✕</button>
   </div>
-  <p class="welcome-t">Sustavi jednadžbi daju <strong>5–9 bodova mature</strong>. Tri metode rješavanja: supstitucija, eliminacija (Gaussova), grafička. Dolaze u linij-linij, linij-parabola i linij-kružnica kombinacijama. <strong>Kalkulator sustava</strong>, 28 Drill pitanja i 9 primjera.</p>
+  <p class="welcome-t">Odaberi supstituciju ili eliminaciju prema koeficijentima. Dobiveni par mora zadovoljiti obje jednadžbe.</p>
 </div>
 
 <div class="restore" id="restore">
@@ -1789,7 +1789,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
     <span class="hero-prio">⭐⭐⭐⭐⭐</span>
   </div>
   <h2 class="hero-h"><span class="acc">Sustavi</span> jednadžbi — <span class="acc2">2 uvjeta, 2 nepoznanice</span></h2>
-  <p class="hero-sub">Dva uvjeta, dvije nepoznanice. <strong>5–9 bodova mature</strong>. Metode: supstitucija, eliminacija, grafička. Veza s P05 (linearne) i P06 (kvadratne).</p>
+  <p class="hero-sub">Zbrajanjem x + y = 7 i x − y = 1 dobivaš 2x = 8. Iz x = 4 slijedi y = 3, što potvrđuju i zbroj i razlika.</p>
   
   <div class="hero-chips">
     <span class="hero-chip"><span class="ci">📐</span> Tjeme, nultočke, diskriminanta</span>
@@ -2032,13 +2032,13 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
   </div>
 </div>
 
-<div class="sec-head"><span class="sec-badge">10 / 12</span><h3 class="sec-h">📝 NCVVO zadaci iz mature</h3></div>
+<div class="sec-head"><span class="sec-badge">10 / 12</span><h3 class="sec-h">📝 Zadatci za vježbu</h3></div>
 <div class="sec-body">
   <div class="ncvvo-wrap">
-    <div class="ncvvo-item"><div class="ncvvo-no">1</div><div class="ncvvo-content"><div style="font-family:var(--mono);font-size:9px;color:var(--amber);font-weight:700;margin-bottom:4px">MAT B 2024 LJETO · Zadatak 6 · 4 boda</div><div style="font-size:13.5px;color:var(--t1);font-weight:600;line-height:1.6">Rijesi sustav: x+2y=8, 3x−y=3.<br><span style="font-family:var(--mono);font-size:11px;color:var(--t2)">→ Eliminacija: 3(x+2y)−(3x−y)=24−3 → 7y=21 → y=3, x=2. <strong>(2,3)</strong>.</span></div></div></div>
-    <div class="ncvvo-item"><div class="ncvvo-no">2</div><div class="ncvvo-content"><div style="font-family:var(--mono);font-size:9px;color:var(--amber);font-weight:700;margin-bottom:4px">MAT B 2023 JESEN · Zadatak 7 · 4 boda</div><div style="font-size:13.5px;color:var(--t1);font-weight:600;line-height:1.6">Rijesi sustav: 2x+y=7, x−y=2.<br><span style="font-family:var(--mono);font-size:11px;color:var(--t2)">→ Zbrajanje: 3x=9 → x=3, y=1. <strong>(3,1)</strong>.</span></div></div></div>
-    <div class="ncvvo-item"><div class="ncvvo-no">3</div><div class="ncvvo-content"><div style="font-family:var(--mono);font-size:9px;color:var(--amber);font-weight:700;margin-bottom:4px">MAT B 2022 LJETO · Zadatak 8 · 5 bodova</div><div style="font-size:13.5px;color:var(--t1);font-weight:600;line-height:1.6">Presjeci y=x+2 i y=x².<br><span style="font-family:var(--mono);font-size:11px;color:var(--t2)">→ x²=x+2 → x=2 ili x=−1. Rješenja: <strong>(2,4)</strong> i <strong>(−1,1)</strong>.</span></div></div></div>
-    <div class="ncvvo-item"><div class="ncvvo-no">4</div><div class="ncvvo-content"><div style="font-family:var(--mono);font-size:9px;color:var(--amber);font-weight:700;margin-bottom:4px">MAT B 2021 LJETO · Zadatak 6 · 4 boda</div><div style="font-size:13.5px;color:var(--t1);font-weight:600;line-height:1.6">Dvije vrste artikala, cijena A=3€, B=5€, ukupno 100 kom za 380€.<br><span style="font-family:var(--mono);font-size:11px;color:var(--t2)">→ x+y=100, 3x+5y=380 → 2y=80 → y=40, x=60. <strong>60 kom A, 40 kom B</strong>.</span></div></div></div>
+    <div class="ncvvo-item"><div class="ncvvo-no">1</div><div class="ncvvo-content"><div style="font-family:var(--mono);font-size:9px;color:var(--amber);font-weight:700;margin-bottom:4px">Vježba za samoprovjeru</div><div style="font-size:13.5px;color:var(--t1);font-weight:600;line-height:1.6">Rijesi sustav: x+2y=8, 3x−y=3.<br><span style="font-family:var(--mono);font-size:11px;color:var(--t2)">→ Eliminacija: 3(x+2y)−(3x−y)=24−3 → 7y=21 → y=3, x=2. <strong>(2,3)</strong>.</span></div></div></div>
+    <div class="ncvvo-item"><div class="ncvvo-no">2</div><div class="ncvvo-content"><div style="font-family:var(--mono);font-size:9px;color:var(--amber);font-weight:700;margin-bottom:4px">Vježba za samoprovjeru</div><div style="font-size:13.5px;color:var(--t1);font-weight:600;line-height:1.6">Rijesi sustav: 2x+y=7, x−y=2.<br><span style="font-family:var(--mono);font-size:11px;color:var(--t2)">→ Zbrajanje: 3x=9 → x=3, y=1. <strong>(3,1)</strong>.</span></div></div></div>
+    <div class="ncvvo-item"><div class="ncvvo-no">3</div><div class="ncvvo-content"><div style="font-family:var(--mono);font-size:9px;color:var(--amber);font-weight:700;margin-bottom:4px">Vježba za samoprovjeru</div><div style="font-size:13.5px;color:var(--t1);font-weight:600;line-height:1.6">Presjeci y=x+2 i y=x².<br><span style="font-family:var(--mono);font-size:11px;color:var(--t2)">→ x²=x+2 → x=2 ili x=−1. Rješenja: <strong>(2,4)</strong> i <strong>(−1,1)</strong>.</span></div></div></div>
+    <div class="ncvvo-item"><div class="ncvvo-no">4</div><div class="ncvvo-content"><div style="font-family:var(--mono);font-size:9px;color:var(--amber);font-weight:700;margin-bottom:4px">Vježba za samoprovjeru</div><div style="font-size:13.5px;color:var(--t1);font-weight:600;line-height:1.6">Dvije vrste artikala, cijena A=3€, B=5€, ukupno 100 kom za 380€.<br><span style="font-family:var(--mono);font-size:11px;color:var(--t2)">→ x+y=100, 3x+5y=380 → 2y=80 → y=40, x=60. <strong>60 kom A, 40 kom B</strong>.</span></div></div></div>
   </div>
   <div class="bug-box"><div class="bug-head">🐛 Prepoznaj grešku — determinanta i tip rješenja</div><div class="bug-body"><div class="bug-quote">Sustav x+y=3, x−y=1. Student: <em>"D=1·(−1)−1·1=−2≠0 → beskonačno rješenja."</em></div><div class="bug-task">D≠0 → <span class="wrong">beskonačno rješenja</span></div><div class="bug-opts" id="bug1-opts">
       <div class="bug-opt" onclick="bugAns(1,0,this)">A) Točno — D≠0 znači beskonačno.</div>
@@ -2077,7 +2077,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
     <div class="pg-disc-ico">🎯</div>
     <div style="flex:1;min-width:0">
       <div class="pg-disc-ttl">Discere Simulator <span class="pg-disc-badge">STANDARD</span></div>
-      <div class="pg-disc-sub">Pravi ispit uvjeti — tajmer, bodovi, feedback. Vjeruj svojoj pripremi pod pritiskom.</div>
+      <div class="pg-disc-sub">Vježbaj uz mjerenje vremena i provjeru bodova. Vjeruj svojoj pripremi pod pritiskom.</div>
     </div>
   </div>
   <div class="pg-disc-split">
@@ -2094,7 +2094,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
     </div>
   </div>
   <div class="pg-disc-stats">
-    <div class="pg-disc-stat"><span class="pg-disc-stat-n">70+</span><span class="pg-disc-stat-l">ispita MAT A+B</span></div>
+    <div class="pg-disc-stat"><span class="pg-disc-stat-n">A i B</span><span class="pg-disc-stat-l">razine ispita</span></div>
     <div class="pg-disc-stat"><span class="pg-disc-stat-n">100%</span><span class="pg-disc-stat-l">feedback</span></div>
     <div class="pg-disc-stat"><span class="pg-disc-stat-n">${getPrice('starter').perMonth} €</span><span class="pg-disc-stat-l">/mjesec</span></div>
   </div>

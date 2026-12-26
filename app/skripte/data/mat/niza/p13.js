@@ -1724,7 +1724,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
     <h1 class="ch-title"><span class="acc">Geometrija</span> ravnine — trokuti, krug, površine</h1>
   </div>
   <div class="topbar-R">
-    <span class="pill pts">7-11 BODOVA</span>
+    <span class="pill pts">Sličnost</span>
     <span class="pill time">~55 MIN</span>
     <span class="pill prio">★★★★★</span>
   </div>
@@ -1735,7 +1735,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
     <h2 class="welcome-h">📐 Geometrija ravnine — trokuti, krug, površine</h2>
     <button class="welcome-x" onclick="closeWelcome()" aria-label="Zatvori">✕</button>
   </div>
-  <p class="welcome-t">Geometrija ravnine pokriva trokute (sinusov i kosinusov poučak, površina), četverokute, krug i kružnicu. <strong>7–11 bodova svake mature</strong> — najveći geometrijski dio mature. Kombinira se s trigonometrijom (P12) i vektorima (P11). Dobit ćeš <strong>Geometry Explorer 2.0</strong> (draggable vrhovi trokuta, krug), 3-mod kalkulator, 12 Challenge taskova, 9 SR primjera.</p>
+  <p class="welcome-t">Kako se mijenja površina kad sve duljine lika uvećaš tri puta? Razlikuj omjer duljina od omjera površina.</p>
 </div>
 
 <div class="restore" id="restore">
@@ -1771,7 +1771,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
     <span class="hero-prio">⭐⭐⭐⭐⭐</span>
   </div>
   <h2 class="hero-h"><span class="acc">Geometrija</span> ravnine — <span class="acc2">P i O</span></h2>
-  <p class="hero-sub">Trokuti (sinusov/kosinusov poučak, površina), četverokuti, krug i kružnica — <strong>7–11 bodova svake mature</strong>. Nadovezuje se na trigonometriju (P12) i vektore (P11). Temelj za geometriju prostora (P17).</p>
+  <p class="hero-sub">Trokut s osnovicom 4 cm i visinom 3 cm ima površinu 6 cm². Nakon uvećanja s faktorom 3 površina iznosi 9 · 6 = 54 cm².</p>
   
   <div class="hero-chips">
     <span class="hero-chip"><span class="ci">📐</span> Trokuti, četverokuti, krug</span>
@@ -2291,7 +2291,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 <!-- 10: NCVVO -->
 <div class="sec-head">
   <span class="sec-badge">10 / 12</span>
-  <h3 class="sec-h">📝 NCVVO stvarni zadaci iz mature</h3>
+  <h3 class="sec-h">📝 Zadatci za vježbu</h3>
 </div>
 <div class="sec-body">
   <p>Autentični zadaci iz MAT B mature — trokut, krug, četverokuti.</p>
@@ -2299,7 +2299,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
     <div class="ncvvo-item">
       <div class="ncvvo-no">1</div>
       <div class="ncvvo-content">
-        <div style="font-family:var(--mono);font-size:9px;color:var(--amber);font-weight:700;margin-bottom:4px">MAT B 2024 LJETO · Zadatak 19 · 4 boda</div>
+        <div style="font-family:var(--mono);font-size:9px;color:var(--amber);font-weight:700;margin-bottom:4px">Vježba za samoprovjeru</div>
         <div style="font-size:13.5px;color:var(--t1);font-weight:600;line-height:1.6">Izračunaj površinu trokuta sa stranicama a = 7, b = 8 i kutom γ = 60° između njih.<br>
         <span style="font-family:var(--mono);font-size:11px;color:var(--t2);line-height:1.7">→ P = (a·b·sin γ)/2 = (7·8·sin 60°)/2 = 28·(√3/2) = <strong style="color:var(--green)">14√3 ≈ 24.25</strong>.</span></div>
       </div>
@@ -2307,7 +2307,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
     <div class="ncvvo-item">
       <div class="ncvvo-no">2</div>
       <div class="ncvvo-content">
-        <div style="font-family:var(--mono);font-size:9px;color:var(--amber);font-weight:700;margin-bottom:4px">MAT B 2023 LJETO · Zadatak 21 · 5 bodova</div>
+        <div style="font-family:var(--mono);font-size:9px;color:var(--amber);font-weight:700;margin-bottom:4px">Vježba za samoprovjeru</div>
         <div style="font-size:13.5px;color:var(--t1);font-weight:600;line-height:1.6">U trokutu je a = 10, b = 8, α = 45°. Koliko je kut β?<br>
         <span style="font-family:var(--mono);font-size:11px;color:var(--t2);line-height:1.7">→ Sinusov poučak: sin β = b·sin α/a = 8·(√2/2)/10 = 4√2/10 ≈ 0.566. β ≈ <strong style="color:var(--cyan)">34.45°</strong>.</span></div>
       </div>
@@ -2315,7 +2315,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
     <div class="ncvvo-item">
       <div class="ncvvo-no">3</div>
       <div class="ncvvo-content">
-        <div style="font-family:var(--mono);font-size:9px;color:var(--amber);font-weight:700;margin-bottom:4px">MAT B 2022 LJETO · Zadatak 23 · 5 bodova</div>
+        <div style="font-family:var(--mono);font-size:9px;color:var(--amber);font-weight:700;margin-bottom:4px">Vježba za samoprovjeru</div>
         <div style="font-size:13.5px;color:var(--t1);font-weight:600;line-height:1.6">Krug ima opseg 10π cm. Kolika je njegova površina?<br>
         <span style="font-family:var(--mono);font-size:11px;color:var(--t2);line-height:1.7">→ O = 2rπ = 10π → r = 5. P = r²π = <strong style="color:var(--pink)">25π cm²</strong> ≈ 78.54 cm².</span></div>
       </div>
@@ -2323,7 +2323,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
     <div class="ncvvo-item">
       <div class="ncvvo-no">4</div>
       <div class="ncvvo-content">
-        <div style="font-family:var(--mono);font-size:9px;color:var(--amber);font-weight:700;margin-bottom:4px">MAT B 2021 JESEN · Zadatak 24 · 4 boda</div>
+        <div style="font-family:var(--mono);font-size:9px;color:var(--amber);font-weight:700;margin-bottom:4px">Vježba za samoprovjeru</div>
         <div style="font-size:13.5px;color:var(--t1);font-weight:600;line-height:1.6">U pravokutnom trokutu katete su 6 i 8 cm. Izračunaj opseg upisane kružnice.<br>
         <span style="font-family:var(--mono);font-size:11px;color:var(--t2);line-height:1.7">→ Hipotenuza c = √(36+64) = 10. P = 6·8/2 = 24. s = (6+8+10)/2 = 12. r = P/s = 2. Opseg = 2rπ = <strong style="color:var(--amber)">4π ≈ 12.57 cm</strong>.</span></div>
       </div>
@@ -2392,7 +2392,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
     <div class="pg-disc-ico">🎯</div>
     <div style="flex:1;min-width:0">
       <div class="pg-disc-ttl">Discere Simulator <span class="pg-disc-badge">STANDARD</span></div>
-      <div class="pg-disc-sub">Pravi ispit uvjeti — tajmer, bodovi, feedback. Vjeruj svojoj pripremi pod pritiskom.</div>
+      <div class="pg-disc-sub">Vježbaj uz mjerenje vremena i provjeru bodova. Vjeruj svojoj pripremi pod pritiskom.</div>
     </div>
   </div>
   <div class="pg-disc-split">
@@ -2409,7 +2409,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
     </div>
   </div>
   <div class="pg-disc-stats">
-    <div class="pg-disc-stat"><span class="pg-disc-stat-n">70+</span><span class="pg-disc-stat-l">ispita MAT A+B</span></div>
+    <div class="pg-disc-stat"><span class="pg-disc-stat-n">A i B</span><span class="pg-disc-stat-l">razine ispita</span></div>
     <div class="pg-disc-stat"><span class="pg-disc-stat-n">100%</span><span class="pg-disc-stat-l">feedback</span></div>
     <div class="pg-disc-stat"><span class="pg-disc-stat-n">${getPrice('starter').perMonth} €</span><span class="pg-disc-stat-l">/mjesec</span></div>
   </div>

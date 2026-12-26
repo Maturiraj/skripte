@@ -25,9 +25,15 @@ const GROUPS = [
   { id: 'stilistika', title: 'Stilistika i versifikacija', subtitle: 'Tropi · figure · vrste stiha · strofa', range: [17, 18], eye: 'III' },
   { id: 'jezik', title: 'Jezikoslovlje', subtitle: 'Fonetika · morfologija · sintaksa · leksikologija', range: [19, 24], eye: 'IV' },
   { id: 'pisanje', title: 'Pravopis i pisanje', subtitle: 'Pravopis · interpunkcija · školski esej · sažetak', range: [25, 28], eye: 'V' },
+  { id: 'citanje', title: 'Djela i čitanje s razumijevanjem', subtitle: 'Matoš · Šimić · čitanje s dokazima', range: [29, 32], eye: 'VI' },
 ];
 
 const CHAPTER_META = {
+  h29:{"short": "Matoš · tri novele", "sub": "Camao, Cvijet sa raskršća i Kip domovine leta 188*"},
+  h30:{"short": "Šimić · izbor iz poezije", "sub": "Slobodni stih, motivi i pjesničke slike"},
+  h31:{"short": "Čitanje neknjiževnih tekstova", "sub": "Tablice, usporedba izvora i vjerodostojnost"},
+  h32:{"short": "Nepoznati književni ulomak", "sub": "Pripovjedač, motivi i zaključivanje"},
+
   h01:{short:'Antika',sub:'Homer · Sofoklo · Biblija · Vergilije'},
   h02:{short:'Srednji vijek',sub:'Bašćanska ploča · glagoljica'},
   h03:{short:'Renesansa',sub:'Petrarca · Shakespeare · Cervantes'},
@@ -39,7 +45,7 @@ const CHAPTER_META = {
   h09:{short:'Egzistencijalizam',sub:'Camus · Sartre · Beckett'},
   h10:{short:'Postmoderna',sub:'Eco · Borges · Pavličić'},
   h11:{short:'Stari hrv. pisci',sub:'Marulić · Hektorović · Lucić · Držić'},
-  h12:{short:'Marulić · Judita',sub:'prva hrvatska tiskana knjiga'},
+  h12:{short:'Marulić · Judita',sub:'hrvatski renesansni ep'},
   h13:{short:'Gundulić · Dubravka',sub:'pastoralna alegorija slobode'},
   h14:{short:'Mažuranić · Smail-aga',sub:'romantizam i deseterac'},
   h15:{short:'Šenoa · Prijan Lovro',sub:'realistička novela'},
@@ -825,7 +831,7 @@ export default function HrvatskiIndexPage() {
                 backgroundClip: 'text',
                 animation: 'hrv-shimmer 8s ease-in-out infinite',
                 display: 'inline-block',
-              }}>28 poglavlja</span>
+              }}>32 poglavlja</span>
             </h1>
 
             <p style={{
@@ -841,9 +847,9 @@ export default function HrvatskiIndexPage() {
               display: 'flex', gap: 8, flexWrap: 'wrap',
               position: 'relative', zIndex: 1,
             }}>
-              <span className="hchip br">⏱ ~14h ukupno</span>
+              <span className="hchip br">198 zadataka za vježbu</span>
               <span className="hchip go">📜 Književnost · jezik · pisanje</span>
-              <span className="hchip pa">★ 28 poglavlja</span>
+              <span className="hchip pa">★ 32 poglavlja</span>
             </div>
           </div>
 
@@ -884,8 +890,8 @@ export default function HrvatskiIndexPage() {
                     const meta = CHAPTER_META[c.slug] || { short: c.title, sub: '' };
                     const isHov = hovered === c.slug;
                     return (
+                      <div key={c.slug} style={{display:'grid', gap:6}}>
                       <Link
-                        key={c.slug}
                         href={`/skripte/hrv/${c.slug}`}
                         className="hrv-card"
                         onMouseEnter={() => { setHovered(c.slug); router.prefetch(`/skripte/hrv/${c.slug}`); }}
@@ -930,6 +936,8 @@ export default function HrvatskiIndexPage() {
                           }}>→</span>
                         </div>
                       </Link>
+                      {c.number <= 28 && <Link prefetch={false} style={{color:'var(--gold)',fontSize:15,padding:'6px 10px'}} href={'/skripte/hrv/'+c.slug+'/vjezbe'}>Vježbe s rješenjima →</Link>}
+                      </div>
                     );
                   })}
                 </div>

@@ -1725,7 +1725,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
     <h1 class="ch-title"><span class="acc">Eksponencijalna</span> i logaritamska</h1>
   </div>
   <div class="topbar-R">
-    <span class="pill pts">6-10 BODOVA</span>
+    <span class="pill pts">Modeliranje</span>
     <span class="pill time">~55 MIN</span>
     <span class="pill prio">★★★★★</span>
   </div>
@@ -1736,7 +1736,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
     <h2 class="welcome-h">📈 Eksp. i log. — moćan tandem za rast i raspad</h2>
     <button class="welcome-x" onclick="closeWelcome()" aria-label="Zatvori">✕</button>
   </div>
-  <p class="welcome-t">Eksponencijalna i logaritamska funkcija — <strong>6–10 bodova svake mature</strong>. Modeliraju rast (kamate, populacija) i raspad (radioaktivnost). Dobit ćeš <strong>Funkcija Visualizer 2.0</strong> s drag-bazom, prikaz aˣ i log_a x kao međusobnih inverzâ, 3-mod kalkulator (vrijednost / pravila / kamate), 12 Challenge taskova i 9 SR primjera s mini-grafovima.</p>
+  <p class="welcome-t">Ako se količina udvostručuje svaki sat, kojim izrazom možeš opisati njezinu vrijednost nakon t sati?</p>
 </div>
 
 <div class="restore" id="restore">
@@ -1772,7 +1772,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
     <span class="hero-prio">⭐⭐⭐⭐⭐</span>
   </div>
   <h2 class="hero-h"><span class="acc">Eksponencijalna</span> i <span class="acc2">logaritamska</span> funkcija</h2>
-  <p class="hero-sub">aˣ, log_a x, pravila logaritama, eksponencijalne i logaritamske jednadžbe — <strong>6–10 bodova svake mature</strong>. Modeliraju rast i raspad. Inverzi jedan drugog: ako razumiješ jedno, riješio si i drugo.</p>
+  <p class="hero-sub">Početnih 5 jedinica nakon t sati daje 5 · 2ᵗ. Za 40 jedinica riješi 2ᵗ = 8 pa dobivaš t = 3.</p>
   
   <div class="hero-chips">
     <span class="hero-chip"><span class="ci">📈</span> f(x) = aˣ ↔ log_a x</span>
@@ -2279,7 +2279,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 <!-- SEKCIJA 10: NCVVO ZADACI -->
 <div class="sec-head">
   <span class="sec-badge">10 / 12</span>
-  <h3 class="sec-h">📝 NCVVO stvarni zadaci iz mature</h3>
+  <h3 class="sec-h">📝 Zadatci za vježbu</h3>
 </div>
 <div class="sec-body">
   <p>Autentični zadaci iz MAT B mature — eksp. i log. jednadžbe, pretvorbe, kamate.</p>
@@ -2288,7 +2288,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
     <div class="ncvvo-item">
       <div class="ncvvo-no">1</div>
       <div class="ncvvo-content">
-        <div style="font-family:var(--mono);font-size:9px;color:var(--amber);font-weight:700;margin-bottom:4px">MAT B 2024 LJETO · Zadatak 9 · 4 boda</div>
+        <div style="font-family:var(--mono);font-size:9px;color:var(--amber);font-weight:700;margin-bottom:4px">Vježba za samoprovjeru</div>
         <div style="font-size:13.5px;color:var(--t1);font-weight:600;line-height:1.6">Riješi jednadžbu 3ˣ⁺² = 81.<br>
         <span style="font-family:var(--mono);font-size:11px;color:var(--t2);line-height:1.7">→ 81 = 3⁴, pa 3ˣ⁺² = 3⁴ → x + 2 = 4 → <strong style="color:var(--green)">x = 2</strong>.</span></div>
       </div>
@@ -2297,7 +2297,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
     <div class="ncvvo-item">
       <div class="ncvvo-no">2</div>
       <div class="ncvvo-content">
-        <div style="font-family:var(--mono);font-size:9px;color:var(--amber);font-weight:700;margin-bottom:4px">MAT B 2023 JESEN · Zadatak 11 · 5 bodova</div>
+        <div style="font-family:var(--mono);font-size:9px;color:var(--amber);font-weight:700;margin-bottom:4px">Vježba za samoprovjeru</div>
         <div style="font-size:13.5px;color:var(--t1);font-weight:600;line-height:1.6">Izračunaj log_2 64 + log_3 27.<br>
         <span style="font-family:var(--mono);font-size:11px;color:var(--t2);line-height:1.7">→ log_2 64 = log_2 2⁶ = 6. log_3 27 = log_3 3³ = 3. Zbroj = <strong style="color:var(--cyan)">9</strong>.</span></div>
       </div>
@@ -2306,7 +2306,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
     <div class="ncvvo-item">
       <div class="ncvvo-no">3</div>
       <div class="ncvvo-content">
-        <div style="font-family:var(--mono);font-size:9px;color:var(--amber);font-weight:700;margin-bottom:4px">MAT B 2022 LJETO · Zadatak 13 · 5 bodova</div>
+        <div style="font-family:var(--mono);font-size:9px;color:var(--amber);font-weight:700;margin-bottom:4px">Vježba za samoprovjeru</div>
         <div style="font-size:13.5px;color:var(--t1);font-weight:600;line-height:1.6">Iznos od 1000 € uložen je uz godišnju kamatnu stopu 5% (složena kamata). Koliko iznosi nakon 3 godine?<br>
         <div style="margin:8px 0;display:flex;justify-content:center">
           <svg viewBox="0 0 320 70" width="320" height="70" style="background:rgba(10,15,26,0.6);border-radius:6px;border:1px solid var(--bdm)">
@@ -2331,7 +2331,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
     <div class="ncvvo-item">
       <div class="ncvvo-no">4</div>
       <div class="ncvvo-content">
-        <div style="font-family:var(--mono);font-size:9px;color:var(--amber);font-weight:700;margin-bottom:4px">MAT B 2021 JESEN · Zadatak 8 · 4 boda</div>
+        <div style="font-family:var(--mono);font-size:9px;color:var(--amber);font-weight:700;margin-bottom:4px">Vježba za samoprovjeru</div>
         <div style="font-size:13.5px;color:var(--t1);font-weight:600;line-height:1.6">Riješi jednadžbu log_2 (x − 1) = 3.<br>
         <span style="font-family:var(--mono);font-size:11px;color:var(--t2);line-height:1.7">→ x − 1 = 2³ = 8 → <strong style="color:var(--cyan)">x = 9</strong>. Provjera: x = 9 &gt; 1 ✓ (uvjet x − 1 &gt; 0).</span></div>
       </div>
@@ -2344,7 +2344,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
     <div class="pg-disc-ico">🎯</div>
     <div style="flex:1;min-width:0">
       <div class="pg-disc-ttl">Discere Simulator <span class="pg-disc-badge">STANDARD</span></div>
-      <div class="pg-disc-sub">Pravi ispit uvjeti — tajmer, bodovi, feedback. Vjeruj svojoj pripremi pod pritiskom.</div>
+      <div class="pg-disc-sub">Vježbaj uz mjerenje vremena i provjeru bodova. Vjeruj svojoj pripremi pod pritiskom.</div>
     </div>
   </div>
   <div class="pg-disc-split">
@@ -2361,7 +2361,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
     </div>
   </div>
   <div class="pg-disc-stats">
-    <div class="pg-disc-stat"><span class="pg-disc-stat-n">70+</span><span class="pg-disc-stat-l">ispita MAT A+B</span></div>
+    <div class="pg-disc-stat"><span class="pg-disc-stat-n">A i B</span><span class="pg-disc-stat-l">razine ispita</span></div>
     <div class="pg-disc-stat"><span class="pg-disc-stat-n">100%</span><span class="pg-disc-stat-l">feedback</span></div>
     <div class="pg-disc-stat"><span class="pg-disc-stat-n">${getPrice('starter').perMonth} €</span><span class="pg-disc-stat-l">/mjesec</span></div>
   </div>

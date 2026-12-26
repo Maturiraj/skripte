@@ -1,13 +1,15 @@
 import { getPrice } from '@/lib/billing/plans'
 // Maturiraj.hr — Engleski viša razina
-// Poglavlje 10: Open cloze
+// Poglavlje 10: Dopunjavanje ponuđenim riječima
 // Auto-generirano — ne editirati ručno
+
+import { V_PONUDENE_RIJECI, VJEZBE_JS } from '../ispitneVjezbe'
 
 export const meta = {
   id: 10,
   slug: "poglavlje10",
-  title: "Open cloze",
-  subtitle: "Zadatak A \u00b7 8\u201310 praznina \u00b7 bez ponu\u0111enih odgovora \u00b7 jedna to\u010dna rije\u010d",
+  title: "Dopunjavanje ponuđenim riječima",
+  subtitle: "Peta skupina čitanja · 8 praznina · ponuđene riječi",
   blok: 3,
   blokNaziv: "Use of English",
   prev: 9,
@@ -305,7 +307,7 @@ a{color:inherit;text-decoration:none}
   <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(8)" style="cursor:pointer"><span class="sb-dot"></span> 08 · Prijedlozi, linkeri, relative clauses</div>
   <div class="sb-label">// Blok 3 — Use of English</div>
   <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(9)" style="cursor:pointer"><span class="sb-dot"></span> 09 · Word formation</div>
-  <div class="sb-item active" onclick="closeMobDrawer();navigateChapter(10)" style="cursor:pointer"><span class="sb-dot"></span> 10 · Open cloze</div>
+  <div class="sb-item active" onclick="closeMobDrawer();navigateChapter(10)" style="cursor:pointer"><span class="sb-dot"></span> 10 · Dopunjavanje ponuđenim riječima</div>
   <div class="sb-item" onclick="closeMobDrawer();navigateChapter(11)" style="cursor:pointer"><span class="sb-dot"></span> 11 · Key word transformation</div>
   <div class="sb-item" onclick="closeMobDrawer();navigateChapter(12)" style="cursor:pointer"><span class="sb-dot"></span> 12 · Multiple choice cloze</div>
   <div class="sb-label">// Blok 4 — Writing</div>
@@ -345,7 +347,7 @@ a{color:inherit;text-decoration:none}
   <div class="sb-item done-ch" onclick="navigateChapter(8)" style="cursor:pointer"><span class="sb-dot"></span>08 · Prijedlozi, linkeri, relative clauses</div>
   <div class="sb-label">// Blok 3 — Use of English</div>
   <div class="sb-item done-ch" onclick="navigateChapter(9)" style="cursor:pointer"><span class="sb-dot"></span>09 · Word formation</div>
-  <div class="sb-item active" onclick="navigateChapter(10)" style="cursor:pointer"><span class="sb-dot"></span>10 · Open cloze</div>
+  <div class="sb-item active" onclick="navigateChapter(10)" style="cursor:pointer"><span class="sb-dot"></span>10 · Dopunjavanje ponuđenim riječima</div>
   <div class="sb-item" onclick="navigateChapter(11)" style="cursor:pointer"><span class="sb-dot"></span>11 · Key word transformation</div>
   <div class="sb-item" onclick="navigateChapter(12)" style="cursor:pointer"><span class="sb-dot"></span>12 · Multiple choice cloze</div>
   <div class="sb-label">// Blok 4 — Writing</div>
@@ -359,7 +361,7 @@ a{color:inherit;text-decoration:none}
   <div class="sb-label">// Blok 6 — Vocab + Exam</div>
   <div class="sb-item" onclick="navigateChapter(19)" style="cursor:pointer"><span class="sb-dot"></span>19 · Vokabular i frazalni glagoli</div>
   <div class="sb-item" onclick="navigateChapter(20)" style="cursor:pointer"><span class="sb-dot"></span>20 · Završna priprema</div>
-<div class="sb-footer">10 / 20 · open cloze<br>maturiraj.hr</div>
+<div class="sb-footer">10 / 20 · dopunjavanje ponuđenim riječima<br>maturiraj.hr</div>
 </nav>
 
 
@@ -391,7 +393,7 @@ a{color:inherit;text-decoration:none}
   <div class="layer active" id="l0">
     <div class="hero">
       <div class="hero-eyebrow">chapter 10 of 20 · blok 3 — use of english</div>
-      <h1 class="hero-title">Open Cloze<br><span>gramatičke praznine</span></h1>
+      <h1 class="hero-title">Dopunjavanje<br><span>ponuđenim riječima</span></h1>
       <div class="hero-meta">
         <span class="hero-badge hb-time">⏱ ~2 min</span>
         <span class="hero-badge hb-level">viša razina</span>
@@ -412,10 +414,11 @@ a{color:inherit;text-decoration:none}
       <div class="callout-icon">ℹ️</div>
       <div class="callout-body">
         <div class="callout-title">Kako to izgleda na ispitu</div>
-        <div class="callout-text">U petoj skupini čitanja dopunjavaš tekst s 8 praznina, ali <b>riječi su ponuđene</b> i ima ih više nego praznina. Ovdje prvo vježbaš teži oblik bez ponuđenih riječi. Ako zapneš, otvori popis riječi iznad teksta.</div>
+        <div class="callout-text">U petoj skupini čitanja dopunjavaš tekst s osam praznina prema ponuđenom popisu. Nakon ogleda u formatu ispita možeš vježbati i dodatni teži oblik s upisivanjem riječi.</div>
       </div>
     </div>
-    <div class="sec-label">// što je open cloze</div>
+    ${V_PONUDENE_RIJECI}
+    <div class="sec-label">// strategije dopunjavanja</div>
     <div class="stat-grid">
       <div class="stat-card"><div class="stat-icon blue">OC</div><div class="stat-name">Zadatak</div><div class="stat-desc">Tekst s prazninama u koje ide po jedna gramatička ili funkcijska riječ. Na ispitu su riječi ponuđene</div></div>
       <div class="stat-card"><div class="stat-icon green">gram</div><div class="stat-name">Gramatičke riječi</div><div class="stat-desc">Praznine su gotovo uvijek <b>funkcionalne</b>: veznici, prijedlozi, zamjenice, modalni, članci, kvantifikatori</div></div>
@@ -424,7 +427,7 @@ a{color:inherit;text-decoration:none}
     </div>
     <div class="sec-label">// 5 panic-proof pravila</div>
     <div class="panic-box">
-      <div class="panic-hd">🇬🇧 open cloze — strategija za svaku prazninu</div>
+      <div class="panic-hd">Strategija za svaku prazninu</div>
       <div class="panic-body">
         <div class="panic-step"><div class="panic-num">1</div><div class="panic-text"><b>Pročitaj cijeli tekst jednom.</b> Razumi temu i tijek — ne rješavaj praznine pri prvom čitanju.</div></div>
         <div class="panic-step"><div class="panic-num">2</div><div class="panic-text"><b>Identificiraj kategoriju praznine.</b> Je li to veznik? Prijedlog? Pomoćni glagol? Zamjenica? Svaka kategorija ima ograničen skup mogućih odgovora.</div></div>
@@ -531,7 +534,7 @@ a{color:inherit;text-decoration:none}
 
     <!-- VEZNICI -->
     <div id="sec-cat-conjunctions" class="sec-label" style="margin-top:36px">// veznici — kad tekst mijenja smjer ili dodaje ideju</div>
-    <p class="prose">Veznici su daleko najčešća kategorija u Open Cloze. Ključ je prepoznati <em>logički odnos</em> između dviju rečenica ili dijelova rečenice.</p>
+    <p class="prose">Pri odabiru veznika prepoznaj <em>logički odnos</em> između rečenica ili njihovih dijelova.</p>
     <div style="background:var(--bg-card);border:1px solid var(--bd-mid);border-radius:var(--r3);overflow:hidden;margin:14px 0 20px">
       <div style="display:grid;grid-template-columns:140px 1fr 1fr;border-bottom:1px solid var(--bd)">
         <div style="padding:9px 14px;font-family:var(--mono);font-size:10px;font-weight:700;letter-spacing:1.5px;color:var(--t3);border-right:1px solid var(--bd);background:var(--bg-surface)">ODNOS</div>
@@ -670,7 +673,7 @@ a{color:inherit;text-decoration:none}
   </div><!-- /l1 -->
   <!-- ═══ LAYER 2 ═══ -->
   <div class="layer" id="l2">
-    <div class="sec-label">// interaktivni open cloze tekst</div>
+    <div class="sec-label">// dodatna vježba · upisivanje riječi</div>
     <p style="font-size:13px;color:var(--t2);font-family:var(--mono);margin-bottom:14px">Pročitaj tekst, zatim upiši jednu točnu riječ u svaku prazninu. Pritisni <b>Provjeri sve</b> ili Enter da provjeriš svaki odgovor zasebno.</p>
 
     <details class="callout callout-tip" style="display:block"><summary style="cursor:pointer;font-family:var(--mono);font-size:12.5px;color:var(--t1)">Pokaži ponuđene riječi (kao na ispitu)</summary><div class="callout-text" style="margin-top:8px">able · although · capable · during · how · into · largely · that · well · what · which. Riječi "although" i "which" ovdje trebaju dvaput, a dvije riječi su viška. Na ispitu se svaka riječ koristi najviše jednom.</div></details>
@@ -842,6 +845,7 @@ a{color:inherit;text-decoration:none}
 </div>
 </main>
 <script>
+${VJEZBE_JS}
 const PAGE_KEY='maturiraj_en_visa_p10';
 
 // CLOZE DATA — authentic-style open cloze passage

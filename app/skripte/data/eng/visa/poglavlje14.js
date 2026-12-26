@@ -301,7 +301,7 @@ a{color:inherit;text-decoration:none}
   <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(8)" style="cursor:pointer"><span class="sb-dot"></span> 08 · Prijedlozi, linkeri, relative clauses</div>
   <div class="sb-label">// Blok 3 — Use of English</div>
   <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(9)" style="cursor:pointer"><span class="sb-dot"></span> 09 · Word formation</div>
-  <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(10)" style="cursor:pointer"><span class="sb-dot"></span> 10 · Open cloze</div>
+  <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(10)" style="cursor:pointer"><span class="sb-dot"></span> 10 · Dopunjavanje ponuđenim riječima</div>
   <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(11)" style="cursor:pointer"><span class="sb-dot"></span> 11 · Key word transformation</div>
   <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(12)" style="cursor:pointer"><span class="sb-dot"></span> 12 · Multiple choice cloze</div>
   <div class="sb-label">// Blok 4 — Writing</div>
@@ -341,7 +341,7 @@ a{color:inherit;text-decoration:none}
   <div class="sb-item done-ch" onclick="navigateChapter(8)" style="cursor:pointer"><span class="sb-dot"></span>08 · Prijedlozi, linkeri, relative clauses</div>
   <div class="sb-label">// Blok 3 — Use of English</div>
   <div class="sb-item done-ch" onclick="navigateChapter(9)" style="cursor:pointer"><span class="sb-dot"></span>09 · Word formation</div>
-  <div class="sb-item done-ch" onclick="navigateChapter(10)" style="cursor:pointer"><span class="sb-dot"></span>10 · Open cloze</div>
+  <div class="sb-item done-ch" onclick="navigateChapter(10)" style="cursor:pointer"><span class="sb-dot"></span>10 · Dopunjavanje ponuđenim riječima</div>
   <div class="sb-item done-ch" onclick="navigateChapter(11)" style="cursor:pointer"><span class="sb-dot"></span>11 · Key word transformation</div>
   <div class="sb-item done-ch" onclick="navigateChapter(12)" style="cursor:pointer"><span class="sb-dot"></span>12 · Multiple choice cloze</div>
   <div class="sb-label">// Blok 4 — Writing</div>
@@ -655,8 +655,9 @@ a{color:inherit;text-decoration:none}
       <div style="display:grid;grid-template-columns:1fr 1fr 1fr;border-bottom:1px solid var(--bd)"><div style="padding:9px 14px;font-size:13px;color:var(--amber);border-right:1px solid var(--bd);font-family:var(--mono);font-weight:700">140–169</div><div style="padding:9px 14px;font-size:13px;color:var(--amber);border-right:1px solid var(--bd)">−2 boda</div><div style="padding:9px 14px;font-size:13px;color:var(--t2)">Izvršenje zadatka</div></div>
       <div style="display:grid;grid-template-columns:1fr 1fr 1fr;border-bottom:1px solid var(--bd)"><div style="padding:9px 14px;font-size:13px;color:var(--red);border-right:1px solid var(--bd);font-family:var(--mono);font-weight:700">110–139</div><div style="padding:9px 14px;font-size:13px;color:var(--red);border-right:1px solid var(--bd)">−3 boda</div><div style="padding:9px 14px;font-size:13px;color:var(--t2)">Izvršenje zadatka</div></div>
       <div style="display:grid;grid-template-columns:1fr 1fr 1fr;border-bottom:1px solid var(--bd)"><div style="padding:9px 14px;font-size:13px;color:var(--red);border-right:1px solid var(--bd);font-family:var(--mono);font-weight:700">70–109</div><div style="padding:9px 14px;font-size:13px;color:var(--red);border-right:1px solid var(--bd)">−4 boda</div><div style="padding:9px 14px;font-size:13px;color:var(--t2)">Izvršenje zadatka</div></div>
-      <div style="display:grid;grid-template-columns:1fr 1fr 1fr"><div style="padding:9px 14px;font-size:13px;color:var(--red);border-right:1px solid var(--bd);font-family:var(--mono);font-weight:700">manje od 70</div><div style="padding:9px 14px;font-size:13px;color:var(--red);border-right:1px solid var(--bd)">0 bodova</div><div style="padding:9px 14px;font-size:13px;color:var(--t2)">Preostali kriteriji ne mogu dobiti više od 1 boda</div></div>
+      <div style="display:grid;grid-template-columns:1fr 1fr 1fr"><div style="padding:9px 14px;font-size:13px;color:var(--red);border-right:1px solid var(--bd);font-family:var(--mono);font-weight:700">manje od 70</div><div style="padding:9px 14px;font-size:13px;color:var(--red);border-right:1px solid var(--bd)">0 bodova</div><div style="padding:9px 14px;font-size:13px;color:var(--t2)">0 bodova za cijeli esej. Ostali kriteriji se ne boduju.</div></div>
     </div>
+    <p class="prose">Za esej od najmanje 70 riječi kojemu je Izvršenje zadatka zbog duljine ocijenjeno s 0, svaki ostali kriterij nosi najviše 1 bod.</p>
     <div class="callout callout-tip">
       <div class="callout-icon">💡</div>
       <div class="callout-body">

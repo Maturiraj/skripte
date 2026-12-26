@@ -1746,7 +1746,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
     <h1 class="ch-title"><span class="acc">Kvadratne</span> jednadžbe — diskriminanta, nultočke</h1>
   </div>
   <div class="topbar-R">
-    <span class="pill pts">10-14 BODOVA</span>
+    <span class="pill pts">Jednadžbe</span>
     <span class="pill time">~60 MIN</span>
     <span class="pill prio">★★★★★</span>
   </div>
@@ -1757,7 +1757,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
     <h2 class="welcome-h">📐 Kvadratne jednadžbe — srce algebre mature</h2>
     <button class="welcome-x" onclick="closeWelcome()" aria-label="Zatvori">✕</button>
   </div>
-  <p class="welcome-t">Kvadratne jednadžbe pokrivaju <strong>10–14 bodova svake mature</strong> — najvažnija tema! Nauči diskriminantu, kvadratnu formulu, Vièteove formule i faktorizaciju. <strong>Kalkulator diskriminante</strong>, 28 Drill pitanja, 9 SR primjera i interaktivni vizualizator.</p>
+  <p class="welcome-t">Možeš li prije računanja odrediti broj realnih rješenja? Izračunaj diskriminantu i poveži je s položajem parabole.</p>
 </div>
 
 <div class="restore" id="restore">
@@ -1793,7 +1793,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
     <span class="hero-prio">⭐⭐⭐⭐⭐</span>
   </div>
   <h2 class="hero-h"><span class="acc">Kvadratne</span> jednadžbe — <span class="acc2">ax²+bx+c=0</span></h2>
-  <p class="hero-sub">Jednadžba ax² + bx + c = 0. <strong>10–14 bodova svake mature</strong>. Najčešća tema — dolazi s kvadratnom funkcijom (P09) i nejednadžbama (P05).</p>
+  <p class="hero-sub">Za x² − 6x + 9 = 0 diskriminanta iznosi 36 − 36 = 0. Jedino je rješenje x = 3 jer je lijeva strana (x − 3)².</p>
   
   <div class="hero-chips">
     <span class="hero-chip"><span class="ci">📐</span> Tjeme, nultočke, diskriminanta</span>
@@ -2060,26 +2060,26 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
   </div>
 </div>
 
-<div class="sec-head"><span class="sec-badge">10 / 12</span><h3 class="sec-h">📝 NCVVO zadaci iz mature</h3></div>
+<div class="sec-head"><span class="sec-badge">10 / 12</span><h3 class="sec-h">📝 Zadatci za vježbu</h3></div>
 <div class="sec-body">
   <div class="ncvvo-wrap">
     <div class="ncvvo-item"><div class="ncvvo-no">1</div><div class="ncvvo-content">
-      <div style="font-family:var(--mono);font-size:9px;color:var(--amber);font-weight:700;margin-bottom:4px">MAT B 2024 LJETO · Zadatak 14 · 4 boda</div>
+      <div style="font-family:var(--mono);font-size:9px;color:var(--amber);font-weight:700;margin-bottom:4px">Vježba za samoprovjeru</div>
       <div style="font-size:13.5px;color:var(--t1);font-weight:600;line-height:1.6">Odredi rješenja jednadžbe x² − 7x + 12 = 0.<br>
       <span style="font-family:var(--mono);font-size:11px;color:var(--t2)">→ D = 49−48 = 1. x₁=(7+1)/2=4, x₂=(7−1)/2=3. Provjera: 4+3=7 ✓, 4·3=12 ✓.</span></div>
     </div></div>
     <div class="ncvvo-item"><div class="ncvvo-no">2</div><div class="ncvvo-content">
-      <div style="font-family:var(--mono);font-size:9px;color:var(--amber);font-weight:700;margin-bottom:4px">MAT B 2023 LJETO · Zadatak 12 · 3 boda</div>
+      <div style="font-family:var(--mono);font-size:9px;color:var(--amber);font-weight:700;margin-bottom:4px">Vježba za samoprovjeru</div>
       <div style="font-size:13.5px;color:var(--t1);font-weight:600;line-height:1.6">Kolika je diskriminanta jednadžbe 3x² − 6x + 4 = 0 i koliko ima realnih rješenja?<br>
       <span style="font-family:var(--mono);font-size:11px;color:var(--t2)">→ D = 36 − 48 = −12 &lt; 0. Jednadžba <strong>nema realnih rješenja</strong>.</span></div>
     </div></div>
     <div class="ncvvo-item"><div class="ncvvo-no">3</div><div class="ncvvo-content">
-      <div style="font-family:var(--mono);font-size:9px;color:var(--amber);font-weight:700;margin-bottom:4px">MAT B 2022 LJETO · Zadatak 15 · 4 boda</div>
+      <div style="font-family:var(--mono);font-size:9px;color:var(--amber);font-weight:700;margin-bottom:4px">Vježba za samoprovjeru</div>
       <div style="font-size:13.5px;color:var(--t1);font-weight:600;line-height:1.6">Zbroj i produkt rješenja jednadžbe 2x² + 6x − 8 = 0.<br>
       <span style="font-family:var(--mono);font-size:11px;color:var(--t2)">→ Zbroj = −6/2 = −3. Produkt = −8/2 = −4.</span></div>
     </div></div>
     <div class="ncvvo-item"><div class="ncvvo-no">4</div><div class="ncvvo-content">
-      <div style="font-family:var(--mono);font-size:9px;color:var(--amber);font-weight:700;margin-bottom:4px">MAT B 2021 LJETO · Zadatak 13 · 4 boda</div>
+      <div style="font-family:var(--mono);font-size:9px;color:var(--amber);font-weight:700;margin-bottom:4px">Vježba za samoprovjeru</div>
       <div style="font-size:13.5px;color:var(--t1);font-weight:600;line-height:1.6">Faktorizuraj polinom x² − 3x − 10.<br>
       <span style="font-family:var(--mono);font-size:11px;color:var(--t2)">→ D=49. x₁=5, x₂=−2. Faktorizacija: <strong>(x−5)(x+2)</strong>.</span></div>
     </div></div>
@@ -2121,7 +2121,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
     <div class="pg-disc-ico">🎯</div>
     <div style="flex:1;min-width:0">
       <div class="pg-disc-ttl">Discere Simulator <span class="pg-disc-badge">STANDARD</span></div>
-      <div class="pg-disc-sub">Pravi ispit uvjeti — tajmer, bodovi, feedback. Vjeruj svojoj pripremi pod pritiskom.</div>
+      <div class="pg-disc-sub">Vježbaj uz mjerenje vremena i provjeru bodova. Vjeruj svojoj pripremi pod pritiskom.</div>
     </div>
   </div>
   <div class="pg-disc-split">
@@ -2138,7 +2138,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
     </div>
   </div>
   <div class="pg-disc-stats">
-    <div class="pg-disc-stat"><span class="pg-disc-stat-n">70+</span><span class="pg-disc-stat-l">ispita MAT A+B</span></div>
+    <div class="pg-disc-stat"><span class="pg-disc-stat-n">A i B</span><span class="pg-disc-stat-l">razine ispita</span></div>
     <div class="pg-disc-stat"><span class="pg-disc-stat-n">100%</span><span class="pg-disc-stat-l">feedback</span></div>
     <div class="pg-disc-stat"><span class="pg-disc-stat-n">${getPrice('starter').perMonth} €</span><span class="pg-disc-stat-l">/mjesec</span></div>
   </div>
@@ -2546,7 +2546,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
   </div>
 </div>
 <div style="font-size:12.5px;color:var(--t2);line-height:1.55;margin-bottom:10px">Pitaj o faktorizaciji, razlici kvadrata, binomnom teoremu — odgovor prilagođen tvom tempu.</div>
-<div style="font-size:12px;color:var(--t2)">Vježbaj faktorizaciju na pravim NCVVO zadacima.</div>
+<div style="font-size:12px;color:var(--t2)">Odaberi zadatke iz ove teme i provjeri postupak.</div>
 
 <div class="cn-wrap">
   <div class="cn-title">→ Nastavi učenje</div>
@@ -4251,7 +4251,7 @@ function favRender() {
         <div style="font-family:var(--mono);font-size:11px;color:var(--t3)">Standard · ${PLANS.starter.priceLabel}</div>
       </div>
     </div>
-    <div style="color:var(--t2);font-size:13.5px;line-height:1.65;margin-bottom:16px">Pristup <strong style="color:var(--t1)">70+ pravih NCVVO ispita</strong> — MAT B, od 2010. do danas. Automatsko bodovanje, statistike po temama, prikaz grešaka.</div>
+    <div style="color:var(--t2);font-size:13.5px;line-height:1.65;margin-bottom:16px">Odaberi dostupan ispit osnovne razine i provjeri svoje znanje.</div>
     <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:18px">
       <div style="background:rgba(52,211,153,0.07);border:1px solid rgba(52,211,153,0.2);border-radius:8px;padding:10px 12px;font-size:12px"><div style="color:var(--green);font-weight:700;margin-bottom:3px">✓ Pravi ispiti</div><div style="color:var(--t2)">70+ roka od 2010.</div></div>
       <div style="background:rgba(52,211,153,0.07);border:1px solid rgba(52,211,153,0.2);border-radius:8px;padding:10px 12px;font-size:12px"><div style="color:var(--green);font-weight:700;margin-bottom:3px">✓ Auto feedback</div><div style="color:var(--t2)">Svaki korak objašnjen</div></div>

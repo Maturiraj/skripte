@@ -263,7 +263,7 @@ a{color:inherit;text-decoration:none}
   <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(8)" style="cursor:pointer"><span class="sb-dot"></span> 08 · Prijedlozi, linkeri, relative clauses</div>
   <div class="sb-label">// Blok 3 — Use of English</div>
   <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(9)" style="cursor:pointer"><span class="sb-dot"></span> 09 · Word formation</div>
-  <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(10)" style="cursor:pointer"><span class="sb-dot"></span> 10 · Open cloze</div>
+  <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(10)" style="cursor:pointer"><span class="sb-dot"></span> 10 · Dopunjavanje ponuđenim riječima</div>
   <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(11)" style="cursor:pointer"><span class="sb-dot"></span> 11 · Key word transformation</div>
   <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(12)" style="cursor:pointer"><span class="sb-dot"></span> 12 · Multiple choice cloze</div>
   <div class="sb-label">// Blok 4 — Writing</div>
@@ -303,7 +303,7 @@ a{color:inherit;text-decoration:none}
   <div class="sb-item done-ch" onclick="navigateChapter(8)" style="cursor:pointer"><span class="sb-dot"></span>08 · Prijedlozi, linkeri, relative clauses</div>
   <div class="sb-label">// Blok 3 — Use of English</div>
   <div class="sb-item done-ch" onclick="navigateChapter(9)" style="cursor:pointer"><span class="sb-dot"></span>09 · Word formation</div>
-  <div class="sb-item done-ch" onclick="navigateChapter(10)" style="cursor:pointer"><span class="sb-dot"></span>10 · Open cloze</div>
+  <div class="sb-item done-ch" onclick="navigateChapter(10)" style="cursor:pointer"><span class="sb-dot"></span>10 · Dopunjavanje ponuđenim riječima</div>
   <div class="sb-item done-ch" onclick="navigateChapter(11)" style="cursor:pointer"><span class="sb-dot"></span>11 · Key word transformation</div>
   <div class="sb-item done-ch" onclick="navigateChapter(12)" style="cursor:pointer"><span class="sb-dot"></span>12 · Multiple choice cloze</div>
   <div class="sb-label">// Blok 4 — Writing</div>
@@ -526,7 +526,7 @@ a{color:inherit;text-decoration:none}
       <button class="cm-item" onclick="navigateChapter(7)"><div class="cm-num done">7</div><div><div class="cm-title">Modali, članovi, kvantifikatori</div><div class="cm-sub">must/can/should · a/an/the</div></div></button>
       <button class="cm-item" onclick="navigateChapter(8)"><div class="cm-num done">8</div><div><div class="cm-title">Prijedlozi, linkeri, relative clauses</div><div class="cm-sub">at/in/on · linkeri · who/which</div></div></button>
       <button class="cm-item" onclick="navigateChapter(9)"><div class="cm-num done">9</div><div><div class="cm-title">Word formation</div><div class="cm-sub">sufiksi · prefiksi</div></div></button>
-      <button class="cm-item" onclick="navigateChapter(10)"><div class="cm-num done">10</div><div><div class="cm-title">Open cloze</div><div class="cm-sub">riječ u kontekstu</div></div></button>
+      <button class="cm-item" onclick="navigateChapter(10)"><div class="cm-num done">10</div><div><div class="cm-title">Dopunjavanje ponuđenim riječima</div><div class="cm-sub">riječ u kontekstu</div></div></button>
       <button class="cm-item" onclick="navigateChapter(11)"><div class="cm-num done">11</div><div><div class="cm-title">Key word transformation</div><div class="cm-sub">dodatna vježba</div></div></button>
       <button class="cm-item" onclick="navigateChapter(12)"><div class="cm-num done">12</div><div><div class="cm-title">Multiple choice cloze</div><div class="cm-sub">kolokacije · distraktori</div></div></button>
       <button class="cm-item" onclick="navigateChapter(13)"><div class="cm-num done">13</div><div><div class="cm-title">Esej — argumentacija</div><div class="cm-sub">raspravljački esej · linkeri</div></div></button>

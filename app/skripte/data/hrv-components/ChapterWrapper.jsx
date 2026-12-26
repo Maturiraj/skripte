@@ -2348,6 +2348,11 @@ if(document.readyState!=='loading'){document.dispatchEvent(new Event('DOMContent
     <>
       {/* Stilovi poglavlja — SSR-ani da nema FOUC-a (vidi gornji komentar). */}
       <style dangerouslySetInnerHTML={{ __html: stylesCss || '' }} />
+      {/^h(0[1-9]|1\d|2[0-8])$/.test(gameModeChapter) && <div style={{textAlign:'center',padding:'12px 8px'}}>
+        <a href={'/skripte/hrv/' + gameModeChapter + '/vjezbe'} style={{display:'inline-block',background:'#301b14',color:'#efbd76',padding:'12px 18px',borderRadius:12}}>
+          Vježbe s rješenjima →
+        </a>
+      </div>}
       {hasChapterBoost && <aside style={{ maxWidth: 1180, margin: '12px auto', padding: '0 16px' }}>
         <a
           href={`/game?recipe=chapter_boost&chapter=${gameModeChapter}`}

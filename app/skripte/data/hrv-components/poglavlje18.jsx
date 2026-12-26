@@ -277,7 +277,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
         <strong>1. Stih</strong> — koliko slogova ima redak? Gdje je pauza (cezura)?<br>
         <strong>2. Metar</strong> — kakav ritam (naglašeni vs. nenaglašeni slogovi)?<br>
         <strong>3. Rima</strong> — podudaraju li se krajevi stihova? Kojim obrascem?<br>
-        <strong>4. Strofa</strong> — koliko stihova zajedno tvori jedinicu (distih, kvartet, sonet)?
+        <strong>4. Strofa</strong> — koliko stihova zajedno tvori jedinicu (distih, tercet, katren)?
       </div>
     </div>
 
@@ -370,7 +370,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
           <tr><td><strong>1. Broj slogova</strong></td><td>Izbroji slogove u stihu naglas</td><td>Deseterac=10, Dvanaesterac=12, Osmerac=8, itd.</td></tr>
           <tr><td><strong>2. Cezura</strong></td><td>Primijeti gdje prirodno praviš pauzu</td><td>4+6 (deseterac), 6+6 (dvanaesterac), 4+4 (osmerac)</td></tr>
           <tr><td><strong>3. Rima</strong></td><td>Pogledaj krajeve stihova</td><td>AABB, ABAB, ABBA, slobodna</td></tr>
-          <tr><td><strong>4. Strofa</strong></td><td>Koliko stihova tvori jedinicu?</td><td>Distih (2), tercet (3), kvartet (4), sonet (14)...</td></tr>
+          <tr><td><strong>4. Strofa</strong></td><td>Koliko stihova tvori jedinicu?</td><td>Distih (2), tercet (3), katren (4), sestina (6), oktava (8)</td></tr>
           <tr><td><strong>5. Ritam (napredno)</strong></td><td>Označi naglašene i nenaglašene slogove</td><td>Jamb, trohej, daktil — tendencije</td></tr>
         </tbody>
       </table>
@@ -415,7 +415,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
           <tr><td><strong>1. Tipovi stihova</strong></td><td>6 glavnih stihova hrv. tradicije</td><td>Kad analiziraš konkretnu pjesmu</td></tr>
           <tr><td><strong>2. Metar i ritam</strong></td><td>3 metrička sustava + klasične stope</td><td>Kad trebaš objasniti ritam</td></tr>
           <tr><td><strong>3. Rima</strong></td><td>Tipovi rime po poziciji i podudarnosti</td><td>Kad analiziraš rimsku shemu</td></tr>
-          <tr><td><strong>4. Strofa</strong></td><td>Od distiha do soneta</td><td>Kad prepoznaješ formu pjesme</td></tr>
+          <tr><td><strong>4. Strofa</strong></td><td>Distih, tercet, katren i druge strofe</td><td>Kad prepoznaješ građu pjesme</td></tr>
           <tr><td><strong>5. Scanner + Drill</strong></td><td>Metrički scanner, flashcards, matching</td><td>Trening i provjera</td></tr>
           <tr><td><strong>6. Kviz</strong></td><td>25 pitanja s primjerima stihova</td><td>Provjera znanja prije ispita</td></tr>
           <tr><td><strong>7. Povijesna tablica</strong></td><td>Kronološki pregled hrv. stiha</td><td>Referenca za esej ili komparaciju</td></tr>
@@ -4378,7 +4378,7 @@ const SC_QS = [
   {q: 'Razumijem razliku između 3 metrička sustava: silabički (hrv.), klasični kvantitativni, akcenatski.', k: 'sustavi'},
   {q: 'Znam najvažnija 3 hrv. stiha: deseterac (4+6), dvanaesterac (6+6), osmerac (4+4) — i njihove predstavnike.', k: 'stihovi'},
   {q: 'Razumijem rimske sheme: AABB (parna), ABAB (ukrštena), ABBA (obgrljena), slobodni stih.', k: 'rima'},
-  {q: 'Mogu imenovati strofe od distiha (2) do soneta (14).', k: 'strofa'},
+  {q: 'Mogu razlikovati strofe prema broju stihova i prepoznati sonet kao oblik pjesme.', k: 'strofa'},
   {q: 'Znam 5-korak taktiku za skeniranje stiha (broj slogova → cezura → rima → strofa → ritam).', k: 'taktika'}
 ];
 

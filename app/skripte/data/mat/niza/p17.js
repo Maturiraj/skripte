@@ -1725,7 +1725,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
     <h1 class="ch-title"><span class="acc">Nizovi</span> — aritmetički i geometrijski</h1>
   </div>
   <div class="topbar-R">
-    <span class="pill pts">5-9 BODOVA</span>
+    <span class="pill pts">Nizovi</span>
     <span class="pill time">~50 MIN</span>
     <span class="pill prio">★★★★★</span>
   </div>
@@ -1736,7 +1736,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
     <h2 class="welcome-h">🔢 Nizovi — opći član, zbroj i primjene</h2>
     <button class="welcome-x" onclick="closeWelcome()" aria-label="Zatvori">✕</button>
   </div>
-  <p class="welcome-t">Niz je funkcija ℕ → ℝ. U školi dominira <strong>aritmetički</strong> (+d) i <strong>geometrijski</strong> (·q) niz. <strong>5–9 bodova svake mature</strong>. Bazično za financijsku matematiku (složeni ulog, anuiteti). Dobit ćeš <strong>Sequence Explorer 2.0</strong> (grafovi članova i parcijalnih zbrojeva), 3-mod kalkulator (aritm./geom./zbroj), 12 Challenge taskova, 9 SR primjera.</p>
+  <p class="welcome-t">Provjeri postoji li stalna razlika ili stalan omjer uzastopnih članova. Razlikuj indeks prvog člana i broj koraka.</p>
 </div>
 
 <div class="restore" id="restore">
@@ -1772,7 +1772,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
     <span class="hero-prio">⭐⭐⭐⭐⭐</span>
   </div>
   <h2 class="hero-h"><span class="acc">Nizovi</span> — <span class="acc2">aₙ i Sₙ</span></h2>
-  <p class="hero-sub">Aritmetički i geometrijski niz, opći član aₙ, zbroj prvih n članova Sₙ, primjena na složeni ulog i anuitete — <strong>5–9 bodova svake mature</strong>. Čisto formule, brzo bodujno.</p>
+  <p class="hero-sub">Za geometrijski niz 3, 6, 12, 24 četvrti je član 3 · 2³. Od prvog do četvrtog člana množiš tri puta.</p>
   
   <div class="hero-chips">
     <span class="hero-chip"><span class="ci">🔢</span> Aritm. i geom. niz, Sₙ formule</span>
@@ -2256,7 +2256,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 <!-- 10: NCVVO -->
 <div class="sec-head">
   <span class="sec-badge">10 / 12</span>
-  <h3 class="sec-h">📝 NCVVO stvarni zadaci iz mature</h3>
+  <h3 class="sec-h">📝 Zadatci za vježbu</h3>
 </div>
 <div class="sec-body">
   <p>Autentični zadaci iz MAT B mature — opći član, zbroj, primjene.</p>
@@ -2264,7 +2264,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
     <div class="ncvvo-item">
       <div class="ncvvo-no">1</div>
       <div class="ncvvo-content">
-        <div style="font-family:var(--mono);font-size:9px;color:var(--amber);font-weight:700;margin-bottom:4px">MAT B 2024 LJETO · Zadatak 21 · 4 boda</div>
+        <div style="font-family:var(--mono);font-size:9px;color:var(--amber);font-weight:700;margin-bottom:4px">Vježba za samoprovjeru</div>
         <div style="font-size:13.5px;color:var(--t1);font-weight:600;line-height:1.6">U aritmetičkom nizu je a₁ = 4 i d = 3. Izračunaj a₁₀.<br>
         <span style="font-family:var(--mono);font-size:11px;color:var(--t2);line-height:1.7">→ aₙ = a₁ + (n−1)d → a₁₀ = 4 + 9·3 = 4 + 27 = <strong style="color:var(--green)">31</strong>.</span></div>
       </div>
@@ -2272,7 +2272,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
     <div class="ncvvo-item">
       <div class="ncvvo-no">2</div>
       <div class="ncvvo-content">
-        <div style="font-family:var(--mono);font-size:9px;color:var(--amber);font-weight:700;margin-bottom:4px">MAT B 2023 LJETO · Zadatak 20 · 5 bodova</div>
+        <div style="font-family:var(--mono);font-size:9px;color:var(--amber);font-weight:700;margin-bottom:4px">Vježba za samoprovjeru</div>
         <div style="font-size:13.5px;color:var(--t1);font-weight:600;line-height:1.6">Odredi zbroj prvih 20 članova niza: 5, 9, 13, 17, …<br>
         <span style="font-family:var(--mono);font-size:11px;color:var(--t2);line-height:1.7">→ Aritm. niz, a₁ = 5, d = 4. a₂₀ = 5 + 19·4 = 81. S₂₀ = 20·(5+81)/2 = 20·43 = <strong style="color:var(--cyan)">860</strong>.</span></div>
       </div>
@@ -2280,7 +2280,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
     <div class="ncvvo-item">
       <div class="ncvvo-no">3</div>
       <div class="ncvvo-content">
-        <div style="font-family:var(--mono);font-size:9px;color:var(--amber);font-weight:700;margin-bottom:4px">MAT B 2022 LJETO · Zadatak 22 · 5 bodova</div>
+        <div style="font-family:var(--mono);font-size:9px;color:var(--amber);font-weight:700;margin-bottom:4px">Vježba za samoprovjeru</div>
         <div style="font-size:13.5px;color:var(--t1);font-weight:600;line-height:1.6">U geometrijskom nizu je a₁ = 3, q = 2. Izračunaj S₆.<br>
         <span style="font-family:var(--mono);font-size:11px;color:var(--t2);line-height:1.7">→ S₆ = a₁·(qⁿ−1)/(q−1) = 3·(2⁶−1)/(2−1) = 3·63 = <strong style="color:var(--pink)">189</strong>.</span></div>
       </div>
@@ -2288,7 +2288,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
     <div class="ncvvo-item">
       <div class="ncvvo-no">4</div>
       <div class="ncvvo-content">
-        <div style="font-family:var(--mono);font-size:9px;color:var(--amber);font-weight:700;margin-bottom:4px">MAT B 2021 JESEN · Zadatak 23 · 4 boda</div>
+        <div style="font-family:var(--mono);font-size:9px;color:var(--amber);font-weight:700;margin-bottom:4px">Vježba za samoprovjeru</div>
         <div style="font-size:13.5px;color:var(--t1);font-weight:600;line-height:1.6">Uložen je iznos od 20 000 kn uz godišnju kamatu 4%. Koliko na računu nakon 5 godina (složena kamata)?<br>
         <span style="font-family:var(--mono);font-size:11px;color:var(--t2);line-height:1.7">→ K₅ = 20000·(1.04)⁵ = 20000·1.21665 ≈ <strong style="color:var(--amber)">24 333 kn</strong>.</span></div>
       </div>
@@ -2357,7 +2357,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
     <div class="pg-disc-ico">🎯</div>
     <div style="flex:1;min-width:0">
       <div class="pg-disc-ttl">Discere Simulator <span class="pg-disc-badge">STANDARD</span></div>
-      <div class="pg-disc-sub">Pravi ispit uvjeti — tajmer, bodovi, feedback. Vjeruj svojoj pripremi pod pritiskom.</div>
+      <div class="pg-disc-sub">Vježbaj uz mjerenje vremena i provjeru bodova. Vjeruj svojoj pripremi pod pritiskom.</div>
     </div>
   </div>
   <div class="pg-disc-split">
@@ -2374,7 +2374,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
     </div>
   </div>
   <div class="pg-disc-stats">
-    <div class="pg-disc-stat"><span class="pg-disc-stat-n">70+</span><span class="pg-disc-stat-l">ispita MAT A+B</span></div>
+    <div class="pg-disc-stat"><span class="pg-disc-stat-n">A i B</span><span class="pg-disc-stat-l">razine ispita</span></div>
     <div class="pg-disc-stat"><span class="pg-disc-stat-n">100%</span><span class="pg-disc-stat-l">feedback</span></div>
     <div class="pg-disc-stat"><span class="pg-disc-stat-n">${getPrice('starter').perMonth} €</span><span class="pg-disc-stat-l">/mjesec</span></div>
   </div>

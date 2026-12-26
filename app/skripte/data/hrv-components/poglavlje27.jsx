@@ -12,6 +12,7 @@
 'use client';
 import { getPrice } from '@/lib/billing/plans'
 
+import { ogledniEseji } from './primjerPisanja';
 import ChapterWrapper from './ChapterWrapper';
 import { SHARED_LANG_CSS } from './shared-lang-styles';
 
@@ -20,7 +21,7 @@ const ESSAY_MIN_WORDS_FOR_SCORING = Math.ceil(ESSAY_TARGET_WORDS * 0.9);
 const ESSAY_DURATION_MINUTES = 160;
 
 import { feedbackScript } from './hrvPisanje';
-import { lektiraHtml, prviIspit, esejIspit } from './hrvKatalog';
+import { lektiraHtml, katalogUrl, prviIspit, esejIspit } from './hrvKatalog';
 
 const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
 <noscript>
@@ -190,7 +191,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
     <div class="hero-chips">
         <span class="pill p-pa hchip">📖 Teorija + dijagnostika</span>
         <span class="pill p-br hchip">🤖 AI feedback ⭐ PRO</span>
-        <span class="pill p-br hchip">📚 Interpretacijski i usporedni</span>
+        <span class="pill p-br hchip">📚 Interpretacijski esej i njegova usporedna podvrsta</span>
         <span class="pill p-pa hchip">📝 Radni prostor za pisanje</span>
         <span class="pill p-br hchip">✓ 25-stavki checklist</span>
         <span class="pill p-pa hchip">📜 Primjeri razrade</span>
@@ -210,8 +211,8 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
   <!-- TABS -->
   <div class="tabs" role="tablist" aria-label="Dijelovi poglavlja">
     <button type="button" class="tab on" id="tab0" onclick="sw(0)" role="tab" aria-selected="true" aria-controls="l0">📖 Teorija<span class="tab-done" id="td0"></span></button>
-    <button type="button" class="tab" id="tab1" onclick="sw(1)" role="tab" aria-selected="false" aria-controls="l1">📚 Interpretativni<span class="tab-done" id="td1"></span></button>
-    <button type="button" class="tab" id="tab2" onclick="sw(2)" role="tab" aria-selected="false" aria-controls="l2">⚖️ Raspravljački<span class="tab-done" id="td2"></span></button>
+    <button type="button" class="tab" id="tab1" onclick="sw(1)" role="tab" aria-selected="false" aria-controls="l1">📚 Interpretacijski<span class="tab-done" id="td1"></span></button>
+    <button type="button" class="tab" id="tab2" onclick="sw(2)" role="tab" aria-selected="false" aria-controls="l2">⚖️ Dodatna vježba<span class="tab-done" id="td2"></span></button>
     <button type="button" class="tab" id="tab3" onclick="sw(3)" role="tab" aria-selected="false" aria-controls="l3">🔄 Usporedna analiza<span class="tab-done" id="td3"></span></button>
     <button type="button" class="tab" id="tab4" onclick="sw(4)" role="tab" aria-selected="false" aria-controls="l4">📝 Pisanje eseja<span class="tab-done" id="td4"></span></button>
     <button type="button" class="tab" id="tab5" onclick="sw(5)" role="tab" aria-selected="false" aria-controls="l5">✓ Checklist<span class="tab-done" id="td5"></span></button>
@@ -278,6 +279,8 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
       <button type="button" class="nb-btn primary" onclick="sw(6)" style="flex-shrink:0">Vidi više →</button>
     </div>
 
+    ${ogledniEseji()}
+
     <!-- ═══════════════════════════════════
          20 NAJČEŠĆIH GREŠAKA · ŠKOLSKI ESEJ
     ═══════════════════════════════════ -->
@@ -288,6 +291,23 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
         <strong style="color:var(--red)">Školski esej nosi do 30 od ukupno 110 bodova.</strong> Pet sastavnica vrednuje se s po 0–3 boda: središnja tvrdnja, argumentacija, povezanost teksta, upotreba rječnika te pravopisna i gramatička točnost. Zbroj do 15 bodova množi se s dva.
         <p>Za prolaz treba pristupiti svima trima cjelinama i ostvariti minimalni prag u oba dijela ispita: u čitanju, književnosti i jeziku zajedno sa sažetkom te zasebno u eseju.</p>
         <p>Esej se ne vrednuje ako je središnja tvrdnja ocijenjena nulom, ako ima manje od ${ESSAY_MIN_WORDS_FOR_SCORING} riječi, ako je rukopis potpuno nečitak ili ako je cijeli tekst napisan velikim tiskanim slovima.</p>
+        <h3>Što se vrednuje u razradi 2026./2027.?</h3>
+        <p>Za najvišu ocjenu središnje tvrdnje (3 boda) jasno i točno odgovori na pitanje, pokaži da razumiješ cijelo djelo i zadrži samo podatke koji podupiru odgovor. Nakon svakog odlomka dopiši na rub papira što si njime dokazao.</p>
+        <details>
+          <summary>Provjeri se · može li nejasno izrečena tvrdnja dobiti dva boda?</summary>
+          <p>Može. Ako tvrdnja nije jasna ili izostane, a cijela je razrada usmjerena na zadatak, ljestvica predviđa 2 boda za tu sastavnicu. Isti broj bodova može dobiti točna, ali općenita tvrdnja uz uglavnom usmjerenu razradu koja sadrži i poneki nevažan podatak.</p>
+          <p>Vrlo općenita tvrdnja i tek djelomično usmjerena razrada odgovaraju opisu za 1 bod. Kada nema razrađene tvrdnje i esej ne odgovara na smjernice, ta sastavnica dobiva 0 i esej se ne vrednuje.</p>
+        </details>
+        <details>
+          <summary>Vježba · kako Hamletovu odluku povezati s kontekstom?</summary>
+          <p>Zašto Hamlet traži dodatnu provjeru kraljeve krivnje? Usporedi dva početka argumenta. „Shakespeare je renesansni dramatičar.” „Hamlet se služi kazališnom predstavom kako bi iskušao istinitost optužbe koju je čuo od duha.”</p>
+          <details>
+            <summary>Prikaži obrazloženje i sljedeći korak</summary>
+            <p>Druga rečenica povezuje postupak lika s pitanjem. U prizoru predstave izdvoji nagli prekid izvedbe i objasni kako kraljeva reakcija mijenja Hamletovu procjenu. Postupak predstave u predstavi pretvara gledatelja u predmet promatranja. Tu možeš povezati renesansno propitivanje autoriteta s Hamletovom potrebom da sam prosudi dokaze. Prva rečenica sama samo imenuje razdoblje.</p>
+            <p>Za cjelovitu argumentaciju razradi dva ili tri argumenta. Poveži sadržaj i stil zadanoga ulomka s djelom u cjelini, objasni njegovu ulogu i uključi književnopovijesni kontekst. Uvijek odaberi dokaze iz stvarno zadanoga ulomka.</p>
+          </details>
+        </details>
+        <p><a href="${katalogUrl}#page=26" target="_blank" rel="noopener noreferrer">NCVVO · tablica 11, str. 24–25 (PDF 26–27)</a></p>
       </div>
     </div>
     
@@ -364,7 +384,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
       </details>
       
       <details class="ncvvo-detail">
-        <summary class="ncvvo-summary"><span class="ncvvo-num">15.</span>Nemam stav (raspravljački) ⭐</summary>
+        <summary class="ncvvo-summary"><span class="ncvvo-num">15.</span>Dodatna vježba rasprave bez jasnoga stava ⭐</summary>
         <div class="ncvvo-body">Esej koji „balansira" ali ne donosi zaključak. <strong>Rješenje:</strong> raspravljački esej MORA imati jasan stav i obraniti ga.</div>
       </details>
       
@@ -375,7 +395,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
       
       <details class="ncvvo-detail">
         <summary class="ncvvo-summary"><span class="ncvvo-num">17.</span>Bez konteksta (povijesni, kulturološki)</summary>
-        <div class="ncvvo-body">Interpretativni esej bez smještanja djela u kontekst gubi bodove. <strong>Rješenje:</strong> u uvodu ili razradi — kratko situiraj djelo (godina, razdoblje, autor).</div>
+        <div class="ncvvo-body">Interpretacijski esej bez smještanja djela u kontekst gubi bodove. <strong>Rješenje:</strong> u uvodu ili razradi — kratko situiraj djelo (godina, razdoblje, autor).</div>
       </details>
       
       <details class="ncvvo-detail">
@@ -499,7 +519,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
 
     <!-- NAV ROW -->
     <div class="nav-row" style="justify-content:flex-end">
-      <span class="nb-btn primary" onclick="sw(1)">📚 Interpretativni →</span>
+      <span class="nb-btn primary" onclick="sw(1)">📚 Interpretacijski →</span>
     </div>
 
   
@@ -507,7 +527,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
       <div class="cheat-hdr">
         <div class="cheat-hdr-l">
           <div class="cheat-eye">SLJEDEĆE</div>
-          <div class="cheat-ttl">Tab 1 · Interpretativni esej</div>
+          <div class="cheat-ttl">Tab 1 · Interpretacijski esej</div>
         </div>
       </div>
       <div class="cheat-grid">
@@ -522,15 +542,15 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
   <div class="layer" id="l1" role="tabpanel" tabindex="0">
 
     <div class="tags">
-      <span class="pill p-pa hchip">📚 Interpretativni esej</span>
-      <span class="pill p-br hchip">⭐ NAJČEŠĆI tip na maturi</span>
+      <span class="pill p-pa hchip">📚 Interpretacijski esej</span>
+      <span class="pill p-br hchip">⭐ Format mature 2026./2027.</span>
       <span class="pill p-pa hchip">📜 1 primjer za analizu strukture</span>
     </div>
 
-    <div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">📚 Interpretativni esej · analiza djela</div><div class="sec-line"></div></div>
+    <div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">📚 Interpretacijski esej · analiza djela</div><div class="sec-line"></div></div>
     
     <div class="box-int">
-      <div class="box-int-lbl">📚 Što je interpretativni esej</div>
+      <div class="box-int-lbl">📚 Što je interpretacijski esej</div>
       <div class="box-int-txt">
         <strong>Interpretacijski esej odgovara na polazno pitanje o djelu.</strong> Poveži sadržaj i stil zadanog ulomka s djelom u cjelini te obrazloži ulogu ulomka u djelu.
       </div>
@@ -552,7 +572,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
     <div class="pravilo-box">
       <div class="pravilo-header">📋 UKR formula: Uvod → Razrada → Zaključak</div>
       <div class="pravilo-desc">
-        Interpretativni esej ima 3 čvrsto definirana dijela. Svaki ima svoju funkciju i optimalnu dužinu.
+        Uvod, razrada i zaključak imaju različite uloge. Duljinu odlomaka prilagodi argumentima.
       </div>
       
       <div class="ex-label-ok">✅ STRUKTURA</div>
@@ -641,7 +661,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
     </div>
 
     <!-- MODELNI ESEJ -->
-    <div class="sec-hdr mt-32"><div class="sec-line"></div><div class="sec-badge">📜 Ogledni primjer · ocjena 5</div><div class="sec-line"></div></div>
+    <div class="sec-hdr mt-32"><div class="sec-line"></div><div class="sec-badge">📜 Primjer za analizu</div><div class="sec-line"></div></div>
     
     <div style="padding:18px 22px;background:var(--ele);border:1px solid var(--bd);border-left:3px solid var(--green);border-radius:var(--r2);margin:14px 0">
       <div style="font-family:var(--mono);font-size:10px;letter-spacing:1.5px;color:var(--green);margin-bottom:6px">📜 TEMA</div>
@@ -680,7 +700,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
     
     <div style="padding:14px 16px;background:rgba(80,200,120,.04);border:1px solid var(--bd);border-left:3px solid var(--green);border-radius:var(--r2);margin:14px 0">
       <div style="font-size:13px;line-height:1.6;color:var(--t2)">
-        <strong style="color:var(--green)">3 primjera za analizu strukture</strong> za interpretativni tip. Ovi primjeri služe vježbanju strukture. Za cjelovit ogled aktualnoga zadatka otvori katalog NCVVO-a. Svaki esej je <strong>anotiran</strong> (uvod 🟢, razrada 🟡, zaključak 🔴) i ima <strong>checklist na dnu</strong>.
+        <strong style="color:var(--green)">3 primjera za analizu strukture</strong> za interpretacijski tip. Ovi primjeri služe vježbanju strukture. Za cjelovit ogled aktualnoga zadatka otvori katalog NCVVO-a. Svaki esej je <strong>anotiran</strong> (uvod 🟢, razrada 🟡, zaključak 🔴) i ima <strong>checklist na dnu</strong>.
       </div>
     </div>
 
@@ -750,11 +770,11 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
       </div>
     </details>
 
-    <div class="sec-hdr mt-32"><div class="sec-line"></div><div class="sec-badge">🎯 Provjera razumijevanja · interpretativni esej</div><div class="sec-line"></div></div>
+    <div class="sec-hdr mt-32"><div class="sec-line"></div><div class="sec-badge">🎯 Provjera razumijevanja · interpretacijski esej</div><div class="sec-line"></div></div>
     
     <div style="padding:14px 16px;background:rgba(74,144,217,.04);border:1px solid var(--bd);border-left:3px solid var(--blue);border-radius:var(--r2);margin:14px 0">
       <div style="font-size:13px;line-height:1.6;color:var(--t2)">
-        <strong style="color:var(--blue)">10 pitanja iz strukture i tehnike interpretativnog eseja.</strong>
+        <strong style="color:var(--blue)">10 pitanja iz strukture i tehnike interpretacijskog eseja.</strong>
       </div>
     </div>
 
@@ -768,7 +788,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
     <div class="prose">Kada ti tekst nije dovoljan — vizualni učenici često bolje pamte kroz video objašnjenja i predstave. Ovdje su pouzdani edukacijski resursi na YouTubeu.</div>
 
     <div class="yt-grid">
-      <a class="yt-card" href="https://www.youtube.com/results?search_query=kako+pisati+esej+matura+interpretativni+raspravljački+savjeti" target="_blank" rel="noopener noreferrer">
+      <a class="yt-card" href="https://www.youtube.com/results?search_query=kako+pisati+esej+matura+interpretacijski+raspravljački+savjeti" target="_blank" rel="noopener noreferrer">
         <div class="yt-thumb">
           <div class="yt-play">▶</div>
         </div>
@@ -819,7 +839,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
 
 <div class="nav-row" style="margin-top:32px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap">
       <button type="button" class="nb-btn" onclick="sw(0)">← Teorija</button>
-      <button type="button" class="nb-btn primary" onclick="sw(2)">Raspravljački esej →</button>
+      <button type="button" class="nb-btn primary" onclick="sw(2)">Dodatna vježba rasprave →</button>
     </div>
   
   </div><!-- /l1 -->
@@ -937,7 +957,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
     </div>
 
     <!-- MODELNI ESEJ -->
-    <div class="sec-hdr mt-32"><div class="sec-line"></div><div class="sec-badge">📜 Ogledni primjer · ocjena 5</div><div class="sec-line"></div></div>
+    <div class="sec-hdr mt-32"><div class="sec-line"></div><div class="sec-badge">📜 Primjer za analizu</div><div class="sec-line"></div></div>
     
     <div style="padding:18px 22px;background:var(--ele);border:1px solid var(--bd);border-left:3px solid var(--green);border-radius:var(--r2);margin:14px 0">
       <div style="font-family:var(--mono);font-size:10px;letter-spacing:1.5px;color:var(--green);margin-bottom:6px">📜 TEMA</div>
@@ -947,12 +967,12 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
       
       <div style="font-family:var(--mono);font-size:10px;letter-spacing:1.5px;color:var(--gold);margin-bottom:6px">🟢 UVOD</div>
       <div style="font-family:var(--serif);font-size:14px;line-height:1.7;color:var(--t2);margin-bottom:14px;padding:12px 16px;background:rgba(80,200,120,.04);border-radius:var(--r1)">
-        Prosječan tinejdžer u Hrvatskoj danas provede preko četiri sata dnevno na društvenim mrežama. Instagram, TikTok i Snapchat oblikuju njegovu sliku svijeta, prijateljstva, pa i samopoimanje. Mnogi tvrde da te platforme povezuju i obrazuju — no <strong>argumenti pokazuju da društvene mreže više štete nego koriste mladima</strong>, ponajprije kroz mentalno zdravlje, pažnju i autentičnost.
+        Zamisli da se u školi odrekneš društvenih mreža na jedan dan. Instagram, TikTok i Snapchat oblikuju njegovu sliku svijeta, prijateljstva, pa i samopoimanje. Mnogi tvrde da te platforme povezuju i obrazuju — no <strong>argumenti pokazuju da društvene mreže više štete nego koriste mladima</strong>, ponajprije kroz mentalno zdravlje, pažnju i autentičnost.
       </div>
       
       <div style="font-family:var(--mono);font-size:10px;letter-spacing:1.5px;color:var(--gold);margin-bottom:6px">🟡 ARGUMENTI ZA TEZU</div>
       <div style="font-family:var(--serif);font-size:14px;line-height:1.7;color:var(--t2);margin-bottom:14px;padding:12px 16px;background:rgba(233,180,70,.04);border-radius:var(--r1)">
-        Prvo, istraživanja pokazuju jasnu vezu između prekomjerne upotrebe društvenih mreža i depresije. Studija sa Sveučilišta u Pennsylvaniji (2018.) pokazala je da ograničavanje upotrebe mreža na 30 minuta dnevno smanjuje simptome depresije za gotovo 40 %. Razlog je <strong>kultura usporedbe</strong> — mladi vide samo „najbolje" trenutke tuđih života i osjećaju vlastiti život manjkavim.
+        Prvo, objave pokazuju samo odabrane trenutke. Učenik koji gleda fotografije s natjecanja vidi tuđe medalje, ali rijetko vidi tuđe neuspjehe. Uspoređuje li s njima svoje svakodnevne teškoće, može steći pogrešan dojam o vlastitim sposobnostima.
         <br><br>
         Drugo, kontinuirani ulazak na obavijesti razara sposobnost dubokog fokusa. Algoritmi su dizajnirani za <strong>maksimalnu vremensku potrošnju</strong>, ne za korist korisnika. Posljedica je da mladi sve teže čitaju cijele knjige, prate predavanja ili samostalno razmišljaju. Pažnja postaje rasuta.
         <br><br>
@@ -961,7 +981,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
       
       <div style="font-family:var(--mono);font-size:10px;letter-spacing:1.5px;color:var(--gold);margin-bottom:6px">🟠 PROTUARGUMENTI + OPOVRGAVANJE</div>
       <div style="font-family:var(--serif);font-size:14px;line-height:1.7;color:var(--t2);margin-bottom:14px;padding:12px 16px;background:rgba(184,117,74,.04);border-radius:var(--r1)">
-        Protivnici će reći da društvene mreže povezuju ljude i otvaraju nove obrazovne mogućnosti. To je dijelom istina — preko TikToka mlade osobe danas uče jezike, povijest, znanost. No taj „obrazovni" segment čini manje od 10 % vremena provedenog na mrežama; ostatak je beskonačno listanje. Također, „povezivanje" je često površno — broj pratitelja ne odgovara broju stvarnih prijatelja, što potvrđuje studija Roberta Putnama o socijalnom kapitalu.
+        Zagovornici mreža ističu mogućnost učenja. Kratak video može pomoći pri izgovoru nove riječi. No nakon njega automatski se pokreće novi sadržaj i učenik lako zaboravi zašto je otvorio aplikaciju. Korisno je unaprijed odlučiti što želi naučiti i kada će završiti.
       </div>
       
       <div style="font-family:var(--mono);font-size:10px;letter-spacing:1.5px;color:var(--gold);margin-bottom:6px">🔴 ZAKLJUČAK</div>
@@ -970,7 +990,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
       </div>
       
       <div style="margin-top:14px;padding-top:12px;border-top:1px solid var(--bd);font-family:var(--mono);font-size:11px;color:var(--t3);letter-spacing:.8px">
-        ✓ jasna teza · ✓ 3 argumenta · ✓ statistike · ✓ protuargumenti · ✓ rješenje
+        ✓ jasna teza · ✓ 3 argumenta · ✓ konkretni primjeri · ✓ protuargumenti · ✓ rješenje
       </div>
     </div>
 
@@ -1036,7 +1056,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
         
         <div class="esej-label esej-label-razrada">🟡 ARGUMENTI ZA TEZU</div>
         <div class="esej-text esej-text-razrada">
-          Prvo, <strong>statistike pokazuju</strong> da samo 100 najvećih korporacija proizvodi preko 70 % globalnih emisija ugljičnog dioksida. Najveći proizvođači — naftne kompanije, tvrtke za prerade ugljena, kemijska industrija — već desetljećima znaju za klimatski utjecaj svojih aktivnosti, ali su sustavno odgađali transformaciju. Pojedinac koji recikllira plastiku ne može svojim ponašanjem nadoknaditi posljedice djelovanja jedne rafinerije.
+        Prvo, proizvođač može promijeniti cijelu proizvodnu liniju. Ako za svaki proizvod smanji količinu ambalaže, ušteda se ponavlja pri svakoj kupnji. Pojedini kupac može birati samo između proizvoda koje trgovina nudi.
           <br><br>
           Drugo, <strong>države imaju regulatornu moć</strong> koju pojedinci nemaju. Zelena tranzicija, oporezivanje emisija, ulaganja u obnovljive izvore — sve su to mehanizmi koji djeluju isključivo na razini politike. Zemlje koje su rano uvele takve mjere (Danska, Njemačka) već vide rezultate: smanjenje emisija uz ekonomski rast.
           <br><br>
@@ -1054,7 +1074,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
         </div>
         
         <div class="esej-checklist">
-          ✓ jasna teza · ✓ 3 argumenta · ✓ statistike · ✓ protuargumenti · ✓ moralni poziv
+          ✓ jasna teza · ✓ 3 argumenta · ✓ konkretni primjeri · ✓ protuargumenti · ✓ moralni poziv
         </div>
       </div>
     </details>
@@ -1070,7 +1090,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
     <div id="rasp-exercise"></div>
 
     <div class="nav-row" style="margin-top:32px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap">
-      <button type="button" class="nb-btn" onclick="sw(1)">← Interpretativni</button>
+      <button type="button" class="nb-btn" onclick="sw(1)">← Interpretacijski</button>
       <button type="button" class="nb-btn primary" onclick="sw(3)">Usporedna analiza →</button>
     </div>
   
@@ -1172,7 +1192,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
     </div>
 
     <!-- MODELNI ESEJ -->
-    <div class="sec-hdr mt-32"><div class="sec-line"></div><div class="sec-badge">📜 Ogledni primjer · ocjena 5</div><div class="sec-line"></div></div>
+    <div class="sec-hdr mt-32"><div class="sec-line"></div><div class="sec-badge">📜 Primjer za analizu</div><div class="sec-line"></div></div>
     
     <div style="padding:18px 22px;background:var(--ele);border:1px solid var(--bd);border-left:3px solid var(--green);border-radius:var(--r2);margin:14px 0">
       <div style="font-family:var(--mono);font-size:10px;letter-spacing:1.5px;color:var(--green);margin-bottom:6px">📜 TEMA</div>
@@ -1690,7 +1710,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
     <div style="padding:18px;background:rgba(224,82,82,.04);border:1px solid var(--bd);border-left:3px solid var(--red);border-radius:var(--r2);margin:14px 0">
       <ol style="margin:0;padding-left:20px;font-size:13px;line-height:1.8;color:var(--t2)">
         <li><strong style="color:var(--red)">Najmanje ${ESSAY_TARGET_WORDS} riječi</strong> — pri vrednovanju dopušteno do ${ESSAY_MIN_WORDS_FOR_SCORING}</li>
-        <li><strong style="color:var(--red)">Jasna teza u uvodu</strong> — bez teze, esej je nestrukturiran</li>
+        <li><strong style="color:var(--red)">Jasna teza u uvodu</strong> — provjeri odgovara li svaki odlomak na pitanje</li>
         <li><strong style="color:var(--red)">UKR struktura</strong> — uvod, razrada i zaključak</li>
         <li><strong style="color:var(--red)">${ESSAY_DURATION_MINUTES} minuta</strong> — čitanje i planiranje, pisanje, završna provjera</li>
         <li><strong style="color:var(--red)">Citati u navodnicima</strong> — hrvatski „…” ne engleski "..."</li>
@@ -5150,6 +5170,26 @@ hr:not([class]){
 
 .tbl-cell-bold { padding: 8px 10px; font-weight: 700; }
 
+[aria-label="Ogledni eseji"] summary:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 4px;
+}
+[aria-label="Ogledni eseji"] summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  min-height: 32px;
+}
+[aria-label="Ogledni eseji"] summary::after {
+  content: "+";
+  color: var(--gold);
+  font-size: 19px;
+}
+[aria-label="Ogledni eseji"] details[open] > summary::after {
+  content: "−";
+}
+
 .ncvvo-summary {
   cursor: pointer;
   font-family: var(--display);
@@ -6879,9 +6919,9 @@ const DIAG0_Q=[
   {q:\`Koji se format školskog eseja ispituje 2026./2027.?\`,o:[\`Interpretacijski, koji uključuje usporednu podvrstu\`,\`Raspravljački o društvenoj temi\`],t:0,e:\`Tvrdnju obrazloži analizom ulomka i poznavanjem djela u cjelini.\`},
   {q:\`Kako se boduje školski esej?\`,o:[\`Pet sastavnica po 0–3 boda, zbroj se množi s dva\`,\`Tri sastavnice s različitim postotcima\`],t:0,e:\`Možeš ostvariti do 15 bodova prije ponderiranja i do 30 poslije.\`},
   {q:\`Što je glavni cilj UVODA?\`,o:[\`Postaviti tezu i pripremiti čitatelja\`,\`Iznijeti zaključak\`],t:0,e:\`Uvod iznosi središnju tvrdnju i daje kontekst potreban da je čitatelj razumije.\`},
-  {q:\`Koji esej zahtjeva analizu jednog djela?\`,o:[\`Interpretativni\`,\`Raspravljački\`],t:0,e:\`Interpretativni esej analizira jedno književno djelo (tema, likovi, stil, poruka).\`},
-  {q:\`Koji esej traži zauzimanje stava i argumentaciju?\`,o:[\`Raspravljački\`,\`Usporedna analiza\`],t:0,e:\`Raspravljački esej traži stav (teza) + argumente za i protiv + zaključak.\`},
-  {q:\`Što je usporedna analiza?\`,o:[\`Komparacija dvaju ili više djela\`,\`Analiza jednog autora\`],t:0,e:\`Usporedna analiza komparira dva ili više djela po kriteriju (tema, stil, lik, poruka).\`},
+  {q:\`Kako u interpretacijskome eseju upotrijebiti ulomak?\`,o:[\`Povezati pojedinost s djelom u cjelini\`,\`Prepričati samo zadani ulomak\`],t:0,e:\`Objasni kako pojedinost potkrepljuje odgovor na polazno pitanje i što otkriva o djelu.\`},
+  {q:\`Gdje pripada raspravljački esej u pripremi za maturu 2026./2027.?\`,o:[\`Među dodatne vježbe argumentacije\`,\`Među teme koje se mogu izabrati na ispitu\`],t:0,e:\`Ove se godine piše interpretacijski esej. On uključuje i usporedni esej kao podvrstu.\`},
+  {q:\`Kako usporediti dva ulomka iz iste drame?\`,o:[\`Pratiti promjenu lika prema istom kriteriju\`,\`Prepričati radnju svakoga ulomka bez povezivanja\`],t:0,e:\`Usporedi, primjerice, kako lik reagira na istu prijetnju prije i nakon važnoga otkrića.\`},
   {q:\`Kako organizirati razradu?\`,o:[\`Rasporediti argumente u smislene odlomke\`,\`Napisati jedan odlomak bez obzira na argumente\`],t:0,e:\`Svaki odlomak neka razvije argument i poveže ga sa središnjom tvrdnjom.\`},
   {q:\`Koja je glavna funkcija ZAKLJUČKA?\`,o:[\`Sintetizirati i vratiti se na uvodnu tezu\`,\`Donijeti nove informacije\`],t:0,e:\`Zaključak povezuje argumente i vraća se na središnju tvrdnju.\`},
   {q:\`Što su tranzicije u eseju?\`,o:[\`Veze između paragrafa za logičan slijed\`,\`Završne rečenice paragrafa\`],t:0,e:\`Tranzicije su rečenice/fraze koje povezuju paragrafe (npr. „Nadalje", „S druge strane", „Konačno").\`},
@@ -7045,28 +7085,28 @@ const POJM_DATA2 = [
   {kat:'struktura', term:\`Logičan slijed\`, def:\`Misli idu od jednostavnijih ka složenijima. Ne preskaču. Tranzicije ih vežu.\`, star:true},
   
   // TIPOVI ESEJA (8)
-  {kat:'tipovi', term:\`Interpretativni esej\`, def:\`Analiza jednog književnog djela (tema, likovi, stil, poruka). Format školskog eseja na maturi 2026./2027.\`, star:true},
-  {kat:'tipovi', term:\`Raspravljački esej\`, def:\`Esej u kojem se zauzima stav i brani argumentima. Tema obično društvena. Mora imati jasnu tezu.\`, star:true},
-  {kat:'tipovi', term:\`Usporedna analiza\`, def:\`Komparacija dvaju (ili više) djela po kriteriju: tema, lik, stil, poruka. Najteži tip.\`, star:true},
-  {kat:'tipovi', term:\`Blok metoda\`, def:\`Metoda usporedbe: prvo cijela analiza A, zatim cijela analiza B, na kraju usporedba u zaključku.\`, star:false},
-  {kat:'tipovi', term:\`Paralelna metoda\`, def:\`Metoda usporedbe: po svakom kriteriju usporedi A i B u istom paragrafu. Preporučeno za bolje koherencije.\`, star:true},
-  {kat:'tipovi', term:\`„Analiziraj"\`, def:\`Keyword za interpretativni esej. Tema: analiza djela.\`, star:true},
-  {kat:'tipovi', term:\`„Raspravi"\`, def:\`Keyword za raspravljački esej. Tema: zauzmi stav i brani ga.\`, star:true},
-  {kat:'tipovi', term:\`„Usporedi"\`, def:\`Keyword za usporednu analizu. Tema: komparacija dvaju djela.\`, star:true},
+  {kat:'tipovi', term:\`Interpretacijski esej\`, def:\`Odgovor na polazno pitanje utemeljen na tumačenju ulomka i poznavanju djela u cjelini. Uključuje i usporedni esej.\`, star:true},
+  {kat:'tipovi', term:\`Raspravljački esej\`, def:\`Dodatna vježba zauzimanja i obrazlaganja stava. Nije format ispita 2026./2027.\`, star:true},
+  {kat:'tipovi', term:\`Usporedna analiza\`, def:\`Uspoređivanje dvaju ulomaka ili djela prema zajedničkome kriteriju i tumačenje važnosti uočenih sličnosti i razlika.\`, star:true},
+  {kat:'tipovi', term:\`Blok metoda\`, def:\`Najprije se razmatra prvi primjer, zatim drugi prema istim kriterijima. Pri obradi drugoga uspostavljaju se veze s prvim.\`, star:false},
+  {kat:'tipovi', term:\`Paralelna metoda\`, def:\`Svaki odlomak povezuje oba primjera prema istome kriteriju. Jedan može usporediti postupke lika, drugi njihove posljedice.\`, star:true},
+  {kat:'tipovi', term:\`„Analiziraj"\`, def:\`Izdvoji važne pojedinosti i objasni kako grade značenje cjeline.\`, star:true},
+  {kat:'tipovi', term:\`„Raspravi"\`, def:\`U dodatnoj vježbi obrazloži stav i razmotri mogući prigovor.\`, star:true},
+  {kat:'tipovi', term:\`„Usporedi"\`, def:\`Odredi zajednički kriterij, pronađi sličnosti i razlike pa protumači njihovo značenje.\`, star:true},
   
   // SADRŽAJ (8)
   {kat:'sadrzaj', term:\`Argument\`, def:\`Logična tvrdnja koja se može potkrijepiti dokazima. NIJE „mislim da" ili „svi znaju".\`, star:true},
   {kat:'sadrzaj', term:\`Dokaz\`, def:\`Činjenica, primjer, citat ili statistika koja potkrjepljuje argument.\`, star:true},
-  {kat:'sadrzaj', term:\`Citat\`, def:\`Doslovno preneseni dijelak iz djela u navodnicima „...". Esencijalan za interpretativni esej.\`, star:true},
-  {kat:'sadrzaj', term:\`Kontekst\`, def:\`Povijesno, kulturološko ili biografsko okruženje djela. Bitno za interpretativni i usporednu analizu.\`, star:true},
+  {kat:'sadrzaj', term:\`Citat\`, def:\`Doslovno prenesene riječi izvornika u navodnicima. Uklopi ih u rečenicu i objasni vezu s argumentom.\`, star:true},
+  {kat:'sadrzaj', term:\`Kontekst\`, def:\`Povijesno, kulturološko ili biografsko okruženje djela. Poveži ga s argumentom o djelu.\`, star:true},
   {kat:'sadrzaj', term:\`Protuargument\`, def:\`Suprotni stav, koji autor SPOMINJE i opovrgava. Jača raspravljački esej.\`, star:true},
-  {kat:'sadrzaj', term:\`Karakterizacija\`, def:\`Opis i analiza lika (psihološka, socijalna, jezična). Ključna u interpretativnom eseju.\`, star:false},
+  {kat:'sadrzaj', term:\`Karakterizacija\`, def:\`Opis i analiza lika (psihološka, socijalna, jezična). Ključna u interpretacijskom eseju.\`, star:false},
   {kat:'sadrzaj', term:\`Tema djela\`, def:\`Glavna problemska preokupacija djela (samoća, ljubav, smrt, pravda...).\`, star:false},
   {kat:'sadrzaj', term:\`Poruka djela\`, def:\`Univerzalna ideja koju djelo prenosi čitatelju. Često se nalazi u zaključku eseja.\`, star:false},
   
   // STIL (10)
   {kat:'stil', term:\`Stilska figura\`, def:\`Posebno oblikovani izraz radi slikovitosti ili emocionalne snage. Najjače: metafora, usporedba, antiteza.\`, star:true},
-  {kat:'stil', term:\`Metafora\`, def:\`Prenošenje značenja. „Život je more." Najmoćnija stilska figura.\`, star:true},
+  {kat:'stil', term:\`Metafora\`, def:\`Prijenos značenja prema sličnosti. U izrazu „more pitanja” prostranstvo mora dočarava brojnost pitanja.\`, star:true},
   {kat:'stil', term:\`Usporedba\`, def:\`Eksplicitno povezivanje dvaju pojmova s „kao", „poput". „Stoji kao stijena."\`, star:true},
   {kat:'stil', term:\`Antiteza\`, def:\`Suprotstavljanje pojmova radi kontrasta. „Život i smrt, ljubav i mržnja."\`, star:true},
   {kat:'stil', term:\`Gradacija\`, def:\`Niz s rastućim ili opadajućim intenzitetom. „Došao, vidio, pobijedio."\`, star:true},
@@ -10374,11 +10414,11 @@ function diag0End(){
     msg='🌟 Odličan! Znaš teoriju eseja. Idi direktno na <strong>Workspace</strong> i počni vježbati pisanje.';
     btnTxt='📝 Workspace →'; btnTab=4;
   } else if(pct>=60){
-    msg='👍 Solidan temelj. Pojača <strong>Interpretativni esej (Tab 1)</strong> — najčešći tip na maturi.';
-    btnTxt='📚 Interpretativni esej →'; btnTab=1;
+    msg='👍 Solidan temelj. Uvježbaj <strong>interpretacijski esej</strong> prema ovogodišnjem formatu.';
+    btnTxt='📚 Interpretacijski esej →'; btnTab=1;
   } else if(pct>=40){
-    msg='📚 Imaš osnovu, ali ima rupa. Krećemo s <strong>Interpretativnim esejom</strong> — najvažniji tip.';
-    btnTxt='📚 Interpretativni esej →'; btnTab=1;
+    msg='📚 Poveži tvrdnju s dokazom u <strong>interpretacijskome eseju</strong>.';
+    btnTxt='📚 Interpretacijski esej →'; btnTab=1;
   } else {
     msg='💪 Esej je vještina koja se gradi vježbom. Krećemo s <strong>Teorijom (Tab 0)</strong> i osnovama strukture.';
     btnTxt='📖 Teorija →'; btnTab=0;
@@ -11642,17 +11682,17 @@ if(document.readyState === 'loading'){
 // zarez (z), cs (crtica/spojnica), nav (navodnici), zz (završni), td (točka-zarez/dvotočje)
 // ═══════════════════════════════════
 const INTERP_QS = [
-  // ━━━ INTERPRETATIVNI (10) ━━━
-  {cat:'interp', q:\`Što je glavni cilj uvoda u interpretativnom eseju?\`, opts:[\`Postaviti tezu i kontekst djela\`, \`Iznijeti zaključak\`], correct:0, e:\`Uvod uvodi djelo i iznosi središnju tvrdnju kao odgovor na polazno pitanje.\`},
+  // ━━━ INTERPRETACIJSKI (10) ━━━
+  {cat:'interp', q:\`Što je glavni cilj uvoda u interpretacijskom eseju?\`, opts:[\`Postaviti tezu i kontekst djela\`, \`Iznijeti zaključak\`], correct:0, e:\`Uvod uvodi djelo i iznosi središnju tvrdnju kao odgovor na polazno pitanje.\`},
   {cat:'interp', q:\`Što treba sadržavati razrada?\`, opts:[\`Obrazložene argumente u smislenim odlomcima\`, \`Prepričavanje fabule bez veze s polaznim pitanjem\`], correct:0, e:\`Poveži analizu ulomka s djelom u cjelini i podupri središnju tvrdnju.\`},
-  {cat:'interp', q:\`Što čini DOBRU tezu interpretativnog eseja?\`, opts:[\`Specifična tvrdnja o djelu\`, \`Životopis autora\`], correct:0, e:\`Teza mora biti specifična i branjiva — ne biografski podaci.\`},
+  {cat:'interp', q:\`Što čini DOBRU tezu interpretacijskog eseja?\`, opts:[\`Specifična tvrdnja o djelu\`, \`Životopis autora\`], correct:0, e:\`Teza mora biti specifična i branjiva — ne biografski podaci.\`},
   {cat:'interp', q:\`Koji elementi se obrađuju u razradi?\`, opts:[\`Tema, likovi, stil, poruka\`, \`Životopis i nagrade autora\`], correct:0, e:\`Standardna razrada: P1 tema + kontekst, P2 likovi, P3 stil, P4 poruka.\`},
   {cat:'interp', q:\`Što je „kontekst djela"?\`, opts:[\`Povijesno-kulturološko okruženje\`, \`Naslov djela\`], correct:0, e:\`Kontekst = razdoblje, kulturni kontekst, biografski podaci relevantni za djelo.\`},
-  {cat:'interp', q:\`Što NIJE u zaključku interpretativnog eseja?\`, opts:[\`Nove informacije ili argumenti\`, \`Vraćanje na uvodnu tezu\`], correct:0, e:\`Zaključak SINTETIZIRA, NE iznosi nove informacije.\`},
+  {cat:'interp', q:\`Što NIJE u zaključku interpretacijskog eseja?\`, opts:[\`Nove informacije ili argumenti\`, \`Vraćanje na uvodnu tezu\`], correct:0, e:\`Zaključak SINTETIZIRA, NE iznosi nove informacije.\`},
   {cat:'interp', q:\`Što je TIPIČNI pristup razradi karakterizacije lika?\`, opts:[\`Psihološka, socijalna, jezična analiza\`, \`Lista nagrada lika\`], correct:0, e:\`Karakterizacija obuhvaća više dimenzija lika.\`},
-  {cat:'interp', q:\`Što je „stilska analiza" u interpretativnom eseju?\`, opts:[\`Pregled stilskih figura, jezičnih postupaka\`, \`Životopis autora\`], correct:0, e:\`Stilska analiza pokriva metafore, ritam, jezik djela.\`},
+  {cat:'interp', q:\`Što je „stilska analiza" u interpretacijskom eseju?\`, opts:[\`Pregled stilskih figura, jezičnih postupaka\`, \`Životopis autora\`], correct:0, e:\`Stilska analiza pokriva metafore, ritam, jezik djela.\`},
   {cat:'interp', q:\`Što treba uključiti uvod?\`, opts:[\`Naslov djela + autor + razdoblje + teza\`, \`Sažetak cijelog eseja\`], correct:0, e:\`Uvod postavlja temelje, ne iznosi cijelu razradu.\`},
-  {cat:'interp', q:\`Koja stilska figura je NAJMOĆNIJA u interpretativnom eseju?\`, opts:[\`Metafora\`, \`Pleonazam\`], correct:0, e:\`Metafora je najčešća i najjača stilska figura u esejima.\`},
+  {cat:'interp', q:\`Što objašnjava učinak metafore „more pitanja”?\`, opts:[\`Slika prostranstva naglašava brojnost pitanja.\`, \`Svaka metafora ima isti učinak.\`], correct:0, e:\`Obrazloži vezu slike i značenja u konkretnom primjeru. Sam naziv figure nije dovoljan.\`},
 
   // ━━━ RASPRAVLJAČKI (10) ━━━
   {cat:'rasp', q:\`Što je TEZA raspravljačkog eseja?\`, opts:[\`Jasan stav koji se brani argumentima\`, \`Naslov eseja\`], correct:0, e:\`Teza = stav koji ćeš braniti argumentima. Mora biti jasna i branjiva.\`},
@@ -11671,7 +11711,7 @@ const INTERP_QS = [
   {cat:'usp', q:\`Koja je preporučena metoda usporedbe?\`, opts:[\`Paralelna (po kriterijima)\`, \`Blok (prvo cijeli A, zatim cijeli B)\`], correct:0, e:\`Paralelna metoda daje bolju koherenciju — usporedba kroz cijeli esej.\`},
   {cat:'usp', q:\`Koji je TIPIČNI kriterij usporedbe?\`, opts:[\`Tema, likovi, stil, poruka\`, \`Naslov, godina, broj stranica\`], correct:0, e:\`Smisleni kriteriji: tema, lik, stil, poruka — književni elementi.\`},
   {cat:'usp', q:\`Što je DOBRA teza komparativnog eseja?\`, opts:[\`„Iako oba djela tematiziraju X, pristupi se razlikuju u..."\`, \`„A i B su slični."\`], correct:0, e:\`Dobra teza specificira što usporedba ZNAČI, ne samo da postoji.\`},
-  {cat:'usp', q:\`Koliko paragrafa treba paralelna metoda?\`, opts:[\`3-4 paragrafa po kriterijima\`, \`2 paragrafa: jedan za A, jedan za B\`], correct:0, e:\`Paralelna metoda: P1 tema (A i B), P2 likovi (A i B), P3 stil (A i B).\`},
+  {cat:'usp', q:\`Kako se prepoznaje paralelna usporedba?\`, opts:[\`U istom se odlomku razmatraju oba primjera prema jednom kriteriju.\`, \`Uvijek mora imati točno četiri odlomka.\`], correct:0, e:\`Broj odlomaka ovisi o argumentima. Prepoznatljivo je povezivanje primjera prema zajedničkome kriteriju.\`},
   {cat:'usp', q:\`Što je MANA blok metode?\`, opts:[\`Usporedba je tek u zaključku — esej djeluje nepovezano\`, \`Usporedba se pojavljuje uz svaki kriterij\`], correct:0, e:\`Blok metoda razdvaja A i B do zaključka — slabija koherencija.\`},
   {cat:'usp', q:\`Što treba zaključak komparativnog eseja?\`, opts:[\`Što usporedba otkriva o oba djela\`, \`Listu svih sličnosti\`], correct:0, e:\`Zaključak interpretira ŠTO usporedba znači, ne samo nabraja.\`},
   {cat:'usp', q:\`Koji je „kriterij usporedbe"?\`, opts:[\`Aspekt po kojem se djela uspoređuju (npr. tema)\`, \`Naslov eseja\`], correct:0, e:\`Kriterij = aspekt: tema, lik, stil, poruka, kontekst.\`},
@@ -11922,7 +11962,7 @@ const ESSAY_TOPICS = [
     guidelines: ['Analiziraj učinak obraćanja u drugom licu, ponavljanja i odnosa čovjeka prema zvijezdama.',
       'Poveži slobodni stih i sažet izraz s načinom na koji je oblikovana poruka pjesme.']
   },
-  // ━━━ INTERPRETATIVNI (10) ━━━
+  // ━━━ INTERPRETACIJSKI (10) ━━━
   {
     id: 'int01',
     type: 'interp',
@@ -12450,7 +12490,7 @@ function wsRenderTopicBrowser(){
         <div class="ws-grid">
           \${interp.map(t => \`
             <div class="ws-card" onclick="wsOpenTopic('\${t.id}')">
-              <div class="ws-card-pill ws-pill-interp">📚 INTERPRETATIVNI</div>
+              <div class="ws-card-pill ws-pill-interp">📚 INTERPRETACIJSKI</div>
               <div class="ws-card-title">\${t.title}</div>
               <div class="ws-card-meta">▶ Klikni za pisanje</div>
             </div>
@@ -12463,7 +12503,7 @@ function wsRenderTopicBrowser(){
         <div class="ws-grid">
           \${rasp.map(t => \`
             <div class="ws-card" onclick="wsOpenTopic('\${t.id}')">
-              <div class="ws-card-pill ws-pill-rasp">⚖️ RASPRAVLJAČKI</div>
+              <div class="ws-card-pill ws-pill-rasp">⚖️ DODATNA VJEŽBA RASPRAVE</div>
               <div class="ws-card-title">\${t.title}</div>
               <div class="ws-card-meta">▶ Klikni za pisanje</div>
             </div>
@@ -12963,7 +13003,7 @@ const CHECKLIST_ITEMS = [
   // ━━━ SADRŽAJ (10) ━━━
   {cat:'sadrzaj', id:'sa1', text:'Tema je u potpunosti pokrivena (sve smjernice obrađene)', auto:false, important:true},
   {cat:'sadrzaj', id:'sa2', text:'Argumenti su potkrijepljeni citatima, parafrazama ili konkretnim primjerima', auto:false},
-  {cat:'sadrzaj', id:'sa3', text:'Povijesni / kulturološki kontekst (interpretativni i usporedna)', auto:false},
+  {cat:'sadrzaj', id:'sa3', text:'Književnopovijesni kontekst povezan s argumentom', auto:false},
   {cat:'sadrzaj', id:'sa4', text:'Vlastita interpretacija, ne samo prepričavanje', auto:false, important:true},
   {cat:'sadrzaj', id:'sa5', text:'Razrada analizira sadržaj i stil zadanog ulomka', auto:false, important:true},
   {cat:'sadrzaj', id:'sa6', text:'Konkretni primjeri (ne samo apstraktne tvrdnje)', auto:false},

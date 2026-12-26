@@ -687,7 +687,7 @@ td b{color:var(--t1)}
   <div class="sb-item" onclick="closeMobDrawer();navigateChapter(8)" style="cursor:pointer"><span class="sb-dot"></span> 08 · Prijedlozi, linkeri, relative clauses</div>
   <div class="sb-label">// Blok 3 — Use of English</div>
   <div class="sb-item" onclick="closeMobDrawer();navigateChapter(9)" style="cursor:pointer"><span class="sb-dot"></span> 09 · Word formation</div>
-  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(10)" style="cursor:pointer"><span class="sb-dot"></span> 10 · Open cloze</div>
+  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(10)" style="cursor:pointer"><span class="sb-dot"></span> 10 · Dopunjavanje ponuđenim riječima</div>
   <div class="sb-item" onclick="closeMobDrawer();navigateChapter(11)" style="cursor:pointer"><span class="sb-dot"></span> 11 · Key word transformation</div>
   <div class="sb-item" onclick="closeMobDrawer();navigateChapter(12)" style="cursor:pointer"><span class="sb-dot"></span> 12 · Multiple choice cloze</div>
   <div class="sb-label">// Blok 4 — Writing</div>
@@ -731,7 +731,7 @@ td b{color:var(--t1)}
   <div class="sb-item" onclick="navigateChapter(8)" style="cursor:pointer"><span class="sb-dot"></span>08 · Prijedlozi, linkeri, relative clauses</div>
   <div class="sb-label">// Blok 3 — Use of English</div>
   <div class="sb-item" onclick="navigateChapter(9)" style="cursor:pointer"><span class="sb-dot"></span>09 · Word formation</div>
-  <div class="sb-item" onclick="navigateChapter(10)" style="cursor:pointer"><span class="sb-dot"></span>10 · Open cloze</div>
+  <div class="sb-item" onclick="navigateChapter(10)" style="cursor:pointer"><span class="sb-dot"></span>10 · Dopunjavanje ponuđenim riječima</div>
   <div class="sb-item" onclick="navigateChapter(11)" style="cursor:pointer"><span class="sb-dot"></span>11 · Key word transformation</div>
   <div class="sb-item" onclick="navigateChapter(12)" style="cursor:pointer"><span class="sb-dot"></span>12 · Multiple choice cloze</div>
   <div class="sb-label">// Blok 4 — Writing</div>
@@ -817,8 +817,8 @@ td b{color:var(--t1)}
       <div class="panic-hd">🇬🇧 exam essentials — zapamti ovo prije svega drugog</div>
       <div class="panic-body">
         <div class="panic-step"><div class="panic-num">1</div><div class="panic-text"><b>Svaka cjelina nosi trećinu rezultata</b> — ali cijela trećina pisanja ovisi o jednom eseju koji se boduje prema 4 kriterija. Zato se struktura eseja isplati uvježbati.</div></div>
-        <div class="panic-step"><div class="panic-num">2</div><div class="panic-text"><b>Reading nije "čitanje" — to je pretraživanje</b>. Trebaš prepoznati parafrazu i ignorirati distractore. Odgovor nikad nije doslovno prepisan iz teksta.</div></div>
-        <div class="panic-step"><div class="panic-num">3</div><div class="panic-text"><b>Listening: čitaj pitanja PRIJE snimke</b>. Znaš što tražiš → slušaš s ciljem. Speaker često mijenja mišljenje — točan odgovor je uvijek finalni, ne inicijalni.</div></div>
+        <div class="panic-step"><div class="panic-num">2</div><div class="panic-text"><b>Reading nije "čitanje" — to je pretraživanje</b>. Trebaš prepoznati parafrazu i ignorirati distractore. Provjeri odgovara li opcija smislu teksta. Može upotrijebiti iste riječi ili parafrazu.</div></div>
+        <div class="panic-step"><div class="panic-num">3</div><div class="panic-text"><b>Listening: čitaj pitanja PRIJE snimke</b>. Znaš što tražiš → slušaš s ciljem. Ako govornik promijeni mišljenje, provjeri traži li pitanje prvotni ili završni stav.</div></div>
       </div>
     </div>
 
@@ -953,7 +953,7 @@ td b{color:var(--t1)}
       <div class="gram-body">
         <div class="concepts" style="margin:0">
           <div class="concept-row"><div class="ck blue">Main idea / gist</div><div class="cv">Skim tekst prije čitanja pitanja. Odgovor je u <b>cijelom odlomku</b>, ne u jednoj rečenici. Distractori su točni za <em>detalj</em>, ali ne za <em>glavnu misao</em>.</div></div>
-          <div class="concept-row"><div class="ck gold">Detail questions</div><div class="cv">Scan tekst za ključnu riječ iz pitanja. Pronađi rečenicu — provjeri <b>prije i poslije</b> za kontekst. Odgovor je parafraziran, nikad doslovan.</div></div>
+          <div class="concept-row"><div class="ck gold">Detail questions</div><div class="cv">Scan tekst za ključnu riječ iz pitanja. Pronađi rečenicu — provjeri <b>prije i poslije</b> za kontekst. Odgovor može preuzeti riječi iz teksta ili ih parafrazirati. Provjeri značenje u kontekstu.</div></div>
           <div class="concept-row"><div class="ck red">Inference questions</div><div class="cv">Odgovor <b>nije napisan</b> u tekstu. Izvodi se iz tona, izbora riječi, konteksta. Traži: "Što ovo implicira?" ne "Što piše?"</div></div>
           <div class="concept-row"><div class="ck amber">Vocabulary in context</div><div class="cv">Zamijeni podvučenu riječ s opcijama — <b>u istoj rečenici</b>. Pitaj se: Mijenja li se smisao? Jedna opcija savršeno "sjeda" u kontekst.</div></div>
           <div class="concept-row"><div class="ck green">Povezivanje (matching)</div><div class="cv">Prva skupina na ispitu: 12 pitanja povezuješ s kratkim tekstovima. Prvo pročitaj pitanja i podvuci ključne pojmove, zatim u svakom tekstu traži parafrazu.</div></div>
@@ -1005,7 +1005,7 @@ td b{color:var(--t1)}
     <div class="radar">
       <div class="radar-hd">🎯 Exam traps — zamke specifične za višu razinu</div>
       <div class="radar-body">
-        <div class="radar-item"><div class="radar-badge rb-trap">TRAP</div><div class="radar-text"><b>Doslovna parafraziranost u MCQ</b> — Opcija koja <em>doslovno ponavlja</em> frazu iz teksta često je distractor. Točan odgovor je <em>parafraziran drukčijim riječima</em>.</div></div>
+        <div class="radar-item"><div class="radar-badge rb-trap">TRAP</div><div class="radar-text"><b>Doslovna parafraziranost u MCQ</b> — Opcija koja <em>doslovno ponavlja</em> frazu iz teksta često je distractor. Usporedi značenje svake opcije s kontekstom, i kad se riječi podudaraju.</div></div>
         <div class="radar-item"><div class="radar-badge rb-trap">TRAP</div><div class="radar-text"><b>Esej koji je priča umjesto rasprave</b> — Tema: "Should social media be regulated?" → pisati primjere nije rasprava. Treba <b>argument + protuargument + zaključak</b>.</div></div>
         <div class="radar-item"><div class="radar-badge rb-trap">TRAP</div><div class="radar-text"><b>Listening: prvi odgovor = distractor</b> — Speaker često <em>prvo kaže nešto</em>, pa se <b>ispravlja ili modificira</b> stavom. Točan odgovor je onaj <em>finalni</em>, ne inicijalni.</div></div>
         <div class="radar-item"><div class="radar-badge rb-where">WHERE</div><div class="radar-text"><b>Inference pitanja su u Reading</b> — Katalog traži da zaključuješ „iz implicitne poruke”. Primjer formulacije: <em>"It can be inferred that..."</em></div></div>

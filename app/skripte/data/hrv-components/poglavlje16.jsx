@@ -1400,12 +1400,12 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
 
     <div class="tbl-wrap">
       <table class="tbl">
-        <thead><tr><th>Autor · god.</th><th>Stil / epoha</th><th>Ključno djelo 2027.</th><th>2 ključna motiva</th></tr></thead>
+        <thead><tr><th>Autor · god.</th><th>Stil / epoha</th><th>Djela i primjeri za čitanje</th><th>2 ključna motiva</th></tr></thead>
         <tbody>
-          <tr><td><strong>A. G. Matoš</strong><br>1873.–1914.</td><td>Hrv. moderna · impresionizam · simbolizam</td><td><em>Novele</em> (D18) — Camao, Moći ću, Cvijet sa raskršća</td><td>Melankolija + nemogućnost povratka</td></tr>
+          <tr><td><strong>A. G. Matoš</strong><br>1873.–1914.</td><td>Hrv. moderna · impresionizam · simbolizam</td><td><em>Novele</em> (D18) — Camao, Cvijet sa raskršća, Kip domovine leta 188*</td><td>Melankolija + nemogućnost povratka</td></tr>
           <tr><td><strong>S. S. Kranjčević</strong><br>1865.–1908.</td><td>Hrv. moderna · rodoljubna i socijalna lirika</td><td><em>Poezija</em> (D17) — Radniku, Moja molitva, Lucifer</td><td>Socijalna pravda + metafizički bunt</td></tr>
           <tr><td><strong>A. B. Šimić</strong><br>1898.–1925.</td><td>Ekspresionizam · hrv. avangarda</td><td><em>Poezija</em> (D20) — Tijelo i duša, Sirotinja, Molitva na putu</td><td>Tjelesnost + siromaštvo kao duhovnost</td></tr>
-          <tr><td><strong>Tin Ujević</strong><br>1891.–1955.</td><td>Moderna + avangarda · bohemstvo</td><td><em>Poezija</em> (D19) — Oproštaj, Svakidašnja jadikovka, Notturno</td><td>Usamljenost + sloboda duha</td></tr>
+          <tr><td><strong>Tin Ujević</strong><br>1891.–1955.</td><td>Moderna + avangarda · bohemstvo</td><td><em>Poezija</em> (D23) — Oproštaj, Svakidašnja jadikovka, Notturno</td><td>Usamljenost + sloboda duha</td></tr>
         </tbody>
       </table>
     </div>

@@ -1745,7 +1745,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
     <h1 class="ch-title"><span class="acc">Potencije</span> i korijeni — pravila i primjene</h1>
   </div>
   <div class="topbar-R">
-    <span class="pill pts">4-7 BODOVA</span>
+    <span class="pill pts">Potencije</span>
     <span class="pill time">~45 MIN</span>
     <span class="pill prio">★★★★★</span>
   </div>
@@ -1756,7 +1756,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
     <h2 class="welcome-h">√ Potencije i korijeni — temelj svakog izračuna</h2>
     <button class="welcome-x" onclick="closeWelcome()" aria-label="Zatvori">✕</button>
   </div>
-  <p class="welcome-t">Potencije i korijeni daju <strong>4–7 bodova mature</strong>. Pravila za potencije, korijene, racionalne eksponente i rad s radikalima. Temelj za eksponencijalnu funkciju (P10). <strong>28 Drill pitanja</strong> i 9 SR primjera.</p>
+  <p class="welcome-t">Koja je razlika između negativnog eksponenta i negativne baze? Provjeri na potencijama broja 2.</p>
 </div>
 
 <div class="restore" id="restore">
@@ -1792,7 +1792,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
     <span class="hero-prio">⭐⭐⭐⭐⭐</span>
   </div>
   <h2 class="hero-h"><span class="acc">Potencije</span> i korijeni — <span class="acc2">aⁿ = a·a·...·a</span></h2>
-  <p class="hero-sub">aⁿ, √a, a^(m/n). <strong>4–7 bodova mature</strong>. Temelj za eksponencijalnu (P10) i logaritme.</p>
+  <p class="hero-sub">Dok je 2⁻³ = 1/2³ = 1/8, vrijedi (−2)³ = −8. Zagrade određuju što potenciraš.</p>
   
   <div class="hero-chips">
     <span class="hero-chip"><span class="ci">📐</span> Tjeme, nultočke, diskriminanta</span>
@@ -2022,13 +2022,13 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
   </div>
 </div>
 
-<div class="sec-head"><span class="sec-badge">10 / 12</span><h3 class="sec-h">📝 NCVVO zadaci iz mature</h3></div>
+<div class="sec-head"><span class="sec-badge">10 / 12</span><h3 class="sec-h">📝 Zadatci za vježbu</h3></div>
 <div class="sec-body">
   <div class="ncvvo-wrap">
-    <div class="ncvvo-item"><div class="ncvvo-no">1</div><div class="ncvvo-content"><div style="font-family:var(--mono);font-size:9px;color:var(--amber);font-weight:700;margin-bottom:4px">MAT B 2024 LJETO · Zadatak 1 · 3 boda</div><div style="font-size:13.5px;color:var(--t1);font-weight:600;line-height:1.6">Izračunaj: 8^(2/3).<br><span style="font-family:var(--mono);font-size:11px;color:var(--t2)">→ (³√8)²=2²=<strong>4</strong>.</span></div></div></div>
-    <div class="ncvvo-item"><div class="ncvvo-no">2</div><div class="ncvvo-content"><div style="font-family:var(--mono);font-size:9px;color:var(--amber);font-weight:700;margin-bottom:4px">MAT B 2023 JESEN · Zadatak 2 · 3 boda</div><div style="font-size:13.5px;color:var(--t1);font-weight:600;line-height:1.6">Rijesi: 2ˣ=32.<br><span style="font-family:var(--mono);font-size:11px;color:var(--t2)">→ 32=2⁵ → <strong>x=5</strong>.</span></div></div></div>
-    <div class="ncvvo-item"><div class="ncvvo-no">3</div><div class="ncvvo-content"><div style="font-family:var(--mono);font-size:9px;color:var(--amber);font-weight:700;margin-bottom:4px">MAT B 2022 LJETO · Zadatak 2 · 4 boda</div><div style="font-size:13.5px;color:var(--t1);font-weight:600;line-height:1.6">Pojednostavni: √50+√8.<br><span style="font-family:var(--mono);font-size:11px;color:var(--t2)">→ 5√2+2√2=<strong>7√2</strong>.</span></div></div></div>
-    <div class="ncvvo-item"><div class="ncvvo-no">4</div><div class="ncvvo-content"><div style="font-family:var(--mono);font-size:9px;color:var(--amber);font-weight:700;margin-bottom:4px">MAT B 2021 LJETO · Zadatak 2 · 3 boda</div><div style="font-size:13.5px;color:var(--t1);font-weight:600;line-height:1.6">Izračunaj: log₂(32).<br><span style="font-family:var(--mono);font-size:11px;color:var(--t2)">→ 2⁵=32 → log₂(32)=<strong>5</strong>.</span></div></div></div>
+    <div class="ncvvo-item"><div class="ncvvo-no">1</div><div class="ncvvo-content"><div style="font-family:var(--mono);font-size:9px;color:var(--amber);font-weight:700;margin-bottom:4px">Vježba za samoprovjeru</div><div style="font-size:13.5px;color:var(--t1);font-weight:600;line-height:1.6">Izračunaj: 8^(2/3).<br><span style="font-family:var(--mono);font-size:11px;color:var(--t2)">→ (³√8)²=2²=<strong>4</strong>.</span></div></div></div>
+    <div class="ncvvo-item"><div class="ncvvo-no">2</div><div class="ncvvo-content"><div style="font-family:var(--mono);font-size:9px;color:var(--amber);font-weight:700;margin-bottom:4px">Vježba za samoprovjeru</div><div style="font-size:13.5px;color:var(--t1);font-weight:600;line-height:1.6">Rijesi: 2ˣ=32.<br><span style="font-family:var(--mono);font-size:11px;color:var(--t2)">→ 32=2⁵ → <strong>x=5</strong>.</span></div></div></div>
+    <div class="ncvvo-item"><div class="ncvvo-no">3</div><div class="ncvvo-content"><div style="font-family:var(--mono);font-size:9px;color:var(--amber);font-weight:700;margin-bottom:4px">Vježba za samoprovjeru</div><div style="font-size:13.5px;color:var(--t1);font-weight:600;line-height:1.6">Pojednostavni: √50+√8.<br><span style="font-family:var(--mono);font-size:11px;color:var(--t2)">→ 5√2+2√2=<strong>7√2</strong>.</span></div></div></div>
+    <div class="ncvvo-item"><div class="ncvvo-no">4</div><div class="ncvvo-content"><div style="font-family:var(--mono);font-size:9px;color:var(--amber);font-weight:700;margin-bottom:4px">Vježba za samoprovjeru</div><div style="font-size:13.5px;color:var(--t1);font-weight:600;line-height:1.6">Izračunaj: log₂(32).<br><span style="font-family:var(--mono);font-size:11px;color:var(--t2)">→ 2⁵=32 → log₂(32)=<strong>5</strong>.</span></div></div></div>
   </div>
   <div class="bug-box"><div class="bug-head">🐛 Prepoznaj grešku — potencija potencije</div><div class="bug-body"><div class="bug-quote">Student: <em>"(2³)⁴=2³⁺⁴=2⁷."</em></div><div class="bug-task">(2³)⁴ <span class="wrong">= 2⁷</span></div><div class="bug-opts" id="bug1-opts">
       <div class="bug-opt" onclick="bugAns(1,0,this)">A) Točno — zbrajamo eksponente.</div>
@@ -2067,7 +2067,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
     <div class="pg-disc-ico">🎯</div>
     <div style="flex:1;min-width:0">
       <div class="pg-disc-ttl">Discere Simulator <span class="pg-disc-badge">STANDARD</span></div>
-      <div class="pg-disc-sub">Pravi ispit uvjeti — tajmer, bodovi, feedback. Vjeruj svojoj pripremi pod pritiskom.</div>
+      <div class="pg-disc-sub">Vježbaj uz mjerenje vremena i provjeru bodova. Vjeruj svojoj pripremi pod pritiskom.</div>
     </div>
   </div>
   <div class="pg-disc-split">
@@ -2084,7 +2084,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
     </div>
   </div>
   <div class="pg-disc-stats">
-    <div class="pg-disc-stat"><span class="pg-disc-stat-n">70+</span><span class="pg-disc-stat-l">ispita MAT A+B</span></div>
+    <div class="pg-disc-stat"><span class="pg-disc-stat-n">A i B</span><span class="pg-disc-stat-l">razine ispita</span></div>
     <div class="pg-disc-stat"><span class="pg-disc-stat-n">100%</span><span class="pg-disc-stat-l">feedback</span></div>
     <div class="pg-disc-stat"><span class="pg-disc-stat-n">${getPrice('starter').perMonth} €</span><span class="pg-disc-stat-l">/mjesec</span></div>
   </div>

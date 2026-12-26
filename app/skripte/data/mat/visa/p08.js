@@ -704,7 +704,7 @@ const _bodyHTML = `<div class="shell">
   <div class="sb-lbl">// Kalkulus</div>
   <button class="sb-item" onclick="navigateChapter('p16')" style="background:transparent;border:none;cursor:pointer;text-align:left;width:100%"><span class="sb-dot"></span>16 · Granice</button>
   <button class="sb-item" onclick="navigateChapter('p17')" style="background:transparent;border:none;cursor:pointer;text-align:left;width:100%"><span class="sb-dot"></span>17 · Derivacije</button>
-  <button class="sb-item" onclick="navigateChapter('p18')" style="background:transparent;border:none;cursor:pointer;text-align:left;width:100%"><span class="sb-dot"></span>18 · Integrali</button>
+  <button class="sb-item" onclick="navigateChapter('p18')" style="background:transparent;border:none;cursor:pointer;text-align:left;width:100%"><span class="sb-dot"></span>18 · Integrali (dodatno)</button>
   <button class="sb-item" onclick="navigateChapter('p19')" style="background:transparent;border:none;cursor:pointer;text-align:left;width:100%"><span class="sb-dot"></span>19 · Složeni maturalni zadaci</button>
   <button class="sb-item" onclick="navigateChapter('p20')" style="background:transparent;border:none;cursor:pointer;text-align:left;width:100%"><span class="sb-dot"></span>20 · Završna sistematizacija</button>
   <div class="sb-lbl">// Bonus</div>
@@ -1464,7 +1464,7 @@ const _bodyHTML = `<div class="shell">
 
   <!-- C-TIP ZADACI -->
   <div class="sec-hdr" style="margin-top:28px"><div class="sec-line"></div><h2 class="sec-badge" style="color:var(--rose);border-color:var(--bd-r);background:var(--dim-r)">C-TIP · TEŽI KOMBINIRANI ZADACI</h2><span class="sec-time">~15 min</span><div class="sec-line"></div></div>
-  <div class="box-warn" style="margin-bottom:16px"><span class="bw-ico">⚠️</span><div class="bw-body"><div class="bw-title">C-tip = rijetko na maturi, ali moguće</div><div class="bw-txt">Ovi zadaci pojavljuju se u 10–15% ispita. Zahtijevaju kombinaciju više tehnika. Preskoci ako nisi siguran u A-tip.</div></div></div>
+  <div class="box-warn" style="margin-bottom:16px"><span class="bw-ico">⚠️</span><div class="bw-body"><div class="bw-title">Složenija vježba</div><div class="bw-txt">Zadatci povezuju više tehnika. Najprije uvježbaj pojedinačne postupke.</div></div></div>
   <div class="combo" style="margin-top:10px">
     <div class="combo-head"><div class="combo-badge">C-TIP · C1 — log i expo u istoj jednadžbi</div></div>
     <div class="combo-body">
@@ -1513,31 +1513,31 @@ const _bodyHTML = `<div class="shell">
 
   <!-- NCVVO -->
   <div class="ncvvo-real">
-    <div class="ncvvo-real-hd">📊 stvarni NCVVO zadaci — gdje učenici gube bodove</div>
+    <div class="ncvvo-real-hd">📊 Provjeri postupak i otkrij pogrešku</div>
     <div class="ncvvo-real-body">
       <div class="ncvvo-real-item">
-        <div class="ncvvo-real-meta"><span class="ncvvo-real-year">A razina · tipično</span>Eksp. jednadžba · ~40% netočnih<span class="ncvvo-live-stat neutral" id="nlive-exp">eksp. jed.</span></div>
+        <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Vježba</span>Eksp. jednadžba<span class="ncvvo-live-stat neutral" id="nlive-exp">eksp. jed.</span></div>
         <div class="ncvvo-real-q">Riješi: 9ˣ − 4·3ˣ + 3 = 0</div>
         <div class="ncvvo-real-stat">Najčešća greška: <strong>ne prepoznaju supstituciju t=3ˣ i pokušavaju logaritmirati direktno</strong></div>
         <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
         <div class="ncvvo-real-ans">9ˣ=(3ˣ)². t=3ˣ: t²−4t+3=0 → (t−1)(t−3)=0 → t=1 ili t=3<br>3ˣ=1=3⁰→x=0. 3ˣ=3→x=1. <strong>x=0 ili x=1</strong></div>
       </div>
       <div class="ncvvo-real-item">
-        <div class="ncvvo-real-meta"><span class="ncvvo-real-year">A razina · tipično</span>Log. jednadžba · ~55% netočnih<span class="ncvvo-live-stat neutral" id="nlive-log">log. jed.</span></div>
+        <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Vježba</span>Log. jednadžba<span class="ncvvo-live-stat neutral" id="nlive-log">log. jed.</span></div>
         <div class="ncvvo-real-q">Riješi: log₃(x+2) + log₃(x−4) = 3</div>
         <div class="ncvvo-real-stat">Najčešća greška: <strong>ne provjeravaju uvjet definiranosti i prihvaćaju negativno rješenje</strong></div>
         <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
         <div class="ncvvo-real-ans">Uvjet: x&gt;4. log₃((x+2)(x−4))=3 → (x+2)(x−4)=27<br>x²−2x−8=27 → x²−2x−35=0 → x=7 ili x=−5<br>Uvjet x&gt;4: x=−5✗ → <strong>x=7</strong></div>
       </div>
       <div class="ncvvo-real-item">
-        <div class="ncvvo-real-meta"><span class="ncvvo-real-year">A razina · tipično</span>Log. pravila · ~45% netočnih<span class="ncvvo-live-stat neutral" id="nlive-pr">pravila</span></div>
+        <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Vježba</span>Log. pravila<span class="ncvvo-live-stat neutral" id="nlive-pr">pravila</span></div>
         <div class="ncvvo-real-q">Pojednostavni: log₂(8√2)</div>
         <div class="ncvvo-real-stat">Najčešća greška: <strong>ne prepoznaju da je √2 = 2^(<span class="frac"><span class="num">1</span><span class="den">2</span></span>) i ne mogu primijeniti pravilo</strong></div>
         <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
         <div class="ncvvo-real-ans">8√2 = 2³·2^(<span class="frac"><span class="num">1</span><span class="den">2</span></span>) = 2^(<span class="frac"><span class="num">7</span><span class="den">2</span></span>)<br>log₂(2^(<span class="frac"><span class="num">7</span><span class="den">2</span></span>)) = <strong>7/2</strong></div>
       </div>
       <div class="ncvvo-real-item">
-        <div class="ncvvo-real-meta"><span class="ncvvo-real-year">A razina · tipično</span>Eksp. nejednadžba · ~50% netočnih<span class="ncvvo-live-stat neutral" id="nlive-nj">eksp. nj.</span></div>
+        <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Vježba</span>Eksp. nejednadžba<span class="ncvvo-live-stat neutral" id="nlive-nj">eksp. nj.</span></div>
         <div class="ncvvo-real-q">Riješi: (<span class="frac"><span class="num">1</span><span class="den">2</span></span>)ˣ &lt; 8</div>
         <div class="ncvvo-real-stat">Najčešća greška: <strong>ne obraćaju pažnju na to da je baza &lt;1 pa se obrće smjer pri logaritmiranju</strong></div>
         <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
@@ -1653,7 +1653,7 @@ const _bodyHTML = `<div class="shell">
     <div class="exam-mode-head">// odaberi mod vježbanja</div>
     <div class="exam-mode-opts">
       <div class="exam-mode-opt active" onclick="setExamMode('normal',this)"><div class="em-icon">📖</div><div class="em-name">Standardni</div><div class="em-desc">s objašnjenjima · bez pritiska</div></div>
-      <div class="exam-mode-opt" onclick="setExamMode('timed',this)"><div class="em-icon">⏱</div><div class="em-name">Ispitni</div><div class="em-desc">90 sek po pitanju · kao NCVVO</div></div>
+      <div class="exam-mode-opt" onclick="setExamMode('timed',this)"><div class="em-icon">⏱</div><div class="em-name">Ispitni</div><div class="em-desc">Vježba s ograničenjem od 90 s po pitanju</div></div>
       <div class="exam-mode-opt" onclick="setExamMode('blitz',this)"><div class="em-icon">⚡</div><div class="em-name">Blitz</div><div class="em-desc">30 sek po pitanju · maksimalni pritisak</div></div>
     </div>
   </div>
@@ -1671,7 +1671,7 @@ const _bodyHTML = `<div class="shell">
   <div id="quiz-container"></div>
   <div class="score-box" id="score"><div class="score-num" id="snum">0/12</div><div class="score-lbl" id="slbl"></div></div>
   <div class="cta">
-    <div><div class="cta-e">discere archive</div><div class="cta-t">Vježbaj sa stvarnim zadacima mature</div><div class="cta-s">Svi NCVVO zadaci 2010.–2026. uz detaljna objašnjenja.</div></div>
+    <div><div class="cta-e">discere archive</div><div class="cta-t">Vježbaj sa stvarnim zadacima mature</div><div class="cta-s">Odaberi dostupan rok i provjeri što možeš riješiti samostalno.</div></div>
     <a href="https://maturiraj.hr" class="cta-btn">Otvori Discere →</a>
   </div>
   <div class="matura-block">

@@ -12,6 +12,7 @@
 'use client';
 import { getPrice } from '@/lib/billing/plans'
 
+import { primjerPisanja } from './primjerPisanja';
 import ChapterWrapper from './ChapterWrapper';
 import { SHARED_LANG_CSS } from './shared-lang-styles';
 
@@ -284,8 +285,20 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
         <strong style="color:var(--red)">Sažetak nosi najviše 18 bodova.</strong> Sadržaj, organizacija teksta i stil te jezična točnost vrednuju se s 0–3 boda po sastavnici. Zbroj od najviše 9 bodova množi se s 2. <a href="https://www.ncvvo.hr/wp-content/uploads/2026/09/HRV-2027.pdf#page=23" target="_blank" rel="noopener noreferrer">Ljestvica NCVVO-a</a>.
       </div>
       <div style="font-size:13px;line-height:1.6;color:var(--t2);margin-top:8px">Zadani je raspon <strong>200–250 riječi</strong>. Dopušteno odstupanje od 10 % na svakoj granici znači da zbog duljine otpadaju radovi s manje od 180 ili više od 275 riječi. Sažetak se također neće vrednovati ako ima 0 bodova za sadržaj, ako je rukopis potpuno nečitak ili ako je napisan velikim tiskanim slovima. <a href="https://www.ncvvo.hr/wp-content/uploads/2026/09/HRV-2027.pdf#page=25" target="_blank" rel="noopener noreferrer">Posebne situacije u vrednovanju</a>.</div>
+      <details class="box-int">
+        <summary>Provjeri se · je li 190 riječi dovoljno za vrednovanje?</summary>
+        <p>Da, po duljini. To je unutar dopuštenoga odstupanja. Ipak ciljaj na 200–250 riječi. Ako si napisao 190, provjeri nedostaje li važna pojedinost koja objašnjava osnovnu misao. Nemoj dodavati vlastito mišljenje radi duljine.</p>
+        <p>Primjer polaznoga teksta za vježbu glasi „U lipnju su učenici posudili dvostruko više knjiga jer je knjižnica produljila radno vrijeme do osam sati navečer.”</p>
+        <details>
+          <summary>Preoblikuj primjer pa usporedi rješenje</summary>
+          <p>„Zahvaljujući duljem radu knjižnice učenička se posudba u lipnju udvostručila.” Sačuvani su uzrok, skupina, razdoblje i razmjer promjene. Točan sat zatvaranja sporedan je ako se objašnjava porast posudbe. Rečenica „Knjižnice bi uvijek trebale raditi dulje” unijela bi tvoj stav.</p>
+          <p>U cijelome sažetku još provjeri autora i naslov, temu, namjenu i autorov stav, logičan slijed misli te jezičnu točnost.</p>
+        </details>
+      </details>
     </div>
     
+    ${primjerPisanja('Knjiznica')}
+
     <div style="display:grid;gap:8px;margin:16px 0">
       
       <details class="ncvvo-detail">
@@ -597,7 +610,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
       <ul class="list-mono-int">
         <li><strong>ZATVORI ORIGINAL</strong> dok pišeš sažetak. Imaj samo svoje bilješke iz koraka 2.</li>
         <li>Ako se zaglaviš, vrati se na original, pročitaj rečenicu, <strong>zatvori, prepiši svojim riječima</strong></li>
-        <li>Provjeri pomoću <strong>provjera podudaranjaa u Workspace-u</strong></li>
+        <li>Provjeri uz <strong>provjeru podudaranja u radnom prostoru</strong></li>
       </ul>
     </div>
 
@@ -829,7 +842,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
     
     <div class="box-int">
       <div class="box-int-lbl">⚠️ Najvažnije pravilo</div>
-      <div class="box-int-txt"><strong>Znati što NE raditi važnije je nego znati što raditi.</strong> 80% bodova se gubi zbog samo nekoliko klasičnih grešaka. Pogledaj prije pisanja prvog sažetka.</div>
+      <div class="box-int-txt"><strong>Znati što NE raditi važnije je nego znati što raditi.</strong> Usporedi ove primjere sa svojim tekstom prije završne provjere.</div>
     </div>
 
     <div class="sec-hdr mt-32"><div class="sec-line"></div><div class="sec-badge">🚫 1. NE — Doslovno prepisivanje ⭐</div><div class="sec-line"></div></div>
@@ -839,13 +852,13 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
       <div class="ex-label-no">❌ LOŠ PRIMJER (kopija iz originala)</div>
       <div style="font-family:var(--serif);font-size:13px;color:var(--t2);font-style:italic;line-height:1.6;padding:10px 14px;background:rgba(224,82,82,.04);border-radius:var(--r1);margin-bottom:8px">Sažetak: „Kad knjižnice produlje radno vrijeme, učenici češće dolaze učiti poslije nastave." (doslovno iz originala)</div>
       <div class="ex-label-ok">✅ DOBAR PRIMJER (parafrazirano)</div>
-      <div style="font-family:var(--serif);font-size:13px;color:var(--t2);font-style:italic;line-height:1.6;padding:10px 14px;background:rgba(80,200,120,.04);border-radius:var(--r1)">Sažetak: „Autor povezuje večernju dostupnost knjižnica s češćim učenjem učenika u njima."</div>
+      <div style="font-family:var(--serif);font-size:13px;color:var(--t2);font-style:italic;line-height:1.6;padding:10px 14px;background:rgba(80,200,120,.04);border-radius:var(--r1)">Sažetak: „Prema autoru, učenici češće uče u knjižnicama nakon nastave ako su knjižnice dulje otvorene."</div>
     </div>
 
     <div class="sec-hdr mt-32"><div class="sec-line"></div><div class="sec-badge">🚫 2. NE — Subjektivni komentari ⭐</div><div class="sec-line"></div></div>
     <div class="pravilo-box">
       <div class="pravilo-header">📋 Sažetak je objektivan</div>
-      <div class="pravilo-desc">Bez „mislim da", „po mom mišljenju", „slažem se", „autor je u pravu", „šokantno je". Sažetak prepričava — ne komentira.</div>
+      <div class="pravilo-desc">Bez „mislim da", „po mom mišljenju", „slažem se", „autor je u pravu", „šokantno je". Sažetak sažima autorove glavne misli i prenosi njegov stav.</div>
       <div class="ex-label-no">❌ LOŠ PRIMJER</div>
       <div style="font-family:var(--serif);font-size:13px;color:var(--t2);font-style:italic;line-height:1.6;padding:10px 14px;background:rgba(224,82,82,.04);border-radius:var(--r1);margin-bottom:8px">„Mislim da autor sjajno objašnjava kako je hrvatska kultura..."</div>
       <div class="ex-label-ok">✅ DOBAR PRIMJER</div>
@@ -12927,7 +12940,7 @@ function wsLoadTimer(){
     if(stored){
       const state = JSON.parse(stored);
       if(state.topicId === wsState.currentTopicId){
-        wsState.timerDuration = state.duration || 4800;
+        wsState.timerDuration = state.duration === 3600 ? 4800 : (state.duration || 4800);
         wsState.timerStart = state.start;
         wsState.timerActive = state.active;
         if(wsState.timerActive){
@@ -14674,7 +14687,7 @@ function sumLoadTimer(){
     if(stored){
       const state = JSON.parse(stored);
       if(state.textId === sumState.currentTextId){
-        sumState.timerDuration = state.duration || 4800;
+        sumState.timerDuration = state.duration === 3600 ? 4800 : (state.duration || 4800);
         sumState.timerStart = state.start;
         sumState.timerActive = state.active;
         if(sumState.timerActive){

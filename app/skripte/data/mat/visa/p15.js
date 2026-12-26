@@ -678,7 +678,7 @@ const _bodyHTML = `<div class="shell">
   <div class="sb-lbl">// Kalkulus</div>
   <button class="sb-item" onclick="navigateChapter('p16')" style="background:transparent;border:none;cursor:pointer;text-align:left;width:100%"><span class="sb-dot"></span>16 · Granice</button>
   <button class="sb-item" onclick="navigateChapter('p17')" style="background:transparent;border:none;cursor:pointer;text-align:left;width:100%"><span class="sb-dot"></span>17 · Derivacije</button>
-  <button class="sb-item" onclick="navigateChapter('p18')" style="background:transparent;border:none;cursor:pointer;text-align:left;width:100%"><span class="sb-dot"></span>18 · Integrali</button>
+  <button class="sb-item" onclick="navigateChapter('p18')" style="background:transparent;border:none;cursor:pointer;text-align:left;width:100%"><span class="sb-dot"></span>18 · Integrali (dodatno)</button>
   <button class="sb-item" onclick="navigateChapter('p19')" style="background:transparent;border:none;cursor:pointer;text-align:left;width:100%"><span class="sb-dot"></span>19 · Složeni maturalni zadaci</button>
   <button class="sb-item" onclick="navigateChapter('p20')" style="background:transparent;border:none;cursor:pointer;text-align:left;width:100%"><span class="sb-dot"></span>20 · Završna sistematizacija</button>
   <div class="sb-lbl">// Bonus</div>
@@ -698,7 +698,7 @@ const _bodyHTML = `<div class="shell">
     <div class="hero-eyebrow">poglavlje 15 od 21 · A razina · diskretna matematika</div>
     <h1 class="hero-title">Kombinatorika —<br><span>Permutacije, Kombinacije, Binomni</span></h1>
     <p class="hero-sub">Prebrojavanje mogućnosti, vjerojatnost i binomni teorem — matematika izbora i rasporeda</p>
-    <div class="hero-meta"><span class="hchip b">3 teme</span><span class="hchip a">⭐ Redovito na NCVVO ispitu</span><span class="hchip c">~40 min</span></div>
+    <div class="hero-meta"><span class="hchip b">3 teme</span><span class="hchip a">⭐ Za ponavljanje</span><span class="hchip c">~40 min</span></div>
     <div class="pt"><div class="pb" style="width:71%"></div></div>
   </div>
   <div class="tags">
@@ -1132,30 +1132,30 @@ n=5: 1  5  10  10   5  1</pre>
 </div>
 
 <!-- NCVVO -->
-<div class="ncvvo-real"><div class="ncvvo-real-hd">📊 stvarni NCVVO zadaci — gdje učenici gube bodove</div><div class="ncvvo-real-body">
+<div class="ncvvo-real"><div class="ncvvo-real-hd">📊 Provjeri postupak i otkrij pogrešku</div><div class="ncvvo-real-body">
   <div class="ncvvo-real-item">
-    <div class="ncvvo-real-meta"><span class="ncvvo-real-year">A razina · tipično</span>Kombinacije · ~45% netočnih<span class="ncvvo-live-stat neutral" id="nlive-kom">kombinacije</span></div>
+    <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Vježba</span>Kombinacije<span class="ncvvo-live-stat neutral" id="nlive-kom">kombinacije</span></div>
     <div class="ncvvo-real-q">Iz grupe od 9 osoba biramo predsjednika, dopredsjednika i tajnika. Koliko načina?</div>
     <div class="ncvvo-real-stat">Najčešća greška: <strong>koriste kombinacije umjesto varijacija — redoslijed je bitan (predsj.≠dopredsj.)</strong></div>
     <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
     <div class="ncvvo-real-ans">Redoslijed bitan → varijacije V⁹₃=9·8·7=<strong>504</strong>. Ne C(9,3)=84!</div>
   </div>
   <div class="ncvvo-real-item">
-    <div class="ncvvo-real-meta"><span class="ncvvo-real-year">A razina · tipično</span>Binomni teorem · ~55% netočnih<span class="ncvvo-live-stat neutral" id="nlive-bin">binomni</span></div>
+    <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Vježba</span>Binomni teorem<span class="ncvvo-live-stat neutral" id="nlive-bin">binomni</span></div>
     <div class="ncvvo-real-q">Nađi 4. član razvoja (x+y)⁶.</div>
     <div class="ncvvo-real-stat">Najčešća greška: <strong>uzimaju k=4 umjesto k=3 — miješaju redni broj člana i indeks k</strong></div>
     <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
     <div class="ncvvo-real-ans">4. član: k=3. T₄=C(6,3)·x³·y³=20x³y³. <strong>T₄=20x³y³</strong></div>
   </div>
   <div class="ncvvo-real-item">
-    <div class="ncvvo-real-meta"><span class="ncvvo-real-year">A razina · tipično</span>Permutacije s ponav. · ~40% netočnih<span class="ncvvo-live-stat neutral" id="nlive-per">permutacije</span></div>
+    <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Vježba</span>Permutacije s ponav.<span class="ncvvo-live-stat neutral" id="nlive-per">permutacije</span></div>
     <div class="ncvvo-real-q">Na koliko načina se mogu rasporediti slova u riječi MISSISSIPPI?</div>
     <div class="ncvvo-real-stat">Najčešća greška: <strong>ne dijele s faktorjelima ponavljajućih slova</strong></div>
     <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
     <div class="ncvvo-real-ans">M:1, I:4, S:4, P:2 → 11!/(1!·4!·4!·2!)=34 650</div>
   </div>
   <div class="ncvvo-real-item">
-    <div class="ncvvo-real-meta"><span class="ncvvo-real-year">A razina · tipično</span>C(n,k) simetrija · ~35% netočnih<span class="ncvvo-live-stat neutral" id="nlive-sim">simetrija</span></div>
+    <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Vježba</span>C(n,k) simetrija<span class="ncvvo-live-stat neutral" id="nlive-sim">simetrija</span></div>
     <div class="ncvvo-real-q">Izračunaj C(20,17) bez kalkulatora.</div>
     <div class="ncvvo-real-stat">Najčešća greška: <strong>ne primjenjuju simetriju C(n,k)=C(n,n−k)</strong></div>
     <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
@@ -1203,7 +1203,7 @@ n=5: 1  5  10  10   5  1</pre>
 <div class="layer" id="l2">
   <div class="exam-mode-wrap" id="exam-mode-wrap"><div class="exam-mode-head">// odaberi mod vježbanja</div><div class="exam-mode-opts">
     <div class="exam-mode-opt active" onclick="setExamMode('normal',this)"><div class="em-icon">📖</div><div class="em-name">Standardni</div><div class="em-desc">s objašnjenjima · bez pritiska</div></div>
-    <div class="exam-mode-opt" onclick="setExamMode('timed',this)"><div class="em-icon">⏱</div><div class="em-name">Ispitni</div><div class="em-desc">90 sek po pitanju · kao NCVVO</div></div>
+    <div class="exam-mode-opt" onclick="setExamMode('timed',this)"><div class="em-icon">⏱</div><div class="em-name">Ispitni</div><div class="em-desc">Vježba s ograničenjem od 90 s po pitanju</div></div>
     <div class="exam-mode-opt" onclick="setExamMode('blitz',this)"><div class="em-icon">⚡</div><div class="em-name">Blitz</div><div class="em-desc">30 sek po pitanju · maksimalni pritisak</div></div>
   </div></div>
   <div class="adaptive-banner" id="adaptive-banner" style="display:none"><div class="ab-icon">🎯</div><div class="ab-body"><div class="ab-title" id="ab-title">Prijedlog za ponavljanje</div><div class="ab-text" id="ab-text"></div></div><button class="ab-close" onclick="document.getElementById('adaptive-banner').style.display='none'">×</button></div>
@@ -1211,7 +1211,7 @@ n=5: 1  5  10  10   5  1</pre>
   <div class="quiz-intro"><strong>// ispitni mod</strong> · 12 pitanja · svako s objašnjenjem · target: <strong>10/12</strong></div>
   <div id="quiz-container"></div>
   <div class="score-box" id="score"><div class="score-num" id="snum">0/12</div><div class="score-lbl" id="slbl"></div></div>
-  <div class="cta"><div><div class="cta-e">discere archive</div><div class="cta-t">Vježbaj sa stvarnim zadacima mature</div><div class="cta-s">Svi NCVVO zadaci 2010.–2026. uz detaljna objašnjenja.</div></div><a href="https://maturiraj.hr" class="cta-btn">Otvori Discere →</a></div>
+  <div class="cta"><div><div class="cta-e">discere archive</div><div class="cta-t">Vježbaj sa stvarnim zadacima mature</div><div class="cta-s">Odaberi dostupan rok i provjeri što možeš riješiti samostalno.</div></div><a href="https://maturiraj.hr" class="cta-btn">Otvori Discere →</a></div>
   <div class="slbl" style="margin-top:28px">// bonus — popuni prazninu</div>
   <div class="fitb"><div class="fitb-h"><div class="fitb-meta">01 · faktorijel</div><div class="fitb-sent">6! = ___</div></div><div class="fitb-row"><input class="fitb-in" id="fi1" type="text" placeholder="=?" autocomplete="off" spellcheck="false"><button class="fitb-btn" onclick="chkf('fi1','f1f','720','fak1')">Provjeri</button></div><div class="fitb-fb" id="f1f"></div></div>
   <div class="fitb"><div class="fitb-h"><div class="fitb-meta">02 · kombinacije</div><div class="fitb-sent">C(9,2) = ___</div></div><div class="fitb-row"><input class="fitb-in" id="fi2" type="text" placeholder="=?" autocomplete="off" spellcheck="false"><button class="fitb-btn" onclick="chkf('fi2','f2f','36','kom2')">Provjeri</button></div><div class="fitb-fb" id="f2f"></div></div>

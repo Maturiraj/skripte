@@ -5,6 +5,8 @@
  */
 import { notFound } from 'next/navigation';
 import { CHAPTERS } from '@/app/skripte/data/hrv-components/chapters';
+import exercises from '@/app/skripte/data/hrv-components/vjezbe2027.json';
+import Vjezbe from '../Vjezbe';
 import ChapterClient from './ChapterClient';
 
 // Force static rendering — pages are pre-generated from generateStaticParams.
@@ -39,7 +41,8 @@ export default async function HrvatskiChapterPage({ params }) {
   const slug = chapter?.toLowerCase();
   const ch = CHAPTERS[slug];
 
-  if (!ch) notFound();
+  if (!Object.hasOwn(CHAPTERS, slug)) notFound();
+  if (ch.number > 28) return <Vjezbe key={slug} slug={slug} chapter={exercises[slug]} />;
 
   // Lazy učitavanje samo traženog poglavlja (split-point u ChapterClient).
   return <ChapterClient slug={slug} />;

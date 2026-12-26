@@ -678,7 +678,7 @@ const _bodyHTML = `<div class="shell">
   <div class="sb-lbl">// Kalkulus</div>
   <button class="sb-item" onclick="navigateChapter('p16')" style="background:transparent;border:none;cursor:pointer;text-align:left;width:100%"><span class="sb-dot"></span>16 · Granice</button>
   <button class="sb-item" onclick="navigateChapter('p17')" style="background:transparent;border:none;cursor:pointer;text-align:left;width:100%"><span class="sb-dot"></span>17 · Derivacije</button>
-  <button class="sb-item" onclick="navigateChapter('p18')" style="background:transparent;border:none;cursor:pointer;text-align:left;width:100%"><span class="sb-dot"></span>18 · Integrali</button>
+  <button class="sb-item" onclick="navigateChapter('p18')" style="background:transparent;border:none;cursor:pointer;text-align:left;width:100%"><span class="sb-dot"></span>18 · Integrali (dodatno)</button>
   <button class="sb-item" onclick="navigateChapter('p19')" style="background:transparent;border:none;cursor:pointer;text-align:left;width:100%"><span class="sb-dot"></span>19 · Složeni maturalni zadaci</button>
   <button class="sb-item" onclick="navigateChapter('p20')" style="background:transparent;border:none;cursor:pointer;text-align:left;width:100%"><span class="sb-dot"></span>20 · Završna sistematizacija</button>
   <div class="sb-lbl">// Bonus</div>
@@ -699,7 +699,7 @@ const _bodyHTML = `<div class="shell">
     <div class="hero-eyebrow">poglavlje 11 od 21 · A razina · geometrija</div>
     <h1 class="hero-title">Geometrija<br><span>Prostora</span></h1>
     <p class="hero-sub">Tijela, površine, volumeni i primjena trigonometrije u prostornim figurama — od kocke do sfere</p>
-    <div class="hero-meta"><span class="hchip b">4 teme</span><span class="hchip a">⭐ Redovito na NCVVO ispitu</span><span class="hchip c">~40 min</span></div>
+    <div class="hero-meta"><span class="hchip b">4 teme</span><span class="hchip a">⭐ Za ponavljanje</span><span class="hchip c">~40 min</span></div>
     <div class="pt"><div class="pb" style="width:59%"></div></div>
   </div>
   <div class="tags">
@@ -1106,9 +1106,9 @@ const _bodyHTML = `<div class="shell">
   <div class="combo-task">U trokutu ABC: a=7, b=5, kut C=60°. Nađi stranicu c (kosinusov poučak) i površinu trokuta.</div>
   <div class="combo-steps">
     <div class="combo-step"><div class="combo-n">1</div><div class="combo-txt">c²=a²+b²−2ab·cosC=49+25−2·7·5·(<span class="frac"><span class="num">1</span><span class="den">2</span></span>)=74−35=39 → c=√39</div></div>
-    <div class="combo-step"><div class="combo-n">2</div><div class="combo-txt">P=(<span class="frac"><span class="num">1</span><span class="den">2</span></span>)·a·b·sinC=(<span class="frac"><span class="num">1</span><span class="den">2</span></span>)·7·5·(<span class="frac"><span class="num">√3</span><span class="den">2</span></span>)=35√<span class="frac"><span class="num">3</span><span class="den">4</span></span>≈15.16</div></div>
+    <div class="combo-step"><div class="combo-n">2</div><div class="combo-txt">P=(<span class="frac"><span class="num">1</span><span class="den">2</span></span>)·a·b·sinC=(<span class="frac"><span class="num">1</span><span class="den">2</span></span>)·7·5·(<span class="frac"><span class="num">√3</span><span class="den">2</span></span>)=35<span class="frac"><span class="num">√3</span><span class="den">4</span></span>≈15.16</div></div>
     <div class="combo-step"><div class="combo-n">3</div><div class="combo-txt">Sinusov poučak provjera: a/sinA=c/sinC → sinA=a·sinC/c=7·(<span class="frac"><span class="num">√3</span><span class="den">2</span></span>)/√39=7√3/(2√39)</div></div>
-  </div><div class="combo-ans">c=√39≈6.24 · P=35√<span class="frac"><span class="num">3</span><span class="den">4</span></span>≈15.16</div>
+  </div><div class="combo-ans">c=√39≈6.24 · P=35<span class="frac"><span class="num">√3</span><span class="den">4</span></span>≈15.16</div>
 </div></div>
 
 <!-- DRILL -->
@@ -1124,30 +1124,30 @@ const _bodyHTML = `<div class="shell">
 </div>
 
 <!-- NCVVO -->
-<div class="ncvvo-real"><div class="ncvvo-real-hd">📊 stvarni NCVVO zadaci — gdje učenici gube bodove</div><div class="ncvvo-real-body">
+<div class="ncvvo-real"><div class="ncvvo-real-hd">📊 Provjeri postupak i otkrij pogrešku</div><div class="ncvvo-real-body">
   <div class="ncvvo-real-item">
-    <div class="ncvvo-real-meta"><span class="ncvvo-real-year">A razina · tipično</span>Piramida · ~50% netočnih<span class="ncvvo-live-stat neutral" id="nlive-pir">piramida</span></div>
+    <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Vježba</span>Piramida<span class="ncvvo-live-stat neutral" id="nlive-pir">piramida</span></div>
     <div class="ncvvo-real-q">Pravilna 4-bridna piramida: baza 4×4, bočni brid b=√17. Nađi V.</div>
     <div class="ncvvo-real-stat">Najčešća greška: <strong>ne nađu visinu — zbrku bridni brid s visinom</strong></div>
     <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
-    <div class="ncvvo-real-ans">Polovina dijagonale baze=√(2²+2²)=2√2. h=√(b²−(a√<span class="frac"><span class="num">2</span><span class="den">2</span></span>)²)=√(17−8)=3<br>V=(<span class="frac"><span class="num">1</span><span class="den">3</span></span>)·16·3=<strong>16</strong></div>
+    <div class="ncvvo-real-ans">Polovina dijagonale baze=√(2²+2²)=2√2. h=√(b²−(a<span class="frac"><span class="num">√2</span><span class="den">2</span></span>)²)=√(17−8)=3<br>V=(<span class="frac"><span class="num">1</span><span class="den">3</span></span>)·16·3=<strong>16</strong></div>
   </div>
   <div class="ncvvo-real-item">
-    <div class="ncvvo-real-meta"><span class="ncvvo-real-year">A razina · tipično</span>Valjak/stožac · ~45% netočnih<span class="ncvvo-live-stat neutral" id="nlive-val">valjak</span></div>
+    <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Vježba</span>Valjak/stožac<span class="ncvvo-live-stat neutral" id="nlive-val">valjak</span></div>
     <div class="ncvvo-real-q">Valjak i stožac iste baze r=3 i visine h=5. Koliko puta je V_valjka veći od V_stošca?</div>
     <div class="ncvvo-real-stat">Najčešća greška: <strong>računaju omjer kao <span class="frac"><span class="num">2</span><span class="den">3</span></span> umjesto 3</strong></div>
     <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
     <div class="ncvvo-real-ans">V_val=45π, V_sto=15π. Omjer=45π/15π=<strong>3</strong>. Valjak je uvijek 3× veći!</div>
   </div>
   <div class="ncvvo-real-item">
-    <div class="ncvvo-real-meta"><span class="ncvvo-real-year">A razina · tipično</span>Dijagonala · ~40% netočnih<span class="ncvvo-live-stat neutral" id="nlive-dij">dijagonala</span></div>
+    <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Vježba</span>Dijagonala<span class="ncvvo-live-stat neutral" id="nlive-dij">dijagonala</span></div>
     <div class="ncvvo-real-q">Kvadar a=2, b=3, c=6. Nađi prostornu dijagonalu i kut s plohom c.</div>
     <div class="ncvvo-real-stat">Najčešća greška: <strong>računaju d=√(a+b+c) umjesto √(a²+b²+c²)</strong></div>
     <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
-    <div class="ncvvo-real-ans">d=√(4+9+36)=√49=7. Dijagonala plohe ab=√13. cosα=√<span class="frac"><span class="num">13</span><span class="den">7</span></span>, α≈59.0°</div>
+    <div class="ncvvo-real-ans">d=√(4+9+36)=√49=7. Dijagonala plohe ab=√13. cosα=<span class="frac"><span class="num">√13</span><span class="den">7</span></span>, α≈59.0°</div>
   </div>
   <div class="ncvvo-real-item">
-    <div class="ncvvo-real-meta"><span class="ncvvo-real-year">A razina · tipično</span>Sfera · ~35% netočnih<span class="ncvvo-live-stat neutral" id="nlive-sfe">sfera</span></div>
+    <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Vježba</span>Sfera<span class="ncvvo-live-stat neutral" id="nlive-sfe">sfera</span></div>
     <div class="ncvvo-real-q">Površina sfere je 100π. Nađi volumen.</div>
     <div class="ncvvo-real-stat">Najčešća greška: <strong>ne izvedu r iz P=4πr² prije računanja V</strong></div>
     <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
@@ -1197,7 +1197,7 @@ const _bodyHTML = `<div class="shell">
 <div class="layer" id="l2">
   <div class="exam-mode-wrap" id="exam-mode-wrap"><div class="exam-mode-head">// odaberi mod vježbanja</div><div class="exam-mode-opts">
     <div class="exam-mode-opt active" onclick="setExamMode('normal',this)"><div class="em-icon">📖</div><div class="em-name">Standardni</div><div class="em-desc">s objašnjenjima · bez pritiska</div></div>
-    <div class="exam-mode-opt" onclick="setExamMode('timed',this)"><div class="em-icon">⏱</div><div class="em-name">Ispitni</div><div class="em-desc">90 sek po pitanju · kao NCVVO</div></div>
+    <div class="exam-mode-opt" onclick="setExamMode('timed',this)"><div class="em-icon">⏱</div><div class="em-name">Ispitni</div><div class="em-desc">Vježba s ograničenjem od 90 s po pitanju</div></div>
     <div class="exam-mode-opt" onclick="setExamMode('blitz',this)"><div class="em-icon">⚡</div><div class="em-name">Blitz</div><div class="em-desc">30 sek po pitanju · maksimalni pritisak</div></div>
   </div></div>
   <div class="adaptive-banner" id="adaptive-banner" style="display:none"><div class="ab-icon">🎯</div><div class="ab-body"><div class="ab-title" id="ab-title">Prijedlog za ponavljanje</div><div class="ab-text" id="ab-text"></div></div><button class="ab-close" onclick="document.getElementById('adaptive-banner').style.display='none'">×</button></div>
@@ -1205,7 +1205,7 @@ const _bodyHTML = `<div class="shell">
   <div class="quiz-intro"><strong>// ispitni mod</strong> · 12 pitanja · svako s objašnjenjem · target: <strong>10/12</strong></div>
   <div id="quiz-container"></div>
   <div class="score-box" id="score"><div class="score-num" id="snum">0/12</div><div class="score-lbl" id="slbl"></div></div>
-  <div class="cta"><div><div class="cta-e">discere archive</div><div class="cta-t">Vježbaj sa stvarnim zadacima mature</div><div class="cta-s">Svi NCVVO zadaci 2010.–2026. uz detaljna objašnjenja.</div></div><a href="https://maturiraj.hr" class="cta-btn">Otvori Discere →</a></div>
+  <div class="cta"><div><div class="cta-e">discere archive</div><div class="cta-t">Vježbaj sa stvarnim zadacima mature</div><div class="cta-s">Odaberi dostupan rok i provjeri što možeš riješiti samostalno.</div></div><a href="https://maturiraj.hr" class="cta-btn">Otvori Discere →</a></div>
   <div class="slbl" style="margin-top:28px">// bonus — popuni prazninu</div>
   <div class="fitb"><div class="fitb-h"><div class="fitb-meta">01 · kocka</div><div class="fitb-sent">Prostorna dijagonala kocke a=2 je ___</div></div><div class="fitb-row"><input class="fitb-in" id="fi1" type="text" placeholder="d=?" autocomplete="off" spellcheck="false"><button class="fitb-btn" onclick="chkf('fi1','f1f','2√3','koc2')">Provjeri</button></div><div class="fitb-fb" id="f1f"></div></div>
   <div class="fitb"><div class="fitb-h"><div class="fitb-meta">02 · piramida</div><div class="fitb-sent">V piramide B=12, h=5 je ___</div></div><div class="fitb-row"><input class="fitb-in" id="fi2" type="text" placeholder="V=?" autocomplete="off" spellcheck="false"><button class="fitb-btn" onclick="chkf('fi2','f2f','20','pir1')">Provjeri</button></div><div class="fitb-fb" id="f2f"></div></div>

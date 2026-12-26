@@ -19,6 +19,7 @@ export default function ENG_NIZA_CH11({ onBack, onNext, onPrev, onNavigate }) {
     }
 
     const zaustavi = pokreniSkriptu("skripta-ch11-js", CH11_JS);
+    const player = document.getElementById("lq-a-play");
 
     function navInterceptor(e) {
       const el = e.target.closest('a[href], [onclick]');
@@ -48,6 +49,7 @@ export default function ENG_NIZA_CH11({ onBack, onNext, onPrev, onNavigate }) {
 
     return () => {
       document.removeEventListener('click', navInterceptor, true);
+      if (player?.dataset.svira === 'da') window.speechSynthesis?.cancel();
       zaustavi();
       document.getElementById(styleId)?.remove();
     };
@@ -1082,6 +1084,7 @@ td b{color:var(--t1)}
 .trap-body em{color:var(--t1);font-style:normal}
 @media(max-width:600px){.sl-body{grid-template-columns:1fr}.audio-sim{flex-wrap:wrap}}
 
+#lq-a-fallback[hidden],#lq-a-transkript[hidden]{display:none!important}
 .lq-block{background:var(--bg-card);border:1px solid var(--bd-mid);border-radius:var(--r3);padding:16px 18px;margin-bottom:14px}
 .lq-meta{font-family:var(--mono);font-size:10px;color:var(--t3);font-weight:600;text-transform:uppercase;letter-spacing:.8px;margin-bottom:8px}
 .gf2-block{margin-bottom:12px;display:flex;align-items:flex-start;gap:10px;flex-wrap:wrap}
@@ -1258,9 +1261,9 @@ const CH11_BODY = `<div class="shell">
     <div class="concepts">
       <div class="concept-row"><div class="ck lime">Pitanja PRVO</div><div class="cv">Pro&#269;itaj SVA pitanja PRIJE nego audio po&#269;ne. Zna&#353; &#353;to tra&#382;i&#353; &rarr; slu&#353;anje postaje ciljano.</div></div>
       <div class="concept-row"><div class="ck sky">Signal words u govoru</div><div class="cv">However, Furthermore, As a result, For example &mdash; isti kao u pisanju, ali ih ČUJEŠ. Signaliziraju klju&#269;ne informacije.</div></div>
-      <div class="concept-row"><div class="ck violet">Parafraziranje</div><div class="cv">Odgovor je najčešće parafraziran. Govornik ka&#382;e "left the company" &rarr; pitanje ka&#382;e "resigned". Iste rije&#269;i = zamka!</div></div>
+      <div class="concept-row"><div class="ck violet">Parafraziranje</div><div class="cv">Odgovor je najčešće parafraziran. Govornik ka&#382;e "left the company" &rarr; pitanje ka&#382;e "resigned". Iste riječi same po sebi ne određuju odgovor.</div></div>
       <div class="concept-row"><div class="ck amber">Bilješke</div><div class="cv">Pi&#353;i samo klju&#269;ne rije&#269;i, brojeve, imena. Ne poku&#353;avaj pisati sve &mdash; izgubit &#263;e&#353; sljede&#263;u re&#269;enicu.</div></div>
-      <div class="concept-row"><div class="ck red">Zamka #1</div><div class="cv">Govornik ISPRAVLJA sebe: "We leave at 8... actually, it's 9 o'clock." &rarr; to&#269;an odgovor je 9, ne 8!</div></div>
+      <div class="concept-row"><div class="ck red">Zamka #1</div><div class="cv">Govornik ISPRAVLJA sebe: "We leave at 8... actually, it's 9 o'clock." &rarr; ako pitanje traži novo vrijeme polaska, odgovor je 9.</div></div>
     </div>
 
     <div class="sec-label" style="margin-top:32px">// panic-proof &mdash; 5 koraka</div>
@@ -1270,8 +1273,8 @@ const CH11_BODY = `<div class="shell">
         <div class="panic-step"><div class="panic-num">1</div><div class="panic-text"><b>Pitanja PRVO</b> &mdash; pro&#269;itaj sva pitanja i opcije PRIJE nego audio po&#269;ne. Podvuci klju&#269;ne rije&#269;i.</div></div>
         <div class="panic-step"><div class="panic-num">2</div><div class="panic-text"><b>Predvidi</b> &mdash; na temelju pitanja, predvidi o &#269;emu &#263;e biti govor. Pripremi mozak na temu.</div></div>
         <div class="panic-step"><div class="panic-num">3</div><div class="panic-text"><b>Signal words</b> &mdash; However, Furthermore, As a result &rarr; signaliziraju klju&#269;ne informacije. Budan!</div></div>
-        <div class="panic-step"><div class="panic-num">4</div><div class="panic-text"><b>Ispravke</b> &mdash; govornik se ispravlja? Zadnji podatak = to&#269;an. "It's Monday... sorry, Tuesday."</div></div>
-        <div class="panic-step"><div class="panic-num">5</div><div class="panic-text"><b>Nikad prazno</b> &mdash; nisi siguran? Pi&#353;i &#353;to si &#269;uo. Prazno = 0 bodova. Ne&#353;to = mo&#382;da bod.</div></div>
+        <div class="panic-step"><div class="panic-num">4</div><div class="panic-text"><b>Ispravke</b> &mdash; utvrdi traži li se prvotni ili ispravljeni podatak.</div></div>
+        <div class="panic-step"><div class="panic-num">5</div><div class="panic-text"><b>Nikad prazno</b> &mdash; nisi siguran? Označi najvjerojatniji odgovor. Neodgovoreno pitanje donosi 0 bodova.</div></div>
       </div>
     </div>
 
@@ -1291,12 +1294,12 @@ const CH11_BODY = `<div class="shell">
     </div>
     <div class="reveal-card" onclick="toggleReveal(this)" role="button" aria-expanded="false" tabindex="0">
       <div class="reveal-q"><span>Kako prepoznajem naglasak govornika?</span><span class="reveal-arrow">&#x25BC;</span></div>
-      <div class="reveal-ans">Naglašene/ponavljane riječi = ključna informacija.<br>Ispravka: <em>"Actually, it was Tuesday, not Monday."</em> → odgovor = Tuesday<br>&#x26A0; Zadnja izjava govornika = točna (ispravlja prethodnu!)</div>
+      <div class="reveal-ans">Naglašene/ponavljane riječi = ključna informacija.<br>Ispravka: <em>"Actually, it was Tuesday, not Monday."</em> → odgovor = Tuesday<br>&#x26A0; Ispravak mijenja podatak o događaju. Pitanje određuje traži li se prvotni ili ispravljeni podatak.</div>
     </div>
     <div class="reveal-card" onclick="toggleReveal(this)" role="button" aria-expanded="false" tabindex="0">
       <div class="reveal-q"><span>Zamka: govornik se ispravlja &mdash; &#353;to pisati?</span><span class="reveal-arrow">&#x25BC;</span></div>
       <div class="reveal-ans">
-        <b>Uvijek pi&#353;i ZADNJI podatak &mdash; ispravka je to&#269;an odgovor!</b><br><br>
+        <b>Ispravak je bitan kad pitanje traži novi podatak.</b><br><br>
         &#x274C; "The meeting is on <b>Monday</b>... sorry, I mean <b>Tuesday</b>." &rarr; odgovor: <b>Tuesday</b><br>
         &#x274C; "The price is <b>50 euros</b>... actually <b>15 euros</b>." &rarr; odgovor: <b>15 euros</b><br><br>
         Autori ispita namjerno ubacuju ispravke. Uvijek &#269;ekaj do kraja re&#269;enice!
@@ -1363,16 +1366,16 @@ const CH11_BODY = `<div class="shell">
         <div class="sc-num" style="background:var(--amber-dim);color:var(--amber)">4</div>
         <div class="sc-title">Parafraziranje &mdash; isti smisao, razli&#269;ite rije&#269;i</div>
       </div>
-      <div class="sc-body">Autori ispita rijetko ponavljaju iste riječi iz pitanja u snimci. Odgovor je najčešće parafraziran. Ako &#269;uje&#353; to&#269;no rije&#269;i iz pitanja &rarr; to je obi&#269;no distraktor, ne odgovor. Tra&#382;i sinonim ili preformulaciju.</div>
+      <div class="sc-body">Autori ispita rijetko ponavljaju iste riječi iz pitanja u snimci. Odgovor je najčešće parafraziran. Iste riječi mogu se pojaviti u točnom odgovoru ili u distraktoru. Usporedi značenje iskaza s pitanjem.</div>
       <div class="sc-tip">&rarr; Primjer: pitanje "interested in" &rarr; audio "passionate about" / "keen on" / "enjoys" &rarr; isti smisao.</div>
     </div>
 
     <div class="strategy-card">
       <div class="sc-head">
         <div class="sc-num" style="background:var(--red-dim);color:var(--red)">5</div>
-        <div class="sc-title">Ispravke &mdash; uvijek zadnji podatak</div>
+        <div class="sc-title">Ispravci i prvotne informacije</div>
       </div>
-      <div class="sc-body">Govornici se <em>namjerno</em> ispravljaju na ispitima. Prvo &#269;uje&#353; kriva informacija, zatim ispravku. Uvijek pi&#353;i <b>zadnji podatak</b> &mdash; on je to&#269;an odgovor. Ne zamijeni! Ovo je jedna od naj&#269;e&#353;&#263;ih zamki na listening ispitima.</div>
+      <div class="sc-body">Govornici se <em>namjerno</em> ispravljaju na ispitima. Pri ispravku zabilježi što se promijenilo. Za ispravljeni podatak koristi novu informaciju, a za prvotni plan onu koju govornik prvu navede.</div>
       <div class="sc-tip">&rarr; Signali ispravke: "actually", "I mean", "sorry", "no wait", "let me correct that", "I should say".</div>
     </div>
 
@@ -1632,8 +1635,8 @@ const CH11_BODY = `<div class="shell">
     <div class="radar">
       <div class="radar-hd">&#x1F4E1; matura radar &mdash; listening na ispitu</div>
       <div class="radar-body">
-        <div class="radar-item"><div class="radar-badge rb-trap">ZAMKA 1</div><div class="radar-text"><b>Ispravka &mdash; uvijek zadnji podatak</b><br>"It&rsquo;s Monday... I mean Tuesday." &rarr; odgovor: Tuesday. Prva info = zamka.</div></div>
-        <div class="radar-item"><div class="radar-badge rb-trap">ZAMKA 2</div><div class="radar-text"><b>Iste rije&#269;i iz pitanja = distraktor</b><br>&#268;uje&#353; rije&#269; iz pitanja &rarr; to&#269;an odgovor je parafraziran. Iste rije&#269;i = zamka!</div></div>
+        <div class="radar-item"><div class="radar-badge rb-trap">ZAMKA 1</div><div class="radar-text"><b>Ispravak i svrha pitanja</b><br>"It&rsquo;s Monday... I mean Tuesday." Ako se traži ispravljeni dan, odgovor je Tuesday.</div></div>
+        <div class="radar-item"><div class="radar-badge rb-trap">ZAMKA 2</div><div class="radar-text"><b>Iste rije&#269;i iz pitanja = distraktor</b><br>&#268;uje&#353; rije&#269; iz pitanja &rarr; to&#269;an odgovor je parafraziran. Iste riječi same po sebi ne određuju odgovor.</div></div>
         <div class="radar-item"><div class="radar-badge rb-trap">ZAMKA 3</div><div class="radar-text"><b>Negacija mijenja cijelo zna&#269;enje</b><br>"not available online" &rarr; MCQ: "available online" &#x274C;. Uvijek pazi na not/never/no.</div></div>
         <div class="radar-item"><div class="radar-badge rb-trap">ZAMKA 4</div><div class="radar-text"><b>Djelomi&#269;no to&#269;an odgovor</b><br>MCQ opcija sadr&#382;i info iz audio ali neto&#269;no kombinira dvije razli&#269;ite informacije.</div></div>
         <div class="radar-item"><div class="radar-badge rb-trap">ZAMKA 5</div><div class="radar-text"><b>Govornik ne&#353;to <em>razmatra</em> ali ne&#353;to <em>radi</em></b><br>"I was thinking of going to Paris..." ne zna&#269;i da ide u Pariz. Pazi na uvjetno!</div></div>
@@ -1656,7 +1659,7 @@ const CH11_BODY = `<div class="shell">
 
     <div class="q-block" id="q2"><div class="q-head"><div class="q-meta">02 / 10 &middot; signal words &middot; kontrast</div><div class="q-text">&#268;uje&#353; "However" u govoru. &#352;to to signalizira?</div></div><div class="q-opts"><div class="q-opt" onclick="ans(this,'q2',false)" tabindex="0"><span class="q-letter">A</span> Govornik daje primjer.</div><div class="q-opt" onclick="ans(this,'q2',true)" tabindex="0"><span class="q-letter">B</span> Govornik uvodi informaciju suprotnu prethodnoj.</div><div class="q-opt" onclick="ans(this,'q2',false)" tabindex="0"><span class="q-letter">C</span> Govornik sumira ono &#353;to je rekao.</div><div class="q-opt" onclick="ans(this,'q2',false)" tabindex="0"><span class="q-letter">D</span> Govornik dodaje jo&#353; jedan argument.</div></div><div class="q-expl" id="q2e" aria-live="polite"></div></div>
 
-    <div class="q-block" id="q3"><div class="q-head"><div class="q-meta">03 / 10 &middot; parafraziranje &middot; zamka</div><div class="q-text">&#268;uje&#353; to&#269;no rije&#269;i iz MCQ pitanja u audio zapisu. &#352;to to obi&#269;no zna&#269;i?</div></div><div class="q-opts"><div class="q-opt" onclick="ans(this,'q3',false)" tabindex="0"><span class="q-letter">A</span> To je sigurno to&#269;an odgovor.</div><div class="q-opt" onclick="ans(this,'q3',false)" tabindex="0"><span class="q-letter">B</span> Govornik naglašava klju&#269;nu informaciju.</div><div class="q-opt" onclick="ans(this,'q3',true)" tabindex="0"><span class="q-letter">C</span> To je obi&#269;no distraktor &mdash; to&#269;an odgovor je parafraziran.</div><div class="q-opt" onclick="ans(this,'q3',false)" tabindex="0"><span class="q-letter">D</span> Nema zna&#269;enja za odgovor.</div></div><div class="q-expl" id="q3e" aria-live="polite"></div></div>
+    <div class="q-block" id="q3"><div class="q-head"><div class="q-meta">03 / 10 &middot; parafraziranje &middot; zamka</div><div class="q-text">&#268;uje&#353; to&#269;no rije&#269;i iz MCQ pitanja u audio zapisu. &#352;to bi trebao provjeriti?</div></div><div class="q-opts"><div class="q-opt" onclick="ans(this,'q3',false)" tabindex="0"><span class="q-letter">A</span> To je sigurno to&#269;an odgovor.</div><div class="q-opt" onclick="ans(this,'q3',false)" tabindex="0"><span class="q-letter">B</span> Govornik naglašava klju&#269;nu informaciju.</div><div class="q-opt" onclick="ans(this,'q3',true)" tabindex="0"><span class="q-letter">C</span> Potvrđuje li cijeli iskaz odgovor na pitanje.</div><div class="q-opt" onclick="ans(this,'q3',false)" tabindex="0"><span class="q-letter">D</span> Nema zna&#269;enja za odgovor.</div></div><div class="q-expl" id="q3e" aria-live="polite"></div></div>
 
     <div class="q-block" id="q4"><div class="q-head"><div class="q-meta">04 / 10 &middot; signal words &middot; poja&#353;njenje</div><div class="q-text">&#268;uje&#353; "In other words" u govoru. &#352;to dolazi?</div></div><div class="q-opts"><div class="q-opt" onclick="ans(this,'q4',true)" tabindex="0"><span class="q-letter">A</span> Pojašnjenje ili preformulacija prethodno re&#269;enog.</div><div class="q-opt" onclick="ans(this,'q4',false)" tabindex="0"><span class="q-letter">B</span> Kontrast prema prethodnoj ideji.</div><div class="q-opt" onclick="ans(this,'q4',false)" tabindex="0"><span class="q-letter">C</span> Primjer koji podr&#382;ava argument.</div><div class="q-opt" onclick="ans(this,'q4',false)" tabindex="0"><span class="q-letter">D</span> Zaklju&#269;ak cijelog govora.</div></div><div class="q-expl" id="q4e" aria-live="polite"></div></div>
 
@@ -1685,27 +1688,81 @@ const CH11_BODY = `<div class="shell">
 
     
     <hr class="divider" style="margin:28px 0">
-    <div class="sec-label">// listening practice &mdash; set A &middot; MCQ</div>
-    <div class="quiz-intro" style="margin-bottom:14px"><strong>// listening set A</strong> &middot; Pro&#269;itaj pitanja PRIJE nego slu&#353;a&#353; audio. Zatim pro&#269;itaj transkript i odgovori. Cilj: <strong>4/4</strong>.</div>
-
-    <div class="callout callout-tip" style="margin-bottom:16px">
-      <span class="callout-icon">&#x1F4A1;</span>
-      <div class="callout-body">
-        <div class="callout-title">Strategija: pro&#269;itaj pitanja PRVO</div>
-        <div class="callout-text">Pro&#269;itaj sva 4 pitanja i opcije PRIJE nego &#269;ita&#353; transkript. Podvuci klju&#269;ne rije&#269;i. Tek tada &#269;itaj transkript i tra&#382;i odgovore.</div>
+    <div class="sec-label">// slušanje · razgovor i višestruki izbor</div>
+    <div class="quiz-intro" style="margin-bottom:14px">Pročitaj pet pitanja, poslušaj razgovor dvaput i za svako pitanje odaberi jedan od tri odgovora. Transkript će se prikazati nakon predaje svih odgovora.</div>
+    <div style="margin:0 0 16px">
+      <button type="button" class="sd-retry" id="lq-a-play" onclick="lqASlusaj()">Pokreni prvo slušanje</button>
+      <button type="button" class="sd-retry" id="lq-a-fallback" onclick="lqAPrikaziTekst()" hidden>Vježbaj s transkriptom</button>
+      <p class="prose" id="lq-a-status" role="status">Razgovor čita glasovni sustav preglednika.</p>
+    </div>
+    <div class="lq-block">
+      <div class="lq-meta">A1 / 5 &middot; MCQ &middot; Detalj iz razgovora</div>
+      <div class="rq-text">What position is the candidate applying for?</div>
+      <div class="rq-opts">
+        <div class="rq-opt" onclick="lqAns(this,'a1',false)" tabindex="0"><span class="rq-letter">A</span> Sales manager at a retail company.</div>
+        <div class="rq-opt" onclick="lqAns(this,'a1',false)" tabindex="0"><span class="rq-letter">B</span> Digital marketing manager.</div>
+        <div class="rq-opt" onclick="lqAns(this,'a1',true)" tabindex="0"><span class="rq-letter">C</span> Marketing assistant.</div>
       </div>
+      <div class="rq-expl" id="a1e" aria-live="polite"></div>
     </div>
 
-            <div style="padding:8px 14px;background:var(--sky-dim);border:1px solid var(--sky-border);border-radius:var(--r2);margin-bottom:12px;font-size:12.5px;color:var(--sky)">
-      &#x1F3A7; <b>Track A · MCQ</b> &mdash; Pro&#269;itaj pitanja ispod PRIJE nego po&#269;ne&#353; &#269;itati transkript. <span style="font-family:var(--mono);font-size:11px">Ova vježba koristi transkript. Snimke iz provedenih ispita nađi na Discereu.</span>
+    <div class="lq-block">
+      <div class="lq-meta">A2 / 5 &middot; MCQ &middot; Parafraziranje</div>
+      <div class="rq-text">How long did the candidate work as a sales assistant?</div>
+      <div class="rq-opts">
+        <div class="rq-opt" onclick="lqAns(this,'a2',false)" tabindex="0"><span class="rq-letter">A</span> Six months.</div>
+        <div class="rq-opt" onclick="lqAns(this,'a2',true)" tabindex="0"><span class="rq-letter">B</span> Two years.</div>
+        <div class="rq-opt" onclick="lqAns(this,'a2',false)" tabindex="0"><span class="rq-letter">C</span> One year.</div>
+      </div>
+      <div class="rq-expl" id="a2e" aria-live="polite"></div>
     </div>
 
-    <div class="reading-text" style="margin-bottom:20px">
+    <div class="lq-block">
+      <div class="lq-meta">A3 / 5 &middot; MCQ &middot; Zamka &mdash; ispravka</div>
+      <div class="rq-text">When can the candidate start working?</div>
+      <div class="rq-opts">
+        <div class="rq-opt" onclick="lqAns(this,'a3',false)" tabindex="0"><span class="rq-letter">A</span> In about four weeks.</div>
+        <div class="rq-opt" onclick="lqAns(this,'a3',false)" tabindex="0"><span class="rq-letter">B</span> At the end of this month.</div>
+        <div class="rq-opt" onclick="lqAns(this,'a3',true)" tabindex="0"><span class="rq-letter">C</span> In about six weeks.</div>
+      </div>
+      <div class="rq-expl" id="a3e" aria-live="polite"></div>
+    </div>
+
+    <div class="lq-block">
+      <div class="lq-meta">A4 / 5 &middot; MCQ &middot; Detalj</div>
+      <div class="rq-text">What does the interviewer say at the end of the conversation?</div>
+      <div class="rq-opts">
+        <div class="rq-opt" onclick="lqAns(this,'a4',false)" tabindex="0"><span class="rq-letter">A</span> The candidate did not get the job.</div>
+        <div class="rq-opt" onclick="lqAns(this,'a4',true)" tabindex="0"><span class="rq-letter">B</span> They will contact the candidate before the end of the week.</div>
+        <div class="rq-opt" onclick="lqAns(this,'a4',false)" tabindex="0"><span class="rq-letter">C</span> The interview will continue next week.</div>
+      </div>
+      <div class="rq-expl" id="a4e" aria-live="polite"></div>
+    </div>
+
+    <div class="lq-block">
+      <div class="lq-meta">A5 / 5 &middot; MCQ &middot; Prvotni prijedlog</div>
+      <div class="rq-text">When does the interviewer first suggest the candidate might start?</div>
+      <div class="rq-opts">
+        <div class="rq-opt" onclick="lqAns(this,'a5',true)" tabindex="0"><span class="rq-letter">A</span> Next month.</div>
+        <div class="rq-opt" onclick="lqAns(this,'a5',false)" tabindex="0"><span class="rq-letter">B</span> At the end of this week.</div>
+        <div class="rq-opt" onclick="lqAns(this,'a5',false)" tabindex="0"><span class="rq-letter">C</span> In about six weeks.</div>
+      </div>
+      <div class="rq-expl" id="a5e" aria-live="polite"></div>
+    </div>
+
+    <div class="score-box" id="lq-a-score" aria-live="polite" style="display:none">
+      <div class="score-num" id="lq-a-num">0/5</div>
+      <div class="score-lbl" id="lq-a-lbl"></div>
+      <button class="sd-retry" style="margin-top:14px" onclick="retryLQA()">&#x21BA; Ponovi Set A</button>
+    </div>
+
+
+    <div id="lq-a-transkript" class="reading-text" hidden style="margin-bottom:20px">
       <div class="reading-title" style="font-size:14px">Track A &mdash; Job Interview</div>
       <div class="reading-meta" style="margin-bottom:12px">
         <span>&#x1F3A7; 2 govornika</span>
         <span>&#x1F4BC; formalni razgovor</span>
-        <span>&#x23F1; ~1:30</span>
+        <span>Transkript vježbe</span>
       </div>
       <p style="margin:0 0 10px"><strong>INTERVIEWER:</strong> Good morning. Please, have a seat. So, you're applying for the position of marketing assistant?</p>
       <p style="margin:0 0 10px"><strong>CANDIDATE:</strong> Yes, that's right. I've always been interested in marketing, and I think this role would be a great opportunity for me.</p>
@@ -1718,64 +1775,9 @@ const CH11_BODY = `<div class="shell">
       <p style="margin:0"><strong>INTERVIEWER:</strong> That works for us. We'll be in touch by the end of this week. Thank you for coming in.</p>
     </div>
 
-    <div class="lq-block">
-      <div class="lq-meta">A1 / 4 &middot; MCQ &middot; Detalj iz razgovora</div>
-      <div class="rq-text">What position is the candidate applying for?</div>
-      <div class="rq-opts">
-        <div class="rq-opt" onclick="lqAns(this,'a1',false)" tabindex="0"><span class="rq-letter">A</span> Sales manager at a retail company.</div>
-        <div class="rq-opt" onclick="lqAns(this,'a1',false)" tabindex="0"><span class="rq-letter">B</span> Digital marketing manager.</div>
-        <div class="rq-opt" onclick="lqAns(this,'a1',true)" tabindex="0"><span class="rq-letter">C</span> Marketing assistant.</div>
-        <div class="rq-opt" onclick="lqAns(this,'a1',false)" tabindex="0"><span class="rq-letter">D</span> Sales assistant.</div>
-      </div>
-      <div class="rq-expl" id="a1e" aria-live="polite"></div>
-    </div>
-
-    <div class="lq-block">
-      <div class="lq-meta">A2 / 4 &middot; MCQ &middot; Parafraziranje</div>
-      <div class="rq-text">How long did the candidate work as a sales assistant?</div>
-      <div class="rq-opts">
-        <div class="rq-opt" onclick="lqAns(this,'a2',false)" tabindex="0"><span class="rq-letter">A</span> Six months.</div>
-        <div class="rq-opt" onclick="lqAns(this,'a2',true)" tabindex="0"><span class="rq-letter">B</span> Two years.</div>
-        <div class="rq-opt" onclick="lqAns(this,'a2',false)" tabindex="0"><span class="rq-letter">C</span> One year.</div>
-        <div class="rq-opt" onclick="lqAns(this,'a2',false)" tabindex="0"><span class="rq-letter">D</span> Six weeks.</div>
-      </div>
-      <div class="rq-expl" id="a2e" aria-live="polite"></div>
-    </div>
-
-    <div class="lq-block">
-      <div class="lq-meta">A3 / 4 &middot; MCQ &middot; Zamka &mdash; ispravka</div>
-      <div class="rq-text">When can the candidate start working?</div>
-      <div class="rq-opts">
-        <div class="rq-opt" onclick="lqAns(this,'a3',false)" tabindex="0"><span class="rq-letter">A</span> Next month.</div>
-        <div class="rq-opt" onclick="lqAns(this,'a3',false)" tabindex="0"><span class="rq-letter">B</span> At the end of this month.</div>
-        <div class="rq-opt" onclick="lqAns(this,'a3',false)" tabindex="0"><span class="rq-letter">C</span> Immediately.</div>
-        <div class="rq-opt" onclick="lqAns(this,'a3',true)" tabindex="0"><span class="rq-letter">D</span> In about six weeks.</div>
-      </div>
-      <div class="rq-expl" id="a3e" aria-live="polite"></div>
-    </div>
-
-    <div class="lq-block">
-      <div class="lq-meta">A4 / 4 &middot; MCQ &middot; Detalj</div>
-      <div class="rq-text">What does the interviewer say at the end of the conversation?</div>
-      <div class="rq-opts">
-        <div class="rq-opt" onclick="lqAns(this,'a4',false)" tabindex="0"><span class="rq-letter">A</span> The candidate did not get the job.</div>
-        <div class="rq-opt" onclick="lqAns(this,'a4',true)" tabindex="0"><span class="rq-letter">B</span> They will contact the candidate before the end of the week.</div>
-        <div class="rq-opt" onclick="lqAns(this,'a4',false)" tabindex="0"><span class="rq-letter">C</span> The interview will continue next week.</div>
-        <div class="rq-opt" onclick="lqAns(this,'a4',false)" tabindex="0"><span class="rq-letter">D</span> The candidate should send a follow-up email.</div>
-      </div>
-      <div class="rq-expl" id="a4e" aria-live="polite"></div>
-    </div>
-
-    <div class="score-box" id="lq-a-score" aria-live="polite" style="display:none">
-      <div class="score-num" id="lq-a-num">0/4</div>
-      <div class="score-lbl" id="lq-a-lbl"></div>
-      <button class="sd-retry" style="margin-top:14px" onclick="retryLQA()">&#x21BA; Ponovi Set A</button>
-    </div>
-
-
     <hr class="divider" style="margin:28px 0">
-    <div class="sec-label">// listening practice &mdash; set B &middot; gap fill</div>
-    <div class="quiz-intro" style="margin-bottom:14px"><strong>// listening set B</strong> &middot; Pro&#269;itaj re&#269;enice PRIJE nego slu&#353;a&#353;. Zatim pro&#269;itaj transkript i popuni praznine to&#269;nom rije&#269;ju iz teksta.</div>
+    <div class="sec-label">// dodatna vježba · dopunjavanje prema transkriptu</div>
+    <div class="quiz-intro" style="margin-bottom:14px"><strong>// listening set B</strong> &middot; Pročitaj zadane rečenice i popuni ih riječima iz transkripta. Ova vježba razvija izdvajanje podataka.</div>
 
     <div class="callout callout-tip" style="margin-bottom:16px">
       <span class="callout-icon">&#x1F4A1;</span>
@@ -1845,7 +1847,7 @@ const CH11_BODY = `<div class="shell">
       <div class="err-item">
         <div class="err-sent">"Audio ka&#382;e: 'The train leaves at <b>half past six</b>... sorry, I mean <b>quarter past six</b>.' U&#269;enik zapisuje: <b>6:30</b>."</div>
         <button class="err-btn" onclick="showErrFix('lef1',this)">&#x25B6; Otkrij gre&#353;ku</button>
-        <div class="err-fix" id="lef1">&#x2705; <span class="correct">To&#269;an odgovor je 6:15 (quarter past six).</span><span class="explain">Govornik se ispravio &mdash; uvijek pi&#353;i <b>zadnji podatak</b>. 6:30 = prva (kriva) informacija. Signali ispravke: "sorry, I mean" &rarr; odmah a&#382;uriraj bilješku!</span></div>
+        <div class="err-fix" id="lef1">&#x2705; <span class="correct">To&#269;an odgovor je 6:15 (quarter past six).</span><span class="explain">Govornik se ispravio &mdash; pitanje traži stvarni polazak nakon ispravka. 6:30 = prva (kriva) informacija. Signali ispravke: "sorry, I mean" &rarr; odmah a&#382;uriraj bilješku!</span></div>
       </div>
       <div class="err-item">
         <div class="err-sent">"Pitanje: 'Where does she work?' Audio: 'She <b>works</b> from home.' U&#269;enik odabire opciju koja sadr&#382;i rije&#269; '<b>works</b>'."</div>
@@ -1892,7 +1894,7 @@ const CH11_BODY = `<div class="shell">
     <!-- CHECKPOINT -->
     <hr class="divider">
     <div class="sec-label">// checkpoint</div>
-    <div class="reveal-card" onclick="toggleReveal(this)" role="button" aria-expanded="false" tabindex="0"><div class="reveal-q"><span>Koja je najtipičnija zamka na listening ispitu?</span><span class="reveal-arrow">&#x25BC;</span></div><div class="reveal-ans"><b>Ispravka &mdash; govornik daje krivi podatak, pa se ispravlja.</b><br>Uvijek pi&#353;i ZADNJI podatak. Autori ispita namjerno stavljaju prvu (krivu) informaciju jer znaju da studenti brzo zapisuju i ne &#269;ekaju kraj re&#269;enice.<br><br>Signali ispravke: "actually", "I mean", "sorry", "no wait", "let me correct that"</div></div>
+    <div class="reveal-card" onclick="toggleReveal(this)" role="button" aria-expanded="false" tabindex="0"><div class="reveal-q"><span>Koja je najtipičnija zamka na listening ispitu?</span><span class="reveal-arrow">&#x25BC;</span></div><div class="reveal-ans"><b>Ispravka &mdash; govornik daje krivi podatak, pa se ispravlja.</b><br>Ako pitanje traži novi podatak, posluži se ispravkom. Ako traži početni plan, posluži se prvotnim iskazom. Autori ispita namjerno stavljaju prvu (krivu) informaciju jer znaju da studenti brzo zapisuju i ne &#269;ekaju kraj re&#269;enice.<br><br>Signali ispravke: "actually", "I mean", "sorry", "no wait", "let me correct that"</div></div>
     <div class="reveal-card" onclick="toggleReveal(this)" role="button" aria-expanded="false" tabindex="0"><div class="reveal-q"><span>Za&#353;to su iste rije&#269;i iz pitanja u audiou obi&#269;no zamka?</span><span class="reveal-arrow">&#x25BC;</span></div><div class="reveal-ans"><b>Jer autori ispita parafraziraju to&#269;an odgovor.</b><br>To&#269;an odgovor = isti smisao, razli&#269;ite rije&#269;i. Iste rije&#269;i iz pitanja se koriste da odvuku pa&#382;nju &mdash; to je distraktor.<br><br>Primjer: Pitanje "interested in sports" &mdash; audio govornik ka&#382;e "enjoys sports" (distraktor) ali zatim "She's really into athletics" (to&#269;an odgovor).</div></div>
     <div class="reveal-card" onclick="toggleReveal(this)" role="button" aria-expanded="false" tabindex="0"><div class="reveal-q"><span>Veza s ch09 &mdash; listening i &#269;itanje: koje su sli&#269;nosti?</span><span class="reveal-arrow">&#x25BC;</span></div><div class="reveal-ans"><b>Iste strategije, razli&#269;it medij:</b><br>Pitanja PRVO &#x2713; &middot; Parafrazirani odgovori &#x2713; &middot; Signal words &#x2713; &middot; Eliminacija distractora &#x2713;<br><br>Klju&#269;na razlika: u &#269;itanju mo&#382;e&#353; se vratiti na tekst. U slušanju tekst čuješ dvaput. Zato su kratke bilješke važnije nego u čitanju.</div></div>
     <div class="reveal-card" onclick="toggleReveal(this)" role="button" aria-expanded="false" tabindex="0"><div class="reveal-q"><span>Veza s ch10 &mdash; signal words: pisanje vs slu&#353;anje</span><span class="reveal-arrow">&#x25BC;</span></div><div class="reveal-ans"><b>Isti signal words, suprotni smjer:</b><br>U pisanju (ch10): PISA&#352; "However" da poka&#382;e&#353; kontrast<br>U slu&#353;anju (ch11): &#268;UJE&#352; "However" i zna&#353; da dolazi kontrast<br><br>Poznavanje signal words iz ch10 direktno poma&#382;e prepoznati strukturu govora u ch11.</div></div>
@@ -2042,7 +2044,7 @@ var answered={},correct=0,total=10;
 var E={
   q1:{c:"✓ Točno. Uvijek čitaj pitanja PRIJE slušanja — znaš što tražiš i možeš predvidjeti što ćeš čuti.",w:"✗ Netočno. Uvijek pitanja PRVO pa slušanje. Znaš što tražiti — slušanje postaje ciljano. Točan odgovor: B."},
   q2:{c:"✓ Točno. 'However' u govoru = kontrast. Govornik uvodi informaciju suprotnu onoj što je upravo rekao. Signal za promjenu smjera!",w:"✗ Netočno. 'However' = kontrast — signal da govornik mijenja smjer. Točan odgovor: B."},
-  q3:{c:"✓ Točno. Govornici UVIJEK parafraziraju odgovor — iste riječi kao u pitanju = zamka. Traži sinonim ili preformulaciju.",w:"✗ Netočno. Odgovor je najčešće parafraziran — iste riječi kao u zadatku mogu biti distraktor. Točan odgovor: C."},
+  q3:{c:"✓ Točno. Iste riječi mogu biti dio točnog odgovora ili zamke. Provjeri značenje cijelog iskaza.",w:"✗ Netočno. Podudarnost riječi sama ne određuje odgovor. Provjeri tvrdi li govornik ono što pitanje traži. Točan odgovor: C."},
   q4:{c:"✓ Točno. 'In other words' = govornik sada pojašnjava ili objašnjava ono što je rekao. Ključan signal za definicije i pojašnjenja.",w:"✗ Netočno. 'In other words' = pojašnjenje ili preformulacija prethodno rečenog. Točan odgovor: A."},
   q5:{c:"✓ Točno. Govornik naglašava ključne informacije promjenom tona, pauzama, sporijim tempom ili ponavljanjem. Slušaj te signale!",w:"✗ Netočno. Naglasak = ton, pauza, sporiji tempo ili ponavljanje. Točan odgovor: D."},
   q6:{c:"✓ Točno. 'As a result' = uzrok-posljedica. Govornik govori o posljedici nečeg što je upravo rekao.",w:"✗ Netočno. 'As a result' = uzrok → posljedica. Točan odgovor: C."},
@@ -2142,13 +2144,79 @@ loadProgress();
 
 // LISTENING PRACTICE — SET A (MCQ)
 var lqAAnswered={},lqACorrect=0;
+var lqASlusanja=0,lqASvira=false,lqATekst=false,lqAToken=0;
+function lqAStatus(poruka){document.getElementById('lq-a-status').textContent=poruka;}
+function lqAPrikaziTekst(){
+  lqATekst=true;
+  document.getElementById('lq-a-transkript').hidden=false;
+  document.getElementById('lq-a-play').disabled=true;
+  document.getElementById('lq-a-fallback').hidden=true;
+  lqAStatus('Vježba s transkriptom. Pročitaj razgovor i odgovori na pitanja.');
+}
+function lqASlusaj(){
+  var gumb=document.getElementById('lq-a-play');
+  var sinteza=window.speechSynthesis;
+  var Pokreni=window.SpeechSynthesisUtterance;
+  if(lqASlusanja>=2||lqATekst)return;
+  if(!sinteza||!Pokreni){
+    gumb.disabled=true;
+    document.getElementById('lq-a-fallback').hidden=false;
+    lqAStatus('Preglednik ne može reproducirati govor. Možeš vježbati s transkriptom.');
+    return;
+  }
+  if(lqASvira){
+    lqAToken++;
+    lqASvira=false;
+    delete gumb.dataset.svira;
+    sinteza.cancel();
+    gumb.textContent=lqASlusanja?'Pokreni drugo slušanje':'Pokreni prvo slušanje';
+    lqAStatus('Slušanje je prekinuto. Ponovi ga kad budeš spreman.');
+    return;
+  }
+  var redci=Array.from(document.querySelectorAll('#lq-a-transkript > p'));
+  var glasovi=sinteza.getVoices().filter(function(g){return /^en(?:-|_)/i.test(g.lang);});
+  var token=++lqAToken;
+  lqASvira=true;
+  gumb.dataset.svira='da';
+  gumb.textContent='Zaustavi slušanje';
+  lqAStatus(lqASlusanja?'Drugo slušanje je u tijeku.':'Prvo slušanje je u tijeku.');
+  function reproduciraj(i){
+    if(token!==lqAToken||!gumb.isConnected)return;
+    if(i===redci.length){
+      lqASvira=false;
+      delete gumb.dataset.svira;
+      lqASlusanja++;
+      gumb.disabled=lqASlusanja===2;
+      gumb.textContent=lqASlusanja===2?'Dva završena slušanja':'Pokreni drugo slušanje';
+      lqAStatus(lqASlusanja===2?'Odaberi odgovore na svih pet pitanja.':'Prvo slušanje je završilo. Kad budeš spreman, poslušaj ponovno.');
+      return;
+    }
+    var izgovor=new Pokreni(redci[i].textContent.replace(/^[A-Z]+:\s*/,''));
+    izgovor.lang='en-GB';
+    izgovor.rate=0.92;
+    if(glasovi.length)izgovor.voice=glasovi[i%Math.min(glasovi.length,2)];
+    izgovor.onend=function(){reproduciraj(i+1);};
+    izgovor.onerror=function(){
+      if(token!==lqAToken||!gumb.isConnected)return;
+      lqASvira=false;
+      delete gumb.dataset.svira;
+      gumb.disabled=true;
+      document.getElementById('lq-a-fallback').hidden=false;
+      lqAStatus('Glas za reprodukciju nije dostupan. Možeš vježbati s transkriptom.');
+    };
+    sinteza.speak(izgovor);
+  }
+  reproduciraj(0);
+}
 var LQA={
   a1:{c:"✓ Točno. Interviewer direktno kaže 'you're applying for the position of marketing assistant' — bez parafraziranja.",w:"✗ Netočno. Sales assistant je njegova PRETHODNA pozicija, ne ona za koju se prijavljuje. Pažljivo razlikuj: 'applying for' = prijavljuje se za NOVO mjesto (marketing assistant)."},
   a2:{c:"✓ Točno. 'I worked as a sales assistant for two years' — direktna informacija.",w:"✗ Netočno. Šest mjeseci je trajanje stažiranja (internship), ne rada kao sales assistant. Pažljivo: 'two years' (sales assistant) i 'six-month internship' su dvije različite informacije."},
-  a3:{c:"✓ Točno. Ovo je ZAMKA! Interviewer kaže 'start next month', ali kandidat ispravlja: 'I need at least two weeks after that — so in about six weeks.' Uvijek upiši ZADNJI podatak!",w:"✗ Netočno. Ovo je klasična listening zamka! Interviewer predlaže 'next month', ali KANDIDAT ispravlja. U listening zadatku, uvijek prati ZADNJI točan podatak — kandidat kaže 'in about six weeks'."},
-  a4:{c:"✓ Točno. 'We'll be in touch by the end of this week' — 'be in touch' = kontaktirati = 'They will contact the candidate'.",w:"✗ Netočno. 'We'll be in touch by the end of this week' = 'kontaktirat ćemo te do kraja tjedna'. Tražena je parafrazacija ovog izraza — odgovor B je točna parafrazacija."}
+  a3:{c:"✓ Točno. Kandidat kaže da može početi otprilike za šest tjedana.",w:"✗ Netočno. Pitanje traži kad kandidat može početi, pa se osloni na njegov odgovor. Razlikuj ga od prvotnog prijedloga."},
+  a4:{c:"✓ Točno. 'We'll be in touch by the end of this week' — 'be in touch' = kontaktirati = 'They will contact the candidate'.",w:"✗ Netočno. 'We'll be in touch by the end of this week' = 'kontaktirat ćemo te do kraja tjedna'. Tražena je parafrazacija ovog izraza — odgovor B je točna parafrazacija."},
+  a5:{c:"✓ Točno. Pitanje traži prvi prijedlog osobe koja vodi razgovor. Ona predlaže sljedeći mjesec.",w:"✗ Netočno. Izraz first suggest traži prvi prijedlog, a ne datum koji kandidat navodi kasnije."}
 };
 function lqAns(el,qid,ok){
+  if(lqASlusanja<2&&!lqATekst){lqAStatus('Najprije poslušaj razgovor dvaput.');return;}
   if(lqAAnswered[qid]!==undefined)return;
   lqAAnswered[qid]=ok;if(ok)lqACorrect++;
   var opts=el.closest('.rq-opts');
@@ -2157,19 +2225,26 @@ function lqAns(el,qid,ok){
   if(!ok){var p=el.closest('.rq-opts');if(p)p.querySelectorAll('.rq-opt').forEach(function(o){if(o.getAttribute('onclick')&&o.getAttribute('onclick').indexOf(',true)')>-1)o.classList.add('correct');});}
   var expl=document.getElementById(qid+'e');
   if(expl){expl.innerHTML='<div class="'+(ok?'expl-ok':'expl-no')+'">'+LQA[qid][ok?'c':'w']+'</div>';expl.classList.add('show');}
-  if(Object.keys(lqAAnswered).length===4){
-    document.getElementById('lq-a-num').textContent=lqACorrect+'/4';
+  if(Object.keys(lqAAnswered).length===5){
+    document.getElementById('lq-a-transkript').hidden=false;
+    document.getElementById('lq-a-num').textContent=lqACorrect+'/5';
     document.getElementById('lq-a-lbl').textContent=
-      lqACorrect===4?'Savršeno! Listening MCQ svladan. 🎉':
+      lqACorrect===5?'Svih pet odgovora je točno.':
       lqACorrect>=3?'Odlično! Pazi na ispravke govornika.':
-      lqACorrect>=2?'Dobro. Ponovi strategiju: zadnji podatak = točan.':
+      lqACorrect>=2?'Pročitaj objašnjenja i razlikuj prvotni prijedlog od kasnije promjene.':
       'Pročitaj opet transkript i objašnjenja. Fokus na parafraziranje.';
     var s=document.getElementById('lq-a-score');if(s){s.style.display='block';}
   }
 }
 function retryLQA(){
   lqAAnswered={};lqACorrect=0;
-  ['a1','a2','a3','a4'].forEach(function(qid){
+  lqAToken++;lqASlusanja=0;lqASvira=false;lqATekst=false;
+  var play=document.getElementById('lq-a-play');
+  play.disabled=false;play.textContent='Pokreni prvo slušanje';
+  document.getElementById('lq-a-fallback').hidden=true;
+  document.getElementById('lq-a-transkript').hidden=true;
+  lqAStatus('Razgovor čita glasovni sustav preglednika.');
+  ['a1','a2','a3','a4','a5'].forEach(function(qid){
     document.querySelectorAll('[onclick*="lqAns(this,\\''+qid+'\\'"]').forEach(function(o){o.classList.remove('correct','wrong','disabled');});
     var e=document.getElementById(qid+'e');if(e){e.innerHTML='';e.classList.remove('show');}
   });

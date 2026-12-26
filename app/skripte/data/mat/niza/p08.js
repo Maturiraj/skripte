@@ -1745,7 +1745,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
     <h1 class="ch-title"><span class="acc">Linearna</span> funkcija — pravac, nagib, presjek</h1>
   </div>
   <div class="topbar-R">
-    <span class="pill pts">5-8 BODOVA</span>
+    <span class="pill pts">Pravac</span>
     <span class="pill time">~50 MIN</span>
     <span class="pill prio">★★★★★</span>
   </div>
@@ -1756,7 +1756,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
     <h2 class="welcome-h">📈 Linearna funkcija — temelj svake analize</h2>
     <button class="welcome-x" onclick="closeWelcome()" aria-label="Zatvori">✕</button>
   </div>
-  <p class="welcome-t">Linearna funkcija daje <strong>5–8 bodova mature</strong>. Graf je pravac — nauči naći jednadžbu iz nagiba i točke, iz dviju točaka, paralelnost i okomitost pravaca, presjek pravaca. <strong>Kalkulator pravca</strong>, 28 Drill pitanja i 9 SR primjera.</p>
+  <p class="welcome-t">Kako iz dviju točaka odrediti nagib pravca? Podijeli promjenu druge koordinate promjenom prve ako ona nije nula.</p>
 </div>
 
 <div class="restore" id="restore">
@@ -1792,7 +1792,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
     <span class="hero-prio">⭐⭐⭐⭐⭐</span>
   </div>
   <h2 class="hero-h"><span class="acc">Linearna</span> funkcija — <span class="acc2">y = kx + l</span></h2>
-  <p class="hero-sub">y = kx + l. Nagib k, y-isječak l. <strong>5–8 bodova mature</strong>. Temelj za kvadratnu funkciju (P09) i analitičku geometriju.</p>
+  <p class="hero-sub">Za (1, 3) i (3, 7) nagib je (7 − 3)/(3 − 1) = 2. Uvrštavanje prve točke u y = 2x + b daje b = 1.</p>
   
   <div class="hero-chips">
     <span class="hero-chip"><span class="ci">📐</span> Tjeme, nultočke, diskriminanta</span>
@@ -2042,26 +2042,26 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
   </div>
 </div>
 
-<div class="sec-head"><span class="sec-badge">10 / 12</span><h3 class="sec-h">📝 NCVVO zadaci iz mature</h3></div>
+<div class="sec-head"><span class="sec-badge">10 / 12</span><h3 class="sec-h">📝 Zadatci za vježbu</h3></div>
 <div class="sec-body">
   <div class="ncvvo-wrap">
     <div class="ncvvo-item"><div class="ncvvo-no">1</div><div class="ncvvo-content">
-      <div style="font-family:var(--mono);font-size:9px;color:var(--amber);font-weight:700;margin-bottom:4px">MAT B 2024 LJETO · Zadatak 5 · 3 boda</div>
+      <div style="font-family:var(--mono);font-size:9px;color:var(--amber);font-weight:700;margin-bottom:4px">Vježba za samoprovjeru</div>
       <div style="font-size:13.5px;color:var(--t1);font-weight:600;line-height:1.6">Napiši jednadžbu pravca koji prolazi kroz točke A(1, 3) i B(4, 9).<br>
       <span style="font-family:var(--mono);font-size:11px;color:var(--t2)">→ k=(9−3)/(4−1)=2. l=3−2·1=1. <strong>y=2x+1.</strong></span></div>
     </div></div>
     <div class="ncvvo-item"><div class="ncvvo-no">2</div><div class="ncvvo-content">
-      <div style="font-family:var(--mono);font-size:9px;color:var(--amber);font-weight:700;margin-bottom:4px">MAT B 2023 JESEN · Zadatak 6 · 3 boda</div>
+      <div style="font-family:var(--mono);font-size:9px;color:var(--amber);font-weight:700;margin-bottom:4px">Vježba za samoprovjeru</div>
       <div style="font-size:13.5px;color:var(--t1);font-weight:600;line-height:1.6">Je li pravac y=3x−2 paralelan s y=3x+5? Ako da, nađi presjek s x-osi za oba.<br>
       <span style="font-family:var(--mono);font-size:11px;color:var(--t2)">→ Da, k₁=k₂=3. Nultočke: x=2/3 i x=−5/3.</span></div>
     </div></div>
     <div class="ncvvo-item"><div class="ncvvo-no">3</div><div class="ncvvo-content">
-      <div style="font-family:var(--mono);font-size:9px;color:var(--amber);font-weight:700;margin-bottom:4px">MAT B 2022 LJETO · Zadatak 4 · 4 boda</div>
+      <div style="font-family:var(--mono);font-size:9px;color:var(--amber);font-weight:700;margin-bottom:4px">Vježba za samoprovjeru</div>
       <div style="font-size:13.5px;color:var(--t1);font-weight:600;line-height:1.6">Nađi presjek pravaca y=2x+1 i y=−x+4.<br>
       <span style="font-family:var(--mono);font-size:11px;color:var(--t2)">→ 2x+1=−x+4 → 3x=3 → x=1, y=3. Presjek: <strong>(1, 3)</strong>.</span></div>
     </div></div>
     <div class="ncvvo-item"><div class="ncvvo-no">4</div><div class="ncvvo-content">
-      <div style="font-family:var(--mono);font-size:9px;color:var(--amber);font-weight:700;margin-bottom:4px">MAT B 2021 LJETO · Zadatak 7 · 4 boda</div>
+      <div style="font-family:var(--mono);font-size:9px;color:var(--amber);font-weight:700;margin-bottom:4px">Vježba za samoprovjeru</div>
       <div style="font-size:13.5px;color:var(--t1);font-weight:600;line-height:1.6">Pravac p ima nagib 4. Nađi jednadžbu pravca okomitog na p koji prolazi kroz (2, 1).<br>
       <span style="font-family:var(--mono);font-size:11px;color:var(--t2)">→ k⊥=−1/4. y−1=−1/4(x−2) → y=−x/4+3/2.</span></div>
     </div></div>
@@ -2176,7 +2176,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
     <div class="pg-disc-ico">🎯</div>
     <div style="flex:1;min-width:0">
       <div class="pg-disc-ttl">Discere Simulator <span class="pg-disc-badge">STANDARD</span></div>
-      <div class="pg-disc-sub">Pravi ispit uvjeti — tajmer, bodovi, feedback. Vjeruj svojoj pripremi pod pritiskom.</div>
+      <div class="pg-disc-sub">Vježbaj uz mjerenje vremena i provjeru bodova. Vjeruj svojoj pripremi pod pritiskom.</div>
     </div>
   </div>
   <div class="pg-disc-split">
@@ -2193,7 +2193,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
     </div>
   </div>
   <div class="pg-disc-stats">
-    <div class="pg-disc-stat"><span class="pg-disc-stat-n">70+</span><span class="pg-disc-stat-l">ispita MAT A+B</span></div>
+    <div class="pg-disc-stat"><span class="pg-disc-stat-n">A i B</span><span class="pg-disc-stat-l">razine ispita</span></div>
     <div class="pg-disc-stat"><span class="pg-disc-stat-n">100%</span><span class="pg-disc-stat-l">feedback</span></div>
     <div class="pg-disc-stat"><span class="pg-disc-stat-n">${getPrice('starter').perMonth} €</span><span class="pg-disc-stat-l">/mjesec</span></div>
   </div>

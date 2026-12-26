@@ -600,6 +600,7 @@ a{color:inherit;text-decoration:none}
 .paywall-cta:hover{transform:translateY(-1px);box-shadow:0 4px 18px rgba(245,158,11,0.4)}
 .paywall-note{text-align:center;font-family:var(--mono);font-size:10px;color:var(--t3);margin-top:10px}
 .paywall-note strong{color:var(--green)}
+@media(max-width:480px){.sec-badge{white-space:normal;text-align:center;min-width:0;flex-shrink:1}}
 </style>
 </head>
 <body>

@@ -840,7 +840,7 @@ export const html = [
   "<tr><td><strong>HClO₄</strong></td><td>perklorna kiselina</td></tr>",
   "</tbody></table>",
   "",
-  "<table class=\"tt\"><thead><tr><th colspan=\"2\">SLABE KISELINE (česte na maturi)</th></tr></thead><tbody>",
+  "<table class=\"tt\"><thead><tr><th colspan=\"2\">SLABE KISELINE (primjeri)</th></tr></thead><tbody>",
   "<tr><td><strong>CH₃COOH</strong></td><td>octena kis (ocat 5 %)</td></tr>",
   "<tr><td><strong>H₂CO₃</strong></td><td>ugljična kis (gazirana voda, CO₂ u krvi)</td></tr>",
   "<tr><td><strong>HF</strong></td><td>fluorovodična kis (jaka korozija stakla)</td></tr>",

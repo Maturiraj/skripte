@@ -861,7 +861,7 @@ export const html = [
   "  <li class=\"mi\"><div class=\"mi-dot\"></div><span><strong>Konverzija λ ↔ ν:</strong> uvijek koristi c = λν. Pažljivo s jedinicama (nm → m).</span></li>",
   "  <li class=\"mi\"><div class=\"mi-dot\"></div><span><strong>Energija fotona:</strong> najlakše preko E = hc/λ kad imaš valnu duljinu.</span></li>",
   "  <li class=\"mi\"><div class=\"mi-dot\"></div><span><strong>Bohrov ΔE:</strong> oduzmi konačnu od početne, gledaj predznak (− emisija, + apsorpcija).</span></li>",
-  "  <li class=\"mi\"><div class=\"mi-dot\"></div><span><strong>Spektralna serija = završna razina.</strong> Balmer (vidljive linije!) je najčešće na maturi.</span></li>",
+  "  <li class=\"mi\"><div class=\"mi-dot\"></div><span><strong>Spektralna serija = završna razina.</strong> Balmer (vidljive linije!) dobro uvježbaj.</span></li>",
   "  <li class=\"mi\"><div class=\"mi-dot\"></div><span><strong>Plava ima više energije od crvene.</strong> Kraća λ = veća ν = veća E.</span></li>",
   "  <li class=\"mi\"><div class=\"mi-dot\"></div><span><strong>Rydbergova formula daje 1/λ</strong>, ne λ direktno — ne zaboravi obrnuti!</span></li>",
   "</ul></div>",

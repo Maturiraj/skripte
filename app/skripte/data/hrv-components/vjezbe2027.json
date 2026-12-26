@@ -1313,7 +1313,7 @@
         ],
         "odlomci": [
           "Najprije odredi vrstu podatka koju pitanje traži. Može biti riječ, broj, uzrok, posljedica, usporedba ili uputa. Zatim pronađi rečenicu koja to izrijekom kaže i usporedi je sa svakim ponuđenim odgovorom.",
-          "Uzrok prepoznaješ po riječima jer, zato i zbog. Usporedbu najavljuju kao, češće od ili manje nego. Postupak često stoji u glagolu koji nekomu govori što treba učiniti ili što je odlučeno."
+          "Uzrok uvode jer i zbog. Riječ zato uvodi posljedicu, pa uzrok potraži ispred nje. Usporedbu najavljuju kao, češće od ili manje nego. Postupak često stoji u glagolu koji nekomu govori što treba učiniti ili što je odlučeno."
         ],
         "primjer": "Pitanje: zašto su učenici zatražili dulje radno vrijeme? Dokaz: „izlaze u 18 sati, upravo kad knjižnica zatvara vrata”. Odgovor: jer nakon nastave više ne mogu ući. Rečenica o zastorima nije uzrok, iako je u istom tekstu."
       },
@@ -2077,8 +2077,8 @@
       {
         "naslov": "Charles Baudelaire · Cvjetovi zla",
         "odlomci": [
-          "Francuski pjesnik (1821. – 1867.) smatra se pretečom modernoga pjesništva. Zbirka Cvjetovi zla izašla je 1857. Zbog nje je osuđen za povredu javnoga morala, a šest je pjesama zabranjeno. Pjesnik ljepotu traži i u gradu, bolesti, prolaznosti i smrti.",
-          "Zbirku drži na okupu suprotnost ideala i spleena, to jest težnje za uzvišenim i teške tjeskobe. U pjesmi Albatros mornari na palubi rugaju se velikoj morskoj ptici. U Suglasjima priroda govori simbolima, a mirisi, boje i zvukovi dozivaju jedni druge. Takvo povezivanje osjeta zovemo sinestezija."
+          "Francuski pjesnik (1821. – 1867.) smatra se pretečom modernoga pjesništva. Zbirka Cvjetovi zla izašla je 1857. Zbog nje je vođen sudski postupak za povredu javnoga morala, a šest je pjesama zabranjeno. Pjesnik ljepotu traži i u gradu, bolesti, prolaznosti i smrti.",
+          "Zbirku drži na okupu suprotnost ideala i spleena, to jest težnje za uzvišenim i teške tjeskobe. U pjesmi Albatros, dodanoj u izdanju iz 1861., mornari na palubi rugaju se velikoj morskoj ptici. U Suglasjima priroda govori simbolima, a mirisi, boje i zvukovi dozivaju jedni druge. Takvo povezivanje osjeta zovemo sinestezija."
         ],
         "primjer": "Tvrdnja: pjesnik je među ljudima nespretan zbog onoga što ga u visini čini moćnim. Dokaz: albatrosu na palubi smetaju upravo golema krila. Objašnjenje: ista osobina mijenja značenje kad se promijeni prostor. Zato završna usporedba pjesnika i ptice nije samo pohvala.",
         "izvori": [
@@ -2095,7 +2095,7 @@
       {
         "naslov": "Silvije Strahimir Kranjčević · Mojsije i Gospodskomu Kastoru",
         "odlomci": [
-          "Kranjčević (Senj, 1865. – Sarajevo, 1908.) prvu je zbirku Bugarkinje objavio 1885., a Trzaje 1902. Domoljubnu poeziju proširio je socijalnim temama i pitanjima o smislu, vjeri i žrtvi. Piše strogim oblicima, a u nekim pjesmama i satirom.",
+          "Kranjčević (Senj, 1865. – Sarajevo, 1908.) objavio je zbirke Bugarkinje (1885.), Izabrane pjesme (1898.) i Trzaji (1902.). Domoljubnu poeziju proširio je socijalnim temama i pitanjima o smislu, vjeri i žrtvi. Piše strogim oblicima, a u nekim pjesmama i satirom.",
           "Mojsije je građen kao razgovor. Vođa moli Jehovu da oslobodi narod, a Jehova ga upozorava na cijenu ideala. Narod mu se na kraju ruga. U pjesmi Gospodskomu Kastoru govornik se ljubazno obraća razmaženom kućnom psu. Pohvala je ironična jer pas udobnost plaća poniznošću."
         ],
         "primjer": "Tvrdnja: u Mojsiju se tragedija ne svodi na smrt vođe. Dokaz: isto upozorenje čuje se tri puta, posljednji put nad mrtvim Mojsijem. Objašnjenje: prvo je najava, zatim opomena, a na kraju presuda. Ponavljanje tako prati put od vjere do sumnje.",
@@ -2159,7 +2159,7 @@
       "Vladimir Nazor, Cvrčak · ulomci\n\n… Zaprznio te mrak,\nPo zemlji sipaš žuč.\nA tebe zemlja rodi da budeš čil i jak,\nDa nosiš u njedrima radosti zlatni ključ.\n\n[…]\n\nI pjeva: “Sv’jet je lijep, a život dar je s neba,\nAl žeđa nek ti bude velika, ljuta glad.",
       "Tin Ujević, Svakidašnja jadikovka · početak\n\nKako je teško biti slab,\nKako je teško biti sam,\nI biti star, a biti mlad!\n\nI biti slab, i nemoćan,\nI sam bez igdje ikoga,\nI nemiran, i očajan.",
       "Tin Ujević, Svakidašnja jadikovka · ulomak\n\nJer meni treba moćna riječ,\nJer meni treba odgovor,\nI ljubav, ili sveta smrt.",
-      "Charles Baudelaire, Albatros · sadržaj pjesme\n\nMornari iz dosade love albatrose. Ptica koja je u zraku kraljevala na palubi nespretno vuče velika bijela krila. Jedan joj mornar draži kljun lulom, a drugi šepajući oponaša njezin hod. U posljednjoj strofi pjesnik je uspoređen s njom. Na zemlji, među porugama, golema mu krila smetaju pri hodu."
+      "Charles Baudelaire, Albatros · sadržaj pjesme\n\nMornari radi zabave love albatrose. Ptica koja je u zraku kraljevala na palubi nespretno vuče velika bijela krila. Jedan joj mornar draži kljun lulom, a drugi šepajući oponaša njezin hod. U posljednjoj strofi pjesnik je uspoređen s njom. Na zemlji, među porugama, golema mu krila smetaju pri hodu."
     ],
     "tasks": [
       {
@@ -2236,7 +2236,7 @@
       {
         "id": "H33-POV",
         "q": "Mojsije i govornik Svakidašnje jadikovke obraćaju se Bogu. Usporedi što traže i kakav odgovor dobivaju.",
-        "a": "Mojsije prvo moli za narod, a govornik Jadikovke za sebe. Mojsiju Jehova odgovara i jasno izriče cijenu njegova ideala. U Jadikovci se govornik obraća svodu koji ne čuje, pa odgovor ostaje izvan pjesme. U prvoj je pjesmi patnja posljedica vodstva, a u drugoj osamljenosti. Obje povezuju vjeru i sumnju.",
+        "a": "Mojsije prvo moli za narod, a govornik Jadikovke za sebe. Mojsiju Jehova odgovara i jasno izriče cijenu njegova ideala. U Jadikovci govornik luta pod svodom koji ne čuje i ne dobiva odgovor. U prvoj je pjesmi patnja posljedica vodstva, a u drugoj osamljenosti. Obje povezuju vjeru i sumnju.",
         "kind": "Obvezatno djelo",
         "hint": "U svakoj pjesmi označi izravno obraćanje i zamjenice. Provjeri ima li druga strana svoj glas u tekstu."
       }
@@ -2250,8 +2250,8 @@
         "naslov": "Vjenceslav Novak · Posljednji Stipančići",
         "odlomci": [
           "Roman iz 1899. pripada hrvatskomu realizmu. Radnja je smještena u Senj u prvoj polovici 19. stoljeća. Slabi pomorska trgovina, stari patriciji gube moć, a javlja se ilirski pokret. Na toj pozadini propada obitelj Stipančić.",
-          "Otac Ante ulaže novac i nadu u sina Jurja, koji studira u Beču. Kći Lucija ostaje zatvorena u kući i nema isto pravo na školovanje. Juraj ostavlja studij, a poslije mijenja ime u György Istvánffy. Nakon očeve smrti Valpurga i Lucija osiromaše.",
-          "Lucija boluje i čeka Alfreda. Majka joj želi sačuvati nadu pa nagovori mladoga Martina Tintora da piše pisma u Alfredovo ime. Stigne i pravo Alfredovo pismo, iz kojega Lucija dozna da je on već godinu dana oženjen. Majka joj tada prizna prijevaru. Lucija umire uz Martina, a Valpurgu gotovo dvije godine poslije nađu mrtvu među prosjacima na Nehaju."
+          "Otac Ante ulaže novac i nadu u sina Jurja, koji studira u Beču. Kći Lucija ostaje zatvorena u kući i nema isto pravo na školovanje. Juraj godinama odgađa ispite, troši obiteljski novac i jednom piše da je napustio studij. Poslije javi da je položio posljednji ispit, zaposli se u Zagrebu i mijenja ime u György Istvánffy. Nakon očeve smrti Valpurga i Lucija osiromaše.",
+          "Luciju zavede i napusti Alfred, Jurjev prijatelj. Bolesna čeka njegova pisma. Majka joj želi sačuvati nadu pa nagovori mladoga Martina Tintora da piše pisma u Alfredovo ime. Lucija posumnja i sama piše Alfredu, a iz njegova odgovora dozna da je već godinu dana oženjen. Majka joj tada prizna prijevaru. Lucija umire uz Martina. Gotovo dvije godine poslije Valpurga na Veliki petak prosi na Nehaju, skrivena pod bijelom plahtom. Kad drugi prosjaci odu, nađu je mrtvu."
         ],
         "primjer": "Tvrdnja: roman pokazuje i društvene i obiteljske uzroke propasti. Dokaz: u Senju novo doba potiskuje patricije, a u kući otac sav novac usmjerava na sina. Objašnjenje: vanjska promjena pogađa obitelj, ali nejednakost među djecom odlučuje tko će je najteže platiti.",
         "izvori": [
@@ -2273,10 +2273,10 @@
         "naslov": "Ranko Marinković · Kiklop",
         "odlomci": [
           "Kiklop je modernistički roman iz 1965. Prikazuje zagrebačke boeme i intelektualce uoči travanjskoga rata 1941. Pripovijedanje je razlomljeno na prizore, zamišljene priče, esejističke odlomke i citate iz svjetske književnosti.",
-          "Kazališni kritičar Melkior Tresić izgladnjuje se da bi izbjegao mobilizaciju. Ipak dospije u vojarnu, a zatim u bolnicu. U gradu ga okružuju Ugo, Maestro i drugi likovi čija šala skriva tjeskobu. Kad rat počne, pokuša se sam prijaviti u vojsku, a zatim četveronoške odlazi prema Zoopolisu.",
-          "Naslov podsjeća na Polifema iz Odiseje, diva koji jede ljude. U romanu ta slika predstavlja rat i svijet u kojemu jači proždiru slabije. Istu misao nosi Melkiorova zamišljena priča o brodolomcima među kanibalima."
+          "Kazališni kritičar Melkior Tresić izgladnjuje se da bi izbjegao mobilizaciju. Ipak dospije u vojarnu, a zatim u bolnicu. Proglase ga nesposobnim i vrati se kući. U gradu ga okružuju Ugo, Maestro i drugi likovi čija šala skriva tjeskobu. Kad rat počne, pokuša se sam prijaviti u vojsku, a zatim četveronoške odlazi prema Zoopolisu, zoološkom vrtu.",
+          "Naslov podsjeća na Polifema iz Odiseje, diva koji jede ljude. U romanu ta slika predstavlja rat i svijet u kojemu ljudi proždiru jedni druge. Istu misao nosi Melkiorova zamišljena priča o brodolomcima među kanibalima."
         ],
-        "primjer": "Tvrdnja: Melkior se od rata brani onim što ga i samoga uništava. Dokaz: gladuje da ga vojska ne bi uzela, ali upravo zbog slabosti dospije u bolnicu. Objašnjenje: strah od gubitka tijela navodi ga da ga sam troši. Zato je obrana ujedno i poraz.",
+        "primjer": "Tvrdnja: Melkior se od rata brani onim što ga i samoga uništava. Dokaz: gladuje da ga vojska ne bi uzela i zbog slabosti dospije u bolnicu. Objašnjenje: strah od gubitka tijela navodi ga da ga sam troši. Vojsci izmakne, ali strahu ne.",
         "izvori": [
           [
             "LZMK · Marinković",
@@ -2298,7 +2298,7 @@
       {
         "id": "H34-NOV1",
         "q": "Što otac u ulomku traži od Valpurge i što time otkriva o položaju Jurja i Lucije?",
-        "a": "Ante traži da majka žrtvuje i posljednje što ima za sinovo školovanje. Sina vidi kao jamstvo budućnosti obitelji. O Lucijinim potrebama ne govori. Uspoređena s Jurjevim studijem u Beču, njezina zatvorenost u kući pokazuje da obitelj sinu daje priliku, a kćeri zabranu. Kasniji Jurjev neuspjeh takvu nejednakost čini još težom.",
+        "a": "Ante traži da majka žrtvuje i posljednje što ima za sinovo školovanje. Sina vidi kao jamstvo budućnosti obitelji. O Lucijinim potrebama ne govori. Uspoređena s Jurjevim studijem u Beču, njezina zatvorenost u kući pokazuje da obitelj sinu daje priliku, a kćeri zabranu. Jurjevo kasnije udaljavanje od obitelji takvu nejednakost čini još težom.",
         "kind": "Obvezatno djelo",
         "text": 0,
         "hint": "Podcrtaj što se žrtvuje i za koga. Zatim se sjeti što otac u romanu dopušta Luciji."
@@ -2314,14 +2314,14 @@
       {
         "id": "H34-NOV3",
         "q": "Juraj mijenja ime u György Istvánffy. Poveži taj postupak s naslovom romana.",
-        "a": "Promjenom imena Juraj se odriče obiteljskoga prezimena i pristaje uz mađarsku stranu u doba hrvatskoga narodnog buđenja. Obitelj tako gubi nasljednika premda on živi. Lucija umire bez djece, a Valpurga ostaje sama. Pridjev posljednji zato označava kraj loze, ali i kraj svijeta senjskih patricija.",
+        "a": "Promjenom imena Juraj se odriče obiteljskoga prezimena i pristaje uz mađarsku stranu u doba hrvatskoga narodnog buđenja. Obitelj tako gubi nasljednika premda on živi. Lucija umire bez potomstva, a Valpurga ostaje sama. Pridjev posljednji zato označava kraj loze, ali i kraj svijeta senjskih patricija.",
         "kind": "Obvezatno djelo",
         "hint": "Zapiši što se na kraju dogodi sa svakim članom obitelji. Tko od njih još nosi prezime Stipančić?"
       },
       {
         "id": "H34-NOV4",
         "q": "Usporedi dva ulomka. Kako se promijenio položaj Valpurge i kako to pokazuje propast obitelji?",
-        "a": "Nekoć su prosjaci stajali na stubama kuće Stipančića i dobivali darove. Na kraju Valpurga sama prosi, skrivena u plahti među drugim siromasima, i ondje umire. Isti običaj prikazan je s druge strane. Pripovjedač tako bez dugog objašnjenja pokazuje pad od ugleda do sramote. Suprotnost je snažna jer čitatelj pamti prvi prizor.",
+        "a": "Nekoć su prosjaci stajali na stubama kuće Stipančića i dobivali darove. Na kraju Valpurga sama prosi, skrivena pod plahtom, i ondje umire. U oba se prizora daje milostinja, ali Valpurga prelazi sa strane koja daje na stranu koja prima. Pripovjedač tako bez dugog objašnjenja pokazuje pad od ugleda do sramote. Suprotnost je snažna jer čitatelj pamti prvi prizor.",
         "kind": "Obvezatno djelo",
         "text": 2,
         "hint": "U svakom ulomku odredi tko daje, a tko prima. Zatim usporedi mjesto na kojemu se prizor odvija."
@@ -2336,7 +2336,7 @@
       {
         "id": "H34-MAR1",
         "q": "Zašto Melkior gladuje i po čemu je njegov plan ironičan?",
-        "a": "Želi biti preslab za vojsku i tako izbjeći rat. Plan je ironičan jer ga ipak pozovu, a slabost ga odvede u bolnicu. Od nasilja se brani tako da nasilje provodi nad vlastitim tijelom. Time roman pokazuje da rat mijenja ljude i prije nego što počne.",
+        "a": "Želi biti preslab za vojsku i tako izbjeći rat. Zbog slabosti završi u bolnici i proglase ga nesposobnim. Ironija je u tome što se na kraju, kad rat počne, sam pokuša prijaviti. Od nasilja se branio nasiljem nad vlastitim tijelom. Time roman pokazuje da rat mijenja ljude i prije nego što počne.",
         "kind": "Obvezatno djelo",
         "hint": "Odvoji cilj od posljedice. Što Melkior očekuje od gladovanja, a što se zaista dogodi?"
       },
@@ -2350,14 +2350,14 @@
       {
         "id": "H34-MAR3",
         "q": "Protumači kraj romana. Što znači da Melkior četveronoške odlazi prema Zoopolisu?",
-        "a": "Zoopolis u nazivu spaja životinju i grad. Čovjek koji je pokušavao sačuvati tijelo i razum kreće se kao životinja. Prizor se može čitati kao odustajanje od svijeta koji je i sam postao zvjerski. Može se čitati i kao njegov slom. Za oba tumačenja treba navesti pojedinosti iz završnih stranica. Pripovjedač ne daje jedno objašnjenje.",
+        "a": "Zoopolis je zoološki vrt, a naziv spaja životinju i grad. Čovjek koji je pokušavao sačuvati tijelo i razum kreće se kao životinja. Prizor se može čitati kao odustajanje od svijeta koji je i sam postao zvjerski. Može se čitati i kao njegov slom. Za oba tumačenja treba navesti pojedinosti iz završnih stranica. Pripovjedač ne daje jedno objašnjenje.",
         "kind": "Obvezatno djelo",
         "hint": "Rastavi riječ Zoopolis na dva dijela. Zatim usporedi Melkiorovo kretanje s njegovim ponašanjem na početku romana."
       },
       {
         "id": "H34-MAR4",
         "q": "Poredaj događaje i objasni uzročnu vezu: bolnica, gladovanje, odlazak prema Zoopolisu, poziv u vojsku, početak rata.",
-        "a": "Redoslijed je gladovanje, poziv u vojsku, bolnica, početak rata i odlazak prema Zoopolisu. Melkior gladuje jer se boji poziva. Kad ipak dođe u vojarnu, zbog iscrpljenosti završi u bolnici. Rat zatim ispuni ono čega se bojao, pa se njegov dotadašnji način obrane raspada.",
+        "a": "Redoslijed je gladovanje, poziv u vojsku, bolnica, početak rata i odlazak prema Zoopolisu. Melkior gladuje jer se boji poziva. Kad ipak dođe u vojarnu, zbog iscrpljenosti završi u bolnici. Proglase ga nesposobnim i vrati se kući. Rat zatim ispuni ono čega se bojao, pa se njegov dotadašnji način obrane raspada.",
         "kind": "Obvezatno djelo",
         "hint": "Prvo pronađi događaj koji Melkior poduzima iz straha. Zatim provjeri što je posljedica njegove slabosti."
       },

@@ -166,3 +166,11 @@ it('čuva duljine polazišta i pisanih primjera te skriva objašnjenja do otvara
     }
   }
 })
+
+it('razlikuje ovogodišnji esej od dodatnih vježbi u lekciji i kvizu', () => {
+  expect(esej.bodyHtml).toContain('Raspravljački esej izvan formata mature 2026./2027.')
+  expect(esej.bodyHtml).toContain('Format mature 2026./2027.')
+  expect(esej.scriptsJs).toContain('Uključuje i usporedni esej.')
+  expect(esej.scriptsJs).toContain('Među dodatne vježbe argumentacije')
+  expect(esej.scriptsJs).not.toMatch(/najmoćnija stilska figura|najčešći tip na maturi|Koji esej zahtjeva/i)
+})

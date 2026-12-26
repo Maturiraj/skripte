@@ -5587,8 +5587,8 @@ const KVIZ_Q = [
   {q:'Prva tiskana hrvatska knjiga je:',o:['Bašćanska ploča','Vinodolski zakonik','Misal po zakonu rimskoga dvora (1483.)','Kašićeva gramatika'],t:2,e:'Misal po zakonu rimskoga dvora (1483.) — prva tiskana hrvatska knjiga, samo 28 godina nakon Gutenbergove Biblije.'},
   {q:'Bartol Kašić poznat je po:',o:['glagoljici','prvoj hrvatskoj gramatici (1604.)','Bašćanskoj ploči','Vinodolskom zakoniku'],t:1,e:'Bartol Kašić, „Institutionum linguae illyricae" (1604., Rim) — prva hrvatska gramatika.'},
   {q:'Hrvatski narodni preporod (Ilirski pokret) odvija se:',o:['1700-ih','1830-ih i 1840-ih','1870-ih','1900-ih'],t:1,e:'Hrvatski narodni preporod traje 1830-ih i 1840-ih pod vodstvom Ljudevita Gaja.'},
-  {q:'Ljudevit Gaj reformirao je 1830.:',o:['glagoljicu','ćirilicu','hrvatsku latinicu','staroslavenski'],t:2,e:'Gaj je 1830. uveo jedinstvenu hrvatsku latinicu s dijakritičkim znakovima (gajica).'},
-  {q:'Bečki dogovor potpisan je:',o:['1810.','1850.','1892.','1967.'],t:1,e:'Bečki dogovor (1850.) potpisali hrvatski i srpski književnici — zajednički književni jezik na štokavskoj osnovi.'},
+  {q:"Kojega se pisma tiče Gajeva „Kratka osnova” iz 1830.?",o:["glagoljice", "ćirilice", "hrvatske latinice", "grčkog pisma"],t:2,e:"Gaj je 1830. predložio jednoslovni sustav s nadslovnim znakovima. Prijedlog je 1835. izmijenio u članku „Pravopisz” i djelomice se vratio dvoslovima."},
+  {q:"Koje je godine sklopljen Bečki književni dogovor?",o:["1810.", "1850.", "1892.", "1967."],t:1,e:"Dogovor je sklopljen 1850. Potpisali su ga hrvatski i srpski književnici te slovenski filolog Franc Miklošič."},
   {q:'Brozov hrvatski pravopis nastao je:',o:['1848.','1850.','1892.','1899.'],t:2,e:'Ivan Broz, „Hrvatski pravopis" (1892.) — fonetska načela, temelj svih kasnijih pravopisa.'},
   {q:'Tomislav Maretić poznat je po:',o:['Bašćanskoj ploči','„Gramatici i stilistici" (1899.)','Brozovom pravopisu','Vinodolskom zakoniku'],t:1,e:'Maretić, „Gramatika i stilistika hrvatskoga ili srpskoga književnog jezika" (1899.) — učvršćenje (i)jekavskog standarda.'},
   {q:'Deklaracija o nazivu i položaju hrvatskoga književnoga jezika nastala je:',o:['1850.','1892.','1954.','1967.'],t:3,e:'Deklaracija je objavljena 17. ožujka 1967. kao odgovor na unitarističke pritiske u Jugoslaviji. NCVVO TOP TEMA.'},
@@ -5624,13 +5624,13 @@ const KVIZ_Q = [
 const DIAG0_Q=[
   {q:'Koji glagoljični kameni natpis spominje kralja Zvonimira i darovanje zemlje crkvi sv. Lucije?',o:['Vinodolski zakonik','Bašćanska ploča','Misal po zakonu rimskoga dvora','Kašićeva gramatika'],t:1,e:'Bašćanska ploča (oko 1100., Krk) među najstarijim je hrvatskim kamenim natpisima. U njoj opat Držiha bilježi darovanje kralja Zvonimira.'},
   {q:'Glagoljica je nastala:',o:['u 7. st. (Ćiril i Metod)','u 9. st. (Ćiril i Metod)','u 12. st.','prije Krista'],t:1,e:'Glagoljicu je sredinom IX. stoljeća sastavio Konstantin Filozof za potrebe slavenskih prijevoda liturgijskih tekstova. Ćiril i Metod donijeli su je u Veliku Moravsku.'},
-  {q:'Hrvatska latinica koristi se od:',o:['9. st.','12. st.','14. st.','16. st.'],t:1,e:'Latinica se u hrvatskom prostoru koristi od 12. st. (najstariji latinski tekstovi), no postaje dominantna od 14. st.'},
-  {q:'Bečki dogovor (1850.) potpisali su:',o:['Hrvati i Slovenci','Hrvati i Srbi','Hrvati i Bošnjaci','samo Hrvati'],t:1,e:'Bečki dogovor potpisali su hrvatski i srpski književnici radi zajedničkog standarda. Označava početak procesa srbohrvatskoga.'},
+  {q:"Koji se podatak odnosi na najraniju uporabu latinice u Hrvatskoj?",o:["Njome su se pisali latinski natpisi i isprave u doba hrvatskih narodnih vladara.", "Prvi se put rabi u XII. stoljeću.", "Uvedena je Gajevim prijedlogom 1830.", "Prvi se put rabi u tiskanom hrvatskom misalu iz 1483."],t:0,e:"Latinski natpisi i isprave iz doba hrvatskih narodnih vladara pisani su latinicom. Hrvatski se tekstovi u latinici javljaju poslije."},
+  {q:"Tko je uz hrvatske i srpske književnike potpisao Bečki književni dogovor 1850.?",o:["Ljudevit Gaj", "Franc Miklošič", "Bartol Kašić", "Ivan Broz"],t:1,e:"Među potpisnicima je bio slovenski filolog Franc Miklošič."},
   {q:'Hrvatski narodni preporod traje:',o:['1700.–1750.','1830-ih i 1840-ih','1870-ih','1900-ih'],t:1,e:'Hrvatski narodni preporod (Ilirski pokret) odvija se 1830-ih i 1840-ih godina pod vodstvom Ljudevita Gaja.'},
   {q:'Prva tiskana hrvatska knjiga je:',o:['Bašćanska ploča','Vinodolski zakonik','Misal po zakonu rimskoga dvora (1483.)','Kašićeva gramatika'],t:2,e:'Misal po zakonu rimskoga dvora tiskan je 1483., samo 28 godina nakon Gutenbergove Biblije. Pisan glagoljicom.'},
   {q:'Bartol Kašić poznat je po:',o:['Bašćanskoj ploči','Prvoj hrvatskoj gramatici (1604.)','prvom hrvatskom rječniku','Vinodolskom zakoniku'],t:1,e:'Bartol Kašić objavio je 1604. „Institutionum linguae illyricae" — prvu gramatiku hrvatskog jezika.'},
   {q:'Deklaracija o nazivu i položaju hrvatskoga književnoga jezika nastala je:',o:['1850.','1892.','1967.','1991.'],t:2,e:'Deklaracija je objavljena 1967. kao odgovor na unitarističke pritiske u Jugoslaviji. Branjila je samostalnost hrvatskoga jezika.'},
-  {q:'Glagoljska redakcija staroslavenskog jezika u Hrvatskoj naziva se:',o:['hrvatska redakcija','hrvatskostaroslavenski jezik','crkvenoslavenski','hrvatski crkvenoslavenski jezik'],t:3,e:'Hrvatski crkvenoslavenski jezik (HCSJ) — hrvatska redakcija staroslavenskog s domaćim jezičnim crtama, koristio se u liturgiji.'},
+  {q:"Koji je naziv hrvatske redakcije staroslavenskoga jezika u glagoljaškom bogoslužju?",o:["latinski jezik", "hrvatski standardni jezik", "grčki jezik", "hrvatski crkvenoslavenski jezik"],t:3,e:"Riječ je o hrvatskom crkvenoslavenskom, koji se naziva i hrvatskostaroslavenskim jezikom."},
   {q:'Glagoljica je zamijenjena latinicom u Hrvatskoj zbog:',o:['ratova','crkvenih reformi','razvoja tiska i utjecaja Vatikana','političkih razloga'],t:2,e:'Razvoj tiska, utjecaj Zapadne crkve (Vatikana) i sve veća dominacija latinice u europskim zemljama postupno su istisnuli glagoljicu (od 16. st.).'},
 ];
 const TAB_NAMES=['Teorija','Rečenični članovi','Vrste rečenica','Složene rečenice','Pojmovnik','Sintaktički parser','Kviz','Referentna tablica'];
@@ -9992,18 +9992,42 @@ function d0Show(){
   const cnt=document.getElementById('d0correct');
   if(cnt)cnt.textContent=\`\${d0score} točno\`;
   const text=document.getElementById('d0text');
-  if(text)text.textContent=q.q;
+  if(text){
+    text.textContent=q.q;
+    text.tabIndex=-1;
+    text.focus();
+  }
   const opts=document.getElementById('d0opts');
   if(!opts)return;
-  opts.innerHTML='';
+  opts.replaceChildren();
   q.o.forEach((o,i)=>{
     const btn=document.createElement('button');
+    btn.type='button';
     btn.className='diag-opt';btn.textContent=o;
     btn.onclick=()=>{
-      opts.querySelectorAll('.diag-opt').forEach(b=>b.onclick=null);
-      if(i===q.t){btn.classList.add('correct');d0score++;}
-      else{btn.classList.add('wrong');opts.querySelectorAll('.diag-opt')[q.t].classList.add('correct');}
-      setTimeout(()=>{d0idx++;d0Show();},900);
+      if(btn.disabled)return;
+      const choices=opts.querySelectorAll('.diag-opt');
+      choices.forEach(choice=>choice.disabled=true);
+      choices[q.t].classList.add('correct');
+      if(i===q.t)d0score++;
+      else btn.classList.add('wrong');
+      if(cnt)cnt.textContent=\`\${d0score} točno\`;
+
+      const feedback=document.createElement('p');
+      feedback.setAttribute('role','status');
+      feedback.textContent=(i===q.t?'Točno! ':'Točan odgovor je „'+q.o[q.t]+'”. ')+(q.e||'');
+      const next=document.createElement('button');
+      next.type='button';
+      next.className='nb-btn primary';
+      next.textContent=d0idx+1===DIAG0_Q.length?'Prikaži rezultat':'Sljedeće pitanje';
+      next.onclick=()=>{
+        if(next.disabled)return;
+        next.disabled=true;
+        d0idx++;
+        d0Show();
+      };
+      opts.append(feedback,next);
+      next.focus({preventScroll:true});
     };
     opts.appendChild(btn);
   });
@@ -10025,7 +10049,10 @@ function diag0End(){
     msg='💪 Nije panika — povijest jezika ima logiku kroz timeline. Krećemo s <strong>Teorijom (Tab 0)</strong>. Najbitnije: Bašćanska ploča, glagoljica, narodni preporod, Bečki dogovor.';
     btnTxt='📖 Teorija →'; btnTab=0;
   }
-  document.getElementById('d0rtitle').textContent=\`\${d0score} / \${DIAG0_Q.length} — \${pct}%\`;
+  const title=document.getElementById('d0rtitle');
+  title.textContent=\`\${d0score} / \${DIAG0_Q.length} — \${pct}%\`;
+  title.tabIndex=-1;
+  title.focus();
   document.getElementById('d0rdesc').innerHTML=msg;
   const btn=document.getElementById('d0rbtn');
   if(btn){btn.textContent=btnTxt;btn.onclick=()=>sw(btnTab);}

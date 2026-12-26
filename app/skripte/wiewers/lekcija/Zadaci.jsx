@@ -17,7 +17,7 @@ export function Pitanje({ p, onOdgovor, children }) {
           <button key={o} type="button" className={s.opcija} disabled={izbor !== null}
             data-stanje={izbor === null ? undefined : i === p.t ? 'tocno' : i === izbor ? 'netocno' : 'ostalo'}
             onClick={() => { setIzbor(i); onOdgovor?.(i === p.t) }}>
-            <span className={s.slovo} aria-hidden="true">{SLOVA[i]}</span><span>{o}</span>
+            <span className={s.slovo} aria-hidden="true">{SLOVA[i]}</span><span><T>{o}</T></span>
           </button>
         ))}
       </div>
@@ -53,19 +53,19 @@ function Poredaj({ v, onGotovo }) {
   return <>
     <ol className={s.niz}>
       {red.map((x, i) => <li key={x} data-stanje={kraj ? (x === v.niz[i] ? 'tocno' : 'netocno') : undefined}>
-        <span>{x}</span>
+        <span><T>{x}</T></span>
         {!kraj && <button type="button" className={s.tihi} aria-label={'Ukloni ' + x} onClick={() => setRed(red.filter(y => y !== x))}>×</button>}
       </li>)}
     </ol>
     <div className={s.zetoni}>
       {izmijesaj(v.niz).filter(x => !red.includes(x)).map(x =>
-        <button key={x} type="button" className={s.zeton} onClick={() => setRed([...red, x])}>{x}</button>)}
+        <button key={x} type="button" className={s.zeton} onClick={() => setRed([...red, x])}><T>{x}</T></button>)}
     </div>
     {!kraj && <button type="button" className={s.glavni} disabled={red.length !== v.niz.length}
       onClick={() => { setKraj(true); onGotovo(tocnih, v.niz.length) }}>Provjeri</button>}
     {kraj && <>
       <Objasnjenje tocno={tocnih === v.niz.length}>
-        <span className={s.lanac}>{v.niz.join(' → ')}</span><br /><T>{v.exp}</T>
+        <span className={s.lanac}><T>{v.niz.join(' → ')}</T></span><br /><T>{v.exp}</T>
       </Objasnjenje>
       <Rezultat n={tocnih} od={v.niz.length} onPonovi={() => { setRed([]); setKraj(false) }} />
     </>}
@@ -79,11 +79,11 @@ function Razvrstaj({ v, onGotovo }) {
   return <>
     {v.stavke.map(([opis, t, exp], i) => (
       <fieldset key={opis} className={s.stavka} disabled={kraj}>
-        <legend>{opis}</legend>
+        <legend><T>{opis}</T></legend>
         <div className={s.zetoni}>
           {v.skupine.map((g, j) => <button key={g} type="button" className={s.zeton} aria-pressed={izbor[i] === j}
             data-stanje={kraj ? (j === t ? 'tocno' : izbor[i] === j ? 'netocno' : undefined) : undefined}
-            onClick={() => setIzbor({ ...izbor, [i]: j })}>{g}</button>)}
+            onClick={() => setIzbor({ ...izbor, [i]: j })}><T>{g}</T></button>)}
         </div>
         {kraj && <Objasnjenje tocno={izbor[i] === t}><T>{exp}</T></Objasnjenje>}
       </fieldset>
@@ -163,7 +163,7 @@ function Otvoreni({ v, onGotovo }) {
         {v.kriteriji.map((k, i) => <label key={k}>
           <input type="checkbox" checked={bodovi.includes(i)}
             onChange={e => setBodovi(e.target.checked ? [...bodovi, i] : bodovi.filter(x => x !== i))} />
-          <span>{k}</span>
+          <span><T>{k}</T></span>
         </label>)}
       </fieldset>
       <Objasnjenje><b>Primjer odgovora: </b><T>{v.ogledni}</T></Objasnjenje>
@@ -179,11 +179,13 @@ const VRSTE = { poredaj: Poredaj, razvrstaj: Razvrstaj, oznaci: Oznaci, racun: R
 
 export function Vjezba({ v, broj: n, rezultat, onGotovo, slike }) {
   const Vrsta = VRSTE[v.vrsta]
+  const Slika = v.vrsta !== 'oznaci' && v.slika && slike[v.slika]
   return (
     <section className={s.vjezba} aria-labelledby={v.id}>
       <header><span className={s.redni}>{n}</span><h3 id={v.id}>{v.naslov}</h3>
         {rezultat && <span className={s.znacka}>{rezultat[0]}/{rezultat[1]}</span>}</header>
       <p className={s.q}><T>{v.q}</T></p>
+      {Slika && <div className={s.slika}><Slika /></div>}
       <Vrsta v={v} slike={slike} onGotovo={(a, b) => onGotovo([a, b])} />
     </section>
   )
@@ -230,7 +232,7 @@ export function Kartice({ kartice }) {
   return <div>
     <p className={s.brojac}>Još {red.length} od {kartice.length}</p>
     <button type="button" className={s.kartica} data-okrenuta={okrenuta} onClick={() => setOkrenuta(!okrenuta)}>
-      {okrenuta ? <span>{znacenje}</span> : <strong>{pojam}</strong>}
+      {okrenuta ? <span><T>{znacenje}</T></span> : <strong><T>{pojam}</T></strong>}
       <small>{okrenuta ? 'Dodirni za pojam' : 'Reci značenje naglas, pa dodirni'}</small>
     </button>
     {okrenuta && <div className={s.red}>

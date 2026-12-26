@@ -2,6 +2,7 @@
 import { useRef, useState } from 'react'
 import { Koraci, T } from './Tekst'
 import { Kartice, Kviz, Pitanje, Vjezba } from './Zadaci'
+import Znak from './Znak'
 import { kljucPoglavlja, postotak, useNapredak } from './napredak'
 import s from './lekcija.module.css'
 
@@ -32,7 +33,7 @@ function Blok({ b, slike }) {
   const [[vrsta, v]] = Object.entries(b)
   switch (vrsta) {
     case 'p': return <p><T>{v}</T></p>
-    case 'slika': { const Slika = slike[v]; return <figure className={s.slika}><Slika /><figcaption>{b.opis}</figcaption></figure> }
+    case 'slika': { const Slika = slike[v]; return <figure className={s.slika}><Slika /><figcaption><T>{b.opis}</T></figcaption></figure> }
     case 'kljuc': return <aside className={s.kljuc}><b>{v[0]}</b><p><T>{v[1]}</T></p></aside>
     case 'savjet': return <aside className={s.savjet}><b>{v[0]}</b><p><T>{v[1]}</T></p></aside>
     case 'greske': return <aside className={s.greske}><b>Česte zabune</b><ul>{v.map(g => <li key={g}><T>{g}</T></li>)}</ul></aside>
@@ -70,9 +71,10 @@ export function Dijagnostika({ pitanja, onLekcija, lekcije, onKraj }) {
 }
 
 /** Jedno poglavlje. Radi samostalno, pa ga može prikazati i stranica za goste. */
-export default function Lekcija({ predmet, p, slike, boja, Znak, onBack, prev, next, onOtvori }) {
+export default function Lekcija({ predmet, p, onBack, prev, next, onOtvori }) {
+  const slike = p.slike || {}
   const [tab, setTab] = useState('gradivo')
-  const [stanje, spremi] = useNapredak(kljucPoglavlja(predmet, p.id || p.oznaka))
+  const [stanje, spremi] = useNapredak(kljucPoglavlja(predmet.id, p.id))
   const vrh = useRef(null)
   const otvoriTab = (t, sidro) => {
     setTab(t)
@@ -89,7 +91,7 @@ export default function Lekcija({ predmet, p, slike, boja, Znak, onBack, prev, n
   }
 
   return (
-    <article className={s.lekcija} style={{ '--a': boja }}>
+    <article className={s.lekcija} style={{ '--a': predmet.boja }}>
       <header className={s.naslovnica}>
         <div>
           {onBack && <button type="button" className={s.natrag} onClick={onBack}>← Sva poglavlja</button>}
@@ -98,7 +100,7 @@ export default function Lekcija({ predmet, p, slike, boja, Znak, onBack, prev, n
           <p className={s.uvod}>{p.uvod}</p>
           <div className={s.napredak}><div className={s.traka} role="progressbar" aria-label="Napredak u poglavlju" aria-valuenow={post} aria-valuemin={0} aria-valuemax={100}><i style={{ width: post + '%' }} /></div><span>{post} %</span></div>
         </div>
-        {Znak && <div className={s.znak} aria-hidden="true"><Znak /></div>}
+        <Znak svg={predmet.znak} />
       </header>
 
       <div className={s.tabovi} role="tablist" aria-label="Dijelovi poglavlja" ref={vrh} onKeyDown={strelice}>
@@ -148,7 +150,7 @@ export default function Lekcija({ predmet, p, slike, boja, Znak, onBack, prev, n
         <button type="button" className={s.tihi} onClick={() => window.print()}>Ispiši sažetak</button>
         <fieldset className={s.kriteriji}>
           <legend>Mogu li ovo bez bilješki?</legend>
-          {p.ciljevi.map(([c], i) => <label key={c}><input type="checkbox" checked={Boolean(stanje['c:' + i])} onChange={e => spremi('c:' + i, e.target.checked)} /><span>{c}</span></label>)}
+          {p.ciljevi.map(([c], i) => <label key={c}><input type="checkbox" checked={Boolean(stanje['c:' + i])} onChange={e => spremi('c:' + i, e.target.checked)} /><span><T>{c}</T></span></label>)}
         </fieldset>
       </div>
 

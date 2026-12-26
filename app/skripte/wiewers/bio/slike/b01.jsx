@@ -1,25 +1,10 @@
 'use client'
 import { useState } from 'react'
-import s from './slike.module.css'
+import s from '../../lekcija/slike.module.css'
 
 // Autorski shematski crteži. Boje: zelena biljka, ružičasta životinja, plava voda, žuta energija.
 const Z = '#4ade80', TZ = '#15803d', R = '#fb7185', TR = '#9f1239', P = '#38bdf8', ZU = '#fbbf24', S = '#94a3b8', T = '#2dd4bf'
 const n = (k, f) => Array.from({ length: k }, (_, i) => f(i))
-
-export function Znak() {
-  return <svg viewBox="0 0 200 200">
-    <defs><clipPath id="bio-leca"><circle cx="86" cy="86" r="70" /></clipPath></defs>
-    <circle cx="86" cy="86" r="70" fill="#062a2a" />
-    <g clipPath="url(#bio-leca)">
-      {n(12, i => { const x = 20 + (i % 4) * 44 + (Math.floor(i / 4) % 2) * -20, y = 24 + Math.floor(i / 4) * 50
-        return <g key={i}><rect x={x} y={y} width="40" height="46" rx="8" fill="#0d4a40" stroke={Z} strokeWidth="2.5" />
-          <circle cx={x + 14} cy={y + 17} r="6" fill={T} />{n(3, j => <ellipse key={j} cx={x + 12 + j * 9} cy={y + 34 - (j % 2) * 6} rx="4.5" ry="3" fill={Z} />)}</g> })}
-    </g>
-    <circle cx="86" cy="86" r="70" fill="none" stroke={T} strokeWidth="8" />
-    <path d="M138 138 182 182" stroke={T} strokeWidth="15" strokeLinecap="round" />
-    <path d="M42 62a50 50 0 0 1 30-26" fill="none" stroke="#fff" strokeOpacity=".55" strokeWidth="5" strokeLinecap="round" />
-  </svg>
-}
 
 const hrast = (x, y, k = 1) => <g key={x + '-' + y} transform={`translate(${x} ${y}) scale(${k})`}>
   <path d="M-5 0-3-34h6L5 0z" fill="#92643a" /><circle cx="0" cy="-48" r="22" fill={TZ} /><circle cx="-16" cy="-38" r="14" fill="#16a34a" /><circle cx="16" cy="-38" r="14" fill="#16a34a" /></g>
@@ -167,4 +152,4 @@ function Kocka() {
   </div>
 }
 
-export const SLIKE = { zoom: Zoom, list: List, tkiva: Tkiva, kocka: Kocka }
+export default { zoom: Zoom, list: List, tkiva: Tkiva, kocka: Kocka }

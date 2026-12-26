@@ -11,7 +11,7 @@
 
 .naslovnica { display: grid; grid-template-columns: 1fr auto; gap: 32px; align-items: center; padding-bottom: 28px; }
 .znak { width: clamp(110px, 20vw, 210px); }
-.znak svg { width: 100%; display: block; }
+.znak img { width: 100%; display: block; }
 .natrag { background: none; border: 0; min-height: 44px; padding: 0; color: var(--muted) !important; font-size: 15px !important; }
 .oznaka { color: var(--a); font-weight: 600; font-size: 15px; }
 .uvod { max-width: 62ch; color: #c3d0e6; }

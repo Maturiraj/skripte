@@ -369,8 +369,8 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
       </details>
       
       <details class="ncvvo-detail">
-        <summary class="ncvvo-summary"><span class="ncvvo-num">12.</span>Siromašan rječnik (ponavljanje istih riječi)</summary>
-        <div class="ncvvo-body">Riječ „dobar" 8 puta u eseju. <strong>Rješenje:</strong> sinonimi (kvalitetan, izvrstan, vrijedan, izniman, vrhunski). Bogat rječnik = +bodovi za stil.</div>
+        <summary class="ncvvo-summary"><span class="ncvvo-num">12.</span>Neodređene riječi</summary>
+        <div class="ncvvo-body">Kad napišeš da je prizor „dobar”, preciziraj što u njemu djeluje. Primjerice, objasni kako kratke replike ubrzavaju sukob. Upotreba rječnika vrednuje se prema rasponu, točnosti i primjerenosti.</div>
       </details>
       
       <details class="ncvvo-detail">
@@ -489,10 +489,10 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
       </div>
       
       <div style="padding:14px;background:var(--ele);border:1px solid var(--bd);border-radius:var(--r1)">
-        <div class="cap-mono-gold">SINONIMI = STIL</div>
+        <div class="cap-mono-gold">PRECIZAN IZRAZ</div>
         <div style="font-family:var(--display);font-size:14px;font-weight:700;color:var(--gold);margin-bottom:8px">Bogat rječnik</div>
         <div style="font-size:12px;color:var(--t2);line-height:1.6">
-          Ne ponavljaj iste riječi. „Dobar" → kvalitetan, izvrstan, vrijedan. Sinonimi = +bodovi za stil.
+          Biraj riječ prema značenju. „Bitan” i „dovoljan” vode do različitih zaključaka. Kad se opet pozivaš na isti stilski postupak, zadrži njegov naziv.
         </div>
       </div>
       
@@ -592,10 +592,10 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
         Uvod postavlja <strong>kontekst djela</strong> i <strong>tezu interpretacije</strong>. Ne smije biti generički ili klišejski.
       </div>
       
-      <div class="ex-label-ok">✅ ŠTO TREBA UKLJUČITI</div>
+      <div class="ex-label-ok">✅ ŠTO POMAŽE DA UVOD BUDE JASAN</div>
       <ul class="list-mono-int">
         <li>Naslov djela + autor</li>
-        <li>Razdoblje / kontekst (1 rečenica)</li>
+        <li>Kontekst koji pomaže razumjeti polazno pitanje</li>
         <li>Žanr (roman, drama, pjesma)</li>
         <li>Glavna teza koju ćeš braniti</li>
       </ul>
@@ -615,15 +615,14 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
     <div class="pravilo-box">
       <div class="pravilo-header">📋 Struktura razrade</div>
       <div class="pravilo-desc">
-        Razrada je <strong>središnji dio eseja</strong>. Svaki paragraf = 1 glavna ideja + dokaz/citat + poveznica na temu.
+        U razradi objasni <strong>dva ili tri argumenta</strong> i potkrijepi ih pojedinostima iz ulomka i djela. Odlomke rasporedi prema polaznom pitanju i smjernicama.
       </div>
       
-      <div class="ex-label-ok">✅ TIPIČNI PARAGRAFI</div>
+      <div class="ex-label-ok">✅ GRAĐA ZA ARGUMENTE</div>
       <ul class="list-mono-int">
-        <li><strong>P1 — Tema i kontekst:</strong> što je glavna tema djela, kontekst nastanka</li>
-        <li><strong>P2 — Likovi:</strong> glavni likovi, njihova karakterizacija, motivacija</li>
-        <li><strong>P3 — Stil i jezik:</strong> stilske figure, jezični postupci, ritam</li>
-        <li><strong>P4 — Poruka:</strong> što djelo poručuje, univerzalnost</li>
+        <li>Poveži postupke likova s njihovim odnosima i razvojem sukoba.</li>
+        <li>Objasni kako jezični i stilski postupci oblikuju smisao ulomka i zašto je taj ulomak važan djelu.</li>
+        <li>Upotrijebi književnopovijesni kontekst ondje gdje pojašnjava tvoje tumačenje.</li>
       </ul>
       
       <div class="ex-label-blue">⚪ TRANZICIJE</div>
@@ -875,17 +874,17 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
     <div class="sec-hdr mt-32"><div class="sec-line"></div><div class="sec-badge">📋 Struktura raspravljačkog eseja</div><div class="sec-line"></div></div>
 
     <div class="pravilo-box">
-      <div class="pravilo-header">📋 4-dijelna struktura argumentacije</div>
+      <div class="pravilo-header">📋 Primjer plana rasprave</div>
       <div class="pravilo-desc">
-        Raspravljački esej slijedi klasičnu logiku: <strong>teza → argumenti za → moguće protuargumente → zaključak</strong>.
+        U ovoj vježbi najprije iznesi stav, obrazloži ga i razmotri prigovor. Zaključak oblikuj prema onome što argumenti pokazuju.
       </div>
       
       <div class="ex-label-ok">✅ STRUKTURA</div>
       <ul class="list-mono-int">
-        <li><strong>UVOD (50-70r):</strong> postavi pitanje + svoju TEZU (stav)</li>
-        <li><strong>ARGUMENTI ZA (~150r):</strong> 2-3 argumenta s primjerima/dokazima</li>
-        <li><strong>PROTUARGUMENTI (~100r):</strong> spomeni suprotne stavove, opovrgni ih</li>
-        <li><strong>ZAKLJUČAK (~80r):</strong> potvrdi tezu + univerzalna poruka</li>
+        <li><strong>Uvod</strong> Postavi pitanje i jasno iznesi svoje stajalište.</li>
+        <li><strong>Argumenti</strong> Objasni kako svaki dokaz podupire tvoju tvrdnju.</li>
+        <li><strong>Protuargument</strong> Vjerno iznesi prigovor i procijeni što on mijenja.</li>
+        <li><strong>Zaključak</strong> Sažmi do čega si došao i pokaži pod kojim uvjetima zaključak vrijedi.</li>
       </ul>
     </div>
 
@@ -919,7 +918,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
     <div class="pravilo-box">
       <div class="pravilo-header">📋 Tipovi dokaza</div>
       <div class="pravilo-desc">
-        Argumenti moraju biti <strong>potkrijepljeni dokazima</strong>: činjenicama, primjerima, statistikama, citatima.
+        Argument povezuje tvrdnju s dokazom. Odaberi relevantnu činjenicu, primjer, podatak ili citat i objasni kako podupire tvrdnju.
       </div>
       
       <div class="ex-label-ok">✅ TIPOVI DOKAZA</div>
@@ -944,7 +943,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
     <div class="pravilo-box">
       <div class="pravilo-header">📋 Zašto spomenuti protuargumente</div>
       <div class="pravilo-desc">
-        Spomenom suprotnih stavova <strong>jačaš svoj esej</strong> — pokazuješ da poznaješ obje strane. Onda ih opovrgneš svojim dokazima.
+        Vjerno iznesi ozbiljan prigovor pa objasni podupiru li tvoji dokazi odgovor na njega. Ako prigovor otkriva granicu tvoje tvrdnje, preciziraj uvjete pod kojima ona vrijedi.
       </div>
       
       <div class="ex-label-ok">✅ KAKO PISATI PROTUARGUMENTE</div>
@@ -1131,9 +1130,9 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
         <div class="cap-mono-gold">METODA 1: BLOK</div>
         <div style="font-family:var(--display);font-size:14px;font-weight:700;color:var(--gold);margin-bottom:8px">Djelo A → Djelo B</div>
         <div style="font-size:12.5px;color:var(--t2);line-height:1.6">
-          Prvo cijela analiza djela A, zatim cijela analiza djela B, na kraju usporedba u zaključku.<br><br>
+          Prvo obradi djelo A, a potom djelo B prema istim kriterijima. Pri obradi drugog djela uspostavi veze s prvim.<br><br>
           <strong>Plus:</strong> jednostavnije strukturirati.<br>
-          <strong>Minus:</strong> usporedba je tek na kraju, esej može djelovati nepovezano.
+          <strong>Minus:</strong> bez tih veza dva bloka mogu djelovati kao zasebne analize.
         </div>
       </div>
       
@@ -1141,7 +1140,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
         <div class="cap-mono-gold">METODA 2: PARALELNA ⭐</div>
         <div style="font-family:var(--display);font-size:14px;font-weight:700;color:var(--gold);margin-bottom:8px">Po kriteriju (preporučeno)</div>
         <div style="font-size:12.5px;color:var(--t2);line-height:1.6">
-          Po svakom kriteriju (tema, lik, stil) usporedi A i B u istom paragrafu.<br><br>
+          Za svaki zajednički kriterij poveži primjere iz obaju djela. Po potrebi razvij argument kroz više povezanih odlomaka.<br><br>
           <strong>Plus:</strong> jasna usporedba kroz cijeli esej.<br>
           <strong>Minus:</strong> traži veće poznavanje djela.
         </div>
@@ -1153,18 +1152,16 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
     <div class="sec-hdr mt-32"><div class="sec-line"></div><div class="sec-badge">📋 Struktura paralelne metode (preporučeno)</div><div class="sec-line"></div></div>
 
     <div class="pravilo-box">
-      <div class="pravilo-header">📋 4-dijelna struktura</div>
+      <div class="pravilo-header">📋 Uvod, razrada i zaključak</div>
       <div class="pravilo-desc">
-        Paralelna metoda usporedbe djela po kriterijima daje <strong>najbolju koherenciju</strong> i pokazuje dubinsko razumijevanje.
+        U paralelnoj metodi zajednički kriteriji povezuju tumačenja odabranih primjera iz obaju djela.
       </div>
       
       <div class="ex-label-ok">✅ STRUKTURA</div>
       <ul class="list-mono-int">
-        <li><strong>UVOD (50-70r):</strong> oba djela + autora + KRITERIJI usporedbe + teza</li>
-        <li><strong>P1 — TEMA (~80r):</strong> što obje djela tematiziraju, sličnosti/razlike</li>
-        <li><strong>P2 — LIKOVI (~80r):</strong> komparacija glavnih likova</li>
-        <li><strong>P3 — STIL (~80r):</strong> jezik, ritam, stilske figure</li>
-        <li><strong>ZAKLJUČAK (~80r):</strong> što usporedba otkriva o oba djela</li>
+        <li><strong>Uvod</strong> Predstavi djela i autore te iznesi tvrdnju koja odgovara na zajedničko pitanje.</li>
+        <li><strong>Razrada</strong> Usporedi primjere prema kriterijima potrebnima za odgovor. Primjerice, poveži ponašanje likova pa način na koji ga prikazuju pripovjedači.</li>
+        <li><strong>Zaključak</strong> Objasni što usporedba otkriva o obama djelima.</li>
       </ul>
     </div>
 
@@ -1382,7 +1379,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
       <div class="pravilo-box">
         <div class="cap-mono-gold">2. USPOREDBA ⭐</div>
         <div class="pravilo-header">Eksplicitno povezivanje</div>
-        <div class="pravilo-desc">Povezuje dvije stvari riječima „kao", „poput", „nalik".</div>
+        <div class="pravilo-desc">Izravno povezuje dvije pojave prema zajedničkoj osobini, primjerice riječima „kao”, „poput” ili „nalik”.</div>
         <div class="ex-label-ok">PRIMJER</div>
         <div style="font-family:var(--serif);font-size:13px;color:var(--t2);font-style:italic;line-height:1.5">„Stoji <strong>kao stijena</strong> pred valovima."</div>
       </div>
@@ -1390,7 +1387,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
       <div class="pravilo-box">
         <div class="cap-mono-gold">3. ANTITEZA ⭐</div>
         <div class="pravilo-header">Suprotstavljanje</div>
-        <div class="pravilo-desc">Suprotstavljanje dvaju suprotnih pojmova radi kontrasta.</div>
+        <div class="pravilo-desc">Stavlja suprotna značenja u isti iskaz kako bi naglasila razliku.</div>
         <div class="ex-label-ok">PRIMJER</div>
         <div style="font-family:var(--serif);font-size:13px;color:var(--t2);font-style:italic;line-height:1.5">„Ljubav i mržnja, <strong>život i smrt</strong>, idu zajedno."</div>
       </div>
@@ -1400,7 +1397,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
         <div class="pravilo-header">Postupno pojačavanje</div>
         <div class="pravilo-desc">Niz pojmova s rastućim ili opadajućim intenzitetom.</div>
         <div class="ex-label-ok">PRIMJER</div>
-        <div style="font-family:var(--serif);font-size:13px;color:var(--t2);font-style:italic;line-height:1.5">„Došao je, <strong>vidio, pobijedio</strong>."</div>
+        <div style="font-family:var(--serif);font-size:13px;color:var(--t2);font-style:italic;line-height:1.5">„<strong>Šapnuo je, progovorio, zavikao</strong>.” Jačina glasa postupno raste.</div>
       </div>
       
       <div class="pravilo-box">
@@ -1494,12 +1491,12 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
     </div>
 
     <!-- ─────────── BOGAT RJEČNIK ─────────── -->
-    <div class="sec-hdr mt-32"><div class="sec-line"></div><div class="sec-badge">📖 Bogat rječnik · sinonimi koji ti spasiti esej</div><div class="sec-line"></div></div>
+    <div class="sec-hdr mt-32"><div class="sec-line"></div><div class="sec-badge">📖 Precizan i primjeren rječnik</div><div class="sec-line"></div></div>
     
     <div class="pravilo-box">
-      <div class="pravilo-header">📋 Pravilo: ne ponavljaj iste riječi</div>
+      <div class="pravilo-header">📋 Odabir riječi prema kontekstu</div>
       <div class="pravilo-desc">
-        Ako u eseju riječ „dobar" koristiš 8 puta, gubiš bodove za stil. Koristi <strong>sinonime</strong>.
+        Katalog vrednuje raspon, primjerenost i točnost izraza te uporabu književnih pojmova. Srodna riječ može promijeniti smisao tvrdnje. Zadrži isti pojam kad govoriš o istom postupku.
       </div>
     </div>
 
@@ -1508,14 +1505,14 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
         <thead>
           <tr style="background:var(--ele);border-bottom:2px solid var(--gold)">
             <th class="tbl-cell" style="text-align:left;color:var(--gold);font-size:11px;width:120px">UOBIČAJENO</th>
-            <th class="tbl-cell" style="text-align:left;color:var(--gold);font-size:11px">SINONIMI ZA ESEJ</th>
+            <th class="tbl-cell" style="text-align:left;color:var(--gold);font-size:11px">MOGUĆE ZAMJENE PREMA KONTEKSTU</th>
           </tr>
         </thead>
         <tbody>
-          <tr class="tbl-row-bd"><td class="tbl-cell-bold">dobar</td><td class="tbl-cell">kvalitetan, izvrstan, vrijedan, izniman, vrhunski, plemenit, vrhunski</td></tr>
+          <tr class="tbl-row-bd"><td class="tbl-cell-bold">dobar</td><td class="tbl-cell">kvalitetan, izvrstan, vrijedan, izniman</td></tr>
           <tr class="tbl-row-bd"><td class="tbl-cell-bold">loš</td><td class="tbl-cell">manjkav, problematičan, sporan, opasan, štetan, nedovoljan</td></tr>
           <tr class="tbl-row-bd"><td class="tbl-cell-bold">mnogo</td><td class="tbl-cell">brojni, mnoštvo, niz, golem, znatan, izrazit</td></tr>
-          <tr class="tbl-row-bd"><td class="tbl-cell-bold">važno</td><td class="tbl-cell">presudno, ključno, neophodno, temeljno, bitno, esencijalno</td></tr>
+          <tr class="tbl-row-bd"><td class="tbl-cell-bold">važno</td><td class="tbl-cell">bitno, ključno, presudno (različita snaga izraza)</td></tr>
           <tr class="tbl-row-bd"><td class="tbl-cell-bold">mislim da</td><td class="tbl-cell">smatram, držim, vjerujem, uvjeren sam, čini mi se, držim za...</td></tr>
           <tr class="tbl-row-bd"><td class="tbl-cell-bold">pokazuje</td><td class="tbl-cell">otkriva, dokazuje, ilustrira, demonstrira, svjedoči, potvrđuje</td></tr>
           <tr class="tbl-row-bd"><td class="tbl-cell-bold">znači</td><td class="tbl-cell">predstavlja, simbolizira, označava, podrazumijeva, upućuje</td></tr>
@@ -1716,7 +1713,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
         <li><strong style="color:var(--red)">Citati u navodnicima</strong> — hrvatski „…” ne engleski "..."</li>
         <li><strong style="color:var(--red)">1 paragraf = 1 ideja</strong> + dokaz + tranzicija</li>
         <li><strong style="color:var(--red)">Tranzicije</strong> — Nadalje, S druge strane, Konačno...</li>
-        <li><strong style="color:var(--red)">Bogat rječnik</strong> — sinonimi, izbjegavanje ponavljanja</li>
+        <li><strong style="color:var(--red)">Bogat rječnik</strong> — precizan izraz i točni književni pojmovi</li>
         <li><strong style="color:var(--red)">Književni pojmovi</strong> — pravilno ih primijeni pri analizi ulomka</li>
         <li><strong style="color:var(--red)">Zaključak ≠ nove informacije</strong> — sintetizira, ne dodaje</li>
         <li><strong style="color:var(--red)">Bez klišeja</strong> — ne „od pamtivijeka", „svi znamo da"</li>
@@ -7028,16 +7025,16 @@ const POJM_DATA2 = [
   {kat:'sadrzaj', term:\`Poruka djela\`, def:\`Univerzalna ideja koju djelo prenosi čitatelju. Često se nalazi u zaključku eseja.\`, star:false},
   
   // STIL (10)
-  {kat:'stil', term:\`Stilska figura\`, def:\`Posebno oblikovani izraz radi slikovitosti ili emocionalne snage. Najjače: metafora, usporedba, antiteza.\`, star:true},
+  {kat:'stil', term:\`Stilska figura\`, def:\`Izraz oblikovan postupkom kao što su metafora, usporedba ili antiteza. Njegov učinak ovisi o kontekstu.\`, star:true},
   {kat:'stil', term:\`Metafora\`, def:\`Prijenos značenja prema sličnosti. U izrazu „more pitanja” prostranstvo mora dočarava brojnost pitanja.\`, star:true},
   {kat:'stil', term:\`Usporedba\`, def:\`Eksplicitno povezivanje dvaju pojmova s „kao", „poput". „Stoji kao stijena."\`, star:true},
   {kat:'stil', term:\`Antiteza\`, def:\`Suprotstavljanje pojmova radi kontrasta. „Život i smrt, ljubav i mržnja."\`, star:true},
-  {kat:'stil', term:\`Gradacija\`, def:\`Niz s rastućim ili opadajućim intenzitetom. „Došao, vidio, pobijedio."\`, star:true},
-  {kat:'stil', term:\`Sinonim\`, def:\`Riječ istog ili sličnog značenja. Kuhija u eseju jer izbjegava ponavljanja.\`, star:true},
+  {kat:'stil', term:\`Gradacija\`, def:\`Niz s rastućim ili opadajućim intenzitetom. U nizu „šapnuo je, progovorio, zavikao” raste jačina glasa.\`, star:true},
+  {kat:'stil', term:\`Sinonim\`, def:\`Riječ istog ili sličnog značenja. Pri zamjeni provjeri čuva li druga riječ nijansu izvornog izraza.\`, star:true},
   {kat:'stil', term:\`Epitet\`, def:\`Slikoviti pridjev. „Slavna Judita", „okrutni Holoferno".\`, star:false},
   {kat:'stil', term:\`Personifikacija\`, def:\`Davanje ljudskih osobina neživim stvarima. „Vjetar šapće."\`, star:false},
   {kat:'stil', term:\`Hiperbola\`, def:\`Pretjerivanje radi naglaska. „Čekao sam te cijelu vječnost."\`, star:false},
-  {kat:'stil', term:\`Klišej\`, def:\`Banalna, izlizana fraza koja gubi bodove. „Od pamtivijeka", „Svi znamo da".\`, star:true},
+  {kat:'stil', term:\`Klišej\`, def:\`Ustaljena, pretjerano općenita fraza. Primjerice, „od pamtivijeka” često ne kaže ništa o konkretnom djelu.\`, star:true},
   
   // PISMENOST (8)
   {kat:'pismenost', term:\`Pravopis\`, def:\`Pravila o pisanju riječi. Najčešće: spojeno/odvojeno, č/ć, đ/dž. Vidi H25.\`, star:true},
@@ -11607,52 +11604,52 @@ if(document.readyState === 'loading'){
 ${rasporedOpcija}
 const INTERP_QS = [
   // ━━━ INTERPRETACIJSKI (10) ━━━
-  {cat:'interp', q:\`Što je glavni cilj uvoda u interpretacijskom eseju?\`, opts:[\`Postaviti tezu i kontekst djela\`, \`Iznijeti zaključak\`], correct:0, e:\`Uvod uvodi djelo i iznosi središnju tvrdnju kao odgovor na polazno pitanje.\`},
-  {cat:'interp', q:\`Što treba sadržavati razrada?\`, opts:[\`Obrazložene argumente u smislenim odlomcima\`, \`Prepričavanje fabule bez veze s polaznim pitanjem\`], correct:0, e:\`Poveži analizu ulomka s djelom u cjelini i podupri središnju tvrdnju.\`},
-  {cat:'interp', q:\`Što čini DOBRU tezu interpretacijskog eseja?\`, opts:[\`Specifična tvrdnja o djelu\`, \`Životopis autora\`], correct:0, e:\`Teza mora biti specifična i branjiva — ne biografski podaci.\`},
-  {cat:'interp', q:\`Koji elementi se obrađuju u razradi?\`, opts:[\`Tema, likovi, stil, poruka\`, \`Životopis i nagrade autora\`], correct:0, e:\`Standardna razrada: P1 tema + kontekst, P2 likovi, P3 stil, P4 poruka.\`},
-  {cat:'interp', q:\`Što je „kontekst djela"?\`, opts:[\`Povijesno-kulturološko okruženje\`, \`Naslov djela\`], correct:0, e:\`Kontekst = razdoblje, kulturni kontekst, biografski podaci relevantni za djelo.\`},
-  {cat:'interp', q:\`Što NIJE u zaključku interpretacijskog eseja?\`, opts:[\`Nove informacije ili argumenti\`, \`Vraćanje na uvodnu tezu\`], correct:0, e:\`Zaključak SINTETIZIRA, NE iznosi nove informacije.\`},
-  {cat:'interp', q:\`Što je TIPIČNI pristup razradi karakterizacije lika?\`, opts:[\`Psihološka, socijalna, jezična analiza\`, \`Lista nagrada lika\`], correct:0, e:\`Karakterizacija obuhvaća više dimenzija lika.\`},
-  {cat:'interp', q:\`Što je „stilska analiza" u interpretacijskom eseju?\`, opts:[\`Pregled stilskih figura, jezičnih postupaka\`, \`Životopis autora\`], correct:0, e:\`Stilska analiza pokriva metafore, ritam, jezik djela.\`},
-  {cat:'interp', q:\`Što treba uključiti uvod?\`, opts:[\`Naslov djela + autor + razdoblje + teza\`, \`Sažetak cijelog eseja\`], correct:0, e:\`Uvod postavlja temelje, ne iznosi cijelu razradu.\`},
-  {cat:'interp', q:\`Što objašnjava učinak metafore „more pitanja”?\`, opts:[\`Slika prostranstva naglašava brojnost pitanja.\`, \`Svaka metafora ima isti učinak.\`], correct:0, e:\`Obrazloži vezu slike i značenja u konkretnom primjeru. Sam naziv figure nije dovoljan.\`},
+  {cat:'interp', q:\`Koji uvod izravno odgovara na pitanje kako prešućivanje sukoba oblikuje odnos likova?\`, opts:[\`Prešućivanje produbljuje nepovjerenje jer likovi tuđe postupke tumače bez razgovora.\`, \`U djelu su prikazani sukobi i složeni odnosi među likovima.\`], correct:0, e:\`Središnja tvrdnja objašnjava vezu između prešućivanja i nepovjerenja. U razradi tu vezu treba pokazati na pojedinostima iz ulomka i djela.\`},
+  {cat:'interp', q:\`Kako oblikovati odlomak o tome zašto lik odgađa odluku?\`, opts:[\`Iznesi razlog, potkrijepi ga pojedinošću iz teksta i objasni što ona pokazuje.\`, \`Prepričaj događaje u ulomku kronološki i u posljednjoj rečenici navedi da lik odgađa odluku.\`], correct:0, e:\`Odlomak razvija argument kad iz tekstualne pojedinosti izvede zaključak koji podupire središnju tvrdnju.\`},
+  {cat:'interp', q:\`Koja je tvrdnja jasniji odgovor na pitanje kako se u ulomku stvara napetost?\`, opts:[\`Sve kraće replike prekidaju razgovor i pokazuju kako likovi gube strpljenje.\`, \`U razgovoru se izmjenjuju duže i kraće replike, a središnja je tema sukob.\`], correct:0, e:\`Jasna tvrdnja imenuje postupak i tumači njegov učinak. Druga rečenica prepoznaje obilježja ulomka, ali ne objašnjava napetost.\`},
+  {cat:'interp', q:\`Kako odabrati i rasporediti odlomke razrade interpretacijskog eseja?\`, opts:[\`Rasporedi ih prema argumentima potrebnima za odgovor na polazno pitanje i smjernice.\`, \`Piši po jedan odlomak o temi, likovima, stilu i poruci bez obzira na polazno pitanje.\`], correct:0, e:\`Tema, likovi i stil mogu dati građu za argumente. Broj i raspored odlomaka prilagodi tvrdnji i dokazima.\`},
+  {cat:'interp', q:\`Kako smisleno povezati književnopovijesni kontekst s argumentom?\`, opts:[\`Objasni kako obilježje razdoblja pomaže razumjeti konkretan postupak u ulomku.\`, \`Navedi godinu objave i nekoliko drugih djela iz istog razdoblja.\`], correct:0, e:\`Kontekst daje argumentu smisao kad objasniš vezu između obilježja razdoblja i onoga što opažaš u tekstu.\`},
+  {cat:'interp', q:\`Što iz razrade prenijeti u zaključak interpretacijskog eseja?\`, opts:[\`Sintezu onoga što su argumenti pokazali o središnjoj tvrdnji.\`, \`Novi dokaz iz ulomka koji će prvi put potkrijepiti središnju tvrdnju.\`], correct:0, e:\`Zaključak povezuje uvide iz razrade u konačan odgovor na polazno pitanje. Novi dokaz razradi ondje gdje gradiš argument.\`},
+  {cat:'interp', q:\`Pripovjedač lika naziva hrabrim, a lik se u opasnosti povlači. Kako to upotrijebiti u argumentu?\`, opts:[\`Razmotri nesklad između opisa i postupka te ga poveži s razvojem lika.\`, \`Pozovi se samo na pripovjedačev opis, jer taj opis utvrđuje kakav je lik.\`], correct:0, e:\`Karakterizaciju oblikuju različiti podaci. Nesklad između izravnog opisa i postupka može biti važan dokaz koji treba protumačiti.\`},
+  {cat:'interp', q:\`Koja rečenica tumači stilsku ulogu kratkih rečenica u prizoru bijega?\`, opts:[\`Kratke rečenice ubrzavaju ritam prizora i prenose osjećaj da lik ima sve manje vremena.\`, \`U prizoru bijega pisac upotrebljava kratke rečenice i glagole kretanja.\`], correct:0, e:\`Stilska analiza povezuje način izražavanja s učincima u konkretnom prizoru. Popis postupaka tek je polazište.\`},
+  {cat:'interp', q:\`Kako možeš u uvodu smjestiti djelo u kontekst i iznijeti središnju tvrdnju?\`, opts:[\`Predstavi djelo i autora, izdvoji kontekst važan za pitanje pa iznesi svoj odgovor.\`, \`Predstavi djelo, zatim prepričaj završetak kako bi čitatelj unaprijed znao ishod radnje.\`], correct:0, e:\`Uvod uspostavlja okvir tumačenja. Središnja tvrdnja određuje što će razrada dokazivati.\`},
+  {cat:'interp', q:\`Što u izrazu „more pitanja” slika mora pridaje pitanjima?\`, opts:[\`Slika prostranstva naglašava njihovu brojnost.\`, \`Slika morske površine označuje da su sva pitanja slična.\`], correct:0, e:\`Zamisao velike površine prenosi se na količinu pitanja. Učinak opisujemo na temelju odabranog izraza.\`},
 
   // ━━━ RASPRAVLJAČKI (10) ━━━
-  {cat:'rasp', q:\`Što je TEZA raspravljačkog eseja?\`, opts:[\`Jasan stav koji se brani argumentima\`, \`Naslov eseja\`], correct:0, e:\`Teza = stav koji ćeš braniti argumentima. Mora biti jasna i branjiva.\`},
-  {cat:'rasp', q:\`Koja je 4-dijelna struktura raspravljačkog eseja?\`, opts:[\`Uvod → argumenti → protuargumenti → zaključak\`, \`Uvod → razrada → epilog → zaključak\`], correct:0, e:\`Klasična logika argumentacije: teza + dokazi + suprotni stavovi + sinteza.\`},
-  {cat:'rasp', q:\`Koji je TIP DOKAZA jaki argument?\`, opts:[\`Statistike i konkretni primjeri\`, \`„Mislim da..."\`], correct:0, e:\`Dokazi: činjenice, statistike, citati, logični lanac. Ne subjektivni dojmovi.\`},
-  {cat:'rasp', q:\`Zašto SPOMINJEŠ protuargumente?\`, opts:[\`Jača esej (pokazuje da poznaješ obje strane)\`, \`Da bi esej bio dulji\`], correct:0, e:\`Spomenom protuargumenata pokazuješ kompletnost — onda ih opovrgneš.\`},
-  {cat:'rasp', q:\`Što je LOŠA teza raspravljačkog eseja?\`, opts:[\`„Mislim da je to dobro i loše."\`, \`„Argumenti pokazuju da..."\`], correct:0, e:\`Loša teza je preopćenita ili kontradiktorna.\`},
-  {cat:'rasp', q:\`Koliko ARGUMENATA treba u razradi?\`, opts:[\`2-3 jaka argumenta s dokazima\`, \`1 argument detaljno objasnjen\`], correct:0, e:\`Dva ili tri dobro obrazložena argumenta daju prostor za razradu tvrdnje.\`},
-  {cat:'rasp', q:\`Što treba reći o suprotnim stavovima?\`, opts:[\`Spomeni ih i opovrgni dokazima\`, \`Ignoriraj ih\`], correct:0, e:\`Spomeni („Neki će reći da...") + opovrgni („No taj argument zanemaruje...").\`},
-  {cat:'rasp', q:\`Što je najvažnije u zaključku raspravljačkog eseja?\`, opts:[\`Potvrditi tezu + univerzalna poruka\`, \`Dodati novi argument\`], correct:0, e:\`Zaključak potvrđuje tezu nakon argumentacije + daje širu poruku.\`},
-  {cat:'rasp', q:\`Koja je NAJVEĆA greška raspravljačkog eseja?\`, opts:[\`Nemati jasan stav (balansirati bez zaključka)\`, \`Imati previše argumenata\`], correct:0, e:\`Raspravljački esej MORA imati stav. Bez teze nema bodova.\`},
-  {cat:'rasp', q:\`Što su DOBRE FRAZE za uvod argumenta?\`, opts:[\`„Prvo / Drugo / Treće..." + dokazi\`, \`„Mislim da..." + dojam\`], correct:0, e:\`Strukturirano nabrajanje + dokazi je profesionalno.\`},
+  {cat:'rasp', q:\`Koja je rečenica teza za raspravu o školskim čitaonicama?\`, opts:[\`Škola treba otvoriti čitaonicu nakon nastave kako bi učenici imali mirno mjesto za učenje.\`, \`Treba li škola otvoriti čitaonicu nakon nastave?\`], correct:0, e:\`Teza zauzima stajalište i iznosi razlog koji se može ispitati. Pitanje tek otvara raspravu.\`},
+  {cat:'rasp', q:\`Kako se može urediti raspravljačka vježba o uvođenju školskog vrta?\`, opts:[\`Iznesi stav, obrazloži ga, razmotri prigovor pa izvedi zaključak.\`, \`Iznesi dokaze, sažmi ih pa tek u zaključku prvi put reci što njima dokazuješ.\`], correct:0, e:\`Kad se stajalište zna od početka, čitatelj može pratiti kako ga argumenti podupiru i kako na njega utječu prigovori.\`},
+  {cat:'rasp', q:\`Kako podatak da čitaonica nakon nastave privlači učenike postaje dio argumenta?\`, opts:[\`Objasni kako posjećenost podupire tvrdnju da učenici trebaju prostor za učenje.\`, \`Navedi posjećenost i prijeđi na sljedeći podatak o broju knjiga.\`], correct:0, e:\`Podatak služi kao dokaz, a argument povezuje dokaz s tvrdnjom. Po potrebi provjeri tko dolazi i zašto.\`},
+  {cat:'rasp', q:\`Zašto razmotriti prigovor da produženo radno vrijeme čitaonice povećava troškove?\`, opts:[\`Omogućuje ti procijeniti trošak i obrazložiti pod kojim bi uvjetima prijedlog bio opravdan.\`, \`Dovoljno je navesti prigovor jer time dokazuješ da je stav drugih neutemeljen.\`], correct:0, e:\`Razmotriti prigovor znači ispitati njegovu snagu. Rezultat može biti odgovor na prigovor ili preciznije ograničenje vlastite teze.\`},
+  {cat:'rasp', q:\`Koja je teza neodređena u raspravi o mobitelima na nastavi?\`, opts:[\`Mobiteli na nastavi mogu biti korisni i štetni, ovisno o situaciji.\`, \`Tijekom samostalne provjere znanja mobiteli trebaju ostati spremljeni kako bi svi učenici radili u istim uvjetima.\`], correct:0, e:\`Prva tvrdnja ne navodi situacije ni kriterij za odluku. Teza može biti nijansirana kad jasno odredi kada ili za koga njezin zaključak vrijedi.\`},
+  {cat:'rasp', q:\`Kako procijeniti jesu li dva argumenta za otvaranje čitaonice dovoljna u ovoj vježbi?\`, opts:[\`Provjeri podupire li svaki različitu važnu stranu tvrdnje i ima li obrazloženje i vjerodostojan dokaz.\`, \`Provjeri jesu li oba argumenta dulja od uvoda i imaju li barem dva primjera.\`], correct:0, e:\`Dva ili tri argumenta mogu biti dobar okvir. Vrijednost razrade ovisi o relevantnosti, obrazloženju i dokazima.\`},
+  {cat:'rasp', q:\`Što učiniti ako prigovor pokaže da je tvoja teza preširoka?\`, opts:[\`Suziti tezu na uvjete u kojima je dokazi podupiru i objasniti zašto.\`, \`Zadržati istu tezu i dodati još jedan primjer u kojem ona vrijedi.\`], correct:0, e:\`Primjer potvrđuje da teza vrijedi u jednoj situaciji. Prigovor može pokazati zašto generalizacija još nije opravdana.\`},
+  {cat:'rasp', q:\`Kako zaključiti raspravu o uvođenju školske čitaonice?\`, opts:[\`Sažmi što argumenti pokazuju i izreci zaključak uz ograničenja do kojih si došao.\`, \`Uvedi novo pitanje o kućnim uvjetima za učenje koje dosad nisi razmatrao.\`], correct:0, e:\`Zaključak proizlazi iz dokaza i razmotrenih prigovora. Novo pitanje traži zasebnu razradu.\`},
+  {cat:'rasp', q:\`Što nije jasno ako tekst navodi dobre i loše strane prijedloga, a pisac ne iznese zaključak?\`, opts:[\`Koji sud pisac izvodi iz navedenih argumenata.\`, \`Koje je strane prijedloga pisac razmotrio.\`], correct:0, e:\`Čitatelj može pratiti opis prednosti i nedostataka, ali mora moći razumjeti i koji zaključak iz njih pisac izvodi.\`},
+  {cat:'rasp', q:\`Koji nastavak argumenta pokazuje zašto je podatak o posjećenosti važan?\`, opts:[\`Ako većina posjetitelja dolazi učiti, posjećenost upućuje na potrebu za mirnim prostorom.\`, \`Nadalje, posjećenost je još jedan važan razlog koji govori u prilog prijedlogu.\`], correct:0, e:\`Prva rečenica argumentu daje vezu između podatka i zaključka. Vezno sredstvo samo po sebi tu vezu ne uspostavlja.\`},
 
   // ━━━ USPOREDNA ANALIZA (10) ━━━
-  {cat:'usp', q:\`Što je glavni cilj usporedne analize?\`, opts:[\`Pokazati sličnosti i razlike + što usporedba znači\`, \`Opisati oba djela posebno\`], correct:0, e:\`Cilj nije samo nabrajanje — nego INTERPRETACIJA usporedbe.\`},
-  {cat:'usp', q:\`Koja je preporučena metoda usporedbe?\`, opts:[\`Paralelna (po kriterijima)\`, \`Blok (prvo cijeli A, zatim cijeli B)\`], correct:0, e:\`Paralelna metoda daje bolju koherenciju — usporedba kroz cijeli esej.\`},
-  {cat:'usp', q:\`Koji je TIPIČNI kriterij usporedbe?\`, opts:[\`Tema, likovi, stil, poruka\`, \`Naslov, godina, broj stranica\`], correct:0, e:\`Smisleni kriteriji: tema, lik, stil, poruka — književni elementi.\`},
-  {cat:'usp', q:\`Što je DOBRA teza komparativnog eseja?\`, opts:[\`„Iako oba djela tematiziraju X, pristupi se razlikuju u..."\`, \`„A i B su slični."\`], correct:0, e:\`Dobra teza specificira što usporedba ZNAČI, ne samo da postoji.\`},
-  {cat:'usp', q:\`Kako se prepoznaje paralelna usporedba?\`, opts:[\`U istom se odlomku razmatraju oba primjera prema jednom kriteriju.\`, \`Uvijek mora imati točno četiri odlomka.\`], correct:0, e:\`Broj odlomaka ovisi o argumentima. Prepoznatljivo je povezivanje primjera prema zajedničkome kriteriju.\`},
-  {cat:'usp', q:\`Što je MANA blok metode?\`, opts:[\`Usporedba je tek u zaključku — esej djeluje nepovezano\`, \`Usporedba se pojavljuje uz svaki kriterij\`], correct:0, e:\`Blok metoda razdvaja A i B do zaključka — slabija koherencija.\`},
-  {cat:'usp', q:\`Što treba zaključak komparativnog eseja?\`, opts:[\`Što usporedba otkriva o oba djela\`, \`Listu svih sličnosti\`], correct:0, e:\`Zaključak interpretira ŠTO usporedba znači, ne samo nabraja.\`},
-  {cat:'usp', q:\`Koji je „kriterij usporedbe"?\`, opts:[\`Aspekt po kojem se djela uspoređuju (npr. tema)\`, \`Naslov eseja\`], correct:0, e:\`Kriterij = aspekt: tema, lik, stil, poruka, kontekst.\`},
-  {cat:'usp', q:\`Što je LOŠA teza komparativnog eseja?\`, opts:[\`„A je bolji od B." (vrijednosno)\`, \`„Oba djela tematiziraju X iz različitih kuteva..."\`], correct:0, e:\`Vrijednosni sudovi nisu cilj — analiza je.\`},
-  {cat:'usp', q:\`Što treba uvod komparativnog eseja?\`, opts:[\`Oba djela + autor + kriteriji + teza\`, \`Samo prvo djelo\`], correct:0, e:\`Uvod predstavlja oba djela + jasno definira KRITERIJE usporedbe.\`},
+  {cat:'usp', q:\`Što usporedni esej treba napraviti s uočenom razlikom između dvaju likova?\`, opts:[\`Objasniti što razlika pokazuje o likovima ili o načinu na koji djela razvijaju zajedničku temu.\`, \`Navesti razliku i prijeći na novu osobinu likova.\`], correct:0, e:\`Usporedba daje tumačenje kad objasniš zašto je opažena razlika važna za odgovor na polazno pitanje.\`},
+  {cat:'usp', q:\`Kada je korisna paralelna usporedba po kriterijima?\`, opts:[\`Kad želiš pratiti kako oba djela oblikuju istu temu, zatim kako je razvijaju stilom.\`, \`Kad najprije želiš izložiti cijelo tumačenje jednoga djela, a tek potom tumačenje drugoga.\`], correct:0, e:\`Paralelna metoda okuplja primjere iz obaju djela prema zajedničkom kriteriju. Može uključivati nekoliko povezanih odlomaka.\`},
+  {cat:'usp', q:\`Koji kriterij odgovara pitanju kako radnja dvaju djela oblikuje usamljenost?\`, opts:[\`Način na koji susreti likova mijenjaju njihov osjećaj pripadanja.\`, \`Približno vrijeme nastanka i duljina obaju djela.\`], correct:0, e:\`Kriterij je koristan kad se pomoću njega može odgovoriti na postavljeno pitanje.\`},
+  {cat:'usp', q:\`Koja teza objašnjava značenje razlike između dvaju prikaza sukoba?\`, opts:[\`U prvom djelu svađa razjašnjava nesporazum, dok prešućivanje u drugom produbljuje nepovjerenje.\`, \`Oba djela prikazuju sukob, pri čemu se likovi različito ponašaju.\`], correct:0, e:\`Prva tvrdnja navodi postupke i njihove različite učinke. Možeš je potkrijepiti odabranim prizorima.\`},
+  {cat:'usp', q:\`U prvom dijelu razrade oba se djela povezuju prema odnosu likova, a u drugom prema pripovjedačevoj perspektivi. Kako je razrada organizirana?\`, opts:[\`Paralelno, prema zajedničkim kriterijima.\`, \`U blokovima, svako djelo u zasebnoj cjelini.\`], correct:0, e:\`Oba se djela razmatraju pri svakom kriteriju. Broj odlomaka određuje opseg argumenta.\`},
+  {cat:'usp', q:\`Kako spriječiti da dva bloka analize djeluju kao dva odvojena eseja?\`, opts:[\`U drugom bloku poveži nalaze s prvim djelom prema istim kriterijima.\`, \`U drugom bloku uzmi posve različite kriterije kako se nijedna tema ne bi ponovila.\`], correct:0, e:\`Blok metoda može biti povezana kad se analiza drugoga djela vraća na kriterije i nalaze iz prvoga.\`},
+  {cat:'usp', q:\`Što treba zaključak usporednoga eseja reći nakon analize dvaju različitih završetaka?\`, opts:[\`Što ti različiti završeci otkrivaju o zajedničkoj temi djela.\`, \`Koje su sve razlike dosad navedene, zajedno s još jednom neobrađenom razlikom.\`], correct:0, e:\`Zaključak sintetizira značenje usporedbe i odgovara na polazno pitanje.\`},
+  {cat:'usp', q:\`Kako precizirati preširok kriterij „stil” pri usporedbi prizora svađe?\`, opts:[\`Usporediti duljinu i ritam replika te objasniti njihov učinak na napetost u oba prizora.\`, \`Izdvojiti što više različitih jezičnih postupaka, bez zajedničkog pitanja za oba prizora.\`], correct:0, e:\`Uži kriterij omogućuje da iste vrste pojedinosti budu usporedive i da se objasni njihov učinak.\`},
+  {cat:'usp', q:\`Koja tvrdnja daje slabiju osnovu za usporedbu prikaza sukoba?\`, opts:[\`Prvi je prizor bolji jer se likovi više prepiru.\`, \`U prvom prizoru duge replike odgađaju rasplet, a u drugom kratke replike ubrzavaju sukob.\`], correct:0, e:\`Opći sud o tome što je bolje treba jasan kriterij i obrazložen učinak. Broj prepirki sam po sebi ne utvrđuje vrijednost prizora.\`},
+  {cat:'usp', q:\`Što u uvodu usporednog eseja povezuje predstavljanje djela s razradom?\`, opts:[\`Zajedničko pitanje ili kriterij uz tvrdnju koja najavljuje što usporedba pokazuje.\`, \`Dva zasebna sažetka radnje uz najavu da slijedi usporedba.\`], correct:0, e:\`Kriterij i tvrdnja daju svrhu tumačenju obaju primjera i omogućuju čitatelju da prati razradu.\`},
 
   // ━━━ STIL (10) ━━━
-  {cat:'stil', q:\`Koja stilska figura: „Život je more"?\`, opts:[\`Metafora\`, \`Usporedba\`], correct:0, e:\`Metafora = prenošenje značenja BEZ veznika „kao".\`},
-  {cat:'stil', q:\`Koja stilska figura: „Stoji kao stijena"?\`, opts:[\`Usporedba\`, \`Metafora\`], correct:0, e:\`Usporedba uvijek ima „kao", „poput", „nalik".\`},
-  {cat:'stil', q:\`Koja stilska figura: „Život i smrt, ljubav i mržnja"?\`, opts:[\`Antiteza\`, \`Asindeton\`], correct:0, e:\`Antiteza = suprotstavljanje suprotnosti.\`},
-  {cat:'stil', q:\`Koja stilska figura: „Došao, vidio, pobijedio"?\`, opts:[\`Gradacija\`, \`Anafora\`], correct:0, e:\`Gradacija = niz s rastućim intenzitetom.\`},
-  {cat:'stil', q:\`Što napraviti kad u ulomku uočiš stilsku figuru?\`, opts:[\`Objasniti njezinu ulogu u ulomku\`, \`Samo navesti njezin naziv\`], correct:0, e:\`Objasni učinak figure i poveži je s argumentom kojim obrazlažeš središnju tvrdnju.\`},
-  {cat:'stil', q:\`Što je glavni problem klišeja u eseju?\`, opts:[\`Gubi bodove za stil (banalnost)\`, \`Olakšava pisanje\`], correct:0, e:\`„Od pamtivijeka", „Svi znamo da" su klišeji koji gube bodove.\`},
-  {cat:'stil', q:\`Što je SINONIM za „važno"?\`, opts:[\`Presudno, ključno, neophodno\`, \`Veliko, debelo, široko\`], correct:0, e:\`Sinonimi su semantički bliske riječi, ne fizički atributi.\`},
-  {cat:'stil', q:\`Koja je TRANZICIJA za POSLJEDICU?\`, opts:[\`Stoga, zbog toga, posljedično\`, \`Nadalje, također, k tome\`], correct:0, e:\`Posljedica = stoga / zbog toga. Dodavanje = nadalje / također.\`},
-  {cat:'stil', q:\`Što je „bogat rječnik" u eseju?\`, opts:[\`Varijacija sinonima, izbjegavanje ponavljanja\`, \`Korištenje stranih riječi\`], correct:0, e:\`Bogat rječnik = sinonimi i izbjegavanje istih riječi 5+ puta.\`},
-  {cat:'stil', q:\`Koliko bodova prije ponderiranja nosi upotreba rječnika?\`, opts:[\`Do tri boda\`, \`Do šest bodova\`], correct:0, e:\`Svaka od pet sastavnica vrednuje se od nula do tri boda.\`},
+  {cat:'stil', q:\`Što se izražava metaforom „Život je more”?\`, opts:[\`Obilježja mora prenose se na predodžbu o životu.\`, \`More je stvarno mjesto zbivanja pa izraz doslovno opisuje gdje se živi.\`], correct:0, e:\`Izraz povezuje dva pojma prijenosom značenja. Kontekst može pokazati stavlja li naglasak na širinu, promjenjivost ili neku drugu značajku.\`},
+  {cat:'stil', q:\`Zašto u izrazu „Stoji kao stijena” prepoznajemo poredbu?\`, opts:[\`Način stajanja izravno se uspoređuje s postojanošću stijene.\`, \`Stijena je prikazana kao biće koje oponaša ljudsko ponašanje.\`], correct:0, e:\`Poredba otvoreno povezuje dvije pojave prema zajedničkoj osobini. U ovom izrazu veznik „kao” označuje tu vezu.\`},
+  {cat:'stil', q:\`Koja figura nastaje suprotstavljanjem pojmova unutar parova „život i smrt, ljubav i mržnja”?\`, opts:[\`Antiteza.\`, \`Gradacija.\`], correct:0, e:\`Unutar svakog para suprotstavljena su značenja. Gradaciju prepoznajemo prema rastu ili padu intenziteta.\`},
+  {cat:'stil', q:\`Koji je postupak u nizu „šapnuo je, progovorio, zavikao” ako promatramo jačinu glasa?\`, opts:[\`Gradacija.\`, \`Poredba.\`], correct:0, e:\`Radnje su poredane prema porastu jačine glasa. Običan vremenski slijed sam po sebi ne stvara gradaciju.\`},
+  {cat:'stil', q:\`Koja rečenica obrazlaže učinak ponavljanja riječi „čekam” u prizoru?\`, opts:[\`Ponavljanje riječi „čekam” usporava prizor i pojačava dojam da je lik zarobljen u iščekivanju.\`, \`Riječ „čekam” u prizoru se pojavljuje više puta i prepoznajemo ponavljanje.\`], correct:0, e:\`Prva rečenica nudi tumačenje postupka koje se može provjeriti prema kontekstu. Brojanje ponavljanja njegov je početak.\`},
+  {cat:'stil', q:\`Zašto „Od pamtivijeka ljudi osjećaju strah” slabo otvara esej o strahu jednoga lika?\`, opts:[\`Rečenica ostaje općenita i ne pokazuje što je posebno u iskustvu toga lika.\`, \`Rečenica iznosi previše pojedinosti o iskustvu toga lika već u prvoj rečenici.\`], correct:0, e:\`Kliše se može primijeniti na mnoga djela. Precizan uvod ulazi u konkretno pitanje i oblikuje središnju tvrdnju.\`},
+  {cat:'stil', q:\`Koja zamjena čuva smisao tvrdnje „Taj je prizor važan za razumijevanje završetka”?\`, opts:[\`Taj je prizor bitan za razumijevanje završetka.\`, \`Taj je prizor dovoljan za razumijevanje završetka.\`], correct:0, e:\`„Bitan” čuva procjenu važnosti. „Dovoljan” dodaje tvrdnju da drugih primjera ili objašnjenja ne trebamo.\`},
+  {cat:'stil', q:\`Koja riječ iskazuje posljedicu u rečenicama „Lik prešućuje pismo. ___ drugi likovi pogrešno tumače njegov odlazak”?\`, opts:[\`Stoga.\`, \`Nadalje.\`], correct:0, e:\`„Stoga” povezuje pogrešno tumačenje s prethodnim uzrokom. „Nadalje” najavljuje dodavanje.\`},
+  {cat:'stil', q:\`Kako pokazati širok i primjeren rječnik u interpretacijskom eseju?\`, opts:[\`Točno upotrebljavati književne pojmove i birati riječi koje precizno izražavaju tumačenje.\`, \`Svako ponavljanje stručnog pojma zamijeniti čim različitijim izrazom.\`], correct:0, e:\`Raspon, primjerenost i točnost odabira riječi vrednuju se zajedno. Ponovi stručni pojam kad se i dalje pozivaš na isti postupak.\`},
+  {cat:'stil', q:\`Koliko bodova prije ponderiranja nosi sastavnica upotrebe rječnika?\`, opts:[\`Do tri boda.\`, \`Do šest bodova.\`], correct:0, e:\`Svaka od pet sastavnica ima najviše tri boda. Zbroj svih pet sastavnica množi se s dva.\`},
 ];
 
 // ═══════════════════════════════════

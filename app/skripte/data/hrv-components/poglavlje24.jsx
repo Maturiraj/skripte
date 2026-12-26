@@ -5339,7 +5339,7 @@ const KVIZ_Q = [
   {q:\`Najarhaičnije hrvatsko narječje (sa starim slavenskim osobinama) je:\`, o:[\`kajkavsko\`,\`čakavsko\`,\`štokavsko\`,\`urbano zagrebačko\`], t:1, e:\`Čakavsko narječje, posebno na otocima, sačuvalo je najviše arhaičnih oblika.\`},
   {q:\`Razlika između narječja i dijalekta:\`, o:[\`isto su\`,\`narječje je veća jedinica, dijalekt manja unutar narječja\`,\`dijalekt je arhaičnije\`,\`narječje je urbano, dijalekt seoski\`], t:1, e:\`Narječje = velika jezična cjelina (npr. čakavsko). Dijalekt = manja jedinica unutar narječja (npr. srednjočakavski).\`},
   {q:\`Koliko štokavski ima dijalekata?\`, o:[\`3\`,\`5\`,\`6\`,\`7\`], t:3, e:\`Štokavsko narječje ima 7 dijalekata, najraznolikije je narječje.\`},
-  {q:\`UNESCO-ova zaštićena baština (kao narječje) je od 2015.:\`, o:[\`štokavski\`,\`kajkavski\`,\`čakavski\`,\`svi tri\`], t:1, e:\`Kajkavsko narječje je 2015. uvršteno u UNESCO-ovu listu nematerijalne baštine.\`},
+  {q:"Na što se odnosi oznaka „kjv”, registrirana 2015.?",o:["na štokavsko narječje", "na kajkavski književni jezik", "na čakavsko narječje", "na sva tri hrvatska narječja"],t:1,e:"IANA vodi oznaku „kjv” pod nazivom „Kaikavian Literary Language”. Riječ je o kodnoj oznaci književnog jezika."},
   
   // REFLEKSI JAT (8)
   {q:\`Riječ „mlijeko" je primjer kojeg refleksa „jat":\`, o:[\`ekavskog\`,\`ijekavskog\`,\`ikavskog\`,\`tipologijskog\`], t:1, e:\`„Mlijeko" = ijekavski refleks (hrvatski STANDARD).\`},
@@ -5348,8 +5348,8 @@ const KVIZ_Q = [
   {q:\`Hrvatski standardni jezik je:\`, o:[\`ekavski\`,\`ijekavski\`,\`ikavski\`,\`mješoviti\`], t:1, e:\`Hrvatski standard = (i)jekavski. Ovo je rezultat narodnog preporoda i Bečkog dogovora 1850.\`},
   {q:\`U riječi „lijep" — koji je refleks?\`, o:[\`ekavski\`,\`ijekavski\`,\`ikavski\`,\`fonemski\`], t:1, e:\`„Lijep" = ijekavski (hrv. standard). Ekavski bi bio „lep", ikavski „lip".\`},
   {q:\`Stari slavenski glas iz kojeg potječu refleksi e/ije/i je:\`, o:[\`stress\`,\`jat (ě)\`,\`shwa\`,\`umlaut\`], t:1, e:\`„Jat" (ě) je staroslavenski glas. Različito se reflektira u hrvatskim govorima.\`},
-  {q:\`Bečki dogovor 1850. godine donijeli su:\`, o:[\`hrvatski književnici\`,\`hrvatski + srpski književnici\`,\`samo Vuk Karadžić\`,\`Austrougarski car\`], t:1, e:\`Bečki dogovor 1850. — hrvatski (Mažuranić, Demeter) i srpski (Karadžić, Daničić) književnici. Štokavski (i)jekavski = osnova standarda.\`},
-  {q:\`Refleksi „jat" u istočnoj Slavoniji su:\`, o:[\`samo ijekavski\`,\`samo ekavski\`,\`mješoviti\`,\`samo ikavski\`], t:1, e:\`Istočna Slavonija (Srijem) tradicionalno ima ekavski refleks (vreme, mleko). Hrvatski govor s ekavskim refleksom!\`},
+  {q:"Koji je slovenski filolog među potpisnicima Bečkoga književnog dogovora iz 1850.?",o:["Jernej Kopitar", "Franc Miklošič", "Janez Vajkard Valvasor", "France Prešeren"],t:1,e:"Dogovor su potpisali hrvatski i srpski književnici te slovenski filolog Franc Miklošič."},
+  {q:"Ako je jat u nekom govoru dao „e” u primjeru „pena”, koji je to refleks?",o:["ijekavski", "ekavski", "ikavski", "nepromijenjeni jat"],t:1,e:"„Pena” je primjer ekavskoga refleksa jata u slavonskom dijalektu. Drugi govori toga dijalekta imaju i drukčije reflekse."},
   
   // KNJIŽEVNA DJELA (8)
   {q:\`Marulićeva „Judita" (1501.) napisana je:\`, o:[\`kajkavskim\`,\`čakavskim\`,\`štokavskim\`,\`latinskim\`], t:1, e:\`„Judita" = čakavska renesansa. Marulić, Split. „Otac hrvatske književnosti".\`},
@@ -5362,10 +5362,10 @@ const KVIZ_Q = [
   {q:\`Andrija Kačić Miošić („Razgovor ugodni") pripada:\`, o:[\`ijekavski\`,\`ekavski\`,\`ikavski\`,\`narodski\`], t:2, e:\`Kačić Miošić je iz Dalmacije, franjevac — ikavski. Pjevao je narodne pjesme.\`},
   
   // DIJALEKTI (4)
-  {q:\`Govor Brača i Hvara pripada kojem dijalektu?\`, o:[\`buzetski\`,\`srednjočakavski\`,\`zapadnobosanski\`,\`kajkavski\`], t:1, e:\`Brač i Hvar = srednjočakavski dijalekt. Najvažniji čakavski dijalekt književno (Marulić, Hektorović).\`},
+  {q:"Kojemu dijalektu pripada većina čakavskih govora Brača i Hvara?",o:["buzetskom", "južnočakavskom", "srednjočakavskom", "sjevernočakavskom"],t:1,e:"Uobičajena razdioba te ikavske čakavske govore svrstava u južnočakavski dijalekt. Na oba otoka postoje i lokalni štokavski govori."},
   {q:\`Zagreb i Zagorje pripadaju:\`, o:[\`turopoljsko-posavskom\`,\`zagorsko-međimurskom\`,\`oba (preklapanje)\`,\`štokavskom\`], t:2, e:\`Zagreb je u prijelaznom području između turopoljsko-posavskog i zagorsko-međimurskog. Urbani Zagreb ima miješani govor.\`},
-  {q:\`„Hercegovački govor" je osnova:\`, o:[\`kajkavskog standarda\`,\`čakavskog standarda\`,\`hrvatskog štokavskog standarda\`,\`bosanskog standarda\`], t:2, e:\`Istočnohercegovački dijalekt = osnova hrvatskog (i)jekavskog standarda.\`},
-  {q:\`Slavonski dijalekt je:\`, o:[\`isključivo ijekavski\`,\`isključivo ekavski\`,\`mješovit (e/ije)\`,\`ikavski\`], t:2, e:\`Slavonski dijalekt ima mješovit refleks: u istočnoj Slavoniji više ekavski, u zapadnoj ijekavski. Stari štokavski sustav.\`},
+  {q:"Koja je dijalektna osnovica hrvatskoga standardnog jezika?",o:["stariji kajkavski govori", "južnočakavski govori", "novoštokavski (i)jekavski govori", "novoštokavski ikavski govori"],t:2,e:"Standardni se hrvatski temelji na novoštokavskoj (i)jekavskoj osnovici, a oblikovao se dugotrajnim odabirom i normiranjem."},
+  {q:"Što vrijedi za reflekse jata u slavonskom dijalektu?",o:["svugdje je nastao (i)jekavski refleks", "svugdje je nastao ekavski refleks", "zabilježeno je više različitih refleksa", "svugdje je nastao ikavski refleks"],t:2,e:"U govorima slavonskoga dijalekta potvrđeni su ikavski, ekavski i (i)jekavski refleksi, njihove kombinacije i ponegdje sačuvani jat."},
 ];const CP_ITEMS=[
   'Razumijem razliku sintakse (odnosi među riječima) i morfologije (oblici riječi).',
   'Znam 4 razine jezičnih jedinica: riječ → sintagma → rečenica → tekst.',
@@ -5386,10 +5386,10 @@ const DIAG0_Q=[
   {q:'Riječ „mliko" pripada kojemu refleksu jat?',o:['ekavskom','ijekavskom','ikavskom','staroslavenskom'],t:2,e:'„Mliko" je ikavski refleks staroslavenskog „jat" (ě). Ikavski se govori u Dalmaciji, BiH i dijelu Slavonije.'},
   {q:'„Mlijeko" pripada kojemu refleksu?',o:['ekavskom','ijekavskom','ikavskom','dijalektalnom'],t:1,e:'„Mlijeko" je ijekavski refleks — STANDARD hrvatskoga jezika.'},
   {q:'Čakavsko narječje govori se u:',o:['Zagrebu i Varaždinu','primorskoj Hrvatskoj (Istra, Dalmacija, otoci)','Slavoniji','BiH'],t:1,e:'Čakavsko narječje govori se u Istri, Hrvatskom primorju, sjevernoj Dalmaciji i otocima (Krk, Hvar, Brač, Vis...).'},
-  {q:'Marko Marulić, „Judita" (1501.) napisana je:',o:['kajkavskim','čakavskim','štokavskim','staroslavenskim'],t:1,e:'Marulićeva Judita je čakavska — primjer rane hrvatske renesanse, prvi hrvatski roman u stihovima.'},
+  {q:"Kojim je narječjem Marko Marulić ispjevao „Juditu”?",o:["kajkavskim", "čakavskim", "štokavskim", "staroslavenskim"],t:1,e:"„Judita” je renesansni ep ispjevan na hrvatskom jeziku, na čakavskoj osnovi."},
   {q:'Krležine „Balade Petrice Kerempuha" napisane su:',o:['kajkavskim','čakavskim','štokavskim','svim trima'],t:0,e:'Balade su pisane kajkavskim narječjem — Krleža se okrenuo zavičajnom govoru za prikaz seljačkog života.'},
   {q:'Dijalekt je:',o:['isto što i narječje','manja jezična jedinica unutar narječja','samo razgovorni govor','zastario izraz'],t:1,e:'Dijalekt je manja jezična jedinica unutar narječja. Npr. čakavsko narječje ima 6 dijalekata.'},
-  {q:'Štokavsko (i)jekavsko narječje postaje hrvatski standard:',o:['1100. (Bašćanska ploča)','1604. (Kašićeva gramatika)','1830-1850-ih (preporod + Bečki dogovor)','1967. (Deklaracija)'],t:2,e:'Standard se uobličuje za vrijeme Hrvatskog narodnog preporoda (1830-1840-ih) i Bečkog dogovora (1850.) — odluka da književni jezik bude štokavski (i)jekavski.'},
+  {q:"U kojemu se pokretu 1830-ih i 1840-ih učvršćuje upotreba štokavske osnovice hrvatskoga književnog jezika?",o:["u baroku", "u doba Hrvatskoga kraljevstva", "u hrvatskome narodnom preporodu", "u doba Deklaracije iz 1967."],t:2,e:"Preporod je važna etapa u širenju štokavske osnovice. Oblikovanje i normiranje standardnoga jezika nastavilo se i nakon njega."},
 ];
 const TAB_NAMES=['Teorija','Rečenični članovi','Vrste rečenica','Složene rečenice','Pojmovnik','Sintaktički parser','Kviz','Referentna tablica'];
 function sw(n){

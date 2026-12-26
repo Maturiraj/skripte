@@ -101,7 +101,7 @@ function Oznaci({ v, onGotovo, slike }) {
   const brojevi = Object.keys(v.rjesenje)
   const tocnih = brojevi.filter(b => izbor[b] === v.rjesenje[b]).length
   return <>
-    <div className={s.slika}><Slika bezNaziva /></div>
+    <div className={s.slika}>{Slika ? <Slika bezNaziva /> : <p className={s.brojac}>Učitavam crtež…</p>}</div>
     <div className={s.oznake}>
       {brojevi.map(b => <label key={b} data-stanje={kraj ? (izbor[b] === v.rjesenje[b] ? 'tocno' : 'netocno') : undefined}>
         <b>{b}</b>

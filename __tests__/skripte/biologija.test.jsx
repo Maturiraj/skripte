@@ -67,8 +67,10 @@ describe.each(poglavlja)('%s: ispravnost zadataka', (_, m, p) => {
       expect(q.o[q.t], q.q).toBeTruthy()
       expect(q.exp.length, q.q).toBeGreaterThan(PUNO)
     }
-    // Točan odgovor nije stalno na istom mjestu.
-    expect(new Set(p.kviz.map(q => q.t)).size).toBe(4)
+    // Točni odgovori ravnomjerno su raspoređeni i ne odaju se duljinom.
+    for (const t of [0, 1, 2, 3]) expect(p.kviz.filter(q => q.t === t).length, 'ABCD'[t]).toBeGreaterThanOrEqual(2)
+    const najdulji = p.kviz.filter(q => q.o.every((o, i) => i === q.t || o.length < q.o[q.t].length))
+    expect(najdulji.length).toBeLessThanOrEqual(p.kviz.length / 2)
   })
 
   it('oznake, slike, skupine i računi upućuju na ono što postoji', () => {

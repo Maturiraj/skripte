@@ -47,7 +47,8 @@ export default async function Page({ searchParams }) {
   </main>
 }
 
-function Content({ subject, meta, html, modul, poglavlje }) {
+function Content({ subject, meta, html, modul, poglavlje, lekcija, predmet, Prikaz }) {
+  if (lekcija) return <Prikaz predmet={predmet} poglavlje={lekcija} />
   if (poglavlje) return <ChapterView subject={subject} module_={modul} chapter={poglavlje} allChapters={[poglavlje]} />
   const body = parse(html).querySelector('body')
   body?.querySelectorAll('script,style,noscript').forEach(el => el.remove())

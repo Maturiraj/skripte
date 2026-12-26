@@ -1,0 +1,176 @@
+// @autorski: zadatci i obrazloženja izvorni su i nisu službeni ispitni zadatci ni ključevi.
+const poglavlje = {
+  broj: 6,
+  oznaka: 'A06',
+  naslov: 'Konjunktiv II i uvjet',
+  uvod: 'Konjunktivom preterita (Konjunktiv II) govorimo o onome što nije stvarno: o željama, zamišljenim uvjetima i uljudnim molbama. Naučit ćeš tvoriti njegove oblike, razlikovati realne i irealne pogodbene rečenice, izreći zapovijed te modalnim glagolima pokazati koliko si siguran u ono što tvrdiš.',
+  trajanje: '60 min',
+
+  dijagnostika: [
+    { q: 'Ergänze: Wenn ich mehr Geld ___, würde ich eine lange Reise machen.', o: ['habe', 'hatte', 'hätte', 'haben'], t: 2, exp: 'Zavisni dio irealne pogodbe traži konjunktiv preterita: hätte. Hatte je indikativ preterita i nema prijeglas.', lekcija: 'l-oblici' },
+    { q: 'Welcher Satz drückt eine irreale Bedingung aus?', o: ['Wenn er Zeit hätte, käme er mit.', 'Wenn er Zeit hat, kommt er mit.', 'Als er Zeit hatte, kam er mit.', 'Weil er Zeit hat, kommt er mit.'], t: 0, exp: 'Hätte i käme su konjunktivi: on vremena nema pa ne dolazi. Ostale rečenice govore o stvarnom uvjetu, prošlom događaju ili uzroku.', lekcija: 'l-pogodbene' },
+    { q: 'Du bittest deinen Freund um Hilfe. Welcher Imperativ ist richtig?', o: ['Helfe mir bitte!', 'Hilf mir bitte!', 'Hilfst mir bitte!', 'Helft mir bitte!'], t: 1, exp: 'Jaki glagoli s promjenom e u i zadržavaju tu promjenu u imperativu za du, bez nastavka: hilf. Helft se obraća skupini.', lekcija: 'l-zapovijed' },
+    { q: 'Ergänze: Ich wünschte, ich ___ jetzt am Meer.', o: ['bin', 'war', 'sei', 'wäre'], t: 3, exp: 'Neostvarena želja u sadašnjosti izriče se konjunktivom preterita glagola sein: wäre.', lekcija: 'l-zapovijed' },
+    { q: 'Ina sagt: „Tom ___ krank sein, ich habe es nur von anderen gehört.“', o: ['will', 'muss', 'soll', 'darf'], t: 2, exp: 'Sollen u subjektivnoj uporabi prenosi tuđu tvrdnju. Will bi značilo da Tom to sam tvrdi, a muss da govornik sam zaključuje.', lekcija: 'l-vjerojatnost' },
+  ],
+
+  lekcije: [
+    {
+      id: 'l-oblici', naslov: 'Oblici konjunktiva preterita i würde + infinitiv', pokriva: ['NJEM-A-G18'],
+      blokovi: [
+        { p: 'Konjunktiv II tvori se od preteritne osnove i nastavaka **-e, -est, -e, -en, -et, -en**. Jaki glagoli pritom dobivaju prijeglas na a, o, u: kam → **käme**, flog → **flöge**, fuhr → **führe**. Ime „preterit“ odnosi se samo na oblik: značenje je sadašnje ili buduće.' },
+        { tablica: { naslov: 'Pomoćni i modalni glagoli', zaglavlje: ['Infinitiv', 'Präteritum', 'Konjunktiv II'], redci: [
+          ['sein', 'war', 'wäre'],
+          ['haben', 'hatte', 'hätte'],
+          ['werden', 'wurde', 'würde'],
+          ['können', 'konnte', 'könnte'],
+          ['müssen', 'musste', 'müsste'],
+          ['dürfen', 'durfte', 'dürfte'],
+          ['mögen', 'mochte', 'möchte'],
+          ['sollen', 'sollte', 'sollte'],
+          ['wollen', 'wollte', 'wollte'],
+        ] } },
+        { kljuc: ['würde + infinitiv', 'Kod slabih glagola konjunktiv je jednak preteritu (**ich fragte**), pa se radi jasnoće koristi **würde + infinitiv**: **Ich würde fragen.** Tako se u govoru izriče i većina jakih glagola. Uz **sein, haben** i modalne glagole obično stoji njihov vlastiti oblik: **ich wäre, ich hätte, ich könnte**.'] },
+        { p: 'Česti vlastiti oblici jakih i nepravilnih glagola: **käme, ginge, gäbe, wüsste, bliebe, fände**. Za prošlost služi **hätte** ili **wäre** + particip perfekta: **Ich hätte gefragt. Sie wäre gekommen.** S modalnim glagolom: **Du hättest anrufen können.**' },
+        { greske: ['**konnte** znači „mogao sam“ (prošlost), a **könnte** „mogao bih“.', '**sollte** i **wollte** nemaju prijeglas.', 'Za neostvarenu prošlost ne koristi se würde: **ich wäre gefahren**, a ne „ich würde gefahren sein“.'] },
+        { primjer: { id: 'pr-oblici', pokriva: ['NJEM-A-G18'], q: 'Setze in den Konjunktiv II: Er kommt früher und hat mehr Zeit.', koraci: ['Preterit glagola kommen je **kam**; s prijeglasom i nastavkom dobivamo **käme** (ili: würde kommen).', 'Preterit glagola haben je **hatte**; konjunktiv je **hätte**.'], odgovor: 'Er käme früher und hätte mehr Zeit.' } },
+        { provjera: { q: 'Ergänze höflich: ___ Sie mir bitte das Salz reichen?', o: ['Konnten', 'Könnten', 'Kanntet', 'Könntet'], t: 1, exp: 'Uljudna molba uz Sie traži konjunktiv II u 3. licu množine: könnten. Konnten je preterit, a könntet pripada obliku ihr.' } },
+      ],
+    },
+    {
+      id: 'l-pogodbene', naslov: 'Realne i irealne pogodbene rečenice', pokriva: ['NJEM-A-G19', 'NJEM-A-G18'],
+      blokovi: [
+        { p: 'Realna pogodba govori o uvjetu koji se može ispuniti i stoji u indikativu: **Wenn es morgen regnet, bleiben wir zu Hause.** Irealna govori o uvjetu koji nije ispunjen i stoji u konjunktivu II: **Wenn es jetzt regnete, blieben wir zu Hause.** (Ne pada kiša.)' },
+        { tablica: { naslov: 'Tri vrste uvjeta', zaglavlje: ['Vrsta', 'wenn-rečenica', 'Glavna rečenica'], redci: [
+          ['realna', 'Wenn ich Zeit habe,', 'besuche ich dich.'],
+          ['irealna, sadašnjost', 'Wenn ich Zeit hätte,', 'würde ich dich besuchen.'],
+          ['irealna, prošlost', 'Wenn ich Zeit gehabt hätte,', 'hätte ich dich besucht.'],
+        ] } },
+        { kljuc: ['Red riječi', 'U wenn-rečenici glagol je na kraju. Kad ona stoji prva, glavna rečenica počinje glagolom: **Wenn er käme, wäre ich froh.** Veznik se može izostaviti, a glagol tada dolazi na prvo mjesto: **Käme er, wäre ich froh.**'] },
+        { savjet: ['wenn ili falls', '**falls** znači „u slučaju da“ i naglašava da uvjet nije siguran: **Falls du Fragen hast, schreib mir.** Za jednokratni prošli događaj ne koristi se wenn, nego **als**, ali to je vremensko, a ne pogodbeno značenje.'] },
+        { greske: ['Poslije wenn glagol ne stoji na drugom mjestu: ne „Wenn ich hätte Zeit“.', 'Za prošli neostvareni uvjet nije dovoljno hätte + imenica: treba **particip perfekta** (gehabt hätte).'] },
+        { primjer: { id: 'pr-pogodbene', pokriva: ['NJEM-A-G19'], q: 'Bilde einen irrealen Bedingungssatz: Ich habe den Bus verpasst. Deshalb bin ich zu spät gekommen.', koraci: ['Obje su činjenice prošle, pa treba konjunktiv II prošlosti.', 'Uvjet niječemo u odnosu na stvarnost: **Wenn ich den Bus nicht verpasst hätte**.', 'Glagol kommen tvori perfekt sa sein, pa glavna rečenica ima **wäre ... gekommen** i počinje glagolom.'], odgovor: 'Wenn ich den Bus nicht verpasst hätte, wäre ich nicht zu spät gekommen.' } },
+        { provjera: { q: 'Ergänze: ___ ich an deiner Stelle, würde ich mit dem Lehrer sprechen.', o: ['Bin', 'Wenn', 'Wäre', 'War'], t: 2, exp: 'Veznik je izostavljen, pa konjunktiv stoji na prvom mjestu: Wäre ich an deiner Stelle. Uz wenn bi glagol morao stajati na kraju.' } },
+      ],
+    },
+    {
+      id: 'l-zapovijed', naslov: 'Imperativ, želja i zapovijed', pokriva: ['NJEM-A-G20'],
+      blokovi: [
+        { tablica: { naslov: 'Imperativ', zaglavlje: ['Glagol', 'du', 'ihr', 'Sie'], redci: [
+          ['kommen', 'Komm!', 'Kommt!', 'Kommen Sie!'],
+          ['lesen', 'Lies!', 'Lest!', 'Lesen Sie!'],
+          ['fahren', 'Fahr!', 'Fahrt!', 'Fahren Sie!'],
+          ['warten', 'Warte!', 'Wartet!', 'Warten Sie!'],
+          ['sein', 'Sei ruhig!', 'Seid ruhig!', 'Seien Sie ruhig!'],
+        ] } },
+        { p: 'U obliku za **du** nema zamjenice ni nastavka -st. Promjena **e → i(e)** ostaje (nimm, gib, lies), a prijeglas **a → ä** nestaje (fahr, schlaf). Za prijedlog koji uključuje govornika služi **Gehen wir!** ili **Lass uns gehen!**' },
+        { kljuc: ['Želja', 'Neostvarena želja: konjunktiv II uz **doch, nur, bloß**: **Wenn ich doch nur mehr Zeit hätte!** ili **Hätte ich doch mehr Zeit!** Za prošlost: **Wäre ich bloß früher aufgestanden!** Uljudnije: **Ich hätte gern einen Tee. Ich würde gern bleiben.**'] },
+        { p: 'Zapovijed se može izreći i bez imperativa: **Du sollst sofort kommen.** (netko drugi to traži), **Ihr müsst jetzt gehen.**, na natpisima infinitivom: **Bitte nicht rauchen.**, a kao uljudna molba: **Würden Sie bitte das Fenster schließen?**' },
+        { primjer: { id: 'pr-zapovijed', pokriva: ['NJEM-A-G20'], q: 'Sag es deinem Bruder: Er soll sein Zimmer aufräumen und nett sein.', koraci: ['Obraćamo se jednoj osobi s **du**.', 'aufräumen je rastavljiv: **Räum ... auf!**', 'sein ima poseban imperativ: **Sei**.'], odgovor: 'Räum dein Zimmer auf und sei nett!' } },
+        { provjera: { q: 'Zwei Kinder sind laut. Was sagst du?', o: ['Seid bitte leise!', 'Sei bitte leise!', 'Seien bitte leise!', 'Bist bitte leise!'], t: 0, exp: 'Dvoje djece oslovljavamo s ihr, a imperativ glagola sein za ihr je seid. Sei vrijedi za jednu osobu, a seien traži Sie.' } },
+      ],
+    },
+    {
+      id: 'l-vjerojatnost', naslov: 'Tvrdnja, naslućivanje i vjerojatnost', pokriva: ['NJEM-A-G21'],
+      blokovi: [
+        { p: 'Modalni glagoli ne izriču samo obvezu i mogućnost, nego i govornikovu procjenu: **Er muss zu Hause sein, das Licht brennt.** (Siguran sam da je kod kuće.)' },
+        { tablica: { naslov: 'Koliko je sigurno', zaglavlje: ['Oblik', 'Značenje', 'Primjer'], redci: [
+          ['muss', 'gotovo sigurno (zaključak)', 'Sie muss krank sein.'],
+          ['müsste', 'vrlo vjerojatno, ako je sve po očekivanju', 'Der Zug müsste bald da sein.'],
+          ['dürfte', 'vjerojatno', 'Er dürfte etwa fünfzig sein.'],
+          ['könnte', 'moguće', 'Es könnte heute schneien.'],
+          ['kann nicht', 'isključeno', 'Das kann nicht wahr sein.'],
+          ['soll', 'drugi tako kažu', 'Der Film soll sehr gut sein.'],
+          ['will', 'subjekt to sam tvrdi', 'Er will alles gesehen haben.'],
+        ] } },
+        { kljuc: ['Procjena o prošlosti', '**modalni glagol** + **particip perfekta** + **haben / sein**: **Sie muss den Zug verpasst haben.** (Sigurno je propustila vlak.) Usporedi: **Sie musste den Zug nehmen.** (Morala je ići vlakom.)'] },
+        { savjet: ['soll i will', 'Pitaj tko tvrdi. **Er soll reich sein** = ljudi kažu da je bogat. **Er will reich sein** može značiti da sam tvrdi da je bogat; uz infinitiv perfekta to je značenje jasno: **Er will reich gewesen sein.**'] },
+        { primjer: { id: 'pr-vjerojatnost', pokriva: ['NJEM-A-G21'], q: 'Drücke mit einem Modalverb aus: Man sagt, dass die Sängerin in Wien gewohnt hat.', koraci: ['Prenosimo tuđu tvrdnju, pa biramo **sollen**.', 'Radnja je prošla: particip **gewohnt** i infinitiv **haben**.'], odgovor: 'Die Sängerin soll in Wien gewohnt haben.' } },
+        { provjera: { q: 'Die Straße ist ganz nass. Es ___ in der Nacht geregnet haben, anders kann ich mir das nicht erklären.', o: ['soll', 'will', 'darf', 'muss'], t: 3, exp: 'Govornik iz vidljivog traga sam zaključuje i ne vidi drugo objašnjenje, pa stoji muss. Soll prenosi tuđe riječi, a will tvrdnju subjekta.' } },
+      ],
+    },
+  ],
+
+  kartice: [
+    ['Konjunktiv II', 'oblik za nestvarno: želje, zamišljene uvjete i uljudne molbe'],
+    ['wäre / hätte', 'bio bih / imao bih'],
+    ['käme / ginge', 'došao bih / išao bih'],
+    ['wüsste / gäbe', 'znao bih / dao bih'],
+    ['würde + Infinitiv', 'opisni oblik konjunktiva II, osobito za slabe glagole'],
+    ['hätte / wäre + Partizip II', 'konjunktiv II za prošlost'],
+    ['Du hättest fragen können.', 'Mogao si pitati.'],
+    ['falls', 'u slučaju da'],
+    ['an deiner Stelle', 'na tvome mjestu'],
+    ['Hätte ich doch Zeit!', 'Da barem imam vremena!'],
+    ['Sei! / Seid! / Seien Sie!', 'imperativ glagola sein'],
+    ['Lass uns gehen!', 'Hajdemo!'],
+    ['Er muss da sein.', 'Sigurno je ondje.'],
+    ['Er dürfte da sein.', 'Vjerojatno je ondje.'],
+    ['Er soll da sein.', 'Kažu da je ondje.'],
+    ['Er will da gewesen sein.', 'Tvrdi da je bio ondje.'],
+  ],
+
+  vjezbe: [
+    { id: 'v-oblici', vrsta: 'razvrstaj', naslov: 'Koji je to oblik?', pokriva: ['NJEM-A-G18'], q: 'Razvrstaj oblike.', skupine: ['Indikativ preterita', 'Konjunktiv II'], stavke: [
+      ['ich war', 0, 'War je preterit glagola sein, bez prijeglasa i nastavka -e.'],
+      ['ich wäre', 1, 'Prijeglas i nastavak -e označavaju konjunktiv.'],
+      ['er kam', 0, 'Kam je preteritna osnova glagola kommen.'],
+      ['er käme', 1, 'Od kam dobiva se käme.'],
+      ['wir hatten', 0, 'Hatten je preterit glagola haben.'],
+      ['wir müssten', 1, 'Müssten s prijeglasom znači morali bismo.'],
+      ['sie würde bleiben', 1, 'Würde + infinitiv je opisni konjunktiv II.'],
+    ] },
+    { id: 'v-pogodbe', vrsta: 'razvrstaj', naslov: 'Realno ili irealno', pokriva: ['NJEM-A-G19'], q: 'Razvrstaj pogodbene rečenice.', skupine: ['Realna', 'Irealna, sadašnjost', 'Irealna, prošlost'], stavke: [
+      ['Falls der Laden offen ist, kaufe ich Brot.', 0, 'Indikativ: uvjet se može ispuniti.'],
+      ['Wenn du übst, wirst du besser.', 0, 'Indikativ prezenta i futur govore o mogućem.'],
+      ['Wenn ich fliegen könnte, wäre ich schon dort.', 1, 'Könnte i wäre bez participa: zamišljena sadašnjost.'],
+      ['Hätte sie ein Auto, führe sie aufs Land.', 1, 'Konjunktiv II bez veznika; auta sada nema.'],
+      ['Wenn er gelernt hätte, hätte er bestanden.', 2, 'Hätte + particip: propušten uvjet u prošlosti.'],
+      ['Wäre ich früher gegangen, hätte ich sie getroffen.', 2, 'Wäre gegangen i hätte getroffen odnose se na prošlost.'],
+    ] },
+    { id: 'v-niz', vrsta: 'poredaj', naslov: 'Je li on u uredu?', pokriva: ['NJEM-A-G21'], q: 'Poredaj rečenice prema tome koliko je, po govorniku, vjerojatno da je on u uredu: od najmanje do najveće vjerojatnosti.', niz: ['Er kann unmöglich im Büro sein.', 'Er könnte im Büro sein.', 'Er dürfte im Büro sein.', 'Er muss im Büro sein.'], exp: 'Kann unmöglich isključuje, könnte dopušta mogućnost, dürfte izriče vjerojatnost, a muss gotovo siguran zaključak.' },
+    { id: 'v-procjena', vrsta: 'razvrstaj', naslov: 'Tko što tvrdi?', pokriva: ['NJEM-A-G21'], q: 'Razvrstaj rečenice prema značenju.', skupine: ['Govornikov zaključak ili nagađanje', 'Tuđa tvrdnja (kažu)', 'Tvrdnja samoga subjekta'], stavke: [
+      ['Sie muss sehr müde sein, sie gähnt dauernd.', 0, 'Muss uz vidljiv razlog izriče zaključak govornika.'],
+      ['Das dürfte ein Irrtum sein.', 0, 'Dürfte izriče govornikovu procjenu vjerojatnosti.'],
+      ['Der neue Nachbar soll Pilot sein.', 1, 'Soll prenosi ono što se priča.'],
+      ['Laut Gerüchten soll das Kino schließen.', 1, 'Glasine potvrđuju da je riječ o tuđoj tvrdnji.'],
+      ['Jan will den Schauspieler persönlich gekannt haben.', 2, 'Will + infinitiv perfekta: Jan to sam tvrdi.'],
+      ['Sie will nichts gehört haben, sagt sie selbst.', 2, 'Subjekt sam tvrdi da ništa nije čula.'],
+    ] },
+    { id: 'v-imperativ', vrsta: 'otvoreni', naslov: 'Pravila za stan', pokriva: ['NJEM-A-G20'], q: 'Du fährst weg und dein Freund passt auf die Wohnung auf. Schreib ihm vier Aufforderungen im Imperativ (du) und einen Wunsch.', kriteriji: ['Četiri imperativa u obliku za du, bez zamjenice.', 'Barem jedan rastavljivi ili jaki glagol s ispravnim oblikom.', 'Jedna želja ili uljudna molba u konjunktivu II.'], ogledni: 'Gieß bitte die Blumen! Füttere die Katze zweimal am Tag! Mach abends alle Fenster zu! Nimm die Post aus dem Briefkasten! Ich wünschte, ich könnte die Katze mitnehmen.' },
+    { id: 'v-zelje', vrsta: 'otvoreni', naslov: 'Kad bi bilo drukčije', pokriva: ['NJEM-A-G18', 'NJEM-A-G19', 'NJEM-A-G20'], q: 'Du hast eine Prüfung nicht bestanden. Schreib 40–60 Wörter: zwei irreale Bedingungssätze und einen Wunschsatz.', kriteriji: ['Dvije irealne pogodbe, barem jedna o prošlosti.', 'Jedna želja s doch, nur ili bloß.', 'Oblici konjunktiva II ispravni su, a duljina je 40–60 riječi.'], ogledni: 'Leider bin ich durchgefallen. Wenn ich früher angefangen hätte, hätte ich alles wiederholen können. Wenn ich jetzt nicht so enttäuscht wäre, würde ich sofort einen neuen Plan machen. Hätte ich doch nur weniger am Handy gesessen! Im Februar versuche ich es noch einmal und lerne jeden Tag.' },
+  ],
+
+  kviz: [
+    { q: 'Ergänze: Wenn ich du ___, würde ich das Angebot annehmen.', o: ['wäre', 'war', 'bin', 'sei'], t: 0, pokriva: ['NJEM-A-G18', 'NJEM-A-G19'], exp: 'Zamišljena situacija traži konjunktiv II glagola sein: wäre. Sei je konjunktiv I.' },
+    { q: 'Ergänze: Wenn du gestern angerufen ___, wäre ich gekommen.', o: ['hattest', 'hast', 'würdest', 'hättest'], t: 3, pokriva: ['NJEM-A-G19'], exp: 'Neostvareni uvjet u prošlosti ima particip i hättest. Hattest je indikativ i ne slaže se s wäre gekommen.' },
+    { q: 'Ergänze: Morgen ___ wir ins Freibad, falls die Sonne scheint.', o: ['gingen', 'gehen', 'gegangen', 'geht'], t: 1, pokriva: ['NJEM-A-G19'], exp: 'Uvjet je realan (scheint je indikativ), pa i glavna rečenica ima indikativ u 1. licu množine: gehen.' },
+    { q: 'Welcher Satz ist richtig?', o: ['Wenn ich hätte Zeit, ich käme.', 'Wenn ich Zeit hätte, ich käme.', 'Wenn ich Zeit hätte, käme ich.', 'Wenn hätte ich Zeit, käme ich.'], t: 2, pokriva: ['NJEM-A-G19'], exp: 'Glagol je na kraju wenn-rečenice, a glavna rečenica iza nje počinje glagolom.' },
+    { q: 'Ergänze höflich: ___ du mir kurz dein Wörterbuch leihen?', o: ['Würdest', 'Wurdest', 'Würdet', 'Wärest'], t: 0, pokriva: ['NJEM-A-G18', 'NJEM-A-G20'], exp: 'Uljudna molba glasi Würdest du ... leihen? Wurdest je preterit, a wärest pripada glagolu sein.' },
+    { q: 'Du sagst zu deiner Schwester:', o: ['Nehme den Schirm mit!', 'Nimmst den Schirm mit!', 'Nehmt den Schirm mit!', 'Nimm den Schirm mit!'], t: 3, pokriva: ['NJEM-A-G20'], exp: 'Jedna osoba koju oslovljavamo s du: nimm, s promjenom e u i i bez nastavka.' },
+    { q: 'Mir ist schlecht. Ergänze den Wunsch: ___ ich doch bloß nicht so viel Kuchen gegessen!', o: ['Habe', 'Hätte', 'Hatte', 'Wäre'], t: 1, pokriva: ['NJEM-A-G20', 'NJEM-A-G18'], exp: 'Žaljenje zbog prošlosti traži konjunktiv II, a essen tvori perfekt s haben: hätte.' },
+    { q: 'Ergänze: An seiner Stelle ___ ich mehr Sport treiben.', o: ['würden', 'wurde', 'würde', 'worden'], t: 2, pokriva: ['NJEM-A-G18'], exp: 'An seiner Stelle uvodi zamišljenu situaciju, pa stoji würde + infinitiv. Würden ne odgovara subjektu ich, a wurde je preterit.' },
+    { q: '„Man erzählt, dass Frau Berg sehr reich ist.“ Das bedeutet:', o: ['Frau Berg soll sehr reich sein.', 'Frau Berg will sehr reich sein.', 'Frau Berg muss sehr reich sein.', 'Frau Berg darf sehr reich sein.'], t: 0, pokriva: ['NJEM-A-G21'], exp: 'Prenesena tuđa tvrdnja izriče se glagolom sollen.' },
+    { q: 'Ergänze: Paul ist nicht ans Telefon gegangen. Ich bin sicher, er ___ geschlafen haben.', o: ['soll', 'will', 'darf', 'muss'], t: 3, pokriva: ['NJEM-A-G21'], exp: 'Siguran zaključak o prošlosti: muss + particip + haben.' },
+    { q: '„Er will den Unfall gesehen haben.“ Was bedeutet das?', o: ['Er möchte den Unfall sehen.', 'Er sagt, er habe ihn gesehen.', 'Er musste den Unfall sehen.', 'Er hat ihn sicher gesehen.'], t: 1, pokriva: ['NJEM-A-G21'], exp: 'Will + infinitiv perfekta prenosi tvrdnju samoga subjekta, a govornik za nju ne jamči.' },
+    { q: 'Ergänze: Ruf sie jetzt an. Sie ___ inzwischen zu Hause sein, aber ganz sicher bin ich nicht.', o: ['will', 'muss', 'dürfte', 'darf'], t: 2, pokriva: ['NJEM-A-G21'], exp: 'Dürfte izriče vjerojatnost bez potpune sigurnosti.' },
+  ],
+
+  sazetak: [
+    ['Oblici', 'Preteritna osnova, prijeglas kod jakih glagola i nastavci: wäre, hätte, käme, könnte.'],
+    ['würde + infinitiv', 'Uobičajen za slabe i većinu jakih glagola; sein, haben i modalni imaju vlastite oblike.'],
+    ['Pogodbe', 'Realna stoji u indikativu, irealna u konjunktivu II, a za prošlost uz hätte ili wäre i particip.'],
+    ['Želja', 'Wenn ... doch nur hätte! ili Hätte ich doch ...!'],
+    ['Imperativ', 'Komm! Kommt! Kommen Sie! Posebno: Sei! Seid! Seien Sie!'],
+    ['Procjena', 'muss, müsste, dürfte, könnte; soll prenosi tuđu, a will subjektovu tvrdnju.'],
+  ],
+
+  ciljevi: [
+    ['Znam tvoriti konjunktiv II i koristiti würde + infinitiv.', ['NJEM-A-G18']],
+    ['Znam razlikovati i tvoriti realne i irealne pogodbene rečenice.', ['NJEM-A-G19']],
+    ['Znam izreći želju, molbu i zapovijed te tvoriti imperativ.', ['NJEM-A-G20']],
+    ['Znam modalnim glagolima izreći tvrdnju, naslućivanje i vjerojatnost.', ['NJEM-A-G21']],
+  ],
+}
+
+export default poglavlje

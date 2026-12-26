@@ -13,7 +13,7 @@ export default function KemijaViewer({ subject, onBack }) {
       subject={{ ...subject, modules: chemistryModules }}
       onBack={onBack}
       kicker="Prirodoslovno"
-      tagline="Kompletna priprema za državnu maturu iz kemije. Temelji, reakcije, organska kemija i izračuni — od osnova do mature."
+      tagline="Počni s građom atoma, periodnim sustavom i kemijskim vezama. Uz lekcije riješi primjere i provjeri znanje u kvizu."
     />
   )
 }

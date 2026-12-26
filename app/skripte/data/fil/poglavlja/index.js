@@ -1,0 +1,11 @@
+import { spoji } from '../../../wiewers/lekcija/poglavlje'
+
+// Svako se poglavlje učitava tek kad ga učenik otvori.
+export const UCITAJ = {
+  'poglavlje-01': () => spoji(import('./f01')),
+  'poglavlje-02': () => spoji(import('./f02')),
+  'poglavlje-03': () => spoji(import('./f03')),
+  'poglavlje-04': () => spoji(import('./f04')),
+  'poglavlje-05': () => spoji(import('./f05')),
+  'poglavlje-06': () => spoji(import('./f06')),
+}

@@ -395,7 +395,7 @@ const kronologija = {
   sources: [
     {
       title: "Bilješka učenika (primjer za vježbu)",
-      text: "Tomislav je bio kralj u 10. stoljeću. Krešimir je vladao nakon što je Crkva podijeljena, a Zvonimir nakon Krešimira. Držislav je dobio kraljevske oznake prije 1000. godine.",
+      text: "Tomislav je vladao početkom 10. stoljeća. Krešimir je vladao nakon što je Crkva podijeljena, a Zvonimir nakon Krešimira. Držislav je dobio kraljevske oznake prije 1000. godine.",
       questions: [
         {
           q: "Koji je vladar prema bilješci drugi po redu?",

@@ -75,7 +75,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
       <input type="email" id="fb-email" class="modal-input" placeholder="tvoj@email.hr" autocomplete="email">
 
       <button type="submit" class="modal-submit" id="fb-submit" style="width:100%;margin-top:14px">Pošalji →</button>
-      <div class="modal-small" style="margin-top:10px">Tvoj e-mail čuvamo samo za odgovor. Ne šaljemo ništa drugo.</div>
+      <div class="modal-small" style="margin-top:10px">Poruka se šalje iz tvojeg programa za e-poštu na maturirajgreske@gmail.com.</div>
     </form>
   </div>
 </div>
@@ -153,32 +153,32 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
   <a class="sb-item" data-code="h27" href="/skripte/hrv/h27"><span class="sb-dot"></span>H27 · Školski esej</a>
   <a class="sb-item" data-code="h28" href="/skripte/hrv/h28"><span class="sb-dot"></span>H28 · Sažetak</a>
 
-  <!-- ══ DODATNO — obvezatna djela (deep-dive za esej 2026 + čitanje) ══ -->
+  <!-- ══ DODATNO — obvezatna djela (deep-dive za esej 2027 + čitanje) ══ -->
   <div class="sb-era sb-era-d">// Dodatno · obvezatna djela</div>
   <div class="sb-d-meta">Deep-dive za esej (30 bod) + čitanje (20 bod)</div>
 
   <a class="sb-item sb-d" data-code="d01" href="/skripte/hrv"><span class="sb-dot"></span>D01 · Sofoklo · Antigona</a>
-  <a class="sb-item sb-d" data-code="d02" data-star="2026" href="/skripte/hrv"><span class="sb-dot"></span>D02 · Petrarca · izbor</a>
-  <a class="sb-item sb-d" data-code="d03" href="/skripte/hrv"><span class="sb-dot"></span>D03 · Shakespeare · Hamlet</a>
-  <a class="sb-item sb-d" data-code="d04" data-star="2026" href="/skripte/hrv"><span class="sb-dot"></span>D04 · Calderón · Život je san</a>
+  <a class="sb-item sb-d" data-code="d02" href="/skripte/hrv"><span class="sb-dot"></span>D02 · Petrarca · izbor</a>
+  <a class="sb-item sb-d" data-code="d03" data-star="2027" href="/skripte/hrv"><span class="sb-dot"></span>D03 · Shakespeare · Hamlet</a>
+  <a class="sb-item sb-d" data-code="d04" href="/skripte/hrv"><span class="sb-dot"></span>D04 · Calderón · Život je san</a>
   <a class="sb-item sb-d" data-code="d05" href="/skripte/hrv"><span class="sb-dot"></span>D05 · Molière · Škrtac</a>
-  <a class="sb-item sb-d" data-code="d06" data-star="2026" href="/skripte/hrv"><span class="sb-dot"></span>D06 · Goethe · Werther</a>
-  <a class="sb-item sb-d" data-code="d07" href="/skripte/hrv"><span class="sb-dot"></span>D07 · Dostojevski · Zločin i kazna</a>
+  <a class="sb-item sb-d" data-code="d06" href="/skripte/hrv"><span class="sb-dot"></span>D06 · Goethe · Werther</a>
+  <a class="sb-item sb-d" data-code="d07" data-star="2027" href="/skripte/hrv"><span class="sb-dot"></span>D07 · Dostojevski · Zločin i kazna</a>
   <a class="sb-item sb-d" data-code="d08" href="/skripte/hrv"><span class="sb-dot"></span>D08 · Kafka · Preobražaj</a>
-  <a class="sb-item sb-d" data-code="d09" href="/skripte/hrv"><span class="sb-dot"></span>D09 · Camus · Stranac</a>
+  <a class="sb-item sb-d" data-code="d09" data-star="2027" href="/skripte/hrv"><span class="sb-dot"></span>D09 · Camus · Stranac</a>
   <a class="sb-item sb-d" data-code="d10" href="/skripte/hrv"><span class="sb-dot"></span>D10 · Baudelaire · Cvjetovi zla</a>
-  <a class="sb-item sb-d" data-code="d11" href="/skripte/hrv"><span class="sb-dot"></span>D11 · Držić · Novela od Stanca</a>
+  <a class="sb-item sb-d" data-code="d11" data-star="2027" href="/skripte/hrv"><span class="sb-dot"></span>D11 · Držić · Novela od Stanca</a>
   <a class="sb-item sb-d" data-code="d12" href="/skripte/hrv"><span class="sb-dot"></span>D12 · Marulić · Judita</a>
   <a class="sb-item sb-d" data-code="d13" href="/skripte/hrv"><span class="sb-dot"></span>D13 · Gundulić · Dubravka</a>
   <a class="sb-item sb-d" data-code="d14" href="/skripte/hrv"><span class="sb-dot"></span>D14 · Mažuranić · Smail-aga</a>
   <a class="sb-item sb-d" data-code="d15" href="/skripte/hrv"><span class="sb-dot"></span>D15 · Šenoa · Prijan Lovro</a>
-  <a class="sb-item sb-d" data-code="d16" data-star="2026" href="/skripte/hrv"><span class="sb-dot"></span>D16 · Novak · Posljednji Stipančići</a>
+  <a class="sb-item sb-d" data-code="d16" href="/skripte/hrv"><span class="sb-dot"></span>D16 · Novak · Posljednji Stipančići</a>
   <a class="sb-item sb-d" data-code="d17" href="/skripte/hrv"><span class="sb-dot"></span>D17 · Kranjčević · poezija</a>
-  <a class="sb-item sb-d" data-code="d18" href="/skripte/hrv"><span class="sb-dot"></span>D18 · Matoš · izbor</a>
+  <a class="sb-item sb-d" data-code="d18" data-star="2027" href="/skripte/hrv"><span class="sb-dot"></span>D18 · Matoš · izbor</a>
   <a class="sb-item sb-d" data-code="d19" href="/skripte/hrv"><span class="sb-dot"></span>D19 · Nazor · poezija</a>
-  <a class="sb-item sb-d" data-code="d20" href="/skripte/hrv"><span class="sb-dot"></span>D20 · Šimić · poezija</a>
-  <a class="sb-item sb-d" data-code="d21" data-star="2026" href="/skripte/hrv"><span class="sb-dot"></span>D21 · Krleža · Glembajevi</a>
-  <a class="sb-item sb-d" data-code="d22" data-star="2026" href="/skripte/hrv"><span class="sb-dot"></span>D22 · Marinković · Kiklop</a>
+  <a class="sb-item sb-d" data-code="d20" data-star="2027" href="/skripte/hrv"><span class="sb-dot"></span>D20 · Šimić · poezija</a>
+  <a class="sb-item sb-d" data-code="d21" href="/skripte/hrv"><span class="sb-dot"></span>D21 · Krleža · Glembajevi</a>
+  <a class="sb-item sb-d" data-code="d22" href="/skripte/hrv"><span class="sb-dot"></span>D22 · Marinković · Kiklop</a>
 
   <div class="sb-footer" id="sb-footer">
     <span id="sb-footer-pos">11 / 28</span> · <span id="sb-footer-title">stari hrv. pisci</span>
@@ -208,7 +208,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
         <div class="hero-chapter">H11 &nbsp;·&nbsp; Hrvatska književnost &nbsp;·&nbsp; Renesansa (15.–16. st.)</div>
         <h1 class="hero-title">Stari hrv. pisci<br><span>renesansa i petrarkizam</span></h1>
         <div class="hero-sub">
-          Hrvatska renesansa (15.–16. st.) nastaje pod utjecajem talijanske due blizine i trgovinskih veza — kulturna središta su <strong>Split, Hvar, Zadar i Dubrovnik</strong>. Ovo je doba „prvoga": <em>prvi hrv. ep, prvi hrv. roman, prva hrv. svjetovna drama, prvi hrv. pisac poznat van granica</em>. Ključna figura: <strong>Marin Držić</strong> (Novela od Stanca — <b>obvezatno 2026.</b>). Pojmovi: <em>petrarkizam, pastorala, humanizam, dvostruko rimovani dvanaesterac, začinjavci</em>.
+          Hrvatska renesansa (15.–16. st.) nastaje pod utjecajem talijanske due blizine i trgovinskih veza — kulturna središta su <strong>Split, Hvar, Zadar i Dubrovnik</strong>. Ovo je doba „prvoga": <em>prvi hrv. ep, prvi hrv. roman, prva hrv. svjetovna drama, prvi hrv. pisac poznat van granica</em>. Ključna figura: <strong>Marin Držić</strong> (Novela od Stanca — <b>obvezatno 2027.</b>). Pojmovi: <em>petrarkizam, pastorala, humanizam, dvostruko rimovani dvanaesterac, začinjavci</em>.
         </div>
         <div class="hero-progress" id="hero-progress" style="margin-bottom:14px;display:none">
           <div style="display:flex;justify-content:space-between;font-family:var(--mono);font-size:9px;color:var(--t3);letter-spacing:.5px;margin-bottom:5px">
@@ -221,7 +221,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
         </div>
         <div class="hero-chips">
           <span class="hchip br">▶ H11 renesansa</span>
-          <span class="hchip go">★ Novela od Stanca 2026</span>
+          <span class="hchip go">★ Novela od Stanca 2027</span>
           <span class="hchip te">📜 15.–16. st.</span>
           <span class="hchip pa">Split · Hvar · Dubrovnik</span>
         </div>
@@ -343,7 +343,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
           <div style="font-family:var(--display);font-size:10px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--bronze);margin-bottom:12px">⚡ MUST-KNOW — Minimalni set za maturu</div>
           <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;font-family:var(--serif);font-size:13px;color:var(--t2);line-height:1.5">
             <div><b style="color:var(--gold)">Marulić</b> · Split · 1450.–1524.<br>Judita 1501./1521. · 6 pjevanja · 2126 dvanaesteraca<br><em>Oloferno = Turci; Judita = Hrvatska</em></div>
-            <div><b style="color:var(--gold)">Marin Držić</b> · Dubrovnik · 1508.–1567.<br>Novela od Stanca 1550. · 1 čin 7 prizora<br><em>farsa · mlado vs staro · obvezatno 2026.</em></div>
+            <div><b style="color:var(--gold)">Marin Držić</b> · Dubrovnik · 1508.–1567.<br>Novela od Stanca 1550. · 1 čin 7 prizora<br><em>farsa · mlado vs staro · obvezatno 2027.</em></div>
             <div><b style="color:var(--gold)">Hektorović</b> · Hvar · 1487.–1572.<br>Ribanje 1556. · ep/putopis/ekloga/poslanica<br><em>bugarštice · realizam · Hvar→Brač→Šolta</em></div>
             <div><b style="color:var(--gold)">Zoranić</b> · Zadar · ~1508.–1543.<br>Planine ~1536./1569. · 24 poglavlja · proza+stih<br><em>Perivoj od Slave · rasuta bašćina · prvi hrv. roman</em></div>
             <div><b style="color:var(--gold)">Menčetić</b> · Dubrovnik · 1457.–1527.<br>Blažen čas i hip · I. gen. petrarkizma<br><em>svi stadiji ljubavi · dvostruki dvanaesterac</em></div>
@@ -451,7 +451,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
             <div class="tl-body">
               <div class="tl-year">1508.–1567.</div>
               <div class="tl-title">Marin Držić — „Vidra" — najveći hrv. dramaturg</div>
-              <div class="tl-desc">Dubrovnik. <em>Novela od Stanca</em> (1550.) — farsa, pokladna igra. <em>Dundo Maroje</em> (1551.) — najstarija hrv. prozna drama. <em>Skup</em> (1556.) — komedija po uzoru na Plauta. <strong>Obvezatno 2026.</strong></div>
+              <div class="tl-desc">Dubrovnik. <em>Novela od Stanca</em> (1550.) — farsa, pokladna igra. <em>Dundo Maroje</em> (1551.) — najstarija hrv. prozna drama. <em>Skup</em> (1556.) — komedija po uzoru na Plauta. <strong>Obvezatna je Novela od Stanca (2027.).</strong></div>
             </div>
           </div>
         </div>
@@ -753,7 +753,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
           <div class="cr"><div class="ck go" style="min-width:80px">PISAC</div><div class="cv"><b>Petar Hektorović</b> · Hvar · 1487.–1572.<br><em>Ribanje i ribarsko prigovaranje</em> (1556.) — ep/putopis/ekloga/poslanica. Zapisuje bugarštice i narodne pjesme. Put Hvar–Brač–Šolta.</div></div>
           <div class="cr"><div class="ck t" style="min-width:80px">PISAC</div><div class="cv"><b>Petar Zoranić</b> · Zadar · ~1508.–1543.<br><em>Planine</em> (nastale oko 1536., tisk. 1569.) — prvi hrv. roman. 24 poglavlja, mješavina proze i stiha. <em>Perivoj od Slave</em> — alegorija hrv. književnosti. Motiv „rasute bašćine".</div></div>
           <div class="cr"><div class="ck pa" style="min-width:80px">PISAC</div><div class="cv"><b>Hanibal Lucić</b> · Hvar · 1485.–1553.<br><em>Jur nijedna na svit vila</em> — lirika u osmercima, 10 strofa. <em>Robinja</em> (1530.) — prva hrv. svjetovna drama, 3 čina.</div></div>
-          <div class="cr"><div class="ck re" style="min-width:80px">PISAC</div><div class="cv"><b>Marin Držić</b> · Dubrovnik · 1508.–1567. · zvan „Vidra"<br><em>Novela od Stanca</em> (1550.) — farsa/pokladna igra, 1 čin 7 prizora, dvanaesterci. <em>Dundo Maroje</em> (1551.) — prozna komedija, 5 činova. <em>Skup</em> (1556.) — po Plautu. <strong>★ OBVEZATNO 2026.</strong></div></div>
+          <div class="cr"><div class="ck re" style="min-width:80px">PISAC</div><div class="cv"><b>Marin Držić</b> · Dubrovnik · 1508.–1567. · zvan „Vidra"<br><em>Novela od Stanca</em> (1550.) — farsa/pokladna igra, 1 čin 7 prizora, dvanaesterci. <em>Dundo Maroje</em> (1551.) — prozna komedija, 5 činova. <em>Skup</em> (1556.) — po Plautu. <strong>★ Obvezatna je Novela od Stanca (2027.).</strong></div></div>
         </div>
 
         <!-- SEC 05a — Književna središta -->
@@ -962,7 +962,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
           <div class="box-int-txt">
             <b>Čitanje književnog teksta:</b> Ulomak iz Novele od Stanca (obvezatno!), eventualno ulomak iz Judite ili Planina. 5 pitanja višestrukoga izbora — razumijevanje, preneseno značenje, stilska sredstva.<br>
             <b>Teorija i povijest književnosti:</b> Definicija petrarkizma, bugarštica, pastorala, farsa, dvostruki dvanaesterac. Tko je autor kojeg djela. Koje je književno razdoblje.<br>
-            <b>Školski esej:</b> Za 2026. esej NE može biti o Juditi (nije na popisu). Ali Novela od Stanca <em>nije</em> na popisu eseja — esej je o: Calderón, Goethe, Krleža, Marinković, Novak, Petrarca. H11 se može koristiti za <em>kontekstualizaciju</em> (usporedba s Marulićem ili Zoranićem unutar eseja o drugom djelu).
+            <b>Školski esej:</b> Novela od Stanca <strong>jest</strong> među šest djela za esej 2027. Judita nije. Ostala su djela: Stranac, Zločin i kazna, Matoševe novele, Hamlet i Šimićeva poezija. Marulića i Zoranića iz H11 možeš koristiti za <em>kontekstualizaciju</em> u eseju o Držiću.
           </div>
         </div>
 
@@ -1154,7 +1154,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
             </div>
           </details>
           <details class="scene">
-            <summary class="scene-sum"><div class="scene-num">D</div><div class="scene-ttl">Marin Držić — <em>Vidra · ★ obvezatno 2026.</em></div><div class="scene-meta">DUBROVNIK · 1508.–1567.</div></summary>
+            <summary class="scene-sum"><div class="scene-num">D</div><div class="scene-ttl">Marin Držić — <em>Vidra · ★ obvezatno 2027.</em></div><div class="scene-meta">DUBROVNIK · 1508.–1567.</div></summary>
             <div class="scene-body">
               <div class="scene-quote">Dubrovački komediograf (nadimak „Vidra"). Novela od Stanca (1550.): farsa, 1 čin, 7 prizora, dvanaesterci, ★ obvezatno. Dundo Maroje (1551.): najstarija hrv. prozna drama, 5 čin., kraj nedostaje (Kombol). Skup (1556.): po Plautovoj Aululariji. Kosmografska poslanica (1566.): tajna poruka Medicijima. Umire sam u Veneciji 1567.</div>
               <div class="scene-why"><b>Na prstu:</b> Dubrovnik · Vidra · Novela 1550. ★ · 1 čin 7 prizora · Dundo 1551. proza · Skup Plaut · Kosmografska · Venecija 1567.</div>
@@ -1229,7 +1229,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
           <div class="cr"><div class="ck pa">Lucić — Robinja + lirika</div><div class="cv">Robinja (1530.): prva hrv. drama s razrađenom radnjom, tema ropstva, moral. Jur nijedna: osmesterac, II. gen.</div><div class="cv">II. gen., osmesterac, prva hrv. drama, neoplatonizam</div></div>
           <div class="cr"><div class="ck g">Hektorović — Ribanje</div><div class="cv">Trodnevni putopis Hvar→Brač→Šolta. Bilježi bugarštice (Nikola Zet). Realizam ne alegorija. Ep+putopis+ekloga+poslanica.</div><div class="cv">Bugarštica, realizam, otium, Tvrdalj, Nikola Zet</div></div>
           <div class="cr"><div class="ck br">Zoranić — Planine</div><div class="cv">Prvi hrv. roman (~1536./1569.). Perivoj od Slave: Hrvatska vila = loše jabuke = loše stanje hrv. knj. Rasuta bašćina = domovina pod Turcima.</div><div class="cv">Perivoj od Slave, rasuta bašćina, književni manifest, alter ego</div></div>
-          <div class="cr"><div class="ck go">Marin Držić — Novela od Stanca ★</div><div class="cv">Farsa, 1 čin, 7 prizora, 1550. Poklade kao dramski uvjet. Stanec = naivni seljak. Bez moralne osude. ★ OBVEZATNO 2026.</div><div class="cv">Farsa, pokladna igra, komika situacije, dramska ironija, Vidra</div></div>
+          <div class="cr"><div class="ck go">Marin Držić — Novela od Stanca ★</div><div class="cv">Farsa, 1 čin, 7 prizora, 1550. Poklade kao dramski uvjet. Stanec = naivni seljak. Bez moralne osude. ★ OBVEZATNO 2027.</div><div class="cv">Farsa, pokladna igra, komika situacije, dramska ironija, Vidra</div></div>
           <div class="cr"><div class="ck t">Krnarutić — Vazetje Sigeta</div><div class="cv">Prvi hrv. povijesni ep (1584.). Opsada Sigeta 1566., Zrinski. Bez alegorije — direktni opis stvarnog događaja.</div><div class="cv">Povijesni ep, Nikola Šubić Zrinski, Siget 1566.</div></div>
         </div>
 
@@ -1480,7 +1480,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
            ════════════════════════ -->
       <div class="layer" id="l1" role="tabpanel" tabindex="0">
         <div class="tags">
-          <span class="pill p-go">★ Novela od Stanca 2026</span>
+          <span class="pill p-go">★ Novela od Stanca 2027</span>
           <span class="pill p-br">Marulić · Hektorović · Zoranić</span>
           <span class="pill p-t">petrarkisti · Lucić · Držić</span>
         </div>
@@ -1892,7 +1892,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
 
         <div class="box-signal">
           <div>
-            <div class="box-signal-lbl">✍ Za esej — Marin Držić ★ OBVEZATNO 2026.</div>
+            <div class="box-signal-lbl">✍ Za esej — Marin Držić ★ OBVEZATNO 2027.</div>
             <div class="box-signal-txt"><b>Teza 1:</b> „Pokladni kontekst je dramski uvjet — bez poklada nema farse." <b>Teza 2:</b> „Mlado pobjeđuje staro lukavošću, ne snagom." <b>Teza 3:</b> „Novela je socijalna dijagnoza Dubrovnika — bez moralne osude." <b>Ključni pojmovi:</b> farsa, pokladna igra, 1 čin 7 prizora, dvostruki dvanaesterac, komika situacije, dramska ironija, tipski likovi, commedia dell'arte. <b>Pazi:</b> Novela od Stanca je FARSA (1 čin), Dundo Maroje je KOMEDIJA (5 činova). Novela = stihovi; Dundo = proza.</div>
           </div>
         </div>
@@ -2011,7 +2011,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
         <div class="box-int">
           <div class="box-int-lbl">🏛️ Dundo Maroje — zašto je važan za maturu</div>
           <div class="box-int-txt">
-            Dundo Maroje nije obvezatno djelo 2026., ali je <strong>najstarija poznata hrvatska prozna drama</strong> i Držićevo najambicioznije djelo. Pitanja o njemu mogu se pojaviti u cjelini „Teorija i povijest književnosti". Ključno: <em>radnja u Rimu, prozni jezik, dva prologa, Kombolov završetak</em>.
+            Dundo Maroje nije obvezatno djelo 2027., ali je <strong>najstarija poznata hrvatska prozna drama</strong> i Držićevo najambicioznije djelo. Pitanja o njemu mogu se pojaviti u cjelini „Teorija i povijest književnosti". Ključno: <em>radnja u Rimu, prozni jezik, dva prologa, Kombolov završetak</em>.
           </div>
         </div>
 
@@ -2137,7 +2137,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
           <div class="box-key-txt" style="font-size:13px;line-height:1.9">
             <b>~1548.</b> <em>Tirena</em> — pastoralna drama u stihu; Pomet-družina. Izgubljen izvornik, rekonstrukcija.<br>
             <b>1548./1549.</b> <em>Pripovijes kako se Venere božica užeže u ljubav lijepoga Adona u komediju stavljena</em> — mitološka drama.<br>
-            <b>1550.</b> <em>Novela od Stanca</em> ★ — farsa, 1 čin, 7 prizora, dvanaesterci. <b>Obvezatno 2026.</b><br>
+            <b>1550.</b> <em>Novela od Stanca</em> ★ — farsa, 1 čin, 7 prizora, dvanaesterci. <b>Obvezatno 2027.</b><br>
             <b>1551.</b> <em>Dundo Maroje</em> — 2 prologa + 5 čin., proza. Njarnjas-družina. Kraj nedostaje (Kombol).<br>
             <b>1551.–1555.</b> <em>Mande</em> — izgubljena komedija. Isti likovi kao Dundo Maroje.<br>
             <b>1554.</b> <em>Arkulin</em> — komedija, sačuvana.<br>
@@ -2200,7 +2200,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
           <div class="bw-ico">⚠️</div>
           <div class="bw-body">
             <div class="bw-title">Robinja na maturi — što se pita</div>
-            <div class="bw-txt">Robinja nije obvezatno djelo za esej 2026. Ali može se pojaviti u: <b>(1)</b> teorijskom pitanju (<em>„Što je prva hrv. drama s razrađenom radnjom?"</em> — odgovor: Robinja, Lucić, 1530.). <b>(2)</b> usporednom pitanju (<em>„Usporedi Lucićevu i Držićevu dramu"</em>). <b>(3)</b> kontekstualnom eseju o turskoj opasnosti kao temi hrv. renesanse.</div>
+            <div class="bw-txt">Robinja nije obvezatno djelo za esej 2027. Ali može se pojaviti u: <b>(1)</b> teorijskom pitanju (<em>„Što je prva hrv. drama s razrađenom radnjom?"</em> — odgovor: Robinja, Lucić, 1530.). <b>(2)</b> usporednom pitanju (<em>„Usporedi Lucićevu i Držićevu dramu"</em>). <b>(3)</b> kontekstualnom eseju o turskoj opasnosti kao temi hrv. renesanse.</div>
           </div>
         </div>
 
@@ -2309,7 +2309,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
            ════════════════════════ -->
       <div class="layer" id="l2" role="tabpanel" tabindex="0">
         <div class="tags">
-          <span class="pill p-go">★ Novela od Stanca 2026</span>
+          <span class="pill p-go">★ Novela od Stanca 2027</span>
           <span class="pill p-br">6 teza</span>
           <span class="pill p-r">model uvoda</span>
           <span class="pill p-t">440+ riječi · brojač</span>
@@ -2399,7 +2399,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
         <div class="box-int">
           <div class="box-int-lbl">📖 Kad esejsko pitanje dođe iz Judite</div>
           <div class="box-int-txt">
-            Judita nije obvezatno djelo za esej 2026. (<em>esej se piše o: Calderón, Goethe, Krleža, Marinković, Novak, Petrarca</em>), ali može se pojaviti u <strong>pitanjima čitanja ili teorije književnosti</strong>. Ove teze korisne su i za usporedni argument u eseju kad pišeš o Držiću ili Zoraniću.
+            Judita nije među djelima za esej 2027. (<em>esej se piše o: Camus, Dostojevski, Držić, Matoš, Shakespeare, Šimić</em>), ali može se pojaviti u <strong>pitanjima čitanja ili teorije književnosti</strong>. Ove teze korisne su i za usporedni argument u eseju kad pišeš o Držiću ili Zoraniću.
           </div>
         </div>
 
@@ -2722,7 +2722,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
         <div class="box-int">
           <div class="box-int-lbl">📋 H11 kao kontekst za eseje o drugim djelima</div>
           <div class="box-int-txt">
-            Esej za maturu 2026. nije o Noveli od Stanca niti o Juditi direktno — ali hrv. renesansa može biti <strong>kontekstualni argument</strong> kad pišeš o djelima s popisa. Evo kako:
+            Novela od Stanca je među šest djela za esej 2027., pa o njoj možeš pisati izravno. Judita nije na tom popisu. Ostala djela hrv. renesanse mogu biti <strong>kontekstualni argument</strong>. Evo kako:
           </div>
         </div>
 
@@ -3384,7 +3384,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
   <!-- ══ MODULE FOOTER (v3.6) ══ -->
   <footer class="mod-foot" role="contentinfo">
     <div class="foot-line"><b>Maturiraj.hr</b> · Hrvatski · H11 Stari hrv. pisci — renesansa</div>
-    <div class="foot-line">Autorski sadržaj · Usklađeno s <a href="https://www.ncvvo.hr/ispitni-katalozi-za-drzavnu-maturu-2025-2026/" target="_blank" rel="noopener noreferrer">NCVVO</a> ispitnim katalogom · Ažurirano <time datetime="2026-04-18">travanj 2026.</time></div>
+    <div class="foot-line">Autorski sadržaj · Usklađeno s <a href="https://www.ncvvo.hr/ispitni-katalozi-za-drzavnu-maturu-2026-2027/" target="_blank" rel="noopener noreferrer">NCVVO</a> ispitnim katalogom · Ažurirano <time datetime="2026-12-26">prosinac 2026.</time></div>
     <div class="foot-line foot-feedback">
       <span class="foot-fb-q">Imaš prijedlog ili si uočio grešku?</span>
       <button type="button" class="foot-fb-btn" onclick="openFeedbackModal()">📝 Prijavi →</button>
@@ -3425,7 +3425,7 @@ body{font-family:var(--font);background:var(--bg);color:var(--t1);min-height:100
   .main{width:100%!important;max-width:100%!important;flex:1!important}
   display:none;position:fixed;top:6px;left:6px;z-index:300;
 .sb-overlay{display:none;position:fixed;inset:0;background:rgba(0,0,0,.75);z-index:150;backdrop-filter:blur(3px)}
-  content:'★ 2026';position:absolute;right:10px;
+  content:'★ 2027';position:absolute;right:10px;
   font-family:var(--mono);font-size:8px;font-weight:700;letter-spacing:.5px;
   color:var(--gold);background:var(--dim-go);border:1px solid var(--bd-go);
   border-radius:3px;padding:2px 5px;
@@ -3978,9 +3978,6 @@ const H11_PISCI_EMBED_FIX_CSS = `
 const STYLES_CSS = SHARED_LIT_CSS + '\n' + H11_TEORIJA_EMBED_FIX_CSS + '\n' + H11_PISCI_EMBED_FIX_CSS + '\n' + CHAPTER_CSS_DELTA;
 const SCRIPTS_JS = `/* ══ FORCE FRESH STATE ══ */
 
-/* ══ SUPABASE CONFIG ══ */
-var SUPABASE_URL = 'https://your-project.supabase.co';
-var SUPABASE_ANON_KEY = 'your-anon-key-here';
 
 var CURRENT_CHAPTER = {
   subject: 'hrvatski',
@@ -4013,10 +4010,10 @@ if(typeof window !== 'undefined'){
 }
 /* ══ COUNTDOWN — sljedeći maturalni rok ══
    Konfigurabilno: promijeni datum ovdje za različite sezone.
-   Ljetni rok 2026: 8. lipnja 2026 (približno — NCVVO objavljuje točan datum)
+   Ljetni rok 2027.: test i sažetak 16. lipnja, esej 17. lipnja (izvor: NCVVO)
 ═════════════════════════════════════════════ */
-var MATURA_NEXT = new Date('2026-06-08T08:00:00+02:00');
-var MATURA_LABEL = 'Ljetna matura 2026';
+var MATURA_NEXT = new Date((window.__MT_MATURA||{}).dan1||'2027-06-16T09:00:00+02:00');
+var MATURA_LABEL = 'Ljetna matura 2027';
 
 function daysToMatura(){
   var now = new Date();
@@ -4130,84 +4127,7 @@ function closeFeedbackModal(){
 }
 
 function submitFeedback(ev){
-  ev.preventDefault();
-  var msgEl = document.getElementById('fb-message');
-  var emailEl = document.getElementById('fb-email');
-  var btn = document.getElementById('fb-submit');
-  var fbMsg = document.getElementById('fb-msg');
-  var typeEl = document.querySelector('input[name="fb-type"]:checked');
-
-  var message = (msgEl && msgEl.value || '').trim();
-  var email = (emailEl && emailEl.value || '').trim().toLowerCase();
-  var feedbackType = (typeEl && typeEl.value) || 'general';
-
-  if(message.length < 3){
-    if(fbMsg){fbMsg.className='modal-msg show error'; fbMsg.textContent='✗ Poruka mora imati barem 3 znaka.'}
-    return false;
-  }
-  if(message.length > 5000){
-    if(fbMsg){fbMsg.className='modal-msg show error'; fbMsg.textContent='✗ Poruka ne smije biti dulja od 5000 znakova.'}
-    return false;
-  }
-  if(email && !/^[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}$/i.test(email)){
-    if(fbMsg){fbMsg.className='modal-msg show error'; fbMsg.textContent='✗ E-mail adresa nije valjana.'}
-    return false;
-  }
-
-  btn.disabled = true;
-  btn.textContent = 'Šaljem...';
-  if(fbMsg) fbMsg.className = 'modal-msg';
-
-  var payload = {
-    p_message: message,
-    p_feedback_type: feedbackType,
-    p_email: email || null,
-    p_subject: CURRENT_CHAPTER.subject,
-    p_chapter_code: CURRENT_CHAPTER.code,
-    p_tab_index: (function(){ try{ return JSON.parse(localStorage.getItem('mt.hrv.h11.tab') || '0') }catch(e){return 0} })(),
-    p_url: window.location.href,
-    p_viewport_width: window.innerWidth,
-    p_viewport_height: window.innerHeight
-  };
-
-  if(SUPABASE_URL.indexOf('your-project') >= 0){
-    setTimeout(function(){
-      if(fbMsg){fbMsg.className='modal-msg show success'; fbMsg.textContent='✓ Hvala! Poruka primljena.'}
-      var form = document.getElementById('fb-form');
-      if(form) form.style.display = 'none';
-      if(typeof track === 'function') track('feedback_submit', {type: feedbackType, offline: true}, 'engagement');
-      setTimeout(closeFeedbackModal, 2400);
-    }, 600);
-    return false;
-  }
-
-  fetch(SUPABASE_URL + '/rest/v1/rpc/submit_feedback', {
-    method: 'POST',
-    headers: {
-      'apikey': SUPABASE_ANON_KEY,
-      'Authorization': 'Bearer ' + SUPABASE_ANON_KEY,
-      'Content-Type': 'application/json'
-    },
-    body: JSON.stringify(payload)
-  }).then(function(r){ return r.json() }).then(function(res){
-    if(res && res.success){
-      if(fbMsg){fbMsg.className='modal-msg show success'; fbMsg.textContent='✓ '+(res.message || 'Hvala! Primili smo tvoju poruku.')}
-      var form = document.getElementById('fb-form');
-      if(form) form.style.display = 'none';
-      if(typeof track === 'function') track('feedback_submit', {type: feedbackType, has_email: !!email}, 'engagement');
-      setTimeout(closeFeedbackModal, 2400);
-    } else {
-      if(fbMsg){fbMsg.className='modal-msg show error'; fbMsg.textContent='✗ '+((res && res.message) || 'Nešto je pošlo krivo. Pokušaj ponovo ili pošalji e-mail direktno.')}
-      btn.disabled = false;
-      btn.textContent = 'Pošalji →';
-    }
-  }).catch(function(){
-    if(fbMsg){fbMsg.className='modal-msg show error'; fbMsg.textContent='✗ Greška u mreži. Pošalji e-mail na maturirajgreske@gmail.com'}
-    btn.disabled = false;
-    btn.textContent = 'Pošalji →';
-  });
-
-  return false;
+  return window.__mtSubmitFeedback(ev);
 }
 (function(){
   // Osiguraj čist početni state - sve osim l0 mora biti skriveno
@@ -5147,17 +5067,6 @@ function wcClear(){
   }
 
   /**
-   * Toggle tier (free → standard → pro → free)
-   * Koristi se u dev mode-u.
-   */
-  function toggleTier() {
-    const current = getTier();
-    const next = current === 'free' ? 'standard' : (current === 'standard' ? 'pro' : 'free');
-    setTier(next);
-    return next;
-  }
-
-  /**
    * Provjerava ima li korisnik feature.
    * @param {string} feature - npr 'ai_feedback', 'all_simulators'
    * @returns {boolean}
@@ -5372,10 +5281,6 @@ function wcClear(){
         
         <div class="mt-paywall-footer">
           <a href="/pretplata" class="mt-paywall-link">Vidi sve tier opcije →</a>
-          <span class="mt-paywall-divider">·</span>
-          <button type="button" class="mt-paywall-link mt-paywall-link-btn" onclick="MT.Tier.toggleTierDevMode()">
-            🧪 Dev: Toggle tier (trenutno: \${getTier().toUpperCase()})
-          </button>
         </div>
       </div>
     \`;
@@ -5395,19 +5300,8 @@ function wcClear(){
     }
   }
 
-  function subscribe(tier) {
-    // 🚨 PRODUCTION TODO: Stripe Checkout integration
-    alert(\`🚧 Pretplata u izradi.\\n\\nUskoro: Stripe Checkout za \${tier === 'pro' ? 'Pro 19,99€' : 'Standard 9,99€'}/mj\\n\\n(Mock: postavljen tier na \${tier.toUpperCase()})\`);
-    setTier(tier);
-    closePaywall();
-    location.reload();
-  }
-
-  function toggleTierDevMode() {
-    const next = toggleTier();
-    alert(\`🧪 Dev mode — tier postavljen na: \${next.toUpperCase()}\`);
-    closePaywall();
-    location.reload();
+  function subscribe() {
+    window.location.href = '/pretplata';
   }
 
   // ════════════════════════════════════════════════
@@ -5457,7 +5351,6 @@ function wcClear(){
     // Core
     getTier,
     setTier,
-    toggleTier,
     getTierConfig,
     
     // Features
@@ -5474,7 +5367,6 @@ function wcClear(){
     showPaywall,
     closePaywall,
     subscribe,
-    toggleTierDevMode,
     
     // UI
     injectSidebarBadge,

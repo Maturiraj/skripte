@@ -245,7 +245,7 @@ body::after{content:'';position:fixed;inset:0;background:radial-gradient(ellipse
     <div class="hero-chapter">S10 &nbsp;·&nbsp; Sustavi vjerovanja &nbsp;·&nbsp; Institucije</div>
     <div class="hero-title">Religija<br><span>i ideologija</span></div>
     <div class="hero-sub">Durkheim — sveto i profano. Marx — opijum za mase. Weber — protestantska etika. Sekularizacija. Crkva, sekta, denominacija, kult. 4 velike ideologije.</div>
-    <div class="hero-meta"><span class="hchip am">⏱ 28 min</span><span class="hchip vi">📊 ~5 bodova</span></div>
+    <div class="hero-meta"><span class="hchip am">⏱ 28 min</span></div>
     <div class="hero-progress-row">
       <div class="hero-ring"><svg viewBox="0 0 52 52"><circle cx="26" cy="26" r="22" fill="none" stroke="rgba(218,165,32,.12)" stroke-width="4"/><circle cx="26" cy="26" r="22" fill="none" stroke="url(#rg10)" stroke-width="4" stroke-linecap="round" stroke-dasharray="138.23" stroke-dashoffset="138.23" id="hero-ring-circle"/><defs><linearGradient id="rg10" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" style="stop-color:#8B6914"/><stop offset="100%" style="stop-color:#F0C040"/></linearGradient></defs></svg><div class="hero-ring-text" id="hero-ring-text">0%</div></div>
       <div><div style="font-family:var(--mono);font-size:10px;color:var(--t3)" id="hero-prog-lbl">0 / 8 tabova završeno</div><div class="pt" style="margin-top:4px"><div class="pb" id="hero-pb" style="width:0%"></div></div></div>

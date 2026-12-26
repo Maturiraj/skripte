@@ -245,7 +245,7 @@ body::after{content:'';position:fixed;inset:0;background:radial-gradient(ellipse
     <div class="hero-chapter">S07 &nbsp;·&nbsp; Područje 2.2 &nbsp;·&nbsp; Nejednakost</div>
     <div class="hero-title">Siromaštvo<br><span>i isključenost</span></div>
     <div class="hero-sub">Apsolutno i relativno siromaštvo. Townsend, Gans, Murray. Socijalna isključenost kao višedimenzionalni problem. Welfare state — tri modela.</div>
-    <div class="hero-meta"><span class="hchip am">⏱ 25 min</span><span class="hchip vi">📊 ~5 bodova</span></div>
+    <div class="hero-meta"><span class="hchip am">⏱ 25 min</span></div>
     <div class="hero-progress-row">
       <div class="hero-ring"><svg viewBox="0 0 52 52"><circle cx="26" cy="26" r="22" fill="none" stroke="rgba(218,165,32,.12)" stroke-width="4"/><circle cx="26" cy="26" r="22" fill="none" stroke="url(#rg7)" stroke-width="4" stroke-linecap="round" stroke-dasharray="138.23" stroke-dashoffset="138.23" id="hero-ring-circle"/><defs><linearGradient id="rg7" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" style="stop-color:#8B6914"/><stop offset="100%" style="stop-color:#F0C040"/></linearGradient></defs></svg><div class="hero-ring-text" id="hero-ring-text">0%</div></div>
       <div><div style="font-family:var(--mono);font-size:10px;color:var(--t3)" id="hero-prog-lbl">0 / 8 tabova završeno</div><div class="pt" style="margin-top:4px"><div class="pb" id="hero-pb" style="width:0%"></div></div></div>

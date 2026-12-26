@@ -280,7 +280,6 @@ body::after{content:'';position:fixed;inset:0;background:radial-gradient(ellipse
     <div class="hero-meta">
       <span class="hchip am">⏱ 30 min</span>
       
-      <span class="hchip vi">📊 ~6 bodova</span>
     </div>
     <div class="hero-progress-row">
       <div class="hero-ring" id="hero-ring">

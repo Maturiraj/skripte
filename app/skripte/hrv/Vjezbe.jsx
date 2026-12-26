@@ -1,8 +1,8 @@
 'use client'
 
+import { novele } from '../data/hrv-components/matosCitanje'
 import { useEffect, useRef, useState } from 'react'
 import Link from 'next/link'
-import { novele } from '../data/hrv-components/matosCitanje'
 import { katalogUrl } from '../data/hrv-components/hrvKatalog'
 import styles from './Vjezbe.module.css'
 

@@ -543,7 +543,7 @@ cout << ukupno << " " << k;`,
       },
     },
     {
-      q: 'Dizalo smije nositi najviše 400 kg ili najviše 6 osoba. Program učitava mase osoba jednu po jednu dok ukupna masa ne dosegne barem 400 kg ili dok ne uđe 6 osoba. Ispisuje broj osoba i masu najteže osobe.',
+      q: 'Pred dizalom se važu osobe jedna po jedna. Program učitava njihove mase dok ukupna masa ne dosegne barem 400 kg ili dok se ne izvaže 6 osoba. Ispisuje broj osoba i masu najteže osobe.',
       steps: [
         'Dva uvjeta završetka spojena s „ili”: masa >= 400 ili osoba == 6',
         'Uvjet petlje je suprotan: masa < 400 and osoba < 6',

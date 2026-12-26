@@ -56,7 +56,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
       <input type="email" id="fb-email" class="modal-input" placeholder="tvoj@email.hr" autocomplete="email">
 
       <button type="submit" class="modal-submit" id="fb-submit" style="width:100%;margin-top:14px">Pošalji →</button>
-      <div class="modal-small" style="margin-top:10px">Tvoj e-mail čuvamo samo za odgovor. Ne šaljemo ništa drugo.</div>
+      <div class="modal-small" style="margin-top:10px">Poruka se šalje iz tvojeg programa za e-poštu na maturirajgreske@gmail.com.</div>
     </form>
   </div>
 </div>
@@ -136,32 +136,32 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
   <a class="sb-item" aria-current="page" data-code="h27" href="/skripte/hrv/h27"><span class="sb-dot"></span>H27 · Školski esej</a>
   <a class="sb-item" data-code="h28" href="/skripte/hrv/h28"><span class="sb-dot"></span>H28 · Sažetak</a>
 
-  <!-- ══ DODATNO — obvezatna djela (deep-dive za esej 2026 + čitanje) ══ -->
+  <!-- ══ DODATNO — obvezatna djela (deep-dive za esej 2027 + čitanje) ══ -->
   <div class="sb-era sb-era-d">// Dodatno · obvezatna djela</div>
   <div class="sb-d-meta">Deep-dive za esej (30 bod) + čitanje (20 bod)</div>
 
   <a class="sb-item sb-d" data-code="d01" href="/skripte/hrv"><span class="sb-dot"></span>D01 · Sofoklo · Antigona</a>
-  <a class="sb-item sb-d" data-code="d02" data-star="2026" href="/skripte/hrv"><span class="sb-dot"></span>D02 · Petrarca · izbor</a>
-  <a class="sb-item sb-d" data-code="d03" href="/skripte/hrv"><span class="sb-dot"></span>D03 · Shakespeare · Hamlet</a>
-  <a class="sb-item sb-d" data-code="d04" data-star="2026" href="/skripte/hrv"><span class="sb-dot"></span>D04 · Calderón · Život je san</a>
+  <a class="sb-item sb-d" data-code="d02" href="/skripte/hrv"><span class="sb-dot"></span>D02 · Petrarca · izbor</a>
+  <a class="sb-item sb-d" data-code="d03" data-star="2027" href="/skripte/hrv"><span class="sb-dot"></span>D03 · Shakespeare · Hamlet</a>
+  <a class="sb-item sb-d" data-code="d04" href="/skripte/hrv"><span class="sb-dot"></span>D04 · Calderón · Život je san</a>
   <a class="sb-item sb-d" data-code="d05" href="/skripte/hrv"><span class="sb-dot"></span>D05 · Molière · Škrtac</a>
-  <a class="sb-item sb-d" data-code="d06" data-star="2026" href="/skripte/hrv"><span class="sb-dot"></span>D06 · Goethe · Werther</a>
-  <a class="sb-item sb-d" data-code="d07" href="/skripte/hrv"><span class="sb-dot"></span>D07 · Dostojevski · Zločin i kazna</a>
+  <a class="sb-item sb-d" data-code="d06" href="/skripte/hrv"><span class="sb-dot"></span>D06 · Goethe · Werther</a>
+  <a class="sb-item sb-d" data-code="d07" data-star="2027" href="/skripte/hrv"><span class="sb-dot"></span>D07 · Dostojevski · Zločin i kazna</a>
   <a class="sb-item sb-d" data-code="d08" href="/skripte/hrv"><span class="sb-dot"></span>D08 · Kafka · Preobražaj</a>
-  <a class="sb-item sb-d" data-code="d09" href="/skripte/hrv"><span class="sb-dot"></span>D09 · Camus · Stranac</a>
+  <a class="sb-item sb-d" data-code="d09" data-star="2027" href="/skripte/hrv"><span class="sb-dot"></span>D09 · Camus · Stranac</a>
   <a class="sb-item sb-d" data-code="d10" href="/skripte/hrv"><span class="sb-dot"></span>D10 · Baudelaire · Cvjetovi zla</a>
-  <a class="sb-item sb-d" data-code="d11" href="/skripte/hrv"><span class="sb-dot"></span>D11 · Držić · Novela od Stanca</a>
+  <a class="sb-item sb-d" data-code="d11" data-star="2027" href="/skripte/hrv"><span class="sb-dot"></span>D11 · Držić · Novela od Stanca</a>
   <a class="sb-item sb-d" data-code="d12" href="/skripte/hrv"><span class="sb-dot"></span>D12 · Marulić · Judita</a>
   <a class="sb-item sb-d" data-code="d13" href="/skripte/hrv"><span class="sb-dot"></span>D13 · Gundulić · Dubravka</a>
   <a class="sb-item sb-d" data-code="d14" href="/skripte/hrv"><span class="sb-dot"></span>D14 · Mažuranić · Smail-aga</a>
   <a class="sb-item sb-d" data-code="d15" href="/skripte/hrv"><span class="sb-dot"></span>D15 · Šenoa · Prijan Lovro</a>
-  <a class="sb-item sb-d" data-code="d16" data-star="2026" href="/skripte/hrv"><span class="sb-dot"></span>D16 · Novak · Posljednji Stipančići</a>
+  <a class="sb-item sb-d" data-code="d16" href="/skripte/hrv"><span class="sb-dot"></span>D16 · Novak · Posljednji Stipančići</a>
   <a class="sb-item sb-d" data-code="d17" href="/skripte/hrv"><span class="sb-dot"></span>D17 · Kranjčević · poezija</a>
-  <a class="sb-item sb-d" data-code="d18" href="/skripte/hrv"><span class="sb-dot"></span>D18 · Matoš · izbor</a>
+  <a class="sb-item sb-d" data-code="d18" data-star="2027" href="/skripte/hrv"><span class="sb-dot"></span>D18 · Matoš · izbor</a>
   <a class="sb-item sb-d" data-code="d19" href="/skripte/hrv"><span class="sb-dot"></span>D19 · Nazor · poezija</a>
-  <a class="sb-item sb-d" data-code="d20" href="/skripte/hrv"><span class="sb-dot"></span>D20 · Šimić · poezija</a>
-  <a class="sb-item sb-d" data-code="d21" data-star="2026" href="/skripte/hrv"><span class="sb-dot"></span>D21 · Krleža · Glembajevi</a>
-  <a class="sb-item sb-d" data-code="d22" data-star="2026" href="/skripte/hrv"><span class="sb-dot"></span>D22 · Marinković · Kiklop</a>
+  <a class="sb-item sb-d" data-code="d20" data-star="2027" href="/skripte/hrv"><span class="sb-dot"></span>D20 · Šimić · poezija</a>
+  <a class="sb-item sb-d" data-code="d21" href="/skripte/hrv"><span class="sb-dot"></span>D21 · Krleža · Glembajevi</a>
+  <a class="sb-item sb-d" data-code="d22" href="/skripte/hrv"><span class="sb-dot"></span>D22 · Marinković · Kiklop</a>
 
   <div class="sb-footer" id="sb-footer">
     <span id="sb-footer-pos">27 / 28</span> · <span id="sb-footer-title">školski esej</span>
@@ -186,7 +186,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
   <!-- COUNTDOWN + ACTIONS -->
   <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:20px">
     <div class="countdown" style="margin-bottom:0">
-      ⏳ Do ispita HRV: <strong id="cd-days">—</strong> dana &nbsp;<span style="font-size:9px;color:var(--t3)">(15. 6. 2026.)</span>
+      ⏳ Do ispita HRV: <strong id="cd-days">—</strong> dana &nbsp;<span style="font-size:9px;color:var(--t3)">(16. 6. 2027.)</span>
     </div>
     <button type="button" class="fcb" onclick="window.print()" style="font-size:10px" title="Print / PDF (Ctrl+P)">🖨 Print</button>
     <button type="button" class="fcb" onclick="navigator.share?navigator.share({title:'H27 · Školski esej',url:window.location.href}):navigator.clipboard.writeText(window.location.href)" style="font-size:10px" title="Podijeli">📤 Dijeli</button>
@@ -200,7 +200,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
     <div class="hero-chapter">H27 &nbsp;·&nbsp; Pisanje &nbsp;·&nbsp; Školski esej</div>
     <h1 class="hero-title">Školski esej<br><span>3 tipa · workspace · 30 tema · checklist</span></h1>
     <p class="hero-sub">
-      <strong>Sustavni vodič kroz školski esej za maturu.</strong> <em>Interpretativni esej</em> (~50% ispita, analiza jednog književnog djela), <em>raspravljački esej</em> (argumentacija i obrana stava), <em>usporedna analiza</em> (dva ili više djela). <strong>UKR formula</strong>: Uvod (50-70r) · Razrada (250-300r) · Zaključak (80-100r). <strong>Zlatno pravilo: 350-450 riječi</strong>, teza u uvodu, 1 paragraf = 1 ideja, revizija = 1 sat. <em>20 najčešćih grešaka</em>, <em>9 modelnih eseja</em>, <em>Workspace s 30 tema</em>, <em>25-stavki checklist</em>. <strong>🤖 AI feedback eseja — analiza po 4 kriterija + ocjena 1–5 (PRO).</strong>
+      <strong>Sustavni vodič kroz školski esej za maturu.</strong> Na maturi 2026./2027. piše se <em>interpretacijski esej</em> (analiza književnoga djela), koji uključuje i <em>usporedni esej</em>. <em>Raspravljački esej</em> ne piše se te godine; ovdje je za vježbu argumentacije. <strong>UKR formula</strong>: Uvod (60–80r) · Razrada (320–380r) · Zaključak (60–80r). <strong>Zlatno pravilo: najmanje 440 riječi</strong>, teza u uvodu, 1 paragraf = 1 ideja, revizija = 30 min. <em>20 najčešćih grešaka</em>, <em>9 modelnih eseja</em>, <em>Workspace s 30 tema</em>, <em>25-stavki checklist</em>. <strong>🤖 AI feedback eseja — analiza po 4 kriterija + ocjena 1–5 (PRO).</strong>
     </p>
     <div class="hero-chips">
         <span class="pill p-pa hchip">📖 Teorija + dijagnostika</span>
@@ -300,7 +300,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
     
     <div style="padding:14px 16px;background:rgba(224,82,82,.04);border:1px solid var(--bd);border-left:3px solid var(--red);border-radius:var(--r2);margin:14px 0">
       <div style="font-size:13px;line-height:1.6;color:var(--t2)">
-        <strong style="color:var(--red)">Esej je 40% maturalnih bodova.</strong> Najčešće greške nisu u sadržaju, nego u <strong>strukturi, koherenciji i stilu</strong>. Pogledaj prije pisanja prvog eseja.
+        <strong style="color:var(--red)">Esej nosi 30 od 110 bodova (27 %).</strong> Najčešće greške nisu u sadržaju, nego u <strong>strukturi, koherenciji i stilu</strong>. Pogledaj prije pisanja prvog eseja.
       </div>
     </div>
     
@@ -322,13 +322,13 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
       </details>
       
       <details class="ncvvo-detail">
-        <summary class="ncvvo-summary"><span class="ncvvo-num">4.</span>Premalo riječi (&lt;350) ⭐</summary>
-        <div class="ncvvo-body">Esej kraći od 350 riječi automatski gubi bodove (najmanje -2). <strong>Rješenje:</strong> stalno provjeri word count tijekom pisanja. Idealno: 380-430.</div>
+        <summary class="ncvvo-summary"><span class="ncvvo-num">4.</span>Premalo riječi (&lt;440) ⭐</summary>
+        <div class="ncvvo-body">Esej mora imati najmanje 440 riječi. Dopušteno je odstupanje od 10 %, a kraći esej (ispod 396) <strong>uopće se ne vrednuje</strong>. <strong>Rješenje:</strong> stalno provjeravaj broj riječi. Siguran cilj: 450–540.</div>
       </details>
       
       <details class="ncvvo-detail">
-        <summary class="ncvvo-summary"><span class="ncvvo-num">5.</span>Previše riječi (&gt;450) ⭐</summary>
-        <div class="ncvvo-body">Esej dulji od 450 riječi gubi bodove (-1 do -3). <strong>Rješenje:</strong> ne dodavaj „za svaki slučaj" — bolje je kratko i koncizno nego predugo.</div>
+        <summary class="ncvvo-summary"><span class="ncvvo-num">5.</span>Nepotrebno razvlačenje</summary>
+        <div class="ncvvo-body">Katalog ne propisuje gornju granicu, ali podatci koji nisu povezani sa zadatkom snižavaju ocjenu središnje tvrdnje. <strong>Rješenje:</strong> kad prijeđeš 440 riječi, dodaj samo ono što podupire tezu.</div>
       </details>
       
       <details class="ncvvo-detail">
@@ -421,23 +421,23 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
         <div class="cap-mono-gold">UVOD-RAZRADA-ZAKLJUČAK ⭐</div>
         <div style="font-family:var(--display);font-size:14px;font-weight:700;color:var(--gold);margin-bottom:8px">3-dijelna struktura</div>
         <div style="font-size:12px;color:var(--t2);line-height:1.6">
-          <strong>Uvod (50r) → Razrada (250r) → Zaključak (100r)</strong>. UKR formula radi za sva 3 tipa eseja.
+          <strong>Uvod (~70r) → Razrada (~350r) → Zaključak (~70r)</strong>. UKR formula radi za sva 3 tipa eseja.
         </div>
       </div>
       
       <div style="padding:14px;background:var(--ele);border:1px solid var(--bd);border-radius:var(--r1)">
-        <div class="cap-mono-gold">350-450 RIJEČI ⭐</div>
+        <div class="cap-mono-gold">NAJMANJE 440 RIJEČI ⭐</div>
         <div style="font-family:var(--display);font-size:14px;font-weight:700;color:var(--gold);margin-bottom:8px">Idealna duljina</div>
         <div style="font-size:12px;color:var(--t2);line-height:1.6">
-          Manje od 350 = penalizacija. Više od 450 = penalizacija. <strong>Sweet spot: 380-430.</strong>
+          Ispod 396 riječi esej se ne vrednuje. <strong>Siguran cilj: 450–540.</strong>
         </div>
       </div>
       
       <div style="padding:14px;background:var(--ele);border:1px solid var(--bd);border-radius:var(--r1)">
-        <div class="cap-mono-gold">3:1 PRAVILO VREMENA ⭐</div>
+        <div class="cap-mono-gold">160 MINUTA ⭐</div>
         <div style="font-family:var(--display);font-size:14px;font-weight:700;color:var(--gold);margin-bottom:8px">Pisanje vs revizija</div>
         <div style="font-size:12px;color:var(--t2);line-height:1.6">
-          <strong>3 sata pisanje + 1 sat revizija.</strong> Bez revizije gubiš pravopisne i interpunkcijske bodove.
+          <strong>20 min plan + 110 min pisanje + 30 min revizija.</strong> Bez revizije gubiš pravopisne i interpunkcijske bodove.
         </div>
       </div>
       
@@ -545,7 +545,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
     <div class="box-int">
       <div class="box-int-lbl">📚 Što je interpretativni esej</div>
       <div class="box-int-txt">
-        <strong>Analiza jednog književnog djela.</strong> Najčešći tip eseja na maturi (~50% slučajeva). Bavi se: temom, likovima, stilom, jezikom, porukom djela. Cilj: pokazati razumijevanje djela kroz <strong>vlastitu interpretaciju</strong> (s argumentima i citatima).
+        <strong>Analiza jednog književnog djela.</strong> Vrsta eseja koja se piše na maturi 2026./2027. Bavi se: temom, likovima, stilom, jezikom, porukom djela. Cilj: pokazati razumijevanje djela kroz <strong>vlastitu interpretaciju</strong> (s argumentima i citatima).
       </div>
     </div>
 
@@ -570,14 +570,14 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
       
       <div class="ex-label-ok">✅ STRUKTURA</div>
       <ul class="list-mono-int">
-        <li><strong>UVOD (50-70 riječi):</strong> kontekst djela + autor + teza interpretacije</li>
-        <li><strong>RAZRADA (250-300 riječi):</strong> 3-4 paragrafa s analizom (tema, likovi, stil, poruka)</li>
-        <li><strong>ZAKLJUČAK (80-100 riječi):</strong> sinteza + vraćanje na uvodnu tezu</li>
+        <li><strong>UVOD (60–80 riječi):</strong> kontekst djela + autor + teza interpretacije</li>
+        <li><strong>RAZRADA (320–380 riječi):</strong> 3-4 paragrafa s analizom (tema, likovi, stil, poruka)</li>
+        <li><strong>ZAKLJUČAK (60–80 riječi):</strong> sinteza + vraćanje na uvodnu tezu</li>
       </ul>
     </div>
 
     <!-- UVOD -->
-    <div class="sec-hdr mt-32"><div class="sec-line"></div><div class="sec-badge">1. UVOD · 50-70 riječi</div><div class="sec-line"></div></div>
+    <div class="sec-hdr mt-32"><div class="sec-line"></div><div class="sec-badge">1. UVOD · 60–80 riječi</div><div class="sec-line"></div></div>
     
     <div class="pravilo-box">
       <div class="pravilo-header">📋 Što sadrži uvod</div>
@@ -603,7 +603,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
     </div>
 
     <!-- RAZRADA -->
-    <div class="sec-hdr mt-32"><div class="sec-line"></div><div class="sec-badge">2. RAZRADA · 250-300 riječi (3-4 paragrafa) ⭐</div><div class="sec-line"></div></div>
+    <div class="sec-hdr mt-32"><div class="sec-line"></div><div class="sec-badge">2. RAZRADA · 320–380 riječi (3-4 paragrafa) ⭐</div><div class="sec-line"></div></div>
     
     <div class="pravilo-box">
       <div class="pravilo-header">📋 Struktura razrade</div>
@@ -629,7 +629,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
     </div>
 
     <!-- ZAKLJUČAK -->
-    <div class="sec-hdr mt-32"><div class="sec-line"></div><div class="sec-badge">3. ZAKLJUČAK · 80-100 riječi</div><div class="sec-line"></div></div>
+    <div class="sec-hdr mt-32"><div class="sec-line"></div><div class="sec-badge">3. ZAKLJUČAK · 60–80 riječi</div><div class="sec-line"></div></div>
     
     <div class="pravilo-box">
       <div class="pravilo-header">📋 Funkcija zaključka</div>
@@ -654,7 +654,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
     </div>
 
     <!-- MODELNI ESEJ -->
-    <div class="sec-hdr mt-32"><div class="sec-line"></div><div class="sec-badge">📜 Modelni esej · ocjena 5</div><div class="sec-line"></div></div>
+    <div class="sec-hdr mt-32"><div class="sec-line"></div><div class="sec-badge">📜 Modelni esej · primjer strukture</div><div class="sec-line"></div></div>
     
     <div style="padding:18px 22px;background:var(--ele);border:1px solid var(--bd);border-left:3px solid var(--green);border-radius:var(--r2);margin:14px 0">
       <div style="font-family:var(--mono);font-size:10px;letter-spacing:1.5px;color:var(--green);margin-bottom:6px">📜 TEMA</div>
@@ -667,7 +667,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
         Marko Marulić, otac hrvatske književnosti, 1501. godine napisao je „Juditu" — prvi hrvatski ep na narodnome jeziku. Djelo, nadahnuto starozavjetnom pričom o židovskoj junakinji koja je obranila svoj narod od Holoferna, više je od pukoga vjerskog spjeva. „Judita" je <strong>dvostruka alegorija</strong> — vjerska i nacionalna — i upravo to je ono što ću u ovom eseju pokazati.
       </div>
       
-      <div style="font-family:var(--mono);font-size:10px;letter-spacing:1.5px;color:var(--gold);margin-bottom:6px">🟡 RAZRADA (~265 riječi)</div>
+      <div style="font-family:var(--mono);font-size:10px;letter-spacing:1.5px;color:var(--gold);margin-bottom:6px">🟡 RAZRADA</div>
       <div style="font-family:var(--serif);font-size:14px;line-height:1.7;color:var(--t2);margin-bottom:14px;padding:12px 16px;background:rgba(233,180,70,.04);border-radius:var(--r1)">
         Na vjerskoj razini, „Judita" prikazuje pobjedu vjere nad bezboštvom. Junakinja Judita ulazi u Holofernov tabor noseći jedino svoju vjeru u Boga i odlučnost. Marulić je opisuje kao ženu „lipote i mudrosti", čime ističe da je njezina snaga ne fizička, nego duhovna. „Boga uzdiše, ne čovika", piše Marulić, naglašavajući da je njezina pobjeda Božje djelo. Religiozna dimenzija djela ima jasnu funkciju: poticati čitatelja na vjeru u teškim vremenima.
         <br><br>
@@ -676,13 +676,13 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
         Stilski, djelo se odlikuje epskim ritmom dvanaesterca, bogatim opisima i karakteristikom kroz dijalog. Marulić koristi <strong>stilske figure</strong> kao što su epiteti („slavna Judita", „okrutni Holoferno"), antiteza (vjera vs bezboštvo) i retorička pitanja, čime gradi snažnu emocionalnu napetost.
       </div>
       
-      <div style="font-family:var(--mono);font-size:10px;letter-spacing:1.5px;color:var(--gold);margin-bottom:6px">🔴 ZAKLJUČAK (~95 riječi)</div>
+      <div style="font-family:var(--mono);font-size:10px;letter-spacing:1.5px;color:var(--gold);margin-bottom:6px">🔴 ZAKLJUČAK</div>
       <div style="font-family:var(--serif);font-size:14px;line-height:1.7;color:var(--t2);margin-bottom:8px;padding:12px 16px;background:rgba(224,82,82,.04);border-radius:var(--r1)">
         „Judita" Marka Marulića tako je istovremeno duboko religiozno djelo i prva hrvatska nacionalna književna alegorija. Vjerska razina poručuje da vjera pokreće povijest, dok nacionalna razina Hrvatima 16. stoljeća daje nadu da se i mali narod može oduprijeti najjačemu osvajaču. Upravo zato „Judita" nije samo prvi hrvatski ep — ona je rodno mjesto hrvatske književnosti i hrvatskoga nacionalnog identiteta. Pet stoljeća kasnije, njezina poruka o snazi vjere i otporu nepravdi i dalje je univerzalna.
       </div>
       
       <div style="margin-top:14px;padding-top:12px;border-top:1px solid var(--bd);font-family:var(--mono);font-size:11px;color:var(--t3);letter-spacing:.8px">
-        ✓ <strong>422 riječi</strong> · ✓ jasna teza · ✓ 3 paragrafa razrade · ✓ citati · ✓ kontekst · ✓ poruka
+        ⚠ <strong>298 riječi — za ispit proširi na najmanje 440</strong> · ✓ jasna teza · ✓ 3 paragrafa razrade · ✓ citati · ✓ kontekst · ✓ poruka
       </div>
     </div>
 
@@ -693,7 +693,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
     
     <div style="padding:14px 16px;background:rgba(80,200,120,.04);border:1px solid var(--bd);border-left:3px solid var(--green);border-radius:var(--r2);margin:14px 0">
       <div style="font-size:13px;line-height:1.6;color:var(--t2)">
-        <strong style="color:var(--green)">3 modelna eseja na ocjenu 5</strong> za interpretativni tip. Klikni temu da otvoriš puni esej. Svaki esej je <strong>anotiran</strong> (uvod 🟢, razrada 🟡, zaključak 🔴) i ima <strong>checklist na dnu</strong>.
+        <strong style="color:var(--green)">3 modelna eseja</strong> za interpretativni tip. Klikni temu da otvoriš puni esej. Svaki esej je <strong>anotiran</strong> (uvod 🟢, razrada 🟡, zaključak 🔴) i ima <strong>checklist na dnu</strong>.
       </div>
     </div>
 
@@ -701,7 +701,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
       <summary class="esej-summary">
         <span class="esej-num">2.</span>
         <span class="esej-title">Krležini „Glembajevi" — propast hrvatskog plemstva</span>
-        <span class="esej-meta">418 riječi</span>
+        <span class="esej-meta">331 riječi</span>
       </summary>
       <div class="esej-body">
         <div class="esej-label esej-label-uvod">🟢 UVOD (60 riječi)</div>
@@ -709,7 +709,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
           Miroslav Krleža u dramskom ciklusu „Glembajevi", napisanom između 1929. i 1932. godine, prikazuje propast moćne plemićke obitelji. Kroz tri drame — „Gospoda Glembajevi", „U agoniji" i „Leda" — autor seže duboko u psihologiju jedne klase koja gubi svoj povijesni smisao. <strong>Glembajevi nisu samo obitelj; oni su simbol cijelog hrvatskog plemstva u zalazu</strong>, što je teza koju ću pokazati.
         </div>
         
-        <div class="esej-label esej-label-razrada">🟡 RAZRADA (~268 riječi)</div>
+        <div class="esej-label esej-label-razrada">🟡 RAZRADA</div>
         <div class="esej-text esej-text-razrada">
           Tematski, „Glembajevi" zahvaćaju moralni raspad obitelji povezan s gomilanjem bogatstva kroz korupciju i izdaju. Stari Glembay svoj je kapital stekao na sumnjive načine, a sva tri sina — Leone, Ignjat i Ivan — različito reagiraju na to nasljeđe: Leone bijegom u umjetnost, Ignjat cinizmom, Ivan razularenom potrošnjom. Svaki od njih simbolizira jedan od mogućih izlaza iz dekadentne klase, ali nijedan ne uspijeva.
           <br><br>
@@ -720,13 +720,13 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
           Kontekstualno, ciklus nastaje u međuratnom razdoblju, kad hrvatska aristokracija doživljava svoj definitivan zalazak. Krleža taj proces ne samo da prikazuje, nego i kritički vrednuje.
         </div>
         
-        <div class="esej-label esej-label-zaklj">🔴 ZAKLJUČAK (~90 riječi)</div>
+        <div class="esej-label esej-label-zaklj">🔴 ZAKLJUČAK</div>
         <div class="esej-text esej-text-zaklj">
           „Glembajevi" tako su više od obiteljske drame — oni su <strong>politički i moralni testament</strong> jednog razdoblja. Krleža kroz njih pokazuje da klasa koja je izgubila svoj povijesni smisao ne može sebe spasiti čak ni umjetnošću ili ljubavlju. Aktualnost djela nije tek povijesna: svako vrijeme ima svoje Glembajeve — pojedince ili klase koji žive na nasljeđu, ne stvarajući novo. Upravo zato „Glembajevi" ostaju jedno od ključnih djela hrvatske dramske književnosti, čije pitanje o moralu naslijeđenih privilegija nije nimalo izgubilo na težini.
         </div>
         
         <div class="esej-checklist">
-          ✓ <strong>418 riječi</strong> · ✓ jasna teza · ✓ 4 paragrafa razrade · ✓ tema/likovi/stil/kontekst · ✓ aktualizacija
+          ⚠ <strong>331 riječi — za ispit proširi na najmanje 440</strong> · ✓ jasna teza · ✓ 4 paragrafa razrade · ✓ tema/likovi/stil/kontekst · ✓ aktualizacija
         </div>
       </div>
     </details>
@@ -735,7 +735,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
       <summary class="esej-summary">
         <span class="esej-num">3.</span>
         <span class="esej-title">Matošev „Notturno" — pejzažna lirika modernizma</span>
-        <span class="esej-meta">395 riječi</span>
+        <span class="esej-meta">287 riječi</span>
       </summary>
       <div class="esej-body">
         <div class="esej-label esej-label-uvod">🟢 UVOD (58 riječi)</div>
@@ -743,7 +743,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
           Antun Gustav Matoš, jedan od ključnih predstavnika hrvatske moderne, u pjesmi „Notturno" iz 1907. godine zaranja u atmosferu noćnog krajolika koji prerasta u <strong>ogledalo unutarnjeg stanja lirskog subjekta</strong>. „Notturno" nije puka pejzažna pjesma; to je psihološki autoportret prikazan kroz slikovni jezik prirode, što ću pokazati analizirajući temu, lirskog subjekta i Matoševu modernu poetiku.
         </div>
         
-        <div class="esej-label esej-label-razrada">🟡 RAZRADA (~250 riječi)</div>
+        <div class="esej-label esej-label-razrada">🟡 RAZRADA</div>
         <div class="esej-text esej-text-razrada">
           Tematski, pjesma slika noć — vrijeme tišine, samoće i kontemplacije. Slika prirode nije neutralna: ona je <strong>aktivni sudionik</strong> emocionalnog stanja. Matoš opisuje šum riječice, mjesečinu, drhtaj listova — sve elemente koji u tradicionalnoj lirici označavaju mir, ali kod Matoša dobivaju dodatnu, melankoličnu dimenziju. Noć nije bijeg od svijeta, nego <strong>intenzivirano postojanje</strong> u kojem subjekt postaje svjesniji sebe i svojeg mjesta u kozmosu.
           <br><br>
@@ -752,13 +752,13 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
           Stilski, „Notturno" obiluje <strong>stilskim figurama</strong>: epiteti („tihi pejzaž", „srebrna mjesečina"), personifikacija („priroda spava"), aliteracija (ponavljanje glasa „š" oponaša šum). Ritam je gibak, ali ne brz; rima i metar služe atmosferi, ne deklamaciji. Sve te postupke Matoš sintetizira u <strong>jedinstven moderni izraz</strong>, koji u hrvatsku poeziju donosi senzibilitet francuskih simbolista poput Verlainea.
         </div>
         
-        <div class="esej-label esej-label-zaklj">🔴 ZAKLJUČAK (~87 riječi)</div>
+        <div class="esej-label esej-label-zaklj">🔴 ZAKLJUČAK</div>
         <div class="esej-text esej-text-zaklj">
           „Notturno" tako predstavlja Matošev modernistički proboj — pjesmu u kojoj je vanjski krajolik samo površina ispod koje pulsira unutarnji svijet. Matoš je u hrvatskoj književnosti otvorio prostor za <strong>impresionističku liriku</strong>, gdje pjesnik više ne opisuje stvarnost, nego svoj doživljaj stvarnosti. Po tome je „Notturno" prag prema cijeloj kasnijoj hrvatskoj poeziji — od Šimića do Cesarića, od Tadijanovića do Slamniga. Matoševa noć ostaje, više od stoljeća kasnije, <strong>univerzalan simbol</strong> kontemplativne samoće moderne osobe.
         </div>
         
         <div class="esej-checklist">
-          ✓ <strong>395 riječi</strong> · ✓ jasna teza · ✓ 3 paragrafa razrade · ✓ stilske figure · ✓ kontekst moderne · ✓ univerzalna poruka
+          ⚠ <strong>287 riječi — za ispit proširi na najmanje 440</strong> · ✓ jasna teza · ✓ 3 paragrafa razrade · ✓ stilske figure · ✓ kontekst moderne · ✓ univerzalna poruka
         </div>
       </div>
     </details>
@@ -850,7 +850,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
     <div class="box-int">
       <div class="box-int-lbl">⚖️ Što je raspravljački esej</div>
       <div class="box-int-txt">
-        <strong>Esej u kojem zauzimaš stav i braniš ga argumentima.</strong> Tema je obično društvena (mediji, klimatske promjene, tradicija). Cilj: <strong>logična, dokumentirana argumentacija</strong> (ne samo dojmovi). Najveća greška: ostati neutralan.
+        <strong>Ne piše se na maturi 2026./2027.</strong> Koristi ga za vježbu argumentacije. <strong>To je esej u kojem zauzimaš stav i braniš ga argumentima.</strong> Tema je obično društvena (mediji, klimatske promjene, tradicija). Cilj: <strong>logična, dokumentirana argumentacija</strong> (ne samo dojmovi). Najveća greška: ostati neutralan.
       </div>
     </div>
 
@@ -875,9 +875,9 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
       
       <div class="ex-label-ok">✅ STRUKTURA</div>
       <ul class="list-mono-int">
-        <li><strong>UVOD (50-70r):</strong> postavi pitanje + svoju TEZU (stav)</li>
-        <li><strong>ARGUMENTI ZA (~150r):</strong> 2-3 argumenta s primjerima/dokazima</li>
-        <li><strong>PROTUARGUMENTI (~100r):</strong> spomeni suprotne stavove, opovrgni ih</li>
+        <li><strong>UVOD (60–80r):</strong> postavi pitanje + svoju TEZU (stav)</li>
+        <li><strong>ARGUMENTI ZA (~220r):</strong> 2-3 argumenta s primjerima/dokazima</li>
+        <li><strong>PROTUARGUMENTI (~130r):</strong> spomeni suprotne stavove, opovrgni ih</li>
         <li><strong>ZAKLJUČAK (~80r):</strong> potvrdi tezu + univerzalna poruka</li>
       </ul>
     </div>
@@ -950,7 +950,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
     </div>
 
     <!-- MODELNI ESEJ -->
-    <div class="sec-hdr mt-32"><div class="sec-line"></div><div class="sec-badge">📜 Modelni esej · ocjena 5</div><div class="sec-line"></div></div>
+    <div class="sec-hdr mt-32"><div class="sec-line"></div><div class="sec-badge">📜 Modelni esej · primjer strukture</div><div class="sec-line"></div></div>
     
     <div style="padding:18px 22px;background:var(--ele);border:1px solid var(--bd);border-left:3px solid var(--green);border-radius:var(--r2);margin:14px 0">
       <div style="font-family:var(--mono);font-size:10px;letter-spacing:1.5px;color:var(--green);margin-bottom:6px">📜 TEMA</div>
@@ -963,7 +963,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
         Prosječan tinejdžer u Hrvatskoj danas provede preko četiri sata dnevno na društvenim mrežama. Instagram, TikTok i Snapchat oblikuju njegovu sliku svijeta, prijateljstva, pa i samopoimanje. Mnogi tvrde da te platforme povezuju i obrazuju — no <strong>argumenti pokazuju da društvene mreže više štete nego koriste mladima</strong>, ponajprije kroz mentalno zdravlje, pažnju i autentičnost.
       </div>
       
-      <div style="font-family:var(--mono);font-size:10px;letter-spacing:1.5px;color:var(--gold);margin-bottom:6px">🟡 ARGUMENTI ZA TEZU (~155 riječi)</div>
+      <div style="font-family:var(--mono);font-size:10px;letter-spacing:1.5px;color:var(--gold);margin-bottom:6px">🟡 ARGUMENTI ZA TEZU</div>
       <div style="font-family:var(--serif);font-size:14px;line-height:1.7;color:var(--t2);margin-bottom:14px;padding:12px 16px;background:rgba(233,180,70,.04);border-radius:var(--r1)">
         Prvo, istraživanja pokazuju jasnu vezu između prekomjerne upotrebe društvenih mreža i depresije. Studija sa Sveučilišta u Pennsylvaniji (2018.) pokazala je da ograničavanje upotrebe mreža na 30 minuta dnevno smanjuje simptome depresije za gotovo 40 %. Razlog je <strong>kultura usporedbe</strong> — mladi vide samo „najbolje" trenutke tuđih života i osjećaju vlastiti život manjkavim.
         <br><br>
@@ -972,18 +972,18 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
         Treće, autentičnost trpi. Mladi se uče izlagati „personu" umjesto sebe stvarnoga. Like-ovi i broj pratitelja postaju mjerilo vrijednosti, što gradi krhki identitet ovisan o tuđem mišljenju.
       </div>
       
-      <div style="font-family:var(--mono);font-size:10px;letter-spacing:1.5px;color:var(--gold);margin-bottom:6px">🟠 PROTUARGUMENTI + OPOVRGAVANJE (~110 riječi)</div>
+      <div style="font-family:var(--mono);font-size:10px;letter-spacing:1.5px;color:var(--gold);margin-bottom:6px">🟠 PROTUARGUMENTI + OPOVRGAVANJE</div>
       <div style="font-family:var(--serif);font-size:14px;line-height:1.7;color:var(--t2);margin-bottom:14px;padding:12px 16px;background:rgba(184,117,74,.04);border-radius:var(--r1)">
         Protivnici će reći da društvene mreže povezuju ljude i otvaraju nove obrazovne mogućnosti. To je dijelom istina — preko TikToka mlade osobe danas uče jezike, povijest, znanost. No taj „obrazovni" segment čini manje od 10 % vremena provedenog na mrežama; ostatak je beskonačno listanje. Također, „povezivanje" je često površno — broj pratitelja ne odgovara broju stvarnih prijatelja, što potvrđuje studija Roberta Putnama o socijalnom kapitalu.
       </div>
       
-      <div style="font-family:var(--mono);font-size:10px;letter-spacing:1.5px;color:var(--gold);margin-bottom:6px">🔴 ZAKLJUČAK (~85 riječi)</div>
+      <div style="font-family:var(--mono);font-size:10px;letter-spacing:1.5px;color:var(--gold);margin-bottom:6px">🔴 ZAKLJUČAK</div>
       <div style="font-family:var(--serif);font-size:14px;line-height:1.7;color:var(--t2);margin-bottom:8px;padding:12px 16px;background:rgba(224,82,82,.04);border-radius:var(--r1)">
         Društvene mreže nisu inherentno zle, no način na koji su dizajnirane — za maksimalno zadržavanje pažnje umjesto za korist korisnika — čini ih netom rizičnijima nego korisnijima za mlade. Mentalno zdravlje, sposobnost dubokog fokusa i autentičan identitet ozbiljno trpe. Rješenje nije u potpunoj zabrani, nego u <strong>svijesnoj uporabi</strong>: vremenska ograničenja, kuriranje sadržaja i obrazovanje o algoritmima. Generacija koja shvati alat može ga koristiti, a ne biti njegovim oruđem.
       </div>
       
       <div style="margin-top:14px;padding-top:12px;border-top:1px solid var(--bd);font-family:var(--mono);font-size:11px;color:var(--t3);letter-spacing:.8px">
-        ✓ <strong>410 riječi</strong> · ✓ jasna teza · ✓ 3 argumenta · ✓ statistike · ✓ protuargumenti · ✓ rješenje
+        ⚠ <strong>292 riječi — za ispit proširi na najmanje 440</strong> · ✓ jasna teza · ✓ 3 argumenta · ✓ statistike · ✓ protuargumenti · ✓ rješenje
       </div>
     </div>
 
@@ -994,7 +994,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
     
     <div style="padding:14px 16px;background:rgba(80,200,120,.04);border:1px solid var(--bd);border-left:3px solid var(--green);border-radius:var(--r2);margin:14px 0">
       <div style="font-size:13px;line-height:1.6;color:var(--t2)">
-        <strong style="color:var(--green)">3 modelna eseja na ocjenu 5</strong> za raspravljački tip. Klikni temu da otvoriš puni esej.
+        <strong style="color:var(--green)">3 modelna eseja</strong> za raspravljački tip. Klikni temu da otvoriš puni esej.
       </div>
     </div>
 
@@ -1002,7 +1002,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
       <summary class="esej-summary">
         <span class="esej-num">2.</span>
         <span class="esej-title">Hrvatski jezik u doba globalizacije — opasnost ili prilika?</span>
-        <span class="esej-meta">405 riječi</span>
+        <span class="esej-meta">315 riječi</span>
       </summary>
       <div class="esej-body">
         <div class="esej-label esej-label-uvod">🟢 UVOD (62 riječi)</div>
@@ -1010,7 +1010,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
           U svakodnevnom govoru hrvatskih tinejdžera danas se često čuju riječi poput „cringe", „lajkati", „mejlati", „vajb", „checkirati". Engleski ulazi u hrvatski jezik brže nego ikad u povijesti. Postavlja se pitanje je li to <strong>opasnost</strong> (gubitak jezičnog identiteta) ili <strong>prilika</strong> (jezik se obogaćuje). Argumenti pokazuju da je riječ o <strong>kontroliranoj prilici</strong> — anglizmi obogaćuju hrvatski, ali samo uz svjestan pravopisni i obrazovni nadzor.
         </div>
         
-        <div class="esej-label esej-label-razrada">🟡 ARGUMENTI ZA TEZU (~150 riječi)</div>
+        <div class="esej-label esej-label-razrada">🟡 ARGUMENTI ZA TEZU</div>
         <div class="esej-text esej-text-razrada">
           Prvo, jezici koji ne primaju nove riječi <strong>zamiru</strong>. Hrvatski je tijekom povijesti uvijek primao tuđice — turcizme („čaj", „rakija"), germanizme („pegla", „šnicla"), talijanizme („birokracija") — i nije zato izgubio svoj identitet. Anglizmi su samo nova faza istog procesa. Štoviše, novi termini iz tehnologije („algoritam", „aplikacija", „streamati") nemaju svoje hrvatske ekvivalente jer označavaju potpuno nove pojmove.
           <br><br>
@@ -1019,18 +1019,18 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
           Treće, hrvatski standard <strong>ima zaštitne mehanizme</strong>. Hrvatski pravopis (2013.) i Institut za hrvatski jezik aktivno rade na hrvatskim ekvivalentima („e-pošta" za „mail", „osvježi" za „refresh") koji se postupno usvajaju u službenoj komunikaciji.
         </div>
         
-        <div class="esej-label esej-label-protu">🟠 PROTUARGUMENTI + OPOVRGAVANJE (~105 riječi)</div>
+        <div class="esej-label esej-label-protu">🟠 PROTUARGUMENTI + OPOVRGAVANJE</div>
         <div class="esej-text esej-text-protu">
           Kritičari upozoravaju da prekomjerna upotreba anglizama <strong>razgrađuje hrvatski jezični identitet</strong> i da se gubi sposobnost finije ekspresije. Ta zabrinutost je legitimna, ali prenaglašena. Hrvatski je preživio puno teže izazove — habsburšku germanizaciju, jugoslavensko poticanje srpskohrvatskog, masovnu emigraciju. Ono što se danas događa nije <strong>ugrožavanje</strong>, nego prirodna evolucija. Ključ je u <strong>obrazovanju</strong>: ako škole inzistiraju na pismenom hrvatskom, govorne anglizme jezik može „probaviti" bez gubitka.
         </div>
         
-        <div class="esej-label esej-label-zaklj">🔴 ZAKLJUČAK (~88 riječi)</div>
+        <div class="esej-label esej-label-zaklj">🔴 ZAKLJUČAK</div>
         <div class="esej-text esej-text-zaklj">
           Anglizmi u hrvatskom jeziku tako predstavljaju <strong>kontroliranu priliku</strong>, ne opasnost. Jezik koji prima nove riječi je živ; jezik koji to ne čini nestaje. No ta otvorenost mora biti <strong>uravnotežena</strong> — kroz školu, medije i službenu komunikaciju koji čuvaju hrvatski standard. Generacija koja zna kad reći „mejl", a kad „elektronička poruka", ne gubi identitet — naprotiv, postaje <strong>jezično bogatija</strong>. Hrvatski neće propasti zbog engleskog; propast će samo ako prestanemo o njemu razmišljati.
         </div>
         
         <div class="esej-checklist">
-          ✓ <strong>405 riječi</strong> · ✓ jasna teza · ✓ 3 argumenta · ✓ povijesni primjeri · ✓ protuargumenti · ✓ rješenje
+          ⚠ <strong>315 riječi — za ispit proširi na najmanje 440</strong> · ✓ jasna teza · ✓ 3 argumenta · ✓ povijesni primjeri · ✓ protuargumenti · ✓ rješenje
         </div>
       </div>
     </details>
@@ -1039,7 +1039,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
       <summary class="esej-summary">
         <span class="esej-num">3.</span>
         <span class="esej-title">Klimatske promjene — odgovornost generacija</span>
-        <span class="esej-meta">425 riječi</span>
+        <span class="esej-meta">328 riječi</span>
       </summary>
       <div class="esej-body">
         <div class="esej-label esej-label-uvod">🟢 UVOD (65 riječi)</div>
@@ -1047,7 +1047,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
           Klimatske promjene najveći su izazov 21. stoljeća — to je činjenica koju potvrđuje gotovo sva znanstvena zajednica. Pitanje koje se postavlja u javnom prostoru više nije <strong>postoje li</strong>, nego <strong>tko snosi odgovornost</strong>. Pojedinac, korporacije, ili države? Argumenti pokazuju da je odgovornost <strong>primarno sistemska</strong> (na korporacijama i državama), ali da individualni pritisak ostaje ključan kao pokretač sistemskih promjena.
         </div>
         
-        <div class="esej-label esej-label-razrada">🟡 ARGUMENTI ZA TEZU (~170 riječi)</div>
+        <div class="esej-label esej-label-razrada">🟡 ARGUMENTI ZA TEZU</div>
         <div class="esej-text esej-text-razrada">
           Prvo, <strong>statistike pokazuju</strong> da samo 100 najvećih korporacija proizvodi preko 70 % globalnih emisija ugljičnog dioksida. Najveći proizvođači — naftne kompanije, tvrtke za prerade ugljena, kemijska industrija — već desetljećima znaju za klimatski utjecaj svojih aktivnosti, ali su sustavno odgađali transformaciju. Pojedinac koji recikllira plastiku ne može svojim ponašanjem nadoknaditi posljedice djelovanja jedne rafinerije.
           <br><br>
@@ -1056,18 +1056,18 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
           Treće, <strong>individualni pritisak ostaje ključan</strong> jer korporacije i države reagiraju na potražnju i izborni pritisak. Generacije koje glasaju za zelene politike, troše svjesno i protestiraju (Greta Thunberg, Fridays for Future) <strong>pomiču nadzorne ploče</strong> u smjeru sistemske promjene. Bez tog pritiska, sistem ostaje statičan.
         </div>
         
-        <div class="esej-label esej-label-protu">🟠 PROTUARGUMENTI + OPOVRGAVANJE (~105 riječi)</div>
+        <div class="esej-label esej-label-protu">🟠 PROTUARGUMENTI + OPOVRGAVANJE</div>
         <div class="esej-text esej-text-protu">
           Skeptici tvrde da je <strong>individualna odgovornost odlučujuća</strong> jer „svi mi zajedno činimo sustav". Tvrdnja zvuči etički privlačno, ali ekonomski je manjkava: bez sistemskih poluga (zakona, poreza, infrastrukture), individualne odluke ne mogu kompenzirati industrijski razmjer štete. Drugi protuargument — da klimatske promjene nisu „istinski" ljudski problem — ne vrijedi diskusije: znanstveni konsenzus je čvršći nego za većinu drugih medicinskih i prirodnih pojava koje uzimamo zdravo za gotovo.
         </div>
         
-        <div class="esej-label esej-label-zaklj">🔴 ZAKLJUČAK (~85 riječi)</div>
+        <div class="esej-label esej-label-zaklj">🔴 ZAKLJUČAK</div>
         <div class="esej-text esej-text-zaklj">
           Klimatska kriza tako je primarno <strong>sistemski problem</strong> koji zahtijeva sistemska rješenja — politiku, regulaciju i tehnologiju. No taj sistem ne mijenja se sam: pokreću ga generacije koje glasaju, pritišću i biraju. Mladi danas, koji će klimatske posljedice osjetiti najviše, imaju <strong>moralni mandat</strong> tražiti više od institucija. Odgovornost nije ili-ili; ona je istovremeno strukturna i osobna. Generacija koja shvati taj dualitet može oblikovati budućnost — ne onu koja se događa, nego onu koju biraju.
         </div>
         
         <div class="esej-checklist">
-          ✓ <strong>425 riječi</strong> · ✓ jasna teza · ✓ 3 argumenta · ✓ statistike · ✓ protuargumenti · ✓ moralni poziv
+          ⚠ <strong>328 riječi — za ispit proširi na najmanje 440</strong> · ✓ jasna teza · ✓ 3 argumenta · ✓ statistike · ✓ protuargumenti · ✓ moralni poziv
         </div>
       </div>
     </details>
@@ -1153,7 +1153,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
       
       <div class="ex-label-ok">✅ STRUKTURA</div>
       <ul class="list-mono-int">
-        <li><strong>UVOD (50-70r):</strong> oba djela + autora + KRITERIJI usporedbe + teza</li>
+        <li><strong>UVOD (60–80r):</strong> oba djela + autora + KRITERIJI usporedbe + teza</li>
         <li><strong>P1 — TEMA (~80r):</strong> što obje djela tematiziraju, sličnosti/razlike</li>
         <li><strong>P2 — LIKOVI (~80r):</strong> komparacija glavnih likova</li>
         <li><strong>P3 — STIL (~80r):</strong> jezik, ritam, stilske figure</li>
@@ -1185,7 +1185,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
     </div>
 
     <!-- MODELNI ESEJ -->
-    <div class="sec-hdr mt-32"><div class="sec-line"></div><div class="sec-badge">📜 Modelni esej · ocjena 5</div><div class="sec-line"></div></div>
+    <div class="sec-hdr mt-32"><div class="sec-line"></div><div class="sec-badge">📜 Modelni esej · primjer strukture</div><div class="sec-line"></div></div>
     
     <div style="padding:18px 22px;background:var(--ele);border:1px solid var(--bd);border-left:3px solid var(--green);border-radius:var(--r2);margin:14px 0">
       <div style="font-family:var(--mono);font-size:10px;letter-spacing:1.5px;color:var(--green);margin-bottom:6px">📜 TEMA</div>
@@ -1198,7 +1198,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
         Hrvatski moderni pjesnici Antun Branko Šimić i Dobriša Cesarić, iako gotovo suvremenici, samoću prikazuju iz radikalno različitih perspektiva. Šimićeva „More" iz 1920. godine i Cesarićeva „Tiha pjesma" iz 1931. godine pokazuju dva pogleda na izoliranost čovjeka — egzistencijalni i socijalni. <strong>Usporedba ovih pjesama otkriva širinu hrvatske modernističke poetike</strong> i različite filozofske odgovore na isto pitanje.
       </div>
       
-      <div style="font-family:var(--mono);font-size:10px;letter-spacing:1.5px;color:var(--gold);margin-bottom:6px">🟡 RAZRADA — TEMA + LIKOVI + STIL (~265 riječi)</div>
+      <div style="font-family:var(--mono);font-size:10px;letter-spacing:1.5px;color:var(--gold);margin-bottom:6px">🟡 RAZRADA — TEMA + LIKOVI + STIL</div>
       <div style="font-family:var(--serif);font-size:14px;line-height:1.7;color:var(--t2);margin-bottom:14px;padding:12px 16px;background:rgba(233,180,70,.04);border-radius:var(--r1)">
         Tematski, obje pjesme stoje pred zagonetkom samoće, no s različitim naglascima. U Šimićevoj „More" lirski subjekt promatra beskrajno more koje postaje <strong>simbol egzistencijalne praznine</strong> — pjesma se pita zašto čovjek postoji u svijetu koji ga ne primjećuje. Cesarićeva „Tiha pjesma", suprotno, smješta samoću u urbani prostor: čovjek u gradu okružen je ljudima, ali nepovezan. Razlika nije slučajna; ona reflektira različita filozofska polazišta — Šimićevu egzistencijalističku (čovjek pred kozmičkim ništavilom), Cesarićevu socijalnu (čovjek pred bezličnim društvom).
         <br><br>
@@ -1207,13 +1207,13 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
         Stilski, Šimić koristi <strong>kratki, sažet izraz</strong>, slobodan stih, jake metafore („more bez kraja"). Cesarić piše rimovani stih, melankoličniji ritam, jednostavniji jezik. Šimić želi šokirati, Cesarić utjećiti. Oba postupka legitimna su moderna izraza.
       </div>
       
-      <div style="font-family:var(--mono);font-size:10px;letter-spacing:1.5px;color:var(--gold);margin-bottom:6px">🔴 ZAKLJUČAK (~90 riječi)</div>
+      <div style="font-family:var(--mono);font-size:10px;letter-spacing:1.5px;color:var(--gold);margin-bottom:6px">🔴 ZAKLJUČAK</div>
       <div style="font-family:var(--serif);font-size:14px;line-height:1.7;color:var(--t2);margin-bottom:8px;padding:12px 16px;background:rgba(224,82,82,.04);border-radius:var(--r1)">
         Usporedba „More" i „Tihe pjesme" pokazuje da hrvatska moderna nije bila monolitna škola, nego <strong>polifonija glasova</strong> koji su isto pitanje samoće postavljali na različite načine. Šimić ide u egzistencijalne dubine, Cesarić u socijalne plitkine — i oba puta pjesma uspijeva. Upravo zato hrvatska moderna nije izgubila svoju aktualnost: pitanja koja postavlja, o smislu i izolaciji, ostaju ista i u 21. stoljeću, samo s drugačijim morima i gradovima.
       </div>
       
       <div style="margin-top:14px;padding-top:12px;border-top:1px solid var(--bd);font-family:var(--mono);font-size:11px;color:var(--t3);letter-spacing:.8px">
-        ✓ <strong>420 riječi</strong> · ✓ tezna usporedba · ✓ paralelna metoda · ✓ 3 kriterija · ✓ kontekst · ✓ aktualizacija
+        ⚠ <strong>271 riječi — za ispit proširi na najmanje 440</strong> · ✓ tezna usporedba · ✓ paralelna metoda · ✓ 3 kriterija · ✓ kontekst · ✓ aktualizacija
       </div>
     </div>
 
@@ -1224,7 +1224,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
     
     <div style="padding:14px 16px;background:rgba(80,200,120,.04);border:1px solid var(--bd);border-left:3px solid var(--green);border-radius:var(--r2);margin:14px 0">
       <div style="font-size:13px;line-height:1.6;color:var(--t2)">
-        <strong style="color:var(--green)">3 modelna eseja na ocjenu 5</strong> za usporednu analizu. Klikni temu da otvoriš puni esej.
+        <strong style="color:var(--green)">3 modelna eseja</strong> za usporednu analizu. Klikni temu da otvoriš puni esej.
       </div>
     </div>
 
@@ -1232,7 +1232,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
       <summary class="esej-summary">
         <span class="esej-num">2.</span>
         <span class="esej-title">Mažuranićeva „Smrt Smail-age Čengića" vs „Hasanaginica"</span>
-        <span class="esej-meta">412 riječi</span>
+        <span class="esej-meta">311 riječi</span>
       </summary>
       <div class="esej-body">
         <div class="esej-label esej-label-uvod">🟢 UVOD (60 riječi)</div>
@@ -1240,7 +1240,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
           Ivan Mažuranić u epu „Smrt Smail-age Čengića" iz 1846. godine i nepoznati narodni pjesnik u baladi „Hasanaginica" obrađuju <strong>tragedije koje proizlaze iz tursko-kršćanskog kulturnog kontakta</strong>. Iako su djela odvojena gotovo stoljećem i različite poetike (umjetničko vs narodno), njihova usporedba otkriva sličnosti hrvatskog odnosa prema Istoku i razlike u tonu — ono što ću pokazati analizom teme, likova i stila.
         </div>
         
-        <div class="esej-label esej-label-razrada">🟡 RAZRADA (~265 riječi)</div>
+        <div class="esej-label esej-label-razrada">🟡 RAZRADA</div>
         <div class="esej-text esej-text-razrada">
           Tematski, oba djela polaze od <strong>žrtve i nepravde</strong>, ali idu u različite smjerove. „Smrt Smail-age Čengića" pripovijeda o tursko-kršćanskom sukobu kulminirajući u osveti — Mažuranić oblikuje Smail-agu kao tirana, a Crnogorce kao osvetnike pravde. „Hasanaginica" je intimna obiteljska tragedija — žena koja je prognana iz svog doma zbog navodne nečasti i koja na kraju umire od žalosti. Prvi je javni epos, drugi privatna balada — no oba postavljaju isto pitanje: <strong>tko ima pravo na pravdu i tko snosi posljedice</strong>?
           <br><br>
@@ -1249,13 +1249,13 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
           Stilski, oba djela koriste deseterac — narodni stih hrvatske usmene tradicije. Mažuranić ga, međutim, klasicistički obrađuje, dodaje epitete, retoričke pasaže i alegorije. Narodni pjesnik koristi deseterac na <strong>sažet, gotovo škrt</strong> način, gdje svaka riječ nosi težinu. Mažuranićev tekst je književni, narodni je jezgrovit — i upravo zato „Hasanaginica" do danas djeluje univerzalnije.
         </div>
         
-        <div class="esej-label esej-label-zaklj">🔴 ZAKLJUČAK (~87 riječi)</div>
+        <div class="esej-label esej-label-zaklj">🔴 ZAKLJUČAK</div>
         <div class="esej-text esej-text-zaklj">
           Usporedba „Smrt Smail-age Čengića" i „Hasanaginice" otkriva da je hrvatska književnost o tursko-kršćanskom kontaktu <strong>polifoničnija nego što se na prvi pogled čini</strong>. Dok Mažuranić piše javnu epopeju o pravdi i osveti, narodna pjesma šapuće o privatnoj boli koja prelazi sve kulturne granice. Obje su perspektive potrebne: jedna nas uči o povijesti, druga o čovjeku. <strong>Suvremeni čitatelj</strong> u njima može pronaći ono što povijest često zaboravlja — da iza svake epopeje stoji nečija osobna tragedija.
         </div>
         
         <div class="esej-checklist">
-          ✓ <strong>412 riječi</strong> · ✓ tezna usporedba · ✓ paralelna metoda · ✓ 3 kriterija · ✓ moralna finoća · ✓ aktualizacija
+          ⚠ <strong>311 riječi — za ispit proširi na najmanje 440</strong> · ✓ tezna usporedba · ✓ paralelna metoda · ✓ 3 kriterija · ✓ moralna finoća · ✓ aktualizacija
         </div>
       </div>
     </details>
@@ -1264,7 +1264,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
       <summary class="esej-summary">
         <span class="esej-num">3.</span>
         <span class="esej-title">Krleža vs Marinković — moderna hrvatska novela</span>
-        <span class="esej-meta">408 riječi</span>
+        <span class="esej-meta">288 riječi</span>
       </summary>
       <div class="esej-body">
         <div class="esej-label esej-label-uvod">🟢 UVOD (62 riječi)</div>
@@ -1272,7 +1272,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
           Miroslav Krleža i Ranko Marinković, dva najveća majstora hrvatske novele 20. stoljeća, gradili su svoje pripovijetke iz različitih književnih i filozofskih perspektiva. Krležina „Cvrčak pod vodopadom" i Marinkovićeve „Ruke" oba su djela vrhunskog modernizma, ali njihov pristup čovjeku, jeziku i svijetu pokazuje <strong>dva različita lica hrvatskog modernizma</strong> — angažirano-društveno i egzistencijalističko.
         </div>
         
-        <div class="esej-label esej-label-razrada">🟡 RAZRADA (~258 riječi)</div>
+        <div class="esej-label esej-label-razrada">🟡 RAZRADA</div>
         <div class="esej-text esej-text-razrada">
           Tematski, Krleža u svojim novelama postavlja čovjeka pred <strong>društveno-povijesnu zbilju</strong> — rat, klasne sukobe, propadanje plemstva. Njegov junak je obično obični čovjek shrvan poviješću, no Krleža mu daje glas pun gorčine i kritičke svijesti. Marinković, suprotno, čovjeka stavlja pred <strong>egzistencijalna pitanja</strong> — otuđenje, identitet, smisao tijela i smrti. „Ruke" su tipičan primjer: Marinković drama lika prikazuje kroz dijalog ruku, čime se otvara filozofski problem otuđenosti čovjeka od vlastitog tijela.
           <br><br>
@@ -1281,13 +1281,13 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
           Stilski, Krleža gradi rečenice kao <strong>Sjajni baroknom kompleksnošću</strong> — duge, gnjevne, pune metafora i ironije. Njegov jezik je politički nabijen. Marinkovićev stil je <strong>filozofski distanciran</strong> — kratki, gotovo aforistični izrazi koji upijaju cijeli filozofski svijet. Krleža bjesni; Marinković kontemplira. Oba pristupa legitimna su moderna izraza, ali idu u različite smjerove.
         </div>
         
-        <div class="esej-label esej-label-zaklj">🔴 ZAKLJUČAK (~88 riječi)</div>
+        <div class="esej-label esej-label-zaklj">🔴 ZAKLJUČAK</div>
         <div class="esej-text esej-text-zaklj">
           Krleža i Marinković zajedno čine <strong>cjelinu hrvatske moderne novele</strong>, ali ne istom oštricom. Krleža gleda u povijest s gnjevom; Marinković gleda u čovjeka s tihom melankolijom. Krležini junaci su zarobljenici svoje epohe, Marinkovićevi vlastite svijesti. Usporedba ovih dvaju autora otkriva da hrvatski modernizam nije bio jedan glas, nego <strong>polifonija glasova</strong> — od socijalnog gnjeva do egzistencijalnog kontemplacije. Upravo zato hrvatska novela 20. stoljeća do danas djeluje <strong>univerzalno relevantno</strong>: u njoj je istovremeno povijest i čovjek.
         </div>
         
         <div class="esej-checklist">
-          ✓ <strong>408 riječi</strong> · ✓ tezna usporedba · ✓ paralelna metoda · ✓ 3 kriterija · ✓ filozofska polazišta · ✓ aktualizacija
+          ⚠ <strong>288 riječi — za ispit proširi na najmanje 440</strong> · ✓ tezna usporedba · ✓ paralelna metoda · ✓ 3 kriterija · ✓ filozofska polazišta · ✓ aktualizacija
         </div>
       </div>
     </details>
@@ -1322,7 +1322,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
     <div class="box-int">
       <div class="box-int-lbl">📝 Glavni feature H27</div>
       <div class="box-int-txt">
-        <strong>Interaktivni urednik za pisanje eseja.</strong> 30 maturalnih tema (10 interpretativnih + 10 raspravljačkih + 10 usporednih). Word counter s color-coding, timer (4h/2h/1h), auto-save svakih 5 sekundi. Realna simulacija mature.
+        <strong>Interaktivni urednik za pisanje eseja.</strong> 30 maturalnih tema (10 interpretativnih + 10 raspravljačkih + 10 usporednih). Word counter s color-coding, timer (160 min/2h/1h), auto-save svakih 5 sekundi. Realna simulacija mature.
       </div>
     </div>
 
@@ -1344,12 +1344,12 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
       <span class="pill p-pa hchip">📖 Bogat rječnik</span>
     </div>
 
-    <div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">✨ Stil i jezik · 40% bodova za stil</div><div class="sec-line"></div></div>
+    <div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">✨ Stil i jezik · upotreba rječnika</div><div class="sec-line"></div></div>
     
     <div class="box-int">
-      <div class="box-int-lbl">✨ Stil = 40% bodova</div>
+      <div class="box-int-lbl">✨ Rječnik i točnost = 2 od 5 sastavnica</div>
       <div class="box-int-txt">
-        Stil eseja je <strong>jednako važan kao sadržaj</strong> (40% bodova). Sastoji se od: <strong>bogatog rječnika</strong> (sinonimi, izbjegavanje ponavljanja), <strong>stilskih figura</strong> (metafora, usporedba, antiteza...), <strong>varijacije rečenice</strong> (kratke + duge) i <strong>izbjegavanja klišeja</strong>.
+        Upotreba rječnika te pravopisna i gramatička točnost nose svaka po 3 od 15 bodova. Dobar stil čine: <strong>bogatog rječnika</strong> (sinonimi, izbjegavanje ponavljanja), <strong>stilskih figura</strong> (metafora, usporedba, antiteza...), <strong>varijacije rečenice</strong> (kratke + duge) i <strong>izbjegavanja klišeja</strong>.
       </div>
     </div>
 
@@ -1677,9 +1677,9 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
           </tr>
         </thead>
         <tbody>
-          <tr class="tbl-row-bd"><td class="tbl-cell-bold">UVOD</td><td class="tbl-cell-bold">50-70</td><td class="tbl-cell">Kontekst djela + jasna teza koju ćeš braniti</td></tr>
-          <tr class="tbl-row-bd"><td class="tbl-cell-bold">RAZRADA</td><td class="tbl-cell-bold">250-300</td><td class="tbl-cell">3-4 paragrafa: 1 ideja + dokaz + tranzicija</td></tr>
-          <tr><td class="tbl-cell-bold">ZAKLJUČAK</td><td class="tbl-cell-bold">80-100</td><td class="tbl-cell">Sinteza + vraćanje na uvodnu tezu</td></tr>
+          <tr class="tbl-row-bd"><td class="tbl-cell-bold">UVOD</td><td class="tbl-cell-bold">60–80</td><td class="tbl-cell">Kontekst djela + jasna teza koju ćeš braniti</td></tr>
+          <tr class="tbl-row-bd"><td class="tbl-cell-bold">RAZRADA</td><td class="tbl-cell-bold">320–380</td><td class="tbl-cell">3-4 paragrafa: 1 ideja + dokaz + tranzicija</td></tr>
+          <tr><td class="tbl-cell-bold">ZAKLJUČAK</td><td class="tbl-cell-bold">60–80</td><td class="tbl-cell">Sinteza + vraćanje na uvodnu tezu</td></tr>
         </tbody>
       </table>
     </div>
@@ -1702,10 +1702,10 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
     
     <div style="padding:18px;background:rgba(224,82,82,.04);border:1px solid var(--bd);border-left:3px solid var(--red);border-radius:var(--r2);margin:14px 0">
       <ol style="margin:0;padding-left:20px;font-size:13px;line-height:1.8;color:var(--t2)">
-        <li><strong style="color:var(--red)">Word count 350-450 riječi</strong> — izvan = penalizacija</li>
+        <li><strong style="color:var(--red)">Najmanje 440 riječi</strong> — ispod 396 esej se ne vrednuje</li>
         <li><strong style="color:var(--red)">Jasna teza u uvodu</strong> — bez teze, esej je nestrukturiran</li>
-        <li><strong style="color:var(--red)">UKR struktura</strong> — Uvod (50r) + Razrada (250r) + Zaključak (100r)</li>
-        <li><strong style="color:var(--red)">3:1 vremenska podjela</strong> — 3h pisanje + 1h revizija</li>
+        <li><strong style="color:var(--red)">UKR struktura</strong> — Uvod (~70r) + Razrada (~350r) + Zaključak (~70r)</li>
+        <li><strong style="color:var(--red)">Podjela 160 minuta</strong> — 20 plan + 110 pisanje + 30 revizija</li>
         <li><strong style="color:var(--red)">Citati u navodnicima</strong> — hrvatski „...„ ne engleski "..."</li>
         <li><strong style="color:var(--red)">1 paragraf = 1 ideja</strong> + dokaz + tranzicija</li>
         <li><strong style="color:var(--red)">Tranzicije</strong> — Nadalje, S druge strane, Konačno...</li>
@@ -1718,28 +1718,28 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
     </div>
 
     <!-- VREMENSKA PODJELA -->
-    <div class="sec-hdr mt-32"><div class="sec-line"></div><div class="sec-badge">⏱ Vremenska podjela · 4 sata</div><div class="sec-line"></div></div>
+    <div class="sec-hdr mt-32"><div class="sec-line"></div><div class="sec-badge">⏱ Vremenska podjela · 160 minuta</div><div class="sec-line"></div></div>
     
     <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px;margin:14px 0">
       <div style="padding:14px;background:var(--ele);border:1px solid var(--bd);border-left:3px solid var(--blue);border-radius:var(--r1)">
-        <div class="cap-mono-gold">PRVI SAT</div>
+        <div class="cap-mono-gold">0.–50. MINUTA</div>
         <div style="font-family:var(--display);font-size:14px;font-weight:700;color:var(--blue);margin-bottom:6px">Plan + Uvod</div>
         <div style="font-size:12px;color:var(--t2);line-height:1.5">
-          15min plan strukture (teza, paragrafi)<br>
-          45min: uvod + prvi paragraf razrade
+          20 min: plan (teza, argumenti, citati)<br>
+          30 min: uvod + prvi paragraf razrade
         </div>
       </div>
       <div style="padding:14px;background:var(--ele);border:1px solid var(--bd);border-left:3px solid var(--gold);border-radius:var(--r1)">
-        <div class="cap-mono-gold">DRUGI + TREĆI SAT</div>
+        <div class="cap-mono-gold">50.–130. MINUTA</div>
         <div style="font-family:var(--display);font-size:14px;font-weight:700;color:var(--gold);margin-bottom:6px">Razrada + Zaključak</div>
         <div style="font-size:12px;color:var(--t2);line-height:1.5">
-          1h: ostali paragrafi razrade<br>
-          1h: dovrši razradu + napiši zaključak
+          55 min: ostali paragrafi razrade<br>
+          25 min: zaključak
         </div>
       </div>
       <div style="padding:14px;background:var(--ele);border:1px solid var(--bd);border-left:3px solid var(--red);border-radius:var(--r1)">
-        <div class="cap-mono-gold">ČETVRTI SAT ⭐</div>
-        <div style="font-family:var(--display);font-size:14px;font-weight:700;color:var(--red);margin-bottom:6px">Revizija (1h)</div>
+        <div class="cap-mono-gold">130.–160. MINUTA ⭐</div>
+        <div style="font-family:var(--display);font-size:14px;font-weight:700;color:var(--red);margin-bottom:6px">Revizija (30 min)</div>
         <div style="font-size:12px;color:var(--t2);line-height:1.5">
           Pravopis + interpunkcija<br>
           Word count provjera<br>
@@ -1825,7 +1825,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
   <!-- ══ MODULE FOOTER (v3.6) ══ -->
   <footer class="mod-foot" role="contentinfo">
     <div class="foot-line"><b>Maturiraj.hr</b> · Hrvatski · H27 kolski esej</div>
-    <div class="foot-line">Autorski sadržaj · Usklađeno s <a href="https://www.ncvvo.hr/ispitni-katalozi-za-drzavnu-maturu-2025-2026/" target="_blank" rel="noopener noreferrer">NCVVO</a> ispitnim katalogom · Ažurirano <time datetime="2026-04-18">travanj 2026.</time></div>
+    <div class="foot-line">Autorski sadržaj · Usklađeno s <a href="https://www.ncvvo.hr/ispitni-katalozi-za-drzavnu-maturu-2026-2027/" target="_blank" rel="noopener noreferrer">NCVVO</a> ispitnim katalogom · Ažurirano <time datetime="2026-12-26">prosinac 2026.</time></div>
     <div class="foot-line foot-feedback">
       <span class="foot-fb-q">Imaš prijedlog ili si uočio grešku?</span>
       <button type="button" class="foot-fb-btn" onclick="openFeedbackModal()">📝 Prijavi →</button>
@@ -6654,10 +6654,7 @@ hr:not([class]){
 }
 `;
 const STYLES_CSS = SHARED_LANG_CSS + '\n' + CHAPTER_CSS_DELTA;
-const SCRIPTS_JS = `/* ══ SUPABASE CONFIG ══ */
-var SUPABASE_URL = 'https://your-project.supabase.co';
-var SUPABASE_ANON_KEY = 'your-anon-key-here';
-
+const SCRIPTS_JS = `
 var CURRENT_CHAPTER = {
   subject: 'hrvatski',
   code: 'h27',
@@ -6665,10 +6662,10 @@ var CURRENT_CHAPTER = {
 };
 /* ══ COUNTDOWN — sljedeći maturalni rok ══
    Konfigurabilno: promijeni datum ovdje za različite sezone.
-   Ljetni rok 2026: 8. lipnja 2026 (približno — NCVVO objavljuje točan datum)
+   Ljetni rok 2027.: test i sažetak 16. lipnja, esej 17. lipnja (izvor: NCVVO)
 ═════════════════════════════════════════════ */
-var MATURA_NEXT = new Date('2026-06-08T08:00:00+02:00');
-var MATURA_LABEL = 'Ljetna matura 2026';
+var MATURA_NEXT = new Date((window.__MT_MATURA||{}).dan1||'2027-06-16T09:00:00+02:00');
+var MATURA_LABEL = 'Ljetna matura 2027';
 
 function daysToMatura(){
   var now = new Date();
@@ -6782,84 +6779,7 @@ function closeFeedbackModal(){
 }
 
 function submitFeedback(ev){
-  ev.preventDefault();
-  var msgEl = document.getElementById('fb-message');
-  var emailEl = document.getElementById('fb-email');
-  var btn = document.getElementById('fb-submit');
-  var fbMsg = document.getElementById('fb-msg');
-  var typeEl = document.querySelector('input[name="fb-type"]:checked');
-
-  var message = (msgEl && msgEl.value || '').trim();
-  var email = (emailEl && emailEl.value || '').trim().toLowerCase();
-  var feedbackType = (typeEl && typeEl.value) || 'general';
-
-  if(message.length < 3){
-    if(fbMsg){fbMsg.className='modal-msg show error'; fbMsg.textContent='✗ Poruka mora imati barem 3 znaka.'}
-    return false;
-  }
-  if(message.length > 5000){
-    if(fbMsg){fbMsg.className='modal-msg show error'; fbMsg.textContent='✗ Poruka ne smije biti dulja od 5000 znakova.'}
-    return false;
-  }
-  if(email && !/^[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}$/i.test(email)){
-    if(fbMsg){fbMsg.className='modal-msg show error'; fbMsg.textContent='✗ E-mail adresa nije valjana.'}
-    return false;
-  }
-
-  btn.disabled = true;
-  btn.textContent = 'Šaljem...';
-  if(fbMsg) fbMsg.className = 'modal-msg';
-
-  var payload = {
-    p_message: message,
-    p_feedback_type: feedbackType,
-    p_email: email || null,
-    p_subject: CURRENT_CHAPTER.subject,
-    p_chapter_code: CURRENT_CHAPTER.code,
-    p_tab_index: (function(){ try{ return JSON.parse(localStorage.getItem('mt.hrv.h27.tab') || '0') }catch(e){return 0} })(),
-    p_url: window.location.href,
-    p_viewport_width: window.innerWidth,
-    p_viewport_height: window.innerHeight
-  };
-
-  if(SUPABASE_URL.indexOf('your-project') >= 0){
-    setTimeout(function(){
-      if(fbMsg){fbMsg.className='modal-msg show success'; fbMsg.textContent='✓ Hvala! Poruka primljena.'}
-      var form = document.getElementById('fb-form');
-      if(form) form.style.display = 'none';
-      if(typeof track === 'function') track('feedback_submit', {type: feedbackType, offline: true}, 'engagement');
-      setTimeout(closeFeedbackModal, 2400);
-    }, 600);
-    return false;
-  }
-
-  fetch(SUPABASE_URL + '/rest/v1/rpc/submit_feedback', {
-    method: 'POST',
-    headers: {
-      'apikey': SUPABASE_ANON_KEY,
-      'Authorization': 'Bearer ' + SUPABASE_ANON_KEY,
-      'Content-Type': 'application/json'
-    },
-    body: JSON.stringify(payload)
-  }).then(function(r){ return r.json() }).then(function(res){
-    if(res && res.success){
-      if(fbMsg){fbMsg.className='modal-msg show success'; fbMsg.textContent='✓ '+(res.message || 'Hvala! Primili smo tvoju poruku.')}
-      var form = document.getElementById('fb-form');
-      if(form) form.style.display = 'none';
-      if(typeof track === 'function') track('feedback_submit', {type: feedbackType, has_email: !!email}, 'engagement');
-      setTimeout(closeFeedbackModal, 2400);
-    } else {
-      if(fbMsg){fbMsg.className='modal-msg show error'; fbMsg.textContent='✗ '+((res && res.message) || 'Nešto je pošlo krivo. Pokušaj ponovo ili pošalji e-mail direktno.')}
-      btn.disabled = false;
-      btn.textContent = 'Pošalji →';
-    }
-  }).catch(function(){
-    if(fbMsg){fbMsg.className='modal-msg show error'; fbMsg.textContent='✗ Greška u mreži. Pošalji e-mail na maturirajgreske@gmail.com'}
-    btn.disabled = false;
-    btn.textContent = 'Pošalji →';
-  });
-
-  return false;
+  return window.__mtSubmitFeedback(ev);
 }
 
 
@@ -6877,16 +6797,16 @@ const CP_ITEMS=[
 ];
 
 const DIAG0_Q=[
-  {q:\`Koliko vremena imaš za pisanje školskog eseja na maturi?\`,o:[\`4 sata\`,\`2 sata\`],t:0,e:\`Na državnoj maturi imaš 4 sata za pisanje školskog eseja.\`},
-  {q:\`Koliko riječi mora imati esej?\`,o:[\`350-450 riječi\`,\`200-300 riječi\`],t:0,e:\`Standard za maturu: 350-450 riječi. Manje od 350 ili više od 450 vodi penalizaciji.\`},
+  {q:\`Koliko vremena imaš za pisanje školskog eseja na maturi?\`,o:[\`160 minuta\`,\`4 sata\`],t:0,e:\`Školski esej piše se 160 minuta, drugoga dana ispita.\`},
+  {q:\`Koliko riječi mora imati esej?\`,o:[\`Najmanje 440 riječi\`,\`200-300 riječi\`],t:0,e:\`Katalog traži najmanje 440 riječi. Dopušteno je odstupanje od 10 %; kraći esej se ne vrednuje.\`},
   {q:\`Koliko tipova školskog eseja postoji?\`,o:[\`3 tipa\`,\`5 tipova\`],t:0,e:\`Tri tipa: interpretativni, raspravljački, usporedna analiza.\`},
-  {q:\`Koji kriterij ima najveću težinu u ocjenjivanju?\`,o:[\`Sadržaj i stil su izjednačeni (40%+40%)\`,\`Pismenost (50%)\`],t:0,e:\`Sadržaj 40% + Stil 40% + Pismenost 20%. Sadržaj i stil su podjednako važni.\`},
-  {q:\`Što je glavni cilj UVODA?\`,o:[\`Postaviti tezu i pripremiti čitatelja\`,\`Iznijeti zaključak\`],t:0,e:\`Uvod (~50 riječi) postavlja tezu i kontekst, ne iznosi zaključak.\`},
+  {q:\`Kako se boduje školski esej?\`,o:[\`Pet sastavnica, svaka po najviše 3 boda\`,\`Samo sadržaj i pismenost\`],t:0,e:\`Središnja tvrdnja, argumentacija, povezanost teksta, upotreba rječnika te pravopisna i gramatička točnost. Ukupno 15 bodova, ponderirano 30.\`},
+  {q:\`Što je glavni cilj UVODA?\`,o:[\`Postaviti tezu i pripremiti čitatelja\`,\`Iznijeti zaključak\`],t:0,e:\`Uvod postavlja tezu i kontekst, ne iznosi zaključak.\`},
   {q:\`Koji esej zahtjeva analizu jednog djela?\`,o:[\`Interpretativni\`,\`Raspravljački\`],t:0,e:\`Interpretativni esej analizira jedno književno djelo (tema, likovi, stil, poruka).\`},
   {q:\`Koji esej traži zauzimanje stava i argumentaciju?\`,o:[\`Raspravljački\`,\`Usporedna analiza\`],t:0,e:\`Raspravljački esej traži stav (teza) + argumente za i protiv + zaključak.\`},
   {q:\`Što je usporedna analiza?\`,o:[\`Komparacija dvaju ili više djela\`,\`Analiza jednog autora\`],t:0,e:\`Usporedna analiza komparira dva ili više djela po kriteriju (tema, stil, lik, poruka).\`},
-  {q:\`Koliko paragrafa minimum mora imati razrada?\`,o:[\`3 paragrafa\`,\`1 paragraf\`],t:0,e:\`Razrada (~250 riječi) treba imati minimum 3 paragrafa za logičan slijed misli.\`},
-  {q:\`Koja je glavna funkcija ZAKLJUČKA?\`,o:[\`Sintetizirati i vratiti se na uvodnu tezu\`,\`Donijeti nove informacije\`],t:0,e:\`Zaključak (~100 riječi) sintetizira razradu i vraća se na uvodnu tezu — NE iznosi nove informacije.\`},
+  {q:\`Koliko paragrafa minimum mora imati razrada?\`,o:[\`3 paragrafa\`,\`1 paragraf\`],t:0,e:\`Razrada (~350 riječi) treba imati minimum 3 paragrafa za logičan slijed misli.\`},
+  {q:\`Koja je glavna funkcija ZAKLJUČKA?\`,o:[\`Sintetizirati i vratiti se na uvodnu tezu\`,\`Donijeti nove informacije\`],t:0,e:\`Zaključak (~70 riječi) sintetizira razradu i vraća se na uvodnu tezu — NE iznosi nove informacije.\`},
   {q:\`Što su tranzicije u eseju?\`,o:[\`Veze između paragrafa za logičan slijed\`,\`Završne rečenice paragrafa\`],t:0,e:\`Tranzicije su rečenice/fraze koje povezuju paragrafe (npr. „Nadalje", „S druge strane", „Konačno").\`},
   {q:\`Što je teza eseja?\`,o:[\`Glavna ideja koju esej brani\`,\`Naslov eseja\`],t:0,e:\`Teza je glavna tvrdnja/ideja eseja koju razrada brani argumentima i primjerima.\`},
 ];
@@ -6928,14 +6848,14 @@ function closeSb(){
    COUNTDOWN
 ═══════════════════════════════════ */
 (function(){
-  // Datum ispita Hrv. jezik — ljetni rok 2025./2026.
-  // Dan 1 (test + sažetak): 15. lipnja 2026.
-  // Dan 2 (esej):           16. lipnja 2026.
-  // Izvor: NCVVO kalendar 2025./2026.
+  // Datum ispita Hrv. jezik — ljetni rok 2026./2027.
+  // Dan 1 (test + sažetak): 16. lipnja 2027.
+  // Dan 2 (esej): 17. lipnja 2027.
+  // Izvor: NCVVO kalendar 2026./2027.
   const now=new Date();
   const todayLocal=new Date(now.getFullYear(),now.getMonth(),now.getDate());
-  const dan1=new Date(2026,5,15); // 15. lipnja 2026. — lokalno (month je 0-indexed!)
-  const dan2=new Date(2026,5,16); // 16. lipnja 2026.
+  const dan1=new Date((window.__MT_MATURA||{}).dan1||'2027-06-16T09:00:00+02:00'); // 16. lipnja 2027., 9.00
+  const dan2=new Date((window.__MT_MATURA||{}).dan2||'2027-06-17T09:00:00+02:00'); // 17. lipnja 2027., 9.00
   const target=todayLocal<=dan1?dan1:dan2; // Prikaži dan 1, pa dan 2
   const diff=Math.round((target-todayLocal)/(1000*60*60*24));
   const el=document.getElementById('cd-days');
@@ -7036,19 +6956,19 @@ if('speechSynthesis' in window && window.speechSynthesis.onvoiceschanged !== und
 
 const POJM_DATA2 = [
   // STRUKTURA (10)
-  {kat:'struktura', term:\`Uvod\`, def:\`Prvi dio eseja (50-70 riječi). Postavlja kontekst i tezu. Klјučno: ne smije biti generički ili klišejski.\`, star:true},
-  {kat:'struktura', term:\`Razrada\`, def:\`Središnji dio eseja (250-300 riječi, 3-4 paragrafa). Razvija tezu kroz argumente, primjere, citate.\`, star:true},
-  {kat:'struktura', term:\`Zaključak\`, def:\`Zadnji dio eseja (80-100 riječi). Sintetizira razradu i vraća se na uvodnu tezu. NIKAD ne donosi nove informacije.\`, star:true},
+  {kat:'struktura', term:\`Uvod\`, def:\`Prvi dio eseja (60–80 riječi). Postavlja kontekst i tezu. Klјučno: ne smije biti generički ili klišejski.\`, star:true},
+  {kat:'struktura', term:\`Razrada\`, def:\`Središnji dio eseja (320–380 riječi, 3-4 paragrafa). Razvija tezu kroz argumente, primjere, citate.\`, star:true},
+  {kat:'struktura', term:\`Zaključak\`, def:\`Zadnji dio eseja (60–80 riječi). Sintetizira razradu i vraća se na uvodnu tezu. NIKAD ne donosi nove informacije.\`, star:true},
   {kat:'struktura', term:\`Teza\`, def:\`Glavna tvrdnja eseja koju razrada brani argumentima i primjerima. Mora biti jasna, specifična, branjiva.\`, star:true},
   {kat:'struktura', term:\`Paragraf\`, def:\`Logička jedinica eseja. Pravilo: 1 paragraf = 1 glavna ideja + dokaz/primjer + tranzicija na sljedeći.\`, star:true},
   {kat:'struktura', term:\`Tranzicija\`, def:\`Veza između paragrafa za logičan slijed. Primjeri: „Nadalje", „S druge strane", „Konačno", „Slično tome".\`, star:true},
   {kat:'struktura', term:\`UKR formula\`, def:\`Mnemotehnika: Uvod + Razrada + Zaključak. 3-dijelna struktura koja vrijedi za sva 3 tipa eseja.\`, star:true},
-  {kat:'struktura', term:\`Word count\`, def:\`Broj riječi u eseju. Ciljani raspon: 350-450. Izvan ovih granica = penalizacija. Idealno: 380-430.\`, star:true},
+  {kat:'struktura', term:\`Word count\`, def:\`Broj riječi u eseju. Najmanje 440; ispod 396 esej se ne vrednuje. Siguran cilj: 450–540.\`, star:true},
   {kat:'struktura', term:\`Naslov eseja\`, def:\`Često zadan, ali ako ne — formuliraj nakon pisanja. Mora odražavati glavnu tezu.\`, star:false},
   {kat:'struktura', term:\`Logičan slijed\`, def:\`Misli idu od jednostavnijih ka složenijima. Ne preskaču. Tranzicije ih vežu.\`, star:true},
   
   // TIPOVI ESEJA (8)
-  {kat:'tipovi', term:\`Interpretativni esej\`, def:\`Analiza jednog književnog djela (tema, likovi, stil, poruka). Najčešći tip na maturi (~50%).\`, star:true},
+  {kat:'tipovi', term:\`Interpretativni esej\`, def:\`Analiza jednog književnog djela (tema, likovi, stil, poruka). Piše se na maturi 2026./2027.\`, star:true},
   {kat:'tipovi', term:\`Raspravljački esej\`, def:\`Esej u kojem se zauzima stav i brani argumentima. Tema obično društvena. Mora imati jasnu tezu.\`, star:true},
   {kat:'tipovi', term:\`Usporedna analiza\`, def:\`Komparacija dvaju (ili više) djela po kriteriju: tema, lik, stil, poruka. Najteži tip.\`, star:true},
   {kat:'tipovi', term:\`Blok metoda\`, def:\`Metoda usporedbe: prvo cijela analiza A, zatim cijela analiza B, na kraju usporedba u zaključku.\`, star:false},
@@ -7085,17 +7005,17 @@ const POJM_DATA2 = [
   {kat:'pismenost', term:\`Hrvatski navodnici\`, def:\`Standard: „..." (dolje gore). Engleski "..." je pravopisna greška.\`, star:true},
   {kat:'pismenost', term:\`Vokativ\`, def:\`Padež oslovljavanja. UVIJEK ima zarez. „Marko, dođi."\`, star:false},
   {kat:'pismenost', term:\`Apozicija\`, def:\`Pojašnjenje uz imenicu, odvojeno zarezima s obje strane. „Marko, moj prijatelj, došao je."\`, star:false},
-  {kat:'pismenost', term:\`Lektura\`, def:\`Pažljiva revizija eseja prije predaje. Ključno: ostaviti vremena (1 sat).\`, star:true},
+  {kat:'pismenost', term:\`Lektura\`, def:\`Pažljiva revizija eseja prije predaje. Ključno: ostaviti vremena (30 min).\`, star:true},
   {kat:'pismenost', term:\`Tipografska greška\`, def:\`Slučajna greška pri pisanju (pretipkala, dvostruka slova). Lektorirat će ih revizija.\`, star:false},
   {kat:'pismenost', term:\`Rukopis\`, def:\`Esej se piše rukom na maturi. Neuredan rukopis otežava ocjenjivanje — gubi bodove.\`, star:false},
   
   // OCJENJIVANJE (6)
-  {kat:'ocjena', term:\`Sadržaj (40%)\`, def:\`Kriterij ocjenjivanja: kvaliteta argumenata, primjera, kontekstualizacije.\`, star:true},
-  {kat:'ocjena', term:\`Stil (40%)\`, def:\`Kriterij ocjenjivanja: bogat rječnik, stilske figure, varijacija rečenica.\`, star:true},
-  {kat:'ocjena', term:\`Pismenost (20%)\`, def:\`Kriterij ocjenjivanja: pravopis, interpunkcija, navodnici, formatiranje.\`, star:true},
+  {kat:'ocjena', term:\`Središnja tvrdnja i argumentacija\`, def:\`Dvije sastavnice, svaka do 3 boda. Bez barem jednoga boda za središnju tvrdnju esej se ne vrednuje.\`, star:true},
+  {kat:'ocjena', term:\`Povezanost teksta i rječnik\`, def:\`Dvije sastavnice, svaka do 3 boda: povezani uvod, razrada i zaključak te širok rječnik i točni književni pojmovi.\`, star:true},
+  {kat:'ocjena', term:\`Pravopisna i gramatička točnost\`, def:\`Peta sastavnica, do 3 boda.\`, star:true},
   {kat:'ocjena', term:\`NCVVO\`, def:\`Nacionalni centar za vanjsko vrednovanje obrazovanja. Provodi maturu i postavlja kriterije.\`, star:false},
-  {kat:'ocjena', term:\`Kriteriji ocjenjivanja\`, def:\`3 kriterija: sadržaj 40% + stil 40% + pismenost 20%.\`, star:true},
-  {kat:'ocjena', term:\`Bodovi za esej\`, def:\`Esej čini ~40% ukupnih bodova mature iz hrvatskog. Najveći individualni element.\`, star:true},
+  {kat:'ocjena', term:\`Kriteriji ocjenjivanja\`, def:\`5 sastavnica po 3 boda: središnja tvrdnja, argumentacija, povezanost teksta, upotreba rječnika, pravopisna i gramatička točnost.\`, star:true},
+  {kat:'ocjena', term:\`Bodovi za esej\`, def:\`Esej nosi 30 od 110 bodova (27 %). 15 osvojivih bodova množi se s 2.\`, star:true},
 ];let pojm2Active = 'all';
 let pojm2Mode = 'grid';
 let pj2Data = [];
@@ -10033,36 +9953,11 @@ async function aiAsk(){
   answerEl.scrollIntoView({behavior:'smooth', block:'nearest'});
   
   try {
-    const response = await fetch("https://api.anthropic.com/v1/messages", {
-      method: "POST",
-      headers: {"Content-Type": "application/json"},
-      body: JSON.stringify({
-        model: "claude-sonnet-4-20250514",
-        max_tokens: 1000,
-        system: \`Ti si AI profesor hrvatskog jezika specijaliziran za SINTAKSU za srednjoškolce pred maturom. Odgovaraj točno, jasno, s konkretnim primjerima na hrvatskom. Strukturiraj odgovor: 1) kratka definicija, 2) ključno pravilo, 3) 2-3 primjera s objašnjenjima, 4) trik za maturu. Maksimalno 200 riječi. Koristi <strong> za naglašavanje, <em> za primjere. Ne koristi markdown ## ili **. Specijalizacija: rečenični članovi (SPO-AAP), vrste rečenica, složene rečenice (nezavisno + zavisno, 6+12 vrsta), interpunkcija, veznici.\`,
-        messages: [{role: "user", content: question}]
-      })
+    const text = await window.__mtAiAsk({
+      system: \`Ti si AI profesor hrvatskog jezika specijaliziran za SINTAKSU za srednjoškolce pred maturom. Odgovaraj točno, jasno, s konkretnim primjerima na hrvatskom. Strukturiraj odgovor: 1) kratka definicija, 2) ključno pravilo, 3) 2-3 primjera s objašnjenjima, 4) trik za maturu. Maksimalno 200 riječi. Koristi <strong> za naglašavanje, <em> za primjere. Ne koristi markdown ## ili **. Specijalizacija: rečenični članovi (SPO-AAP), vrste rečenica, složene rečenice (nezavisno + zavisno, 6+12 vrsta), interpunkcija, veznici.\`,
+      content: question
     });
-    
-    if(!response.ok){
-      throw new Error(\`API error: \${response.status}\`);
-    }
-    
-    const data = await response.json();
-    const text = data.content
-      .filter(b => b.type === 'text')
-      .map(b => b.text)
-      .join('\\n');
-    
-    // Safe render — only allow specific HTML tags
-    const safe = text
-      .replace(/&/g, '&amp;')
-      .replace(/</g, '&lt;')
-      .replace(/>/g, '&gt;')
-      .replace(/&lt;strong&gt;/g, '<strong>').replace(/&lt;\\/strong&gt;/g, '</strong>')
-      .replace(/&lt;em&gt;/g, '<em>').replace(/&lt;\\/em&gt;/g, '</em>')
-      .replace(/&lt;br\\s*\\/?&gt;/g, '<br>')
-      .replace(/\\n/g, '<br>');
+    const safe = window.__mtSafeHtml(text);
     
     answerTextEl.innerHTML = safe;
     
@@ -10077,8 +9972,8 @@ async function aiAsk(){
     
   } catch(err){
     answerTextEl.innerHTML = \`<div style="color:var(--red);padding:12px;background:rgba(224,82,82,.06);border-left:3px solid var(--red);border-radius:var(--r1)">
-      <strong>⚠ Greška:</strong> AI tutor trenutno nije dostupan. Pokušaj ponovo za nekoliko sekundi.<br>
-      Ako problem potraje, koristi <strong>Sintaktički parser</strong> iznad ili se obrati na Maturiraj.hr help.
+      <strong>⚠ Greška:</strong> \${window.__mtSafeHtml(err.message)}<br>
+      U međuvremenu koristi <strong>Sintaktički parser</strong> iznad.
     </div>\`;
     console.error('AI error:', err);
   }
@@ -11665,8 +11560,8 @@ if(document.readyState === 'loading'){
 // ═══════════════════════════════════
 const INTERP_QS = [
   // ━━━ INTERPRETATIVNI (10) ━━━
-  {cat:'interp', q:\`Što je glavni cilj uvoda u interpretativnom eseju?\`, opts:[\`Postaviti tezu i kontekst djela\`, \`Iznijeti zaključak\`], correct:0, e:\`Uvod (50-70 riječi) postavlja kontekst djela + tezu interpretacije.\`},
-  {cat:'interp', q:\`Koja je idealna duljina razrade?\`, opts:[\`250-300 riječi (3-4 paragrafa)\`, \`400 riječi (1 paragraf)\`], correct:0, e:\`Razrada je središnji dio: 250-300 riječi + minimum 3 paragrafa.\`},
+  {cat:'interp', q:\`Što je glavni cilj uvoda u interpretativnom eseju?\`, opts:[\`Postaviti tezu i kontekst djela\`, \`Iznijeti zaključak\`], correct:0, e:\`Uvod (60–80 riječi) postavlja kontekst djela + tezu interpretacije.\`},
+  {cat:'interp', q:\`Koja je idealna duljina razrade?\`, opts:[\`320–380 riječi (3-4 paragrafa)\`, \`400 riječi (1 paragraf)\`], correct:0, e:\`Razrada je središnji dio: 320–380 riječi + minimum 3 paragrafa.\`},
   {cat:'interp', q:\`Što čini DOBRU tezu interpretativnog eseja?\`, opts:[\`Specifična tvrdnja o djelu\`, \`Životopis autora\`], correct:0, e:\`Teza mora biti specifična i branjiva — ne biografski podaci.\`},
   {cat:'interp', q:\`Koji elementi se obrađuju u razradi?\`, opts:[\`Tema, likovi, stil, poruka\`, \`Životopis i nagrade autora\`], correct:0, e:\`Standardna razrada: P1 tema + kontekst, P2 likovi, P3 stil, P4 poruka.\`},
   {cat:'interp', q:\`Što je „kontekst djela"?\`, opts:[\`Povijesno-kulturološko okruženje\`, \`Naslov djela\`], correct:0, e:\`Kontekst = razdoblje, kulturni kontekst, biografski podaci relevantni za djelo.\`},
@@ -11682,7 +11577,7 @@ const INTERP_QS = [
   {cat:'rasp', q:\`Koji je TIP DOKAZA jaki argument?\`, opts:[\`Statistike i konkretni primjeri\`, \`„Mislim da..."\`], correct:0, e:\`Dokazi: činjenice, statistike, citati, logični lanac. Ne subjektivni dojmovi.\`},
   {cat:'rasp', q:\`Zašto SPOMINJEŠ protuargumente?\`, opts:[\`Jača esej (pokazuje da poznaješ obje strane)\`, \`Da bi esej bio dulji\`], correct:0, e:\`Spomenom protuargumenata pokazuješ kompletnost — onda ih opovrgneš.\`},
   {cat:'rasp', q:\`Što je LOŠA teza raspravljačkog eseja?\`, opts:[\`„Mislim da je to dobro i loše."\`, \`„Argumenti pokazuju da..."\`], correct:0, e:\`Loša teza je preopćenita ili kontradiktorna.\`},
-  {cat:'rasp', q:\`Koliko ARGUMENATA treba u razradi?\`, opts:[\`2-3 jaka argumenta s dokazima\`, \`1 argument detaljno objasnjen\`], correct:0, e:\`2-3 jaka argumenta + dokazi je optimalno za 350-450 riječi.\`},
+  {cat:'rasp', q:\`Koliko ARGUMENATA treba u razradi?\`, opts:[\`2-3 jaka argumenta s dokazima\`, \`1 argument detaljno objasnjen\`], correct:0, e:\`2-3 jaka argumenta + dokazi je optimalno za esej od najmanje 440 riječi.\`},
   {cat:'rasp', q:\`Što treba reći o suprotnim stavovima?\`, opts:[\`Spomeni ih i opovrgni dokazima\`, \`Ignoriraj ih\`], correct:0, e:\`Spomeni („Neki će reći da...") + opovrgni („No taj argument zanemaruje...").\`},
   {cat:'rasp', q:\`Što je najvažnije u zaključku raspravljačkog eseja?\`, opts:[\`Potvrditi tezu + univerzalna poruka\`, \`Dodati novi argument\`], correct:0, e:\`Zaključak potvrđuje tezu nakon argumentacije + daje širu poruku.\`},
   {cat:'rasp', q:\`Koja je NAJVEĆA greška raspravljačkog eseja?\`, opts:[\`Nemati jasan stav (balansirati bez zaključka)\`, \`Imati previše argumenata\`], correct:0, e:\`Raspravljački esej MORA imati stav. Bez teze nema bodova.\`},
@@ -11694,7 +11589,7 @@ const INTERP_QS = [
   {cat:'usp', q:\`Koji je TIPIČNI kriterij usporedbe?\`, opts:[\`Tema, likovi, stil, poruka\`, \`Naslov, godina, broj stranica\`], correct:0, e:\`Smisleni kriteriji: tema, lik, stil, poruka — književni elementi.\`},
   {cat:'usp', q:\`Što je DOBRA teza komparativnog eseja?\`, opts:[\`„Iako oba djela tematiziraju X, pristupi se razlikuju u..."\`, \`„A i B su slični."\`], correct:0, e:\`Dobra teza specificira što usporedba ZNAČI, ne samo da postoji.\`},
   {cat:'usp', q:\`Koliko paragrafa treba paralelna metoda?\`, opts:[\`3-4 paragrafa po kriterijima\`, \`2 paragrafa: jedan za A, jedan za B\`], correct:0, e:\`Paralelna metoda: P1 tema (A i B), P2 likovi (A i B), P3 stil (A i B).\`},
-  {cat:'usp', q:\`Što je MANA blok metode?\`, opts:[\`Usporedba je tek u zaključku — esej djeluje nepovezano\`, \`Predugo je za 350-450 riječi\`], correct:0, e:\`Blok metoda razdvaja A i B do zaključka — slabija koherencija.\`},
+  {cat:'usp', q:\`Što je MANA blok metode?\`, opts:[\`Usporedba je tek u zaključku — esej djeluje nepovezano\`, \`Traži previše riječi\`], correct:0, e:\`Blok metoda razdvaja A i B do zaključka — slabija koherencija.\`},
   {cat:'usp', q:\`Što treba zaključak komparativnog eseja?\`, opts:[\`Što usporedba otkriva o oba djela\`, \`Listu svih sličnosti\`], correct:0, e:\`Zaključak interpretira ŠTO usporedba znači, ne samo nabraja.\`},
   {cat:'usp', q:\`Koji je „kriterij usporedbe"?\`, opts:[\`Aspekt po kojem se djela uspoređuju (npr. tema)\`, \`Naslov eseja\`], correct:0, e:\`Kriterij = aspekt: tema, lik, stil, poruka, kontekst.\`},
   {cat:'usp', q:\`Što je LOŠA teza komparativnog eseja?\`, opts:[\`„A je bolji od B." (vrijednosno)\`, \`„Oba djela tematiziraju X iz različitih kuteva..."\`], correct:0, e:\`Vrijednosni sudovi nisu cilj — analiza je.\`},
@@ -11710,7 +11605,7 @@ const INTERP_QS = [
   {cat:'stil', q:\`Što je SINONIM za „važno"?\`, opts:[\`Presudno, ključno, neophodno\`, \`Veliko, debelo, široko\`], correct:0, e:\`Sinonimi su semantički bliske riječi, ne fizički atributi.\`},
   {cat:'stil', q:\`Koja je TRANZICIJA za POSLJEDICU?\`, opts:[\`Stoga, zbog toga, posljedično\`, \`Nadalje, također, k tome\`], correct:0, e:\`Posljedica = stoga / zbog toga. Dodavanje = nadalje / također.\`},
   {cat:'stil', q:\`Što je „bogat rječnik" u eseju?\`, opts:[\`Varijacija sinonima, izbjegavanje ponavljanja\`, \`Korištenje stranih riječi\`], correct:0, e:\`Bogat rječnik = sinonimi i izbjegavanje istih riječi 5+ puta.\`},
-  {cat:'stil', q:\`Koji udio bodova nosi STIL na maturi?\`, opts:[\`40%\`, \`10%\`], correct:0, e:\`Sadržaj 40% + Stil 40% + Pismenost 20%. Stil je jednako važan kao sadržaj.\`},
+  {cat:'stil', q:\`Koliko bodova nosi sastavnica „upotreba rječnika”?\`, opts:[\`3 od 15\`, \`6 od 15\`], correct:0, e:\`Svaka od pet sastavnica nosi najviše 3 boda.\`},
 ];
 
 // ═══════════════════════════════════
@@ -12302,7 +12197,7 @@ let wsState = {
   currentTopicId: null,
   timerActive: false,
   timerStart: null,
-  timerDuration: 14400, // 4 hours default
+  timerDuration: 9600, // 160 minuta
   timerInterval: null,
   autoSaveInterval: null
 };
@@ -12466,7 +12361,7 @@ function wsGetInProgress(){
             const parsed = JSON.parse(data);
             if(parsed.text && parsed.text.trim().length > 0){
               const wc = wsCountWords(parsed.text);
-              const status = wc < 350 ? \`\${350-wc}r premalo\` : (wc > 450 ? \`+\${wc-450}r previše\` : '✓ idealno');
+              const status = wc < 440 ? \`\${440-wc}r premalo\` : '✓ dovoljno';
               inProgress.push({id, wordCount: wc, statusLabel: status});
             }
           } catch(e){}
@@ -12575,7 +12470,7 @@ function wsRenderWorkspace(topicId){
             <div class="ws-timer-controls">
               <div class="ws-timer-display" id="ws-timer-display">00:00</div>
               <div class="ws-timer-buttons">
-                <button type="button" class="ws-timer-btn" onclick="wsSetTimer(14400)">4h</button>
+                <button type="button" class="ws-timer-btn" onclick="wsSetTimer(9600)">160 min</button>
                 <button type="button" class="ws-timer-btn" onclick="wsSetTimer(7200)">2h</button>
                 <button type="button" class="ws-timer-btn" onclick="wsSetTimer(3600)">1h</button>
                 <button type="button" class="ws-timer-btn" id="ws-timer-toggle" onclick="wsToggleTimer()">▶ Start</button>
@@ -12588,15 +12483,15 @@ function wsRenderWorkspace(topicId){
             <div class="ws-structure">
               <div class="ws-structure-row" id="ws-struct-uvod">
                 <span class="ws-structure-name">Uvod</span>
-                <span class="ws-structure-target">~50r</span>
+                <span class="ws-structure-target">~70r</span>
               </div>
               <div class="ws-structure-row" id="ws-struct-razrada">
                 <span class="ws-structure-name">Razrada</span>
-                <span class="ws-structure-target">~250r</span>
+                <span class="ws-structure-target">~350r</span>
               </div>
               <div class="ws-structure-row" id="ws-struct-zaklj">
                 <span class="ws-structure-name">Zaključak</span>
-                <span class="ws-structure-target">~100r</span>
+                <span class="ws-structure-target">~70r</span>
               </div>
             </div>
           </div>
@@ -12615,7 +12510,7 @@ function wsRenderWorkspace(topicId){
           <div class="ws-statusbar">
             <div class="ws-counter" id="ws-counter">
               <span class="ws-counter-num" id="ws-counter-num">0</span>
-              <span class="ws-counter-target">/ 350-450 riječi</span>
+              <span class="ws-counter-target">/ najmanje 440 riječi</span>
             </div>
             <div class="ws-counter-bar">
               <div class="ws-counter-bar-fill" id="ws-counter-bar-fill"></div>
@@ -12680,14 +12575,11 @@ function wsUpdateCounter(){
   
   // Color coding
   let color, fillPct;
-  if(wc < 350){
+  if(wc < 440){
     color = 'var(--red)';
-    fillPct = (wc / 350) * 70; // 0-70% bar
-  } else if(wc <= 450){
-    color = 'var(--green)';
-    fillPct = 70 + ((wc - 350) / 100) * 30; // 70-100% bar
+    fillPct = (wc / 440) * 100;
   } else {
-    color = 'var(--gold)';
+    color = 'var(--green)';
     fillPct = 100;
   }
   
@@ -12873,7 +12765,7 @@ function wsLoadTimer(){
     if(stored){
       const state = JSON.parse(stored);
       if(state.topicId === wsState.currentTopicId){
-        wsState.timerDuration = state.duration || 14400;
+        wsState.timerDuration = state.duration || 9600;
         wsState.timerStart = state.start;
         wsState.timerActive = state.active;
         if(wsState.timerActive){
@@ -12938,7 +12830,7 @@ const CHECKLIST_ITEMS = [
   {cat:'pismenost', id:'p1', text:'Bez pravopisnih grešaka (vidi H25 Pravopis)', auto:false, important:true, link:'h25'},
   {cat:'pismenost', id:'p2', text:'Ispravna interpunkcija (vidi H26 Interpunkcija)', auto:false, important:true, link:'h26'},
   {cat:'pismenost', id:'p3', text:'Hrvatski navodnici „..." (ne engleski "...")', auto:true, autoCheck:'croatianQuotes'},
-  {cat:'pismenost', id:'p4', text:'Word count u rasponu 350-450 riječi', auto:true, autoCheck:'wordCount'},
+  {cat:'pismenost', id:'p4', text:'Najmanje 440 riječi', auto:true, autoCheck:'wordCount'},
   {cat:'pismenost', id:'p5', text:'Esej je pažljivo lektoriran (revidiran prije predaje)', auto:false},
 ];
 
@@ -13026,7 +12918,7 @@ function chkRunAutoChecks(){
     
     let result = false;
     if(item.autoCheck === 'wordCount'){
-      result = wc >= 350 && wc <= 450;
+      result = wc >= 440;
     } else if(item.autoCheck === 'paragraphs>=3'){
       result = paragraphs >= 3;
     } else if(item.autoCheck === 'hasQuotes'){
@@ -13226,13 +13118,13 @@ if(document.readyState === 'loading'){
 // ═══════════════════════════════════
 
 const AI_FEEDBACK_STORAGE_KEY = 'mt.hrv.h27.ai_feedback_history';
-const PRO_MODE_KEY = 'mt.hrv.pro_mode';
+const PRO_MODE_KEY = 'mt.pro_mode';
 const AI_DAILY_USAGE_KEY = 'mt.hrv.h27.ai_daily_usage';
 
-// Tier limits (mock-up)
+// Lokalni dnevni limit; stvarni provjerava /api/ai
 const TIER_LIMITS = {
   free: 0,        // No AI feedback
-  standard: 10,   // 10 calls/day
+  standard: 0,    // /api/ai traži Pro
   pro: 30         // 30 calls/day
 };
 
@@ -13243,7 +13135,7 @@ function aiIsProMode(){
   }
   // Fallback to legacy localStorage
   try {
-    return localStorage.getItem(PRO_MODE_KEY) === 'true' || localStorage.getItem(PRO_MODE_KEY) === 'standard';
+    return ['standard', 'pro'].includes(localStorage.getItem(PRO_MODE_KEY));
   } catch(e) { return false; }
 }
 
@@ -13281,32 +13173,6 @@ function aiIncrementUsage(){
   return usage.count;
 }
 
-function aiToggleProMode(){
-  // Open paywall via MT.Tier if available
-  if (typeof window.MT !== 'undefined' && window.MT.Tier) {
-    if (window.MT.Tier.getTier() === 'pro') {
-      // Already Pro — re-render
-      if (typeof aiRenderPanel === 'function') aiRenderPanel();
-      return;
-    }
-    window.MT.Tier.showPaywall({
-      feature: 'AI Feedback za esej',
-      requiredTier: 'pro',
-      reason: 'tier_locked'
-    });
-    return;
-  }
-  // Legacy fallback
-  const isPro = aiIsProMode();
-  try {
-    if(isPro){
-      localStorage.removeItem(PRO_MODE_KEY);
-    } else {
-      localStorage.setItem(PRO_MODE_KEY, 'true');
-    }
-  } catch(e){}
-  if (typeof aiRenderPanel === 'function') aiRenderPanel();
-}
 
 function aiRenderPanel(){
   const wrap = document.getElementById('ai-feedback-wrap');
@@ -13317,8 +13183,8 @@ function aiRenderPanel(){
   const limit = TIER_LIMITS[tier] || 0;
   const remaining = limit - usage.count;
   
-  if(tier === 'free'){
-    // FREE — show Pro CTA
+  if(tier !== 'pro'){
+    // Bez paketa Pro
     wrap.innerHTML = \`
       <div class="ai-cta">
         <div class="ai-cta-pill">⭐ PRO FEATURE</div>
@@ -13330,13 +13196,10 @@ function aiRenderPanel(){
           <div class="ai-cta-feature">✓ Detaljna analiza po 4 kategorije</div>
           <div class="ai-cta-feature">✓ Konkretne preporuke (ne samo generike)</div>
           <div class="ai-cta-feature">✓ Procjena ocjene</div>
-          <div class="ai-cta-feature">✓ Standard: 10 / Pro: 30 feedback-ova dnevno</div>
+          <div class="ai-cta-feature">✓ Uključeno u paket Pro</div>
         </div>
-        <button type="button" class="nb-btn primary ai-cta-btn" onclick="alert('🚧 Pretplata u izradi.\\n\\nUskoro: Standard 9.99€/mj · Pro 19.99€/mj')">
+        <button type="button" class="nb-btn primary ai-cta-btn" onclick="window.location.href='/pretplata'">
           ⭐ Pretplati se za Pro
-        </button>
-        <button type="button" class="ai-cta-test-btn" onclick="aiToggleProMode()">
-          🧪 Test: Toggle Pro mode (developer)
         </button>
       </div>
     \`;
@@ -13359,9 +13222,6 @@ function aiRenderPanel(){
       <div class="ai-panel-action">
         <button type="button" class="nb-btn primary ai-panel-btn" onclick="aiRunFeedback()" \${remaining <= 0 ? 'disabled' : ''}>
           \${remaining > 0 ? '🤖 Pokreni AI feedback' : '⛔ Iskorišten dnevni limit'}
-        </button>
-        <button type="button" class="ai-cta-test-btn" onclick="aiToggleProMode()">
-          🧪 Toggle tier (developer)
         </button>
       </div>
       
@@ -13428,13 +13288,16 @@ async function aiRunFeedback(){
     const systemPrompt = \`Ti si iskusan profesor hrvatskog jezika koji ocjenjuje školske eseje za državnu maturu.
 
 Kriteriji ocjenjivanja:
-- Sadržaj (40%): teza, argumentacija, primjeri/citati, kontekst, vlastita interpretacija
-- Stil (40%): bogat rječnik, stilske figure, varijacija rečenica, izbjegavanje klišeja
-- Pismenost (20%): pravopis, interpunkcija (hrvatski navodnici "..."), formatiranje, word count 350-450r
+Pet sastavnica NCVVO-a jednake težine:
+- sadrzaj: središnja tvrdnja (jasna, točna, odgovara na zadatak) i argumentacija (2-3 argumenta s citatima, parafrazama i kontekstom)
+- struktura: povezanost teksta (uvod, razrada, zaključak, logični odlomci)
+- stil: upotreba rječnika i književnoteorijskih pojmova
+- pismenost: pravopisna i gramatička točnost
 
 Pravila:
-- Esej mora biti 350-450 riječi
-- 3-dijelna struktura (Uvod 50-70r, Razrada 250-300r, Zaključak 80-100r)
+- Esej mora imati najmanje 440 riječi; ispod 396 se na maturi ne vrednuje, pa to jasno upozori
+- Gornja granica nije propisana
+- Trodijelna struktura (uvod, razrada, zaključak)
 - Tip eseja: \${topicType}
 
 Daj strukturiran feedback u sljedećem JSON formatu (samo JSON, ništa drugo):
@@ -13475,34 +13338,15 @@ Word count: \${wordCount}
 ESEJ:
 \${essay.text}
 
-Daj feedback po kriterijima. SAMO JSON u traženom formatu.\`;
+Daj feedback po kriterijima. SAMO JSON u traženom formatu, ukupno najviše 250 riječi.\`;
 
-    // 🚨 PRODUCTION TODO: Move this fetch to backend proxy (Next.js /api/ai-feedback)
-    // Current: API call from browser would expose API key in production.
-    // Plan: Next.js API route → Supabase tier check → proxy to Anthropic API → return result
-    const response = await fetch('https://api.anthropic.com/v1/messages', {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({
-        model: 'claude-sonnet-4-20250514',
-        max_tokens: 1500,
-        system: systemPrompt,
-        messages: [{ role: 'user', content: userPrompt }]
-      })
-    });
-    
-    if(!response.ok){
-      throw new Error('API request failed: ' + response.status);
-    }
-    
-    const data = await response.json();
-    const rawText = data.content.map(b => b.text || '').join('').trim();
+    const rawText = await window.__mtAiAsk({ system: systemPrompt, content: userPrompt });
     
     // Extract JSON
     let feedback;
     try {
       const cleanedText = rawText.replace(/\`\`\`json|\`\`\`/g, '').trim();
-      feedback = JSON.parse(cleanedText);
+      feedback = JSON.parse(cleanedText, (key, value) => typeof value === 'string' ? window.__mtSafeHtml(value) : value);
     } catch(parseErr){
       throw new Error('Ne mogu parsirati AI odgovor: ' + parseErr.message);
     }
@@ -13534,7 +13378,7 @@ Daj feedback po kriterijima. SAMO JSON u traženom formatu.\`;
     resultEl.innerHTML = \`
       <div class="ai-error">
         <div class="ai-error-title">❌ Greška pri AI feedback-u</div>
-        <div class="ai-error-msg">\${err.message}</div>
+        <div class="ai-error-msg">\${window.__mtSafeHtml(err.message)}</div>
         <div class="ai-error-hint">Provjeri internet vezu ili pokušaj kasnije.</div>
       </div>
     \`;
@@ -13873,17 +13717,6 @@ if(document.readyState === 'loading'){
   }
 
   /**
-   * Toggle tier (free → standard → pro → free)
-   * Koristi se u dev mode-u.
-   */
-  function toggleTier() {
-    const current = getTier();
-    const next = current === 'free' ? 'standard' : (current === 'standard' ? 'pro' : 'free');
-    setTier(next);
-    return next;
-  }
-
-  /**
    * Provjerava ima li korisnik feature.
    * @param {string} feature - npr 'ai_feedback', 'all_simulators'
    * @returns {boolean}
@@ -14098,10 +13931,6 @@ if(document.readyState === 'loading'){
         
         <div class="mt-paywall-footer">
           <a href="/pretplata" class="mt-paywall-link">Vidi sve tier opcije →</a>
-          <span class="mt-paywall-divider">·</span>
-          <button type="button" class="mt-paywall-link mt-paywall-link-btn" onclick="MT.Tier.toggleTierDevMode()">
-            🧪 Dev: Toggle tier (trenutno: \${getTier().toUpperCase()})
-          </button>
         </div>
       </div>
     \`;
@@ -14121,24 +13950,8 @@ if(document.readyState === 'loading'){
     }
   }
 
-  function subscribe(tier) {
-    // 🚨 PRODUCTION TODO: Stripe Checkout integration
-    // Plan: Stripe Checkout Session → success_url: /pretplata/success?tier=X
-    // Backend writes to Supabase user_subscriptions, then redirects back
-    
-    // For now: mock behavior — set tier, close paywall, reload
-    if (confirm(\`🚧 Pretplata u izradi (Stripe checkout uskoro).\\n\\nMock: Postaviti tier na \${tier === 'pro' ? 'Pro 19,99€' : 'Standard 9,99€'}/mj?\\n\\nKliknite OK za mock pretplatu.\`)) {
-      setTier(tier);
-      closePaywall();
-      location.reload();
-    }
-  }
-
-  function toggleTierDevMode() {
-    const next = toggleTier();
-    alert(\`🧪 Dev mode — tier postavljen na: \${next.toUpperCase()}\`);
-    closePaywall();
-    location.reload();
+  function subscribe() {
+    window.location.href = '/pretplata';
   }
 
   // ════════════════════════════════════════════════
@@ -14188,7 +14001,6 @@ if(document.readyState === 'loading'){
     // Core
     getTier,
     setTier,
-    toggleTier,
     getTierConfig,
     
     // Features
@@ -14205,7 +14017,6 @@ if(document.readyState === 'loading'){
     showPaywall,
     closePaywall,
     subscribe,
-    toggleTierDevMode,
     
     // UI
     injectSidebarBadge,

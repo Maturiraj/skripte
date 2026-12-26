@@ -13,7 +13,7 @@ import { createRequire } from 'node:module'
 import path from 'node:path'
 import { pathToFileURL, fileURLToPath } from 'node:url'
 
-export const ODGOVORI = '[data-qa-option], [data-ans], [role="radio"], input[type="radio"], label.opt, button.opt, button.option, [class*="opts"] > button, [class*="options"] > button, [class*="answers"] > button'
+export const ODGOVORI = '[data-qa-option], [data-ans], [role="radio"], input[type="radio"], label.opt, button.opt, button.option, button.qo, .q-opt, [class*="opts"] > button, [class*="options"] > button, [class*="answers"] > button'
 const SIRINE = [375, 1280]
 
 function playwright() {
@@ -22,6 +22,29 @@ function playwright() {
     try { return r(m) } catch { /* sljedeći */ }
   }
   throw new Error('Nema Playwrighta.')
+}
+
+// Aplikacija poglavlje prikazuje u iframeu, pa se mjeri i rješava u svakom okviru stranice.
+async function mjeriSve(page, sel) {
+  const nalazi = []
+  for (const f of page.frames()) {
+    try {
+      const n = await f.evaluate(mjeri, sel)
+      // Prazan pomoćni okvir nije nalaz.
+      nalazi.push(...(f === page.mainFrame() ? n : n.filter(x => x !== 'stranica je prazna')))
+    } catch { /* okvir je u međuvremenu nestao */ }
+  }
+  return nalazi
+}
+
+async function klikni(page, sel) {
+  const rok = Date.now() + 3000
+  do {
+    for (const f of page.frames()) {
+      try { await f.click(sel, { timeout: 500 }); return true } catch { /* sljedeći okvir */ }
+    }
+  } while (Date.now() < rok)
+  return false
 }
 
 /** Mjeri raspored u otvorenoj stranici. */
@@ -42,7 +65,7 @@ function mjeri(sel) {
     if (mali.length) nalazi.push(`odgovor niži od 32 px: ${mali.length} (npr. ${ime(mali[0])})`)
   }
   const tekst = document.body.innerText.trim()
-  if (tekst.length < 40) nalazi.push('stranica je prazna')
+  if (tekst.length < 40 && !document.querySelector('iframe')) nalazi.push('stranica je prazna')
   const sirovo = tekst.match(/\b(undefined|NaN)\b|\[object Object\]|\$\{|\[FRAC:/)
   if (sirovo) nalazi.push(`u tekstu stoji „${sirovo[0]}”`)
   return nalazi
@@ -50,6 +73,7 @@ function mjeri(sel) {
 
 /** Klikne po jedan odgovor u prvih n skupina (skupina = zajednički roditelj). */
 async function rijesi(page, sel, n) {
+  const cekaj = () => new Promise(r => setTimeout(r, 150))
   const oznaceno = await page.evaluate(([sel, n]) => {
     const skupine = new Map()
     for (const e of document.querySelectorAll(sel)) {
@@ -64,7 +88,7 @@ async function rijesi(page, sel, n) {
   for (const i of oznaceno) {
     const prije = await page.evaluate(() => document.body.innerHTML.replace(/ data-qa-klik="\d+"/g, ''))
     try { await page.click(`[data-qa-klik="${i}"]`, { timeout: 3000 }) } catch { continue }
-    await page.waitForTimeout(150)
+    await cekaj()
     kliknuto++
     if (prije !== await page.evaluate(() => document.body.innerHTML.replace(/ data-qa-klik="\d+"/g, ''))) promjena++
   }
@@ -92,13 +116,19 @@ export async function provjeriStranice(adrese, { n = 5, izlaz = '.qa-shots', sta
         try {
           await page.goto(url, { waitUntil: 'load', timeout: 60000 })
           await page.waitForTimeout(800)
-          for (const x of await page.evaluate(mjeri, odgovor)) greske.add(x)
+          for (const x of await mjeriSve(page, odgovor)) greske.add(x)
           await snimka('prije')
           for (const korak of otvori?.split('>>') ?? []) {
-            try { await page.click(korak.trim(), { timeout: 3000 }); await page.waitForTimeout(300) } catch { greske.add(`nije se dalo kliknuti: ${korak.trim()}`); break }
+            if (!await klikni(page, korak.trim())) { greske.add(`nije se dalo kliknuti: ${korak.trim()}`); break }
+            await page.waitForTimeout(500)
           }
-          ;({ kliknuto, promjena } = await rijesi(page, odgovor, n))
-          for (const x of await page.evaluate(mjeri, odgovor)) greske.add(x)
+          for (const f of page.frames()) {
+            if (kliknuto >= n) break
+            const r = await rijesi(f, odgovor, n - kliknuto)
+            kliknuto += r.kliknuto
+            promjena += r.promjena
+          }
+          for (const x of await mjeriSve(page, odgovor)) greske.add(x)
           await snimka('poslije')
           if (kliknuto && !promjena) greske.add('klik na odgovor ne mijenja stranicu')
         } catch (e) { greske.add(`nije otvoreno: ${e.message.split('\n')[0].slice(0, 100)}`) }

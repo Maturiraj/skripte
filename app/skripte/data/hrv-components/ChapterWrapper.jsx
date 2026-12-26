@@ -10,7 +10,7 @@
  */
 'use client';
 
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import { useAuth } from '@/lib/hooks/useAuth';
 import { postaviPlan, posaljiPrijavu } from './racun';
 
@@ -2205,6 +2205,10 @@ export default function ChapterWrapper({ chapterId, bodyHtml, stylesCss, scripts
   const scriptsExecutedRef = useRef(false);
   const wrapRef = useRef(null);
   const { userTier, planResolved, planError } = useAuth();
+  // React 19 ponovno upisuje HTML kad dobije novi objekt, čak i s istim tekstom. To bi pri svakoj
+  // promjeni plana izbrisalo stanje poglavlja (otvorenu karticu, kviz), pa objekti moraju ostati isti.
+  const stil = useMemo(() => ({ __html: stylesCss || '' }), [stylesCss]);
+  const sadrzaj = useMemo(() => ({ __html: bodyHtml }), [bodyHtml]);
   const gameModeChapter = String(chapterId || '').toLowerCase();
   const hasChapterBoost = ['h17','h18','h19','h20','h21','h22','h25','h26'].includes(gameModeChapter);
 
@@ -2363,7 +2367,7 @@ if(document.readyState!=='loading'){document.dispatchEvent(new Event('DOMContent
   return (
     <>
       {/* Stilovi poglavlja — SSR-ani da nema FOUC-a (vidi gornji komentar). */}
-      <style dangerouslySetInnerHTML={{ __html: stylesCss || '' }} />
+      <style dangerouslySetInnerHTML={stil} />
       {/^h(0[1-9]|1\d|2[0-8])$/.test(gameModeChapter) && <div style={{textAlign:'center',padding:'12px 8px'}}>
         <a href={'/skripte/hrv/' + gameModeChapter + '/vjezbe'} style={{display:'inline-block',background:'#301b14',color:'#efbd76',padding:'12px 18px',borderRadius:12}}>
           Vježbe s rješenjima →
@@ -2380,7 +2384,7 @@ if(document.readyState!=='loading'){document.dispatchEvent(new Event('DOMContent
       <div
         ref={wrapRef}
         suppressHydrationWarning
-        dangerouslySetInnerHTML={{ __html: bodyHtml }}
+        dangerouslySetInnerHTML={sadrzaj}
       />
     </>
   );

@@ -1184,9 +1184,6 @@ body.print-cheat-only @media print{
 }
 
 
-/* ══ ProGate tier toggle (JS-based, bypass CSS cascade issues) ══ */
-.pro-gate-overlay[data-gate-state="hidden"]{display:none}
-.pro-gate-overlay[data-gate-state="visible"]{display:flex;position:absolute;inset:0;flex-direction:column;justify-content:flex-end;pointer-events:none}
 
 /* ══ DIAG — dijagnostički kviz elementi (fallback styling) ══ */
 .diag-question{padding:18px 22px}

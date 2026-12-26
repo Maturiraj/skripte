@@ -108,6 +108,18 @@ describe('Hrvatski · vježbe', () => {
     expect(screen.queryByText('Sakrij objašnjenje')).toBeNull()
   })
 
+  it.each(['Svladano', 'Ponovi kasnije'])('tipkanje ne briše oznaku „%s”', oznaka => {
+    const view = open('h31')
+    fireEvent.click(screen.getByText('Provjeri odgovor'))
+    fireEvent.click(screen.getByRole('button', { name: oznaka }))
+    fireEvent.change(screen.getByRole('textbox'), { target: { value: 'Dopuna odgovora' } })
+    view.unmount()
+    open('h31')
+    fireEvent.click(screen.getByText('Provjeri odgovor'))
+    expect(screen.getByRole('button', { name: oznaka }).getAttribute('aria-pressed')).toBe('true')
+    expect(screen.getByRole('textbox').value).toBe('Dopuna odgovora')
+  })
+
   it.each([
     ['h31','HRV-17-018',1], ['h31','HRV-17-019',0], ['h31','HRV-17-020',2],
     ['h28','HRV-20-006',1], ['h27','HRV-21-007',0], ['h27','HRV-21-008',2],

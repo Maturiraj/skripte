@@ -423,8 +423,8 @@ export function AccordionEsejTezeH13() {
     <>
       <style>{CSS_SC13}</style>
       <div className="box-int" style={{ marginBottom: 14 }}>
-        <div className="box-int-lbl">Dubravka je OBVEZATNO esejsko djelo 2026. - pisati direktno o njoj.</div>
-        <div className="box-int-txt">Za razliku od Judite koja je kontekstualni argument, Dubravka je na popisu esejskih djela. Uzmi jednu od teza i razradi je s analizom ulomka.</div>
+        <div className="box-int-lbl">Dubravka · vježba interpretacije</div>
+        <div className="box-int-txt">Odaberi tezu i razradi je analizom ulomka. Dubravka je na popisu za čitanje, izvan izbora za esej 2026./2027.</div>
       </div>
       <div className="sc13s">
         {ESEJ_TEZE_H13.map((t, idx) => (

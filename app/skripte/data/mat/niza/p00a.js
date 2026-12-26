@@ -1019,7 +1019,7 @@ Original = 350 + 30% = 350 + 105 = 455 €</div>
   <div class="box-int">
     <div class="box-int-lbl">Preporuka</div>
     <div class="box-int-txt">
-      Ako <em>ne znaš gdje si</em> — kreni od P00B koji ti kaže strukturu ispita i koliko bodova nosi svako poglavlje.<br><br>
+      Ako <em>ne znaš gdje si</em> — kreni od P00B koji ti kaže strukturu ispita i kako se boduju ispitne cjeline.<br><br>
       Ako <em>znaš što ti treba</em> — idi direktno na poglavlje. Svaka skripta je samostalna.
     </div>
   </div>
@@ -1043,7 +1043,7 @@ Original = 350 + 30% = 350 + 105 = 455 €</div>
       <div style="--gradient:linear-gradient(90deg,var(--indigo),var(--violet))"></div>
       <div class="start-card-tag">Preporučeno prvo</div>
       <div class="start-card-title">P00B · Što te čeka na Mat B</div>
-      <div class="start-card-sub">Struktura ispita, bodovi po poglavljima, plan učenja. Čitaj prije svega.</div>
+      <div class="start-card-sub">Struktura ispita, bodovanje ispitnih cjelina, plan učenja. Čitaj prije svega.</div>
       <div class="start-card-arrow">→</div>
     </span>
     <span onclick="navigateChapter('p01')" style="cursor:pointer;color:var(--amber)">
@@ -1055,7 +1055,7 @@ Original = 350 + 30% = 350 + 105 = 455 €</div>
     <span onclick="navigateChapter('p02')" style="cursor:pointer;color:var(--amber)">
       <div class="start-card-tag">Temelji · P02 · ⭐⭐⭐⭐⭐</div>
       <div class="start-card-title">Postoci, proporcije, omjeri</div>
-      <div class="start-card-sub">5–8 bodova na svakom ispitu. Najvažnije poglavlje za B razinu.</div>
+      <div class="start-card-sub">Odredi osnovicu prije računanja popusta ili udjela.</div>
       <div class="start-card-arrow">→</div>
     </span>
     <span onclick="navigateChapter('p03')" style="cursor:pointer;color:var(--amber)">
@@ -1088,35 +1088,35 @@ Original = 350 + 30% = 350 + 105 = 455 €</div>
       <div style="--gradient:linear-gradient(90deg,var(--cyan),var(--blue))"></div>
       <div class="start-card-tag">Jednadžbe · P07</div>
       <div class="start-card-title">Sustavi jednadžbi</div>
-      <div class="start-card-sub">Supstitucija, eliminacija, Cramer. 5–9 bodova.</div>
+      <div class="start-card-sub">Supstitucija, eliminacija i provjera rješenja.</div>
       <div class="start-card-arrow">→</div>
     </span>
     <span onclick="navigateChapter('p09')" style="cursor:pointer;color:var(--amber)">
       <div style="--gradient:linear-gradient(90deg,var(--amber),#F97316)"></div>
       <div class="start-card-tag">Funkcije · P09</div>
       <div class="start-card-title">Kvadratna funkcija</div>
-      <div class="start-card-sub">Tjeme, nultočke, diskriminanta, parabola. 6–10 bodova.</div>
+      <div class="start-card-sub">Tjeme, nultočke, diskriminanta, parabola.</div>
       <div class="start-card-arrow">→</div>
     </span>
     <span onclick="navigateChapter('p17')" style="cursor:pointer;color:var(--amber)">
       <div style="--gradient:linear-gradient(90deg,var(--green),var(--cyan))"></div>
       <div class="start-card-tag">Kombinatorika · P13</div>
       <div class="start-card-title">Kombinatorika i vjerojatnost</div>
-      <div class="start-card-sub">Permutacije, kombinacije, Bernoulli. 5–8 bodova.</div>
+      <div class="start-card-sub">Prebrojavanje ishoda i računanje vjerojatnosti.</div>
       <div class="start-card-arrow">→</div>
     </span>
     <span onclick="navigateChapter('p17')" style="cursor:pointer;color:var(--amber)">
       <div style="--gradient:linear-gradient(90deg,var(--violet),#F472B6)"></div>
       <div class="start-card-tag">Geometrija · P16</div>
       <div class="start-card-title">Geometrija ravnine</div>
-      <div class="start-card-sub">Trokuti, kružnica, površine, Heron, poučci. 5–8 bodova.</div>
+      <div class="start-card-sub">Trokuti, kružnica, površine, Heron, poučci.</div>
       <div class="start-card-arrow">→</div>
     </span>
     <span onclick="navigateChapter('p18')" style="cursor:pointer;color:var(--amber)">
       <div style="--gradient:linear-gradient(90deg,#10B981,#059669)"></div>
       <div class="start-card-tag">Financije · P18</div>
       <div class="start-card-title">Financijska matematika</div>
-      <div class="start-card-sub">Kamate, postotci, anuitet, tečaj. 4–6 bodova.</div>
+      <div class="start-card-sub">Kamate, postotci, anuitet, tečaj.</div>
       <div class="start-card-arrow">→</div>
     </span>
   </div>
@@ -1166,7 +1166,7 @@ Original = 350 + 30% = 350 + 105 = 455 €</div>
     <div class="pg-disc-ico">🎯</div>
     <div style="flex:1;min-width:0">
       <div class="pg-disc-ttl">Discere Simulator <span class="pg-disc-badge">STANDARD</span></div>
-      <div class="pg-disc-sub">Pravi ispit uvjeti — tajmer, bodovi, feedback. Provjeri se na 70+ stvarnih MAT B ispita.</div>
+      <div class="pg-disc-sub">Vježbaj uz mjerenje vremena i provjeru bodova. Provjeri se na dostupnim ispitima osnovne razine.</div>
     </div>
   </div>
   <div class="pg-disc-split">
@@ -1183,7 +1183,7 @@ Original = 350 + 30% = 350 + 105 = 455 €</div>
     </div>
   </div>
   <div class="pg-disc-stats">
-    <div class="pg-disc-stat"><span class="pg-disc-stat-n">70+</span><span class="pg-disc-stat-l">ispita MAT A+B</span></div>
+    <div class="pg-disc-stat"><span class="pg-disc-stat-n">A i B</span><span class="pg-disc-stat-l">razine ispita</span></div>
     <div class="pg-disc-stat"><span class="pg-disc-stat-n">100%</span><span class="pg-disc-stat-l">feedback</span></div>
     <div class="pg-disc-stat"><span class="pg-disc-stat-n">9,99€</span><span class="pg-disc-stat-l">/mjesec</span></div>
   </div>

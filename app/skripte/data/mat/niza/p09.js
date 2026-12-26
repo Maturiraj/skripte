@@ -1741,7 +1741,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
     <h1 class="ch-title"><span class="acc">Kvadratna</span> funkcija — parabola i tjeme</h1>
   </div>
   <div class="topbar-R">
-    <span class="pill pts">8-12 BODOVA</span>
+    <span class="pill pts">Parabola</span>
     <span class="pill time">~55 MIN</span>
     <span class="pill prio">★★★★★</span>
   </div>
@@ -1749,10 +1749,10 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 
 <div class="welcome" id="welcome">
   <div class="welcome-head">
-    <h2 class="welcome-h">📐 Kvadratna funkcija — najvažnija na maturi</h2>
+    <h2 class="welcome-h">📐 Kvadratna funkcija i graf parabole</h2>
     <button class="welcome-x" onclick="closeWelcome()" aria-label="Zatvori">✕</button>
   </div>
-  <p class="welcome-t">Kvadratna funkcija f(x) = ax² + bx + c je <strong>najčešće ispitana</strong> — 3-4 zadatka po maturi. Tjeme, nultočke, diskriminanta, Vièteove formule. <strong>8–12 bodova svake mature</strong> (najviše od svih poglavlja). Dobit ćeš <strong>Parabola Explorer 2.0</strong> (interaktivni graf), 3-mod kalkulator, 12 Challenge taskova, 9 SR primjera.</p>
+  <p class="welcome-t">Što iz tjemenog oblika funkcije možeš pročitati bez crtanja? Odredi tjeme, os simetrije i najmanju ili najveću vrijednost.</p>
 </div>
 
 <div class="restore" id="restore">
@@ -1788,7 +1788,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
     <span class="hero-prio">⭐⭐⭐⭐⭐</span>
   </div>
   <h2 class="hero-h"><span class="acc">Kvadratna</span> — <span class="acc2">ax² + bx + c</span></h2>
-  <p class="hero-sub">Parabola, tjeme, nultočke, diskriminanta, Vièteove formule, kvadratne nejednadžbe — <strong>najvažnije poglavlje</strong> s najviše bodova. Bazično za ekstreme, optimizaciju i fiziku.</p>
+  <p class="hero-sub">Za f(x) = (x − 2)² + 1 kvadrat je najmanji kad je x = 2. Tjeme je (2, 1) i graf ne siječe os apscisa.</p>
   
   <div class="hero-chips">
     <span class="hero-chip"><span class="ci">📐</span> Tjeme, nultočke, diskriminanta</span>
@@ -2268,7 +2268,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 <!-- 10: NCVVO -->
 <div class="sec-head">
   <span class="sec-badge">10 / 12</span>
-  <h3 class="sec-h">📝 NCVVO stvarni zadaci iz mature</h3>
+  <h3 class="sec-h">📝 Zadatci za vježbu</h3>
 </div>
 <div class="sec-body">
   <p>Autentični zadaci iz MAT B mature — tjeme, nultočke, diskriminanta, Viète.</p>
@@ -2276,7 +2276,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
     <div class="ncvvo-item">
       <div class="ncvvo-no">1</div>
       <div class="ncvvo-content">
-        <div style="font-family:var(--mono);font-size:9px;color:var(--amber);font-weight:700;margin-bottom:4px">MAT B 2024 LJETO · Zadatak 17 · 3 boda</div>
+        <div style="font-family:var(--mono);font-size:9px;color:var(--amber);font-weight:700;margin-bottom:4px">Vježba za samoprovjeru</div>
         <div style="font-size:13.5px;color:var(--t1);font-weight:600;line-height:1.6">Koje su nultočke funkcije f(x) = x² − 5x + 6?<br>
         <span style="font-family:var(--mono);font-size:11px;color:var(--t2);line-height:1.7">→ D = 25 − 24 = 1. x = (5 ± 1)/2. x₁ = 2, x₂ = 3. Provjera Vièteom: 2+3 = 5 = −(−5)/1 ✓, 2·3 = 6 ✓.</span></div>
       </div>
@@ -2284,7 +2284,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
     <div class="ncvvo-item">
       <div class="ncvvo-no">2</div>
       <div class="ncvvo-content">
-        <div style="font-family:var(--mono);font-size:9px;color:var(--amber);font-weight:700;margin-bottom:4px">MAT B 2023 LJETO · Zadatak 18 · 4 boda</div>
+        <div style="font-family:var(--mono);font-size:9px;color:var(--amber);font-weight:700;margin-bottom:4px">Vježba za samoprovjeru</div>
         <div style="font-size:13.5px;color:var(--t1);font-weight:600;line-height:1.6">Koordinate tjemena f(x) = 2x² − 8x + 5?<br>
         <span style="font-family:var(--mono);font-size:11px;color:var(--t2);line-height:1.7">→ a = 2, b = −8, c = 5. p = −b/2a = 8/4 = 2. q = f(2) = 8 − 16 + 5 = −3. <strong>V = (2, −3)</strong>.</span></div>
       </div>
@@ -2292,7 +2292,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
     <div class="ncvvo-item">
       <div class="ncvvo-no">3</div>
       <div class="ncvvo-content">
-        <div style="font-family:var(--mono);font-size:9px;color:var(--amber);font-weight:700;margin-bottom:4px">MAT B 2022 LJETO · Zadatak 20 · 5 bodova</div>
+        <div style="font-family:var(--mono);font-size:9px;color:var(--amber);font-weight:700;margin-bottom:4px">Vježba za samoprovjeru</div>
         <div style="font-size:13.5px;color:var(--t1);font-weight:600;line-height:1.6">Za koje vrijednosti parametra m kvadratna jednadžba x² + mx + 4 = 0 ima dvostruku nultočku?<br>
         <span style="font-family:var(--mono);font-size:11px;color:var(--t2):line-height:1.7">→ Dvostruka ⇔ D = 0 → m² − 16 = 0 → m² = 16 → <strong>m = ±4</strong>.</span></div>
       </div>
@@ -2300,7 +2300,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
     <div class="ncvvo-item">
       <div class="ncvvo-no">4</div>
       <div class="ncvvo-content">
-        <div style="font-family:var(--mono);font-size:9px;color:var(--amber);font-weight:700;margin-bottom:4px">MAT B 2021 JESEN · Zadatak 22 · 4 boda</div>
+        <div style="font-family:var(--mono);font-size:9px;color:var(--amber);font-weight:700;margin-bottom:4px">Vježba za samoprovjeru</div>
         <div style="font-size:13.5px;color:var(--t1);font-weight:600;line-height:1.6">Riješi nejednadžbu x² − 4 &gt; 0.<br>
         <span style="font-family:var(--mono);font-size:11px;color:var(--t2);line-height:1.7">→ Nultočke: ±2. a = 1 &gt; 0 → parabola otvorena gore, iznad x-osi za x &lt; −2 ili x &gt; 2. Rješenje: <strong>x ∈ (−∞, −2) ∪ (2, +∞)</strong>.</span></div>
       </div>
@@ -2369,7 +2369,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
     <div class="pg-disc-ico">🎯</div>
     <div style="flex:1;min-width:0">
       <div class="pg-disc-ttl">Discere Simulator <span class="pg-disc-badge">STANDARD</span></div>
-      <div class="pg-disc-sub">Pravi ispit uvjeti — tajmer, bodovi, feedback. Vjeruj svojoj pripremi pod pritiskom.</div>
+      <div class="pg-disc-sub">Vježbaj uz mjerenje vremena i provjeru bodova. Vjeruj svojoj pripremi pod pritiskom.</div>
     </div>
   </div>
   <div class="pg-disc-split">
@@ -2386,7 +2386,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
     </div>
   </div>
   <div class="pg-disc-stats">
-    <div class="pg-disc-stat"><span class="pg-disc-stat-n">70+</span><span class="pg-disc-stat-l">ispita MAT A+B</span></div>
+    <div class="pg-disc-stat"><span class="pg-disc-stat-n">A i B</span><span class="pg-disc-stat-l">razine ispita</span></div>
     <div class="pg-disc-stat"><span class="pg-disc-stat-n">100%</span><span class="pg-disc-stat-l">feedback</span></div>
     <div class="pg-disc-stat"><span class="pg-disc-stat-n">9,99€</span><span class="pg-disc-stat-l">/mjesec</span></div>
   </div>

@@ -34,6 +34,8 @@ import {
   NcvvoAuthBoxH12,
 } from './H12_Additions';
 
+import { lektiraHtml, katalogUrl, prviIspit, esejIspit } from './hrvKatalog';
+
 const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="read-progress-bar" id="rpbar"></div></div>
 <a class="skip-link" href="#main">Preskoči na sadržaj</a>
 <button class="btt" id="btt" onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="Natrag na vrh" title="Natrag na vrh">↑</button>
@@ -150,32 +152,9 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
   <a class="sb-item" data-code="h27" href="/skripte/hrv/h27"><span class="sb-dot"></span>H27 · Školski esej</a>
   <a class="sb-item" data-code="h28" href="/skripte/hrv/h28"><span class="sb-dot"></span>H28 · Sažetak</a>
 
-  <!-- ══ DODATNO — obvezatna djela (deep-dive za esej 2026 + čitanje) ══ -->
-  <div class="sb-era sb-era-d">// Dodatno · obvezatna djela</div>
-  <div class="sb-d-meta">Deep-dive za esej (30 bod) + čitanje (20 bod)</div>
-
-  <a class="sb-item sb-d" data-code="d01" href="/skripte/hrv"><span class="sb-dot"></span>D01 · Sofoklo · Antigona</a>
-  <a class="sb-item sb-d" data-code="d02" data-star="2026" href="/skripte/hrv"><span class="sb-dot"></span>D02 · Petrarca · izbor</a>
-  <a class="sb-item sb-d" data-code="d03" href="/skripte/hrv"><span class="sb-dot"></span>D03 · Shakespeare · Hamlet</a>
-  <a class="sb-item sb-d" data-code="d04" data-star="2026" href="/skripte/hrv"><span class="sb-dot"></span>D04 · Calderón · Život je san</a>
-  <a class="sb-item sb-d" data-code="d05" href="/skripte/hrv"><span class="sb-dot"></span>D05 · Molière · Škrtac</a>
-  <a class="sb-item sb-d" data-code="d06" data-star="2026" href="/skripte/hrv"><span class="sb-dot"></span>D06 · Goethe · Werther</a>
-  <a class="sb-item sb-d" data-code="d07" href="/skripte/hrv"><span class="sb-dot"></span>D07 · Dostojevski · Zločin i kazna</a>
-  <a class="sb-item sb-d" data-code="d08" href="/skripte/hrv"><span class="sb-dot"></span>D08 · Kafka · Preobražaj</a>
-  <a class="sb-item sb-d" data-code="d09" href="/skripte/hrv"><span class="sb-dot"></span>D09 · Camus · Stranac</a>
-  <a class="sb-item sb-d" data-code="d10" href="/skripte/hrv"><span class="sb-dot"></span>D10 · Baudelaire · Cvjetovi zla</a>
-  <a class="sb-item sb-d" data-code="d11" href="/skripte/hrv"><span class="sb-dot"></span>D11 · Držić · Novela od Stanca</a>
-  <a class="sb-item sb-d active" data-code="d12" href="/skripte/hrv"><span class="sb-dot"></span>D12 · Marulić · Judita</a>
-  <a class="sb-item sb-d" data-code="d13" href="/skripte/hrv"><span class="sb-dot"></span>D13 · Gundulić · Dubravka</a>
-  <a class="sb-item sb-d" data-code="d14" href="/skripte/hrv"><span class="sb-dot"></span>D14 · Mažuranić · Smail-aga</a>
-  <a class="sb-item sb-d" data-code="d15" href="/skripte/hrv"><span class="sb-dot"></span>D15 · Šenoa · Prijan Lovro</a>
-  <a class="sb-item sb-d" data-code="d16" data-star="2026" href="/skripte/hrv"><span class="sb-dot"></span>D16 · Novak · Posljednji Stipančići</a>
-  <a class="sb-item sb-d" data-code="d17" href="/skripte/hrv"><span class="sb-dot"></span>D17 · Kranjčević · poezija</a>
-  <a class="sb-item sb-d" data-code="d18" href="/skripte/hrv"><span class="sb-dot"></span>D18 · Matoš · izbor</a>
-  <a class="sb-item sb-d" data-code="d19" href="/skripte/hrv"><span class="sb-dot"></span>D19 · Nazor · poezija</a>
-  <a class="sb-item sb-d" data-code="d20" href="/skripte/hrv"><span class="sb-dot"></span>D20 · Šimić · poezija</a>
-  <a class="sb-item sb-d" data-code="d21" data-star="2026" href="/skripte/hrv"><span class="sb-dot"></span>D21 · Krleža · Glembajevi</a>
-  <a class="sb-item sb-d" data-code="d22" data-star="2026" href="/skripte/hrv"><span class="sb-dot"></span>D22 · Marinković · Kiklop</a>
+  <div class="sb-era sb-era-d">Djela za čitanje</div>
+  <div class="sb-d-meta">★ Izbor za esej 2026./2027. · Otvori vježbu u simulatoru</div>
+  ${lektiraHtml}
 
   <div class="sb-footer" id="sb-footer">
     <span id="sb-footer-pos">12 / 28</span> · <span id="sb-footer-title">marulić i hrv. renesansa</span>
@@ -200,7 +179,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
   <!-- COUNTDOWN + ACTIONS -->
   <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:20px">
     <div class="countdown" style="margin-bottom:0">
-      ⏳ Do ispita HRV: <strong id="cd-days">—</strong> dana &nbsp;<span style="font-size:9px;color:var(--t3)">(15. 6. 2026.)</span>
+      ⏳ Do ispita HRV: <strong id="cd-days">—</strong> dana &nbsp;<span style="font-size:9px;color:var(--t3)">(16. i 17. 6. 2027.)</span>
     </div>
     <button class="fcb" onclick="window.print()" style="font-size:10px" title="Print / PDF (Ctrl+P)">🖨 Print</button>
     <button class="fcb" onclick="navigator.share?navigator.share({title:'H12 · Marulić i Judita',url:window.location.href}):navigator.clipboard.writeText(window.location.href)" style="font-size:10px" title="Podijeli">📤 Dijeli</button>
@@ -221,7 +200,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
       <span class="hchip go">📜 Judita 1501.</span>
       <span class="hchip te">🕌 Turska opasnost</span>
       <span class="hchip pa">📖 Obvezatno čitanje</span>
-      <span class="hchip re">⚠ Nije esejsko 2026</span>
+      <span class="hchip re">⚠ Nije esejsko 2027</span>
     </div>
   </header>
 
@@ -631,7 +610,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
 
     <div class="box-int">
       <div class="box-int-lbl">📝 Što NCVVO može pitati iz H12 — konkretni primjeri</div>
-      <div class="box-int-txt">Judita je obvezatno djelo za čitanje (ishod B.3.2.), ali <strong>nije ispitno djelo 2025./2026.</strong> Može se pojaviti u dijelu <em>Čitanje književnoga teksta</em> (ulomak za analizu) ili <em>Teorija i povijest književnosti</em> (pitanja bez teksta).</div>
+      <div class="box-int-txt">Judita je obvezatno djelo za čitanje (ishod B.3.2.), ali <strong>nije ispitno djelo 2026./2027.</strong> Može se pojaviti u dijelu <em>Čitanje književnoga teksta</em> (ulomak za analizu) ili <em>Teorija i povijest književnosti</em> (pitanja bez teksta).</div>
     </div>
 
     <div class="scene-list" style="margin-bottom:0">
@@ -689,7 +668,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
         </div>
         <div class="scene-body">
           <div class="scene-why">
-            <b>Judita NIJE ispitno djelo 2026.</b> Ali može biti <em>kontekstualni argument</em> u eseju o:<br><br>
+            <b>Judita NIJE ispitno djelo 2027.</b> Ali može biti <em>kontekstualni argument</em> u eseju o:<br><br>
             <b>Petrarci:</b> „Dok su hrv. petrarkisti preuzimali Petrarkin ljubavno-lirski repertoar, Marulić bira ep i domoljublje — pokazujući raznolikost hrv. humanizma."<br><br>
             <b>Calderónu:</b> „I Marulić (Judita) i Calderón (Život je san) grade kršćansko-humanistički svjetonazor: slobodna volja postoji, ali se ostvaruje uz Boga."<br><br>
             <b>Krleži:</b> „Gdje Marulić vidi vjeru kao pokretač otpora (Judita, 1501.), Krleža vidi vjeru kao fasadu moralne korupcije (Glembajevi, 1928.) — 400 godina razlika."<br><br>
@@ -833,7 +812,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
         <b>Marulić</b> (Split, 1450–1524) · kršćanski humanist · piše hrv. i latinskim ·
         <b>Judita</b> (1501./1521.) · ep · 6 pjevanja · dvanaesterac (6+6) · dvostruki dvostih ·
         predložak: Biblija · alegorija: Judita=HR, Holofern=Turci, Betulija=hrv. gradovi ·
-        povod: Krbavska bitka 1493. · posveta Balistriliću · <b>NIJE esejsko 2026</b> ·
+        povod: Krbavska bitka 1493. · posveta Balistriliću · <b>NIJE esejsko 2027</b> ·
         ali koristi za: esej o Petrarci (hrv. petrarkisti vs. Marulić), Calderónu (kršć. humanizam), Krleži (vjera 1501. vs. 1928.) ·
         tradicija hrv. epa: Judita → Osman (Gundulić, barok) → Smrt Smail-age (Mažuranić, romantizam).
       </div>
@@ -860,7 +839,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
     </div>
     <div class="sc">
       <div class="sc-name">🎓 Judita na državnoj maturi — praktična važnost</div>
-      <div class="sc-desc">Judita nije ispitno djelo 2026., ali se pojavljuje u: <b>(1)</b> pitanjima o teoriji i povijesti književnosti (žanr, stih, alegorija), <b>(2)</b> ulomcima za analizu u višestrukom izboru, <b>(3)</b> kao kontekstualni argument u esejima o Petrarci, Calderónu, Krleži. Poznavanje Judite direktno povećava ocjenu.</div>
+      <div class="sc-desc">Judita nije ispitno djelo 2027., ali se pojavljuje u: <b>(1)</b> pitanjima o teoriji i povijesti književnosti (žanr, stih, alegorija), <b>(2)</b> ulomcima za analizu u višestrukom izboru, <b>(3)</b> kao kontekstualni argument u esejima o Petrarci, Calderónu, Krleži. Poznavanje Judite direktno povećava ocjenu.</div>
     </div>
 
     <div class="box-key">
@@ -876,7 +855,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
       <div class="box-signal-lbl">🌍 EUROPSKA PARALELA — renesansa (→ H03)</div>
       <div class="box-signal-txt">
         Petrarca (1304.–1374.) je europski začetnik humanizma i renesanse; Marulić (1450.–1524.) je začetnik humanizma u Hrvatskoj — studirao je Petrarcu i pišući na latinskom i hrvatskome. Shakespeare piše Hamleta sto godina <em>nakon</em> Judite. Kronologija: <b>Petrarca → Marulić → Shakespeare</b> — Europa i Hrvatska se razvijaju u istom valu.<br><br>
-        <b>Za komparativni esej:</b> Petrarca (2026. obvezno) + Judita kao kontekstualni argument = bonus bodovi. Kontekst europske renesanse: <b>H03 · Renesansa</b>.
+        <b>Vježba usporedbe.</b> Usporedi jezik i žanr Judite i Novele od Stanca. U eseju navedi samo usporedbe koje podupiru odgovor na polazno pitanje.
       </div>
     </div>
 
@@ -1328,8 +1307,8 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
     <div class="box-warn" style="display:flex;gap:14px;align-items:flex-start">
       <div class="bw-ico">📋</div>
       <div class="bw-body">
-        <div class="bw-title">Judita nije ispitno djelo 2026.</div>
-        <div class="bw-txt">Judita <strong>nije na popisu esejskih djela</strong> za državnu maturu 2025./2026. <br><br><b>Esejska djela 2026. (21):</b> <em>Hrvatska:</em> Držić (Novela od Stanca), Gundulić (Dubravka), Kranjčević, Krleža (Glembajevi), Marinković (Kiklop), Matoš (novele), Mažuranić (Smrt Smail-age), Nazor, Novak (Posljednji Stipančići), Šenoa (Prijan Lovro), Šimić, Ujević. <em>Svjetska:</em> Baudelaire, Calderón (Život je san), Camus (Stranac), Dostojevski (Zločin i kazna), Goethe (Werther), Kafka (Preobražaj), Petrarca, Shakespeare (Hamlet), Sofoklo (Antigona).<br><br><strong>Judita se može koristiti kao kontekstualni argument</strong> u eseju o bilo kojem od ovih djela — bonus bodovi.</div>
+        <div class="bw-title">Judita nije ispitno djelo 2027.</div>
+        <div class="bw-txt"><strong>Judita</strong> je važna za teoriju i povijest književnosti. Za esej 2026./2027. pripremi Camusa, Dostojevskog, Držića, Matoša, Shakespearea i Šimića.</div>
         <div class="auth-links">
           <a href="https://www.ncvvo.hr" target="_blank" rel="noopener" class="auth-link">ncvvo.hr</a>
           <a href="/skripte/hrv" class="auth-link">D21 · Krleža →</a>
@@ -1545,9 +1524,9 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
           </div>
         </div>
         <div class="scene-card" onclick="togScene(this)">
-          <div class="scene-hdr"><div class="scene-num">4</div><div class="scene-ttl">Tvrditi da je Judita ispitno djelo 2026.</div><div class="scene-arr">▶</div></div>
+          <div class="scene-hdr"><div class="scene-num">4</div><div class="scene-ttl">Tvrditi da je Judita ispitno djelo 2027.</div><div class="scene-arr">▶</div></div>
           <div class="scene-body">
-            <div class="scene-why"><b>Greška:</b> Pisati esej o Juditi kao da je tema 2026. — nije!<br><br><b>Ispravno:</b> Esejska djela 2026. su 21 — 12 hrvatskih (Držić, Gundulić, Kranjčević, Krleža, Marinković, Matoš, Mažuranić, Nazor, Novak, Šenoa, Šimić, Ujević) i 9 svjetskih (Baudelaire, Calderón, Camus, Dostojevski, Goethe, Kafka, Petrarca, Shakespeare, Sofoklo). Judita se SAMO koristi kao kontekstualni argument u eseju o bilo kojem od njih.</div>
+            <div class="scene-why"><b>Razlikuj</b> popis djela za čitanje od godišnjeg izbora za esej. Judita je korisna za razumijevanje renesanse i epa.</div>
           </div>
         </div>
         <div class="scene-card" onclick="togScene(this)">
@@ -1954,7 +1933,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
   <!-- ══ MODULE FOOTER (v3.6) ══ -->
   <footer class="mod-foot" role="contentinfo">
     <div class="foot-line"><b>Maturiraj.hr</b> · Hrvatski · H12 Moderna — hrvatska književnost</div>
-    <div class="foot-line">Autorski sadržaj · Usklađeno s <a href="https://www.ncvvo.hr/ispitni-katalozi-za-drzavnu-maturu-2025-2026/" target="_blank" rel="noopener noreferrer">NCVVO</a> ispitnim katalogom · Ažurirano <time datetime="2026-04-18">travanj 2026.</time></div>
+    <div class="foot-line">Autorski sadržaj · Usklađeno s <a href="${katalogUrl}" target="_blank" rel="noopener noreferrer">NCVVO</a> ispitnim katalogom · Školska godina 2026./2027.</div>
     <div class="foot-line foot-feedback">
       <span class="foot-fb-q">Imaš prijedlog ili si uočio grešku?</span>
       <button type="button" class="foot-fb-btn" onclick="openFeedbackModal()">📝 Prijavi →</button>
@@ -2002,8 +1981,8 @@ body::after{content:'';position:fixed;inset:0;pointer-events:none;z-index:0}
 .sb-hamburger{display:none;position:fixed;top:6px;left:6px;z-index:300}
 .sb-overlay{display:none;position:fixed;inset:0;background:rgba(0,0,0,.75);z-index:150;backdrop-filter:blur(3px)}
 .sb-item.sb-d .sb-dot{background:var(--gold);opacity:.5}
-.sb-item[data-star="2026"]::after{content:'★ 2026';position:absolute;right:10px;font-family:var(--mono);font-size:8px;font-weight:700;letter-spacing:.5px;color:var(--gold);background:var(--dim-go);border:1px solid var(--bd-go);border-radius:3px;padding:2px 5px}
-.sb-item[data-star="2026"]{padding-right:58px;position:relative}
+.sb-item[data-star="2027"]::after{content:'★ 2027';position:absolute;right:10px;font-family:var(--mono);font-size:8px;font-weight:700;letter-spacing:.5px;color:var(--gold);background:var(--dim-go);border:1px solid var(--bd-go);border-radius:3px;padding:2px 5px}
+.sb-item[data-star="2027"]{padding-right:58px;position:relative}
 .content-wrap{max-width:860px;width:100%;margin:0 auto;padding:32px 44px 120px;animation:fadeUp .4s ease both;box-sizing:border-box}
 .hero{margin-bottom:28px;padding-bottom:20px;border-bottom:1px solid var(--bdm);position:relative}
 .hero::after{content:'';position:absolute;bottom:-1px;left:0;width:60px;height:2px;background:linear-gradient(90deg,var(--bronze),var(--gold));border-radius:1px}
@@ -2761,7 +2740,7 @@ const KVIZ_Q=[
   {q:'Što se događa u IV. pjevanju Judite?',o:['Judita se moli','Betulija se predaje Turcima','Holofern organizira gozbu, opija se; Judita mu odsjeca glavu','Judita se vraća u Betuliju'],t:2,e:'IV. pjevanje je kulminacija: Holofernova gozba, Judita pleše, Holofern se opija i zaspi, Judita odsjeca mu glavu u dva udarca.'},
   {q:'Što petrarkizam nije karakteristika Marulićevog pisanja?',o:['Alegorija','Domoljublje','Ljubavna tematika u stihu','Kršćanski humanizam'],t:2,e:'Marulić NE piše ljubavnu liriku (petrarkizam). Svi ostali elementi (alegorija, domoljublje, kršćanski humanizam) prisutni su u Juditi.'},
   {q:'Što znači "dvostih" (distih)?',o:['Stih od dva sloga','Strofa od dva stiha koja se rimuju','Ep od dva pjevanja','Dvije vrste stiha u jednom djelu'],t:1,e:'Dvostih = par stihova koji se rimuju (AA). Marulić organizira dvanaesterce u rimovane dvostihove — to je osnovna strofa Judite.'},
-  {q:'Zašto Judita nije na popisu esejskih djela 2025./2026.?',o:['Jer je previše kratka','Jer nije na listi esejskih djela za tu godinu (ali jest obvezatno štivo)','Jer nije hrvatska književnost','Jer je tiskana prekasno'],t:1,e:'Judita je obvezatno štivo za čitanje (Teorija i povijest književnosti), ali nije na popisu 6 esejskih djela za 2025./2026. Može se koristiti kao kontekst u eseju o Petrarci i drugima.'},
+  {q:'Zašto Judita nije na popisu esejskih djela 2026./2027.?',o:['Jer je previše kratka','Jer nije na listi esejskih djela za tu godinu (ali jest obvezatno štivo)','Jer nije hrvatska književnost','Jer je tiskana prekasno'],t:1,e:'Judita je obvezatno štivo za čitanje (Teorija i povijest književnosti), ali nije na popisu 6 esejskih djela za 2026./2027. Može se koristiti kao kontekst u eseju o Petrarci i drugima.'},
 ];
 
 const DIAG0_Q=[
@@ -2831,14 +2810,14 @@ function closeSb(){
    COUNTDOWN
 ═══════════════════════════════════ */
 (function(){
-  // Datum ispita Hrv. jezik — ljetni rok 2025./2026.
-  // Dan 1 (test + sažetak): 15. lipnja 2026.
-  // Dan 2 (esej):           16. lipnja 2026.
-  // Izvor: NCVVO kalendar 2025./2026.
+  // Datum ispita Hrv. jezik — ljetni rok 2026./2027.
+  // Dan 1 (test + sažetak): 16. lipnja 2027.
+  // Dan 2 (esej):           17. lipnja 2027.
+  // Izvor: NCVVO kalendar 2026./2027.
   const now=new Date();
   const todayLocal=new Date(now.getFullYear(),now.getMonth(),now.getDate());
-  const dan1=new Date(2026,5,15); // 15. lipnja 2026. — lokalno (month je 0-indexed!)
-  const dan2=new Date(2026,5,16); // 16. lipnja 2026.
+  const dan1=new Date('${prviIspit}'.slice(0,10)+'T00:00:00'); // 16. lipnja 2027. — lokalno (month je 0-indexed!)
+  const dan2=new Date('${esejIspit}'.slice(0,10)+'T00:00:00'); // 17. lipnja 2027.
   const target=todayLocal<=dan1?dan1:dan2; // Prikaži dan 1, pa dan 2
   const diff=Math.round((target-todayLocal)/(1000*60*60*24));
   const el=document.getElementById('cd-days');
@@ -3618,7 +3597,7 @@ const CL_ITEMS = [
   'Zaključak ne uvodi novo — sažima ono što je rečeno.',
   'Minimalno 440 riječi (brojiš brzo: ~5 rečenica/odlomak × 4 odlomka = ~440).',
   'Nema gramatičkih grešaka u konjugaciji i deklinaciji.',
-  'Provjeri: je li Judita ispitno djelo? (NIJE 2026 — koristi samo kao kontekst).',
+  'Provjeri: je li Judita ispitno djelo? (NIJE 2027 — koristi samo kao kontekst).',
   'Čitljiv rukopis — ako ne, napiši tiskano ali čitko.',
 ];
 let clDone = {};
@@ -3803,7 +3782,7 @@ const CIT_DATA2 = [
    text:'Marulić ne izmišlja priču Judite — preuzima je iz Biblije. Ali dodaje alegoriju, digresije i apel — to je originalnost.',
    meta:'— Interpretacija · kreativnost u adaptaciji'},
   {cat:'kontekst',
-   text:'Judita NIJE ispitno djelo 2026. — ali jedna rečenica o Marulićevu odbijanju petrarkizma podiže esej o Petrarci za ocjenu.',
+   text:'Poveži Marulićev izbor hrvatskoga jezika s humanističkim kontekstom Judite.',
    meta:'— Taktička napomena · H12 kao kontekst'},
   {cat:'domoljublje',
    text:'Marulić je prvi autor koji književno definira hrvatski identitet — Judita gradi mit prije nego što Hrvatska postaje nacija.',

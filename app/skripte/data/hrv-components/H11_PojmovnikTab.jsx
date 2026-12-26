@@ -34,7 +34,7 @@ const POJMOVI = [
 
   { id:"h11p05", cat:"kontekst", kw:"poklade karneval sloboda karnevalsko preokretanje uloga novela stanca kontekst",
     word:"Poklade / Karneval",
-    def:`Karnevalsko razdoblje <b>slobode i preokretanja društvenih uloga</b> prije Korizme. Ključni kontekst Novele od Stanca: pokladne slobode legitimiraju prevaru mladića nad Stancem. <em>Bez poklada nema Novele</em> — karneval je dramski uvjet komike.` },
+    def:`Karnevalsko razdoblje <b>slobode i preokretanja društvenih uloga</b> prije Korizme. Ključni kontekst Novele od Stanca: prerušavanje omogućuje Dživu i maškarama da pred Stancem odigraju podvalu. <em>Bez poklada nema Novele</em> — karneval je dramski uvjet komike.` },
 
   { id:"h11p06", cat:"kontekst", kw:"dubrovačka republika slobodna grad-država vlastela mecenas kazalište književnost",
     word:"Dubrovačka Republika",
@@ -139,11 +139,11 @@ const POJMOVI = [
 
   { id:"h11p31", cat:"knjiz", kw:"dramska ironija publika zna lik ne zna jaz novela stanca komika empatija",
     word:"Dramska ironija",
-    def:`Situacija kada <b>publika zna nešto što lik ne zna</b>. U Noveli od Stanca: publika zna da nema „vode od mladosti" — Stanec ne zna. Taj jaz pojačava komički efekt, ali i suosjećanje: <em>smijemo se, ali i žalimo</em>.` },
+    def:`Situacija u kojoj <b>publika zna nešto što lik ne zna</b>. U <em>Noveli od Stanca</em> publika prepoznaje maškare, a Stanac vjeruje da pred njim stoje vile koje ga mogu pomladiti.` },
 
   { id:"h11p32", cat:"knjiz", kw:"dijalog dramski instrument karakterizacija radnja stanac govor",
     word:"Dijalog (kao dramski instrument)",
-    def:`U drami: <b>jedino sredstvo karakterizacije i razvoja radnje</b> — nema pripovijedača. Stanec se karakterizira kroz ono što govori (čakavski, sporije, tužno); mladići kroz brzinu i lukavost dijaloga. <em>Lik jest onako kako govori</em>.` },
+    def:`U drami: <b>važno sredstvo karakterizacije i razvoja radnje</b>. Stanac u dijalogu otkriva odakle dolazi i zašto se želi pomladiti. Dživo govori kao trgovac kako bi pridobio njegovo povjerenje. <em>Lik jest onako kako govori</em>.` },
 
   { id:"h11p33", cat:"knjiz", kw:"pastoralna drama džore držić marin tirena arkadija sannazaro pastorale",
     word:"Pastoralna drama",
@@ -209,11 +209,11 @@ const POJMOVI = [
   /* ── DJELO (10) ── */
   { id:"h11p48", cat:"djelo", kw:"judita ep marulić 1501 1521 šest pjevanja 2126 dvanaesterac splitska čakavština alegorija",
     word:"Judita",
-    def:`Ep Marka Marulića. Dovršena <b>1501.</b>, tiskana 1521. 6 pjevanja, 2126 dvanaesteraca, splitska čakavština. Alegorija: Judita = Hrvatska; Oloferno = Turci. <em>★ OBVEZATNO 2026.</em>` },
+    def:`Ep Marka Marulića. Dovršena <b>1501.</b>, tiskana 1521. 6 pjevanja, 2126 dvanaesteraca, splitska čakavština. Alegorija: Judita = Hrvatska; Oloferno = Turci. <em>Teorija i povijest književnosti.</em>` },
 
-  { id:"h11p49", cat:"djelo", kw:"novela od stanca marin držić 1550 farsa pokladna igra čin prizori dvanaesterci",
+  { id:"h11p49", cat:"djelo", kw:"novela od stanca marin držić 1551 farsa pokladna igra čin prizori dvanaesterci",
     word:"Novela od Stanca",
-    def:`Marin Držić, <b>1550.</b> Farsa / pokladna igra. 1 čin, 7 prizora, dvanaesterci. Mladi nasamare Stanca. Opreke: mlado–staro, vlastela–seljak. <em>★ OBVEZATNO 2026.</em>` },
+    def:`Marin Držić. <b>Tiskana 1551.</b> Farsa i pokladna igra u sedam prizora, pisana dvostruko rimovanim dvanaestercem. Dživo pokreće podvalu Stancu, a maškare glume vile. Djelo je na popisu za esej 2026./2027.` },
 
   { id:"h11p50", cat:"djelo", kw:"planine zoranić roman mješavina proza stihovi 24 poglavlja perivoj od slave",
     word:"Planine (Zoranić)",
@@ -248,9 +248,9 @@ const POJMOVI = [
     def:`Epoha koja slijedi renesansu (17. st.). U hrv. književnosti: <b>Gundulićev Osman</b> (1626.) nastavlja epsku tradiciju Judite i Vazetja. Hrv. renesansa nije završila — ona je pretvorena u barok. Gundulić = most između Držićeve tradicije i baroknog epa.` },
 
   /* ── LIK (6) ── */
-  { id:"h11p58", cat:"lik", kw:"stanac tipski lik glupi seljak trebinje naivnost grad komika novela",
+  { id:"h11p58", cat:"lik", kw:"stanac tipski lik glupi seljak piva naivnost grad komika novela",
     word:"Stanac — tipski lik",
-    def:`Lik „<b>glupog seljaka</b>" iz kazalištne tradicije. Nije individua — <em>tip.</em> Stanac = naivnost, starost, seoska neprilagođenost gradu. Žrtva komičnog zapleta u Noveli. Paralela s Pantaloneom iz commedia dell'arte.` },
+    def:`Stariji seljak s rijeke Pive koji dolazi trgovati u Dubrovnik. Pristaje na lažni obred jer se nada pomlađivanju i želi obradovati suprugu Mionu.` },
 
   { id:"h11p59", cat:"lik", kw:"judita heroin lik kršćanski ideal hrabra pobožna plemenita alegorija hrvatska bog",
     word:"Judita — lik heroine",

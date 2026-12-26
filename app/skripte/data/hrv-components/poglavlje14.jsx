@@ -41,6 +41,8 @@ import {
   VideoCardTertiaryH14,
 } from './H14_Additions';
 
+import { lektiraHtml, katalogUrl, prviIspit, esejIspit } from './hrvKatalog';
+
 const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="read-progress-bar" id="rpbar"></div></div>
 <a class="skip-link" href="#main">Preskoči na sadržaj</a>
 <button class="btt" id="btt" onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="Natrag na vrh" title="Natrag na vrh">↑</button>
@@ -157,32 +159,9 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
   <a class="sb-item" data-code="h27" href="/skripte/hrv/h27"><span class="sb-dot"></span>H27 · Školski esej</a>
   <a class="sb-item" data-code="h28" href="/skripte/hrv/h28"><span class="sb-dot"></span>H28 · Sažetak</a>
 
-  <!-- ══ DODATNO — obvezatna djela (deep-dive za esej 2026 + čitanje) ══ -->
-  <div class="sb-era sb-era-d">// Dodatno · obvezatna djela</div>
-  <div class="sb-d-meta">Deep-dive za esej (30 bod) + čitanje (20 bod)</div>
-
-  <a class="sb-item sb-d" data-code="d01" href="/skripte/hrv"><span class="sb-dot"></span>D01 · Sofoklo · Antigona</a>
-  <a class="sb-item sb-d" data-code="d02" data-star="2026" href="/skripte/hrv"><span class="sb-dot"></span>D02 · Petrarca · izbor</a>
-  <a class="sb-item sb-d" data-code="d03" href="/skripte/hrv"><span class="sb-dot"></span>D03 · Shakespeare · Hamlet</a>
-  <a class="sb-item sb-d" data-code="d04" data-star="2026" href="/skripte/hrv"><span class="sb-dot"></span>D04 · Calderón · Život je san</a>
-  <a class="sb-item sb-d" data-code="d05" href="/skripte/hrv"><span class="sb-dot"></span>D05 · Molière · Škrtac</a>
-  <a class="sb-item sb-d" data-code="d06" data-star="2026" href="/skripte/hrv"><span class="sb-dot"></span>D06 · Goethe · Werther</a>
-  <a class="sb-item sb-d" data-code="d07" href="/skripte/hrv"><span class="sb-dot"></span>D07 · Dostojevski · Zločin i kazna</a>
-  <a class="sb-item sb-d" data-code="d08" href="/skripte/hrv"><span class="sb-dot"></span>D08 · Kafka · Preobražaj</a>
-  <a class="sb-item sb-d" data-code="d09" href="/skripte/hrv"><span class="sb-dot"></span>D09 · Camus · Stranac</a>
-  <a class="sb-item sb-d" data-code="d10" href="/skripte/hrv"><span class="sb-dot"></span>D10 · Baudelaire · Cvjetovi zla</a>
-  <a class="sb-item sb-d" data-code="d11" href="/skripte/hrv"><span class="sb-dot"></span>D11 · Držić · Novela od Stanca</a>
-  <a class="sb-item sb-d" data-code="d12" href="/skripte/hrv"><span class="sb-dot"></span>D12 · Marulić · Judita</a>
-  <a class="sb-item sb-d" data-code="d13" href="/skripte/hrv"><span class="sb-dot"></span>D13 · Gundulić · Dubravka</a>
-  <a class="sb-item sb-d active" data-code="d14" href="/skripte/hrv"><span class="sb-dot"></span>D14 · Mažuranić · Smail-aga</a>
-  <a class="sb-item sb-d" data-code="d15" href="/skripte/hrv"><span class="sb-dot"></span>D15 · Šenoa · Prijan Lovro</a>
-  <a class="sb-item sb-d" data-code="d16" data-star="2026" href="/skripte/hrv"><span class="sb-dot"></span>D16 · Novak · Posljednji Stipančići</a>
-  <a class="sb-item sb-d" data-code="d17" href="/skripte/hrv"><span class="sb-dot"></span>D17 · Kranjčević · poezija</a>
-  <a class="sb-item sb-d" data-code="d18" href="/skripte/hrv"><span class="sb-dot"></span>D18 · Matoš · izbor</a>
-  <a class="sb-item sb-d" data-code="d19" href="/skripte/hrv"><span class="sb-dot"></span>D19 · Nazor · poezija</a>
-  <a class="sb-item sb-d" data-code="d20" href="/skripte/hrv"><span class="sb-dot"></span>D20 · Šimić · poezija</a>
-  <a class="sb-item sb-d" data-code="d21" data-star="2026" href="/skripte/hrv"><span class="sb-dot"></span>D21 · Krleža · Glembajevi</a>
-  <a class="sb-item sb-d" data-code="d22" data-star="2026" href="/skripte/hrv"><span class="sb-dot"></span>D22 · Marinković · Kiklop</a>
+  <div class="sb-era sb-era-d">Djela za čitanje</div>
+  <div class="sb-d-meta">★ Izbor za esej 2026./2027. · Otvori vježbu u simulatoru</div>
+  ${lektiraHtml}
 
   <div class="sb-footer" id="sb-footer">
     <span id="sb-footer-pos">14 / 28</span> · <span id="sb-footer-title">preporod · mažuranić</span>
@@ -207,7 +186,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
   <!-- COUNTDOWN + ACTIONS -->
   <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:20px">
     <div class="countdown" style="margin-bottom:0">
-      ⏳ Do ispita HRV: <strong id="cd-days">—</strong> dana &nbsp;<span style="font-size:9px;color:var(--t3)">(15. 6. 2026.)</span>
+      ⏳ Do ispita HRV: <strong id="cd-days">—</strong> dana &nbsp;<span style="font-size:9px;color:var(--t3)">(16. i 17. 6. 2027.)</span>
     </div>
     <button class="fcb" onclick="window.print()" style="font-size:10px" title="Print / PDF (Ctrl+P)">🖨 Print</button>
     <button class="fcb" onclick="navigator.share?navigator.share({title:'H14 · Preporod · Mažuranić',url:window.location.href}):navigator.clipboard.writeText(window.location.href)" style="font-size:10px" title="Podijeli">📤 Dijeli</button>
@@ -221,7 +200,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
     <div class="hero-chapter">H14 &nbsp;·&nbsp; Hrvatska književnost &nbsp;·&nbsp; Narodni preporod (19. st.) · Deep-dive</div>
     <h1 class="hero-title">Hrvatski narodni<br><span>preporod i Mažuranić</span></h1>
     <p class="hero-sub">
-      <strong>Ilirski pokret 1835.–1848. i najznačajnije djelo preporoda.</strong> Mažuranićev romantičarski spjev <em>Smrt Smail-age Čengića</em> (1846.) — 5 pjevanja, 1134 stiha osmerca i deseterca, borba protiv tiranije, romantičarski ideal slobode. <strong>Obvezatno djelo za cjelovito čitanje 2026.</strong>
+      <strong>Ilirski pokret 1835.–1848. i najznačajnije djelo preporoda.</strong> Mažuranićev romantičarski spjev <em>Smrt Smail-age Čengića</em> (1846.) — 5 pjevanja, 1134 stiha osmerca i deseterca, borba protiv tiranije, romantičarski ideal slobode. <strong>Obvezatno djelo za cjelovito čitanje 2027.</strong>
     </p>
     <div class="hero-chips">
       <span class="hchip br">▶ H14 deep-dive</span>
@@ -261,7 +240,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
     <div class="tags">
       <span class="pill p-pa">Mažuranić</span>
       <span class="pill p-br">Smrt Smail-age Čengića 1846.</span>
-      <span class="pill p-go">★ Obvezatno čitanje 2026</span>
+      <span class="pill p-go">★ Obvezatno čitanje 2027</span>
       <span class="pill p-t">5 pjevanja · romantizam</span>
       <span class="pill p-r">Preporod · Ilirski pokret</span>
     </div>
@@ -1206,7 +1185,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
           <tr><td>Ključni citat?</td><td>„Boj se onoga tko je viko bez golema mrijet jada!"</td></tr>
           <tr><td>Glavna ideja?</td><td>Prolaznost sile, pobjeda pravde, sloboda vs. tiranija</td></tr>
           <tr><td>Pripada razdoblju?</td><td>Hrv. romantizam / narodni preporod</td></tr>
-          <tr><td>Obvezatno čitanje 2026?</td><td><strong>★ DA</strong> — obvezatno djelo za cjelovito čitanje na državnoj maturi</td></tr>
+          <tr><td>Obvezatno čitanje 2027?</td><td><strong>★ DA</strong> — obvezatno djelo za cjelovito čitanje na državnoj maturi</td></tr>
         </tbody>
       </table>
     </div>
@@ -1253,7 +1232,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
       <div class="sc-desc">Djelo je od objave 1846. bilo <strong>simbol hrv. borbe za slobodu</strong> i jezično-kulturni manifest preporoda. Prevedeno je na <em>više od 20 jezika</em> — njemački, talijanski, engleski, francuski, ruski. Među najvažnijim djelima hrv. kanona.</div>
     </div>
     <div class="sc">
-      <div class="sc-name">📚 Smrt Smail-age na državnoj maturi 2026.</div>
+      <div class="sc-name">📚 Smrt Smail-age na državnoj maturi 2027.</div>
       <div class="sc-desc">Mažuranićevo djelo je <strong>obvezatno djelo za cjelovito čitanje 2026./2027.</strong> — učenici moraju pročitati cijeli spjev i poznavati ga u detalje. Može se pojaviti u: (1) ulomku za analizu, (2) teorijskim pitanjima o preporodu/romantizmu, (3) komparaciji s drugim djelima.</div>
     </div>
     <div class="sc">
@@ -1705,7 +1684,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
 
   <div class="layer" id="l2" role="tabpanel" tabindex="0">
     <div class="tags">
-      <span class="pill p-go">📖 Obvezatno čitanje 2026</span>
+      <span class="pill p-go">📖 Obvezatno čitanje 2027</span>
       <span class="pill p-br">Analiza ulomka</span>
       <span class="pill p-te">3 razine čitanja</span>
       <span class="pill p-pa">Scanner</span>
@@ -1716,9 +1695,9 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
     <div class="box-warn" style="margin-bottom:20px;display:flex;gap:14px;align-items:flex-start">
       <div class="bw-ico">ℹ</div>
       <div class="bw-body">
-        <div class="bw-title">Smrt Smail-age Čengića — obvezatno čitanje, <u>ne</u> školski esej 2026.</div>
+        <div class="bw-title">Smrt Smail-age Čengića — obvezatno čitanje, <u>ne</u> školski esej 2027.</div>
         <div class="bw-txt">
-          <strong>Djelo je na popisu obvezatnih djela za cjelovito čitanje</strong> (I. ispitna cjelina — Čitanje književnoga teksta). <u>Nije</u> na popisu 21 djela za školski esej. Ipak, djelo je <strong>vrlo vjerojatno</strong> da ti se pojavi kao <em>ulomak</em> u prvoj cjelini s pitanjima o: likovima, radnji, stilskim sredstvima, pjevanju, žanru, stihu, preporodnom kontekstu. <br><br>
+          <strong>Djelo je na popisu obvezatnih djela za cjelovito čitanje</strong> (I. ispitna cjelina — Čitanje književnoga teksta). <u>Nije</u> u godišnjem izboru za esej 2026./2027. Uz ulomak uvježbaj pitanja o: likovima, radnji, stilskim sredstvima, pjevanju, žanru, stihu, preporodnom kontekstu. <br><br>
           Ovaj Tab daje ti alate za: (1) <b>Scanner ulomka</b> (AI analiza), (2) <b>3 razine čitanja</b> (interpretativni alat), (3) <b>20 kratkih odgovora</b> za moguća pitanja, (4) <b>Strategija ulomka</b> — 5 koraka, (5) <b>Komparacije</b> s drugim djelima, (6) <b>Kratki odgovori vs. esej</b> — kada što koristiti.
         </div>
       </div>
@@ -1899,7 +1878,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
             <tr><td>Koji je najpoznatiji citat?</td><td>„Boj se onoga, tko je viko bez golema mrijet jada!"</td></tr>
             <tr><td>Koja je glavna ideja?</td><td>Prolaznost sile i konačna pobjeda pravde</td></tr>
             <tr><td>Koja je uloga prirode?</td><td>Oluja u IV. Haraču — priroda kao moralni sudac, tipični romantičarski motiv</td></tr>
-            <tr><td>Je li djelo obvezatno za 2026.?</td><td><strong>Obvezatno za cjelovito čitanje</strong> (I. ispitna cjelina). Nije na popisu 21 za esej</td></tr>
+            <tr><td>Je li djelo obvezatno za 2027.?</td><td><strong>Obvezatno za cjelovito čitanje</strong> (I. ispitna cjelina). Nije u godišnjem izboru za esej.</td></tr>
           </tbody>
         </table>
       </div>
@@ -2347,7 +2326,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
   <!-- ══ MODULE FOOTER (v3.6) ══ -->
   <footer class="mod-foot" role="contentinfo">
     <div class="foot-line"><b>Maturiraj.hr</b> · Hrvatski · H14 Avangarda — svjetska književnost</div>
-    <div class="foot-line">Autorski sadržaj · Usklađeno s <a href="https://www.ncvvo.hr/ispitni-katalozi-za-drzavnu-maturu-2025-2026/" target="_blank" rel="noopener noreferrer">NCVVO</a> ispitnim katalogom · Ažurirano <time datetime="2026-04-18">travanj 2026.</time></div>
+    <div class="foot-line">Autorski sadržaj · Usklađeno s <a href="${katalogUrl}" target="_blank" rel="noopener noreferrer">NCVVO</a> ispitnim katalogom · Školska godina 2026./2027.</div>
     <div class="foot-line foot-feedback">
       <span class="foot-fb-q">Imaš prijedlog ili si uočio grešku?</span>
       <button type="button" class="foot-fb-btn" onclick="openFeedbackModal()">📝 Prijavi →</button>
@@ -2405,7 +2384,7 @@ img,video,iframe,embed,object{max-width:100%;height:auto}
 
 .sb-item.sb-d:hover:not(.disabled){color:var(--gold);background:var(--dim-go)}
 
-.sb-item[data-star="2026"]{padding-right:58px;position:relative}
+.sb-item[data-star="2027"]{padding-right:58px;position:relative}
 
 .hero-sub strong{color:var(--t1)}
 
@@ -3745,10 +3724,10 @@ if(typeof window !== 'undefined'){
 }
 /* ══ COUNTDOWN — sljedeći maturalni rok ══
    Konfigurabilno: promijeni datum ovdje za različite sezone.
-   Ljetni rok 2026: 8. lipnja 2026 (približno — NCVVO objavljuje točan datum)
+   Prvi rok 2027. prema kalendaru NCVVO-a
 ═════════════════════════════════════════════ */
-var MATURA_NEXT = new Date('2026-06-08T08:00:00+02:00');
-var MATURA_LABEL = 'Ljetna matura 2026';
+var MATURA_NEXT = new Date('${prviIspit}');
+var MATURA_LABEL = 'Hrvatski jezik 2027';
 
 function daysToMatura(){
   var now = new Date();
@@ -4034,14 +4013,14 @@ function closeSb(){
    COUNTDOWN
 ═══════════════════════════════════ */
 (function(){
-  // Datum ispita Hrv. jezik — ljetni rok 2025./2026.
-  // Dan 1 (test + sažetak): 15. lipnja 2026.
-  // Dan 2 (esej):           16. lipnja 2026.
-  // Izvor: NCVVO kalendar 2025./2026.
+  // Datum ispita Hrv. jezik — ljetni rok 2026./2027.
+  // Dan 1 (test + sažetak): 16. lipnja 2027.
+  // Dan 2 (esej):           17. lipnja 2027.
+  // Izvor: NCVVO kalendar 2026./2027.
   const now=new Date();
   const todayLocal=new Date(now.getFullYear(),now.getMonth(),now.getDate());
-  const dan1=new Date(2026,5,15); // 15. lipnja 2026. — lokalno (month je 0-indexed!)
-  const dan2=new Date(2026,5,16); // 16. lipnja 2026.
+  const dan1=new Date('${prviIspit}'.slice(0,10)+'T00:00:00'); // 16. lipnja 2027. — lokalno (month je 0-indexed!)
+  const dan2=new Date('${esejIspit}'.slice(0,10)+'T00:00:00'); // 17. lipnja 2027.
   const target=todayLocal<=dan1?dan1:dan2; // Prikaži dan 1, pa dan 2
   const diff=Math.round((target-todayLocal)/(1000*60*60*24));
   const el=document.getElementById('cd-days');
@@ -6196,7 +6175,7 @@ function initSidebar(){
   items.forEach(function(item){
     var code = item.getAttribute('data-code');
     var isCurrent = code === currentCode;
-    var isPublished = PUBLISHED_CHAPTERS[code] === true;
+    var isPublished = item.classList.contains('sb-d') || PUBLISHED_CHAPTERS[code] === true;
     if(isCurrent){
       item.classList.add('active');
       item.setAttribute('aria-current','page');

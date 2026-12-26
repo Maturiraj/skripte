@@ -118,6 +118,31 @@ describe('Engleski: poglavlja više razine', () => {
     expect([...okno.doc.querySelectorAll('a[href$=".html"]')]).toEqual([])
   })
 
+  it('A10 nudi 13 mogućnosti za svaku od osam praznina', () => {
+    const { doc } = ucitaj(ENG_VISA_RAZINA.chapters['poglavlje-10'], '')
+    const fields = [...doc.querySelectorAll('li[data-k] select')].slice(0, 8)
+    expect(fields).toHaveLength(8)
+    for (const field of fields) {
+      const options = [...field.options].map(opt => opt.value).filter(Boolean)
+      expect(new Set(options).size).toBe(13)
+      expect(options).toContain(field.closest('li').dataset.k)
+    }
+  })
+
+  it('A14 razlikuje prekratak esej od odbitka na jednome kriteriju', () => {
+    const { doc } = ucitaj(ENG_VISA_RAZINA.chapters['poglavlje-14'], '')
+    expect(doc.body.textContent).toMatch(/manje od 70\s*0 bodova\s*0 bodova za cijeli esej/)
+    expect(doc.body.textContent).toContain('svaki ostali kriterij nosi najviše 1 bod')
+  })
+
+  it('B11 skriva transkript i daje pet pitanja s po tri odgovora', () => {
+    const { doc } = ucitajNizu(ENG_NIZA_RAZINA.chapters['poglavlje-11'])
+    expect(doc.getElementById('lq-a-transkript').hidden).toBe(true)
+    for (let i = 1; i <= 5; i++) {
+      expect(doc.getElementById('a' + i + 'e').parentElement.querySelectorAll('.rq-opt')).toHaveLength(3)
+    }
+  })
+
   it('podaci o ispitu odgovaraju katalogu', () => {
     const tekst = VISA.map(([, html]) => ucitaj(html, '').doc.body.textContent).join(' ')
     expect(tekst).not.toMatch(/180\s*–\s*200/)

@@ -678,7 +678,7 @@ const _bodyHTML = `<div class="shell">
   <div class="sb-lbl">// Kalkulus</div>
   <button class="sb-item" onclick="navigateChapter('p16')" style="background:transparent;border:none;cursor:pointer;text-align:left;width:100%"><span class="sb-dot"></span>16 · Granice</button>
   <button class="sb-item" onclick="navigateChapter('p17')" style="background:transparent;border:none;cursor:pointer;text-align:left;width:100%"><span class="sb-dot"></span>17 · Derivacije</button>
-  <button class="sb-item" onclick="navigateChapter('p18')" style="background:transparent;border:none;cursor:pointer;text-align:left;width:100%"><span class="sb-dot"></span>18 · Integrali</button>
+  <button class="sb-item" onclick="navigateChapter('p18')" style="background:transparent;border:none;cursor:pointer;text-align:left;width:100%"><span class="sb-dot"></span>18 · Integrali (dodatno)</button>
   <button class="sb-item" onclick="navigateChapter('p19')" style="background:transparent;border:none;cursor:pointer;text-align:left;width:100%"><span class="sb-dot"></span>19 · Složeni maturalni zadaci</button>
   <button class="sb-item" onclick="navigateChapter('p20')" style="background:transparent;border:none;cursor:pointer;text-align:left;width:100%"><span class="sb-dot"></span>20 · Završna sistematizacija</button>
   <div class="sb-lbl">// Bonus</div>
@@ -698,7 +698,7 @@ const _bodyHTML = `<div class="shell">
     <div class="hero-eyebrow">poglavlje 14 od 21 · A razina · analiza</div>
     <h1 class="hero-title">Nizovi —<br><span>Aritmetički i Geometrijski</span></h1>
     <p class="hero-sub">Uzorci, sume i granice — od Gaussove formule do beskonačnih redova koji konvergiraju</p>
-    <div class="hero-meta"><span class="hchip b">3 teme</span><span class="hchip a">⭐ Redovito na NCVVO ispitu</span><span class="hchip c">~40 min</span></div>
+    <div class="hero-meta"><span class="hchip b">3 teme</span><span class="hchip a">⭐ Za ponavljanje</span><span class="hchip c">~40 min</span></div>
     <div class="pt"><div class="pb" style="width:65%"></div></div>
   </div>
   <div class="tags">
@@ -1112,30 +1112,30 @@ const _bodyHTML = `<div class="shell">
 </div>
 
 <!-- NCVVO -->
-<div class="ncvvo-real"><div class="ncvvo-real-hd">📊 stvarni NCVVO zadaci — gdje učenici gube bodove</div><div class="ncvvo-real-body">
+<div class="ncvvo-real"><div class="ncvvo-real-hd">📊 Provjeri postupak i otkrij pogrešku</div><div class="ncvvo-real-body">
   <div class="ncvvo-real-item">
-    <div class="ncvvo-real-meta"><span class="ncvvo-real-year">A razina · tipično</span>Aritm. niz · ~35% netočnih<span class="ncvvo-live-stat neutral" id="nlive-ar">aritm. niz</span></div>
+    <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Vježba</span>Aritm. niz<span class="ncvvo-live-stat neutral" id="nlive-ar">aritm. niz</span></div>
     <div class="ncvvo-real-q">Suma prvih n prirodnih brojeva 1+2+...+n = 5050. Nađi n.</div>
     <div class="ncvvo-real-stat">Najčešća greška: <strong>ne prepoznaju da je to aritmetički niz s d=1</strong></div>
     <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
     <div class="ncvvo-real-ans">Sₙ=n(n+1)/2=5050 → n²+n−10100=0 → n=(-1+√40401)/2=100<br><strong>n=100</strong> (Gaussov primjer!)</div>
   </div>
   <div class="ncvvo-real-item">
-    <div class="ncvvo-real-meta"><span class="ncvvo-real-year">A razina · tipično</span>Geom. niz · ~50% netočnih<span class="ncvvo-live-stat neutral" id="nlive-ge">geom. niz</span></div>
+    <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Vježba</span>Geom. niz<span class="ncvvo-live-stat neutral" id="nlive-ge">geom. niz</span></div>
     <div class="ncvvo-real-q">Geometrijski niz: a₁=5, S∞=20. Nađi kvocijent q.</div>
     <div class="ncvvo-real-stat">Najčešća greška: <strong>ne izvedu q iz formule S∞=a₁/(1−q)</strong></div>
     <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
     <div class="ncvvo-real-ans">20=5/(1−q) → 1−q=1/4 → <strong>q=3/4</strong>. Provjera: |<span class="frac"><span class="num">3</span><span class="den">4</span></span>|&lt;1 ✓</div>
   </div>
   <div class="ncvvo-real-item">
-    <div class="ncvvo-real-meta"><span class="ncvvo-real-year">A razina · tipično</span>Limes · ~45% netočnih<span class="ncvvo-live-stat neutral" id="nlive-lim">limes</span></div>
+    <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Vježba</span>Limes<span class="ncvvo-live-stat neutral" id="nlive-lim">limes</span></div>
     <div class="ncvvo-real-q">lim(n→∞) (n²+2n)/(3n²−1)</div>
     <div class="ncvvo-real-stat">Najčešća greška: <strong>dijele s n umjesto n² — dobivaju pogrešan limes</strong></div>
     <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
     <div class="ncvvo-real-ans">Dijeli s n²: (1+<span class="frac"><span class="num">2</span><span class="den">n</span></span>)/(3−<span class="frac"><span class="num">1</span><span class="den">n²</span></span>) → (1+0)/(3−0) = <strong>1/3</strong></div>
   </div>
   <div class="ncvvo-real-item">
-    <div class="ncvvo-real-meta"><span class="ncvvo-real-year">A razina · tipično</span>Beskonačni red · ~55% netočnih<span class="ncvvo-live-stat neutral" id="nlive-bk">beskonačni red</span></div>
+    <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Vježba</span>Beskonačni red<span class="ncvvo-live-stat neutral" id="nlive-bk">beskonačni red</span></div>
     <div class="ncvvo-real-q">Decimalni broj 0.333... kao razlomak (geometrijska suma).</div>
     <div class="ncvvo-real-stat">Najčešća greška: <strong>ne prepoznaju da je 0.333...=3/10+<span class="frac"><span class="num">3</span><span class="den">100</span></span>+... geometrijski red</strong></div>
     <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
@@ -1185,7 +1185,7 @@ const _bodyHTML = `<div class="shell">
 <div class="layer" id="l2">
   <div class="exam-mode-wrap" id="exam-mode-wrap"><div class="exam-mode-head">// odaberi mod vježbanja</div><div class="exam-mode-opts">
     <div class="exam-mode-opt active" onclick="setExamMode('normal',this)"><div class="em-icon">📖</div><div class="em-name">Standardni</div><div class="em-desc">s objašnjenjima · bez pritiska</div></div>
-    <div class="exam-mode-opt" onclick="setExamMode('timed',this)"><div class="em-icon">⏱</div><div class="em-name">Ispitni</div><div class="em-desc">90 sek po pitanju · kao NCVVO</div></div>
+    <div class="exam-mode-opt" onclick="setExamMode('timed',this)"><div class="em-icon">⏱</div><div class="em-name">Ispitni</div><div class="em-desc">Vježba s ograničenjem od 90 s po pitanju</div></div>
     <div class="exam-mode-opt" onclick="setExamMode('blitz',this)"><div class="em-icon">⚡</div><div class="em-name">Blitz</div><div class="em-desc">30 sek po pitanju · maksimalni pritisak</div></div>
   </div></div>
   <div class="adaptive-banner" id="adaptive-banner" style="display:none"><div class="ab-icon">🎯</div><div class="ab-body"><div class="ab-title" id="ab-title">Prijedlog za ponavljanje</div><div class="ab-text" id="ab-text"></div></div><button class="ab-close" onclick="document.getElementById('adaptive-banner').style.display='none'">×</button></div>
@@ -1193,7 +1193,7 @@ const _bodyHTML = `<div class="shell">
   <div class="quiz-intro"><strong>// ispitni mod</strong> · 12 pitanja · svako s objašnjenjem · target: <strong>10/12</strong></div>
   <div id="quiz-container"></div>
   <div class="score-box" id="score"><div class="score-num" id="snum">0/12</div><div class="score-lbl" id="slbl"></div></div>
-  <div class="cta"><div><div class="cta-e">discere archive</div><div class="cta-t">Vježbaj sa stvarnim zadacima mature</div><div class="cta-s">Svi NCVVO zadaci 2010.–2026. uz detaljna objašnjenja.</div></div><a href="https://maturiraj.hr" class="cta-btn">Otvori Discere →</a></div>
+  <div class="cta"><div><div class="cta-e">discere archive</div><div class="cta-t">Vježbaj sa stvarnim zadacima mature</div><div class="cta-s">Odaberi dostupan rok i provjeri što možeš riješiti samostalno.</div></div><a href="https://maturiraj.hr" class="cta-btn">Otvori Discere →</a></div>
   <div class="slbl" style="margin-top:28px">// bonus — popuni prazninu</div>
   <div class="fitb"><div class="fitb-h"><div class="fitb-meta">01 · aritmetički niz</div><div class="fitb-sent">10. član niza 1, 4, 7,... je ___</div></div><div class="fitb-row"><input class="fitb-in" id="fi1" type="text" placeholder="a₁₀=?" autocomplete="off" spellcheck="false"><button class="fitb-btn" onclick="chkf('fi1','f1f','28','ar2')">Provjeri</button></div><div class="fitb-fb" id="f1f"></div></div>
   <div class="fitb"><div class="fitb-h"><div class="fitb-meta">02 · geometrijski niz</div><div class="fitb-sent">5. član niza 2, 6, 18,... je ___</div></div><div class="fitb-row"><input class="fitb-in" id="fi2" type="text" placeholder="a₅=?" autocomplete="off" spellcheck="false"><button class="fitb-btn" onclick="chkf('fi2','f2f','162','ge2')">Provjeri</button></div><div class="fitb-fb" id="f2f"></div></div>

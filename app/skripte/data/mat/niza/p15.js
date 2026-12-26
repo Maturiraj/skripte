@@ -1724,7 +1724,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
     <h1 class="ch-title"><span class="acc">Kombinatorika</span> — prebrajanje i vjerojatnost</h1>
   </div>
   <div class="topbar-R">
-    <span class="pill pts">5-8 BODOVA</span>
+    <span class="pill pts">Vjerojatnost</span>
     <span class="pill time">~45 MIN</span>
     <span class="pill prio">★★★★★</span>
   </div>
@@ -1735,7 +1735,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
     <h2 class="welcome-h">🎲 Kombinatorika — prebrajanje mogućnosti i vjerojatnost</h2>
     <button class="welcome-x" onclick="closeWelcome()" aria-label="Zatvori">✕</button>
   </div>
-  <p class="welcome-t">Kombinatorika te uči <strong>prebrajati mogućnosti</strong> — permutacije, varijacije, kombinacije, binomni koeficijent. <strong>5–8 bodova svake mature</strong>. Podloga za vjerojatnost i statistiku. Dobit ćeš <strong>Tree Explorer 2.0</strong> (drvo ishoda), Monte Carlo Simulator, 3-mod kalkulator (P(n)/V(n,k)/C(n,k) + vjerojatnost), 12 Challenge taskova, 9 SR primjera.</p>
+  <p class="welcome-t">Je li svaki ishod jednako vjerojatan? Tek tada možeš podijeliti broj povoljnih ishoda ukupnim brojem ishoda.</p>
 </div>
 
 <div class="restore" id="restore">
@@ -1771,7 +1771,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
     <span class="hero-prio">⭐⭐⭐⭐⭐</span>
   </div>
   <h2 class="hero-h"><span class="acc">Kombinatorika</span> — <span class="acc2">n! i C(n,k)</span></h2>
-  <p class="hero-sub">Pravilo zbroja i produkta, permutacije, varijacije, kombinacije, klasična vjerojatnost — <strong>5–8 bodova svake mature</strong>. Temelj za statistiku, teoriju igara i algoritme.</p>
+  <p class="hero-sub">Pri bacanju pravilne kocke tri su parna broja među šest ishoda. Vjerojatnost parnog broja iznosi 3/6 = 1/2.</p>
   
   <div class="hero-chips">
     <span class="hero-chip"><span class="ci">🎲</span> Permutacije, kombinacije, vjerojatnost</span>
@@ -2248,7 +2248,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 <!-- 10: NCVVO -->
 <div class="sec-head">
   <span class="sec-badge">10 / 12</span>
-  <h3 class="sec-h">📝 NCVVO stvarni zadaci iz mature</h3>
+  <h3 class="sec-h">📝 Zadatci za vježbu</h3>
 </div>
 <div class="sec-body">
   <p>Autentični zadaci iz MAT B mature — permutacije, kombinacije, vjerojatnost.</p>
@@ -2256,7 +2256,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
     <div class="ncvvo-item">
       <div class="ncvvo-no">1</div>
       <div class="ncvvo-content">
-        <div style="font-family:var(--mono);font-size:9px;color:var(--amber);font-weight:700;margin-bottom:4px">MAT B 2024 LJETO · Zadatak 15 · 4 boda</div>
+        <div style="font-family:var(--mono);font-size:9px;color:var(--amber);font-weight:700;margin-bottom:4px">Vježba za samoprovjeru</div>
         <div style="font-size:13.5px;color:var(--t1);font-weight:600;line-height:1.6">Na koliko se načina može rasporediti 6 različitih knjiga na policu?<br>
         <span style="font-family:var(--mono);font-size:11px;color:var(--t2);line-height:1.7">→ Svih 6 knjiga u poredak — permutacije. P(6) = 6! = <strong style="color:var(--green)">720</strong> načina.</span></div>
       </div>
@@ -2264,7 +2264,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
     <div class="ncvvo-item">
       <div class="ncvvo-no">2</div>
       <div class="ncvvo-content">
-        <div style="font-family:var(--mono);font-size:9px;color:var(--amber);font-weight:700;margin-bottom:4px">MAT B 2023 JESEN · Zadatak 16 · 5 bodova</div>
+        <div style="font-family:var(--mono);font-size:9px;color:var(--amber);font-weight:700;margin-bottom:4px">Vježba za samoprovjeru</div>
         <div style="font-size:13.5px;color:var(--t1);font-weight:600;line-height:1.6">Iz skupine od 8 učenika biraju se 3 za odbor. Na koliko načina?<br>
         <span style="font-family:var(--mono);font-size:11px;color:var(--t2);line-height:1.7">→ Bez poretka — kombinacije. C(8, 3) = 8!/(3!·5!) = (8·7·6)/6 = <strong style="color:var(--cyan)">56</strong> načina.</span></div>
       </div>
@@ -2272,7 +2272,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
     <div class="ncvvo-item">
       <div class="ncvvo-no">3</div>
       <div class="ncvvo-content">
-        <div style="font-family:var(--mono);font-size:9px;color:var(--amber);font-weight:700;margin-bottom:4px">MAT B 2022 LJETO · Zadatak 17 · 5 bodova</div>
+        <div style="font-family:var(--mono);font-size:9px;color:var(--amber);font-weight:700;margin-bottom:4px">Vježba za samoprovjeru</div>
         <div style="font-size:13.5px;color:var(--t1);font-weight:600;line-height:1.6">Bacaš 2 kocke. Kolika je vjerojatnost da je zbroj 7?<br>
         <span style="font-family:var(--mono);font-size:11px;color:var(--t2);line-height:1.7">→ |Ω| = 36 (6·6). Povoljni (zbroj 7): (1,6),(2,5),(3,4),(4,3),(5,2),(6,1) → 6 ishoda. P = 6/36 = <strong style="color:var(--pink)">1/6</strong>.</span></div>
       </div>
@@ -2280,7 +2280,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
     <div class="ncvvo-item">
       <div class="ncvvo-no">4</div>
       <div class="ncvvo-content">
-        <div style="font-family:var(--mono);font-size:9px;color:var(--amber);font-weight:700;margin-bottom:4px">MAT B 2021 JESEN · Zadatak 14 · 4 boda</div>
+        <div style="font-family:var(--mono);font-size:9px;color:var(--amber);font-weight:700;margin-bottom:4px">Vježba za samoprovjeru</div>
         <div style="font-size:13.5px;color:var(--t1);font-weight:600;line-height:1.6">Koliko različitih 4-znamenkastih brojeva se može napraviti od znamenki 1, 2, 3, 4, 5 bez ponavljanja?<br>
         <span style="font-family:var(--mono);font-size:11px;color:var(--t2);line-height:1.7">→ Biraš 4 od 5, poredak bitan → varijacije. V(5, 4) = 5!/(5−4)! = 120. Odgovor: <strong style="color:var(--cyan)">120</strong> brojeva.</span></div>
       </div>
@@ -2349,7 +2349,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
     <div class="pg-disc-ico">🎯</div>
     <div style="flex:1;min-width:0">
       <div class="pg-disc-ttl">Discere Simulator <span class="pg-disc-badge">STANDARD</span></div>
-      <div class="pg-disc-sub">Pravi ispit uvjeti — tajmer, bodovi, feedback. Vjeruj svojoj pripremi pod pritiskom.</div>
+      <div class="pg-disc-sub">Vježbaj uz mjerenje vremena i provjeru bodova. Vjeruj svojoj pripremi pod pritiskom.</div>
     </div>
   </div>
   <div class="pg-disc-split">
@@ -2366,7 +2366,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
     </div>
   </div>
   <div class="pg-disc-stats">
-    <div class="pg-disc-stat"><span class="pg-disc-stat-n">70+</span><span class="pg-disc-stat-l">ispita MAT A+B</span></div>
+    <div class="pg-disc-stat"><span class="pg-disc-stat-n">A i B</span><span class="pg-disc-stat-l">razine ispita</span></div>
     <div class="pg-disc-stat"><span class="pg-disc-stat-n">100%</span><span class="pg-disc-stat-l">feedback</span></div>
     <div class="pg-disc-stat"><span class="pg-disc-stat-n">9,99€</span><span class="pg-disc-stat-l">/mjesec</span></div>
   </div>

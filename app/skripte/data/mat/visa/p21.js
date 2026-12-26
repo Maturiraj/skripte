@@ -676,7 +676,7 @@ const _bodyHTML = `<div class="shell">
   <div class="sb-lbl">// Kalkulus</div>
   <button class="sb-item" onclick="navigateChapter('p16')" style="background:transparent;border:none;cursor:pointer;text-align:left;width:100%"><span class="sb-dot"></span>16 · Granice</button>
   <button class="sb-item" onclick="navigateChapter('p17')" style="background:transparent;border:none;cursor:pointer;text-align:left;width:100%"><span class="sb-dot"></span>17 · Derivacije</button>
-  <button class="sb-item" onclick="navigateChapter('p18')" style="background:transparent;border:none;cursor:pointer;text-align:left;width:100%"><span class="sb-dot"></span>18 · Integrali</button>
+  <button class="sb-item" onclick="navigateChapter('p18')" style="background:transparent;border:none;cursor:pointer;text-align:left;width:100%"><span class="sb-dot"></span>18 · Integrali (dodatno)</button>
   <button class="sb-item" onclick="navigateChapter('p19')" style="background:transparent;border:none;cursor:pointer;text-align:left;width:100%"><span class="sb-dot"></span>19 · Složeni maturalni zadaci</button>
   <button class="sb-item" onclick="navigateChapter('p20')" style="background:transparent;border:none;cursor:pointer;text-align:left;width:100%"><span class="sb-dot"></span>20 · Završna sistematizacija</button>
   <div class="sb-lbl">// Bonus</div>
@@ -1083,30 +1083,30 @@ Start ───┤
 </div>
 
 <!-- NCVVO -->
-<div class="ncvvo-real"><div class="ncvvo-real-hd">📊 stvarni NCVVO zadaci — gdje učenici gube bodove</div><div class="ncvvo-real-body">
+<div class="ncvvo-real"><div class="ncvvo-real-hd">📊 Provjeri postupak i otkrij pogrešku</div><div class="ncvvo-real-body">
   <div class="ncvvo-real-item">
-    <div class="ncvvo-real-meta"><span class="ncvvo-real-year">A razina · tipično</span>Klasična vjerojatn. · ~40% netočnih<span class="ncvvo-live-stat neutral" id="nlive-kl">klasična</span></div>
+    <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Vježba</span>Klasična vjerojatn.<span class="ncvvo-live-stat neutral" id="nlive-kl">klasična</span></div>
     <div class="ncvvo-real-q">Iz 52 karte standardnog špila nasumično izvučemo jednu. P(as ili srce)?</div>
     <div class="ncvvo-real-stat">Najčešća greška: <strong>zbroje P(as)+P(srce)=4/52+<span class="frac"><span class="num">13</span><span class="den">52</span></span> bez odbitka presjeka</strong></div>
     <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
     <div class="ncvvo-real-ans">P(as∪srce)=P(as)+P(srce)−P(as∩srce)=4/52+<span class="frac"><span class="num">13</span><span class="den">52</span></span>−<span class="frac"><span class="num">1</span><span class="den">52</span></span>=<strong>16/52=4/13</strong></div>
   </div>
   <div class="ncvvo-real-item">
-    <div class="ncvvo-real-meta"><span class="ncvvo-real-year">A razina · tipično</span>Uvjetna vjerojatn. · ~55% netočnih<span class="ncvvo-live-stat neutral" id="nlive-uv">uvjetna</span></div>
+    <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Vježba</span>Uvjetna vjerojatn.<span class="ncvvo-live-stat neutral" id="nlive-uv">uvjetna</span></div>
     <div class="ncvvo-real-q">P(A)=0.4, P(B)=0.5, P(A∩B)=0.2. Jesu li A i B neovisni?</div>
     <div class="ncvvo-real-stat">Najčešća greška: <strong>ne provjere uvjet neovisnosti P(A∩B)=P(A)·P(B)</strong></div>
     <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
     <div class="ncvvo-real-ans">P(A)·P(B)=0.4·0.5=0.2=P(A∩B) ✓ → <strong>Da, A i B su neovisni!</strong></div>
   </div>
   <div class="ncvvo-real-item">
-    <div class="ncvvo-real-meta"><span class="ncvvo-real-year">A razina · tipično</span>Binomna raspodjela · ~60% netočnih<span class="ncvvo-live-stat neutral" id="nlive-bn">binomna</span></div>
+    <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Vježba</span>Binomna raspodjela<span class="ncvvo-live-stat neutral" id="nlive-bn">binomna</span></div>
     <div class="ncvvo-real-q">Kockica se baca 6 puta. P(šestica točno 2 puta)?</div>
     <div class="ncvvo-real-stat">Najčešća greška: <strong>zaborave binomni koeficijent C(6,2)=15</strong></div>
     <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
     <div class="ncvvo-real-ans">P(X=2)=C(6,2)·(<span class="frac"><span class="num">1</span><span class="den">6</span></span>)²·(<span class="frac"><span class="num">5</span><span class="den">6</span></span>)⁴=15·(<span class="frac"><span class="num">1</span><span class="den">36</span></span>)·(<span class="frac"><span class="num">625</span><span class="den">1296</span></span>)=<strong>9375/46656≈0.201</strong></div>
   </div>
   <div class="ncvvo-real-item">
-    <div class="ncvvo-real-meta"><span class="ncvvo-real-year">A razina · tipično</span>Geometrijska · ~50% netočnih<span class="ncvvo-live-stat neutral" id="nlive-ge">geometrijska</span></div>
+    <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Vježba</span>Geometrijska<span class="ncvvo-live-stat neutral" id="nlive-ge">geometrijska</span></div>
     <div class="ncvvo-real-q">Segment AB duljine 10. Točka P nasumično na AB. P(AP < 3)?</div>
     <div class="ncvvo-real-stat">Najčešća greška: <strong>ne primjenjuju geometrijsku vjerojatnost, traže diskretni pristup</strong></div>
     <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
@@ -1156,7 +1156,7 @@ Start ───┤
 <div class="layer" id="l2">
   <div class="exam-mode-wrap" id="exam-mode-wrap"><div class="exam-mode-head">// odaberi mod vježbanja</div><div class="exam-mode-opts">
     <div class="exam-mode-opt active" onclick="setExamMode('normal',this)"><div class="em-icon">📖</div><div class="em-name">Standardni</div><div class="em-desc">s objašnjenjima · bez pritiska</div></div>
-    <div class="exam-mode-opt" onclick="setExamMode('timed',this)"><div class="em-icon">⏱</div><div class="em-name">Ispitni</div><div class="em-desc">90 sek po pitanju · kao NCVVO</div></div>
+    <div class="exam-mode-opt" onclick="setExamMode('timed',this)"><div class="em-icon">⏱</div><div class="em-name">Ispitni</div><div class="em-desc">Vježba s ograničenjem od 90 s po pitanju</div></div>
     <div class="exam-mode-opt" onclick="setExamMode('blitz',this)"><div class="em-icon">⚡</div><div class="em-name">Blitz</div><div class="em-desc">30 sek po pitanju · maksimalni pritisak</div></div>
   </div></div>
   <div class="adaptive-banner" id="adaptive-banner" style="display:none"><div class="ab-icon">🎯</div><div class="ab-body"><div class="ab-title" id="ab-title">Prijedlog za ponavljanje</div><div class="ab-text" id="ab-text"></div></div><button class="ab-close" onclick="document.getElementById('adaptive-banner').style.display='none'">×</button></div>
@@ -1164,7 +1164,7 @@ Start ───┤
   <div class="quiz-intro"><strong>// ispitni mod</strong> · 12 pitanja · svako s objašnjenjem · target: <strong>10/12</strong></div>
   <div id="quiz-container"></div>
   <div class="score-box" id="score"><div class="score-num" id="snum">0/12</div><div class="score-lbl" id="slbl"></div></div>
-  <div class="cta"><div><div class="cta-e">discere archive</div><div class="cta-t">Vježbaj sa stvarnim zadacima mature</div><div class="cta-s">Svi NCVVO zadaci 2010.–2026. uz detaljna objašnjenja.</div></div><a href="https://maturiraj.hr" class="cta-btn">Otvori Discere →</a></div>
+  <div class="cta"><div><div class="cta-e">discere archive</div><div class="cta-t">Vježbaj sa stvarnim zadacima mature</div><div class="cta-s">Odaberi dostupan rok i provjeri što možeš riješiti samostalno.</div></div><a href="https://maturiraj.hr" class="cta-btn">Otvori Discere →</a></div>
   <div class="slbl" style="margin-top:28px">// bonus — popuni prazninu</div>
   <div class="fitb"><div class="fitb-h"><div class="fitb-meta">01 · komplement</div><div class="fitb-sent">P(Ā) ako je P(A)=0.25 je ___</div></div><div class="fitb-row"><input class="fitb-in" id="fi1" type="text" placeholder="P(Ā)=?" autocomplete="off" spellcheck="false"><button class="fitb-btn" onclick="chkf('fi1','f1f','0.75','k1')">Provjeri</button></div><div class="fitb-fb" id="f1f"></div></div>
   <div class="fitb"><div class="fitb-h"><div class="fitb-meta">02 · uvjetna vjerojatnost</div><div class="fitb-sent">P(A|B) ako P(A∩B)=0.2 i P(B)=0.4 je ___</div></div><div class="fitb-row"><input class="fitb-in" id="fi2" type="text" placeholder="P(A|B)=?" autocomplete="off" spellcheck="false"><button class="fitb-btn" onclick="chkf('fi2','f2f','0.5','uv2')">Provjeri</button></div><div class="fitb-fb" id="f2f"></div></div>

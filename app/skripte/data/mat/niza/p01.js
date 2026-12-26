@@ -1616,7 +1616,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
     <h1 class="ch-title"><span class="acc">Skupovi</span> i realni brojevi</h1>
   </div>
   <div class="topbar-R">
-    <span class="pill pts">2-4 BODA</span>
+    <span class="pill pts">Skupovi</span>
     <span class="pill time">~35 MIN</span>
     <span class="pill prio">★★★ · TEMELJ</span>
   </div>
@@ -1627,7 +1627,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
     <h2 class="welcome-h">🧮 Skupovi i realni brojevi — matematički rječnik mature</h2>
     <button class="welcome-x" onclick="closeWelcome()" aria-label="Zatvori">✕</button>
   </div>
-  <p class="welcome-t">Temelj svega — <strong>ℕ, ℤ, ℚ, ℝ, intervali, apsolutna vrijednost, ∩, ∪</strong>. Bez ovih pojmova ne čitaš zadatke. Uz ovo poglavlje dobivaš <strong>Interval Explorer 2.0</strong> s brojevnim pravcem, 12 Challenge taskova, Venn dijagrame, kalkulator intervala i 9 SR primjera od hijerarhije skupova do apsolutnih nejednadžbi.</p>
+  <p class="welcome-t">Kako zapisati sve brojeve veće od −2 i manje ili jednake 3? Zapiši interval pa provjeri oba kraja.</p>
 </div>
 
 <div class="restore" id="restore">
@@ -1663,7 +1663,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
     <span class="hero-prio">★★★</span>
   </div>
   <h2 class="hero-h"><span class="acc">Skupovi</span> i <span class="acc2">realni</span> brojevi</h2>
-  <p class="hero-sub">Matematički <strong>rječnik mature</strong> — ℕ, ℤ, ℚ, ℝ, intervali, apsolutna vrijednost, operacije sa skupovima. <strong>Bez ovoga ne čitaš ni zadatak</strong>. 2–4 boda svake mature, ali koristiš ga u <em>svakom</em> drugom poglavlju.</p>
+  <p class="hero-sub">U intervalu ⟨−2, 3] lijeva granica nije uključena, a desna jest. Zato −2 ne pripada skupu, dok 3 pripada.</p>
   
   <div class="hero-chips">
     <span class="hero-chip"><span class="ci">📐</span> ℕ ⊂ ℤ ⊂ ℚ ⊂ ℝ</span>
@@ -1679,7 +1679,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
         <circle id="hero-ring" cx="24" cy="24" r="20" fill="none" stroke="#F59E0B" stroke-width="3" stroke-dasharray="125.6" stroke-dashoffset="125.6" stroke-linecap="round"/>
       </svg>
     </div>
-    <div class="hero-pts-lbl"><strong id="hero-pts-counter">0</strong> / 4 bodova<br><span style="color:var(--amber);font-size:10px">ovog poglavlja na maturi</span></div>
+    <div class="hero-pts-lbl"><strong id="hero-pts-counter">0</strong> / 4 boda<br><span style="color:var(--amber);font-size:10px">ovog poglavlja na maturi</span></div>
   </div>
   
   <div class="ach-wrap" id="ach-wrap">
@@ -2203,7 +2203,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
     <div class="pg-disc-ico">🎯</div>
     <div style="flex:1;min-width:0">
       <div class="pg-disc-ttl">Discere Simulator <span class="pg-disc-badge">STANDARD</span></div>
-      <div class="pg-disc-sub">Pravi ispit uvjeti — tajmer, bodovi, feedback. Vjeruj svojoj pripremi pod pritiskom.</div>
+      <div class="pg-disc-sub">Vježbaj uz mjerenje vremena i provjeru bodova. Vjeruj svojoj pripremi pod pritiskom.</div>
     </div>
   </div>
   <div class="pg-disc-split">
@@ -2220,7 +2220,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
     </div>
   </div>
   <div class="pg-disc-stats">
-    <div class="pg-disc-stat"><span class="pg-disc-stat-n">70+</span><span class="pg-disc-stat-l">ispita MAT A+B</span></div>
+    <div class="pg-disc-stat"><span class="pg-disc-stat-n">A i B</span><span class="pg-disc-stat-l">razine ispita</span></div>
     <div class="pg-disc-stat"><span class="pg-disc-stat-n">100%</span><span class="pg-disc-stat-l">feedback</span></div>
     <div class="pg-disc-stat"><span class="pg-disc-stat-n">9,99€</span><span class="pg-disc-stat-l">/mjesec</span></div>
   </div>
@@ -2231,7 +2231,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 <!-- SEKCIJA 10: NCVVO ZADACI -->
 <div class="sec-head">
   <span class="sec-badge">10 / 12</span>
-  <h3 class="sec-h">📝 NCVVO stvarni zadaci iz mature</h3>
+  <h3 class="sec-h">📝 Zadatci za vježbu</h3>
 </div>
 <div class="sec-body">
   <p>Autentični zadaci iz MAT B mature. Tipovi koji redovito dolaze.</p>
@@ -2240,7 +2240,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
     <div class="ncvvo-item">
       <div class="ncvvo-no">1</div>
       <div class="ncvvo-content">
-        <div style="font-family:var(--mono);font-size:9px;color:var(--amber);font-weight:700;margin-bottom:4px">MAT B 2024 LJETO · Zadatak 2 · 2 boda</div>
+        <div style="font-family:var(--mono);font-size:9px;color:var(--amber);font-weight:700;margin-bottom:4px">Vježba za samoprovjeru</div>
         <div style="font-size:13.5px;color:var(--t1);font-weight:600;line-height:1.6">Koji od sljedećih brojeva <em>nije</em> element skupa ℚ?<br>
         <span style="font-family:var(--mono);font-size:11px;color:var(--t2);line-height:1.7">A) 0.25 &nbsp; B) 3/7 &nbsp; C) √3 &nbsp; D) −2.75<br>
         → √3 je iracionalan → <strong style="color:var(--amber)">C</strong>.</span></div>
@@ -2250,7 +2250,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
     <div class="ncvvo-item">
       <div class="ncvvo-no">2</div>
       <div class="ncvvo-content">
-        <div style="font-family:var(--mono);font-size:9px;color:var(--amber);font-weight:700;margin-bottom:4px">MAT B 2023 LJETO · Zadatak 5 · 2 boda</div>
+        <div style="font-family:var(--mono);font-size:9px;color:var(--amber);font-weight:700;margin-bottom:4px">Vježba za samoprovjeru</div>
         <div style="font-size:13.5px;color:var(--t1);font-weight:600;line-height:1.6">Rješenje nejednadžbe |x| &lt; 4 je:<br>
         <div style="margin:8px 0;display:flex;justify-content:center">
           <svg viewBox="0 0 240 80" width="240" height="80" style="background:rgba(10,15,26,0.6);border-radius:6px;border:1px solid var(--bdm)">
@@ -2271,7 +2271,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
     <div class="ncvvo-item">
       <div class="ncvvo-no">3</div>
       <div class="ncvvo-content">
-        <div style="font-family:var(--mono);font-size:9px;color:var(--amber);font-weight:700;margin-bottom:4px">MAT B 2022 JESEN · Zadatak 11 · 3 boda</div>
+        <div style="font-family:var(--mono);font-size:9px;color:var(--amber);font-weight:700;margin-bottom:4px">Vježba za samoprovjeru</div>
         <div style="font-size:13.5px;color:var(--t1);font-weight:600;line-height:1.6">Dani su skupovi A = ⟨−2, 5⟩ i B = (3, 8⟩. Odredi A ∩ B.<br>
         <span style="font-family:var(--mono);font-size:11px;color:var(--t2);line-height:1.7">→ Veći lijevi rub: 3 (B, isključen). Manji desni: 5 (A, uključen). <strong style="color:var(--amber)">A ∩ B = (3, 5⟩</strong>.</span></div>
       </div>
@@ -2280,7 +2280,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
     <div class="ncvvo-item">
       <div class="ncvvo-no">4</div>
       <div class="ncvvo-content">
-        <div style="font-family:var(--mono);font-size:9px;color:var(--amber);font-weight:700;margin-bottom:4px">MAT B 2021 LJETO · Zadatak 14 · 4 boda</div>
+        <div style="font-family:var(--mono);font-size:9px;color:var(--amber);font-weight:700;margin-bottom:4px">Vježba za samoprovjeru</div>
         <div style="font-size:13.5px;color:var(--t1);font-weight:600;line-height:1.6">Riješi nejednadžbu |x − 3| ≥ 2.<br>
         <span style="font-family:var(--mono);font-size:11px;color:var(--t2);line-height:1.7">→ x − 3 ≤ −2 ili x − 3 ≥ 2 → x ≤ 1 ili x ≥ 5 → <strong style="color:var(--amber)">x ∈ (−∞, 1⟩ ∪ ⟨5, +∞)</strong>.</span></div>
       </div>

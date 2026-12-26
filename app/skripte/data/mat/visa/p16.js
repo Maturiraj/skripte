@@ -691,7 +691,7 @@ const _bodyHTML = `<div class="shell">
   <div class="sb-lbl">// Kalkulus</div>
   <button class="sb-item active" style="background:transparent;border:none;cursor:default;text-align:left;width:100%"><span class="sb-dot"></span>16 · Granice</button>
   <button class="sb-item" onclick="navigateChapter('p17')" style="background:transparent;border:none;cursor:pointer;text-align:left;width:100%"><span class="sb-dot"></span>17 · Derivacije</button>
-  <button class="sb-item" onclick="navigateChapter('p18')" style="background:transparent;border:none;cursor:pointer;text-align:left;width:100%"><span class="sb-dot"></span>18 · Integrali</button>
+  <button class="sb-item" onclick="navigateChapter('p18')" style="background:transparent;border:none;cursor:pointer;text-align:left;width:100%"><span class="sb-dot"></span>18 · Integrali (dodatno)</button>
   <button class="sb-item" onclick="navigateChapter('p19')" style="background:transparent;border:none;cursor:pointer;text-align:left;width:100%"><span class="sb-dot"></span>19 · Složeni maturalni zadaci</button>
   <button class="sb-item" onclick="navigateChapter('p20')" style="background:transparent;border:none;cursor:pointer;text-align:left;width:100%"><span class="sb-dot"></span>20 · Završna sistematizacija</button>
   <div class="sb-lbl">// Bonus</div>
@@ -1104,30 +1104,30 @@ const _bodyHTML = `<div class="shell">
 </div>
 
 <!-- NCVVO -->
-<div class="ncvvo-real"><div class="ncvvo-real-hd">📊 stvarni NCVVO zadaci — gdje učenici gube bodove</div><div class="ncvvo-real-body">
+<div class="ncvvo-real"><div class="ncvvo-real-hd">📊 Provjeri postupak i otkrij pogrešku</div><div class="ncvvo-real-body">
   <div class="ncvvo-real-item">
-    <div class="ncvvo-real-meta"><span class="ncvvo-real-year">A razina · tipično</span>Oblik <span class="frac"><span class="num">0</span><span class="den">0</span></span> · ~50% netočnih<span class="ncvvo-live-stat neutral" id="nlive-00">0/0</span></div>
+    <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Vježba</span>Oblik <span class="frac"><span class="num">0</span><span class="den">0</span></span><span class="ncvvo-live-stat neutral" id="nlive-00">0/0</span></div>
     <div class="ncvvo-real-q">lim(x→1) (x³−1)/(x²−1)</div>
     <div class="ncvvo-real-stat">Najčešća greška: <strong>direktno uvrštavaju x=1 i dobivaju <span class="frac"><span class="num">0</span><span class="den">0</span></span>, ne faktoriziraju dalje</strong></div>
     <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
     <div class="ncvvo-real-ans">x³−1=(x−1)(x²+x+1), x²−1=(x−1)(x+1)<br>lim=(x²+x+1)/(x+1)→<span class="frac"><span class="num">3</span><span class="den">2</span></span>=<strong>3/2</strong></div>
   </div>
   <div class="ncvvo-real-item">
-    <div class="ncvvo-real-meta"><span class="ncvvo-real-year">A razina · tipično</span>Asimptote · ~45% netočnih<span class="ncvvo-live-stat neutral" id="nlive-as">asimptote</span></div>
+    <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Vježba</span>Asimptote<span class="ncvvo-live-stat neutral" id="nlive-as">asimptote</span></div>
     <div class="ncvvo-real-q">Nađi sve asimptote f(x)=(x²−x)/(x²−4)</div>
     <div class="ncvvo-real-stat">Najčešća greška: <strong>zaborave jednu od dviju VA, ili ne provjere pokratu</strong></div>
     <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
     <div class="ncvvo-real-ans">HA: lim→1 → y=1. VA: x²−4=0 → x=±2. Provjera: za x=2: br.=2·(2−1)=2≠0 ✓, za x=−2: br.=(−2)(−3)=6≠0 ✓. <strong>VA: x=2 i x=−2. HA: y=1.</strong></div>
   </div>
   <div class="ncvvo-real-item">
-    <div class="ncvvo-real-meta"><span class="ncvvo-real-year">A razina · tipično</span>Neprekidnost · ~55% netočnih<span class="ncvvo-live-stat neutral" id="nlive-nep">neprekidnost</span></div>
+    <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Vježba</span>Neprekidnost<span class="ncvvo-live-stat neutral" id="nlive-nep">neprekidnost</span></div>
     <div class="ncvvo-real-q">f(x)={2x+1 za x&lt;1; k za x=1; x²+2 za x>1}. Nađi k za neprekidnost.</div>
     <div class="ncvvo-real-stat">Najčešća greška: <strong>provjeravaju samo jedan jednostrani limes</strong></div>
     <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
     <div class="ncvvo-real-ans">Lim s lijeva: 2·1+1=3. Lim s desna: 1+2=3. Oba=3 → <strong>k=3</strong></div>
   </div>
   <div class="ncvvo-real-item">
-    <div class="ncvvo-real-meta"><span class="ncvvo-real-year">A razina · tipično</span>Limes u ∞ · ~35% netočnih<span class="ncvvo-live-stat neutral" id="nlive-inf">lim u ∞</span></div>
+    <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Vježba</span>Limes u ∞<span class="ncvvo-live-stat neutral" id="nlive-inf">lim u ∞</span></div>
     <div class="ncvvo-real-q">lim(x→∞) (2x³−x+1)/(3x³+x²)</div>
     <div class="ncvvo-real-stat">Najčešća greška: <strong>gledaju sve koeficijente, ne samo vodeće</strong></div>
     <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
@@ -1202,7 +1202,7 @@ const _bodyHTML = `<div class="shell">
 <div class="layer" id="l2" role="tabpanel" aria-labelledby="tab2">
   <div class="exam-mode-wrap" id="exam-mode-wrap"><div class="exam-mode-head">// odaberi mod vježbanja</div><div class="exam-mode-opts">
     <div class="exam-mode-opt active" onclick="setExamMode('normal',this)"><div class="em-icon">📖</div><div class="em-name">Standardni</div><div class="em-desc">s objašnjenjima · bez pritiska</div></div>
-    <div class="exam-mode-opt" onclick="setExamMode('timed',this)"><div class="em-icon">⏱</div><div class="em-name">Ispitni</div><div class="em-desc">90 sek po pitanju · kao NCVVO</div></div>
+    <div class="exam-mode-opt" onclick="setExamMode('timed',this)"><div class="em-icon">⏱</div><div class="em-name">Ispitni</div><div class="em-desc">Vježba s ograničenjem od 90 s po pitanju</div></div>
     <div class="exam-mode-opt" onclick="setExamMode('blitz',this)"><div class="em-icon">⚡</div><div class="em-name">Blitz</div><div class="em-desc">30 sek po pitanju · maksimalni pritisak</div></div>
   </div></div>
   <div class="adaptive-banner" id="adaptive-banner" style="display:none"><div class="ab-icon">🎯</div><div class="ab-body"><div class="ab-title" id="ab-title">Prijedlog za ponavljanje</div><div class="ab-text" id="ab-text"></div></div><button class="ab-close" onclick="document.getElementById('adaptive-banner').style.display='none'">×</button></div>
@@ -1210,7 +1210,7 @@ const _bodyHTML = `<div class="shell">
   <div class="quiz-intro"><strong>// ispitni mod</strong> · 12 pitanja · svako s objašnjenjem · target: <strong>10/12</strong></div>
   <div id="quiz-container"></div>
   <div class="score-box" id="score"><div class="score-num" id="snum">0/12</div><div class="score-lbl" id="slbl"></div></div>
-  <div class="cta"><div><div class="cta-e">discere archive</div><div class="cta-t">Vježbaj sa stvarnim zadacima mature</div><div class="cta-s">Svi NCVVO zadaci 2010.–2026. uz detaljna objašnjenja.</div></div><a href="https://maturiraj.hr" class="cta-btn">Otvori Discere →</a></div>
+  <div class="cta"><div><div class="cta-e">discere archive</div><div class="cta-t">Vježbaj sa stvarnim zadacima mature</div><div class="cta-s">Odaberi dostupan rok i provjeri što možeš riješiti samostalno.</div></div><a href="https://maturiraj.hr" class="cta-btn">Otvori Discere →</a></div>
   <div class="slbl" style="margin-top:28px">// bonus — popuni prazninu</div>
   <div class="fitb"><div class="fitb-h"><div class="fitb-meta">01 · oblik 0/0</div><div class="fitb-sent">lim(x→1) (x²−1)/(x−1) = ___</div></div><div class="fitb-row"><input class="fitb-in" id="fi1" type="text" placeholder="lim=?" autocomplete="off" spellcheck="false"><button class="fitb-btn" onclick="chkf('fi1','f1f','2','lim2')">Provjeri</button></div><div class="fitb-fb" id="f1f"></div></div>
   <div class="fitb"><div class="fitb-h"><div class="fitb-meta">02 · limes u ∞</div><div class="fitb-sent">lim(x→∞) (4x+1)/(2x−3) = ___</div></div><div class="fitb-row"><input class="fitb-in" id="fi2" type="text" placeholder="lim=?" autocomplete="off" spellcheck="false"><button class="fitb-btn" onclick="chkf('fi2','f2f','2','inf1')">Provjeri</button></div><div class="fitb-fb" id="f2f"></div></div>

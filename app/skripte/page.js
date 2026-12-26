@@ -175,9 +175,10 @@ export default function Page() {
   useEffect(() => {
     try {
       const p = new URLSearchParams(window.location.search).get('sub')
-      if (p && SKRIPTE.find(s => s.id === p)) setSelectedSubjectId(p)
+      if (p === 'hrv') router.replace('/skripte/hrv')
+      else if (p && SKRIPTE.find(s => s.id === p)) setSelectedSubjectId(p)
     } catch {}
-  }, []) // eslint-disable-line
+  }, [router])
 
   const selectedSubject = useMemo(() => {
     if (!selectedSubjectId) return null

@@ -1,25 +1,263 @@
-// PIG-09 · Oskudnost, izbor i oportunitetni trošak. Oblik polja: wiewers/lekcija/README.md, primjer: __tests__/skripte/primjeri/drustveni.js
-// Zahtjevi
-//   PIG-10-001: prepoznaje ograničenost resursa
-//   PIG-10-002: objašnjava posljedice ograničenosti resursa
-//   PIG-10-004: uspoređuje ekonomske sustave i procese
-//   PIG-10-005: objašnjava ekonomske organizacije
-//   PIG-10-006: uspoređuje ekonomske organizacije
+// PIG-09 · Oskudnost, izbor i ekonomski sustavi. Oznake u `pokriva` su iz ../katalog.json.
+// Tekst, primjeri i zadatci su autorski. Propisi su provjereni 26. 12. 2026.
 const poglavlje = {
   broj: 9,
-  oznaka: 'P09',
-  naslov: 'Oskudnost, izbor i oportunitetni trošak',
-  uvod: '',
-  trajanje: '',
-  dijagnostika: [],
-  lekcije: [],
-  citanje: [],
-  pisanje: [],
-  kartice: [],
-  vjezbe: [],
-  kviz: [],
-  sazetak: [],
-  ciljevi: [],
+  oznaka: 'PIG-09',
+  naslov: 'Oskudnost, izbor i ekonomski sustavi',
+  uvod: 'Imaš 20 eura i subotnje popodne, a želja je više nego što u njih stane. Isto se događa obitelji, gradu i državi. U ovom poglavlju učiš zašto moramo birati, što time propuštamo, kako različiti ekonomski sustavi odlučuju o proizvodnji i po čemu se razlikuju obrt, trgovačka društva i zadruga.',
+  trajanje: '45 min',
+
+  dijagnostika: [
+    { q: 'Što u ekonomiji znači da su resursi ograničeni?', o: ['Da ih država uvijek dijeli u jednakim dijelovima', 'Da ih nema dovoljno za sve ljudske želje', 'Da će se svi potrošiti za nekoliko godina', 'Da ih smiju koristiti samo poduzeća'], t: 1, exp: 'Resurs je ograničen kad ga nema dovoljno za sve što bismo s njim željeli učiniti.', lekcija: 'oskudnost' },
+    { q: 'Što je oportunitetni trošak?', o: ['Iznos ispisan na računu u trgovini', 'Porez koji se plaća pri kupnji', 'Vrijednost najbolje propuštene mogućnosti', 'Zbroj svih mogućnosti koje nisi izabrao ili izabrala'], t: 2, exp: 'Gleda se samo najbolja od propuštenih mogućnosti, a ne sve zajedno.', lekcija: 'izbor' },
+    { q: 'Tko u tržišnom gospodarstvu uglavnom odlučuje što će se proizvoditi?', o: ['jedno središnje državno tijelo', 'međunarodne organizacije', 'običaji naslijeđeni od predaka', 'proizvođači i potrošači preko tržišta'], t: 3, exp: 'Odluke su raspršene: ljudi kupuju ono što žele, a proizvođači prema tome prilagođavaju ponudu.', lekcija: 'sustavi' },
+    { q: 'Koji oblik ima najmanje propisani temeljni kapital od jednog eura?', o: ['jednostavno d.o.o.', 'dioničko društvo', 'obično d.o.o.', 'zadruga'], t: 0, exp: 'Jednostavno društvo s ograničenom odgovornošću (j.d.o.o.) može se osnovati s temeljnim kapitalom od 1 eura.', lekcija: 'organizacije' },
+    { q: 'Obrtnik za obveze iz obavljanja obrta odgovara', o: ['samo iznosom temeljnog kapitala.', 'cjelokupnom svojom imovinom.', 'samo imovinom kupljenom za obrt.', 'samo ostvarenom dobiti te godine.'], t: 1, exp: 'Obrtnik odgovara cijelom svojom imovinom, a ne samo onom koju koristi u obrtu.', lekcija: 'organizacije' },
+  ],
+
+  lekcije: [
+    {
+      id: 'oskudnost',
+      naslov: 'Zašto nikad nema dovoljno za sve',
+      pokriva: ['PIG-10-001', 'PIG-10-002'],
+      blokovi: [
+        { p: 'Ljudske želje i potrebe praktički nemaju kraja. Sredstva kojima ih zadovoljavamo imaju. Taj nesklad zovemo **oskudnost** ili ograničenost resursa.' },
+        { p: '**Resursi** (proizvodni čimbenici) ono su čime nastaju dobra i usluge. Obično se dijele na četiri skupine.' },
+        { tablica: { zaglavlje: ['Resurs', 'Što obuhvaća', 'Zašto je ograničen'], redci: [
+          ['prirodni resursi', 'zemlja, voda, šume, rude', 'plodnog tla i pitke vode ima samo određena količina'],
+          ['rad', 'tjelesni i umni napor ljudi', 'broj ljudi, njihovo vrijeme i znanje nisu neograničeni'],
+          ['kapital', 'strojevi, alati, zgrade, računala', 'treba ih najprije proizvesti i platiti'],
+          ['poduzetništvo', 'povezivanje ostalih resursa i preuzimanje rizika', 'nema svatko ideju, vještinu i spremnost na rizik'],
+        ] } },
+        { p: 'Oskudnost nije isto što i siromaštvo. I bogata država ima ograničen broj liječnika, sati u danu i građevinskog zemljišta. Oskudnost nije ni isto što i trenutačna **nestašica**, kad nekog proizvoda neko vrijeme nema na policama.' },
+        { p: 'Posljedice ograničenosti slijede jedna iz druge:' },
+        { tablica: { zaglavlje: ['Posljedica', 'Što to znači'], redci: [
+          ['moramo birati', 'isti sat ili isti euro ne možeš potrošiti dvaput'],
+          ['svaki izbor ima trošak', 'odabirom jedne mogućnosti odričeš se druge'],
+          ['treba postaviti prioritete', 'najprije se zadovoljava ono što smatramo važnijim'],
+          ['isplati se štedjeti i bolje koristiti resurse', 'iz istih sredstava želi se dobiti više'],
+          ['treba pravilo raspodjele', 'netko mora odrediti tko dobiva koliko: cijena, red čekanja, propis ili dogovor'],
+        ] } },
+        { kljuc: ['Tri temeljna pitanja', 'Zbog oskudnosti svako društvo mora odgovoriti: **što** proizvoditi, **kako** proizvoditi i **za koga** proizvoditi.'] },
+        { primjer: {
+          id: 'pr-resursi', pokriva: ['PIG-10-001'],
+          q: 'Obiteljsko gospodarstvo u Slavoniji ima 10 hektara zemlje, dvoje ljudi koji rade i jedan traktor. Prepoznaj ograničene resurse.',
+          koraci: ['Zemlja je prirodni resurs: na istom hektaru iste se godine ne može puni urod i kukuruza i pšenice.', 'Dvoje ljudi ima ograničen broj radnih sati: to je rad.', 'Traktor je kapital i ne može istodobno orati dvije udaljene parcele.'],
+          odgovor: 'Ograničeni su prirodni resursi (zemlja), rad i kapital. Zato obitelj mora odlučiti što će sijati i kojim redom obavljati poslove.',
+        } },
+        { primjer: {
+          id: 'pr-posljedice', pokriva: ['PIG-10-002'],
+          q: 'Dom zdravlja na otoku ima jednog liječnika. Zimi se javlja više pacijenata nego što ih on može primiti u jednom danu. Objasni posljedice.',
+          koraci: ['Ograničen resurs je liječnikovo vrijeme.', 'Budući da ne može primiti sve odjednom, mora se odrediti redoslijed: hitni slučajevi idu prvi, ostali čekaju termin.', 'Vrijeme dano jednom pacijentu ne može se istodobno dati drugome.', 'Moguća rješenja, poput dodatnog liječnika, traže novac koji se onda ne troši na nešto drugo.'],
+          odgovor: 'Posljedice su potreba za izborom, prioritetima i pravilima raspodjele te čekanje. Svako rješenje također ima trošak.',
+        } },
+        { provjera: { q: 'Koja situacija pokazuje da oskudnost postoji i kad novca ima mnogo?', o: ['Bogataš može kupiti više automobila.', 'Trgovina je sniženjem rasprodala zalihe.', 'Bogat grad na jednoj čestici ne može imati i cijeli park i cijelu garažu.', 'Država je uvela novi porez.'], t: 2, exp: 'Zemljište je ograničeno bez obzira na novac, pa grad mora izabrati kako će ga upotrijebiti.' } },
+      ],
+    },
+    {
+      id: 'izbor',
+      naslov: 'Izbor i oportunitetni trošak',
+      pokriva: ['PIG-10-002'],
+      blokovi: [
+        { p: '**Oportunitetni trošak** je vrijednost **najbolje** mogućnosti koje se odričeš kad nešto izabereš. To nije uvijek novac: može biti vrijeme, proizvod ili zadovoljstvo.' },
+        { p: 'Primjer: u subotu možeš raditi u slastičarnici i zaraditi 40 eura, učiti za test ili ići na izlet. Ako ideš na izlet, a posao ti je bio druga najbolja mogućnost, oportunitetni trošak izleta je propuštena zarada od 40 eura. Učenje mu se ne pribraja, jer u to vrijeme ne bi mogao ili mogla i raditi i učiti.' },
+        { p: 'Kad resurse dijelimo na dva proizvoda, više jednoga znači manje drugoga. Trošak jedne dodatne jedinice računaš ovako:' },
+        { kljuc: ['Formula', '**Oportunitetni trošak po jedinici = koliko se izgubi jednog dobra : koliko se dobije drugog dobra.**'] },
+        { tablica: { naslov: 'Što učenička zadruga može izraditi u jednom tjednu', zaglavlje: ['Mogućnost', 'Svijeće', 'Sapuni'], redci: [
+          ['A', '0', '60'],
+          ['B', '10', '50'],
+          ['C', '20', '35'],
+          ['D', '30', '0'],
+        ] } },
+        { p: 'Svaki redak pokazuje najveću moguću kombinaciju uz iste ljude, vrijeme i opremu. Taj skup kombinacija zove se **granica proizvodnih mogućnosti**. Ispod granice resursi nisu potpuno iskorišteni. Iznad granice s postojećim se resursima ne može.' },
+        { primjer: {
+          id: 'pr-trosak', pokriva: ['PIG-10-002'],
+          q: 'Koliki je oportunitetni trošak jedne svijeće pri prijelazu iz mogućnosti B u mogućnost C?',
+          koraci: ['Svijeće rastu s 10 na 20, dakle dobiva se 10 svijeća.', 'Sapuni padaju s 50 na 35, dakle gubi se 15 sapuna.', 'Podijeli izgubljeno s dobivenim: 15 : 10 = 1,5.'],
+          odgovor: 'Jedna dodatna svijeća stoji 1,5 sapuna.',
+        } },
+        { p: 'Od A do B jedna svijeća stoji 1 sapun, od B do C 1,5, a od C do D čak 3,5 sapuna. Trošak raste jer svi ljudi i alati nisu jednako dobri za oba posla.' },
+        { greske: ['„Oportunitetni trošak je zbroj svega čega sam se odrekao ili odrekla.” Računa se samo najbolja propuštena mogućnost.', '„Besplatan koncert nema trošak.” Nema ulaznice, ali za to vrijeme propuštaš nešto drugo.'] },
+        { provjera: { q: 'Ana bira između filma (6 eura) i sata instrukcija koje bi sama držala za 15 eura. Film joj je prvi izbor, instrukcije drugi. Koliko novca propušta zaraditi ako ode u kino?', o: ['6 eura', '9 eura', '21 euro', '15 eura'], t: 3, exp: 'Propuštena zarada je 15 eura. Ulaznica od 6 eura dodatni je izravni izdatak, a ne propuštena zarada.' } },
+      ],
+    },
+    {
+      id: 'sustavi',
+      naslov: 'Tržišno, plansko i mješovito gospodarstvo',
+      pokriva: ['PIG-10-004'],
+      blokovi: [
+        { p: '**Ekonomski sustav** je način na koji društvo uređuje vlasništvo i donosi odluke o tome što, kako i za koga proizvoditi. Time usmjerava glavne **ekonomske procese**: proizvodnju, raspodjelu, razmjenu i potrošnju.' },
+        { p: 'U **tržišnom gospodarstvu** prevladava privatno vlasništvo, a odluke donose poduzeća i potrošači. Signal im daju cijene i mogućnost zarade. U **planskom** (centralno planskom) gospodarstvu prevladava državno ili kolektivno vlasništvo, a središnja vlast planom određuje proizvodnju. U **mješovitom** gospodarstvu tržište ima veliku ulogu, ali država propisima, porezima i javnim uslugama utječe na ishode.' },
+        { tablica: { zaglavlje: ['Usporedba', 'Tržišno', 'Plansko', 'Mješovito'], redci: [
+          ['prevladavajuće vlasništvo', 'privatno', 'državno ili kolektivno', 'privatno uz javno'],
+          ['tko odlučuje o proizvodnji', 'poduzeća i potrošači', 'središnja vlast', 'ponajviše tržište, uz pravila države'],
+          ['kako se određuju cijene', 'na tržištu', 'planom', 'uglavnom na tržištu, neke su regulirane'],
+          ['moguća prednost', 'poticaj na inovacije i veći izbor', 'brzo usmjeravanje resursa na zadani cilj', 'spoj poticaja i zaštite'],
+          ['mogući nedostatak', 'velike nejednakosti, premalo nekih javnih dobara', 'nestašice, slabi poticaji, spora prilagodba', 'sporovi o tome koliko države treba, troškovi uprave i porezi'],
+        ] } },
+        { p: 'Čisto tržišno i čisto plansko gospodarstvo su **modeli**. Stvarna se gospodarstva nalaze između njih i razlikuju po tome koliku ulogu ima država. Hrvatska ima mješovito gospodarstvo: poduzetništvo i tržište su slobodni, a država propisuje pravila, prikuplja poreze i financira javne usluge. Nekad se spominje i **tradicijsko** gospodarstvo, u kojem o proizvodnji ponajviše odlučuju običaji.' },
+        { savjet: ['Kako usporediti', 'Uvijek uzmi isto mjerilo za oba sustava. Na primjer: „U tržišnom o cijeni uglavnom odlučuje tržište, **a** u planskom središnja vlast.” Dva odvojena opisa još nisu usporedba.'] },
+        { primjer: {
+          id: 'pr-sustavi', pokriva: ['PIG-10-004'],
+          q: 'Usporedi kako bi se u tržišnom i planskom gospodarstvu odlučilo koliko će se proizvesti bicikala.',
+          koraci: ['Mjerilo je isto: tko odlučuje o količini i na temelju čega.', 'U tržišnom gospodarstvu svaki proizvođač procjenjuje potražnju i moguću zaradu te sam određuje količinu.', 'U planskom gospodarstvu središnje tijelo planom propisuje količinu tvornicama.', 'Posljedica: tržišni se proizvođač brže prilagođava kupcima, a plan lakše usmjerava resurse na cilj vlasti, ali može pogriješiti u procjeni.'],
+          odgovor: 'U tržišnom odlučuju proizvođači prema kupcima i zaradi, a u planskom središnja vlast prema planu.',
+        } },
+        { provjera: { q: 'Država ima privatna poduzeća i slobodan izbor kupaca, ali porezima financira javno školstvo. Koji je to sustav?', o: ['mješovito gospodarstvo', 'čisto tržišno gospodarstvo', 'centralno plansko gospodarstvo', 'tradicijsko gospodarstvo'], t: 0, exp: 'Tržište i privatno vlasništvo kombiniraju se s ulogom države, što je obilježje mješovitog gospodarstva.' } },
+      ],
+    },
+    {
+      id: 'organizacije',
+      naslov: 'Obrt, trgovačka društva i zadruga',
+      pokriva: ['PIG-10-005', 'PIG-10-006'],
+      blokovi: [
+        { p: '**Ekonomske organizacije** su organizirani oblici u kojima ljudi povezuju rad, kapital i druge resurse radi proizvodnje ili pružanja usluga. Ovdje uspoređujemo najčešće oblike kojima se netko može baviti poslom u Hrvatskoj.' },
+        { p: 'Ne uređuje ih sve isti zakon. **Obrt** uređuje Zakon o obrtu, a **zadrugu** Zakon o zadrugama. **Zakon o trgovačkim društvima** uređuje d.o.o., j.d.o.o. i d.d., ali i javno trgovačko društvo, komanditno društvo i gospodarsko interesno udruženje.' },
+        { p: '**Obrt** je samostalno i trajno obavljanje dopuštene gospodarske djelatnosti radi dohotka ili dobiti. U pravilu ga obavlja fizička osoba, obrtnik, na primjer frizerka ili automehaničar. Nema propisani temeljni kapital, a obrtnik za obveze iz obrta odgovara **cjelokupnom svojom imovinom**.' },
+        { p: '**Društvo s ograničenom odgovornošću (d.o.o.)** je pravna osoba s ulozima članova u temeljni kapital. **Jednostavno d.o.o. (j.d.o.o.)** može imati najviše pet članova i jednog člana uprave, a dio dobiti mora izdvajati u rezerve. **Dioničko društvo (d.d.)** ima temeljni kapital podijeljen na dionice. Članovi d.o.o. i dioničari d.d. u pravilu ne odgovaraju svojom imovinom za obveze društva, ali mogu izgubiti ono što su uložili.' },
+        { p: '**Zadruga** je dragovoljno društvo kojim upravljaju članovi radi zajedničkih potreba i interesa, na primjer poljoprivredna zadruga maslinara. U pravilu je osniva najmanje sedam osnivača. Na skupštini svaki član ima jedan glas. Član u pravilu ne odgovara za obveze zadruge.' },
+        { tablica: { naslov: 'Usporedba oblika', zaglavlje: ['Oblik', 'Najmanji temeljni kapital', 'Odgovornost vlasnika ili članova', 'Po čemu se prepoznaje'], redci: [
+          ['obrt', 'nije propisan', 'obrtnik cijelom imovinom', 'osobni rad i jednostavniji ustroj'],
+          ['j.d.o.o.', '1 euro', 'u pravilu ne odgovaraju za obveze društva', 'najviše pet članova, obvezne rezerve'],
+          ['d.o.o.', '2500 eura', 'u pravilu ne odgovaraju za obveze društva', 'poslovni udjeli'],
+          ['d.d.', '25 000 eura', 'u pravilu ne odgovaraju za obveze društva', 'dionice'],
+          ['zadruga', 'nije propisan; članovi unose uloge', 'član u pravilu ne odgovara za obveze zadruge', 'jedan član, jedan glas'],
+        ] } },
+        { kljuc: ['Glas prema kapitalu ili prema članu', 'U d.o.o. i d.d. utjecaj u pravilu raste s veličinom udjela ili brojem dionica. U zadruzi na skupštini vrijedi **jedan član, jedan glas**.'] },
+        { greske: ['„Obrt je vrsta trgovačkog društva.” Nije. Uređuje ga poseban zakon.', '„U d.o.o. nitko ništa ne riskira.” Društvo odgovara svojom imovinom, a član može izgubiti uloženo.'] },
+        { primjer: {
+          id: 'pr-oblik', pokriva: ['PIG-10-005'],
+          q: 'Osam maslinara želi zajedno kupiti prešu i prodavati ulje, a svaki želi jednak glas. Koji oblik odgovara i zašto?',
+          koraci: ['Potreba je zajednička: preša i prodaja.', 'Zadrugu u pravilu može osnovati najmanje sedam osnivača, a njih je osam.', 'Na skupštini svaki član ima jedan glas, bez obzira na veličinu maslinika.'],
+          odgovor: 'Zadruga, jer služi zajedničkim interesima članova i daje im jednak glas.',
+        } },
+        { primjer: {
+          id: 'pr-usporedba', pokriva: ['PIG-10-006'],
+          q: 'Marija želi otvoriti slastičarnicu. Usporedi obrt i d.o.o. prema kapitalu i odgovornosti.',
+          koraci: ['Kapital: za obrt nije propisan temeljni kapital, a za d.o.o. najmanji je 2500 eura.', 'Odgovornost: obrtnica odgovara cijelom imovinom, a članica d.o.o. u pravilu ne odgovara za obveze društva.', 'Procijeni što joj je važnije: manji ulog na početku ili odvajanje osobne imovine od poslovnog rizika.'],
+          odgovor: 'Obrt ne traži temeljni kapital, ali nosi veći osobni rizik. D.o.o. traži najmanje 2500 eura, ali u pravilu štiti osobnu imovinu.',
+        } },
+        { provjera: { q: 'U čemu se d.d. razlikuje od d.o.o.?', o: ['D.d. nije pravna osoba, a d.o.o. jest.', 'Kapital d.d. podijeljen je na dionice.', 'Dioničari odgovaraju cijelom imovinom.', 'D.d. se osniva s jednim eurom.'], t: 1, exp: 'Temeljni kapital d.d. podijeljen je na dionice, a najmanji mu je iznos 25 000 eura.' } },
+        { savjet: ['Provjereno 26. 12. 2026.', 'Izvori: Zakon o trgovačkim društvima (NN 111/93 s izmjenama do NN 142/26), Zakon o obrtu (NN 143/13, 127/19, 41/20; izmjene NN 114/26 primjenjuju se od 1. 1. 2027.), Zakon o zadrugama (NN 34/11, 125/13, 76/14, 114/18, 98/19). Prije ispita provjeri je li bilo izmjena.'] },
+      ],
+    },
+  ],
+
+  vjezbe: [
+    {
+      id: 'vj-resursi', vrsta: 'razvrstaj', naslov: 'Koji je to resurs?', pokriva: ['PIG-10-001'],
+      q: 'Svaki primjer svrstaj u skupinu ograničenih resursa.',
+      skupine: ['prirodni resurs', 'rad', 'kapital'],
+      stavke: [
+        ['pitka voda na otoku', 0, 'Voda dolazi iz prirode i ima je u ograničenoj količini.'],
+        ['sati koje pekarica može odraditi', 1, 'Vrijeme i napor čovjeka su rad, a dan ima ograničen broj sati.'],
+        ['peć u pekarnici', 2, 'Peć je proizvedeno sredstvo za daljnju proizvodnju.'],
+        ['plodno tlo u Baranji', 0, 'Tlo je prirodni resurs i ne može se po volji povećati.'],
+        ['znanje i trud programera', 1, 'Umni napor i vještine ljudi pripadaju radu.'],
+        ['dostavni kombi tvrtke', 2, 'Vozilo koje služi poslovanju dio je kapitala.'],
+      ],
+    },
+    {
+      id: 'vj-trosak', vrsta: 'racun', naslov: 'Koliko stoji jedna klupica?', pokriva: ['PIG-10-002'],
+      q: 'Školska radionica u tjednu može izraditi ili 24 klupice i 0 polica ili 16 klupica i 12 polica. Izračunaj koliko se klupica gubi pri prijelazu na drugu mogućnost i koliki je oportunitetni trošak jedne police u klupicama (zaokruži na dvije decimale).',
+      polja: [['izgubljene klupice', 8, 'klupica'], ['trošak jedne police', 0.67, 'klupica', 0.02]],
+      koraci: ['Izgubljene klupice: 24 − 16 = 8.', 'Dobivene police: 12 − 0 = 12.', 'Trošak jedne police: 8 : 12 = 0,67 klupica.'],
+      exp: 'Resursi su ograničeni, pa svaka polica znači da se izradi otprilike dvije trećine klupice manje.',
+    },
+    {
+      id: 'vj-lanac', vrsta: 'poredaj', naslov: 'Od oskudnosti do troška', pokriva: ['PIG-10-002'],
+      q: 'Grad ima novac samo za jedan projekt. Poredaj korake od uzroka do posljedice.',
+      niz: ['Sredstva u proračunu su ograničena', 'Nije moguće ostvariti oba projekta odmah', 'Grad mora izabrati prioritet', 'Novac se ulaže u vrtić umjesto u bazen', 'Oportunitetni trošak je propušteni bazen'],
+      exp: 'Ograničenost stvara potrebu za izborom, a svaki izbor znači odricanje od najbolje druge mogućnosti.',
+    },
+    {
+      id: 'vj-sustavi', vrsta: 'razvrstaj', naslov: 'Usporedi sustave', pokriva: ['PIG-10-004'],
+      q: 'Odredi kojem sustavu najbolje odgovara svaki opis.',
+      skupine: ['tržišno', 'plansko', 'mješovito'],
+      stavke: [
+        ['Cijene i količine određuju kupci i prodavači, gotovo bez uloge države.', 0, 'Odluke su raspršene na tržištu, a država se jedva uključuje.'],
+        ['Središnje tijelo tvornicama propisuje koliko moraju proizvesti.', 1, 'Plan središnje vlasti zamjenjuje odluke na tržištu.'],
+        ['Privatne tvrtke posluju slobodno, a porezima se financira javno zdravstvo.', 2, 'Spajaju se tržište i aktivna uloga države.'],
+        ['Država određuje cijene i raspodjelu gotovo svih dobara.', 1, 'Središnje određivanje cijena i raspodjele obilježje je planskog sustava.'],
+        ['Kruh peku privatne pekarnice, a država propisuje sigurnost hrane i najnižu plaću.', 2, 'Tržište djeluje unutar pravila koja postavlja država.'],
+      ],
+    },
+    {
+      id: 'vj-organizacije', vrsta: 'razvrstaj', naslov: 'Prepoznaj organizaciju po objašnjenju', pokriva: ['PIG-10-005'],
+      q: 'Poveži opis s oblikom organiziranja.',
+      skupine: ['obrt', 'd.o.o. ili j.d.o.o.', 'd.d.', 'zadruga'],
+      stavke: [
+        ['Vodoinstalater sam obavlja djelatnost i odgovara cijelom imovinom.', 0, 'Osobno obavljanje i potpuna odgovornost obilježja su obrta.'],
+        ['Kapital tvrtke podijeljen je na dionice koje drže dioničari.', 2, 'Dionice su obilježje dioničkog društva.'],
+        ['Dvoje prijatelja ima poslovne udjele i društvo s kapitalom od 2500 eura.', 1, 'Poslovni udjeli i taj kapital odgovaraju d.o.o.-u.'],
+        ['Deset pčelara zajednički prodaje med, a svaki ima jedan glas.', 3, 'Zajednički interes i jednak glas članova obilježja su zadruge.'],
+        ['Troje mladih osniva društvo s temeljnim kapitalom od 30 eura.', 1, 'Kapital ispod 2500 eura moguć je kod j.d.o.o.-a.'],
+      ],
+    },
+    {
+      id: 'vj-usporedi', vrsta: 'otvoreni', naslov: 'Usporedi dva oblika', pokriva: ['PIG-10-006', 'PIG-10-005'],
+      q: 'Sedam vinara razmišlja hoće li osnovati zadrugu ili d.o.o. Usporedi ta dva oblika prema najmanje dva ista mjerila i obrazloži što bi im preporučio ili preporučila.',
+      kriteriji: ['Oba su oblika uspoređena po istom mjerilu (npr. glasanje).', 'Navedeno je i drugo mjerilo (npr. temeljni kapital, svrha ili broj osnivača).', 'Preporuka je povezana s potrebama vinara.'],
+      ogledni: 'U zadruzi na skupštini svaki član ima jedan glas, a u d.o.o. glasovi u pravilu ovise o veličini udjela. Zadrugu u pravilu osniva najmanje sedam osnivača, a d.o.o. može osnovati i jedna osoba, uz najmanje 2500 eura temeljnog kapitala. Ako vinari žele ravnopravno odlučivati i zajednički prodavati vino, prikladnija je zadruga. Ako žele da utjecaj prati uloženi novac, prikladniji je d.o.o.',
+    },
+  ],
+
+  kviz: [
+    { q: 'Koja tvrdnja točno opisuje oskudnost?', o: ['Postoji samo u siromašnim državama.', 'Nestaje kad država tiska više novca.', 'Resursi nisu dovoljni za sve želje.', 'Znači da trgovine stalno imaju prazne police.'], t: 2, pokriva: ['PIG-10-001'], exp: 'Oskudnost je trajan nesklad između želja i sredstava, i u bogatim društvima.' },
+    { q: 'Što je od navedenoga primjer kapitala kao resursa?', o: ['tokarski stroj u radionici', 'rijeka koja teče kraj sela', 'radni sat prodavačice', 'ležište boksita u brdu'], t: 0, pokriva: ['PIG-10-001'], exp: 'Kapital su proizvedena sredstva za proizvodnju, poput strojeva. Rijeka i boksit su prirodni resursi, a radni sat je rad.' },
+    { q: 'Što izravno slijedi iz ograničenosti resursa?', o: ['Svi dobivaju jednaku količinu dobara.', 'Potrebno je birati među mogućnostima.', 'Sve cijene moraju ostati nepromijenjene.', 'Ljudske se želje s vremenom ugase.'], t: 1, pokriva: ['PIG-10-002'], exp: 'Kad nema dovoljno za sve, mora se odlučiti što ima prednost.' },
+    { q: 'Ivan umjesto posla od 30 eura ide na trening. Posao mu je bio najbolja druga mogućnost. Što je oportunitetni trošak treninga?', o: ['članarina koju je platio prošli mjesec', 'umor nakon napornog treninga', 'sve što je toga dana mogao raditi', 'propuštena zarada od 30 eura'], t: 3, pokriva: ['PIG-10-002'], exp: 'Oportunitetni trošak je najbolja propuštena mogućnost, ovdje zarada od 30 eura.' },
+    { q: 'Proizvodnja prelazi s 40 stolova i 0 stolaca na 30 stolova i 20 stolaca. Koliki je trošak jednog stolca?', o: ['2 stola', '10 stolova', '0,5 stola', '1,5 stola'], t: 2, pokriva: ['PIG-10-002'], exp: 'Gubi se 10 stolova, a dobiva 20 stolaca: 10 : 20 = 0,5 stola po stolcu.' },
+    { q: 'Po čemu se plansko gospodarstvo najviše razlikuje od tržišnoga?', o: ['O proizvodnji odlučuje središnja vlast.', 'U njemu resursi više nisu ograničeni.', 'U njemu nitko ne radi za plaću.', 'O cijenama odlučuju isključivo kupci.'], t: 0, pokriva: ['PIG-10-004'], exp: 'U planskom sustavu plan središnje vlasti zamjenjuje raspršene tržišne odluke.' },
+    { q: 'Koja je moguća prednost tržišnoga gospodarstva u odnosu na plansko?', o: ['jednaki dohoci svih kućanstava', 'jači poticaj na inovacije', 'potpuna sigurnost radnih mjesta', 'sigurna opskrba svim javnim dobrima'], t: 1, pokriva: ['PIG-10-004'], exp: 'Mogućnost zarade potiče poduzeća da ponude nešto bolje od drugih.' },
+    { q: 'Zašto kažemo da Hrvatska ima mješovito gospodarstvo?', o: ['Jer se u njoj uz euro koristi i druga valuta.', 'Jer država planom određuje svu proizvodnju.', 'Jer u njoj ne postoji privatno vlasništvo.', 'Jer tržište djeluje uz propise i javne usluge države.'], t: 3, pokriva: ['PIG-10-004'], exp: 'Tržište i privatno vlasništvo postoje zajedno s porezima, propisima i javnim uslugama.' },
+    { q: 'Koliki je najmanji temeljni kapital d.o.o.-a?', o: ['1 euro', '2500 eura', '10 000 eura', '25 000 eura'], t: 1, pokriva: ['PIG-10-005'], exp: 'Za d.o.o. najmanji je temeljni kapital 2500 eura. Jedan euro vrijedi za j.d.o.o., a 25 000 eura za d.d.' },
+    { q: 'Što obilježava zadrugu?', o: ['Jedan vlasnik sam donosi sve odluke.', 'Glasovi ovise o broju kupljenih dionica.', 'Članovi upravljaju i imaju po jedan glas.', 'Članovi uvijek odgovaraju cijelom imovinom.'], t: 2, pokriva: ['PIG-10-005'], exp: 'Zadrugom upravljaju njezini članovi, a na skupštini svaki ima jedan glas.' },
+    { q: 'Po čemu se obrt razlikuje od d.o.o.-a?', o: ['Obrtnik odgovara i osobnom imovinom.', 'Obrt mora imati najmanje sedam osnivača.', 'Obrt izdaje dionice svojim kupcima.', 'Obrt ne smije ostvarivati nikakvu dobit.'], t: 0, pokriva: ['PIG-10-006'], exp: 'Obrtnik odgovara cjelokupnom imovinom, a član d.o.o.-a u pravilu ne odgovara za obveze društva.' },
+    { q: 'Koja usporedba d.d.-a i zadruge vrijedi?', o: ['U d.d.-u svaki dioničar uvijek ima jedan glas, a u zadruzi glas ovisi o ulogu.', 'Oba oblika uređuje Zakon o obrtu, ali samo d.d. ima članove.', 'U d.d.-u utjecaj u pravilu prati dionice, a u zadruzi svaki član ima jedan glas.', 'D.d. nema temeljni kapital, a zadruga mora imati 25 000 eura.'], t: 2, pokriva: ['PIG-10-006'], exp: 'U dioničkom društvu glas se veže uz dionice, a u zadruzi uz člana.' },
+  ],
+
+  kartice: [
+    ['Oskudnost', 'Sredstva nisu dovoljna za sve ljudske želje i potrebe.'],
+    ['Proizvodni čimbenici', 'Prirodni resursi, rad, kapital i poduzetništvo.'],
+    ['Oportunitetni trošak', 'Vrijednost najbolje propuštene mogućnosti.'],
+    ['Granica proizvodnih mogućnosti', 'Najveće kombinacije dobara uz postojeće resurse.'],
+    ['Tržišno gospodarstvo', 'Odluke donose poduzeća i potrošači preko tržišta.'],
+    ['Plansko gospodarstvo', 'O proizvodnji i raspodjeli planom odlučuje središnja vlast.'],
+    ['Mješovito gospodarstvo', 'Tržište uz propise, poreze i javne usluge države.'],
+    ['Obrt', 'Samostalna i trajna djelatnost; obrtnik odgovara cijelom imovinom.'],
+    ['j.d.o.o.', 'Jednostavno d.o.o. s kapitalom od najmanje 1 euro.'],
+    ['d.o.o.', 'Društvo s poslovnim udjelima i kapitalom od najmanje 2500 eura.'],
+    ['d.d.', 'Društvo s dionicama i kapitalom od najmanje 25 000 eura.'],
+    ['Zadruga', 'Društvo kojim upravljaju članovi; jedan član, jedan glas.'],
+  ],
+
+  sazetak: [
+    ['Oskudnost', 'Želje su veće od resursa: **prirodnih resursa, rada, kapitala i poduzetništva**. To vrijedi i za bogate.'],
+    ['Posljedice', 'Izbor, prioriteti, trošak i pravila raspodjele. Pitanja: što, kako i za koga proizvoditi.'],
+    ['Oportunitetni trošak', 'Samo **najbolja** propuštena mogućnost. Po jedinici: izgubljeno : dobiveno.'],
+    ['Sustavi', 'Tržišno: tržište i privatno vlasništvo. Plansko: središnji plan. Mješovito: tržište uz ulogu države.'],
+    ['Organizacije', 'Obrt: cijela imovina. j.d.o.o. 1 euro, d.o.o. 2500, d.d. 25 000. Zadruga: jedan član, jedan glas.'],
+  ],
+
+  ciljevi: [
+    ['Prepoznajem ograničene resurse u konkretnoj situaciji.', ['PIG-10-001']],
+    ['Objašnjavam posljedice ograničenosti i računam oportunitetni trošak.', ['PIG-10-002']],
+    ['Uspoređujem tržišno, plansko i mješovito gospodarstvo po istim mjerilima.', ['PIG-10-004']],
+    ['Objašnjavam obrt, j.d.o.o., d.o.o., d.d. i zadrugu.', ['PIG-10-005']],
+    ['Uspoređujem oblike organiziranja prema kapitalu, odgovornosti i odlučivanju.', ['PIG-10-006']],
+  ],
+
+  provjera: {
+    datum: '2026-12-26',
+    izvori: [
+      ['Zakon o trgovačkim društvima', 'https://www.zakon.hr/z/546/zakon-o-trgovackim-drustvima'],
+      ['Izmjene Zakona o trgovačkim društvima, NN 142/26', 'https://narodne-novine.nn.hr/eli/sluzbeni/2026/142/1784'],
+      ['Zakon o obrtu', 'https://www.zakon.hr/z/297/Zakon-o-obrtu'],
+      ['Zakon o obrtu od 2027.', 'https://www.zakon.hr/c/zakon/1554220/zakon-o-obrtu-2027'],
+      ['Zakon o zadrugama', 'https://www.zakon.hr/z/458/Zakon-o-zadrugama'],
+    ],
+  },
 }
 
 export default poglavlje

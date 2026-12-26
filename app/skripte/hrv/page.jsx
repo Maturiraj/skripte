@@ -13,6 +13,8 @@
 
 import { useState, useEffect, useRef } from 'react';
 import Link from 'next/link';
+import { katalogUrl, prviIspit, izborEseja, lektira, simulatorUrl } from '../data/hrv-components/hrvKatalog';
+import { esejDjela2027 } from '../data/hrv-components/esejDjela2027';
 import { useRouter } from 'next/navigation';
 import { CHAPTER_LIST } from '@/app/skripte/data/hrv-components/chapters';
 
@@ -51,8 +53,8 @@ const CHAPTER_META = {
   h24:{short:'Hrvatska narječja',sub:'štokavsko · čakavsko · kajkavsko'},
   h25:{short:'Pravopis',sub:'veliko/malo slovo · č/ć · ije/je'},
   h26:{short:'Interpunkcija',sub:'zarez · navodnici · crtica · točka'},
-  h27:{short:'Školski esej',sub:'interpretativni · raspravljački · usporedni'},
-  h28:{short:'Sažetak',sub:'4 koraka · struktura · primjeri'},
+  h27:{short:'Školski esej',sub:'interpretacijski esej · najmanje 440 riječi · 160 min'},
+  h28:{short:'Sažetak',sub:'200–250 riječi · 80 min · primjeri'},
 };
 
 const RECENT_ACTIVITY_FREE = [
@@ -79,8 +81,54 @@ const RECENT_ACTIVITY_PRO = [
   { name: 'Lana K.', city: 'Split', action: 'završila prijemni za PMF', time: 'prije 23 min' },
 ];
 
+function PripremaEseja() {
+  return (
+    <section aria-labelledby="izbor-eseja" className="hrv-izbor">
+      <style>{`
+        .hrv-izbor { margin: 0 0 36px; color: var(--t1); font-family: var(--serif); }
+        .hrv-izbor h2 { font: 700 24px var(--display); margin: 0 0 8px; }
+        .hrv-izbor p,.hrv-izbor li { color:var(--t2); line-height:1.6; margin:8px 0; }
+        .hrv-izbor a { color:var(--gold); text-underline-offset:3px; }
+        .hrv-izbor details { border-bottom:1px solid var(--bd-go, #89704466); }
+        .hrv-izbor summary { cursor:pointer; padding:14px 0; display:flex; gap:12px; align-items:center; }
+        .hrv-izbor summary::-webkit-details-marker { display:none; }
+        .hrv-izbor summary::after { content:'+'; color:var(--gold); margin-left:auto; font-size:22px; }
+        .hrv-izbor details[open] > summary::after { content:'−'; }
+        .hrv-izbor summary:hover,.hrv-izbor summary:focus-visible { color:var(--gold); }
+        .hrv-izbor small { color:var(--t3); font:12px var(--mono); display:block; margin-bottom:4px; }
+        .hrv-izbor ol { padding-left:22px; }
+        .hrv-izbor .hrv-odgovor { padding:0 12px 16px 0; }
+        .hrv-izbor .hrv-izvori { display:flex; flex-wrap:wrap; gap:14px; margin-top:16px; }
+      `}</style>
+      <h2 id="izbor-eseja">Šest izbora za školski esej 2026./2027.</h2>
+      <p>Test i sažetak pišeš 16. lipnja, a esej 17. lipnja 2027. Za esej imaš 160 minuta i trebaš napisati najmanje 440 riječi.</p>
+      <p>Odaberi djelo i odgovori na pitanje jednom rečenicom. Zatim provjeri kako bi mogao potkrijepiti svoju tvrdnju.</p>
+      {esejDjela2027.map(({ autor, djelo, pitanje, argumenti, zamka }, i) => (
+        <details key={autor}>
+          <summary><span><small>{autor}</small><strong>{djelo}</strong></span></summary>
+          <div className="hrv-odgovor">
+            <strong>{pitanje}</strong>
+            <details>
+              <summary>Dva moguća argumenta</summary>
+              <ol>{argumenti.map(a => <li key={a}>{a}</li>)}</ol>
+              <p><strong>Pripazi.</strong> {zamka}</p>
+            </details>
+            <div className="hrv-izvori">
+              <Link href={simulatorUrl(lektira[izborEseja[i]])} prefetch={false}>Vježbaj u simulatoru →</Link>
+            </div>
+          </div>
+        </details>
+      ))}
+      <div className="hrv-izvori">
+        <Link href="/skripte/hrv/h27">Otvori pisanje eseja →</Link>
+        <a href={katalogUrl + '#page=22'} target="_blank" rel="noopener noreferrer">NCVVO · popis djela</a>
+      </div>
+    </section>
+  );
+}
+
 function calcDaysToMatura() {
-  const target = new Date('2026-06-08');
+  const target = new Date(prviIspit);
   const now = new Date();
   return Math.max(0, Math.ceil((target - now) / 86400000));
 }
@@ -813,6 +861,8 @@ export default function HrvatskiIndexPage() {
             </div>
           </div>
 
+          <PripremaEseja />
+
           {/* GROUPS */}
           {GROUPS.map((group, gi) => {
             const chapters = CHAPTER_LIST.filter(
@@ -1034,7 +1084,7 @@ export default function HrvatskiIndexPage() {
                   <div style={{
                     fontFamily: 'var(--serif)', fontSize: 11, fontStyle: 'italic',
                     color: 'var(--t3)', marginTop: 2,
-                  }}>aktivno do 30.6.2026.</div>
+                  }}>Aktivna pretplata</div>
                 </div>
               </div>
             </div>

@@ -52,7 +52,7 @@ const H15A_AUTHORPROFILEH15SENOA_HTML = `    <div class="author-card">
             <div>
               <div class="ac-work-title">Prijan Lovro</div>
               <div class="ac-work-meta">1873., <em>Vijenac</em> · Pripovijetka · 5 dijelova · „Praška novela"</div>
-              <div class="ac-work-desc">Tragična priča o inteligentnom mladiću sa sela koji se bori s malograđanskim društvom i na kraju <strong>si oduzima život</strong>. Nazvana „<em>Werther hrvatske književnosti</em>". Uokvirena pripovijetka s autobiografskim elementima (Šenoa je stvarno imao takvog cimera u Pragu). <strong>Obvezatno djelo za cjelovito čitanje 2026.</strong></div>
+              <div class="ac-work-desc">Tragična priča o inteligentnom mladiću sa sela koji se bori s malograđanskim društvom i na kraju <strong>si oduzima život</strong>. Nazvana „<em>Werther hrvatske književnosti</em>". Uokvirena pripovijetka s autobiografskim elementima (Šenoa je stvarno imao takvog cimera u Pragu). <strong>Obvezatno djelo za cjelovito čitanje 2027.</strong></div>
             </div>
           </div>
           <div class="ac-work-item">

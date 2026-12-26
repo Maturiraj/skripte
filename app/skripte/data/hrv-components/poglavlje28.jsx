@@ -1,5 +1,5 @@
 /**
- * H28 — H28 · Sažetak | Maturiraj.hr · matura · pisanje · plagijat detektor
+ * H28 — H28 · Sažetak | Maturiraj.hr · matura · pisanje · provjera podudaranja
  * Auto-generated from Maturiraj_Hrvatski_H28.html
  * 
  * Strategy: Hybrid HTML-in-JSX (Strategy C)
@@ -13,6 +13,9 @@
 
 import ChapterWrapper from './ChapterWrapper';
 import { SHARED_LANG_CSS } from './shared-lang-styles';
+
+import { feedbackScript } from './hrvPisanje';
+import { lektiraHtml, katalogUrl, prviIspit, esejIspit } from './hrvKatalog';
 
 const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
 <noscript>
@@ -136,32 +139,9 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
   <a class="sb-item" data-code="h27" href="/skripte/hrv/h27"><span class="sb-dot"></span>H27 · Školski esej</a>
   <a class="sb-item" aria-current="page" data-code="h28" href="/skripte/hrv/h28"><span class="sb-dot"></span>H28 · Sažetak</a>
 
-  <!-- ══ DODATNO — obvezatna djela (deep-dive za esej 2026 + čitanje) ══ -->
-  <div class="sb-era sb-era-d">// Dodatno · obvezatna djela</div>
-  <div class="sb-d-meta">Deep-dive za esej (30 bod) + čitanje (20 bod)</div>
-
-  <a class="sb-item sb-d" data-code="d01" href="/skripte/hrv"><span class="sb-dot"></span>D01 · Sofoklo · Antigona</a>
-  <a class="sb-item sb-d" data-code="d02" data-star="2026" href="/skripte/hrv"><span class="sb-dot"></span>D02 · Petrarca · izbor</a>
-  <a class="sb-item sb-d" data-code="d03" href="/skripte/hrv"><span class="sb-dot"></span>D03 · Shakespeare · Hamlet</a>
-  <a class="sb-item sb-d" data-code="d04" data-star="2026" href="/skripte/hrv"><span class="sb-dot"></span>D04 · Calderón · Život je san</a>
-  <a class="sb-item sb-d" data-code="d05" href="/skripte/hrv"><span class="sb-dot"></span>D05 · Molière · Škrtac</a>
-  <a class="sb-item sb-d" data-code="d06" data-star="2026" href="/skripte/hrv"><span class="sb-dot"></span>D06 · Goethe · Werther</a>
-  <a class="sb-item sb-d" data-code="d07" href="/skripte/hrv"><span class="sb-dot"></span>D07 · Dostojevski · Zločin i kazna</a>
-  <a class="sb-item sb-d" data-code="d08" href="/skripte/hrv"><span class="sb-dot"></span>D08 · Kafka · Preobražaj</a>
-  <a class="sb-item sb-d" data-code="d09" href="/skripte/hrv"><span class="sb-dot"></span>D09 · Camus · Stranac</a>
-  <a class="sb-item sb-d" data-code="d10" href="/skripte/hrv"><span class="sb-dot"></span>D10 · Baudelaire · Cvjetovi zla</a>
-  <a class="sb-item sb-d" data-code="d11" href="/skripte/hrv"><span class="sb-dot"></span>D11 · Držić · Novela od Stanca</a>
-  <a class="sb-item sb-d" data-code="d12" href="/skripte/hrv"><span class="sb-dot"></span>D12 · Marulić · Judita</a>
-  <a class="sb-item sb-d" data-code="d13" href="/skripte/hrv"><span class="sb-dot"></span>D13 · Gundulić · Dubravka</a>
-  <a class="sb-item sb-d" data-code="d14" href="/skripte/hrv"><span class="sb-dot"></span>D14 · Mažuranić · Smail-aga</a>
-  <a class="sb-item sb-d" data-code="d15" href="/skripte/hrv"><span class="sb-dot"></span>D15 · Šenoa · Prijan Lovro</a>
-  <a class="sb-item sb-d" data-code="d16" data-star="2026" href="/skripte/hrv"><span class="sb-dot"></span>D16 · Novak · Posljednji Stipančići</a>
-  <a class="sb-item sb-d" data-code="d17" href="/skripte/hrv"><span class="sb-dot"></span>D17 · Kranjčević · poezija</a>
-  <a class="sb-item sb-d" data-code="d18" href="/skripte/hrv"><span class="sb-dot"></span>D18 · Matoš · izbor</a>
-  <a class="sb-item sb-d" data-code="d19" href="/skripte/hrv"><span class="sb-dot"></span>D19 · Nazor · poezija</a>
-  <a class="sb-item sb-d" data-code="d20" href="/skripte/hrv"><span class="sb-dot"></span>D20 · Šimić · poezija</a>
-  <a class="sb-item sb-d" data-code="d21" data-star="2026" href="/skripte/hrv"><span class="sb-dot"></span>D21 · Krleža · Glembajevi</a>
-  <a class="sb-item sb-d" data-code="d22" data-star="2026" href="/skripte/hrv"><span class="sb-dot"></span>D22 · Marinković · Kiklop</a>
+  <div class="sb-era sb-era-d">Djela za čitanje</div>
+  <div class="sb-d-meta">★ Izbor za esej 2026./2027. · Otvori vježbu u simulatoru</div>
+  ${lektiraHtml}
 
   <div class="sb-footer" id="sb-footer">
     <span id="sb-footer-pos">28 / 28</span> · <span id="sb-footer-title">sažetak</span>
@@ -186,7 +166,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
   <!-- COUNTDOWN + ACTIONS -->
   <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:20px">
     <div class="countdown" style="margin-bottom:0">
-      ⏳ Do ispita HRV: <strong id="cd-days">—</strong> dana &nbsp;<span style="font-size:9px;color:var(--t3)">(15. 6. 2026.)</span>
+      ⏳ Do ispita HRV: <strong id="cd-days">—</strong> dana &nbsp;<span style="font-size:9px;color:var(--t3)">(16. i 17. 6. 2027.)</span>
     </div>
     <button type="button" class="fcb" onclick="window.print()" style="font-size:10px" title="Print / PDF (Ctrl+P)">🖨 Print</button>
     <button type="button" class="fcb" onclick="navigator.share?navigator.share({title:'H28 · Sažetak',url:window.location.href}):navigator.clipboard.writeText(window.location.href)" style="font-size:10px" title="Podijeli">📤 Dijeli</button>
@@ -198,15 +178,15 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
   <!-- HERO -->
   <header class="hero">
     <div class="hero-chapter">H28 &nbsp;·&nbsp; Pisanje &nbsp;·&nbsp; Sažetak</div>
-    <h1 class="hero-title">Sažetak<br><span>4 koraka · workspace · plagijat detektor · 10 tekstova</span></h1>
+    <h1 class="hero-title">Sažetak<br><span>4 koraka · workspace · provjera podudaranja · 10 tekstova</span></h1>
     <p class="hero-sub">
-      <strong>Sustavni vodič kroz pisanje sažetka za maturu.</strong> <em>4 koraka sažimanja</em> (čitanje → ključne informacije → redukcija → oblikovanje), <em>pravila parafraziranja</em>, <em>plagijat vs. sažetak</em>. <strong>Workspace</strong> s 10 autentičnih tekstova, <strong>plagijat detektor</strong>, <em>word count tracker</em>. Sažetak = 1/3 originalnog teksta, vlastite rečenice (NE prepisivanje), neutralan ton. <strong>Maturalni zahtjev:</strong> sažetak publicističkog i/ili stručnog teksta u II. cjelini ispita.
+      <strong>Sustavni vodič kroz pisanje sažetka za maturu.</strong> <em>4 koraka sažimanja</em> (čitanje → ključne informacije → redukcija → oblikovanje), <em>pravila parafraziranja</em>, <em>plagijat vs. sažetak</em>. <strong>Workspace</strong> s 10 autentičnih tekstova, <strong>provjera podudaranja</strong>, <em>word count tracker</em>. Na maturi sažetak ima <strong>200–250 riječi</strong> i za njega je predviđeno <strong>80 minuta</strong>. Piši vlastitim riječima i objektivno prenesi autorove misli. <strong>Maturalni zahtjev:</strong> sažetak publicističkog i/ili stručnog teksta u II. cjelini ispita.
     </p>
     <div class="hero-chips">
         <span class="pill p-pa hchip">📖 Teorija + dijagnostika</span>
         <span class="pill p-br hchip">🤖 AI feedback ⭐ PRO</span>
         <span class="pill p-pa hchip">📋 4 koraka pisanja</span>
-        <span class="pill p-br hchip">🚨 Plagijat detektor</span>
+        <span class="pill p-br hchip">🚨 Provjera podudaranja</span>
         <span class="pill p-pa hchip">📝 Workspace · 10 tekstova</span>
         <span class="pill p-br hchip">✓ 20-stavki checklist</span>
       </div>
@@ -300,15 +280,16 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
     
     <div style="padding:14px 16px;background:rgba(224,82,82,.04);border:1px solid var(--bd);border-left:3px solid var(--red);border-radius:var(--r2);margin:14px 0">
       <div style="font-size:13px;line-height:1.6;color:var(--t2)">
-        <strong style="color:var(--red)">Sažetak je 15-20% maturalnih bodova.</strong> Najčešće greške nisu u sadržaju, nego u <strong>kopiranju, subjektivnosti i pogrešnoj kompresiji</strong>. Pogledaj prije pisanja prvog sažetka.
+        <strong style="color:var(--red)">Sažetak nosi najviše 18 bodova.</strong> Sadržaj, organizacija teksta i stil te jezična točnost vrednuju se s 0–3 boda po sastavnici. Zbroj od najviše 9 bodova množi se s 2. <a href="https://www.ncvvo.hr/wp-content/uploads/2026/09/HRV-2027.pdf#page=23" target="_blank" rel="noopener noreferrer">Ljestvica NCVVO-a</a>.
       </div>
+      <div style="font-size:13px;line-height:1.6;color:var(--t2);margin-top:8px">Zadani je raspon <strong>200–250 riječi</strong>. Dopušteno odstupanje od 10 % na svakoj granici znači da zbog duljine otpadaju radovi s manje od 180 ili više od 275 riječi. Sažetak se također neće vrednovati ako ima 0 bodova za sadržaj, ako je rukopis potpuno nečitak ili ako je napisan velikim tiskanim slovima. <a href="https://www.ncvvo.hr/wp-content/uploads/2026/09/HRV-2027.pdf#page=25" target="_blank" rel="noopener noreferrer">Posebne situacije u vrednovanju</a>.</div>
     </div>
     
     <div style="display:grid;gap:8px;margin:16px 0">
       
       <details class="ncvvo-detail">
-        <summary class="ncvvo-summary"><span class="ncvvo-num">1.</span>Doslovno kopiranje (PLAGIJAT) ⭐</summary>
-        <div class="ncvvo-body">Najveća greška: kopiranje 5+ uzastopnih riječi iz originala. Automatski gubiš bodove za parafraziranje (40% ocjene). <strong>Rješenje:</strong> ZATVARI original prije pisanja. Sažimaj u svojim riječima.</div>
+        <summary class="ncvvo-summary"><span class="ncvvo-num">1.</span>Doslovno prepisivanje ⭐</summary>
+        <div class="ncvvo-body">U kriteriju sadržaja vrednuje se oblikovanje osnovnih misli vlastitim riječima. Smiješ zadržati ključne riječi iz polaznoga teksta. Dugi prepisani dijelovi mogu sniziti bodove za sadržaj. Pri vježbi sastavi rečenice iz svojih bilježaka pa usporedi značenje s polaznim tekstom.</div>
       </details>
       
       <details class="ncvvo-detail">
@@ -378,7 +359,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
       
       <details class="ncvvo-detail">
         <summary class="ncvvo-summary"><span class="ncvvo-num">15.</span>Pravopisne greške (vidi H25) ⭐</summary>
-        <div class="ncvvo-body">Pravopis = 20% bodova. Najčešće: spojeno/odvojeno, č/ć, đ/dž. <strong>Rješenje:</strong> H25 + pažljiva revizija.</div>
+        <div class="ncvvo-body">Pravopis se vrednuje unutar jezične točnosti (0–3 boda), uz gramatiku i leksik. Pri reviziji provjeri i interpunkciju.</div>
       </details>
       
       <details class="ncvvo-detail">
@@ -393,7 +374,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
       
       <details class="ncvvo-detail">
         <summary class="ncvvo-summary"><span class="ncvvo-num">18.</span>Žurba i bez revizije ⭐</summary>
-        <div class="ncvvo-body">Sažetak dovršiš 5 minuta prije kraja — nema vremena za reviziju. <strong>Rješenje:</strong> 40 min pisanje, 20 min revizija. Pri reviziji loviš pravopis, plagijat, objektivnost.</div>
+        <div class="ncvvo-body">Sažetak dovršiš 5 minuta prije kraja — nema vremena za reviziju. <strong>Rješenje:</strong> Ostavi 20 minuta za reviziju. Provjeri odgovor na smjernice, povezanost, objektivnost i jezičnu točnost.</div>
       </details>
       
       <details class="ncvvo-detail">
@@ -430,7 +411,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
         <div class="cap-mono-gold">200–250 RIJEČI ⭐</div>
         <div style="font-family:var(--display);font-size:14px;font-weight:700;color:var(--gold);margin-bottom:8px">Duljina na maturi</div>
         <div style="font-size:12px;color:var(--t2);line-height:1.6">
-          Na državnoj maturi 2026./2027. napiši sažetak od <strong>200 do 250 riječi</strong>. <a href="https://www.ncvvo.hr/wp-content/uploads/2026/09/HRV-2027.pdf#page=23" target="_blank" rel="noopener noreferrer">Ispitni katalog NCVVO-a, str. 23</a>.
+          Na državnoj maturi 2026./2027. napiši sažetak od <strong>200 do 250 riječi</strong>. <a href="https://www.ncvvo.hr/wp-content/uploads/2026/09/HRV-2027.pdf#page=23" target="_blank" rel="noopener noreferrer">Ispitni katalog NCVVO-a</a>.
         </div>
       </div>
       
@@ -451,10 +432,10 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
       </div>
       
       <div style="padding:14px;background:var(--ele);border:1px solid var(--bd);border-radius:var(--r1)">
-        <div class="cap-mono-gold">5 RIJEČI = PLAGIJAT ⭐</div>
-        <div style="font-family:var(--display);font-size:14px;font-weight:700;color:var(--gold);margin-bottom:8px">Pravilo plagijata</div>
+        <div class="cap-mono-gold">PROVJERA PREKLAPANJA ⭐</div>
+        <div style="font-family:var(--display);font-size:14px;font-weight:700;color:var(--gold);margin-bottom:8px">Savjet za vježbu</div>
         <div style="font-size:12px;color:var(--t2);line-height:1.6">
-          Ako kopiraš <strong>5+ uzastopnih riječi</strong> iz originala = plagijat. Naš detektor će to odmah označiti.
+          Alat za vježbu označava podudaranja od <strong>pet ili više uzastopnih riječi</strong>. Pregledaj ih i preoblikuj prepisane misli. NCVVO vrednuje cijeli sažetak prema ljestvici.
         </div>
       </div>
       
@@ -486,7 +467,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
         <div class="cap-mono-gold">2:1 VRIJEME ⭐</div>
         <div style="font-family:var(--display);font-size:14px;font-weight:700;color:var(--gold);margin-bottom:8px">Pisanje vs revizija</div>
         <div style="font-size:12px;color:var(--t2);line-height:1.6">
-          <strong>40 min pisanje + 20 min revizija</strong>. Bez revizije gubiš pravopisne i interpunkcijske bodove.
+          Nakon 20 minuta čitanja i planiranja, ostavi <strong>40 minuta za pisanje i 20 za reviziju</strong>. To je prijedlog raspodjele 80 minuta za sažetak.
         </div>
       </div>
       
@@ -554,12 +535,12 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
       <div style="font-size:24px;flex-shrink:0">📝</div>
       <div style="flex:1;min-width:200px">
         <div style="font-family:var(--display);font-size:14.5px;font-weight:700;color:var(--t1);margin-bottom:3px">Naučio formulu? Vježbaj u Workspaceu.</div>
-        <div style="font-size:12.5px;color:var(--t2);line-height:1.5">Workspace ima <strong style="color:var(--gold)">10 polaznih tekstova</strong> + plagijat detektor + word counter.</div>
+        <div style="font-size:12.5px;color:var(--t2);line-height:1.5">Workspace ima <strong style="color:var(--gold)">10 polaznih tekstova</strong> + provjera podudaranja + word counter.</div>
       </div>
       <button type="button" class="nb-btn primary" onclick="sw(4)" style="flex-shrink:0">Otvori Workspace →</button>
     </div>
 
-    <div class="sec-hdr mt-32"><div class="sec-line"></div><div class="sec-badge">1. ČITANJE · 10-15 min ⭐</div><div class="sec-line"></div></div>
+    <div class="sec-hdr mt-32"><div class="sec-line"></div><div class="sec-badge">1. ČITANJE · 10 min ⭐</div><div class="sec-line"></div></div>
     
     <div class="pravilo-box">
       <div class="pravilo-header">📋 Krenuti pisanje bez čitanja je najveća greška</div>
@@ -600,11 +581,11 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
       </ul>
     </div>
 
-    <div class="sec-hdr mt-32"><div class="sec-line"></div><div class="sec-badge">3. PARAFRAZIRANJE · 25 min ⭐⭐</div><div class="sec-line"></div></div>
+    <div class="sec-hdr mt-32"><div class="sec-line"></div><div class="sec-badge">3. PARAFRAZIRANJE · 40 min ⭐⭐</div><div class="sec-line"></div></div>
     
     <div class="pravilo-box">
       <div class="pravilo-header">📋 Najvažnija vještina — pisanje SVOJIM riječima</div>
-      <div class="pravilo-desc">Parafraziranje znači <strong>ista ideja, drugi izraz</strong>. To je suprotno od kopiranja. <strong>5+ uzastopnih riječi iz originala = PLAGIJAT</strong>.</div>
+      <div class="pravilo-desc">Parafraziranje oblikuje istu misao vlastitim riječima i čuva smisao polaznoga teksta. Zadrži ključne pojmove i preoblikuj rečenicu.</div>
       <div class="ex-label-ok">✅ TRI TEHNIKE PARAFRAZIRANJA</div>
       <ul class="list-mono-int">
         <li><strong>Sinonimi:</strong> „važno" → „presudno"; „dobar" → „kvalitetan"</li>
@@ -615,19 +596,19 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
       <ul class="list-mono-int">
         <li><strong>ZATVORI ORIGINAL</strong> dok pišeš sažetak. Imaj samo svoje bilješke iz koraka 2.</li>
         <li>Ako se zaglaviš, vrati se na original, pročitaj rečenicu, <strong>zatvori, prepiši svojim riječima</strong></li>
-        <li>Provjeri pomoću <strong>plagijat detektora u Workspace-u</strong></li>
+        <li>Provjeri pomoću <strong>provjera podudaranjaa u Workspace-u</strong></li>
       </ul>
     </div>
 
-    <div class="sec-hdr mt-32"><div class="sec-line"></div><div class="sec-badge">4. REVIZIJA · 15 min ⭐</div><div class="sec-line"></div></div>
+    <div class="sec-hdr mt-32"><div class="sec-line"></div><div class="sec-badge">4. REVIZIJA · 20 min ⭐</div><div class="sec-line"></div></div>
     
     <div class="pravilo-box">
-      <div class="pravilo-header">📋 Bez revizije gubiš 20% bodova</div>
-      <div class="pravilo-desc">Revizija lovi <strong>pravopisne i interpunkcijske greške</strong>, <strong>plagijat</strong>, <strong>subjektivne fraze</strong>, <strong>krivi word count</strong>.</div>
+      <div class="pravilo-header">📋 Što provjeriti pri reviziji</div>
+      <div class="pravilo-desc">Provjeri glavne misli, njihov slijed, objektivan stil, jezičnu točnost i broj riječi.</div>
       <div class="ex-label-ok">✅ REVIZIJA CHECKLIST</div>
       <ul class="list-mono-int">
         <li><strong>Word count:</strong> 200–250 riječi?</li>
-        <li><strong>Plagijat:</strong> nema 5+ uzastopnih riječi iz originala?</li>
+        <li><strong>Parafraza:</strong> jesu li glavne misli oblikovane vlastitim riječima?</li>
         <li><strong>Objektivnost:</strong> nema „mislim da", „po mom mišljenju"?</li>
         <li><strong>Sve glavne ideje uključene:</strong> 3-5 ključnih ideja?</li>
         <li><strong>Pravopis:</strong> č/ć, đ/dž, spojeno/odvojeno (vidi H25)?</li>
@@ -636,7 +617,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
       </ul>
     </div>
 
-    <div class="sec-hdr mt-32"><div class="sec-line"></div><div class="sec-badge">⏱ Vremenska podjela · 60 min</div><div class="sec-line"></div></div>
+    <div class="sec-hdr mt-32"><div class="sec-line"></div><div class="sec-badge">⏱ Prijedlog vremenske podjele · 80 min</div><div class="sec-line"></div></div>
     
     <div class="table-wrap">
       <table style="width:100%;border-collapse:collapse;font-family:var(--mono);font-size:12px">
@@ -648,10 +629,10 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
           </tr>
         </thead>
         <tbody>
-          <tr class="tbl-row-bd"><td class="tbl-cell-bold">1. Č</td><td class="tbl-cell-bold">10-15 min</td><td class="tbl-cell">Čitanje 2-3x, označavanje ključnih rečenica</td></tr>
+          <tr class="tbl-row-bd"><td class="tbl-cell-bold">1. Č</td><td class="tbl-cell-bold">10 min</td><td class="tbl-cell">Čitanje 2-3x, označavanje ključnih rečenica</td></tr>
           <tr class="tbl-row-bd"><td class="tbl-cell-bold">2. I</td><td class="tbl-cell-bold">10 min</td><td class="tbl-cell">Identifikacija glavnih ideja, bilješke</td></tr>
-          <tr class="tbl-row-bd"><td class="tbl-cell-bold">3. P</td><td class="tbl-cell-bold">25 min</td><td class="tbl-cell">Parafraziranje — pisanje sažetka svojim riječima</td></tr>
-          <tr><td class="tbl-cell-bold">4. R</td><td class="tbl-cell-bold">15 min</td><td class="tbl-cell">Revizija — pravopis, plagijat, objektivnost, kompresija</td></tr>
+          <tr class="tbl-row-bd"><td class="tbl-cell-bold">3. P</td><td class="tbl-cell-bold">40 min</td><td class="tbl-cell">Parafraziranje — pisanje sažetka svojim riječima</td></tr>
+          <tr><td class="tbl-cell-bold">4. R</td><td class="tbl-cell-bold">20 min</td><td class="tbl-cell">Revizija — sadržaj, povezanost, objektivnost, jezična točnost i duljina</td></tr>
         </tbody>
       </table>
     </div>
@@ -850,14 +831,14 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
       <div class="box-int-txt"><strong>Znati što NE raditi važnije je nego znati što raditi.</strong> 80% bodova se gubi zbog samo nekoliko klasičnih grešaka. Pogledaj prije pisanja prvog sažetka.</div>
     </div>
 
-    <div class="sec-hdr mt-32"><div class="sec-line"></div><div class="sec-badge">🚫 1. NE — Doslovno kopiranje (PLAGIJAT) ⭐</div><div class="sec-line"></div></div>
+    <div class="sec-hdr mt-32"><div class="sec-line"></div><div class="sec-badge">🚫 1. NE — Doslovno prepisivanje ⭐</div><div class="sec-line"></div></div>
     <div class="pravilo-box">
       <div class="pravilo-header">📋 Najveća greška</div>
-      <div class="pravilo-desc">Kopiranje <strong>5+ uzastopnih riječi</strong> iz originala = automatski gubiš bodove za parafraziranje (40% ocjene).</div>
+      <div class="pravilo-desc">Prepišeš li osnovne misli, to se odražava na kriterij sadržaja. U primjeru usporedi kako se ista misao može izraziti vlastitim riječima.</div>
       <div class="ex-label-no">❌ LOŠ PRIMJER (kopija iz originala)</div>
-      <div style="font-family:var(--serif);font-size:13px;color:var(--t2);font-style:italic;line-height:1.6;padding:10px 14px;background:rgba(224,82,82,.04);border-radius:var(--r1);margin-bottom:8px">Sažetak: „Krleža u svom esejskom djelu razotkriva temeljne probleme hrvatske kulture..." (doslovno iz originala)</div>
+      <div style="font-family:var(--serif);font-size:13px;color:var(--t2);font-style:italic;line-height:1.6;padding:10px 14px;background:rgba(224,82,82,.04);border-radius:var(--r1);margin-bottom:8px">Sažetak: „Kad knjižnice produlje radno vrijeme, učenici češće dolaze učiti poslije nastave." (doslovno iz originala)</div>
       <div class="ex-label-ok">✅ DOBAR PRIMJER (parafrazirano)</div>
-      <div style="font-family:var(--serif);font-size:13px;color:var(--t2);font-style:italic;line-height:1.6;padding:10px 14px;background:rgba(80,200,120,.04);border-radius:var(--r1)">Sažetak: „Tekst tematizira ključne dileme suvremene hrvatske kulturne scene..."</div>
+      <div style="font-family:var(--serif);font-size:13px;color:var(--t2);font-style:italic;line-height:1.6;padding:10px 14px;background:rgba(80,200,120,.04);border-radius:var(--r1)">Sažetak: „Autor povezuje večernju dostupnost knjižnica s češćim učenjem učenika u njima."</div>
     </div>
 
     <div class="sec-hdr mt-32"><div class="sec-line"></div><div class="sec-badge">🚫 2. NE — Subjektivni komentari ⭐</div><div class="sec-line"></div></div>
@@ -951,16 +932,16 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
     <div class="tags">
       <span class="pill p-pa hchip">📝 Workspace</span>
       <span class="pill p-br hchip">📰 10 polaznih tekstova</span>
-      <span class="pill p-pa hchip">🚨 Plagijat detektor</span>
+      <span class="pill p-pa hchip">🚨 Provjera podudaranja</span>
       <span class="pill p-br hchip">⚖️ Objektivnost check</span>
     </div>
 
-    <div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">📝 Sažetak Workspace · split-screen + plagijat detektor</div><div class="sec-line"></div></div>
+    <div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">📝 Sažetak Workspace · split-screen + provjera podudaranja</div><div class="sec-line"></div></div>
     
     <div class="box-int">
       <div class="box-int-lbl">📝 Glavni feature H28</div>
       <div class="box-int-txt">
-        <strong>Interaktivni urednik za sažetke.</strong> 10 polaznih tekstova (4 tipa: esejistički, novinski, znanstveni, književni). <strong>Split-screen</strong> — original lijevo, tvoj sažetak desno. <strong>🚨 Plagijat detektor</strong> automatski detektira kopirane segmente (5+ riječi). <strong>⚖️ Objektivnost check</strong> upozorava na subjektivne fraze. Word counter + kompresija %. Auto-save 5s. Ogledi za usporedbu s tvojim sažetkom. Cjelovit ogled za zadanu duljinu nalazi se uz tekst „Hrvatska kultura između tradicije i suvremenosti”.
+        <strong>Interaktivni urednik za sažetke.</strong> 10 polaznih tekstova (4 tipa: esejistički, novinski, znanstveni, književni). <strong>Split-screen</strong> — original lijevo, tvoj sažetak desno. <strong>🚨 Provjera podudaranja</strong> automatski detektira kopirane segmente (5+ riječi). <strong>⚖️ Objektivnost check</strong> upozorava na subjektivne fraze. Word counter + kompresija %. Auto-save 5s. Ogledi za usporedbu s tvojim sažetkom. Cjelovit ogled za zadanu duljinu nalazi se uz tekst „Hrvatska kultura između tradicije i suvremenosti”.
       </div>
     </div>
 
@@ -1160,7 +1141,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
     <div class="box-int">
       <div class="box-int-lbl">✓ Glavni feature H27</div>
       <div class="box-int-txt">
-        <strong>Provjeri sažetak prije predaje.</strong> 20 stavki organiziranih u 4 kategorije: <strong>Vjernost, Parafraziranje, Objektivnost, Pismenost</strong>. Neke se provjeravaju automatski (word count, plagijat, objektivnost, hrvatski navodnici), većinu označavaš sam. ⭐ označava NCVVO-kritične stavke.
+        <strong>Provjeri sažetak prije predaje.</strong> 20 stavki organiziranih u 4 kategorije: <strong>Vjernost, Parafraziranje, Objektivnost, Pismenost</strong>. Neke se provjeravaju automatski (broj riječi, objektivnost, hrvatski navodnici), većinu označavaš sam. ⭐ označava NCVVO-kritične stavke.
       </div>
     </div>
 
@@ -1237,10 +1218,10 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
           </tr>
         </thead>
         <tbody>
-          <tr class="tbl-row-bd"><td class="tbl-cell-bold">1.</td><td class="tbl-cell-bold">ČITANJE</td><td class="tbl-cell-bold">15 min</td><td class="tbl-cell">Razumjeti tekst (2 čitanja, podvlači ključno)</td></tr>
-          <tr class="tbl-row-bd"><td class="tbl-cell-bold">2.</td><td class="tbl-cell-bold">IDENTIFIKACIJA</td><td class="tbl-cell-bold">5 min</td><td class="tbl-cell">Glavne ideje (5W+H)</td></tr>
-          <tr class="tbl-row-bd"><td class="tbl-cell-bold">3.</td><td class="tbl-cell-bold">PARAFRAZIRANJE</td><td class="tbl-cell-bold">30 min</td><td class="tbl-cell">Pisanje sažetka (sinonimi + struktura)</td></tr>
-          <tr><td class="tbl-cell-bold">4.</td><td class="tbl-cell-bold">REVIZIJA</td><td class="tbl-cell-bold">10 min</td><td class="tbl-cell">Pravopis, word count, plagijat check</td></tr>
+          <tr class="tbl-row-bd"><td class="tbl-cell-bold">1.</td><td class="tbl-cell-bold">ČITANJE</td><td class="tbl-cell-bold">10 min</td><td class="tbl-cell">Razumjeti tekst (2 čitanja, podvlači ključno)</td></tr>
+          <tr class="tbl-row-bd"><td class="tbl-cell-bold">2.</td><td class="tbl-cell-bold">IDENTIFIKACIJA</td><td class="tbl-cell-bold">10 min</td><td class="tbl-cell">Glavne ideje (5W+H)</td></tr>
+          <tr class="tbl-row-bd"><td class="tbl-cell-bold">3.</td><td class="tbl-cell-bold">PARAFRAZIRANJE</td><td class="tbl-cell-bold">40 min</td><td class="tbl-cell">Pisanje sažetka (sinonimi + struktura)</td></tr>
+          <tr><td class="tbl-cell-bold">4.</td><td class="tbl-cell-bold">REVIZIJA</td><td class="tbl-cell-bold">20 min</td><td class="tbl-cell">Sadržaj, povezanost, objektivnost, jezična točnost i duljina</td></tr>
         </tbody>
       </table>
     </div>
@@ -1250,7 +1231,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
     
     <div style="padding:18px;background:rgba(224,82,82,.04);border:1px solid var(--bd);border-left:3px solid var(--red);border-radius:var(--r2);margin:14px 0">
       <ol style="margin:0;padding-left:20px;font-size:13px;line-height:1.8;color:var(--t2)">
-        <li><strong style="color:var(--red)">Plagijat</strong> — 5+ uzastopnih riječi iz originala</li>
+        <li><strong style="color:var(--red)">Prepisivanje</strong> — preoblikuj glavne misli vlastitim riječima</li>
         <li><strong style="color:var(--red)">Prepričavanje</strong> — sažetak nije pripovijest, već ekstrakt</li>
         <li><strong style="color:var(--red)">Subjektivnost</strong> — bez „mislim da", „smatram"</li>
         <li><strong style="color:var(--red)">Premalo riječi</strong> (&lt;200) — izvan zadanog raspona</li>
@@ -1261,7 +1242,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
         <li><strong style="color:var(--red)">Engleski navodnici</strong> "..." — koristi „..."</li>
         <li><strong style="color:var(--red)">Ponavljanje „kaže"</strong> — koristi sinonime (tvrdi, ističe, navodi)</li>
         <li><strong style="color:var(--red)">Bez autora i naslova</strong> — 1. rečenica</li>
-        <li><strong style="color:var(--red)">Bez revizije</strong> — 10 min lekture obavezno</li>
+        <li><strong style="color:var(--red)">Bez revizije</strong> — ostavi vrijeme za lekturu</li>
       </ol>
     </div>
 
@@ -1367,7 +1348,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
   <!-- ══ MODULE FOOTER (v3.6) ══ -->
   <footer class="mod-foot" role="contentinfo">
     <div class="foot-line"><b>Maturiraj.hr</b> · Hrvatski · H28 Sažetak</div>
-    <div class="foot-line">Autorski sadržaj · Usklađeno s <a href="https://www.ncvvo.hr/ispitni-katalozi-za-drzavnu-maturu-2025-2026/" target="_blank" rel="noopener noreferrer">NCVVO</a> ispitnim katalogom · Ažurirano <time datetime="2026-04-18">travanj 2026.</time></div>
+    <div class="foot-line">Autorski sadržaj · Usklađeno s <a href="${katalogUrl}" target="_blank" rel="noopener noreferrer">NCVVO</a> ispitnim katalogom · Školska godina 2026./2027.</div>
     <div class="foot-line foot-feedback">
       <span class="foot-fb-q">Imaš prijedlog ili si uočio grešku?</span>
       <button type="button" class="foot-fb-btn" onclick="openFeedbackModal()">📝 Prijavi →</button>
@@ -7004,7 +6985,7 @@ hr:not([class]){
 }
 `;
 const STYLES_CSS = SHARED_LANG_CSS + '\n' + CHAPTER_CSS_DELTA;
-const SCRIPTS_JS = `/* ══ SUPABASE CONFIG ══ */
+const SCRIPTS_JS = `${feedbackScript}\n/* ══ SUPABASE CONFIG ══ */
 var SUPABASE_URL = 'https://your-project.supabase.co';
 var SUPABASE_ANON_KEY = 'your-anon-key-here';
 
@@ -7015,10 +6996,10 @@ var CURRENT_CHAPTER = {
 };
 /* ══ COUNTDOWN — sljedeći maturalni rok ══
    Konfigurabilno: promijeni datum ovdje za različite sezone.
-   Ljetni rok 2026: 8. lipnja 2026 (približno — NCVVO objavljuje točan datum)
+   Prvi rok 2027. prema kalendaru NCVVO-a
 ═════════════════════════════════════════════ */
-var MATURA_NEXT = new Date('2026-06-08T08:00:00+02:00');
-var MATURA_LABEL = 'Ljetna matura 2026';
+var MATURA_NEXT = new Date('${prviIspit}');
+var MATURA_LABEL = 'Hrvatski jezik 2027';
 
 function daysToMatura(){
   var now = new Date();
@@ -7227,18 +7208,18 @@ const CP_ITEMS=[
 ];
 
 const DIAG0_Q=[
-  {q:\`Koliko vremena imaš za pisanje sažetka na maturi?\`,o:[\`oko 60 minuta\`,\`4 sata\`],t:0,e:\`Sažetak ima zasebno vrijeme od oko 60 minuta. Esej dobiva 4 sata.\`},
+  {q:\`Koliko traje ispitna cjelina Sažetak?\`,o:[\`80 minuta\`,\`60 minuta\`],t:0,e:\`Za sažetak je predviđeno 80 minuta. Provodi se istoga dana kad i prva ispitna cjelina.\`},
   {q:\`Koliko riječi treba imati sažetak na državnoj maturi 2026./2027.?\`,o:[\`200–250 riječi\`,\`350-450 riječi\`],t:0,e:\`Ispitna uputa za sažetak traži od 200 do 250 riječi.\`},
   {q:\`Koja je glavna razlika između sažetka i prepričavanja?\`,o:[\`Sažetak komprimira ključne ideje, prepričavanje slijedi originalnu strukturu\`,\`Nema razlike\`],t:0,e:\`Sažetak izvlači SAMO ključne ideje, ne slijedi original rečenicu po rečenicu.\`},
   {q:\`Smije li sažetak imati subjektivne komentare?\`,o:[\`NE — sažetak je objektivan\`,\`DA — moraš dati svoje mišljenje\`],t:0,e:\`Sažetak je strogo OBJEKTIVAN. Bez „mislim da", „po mom mišljenju", „autor je u pravu".\`},
-  {q:\`Što je „plagijat" u sažetku?\`,o:[\`Doslovno preuzimanje 5+ riječi iz originala\`,\`Korištenje sinonima\`],t:0,e:\`Plagijat = kopiranje 5+ uzastopnih riječi. Sažetak mora biti tvojim riječima.\`},
+  {q:\`Što pokazuje upozorenje o pet uzastopnih podudarnih riječi?\`,o:[\`Mjesto koje vrijedi pregledati pri vježbi\`,\`Automatski gubitak bodova na maturi\`],t:0,e:\`Mjerilo pomaže pri vježbi. Na maturi se oblikovanje osnovnih misli vlastitim riječima vrednuje u sastavnici sadržaj.\`},
   {q:\`Kako skratiti polazni tekst?\`,o:[\`Zadržati glavne ideje i njihove veze\`,\`Prepoloviti svaki odlomak\`],t:0,e:\`Izdvoji bitne ideje, izostavi sporedne detalje i provjeri raspon od 200 do 250 riječi.\`},
   {q:\`Koji je 1. korak pisanja sažetka?\`,o:[\`Pažljivo čitanje originala (2-3x)\`,\`Odmah pisati\`],t:0,e:\`Krenuti pisati bez čitanja je najveća greška. Sažetak zahtjeva 2-3 čitanja.\`},
   {q:\`Što je „glavna ideja" paragrafa?\`,o:[\`Centralna tvrdnja koju ostatak paragrafa potkrjepljuje\`,\`Prva rečenica\`],t:0,e:\`Glavna ideja je SUŠTINA — ono što paragraf zapravo želi reći. Često, ali ne uvijek, prva rečenica.\`},
   {q:\`Što je parafraziranje?\`,o:[\`Reprodukcija ideje u TVOJIM riječima\`,\`Doslovno preuzimanje\`],t:0,e:\`Parafraziranje = ista ideja, drugi izraz. Suprotno od kopiranja.\`},
   {q:\`Kako rasporediti ideje u sažetku?\`,o:[\`Povezati srodne ideje u smislene cjeline\`,\`Svaku rečenicu staviti u novi odlomak\`],t:0,e:\`Odlomci trebaju pratiti smisleni tijek ideja.\`},
   {q:\`Gdje se nalaze "ključne ideje" u tipičnom polaznom tekstu?\`,o:[\`Često u prvoj i posljednjoj rečenici paragrafa\`,\`Samo na kraju teksta\`],t:0,e:\`Tezne rečenice obično otvaraju ili zatvaraju paragraf. Razrada je između.\`},
-  {q:\`Koja je NAJVEĆA greška sažetka?\`,o:[\`Doslovno kopiranje (plagijat)\`,\`Premali word count\`],t:0,e:\`Plagijat automatski znači 0 bodova za parafraziranje (40% ocjene).\`},
+  {q:\`Vrednuje li se sažetak koji ima 0 bodova za sadržaj?\`,o:[\`Ne, za sadržaj treba ostvariti barem 1 bod\`,\`Da, ako ima 200–250 riječi\`],t:0,e:\`Najmanje 1 bod za sadržaj uvjet je vrednovanja neovisno o broju riječi.\`},
 ];
 const TAB_NAMES=['Teorija','Rečenični članovi','Vrste rečenica','Složene rečenice','Pojmovnik','Sintaktički parser','Kviz','Pojmovnik + cheat sheet'];
 function sw(n){
@@ -7278,14 +7259,14 @@ function closeSb(){
    COUNTDOWN
 ═══════════════════════════════════ */
 (function(){
-  // Datum ispita Hrv. jezik — ljetni rok 2025./2026.
-  // Dan 1 (test + sažetak): 15. lipnja 2026.
-  // Dan 2 (esej):           16. lipnja 2026.
-  // Izvor: NCVVO kalendar 2025./2026.
+  // Datum ispita Hrv. jezik — ljetni rok 2026./2027.
+  // Dan 1 (test + sažetak): 16. lipnja 2027.
+  // Dan 2 (esej):           17. lipnja 2027.
+  // Izvor: NCVVO kalendar 2026./2027.
   const now=new Date();
   const todayLocal=new Date(now.getFullYear(),now.getMonth(),now.getDate());
-  const dan1=new Date(2026,5,15); // 15. lipnja 2026. — lokalno (month je 0-indexed!)
-  const dan2=new Date(2026,5,16); // 16. lipnja 2026.
+  const dan1=new Date('${prviIspit}'.slice(0,10)+'T00:00:00'); // 16. lipnja 2027. — lokalno (month je 0-indexed!)
+  const dan2=new Date('${esejIspit}'.slice(0,10)+'T00:00:00'); // 17. lipnja 2027.
   const target=todayLocal<=dan1?dan1:dan2; // Prikaži dan 1, pa dan 2
   const diff=Math.round((target-todayLocal)/(1000*60*60*24));
   const el=document.getElementById('cd-days');
@@ -7397,7 +7378,7 @@ const POJM_DATA2 = [
   
   // PARAFRAZIRANJE (8)
   {kat:'parafraza', term:\`Parafraziranje\`, def:\`Pisanje istog značenja drugim riječima. Ključna vještina sažetka. Različita sintaksa + sinonimi.\`, star:true},
-  {kat:'parafraza', term:\`Plagijat\`, def:\`Doslovno preuzimanje 5+ uzastopnih riječi iz originala. Najveća greška sažetka.\`, star:true},
+  {kat:"parafraza", term:\`Preklapanje izraza\`, def:\`Alat za vježbu označava podudaranja od pet uzastopnih riječi. Pregledaj ukazuju li na prepisivanje ili na zadržavanje ključnih pojmova.\`, star:true},
   {kat:'parafraza', term:\`Sinonim\`, def:\`Riječ istog ili sličnog značenja. „mnogi" → brojni; „važno" → ključno.\`, star:true},
   {kat:'parafraza', term:\`Kondenzacija\`, def:\`Spajanje više rečenica originala u jednu rečenicu sažetka. Najmoćnija tehnika sažimanja.\`, star:true},
   {kat:'parafraza', term:\`Generalizacija\`, def:\`Tehnika: specifični primjeri se objedinjuju u kategoriju. „Vis, Lastovo, Mljet..." → „hrvatski otoci".\`, star:false},
@@ -7424,18 +7405,18 @@ const POJM_DATA2 = [
   {kat:'tipovi', term:\`Tezna rečenica\`, def:\`Glavna tvrdnja autora u esejskom tekstu. Obično u uvodu ili zaključku.\`, star:false},
   
   // PISMENOST (5)
-  {kat:'pismenost', term:\`Pravopis\`, def:\`Pravila o pisanju riječi. 20% bodova. Vidi H25.\`, star:true},
+  {kat:"pismenost", term:\`Pravopis\`, def:\`Dio jezične točnosti uz gramatičku i leksičku točnost. Vidi H25.\`, star:true},
   {kat:'pismenost', term:\`Interpunkcija\`, def:\`Pravila o znakovima (zarez, točka, navodnici). Vidi H26.\`, star:true},
   {kat:'pismenost', term:\`Hrvatski navodnici\`, def:\`Standard: „..." (dolje gore). Engleski "..." je greška.\`, star:true},
-  {kat:'pismenost', term:\`Lektura\`, def:\`Pažljiva revizija sažetka prije predaje. 10 min od 60 min.\`, star:true},
+  {kat:"pismenost", term:\`Lektura\`, def:\`Završna jezična provjera prije predaje. Predloženi plan u ovoj lekciji ostavlja 20 minuta za reviziju.\`, star:true},
   {kat:'pismenost', term:\`Citiranje\`, def:\`Doslovno preuzimanje samo iznimno, u navodnicima „...". Default: parafraziraj.\`, star:false},
   
   // OCJENJIVANJE (5)
   {kat:'ocjena', term:\`NCVVO\`, def:\`Nacionalni centar za vanjsko vrednovanje obrazovanja. Provodi maturu.\`, star:false},
-  {kat:'ocjena', term:\`Bodovi za sažetak\`, def:\`Sažetak nosi ~15-20% bodova mature iz hrvatskog. Esej 40%.\`, star:true},
-  {kat:'ocjena', term:\`Vrijeme za sažetak\`, def:\`60 minuta na maturi. Podjela: 15 min čitanje + 35 min pisanje + 10 min revizija.\`, star:true},
-  {kat:'ocjena', term:\`Kriteriji ocjenjivanja\`, def:\`Vjernost (25%) + Parafraziranje (25%) + Objektivnost (20%) + Kompresija (15%) + Stil (15%).\`, star:true},
-  {kat:'ocjena', term:\`Sažetak vs esej\`, def:\`Sažetak = TUĐE ideje, objektivno, 200–250r, 1h. Esej = VLASTITE ideje, argumentirano, 350-450r, 4h.\`, star:true},
+  {kat:"ocjena", term:\`Bodovi za sažetak\`, def:\`Do 9 bodova po ljestvici, odnosno do 18 nakon množenja s 2.\`, star:true},
+  {kat:"ocjena", term:\`Vrijeme za sažetak\`, def:\`Ispitna cjelina Sažetak traje 80 minuta.\`, star:true},
+  {kat:"ocjena", term:\`Kriteriji vrednovanja\`, def:\`Sadržaj, organizacija teksta i stil te jezična točnost. Svaka sastavnica nosi od 0 do 3 boda.\`, star:true},
+  {kat:"ocjena", term:\`Sažetak i školski esej\`, def:\`Sažetak objektivno prenosi glavne misli polaznoga teksta u 200–250 riječi. Školski esej obrazlaže odgovor na polazno pitanje u najmanje 440 riječi.\`, star:true},
 ];let pojm2Active = 'all';
 let pojm2Mode = 'grid';
 let pj2Data = [];
@@ -10373,27 +10354,8 @@ async function aiAsk(){
   answerEl.scrollIntoView({behavior:'smooth', block:'nearest'});
   
   try {
-    const response = await fetch("https://api.anthropic.com/v1/messages", {
-      method: "POST",
-      headers: {"Content-Type": "application/json"},
-      body: JSON.stringify({
-        model: "claude-sonnet-4-20250514",
-        max_tokens: 1000,
-        system: \`Ti si AI profesor hrvatskog jezika specijaliziran za SINTAKSU za srednjoškolce pred maturom. Odgovaraj točno, jasno, s konkretnim primjerima na hrvatskom. Strukturiraj odgovor: 1) kratka definicija, 2) ključno pravilo, 3) 2-3 primjera s objašnjenjima, 4) trik za maturu. Maksimalno 200 riječi. Koristi <strong> za naglašavanje, <em> za primjere. Ne koristi markdown ## ili **. Specijalizacija: rečenični članovi (SPO-AAP), vrste rečenica, složene rečenice (nezavisno + zavisno, 6+12 vrsta), interpunkcija, veznici.\`,
-        messages: [{role: "user", content: question}]
-      })
-    });
-    
-    if(!response.ok){
-      throw new Error(\`API error: \${response.status}\`);
-    }
-    
-    const data = await response.json();
-    const text = data.content
-      .filter(b => b.type === 'text')
-      .map(b => b.text)
-      .join('\\n');
-    
+    const text = await procijeniPisanje('Poučavaš pisanje sažetka za hrvatsku maturu 2026./2027. 200–250 riječi, 80 minuta, tri kriterija po 0–3 boda uz ponder 2. Odgovori sažeto na hrvatskom i ponudi primjer.', question);
+
     // Safe render — only allow specific HTML tags
     const safe = text
       .replace(/&/g, '&amp;')
@@ -12007,9 +11969,9 @@ const INTERP_QS = [
   // ━━━ 4 KORAKA (10) ━━━
   {cat:'koraci', q:\`Koliko vremena ide na čitanje polaznog teksta?\`, opts:[\`15 minuta od 60\`, \`5 minuta od 60\`], correct:0, e:\`15 min za 2 čitanja: brzo + sporo s podvlačenjem.\`},
   {cat:'koraci', q:\`Koje je 2. čitanje?\`, opts:[\`Sporo, s olovkom, podvlačenje ključnog\`, \`Brzo skeniranje za glavni dojam\`], correct:0, e:\`1. = brzo za smisao, 2. = sporo s podvlačenjem.\`},
-  {cat:'koraci', q:\`Koliko ide na pisanje samog sažetka?\`, opts:[\`30 minuta\`, \`60 minuta\`], correct:0, e:\`Pisanje 30 min, ostaje 10 min za reviziju.\`},
+  {cat:"koraci", q:\`Koliko vremena katalog predviđa za cijeli sažetak?\`, opts:[\`80 minuta\`, \`60 minuta\`], correct:0, e:\`U tih 80 minuta uračunaj čitanje, planiranje, pisanje i reviziju.\`},
   {cat:'koraci', q:\`Što je 5W + H tehnika?\`, opts:[\`Tko/što/kad/gdje/zašto/kako\`, \`Stilske figure u tekstu\`], correct:0, e:\`5W+H je standardna tehnika identifikacije glavnih ideja.\`},
-  {cat:'koraci', q:\`Najpodcijenjeni korak je:\`, opts:[\`Revizija (10 min)\`, \`Pisanje (30 min)\`], correct:0, e:\`10 min revizije ispravlja većinu pravopisnih i interpunkcijskih grešaka.\`},
+  {cat:"koraci", q:\`Što provjeravaš pri završnoj reviziji?\`, opts:[\`Sadržaj, povezanost, stil, jezik i duljinu\`, \`Samo pravopis\`], correct:0, e:\`Revizija obuhvaća sve tri sastavnice vrednovanja i broj riječi.\`},
   {cat:'koraci', q:\`Što identificiraš u 2. koraku?\`, opts:[\`Glavne ideje (vs sporedne)\`, \`Stilske figure originala\`], correct:0, e:\`Selekcija glavnih od sporednih ideja je ključna vještina.\`},
   {cat:'koraci', q:\`Što su sporedne ideje?\`, opts:[\`Detalji, primjeri koji ilustriraju glavnu ideju\`, \`Glavne tvrdnje autora\`], correct:0, e:\`Sporedne ideje se izostavljaju u sažetku.\`},
   {cat:'koraci', q:\`Pravilan slijed koraka:\`, opts:[\`Čitanje → identifikacija → parafraziranje → revizija\`, \`Pisanje → revizija → identifikacija → čitanje\`], correct:0, e:\`Sustavna metodologija: razumijevanje pa pisanje.\`},
@@ -12029,11 +11991,11 @@ const INTERP_QS = [
   {cat:'tipovi', q:\`Koliko paragrafa sažetka tipično?\`, opts:[\`1-2 paragrafa\`, \`4-5 paragrafa\`], correct:0, e:\`Za ovu kratku vježbu dovoljan je jedan ili dva povezana odlomka. Za cjelovit sažetak rasporedi ideje u smislene cjeline.\`},
 
   // ━━━ ANTI-PRAVILA (10) ━━━
-  {cat:'anti', q:\`Što je plagijat u sažetku?\`, opts:[\`5+ uzastopnih riječi iz originala\`, \`Korištenje sinonima\`], correct:0, e:\`5+ uzastopnih riječi = plagijat. Mijenjanje 1-2 riječi nije parafraza.\`},
+  {cat:"anti", q:\`Koliko sažetak najviše nosi nakon ponderiranja?\`, opts:[\`18 bodova\`, \`9 bodova\`], correct:0, e:\`Zbroj triju sastavnica, svake od 0 do 3 boda, množi se s 2.\`},
   {cat:'anti', q:\`Razlika između prepričavanja i sažimanja:\`, opts:[\`Prepričavanje ide rečenicu po rečenicu, sažimanje kondenzira na ideje\`, \`Prepričavanje koristi sinonime, sažimanje ne\`], correct:0, e:\`Sažimanje = ekstrakt glavnih ideja, ne sve rečenice.\`},
   {cat:'anti', q:\`Koja fraza je ZABRANJENA u sažetku?\`, opts:[\`„Mislim da..."\`, \`„U tekstu se ističe..."\`], correct:0, e:\`„Mislim da" je subjektivna fraza — gubitak bodova.\`},
   {cat:'anti', q:\`Tražena duljina maturalnog sažetka\`, opts:[\`200–250 riječi\`, \`300-350 riječi\`], correct:0, e:\`Ispitna uputa traži od 200 do 250 riječi.\`},
-  {cat:'anti', q:\`Što ako autor ima 3 glavne ideje?\`, opts:[\`Sve 3 moraju biti u sažetku\`, \`Dovoljna je jedna glavna\`], correct:0, e:\`Gubitak ideje = ozbiljna greška.\`},
+  {cat:"anti", q:\`Ima li sažetak od 178 riječi dovoljnu duljinu?\`, opts:[\`Ne, donja granica uz toleranciju je 180\`, \`Da, nedostaju samo 22 riječi do 200\`], correct:0, e:\`Dopušteno je odstupanje od 10 % od donje granice. Zadani raspon ostaje 200–250 riječi.\`},
   {cat:'anti', q:\`Smiješ li dodati informacije kojih NEMA u originalu?\`, opts:[\`Ne — sažetak je vjeran originalu\`, \`Da — kao vlastiti komentar\`], correct:0, e:\`Sažetak NE izmišlja. Reproduciraj točno.\`},
   {cat:'anti', q:\`„Mnogi smatraju" smiješ pretvoriti u „svi se slažu"?\`, opts:[\`Ne — to je pretjerivanje\`, \`Da — slično značenje\`], correct:0, e:\`Pretjerivanje mijenja autorovu poruku.\`},
   {cat:'anti', q:\`Smiješ li mijenjati slijed ideja?\`, opts:[\`Ne — slijedi original\`, \`Da — ako ti tako logičnije\`], correct:0, e:\`Sažetak slijedi redoslijed originala.\`},
@@ -12049,7 +12011,7 @@ const INTERP_QS = [
   {cat:'parafraza', q:\`Što je nominalizacija?\`, opts:[\`Glagol → imenica (odlučiti → odluka)\`, \`Imenica → pridjev\`], correct:0, e:\`Nominalizacija skraćuje izraz.\`},
   {cat:'parafraza', q:\`Promjena strukture rečenice znači:\`, opts:[\`Aktiv ↔ pasiv, kratke ↔ duge\`, \`Mijenjati interpunkciju\`], correct:0, e:\`Sintaktička promjena dovoljna za parafrazu.\`},
   {cat:'parafraza', q:\`Sinteza rečenica je:\`, opts:[\`Spajanje srodnih ideja iz različitih dijelova\`, \`Pisanje istih rečenica iz originala\`], correct:0, e:\`Sinteza povezuje informacije razasute kroz tekst.\`},
-  {cat:'parafraza', q:\`Mijenjanje samo 1-2 riječi je:\`, opts:[\`I dalje plagijat, ne parafraza\`, \`Dovoljno za parafrazu\`], correct:0, e:\`Prava parafraza mijenja sintaksu i rječnik.\`},
+  {cat:"parafraza", q:\`Što čini parafrazu vjernom i samostalnom?\`, opts:[\`Ista misao oblikovana vlastitim riječima\`, \`Zamjena jedne riječi u prepisanoj rečenici\`], correct:0, e:\`Preoblikuj rečenicu i provjeri da su smisao i važne veze očuvani.\`},
   {cat:'parafraza', q:\`Sinonim za „kaže" (3 najbolja):\`, opts:[\`Tvrdi, ističe, naglašava\`, \`Govori, priča, viče\`], correct:0, e:\`Tvrdi/ističe/naglašava su standardni profesionalni sinonimi.\`},
 ];
 
@@ -12232,7 +12194,7 @@ if(document.readyState === 'loading'){
 
 // ═══════════════════════════════════
 // SAŽETAK WORKSPACE — Tab 4
-// 10 polaznih tekstova · split-screen + plagijat detektor + objektivnost
+// 10 polaznih tekstova · split-screen + provjera podudaranja + objektivnost
 // ═══════════════════════════════════
 
 const WS_STORAGE_PREFIX = 'mt.hrv.h28.summary_';
@@ -12262,7 +12224,7 @@ let wsState = {
   currentTopicId: null,
   timerActive: false,
   timerStart: null,
-  timerDuration: 3600,
+  timerDuration: 4800,
   timerInterval: null,
   autoSaveInterval: null
 };
@@ -12341,7 +12303,7 @@ function wsRenderTopicBrowser(){
       <div class="ws-intro">
         <div class="ws-intro-icon">📝</div>
         <div class="ws-intro-title">Sažetak Workspace</div>
-        <div class="ws-intro-sub">10 polaznih tekstova · 🚨 Plagijat detektor · ✓ Objektivnost</div>
+        <div class="ws-intro-sub">10 polaznih tekstova · 🚨 Provjera podudaranja · ✓ Objektivnost</div>
       </div>
       
       \${wsTierIndicator()}
@@ -12435,7 +12397,7 @@ function wsGetInProgress(){
             const parsed = JSON.parse(data);
             if(parsed.text && parsed.text.trim().length > 0){
               const wc = wsCountWords(parsed.text);
-              const status = wc < 200 ? \`\${200 - wc}r premalo\` : (wc > 250 ? \`+\${wc - 250}r previše\` : '✓ u rasponu');
+              const status = summaryLengthStatus(wc);
               inProgress.push({id, wordCount: wc, statusLabel: status});
             }
           } catch(e){}
@@ -12558,7 +12520,7 @@ function wsRenderWorkspace(topicId){
           <div class="ws-statusbar">
             <div class="ws-counter">
               <span class="ws-counter-num" id="ws-counter-num">0</span>
-              <span class="ws-counter-target">/ 200–250 r</span>
+              <span class="ws-counter-target" id="ws-counter-target">Cilj: 200–250 r</span>
             </div>
             <div class="ws-counter-bar">
               <div class="ws-counter-bar-fill" id="ws-counter-bar-fill"></div>
@@ -12580,7 +12542,7 @@ function wsRenderWorkspace(topicId){
           
           <!-- TIMER CONTROLS -->
           <div class="ws-timer-buttons">
-            <button type="button" class="ws-timer-btn" onclick="wsSetTimer(3600, this)">1h</button>
+            <button type="button" class="ws-timer-btn" onclick="wsSetTimer(4800, this)">80 min</button>
             <button type="button" class="ws-timer-btn" onclick="wsSetTimer(2400, this)">40min</button>
             <button type="button" class="ws-timer-btn" onclick="wsSetTimer(1800, this)">30min</button>
             <button type="button" class="ws-timer-btn" id="ws-timer-toggle" onclick="wsToggleTimer()">▶ Start</button>
@@ -12591,7 +12553,7 @@ function wsRenderWorkspace(topicId){
             <div class="ws-detector" id="ws-plagiarism-box">
               <div class="ws-detector-header">
                 <span class="ws-detector-icon">🚨</span>
-                <span class="ws-detector-title">Plagijat detektor</span>
+                <span class="ws-detector-title">Provjera podudaranja</span>
                 <span class="ws-detector-score" id="ws-plagiarism-score">—</span>
               </div>
               <div class="ws-detector-bar">
@@ -12656,18 +12618,28 @@ function wsUpdateAll(){
   wsCheckObjectivity();
 }
 
+function summaryLengthStatus(wordCount){
+  if(wordCount < 180) return 'Ispod donje granice s tolerancijom';
+  if(wordCount < 200) return 'Ispod cilja, unutar tolerancije';
+  if(wordCount <= 250) return 'U zadanom rasponu';
+  if(wordCount <= 275) return 'Iznad cilja, unutar tolerancije';
+  return 'Iznad gornje granice s tolerancijom';
+}
+
 function wsUpdateCounter(){
   const ta = document.getElementById('ws-textarea');
   if(!ta) return;
   const wc = wsCountWords(ta.value);
   const numEl = document.getElementById('ws-counter-num');
+  const targetEl = document.getElementById('ws-counter-target');
+  if(targetEl) targetEl.textContent = wc ? summaryLengthStatus(wc) + ' · cilj: 200–250' : 'Cilj: 200–250 riječi';
   const fillEl = document.getElementById('ws-counter-bar-fill');
   if(numEl) numEl.textContent = wc;
   
   let color, fillPct;
-  if(wc < 200){ color = 'var(--red)'; fillPct = (wc / 200) * 70; }
+  if(wc < 200){ color = wc < 180 ? 'var(--red)' : 'var(--gold)'; fillPct = (wc / 200) * 70; }
   else if(wc <= 250){ color = 'var(--green)'; fillPct = 70 + ((wc - 200) / 50) * 30; }
-  else { color = 'var(--gold)'; fillPct = 100; }
+  else { color = wc <= 275 ? 'var(--gold)' : 'var(--red)'; fillPct = 100; }
   
   if(numEl) numEl.style.color = color;
   if(fillEl){
@@ -12750,15 +12722,15 @@ function wsCheckPlagiarism(){
   if(plagPercent < 5){
     color = 'var(--green)';
     severity = 'OK';
-    msg = '✓ Sigurno · sažetak je tvojim riječima';
+    msg = matches.length ? 'Uočen je mali udio podudaranja. Pregledaj označene izraze.' : 'Nema podudaranja od pet uzastopnih riječi.';
   } else if(plagPercent < 15){
     color = 'var(--gold)';
     severity = 'PAZI';
     msg = \`⚠ \${matches.length} podudaranja · parafraziraj više\`;
   } else {
     color = 'var(--red)';
-    severity = 'PLAGIJAT';
-    msg = \`🚨 \${matches.length} podudaranja · ozbiljan plagijat — preformuliraj!\`;
+    severity = 'VIŠE PODUDARANJA';
+    msg = \`🚨 \${matches.length} podudaranja · pregledaj preklapanja i preoblikuj prepisane misli\`;
   }
   
   if(scoreEl){
@@ -12954,7 +12926,7 @@ function wsLoadTimer(){
     if(stored){
       const state = JSON.parse(stored);
       if(state.topicId === wsState.currentTopicId){
-        wsState.timerDuration = state.duration || 3600;
+        wsState.timerDuration = state.duration || 4800;
         wsState.timerStart = state.start;
         wsState.timerActive = state.active;
         if(wsState.timerActive){
@@ -12995,7 +12967,7 @@ const CHECKLIST_ITEMS = [
   {cat:'vjernost', id:'v5', text:'Neutralna interpretacija (bez pojačavanja)', auto:false},
   
   // ━━━ PARAFRAZIRANJE (5) ━━━
-  {cat:'parafraza', id:'p1', text:'Bez plagijata (5+ uzastopnih riječi iz originala)', auto:true, autoCheck:'plagiarism', important:true},
+  {cat:'parafraza', id:'p1', text:'Glavne misli oblikovane vlastitim riječima', auto:false, important:true},
   {cat:'parafraza', id:'p2', text:'Nije samo 1-2 izmijenjene riječi (potpuna parafraza)', auto:false, important:true},
   {cat:'parafraza', id:'p3', text:'Korišteni sinonimi (varijacija rječnika)', auto:false},
   {cat:'parafraza', id:'p4', text:'Drugačija sintaksa od originala', auto:false},
@@ -13042,33 +13014,9 @@ function chkInit(){
 }
 
 function chkGetEssayText(){
-  // Try to get text from current sažetak in workspace
-  try {
-    const currentTopicId = localStorage.getItem('mt.hrv.h28.current_summary');
-    if(currentTopicId){
-      chkState.essayTopicId = currentTopicId;
-      const stored = localStorage.getItem('mt.hrv.h28.summary_' + currentTopicId);
-      if(stored){
-        const parsed = JSON.parse(stored);
-        if(parsed.text) return parsed.text;
-      }
-    }
-    // Fallback: search any sažetak
-    for(let i = 0; i < localStorage.length; i++){
-      const key = localStorage.key(i);
-      if(key && key.startsWith('mt.hrv.h28.summary_')){
-        const data = localStorage.getItem(key);
-        if(data){
-          const parsed = JSON.parse(data);
-          if(parsed.text && parsed.text.trim().length > 50){
-            chkState.essayTopicId = key.replace('mt.hrv.h28.summary_', '');
-            return parsed.text;
-          }
-        }
-      }
-    }
-  } catch(e){}
-  return '';
+  const draft = aiGetEssayText();
+  chkState.essayTopicId = draft?.topicId || null;
+  return draft?.text || '';
 }
 
 function chkRunAutoChecks(){
@@ -13108,32 +13056,9 @@ function chkRunAutoChecks(){
       const hr = (text.match(/„/g) || []).length;
       const en = (text.match(/(?<![\\w])"[^"]+"(?![\\w])/g) || []).length;
       result = hr >= en;
-    } else if(item.autoCheck === 'plagiarism'){
-      // Check for 5+ consecutive matching words from source
-      const topicId = chkState.essayTopicId;
-      if(topicId && typeof SOURCE_TEXTS !== 'undefined'){
-        const topic = SOURCE_TEXTS.find(t => t.id === topicId);
-        if(topic){
-          const tokenize = s => s.toLowerCase().replace(/[.,!?;:„"\\\\(\\\\)\\\\[\\\\]]/g, '').split(/\\\\s+/).filter(w => w.length > 0);
-          const origTokens = tokenize(topic.text);
-          const sumTokens = tokenize(text);
-          const N = 5;
-          const origNgrams = new Set();
-          for(let k = 0; k <= origTokens.length - N; k++) origNgrams.add(origTokens.slice(k, k + N).join(' '));
-          let plagWords = new Set();
-          for(let k = 0; k <= sumTokens.length - N; k++){
-            const ngram = sumTokens.slice(k, k + N).join(' ');
-            if(origNgrams.has(ngram)){
-              for(let j = k; j < k + N; j++) plagWords.add(j);
-            }
-          }
-          const plagPercent = sumTokens.length > 0 ? (plagWords.size / sumTokens.length * 100) : 0;
-          result = plagPercent < 5;
-        }
-      }
     } else if(item.autoCheck === 'subjectivity'){
       // Check for absence of subjective phrases
-      const SUBJ = [/mislim\\\\s+da\\\\b/gi, /smatram\\\\b/gi, /po\\\\s+mom\\\\s+miš/gi, /slažem\\\\s+se\\\\s+s/gi, /autor\\\\s+je\\\\s+u\\\\s+pravu/gi, /nažalost\\\\b/gi, /srećom\\\\b/gi];
+      const SUBJ = [/mislim\\s+da\\b/gi, /smatram\\b/gi, /po\\s+mom\\s+miš/gi, /slažem\\s+se\\s+s/gi, /autor\\s+je\\s+u\\s+pravu/gi, /nažalost\\b/gi, /srećom\\b/gi];
       let found = 0;
       for(const p of SUBJ){
         const m = text.match(p);
@@ -13429,7 +13354,7 @@ function aiRenderPanel(){
         <div class="ai-cta-pill">⭐ PRO FEATURE</div>
         <div class="ai-cta-title">AI feedback za tvoj sažetak</div>
         <div class="ai-cta-desc">
-          Naš AI profesor čita tvoj sažetak i daje strukturiran feedback po 5 kriterija (Vjernost, Parafraziranje, Objektivnost, Kompresija, Stil) + konkretne preporuke za poboljšanje.
+          AI daje povratnu informaciju za vježbu prema trima sastavnicama NCVVO-a. Za uvjete koji ovise o rukopisu provjeri svoj rad na papiru.
         </div>
         <div class="ai-cta-features">
           <div class="ai-cta-feature">✓ Detaljna analiza po 5 kategorija</div>
@@ -13476,7 +13401,18 @@ function aiRenderPanel(){
 }
 
 function aiGetEssayText(){
-  // H28: read from summary_ keys
+  // Prednost ima otvoreni nacrt, zatim zadnji odabir, a na kraju stariji format pohrane.
+  const editor = document.getElementById('sum-textarea');
+  if(editor && sumState.currentTextId){
+    return editor.value.trim() ? {text:editor.value, topicId:sumState.currentTextId} : null;
+  }
+  try {
+    const topicId = localStorage.getItem(SUM_CURRENT_KEY);
+    if(topicId){
+      const data = JSON.parse(localStorage.getItem(SUM_STORAGE_PREFIX + topicId) || 'null');
+      return data?.text?.trim() ? {text:data.text, topicId} : null;
+    }
+  } catch(e){ return null; }
   try {
     const currentTopicId = localStorage.getItem('mt.hrv.h28.current_summary');
     if(currentTopicId){
@@ -13510,8 +13446,7 @@ async function aiRunFeedback(){
   }
   
   // Get topic info
-  const topic = (typeof SOURCE_TEXTS !== 'undefined') ? SOURCE_TEXTS.find(t => t.id === essay.topicId) : null;
-  
+  const topic = SUMMARY_TEXTS.find(t => t.id === essay.topicId);
   const resultEl = document.getElementById('ai-feedback-result');
   if(!resultEl) return;
   
@@ -13528,93 +13463,40 @@ async function aiRunFeedback(){
     // Build prompt
     const wordCount = essay.text.trim().split(/\\s+/).filter(w => w.length > 0).length;
     const topicTitle = topic ? topic.title : 'Tema nije specificirana';
-    const topicType = topic ? topic.typeLabel : 'nepoznat';
-    
-    // Get original text for context
-    let originalText = '';
-    if(typeof SOURCE_TEXTS !== 'undefined' && essay.topicId){
-      const topic = SOURCE_TEXTS.find(t => t.id === essay.topicId);
-      if(topic) originalText = topic.text;
-    }
-    
+    const topicType = topic?.context || 'nepoznat';
+    const originalText = topic?.originalText || '';
+
     const systemPrompt = \`Ti si iskusan profesor hrvatskog jezika koji ocjenjuje sažetke za državnu maturu.
 
-Kriteriji za vježbu u skripti:
-- Vjernost originalu (25%): jesu li sve glavne ideje uključene, bez izmišljanja, isti slijed
-- Parafraziranje (25%): bez plagijata (5+ uzastopnih riječi iz originala), prava parafraza, ne 1-2 izmijenjene riječi
-- Objektivnost (20%): bez subjektivnih fraza ("mislim da", "smatram"), neutralan ton, 3. lice
-- Kompresija (15%): sažetak izdvaja bitno i ima od 200 do 250 riječi
-- Stil (15%): bogat rječnik, sinonimi za "kaže", hrvatski navodnici „...", pismenost
+Ljestvica NCVVO-a za 2026./2027. (0–3 cijela boda po sastavnici):
+- Sadržaj: autor i naslov, tema, namjena i autorov stav, osnovne misli i važne pojedinosti, izražavanje vlastitim riječima.
+- Organizacija teksta i stil: uvod, razrada i zaključak, logičan slijed i veze među mislima, jasnoća i objektivan stil.
+- Jezična točnost: pravopis, gramatika i leksik.
 
-Pravila:
-- Sažetak mora imati od 200 do 250 riječi
-- Mora počinjati s autorom i naslovom
-- 3. lice neutralno
+Zadani broj riječi je 200–250. Tolerancija od 10 % na obje granice dopušta 180–275 riječi. Sažetak se ne vrednuje ako sadržaj ima 0 bodova, ako broj riječi nije unutar tolerancije, ako je rukopis potpuno nečitak ili ako je sažetak napisan velikim tiskanim slovima. Rukopis ne procjenjuj iz digitalnog unosa. Ako nema polaznog teksta, u povratnoj informaciji istakni da sadržaj ne možeš pouzdano ocijeniti.
 
-POLAZNI TEKST koji je student trebao sažeti:
-\${originalText.substring(0, 4000)}
-
-Daj strukturiran feedback u JSON formatu (samo JSON, ništa drugo):
+Vrati samo JSON u ovom formatu:
 {
-  "ocjena_procjena": "broj 1-5 (decimalno)",
-  "ukupni_dojam": "1-2 rečenice opće procjene",
-  "vjernost": {
-    "score": "broj 1-5",
-    "snage": ["lista 1-2 snage"],
-    "slabosti": ["lista 1-2 slabosti"],
-    "preporuka": "konkretna preporuka"
-  },
-  "parafraza": {
-    "score": "broj 1-5",
-    "snage": ["lista 1-2 snage"],
-    "slabosti": ["lista 1-2 slabosti"],
-    "preporuka": "konkretna preporuka"
-  },
-  "objektivnost": {
-    "score": "broj 1-5",
-    "snage": ["lista 1-2 snage"],
-    "slabosti": ["lista 1-2 slabosti"],
-    "preporuka": "konkretna preporuka"
-  },
-  "stil": {
-    "score": "broj 1-5",
-    "snage": ["lista 1-2 snage"],
-    "slabosti": ["lista 1-2 slabosti"],
-    "preporuka": "konkretna preporuka"
-  },
-  "top_3_preporuke": ["3 prioritetne preporuke za poboljšanje"]
+  "ukupni_dojam": "kratka procjena",
+  "sadrzaj": {"score": 0, "snage": [], "slabosti": [], "preporuka": ""},
+  "organizacija": {"score": 0, "snage": [], "slabosti": [], "preporuka": ""},
+  "jezicna_tocnost": {"score": 0, "snage": [], "slabosti": [], "preporuka": ""},
+  "top_3_preporuke": []
 }\`;
 
     const userPrompt = \`Tema: \${topicTitle}
-Tip eseja: \${topicType}
-Word count: \${wordCount}
+Vrsta teksta: \${topicType}
+Autor: \${topic?.author || 'nepoznat'}
+POLAZNI TEKST:
+\${originalText}
+Broj riječi: \${wordCount}
 
-ESEJ:
+SAŽETAK:
 \${essay.text}
 
-Daj feedback po kriterijima. SAMO JSON u traženom formatu.\`;
+Daj povratnu informaciju po kriterijima. Vrati samo JSON u traženom formatu.\`;
 
-    // 🚨 PRODUCTION TODO: Move this fetch to backend proxy (Next.js /api/ai-feedback)
-    // Current: API call from browser would expose API key in production.
-    // Plan: Next.js API route → Supabase tier check → proxy to Anthropic API → return result
-    const response = await fetch('https://api.anthropic.com/v1/messages', {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({
-        model: 'claude-sonnet-4-20250514',
-        max_tokens: 1500,
-        system: systemPrompt,
-        messages: [{ role: 'user', content: userPrompt }]
-      })
-    });
-    
-    if(!response.ok){
-      throw new Error('API request failed: ' + response.status);
-    }
-    
-    const data = await response.json();
-    const rawText = data.content.map(b => b.text || '').join('').trim();
-    
+    const rawText = await procijeniPisanje(systemPrompt, userPrompt);
     // Extract JSON
     let feedback;
     try {
@@ -13637,72 +13519,75 @@ Daj feedback po kriterijima. SAMO JSON u traženom formatu.\`;
     });
     
     // Render result
-    aiRenderFeedbackResult(feedback);
+    aiRenderFeedbackResult(feedback, wordCount, Boolean(originalText));
     
     // Update usage display
     aiRenderPanel();
     setTimeout(() => {
       // Re-render result after panel rerender
       const resultEl2 = document.getElementById('ai-feedback-result');
-      if(resultEl2) aiRenderFeedbackResult(feedback);
+      if(resultEl2) aiRenderFeedbackResult(feedback, wordCount, Boolean(originalText));
     }, 50);
     
   } catch(err){
     resultEl.innerHTML = \`
       <div class="ai-error">
         <div class="ai-error-title">❌ Greška pri AI feedback-u</div>
-        <div class="ai-error-msg">\${err.message}</div>
+        <div class="ai-error-msg">\${pojmEscapeHtml(err.message)}</div>
         <div class="ai-error-hint">Provjeri internet vezu ili pokušaj kasnije.</div>
       </div>
     \`;
   }
 }
 
-function aiRenderFeedbackResult(fb){
+function summaryCriterionScore(criterion){
+  const score = criterion?.score;
+  return Number.isInteger(score) && score >= 0 && score <= 3 ? score : null;
+}
+
+function aiRenderFeedbackResult(fb, wordCount, hasSource){
   const resultEl = document.getElementById('ai-feedback-result');
   if(!resultEl) return;
   
-  const overallScore = parseFloat(fb.ocjena_procjena) || 0;
-  let scoreColor;
-  if(overallScore >= 4.5) scoreColor = 'var(--gold)';
-  else if(overallScore >= 3.5) scoreColor = 'var(--green)';
-  else if(overallScore >= 2.5) scoreColor = 'var(--blue)';
-  else if(overallScore >= 1.5) scoreColor = 'var(--bronze)';
-  else scoreColor = 'var(--red)';
-  
+  const scores = [fb.sadrzaj, fb.organizacija, fb.jezicna_tocnost].map(summaryCriterionScore);
+  const outOfRange = wordCount < 180 || wordCount > 275;
+  const noContent = hasSource && scores[0] === 0;
+  const canScore = hasSource && scores.every(score => score !== null) && !outOfRange && !noContent;
+  const overallScore = canScore ? 2 * scores.reduce((sum, score) => sum + score, 0) : '—';
+  let scoreLabel = 'procjena bodova / 18';
+  if(outOfRange) scoreLabel = 'izvan raspona za vrednovanje duljine';
+  else if(noContent) scoreLabel = 'procjena sadržaja: 0 bodova';
+  else if(!canScore) scoreLabel = 'procjena bodova nije dostupna';
+  const scoreColor = canScore ? 'var(--gold)' : 'var(--t2)';
+
   function renderCategory(catKey, catLabel, catIcon){
     const cat = fb[catKey];
     if(!cat) return '';
-    const catScore = parseFloat(cat.score) || 0;
-    let catColor;
-    if(catScore >= 4.5) catColor = 'var(--gold)';
-    else if(catScore >= 3.5) catColor = 'var(--green)';
-    else if(catScore >= 2.5) catColor = 'var(--blue)';
-    else if(catScore >= 1.5) catColor = 'var(--bronze)';
-    else catColor = 'var(--red)';
-    
+    const catScore = catKey === 'sadrzaj' && !hasSource ? null : summaryCriterionScore(cat);
+    const catColor = catScore === 3 ? 'var(--gold)' : 'var(--t2)';
+
     return \`
       <div class="ai-cat">
         <div class="ai-cat-header">
           <div class="ai-cat-name">\${catIcon} \${catLabel}</div>
-          <div class="ai-cat-score" style="color:\${catColor}">\${catScore.toFixed(1)} / 5</div>
+          <div class="ai-cat-score" style="color:\${catColor}">\${catScore ?? "—"} / 3</div>
         </div>
         \${cat.snage && cat.snage.length ? \`
           <div class="ai-cat-snage">
             <div class="ai-cat-label">✅ Snage</div>
-            <ul>\${cat.snage.map(s => \`<li>\${s}</li>\`).join('')}</ul>
+            <ul>\${cat.snage.map(s => \`<li>\${pojmEscapeHtml(s)}</li>\`).join('')}</ul>
           </div>
         \` : ''}
         \${cat.slabosti && cat.slabosti.length ? \`
           <div class="ai-cat-slabosti">
             <div class="ai-cat-label">⚠️ Slabosti</div>
-            <ul>\${cat.slabosti.map(s => \`<li>\${s}</li>\`).join('')}</ul>
+            <ul>\${cat.slabosti.map(s => \`<li>\${pojmEscapeHtml(s)}</li>\`).join('')}</ul>
           </div>
         \` : ''}
         \${cat.preporuka ? \`
           <div class="ai-cat-preporuka">
             <div class="ai-cat-label">💡 Preporuka</div>
-            <div>\${cat.preporuka}</div>
+            <div>\${pojmEscapeHtml(cat.preporuka)}</div>
           </div>
         \` : ''}
       </div>
@@ -13713,24 +13598,23 @@ function aiRenderFeedbackResult(fb){
     <div class="ai-result">
       <div class="ai-result-header">
         <div class="ai-result-score-wrap">
-          <div class="ai-result-score" style="color:\${scoreColor}">\${overallScore.toFixed(1)}</div>
-          <div class="ai-result-score-label">/ 5 procjena ocjene</div>
+          <div class="ai-result-score" style="color:\${scoreColor}">\${overallScore}</div>
+          <div class="ai-result-score-label">\${scoreLabel}</div>
         </div>
-        <div class="ai-result-summary">\${fb.ukupni_dojam || ''}</div>
+        <div class="ai-result-summary">\${pojmEscapeHtml(fb.ukupni_dojam || '')}</div>
       </div>
       
       \${fb.top_3_preporuke && fb.top_3_preporuke.length ? \`
         <div class="ai-top3">
           <div class="ai-top3-label">🎯 TOP 3 PRIORITETI ZA POBOLJŠANJE</div>
-          <ol>\${fb.top_3_preporuke.map(p => \`<li>\${p}</li>\`).join('')}</ol>
+          <ol>\${fb.top_3_preporuke.map(p => \`<li>\${pojmEscapeHtml(p)}</li>\`).join('')}</ol>
         </div>
       \` : ''}
       
       <div class="ai-categories">
-        \${renderCategory('vjernost', 'Vjernost originalu', '🎯')}
-        \${renderCategory('parafraza', 'Parafraziranje', '🔄')}
-        \${renderCategory('objektivnost', 'Objektivnost', '⚖️')}
-        \${renderCategory('stil', 'Stil i jezik', '✨')}
+        \${renderCategory('sadrzaj', 'Sadržaj', '🎯')}
+        \${renderCategory('organizacija', 'Organizacija teksta i stil', '🔄')}
+        \${renderCategory('jezicna_tocnost', 'Jezična točnost', '✨')}
       </div>
       
       <div class="ai-result-actions">
@@ -13770,7 +13654,7 @@ if(document.readyState === 'loading'){
 // ═══════════════════════════════════
 // SAŽETAK WORKSPACE — Tab 4 (H28)
 // 10 polaznih tekstova · split-screen
-// plagijat detektor · objektivnost check
+// provjera podudaranja · objektivnost check
 // ═══════════════════════════════════
 
 const SUMMARY_TEXTS = [
@@ -14145,7 +14029,7 @@ let sumState = {
   showOriginal: true,
   timerActive: false,
   timerStart: null,
-  timerDuration: 3600,
+  timerDuration: 4800,
   timerInterval: null,
   autoSaveInterval: null,
   plagiarismCheck: null,
@@ -14184,7 +14068,7 @@ function sumRenderTextBrowser(){
       <div class="sum-intro">
         <div class="sum-intro-icon">📝</div>
         <div class="sum-intro-title">Sažetak Workspace</div>
-        <div class="sum-intro-sub">10 polaznih tekstova · Plagijat detektor · Objektivnost check · Auto-save</div>
+        <div class="sum-intro-sub">10 polaznih tekstova · Provjera podudaranja · Objektivnost check · Auto-save</div>
       </div>
   \`;
   
@@ -14255,7 +14139,7 @@ function sumGetInProgress(){
             const parsed = JSON.parse(data);
             if(parsed.text && parsed.text.trim().length > 0){
               const wc = sumCountWords(parsed.text);
-              const status = wc < 200 ? \`\${200 - wc}r premalo\` : (wc > 250 ? \`+\${wc - 250}r previše\` : '✓ u rasponu');
+              const status = summaryLengthStatus(wc);
               inProgress.push({id, wordCount: wc, statusLabel: status});
             }
           } catch(e){}
@@ -14343,7 +14227,7 @@ function sumRenderWorkspace(textId){
           <div class="sum-counters">
             <div class="sum-counter">
               <span class="sum-counter-num" id="sum-counter-num">0</span>
-              <span class="sum-counter-target">/ 200–250 riječi</span>
+              <span class="sum-counter-target" id="sum-counter-target">Cilj: 200–250 riječi</span>
             </div>
             <div class="sum-counter sum-counter-comp">
               Kompresija: <span id="sum-comp-num">0%</span>
@@ -14359,7 +14243,7 @@ function sumRenderWorkspace(textId){
             <div class="sum-check sum-check-plagiarism" id="sum-plag-box">
               <div class="sum-check-header">
                 <span class="sum-check-icon">🚨</span>
-                <span class="sum-check-label">Plagijat detektor</span>
+                <span class="sum-check-label">Provjera podudaranja</span>
                 <span class="sum-check-status" id="sum-plag-status">—</span>
               </div>
               <div class="sum-check-body" id="sum-plag-body">Počni pisati za provjeru.</div>
@@ -14383,7 +14267,7 @@ function sumRenderWorkspace(textId){
           </div>
           
           <div class="sum-timer-row">
-            <span class="sum-timer-label">⏱ Timer (1h):</span>
+            <span class="sum-timer-label">⏱ Timer (80 min):</span>
             <span class="sum-timer-display" id="sum-timer-display">00:00</span>
             <button type="button" class="sum-timer-btn" id="sum-timer-toggle" onclick="sumToggleTimer()">▶ Start</button>
           </div>
@@ -14449,18 +14333,20 @@ function sumUpdateAll(){
   
   // Counter
   const numEl = document.getElementById('sum-counter-num');
+  const targetEl = document.getElementById('sum-counter-target');
+  if(targetEl) targetEl.textContent = wc ? summaryLengthStatus(wc) + ' · cilj: 200–250' : 'Cilj: 200–250 riječi';
   const fillEl = document.getElementById('sum-counter-bar-fill');
   if(numEl) numEl.textContent = wc;
   
   let color, fillPct;
   if(wc < 200){
-    color = 'var(--red)';
+    color = wc < 180 ? 'var(--red)' : 'var(--gold)';
     fillPct = (wc / 200) * 70;
   } else if(wc <= 250){
     color = 'var(--green)';
     fillPct = 70 + ((wc - 200) / 50) * 30;
   } else {
-    color = 'var(--gold)';
+    color = wc <= 275 ? 'var(--gold)' : 'var(--red)';
     fillPct = 100;
   }
   if(numEl) numEl.style.color = color;
@@ -14551,15 +14437,15 @@ function sumRunPlagiarismCheck(summaryText){
   if(plagPercent < 5){
     severity = 'safe';
     statusText = \`✓ \${plagPercent}%\`;
-    msgText = matches.length === 0 ? \`Nema kopiranih segmenata.\` : \`Sigurno: \${matches.length} kratkih preklapanja, sve u dopuštenim granicama.\`;
+    msgText = matches.length === 0 ? \`Nema podudaranja od pet uzastopnih riječi.\` : \`\${matches.length} kratkih preklapanja. Usporedi izraze s polaznim tekstom.\`;
   } else if(plagPercent < 15){
     severity = 'warning';
     statusText = \`⚠ \${plagPercent}%\`;
-    msgText = \`Detektirano \${matches.length} kopiranih segmenata. Parafraziraj ih svojim riječima.\`;
+    msgText = \`Detektirano \${matches.length} podudarnih segmenata. Preoblikuj prepisane misli.\`;
   } else {
     severity = 'severe';
     statusText = \`🚨 \${plagPercent}%\`;
-    msgText = \`Visok plagijat! \${matches.length} segmenta kopirano. Parafraziraj odmah.\`;
+    msgText = \`\${matches.length} podudarnih segmenata. Pregledaj preklapanja i preoblikuj prepisane misli.\`;
   }
   
   if(statusEl) statusEl.textContent = statusText;
@@ -14567,7 +14453,7 @@ function sumRunPlagiarismCheck(summaryText){
   
   if(bodyEl){
     let bodyHtml = \`<div class="sum-plag-msg">\${msgText}</div>\`;
-    if(matches.length > 0 && severity !== 'safe'){
+    if(matches.length > 0){
       bodyHtml += \`<div class="sum-plag-segments">\`;
       bodyHtml += matches.slice(0, 5).map(m => 
         \`<div class="sum-plag-seg">„\${m.ngram}" <span class="sum-plag-seg-len">(\${m.length} riječi)</span></div>\`
@@ -14732,7 +14618,7 @@ function sumCloseModel(){
   if(modal) modal.style.display = 'none';
 }
 
-// TIMER (1h optional)
+// TIMER (80 min)
 function sumToggleTimer(){
   if(sumState.timerActive){
     if(sumState.timerInterval){ clearInterval(sumState.timerInterval); sumState.timerInterval = null; }
@@ -14795,7 +14681,7 @@ function sumLoadTimer(){
     if(stored){
       const state = JSON.parse(stored);
       if(state.textId === sumState.currentTextId){
-        sumState.timerDuration = state.duration || 3600;
+        sumState.timerDuration = state.duration || 4800;
         sumState.timerStart = state.start;
         sumState.timerActive = state.active;
         if(sumState.timerActive){
@@ -15453,7 +15339,7 @@ function initSidebar(){
   items.forEach(function(item){
     var code = item.getAttribute('data-code');
     var isCurrent = code === currentCode;
-    var isPublished = PUBLISHED_CHAPTERS[code] === true;
+    var isPublished = item.classList.contains('sb-d') || PUBLISHED_CHAPTERS[code] === true;
     if(isCurrent){
       item.classList.add('active');
       item.setAttribute('aria-current','page');

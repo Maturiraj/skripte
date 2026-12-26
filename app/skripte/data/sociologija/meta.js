@@ -3,7 +3,7 @@
 // Prvi rok 2027. Ovo je jedino mjesto s datumom ispita.
 export const SOC_PRVI_ROK = { datum: '2027-06-04', tekst: '4. 6. 2027.' }
 
-export const SOC_NCVVO_KATALOG = 'https://www.ncvvo.hr/wp-content/uploads/2025/09/SOC-2026.pdf'
+export const SOC_NCVVO_KATALOG = 'https://www.ncvvo.hr/wp-content/uploads/2026/09/SOC-2027.pdf'
 
 const p = (broj, kategorija, naslov, opis) => ({
   id: `poglavlje-${String(broj).padStart(2, '0')}`, broj, kategorija, naslov, opis, implemented: true,

@@ -14,7 +14,8 @@
         "id": "H01-uvod",
         "q": "Zašto nije dovoljno reći da se Antigona samo buni protiv vlasti?",
         "a": "Ona zna za zabranu i kaznu, ali pokop smatra obvezom prema obitelji i bogovima. Pobuna je posljedica toga izbora. Za odgovor navedi obje obveze i objasni kojoj daje prednost.",
-        "kind": "Primjena"
+        "kind": "Primjena",
+        "hint": "Izdvoji jednu obvezu koju liku nameće vladar i jednu koju prepoznaje sama. Objasni kako odluka među njima pokreće sukob."
       },
       {
         "id": "HRV-D16-005",
@@ -27,30 +28,34 @@
       {
         "id": "H01-E1",
         "q": "Koji su likovi u prizoru i kako se njihov susret povezuje s motivom srdžbe na početku epa?",
-        "a": "U Homerovoj Ilijadi Prijam dolazi Ahileju po Hektorovo tijelo. Ahilej je u srdžbi zbog Patroklove smrti uskraćivao Hektoru dostojan pokop. Sjećanje na oca Peleja omogućuje mu da u neprijatelju vidi ožalošćena oca pa vraća tijelo. Time se mijenja njegov odnos prema protivniku, premda rat traje.",
+        "a": "U Homerovoj Ilijadi Prijam dolazi Ahileju po Hektorovo tijelo. Na početku se Ahilej srdi na Agamemnona jer mu oduzima Brizeidu. Nakon Patroklove smrti njegova se srdžba usmjerava na Hektora, kojemu uskraćuje dostojan pokop. Prijamova molba podsjeća ga na vlastitog oca Peleja. U neprijatelju prepoznaje ožalošćena oca pa mu vraća sinovo tijelo.",
         "text": 1,
-        "kind": "Prepoznaj djelo"
+        "kind": "Prepoznaj djelo",
+        "hint": "Poveži poginuloga, starca koji dolazi po njegovo tijelo i ratnika kojem se obraća. Objasni zašto starac u molbu uvodi i ratnikova oca."
       },
       {
         "id": "H01-E2",
         "q": "Zašto je nalog o premještanju postelje uspješniji dokaz identiteta od prepoznavanja po izgledu? Imenuj djelo i likove.",
         "a": "U Homerovoj Odiseji Penelopa iskušava Odiseja. Njegov prigovor otkriva da poznaje način na koji je načinio postelju oko masline. Povjerljivo znanje o zajedničkome domu potvrđuje identitet čak i kad izgled može zavarati. Prizor prepoznavanja tako zaključuje važan dio priče o povratku.",
         "text": 2,
-        "kind": "Prepoznaj djelo"
+        "kind": "Prepoznaj djelo",
+        "hint": "Zapitaj se što o postelji može znati tek netko tko poznaje njezinu izradu. Usporedi koliko takva pojedinost dokazuje, a koliko može dokazati izgled."
       },
       {
         "id": "H01-E3",
         "q": "Koji je to rimski ep? Usporedi cilj junakova putovanja s ciljem Odisejeva povratka.",
         "a": "U Vergilijevoj Eneidi Eneja iz Troje spašava oca Anhiza i sina Askanija. Slika triju naraštaja povezuje dužnost prema precima i odgovornost za potomstvo. Odisej se vraća na svoju Itaku, a Eneja putuje u Italiju kako bi ondje osigurao budućnost svojem narodu. Rim će osnovati tek njegovi potomci.",
         "text": 3,
-        "kind": "Prepoznaj djelo"
+        "kind": "Prepoznaj djelo",
+        "hint": "Najprije prepoznaj junaka prema onome koga spašava. Zatim uz svakoga od dvojice putnika zapiši odakle polazi, kamo ide i što ga ondje čeka."
       },
       {
         "id": "H01-E4",
         "q": "Koju novozavjetnu prispodobu prepoznaješ? Objasni kako izbor pomagača mijenja smisao pitanja o tome tko je bližnji.",
         "a": "U prispodobi o milosrdnom Samarijancu iz Evanđelja po Luki svećenik i levit prolaze pokraj ranjenika. Pomaže mu Samarijanac. Pripovijedanje usmjerava slušatelja na pitanje tko je postupio kao bližnji. Pripadnost zajednici sama ne jamči milosrđe, a konkretna pomoć pokazuje ga na djelu.",
         "text": 4,
-        "kind": "Prepoznaj djelo"
+        "kind": "Prepoznaj djelo",
+        "hint": "Usporedi postupak svakog prolaznika. Pri tumačenju pitanja o bližnjem odvagni što pripovijest otkriva izborom osobe koja se zaustavlja."
       }
     ]
   },
@@ -66,21 +71,24 @@
         "id": "H02-uvod",
         "q": "Možemo li proglasiti tekst pjesmom zato što je podijeljen u retke na kamenu?",
         "a": "Ne. Granice redaka mogu ovisiti o prostoru. Za zaključak o vrsti važniji su sadržaj, ustroj i funkcija svjedočenja. Razlikuj materijal, pismo i jezik.",
-        "kind": "Primjena"
+        "kind": "Primjena",
+        "hint": "Zamisli isti natpis prepisan u knjigu, s drukčijim prijelomom redaka. Koja bi ti obilježja i dalje pomogla odrediti njegovu vrstu?"
       },
       {
         "id": "H02-E5",
         "q": "Prepoznaj francuski srednjovjekovni ep. U čemu se razlikuju shvaćanja junaštva dvojice ratnika?",
         "a": "U Pjesni o Rolandu Roland povezuje čast s hrabrošću i odbijanjem uzmaka. Olivier smatra da je razborito zatražiti pomoć kako bi spasili ljude. Odgođeni poziv pokazuje cijenu Rolandova shvaćanja časti. To je primjer nacionalnoga epa u kojem se ispituju odanost vladaru i odgovornost prema suborcima.",
         "text": 0,
-        "kind": "Prepoznaj djelo"
+        "kind": "Prepoznaj djelo",
+        "hint": "Usporedi što svaki ratnik želi sačuvati odlukom o rogu. Zatim poveži trenutak poziva s posljedicama za ljude kojima zapovijedaju."
       },
       {
         "id": "H02-E6",
         "q": "Kako isti znak dobiva dvije suprotne funkcije? Odredi ep i objasni posljedicu izdaje.",
         "a": "U njemačkoj Pjesmi o Nibelunzima Kriemhilda otkriva Hagenu Siegfriedovu ranjivu točku. Za nju oznaka služi zaštiti, a Hagenu pokazuje kamo usmjeriti koplje. Ubojstvo pokreće Kriemhildinu osvetu. Razlika između namjere i učinka pojačava tragičnost njezina povjerenja.",
         "text": 1,
-        "kind": "Prepoznaj djelo"
+        "kind": "Prepoznaj djelo",
+        "hint": "Prati tko zna za ranjivo mjesto, tko traži da se ono označi i komu oznaka postaje korisna. Razdvoji namjeru osobe koja označuje mjesto od učinka oznake."
       }
     ]
   },
@@ -97,7 +105,8 @@
         "id": "H03-uvod",
         "q": "Kako obrat u znanju proizvodi komiku i nelagodu?",
         "a": "Publika zna da je pomlađivanje gluma pa prepoznaje dvostruko značenje obećanja. Stanac s rijeke Pive vjeruje u mogućnost pomlađivanja. Brijanje brade otkriva razliku između stvarne promjene i obećanog čuda.",
-        "kind": "Primjena"
+        "kind": "Primjena",
+        "hint": "Napravi dva kratka popisa. Zapiši što o pomlađivanju zna publika, a što zna Stanac. Zatim odaberi jedan trenutak u kojem razlika mijenja smisao prizora."
       },
       {
         "id": "HRV-18-001",
@@ -134,7 +143,8 @@
         "q": "Prepoznaj hrvatski ep i poveži biblijski predložak s dvjema značajkama Marulićeve obrade.",
         "a": "U Juditi Marka Marulića junakinja spašava Betuliju ubivši Holoferna. Radnja potječe iz starozavjetne Knjige o Juditi. Marulić priču oblikuje u šest pjevanja na hrvatskome jeziku, u dvostruko rimovanim dvanaestercima. Prigovor prvacima povezuje pouzdanje u Boga s osobnom inicijativom junakinje.",
         "text": 2,
-        "kind": "Prepoznaj djelo"
+        "kind": "Prepoznaj djelo",
+        "hint": "Najprije iz prizora izdvoji sukob koji prepoznaješ iz predloška. Zatim odaberi dvije provjerljive značajke načina na koji je priča oblikovana u hrvatskom epu."
       }
     ]
   },
@@ -150,7 +160,8 @@
         "id": "H04-uvod",
         "q": "Kako bi se promijenio učinak kad bi između krune i praha prošlo stoljeće?",
         "a": "Nestala bi naglost pada, premda bi ideja prolaznosti ostala. Sama suprotnost nije dovoljna za datiranje pjesme. Za razdoblje traži i drugi trag, primjerice zaokupljenost nestalnošću zemaljske slave.",
-        "kind": "Primjena"
+        "kind": "Primjena",
+        "hint": "Promijeni samo vremenske oznake u primjeru. Zatim usporedi osjećaj brzine i značenje prijelaza između dviju slika u objema verzijama."
       },
       {
         "id": "HRV-D15-014",
@@ -163,9 +174,10 @@
       {
         "id": "H04-E8",
         "q": "Koja slika povezuje uvodnu misao s povijesnom radnjom epa? Odredi autora, djelo i razdoblje.",
-        "a": "U baroknome epu Osman Ivana Gundulića kolo sreće prikazuje nestalnost svjetovne moći. Osmana II. nakon pohoda na Hoćim u pobuni svrgavaju i ubijaju janjičari. Suprotnost između vladareve nekadašnje moći i njegova pada razvija baroknu temu prolaznosti.",
+        "a": "U baroknome epu Osman Ivana Gundulića kolo sreće prikazuje nestalnost svjetovne moći. Nakon pohoda na Hoćim janjičarska pobuna dovodi do Osmanova svrgavanja, a Daut-paša naređuje njegovo smaknuće. Suprotnost između nekadašnje moći i pada mladog vladara razvija baroknu temu prolaznosti.",
         "text": 1,
-        "kind": "Prepoznaj djelo"
+        "kind": "Prepoznaj djelo",
+        "hint": "Usporedi uspon i pad iz uvodne misli sa sudbinom vladara. Potraži konkretnu sliku koja može prikazati oba smjera te navedi obilježje razdoblja."
       }
     ]
   },
@@ -180,7 +192,8 @@
         "id": "H05-uvod",
         "q": "Što bi u priči o propaloj žetvi postigla učiteljeva ponovljena tvrdnja da je sve najbolje uređeno?",
         "a": "Čitatelj uočava nesklad između opće tvrdnje i posljedica gladi. Ponavljanje čini učiteljevu sigurnost predmetom kritike. Razlikuj stav lika i učinak koji proizvodi priča.",
-        "kind": "Primjena"
+        "kind": "Primjena",
+        "hint": "Odvojeno zapiši što učitelj tvrdi i što ljudi doživljavaju nakon žetve. Objasni kako ponavljanje iste tvrdnje mijenja čitateljev odnos prema njoj."
       },
       {
         "id": "HRV-D16-001",
@@ -200,8 +213,9 @@
       {
         "id": "H06-uvod",
         "q": "Koji oblik otkriva da je opis povezan s odlukom govornika?",
-        "a": "Zamjenica „me” pokazuje kome je znak namijenjen, a glagol „odvraća” prirodi daje namjeru. Za vezu s romantizmom traži i naglašenu subjektivnost ili sukob pojedinca s okolinom.",
-        "kind": "Primjena"
+        "a": "Zamjenica „me” pokazuje koga grana odvraća. Glagol „odvraća” prikazuje granu kao da utječe na odluku govornika. Za vezu s romantizmom traži i naglašenu subjektivnost ili sukob pojedinca s okolinom.",
+        "kind": "Primjena",
+        "hint": "Podcrtaj riječ koja označuje govornika i glagol koji opisuje što grana čini. Usporedi taj odnos s prvim iskazom o vjetru."
       }
     ]
   },
@@ -218,7 +232,8 @@
         "id": "H07-uvod",
         "q": "Koji bi podatak oslabio tumačenje da junak prezire školu?",
         "a": "Činjenica da je knjigu prodao tek kad je zaprijetilo iseljenje. Zaključak o preziru tražio bi dodatne dokaze. Razlikuj objašnjenje postupka od moralnoga suda.",
-        "kind": "Primjena"
+        "kind": "Primjena",
+        "hint": "Složi događaje redom od prve prijetnje do prodaje knjige. Potraži okolnost koja nudi drugo objašnjenje iste odluke."
       },
       {
         "id": "HRV-18-003",
@@ -271,8 +286,9 @@
       {
         "id": "H08-uvod",
         "q": "Kako nastaje osjećaj otuđenja već u Gregorovim prvim brigama?",
-        "a": "Nakon preobrazbe misli na vlak, poslodavca i obveze. Društvena uloga toliko određuje njegovu sliku o sebi da potiskuje pitanje što mu se dogodilo. Preobrazba nije među šest izbora za esej 2026./27.",
-        "kind": "Primjena"
+        "a": "Gregor se najprije pita što mu se dogodilo. Ubrzo misli na vlak, poslodavca i posljedice kašnjenja. To što čak i nakon preobrazbe sebe promatra kroz zahtjeve posla može se čitati kao znak otuđenja.",
+        "kind": "Primjena",
+        "hint": "Izdvoji o čemu Gregor najprije brine. Usporedi njegov redoslijed briga s onim što bi čitatelj mogao očekivati od osobe u takvoj situaciji."
       },
       {
         "id": "HRV-D15-013",
@@ -303,7 +319,8 @@
         "id": "H09-uvod",
         "q": "Kako razlikovati pitanje kaznene odgovornosti i društvene osude?",
         "a": "Ubojstvo je predmet suđenja. Tužiteljevo isticanje ponašanja na pogrebu pokazuje kako društvo prosuđuje i odstupanje od očekivanih znakova žalosti. Ta razlika ne opravdava ubojstvo.",
-        "kind": "Primjena"
+        "kind": "Primjena",
+        "hint": "Napravi dva stupca. U prvi zapiši događaj zbog kojeg se Meursaultu sudi, a u drugi ponašanje kojim tužitelj pokušava prikazati njegov karakter."
       },
       {
         "id": "HRV-D15-015",
@@ -324,7 +341,8 @@
         "id": "H10-uvod",
         "q": "Zašto dva završetka mijenjaju ulogu čitatelja?",
         "a": "Čitatelj mora usporediti inačice i preispitati urednikovu tvrdnju da poznaje izvornik. Metatekstualnost prepoznajemo u komentaru o nastajanju teksta. Dva završetka sama ne određuju razdoblje.",
-        "kind": "Primjena"
+        "kind": "Primjena",
+        "hint": "Zamisli da urednik nudi samo jedan završetak. Koju provjeru moraš obaviti kad se pojavi i drugi? Objasni kako na tvoju odluku utječe izgubljeni list."
       }
     ]
   },
@@ -339,7 +357,8 @@
         "id": "H11-uvod",
         "q": "Zašto se sukob Dunda Maroja i Mara ne iscrpljuje u razlici godina?",
         "a": "Otac očekuje dobit od trgovine, a sin rasipa povjereni novac. Suprotne namjene novca pokreću radnju. Razlikuj autora Držića od lika koji iznosi vlastiti interes.",
-        "kind": "Primjena"
+        "kind": "Primjena",
+        "hint": "Prati isti iznos iz perspektive obojice. Koji je bio očev plan, a za što sin koristi novac? Poveži razliku s očevim dolaskom u Rim."
       },
       {
         "id": "HRV-D14-002",
@@ -373,8 +392,9 @@
       {
         "id": "H12-uvod",
         "q": "Što govori podatak da je djelo dovršeno 1501., a tiskano 1521.?",
-        "a": "Godina pisanja i godina prvotiska odgovaraju na različita pitanja. Za književnu interpretaciju poveži Juditinu vjeru s njezinim promišljenim odlaskom u neprijateljski tabor.",
-        "kind": "Primjena"
+        "a": "Rukopis je dovršen 1501., a prvotisak je objavljen 1521. Između tih događaja proteklo je dvadeset godina. Taj razmak ne daje podatak o tome koliko je dugo Marulić pisao djelo.",
+        "kind": "Primjena",
+        "hint": "Na vremenskoj crti odvoji završetak rukopisa od objave knjige. Izračunaj razmak i razmisli što bi bilo pogrešno tvrditi o tom razdoblju."
       }
     ]
   },
@@ -389,7 +409,8 @@
         "id": "H13-uvod",
         "q": "Kako rasplet nadilazi ljubavnu priču Miljenka i Dubravke?",
         "a": "Sprječavanjem namještenoga braka obnavlja se narušeni poredak. U alegorijskom čitanju sklad zajednice ovisi o otporu korupciji. Alegoriju potkrijepi postupkom sudaca i raspletom.",
-        "kind": "Primjena"
+        "kind": "Primjena",
+        "hint": "Usporedi tko bi trebao odlučivati prema običaju i što utječe na odluku sudaca. Čiji je interes ugrožen osim interesa zaljubljenih?"
       },
       {
         "id": "HRV-D14-003",
@@ -434,7 +455,8 @@
         "id": "H14-uvod",
         "q": "Kako naslov utječe na napetost ako već otkriva smrt?",
         "a": "Čitatelj prati kako nasilje stvara otpor i kako se mijenja odnos moći. Napetost proizlazi iz puta prema poznatom ishodu. Usporedi aginu moć na početku i nemoć u završnici.",
-        "kind": "Primjena"
+        "kind": "Primjena",
+        "hint": "Razdvoji dva čitateljska pitanja. Koje je riješeno već naslovom, a na koje možeš odgovoriti tek kad povežeš Agovanje, Harač i Kob?"
       },
       {
         "id": "HRV-D15-007",
@@ -465,7 +487,8 @@
         "id": "H15-uvod",
         "q": "Kako bi se čitanje promijenilo izostavljanjem uvodnog razgovora?",
         "a": "Ostala bi priča o talentu i društvenim zaprekama, ali bi oslabila rasprava o tome čiji život zaslužuje književnu obradu. Razlikuj okvir razgovora od umetnute životne priče.",
-        "kind": "Primjena"
+        "kind": "Primjena",
+        "hint": "Započni čitanje tek od Lovrine životne priče. Potom se vrati uvodnoj raspravi i izdvoji tvrdnju koju pripovjedač iskušava tim primjerom."
       },
       {
         "id": "HRV-D15-010",
@@ -495,8 +518,9 @@
       {
         "id": "H16-uvod",
         "q": "Zašto Leoneova optužba sama nije neutralna kronika obitelji?",
-        "a": "Leone sudjeluje u sukobu, a njegove prosudbe nose iskustvo gubitka. Usporedi reakciju drugoga lika s didaskalijom. Razlikuj izravni scenski podatak od tumačenja motiva.",
-        "kind": "Primjena"
+        "a": "Leone je sudionik obiteljskoga sukoba. Kad govori o smrti svoje majke, iznosi i vlastiti sud o krivnji drugih. Ignjat se toj prosudbi protivi. Činjenica da je majka umrla i tvrdnja o tome tko je za to odgovoran nemaju jednaku dokaznu vrijednost.",
+        "kind": "Primjena",
+        "hint": "Za jednu optužbu odredi tko govori, što može izravno znati i oko čega se s njime ne slaže drugi lik. Kako to utječe na pouzdanost iskaza?"
       },
       {
         "id": "HRV-18-002",
@@ -532,7 +556,8 @@
         "id": "H17-uvod",
         "q": "U dvama stihovima „Čekam kraj prozora / čekam kraj sata” odredi figuru položaja i objasni dojam.",
         "a": "Anafora ponavlja riječ na početku uzastopnih stihova. Ista se radnja vraća iako se predmet pažnje mijenja. Govornik kao da ne izlazi iz čekanja.",
-        "kind": "Primjena"
+        "kind": "Primjena",
+        "hint": "Označi što se u obama stihovima nalazi na istome mjestu. Zatim naglas pročitaj stihove i opiši kako taj raspored utječe na dojam o govorniku."
       }
     ]
   },
@@ -545,7 +570,8 @@
         "id": "H18-uvod",
         "q": "Kojim se redom povezuju završetci i kakav je odnos granice rečenice i stiha u drugoj polovici?",
         "a": "Sja i zna tvore par A, spi i ti par B. Rima je ukrštena ABAB. Misao „Sjena zna gdje si ti” traje kroz treći i četvrti stih. To je opkoračenje. Naziv strofe određuje broj stihova, a ne broj slogova.",
-        "kind": "Primjena"
+        "kind": "Primjena",
+        "hint": "Pročitaj samo završne riječi četiriju stihova i istim slovom označi one koje se rimuju. Zatim provjeri završava li započeta misao na kraju trećeg stiha."
       }
     ]
   },
@@ -558,7 +584,8 @@
         "id": "H19-uvod",
         "q": "Objasni promjenu u paru učenik – učenici. Kako bi se izravno obratio jednom učeniku?",
         "a": "U množini je provedena sibilarizacija k → c. Učeniku se obraćamo oblikom „učeniče” s palatalizacijom k → č. Navedi i padež i glasovnu promjenu ako su zatraženi.",
-        "kind": "Primjena"
+        "kind": "Primjena",
+        "hint": "Poravnaj polazni i množinski oblik pa označi glas koji se mijenja i glas koji slijedi. Potom izgovori rečenicu kojom bi se izravno obratio toj osobi."
       },
       {
         "id": "HRV-19-004",
@@ -588,7 +615,8 @@
         "id": "H20-uvod",
         "q": "Odredi padež i broj imenice u „S pismima se vratio kući”.",
         "a": "Instrumental množine. Prijedlog s i značenje pratnje pomažu u određivanju oblika. Nastavak -ima sam nije dovoljan jer je zajednički i dativu i lokativu množine.",
-        "kind": "Primjena"
+        "kind": "Primjena",
+        "hint": "Odredi govori li se o jednome predmetu ili o više njih. Potom pročitaj imenicu s prijedlogom i postavi pitanje na koje taj izraz odgovara uz glagol."
       },
       {
         "id": "HRV-19-002",
@@ -631,8 +659,9 @@
       {
         "id": "H21-uvod",
         "q": "Koju službu ima dio „da ćeš doći” u „Vjerujem da ćeš doći”?",
-        "a": "Riječ je o objektnoj surečenici. Zamijeni je riječju „to” uz glagol vjerujem u obliku „vjerujem u to”. Veznik da sam ne otkriva odnos. U rečenici „Došao sam da pomognem” iskazuje se namjera.",
-        "kind": "Primjena"
+        "a": "Zavisna surečenica ima službu objekta. Pitaj „U što vjerujem?” i zamijeni je prijedložnim izrazom „u to”. Sam veznik „da” nije dovoljan za odluku. U rečenici „Došao sam da pomognem” iskazuje se namjera.",
+        "kind": "Primjena",
+        "hint": "Označi predikat glavne surečenice. Od njega postavi pitanje kojim ćeš obuhvatiti cijeli izdvojeni dio pa prema tom odnosu odredi njegovu službu."
       },
       {
         "id": "HRV-D13-009",
@@ -661,7 +690,8 @@
         "id": "H22-uvod",
         "q": "Zamijeni riječ ključ u rečenici „Strpljenje je ključ uspjeha” i objasni što se gubi.",
         "a": "„Strpljenje je presudan uvjet uspjeha.” Osnovna poruka ostaje, a gubi se slika otvaranja prolaza. U zadatku sa zamjenom provjeri značenje, stil i gramatičku uklopljenost.",
-        "kind": "Primjena"
+        "kind": "Primjena",
+        "hint": "Najprije prepričaj osnovnu tvrdnju bez slikovite riječi. Zatim usporedi izvornu i svoju rečenicu te opiši što čitatelj u tvojoj verziji više ne može zamisliti."
       },
       {
         "id": "HRV-19-006",
@@ -709,7 +739,8 @@
         "id": "H23-uvod",
         "q": "Poredaj rječnik, glagoljski prvotisak i gramatiku. Koji primjer opisuje jezični sustav?",
         "a": "Misal 1483., rječnik 1595., gramatika 1604. Gramatika sustavno opisuje oblike i pravila. Rječnik okuplja riječi i njihove ekvivalente. Srednjovjekovnu hrvatsku pismenost poveži i s latinicom i ćirilicom.",
-        "kind": "Primjena"
+        "kind": "Primjena",
+        "hint": "Potraži u uvodu godinu za svaki od triju naslova i zapiši ih od najranijega. Zatim zamisli što bi u svakom od tih djela mogao pronaći čitatelj."
       },
       {
         "id": "HRV-19-008",
@@ -736,7 +767,8 @@
         "id": "H24-uvod",
         "q": "Kako bi u standardni jezik prenio „Kaj buš delal?” i zašto je prvi primjer kajkavski?",
         "a": "„Što ćeš raditi?” Kaj i oblik buš upućuju na kajkavski govor. Narječni izraz nije pogreška u dijalogu književnog lika. U standardnom preoblikovanju zadrži vrijeme, osobu i upitni oblik.",
-        "kind": "Primjena"
+        "kind": "Primjena",
+        "hint": "Preoblikuj cijelo pitanje i provjeri obraćaš li se istoj osobi u istome vremenu. U izvorniku potraži dva jezična traga koja podupiru izbor narječja."
       },
       {
         "id": "HRV-D13-016",
@@ -770,7 +802,8 @@
         "id": "H25-uvod",
         "q": "Ispravi „Posjetili smo muzej grada zagreba i dvije Zagrebačke škole.” Pretpostavi službeno ime muzeja.",
         "a": "„Posjetili smo Muzej grada Zagreba i dvije zagrebačke škole.” Veliko M započinje ime ustanove. Zagreba je oblik vlastitog imena, a zagrebačke je odnosni pridjev.",
-        "kind": "Primjena"
+        "kind": "Primjena",
+        "hint": "Odredi gdje počinje i završava službeno ime. Unutar njega potraži vlastito ime, a zatim provjeri ima li izraz o školama istu ulogu."
       }
     ]
   },
@@ -783,7 +816,8 @@
         "id": "H26-uvod",
         "q": "Dodaj znakove u „Ana kad vlak stigne javi se”.",
         "a": "„Ana, kad vlak stigne, javi se.” Prvi zarez izdvaja vokativ, drugi završava vremensku surečenicu u inverziji. Izgovorna stanka može pomoći pri čitanju, ali obrazloženje veži uz sintaksu.",
-        "kind": "Primjena"
+        "kind": "Primjena",
+        "hint": "Najprije izdvoji izravno obraćanje pa pronađi predikate. Utvrdi koji dio iskazuje vrijeme, gdje mu je granica i kako završava cijeli iskaz."
       },
       {
         "id": "HRV-19-001",
@@ -823,7 +857,8 @@
         "id": "H27-uvod",
         "q": "Kako u Hamletu izvedba pred dvorom služi provjeri istine? Sastavi tezu i dva koraka argumentacije.",
         "a": "Hamlet pretvara sumnju u pokušaj provjere. Duhova optužba traži neovisan znak pa Hamlet priređuje prizor nalik ubojstvu. Klaudijev prekid predstave Hamlet tumači kao potvrdu. Reakcija je za njega uvjerljiva, ali nije javno priznanje. Pri doradi provjeri pet sastavnica, svaku do 3 boda uz ponder 2, ukupno 30. Prag tolerancije od 396 riječi nije cilj.",
-        "kind": "Primjena"
+        "kind": "Primjena",
+        "hint": "Prisjeti se što Hamlet zna prije predstave i što opaža tijekom nje. Za svaki korak argumentacije poveži njegov postupak ili opažanje s polaznim pitanjem."
       },
       {
         "id": "HRV-21-001",
@@ -1070,8 +1105,9 @@
       {
         "id": "H28-uvod",
         "q": "U članku autorica zagovara još mjesec dana pokusa jer se broj dolazaka povećao, ali počela su i natjecanja. Zašto rečenica „Pokus je sigurno uspio” nije dobra sažeta verzija?",
-        "a": "Uklanja ogradu i pretvara moguću vezu u dokaz. Bolje je „Autorica predlaže nastavak praćenja jer na veći broj dolazaka mogu utjecati i natjecanja.” To je ogled jedne rečenice. Tolerancija 180–275 riječi ne mijenja zadani raspon cjelovitog sažetka.",
-        "kind": "Primjena"
+        "a": "Riječ „sigurno” uklanja autoričinu ogradu i pretvara moguću vezu u dokaz. Primjer sažete rečenice glasi „Autorica predlaže da pokus traje još mjesec dana jer su na porast broja dolazaka mogla utjecati i natjecanja.” Tako su očuvani prijedlog, trajanje i razlog za oprez.",
+        "kind": "Primjena",
+        "hint": "Odvojeno zapiši što je zabilježeno, što autorica predlaže i koje se okolnosti još spominju. Usporedi koliko su te tvrdnje sigurne s tvrdnjom u zadatku."
       },
       {
         "id": "HRV-20-001",
@@ -1166,7 +1202,8 @@
         "id": "H29-uvod",
         "q": "Zašto nije dovoljno reći da se u Cvijetu sa raskršća i Camau ljubav završava nesretno?",
         "a": "U prvoj noveli odlazak čuva Solusovu slobodu i prekida moguću vezu. U drugoj Petar telegramom upozorava Foresta, ali potom tvrdi da se prevario. Papiga ponavlja riječi ljubavnika i razotkriva ih upravo kad se čini da je opasnost prošla. Usporedi uzroke ishoda i ulogu simbola, zatim odaberi prizor iz svake novele.",
-        "kind": "Primjena"
+        "kind": "Primjena",
+        "hint": "U svakoj noveli odaberi prizor koji neposredno prethodi raspletu. Usporedi što pokreće završetak i koliki utjecaj na ishod imaju pojedini likovi."
       },
       {
         "id": "HRV-D15-006",
@@ -1206,7 +1243,8 @@
         "id": "H30-uvod",
         "q": "Kako pokazati da raspored stiha pridonosi značenju i kada nema pravilne rime?",
         "a": "U svojem izdanju označi prijelom i pročitaj isti iskaz kao prozu. Objasni koja je riječ u stihu izdvojena i kako stanka mijenja naglasak. U Opomeni poveži upozorenje s odnosom čovjekove malenkosti i zvijezda. Izbjegni poistovjećivanje glasa pjesme i biografskog autora.",
-        "kind": "Primjena"
+        "kind": "Primjena",
+        "hint": "U svojem izdanju odaberi jedan prijelom stiha i iskušaj čitanje s njim i bez njega. Poslušaj što se događa s naglaskom pa ga poveži s mišlju pjesme."
       },
       {
         "id": "HRV-D15-011",
@@ -1252,7 +1290,8 @@
         "id": "H31-uvod",
         "q": "Za koliko je posto porastao broj posjeta? Koliki je udio kasnih posjeta u listopadu? Dokazuje li to da je knjižnica dobila 40 novih korisnika?",
         "a": "Porast iznosi (120 − 80) / 80 = 50 %. Udio je 40 / 120, približno 33,3 %. Ponavljani posjeti iste osobe ulaze u zbroj. Za zaključak o novim korisnicima trebaju zasebni podatci. Za procjenu uzroka usporedi i druge promjene u listopadu.",
-        "kind": "Primjena"
+        "kind": "Primjena",
+        "hint": "Za porast utvrdi s kojim početnim brojem uspoređuješ promjenu. Za udio odredi odgovarajuću cjelinu, a za zaključak provjeri što se uopće brojilo."
       },
       {
         "id": "HRV-17-001",
@@ -1514,49 +1553,56 @@
         "q": "Koja je odluka predložena u A i komu je prijedlog upućen?",
         "a": "Vijeću je upućen prijedlog da zadrži novi polazak srijedom i provede dvomjesečni pokus četvrtkom. Iz pisma se vidi kome je zahtjev upućen. Tko ima formalnu ovlast ne može se dokazati samo pismom.",
         "text": 5,
-        "kind": "Čitanje s dokazima"
+        "kind": "Čitanje s dokazima",
+        "hint": "Pogledaj naslov i završnu rečenicu pisma. U zahtjevu odvoji što učenica želi zadržati od onoga što želi iskušati."
       },
       {
         "id": "H31-B2",
         "q": "Što se može očitati izravno, a što izračunati? Navedi prosječan broj ulazaka u dodatni autobus i promjenu ukupnoga prosjeka u postotcima.",
         "a": "Broj 22 očitava se iz stupca 14.20. Razlika ukupnih prosjeka je deset, a promjena 10 / 80 × 100 = 12,5 %. Nova linija može preuzeti dio putnika drugih autobusa.",
         "text": 5,
-        "kind": "Čitanje s dokazima"
+        "kind": "Čitanje s dokazima",
+        "hint": "Za prvi podatak pronađi presjek mjeseca i polaska. Za postotnu promjenu usporedi ukupne prosjeke i razliku podijeli početnom vrijednošću."
       },
       {
         "id": "H31-B3",
-        "q": "Razvrstaj tvrdnje „Broj ulazaka u 15 sati pao je za deset” i „Čekanje je nepravedno”.",
+        "q": "Razvrstaj tvrdnje „Prosječan broj ulazaka u autobus koji polazi u 15 sati pao je za deset” i „Čekanje je nepravedno”.",
         "a": "Prva je tvrdnja provjerljiva usporedbom 48 i 38. Druga vrednuje situaciju i tražila bi kriterij pravednosti.",
         "text": 5,
-        "kind": "Čitanje s dokazima"
+        "kind": "Čitanje s dokazima",
+        "hint": "Pokušaj za svaku tvrdnju pronaći dokaz u tablici. Ako nedostaje mjerilo prema kojem bi se tvrdnja mogla provjeriti, navedi što bi trebalo odrediti."
       },
       {
         "id": "H31-B4",
         "q": "Objasni što se postiže pitanjem u pretposljednjoj rečenici pisma. Usporedi ga s posljednjom rečenicom bilješke.",
         "a": "Retoričko pitanje navodi vijećnike da se poistovjete s učenicima. Prijevoznik koristi izjavu o budućem postupku i odgađa odluku. Razlika u tonu odgovara različitim namjenama.",
         "text": 5,
-        "kind": "Čitanje s dokazima"
+        "kind": "Čitanje s dokazima",
+        "hint": "Pročitaj pitanje kao da si član vijeća, a završnu izjavu kao da si putnik. Usporedi kakvu reakciju učenica želi izazvati i što prijevoznik najavljuje."
       },
       {
         "id": "H31-B5",
         "q": "Učenica započinje osobnim iskustvom. Kako bi se promijenila uvjerljivost da je započela tablicom?",
         "a": "Osobni uvod objašnjava tri minute koje učenici ne mogu nadoknaditi. Tablica bi odmah pokazala veličinu promjene, ali prešutjela zašto učenici propuštaju autobus. Prihvatljiv je i drugačiji sud potkrijepljen značajkom obaju tekstova.",
         "text": 5,
-        "kind": "Čitanje s dokazima"
+        "kind": "Čitanje s dokazima",
+        "hint": "Zamisli da prvo vidiš brojke pa tek onda pročitaš prve dvije rečenice pisma. Navedi što ti svaki početak odmah govori o problemu."
       },
       {
         "id": "H31-B6",
         "q": "Dokazuje li bilješka da su upravo 22 učenika zbog nove linije počela putovati autobusom? Predloži provjeru.",
         "a": "Ne. Ulasci ne otkrivaju jesu li putnici učenici ili novi korisnici. Staza je bila zatvorena. Usporediti jednake nastavne dane nakon otvaranja staze i anonimno ispitati kako su putnici ranije dolazili.",
         "text": 5,
-        "kind": "Čitanje s dokazima"
+        "kind": "Čitanje s dokazima",
+        "hint": "U bilješci podcrtaj što se broji, što se ne bilježi i što se promijenilo u prosincu. Predloži prikupljanje podataka koje bi pomoglo razlučiti te okolnosti."
       },
       {
         "id": "H31-B7",
         "q": "Koji podatak iz B izravno objašnjava zašto nije opravdano istu procjenu odmah primijeniti na četvrtak?",
         "a": "Brojane su samo srijede. Uzorak ne obuhvaća četvrtak, za koji mogu vrijediti drugi rasporedi nastave.",
         "text": 5,
-        "kind": "Čitanje s dokazima"
+        "kind": "Čitanje s dokazima",
+        "hint": "Potraži u prvoj rečenici bilješke kada je provedeno brojanje. Usporedi te uvjete s danom o kojem vijeće treba odlučiti."
       }
     ]
   },
@@ -1583,7 +1629,8 @@
         "id": "H32-uvod",
         "q": "Je li otac u pismu zabranio odlazak? Što se može zaključiti iz kovčega i karte, a što se ne može pouzdano znati?",
         "a": "Zabrana je očekivanje djevojke. Kovčeg podupire tumačenje da otac prihvaća odlazak, a povratna karta da predviđa mogućnost povratka. Iz toga se ne može sa sigurnošću zaključiti zašto je šutio. U punoj verziji ispod odredi i pripovjednu osobu te objasni završnu metaforu.",
-        "kind": "Primjena"
+        "kind": "Primjena",
+        "hint": "Podijeli podatke na ono što djevojka očekuje i što se doista događa. Zatim provjeri što pojedinosti podupiru, a što bi o ocu morao pretpostaviti."
       },
       {
         "id": "HRV-15-001",
@@ -1813,42 +1860,48 @@
         "q": "Tko govori, a čiju odluku saznajemo preko poruke? Može li pripovjedačica sigurno znati sve sestrine motive?",
         "a": "Prvo lice pripada sestri koja naručuje ključeve. O preseljenju druge sestre čitamo posredovanjem poruke. Pripovjedačica vlastito sjećanje umeće u ono što sestra nije napisala.",
         "text": 10,
-        "kind": "Čitanje s dokazima"
+        "kind": "Čitanje s dokazima",
+        "hint": "Označi tko govori u prvom licu. Odvoji ono što je pripovjedačica pročitala u poruci od onoga što je dodala iz vlastitog sjećanja."
       },
       {
         "id": "H32-B2",
         "q": "Poredaj svađu, izradu ključa, nalazak poruke i pisanje molbe. Gdje nastaje povratak u prošlost?",
         "a": "Svađa, poruka, izrada ključa, molba. Majstorovo pitanje prekida se povratkom na „Jučer”, a unutar toga sjećanja pripovijeda se o još ranijoj svađi.",
         "text": 10,
-        "kind": "Čitanje s dokazima"
+        "kind": "Čitanje s dokazima",
+        "hint": "Pronađi vremenske oznake i nacrtaj crtu stvarnog redoslijeda. Zatim provjeri na kojem se mjestu pripovijedanje odvaja od prizora s majstorom."
       },
       {
         "id": "H32-B3",
         "q": "Objasni kako isti izraz u pitanju majstora i odgovoru pripovjedačice dobiva dva moguća značenja.",
         "a": "Majstor može misliti na praktičnu rezervu. Za pripovjedačicu drugi primjerak otvara mogućnost povratka sestre. Ponavljanje skriva ono što još ne uspijeva izreći.",
         "text": 10,
-        "kind": "Čitanje s dokazima"
+        "kind": "Čitanje s dokazima",
+        "hint": "Usporedi što zna majstor u trenutku pitanja i što o sestrama čitatelj dozna prije odgovora. Kako to mijenja ono na što se izraz može odnositi?"
       },
       {
         "id": "H32-B4",
         "q": "Na koga se odnosi zamjenica „joj” u rečenici o dodavanju dviju riječi? Objasni razlikuje li se njezin referent od onoga u rečenici o svađi.",
         "a": "U „kako joj dodati” najbliži je smisleni referent zapovijed. U „sam joj tjedan dana ranije u svađi rekla” riječ je o sestri. Oba su oblika dativ ženskoga roda pa odluku donosi kontekst.",
         "text": 10,
-        "kind": "Čitanje s dokazima"
+        "kind": "Čitanje s dokazima",
+        "hint": "Zamijeni „joj” u svakoj rečenici punom imenicom. Provjeri komu se nešto može reći i čemu se mogu dodati riječi u opisanim prizorima."
       },
       {
         "id": "H32-B5",
         "q": "Koju promjenu odnosa otkriva precrtavanje? Zašto je važno što sestrin odgovor izostaje?",
         "a": "Zahtjev za predmetom pretvara se u molbu osobi. Završetak potvrđuje promjenu pripovjedačice, a pomirenje ostaje neizvjesno.",
         "text": 10,
-        "kind": "Čitanje s dokazima"
+        "kind": "Čitanje s dokazima",
+        "hint": "Usporedi prvu i završnu poruku. Što se njima očekuje od iste osobe? Odvoji ono što pripovjedačica učini od onoga što čitatelj tek može očekivati."
       },
       {
         "id": "H32-B6",
-        "q": "Usporedi motiv ključa s povratnom kartom iz prvoga književnog ulomka. Potkrijepi usporedbu jednim postupkom iz svakoga teksta.",
-        "a": "Otac u pismo stavlja kartu, a sestra u omotnicu ključ. Oba predmeta omogućuju povratak. U drugom se tekstu želja dodatno izgovara molbom. Prihvatiti i drukčiju usporedbu ako obuhvaća oba prizora.",
+        "q": "Usporedi ključ u ulomku Rezervni ključ s povratnom kartom u ulomku Na peronu. Potkrijepi usporedbu jednim postupkom iz svakoga teksta.",
+        "a": "U ulomku Rezervni ključ pripovjedačica stavlja ključ u omotnicu i preoblikuje poruku u molbu sestri da se vrati. U ulomku Na peronu otac gura pismo pod vrata, a iz omotnice poslije ispada povratna karta. Oba predmeta otvaraju mogućnost povratka. Sestra želju izriče, a otac je pokazuje bez izravne molbe.",
         "text": 11,
-        "kind": "Čitanje s dokazima"
+        "kind": "Čitanje s dokazima",
+        "hint": "U svakom ulomku izdvoji predmet iz omotnice i postupak osobe koja ga šalje. Iz tih postupaka izvedi što predmet omogućuje primatelju i što govori o odnosu."
       }
     ]
   }

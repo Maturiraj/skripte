@@ -203,25 +203,55 @@ export const SKRIPTE = [
     name: "Fizika",
     sym: "⚡",
     color: "#fbbf24",
+    // Jedna razina i raspored tema prema NCVVO ispitnom katalogu za 2026./2027.
+    // Puni sadržaj je u data/fiz/, a usklađenost provjerava __tests__/skripte/fizika.test.jsx.
     razine: [
       {
-        id: "V",
-        label: "Viša razina",
+        id: "J",
+        label: "Jedinstvena razina",
         poglavlja: [
-          { naziv: "Mehanika", teme: ["Kinematika", "Newtonovi zakoni", "Rad i energija", "Zakoni očuvanja"] },
-          { naziv: "Termodinamika", teme: ["Toplina i temperatura", "Idealni plin", "Zakoni termodinamike"] },
-          { naziv: "Valovi i optika", teme: ["Mehanički valovi", "Zvuk", "Elektromagnetski valovi", "Optika"] },
-          { naziv: "Elektromagnetizam", teme: ["Elektrostatika", "Struja i otpor", "Magnetsko polje"] },
-          { naziv: "Moderna fizika", teme: ["Fotoelektrični efekt", "Atomski modeli", "Nuklearna fizika"] },
-        ],
-      },
-      {
-        id: "O",
-        label: "Osnovna razina",
-        poglavlja: [
-          { naziv: "Mehanika (osnove)", teme: ["Gibanje", "Sile i Newton", "Energija"] },
-          { naziv: "Elektricitet", teme: ["Električna struja", "Električni krug", "Ohmov zakon"] },
-          { naziv: "Valovi (osnove)", teme: ["Valni fenomeni", "Lom i odbijanje"] },
+          // ISPIT I ALATI
+          { id: "kako-izgleda-ispit", naziv: "Kako izgleda ispit iz fizike", teme: ["Struktura ispita", "Bodovanje", "Pribor"] },
+          { id: "velicine-jedinice-vektori", naziv: "Veličine, jedinice i vektori", teme: ["SI jedinice", "Prefiksi", "Vektori"] },
+          { id: "mjerenja-i-grafovi", naziv: "Mjerenja, pogreške i grafovi", teme: ["Pogreška mjerenja", "Nagib grafa", "Kontrola varijabli"] },
+          // MEHANIKA
+          { id: "pravocrtno-gibanje", naziv: "Pravocrtno gibanje", teme: ["Put i pomak", "Akceleracija", "v,t graf"] },
+          { id: "newtonovi-zakoni", naziv: "Newtonovi zakoni i sile", teme: ["Dijagram sila", "Trenje", "Kosina", "Elastična sila"] },
+          { id: "slobodni-pad-i-hitci", naziv: "Slobodni pad i hitci", teme: ["Slobodni pad", "Vertikalni hitac", "Horizontalni hitac"] },
+          { id: "kolicina-gibanja", naziv: "Impuls sile i količina gibanja", teme: ["Impuls sile", "Zakon očuvanja", "Sudari"] },
+          { id: "rad-energija-snaga", naziv: "Rad, energija i snaga", teme: ["Rad", "Zakon očuvanja energije", "Snaga i korisnost"] },
+          { id: "kruzno-gibanje", naziv: "Jednoliko kružno gibanje", teme: ["Period i frekvencija", "Centripetalna sila"] },
+          { id: "gravitacija-i-sateliti", naziv: "Gravitacija i sateliti", teme: ["Newtonov zakon gravitacije", "Sateliti"] },
+          { id: "statika-fluida", naziv: "Statika fluida", teme: ["Hidrostatski tlak", "Hidraulika", "Uzgon"] },
+          { id: "dinamika-fluida", naziv: "Dinamika fluida", teme: ["Jednadžba kontinuiteta", "Bernoullijeva jednadžba"] },
+          // TERMODINAMIKA
+          { id: "cesticna-grada-i-sirenje", naziv: "Čestična građa tvari i toplinsko širenje", teme: ["Agregacijska stanja", "Brownovo gibanje", "Toplinsko širenje"] },
+          { id: "idealni-plin", naziv: "Idealni plin", teme: ["Plinski zakoni", "Jednadžba stanja", "Molekulsko-kinetički model"] },
+          { id: "toplina-i-agregacijska-stanja", naziv: "Toplina i promjene agregacijskih stanja", teme: ["Specifični toplinski kapacitet", "Latentna toplina", "Miješanje"] },
+          { id: "termodinamicki-procesi", naziv: "I. zakon termodinamike i toplinski strojevi", teme: ["I. zakon termodinamike", "Kružni procesi", "Toplinski strojevi"] },
+          // ELEKTROMAGNETIZAM
+          { id: "naboj-i-coulombov-zakon", naziv: "Električni naboj i Coulombov zakon", teme: ["Elektriziranje", "Coulombov zakon"] },
+          { id: "elektricno-polje-i-napon", naziv: "Električno polje, potencijal i napon", teme: ["Električno polje", "Potencijal i napon", "Gibanje čestice u polju"] },
+          { id: "kondenzatori", naziv: "Kondenzatori", teme: ["Kapacitet", "Dielektrik", "Energija kondenzatora"] },
+          { id: "strujni-krugovi", naziv: "Električna struja i strujni krugovi", teme: ["Ohmov zakon", "Spojevi otpornika", "Unutarnji otpor", "Snaga"] },
+          { id: "magnetsko-polje", naziv: "Magnetsko polje", teme: ["Trajni magneti", "Ravni vodič", "Zavojnica"] },
+          { id: "lorentzova-i-amperova-sila", naziv: "Lorentzova i Amperova sila", teme: ["Amperova sila", "Lorentzova sila", "Paralelni vodiči"] },
+          { id: "elektromagnetska-indukcija", naziv: "Elektromagnetska indukcija", teme: ["Magnetski tok", "Faradayev zakon", "Lenzovo pravilo"] },
+          { id: "izmjenicna-struja-i-transformator", naziv: "Izmjenična struja i transformator", teme: ["Generator i elektromotor", "Impedancija", "Transformator"] },
+          // TITRANJE, VALOVI I OPTIKA
+          { id: "harmonijsko-titranje", naziv: "Harmonijsko titranje", teme: ["Opruga", "Matematičko njihalo", "LC krug", "Energija titranja"] },
+          { id: "mehanicki-valovi", naziv: "Mehanički valovi", teme: ["Jednadžba vala", "Odbijanje i lom", "Interferencija"] },
+          { id: "zvuk-i-stojni-valovi", naziv: "Zvuk, stojni valovi i Dopplerov efekt", teme: ["Razina zvuka", "Stojni valovi", "Dopplerov efekt"] },
+          { id: "geometrijska-optika", naziv: "Geometrijska optika", teme: ["Odbijanje i lom", "Totalna refleksija", "Leće"] },
+          { id: "valna-optika", naziv: "Valna priroda svjetlosti", teme: ["Youngov pokus", "Optička rešetka", "Polarizacija"] },
+          { id: "elektromagnetski-valovi", naziv: "Elektromagnetski valovi i spektar", teme: ["Nastanak valova", "Elektromagnetski spektar"] },
+          // MODERNA FIZIKA
+          { id: "specijalna-relativnost", naziv: "Specijalna teorija relativnosti", teme: ["Dilatacija vremena", "Kontrakcija duljine", "Relativistička energija"] },
+          { id: "fotoefekt-i-valno-cesticni-model", naziv: "Fotoelektrični efekt i valno-čestični model", teme: ["Fotoelektrični efekt", "Izlazni rad", "De Broglieva valna duljina"] },
+          { id: "model-atoma-i-spektri", naziv: "Model atoma i energijski spektri", teme: ["Rutherfordov pokus", "Bohrov model", "Linijski spektri"] },
+          { id: "jezgra-i-nuklearne-reakcije", naziv: "Atomska jezgra i nuklearne reakcije", teme: ["Defekt mase", "Fisija", "Fuzija"] },
+          { id: "radioaktivnost", naziv: "Radioaktivni raspad i zračenje", teme: ["Vrste raspada", "Vrijeme poluraspada", "Aktivnost", "Učinci zračenja"] },
+          { id: "svemir", naziv: "Nastanak i struktura svemira", teme: ["Veliki prasak", "Crveni pomak", "Struktura svemira"] },
         ],
       },
     ],

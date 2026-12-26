@@ -1,14 +1,14 @@
-// S08 · uvoz_sociologije.py
-export const sociologijaS08Html = `<!DOCTYPE html>
+// Izrađeno iz Maturiraj_Sociologija_S08_v18.html (scripts/skripta-prompts/sociologija-emit.mjs). Ne uređuj ručno.
 
+export default `<!DOCTYPE html>
 <html lang="hr">
-<head><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
-<meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Maturiraj.hr — Sociologija · S08 · Obitelj i brak</title>
-
-
-
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;500;700&family=Outfit:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
 <style>
 @media print{body{background:#fff!important;color:#111!important}body::before,body::after,.sidebar,.sb-hamburger,.sb-overlay,.tabs-wrap,.nav-row,.hero,.scroll-top,.confetti-piece{display:none!important}.shell{display:block!important}.main{width:100%!important}.content-wrap{padding:0!important;animation:none!important}.layer{display:none!important}.layer.print-target{display:block!important}.box-20{background:#f8f6f0!important;border:2px solid #DAA520!important;padding:20px!important}.print-header{display:block!important;text-align:center;margin-bottom:20px;padding-bottom:14px;border-bottom:2px solid #DAA520}.print-header h1{font-family:'Outfit',sans-serif;font-size:22px;color:#8B6914}.print-header p{font-family:'Lora',serif;font-size:12px;color:#666}.no-print{display:none!important}}
 :root{--bg:#0C0A04;--sur:#141008;--ele:#1C160A;--card:#221A0B;--hov:#2E2210;--inp:#141008;--bd:rgba(218,165,32,.10);--bdm:rgba(218,165,32,.18);--bdl:rgba(218,165,32,.32);--amber:#DAA520;--amber-l:#F0C040;--amber-d:#8B6914;--bd-am:rgba(218,165,32,.26);--dim-am:rgba(218,165,32,.09);--glow-am:rgba(218,165,32,.045);--honey:#E8B830;--bd-ho:rgba(232,184,48,.24);--dim-ho:rgba(232,184,48,.09);--cream:#D4C088;--bd-cr:rgba(212,192,136,.22);--dim-cr:rgba(212,192,136,.07);--violet:#7C5CBF;--bd-v:rgba(124,92,191,.22);--dim-v:rgba(124,92,191,.09);--red:#C0392B;--bd-r:rgba(192,57,43,.22);--dim-r:rgba(192,57,43,.10);--green:#27AE60;--bd-g:rgba(39,174,96,.22);--dim-g:rgba(39,174,96,.09);--blue:#2980B9;--bd-b:rgba(41,128,185,.22);--dim-b:rgba(41,128,185,.10);--t1:#F0E0B0;--t2:#A89860;--t3:#5A4828;--t4:#3A2810;--font:'Space Grotesk',system-ui,sans-serif;--serif:'Lora',Georgia,serif;--display:'Outfit',sans-serif;--mono:'JetBrains Mono',monospace;--r1:4px;--r2:8px;--r3:12px;--r4:16px;--r5:24px;--sb:258px}
@@ -239,601 +239,693 @@ body::after{content:'';position:fixed;inset:0;background:radial-gradient(ellipse
 .drill-prog{font-family:var(--mono);font-size:10px;color:var(--t3)}
 /* ══ END RESTORED ══ */
 </style>
-<style>@media(max-width:720px){.tabs-wrap{padding-left:58px!important}.sb-hamburger{top:5px;left:8px}.main{min-width:0}.sec-hdr,.slbl,.bc{flex-wrap:wrap}.sec-badge,.slbl,.bc span{min-width:0;max-width:100%;white-space:normal!important;line-height:1.55}.read-time{flex-shrink:0}.scroll-hint{max-width:100%;overflow-x:auto}}.cp-item{scroll-margin-top:85px}.nav-row{flex-wrap:wrap;gap:8px}.nav-row .nb{white-space:normal}.sb-item{line-height:1.5}body{overflow-wrap:anywhere}</style></head>
+<style>@media(max-width:560px){.sec-badge,.read-time{white-space:normal;min-width:0;flex-shrink:1}}</style>
+</head>
 <body>
 <div class="shell">
 <div class="sb-hamburger" onclick="toggleSidebar()"><span></span><span></span><span></span></div>
 <div class="sb-overlay" id="overlay" onclick="closeSidebar()"></div>
 <nav class="sidebar" id="sidebar">
-<div class="sb-brand"><div class="sb-logo">🏛</div><div><div class="sb-name">Maturiraj.hr</div><div class="sb-sub">sociologija</div></div></div>
-<div class="sb-prog-wrap"><div class="sb-prog-label"><span>napredak</span><span id="prog-pct">0%</span></div><div class="sb-prog-track"><div class="sb-prog-bar" id="prog-bar" style="width:0%"></div></div></div>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-<div style="padding:10px 14px;margin-top:auto"></div>
-<a class="sb-item" href="#" onclick="goSoc(1);return false">S01 · Sociološka imaginacija</a><a class="sb-item" href="#" onclick="goSoc(2);return false">S02 · Metode istraživanja</a><a class="sb-item" href="#" onclick="goSoc(3);return false">S03 · Razvoj društava</a><a class="sb-item" href="#" onclick="goSoc(4);return false">S04 · Kultura i devijantnost</a><a class="sb-item" href="#" onclick="goSoc(5);return false">S05 · Socijalizacija i identitet</a><a class="sb-item" href="#" onclick="goSoc(6);return false">S06 · Stratifikacija i pokretljivost</a><a class="sb-item" href="#" onclick="goSoc(7);return false">S07 · Siromaštvo i isključenost</a><a class="sb-item active" href="#" onclick="goSoc(8);return false">S08 · Obitelj i brak</a><a class="sb-item" href="#" onclick="goSoc(9);return false">S09 · Obrazovanje i školstvo</a><a class="sb-item" href="#" onclick="goSoc(10);return false">S10 · Religija i ideologija</a><a class="sb-item" href="#" onclick="goSoc(11);return false">S11 · Rad i ekonomija</a><a class="sb-item" href="#" onclick="goSoc(12);return false">S12 · Društvene promjene</a><div class="sb-footer">S08 / 12 · Obitelj i brak</div>
+  <div class="sb-brand"><div class="sb-logo">🏛</div><div><div class="sb-name">Maturiraj.hr</div><div class="sb-sub">sociologija</div></div></div>
+  <div class="sb-prog-wrap"><div class="sb-prog-label"><span>napredak</span><span id="prog-pct">0%</span></div><div class="sb-prog-track"><div class="sb-prog-bar" id="prog-bar" style="width:0%"></div></div></div>
+  <div class="sb-era">// 1. Sociološka imaginacija</div>
+  <a class="sb-item" href="#" onclick="parent.postMessage({tip:'soc-poglavlje',id:'poglavlje-01'},'*');return false"><span class="sb-dot"></span>S01 · Sociološki pogled</a>
+  <a class="sb-item" href="#" onclick="parent.postMessage({tip:'soc-poglavlje',id:'poglavlje-02'},'*');return false"><span class="sb-dot"></span>S02 · Metode istraživanja</a>
+  <div class="sb-era">// 2. Pojedinac i društvo</div>
+  <a class="sb-item" href="#" onclick="parent.postMessage({tip:'soc-poglavlje',id:'poglavlje-03'},'*');return false"><span class="sb-dot"></span>S03 · Razvoj društava</a>
+  <a class="sb-item" href="#" onclick="parent.postMessage({tip:'soc-poglavlje',id:'poglavlje-04'},'*');return false"><span class="sb-dot"></span>S04 · Kultura i devijantnost</a>
+  <a class="sb-item" href="#" onclick="parent.postMessage({tip:'soc-poglavlje',id:'poglavlje-05'},'*');return false"><span class="sb-dot"></span>S05 · Socijalizacija i identitet</a>
+  <div class="sb-era">// 3. Stratifikacija</div>
+  <a class="sb-item" href="#" onclick="parent.postMessage({tip:'soc-poglavlje',id:'poglavlje-06'},'*');return false"><span class="sb-dot"></span>S06 · Stratifikacija i pokretljivost</a>
+  <a class="sb-item" href="#" onclick="parent.postMessage({tip:'soc-poglavlje',id:'poglavlje-07'},'*');return false"><span class="sb-dot"></span>S07 · Siromaštvo i isključenost</a>
+  <div class="sb-era">// 4. Institucije</div>
+  <a class="sb-item active" href="#" onclick="parent.postMessage({tip:'soc-poglavlje',id:'poglavlje-08'},'*');return false"><span class="sb-dot"></span>S08 · Obitelj i brak</a>
+  <a class="sb-item" href="#" onclick="parent.postMessage({tip:'soc-poglavlje',id:'poglavlje-09'},'*');return false"><span class="sb-dot"></span>S09 · Obrazovanje i školstvo</a>
+  <a class="sb-item" href="#" onclick="parent.postMessage({tip:'soc-poglavlje',id:'poglavlje-10'},'*');return false"><span class="sb-dot"></span>S10 · Religija i ideologija</a>
+  <div class="sb-era">// 5. Analiza društva</div>
+  <a class="sb-item" href="#" onclick="parent.postMessage({tip:'soc-poglavlje',id:'poglavlje-11'},'*');return false"><span class="sb-dot"></span>S11 · Rad i ekonomija</a>
+  <a class="sb-item" href="#" onclick="parent.postMessage({tip:'soc-poglavlje',id:'poglavlje-12'},'*');return false"><span class="sb-dot"></span>S12 · Društvene promjene</a>
+  <div style="padding:10px 14px;margin-top:auto"><a href="/discere/sociologija" target="_blank" rel="noopener" style="display:flex;align-items:center;gap:8px;padding:10px 12px;background:rgba(233,180,70,.06);border:1px solid rgba(233,180,70,.18);border-radius:8px;text-decoration:none"><div style="width:22px;height:22px;border-radius:6px;background:linear-gradient(135deg,#DAA520,#f5d170);display:flex;align-items:center;justify-content:center;font-family:var(--display);font-size:11px;font-weight:900;color:#120900;flex-shrink:0">D</div><div><div style="font-family:var(--display);font-size:9px;font-weight:700;color:#DAA520;letter-spacing:1px">DISCERE</div><div style="font-family:var(--mono);font-size:8px;color:var(--t3)">Zadaci s matura 2010.–2025.</div></div></a></div>
+  <div class="sb-footer">08 / 12 · obitelj i brak<br>maturiraj.hr · sociologija · v1</div>
 </nav>
 <main class="main">
 <div class="content-wrap">
-<div class="bc"><span>maturiraj.hr</span><span class="bc-sep">/</span><span>sociologija</span><span class="bc-sep">/</span><span class="bc-cur">S08 · Obitelj i brak</span></div>
+  <div class="bc"><span>maturiraj.hr</span><span class="bc-sep">/</span><span>sociologija</span><span class="bc-sep">/</span><span class="bc-cur">S08 · Obitelj i brak</span></div>
+  <div id="from-banner" class="from-banner" style="display:none"><span class="from-banner-ico">←</span><span>Dolaziš iz <strong>S07 · Siromaštvo i isključenost</strong>. Nastavljaš s obitelji.</span></div>
 
-<div class="hero">
-<div class="hero-orb-a"></div><div class="hero-orb-b"></div>
-<div class="hero-chapter">S08  ·  Područje 2.4  ·  Institucije</div>
-<div class="hero-title">Obitelj<br/><span>i brak</span></div>
-<div class="hero-sub">Nuklearna vs proširena. Parsons, Engels, Giddens — tri perspektive na obitelj. Monogamija, poligamija, incest. Promjene u suvremenoj obitelji. Na maturi svaki rok.</div>
-<div class="hero-meta"><span class="hchip am">⏱ 28 min</span><span class="hchip ho">★ Svaki rok</span><span class="hchip vi">📊 ~5 bodova</span></div>
-<div class="hero-progress-row">
-<div class="hero-ring"><svg viewbox="0 0 52 52"><circle cx="26" cy="26" fill="none" r="22" stroke="rgba(218,165,32,.12)" stroke-width="4"></circle><circle cx="26" cy="26" fill="none" id="hero-ring-circle" r="22" stroke="url(#rg8)" stroke-dasharray="138.23" stroke-dashoffset="138.23" stroke-linecap="round" stroke-width="4"></circle><defs><lineargradient id="rg8" x1="0%" x2="100%" y1="0%" y2="0%"><stop offset="0%" style="stop-color:#8B6914"></stop><stop offset="100%" style="stop-color:#F0C040"></stop></lineargradient></defs></svg><div class="hero-ring-text" id="hero-ring-text">0%</div></div>
-<div><div id="hero-prog-lbl" style="font-family:var(--mono);font-size:10px;color:var(--t3)">0 / 8 tabova završeno</div><div class="pt" style="margin-top:4px"><div class="pb" id="hero-pb" style="width:0%"></div></div></div>
-</div>
-</div>
+  <div class="hero">
+    <div class="hero-orb-a"></div><div class="hero-orb-b"></div>
+    <div class="hero-chapter">S08 &nbsp;·&nbsp; Područje 2.4 &nbsp;·&nbsp; Institucije</div>
+    <div class="hero-title">Obitelj<br><span>i brak</span></div>
+    <div class="hero-sub">Nuklearna vs proširena. Parsons, Engels, Giddens — tri perspektive na obitelj. Monogamija, poligamija, incest. Promjene u suvremenoj obitelji.</div>
+    <div class="hero-meta"><span class="hchip am">⏱ 28 min</span><span class="hchip vi">📊 ~5 bodova</span></div>
+    <div class="hero-progress-row">
+      <div class="hero-ring"><svg viewBox="0 0 52 52"><circle cx="26" cy="26" r="22" fill="none" stroke="rgba(218,165,32,.12)" stroke-width="4"/><circle cx="26" cy="26" r="22" fill="none" stroke="url(#rg8)" stroke-width="4" stroke-linecap="round" stroke-dasharray="138.23" stroke-dashoffset="138.23" id="hero-ring-circle"/><defs><linearGradient id="rg8" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" style="stop-color:#8B6914"/><stop offset="100%" style="stop-color:#F0C040"/></linearGradient></defs></svg><div class="hero-ring-text" id="hero-ring-text">0%</div></div>
+      <div><div style="font-family:var(--mono);font-size:10px;color:var(--t3)" id="hero-prog-lbl">0 / 8 tabova završeno</div><div class="pt" style="margin-top:4px"><div class="pb" id="hero-pb" style="width:0%"></div></div></div>
+    </div>
+  </div>
+  <div class="countdown" id="countdown" aria-label="Do mature" style="display:none"></div>
 
-<div class="tabs-wrap" id="tabs-wrap"><div class="tabs" id="tabbar">
-<div class="tab on" id="tab-0" onclick="sw(0)">📖 Gradivo<span class="tab-badge">✓</span></div>
-<div class="tab" id="tab-1" onclick="sw(1)">🔬 Perspektive<span class="tab-badge">✓</span></div>
-<div class="tab" id="tab-2" onclick="sw(2)">📍 Scenariji<span class="tab-badge">✓</span></div>
-<div class="tab" id="tab-3" onclick="sw(3)">🃏 Kartice<span class="tab-badge">✓</span></div>
-<div class="tab" id="tab-4" onclick="sw(4)">⚡ Drill<span class="tab-badge">✓</span></div>
-<div class="tab" id="tab-5" onclick="sw(5)">🎯 Poveži<span class="tab-badge">✓</span></div>
-<div class="tab" id="tab-6" onclick="sw(6)">🧠 Kviz<span class="tab-badge">✓</span></div>
-<div class="tab" id="tab-7" onclick="sw(7)">✅ Checkpoint<span class="tab-badge">✓</span></div>
-<div class="tab" id="tab-8" onclick="sw(8)">📚 Pojmovnik<span class="tab-badge">✓</span></div>
-</div></div>
-<div class="tabs-spacer"></div>
-<!-- TAB 0 · GRADIVO -->
-<div class="layer on" id="l0">
-<div class="tags"><span class="pill p-am">obitelj</span><span class="pill p-ho">brak</span><span class="pill p-v">Parsons</span><span class="pill p-g">Giddens</span><span class="pill p-r">nuklearna</span><span class="pill p-b">poligamija</span></div>
-<div class="box-warn">
-<div class="bw-ico">🇭🇷</div>
-<div class="bw-body">
-<div class="bw-title">Obitelj u HR — suvremene promjene</div>
-<div class="bw-txt">Hrvatska bilježi trend zapada: <strong>kasniji brak</strong> (prosječna dob žene pri sklapanju prvog braka ≈ 30 godina, 2022.), <strong>rast kohabitacije</strong>, <strong>visoka stopa razvoda</strong> (oko 1 razvod na 2 braka). <strong>Jednoroditeljske obitelji</strong> ≈ 15% svih obitelji. Giddensov "čisti odnos" sve prisutniji kao norma.</div>
-</div>
-</div>
-<div class="lens-box">
-<div class="lens-ico">🔬</div>
-<div class="lens-body">
-<div class="lens-title">Kako 3 perspektive gledaju obitelj i brak?</div>
-<div class="lens-txt"><strong>Funkcionalizam</strong> · Obitelj = <em>stup društva</em>. Parsonsove 2 funkcije: primarna socijalizacija + stabilizacija ličnosti. · <strong>Konflikt</strong> · Obitelj = <em>mjesto patrijarhalne dominacije</em> i reprodukcije klase. Engels: monogamija nastala s privatnim vlasništvom. · <strong>Interakcionizam</strong> · Obitelj = <em>konstruirana u interakciji</em></div>
-</div>
-<button aria-label="Otvori tab Perspektive" class="lens-cta" onclick="sw(1)">Puna analiza →</button>
-</div>
-<div class="slbl">01 · Što je obitelj? <span class="read-time">⏱ 2 min</span></div>
-<div class="box-int"><div class="box-int-lbl">👨‍👩‍👧 Definicija</div><div class="box-int-txt"><strong>Obitelj</strong> = relativno trajna grupa povezana srodstvom, brakom ili usvajanjem, čiji članovi žive zajedno, ekonomski surađuju i skrbe za potomstvo.<br/><br/>Razlikujemo: <em>nuklearnu obitelj</em> (supružnici + djeca), <em>proširenu obitelj</em> (svi krvni srodnici), <em>obitelj orijentacije</em> (ona u kojoj smo odrasli) i <em>obitelj prokreacije</em> (ona koju sami osnivamo).</div></div>
-<div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">02 · Oblici obitelji i braka</div>
+
+  <div class="tabs-wrap" id="tabs-wrap"><div class="tabs" id="tabbar">
+    <div class="tab on" onclick="sw(0)" id="tab-0">📖 Gradivo<span class="tab-badge">✓</span></div>
+    <div class="tab" onclick="sw(1)" id="tab-1">🔬 Perspektive<span class="tab-badge">✓</span></div>
+    <div class="tab" onclick="sw(2)" id="tab-2">📍 Scenariji<span class="tab-badge">✓</span></div>
+    <div class="tab" onclick="sw(3)" id="tab-3">🃏 Kartice<span class="tab-badge">✓</span></div>
+    <div class="tab" onclick="sw(4)" id="tab-4">⚡ Drill<span class="tab-badge">✓</span></div>
+    <div class="tab" onclick="sw(5)" id="tab-5">🎯 Poveži<span class="tab-badge">✓</span></div>
+    <div class="tab" onclick="sw(6)" id="tab-6">🧠 Kviz<span class="tab-badge">✓</span></div>
+    <div class="tab" onclick="sw(7)" id="tab-7">✅ Checkpoint<span class="tab-badge">✓</span></div>
+    <div class="tab" onclick="sw(8)" id="tab-8">📚 Pojmovnik<span class="tab-badge">✓</span></div>
+
+  </div></div>
+  <div class="tabs-spacer"></div>
+
+  <!-- TAB 0 · GRADIVO -->
+  <div class="layer on" id="l0">
+    <div class="tags"><span class="pill p-am">obitelj</span><span class="pill p-ho">brak</span><span class="pill p-v">Parsons</span><span class="pill p-g">Giddens</span><span class="pill p-r">nuklearna</span><span class="pill p-b">poligamija</span></div>
+    <div class="box-warn">
+      <div class="bw-ico">🇭🇷</div>
+      <div class="bw-body">
+        <div class="bw-title">Obitelj u HR — suvremene promjene</div>
+        <div class="bw-txt">Hrvatska bilježi trend zapada: <strong>kasniji brak</strong> (prosječna dob žene pri sklapanju prvog braka ≈ 30 godina, 2022.), <strong>rast kohabitacije</strong>, <strong>visoka stopa razvoda</strong> (oko 1 razvod na 2 braka). <strong>Jednoroditeljske obitelji</strong> ≈ 15% svih obitelji. Giddensov "čisti odnos" sve prisutniji kao norma.</div>
+      </div>
+    </div>
+
+
+    <div class="lens-box">
+      <div class="lens-ico">🔬</div>
+      <div class="lens-body">
+        <div class="lens-title">Kako 3 perspektive gledaju obitelj i brak?</div>
+        <div class="lens-txt"><strong>Funkcionalizam</strong> · Obitelj = <em>stup društva</em>. Parsonsove 2 funkcije: primarna socijalizacija + stabilizacija ličnosti. · <strong>Konflikt</strong> · Obitelj = <em>mjesto patrijarhalne dominacije</em> i reprodukcije klase. Engels: monogamija nastala s privatnim vlasništvom. · <strong>Interakcionizam</strong> · Obitelj = <em>konstruirana u interakciji</em></div>
+      </div>
+      <button class="lens-cta" onclick="sw(1)" aria-label="Otvori tab Perspektive">Puna analiza →</button>
+    </div>
+
+
+    <div class="slbl">01 · Što je obitelj? <span class="read-time">⏱ 2 min</span></div>
+    <div class="box-int"><div class="box-int-lbl">👨‍👩‍👧 Definicija</div><div class="box-int-txt"><strong>Obitelj</strong> = relativno trajna grupa povezana srodstvom, brakom ili usvajanjem, čiji članovi žive zajedno, ekonomski surađuju i skrbe za potomstvo.<br><br>Razlikujemo: <em>nuklearnu obitelj</em> (supružnici + djeca), <em>proširenu obitelj</em> (svi krvni srodnici), <em>obitelj orijentacije</em> (ona u kojoj smo odrasli) i <em>obitelj prokreacije</em> (ona koju sami osnivamo).</div></div>
+
+    <div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">02 · Oblici obitelji i braka</div>
+
 <span class="read-time">⏱ 3 min</span><div class="sec-line"></div></div>
+    <div class="pro-chip-wrap">
+      <span class="pro-chip-pre">Zbunjuju te <b>oblici obitelji</b> (nuklearna, proširena, monoparentalna)?</span>
+      <a href="/ai-profesor?ctx=s08_obitelj" target="_blank" rel="noopener" class="pro-chip" onclick="track('upsell_click',{ctx:'pro_chip_s08_obitelj',variant:'chip',target:'ai_profesor'},'conversion')"><span class="pro-chip-ico">✦</span>Pitaj AI profesora</a>
+    </div>
+    <div class="sg">
+      <div class="sc"><div class="sc-ico si-am">NUKLEARNA</div><div class="sc-name">Nuklearna obitelj</div><div class="sc-desc">Supružnici i njihova djeca. Dominantan oblik u zapadnim industrijskim društvima. Parsons: idealna za kapitalizam — mobilna i specijalizirana.</div>
+    <div class="pro-card">
+      <div class="pro-header">
+        <span class="pro-badge"><span class="pro-badge-dot"></span>Pro</span>
+        <span class="pro-eyebrow">AI profesor</span>
+      </div>
+      <div class="pro-title">Ne razumiješ <b>Parsonsove funkcije obitelji</b>?</div>
+      <div class="pro-sub">AI profesor ti razdvoji primarnu socijalizaciju i stabilizaciju osobnosti kroz primjer iz tvog života.</div>
+      <div class="pro-cta-row">
+        <a href="/ai-profesor?ctx=s08_parsons" target="_blank" rel="noopener" class="pro-cta" onclick="track('upsell_click',{ctx:'pro_card_s08_parsons',variant:'card',target:'ai_profesor'},'conversion')">Pokreni razgovor →</a>
+        <span class="pro-cta-sec">3 min odgovor · <b>u Pro planu</b></span>
+      </div>
+    </div>
 
-<div class="sg">
-<div class="sc"><div class="sc-ico si-am">NUKLEARNA</div><div class="sc-name">Nuklearna obitelj</div><div class="sc-desc">Supružnici i njihova djeca. Dominantan oblik u zapadnim industrijskim društvima. Parsons: idealna za kapitalizam — mobilna i specijalizirana.</div>
+</div>
+      <div class="sc"><div class="sc-ico si-ho">PROŠIRENA</div><div class="sc-name">Proširena obitelj</div><div class="sc-desc">Svi krvni srodnici — bake, djedovi, stričevi, braća i sestre. Dominantna u predindustrijskim i ruralnim društvima. Više ekonomske i socijalne podrške.</div></div>
+      <div class="sc"><div class="sc-ico si-v">MONOGAMIJA</div><div class="sc-name">Monogamija</div><div class="sc-desc">Brak jedne osobe s jednom drugom osobom. Dominantna forma u zapadnim društvima. Serijska monogamija = više brakova kroz život (razvod → ponovan brak).</div></div>
+      <div class="sc"><div class="sc-ico si-r">POLIGINIJA</div><div class="sc-name">Poliginija</div><div class="sc-desc">Jedan muškarac — više žena. Najčešći oblik poligamije (80% zabilježenih društava). Često vezan uz ekonomske i statusne razloge.</div></div>
+      <div class="sc"><div class="sc-ico si-b">POLIANDRIJA</div><div class="sc-name">Poliandrija</div><div class="sc-desc">Jedna žena — više muškaraca. Rijedak oblik, javlja se u specifičnim uvjetima (npr. Tibet — nedostatak obradive zemlje, braća dijele ženu).</div></div>
+      <div class="sc"><div class="sc-ico si-g">KOHABITACIJA</div><div class="sc-name">Kohabitacija</div><div class="sc-desc">Zajednički život bez formalno sklopljenog braka. Sve češće u suvremenim društvima — posebno mladi parovi. "Probni brak".</div></div>
+      <div class="sc"><div class="sc-ico si-am">JEDNORODITELJSKA</div><div class="sc-name">Jednoroditeljska obitelj</div><div class="sc-desc">Jedan roditelj odgaja djecu sam. Najčešće majke (80%+). Uzroci: razvod, izvanbračna rađanja, smrt partnera. Sve češće u suvremenim zapadnim društvima.</div></div>
+      <div class="sc"><div class="sc-ico si-ho">REKONSTITUIRANA</div><div class="sc-name">Rekonstituirana obitelj</div><div class="sc-desc">Step-family — djeca iz prethodnih brakova + novi partner. Složeni obiteljski odnosi. Sve češća posljedica rastućih stopa razvoda.</div></div>
+      <div class="sc"><div class="sc-ico si-v">EGALITARNA</div><div class="sc-name">Egalitarna obitelj</div><div class="sc-desc">Jednaka raspodjela moći i obiteljskih uloga između supružnika. Ideal suvremenih zapadnih društava. Suprotno od patrijarhalne.</div></div>
+      <div class="sc"><div class="sc-ico si-r">KOMUNE</div><div class="sc-name">Komune</div><div class="sc-desc">Alternativni stil: svaki muškarac u zajednici s svakom ženom, svi zajedno odgajaju djecu. Rijedak eksperimentalni oblik, 1960-e i 70-e. Hippy pokret.</div></div>
+    </div>
 
-</div>
-<div class="sc"><div class="sc-ico si-ho">PROŠIRENA</div><div class="sc-name">Proširena obitelj</div><div class="sc-desc">Svi krvni srodnici — bake, djedovi, stričevi, braća i sestre. Dominantna u predindustrijskim i ruralnim društvima. Više ekonomske i socijalne podrške.</div></div>
-<div class="sc"><div class="sc-ico si-v">MONOGAMIJA</div><div class="sc-name">Monogamija</div><div class="sc-desc">Brak jedne osobe s jednom drugom osobom. Dominantna forma u zapadnim društvima. Serijska monogamija = više brakova kroz život (razvod → ponovan brak).</div></div>
-<div class="sc"><div class="sc-ico si-r">POLIGINIJA</div><div class="sc-name">Poliginija</div><div class="sc-desc">Jedan muškarac — više žena. Najčešći oblik poligamije (80% zabilježenih društava). Često vezan uz ekonomske i statusne razloge.</div></div>
-<div class="sc"><div class="sc-ico si-b">POLIANDRIJA</div><div class="sc-name">Poliandrija</div><div class="sc-desc">Jedna žena — više muškaraca. Rijedak oblik, javlja se u specifičnim uvjetima (npr. Tibet — nedostatak obradive zemlje, braća dijele ženu).</div></div>
-<div class="sc"><div class="sc-ico si-g">KOHABITACIJA</div><div class="sc-name">Kohabitacija</div><div class="sc-desc">Zajednički život bez formalno sklopljenog braka. Sve češće u suvremenim društvima — posebno mladi parovi. "Probni brak".</div></div>
-<div class="sc"><div class="sc-ico si-am">JEDNORODITELJSKA</div><div class="sc-name">Jednoroditeljska obitelj</div><div class="sc-desc">Jedan roditelj odgaja djecu sam. Najčešće majke (80%+). Uzroci: razvod, izvanbračna rađanja, smrt partnera. Sve češće u suvremenim zapadnim društvima.</div></div>
-<div class="sc"><div class="sc-ico si-ho">REKONSTITUIRANA</div><div class="sc-name">Rekonstituirana obitelj</div><div class="sc-desc">Step-family — djeca iz prethodnih brakova + novi partner. Složeni obiteljski odnosi. Sve češća posljedica rastućih stopa razvoda.</div></div>
-<div class="sc"><div class="sc-ico si-v">EGALITARNA</div><div class="sc-name">Egalitarna obitelj</div><div class="sc-desc">Jednaka raspodjela moći i obiteljskih uloga između supružnika. Ideal suvremenih zapadnih društava. Suprotno od patrijarhalne.</div></div>
-<div class="sc"><div class="sc-ico si-r">KOMUNE</div><div class="sc-name">Komune</div><div class="sc-desc">Alternativni stil: svaki muškarac u zajednici s svakom ženom, svi zajedno odgajaju djecu. Rijedak eksperimentalni oblik, 1960-e i 70-e. Hippy pokret.</div></div>
-</div>
-<div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">03 · Odnosi moći i nasljeđivanje</div><span class="read-time">⏱ 2 min</span><div class="sec-line"></div></div>
-<div class="con scroll-hint">
-<div class="cr"><div class="ck">👴 Patrijarhalnost</div><div class="cv">Najvažnije odluke donosi <strong>najstariji muškarac</strong> u obitelji. Dominantan obrazac kroz povijest. Feministi: patrijarhat odražava širu dominaciju muškaraca u društvu.</div></div>
-<div class="cr"><div class="ck">👵 Matrijarhalnost</div><div class="cv">Odluke donose <strong>žene</strong>. Nema povijesnih dokaza da je ikada u nekom društvu ovo prevladavalo kao norma (za razliku od patrijarhalnosti).</div></div>
-<div class="cr"><div class="ck">🤝 Egalitarna obitelj</div><div class="cv"><strong>Jednaka raspodjela moći</strong> između supružnika. Trend u suvremenim zapadnim društvima uz sve veću ekonomsku neovisnost žena.</div></div>
-<div class="cr"><div class="ck">📜 Patrilinearno</div><div class="cv">Nasljeđivanje <strong>po očevoj liniji</strong>. Prezime, imovina i status prenose se kroz mušku liniju. Dominantno u većini tradicijskih društava.</div></div>
-<div class="cr"><div class="ck">📜 Matrilinearno</div><div class="cv">Nasljeđivanje <strong>po majčinoj liniji</strong>. Primjeri: Minangkabau (Indonezija), Navajo (SAD). Rjeđe od patrilinearnog.</div></div>
-<div class="cr"><div class="ck">🏠 Obitavanje</div><div class="cv">Patrilokalno (uz muževe roditelje), matrilokalno (uz ženine), neolokalno (neovisno — tipično za suvremena zapadna društva).</div></div>
-</div>
-<div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">04 · Incest tabu i zabrana</div><span class="read-time">⏱ 2 min</span><div class="sec-line"></div></div>
-<div class="prose"><strong>Incest tabu</strong> = kulturna zabrana spolnih odnosa između bliskih srodnika. <strong>Univerzalna</strong> — postoji u svim poznatim kulturama, ali s varijacijama tko je "blizak srodnik".</div>
-<div class="con scroll-hint">
-<div class="cr"><div class="ck">🧠 Bronisław Malinowski</div><div class="cv">Spolni odnosi unutar nuklearne obitelji bi <strong>izazvali ljubomoru i razdor</strong> koji bi uništio obitelj kao funkcionalnu jedinicu.</div></div>
-<div class="cr"><div class="ck">🌐 Lévi-Strauss</div><div class="cv">Zabrana incesta <strong>prisiljava ljude da traže partnere izvan obitelji</strong> → sklapaju saveze s drugim skupinama → prijelaz iz prirode u kulturu. Osnova društvenosti.</div></div>
-<div class="cr"><div class="ck">🧬 Westermarck</div><div class="cv"><strong>Psihološka nezainteresiranost</strong> između osoba koje su odrasle zajedno. Biološki mehanizam (ne moral) sprečava incest.</div></div>
-<div class="cr"><div class="ck">🔬 Biološko</div><div class="cv">Incest povećava rizik genetskih bolesti zbog <strong>homozigotnosti</strong>. Evolucijski pritisak prema egzogamiji.</div></div>
-</div>
-<!-- SVG: Incest tabu objašnjenja -->
-<div class="av-canvas">
-<div class="av-title">🚫 Incest tabu — 4 objašnjenja (klikni za detalje)</div>
-<svg style="max-width:100%;height:auto" viewbox="0 0 680 100" xmlns="http://www.w3.org/2000/svg">
-<g class="svg-hotspot" onclick="showSvgTt(event,'Malinowski — Sociokulturno','Incest bi izazvao LJUBOMORU I RAZDOR unutar nuklearne obitelji — npr. otac i sin natječu se za isti objekt ljubavi. Obitelj bi se raspala kao funkcionalna jedinica. Funkcionalistički argument: zabrana incesta štiti obitelj od unutarnjeg sukoba.')">
-<rect fill="rgba(218,165,32,.07)" height="80" rx="10" stroke="rgba(218,165,32,.25)" stroke-width="1.5" width="155" x="8" y="10"></rect>
-<text fill="#F0C040" font-family="Outfit" font-size="9.5" font-weight="700" text-anchor="middle" x="85" y="32">MALINOWSKI</text>
-<text fill="#F0E0B0" font-family="Lora" font-size="8.5" text-anchor="middle" x="85" y="50">Ljubomora i razdor</text>
-<text fill="#F0E0B0" font-family="Lora" font-size="8.5" text-anchor="middle" x="85" y="66">uništio bi obitelj</text>
-<text fill="#5A4828" font-family="JetBrains Mono" font-size="7" text-anchor="middle" x="85" y="84">sociokulturno · ↗</text>
-</g>
-<g class="svg-hotspot" onclick="showSvgTt(event,'Lévi-Strauss — Sociokulturno','Zabrana incesta prisiljava ljude da TRAŽE PARTNERE IZVAN vlastite grupe → sklapaju saveze s drugima → osnova svakog društva. Prijelaz iz čisto prirodnog (životinja se pari s kim hoće) u kulturno (mi imamo pravila). Osnova civilizacije i kulture.')">
-<rect fill="rgba(124,92,191,.07)" height="80" rx="10" stroke="rgba(124,92,191,.25)" stroke-width="1.5" width="155" x="175" y="10"></rect>
-<text fill="#9B59B6" font-family="Outfit" font-size="9.5" font-weight="700" text-anchor="middle" x="252" y="32">LÉVI-STRAUSS</text>
-<text fill="#F0E0B0" font-family="Lora" font-size="8.5" text-anchor="middle" x="252" y="50">Savezi između grupa</text>
-<text fill="#F0E0B0" font-family="Lora" font-size="8.5" text-anchor="middle" x="252" y="66">→ prijelaz u kulturu</text>
-<text fill="#5A4828" font-family="JetBrains Mono" font-size="7" text-anchor="middle" x="252" y="84">sociokulturno · ↗</text>
-</g>
-<g class="svg-hotspot" onclick="showSvgTt(event,'Westermarck — Psihološko','Osobe koje su odrasle zajedno razvijaju PSIHOLOŠKU NEZAINTERESIRANOST jedna za drugu — čak i ako nisu biološki srodnici (dokazano u izraelskim kibucima i kineskim sim-pua brakovima). Biološki mehanizam evolucije: prirodna selekcija favorizira izbjegavanje parenja s bliskim srodnicima.')">
-<rect fill="rgba(41,128,185,.07)" height="80" rx="10" stroke="rgba(41,128,185,.25)" stroke-width="1.5" width="155" x="342" y="10"></rect>
-<text fill="#2980B9" font-family="Outfit" font-size="9.5" font-weight="700" text-anchor="middle" x="420" y="32">WESTERMARCK</text>
-<text fill="#F0E0B0" font-family="Lora" font-size="8.5" text-anchor="middle" x="420" y="50">Psihološka</text>
-<text fill="#F0E0B0" font-family="Lora" font-size="8.5" text-anchor="middle" x="420" y="66">nezainteresiranost</text>
-<text fill="#5A4828" font-family="JetBrains Mono" font-size="7" text-anchor="middle" x="420" y="84">psihološko/biološko · ↗</text>
-</g>
-<g class="svg-hotspot" onclick="showSvgTt(event,'Biološko objašnjenje','Incest povećava rizik GENETSKIH BOLESTI zbog homozigotnosti — recesivni geni imaju veću šansu da se izraze. Evolucijski pritisak prema izbjegavanju parenja s bliskim srodnicima: potomstvo s raznovrsnijim genima preživljava bolje. Radi se o genetičkoj a ne moralnoj zabrani.')">
-<rect fill="rgba(39,174,96,.07)" height="80" rx="10" stroke="rgba(39,174,96,.25)" stroke-width="1.5" width="163" x="509" y="10"></rect>
-<text fill="#27AE60" font-family="Outfit" font-size="9.5" font-weight="700" text-anchor="middle" x="591" y="32">BIOLOŠKO</text>
-<text fill="#F0E0B0" font-family="Lora" font-size="8.5" text-anchor="middle" x="591" y="50">Genetske bolesti</text>
-<text fill="#F0E0B0" font-family="Lora" font-size="8.5" text-anchor="middle" x="591" y="66">homozigotnost</text>
-<text fill="#5A4828" font-family="JetBrains Mono" font-size="7" text-anchor="middle" x="591" y="84">evolucijsko · ↗</text>
-</g>
-</svg>
-</div>
-<div class="box-warn"><div class="bw-ico">⚠️</div><div class="bw-body"><div class="bw-title">Maturska zamka — Malinowski vs Lévi-Strauss vs Westermarck</div><div class="bw-txt"><strong>Malinowski</strong> = ljubomora i razdor unutar obitelji · <strong>Lévi-Strauss</strong> = savezi između grupa, prijelaz iz prirode u kulturu · <strong>Westermarck</strong> = psihološka nezainteresiranost (biološki). Pitanje: "Tko govori o prijelazu iz prirode u kulturu?" → uvijek Lévi-Strauss. "Tko govori o ljubomori?" → uvijek Malinowski.</div></div></div>
-<div class="prose" style="margin-top:8px"><strong>Egzogamija</strong> = pravilo koje zabranjuje brak unutar srodničke grupe. <strong>Endogamija</strong> = sklapanje braka unutar neke grupe (rasne, vjerske, etničke, klasne).</div>
-<div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">05 · Funkcionalistički pogled — Parsons</div><span class="read-time">⏱ 3 min</span><div class="sec-line"></div></div>
-<div class="prose"><strong>Talcott Parsons</strong>: nuklearna obitelj savršeno odgovara potrebama industrijskog kapitalizma.</div>
-<!-- SVG: Parsons funkcije obitelji -->
-<div class="av-canvas">
-<div class="av-title">⚙️ Parsons — Funkcije nuklearne obitelji (klikni za detalje)</div>
-<svg style="max-width:100%;height:auto" viewbox="0 0 680 120" xmlns="http://www.w3.org/2000/svg">
-<g class="svg-hotspot" onclick="showSvgTt(event,'Primarna socijalizacija (Parsons)','Obitelj je nezamjenjiva za PRIMARNU socijalizaciju — usvajanje temeljnih vrijednosti, normi, jezika i identiteta. Parsons: samo obitelj može pružiti emotivno okruženje nužno za zdrav razvoj djece. Škola i ostale institucije preuzimaju sekundarnu socijalizaciju.')">
-<rect fill="rgba(218,165,32,.07)" height="90" rx="12" stroke="rgba(218,165,32,.22)" stroke-width="1.5" width="200" x="10" y="15"></rect>
-<text fill="#F0C040" font-family="Outfit" font-size="10" font-weight="700" text-anchor="middle" x="110" y="40">PRIMARNA</text>
-<text fill="#F0C040" font-family="Outfit" font-size="10" font-weight="700" text-anchor="middle" x="110" y="56">SOCIJALIZACIJA</text>
-<text fill="#F0E0B0" font-family="Lora" font-size="9" text-anchor="middle" x="110" y="76">Temeljne vrijednosti</text>
-<text fill="#A89860" font-family="Lora" font-size="9" text-anchor="middle" x="110" y="92">jezik · norme · identitet</text>
-<text fill="#5A4828" font-family="JetBrains Mono" font-size="7" text-anchor="middle" x="110" y="108">↗ klikni</text>
-</g>
-<g a="" bez="" bi="" class="svg-hotspot" haven="" heartless="" hladnog="" imali="" imperativima.')"="" in="" obitelji="" od="" odrasli="" onclick="showSvgTt(event,'Stabilizacija ličnosti (Parsons)','Odrasli trebaju emocionalnu potporu, ljubav i psihološku sigurnost — to pruža obitelj. Parsons: moderna obitelj je \\" probleme="" psihološke="" radnog="" s="" suočavanju="" tržišnim="" tržišta.="" u="" utočište="" world\\"="" —="">
-<rect fill="rgba(124,92,191,.07)" height="90" rx="12" stroke="rgba(124,92,191,.22)" stroke-width="1.5" width="200" x="240" y="15"></rect>
-<text fill="#9B59B6" font-family="Outfit" font-size="10" font-weight="700" text-anchor="middle" x="340" y="40">STABILIZACIJA</text>
-<text fill="#9B59B6" font-family="Outfit" font-size="10" font-weight="700" text-anchor="middle" x="340" y="56">LIČNOSTI</text>
-<text fill="#F0E0B0" font-family="Lora" font-size="9" text-anchor="middle" x="340" y="76">Emocionalna potpora</text>
-<text fill="#A89860" font-family="Lora" font-size="9" text-anchor="middle" x="340" y="92">ljubav · psihološka sigurnost</text>
-<text fill="#5A4828" font-family="JetBrains Mono" font-size="7" text-anchor="middle" x="340" y="108">↗ klikni</text>
-</g>
-<g class="svg-hotspot" onclick="showSvgTt(event,'Mobilnost (Parsons)','Nuklearna obitelj je GEOGRAFSKI MOBILNA — bez tereta proširene obitelji, par se može preseliti gdje god posao zahtijeva. Parsons: industrijski kapitalizam treba mobilan rad. Proširena obitelj bi bila suviše ukorijenjena. Nuklearna = savršena za tržište rada.')">
-<rect fill="rgba(39,174,96,.07)" height="90" rx="12" stroke="rgba(39,174,96,.22)" stroke-width="1.5" width="200" x="470" y="15"></rect>
-<text fill="#27AE60" font-family="Outfit" font-size="10" font-weight="700" text-anchor="middle" x="570" y="40">GEOGRAFSKA</text>
-<text fill="#27AE60" font-family="Outfit" font-size="10" font-weight="700" text-anchor="middle" x="570" y="56">MOBILNOST</text>
-<text fill="#F0E0B0" font-family="Lora" font-size="9" text-anchor="middle" x="570" y="76">Pokretna za tržište rada</text>
-<text fill="#A89860" font-family="Lora" font-size="9" text-anchor="middle" x="570" y="92">kapitalizam treba fleksibil.</text>
-<text fill="#5A4828" font-family="JetBrains Mono" font-size="7" text-anchor="middle" x="570" y="108">↗ klikni</text>
-</g>
-</svg>
-</div>
-<div class="svg-tooltip" id="svg-tooltip" onclick="hideSvgTt()"><span class="svg-tt-close" onclick="hideSvgTt()">✕</span><div class="svg-tt-title" id="svg-tt-title"></div><div class="svg-tt-body" id="svg-tt-body"></div></div>
-<div class="box-tip"><div class="bt-ico">💡</div><div class="bt-body"><div class="bt-title">Maturski trick — Parsons i nuklearna obitelj</div><div class="bt-txt">Parsons govori o <strong>nuklearnoj</strong> obitelji (ne proširenoj!) kao idealnoj za kapitalizam. Razlog: (1) geografski mobilna — seli se za poslom, (2) specijalizirana — ne mora sama proizvoditi hranu, (3) emocionalnim utočištem. Pitanje: "Zašto Parsons podržava nuklearnu (a ne proširenu) obitelj?" → mobilnost i specijalizacija.</div></div></div>
-<div class="prose">Parsons razlikuje i <strong>instrumentalne uloge</strong> (muž — zarađuje, donosi odluke) i <strong>ekspresivne uloge</strong> (žena — emocionalna potpora, briga za djecu). Kritika: ove uloge nisu prirodne nego društveno konstruirane.</div>
-<div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">06 · Konfliktna perspektiva — Engels i marksisti</div><span class="read-time">⏱ 2 min</span><div class="sec-line"></div></div>
-<div class="con scroll-hint">
-<div class="cr"><div class="ck">⚡ Engels</div><div class="cv">Brak je <strong>pozornica klasne borbe</strong> — dobrobit jedne grupe (muškaraca) ostvaruje se na račun potlačenosti druge (žena). Obitelj = mikrokosmos kapitalizma.</div></div>
-<div class="cr"><div class="ck">🏭 Marksistički feminizam</div><div class="cv">Kapitalistički sustav <strong>iskorištava besplatni rad kućanica</strong>. Ženska radna snaga je "rezervna armija rada" — zaposli se kad treba, otpusti kad ne treba, plaća manje.</div></div>
-<div class="cr"><div class="ck">💢 Nasilje u obitelji</div><div class="cv">Marksisti: <strong>napaćeni radnik se doma iskaljava</strong> na ženi i djeci. Obitelj nije utočište — za mnoge je mjesto nasilja i eksploatacije.</div></div>
-<div class="cr"><div class="ck">👩 Patrijarhalnost</div><div class="cv">Feministice: ženski kućanski rad je <strong>posljedica isključivanja žena s tržišta rada</strong>, ne urođena sklonost. Strukturalni, ne biološki uzrok.</div></div>
-</div>
-<div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">07 · Giddens — čisti odnos i suvremena obitelj</div>
+    <div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">03 · Odnosi moći i nasljeđivanje</div><span class="read-time">⏱ 2 min</span><div class="sec-line"></div></div>
+    <div class="con scroll-hint">
+      <div class="cr"><div class="ck">👴 Patrijarhalnost</div><div class="cv">Najvažnije odluke donosi <strong>najstariji muškarac</strong> u obitelji. Dominantan obrazac kroz povijest. Feministi: patrijarhat odražava širu dominaciju muškaraca u društvu.</div></div>
+      <div class="cr"><div class="ck">👵 Matrijarhalnost</div><div class="cv">Odluke donose <strong>žene</strong>. Nema povijesnih dokaza da je ikada u nekom društvu ovo prevladavalo kao norma (za razliku od patrijarhalnosti).</div></div>
+      <div class="cr"><div class="ck">🤝 Egalitarna obitelj</div><div class="cv"><strong>Jednaka raspodjela moći</strong> između supružnika. Trend u suvremenim zapadnim društvima uz sve veću ekonomsku neovisnost žena.</div></div>
+      <div class="cr"><div class="ck">📜 Patrilinearno</div><div class="cv">Nasljeđivanje <strong>po očevoj liniji</strong>. Prezime, imovina i status prenose se kroz mušku liniju. Dominantno u većini tradicijskih društava.</div></div>
+      <div class="cr"><div class="ck">📜 Matrilinearno</div><div class="cv">Nasljeđivanje <strong>po majčinoj liniji</strong>. Primjeri: Minangkabau (Indonezija), Navajo (SAD). Rjeđe od patrilinearnog.</div></div>
+      <div class="cr"><div class="ck">🏠 Obitavanje</div><div class="cv">Patrilokalno (uz muževe roditelje), matrilokalno (uz ženine), neolokalno (neovisno — tipično za suvremena zapadna društva).</div></div>
+    </div>
+
+    <div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">04 · Incest tabu i zabrana</div><span class="read-time">⏱ 2 min</span><div class="sec-line"></div></div>
+    <div class="prose"><strong>Incest tabu</strong> = kulturna zabrana spolnih odnosa između bliskih srodnika. <strong>Univerzalna</strong> — postoji u svim poznatim kulturama, ali s varijacijama tko je "blizak srodnik".</div>
+    <div class="con scroll-hint">
+      <div class="cr"><div class="ck">🧠 Bronisław Malinowski</div><div class="cv">Spolni odnosi unutar nuklearne obitelji bi <strong>izazvali ljubomoru i razdor</strong> koji bi uništio obitelj kao funkcionalnu jedinicu.</div></div>
+      <div class="cr"><div class="ck">🌐 Lévi-Strauss</div><div class="cv">Zabrana incesta <strong>prisiljava ljude da traže partnere izvan obitelji</strong> → sklapaju saveze s drugim skupinama → prijelaz iz prirode u kulturu. Osnova društvenosti.</div></div>
+      <div class="cr"><div class="ck">🧬 Westermarck</div><div class="cv"><strong>Psihološka nezainteresiranost</strong> između osoba koje su odrasle zajedno. Biološki mehanizam (ne moral) sprečava incest.</div></div>
+      <div class="cr"><div class="ck">🔬 Biološko</div><div class="cv">Incest povećava rizik genetskih bolesti zbog <strong>homozigotnosti</strong>. Evolucijski pritisak prema egzogamiji.</div></div>
+    </div>
+
+    <!-- SVG: Incest tabu objašnjenja -->
+    <div class="av-canvas">
+      <div class="av-title">🚫 Incest tabu — 4 objašnjenja (klikni za detalje)</div>
+      <svg viewBox="0 0 680 100" xmlns="http://www.w3.org/2000/svg" style="max-width:100%;height:auto">
+        <g class="svg-hotspot" onclick="showSvgTt(event,'Malinowski — Sociokulturno','Incest bi izazvao LJUBOMORU I RAZDOR unutar nuklearne obitelji — npr. otac i sin natječu se za isti objekt ljubavi. Obitelj bi se raspala kao funkcionalna jedinica. Funkcionalistički argument: zabrana incesta štiti obitelj od unutarnjeg sukoba.')">
+          <rect x="8" y="10" width="155" height="80" rx="10" fill="rgba(218,165,32,.07)" stroke="rgba(218,165,32,.25)" stroke-width="1.5"/>
+          <text x="85" y="32" text-anchor="middle" font-family="Outfit" font-size="9.5" fill="#F0C040" font-weight="700">MALINOWSKI</text>
+          <text x="85" y="50" text-anchor="middle" font-family="Lora" font-size="8.5" fill="#F0E0B0">Ljubomora i razdor</text>
+          <text x="85" y="66" text-anchor="middle" font-family="Lora" font-size="8.5" fill="#F0E0B0">uništio bi obitelj</text>
+          <text x="85" y="84" text-anchor="middle" font-family="JetBrains Mono" font-size="7" fill="#5A4828">sociokulturno · ↗</text>
+        </g>
+        <g class="svg-hotspot" onclick="showSvgTt(event,'Lévi-Strauss — Sociokulturno','Zabrana incesta prisiljava ljude da TRAŽE PARTNERE IZVAN vlastite grupe → sklapaju saveze s drugima → osnova svakog društva. Prijelaz iz čisto prirodnog (životinja se pari s kim hoće) u kulturno (mi imamo pravila). Osnova civilizacije i kulture.')">
+          <rect x="175" y="10" width="155" height="80" rx="10" fill="rgba(124,92,191,.07)" stroke="rgba(124,92,191,.25)" stroke-width="1.5"/>
+          <text x="252" y="32" text-anchor="middle" font-family="Outfit" font-size="9.5" fill="#9B59B6" font-weight="700">LÉVI-STRAUSS</text>
+          <text x="252" y="50" text-anchor="middle" font-family="Lora" font-size="8.5" fill="#F0E0B0">Savezi između grupa</text>
+          <text x="252" y="66" text-anchor="middle" font-family="Lora" font-size="8.5" fill="#F0E0B0">→ prijelaz u kulturu</text>
+          <text x="252" y="84" text-anchor="middle" font-family="JetBrains Mono" font-size="7" fill="#5A4828">sociokulturno · ↗</text>
+        </g>
+        <g class="svg-hotspot" onclick="showSvgTt(event,'Westermarck — Psihološko','Osobe koje su odrasle zajedno razvijaju PSIHOLOŠKU NEZAINTERESIRANOST jedna za drugu — čak i ako nisu biološki srodnici (dokazano u izraelskim kibucima i kineskim sim-pua brakovima). Biološki mehanizam evolucije: prirodna selekcija favorizira izbjegavanje parenja s bliskim srodnicima.')">
+          <rect x="342" y="10" width="155" height="80" rx="10" fill="rgba(41,128,185,.07)" stroke="rgba(41,128,185,.25)" stroke-width="1.5"/>
+          <text x="420" y="32" text-anchor="middle" font-family="Outfit" font-size="9.5" fill="#2980B9" font-weight="700">WESTERMARCK</text>
+          <text x="420" y="50" text-anchor="middle" font-family="Lora" font-size="8.5" fill="#F0E0B0">Psihološka</text>
+          <text x="420" y="66" text-anchor="middle" font-family="Lora" font-size="8.5" fill="#F0E0B0">nezainteresiranost</text>
+          <text x="420" y="84" text-anchor="middle" font-family="JetBrains Mono" font-size="7" fill="#5A4828">psihološko/biološko · ↗</text>
+        </g>
+        <g class="svg-hotspot" onclick="showSvgTt(event,'Biološko objašnjenje','Incest povećava rizik GENETSKIH BOLESTI zbog homozigotnosti — recesivni geni imaju veću šansu da se izraze. Evolucijski pritisak prema izbjegavanju parenja s bliskim srodnicima: potomstvo s raznovrsnijim genima preživljava bolje. Radi se o genetičkoj a ne moralnoj zabrani.')">
+          <rect x="509" y="10" width="163" height="80" rx="10" fill="rgba(39,174,96,.07)" stroke="rgba(39,174,96,.25)" stroke-width="1.5"/>
+          <text x="591" y="32" text-anchor="middle" font-family="Outfit" font-size="9.5" fill="#27AE60" font-weight="700">BIOLOŠKO</text>
+          <text x="591" y="50" text-anchor="middle" font-family="Lora" font-size="8.5" fill="#F0E0B0">Genetske bolesti</text>
+          <text x="591" y="66" text-anchor="middle" font-family="Lora" font-size="8.5" fill="#F0E0B0">homozigotnost</text>
+          <text x="591" y="84" text-anchor="middle" font-family="JetBrains Mono" font-size="7" fill="#5A4828">evolucijsko · ↗</text>
+        </g>
+      </svg>
+    </div>
+
+    <div class="box-warn"><div class="bw-ico">⚠️</div><div class="bw-body"><div class="bw-title">Maturska zamka — Malinowski vs Lévi-Strauss vs Westermarck</div><div class="bw-txt"><strong>Malinowski</strong> = ljubomora i razdor unutar obitelji · <strong>Lévi-Strauss</strong> = savezi između grupa, prijelaz iz prirode u kulturu · <strong>Westermarck</strong> = psihološka nezainteresiranost (biološki). Pitanje: "Tko govori o prijelazu iz prirode u kulturu?" → uvijek Lévi-Strauss. "Tko govori o ljubomori?" → uvijek Malinowski.</div></div></div>
+    <div class="prose" style="margin-top:8px"><strong>Egzogamija</strong> = pravilo koje zabranjuje brak unutar srodničke grupe. <strong>Endogamija</strong> = sklapanje braka unutar neke grupe (rasne, vjerske, etničke, klasne).</div>
+
+    <div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">05 · Funkcionalistički pogled — Parsons</div><span class="read-time">⏱ 3 min</span><div class="sec-line"></div></div>
+    <div class="prose"><strong>Talcott Parsons</strong>: nuklearna obitelj savršeno odgovara potrebama industrijskog kapitalizma.</div>
+
+    <!-- SVG: Parsons funkcije obitelji -->
+    <div class="av-canvas">
+      <div class="av-title">⚙️ Parsons — Funkcije nuklearne obitelji (klikni za detalje)</div>
+      <svg viewBox="0 0 680 120" xmlns="http://www.w3.org/2000/svg" style="max-width:100%;height:auto">
+        <g class="svg-hotspot" onclick="showSvgTt(event,'Primarna socijalizacija (Parsons)','Obitelj je nezamjenjiva za PRIMARNU socijalizaciju — usvajanje temeljnih vrijednosti, normi, jezika i identiteta. Parsons: samo obitelj može pružiti emotivno okruženje nužno za zdrav razvoj djece. Škola i ostale institucije preuzimaju sekundarnu socijalizaciju.')">
+          <rect x="10" y="15" width="200" height="90" rx="12" fill="rgba(218,165,32,.07)" stroke="rgba(218,165,32,.22)" stroke-width="1.5"/>
+          <text x="110" y="40" text-anchor="middle" font-family="Outfit" font-size="10" fill="#F0C040" font-weight="700">PRIMARNA</text>
+          <text x="110" y="56" text-anchor="middle" font-family="Outfit" font-size="10" fill="#F0C040" font-weight="700">SOCIJALIZACIJA</text>
+          <text x="110" y="76" text-anchor="middle" font-family="Lora" font-size="9" fill="#F0E0B0">Temeljne vrijednosti</text>
+          <text x="110" y="92" text-anchor="middle" font-family="Lora" font-size="9" fill="#A89860">jezik · norme · identitet</text>
+          <text x="110" y="108" text-anchor="middle" font-family="JetBrains Mono" font-size="7" fill="#5A4828">↗ klikni</text>
+        </g>
+        <g class="svg-hotspot" onclick="showSvgTt(event,'Stabilizacija ličnosti (Parsons)','Odrasli trebaju emocionalnu potporu, ljubav i psihološku sigurnost — to pruža obitelj. Parsons: moderna obitelj je \\"haven in a heartless world\\" — utočište od hladnog radnog tržišta. Bez obitelji odrasli bi imali psihološke probleme u suočavanju s tržišnim imperativima.')">
+          <rect x="240" y="15" width="200" height="90" rx="12" fill="rgba(124,92,191,.07)" stroke="rgba(124,92,191,.22)" stroke-width="1.5"/>
+          <text x="340" y="40" text-anchor="middle" font-family="Outfit" font-size="10" fill="#9B59B6" font-weight="700">STABILIZACIJA</text>
+          <text x="340" y="56" text-anchor="middle" font-family="Outfit" font-size="10" fill="#9B59B6" font-weight="700">LIČNOSTI</text>
+          <text x="340" y="76" text-anchor="middle" font-family="Lora" font-size="9" fill="#F0E0B0">Emocionalna potpora</text>
+          <text x="340" y="92" text-anchor="middle" font-family="Lora" font-size="9" fill="#A89860">ljubav · psihološka sigurnost</text>
+          <text x="340" y="108" text-anchor="middle" font-family="JetBrains Mono" font-size="7" fill="#5A4828">↗ klikni</text>
+        </g>
+        <g class="svg-hotspot" onclick="showSvgTt(event,'Mobilnost (Parsons)','Nuklearna obitelj je GEOGRAFSKI MOBILNA — bez tereta proširene obitelji, par se može preseliti gdje god posao zahtijeva. Parsons: industrijski kapitalizam treba mobilan rad. Proširena obitelj bi bila suviše ukorijenjena. Nuklearna = savršena za tržište rada.')">
+          <rect x="470" y="15" width="200" height="90" rx="12" fill="rgba(39,174,96,.07)" stroke="rgba(39,174,96,.22)" stroke-width="1.5"/>
+          <text x="570" y="40" text-anchor="middle" font-family="Outfit" font-size="10" fill="#27AE60" font-weight="700">GEOGRAFSKA</text>
+          <text x="570" y="56" text-anchor="middle" font-family="Outfit" font-size="10" fill="#27AE60" font-weight="700">MOBILNOST</text>
+          <text x="570" y="76" text-anchor="middle" font-family="Lora" font-size="9" fill="#F0E0B0">Pokretna za tržište rada</text>
+          <text x="570" y="92" text-anchor="middle" font-family="Lora" font-size="9" fill="#A89860">kapitalizam treba fleksibil.</text>
+          <text x="570" y="108" text-anchor="middle" font-family="JetBrains Mono" font-size="7" fill="#5A4828">↗ klikni</text>
+        </g>
+      </svg>
+    </div>
+    <div class="svg-tooltip" id="svg-tooltip" onclick="hideSvgTt()"><span class="svg-tt-close" onclick="hideSvgTt()">✕</span><div class="svg-tt-title" id="svg-tt-title"></div><div class="svg-tt-body" id="svg-tt-body"></div></div>
+
+    <div class="box-tip"><div class="bt-ico">💡</div><div class="bt-body"><div class="bt-title">Maturski trick — Parsons i nuklearna obitelj</div><div class="bt-txt">Parsons govori o <strong>nuklearnoj</strong> obitelji (ne proširenoj!) kao idealnoj za kapitalizam. Razlog: (1) geografski mobilna — seli se za poslom, (2) specijalizirana — ne mora sama proizvoditi hranu, (3) emocionalnim utočištem. Pitanje: "Zašto Parsons podržava nuklearnu (a ne proširenu) obitelj?" → mobilnost i specijalizacija.</div></div></div>
+    <div class="prose">Parsons razlikuje i <strong>instrumentalne uloge</strong> (muž — zarađuje, donosi odluke) i <strong>ekspresivne uloge</strong> (žena — emocionalna potpora, briga za djecu). Kritika: ove uloge nisu prirodne nego društveno konstruirane.</div>
+
+    <div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">06 · Konfliktna perspektiva — Engels i marksisti</div><span class="read-time">⏱ 2 min</span><div class="sec-line"></div></div>
+    <div class="con scroll-hint">
+      <div class="cr"><div class="ck">⚡ Engels</div><div class="cv">Brak je <strong>pozornica klasne borbe</strong> — dobrobit jedne grupe (muškaraca) ostvaruje se na račun potlačenosti druge (žena). Obitelj = mikrokosmos kapitalizma.</div></div>
+      <div class="cr"><div class="ck">🏭 Marksistički feminizam</div><div class="cv">Kapitalistički sustav <strong>iskorištava besplatni rad kućanica</strong>. Ženska radna snaga je "rezervna armija rada" — zaposli se kad treba, otpusti kad ne treba, plaća manje.</div></div>
+      <div class="cr"><div class="ck">💢 Nasilje u obitelji</div><div class="cv">Marksisti: <strong>napaćeni radnik se doma iskaljava</strong> na ženi i djeci. Obitelj nije utočište — za mnoge je mjesto nasilja i eksploatacije.</div></div>
+      <div class="cr"><div class="ck">👩 Patrijarhalnost</div><div class="cv">Feministice: ženski kućanski rad je <strong>posljedica isključivanja žena s tržišta rada</strong>, ne urođena sklonost. Strukturalni, ne biološki uzrok.</div></div>
+    </div>
+
+    <div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">07 · Giddens — čisti odnos i suvremena obitelj</div>
 <span class="read-time">⏱ 2 min</span><div class="sec-line"></div></div>
+    <div class="pro-chip-wrap">
+      <span class="pro-chip-pre">Treba ti <b>Giddensov čisti odnos</b> kroz primjer?</span>
+      <a href="/ai-profesor?ctx=s08_giddens" target="_blank" rel="noopener" class="pro-chip" onclick="track('upsell_click',{ctx:'pro_chip_s08_giddens',variant:'chip',target:'ai_profesor'},'conversion')"><span class="pro-chip-ico">✦</span>Pitaj AI profesora</a>
+    </div>
+    <div class="box-int"><div class="box-int-lbl">🌹 Čisti odnos (Giddens)</div><div class="box-int-txt"><strong>Anthony Giddens</strong>: suvremeni odnosi nisu vezani uz tradiciju, ekonomiju ili reprodukciju — drže se samo dok donose <em>zadovoljstvo i ispunjenje</em> oboma partnera. Temelji se na <strong>povjerenju, intimnosti i razotkrivanju sebe</strong>.<br><br>Brak se sve više sklapa iz ljubavi, a ne ekonomskih razloga → razvod je legitiman izlaz ako odnos prestane pružati ispunjenje.</div></div>
 
-<div class="box-int"><div class="box-int-lbl">🌹 Čisti odnos (Giddens)</div><div class="box-int-txt"><strong>Anthony Giddens</strong>: suvremeni odnosi nisu vezani uz tradiciju, ekonomiju ili reprodukciju — drže se samo dok donose <em>zadovoljstvo i ispunjenje</em> oboma partnera. Temelji se na <strong>povjerenju, intimnosti i razotkrivanju sebe</strong>.<br/><br/>Brak se sve više sklapa iz ljubavi, a ne ekonomskih razloga → razvod je legitiman izlaz ako odnos prestane pružati ispunjenje.</div></div>
-<!-- SVG: Promjene u suvremenoj obitelji -->
-<div class="av-canvas">
-<div class="av-title">📊 Promjene u suvremenoj obitelji — klikni za detalje</div>
-<svg style="max-width:100%;height:auto" viewbox="0 0 680 160" xmlns="http://www.w3.org/2000/svg">
-<g class="svg-hotspot" onclick="showSvgTt(event,'Veće stope razvoda','Razvod je legaliziran i destigmatiziran u većini zapadnih zemalja. Razlozi: veća očekivanja od braka (čisti odnos), ekonomska neovisnost žena, sekularizacija. Kritičari: povećanje razvoda narušava stabilnost obitelji i šteti djeci. Giddens: razvod je legitiman odgovor na nezadovoljavajući odnos.')">
-<rect fill="rgba(192,57,43,.07)" height="68" rx="10" stroke="rgba(192,57,43,.22)" stroke-width="1.5" width="148" x="8" y="8"></rect>
-<text fill="#C0392B" font-family="Outfit" font-size="9" font-weight="700" text-anchor="middle" x="82" y="28">STOPE RAZVODA ↑</text>
-<text fill="#F0E0B0" font-family="Lora" font-size="8.5" text-anchor="middle" x="82" y="46">Destigmatizacija</text>
-<text fill="#A89860" font-family="Lora" font-size="8" text-anchor="middle" x="82" y="62">čisti odnos · ↗ klikni</text>
-</g>
-<g class="svg-hotspot" onclick="showSvgTt(event,'Kohabitacija i alternativni stilovi','Sve više parova živi zajedno bez formalnog braka (kohabitacija). Samačka domaćinstva rastu. LGBT+ obitelji pravno priznatije. Jednoroditeljske obitelji — najčešće majke. Rekonstituirane obitelji (step-families) — djeca iz različitih brakova.')">
-<rect fill="rgba(124,92,191,.07)" height="68" rx="10" stroke="rgba(124,92,191,.22)" stroke-width="1.5" width="148" x="170" y="8"></rect>
-<text fill="#9B59B6" font-family="Outfit" font-size="9" font-weight="700" text-anchor="middle" x="244" y="28">KOHABITACIJA ↑</text>
-<text fill="#F0E0B0" font-family="Lora" font-size="8.5" text-anchor="middle" x="244" y="46">Alternativni stilovi</text>
-<text fill="#A89860" font-family="Lora" font-size="8" text-anchor="middle" x="244" y="62">LGBT+ · samci · ↗ klikni</text>
-</g>
-<g class="svg-hotspot" onclick="showSvgTt(event,'Rađanje izvan braka','U mnogim europskim državama više od 50% djece radi se izvan formalnog braka. Deinstitucionalizacija braka — veza ne treba biti formalizirana. Nordijske države: 60%+ izvanbračnih rađanja, ali parovi su stabilni. Nije nužno znak nestabilnosti.')">
-<rect fill="rgba(41,128,185,.07)" height="68" rx="10" stroke="rgba(41,128,185,.22)" stroke-width="1.5" width="148" x="332" y="8"></rect>
-<text fill="#2980B9" font-family="Outfit" font-size="9" font-weight="700" text-anchor="middle" x="406" y="28">IZVANBRAČNA</text>
-<text fill="#2980B9" font-family="Outfit" font-size="9" font-weight="700" text-anchor="middle" x="406" y="44">RAĐANJA ↑</text>
-<text fill="#F0E0B0" font-family="Lora" font-size="8.5" text-anchor="middle" x="406" y="62">Deinstitucionalizacija</text>
-<text fill="#5A4828" font-family="JetBrains Mono" font-size="7" text-anchor="middle" x="406" y="76">↗ klikni</text>
-</g>
-<g class="svg-hotspot" drugi="" kućanstvo.')"="" onclick="showSvgTt(event,'Promjena uloga u obitelji','Instrumentalne i ekspresivne uloge (Parsons) sve manje jasno podijeljene. Žene su ekonomski neovisnije, muškarci više sudjeluju u kućanskim poslovima i odgoju. Egalitarna obitelj kao ideal. No: istraživanja pokazuju da i dalje postoji " posao"="" žena="" —="">
-<rect fill="rgba(39,174,96,.07)" height="68" rx="10" stroke="rgba(39,174,96,.22)" stroke-width="1.5" width="178" x="494" y="8"></rect>
-<text fill="#27AE60" font-family="Outfit" font-size="9" font-weight="700" text-anchor="middle" x="583" y="28">PROMJENA ULOGA</text>
-<text fill="#F0E0B0" font-family="Lora" font-size="8.5" text-anchor="middle" x="583" y="46">Egalitarna obitelj</text>
-<text fill="#A89860" font-family="Lora" font-size="8" text-anchor="middle" x="583" y="62">žene neovisnije · ↗ klikni</text>
-</g>
-<!-- Bottom row -->
-<g class="svg-hotspot" onclick="showSvgTt(event,'Jednoroditeljske obitelji','Porast jednoroditeljskih (samohranih roditelja) obitelji — najčešće majke (80%+). Uzroci: razvodi, izvanbračna rađanja, smrt partnera. Istraživanja: djeca iz jednoroditeljskih obitelji u prosjeku imaju niži akademski uspjeh — ali korelacija, ne uzrok.')">
-<rect fill="rgba(232,184,48,.07)" height="66" rx="10" stroke="rgba(232,184,48,.22)" stroke-width="1.5" width="148" x="8" y="88"></rect>
-<text fill="#E8B830" font-family="Outfit" font-size="9" font-weight="700" text-anchor="middle" x="82" y="108">JEDNORODITELJSKE</text>
-<text fill="#F0E0B0" font-family="Lora" font-size="8.5" text-anchor="middle" x="82" y="124">Obitelji ↑</text>
-<text fill="#5A4828" font-family="JetBrains Mono" font-size="7" text-anchor="middle" x="82" y="148">↗ klikni</text>
-</g>
-<g class="svg-hotspot" onclick="showSvgTt(event,'Kasniji brak i manje djece','Prosječna dob pri prvom braku u EU raste — sada 30+ godina. Fertiliteti pada ispod razine zamjene (2.1) u gotovo svim razvijenim državama. Razlozi: obrazovanje žena, troškovi stanovanja, nesigurnost tržišta rada, promjena vrijednosti.')">
-<rect fill="rgba(218,165,32,.07)" height="66" rx="10" stroke="rgba(218,165,32,.22)" stroke-width="1.5" width="148" x="170" y="88"></rect>
-<text fill="#DAA520" font-family="Outfit" font-size="9" font-weight="700" text-anchor="middle" x="244" y="108">KASNIJI BRAK</text>
-<text fill="#F0E0B0" font-family="Lora" font-size="8.5" text-anchor="middle" x="244" y="124">Manje djece · ↗ klikni</text>
-<text fill="#5A4828" font-family="JetBrains Mono" font-size="7" text-anchor="middle" x="244" y="144">fertilitet pada</text>
-</g>
-<g (1989.)="" class="svg-hotspot" djeteta="" formalizirala="" i="" konvencija="" mali="" nego="" o="" onclick="showSvgTt(event,'Demokratizacija obitelji','Giddens: moderna obitelj je demokratičnija — djeci se daje više prava i autonomije, odluke se više dogovaraju. Djete više nije " osoba="" ova="" posebnim="" potrebama="" prava.')"="" pravima="" pravima.="" s="" un="" čovjek"="">
-<rect fill="rgba(39,174,96,.07)" height="66" rx="10" stroke="rgba(39,174,96,.22)" stroke-width="1.5" width="148" x="332" y="88"></rect>
-<text fill="#27AE60" font-family="Outfit" font-size="9" font-weight="700" text-anchor="middle" x="406" y="108">DEMOKRATIZACIJA</text>
-<text fill="#F0E0B0" font-family="Lora" font-size="8.5" text-anchor="middle" x="406" y="124">Djeca imaju prava</text>
-<text fill="#5A4828" font-family="JetBrains Mono" font-size="7" text-anchor="middle" x="406" y="144">↗ klikni</text>
-</g>
-<g class="svg-hotspot" definicija="" fluidna.')"="" je="" obitelj="" obitelji"="" onclick="showSvgTt(event,'Rekonstituirane obitelji (step-families)','Porast razvoda → porast rekonstituiranih obitelji: djeca iz prethodnih brakova, novi partneri. Složeni obiteljski odnosi — stepmother, stepfather. Sociolog David Morgan: " ono="" postaje="" smatraju="" sve="" što="" људи="" —="">
-<rect fill="rgba(192,57,43,.07)" height="66" rx="10" stroke="rgba(192,57,43,.22)" stroke-width="1.5" width="178" x="494" y="88"></rect>
-<text fill="#C0392B" font-family="Outfit" font-size="9" font-weight="700" text-anchor="middle" x="583" y="108">REKONSTITUIRANE</text>
-<text fill="#F0E0B0" font-family="Lora" font-size="8.5" text-anchor="middle" x="583" y="124">Step-families ↑</text>
-<text fill="#5A4828" font-family="JetBrains Mono" font-size="7" text-anchor="middle" x="583" y="144">↗ klikni</text>
-</g>
-</svg>
-</div>
-<div class="box-tip"><div class="bt-ico">💡</div><div class="bt-body"><div class="bt-title">Maturski trick — Giddens "čisti odnos"</div><div class="bt-txt">Giddens: <strong>čisti odnos</strong> nije "čist" u smislu morala — znači <em>pročišćen od vanjskih pritisaka</em> (ekonomija, tradicija, religija). Ostaje samo ono što ga drži zajedno: uzajamno zadovoljstvo. Zato su razvodi legitimni — nema razloga ostati u lošem odnosu. Demokratizacija: djeca više nisu "mali odrasli" nego subjekti s pravima.</div></div></div>
-<div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">08 · Funkcionalistički vs konfliktni — usporedba</div><span class="read-time">⏱ 2 min</span><div class="sec-line"></div></div>
-<div class="con scroll-hint">
-<div class="cr"><div class="ck">⚙️ Funkcionalizam (Parsons)</div><div class="cv">Obitelj je <strong>nužna i korisna</strong> institucija. Funkcije: socijalizacija, stabilizacija ličnosti, geografska mobilnost, reprodukcija. Nuklearna = idealna za kapitalizam.</div></div>
-<div class="cr"><div class="ck">⚡ Konfliktna (Engels/marksisti)</div><div class="cv">Obitelj <strong>reproducira nejednakost</strong> — eksploatacija kućanica, nasilje, patrijarhalna dominacija. Odražava klasnu strukturu šire društva.</div></div>
-<div class="cr"><div class="ck">👩 Feminizam</div><div class="cv">Obitelj je <strong>mjesto reprodukcije rodne nejednakosti</strong>. Kućanski rad nije cijenjen. "Drugi posao" žena. Instrumentalne/ekspresivne uloge nisu prirodne.</div></div>
-<div class="cr"><div class="ck">🌹 Giddens</div><div class="cv">Obitelj se <strong>demokratizira</strong>. Čisti odnos — slobodan izbor, ne tradicija. Razvod je legitiman. Alternativni oblici su jednako valjani.</div></div>
-</div>
-<div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">09 · Alternativni stilovi i promjene u braku</div><span class="read-time">⏱ 2 min</span><div class="sec-line"></div></div>
-<div class="con scroll-hint">
-<div class="cr"><div class="ck">🏘 Komune</div><div class="cv">Alternativni stil: svaki muškarac u zajednici živi s svakom ženom, svi zajedno odgajaju djecu. Eksperimentalni oblik, vezan uz kontrakulturne pokrete 1960-ih (hippy). Rijedak i kratkotrajan u praksi.</div></div>
-<div class="cr"><div class="ck">💑 Kohabitacija</div><div class="cv">Najčešći alternativni stil. Zajednički život bez formalne bračne veze. U Skandinaviji norma — više od 50% prvih zajednica počinje kohabitacijom. U HR: i dalje rjeđe nego na zapadu.</div></div>
-<div class="cr"><div class="ck">🏠 Samačka domaćinstva</div><div class="cv">Sve veći udio u zapadnim društvima — posebno u gradovima. Posljedica: kasnijeg sklapanja braka, razvoda, starenja stanovništva. Individualizacija društva.</div></div>
-<div class="cr"><div class="ck">👩 Jednoroditeljske obitelji</div><div class="cv">Najčešće majke (80%+). Uzroci: razvod, izvanbračna rađanja, smrt partnera. Ekonomski ranjivije — višestruki teret zarađivanja + odgoja. Socijalna isključenost kao rizik.</div></div>
-<div class="cr"><div class="ck">🌈 LGBT+ obitelji</div><div class="cv">Sve veće pravno i socijalno priznanje. Istraživanja: djeca iz istospolnih obitelji ne razlikuju se u razvoju od djece heteroseksualnih roditelja. Suprotno konzervativnoj kritici.</div></div>
-</div>
-<div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">10 · Maturski primjeri</div><span class="read-time">⏱ 3 min</span><div class="sec-line"></div></div>
-<div class="mat-ex">
-<div class="mat-ex-hd"><div class="mat-ex-title">📝 Primjer 1 — Višestruki izbor</div><div class="mat-ex-type">Parsons · Funkcije obitelji · 1 bod</div></div>
-<div class="mat-ex-body">
-<div class="mat-ex-q">Talcott Parsons smatra da nuklearna obitelj savršeno odgovara potrebama industrijskog kapitalizma. Koja je od navedenih JEDNA od njegovih funkcija obitelji?</div>
-<div class="mat-ex-opts">
-<div class="mat-ex-opt"><span class="opt-letter">A.</span> reproducira klasnu nejednakost</div>
-<div class="mat-ex-opt correct"><span class="opt-letter">B.</span> stabilizacija ličnosti odraslih ✓</div>
-<div class="mat-ex-opt"><span class="opt-letter">C.</span> stvara patrijarhalnu dominaciju</div>
-<div class="mat-ex-opt"><span class="opt-letter">D.</span> destabilizira tržište rada</div>
-</div>
-<button class="mat-ex-reveal" onclick="this.style.display='none';document.getElementById('mx1').classList.add('show')">Prikaži analizu →</button>
-<div class="mat-ex-analysis" id="mx1"><div class="mat-ex-analysis-title">Zašto B?</div><div class="mat-ex-analysis-txt">Parsons (funkcionalizam): obitelj ima dvije ključne funkcije — <strong>primarna socijalizacija</strong> djece i <strong>stabilizacija ličnosti</strong> odraslih (emocionalna potpora u hladnom poslovnom svijetu). Reprodukcija nejednakosti = marksistička perspektiva. Patrijarhalna dominacija = feministička kritika.</div></div>
-</div>
-</div>
-<div class="mat-ex">
-<div class="mat-ex-hd"><div class="mat-ex-title">📝 Primjer 2 — Višestruki izbor</div><div class="mat-ex-type">Giddens · Čisti odnos · 1 bod</div></div>
-<div class="mat-ex-body">
-<div class="mat-ex-q">Anthony Giddens tvrdi da se suvremeni brak temelji na "čistom odnosu". Što to znači?</div>
-<div class="mat-ex-opts">
-<div class="mat-ex-opt"><span class="opt-letter">A.</span> brak se sklapa iz ekonomskih razloga</div>
-<div class="mat-ex-opt"><span class="opt-letter">B.</span> brak je tradicijski i religiozno određen</div>
-<div class="mat-ex-opt correct"><span class="opt-letter">C.</span> odnos traje samo dok donosi zadovoljstvo — temelji se na povjerenju i intimnosti ✓</div>
-<div class="mat-ex-opt"><span class="opt-letter">D.</span> brak je ekonomska institucija za reprodukciju</div>
-</div>
-<button class="mat-ex-reveal" onclick="this.style.display='none';document.getElementById('mx2').classList.add('show')">Prikaži analizu →</button>
-<div class="mat-ex-analysis" id="mx2"><div class="mat-ex-analysis-title">Ključni pojam:</div><div class="mat-ex-analysis-txt">Giddens: <strong>čisti odnos</strong> = odnos koji traje samo dok donosi uzajamno zadovoljstvo. Temelji se na povjerenju, intimnosti i razotkrivanju sebe. Nije vezan uz ekonomiju, tradiciju ni religiju. Posljedica: legitimni razvod kad odnos prestane funkcionirati.</div></div>
-</div>
-</div>
-<div class="mat-ex">
-<div class="mat-ex-hd"><div class="mat-ex-title">📝 Primjer 3 — Kratki odgovor</div><div class="mat-ex-type">Lévi-Strauss · Incest tabu · 1 bod</div></div>
-<div class="mat-ex-body">
-<div class="mat-ex-q">Lévi-Strauss objašnjava zabranu incesta. Koje je njegovo objašnjenje?</div>
-<div style="font-family:var(--mono);font-size:11px;color:var(--amber-l);padding:8px 14px;background:var(--dim-am);border:1px solid var(--bd-am);border-radius:var(--r2);display:inline-block;margin-bottom:12px">Zabrana primorava na traženje partnera izvan obitelji → savezi → prijelaz iz prirode u kulturu</div>
-<button class="mat-ex-reveal" onclick="this.style.display='none';document.getElementById('mx3').classList.add('show')">Prikaži analizu →</button>
-<div class="mat-ex-analysis" id="mx3"><div class="mat-ex-analysis-title">Razlikuj autore:</div><div class="mat-ex-analysis-txt"><strong>Lévi-Strauss</strong>: zabrana = osnova društvenosti, prisiljava na egzogamiju i saveze. <strong>Malinowski</strong>: zabrana = zaštita obiteljske kohezije od ljubomore. <strong>Westermarck</strong>: psihološka nezainteresiranost (biološki). Na maturi: "tko govori o prijelazu iz prirode u kulturu?" → uvijek Lévi-Strauss.</div></div>
-</div>
-</div>
-<div class="print-header"><h1>Maturiraj.hr — Sociologija S08</h1><p>Obitelj i brak · Zapamti u 30 sekundi</p></div>
-<div class="box-20" id="zapamti-box">
-<div class="b20-lbl" style="display:flex;justify-content:space-between;align-items:center"><span>⚡ Zapamti u 30 sekundi</span><button class="print-btn no-print" onclick="printZapamti()">🖨 Isprintaj</button></div>
-<ul class="b20-list">
-<li class="b20-item"><span class="b20-dot"></span><strong>Nuklearna</strong> = supružnici + djeca · <strong>Proširena</strong> = svi krvni srodnici · <strong>Kohabitacija</strong> = bez braka</li>
-<li class="b20-item"><span class="b20-dot"></span><strong>Poliginija</strong> = 1 muškarac + više žena (najčešća poligamija) · <strong>Poliandrija</strong> = 1 žena + više muškaraca (rijetka)</li>
-<li class="b20-item"><span class="b20-dot"></span><strong>Egzogamija</strong> = brak izvan grupe · <strong>Endogamija</strong> = brak unutar grupe (rasna, vjerska, klasna)</li>
-<li class="b20-item"><span class="b20-dot"></span><strong>Incest tabu</strong>: Malinowski = ljubomora/razdor · Lévi-Strauss = savezi/kultura · Westermarck = psihološka nezainteresiranost</li>
-<li class="b20-item"><span class="b20-dot"></span><strong>Parsons</strong> (funkcionalizam): primarna socijalizacija + stabilizacija ličnosti + geografska mobilnost</li>
-<li class="b20-item"><span class="b20-dot"></span><strong>Engels/marksisti</strong>: obitelj = eksploatacija kućanica, žene = rezervna armija rada, nasilje</li>
-<li class="b20-item"><span class="b20-dot"></span><strong>Giddens</strong>: čisti odnos = povjerenje + intimnost + razotkrivanje · traje dok donosi zadovoljstvo · legitimni razvod</li>
-<li class="b20-item"><span class="b20-dot"></span><strong>Instrumentalne uloge</strong> (Parsons) = muž/zarađuje · <strong>Ekspresivne</strong> = žena/emocionalna potpora · kritika: socijalna konstrukcija</li>
-<li class="b20-item"><span class="b20-dot"></span><strong>Promjene</strong>: stope razvoda ↑ · kohabitacija ↑ · jednoroditeljske ↑ · kasniji brak · izvanbračna rađanja ↑</li>
-<li class="b20-item"><span class="b20-dot"></span><strong>Patrijarhalnost</strong> = muškarac odlučuje · <strong>Matrijarhalnost</strong> = nema dokaza da je prevladavala · <strong>Egalitarna</strong> = jednaka moć</li>
-</ul>
-</div>
+    <!-- SVG: Promjene u suvremenoj obitelji -->
+    <div class="av-canvas">
+      <div class="av-title">📊 Promjene u suvremenoj obitelji — klikni za detalje</div>
+      <svg viewBox="0 0 680 160" xmlns="http://www.w3.org/2000/svg" style="max-width:100%;height:auto">
+        <g class="svg-hotspot" onclick="showSvgTt(event,'Veće stope razvoda','Razvod je legaliziran i destigmatiziran u većini zapadnih zemalja. Razlozi: veća očekivanja od braka (čisti odnos), ekonomska neovisnost žena, sekularizacija. Kritičari: povećanje razvoda narušava stabilnost obitelji i šteti djeci. Giddens: razvod je legitiman odgovor na nezadovoljavajući odnos.')">
+          <rect x="8" y="8" width="148" height="68" rx="10" fill="rgba(192,57,43,.07)" stroke="rgba(192,57,43,.22)" stroke-width="1.5"/>
+          <text x="82" y="28" text-anchor="middle" font-family="Outfit" font-size="9" fill="#C0392B" font-weight="700">STOPE RAZVODA ↑</text>
+          <text x="82" y="46" text-anchor="middle" font-family="Lora" font-size="8.5" fill="#F0E0B0">Destigmatizacija</text>
+          <text x="82" y="62" text-anchor="middle" font-family="Lora" font-size="8" fill="#A89860">čisti odnos · ↗ klikni</text>
+        </g>
+        <g class="svg-hotspot" onclick="showSvgTt(event,'Kohabitacija i alternativni stilovi','Sve više parova živi zajedno bez formalnog braka (kohabitacija). Samačka domaćinstva rastu. LGBT+ obitelji pravno priznatije. Jednoroditeljske obitelji — najčešće majke. Rekonstituirane obitelji (step-families) — djeca iz različitih brakova.')">
+          <rect x="170" y="8" width="148" height="68" rx="10" fill="rgba(124,92,191,.07)" stroke="rgba(124,92,191,.22)" stroke-width="1.5"/>
+          <text x="244" y="28" text-anchor="middle" font-family="Outfit" font-size="9" fill="#9B59B6" font-weight="700">KOHABITACIJA ↑</text>
+          <text x="244" y="46" text-anchor="middle" font-family="Lora" font-size="8.5" fill="#F0E0B0">Alternativni stilovi</text>
+          <text x="244" y="62" text-anchor="middle" font-family="Lora" font-size="8" fill="#A89860">LGBT+ · samci · ↗ klikni</text>
+        </g>
+        <g class="svg-hotspot" onclick="showSvgTt(event,'Rađanje izvan braka','U mnogim europskim državama više od 50% djece radi se izvan formalnog braka. Deinstitucionalizacija braka — veza ne treba biti formalizirana. Nordijske države: 60%+ izvanbračnih rađanja, ali parovi su stabilni. Nije nužno znak nestabilnosti.')">
+          <rect x="332" y="8" width="148" height="68" rx="10" fill="rgba(41,128,185,.07)" stroke="rgba(41,128,185,.22)" stroke-width="1.5"/>
+          <text x="406" y="28" text-anchor="middle" font-family="Outfit" font-size="9" fill="#2980B9" font-weight="700">IZVANBRAČNA</text>
+          <text x="406" y="44" text-anchor="middle" font-family="Outfit" font-size="9" fill="#2980B9" font-weight="700">RAĐANJA ↑</text>
+          <text x="406" y="62" text-anchor="middle" font-family="Lora" font-size="8.5" fill="#F0E0B0">Deinstitucionalizacija</text>
+          <text x="406" y="76" text-anchor="middle" font-family="JetBrains Mono" font-size="7" fill="#5A4828">↗ klikni</text>
+        </g>
+        <g class="svg-hotspot" onclick="showSvgTt(event,'Promjena uloga u obitelji','Instrumentalne i ekspresivne uloge (Parsons) sve manje jasno podijeljene. Žene su ekonomski neovisnije, muškarci više sudjeluju u kućanskim poslovima i odgoju. Egalitarna obitelj kao ideal. No: istraživanja pokazuju da i dalje postoji "drugi posao" žena — kućanstvo.')">
+          <rect x="494" y="8" width="178" height="68" rx="10" fill="rgba(39,174,96,.07)" stroke="rgba(39,174,96,.22)" stroke-width="1.5"/>
+          <text x="583" y="28" text-anchor="middle" font-family="Outfit" font-size="9" fill="#27AE60" font-weight="700">PROMJENA ULOGA</text>
+          <text x="583" y="46" text-anchor="middle" font-family="Lora" font-size="8.5" fill="#F0E0B0">Egalitarna obitelj</text>
+          <text x="583" y="62" text-anchor="middle" font-family="Lora" font-size="8" fill="#A89860">žene neovisnije · ↗ klikni</text>
+        </g>
+        <!-- Bottom row -->
+        <g class="svg-hotspot" onclick="showSvgTt(event,'Jednoroditeljske obitelji','Porast jednoroditeljskih (samohranih roditelja) obitelji — najčešće majke (80%+). Uzroci: razvodi, izvanbračna rađanja, smrt partnera. Istraživanja: djeca iz jednoroditeljskih obitelji u prosjeku imaju niži akademski uspjeh — ali korelacija, ne uzrok.')">
+          <rect x="8" y="88" width="148" height="66" rx="10" fill="rgba(232,184,48,.07)" stroke="rgba(232,184,48,.22)" stroke-width="1.5"/>
+          <text x="82" y="108" text-anchor="middle" font-family="Outfit" font-size="9" fill="#E8B830" font-weight="700">JEDNORODITELJSKE</text>
+          <text x="82" y="124" text-anchor="middle" font-family="Lora" font-size="8.5" fill="#F0E0B0">Obitelji ↑</text>
+          <text x="82" y="148" text-anchor="middle" font-family="JetBrains Mono" font-size="7" fill="#5A4828">↗ klikni</text>
+        </g>
+        <g class="svg-hotspot" onclick="showSvgTt(event,'Kasniji brak i manje djece','Prosječna dob pri prvom braku u EU raste — sada 30+ godina. Fertiliteti pada ispod razine zamjene (2.1) u gotovo svim razvijenim državama. Razlozi: obrazovanje žena, troškovi stanovanja, nesigurnost tržišta rada, promjena vrijednosti.')">
+          <rect x="170" y="88" width="148" height="66" rx="10" fill="rgba(218,165,32,.07)" stroke="rgba(218,165,32,.22)" stroke-width="1.5"/>
+          <text x="244" y="108" text-anchor="middle" font-family="Outfit" font-size="9" fill="#DAA520" font-weight="700">KASNIJI BRAK</text>
+          <text x="244" y="124" text-anchor="middle" font-family="Lora" font-size="8.5" fill="#F0E0B0">Manje djece · ↗ klikni</text>
+          <text x="244" y="144" text-anchor="middle" font-family="JetBrains Mono" font-size="7" fill="#5A4828">fertilitet pada</text>
+        </g>
+        <g class="svg-hotspot" onclick="showSvgTt(event,'Demokratizacija obitelji','Giddens: moderna obitelj je demokratičnija — djeci se daje više prava i autonomije, odluke se više dogovaraju. Djete više nije "mali čovjek" nego osoba s posebnim potrebama i pravima. Konvencija UN o pravima djeteta (1989.) formalizirala ova prava.')">
+          <rect x="332" y="88" width="148" height="66" rx="10" fill="rgba(39,174,96,.07)" stroke="rgba(39,174,96,.22)" stroke-width="1.5"/>
+          <text x="406" y="108" text-anchor="middle" font-family="Outfit" font-size="9" fill="#27AE60" font-weight="700">DEMOKRATIZACIJA</text>
+          <text x="406" y="124" text-anchor="middle" font-family="Lora" font-size="8.5" fill="#F0E0B0">Djeca imaju prava</text>
+          <text x="406" y="144" text-anchor="middle" font-family="JetBrains Mono" font-size="7" fill="#5A4828">↗ klikni</text>
+        </g>
+        <g class="svg-hotspot" onclick="showSvgTt(event,'Rekonstituirane obitelji (step-families)','Porast razvoda → porast rekonstituiranih obitelji: djeca iz prethodnih brakova, novi partneri. Složeni obiteljski odnosi — stepmother, stepfather. Sociolog David Morgan: "obitelj je sve ono što људи smatraju obitelji" — definicija postaje fluidna.')">
+          <rect x="494" y="88" width="178" height="66" rx="10" fill="rgba(192,57,43,.07)" stroke="rgba(192,57,43,.22)" stroke-width="1.5"/>
+          <text x="583" y="108" text-anchor="middle" font-family="Outfit" font-size="9" fill="#C0392B" font-weight="700">REKONSTITUIRANE</text>
+          <text x="583" y="124" text-anchor="middle" font-family="Lora" font-size="8.5" fill="#F0E0B0">Step-families ↑</text>
+          <text x="583" y="144" text-anchor="middle" font-family="JetBrains Mono" font-size="7" fill="#5A4828">↗ klikni</text>
+        </g>
+      </svg>
+    </div>
 
-<div style="background:var(--card);border:1px solid var(--bd-am);border-radius:22px;padding:24px 28px;margin:26px 0;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;position:relative;overflow:hidden"><div style="position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,transparent,var(--amber),var(--honey),transparent)"></div><div><div style="font-family:var(--display);font-size:8px;color:var(--amber);letter-spacing:2.5px;text-transform:uppercase;margin-bottom:6px">→ Sljedeće poglavlje</div><div style="font-family:var(--serif);font-size:18px;font-weight:600;color:var(--t1);margin-bottom:4px">S09 · Obrazovanje</div><div style="font-family:var(--serif);font-size:13px;color:var(--t2)">Funkcije obrazovanja · skriveni kurikulum · Bourdieu · nejednakost</div></div><span style="padding:11px 24px;background:linear-gradient(135deg,var(--amber-d),var(--amber),var(--honey));color:#0C0A04;border-radius:var(--r2);font-family:var(--display);font-size:10px;font-weight:700;letter-spacing:1.5px;cursor:pointer;text-transform:uppercase">Nastavi →</span></div>
+    <div class="box-tip"><div class="bt-ico">💡</div><div class="bt-body"><div class="bt-title">Maturski trick — Giddens "čisti odnos"</div><div class="bt-txt">Giddens: <strong>čisti odnos</strong> nije "čist" u smislu morala — znači <em>pročišćen od vanjskih pritisaka</em> (ekonomija, tradicija, religija). Ostaje samo ono što ga drži zajedno: uzajamno zadovoljstvo. Zato su razvodi legitimni — nema razloga ostati u lošem odnosu. Demokratizacija: djeca više nisu "mali odrasli" nego subjekti s pravima.</div></div></div>
+    <div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">08 · Funkcionalistički vs konfliktni — usporedba</div><span class="read-time">⏱ 2 min</span><div class="sec-line"></div></div>
+    <div class="con scroll-hint">
+      <div class="cr"><div class="ck">⚙️ Funkcionalizam (Parsons)</div><div class="cv">Obitelj je <strong>nužna i korisna</strong> institucija. Funkcije: socijalizacija, stabilizacija ličnosti, geografska mobilnost, reprodukcija. Nuklearna = idealna za kapitalizam.</div></div>
+      <div class="cr"><div class="ck">⚡ Konfliktna (Engels/marksisti)</div><div class="cv">Obitelj <strong>reproducira nejednakost</strong> — eksploatacija kućanica, nasilje, patrijarhalna dominacija. Odražava klasnu strukturu šire društva.</div></div>
+      <div class="cr"><div class="ck">👩 Feminizam</div><div class="cv">Obitelj je <strong>mjesto reprodukcije rodne nejednakosti</strong>. Kućanski rad nije cijenjen. "Drugi posao" žena. Instrumentalne/ekspresivne uloge nisu prirodne.</div></div>
+      <div class="cr"><div class="ck">🌹 Giddens</div><div class="cv">Obitelj se <strong>demokratizira</strong>. Čisti odnos — slobodan izbor, ne tradicija. Razvod je legitiman. Alternativni oblici su jednako valjani.</div></div>
+    </div>
 
-<div class="nav-row"><a class="nb" href="#" onclick="goSoc(7);return false">← S07</a><button class="nb primary" onclick="sw(1)">Perspektive →</button><button class="nb" onclick="goSoc(9)">S09 · Obrazovanje i školstvo →</button></div>
-</div>
-<!-- TAB 1 · SCENARIJI -->
-<!-- TAB 1 · PERSPEKTIVE -->
-<div class="layer" id="l1">
-<div class="slbl">01 · Tri perspektive — dolazi gotovo SVAKI put na maturi</div>
-<div class="prose">Ovo je <strong>najvažnija tablica u cijeloj sociologiji</strong>. Tri perspektive se provlače kroz SVAKU temu — obrazovanje, obitelj, religiju, stratifikaciju. Moraš ih znati napamet.</div>
-<!-- FULL 4-COLUMN TABLE -->
-<div class="scroll-hint" style="overflow-x:auto;margin:14px 0">
-<div class="cmp" style="grid-template-columns:minmax(100px,22%) 1fr 1fr 1fr;min-width:640px">
-<div class="cmp-cell cmp-hd">Aspekt</div><div class="cmp-cell cmp-hd">⚙️ Funkcionalizam</div><div class="cmp-cell cmp-hd">⚡ Konfliktna</div><div class="cmp-cell cmp-hd">🎭 Interakcionizam</div>
-<div class="cmp-cell"><strong>Ključno pitanje</strong></div><div class="cmp-cell">Kako društvo <em>funkcionira</em> kao cjelina?</div><div class="cmp-cell">Tko ima <em>moć</em> i tko je potlačen?</div><div class="cmp-cell">Kako ljudi <em>stvaraju značenja</em> u interakciji?</div>
-<div class="cmp-cell"><strong>Razina</strong></div><div class="cmp-cell"><em>Makro</em></div><div class="cmp-cell"><em>Makro</em></div><div class="cmp-cell"><em>Mikro</em></div>
-<div class="cmp-cell"><strong>Metafora</strong></div><div class="cmp-cell">Društvo = <em>organizam</em></div><div class="cmp-cell">Društvo = <em>arena borbe</em></div><div class="cmp-cell">Društvo = <em>pozornica</em></div>
-<div class="cmp-cell"><strong>Autori</strong></div><div class="cmp-cell"><em>Spencer, Durkheim, Parsons, Merton, Gans</em></div><div class="cmp-cell"><em>Marx, Coser</em></div><div class="cmp-cell"><em>Weber, Goffman, Mead, Cooley, Garfinkel</em></div>
-<div class="cmp-cell"><strong>O školi</strong></div><div class="cmp-cell">Selekcija najsposobnijih, prenosi vrijednosti</div><div class="cmp-cell">Ideološki aparat države, reproducira nejednakost</div><div class="cmp-cell">Tipiziranje i etiketiranje učenika, samoispunjujuće proročanstvo</div>
-<div class="cmp-cell"><strong>O religiji</strong></div><div class="cmp-cell">Integracija društva, socijalna kontrola</div><div class="cmp-cell">„Opijum za mase" — opravdava nejednakost</div><div class="cmp-cell">Kako vjernici pridaju značenje ritualima</div>
-<div class="cmp-cell"><strong>O obitelji</strong></div><div class="cmp-cell">Socijalizacija, emocionalna potpora, stabilizacija ličnosti</div><div class="cmp-cell">Mjesto dominacije muškaraca, klasna borba u malom</div><div class="cmp-cell">Svakodnevna pregovaranja uloga unutar obitelji</div>
-<div class="cmp-cell"><strong>Promjena</strong></div><div class="cmp-cell">Spora, evolucijska, za stabilnost</div><div class="cmp-cell">Sukob je motor promjene</div><div class="cmp-cell">Promjene nastaju iz interakcija</div>
-<div class="cmp-cell"><strong>Slabost</strong></div><div class="cmp-cell">Ignorira nejednakost i sukobe</div><div class="cmp-cell">Pretjerano naglašava sukobe</div><div class="cmp-cell">Ignorira šire strukturalne sile</div>
-</div>
-</div>
-<div class="box-tip"><div class="bt-ico">💡</div><div class="bt-body"><div class="bt-title">Maturski trick — prepoznaj po ključnim riječima</div><div class="bt-txt"><strong>Funkcionalizam:</strong> „sustav", „funkcija", „stabilnost", „konsenzus", „integracija" → odgovor je funkcionalizam.<br/><strong>Konfliktna:</strong> „moć", „nejednakost", „sukob", „eksploatacija", „klasa" → konfliktna perspektiva.<br/><strong>Interakcionizam:</strong> „značenje", „interakcija", „svakodnevica", „interpretacija", „simboli" → interakcionistička.</div></div></div>
-<div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">02 · Kako 3 perspektive gledaju obitelj i brak</div><div class="sec-line"></div></div>
-<div class="prose">Je li obitelj „temelj društva" ili „mjesto dominacije"? 3 perspektive radikalno se razlikuju — <strong>čest maturski esej</strong>.</div>
-<div class="scroll-hint" style="overflow-x:auto;margin:14px 0">
-<div class="cmp" style="grid-template-columns:minmax(100px,22%) 1fr 1fr 1fr;min-width:640px">
-<div class="cmp-cell cmp-hd">Aspekt</div>
-<div class="cmp-cell cmp-hd">⚙️ Funkcionalizam</div>
-<div class="cmp-cell cmp-hd">⚡ Konfliktna</div>
-<div class="cmp-cell cmp-hd">🎭 Interakcionizam</div>
-<div class="cmp-cell"><strong>Kako gledaju</strong></div>
-<div class="cmp-cell">Obitelj = <em>stup društva</em>. Parsonsove 2 funkcije: primarna socijalizacija + stabilizacija ličnosti.</div>
-<div class="cmp-cell">Obitelj = <em>mjesto patrijarhalne dominacije</em> i reprodukcije klase. Engels: monogamija nastala s privatnim vlasništvom.</div>
-<div class="cmp-cell">Obitelj = <em>konstruirana u interakciji</em> · „doing family" (Morgan) · značenja se pregovaraju.</div>
-<div class="cmp-cell"><strong>Ključni autori</strong></div>
-<div class="cmp-cell"><em>Parsons, Murdock (univerzalnost nuklearne obitelji)</em></div>
-<div class="cmp-cell"><em>Engels, feminističke teoretičarke (Oakley, Delphy)</em></div>
-<div class="cmp-cell"><em>Morgan ("Family Practices"), Giddens ("čisti odnos")</em></div>
-</div>
-</div>
-<div class="box-tip"><div class="bt-ico">💡</div><div class="bt-body"><div class="bt-title">Maturski trick za prepoznavanje</div><div class="bt-txt"><strong>Funk:</strong> „funkcije obitelji", „socijalizacija", „stabilizacija" → Parsons/Murdock.<br/><strong>Konflikt:</strong> „patrijarhat", „neplaćeni rad", „reprodukcija klase" → feministkinje/Engels.<br/><strong>Inter:</strong> „čisti odnos", „doing family" → Giddens/Morgan.</div></div></div>
-<div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">03 · Maturski primjer</div><div class="sec-line"></div></div>
-<div class="mat-ex">
-<div class="mat-ex-hd"><div class="mat-ex-title">📝 Primjer — prepoznaj perspektivu</div><div class="mat-ex-type">S08 perspektiva · 1 bod</div></div>
-<div class="mat-ex-body">
-<div class="mat-ex-q">„Žena u tradicionalnoj obitelji radi neplaćeni kućanski rad koji je ekonomski neophodan kapitalizmu — reproducira radnu snagu." Koja perspektiva?</div>
-<button class="mat-ex-reveal" onclick="this.style.display='none';document.getElementById('persp-s08-mat').classList.add('show')">Prikaži odgovor →</button>
-<div class="mat-ex-analysis" id="persp-s08-mat"><div class="mat-ex-analysis-title">Odgovor:</div><div class="mat-ex-analysis-txt">Konfliktna (marksističko-feministička). Oakley i Delphy — domaći rad = skrivena eksploatacija za kapital.</div></div>
-</div>
-</div>
-<!-- Discere CTA -->
+    <div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">09 · Alternativni stilovi i promjene u braku</div><span class="read-time">⏱ 2 min</span><div class="sec-line"></div></div>
+    <div class="con scroll-hint">
+      <div class="cr"><div class="ck">🏘 Komune</div><div class="cv">Alternativni stil: svaki muškarac u zajednici živi s svakom ženom, svi zajedno odgajaju djecu. Eksperimentalni oblik, vezan uz kontrakulturne pokrete 1960-ih (hippy). Rijedak i kratkotrajan u praksi.</div></div>
+      <div class="cr"><div class="ck">💑 Kohabitacija</div><div class="cv">Najčešći alternativni stil. Zajednički život bez formalne bračne veze. U Skandinaviji norma — više od 50% prvih zajednica počinje kohabitacijom. U HR: i dalje rjeđe nego na zapadu.</div></div>
+      <div class="cr"><div class="ck">🏠 Samačka domaćinstva</div><div class="cv">Sve veći udio u zapadnim društvima — posebno u gradovima. Posljedica: kasnijeg sklapanja braka, razvoda, starenja stanovništva. Individualizacija društva.</div></div>
+      <div class="cr"><div class="ck">👩 Jednoroditeljske obitelji</div><div class="cv">Najčešće majke (80%+). Uzroci: razvod, izvanbračna rađanja, smrt partnera. Ekonomski ranjivije — višestruki teret zarađivanja + odgoja. Socijalna isključenost kao rizik.</div></div>
+      <div class="cr"><div class="ck">🌈 LGBT+ obitelji</div><div class="cv">Sve veće pravno i socijalno priznanje. Istraživanja: djeca iz istospolnih obitelji ne razlikuju se u razvoju od djece heteroseksualnih roditelja. Suprotno konzervativnoj kritici.</div></div>
+    </div>
 
-<div class="nav-row"><button class="nb" onclick="sw(0)">← Gradivo</button><button class="nb primary" onclick="sw(2)">Scenariji →</button></div>
-</div>
-<div class="layer" id="l2">
-<div class="slbl">Primijeni na primjer — maturski format</div>
-<div class="prose">Na pravoj maturi dobiješ <strong>situaciju iz života</strong> i moraš prepoznati pojam. Evo 8 treninga:</div>
-<div class="scn-prog"><div class="scn-prog-fill" id="scn-prog-fill" style="width:0%"></div></div>
-<div class="mat-ex"><div class="mat-ex-hd"><div class="mat-ex-title">🔍 Scenarij</div><div class="mat-ex-type" id="scn-counter">1 / 8</div></div><div class="mat-ex-body"><div id="scn-text" style="font-family:var(--serif);font-size:14.5px;color:var(--t1);line-height:1.8;margin-bottom:16px;padding:14px;background:rgba(218,165,32,.04);border-radius:var(--r2);border-left:3px solid var(--amber)"></div><div class="mat-ex-q" id="scn-q"></div><div class="sc-opts" id="scn-opts"></div><div class="sc-fb" id="scn-fb"></div><div style="text-align:center;margin-top:14px"><button class="mat-ex-reveal" id="scn-next" onclick="scnNext()" style="display:none">Sljedeći scenarij →</button></div><div id="scn-score" style="display:none"></div></div></div>
+    <div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">10 · Maturski primjeri</div><span class="read-time">⏱ 3 min</span><div class="sec-line"></div></div>
+    <div class="mat-ex">
+      <div class="mat-ex-hd"><div class="mat-ex-title">📝 Primjer 1 — Višestruki izbor</div><div class="mat-ex-type">Parsons · Funkcije obitelji · 1 bod</div></div>
+      <div class="mat-ex-body">
+        <div class="mat-ex-q">Talcott Parsons smatra da nuklearna obitelj savršeno odgovara potrebama industrijskog kapitalizma. Koja je od navedenih JEDNA od njegovih funkcija obitelji?</div>
+        <div class="mat-ex-opts">
+          <div class="mat-ex-opt"><span class="opt-letter">A.</span> reproducira klasnu nejednakost</div>
+          <div class="mat-ex-opt correct"><span class="opt-letter">B.</span> stabilizacija ličnosti odraslih ✓</div>
+          <div class="mat-ex-opt"><span class="opt-letter">C.</span> stvara patrijarhalnu dominaciju</div>
+          <div class="mat-ex-opt"><span class="opt-letter">D.</span> destabilizira tržište rada</div>
+        </div>
+        <button class="mat-ex-reveal" onclick="this.style.display='none';document.getElementById('mx1').classList.add('show')">Prikaži analizu →</button>
+        <div class="mat-ex-analysis" id="mx1"><div class="mat-ex-analysis-title">Zašto B?</div><div class="mat-ex-analysis-txt">Parsons (funkcionalizam): obitelj ima dvije ključne funkcije — <strong>primarna socijalizacija</strong> djece i <strong>stabilizacija ličnosti</strong> odraslih (emocionalna potpora u hladnom poslovnom svijetu). Reprodukcija nejednakosti = marksistička perspektiva. Patrijarhalna dominacija = feministička kritika.</div></div>
+      </div>
+    </div>
+    <div class="mat-ex">
+      <div class="mat-ex-hd"><div class="mat-ex-title">📝 Primjer 2 — Višestruki izbor</div><div class="mat-ex-type">Giddens · Čisti odnos · 1 bod</div></div>
+      <div class="mat-ex-body">
+        <div class="mat-ex-q">Anthony Giddens tvrdi da se suvremeni brak temelji na "čistom odnosu". Što to znači?</div>
+        <div class="mat-ex-opts">
+          <div class="mat-ex-opt"><span class="opt-letter">A.</span> brak se sklapa iz ekonomskih razloga</div>
+          <div class="mat-ex-opt"><span class="opt-letter">B.</span> brak je tradicijski i religiozno određen</div>
+          <div class="mat-ex-opt correct"><span class="opt-letter">C.</span> odnos traje samo dok donosi zadovoljstvo — temelji se na povjerenju i intimnosti ✓</div>
+          <div class="mat-ex-opt"><span class="opt-letter">D.</span> brak je ekonomska institucija za reprodukciju</div>
+        </div>
+        <button class="mat-ex-reveal" onclick="this.style.display='none';document.getElementById('mx2').classList.add('show')">Prikaži analizu →</button>
+        <div class="mat-ex-analysis" id="mx2"><div class="mat-ex-analysis-title">Ključni pojam:</div><div class="mat-ex-analysis-txt">Giddens: <strong>čisti odnos</strong> = odnos koji traje samo dok donosi uzajamno zadovoljstvo. Temelji se na povjerenju, intimnosti i razotkrivanju sebe. Nije vezan uz ekonomiju, tradiciju ni religiju. Posljedica: legitimni razvod kad odnos prestane funkcionirati.</div></div>
+      </div>
+    </div>
+    <div class="mat-ex">
+      <div class="mat-ex-hd"><div class="mat-ex-title">📝 Primjer 3 — Kratki odgovor</div><div class="mat-ex-type">Lévi-Strauss · Incest tabu · 1 bod</div></div>
+      <div class="mat-ex-body">
+        <div class="mat-ex-q">Lévi-Strauss objašnjava zabranu incesta. Koje je njegovo objašnjenje?</div>
+        <div style="font-family:var(--mono);font-size:11px;color:var(--amber-l);padding:8px 14px;background:var(--dim-am);border:1px solid var(--bd-am);border-radius:var(--r2);display:inline-block;margin-bottom:12px">Zabrana primorava na traženje partnera izvan obitelji → savezi → prijelaz iz prirode u kulturu</div>
+        <button class="mat-ex-reveal" onclick="this.style.display='none';document.getElementById('mx3').classList.add('show')">Prikaži analizu →</button>
+        <div class="mat-ex-analysis" id="mx3"><div class="mat-ex-analysis-title">Razlikuj autore:</div><div class="mat-ex-analysis-txt"><strong>Lévi-Strauss</strong>: zabrana = osnova društvenosti, prisiljava na egzogamiju i saveze. <strong>Malinowski</strong>: zabrana = zaštita obiteljske kohezije od ljubomore. <strong>Westermarck</strong>: psihološka nezainteresiranost (biološki). Na maturi: "tko govori o prijelazu iz prirode u kulturu?" → uvijek Lévi-Strauss.</div></div>
+      </div>
+    </div>
 
-<div class="nav-row"><button class="nb" onclick="sw(1)">← Perspektive</button><button class="nb primary" onclick="sw(3)">Kartice →</button></div>
-</div>
-<!-- TAB 2 · FLASHCARDS -->
-<div class="layer" id="l3">
-<div class="slbl">Flip kartice — s praćenjem znanja</div>
-<div class="fc-controls"><button class="fc-btn" onclick="fcShuffle()">🔀 Promiješaj</button><button class="fc-btn" onclick="fcReset()">🔄 Resetiraj</button><button class="fc-btn" onclick="fcShowAll()">👁 Pokaži sve</button><button class="fc-btn" onclick="fcFlipBack()">🔄 Zatvori sve</button><div class="fc-stats"><span class="fc-knew" id="fc-knew-n">0</span> znao <span class="fc-didnt" id="fc-didnt-n">0</span> ne znam <span id="fc-remaining" style="color:var(--t3)">/ 18</span></div></div>
-<div class="fc-grid" id="fc-container"></div>
-<div class="fc-done" id="fc-done"><div class="fc-done-num" id="fc-done-num">0/0</div><div class="fc-done-txt" id="fc-done-txt">Rezultat</div><div style="margin-top:12px"><button class="fc-btn" onclick="fcReset()" style="padding:8px 20px">🔄 Ponovi neznane</button></div></div>
-<div class="nav-row"><button class="nb" onclick="sw(2)">← Scenariji</button><button class="nb primary" onclick="sw(4)">Drill →</button></div>
-</div>
-<!-- TAB 3 · DRILL -->
-<div class="layer" id="l4">
-<div class="slbl">Speed drill — odgovori brzo</div>
-<div class="drill-wrap">
-<div class="drill-hd"><div class="drill-lvl">⚡ OBITELJ DRILL</div><div style="display:flex;gap:8px;align-items:center"><div class="drill-timer" id="drill-timer">0:00</div><span class="drill-wrong-badge" id="drill-wrong-badge" style="display:none">0 ✗</span><div id="drill-prog">1 / 16</div></div></div>
-<div class="drill-body"><div class="drill-q" id="drill-q">Učitavanje...</div><div class="drill-fb" id="drill-fb"></div><div class="drill-opts" id="drill-opts"></div><button class="drill-next" id="drill-next" onclick="drillNext()">Sljedeće →</button></div>
-<div class="drill-bar"><div class="drill-bar-fill" id="drill-fill" style="width:0%"></div></div>
-<div class="drill-best" id="drill-best"></div>
-<div style="text-align:center"><button class="drill-retry-wrong" id="drill-retry-wrong" onclick="drillRetryWrong()">🎯 Ponovi pogrešne</button></div>
-</div>
-<div class="nav-row"><button class="nb" onclick="sw(3)">← Kartice</button><button class="nb primary" onclick="sw(5)">Poveži →</button></div>
-</div>
-<!-- TAB 4 · POVEŽI -->
-<div class="layer" id="l5">
-<div class="slbl">Poveži pojam s definicijom</div>
-<div class="mg-diff"><span class="mg-diff-lbl">Težina:</span><button class="mg-diff-btn" id="md-4" onclick="setMatchDiff(4)">Lako (4)</button><button class="mg-diff-btn active" id="md-6" onclick="setMatchDiff(6)">Srednje (6)</button><button class="mg-diff-btn" id="md-8" onclick="setMatchDiff(8)">Teško (8)</button></div>
-<div style="background:var(--card);border:1px solid var(--bdm);border-radius:var(--r4);overflow:hidden;margin:16px 0"><div style="padding:13px 18px;border-bottom:1px solid var(--bd);display:flex;align-items:center;justify-content:space-between"><div style="font-family:var(--display);font-size:9px;font-weight:600;letter-spacing:2px;color:var(--amber);text-transform:uppercase">🎯 Poveži — <span id="mg-count">6</span> parova</div><div style="display:flex;align-items:center;gap:8px"><span class="match-timer" id="match-timer">0:00</span><div id="mg-sc" style="font-family:var(--mono);font-size:10.5px;color:var(--amber-l);font-weight:700">0 / 6</div></div></div><div style="padding:18px"><div class="mg-cols"><div><div style="font-family:var(--mono);font-size:9px;color:var(--t3);letter-spacing:1.5px;text-transform:uppercase;margin-bottom:8px;padding-bottom:6px;border-bottom:1px solid var(--bd)">Pojam</div><div id="mg-left"></div></div><div><div style="font-family:var(--mono);font-size:9px;color:var(--t3);letter-spacing:1.5px;text-transform:uppercase;margin-bottom:8px;padding-bottom:6px;border-bottom:1px solid var(--bd)">Definicija</div><div id="mg-right"></div></div></div><div id="mg-fb" style="text-align:center;font-family:var(--serif);font-size:13px;color:var(--t2);margin-top:14px;min-height:22px">Klikni pojam, pa definiciju.</div><div style="text-align:center"><button id="mg-reset" onclick="matchReset()" style="display:none;margin:10px auto 0;padding:7px 18px;border:1px solid var(--bd-am);background:var(--dim-am);color:var(--amber-l);border-radius:var(--r2);font-family:var(--mono);font-size:10.5px;cursor:pointer">🔄 Igraj ponovo</button></div></div></div>
-<div class="nav-row"><button class="nb" onclick="sw(4)">← Drill</button><button class="nb primary" onclick="sw(6)">Kviz →</button></div>
-</div>
-<!-- TAB 5 · KVIZ -->
-<div class="layer" id="l6">
-<div class="slbl">Provjera znanja — 16 pitanja</div>
-<div style="display:flex;gap:8px;margin-bottom:14px;flex-wrap:wrap"><button class="fc-btn" onclick="shuffleQuiz()">🔀 Promiješaj</button><button class="fc-btn" onclick="restartQuiz()">🔄 Resetiraj</button></div>
-<div style="background:var(--card);border:1px solid var(--bdm);border-radius:var(--r3);padding:14px 18px;margin-bottom:16px"><div style="font-family:var(--display);font-size:9px;font-weight:600;letter-spacing:2px;color:var(--amber);text-transform:uppercase;margin-bottom:10px;display:flex;justify-content:space-between;align-items:center"><span>📈 Povijest rezultata</span><span onclick="clearHistory()" style="font-family:var(--mono);font-size:9px;color:var(--t3);cursor:pointer;padding:2px 8px;border:1px solid var(--bd);border-radius:3px">Obriši</span></div><div id="qh-body"><div id="qh-empty" style="font-family:var(--serif);font-size:12px;color:var(--t3);font-style:italic">Još nema rezultata — riješi kviz prvi put.</div></div></div>
-<div class="quiz-prog-label"><span id="quiz-prog-txt">0 / 16 odgovoreno</span></div>
-<div class="quiz-prog-bar"><div class="quiz-prog-fill" id="quiz-prog-fill" style="width:0%"></div></div>
-<div id="quiz-container"></div>
-<div class="score-box" id="score"><div class="score-num" id="snum">0/0</div><div class="score-lbl" id="slbl2">Rezultat</div><div class="score-btns"><button class="nb primary" onclick="restartQuiz()">🔄 Ponovi</button><button class="nb" id="retry-btn" onclick="startRetry()" style="display:none">🎯 Ponovi pogrešne</button></div></div>
+    <div class="print-header"><h1>Maturiraj.hr — Sociologija S08</h1><p>Obitelj i brak · Zapamti u 30 sekundi</p></div>
+    <div class="box-20" id="zapamti-box">
+      <div class="b20-lbl" style="display:flex;justify-content:space-between;align-items:center"><span>⚡ Zapamti u 30 sekundi</span><button class="print-btn no-print" onclick="printZapamti()">🖨 Isprintaj</button></div>
+      <ul class="b20-list">
+        <li class="b20-item"><span class="b20-dot"></span><strong>Nuklearna</strong> = supružnici + djeca · <strong>Proširena</strong> = svi krvni srodnici · <strong>Kohabitacija</strong> = bez braka</li>
+        <li class="b20-item"><span class="b20-dot"></span><strong>Poliginija</strong> = 1 muškarac + više žena (najčešća poligamija) · <strong>Poliandrija</strong> = 1 žena + više muškaraca (rijetka)</li>
+        <li class="b20-item"><span class="b20-dot"></span><strong>Egzogamija</strong> = brak izvan grupe · <strong>Endogamija</strong> = brak unutar grupe (rasna, vjerska, klasna)</li>
+        <li class="b20-item"><span class="b20-dot"></span><strong>Incest tabu</strong>: Malinowski = ljubomora/razdor · Lévi-Strauss = savezi/kultura · Westermarck = psihološka nezainteresiranost</li>
+        <li class="b20-item"><span class="b20-dot"></span><strong>Parsons</strong> (funkcionalizam): primarna socijalizacija + stabilizacija ličnosti + geografska mobilnost</li>
+        <li class="b20-item"><span class="b20-dot"></span><strong>Engels/marksisti</strong>: obitelj = eksploatacija kućanica, žene = rezervna armija rada, nasilje</li>
+        <li class="b20-item"><span class="b20-dot"></span><strong>Giddens</strong>: čisti odnos = povjerenje + intimnost + razotkrivanje · traje dok donosi zadovoljstvo · legitimni razvod</li>
+        <li class="b20-item"><span class="b20-dot"></span><strong>Instrumentalne uloge</strong> (Parsons) = muž/zarađuje · <strong>Ekspresivne</strong> = žena/emocionalna potpora · kritika: socijalna konstrukcija</li>
+        <li class="b20-item"><span class="b20-dot"></span><strong>Promjene</strong>: stope razvoda ↑ · kohabitacija ↑ · jednoroditeljske ↑ · kasniji brak · izvanbračna rađanja ↑</li>
+        <li class="b20-item"><span class="b20-dot"></span><strong>Patrijarhalnost</strong> = muškarac odlučuje · <strong>Matrijarhalnost</strong> = nema dokaza da je prevladavala · <strong>Egalitarna</strong> = jednaka moć</li>
+      </ul>
+    </div>
 
-<div class="nav-row"><button class="nb" onclick="sw(5)">← Poveži</button><button class="nb primary" onclick="sw(7)">Checkpoint →</button></div>
-</div>
-<!-- TAB 6 · CHECKPOINT -->
-<div class="layer" id="l7">
-<div class="slbl">Checkpoint — označi što si svladao/la</div>
-<div class="cp-wrap">
-<div class="cp-hd"><div class="cp-title">✅ Kontrolna lista — S08</div><div style="display:flex;gap:8px;align-items:center"><button class="cp-reset" onclick="cpResetAll()">Resetiraj</button><div class="cp-pct" id="cp-pct">0%</div></div></div>
-<div class="cp-body">
-<div class="cp-item" onclick="cpToggle(this)"><div class="cp-check">✓</div><div class="cp-label">Znam razliku nuklearne, proširene, obitelji orijentacije i prokreacije</div></div>
-<div class="cp-item" onclick="cpToggle(this)"><div class="cp-check">✓</div><div class="cp-label">Razumijem monogamiju, poliginiju i poliandriju</div></div>
-<div class="cp-item" onclick="cpToggle(this)"><div class="cp-check">✓</div><div class="cp-label">Znam egzogamiju vs endogamiju</div></div>
-<div class="cp-item" onclick="cpToggle(this)"><div class="cp-check">✓</div><div class="cp-label">Razumijem 3 objašnjenja incest tabua (Malinowski, Lévi-Strauss, Westermarck)</div></div>
-<div class="cp-item" onclick="cpToggle(this)"><div class="cp-check">✓</div><div class="cp-label">Znam Parsonsove funkcije obitelji i instrumentalne/ekspresivne uloge</div></div>
-<div class="cp-item" onclick="cpToggle(this)"><div class="cp-check">✓</div><div class="cp-label">Razumijem marksističku/feminističku kritiku obitelji (Engels, rezervna armija rada)</div></div>
-<div class="cp-item" onclick="cpToggle(this)"><div class="cp-check">✓</div><div class="cp-label">Razumijem Giddensov čisti odnos i demokratizaciju obitelji</div></div>
-<div class="cp-item" onclick="cpToggle(this)"><div class="cp-check">✓</div><div class="cp-label">Znam promjene u suvremenoj obitelji (razvodi, kohabitacija, jednoroditeljske...)</div></div>
-<div class="cp-item" onclick="cpToggle(this)"><div class="cp-check">✓</div><div class="cp-label">Razumijem patrijarhalnost, matrijarhalnost i egalitarnu obitelj</div></div>
-<div class="cp-item" onclick="cpToggle(this)"><div class="cp-check">✓</div><div class="cp-label">Znam alternativne stilove života (komune, kohabitacija, samačka domaćinstva)</div></div>
-<div class="cp-item" onclick="cpToggle(this)"><div class="cp-check">✓</div><div class="cp-label">Razumijem razliku patrilokalnog, matrilokalnog i neolokalnog obitavanja</div></div>
-<div class="cp-item" onclick="cpToggle(this)"><div class="cp-check">✓</div><div class="cp-label">Riješio/la kviz s 80%+ točnosti</div></div>
-</div>
-<div class="cp-footer"><span class="cp-footer-txt" id="cp-footer-txt">0 / 10 završeno</span><div class="cp-bar"><div class="cp-bar-fill" id="cp-bar-fill" style="width:0%"></div></div></div>
-</div>
-<div class="nav-row"><button class="nb" onclick="sw(6)">← Kviz</button><button class="nb primary" onclick="sw(8)">Pojmovnik →</button></div>
-</div>
-<!-- TAB 7 · POJMOVNIK -->
-<div class="layer" id="l8">
-<div class="slbl">Pojmovnik — 70 ključnih sociologijskih pojmova</div>
-<div class="tags"><span class="pill p-am">70 pojmova</span><span class="pill p-ho">12 kategorija</span><span class="pill p-v">maturski vokabular</span></div>
-<div class="box-int">
-<div class="box-int-lbl">📚 Kako koristiti</div>
-<div class="box-int-txt">Svaki maturski ispit traži poznavanje definicija. Koristi <strong>pretragu</strong> (pojam, prezime sociologa, ključna riječ) ili <strong>filtere po kategoriji</strong>. Svaki pojam ima oznaku skripte (S01–S12) gdje je detaljno obrađen.</div>
-</div>
-<div class="pojm-tools">
-<div class="pojm-search-row">
-<input aria-label="Pretraži pojmove" autocomplete="off" class="pojm-search" id="pojm-search" placeholder="🔍 Pretraži pojmove (npr. otudjenost, Bourdieu, anomija, gentrifikacija...)" type="text"/>
-<button aria-label="Očisti pretragu" class="pojm-clear" onclick="pojmClear()" type="button">✕ Očisti</button>
-</div>
-<div aria-label="Filtriraj po kategoriji" class="pojm-filters" role="group">
-<button class="pojm-filter on" data-cat="all" onclick="pojmFilter('all')">Sve<span class="n">· 70</span></button>
-<button class="pojm-filter" data-cat="paradigma" onclick="pojmFilter('paradigma')">Paradigme<span class="n">· 5</span></button>
-<button class="pojm-filter" data-cat="klasici" onclick="pojmFilter('klasici')">Klasici (Marx/Weber/Durkheim)<span class="n">· 13</span></button>
-<button class="pojm-filter" data-cat="stratifikacija" onclick="pojmFilter('stratifikacija')">Stratifikacija<span class="n">· 7</span></button>
-<button class="pojm-filter" data-cat="devijantnost" onclick="pojmFilter('devijantnost')">Kultura + devijantnost<span class="n">· 6</span></button>
-<button class="pojm-filter" data-cat="socijalizacija" onclick="pojmFilter('socijalizacija')">Socijalizacija<span class="n">· 6</span></button>
-<button class="pojm-filter" data-cat="obitelj" onclick="pojmFilter('obitelj')">Obitelj i brak<span class="n">· 6</span></button>
-<button class="pojm-filter" data-cat="obrazovanje" onclick="pojmFilter('obrazovanje')">Obrazovanje<span class="n">· 4</span></button>
-<button class="pojm-filter" data-cat="religija" onclick="pojmFilter('religija')">Religija<span class="n">· 3</span></button>
-<button class="pojm-filter" data-cat="rad" onclick="pojmFilter('rad')">Rad i ekonomija<span class="n">· 5</span></button>
-<button class="pojm-filter" data-cat="urbanizam" onclick="pojmFilter('urbanizam')">Urbanizam<span class="n">· 6</span></button>
-<button class="pojm-filter" data-cat="promjene" onclick="pojmFilter('promjene')">Društvene promjene<span class="n">· 3</span></button>
-<button class="pojm-filter" data-cat="metode" onclick="pojmFilter('metode')">Metodologija<span class="n">· 6</span></button>
-</div>
-<div class="pojm-stats" id="pojm-stats">Prikazano <b>70</b> od <b>70</b> pojmova</div>
-</div>
-<div class="pojm-grid" id="pojm-grid">
-<div class="pojm" data-cat="paradigma" data-ch="S01" data-search="sociološka imaginacija millsov pojam — sposobnost povezivanja osobnih problema s širim društvenim strukturama i povijesnim procesima. mills imaginacija osobno drustveno"><div class="pojm-head"><div class="pojm-word">Sociološka imaginacija</div><span class="pojm-chip" title="Obrađeno u S01">S01</span></div><div class="pojm-def">Millsov pojam — sposobnost povezivanja osobnih problema s širim društvenim strukturama i povijesnim procesima.</div></div>
-<div class="pojm" data-cat="paradigma" data-ch="S01" data-search="funkcionalizam paradigma koja promatra društvo kao sustav međusobno povezanih dijelova, gdje svaki dio ima svoju funkciju. durkheim, parsons. durkheim parsons sustav ravnoteza"><div class="pojm-head"><div class="pojm-word">Funkcionalizam</div><span class="pojm-chip" title="Obrađeno u S01">S01</span></div><div class="pojm-def">Paradigma koja promatra društvo kao sustav međusobno povezanih dijelova, gdje svaki dio ima svoju funkciju. Durkheim, Parsons.</div></div>
-<div class="pojm" data-cat="paradigma" data-ch="S01" data-search="konfliktna perspektiva paradigma koja naglašava sukobe interesa između društvenih skupina kao motor promjene. marx, dahrendorf. marx klasna borba sukob"><div class="pojm-head"><div class="pojm-word">Konfliktna perspektiva</div><span class="pojm-chip" title="Obrađeno u S01">S01</span></div><div class="pojm-def">Paradigma koja naglašava sukobe interesa između društvenih skupina kao motor promjene. Marx, Dahrendorf.</div></div>
-<div class="pojm" data-cat="paradigma" data-ch="S01" data-search="simbolički interakcionizam mikro paradigma — ljudi djeluju na osnovu značenja koje pridaju stvarima. mead, blumer, goffman. mead blumer goffman znacenja"><div class="pojm-head"><div class="pojm-word">Simbolički interakcionizam</div><span class="pojm-chip" title="Obrađeno u S01">S01</span></div><div class="pojm-def">Mikro paradigma — ljudi djeluju na osnovu značenja koje pridaju stvarima. Mead, Blumer, Goffman.</div></div>
-<div class="pojm" data-cat="paradigma" data-ch="S01" data-search="anomija durkheimov pojam — stanje bezakonja ili slabih normi u društvu. merton kasnije primjenjuje na devijantnost. durkheim merton bezakonje norme"><div class="pojm-head"><div class="pojm-word">Anomija</div><span class="pojm-chip" title="Obrađeno u S01">S01</span></div><div class="pojm-def">Durkheimov pojam — stanje bezakonja ili slabih normi u društvu. Merton kasnije primjenjuje na devijantnost.</div></div>
-<div class="pojm" data-cat="klasici" data-ch="S01" data-search="baza i nadgradnja marxov koncept — ekonomska baza (odnosi proizvodnje) određuje nadgradnju (pravo, politiku, kulturu, religiju). marx ekonomija ideologija"><div class="pojm-head"><div class="pojm-word">Baza i nadgradnja</div><span class="pojm-chip" title="Obrađeno u S01">S01</span></div><div class="pojm-def">Marxov koncept — ekonomska baza (odnosi proizvodnje) određuje nadgradnju (pravo, politiku, kulturu, religiju).</div></div>
-<div class="pojm" data-cat="klasici" data-ch="S11" data-search="otuđenost marxov pojam — radnik u kapitalizmu otuđen od 4 stvari: procesa rada, proizvoda, drugih radnika, samog sebe. marx rad alienacija"><div class="pojm-head"><div class="pojm-word">Otuđenost</div><span class="pojm-chip" title="Obrađeno u S11">S11</span></div><div class="pojm-def">Marxov pojam — radnik u kapitalizmu otuđen od 4 stvari: procesa rada, proizvoda, drugih radnika, samog sebe.</div></div>
-<div =="" class="pojm" data-cat="klasici" data-ch="S06" data-search="klasa po sebi / za sebe marx: „klasa po sebi" djeluje="" i="" interesa="" klasna="" marx="" objektivno="" politički.="" postoji;="" sebe"="svjesna" svijest"="" svojih="" za="" „klasa=""><div class="pojm-head"><div class="pojm-word">Klasa po sebi / za sebe</div><span class="pojm-chip" title="Obrađeno u S06">S06</span></div><div class="pojm-def">Marx: „klasa po sebi" = objektivno postoji; „klasa za sebe" = svjesna svojih interesa i djeluje politički.</div></div>
-<div class="pojm" data-cat="klasici" data-ch="S10" data-search="opijum za narod marx — religija kao sredstvo kojim vladajuća klasa umiruje eksploatirane, preusmjeravajući ih na zagrobni život. marx religija klasa"><div class="pojm-head"><div class="pojm-word">Opijum za narod</div><span class="pojm-chip" title="Obrađeno u S10">S10</span></div><div class="pojm-def">Marx — religija kao sredstvo kojim vladajuća klasa umiruje eksploatirane, preusmjeravajući ih na zagrobni život.</div></div>
-<div class="pojm" data-cat="klasici" data-ch="S06" data-search="tripartitna stratifikacija weber: društvena nejednakost ima 3 dimenzije — klasa (ekonomska), status (prestiž), moć (politika). protiv marxove jednodimenzionalne klasne analize. weber klasa status moc"><div class="pojm-head"><div class="pojm-word">Tripartitna stratifikacija</div><span class="pojm-chip" title="Obrađeno u S06">S06</span></div><div class="pojm-def">Weber: društvena nejednakost ima 3 dimenzije — klasa (ekonomska), status (prestiž), moć (politika). Protiv Marxove jednodimenzionalne klasne analize.</div></div>
-<div class="pojm" data-cat="klasici" data-ch="S03" data-search="racionalizacija weberov pojam — proces u kojem racionalnost i kalkulacija zamjenjuju tradiciju i magiju u modernom društvu. weber birokracija modernost"><div class="pojm-head"><div class="pojm-word">Racionalizacija</div><span class="pojm-chip" title="Obrađeno u S03">S03</span></div><div class="pojm-def">Weberov pojam — proces u kojem racionalnost i kalkulacija zamjenjuju tradiciju i magiju u modernom društvu.</div></div>
-<div (1905).="" class="pojm" data-cat="klasici" data-ch="S10" data-search="protestantska etika weber: kalvinistička etika (poziv, štednja, rad) nehotično stvorila kapitalizam. iz „protestantska etika i duh kapitalizma" kalvin="" kapitalizam"="" weber=""><div class="pojm-head"><div class="pojm-word">Protestantska etika</div><span class="pojm-chip" title="Obrađeno u S10">S10</span></div><div class="pojm-def">Weber: kalvinistička etika (poziv, štednja, rad) nehotično stvorila kapitalizam. Iz „Protestantska etika i duh kapitalizma" (1905).</div></div>
-<div class="pojm" data-cat="klasici" data-ch="S03" data-search="birokracija weber: idealno-tipska organizacija modernog društva — hijerarhija, pravila, specijalizacija, impersonalnost. weber organizacija modernost"><div class="pojm-head"><div class="pojm-word">Birokracija</div><span class="pojm-chip" title="Obrađeno u S03">S03</span></div><div class="pojm-def">Weber: idealno-tipska organizacija modernog društva — hijerarhija, pravila, specijalizacija, impersonalnost.</div></div>
-<div birokracija,="" class="pojm" data-cat="klasici" data-ch="S01" data-search="idealni tip weberov metodološki alat — apstraktni model stvarnosti za usporedbu, ne realan opis. „čista" kapitalizam.="" metoda="" model"="" weber="" „čisti"=""><div class="pojm-head"><div class="pojm-word">Idealni tip</div><span class="pojm-chip" title="Obrađeno u S01">S01</span></div><div class="pojm-def">Weberov metodološki alat — apstraktni model stvarnosti za usporedbu, ne realan opis. „Čista" birokracija, „čisti" kapitalizam.</div></div>
-<div class="pojm" data-cat="klasici" data-ch="S03" data-search="mehanička solidarnost durkheim: integracija tradicionalnog društva — jaka kolektivna svijest, slična iskustva, malo podjele rada. durkheim tradicionalno selo"><div class="pojm-head"><div class="pojm-word">Mehanička solidarnost</div><span class="pojm-chip" title="Obrađeno u S03">S03</span></div><div class="pojm-def">Durkheim: integracija tradicionalnog društva — jaka kolektivna svijest, slična iskustva, malo podjele rada.</div></div>
-<div class="pojm" data-cat="klasici" data-ch="S03" data-search="organska solidarnost durkheim: integracija modernog društva — razvijena podjela rada, međuovisnost specijaliziranih pojedinaca. durkheim moderno podjela rada"><div class="pojm-head"><div class="pojm-word">Organska solidarnost</div><span class="pojm-chip" title="Obrađeno u S03">S03</span></div><div class="pojm-def">Durkheim: integracija modernog društva — razvijena podjela rada, međuovisnost specijaliziranih pojedinaca.</div></div>
-<div .="" class="pojm" data-cat="klasici" data-ch="S01" data-search="društvena činjenica durkheim: stvari koje postoje izvan pojedinca i prisiljavaju ga (zakon, moral, jezik). proučavaju se „kao stvari" durkheim="" metoda="" objektivno"=""><div class="pojm-head"><div class="pojm-word">Društvena činjenica</div><span class="pojm-chip" title="Obrađeno u S01">S01</span></div><div class="pojm-def">Durkheim: stvari koje postoje izvan pojedinca i prisiljavaju ga (zakon, moral, jezik). Proučavaju se „kao stvari".</div></div>
-<div class="pojm" data-cat="klasici" data-ch="S01" data-search="kolektivna svijest durkheim: zajednička vjerovanja i osjećaji članova društva. jaka u tradicionalnom, slaba u modernom. durkheim kolektivno"><div class="pojm-head"><div class="pojm-word">Kolektivna svijest</div><span class="pojm-chip" title="Obrađeno u S01">S01</span></div><div class="pojm-def">Durkheim: zajednička vjerovanja i osjećaji članova društva. Jaka u tradicionalnom, slaba u modernom.</div></div>
-<div class="pojm" data-cat="stratifikacija" data-ch="S06" data-search="stratifikacija sustavna nejednakost — raspored ljudi u hijerarhijske slojeve prema bogatstvu, statusu, moći. slojevi nejednakost hijerarhija"><div class="pojm-head"><div class="pojm-word">Stratifikacija</div><span class="pojm-chip" title="Obrađeno u S06">S06</span></div><div class="pojm-def">Sustavna nejednakost — raspored ljudi u hijerarhijske slojeve prema bogatstvu, statusu, moći.</div></div>
-<div class="pojm" data-cat="stratifikacija" data-ch="S06" data-search="socijalna pokretljivost kretanje pojedinaca i skupina između društvenih slojeva. vertikalna (gore/dolje), horizontalna (isti sloj, nova pozicija). vertikalna horizontalna mobilnost"><div class="pojm-head"><div class="pojm-word">Socijalna pokretljivost</div><span class="pojm-chip" title="Obrađeno u S06">S06</span></div><div class="pojm-def">Kretanje pojedinaca i skupina između društvenih slojeva. Vertikalna (gore/dolje), horizontalna (isti sloj, nova pozicija).</div></div>
-<div class="pojm" data-cat="stratifikacija" data-ch="S06" data-search="davis-moore teza funkcionalistička teza — nejednakost je funkcionalna jer privlači talentirane u važna, zahtjevna zanimanja (liječnike, znanstvenike). funkcionalizam nejednakost zanimanje"><div class="pojm-head"><div class="pojm-word">Davis-Moore teza</div><span class="pojm-chip" title="Obrađeno u S06">S06</span></div><div class="pojm-def">Funkcionalistička teza — nejednakost je funkcionalna jer privlači talentirane u važna, zahtjevna zanimanja (liječnike, znanstvenike).</div></div>
-<div class="pojm" data-cat="stratifikacija" data-ch="S07" data-search="apsolutno siromaštvo nedostatak osnovnih sredstava za preživljavanje — hrana, voda, smještaj. mjeri se fiksnom linijom. siromastvo prezivljavanje"><div class="pojm-head"><div class="pojm-word">Apsolutno siromaštvo</div><span class="pojm-chip" title="Obrađeno u S07">S07</span></div><div class="pojm-def">Nedostatak osnovnih sredstava za preživljavanje — hrana, voda, smještaj. Mjeri se fiksnom linijom.</div></div>
-<div class="pojm" data-cat="stratifikacija" data-ch="S07" data-search="relativno siromaštvo životni standard ispod prosjeka društva — ne nužno gladovanje, ali isključenost iz uobičajenih obrazaca. siromastvo prosjek iskljucenost"><div class="pojm-head"><div class="pojm-word">Relativno siromaštvo</div><span class="pojm-chip" title="Obrađeno u S07">S07</span></div><div class="pojm-def">Životni standard ispod prosjeka društva — ne nužno gladovanje, ali isključenost iz uobičajenih obrazaca.</div></div>
-<div class="pojm" data-cat="stratifikacija" data-ch="S07" data-search="socijalna isključenost šira od siromaštva — onemogućenost sudjelovanja u ekonomskom, političkom i društvenom životu (romi, beskućnici, invalidi). iskljucenost marginalizacija"><div class="pojm-head"><div class="pojm-word">Socijalna isključenost</div><span class="pojm-chip" title="Obrađeno u S07">S07</span></div><div class="pojm-def">Šira od siromaštva — onemogućenost sudjelovanja u ekonomskom, političkom i društvenom životu (Romi, beskućnici, invalidi).</div></div>
-<div class="pojm" data-cat="stratifikacija" data-ch="S04" data-search="kulturni kapital bourdieuov pojam — znanje, ukusi, načini ponašanja koje baština djeca srednje klase, a koji im otvaraju vrata u obrazovanju i karijeri. bourdieu obrazovanje ukus"><div class="pojm-head"><div class="pojm-word">Kulturni kapital</div><span class="pojm-chip" title="Obrađeno u S04">S04</span></div><div class="pojm-def">Bourdieuov pojam — znanje, ukusi, načini ponašanja koje baština djeca srednje klase, a koji im otvaraju vrata u obrazovanju i karijeri.</div></div>
-<div class="pojm" data-cat="devijantnost" data-ch="S04" data-search="kultura način života neke zajednice — jezik, vjerovanja, norme, vrijednosti, rituali, materijalni predmeti. vrijednosti norme jezik"><div class="pojm-head"><div class="pojm-word">Kultura</div><span class="pojm-chip" title="Obrađeno u S04">S04</span></div><div class="pojm-def">Način života neke zajednice — jezik, vjerovanja, norme, vrijednosti, rituali, materijalni predmeti.</div></div>
-<div ).="" class="pojm" data-cat="devijantnost" data-ch="S04" data-search="etnocentrizam procjena drugih kultura iz perspektive vlastite (koja se smatra „normalnom" kultura="" kulturni="" procjena"="" relativizam.="" suprotno:=""><div class="pojm-head"><div class="pojm-word">Etnocentrizam</div><span class="pojm-chip" title="Obrađeno u S04">S04</span></div><div class="pojm-def">Procjena drugih kultura iz perspektive vlastite (koja se smatra „normalnom"). Suprotno: kulturni relativizam.</div></div>
-<div class="pojm" data-cat="devijantnost" data-ch="S04" data-search="subkultura skupina unutar šire kulture s vlastitim normama, stilom, vrijednostima (hipsteri, gameri, gotharska subkultura). potkultura stilovi"><div class="pojm-head"><div class="pojm-word">Subkultura</div><span class="pojm-chip" title="Obrađeno u S04">S04</span></div><div class="pojm-def">Skupina unutar šire kulture s vlastitim normama, stilom, vrijednostima (hipsteri, gameri, gotharska subkultura).</div></div>
-<div class="pojm" data-cat="devijantnost" data-ch="S04" data-search="devijantnost ponašanje koje krši društvene norme. relativno — što je devijantno u jednom društvu može biti normalno u drugom. norme krsenje"><div class="pojm-head"><div class="pojm-word">Devijantnost</div><span class="pojm-chip" title="Obrađeno u S04">S04</span></div><div class="pojm-def">Ponašanje koje krši društvene norme. Relativno — što je devijantno u jednom društvu može biti normalno u drugom.</div></div>
-<div class="pojm" data-cat="devijantnost" data-ch="S04" data-search="mertonova tipologija 5 načina adaptacije na jaz između kulturnih ciljeva i legalnih sredstava: konformist, inovator, ritualist, povlačeni, buntovnik. merton anomija adaptacija"><div class="pojm-head"><div class="pojm-word">Mertonova tipologija</div><span class="pojm-chip" title="Obrađeno u S04">S04</span></div><div class="pojm-def">5 načina adaptacije na jaz između kulturnih ciljeva i legalnih sredstava: konformist, inovator, ritualist, povlačeni, buntovnik.</div></div>
-<div becker="" class="pojm" data-cat="devijantnost" data-ch="S04" data-search="labeling teorija becker: devijantnost nastaje kad moćniji etiketiraju (označe) ponašanje kao takvo. „outsajderi" devijantni="" etikete="" etiketu.="" kroz="" outsideri"="" postaju=""><div class="pojm-head"><div class="pojm-word">Labeling teorija</div><span class="pojm-chip" title="Obrađeno u S04">S04</span></div><div class="pojm-def">Becker: devijantnost nastaje kad moćniji etiketiraju (označe) ponašanje kao takvo. „Outsajderi" postaju devijantni kroz etiketu.</div></div>
-<div class="pojm" data-cat="socijalizacija" data-ch="S05" data-search="socijalizacija proces učenja kulture vlastitog društva — vrijednosti, norme, uloge. traje cijeli život. ucenje kultura uloge"><div class="pojm-head"><div class="pojm-word">Socijalizacija</div><span class="pojm-chip" title="Obrađeno u S05">S05</span></div><div class="pojm-def">Proces učenja kulture vlastitog društva — vrijednosti, norme, uloge. Traje cijeli život.</div></div>
-<div class="pojm" data-cat="socijalizacija" data-ch="S05" data-search="primarna socijalizacija najranija faza — u obitelji, u djetinjstvu. temeljna — oblikuje osobnost. obitelj djetinjstvo"><div class="pojm-head"><div class="pojm-word">Primarna socijalizacija</div><span class="pojm-chip" title="Obrađeno u S05">S05</span></div><div class="pojm-def">Najranija faza — u obitelji, u djetinjstvu. Temeljna — oblikuje osobnost.</div></div>
-<div class="pojm" data-cat="socijalizacija" data-ch="S05" data-search="sekundarna socijalizacija kasnija faza — u školi, s vršnjacima, na poslu, kroz medije. nadogradnja primarne. skola vrsnjaci mediji"><div class="pojm-head"><div class="pojm-word">Sekundarna socijalizacija</div><span class="pojm-chip" title="Obrađeno u S05">S05</span></div><div class="pojm-def">Kasnija faza — u školi, s vršnjacima, na poslu, kroz medije. Nadogradnja primarne.</div></div>
-<div =="" class="pojm" data-cat="socijalizacija" data-ch="S05" data-search="i i me (mead) mead: „i" društva.="" glas="" i="" identitet"="" ja,="" ja.="" kreativno="" me.="" mead="" self="" spontano,="" unutarnji="" „me"="socijalizirano"><div class="pojm-head"><div class="pojm-word">I i Me (Mead)</div><span class="pojm-chip" title="Obrađeno u S05">S05</span></div><div class="pojm-def">Mead: „I" = spontano, kreativno ja. „Me" = socijalizirano ja, unutarnji glas društva. Self = interakcija I i Me.</div></div>
-<div (javni="" (privatno="" class="pojm" data-cat="socijalizacija" data-ch="S05" data-search="goffmanova dramaturgija život kao predstava — „prednja pozornica" goffman="" i="" instagram="" instagram"="" ja).="" je="" performans)="" pozornica.="" prednja="" predstava="" „stražnja"=""><div class="pojm-head"><div class="pojm-word">Goffmanova dramaturgija</div><span class="pojm-chip" title="Obrađeno u S05">S05</span></div><div class="pojm-def">Život kao predstava — „prednja pozornica" (javni performans) i „stražnja" (privatno ja). Instagram je prednja pozornica.</div></div>
-<div .="" class="pojm" data-cat="socijalizacija" data-ch="S05" data-search="značajni drugi osobe važne za izgradnju identiteta — roditelji, prijatelji, učitelji. mead: preko njih učimo „generaliziranog drugog" identitet"="" mead="" roditelji=""><div class="pojm-head"><div class="pojm-word">Značajni drugi</div><span class="pojm-chip" title="Obrađeno u S05">S05</span></div><div class="pojm-def">Osobe važne za izgradnju identiteta — roditelji, prijatelji, učitelji. Mead: preko njih učimo „generaliziranog drugog".</div></div>
-<div class="pojm" data-cat="obitelj" data-ch="S08" data-search="nuklearna obitelj roditelji + djeca pod istim krovom. tipična za industrijska društva (parsons: funkcionalna za kapitalizam — mobilna). parsons industrijsko mala"><div class="pojm-head"><div class="pojm-word">Nuklearna obitelj</div><span class="pojm-chip" title="Obrađeno u S08">S08</span></div><div class="pojm-def">Roditelji + djeca pod istim krovom. Tipična za industrijska društva (Parsons: funkcionalna za kapitalizam — mobilna).</div></div>
-<div class="pojm" data-cat="obitelj" data-ch="S08" data-search="proširena obitelj tri ili više generacija zajedno — djedovi, roditelji, djeca, stričevi. tipična za tradicionalna društva. tradicionalno tri generacije"><div class="pojm-head"><div class="pojm-word">Proširena obitelj</div><span class="pojm-chip" title="Obrađeno u S08">S08</span></div><div class="pojm-def">Tri ili više generacija zajedno — djedovi, roditelji, djeca, stričevi. Tipična za tradicionalna društva.</div></div>
-<div class="pojm" data-cat="obitelj" data-ch="S08" data-search="monoparentalna jedan roditelj + djeca. posljedica razvoda, smrti partnera, izbora. rastući tip u modernom društvu. samohrana razvod"><div class="pojm-head"><div class="pojm-word">Monoparentalna</div><span class="pojm-chip" title="Obrađeno u S08">S08</span></div><div class="pojm-def">Jedan roditelj + djeca. Posljedica razvoda, smrti partnera, izbora. Rastući tip u modernom društvu.</div></div>
-<div class="pojm" data-cat="obitelj" data-ch="S08" data-search="parsonsove funkcije parsons: 2 ključne funkcije obitelji u modernom društvu: (1) primarna socijalizacija djece, (2) stabilizacija odraslih osobnosti. parsons funkcionalizam"><div class="pojm-head"><div class="pojm-word">Parsonsove funkcije</div><span class="pojm-chip" title="Obrađeno u S08">S08</span></div><div class="pojm-def">Parsons: 2 ključne funkcije obitelji u modernom društvu: (1) primarna socijalizacija djece, (2) stabilizacija odraslih osobnosti.</div></div>
-<div .="" class="pojm" data-cat="obitelj" data-ch="S08" data-search="čisti odnos (giddens) moderna veza temeljena na emocionalnom zadovoljstvu — traje dok oboje uživaju. suprotno tradicionalnom braku „dok smrt nas ne rastavi" giddens="" moderna="" veza"=""><div class="pojm-head"><div class="pojm-word">Čisti odnos (Giddens)</div><span class="pojm-chip" title="Obrađeno u S08">S08</span></div><div class="pojm-def">Moderna veza temeljena na emocionalnom zadovoljstvu — traje dok oboje uživaju. Suprotno tradicionalnom braku „dok smrt nas ne rastavi".</div></div>
-<div class="pojm" data-cat="obitelj" data-ch="S08" data-search="incest tabu univerzalna zabrana seksualnih odnosa između bliskih srodnika. lévi-strauss: temelj za razmjenu i savezništvo između grupa. levi-strauss zabrana"><div class="pojm-head"><div class="pojm-word">Incest tabu</div><span class="pojm-chip" title="Obrađeno u S08">S08</span></div><div class="pojm-def">Univerzalna zabrana seksualnih odnosa između bliskih srodnika. Lévi-Strauss: temelj za razmjenu i savezništvo između grupa.</div></div>
-<div class="pojm" data-cat="obrazovanje" data-ch="S09" data-search="skriveni kurikulum implicitne lekcije koje škola uči osim eksplicitnog gradiva — poslušnost, hijerarhija, natjecanje, točnost. bowles/gintis. bowles gintis poslusnost"><div class="pojm-head"><div class="pojm-word">Skriveni kurikulum</div><span class="pojm-chip" title="Obrađeno u S09">S09</span></div><div class="pojm-def">Implicitne lekcije koje škola uči osim eksplicitnog gradiva — poslušnost, hijerarhija, natjecanje, točnost. Bowles/Gintis.</div></div>
-<div class="pojm" data-cat="obrazovanje" data-ch="S09" data-search="teorija podudaranja bowles/gintis: škola odgovara potrebama kapitalizma — uči discipline, hijerarhiju, prihvaćanje autoriteta. reproducira klasne nejednakosti. bowles gintis reprodukcija"><div class="pojm-head"><div class="pojm-word">Teorija podudaranja</div><span class="pojm-chip" title="Obrađeno u S09">S09</span></div><div class="pojm-def">Bowles/Gintis: škola odgovara potrebama kapitalizma — uči discipline, hijerarhiju, prihvaćanje autoriteta. Reproducira klasne nejednakosti.</div></div>
-<div class="pojm" data-cat="obrazovanje" data-ch="S09" data-search="meritokracija ideal društva gdje uspjeh ovisi o zaslugama (talent + trud), ne porijeklu. kritičari: mit koji legitimira nejednakost. zasluge talent"><div class="pojm-head"><div class="pojm-word">Meritokracija</div><span class="pojm-chip" title="Obrađeno u S09">S09</span></div><div class="pojm-def">Ideal društva gdje uspjeh ovisi o zaslugama (talent + trud), ne porijeklu. Kritičari: mit koji legitimira nejednakost.</div></div>
-<div .="" class="pojm" data-cat="obrazovanje" data-ch="S09" data-search="deschooling (illich) illich: radikalna kritika — škole zatvaraju pamet i stvaraju ovisnost o „stručnjacima" illich="" institucija.="" kritika="" mreže"="" predlaže="" umjesto="" škole"="" „učeće=""><div class="pojm-head"><div class="pojm-word">Deschooling (Illich)</div><span class="pojm-chip" title="Obrađeno u S09">S09</span></div><div class="pojm-def">Illich: radikalna kritika — škole zatvaraju pamet i stvaraju ovisnost o „stručnjacima". Predlaže „učeće mreže" umjesto institucija.</div></div>
-<div class="pojm" data-cat="religija" data-ch="S10" data-search="sekularizacija opadanje utjecaja religije u društvu — manja vjera, manje prakse, manja uloga religije u javnom životu. zapadna europa, hrvatska. opadanje vjera"><div class="pojm-head"><div class="pojm-word">Sekularizacija</div><span class="pojm-chip" title="Obrađeno u S10">S10</span></div><div class="pojm-def">Opadanje utjecaja religije u društvu — manja vjera, manje prakse, manja uloga religije u javnom životu. Zapadna Europa, Hrvatska.</div></div>
-<div (zastava,="" bellah="" class="pojm" data-cat="religija" data-ch="S10" data-search="civilna religija bellah: „religija nacije" figure).="" himna,="" kao="" mitovi="" nacija="" predsjednici="" primjer:="" rituali,="" sad.="" simboli"="" simboli,="" zajednički="" —=""><div class="pojm-head"><div class="pojm-word">Civilna religija</div><span class="pojm-chip" title="Obrađeno u S10">S10</span></div><div class="pojm-def">Bellah: „religija nacije" — zajednički simboli, rituali, mitovi (zastava, himna, predsjednici kao figure). Primjer: SAD.</div></div>
-<div class="pojm" data-cat="religija" data-ch="S10" data-search="denominacija veća religijska skupina u pluralističkom društvu, tolerantna prema drugima. nije dominantna crkva, nije sekta. crkva sekta"><div class="pojm-head"><div class="pojm-word">Denominacija</div><span class="pojm-chip" title="Obrađeno u S10">S10</span></div><div class="pojm-def">Veća religijska skupina u pluralističkom društvu, tolerantna prema drugima. Nije dominantna crkva, nije sekta.</div></div>
-<div class="pojm" data-cat="rad" data-ch="S11" data-search="tayloristički menadžment taylor: „znanstveni menadžment" dijelove,="" kontrola"="" kontrolirati="" mjeriti="" na="" najmanje="" radnika.="" raščlaniti="" taylor="" tekuća="" vrijeme,="" vrpca="" vrpca.="" zadatak="" —=""><div class="pojm-head"><div class="pojm-word">Tayloristički menadžment</div><span class="pojm-chip" title="Obrađeno u S11">S11</span></div><div class="pojm-def">Taylor: „znanstveni menadžment" — raščlaniti zadatak na najmanje dijelove, mjeriti vrijeme, kontrolirati radnika. Tekuća vrpca.</div></div>
-<div class="pojm" data-cat="rad" data-ch="S11" data-search="fordizam proizvodni sustav henryja forda — tekuća vrpca, masovna proizvodnja, visoke plaće radnicima da kupuju vlastite proizvode. ford masovna vrpca"><div class="pojm-head"><div class="pojm-word">Fordizam</div><span class="pojm-chip" title="Obrađeno u S11">S11</span></div><div class="pojm-def">Proizvodni sustav Henryja Forda — tekuća vrpca, masovna proizvodnja, visoke plaće radnicima da kupuju vlastite proizvode.</div></div>
-<div class="pojm" data-cat="rad" data-ch="S11" data-search="postfordizam fleksibilna proizvodnja — mali šarže, personalizacija, outsourcing, prekarni rad. apple, zara, uber. fleksibilna prekarni uber"><div class="pojm-head"><div class="pojm-word">Postfordizam</div><span class="pojm-chip" title="Obrađeno u S11">S11</span></div><div class="pojm-def">Fleksibilna proizvodnja — mali šarže, personalizacija, outsourcing, prekarni rad. Apple, Zara, Uber.</div></div>
-<div class="pojm" data-cat="rad" data-ch="S11" data-search="informacijski kapitalizam castells: nova faza kapitalizma — informacija je ključni resurs, mreža ključna organizacija, digitalna podjela rada. castells informacija mreza"><div class="pojm-head"><div class="pojm-word">Informacijski kapitalizam</div><span class="pojm-chip" title="Obrađeno u S11">S11</span></div><div class="pojm-def">Castells: nova faza kapitalizma — informacija je ključni resurs, mreža ključna organizacija, digitalna podjela rada.</div></div>
-<div class="pojm" data-cat="rad" data-ch="S11" data-search="društvo rizika beck: moderno društvo proizvodi nove rizike (klima, nuklearna, genetika) koje ne možemo kontrolirati ni izračunati. beck klima rizik"><div class="pojm-head"><div class="pojm-word">Društvo rizika</div><span class="pojm-chip" title="Obrađeno u S11">S11</span></div><div class="pojm-def">Beck: moderno društvo proizvodi nove rizike (klima, nuklearna, genetika) koje ne možemo kontrolirati ni izračunati.</div></div>
-<div class="pojm" data-cat="urbanizam" data-ch="S12" data-search="urbanizacija proces porasta gradskog stanovništva i nastanka urbanog načina života. mjeri se postotkom stanovništva u gradovima. grad stanovnistvo"><div class="pojm-head"><div class="pojm-word">Urbanizacija</div><span class="pojm-chip" title="Obrađeno u S12">S12</span></div><div class="pojm-def">Proces porasta gradskog stanovništva i nastanka urbanog načina života. Mjeri se postotkom stanovništva u gradovima.</div></div>
-<div bliske="" class="pojm" data-cat="urbanizam" data-ch="S12" data-search="gemeinschaft tönnies: „zajednica" društvima.="" interakcije="" ljudske="" mala="" povjerenje,="" predmodernim="" sela.="" selo"="" temelj="" tonnies="" tradicionalne,="" u="" veze,="" zajednica="" —=""><div class="pojm-head"><div class="pojm-word">Gemeinschaft</div><span class="pojm-chip" title="Obrađeno u S12">S12</span></div><div class="pojm-def">Tönnies: „zajednica" — tradicionalne, bliske veze, povjerenje, mala sela. Temelj ljudske interakcije u predmodernim društvima.</div></div>
-<div anonimnost,="" class="pojm" data-cat="urbanizam" data-ch="S12" data-search="gesellschaft tönnies: „društvo" drustvo="" formalni="" grad"="" grad.="" g→g="modernizacija." moderni="" prijelaz="" racionalnost.="" tonnies="" ugovori,="" —=""><div class="pojm-head"><div class="pojm-word">Gesellschaft</div><span class="pojm-chip" title="Obrađeno u S12">S12</span></div><div class="pojm-def">Tönnies: „društvo" — formalni ugovori, anonimnost, racionalnost. Moderni grad. Prijelaz G→G = modernizacija.</div></div>
-<div bogati="" centar="" class="pojm" data-cat="urbanizam" data-ch="S12" data-search="gentrifikacija „urbano recikliranje" dijelove="" grada,="" istiskivanje"="" istiskuju="" obnavljaju="" se="" siromašne="" stanovnike.="" u="" vraćaju="" zapuštene="" zgrade,="" —=""><div class="pojm-head"><div class="pojm-word">Gentrifikacija</div><span class="pojm-chip" title="Obrađeno u S12">S12</span></div><div class="pojm-def">„Urbano recikliranje" — bogati se vraćaju u zapuštene dijelove grada, obnavljaju zgrade, istiskuju siromašne stanovnike.</div></div>
-<div class="pojm" data-cat="urbanizam" data-ch="S12" data-search="megalopolis neprekinuti niz povezanih gradova i naselja. tokyo-yokohama-kawasaki (38 mil), boswash (boston-washington). povezani gradovi tokyo"><div class="pojm-head"><div class="pojm-word">Megalopolis</div><span class="pojm-chip" title="Obrađeno u S12">S12</span></div><div class="pojm-def">Neprekinuti niz povezanih gradova i naselja. Tokyo-Yokohama-Kawasaki (38 mil), BosWash (Boston-Washington).</div></div>
-<div class="pojm" data-cat="urbanizam" data-ch="S12" data-search="wirthov urbanizam wirth: grad = velicina + gustoca + heterogenost → površna poznanstva, anomija, tolerancija prema različitostima. wirth anomija velicina"><div class="pojm-head"><div class="pojm-word">Wirthov urbanizam</div><span class="pojm-chip" title="Obrađeno u S12">S12</span></div><div class="pojm-def">Wirth: grad = velicina + gustoca + heterogenost → površna poznanstva, anomija, tolerancija prema različitostima.</div></div>
-<div class="pojm" data-cat="promjene" data-ch="S12" data-search="modernizacija proces epohalne promjene — prijelaz iz tradicionalnog u moderno društvo. pokrenut industrijskom i demokratskom revolucijom. moderno industrijska revolucija"><div class="pojm-head"><div class="pojm-word">Modernizacija</div><span class="pojm-chip" title="Obrađeno u S12">S12</span></div><div class="pojm-def">Proces epohalne promjene — prijelaz iz tradicionalnog u moderno društvo. Pokrenut industrijskom i demokratskom revolucijom.</div></div>
-<div class="pojm" data-cat="promjene" data-ch="S12" data-search="ogburnovo kulturno zaostajanje materijalna kultura (tehnologija) napreduje brže od nematerijalne (vrijednosti, zakoni). npr. društvene mreže prije normi. ogburn tehnologija zakoni"><div class="pojm-head"><div class="pojm-word">Ogburnovo kulturno zaostajanje</div><span class="pojm-chip" title="Obrađeno u S12">S12</span></div><div class="pojm-def">Materijalna kultura (tehnologija) napreduje brže od nematerijalne (vrijednosti, zakoni). Npr. društvene mreže prije normi.</div></div>
-<div class="pojm" data-cat="promjene" data-ch="S12" data-search="demografska tranzicija 3 faze: (1) visoki natalitet/mortalitet, (2) pad mortaliteta (eksplozija), (3) niski oba (stagnacija). hrvatska = faza 3. natalitet mortalitet faze"><div class="pojm-head"><div class="pojm-word">Demografska tranzicija</div><span class="pojm-chip" title="Obrađeno u S12">S12</span></div><div class="pojm-def">3 faze: (1) visoki natalitet/mortalitet, (2) pad mortaliteta (eksplozija), (3) niski oba (stagnacija). Hrvatska = faza 3.</div></div>
-<div class="pojm" data-cat="metode" data-ch="S02" data-search="kvantitativne metode mjere i brojevi — ankete, statistike, eksperiment. velik uzorak, generalizacija, objektivnost. anketa brojevi uzorak"><div class="pojm-head"><div class="pojm-word">Kvantitativne metode</div><span class="pojm-chip" title="Obrađeno u S02">S02</span></div><div class="pojm-def">Mjere i brojevi — ankete, statistike, eksperiment. Velik uzorak, generalizacija, objektivnost.</div></div>
-<div class="pojm" data-cat="metode" data-ch="S02" data-search="kvalitativne metode dubinsko razumijevanje — intervju, etnografija, promatranje, analiza sadržaja. mali uzorak, značenja, kontekst. intervju etnografija"><div class="pojm-head"><div class="pojm-word">Kvalitativne metode</div><span class="pojm-chip" title="Obrađeno u S02">S02</span></div><div class="pojm-def">Dubinsko razumijevanje — intervju, etnografija, promatranje, analiza sadržaja. Mali uzorak, značenja, kontekst.</div></div>
-<div class="pojm" data-cat="metode" data-ch="S02" data-search="uzorkovanje odabir dijela populacije za istraživanje. slučajni, sistematski, stratificirani. reprezentativnost = ključ generalizacije. uzorak reprezentativnost"><div class="pojm-head"><div class="pojm-word">Uzorkovanje</div><span class="pojm-chip" title="Obrađeno u S02">S02</span></div><div class="pojm-def">Odabir dijela populacije za istraživanje. Slučajni, sistematski, stratificirani. Reprezentativnost = ključ generalizacije.</div></div>
-<div .="" class="pojm" data-cat="metode" data-ch="S02" data-search="kuhnova paradigma kuhn: znanost ne napreduje linearno nego kroz revolucije — stari okvir zamjenjuje se novim (kopernik, einstein). „paradigmatski pomak" kuhn="" revolucija"=""><div class="pojm-head"><div class="pojm-word">Kuhnova paradigma</div><span class="pojm-chip" title="Obrađeno u S02">S02</span></div><div class="pojm-def">Kuhn: znanost ne napreduje linearno nego kroz revolucije — stari okvir zamjenjuje se novim (Kopernik, Einstein). „Paradigmatski pomak".</div></div>
-<div class="pojm" data-cat="metode" data-ch="S02" data-search="mertonov etos znanosti 4 norme: cudos — komunalizam, univerzalizam, dezinteresiranost, organizirani skepticizam. ideal znanstvene zajednice. merton cudos norme"><div class="pojm-head"><div class="pojm-word">Mertonov etos znanosti</div><span class="pojm-chip" title="Obrađeno u S02">S02</span></div><div class="pojm-def">4 norme: CUDOS — komunalizam, univerzalizam, dezinteresiranost, organizirani skepticizam. Ideal znanstvene zajednice.</div></div>
-<div .="" bolnica"="" class="pojm" data-cat="metode" data-ch="S02" data-search="totalna institucija (goffman) goffman: zatvor, bolnica, samostan — odsječeno mjesto gdje se život „resetira" goffman="" gubitak="" identiteta.="" pokoravanje,="" rutina,="" uniforma,="" zatvor=""><div class="pojm-head"><div class="pojm-word">Totalna institucija (Goffman)</div><span class="pojm-chip" title="Obrađeno u S02">S02</span></div><div class="pojm-def">Goffman: zatvor, bolnica, samostan — odsječeno mjesto gdje se život „resetira". Uniforma, rutina, pokoravanje, gubitak identiteta.</div></div>
-</div>
-<div class="pojm-empty" id="pojm-empty" style="display:none">Nema rezultata za tvoju pretragu. Probaj drugačije ključne riječi ili resetiraj filter.</div>
-<div class="mat-ex">
-<div class="mat-ex-hd">
-<div class="mat-ex-title">📝 Primjer 4 — Skupni zadatak</div>
-<div class="mat-ex-type">Područje 2 · Obitelj · 2+5 boda</div>
-</div>
-<div class="mat-ex-body">
-<div class="box-int" style="margin-bottom:14px">
-<div class="box-int-lbl">📄 Polazni tekst</div>
-<div class="box-int-txt" style="font-style:italic">"Suvremena obitelj prolazi kroz dramatične promjene. Sve je više jednoroditeljskih obitelji, kohabitacija bez braka i kasnih brakova. Anthony Giddens ove promjene ne vidi kao raspad obitelji nego kao demokratizaciju intimnosti. Suvremeni parovi grade odnose koji se temelje na uzajamnom zadovoljstvu, a ne tradiciji ili ekonomiji. Razvod je legitiman izlaz kad odnos prestane pružati ispunjenje. Parsons bi imao drugačiji pogled: obitelj je ključna institucija socijalizacije — njeno slabljenje narušava funkcionalnost društva."</div>
-</div>
-<div class="mat-ex-q">Parsons · Giddens · Obitelj · 5 pitanja uz tekst:</div>
-<div style="margin:10px 0;font-family:var(--serif);font-size:13px;color:var(--t2)">
-<p style="margin:6px 0"><strong>1.</strong> Koji pojam Giddens koristi za suvremene intimne odnose koji traju dok donose zadovoljstvo?</p>
-<p style="margin:6px 0"><strong>2.</strong> Navedite dvije karakteristike tog odnosa prema Giddensu.</p>
-<p style="margin:6px 0"><strong>3.</strong> Zašto Giddens visoke stope razvoda ne smatra problemom?</p>
-<p style="margin:6px 0"><strong>4.</strong> Iz koje perspektive Parsons promatra promjene u obitelji?</p>
-<p style="margin:6px 0"><strong>5. (produženi)</strong> Na temelju teksta usporedite funkcionalistički i Giddensov pogled na suvremene promjene u obitelji. (3–4 rečenice)</p>
-</div>
-<div class="box-tip" style="margin:10px 0"><div class="bt-ico">💡</div><div class="bt-body"><div class="bt-title">Produženi odgovor = navedi + objasni</div><div class="bt-txt">Za <strong>2 boda</strong>: <strong>(1) navedi</strong> — imenuj pojam, teoriju ili autora + <strong>(2) objasni</strong> — razloži mehanizam u 2–3 rečenice u kontekstu pitanja. Sam naziv bez objašnjenja = <strong>0 bodova.</strong></div></div></div>
+    <a href="/discere/sociologija" target="_blank" rel="noopener" class="discere-banner">
+      <div class="discere-logo">D</div>
+      <div class="discere-body"><div class="discere-tag">⭐ Discere</div><div class="discere-title">Maturalni zadaci o obitelji i braku (2010.–2025.)</div><div class="discere-sub">Parsons · Giddens · Engels · incest tabu · promjene u obitelji</div></div>
+      <span class="discere-cta">Vježbaj →</span>
+    </a>
+    <div style="background:var(--card);border:1px solid var(--bd-am);border-radius:22px;padding:24px 28px;margin:26px 0;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;position:relative;overflow:hidden"><div style="position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,transparent,var(--amber),var(--honey),transparent)"></div><div><div style="font-family:var(--display);font-size:8px;color:var(--amber);letter-spacing:2.5px;text-transform:uppercase;margin-bottom:6px">→ Sljedeće poglavlje</div><div style="font-family:var(--serif);font-size:18px;font-weight:600;color:var(--t1);margin-bottom:4px">S09 · Obrazovanje</div><div style="font-family:var(--serif);font-size:13px;color:var(--t2)">Funkcije obrazovanja · skriveni kurikulum · Bourdieu · nejednakost</div></div><span style="padding:11px 24px;background:linear-gradient(135deg,var(--amber-d),var(--amber),var(--honey));color:#0C0A04;border-radius:var(--r2);font-family:var(--display);font-size:10px;font-weight:700;letter-spacing:1.5px;cursor:pointer;text-transform:uppercase">Nastavi →</span></div>
+    
+    <div class="auth-box">
+      <div class="auth-ico">🇭🇷</div>
+      <div class="auth-body">
+        <div class="auth-ttl">Usklađeno s NCVVO katalogom · Potpodručje 2.4: <em>Obitelj i brak</em></div>
+        <div class="auth-txt">Sadržaj ove skripte prati službeni <strong>Ispitni katalog za državnu maturu — Sociologija</strong> koji izdaje Nacionalni centar za vanjsko vrednovanje obrazovanja.</div>
+        <div class="auth-links">
+          <a href="https://www.ncvvo.hr/ispitni-katalozi-za-drzavnu-maturu-2026-2027/" target="_blank" rel="noopener noreferrer" class="auth-link" onclick="track('ext_link_click',{target:'ncvvo_katalozi'},'engagement')">Svi katalozi 2026/2027 →</a>
+          <a href="https://www.ncvvo.hr/wp-content/uploads/2026/09/SOC-2027.pdf" target="_blank" rel="noopener noreferrer" class="auth-link" onclick="track('ext_link_click',{target:'ncvvo_soc_pdf'},'engagement')">Sociologija · PDF →</a>
+        </div>
+      </div>
+    </div>
+    <div class="nav-row"><a class="nb" href="#" onclick="history.back();return false">← S07</a><button class="nb primary" onclick="sw(1)">Perspektive →</button></div>
+  </div>
+
+  <!-- TAB 1 · SCENARIJI -->
+  
+  <!-- TAB 1 · PERSPEKTIVE -->
+  <div class="layer" id="l1">
+        <div class="slbl">01 · Tri perspektive — dolazi gotovo SVAKI put na maturi</div>
+    <div class="prose">Ovo je <strong>najvažnija tablica u cijeloj sociologiji</strong>. Tri perspektive se provlače kroz SVAKU temu — obrazovanje, obitelj, religiju, stratifikaciju. Moraš ih znati napamet.</div>
+
+    <!-- FULL 4-COLUMN TABLE -->
+    <div style="overflow-x:auto;margin:14px 0" class="scroll-hint">
+    <div class="cmp" style="grid-template-columns:minmax(100px,22%) 1fr 1fr 1fr;min-width:640px">
+      <div class="cmp-cell cmp-hd">Aspekt</div><div class="cmp-cell cmp-hd">⚙️ Funkcionalizam</div><div class="cmp-cell cmp-hd">⚡ Konfliktna</div><div class="cmp-cell cmp-hd">🎭 Interakcionizam</div>
+      <div class="cmp-cell"><strong>Ključno pitanje</strong></div><div class="cmp-cell">Kako društvo <em>funkcionira</em> kao cjelina?</div><div class="cmp-cell">Tko ima <em>moć</em> i tko je potlačen?</div><div class="cmp-cell">Kako ljudi <em>stvaraju značenja</em> u interakciji?</div>
+      <div class="cmp-cell"><strong>Razina</strong></div><div class="cmp-cell"><em>Makro</em></div><div class="cmp-cell"><em>Makro</em></div><div class="cmp-cell"><em>Mikro</em></div>
+      <div class="cmp-cell"><strong>Metafora</strong></div><div class="cmp-cell">Društvo = <em>organizam</em></div><div class="cmp-cell">Društvo = <em>arena borbe</em></div><div class="cmp-cell">Društvo = <em>pozornica</em></div>
+      <div class="cmp-cell"><strong>Autori</strong></div><div class="cmp-cell"><em>Spencer, Durkheim, Parsons, Merton, Gans</em></div><div class="cmp-cell"><em>Marx, Coser</em></div><div class="cmp-cell"><em>Weber, Goffman, Mead, Cooley, Garfinkel</em></div>
+      <div class="cmp-cell"><strong>O školi</strong></div><div class="cmp-cell">Selekcija najsposobnijih, prenosi vrijednosti</div><div class="cmp-cell">Ideološki aparat države, reproducira nejednakost</div><div class="cmp-cell">Tipiziranje i etiketiranje učenika, samoispunjujuće proročanstvo</div>
+      <div class="cmp-cell"><strong>O religiji</strong></div><div class="cmp-cell">Integracija društva, socijalna kontrola</div><div class="cmp-cell">„Opijum za mase" — opravdava nejednakost</div><div class="cmp-cell">Kako vjernici pridaju značenje ritualima</div>
+      <div class="cmp-cell"><strong>O obitelji</strong></div><div class="cmp-cell">Socijalizacija, emocionalna potpora, stabilizacija ličnosti</div><div class="cmp-cell">Mjesto dominacije muškaraca, klasna borba u malom</div><div class="cmp-cell">Svakodnevna pregovaranja uloga unutar obitelji</div>
+      <div class="cmp-cell"><strong>Promjena</strong></div><div class="cmp-cell">Spora, evolucijska, za stabilnost</div><div class="cmp-cell">Sukob je motor promjene</div><div class="cmp-cell">Promjene nastaju iz interakcija</div>
+      <div class="cmp-cell"><strong>Slabost</strong></div><div class="cmp-cell">Ignorira nejednakost i sukobe</div><div class="cmp-cell">Pretjerano naglašava sukobe</div><div class="cmp-cell">Ignorira šire strukturalne sile</div>
+    </div>
+    </div>
+
+    <div class="box-tip"><div class="bt-ico">💡</div><div class="bt-body"><div class="bt-title">Maturski trick — prepoznaj po ključnim riječima</div><div class="bt-txt"><strong>Funkcionalizam:</strong> „sustav", „funkcija", „stabilnost", „konsenzus", „integracija" → odgovor je funkcionalizam.<br><strong>Konfliktna:</strong> „moć", „nejednakost", „sukob", „eksploatacija", „klasa" → konfliktna perspektiva.<br><strong>Interakcionizam:</strong> „značenje", „interakcija", „svakodnevica", „interpretacija", „simboli" → interakcionistička.</div></div></div>
+
+    
+
+    <div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">02 · Kako 3 perspektive gledaju obitelj i brak</div><div class="sec-line"></div></div>
+    <div class="prose">Je li obitelj „temelj društva" ili „mjesto dominacije"? 3 perspektive radikalno se razlikuju — <strong>čest maturski esej</strong>.</div>
+
+    <div style="overflow-x:auto;margin:14px 0" class="scroll-hint">
+    <div class="cmp" style="grid-template-columns:minmax(100px,22%) 1fr 1fr 1fr;min-width:640px">
+      <div class="cmp-cell cmp-hd">Aspekt</div>
+      <div class="cmp-cell cmp-hd">⚙️ Funkcionalizam</div>
+      <div class="cmp-cell cmp-hd">⚡ Konfliktna</div>
+      <div class="cmp-cell cmp-hd">🎭 Interakcionizam</div>
+
+      <div class="cmp-cell"><strong>Kako gledaju</strong></div>
+      <div class="cmp-cell">Obitelj = <em>stup društva</em>. Parsonsove 2 funkcije: primarna socijalizacija + stabilizacija ličnosti.</div>
+      <div class="cmp-cell">Obitelj = <em>mjesto patrijarhalne dominacije</em> i reprodukcije klase. Engels: monogamija nastala s privatnim vlasništvom.</div>
+      <div class="cmp-cell">Obitelj = <em>konstruirana u interakciji</em> · „doing family" (Morgan) · značenja se pregovaraju.</div>
+
+      <div class="cmp-cell"><strong>Ključni autori</strong></div>
+      <div class="cmp-cell"><em>Parsons, Murdock (univerzalnost nuklearne obitelji)</em></div>
+      <div class="cmp-cell"><em>Engels, feminističke teoretičarke (Oakley, Delphy)</em></div>
+      <div class="cmp-cell"><em>Morgan ("Family Practices"), Giddens ("čisti odnos")</em></div>
+    </div>
+    </div>
+
+    <div class="box-tip"><div class="bt-ico">💡</div><div class="bt-body"><div class="bt-title">Maturski trick za prepoznavanje</div><div class="bt-txt"><strong>Funk:</strong> „funkcije obitelji", „socijalizacija", „stabilizacija" → Parsons/Murdock.<br><strong>Konflikt:</strong> „patrijarhat", „neplaćeni rad", „reprodukcija klase" → feministkinje/Engels.<br><strong>Inter:</strong> „čisti odnos", „doing family" → Giddens/Morgan.</div></div></div>
+
+    <div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">03 · Maturski primjer</div><div class="sec-line"></div></div>
+    <div class="mat-ex">
+      <div class="mat-ex-hd"><div class="mat-ex-title">📝 Primjer — prepoznaj perspektivu</div><div class="mat-ex-type">S08 perspektiva · 1 bod</div></div>
+      <div class="mat-ex-body">
+        <div class="mat-ex-q">„Žena u tradicionalnoj obitelji radi neplaćeni kućanski rad koji je ekonomski neophodan kapitalizmu — reproducira radnu snagu." Koja perspektiva?</div>
+        <button class="mat-ex-reveal" onclick="this.style.display='none';document.getElementById('persp-s08-mat').classList.add('show')">Prikaži odgovor →</button>
+        <div class="mat-ex-analysis" id="persp-s08-mat"><div class="mat-ex-analysis-title">Odgovor:</div><div class="mat-ex-analysis-txt">Konfliktna (marksističko-feministička). Oakley i Delphy — domaći rad = skrivena eksploatacija za kapital.</div></div>
+      </div>
+    </div>
+
+
+    <!-- Discere CTA -->
+    <div class="discere-mini">
+      <div style="width:24px;height:24px;border-radius:6px;background:linear-gradient(135deg,#DAA520,#f5d170);display:flex;align-items:center;justify-content:center;font-family:var(--display);font-size:12px;font-weight:900;color:#120900;flex-shrink:0">D</div>
+      <span><strong>Discere:</strong> Vježbaj prepoznavanje perspektiva na pravim maturskim zadacima</span>
+      <a href="/discere/sociologija" target="_blank" rel="noopener">Otvori →</a>
+    </div>
+
+    <div class="nav-row"><button class="nb" onclick="sw(0)">← Gradivo</button><button class="nb primary" onclick="sw(2)">Scenariji →</button></div>
+  </div>
+
+  <div class="layer" id="l2">
+    <div class="slbl">Primijeni na primjer — maturski format</div>
+    <div class="prose">Na pravoj maturi dobiješ <strong>situaciju iz života</strong> i moraš prepoznati pojam. Evo 8 treninga:</div>
+    <div class="scn-prog"><div class="scn-prog-fill" id="scn-prog-fill" style="width:0%"></div></div>
+    <div class="mat-ex"><div class="mat-ex-hd"><div class="mat-ex-title">🔍 Scenarij</div><div class="mat-ex-type" id="scn-counter">1 / 8</div></div><div class="mat-ex-body"><div id="scn-text" style="font-family:var(--serif);font-size:14.5px;color:var(--t1);line-height:1.8;margin-bottom:16px;padding:14px;background:rgba(218,165,32,.04);border-radius:var(--r2);border-left:3px solid var(--amber)"></div><div id="scn-q" class="mat-ex-q"></div><div id="scn-opts" class="sc-opts"></div><div id="scn-fb" class="sc-fb"></div><div style="text-align:center;margin-top:14px"><button id="scn-next" onclick="scnNext()" class="mat-ex-reveal" style="display:none">Sljedeći scenarij →</button></div><div id="scn-score" style="display:none"></div></div></div>
+    <div class="discere-mini"><div style="width:24px;height:24px;border-radius:6px;background:linear-gradient(135deg,#DAA520,#f5d170);display:flex;align-items:center;justify-content:center;font-family:var(--display);font-size:12px;font-weight:900;color:#120900;flex-shrink:0">D</div><span><strong>Discere:</strong> Vježbaj s pravim maturalnim scenarijima</span><a href="/discere/sociologija" target="_blank" rel="noopener">Otvori →</a></div>
+    <div class="nav-row"><button class="nb" onclick="sw(1)">← Perspektive</button><button class="nb primary" onclick="sw(3)">Kartice →</button></div>
+  </div>
+
+  <!-- TAB 2 · FLASHCARDS -->
+  <div class="layer" id="l3">
+    <div class="slbl">Flip kartice — s praćenjem znanja</div>
+    <div class="fc-controls"><button class="fc-btn" onclick="fcShuffle()">🔀 Promiješaj</button><button class="fc-btn" onclick="fcReset()">🔄 Resetiraj</button><button class="fc-btn" onclick="fcShowAll()">👁 Pokaži sve</button><button class="fc-btn" onclick="fcFlipBack()">🔄 Zatvori sve</button><div class="fc-stats"><span class="fc-knew" id="fc-knew-n">0</span> znao <span class="fc-didnt" id="fc-didnt-n">0</span> ne znam <span style="color:var(--t3)" id="fc-remaining">/ 18</span></div></div>
+    <div class="fc-grid" id="fc-container"></div>
+    <div class="fc-done" id="fc-done"><div class="fc-done-num" id="fc-done-num">0/0</div><div class="fc-done-txt" id="fc-done-txt">Rezultat</div><div style="margin-top:12px"><button class="fc-btn" onclick="fcReset()" style="padding:8px 20px">🔄 Ponovi neznane</button></div></div>
+    <div class="nav-row"><button class="nb" onclick="sw(2)">← Scenariji</button><button class="nb primary" onclick="sw(4)">Drill →</button></div>
+  </div>
+
+  <!-- TAB 3 · DRILL -->
+  <div class="layer" id="l4">
+    <div class="slbl">Speed drill — odgovori brzo</div>
+    <div class="drill-wrap">
+      <div class="drill-hd"><div class="drill-lvl">⚡ OBITELJ DRILL</div><div style="display:flex;gap:8px;align-items:center"><div class="drill-timer" id="drill-timer">0:00</div><span class="drill-wrong-badge" id="drill-wrong-badge" style="display:none">0 ✗</span><div id="drill-prog">1 / 16</div></div></div>
+      <div class="drill-body"><div class="drill-q" id="drill-q">Učitavanje...</div><div id="drill-fb" class="drill-fb"></div><div class="drill-opts" id="drill-opts"></div><button class="drill-next" id="drill-next" onclick="drillNext()">Sljedeće →</button></div>
+      <div class="drill-bar"><div class="drill-bar-fill" id="drill-fill" style="width:0%"></div></div>
+      <div class="drill-best" id="drill-best"></div>
+      <div style="text-align:center"><button class="drill-retry-wrong" id="drill-retry-wrong" onclick="drillRetryWrong()">🎯 Ponovi pogrešne</button></div>
+    </div>
+    <div class="nav-row"><button class="nb" onclick="sw(3)">← Kartice</button><button class="nb primary" onclick="sw(5)">Poveži →</button></div>
+  </div>
+
+  <!-- TAB 4 · POVEŽI -->
+  <div class="layer" id="l5">
+    <div class="slbl">Poveži pojam s definicijom</div>
+    <div class="mg-diff"><span class="mg-diff-lbl">Težina:</span><button class="mg-diff-btn" id="md-4" onclick="setMatchDiff(4)">Lako (4)</button><button class="mg-diff-btn active" id="md-6" onclick="setMatchDiff(6)">Srednje (6)</button><button class="mg-diff-btn" id="md-8" onclick="setMatchDiff(8)">Teško (8)</button></div>
+    <div style="background:var(--card);border:1px solid var(--bdm);border-radius:var(--r4);overflow:hidden;margin:16px 0"><div style="padding:13px 18px;border-bottom:1px solid var(--bd);display:flex;align-items:center;justify-content:space-between"><div style="font-family:var(--display);font-size:9px;font-weight:600;letter-spacing:2px;color:var(--amber);text-transform:uppercase">🎯 Poveži — <span id="mg-count">6</span> parova</div><div style="display:flex;align-items:center;gap:8px"><span class="match-timer" id="match-timer">0:00</span><div style="font-family:var(--mono);font-size:10.5px;color:var(--amber-l);font-weight:700" id="mg-sc">0 / 6</div></div></div><div style="padding:18px"><div class="mg-cols"><div><div style="font-family:var(--mono);font-size:9px;color:var(--t3);letter-spacing:1.5px;text-transform:uppercase;margin-bottom:8px;padding-bottom:6px;border-bottom:1px solid var(--bd)">Pojam</div><div id="mg-left"></div></div><div><div style="font-family:var(--mono);font-size:9px;color:var(--t3);letter-spacing:1.5px;text-transform:uppercase;margin-bottom:8px;padding-bottom:6px;border-bottom:1px solid var(--bd)">Definicija</div><div id="mg-right"></div></div></div><div style="text-align:center;font-family:var(--serif);font-size:13px;color:var(--t2);margin-top:14px;min-height:22px" id="mg-fb">Klikni pojam, pa definiciju.</div><div style="text-align:center"><button id="mg-reset" onclick="matchReset()" style="display:none;margin:10px auto 0;padding:7px 18px;border:1px solid var(--bd-am);background:var(--dim-am);color:var(--amber-l);border-radius:var(--r2);font-family:var(--mono);font-size:10.5px;cursor:pointer">🔄 Igraj ponovo</button></div></div></div>
+    <div class="nav-row"><button class="nb" onclick="sw(4)">← Drill</button><button class="nb primary" onclick="sw(6)">Kviz →</button></div>
+  </div>
+
+  <!-- TAB 5 · KVIZ -->
+  <div class="layer" id="l6">
+    <div class="slbl">Provjera znanja — 16 pitanja</div>
+    <div style="display:flex;gap:8px;margin-bottom:14px;flex-wrap:wrap"><button class="fc-btn" onclick="shuffleQuiz()">🔀 Promiješaj</button><button class="fc-btn" onclick="restartQuiz()">🔄 Resetiraj</button></div>
+    <div style="background:var(--card);border:1px solid var(--bdm);border-radius:var(--r3);padding:14px 18px;margin-bottom:16px"><div style="font-family:var(--display);font-size:9px;font-weight:600;letter-spacing:2px;color:var(--amber);text-transform:uppercase;margin-bottom:10px;display:flex;justify-content:space-between;align-items:center"><span>📈 Povijest rezultata</span><span onclick="clearHistory()" style="font-family:var(--mono);font-size:9px;color:var(--t3);cursor:pointer;padding:2px 8px;border:1px solid var(--bd);border-radius:3px">Obriši</span></div><div id="qh-body"><div style="font-family:var(--serif);font-size:12px;color:var(--t3);font-style:italic" id="qh-empty">Još nema rezultata — riješi kviz prvi put.</div></div></div>
+    <div class="quiz-prog-label"><span id="quiz-prog-txt">0 / 16 odgovoreno</span></div>
+    <div class="quiz-prog-bar"><div class="quiz-prog-fill" id="quiz-prog-fill" style="width:0%"></div></div>
+    <div id="quiz-container"></div>
+    <div class="score-box" id="score"><div class="score-num" id="snum">0/0</div><div class="score-lbl" id="slbl2">Rezultat</div><div class="score-btns"><button class="nb primary" onclick="restartQuiz()">🔄 Ponovi</button><button class="nb" id="retry-btn" onclick="startRetry()" style="display:none">🎯 Ponovi pogrešne</button></div></div>
+    <div class="discere-mini"><div style="width:24px;height:24px;border-radius:6px;background:linear-gradient(135deg,#DAA520,#f5d170);display:flex;align-items:center;justify-content:center;font-family:var(--display);font-size:12px;font-weight:900;color:#120900;flex-shrink:0">D</div><span>Više zadataka? <strong>Discere</strong> ima sve o obitelji i braku.</span><a href="/discere/sociologija" target="_blank" rel="noopener">Otvori →</a></div>
+    <div class="nav-row"><button class="nb" onclick="sw(5)">← Poveži</button><button class="nb primary" onclick="sw(7)">Checkpoint →</button></div>
+  </div>
+
+  <!-- TAB 6 · CHECKPOINT -->
+  <div class="layer" id="l7">
+    <div class="slbl">Checkpoint — označi što si svladao/la</div>
+    <div class="cp-wrap">
+      <div class="cp-hd"><div class="cp-title">✅ Kontrolna lista — S08</div><div style="display:flex;gap:8px;align-items:center"><button class="cp-reset" onclick="cpResetAll()">Resetiraj</button><div class="cp-pct" id="cp-pct">0%</div></div></div>
+      <div class="cp-body">
+        <div class="cp-item" onclick="cpToggle(this)"><div class="cp-check">✓</div><div class="cp-label">Znam razliku nuklearne, proširene, obitelji orijentacije i prokreacije</div></div>
+        <div class="cp-item" onclick="cpToggle(this)"><div class="cp-check">✓</div><div class="cp-label">Razumijem monogamiju, poliginiju i poliandriju</div></div>
+        <div class="cp-item" onclick="cpToggle(this)"><div class="cp-check">✓</div><div class="cp-label">Znam egzogamiju vs endogamiju</div></div>
+        <div class="cp-item" onclick="cpToggle(this)"><div class="cp-check">✓</div><div class="cp-label">Razumijem 3 objašnjenja incest tabua (Malinowski, Lévi-Strauss, Westermarck)</div></div>
+        <div class="cp-item" onclick="cpToggle(this)"><div class="cp-check">✓</div><div class="cp-label">Znam Parsonsove funkcije obitelji i instrumentalne/ekspresivne uloge</div></div>
+        <div class="cp-item" onclick="cpToggle(this)"><div class="cp-check">✓</div><div class="cp-label">Razumijem marksističku/feminističku kritiku obitelji (Engels, rezervna armija rada)</div></div>
+        <div class="cp-item" onclick="cpToggle(this)"><div class="cp-check">✓</div><div class="cp-label">Razumijem Giddensov čisti odnos i demokratizaciju obitelji</div></div>
+        <div class="cp-item" onclick="cpToggle(this)"><div class="cp-check">✓</div><div class="cp-label">Znam promjene u suvremenoj obitelji (razvodi, kohabitacija, jednoroditeljske...)</div></div>
+        <div class="cp-item" onclick="cpToggle(this)"><div class="cp-check">✓</div><div class="cp-label">Razumijem patrijarhalnost, matrijarhalnost i egalitarnu obitelj</div></div>
+        <div class="cp-item" onclick="cpToggle(this)"><div class="cp-check">✓</div><div class="cp-label">Znam alternativne stilove života (komune, kohabitacija, samačka domaćinstva)</div></div>
+        <div class="cp-item" onclick="cpToggle(this)"><div class="cp-check">✓</div><div class="cp-label">Razumijem razliku patrilokalnog, matrilokalnog i neolokalnog obitavanja</div></div>
+        <div class="cp-item" onclick="cpToggle(this)"><div class="cp-check">✓</div><div class="cp-label">Riješio/la kviz s 80%+ točnosti</div></div>
+      </div>
+      <div class="cp-footer"><span class="cp-footer-txt" id="cp-footer-txt">0 / 10 završeno</span><div class="cp-bar"><div class="cp-bar-fill" id="cp-bar-fill" style="width:0%"></div></div></div>
+    </div>
+    <div class="nav-row"><button class="nb" onclick="sw(6)">← Kviz</button><button class="nb primary" onclick="sw(8)">Pojmovnik →</button></div>
+  </div>
+
+  <!-- TAB 7 · POJMOVNIK -->
+  <div class="layer" id="l8">
+    <div class="slbl">Pojmovnik — 70 ključnih sociologijskih pojmova</div>
+    <div class="tags"><span class="pill p-am">70 pojmova</span><span class="pill p-ho">12 kategorija</span><span class="pill p-v">maturski vokabular</span></div>
+
+    <div class="box-int">
+      <div class="box-int-lbl">📚 Kako koristiti</div>
+      <div class="box-int-txt">Svaki maturski ispit traži poznavanje definicija. Koristi <strong>pretragu</strong> (pojam, prezime sociologa, ključna riječ) ili <strong>filtere po kategoriji</strong>. Svaki pojam ima oznaku skripte (S01–S12) gdje je detaljno obrađen.</div>
+    </div>
+
+    <div class="pojm-tools">
+      <div class="pojm-search-row">
+        <input type="text" id="pojm-search" class="pojm-search" placeholder="🔍 Pretraži pojmove (npr. otudjenost, Bourdieu, anomija, gentrifikacija...)" aria-label="Pretraži pojmove" autocomplete="off">
+        <button type="button" class="pojm-clear" onclick="pojmClear()" aria-label="Očisti pretragu">✕ Očisti</button>
+      </div>
+      <div class="pojm-filters" role="group" aria-label="Filtriraj po kategoriji">
+        <button class="pojm-filter on" data-cat="all" onclick="pojmFilter('all')">Sve<span class="n">· 70</span></button>
+        <button class="pojm-filter" data-cat="paradigma" onclick="pojmFilter('paradigma')">Paradigme<span class="n">· 5</span></button>
+        <button class="pojm-filter" data-cat="klasici" onclick="pojmFilter('klasici')">Klasici (Marx/Weber/Durkheim)<span class="n">· 13</span></button>
+        <button class="pojm-filter" data-cat="stratifikacija" onclick="pojmFilter('stratifikacija')">Stratifikacija<span class="n">· 7</span></button>
+        <button class="pojm-filter" data-cat="devijantnost" onclick="pojmFilter('devijantnost')">Kultura + devijantnost<span class="n">· 6</span></button>
+        <button class="pojm-filter" data-cat="socijalizacija" onclick="pojmFilter('socijalizacija')">Socijalizacija<span class="n">· 6</span></button>
+        <button class="pojm-filter" data-cat="obitelj" onclick="pojmFilter('obitelj')">Obitelj i brak<span class="n">· 6</span></button>
+        <button class="pojm-filter" data-cat="obrazovanje" onclick="pojmFilter('obrazovanje')">Obrazovanje<span class="n">· 4</span></button>
+        <button class="pojm-filter" data-cat="religija" onclick="pojmFilter('religija')">Religija<span class="n">· 3</span></button>
+        <button class="pojm-filter" data-cat="rad" onclick="pojmFilter('rad')">Rad i ekonomija<span class="n">· 5</span></button>
+        <button class="pojm-filter" data-cat="urbanizam" onclick="pojmFilter('urbanizam')">Urbanizam<span class="n">· 6</span></button>
+        <button class="pojm-filter" data-cat="promjene" onclick="pojmFilter('promjene')">Društvene promjene<span class="n">· 3</span></button>
+        <button class="pojm-filter" data-cat="metode" onclick="pojmFilter('metode')">Metodologija<span class="n">· 6</span></button>
+      </div>
+      <div class="pojm-stats" id="pojm-stats">Prikazano <b>70</b> od <b>70</b> pojmova</div>
+    </div>
+
+    <div class="pojm-grid" id="pojm-grid">
+      <div class="pojm" data-cat="paradigma" data-ch="S01" data-search="sociološka imaginacija millsov pojam — sposobnost povezivanja osobnih problema s širim društvenim strukturama i povijesnim procesima. mills imaginacija osobno drustveno"><div class="pojm-head"><div class="pojm-word">Sociološka imaginacija</div><span class="pojm-chip" title="Obrađeno u S01">S01</span></div><div class="pojm-def">Millsov pojam — sposobnost povezivanja osobnih problema s širim društvenim strukturama i povijesnim procesima.</div></div>
+      <div class="pojm" data-cat="paradigma" data-ch="S01" data-search="funkcionalizam paradigma koja promatra društvo kao sustav međusobno povezanih dijelova, gdje svaki dio ima svoju funkciju. durkheim, parsons. durkheim parsons sustav ravnoteza"><div class="pojm-head"><div class="pojm-word">Funkcionalizam</div><span class="pojm-chip" title="Obrađeno u S01">S01</span></div><div class="pojm-def">Paradigma koja promatra društvo kao sustav međusobno povezanih dijelova, gdje svaki dio ima svoju funkciju. Durkheim, Parsons.</div></div>
+      <div class="pojm" data-cat="paradigma" data-ch="S01" data-search="konfliktna perspektiva paradigma koja naglašava sukobe interesa između društvenih skupina kao motor promjene. marx, dahrendorf. marx klasna borba sukob"><div class="pojm-head"><div class="pojm-word">Konfliktna perspektiva</div><span class="pojm-chip" title="Obrađeno u S01">S01</span></div><div class="pojm-def">Paradigma koja naglašava sukobe interesa između društvenih skupina kao motor promjene. Marx, Dahrendorf.</div></div>
+      <div class="pojm" data-cat="paradigma" data-ch="S01" data-search="simbolički interakcionizam mikro paradigma — ljudi djeluju na osnovu značenja koje pridaju stvarima. mead, blumer, goffman. mead blumer goffman znacenja"><div class="pojm-head"><div class="pojm-word">Simbolički interakcionizam</div><span class="pojm-chip" title="Obrađeno u S01">S01</span></div><div class="pojm-def">Mikro paradigma — ljudi djeluju na osnovu značenja koje pridaju stvarima. Mead, Blumer, Goffman.</div></div>
+      <div class="pojm" data-cat="paradigma" data-ch="S01" data-search="anomija durkheimov pojam — stanje bezakonja ili slabih normi u društvu. merton kasnije primjenjuje na devijantnost. durkheim merton bezakonje norme"><div class="pojm-head"><div class="pojm-word">Anomija</div><span class="pojm-chip" title="Obrađeno u S01">S01</span></div><div class="pojm-def">Durkheimov pojam — stanje bezakonja ili slabih normi u društvu. Merton kasnije primjenjuje na devijantnost.</div></div>
+      <div class="pojm" data-cat="klasici" data-ch="S01" data-search="baza i nadgradnja marxov koncept — ekonomska baza (odnosi proizvodnje) određuje nadgradnju (pravo, politiku, kulturu, religiju). marx ekonomija ideologija"><div class="pojm-head"><div class="pojm-word">Baza i nadgradnja</div><span class="pojm-chip" title="Obrađeno u S01">S01</span></div><div class="pojm-def">Marxov koncept — ekonomska baza (odnosi proizvodnje) određuje nadgradnju (pravo, politiku, kulturu, religiju).</div></div>
+      <div class="pojm" data-cat="klasici" data-ch="S11" data-search="otuđenost marxov pojam — radnik u kapitalizmu otuđen od 4 stvari: procesa rada, proizvoda, drugih radnika, samog sebe. marx rad alienacija"><div class="pojm-head"><div class="pojm-word">Otuđenost</div><span class="pojm-chip" title="Obrađeno u S11">S11</span></div><div class="pojm-def">Marxov pojam — radnik u kapitalizmu otuđen od 4 stvari: procesa rada, proizvoda, drugih radnika, samog sebe.</div></div>
+      <div class="pojm" data-cat="klasici" data-ch="S06" data-search="klasa po sebi / za sebe marx: „klasa po sebi" = objektivno postoji; „klasa za sebe" = svjesna svojih interesa i djeluje politički. marx klasna svijest"><div class="pojm-head"><div class="pojm-word">Klasa po sebi / za sebe</div><span class="pojm-chip" title="Obrađeno u S06">S06</span></div><div class="pojm-def">Marx: „klasa po sebi" = objektivno postoji; „klasa za sebe" = svjesna svojih interesa i djeluje politički.</div></div>
+      <div class="pojm" data-cat="klasici" data-ch="S10" data-search="opijum za narod marx — religija kao sredstvo kojim vladajuća klasa umiruje eksploatirane, preusmjeravajući ih na zagrobni život. marx religija klasa"><div class="pojm-head"><div class="pojm-word">Opijum za narod</div><span class="pojm-chip" title="Obrađeno u S10">S10</span></div><div class="pojm-def">Marx — religija kao sredstvo kojim vladajuća klasa umiruje eksploatirane, preusmjeravajući ih na zagrobni život.</div></div>
+      <div class="pojm" data-cat="klasici" data-ch="S06" data-search="tripartitna stratifikacija weber: društvena nejednakost ima 3 dimenzije — klasa (ekonomska), status (prestiž), moć (politika). protiv marxove jednodimenzionalne klasne analize. weber klasa status moc"><div class="pojm-head"><div class="pojm-word">Tripartitna stratifikacija</div><span class="pojm-chip" title="Obrađeno u S06">S06</span></div><div class="pojm-def">Weber: društvena nejednakost ima 3 dimenzije — klasa (ekonomska), status (prestiž), moć (politika). Protiv Marxove jednodimenzionalne klasne analize.</div></div>
+      <div class="pojm" data-cat="klasici" data-ch="S03" data-search="racionalizacija weberov pojam — proces u kojem racionalnost i kalkulacija zamjenjuju tradiciju i magiju u modernom društvu. weber birokracija modernost"><div class="pojm-head"><div class="pojm-word">Racionalizacija</div><span class="pojm-chip" title="Obrađeno u S03">S03</span></div><div class="pojm-def">Weberov pojam — proces u kojem racionalnost i kalkulacija zamjenjuju tradiciju i magiju u modernom društvu.</div></div>
+      <div class="pojm" data-cat="klasici" data-ch="S10" data-search="protestantska etika weber: kalvinistička etika (poziv, štednja, rad) nehotično stvorila kapitalizam. iz „protestantska etika i duh kapitalizma" (1905). weber kalvin kapitalizam"><div class="pojm-head"><div class="pojm-word">Protestantska etika</div><span class="pojm-chip" title="Obrađeno u S10">S10</span></div><div class="pojm-def">Weber: kalvinistička etika (poziv, štednja, rad) nehotično stvorila kapitalizam. Iz „Protestantska etika i duh kapitalizma" (1905).</div></div>
+      <div class="pojm" data-cat="klasici" data-ch="S03" data-search="birokracija weber: idealno-tipska organizacija modernog društva — hijerarhija, pravila, specijalizacija, impersonalnost. weber organizacija modernost"><div class="pojm-head"><div class="pojm-word">Birokracija</div><span class="pojm-chip" title="Obrađeno u S03">S03</span></div><div class="pojm-def">Weber: idealno-tipska organizacija modernog društva — hijerarhija, pravila, specijalizacija, impersonalnost.</div></div>
+      <div class="pojm" data-cat="klasici" data-ch="S01" data-search="idealni tip weberov metodološki alat — apstraktni model stvarnosti za usporedbu, ne realan opis. „čista" birokracija, „čisti" kapitalizam. weber metoda model"><div class="pojm-head"><div class="pojm-word">Idealni tip</div><span class="pojm-chip" title="Obrađeno u S01">S01</span></div><div class="pojm-def">Weberov metodološki alat — apstraktni model stvarnosti za usporedbu, ne realan opis. „Čista" birokracija, „čisti" kapitalizam.</div></div>
+      <div class="pojm" data-cat="klasici" data-ch="S03" data-search="mehanička solidarnost durkheim: integracija tradicionalnog društva — jaka kolektivna svijest, slična iskustva, malo podjele rada. durkheim tradicionalno selo"><div class="pojm-head"><div class="pojm-word">Mehanička solidarnost</div><span class="pojm-chip" title="Obrađeno u S03">S03</span></div><div class="pojm-def">Durkheim: integracija tradicionalnog društva — jaka kolektivna svijest, slična iskustva, malo podjele rada.</div></div>
+      <div class="pojm" data-cat="klasici" data-ch="S03" data-search="organska solidarnost durkheim: integracija modernog društva — razvijena podjela rada, međuovisnost specijaliziranih pojedinaca. durkheim moderno podjela rada"><div class="pojm-head"><div class="pojm-word">Organska solidarnost</div><span class="pojm-chip" title="Obrađeno u S03">S03</span></div><div class="pojm-def">Durkheim: integracija modernog društva — razvijena podjela rada, međuovisnost specijaliziranih pojedinaca.</div></div>
+      <div class="pojm" data-cat="klasici" data-ch="S01" data-search="društvena činjenica durkheim: stvari koje postoje izvan pojedinca i prisiljavaju ga (zakon, moral, jezik). proučavaju se „kao stvari". durkheim metoda objektivno"><div class="pojm-head"><div class="pojm-word">Društvena činjenica</div><span class="pojm-chip" title="Obrađeno u S01">S01</span></div><div class="pojm-def">Durkheim: stvari koje postoje izvan pojedinca i prisiljavaju ga (zakon, moral, jezik). Proučavaju se „kao stvari".</div></div>
+      <div class="pojm" data-cat="klasici" data-ch="S01" data-search="kolektivna svijest durkheim: zajednička vjerovanja i osjećaji članova društva. jaka u tradicionalnom, slaba u modernom. durkheim kolektivno"><div class="pojm-head"><div class="pojm-word">Kolektivna svijest</div><span class="pojm-chip" title="Obrađeno u S01">S01</span></div><div class="pojm-def">Durkheim: zajednička vjerovanja i osjećaji članova društva. Jaka u tradicionalnom, slaba u modernom.</div></div>
+      <div class="pojm" data-cat="stratifikacija" data-ch="S06" data-search="stratifikacija sustavna nejednakost — raspored ljudi u hijerarhijske slojeve prema bogatstvu, statusu, moći. slojevi nejednakost hijerarhija"><div class="pojm-head"><div class="pojm-word">Stratifikacija</div><span class="pojm-chip" title="Obrađeno u S06">S06</span></div><div class="pojm-def">Sustavna nejednakost — raspored ljudi u hijerarhijske slojeve prema bogatstvu, statusu, moći.</div></div>
+      <div class="pojm" data-cat="stratifikacija" data-ch="S06" data-search="socijalna pokretljivost kretanje pojedinaca i skupina između društvenih slojeva. vertikalna (gore/dolje), horizontalna (isti sloj, nova pozicija). vertikalna horizontalna mobilnost"><div class="pojm-head"><div class="pojm-word">Socijalna pokretljivost</div><span class="pojm-chip" title="Obrađeno u S06">S06</span></div><div class="pojm-def">Kretanje pojedinaca i skupina između društvenih slojeva. Vertikalna (gore/dolje), horizontalna (isti sloj, nova pozicija).</div></div>
+      <div class="pojm" data-cat="stratifikacija" data-ch="S06" data-search="davis-moore teza funkcionalistička teza — nejednakost je funkcionalna jer privlači talentirane u važna, zahtjevna zanimanja (liječnike, znanstvenike). funkcionalizam nejednakost zanimanje"><div class="pojm-head"><div class="pojm-word">Davis-Moore teza</div><span class="pojm-chip" title="Obrađeno u S06">S06</span></div><div class="pojm-def">Funkcionalistička teza — nejednakost je funkcionalna jer privlači talentirane u važna, zahtjevna zanimanja (liječnike, znanstvenike).</div></div>
+      <div class="pojm" data-cat="stratifikacija" data-ch="S07" data-search="apsolutno siromaštvo nedostatak osnovnih sredstava za preživljavanje — hrana, voda, smještaj. mjeri se fiksnom linijom. siromastvo prezivljavanje"><div class="pojm-head"><div class="pojm-word">Apsolutno siromaštvo</div><span class="pojm-chip" title="Obrađeno u S07">S07</span></div><div class="pojm-def">Nedostatak osnovnih sredstava za preživljavanje — hrana, voda, smještaj. Mjeri se fiksnom linijom.</div></div>
+      <div class="pojm" data-cat="stratifikacija" data-ch="S07" data-search="relativno siromaštvo životni standard ispod prosjeka društva — ne nužno gladovanje, ali isključenost iz uobičajenih obrazaca. siromastvo prosjek iskljucenost"><div class="pojm-head"><div class="pojm-word">Relativno siromaštvo</div><span class="pojm-chip" title="Obrađeno u S07">S07</span></div><div class="pojm-def">Životni standard ispod prosjeka društva — ne nužno gladovanje, ali isključenost iz uobičajenih obrazaca.</div></div>
+      <div class="pojm" data-cat="stratifikacija" data-ch="S07" data-search="socijalna isključenost šira od siromaštva — onemogućenost sudjelovanja u ekonomskom, političkom i društvenom životu (romi, beskućnici, invalidi). iskljucenost marginalizacija"><div class="pojm-head"><div class="pojm-word">Socijalna isključenost</div><span class="pojm-chip" title="Obrađeno u S07">S07</span></div><div class="pojm-def">Šira od siromaštva — onemogućenost sudjelovanja u ekonomskom, političkom i društvenom životu (Romi, beskućnici, invalidi).</div></div>
+      <div class="pojm" data-cat="stratifikacija" data-ch="S04" data-search="kulturni kapital bourdieuov pojam — znanje, ukusi, načini ponašanja koje baština djeca srednje klase, a koji im otvaraju vrata u obrazovanju i karijeri. bourdieu obrazovanje ukus"><div class="pojm-head"><div class="pojm-word">Kulturni kapital</div><span class="pojm-chip" title="Obrađeno u S04">S04</span></div><div class="pojm-def">Bourdieuov pojam — znanje, ukusi, načini ponašanja koje baština djeca srednje klase, a koji im otvaraju vrata u obrazovanju i karijeri.</div></div>
+      <div class="pojm" data-cat="devijantnost" data-ch="S04" data-search="kultura način života neke zajednice — jezik, vjerovanja, norme, vrijednosti, rituali, materijalni predmeti. vrijednosti norme jezik"><div class="pojm-head"><div class="pojm-word">Kultura</div><span class="pojm-chip" title="Obrađeno u S04">S04</span></div><div class="pojm-def">Način života neke zajednice — jezik, vjerovanja, norme, vrijednosti, rituali, materijalni predmeti.</div></div>
+      <div class="pojm" data-cat="devijantnost" data-ch="S04" data-search="etnocentrizam procjena drugih kultura iz perspektive vlastite (koja se smatra „normalnom"). suprotno: kulturni relativizam. kultura procjena"><div class="pojm-head"><div class="pojm-word">Etnocentrizam</div><span class="pojm-chip" title="Obrađeno u S04">S04</span></div><div class="pojm-def">Procjena drugih kultura iz perspektive vlastite (koja se smatra „normalnom"). Suprotno: kulturni relativizam.</div></div>
+      <div class="pojm" data-cat="devijantnost" data-ch="S04" data-search="subkultura skupina unutar šire kulture s vlastitim normama, stilom, vrijednostima (hipsteri, gameri, gotharska subkultura). potkultura stilovi"><div class="pojm-head"><div class="pojm-word">Subkultura</div><span class="pojm-chip" title="Obrađeno u S04">S04</span></div><div class="pojm-def">Skupina unutar šire kulture s vlastitim normama, stilom, vrijednostima (hipsteri, gameri, gotharska subkultura).</div></div>
+      <div class="pojm" data-cat="devijantnost" data-ch="S04" data-search="devijantnost ponašanje koje krši društvene norme. relativno — što je devijantno u jednom društvu može biti normalno u drugom. norme krsenje"><div class="pojm-head"><div class="pojm-word">Devijantnost</div><span class="pojm-chip" title="Obrađeno u S04">S04</span></div><div class="pojm-def">Ponašanje koje krši društvene norme. Relativno — što je devijantno u jednom društvu može biti normalno u drugom.</div></div>
+      <div class="pojm" data-cat="devijantnost" data-ch="S04" data-search="mertonova tipologija 5 načina adaptacije na jaz između kulturnih ciljeva i legalnih sredstava: konformist, inovator, ritualist, povlačeni, buntovnik. merton anomija adaptacija"><div class="pojm-head"><div class="pojm-word">Mertonova tipologija</div><span class="pojm-chip" title="Obrađeno u S04">S04</span></div><div class="pojm-def">5 načina adaptacije na jaz između kulturnih ciljeva i legalnih sredstava: konformist, inovator, ritualist, povlačeni, buntovnik.</div></div>
+      <div class="pojm" data-cat="devijantnost" data-ch="S04" data-search="labeling teorija becker: devijantnost nastaje kad moćniji etiketiraju (označe) ponašanje kao takvo. „outsajderi" postaju devijantni kroz etiketu. becker etikete outsideri"><div class="pojm-head"><div class="pojm-word">Labeling teorija</div><span class="pojm-chip" title="Obrađeno u S04">S04</span></div><div class="pojm-def">Becker: devijantnost nastaje kad moćniji etiketiraju (označe) ponašanje kao takvo. „Outsajderi" postaju devijantni kroz etiketu.</div></div>
+      <div class="pojm" data-cat="socijalizacija" data-ch="S05" data-search="socijalizacija proces učenja kulture vlastitog društva — vrijednosti, norme, uloge. traje cijeli život. ucenje kultura uloge"><div class="pojm-head"><div class="pojm-word">Socijalizacija</div><span class="pojm-chip" title="Obrađeno u S05">S05</span></div><div class="pojm-def">Proces učenja kulture vlastitog društva — vrijednosti, norme, uloge. Traje cijeli život.</div></div>
+      <div class="pojm" data-cat="socijalizacija" data-ch="S05" data-search="primarna socijalizacija najranija faza — u obitelji, u djetinjstvu. temeljna — oblikuje osobnost. obitelj djetinjstvo"><div class="pojm-head"><div class="pojm-word">Primarna socijalizacija</div><span class="pojm-chip" title="Obrađeno u S05">S05</span></div><div class="pojm-def">Najranija faza — u obitelji, u djetinjstvu. Temeljna — oblikuje osobnost.</div></div>
+      <div class="pojm" data-cat="socijalizacija" data-ch="S05" data-search="sekundarna socijalizacija kasnija faza — u školi, s vršnjacima, na poslu, kroz medije. nadogradnja primarne. skola vrsnjaci mediji"><div class="pojm-head"><div class="pojm-word">Sekundarna socijalizacija</div><span class="pojm-chip" title="Obrađeno u S05">S05</span></div><div class="pojm-def">Kasnija faza — u školi, s vršnjacima, na poslu, kroz medije. Nadogradnja primarne.</div></div>
+      <div class="pojm" data-cat="socijalizacija" data-ch="S05" data-search="i i me (mead) mead: „i" = spontano, kreativno ja. „me" = socijalizirano ja, unutarnji glas društva. self = interakcija i i me. mead self identitet"><div class="pojm-head"><div class="pojm-word">I i Me (Mead)</div><span class="pojm-chip" title="Obrađeno u S05">S05</span></div><div class="pojm-def">Mead: „I" = spontano, kreativno ja. „Me" = socijalizirano ja, unutarnji glas društva. Self = interakcija I i Me.</div></div>
+      <div class="pojm" data-cat="socijalizacija" data-ch="S05" data-search="goffmanova dramaturgija život kao predstava — „prednja pozornica" (javni performans) i „stražnja" (privatno ja). instagram je prednja pozornica. goffman predstava instagram"><div class="pojm-head"><div class="pojm-word">Goffmanova dramaturgija</div><span class="pojm-chip" title="Obrađeno u S05">S05</span></div><div class="pojm-def">Život kao predstava — „prednja pozornica" (javni performans) i „stražnja" (privatno ja). Instagram je prednja pozornica.</div></div>
+      <div class="pojm" data-cat="socijalizacija" data-ch="S05" data-search="značajni drugi osobe važne za izgradnju identiteta — roditelji, prijatelji, učitelji. mead: preko njih učimo „generaliziranog drugog". mead roditelji identitet"><div class="pojm-head"><div class="pojm-word">Značajni drugi</div><span class="pojm-chip" title="Obrađeno u S05">S05</span></div><div class="pojm-def">Osobe važne za izgradnju identiteta — roditelji, prijatelji, učitelji. Mead: preko njih učimo „generaliziranog drugog".</div></div>
+      <div class="pojm" data-cat="obitelj" data-ch="S08" data-search="nuklearna obitelj roditelji + djeca pod istim krovom. tipična za industrijska društva (parsons: funkcionalna za kapitalizam — mobilna). parsons industrijsko mala"><div class="pojm-head"><div class="pojm-word">Nuklearna obitelj</div><span class="pojm-chip" title="Obrađeno u S08">S08</span></div><div class="pojm-def">Roditelji + djeca pod istim krovom. Tipična za industrijska društva (Parsons: funkcionalna za kapitalizam — mobilna).</div></div>
+      <div class="pojm" data-cat="obitelj" data-ch="S08" data-search="proširena obitelj tri ili više generacija zajedno — djedovi, roditelji, djeca, stričevi. tipična za tradicionalna društva. tradicionalno tri generacije"><div class="pojm-head"><div class="pojm-word">Proširena obitelj</div><span class="pojm-chip" title="Obrađeno u S08">S08</span></div><div class="pojm-def">Tri ili više generacija zajedno — djedovi, roditelji, djeca, stričevi. Tipična za tradicionalna društva.</div></div>
+      <div class="pojm" data-cat="obitelj" data-ch="S08" data-search="monoparentalna jedan roditelj + djeca. posljedica razvoda, smrti partnera, izbora. rastući tip u modernom društvu. samohrana razvod"><div class="pojm-head"><div class="pojm-word">Monoparentalna</div><span class="pojm-chip" title="Obrađeno u S08">S08</span></div><div class="pojm-def">Jedan roditelj + djeca. Posljedica razvoda, smrti partnera, izbora. Rastući tip u modernom društvu.</div></div>
+      <div class="pojm" data-cat="obitelj" data-ch="S08" data-search="parsonsove funkcije parsons: 2 ključne funkcije obitelji u modernom društvu: (1) primarna socijalizacija djece, (2) stabilizacija odraslih osobnosti. parsons funkcionalizam"><div class="pojm-head"><div class="pojm-word">Parsonsove funkcije</div><span class="pojm-chip" title="Obrađeno u S08">S08</span></div><div class="pojm-def">Parsons: 2 ključne funkcije obitelji u modernom društvu: (1) primarna socijalizacija djece, (2) stabilizacija odraslih osobnosti.</div></div>
+      <div class="pojm" data-cat="obitelj" data-ch="S08" data-search="čisti odnos (giddens) moderna veza temeljena na emocionalnom zadovoljstvu — traje dok oboje uživaju. suprotno tradicionalnom braku „dok smrt nas ne rastavi". giddens moderna veza"><div class="pojm-head"><div class="pojm-word">Čisti odnos (Giddens)</div><span class="pojm-chip" title="Obrađeno u S08">S08</span></div><div class="pojm-def">Moderna veza temeljena na emocionalnom zadovoljstvu — traje dok oboje uživaju. Suprotno tradicionalnom braku „dok smrt nas ne rastavi".</div></div>
+      <div class="pojm" data-cat="obitelj" data-ch="S08" data-search="incest tabu univerzalna zabrana seksualnih odnosa između bliskih srodnika. lévi-strauss: temelj za razmjenu i savezništvo između grupa. levi-strauss zabrana"><div class="pojm-head"><div class="pojm-word">Incest tabu</div><span class="pojm-chip" title="Obrađeno u S08">S08</span></div><div class="pojm-def">Univerzalna zabrana seksualnih odnosa između bliskih srodnika. Lévi-Strauss: temelj za razmjenu i savezništvo između grupa.</div></div>
+      <div class="pojm" data-cat="obrazovanje" data-ch="S09" data-search="skriveni kurikulum implicitne lekcije koje škola uči osim eksplicitnog gradiva — poslušnost, hijerarhija, natjecanje, točnost. bowles/gintis. bowles gintis poslusnost"><div class="pojm-head"><div class="pojm-word">Skriveni kurikulum</div><span class="pojm-chip" title="Obrađeno u S09">S09</span></div><div class="pojm-def">Implicitne lekcije koje škola uči osim eksplicitnog gradiva — poslušnost, hijerarhija, natjecanje, točnost. Bowles/Gintis.</div></div>
+      <div class="pojm" data-cat="obrazovanje" data-ch="S09" data-search="teorija podudaranja bowles/gintis: škola odgovara potrebama kapitalizma — uči discipline, hijerarhiju, prihvaćanje autoriteta. reproducira klasne nejednakosti. bowles gintis reprodukcija"><div class="pojm-head"><div class="pojm-word">Teorija podudaranja</div><span class="pojm-chip" title="Obrađeno u S09">S09</span></div><div class="pojm-def">Bowles/Gintis: škola odgovara potrebama kapitalizma — uči discipline, hijerarhiju, prihvaćanje autoriteta. Reproducira klasne nejednakosti.</div></div>
+      <div class="pojm" data-cat="obrazovanje" data-ch="S09" data-search="meritokracija ideal društva gdje uspjeh ovisi o zaslugama (talent + trud), ne porijeklu. kritičari: mit koji legitimira nejednakost. zasluge talent"><div class="pojm-head"><div class="pojm-word">Meritokracija</div><span class="pojm-chip" title="Obrađeno u S09">S09</span></div><div class="pojm-def">Ideal društva gdje uspjeh ovisi o zaslugama (talent + trud), ne porijeklu. Kritičari: mit koji legitimira nejednakost.</div></div>
+      <div class="pojm" data-cat="obrazovanje" data-ch="S09" data-search="deschooling (illich) illich: radikalna kritika — škole zatvaraju pamet i stvaraju ovisnost o „stručnjacima". predlaže „učeće mreže" umjesto institucija. illich kritika škole"><div class="pojm-head"><div class="pojm-word">Deschooling (Illich)</div><span class="pojm-chip" title="Obrađeno u S09">S09</span></div><div class="pojm-def">Illich: radikalna kritika — škole zatvaraju pamet i stvaraju ovisnost o „stručnjacima". Predlaže „učeće mreže" umjesto institucija.</div></div>
+      <div class="pojm" data-cat="religija" data-ch="S10" data-search="sekularizacija opadanje utjecaja religije u društvu — manja vjera, manje prakse, manja uloga religije u javnom životu. zapadna europa, hrvatska. opadanje vjera"><div class="pojm-head"><div class="pojm-word">Sekularizacija</div><span class="pojm-chip" title="Obrađeno u S10">S10</span></div><div class="pojm-def">Opadanje utjecaja religije u društvu — manja vjera, manje prakse, manja uloga religije u javnom životu. Zapadna Europa, Hrvatska.</div></div>
+      <div class="pojm" data-cat="religija" data-ch="S10" data-search="civilna religija bellah: „religija nacije" — zajednički simboli, rituali, mitovi (zastava, himna, predsjednici kao figure). primjer: sad. bellah nacija simboli"><div class="pojm-head"><div class="pojm-word">Civilna religija</div><span class="pojm-chip" title="Obrađeno u S10">S10</span></div><div class="pojm-def">Bellah: „religija nacije" — zajednički simboli, rituali, mitovi (zastava, himna, predsjednici kao figure). Primjer: SAD.</div></div>
+      <div class="pojm" data-cat="religija" data-ch="S10" data-search="denominacija veća religijska skupina u pluralističkom društvu, tolerantna prema drugima. nije dominantna crkva, nije sekta. crkva sekta"><div class="pojm-head"><div class="pojm-word">Denominacija</div><span class="pojm-chip" title="Obrađeno u S10">S10</span></div><div class="pojm-def">Veća religijska skupina u pluralističkom društvu, tolerantna prema drugima. Nije dominantna crkva, nije sekta.</div></div>
+      <div class="pojm" data-cat="rad" data-ch="S11" data-search="tayloristički menadžment taylor: „znanstveni menadžment" — raščlaniti zadatak na najmanje dijelove, mjeriti vrijeme, kontrolirati radnika. tekuća vrpca. taylor vrpca kontrola"><div class="pojm-head"><div class="pojm-word">Tayloristički menadžment</div><span class="pojm-chip" title="Obrađeno u S11">S11</span></div><div class="pojm-def">Taylor: „znanstveni menadžment" — raščlaniti zadatak na najmanje dijelove, mjeriti vrijeme, kontrolirati radnika. Tekuća vrpca.</div></div>
+      <div class="pojm" data-cat="rad" data-ch="S11" data-search="fordizam proizvodni sustav henryja forda — tekuća vrpca, masovna proizvodnja, visoke plaće radnicima da kupuju vlastite proizvode. ford masovna vrpca"><div class="pojm-head"><div class="pojm-word">Fordizam</div><span class="pojm-chip" title="Obrađeno u S11">S11</span></div><div class="pojm-def">Proizvodni sustav Henryja Forda — tekuća vrpca, masovna proizvodnja, visoke plaće radnicima da kupuju vlastite proizvode.</div></div>
+      <div class="pojm" data-cat="rad" data-ch="S11" data-search="postfordizam fleksibilna proizvodnja — mali šarže, personalizacija, outsourcing, prekarni rad. apple, zara, uber. fleksibilna prekarni uber"><div class="pojm-head"><div class="pojm-word">Postfordizam</div><span class="pojm-chip" title="Obrađeno u S11">S11</span></div><div class="pojm-def">Fleksibilna proizvodnja — mali šarže, personalizacija, outsourcing, prekarni rad. Apple, Zara, Uber.</div></div>
+      <div class="pojm" data-cat="rad" data-ch="S11" data-search="informacijski kapitalizam castells: nova faza kapitalizma — informacija je ključni resurs, mreža ključna organizacija, digitalna podjela rada. castells informacija mreza"><div class="pojm-head"><div class="pojm-word">Informacijski kapitalizam</div><span class="pojm-chip" title="Obrađeno u S11">S11</span></div><div class="pojm-def">Castells: nova faza kapitalizma — informacija je ključni resurs, mreža ključna organizacija, digitalna podjela rada.</div></div>
+      <div class="pojm" data-cat="rad" data-ch="S11" data-search="društvo rizika beck: moderno društvo proizvodi nove rizike (klima, nuklearna, genetika) koje ne možemo kontrolirati ni izračunati. beck klima rizik"><div class="pojm-head"><div class="pojm-word">Društvo rizika</div><span class="pojm-chip" title="Obrađeno u S11">S11</span></div><div class="pojm-def">Beck: moderno društvo proizvodi nove rizike (klima, nuklearna, genetika) koje ne možemo kontrolirati ni izračunati.</div></div>
+      <div class="pojm" data-cat="urbanizam" data-ch="S12" data-search="urbanizacija proces porasta gradskog stanovništva i nastanka urbanog načina života. mjeri se postotkom stanovništva u gradovima. grad stanovnistvo"><div class="pojm-head"><div class="pojm-word">Urbanizacija</div><span class="pojm-chip" title="Obrađeno u S12">S12</span></div><div class="pojm-def">Proces porasta gradskog stanovništva i nastanka urbanog načina života. Mjeri se postotkom stanovništva u gradovima.</div></div>
+      <div class="pojm" data-cat="urbanizam" data-ch="S12" data-search="gemeinschaft tönnies: „zajednica" — tradicionalne, bliske veze, povjerenje, mala sela. temelj ljudske interakcije u predmodernim društvima. tonnies zajednica selo"><div class="pojm-head"><div class="pojm-word">Gemeinschaft</div><span class="pojm-chip" title="Obrađeno u S12">S12</span></div><div class="pojm-def">Tönnies: „zajednica" — tradicionalne, bliske veze, povjerenje, mala sela. Temelj ljudske interakcije u predmodernim društvima.</div></div>
+      <div class="pojm" data-cat="urbanizam" data-ch="S12" data-search="gesellschaft tönnies: „društvo" — formalni ugovori, anonimnost, racionalnost. moderni grad. prijelaz g→g = modernizacija. tonnies drustvo grad"><div class="pojm-head"><div class="pojm-word">Gesellschaft</div><span class="pojm-chip" title="Obrađeno u S12">S12</span></div><div class="pojm-def">Tönnies: „društvo" — formalni ugovori, anonimnost, racionalnost. Moderni grad. Prijelaz G→G = modernizacija.</div></div>
+      <div class="pojm" data-cat="urbanizam" data-ch="S12" data-search="gentrifikacija „urbano recikliranje" — bogati se vraćaju u zapuštene dijelove grada, obnavljaju zgrade, istiskuju siromašne stanovnike. bogati centar istiskivanje"><div class="pojm-head"><div class="pojm-word">Gentrifikacija</div><span class="pojm-chip" title="Obrađeno u S12">S12</span></div><div class="pojm-def">„Urbano recikliranje" — bogati se vraćaju u zapuštene dijelove grada, obnavljaju zgrade, istiskuju siromašne stanovnike.</div></div>
+      <div class="pojm" data-cat="urbanizam" data-ch="S12" data-search="megalopolis neprekinuti niz povezanih gradova i naselja. tokyo-yokohama-kawasaki (38 mil), boswash (boston-washington). povezani gradovi tokyo"><div class="pojm-head"><div class="pojm-word">Megalopolis</div><span class="pojm-chip" title="Obrađeno u S12">S12</span></div><div class="pojm-def">Neprekinuti niz povezanih gradova i naselja. Tokyo-Yokohama-Kawasaki (38 mil), BosWash (Boston-Washington).</div></div>
+      <div class="pojm" data-cat="urbanizam" data-ch="S12" data-search="wirthov urbanizam wirth: grad = velicina + gustoca + heterogenost → površna poznanstva, anomija, tolerancija prema različitostima. wirth anomija velicina"><div class="pojm-head"><div class="pojm-word">Wirthov urbanizam</div><span class="pojm-chip" title="Obrađeno u S12">S12</span></div><div class="pojm-def">Wirth: grad = velicina + gustoca + heterogenost → površna poznanstva, anomija, tolerancija prema različitostima.</div></div>
+      <div class="pojm" data-cat="promjene" data-ch="S12" data-search="modernizacija proces epohalne promjene — prijelaz iz tradicionalnog u moderno društvo. pokrenut industrijskom i demokratskom revolucijom. moderno industrijska revolucija"><div class="pojm-head"><div class="pojm-word">Modernizacija</div><span class="pojm-chip" title="Obrađeno u S12">S12</span></div><div class="pojm-def">Proces epohalne promjene — prijelaz iz tradicionalnog u moderno društvo. Pokrenut industrijskom i demokratskom revolucijom.</div></div>
+      <div class="pojm" data-cat="promjene" data-ch="S12" data-search="ogburnovo kulturno zaostajanje materijalna kultura (tehnologija) napreduje brže od nematerijalne (vrijednosti, zakoni). npr. društvene mreže prije normi. ogburn tehnologija zakoni"><div class="pojm-head"><div class="pojm-word">Ogburnovo kulturno zaostajanje</div><span class="pojm-chip" title="Obrađeno u S12">S12</span></div><div class="pojm-def">Materijalna kultura (tehnologija) napreduje brže od nematerijalne (vrijednosti, zakoni). Npr. društvene mreže prije normi.</div></div>
+      <div class="pojm" data-cat="promjene" data-ch="S12" data-search="demografska tranzicija 3 faze: (1) visoki natalitet/mortalitet, (2) pad mortaliteta (eksplozija), (3) niski oba (stagnacija). hrvatska = faza 3. natalitet mortalitet faze"><div class="pojm-head"><div class="pojm-word">Demografska tranzicija</div><span class="pojm-chip" title="Obrađeno u S12">S12</span></div><div class="pojm-def">3 faze: (1) visoki natalitet/mortalitet, (2) pad mortaliteta (eksplozija), (3) niski oba (stagnacija). Hrvatska = faza 3.</div></div>
+      <div class="pojm" data-cat="metode" data-ch="S02" data-search="kvantitativne metode mjere i brojevi — ankete, statistike, eksperiment. velik uzorak, generalizacija, objektivnost. anketa brojevi uzorak"><div class="pojm-head"><div class="pojm-word">Kvantitativne metode</div><span class="pojm-chip" title="Obrađeno u S02">S02</span></div><div class="pojm-def">Mjere i brojevi — ankete, statistike, eksperiment. Velik uzorak, generalizacija, objektivnost.</div></div>
+      <div class="pojm" data-cat="metode" data-ch="S02" data-search="kvalitativne metode dubinsko razumijevanje — intervju, etnografija, promatranje, analiza sadržaja. mali uzorak, značenja, kontekst. intervju etnografija"><div class="pojm-head"><div class="pojm-word">Kvalitativne metode</div><span class="pojm-chip" title="Obrađeno u S02">S02</span></div><div class="pojm-def">Dubinsko razumijevanje — intervju, etnografija, promatranje, analiza sadržaja. Mali uzorak, značenja, kontekst.</div></div>
+      <div class="pojm" data-cat="metode" data-ch="S02" data-search="uzorkovanje odabir dijela populacije za istraživanje. slučajni, sistematski, stratificirani. reprezentativnost = ključ generalizacije. uzorak reprezentativnost"><div class="pojm-head"><div class="pojm-word">Uzorkovanje</div><span class="pojm-chip" title="Obrađeno u S02">S02</span></div><div class="pojm-def">Odabir dijela populacije za istraživanje. Slučajni, sistematski, stratificirani. Reprezentativnost = ključ generalizacije.</div></div>
+      <div class="pojm" data-cat="metode" data-ch="S02" data-search="kuhnova paradigma kuhn: znanost ne napreduje linearno nego kroz revolucije — stari okvir zamjenjuje se novim (kopernik, einstein). „paradigmatski pomak". kuhn revolucija"><div class="pojm-head"><div class="pojm-word">Kuhnova paradigma</div><span class="pojm-chip" title="Obrađeno u S02">S02</span></div><div class="pojm-def">Kuhn: znanost ne napreduje linearno nego kroz revolucije — stari okvir zamjenjuje se novim (Kopernik, Einstein). „Paradigmatski pomak".</div></div>
+      <div class="pojm" data-cat="metode" data-ch="S02" data-search="mertonov etos znanosti 4 norme: cudos — komunalizam, univerzalizam, dezinteresiranost, organizirani skepticizam. ideal znanstvene zajednice. merton cudos norme"><div class="pojm-head"><div class="pojm-word">Mertonov etos znanosti</div><span class="pojm-chip" title="Obrađeno u S02">S02</span></div><div class="pojm-def">4 norme: CUDOS — komunalizam, univerzalizam, dezinteresiranost, organizirani skepticizam. Ideal znanstvene zajednice.</div></div>
+      <div class="pojm" data-cat="metode" data-ch="S02" data-search="totalna institucija (goffman) goffman: zatvor, bolnica, samostan — odsječeno mjesto gdje se život „resetira". uniforma, rutina, pokoravanje, gubitak identiteta. goffman zatvor bolnica"><div class="pojm-head"><div class="pojm-word">Totalna institucija (Goffman)</div><span class="pojm-chip" title="Obrađeno u S02">S02</span></div><div class="pojm-def">Goffman: zatvor, bolnica, samostan — odsječeno mjesto gdje se život „resetira". Uniforma, rutina, pokoravanje, gubitak identiteta.</div></div>
+    </div>
+
+    <div class="pojm-empty" id="pojm-empty" style="display:none">Nema rezultata za tvoju pretragu. Probaj drugačije ključne riječi ili resetiraj filter.</div>
+
+    
+    <div class="mat-ex">
+      <div class="mat-ex-hd">
+        <div class="mat-ex-title">📝 Primjer 4 — Skupni zadatak</div>
+        <div class="mat-ex-type">Područje 2 · Obitelj · 2+5 boda</div>
+      </div>
+      <div class="mat-ex-body">
+        <div class="box-int" style="margin-bottom:14px">
+          <div class="box-int-lbl">📄 Polazni tekst</div>
+          <div class="box-int-txt" style="font-style:italic">"Suvremena obitelj prolazi kroz dramatične promjene. Sve je više jednoroditeljskih obitelji, kohabitacija bez braka i kasnih brakova. Anthony Giddens ove promjene ne vidi kao raspad obitelji nego kao demokratizaciju intimnosti. Suvremeni parovi grade odnose koji se temelje na uzajamnom zadovoljstvu, a ne tradiciji ili ekonomiji. Razvod je legitiman izlaz kad odnos prestane pružati ispunjenje. Parsons bi imao drugačiji pogled: obitelj je ključna institucija socijalizacije — njeno slabljenje narušava funkcionalnost društva."</div>
+        </div>
+        <div class="mat-ex-q">Parsons · Giddens · Obitelj · 5 pitanja uz tekst:</div>
+        <div style="margin:10px 0;font-family:var(--serif);font-size:13px;color:var(--t2)">
+          <p style="margin:6px 0"><strong>1.</strong> Koji pojam Giddens koristi za suvremene intimne odnose koji traju dok donose zadovoljstvo?</p>
+          <p style="margin:6px 0"><strong>2.</strong> Navedite dvije karakteristike tog odnosa prema Giddensu.</p>
+          <p style="margin:6px 0"><strong>3.</strong> Zašto Giddens visoke stope razvoda ne smatra problemom?</p>
+          <p style="margin:6px 0"><strong>4.</strong> Iz koje perspektive Parsons promatra promjene u obitelji?</p>
+          <p style="margin:6px 0"><strong>5. (produženi)</strong> Na temelju teksta usporedite funkcionalistički i Giddensov pogled na suvremene promjene u obitelji. (3–4 rečenice)</p>
+        </div>
+                <div class="box-tip" style="margin:10px 0"><div class="bt-ico">💡</div><div class="bt-body"><div class="bt-title">Produženi odgovor = navedi + objasni</div><div class="bt-txt">Za <strong>2 boda</strong>: <strong>(1) navedi</strong> — imenuj pojam, teoriju ili autora + <strong>(2) objasni</strong> — razloži mehanizam u 2–3 rečenice u kontekstu pitanja. Sam naziv bez objašnjenja = <strong>0 bodova.</strong></div></div></div>
 <button class="mat-ex-reveal" onclick="this.style.display='none';document.getElementById('skupni-s08-ans').classList.add('show')">Prikaži model odgovore →</button>
-<div class="mat-ex-analysis" id="skupni-s08-ans">
-<div class="mat-ex-analysis-title">Model odgovori:</div>
-<div class="mat-ex-analysis-txt">
-<p><strong>1.</strong> Čisti odnos (pure relationship).</p>
-<p><strong>2.</strong> Temelji se na (1) uzajamnom zadovoljstvu i ispunjenju, (2) emocionalnoj bliskosti i povjerenju — ne tradiciji ni ekonomiji.</p>
-<p><strong>3.</strong> Giddens: razvod = legitiman izlaz iz odnosa koji ne pruža ispunjenje. Visoke stope razvoda = dokaz slobode izbora i demokratizacije odnosa, ne propast obitelji.</p>
-<p><strong>4.</strong> Funkcionalne (funkcionalistička) perspektive — Parsons smatra da obitelj ima ključne funkcije za stabilnost društva (socijalizacija + stabilizacija ličnosti).</p>
-<p><strong>5 (produženi).</strong> Funkcionalizam (Parsons): obitelj = nužna institucija čije slabljenje narušava stabilnost → promjene su problematične. Giddens: promjene = demokratizacija intimnosti, oslobađanje od tradicije, autonomija pojedinca. Giddens prihvaća raznolikost obiteljskih oblika kao legitiman odgovor na modernost. Za 2 boda: (1) obje perspektive jasno prikazane + (2) ključna razlika istaknuta.</p>
-</div>
-</div>
-</div>
-</div>
+        <div class="mat-ex-analysis" id="skupni-s08-ans">
+          <div class="mat-ex-analysis-title">Model odgovori:</div>
+          <div class="mat-ex-analysis-txt">
+            <p><strong>1.</strong> Čisti odnos (pure relationship).</p>
+            <p><strong>2.</strong> Temelji se na (1) uzajamnom zadovoljstvu i ispunjenju, (2) emocionalnoj bliskosti i povjerenju — ne tradiciji ni ekonomiji.</p>
+            <p><strong>3.</strong> Giddens: razvod = legitiman izlaz iz odnosa koji ne pruža ispunjenje. Visoke stope razvoda = dokaz slobode izbora i demokratizacije odnosa, ne propast obitelji.</p>
+            <p><strong>4.</strong> Funkcionalne (funkcionalistička) perspektive — Parsons smatra da obitelj ima ključne funkcije za stabilnost društva (socijalizacija + stabilizacija ličnosti).</p>
+            <p><strong>5 (produženi).</strong> Funkcionalizam (Parsons): obitelj = nužna institucija čije slabljenje narušava stabilnost → promjene su problematične. Giddens: promjene = demokratizacija intimnosti, oslobađanje od tradicije, autonomija pojedinca. Giddens prihvaća raznolikost obiteljskih oblika kao legitiman odgovor na modernost. Za 2 boda: (1) obje perspektive jasno prikazane + (2) ključna razlika istaknuta.</p>
+          </div>
+        </div>
+      </div>
+    </div>
 
-<div class="nav-row"><button class="nb" onclick="sw(7)">← Checkpoint</button><button class="nb" onclick="goSoc(9)">S09 →</button></div>
-</div>
+    <div class="discere-mini"><div style="width:24px;height:24px;border-radius:6px;background:linear-gradient(135deg,#DAA520,#f5d170);display:flex;align-items:center;justify-content:center;font-family:var(--display);font-size:12px;font-weight:900;color:#120900;flex-shrink:0">D</div><span><strong>Discere:</strong> Vježbaj prepoznavanje pojmova na pravim maturskim zadacima</span><a href="/discere/sociologija" target="_blank" rel="noopener">Otvori →</a></div>
+
+    <div class="nav-row"><button class="nb" onclick="sw(7)">← Checkpoint</button><button class="nb off">Kraj ✓</button></div>
+  </div>
+
+
 </div></main></div>
 <div class="session-summary" id="session-summary"><div class="ss-title">🎉 Poglavlje završeno!</div><div class="ss-grid" id="ss-grid"></div><button class="nb primary" onclick="document.getElementById('session-summary').classList.remove('show')">Nastavi →</button></div>
 <button class="scroll-top" id="scroll-top" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
 <script>
-var socState=__SOC_STATE__;
-function saveSoc(key,value){socState[key]=value;parent.postMessage({type:'soc:save',key:key,value:value},'*')}
-function goSoc(number){parent.postMessage({type:'soc:open',number:number},'*')}
-
 var LS_PREFIX='soc_s08_';
-function lsSave(k,v){try{saveSoc(k,v)}catch(e){}}
-function lsLoad(k,d){try{var v=JSON.stringify(socState[k]);return v?JSON.parse(v):d}catch(e){return d}}
+function lsSave(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}
+function lsLoad(k,d){try{var v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(e){return d}}
 function shuffle(a){for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t}}
 function beep(f,d,v,t){try{var c=new(window.AudioContext||window.webkitAudioContext)(),o=c.createOscillator(),g=c.createGain();o.connect(g);g.connect(c.destination);o.frequency.value=f;o.type=t||'sine';g.gain.setValueAtTime(v||0.08,c.currentTime);g.gain.exponentialRampToValueAtTime(0.001,c.currentTime+d);o.start(c.currentTime);o.stop(c.currentTime+d)}catch(e){}}
 function soundOk(){beep(660,.1,.08);setTimeout(function(){beep(880,.14,.07)},110)}
@@ -970,7 +1062,7 @@ function startRetry(){retryPool=ALL_Q.filter(function(q){return wrongIds.indexOf
 function shuffleQuiz(){shuffle(ALL_Q);restartQuiz();}
 function saveHistory(c,t){var h=lsLoad('soc_s08_history',[]);var now=new Date();h.unshift({date:now.getDate()+'.'+(now.getMonth()+1)+'. '+now.getHours()+':'+String(now.getMinutes()).padStart(2,'0'),score:c,total:t,pct:Math.round(c/t*100)});if(h.length>5)h=h.slice(0,5);lsSave('soc_s08_history',h);}
 function loadHistory(){var h=lsLoad('soc_s08_history',[]);var body=document.getElementById('qh-body');var empty=document.getElementById('qh-empty');if(!h||!h.length){if(empty)empty.style.display='block';return;}if(empty)empty.style.display='none';var html='';h.forEach(function(r){var cls=r.pct>=80?'great':r.pct>=60?'good':'poor';html+='<div class="qh-row"><span class="qh-date">'+r.date+'</span><div class="qh-bar-wrap"><div class="qh-bar '+cls+'" style="width:'+r.pct+'%"></div></div><span class="qh-pct '+cls+'">'+r.score+'/'+r.total+'</span></div>';});body.innerHTML=html;}
-function clearHistory(){try{saveSoc('soc_s08_history',[])}catch(e){}document.getElementById('qh-body').innerHTML='<div style="font-family:var(--serif);font-size:12px;color:var(--t3);font-style:italic" id="qh-empty">Još nema rezultata.</div>';}
+function clearHistory(){try{localStorage.removeItem('soc_s08_history')}catch(e){}document.getElementById('qh-body').innerHTML='<div style="font-family:var(--serif);font-size:12px;color:var(--t3);font-style:italic" id="qh-empty">Još nema rezultata.</div>';}
 function cpToggle(el){el.classList.toggle('done');saveCheckpoints();updateCpUI();}
 function updateCpUI(){var done=document.querySelectorAll('.cp-item.done').length;var tot=document.querySelectorAll('.cp-item').length;var pct=Math.round(done/tot*100);document.getElementById('cp-pct').textContent=pct+'%';document.getElementById('cp-footer-txt').textContent=done+' / '+tot+' završeno';document.getElementById('cp-bar-fill').style.width=pct+'%';if(pct>=100)markTab(7);updateCombinedProgress();}
 function saveCheckpoints(){var states=[];document.querySelectorAll('.cp-item').forEach(function(el){states.push(el.classList.contains('done'));});lsSave('soc_s08_cp',states);}
@@ -995,15 +1087,63 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape'){hideSvgTt()
   window.addEventListener('resize',updateTabScroll);
 })();
 
+// ══ TRACKING + FEEDBACK (v1) ══
+var CURRENT_CHAPTER={subject:'sociologija',code:'s08'};
+var TRACK_SESSION_ID=null,TRACK_ANON_ID=null;
+function _uuid(){return'xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx'.replace(/[xy]/g,function(c){var r=Math.random()*16|0,v=c==='x'?r:(r&0x3|0x8);return v.toString(16);});}
+function _initTracking(){TRACK_SESSION_ID=sessionStorage.getItem('mt.session_id');if(!TRACK_SESSION_ID){TRACK_SESSION_ID=_uuid();try{sessionStorage.setItem('mt.session_id',TRACK_SESSION_ID);}catch(e){}}TRACK_ANON_ID=lsLoad('mt.anon_id',null);if(!TRACK_ANON_ID){TRACK_ANON_ID=_uuid();lsSave('mt.anon_id',TRACK_ANON_ID);}}
+function track(){}
+function openFeedbackModal(){var bd=document.getElementById('fb-modal-backdrop');if(!bd)return;var form=document.getElementById('fb-form');if(form){form.reset();form.style.display='flex';}var def=document.querySelector('input[name="fb-type"][value="content_error"]');if(def)def.checked=true;var msg=document.getElementById('fb-msg');if(msg){msg.className='modal-msg';msg.textContent='';}var c=document.getElementById('fb-char-count');if(c)c.textContent='0';var btn=document.getElementById('fb-submit');if(btn){btn.disabled=false;btn.textContent='Pošalji →';}bd.classList.add('show');setTimeout(function(){var ta=document.getElementById('fb-message');if(ta)ta.focus();},100);track('feedback_modal_open',{},'engagement');}
+function closeFeedbackModal(){var bd=document.getElementById('fb-modal-backdrop');if(bd)bd.classList.remove('show');}
+function submitFeedback(ev){ev.preventDefault();var g=function(i){return document.getElementById(i)},m=g('fb-msg'),t=(g('fb-message')&&g('fb-message').value||'').trim(),e=(g('fb-email')&&g('fb-email').value||'').trim(),k=document.querySelector('input[name="fb-type"]:checked');function p(c,x){if(m){m.className='modal-msg show '+c;m.textContent=x;}}if(t.length<3){p('error','✗ Poruka mora imati barem 3 znaka.');return false;}if(t.length>1500){p('error','✗ Poruka ne smije biti dulja od 1500 znakova.');return false;}window.location.href='mailto:maturirajgreske@gmail.com?subject='+encodeURIComponent('Skripta SOC S08 ('+(k&&k.value||'general')+')')+'&body='+encodeURIComponent(t+(e?'\\r\\n\\r\\nE-mail za odgovor: '+e:''));p('success','Pošalji poruku iz programa za e-poštu. Ako se nije otvorio, piši na maturirajgreske@gmail.com.');return false;}
+// Bind char counter + ESC close + auto-init
+document.addEventListener('DOMContentLoaded',function(){var ta=document.getElementById('fb-message'),cnt=document.getElementById('fb-char-count');if(ta&&cnt)ta.addEventListener('input',function(){cnt.textContent=ta.value.length;});document.addEventListener('keydown',function(e){if(e.key==='Escape'){var bd=document.getElementById('fb-modal-backdrop');if(bd&&bd.classList.contains('show'))closeFeedbackModal();}});_initTracking();track('page_view',{},'navigation');});
+
+var MATURA_NEXT=new Date('2027-06-04T14:00:00+02:00');
+var MATURA_LABEL='Ljetni rok · 4. lipnja 2027.';
+function daysToMatura(){var now=new Date(),ms=MATURA_NEXT-now;return Math.max(0,Math.ceil(ms/(1000*60*60*24)));}
+function renderCountdown(targetId){var el=document.getElementById(targetId);if(!el)return;var d=daysToMatura(),urg=d<=60;var noun=d===1?'dan':(d<5?'dana':'dana');el.innerHTML='<div class="cd-ico">'+(urg?'⏰':'🎯')+'</div><div class="cd-body"><div class="cd-label">'+(urg?'Zavr\\u0161ni sprint':'Do sociologije')+'</div><div class="cd-main"><b>'+d+'</b> '+noun+'</div><div class="cd-sub">'+MATURA_LABEL+' · '+(urg?'svaki dan bez vje\\u017ebe = izgubljeni bodovi':'jo\\u0161 ima vremena \\u2014 pametno u\\u010di')+'</div></div>';}
+(function(){var d=daysToMatura();if(d>0&&d<=120){var cd=document.getElementById('countdown');if(cd){cd.style.display='flex';renderCountdown('countdown');}}})();
+
 // ══ POJMOVNIK ══
 var POJM_STATE={q:'',cat:'all'};
-function pojmFilter(cat){POJM_STATE.cat=cat;document.querySelectorAll('.pojm-filter').forEach(function(b){b.classList.toggle('on',b.dataset.cat===cat);});pojmApply();}
+function pojmFilter(cat){POJM_STATE.cat=cat;document.querySelectorAll('.pojm-filter').forEach(function(b){b.classList.toggle('on',b.dataset.cat===cat);});pojmApply();track('pojm_filter',{cat:cat},'engagement');}
 function pojmClear(){POJM_STATE.q='';document.getElementById('pojm-search').value='';pojmApply();}
 function pojmApply(){var q=POJM_STATE.q.toLowerCase().trim(),cat=POJM_STATE.cat,cards=document.querySelectorAll('.pojm'),visible=0,total=cards.length;cards.forEach(function(c){var matchCat=(cat==='all'||c.dataset.cat===cat);var matchQ=(!q||c.dataset.search.indexOf(q)>=0);if(matchCat&&matchQ){c.classList.remove('hidden');visible++;}else c.classList.add('hidden');});var stats=document.getElementById('pojm-stats');if(stats)stats.innerHTML='Prikazano <b>'+visible+'</b> od <b>'+total+'</b> pojmova';var empty=document.getElementById('pojm-empty'),grid=document.getElementById('pojm-grid');if(visible===0){if(empty)empty.style.display='block';if(grid)grid.style.display='none';}else{if(empty)empty.style.display='none';if(grid)grid.style.display='';}}
-document.addEventListener('DOMContentLoaded',function(){var s=document.getElementById('pojm-search');if(s){s.addEventListener('input',function(){POJM_STATE.q=s.value;pojmApply();});}});
+document.addEventListener('DOMContentLoaded',function(){var s=document.getElementById('pojm-search');if(s){s.addEventListener('input',function(){POJM_STATE.q=s.value;pojmApply();if(s.value.length>2)track('pojm_search',{q_length:s.value.length},'engagement');});}});
 // ══ END TRACKING + FEEDBACK ══
 
 </script>
+
+<!-- Feedback modal (v1) -->
+<div class="modal-backdrop" id="fb-modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="fb-modal-title" onclick="if(event.target===this)closeFeedbackModal()">
+  <div class="modal" role="document">
+    <button class="modal-close" onclick="closeFeedbackModal()" aria-label="Zatvori">✕</button>
+    <div class="modal-ico">📝</div>
+    <div class="modal-eye">PRIJAVA · PRIJEDLOG</div>
+    <div class="modal-title" id="fb-modal-title">Javi nam što ne valja</div>
+    <div class="modal-desc">Uočio/la si grešku u sadržaju, bug ili imaš prijedlog? <strong>Opiši ovdje</strong> — čitamo svaku poruku.</div>
+    <div class="modal-msg" id="fb-msg"></div>
+    <form class="fb-form" id="fb-form" onsubmit="return submitFeedback(event)">
+      <label class="fb-label">Vrsta poruke</label>
+      <div class="fb-types" role="radiogroup" aria-label="Vrsta poruke">
+        <label class="fb-type-opt"><input type="radio" name="fb-type" value="content_error" checked><span>📖 Greška u sadržaju</span></label>
+        <label class="fb-type-opt"><input type="radio" name="fb-type" value="bug"><span>🐛 Bug u aplikaciji</span></label>
+        <label class="fb-type-opt"><input type="radio" name="fb-type" value="suggestion"><span>💡 Prijedlog</span></label>
+        <label class="fb-type-opt"><input type="radio" name="fb-type" value="praise"><span>💚 Pohvala</span></label>
+      </div>
+      <label class="fb-label" for="fb-message">Poruka <span class="fb-req">*</span></label>
+      <textarea id="fb-message" class="fb-textarea" required minlength="3" maxlength="5000" rows="5" placeholder="Opiši što si uočio/la — što detaljnije, lakše ćemo popraviti. Npr. 'U kvizu pitanje 3 ima grešku: točan odgovor je X, a ne Y.'"></textarea>
+      <div class="fb-counter"><span id="fb-char-count">0</span> / 5000</div>
+      <label class="fb-label" for="fb-email">Tvoj e-mail <span class="fb-hint">(neobavezno — samo ako želiš odgovor)</span></label>
+      <input type="email" id="fb-email" class="modal-input" placeholder="tvoj@email.hr" autocomplete="email">
+      <button type="submit" class="modal-submit" id="fb-submit" style="width:100%;margin-top:14px">Pošalji →</button>
+      <div class="modal-small" style="margin-top:10px">Tvoj e-mail čuvamo samo za odgovor. Ništa drugo ne šaljemo.</div>
+    </form>
+  </div>
+</div>
+<button type="button" class="fb-float" onclick="openFeedbackModal()" aria-label="Javi grešku ili prijedlog" title="Prijavi grešku / prijedlog">📝</button>
+
 </body>
 </html>
 `

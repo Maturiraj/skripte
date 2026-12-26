@@ -1,133 +1,50 @@
-import { sociologijaS01Html } from './poglavlje01'
-import { sociologijaS02Html } from './poglavlje02'
-import { sociologijaS03Html } from './poglavlje03'
-import { sociologijaS04Html } from './poglavlje04'
-import { sociologijaS05Html } from './poglavlje05'
-import { sociologijaS06Html } from './poglavlje06'
-import { sociologijaS07Html } from './poglavlje07'
-import { sociologijaS08Html } from './poglavlje08'
-import { sociologijaS09Html } from './poglavlje09'
-import { sociologijaS10Html } from './poglavlje10'
-import { sociologijaS11Html } from './poglavlje11'
-import { sociologijaS12Html } from './poglavlje12'
-
-export const SOC_POGLAVLJA_META = [
-  {
-    "id": "poglavlje-01",
-    "broj": 1,
-    "kategorija": "Temelji sociologije",
-    "naslov": "Sociološka imaginacija",
-    "opis": "Mills · Durkheim · Weber · Marx · metode istraživanja",
-    "implemented": true
-  },
-  {
-    "id": "poglavlje-02",
-    "broj": 2,
-    "kategorija": "Temelji sociologije",
-    "naslov": "Metode istraživanja",
-    "opis": "Uzorak · anketa · eksperiment · etika",
-    "implemented": true
-  },
-  {
-    "id": "poglavlje-03",
-    "broj": 3,
-    "kategorija": "Pojedinac i društvo",
-    "naslov": "Razvoj društava",
-    "opis": "Tradicionalna i moderna društva · urbanizacija",
-    "implemented": true
-  },
-  {
-    "id": "poglavlje-04",
-    "broj": 4,
-    "kategorija": "Pojedinac i društvo",
-    "naslov": "Kultura i devijantnost",
-    "opis": "Norme · vrijednosti · društvena kontrola",
-    "implemented": true
-  },
-  {
-    "id": "poglavlje-05",
-    "broj": 5,
-    "kategorija": "Pojedinac i društvo",
-    "naslov": "Socijalizacija i identitet",
-    "opis": "Uloge · identitet · agensi socijalizacije",
-    "implemented": true
-  },
-  {
-    "id": "poglavlje-06",
-    "broj": 6,
-    "kategorija": "Stratifikacija",
-    "naslov": "Stratifikacija i pokretljivost",
-    "opis": "Klase · slojevi · mobilnost",
-    "implemented": true
-  },
-  {
-    "id": "poglavlje-07",
-    "broj": 7,
-    "kategorija": "Stratifikacija",
-    "naslov": "Siromaštvo i isključenost",
-    "opis": "Nejednakost · životni standard · marginalizacija",
-    "implemented": true
-  },
-  {
-    "id": "poglavlje-08",
-    "broj": 8,
-    "kategorija": "Institucije",
-    "naslov": "Obitelj i brak",
-    "opis": "Srodstvo · brak · obiteljske promjene",
-    "implemented": true
-  },
-  {
-    "id": "poglavlje-09",
-    "broj": 9,
-    "kategorija": "Institucije",
-    "naslov": "Obrazovanje i školstvo",
-    "opis": "Funkcije škole · nejednakost prilika",
-    "implemented": true
-  },
-  {
-    "id": "poglavlje-10",
-    "broj": 10,
-    "kategorija": "Institucije",
-    "naslov": "Religija i ideologija",
-    "opis": "Vjerovanja · sekularizacija · ideologija",
-    "implemented": true
-  },
-  {
-    "id": "poglavlje-11",
-    "broj": 11,
-    "kategorija": "Analiza društva",
-    "naslov": "Rad i ekonomija",
-    "opis": "Podjela rada · tržište rada · nezaposlenost",
-    "implemented": true
-  },
-  {
-    "id": "poglavlje-12",
-    "broj": 12,
-    "kategorija": "Analiza društva",
-    "naslov": "Društvene promjene",
-    "opis": "Globalizacija · društveni pokreti · modernizacija",
-    "implemented": true
-  }
+const POGLAVLJA = [
+  ['Sociološka imaginacija', 'Sociološka imaginacija', 'Mills · Durkheim · Weber · Marx · tri perspektive'],
+  ['Sociološka imaginacija', 'Metode istraživanja', 'Anketa · eksperiment · promatranje · pouzdanost i valjanost'],
+  ['Pojedinac i društvo', 'Razvoj društava', 'Tönnies · Bell · Castells · demografska tranzicija · urbanizacija'],
+  ['Pojedinac i društvo', 'Kultura i devijantnost', 'Simboli · norme · supkulture · Merton · Becker · Lemert'],
+  ['Pojedinac i društvo', 'Socijalizacija i identitet', 'Cooley · Mead · Goffman · status i uloge'],
+  ['Stratifikacija', 'Stratifikacija i pokretljivost', 'Ropstvo · kaste · staleži · klase · Marx · Weber · Wright'],
+  ['Stratifikacija', 'Siromaštvo i isključenost', 'Apsolutno i relativno siromaštvo · Townsend · Gans · socijalna država'],
+  ['Institucije', 'Obitelj i brak', 'Nuklearna i proširena obitelj · Parsons · Engels · Giddens'],
+  ['Institucije', 'Obrazovanje i školstvo', 'Skriveni kurikulum · etiketiranje · Bernstein · Bourdieu'],
+  ['Institucije', 'Religija i ideologija', 'Sveto i profano · protestantska etika · sekularizacija · ideologije'],
+  ['Analiza društva', 'Rad i ekonomija', 'Tejlorizam · fordizam · otuđenost · postindustrijsko društvo · globalizacija'],
+  ['Analiza društva', 'Društvene promjene', 'Teorije promjena · modernizacija · urbanizacija · održivi razvoj'],
 ]
+
+export const SOC_POGLAVLJA_META = POGLAVLJA.map(([kategorija, naslov, opis], i) => ({
+  id: 'poglavlje-' + String(i + 1).padStart(2, '0'),
+  broj: i + 1,
+  kategorija,
+  naslov,
+  opis,
+  implemented: true,
+}))
+
+// Jedno poglavlje ima oko 230 KB, pa se učitava tek kad ga učenik otvori.
+const UCITAJ = {
+  'poglavlje-01': () => import('./poglavlje01'),
+  'poglavlje-02': () => import('./poglavlje02'),
+  'poglavlje-03': () => import('./poglavlje03'),
+  'poglavlje-04': () => import('./poglavlje04'),
+  'poglavlje-05': () => import('./poglavlje05'),
+  'poglavlje-06': () => import('./poglavlje06'),
+  'poglavlje-07': () => import('./poglavlje07'),
+  'poglavlje-08': () => import('./poglavlje08'),
+  'poglavlje-09': () => import('./poglavlje09'),
+  'poglavlje-10': () => import('./poglavlje10'),
+  'poglavlje-11': () => import('./poglavlje11'),
+  'poglavlje-12': () => import('./poglavlje12'),
+}
+
+/** Vraća cijeli HTML poglavlja. */
+export async function ucitajPoglavlje(id) {
+  return (await UCITAJ[id]()).default
+}
 
 export const SOC_RAZINA = {
   id: 'soc',
   label: 'Sociologija',
   poglavlja: SOC_POGLAVLJA_META,
-  chapters: {
-    'poglavlje-01': sociologijaS01Html,
-    'poglavlje-02': sociologijaS02Html,
-    'poglavlje-03': sociologijaS03Html,
-    'poglavlje-04': sociologijaS04Html,
-    'poglavlje-05': sociologijaS05Html,
-    'poglavlje-06': sociologijaS06Html,
-    'poglavlje-07': sociologijaS07Html,
-    'poglavlje-08': sociologijaS08Html,
-    'poglavlje-09': sociologijaS09Html,
-    'poglavlje-10': sociologijaS10Html,
-    'poglavlje-11': sociologijaS11Html,
-    'poglavlje-12': sociologijaS12Html,
-  },
 }
-
-export { sociologijaS01Html as SOC_CH01_HTML }

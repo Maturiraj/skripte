@@ -1,14 +1,14 @@
-// S04 · uvoz_sociologije.py
-export const sociologijaS04Html = `<!DOCTYPE html>
+// Izrađeno iz Maturiraj_Sociologija_S04_v18.html (scripts/skripta-prompts/sociologija-emit.mjs). Ne uređuj ručno.
 
+export default `<!DOCTYPE html>
 <html lang="hr">
-<head><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
-<meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Maturiraj.hr — Sociologija · S04 · Kultura i devijantnost</title>
-
-
-
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;500;700&family=Outfit:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
 <style>
 @media print{body{background:#fff!important;color:#111!important}body::before,body::after,.sidebar,.sb-hamburger,.sb-overlay,.tabs-wrap,.nav-row,.hero,.scroll-top,.confetti-piece{display:none!important}.shell{display:block!important}.main{width:100%!important}.content-wrap{padding:0!important;animation:none!important}.layer{display:none!important}.layer.print-target{display:block!important}.box-20{background:#f8f6f0!important;border:2px solid #DAA520!important;padding:20px!important}.print-header{display:block!important;text-align:center;margin-bottom:20px;padding-bottom:14px;border-bottom:2px solid #DAA520}.print-header h1{font-family:'Outfit',sans-serif;font-size:22px;color:#8B6914}.print-header p{font-family:'Lora',serif;font-size:12px;color:#666}.no-print{display:none!important}}
 :root{--bg:#0C0A04;--sur:#141008;--ele:#1C160A;--card:#221A0B;--hov:#2E2210;--inp:#141008;--bd:rgba(218,165,32,.10);--bdm:rgba(218,165,32,.18);--bdl:rgba(218,165,32,.32);--amber:#DAA520;--amber-l:#F0C040;--amber-d:#8B6914;--bd-am:rgba(218,165,32,.26);--dim-am:rgba(218,165,32,.09);--glow-am:rgba(218,165,32,.045);--honey:#E8B830;--bd-ho:rgba(232,184,48,.24);--dim-ho:rgba(232,184,48,.09);--cream:#D4C088;--bd-cr:rgba(212,192,136,.22);--dim-cr:rgba(212,192,136,.07);--violet:#7C5CBF;--bd-v:rgba(124,92,191,.22);--dim-v:rgba(124,92,191,.09);--red:#C0392B;--bd-r:rgba(192,57,43,.22);--dim-r:rgba(192,57,43,.10);--green:#27AE60;--bd-g:rgba(39,174,96,.22);--dim-g:rgba(39,174,96,.09);--blue:#2980B9;--bd-b:rgba(41,128,185,.22);--dim-b:rgba(41,128,185,.10);--t1:#F0E0B0;--t2:#A89860;--t3:#5A4828;--t4:#3A2810;--font:'Space Grotesk',system-ui,sans-serif;--serif:'Lora',Georgia,serif;--display:'Outfit',sans-serif;--mono:'JetBrains Mono',monospace;--r1:4px;--r2:8px;--r3:12px;--r4:16px;--r5:24px;--sb:258px}
@@ -226,594 +226,681 @@ body::after{content:'';position:fixed;inset:0;background:radial-gradient(ellipse
 .session-summary.show{display:block;animation:fadeUp .4s ease}
 /* ══ END RESTORED ══ */
 </style>
-<style>@media(max-width:720px){.tabs-wrap{padding-left:58px!important}.sb-hamburger{top:5px;left:8px}.main{min-width:0}.sec-hdr,.slbl,.bc{flex-wrap:wrap}.sec-badge,.slbl,.bc span{min-width:0;max-width:100%;white-space:normal!important;line-height:1.55}.read-time{flex-shrink:0}.scroll-hint{max-width:100%;overflow-x:auto}}.cp-item{scroll-margin-top:85px}.nav-row{flex-wrap:wrap;gap:8px}.nav-row .nb{white-space:normal}.sb-item{line-height:1.5}body{overflow-wrap:anywhere}</style></head>
+<style>@media(max-width:560px){.sec-badge,.read-time{white-space:normal;min-width:0;flex-shrink:1}}</style>
+</head>
 <body>
 <div class="shell">
 <div class="sb-hamburger" onclick="toggleSidebar()"><span></span><span></span><span></span></div>
 <div class="sb-overlay" id="overlay" onclick="closeSidebar()"></div>
 <nav class="sidebar" id="sidebar">
-<div class="sb-brand"><div class="sb-logo">🏛</div><div><div class="sb-name">Maturiraj.hr</div><div class="sb-sub">sociologija</div></div></div>
-<div class="sb-prog-wrap"><div class="sb-prog-label"><span>napredak</span><span id="prog-pct">0%</span></div><div class="sb-prog-track"><div class="sb-prog-bar" id="prog-bar" style="width:0%"></div></div></div>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-<div style="padding:10px 14px;margin-top:auto"></div>
-<a class="sb-item" href="#" onclick="goSoc(1);return false">S01 · Sociološka imaginacija</a><a class="sb-item" href="#" onclick="goSoc(2);return false">S02 · Metode istraživanja</a><a class="sb-item" href="#" onclick="goSoc(3);return false">S03 · Razvoj društava</a><a class="sb-item active" href="#" onclick="goSoc(4);return false">S04 · Kultura i devijantnost</a><a class="sb-item" href="#" onclick="goSoc(5);return false">S05 · Socijalizacija i identitet</a><a class="sb-item" href="#" onclick="goSoc(6);return false">S06 · Stratifikacija i pokretljivost</a><a class="sb-item" href="#" onclick="goSoc(7);return false">S07 · Siromaštvo i isključenost</a><a class="sb-item" href="#" onclick="goSoc(8);return false">S08 · Obitelj i brak</a><a class="sb-item" href="#" onclick="goSoc(9);return false">S09 · Obrazovanje i školstvo</a><a class="sb-item" href="#" onclick="goSoc(10);return false">S10 · Religija i ideologija</a><a class="sb-item" href="#" onclick="goSoc(11);return false">S11 · Rad i ekonomija</a><a class="sb-item" href="#" onclick="goSoc(12);return false">S12 · Društvene promjene</a><div class="sb-footer">S04 / 12 · Kultura i devijantnost</div>
+  <div class="sb-brand"><div class="sb-logo">🏛</div><div><div class="sb-name">Maturiraj.hr</div><div class="sb-sub">sociologija</div></div></div>
+  <div class="sb-prog-wrap"><div class="sb-prog-label"><span>napredak</span><span id="prog-pct">0%</span></div><div class="sb-prog-track"><div class="sb-prog-bar" id="prog-bar" style="width:0%"></div></div></div>
+  <div class="sb-era">// 1. Sociološka imaginacija</div>
+  <a class="sb-item" href="#" onclick="parent.postMessage({tip:'soc-poglavlje',id:'poglavlje-01'},'*');return false"><span class="sb-dot"></span>S01 · Sociološki pogled</a>
+  <a class="sb-item" href="#" onclick="parent.postMessage({tip:'soc-poglavlje',id:'poglavlje-02'},'*');return false"><span class="sb-dot"></span>S02 · Metode istraživanja</a>
+  <div class="sb-era">// 2. Pojedinac i društvo</div>
+  <a class="sb-item" href="#" onclick="parent.postMessage({tip:'soc-poglavlje',id:'poglavlje-03'},'*');return false"><span class="sb-dot"></span>S03 · Razvoj društava</a>
+  <a class="sb-item active" href="#" onclick="parent.postMessage({tip:'soc-poglavlje',id:'poglavlje-04'},'*');return false"><span class="sb-dot"></span>S04 · Kultura i devijantnost</a>
+  <a class="sb-item" href="#" onclick="parent.postMessage({tip:'soc-poglavlje',id:'poglavlje-05'},'*');return false"><span class="sb-dot"></span>S05 · Socijalizacija i identitet</a>
+  <div class="sb-era">// 3. Stratifikacija</div>
+  <a class="sb-item" href="#" onclick="parent.postMessage({tip:'soc-poglavlje',id:'poglavlje-06'},'*');return false"><span class="sb-dot"></span>S06 · Stratifikacija i pokretljivost</a>
+  <a class="sb-item" href="#" onclick="parent.postMessage({tip:'soc-poglavlje',id:'poglavlje-07'},'*');return false"><span class="sb-dot"></span>S07 · Siromaštvo i isključenost</a>
+  <div class="sb-era">// 4. Institucije</div>
+  <a class="sb-item" href="#" onclick="parent.postMessage({tip:'soc-poglavlje',id:'poglavlje-08'},'*');return false"><span class="sb-dot"></span>S08 · Obitelj i brak</a>
+  <a class="sb-item" href="#" onclick="parent.postMessage({tip:'soc-poglavlje',id:'poglavlje-09'},'*');return false"><span class="sb-dot"></span>S09 · Obrazovanje i školstvo</a>
+  <a class="sb-item" href="#" onclick="parent.postMessage({tip:'soc-poglavlje',id:'poglavlje-10'},'*');return false"><span class="sb-dot"></span>S10 · Religija i ideologija</a>
+  <div class="sb-era">// 5. Analiza društva</div>
+  <a class="sb-item" href="#" onclick="parent.postMessage({tip:'soc-poglavlje',id:'poglavlje-11'},'*');return false"><span class="sb-dot"></span>S11 · Rad i ekonomija</a>
+  <a class="sb-item" href="#" onclick="parent.postMessage({tip:'soc-poglavlje',id:'poglavlje-12'},'*');return false"><span class="sb-dot"></span>S12 · Društvene promjene</a>
+  <div style="padding:10px 14px;margin-top:auto"><a href="/discere/sociologija" target="_blank" rel="noopener" style="display:flex;align-items:center;gap:8px;padding:10px 12px;background:rgba(233,180,70,.06);border:1px solid rgba(233,180,70,.18);border-radius:8px;text-decoration:none"><div style="width:22px;height:22px;border-radius:6px;background:linear-gradient(135deg,#DAA520,#f5d170);display:flex;align-items:center;justify-content:center;font-family:var(--display);font-size:11px;font-weight:900;color:#120900;flex-shrink:0">D</div><div><div style="font-family:var(--display);font-size:9px;font-weight:700;color:#DAA520;letter-spacing:1px">DISCERE</div><div style="font-family:var(--mono);font-size:8px;color:var(--t3)">Zadaci s matura 2010.–2025.</div></div></a></div>
+  <div class="sb-footer">04 / 12 · kultura i devijantnost<br>maturiraj.hr · sociologija · v1</div>
 </nav>
 <main class="main">
 <div class="content-wrap">
-<div class="bc"><span>maturiraj.hr</span><span class="bc-sep">/</span><span>sociologija</span><span class="bc-sep">/</span><span class="bc-cur">S04 · Kultura i devijantnost</span></div>
+  <div class="bc"><span>maturiraj.hr</span><span class="bc-sep">/</span><span>sociologija</span><span class="bc-sep">/</span><span class="bc-cur">S04 · Kultura i devijantnost</span></div>
+  <div id="from-banner" class="from-banner" style="display:none"><span class="from-banner-ico">←</span><span>Dolaziš iz <strong>S03 · Razvoj društava</strong>. Nastavljaš s kulturom.</span></div>
+  <div class="hero">
+    <div class="hero-orb-a"></div><div class="hero-orb-b"></div>
+    <div class="hero-chapter">S04 &nbsp;·&nbsp; Područje 2 &nbsp;·&nbsp; Pojedinac i društvo</div>
+    <div class="hero-title">Kultura i<br><span>devijantnost</span></div>
+    <div class="hero-sub">Simboli, norme, subkulture, kontrakulture. Merton, Becker, Lemert — tri perspektive na devijantnost. Plus: socijalizacija i kulturni kapital.</div>
+    <div class="hero-meta"><span class="hchip am">⏱ 25 min</span><span class="hchip vi">📊 ~6 bodova</span></div>
+    <div class="hero-progress-row">
+      <div class="hero-ring"><svg viewBox="0 0 52 52"><circle cx="26" cy="26" r="22" fill="none" stroke="rgba(218,165,32,.12)" stroke-width="4"/><circle cx="26" cy="26" r="22" fill="none" stroke="url(#rg4)" stroke-width="4" stroke-linecap="round" stroke-dasharray="138.23" stroke-dashoffset="138.23" id="hero-ring-circle"/><defs><linearGradient id="rg4" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" style="stop-color:#8B6914"/><stop offset="100%" style="stop-color:#F0C040"/></linearGradient></defs></svg><div class="hero-ring-text" id="hero-ring-text">0%</div></div>
+      <div><div style="font-family:var(--mono);font-size:10px;color:var(--t3)" id="hero-prog-lbl">0 / 8 tabova završeno</div><div class="pt" style="margin-top:4px"><div class="pb" id="hero-pb" style="width:0%"></div></div></div>
+    </div>
+  </div>
+  <div class="countdown" id="countdown" aria-label="Do mature" style="display:none"></div>
 
-<div class="hero">
-<div class="hero-orb-a"></div><div class="hero-orb-b"></div>
-<div class="hero-chapter">S04  ·  Područje 2  ·  Pojedinac i društvo</div>
-<div class="hero-title">Kultura i<br/><span>devijantnost</span></div>
-<div class="hero-sub">Simboli, norme, subkulture, kontrakulture. Merton, Becker, Lemert — tri perspektive na devijantnost. Plus: socijalizacija i kulturni kapital. Sve što NCVVO pita svaki rok.</div>
-<div class="hero-meta"><span class="hchip am">⏱ 25 min</span><span class="hchip ho">★ Dolazi svaki rok</span><span class="hchip vi">📊 ~6 bodova</span></div>
-<div class="hero-progress-row">
-<div class="hero-ring"><svg viewbox="0 0 52 52"><circle cx="26" cy="26" fill="none" r="22" stroke="rgba(218,165,32,.12)" stroke-width="4"></circle><circle cx="26" cy="26" fill="none" id="hero-ring-circle" r="22" stroke="url(#rg4)" stroke-dasharray="138.23" stroke-dashoffset="138.23" stroke-linecap="round" stroke-width="4"></circle><defs><lineargradient id="rg4" x1="0%" x2="100%" y1="0%" y2="0%"><stop offset="0%" style="stop-color:#8B6914"></stop><stop offset="100%" style="stop-color:#F0C040"></stop></lineargradient></defs></svg><div class="hero-ring-text" id="hero-ring-text">0%</div></div>
-<div><div id="hero-prog-lbl" style="font-family:var(--mono);font-size:10px;color:var(--t3)">0 / 8 tabova završeno</div><div class="pt" style="margin-top:4px"><div class="pb" id="hero-pb" style="width:0%"></div></div></div>
-</div>
-</div>
+  <div class="tabs-wrap" id="tabs-wrap"><div class="tabs" id="tabbar">
+    <div class="tab on" onclick="sw(0)" id="tab-0">📖 Gradivo<span class="tab-badge">✓</span></div>
+    <div class="tab" onclick="sw(1)" id="tab-1">🔬 Perspektive<span class="tab-badge">✓</span></div>
+    <div class="tab" onclick="sw(2)" id="tab-2">📍 Scenariji<span class="tab-badge">✓</span></div>
+    <div class="tab" onclick="sw(3)" id="tab-3">🃏 Kartice<span class="tab-badge">✓</span></div>
+    <div class="tab" onclick="sw(4)" id="tab-4">⚡ Drill<span class="tab-badge">✓</span></div>
+    <div class="tab" onclick="sw(5)" id="tab-5">🎯 Poveži<span class="tab-badge">✓</span></div>
+    <div class="tab" onclick="sw(6)" id="tab-6">🧠 Kviz<span class="tab-badge">✓</span></div>
+    <div class="tab" onclick="sw(7)" id="tab-7">✅ Checkpoint<span class="tab-badge">✓</span></div>
+    <div class="tab" onclick="sw(8)" id="tab-8">📚 Pojmovnik<span class="tab-badge">✓</span></div>
 
-<div class="tabs-wrap" id="tabs-wrap"><div class="tabs" id="tabbar">
-<div class="tab on" id="tab-0" onclick="sw(0)">📖 Gradivo<span class="tab-badge">✓</span></div>
-<div class="tab" id="tab-1" onclick="sw(1)">🔬 Perspektive<span class="tab-badge">✓</span></div>
-<div class="tab" id="tab-2" onclick="sw(2)">📍 Scenariji<span class="tab-badge">✓</span></div>
-<div class="tab" id="tab-3" onclick="sw(3)">🃏 Kartice<span class="tab-badge">✓</span></div>
-<div class="tab" id="tab-4" onclick="sw(4)">⚡ Drill<span class="tab-badge">✓</span></div>
-<div class="tab" id="tab-5" onclick="sw(5)">🎯 Poveži<span class="tab-badge">✓</span></div>
-<div class="tab" id="tab-6" onclick="sw(6)">🧠 Kviz<span class="tab-badge">✓</span></div>
-<div class="tab" id="tab-7" onclick="sw(7)">✅ Checkpoint<span class="tab-badge">✓</span></div>
-<div class="tab" id="tab-8" onclick="sw(8)">📚 Pojmovnik<span class="tab-badge">✓</span></div>
-</div></div>
-<div class="tabs-spacer"></div>
-<!-- TAB 0 · GRADIVO -->
-<div class="layer on" id="l0">
-<div class="tags"><span class="pill p-am">kultura</span><span class="pill p-ho">norme</span><span class="pill p-v">devijantnost</span><span class="pill p-g">subkultura</span><span class="pill p-r">Merton</span><span class="pill p-b">etiketiranje</span></div>
-<div class="box-warn">
-<div class="bw-ico">🇭🇷</div>
-<div class="bw-body">
-<div class="bw-title">Kultura i devijantnost — HR primjer</div>
-<div class="bw-txt">U Hrvatskoj, <strong>grafiti na tramvajima</strong> se smatraju devijantnim ponašanjem i kažnjavaju globom. No u Berlinu ili Bristolu isti grafiti su dio urbane kulture — izlažu se u galerijama. Isti čin, različita kulturna reakcija. → Potvrda relativnosti devijantnosti.</div>
-</div>
-</div>
-<div class="lens-box">
-<div class="lens-ico">🔬</div>
-<div class="lens-body">
-<div class="lens-title">Kako 3 perspektive gledaju kulturu i devijantnost?</div>
-<div class="lens-txt"><strong>Funkcionalizam</strong> · Devijantnost je <em>funkcionalna</em> — pomaže jačati norme (Durkheim). Anomija kad se norme raspadaju. · <strong>Konflikt</strong> · Devijantnost = ono što moćnici etiketiraju kao takvo. Zakoni štite bogate (klasna pravda). · <strong>Interakcionizam</strong> · Devijantnost nije u činu, nego u <em>etiketi</em> — Beckerova labeling teorija, Goffmanova stigma.</div>
-</div>
-<button aria-label="Otvori tab Perspektive" class="lens-cta" onclick="sw(1)">Puna analiza →</button>
-</div>
-<div class="slbl">01 · Što je kultura? <span class="read-time">⏱ 2 min</span></div>
-<div class="box-int"><div class="box-int-lbl">🎭 Definicija</div><div class="box-int-txt"><strong>Kultura</strong> = ukupnost načina życia (opažanja, mišljenja, osjećanja i djelovanja) koje dijele članovi nekog društva. Razlikujemo <em>materijalnu kulturu</em> (fizički artefakti — alati, zgrade, odjeća) i <em>nematerijalnu kulturu</em> (ideje, vrijednosti, norme, vjerovanja, jezik). Kultura je <strong>naučena, ne urođena</strong> — enkulturacija je proces usvajanja kulture od rođenja.</div></div>
-<div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">02 · Elementi kulture</div><span class="read-time">⏱ 3 min</span><div class="sec-line"></div></div>
-<div class="sg">
-<div class="sc"><div class="sc-ico si-am">SIMBOLI</div><div class="sc-name">Simboli</div><div class="sc-desc">Sve što nosi posebno značenje za one koji dijele kulturu — zastave, geste, odjeća, znakovi. Osnova kulturnog sporazumijevanja.</div></div>
-<div class="sc"><div class="sc-ico si-ho">JEZIK</div><div class="sc-name">Jezik</div><div class="sc-desc">Najvažniji kulturni simbol. Sapir-Whorf hipoteza: jezik oblikuje percepciju stvarnosti — što možeš izreći, to možeš misliti.</div></div>
-<div class="sc"><div class="sc-ico si-v">VRIJEDNOSTI</div><div class="sc-name">Vrijednosti</div><div class="sc-desc">Moralna vjerovanja — opće ideje o tome što je ispravno, dobro i poželjno. Temelj normi. Razlikuju se između kultura.</div></div>
-<div class="sc"><div class="sc-ico si-b">NORME</div><div class="sc-name">Norme</div><div class="sc-desc">Pravila ponašanja temeljena na vrijednostima. Folkways (bontoni) vs mores (moralni imperativ) vs zakoni.</div></div>
-<div class="sc"><div class="sc-ico si-r">SANKCIJE</div><div class="sc-name">Sankcije</div><div class="sc-desc">Reakcije na ponašanje. Pozitivne (nagrade) i negativne (kazne). Formalne i neformalne.</div></div>
-<div class="sc"><div class="sc-ico si-g">ARTEFAKTI</div><div class="sc-name">Artefakti</div><div class="sc-desc">Materijalni objekti koji odražavaju kulturne vrijednosti — crkva, smartfon, auto. Materijalna kultura mijenja se brže od nematerijalne.</div></div>
-</div>
-<!-- SVG: Elementi kulture (interaktivni) -->
-<div class="av-canvas">
-<div class="av-title">🎭 6 elemenata kulture — klikni za detalje</div>
-<svg style="max-width:100%;height:auto" viewbox="0 0 680 200" xmlns="http://www.w3.org/2000/svg">
-<circle cx="340" cy="100" fill="rgba(218,165,32,.12)" r="38" stroke="rgba(218,165,32,.35)" stroke-width="2"></circle>
-<text fill="#F0C040" font-family="Outfit" font-size="12" font-weight="700" text-anchor="middle" x="340" y="95">KULTURA</text>
-<text fill="#A89860" font-family="Lora" font-size="9" text-anchor="middle" x="340" y="112">zajednički način</text>
-<g class="svg-hotspot" onclick="showSvgTt(event,'Simboli','Sve što nosi posebno značenje za one koji dijele kulturu: jezik, zastave, geste, odjeća, znakovi. Simboli nisu univerzalni — isti simbol znači različito u različitim kulturama. Primjer: bijela boja znači čistoću u Europi, žalost u nekim azijskim kulturama.')">
-<circle cx="120" cy="40" fill="rgba(218,165,32,.08)" r="28" stroke="rgba(218,165,32,.2)" stroke-width="1.5"></circle>
-<text fill="#F0C040" font-family="Outfit" font-size="9" font-weight="700" text-anchor="middle" x="120" y="36">SIMBOLI</text>
-<text fill="#5A4828" font-family="Lora" font-size="8" text-anchor="middle" x="120" y="51">↗ klikni</text>
-<line stroke="rgba(218,165,32,.15)" stroke-width="1" x1="148" x2="305" y1="52" y2="84"></line>
-</g>
-<g class="svg-hotspot" onclick="showSvgTt(event,'Jezik','Najvažniji kulturni simbol. Sapir-Whorf hipoteza: jezik oblikuje percepciju stvarnosti. Različiti jezici potiču različite načine gledanja na svijet. Inuiti imaju 50+ riječi za snijeg jer im je to važno. Što ne možeš nazvati, teže možeš i misliti.')">
-<circle cx="340" cy="30" fill="rgba(41,128,185,.08)" r="28" stroke="rgba(41,128,185,.2)" stroke-width="1.5"></circle>
-<text fill="#2980B9" font-family="Outfit" font-size="9" font-weight="700" text-anchor="middle" x="340" y="26">JEZIK</text>
-<text fill="#5A4828" font-family="Lora" font-size="8" text-anchor="middle" x="340" y="41">↗ klikni</text>
-<line stroke="rgba(41,128,185,.2)" stroke-width="1" x1="340" x2="340" y1="58" y2="62"></line>
-</g>
-<g class="svg-hotspot" onclick="showSvgTt(event,'Vrijednosti','Moralna vjerovanja — opće ideje o tome što je ispravno, dobro i poželjno. Primjeri: sloboda, jednakost, obitelj, rad, uspjeh. Vrijednosti su temelj normi. Razlikuju se između kultura (kulturni relativizam) i mijenjaju kroz povijest.')">
-<circle cx="560" cy="40" fill="rgba(124,92,191,.08)" r="28" stroke="rgba(124,92,191,.2)" stroke-width="1.5"></circle>
-<text fill="#9B59B6" font-family="Outfit" font-size="9" font-weight="700" text-anchor="middle" x="560" y="36">VRIJED.</text>
-<text fill="#5A4828" font-family="Lora" font-size="8" text-anchor="middle" x="560" y="51">↗ klikni</text>
-<line stroke="rgba(124,92,191,.15)" stroke-width="1" x1="535" x2="375" y1="52" y2="84"></line>
-</g>
-<g class="svg-hotspot" onclick="showSvgTt(event,'Norme','Pravila ponašanja temeljena na vrijednostima. Tri razine: Folkways (bontoni — blaga osuda pri kršenju, npr. jesti rukama), Mores (moralni imperativ — jak gnjev pri kršenju, npr. ubojstvo), Zakoni (formalizirani mores s formalnim sankcijama).')">
-<circle cx="560" cy="160" fill="rgba(39,174,96,.08)" r="28" stroke="rgba(39,174,96,.2)" stroke-width="1.5"></circle>
-<text fill="#27AE60" font-family="Outfit" font-size="9" font-weight="700" text-anchor="middle" x="560" y="156">NORME</text>
-<text fill="#5A4828" font-family="Lora" font-size="8" text-anchor="middle" x="560" y="171">↗ klikni</text>
-<line stroke="rgba(39,174,96,.15)" stroke-width="1" x1="535" x2="375" y1="148" y2="116"></line>
-</g>
-<g class="svg-hotspot" onclick="showSvgTt(event,'Sankcije','Reakcije na ponašanje kao nagrada ili kazna. Pozitivne sankcije (pohvala, nagrada, unapređenje) potiču konformno ponašanje. Negativne (kazna, isključivanje, sramota) destimuliraju devijantno. Formalne (pravni sustav) vs neformalne (društvena osuda, ignoriranje).')">
-<circle cx="340" cy="170" fill="rgba(232,184,48,.08)" r="28" stroke="rgba(232,184,48,.2)" stroke-width="1.5"></circle>
-<text fill="#E8B830" font-family="Outfit" font-size="9" font-weight="700" text-anchor="middle" x="340" y="166">SANKCIJE</text>
-<text fill="#5A4828" font-family="Lora" font-size="8" text-anchor="middle" x="340" y="181">↗ klikni</text>
-<line stroke="rgba(232,184,48,.2)" stroke-width="1" x1="340" x2="340" y1="142" y2="138"></line>
-</g>
-<g class="svg-hotspot" onclick="showSvgTt(event,'Artefakti','Materijalni objekti koji odražavaju kulturne vrijednosti. Crkva, hram, tvornica, smartfon, automobil — svi su kulturni artefakti koji nam govore što je kultura cijenila. Materijalna kultura mijenja se brže od nematerijalne (kulturni zaostaj).')">
-<circle cx="120" cy="160" fill="rgba(192,57,43,.08)" r="28" stroke="rgba(192,57,43,.2)" stroke-width="1.5"></circle>
-<text fill="#C0392B" font-family="Outfit" font-size="9" font-weight="700" text-anchor="middle" x="120" y="156">ARTEF.</text>
-<text fill="#5A4828" font-family="Lora" font-size="8" text-anchor="middle" x="120" y="171">↗ klikni</text>
-<line stroke="rgba(192,57,43,.15)" stroke-width="1" x1="148" x2="305" y1="148" y2="116"></line>
-</g>
-</svg>
-</div>
-<div class="svg-tooltip" id="svg-tooltip" onclick="hideSvgTt()"><span class="svg-tt-close" onclick="hideSvgTt()">✕</span><div class="svg-tt-title" id="svg-tt-title"></div><div class="svg-tt-body" id="svg-tt-body"></div></div>
-<div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">03 · Kulturni relativizam vs etnocentrizam</div><span class="read-time">⏱ 2 min</span><div class="sec-line"></div></div>
-<div class="con scroll-hint">
-<div class="cr"><div class="ck">🌍 Kulturni relativizam</div><div class="cv">Kulture se <strong>ne smiju vrednovati</strong> jedne prema drugima. Svaka kultura mora se razumjeti <em>u vlastitom kontekstu</em>. Temelj kulturne antropologije.</div></div>
-<div class="cr"><div class="ck">🏳 Etnocentrizam</div><div class="cv">Tendencija da se vlastita kultura smatra <strong>superiornijom</strong>. Mjerenje tuđih kultura vlastitim standardima. Prirodna pojava, ali može voditi diskriminaciji i kolonijalizmu.</div></div>
-<div class="cr"><div class="ck">💫 Kulturni šok</div><div class="cv">Dezorijentacija pri susretu s drastično <strong>različitom kulturom</strong>. Faze: uzbuđenje → frustracija → prilagodba → integracija.</div></div>
-<div class="cr"><div class="ck">🔄 Kulturna difuzija</div><div class="cv"><strong>Prenošenje kulturnih elemenata</strong> iz jedne kulture u drugu. Kultura selektira što preuzeti i prilagodi to sebi — selekcija i adaptacija.</div></div>
-</div>
-<div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">04 · Subkultura i kontrakultura</div><span class="read-time">⏱ 2 min</span><div class="sec-line"></div></div>
-<div class="con">
-<div class="cr"><div class="ck">👥 Subkultura</div><div class="cv">Ima posebne norme i vrijednosti, ali <strong>ne odbacuje</strong> dominantne kulturne vrijednosti. Primjeri: etnička subkultura, klasna subkultura (radnička vs srednja), glazbene subkulture.</div></div>
-<div class="cr"><div class="ck">⚡ Kontrakultura</div><div class="cv"><strong>Aktivno odbacuje</strong> dominantne kulturne vrijednosti i norme i predlaže alternativne. Primjeri: hippie pokret (60-ih), punk (80-ih). Ključna razlika: subkultura ≠ suprotstavlja se; kontrakultura = suprotstavlja se.</div></div>
-</div>
-<div class="box-tip"><div class="bt-ico">💡</div><div class="bt-body"><div class="bt-title">Maturski trick — sub vs kontra</div><div class="bt-txt">Ključno pitanje: <strong>odbacuje li dominantne vrijednosti?</strong> Ako DA → kontrakultura. Ako NE (samo različit stil/norme) → subkultura. Primjer: hip-hop je subkultura (prihvaća uspjeh, novac), punk je kontrakultura (odbacuje mainstream).</div></div></div>
-<div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">05 · Devijantnost — definicija i perspektive</div><span class="read-time">⏱ 3 min</span><div class="sec-line"></div></div>
-<div class="box-int"><div class="box-int-lbl">⚠ Definicija</div><div class="box-int-txt"><strong>Devijantnost</strong> = ponašanje koje krši norme i izaziva negativne sankcije. Nije apsolutna — što je devijantno ovisi o kulturi, vremenu i kontekstu. Isti čin može biti devijantan u jednoj kulturi a normalan u drugoj.</div></div>
-<div class="con">
-<div class="cr"><div class="ck">⚙️ Funkcionalizam</div><div class="cv">Devijantnost je <strong>funkcionalna za društvo</strong>! Durkheim: pojačava granice normi, koheziju i može voditi društvenoj promjeni. Određena razina je nužna i korisna.</div></div>
-<div class="cr"><div class="ck">⚡ Konfliktna teorija</div><div class="cv">Moćniji slojevi definiraju što je devijantno u skladu sa <strong>svojom ideologijom</strong>. Siromašni su češće etiketirani jer nemaju resurse za obranu.</div></div>
-<div class="cr"><div class="ck">🎭 Interakcionizam</div><div class="cv">Devijantnost je <strong>etiketiranje</strong>, a ne inherentna osobina čina. Becker: devijantnost = etiketa. Lemert: primarna vs sekundarna devijantnost.</div>
+  </div></div>
+  <div class="tabs-spacer"></div>
+  <!-- TAB 0 · GRADIVO -->
+  <div class="layer on" id="l0">
+    <div class="tags"><span class="pill p-am">kultura</span><span class="pill p-ho">norme</span><span class="pill p-v">devijantnost</span><span class="pill p-g">subkultura</span><span class="pill p-r">Merton</span><span class="pill p-b">etiketiranje</span></div>
+    <div class="box-warn">
+      <div class="bw-ico">🇭🇷</div>
+      <div class="bw-body">
+        <div class="bw-title">Kultura i devijantnost — HR primjer</div>
+        <div class="bw-txt">U Hrvatskoj, <strong>grafiti na tramvajima</strong> se smatraju devijantnim ponašanjem i kažnjavaju globom. No u Berlinu ili Bristolu isti grafiti su dio urbane kulture — izlažu se u galerijama. Isti čin, različita kulturna reakcija. → Potvrda relativnosti devijantnosti.</div>
+      </div>
+    </div>
 
+
+    <div class="lens-box">
+      <div class="lens-ico">🔬</div>
+      <div class="lens-body">
+        <div class="lens-title">Kako 3 perspektive gledaju kulturu i devijantnost?</div>
+        <div class="lens-txt"><strong>Funkcionalizam</strong> · Devijantnost je <em>funkcionalna</em> — pomaže jačati norme (Durkheim). Anomija kad se norme raspadaju. · <strong>Konflikt</strong> · Devijantnost = ono što moćnici etiketiraju kao takvo. Zakoni štite bogate (klasna pravda). · <strong>Interakcionizam</strong> · Devijantnost nije u činu, nego u <em>etiketi</em> — Beckerova labeling teorija, Goffmanova stigma.</div>
+      </div>
+      <button class="lens-cta" onclick="sw(1)" aria-label="Otvori tab Perspektive">Puna analiza →</button>
+    </div>
+
+
+    <div class="slbl">01 · Što je kultura? <span class="read-time">⏱ 2 min</span></div>
+    <div class="box-int"><div class="box-int-lbl">🎭 Definicija</div><div class="box-int-txt"><strong>Kultura</strong> = ukupnost načina życia (opažanja, mišljenja, osjećanja i djelovanja) koje dijele članovi nekog društva. Razlikujemo <em>materijalnu kulturu</em> (fizički artefakti — alati, zgrade, odjeća) i <em>nematerijalnu kulturu</em> (ideje, vrijednosti, norme, vjerovanja, jezik). Kultura je <strong>naučena, ne urođena</strong> — enkulturacija je proces usvajanja kulture od rođenja.</div></div>
+
+    <div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">02 · Elementi kulture</div><span class="read-time">⏱ 3 min</span><div class="sec-line"></div></div>
+    <div class="sg">
+      <div class="sc"><div class="sc-ico si-am">SIMBOLI</div><div class="sc-name">Simboli</div><div class="sc-desc">Sve što nosi posebno značenje za one koji dijele kulturu — zastave, geste, odjeća, znakovi. Osnova kulturnog sporazumijevanja.</div></div>
+      <div class="sc"><div class="sc-ico si-ho">JEZIK</div><div class="sc-name">Jezik</div><div class="sc-desc">Najvažniji kulturni simbol. Sapir-Whorf hipoteza: jezik oblikuje percepciju stvarnosti — što možeš izreći, to možeš misliti.</div></div>
+      <div class="sc"><div class="sc-ico si-v">VRIJEDNOSTI</div><div class="sc-name">Vrijednosti</div><div class="sc-desc">Moralna vjerovanja — opće ideje o tome što je ispravno, dobro i poželjno. Temelj normi. Razlikuju se između kultura.</div></div>
+      <div class="sc"><div class="sc-ico si-b">NORME</div><div class="sc-name">Norme</div><div class="sc-desc">Pravila ponašanja temeljena na vrijednostima. Folkways (bontoni) vs mores (moralni imperativ) vs zakoni.</div></div>
+      <div class="sc"><div class="sc-ico si-r">SANKCIJE</div><div class="sc-name">Sankcije</div><div class="sc-desc">Reakcije na ponašanje. Pozitivne (nagrade) i negativne (kazne). Formalne i neformalne.</div></div>
+      <div class="sc"><div class="sc-ico si-g">ARTEFAKTI</div><div class="sc-name">Artefakti</div><div class="sc-desc">Materijalni objekti koji odražavaju kulturne vrijednosti — crkva, smartfon, auto. Materijalna kultura mijenja se brže od nematerijalne.</div></div>
+    </div>
+
+    <!-- SVG: Elementi kulture (interaktivni) -->
+    <div class="av-canvas">
+      <div class="av-title">🎭 6 elemenata kulture — klikni za detalje</div>
+      <svg viewBox="0 0 680 200" xmlns="http://www.w3.org/2000/svg" style="max-width:100%;height:auto">
+        <circle cx="340" cy="100" r="38" fill="rgba(218,165,32,.12)" stroke="rgba(218,165,32,.35)" stroke-width="2"/>
+        <text x="340" y="95" text-anchor="middle" font-family="Outfit" font-size="12" fill="#F0C040" font-weight="700">KULTURA</text>
+        <text x="340" y="112" text-anchor="middle" font-family="Lora" font-size="9" fill="#A89860">zajednički način</text>
+        <g class="svg-hotspot" onclick="showSvgTt(event,'Simboli','Sve što nosi posebno značenje za one koji dijele kulturu: jezik, zastave, geste, odjeća, znakovi. Simboli nisu univerzalni — isti simbol znači različito u različitim kulturama. Primjer: bijela boja znači čistoću u Europi, žalost u nekim azijskim kulturama.')">
+          <circle cx="120" cy="40" r="28" fill="rgba(218,165,32,.08)" stroke="rgba(218,165,32,.2)" stroke-width="1.5"/>
+          <text x="120" y="36" text-anchor="middle" font-family="Outfit" font-size="9" fill="#F0C040" font-weight="700">SIMBOLI</text>
+          <text x="120" y="51" text-anchor="middle" font-family="Lora" font-size="8" fill="#5A4828">↗ klikni</text>
+          <line x1="148" y1="52" x2="305" y2="84" stroke="rgba(218,165,32,.15)" stroke-width="1"/>
+        </g>
+        <g class="svg-hotspot" onclick="showSvgTt(event,'Jezik','Najvažniji kulturni simbol. Sapir-Whorf hipoteza: jezik oblikuje percepciju stvarnosti. Različiti jezici potiču različite načine gledanja na svijet. Inuiti imaju 50+ riječi za snijeg jer im je to važno. Što ne možeš nazvati, teže možeš i misliti.')">
+          <circle cx="340" cy="30" r="28" fill="rgba(41,128,185,.08)" stroke="rgba(41,128,185,.2)" stroke-width="1.5"/>
+          <text x="340" y="26" text-anchor="middle" font-family="Outfit" font-size="9" fill="#2980B9" font-weight="700">JEZIK</text>
+          <text x="340" y="41" text-anchor="middle" font-family="Lora" font-size="8" fill="#5A4828">↗ klikni</text>
+          <line x1="340" y1="58" x2="340" y2="62" stroke="rgba(41,128,185,.2)" stroke-width="1"/>
+        </g>
+        <g class="svg-hotspot" onclick="showSvgTt(event,'Vrijednosti','Moralna vjerovanja — opće ideje o tome što je ispravno, dobro i poželjno. Primjeri: sloboda, jednakost, obitelj, rad, uspjeh. Vrijednosti su temelj normi. Razlikuju se između kultura (kulturni relativizam) i mijenjaju kroz povijest.')">
+          <circle cx="560" cy="40" r="28" fill="rgba(124,92,191,.08)" stroke="rgba(124,92,191,.2)" stroke-width="1.5"/>
+          <text x="560" y="36" text-anchor="middle" font-family="Outfit" font-size="9" fill="#9B59B6" font-weight="700">VRIJED.</text>
+          <text x="560" y="51" text-anchor="middle" font-family="Lora" font-size="8" fill="#5A4828">↗ klikni</text>
+          <line x1="535" y1="52" x2="375" y2="84" stroke="rgba(124,92,191,.15)" stroke-width="1"/>
+        </g>
+        <g class="svg-hotspot" onclick="showSvgTt(event,'Norme','Pravila ponašanja temeljena na vrijednostima. Tri razine: Folkways (bontoni — blaga osuda pri kršenju, npr. jesti rukama), Mores (moralni imperativ — jak gnjev pri kršenju, npr. ubojstvo), Zakoni (formalizirani mores s formalnim sankcijama).')">
+          <circle cx="560" cy="160" r="28" fill="rgba(39,174,96,.08)" stroke="rgba(39,174,96,.2)" stroke-width="1.5"/>
+          <text x="560" y="156" text-anchor="middle" font-family="Outfit" font-size="9" fill="#27AE60" font-weight="700">NORME</text>
+          <text x="560" y="171" text-anchor="middle" font-family="Lora" font-size="8" fill="#5A4828">↗ klikni</text>
+          <line x1="535" y1="148" x2="375" y2="116" stroke="rgba(39,174,96,.15)" stroke-width="1"/>
+        </g>
+        <g class="svg-hotspot" onclick="showSvgTt(event,'Sankcije','Reakcije na ponašanje kao nagrada ili kazna. Pozitivne sankcije (pohvala, nagrada, unapređenje) potiču konformno ponašanje. Negativne (kazna, isključivanje, sramota) destimuliraju devijantno. Formalne (pravni sustav) vs neformalne (društvena osuda, ignoriranje).')">
+          <circle cx="340" cy="170" r="28" fill="rgba(232,184,48,.08)" stroke="rgba(232,184,48,.2)" stroke-width="1.5"/>
+          <text x="340" y="166" text-anchor="middle" font-family="Outfit" font-size="9" fill="#E8B830" font-weight="700">SANKCIJE</text>
+          <text x="340" y="181" text-anchor="middle" font-family="Lora" font-size="8" fill="#5A4828">↗ klikni</text>
+          <line x1="340" y1="142" x2="340" y2="138" stroke="rgba(232,184,48,.2)" stroke-width="1"/>
+        </g>
+        <g class="svg-hotspot" onclick="showSvgTt(event,'Artefakti','Materijalni objekti koji odražavaju kulturne vrijednosti. Crkva, hram, tvornica, smartfon, automobil — svi su kulturni artefakti koji nam govore što je kultura cijenila. Materijalna kultura mijenja se brže od nematerijalne (kulturni zaostaj).')">
+          <circle cx="120" cy="160" r="28" fill="rgba(192,57,43,.08)" stroke="rgba(192,57,43,.2)" stroke-width="1.5"/>
+          <text x="120" y="156" text-anchor="middle" font-family="Outfit" font-size="9" fill="#C0392B" font-weight="700">ARTEF.</text>
+          <text x="120" y="171" text-anchor="middle" font-family="Lora" font-size="8" fill="#5A4828">↗ klikni</text>
+          <line x1="148" y1="148" x2="305" y2="116" stroke="rgba(192,57,43,.15)" stroke-width="1"/>
+        </g>
+      </svg>
+    </div>
+    <div class="svg-tooltip" id="svg-tooltip" onclick="hideSvgTt()"><span class="svg-tt-close" onclick="hideSvgTt()">✕</span><div class="svg-tt-title" id="svg-tt-title"></div><div class="svg-tt-body" id="svg-tt-body"></div></div>
+
+    <div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">03 · Kulturni relativizam vs etnocentrizam</div><span class="read-time">⏱ 2 min</span><div class="sec-line"></div></div>
+    <div class="con scroll-hint">
+      <div class="cr"><div class="ck">🌍 Kulturni relativizam</div><div class="cv">Kulture se <strong>ne smiju vrednovati</strong> jedne prema drugima. Svaka kultura mora se razumjeti <em>u vlastitom kontekstu</em>. Temelj kulturne antropologije.</div></div>
+      <div class="cr"><div class="ck">🏳 Etnocentrizam</div><div class="cv">Tendencija da se vlastita kultura smatra <strong>superiornijom</strong>. Mjerenje tuđih kultura vlastitim standardima. Prirodna pojava, ali može voditi diskriminaciji i kolonijalizmu.</div></div>
+      <div class="cr"><div class="ck">💫 Kulturni šok</div><div class="cv">Dezorijentacija pri susretu s drastično <strong>različitom kulturom</strong>. Faze: uzbuđenje → frustracija → prilagodba → integracija.</div></div>
+      <div class="cr"><div class="ck">🔄 Kulturna difuzija</div><div class="cv"><strong>Prenošenje kulturnih elemenata</strong> iz jedne kulture u drugu. Kultura selektira što preuzeti i prilagodi to sebi — selekcija i adaptacija.</div></div>
+    </div>
+
+    <div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">04 · Subkultura i kontrakultura</div><span class="read-time">⏱ 2 min</span><div class="sec-line"></div></div>
+    <div class="con">
+      <div class="cr"><div class="ck">👥 Subkultura</div><div class="cv">Ima posebne norme i vrijednosti, ali <strong>ne odbacuje</strong> dominantne kulturne vrijednosti. Primjeri: etnička subkultura, klasna subkultura (radnička vs srednja), glazbene subkulture.</div></div>
+      <div class="cr"><div class="ck">⚡ Kontrakultura</div><div class="cv"><strong>Aktivno odbacuje</strong> dominantne kulturne vrijednosti i norme i predlaže alternativne. Primjeri: hippie pokret (60-ih), punk (80-ih). Ključna razlika: subkultura ≠ suprotstavlja se; kontrakultura = suprotstavlja se.</div></div>
+    </div>
+    <div class="box-tip"><div class="bt-ico">💡</div><div class="bt-body"><div class="bt-title">Maturski trick — sub vs kontra</div><div class="bt-txt">Ključno pitanje: <strong>odbacuje li dominantne vrijednosti?</strong> Ako DA → kontrakultura. Ako NE (samo različit stil/norme) → subkultura. Primjer: hip-hop je subkultura (prihvaća uspjeh, novac), punk je kontrakultura (odbacuje mainstream).</div></div></div>
+
+    <div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">05 · Devijantnost — definicija i perspektive</div><span class="read-time">⏱ 3 min</span><div class="sec-line"></div></div>
+    <div class="box-int"><div class="box-int-lbl">⚠ Definicija</div><div class="box-int-txt"><strong>Devijantnost</strong> = ponašanje koje krši norme i izaziva negativne sankcije. Nije apsolutna — što je devijantno ovisi o kulturi, vremenu i kontekstu. Isti čin može biti devijantan u jednoj kulturi a normalan u drugoj.</div></div>
+    <div class="con">
+      <div class="cr"><div class="ck">⚙️ Funkcionalizam</div><div class="cv">Devijantnost je <strong>funkcionalna za društvo</strong>! Durkheim: pojačava granice normi, koheziju i može voditi društvenoj promjeni. Određena razina je nužna i korisna.</div></div>
+      <div class="cr"><div class="ck">⚡ Konfliktna teorija</div><div class="cv">Moćniji slojevi definiraju što je devijantno u skladu sa <strong>svojom ideologijom</strong>. Siromašni su češće etiketirani jer nemaju resurse za obranu.</div></div>
+      <div class="cr"><div class="ck">🎭 Interakcionizam</div><div class="cv">Devijantnost je <strong>etiketiranje</strong>, a ne inherentna osobina čina. Becker: devijantnost = etiketa. Lemert: primarna vs sekundarna devijantnost.</div>
+    <div class="pro-chip-wrap">
+      <span class="pro-chip-pre">Treba ti <b>Beckerov labeling</b> kroz primjer?</span>
+      <a href="/ai-profesor?ctx=s04_becker" target="_blank" rel="noopener" class="pro-chip" onclick="track('upsell_click',{ctx:'pro_chip_s04_becker',variant:'chip',target:'ai_profesor'},'conversion')"><span class="pro-chip-ico">✦</span>Pitaj AI profesora</a>
+    </div>
 </div>
-</div>
-<div class="box-tip"><div class="bt-ico">💡</div><div class="bt-body"><div class="bt-title">Durkheim — devijantnost je normalna i potrebna</div><div class="bt-txt">Durkheim je bio prvi koji je rekao da je devijantnost <strong>normalna pojava</strong> u svakom društvu. Ona pojačava granice normi (kad vidimo kaznu, znamo što nije dopušteno), pojačava koheziju grupe (zajednička osuda devijanta) i može voditi <strong>korisnoj društvenoj promjeni</strong> — npr. Martin Luther King bio je devijantan u svoje vrijeme.</div></div></div>
-<div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">06 · Mertonova tipologija adaptacija</div>
+    </div>
+    <div class="box-tip"><div class="bt-ico">💡</div><div class="bt-body"><div class="bt-title">Durkheim — devijantnost je normalna i potrebna</div><div class="bt-txt">Durkheim je bio prvi koji je rekao da je devijantnost <strong>normalna pojava</strong> u svakom društvu. Ona pojačava granice normi (kad vidimo kaznu, znamo što nije dopušteno), pojačava koheziju grupe (zajednička osuda devijanta) i može voditi <strong>korisnoj društvenoj promjeni</strong> — npr. Martin Luther King bio je devijantan u svoje vrijeme.</div></div></div>
+
+    <div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">06 · Mertonova tipologija adaptacija</div>
+
 <span class="read-time">⏱ 3 min</span><div class="sec-line"></div></div>
+    <div class="pro-card">
+      <div class="pro-header">
+        <span class="pro-badge"><span class="pro-badge-dot"></span>Pro</span>
+        <span class="pro-eyebrow">AI profesor</span>
+      </div>
+      <div class="pro-title">Ne razumiješ <b>Mertonovu tipologiju adaptacija</b>?</div>
+      <div class="pro-sub">AI profesor ti objasni konformiste, inovatore, ritualiste kroz likove s YouTubea i Instagrama — u 30 sekundi.</div>
+      <div class="pro-cta-row">
+        <a href="/ai-profesor?ctx=s04_merton" target="_blank" rel="noopener" class="pro-cta" onclick="track('upsell_click',{ctx:'pro_card_s04_merton',variant:'card',target:'ai_profesor'},'conversion')">Pokreni razgovor →</a>
+        <span class="pro-cta-sec">3 min odgovor · <b>u Pro planu</b></span>
+      </div>
+    </div>
+    <div class="prose"><strong>Robert Merton</strong>: devijantnost nastaje iz tenzije između kulturnih ciljeva i legitimnih sredstava — <em>anomija</em>. 5 tipova adaptacije:</div>
+    <div class="av-canvas">
+      <div class="av-title">📊 Mertonova tipologija — klikni red za detalje</div>
+      <svg viewBox="0 0 680 205" xmlns="http://www.w3.org/2000/svg" style="max-width:100%;height:auto">
+        <text x="15" y="18" font-family="Outfit" font-size="9" fill="#5A4828" font-weight="700" letter-spacing="1">TIP</text>
+        <text x="220" y="18" font-family="Outfit" font-size="9" fill="#DAA520" font-weight="700">KULTURNI CILJEVI</text>
+        <text x="440" y="18" font-family="Outfit" font-size="9" fill="#DAA520" font-weight="700">LEGITIMNA SREDSTVA</text>
+        <line x1="0" y1="23" x2="680" y2="23" stroke="rgba(218,165,32,.15)" stroke-width="1"/>
+        <g class="svg-hotspot" onclick="showSvgTt(event,'Konformizam','Najčešći tip. Prihvaća kulturne ciljeve (uspjeh, bogatstvo) I legitimna sredstva (obrazovanje, rad). Normalno ponašanje. Bez konformizma društvo ne bi funkcioniralo.')">
+          <rect x="0" y="26" width="680" height="30" fill="rgba(39,174,96,.04)"/>
+          <text x="15" y="47" font-family="Outfit" font-size="11" fill="#27AE60" font-weight="700">Konformizam</text>
+          <text x="220" y="47" font-family="Lora" font-size="11" fill="#F0E0B0">✓ PRIHVAĆA</text>
+          <text x="440" y="47" font-family="Lora" font-size="11" fill="#F0E0B0">✓ PRIHVAĆA</text>
+          <text x="610" y="47" font-family="JetBrains Mono" font-size="8" fill="#5A4828">↗ klikni</text>
+        </g>
+        <line x1="0" y1="56" x2="680" y2="56" stroke="rgba(218,165,32,.08)" stroke-width="1"/>
+        <g class="svg-hotspot" onclick="showSvgTt(event,'Inovacija','Prihvaća kulturne ciljeve (uspjeh, bogatstvo) ali ODBACUJE legitimna sredstva. Koristi nelegalne puteve. Primjer: kriminalac koji želi bogatstvo ali ne putem obrazovanja i rada. Merton: to nije urođeno zlo — strukturalni odgovor na nemogućnost.')">
+          <rect x="0" y="58" width="680" height="30" fill="rgba(192,57,43,.04)"/>
+          <text x="15" y="79" font-family="Outfit" font-size="11" fill="#C0392B" font-weight="700">Inovacija</text>
+          <text x="220" y="79" font-family="Lora" font-size="11" fill="#F0E0B0">✓ PRIHVAĆA</text>
+          <text x="440" y="79" font-family="Lora" font-size="11" fill="#A89860">✗ ODBACUJE</text>
+          <text x="610" y="79" font-family="JetBrains Mono" font-size="8" fill="#5A4828">↗ klikni</text>
+        </g>
+        <line x1="0" y1="88" x2="680" y2="88" stroke="rgba(218,165,32,.08)" stroke-width="1"/>
+        <g class="svg-hotspot" onclick="showSvgTt(event,'Ritualizam','Odbacuje kulturne ciljeve (prestao sanjati o napredovanju) ali RIGIDNO slijedi legitimna sredstva. Birokrat koji slijedi svaki pravilnik do absurda. Tiha devijantnost — ne ruši sustav ali ga ni ne podupire.')">
+          <rect x="0" y="90" width="680" height="30" fill="rgba(218,165,32,.04)"/>
+          <text x="15" y="111" font-family="Outfit" font-size="11" fill="#DAA520" font-weight="700">Ritualizam</text>
+          <text x="220" y="111" font-family="Lora" font-size="11" fill="#A89860">✗ ODBACUJE</text>
+          <text x="440" y="111" font-family="Lora" font-size="11" fill="#F0E0B0">✓ PRIHVAĆA</text>
+          <text x="610" y="111" font-family="JetBrains Mono" font-size="8" fill="#5A4828">↗ klikni</text>
+        </g>
+        <line x1="0" y1="120" x2="680" y2="120" stroke="rgba(218,165,32,.08)" stroke-width="1"/>
+        <g class="svg-hotspot" onclick="showSvgTt(event,'Povlačenje','Odbacuje I ciljeve I sredstva — povlači se iz društva. Primjeri: beskućnici, kronični alkoholičari, teški ovisnici, izolacionisti. Merton: \\"u društvu ali ne i od društva\\".')">
+          <rect x="0" y="122" width="680" height="30" fill="rgba(41,128,185,.04)"/>
+          <text x="15" y="143" font-family="Outfit" font-size="11" fill="#2980B9" font-weight="700">Povlačenje</text>
+          <text x="220" y="143" font-family="Lora" font-size="11" fill="#A89860">✗ ODBACUJE</text>
+          <text x="440" y="143" font-family="Lora" font-size="11" fill="#A89860">✗ ODBACUJE</text>
+          <text x="610" y="143" font-family="JetBrains Mono" font-size="8" fill="#5A4828">↗ klikni</text>
+        </g>
+        <line x1="0" y1="152" x2="680" y2="152" stroke="rgba(218,165,32,.08)" stroke-width="1"/>
+        <g class="svg-hotspot" onclick="showSvgTt(event,'Buntovništvo','Odbacuje I ciljeve I sredstva — ali ih zamjenjuje NOVIMA. Revolucionari, radikalni aktivisti koji žele promijeniti sustav. Aktivna promjena, za razliku od pasivnog povlačenja.')">
+          <rect x="0" y="154" width="680" height="42" fill="rgba(124,92,191,.04)"/>
+          <text x="15" y="179" font-family="Outfit" font-size="11" fill="#9B59B6" font-weight="700">Buntovništvo</text>
+          <text x="220" y="179" font-family="Lora" font-size="11" fill="#A89860">✗ + NOVI ciljevi</text>
+          <text x="440" y="179" font-family="Lora" font-size="11" fill="#A89860">✗ + NOVA sredstva</text>
+          <text x="610" y="179" font-family="JetBrains Mono" font-size="8" fill="#5A4828">↗ klikni</text>
+        </g>
+      </svg>
+    </div>
 
-<div class="prose"><strong>Robert Merton</strong>: devijantnost nastaje iz tenzije između kulturnih ciljeva i legitimnih sredstava — <em>anomija</em>. 5 tipova adaptacije:</div>
-<div class="av-canvas">
-<div class="av-title">📊 Mertonova tipologija — klikni red za detalje</div>
-<svg style="max-width:100%;height:auto" viewbox="0 0 680 205" xmlns="http://www.w3.org/2000/svg">
-<text fill="#5A4828" font-family="Outfit" font-size="9" font-weight="700" letter-spacing="1" x="15" y="18">TIP</text>
-<text fill="#DAA520" font-family="Outfit" font-size="9" font-weight="700" x="220" y="18">KULTURNI CILJEVI</text>
-<text fill="#DAA520" font-family="Outfit" font-size="9" font-weight="700" x="440" y="18">LEGITIMNA SREDSTVA</text>
-<line stroke="rgba(218,165,32,.15)" stroke-width="1" x1="0" x2="680" y1="23" y2="23"></line>
-<g class="svg-hotspot" onclick="showSvgTt(event,'Konformizam','Najčešći tip. Prihvaća kulturne ciljeve (uspjeh, bogatstvo) I legitimna sredstva (obrazovanje, rad). Normalno ponašanje. Bez konformizma društvo ne bi funkcioniralo.')">
-<rect fill="rgba(39,174,96,.04)" height="30" width="680" x="0" y="26"></rect>
-<text fill="#27AE60" font-family="Outfit" font-size="11" font-weight="700" x="15" y="47">Konformizam</text>
-<text fill="#F0E0B0" font-family="Lora" font-size="11" x="220" y="47">✓ PRIHVAĆA</text>
-<text fill="#F0E0B0" font-family="Lora" font-size="11" x="440" y="47">✓ PRIHVAĆA</text>
-<text fill="#5A4828" font-family="JetBrains Mono" font-size="8" x="610" y="47">↗ klikni</text>
-</g>
-<line stroke="rgba(218,165,32,.08)" stroke-width="1" x1="0" x2="680" y1="56" y2="56"></line>
-<g class="svg-hotspot" onclick="showSvgTt(event,'Inovacija','Prihvaća kulturne ciljeve (uspjeh, bogatstvo) ali ODBACUJE legitimna sredstva. Koristi nelegalne puteve. Primjer: kriminalac koji želi bogatstvo ali ne putem obrazovanja i rada. Merton: to nije urođeno zlo — strukturalni odgovor na nemogućnost.')">
-<rect fill="rgba(192,57,43,.04)" height="30" width="680" x="0" y="58"></rect>
-<text fill="#C0392B" font-family="Outfit" font-size="11" font-weight="700" x="15" y="79">Inovacija</text>
-<text fill="#F0E0B0" font-family="Lora" font-size="11" x="220" y="79">✓ PRIHVAĆA</text>
-<text fill="#A89860" font-family="Lora" font-size="11" x="440" y="79">✗ ODBACUJE</text>
-<text fill="#5A4828" font-family="JetBrains Mono" font-size="8" x="610" y="79">↗ klikni</text>
-</g>
-<line stroke="rgba(218,165,32,.08)" stroke-width="1" x1="0" x2="680" y1="88" y2="88"></line>
-<g class="svg-hotspot" onclick="showSvgTt(event,'Ritualizam','Odbacuje kulturne ciljeve (prestao sanjati o napredovanju) ali RIGIDNO slijedi legitimna sredstva. Birokrat koji slijedi svaki pravilnik do absurda. Tiha devijantnost — ne ruši sustav ali ga ni ne podupire.')">
-<rect fill="rgba(218,165,32,.04)" height="30" width="680" x="0" y="90"></rect>
-<text fill="#DAA520" font-family="Outfit" font-size="11" font-weight="700" x="15" y="111">Ritualizam</text>
-<text fill="#A89860" font-family="Lora" font-size="11" x="220" y="111">✗ ODBACUJE</text>
-<text fill="#F0E0B0" font-family="Lora" font-size="11" x="440" y="111">✓ PRIHVAĆA</text>
-<text fill="#5A4828" font-family="JetBrains Mono" font-size="8" x="610" y="111">↗ klikni</text>
-</g>
-<line stroke="rgba(218,165,32,.08)" stroke-width="1" x1="0" x2="680" y1="120" y2="120"></line>
-<g ali="" class="svg-hotspot" društva\\".')"="" društvu="" i="" ne="" od="" onclick="showSvgTt(event,'Povlačenje','Odbacuje I ciljeve I sredstva — povlači se iz društva. Primjeri: beskućnici, kronični alkoholičari, teški ovisnici, izolacionisti. Merton: \\" u="">
-<rect fill="rgba(41,128,185,.04)" height="30" width="680" x="0" y="122"></rect>
-<text fill="#2980B9" font-family="Outfit" font-size="11" font-weight="700" x="15" y="143">Povlačenje</text>
-<text fill="#A89860" font-family="Lora" font-size="11" x="220" y="143">✗ ODBACUJE</text>
-<text fill="#A89860" font-family="Lora" font-size="11" x="440" y="143">✗ ODBACUJE</text>
-<text fill="#5A4828" font-family="JetBrains Mono" font-size="8" x="610" y="143">↗ klikni</text>
-</g>
-<line stroke="rgba(218,165,32,.08)" stroke-width="1" x1="0" x2="680" y1="152" y2="152"></line>
-<g class="svg-hotspot" onclick="showSvgTt(event,'Buntovništvo','Odbacuje I ciljeve I sredstva — ali ih zamjenjuje NOVIMA. Revolucionari, radikalni aktivisti koji žele promijeniti sustav. Aktivna promjena, za razliku od pasivnog povlačenja.')">
-<rect fill="rgba(124,92,191,.04)" height="42" width="680" x="0" y="154"></rect>
-<text fill="#9B59B6" font-family="Outfit" font-size="11" font-weight="700" x="15" y="179">Buntovništvo</text>
-<text fill="#A89860" font-family="Lora" font-size="11" x="220" y="179">✗ + NOVI ciljevi</text>
-<text fill="#A89860" font-family="Lora" font-size="11" x="440" y="179">✗ + NOVA sredstva</text>
-<text fill="#5A4828" font-family="JetBrains Mono" font-size="8" x="610" y="179">↗ klikni</text>
-</g>
-</svg>
-</div>
-<div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">07 · Etiketiranje — Becker i Lemert</div><span class="read-time">⏱ 2 min</span><div class="sec-line"></div></div>
-<div class="prose"><strong>Howard Becker</strong> (interakcionizam): devijantnost nije inherentna osobina čina — to je <em>etiketa</em> koju moćne grupe nameću ponašanju koje im se ne sviđa. Tko ima moć definirati što je devijantno?</div>
-<div class="box-int"><div class="box-int-lbl">🏷 Primarna vs sekundarna devijantnost (Lemert)</div><div class="box-int-txt"><em>Primarna devijantnost</em> = početni devijantni čin koji osoba ne doživljava kao dio svog identiteta. Primjer: student koji jednom ukrade.<br/><br/><em>Sekundarna devijantnost</em> = kad etiketa „kriminalca" postane <strong>dio identiteta</strong>. Osoba počinje živjeti sukladno etiketi. <strong>Samoispunjujuće proročanstvo</strong> — etiketa uzrokuje ono što je predvidjela.</div></div>
-<!-- SVG: Etiketiranje flow -->
-<div class="av-canvas">
-<div class="av-title">🏷 Etiketiranje → Sekundarna devijantnost (Lemert/Becker)</div>
-<svg style="max-width:100%;height:auto" viewbox="0 0 680 90" xmlns="http://www.w3.org/2000/svg">
-<rect fill="rgba(218,165,32,.08)" height="58" rx="10" stroke="rgba(218,165,32,.2)" stroke-width="1.5" width="120" x="5" y="15"></rect>
-<text fill="#F0C040" font-family="Outfit" font-size="9" font-weight="700" text-anchor="middle" x="65" y="38">PRIMARNA</text>
-<text fill="#F0E0B0" font-family="Lora" font-size="8.5" text-anchor="middle" x="65" y="53">Jednokratni čin</text>
-<text fill="#A89860" font-family="Lora" font-size="8.5" text-anchor="middle" x="65" y="66">nije identitet</text>
-<polygon fill="rgba(218,165,32,.4)" points="130,44 145,37 145,51"></polygon>
-<rect fill="rgba(192,57,43,.08)" height="58" rx="10" stroke="rgba(192,57,43,.22)" stroke-width="1.5" width="130" x="150" y="15"></rect>
-<text fill="#C0392B" font-family="Outfit" font-size="9" font-weight="700" text-anchor="middle" x="215" y="38">ETIKETIRANJE</text>
-<text fill="#F0E0B0" font-family="Lora" font-size="8.5" text-anchor="middle" x="215" y="53">Moćni imenuju</text>
-<text fill="#A89860" font-family="Lora" font-size="8.5" text-anchor="middle" x="215" y="66">devijanta (Becker)</text>
-<polygon fill="rgba(192,57,43,.4)" points="285,44 300,37 300,51"></polygon>
-<rect fill="rgba(124,92,191,.08)" height="58" rx="10" stroke="rgba(124,92,191,.22)" stroke-width="1.5" width="135" x="305" y="15"></rect>
-<text fill="#9B59B6" font-family="Outfit" font-size="9" font-weight="700" text-anchor="middle" x="372" y="38">INTERNALIZACIJA</text>
-<text fill="#F0E0B0" font-family="Lora" font-size="8.5" text-anchor="middle" x="372" y="53">Etiketa postaje</text>
-<text fill="#A89860" font-family="Lora" font-size="8.5" text-anchor="middle" x="372" y="66">dio identiteta</text>
-<polygon fill="rgba(124,92,191,.4)" points="445,44 460,37 460,51"></polygon>
-<rect fill="rgba(39,174,96,.08)" height="58" rx="10" stroke="rgba(39,174,96,.22)" stroke-width="1.5" width="135" x="465" y="15"></rect>
-<text fill="#27AE60" font-family="Outfit" font-size="9" font-weight="700" text-anchor="middle" x="532" y="38">SEKUNDARNA</text>
-<text fill="#F0E0B0" font-family="Lora" font-size="8.5" text-anchor="middle" x="532" y="53">Ponaša se prema</text>
-<text fill="#A89860" font-family="Lora" font-size="8.5" text-anchor="middle" x="532" y="66">etiketi (Lemert)</text>
-<text fill="#5A4828" font-family="JetBrains Mono" font-size="8" text-anchor="middle" x="617" y="44">↩ samo-</text>
-<text fill="#5A4828" font-family="JetBrains Mono" font-size="8" text-anchor="middle" x="617" y="55">ispunj.</text>
-</svg>
-</div>
-<div class="box-warn"><div class="bw-ico">⚠️</div><div class="bw-body"><div class="bw-title">Maturska zamka — Merton vs Becker</div><div class="bw-txt"><strong>Merton</strong> = strukturalni uzrok (tenzija ciljeva i sredstava → anomija). <strong>Becker/Lemert</strong> = interakcionistički proces (etiketiranje → identitet). Pitanje: „Zašto siromašni češće postaju devijantni?" → Merton. „Tko definira devijantnost?" → Becker.</div></div></div>
-<div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">08 · Norme — folkways, mores, zakoni</div><span class="read-time">⏱ 2 min</span><div class="sec-line"></div></div>
-<div class="prose">Norme su <strong>pravila ponašanja</strong> temeljena na vrijednostima. William G. Sumner razlikuje tri razine prema strogosti:</div>
-<div class="con scroll-hint">
-<div class="cr"><div class="ck">🤝 Folkways</div><div class="cv">Najlabavije norme — <strong>bontoni i konvencije</strong>. Kršenje izaziva blagu osudu ali ne i moralni gnjev. Primjer: glasno pričati u knjižnici, jesti rukama na formalnoj večeri.</div></div>
-<div class="cr"><div class="ck">⚖ Mores</div><div class="cv"><strong>Moralni imperativ</strong>. Kršenje izaziva jak moralni gnjev. Temelj zakona. Primjer: ubojstvo, incest, pedofilija. Univerzalnije od folkwaysa — mnoge kulture ih dijele.</div></div>
-<div class="cr"><div class="ck">📋 Zakoni</div><div class="cv">Formalizirani mores s <strong>formalnim sankcijama</strong> (kazna, zatvor). Razlika formalno/neformalno: zakoni (policija, sudstvo) vs tradicija, bontoni (društvena osuda).</div></div>
-</div>
-<div class="box-tip"><div class="bt-ico">💡</div><div class="bt-body"><div class="bt-title">Sankcije — pozitivne i negativne</div><div class="bt-txt"><strong>Pozitivne sankcije</strong> potiču konformno ponašanje: pohvala, nagrada, unapređenje, plima. <strong>Negativne sankcije</strong> destimuliraju devijantno: kazna, isključivanje, sramota, zatvor. Formalne sankcije provodi institucija (sud, policija), neformalne provodi zajednica (ogovaranje, bojkot).</div></div></div>
-<div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">09 · Socijalizacija — uvod u S05</div><span class="read-time">⏱ 2 min</span><div class="sec-line"></div></div>
-<div class="box-int"><div class="box-int-lbl">🔄 Definicija</div><div class="box-int-txt"><strong>Socijalizacija</strong> = proces u kojem pojedinac usvaja kulturu, norme i vrijednosti svog društva. Bez socijalizacije nema kulture — upravo socijalizacija prenosi kulturu iz generacije u generaciju.<br/><br/><em>Primarna socijalizacija</em> odvija se u ranom djetinjstvu — obitelj je ključni agent. <em>Sekundarna socijalizacija</em> traje cijeli život — agenti su škola, mediji, vršnjaci, radno mjesto.</div></div>
-<div class="sg">
-<div class="sc"><div class="sc-ico si-am">OBITELJ</div><div class="sc-name">Obitelj (prim.)</div><div class="sc-desc">Najvažniji agent primarne socijalizacije. Prenosi temeljne vrijednosti, jezik, identitet.</div></div>
-<div class="sc"><div class="sc-ico si-ho">ŠKOLA</div><div class="sc-name">Škola (sek.)</div><div class="sc-desc">Agent sekundarne socijalizacije. Prenosi formalno znanje, ali i skriveni kurikulum — norme i vrijednosti dominantne klase.</div></div>
-<div class="sc"><div class="sc-ico si-v">VRŠNJACI</div><div class="sc-name">Vršnjaci (sek.)</div><div class="sc-desc">Posebno važni u adolescenciji. Subkulture vršnjaka mogu biti jače od normi obitelji i škole.</div></div>
-<div class="sc"><div class="sc-ico si-b">MEDIJI</div><div class="sc-name">Mediji (sek.)</div><div class="sc-desc">Masovni mediji i digitalni mediji sve jači agenti — prenose vrijednosti i norme globalne kulture.</div></div>
-</div>
-<div class="box-warn"><div class="bw-ico">⚠️</div><div class="bw-body"><div class="bw-title">Resocijalizacija — poseban slučaj</div><div class="bw-txt">Resocijalizacija = napuštanje starih normi i učenje novih. Primjer: Goffman — <strong>totalne institucije</strong> (zatvori, mentalne bolnice) namjerno uništavaju stari identitet i usađuju novi. Kontaminacija osobnosti → nestanak osobnosti → resocijalizacija.</div></div></div>
-<div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">10 · Maturski primjeri</div><span class="read-time">⏱ 3 min</span><div class="sec-line"></div></div>
-<div class="mat-ex">
-<div class="mat-ex-hd"><div class="mat-ex-title">📝 Primjer 1 — Višestruki izbor</div><div class="mat-ex-type">Etiketiranje · Becker · 1 bod</div></div>
-<div class="mat-ex-body">
-<div class="mat-ex-q">U kojoj teorijskoj perspektivi devijantnost nije inherentna osobina čina, već etiketa koju moćne grupe nameću određenom ponašanju?</div>
-<div class="mat-ex-opts">
-<div class="mat-ex-opt"><span class="opt-letter">A.</span> funkcionalizmu</div>
-<div class="mat-ex-opt"><span class="opt-letter">B.</span> konfliktnoj teoriji</div>
-<div class="mat-ex-opt correct"><span class="opt-letter">C.</span> interakcionizmu (etiketiranje) ✓</div>
-<div class="mat-ex-opt"><span class="opt-letter">D.</span> Mertonovoj teoriji anomije</div>
-</div>
-<button class="mat-ex-reveal" onclick="this.style.display='none';document.getElementById('mx1').classList.add('show')">Prikaži analizu →</button>
-<div class="mat-ex-analysis" id="mx1"><div class="mat-ex-analysis-title">Zašto C?</div><div class="mat-ex-analysis-txt"><strong>Interakcionistička perspektiva</strong> — Becker: devijantnost je etiketa. Isti čin može biti devijantan u jednoj grupi, normalan u drugoj. Konfliktna teorija fokusira se na klase, ne na etiketiranje. Merton se bavi strukturom (anomija).</div></div>
-</div>
-</div>
-<div class="mat-ex">
-<div class="mat-ex-hd"><div class="mat-ex-title">📝 Primjer 2 — Višestruki izbor</div><div class="mat-ex-type">Merton · Inovacija · 1 bod</div></div>
-<div class="mat-ex-body">
-<div class="mat-ex-q">Ivan želi postati bogat kao svi u svom društvu, ali ne putem obrazovanja i rada — preprodaje droge. Koji je Mertonov tip adaptacije?</div>
-<div class="mat-ex-opts">
-<div class="mat-ex-opt"><span class="opt-letter">A.</span> konformizam</div>
-<div class="mat-ex-opt correct"><span class="opt-letter">B.</span> inovacija ✓</div>
-<div class="mat-ex-opt"><span class="opt-letter">C.</span> ritualizam</div>
-<div class="mat-ex-opt"><span class="opt-letter">D.</span> buntovništvo</div>
-</div>
-<button class="mat-ex-reveal" onclick="this.style.display='none';document.getElementById('mx2').classList.add('show')">Prikaži analizu →</button>
-<div class="mat-ex-analysis" id="mx2"><div class="mat-ex-analysis-title">Prepoznaj pattern:</div><div class="mat-ex-analysis-txt">Prihvaća li kulturne ciljeve? <strong>DA</strong> (želi bogatstvo). Prihvaća li legitimna sredstva? <strong>NE</strong> (preprodaja). Ciljevi ✓ + Sredstva ✗ = <strong>Inovacija</strong>. Najčešći Mertonov tip na maturi.</div></div>
-</div>
-</div>
-<div class="mat-ex">
-<div class="mat-ex-hd"><div class="mat-ex-title">📝 Primjer 3 — Kratki odgovor</div><div class="mat-ex-type">Etiketiranje · Lemert · 1 bod</div></div>
-<div class="mat-ex-body">
-<div class="mat-ex-q">Ana je jednom lagala profesoru. Od tada je svi zovu „lažljivicom". Ana to prihvati kao dio svog identiteta i nastavlja lagati. Koji je sociološki pojam?</div>
-<div style="font-family:var(--mono);font-size:11px;color:var(--amber-l);padding:8px 14px;background:var(--dim-am);border:1px solid var(--bd-am);border-radius:var(--r2);display:inline-block;margin-bottom:12px">Odgovor: sekundarna devijantnost / samoispunjujuće proročanstvo</div>
-<button class="mat-ex-reveal" onclick="this.style.display='none';document.getElementById('mx3').classList.add('show')">Prikaži analizu →</button>
-<div class="mat-ex-analysis" id="mx3"><div class="mat-ex-analysis-title">Prepoznaj proces:</div><div class="mat-ex-analysis-txt">1. Ana laže jednom (primarna devijantnost). 2. Etiketiranje „lažljivica". 3. Ana internalizira etiketu i ponaša se sukladno njoj (sekundarna devijantnost = samoispunjujuće proročanstvo).</div></div>
-</div>
-</div>
-<div class="print-header"><h1>Maturiraj.hr — Sociologija S04</h1><p>Kultura i devijantnost · Zapamti u 30 sekundi</p></div>
-<div class="box-20" id="zapamti-box">
-<div class="b20-lbl" style="display:flex;justify-content:space-between;align-items:center"><span>⚡ Zapamti u 30 sekundi</span><button class="print-btn no-print" onclick="printZapamti()">🖨 Isprintaj</button></div>
-<ul class="b20-list">
-<li class="b20-item"><span class="b20-dot"></span><strong>Kultura</strong> = ukupnost načina života · materijalna + nematerijalna</li>
-<li class="b20-item"><span class="b20-dot"></span><strong>Norme</strong>: folkways (bontoni) &lt; mores (moralni imperativ) &lt; zakoni</li>
-<li class="b20-item"><span class="b20-dot"></span><strong>Subkultura</strong> = posebne norme, ne odbacuje dominantne · <strong>Kontrakultura</strong> = odbacuje</li>
-<li class="b20-item"><span class="b20-dot"></span><strong>Kulturni relativizam</strong> = kulture se ne vrednuju · <strong>Etnocentrizam</strong> = vlastita superiorna</li>
-<li class="b20-item"><span class="b20-dot"></span><strong>Merton 5 tipova</strong>: konformizam · inovacija (✓/✗) · ritualizam (✗/✓) · povlačenje (✗/✗) · buntovništvo (✗+novi)</li>
-<li class="b20-item"><span class="b20-dot"></span><strong>Becker</strong> = devijantnost je etiketa · <strong>Lemert</strong> = primarna → etiketiranje → sekundarna devijantnost</li>
-<li class="b20-item"><span class="b20-dot"></span><strong>Devijantnost nije apsolutna</strong> — ovisi o kulturi, vremenu, kontekstu · Durkheim: korisna za koheziju</li>
-<li class="b20-item"><span class="b20-dot"></span><strong>Kulturni šok</strong> = dezorijentacija u tuđoj kulturi · <strong>Difuzija</strong> = prenošenje elemenata kulture</li>
-<li class="b20-item"><span class="b20-dot"></span><strong>Primarna socijalizacija</strong> = obitelj, rano djetinjstvo · <strong>Sekundarna</strong> = škola, vršnjaci, mediji</li>
-<li class="b20-item"><span class="b20-dot"></span><strong>Totalna institucija</strong> (Goffman) = nestanak osobnosti, resocijalizacija (zatvor, mentalna bolnica)</li>
-<li class="b20-item"><span class="b20-dot"></span><strong>Kulturni kapital</strong> (Bourdieu) = znanje i vještine iz obitelji → prednost u obrazovanju</li>
-<li class="b20-item"><span class="b20-dot"></span><strong>Bourdieu</strong>: kulturni kapital = znanja, ukus, navike iz obitelji → reprodukcija nejednakosti</li>
-<li class="b20-item"><span class="b20-dot"></span><strong>Sumner</strong>: 3 norme — folkways (svakodnevne navike) • mores (moral) • zakoni (formalni)</li>
-</ul>
-</div>
+    <div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">07 · Etiketiranje — Becker i Lemert</div><span class="read-time">⏱ 2 min</span><div class="sec-line"></div></div>
+    <div class="prose"><strong>Howard Becker</strong> (interakcionizam): devijantnost nije inherentna osobina čina — to je <em>etiketa</em> koju moćne grupe nameću ponašanju koje im se ne sviđa. Tko ima moć definirati što je devijantno?</div>
+    <div class="box-int"><div class="box-int-lbl">🏷 Primarna vs sekundarna devijantnost (Lemert)</div><div class="box-int-txt"><em>Primarna devijantnost</em> = početni devijantni čin koji osoba ne doživljava kao dio svog identiteta. Primjer: student koji jednom ukrade.<br><br><em>Sekundarna devijantnost</em> = kad etiketa „kriminalca" postane <strong>dio identiteta</strong>. Osoba počinje živjeti sukladno etiketi. <strong>Samoispunjujuće proročanstvo</strong> — etiketa uzrokuje ono što je predvidjela.</div></div>
+
+    <!-- SVG: Etiketiranje flow -->
+    <div class="av-canvas">
+      <div class="av-title">🏷 Etiketiranje → Sekundarna devijantnost (Lemert/Becker)</div>
+      <svg viewBox="0 0 680 90" xmlns="http://www.w3.org/2000/svg" style="max-width:100%;height:auto">
+        <rect x="5" y="15" width="120" height="58" rx="10" fill="rgba(218,165,32,.08)" stroke="rgba(218,165,32,.2)" stroke-width="1.5"/>
+        <text x="65" y="38" text-anchor="middle" font-family="Outfit" font-size="9" fill="#F0C040" font-weight="700">PRIMARNA</text>
+        <text x="65" y="53" text-anchor="middle" font-family="Lora" font-size="8.5" fill="#F0E0B0">Jednokratni čin</text>
+        <text x="65" y="66" text-anchor="middle" font-family="Lora" font-size="8.5" fill="#A89860">nije identitet</text>
+        <polygon points="130,44 145,37 145,51" fill="rgba(218,165,32,.4)"/>
+        <rect x="150" y="15" width="130" height="58" rx="10" fill="rgba(192,57,43,.08)" stroke="rgba(192,57,43,.22)" stroke-width="1.5"/>
+        <text x="215" y="38" text-anchor="middle" font-family="Outfit" font-size="9" fill="#C0392B" font-weight="700">ETIKETIRANJE</text>
+        <text x="215" y="53" text-anchor="middle" font-family="Lora" font-size="8.5" fill="#F0E0B0">Moćni imenuju</text>
+        <text x="215" y="66" text-anchor="middle" font-family="Lora" font-size="8.5" fill="#A89860">devijanta (Becker)</text>
+        <polygon points="285,44 300,37 300,51" fill="rgba(192,57,43,.4)"/>
+        <rect x="305" y="15" width="135" height="58" rx="10" fill="rgba(124,92,191,.08)" stroke="rgba(124,92,191,.22)" stroke-width="1.5"/>
+        <text x="372" y="38" text-anchor="middle" font-family="Outfit" font-size="9" fill="#9B59B6" font-weight="700">INTERNALIZACIJA</text>
+        <text x="372" y="53" text-anchor="middle" font-family="Lora" font-size="8.5" fill="#F0E0B0">Etiketa postaje</text>
+        <text x="372" y="66" text-anchor="middle" font-family="Lora" font-size="8.5" fill="#A89860">dio identiteta</text>
+        <polygon points="445,44 460,37 460,51" fill="rgba(124,92,191,.4)"/>
+        <rect x="465" y="15" width="135" height="58" rx="10" fill="rgba(39,174,96,.08)" stroke="rgba(39,174,96,.22)" stroke-width="1.5"/>
+        <text x="532" y="38" text-anchor="middle" font-family="Outfit" font-size="9" fill="#27AE60" font-weight="700">SEKUNDARNA</text>
+        <text x="532" y="53" text-anchor="middle" font-family="Lora" font-size="8.5" fill="#F0E0B0">Ponaša se prema</text>
+        <text x="532" y="66" text-anchor="middle" font-family="Lora" font-size="8.5" fill="#A89860">etiketi (Lemert)</text>
+        <text x="617" y="44" text-anchor="middle" font-family="JetBrains Mono" font-size="8" fill="#5A4828">↩ samo-</text>
+        <text x="617" y="55" text-anchor="middle" font-family="JetBrains Mono" font-size="8" fill="#5A4828">ispunj.</text>
+      </svg>
+    </div>
+    <div class="box-warn"><div class="bw-ico">⚠️</div><div class="bw-body"><div class="bw-title">Maturska zamka — Merton vs Becker</div><div class="bw-txt"><strong>Merton</strong> = strukturalni uzrok (tenzija ciljeva i sredstava → anomija). <strong>Becker/Lemert</strong> = interakcionistički proces (etiketiranje → identitet). Pitanje: „Zašto siromašni češće postaju devijantni?" → Merton. „Tko definira devijantnost?" → Becker.</div></div></div>
+
+    <div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">08 · Norme — folkways, mores, zakoni</div><span class="read-time">⏱ 2 min</span><div class="sec-line"></div></div>
+    <div class="prose">Norme su <strong>pravila ponašanja</strong> temeljena na vrijednostima. William G. Sumner razlikuje tri razine prema strogosti:</div>
+    <div class="con scroll-hint">
+      <div class="cr"><div class="ck">🤝 Folkways</div><div class="cv">Najlabavije norme — <strong>bontoni i konvencije</strong>. Kršenje izaziva blagu osudu ali ne i moralni gnjev. Primjer: glasno pričati u knjižnici, jesti rukama na formalnoj večeri.</div></div>
+      <div class="cr"><div class="ck">⚖ Mores</div><div class="cv"><strong>Moralni imperativ</strong>. Kršenje izaziva jak moralni gnjev. Temelj zakona. Primjer: ubojstvo, incest, pedofilija. Univerzalnije od folkwaysa — mnoge kulture ih dijele.</div></div>
+      <div class="cr"><div class="ck">📋 Zakoni</div><div class="cv">Formalizirani mores s <strong>formalnim sankcijama</strong> (kazna, zatvor). Razlika formalno/neformalno: zakoni (policija, sudstvo) vs tradicija, bontoni (društvena osuda).</div></div>
+    </div>
+    <div class="box-tip"><div class="bt-ico">💡</div><div class="bt-body"><div class="bt-title">Sankcije — pozitivne i negativne</div><div class="bt-txt"><strong>Pozitivne sankcije</strong> potiču konformno ponašanje: pohvala, nagrada, unapređenje, plima. <strong>Negativne sankcije</strong> destimuliraju devijantno: kazna, isključivanje, sramota, zatvor. Formalne sankcije provodi institucija (sud, policija), neformalne provodi zajednica (ogovaranje, bojkot).</div></div></div>
+
+    <div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">09 · Socijalizacija — uvod u S05</div><span class="read-time">⏱ 2 min</span><div class="sec-line"></div></div>
+    <div class="box-int"><div class="box-int-lbl">🔄 Definicija</div><div class="box-int-txt"><strong>Socijalizacija</strong> = proces u kojem pojedinac usvaja kulturu, norme i vrijednosti svog društva. Bez socijalizacije nema kulture — upravo socijalizacija prenosi kulturu iz generacije u generaciju.<br><br><em>Primarna socijalizacija</em> odvija se u ranom djetinjstvu — obitelj je ključni agent. <em>Sekundarna socijalizacija</em> traje cijeli život — agenti su škola, mediji, vršnjaci, radno mjesto.</div></div>
+    <div class="sg">
+      <div class="sc"><div class="sc-ico si-am">OBITELJ</div><div class="sc-name">Obitelj (prim.)</div><div class="sc-desc">Najvažniji agent primarne socijalizacije. Prenosi temeljne vrijednosti, jezik, identitet.</div></div>
+      <div class="sc"><div class="sc-ico si-ho">ŠKOLA</div><div class="sc-name">Škola (sek.)</div><div class="sc-desc">Agent sekundarne socijalizacije. Prenosi formalno znanje, ali i skriveni kurikulum — norme i vrijednosti dominantne klase.</div></div>
+      <div class="sc"><div class="sc-ico si-v">VRŠNJACI</div><div class="sc-name">Vršnjaci (sek.)</div><div class="sc-desc">Posebno važni u adolescenciji. Subkulture vršnjaka mogu biti jače od normi obitelji i škole.</div></div>
+      <div class="sc"><div class="sc-ico si-b">MEDIJI</div><div class="sc-name">Mediji (sek.)</div><div class="sc-desc">Masovni mediji i digitalni mediji sve jači agenti — prenose vrijednosti i norme globalne kulture.</div></div>
+    </div>
+    <div class="box-warn"><div class="bw-ico">⚠️</div><div class="bw-body"><div class="bw-title">Resocijalizacija — poseban slučaj</div><div class="bw-txt">Resocijalizacija = napuštanje starih normi i učenje novih. Primjer: Goffman — <strong>totalne institucije</strong> (zatvori, mentalne bolnice) namjerno uništavaju stari identitet i usađuju novi. Kontaminacija osobnosti → nestanak osobnosti → resocijalizacija.</div></div></div>
+
+    <div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">10 · Maturski primjeri</div><span class="read-time">⏱ 3 min</span><div class="sec-line"></div></div>
+    <div class="mat-ex">
+      <div class="mat-ex-hd"><div class="mat-ex-title">📝 Primjer 1 — Višestruki izbor</div><div class="mat-ex-type">Etiketiranje · Becker · 1 bod</div></div>
+      <div class="mat-ex-body">
+        <div class="mat-ex-q">U kojoj teorijskoj perspektivi devijantnost nije inherentna osobina čina, već etiketa koju moćne grupe nameću određenom ponašanju?</div>
+        <div class="mat-ex-opts">
+          <div class="mat-ex-opt"><span class="opt-letter">A.</span> funkcionalizmu</div>
+          <div class="mat-ex-opt"><span class="opt-letter">B.</span> konfliktnoj teoriji</div>
+          <div class="mat-ex-opt correct"><span class="opt-letter">C.</span> interakcionizmu (etiketiranje) ✓</div>
+          <div class="mat-ex-opt"><span class="opt-letter">D.</span> Mertonovoj teoriji anomije</div>
+        </div>
+        <button class="mat-ex-reveal" onclick="this.style.display='none';document.getElementById('mx1').classList.add('show')">Prikaži analizu →</button>
+        <div class="mat-ex-analysis" id="mx1"><div class="mat-ex-analysis-title">Zašto C?</div><div class="mat-ex-analysis-txt"><strong>Interakcionistička perspektiva</strong> — Becker: devijantnost je etiketa. Isti čin može biti devijantan u jednoj grupi, normalan u drugoj. Konfliktna teorija fokusira se na klase, ne na etiketiranje. Merton se bavi strukturom (anomija).</div></div>
+      </div>
+    </div>
+    <div class="mat-ex">
+      <div class="mat-ex-hd"><div class="mat-ex-title">📝 Primjer 2 — Višestruki izbor</div><div class="mat-ex-type">Merton · Inovacija · 1 bod</div></div>
+      <div class="mat-ex-body">
+        <div class="mat-ex-q">Ivan želi postati bogat kao svi u svom društvu, ali ne putem obrazovanja i rada — preprodaje droge. Koji je Mertonov tip adaptacije?</div>
+        <div class="mat-ex-opts">
+          <div class="mat-ex-opt"><span class="opt-letter">A.</span> konformizam</div>
+          <div class="mat-ex-opt correct"><span class="opt-letter">B.</span> inovacija ✓</div>
+          <div class="mat-ex-opt"><span class="opt-letter">C.</span> ritualizam</div>
+          <div class="mat-ex-opt"><span class="opt-letter">D.</span> buntovništvo</div>
+        </div>
+        <button class="mat-ex-reveal" onclick="this.style.display='none';document.getElementById('mx2').classList.add('show')">Prikaži analizu →</button>
+        <div class="mat-ex-analysis" id="mx2"><div class="mat-ex-analysis-title">Prepoznaj pattern:</div><div class="mat-ex-analysis-txt">Prihvaća li kulturne ciljeve? <strong>DA</strong> (želi bogatstvo). Prihvaća li legitimna sredstva? <strong>NE</strong> (preprodaja). Ciljevi ✓ + Sredstva ✗ = <strong>Inovacija</strong>. Najčešći Mertonov tip na maturi.</div></div>
+      </div>
+    </div>
+    <div class="mat-ex">
+      <div class="mat-ex-hd"><div class="mat-ex-title">📝 Primjer 3 — Kratki odgovor</div><div class="mat-ex-type">Etiketiranje · Lemert · 1 bod</div></div>
+      <div class="mat-ex-body">
+        <div class="mat-ex-q">Ana je jednom lagala profesoru. Od tada je svi zovu „lažljivicom". Ana to prihvati kao dio svog identiteta i nastavlja lagati. Koji je sociološki pojam?</div>
+        <div style="font-family:var(--mono);font-size:11px;color:var(--amber-l);padding:8px 14px;background:var(--dim-am);border:1px solid var(--bd-am);border-radius:var(--r2);display:inline-block;margin-bottom:12px">Odgovor: sekundarna devijantnost / samoispunjujuće proročanstvo</div>
+        <button class="mat-ex-reveal" onclick="this.style.display='none';document.getElementById('mx3').classList.add('show')">Prikaži analizu →</button>
+        <div class="mat-ex-analysis" id="mx3"><div class="mat-ex-analysis-title">Prepoznaj proces:</div><div class="mat-ex-analysis-txt">1. Ana laže jednom (primarna devijantnost). 2. Etiketiranje „lažljivica". 3. Ana internalizira etiketu i ponaša se sukladno njoj (sekundarna devijantnost = samoispunjujuće proročanstvo).</div></div>
+      </div>
+    </div>
+
+    <div class="print-header"><h1>Maturiraj.hr — Sociologija S04</h1><p>Kultura i devijantnost · Zapamti u 30 sekundi</p></div>
+    <div class="box-20" id="zapamti-box">
+      <div class="b20-lbl" style="display:flex;justify-content:space-between;align-items:center"><span>⚡ Zapamti u 30 sekundi</span><button class="print-btn no-print" onclick="printZapamti()">🖨 Isprintaj</button></div>
+      <ul class="b20-list">
+        <li class="b20-item"><span class="b20-dot"></span><strong>Kultura</strong> = ukupnost načina života · materijalna + nematerijalna</li>
+        <li class="b20-item"><span class="b20-dot"></span><strong>Norme</strong>: folkways (bontoni) &lt; mores (moralni imperativ) &lt; zakoni</li>
+        <li class="b20-item"><span class="b20-dot"></span><strong>Subkultura</strong> = posebne norme, ne odbacuje dominantne · <strong>Kontrakultura</strong> = odbacuje</li>
+        <li class="b20-item"><span class="b20-dot"></span><strong>Kulturni relativizam</strong> = kulture se ne vrednuju · <strong>Etnocentrizam</strong> = vlastita superiorna</li>
+        <li class="b20-item"><span class="b20-dot"></span><strong>Merton 5 tipova</strong>: konformizam · inovacija (✓/✗) · ritualizam (✗/✓) · povlačenje (✗/✗) · buntovništvo (✗+novi)</li>
+        <li class="b20-item"><span class="b20-dot"></span><strong>Becker</strong> = devijantnost je etiketa · <strong>Lemert</strong> = primarna → etiketiranje → sekundarna devijantnost</li>
+        <li class="b20-item"><span class="b20-dot"></span><strong>Devijantnost nije apsolutna</strong> — ovisi o kulturi, vremenu, kontekstu · Durkheim: korisna za koheziju</li>
+        <li class="b20-item"><span class="b20-dot"></span><strong>Kulturni šok</strong> = dezorijentacija u tuđoj kulturi · <strong>Difuzija</strong> = prenošenje elemenata kulture</li>
+        <li class="b20-item"><span class="b20-dot"></span><strong>Primarna socijalizacija</strong> = obitelj, rano djetinjstvo · <strong>Sekundarna</strong> = škola, vršnjaci, mediji</li>
+        <li class="b20-item"><span class="b20-dot"></span><strong>Totalna institucija</strong> (Goffman) = nestanak osobnosti, resocijalizacija (zatvor, mentalna bolnica)</li>
+        <li class="b20-item"><span class="b20-dot"></span><strong>Kulturni kapital</strong> (Bourdieu) = znanje i vještine iz obitelji → prednost u obrazovanju</li>
+              <li class="b20-item"><span class="b20-dot"></span><strong>Bourdieu</strong>: kulturni kapital = znanja, ukus, navike iz obitelji → reprodukcija nejednakosti</li>
+        <li class="b20-item"><span class="b20-dot"></span><strong>Sumner</strong>: 3 norme — folkways (svakodnevne navike) • mores (moral) • zakoni (formalni)</li>
+      </ul>
+    </div>
+    <div class="pro-chip-wrap">
+      <span class="pro-chip-pre">Zbunjuje te <b>Bourdieuov kulturni kapital</b>?</span>
+      <a href="/ai-profesor?ctx=s04_bourdieu" target="_blank" rel="noopener" class="pro-chip" onclick="track('upsell_click',{ctx:'pro_chip_s04_bourdieu',variant:'chip',target:'ai_profesor'},'conversion')"><span class="pro-chip-ico">✦</span>Pitaj AI profesora</a>
+    </div>
 
 
-<div style="background:var(--card);border:1px solid var(--bd-am);border-radius:22px;padding:24px 28px;margin:26px 0;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;position:relative;overflow:hidden"><div style="position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,transparent,var(--amber),var(--honey),transparent)"></div><div><div style="font-family:var(--display);font-size:8px;color:var(--amber);letter-spacing:2.5px;text-transform:uppercase;margin-bottom:6px">→ Sljedeće poglavlje</div><div style="font-family:var(--serif);font-size:18px;font-weight:600;color:var(--t1);margin-bottom:4px">S05 · Socijalizacija i identitet</div><div style="font-family:var(--serif);font-size:13px;color:var(--t2)">Primarna/sekundarna socijalizacija, agenti, identitet, Goffman</div></div><span style="padding:11px 24px;background:linear-gradient(135deg,var(--amber-d),var(--amber),var(--honey));color:#0C0A04;border-radius:var(--r2);font-family:var(--display);font-size:10px;font-weight:700;letter-spacing:1.5px;cursor:pointer;text-transform:uppercase">Nastavi →</span></div>
 
-<div class="nav-row"><a class="nb" href="#" onclick="goSoc(3);return false">← S03</a><button class="nb primary" onclick="sw(1)">Perspektive →</button><button class="nb" onclick="goSoc(5)">S05 · Socijalizacija i identitet →</button></div>
-</div>
-<!-- TAB 1 · SCENARIJI -->
-<!-- TAB 1 · PERSPEKTIVE -->
-<div class="layer" id="l1">
-<div class="slbl">01 · Tri perspektive — dolazi gotovo SVAKI put na maturi</div>
-<div class="prose">Ovo je <strong>najvažnija tablica u cijeloj sociologiji</strong>. Tri perspektive se provlače kroz SVAKU temu — obrazovanje, obitelj, religiju, stratifikaciju. Moraš ih znati napamet.</div>
-<!-- FULL 4-COLUMN TABLE -->
-<div class="scroll-hint" style="overflow-x:auto;margin:14px 0">
-<div class="cmp" style="grid-template-columns:minmax(100px,22%) 1fr 1fr 1fr;min-width:640px">
-<div class="cmp-cell cmp-hd">Aspekt</div><div class="cmp-cell cmp-hd">⚙️ Funkcionalizam</div><div class="cmp-cell cmp-hd">⚡ Konfliktna</div><div class="cmp-cell cmp-hd">🎭 Interakcionizam</div>
-<div class="cmp-cell"><strong>Ključno pitanje</strong></div><div class="cmp-cell">Kako društvo <em>funkcionira</em> kao cjelina?</div><div class="cmp-cell">Tko ima <em>moć</em> i tko je potlačen?</div><div class="cmp-cell">Kako ljudi <em>stvaraju značenja</em> u interakciji?</div>
-<div class="cmp-cell"><strong>Razina</strong></div><div class="cmp-cell"><em>Makro</em></div><div class="cmp-cell"><em>Makro</em></div><div class="cmp-cell"><em>Mikro</em></div>
-<div class="cmp-cell"><strong>Metafora</strong></div><div class="cmp-cell">Društvo = <em>organizam</em></div><div class="cmp-cell">Društvo = <em>arena borbe</em></div><div class="cmp-cell">Društvo = <em>pozornica</em></div>
-<div class="cmp-cell"><strong>Autori</strong></div><div class="cmp-cell"><em>Spencer, Durkheim, Parsons, Merton, Gans</em></div><div class="cmp-cell"><em>Marx, Coser</em></div><div class="cmp-cell"><em>Weber, Goffman, Mead, Cooley, Garfinkel</em></div>
-<div class="cmp-cell"><strong>O školi</strong></div><div class="cmp-cell">Selekcija najsposobnijih, prenosi vrijednosti</div><div class="cmp-cell">Ideološki aparat države, reproducira nejednakost</div><div class="cmp-cell">Tipiziranje i etiketiranje učenika, samoispunjujuće proročanstvo</div>
-<div class="cmp-cell"><strong>O religiji</strong></div><div class="cmp-cell">Integracija društva, socijalna kontrola</div><div class="cmp-cell">„Opijum za mase" — opravdava nejednakost</div><div class="cmp-cell">Kako vjernici pridaju značenje ritualima</div>
-<div class="cmp-cell"><strong>O obitelji</strong></div><div class="cmp-cell">Socijalizacija, emocionalna potpora, stabilizacija ličnosti</div><div class="cmp-cell">Mjesto dominacije muškaraca, klasna borba u malom</div><div class="cmp-cell">Svakodnevna pregovaranja uloga unutar obitelji</div>
-<div class="cmp-cell"><strong>Promjena</strong></div><div class="cmp-cell">Spora, evolucijska, za stabilnost</div><div class="cmp-cell">Sukob je motor promjene</div><div class="cmp-cell">Promjene nastaju iz interakcija</div>
-<div class="cmp-cell"><strong>Slabost</strong></div><div class="cmp-cell">Ignorira nejednakost i sukobe</div><div class="cmp-cell">Pretjerano naglašava sukobe</div><div class="cmp-cell">Ignorira šire strukturalne sile</div>
-</div>
-</div>
-<div class="box-tip"><div class="bt-ico">💡</div><div class="bt-body"><div class="bt-title">Maturski trick — prepoznaj po ključnim riječima</div><div class="bt-txt"><strong>Funkcionalizam:</strong> „sustav", „funkcija", „stabilnost", „konsenzus", „integracija" → odgovor je funkcionalizam.<br/><strong>Konfliktna:</strong> „moć", „nejednakost", „sukob", „eksploatacija", „klasa" → konfliktna perspektiva.<br/><strong>Interakcionizam:</strong> „značenje", „interakcija", „svakodnevica", „interpretacija", „simboli" → interakcionistička.</div></div></div>
-<div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">02 · Kako 3 perspektive gledaju kulturu i devijantnost</div><div class="sec-line"></div></div>
-<div class="prose">Devijantnost je <strong>najdraža tema maturske sociologije</strong> — svaka perspektiva je objašnjava radikalno drugačije.</div>
-<div class="scroll-hint" style="overflow-x:auto;margin:14px 0">
-<div class="cmp" style="grid-template-columns:minmax(100px,22%) 1fr 1fr 1fr;min-width:640px">
-<div class="cmp-cell cmp-hd">Aspekt</div>
-<div class="cmp-cell cmp-hd">⚙️ Funkcionalizam</div>
-<div class="cmp-cell cmp-hd">⚡ Konfliktna</div>
-<div class="cmp-cell cmp-hd">🎭 Interakcionizam</div>
-<div class="cmp-cell"><strong>Kako gledaju</strong></div>
-<div class="cmp-cell">Devijantnost je <em>funkcionalna</em> — pomaže jačati norme (Durkheim). Anomija kad se norme raspadaju.</div>
-<div class="cmp-cell">Devijantnost = ono što moćnici etiketiraju kao takvo. Zakoni štite bogate (klasna pravda).</div>
-<div class="cmp-cell">Devijantnost nije u činu, nego u <em>etiketi</em> — Beckerova labeling teorija, Goffmanova stigma.</div>
-<div class="cmp-cell"><strong>Ključni autori</strong></div>
-<div class="cmp-cell"><em>Durkheim, Merton (anomija, tipologija)</em></div>
-<div class="cmp-cell"><em>Marxisti, Quinney, kritička kriminologija</em></div>
-<div class="cmp-cell"><em>Becker ("Outsiders"), Goffman ("Stigma"), Lemert</em></div>
-</div>
-</div>
-<div class="box-tip"><div class="bt-ico">💡</div><div class="bt-body"><div class="bt-title">Maturski trick za prepoznavanje</div><div class="bt-txt"><strong>Funk:</strong> „anomija", „funkcija devijantnosti", „jačanje normi" → Durkheim/Merton.<br/><strong>Konflikt:</strong> „ko definira zločin", „klasna pravda" → marksisti.<br/><strong>Inter:</strong> „etiketa", „stigma", „sekundarna devijantnost" → Becker.</div></div></div>
-<div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">03 · Maturski primjer</div><div class="sec-line"></div></div>
-<div class="mat-ex">
-<div class="mat-ex-hd"><div class="mat-ex-title">📝 Primjer — prepoznaj perspektivu</div><div class="mat-ex-type">S04 perspektiva · 1 bod</div></div>
-<div class="mat-ex-body">
-<div class="mat-ex-q">Mladić počini manji prekršaj, policija ga označi „problematičnim", počne se družiti s drugim označenim mladima, eskalira u ozbiljnu devijantnost. Koja teorija?</div>
-<button class="mat-ex-reveal" onclick="this.style.display='none';document.getElementById('persp-s04-mat').classList.add('show')">Prikaži odgovor →</button>
-<div class="mat-ex-analysis" id="persp-s04-mat"><div class="mat-ex-analysis-title">Odgovor:</div><div class="mat-ex-analysis-txt">Interakcionizam (labeling) — Beckerova teorija. Sekundarna devijantnost: etiketa stvara devijantni identitet.</div></div>
-</div>
-</div>
-<!-- Discere CTA -->
+    <a href="/discere/sociologija" target="_blank" rel="noopener" class="discere-banner">
+      <div class="discere-logo">D</div>
+      <div class="discere-body"><div class="discere-tag">⭐ Discere</div><div class="discere-title">Maturalni zadaci o kulturi i devijantnosti (2010.–2025.)</div><div class="discere-sub">Subkultura · Merton · etiketiranje · norme · vrijednosti</div></div>
+      <span class="discere-cta">Vježbaj →</span>
+    </a>
 
-<div class="nav-row"><button class="nb" onclick="sw(0)">← Gradivo</button><button class="nb primary" onclick="sw(2)">Scenariji →</button></div>
-</div>
-<div class="layer" id="l2">
-<div class="slbl">Primijeni na primjer — maturski format</div>
-<div class="scn-prog"><div class="scn-prog-fill" id="scn-prog-fill" style="width:0%"></div></div>
-<div class="prose">Na pravoj maturi dobiješ <strong>situaciju iz života</strong> i moraš prepoznati pojam. Evo 8 treninga:</div>
-<div class="mat-ex"><div class="mat-ex-hd"><div class="mat-ex-title">🔍 Scenarij</div><div class="mat-ex-type" id="scn-counter">1 / 8</div></div><div class="mat-ex-body"><div id="scn-text" style="font-family:var(--serif);font-size:14.5px;color:var(--t1);line-height:1.8;margin-bottom:16px;padding:14px;background:rgba(218,165,32,.04);border-radius:var(--r2);border-left:3px solid var(--amber)"></div><div class="mat-ex-q" id="scn-q"></div><div class="sc-opts" id="scn-opts"></div><div class="sc-fb" id="scn-fb"></div><div style="text-align:center;margin-top:14px"><button class="mat-ex-reveal" id="scn-next" onclick="scnNext()" style="display:none">Sljedeći scenarij →</button></div><div id="scn-score" style="display:none"></div></div></div>
+    <div style="background:var(--card);border:1px solid var(--bd-am);border-radius:22px;padding:24px 28px;margin:26px 0;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;position:relative;overflow:hidden"><div style="position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,transparent,var(--amber),var(--honey),transparent)"></div><div><div style="font-family:var(--display);font-size:8px;color:var(--amber);letter-spacing:2.5px;text-transform:uppercase;margin-bottom:6px">→ Sljedeće poglavlje</div><div style="font-family:var(--serif);font-size:18px;font-weight:600;color:var(--t1);margin-bottom:4px">S05 · Socijalizacija i identitet</div><div style="font-family:var(--serif);font-size:13px;color:var(--t2)">Primarna/sekundarna socijalizacija, agenti, identitet, Goffman</div></div><span style="padding:11px 24px;background:linear-gradient(135deg,var(--amber-d),var(--amber),var(--honey));color:#0C0A04;border-radius:var(--r2);font-family:var(--display);font-size:10px;font-weight:700;letter-spacing:1.5px;cursor:pointer;text-transform:uppercase">Nastavi →</span></div>
+    
+    <div class="auth-box">
+      <div class="auth-ico">🇭🇷</div>
+      <div class="auth-body">
+        <div class="auth-ttl">Usklađeno s NCVVO katalogom · Potpodručje 2.1: <em>Kultura i devijantnost</em></div>
+        <div class="auth-txt">Sadržaj ove skripte prati službeni <strong>Ispitni katalog za državnu maturu — Sociologija</strong> koji izdaje Nacionalni centar za vanjsko vrednovanje obrazovanja.</div>
+        <div class="auth-links">
+          <a href="https://www.ncvvo.hr/ispitni-katalozi-za-drzavnu-maturu-2026-2027/" target="_blank" rel="noopener noreferrer" class="auth-link" onclick="track('ext_link_click',{target:'ncvvo_katalozi'},'engagement')">Svi katalozi 2026/2027 →</a>
+          <a href="https://www.ncvvo.hr/wp-content/uploads/2026/09/SOC-2027.pdf" target="_blank" rel="noopener noreferrer" class="auth-link" onclick="track('ext_link_click',{target:'ncvvo_soc_pdf'},'engagement')">Sociologija · PDF →</a>
+        </div>
+      </div>
+    </div>
+    <div class="nav-row"><a class="nb" href="#" onclick="history.back();return false">← S03</a><button class="nb primary" onclick="sw(1)">Perspektive →</button></div>
+  </div>
+  <!-- TAB 1 · SCENARIJI -->
+  
+  <!-- TAB 1 · PERSPEKTIVE -->
+  <div class="layer" id="l1">
+        <div class="slbl">01 · Tri perspektive — dolazi gotovo SVAKI put na maturi</div>
+    <div class="prose">Ovo je <strong>najvažnija tablica u cijeloj sociologiji</strong>. Tri perspektive se provlače kroz SVAKU temu — obrazovanje, obitelj, religiju, stratifikaciju. Moraš ih znati napamet.</div>
 
-<div class="nav-row"><button class="nb" onclick="sw(1)">← Perspektive</button><button class="nb primary" onclick="sw(3)">Kartice →</button></div>
-</div>
-<!-- TAB 2 · FLASHCARDS -->
-<div class="layer" id="l3">
-<div class="slbl">Flip kartice — s praćenjem znanja</div>
-<div class="fc-controls"><button class="fc-btn" onclick="fcShuffle()">🔀 Promiješaj</button><button class="fc-btn" onclick="fcReset()">🔄 Resetiraj</button><button class="fc-btn" onclick="fcShowAll()">👁 Pokaži sve</button><div class="fc-stats"><span class="fc-knew" id="fc-knew-n">0</span> znao <span class="fc-didnt" id="fc-didnt-n">0</span> ne znam <span id="fc-remaining" style="color:var(--t3)">/ 16</span></div></div>
-<div class="fc-grid" id="fc-container"></div>
-<div class="fc-done" id="fc-done"><div class="fc-done-num" id="fc-done-num">0/0</div><div class="fc-done-txt" id="fc-done-txt">Rezultat</div><div style="margin-top:12px"><button class="fc-btn" onclick="fcReset()" style="padding:8px 20px">🔄 Ponovi neznane</button></div></div>
-<div class="nav-row"><button class="nb" onclick="sw(2)">← Scenariji</button><button class="nb primary" onclick="sw(4)">Drill →</button></div>
-</div>
-<!-- TAB 3 · DRILL -->
-<div class="layer" id="l4">
-<div class="slbl">Speed drill — odgovori brzo</div>
-<div class="drill-wrap">
-<div class="drill-hd"><div class="drill-lvl">⚡ KULTURA DRILL</div><div style="display:flex;gap:12px;align-items:center"><div class="drill-timer" id="drill-timer">0:00</div><span class="drill-wrong-badge" id="drill-wrong-badge" style="display:none">0 ✗</span><div id="drill-prog">1 / 18</div></div></div>
-<div class="drill-body"><div class="drill-q" id="drill-q">Učitavanje...</div><div class="drill-fb" id="drill-fb"></div><div class="drill-opts" id="drill-opts"></div><button class="drill-next" id="drill-next" onclick="drillNext()">Sljedeće →</button></div>
-<div class="drill-bar"><div class="drill-bar-fill" id="drill-fill" style="width:0%"></div></div>
-<div class="drill-best" id="drill-best"></div>
-<div style="text-align:center"><button class="drill-retry-wrong" id="drill-retry-wrong" onclick="drillRetryWrong()">🎯 Ponovi pogrešne</button></div>
-</div>
-<div class="nav-row"><button class="nb" onclick="sw(3)">← Kartice</button><button class="nb primary" onclick="sw(5)">Poveži →</button></div>
-</div>
-<!-- TAB 4 · POVEŽI -->
-<div class="layer" id="l5">
-<div class="slbl">Poveži pojam s definicijom</div>
-<div class="mg-diff"><span class="mg-diff-lbl">Težina:</span><button class="mg-diff-btn" id="md-4" onclick="setMatchDiff(4)">Lako (4)</button><button class="mg-diff-btn active" id="md-6" onclick="setMatchDiff(6)">Srednje (6)</button><button class="mg-diff-btn" id="md-8" onclick="setMatchDiff(8)">Teško (8)</button></div>
-<div style="background:var(--card);border:1px solid var(--bdm);border-radius:var(--r4);overflow:hidden;margin:16px 0"><div style="padding:13px 18px;border-bottom:1px solid var(--bd);display:flex;align-items:center;justify-content:space-between"><div style="font-family:var(--display);font-size:9px;font-weight:600;letter-spacing:2px;color:var(--amber);text-transform:uppercase">🎯 Poveži — <span id="mg-count">6</span> parova</div><div style="display:flex;align-items:center;gap:8px"><span class="match-timer" id="match-timer">0:00</span><div id="mg-sc" style="font-family:var(--mono);font-size:10.5px;color:var(--amber-l);font-weight:700">0 / 6</div></div></div><div style="padding:18px"><div class="mg-cols"><div><div style="font-family:var(--mono);font-size:9px;color:var(--t3);letter-spacing:1.5px;text-transform:uppercase;margin-bottom:8px;padding-bottom:6px;border-bottom:1px solid var(--bd)">Pojam</div><div id="mg-left"></div></div><div><div style="font-family:var(--mono);font-size:9px;color:var(--t3);letter-spacing:1.5px;text-transform:uppercase;margin-bottom:8px;padding-bottom:6px;border-bottom:1px solid var(--bd)">Definicija</div><div id="mg-right"></div></div></div><div id="mg-fb" style="text-align:center;font-family:var(--serif);font-size:13px;color:var(--t2);margin-top:14px;min-height:22px">Klikni pojam, pa definiciju.</div><div style="text-align:center"><button id="mg-reset" onclick="matchReset()" style="display:none;margin:10px auto 0;padding:7px 18px;border:1px solid var(--bd-am);background:var(--dim-am);color:var(--amber-l);border-radius:var(--r2);font-family:var(--mono);font-size:10.5px;cursor:pointer">🔄 Igraj ponovo</button></div></div></div>
-<div class="nav-row"><button class="nb" onclick="sw(4)">← Drill</button><button class="nb primary" onclick="sw(6)">Kviz →</button></div>
-</div>
-<!-- TAB 5 · KVIZ -->
-<div class="layer" id="l6">
-<div class="slbl">Provjera znanja — 12 pitanja</div>
-<div style="display:flex;gap:8px;margin-bottom:14px;flex-wrap:wrap"><button class="fc-btn" onclick="shuffleQuiz()">🔀 Promiješaj</button><button class="fc-btn" onclick="restartQuiz()">🔄 Resetiraj</button></div>
-<div style="background:var(--card);border:1px solid var(--bdm);border-radius:var(--r3);padding:14px 18px;margin-bottom:16px"><div style="font-family:var(--display);font-size:9px;font-weight:600;letter-spacing:2px;color:var(--amber);text-transform:uppercase;margin-bottom:10px;display:flex;justify-content:space-between;align-items:center"><span>📈 Povijest rezultata</span><span onclick="clearHistory()" style="font-family:var(--mono);font-size:9px;color:var(--t3);cursor:pointer;padding:2px 8px;border:1px solid var(--bd);border-radius:3px">Obriši</span></div><div id="qh-body"><div id="qh-empty" style="font-family:var(--serif);font-size:12px;color:var(--t3);font-style:italic">Još nema rezultata — riješi kviz prvi put.</div></div></div>
-<div class="quiz-prog-label"><span id="quiz-prog-txt">0 / 16 odgovoreno</span></div>
-<div class="quiz-prog-bar"><div class="quiz-prog-fill" id="quiz-prog-fill" style="width:0%"></div></div>
-<div id="quiz-container"></div>
-<div class="score-box" id="score"><div class="score-num" id="snum">0/0</div><div class="score-lbl" id="slbl2">Rezultat</div><div class="score-btns"><button class="nb primary" onclick="restartQuiz()">🔄 Ponovi</button><button class="nb" id="retry-btn" onclick="startRetry()" style="display:none">🎯 Ponovi pogrešne</button></div></div>
+    <!-- FULL 4-COLUMN TABLE -->
+    <div style="overflow-x:auto;margin:14px 0" class="scroll-hint">
+    <div class="cmp" style="grid-template-columns:minmax(100px,22%) 1fr 1fr 1fr;min-width:640px">
+      <div class="cmp-cell cmp-hd">Aspekt</div><div class="cmp-cell cmp-hd">⚙️ Funkcionalizam</div><div class="cmp-cell cmp-hd">⚡ Konfliktna</div><div class="cmp-cell cmp-hd">🎭 Interakcionizam</div>
+      <div class="cmp-cell"><strong>Ključno pitanje</strong></div><div class="cmp-cell">Kako društvo <em>funkcionira</em> kao cjelina?</div><div class="cmp-cell">Tko ima <em>moć</em> i tko je potlačen?</div><div class="cmp-cell">Kako ljudi <em>stvaraju značenja</em> u interakciji?</div>
+      <div class="cmp-cell"><strong>Razina</strong></div><div class="cmp-cell"><em>Makro</em></div><div class="cmp-cell"><em>Makro</em></div><div class="cmp-cell"><em>Mikro</em></div>
+      <div class="cmp-cell"><strong>Metafora</strong></div><div class="cmp-cell">Društvo = <em>organizam</em></div><div class="cmp-cell">Društvo = <em>arena borbe</em></div><div class="cmp-cell">Društvo = <em>pozornica</em></div>
+      <div class="cmp-cell"><strong>Autori</strong></div><div class="cmp-cell"><em>Spencer, Durkheim, Parsons, Merton, Gans</em></div><div class="cmp-cell"><em>Marx, Coser</em></div><div class="cmp-cell"><em>Weber, Goffman, Mead, Cooley, Garfinkel</em></div>
+      <div class="cmp-cell"><strong>O školi</strong></div><div class="cmp-cell">Selekcija najsposobnijih, prenosi vrijednosti</div><div class="cmp-cell">Ideološki aparat države, reproducira nejednakost</div><div class="cmp-cell">Tipiziranje i etiketiranje učenika, samoispunjujuće proročanstvo</div>
+      <div class="cmp-cell"><strong>O religiji</strong></div><div class="cmp-cell">Integracija društva, socijalna kontrola</div><div class="cmp-cell">„Opijum za mase" — opravdava nejednakost</div><div class="cmp-cell">Kako vjernici pridaju značenje ritualima</div>
+      <div class="cmp-cell"><strong>O obitelji</strong></div><div class="cmp-cell">Socijalizacija, emocionalna potpora, stabilizacija ličnosti</div><div class="cmp-cell">Mjesto dominacije muškaraca, klasna borba u malom</div><div class="cmp-cell">Svakodnevna pregovaranja uloga unutar obitelji</div>
+      <div class="cmp-cell"><strong>Promjena</strong></div><div class="cmp-cell">Spora, evolucijska, za stabilnost</div><div class="cmp-cell">Sukob je motor promjene</div><div class="cmp-cell">Promjene nastaju iz interakcija</div>
+      <div class="cmp-cell"><strong>Slabost</strong></div><div class="cmp-cell">Ignorira nejednakost i sukobe</div><div class="cmp-cell">Pretjerano naglašava sukobe</div><div class="cmp-cell">Ignorira šire strukturalne sile</div>
+    </div>
+    </div>
 
-<div class="nav-row"><button class="nb" onclick="sw(5)">← Poveži</button><button class="nb primary" onclick="sw(7)">Checkpoint →</button></div>
-</div>
-<!-- TAB 6 · CHECKPOINT -->
-<div class="layer" id="l7">
-<div class="slbl">Checkpoint — označi što si svladao/la</div>
-<div class="cp-wrap">
-<div class="cp-hd"><div class="cp-title">✅ Kontrolna lista — S04</div><div style="display:flex;gap:8px;align-items:center"><button class="cp-reset" onclick="cpResetAll()">Resetiraj</button><div class="cp-pct" id="cp-pct">0%</div></div></div>
-<div class="cp-body">
-<div class="cp-item" onclick="cpToggle(this)"><div class="cp-check">✓</div><div class="cp-label">Znam 6 elemenata kulture (simboli, jezik, vrijednosti, norme, sankcije, artefakti)</div></div>
-<div class="cp-item" onclick="cpToggle(this)"><div class="cp-check">✓</div><div class="cp-label">Razumijem razliku kulturni relativizam vs etnocentrizam</div></div>
-<div class="cp-item" onclick="cpToggle(this)"><div class="cp-check">✓</div><div class="cp-label">Znam razliku subkultura vs kontrakultura (ključno: odbacuje li dominantne vrijednosti?)</div></div>
-<div class="cp-item" onclick="cpToggle(this)"><div class="cp-check">✓</div><div class="cp-label">Razumijem da devijantnost nije apsolutna</div></div>
-<div class="cp-item" onclick="cpToggle(this)"><div class="cp-check">✓</div><div class="cp-label">Znam Mertonovih 5 tipova (posebno inovacija = ✓ciljevi, ✗sredstva)</div></div>
-<div class="cp-item" onclick="cpToggle(this)"><div class="cp-check">✓</div><div class="cp-label">Razumijem etiketiranje (Becker) i primarnu/sekundarnu devijantnost (Lemert)</div></div>
-<div class="cp-item" onclick="cpToggle(this)"><div class="cp-check">✓</div><div class="cp-label">Znam razliku folkways, mores, zakoni</div></div>
-<div class="cp-item" onclick="cpToggle(this)"><div class="cp-check">✓</div><div class="cp-label">Razumijem samoispunjujuće proročanstvo u kontekstu devijantnosti</div></div>
-<div class="cp-item" onclick="cpToggle(this)"><div class="cp-check">✓</div><div class="cp-label">Znam kulturni šok i kulturnu difuziju</div></div>
-<div class="cp-item" onclick="cpToggle(this)"><div class="cp-check">✓</div><div class="cp-label">Znam razliku primarna vs sekundarna socijalizacija i njene agente</div></div>
-<div class="cp-item" onclick="cpToggle(this)"><div class="cp-check">✓</div><div class="cp-label">Razumijem što je totalna institucija (Goffman) i resocijalizacija</div></div>
-<div class="cp-item" onclick="cpToggle(this)"><div class="cp-check">✓</div><div class="cp-label">Riješio/la kviz s 80%+ točnosti</div></div>
-</div>
-<div class="cp-footer"><span class="cp-footer-txt" id="cp-footer-txt">0 / 10 završeno</span><div class="cp-bar"><div class="cp-bar-fill" id="cp-bar-fill" style="width:0%"></div></div></div>
-</div>
-<div class="nav-row"><button class="nb" onclick="sw(6)">← Kviz</button><button class="nb primary" onclick="sw(8)">Pojmovnik →</button></div>
-</div>
-<!-- TAB 7 · POJMOVNIK -->
-<div class="layer" id="l8">
-<div class="slbl">Pojmovnik — 70 ključnih sociologijskih pojmova</div>
-<div class="tags"><span class="pill p-am">70 pojmova</span><span class="pill p-ho">12 kategorija</span><span class="pill p-v">maturski vokabular</span></div>
-<div class="box-int">
-<div class="box-int-lbl">📚 Kako koristiti</div>
-<div class="box-int-txt">Svaki maturski ispit traži poznavanje definicija. Koristi <strong>pretragu</strong> (pojam, prezime sociologa, ključna riječ) ili <strong>filtere po kategoriji</strong>. Svaki pojam ima oznaku skripte (S01–S12) gdje je detaljno obrađen.</div>
-</div>
-<div class="pojm-tools">
-<div class="pojm-search-row">
-<input aria-label="Pretraži pojmove" autocomplete="off" class="pojm-search" id="pojm-search" placeholder="🔍 Pretraži pojmove (npr. otudjenost, Bourdieu, anomija, gentrifikacija...)" type="text"/>
-<button aria-label="Očisti pretragu" class="pojm-clear" onclick="pojmClear()" type="button">✕ Očisti</button>
-</div>
-<div aria-label="Filtriraj po kategoriji" class="pojm-filters" role="group">
-<button class="pojm-filter on" data-cat="all" onclick="pojmFilter('all')">Sve<span class="n">· 70</span></button>
-<button class="pojm-filter" data-cat="paradigma" onclick="pojmFilter('paradigma')">Paradigme<span class="n">· 5</span></button>
-<button class="pojm-filter" data-cat="klasici" onclick="pojmFilter('klasici')">Klasici (Marx/Weber/Durkheim)<span class="n">· 13</span></button>
-<button class="pojm-filter" data-cat="stratifikacija" onclick="pojmFilter('stratifikacija')">Stratifikacija<span class="n">· 7</span></button>
-<button class="pojm-filter" data-cat="devijantnost" onclick="pojmFilter('devijantnost')">Kultura + devijantnost<span class="n">· 6</span></button>
-<button class="pojm-filter" data-cat="socijalizacija" onclick="pojmFilter('socijalizacija')">Socijalizacija<span class="n">· 6</span></button>
-<button class="pojm-filter" data-cat="obitelj" onclick="pojmFilter('obitelj')">Obitelj i brak<span class="n">· 6</span></button>
-<button class="pojm-filter" data-cat="obrazovanje" onclick="pojmFilter('obrazovanje')">Obrazovanje<span class="n">· 4</span></button>
-<button class="pojm-filter" data-cat="religija" onclick="pojmFilter('religija')">Religija<span class="n">· 3</span></button>
-<button class="pojm-filter" data-cat="rad" onclick="pojmFilter('rad')">Rad i ekonomija<span class="n">· 5</span></button>
-<button class="pojm-filter" data-cat="urbanizam" onclick="pojmFilter('urbanizam')">Urbanizam<span class="n">· 6</span></button>
-<button class="pojm-filter" data-cat="promjene" onclick="pojmFilter('promjene')">Društvene promjene<span class="n">· 3</span></button>
-<button class="pojm-filter" data-cat="metode" onclick="pojmFilter('metode')">Metodologija<span class="n">· 6</span></button>
-</div>
-<div class="pojm-stats" id="pojm-stats">Prikazano <b>70</b> od <b>70</b> pojmova</div>
-</div>
-<div class="pojm-grid" id="pojm-grid">
-<div class="pojm" data-cat="paradigma" data-ch="S01" data-search="sociološka imaginacija millsov pojam — sposobnost povezivanja osobnih problema s širim društvenim strukturama i povijesnim procesima. mills imaginacija osobno drustveno"><div class="pojm-head"><div class="pojm-word">Sociološka imaginacija</div><span class="pojm-chip" title="Obrađeno u S01">S01</span></div><div class="pojm-def">Millsov pojam — sposobnost povezivanja osobnih problema s širim društvenim strukturama i povijesnim procesima.</div></div>
-<div class="pojm" data-cat="paradigma" data-ch="S01" data-search="funkcionalizam paradigma koja promatra društvo kao sustav međusobno povezanih dijelova, gdje svaki dio ima svoju funkciju. durkheim, parsons. durkheim parsons sustav ravnoteza"><div class="pojm-head"><div class="pojm-word">Funkcionalizam</div><span class="pojm-chip" title="Obrađeno u S01">S01</span></div><div class="pojm-def">Paradigma koja promatra društvo kao sustav međusobno povezanih dijelova, gdje svaki dio ima svoju funkciju. Durkheim, Parsons.</div></div>
-<div class="pojm" data-cat="paradigma" data-ch="S01" data-search="konfliktna perspektiva paradigma koja naglašava sukobe interesa između društvenih skupina kao motor promjene. marx, dahrendorf. marx klasna borba sukob"><div class="pojm-head"><div class="pojm-word">Konfliktna perspektiva</div><span class="pojm-chip" title="Obrađeno u S01">S01</span></div><div class="pojm-def">Paradigma koja naglašava sukobe interesa između društvenih skupina kao motor promjene. Marx, Dahrendorf.</div></div>
-<div class="pojm" data-cat="paradigma" data-ch="S01" data-search="simbolički interakcionizam mikro paradigma — ljudi djeluju na osnovu značenja koje pridaju stvarima. mead, blumer, goffman. mead blumer goffman znacenja"><div class="pojm-head"><div class="pojm-word">Simbolički interakcionizam</div><span class="pojm-chip" title="Obrađeno u S01">S01</span></div><div class="pojm-def">Mikro paradigma — ljudi djeluju na osnovu značenja koje pridaju stvarima. Mead, Blumer, Goffman.</div></div>
-<div class="pojm" data-cat="paradigma" data-ch="S01" data-search="anomija durkheimov pojam — stanje bezakonja ili slabih normi u društvu. merton kasnije primjenjuje na devijantnost. durkheim merton bezakonje norme"><div class="pojm-head"><div class="pojm-word">Anomija</div><span class="pojm-chip" title="Obrađeno u S01">S01</span></div><div class="pojm-def">Durkheimov pojam — stanje bezakonja ili slabih normi u društvu. Merton kasnije primjenjuje na devijantnost.</div></div>
-<div class="pojm" data-cat="klasici" data-ch="S01" data-search="baza i nadgradnja marxov koncept — ekonomska baza (odnosi proizvodnje) određuje nadgradnju (pravo, politiku, kulturu, religiju). marx ekonomija ideologija"><div class="pojm-head"><div class="pojm-word">Baza i nadgradnja</div><span class="pojm-chip" title="Obrađeno u S01">S01</span></div><div class="pojm-def">Marxov koncept — ekonomska baza (odnosi proizvodnje) određuje nadgradnju (pravo, politiku, kulturu, religiju).</div></div>
-<div class="pojm" data-cat="klasici" data-ch="S11" data-search="otuđenost marxov pojam — radnik u kapitalizmu otuđen od 4 stvari: procesa rada, proizvoda, drugih radnika, samog sebe. marx rad alienacija"><div class="pojm-head"><div class="pojm-word">Otuđenost</div><span class="pojm-chip" title="Obrađeno u S11">S11</span></div><div class="pojm-def">Marxov pojam — radnik u kapitalizmu otuđen od 4 stvari: procesa rada, proizvoda, drugih radnika, samog sebe.</div></div>
-<div =="" class="pojm" data-cat="klasici" data-ch="S06" data-search="klasa po sebi / za sebe marx: „klasa po sebi" djeluje="" i="" interesa="" klasna="" marx="" objektivno="" politički.="" postoji;="" sebe"="svjesna" svijest"="" svojih="" za="" „klasa=""><div class="pojm-head"><div class="pojm-word">Klasa po sebi / za sebe</div><span class="pojm-chip" title="Obrađeno u S06">S06</span></div><div class="pojm-def">Marx: „klasa po sebi" = objektivno postoji; „klasa za sebe" = svjesna svojih interesa i djeluje politički.</div></div>
-<div class="pojm" data-cat="klasici" data-ch="S10" data-search="opijum za narod marx — religija kao sredstvo kojim vladajuća klasa umiruje eksploatirane, preusmjeravajući ih na zagrobni život. marx religija klasa"><div class="pojm-head"><div class="pojm-word">Opijum za narod</div><span class="pojm-chip" title="Obrađeno u S10">S10</span></div><div class="pojm-def">Marx — religija kao sredstvo kojim vladajuća klasa umiruje eksploatirane, preusmjeravajući ih na zagrobni život.</div></div>
-<div class="pojm" data-cat="klasici" data-ch="S06" data-search="tripartitna stratifikacija weber: društvena nejednakost ima 3 dimenzije — klasa (ekonomska), status (prestiž), moć (politika). protiv marxove jednodimenzionalne klasne analize. weber klasa status moc"><div class="pojm-head"><div class="pojm-word">Tripartitna stratifikacija</div><span class="pojm-chip" title="Obrađeno u S06">S06</span></div><div class="pojm-def">Weber: društvena nejednakost ima 3 dimenzije — klasa (ekonomska), status (prestiž), moć (politika). Protiv Marxove jednodimenzionalne klasne analize.</div></div>
-<div class="pojm" data-cat="klasici" data-ch="S03" data-search="racionalizacija weberov pojam — proces u kojem racionalnost i kalkulacija zamjenjuju tradiciju i magiju u modernom društvu. weber birokracija modernost"><div class="pojm-head"><div class="pojm-word">Racionalizacija</div><span class="pojm-chip" title="Obrađeno u S03">S03</span></div><div class="pojm-def">Weberov pojam — proces u kojem racionalnost i kalkulacija zamjenjuju tradiciju i magiju u modernom društvu.</div></div>
-<div (1905).="" class="pojm" data-cat="klasici" data-ch="S10" data-search="protestantska etika weber: kalvinistička etika (poziv, štednja, rad) nehotično stvorila kapitalizam. iz „protestantska etika i duh kapitalizma" kalvin="" kapitalizam"="" weber=""><div class="pojm-head"><div class="pojm-word">Protestantska etika</div><span class="pojm-chip" title="Obrađeno u S10">S10</span></div><div class="pojm-def">Weber: kalvinistička etika (poziv, štednja, rad) nehotično stvorila kapitalizam. Iz „Protestantska etika i duh kapitalizma" (1905).</div></div>
-<div class="pojm" data-cat="klasici" data-ch="S03" data-search="birokracija weber: idealno-tipska organizacija modernog društva — hijerarhija, pravila, specijalizacija, impersonalnost. weber organizacija modernost"><div class="pojm-head"><div class="pojm-word">Birokracija</div><span class="pojm-chip" title="Obrađeno u S03">S03</span></div><div class="pojm-def">Weber: idealno-tipska organizacija modernog društva — hijerarhija, pravila, specijalizacija, impersonalnost.</div></div>
-<div birokracija,="" class="pojm" data-cat="klasici" data-ch="S01" data-search="idealni tip weberov metodološki alat — apstraktni model stvarnosti za usporedbu, ne realan opis. „čista" kapitalizam.="" metoda="" model"="" weber="" „čisti"=""><div class="pojm-head"><div class="pojm-word">Idealni tip</div><span class="pojm-chip" title="Obrađeno u S01">S01</span></div><div class="pojm-def">Weberov metodološki alat — apstraktni model stvarnosti za usporedbu, ne realan opis. „Čista" birokracija, „čisti" kapitalizam.</div></div>
-<div class="pojm" data-cat="klasici" data-ch="S03" data-search="mehanička solidarnost durkheim: integracija tradicionalnog društva — jaka kolektivna svijest, slična iskustva, malo podjele rada. durkheim tradicionalno selo"><div class="pojm-head"><div class="pojm-word">Mehanička solidarnost</div><span class="pojm-chip" title="Obrađeno u S03">S03</span></div><div class="pojm-def">Durkheim: integracija tradicionalnog društva — jaka kolektivna svijest, slična iskustva, malo podjele rada.</div></div>
-<div class="pojm" data-cat="klasici" data-ch="S03" data-search="organska solidarnost durkheim: integracija modernog društva — razvijena podjela rada, međuovisnost specijaliziranih pojedinaca. durkheim moderno podjela rada"><div class="pojm-head"><div class="pojm-word">Organska solidarnost</div><span class="pojm-chip" title="Obrađeno u S03">S03</span></div><div class="pojm-def">Durkheim: integracija modernog društva — razvijena podjela rada, međuovisnost specijaliziranih pojedinaca.</div></div>
-<div .="" class="pojm" data-cat="klasici" data-ch="S01" data-search="društvena činjenica durkheim: stvari koje postoje izvan pojedinca i prisiljavaju ga (zakon, moral, jezik). proučavaju se „kao stvari" durkheim="" metoda="" objektivno"=""><div class="pojm-head"><div class="pojm-word">Društvena činjenica</div><span class="pojm-chip" title="Obrađeno u S01">S01</span></div><div class="pojm-def">Durkheim: stvari koje postoje izvan pojedinca i prisiljavaju ga (zakon, moral, jezik). Proučavaju se „kao stvari".</div></div>
-<div class="pojm" data-cat="klasici" data-ch="S01" data-search="kolektivna svijest durkheim: zajednička vjerovanja i osjećaji članova društva. jaka u tradicionalnom, slaba u modernom. durkheim kolektivno"><div class="pojm-head"><div class="pojm-word">Kolektivna svijest</div><span class="pojm-chip" title="Obrađeno u S01">S01</span></div><div class="pojm-def">Durkheim: zajednička vjerovanja i osjećaji članova društva. Jaka u tradicionalnom, slaba u modernom.</div></div>
-<div class="pojm" data-cat="stratifikacija" data-ch="S06" data-search="stratifikacija sustavna nejednakost — raspored ljudi u hijerarhijske slojeve prema bogatstvu, statusu, moći. slojevi nejednakost hijerarhija"><div class="pojm-head"><div class="pojm-word">Stratifikacija</div><span class="pojm-chip" title="Obrađeno u S06">S06</span></div><div class="pojm-def">Sustavna nejednakost — raspored ljudi u hijerarhijske slojeve prema bogatstvu, statusu, moći.</div></div>
-<div class="pojm" data-cat="stratifikacija" data-ch="S06" data-search="socijalna pokretljivost kretanje pojedinaca i skupina između društvenih slojeva. vertikalna (gore/dolje), horizontalna (isti sloj, nova pozicija). vertikalna horizontalna mobilnost"><div class="pojm-head"><div class="pojm-word">Socijalna pokretljivost</div><span class="pojm-chip" title="Obrađeno u S06">S06</span></div><div class="pojm-def">Kretanje pojedinaca i skupina između društvenih slojeva. Vertikalna (gore/dolje), horizontalna (isti sloj, nova pozicija).</div></div>
-<div class="pojm" data-cat="stratifikacija" data-ch="S06" data-search="davis-moore teza funkcionalistička teza — nejednakost je funkcionalna jer privlači talentirane u važna, zahtjevna zanimanja (liječnike, znanstvenike). funkcionalizam nejednakost zanimanje"><div class="pojm-head"><div class="pojm-word">Davis-Moore teza</div><span class="pojm-chip" title="Obrađeno u S06">S06</span></div><div class="pojm-def">Funkcionalistička teza — nejednakost je funkcionalna jer privlači talentirane u važna, zahtjevna zanimanja (liječnike, znanstvenike).</div></div>
-<div class="pojm" data-cat="stratifikacija" data-ch="S07" data-search="apsolutno siromaštvo nedostatak osnovnih sredstava za preživljavanje — hrana, voda, smještaj. mjeri se fiksnom linijom. siromastvo prezivljavanje"><div class="pojm-head"><div class="pojm-word">Apsolutno siromaštvo</div><span class="pojm-chip" title="Obrađeno u S07">S07</span></div><div class="pojm-def">Nedostatak osnovnih sredstava za preživljavanje — hrana, voda, smještaj. Mjeri se fiksnom linijom.</div></div>
-<div class="pojm" data-cat="stratifikacija" data-ch="S07" data-search="relativno siromaštvo životni standard ispod prosjeka društva — ne nužno gladovanje, ali isključenost iz uobičajenih obrazaca. siromastvo prosjek iskljucenost"><div class="pojm-head"><div class="pojm-word">Relativno siromaštvo</div><span class="pojm-chip" title="Obrađeno u S07">S07</span></div><div class="pojm-def">Životni standard ispod prosjeka društva — ne nužno gladovanje, ali isključenost iz uobičajenih obrazaca.</div></div>
-<div class="pojm" data-cat="stratifikacija" data-ch="S07" data-search="socijalna isključenost šira od siromaštva — onemogućenost sudjelovanja u ekonomskom, političkom i društvenom životu (romi, beskućnici, invalidi). iskljucenost marginalizacija"><div class="pojm-head"><div class="pojm-word">Socijalna isključenost</div><span class="pojm-chip" title="Obrađeno u S07">S07</span></div><div class="pojm-def">Šira od siromaštva — onemogućenost sudjelovanja u ekonomskom, političkom i društvenom životu (Romi, beskućnici, invalidi).</div></div>
-<div class="pojm" data-cat="stratifikacija" data-ch="S04" data-search="kulturni kapital bourdieuov pojam — znanje, ukusi, načini ponašanja koje baština djeca srednje klase, a koji im otvaraju vrata u obrazovanju i karijeri. bourdieu obrazovanje ukus"><div class="pojm-head"><div class="pojm-word">Kulturni kapital</div><span class="pojm-chip" title="Obrađeno u S04">S04</span></div><div class="pojm-def">Bourdieuov pojam — znanje, ukusi, načini ponašanja koje baština djeca srednje klase, a koji im otvaraju vrata u obrazovanju i karijeri.</div></div>
-<div class="pojm" data-cat="devijantnost" data-ch="S04" data-search="kultura način života neke zajednice — jezik, vjerovanja, norme, vrijednosti, rituali, materijalni predmeti. vrijednosti norme jezik"><div class="pojm-head"><div class="pojm-word">Kultura</div><span class="pojm-chip" title="Obrađeno u S04">S04</span></div><div class="pojm-def">Način života neke zajednice — jezik, vjerovanja, norme, vrijednosti, rituali, materijalni predmeti.</div></div>
-<div ).="" class="pojm" data-cat="devijantnost" data-ch="S04" data-search="etnocentrizam procjena drugih kultura iz perspektive vlastite (koja se smatra „normalnom" kultura="" kulturni="" procjena"="" relativizam.="" suprotno:=""><div class="pojm-head"><div class="pojm-word">Etnocentrizam</div><span class="pojm-chip" title="Obrađeno u S04">S04</span></div><div class="pojm-def">Procjena drugih kultura iz perspektive vlastite (koja se smatra „normalnom"). Suprotno: kulturni relativizam.</div></div>
-<div class="pojm" data-cat="devijantnost" data-ch="S04" data-search="subkultura skupina unutar šire kulture s vlastitim normama, stilom, vrijednostima (hipsteri, gameri, gotharska subkultura). potkultura stilovi"><div class="pojm-head"><div class="pojm-word">Subkultura</div><span class="pojm-chip" title="Obrađeno u S04">S04</span></div><div class="pojm-def">Skupina unutar šire kulture s vlastitim normama, stilom, vrijednostima (hipsteri, gameri, gotharska subkultura).</div></div>
-<div class="pojm" data-cat="devijantnost" data-ch="S04" data-search="devijantnost ponašanje koje krši društvene norme. relativno — što je devijantno u jednom društvu može biti normalno u drugom. norme krsenje"><div class="pojm-head"><div class="pojm-word">Devijantnost</div><span class="pojm-chip" title="Obrađeno u S04">S04</span></div><div class="pojm-def">Ponašanje koje krši društvene norme. Relativno — što je devijantno u jednom društvu može biti normalno u drugom.</div></div>
-<div class="pojm" data-cat="devijantnost" data-ch="S04" data-search="mertonova tipologija 5 načina adaptacije na jaz između kulturnih ciljeva i legalnih sredstava: konformist, inovator, ritualist, povlačeni, buntovnik. merton anomija adaptacija"><div class="pojm-head"><div class="pojm-word">Mertonova tipologija</div><span class="pojm-chip" title="Obrađeno u S04">S04</span></div><div class="pojm-def">5 načina adaptacije na jaz između kulturnih ciljeva i legalnih sredstava: konformist, inovator, ritualist, povlačeni, buntovnik.</div></div>
-<div becker="" class="pojm" data-cat="devijantnost" data-ch="S04" data-search="labeling teorija becker: devijantnost nastaje kad moćniji etiketiraju (označe) ponašanje kao takvo. „outsajderi" devijantni="" etikete="" etiketu.="" kroz="" outsideri"="" postaju=""><div class="pojm-head"><div class="pojm-word">Labeling teorija</div><span class="pojm-chip" title="Obrađeno u S04">S04</span></div><div class="pojm-def">Becker: devijantnost nastaje kad moćniji etiketiraju (označe) ponašanje kao takvo. „Outsajderi" postaju devijantni kroz etiketu.</div></div>
-<div class="pojm" data-cat="socijalizacija" data-ch="S05" data-search="socijalizacija proces učenja kulture vlastitog društva — vrijednosti, norme, uloge. traje cijeli život. ucenje kultura uloge"><div class="pojm-head"><div class="pojm-word">Socijalizacija</div><span class="pojm-chip" title="Obrađeno u S05">S05</span></div><div class="pojm-def">Proces učenja kulture vlastitog društva — vrijednosti, norme, uloge. Traje cijeli život.</div></div>
-<div class="pojm" data-cat="socijalizacija" data-ch="S05" data-search="primarna socijalizacija najranija faza — u obitelji, u djetinjstvu. temeljna — oblikuje osobnost. obitelj djetinjstvo"><div class="pojm-head"><div class="pojm-word">Primarna socijalizacija</div><span class="pojm-chip" title="Obrađeno u S05">S05</span></div><div class="pojm-def">Najranija faza — u obitelji, u djetinjstvu. Temeljna — oblikuje osobnost.</div></div>
-<div class="pojm" data-cat="socijalizacija" data-ch="S05" data-search="sekundarna socijalizacija kasnija faza — u školi, s vršnjacima, na poslu, kroz medije. nadogradnja primarne. skola vrsnjaci mediji"><div class="pojm-head"><div class="pojm-word">Sekundarna socijalizacija</div><span class="pojm-chip" title="Obrađeno u S05">S05</span></div><div class="pojm-def">Kasnija faza — u školi, s vršnjacima, na poslu, kroz medije. Nadogradnja primarne.</div></div>
-<div =="" class="pojm" data-cat="socijalizacija" data-ch="S05" data-search="i i me (mead) mead: „i" društva.="" glas="" i="" identitet"="" ja,="" ja.="" kreativno="" me.="" mead="" self="" spontano,="" unutarnji="" „me"="socijalizirano"><div class="pojm-head"><div class="pojm-word">I i Me (Mead)</div><span class="pojm-chip" title="Obrađeno u S05">S05</span></div><div class="pojm-def">Mead: „I" = spontano, kreativno ja. „Me" = socijalizirano ja, unutarnji glas društva. Self = interakcija I i Me.</div></div>
-<div (javni="" (privatno="" class="pojm" data-cat="socijalizacija" data-ch="S05" data-search="goffmanova dramaturgija život kao predstava — „prednja pozornica" goffman="" i="" instagram="" instagram"="" ja).="" je="" performans)="" pozornica.="" prednja="" predstava="" „stražnja"=""><div class="pojm-head"><div class="pojm-word">Goffmanova dramaturgija</div><span class="pojm-chip" title="Obrađeno u S05">S05</span></div><div class="pojm-def">Život kao predstava — „prednja pozornica" (javni performans) i „stražnja" (privatno ja). Instagram je prednja pozornica.</div></div>
-<div .="" class="pojm" data-cat="socijalizacija" data-ch="S05" data-search="značajni drugi osobe važne za izgradnju identiteta — roditelji, prijatelji, učitelji. mead: preko njih učimo „generaliziranog drugog" identitet"="" mead="" roditelji=""><div class="pojm-head"><div class="pojm-word">Značajni drugi</div><span class="pojm-chip" title="Obrađeno u S05">S05</span></div><div class="pojm-def">Osobe važne za izgradnju identiteta — roditelji, prijatelji, učitelji. Mead: preko njih učimo „generaliziranog drugog".</div></div>
-<div class="pojm" data-cat="obitelj" data-ch="S08" data-search="nuklearna obitelj roditelji + djeca pod istim krovom. tipična za industrijska društva (parsons: funkcionalna za kapitalizam — mobilna). parsons industrijsko mala"><div class="pojm-head"><div class="pojm-word">Nuklearna obitelj</div><span class="pojm-chip" title="Obrađeno u S08">S08</span></div><div class="pojm-def">Roditelji + djeca pod istim krovom. Tipična za industrijska društva (Parsons: funkcionalna za kapitalizam — mobilna).</div></div>
-<div class="pojm" data-cat="obitelj" data-ch="S08" data-search="proširena obitelj tri ili više generacija zajedno — djedovi, roditelji, djeca, stričevi. tipična za tradicionalna društva. tradicionalno tri generacije"><div class="pojm-head"><div class="pojm-word">Proširena obitelj</div><span class="pojm-chip" title="Obrađeno u S08">S08</span></div><div class="pojm-def">Tri ili više generacija zajedno — djedovi, roditelji, djeca, stričevi. Tipična za tradicionalna društva.</div></div>
-<div class="pojm" data-cat="obitelj" data-ch="S08" data-search="monoparentalna jedan roditelj + djeca. posljedica razvoda, smrti partnera, izbora. rastući tip u modernom društvu. samohrana razvod"><div class="pojm-head"><div class="pojm-word">Monoparentalna</div><span class="pojm-chip" title="Obrađeno u S08">S08</span></div><div class="pojm-def">Jedan roditelj + djeca. Posljedica razvoda, smrti partnera, izbora. Rastući tip u modernom društvu.</div></div>
-<div class="pojm" data-cat="obitelj" data-ch="S08" data-search="parsonsove funkcije parsons: 2 ključne funkcije obitelji u modernom društvu: (1) primarna socijalizacija djece, (2) stabilizacija odraslih osobnosti. parsons funkcionalizam"><div class="pojm-head"><div class="pojm-word">Parsonsove funkcije</div><span class="pojm-chip" title="Obrađeno u S08">S08</span></div><div class="pojm-def">Parsons: 2 ključne funkcije obitelji u modernom društvu: (1) primarna socijalizacija djece, (2) stabilizacija odraslih osobnosti.</div></div>
-<div .="" class="pojm" data-cat="obitelj" data-ch="S08" data-search="čisti odnos (giddens) moderna veza temeljena na emocionalnom zadovoljstvu — traje dok oboje uživaju. suprotno tradicionalnom braku „dok smrt nas ne rastavi" giddens="" moderna="" veza"=""><div class="pojm-head"><div class="pojm-word">Čisti odnos (Giddens)</div><span class="pojm-chip" title="Obrađeno u S08">S08</span></div><div class="pojm-def">Moderna veza temeljena na emocionalnom zadovoljstvu — traje dok oboje uživaju. Suprotno tradicionalnom braku „dok smrt nas ne rastavi".</div></div>
-<div class="pojm" data-cat="obitelj" data-ch="S08" data-search="incest tabu univerzalna zabrana seksualnih odnosa između bliskih srodnika. lévi-strauss: temelj za razmjenu i savezništvo između grupa. levi-strauss zabrana"><div class="pojm-head"><div class="pojm-word">Incest tabu</div><span class="pojm-chip" title="Obrađeno u S08">S08</span></div><div class="pojm-def">Univerzalna zabrana seksualnih odnosa između bliskih srodnika. Lévi-Strauss: temelj za razmjenu i savezništvo između grupa.</div></div>
-<div class="pojm" data-cat="obrazovanje" data-ch="S09" data-search="skriveni kurikulum implicitne lekcije koje škola uči osim eksplicitnog gradiva — poslušnost, hijerarhija, natjecanje, točnost. bowles/gintis. bowles gintis poslusnost"><div class="pojm-head"><div class="pojm-word">Skriveni kurikulum</div><span class="pojm-chip" title="Obrađeno u S09">S09</span></div><div class="pojm-def">Implicitne lekcije koje škola uči osim eksplicitnog gradiva — poslušnost, hijerarhija, natjecanje, točnost. Bowles/Gintis.</div></div>
-<div class="pojm" data-cat="obrazovanje" data-ch="S09" data-search="teorija podudaranja bowles/gintis: škola odgovara potrebama kapitalizma — uči discipline, hijerarhiju, prihvaćanje autoriteta. reproducira klasne nejednakosti. bowles gintis reprodukcija"><div class="pojm-head"><div class="pojm-word">Teorija podudaranja</div><span class="pojm-chip" title="Obrađeno u S09">S09</span></div><div class="pojm-def">Bowles/Gintis: škola odgovara potrebama kapitalizma — uči discipline, hijerarhiju, prihvaćanje autoriteta. Reproducira klasne nejednakosti.</div></div>
-<div class="pojm" data-cat="obrazovanje" data-ch="S09" data-search="meritokracija ideal društva gdje uspjeh ovisi o zaslugama (talent + trud), ne porijeklu. kritičari: mit koji legitimira nejednakost. zasluge talent"><div class="pojm-head"><div class="pojm-word">Meritokracija</div><span class="pojm-chip" title="Obrađeno u S09">S09</span></div><div class="pojm-def">Ideal društva gdje uspjeh ovisi o zaslugama (talent + trud), ne porijeklu. Kritičari: mit koji legitimira nejednakost.</div></div>
-<div .="" class="pojm" data-cat="obrazovanje" data-ch="S09" data-search="deschooling (illich) illich: radikalna kritika — škole zatvaraju pamet i stvaraju ovisnost o „stručnjacima" illich="" institucija.="" kritika="" mreže"="" predlaže="" umjesto="" škole"="" „učeće=""><div class="pojm-head"><div class="pojm-word">Deschooling (Illich)</div><span class="pojm-chip" title="Obrađeno u S09">S09</span></div><div class="pojm-def">Illich: radikalna kritika — škole zatvaraju pamet i stvaraju ovisnost o „stručnjacima". Predlaže „učeće mreže" umjesto institucija.</div></div>
-<div class="pojm" data-cat="religija" data-ch="S10" data-search="sekularizacija opadanje utjecaja religije u društvu — manja vjera, manje prakse, manja uloga religije u javnom životu. zapadna europa, hrvatska. opadanje vjera"><div class="pojm-head"><div class="pojm-word">Sekularizacija</div><span class="pojm-chip" title="Obrađeno u S10">S10</span></div><div class="pojm-def">Opadanje utjecaja religije u društvu — manja vjera, manje prakse, manja uloga religije u javnom životu. Zapadna Europa, Hrvatska.</div></div>
-<div (zastava,="" bellah="" class="pojm" data-cat="religija" data-ch="S10" data-search="civilna religija bellah: „religija nacije" figure).="" himna,="" kao="" mitovi="" nacija="" predsjednici="" primjer:="" rituali,="" sad.="" simboli"="" simboli,="" zajednički="" —=""><div class="pojm-head"><div class="pojm-word">Civilna religija</div><span class="pojm-chip" title="Obrađeno u S10">S10</span></div><div class="pojm-def">Bellah: „religija nacije" — zajednički simboli, rituali, mitovi (zastava, himna, predsjednici kao figure). Primjer: SAD.</div></div>
-<div class="pojm" data-cat="religija" data-ch="S10" data-search="denominacija veća religijska skupina u pluralističkom društvu, tolerantna prema drugima. nije dominantna crkva, nije sekta. crkva sekta"><div class="pojm-head"><div class="pojm-word">Denominacija</div><span class="pojm-chip" title="Obrađeno u S10">S10</span></div><div class="pojm-def">Veća religijska skupina u pluralističkom društvu, tolerantna prema drugima. Nije dominantna crkva, nije sekta.</div></div>
-<div class="pojm" data-cat="rad" data-ch="S11" data-search="tayloristički menadžment taylor: „znanstveni menadžment" dijelove,="" kontrola"="" kontrolirati="" mjeriti="" na="" najmanje="" radnika.="" raščlaniti="" taylor="" tekuća="" vrijeme,="" vrpca="" vrpca.="" zadatak="" —=""><div class="pojm-head"><div class="pojm-word">Tayloristički menadžment</div><span class="pojm-chip" title="Obrađeno u S11">S11</span></div><div class="pojm-def">Taylor: „znanstveni menadžment" — raščlaniti zadatak na najmanje dijelove, mjeriti vrijeme, kontrolirati radnika. Tekuća vrpca.</div></div>
-<div class="pojm" data-cat="rad" data-ch="S11" data-search="fordizam proizvodni sustav henryja forda — tekuća vrpca, masovna proizvodnja, visoke plaće radnicima da kupuju vlastite proizvode. ford masovna vrpca"><div class="pojm-head"><div class="pojm-word">Fordizam</div><span class="pojm-chip" title="Obrađeno u S11">S11</span></div><div class="pojm-def">Proizvodni sustav Henryja Forda — tekuća vrpca, masovna proizvodnja, visoke plaće radnicima da kupuju vlastite proizvode.</div></div>
-<div class="pojm" data-cat="rad" data-ch="S11" data-search="postfordizam fleksibilna proizvodnja — mali šarže, personalizacija, outsourcing, prekarni rad. apple, zara, uber. fleksibilna prekarni uber"><div class="pojm-head"><div class="pojm-word">Postfordizam</div><span class="pojm-chip" title="Obrađeno u S11">S11</span></div><div class="pojm-def">Fleksibilna proizvodnja — mali šarže, personalizacija, outsourcing, prekarni rad. Apple, Zara, Uber.</div></div>
-<div class="pojm" data-cat="rad" data-ch="S11" data-search="informacijski kapitalizam castells: nova faza kapitalizma — informacija je ključni resurs, mreža ključna organizacija, digitalna podjela rada. castells informacija mreza"><div class="pojm-head"><div class="pojm-word">Informacijski kapitalizam</div><span class="pojm-chip" title="Obrađeno u S11">S11</span></div><div class="pojm-def">Castells: nova faza kapitalizma — informacija je ključni resurs, mreža ključna organizacija, digitalna podjela rada.</div></div>
-<div class="pojm" data-cat="rad" data-ch="S11" data-search="društvo rizika beck: moderno društvo proizvodi nove rizike (klima, nuklearna, genetika) koje ne možemo kontrolirati ni izračunati. beck klima rizik"><div class="pojm-head"><div class="pojm-word">Društvo rizika</div><span class="pojm-chip" title="Obrađeno u S11">S11</span></div><div class="pojm-def">Beck: moderno društvo proizvodi nove rizike (klima, nuklearna, genetika) koje ne možemo kontrolirati ni izračunati.</div></div>
-<div class="pojm" data-cat="urbanizam" data-ch="S12" data-search="urbanizacija proces porasta gradskog stanovništva i nastanka urbanog načina života. mjeri se postotkom stanovništva u gradovima. grad stanovnistvo"><div class="pojm-head"><div class="pojm-word">Urbanizacija</div><span class="pojm-chip" title="Obrađeno u S12">S12</span></div><div class="pojm-def">Proces porasta gradskog stanovništva i nastanka urbanog načina života. Mjeri se postotkom stanovništva u gradovima.</div></div>
-<div bliske="" class="pojm" data-cat="urbanizam" data-ch="S12" data-search="gemeinschaft tönnies: „zajednica" društvima.="" interakcije="" ljudske="" mala="" povjerenje,="" predmodernim="" sela.="" selo"="" temelj="" tonnies="" tradicionalne,="" u="" veze,="" zajednica="" —=""><div class="pojm-head"><div class="pojm-word">Gemeinschaft</div><span class="pojm-chip" title="Obrađeno u S12">S12</span></div><div class="pojm-def">Tönnies: „zajednica" — tradicionalne, bliske veze, povjerenje, mala sela. Temelj ljudske interakcije u predmodernim društvima.</div></div>
-<div anonimnost,="" class="pojm" data-cat="urbanizam" data-ch="S12" data-search="gesellschaft tönnies: „društvo" drustvo="" formalni="" grad"="" grad.="" g→g="modernizacija." moderni="" prijelaz="" racionalnost.="" tonnies="" ugovori,="" —=""><div class="pojm-head"><div class="pojm-word">Gesellschaft</div><span class="pojm-chip" title="Obrađeno u S12">S12</span></div><div class="pojm-def">Tönnies: „društvo" — formalni ugovori, anonimnost, racionalnost. Moderni grad. Prijelaz G→G = modernizacija.</div></div>
-<div bogati="" centar="" class="pojm" data-cat="urbanizam" data-ch="S12" data-search="gentrifikacija „urbano recikliranje" dijelove="" grada,="" istiskivanje"="" istiskuju="" obnavljaju="" se="" siromašne="" stanovnike.="" u="" vraćaju="" zapuštene="" zgrade,="" —=""><div class="pojm-head"><div class="pojm-word">Gentrifikacija</div><span class="pojm-chip" title="Obrađeno u S12">S12</span></div><div class="pojm-def">„Urbano recikliranje" — bogati se vraćaju u zapuštene dijelove grada, obnavljaju zgrade, istiskuju siromašne stanovnike.</div></div>
-<div class="pojm" data-cat="urbanizam" data-ch="S12" data-search="megalopolis neprekinuti niz povezanih gradova i naselja. tokyo-yokohama-kawasaki (38 mil), boswash (boston-washington). povezani gradovi tokyo"><div class="pojm-head"><div class="pojm-word">Megalopolis</div><span class="pojm-chip" title="Obrađeno u S12">S12</span></div><div class="pojm-def">Neprekinuti niz povezanih gradova i naselja. Tokyo-Yokohama-Kawasaki (38 mil), BosWash (Boston-Washington).</div></div>
-<div class="pojm" data-cat="urbanizam" data-ch="S12" data-search="wirthov urbanizam wirth: grad = velicina + gustoca + heterogenost → površna poznanstva, anomija, tolerancija prema različitostima. wirth anomija velicina"><div class="pojm-head"><div class="pojm-word">Wirthov urbanizam</div><span class="pojm-chip" title="Obrađeno u S12">S12</span></div><div class="pojm-def">Wirth: grad = velicina + gustoca + heterogenost → površna poznanstva, anomija, tolerancija prema različitostima.</div></div>
-<div class="pojm" data-cat="promjene" data-ch="S12" data-search="modernizacija proces epohalne promjene — prijelaz iz tradicionalnog u moderno društvo. pokrenut industrijskom i demokratskom revolucijom. moderno industrijska revolucija"><div class="pojm-head"><div class="pojm-word">Modernizacija</div><span class="pojm-chip" title="Obrađeno u S12">S12</span></div><div class="pojm-def">Proces epohalne promjene — prijelaz iz tradicionalnog u moderno društvo. Pokrenut industrijskom i demokratskom revolucijom.</div></div>
-<div class="pojm" data-cat="promjene" data-ch="S12" data-search="ogburnovo kulturno zaostajanje materijalna kultura (tehnologija) napreduje brže od nematerijalne (vrijednosti, zakoni). npr. društvene mreže prije normi. ogburn tehnologija zakoni"><div class="pojm-head"><div class="pojm-word">Ogburnovo kulturno zaostajanje</div><span class="pojm-chip" title="Obrađeno u S12">S12</span></div><div class="pojm-def">Materijalna kultura (tehnologija) napreduje brže od nematerijalne (vrijednosti, zakoni). Npr. društvene mreže prije normi.</div></div>
-<div class="pojm" data-cat="promjene" data-ch="S12" data-search="demografska tranzicija 3 faze: (1) visoki natalitet/mortalitet, (2) pad mortaliteta (eksplozija), (3) niski oba (stagnacija). hrvatska = faza 3. natalitet mortalitet faze"><div class="pojm-head"><div class="pojm-word">Demografska tranzicija</div><span class="pojm-chip" title="Obrađeno u S12">S12</span></div><div class="pojm-def">3 faze: (1) visoki natalitet/mortalitet, (2) pad mortaliteta (eksplozija), (3) niski oba (stagnacija). Hrvatska = faza 3.</div></div>
-<div class="pojm" data-cat="metode" data-ch="S02" data-search="kvantitativne metode mjere i brojevi — ankete, statistike, eksperiment. velik uzorak, generalizacija, objektivnost. anketa brojevi uzorak"><div class="pojm-head"><div class="pojm-word">Kvantitativne metode</div><span class="pojm-chip" title="Obrađeno u S02">S02</span></div><div class="pojm-def">Mjere i brojevi — ankete, statistike, eksperiment. Velik uzorak, generalizacija, objektivnost.</div></div>
-<div class="pojm" data-cat="metode" data-ch="S02" data-search="kvalitativne metode dubinsko razumijevanje — intervju, etnografija, promatranje, analiza sadržaja. mali uzorak, značenja, kontekst. intervju etnografija"><div class="pojm-head"><div class="pojm-word">Kvalitativne metode</div><span class="pojm-chip" title="Obrađeno u S02">S02</span></div><div class="pojm-def">Dubinsko razumijevanje — intervju, etnografija, promatranje, analiza sadržaja. Mali uzorak, značenja, kontekst.</div></div>
-<div class="pojm" data-cat="metode" data-ch="S02" data-search="uzorkovanje odabir dijela populacije za istraživanje. slučajni, sistematski, stratificirani. reprezentativnost = ključ generalizacije. uzorak reprezentativnost"><div class="pojm-head"><div class="pojm-word">Uzorkovanje</div><span class="pojm-chip" title="Obrađeno u S02">S02</span></div><div class="pojm-def">Odabir dijela populacije za istraživanje. Slučajni, sistematski, stratificirani. Reprezentativnost = ključ generalizacije.</div></div>
-<div .="" class="pojm" data-cat="metode" data-ch="S02" data-search="kuhnova paradigma kuhn: znanost ne napreduje linearno nego kroz revolucije — stari okvir zamjenjuje se novim (kopernik, einstein). „paradigmatski pomak" kuhn="" revolucija"=""><div class="pojm-head"><div class="pojm-word">Kuhnova paradigma</div><span class="pojm-chip" title="Obrađeno u S02">S02</span></div><div class="pojm-def">Kuhn: znanost ne napreduje linearno nego kroz revolucije — stari okvir zamjenjuje se novim (Kopernik, Einstein). „Paradigmatski pomak".</div></div>
-<div class="pojm" data-cat="metode" data-ch="S02" data-search="mertonov etos znanosti 4 norme: cudos — komunalizam, univerzalizam, dezinteresiranost, organizirani skepticizam. ideal znanstvene zajednice. merton cudos norme"><div class="pojm-head"><div class="pojm-word">Mertonov etos znanosti</div><span class="pojm-chip" title="Obrađeno u S02">S02</span></div><div class="pojm-def">4 norme: CUDOS — komunalizam, univerzalizam, dezinteresiranost, organizirani skepticizam. Ideal znanstvene zajednice.</div></div>
-<div .="" bolnica"="" class="pojm" data-cat="metode" data-ch="S02" data-search="totalna institucija (goffman) goffman: zatvor, bolnica, samostan — odsječeno mjesto gdje se život „resetira" goffman="" gubitak="" identiteta.="" pokoravanje,="" rutina,="" uniforma,="" zatvor=""><div class="pojm-head"><div class="pojm-word">Totalna institucija (Goffman)</div><span class="pojm-chip" title="Obrađeno u S02">S02</span></div><div class="pojm-def">Goffman: zatvor, bolnica, samostan — odsječeno mjesto gdje se život „resetira". Uniforma, rutina, pokoravanje, gubitak identiteta.</div></div>
-</div>
-<div class="pojm-empty" id="pojm-empty" style="display:none">Nema rezultata za tvoju pretragu. Probaj drugačije ključne riječi ili resetiraj filter.</div>
-<div class="mat-ex">
-<div class="mat-ex-hd">
-<div class="mat-ex-title">📝 Primjer 4 — Skupni zadatak</div>
-<div class="mat-ex-type">Područje 2 · Devijantnost · 2+5 boda</div>
-</div>
-<div class="mat-ex-body">
-<div class="box-int" style="margin-bottom:14px">
-<div class="box-int-lbl">📄 Polazni tekst — pažljivo pročitaj</div>
-<div class="box-int-txt" style="font-style:italic">"Howard Becker istraživao je pušače marihuane i glazbenike u jazz clubovima 1950-ih. Zaključio je da devijantnost nije inherentno svojstvo čina nego rezultat primjene etikete od strane onih koji imaju moć to učiniti. Mladić koji konzumira marihuanu nije devijantan sam po sebi — devijantan postaje tek kad ga policija uhvati, sud osudi i zajednica ga počne gledati drugačije. Jednom kad prihvati etiketu, može početi graditi identitet oko nje. Becker takve osobe naziva outsajderima — onima koje su drugi definirali kao devijantne."</div>
-</div>
-<div class="box-tip" style="margin:10px 0"><div class="bt-ico">💡</div><div class="bt-body"><div class="bt-title">Kako riješiti skupni zadatak</div><div class="bt-txt">Čitaj tekst pažljivo — odgovori dolaze IZ TEKSTA ili kombinacijom teksta i znanja. Produženi odgovor (zadatak 5) = <strong>navedi + objasni</strong>. Sam naziv bez objašnjenja = 0 bodova za produženi.</div></div></div>
-<div class="mat-ex-q">Becker · Labeling teorija · Pitanja uz polazni tekst:</div>
-<div style="margin:10px 0;font-family:var(--serif);font-size:13px;color:var(--t2)">
-<p style="margin:6px 0"><strong>1.</strong> Koji je Beckerov pojam za osobe koje su drugi definirali kao devijantne?</p>
-<p style="margin:6px 0"><strong>2.</strong> Prema Beckeru, tko ima moć definirati što je devijantno?</p>
-<p style="margin:6px 0"><strong>3.</strong> Objasnite što je "sekundarna devijantnost" u kontekstu labeling teorije.</p>
-<p style="margin:6px 0"><strong>4.</strong> Iz koje sociološke paradigme dolazi Beckerova teorija?</p>
-<p style="margin:6px 0"><strong>5. (produženi — 2 boda)</strong> Na temelju teksta i znanja iz sociologije, objasnite zašto Beckerova teorija kritizira funkcionalistički i marksistički pristup devijantnosti. Navedite po jednu kritiku svakog pristupa. (2 boda)</p>
-</div>
-<button class="mat-ex-reveal" onclick="this.style.display='none';document.getElementById('skupni-s04-ans').classList.add('show')">Prikaži model odgovore →</button>
-<div class="mat-ex-analysis" id="skupni-s04-ans">
-<div class="mat-ex-analysis-title">Model odgovori:</div>
-<div class="mat-ex-analysis-txt">
-<p><strong>1.</strong> Outsajderi (outsiders).</p>
-<p><strong>2.</strong> Moćniji akteri — policija, sud, zajednica, institucije koje imaju autoritet primjenjivati etikete.</p>
-<p><strong>3.</strong> Sekundarna devijantnost = devijantno ponašanje koje nastaje KAO POSLJEDICA etikete. Osoba koja prihvati etiketu (npr. "kriminalac") počinje graditi identitet oko nje i ponaša se u skladu s njom → etiketa postaje samoispunjujuće proročanstvo.</p>
-<p><strong>4.</strong> Simbolički interakcionizam — fokus je na značenjima koja akteri pridaju situacijama i na interakciji između označitelja (institucije) i označenog (devijantna osoba).</p>
-<p><strong>5 (produženi — 2 boda).</strong> Kritika funkcionalizma: funkcionalisti (Durkheim, Merton) objašnjavaju devijantnost kao posljedicu slabih normi (anomija) ili pritiska sustava — ali zanemaruju ulogu moći u definiranju što je devijantno. Kritika marksizma: marksisti naglašavaju da zakoni štite interese vladajuće klase — ali i dalje polaze od toga da je neko ponašanje objektivno devijantno. Becker: devijantnost je uvijek relativna i konstruirana — ovisi o tome tko ima moć etiketirati. Za 2 boda: (1) kritika funkcionalizma + (2) kritika marksizma, obje vezane uz problem etikete.</p>
-</div>
-</div>
-</div>
-</div>
+    <div class="box-tip"><div class="bt-ico">💡</div><div class="bt-body"><div class="bt-title">Maturski trick — prepoznaj po ključnim riječima</div><div class="bt-txt"><strong>Funkcionalizam:</strong> „sustav", „funkcija", „stabilnost", „konsenzus", „integracija" → odgovor je funkcionalizam.<br><strong>Konfliktna:</strong> „moć", „nejednakost", „sukob", „eksploatacija", „klasa" → konfliktna perspektiva.<br><strong>Interakcionizam:</strong> „značenje", „interakcija", „svakodnevica", „interpretacija", „simboli" → interakcionistička.</div></div></div>
 
-<div class="nav-row"><button class="nb" onclick="sw(7)">← Checkpoint</button><button class="nb" onclick="goSoc(5)">S05 →</button></div>
-</div>
+    
+
+    <div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">02 · Kako 3 perspektive gledaju kulturu i devijantnost</div><div class="sec-line"></div></div>
+    <div class="prose">Devijantnost je <strong>najdraža tema maturske sociologije</strong> — svaka perspektiva je objašnjava radikalno drugačije.</div>
+
+    <div style="overflow-x:auto;margin:14px 0" class="scroll-hint">
+    <div class="cmp" style="grid-template-columns:minmax(100px,22%) 1fr 1fr 1fr;min-width:640px">
+      <div class="cmp-cell cmp-hd">Aspekt</div>
+      <div class="cmp-cell cmp-hd">⚙️ Funkcionalizam</div>
+      <div class="cmp-cell cmp-hd">⚡ Konfliktna</div>
+      <div class="cmp-cell cmp-hd">🎭 Interakcionizam</div>
+
+      <div class="cmp-cell"><strong>Kako gledaju</strong></div>
+      <div class="cmp-cell">Devijantnost je <em>funkcionalna</em> — pomaže jačati norme (Durkheim). Anomija kad se norme raspadaju.</div>
+      <div class="cmp-cell">Devijantnost = ono što moćnici etiketiraju kao takvo. Zakoni štite bogate (klasna pravda).</div>
+      <div class="cmp-cell">Devijantnost nije u činu, nego u <em>etiketi</em> — Beckerova labeling teorija, Goffmanova stigma.</div>
+
+      <div class="cmp-cell"><strong>Ključni autori</strong></div>
+      <div class="cmp-cell"><em>Durkheim, Merton (anomija, tipologija)</em></div>
+      <div class="cmp-cell"><em>Marxisti, Quinney, kritička kriminologija</em></div>
+      <div class="cmp-cell"><em>Becker ("Outsiders"), Goffman ("Stigma"), Lemert</em></div>
+    </div>
+    </div>
+
+    <div class="box-tip"><div class="bt-ico">💡</div><div class="bt-body"><div class="bt-title">Maturski trick za prepoznavanje</div><div class="bt-txt"><strong>Funk:</strong> „anomija", „funkcija devijantnosti", „jačanje normi" → Durkheim/Merton.<br><strong>Konflikt:</strong> „ko definira zločin", „klasna pravda" → marksisti.<br><strong>Inter:</strong> „etiketa", „stigma", „sekundarna devijantnost" → Becker.</div></div></div>
+
+    <div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">03 · Maturski primjer</div><div class="sec-line"></div></div>
+    <div class="mat-ex">
+      <div class="mat-ex-hd"><div class="mat-ex-title">📝 Primjer — prepoznaj perspektivu</div><div class="mat-ex-type">S04 perspektiva · 1 bod</div></div>
+      <div class="mat-ex-body">
+        <div class="mat-ex-q">Mladić počini manji prekršaj, policija ga označi „problematičnim", počne se družiti s drugim označenim mladima, eskalira u ozbiljnu devijantnost. Koja teorija?</div>
+        <button class="mat-ex-reveal" onclick="this.style.display='none';document.getElementById('persp-s04-mat').classList.add('show')">Prikaži odgovor →</button>
+        <div class="mat-ex-analysis" id="persp-s04-mat"><div class="mat-ex-analysis-title">Odgovor:</div><div class="mat-ex-analysis-txt">Interakcionizam (labeling) — Beckerova teorija. Sekundarna devijantnost: etiketa stvara devijantni identitet.</div></div>
+      </div>
+    </div>
+
+
+    <!-- Discere CTA -->
+    <div class="discere-mini">
+      <div style="width:24px;height:24px;border-radius:6px;background:linear-gradient(135deg,#DAA520,#f5d170);display:flex;align-items:center;justify-content:center;font-family:var(--display);font-size:12px;font-weight:900;color:#120900;flex-shrink:0">D</div>
+      <span><strong>Discere:</strong> Vježbaj prepoznavanje perspektiva na pravim maturskim zadacima</span>
+      <a href="/discere/sociologija" target="_blank" rel="noopener">Otvori →</a>
+    </div>
+
+    <div class="nav-row"><button class="nb" onclick="sw(0)">← Gradivo</button><button class="nb primary" onclick="sw(2)">Scenariji →</button></div>
+  </div>
+
+  <div class="layer" id="l2">
+    <div class="slbl">Primijeni na primjer — maturski format</div>
+    <div class="scn-prog"><div class="scn-prog-fill" id="scn-prog-fill" style="width:0%"></div></div>
+    <div class="prose">Na pravoj maturi dobiješ <strong>situaciju iz života</strong> i moraš prepoznati pojam. Evo 8 treninga:</div>
+    <div class="mat-ex"><div class="mat-ex-hd"><div class="mat-ex-title">🔍 Scenarij</div><div class="mat-ex-type" id="scn-counter">1 / 8</div></div><div class="mat-ex-body"><div id="scn-text" style="font-family:var(--serif);font-size:14.5px;color:var(--t1);line-height:1.8;margin-bottom:16px;padding:14px;background:rgba(218,165,32,.04);border-radius:var(--r2);border-left:3px solid var(--amber)"></div><div id="scn-q" class="mat-ex-q"></div><div id="scn-opts" class="sc-opts"></div><div id="scn-fb" class="sc-fb"></div><div style="text-align:center;margin-top:14px"><button id="scn-next" onclick="scnNext()" class="mat-ex-reveal" style="display:none">Sljedeći scenarij →</button></div><div id="scn-score" style="display:none"></div></div></div>
+    <div class="discere-mini"><div style="width:24px;height:24px;border-radius:6px;background:linear-gradient(135deg,#DAA520,#f5d170);display:flex;align-items:center;justify-content:center;font-family:var(--display);font-size:12px;font-weight:900;color:#120900;flex-shrink:0">D</div><span><strong>Discere:</strong> Vježbaj s pravim maturalnim scenarijima</span><a href="/discere/sociologija" target="_blank" rel="noopener">Otvori →</a></div>
+    <div class="nav-row"><button class="nb" onclick="sw(1)">← Perspektive</button><button class="nb primary" onclick="sw(3)">Kartice →</button></div>
+  </div>
+
+  <!-- TAB 2 · FLASHCARDS -->
+  <div class="layer" id="l3">
+    <div class="slbl">Flip kartice — s praćenjem znanja</div>
+    <div class="fc-controls"><button class="fc-btn" onclick="fcShuffle()">🔀 Promiješaj</button><button class="fc-btn" onclick="fcReset()">🔄 Resetiraj</button><button class="fc-btn" onclick="fcShowAll()">👁 Pokaži sve</button><div class="fc-stats"><span class="fc-knew" id="fc-knew-n">0</span> znao <span class="fc-didnt" id="fc-didnt-n">0</span> ne znam <span style="color:var(--t3)" id="fc-remaining">/ 16</span></div></div>
+    <div class="fc-grid" id="fc-container"></div>
+    <div class="fc-done" id="fc-done"><div class="fc-done-num" id="fc-done-num">0/0</div><div class="fc-done-txt" id="fc-done-txt">Rezultat</div><div style="margin-top:12px"><button class="fc-btn" onclick="fcReset()" style="padding:8px 20px">🔄 Ponovi neznane</button></div></div>
+    <div class="nav-row"><button class="nb" onclick="sw(2)">← Scenariji</button><button class="nb primary" onclick="sw(4)">Drill →</button></div>
+  </div>
+
+  <!-- TAB 3 · DRILL -->
+  <div class="layer" id="l4">
+    <div class="slbl">Speed drill — odgovori brzo</div>
+    <div class="drill-wrap">
+      <div class="drill-hd"><div class="drill-lvl">⚡ KULTURA DRILL</div><div style="display:flex;gap:12px;align-items:center"><div class="drill-timer" id="drill-timer">0:00</div><span class="drill-wrong-badge" id="drill-wrong-badge" style="display:none">0 ✗</span><div id="drill-prog">1 / 18</div></div></div>
+      <div class="drill-body"><div class="drill-q" id="drill-q">Učitavanje...</div><div id="drill-fb" class="drill-fb"></div><div class="drill-opts" id="drill-opts"></div><button class="drill-next" id="drill-next" onclick="drillNext()">Sljedeće →</button></div>
+      <div class="drill-bar"><div class="drill-bar-fill" id="drill-fill" style="width:0%"></div></div>
+      <div class="drill-best" id="drill-best"></div>
+      <div style="text-align:center"><button class="drill-retry-wrong" id="drill-retry-wrong" onclick="drillRetryWrong()">🎯 Ponovi pogrešne</button></div>
+    </div>
+    <div class="nav-row"><button class="nb" onclick="sw(3)">← Kartice</button><button class="nb primary" onclick="sw(5)">Poveži →</button></div>
+  </div>
+
+  <!-- TAB 4 · POVEŽI -->
+  <div class="layer" id="l5">
+    <div class="slbl">Poveži pojam s definicijom</div>
+    <div class="mg-diff"><span class="mg-diff-lbl">Težina:</span><button class="mg-diff-btn" id="md-4" onclick="setMatchDiff(4)">Lako (4)</button><button class="mg-diff-btn active" id="md-6" onclick="setMatchDiff(6)">Srednje (6)</button><button class="mg-diff-btn" id="md-8" onclick="setMatchDiff(8)">Teško (8)</button></div>
+    <div style="background:var(--card);border:1px solid var(--bdm);border-radius:var(--r4);overflow:hidden;margin:16px 0"><div style="padding:13px 18px;border-bottom:1px solid var(--bd);display:flex;align-items:center;justify-content:space-between"><div style="font-family:var(--display);font-size:9px;font-weight:600;letter-spacing:2px;color:var(--amber);text-transform:uppercase">🎯 Poveži — <span id="mg-count">6</span> parova</div><div style="display:flex;align-items:center;gap:8px"><span class="match-timer" id="match-timer">0:00</span><div style="font-family:var(--mono);font-size:10.5px;color:var(--amber-l);font-weight:700" id="mg-sc">0 / 6</div></div></div><div style="padding:18px"><div class="mg-cols"><div><div style="font-family:var(--mono);font-size:9px;color:var(--t3);letter-spacing:1.5px;text-transform:uppercase;margin-bottom:8px;padding-bottom:6px;border-bottom:1px solid var(--bd)">Pojam</div><div id="mg-left"></div></div><div><div style="font-family:var(--mono);font-size:9px;color:var(--t3);letter-spacing:1.5px;text-transform:uppercase;margin-bottom:8px;padding-bottom:6px;border-bottom:1px solid var(--bd)">Definicija</div><div id="mg-right"></div></div></div><div style="text-align:center;font-family:var(--serif);font-size:13px;color:var(--t2);margin-top:14px;min-height:22px" id="mg-fb">Klikni pojam, pa definiciju.</div><div style="text-align:center"><button id="mg-reset" onclick="matchReset()" style="display:none;margin:10px auto 0;padding:7px 18px;border:1px solid var(--bd-am);background:var(--dim-am);color:var(--amber-l);border-radius:var(--r2);font-family:var(--mono);font-size:10.5px;cursor:pointer">🔄 Igraj ponovo</button></div></div></div>
+    <div class="nav-row"><button class="nb" onclick="sw(4)">← Drill</button><button class="nb primary" onclick="sw(6)">Kviz →</button></div>
+  </div>
+
+  <!-- TAB 5 · KVIZ -->
+  <div class="layer" id="l6">
+    <div class="slbl">Provjera znanja — 12 pitanja</div>
+    <div style="display:flex;gap:8px;margin-bottom:14px;flex-wrap:wrap"><button class="fc-btn" onclick="shuffleQuiz()">🔀 Promiješaj</button><button class="fc-btn" onclick="restartQuiz()">🔄 Resetiraj</button></div>
+    <div style="background:var(--card);border:1px solid var(--bdm);border-radius:var(--r3);padding:14px 18px;margin-bottom:16px"><div style="font-family:var(--display);font-size:9px;font-weight:600;letter-spacing:2px;color:var(--amber);text-transform:uppercase;margin-bottom:10px;display:flex;justify-content:space-between;align-items:center"><span>📈 Povijest rezultata</span><span onclick="clearHistory()" style="font-family:var(--mono);font-size:9px;color:var(--t3);cursor:pointer;padding:2px 8px;border:1px solid var(--bd);border-radius:3px">Obriši</span></div><div id="qh-body"><div style="font-family:var(--serif);font-size:12px;color:var(--t3);font-style:italic" id="qh-empty">Još nema rezultata — riješi kviz prvi put.</div></div></div>
+    <div class="quiz-prog-label"><span id="quiz-prog-txt">0 / 16 odgovoreno</span></div>
+    <div class="quiz-prog-bar"><div class="quiz-prog-fill" id="quiz-prog-fill" style="width:0%"></div></div>
+    <div id="quiz-container"></div>
+    <div class="score-box" id="score"><div class="score-num" id="snum">0/0</div><div class="score-lbl" id="slbl2">Rezultat</div><div class="score-btns"><button class="nb primary" onclick="restartQuiz()">🔄 Ponovi</button><button class="nb" id="retry-btn" onclick="startRetry()" style="display:none">🎯 Ponovi pogrešne</button></div></div>
+    <div class="discere-mini"><div style="width:24px;height:24px;border-radius:6px;background:linear-gradient(135deg,#DAA520,#f5d170);display:flex;align-items:center;justify-content:center;font-family:var(--display);font-size:12px;font-weight:900;color:#120900;flex-shrink:0">D</div><span>Više zadataka? <strong>Discere</strong> ima sve o kulturi i devijantnosti.</span><a href="/discere/sociologija" target="_blank" rel="noopener">Otvori →</a></div>
+    <div class="nav-row"><button class="nb" onclick="sw(5)">← Poveži</button><button class="nb primary" onclick="sw(7)">Checkpoint →</button></div>
+  </div>
+
+  <!-- TAB 6 · CHECKPOINT -->
+  <div class="layer" id="l7">
+    <div class="slbl">Checkpoint — označi što si svladao/la</div>
+    <div class="cp-wrap">
+      <div class="cp-hd"><div class="cp-title">✅ Kontrolna lista — S04</div><div style="display:flex;gap:8px;align-items:center"><button class="cp-reset" onclick="cpResetAll()">Resetiraj</button><div class="cp-pct" id="cp-pct">0%</div></div></div>
+      <div class="cp-body">
+        <div class="cp-item" onclick="cpToggle(this)"><div class="cp-check">✓</div><div class="cp-label">Znam 6 elemenata kulture (simboli, jezik, vrijednosti, norme, sankcije, artefakti)</div></div>
+        <div class="cp-item" onclick="cpToggle(this)"><div class="cp-check">✓</div><div class="cp-label">Razumijem razliku kulturni relativizam vs etnocentrizam</div></div>
+        <div class="cp-item" onclick="cpToggle(this)"><div class="cp-check">✓</div><div class="cp-label">Znam razliku subkultura vs kontrakultura (ključno: odbacuje li dominantne vrijednosti?)</div></div>
+        <div class="cp-item" onclick="cpToggle(this)"><div class="cp-check">✓</div><div class="cp-label">Razumijem da devijantnost nije apsolutna</div></div>
+        <div class="cp-item" onclick="cpToggle(this)"><div class="cp-check">✓</div><div class="cp-label">Znam Mertonovih 5 tipova (posebno inovacija = ✓ciljevi, ✗sredstva)</div></div>
+        <div class="cp-item" onclick="cpToggle(this)"><div class="cp-check">✓</div><div class="cp-label">Razumijem etiketiranje (Becker) i primarnu/sekundarnu devijantnost (Lemert)</div></div>
+        <div class="cp-item" onclick="cpToggle(this)"><div class="cp-check">✓</div><div class="cp-label">Znam razliku folkways, mores, zakoni</div></div>
+        <div class="cp-item" onclick="cpToggle(this)"><div class="cp-check">✓</div><div class="cp-label">Razumijem samoispunjujuće proročanstvo u kontekstu devijantnosti</div></div>
+        <div class="cp-item" onclick="cpToggle(this)"><div class="cp-check">✓</div><div class="cp-label">Znam kulturni šok i kulturnu difuziju</div></div>
+        <div class="cp-item" onclick="cpToggle(this)"><div class="cp-check">✓</div><div class="cp-label">Znam razliku primarna vs sekundarna socijalizacija i njene agente</div></div>
+        <div class="cp-item" onclick="cpToggle(this)"><div class="cp-check">✓</div><div class="cp-label">Razumijem što je totalna institucija (Goffman) i resocijalizacija</div></div>
+        <div class="cp-item" onclick="cpToggle(this)"><div class="cp-check">✓</div><div class="cp-label">Riješio/la kviz s 80%+ točnosti</div></div>
+      </div>
+      <div class="cp-footer"><span class="cp-footer-txt" id="cp-footer-txt">0 / 10 završeno</span><div class="cp-bar"><div class="cp-bar-fill" id="cp-bar-fill" style="width:0%"></div></div></div>
+    </div>
+    <div class="nav-row"><button class="nb" onclick="sw(6)">← Kviz</button><button class="nb primary" onclick="sw(8)">Pojmovnik →</button></div>
+  </div>
+
+  <!-- TAB 7 · POJMOVNIK -->
+  <div class="layer" id="l8">
+    <div class="slbl">Pojmovnik — 70 ključnih sociologijskih pojmova</div>
+    <div class="tags"><span class="pill p-am">70 pojmova</span><span class="pill p-ho">12 kategorija</span><span class="pill p-v">maturski vokabular</span></div>
+
+    <div class="box-int">
+      <div class="box-int-lbl">📚 Kako koristiti</div>
+      <div class="box-int-txt">Svaki maturski ispit traži poznavanje definicija. Koristi <strong>pretragu</strong> (pojam, prezime sociologa, ključna riječ) ili <strong>filtere po kategoriji</strong>. Svaki pojam ima oznaku skripte (S01–S12) gdje je detaljno obrađen.</div>
+    </div>
+
+    <div class="pojm-tools">
+      <div class="pojm-search-row">
+        <input type="text" id="pojm-search" class="pojm-search" placeholder="🔍 Pretraži pojmove (npr. otudjenost, Bourdieu, anomija, gentrifikacija...)" aria-label="Pretraži pojmove" autocomplete="off">
+        <button type="button" class="pojm-clear" onclick="pojmClear()" aria-label="Očisti pretragu">✕ Očisti</button>
+      </div>
+      <div class="pojm-filters" role="group" aria-label="Filtriraj po kategoriji">
+        <button class="pojm-filter on" data-cat="all" onclick="pojmFilter('all')">Sve<span class="n">· 70</span></button>
+        <button class="pojm-filter" data-cat="paradigma" onclick="pojmFilter('paradigma')">Paradigme<span class="n">· 5</span></button>
+        <button class="pojm-filter" data-cat="klasici" onclick="pojmFilter('klasici')">Klasici (Marx/Weber/Durkheim)<span class="n">· 13</span></button>
+        <button class="pojm-filter" data-cat="stratifikacija" onclick="pojmFilter('stratifikacija')">Stratifikacija<span class="n">· 7</span></button>
+        <button class="pojm-filter" data-cat="devijantnost" onclick="pojmFilter('devijantnost')">Kultura + devijantnost<span class="n">· 6</span></button>
+        <button class="pojm-filter" data-cat="socijalizacija" onclick="pojmFilter('socijalizacija')">Socijalizacija<span class="n">· 6</span></button>
+        <button class="pojm-filter" data-cat="obitelj" onclick="pojmFilter('obitelj')">Obitelj i brak<span class="n">· 6</span></button>
+        <button class="pojm-filter" data-cat="obrazovanje" onclick="pojmFilter('obrazovanje')">Obrazovanje<span class="n">· 4</span></button>
+        <button class="pojm-filter" data-cat="religija" onclick="pojmFilter('religija')">Religija<span class="n">· 3</span></button>
+        <button class="pojm-filter" data-cat="rad" onclick="pojmFilter('rad')">Rad i ekonomija<span class="n">· 5</span></button>
+        <button class="pojm-filter" data-cat="urbanizam" onclick="pojmFilter('urbanizam')">Urbanizam<span class="n">· 6</span></button>
+        <button class="pojm-filter" data-cat="promjene" onclick="pojmFilter('promjene')">Društvene promjene<span class="n">· 3</span></button>
+        <button class="pojm-filter" data-cat="metode" onclick="pojmFilter('metode')">Metodologija<span class="n">· 6</span></button>
+      </div>
+      <div class="pojm-stats" id="pojm-stats">Prikazano <b>70</b> od <b>70</b> pojmova</div>
+    </div>
+
+    <div class="pojm-grid" id="pojm-grid">
+      <div class="pojm" data-cat="paradigma" data-ch="S01" data-search="sociološka imaginacija millsov pojam — sposobnost povezivanja osobnih problema s širim društvenim strukturama i povijesnim procesima. mills imaginacija osobno drustveno"><div class="pojm-head"><div class="pojm-word">Sociološka imaginacija</div><span class="pojm-chip" title="Obrađeno u S01">S01</span></div><div class="pojm-def">Millsov pojam — sposobnost povezivanja osobnih problema s širim društvenim strukturama i povijesnim procesima.</div></div>
+      <div class="pojm" data-cat="paradigma" data-ch="S01" data-search="funkcionalizam paradigma koja promatra društvo kao sustav međusobno povezanih dijelova, gdje svaki dio ima svoju funkciju. durkheim, parsons. durkheim parsons sustav ravnoteza"><div class="pojm-head"><div class="pojm-word">Funkcionalizam</div><span class="pojm-chip" title="Obrađeno u S01">S01</span></div><div class="pojm-def">Paradigma koja promatra društvo kao sustav međusobno povezanih dijelova, gdje svaki dio ima svoju funkciju. Durkheim, Parsons.</div></div>
+      <div class="pojm" data-cat="paradigma" data-ch="S01" data-search="konfliktna perspektiva paradigma koja naglašava sukobe interesa između društvenih skupina kao motor promjene. marx, dahrendorf. marx klasna borba sukob"><div class="pojm-head"><div class="pojm-word">Konfliktna perspektiva</div><span class="pojm-chip" title="Obrađeno u S01">S01</span></div><div class="pojm-def">Paradigma koja naglašava sukobe interesa između društvenih skupina kao motor promjene. Marx, Dahrendorf.</div></div>
+      <div class="pojm" data-cat="paradigma" data-ch="S01" data-search="simbolički interakcionizam mikro paradigma — ljudi djeluju na osnovu značenja koje pridaju stvarima. mead, blumer, goffman. mead blumer goffman znacenja"><div class="pojm-head"><div class="pojm-word">Simbolički interakcionizam</div><span class="pojm-chip" title="Obrađeno u S01">S01</span></div><div class="pojm-def">Mikro paradigma — ljudi djeluju na osnovu značenja koje pridaju stvarima. Mead, Blumer, Goffman.</div></div>
+      <div class="pojm" data-cat="paradigma" data-ch="S01" data-search="anomija durkheimov pojam — stanje bezakonja ili slabih normi u društvu. merton kasnije primjenjuje na devijantnost. durkheim merton bezakonje norme"><div class="pojm-head"><div class="pojm-word">Anomija</div><span class="pojm-chip" title="Obrađeno u S01">S01</span></div><div class="pojm-def">Durkheimov pojam — stanje bezakonja ili slabih normi u društvu. Merton kasnije primjenjuje na devijantnost.</div></div>
+      <div class="pojm" data-cat="klasici" data-ch="S01" data-search="baza i nadgradnja marxov koncept — ekonomska baza (odnosi proizvodnje) određuje nadgradnju (pravo, politiku, kulturu, religiju). marx ekonomija ideologija"><div class="pojm-head"><div class="pojm-word">Baza i nadgradnja</div><span class="pojm-chip" title="Obrađeno u S01">S01</span></div><div class="pojm-def">Marxov koncept — ekonomska baza (odnosi proizvodnje) određuje nadgradnju (pravo, politiku, kulturu, religiju).</div></div>
+      <div class="pojm" data-cat="klasici" data-ch="S11" data-search="otuđenost marxov pojam — radnik u kapitalizmu otuđen od 4 stvari: procesa rada, proizvoda, drugih radnika, samog sebe. marx rad alienacija"><div class="pojm-head"><div class="pojm-word">Otuđenost</div><span class="pojm-chip" title="Obrađeno u S11">S11</span></div><div class="pojm-def">Marxov pojam — radnik u kapitalizmu otuđen od 4 stvari: procesa rada, proizvoda, drugih radnika, samog sebe.</div></div>
+      <div class="pojm" data-cat="klasici" data-ch="S06" data-search="klasa po sebi / za sebe marx: „klasa po sebi" = objektivno postoji; „klasa za sebe" = svjesna svojih interesa i djeluje politički. marx klasna svijest"><div class="pojm-head"><div class="pojm-word">Klasa po sebi / za sebe</div><span class="pojm-chip" title="Obrađeno u S06">S06</span></div><div class="pojm-def">Marx: „klasa po sebi" = objektivno postoji; „klasa za sebe" = svjesna svojih interesa i djeluje politički.</div></div>
+      <div class="pojm" data-cat="klasici" data-ch="S10" data-search="opijum za narod marx — religija kao sredstvo kojim vladajuća klasa umiruje eksploatirane, preusmjeravajući ih na zagrobni život. marx religija klasa"><div class="pojm-head"><div class="pojm-word">Opijum za narod</div><span class="pojm-chip" title="Obrađeno u S10">S10</span></div><div class="pojm-def">Marx — religija kao sredstvo kojim vladajuća klasa umiruje eksploatirane, preusmjeravajući ih na zagrobni život.</div></div>
+      <div class="pojm" data-cat="klasici" data-ch="S06" data-search="tripartitna stratifikacija weber: društvena nejednakost ima 3 dimenzije — klasa (ekonomska), status (prestiž), moć (politika). protiv marxove jednodimenzionalne klasne analize. weber klasa status moc"><div class="pojm-head"><div class="pojm-word">Tripartitna stratifikacija</div><span class="pojm-chip" title="Obrađeno u S06">S06</span></div><div class="pojm-def">Weber: društvena nejednakost ima 3 dimenzije — klasa (ekonomska), status (prestiž), moć (politika). Protiv Marxove jednodimenzionalne klasne analize.</div></div>
+      <div class="pojm" data-cat="klasici" data-ch="S03" data-search="racionalizacija weberov pojam — proces u kojem racionalnost i kalkulacija zamjenjuju tradiciju i magiju u modernom društvu. weber birokracija modernost"><div class="pojm-head"><div class="pojm-word">Racionalizacija</div><span class="pojm-chip" title="Obrađeno u S03">S03</span></div><div class="pojm-def">Weberov pojam — proces u kojem racionalnost i kalkulacija zamjenjuju tradiciju i magiju u modernom društvu.</div></div>
+      <div class="pojm" data-cat="klasici" data-ch="S10" data-search="protestantska etika weber: kalvinistička etika (poziv, štednja, rad) nehotično stvorila kapitalizam. iz „protestantska etika i duh kapitalizma" (1905). weber kalvin kapitalizam"><div class="pojm-head"><div class="pojm-word">Protestantska etika</div><span class="pojm-chip" title="Obrađeno u S10">S10</span></div><div class="pojm-def">Weber: kalvinistička etika (poziv, štednja, rad) nehotično stvorila kapitalizam. Iz „Protestantska etika i duh kapitalizma" (1905).</div></div>
+      <div class="pojm" data-cat="klasici" data-ch="S03" data-search="birokracija weber: idealno-tipska organizacija modernog društva — hijerarhija, pravila, specijalizacija, impersonalnost. weber organizacija modernost"><div class="pojm-head"><div class="pojm-word">Birokracija</div><span class="pojm-chip" title="Obrađeno u S03">S03</span></div><div class="pojm-def">Weber: idealno-tipska organizacija modernog društva — hijerarhija, pravila, specijalizacija, impersonalnost.</div></div>
+      <div class="pojm" data-cat="klasici" data-ch="S01" data-search="idealni tip weberov metodološki alat — apstraktni model stvarnosti za usporedbu, ne realan opis. „čista" birokracija, „čisti" kapitalizam. weber metoda model"><div class="pojm-head"><div class="pojm-word">Idealni tip</div><span class="pojm-chip" title="Obrađeno u S01">S01</span></div><div class="pojm-def">Weberov metodološki alat — apstraktni model stvarnosti za usporedbu, ne realan opis. „Čista" birokracija, „čisti" kapitalizam.</div></div>
+      <div class="pojm" data-cat="klasici" data-ch="S03" data-search="mehanička solidarnost durkheim: integracija tradicionalnog društva — jaka kolektivna svijest, slična iskustva, malo podjele rada. durkheim tradicionalno selo"><div class="pojm-head"><div class="pojm-word">Mehanička solidarnost</div><span class="pojm-chip" title="Obrađeno u S03">S03</span></div><div class="pojm-def">Durkheim: integracija tradicionalnog društva — jaka kolektivna svijest, slična iskustva, malo podjele rada.</div></div>
+      <div class="pojm" data-cat="klasici" data-ch="S03" data-search="organska solidarnost durkheim: integracija modernog društva — razvijena podjela rada, međuovisnost specijaliziranih pojedinaca. durkheim moderno podjela rada"><div class="pojm-head"><div class="pojm-word">Organska solidarnost</div><span class="pojm-chip" title="Obrađeno u S03">S03</span></div><div class="pojm-def">Durkheim: integracija modernog društva — razvijena podjela rada, međuovisnost specijaliziranih pojedinaca.</div></div>
+      <div class="pojm" data-cat="klasici" data-ch="S01" data-search="društvena činjenica durkheim: stvari koje postoje izvan pojedinca i prisiljavaju ga (zakon, moral, jezik). proučavaju se „kao stvari". durkheim metoda objektivno"><div class="pojm-head"><div class="pojm-word">Društvena činjenica</div><span class="pojm-chip" title="Obrađeno u S01">S01</span></div><div class="pojm-def">Durkheim: stvari koje postoje izvan pojedinca i prisiljavaju ga (zakon, moral, jezik). Proučavaju se „kao stvari".</div></div>
+      <div class="pojm" data-cat="klasici" data-ch="S01" data-search="kolektivna svijest durkheim: zajednička vjerovanja i osjećaji članova društva. jaka u tradicionalnom, slaba u modernom. durkheim kolektivno"><div class="pojm-head"><div class="pojm-word">Kolektivna svijest</div><span class="pojm-chip" title="Obrađeno u S01">S01</span></div><div class="pojm-def">Durkheim: zajednička vjerovanja i osjećaji članova društva. Jaka u tradicionalnom, slaba u modernom.</div></div>
+      <div class="pojm" data-cat="stratifikacija" data-ch="S06" data-search="stratifikacija sustavna nejednakost — raspored ljudi u hijerarhijske slojeve prema bogatstvu, statusu, moći. slojevi nejednakost hijerarhija"><div class="pojm-head"><div class="pojm-word">Stratifikacija</div><span class="pojm-chip" title="Obrađeno u S06">S06</span></div><div class="pojm-def">Sustavna nejednakost — raspored ljudi u hijerarhijske slojeve prema bogatstvu, statusu, moći.</div></div>
+      <div class="pojm" data-cat="stratifikacija" data-ch="S06" data-search="socijalna pokretljivost kretanje pojedinaca i skupina između društvenih slojeva. vertikalna (gore/dolje), horizontalna (isti sloj, nova pozicija). vertikalna horizontalna mobilnost"><div class="pojm-head"><div class="pojm-word">Socijalna pokretljivost</div><span class="pojm-chip" title="Obrađeno u S06">S06</span></div><div class="pojm-def">Kretanje pojedinaca i skupina između društvenih slojeva. Vertikalna (gore/dolje), horizontalna (isti sloj, nova pozicija).</div></div>
+      <div class="pojm" data-cat="stratifikacija" data-ch="S06" data-search="davis-moore teza funkcionalistička teza — nejednakost je funkcionalna jer privlači talentirane u važna, zahtjevna zanimanja (liječnike, znanstvenike). funkcionalizam nejednakost zanimanje"><div class="pojm-head"><div class="pojm-word">Davis-Moore teza</div><span class="pojm-chip" title="Obrađeno u S06">S06</span></div><div class="pojm-def">Funkcionalistička teza — nejednakost je funkcionalna jer privlači talentirane u važna, zahtjevna zanimanja (liječnike, znanstvenike).</div></div>
+      <div class="pojm" data-cat="stratifikacija" data-ch="S07" data-search="apsolutno siromaštvo nedostatak osnovnih sredstava za preživljavanje — hrana, voda, smještaj. mjeri se fiksnom linijom. siromastvo prezivljavanje"><div class="pojm-head"><div class="pojm-word">Apsolutno siromaštvo</div><span class="pojm-chip" title="Obrađeno u S07">S07</span></div><div class="pojm-def">Nedostatak osnovnih sredstava za preživljavanje — hrana, voda, smještaj. Mjeri se fiksnom linijom.</div></div>
+      <div class="pojm" data-cat="stratifikacija" data-ch="S07" data-search="relativno siromaštvo životni standard ispod prosjeka društva — ne nužno gladovanje, ali isključenost iz uobičajenih obrazaca. siromastvo prosjek iskljucenost"><div class="pojm-head"><div class="pojm-word">Relativno siromaštvo</div><span class="pojm-chip" title="Obrađeno u S07">S07</span></div><div class="pojm-def">Životni standard ispod prosjeka društva — ne nužno gladovanje, ali isključenost iz uobičajenih obrazaca.</div></div>
+      <div class="pojm" data-cat="stratifikacija" data-ch="S07" data-search="socijalna isključenost šira od siromaštva — onemogućenost sudjelovanja u ekonomskom, političkom i društvenom životu (romi, beskućnici, invalidi). iskljucenost marginalizacija"><div class="pojm-head"><div class="pojm-word">Socijalna isključenost</div><span class="pojm-chip" title="Obrađeno u S07">S07</span></div><div class="pojm-def">Šira od siromaštva — onemogućenost sudjelovanja u ekonomskom, političkom i društvenom životu (Romi, beskućnici, invalidi).</div></div>
+      <div class="pojm" data-cat="stratifikacija" data-ch="S04" data-search="kulturni kapital bourdieuov pojam — znanje, ukusi, načini ponašanja koje baština djeca srednje klase, a koji im otvaraju vrata u obrazovanju i karijeri. bourdieu obrazovanje ukus"><div class="pojm-head"><div class="pojm-word">Kulturni kapital</div><span class="pojm-chip" title="Obrađeno u S04">S04</span></div><div class="pojm-def">Bourdieuov pojam — znanje, ukusi, načini ponašanja koje baština djeca srednje klase, a koji im otvaraju vrata u obrazovanju i karijeri.</div></div>
+      <div class="pojm" data-cat="devijantnost" data-ch="S04" data-search="kultura način života neke zajednice — jezik, vjerovanja, norme, vrijednosti, rituali, materijalni predmeti. vrijednosti norme jezik"><div class="pojm-head"><div class="pojm-word">Kultura</div><span class="pojm-chip" title="Obrađeno u S04">S04</span></div><div class="pojm-def">Način života neke zajednice — jezik, vjerovanja, norme, vrijednosti, rituali, materijalni predmeti.</div></div>
+      <div class="pojm" data-cat="devijantnost" data-ch="S04" data-search="etnocentrizam procjena drugih kultura iz perspektive vlastite (koja se smatra „normalnom"). suprotno: kulturni relativizam. kultura procjena"><div class="pojm-head"><div class="pojm-word">Etnocentrizam</div><span class="pojm-chip" title="Obrađeno u S04">S04</span></div><div class="pojm-def">Procjena drugih kultura iz perspektive vlastite (koja se smatra „normalnom"). Suprotno: kulturni relativizam.</div></div>
+      <div class="pojm" data-cat="devijantnost" data-ch="S04" data-search="subkultura skupina unutar šire kulture s vlastitim normama, stilom, vrijednostima (hipsteri, gameri, gotharska subkultura). potkultura stilovi"><div class="pojm-head"><div class="pojm-word">Subkultura</div><span class="pojm-chip" title="Obrađeno u S04">S04</span></div><div class="pojm-def">Skupina unutar šire kulture s vlastitim normama, stilom, vrijednostima (hipsteri, gameri, gotharska subkultura).</div></div>
+      <div class="pojm" data-cat="devijantnost" data-ch="S04" data-search="devijantnost ponašanje koje krši društvene norme. relativno — što je devijantno u jednom društvu može biti normalno u drugom. norme krsenje"><div class="pojm-head"><div class="pojm-word">Devijantnost</div><span class="pojm-chip" title="Obrađeno u S04">S04</span></div><div class="pojm-def">Ponašanje koje krši društvene norme. Relativno — što je devijantno u jednom društvu može biti normalno u drugom.</div></div>
+      <div class="pojm" data-cat="devijantnost" data-ch="S04" data-search="mertonova tipologija 5 načina adaptacije na jaz između kulturnih ciljeva i legalnih sredstava: konformist, inovator, ritualist, povlačeni, buntovnik. merton anomija adaptacija"><div class="pojm-head"><div class="pojm-word">Mertonova tipologija</div><span class="pojm-chip" title="Obrađeno u S04">S04</span></div><div class="pojm-def">5 načina adaptacije na jaz između kulturnih ciljeva i legalnih sredstava: konformist, inovator, ritualist, povlačeni, buntovnik.</div></div>
+      <div class="pojm" data-cat="devijantnost" data-ch="S04" data-search="labeling teorija becker: devijantnost nastaje kad moćniji etiketiraju (označe) ponašanje kao takvo. „outsajderi" postaju devijantni kroz etiketu. becker etikete outsideri"><div class="pojm-head"><div class="pojm-word">Labeling teorija</div><span class="pojm-chip" title="Obrađeno u S04">S04</span></div><div class="pojm-def">Becker: devijantnost nastaje kad moćniji etiketiraju (označe) ponašanje kao takvo. „Outsajderi" postaju devijantni kroz etiketu.</div></div>
+      <div class="pojm" data-cat="socijalizacija" data-ch="S05" data-search="socijalizacija proces učenja kulture vlastitog društva — vrijednosti, norme, uloge. traje cijeli život. ucenje kultura uloge"><div class="pojm-head"><div class="pojm-word">Socijalizacija</div><span class="pojm-chip" title="Obrađeno u S05">S05</span></div><div class="pojm-def">Proces učenja kulture vlastitog društva — vrijednosti, norme, uloge. Traje cijeli život.</div></div>
+      <div class="pojm" data-cat="socijalizacija" data-ch="S05" data-search="primarna socijalizacija najranija faza — u obitelji, u djetinjstvu. temeljna — oblikuje osobnost. obitelj djetinjstvo"><div class="pojm-head"><div class="pojm-word">Primarna socijalizacija</div><span class="pojm-chip" title="Obrađeno u S05">S05</span></div><div class="pojm-def">Najranija faza — u obitelji, u djetinjstvu. Temeljna — oblikuje osobnost.</div></div>
+      <div class="pojm" data-cat="socijalizacija" data-ch="S05" data-search="sekundarna socijalizacija kasnija faza — u školi, s vršnjacima, na poslu, kroz medije. nadogradnja primarne. skola vrsnjaci mediji"><div class="pojm-head"><div class="pojm-word">Sekundarna socijalizacija</div><span class="pojm-chip" title="Obrađeno u S05">S05</span></div><div class="pojm-def">Kasnija faza — u školi, s vršnjacima, na poslu, kroz medije. Nadogradnja primarne.</div></div>
+      <div class="pojm" data-cat="socijalizacija" data-ch="S05" data-search="i i me (mead) mead: „i" = spontano, kreativno ja. „me" = socijalizirano ja, unutarnji glas društva. self = interakcija i i me. mead self identitet"><div class="pojm-head"><div class="pojm-word">I i Me (Mead)</div><span class="pojm-chip" title="Obrađeno u S05">S05</span></div><div class="pojm-def">Mead: „I" = spontano, kreativno ja. „Me" = socijalizirano ja, unutarnji glas društva. Self = interakcija I i Me.</div></div>
+      <div class="pojm" data-cat="socijalizacija" data-ch="S05" data-search="goffmanova dramaturgija život kao predstava — „prednja pozornica" (javni performans) i „stražnja" (privatno ja). instagram je prednja pozornica. goffman predstava instagram"><div class="pojm-head"><div class="pojm-word">Goffmanova dramaturgija</div><span class="pojm-chip" title="Obrađeno u S05">S05</span></div><div class="pojm-def">Život kao predstava — „prednja pozornica" (javni performans) i „stražnja" (privatno ja). Instagram je prednja pozornica.</div></div>
+      <div class="pojm" data-cat="socijalizacija" data-ch="S05" data-search="značajni drugi osobe važne za izgradnju identiteta — roditelji, prijatelji, učitelji. mead: preko njih učimo „generaliziranog drugog". mead roditelji identitet"><div class="pojm-head"><div class="pojm-word">Značajni drugi</div><span class="pojm-chip" title="Obrađeno u S05">S05</span></div><div class="pojm-def">Osobe važne za izgradnju identiteta — roditelji, prijatelji, učitelji. Mead: preko njih učimo „generaliziranog drugog".</div></div>
+      <div class="pojm" data-cat="obitelj" data-ch="S08" data-search="nuklearna obitelj roditelji + djeca pod istim krovom. tipična za industrijska društva (parsons: funkcionalna za kapitalizam — mobilna). parsons industrijsko mala"><div class="pojm-head"><div class="pojm-word">Nuklearna obitelj</div><span class="pojm-chip" title="Obrađeno u S08">S08</span></div><div class="pojm-def">Roditelji + djeca pod istim krovom. Tipična za industrijska društva (Parsons: funkcionalna za kapitalizam — mobilna).</div></div>
+      <div class="pojm" data-cat="obitelj" data-ch="S08" data-search="proširena obitelj tri ili više generacija zajedno — djedovi, roditelji, djeca, stričevi. tipična za tradicionalna društva. tradicionalno tri generacije"><div class="pojm-head"><div class="pojm-word">Proširena obitelj</div><span class="pojm-chip" title="Obrađeno u S08">S08</span></div><div class="pojm-def">Tri ili više generacija zajedno — djedovi, roditelji, djeca, stričevi. Tipična za tradicionalna društva.</div></div>
+      <div class="pojm" data-cat="obitelj" data-ch="S08" data-search="monoparentalna jedan roditelj + djeca. posljedica razvoda, smrti partnera, izbora. rastući tip u modernom društvu. samohrana razvod"><div class="pojm-head"><div class="pojm-word">Monoparentalna</div><span class="pojm-chip" title="Obrađeno u S08">S08</span></div><div class="pojm-def">Jedan roditelj + djeca. Posljedica razvoda, smrti partnera, izbora. Rastući tip u modernom društvu.</div></div>
+      <div class="pojm" data-cat="obitelj" data-ch="S08" data-search="parsonsove funkcije parsons: 2 ključne funkcije obitelji u modernom društvu: (1) primarna socijalizacija djece, (2) stabilizacija odraslih osobnosti. parsons funkcionalizam"><div class="pojm-head"><div class="pojm-word">Parsonsove funkcije</div><span class="pojm-chip" title="Obrađeno u S08">S08</span></div><div class="pojm-def">Parsons: 2 ključne funkcije obitelji u modernom društvu: (1) primarna socijalizacija djece, (2) stabilizacija odraslih osobnosti.</div></div>
+      <div class="pojm" data-cat="obitelj" data-ch="S08" data-search="čisti odnos (giddens) moderna veza temeljena na emocionalnom zadovoljstvu — traje dok oboje uživaju. suprotno tradicionalnom braku „dok smrt nas ne rastavi". giddens moderna veza"><div class="pojm-head"><div class="pojm-word">Čisti odnos (Giddens)</div><span class="pojm-chip" title="Obrađeno u S08">S08</span></div><div class="pojm-def">Moderna veza temeljena na emocionalnom zadovoljstvu — traje dok oboje uživaju. Suprotno tradicionalnom braku „dok smrt nas ne rastavi".</div></div>
+      <div class="pojm" data-cat="obitelj" data-ch="S08" data-search="incest tabu univerzalna zabrana seksualnih odnosa između bliskih srodnika. lévi-strauss: temelj za razmjenu i savezništvo između grupa. levi-strauss zabrana"><div class="pojm-head"><div class="pojm-word">Incest tabu</div><span class="pojm-chip" title="Obrađeno u S08">S08</span></div><div class="pojm-def">Univerzalna zabrana seksualnih odnosa između bliskih srodnika. Lévi-Strauss: temelj za razmjenu i savezništvo između grupa.</div></div>
+      <div class="pojm" data-cat="obrazovanje" data-ch="S09" data-search="skriveni kurikulum implicitne lekcije koje škola uči osim eksplicitnog gradiva — poslušnost, hijerarhija, natjecanje, točnost. bowles/gintis. bowles gintis poslusnost"><div class="pojm-head"><div class="pojm-word">Skriveni kurikulum</div><span class="pojm-chip" title="Obrađeno u S09">S09</span></div><div class="pojm-def">Implicitne lekcije koje škola uči osim eksplicitnog gradiva — poslušnost, hijerarhija, natjecanje, točnost. Bowles/Gintis.</div></div>
+      <div class="pojm" data-cat="obrazovanje" data-ch="S09" data-search="teorija podudaranja bowles/gintis: škola odgovara potrebama kapitalizma — uči discipline, hijerarhiju, prihvaćanje autoriteta. reproducira klasne nejednakosti. bowles gintis reprodukcija"><div class="pojm-head"><div class="pojm-word">Teorija podudaranja</div><span class="pojm-chip" title="Obrađeno u S09">S09</span></div><div class="pojm-def">Bowles/Gintis: škola odgovara potrebama kapitalizma — uči discipline, hijerarhiju, prihvaćanje autoriteta. Reproducira klasne nejednakosti.</div></div>
+      <div class="pojm" data-cat="obrazovanje" data-ch="S09" data-search="meritokracija ideal društva gdje uspjeh ovisi o zaslugama (talent + trud), ne porijeklu. kritičari: mit koji legitimira nejednakost. zasluge talent"><div class="pojm-head"><div class="pojm-word">Meritokracija</div><span class="pojm-chip" title="Obrađeno u S09">S09</span></div><div class="pojm-def">Ideal društva gdje uspjeh ovisi o zaslugama (talent + trud), ne porijeklu. Kritičari: mit koji legitimira nejednakost.</div></div>
+      <div class="pojm" data-cat="obrazovanje" data-ch="S09" data-search="deschooling (illich) illich: radikalna kritika — škole zatvaraju pamet i stvaraju ovisnost o „stručnjacima". predlaže „učeće mreže" umjesto institucija. illich kritika škole"><div class="pojm-head"><div class="pojm-word">Deschooling (Illich)</div><span class="pojm-chip" title="Obrađeno u S09">S09</span></div><div class="pojm-def">Illich: radikalna kritika — škole zatvaraju pamet i stvaraju ovisnost o „stručnjacima". Predlaže „učeće mreže" umjesto institucija.</div></div>
+      <div class="pojm" data-cat="religija" data-ch="S10" data-search="sekularizacija opadanje utjecaja religije u društvu — manja vjera, manje prakse, manja uloga religije u javnom životu. zapadna europa, hrvatska. opadanje vjera"><div class="pojm-head"><div class="pojm-word">Sekularizacija</div><span class="pojm-chip" title="Obrađeno u S10">S10</span></div><div class="pojm-def">Opadanje utjecaja religije u društvu — manja vjera, manje prakse, manja uloga religije u javnom životu. Zapadna Europa, Hrvatska.</div></div>
+      <div class="pojm" data-cat="religija" data-ch="S10" data-search="civilna religija bellah: „religija nacije" — zajednički simboli, rituali, mitovi (zastava, himna, predsjednici kao figure). primjer: sad. bellah nacija simboli"><div class="pojm-head"><div class="pojm-word">Civilna religija</div><span class="pojm-chip" title="Obrađeno u S10">S10</span></div><div class="pojm-def">Bellah: „religija nacije" — zajednički simboli, rituali, mitovi (zastava, himna, predsjednici kao figure). Primjer: SAD.</div></div>
+      <div class="pojm" data-cat="religija" data-ch="S10" data-search="denominacija veća religijska skupina u pluralističkom društvu, tolerantna prema drugima. nije dominantna crkva, nije sekta. crkva sekta"><div class="pojm-head"><div class="pojm-word">Denominacija</div><span class="pojm-chip" title="Obrađeno u S10">S10</span></div><div class="pojm-def">Veća religijska skupina u pluralističkom društvu, tolerantna prema drugima. Nije dominantna crkva, nije sekta.</div></div>
+      <div class="pojm" data-cat="rad" data-ch="S11" data-search="tayloristički menadžment taylor: „znanstveni menadžment" — raščlaniti zadatak na najmanje dijelove, mjeriti vrijeme, kontrolirati radnika. tekuća vrpca. taylor vrpca kontrola"><div class="pojm-head"><div class="pojm-word">Tayloristički menadžment</div><span class="pojm-chip" title="Obrađeno u S11">S11</span></div><div class="pojm-def">Taylor: „znanstveni menadžment" — raščlaniti zadatak na najmanje dijelove, mjeriti vrijeme, kontrolirati radnika. Tekuća vrpca.</div></div>
+      <div class="pojm" data-cat="rad" data-ch="S11" data-search="fordizam proizvodni sustav henryja forda — tekuća vrpca, masovna proizvodnja, visoke plaće radnicima da kupuju vlastite proizvode. ford masovna vrpca"><div class="pojm-head"><div class="pojm-word">Fordizam</div><span class="pojm-chip" title="Obrađeno u S11">S11</span></div><div class="pojm-def">Proizvodni sustav Henryja Forda — tekuća vrpca, masovna proizvodnja, visoke plaće radnicima da kupuju vlastite proizvode.</div></div>
+      <div class="pojm" data-cat="rad" data-ch="S11" data-search="postfordizam fleksibilna proizvodnja — mali šarže, personalizacija, outsourcing, prekarni rad. apple, zara, uber. fleksibilna prekarni uber"><div class="pojm-head"><div class="pojm-word">Postfordizam</div><span class="pojm-chip" title="Obrađeno u S11">S11</span></div><div class="pojm-def">Fleksibilna proizvodnja — mali šarže, personalizacija, outsourcing, prekarni rad. Apple, Zara, Uber.</div></div>
+      <div class="pojm" data-cat="rad" data-ch="S11" data-search="informacijski kapitalizam castells: nova faza kapitalizma — informacija je ključni resurs, mreža ključna organizacija, digitalna podjela rada. castells informacija mreza"><div class="pojm-head"><div class="pojm-word">Informacijski kapitalizam</div><span class="pojm-chip" title="Obrađeno u S11">S11</span></div><div class="pojm-def">Castells: nova faza kapitalizma — informacija je ključni resurs, mreža ključna organizacija, digitalna podjela rada.</div></div>
+      <div class="pojm" data-cat="rad" data-ch="S11" data-search="društvo rizika beck: moderno društvo proizvodi nove rizike (klima, nuklearna, genetika) koje ne možemo kontrolirati ni izračunati. beck klima rizik"><div class="pojm-head"><div class="pojm-word">Društvo rizika</div><span class="pojm-chip" title="Obrađeno u S11">S11</span></div><div class="pojm-def">Beck: moderno društvo proizvodi nove rizike (klima, nuklearna, genetika) koje ne možemo kontrolirati ni izračunati.</div></div>
+      <div class="pojm" data-cat="urbanizam" data-ch="S12" data-search="urbanizacija proces porasta gradskog stanovništva i nastanka urbanog načina života. mjeri se postotkom stanovništva u gradovima. grad stanovnistvo"><div class="pojm-head"><div class="pojm-word">Urbanizacija</div><span class="pojm-chip" title="Obrađeno u S12">S12</span></div><div class="pojm-def">Proces porasta gradskog stanovništva i nastanka urbanog načina života. Mjeri se postotkom stanovništva u gradovima.</div></div>
+      <div class="pojm" data-cat="urbanizam" data-ch="S12" data-search="gemeinschaft tönnies: „zajednica" — tradicionalne, bliske veze, povjerenje, mala sela. temelj ljudske interakcije u predmodernim društvima. tonnies zajednica selo"><div class="pojm-head"><div class="pojm-word">Gemeinschaft</div><span class="pojm-chip" title="Obrađeno u S12">S12</span></div><div class="pojm-def">Tönnies: „zajednica" — tradicionalne, bliske veze, povjerenje, mala sela. Temelj ljudske interakcije u predmodernim društvima.</div></div>
+      <div class="pojm" data-cat="urbanizam" data-ch="S12" data-search="gesellschaft tönnies: „društvo" — formalni ugovori, anonimnost, racionalnost. moderni grad. prijelaz g→g = modernizacija. tonnies drustvo grad"><div class="pojm-head"><div class="pojm-word">Gesellschaft</div><span class="pojm-chip" title="Obrađeno u S12">S12</span></div><div class="pojm-def">Tönnies: „društvo" — formalni ugovori, anonimnost, racionalnost. Moderni grad. Prijelaz G→G = modernizacija.</div></div>
+      <div class="pojm" data-cat="urbanizam" data-ch="S12" data-search="gentrifikacija „urbano recikliranje" — bogati se vraćaju u zapuštene dijelove grada, obnavljaju zgrade, istiskuju siromašne stanovnike. bogati centar istiskivanje"><div class="pojm-head"><div class="pojm-word">Gentrifikacija</div><span class="pojm-chip" title="Obrađeno u S12">S12</span></div><div class="pojm-def">„Urbano recikliranje" — bogati se vraćaju u zapuštene dijelove grada, obnavljaju zgrade, istiskuju siromašne stanovnike.</div></div>
+      <div class="pojm" data-cat="urbanizam" data-ch="S12" data-search="megalopolis neprekinuti niz povezanih gradova i naselja. tokyo-yokohama-kawasaki (38 mil), boswash (boston-washington). povezani gradovi tokyo"><div class="pojm-head"><div class="pojm-word">Megalopolis</div><span class="pojm-chip" title="Obrađeno u S12">S12</span></div><div class="pojm-def">Neprekinuti niz povezanih gradova i naselja. Tokyo-Yokohama-Kawasaki (38 mil), BosWash (Boston-Washington).</div></div>
+      <div class="pojm" data-cat="urbanizam" data-ch="S12" data-search="wirthov urbanizam wirth: grad = velicina + gustoca + heterogenost → površna poznanstva, anomija, tolerancija prema različitostima. wirth anomija velicina"><div class="pojm-head"><div class="pojm-word">Wirthov urbanizam</div><span class="pojm-chip" title="Obrađeno u S12">S12</span></div><div class="pojm-def">Wirth: grad = velicina + gustoca + heterogenost → površna poznanstva, anomija, tolerancija prema različitostima.</div></div>
+      <div class="pojm" data-cat="promjene" data-ch="S12" data-search="modernizacija proces epohalne promjene — prijelaz iz tradicionalnog u moderno društvo. pokrenut industrijskom i demokratskom revolucijom. moderno industrijska revolucija"><div class="pojm-head"><div class="pojm-word">Modernizacija</div><span class="pojm-chip" title="Obrađeno u S12">S12</span></div><div class="pojm-def">Proces epohalne promjene — prijelaz iz tradicionalnog u moderno društvo. Pokrenut industrijskom i demokratskom revolucijom.</div></div>
+      <div class="pojm" data-cat="promjene" data-ch="S12" data-search="ogburnovo kulturno zaostajanje materijalna kultura (tehnologija) napreduje brže od nematerijalne (vrijednosti, zakoni). npr. društvene mreže prije normi. ogburn tehnologija zakoni"><div class="pojm-head"><div class="pojm-word">Ogburnovo kulturno zaostajanje</div><span class="pojm-chip" title="Obrađeno u S12">S12</span></div><div class="pojm-def">Materijalna kultura (tehnologija) napreduje brže od nematerijalne (vrijednosti, zakoni). Npr. društvene mreže prije normi.</div></div>
+      <div class="pojm" data-cat="promjene" data-ch="S12" data-search="demografska tranzicija 3 faze: (1) visoki natalitet/mortalitet, (2) pad mortaliteta (eksplozija), (3) niski oba (stagnacija). hrvatska = faza 3. natalitet mortalitet faze"><div class="pojm-head"><div class="pojm-word">Demografska tranzicija</div><span class="pojm-chip" title="Obrađeno u S12">S12</span></div><div class="pojm-def">3 faze: (1) visoki natalitet/mortalitet, (2) pad mortaliteta (eksplozija), (3) niski oba (stagnacija). Hrvatska = faza 3.</div></div>
+      <div class="pojm" data-cat="metode" data-ch="S02" data-search="kvantitativne metode mjere i brojevi — ankete, statistike, eksperiment. velik uzorak, generalizacija, objektivnost. anketa brojevi uzorak"><div class="pojm-head"><div class="pojm-word">Kvantitativne metode</div><span class="pojm-chip" title="Obrađeno u S02">S02</span></div><div class="pojm-def">Mjere i brojevi — ankete, statistike, eksperiment. Velik uzorak, generalizacija, objektivnost.</div></div>
+      <div class="pojm" data-cat="metode" data-ch="S02" data-search="kvalitativne metode dubinsko razumijevanje — intervju, etnografija, promatranje, analiza sadržaja. mali uzorak, značenja, kontekst. intervju etnografija"><div class="pojm-head"><div class="pojm-word">Kvalitativne metode</div><span class="pojm-chip" title="Obrađeno u S02">S02</span></div><div class="pojm-def">Dubinsko razumijevanje — intervju, etnografija, promatranje, analiza sadržaja. Mali uzorak, značenja, kontekst.</div></div>
+      <div class="pojm" data-cat="metode" data-ch="S02" data-search="uzorkovanje odabir dijela populacije za istraživanje. slučajni, sistematski, stratificirani. reprezentativnost = ključ generalizacije. uzorak reprezentativnost"><div class="pojm-head"><div class="pojm-word">Uzorkovanje</div><span class="pojm-chip" title="Obrađeno u S02">S02</span></div><div class="pojm-def">Odabir dijela populacije za istraživanje. Slučajni, sistematski, stratificirani. Reprezentativnost = ključ generalizacije.</div></div>
+      <div class="pojm" data-cat="metode" data-ch="S02" data-search="kuhnova paradigma kuhn: znanost ne napreduje linearno nego kroz revolucije — stari okvir zamjenjuje se novim (kopernik, einstein). „paradigmatski pomak". kuhn revolucija"><div class="pojm-head"><div class="pojm-word">Kuhnova paradigma</div><span class="pojm-chip" title="Obrađeno u S02">S02</span></div><div class="pojm-def">Kuhn: znanost ne napreduje linearno nego kroz revolucije — stari okvir zamjenjuje se novim (Kopernik, Einstein). „Paradigmatski pomak".</div></div>
+      <div class="pojm" data-cat="metode" data-ch="S02" data-search="mertonov etos znanosti 4 norme: cudos — komunalizam, univerzalizam, dezinteresiranost, organizirani skepticizam. ideal znanstvene zajednice. merton cudos norme"><div class="pojm-head"><div class="pojm-word">Mertonov etos znanosti</div><span class="pojm-chip" title="Obrađeno u S02">S02</span></div><div class="pojm-def">4 norme: CUDOS — komunalizam, univerzalizam, dezinteresiranost, organizirani skepticizam. Ideal znanstvene zajednice.</div></div>
+      <div class="pojm" data-cat="metode" data-ch="S02" data-search="totalna institucija (goffman) goffman: zatvor, bolnica, samostan — odsječeno mjesto gdje se život „resetira". uniforma, rutina, pokoravanje, gubitak identiteta. goffman zatvor bolnica"><div class="pojm-head"><div class="pojm-word">Totalna institucija (Goffman)</div><span class="pojm-chip" title="Obrađeno u S02">S02</span></div><div class="pojm-def">Goffman: zatvor, bolnica, samostan — odsječeno mjesto gdje se život „resetira". Uniforma, rutina, pokoravanje, gubitak identiteta.</div></div>
+    </div>
+
+    <div class="pojm-empty" id="pojm-empty" style="display:none">Nema rezultata za tvoju pretragu. Probaj drugačije ključne riječi ili resetiraj filter.</div>
+
+    
+    <div class="mat-ex">
+      <div class="mat-ex-hd">
+        <div class="mat-ex-title">📝 Primjer 4 — Skupni zadatak</div>
+        <div class="mat-ex-type">Područje 2 · Devijantnost · 2+5 boda</div>
+      </div>
+      <div class="mat-ex-body">
+        <div class="box-int" style="margin-bottom:14px">
+          <div class="box-int-lbl">📄 Polazni tekst — pažljivo pročitaj</div>
+          <div class="box-int-txt" style="font-style:italic">"Howard Becker istraživao je pušače marihuane i glazbenike u jazz clubovima 1950-ih. Zaključio je da devijantnost nije inherentno svojstvo čina nego rezultat primjene etikete od strane onih koji imaju moć to učiniti. Mladić koji konzumira marihuanu nije devijantan sam po sebi — devijantan postaje tek kad ga policija uhvati, sud osudi i zajednica ga počne gledati drugačije. Jednom kad prihvati etiketu, može početi graditi identitet oko nje. Becker takve osobe naziva outsajderima — onima koje su drugi definirali kao devijantne."</div>
+        </div>
+        <div class="box-tip" style="margin:10px 0"><div class="bt-ico">💡</div><div class="bt-body"><div class="bt-title">Kako riješiti skupni zadatak</div><div class="bt-txt">Čitaj tekst pažljivo — odgovori dolaze IZ TEKSTA ili kombinacijom teksta i znanja. Produženi odgovor (zadatak 5) = <strong>navedi + objasni</strong>. Sam naziv bez objašnjenja = 0 bodova za produženi.</div></div></div>
+        <div class="mat-ex-q">Becker · Labeling teorija · Pitanja uz polazni tekst:</div>
+        <div style="margin:10px 0;font-family:var(--serif);font-size:13px;color:var(--t2)">
+          <p style="margin:6px 0"><strong>1.</strong> Koji je Beckerov pojam za osobe koje su drugi definirali kao devijantne?</p>
+          <p style="margin:6px 0"><strong>2.</strong> Prema Beckeru, tko ima moć definirati što je devijantno?</p>
+          <p style="margin:6px 0"><strong>3.</strong> Objasnite što je "sekundarna devijantnost" u kontekstu labeling teorije.</p>
+          <p style="margin:6px 0"><strong>4.</strong> Iz koje sociološke paradigme dolazi Beckerova teorija?</p>
+          <p style="margin:6px 0"><strong>5. (produženi — 2 boda)</strong> Na temelju teksta i znanja iz sociologije, objasnite zašto Beckerova teorija kritizira funkcionalistički i marksistički pristup devijantnosti. Navedite po jednu kritiku svakog pristupa. (2 boda)</p>
+        </div>
+        <button class="mat-ex-reveal" onclick="this.style.display='none';document.getElementById('skupni-s04-ans').classList.add('show')">Prikaži model odgovore →</button>
+        <div class="mat-ex-analysis" id="skupni-s04-ans">
+          <div class="mat-ex-analysis-title">Model odgovori:</div>
+          <div class="mat-ex-analysis-txt">
+            <p><strong>1.</strong> Outsajderi (outsiders).</p>
+            <p><strong>2.</strong> Moćniji akteri — policija, sud, zajednica, institucije koje imaju autoritet primjenjivati etikete.</p>
+            <p><strong>3.</strong> Sekundarna devijantnost = devijantno ponašanje koje nastaje KAO POSLJEDICA etikete. Osoba koja prihvati etiketu (npr. "kriminalac") počinje graditi identitet oko nje i ponaša se u skladu s njom → etiketa postaje samoispunjujuće proročanstvo.</p>
+            <p><strong>4.</strong> Simbolički interakcionizam — fokus je na značenjima koja akteri pridaju situacijama i na interakciji između označitelja (institucije) i označenog (devijantna osoba).</p>
+            <p><strong>5 (produženi — 2 boda).</strong> Kritika funkcionalizma: funkcionalisti (Durkheim, Merton) objašnjavaju devijantnost kao posljedicu slabih normi (anomija) ili pritiska sustava — ali zanemaruju ulogu moći u definiranju što je devijantno. Kritika marksizma: marksisti naglašavaju da zakoni štite interese vladajuće klase — ali i dalje polaze od toga da je neko ponašanje objektivno devijantno. Becker: devijantnost je uvijek relativna i konstruirana — ovisi o tome tko ima moć etiketirati. Za 2 boda: (1) kritika funkcionalizma + (2) kritika marksizma, obje vezane uz problem etikete.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="discere-mini"><div style="width:24px;height:24px;border-radius:6px;background:linear-gradient(135deg,#DAA520,#f5d170);display:flex;align-items:center;justify-content:center;font-family:var(--display);font-size:12px;font-weight:900;color:#120900;flex-shrink:0">D</div><span><strong>Discere:</strong> Vježbaj prepoznavanje pojmova na pravim maturskim zadacima</span><a href="/discere/sociologija" target="_blank" rel="noopener">Otvori →</a></div>
+
+    <div class="nav-row"><button class="nb" onclick="sw(7)">← Checkpoint</button><button class="nb off">Kraj ✓</button></div>
+  </div>
+
+
 </div></main></div>
 <button class="scroll-top" id="scroll-top" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
 <script>
-var socState=__SOC_STATE__;
-function saveSoc(key,value){socState[key]=value;parent.postMessage({type:'soc:save',key:key,value:value},'*')}
-function goSoc(number){parent.postMessage({type:'soc:open',number:number},'*')}
-
 var LS_PREFIX='soc_s04_';
-function lsSave(k,v){try{saveSoc(k,v)}catch(e){}}
-function lsLoad(k,d){try{var v=JSON.stringify(socState[k]);return v?JSON.parse(v):d}catch(e){return d}}
+function lsSave(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}
+function lsLoad(k,d){try{var v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(e){return d}}
 function shuffle(a){for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t}}
 function beep(f,d,v,t){try{var c=new(window.AudioContext||window.webkitAudioContext)(),o=c.createOscillator(),g=c.createGain();o.connect(g);g.connect(c.destination);o.frequency.value=f;o.type=t||'sine';g.gain.setValueAtTime(v||0.08,c.currentTime);g.gain.exponentialRampToValueAtTime(0.001,c.currentTime+d);o.start(c.currentTime);o.stop(c.currentTime+d)}catch(e){}}
 function soundOk(){beep(660,.1,.08);setTimeout(function(){beep(880,.14,.07)},110)}
@@ -944,7 +1031,7 @@ function shuffleQuiz(){shuffle(ALL_Q);restartQuiz();}
 
 function saveHistory(c,t){var h=lsLoad('soc_s04_history',[]);var now=new Date();h.unshift({date:now.getDate()+'.'+(now.getMonth()+1)+'. '+now.getHours()+':'+String(now.getMinutes()).padStart(2,'0'),score:c,total:t,pct:Math.round(c/t*100)});if(h.length>5)h=h.slice(0,5);lsSave('soc_s04_history',h);}
 function loadHistory(){var h=lsLoad('soc_s04_history',[]);var body=document.getElementById('qh-body');var empty=document.getElementById('qh-empty');if(!h||!h.length){if(empty)empty.style.display='block';return;}if(empty)empty.style.display='none';var html='';h.forEach(function(r){var cls=r.pct>=80?'great':r.pct>=60?'good':'poor';html+='<div class="qh-row"><span class="qh-date">'+r.date+'</span><div class="qh-bar-wrap"><div class="qh-bar '+cls+'" style="width:'+r.pct+'%"></div></div><span class="qh-pct '+cls+'">'+r.score+'/'+r.total+'</span></div>';});body.innerHTML=html;}
-function clearHistory(){try{saveSoc('soc_s04_history',[])}catch(e){}document.getElementById('qh-body').innerHTML='<div style="font-family:var(--serif);font-size:12px;color:var(--t3);font-style:italic" id="qh-empty">Još nema rezultata.</div>';}
+function clearHistory(){try{localStorage.removeItem('soc_s04_history')}catch(e){}document.getElementById('qh-body').innerHTML='<div style="font-family:var(--serif);font-size:12px;color:var(--t3);font-style:italic" id="qh-empty">Još nema rezultata.</div>';}
 
 function cpToggle(el){el.classList.toggle('done');saveCheckpoints();updateCpUI();}
 function updateCpUI(){var done=document.querySelectorAll('.cp-item.done').length;var tot=document.querySelectorAll('.cp-item').length;var pct=Math.round(done/tot*100);document.getElementById('cp-pct').textContent=pct+'%';document.getElementById('cp-footer-txt').textContent=done+' / '+tot+' završeno';document.getElementById('cp-bar-fill').style.width=pct+'%';if(pct>=100)markTab(7);updateCombinedProgress();}
@@ -985,16 +1072,66 @@ function updateDrillWrongBadge(){var el=document.getElementById('drill-wrong-bad
 function checkSessionComplete(){if(typeof tabCompleted==='undefined')return;var done=Object.keys(tabCompleted).filter(function(k){return tabCompleted[k];}).length;var tabs=document.querySelectorAll('.tab').length;if(done<tabs)return;var ss=document.getElementById('session-summary');if(!ss||ss.classList.contains('show'))return;var lsP=(typeof LS_PREFIX!=='undefined')?LS_PREFIX:'soc_';var quizH=lsLoad(lsP+'history',[]);var bestQuiz=quizH.length?quizH.reduce(function(a,b){return b.pct>a.pct?b:a},quizH[0]):null;var drillB=lsLoad(lsP+'drill_best',null);var cpDone=document.querySelectorAll('.cp-item.done').length,cpTotal=document.querySelectorAll('.cp-item').length;var grid=document.getElementById('ss-grid');if(grid)grid.innerHTML='<div class="ss-stat"><div class="ss-num">'+(bestQuiz?bestQuiz.score+'/'+bestQuiz.total:'--')+'</div><div class="ss-lbl">Kviz (best)</div></div><div class="ss-stat"><div class="ss-num">'+(drillB?drillB.time:'--')+'</div><div class="ss-lbl">Drill (best)</div></div><div class="ss-stat"><div class="ss-num">'+cpDone+'/'+cpTotal+'</div><div class="ss-lbl">Checkpoint</div></div>';ss.classList.add('show');if(typeof confetti==='function')confetti();if(typeof soundDone==='function')soundDone();}
 
 
+// ══ TRACKING + FEEDBACK (v1) ══
+var CURRENT_CHAPTER={subject:'sociologija',code:'s04'};
+var TRACK_SESSION_ID=null,TRACK_ANON_ID=null;
+function _uuid(){return'xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx'.replace(/[xy]/g,function(c){var r=Math.random()*16|0,v=c==='x'?r:(r&0x3|0x8);return v.toString(16);});}
+function _initTracking(){TRACK_SESSION_ID=sessionStorage.getItem('mt.session_id');if(!TRACK_SESSION_ID){TRACK_SESSION_ID=_uuid();try{sessionStorage.setItem('mt.session_id',TRACK_SESSION_ID);}catch(e){}}TRACK_ANON_ID=lsLoad('mt.anon_id',null);if(!TRACK_ANON_ID){TRACK_ANON_ID=_uuid();lsSave('mt.anon_id',TRACK_ANON_ID);}}
+function track(){}
+function openFeedbackModal(){var bd=document.getElementById('fb-modal-backdrop');if(!bd)return;var form=document.getElementById('fb-form');if(form){form.reset();form.style.display='flex';}var def=document.querySelector('input[name="fb-type"][value="content_error"]');if(def)def.checked=true;var msg=document.getElementById('fb-msg');if(msg){msg.className='modal-msg';msg.textContent='';}var c=document.getElementById('fb-char-count');if(c)c.textContent='0';var btn=document.getElementById('fb-submit');if(btn){btn.disabled=false;btn.textContent='Pošalji →';}bd.classList.add('show');setTimeout(function(){var ta=document.getElementById('fb-message');if(ta)ta.focus();},100);track('feedback_modal_open',{},'engagement');}
+function closeFeedbackModal(){var bd=document.getElementById('fb-modal-backdrop');if(bd)bd.classList.remove('show');}
+function submitFeedback(ev){ev.preventDefault();var g=function(i){return document.getElementById(i)},m=g('fb-msg'),t=(g('fb-message')&&g('fb-message').value||'').trim(),e=(g('fb-email')&&g('fb-email').value||'').trim(),k=document.querySelector('input[name="fb-type"]:checked');function p(c,x){if(m){m.className='modal-msg show '+c;m.textContent=x;}}if(t.length<3){p('error','✗ Poruka mora imati barem 3 znaka.');return false;}if(t.length>1500){p('error','✗ Poruka ne smije biti dulja od 1500 znakova.');return false;}window.location.href='mailto:maturirajgreske@gmail.com?subject='+encodeURIComponent('Skripta SOC S04 ('+(k&&k.value||'general')+')')+'&body='+encodeURIComponent(t+(e?'\\r\\n\\r\\nE-mail za odgovor: '+e:''));p('success','Pošalji poruku iz programa za e-poštu. Ako se nije otvorio, piši na maturirajgreske@gmail.com.');return false;}
+// Bind char counter + ESC close + auto-init
+document.addEventListener('DOMContentLoaded',function(){var ta=document.getElementById('fb-message'),cnt=document.getElementById('fb-char-count');if(ta&&cnt)ta.addEventListener('input',function(){cnt.textContent=ta.value.length;});document.addEventListener('keydown',function(e){if(e.key==='Escape'){var bd=document.getElementById('fb-modal-backdrop');if(bd&&bd.classList.contains('show'))closeFeedbackModal();}});_initTracking();track('page_view',{},'navigation');});
+
+var MATURA_NEXT=new Date('2027-06-04T14:00:00+02:00');
+var MATURA_LABEL='Ljetni rok · 4. lipnja 2027.';
+function daysToMatura(){var now=new Date(),ms=MATURA_NEXT-now;return Math.max(0,Math.ceil(ms/(1000*60*60*24)));}
+function renderCountdown(targetId){var el=document.getElementById(targetId);if(!el)return;var d=daysToMatura(),urg=d<=60;var noun=d===1?'dan':(d<5?'dana':'dana');el.innerHTML='<div class="cd-ico">'+(urg?'⏰':'🎯')+'</div><div class="cd-body"><div class="cd-label">'+(urg?'Zavr\\u0161ni sprint':'Do sociologije')+'</div><div class="cd-main"><b>'+d+'</b> '+noun+'</div><div class="cd-sub">'+MATURA_LABEL+' · '+(urg?'svaki dan bez vje\\u017ebe = izgubljeni bodovi':'jo\\u0161 ima vremena \\u2014 pametno u\\u010di')+'</div></div>';}
+(function(){var d=daysToMatura();if(d>0&&d<=120){var cd=document.getElementById('countdown');if(cd){cd.style.display='flex';renderCountdown('countdown');}}})();
+
 // ══ POJMOVNIK ══
 var POJM_STATE={q:'',cat:'all'};
-function pojmFilter(cat){POJM_STATE.cat=cat;document.querySelectorAll('.pojm-filter').forEach(function(b){b.classList.toggle('on',b.dataset.cat===cat);});pojmApply();}
+function pojmFilter(cat){POJM_STATE.cat=cat;document.querySelectorAll('.pojm-filter').forEach(function(b){b.classList.toggle('on',b.dataset.cat===cat);});pojmApply();track('pojm_filter',{cat:cat},'engagement');}
 function pojmClear(){POJM_STATE.q='';document.getElementById('pojm-search').value='';pojmApply();}
 function pojmApply(){var q=POJM_STATE.q.toLowerCase().trim(),cat=POJM_STATE.cat,cards=document.querySelectorAll('.pojm'),visible=0,total=cards.length;cards.forEach(function(c){var matchCat=(cat==='all'||c.dataset.cat===cat);var matchQ=(!q||c.dataset.search.indexOf(q)>=0);if(matchCat&&matchQ){c.classList.remove('hidden');visible++;}else c.classList.add('hidden');});var stats=document.getElementById('pojm-stats');if(stats)stats.innerHTML='Prikazano <b>'+visible+'</b> od <b>'+total+'</b> pojmova';var empty=document.getElementById('pojm-empty'),grid=document.getElementById('pojm-grid');if(visible===0){if(empty)empty.style.display='block';if(grid)grid.style.display='none';}else{if(empty)empty.style.display='none';if(grid)grid.style.display='';}}
-document.addEventListener('DOMContentLoaded',function(){var s=document.getElementById('pojm-search');if(s){s.addEventListener('input',function(){POJM_STATE.q=s.value;pojmApply();});}});
+document.addEventListener('DOMContentLoaded',function(){var s=document.getElementById('pojm-search');if(s){s.addEventListener('input',function(){POJM_STATE.q=s.value;pojmApply();if(s.value.length>2)track('pojm_search',{q_length:s.value.length},'engagement');});}});
 // ══ END TRACKING + FEEDBACK ══
 
 </script>
+
 <div class="session-summary" id="session-summary"><div class="ss-title">🎉 Poglavlje završeno!</div><div class="ss-grid" id="ss-grid"></div><button class="nb primary" onclick="document.getElementById('session-summary').classList.remove('show')">Nastavi →</button></div>
+
+
+<!-- Feedback modal (v1) -->
+<div class="modal-backdrop" id="fb-modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="fb-modal-title" onclick="if(event.target===this)closeFeedbackModal()">
+  <div class="modal" role="document">
+    <button class="modal-close" onclick="closeFeedbackModal()" aria-label="Zatvori">✕</button>
+    <div class="modal-ico">📝</div>
+    <div class="modal-eye">PRIJAVA · PRIJEDLOG</div>
+    <div class="modal-title" id="fb-modal-title">Javi nam što ne valja</div>
+    <div class="modal-desc">Uočio/la si grešku u sadržaju, bug ili imaš prijedlog? <strong>Opiši ovdje</strong> — čitamo svaku poruku.</div>
+    <div class="modal-msg" id="fb-msg"></div>
+    <form class="fb-form" id="fb-form" onsubmit="return submitFeedback(event)">
+      <label class="fb-label">Vrsta poruke</label>
+      <div class="fb-types" role="radiogroup" aria-label="Vrsta poruke">
+        <label class="fb-type-opt"><input type="radio" name="fb-type" value="content_error" checked><span>📖 Greška u sadržaju</span></label>
+        <label class="fb-type-opt"><input type="radio" name="fb-type" value="bug"><span>🐛 Bug u aplikaciji</span></label>
+        <label class="fb-type-opt"><input type="radio" name="fb-type" value="suggestion"><span>💡 Prijedlog</span></label>
+        <label class="fb-type-opt"><input type="radio" name="fb-type" value="praise"><span>💚 Pohvala</span></label>
+      </div>
+      <label class="fb-label" for="fb-message">Poruka <span class="fb-req">*</span></label>
+      <textarea id="fb-message" class="fb-textarea" required minlength="3" maxlength="5000" rows="5" placeholder="Opiši što si uočio/la — što detaljnije, lakše ćemo popraviti. Npr. 'U kvizu pitanje 3 ima grešku: točan odgovor je X, a ne Y.'"></textarea>
+      <div class="fb-counter"><span id="fb-char-count">0</span> / 5000</div>
+      <label class="fb-label" for="fb-email">Tvoj e-mail <span class="fb-hint">(neobavezno — samo ako želiš odgovor)</span></label>
+      <input type="email" id="fb-email" class="modal-input" placeholder="tvoj@email.hr" autocomplete="email">
+      <button type="submit" class="modal-submit" id="fb-submit" style="width:100%;margin-top:14px">Pošalji →</button>
+      <div class="modal-small" style="margin-top:10px">Tvoj e-mail čuvamo samo za odgovor. Ništa drugo ne šaljemo.</div>
+    </form>
+  </div>
+</div>
+<button type="button" class="fb-float" onclick="openFeedbackModal()" aria-label="Javi grešku ili prijedlog" title="Prijavi grešku / prijedlog">📝</button>
+
 </body>
 </html>
 `

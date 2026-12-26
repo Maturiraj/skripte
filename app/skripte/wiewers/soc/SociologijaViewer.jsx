@@ -1,10 +1,7 @@
 'use client'
-import { useState } from 'react'
-import { SOC_RAZINA } from '../../data/sociologija/index'
+import { useEffect, useRef, useState } from 'react'
+import { SOC_RAZINA, ucitajPoglavlje } from '../../data/sociologija/index'
 
-import SocLesson from './SocLesson'
-
-const ispit = new Date('2027-06-04T14:00:00+02:00')
 const COLOR = '#e9b446'
 const COLOR_DIM = 'rgba(233,180,70,.10)'
 const COLOR_BORDER = 'rgba(233,180,70,.25)'
@@ -12,14 +9,37 @@ const COLOR_BORDER = 'rgba(233,180,70,.25)'
 export default function SociologijaViewer({ subject, onBack }) {
   const [selectedChapterId, setSelectedChapterId] = useState(null)
 
+  const [ucitano, setUcitano] = useState(null) // { id, html } | { id, greska }
+  const okvir = useRef(null)
+
   const razina = SOC_RAZINA
-  const chapterHtml = selectedChapterId ? razina?.chapters?.[selectedChapterId] : null
+  const poglavlje = ucitano?.id === selectedChapterId ? ucitano : null
+
+  useEffect(() => {
+    if (!selectedChapterId) return
+    let vrijedi = true
+    ucitajPoglavlje(selectedChapterId)
+      .then((html) => { if (vrijedi) setUcitano({ id: selectedChapterId, html }) })
+      .catch(() => { if (vrijedi) setUcitano({ id: selectedChapterId, greska: true }) })
+    return () => { vrijedi = false }
+  }, [selectedChapterId])
+
+  // Izbornik u poglavlju javlja koje poglavlje treba otvoriti.
+  useEffect(() => {
+    const naPoruku = ({ source, data }) => {
+      if (!okvir.current || source !== okvir.current.contentWindow || data?.tip !== 'soc-poglavlje') return
+      if (SOC_RAZINA.poglavlja.some((p) => p.id === data.id)) setSelectedChapterId(data.id)
+    }
+    window.addEventListener('message', naPoruku)
+    return () => window.removeEventListener('message', naPoruku)
+  }, [])
+
   const chapterMeta = selectedChapterId
     ? razina?.poglavlja?.find((p) => p.id === selectedChapterId)
     : null
 
   // ─── Chapter view — full-height iframe ───────────────────────────────────
-  if (chapterHtml) {
+  if (selectedChapterId) {
     return (
       <div style={{ display: 'flex', flexDirection: 'column', height: 'calc(100vh - 58px)' }}>
         {/* Thin back-bar */}
@@ -59,8 +79,21 @@ export default function SociologijaViewer({ subject, onBack }) {
           </span>
         </div>
 
-        <SocLesson key={selectedChapterId} chapter={chapterMeta} html={chapterHtml}
-          chapters={razina.poglavlja} onSelect={setSelectedChapterId} />
+        {/* Full-doc iframe — srcDoc renders complete HTML including its own CSS/JS/fonts */}
+        {poglavlje?.html ? (
+          <iframe
+            key={selectedChapterId}
+            ref={okvir}
+            srcDoc={poglavlje.html}
+            style={{ flex: 1, width: '100%', border: 'none', display: 'block' }}
+            sandbox="allow-scripts allow-same-origin allow-forms allow-popups"
+            title={`Sociologija · ${chapterMeta?.naslov}`}
+          />
+        ) : (
+          <p role="status" style={{ padding: 24, color: 'var(--muted)' }}>
+            {poglavlje?.greska ? 'Poglavlje se nije učitalo. Vrati se na popis i pokušaj ponovo.' : 'Učitavanje poglavlja…'}
+          </p>
+        )}
       </div>
     )
   }
@@ -144,9 +177,7 @@ export default function SociologijaViewer({ subject, onBack }) {
         </div>
 
         <p style={{ fontSize: 15, color: 'var(--muted)', lineHeight: 1.7, maxWidth: 540, margin: '0 0 32px' }}>
-          Prvi rok · {ispit.toLocaleString('hr-HR', { timeZone: 'Europe/Zagreb', dateStyle: 'long', timeStyle: 'short' })}
-          <br />
-          <a style={{color: COLOR}} href="https://www.ncvvo.hr/wp-content/uploads/2026/09/SOC-2027.pdf" target="_blank" rel="noopener noreferrer">Ispitni katalog NCVVO-a (PDF)</a>
+          Kompletna priprema za maturu iz sociologije. Klasici, teorije, metode i koncepti — sve što treba znati.
         </p>
 
         {/* Chapter list */}
@@ -165,7 +196,7 @@ export default function SociologijaViewer({ subject, onBack }) {
 
         <div style={{ display: 'flex', flexDirection: 'column', gap: 10 }}>
           {poglavlja.map((p) => {
-            const available = !!(razina?.chapters?.[p.id])
+            const available = p.implemented
             return (
               <button
                 key={p.id}

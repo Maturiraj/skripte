@@ -1,14 +1,14 @@
-// S06 · uvoz_sociologije.py
-export const sociologijaS06Html = `<!DOCTYPE html>
+// Izrađeno iz Maturiraj_Sociologija_S06_v20.html (scripts/skripta-prompts/sociologija-emit.mjs). Ne uređuj ručno.
 
+export default `<!DOCTYPE html>
 <html lang="hr">
-<head><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
-<meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Maturiraj.hr — Sociologija · S06 · Stratifikacija i pokretljivost</title>
-
-
-
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;500;700&family=Outfit:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
 <style>
 @media print{body{background:#fff!important;color:#111!important}body::before,body::after,.sidebar,.sb-hamburger,.sb-overlay,.tabs-wrap,.nav-row,.hero,.scroll-top,.confetti-piece{display:none!important}.shell{display:block!important}.main{width:100%!important}.content-wrap{padding:0!important;animation:none!important}.layer{display:none!important}.layer.print-target{display:block!important}.box-20{background:#f8f6f0!important;border:2px solid #DAA520!important;padding:20px!important}.print-header{display:block!important;text-align:center;margin-bottom:20px;padding-bottom:14px;border-bottom:2px solid #DAA520}.print-header h1{font-family:'Outfit',sans-serif;font-size:22px;color:#8B6914}.print-header p{font-family:'Lora',serif;font-size:12px;color:#666}.no-print{display:none!important}}
 :root{--bg:#0C0A04;--sur:#141008;--ele:#1C160A;--card:#221A0B;--hov:#2E2210;--inp:#141008;--bd:rgba(218,165,32,.10);--bdm:rgba(218,165,32,.18);--bdl:rgba(218,165,32,.32);--amber:#DAA520;--amber-l:#F0C040;--amber-d:#8B6914;--bd-am:rgba(218,165,32,.26);--dim-am:rgba(218,165,32,.09);--glow-am:rgba(218,165,32,.045);--honey:#E8B830;--bd-ho:rgba(232,184,48,.24);--dim-ho:rgba(232,184,48,.09);--cream:#D4C088;--bd-cr:rgba(212,192,136,.22);--dim-cr:rgba(212,192,136,.07);--violet:#7C5CBF;--bd-v:rgba(124,92,191,.22);--dim-v:rgba(124,92,191,.09);--red:#C0392B;--bd-r:rgba(192,57,43,.22);--dim-r:rgba(192,57,43,.10);--green:#27AE60;--bd-g:rgba(39,174,96,.22);--dim-g:rgba(39,174,96,.09);--blue:#2980B9;--bd-b:rgba(41,128,185,.22);--dim-b:rgba(41,128,185,.10);--t1:#F0E0B0;--t2:#A89860;--t3:#5A4828;--t4:#3A2810;--font:'Space Grotesk',system-ui,sans-serif;--serif:'Lora',Georgia,serif;--display:'Outfit',sans-serif;--mono:'JetBrains Mono',monospace;--r1:4px;--r2:8px;--r3:12px;--r4:16px;--r5:24px;--sb:258px}
@@ -239,621 +239,714 @@ body::after{content:'';position:fixed;inset:0;background:radial-gradient(ellipse
 .drill-prog{font-family:var(--mono);font-size:10px;color:var(--t3)}
 /* ══ END RESTORED ══ */
 </style>
-<style>@media(max-width:720px){.tabs-wrap{padding-left:58px!important}.sb-hamburger{top:5px;left:8px}.main{min-width:0}.sec-hdr,.slbl,.bc{flex-wrap:wrap}.sec-badge,.slbl,.bc span{min-width:0;max-width:100%;white-space:normal!important;line-height:1.55}.read-time{flex-shrink:0}.scroll-hint{max-width:100%;overflow-x:auto}}.cp-item{scroll-margin-top:85px}.nav-row{flex-wrap:wrap;gap:8px}.nav-row .nb{white-space:normal}.sb-item{line-height:1.5}body{overflow-wrap:anywhere}</style></head>
+<style>@media(max-width:560px){.sec-badge,.read-time{white-space:normal;min-width:0;flex-shrink:1}}</style>
+</head>
 <body>
 <div class="shell">
 <div class="sb-hamburger" onclick="toggleSidebar()"><span></span><span></span><span></span></div>
 <div class="sb-overlay" id="overlay" onclick="closeSidebar()"></div>
 <nav class="sidebar" id="sidebar">
-<div class="sb-brand"><div class="sb-logo">🏛</div><div><div class="sb-name">Maturiraj.hr</div><div class="sb-sub">sociologija</div></div></div>
-<div class="sb-prog-wrap"><div class="sb-prog-label"><span>napredak</span><span id="prog-pct">0%</span></div><div class="sb-prog-track"><div class="sb-prog-bar" id="prog-bar" style="width:0%"></div></div></div>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-<div style="padding:10px 14px;margin-top:auto"></div>
-<a class="sb-item" href="#" onclick="goSoc(1);return false">S01 · Sociološka imaginacija</a><a class="sb-item" href="#" onclick="goSoc(2);return false">S02 · Metode istraživanja</a><a class="sb-item" href="#" onclick="goSoc(3);return false">S03 · Razvoj društava</a><a class="sb-item" href="#" onclick="goSoc(4);return false">S04 · Kultura i devijantnost</a><a class="sb-item" href="#" onclick="goSoc(5);return false">S05 · Socijalizacija i identitet</a><a class="sb-item active" href="#" onclick="goSoc(6);return false">S06 · Stratifikacija i pokretljivost</a><a class="sb-item" href="#" onclick="goSoc(7);return false">S07 · Siromaštvo i isključenost</a><a class="sb-item" href="#" onclick="goSoc(8);return false">S08 · Obitelj i brak</a><a class="sb-item" href="#" onclick="goSoc(9);return false">S09 · Obrazovanje i školstvo</a><a class="sb-item" href="#" onclick="goSoc(10);return false">S10 · Religija i ideologija</a><a class="sb-item" href="#" onclick="goSoc(11);return false">S11 · Rad i ekonomija</a><a class="sb-item" href="#" onclick="goSoc(12);return false">S12 · Društvene promjene</a><div class="sb-footer">S06 / 12 · Stratifikacija i pokretljivost</div>
+  <div class="sb-brand"><div class="sb-logo">🏛</div><div><div class="sb-name">Maturiraj.hr</div><div class="sb-sub">sociologija</div></div></div>
+  <div class="sb-prog-wrap"><div class="sb-prog-label"><span>napredak</span><span id="prog-pct">0%</span></div><div class="sb-prog-track"><div class="sb-prog-bar" id="prog-bar" style="width:0%"></div></div></div>
+  <div class="sb-era">// 1. Sociološka imaginacija</div>
+  <a class="sb-item" href="#" onclick="parent.postMessage({tip:'soc-poglavlje',id:'poglavlje-01'},'*');return false"><span class="sb-dot"></span>S01 · Sociološki pogled</a>
+  <a class="sb-item" href="#" onclick="parent.postMessage({tip:'soc-poglavlje',id:'poglavlje-02'},'*');return false"><span class="sb-dot"></span>S02 · Metode istraživanja</a>
+  <div class="sb-era">// 2. Pojedinac i društvo</div>
+  <a class="sb-item" href="#" onclick="parent.postMessage({tip:'soc-poglavlje',id:'poglavlje-03'},'*');return false"><span class="sb-dot"></span>S03 · Razvoj društava</a>
+  <a class="sb-item" href="#" onclick="parent.postMessage({tip:'soc-poglavlje',id:'poglavlje-04'},'*');return false"><span class="sb-dot"></span>S04 · Kultura i devijantnost</a>
+  <a class="sb-item" href="#" onclick="parent.postMessage({tip:'soc-poglavlje',id:'poglavlje-05'},'*');return false"><span class="sb-dot"></span>S05 · Socijalizacija i identitet</a>
+  <div class="sb-era">// 3. Stratifikacija</div>
+  <a class="sb-item active" href="#" onclick="parent.postMessage({tip:'soc-poglavlje',id:'poglavlje-06'},'*');return false"><span class="sb-dot"></span>S06 · Stratifikacija i pokretljivost</a>
+  <a class="sb-item" href="#" onclick="parent.postMessage({tip:'soc-poglavlje',id:'poglavlje-07'},'*');return false"><span class="sb-dot"></span>S07 · Siromaštvo i isključenost</a>
+  <div class="sb-era">// 4. Institucije</div>
+  <a class="sb-item" href="#" onclick="parent.postMessage({tip:'soc-poglavlje',id:'poglavlje-08'},'*');return false"><span class="sb-dot"></span>S08 · Obitelj i brak</a>
+  <a class="sb-item" href="#" onclick="parent.postMessage({tip:'soc-poglavlje',id:'poglavlje-09'},'*');return false"><span class="sb-dot"></span>S09 · Obrazovanje i školstvo</a>
+  <a class="sb-item" href="#" onclick="parent.postMessage({tip:'soc-poglavlje',id:'poglavlje-10'},'*');return false"><span class="sb-dot"></span>S10 · Religija i ideologija</a>
+  <div class="sb-era">// 5. Analiza društva</div>
+  <a class="sb-item" href="#" onclick="parent.postMessage({tip:'soc-poglavlje',id:'poglavlje-11'},'*');return false"><span class="sb-dot"></span>S11 · Rad i ekonomija</a>
+  <a class="sb-item" href="#" onclick="parent.postMessage({tip:'soc-poglavlje',id:'poglavlje-12'},'*');return false"><span class="sb-dot"></span>S12 · Društvene promjene</a>
+  <div style="padding:10px 14px;margin-top:auto"><a href="/discere/sociologija" target="_blank" rel="noopener" style="display:flex;align-items:center;gap:8px;padding:10px 12px;background:rgba(233,180,70,.06);border:1px solid rgba(233,180,70,.18);border-radius:8px;text-decoration:none"><div style="width:22px;height:22px;border-radius:6px;background:linear-gradient(135deg,#DAA520,#f5d170);display:flex;align-items:center;justify-content:center;font-family:var(--display);font-size:11px;font-weight:900;color:#120900;flex-shrink:0">D</div><div><div style="font-family:var(--display);font-size:9px;font-weight:700;color:#DAA520;letter-spacing:1px">DISCERE</div><div style="font-family:var(--mono);font-size:8px;color:var(--t3)">Zadaci s matura 2010.–2025.</div></div></a></div>
+  <div class="sb-footer">06 / 12 · stratifikacija i pokretljivost<br>maturiraj.hr · sociologija · v1</div>
 </nav>
 <main class="main">
 <div class="content-wrap">
-<div class="bc"><span>maturiraj.hr</span><span class="bc-sep">/</span><span>sociologija</span><span class="bc-sep">/</span><span class="bc-cur">S06 · Stratifikacija i pokretljivost</span></div>
+  <div class="bc"><span>maturiraj.hr</span><span class="bc-sep">/</span><span>sociologija</span><span class="bc-sep">/</span><span class="bc-cur">S06 · Stratifikacija i pokretljivost</span></div>
+  <div id="from-banner" class="from-banner" style="display:none"><span class="from-banner-ico">←</span><span>Dolaziš iz <strong>S05 · Socijalizacija i identitet</strong>. Nastavljaš sa stratifikacijom.</span></div>
 
-<div class="hero">
-<div class="hero-orb-a"></div><div class="hero-orb-b"></div>
-<div class="hero-chapter">S06  ·  Područje 2.2  ·  Stratifikacija</div>
-<div class="hero-title">Stratifikacija<br/><span>i pokretljivost</span></div>
-<div class="hero-sub">Ropstvo, kaste, staleži, klase. Marx, Weber, Wright — tri teorije nejednakosti. Uzlazna, silazna, inter/intrageneracijska mobilnost. Svaki rok na maturi.</div>
-<div class="hero-meta"><span class="hchip am">⏱ 28 min</span><span class="hchip ho">★ Svaki rok</span><span class="hchip vi">📊 ~6 bodova</span></div>
-<div class="hero-progress-row">
-<div class="hero-ring"><svg viewbox="0 0 52 52"><circle cx="26" cy="26" fill="none" r="22" stroke="rgba(218,165,32,.12)" stroke-width="4"></circle><circle cx="26" cy="26" fill="none" id="hero-ring-circle" r="22" stroke="url(#rg6)" stroke-dasharray="138.23" stroke-dashoffset="138.23" stroke-linecap="round" stroke-width="4"></circle><defs><lineargradient id="rg6" x1="0%" x2="100%" y1="0%" y2="0%"><stop offset="0%" style="stop-color:#8B6914"></stop><stop offset="100%" style="stop-color:#F0C040"></stop></lineargradient></defs></svg><div class="hero-ring-text" id="hero-ring-text">0%</div></div>
-<div><div id="hero-prog-lbl" style="font-family:var(--mono);font-size:10px;color:var(--t3)">0 / 8 tabova završeno</div><div class="pt" style="margin-top:4px"><div class="pb" id="hero-pb" style="width:0%"></div></div></div>
-</div>
-</div>
+  <div class="hero">
+    <div class="hero-orb-a"></div><div class="hero-orb-b"></div>
+    <div class="hero-chapter">S06 &nbsp;·&nbsp; Područje 2.2 &nbsp;·&nbsp; Stratifikacija</div>
+    <div class="hero-title">Stratifikacija<br><span>i pokretljivost</span></div>
+    <div class="hero-sub">Ropstvo, kaste, staleži, klase. Marx, Weber, Wright — tri teorije nejednakosti. Uzlazna, silazna, inter/intrageneracijska mobilnost.</div>
+    <div class="hero-meta"><span class="hchip am">⏱ 28 min</span><span class="hchip vi">📊 ~6 bodova</span></div>
+    <div class="hero-progress-row">
+      <div class="hero-ring"><svg viewBox="0 0 52 52"><circle cx="26" cy="26" r="22" fill="none" stroke="rgba(218,165,32,.12)" stroke-width="4"/><circle cx="26" cy="26" r="22" fill="none" stroke="url(#rg6)" stroke-width="4" stroke-linecap="round" stroke-dasharray="138.23" stroke-dashoffset="138.23" id="hero-ring-circle"/><defs><linearGradient id="rg6" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" style="stop-color:#8B6914"/><stop offset="100%" style="stop-color:#F0C040"/></linearGradient></defs></svg><div class="hero-ring-text" id="hero-ring-text">0%</div></div>
+      <div><div style="font-family:var(--mono);font-size:10px;color:var(--t3)" id="hero-prog-lbl">0 / 8 tabova završeno</div><div class="pt" style="margin-top:4px"><div class="pb" id="hero-pb" style="width:0%"></div></div></div>
+    </div>
+  </div>
+  <div class="countdown" id="countdown" aria-label="Do mature" style="display:none"></div>
 
-<div class="tabs-wrap" id="tabs-wrap"><div class="tabs" id="tabbar">
-<div class="tab on" id="tab-0" onclick="sw(0)">📖 Gradivo<span class="tab-badge">✓</span></div>
-<div class="tab" id="tab-1" onclick="sw(1)">🔬 Perspektive<span class="tab-badge">✓</span></div>
-<div class="tab" id="tab-2" onclick="sw(2)">📍 Scenariji<span class="tab-badge">✓</span></div>
-<div class="tab" id="tab-3" onclick="sw(3)">🃏 Kartice<span class="tab-badge">✓</span></div>
-<div class="tab" id="tab-4" onclick="sw(4)">⚡ Drill<span class="tab-badge">✓</span></div>
-<div class="tab" id="tab-5" onclick="sw(5)">🎯 Poveži<span class="tab-badge">✓</span></div>
-<div class="tab" id="tab-6" onclick="sw(6)">🧠 Kviz<span class="tab-badge">✓</span></div>
-<div class="tab" id="tab-7" onclick="sw(7)">✅ Checkpoint<span class="tab-badge">✓</span></div>
-<div class="tab" id="tab-8" onclick="sw(8)">📚 Pojmovnik<span class="tab-badge">✓</span></div>
-</div></div>
-<div class="tabs-spacer"></div>
-<!-- TAB 0 · GRADIVO -->
-<div class="layer on" id="l0">
-<div class="tags"><span class="pill p-am">stratifikacija</span><span class="pill p-ho">klase</span><span class="pill p-v">Marx</span><span class="pill p-g">Weber</span><span class="pill p-r">pokretljivost</span><span class="pill p-b">kaste</span></div>
-<div class="box-warn">
-<div class="bw-ico">🇭🇷</div>
-<div class="bw-body">
-<div class="bw-title">Stratifikacija u HR — konkretni podaci</div>
-<div class="bw-txt"><strong>Gini koeficijent HR ≈ 0.30</strong> (Eurostat, 2023) — ispod EU prosjeka. No <strong>regionalna nejednakost</strong> je visoka: prosječna plaća u Gradu Zagrebu gotovo dvostruka u odnosu na Virovitičko-podravsku županiju. Weberov model (klasa + status + moć) bolje objašnjava HR realnost od čisto Marxovog — npr. svećenik visok status, niski prihod.</div>
-</div>
-</div>
-<div class="lens-box">
-<div class="lens-ico">🔬</div>
-<div class="lens-body">
-<div class="lens-title">Kako 3 perspektive gledaju stratifikaciju i pokretljivost?</div>
-<div class="lens-txt"><strong>Funkcionalizam</strong> · Nejednakost je <em>funkcionalna</em> — privlači talentirane u važna zanimanja (Davis-Moore teza). · <strong>Konflikt</strong> · Nejednakost = eksploatacija · <strong>Interakcionizam</strong> · Klasa = subjektivno iskustvo</div>
-</div>
-<button aria-label="Otvori tab Perspektive" class="lens-cta" onclick="sw(1)">Puna analiza →</button>
-</div>
-<div class="slbl">01 · Stratifikacija i diferencijacija <span class="read-time">⏱ 2 min</span></div>
-<div class="box-int"><div class="box-int-lbl">📊 Definicija</div><div class="box-int-txt"><strong>Društvena stratifikacija</strong> = strukturirana, stabilna i trajna nejednakost među skupinama u nekom društvu. Podupire je skup ideja — <em>ideologija</em>. Osnovna komponenta stratifikacije je <strong>stratum</strong> (društveni sloj) — skupina s jednakim životnim šansama.<br/><br/>Razlika: <em>diferencijacija</em> = nejednakost koja nastaje jer ljudi obavljaju različite aktivnosti. <em>Stratifikacija</em> = strukturirana, trajna nejednakost s hijerarhijskim redom.</div></div>
-<div class="con scroll-hint">
-<div class="cr"><div class="ck">⛓ Ropstvo</div><div class="cv">Ekstreman oblik nejednakosti — <strong>osobe posjeduju druge osobe</strong>. Najzatvoreniji sistem. Povijesni primjeri: antički Rim, američki jug. Zabranjeno kroz 19. st.</div></div>
-<div class="cr"><div class="ck">🕌 Kaste</div><div class="cv">Vezano uz <strong>indijski potkontinent + hinduizam</strong>. 4 varne + nedodirljivi (daliti). Potpuno zatvoreni sistem — nema mobilnosti. Status se nasljeđuje.</div></div>
-<div class="cr"><div class="ck">🏰 Staleži</div><div class="cv">Europsko feudalno društvo. Aristokracija, svećenstvo, treći stalež (građani, seljaci). <strong>Djelomična mobilnost</strong> bila je moguća (za razliku od kasti).</div></div>
-<div class="cr"><div class="ck">💼 Klase</div><div class="cv">Moderni sistem. Temelje se na <strong>ekonomskim resursima</strong>, fluidne su, granice nisu strogo određene. Mobilnost je moguća. Osnova: prihod, zanimanje, obrazovanje.</div></div>
-</div>
-<!-- SVG: Stratifikacijska piramida -->
-<div class="av-canvas">
-<div class="av-title">🔺 Stratifikacijska piramida — od najzatvorenijeg prema najotvorenijem</div>
-<svg style="max-width:100%;height:auto" viewbox="0 0 680 130" xmlns="http://www.w3.org/2000/svg">
-<!-- 4 stacked bars representing openness -->
-<rect fill="rgba(192,57,43,.12)" height="26" rx="6" stroke="rgba(192,57,43,.35)" stroke-width="1.5" width="200" x="240" y="10"></rect>
-<text fill="#C0392B" font-family="Outfit" font-size="10" font-weight="700" text-anchor="middle" x="340" y="28">⛓ ROPSTVO</text>
-<text fill="#A89860" font-family="Lora" font-size="9" text-anchor="middle" x="580" y="28">Nema mobilnosti · osoba = vlasništvo</text>
-<rect fill="rgba(218,165,32,.10)" height="26" rx="6" stroke="rgba(218,165,32,.3)" stroke-width="1.5" width="320" x="180" y="42"></rect>
-<text fill="#DAA520" font-family="Outfit" font-size="10" font-weight="700" text-anchor="middle" x="340" y="60">🕌 KASTE</text>
-<text fill="#A89860" font-family="Lora" font-size="9" text-anchor="middle" x="580" y="60">Potpuno zatvoreni · nasljeđuje se</text>
-<rect fill="rgba(41,128,185,.09)" height="26" rx="6" stroke="rgba(41,128,185,.25)" stroke-width="1.5" width="480" x="100" y="74"></rect>
-<text fill="#2980B9" font-family="Outfit" font-size="10" font-weight="700" text-anchor="middle" x="340" y="92">🏰 STALEŽI</text>
-<text fill="#A89860" font-family="Lora" font-size="9" text-anchor="middle" x="580" y="92">Djelomična mobilnost · Europski feudalizam</text>
-<rect fill="rgba(39,174,96,.09)" height="26" rx="6" stroke="rgba(39,174,96,.25)" stroke-width="1.5" width="640" x="20" y="106"></rect>
-<text fill="#27AE60" font-family="Outfit" font-size="10" font-weight="700" text-anchor="middle" x="340" y="124">💼 KLASE</text>
-<text fill="#A89860" font-family="Lora" font-size="9" text-anchor="middle" x="580" y="124">Najotvoreniji · mobilnost moguća</text>
-<!-- Arrow left indicating openness -->
-<text fill="#5A4828" font-family="JetBrains Mono" font-size="8" text-anchor="middle" writing-mode="tb" x="10" y="65">ZATVOR.</text>
-<polygon fill="rgba(192,57,43,.4)" points="10,10 6,20 14,20"></polygon>
-<line stroke="rgba(218,165,32,.2)" stroke-width="1" x1="10" x2="10" y1="20" y2="130"></line>
-<polygon fill="rgba(39,174,96,.4)" points="10,132 6,122 14,122"></polygon>
-</svg>
-</div>
-<div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">02 · Teorije stratifikacije</div>
+
+  <div class="tabs-wrap" id="tabs-wrap"><div class="tabs" id="tabbar">
+    <div class="tab on" onclick="sw(0)" id="tab-0">📖 Gradivo<span class="tab-badge">✓</span></div>
+    <div class="tab" onclick="sw(1)" id="tab-1">🔬 Perspektive<span class="tab-badge">✓</span></div>
+    <div class="tab" onclick="sw(2)" id="tab-2">📍 Scenariji<span class="tab-badge">✓</span></div>
+    <div class="tab" onclick="sw(3)" id="tab-3">🃏 Kartice<span class="tab-badge">✓</span></div>
+    <div class="tab" onclick="sw(4)" id="tab-4">⚡ Drill<span class="tab-badge">✓</span></div>
+    <div class="tab" onclick="sw(5)" id="tab-5">🎯 Poveži<span class="tab-badge">✓</span></div>
+    <div class="tab" onclick="sw(6)" id="tab-6">🧠 Kviz<span class="tab-badge">✓</span></div>
+    <div class="tab" onclick="sw(7)" id="tab-7">✅ Checkpoint<span class="tab-badge">✓</span></div>
+    <div class="tab" onclick="sw(8)" id="tab-8">📚 Pojmovnik<span class="tab-badge">✓</span></div>
+
+  </div></div>
+  <div class="tabs-spacer"></div>
+
+  <!-- TAB 0 · GRADIVO -->
+  <div class="layer on" id="l0">
+    <div class="tags"><span class="pill p-am">stratifikacija</span><span class="pill p-ho">klase</span><span class="pill p-v">Marx</span><span class="pill p-g">Weber</span><span class="pill p-r">pokretljivost</span><span class="pill p-b">kaste</span></div>
+    <div class="box-warn">
+      <div class="bw-ico">🇭🇷</div>
+      <div class="bw-body">
+        <div class="bw-title">Stratifikacija u HR — konkretni podaci</div>
+        <div class="bw-txt"><strong>Gini koeficijent HR ≈ 0.30</strong> (Eurostat, 2023) — ispod EU prosjeka. No <strong>regionalna nejednakost</strong> je visoka: prosječna plaća u Gradu Zagrebu gotovo dvostruka u odnosu na Virovitičko-podravsku županiju. Weberov model (klasa + status + moć) bolje objašnjava HR realnost od čisto Marxovog — npr. svećenik visok status, niski prihod.</div>
+      </div>
+    </div>
+
+
+    <div class="lens-box">
+      <div class="lens-ico">🔬</div>
+      <div class="lens-body">
+        <div class="lens-title">Kako 3 perspektive gledaju stratifikaciju i pokretljivost?</div>
+        <div class="lens-txt"><strong>Funkcionalizam</strong> · Nejednakost je <em>funkcionalna</em> — privlači talentirane u važna zanimanja (Davis-Moore teza). · <strong>Konflikt</strong> · Nejednakost = eksploatacija · <strong>Interakcionizam</strong> · Klasa = subjektivno iskustvo</div>
+      </div>
+      <button class="lens-cta" onclick="sw(1)" aria-label="Otvori tab Perspektive">Puna analiza →</button>
+    </div>
+
+
+    <div class="slbl">01 · Stratifikacija i diferencijacija <span class="read-time">⏱ 2 min</span></div>
+    <div class="box-int"><div class="box-int-lbl">📊 Definicija</div><div class="box-int-txt"><strong>Društvena stratifikacija</strong> = strukturirana, stabilna i trajna nejednakost među skupinama u nekom društvu. Podupire je skup ideja — <em>ideologija</em>. Osnovna komponenta stratifikacije je <strong>stratum</strong> (društveni sloj) — skupina s jednakim životnim šansama.<br><br>Razlika: <em>diferencijacija</em> = nejednakost koja nastaje jer ljudi obavljaju različite aktivnosti. <em>Stratifikacija</em> = strukturirana, trajna nejednakost s hijerarhijskim redom.</div></div>
+    <div class="con scroll-hint">
+      <div class="cr"><div class="ck">⛓ Ropstvo</div><div class="cv">Ekstreman oblik nejednakosti — <strong>osobe posjeduju druge osobe</strong>. Najzatvoreniji sistem. Povijesni primjeri: antički Rim, američki jug. Zabranjeno kroz 19. st.</div></div>
+      <div class="cr"><div class="ck">🕌 Kaste</div><div class="cv">Vezano uz <strong>indijski potkontinent + hinduizam</strong>. 4 varne + nedodirljivi (daliti). Potpuno zatvoreni sistem — nema mobilnosti. Status se nasljeđuje.</div></div>
+      <div class="cr"><div class="ck">🏰 Staleži</div><div class="cv">Europsko feudalno društvo. Aristokracija, svećenstvo, treći stalež (građani, seljaci). <strong>Djelomična mobilnost</strong> bila je moguća (za razliku od kasti).</div></div>
+      <div class="cr"><div class="ck">💼 Klase</div><div class="cv">Moderni sistem. Temelje se na <strong>ekonomskim resursima</strong>, fluidne su, granice nisu strogo određene. Mobilnost je moguća. Osnova: prihod, zanimanje, obrazovanje.</div></div>
+    </div>
+
+
+    <!-- SVG: Stratifikacijska piramida -->
+    <div class="av-canvas">
+      <div class="av-title">🔺 Stratifikacijska piramida — od najzatvorenijeg prema najotvorenijem</div>
+      <svg viewBox="0 0 680 130" xmlns="http://www.w3.org/2000/svg" style="max-width:100%;height:auto">
+        <!-- 4 stacked bars representing openness -->
+        <rect x="240" y="10" width="200" height="26" rx="6" fill="rgba(192,57,43,.12)" stroke="rgba(192,57,43,.35)" stroke-width="1.5"/>
+        <text x="340" y="28" text-anchor="middle" font-family="Outfit" font-size="10" fill="#C0392B" font-weight="700">⛓ ROPSTVO</text>
+        <text x="580" y="28" text-anchor="middle" font-family="Lora" font-size="9" fill="#A89860">Nema mobilnosti · osoba = vlasništvo</text>
+        <rect x="180" y="42" width="320" height="26" rx="6" fill="rgba(218,165,32,.10)" stroke="rgba(218,165,32,.3)" stroke-width="1.5"/>
+        <text x="340" y="60" text-anchor="middle" font-family="Outfit" font-size="10" fill="#DAA520" font-weight="700">🕌 KASTE</text>
+        <text x="580" y="60" text-anchor="middle" font-family="Lora" font-size="9" fill="#A89860">Potpuno zatvoreni · nasljeđuje se</text>
+        <rect x="100" y="74" width="480" height="26" rx="6" fill="rgba(41,128,185,.09)" stroke="rgba(41,128,185,.25)" stroke-width="1.5"/>
+        <text x="340" y="92" text-anchor="middle" font-family="Outfit" font-size="10" fill="#2980B9" font-weight="700">🏰 STALEŽI</text>
+        <text x="580" y="92" text-anchor="middle" font-family="Lora" font-size="9" fill="#A89860">Djelomična mobilnost · Europski feudalizam</text>
+        <rect x="20" y="106" width="640" height="26" rx="6" fill="rgba(39,174,96,.09)" stroke="rgba(39,174,96,.25)" stroke-width="1.5"/>
+        <text x="340" y="124" text-anchor="middle" font-family="Outfit" font-size="10" fill="#27AE60" font-weight="700">💼 KLASE</text>
+        <text x="580" y="124" text-anchor="middle" font-family="Lora" font-size="9" fill="#A89860">Najotvoreniji · mobilnost moguća</text>
+        <!-- Arrow left indicating openness -->
+        <text x="10" y="65" text-anchor="middle" font-family="JetBrains Mono" font-size="8" fill="#5A4828" writing-mode="tb">ZATVOR.</text>
+        <polygon points="10,10 6,20 14,20" fill="rgba(192,57,43,.4)"/>
+        <line x1="10" y1="20" x2="10" y2="130" stroke="rgba(218,165,32,.2)" stroke-width="1"/>
+        <polygon points="10,132 6,122 14,122" fill="rgba(39,174,96,.4)"/>
+      </svg>
+    </div>
+
+    <div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">02 · Teorije stratifikacije</div>
 <span class="read-time">⏱ 4 min</span><div class="sec-line"></div></div>
+    <div class="pro-chip-wrap">
+      <span class="pro-chip-pre">Treba ti <b>Davis-Moore teza</b> (zašto su liječnici bolje plaćeni) kroz primjer?</span>
+      <a href="/ai-profesor?ctx=s06_davis_moore" target="_blank" rel="noopener" class="pro-chip" onclick="track('upsell_click',{ctx:'pro_chip_s06_davis_moore',variant:'chip',target:'ai_profesor'},'conversion')"><span class="pro-chip-ico">✦</span>Pitaj AI profesora</a>
+    </div>
 
-<!-- SVG: 4 teorije stratifikacije -->
-<div class="av-canvas">
-<div class="av-title">📊 Četiri teorije stratifikacije — klikni za detalje</div>
-<svg style="max-width:100%;height:auto" viewbox="0 0 680 170" xmlns="http://www.w3.org/2000/svg">
-<g class="svg-hotspot" onclick="showSvgTt(event,'Funkcionalizam (Davis-Moore)','Stratifikacija je NUŽNA za društvo — osigurava da se najvažnija mjesta popune najsposobnijim ljudima. Nejednake nagrade su nužne: ako bi svaka pozicija bila jednako plaćena, nema motivacije. Kritika: kako možemo znati koje je radno mjesto zaista najvažnije? Zašto je odvjetnik važniji od nastavnika?')">
-<rect fill="rgba(39,174,96,.07)" height="140" rx="12" stroke="rgba(39,174,96,.2)" stroke-width="1.5" width="150" x="10" y="15"></rect>
-<text fill="#27AE60" font-family="Outfit" font-size="10" font-weight="700" text-anchor="middle" x="85" y="37">FUNKCIONALIZAM</text>
-<text fill="#A89860" font-family="Lora" font-size="8.5" text-anchor="middle" x="85" y="53">Davis-Moore</text>
-<text fill="#F0E0B0" font-family="Lora" font-size="9" text-anchor="middle" x="85" y="73">Stratifikacija je</text>
-<text fill="#F0E0B0" font-family="Lora" font-size="9" text-anchor="middle" x="85" y="88">nužna — privlači</text>
-<text fill="#F0E0B0" font-family="Lora" font-size="9" text-anchor="middle" x="85" y="103">talent na važna</text>
-<text fill="#F0E0B0" font-family="Lora" font-size="9" text-anchor="middle" x="85" y="118">mjesta</text>
-<text fill="#5A4828" font-family="JetBrains Mono" font-size="7.5" text-anchor="middle" x="85" y="140">↗ klikni</text>
-</g>
-<g class="svg-hotspot" onclick="showSvgTt(event,'Marx — Teorija klasa','Dvije klase: BURŽOAZIJA (vlasnici sredstava za proizvodnju) i PROLETARIJAT (radnička klasa). Stalno su u klasnoj borbi jer imaju suprotstavljene interese. Klasa po sebi = zajednički položaj. Klasa za sebe = svjesna je svojih interesa i djeluje. Kapitalizam je eksploatacija: radnici stvaraju vrijednost, kapitalisti je prisvajaju.')">
-<rect fill="rgba(192,57,43,.07)" height="140" rx="12" stroke="rgba(192,57,43,.2)" stroke-width="1.5" width="150" x="175" y="15"></rect>
-<text fill="#C0392B" font-family="Outfit" font-size="10" font-weight="700" text-anchor="middle" x="250" y="37">MARX</text>
-<text fill="#A89860" font-family="Lora" font-size="8.5" text-anchor="middle" x="250" y="53">Teorija klasa</text>
-<text fill="#F0E0B0" font-family="Lora" font-size="9" text-anchor="middle" x="250" y="73">Dvije klase:</text>
-<text fill="#F0E0B0" font-family="Lora" font-size="9" text-anchor="middle" x="250" y="88">buržoazija vs</text>
-<text fill="#F0E0B0" font-family="Lora" font-size="9" text-anchor="middle" x="250" y="103">proletarijat</text>
-<text fill="#F0E0B0" font-family="Lora" font-size="9" text-anchor="middle" x="250" y="118">Klasna borba</text>
-<text fill="#5A4828" font-family="JetBrains Mono" font-size="7.5" text-anchor="middle" x="250" y="140">↗ klikni</text>
-</g>
-<g class="svg-hotspot" onclick="showSvgTt(event,'Weber — 3 dimenzije stratifikacije','Weber: stratifikacija ima TRI DIMENZIJE koje su teorijski odvojene ali u zbilji često povezane: (1) KLASE = ekonomski poredak (imovina, prihod, zanimanje), (2) STATUSNE GRUPE = socijalni poredak (prestiž, ugled, čast), (3) STRANKE = politički poredak (moć, utjecaj). Primjer: bogat čovjek može imati nizak prestiž; svećenik visok prestiž ali malo novca.')">
-<rect fill="rgba(41,128,185,.07)" height="140" rx="12" stroke="rgba(41,128,185,.2)" stroke-width="1.5" width="150" x="340" y="15"></rect>
-<text fill="#2980B9" font-family="Outfit" font-size="10" font-weight="700" text-anchor="middle" x="415" y="37">WEBER</text>
-<text fill="#A89860" font-family="Lora" font-size="8.5" text-anchor="middle" x="415" y="53">3 dimenzije</text>
-<text fill="#F0E0B0" font-family="Lora" font-size="9" text-anchor="middle" x="415" y="73">Klase (ekon.)</text>
-<text fill="#F0E0B0" font-family="Lora" font-size="9" text-anchor="middle" x="415" y="88">Status (prestiž)</text>
-<text fill="#F0E0B0" font-family="Lora" font-size="9" text-anchor="middle" x="415" y="103">Stranke (moć)</text>
-<text fill="#F0E0B0" font-family="Lora" font-size="9" text-anchor="middle" x="415" y="118">→ sve 3 dim.</text>
-<text fill="#5A4828" font-family="JetBrains Mono" font-size="7.5" text-anchor="middle" x="415" y="140">↗ klikni</text>
-</g>
-<g (menadžeri)="kontradiktorna" class="svg-hotspot" između="" klasa.')"="" klasna="" lokacija="" onclick="showSvgTt(event,'Wright — Kontradiktorne klasne lokacije','Erik Olin Wright razrađuje Marxa: tri dimenzije kontrole nad kapitalističkom proizvodnjom: (1) kontrola nad novčanim kapitalom, (2) kontrola nad fizičkim sredstvima za proizvodnju, (3) kontrola nad radnom snagom. Buržoazija = kontrolira sve 3. Radnička klasa = ništa. Sitni kapitalisti = rade na svojim. „Bijeli ovratnici" —="">
-<rect fill="rgba(124,92,191,.07)" height="140" rx="12" stroke="rgba(124,92,191,.2)" stroke-width="1.5" width="165" x="505" y="15"></rect>
-<text fill="#9B59B6" font-family="Outfit" font-size="10" font-weight="700" text-anchor="middle" x="587" y="37">WRIGHT</text>
-<text fill="#A89860" font-family="Lora" font-size="8.5" text-anchor="middle" x="587" y="53">3 dim. kontrole</text>
-<text fill="#F0E0B0" font-family="Lora" font-size="9" text-anchor="middle" x="587" y="73">Kapital · Sredst.</text>
-<text fill="#F0E0B0" font-family="Lora" font-size="9" text-anchor="middle" x="587" y="88">· Radna snaga</text>
-<text fill="#F0E0B0" font-family="Lora" font-size="9" text-anchor="middle" x="587" y="103">Bijeli ovratnici =</text>
-<text fill="#F0E0B0" font-family="Lora" font-size="9" text-anchor="middle" x="587" y="118">kontr. klasa. lok.</text>
-<text fill="#5A4828" font-family="JetBrains Mono" font-size="7.5" text-anchor="middle" x="587" y="140">↗ klikni</text>
-</g>
-</svg>
-</div>
+    <!-- SVG: 4 teorije stratifikacije -->
+    <div class="av-canvas">
+      <div class="av-title">📊 Četiri teorije stratifikacije — klikni za detalje</div>
+      <svg viewBox="0 0 680 170" xmlns="http://www.w3.org/2000/svg" style="max-width:100%;height:auto">
+        <g class="svg-hotspot" onclick="showSvgTt(event,'Funkcionalizam (Davis-Moore)','Stratifikacija je NUŽNA za društvo — osigurava da se najvažnija mjesta popune najsposobnijim ljudima. Nejednake nagrade su nužne: ako bi svaka pozicija bila jednako plaćena, nema motivacije. Kritika: kako možemo znati koje je radno mjesto zaista najvažnije? Zašto je odvjetnik važniji od nastavnika?')">
+          <rect x="10" y="15" width="150" height="140" rx="12" fill="rgba(39,174,96,.07)" stroke="rgba(39,174,96,.2)" stroke-width="1.5"/>
+          <text x="85" y="37" text-anchor="middle" font-family="Outfit" font-size="10" fill="#27AE60" font-weight="700">FUNKCIONALIZAM</text>
+          <text x="85" y="53" text-anchor="middle" font-family="Lora" font-size="8.5" fill="#A89860">Davis-Moore</text>
+          <text x="85" y="73" text-anchor="middle" font-family="Lora" font-size="9" fill="#F0E0B0">Stratifikacija je</text>
+          <text x="85" y="88" text-anchor="middle" font-family="Lora" font-size="9" fill="#F0E0B0">nužna — privlači</text>
+          <text x="85" y="103" text-anchor="middle" font-family="Lora" font-size="9" fill="#F0E0B0">talent na važna</text>
+          <text x="85" y="118" text-anchor="middle" font-family="Lora" font-size="9" fill="#F0E0B0">mjesta</text>
+          <text x="85" y="140" text-anchor="middle" font-family="JetBrains Mono" font-size="7.5" fill="#5A4828">↗ klikni</text>
+        </g>
+        <g class="svg-hotspot" onclick="showSvgTt(event,'Marx — Teorija klasa','Dvije klase: BURŽOAZIJA (vlasnici sredstava za proizvodnju) i PROLETARIJAT (radnička klasa). Stalno su u klasnoj borbi jer imaju suprotstavljene interese. Klasa po sebi = zajednički položaj. Klasa za sebe = svjesna je svojih interesa i djeluje. Kapitalizam je eksploatacija: radnici stvaraju vrijednost, kapitalisti je prisvajaju.')">
+          <rect x="175" y="15" width="150" height="140" rx="12" fill="rgba(192,57,43,.07)" stroke="rgba(192,57,43,.2)" stroke-width="1.5"/>
+          <text x="250" y="37" text-anchor="middle" font-family="Outfit" font-size="10" fill="#C0392B" font-weight="700">MARX</text>
+          <text x="250" y="53" text-anchor="middle" font-family="Lora" font-size="8.5" fill="#A89860">Teorija klasa</text>
+          <text x="250" y="73" text-anchor="middle" font-family="Lora" font-size="9" fill="#F0E0B0">Dvije klase:</text>
+          <text x="250" y="88" text-anchor="middle" font-family="Lora" font-size="9" fill="#F0E0B0">buržoazija vs</text>
+          <text x="250" y="103" text-anchor="middle" font-family="Lora" font-size="9" fill="#F0E0B0">proletarijat</text>
+          <text x="250" y="118" text-anchor="middle" font-family="Lora" font-size="9" fill="#F0E0B0">Klasna borba</text>
+          <text x="250" y="140" text-anchor="middle" font-family="JetBrains Mono" font-size="7.5" fill="#5A4828">↗ klikni</text>
+        </g>
+        <g class="svg-hotspot" onclick="showSvgTt(event,'Weber — 3 dimenzije stratifikacije','Weber: stratifikacija ima TRI DIMENZIJE koje su teorijski odvojene ali u zbilji često povezane: (1) KLASE = ekonomski poredak (imovina, prihod, zanimanje), (2) STATUSNE GRUPE = socijalni poredak (prestiž, ugled, čast), (3) STRANKE = politički poredak (moć, utjecaj). Primjer: bogat čovjek može imati nizak prestiž; svećenik visok prestiž ali malo novca.')">
+          <rect x="340" y="15" width="150" height="140" rx="12" fill="rgba(41,128,185,.07)" stroke="rgba(41,128,185,.2)" stroke-width="1.5"/>
+          <text x="415" y="37" text-anchor="middle" font-family="Outfit" font-size="10" fill="#2980B9" font-weight="700">WEBER</text>
+          <text x="415" y="53" text-anchor="middle" font-family="Lora" font-size="8.5" fill="#A89860">3 dimenzije</text>
+          <text x="415" y="73" text-anchor="middle" font-family="Lora" font-size="9" fill="#F0E0B0">Klase (ekon.)</text>
+          <text x="415" y="88" text-anchor="middle" font-family="Lora" font-size="9" fill="#F0E0B0">Status (prestiž)</text>
+          <text x="415" y="103" text-anchor="middle" font-family="Lora" font-size="9" fill="#F0E0B0">Stranke (moć)</text>
+          <text x="415" y="118" text-anchor="middle" font-family="Lora" font-size="9" fill="#F0E0B0">→ sve 3 dim.</text>
+          <text x="415" y="140" text-anchor="middle" font-family="JetBrains Mono" font-size="7.5" fill="#5A4828">↗ klikni</text>
+        </g>
+        <g class="svg-hotspot" onclick="showSvgTt(event,'Wright — Kontradiktorne klasne lokacije','Erik Olin Wright razrađuje Marxa: tri dimenzije kontrole nad kapitalističkom proizvodnjom: (1) kontrola nad novčanim kapitalom, (2) kontrola nad fizičkim sredstvima za proizvodnju, (3) kontrola nad radnom snagom. Buržoazija = kontrolira sve 3. Radnička klasa = ništa. Sitni kapitalisti = rade na svojim. „Bijeli ovratnici" (menadžeri) = kontradiktorna klasna lokacija — između klasa.')">
+          <rect x="505" y="15" width="165" height="140" rx="12" fill="rgba(124,92,191,.07)" stroke="rgba(124,92,191,.2)" stroke-width="1.5"/>
+          <text x="587" y="37" text-anchor="middle" font-family="Outfit" font-size="10" fill="#9B59B6" font-weight="700">WRIGHT</text>
+          <text x="587" y="53" text-anchor="middle" font-family="Lora" font-size="8.5" fill="#A89860">3 dim. kontrole</text>
+          <text x="587" y="73" text-anchor="middle" font-family="Lora" font-size="9" fill="#F0E0B0">Kapital · Sredst.</text>
+          <text x="587" y="88" text-anchor="middle" font-family="Lora" font-size="9" fill="#F0E0B0">· Radna snaga</text>
+          <text x="587" y="103" text-anchor="middle" font-family="Lora" font-size="9" fill="#F0E0B0">Bijeli ovratnici =</text>
+          <text x="587" y="118" text-anchor="middle" font-family="Lora" font-size="9" fill="#F0E0B0">kontr. klasa. lok.</text>
+          <text x="587" y="140" text-anchor="middle" font-family="JetBrains Mono" font-size="7.5" fill="#5A4828">↗ klikni</text>
+        </g>
+      </svg>
+    </div>
+    <div class="pro-card">
+      <div class="pro-header">
+        <span class="pro-badge"><span class="pro-badge-dot"></span>Pro</span>
+        <span class="pro-eyebrow">AI profesor</span>
+      </div>
+      <div class="pro-title">Miješa ti se <b>Weberova tripartitna stratifikacija</b> s Marxom?</div>
+      <div class="pro-sub">AI profesor ti razdvoji klasu, status i moć kroz današnji primjer (Elon Musk vs kraljica Elizabeta II).</div>
+      <div class="pro-cta-row">
+        <a href="/ai-profesor?ctx=s06_weber" target="_blank" rel="noopener" class="pro-cta" onclick="track('upsell_click',{ctx:'pro_card_s06_weber',variant:'card',target:'ai_profesor'},'conversion')">Pokreni razgovor →</a>
+        <span class="pro-cta-sec">3 min odgovor · <b>u Pro planu</b></span>
+      </div>
+    </div>
 
-<div class="svg-tooltip" id="svg-tooltip" onclick="hideSvgTt()"><span class="svg-tt-close" onclick="hideSvgTt()">✕</span><div class="svg-tt-title" id="svg-tt-title"></div><div class="svg-tt-body" id="svg-tt-body"></div></div>
-<div class="box-tip"><div class="bt-ico">💡</div><div class="bt-body"><div class="bt-title">Maturski trick — Marx vs Weber</div><div class="bt-txt"><strong>Marx</strong>: stratifikacija ima JEDNU dimenziju = ekonomska (sredstva za proizvodnju). <strong>Weber</strong>: TRI dimenzije = klase (ekon.) + statusne grupe (prestiž) + stranke (moć). Dobar primjer za Webera: bogat narko-diler ima visok ekonomski kapital ali nizak prestiž. To Weber može objasniti, Marx ne. Pitanje: tko govori o prestizu neovisnom od novca? Weber.</div></div></div>
-<div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">03 · Weber — 3 dimenzije detaljno</div><span class="read-time">⏱ 2 min</span><div class="sec-line"></div></div>
-<div class="con scroll-hint">
-<div class="cr"><div class="ck">💰 Ekonomski poredak</div><div class="cv">Klase — raspodjela ekonomskih dobara. Razlikuju se po <strong>imovini, kvalifikacijama i vještini</strong>. Klasna situacija: šanse za pristup dobrima i uslugama.</div></div>
-<div class="cr"><div class="ck">🏆 Socijalni poredak</div><div class="cv">Statusne grupe — raspodjela <strong>društvenog prestiža</strong> (ugled, počasti, poštovanje). Možeš biti bogat ali niskoprestižan (drug dealer) ili siromašan ali visokoprestižan (redovnik).</div></div>
-<div class="cr"><div class="ck">⚡ Politički poredak</div><div class="cv">Stranke — raspodjela <strong>političke moći</strong>. Sposobnost nametanja volje drugima. Teoretski odvojeno od ekonomije, ali u zbilji najčešće su sve tri dimenzije usklađene.</div></div>
-</div>
-<div class="box-tip"><div class="bt-ico">💡</div><div class="bt-body"><div class="bt-title">Marx vs Weber — ključna razlika</div><div class="bt-txt"><strong>Marx</strong>: stratifikacija ima JEDNU dimenziju — ekonomsku (odnos prema sredstvima za proizvodnju). Sve ostalo je nadgradnja. <strong>Weber</strong>: stratifikacija ima TRI dimenzije koje su relativno autonomne. Primjer koji dokazuje Webera: svećenik = visok prestiž, niska ekonomska moć.</div></div></div>
-<div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">04 · Marx — klasa po sebi i klasa za sebe</div><span class="read-time">⏱ 2 min</span><div class="sec-line"></div></div>
-<div class="prose"><strong>Karl Marx</strong>: dvije temeljne klase su u stalnom sukobu jer imaju suprotstavljene interese.</div>
-<div class="av-canvas">
-<div class="av-title">⚡ Marx — Klasa po sebi → Klasa za sebe</div>
-<svg style="max-width:100%;height:auto" viewbox="0 0 680 80" xmlns="http://www.w3.org/2000/svg">
-<rect fill="rgba(192,57,43,.07)" height="58" rx="10" stroke="rgba(192,57,43,.2)" stroke-width="1.5" width="290" x="10" y="12"></rect>
-<text fill="#C0392B" font-family="Outfit" font-size="11" font-weight="700" text-anchor="middle" x="155" y="33">KLASA PO SEBI</text>
-<text fill="#F0E0B0" font-family="Lora" font-size="9.5" text-anchor="middle" x="155" y="50">Objektivni zajednički položaj</text>
-<text fill="#A89860" font-family="Lora" font-size="9" text-anchor="middle" x="155" y="64">Radnici JESU klasa, ali nisu svjesni toga</text>
-<polygon fill="rgba(192,57,43,.4)" points="305,40 322,33 322,47"></polygon>
-<text fill="#DAA520" font-family="JetBrains Mono" font-size="9" text-anchor="middle" x="337" y="44">klasna</text>
-<text fill="#DAA520" font-family="JetBrains Mono" font-size="9" text-anchor="middle" x="337" y="56">svijest</text>
-<polygon fill="rgba(192,57,43,.4)" points="368,40 385,33 385,47"></polygon>
-<rect fill="rgba(39,174,96,.07)" height="58" rx="10" stroke="rgba(39,174,96,.2)" stroke-width="1.5" width="280" x="390" y="12"></rect>
-<text fill="#27AE60" font-family="Outfit" font-size="11" font-weight="700" text-anchor="middle" x="530" y="33">KLASA ZA SEBE</text>
-<text fill="#F0E0B0" font-family="Lora" font-size="9.5" text-anchor="middle" x="530" y="50">Svjesna je svojih interesa</text>
-<text fill="#A89860" font-family="Lora" font-size="9" text-anchor="middle" x="530" y="64">Organizira se i djeluje (sindikati, revolucija)</text>
-</svg>
-</div>
-<div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">05 · Socijalna pokretljivost (mobilnost)</div>
+
+    <div class="svg-tooltip" id="svg-tooltip" onclick="hideSvgTt()"><span class="svg-tt-close" onclick="hideSvgTt()">✕</span><div class="svg-tt-title" id="svg-tt-title"></div><div class="svg-tt-body" id="svg-tt-body"></div></div>
+
+    <div class="box-tip"><div class="bt-ico">&#128161;</div><div class="bt-body"><div class="bt-title">Maturski trick &mdash; Marx vs Weber</div><div class="bt-txt"><strong>Marx</strong>: stratifikacija ima JEDNU dimenziju = ekonomska (sredstva za proizvodnju). <strong>Weber</strong>: TRI dimenzije = klase (ekon.) + statusne grupe (prestiž) + stranke (moć). Dobar primjer za Webera: bogat narko-diler ima visok ekonomski kapital ali nizak prestiž. To Weber može objasniti, Marx ne. Pitanje: tko govori o prestizu neovisnom od novca? Weber.</div></div></div>
+    <div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">03 · Weber — 3 dimenzije detaljno</div><span class="read-time">⏱ 2 min</span><div class="sec-line"></div></div>
+    <div class="con scroll-hint">
+      <div class="cr"><div class="ck">💰 Ekonomski poredak</div><div class="cv">Klase — raspodjela ekonomskih dobara. Razlikuju se po <strong>imovini, kvalifikacijama i vještini</strong>. Klasna situacija: šanse za pristup dobrima i uslugama.</div></div>
+      <div class="cr"><div class="ck">🏆 Socijalni poredak</div><div class="cv">Statusne grupe — raspodjela <strong>društvenog prestiža</strong> (ugled, počasti, poštovanje). Možeš biti bogat ali niskoprestižan (drug dealer) ili siromašan ali visokoprestižan (redovnik).</div></div>
+      <div class="cr"><div class="ck">⚡ Politički poredak</div><div class="cv">Stranke — raspodjela <strong>političke moći</strong>. Sposobnost nametanja volje drugima. Teoretski odvojeno od ekonomije, ali u zbilji najčešće su sve tri dimenzije usklađene.</div></div>
+    </div>
+    <div class="box-tip"><div class="bt-ico">💡</div><div class="bt-body"><div class="bt-title">Marx vs Weber — ključna razlika</div><div class="bt-txt"><strong>Marx</strong>: stratifikacija ima JEDNU dimenziju — ekonomsku (odnos prema sredstvima za proizvodnju). Sve ostalo je nadgradnja. <strong>Weber</strong>: stratifikacija ima TRI dimenzije koje su relativno autonomne. Primjer koji dokazuje Webera: svećenik = visok prestiž, niska ekonomska moć.</div></div></div>
+
+    <div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">04 · Marx — klasa po sebi i klasa za sebe</div><span class="read-time">⏱ 2 min</span><div class="sec-line"></div></div>
+    <div class="prose"><strong>Karl Marx</strong>: dvije temeljne klase su u stalnom sukobu jer imaju suprotstavljene interese.</div>
+    <div class="av-canvas">
+      <div class="av-title">⚡ Marx — Klasa po sebi → Klasa za sebe</div>
+      <svg viewBox="0 0 680 80" xmlns="http://www.w3.org/2000/svg" style="max-width:100%;height:auto">
+        <rect x="10" y="12" width="290" height="58" rx="10" fill="rgba(192,57,43,.07)" stroke="rgba(192,57,43,.2)" stroke-width="1.5"/>
+        <text x="155" y="33" text-anchor="middle" font-family="Outfit" font-size="11" fill="#C0392B" font-weight="700">KLASA PO SEBI</text>
+        <text x="155" y="50" text-anchor="middle" font-family="Lora" font-size="9.5" fill="#F0E0B0">Objektivni zajednički položaj</text>
+        <text x="155" y="64" text-anchor="middle" font-family="Lora" font-size="9" fill="#A89860">Radnici JESU klasa, ali nisu svjesni toga</text>
+        <polygon points="305,40 322,33 322,47" fill="rgba(192,57,43,.4)"/>
+        <text x="337" y="44" text-anchor="middle" font-family="JetBrains Mono" font-size="9" fill="#DAA520">klasna</text>
+        <text x="337" y="56" text-anchor="middle" font-family="JetBrains Mono" font-size="9" fill="#DAA520">svijest</text>
+        <polygon points="368,40 385,33 385,47" fill="rgba(192,57,43,.4)"/>
+        <rect x="390" y="12" width="280" height="58" rx="10" fill="rgba(39,174,96,.07)" stroke="rgba(39,174,96,.2)" stroke-width="1.5"/>
+        <text x="530" y="33" text-anchor="middle" font-family="Outfit" font-size="11" fill="#27AE60" font-weight="700">KLASA ZA SEBE</text>
+        <text x="530" y="50" text-anchor="middle" font-family="Lora" font-size="9.5" fill="#F0E0B0">Svjesna je svojih interesa</text>
+        <text x="530" y="64" text-anchor="middle" font-family="Lora" font-size="9" fill="#A89860">Organizira se i djeluje (sindikati, revolucija)</text>
+      </svg>
+    </div>
+
+    <div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">05 · Socijalna pokretljivost (mobilnost)</div>
+
 <span class="read-time">⏱ 3 min</span><div class="sec-line"></div></div>
+    <div class="pro-chip-wrap">
+      <span class="pro-chip-pre">Ne razumiješ <b>vertikalnu vs horizontalnu pokretljivost</b>?</span>
+      <a href="/ai-profesor?ctx=s06_pokretljivost" target="_blank" rel="noopener" class="pro-chip" onclick="track('upsell_click',{ctx:'pro_chip_s06_pokretljivost',variant:'chip',target:'ai_profesor'},'conversion')"><span class="pro-chip-ico">✦</span>Pitaj AI profesora</a>
+    </div>
+    <div class="box-int"><div class="box-int-lbl">📈 Definicija</div><div class="box-int-txt"><strong>Socijalna pokretljivost</strong> = pomicanje pojedinaca ili grupa između različitih socioekonomskih položaja. Otvorena društva = meritokratska, lakša mobilnost. Zatvorena = otežana.</div></div>
 
-<div class="box-int"><div class="box-int-lbl">📈 Definicija</div><div class="box-int-txt"><strong>Socijalna pokretljivost</strong> = pomicanje pojedinaca ili grupa između različitih socioekonomskih položaja. Otvorena društva = meritokratska, lakša mobilnost. Zatvorena = otežana.</div></div>
-<!-- SVG: Tipovi mobilnosti -->
-<div class="av-canvas">
-<div class="av-title">📊 Tipovi socijalne mobilnosti</div>
-<svg style="max-width:100%;height:auto" viewbox="0 0 680 140" xmlns="http://www.w3.org/2000/svg">
-<!-- Vertikalna -->
-<rect fill="rgba(218,165,32,.07)" height="120" rx="12" stroke="rgba(218,165,32,.2)" stroke-width="1.5" width="200" x="10" y="10"></rect>
-<text fill="#F0C040" font-family="Outfit" font-size="10" font-weight="700" text-anchor="middle" x="110" y="32">VERTIKALNA</text>
-<text fill="#F0E0B0" font-family="Lora" font-size="9" text-anchor="middle" x="110" y="50">Gore ili dolje na ljestvici</text>
-<text fill="#27AE60" font-family="Lora" font-size="10" text-anchor="middle" x="110" y="72">↑ Uzlazna</text>
-<text fill="#A89860" font-family="Lora" font-size="9.5" text-anchor="middle" x="110" y="88">seljak → poduzetnik</text>
-<text fill="#C0392B" font-family="Lora" font-size="10" text-anchor="middle" x="110" y="108">↓ Silazna</text>
-<text fill="#A89860" font-family="Lora" font-size="9.5" text-anchor="middle" x="110" y="124">poduzetnik → stečaj</text>
-<!-- Horizontalna -->
-<rect fill="rgba(41,128,185,.07)" height="120" rx="12" stroke="rgba(41,128,185,.2)" stroke-width="1.5" width="200" x="225" y="10"></rect>
-<text fill="#2980B9" font-family="Outfit" font-size="10" font-weight="700" text-anchor="middle" x="325" y="32">HORIZONTALNA</text>
-<text fill="#F0E0B0" font-family="Lora" font-size="9" text-anchor="middle" x="325" y="50">Lateralna — kretanje u prostoru</text>
-<text fill="#F0E0B0" font-family="Lora" font-size="9.5" text-anchor="middle" x="325" y="72">Selidba u drugi grad</text>
-<text fill="#F0E0B0" font-family="Lora" font-size="9.5" text-anchor="middle" x="325" y="89">Migracija u inozemstvo</text>
-<text fill="#F0E0B0" font-family="Lora" font-size="9.5" text-anchor="middle" x="325" y="106">Promjena zanimanja</text>
-<text fill="#A89860" font-family="Lora" font-size="9" text-anchor="middle" x="325" y="124">bez promjene razine</text>
-<!-- Inter/Intra -->
-<rect fill="rgba(124,92,191,.07)" height="120" rx="12" stroke="rgba(124,92,191,.2)" stroke-width="1.5" width="230" x="440" y="10"></rect>
-<text fill="#9B59B6" font-family="Outfit" font-size="10" font-weight="700" text-anchor="middle" x="555" y="32">GENERACIJSKA</text>
-<text fill="#F0E0B0" font-family="Lora" font-size="9.5" text-anchor="middle" x="555" y="55">Intrageneracijska</text>
-<text fill="#A89860" font-family="Lora" font-size="9" text-anchor="middle" x="555" y="70">jedna osoba u svom životu</text>
-<line stroke="rgba(124,92,191,.2)" stroke-width="1" x1="475" x2="635" y1="82" y2="82"></line>
-<text fill="#F0E0B0" font-family="Lora" font-size="9.5" text-anchor="middle" x="555" y="97">Intergeneracijska</text>
-<text fill="#A89860" font-family="Lora" font-size="9" text-anchor="middle" x="555" y="112">električ. sin → liječnik</text>
-<text fill="#A89860" font-family="Lora" font-size="9" text-anchor="middle" x="555" y="127">međugeneracijska prom.</text>
-</svg>
-</div>
-<div class="con scroll-hint">
-<div class="cr"><div class="ck">📏 Apsolutna mobilnost</div><div class="cv">Postotak pojedinaca koji su u nekoj kategoriji bili mobilni. Posljedica strukturnih promjena u ekonomiji — npr. industrijalizacija pomiče mase iz poljoprivrede u industriju.</div></div>
-<div class="cr"><div class="ck">⚖ Relativna mobilnost</div><div class="cv">Šanse za mobilnost jedne <strong>skupine u odnosu na drugu</strong>. Ako djeca bogatih uvijek imaju bolje šanse → niska relativna mobilnost bez obzira na apsolutnu.</div></div>
-</div>
-<div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">06 · Životne šanse i siromaštvo</div><span class="read-time">⏱ 2 min</span><div class="sec-line"></div></div>
-<div class="prose"><strong>Životne šanse</strong> (Weber) = mogućnosti i izgledi da osoba stekne zdravlje, prihode, obrazovanje, stanovanje i ostale vrijedne stvari.</div>
-<div class="sg">
-<div class="sc"><div class="sc-ico si-am">APSOLUTNO</div><div class="sc-name">Apsolutno siromaštvo</div><div class="sc-desc">Nedostatak osnovnih životnih potreba — hrane, vode, skloništa. Mjerljivo i apsolutno. Češće u nerazvijenim zemljama.</div></div>
-<div class="sc"><div class="sc-ico si-ho">RELATIVNO</div><div class="sc-name">Relativno siromaštvo</div><div class="sc-desc">Ispod standarda koji je normalan u određenom društvu. Definira se relativno — u HR može biti siromašan, u Keniji bogat.</div></div>
-<div class="sc"><div class="sc-ico si-v">ISKLJUČENOST</div><div class="sc-name">Socijalna isključenost</div><div class="sc-desc">Nemogućnost punog sudjelovanja u društvu — ne samo ekonomska, nego i socijalna, kulturna i politička marginalizacija.</div></div>
-<div class="sc"><div class="sc-ico si-r">MERITOKRACIJA</div><div class="sc-name">Meritokracija</div><div class="sc-desc">Ideal otvorenih društava — položaji prema sposobnosti i naporu. Bourdieu: mit, jer kulturni kapital daje prednost bogatima.</div></div>
-<div class="sc"><div class="sc-ico si-b">MARSHALL</div><div class="sc-name">Marshall — 3 prava</div><div class="sc-desc">Gradjanstvo = gradjansko pravo (18. st.) + političko (19. st.) + socijalno pravo (20. st.) — socijalnu državu.</div></div>
-<div class="sc"><div class="sc-ico si-g">PARKIN</div><div class="sc-name">Parkin — soc. zatvaranje</div><div class="sc-desc">Isključivanje (moćni blokiraju pristup) + uzurpacija (isključeni uzimaju resurse). Dvostruko zatvaranje = oba mehanizma.</div></div>
-<div class="sc"><div class="sc-ico si-am">BOURDIEU</div><div class="sc-name">Kulturni kapital</div><div class="sc-desc">Znanje, vještine i kulturne navike iz obitelji. Djeca bogatih imaju kulturni kapital sličan učiteljima → bolji uspjeh → reprodukcija nejednakosti.</div></div>
-<div class="sc"><div class="sc-ico si-ho">DAVIS-MOORE</div><div class="sc-name">Funkcionalistički pogled</div><div class="sc-desc">Stratifikacija je nužna — privlači najtalentiranije na najvažnija mjesta visokim nagradama. Kritika: tko određuje što je najvažnije?</div></div>
-</div>
-<div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">07 · Marshall — gradjanstvo i jednakost</div><span class="read-time">⏱ 1 min</span><div class="sec-line"></div></div>
-<div class="prose"><strong>Thomas H. Marshall</strong>: ideja jednakosti se razvijala kao ideja <em>gradjanstva</em>.</div>
-<div class="con">
-<div class="cr"><div class="ck">⚖ Gradjansko pravo</div><div class="cv">Temeljne slobode: sloboda govora, kretanja, vlasništva i pravna zaštita. Razvilo se u 18. st. Primjer: pravo na pošteno sudjenje.</div></div>
-<div class="cr"><div class="ck">🗳 Političko gradjanstvo</div><div class="cv">Pravo sudjelovanja u politici — pravo glasa, kandidature. Razvilo se u 19. st. Primjer: opće pravo glasa.</div></div>
-<div class="cr"><div class="ck">🏥 Socijalno gradjanstvo</div><div class="cv">Pravo na minimalnu ekonomsku sigurnost i sudjelovanje u životu društva. Razvilo se u 20. st. Primjer: socijalna pomoć, zdravstvena skrb.</div></div>
-</div>
-<div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">08 · Parkin — socijalno zatvaranje</div><span class="read-time">⏱ 1 min</span><div class="sec-line"></div></div>
-<div class="prose"><strong>Frank Parkin</strong>: socijalno zatvaranje = proces kojim grupe nastoje zadržati isključivu kontrolu nad resursima ograničavanjem pristupa.</div>
-<div class="sg">
-<div class="sc"><div class="sc-ico si-r">ISKLJUČIVANJE</div><div class="sc-name">Isključivanje</div><div class="sc-desc">Strategija kojom moćnija grupa isključuje druge od pristupa resursima. Primjer: diskriminacija pri zapošljavanju.</div></div>
-<div class="sc"><div class="sc-ico si-am">UZURPACIJA</div><div class="sc-name">Uzurpacija</div><div class="sc-desc">Strategija kojom isključene grupe pokušavaju prisvojiti resurse od onih koji ih kontroliraju. Primjer: štrajkovi, sindikati.</div></div>
-<div class="sc"><div class="sc-ico si-v">DVOSTRUKO</div><div class="sc-name">Dvostruko zatvaranje</div><div class="sc-desc">Kada grupa uzurpira poslodavce, ali se i sama nastoji razlikovati od onih ispod nje. Primjer: liječnici vs pacijenti i vs farmaceuti.</div></div>
-</div>
-<div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">09 · Empirijsko mjerenje klase i nejednakosti</div><span class="read-time">⏱ 2 min</span><div class="sec-line"></div></div>
-<div class="prose">Sociologinja koristi tri metode mjerenja klase — svaka hvata različitu dimenziju:</div>
-<div class="con scroll-hint">
-<div class="cr"><div class="ck">💡 Subjektivna</div><div class="cv">Temelji se na ispitanikovom <strong>osobnom osjećaju</strong>: "Kojoj klasi vi pripadate?" Problem: većina se smatra "srednja klasa" i kada su objektivno bogati ili siromašni.</div></div>
-<div class="cr"><div class="ck">🌟 Reputacijska</div><div class="cv">Klasificiranje od <strong>strane zajednice</strong>: "Kojoj klasi pripada X?" Korisna za manje zajednice. Mjeri lokalnu percepciju statusa.</div></div>
-<div class="cr"><div class="ck">📊 Objektivna</div><div class="cv">Temelji se na <strong>prihodu, obrazovanju i zanimanju</strong>. Najcˇešće korišćena u istraživanjima. EU: 60% medijana prihoda = granica siromaštva riziku.</div></div>
-</div>
-<div class="av-canvas">
-<div class="av-title">📊 Tri metode mjerenja klase (klikni za detalje)</div>
-<svg style="max-width:100%;height:auto" viewbox="0 0 680 100" xmlns="http://www.w3.org/2000/svg">
-<g class="svg-hotspot" onclick="showSvgTt(event,'Subjektivna metoda','Ispitanik sam procjenjuje klasnu pripadnost. Problem: vecina kaze srednja klasa neovisno o prihodu. Korisna za mjerenje klasne svijesti (Marx: klasa za sebe = svjesna identiteta).')">
-<rect fill="rgba(218,165,32,.07)" height="78" rx="12" stroke="rgba(218,165,32,.22)" stroke-width="1.5" width="202" x="8" y="12"></rect>
-<text fill="#F0C040" font-family="Outfit" font-size="10" font-weight="700" text-anchor="middle" x="109" y="36">SUBJEKTIVNA</text>
-<text fill="#F0E0B0" font-family="Lora" font-size="9" text-anchor="middle" x="109" y="55">Osobni osjecaj klasne</text>
-<text fill="#A89860" font-family="Lora" font-size="9" text-anchor="middle" x="109" y="71">pripodnosti</text>
-<text fill="#5A4828" font-family="JetBrains Mono" font-size="7" text-anchor="middle" x="109" y="86">klikni za detalje</text>
-</g>
-<g class="svg-hotspot" onclick="showSvgTt(event,'Reputacijska metoda','Klasificiranje od strane zajednice — susjedi, kolege procjenjuju kojoj klasi X pripada. Korisna za manje lokalne zajednice. Ogranicenje: ovisi o lokalnom kontekstu, nije prikladna za velika istrazivanja.')">
-<rect fill="rgba(124,92,191,.07)" height="78" rx="12" stroke="rgba(124,92,191,.22)" stroke-width="1.5" width="202" x="239" y="12"></rect>
-<text fill="#9B59B6" font-family="Outfit" font-size="10" font-weight="700" text-anchor="middle" x="340" y="36">REPUTACIJSKA</text>
-<text fill="#F0E0B0" font-family="Lora" font-size="9" text-anchor="middle" x="340" y="55">Procjena zajednice</text>
-<text fill="#A89860" font-family="Lora" font-size="9" text-anchor="middle" x="340" y="71">"Kojoj klasi pripada X?"</text>
-<text fill="#5A4828" font-family="JetBrains Mono" font-size="7" text-anchor="middle" x="340" y="86">klikni za detalje</text>
-</g>
-<g class="svg-hotspot" onclick="showSvgTt(event,'Objektivna metoda','Temelji se na mjerljivim podacima: prihod, obrazovanje, zanimanje. Najcešce korišcena u sociološkim istraživanjima. EU: 60% medijana prihoda = granica siromaštva riziku. Weberijanska: obuhvaca vise dimenzija.')">
-<rect fill="rgba(39,174,96,.07)" height="78" rx="12" stroke="rgba(39,174,96,.22)" stroke-width="1.5" width="202" x="470" y="12"></rect>
-<text fill="#27AE60" font-family="Outfit" font-size="10" font-weight="700" text-anchor="middle" x="571" y="36">OBJEKTIVNA</text>
-<text fill="#F0E0B0" font-family="Lora" font-size="9" text-anchor="middle" x="571" y="55">Prihod + obrazovanje</text>
-<text fill="#A89860" font-family="Lora" font-size="9" text-anchor="middle" x="571" y="71">+ zanimanje</text>
-<text fill="#5A4828" font-family="JetBrains Mono" font-size="7" text-anchor="middle" x="571" y="86">klikni za detalje</text>
-</g>
-</svg>
-</div>
-<div class="box-tip"><div class="bt-ico">📊</div><div class="bt-body"><div class="bt-title">Gini koeficijent — mjerenje nejednakosti</div><div class="bt-txt"><strong>Gini koeficijent</strong> = mjera ekonomske nejednakosti. 0 = savršena jednakost. 1 = savršena nejednakost. Skandinavija ∼0.25 (niska). SAD ∼0.41 (visoka). HR ∼0.30. Visoki Gini znaci da malo bogatih ima puno bogatstva. Nižeg Gini znaci ravnomjerniju raspodjelu.</div></div></div>
-<div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">10 · Maturski primjeri</div><span class="read-time">⏱ 3 min</span><div class="sec-line"></div></div>
-<div class="mat-ex">
-<div class="mat-ex-hd"><div class="mat-ex-title">📝 Primjer 1 — Višestruki izbor</div><div class="mat-ex-type">Weber · 3 dimenzije · 1 bod</div></div>
-<div class="mat-ex-body">
-<div class="mat-ex-q">Max Weber smatra da stratifikacija ima tri dimenzije. Koji pojam opisuje raspodjelu društvenog ugleda, časti i poštovanja — neovisno o ekonomskom položaju?</div>
-<div class="mat-ex-opts">
-<div class="mat-ex-opt"><span class="opt-letter">A.</span> ekonomski poredak (klase)</div>
-<div class="mat-ex-opt correct"><span class="opt-letter">B.</span> socijalni poredak (statusne grupe) ✓</div>
-<div class="mat-ex-opt"><span class="opt-letter">C.</span> politički poredak (stranke)</div>
-<div class="mat-ex-opt"><span class="opt-letter">D.</span> klasna borba</div>
-</div>
-<button class="mat-ex-reveal" onclick="this.style.display='none';document.getElementById('mx1').classList.add('show')">Prikaži analizu →</button>
-<div class="mat-ex-analysis" id="mx1"><div class="mat-ex-analysis-title">Zašto B?</div><div class="mat-ex-analysis-txt"><strong>Socijalni poredak</strong> = statusne grupe = raspodjela prestižа. Prestiž nije isto što i novac — svećenik, nastavnik ili sportaš mogu imati visok prestiž bez visokog prihoda. Ekonomski poredak = klase = novac/imovina. Politički poredak = stranke = moć.</div></div>
-</div>
-</div>
-<div class="mat-ex">
-<div class="mat-ex-hd"><div class="mat-ex-title">📝 Primjer 2 — Višestruki izbor</div><div class="mat-ex-type">Pokretljivost · Intergeneracijska · 1 bod</div></div>
-<div class="mat-ex-body">
-<div class="mat-ex-q">Tomislavov otac je bio radnik u tvornici. Tomislav je završio medicinski fakultet i postao liječnik. Koji je tip socijalne pokretljivosti?</div>
-<div class="mat-ex-opts">
-<div class="mat-ex-opt"><span class="opt-letter">A.</span> intrageneracijska pokretljivost</div>
-<div class="mat-ex-opt"><span class="opt-letter">B.</span> horizontalna pokretljivost</div>
-<div class="mat-ex-opt correct"><span class="opt-letter">C.</span> intergeneracijska uzlazna pokretljivost ✓</div>
-<div class="mat-ex-opt"><span class="opt-letter">D.</span> relativna mobilnost</div>
-</div>
-<button class="mat-ex-reveal" onclick="this.style.display='none';document.getElementById('mx2').classList.add('show')">Prikaži analizu →</button>
-<div class="mat-ex-analysis" id="mx2"><div class="mat-ex-analysis-title">Prepoznaj tip:</div><div class="mat-ex-analysis-txt"><strong>Intergeneracijska</strong> = promjena između generacija (otac → sin). <strong>Uzlazna</strong> = gore na ljestvici (radnik → liječnik). Intrageneracijska = isti čovjek u svom životu. Horizontalna = bez promjene razine (radnik u jednoj → radnik u drugoj tvornici).</div></div>
-</div>
-</div>
-<div class="mat-ex">
-<div class="mat-ex-hd"><div class="mat-ex-title">📝 Primjer 3 — Kratki odgovor</div><div class="mat-ex-type">Marx · Klasna borba · 1 bod</div></div>
-<div class="mat-ex-body">
-<div class="mat-ex-q">Marx razlikuje "klasu po sebi" i "klasu za sebe". Što karakterizira klasu za sebe?</div>
-<div style="font-family:var(--mono);font-size:11px;color:var(--amber-l);padding:8px 14px;background:var(--dim-am);border:1px solid var(--bd-am);border-radius:var(--r2);display:inline-block;margin-bottom:12px">Odgovor: svjesna je svojih interesa i organizira se za djelovanje (klasna svijest)</div>
-<button class="mat-ex-reveal" onclick="this.style.display='none';document.getElementById('mx3').classList.add('show')">Prikaži analizu →</button>
-<div class="mat-ex-analysis" id="mx3"><div class="mat-ex-analysis-title">Razlika:</div><div class="mat-ex-analysis-txt">Klasa <em>po sebi</em> = radnici objektivno dijele isti položaj ali nisu svjesni zajedničkih interesa. Klasa <em>za sebe</em> = razvila <strong>klasnu svijest</strong> — zna tko su neprijatelji, što želi i organizira se (sindikati, revolucija). Marx: cilj je da radnička klasa postane klasa za sebe.</div></div>
-</div>
-</div>
-<div class="print-header"><h1>Maturiraj.hr — Sociologija S06</h1><p>Stratifikacija i pokretljivost · Zapamti u 30 sekundi</p></div>
-<div class="box-20" id="zapamti-box">
-<div class="b20-lbl" style="display:flex;justify-content:space-between;align-items:center"><span>⚡ Zapamti u 30 sekundi</span><button class="print-btn no-print" onclick="printZapamti()">🖨 Isprintaj</button></div>
-<ul class="b20-list">
-<li class="b20-item"><span class="b20-dot"></span><strong>Sustavi</strong>: ropstvo (najzatvoreniji) → kaste → staleži → klase (najotvoreniji)</li>
-<li class="b20-item"><span class="b20-dot"></span><strong>Marx</strong>: buržoazija vs proletarijat · klasna borba · klasa po sebi → klasa za sebe (klasna svijest)</li>
-<li class="b20-item"><span class="b20-dot"></span><strong>Weber</strong>: 3 dimenzije = klase (ekon.) + statusne grupe (prestiž) + stranke (moć)</li>
-<li class="b20-item"><span class="b20-dot"></span><strong>Wright</strong>: 3 dimenzije kontrole · bijeli ovratnici = kontradiktorna klasna lokacija</li>
-<li class="b20-item"><span class="b20-dot"></span><strong>Vertikalna</strong> = gore/dolje · <strong>Horizontalna</strong> = u prostoru, ista razina · <strong>Intra</strong> = jedan čovjek</li>
-<li class="b20-item"><span class="b20-dot"></span><strong>Intergeneracijska</strong> = otac → sin · <strong>Apsolutna</strong> = % mobilnih · <strong>Relativna</strong> = šanse vs grupe</li>
-<li class="b20-item"><span class="b20-dot"></span><strong>Marshall</strong>: gradjanstvo = gradjansko + političko + socijalno pravo (3 faze)</li>
-<li class="b20-item"><span class="b20-dot"></span><strong>Parkin</strong>: socijalno zatvaranje = isključivanje + uzurpacija · dvostruko zatvaranje</li>
-<li class="b20-item"><span class="b20-dot"></span><strong>Apsolutno siromaštvo</strong> = nema osnovnih potreba · <strong>Relativno</strong> = ispod standarda društva</li>
-<li class="b20-item"><span class="b20-dot"></span><strong>Meritokracija</strong> = položaji prema sposobnosti · Bourdieu: kulturni kapital narušava meritokraciju</li>
-</ul>
-</div>
+    <!-- SVG: Tipovi mobilnosti -->
+    <div class="av-canvas">
+      <div class="av-title">📊 Tipovi socijalne mobilnosti</div>
+      <svg viewBox="0 0 680 140" xmlns="http://www.w3.org/2000/svg" style="max-width:100%;height:auto">
+        <!-- Vertikalna -->
+        <rect x="10" y="10" width="200" height="120" rx="12" fill="rgba(218,165,32,.07)" stroke="rgba(218,165,32,.2)" stroke-width="1.5"/>
+        <text x="110" y="32" text-anchor="middle" font-family="Outfit" font-size="10" fill="#F0C040" font-weight="700">VERTIKALNA</text>
+        <text x="110" y="50" text-anchor="middle" font-family="Lora" font-size="9" fill="#F0E0B0">Gore ili dolje na ljestvici</text>
+        <text x="110" y="72" text-anchor="middle" font-family="Lora" font-size="10" fill="#27AE60">↑ Uzlazna</text>
+        <text x="110" y="88" text-anchor="middle" font-family="Lora" font-size="9.5" fill="#A89860">seljak → poduzetnik</text>
+        <text x="110" y="108" text-anchor="middle" font-family="Lora" font-size="10" fill="#C0392B">↓ Silazna</text>
+        <text x="110" y="124" text-anchor="middle" font-family="Lora" font-size="9.5" fill="#A89860">poduzetnik → stečaj</text>
+        <!-- Horizontalna -->
+        <rect x="225" y="10" width="200" height="120" rx="12" fill="rgba(41,128,185,.07)" stroke="rgba(41,128,185,.2)" stroke-width="1.5"/>
+        <text x="325" y="32" text-anchor="middle" font-family="Outfit" font-size="10" fill="#2980B9" font-weight="700">HORIZONTALNA</text>
+        <text x="325" y="50" text-anchor="middle" font-family="Lora" font-size="9" fill="#F0E0B0">Lateralna — kretanje u prostoru</text>
+        <text x="325" y="72" text-anchor="middle" font-family="Lora" font-size="9.5" fill="#F0E0B0">Selidba u drugi grad</text>
+        <text x="325" y="89" text-anchor="middle" font-family="Lora" font-size="9.5" fill="#F0E0B0">Migracija u inozemstvo</text>
+        <text x="325" y="106" text-anchor="middle" font-family="Lora" font-size="9.5" fill="#F0E0B0">Promjena zanimanja</text>
+        <text x="325" y="124" text-anchor="middle" font-family="Lora" font-size="9" fill="#A89860">bez promjene razine</text>
+        <!-- Inter/Intra -->
+        <rect x="440" y="10" width="230" height="120" rx="12" fill="rgba(124,92,191,.07)" stroke="rgba(124,92,191,.2)" stroke-width="1.5"/>
+        <text x="555" y="32" text-anchor="middle" font-family="Outfit" font-size="10" fill="#9B59B6" font-weight="700">GENERACIJSKA</text>
+        <text x="555" y="55" text-anchor="middle" font-family="Lora" font-size="9.5" fill="#F0E0B0">Intrageneracijska</text>
+        <text x="555" y="70" text-anchor="middle" font-family="Lora" font-size="9" fill="#A89860">jedna osoba u svom životu</text>
+        <line x1="475" y1="82" x2="635" y2="82" stroke="rgba(124,92,191,.2)" stroke-width="1"/>
+        <text x="555" y="97" text-anchor="middle" font-family="Lora" font-size="9.5" fill="#F0E0B0">Intergeneracijska</text>
+        <text x="555" y="112" text-anchor="middle" font-family="Lora" font-size="9" fill="#A89860">električ. sin → liječnik</text>
+        <text x="555" y="127" text-anchor="middle" font-family="Lora" font-size="9" fill="#A89860">međugeneracijska prom.</text>
+      </svg>
+    </div>
+    <div class="con scroll-hint">
+      <div class="cr"><div class="ck">📏 Apsolutna mobilnost</div><div class="cv">Postotak pojedinaca koji su u nekoj kategoriji bili mobilni. Posljedica strukturnih promjena u ekonomiji — npr. industrijalizacija pomiče mase iz poljoprivrede u industriju.</div></div>
+      <div class="cr"><div class="ck">⚖ Relativna mobilnost</div><div class="cv">Šanse za mobilnost jedne <strong>skupine u odnosu na drugu</strong>. Ako djeca bogatih uvijek imaju bolje šanse → niska relativna mobilnost bez obzira na apsolutnu.</div></div>
+    </div>
 
-<div style="background:var(--card);border:1px solid var(--bd-am);border-radius:22px;padding:24px 28px;margin:26px 0;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;position:relative;overflow:hidden"><div style="position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,transparent,var(--amber),var(--honey),transparent)"></div><div><div style="font-family:var(--display);font-size:8px;color:var(--amber);letter-spacing:2.5px;text-transform:uppercase;margin-bottom:6px">→ Sljedeće poglavlje</div><div style="font-family:var(--serif);font-size:18px;font-weight:600;color:var(--t1);margin-bottom:4px">S07 · Siromaštvo i isključenost</div><div style="font-family:var(--serif);font-size:13px;color:var(--t2)">Uzroci siromaštva · socijalna isključenost · welfare state</div></div><span style="padding:11px 24px;background:linear-gradient(135deg,var(--amber-d),var(--amber),var(--honey));color:#0C0A04;border-radius:var(--r2);font-family:var(--display);font-size:10px;font-weight:700;letter-spacing:1.5px;cursor:pointer;text-transform:uppercase">Nastavi →</span></div>
+    <div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">06 · Životne šanse i siromaštvo</div><span class="read-time">⏱ 2 min</span><div class="sec-line"></div></div>
+    <div class="prose"><strong>Životne šanse</strong> (Weber) = mogućnosti i izgledi da osoba stekne zdravlje, prihode, obrazovanje, stanovanje i ostale vrijedne stvari.</div>
+    <div class="sg">
+      <div class="sc"><div class="sc-ico si-am">APSOLUTNO</div><div class="sc-name">Apsolutno siromaštvo</div><div class="sc-desc">Nedostatak osnovnih životnih potreba — hrane, vode, skloništa. Mjerljivo i apsolutno. Češće u nerazvijenim zemljama.</div></div>
+      <div class="sc"><div class="sc-ico si-ho">RELATIVNO</div><div class="sc-name">Relativno siromaštvo</div><div class="sc-desc">Ispod standarda koji je normalan u određenom društvu. Definira se relativno — u HR može biti siromašan, u Keniji bogat.</div></div>
+      <div class="sc"><div class="sc-ico si-v">ISKLJUČENOST</div><div class="sc-name">Socijalna isključenost</div><div class="sc-desc">Nemogućnost punog sudjelovanja u društvu — ne samo ekonomska, nego i socijalna, kulturna i politička marginalizacija.</div></div>
+      <div class="sc"><div class="sc-ico si-r">MERITOKRACIJA</div><div class="sc-name">Meritokracija</div><div class="sc-desc">Ideal otvorenih društava — položaji prema sposobnosti i naporu. Bourdieu: mit, jer kulturni kapital daje prednost bogatima.</div></div>
+      <div class="sc"><div class="sc-ico si-b">MARSHALL</div><div class="sc-name">Marshall — 3 prava</div><div class="sc-desc">Gradjanstvo = gradjansko pravo (18. st.) + političko (19. st.) + socijalno pravo (20. st.) — socijalnu državu.</div></div>
+      <div class="sc"><div class="sc-ico si-g">PARKIN</div><div class="sc-name">Parkin — soc. zatvaranje</div><div class="sc-desc">Isključivanje (moćni blokiraju pristup) + uzurpacija (isključeni uzimaju resurse). Dvostruko zatvaranje = oba mehanizma.</div></div>
+      <div class="sc"><div class="sc-ico si-am">BOURDIEU</div><div class="sc-name">Kulturni kapital</div><div class="sc-desc">Znanje, vještine i kulturne navike iz obitelji. Djeca bogatih imaju kulturni kapital sličan učiteljima → bolji uspjeh → reprodukcija nejednakosti.</div></div>
+      <div class="sc"><div class="sc-ico si-ho">DAVIS-MOORE</div><div class="sc-name">Funkcionalistički pogled</div><div class="sc-desc">Stratifikacija je nužna — privlači najtalentiranije na najvažnija mjesta visokim nagradama. Kritika: tko određuje što je najvažnije?</div></div>
+    </div>
 
-<div class="nav-row"><a class="nb" href="#" onclick="goSoc(5);return false">← S05</a><button class="nb primary" onclick="sw(1)">Perspektive →</button><button class="nb" onclick="goSoc(7)">S07 · Siromaštvo i isključenost →</button></div>
-</div>
-<!-- TAB 1 · SCENARIJI -->
-<!-- TAB 1 · PERSPEKTIVE -->
-<div class="layer" id="l1">
-<div class="slbl">01 · Tri perspektive — dolazi gotovo SVAKI put na maturi</div>
-<div class="prose">Ovo je <strong>najvažnija tablica u cijeloj sociologiji</strong>. Tri perspektive se provlače kroz SVAKU temu — obrazovanje, obitelj, religiju, stratifikaciju. Moraš ih znati napamet.</div>
-<!-- FULL 4-COLUMN TABLE -->
-<div class="scroll-hint" style="overflow-x:auto;margin:14px 0">
-<div class="cmp" style="grid-template-columns:minmax(100px,22%) 1fr 1fr 1fr;min-width:640px">
-<div class="cmp-cell cmp-hd">Aspekt</div><div class="cmp-cell cmp-hd">⚙️ Funkcionalizam</div><div class="cmp-cell cmp-hd">⚡ Konfliktna</div><div class="cmp-cell cmp-hd">🎭 Interakcionizam</div>
-<div class="cmp-cell"><strong>Ključno pitanje</strong></div><div class="cmp-cell">Kako društvo <em>funkcionira</em> kao cjelina?</div><div class="cmp-cell">Tko ima <em>moć</em> i tko je potlačen?</div><div class="cmp-cell">Kako ljudi <em>stvaraju značenja</em> u interakciji?</div>
-<div class="cmp-cell"><strong>Razina</strong></div><div class="cmp-cell"><em>Makro</em></div><div class="cmp-cell"><em>Makro</em></div><div class="cmp-cell"><em>Mikro</em></div>
-<div class="cmp-cell"><strong>Metafora</strong></div><div class="cmp-cell">Društvo = <em>organizam</em></div><div class="cmp-cell">Društvo = <em>arena borbe</em></div><div class="cmp-cell">Društvo = <em>pozornica</em></div>
-<div class="cmp-cell"><strong>Autori</strong></div><div class="cmp-cell"><em>Spencer, Durkheim, Parsons, Merton, Gans</em></div><div class="cmp-cell"><em>Marx, Coser</em></div><div class="cmp-cell"><em>Weber, Goffman, Mead, Cooley, Garfinkel</em></div>
-<div class="cmp-cell"><strong>O školi</strong></div><div class="cmp-cell">Selekcija najsposobnijih, prenosi vrijednosti</div><div class="cmp-cell">Ideološki aparat države, reproducira nejednakost</div><div class="cmp-cell">Tipiziranje i etiketiranje učenika, samoispunjujuće proročanstvo</div>
-<div class="cmp-cell"><strong>O religiji</strong></div><div class="cmp-cell">Integracija društva, socijalna kontrola</div><div class="cmp-cell">„Opijum za mase" — opravdava nejednakost</div><div class="cmp-cell">Kako vjernici pridaju značenje ritualima</div>
-<div class="cmp-cell"><strong>O obitelji</strong></div><div class="cmp-cell">Socijalizacija, emocionalna potpora, stabilizacija ličnosti</div><div class="cmp-cell">Mjesto dominacije muškaraca, klasna borba u malom</div><div class="cmp-cell">Svakodnevna pregovaranja uloga unutar obitelji</div>
-<div class="cmp-cell"><strong>Promjena</strong></div><div class="cmp-cell">Spora, evolucijska, za stabilnost</div><div class="cmp-cell">Sukob je motor promjene</div><div class="cmp-cell">Promjene nastaju iz interakcija</div>
-<div class="cmp-cell"><strong>Slabost</strong></div><div class="cmp-cell">Ignorira nejednakost i sukobe</div><div class="cmp-cell">Pretjerano naglašava sukobe</div><div class="cmp-cell">Ignorira šire strukturalne sile</div>
-</div>
-</div>
-<div class="box-tip"><div class="bt-ico">💡</div><div class="bt-body"><div class="bt-title">Maturski trick — prepoznaj po ključnim riječima</div><div class="bt-txt"><strong>Funkcionalizam:</strong> „sustav", „funkcija", „stabilnost", „konsenzus", „integracija" → odgovor je funkcionalizam.<br/><strong>Konfliktna:</strong> „moć", „nejednakost", „sukob", „eksploatacija", „klasa" → konfliktna perspektiva.<br/><strong>Interakcionizam:</strong> „značenje", „interakcija", „svakodnevica", „interpretacija", „simboli" → interakcionistička.</div></div></div>
-<div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">02 · Kako 3 perspektive gledaju stratifikaciju i pokretljivost</div><div class="sec-line"></div></div>
-<div class="prose">Zašto postoji nejednakost? 3 perspektive daju <strong>suprotne odgovore</strong> — ovo je ključna mature tema.</div>
-<div class="scroll-hint" style="overflow-x:auto;margin:14px 0">
-<div class="cmp" style="grid-template-columns:minmax(100px,22%) 1fr 1fr 1fr;min-width:640px">
-<div class="cmp-cell cmp-hd">Aspekt</div>
-<div class="cmp-cell cmp-hd">⚙️ Funkcionalizam</div>
-<div class="cmp-cell cmp-hd">⚡ Konfliktna</div>
-<div class="cmp-cell cmp-hd">🎭 Interakcionizam</div>
-<div class="cmp-cell"><strong>Kako gledaju</strong></div>
-<div class="cmp-cell">Nejednakost je <em>funkcionalna</em> — privlači talentirane u važna zanimanja (Davis-Moore teza).</div>
-<div class="cmp-cell">Nejednakost = eksploatacija · vladajuća klasa kontrolira sredstva za proizvodnju · Marx.</div>
-<div class="cmp-cell">Klasa = subjektivno iskustvo · kako ljudi doživljavaju svoj status, kako performaju klasu.</div>
-<div class="cmp-cell"><strong>Ključni autori</strong></div>
-<div class="cmp-cell"><em>Davis i Moore, Parsons</em></div>
-<div class="cmp-cell"><em>Marx (klasna borba), Weber (klasa, status, moć), Bourdieu</em></div>
-<div class="cmp-cell"><em>Goffman (stigma siromaštva), Sennett</em></div>
-</div>
-</div>
-<div class="box-tip"><div class="bt-ico">💡</div><div class="bt-body"><div class="bt-title">Maturski trick za prepoznavanje</div><div class="bt-txt"><strong>Funk:</strong> „nejednakost je funkcionalna", „motivira talentirane" → Davis-Moore.<br/><strong>Konflikt:</strong> „eksploatacija", „kontrola sredstava" → Marx.<br/><strong>Inter:</strong> „doživljaj klase", „stigma" → Sennett/Goffman.</div></div></div>
-<div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">03 · Maturski primjer</div><div class="sec-line"></div></div>
-<div class="mat-ex">
-<div class="mat-ex-hd"><div class="mat-ex-title">📝 Primjer — prepoznaj perspektivu</div><div class="mat-ex-type">S06 perspektiva · 1 bod</div></div>
-<div class="mat-ex-body">
-<div class="mat-ex-q">„Liječnici zarađuju više jer je njihov rad teži i društveno važniji — to motivira talentirane da ulažu u obrazovanje." Koja teorija?</div>
-<button class="mat-ex-reveal" onclick="this.style.display='none';document.getElementById('persp-s06-mat').classList.add('show')">Prikaži odgovor →</button>
-<div class="mat-ex-analysis" id="persp-s06-mat"><div class="mat-ex-analysis-title">Odgovor:</div><div class="mat-ex-analysis-txt">Funkcionalizam — Davis-Moore teza. Klasičan kritizirani argument: nejednakost = funkcionalni motivator.</div></div>
-</div>
-</div>
-<!-- Discere CTA -->
+    <div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">07 · Marshall — gradjanstvo i jednakost</div><span class="read-time">⏱ 1 min</span><div class="sec-line"></div></div>
+    <div class="prose"><strong>Thomas H. Marshall</strong>: ideja jednakosti se razvijala kao ideja <em>gradjanstva</em>.</div>
+    <div class="con">
+      <div class="cr"><div class="ck">⚖ Gradjansko pravo</div><div class="cv">Temeljne slobode: sloboda govora, kretanja, vlasništva i pravna zaštita. Razvilo se u 18. st. Primjer: pravo na pošteno sudjenje.</div></div>
+      <div class="cr"><div class="ck">🗳 Političko gradjanstvo</div><div class="cv">Pravo sudjelovanja u politici — pravo glasa, kandidature. Razvilo se u 19. st. Primjer: opće pravo glasa.</div></div>
+      <div class="cr"><div class="ck">🏥 Socijalno gradjanstvo</div><div class="cv">Pravo na minimalnu ekonomsku sigurnost i sudjelovanje u životu društva. Razvilo se u 20. st. Primjer: socijalna pomoć, zdravstvena skrb.</div></div>
+    </div>
 
-<div class="nav-row"><button class="nb" onclick="sw(0)">← Gradivo</button><button class="nb primary" onclick="sw(2)">Scenariji →</button></div>
-</div>
-<div class="layer" id="l2">
-<div class="slbl">Primijeni na primjer — maturski format</div>
-<div class="prose">Na pravoj maturi dobiješ <strong>situaciju iz života</strong> i moraš prepoznati pojam. Evo 8 treninga:</div>
-<div class="scn-prog"><div class="scn-prog-fill" id="scn-prog-fill" style="width:0%"></div></div>
-<div class="mat-ex"><div class="mat-ex-hd"><div class="mat-ex-title">🔍 Scenarij</div><div class="mat-ex-type" id="scn-counter">1 / 8</div></div><div class="mat-ex-body"><div id="scn-text" style="font-family:var(--serif);font-size:14.5px;color:var(--t1);line-height:1.8;margin-bottom:16px;padding:14px;background:rgba(218,165,32,.04);border-radius:var(--r2);border-left:3px solid var(--amber)"></div><div class="mat-ex-q" id="scn-q"></div><div class="sc-opts" id="scn-opts"></div><div class="sc-fb" id="scn-fb"></div><div style="text-align:center;margin-top:14px"><button class="mat-ex-reveal" id="scn-next" onclick="scnNext()" style="display:none">Sljedeći scenarij →</button></div><div id="scn-score" style="display:none"></div></div></div>
+    <div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">08 · Parkin — socijalno zatvaranje</div><span class="read-time">⏱ 1 min</span><div class="sec-line"></div></div>
+    <div class="prose"><strong>Frank Parkin</strong>: socijalno zatvaranje = proces kojim grupe nastoje zadržati isključivu kontrolu nad resursima ograničavanjem pristupa.</div>
+    <div class="sg">
+      <div class="sc"><div class="sc-ico si-r">ISKLJUČIVANJE</div><div class="sc-name">Isključivanje</div><div class="sc-desc">Strategija kojom moćnija grupa isključuje druge od pristupa resursima. Primjer: diskriminacija pri zapošljavanju.</div></div>
+      <div class="sc"><div class="sc-ico si-am">UZURPACIJA</div><div class="sc-name">Uzurpacija</div><div class="sc-desc">Strategija kojom isključene grupe pokušavaju prisvojiti resurse od onih koji ih kontroliraju. Primjer: štrajkovi, sindikati.</div></div>
+      <div class="sc"><div class="sc-ico si-v">DVOSTRUKO</div><div class="sc-name">Dvostruko zatvaranje</div><div class="sc-desc">Kada grupa uzurpira poslodavce, ali se i sama nastoji razlikovati od onih ispod nje. Primjer: liječnici vs pacijenti i vs farmaceuti.</div></div>
+    </div>
 
-<div class="nav-row"><button class="nb" onclick="sw(1)">← Perspektive</button><button class="nb primary" onclick="sw(3)">Kartice →</button></div>
-</div>
-<!-- TAB 2 · FLASHCARDS -->
-<div class="layer" id="l3">
-<div class="slbl">Flip kartice — s praćenjem znanja</div>
-<div class="fc-controls"><button class="fc-btn" onclick="fcShuffle()">🔀 Promiješaj</button><button class="fc-btn" onclick="fcReset()">🔄 Resetiraj</button><button class="fc-btn" onclick="fcShowAll()">👁 Pokaži sve</button>
-<button class="fc-btn" onclick="fcFlipBack()">🔄 Zatvori sve</button><div class="fc-stats"><span class="fc-knew" id="fc-knew-n">0</span> znao <span class="fc-didnt" id="fc-didnt-n">0</span> ne znam <span id="fc-remaining" style="color:var(--t3)">/ 16</span></div></div>
-<div class="fc-grid" id="fc-container"></div>
-<div class="fc-done" id="fc-done"><div class="fc-done-num" id="fc-done-num">0/0</div><div class="fc-done-txt" id="fc-done-txt">Rezultat</div><div style="margin-top:12px"><button class="fc-btn" onclick="fcReset()" style="padding:8px 20px">🔄 Ponovi neznane</button></div></div>
-<div class="nav-row"><button class="nb" onclick="sw(2)">← Scenariji</button><button class="nb primary" onclick="sw(4)">Drill →</button></div>
-</div>
-<!-- TAB 3 · DRILL -->
-<div class="layer" id="l4">
-<div class="slbl">Speed drill — odgovori brzo</div>
-<div class="drill-wrap">
-<div class="drill-hd"><div class="drill-lvl">⚡ STRATIFIKACIJA DRILL</div><div style="display:flex;gap:12px;align-items:center"><div class="drill-timer" id="drill-timer">0:00</div><span class="drill-wrong-badge" id="drill-wrong-badge" style="display:none">0 ✗</span><div id="drill-prog">1 / 16</div></div></div>
-<div class="drill-body"><div class="drill-q" id="drill-q">Učitavanje...</div><div class="drill-fb" id="drill-fb"></div><div class="drill-opts" id="drill-opts"></div><button class="drill-next" id="drill-next" onclick="drillNext()">Sljedeće →</button></div>
-<div class="drill-bar"><div class="drill-bar-fill" id="drill-fill" style="width:0%"></div></div>
-<div class="drill-best" id="drill-best"></div>
-<div style="text-align:center"><button class="drill-retry-wrong" id="drill-retry-wrong" onclick="drillRetryWrong()">🎯 Ponovi pogrešne</button></div>
-</div>
-<div class="nav-row"><button class="nb" onclick="sw(3)">← Kartice</button><button class="nb primary" onclick="sw(5)">Poveži →</button></div>
-</div>
-<!-- TAB 4 · POVEŽI -->
-<div class="layer" id="l5">
-<div class="slbl">Poveži pojam s definicijom</div>
-<div class="mg-diff"><span class="mg-diff-lbl">Težina:</span><button class="mg-diff-btn" id="md-4" onclick="setMatchDiff(4)">Lako (4)</button><button class="mg-diff-btn active" id="md-6" onclick="setMatchDiff(6)">Srednje (6)</button><button class="mg-diff-btn" id="md-8" onclick="setMatchDiff(8)">Teško (8)</button></div>
-<div style="background:var(--card);border:1px solid var(--bdm);border-radius:var(--r4);overflow:hidden;margin:16px 0"><div style="padding:13px 18px;border-bottom:1px solid var(--bd);display:flex;align-items:center;justify-content:space-between"><div style="font-family:var(--display);font-size:9px;font-weight:600;letter-spacing:2px;color:var(--amber);text-transform:uppercase">🎯 Poveži — <span id="mg-count">6</span> parova</div><div style="display:flex;align-items:center;gap:8px"><span class="match-timer" id="match-timer">0:00</span><div id="mg-sc" style="font-family:var(--mono);font-size:10.5px;color:var(--amber-l);font-weight:700">0 / 6</div></div></div><div style="padding:18px"><div class="mg-cols"><div><div style="font-family:var(--mono);font-size:9px;color:var(--t3);letter-spacing:1.5px;text-transform:uppercase;margin-bottom:8px;padding-bottom:6px;border-bottom:1px solid var(--bd)">Pojam</div><div id="mg-left"></div></div><div><div style="font-family:var(--mono);font-size:9px;color:var(--t3);letter-spacing:1.5px;text-transform:uppercase;margin-bottom:8px;padding-bottom:6px;border-bottom:1px solid var(--bd)">Definicija</div><div id="mg-right"></div></div></div><div id="mg-fb" style="text-align:center;font-family:var(--serif);font-size:13px;color:var(--t2);margin-top:14px;min-height:22px">Klikni pojam, pa definiciju.</div><div style="text-align:center"><button id="mg-reset" onclick="matchReset()" style="display:none;margin:10px auto 0;padding:7px 18px;border:1px solid var(--bd-am);background:var(--dim-am);color:var(--amber-l);border-radius:var(--r2);font-family:var(--mono);font-size:10.5px;cursor:pointer">🔄 Igraj ponovo</button></div></div></div>
-<div class="nav-row"><button class="nb" onclick="sw(4)">← Drill</button><button class="nb primary" onclick="sw(6)">Kviz →</button></div>
-</div>
-<!-- TAB 5 · KVIZ -->
-<div class="layer" id="l6">
-<div class="slbl">Provjera znanja — 16 pitanja</div>
-<div style="display:flex;gap:8px;margin-bottom:14px;flex-wrap:wrap"><button class="fc-btn" onclick="shuffleQuiz()">🔀 Promiješaj</button><button class="fc-btn" onclick="restartQuiz()">🔄 Resetiraj</button></div>
-<div style="background:var(--card);border:1px solid var(--bdm);border-radius:var(--r3);padding:14px 18px;margin-bottom:16px"><div style="font-family:var(--display);font-size:9px;font-weight:600;letter-spacing:2px;color:var(--amber);text-transform:uppercase;margin-bottom:10px;display:flex;justify-content:space-between;align-items:center"><span>📈 Povijest rezultata</span><span onclick="clearHistory()" style="font-family:var(--mono);font-size:9px;color:var(--t3);cursor:pointer;padding:2px 8px;border:1px solid var(--bd);border-radius:3px">Obriši</span></div><div id="qh-body"><div id="qh-empty" style="font-family:var(--serif);font-size:12px;color:var(--t3);font-style:italic">Još nema rezultata — riješi kviz prvi put.</div></div></div>
-<div class="quiz-prog-label"><span id="quiz-prog-txt">0 / 16 odgovoreno</span></div>
-<div class="quiz-prog-bar"><div class="quiz-prog-fill" id="quiz-prog-fill" style="width:0%"></div></div>
-<div id="quiz-container"></div>
-<div class="score-box" id="score"><div class="score-num" id="snum">0/0</div><div class="score-lbl" id="slbl2">Rezultat</div><div class="score-btns"><button class="nb primary" onclick="restartQuiz()">🔄 Ponovi</button><button class="nb" id="retry-btn" onclick="startRetry()" style="display:none">🎯 Ponovi pogrešne</button></div></div>
+    <div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">09 · Empirijsko mjerenje klase i nejednakosti</div><span class="read-time">&#9201; 2 min</span><div class="sec-line"></div></div>
+    <div class="prose">Sociologinja koristi tri metode mjerenja klase &mdash; svaka hvata različitu dimenziju:</div>
+    <div class="con scroll-hint">
+      <div class="cr"><div class="ck">&#128161; Subjektivna</div><div class="cv">Temelji se na ispitanikovom <strong>osobnom osjećaju</strong>: "Kojoj klasi vi pripadate?" Problem: većina se smatra "srednja klasa" i kada su objektivno bogati ili siromašni.</div></div>
+      <div class="cr"><div class="ck">&#127775; Reputacijska</div><div class="cv">Klasificiranje od <strong>strane zajednice</strong>: "Kojoj klasi pripada X?" Korisna za manje zajednice. Mjeri lokalnu percepciju statusa.</div></div>
+      <div class="cr"><div class="ck">&#128202; Objektivna</div><div class="cv">Temelji se na <strong>prihodu, obrazovanju i zanimanju</strong>. Najcˇešće korišćena u istraživanjima. EU: 60% medijana prihoda = granica siromaštva riziku.</div></div>
+    </div>
 
-<div class="nav-row"><button class="nb" onclick="sw(5)">← Poveži</button><button class="nb primary" onclick="sw(7)">Checkpoint →</button></div>
-</div>
-<!-- TAB 6 · CHECKPOINT -->
-<div class="layer" id="l7">
-<div class="slbl">Checkpoint — označi što si svladao/la</div>
-<div class="cp-wrap">
-<div class="cp-hd"><div class="cp-title">✅ Kontrolna lista — S06</div><div style="display:flex;gap:8px;align-items:center"><button class="cp-reset" onclick="cpResetAll()">Resetiraj</button><div class="cp-pct" id="cp-pct">0%</div></div></div>
-<div class="cp-body">
-<div class="cp-item" onclick="cpToggle(this)"><div class="cp-check">✓</div><div class="cp-label">Znam razliku stratifikacije i diferencijacije</div></div>
-<div class="cp-item" onclick="cpToggle(this)"><div class="cp-check">✓</div><div class="cp-label">Razumijem 4 sustava stratifikacije (ropstvo, kaste, staleži, klase)</div></div>
-<div class="cp-item" onclick="cpToggle(this)"><div class="cp-check">✓</div><div class="cp-label">Znam Marxovu teoriju klasa: buržoazija, proletarijat, klasna borba</div></div>
-<div class="cp-item" onclick="cpToggle(this)"><div class="cp-check">✓</div><div class="cp-label">Razumijem razliku klase po sebi vs klase za sebe (klasna svijest)</div></div>
-<div class="cp-item" onclick="cpToggle(this)"><div class="cp-check">✓</div><div class="cp-label">Znam Weberove 3 dimenzije stratifikacije (klase, statusne grupe, stranke)</div></div>
-<div class="cp-item" onclick="cpToggle(this)"><div class="cp-check">✓</div><div class="cp-label">Razumijem Wrightovu kontradiktornу klasnu lokaciju (bijeli ovratnici)</div></div>
-<div class="cp-item" onclick="cpToggle(this)"><div class="cp-check">✓</div><div class="cp-label">Znam sve tipove socijalne pokretljivosti (vertikalna, horizontalna, inter/intra)</div></div>
-<div class="cp-item" onclick="cpToggle(this)"><div class="cp-check">✓</div><div class="cp-label">Razumijem razliku apsolutnog i relativnog siromaštva</div></div>
-<div class="cp-item" onclick="cpToggle(this)"><div class="cp-check">✓</div><div class="cp-label">Znam što je meritokracija</div></div>
-<div class="cp-item" onclick="cpToggle(this)"><div class="cp-check">✓</div><div class="cp-label">Razumijem Marshallova 3 tipa gradjanstva (gradjansko, političko, socijalno)</div></div>
-<div class="cp-item" onclick="cpToggle(this)"><div class="cp-check">✓</div><div class="cp-label">Znam Parkinovo socijalno zatvaranje (isključivanje + uzurpacija)</div></div>
-<div class="cp-item" onclick="cpToggle(this)"><div class="cp-check">✓</div><div class="cp-label">Riješio/la kviz s 80%+ točnosti</div></div>
-</div>
-<div class="cp-footer"><span class="cp-footer-txt" id="cp-footer-txt">0 / 10 završeno</span><div class="cp-bar"><div class="cp-bar-fill" id="cp-bar-fill" style="width:0%"></div></div></div>
-</div>
-<div class="nav-row"><button class="nb" onclick="sw(6)">← Kviz</button><button class="nb primary" onclick="sw(8)">Pojmovnik →</button></div>
-</div>
-<!-- TAB 7 · POJMOVNIK -->
-<div class="layer" id="l8">
-<div class="slbl">Pojmovnik — 70 ključnih sociologijskih pojmova</div>
-<div class="tags"><span class="pill p-am">70 pojmova</span><span class="pill p-ho">12 kategorija</span><span class="pill p-v">maturski vokabular</span></div>
-<div class="box-int">
-<div class="box-int-lbl">📚 Kako koristiti</div>
-<div class="box-int-txt">Svaki maturski ispit traži poznavanje definicija. Koristi <strong>pretragu</strong> (pojam, prezime sociologa, ključna riječ) ili <strong>filtere po kategoriji</strong>. Svaki pojam ima oznaku skripte (S01–S12) gdje je detaljno obrađen.</div>
-</div>
-<div class="pojm-tools">
-<div class="pojm-search-row">
-<input aria-label="Pretraži pojmove" autocomplete="off" class="pojm-search" id="pojm-search" placeholder="🔍 Pretraži pojmove (npr. otudjenost, Bourdieu, anomija, gentrifikacija...)" type="text"/>
-<button aria-label="Očisti pretragu" class="pojm-clear" onclick="pojmClear()" type="button">✕ Očisti</button>
-</div>
-<div aria-label="Filtriraj po kategoriji" class="pojm-filters" role="group">
-<button class="pojm-filter on" data-cat="all" onclick="pojmFilter('all')">Sve<span class="n">· 70</span></button>
-<button class="pojm-filter" data-cat="paradigma" onclick="pojmFilter('paradigma')">Paradigme<span class="n">· 5</span></button>
-<button class="pojm-filter" data-cat="klasici" onclick="pojmFilter('klasici')">Klasici (Marx/Weber/Durkheim)<span class="n">· 13</span></button>
-<button class="pojm-filter" data-cat="stratifikacija" onclick="pojmFilter('stratifikacija')">Stratifikacija<span class="n">· 7</span></button>
-<button class="pojm-filter" data-cat="devijantnost" onclick="pojmFilter('devijantnost')">Kultura + devijantnost<span class="n">· 6</span></button>
-<button class="pojm-filter" data-cat="socijalizacija" onclick="pojmFilter('socijalizacija')">Socijalizacija<span class="n">· 6</span></button>
-<button class="pojm-filter" data-cat="obitelj" onclick="pojmFilter('obitelj')">Obitelj i brak<span class="n">· 6</span></button>
-<button class="pojm-filter" data-cat="obrazovanje" onclick="pojmFilter('obrazovanje')">Obrazovanje<span class="n">· 4</span></button>
-<button class="pojm-filter" data-cat="religija" onclick="pojmFilter('religija')">Religija<span class="n">· 3</span></button>
-<button class="pojm-filter" data-cat="rad" onclick="pojmFilter('rad')">Rad i ekonomija<span class="n">· 5</span></button>
-<button class="pojm-filter" data-cat="urbanizam" onclick="pojmFilter('urbanizam')">Urbanizam<span class="n">· 6</span></button>
-<button class="pojm-filter" data-cat="promjene" onclick="pojmFilter('promjene')">Društvene promjene<span class="n">· 3</span></button>
-<button class="pojm-filter" data-cat="metode" onclick="pojmFilter('metode')">Metodologija<span class="n">· 6</span></button>
-</div>
-<div class="pojm-stats" id="pojm-stats">Prikazano <b>70</b> od <b>70</b> pojmova</div>
-</div>
-<div class="pojm-grid" id="pojm-grid">
-<div class="pojm" data-cat="paradigma" data-ch="S01" data-search="sociološka imaginacija millsov pojam — sposobnost povezivanja osobnih problema s širim društvenim strukturama i povijesnim procesima. mills imaginacija osobno drustveno"><div class="pojm-head"><div class="pojm-word">Sociološka imaginacija</div><span class="pojm-chip" title="Obrađeno u S01">S01</span></div><div class="pojm-def">Millsov pojam — sposobnost povezivanja osobnih problema s širim društvenim strukturama i povijesnim procesima.</div></div>
-<div class="pojm" data-cat="paradigma" data-ch="S01" data-search="funkcionalizam paradigma koja promatra društvo kao sustav međusobno povezanih dijelova, gdje svaki dio ima svoju funkciju. durkheim, parsons. durkheim parsons sustav ravnoteza"><div class="pojm-head"><div class="pojm-word">Funkcionalizam</div><span class="pojm-chip" title="Obrađeno u S01">S01</span></div><div class="pojm-def">Paradigma koja promatra društvo kao sustav međusobno povezanih dijelova, gdje svaki dio ima svoju funkciju. Durkheim, Parsons.</div></div>
-<div class="pojm" data-cat="paradigma" data-ch="S01" data-search="konfliktna perspektiva paradigma koja naglašava sukobe interesa između društvenih skupina kao motor promjene. marx, dahrendorf. marx klasna borba sukob"><div class="pojm-head"><div class="pojm-word">Konfliktna perspektiva</div><span class="pojm-chip" title="Obrađeno u S01">S01</span></div><div class="pojm-def">Paradigma koja naglašava sukobe interesa između društvenih skupina kao motor promjene. Marx, Dahrendorf.</div></div>
-<div class="pojm" data-cat="paradigma" data-ch="S01" data-search="simbolički interakcionizam mikro paradigma — ljudi djeluju na osnovu značenja koje pridaju stvarima. mead, blumer, goffman. mead blumer goffman znacenja"><div class="pojm-head"><div class="pojm-word">Simbolički interakcionizam</div><span class="pojm-chip" title="Obrađeno u S01">S01</span></div><div class="pojm-def">Mikro paradigma — ljudi djeluju na osnovu značenja koje pridaju stvarima. Mead, Blumer, Goffman.</div></div>
-<div class="pojm" data-cat="paradigma" data-ch="S01" data-search="anomija durkheimov pojam — stanje bezakonja ili slabih normi u društvu. merton kasnije primjenjuje na devijantnost. durkheim merton bezakonje norme"><div class="pojm-head"><div class="pojm-word">Anomija</div><span class="pojm-chip" title="Obrađeno u S01">S01</span></div><div class="pojm-def">Durkheimov pojam — stanje bezakonja ili slabih normi u društvu. Merton kasnije primjenjuje na devijantnost.</div></div>
-<div class="pojm" data-cat="klasici" data-ch="S01" data-search="baza i nadgradnja marxov koncept — ekonomska baza (odnosi proizvodnje) određuje nadgradnju (pravo, politiku, kulturu, religiju). marx ekonomija ideologija"><div class="pojm-head"><div class="pojm-word">Baza i nadgradnja</div><span class="pojm-chip" title="Obrađeno u S01">S01</span></div><div class="pojm-def">Marxov koncept — ekonomska baza (odnosi proizvodnje) određuje nadgradnju (pravo, politiku, kulturu, religiju).</div></div>
-<div class="pojm" data-cat="klasici" data-ch="S11" data-search="otuđenost marxov pojam — radnik u kapitalizmu otuđen od 4 stvari: procesa rada, proizvoda, drugih radnika, samog sebe. marx rad alienacija"><div class="pojm-head"><div class="pojm-word">Otuđenost</div><span class="pojm-chip" title="Obrađeno u S11">S11</span></div><div class="pojm-def">Marxov pojam — radnik u kapitalizmu otuđen od 4 stvari: procesa rada, proizvoda, drugih radnika, samog sebe.</div></div>
-<div =="" class="pojm" data-cat="klasici" data-ch="S06" data-search="klasa po sebi / za sebe marx: „klasa po sebi" djeluje="" i="" interesa="" klasna="" marx="" objektivno="" politički.="" postoji;="" sebe"="svjesna" svijest"="" svojih="" za="" „klasa=""><div class="pojm-head"><div class="pojm-word">Klasa po sebi / za sebe</div><span class="pojm-chip" title="Obrađeno u S06">S06</span></div><div class="pojm-def">Marx: „klasa po sebi" = objektivno postoji; „klasa za sebe" = svjesna svojih interesa i djeluje politički.</div></div>
-<div class="pojm" data-cat="klasici" data-ch="S10" data-search="opijum za narod marx — religija kao sredstvo kojim vladajuća klasa umiruje eksploatirane, preusmjeravajući ih na zagrobni život. marx religija klasa"><div class="pojm-head"><div class="pojm-word">Opijum za narod</div><span class="pojm-chip" title="Obrađeno u S10">S10</span></div><div class="pojm-def">Marx — religija kao sredstvo kojim vladajuća klasa umiruje eksploatirane, preusmjeravajući ih na zagrobni život.</div></div>
-<div class="pojm" data-cat="klasici" data-ch="S06" data-search="tripartitna stratifikacija weber: društvena nejednakost ima 3 dimenzije — klasa (ekonomska), status (prestiž), moć (politika). protiv marxove jednodimenzionalne klasne analize. weber klasa status moc"><div class="pojm-head"><div class="pojm-word">Tripartitna stratifikacija</div><span class="pojm-chip" title="Obrađeno u S06">S06</span></div><div class="pojm-def">Weber: društvena nejednakost ima 3 dimenzije — klasa (ekonomska), status (prestiž), moć (politika). Protiv Marxove jednodimenzionalne klasne analize.</div></div>
-<div class="pojm" data-cat="klasici" data-ch="S03" data-search="racionalizacija weberov pojam — proces u kojem racionalnost i kalkulacija zamjenjuju tradiciju i magiju u modernom društvu. weber birokracija modernost"><div class="pojm-head"><div class="pojm-word">Racionalizacija</div><span class="pojm-chip" title="Obrađeno u S03">S03</span></div><div class="pojm-def">Weberov pojam — proces u kojem racionalnost i kalkulacija zamjenjuju tradiciju i magiju u modernom društvu.</div></div>
-<div (1905).="" class="pojm" data-cat="klasici" data-ch="S10" data-search="protestantska etika weber: kalvinistička etika (poziv, štednja, rad) nehotično stvorila kapitalizam. iz „protestantska etika i duh kapitalizma" kalvin="" kapitalizam"="" weber=""><div class="pojm-head"><div class="pojm-word">Protestantska etika</div><span class="pojm-chip" title="Obrađeno u S10">S10</span></div><div class="pojm-def">Weber: kalvinistička etika (poziv, štednja, rad) nehotično stvorila kapitalizam. Iz „Protestantska etika i duh kapitalizma" (1905).</div></div>
-<div class="pojm" data-cat="klasici" data-ch="S03" data-search="birokracija weber: idealno-tipska organizacija modernog društva — hijerarhija, pravila, specijalizacija, impersonalnost. weber organizacija modernost"><div class="pojm-head"><div class="pojm-word">Birokracija</div><span class="pojm-chip" title="Obrađeno u S03">S03</span></div><div class="pojm-def">Weber: idealno-tipska organizacija modernog društva — hijerarhija, pravila, specijalizacija, impersonalnost.</div></div>
-<div birokracija,="" class="pojm" data-cat="klasici" data-ch="S01" data-search="idealni tip weberov metodološki alat — apstraktni model stvarnosti za usporedbu, ne realan opis. „čista" kapitalizam.="" metoda="" model"="" weber="" „čisti"=""><div class="pojm-head"><div class="pojm-word">Idealni tip</div><span class="pojm-chip" title="Obrađeno u S01">S01</span></div><div class="pojm-def">Weberov metodološki alat — apstraktni model stvarnosti za usporedbu, ne realan opis. „Čista" birokracija, „čisti" kapitalizam.</div></div>
-<div class="pojm" data-cat="klasici" data-ch="S03" data-search="mehanička solidarnost durkheim: integracija tradicionalnog društva — jaka kolektivna svijest, slična iskustva, malo podjele rada. durkheim tradicionalno selo"><div class="pojm-head"><div class="pojm-word">Mehanička solidarnost</div><span class="pojm-chip" title="Obrađeno u S03">S03</span></div><div class="pojm-def">Durkheim: integracija tradicionalnog društva — jaka kolektivna svijest, slična iskustva, malo podjele rada.</div></div>
-<div class="pojm" data-cat="klasici" data-ch="S03" data-search="organska solidarnost durkheim: integracija modernog društva — razvijena podjela rada, međuovisnost specijaliziranih pojedinaca. durkheim moderno podjela rada"><div class="pojm-head"><div class="pojm-word">Organska solidarnost</div><span class="pojm-chip" title="Obrađeno u S03">S03</span></div><div class="pojm-def">Durkheim: integracija modernog društva — razvijena podjela rada, međuovisnost specijaliziranih pojedinaca.</div></div>
-<div .="" class="pojm" data-cat="klasici" data-ch="S01" data-search="društvena činjenica durkheim: stvari koje postoje izvan pojedinca i prisiljavaju ga (zakon, moral, jezik). proučavaju se „kao stvari" durkheim="" metoda="" objektivno"=""><div class="pojm-head"><div class="pojm-word">Društvena činjenica</div><span class="pojm-chip" title="Obrađeno u S01">S01</span></div><div class="pojm-def">Durkheim: stvari koje postoje izvan pojedinca i prisiljavaju ga (zakon, moral, jezik). Proučavaju se „kao stvari".</div></div>
-<div class="pojm" data-cat="klasici" data-ch="S01" data-search="kolektivna svijest durkheim: zajednička vjerovanja i osjećaji članova društva. jaka u tradicionalnom, slaba u modernom. durkheim kolektivno"><div class="pojm-head"><div class="pojm-word">Kolektivna svijest</div><span class="pojm-chip" title="Obrađeno u S01">S01</span></div><div class="pojm-def">Durkheim: zajednička vjerovanja i osjećaji članova društva. Jaka u tradicionalnom, slaba u modernom.</div></div>
-<div class="pojm" data-cat="stratifikacija" data-ch="S06" data-search="stratifikacija sustavna nejednakost — raspored ljudi u hijerarhijske slojeve prema bogatstvu, statusu, moći. slojevi nejednakost hijerarhija"><div class="pojm-head"><div class="pojm-word">Stratifikacija</div><span class="pojm-chip" title="Obrađeno u S06">S06</span></div><div class="pojm-def">Sustavna nejednakost — raspored ljudi u hijerarhijske slojeve prema bogatstvu, statusu, moći.</div></div>
-<div class="pojm" data-cat="stratifikacija" data-ch="S06" data-search="socijalna pokretljivost kretanje pojedinaca i skupina između društvenih slojeva. vertikalna (gore/dolje), horizontalna (isti sloj, nova pozicija). vertikalna horizontalna mobilnost"><div class="pojm-head"><div class="pojm-word">Socijalna pokretljivost</div><span class="pojm-chip" title="Obrađeno u S06">S06</span></div><div class="pojm-def">Kretanje pojedinaca i skupina između društvenih slojeva. Vertikalna (gore/dolje), horizontalna (isti sloj, nova pozicija).</div></div>
-<div class="pojm" data-cat="stratifikacija" data-ch="S06" data-search="davis-moore teza funkcionalistička teza — nejednakost je funkcionalna jer privlači talentirane u važna, zahtjevna zanimanja (liječnike, znanstvenike). funkcionalizam nejednakost zanimanje"><div class="pojm-head"><div class="pojm-word">Davis-Moore teza</div><span class="pojm-chip" title="Obrađeno u S06">S06</span></div><div class="pojm-def">Funkcionalistička teza — nejednakost je funkcionalna jer privlači talentirane u važna, zahtjevna zanimanja (liječnike, znanstvenike).</div></div>
-<div class="pojm" data-cat="stratifikacija" data-ch="S07" data-search="apsolutno siromaštvo nedostatak osnovnih sredstava za preživljavanje — hrana, voda, smještaj. mjeri se fiksnom linijom. siromastvo prezivljavanje"><div class="pojm-head"><div class="pojm-word">Apsolutno siromaštvo</div><span class="pojm-chip" title="Obrađeno u S07">S07</span></div><div class="pojm-def">Nedostatak osnovnih sredstava za preživljavanje — hrana, voda, smještaj. Mjeri se fiksnom linijom.</div></div>
-<div class="pojm" data-cat="stratifikacija" data-ch="S07" data-search="relativno siromaštvo životni standard ispod prosjeka društva — ne nužno gladovanje, ali isključenost iz uobičajenih obrazaca. siromastvo prosjek iskljucenost"><div class="pojm-head"><div class="pojm-word">Relativno siromaštvo</div><span class="pojm-chip" title="Obrađeno u S07">S07</span></div><div class="pojm-def">Životni standard ispod prosjeka društva — ne nužno gladovanje, ali isključenost iz uobičajenih obrazaca.</div></div>
-<div class="pojm" data-cat="stratifikacija" data-ch="S07" data-search="socijalna isključenost šira od siromaštva — onemogućenost sudjelovanja u ekonomskom, političkom i društvenom životu (romi, beskućnici, invalidi). iskljucenost marginalizacija"><div class="pojm-head"><div class="pojm-word">Socijalna isključenost</div><span class="pojm-chip" title="Obrađeno u S07">S07</span></div><div class="pojm-def">Šira od siromaštva — onemogućenost sudjelovanja u ekonomskom, političkom i društvenom životu (Romi, beskućnici, invalidi).</div></div>
-<div class="pojm" data-cat="stratifikacija" data-ch="S04" data-search="kulturni kapital bourdieuov pojam — znanje, ukusi, načini ponašanja koje baština djeca srednje klase, a koji im otvaraju vrata u obrazovanju i karijeri. bourdieu obrazovanje ukus"><div class="pojm-head"><div class="pojm-word">Kulturni kapital</div><span class="pojm-chip" title="Obrađeno u S04">S04</span></div><div class="pojm-def">Bourdieuov pojam — znanje, ukusi, načini ponašanja koje baština djeca srednje klase, a koji im otvaraju vrata u obrazovanju i karijeri.</div></div>
-<div class="pojm" data-cat="devijantnost" data-ch="S04" data-search="kultura način života neke zajednice — jezik, vjerovanja, norme, vrijednosti, rituali, materijalni predmeti. vrijednosti norme jezik"><div class="pojm-head"><div class="pojm-word">Kultura</div><span class="pojm-chip" title="Obrađeno u S04">S04</span></div><div class="pojm-def">Način života neke zajednice — jezik, vjerovanja, norme, vrijednosti, rituali, materijalni predmeti.</div></div>
-<div ).="" class="pojm" data-cat="devijantnost" data-ch="S04" data-search="etnocentrizam procjena drugih kultura iz perspektive vlastite (koja se smatra „normalnom" kultura="" kulturni="" procjena"="" relativizam.="" suprotno:=""><div class="pojm-head"><div class="pojm-word">Etnocentrizam</div><span class="pojm-chip" title="Obrađeno u S04">S04</span></div><div class="pojm-def">Procjena drugih kultura iz perspektive vlastite (koja se smatra „normalnom"). Suprotno: kulturni relativizam.</div></div>
-<div class="pojm" data-cat="devijantnost" data-ch="S04" data-search="subkultura skupina unutar šire kulture s vlastitim normama, stilom, vrijednostima (hipsteri, gameri, gotharska subkultura). potkultura stilovi"><div class="pojm-head"><div class="pojm-word">Subkultura</div><span class="pojm-chip" title="Obrađeno u S04">S04</span></div><div class="pojm-def">Skupina unutar šire kulture s vlastitim normama, stilom, vrijednostima (hipsteri, gameri, gotharska subkultura).</div></div>
-<div class="pojm" data-cat="devijantnost" data-ch="S04" data-search="devijantnost ponašanje koje krši društvene norme. relativno — što je devijantno u jednom društvu može biti normalno u drugom. norme krsenje"><div class="pojm-head"><div class="pojm-word">Devijantnost</div><span class="pojm-chip" title="Obrađeno u S04">S04</span></div><div class="pojm-def">Ponašanje koje krši društvene norme. Relativno — što je devijantno u jednom društvu može biti normalno u drugom.</div></div>
-<div class="pojm" data-cat="devijantnost" data-ch="S04" data-search="mertonova tipologija 5 načina adaptacije na jaz između kulturnih ciljeva i legalnih sredstava: konformist, inovator, ritualist, povlačeni, buntovnik. merton anomija adaptacija"><div class="pojm-head"><div class="pojm-word">Mertonova tipologija</div><span class="pojm-chip" title="Obrađeno u S04">S04</span></div><div class="pojm-def">5 načina adaptacije na jaz između kulturnih ciljeva i legalnih sredstava: konformist, inovator, ritualist, povlačeni, buntovnik.</div></div>
-<div becker="" class="pojm" data-cat="devijantnost" data-ch="S04" data-search="labeling teorija becker: devijantnost nastaje kad moćniji etiketiraju (označe) ponašanje kao takvo. „outsajderi" devijantni="" etikete="" etiketu.="" kroz="" outsideri"="" postaju=""><div class="pojm-head"><div class="pojm-word">Labeling teorija</div><span class="pojm-chip" title="Obrađeno u S04">S04</span></div><div class="pojm-def">Becker: devijantnost nastaje kad moćniji etiketiraju (označe) ponašanje kao takvo. „Outsajderi" postaju devijantni kroz etiketu.</div></div>
-<div class="pojm" data-cat="socijalizacija" data-ch="S05" data-search="socijalizacija proces učenja kulture vlastitog društva — vrijednosti, norme, uloge. traje cijeli život. ucenje kultura uloge"><div class="pojm-head"><div class="pojm-word">Socijalizacija</div><span class="pojm-chip" title="Obrađeno u S05">S05</span></div><div class="pojm-def">Proces učenja kulture vlastitog društva — vrijednosti, norme, uloge. Traje cijeli život.</div></div>
-<div class="pojm" data-cat="socijalizacija" data-ch="S05" data-search="primarna socijalizacija najranija faza — u obitelji, u djetinjstvu. temeljna — oblikuje osobnost. obitelj djetinjstvo"><div class="pojm-head"><div class="pojm-word">Primarna socijalizacija</div><span class="pojm-chip" title="Obrađeno u S05">S05</span></div><div class="pojm-def">Najranija faza — u obitelji, u djetinjstvu. Temeljna — oblikuje osobnost.</div></div>
-<div class="pojm" data-cat="socijalizacija" data-ch="S05" data-search="sekundarna socijalizacija kasnija faza — u školi, s vršnjacima, na poslu, kroz medije. nadogradnja primarne. skola vrsnjaci mediji"><div class="pojm-head"><div class="pojm-word">Sekundarna socijalizacija</div><span class="pojm-chip" title="Obrađeno u S05">S05</span></div><div class="pojm-def">Kasnija faza — u školi, s vršnjacima, na poslu, kroz medije. Nadogradnja primarne.</div></div>
-<div =="" class="pojm" data-cat="socijalizacija" data-ch="S05" data-search="i i me (mead) mead: „i" društva.="" glas="" i="" identitet"="" ja,="" ja.="" kreativno="" me.="" mead="" self="" spontano,="" unutarnji="" „me"="socijalizirano"><div class="pojm-head"><div class="pojm-word">I i Me (Mead)</div><span class="pojm-chip" title="Obrađeno u S05">S05</span></div><div class="pojm-def">Mead: „I" = spontano, kreativno ja. „Me" = socijalizirano ja, unutarnji glas društva. Self = interakcija I i Me.</div></div>
-<div (javni="" (privatno="" class="pojm" data-cat="socijalizacija" data-ch="S05" data-search="goffmanova dramaturgija život kao predstava — „prednja pozornica" goffman="" i="" instagram="" instagram"="" ja).="" je="" performans)="" pozornica.="" prednja="" predstava="" „stražnja"=""><div class="pojm-head"><div class="pojm-word">Goffmanova dramaturgija</div><span class="pojm-chip" title="Obrađeno u S05">S05</span></div><div class="pojm-def">Život kao predstava — „prednja pozornica" (javni performans) i „stražnja" (privatno ja). Instagram je prednja pozornica.</div></div>
-<div .="" class="pojm" data-cat="socijalizacija" data-ch="S05" data-search="značajni drugi osobe važne za izgradnju identiteta — roditelji, prijatelji, učitelji. mead: preko njih učimo „generaliziranog drugog" identitet"="" mead="" roditelji=""><div class="pojm-head"><div class="pojm-word">Značajni drugi</div><span class="pojm-chip" title="Obrađeno u S05">S05</span></div><div class="pojm-def">Osobe važne za izgradnju identiteta — roditelji, prijatelji, učitelji. Mead: preko njih učimo „generaliziranog drugog".</div></div>
-<div class="pojm" data-cat="obitelj" data-ch="S08" data-search="nuklearna obitelj roditelji + djeca pod istim krovom. tipična za industrijska društva (parsons: funkcionalna za kapitalizam — mobilna). parsons industrijsko mala"><div class="pojm-head"><div class="pojm-word">Nuklearna obitelj</div><span class="pojm-chip" title="Obrađeno u S08">S08</span></div><div class="pojm-def">Roditelji + djeca pod istim krovom. Tipična za industrijska društva (Parsons: funkcionalna za kapitalizam — mobilna).</div></div>
-<div class="pojm" data-cat="obitelj" data-ch="S08" data-search="proširena obitelj tri ili više generacija zajedno — djedovi, roditelji, djeca, stričevi. tipična za tradicionalna društva. tradicionalno tri generacije"><div class="pojm-head"><div class="pojm-word">Proširena obitelj</div><span class="pojm-chip" title="Obrađeno u S08">S08</span></div><div class="pojm-def">Tri ili više generacija zajedno — djedovi, roditelji, djeca, stričevi. Tipična za tradicionalna društva.</div></div>
-<div class="pojm" data-cat="obitelj" data-ch="S08" data-search="monoparentalna jedan roditelj + djeca. posljedica razvoda, smrti partnera, izbora. rastući tip u modernom društvu. samohrana razvod"><div class="pojm-head"><div class="pojm-word">Monoparentalna</div><span class="pojm-chip" title="Obrađeno u S08">S08</span></div><div class="pojm-def">Jedan roditelj + djeca. Posljedica razvoda, smrti partnera, izbora. Rastući tip u modernom društvu.</div></div>
-<div class="pojm" data-cat="obitelj" data-ch="S08" data-search="parsonsove funkcije parsons: 2 ključne funkcije obitelji u modernom društvu: (1) primarna socijalizacija djece, (2) stabilizacija odraslih osobnosti. parsons funkcionalizam"><div class="pojm-head"><div class="pojm-word">Parsonsove funkcije</div><span class="pojm-chip" title="Obrađeno u S08">S08</span></div><div class="pojm-def">Parsons: 2 ključne funkcije obitelji u modernom društvu: (1) primarna socijalizacija djece, (2) stabilizacija odraslih osobnosti.</div></div>
-<div .="" class="pojm" data-cat="obitelj" data-ch="S08" data-search="čisti odnos (giddens) moderna veza temeljena na emocionalnom zadovoljstvu — traje dok oboje uživaju. suprotno tradicionalnom braku „dok smrt nas ne rastavi" giddens="" moderna="" veza"=""><div class="pojm-head"><div class="pojm-word">Čisti odnos (Giddens)</div><span class="pojm-chip" title="Obrađeno u S08">S08</span></div><div class="pojm-def">Moderna veza temeljena na emocionalnom zadovoljstvu — traje dok oboje uživaju. Suprotno tradicionalnom braku „dok smrt nas ne rastavi".</div></div>
-<div class="pojm" data-cat="obitelj" data-ch="S08" data-search="incest tabu univerzalna zabrana seksualnih odnosa između bliskih srodnika. lévi-strauss: temelj za razmjenu i savezništvo između grupa. levi-strauss zabrana"><div class="pojm-head"><div class="pojm-word">Incest tabu</div><span class="pojm-chip" title="Obrađeno u S08">S08</span></div><div class="pojm-def">Univerzalna zabrana seksualnih odnosa između bliskih srodnika. Lévi-Strauss: temelj za razmjenu i savezništvo između grupa.</div></div>
-<div class="pojm" data-cat="obrazovanje" data-ch="S09" data-search="skriveni kurikulum implicitne lekcije koje škola uči osim eksplicitnog gradiva — poslušnost, hijerarhija, natjecanje, točnost. bowles/gintis. bowles gintis poslusnost"><div class="pojm-head"><div class="pojm-word">Skriveni kurikulum</div><span class="pojm-chip" title="Obrađeno u S09">S09</span></div><div class="pojm-def">Implicitne lekcije koje škola uči osim eksplicitnog gradiva — poslušnost, hijerarhija, natjecanje, točnost. Bowles/Gintis.</div></div>
-<div class="pojm" data-cat="obrazovanje" data-ch="S09" data-search="teorija podudaranja bowles/gintis: škola odgovara potrebama kapitalizma — uči discipline, hijerarhiju, prihvaćanje autoriteta. reproducira klasne nejednakosti. bowles gintis reprodukcija"><div class="pojm-head"><div class="pojm-word">Teorija podudaranja</div><span class="pojm-chip" title="Obrađeno u S09">S09</span></div><div class="pojm-def">Bowles/Gintis: škola odgovara potrebama kapitalizma — uči discipline, hijerarhiju, prihvaćanje autoriteta. Reproducira klasne nejednakosti.</div></div>
-<div class="pojm" data-cat="obrazovanje" data-ch="S09" data-search="meritokracija ideal društva gdje uspjeh ovisi o zaslugama (talent + trud), ne porijeklu. kritičari: mit koji legitimira nejednakost. zasluge talent"><div class="pojm-head"><div class="pojm-word">Meritokracija</div><span class="pojm-chip" title="Obrađeno u S09">S09</span></div><div class="pojm-def">Ideal društva gdje uspjeh ovisi o zaslugama (talent + trud), ne porijeklu. Kritičari: mit koji legitimira nejednakost.</div></div>
-<div .="" class="pojm" data-cat="obrazovanje" data-ch="S09" data-search="deschooling (illich) illich: radikalna kritika — škole zatvaraju pamet i stvaraju ovisnost o „stručnjacima" illich="" institucija.="" kritika="" mreže"="" predlaže="" umjesto="" škole"="" „učeće=""><div class="pojm-head"><div class="pojm-word">Deschooling (Illich)</div><span class="pojm-chip" title="Obrađeno u S09">S09</span></div><div class="pojm-def">Illich: radikalna kritika — škole zatvaraju pamet i stvaraju ovisnost o „stručnjacima". Predlaže „učeće mreže" umjesto institucija.</div></div>
-<div class="pojm" data-cat="religija" data-ch="S10" data-search="sekularizacija opadanje utjecaja religije u društvu — manja vjera, manje prakse, manja uloga religije u javnom životu. zapadna europa, hrvatska. opadanje vjera"><div class="pojm-head"><div class="pojm-word">Sekularizacija</div><span class="pojm-chip" title="Obrađeno u S10">S10</span></div><div class="pojm-def">Opadanje utjecaja religije u društvu — manja vjera, manje prakse, manja uloga religije u javnom životu. Zapadna Europa, Hrvatska.</div></div>
-<div (zastava,="" bellah="" class="pojm" data-cat="religija" data-ch="S10" data-search="civilna religija bellah: „religija nacije" figure).="" himna,="" kao="" mitovi="" nacija="" predsjednici="" primjer:="" rituali,="" sad.="" simboli"="" simboli,="" zajednički="" —=""><div class="pojm-head"><div class="pojm-word">Civilna religija</div><span class="pojm-chip" title="Obrađeno u S10">S10</span></div><div class="pojm-def">Bellah: „religija nacije" — zajednički simboli, rituali, mitovi (zastava, himna, predsjednici kao figure). Primjer: SAD.</div></div>
-<div class="pojm" data-cat="religija" data-ch="S10" data-search="denominacija veća religijska skupina u pluralističkom društvu, tolerantna prema drugima. nije dominantna crkva, nije sekta. crkva sekta"><div class="pojm-head"><div class="pojm-word">Denominacija</div><span class="pojm-chip" title="Obrađeno u S10">S10</span></div><div class="pojm-def">Veća religijska skupina u pluralističkom društvu, tolerantna prema drugima. Nije dominantna crkva, nije sekta.</div></div>
-<div class="pojm" data-cat="rad" data-ch="S11" data-search="tayloristički menadžment taylor: „znanstveni menadžment" dijelove,="" kontrola"="" kontrolirati="" mjeriti="" na="" najmanje="" radnika.="" raščlaniti="" taylor="" tekuća="" vrijeme,="" vrpca="" vrpca.="" zadatak="" —=""><div class="pojm-head"><div class="pojm-word">Tayloristički menadžment</div><span class="pojm-chip" title="Obrađeno u S11">S11</span></div><div class="pojm-def">Taylor: „znanstveni menadžment" — raščlaniti zadatak na najmanje dijelove, mjeriti vrijeme, kontrolirati radnika. Tekuća vrpca.</div></div>
-<div class="pojm" data-cat="rad" data-ch="S11" data-search="fordizam proizvodni sustav henryja forda — tekuća vrpca, masovna proizvodnja, visoke plaće radnicima da kupuju vlastite proizvode. ford masovna vrpca"><div class="pojm-head"><div class="pojm-word">Fordizam</div><span class="pojm-chip" title="Obrađeno u S11">S11</span></div><div class="pojm-def">Proizvodni sustav Henryja Forda — tekuća vrpca, masovna proizvodnja, visoke plaće radnicima da kupuju vlastite proizvode.</div></div>
-<div class="pojm" data-cat="rad" data-ch="S11" data-search="postfordizam fleksibilna proizvodnja — mali šarže, personalizacija, outsourcing, prekarni rad. apple, zara, uber. fleksibilna prekarni uber"><div class="pojm-head"><div class="pojm-word">Postfordizam</div><span class="pojm-chip" title="Obrađeno u S11">S11</span></div><div class="pojm-def">Fleksibilna proizvodnja — mali šarže, personalizacija, outsourcing, prekarni rad. Apple, Zara, Uber.</div></div>
-<div class="pojm" data-cat="rad" data-ch="S11" data-search="informacijski kapitalizam castells: nova faza kapitalizma — informacija je ključni resurs, mreža ključna organizacija, digitalna podjela rada. castells informacija mreza"><div class="pojm-head"><div class="pojm-word">Informacijski kapitalizam</div><span class="pojm-chip" title="Obrađeno u S11">S11</span></div><div class="pojm-def">Castells: nova faza kapitalizma — informacija je ključni resurs, mreža ključna organizacija, digitalna podjela rada.</div></div>
-<div class="pojm" data-cat="rad" data-ch="S11" data-search="društvo rizika beck: moderno društvo proizvodi nove rizike (klima, nuklearna, genetika) koje ne možemo kontrolirati ni izračunati. beck klima rizik"><div class="pojm-head"><div class="pojm-word">Društvo rizika</div><span class="pojm-chip" title="Obrađeno u S11">S11</span></div><div class="pojm-def">Beck: moderno društvo proizvodi nove rizike (klima, nuklearna, genetika) koje ne možemo kontrolirati ni izračunati.</div></div>
-<div class="pojm" data-cat="urbanizam" data-ch="S12" data-search="urbanizacija proces porasta gradskog stanovništva i nastanka urbanog načina života. mjeri se postotkom stanovništva u gradovima. grad stanovnistvo"><div class="pojm-head"><div class="pojm-word">Urbanizacija</div><span class="pojm-chip" title="Obrađeno u S12">S12</span></div><div class="pojm-def">Proces porasta gradskog stanovništva i nastanka urbanog načina života. Mjeri se postotkom stanovništva u gradovima.</div></div>
-<div bliske="" class="pojm" data-cat="urbanizam" data-ch="S12" data-search="gemeinschaft tönnies: „zajednica" društvima.="" interakcije="" ljudske="" mala="" povjerenje,="" predmodernim="" sela.="" selo"="" temelj="" tonnies="" tradicionalne,="" u="" veze,="" zajednica="" —=""><div class="pojm-head"><div class="pojm-word">Gemeinschaft</div><span class="pojm-chip" title="Obrađeno u S12">S12</span></div><div class="pojm-def">Tönnies: „zajednica" — tradicionalne, bliske veze, povjerenje, mala sela. Temelj ljudske interakcije u predmodernim društvima.</div></div>
-<div anonimnost,="" class="pojm" data-cat="urbanizam" data-ch="S12" data-search="gesellschaft tönnies: „društvo" drustvo="" formalni="" grad"="" grad.="" g→g="modernizacija." moderni="" prijelaz="" racionalnost.="" tonnies="" ugovori,="" —=""><div class="pojm-head"><div class="pojm-word">Gesellschaft</div><span class="pojm-chip" title="Obrađeno u S12">S12</span></div><div class="pojm-def">Tönnies: „društvo" — formalni ugovori, anonimnost, racionalnost. Moderni grad. Prijelaz G→G = modernizacija.</div></div>
-<div bogati="" centar="" class="pojm" data-cat="urbanizam" data-ch="S12" data-search="gentrifikacija „urbano recikliranje" dijelove="" grada,="" istiskivanje"="" istiskuju="" obnavljaju="" se="" siromašne="" stanovnike.="" u="" vraćaju="" zapuštene="" zgrade,="" —=""><div class="pojm-head"><div class="pojm-word">Gentrifikacija</div><span class="pojm-chip" title="Obrađeno u S12">S12</span></div><div class="pojm-def">„Urbano recikliranje" — bogati se vraćaju u zapuštene dijelove grada, obnavljaju zgrade, istiskuju siromašne stanovnike.</div></div>
-<div class="pojm" data-cat="urbanizam" data-ch="S12" data-search="megalopolis neprekinuti niz povezanih gradova i naselja. tokyo-yokohama-kawasaki (38 mil), boswash (boston-washington). povezani gradovi tokyo"><div class="pojm-head"><div class="pojm-word">Megalopolis</div><span class="pojm-chip" title="Obrađeno u S12">S12</span></div><div class="pojm-def">Neprekinuti niz povezanih gradova i naselja. Tokyo-Yokohama-Kawasaki (38 mil), BosWash (Boston-Washington).</div></div>
-<div class="pojm" data-cat="urbanizam" data-ch="S12" data-search="wirthov urbanizam wirth: grad = velicina + gustoca + heterogenost → površna poznanstva, anomija, tolerancija prema različitostima. wirth anomija velicina"><div class="pojm-head"><div class="pojm-word">Wirthov urbanizam</div><span class="pojm-chip" title="Obrađeno u S12">S12</span></div><div class="pojm-def">Wirth: grad = velicina + gustoca + heterogenost → površna poznanstva, anomija, tolerancija prema različitostima.</div></div>
-<div class="pojm" data-cat="promjene" data-ch="S12" data-search="modernizacija proces epohalne promjene — prijelaz iz tradicionalnog u moderno društvo. pokrenut industrijskom i demokratskom revolucijom. moderno industrijska revolucija"><div class="pojm-head"><div class="pojm-word">Modernizacija</div><span class="pojm-chip" title="Obrađeno u S12">S12</span></div><div class="pojm-def">Proces epohalne promjene — prijelaz iz tradicionalnog u moderno društvo. Pokrenut industrijskom i demokratskom revolucijom.</div></div>
-<div class="pojm" data-cat="promjene" data-ch="S12" data-search="ogburnovo kulturno zaostajanje materijalna kultura (tehnologija) napreduje brže od nematerijalne (vrijednosti, zakoni). npr. društvene mreže prije normi. ogburn tehnologija zakoni"><div class="pojm-head"><div class="pojm-word">Ogburnovo kulturno zaostajanje</div><span class="pojm-chip" title="Obrađeno u S12">S12</span></div><div class="pojm-def">Materijalna kultura (tehnologija) napreduje brže od nematerijalne (vrijednosti, zakoni). Npr. društvene mreže prije normi.</div></div>
-<div class="pojm" data-cat="promjene" data-ch="S12" data-search="demografska tranzicija 3 faze: (1) visoki natalitet/mortalitet, (2) pad mortaliteta (eksplozija), (3) niski oba (stagnacija). hrvatska = faza 3. natalitet mortalitet faze"><div class="pojm-head"><div class="pojm-word">Demografska tranzicija</div><span class="pojm-chip" title="Obrađeno u S12">S12</span></div><div class="pojm-def">3 faze: (1) visoki natalitet/mortalitet, (2) pad mortaliteta (eksplozija), (3) niski oba (stagnacija). Hrvatska = faza 3.</div></div>
-<div class="pojm" data-cat="metode" data-ch="S02" data-search="kvantitativne metode mjere i brojevi — ankete, statistike, eksperiment. velik uzorak, generalizacija, objektivnost. anketa brojevi uzorak"><div class="pojm-head"><div class="pojm-word">Kvantitativne metode</div><span class="pojm-chip" title="Obrađeno u S02">S02</span></div><div class="pojm-def">Mjere i brojevi — ankete, statistike, eksperiment. Velik uzorak, generalizacija, objektivnost.</div></div>
-<div class="pojm" data-cat="metode" data-ch="S02" data-search="kvalitativne metode dubinsko razumijevanje — intervju, etnografija, promatranje, analiza sadržaja. mali uzorak, značenja, kontekst. intervju etnografija"><div class="pojm-head"><div class="pojm-word">Kvalitativne metode</div><span class="pojm-chip" title="Obrađeno u S02">S02</span></div><div class="pojm-def">Dubinsko razumijevanje — intervju, etnografija, promatranje, analiza sadržaja. Mali uzorak, značenja, kontekst.</div></div>
-<div class="pojm" data-cat="metode" data-ch="S02" data-search="uzorkovanje odabir dijela populacije za istraživanje. slučajni, sistematski, stratificirani. reprezentativnost = ključ generalizacije. uzorak reprezentativnost"><div class="pojm-head"><div class="pojm-word">Uzorkovanje</div><span class="pojm-chip" title="Obrađeno u S02">S02</span></div><div class="pojm-def">Odabir dijela populacije za istraživanje. Slučajni, sistematski, stratificirani. Reprezentativnost = ključ generalizacije.</div></div>
-<div .="" class="pojm" data-cat="metode" data-ch="S02" data-search="kuhnova paradigma kuhn: znanost ne napreduje linearno nego kroz revolucije — stari okvir zamjenjuje se novim (kopernik, einstein). „paradigmatski pomak" kuhn="" revolucija"=""><div class="pojm-head"><div class="pojm-word">Kuhnova paradigma</div><span class="pojm-chip" title="Obrađeno u S02">S02</span></div><div class="pojm-def">Kuhn: znanost ne napreduje linearno nego kroz revolucije — stari okvir zamjenjuje se novim (Kopernik, Einstein). „Paradigmatski pomak".</div></div>
-<div class="pojm" data-cat="metode" data-ch="S02" data-search="mertonov etos znanosti 4 norme: cudos — komunalizam, univerzalizam, dezinteresiranost, organizirani skepticizam. ideal znanstvene zajednice. merton cudos norme"><div class="pojm-head"><div class="pojm-word">Mertonov etos znanosti</div><span class="pojm-chip" title="Obrađeno u S02">S02</span></div><div class="pojm-def">4 norme: CUDOS — komunalizam, univerzalizam, dezinteresiranost, organizirani skepticizam. Ideal znanstvene zajednice.</div></div>
-<div .="" bolnica"="" class="pojm" data-cat="metode" data-ch="S02" data-search="totalna institucija (goffman) goffman: zatvor, bolnica, samostan — odsječeno mjesto gdje se život „resetira" goffman="" gubitak="" identiteta.="" pokoravanje,="" rutina,="" uniforma,="" zatvor=""><div class="pojm-head"><div class="pojm-word">Totalna institucija (Goffman)</div><span class="pojm-chip" title="Obrađeno u S02">S02</span></div><div class="pojm-def">Goffman: zatvor, bolnica, samostan — odsječeno mjesto gdje se život „resetira". Uniforma, rutina, pokoravanje, gubitak identiteta.</div></div>
-</div>
-<div class="pojm-empty" id="pojm-empty" style="display:none">Nema rezultata za tvoju pretragu. Probaj drugačije ključne riječi ili resetiraj filter.</div>
-<div class="mat-ex">
-<div class="mat-ex-hd">
-<div class="mat-ex-title">📝 Primjer 4 — Skupni zadatak</div>
-<div class="mat-ex-type">Područje 2 · Stratifikacija · 2+5 boda</div>
-</div>
-<div class="mat-ex-body">
-<div class="box-int" style="margin-bottom:14px">
-<div class="box-int-lbl">📄 Polazni tekst</div>
-<div class="box-int-txt" style="font-style:italic">"Weberova teorija stratifikacije pokazala je da društvene nejednakosti imaju višestruke dimenzije. Za razliku od Marxa koji je stratifikaciju temeljio isključivo na ekonomskim odnosima, Weber je uveo tri relativno neovisne dimenzije: ekonomsku (klase, temelje se na tržišnim šansama), statusnu (statusne grupe, temelje se na prestižu) i političku (stranke, temelje se na moći). Te se dimenzije mogu biti međusobno usklađene, ali i neovisne. Primjer: svećenik ima visok prestiž ali nizak prihod."</div>
-</div>
-<div class="mat-ex-q">Weber · Stratifikacija · 5 pitanja uz tekst:</div>
-<div style="margin:10px 0;font-family:var(--serif);font-size:13px;color:var(--t2)">
-<p style="margin:6px 0"><strong>1.</strong> Koliko dimenzija stratifikacije razlikuje Weber prema tekstu?</p>
-<p style="margin:6px 0"><strong>2.</strong> Koji je Weberov pojam za raspodjelu društvenog ugleda i časti neovisno o ekonomskom položaju?</p>
-<p style="margin:6px 0"><strong>3.</strong> Navedite primjer koji dokazuje da su Weberove dimenzije "relativno neovisne".</p>
-<p style="margin:6px 0"><strong>4.</strong> Kakvo je Weberovo stajalište prema Marxovom tumačenju stratifikacije?</p>
-<p style="margin:6px 0"><strong>5. (produženi)</strong> Objasnite Weberov pojam "klasna situacija" i navedite u čemu se razlikuje od Marxovog pojma klase. (2–3 rečenice)</p>
-</div>
-<div class="box-tip" style="margin:10px 0"><div class="bt-ico">💡</div><div class="bt-body"><div class="bt-title">Produženi odgovor = navedi + objasni</div><div class="bt-txt">Za <strong>2 boda</strong>: <strong>(1) navedi</strong> — imenuj pojam, teoriju ili autora + <strong>(2) objasni</strong> — razloži mehanizam u 2–3 rečenice u kontekstu pitanja. Sam naziv bez objašnjenja = <strong>0 bodova.</strong></div></div></div>
+    <div class="av-canvas">
+      <div class="av-title">&#128202; Tri metode mjerenja klase (klikni za detalje)</div>
+      <svg viewBox="0 0 680 100" xmlns="http://www.w3.org/2000/svg" style="max-width:100%;height:auto">
+        <g class="svg-hotspot" onclick="showSvgTt(event,&#x27;Subjektivna metoda&#x27;,&#x27;Ispitanik sam procjenjuje klasnu pripadnost. Problem: vecina kaze srednja klasa neovisno o prihodu. Korisna za mjerenje klasne svijesti (Marx: klasa za sebe = svjesna identiteta).&#x27;)">
+          <rect x="8" y="12" width="202" height="78" rx="12" fill="rgba(218,165,32,.07)" stroke="rgba(218,165,32,.22)" stroke-width="1.5"/>
+          <text x="109" y="36" text-anchor="middle" font-family="Outfit" font-size="10" fill="#F0C040" font-weight="700">SUBJEKTIVNA</text>
+          <text x="109" y="55" text-anchor="middle" font-family="Lora" font-size="9" fill="#F0E0B0">Osobni osjecaj klasne</text>
+          <text x="109" y="71" text-anchor="middle" font-family="Lora" font-size="9" fill="#A89860">pripodnosti</text>
+          <text x="109" y="86" text-anchor="middle" font-family="JetBrains Mono" font-size="7" fill="#5A4828">klikni za detalje</text>
+        </g>
+        <g class="svg-hotspot" onclick="showSvgTt(event,&#x27;Reputacijska metoda&#x27;,&#x27;Klasificiranje od strane zajednice &mdash; susjedi, kolege procjenjuju kojoj klasi X pripada. Korisna za manje lokalne zajednice. Ogranicenje: ovisi o lokalnom kontekstu, nije prikladna za velika istrazivanja.&#x27;)">
+          <rect x="239" y="12" width="202" height="78" rx="12" fill="rgba(124,92,191,.07)" stroke="rgba(124,92,191,.22)" stroke-width="1.5"/>
+          <text x="340" y="36" text-anchor="middle" font-family="Outfit" font-size="10" fill="#9B59B6" font-weight="700">REPUTACIJSKA</text>
+          <text x="340" y="55" text-anchor="middle" font-family="Lora" font-size="9" fill="#F0E0B0">Procjena zajednice</text>
+          <text x="340" y="71" text-anchor="middle" font-family="Lora" font-size="9" fill="#A89860">"Kojoj klasi pripada X?"</text>
+          <text x="340" y="86" text-anchor="middle" font-family="JetBrains Mono" font-size="7" fill="#5A4828">klikni za detalje</text>
+        </g>
+        <g class="svg-hotspot" onclick="showSvgTt(event,&#x27;Objektivna metoda&#x27;,&#x27;Temelji se na mjerljivim podacima: prihod, obrazovanje, zanimanje. Najcešce korišcena u sociološkim istraživanjima. EU: 60% medijana prihoda = granica siromaštva riziku. Weberijanska: obuhvaca vise dimenzija.&#x27;)">
+          <rect x="470" y="12" width="202" height="78" rx="12" fill="rgba(39,174,96,.07)" stroke="rgba(39,174,96,.22)" stroke-width="1.5"/>
+          <text x="571" y="36" text-anchor="middle" font-family="Outfit" font-size="10" fill="#27AE60" font-weight="700">OBJEKTIVNA</text>
+          <text x="571" y="55" text-anchor="middle" font-family="Lora" font-size="9" fill="#F0E0B0">Prihod + obrazovanje</text>
+          <text x="571" y="71" text-anchor="middle" font-family="Lora" font-size="9" fill="#A89860">+ zanimanje</text>
+          <text x="571" y="86" text-anchor="middle" font-family="JetBrains Mono" font-size="7" fill="#5A4828">klikni za detalje</text>
+        </g>
+      </svg>
+    </div>
+    <div class="box-tip"><div class="bt-ico">&#128202;</div><div class="bt-body"><div class="bt-title">Gini koeficijent &mdash; mjerenje nejednakosti</div><div class="bt-txt"><strong>Gini koeficijent</strong> = mjera ekonomske nejednakosti. 0 = savršena jednakost. 1 = savršena nejednakost. Skandinavija ∼0.25 (niska). SAD ∼0.41 (visoka). HR ∼0.30. Visoki Gini znaci da malo bogatih ima puno bogatstva. Nižeg Gini znaci ravnomjerniju raspodjelu.</div></div></div>
+
+    <div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">10 · Maturski primjeri</div><span class="read-time">⏱ 3 min</span><div class="sec-line"></div></div>
+    <div class="mat-ex">
+      <div class="mat-ex-hd"><div class="mat-ex-title">📝 Primjer 1 — Višestruki izbor</div><div class="mat-ex-type">Weber · 3 dimenzije · 1 bod</div></div>
+      <div class="mat-ex-body">
+        <div class="mat-ex-q">Max Weber smatra da stratifikacija ima tri dimenzije. Koji pojam opisuje raspodjelu društvenog ugleda, časti i poštovanja — neovisno o ekonomskom položaju?</div>
+        <div class="mat-ex-opts">
+          <div class="mat-ex-opt"><span class="opt-letter">A.</span> ekonomski poredak (klase)</div>
+          <div class="mat-ex-opt correct"><span class="opt-letter">B.</span> socijalni poredak (statusne grupe) ✓</div>
+          <div class="mat-ex-opt"><span class="opt-letter">C.</span> politički poredak (stranke)</div>
+          <div class="mat-ex-opt"><span class="opt-letter">D.</span> klasna borba</div>
+        </div>
+        <button class="mat-ex-reveal" onclick="this.style.display='none';document.getElementById('mx1').classList.add('show')">Prikaži analizu →</button>
+        <div class="mat-ex-analysis" id="mx1"><div class="mat-ex-analysis-title">Zašto B?</div><div class="mat-ex-analysis-txt"><strong>Socijalni poredak</strong> = statusne grupe = raspodjela prestižа. Prestiž nije isto što i novac — svećenik, nastavnik ili sportaš mogu imati visok prestiž bez visokog prihoda. Ekonomski poredak = klase = novac/imovina. Politički poredak = stranke = moć.</div></div>
+      </div>
+    </div>
+    <div class="mat-ex">
+      <div class="mat-ex-hd"><div class="mat-ex-title">📝 Primjer 2 — Višestruki izbor</div><div class="mat-ex-type">Pokretljivost · Intergeneracijska · 1 bod</div></div>
+      <div class="mat-ex-body">
+        <div class="mat-ex-q">Tomislavov otac je bio radnik u tvornici. Tomislav je završio medicinski fakultet i postao liječnik. Koji je tip socijalne pokretljivosti?</div>
+        <div class="mat-ex-opts">
+          <div class="mat-ex-opt"><span class="opt-letter">A.</span> intrageneracijska pokretljivost</div>
+          <div class="mat-ex-opt"><span class="opt-letter">B.</span> horizontalna pokretljivost</div>
+          <div class="mat-ex-opt correct"><span class="opt-letter">C.</span> intergeneracijska uzlazna pokretljivost ✓</div>
+          <div class="mat-ex-opt"><span class="opt-letter">D.</span> relativna mobilnost</div>
+        </div>
+        <button class="mat-ex-reveal" onclick="this.style.display='none';document.getElementById('mx2').classList.add('show')">Prikaži analizu →</button>
+        <div class="mat-ex-analysis" id="mx2"><div class="mat-ex-analysis-title">Prepoznaj tip:</div><div class="mat-ex-analysis-txt"><strong>Intergeneracijska</strong> = promjena između generacija (otac → sin). <strong>Uzlazna</strong> = gore na ljestvici (radnik → liječnik). Intrageneracijska = isti čovjek u svom životu. Horizontalna = bez promjene razine (radnik u jednoj → radnik u drugoj tvornici).</div></div>
+      </div>
+    </div>
+    <div class="mat-ex">
+      <div class="mat-ex-hd"><div class="mat-ex-title">📝 Primjer 3 — Kratki odgovor</div><div class="mat-ex-type">Marx · Klasna borba · 1 bod</div></div>
+      <div class="mat-ex-body">
+        <div class="mat-ex-q">Marx razlikuje "klasu po sebi" i "klasu za sebe". Što karakterizira klasu za sebe?</div>
+        <div style="font-family:var(--mono);font-size:11px;color:var(--amber-l);padding:8px 14px;background:var(--dim-am);border:1px solid var(--bd-am);border-radius:var(--r2);display:inline-block;margin-bottom:12px">Odgovor: svjesna je svojih interesa i organizira se za djelovanje (klasna svijest)</div>
+        <button class="mat-ex-reveal" onclick="this.style.display='none';document.getElementById('mx3').classList.add('show')">Prikaži analizu →</button>
+        <div class="mat-ex-analysis" id="mx3"><div class="mat-ex-analysis-title">Razlika:</div><div class="mat-ex-analysis-txt">Klasa <em>po sebi</em> = radnici objektivno dijele isti položaj ali nisu svjesni zajedničkih interesa. Klasa <em>za sebe</em> = razvila <strong>klasnu svijest</strong> — zna tko su neprijatelji, što želi i organizira se (sindikati, revolucija). Marx: cilj je da radnička klasa postane klasa za sebe.</div></div>
+      </div>
+    </div>
+
+    <div class="print-header"><h1>Maturiraj.hr — Sociologija S06</h1><p>Stratifikacija i pokretljivost · Zapamti u 30 sekundi</p></div>
+    <div class="box-20" id="zapamti-box">
+      <div class="b20-lbl" style="display:flex;justify-content:space-between;align-items:center"><span>⚡ Zapamti u 30 sekundi</span><button class="print-btn no-print" onclick="printZapamti()">🖨 Isprintaj</button></div>
+      <ul class="b20-list">
+        <li class="b20-item"><span class="b20-dot"></span><strong>Sustavi</strong>: ropstvo (najzatvoreniji) → kaste → staleži → klase (najotvoreniji)</li>
+        <li class="b20-item"><span class="b20-dot"></span><strong>Marx</strong>: buržoazija vs proletarijat · klasna borba · klasa po sebi → klasa za sebe (klasna svijest)</li>
+        <li class="b20-item"><span class="b20-dot"></span><strong>Weber</strong>: 3 dimenzije = klase (ekon.) + statusne grupe (prestiž) + stranke (moć)</li>
+        <li class="b20-item"><span class="b20-dot"></span><strong>Wright</strong>: 3 dimenzije kontrole · bijeli ovratnici = kontradiktorna klasna lokacija</li>
+        <li class="b20-item"><span class="b20-dot"></span><strong>Vertikalna</strong> = gore/dolje · <strong>Horizontalna</strong> = u prostoru, ista razina · <strong>Intra</strong> = jedan čovjek</li>
+        <li class="b20-item"><span class="b20-dot"></span><strong>Intergeneracijska</strong> = otac → sin · <strong>Apsolutna</strong> = % mobilnih · <strong>Relativna</strong> = šanse vs grupe</li>
+        <li class="b20-item"><span class="b20-dot"></span><strong>Marshall</strong>: gradjanstvo = gradjansko + političko + socijalno pravo (3 faze)</li>
+        <li class="b20-item"><span class="b20-dot"></span><strong>Parkin</strong>: socijalno zatvaranje = isključivanje + uzurpacija · dvostruko zatvaranje</li>
+        <li class="b20-item"><span class="b20-dot"></span><strong>Apsolutno siromaštvo</strong> = nema osnovnih potreba · <strong>Relativno</strong> = ispod standarda društva</li>
+        <li class="b20-item"><span class="b20-dot"></span><strong>Meritokracija</strong> = položaji prema sposobnosti · Bourdieu: kulturni kapital narušava meritokraciju</li>
+      </ul>
+    </div>
+
+    <a href="/discere/sociologija" target="_blank" rel="noopener" class="discere-banner">
+      <div class="discere-logo">D</div>
+      <div class="discere-body"><div class="discere-tag">⭐ Discere</div><div class="discere-title">Maturalni zadaci o stratifikaciji (2010.–2025.)</div><div class="discere-sub">Marx · Weber · Wright · pokretljivost · klase · kaste</div></div>
+      <span class="discere-cta">Vježbaj →</span>
+    </a>
+    <div style="background:var(--card);border:1px solid var(--bd-am);border-radius:22px;padding:24px 28px;margin:26px 0;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;position:relative;overflow:hidden"><div style="position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,transparent,var(--amber),var(--honey),transparent)"></div><div><div style="font-family:var(--display);font-size:8px;color:var(--amber);letter-spacing:2.5px;text-transform:uppercase;margin-bottom:6px">→ Sljedeće poglavlje</div><div style="font-family:var(--serif);font-size:18px;font-weight:600;color:var(--t1);margin-bottom:4px">S07 · Siromaštvo i isključenost</div><div style="font-family:var(--serif);font-size:13px;color:var(--t2)">Uzroci siromaštva · socijalna isključenost · welfare state</div></div><span style="padding:11px 24px;background:linear-gradient(135deg,var(--amber-d),var(--amber),var(--honey));color:#0C0A04;border-radius:var(--r2);font-family:var(--display);font-size:10px;font-weight:700;letter-spacing:1.5px;cursor:pointer;text-transform:uppercase">Nastavi →</span></div>
+    
+    <div class="auth-box">
+      <div class="auth-ico">🇭🇷</div>
+      <div class="auth-body">
+        <div class="auth-ttl">Usklađeno s NCVVO katalogom · Potpodručje 2.2: <em>Društvena nejednakost i stratifikacija</em></div>
+        <div class="auth-txt">Sadržaj ove skripte prati službeni <strong>Ispitni katalog za državnu maturu — Sociologija</strong> koji izdaje Nacionalni centar za vanjsko vrednovanje obrazovanja.</div>
+        <div class="auth-links">
+          <a href="https://www.ncvvo.hr/ispitni-katalozi-za-drzavnu-maturu-2026-2027/" target="_blank" rel="noopener noreferrer" class="auth-link" onclick="track('ext_link_click',{target:'ncvvo_katalozi'},'engagement')">Svi katalozi 2026/2027 →</a>
+          <a href="https://www.ncvvo.hr/wp-content/uploads/2026/09/SOC-2027.pdf" target="_blank" rel="noopener noreferrer" class="auth-link" onclick="track('ext_link_click',{target:'ncvvo_soc_pdf'},'engagement')">Sociologija · PDF →</a>
+        </div>
+      </div>
+    </div>
+    <div class="nav-row"><a class="nb" href="#" onclick="history.back();return false">← S05</a><button class="nb primary" onclick="sw(1)">Perspektive →</button></div>
+  </div>
+
+  <!-- TAB 1 · SCENARIJI -->
+  
+  <!-- TAB 1 · PERSPEKTIVE -->
+  <div class="layer" id="l1">
+        <div class="slbl">01 · Tri perspektive — dolazi gotovo SVAKI put na maturi</div>
+    <div class="prose">Ovo je <strong>najvažnija tablica u cijeloj sociologiji</strong>. Tri perspektive se provlače kroz SVAKU temu — obrazovanje, obitelj, religiju, stratifikaciju. Moraš ih znati napamet.</div>
+
+    <!-- FULL 4-COLUMN TABLE -->
+    <div style="overflow-x:auto;margin:14px 0" class="scroll-hint">
+    <div class="cmp" style="grid-template-columns:minmax(100px,22%) 1fr 1fr 1fr;min-width:640px">
+      <div class="cmp-cell cmp-hd">Aspekt</div><div class="cmp-cell cmp-hd">⚙️ Funkcionalizam</div><div class="cmp-cell cmp-hd">⚡ Konfliktna</div><div class="cmp-cell cmp-hd">🎭 Interakcionizam</div>
+      <div class="cmp-cell"><strong>Ključno pitanje</strong></div><div class="cmp-cell">Kako društvo <em>funkcionira</em> kao cjelina?</div><div class="cmp-cell">Tko ima <em>moć</em> i tko je potlačen?</div><div class="cmp-cell">Kako ljudi <em>stvaraju značenja</em> u interakciji?</div>
+      <div class="cmp-cell"><strong>Razina</strong></div><div class="cmp-cell"><em>Makro</em></div><div class="cmp-cell"><em>Makro</em></div><div class="cmp-cell"><em>Mikro</em></div>
+      <div class="cmp-cell"><strong>Metafora</strong></div><div class="cmp-cell">Društvo = <em>organizam</em></div><div class="cmp-cell">Društvo = <em>arena borbe</em></div><div class="cmp-cell">Društvo = <em>pozornica</em></div>
+      <div class="cmp-cell"><strong>Autori</strong></div><div class="cmp-cell"><em>Spencer, Durkheim, Parsons, Merton, Gans</em></div><div class="cmp-cell"><em>Marx, Coser</em></div><div class="cmp-cell"><em>Weber, Goffman, Mead, Cooley, Garfinkel</em></div>
+      <div class="cmp-cell"><strong>O školi</strong></div><div class="cmp-cell">Selekcija najsposobnijih, prenosi vrijednosti</div><div class="cmp-cell">Ideološki aparat države, reproducira nejednakost</div><div class="cmp-cell">Tipiziranje i etiketiranje učenika, samoispunjujuće proročanstvo</div>
+      <div class="cmp-cell"><strong>O religiji</strong></div><div class="cmp-cell">Integracija društva, socijalna kontrola</div><div class="cmp-cell">„Opijum za mase" — opravdava nejednakost</div><div class="cmp-cell">Kako vjernici pridaju značenje ritualima</div>
+      <div class="cmp-cell"><strong>O obitelji</strong></div><div class="cmp-cell">Socijalizacija, emocionalna potpora, stabilizacija ličnosti</div><div class="cmp-cell">Mjesto dominacije muškaraca, klasna borba u malom</div><div class="cmp-cell">Svakodnevna pregovaranja uloga unutar obitelji</div>
+      <div class="cmp-cell"><strong>Promjena</strong></div><div class="cmp-cell">Spora, evolucijska, za stabilnost</div><div class="cmp-cell">Sukob je motor promjene</div><div class="cmp-cell">Promjene nastaju iz interakcija</div>
+      <div class="cmp-cell"><strong>Slabost</strong></div><div class="cmp-cell">Ignorira nejednakost i sukobe</div><div class="cmp-cell">Pretjerano naglašava sukobe</div><div class="cmp-cell">Ignorira šire strukturalne sile</div>
+    </div>
+    </div>
+
+    <div class="box-tip"><div class="bt-ico">💡</div><div class="bt-body"><div class="bt-title">Maturski trick — prepoznaj po ključnim riječima</div><div class="bt-txt"><strong>Funkcionalizam:</strong> „sustav", „funkcija", „stabilnost", „konsenzus", „integracija" → odgovor je funkcionalizam.<br><strong>Konfliktna:</strong> „moć", „nejednakost", „sukob", „eksploatacija", „klasa" → konfliktna perspektiva.<br><strong>Interakcionizam:</strong> „značenje", „interakcija", „svakodnevica", „interpretacija", „simboli" → interakcionistička.</div></div></div>
+
+    
+
+    <div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">02 · Kako 3 perspektive gledaju stratifikaciju i pokretljivost</div><div class="sec-line"></div></div>
+    <div class="prose">Zašto postoji nejednakost? 3 perspektive daju <strong>suprotne odgovore</strong> — ovo je ključna mature tema.</div>
+
+    <div style="overflow-x:auto;margin:14px 0" class="scroll-hint">
+    <div class="cmp" style="grid-template-columns:minmax(100px,22%) 1fr 1fr 1fr;min-width:640px">
+      <div class="cmp-cell cmp-hd">Aspekt</div>
+      <div class="cmp-cell cmp-hd">⚙️ Funkcionalizam</div>
+      <div class="cmp-cell cmp-hd">⚡ Konfliktna</div>
+      <div class="cmp-cell cmp-hd">🎭 Interakcionizam</div>
+
+      <div class="cmp-cell"><strong>Kako gledaju</strong></div>
+      <div class="cmp-cell">Nejednakost je <em>funkcionalna</em> — privlači talentirane u važna zanimanja (Davis-Moore teza).</div>
+      <div class="cmp-cell">Nejednakost = eksploatacija · vladajuća klasa kontrolira sredstva za proizvodnju · Marx.</div>
+      <div class="cmp-cell">Klasa = subjektivno iskustvo · kako ljudi doživljavaju svoj status, kako performaju klasu.</div>
+
+      <div class="cmp-cell"><strong>Ključni autori</strong></div>
+      <div class="cmp-cell"><em>Davis i Moore, Parsons</em></div>
+      <div class="cmp-cell"><em>Marx (klasna borba), Weber (klasa, status, moć), Bourdieu</em></div>
+      <div class="cmp-cell"><em>Goffman (stigma siromaštva), Sennett</em></div>
+    </div>
+    </div>
+
+    <div class="box-tip"><div class="bt-ico">💡</div><div class="bt-body"><div class="bt-title">Maturski trick za prepoznavanje</div><div class="bt-txt"><strong>Funk:</strong> „nejednakost je funkcionalna", „motivira talentirane" → Davis-Moore.<br><strong>Konflikt:</strong> „eksploatacija", „kontrola sredstava" → Marx.<br><strong>Inter:</strong> „doživljaj klase", „stigma" → Sennett/Goffman.</div></div></div>
+
+    <div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">03 · Maturski primjer</div><div class="sec-line"></div></div>
+    <div class="mat-ex">
+      <div class="mat-ex-hd"><div class="mat-ex-title">📝 Primjer — prepoznaj perspektivu</div><div class="mat-ex-type">S06 perspektiva · 1 bod</div></div>
+      <div class="mat-ex-body">
+        <div class="mat-ex-q">„Liječnici zarađuju više jer je njihov rad teži i društveno važniji — to motivira talentirane da ulažu u obrazovanje." Koja teorija?</div>
+        <button class="mat-ex-reveal" onclick="this.style.display='none';document.getElementById('persp-s06-mat').classList.add('show')">Prikaži odgovor →</button>
+        <div class="mat-ex-analysis" id="persp-s06-mat"><div class="mat-ex-analysis-title">Odgovor:</div><div class="mat-ex-analysis-txt">Funkcionalizam — Davis-Moore teza. Klasičan kritizirani argument: nejednakost = funkcionalni motivator.</div></div>
+      </div>
+    </div>
+
+
+    <!-- Discere CTA -->
+    <div class="discere-mini">
+      <div style="width:24px;height:24px;border-radius:6px;background:linear-gradient(135deg,#DAA520,#f5d170);display:flex;align-items:center;justify-content:center;font-family:var(--display);font-size:12px;font-weight:900;color:#120900;flex-shrink:0">D</div>
+      <span><strong>Discere:</strong> Vježbaj prepoznavanje perspektiva na pravim maturskim zadacima</span>
+      <a href="/discere/sociologija" target="_blank" rel="noopener">Otvori →</a>
+    </div>
+
+    <div class="nav-row"><button class="nb" onclick="sw(0)">← Gradivo</button><button class="nb primary" onclick="sw(2)">Scenariji →</button></div>
+  </div>
+
+  <div class="layer" id="l2">
+    <div class="slbl">Primijeni na primjer — maturski format</div>
+    <div class="prose">Na pravoj maturi dobiješ <strong>situaciju iz života</strong> i moraš prepoznati pojam. Evo 8 treninga:</div>
+    <div class="scn-prog"><div class="scn-prog-fill" id="scn-prog-fill" style="width:0%"></div></div>
+    <div class="mat-ex"><div class="mat-ex-hd"><div class="mat-ex-title">🔍 Scenarij</div><div class="mat-ex-type" id="scn-counter">1 / 8</div></div><div class="mat-ex-body"><div id="scn-text" style="font-family:var(--serif);font-size:14.5px;color:var(--t1);line-height:1.8;margin-bottom:16px;padding:14px;background:rgba(218,165,32,.04);border-radius:var(--r2);border-left:3px solid var(--amber)"></div><div id="scn-q" class="mat-ex-q"></div><div id="scn-opts" class="sc-opts"></div><div id="scn-fb" class="sc-fb"></div><div style="text-align:center;margin-top:14px"><button id="scn-next" onclick="scnNext()" class="mat-ex-reveal" style="display:none">Sljedeći scenarij →</button></div><div id="scn-score" style="display:none"></div></div></div>
+    <div class="discere-mini"><div style="width:24px;height:24px;border-radius:6px;background:linear-gradient(135deg,#DAA520,#f5d170);display:flex;align-items:center;justify-content:center;font-family:var(--display);font-size:12px;font-weight:900;color:#120900;flex-shrink:0">D</div><span><strong>Discere:</strong> Vježbaj s pravim maturalnim scenarijima</span><a href="/discere/sociologija" target="_blank" rel="noopener">Otvori →</a></div>
+    <div class="nav-row"><button class="nb" onclick="sw(1)">← Perspektive</button><button class="nb primary" onclick="sw(3)">Kartice →</button></div>
+  </div>
+
+  <!-- TAB 2 · FLASHCARDS -->
+  <div class="layer" id="l3">
+    <div class="slbl">Flip kartice — s praćenjem znanja</div>
+    <div class="fc-controls"><button class="fc-btn" onclick="fcShuffle()">🔀 Promiješaj</button><button class="fc-btn" onclick="fcReset()">🔄 Resetiraj</button><button class="fc-btn" onclick="fcShowAll()">👁 Pokaži sve</button>
+      <button class="fc-btn" onclick="fcFlipBack()">🔄 Zatvori sve</button><div class="fc-stats"><span class="fc-knew" id="fc-knew-n">0</span> znao <span class="fc-didnt" id="fc-didnt-n">0</span> ne znam <span style="color:var(--t3)" id="fc-remaining">/ 16</span></div></div>
+    <div class="fc-grid" id="fc-container"></div>
+    <div class="fc-done" id="fc-done"><div class="fc-done-num" id="fc-done-num">0/0</div><div class="fc-done-txt" id="fc-done-txt">Rezultat</div><div style="margin-top:12px"><button class="fc-btn" onclick="fcReset()" style="padding:8px 20px">🔄 Ponovi neznane</button></div></div>
+    <div class="nav-row"><button class="nb" onclick="sw(2)">← Scenariji</button><button class="nb primary" onclick="sw(4)">Drill →</button></div>
+  </div>
+
+  <!-- TAB 3 · DRILL -->
+  <div class="layer" id="l4">
+    <div class="slbl">Speed drill — odgovori brzo</div>
+    <div class="drill-wrap">
+      <div class="drill-hd"><div class="drill-lvl">⚡ STRATIFIKACIJA DRILL</div><div style="display:flex;gap:12px;align-items:center"><div class="drill-timer" id="drill-timer">0:00</div><span class="drill-wrong-badge" id="drill-wrong-badge" style="display:none">0 ✗</span><div id="drill-prog">1 / 16</div></div></div>
+      <div class="drill-body"><div class="drill-q" id="drill-q">Učitavanje...</div><div id="drill-fb" class="drill-fb"></div><div class="drill-opts" id="drill-opts"></div><button class="drill-next" id="drill-next" onclick="drillNext()">Sljedeće →</button></div>
+      <div class="drill-bar"><div class="drill-bar-fill" id="drill-fill" style="width:0%"></div></div>
+      <div class="drill-best" id="drill-best"></div>
+      <div style="text-align:center"><button class="drill-retry-wrong" id="drill-retry-wrong" onclick="drillRetryWrong()">🎯 Ponovi pogrešne</button></div>
+    </div>
+    <div class="nav-row"><button class="nb" onclick="sw(3)">← Kartice</button><button class="nb primary" onclick="sw(5)">Poveži →</button></div>
+  </div>
+
+  <!-- TAB 4 · POVEŽI -->
+  <div class="layer" id="l5">
+    <div class="slbl">Poveži pojam s definicijom</div>
+    <div class="mg-diff"><span class="mg-diff-lbl">Težina:</span><button class="mg-diff-btn" id="md-4" onclick="setMatchDiff(4)">Lako (4)</button><button class="mg-diff-btn active" id="md-6" onclick="setMatchDiff(6)">Srednje (6)</button><button class="mg-diff-btn" id="md-8" onclick="setMatchDiff(8)">Teško (8)</button></div>
+    <div style="background:var(--card);border:1px solid var(--bdm);border-radius:var(--r4);overflow:hidden;margin:16px 0"><div style="padding:13px 18px;border-bottom:1px solid var(--bd);display:flex;align-items:center;justify-content:space-between"><div style="font-family:var(--display);font-size:9px;font-weight:600;letter-spacing:2px;color:var(--amber);text-transform:uppercase">🎯 Poveži — <span id="mg-count">6</span> parova</div><div style="display:flex;align-items:center;gap:8px"><span class="match-timer" id="match-timer">0:00</span><div style="font-family:var(--mono);font-size:10.5px;color:var(--amber-l);font-weight:700" id="mg-sc">0 / 6</div></div></div><div style="padding:18px"><div class="mg-cols"><div><div style="font-family:var(--mono);font-size:9px;color:var(--t3);letter-spacing:1.5px;text-transform:uppercase;margin-bottom:8px;padding-bottom:6px;border-bottom:1px solid var(--bd)">Pojam</div><div id="mg-left"></div></div><div><div style="font-family:var(--mono);font-size:9px;color:var(--t3);letter-spacing:1.5px;text-transform:uppercase;margin-bottom:8px;padding-bottom:6px;border-bottom:1px solid var(--bd)">Definicija</div><div id="mg-right"></div></div></div><div style="text-align:center;font-family:var(--serif);font-size:13px;color:var(--t2);margin-top:14px;min-height:22px" id="mg-fb">Klikni pojam, pa definiciju.</div><div style="text-align:center"><button id="mg-reset" onclick="matchReset()" style="display:none;margin:10px auto 0;padding:7px 18px;border:1px solid var(--bd-am);background:var(--dim-am);color:var(--amber-l);border-radius:var(--r2);font-family:var(--mono);font-size:10.5px;cursor:pointer">🔄 Igraj ponovo</button></div></div></div>
+    <div class="nav-row"><button class="nb" onclick="sw(4)">← Drill</button><button class="nb primary" onclick="sw(6)">Kviz →</button></div>
+  </div>
+
+  <!-- TAB 5 · KVIZ -->
+  <div class="layer" id="l6">
+    <div class="slbl">Provjera znanja — 16 pitanja</div>
+    <div style="display:flex;gap:8px;margin-bottom:14px;flex-wrap:wrap"><button class="fc-btn" onclick="shuffleQuiz()">🔀 Promiješaj</button><button class="fc-btn" onclick="restartQuiz()">🔄 Resetiraj</button></div>
+    <div style="background:var(--card);border:1px solid var(--bdm);border-radius:var(--r3);padding:14px 18px;margin-bottom:16px"><div style="font-family:var(--display);font-size:9px;font-weight:600;letter-spacing:2px;color:var(--amber);text-transform:uppercase;margin-bottom:10px;display:flex;justify-content:space-between;align-items:center"><span>📈 Povijest rezultata</span><span onclick="clearHistory()" style="font-family:var(--mono);font-size:9px;color:var(--t3);cursor:pointer;padding:2px 8px;border:1px solid var(--bd);border-radius:3px">Obriši</span></div><div id="qh-body"><div style="font-family:var(--serif);font-size:12px;color:var(--t3);font-style:italic" id="qh-empty">Još nema rezultata — riješi kviz prvi put.</div></div></div>
+    <div class="quiz-prog-label"><span id="quiz-prog-txt">0 / 16 odgovoreno</span></div>
+    <div class="quiz-prog-bar"><div class="quiz-prog-fill" id="quiz-prog-fill" style="width:0%"></div></div>
+    <div id="quiz-container"></div>
+    <div class="score-box" id="score"><div class="score-num" id="snum">0/0</div><div class="score-lbl" id="slbl2">Rezultat</div><div class="score-btns"><button class="nb primary" onclick="restartQuiz()">🔄 Ponovi</button><button class="nb" id="retry-btn" onclick="startRetry()" style="display:none">🎯 Ponovi pogrešne</button></div></div>
+    <div class="discere-mini"><div style="width:24px;height:24px;border-radius:6px;background:linear-gradient(135deg,#DAA520,#f5d170);display:flex;align-items:center;justify-content:center;font-family:var(--display);font-size:12px;font-weight:900;color:#120900;flex-shrink:0">D</div><span>Više zadataka? <strong>Discere</strong> ima sve o stratifikaciji.</span><a href="/discere/sociologija" target="_blank" rel="noopener">Otvori →</a></div>
+    <div class="nav-row"><button class="nb" onclick="sw(5)">← Poveži</button><button class="nb primary" onclick="sw(7)">Checkpoint →</button></div>
+  </div>
+
+  <!-- TAB 6 · CHECKPOINT -->
+  <div class="layer" id="l7">
+    <div class="slbl">Checkpoint — označi što si svladao/la</div>
+    <div class="cp-wrap">
+      <div class="cp-hd"><div class="cp-title">✅ Kontrolna lista — S06</div><div style="display:flex;gap:8px;align-items:center"><button class="cp-reset" onclick="cpResetAll()">Resetiraj</button><div class="cp-pct" id="cp-pct">0%</div></div></div>
+      <div class="cp-body">
+        <div class="cp-item" onclick="cpToggle(this)"><div class="cp-check">✓</div><div class="cp-label">Znam razliku stratifikacije i diferencijacije</div></div>
+        <div class="cp-item" onclick="cpToggle(this)"><div class="cp-check">✓</div><div class="cp-label">Razumijem 4 sustava stratifikacije (ropstvo, kaste, staleži, klase)</div></div>
+        <div class="cp-item" onclick="cpToggle(this)"><div class="cp-check">✓</div><div class="cp-label">Znam Marxovu teoriju klasa: buržoazija, proletarijat, klasna borba</div></div>
+        <div class="cp-item" onclick="cpToggle(this)"><div class="cp-check">✓</div><div class="cp-label">Razumijem razliku klase po sebi vs klase za sebe (klasna svijest)</div></div>
+        <div class="cp-item" onclick="cpToggle(this)"><div class="cp-check">✓</div><div class="cp-label">Znam Weberove 3 dimenzije stratifikacije (klase, statusne grupe, stranke)</div></div>
+        <div class="cp-item" onclick="cpToggle(this)"><div class="cp-check">✓</div><div class="cp-label">Razumijem Wrightovu kontradiktornу klasnu lokaciju (bijeli ovratnici)</div></div>
+        <div class="cp-item" onclick="cpToggle(this)"><div class="cp-check">✓</div><div class="cp-label">Znam sve tipove socijalne pokretljivosti (vertikalna, horizontalna, inter/intra)</div></div>
+        <div class="cp-item" onclick="cpToggle(this)"><div class="cp-check">✓</div><div class="cp-label">Razumijem razliku apsolutnog i relativnog siromaštva</div></div>
+        <div class="cp-item" onclick="cpToggle(this)"><div class="cp-check">✓</div><div class="cp-label">Znam što je meritokracija</div></div>
+        <div class="cp-item" onclick="cpToggle(this)"><div class="cp-check">✓</div><div class="cp-label">Razumijem Marshallova 3 tipa gradjanstva (gradjansko, političko, socijalno)</div></div>
+        <div class="cp-item" onclick="cpToggle(this)"><div class="cp-check">✓</div><div class="cp-label">Znam Parkinovo socijalno zatvaranje (isključivanje + uzurpacija)</div></div>
+        <div class="cp-item" onclick="cpToggle(this)"><div class="cp-check">✓</div><div class="cp-label">Riješio/la kviz s 80%+ točnosti</div></div>
+      </div>
+      <div class="cp-footer"><span class="cp-footer-txt" id="cp-footer-txt">0 / 10 završeno</span><div class="cp-bar"><div class="cp-bar-fill" id="cp-bar-fill" style="width:0%"></div></div></div>
+    </div>
+    <div class="nav-row"><button class="nb" onclick="sw(6)">← Kviz</button><button class="nb primary" onclick="sw(8)">Pojmovnik →</button></div>
+  </div>
+
+  <!-- TAB 7 · POJMOVNIK -->
+  <div class="layer" id="l8">
+    <div class="slbl">Pojmovnik — 70 ključnih sociologijskih pojmova</div>
+    <div class="tags"><span class="pill p-am">70 pojmova</span><span class="pill p-ho">12 kategorija</span><span class="pill p-v">maturski vokabular</span></div>
+
+    <div class="box-int">
+      <div class="box-int-lbl">📚 Kako koristiti</div>
+      <div class="box-int-txt">Svaki maturski ispit traži poznavanje definicija. Koristi <strong>pretragu</strong> (pojam, prezime sociologa, ključna riječ) ili <strong>filtere po kategoriji</strong>. Svaki pojam ima oznaku skripte (S01–S12) gdje je detaljno obrađen.</div>
+    </div>
+
+    <div class="pojm-tools">
+      <div class="pojm-search-row">
+        <input type="text" id="pojm-search" class="pojm-search" placeholder="🔍 Pretraži pojmove (npr. otudjenost, Bourdieu, anomija, gentrifikacija...)" aria-label="Pretraži pojmove" autocomplete="off">
+        <button type="button" class="pojm-clear" onclick="pojmClear()" aria-label="Očisti pretragu">✕ Očisti</button>
+      </div>
+      <div class="pojm-filters" role="group" aria-label="Filtriraj po kategoriji">
+        <button class="pojm-filter on" data-cat="all" onclick="pojmFilter('all')">Sve<span class="n">· 70</span></button>
+        <button class="pojm-filter" data-cat="paradigma" onclick="pojmFilter('paradigma')">Paradigme<span class="n">· 5</span></button>
+        <button class="pojm-filter" data-cat="klasici" onclick="pojmFilter('klasici')">Klasici (Marx/Weber/Durkheim)<span class="n">· 13</span></button>
+        <button class="pojm-filter" data-cat="stratifikacija" onclick="pojmFilter('stratifikacija')">Stratifikacija<span class="n">· 7</span></button>
+        <button class="pojm-filter" data-cat="devijantnost" onclick="pojmFilter('devijantnost')">Kultura + devijantnost<span class="n">· 6</span></button>
+        <button class="pojm-filter" data-cat="socijalizacija" onclick="pojmFilter('socijalizacija')">Socijalizacija<span class="n">· 6</span></button>
+        <button class="pojm-filter" data-cat="obitelj" onclick="pojmFilter('obitelj')">Obitelj i brak<span class="n">· 6</span></button>
+        <button class="pojm-filter" data-cat="obrazovanje" onclick="pojmFilter('obrazovanje')">Obrazovanje<span class="n">· 4</span></button>
+        <button class="pojm-filter" data-cat="religija" onclick="pojmFilter('religija')">Religija<span class="n">· 3</span></button>
+        <button class="pojm-filter" data-cat="rad" onclick="pojmFilter('rad')">Rad i ekonomija<span class="n">· 5</span></button>
+        <button class="pojm-filter" data-cat="urbanizam" onclick="pojmFilter('urbanizam')">Urbanizam<span class="n">· 6</span></button>
+        <button class="pojm-filter" data-cat="promjene" onclick="pojmFilter('promjene')">Društvene promjene<span class="n">· 3</span></button>
+        <button class="pojm-filter" data-cat="metode" onclick="pojmFilter('metode')">Metodologija<span class="n">· 6</span></button>
+      </div>
+      <div class="pojm-stats" id="pojm-stats">Prikazano <b>70</b> od <b>70</b> pojmova</div>
+    </div>
+
+    <div class="pojm-grid" id="pojm-grid">
+      <div class="pojm" data-cat="paradigma" data-ch="S01" data-search="sociološka imaginacija millsov pojam — sposobnost povezivanja osobnih problema s širim društvenim strukturama i povijesnim procesima. mills imaginacija osobno drustveno"><div class="pojm-head"><div class="pojm-word">Sociološka imaginacija</div><span class="pojm-chip" title="Obrađeno u S01">S01</span></div><div class="pojm-def">Millsov pojam — sposobnost povezivanja osobnih problema s širim društvenim strukturama i povijesnim procesima.</div></div>
+      <div class="pojm" data-cat="paradigma" data-ch="S01" data-search="funkcionalizam paradigma koja promatra društvo kao sustav međusobno povezanih dijelova, gdje svaki dio ima svoju funkciju. durkheim, parsons. durkheim parsons sustav ravnoteza"><div class="pojm-head"><div class="pojm-word">Funkcionalizam</div><span class="pojm-chip" title="Obrađeno u S01">S01</span></div><div class="pojm-def">Paradigma koja promatra društvo kao sustav međusobno povezanih dijelova, gdje svaki dio ima svoju funkciju. Durkheim, Parsons.</div></div>
+      <div class="pojm" data-cat="paradigma" data-ch="S01" data-search="konfliktna perspektiva paradigma koja naglašava sukobe interesa između društvenih skupina kao motor promjene. marx, dahrendorf. marx klasna borba sukob"><div class="pojm-head"><div class="pojm-word">Konfliktna perspektiva</div><span class="pojm-chip" title="Obrađeno u S01">S01</span></div><div class="pojm-def">Paradigma koja naglašava sukobe interesa između društvenih skupina kao motor promjene. Marx, Dahrendorf.</div></div>
+      <div class="pojm" data-cat="paradigma" data-ch="S01" data-search="simbolički interakcionizam mikro paradigma — ljudi djeluju na osnovu značenja koje pridaju stvarima. mead, blumer, goffman. mead blumer goffman znacenja"><div class="pojm-head"><div class="pojm-word">Simbolički interakcionizam</div><span class="pojm-chip" title="Obrađeno u S01">S01</span></div><div class="pojm-def">Mikro paradigma — ljudi djeluju na osnovu značenja koje pridaju stvarima. Mead, Blumer, Goffman.</div></div>
+      <div class="pojm" data-cat="paradigma" data-ch="S01" data-search="anomija durkheimov pojam — stanje bezakonja ili slabih normi u društvu. merton kasnije primjenjuje na devijantnost. durkheim merton bezakonje norme"><div class="pojm-head"><div class="pojm-word">Anomija</div><span class="pojm-chip" title="Obrađeno u S01">S01</span></div><div class="pojm-def">Durkheimov pojam — stanje bezakonja ili slabih normi u društvu. Merton kasnije primjenjuje na devijantnost.</div></div>
+      <div class="pojm" data-cat="klasici" data-ch="S01" data-search="baza i nadgradnja marxov koncept — ekonomska baza (odnosi proizvodnje) određuje nadgradnju (pravo, politiku, kulturu, religiju). marx ekonomija ideologija"><div class="pojm-head"><div class="pojm-word">Baza i nadgradnja</div><span class="pojm-chip" title="Obrađeno u S01">S01</span></div><div class="pojm-def">Marxov koncept — ekonomska baza (odnosi proizvodnje) određuje nadgradnju (pravo, politiku, kulturu, religiju).</div></div>
+      <div class="pojm" data-cat="klasici" data-ch="S11" data-search="otuđenost marxov pojam — radnik u kapitalizmu otuđen od 4 stvari: procesa rada, proizvoda, drugih radnika, samog sebe. marx rad alienacija"><div class="pojm-head"><div class="pojm-word">Otuđenost</div><span class="pojm-chip" title="Obrađeno u S11">S11</span></div><div class="pojm-def">Marxov pojam — radnik u kapitalizmu otuđen od 4 stvari: procesa rada, proizvoda, drugih radnika, samog sebe.</div></div>
+      <div class="pojm" data-cat="klasici" data-ch="S06" data-search="klasa po sebi / za sebe marx: „klasa po sebi" = objektivno postoji; „klasa za sebe" = svjesna svojih interesa i djeluje politički. marx klasna svijest"><div class="pojm-head"><div class="pojm-word">Klasa po sebi / za sebe</div><span class="pojm-chip" title="Obrađeno u S06">S06</span></div><div class="pojm-def">Marx: „klasa po sebi" = objektivno postoji; „klasa za sebe" = svjesna svojih interesa i djeluje politički.</div></div>
+      <div class="pojm" data-cat="klasici" data-ch="S10" data-search="opijum za narod marx — religija kao sredstvo kojim vladajuća klasa umiruje eksploatirane, preusmjeravajući ih na zagrobni život. marx religija klasa"><div class="pojm-head"><div class="pojm-word">Opijum za narod</div><span class="pojm-chip" title="Obrađeno u S10">S10</span></div><div class="pojm-def">Marx — religija kao sredstvo kojim vladajuća klasa umiruje eksploatirane, preusmjeravajući ih na zagrobni život.</div></div>
+      <div class="pojm" data-cat="klasici" data-ch="S06" data-search="tripartitna stratifikacija weber: društvena nejednakost ima 3 dimenzije — klasa (ekonomska), status (prestiž), moć (politika). protiv marxove jednodimenzionalne klasne analize. weber klasa status moc"><div class="pojm-head"><div class="pojm-word">Tripartitna stratifikacija</div><span class="pojm-chip" title="Obrađeno u S06">S06</span></div><div class="pojm-def">Weber: društvena nejednakost ima 3 dimenzije — klasa (ekonomska), status (prestiž), moć (politika). Protiv Marxove jednodimenzionalne klasne analize.</div></div>
+      <div class="pojm" data-cat="klasici" data-ch="S03" data-search="racionalizacija weberov pojam — proces u kojem racionalnost i kalkulacija zamjenjuju tradiciju i magiju u modernom društvu. weber birokracija modernost"><div class="pojm-head"><div class="pojm-word">Racionalizacija</div><span class="pojm-chip" title="Obrađeno u S03">S03</span></div><div class="pojm-def">Weberov pojam — proces u kojem racionalnost i kalkulacija zamjenjuju tradiciju i magiju u modernom društvu.</div></div>
+      <div class="pojm" data-cat="klasici" data-ch="S10" data-search="protestantska etika weber: kalvinistička etika (poziv, štednja, rad) nehotično stvorila kapitalizam. iz „protestantska etika i duh kapitalizma" (1905). weber kalvin kapitalizam"><div class="pojm-head"><div class="pojm-word">Protestantska etika</div><span class="pojm-chip" title="Obrađeno u S10">S10</span></div><div class="pojm-def">Weber: kalvinistička etika (poziv, štednja, rad) nehotično stvorila kapitalizam. Iz „Protestantska etika i duh kapitalizma" (1905).</div></div>
+      <div class="pojm" data-cat="klasici" data-ch="S03" data-search="birokracija weber: idealno-tipska organizacija modernog društva — hijerarhija, pravila, specijalizacija, impersonalnost. weber organizacija modernost"><div class="pojm-head"><div class="pojm-word">Birokracija</div><span class="pojm-chip" title="Obrađeno u S03">S03</span></div><div class="pojm-def">Weber: idealno-tipska organizacija modernog društva — hijerarhija, pravila, specijalizacija, impersonalnost.</div></div>
+      <div class="pojm" data-cat="klasici" data-ch="S01" data-search="idealni tip weberov metodološki alat — apstraktni model stvarnosti za usporedbu, ne realan opis. „čista" birokracija, „čisti" kapitalizam. weber metoda model"><div class="pojm-head"><div class="pojm-word">Idealni tip</div><span class="pojm-chip" title="Obrađeno u S01">S01</span></div><div class="pojm-def">Weberov metodološki alat — apstraktni model stvarnosti za usporedbu, ne realan opis. „Čista" birokracija, „čisti" kapitalizam.</div></div>
+      <div class="pojm" data-cat="klasici" data-ch="S03" data-search="mehanička solidarnost durkheim: integracija tradicionalnog društva — jaka kolektivna svijest, slična iskustva, malo podjele rada. durkheim tradicionalno selo"><div class="pojm-head"><div class="pojm-word">Mehanička solidarnost</div><span class="pojm-chip" title="Obrađeno u S03">S03</span></div><div class="pojm-def">Durkheim: integracija tradicionalnog društva — jaka kolektivna svijest, slična iskustva, malo podjele rada.</div></div>
+      <div class="pojm" data-cat="klasici" data-ch="S03" data-search="organska solidarnost durkheim: integracija modernog društva — razvijena podjela rada, međuovisnost specijaliziranih pojedinaca. durkheim moderno podjela rada"><div class="pojm-head"><div class="pojm-word">Organska solidarnost</div><span class="pojm-chip" title="Obrađeno u S03">S03</span></div><div class="pojm-def">Durkheim: integracija modernog društva — razvijena podjela rada, međuovisnost specijaliziranih pojedinaca.</div></div>
+      <div class="pojm" data-cat="klasici" data-ch="S01" data-search="društvena činjenica durkheim: stvari koje postoje izvan pojedinca i prisiljavaju ga (zakon, moral, jezik). proučavaju se „kao stvari". durkheim metoda objektivno"><div class="pojm-head"><div class="pojm-word">Društvena činjenica</div><span class="pojm-chip" title="Obrađeno u S01">S01</span></div><div class="pojm-def">Durkheim: stvari koje postoje izvan pojedinca i prisiljavaju ga (zakon, moral, jezik). Proučavaju se „kao stvari".</div></div>
+      <div class="pojm" data-cat="klasici" data-ch="S01" data-search="kolektivna svijest durkheim: zajednička vjerovanja i osjećaji članova društva. jaka u tradicionalnom, slaba u modernom. durkheim kolektivno"><div class="pojm-head"><div class="pojm-word">Kolektivna svijest</div><span class="pojm-chip" title="Obrađeno u S01">S01</span></div><div class="pojm-def">Durkheim: zajednička vjerovanja i osjećaji članova društva. Jaka u tradicionalnom, slaba u modernom.</div></div>
+      <div class="pojm" data-cat="stratifikacija" data-ch="S06" data-search="stratifikacija sustavna nejednakost — raspored ljudi u hijerarhijske slojeve prema bogatstvu, statusu, moći. slojevi nejednakost hijerarhija"><div class="pojm-head"><div class="pojm-word">Stratifikacija</div><span class="pojm-chip" title="Obrađeno u S06">S06</span></div><div class="pojm-def">Sustavna nejednakost — raspored ljudi u hijerarhijske slojeve prema bogatstvu, statusu, moći.</div></div>
+      <div class="pojm" data-cat="stratifikacija" data-ch="S06" data-search="socijalna pokretljivost kretanje pojedinaca i skupina između društvenih slojeva. vertikalna (gore/dolje), horizontalna (isti sloj, nova pozicija). vertikalna horizontalna mobilnost"><div class="pojm-head"><div class="pojm-word">Socijalna pokretljivost</div><span class="pojm-chip" title="Obrađeno u S06">S06</span></div><div class="pojm-def">Kretanje pojedinaca i skupina između društvenih slojeva. Vertikalna (gore/dolje), horizontalna (isti sloj, nova pozicija).</div></div>
+      <div class="pojm" data-cat="stratifikacija" data-ch="S06" data-search="davis-moore teza funkcionalistička teza — nejednakost je funkcionalna jer privlači talentirane u važna, zahtjevna zanimanja (liječnike, znanstvenike). funkcionalizam nejednakost zanimanje"><div class="pojm-head"><div class="pojm-word">Davis-Moore teza</div><span class="pojm-chip" title="Obrađeno u S06">S06</span></div><div class="pojm-def">Funkcionalistička teza — nejednakost je funkcionalna jer privlači talentirane u važna, zahtjevna zanimanja (liječnike, znanstvenike).</div></div>
+      <div class="pojm" data-cat="stratifikacija" data-ch="S07" data-search="apsolutno siromaštvo nedostatak osnovnih sredstava za preživljavanje — hrana, voda, smještaj. mjeri se fiksnom linijom. siromastvo prezivljavanje"><div class="pojm-head"><div class="pojm-word">Apsolutno siromaštvo</div><span class="pojm-chip" title="Obrađeno u S07">S07</span></div><div class="pojm-def">Nedostatak osnovnih sredstava za preživljavanje — hrana, voda, smještaj. Mjeri se fiksnom linijom.</div></div>
+      <div class="pojm" data-cat="stratifikacija" data-ch="S07" data-search="relativno siromaštvo životni standard ispod prosjeka društva — ne nužno gladovanje, ali isključenost iz uobičajenih obrazaca. siromastvo prosjek iskljucenost"><div class="pojm-head"><div class="pojm-word">Relativno siromaštvo</div><span class="pojm-chip" title="Obrađeno u S07">S07</span></div><div class="pojm-def">Životni standard ispod prosjeka društva — ne nužno gladovanje, ali isključenost iz uobičajenih obrazaca.</div></div>
+      <div class="pojm" data-cat="stratifikacija" data-ch="S07" data-search="socijalna isključenost šira od siromaštva — onemogućenost sudjelovanja u ekonomskom, političkom i društvenom životu (romi, beskućnici, invalidi). iskljucenost marginalizacija"><div class="pojm-head"><div class="pojm-word">Socijalna isključenost</div><span class="pojm-chip" title="Obrađeno u S07">S07</span></div><div class="pojm-def">Šira od siromaštva — onemogućenost sudjelovanja u ekonomskom, političkom i društvenom životu (Romi, beskućnici, invalidi).</div></div>
+      <div class="pojm" data-cat="stratifikacija" data-ch="S04" data-search="kulturni kapital bourdieuov pojam — znanje, ukusi, načini ponašanja koje baština djeca srednje klase, a koji im otvaraju vrata u obrazovanju i karijeri. bourdieu obrazovanje ukus"><div class="pojm-head"><div class="pojm-word">Kulturni kapital</div><span class="pojm-chip" title="Obrađeno u S04">S04</span></div><div class="pojm-def">Bourdieuov pojam — znanje, ukusi, načini ponašanja koje baština djeca srednje klase, a koji im otvaraju vrata u obrazovanju i karijeri.</div></div>
+      <div class="pojm" data-cat="devijantnost" data-ch="S04" data-search="kultura način života neke zajednice — jezik, vjerovanja, norme, vrijednosti, rituali, materijalni predmeti. vrijednosti norme jezik"><div class="pojm-head"><div class="pojm-word">Kultura</div><span class="pojm-chip" title="Obrađeno u S04">S04</span></div><div class="pojm-def">Način života neke zajednice — jezik, vjerovanja, norme, vrijednosti, rituali, materijalni predmeti.</div></div>
+      <div class="pojm" data-cat="devijantnost" data-ch="S04" data-search="etnocentrizam procjena drugih kultura iz perspektive vlastite (koja se smatra „normalnom"). suprotno: kulturni relativizam. kultura procjena"><div class="pojm-head"><div class="pojm-word">Etnocentrizam</div><span class="pojm-chip" title="Obrađeno u S04">S04</span></div><div class="pojm-def">Procjena drugih kultura iz perspektive vlastite (koja se smatra „normalnom"). Suprotno: kulturni relativizam.</div></div>
+      <div class="pojm" data-cat="devijantnost" data-ch="S04" data-search="subkultura skupina unutar šire kulture s vlastitim normama, stilom, vrijednostima (hipsteri, gameri, gotharska subkultura). potkultura stilovi"><div class="pojm-head"><div class="pojm-word">Subkultura</div><span class="pojm-chip" title="Obrađeno u S04">S04</span></div><div class="pojm-def">Skupina unutar šire kulture s vlastitim normama, stilom, vrijednostima (hipsteri, gameri, gotharska subkultura).</div></div>
+      <div class="pojm" data-cat="devijantnost" data-ch="S04" data-search="devijantnost ponašanje koje krši društvene norme. relativno — što je devijantno u jednom društvu može biti normalno u drugom. norme krsenje"><div class="pojm-head"><div class="pojm-word">Devijantnost</div><span class="pojm-chip" title="Obrađeno u S04">S04</span></div><div class="pojm-def">Ponašanje koje krši društvene norme. Relativno — što je devijantno u jednom društvu može biti normalno u drugom.</div></div>
+      <div class="pojm" data-cat="devijantnost" data-ch="S04" data-search="mertonova tipologija 5 načina adaptacije na jaz između kulturnih ciljeva i legalnih sredstava: konformist, inovator, ritualist, povlačeni, buntovnik. merton anomija adaptacija"><div class="pojm-head"><div class="pojm-word">Mertonova tipologija</div><span class="pojm-chip" title="Obrađeno u S04">S04</span></div><div class="pojm-def">5 načina adaptacije na jaz između kulturnih ciljeva i legalnih sredstava: konformist, inovator, ritualist, povlačeni, buntovnik.</div></div>
+      <div class="pojm" data-cat="devijantnost" data-ch="S04" data-search="labeling teorija becker: devijantnost nastaje kad moćniji etiketiraju (označe) ponašanje kao takvo. „outsajderi" postaju devijantni kroz etiketu. becker etikete outsideri"><div class="pojm-head"><div class="pojm-word">Labeling teorija</div><span class="pojm-chip" title="Obrađeno u S04">S04</span></div><div class="pojm-def">Becker: devijantnost nastaje kad moćniji etiketiraju (označe) ponašanje kao takvo. „Outsajderi" postaju devijantni kroz etiketu.</div></div>
+      <div class="pojm" data-cat="socijalizacija" data-ch="S05" data-search="socijalizacija proces učenja kulture vlastitog društva — vrijednosti, norme, uloge. traje cijeli život. ucenje kultura uloge"><div class="pojm-head"><div class="pojm-word">Socijalizacija</div><span class="pojm-chip" title="Obrađeno u S05">S05</span></div><div class="pojm-def">Proces učenja kulture vlastitog društva — vrijednosti, norme, uloge. Traje cijeli život.</div></div>
+      <div class="pojm" data-cat="socijalizacija" data-ch="S05" data-search="primarna socijalizacija najranija faza — u obitelji, u djetinjstvu. temeljna — oblikuje osobnost. obitelj djetinjstvo"><div class="pojm-head"><div class="pojm-word">Primarna socijalizacija</div><span class="pojm-chip" title="Obrađeno u S05">S05</span></div><div class="pojm-def">Najranija faza — u obitelji, u djetinjstvu. Temeljna — oblikuje osobnost.</div></div>
+      <div class="pojm" data-cat="socijalizacija" data-ch="S05" data-search="sekundarna socijalizacija kasnija faza — u školi, s vršnjacima, na poslu, kroz medije. nadogradnja primarne. skola vrsnjaci mediji"><div class="pojm-head"><div class="pojm-word">Sekundarna socijalizacija</div><span class="pojm-chip" title="Obrađeno u S05">S05</span></div><div class="pojm-def">Kasnija faza — u školi, s vršnjacima, na poslu, kroz medije. Nadogradnja primarne.</div></div>
+      <div class="pojm" data-cat="socijalizacija" data-ch="S05" data-search="i i me (mead) mead: „i" = spontano, kreativno ja. „me" = socijalizirano ja, unutarnji glas društva. self = interakcija i i me. mead self identitet"><div class="pojm-head"><div class="pojm-word">I i Me (Mead)</div><span class="pojm-chip" title="Obrađeno u S05">S05</span></div><div class="pojm-def">Mead: „I" = spontano, kreativno ja. „Me" = socijalizirano ja, unutarnji glas društva. Self = interakcija I i Me.</div></div>
+      <div class="pojm" data-cat="socijalizacija" data-ch="S05" data-search="goffmanova dramaturgija život kao predstava — „prednja pozornica" (javni performans) i „stražnja" (privatno ja). instagram je prednja pozornica. goffman predstava instagram"><div class="pojm-head"><div class="pojm-word">Goffmanova dramaturgija</div><span class="pojm-chip" title="Obrađeno u S05">S05</span></div><div class="pojm-def">Život kao predstava — „prednja pozornica" (javni performans) i „stražnja" (privatno ja). Instagram je prednja pozornica.</div></div>
+      <div class="pojm" data-cat="socijalizacija" data-ch="S05" data-search="značajni drugi osobe važne za izgradnju identiteta — roditelji, prijatelji, učitelji. mead: preko njih učimo „generaliziranog drugog". mead roditelji identitet"><div class="pojm-head"><div class="pojm-word">Značajni drugi</div><span class="pojm-chip" title="Obrađeno u S05">S05</span></div><div class="pojm-def">Osobe važne za izgradnju identiteta — roditelji, prijatelji, učitelji. Mead: preko njih učimo „generaliziranog drugog".</div></div>
+      <div class="pojm" data-cat="obitelj" data-ch="S08" data-search="nuklearna obitelj roditelji + djeca pod istim krovom. tipična za industrijska društva (parsons: funkcionalna za kapitalizam — mobilna). parsons industrijsko mala"><div class="pojm-head"><div class="pojm-word">Nuklearna obitelj</div><span class="pojm-chip" title="Obrađeno u S08">S08</span></div><div class="pojm-def">Roditelji + djeca pod istim krovom. Tipična za industrijska društva (Parsons: funkcionalna za kapitalizam — mobilna).</div></div>
+      <div class="pojm" data-cat="obitelj" data-ch="S08" data-search="proširena obitelj tri ili više generacija zajedno — djedovi, roditelji, djeca, stričevi. tipična za tradicionalna društva. tradicionalno tri generacije"><div class="pojm-head"><div class="pojm-word">Proširena obitelj</div><span class="pojm-chip" title="Obrađeno u S08">S08</span></div><div class="pojm-def">Tri ili više generacija zajedno — djedovi, roditelji, djeca, stričevi. Tipična za tradicionalna društva.</div></div>
+      <div class="pojm" data-cat="obitelj" data-ch="S08" data-search="monoparentalna jedan roditelj + djeca. posljedica razvoda, smrti partnera, izbora. rastući tip u modernom društvu. samohrana razvod"><div class="pojm-head"><div class="pojm-word">Monoparentalna</div><span class="pojm-chip" title="Obrađeno u S08">S08</span></div><div class="pojm-def">Jedan roditelj + djeca. Posljedica razvoda, smrti partnera, izbora. Rastući tip u modernom društvu.</div></div>
+      <div class="pojm" data-cat="obitelj" data-ch="S08" data-search="parsonsove funkcije parsons: 2 ključne funkcije obitelji u modernom društvu: (1) primarna socijalizacija djece, (2) stabilizacija odraslih osobnosti. parsons funkcionalizam"><div class="pojm-head"><div class="pojm-word">Parsonsove funkcije</div><span class="pojm-chip" title="Obrađeno u S08">S08</span></div><div class="pojm-def">Parsons: 2 ključne funkcije obitelji u modernom društvu: (1) primarna socijalizacija djece, (2) stabilizacija odraslih osobnosti.</div></div>
+      <div class="pojm" data-cat="obitelj" data-ch="S08" data-search="čisti odnos (giddens) moderna veza temeljena na emocionalnom zadovoljstvu — traje dok oboje uživaju. suprotno tradicionalnom braku „dok smrt nas ne rastavi". giddens moderna veza"><div class="pojm-head"><div class="pojm-word">Čisti odnos (Giddens)</div><span class="pojm-chip" title="Obrađeno u S08">S08</span></div><div class="pojm-def">Moderna veza temeljena na emocionalnom zadovoljstvu — traje dok oboje uživaju. Suprotno tradicionalnom braku „dok smrt nas ne rastavi".</div></div>
+      <div class="pojm" data-cat="obitelj" data-ch="S08" data-search="incest tabu univerzalna zabrana seksualnih odnosa između bliskih srodnika. lévi-strauss: temelj za razmjenu i savezništvo između grupa. levi-strauss zabrana"><div class="pojm-head"><div class="pojm-word">Incest tabu</div><span class="pojm-chip" title="Obrađeno u S08">S08</span></div><div class="pojm-def">Univerzalna zabrana seksualnih odnosa između bliskih srodnika. Lévi-Strauss: temelj za razmjenu i savezništvo između grupa.</div></div>
+      <div class="pojm" data-cat="obrazovanje" data-ch="S09" data-search="skriveni kurikulum implicitne lekcije koje škola uči osim eksplicitnog gradiva — poslušnost, hijerarhija, natjecanje, točnost. bowles/gintis. bowles gintis poslusnost"><div class="pojm-head"><div class="pojm-word">Skriveni kurikulum</div><span class="pojm-chip" title="Obrađeno u S09">S09</span></div><div class="pojm-def">Implicitne lekcije koje škola uči osim eksplicitnog gradiva — poslušnost, hijerarhija, natjecanje, točnost. Bowles/Gintis.</div></div>
+      <div class="pojm" data-cat="obrazovanje" data-ch="S09" data-search="teorija podudaranja bowles/gintis: škola odgovara potrebama kapitalizma — uči discipline, hijerarhiju, prihvaćanje autoriteta. reproducira klasne nejednakosti. bowles gintis reprodukcija"><div class="pojm-head"><div class="pojm-word">Teorija podudaranja</div><span class="pojm-chip" title="Obrađeno u S09">S09</span></div><div class="pojm-def">Bowles/Gintis: škola odgovara potrebama kapitalizma — uči discipline, hijerarhiju, prihvaćanje autoriteta. Reproducira klasne nejednakosti.</div></div>
+      <div class="pojm" data-cat="obrazovanje" data-ch="S09" data-search="meritokracija ideal društva gdje uspjeh ovisi o zaslugama (talent + trud), ne porijeklu. kritičari: mit koji legitimira nejednakost. zasluge talent"><div class="pojm-head"><div class="pojm-word">Meritokracija</div><span class="pojm-chip" title="Obrađeno u S09">S09</span></div><div class="pojm-def">Ideal društva gdje uspjeh ovisi o zaslugama (talent + trud), ne porijeklu. Kritičari: mit koji legitimira nejednakost.</div></div>
+      <div class="pojm" data-cat="obrazovanje" data-ch="S09" data-search="deschooling (illich) illich: radikalna kritika — škole zatvaraju pamet i stvaraju ovisnost o „stručnjacima". predlaže „učeće mreže" umjesto institucija. illich kritika škole"><div class="pojm-head"><div class="pojm-word">Deschooling (Illich)</div><span class="pojm-chip" title="Obrađeno u S09">S09</span></div><div class="pojm-def">Illich: radikalna kritika — škole zatvaraju pamet i stvaraju ovisnost o „stručnjacima". Predlaže „učeće mreže" umjesto institucija.</div></div>
+      <div class="pojm" data-cat="religija" data-ch="S10" data-search="sekularizacija opadanje utjecaja religije u društvu — manja vjera, manje prakse, manja uloga religije u javnom životu. zapadna europa, hrvatska. opadanje vjera"><div class="pojm-head"><div class="pojm-word">Sekularizacija</div><span class="pojm-chip" title="Obrađeno u S10">S10</span></div><div class="pojm-def">Opadanje utjecaja religije u društvu — manja vjera, manje prakse, manja uloga religije u javnom životu. Zapadna Europa, Hrvatska.</div></div>
+      <div class="pojm" data-cat="religija" data-ch="S10" data-search="civilna religija bellah: „religija nacije" — zajednički simboli, rituali, mitovi (zastava, himna, predsjednici kao figure). primjer: sad. bellah nacija simboli"><div class="pojm-head"><div class="pojm-word">Civilna religija</div><span class="pojm-chip" title="Obrađeno u S10">S10</span></div><div class="pojm-def">Bellah: „religija nacije" — zajednički simboli, rituali, mitovi (zastava, himna, predsjednici kao figure). Primjer: SAD.</div></div>
+      <div class="pojm" data-cat="religija" data-ch="S10" data-search="denominacija veća religijska skupina u pluralističkom društvu, tolerantna prema drugima. nije dominantna crkva, nije sekta. crkva sekta"><div class="pojm-head"><div class="pojm-word">Denominacija</div><span class="pojm-chip" title="Obrađeno u S10">S10</span></div><div class="pojm-def">Veća religijska skupina u pluralističkom društvu, tolerantna prema drugima. Nije dominantna crkva, nije sekta.</div></div>
+      <div class="pojm" data-cat="rad" data-ch="S11" data-search="tayloristički menadžment taylor: „znanstveni menadžment" — raščlaniti zadatak na najmanje dijelove, mjeriti vrijeme, kontrolirati radnika. tekuća vrpca. taylor vrpca kontrola"><div class="pojm-head"><div class="pojm-word">Tayloristički menadžment</div><span class="pojm-chip" title="Obrađeno u S11">S11</span></div><div class="pojm-def">Taylor: „znanstveni menadžment" — raščlaniti zadatak na najmanje dijelove, mjeriti vrijeme, kontrolirati radnika. Tekuća vrpca.</div></div>
+      <div class="pojm" data-cat="rad" data-ch="S11" data-search="fordizam proizvodni sustav henryja forda — tekuća vrpca, masovna proizvodnja, visoke plaće radnicima da kupuju vlastite proizvode. ford masovna vrpca"><div class="pojm-head"><div class="pojm-word">Fordizam</div><span class="pojm-chip" title="Obrađeno u S11">S11</span></div><div class="pojm-def">Proizvodni sustav Henryja Forda — tekuća vrpca, masovna proizvodnja, visoke plaće radnicima da kupuju vlastite proizvode.</div></div>
+      <div class="pojm" data-cat="rad" data-ch="S11" data-search="postfordizam fleksibilna proizvodnja — mali šarže, personalizacija, outsourcing, prekarni rad. apple, zara, uber. fleksibilna prekarni uber"><div class="pojm-head"><div class="pojm-word">Postfordizam</div><span class="pojm-chip" title="Obrađeno u S11">S11</span></div><div class="pojm-def">Fleksibilna proizvodnja — mali šarže, personalizacija, outsourcing, prekarni rad. Apple, Zara, Uber.</div></div>
+      <div class="pojm" data-cat="rad" data-ch="S11" data-search="informacijski kapitalizam castells: nova faza kapitalizma — informacija je ključni resurs, mreža ključna organizacija, digitalna podjela rada. castells informacija mreza"><div class="pojm-head"><div class="pojm-word">Informacijski kapitalizam</div><span class="pojm-chip" title="Obrađeno u S11">S11</span></div><div class="pojm-def">Castells: nova faza kapitalizma — informacija je ključni resurs, mreža ključna organizacija, digitalna podjela rada.</div></div>
+      <div class="pojm" data-cat="rad" data-ch="S11" data-search="društvo rizika beck: moderno društvo proizvodi nove rizike (klima, nuklearna, genetika) koje ne možemo kontrolirati ni izračunati. beck klima rizik"><div class="pojm-head"><div class="pojm-word">Društvo rizika</div><span class="pojm-chip" title="Obrađeno u S11">S11</span></div><div class="pojm-def">Beck: moderno društvo proizvodi nove rizike (klima, nuklearna, genetika) koje ne možemo kontrolirati ni izračunati.</div></div>
+      <div class="pojm" data-cat="urbanizam" data-ch="S12" data-search="urbanizacija proces porasta gradskog stanovništva i nastanka urbanog načina života. mjeri se postotkom stanovništva u gradovima. grad stanovnistvo"><div class="pojm-head"><div class="pojm-word">Urbanizacija</div><span class="pojm-chip" title="Obrađeno u S12">S12</span></div><div class="pojm-def">Proces porasta gradskog stanovništva i nastanka urbanog načina života. Mjeri se postotkom stanovništva u gradovima.</div></div>
+      <div class="pojm" data-cat="urbanizam" data-ch="S12" data-search="gemeinschaft tönnies: „zajednica" — tradicionalne, bliske veze, povjerenje, mala sela. temelj ljudske interakcije u predmodernim društvima. tonnies zajednica selo"><div class="pojm-head"><div class="pojm-word">Gemeinschaft</div><span class="pojm-chip" title="Obrađeno u S12">S12</span></div><div class="pojm-def">Tönnies: „zajednica" — tradicionalne, bliske veze, povjerenje, mala sela. Temelj ljudske interakcije u predmodernim društvima.</div></div>
+      <div class="pojm" data-cat="urbanizam" data-ch="S12" data-search="gesellschaft tönnies: „društvo" — formalni ugovori, anonimnost, racionalnost. moderni grad. prijelaz g→g = modernizacija. tonnies drustvo grad"><div class="pojm-head"><div class="pojm-word">Gesellschaft</div><span class="pojm-chip" title="Obrađeno u S12">S12</span></div><div class="pojm-def">Tönnies: „društvo" — formalni ugovori, anonimnost, racionalnost. Moderni grad. Prijelaz G→G = modernizacija.</div></div>
+      <div class="pojm" data-cat="urbanizam" data-ch="S12" data-search="gentrifikacija „urbano recikliranje" — bogati se vraćaju u zapuštene dijelove grada, obnavljaju zgrade, istiskuju siromašne stanovnike. bogati centar istiskivanje"><div class="pojm-head"><div class="pojm-word">Gentrifikacija</div><span class="pojm-chip" title="Obrađeno u S12">S12</span></div><div class="pojm-def">„Urbano recikliranje" — bogati se vraćaju u zapuštene dijelove grada, obnavljaju zgrade, istiskuju siromašne stanovnike.</div></div>
+      <div class="pojm" data-cat="urbanizam" data-ch="S12" data-search="megalopolis neprekinuti niz povezanih gradova i naselja. tokyo-yokohama-kawasaki (38 mil), boswash (boston-washington). povezani gradovi tokyo"><div class="pojm-head"><div class="pojm-word">Megalopolis</div><span class="pojm-chip" title="Obrađeno u S12">S12</span></div><div class="pojm-def">Neprekinuti niz povezanih gradova i naselja. Tokyo-Yokohama-Kawasaki (38 mil), BosWash (Boston-Washington).</div></div>
+      <div class="pojm" data-cat="urbanizam" data-ch="S12" data-search="wirthov urbanizam wirth: grad = velicina + gustoca + heterogenost → površna poznanstva, anomija, tolerancija prema različitostima. wirth anomija velicina"><div class="pojm-head"><div class="pojm-word">Wirthov urbanizam</div><span class="pojm-chip" title="Obrađeno u S12">S12</span></div><div class="pojm-def">Wirth: grad = velicina + gustoca + heterogenost → površna poznanstva, anomija, tolerancija prema različitostima.</div></div>
+      <div class="pojm" data-cat="promjene" data-ch="S12" data-search="modernizacija proces epohalne promjene — prijelaz iz tradicionalnog u moderno društvo. pokrenut industrijskom i demokratskom revolucijom. moderno industrijska revolucija"><div class="pojm-head"><div class="pojm-word">Modernizacija</div><span class="pojm-chip" title="Obrađeno u S12">S12</span></div><div class="pojm-def">Proces epohalne promjene — prijelaz iz tradicionalnog u moderno društvo. Pokrenut industrijskom i demokratskom revolucijom.</div></div>
+      <div class="pojm" data-cat="promjene" data-ch="S12" data-search="ogburnovo kulturno zaostajanje materijalna kultura (tehnologija) napreduje brže od nematerijalne (vrijednosti, zakoni). npr. društvene mreže prije normi. ogburn tehnologija zakoni"><div class="pojm-head"><div class="pojm-word">Ogburnovo kulturno zaostajanje</div><span class="pojm-chip" title="Obrađeno u S12">S12</span></div><div class="pojm-def">Materijalna kultura (tehnologija) napreduje brže od nematerijalne (vrijednosti, zakoni). Npr. društvene mreže prije normi.</div></div>
+      <div class="pojm" data-cat="promjene" data-ch="S12" data-search="demografska tranzicija 3 faze: (1) visoki natalitet/mortalitet, (2) pad mortaliteta (eksplozija), (3) niski oba (stagnacija). hrvatska = faza 3. natalitet mortalitet faze"><div class="pojm-head"><div class="pojm-word">Demografska tranzicija</div><span class="pojm-chip" title="Obrađeno u S12">S12</span></div><div class="pojm-def">3 faze: (1) visoki natalitet/mortalitet, (2) pad mortaliteta (eksplozija), (3) niski oba (stagnacija). Hrvatska = faza 3.</div></div>
+      <div class="pojm" data-cat="metode" data-ch="S02" data-search="kvantitativne metode mjere i brojevi — ankete, statistike, eksperiment. velik uzorak, generalizacija, objektivnost. anketa brojevi uzorak"><div class="pojm-head"><div class="pojm-word">Kvantitativne metode</div><span class="pojm-chip" title="Obrađeno u S02">S02</span></div><div class="pojm-def">Mjere i brojevi — ankete, statistike, eksperiment. Velik uzorak, generalizacija, objektivnost.</div></div>
+      <div class="pojm" data-cat="metode" data-ch="S02" data-search="kvalitativne metode dubinsko razumijevanje — intervju, etnografija, promatranje, analiza sadržaja. mali uzorak, značenja, kontekst. intervju etnografija"><div class="pojm-head"><div class="pojm-word">Kvalitativne metode</div><span class="pojm-chip" title="Obrađeno u S02">S02</span></div><div class="pojm-def">Dubinsko razumijevanje — intervju, etnografija, promatranje, analiza sadržaja. Mali uzorak, značenja, kontekst.</div></div>
+      <div class="pojm" data-cat="metode" data-ch="S02" data-search="uzorkovanje odabir dijela populacije za istraživanje. slučajni, sistematski, stratificirani. reprezentativnost = ključ generalizacije. uzorak reprezentativnost"><div class="pojm-head"><div class="pojm-word">Uzorkovanje</div><span class="pojm-chip" title="Obrađeno u S02">S02</span></div><div class="pojm-def">Odabir dijela populacije za istraživanje. Slučajni, sistematski, stratificirani. Reprezentativnost = ključ generalizacije.</div></div>
+      <div class="pojm" data-cat="metode" data-ch="S02" data-search="kuhnova paradigma kuhn: znanost ne napreduje linearno nego kroz revolucije — stari okvir zamjenjuje se novim (kopernik, einstein). „paradigmatski pomak". kuhn revolucija"><div class="pojm-head"><div class="pojm-word">Kuhnova paradigma</div><span class="pojm-chip" title="Obrađeno u S02">S02</span></div><div class="pojm-def">Kuhn: znanost ne napreduje linearno nego kroz revolucije — stari okvir zamjenjuje se novim (Kopernik, Einstein). „Paradigmatski pomak".</div></div>
+      <div class="pojm" data-cat="metode" data-ch="S02" data-search="mertonov etos znanosti 4 norme: cudos — komunalizam, univerzalizam, dezinteresiranost, organizirani skepticizam. ideal znanstvene zajednice. merton cudos norme"><div class="pojm-head"><div class="pojm-word">Mertonov etos znanosti</div><span class="pojm-chip" title="Obrađeno u S02">S02</span></div><div class="pojm-def">4 norme: CUDOS — komunalizam, univerzalizam, dezinteresiranost, organizirani skepticizam. Ideal znanstvene zajednice.</div></div>
+      <div class="pojm" data-cat="metode" data-ch="S02" data-search="totalna institucija (goffman) goffman: zatvor, bolnica, samostan — odsječeno mjesto gdje se život „resetira". uniforma, rutina, pokoravanje, gubitak identiteta. goffman zatvor bolnica"><div class="pojm-head"><div class="pojm-word">Totalna institucija (Goffman)</div><span class="pojm-chip" title="Obrađeno u S02">S02</span></div><div class="pojm-def">Goffman: zatvor, bolnica, samostan — odsječeno mjesto gdje se život „resetira". Uniforma, rutina, pokoravanje, gubitak identiteta.</div></div>
+    </div>
+
+    <div class="pojm-empty" id="pojm-empty" style="display:none">Nema rezultata za tvoju pretragu. Probaj drugačije ključne riječi ili resetiraj filter.</div>
+
+    
+    <div class="mat-ex">
+      <div class="mat-ex-hd">
+        <div class="mat-ex-title">📝 Primjer 4 — Skupni zadatak</div>
+        <div class="mat-ex-type">Područje 2 · Stratifikacija · 2+5 boda</div>
+      </div>
+      <div class="mat-ex-body">
+        <div class="box-int" style="margin-bottom:14px">
+          <div class="box-int-lbl">📄 Polazni tekst</div>
+          <div class="box-int-txt" style="font-style:italic">"Weberova teorija stratifikacije pokazala je da društvene nejednakosti imaju višestruke dimenzije. Za razliku od Marxa koji je stratifikaciju temeljio isključivo na ekonomskim odnosima, Weber je uveo tri relativno neovisne dimenzije: ekonomsku (klase, temelje se na tržišnim šansama), statusnu (statusne grupe, temelje se na prestižu) i političku (stranke, temelje se na moći). Te se dimenzije mogu biti međusobno usklađene, ali i neovisne. Primjer: svećenik ima visok prestiž ali nizak prihod."</div>
+        </div>
+        <div class="mat-ex-q">Weber · Stratifikacija · 5 pitanja uz tekst:</div>
+        <div style="margin:10px 0;font-family:var(--serif);font-size:13px;color:var(--t2)">
+          <p style="margin:6px 0"><strong>1.</strong> Koliko dimenzija stratifikacije razlikuje Weber prema tekstu?</p>
+          <p style="margin:6px 0"><strong>2.</strong> Koji je Weberov pojam za raspodjelu društvenog ugleda i časti neovisno o ekonomskom položaju?</p>
+          <p style="margin:6px 0"><strong>3.</strong> Navedite primjer koji dokazuje da su Weberove dimenzije "relativno neovisne".</p>
+          <p style="margin:6px 0"><strong>4.</strong> Kakvo je Weberovo stajalište prema Marxovom tumačenju stratifikacije?</p>
+          <p style="margin:6px 0"><strong>5. (produženi)</strong> Objasnite Weberov pojam "klasna situacija" i navedite u čemu se razlikuje od Marxovog pojma klase. (2–3 rečenice)</p>
+        </div>
+                <div class="box-tip" style="margin:10px 0"><div class="bt-ico">💡</div><div class="bt-body"><div class="bt-title">Produženi odgovor = navedi + objasni</div><div class="bt-txt">Za <strong>2 boda</strong>: <strong>(1) navedi</strong> — imenuj pojam, teoriju ili autora + <strong>(2) objasni</strong> — razloži mehanizam u 2–3 rečenice u kontekstu pitanja. Sam naziv bez objašnjenja = <strong>0 bodova.</strong></div></div></div>
 <button class="mat-ex-reveal" onclick="this.style.display='none';document.getElementById('skupni-s06-ans').classList.add('show')">Prikaži model odgovore →</button>
-<div class="mat-ex-analysis" id="skupni-s06-ans">
-<div class="mat-ex-analysis-title">Model odgovori:</div>
-<div class="mat-ex-analysis-txt">
-<p><strong>1.</strong> Tri dimenzije: ekonomska (klase), statusna (statusne grupe), politička (stranke).</p>
-<p><strong>2.</strong> Statusne grupe (socijalni poredak / prestiž).</p>
-<p><strong>3.</strong> Svećenik = visok prestiž ali nizak prihod. Ili: bogati kriminalac = ekonomska moć bez visokog prestiža u mainstreamu.</p>
-<p><strong>4.</strong> Weber odbacuje Marxov jednodimenzionalni pristup — smatra da stratifikacija ima tri relativno neovisne dimenzije koje Marx zanemaruje svodeći sve na ekonomiju.</p>
-<p><strong>5 (produženi).</strong> Klasna situacija (Weber) = šanse pojedinca za pristup dobrima i uslugama na tržištu, određene imovinom i vještinama. Marx: klasa = odnos prema sredstvima za proizvodnju (vlasnik vs. radnik — samo 2 klase). Weber: klasa = tržišna pozicija → mogući niz gradacija, ne samo 2. Za 2 boda: (1) definicija klasne situacije + (2) razlika od Marxa.</p>
-</div>
-</div>
-</div>
-</div>
+        <div class="mat-ex-analysis" id="skupni-s06-ans">
+          <div class="mat-ex-analysis-title">Model odgovori:</div>
+          <div class="mat-ex-analysis-txt">
+            <p><strong>1.</strong> Tri dimenzije: ekonomska (klase), statusna (statusne grupe), politička (stranke).</p>
+            <p><strong>2.</strong> Statusne grupe (socijalni poredak / prestiž).</p>
+            <p><strong>3.</strong> Svećenik = visok prestiž ali nizak prihod. Ili: bogati kriminalac = ekonomska moć bez visokog prestiža u mainstreamu.</p>
+            <p><strong>4.</strong> Weber odbacuje Marxov jednodimenzionalni pristup — smatra da stratifikacija ima tri relativno neovisne dimenzije koje Marx zanemaruje svodeći sve na ekonomiju.</p>
+            <p><strong>5 (produženi).</strong> Klasna situacija (Weber) = šanse pojedinca za pristup dobrima i uslugama na tržištu, određene imovinom i vještinama. Marx: klasa = odnos prema sredstvima za proizvodnju (vlasnik vs. radnik — samo 2 klase). Weber: klasa = tržišna pozicija → mogući niz gradacija, ne samo 2. Za 2 boda: (1) definicija klasne situacije + (2) razlika od Marxa.</p>
+          </div>
+        </div>
+      </div>
+    </div>
 
-<div class="nav-row"><button class="nb" onclick="sw(7)">← Checkpoint</button><button class="nb" onclick="goSoc(7)">S07 →</button></div>
-</div>
+    <div class="discere-mini"><div style="width:24px;height:24px;border-radius:6px;background:linear-gradient(135deg,#DAA520,#f5d170);display:flex;align-items:center;justify-content:center;font-family:var(--display);font-size:12px;font-weight:900;color:#120900;flex-shrink:0">D</div><span><strong>Discere:</strong> Vježbaj prepoznavanje pojmova na pravim maturskim zadacima</span><a href="/discere/sociologija" target="_blank" rel="noopener">Otvori →</a></div>
+
+    <div class="nav-row"><button class="nb" onclick="sw(7)">← Checkpoint</button><button class="nb off">Kraj ✓</button></div>
+  </div>
+
+
 </div></main></div>
 <div class="session-summary" id="session-summary"><div class="ss-title">🎉 Poglavlje završeno!</div><div class="ss-grid" id="ss-grid"></div><button class="nb primary" onclick="document.getElementById('session-summary').classList.remove('show')">Nastavi →</button></div>
 <button class="scroll-top" id="scroll-top" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
 <script>
-var socState=__SOC_STATE__;
-function saveSoc(key,value){socState[key]=value;parent.postMessage({type:'soc:save',key:key,value:value},'*')}
-function goSoc(number){parent.postMessage({type:'soc:open',number:number},'*')}
-
 var LS_PREFIX='soc_s06_';
-function lsSave(k,v){try{saveSoc(k,v)}catch(e){}}
-function lsLoad(k,d){try{var v=JSON.stringify(socState[k]);return v?JSON.parse(v):d}catch(e){return d}}
+function lsSave(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}
+function lsLoad(k,d){try{var v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(e){return d}}
 function shuffle(a){for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t}}
 function beep(f,d,v,t){try{var c=new(window.AudioContext||window.webkitAudioContext)(),o=c.createOscillator(),g=c.createGain();o.connect(g);g.connect(c.destination);o.frequency.value=f;o.type=t||'sine';g.gain.setValueAtTime(v||0.08,c.currentTime);g.gain.exponentialRampToValueAtTime(0.001,c.currentTime+d);o.start(c.currentTime);o.stop(c.currentTime+d)}catch(e){}}
 function soundOk(){beep(660,.1,.08);setTimeout(function(){beep(880,.14,.07)},110)}
@@ -981,7 +1074,7 @@ function startRetry(){retryPool=ALL_Q.filter(function(q){return wrongIds.indexOf
 function shuffleQuiz(){shuffle(ALL_Q);restartQuiz();}
 function saveHistory(c,t){var h=lsLoad('soc_s06_history',[]);var now=new Date();h.unshift({date:now.getDate()+'.'+(now.getMonth()+1)+'. '+now.getHours()+':'+String(now.getMinutes()).padStart(2,'0'),score:c,total:t,pct:Math.round(c/t*100)});if(h.length>5)h=h.slice(0,5);lsSave('soc_s06_history',h);}
 function loadHistory(){var h=lsLoad('soc_s06_history',[]);var body=document.getElementById('qh-body');var empty=document.getElementById('qh-empty');if(!h||!h.length){if(empty)empty.style.display='block';return;}if(empty)empty.style.display='none';var html='';h.forEach(function(r){var cls=r.pct>=80?'great':r.pct>=60?'good':'poor';html+='<div class="qh-row"><span class="qh-date">'+r.date+'</span><div class="qh-bar-wrap"><div class="qh-bar '+cls+'" style="width:'+r.pct+'%"></div></div><span class="qh-pct '+cls+'">'+r.score+'/'+r.total+'</span></div>';});body.innerHTML=html;}
-function clearHistory(){try{saveSoc('soc_s06_history',[])}catch(e){}document.getElementById('qh-body').innerHTML='<div style="font-family:var(--serif);font-size:12px;color:var(--t3);font-style:italic" id="qh-empty">Još nema rezultata.</div>';}
+function clearHistory(){try{localStorage.removeItem('soc_s06_history')}catch(e){}document.getElementById('qh-body').innerHTML='<div style="font-family:var(--serif);font-size:12px;color:var(--t3);font-style:italic" id="qh-empty">Još nema rezultata.</div>';}
 function cpToggle(el){el.classList.toggle('done');saveCheckpoints();updateCpUI();}
 function updateCpUI(){var done=document.querySelectorAll('.cp-item.done').length;var tot=document.querySelectorAll('.cp-item').length;var pct=Math.round(done/tot*100);document.getElementById('cp-pct').textContent=pct+'%';document.getElementById('cp-footer-txt').textContent=done+' / '+tot+' završeno';document.getElementById('cp-bar-fill').style.width=pct+'%';if(pct>=100)markTab(7);updateCombinedProgress();}
 function saveCheckpoints(){var states=[];document.querySelectorAll('.cp-item').forEach(function(el){states.push(el.classList.contains('done'));});lsSave('soc_s06_cp',states);}
@@ -1029,15 +1122,63 @@ function checkSessionComplete(){
   window.addEventListener('resize',updateTabScroll);
 })();
 
+// ══ TRACKING + FEEDBACK (v1) ══
+var CURRENT_CHAPTER={subject:'sociologija',code:'s06'};
+var TRACK_SESSION_ID=null,TRACK_ANON_ID=null;
+function _uuid(){return'xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx'.replace(/[xy]/g,function(c){var r=Math.random()*16|0,v=c==='x'?r:(r&0x3|0x8);return v.toString(16);});}
+function _initTracking(){TRACK_SESSION_ID=sessionStorage.getItem('mt.session_id');if(!TRACK_SESSION_ID){TRACK_SESSION_ID=_uuid();try{sessionStorage.setItem('mt.session_id',TRACK_SESSION_ID);}catch(e){}}TRACK_ANON_ID=lsLoad('mt.anon_id',null);if(!TRACK_ANON_ID){TRACK_ANON_ID=_uuid();lsSave('mt.anon_id',TRACK_ANON_ID);}}
+function track(){}
+function openFeedbackModal(){var bd=document.getElementById('fb-modal-backdrop');if(!bd)return;var form=document.getElementById('fb-form');if(form){form.reset();form.style.display='flex';}var def=document.querySelector('input[name="fb-type"][value="content_error"]');if(def)def.checked=true;var msg=document.getElementById('fb-msg');if(msg){msg.className='modal-msg';msg.textContent='';}var c=document.getElementById('fb-char-count');if(c)c.textContent='0';var btn=document.getElementById('fb-submit');if(btn){btn.disabled=false;btn.textContent='Pošalji →';}bd.classList.add('show');setTimeout(function(){var ta=document.getElementById('fb-message');if(ta)ta.focus();},100);track('feedback_modal_open',{},'engagement');}
+function closeFeedbackModal(){var bd=document.getElementById('fb-modal-backdrop');if(bd)bd.classList.remove('show');}
+function submitFeedback(ev){ev.preventDefault();var g=function(i){return document.getElementById(i)},m=g('fb-msg'),t=(g('fb-message')&&g('fb-message').value||'').trim(),e=(g('fb-email')&&g('fb-email').value||'').trim(),k=document.querySelector('input[name="fb-type"]:checked');function p(c,x){if(m){m.className='modal-msg show '+c;m.textContent=x;}}if(t.length<3){p('error','✗ Poruka mora imati barem 3 znaka.');return false;}if(t.length>1500){p('error','✗ Poruka ne smije biti dulja od 1500 znakova.');return false;}window.location.href='mailto:maturirajgreske@gmail.com?subject='+encodeURIComponent('Skripta SOC S06 ('+(k&&k.value||'general')+')')+'&body='+encodeURIComponent(t+(e?'\\r\\n\\r\\nE-mail za odgovor: '+e:''));p('success','Pošalji poruku iz programa za e-poštu. Ako se nije otvorio, piši na maturirajgreske@gmail.com.');return false;}
+// Bind char counter + ESC close + auto-init
+document.addEventListener('DOMContentLoaded',function(){var ta=document.getElementById('fb-message'),cnt=document.getElementById('fb-char-count');if(ta&&cnt)ta.addEventListener('input',function(){cnt.textContent=ta.value.length;});document.addEventListener('keydown',function(e){if(e.key==='Escape'){var bd=document.getElementById('fb-modal-backdrop');if(bd&&bd.classList.contains('show'))closeFeedbackModal();}});_initTracking();track('page_view',{},'navigation');});
+
+var MATURA_NEXT=new Date('2027-06-04T14:00:00+02:00');
+var MATURA_LABEL='Ljetni rok · 4. lipnja 2027.';
+function daysToMatura(){var now=new Date(),ms=MATURA_NEXT-now;return Math.max(0,Math.ceil(ms/(1000*60*60*24)));}
+function renderCountdown(targetId){var el=document.getElementById(targetId);if(!el)return;var d=daysToMatura(),urg=d<=60;var noun=d===1?'dan':(d<5?'dana':'dana');el.innerHTML='<div class="cd-ico">'+(urg?'⏰':'🎯')+'</div><div class="cd-body"><div class="cd-label">'+(urg?'Zavr\\u0161ni sprint':'Do sociologije')+'</div><div class="cd-main"><b>'+d+'</b> '+noun+'</div><div class="cd-sub">'+MATURA_LABEL+' · '+(urg?'svaki dan bez vje\\u017ebe = izgubljeni bodovi':'jo\\u0161 ima vremena \\u2014 pametno u\\u010di')+'</div></div>';}
+(function(){var d=daysToMatura();if(d>0&&d<=120){var cd=document.getElementById('countdown');if(cd){cd.style.display='flex';renderCountdown('countdown');}}})();
+
 // ══ POJMOVNIK ══
 var POJM_STATE={q:'',cat:'all'};
-function pojmFilter(cat){POJM_STATE.cat=cat;document.querySelectorAll('.pojm-filter').forEach(function(b){b.classList.toggle('on',b.dataset.cat===cat);});pojmApply();}
+function pojmFilter(cat){POJM_STATE.cat=cat;document.querySelectorAll('.pojm-filter').forEach(function(b){b.classList.toggle('on',b.dataset.cat===cat);});pojmApply();track('pojm_filter',{cat:cat},'engagement');}
 function pojmClear(){POJM_STATE.q='';document.getElementById('pojm-search').value='';pojmApply();}
 function pojmApply(){var q=POJM_STATE.q.toLowerCase().trim(),cat=POJM_STATE.cat,cards=document.querySelectorAll('.pojm'),visible=0,total=cards.length;cards.forEach(function(c){var matchCat=(cat==='all'||c.dataset.cat===cat);var matchQ=(!q||c.dataset.search.indexOf(q)>=0);if(matchCat&&matchQ){c.classList.remove('hidden');visible++;}else c.classList.add('hidden');});var stats=document.getElementById('pojm-stats');if(stats)stats.innerHTML='Prikazano <b>'+visible+'</b> od <b>'+total+'</b> pojmova';var empty=document.getElementById('pojm-empty'),grid=document.getElementById('pojm-grid');if(visible===0){if(empty)empty.style.display='block';if(grid)grid.style.display='none';}else{if(empty)empty.style.display='none';if(grid)grid.style.display='';}}
-document.addEventListener('DOMContentLoaded',function(){var s=document.getElementById('pojm-search');if(s){s.addEventListener('input',function(){POJM_STATE.q=s.value;pojmApply();});}});
+document.addEventListener('DOMContentLoaded',function(){var s=document.getElementById('pojm-search');if(s){s.addEventListener('input',function(){POJM_STATE.q=s.value;pojmApply();if(s.value.length>2)track('pojm_search',{q_length:s.value.length},'engagement');});}});
 // ══ END TRACKING + FEEDBACK ══
 
 </script>
+
+<!-- Feedback modal (v1) -->
+<div class="modal-backdrop" id="fb-modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="fb-modal-title" onclick="if(event.target===this)closeFeedbackModal()">
+  <div class="modal" role="document">
+    <button class="modal-close" onclick="closeFeedbackModal()" aria-label="Zatvori">✕</button>
+    <div class="modal-ico">📝</div>
+    <div class="modal-eye">PRIJAVA · PRIJEDLOG</div>
+    <div class="modal-title" id="fb-modal-title">Javi nam što ne valja</div>
+    <div class="modal-desc">Uočio/la si grešku u sadržaju, bug ili imaš prijedlog? <strong>Opiši ovdje</strong> — čitamo svaku poruku.</div>
+    <div class="modal-msg" id="fb-msg"></div>
+    <form class="fb-form" id="fb-form" onsubmit="return submitFeedback(event)">
+      <label class="fb-label">Vrsta poruke</label>
+      <div class="fb-types" role="radiogroup" aria-label="Vrsta poruke">
+        <label class="fb-type-opt"><input type="radio" name="fb-type" value="content_error" checked><span>📖 Greška u sadržaju</span></label>
+        <label class="fb-type-opt"><input type="radio" name="fb-type" value="bug"><span>🐛 Bug u aplikaciji</span></label>
+        <label class="fb-type-opt"><input type="radio" name="fb-type" value="suggestion"><span>💡 Prijedlog</span></label>
+        <label class="fb-type-opt"><input type="radio" name="fb-type" value="praise"><span>💚 Pohvala</span></label>
+      </div>
+      <label class="fb-label" for="fb-message">Poruka <span class="fb-req">*</span></label>
+      <textarea id="fb-message" class="fb-textarea" required minlength="3" maxlength="5000" rows="5" placeholder="Opiši što si uočio/la — što detaljnije, lakše ćemo popraviti. Npr. 'U kvizu pitanje 3 ima grešku: točan odgovor je X, a ne Y.'"></textarea>
+      <div class="fb-counter"><span id="fb-char-count">0</span> / 5000</div>
+      <label class="fb-label" for="fb-email">Tvoj e-mail <span class="fb-hint">(neobavezno — samo ako želiš odgovor)</span></label>
+      <input type="email" id="fb-email" class="modal-input" placeholder="tvoj@email.hr" autocomplete="email">
+      <button type="submit" class="modal-submit" id="fb-submit" style="width:100%;margin-top:14px">Pošalji →</button>
+      <div class="modal-small" style="margin-top:10px">Tvoj e-mail čuvamo samo za odgovor. Ništa drugo ne šaljemo.</div>
+    </form>
+  </div>
+</div>
+<button type="button" class="fb-float" onclick="openFeedbackModal()" aria-label="Javi grešku ili prijedlog" title="Prijavi grešku / prijedlog">📝</button>
+
 </body>
 </html>
 `

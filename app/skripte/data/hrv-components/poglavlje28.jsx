@@ -208,7 +208,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
     <button type="button" class="tab" id="tab1" onclick="sw(1)" role="tab" aria-selected="false" aria-controls="l1">📚 4 koraka<span class="tab-done" id="td1"></span></button>
     <button type="button" class="tab" id="tab2" onclick="sw(2)" role="tab" aria-selected="false" aria-controls="l2">📰 Tipovi tekstova<span class="tab-done" id="td2"></span></button>
     <button type="button" class="tab" id="tab3" onclick="sw(3)" role="tab" aria-selected="false" aria-controls="l3">⚠️ Anti-pravila<span class="tab-done" id="td3"></span></button>
-    <button type="button" class="tab" id="tab4" onclick="sw(4)" role="tab" aria-selected="false" aria-controls="l4">📚 Pojmovnik<span class="tab-done" id="td4"></span></button>
+    <button type="button" class="tab" id="tab4" onclick="sw(4)" role="tab" aria-selected="false" aria-controls="l4">📝 Pisanje sažetka<span class="tab-done" id="td4"></span></button>
     <button type="button" class="tab" id="tab5" onclick="sw(5)" role="tab" aria-selected="false" aria-controls="l5">✓ Checklist<span class="tab-done" id="td5"></span></button>
     <button type="button" class="tab" id="tab6" onclick="sw(6)" role="tab" aria-selected="false" aria-controls="l6">🧠 Kviz<span class="tab-badge">30</span><span class="tab-done" id="td6"></span></button>
     <button type="button" class="tab" id="tab7" onclick="sw(7)" role="tab" aria-selected="false" aria-controls="l7">📚 Pojmovnik + cheat sheet</button>
@@ -14031,7 +14031,6 @@ let sumState = {
   timerStart: null,
   timerDuration: 4800,
   timerInterval: null,
-  autoSaveInterval: null,
   plagiarismCheck: null,
   objectivityCheck: null
 };
@@ -14222,7 +14221,7 @@ function sumRenderWorkspace(textId){
             placeholder="Počni pisati svoj sažetak ovdje (200–250 riječi)..."
             oninput="sumOnInput()"
             onkeydown="sumOnKeydown(event)"
-          >\${savedText.replace(/</g, '&lt;')}</textarea>
+          ></textarea>
           
           <div class="sum-counters">
             <div class="sum-counter">
@@ -14232,7 +14231,7 @@ function sumRenderWorkspace(textId){
             <div class="sum-counter sum-counter-comp">
               Kompresija: <span id="sum-comp-num">0%</span>
             </div>
-            <div class="sum-savestatus" id="sum-savestatus">Auto-save aktivan</div>
+            <div class="sum-savestatus" id="sum-savestatus">Spremanje pri svakom unosu</div>
           </div>
           
           <div class="sum-counter-bar">
@@ -14293,10 +14292,10 @@ function sumRenderWorkspace(textId){
       </div>
     </div>
   \`;
+  wrap.querySelector('#sum-textarea').value = savedText;
   
   setTimeout(() => {
     sumUpdateAll();
-    sumStartAutoSave();
     sumLoadTimer();
   }, 50);
 }
@@ -14308,13 +14307,13 @@ function sumToggleView(which){
 
 function sumBackToBrowser(){
   if(sumState.timerInterval){ clearInterval(sumState.timerInterval); sumState.timerInterval = null; }
-  if(sumState.autoSaveInterval){ clearInterval(sumState.autoSaveInterval); sumState.autoSaveInterval = null; }
   try { localStorage.removeItem(SUM_CURRENT_KEY); } catch(e){}
   sumState.currentTextId = null;
   sumRenderTextBrowser();
 }
 
 function sumOnInput(){
+  sumAutoSave();
   sumUpdateAll();
 }
 
@@ -14541,13 +14540,6 @@ function sumRunObjectivityCheck(summaryText){
 }
 
 // AUTO-SAVE
-function sumStartAutoSave(){
-  if(sumState.autoSaveInterval) clearInterval(sumState.autoSaveInterval);
-  sumState.autoSaveInterval = setInterval(() => {
-    sumAutoSave();
-  }, 5000);
-}
-
 function sumAutoSave(){
   if(!sumState.currentTextId) return;
   const ta = document.getElementById('sum-textarea');
@@ -14569,7 +14561,7 @@ function sumAutoSave(){
   } catch(e){
     const status = document.getElementById('sum-savestatus');
     if(status){
-      status.textContent = '⚠ Greška';
+      status.textContent = '⚠ Greška pri spremanju';
       status.style.color = 'var(--red)';
     }
   }

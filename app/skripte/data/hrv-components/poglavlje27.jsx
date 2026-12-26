@@ -212,7 +212,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
     <button type="button" class="tab" id="tab1" onclick="sw(1)" role="tab" aria-selected="false" aria-controls="l1">📚 Interpretativni<span class="tab-done" id="td1"></span></button>
     <button type="button" class="tab" id="tab2" onclick="sw(2)" role="tab" aria-selected="false" aria-controls="l2">⚖️ Raspravljački<span class="tab-done" id="td2"></span></button>
     <button type="button" class="tab" id="tab3" onclick="sw(3)" role="tab" aria-selected="false" aria-controls="l3">🔄 Usporedna analiza<span class="tab-done" id="td3"></span></button>
-    <button type="button" class="tab" id="tab4" onclick="sw(4)" role="tab" aria-selected="false" aria-controls="l4">📚 Pojmovnik<span class="tab-done" id="td4"></span></button>
+    <button type="button" class="tab" id="tab4" onclick="sw(4)" role="tab" aria-selected="false" aria-controls="l4">📝 Pisanje eseja<span class="tab-done" id="td4"></span></button>
     <button type="button" class="tab" id="tab5" onclick="sw(5)" role="tab" aria-selected="false" aria-controls="l5">✓ Checklist<span class="tab-done" id="td5"></span></button>
     <button type="button" class="tab" id="tab6" onclick="sw(6)" role="tab" aria-selected="false" aria-controls="l6">🧠 Kviz<span class="tab-badge">30</span><span class="tab-done" id="td6"></span></button>
     <button type="button" class="tab" id="tab7" onclick="sw(7)" role="tab" aria-selected="false" aria-controls="l7">📚 Pojmovnik + cheat sheet</button>
@@ -12329,7 +12329,6 @@ let wsState = {
   timerStart: null,
   timerDuration: ESSAY_TIMER_SECONDS,
   timerInterval: null,
-  autoSaveInterval: null
 };
 
 function wsInit(){
@@ -12659,7 +12658,7 @@ function wsRenderWorkspace(topicId){
             placeholder="Počni pisati svoj esej ovdje..."
             oninput="wsOnInput()"
             onkeydown="wsOnKeydown(event)"
-          >\${savedText.replace(/</g, '&lt;')}</textarea>
+          ></textarea>
           
           <div class="ws-statusbar">
             <div class="ws-counter" id="ws-counter">
@@ -12669,7 +12668,7 @@ function wsRenderWorkspace(topicId){
             <div class="ws-counter-bar">
               <div class="ws-counter-bar-fill" id="ws-counter-bar-fill"></div>
             </div>
-            <div class="ws-savestatus" id="ws-savestatus">Auto-save aktivan</div>
+            <div class="ws-savestatus" id="ws-savestatus">Spremanje pri svakom unosu</div>
           </div>
           
           <div class="ws-actions">
@@ -12682,18 +12681,17 @@ function wsRenderWorkspace(topicId){
       </div>
     </div>
   \`;
+  wrap.querySelector('#ws-textarea').value = savedText;
   
   // Initialize counter immediately
   setTimeout(() => {
     wsUpdateCounter();
-    wsStartAutoSave();
     wsLoadTimer();
   }, 50);
 }
 
 function wsBackToBrowser(){
   if(wsState.timerInterval){ clearInterval(wsState.timerInterval); wsState.timerInterval = null; }
-  if(wsState.autoSaveInterval){ clearInterval(wsState.autoSaveInterval); wsState.autoSaveInterval = null; }
   try { localStorage.removeItem(WS_CURRENT_KEY); } catch(e){}
   wsState.currentTopicId = null;
   wsRenderTopicBrowser();
@@ -12705,6 +12703,7 @@ function wsCountWords(text){
 }
 
 function wsOnInput(){
+  wsAutoSave();
   wsUpdateCounter();
 }
 
@@ -12747,13 +12746,6 @@ function wsUpdateCounter(){
     fillEl.style.width = Math.min(100, fillPct) + '%';
     fillEl.style.background = color;
   }
-}
-
-function wsStartAutoSave(){
-  if(wsState.autoSaveInterval) clearInterval(wsState.autoSaveInterval);
-  wsState.autoSaveInterval = setInterval(() => {
-    wsAutoSave();
-  }, 5000);
 }
 
 function wsAutoSave(){

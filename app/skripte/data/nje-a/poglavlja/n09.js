@@ -6,7 +6,7 @@ const poglavlje = {
   uvod: 'U njemačkoj rečenici mjesto glagola nije stvar stila, nego pravila. U ovom poglavlju učiš red riječi u jednostavnim i složenim rečenicama, neupravni govor, djeljive i povratne glagole te kratke odgovore poput ja, nein i doch.',
   trajanje: '50 min',
   dijagnostika: [
-    { q: 'Koja je rečenica ispravna?', o: ['Morgen ich fahre nach Linz.', 'Morgen fahre ich nach Linz.', 'Morgen nach Linz ich fahre.', 'Morgen ich nach Linz fahre.'], t: 1, exp: 'U izjavnoj rečenici konjugirani glagol stoji na drugome mjestu. Kad je Morgen prvi, subjekt dolazi iza glagola.', lekcija: 'l-osnovni' },
+    { q: 'Koja je rečenica ispravna (red riječi)?', o: ['Morgen ich fahre nach Linz.', 'Morgen fahre ich nach Linz.', 'Morgen nach Linz ich fahre.', 'Morgen ich nach Linz fahre.'], t: 1, exp: 'U izjavnoj rečenici konjugirani glagol stoji na drugome mjestu. Kad je Morgen prvi, subjekt dolazi iza glagola.', lekcija: 'l-osnovni' },
     { q: 'Ich weiß nicht, ___ er heute noch kommt.', o: ['dass', 'weil', 'ob', 'denn'], t: 2, exp: 'Ne zna se hoće li doći ili neće, pa neizravno da-ne pitanje uvodi veznik ob.', lekcija: 'l-zavisne' },
     { q: 'Es regnete stark, ___ blieben wir zu Hause.', o: ['deshalb', 'weil', 'obwohl', 'sodass'], t: 0, exp: 'Iza zareza odmah slijedi glagol blieben, a to traži prilog deshalb, koji zauzima prvo mjesto. Ostale tri riječi traže glagol na kraju.', lekcija: 'l-zavisne' },
     { q: 'Koji je oblik konjunktiva I glagola **sein** u 3. licu jednine?', o: ['ist', 'wäre', 'war', 'sei'], t: 3, exp: 'Konjunktiv I glagola sein glasi er sei. Wäre je konjunktiv II, ist prezent, a war preterit.', lekcija: 'l-govor' },
@@ -141,7 +141,7 @@ const poglavlje = {
     ] },
   ],
   kviz: [
-    { q: 'Koja je rečenica ispravna?', o: ['Im Sommer wir oft schwimmen.', 'Im Sommer schwimmen wir oft.', 'Im Sommer oft wir schwimmen.', 'Im Sommer wir schwimmen oft.'], t: 1, pokriva: ['NJEM-A-G28', 'NJEM-A-G29'], exp: 'Prvo mjesto zauzima Im Sommer, glagol je drugi, a subjekt dolazi iza njega.' },
+    { q: 'U kojoj je rečenici red riječi točan?', o: ['Im Sommer wir oft schwimmen.', 'Im Sommer schwimmen wir oft.', 'Im Sommer oft wir schwimmen.', 'Im Sommer wir schwimmen oft.'], t: 1, pokriva: ['NJEM-A-G28', 'NJEM-A-G29'], exp: 'Prvo mjesto zauzima Im Sommer, glagol je drugi, a subjekt dolazi iza njega.' },
     { q: 'Kako ćeš prijatelju (du) reći da uzme kišobran?', o: ['Nimm einen Schirm mit!', 'Nehme einen Schirm mit!', 'Nimmst einen Schirm mit!', 'Mitnimm einen Schirm!'], t: 0, pokriva: ['NJEM-A-G28', 'NJEM-A-G33'], exp: 'Zapovijed za du glagola mitnehmen glasi nimm, a prefiks mit stoji na kraju.' },
     { q: 'Weil der Akku leer war, ___.', o: ['ich konnte nicht anrufen', 'ich nicht anrufen konnte', 'konnte ich nicht anrufen', 'nicht anrufen ich konnte'], t: 2, pokriva: ['NJEM-A-G29'], exp: 'Zavisna rečenica zauzima prvo mjesto, pa glavna počinje glagolom konnte.' },
     { q: 'Die Lehrerin will wissen, ___ alle das Buch gelesen haben.', o: ['dass', 'denn', 'deshalb', 'ob'], t: 3, pokriva: ['NJEM-A-G30'], exp: 'Tko želi nešto doznati, postavlja neizravno pitanje; uvodi ga ob.' },

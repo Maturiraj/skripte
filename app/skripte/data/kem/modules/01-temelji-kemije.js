@@ -33,11 +33,11 @@ const gradaAtoma = {
       content:
         'Atom se sastoji od jezgre i elektronskog omotača. U jezgri se nalaze protoni i neutroni (zajedno nazvani nukleoni). Elektroni orbitiraju oko jezgre u elektronskom omotaču. Masa atoma gotovo u cijelosti je skoncentrirana u jezgri.',
       table: {
-        headers: ['Čestica', 'Simbol', 'Relativni naboj', 'Relativna masa', 'Lokacija'],
+        headers: ['Čestica', 'Simbol', 'Relativni naboj', 'Približna masa', 'Lokacija'],
         rows: [
-          ['Proton', 'p⁺', '+1', '1.007 u', 'Jezgra'],
-          ['Neutron', 'n⁰', '0', '1.008 u', 'Jezgra'],
-          ['Elektron', 'e⁻', '−1', '0.00055 u', 'Elektronski omotač'],
+          ['Proton', 'p⁺', '+1', '1,007 u', 'Jezgra'],
+          ['Neutron', 'n⁰', '0', '1,009 u', 'Jezgra'],
+          ['Elektron', 'e⁻', '−1', '0,00055 u', 'Elektronski omotač'],
         ],
       },
     },
@@ -196,13 +196,13 @@ const atomskiIMaseni = {
   ],
 
   quickConcept:
-    'Klor uvijek ima Z=17 (to ga definira kao klor), ali u prirodi postoje ³⁵Cl (75.77%) i ³⁷Cl (24.23%) — oba su klor, ali s različitim brojem neutrona. Zbog toga je relativna atomska masa klora 35.45, a ne okrugli broj. Izotopi su kemijski gotovo identični (isti elektroni → isti kemijski reaktivitet), ali se razlikuju po masi.',
+    'Svi atomi klora imaju 17 protona. Atomi ³⁵Cl imaju 18 neutrona, a atomi ³⁷Cl njih 20. Brojevi 35 i 37 označavaju broj nukleona. Za precizan račun relativne atomske mase uzmi zadane relativne izotopne mase i udjele izotopa u uzorku.',
 
   theory: [
     {
       heading: 'Izotopi i njihova svojstva',
       content:
-        'Izotopi istog elementa imaju: isti Z, isti broj elektrona, isto kemijsko ponašanje, različit N, različit A, malo različitu masu. Zapisuju se kao ₁₇³⁵Cl i ₁₇³⁷Cl. U prirodi se elementi javljaju kao mješavine izotopa u gotovo konstantnom omjeru (prirodna zastupljenost).',
+        'Izotopi imaju jednak broj protona, a različit broj neutrona. U neutralnim atomima istoga elementa jednak je broj elektrona pa su im kemijska svojstva slična. Razlika u masi može utjecati na brzinu reakcije. Usporedi ³⁵Cl i ³⁷Cl.',
       table: {
         headers: ['Izotop klora', 'Z', 'A', 'N', 'Prirodna zastupljenost'],
         rows: [
@@ -214,7 +214,7 @@ const atomskiIMaseni = {
     {
       heading: 'Relativna atomska masa',
       content:
-        'Budući da elementi postoje kao mješavina izotopa, u tablicama se navodi relativna atomska masa Ar — ponderirani prosjek masa svih izotopa uzimajući u obzir njihovu zastupljenost. Ar klora: 0.7577 × 35 + 0.2423 × 37 = 26.52 + 8.97 ≈ 35.5',
+        'Relativna atomska masa uzorka ponderirani je prosjek relativnih izotopnih masa. Za svaki izotop pomnoži njegov množinski udio s relativnom izotopnom masom i zbroji doprinose. Ako su zadani samo maseni brojevi, njima se možeš poslužiti za približan izračun. Rezultat je bez mjerne jedinice.',
       table: null,
     },
     {
@@ -234,8 +234,8 @@ const atomskiIMaseni = {
       howToSolve: 'A = Z+N = 20+20 = 40. Oznaka: ₂₀⁴⁰Ca²⁺. Elektroni = 20−2=18.',
     },
     {
-      pattern: 'Izračunaj Ar elementa koji ima izotope: ᵃX (p₁%) i ᵇX (p₂%).',
-      howToSolve: 'Ar = (p₁/100)×a + (p₂/100)×b. Uvijek provjerite: p₁ + p₂ = 100%.',
+      pattern: 'Izračunaj relativnu atomsku masu iz dviju relativnih izotopnih masa i njihovih postotnih zastupljenosti.',
+      howToSolve: 'Podijeli svaki postotak sa 100. Provjeri je li zbroj udjela 1, zatim svaki udio pomnoži s pripadnom relativnom masom i zbroji umnoške.',
     },
     {
       pattern: 'Dan je Ar i jedan izotop — nađi zastupljenost.',
@@ -244,9 +244,9 @@ const atomskiIMaseni = {
   ],
 
   shortcuts: [
-    '🔵 Izotopi = "ista obitelj, različita težina" — isti element, različit A',
-    '⚡ Ar NIKAD nije cijeli broj (osim u aproksimaciji) — jer je prosjek mješavine',
-    '🧮 Za Ar: Ar ≈ Σ(udio₍ᵢ₎ × Aᵢ), udjeli su uvijek u postocima (podijeli s 100!)',
+    'Za izotope usporedi Z i A. Jednak Z uz različit A otkriva izotope.',
+    'Maseni broj A je cijeli broj. Relativnu atomsku masu dobivaš ponderiranjem relativnih izotopnih masa.',
+                                                                                                        'Udjele pretvori iz postotaka samo kad su tako zadani.',
     '⚠️ Izobari ≠ Izotopi! Izobari = isti A, različiti Z (različiti elementi!)',
   ],
 
@@ -258,29 +258,29 @@ const atomskiIMaseni = {
     },
     {
       label: 'Relativna atomska masa (dva izotopa)',
-      formula: 'Ar = x₁·A₁ + x₂·A₂',
-      desc: 'xᵢ = frakcija zastupljenosti (0 do 1), Aᵢ = maseni broj izotopa. Vrijedi Σxᵢ = 1.',
+      formula: 'Ar = x₁ · mᵣ₁ + x₂ · mᵣ₂',
+      desc: 'xᵢ je množinski udio izotopa, a mᵣᵢ njegova relativna izotopna masa. Zbroj svih udjela iznosi 1.',
     },
     {
       label: 'Masena jedinica',
-      formula: '1 u = 1.660 × 10⁻²⁷ kg',
+      formula: '1 u ≈ 1,66054 × 10⁻²⁷ kg',
       desc: 'Definirana kao 1/12 mase atoma ¹²C',
     },
   ],
 
   tasks: [
     {
-      q: 'Klor ima dva stabilna izotopa: ³⁵Cl (75.77%) i ³⁷Cl (24.23%). Izračunaj relativnu atomsku masu klora.',
+      q: 'U uzorku klora nalazi se 75,77 % atoma ³⁵Cl i 24,23 % atoma ³⁷Cl. Relativne izotopne mase redom su 34,969 i 36,966. Izračunaj relativnu atomsku masu na dvije decimale.',
       steps: [
-        'Pretvori postotke u decimale: x(³⁵Cl) = 0.7577, x(³⁷Cl) = 0.2423',
-        'Provjera: 0.7577 + 0.2423 = 1.0000 ✓',
-        'Ar = 0.7577 × 35 + 0.2423 × 37',
-        'Ar = 26.52 + 8.97 = 35.45',
+        'Pretvori postotke u množinske udjele 0,7577 i 0,2423.',
+        'Provjeri zbroj udjela. Dobivaš 0,7577 + 0,2423 = 1.',
+        'Ar = 0,7577 × 34,969 + 0,2423 × 36,966 = 35,4528731.',
+        'Zaokruži tek konačni rezultat. Uporabom masenih brojeva 35 i 37 dobio bi grublju procjenu 35,4846.',
       ],
-      answer: 'Ar(Cl) = 35.45 ≈ 35.5',
+      answer: 'Ar(Cl) ≈ 35,45',
     },
     {
-      q: 'Bor ima dva izotopa: ¹⁰B i ¹¹B. Ar(B) = 10.81. Odredi udio (%) oba izotopa.',
+      q: 'Za uzorak bora vrijedi Ar(B) = 10,81. Procijeni udjele izotopa ¹⁰B i ¹¹B tako da njihove relativne mase približno izjednačiš s masenim brojevima.',
       steps: [
         'Neka je x = udio ¹⁰B (kao frakcija), tada je udio ¹¹B = (1 − x)',
         'Jednadžba: 10.81 = x · 10 + (1−x) · 11',
@@ -293,10 +293,10 @@ const atomskiIMaseni = {
   ],
 
   mistakes: [
-    '❌ Uzimati udio u postotku bez dijeljenja s 100 (Ar = 75.77×35 + ... umjesto 0.7577×35 + ...)',
-    '❌ Miješati izotope i izobre — izotopi = isti element (isti Z), izobari = različiti elementi (isti A)',
-    '❌ Zaokruživanje Ar na cijeli broj u međukoraku — Ar zadržati na 2 decimale',
-    '❌ Za izotope pisati da imaju različit kemijski reaktivitet — kemijske razlike su zanemarive',
+    '❌ Postotnu zastupljenost upisati umjesto udjela. Uvrsti 0,7577 za 75,77 %.',
+    '❌ Zamijeniti izotope i izobare. Izobari imaju jednak A i različit Z.',
+    '❌ Zaokruživati prije posljednjega koraka. Zadrži preciznost dok ne izračunaš zbroj.',
+    '❌ Zaključiti da izotopi imaju različit broj protona zato što se razlikuju po masi.',
   ],
 
   quiz: [
@@ -307,13 +307,13 @@ const atomskiIMaseni = {
       exp: '₆¹²C i ₆¹⁴C: isti Z=6 (oba su ugljik), ali A=12 i A=14 — to su izotopi.',
     },
     {
-      q: 'Element ima izotope: ⁶³X (69.2%) i ⁶⁵X (30.8%). Koliki je Ar?',
-      opts: ['63', '64', '63.6', '65'],
+      q: 'Procijeni Ar iz masenih brojeva za uzorak s 69,2 % atoma ⁶³X i 30,8 % atoma ⁶⁵X. Zaokruži na jednu decimalu.',
+      opts: ['63', '64', '63,6', '65'],
       answer: 2,
-      exp: 'Ar = 0.692×63 + 0.308×65 = 43.60 + 20.02 = 63.6.',
+      exp: 'Ponderiranjem masenih brojeva dobivamo 0,692 × 63 + 0,308 × 65 = 63,616. Procjena na jednu decimalu iznosi 63,6.',
     },
     {
-      q: 'Zašto relativna atomska masa klora iznosi 35.5 (a ne 35 ili 37)?',
+      q: 'Zašto relativna atomska masa prirodnog klora iznosi približno 35,45?',
       opts: [
         'Jer klor ima posebnu građu atoma',
         'Jer je masa elektrona uključena u izračun',
@@ -321,14 +321,14 @@ const atomskiIMaseni = {
         'Jer su maseni brojevi izotopa uvijek decimalni',
       ],
       answer: 2,
-      exp: 'Ar je ponderirani prosjek. Klor je prirodna mješavina ³⁵Cl (75.77%) i ³⁷Cl (24.23%), pa Ar ≈ 35.5.',
+      exp: 'Atomi ³⁵Cl zastupljeniji su od atoma ³⁷Cl pa je ponderirani prosjek bliži relativnoj masi lakšeg izotopa.',
     },
   ],
 
   ultraSummary: [
     'Izotopi: isti Z, različiti N i A — kemijski gotovo identični',
     'A = Z + N; N = A − Z',
-    'Ar = Σ(xᵢ · Aᵢ), gdje su xᵢ frakcije zastupljenosti (zbroj = 1)',
+    'Ar je zbroj umnožaka množinskih udjela i relativnih izotopnih masa.',
     'Izobari: isti A, različiti Z — sasvim različiti elementi!',
     '1 u ≈ 1.66 × 10⁻²⁷ kg (referentna masa atoma ¹²C)',
   ],
@@ -532,27 +532,27 @@ const periodniSustav = {
 
   mustKnow: [
     'PS: elementi poredani po rastućem atomskom broju Z',
-    'Perioda = horizontalni red; broj periode = broj ljuski valentnih elektrona',
-    'Grupa = vertikalni stupac; elementi grupe imaju sličan kemijski reaktivitet',
-    'Blok s (gr.1-2), blok p (gr.13-18), blok d (gr.3-12, prijelazni metali), blok f (lantanidi/aktinidi)',
-    'Atomski radijus: raste prema dolje u grupi (više ljuski), pada s lijeva na desno u periodi (više p+ privlači e⁻)',
-    'Elektronegativnost i ionizacijska energija: raste s lijeva na desno i odozdo prema gore u PS',
+    'Perioda je vodoravni redak. U glavnim skupinama određuje je najviša zaposjednuta energijska razina neutralnog atoma u osnovnom stanju.',
+    'Skupina je okomiti stupac. Sličan raspored valentnih elektrona pomaže objasniti srodna svojstva elemenata.',
+    'Blokovi s, p, d i f povezani su s vrstom podljuske koja se popunjava. Helij je u 18. skupini i pripada bloku s.',
+    'Polumjer atoma uglavnom raste niz skupinu, a u periodi se slijeva nadesno uglavnom smanjuje.',
+    'Elektronegativnost i prva energija ionizacije načelno rastu prema gornjem desnom dijelu periodnoga sustava.',
   ],
 
   quickConcept:
-    'Periodni sustav nije samo tablica — on je mapa kemijskog ponašanja. Znati gdje je element u PS znači znati kako se ponaša: metali su lijevo (daju elektrone), nemetali su desno (primaju elektrone), plemeniti plinovi su krajnje desno (ne reagiraju). Perioda govori koliko ima ljuski, a grupa govori koliko ima valencijskih elektrona.',
+    'Natrij i kalij imaju po jedan elektron u vanjskoj ljusci. U kaliju se on nalazi dalje od jezgre i jače je zasjenjen unutarnjim elektronima. Zato ga je lakše ukloniti. Uspoređuj neutralne atome u osnovnom stanju.',
 
   theory: [
     {
       heading: 'Grupe i periode',
       content:
-        'PS ima 7 perioda i 18 grupa. Stara notacija grupe: IA-VIII A = glavne grupe (s i p blok); IB-VIII B = sporedne grupe (d blok). Nova IUPAC notacija: grupe 1-18. Elementi iste grupe imaju isti broj valencijskih elektrona i slična kemijska svojstva.',
+        'Periodni sustav ima sedam perioda i osamnaest skupina. Elementi glavnih skupina imaju valentne elektrone u podljuskama s ili s i p. Helij s konfiguracijom 1s² ima popunjenu prvu ljusku i pripada plemenitim plinovima.',
       table: {
         headers: ['Blok', 'Grupe (IUPAC)', 'Primjeri', 'Tip'],
         rows: [
-          ['s-blok', '1, 2', 'Li, Na, K, Be, Mg, Ca', 'Alkalni i zemnoalkalni metali'],
-          ['p-blok', '13–18', 'B, C, N, O, F, Ne', 'Nemetali, polumetali, plemeniti plinovi'],
-          ['d-blok', '3–12', 'Fe, Cu, Zn, Cr, Mn', 'Prijelazni metali'],
+          ['s-blok', '1, 2 i He', 'H, He, Li, Mg', 'Uključuje vodik i helij'],
+          ['p-blok', '13–18 bez He', 'B, C, Al, F, Ne', 'Metali, polumetali i nemetali'],
+          ['d-blok', '3–12', 'Fe, Cu, Mn', 'Metali'],
           ['f-blok', '—', 'La-Lu, Ac-Lr', 'Lantanidi i aktinidi'],
         ],
       },
@@ -560,7 +560,13 @@ const periodniSustav = {
     {
       heading: 'Periodičnost svojstava',
       content:
-        'Atomski radijus: smanjuje se u periodi (lijevo→desno) jer više protona jače privlači elektrone; raste u grupi (gore→dolje) jer se dodaju ljuske. Ionizacijska energija (energija za skidanje prvog elektrona): povećava se u periodi (lijevo→desno), smanjuje u grupi (gore→dolje). Elektronegativnost: slično kao ionizacijska energija — fluor je najelektronegativniji element.',
+        'U istoj periodi sve veći naboj jezgre uglavnom jače privlači elektrone vanjske ljuske. Polumjer se smanjuje, a za uklanjanje elektrona iz izoliranoga plinovitog atoma u pravilu treba više energije. Prva energija ionizacije ima iznimke. U aluminiju se uklanja elektron iz podljuske 3p, pa je potrebna manja energija nego za elektron 3s u magneziju.',
+      table: null,
+    },
+    {
+      heading: 'Privlačenje elektrona u vezi i prihvat elektrona',
+      content:
+        'Elektronegativnost opisuje koliko atom u vezi privlači zajedničke elektrone. Afinitet prema elektronu ovdje izražavamo kao energiju oslobođenu kada izolirani plinoviti atom primi elektron. Ako je u zadatku zadana promjena energije sustava, oslobađanje energije ima negativan predznak. Halogenima nedostaje jedan elektron do popunjene vanjske ljuske. Fluor je elektronegativniji od klora, ali klor pri prihvatu elektrona oslobađa više energije. U maloj fluorovoj podljusci 2p dodani elektron jače se odbija od ostalih elektrona nego u prostranijoj klorovoj podljusci 3p.',
       table: null,
     },
   ],
@@ -575,27 +581,27 @@ const periodniSustav = {
     },
     {
       pattern: 'Koji je reaktivniji metal: Na ili K?',
-      howToSolve: 'K je ispod Na u grupi 1. Veće atome → vanjski e⁻ dalje od jezgre → lakše se skida → K je reaktivniji.',
+      howToSolve: 'Kalij je u prvoj skupini ispod natrija. Njegov se elektron 4s lakše uklanja nego elektron 3s u natriju. Kalij stoga burnije reagira s vodom.',
     },
   ],
 
   shortcuts: [
-    '📍 Period = zadnja ljuska valentnih elektrona',
-    '📍 Grupa 1-2 = valencijski e⁻ u s podljusci; Grupa 13-18 = u p podljusci',
-    '⬆️ Reaktivnost metala raste prema dolje u grupi (alkalni metali: Li < Na < K < Rb < Cs)',
-    '⬆️ Reaktivnost nemetala raste prema gore i desno (halogeni: I < Br < Cl < F)',
+    'Za glavne skupine odredi najviši zaposjednuti glavni kvantni broj neutralnog atoma.',
+    'U bloku p broju valentnih elektrona dodaj 10 za broj skupine.',
+    'Alkalijski metali sve burnije reagiraju s vodom od litija prema kaliju.',
+    'Oksidacijska sposobnost halogena opada u nizu F₂, Cl₂, Br₂, I₂.',
   ],
 
   formulas: [
     {
-      label: 'Period iz konfiguracije',
-      formula: 'perioda = n (broj zadnje popunjene ljuske)',
+      label: 'Perioda elementa glavne skupine',
+      formula: 'perioda = najveći zaposjednuti n u neutralnom atomu u osnovnom stanju',
       desc: 'Primjer: 1s²2s²2p⁶3s²3p⁴ → zadnja ljuska je 3 → 3. perioda',
     },
     {
       label: 'Grupa iz konfiguracije',
-      formula: 'grupa (s,p) = ukupan br. val. elektrona',
-      desc: 'Za blok s i p: zbroji elektrone u zadnjoj ljusci i periodu. Za d-blok: 3d + 4s elektroni',
+      formula: 'Za p-blok vrijedi skupina = 10 + broj valentnih elektrona',
+      desc: 'Sumpor ima konfiguraciju [Ne]3s²3p⁴. Šest valentnih elektrona svrstava ga u 16. skupinu. U bloku s broj skupine odgovara broju valentnih elektrona, osim helija u 18. skupini.',
     },
   ],
 
@@ -622,7 +628,7 @@ const periodniSustav = {
 
   mistakes: [
     '❌ Miješanje periode i grupe (period = red, grupa = stupac)',
-    '❌ Smatrati da reaktivniji metal uvijek ima veću elektronegativnost — obratno je!',
+    '❌ Zaključiti da jedan trend reaktivnosti vrijedi za sve metale i sve reakcije.',
     '❌ Za d-metale: valencijske elektrone računati samo iz 4s (zanemariti 3d)',
     '❌ Reći da plemeniti plinovi nemaju valentnih elektrona — imaju 8 (osim He koji ima 2)',
   ],
@@ -632,7 +638,7 @@ const periodniSustav = {
       q: 'Element s konfiguracijom [Ne]3s¹ je u kojoj grupi i periodi?',
       opts: ['1. grupa, 2. perioda', '1. grupa, 3. perioda', '2. grupa, 3. perioda', '11. grupa, 3. perioda'],
       answer: 1,
-      exp: '[Ne]3s¹: zadnja ljuska = 3 → 3. perioda. Valencijiski e⁻ = 3s¹ = 1 → 1. grupa. Radi se o Natriju (Na).',
+      exp: 'Najviši zaposjednuti n je 3. Jedan elektron u podljusci 3s iza neonske konfiguracije odgovara natriju u prvoj skupini.',
     },
     {
       q: 'Koji trend atomskog radijusa je točan?',
@@ -646,19 +652,19 @@ const periodniSustav = {
       exp: 'Prema dolje u grupi se dodaju ljuske koje su sve dalje od jezgre → radijus raste.',
     },
     {
-      q: 'Koji halogeni element ima najveću elektronegativnost?',
-      opts: ['I (jod)', 'Br (brom)', 'Cl (klor)', 'F (fluor)'],
+      q: 'Usporedi F i Cl. Koji atom jače privlači elektrone u vezi, a koji oslobađa više energije kad kao slobodan atom primi elektron?',
+      opts: ['Cl u oba slučaja', 'F u oba slučaja', 'Cl u vezi, F pri prihvatu elektrona', 'F u vezi, Cl pri prihvatu elektrona'],
       answer: 3,
-      exp: 'Fluor je najelektronegativniji element u cijelom PS — najviše u grupi i periodi, s najvećom silom privlačenja elektrona.',
+      exp: 'Fluor je elektronegativniji. Klor ima veći afinitet prema elektronu prema dogovoru o oslobođenoj energiji. Pri primitku dodatnog elektrona odbijanje u tijesnoj fluorovoj podljusci 2p jače je nego u klorovoj 3p.',
     },
   ],
 
   ultraSummary: [
-    'Perioda = redak = broj ljuski; Grupa = stupac = broji valencijh e⁻',
-    'PS blokovi: s (gr.1,2), p (gr.13-18), d (gr.3-12), f (lantanidi/aktinidi)',
-    'Atomski radijus: ↓ grupi raste, → periodi pada',
-    'Reaktivnost metala raste prema dolje; nemetala prema gore/desno',
-    'Elektronegativnost i ionizacijska energija: rastuće → i ↑',
+    'Perioda je redak, a skupina stupac. Sumpor sa šest valentnih elektrona pripada 16. skupini.',
+    'Helij pripada bloku s i 18. skupini.',
+    'Polumjer atoma u pravilu raste niz skupinu i smanjuje se duž periode.',
+    'Prihvat elektrona i privlačenje elektrona u vezi opisuju različita svojstva.',
+    'Prva energija ionizacije uglavnom raste duž periode. Iznimku pokazuju Mg i Al.',
   ],
 
   connections: [
@@ -682,41 +688,41 @@ const kemijskeVeze = {
   order: 5,
 
   mustKnow: [
-    'Ionska veza: metal + nemetal, prijenos elektrona, nastaju ioni, tvar je sol ili oksid',
-    'Kovalentna veza: nemetal + nemetal, dijeljenje elektrona, nastaju molekule',
+    'Ionska veza nastaje elektrostatskim privlačenjem suprotno nabijenih iona.',
+    'U kovalentnoj vezi atomi dijele elektronske parove. Tako nastaju molekule ili mrežaste strukture poput dijamanta.',
     'Metalna veza: umreženi kationi metala + slobodni elektroni (elektronski oblak)',
-    'Elektronegativnost razlika > 1.7 → ionska; 0.4–1.7 → polarna kovalentna; < 0.4 → nepolarna kovalentna',
-    'Vodikova veza: posebna međumolekulska sila (N–H, O–H, F–H s elektronegativnim atomom susjedne molekule)',
+    'Razlika elektronegativnosti služi za procjenu polarnosti veze. Brojčane granice u školskim primjerima samo su približne.',
+    'U vodi se vodikova veza uspostavlja između atoma H jedne molekule i slobodnoga elektronskog para na atomu O druge molekule.',
     'Lewisova struktura: prikazuje sve valentne elektrone i veze u molekuli',
   ],
 
   quickConcept:
-    'Kemija je u svojoj srži dijeljenje ili preskok elektrona. Metal + nemetal → elektronegativniji nemetal "krade" elektrone od metala → nastaju ioni → ionska veza. Dva nemetala → nitko ne želi dati elektron → dijele ih → kovalentna veza. Metali međusobno → elektroni slobodno putuju cijelim kristalom → metalna veza.',
+    'Usporedi Cl₂, HCl i NaCl. U molekuli klora oba atoma jednako privlače zajednički elektronski par. U klorovodiku par je pomaknut prema kloru. U kristalu natrijeva klorida nalaze se ioni Na⁺ i Cl⁻ pa promatramo privlačenje suprotnih naboja u rešetki.',
 
   theory: [
     {
       heading: 'Ionska veza',
       content:
-        'Nastaje između metala i nemetala (ili između jona s suprotnim nabojem). Metal gubi elektrone (postaje kation, npr. Na⁺, Ca²⁺), nemetal prima elektrone (postaje anion, npr. Cl⁻, O²⁻). Ionski spoj formira kristalnu rešetku. Primjeri: NaCl, MgO, CaCl₂, Al₂O₃. Svojstva: visoko talište i vrelište, krhki, provode struju otopljeni ili u rastalini.',
+        'U kristalu NaCl izmjenjuju se ioni Na⁺ i Cl⁻. U čvrstom stanju ne mogu se slobodno kretati pa kristal ne vodi električnu struju. U talini i vodenoj otopini pokretljivi ioni prenose naboj. Ionski spojevi mogu sadržavati i višeatomne ione. U NH₄Cl veza između iona je ionska, a veze N–H unutar amonijeva iona su kovalentne.',
       table: null,
     },
     {
       heading: 'Kovalentna veza',
       content:
-        'Nastaje između nemetala. Elektroni se dijele u zajednički par koji privlači oba atoma jezgrama. Jednostruka veza (σ): 1 par; dvostruka veza: 1 σ + 1 π; trostruka veza: 1 σ + 2 π. Polarnost ovisi o razlici elektronegativnosti: (a) nepolarna kovalentna (ΔEN < 0.4): H₂, Cl₂, O₂; (b) polarna kovalentna (0.4 < ΔEN < 1.7): HCl, H₂O, NH₃; (c) ionska (ΔEN > 1.7): NaCl, NaF.',
+        'Zajednički elektronski par privlače obje jezgre. Jednostruka veza ima jednu σ-vezu, dvostruka jednu σ-vezu i jednu π-vezu, a trostruka jednu σ-vezu i dvije π-veze. Što se elektronegativnosti više razlikuju, to je raspodjela elektrona u vezi neravnomjernija. Za procjenu polarnosti cijele molekule moraš uzeti u obzir i prostorni raspored veza.',
       table: {
-        headers: ['Vrsta veze', 'ΔEN', 'Primjer', 'Tip tvari'],
+        headers: ['Vrsta veze', 'Približna ΔEN', 'Primjer', 'Tumačenje'],
         rows: [
-          ['Nepolarna kovalentna', '< 0.4', 'H₂, Cl₂, CH₄', 'Molekula (ista elektronegativnost)'],
-          ['Polarna kovalentna', '0.4 – 1.7', 'HCl, H₂O, NH₃', 'Molekula s dipolnim momentom'],
-          ['Ionska', '> 1.7', 'NaCl, MgO, KBr', 'Ionski kristal (sol)'],
+          ['Nepolarna kovalentna', 'ispod 0,4', 'H₂, Cl₂', 'U istovrsnim parovima ΔEN je nula'],
+          ['Polarna kovalentna', 'od 0,4 do 1,7', 'HCl, veza C=O u CO₂', 'Par je pomaknut prema elektronegativnijem atomu'],
+          ['Pretežno ionska', 'iznad 1,7', 'NaCl, MgO, KBr', 'Privlačenje iona u kristalu'],
         ],
       },
     },
     {
-      heading: 'Metalna veza i vanderwaalske sile',
+      heading: 'Metalna veza i međumolekulske sile',
       content:
-        'Metalna veza: metalni kationi u kristalnoj rešetki okupani morem slobodnih elektrona (elektronski oblak). Objašnjava vodljivost, savitljivost i sjaj metala. Vanderwaalske sile: slabe međumolekulske sile između neutralnih molekula — jača u većim, polarizabilnijim molekulama. Vodikova veza (N–H, O–H, F–H) mnogo jača od van der Waalsovih — objašnjava anomalno visoko vrelište H₂O.',
+        'U metalu delokalizirani elektroni omogućuju električnu vodljivost. Među molekulama djeluju Londonove disperzijske sile, koje obično jačaju s polarizabilnošću. U vodi se između molekula uspostavljaju i vodikove veze pa voda ima više vrelište od H₂S.',
       table: null,
     },
   ],
@@ -727,7 +733,7 @@ const kemijskeVeze = {
   taskPatterns: [
     {
       pattern: 'Zadane su formule tvari — odredi vrstu kemijske veze.',
-      howToSolve: 'Korak 1: metal + nemetal → ionska. Korak 2: nemetal + nemetal → kovalentna (polarna ili nepolarna). Korak 3: isti metali ili legure → metalna.',
+      howToSolve: 'Najprije prepoznaj čestice u tvari. Za vezu među atomima izračunaj razliku elektronegativnosti i provjeri slaže li se procjena s građom tvari. Ako zadatak daje svoje granice, primijeni ih.',
     },
     {
       pattern: 'Nacrtaj Lewisovu strukturu vodene molekule.',
@@ -735,38 +741,38 @@ const kemijskeVeze = {
     },
     {
       pattern: 'Zašto H₂O ima neobično visoko vrelište?',
-      howToSolve: 'Između molekula H₂O postoje vodikove veze (O–H...O). One su znatno jače od van der Waalsovih sila, pa treba puno energije za prekidanje → visoko talište i vrelište.',
+      howToSolve: 'Za odvajanje molekula vode treba svladati privlačne sile među njima, uključujući vodikove veze. Pri vrenju ostaju očuvane kovalentne veze O–H u molekulama.',
     },
   ],
 
   shortcuts: [
-    '⚡ Metal + nemetal = ionska (gotovo uvijek!)',
-    '🔵 Nemetal + nemetal = kovalentna (dijelje elektrona)',
-    '🔴 ΔEN > 1.7 = ionska; ΔEN 0.4-1.7 = polarna kovalentna; ΔEN < 0.4 = nepolarna kovalentna',
-    '💧 Vodikova veza moguća SAMO za N–H, O–H, F–H (samo ove tri!)',
+    'U NaCl provjeri jesu li ioni pokretljivi prije nego što zaključiš vodi li uzorak struju.',
+    'Za kovalentnu vezu prepoznaj zajedničke elektronske parove.',
+    'Procjena za ove primjere ide od nepolarne veze ispod 0,4 preko polarne od 0,4 do 1,7 do pretežno ionske iznad 1,7.',
+    'Pri traženju vodikovih veza provjeri postoji li uz skupinu O–H, N–H ili F–H i odgovarajući slobodni elektronski par.',
   ],
 
   formulas: [
     {
       label: 'Razlika elektronegativnosti i vrsta veze',
       formula: 'ΔEN = |EN(A) − EN(B)|',
-      desc: 'ΔEN > 1.7: ionska; 0.4 < ΔEN ≤ 1.7: polarna kovalentna; ΔEN ≤ 0.4: nepolarna kovalentna',
+      desc: 'U ovoj procjeni ΔEN < 0,4 označava nepolarnu kovalentnu vezu, od 0,4 do 1,7 polarnu kovalentnu, a iznad 1,7 pretežno ionsku. Stvarna se svojstva mijenjaju postupno.',
     },
     {
       label: 'Broj kovalentnih veza atoma',
-      formula: 'br. veza = (8 − valentnih e⁻) za nemetale; H: 1 veza',
+      formula: 'Za neutralne atome C, N, O i F s oktetom i bez formalnog naboja zbroj redova veza iznosi 8 − broj valentnih elektrona.',
       desc: 'C: 4 veze, N: 3 veze, O: 2 veze, F/Cl: 1 veza (H: 1 veza)',
     },
   ],
 
   tasks: [
     {
-      q: 'Odredi vrstu kemijske veze u sljedećim spojevima: NaCl, Cl₂, HCl, MgO.',
+      q: 'Procijeni vrstu veze u NaCl, Cl₂, HCl i MgO. Upotrijebi zaokružene elektronegativnosti Na 0,9, Cl 3,0, H 2,1, Mg 1,2 i O 3,5.',
       steps: [
-        'NaCl: Na je metal (gr.1), Cl je nemetal → ionska veza. ΔEN = |0.9−3.0| = 2.1 > 1.7 ✓',
+        'NaCl: Na je metal (gr.1), Cl je nemetal → ionska veza. ΔEN = |0,9−3,0| = 2,1 > 1,7 ✓',
         'Cl₂: Cl + Cl, isti element → ΔEN = 0 → nepolarna kovalentna veza',
-        'HCl: H (EN=2.1) + Cl (EN=3.0) → ΔEN = 0.9 → polarna kovalentna veza',
-        'MgO: Mg je metal, O je nemetal → ionska veza. ΔEN = |1.2−3.5| = 2.3 > 1.7 ✓',
+        'HCl: H (EN=2,1) + Cl (EN=3,0) → ΔEN = 0,9 → polarna kovalentna veza',
+        'MgO: Mg je metal, O je nemetal → ionska veza. ΔEN = |1,2−3,5| = 2,3 > 1,7 ✓',
       ],
       answer: 'NaCl: ionska; Cl₂: nepolarna kovalentna; HCl: polarna kovalentna; MgO: ionska',
     },
@@ -776,26 +782,26 @@ const kemijskeVeze = {
         'N ima 5 val. e⁻, svaki H ima 1 val. e⁻, ukupno 5+3=8 val. e⁻',
         'N tvori 3 kovalentne veze s 3 atoma H → 6 e⁻ u vezama',
         'Preostaju 2 e⁻ → 1 slobodni par na N',
-        'N–H veze su polarne (EN(N)=3.0, EN(H)=2.1), i nisu simetrične → molekula NH₃ je polarna (dipolni moment ≠ 0)',
+        'Tri polarne veze N–H oko dušika tvore trostranu piramidu. Dipolni se momenti zbog takva rasporeda ne poništavaju.',
       ],
-      answer: 'NH₃ je polarna molekula s jednim slobodnim parom na N; trorub trigonalna piramida',
+      answer: 'NH₃ je polarna molekula oblika trostrane piramide. Na dušiku je jedan slobodni elektronski par.',
     },
   ],
 
   mistakes: [
-    '❌ Svrstati HCl kao ionsku vezu jer "Cl je nemetal koji uzima elektrone" — ΔEN=0.9, dakle polarna kovalentna!',
-    '❌ Reći da su sve veze metal-nemetal ionske bez provjere — ΔEN mora biti > 1.7',
-    '❌ Vodikova veza moguća između bilo kojih molekula s H — samo N–H, O–H, F–H!',
+    '❌ Svrstati HCl kao ionsku vezu jer "Cl je nemetal koji uzima elektrone" — ΔEN=0,9, dakle polarna kovalentna!',
+    '❌ Upotrijebiti granicu 1,7 kao univerzalni zakon. Provjeri vrstu čestica i podatke u zadatku.',
+    '❌ Proglasiti svaku vezu koja sadrži vodik vodikovom vezom. Veza O–H u samoj molekuli vode je kovalentna.',
     '❌ Zaboraviti slobodne parove elektrona pri crtanju Lewisove strukture',
     '❌ Miješati polarnost veze s polarnosti molekule (CO₂ ima polarne C=O veze, ali je nepolarna molekula zbog simetrije)',
   ],
 
   quiz: [
     {
-      q: 'Koja vrsta veze postoji u molekuli N₂?',
-      opts: ['Ionska', 'Nepolarna kovalentna', 'Polarna kovalentna', 'Metalna'],
+      q: 'Zašto ni N₂ ni CO₂ nemaju trajni dipolni moment?',
+      opts: ['Obje molekule imaju samo nepolarne veze', 'Veza u N₂ je nepolarna, a u linearnom CO₂ dipoli veza se poništavaju', 'Obje molekule sadrže ione', 'U obje molekule atomi imaju jednaku elektronegativnost'],
       answer: 1,
-      exp: 'N₂: ista dva atoma nemetala → ΔEN = 0 → nepolarna kovalentna veza (trostruka: N≡N).',
+      exp: 'U molekuli N₂ jednaki atomi dijele tri elektronska para. Trostruka veza je nepolarna. U CO₂ obje veze C=O su polarne, ali kut O–C–O iznosi 180° pa se njihovi jednaki dipoli suprotnih smjerova poništavaju.',
     },
     {
       q: 'Zašto voda (H₂O) ima neobično visoko vrelište za malu molekulu?',
@@ -809,18 +815,18 @@ const kemijskeVeze = {
       exp: 'Između susjednih molekula H₂O postoje vodikove veze (O–H...O). One su jake međumolekulske sile → treba više energije za isparavanje → visoko vrelište.',
     },
     {
-      q: 'ΔEN između Na (0.9) i Cl (3.0) je 2.1. Kakva je veza?',
+      q: 'ΔEN između Na (0,9) i Cl (3,0) je 2,1. Kakva je veza?',
       opts: ['Nepolarna kovalentna', 'Polarna kovalentna', 'Ionska', 'Metalna'],
       answer: 2,
-      exp: 'ΔEN = 2.1 > 1.7 → veza je ionska. NaCl je tipična sol s ionskom vezom.',
+      exp: 'ΔEN = 2,1 > 1,7 → veza je ionska. NaCl je tipična sol s ionskom vezom.',
     },
   ],
 
   ultraSummary: [
-    'Metal+nemetal → ionska (prijenos e⁻, nastaju ioni, sol/oksid)',
-    'Nemetal+nemetal → kovalentna (dijeljenje e⁻, nastaju molekule)',
-    'ΔEN > 1.7: ionska; 0.4-1.7: polarna kovalentna; < 0.4: nepolarna kovalentna',
-    'Vodikova veza: samo N–H, O–H, F–H (jaka međumolekulska sila)',
+    'Ionsku rešetku drži privlačenje iona suprotnih naboja.',
+    'Kovalentna veza može povezivati atome i u molekuli i u kristalnoj mreži.',
+    'Za polarnost molekule razmotri polarnost i prostorni raspored svih veza.',
+    'U vodi razlikuj kovalentnu vezu O–H od vodikove veze između molekula.',
     'Metalna veza: slobodni elektroni + kationi u rešetki',
   ],
 
@@ -828,7 +834,7 @@ const kemijskeVeze = {
     { topic: 'Periodni sustav', why: 'ΔEN ovisi o položaju u PS; elektronegativnost raste → i ↑' },
     { topic: 'Molekularna geometrija (VSEPR)', why: 'Slobodni parovi i veze određuju oblik molekule' },
     { topic: 'Kiseline i baze', why: 'Ionske veze u solima objašnjavaju disocijaciju u vodi' },
-    { topic: 'Redoks reakcije', why: 'Ionske veze nastaju redoks procesima (prijenos elektrona)' },
+    { topic: 'Redoks reakcije', why: 'Pri nastajanju NaCl iz elemenata natrij otpušta elektrone, a klor ih prima.' },
     { topic: 'Organska kemija', why: 'Kovalentne veze C–C, C–H, C=O temelj su organskih molekula' },
   ],
 

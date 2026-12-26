@@ -268,110 +268,110 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
     
     <div style="padding:14px 16px;background:rgba(224,82,82,.04);border:1px solid var(--bd);border-left:3px solid var(--red);border-radius:var(--r2);margin:14px 0">
       <div style="font-size:13px;line-height:1.6;color:var(--t2)">
-        <strong style="color:var(--red)">Interpunkcija je 20-25% pravopisnih bodova na NCVVO.</strong> Najčešće greške su zarez (suprotni veznici, apozicija, zavisne rečenice) i navodnici. Pogledaj prije mature.
+        Za provjeru pravila posluži se <a href="https://pravopis.hr/pravilo/zarez/60/" target="_blank" rel="noopener noreferrer">Hrvatskim pravopisom Instituta za hrvatski jezik</a>. Počni razlikovanjem funkcija zareza, navodnika, crtice i spojnice.
       </div>
     </div>
     
     <div style="display:grid;gap:8px;margin:16px 0">
       
       <details class="ncvvo-detail">
-        <summary class="ncvvo-summary"><span class="ncvvo-num">1.</span>Zarez ispred „a, ali, no, nego" ⭐</summary>
-        <div class="ncvvo-body">Suprotni veznici UVIJEK imaju zarez prije: „Volim ga<strong>,</strong> ali se ljutim.", „Ne idem<strong>,</strong> nego ostajem.", „On je dobar<strong>,</strong> a ja loš." Pamti mnemotehniku: <strong>A-ALI-NO-NEGO = ZAREZ</strong>.</div>
+        <summary class="ncvvo-summary"><span class="ncvvo-num">1.</span>Zarez ispred „a, ali, no, nego” ⭐</summary>
+        <div class="ncvvo-body">Ispred <em>a, ali, no, nego, već</em> piše se zarez kad izriču suprotnost. Usporedi „Ne idem<strong>,</strong> nego ostajem.” i „Stigao je prije nego što sam očekivala.”</div>
       </details>
       
       <details class="ncvvo-detail">
-        <summary class="ncvvo-summary"><span class="ncvvo-num">2.</span>Apozicija odvaja zarezima s OBJE strane ⭐</summary>
-        <div class="ncvvo-body">Apozicija (pojašnjenje uz imenicu): „Marko<strong>,</strong> moj prijatelj<strong>,</strong> došao je." Mora biti zarez ISPRED i IZA. Najčešća greška: studenti zaborave drugi zarez.</div>
+        <summary class="ncvvo-summary"><span class="ncvvo-num">2.</span>Apozicija kao naknadno objašnjenje ⭐</summary>
+        <div class="ncvvo-body">Naknadno objašnjenje omeđujemo zarezima. Primjer je „Marko<strong>,</strong> moj prijatelj<strong>,</strong> došao je.” U izrazu „učiteljica Ana” nema zareza.</div>
       </details>
       
       <details class="ncvvo-detail">
         <summary class="ncvvo-summary"><span class="ncvvo-num">3.</span>Zavisna rečenica na POČETKU — zarez nakon nje ⭐</summary>
-        <div class="ncvvo-body">Kad zavisna rečenica (kad, ako, jer, dok) dolazi na početku: „Kad dođem<strong>,</strong> javit ću ti.„ Ali ako je iza glavne, NEMA zarez: „Javit ću ti kad dođem."</div>
+        <div class="ncvvo-body">Zarez odvajanja pišemo kad zavisna surečenica dolazi prva. Primjeri su „Kad dođem<strong>,</strong> javit ću ti.” i „Javit ću ti kad dođem.”</div>
       </details>
       
       <details class="ncvvo-detail">
         <summary class="ncvvo-summary"><span class="ncvvo-num">4.</span>Vokativ — zarez nakon imena ⭐</summary>
-        <div class="ncvvo-body">Oslovljavanje: „Marko<strong>,</strong> dođi ovamo!", „Bože<strong>,</strong> pomozi mi!", „Dragi prijatelji<strong>,</strong> hvala vam." UVIJEK zarez nakon vokativa.</div>
+        <div class="ncvvo-body">Vokativ se u rečenici odvaja od ostalih dijelova. Primjeri su „Marko<strong>,</strong> dođi!” i „Dođi<strong>,</strong> Marko!” Oslovljavanje može činiti samostalnu uskličnu rečenicu.</div>
       </details>
       
       <details class="ncvvo-detail">
         <summary class="ncvvo-summary"><span class="ncvvo-num">5.</span>Umetnute riječi — zarez s obje strane</summary>
-        <div class="ncvvo-body">„međutim, naime, dakle, primjerice, naprotiv" — odvajaju se zarezima: „On<strong>,</strong> međutim<strong>,</strong> nije došao." Iznimka: ako su na samom početku — samo iza („Međutim<strong>,</strong> on nije došao.").</div>
+        <div class="ncvvo-body">Rečenični prilog u umetku ima zareze s obje strane. Primjer je „On<strong>,</strong> međutim<strong>,</strong> nije došao.” Na početku rečenice „Naravno<strong>,</strong> doći ću.” odvaja se zarezom jer izražava stav prema čitavoj tvrdnji.</div>
       </details>
       
       <details class="ncvvo-detail">
-        <summary class="ncvvo-summary"><span class="ncvvo-num">6.</span>Direktan govor — DVOTOČJE, ne zarez ⭐</summary>
-        <div class="ncvvo-body">„Marko reče<strong>:</strong> „Idem kući.“" — UVIJEK dvotočje prije citata. NE zarez. Često greška: studenti pišu zarez umjesto dvotočja.</div>
+        <summary class="ncvvo-summary"><span class="ncvvo-num">6.</span>Pravopisni znakovi u upravnom govoru ⭐</summary>
+        <div class="ncvvo-body">Kad najava prethodi navodu, završava dvotočkom. <strong>Marko reče: „Idem kući.”</strong> Kad je cijela izjavna replika prva, zarez slijedi iza zatvorenih navodnika. <strong>„Idem kući”, reče Marko.</strong></div>
       </details>
       
       <details class="ncvvo-detail">
-        <summary class="ncvvo-summary"><span class="ncvvo-num">7.</span>Crtica „—„ vs spojnica „-" ⭐</summary>
-        <div class="ncvvo-body"><strong>Crtica „—"</strong> (em-dash, dugačka) za umetanje, dijalog: „Marko — moj prijatelj — došao je." <strong>Spojnica „-"</strong> (hyphen, kratka) za složenice, brojeve: „crno-bijeli", „2-3 dana", „srpsko-hrvatski". RAZLIKA u dužini!</div>
+        <summary class="ncvvo-summary"><span class="ncvvo-num">7.</span>Crtica (–) i spojnica (-) ⭐</summary>
+        <div class="ncvvo-body">Crticom označujemo raspon „2 – 3 dana”, a spojnicom povezujemo brojčane riječi kojima izričemo približnu vrijednost „dva-tri dana”.</div>
       </details>
       
       <details class="ncvvo-detail">
-        <summary class="ncvvo-summary"><span class="ncvvo-num">8.</span>Hrvatski navodnici „...„ (NE engleski "...") ⭐</summary>
-        <div class="ncvvo-body">Hrvatski standard: <strong>„dolje gore"</strong> oblik. Engleski navodnici "..." nisu hrvatski standard. U hrvatskom: <strong>„Marko reče: 'Idem kući.'"</strong> — vanjski dvostruki, unutarnji jednostruki.</div>
+        <summary class="ncvvo-summary"><span class="ncvvo-num">8.</span>Navodnici i polunavodnici ⭐</summary>
+        <div class="ncvvo-body">Hrvatski su parovi navodnika „…” i »…«. U navodu naslov ili drugi navod označujemo polunavodnicima ‘…’.</div>
       </details>
       
       <details class="ncvvo-detail">
-        <summary class="ncvvo-summary"><span class="ncvvo-num">9.</span>„i, pa, te" obično NEMAJU zarez ⭐</summary>
-        <div class="ncvvo-body">Sastavni veznici „i, pa, te, ni, niti" obično NEMAJU zarez prije: „Idem kući i učim." Iznimka: u nabrajanju duljih cjelina ili kad slijedi umetnuta rečenica.</div>
+        <summary class="ncvvo-summary"><span class="ncvvo-num">9.</span>„i, pa, te” obično NEMAJU zarez ⭐</summary>
+        <div class="ncvvo-body">U običnom sastavljanju nema zareza. Ispred <em>pa</em> i <em>te</em> pišemo zarez kad povezuju uzrok i posljedicu, kao u „Obećao je pomoći<strong>,</strong> pa smo pristali.”</div>
       </details>
       
       <details class="ncvvo-detail">
         <summary class="ncvvo-summary"><span class="ncvvo-num">10.</span>Nabrajanje — zarezi između elemenata ⭐</summary>
-        <div class="ncvvo-body">„Kupio sam kruh<strong>,</strong> mlijeko<strong>,</strong> jaja i sir.„ — zarez između svakog elementa, ali NE prije zadnjeg „i" (Oxford zarez nije obavezan u hrvatskom).</div>
+        <div class="ncvvo-body">U jednostavnom nabrajanju zarez odvaja nenavezane članove. U primjeru „Kupio sam kruh<strong>,</strong> mlijeko<strong>,</strong> jaja i sir.” posljednja dva člana povezuje veznik <em>i</em>.</div>
       </details>
       
       <details class="ncvvo-detail">
         <summary class="ncvvo-summary"><span class="ncvvo-num">11.</span>Dvotočje (:) za pojašnjenje, popis, citat</summary>
-        <div class="ncvvo-body">„Razlog je jasan<strong>:</strong> nema vremena.", „Donijeti<strong>:</strong> kruh, jaja, mlijeko.", „Rekao je<strong>:</strong> „Idem.""</div>
+        <div class="ncvvo-body">Dvotočka uvodi objašnjenje, najavljeni popis ili navod u upravnom govoru. Usporedi „Kupiti sljedeće namirnice: kruh, jaja i mlijeko.” i „Kupiti kruh, jaja i mlijeko.”</div>
       </details>
       
       <details class="ncvvo-detail">
-        <summary class="ncvvo-summary"><span class="ncvvo-num">12.</span>Točka-zarez (;) — povezani, ali odvojeni dijelovi</summary>
-        <div class="ncvvo-body">Jače od zareza, slabije od točke. „Volim ga<strong>;</strong> nije savršen, ali je moj." Često u dugim popisima ili u suprotstavljenim cjelinama.</div>
+        <summary class="ncvvo-summary"><span class="ncvvo-num">12.</span>Točka sa zarezom (;) — povezani, ali odvojeni dijelovi</summary>
+        <div class="ncvvo-body">Jače od zareza, slabije od točke. „Volim ga<strong>;</strong> nije savršen, ali je moj.” Često u dugim popisima ili u suprotstavljenim cjelinama.</div>
       </details>
       
       <details class="ncvvo-detail">
         <summary class="ncvvo-summary"><span class="ncvvo-num">13.</span>Trotočje (...) — nedovršena misao</summary>
-        <div class="ncvvo-body">Naznačuje izostavljanje, prekid misli, neizgovoreno: „Mislim...„ ili „I zatim... ništa." NE koristiti za dramske efekte u svakoj rečenici!</div>
+        <div class="ncvvo-body">Naznačuje izostavljanje, prekid misli, neizgovoreno: „Mislim...” ili „I zatim... ništa.” NE koristiti za dramske efekte u svakoj rečenici!</div>
       </details>
       
       <details class="ncvvo-detail">
-        <summary class="ncvvo-summary"><span class="ncvvo-num">14.</span>Zarez ispred „što" — kompleksno</summary>
-        <div class="ncvvo-body">„Što" kao odnosna zamjenica može imati ili nemati zarez. „Knjiga<strong>,</strong> koju sam pročitao<strong>,</strong> bila je odlična.„ (umetnuta — zarez). „Knjiga koju sam pročitao bila je odlična." (restriktivna — bez zareza).</div>
+        <summary class="ncvvo-summary"><span class="ncvvo-num">14.</span>Zarez ispred „što” — kompleksno</summary>
+        <div class="ncvvo-body">Zarezi mogu promijeniti značenje. „Jabuke koje su bile zelene nismo brali.” odnosi se samo na zelene jabuke. „Jabuke, koje su bile zelene, nismo brali.” govori o svim spomenutim jabukama.</div>
       </details>
       
       <details class="ncvvo-detail">
-        <summary class="ncvvo-summary"><span class="ncvvo-num">15.</span>Zarez ispred „nego" — UVIJEK ⭐</summary>
-        <div class="ncvvo-body">„Nego" je suprotni veznik — uvijek zarez prije: „Ne idem<strong>,</strong> nego ostajem.", „Bolje danas<strong>,</strong> nego sutra."</div>
+        <summary class="ncvvo-summary"><span class="ncvvo-num">15.</span>Zarez ispred „nego” ovisi o ulozi ⭐</summary>
+        <div class="ncvvo-body">Kad <em>nego</em> izražava suprotnost, pišemo zarez. „Ne idem<strong>,</strong> nego ostajem.” Kad izražava usporedbu, pišemo „Bolje danas nego sutra.”</div>
       </details>
       
       <details class="ncvvo-detail">
-        <summary class="ncvvo-summary"><span class="ncvvo-num">16.</span>Zarez ispred „kao" — NE ⭐</summary>
-        <div class="ncvvo-body">„Kao" obično NE traži zarez: „Plavi kao nebo.„ Iznimka: kad je „kao" dio umetnute usporedbe ili apozicije: „Marko<strong>,</strong> kao moj prijatelj<strong>,</strong> uvijek pomaže."</div>
+        <summary class="ncvvo-summary"><span class="ncvvo-num">16.</span>Zarez ispred „kao” — NE ⭐</summary>
+        <div class="ncvvo-body">U običnoj usporedbi „Bistar je kao izvor.” nema zareza. Zarez se može pojaviti uz umetnuti dio zbog njegove uloge u rečenici.</div>
       </details>
       
       <details class="ncvvo-detail">
         <summary class="ncvvo-summary"><span class="ncvvo-num">17.</span>Zagrade () — umetnuta pojašnjenja</summary>
-        <div class="ncvvo-body">„Zagreb (glavni grad RH) ima 800 000 stanovnika." Zagrade alternativa zarezima/crticama za umetanja. Mekša interpunkcija.</div>
+        <div class="ncvvo-body">„Zagreb (glavni grad RH) ima 800 000 stanovnika.” Zagrade alternativa zarezima/crticama za umetanja. Mekša interpunkcija.</div>
       </details>
       
       <details class="ncvvo-detail">
         <summary class="ncvvo-summary"><span class="ncvvo-num">18.</span>Skraćenice — točka iza, ne zarez</summary>
-        <div class="ncvvo-body">„g.„ (gospodin), „dr." (doktor), „npr." (na primjer) — TOČKA iza skraćenice. Ne miješaj s drugim znakovima.</div>
+        <div class="ncvvo-body">„g.” (gospodin), „dr.” (doktor), „npr.” (na primjer) — TOČKA iza skraćenice. Ne miješaj s drugim znakovima.</div>
       </details>
       
       <details class="ncvvo-detail">
         <summary class="ncvvo-summary"><span class="ncvvo-num">19.</span>Zarez kod priloga vremena/mjesta</summary>
-        <div class="ncvvo-body">Prilozi vremena/mjesta na početku obično NEMAJU zarez (kratki): „Sutra idem u školu." Ali duži prilozi: „Sljedećeg utorka<strong>,</strong> oko 14 sati<strong>,</strong> sastat ćemo se."</div>
+        <div class="ncvvo-body">Priložnu oznaku ne odvajamo po duljini. U „Sutra ujutro idem u školu.” ona pripada rečenici. U „Sastat ćemo se sljedećeg utorka, 12. svibnja.” drugi izraz pojašnjava prvi.</div>
       </details>
       
       <details class="ncvvo-detail">
-        <summary class="ncvvo-summary"><span class="ncvvo-num">20.</span>SUVIŠNI zarezi — ne stavljaj „za svaki slučaj" ⭐</summary>
-        <div class="ncvvo-body">Najveća greška: studenti stavljaju zarez gdje ne treba („Marko, je došao.„, „On, mi je rekao."). NE stavljaj zarez između subjekta i predikata. PRAVILO: zarez ima konkretnu funkciju — ako ne znaš zašto, izostavi.</div>
+        <summary class="ncvvo-summary"><span class="ncvvo-num">20.</span>SUVIŠNI zarezi — ne stavljaj „za svaki slučaj” ⭐</summary>
+        <div class="ncvvo-body">Najveća greška: studenti stavljaju zarez gdje ne treba („Marko, je došao.”, „On, mi je rekao.”). NE stavljaj zarez između subjekta i predikata. PRAVILO: zarez ima konkretnu funkciju — ako ne znaš zašto, izostavi.</div>
       </details>
       
     </div><div class="sec-hdr mt-32"><div class="sec-line"></div><div class="sec-badge">🧠 Mnemotehnike · za brzo pamćenje</div><div class="sec-line"></div></div>
@@ -388,7 +388,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
         <div class="cap-mono-gold">A-ALI-NO-NEGO ⭐</div>
         <div style="font-family:var(--display);font-size:14px;font-weight:700;color:var(--gold);margin-bottom:8px">Suprotni veznici</div>
         <div style="font-size:12px;color:var(--t2);line-height:1.6">
-          <strong>Suprotni veznici UVIJEK imaju zarez prije.</strong> Pamti: A-ALI-NO-NEGO = zarez ide.
+          <strong>Ispred suprotnoga veznika pišemo zarez.</strong> Usporedi <em>nego</em> u suprotnoj vezi i u izrazu „bolje danas nego sutra”.
         </div>
       </div>
       
@@ -396,7 +396,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
         <div class="cap-mono-gold">I-PA-TE = NEMA</div>
         <div style="font-family:var(--display);font-size:14px;font-weight:700;color:var(--gold);margin-bottom:8px">Sastavni veznici</div>
         <div style="font-size:12px;color:var(--t2);line-height:1.6">
-          <strong>Sastavni veznici (i, pa, te) NEMAJU zarez.</strong> „Idem kući i učim." (bez zareza).
+          <strong>U običnom sastavljanju nema zareza.</strong> Ispred <em>pa</em> i <em>te</em> zarez pišemo kad uvode posljedicu.
         </div>
       </div>
       
@@ -404,7 +404,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
         <div class="cap-mono-gold">SENDVIČ APOZICIJA ⭐</div>
         <div style="font-family:var(--display);font-size:14px;font-weight:700;color:var(--gold);margin-bottom:8px">Apozicija pravilo</div>
         <div style="font-size:12px;color:var(--t2);line-height:1.6">
-          Apozicija = sendvič — zarez s OBJE strane. „Marko<strong>,</strong> moj prijatelj<strong>,</strong> ..." Pamti: bez drugog zareza je SAMO POLA SENDVIČA.
+          Kad apozicija dodaje naknadno objašnjenje usred rečenice, označujemo oba njegova ruba. „Marko<strong>,</strong> moj prijatelj<strong>,</strong> došao je.”
         </div>
       </div>
       
@@ -412,7 +412,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
         <div class="cap-mono-gold">ZAVISNA NA POČETKU = ZAREZ</div>
         <div style="font-family:var(--display);font-size:14px;font-weight:700;color:var(--gold);margin-bottom:8px">Pozicija zavisne</div>
         <div style="font-size:12px;color:var(--t2);line-height:1.6">
-          „Kad dođem<strong>,</strong> javit ću ti.„ (zavisna prva — zarez). „Javit ću ti kad dođem." (glavna prva — bez zareza).
+          „Kad dođem<strong>,</strong> javit ću ti.” (zavisna prva — zarez). „Javit ću ti kad dođem.” (glavna prva — bez zareza).
         </div>
       </div>
       
@@ -420,7 +420,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
         <div class="cap-mono-gold">DIREKTAN GOVOR = DVOTOČJE</div>
         <div style="font-family:var(--display);font-size:14px;font-weight:700;color:var(--gold);margin-bottom:8px">Citat pravilo</div>
         <div style="font-size:12px;color:var(--t2);line-height:1.6">
-          „Rekao je<strong>:</strong> „Idem."" — uvijek <strong>dvotočje</strong>, NIKAD zarez. NE „Rekao je, „Idem""!
+          Kad se govornik najavi prije navoda, pišemo dvotočku. Ana reče<strong>:</strong> „Idem.”
         </div>
       </div>
       
@@ -428,7 +428,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
         <div class="cap-mono-gold">CRTICA ≠ SPOJNICA ⭐</div>
         <div style="font-family:var(--display);font-size:14px;font-weight:700;color:var(--gold);margin-bottom:8px">— vs -</div>
         <div style="font-size:12px;color:var(--t2);line-height:1.6">
-          <strong>Crtica „—" duga</strong> = umetanje („Marko — prijatelj — ..."). <strong>Spojnica „-" kratka</strong> = složenice („crno-bijeli"). Razlika u DUŽINI.
+          <strong>Crtica „—” duga</strong> = umetanje („Marko — prijatelj — ...”). <strong>Spojnica „-” kratka</strong> = složenice („crno-bijeli”). Razlika u DUŽINI.
         </div>
       </div>
       
@@ -436,15 +436,15 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
         <div class="cap-mono-gold">VOKATIV = ZAREZ</div>
         <div style="font-family:var(--display);font-size:14px;font-weight:700;color:var(--gold);margin-bottom:8px">Oslovljavanje</div>
         <div style="font-size:12px;color:var(--t2);line-height:1.6">
-          „Marko<strong>,</strong> dođi!", „Bože<strong>,</strong> pomozi!" — vokativ (oslovljavanje) UVIJEK ima zarez.
+          Vokativ se odvaja od ostalih dijelova rečenice. „Marko<strong>,</strong> dođi!” i „Dođi<strong>,</strong> Marko!”
         </div>
       </div>
       
       <div style="padding:14px;background:var(--ele);border:1px solid var(--bd);border-radius:var(--r1)">
-        <div class="cap-mono-gold">HRVATSKI „...„ NE "..."</div>
+        <div class="cap-mono-gold">NAVODNICI „…” I »…«</div>
         <div style="font-family:var(--display);font-size:14px;font-weight:700;color:var(--gold);margin-bottom:8px">Navodnici</div>
         <div style="font-size:12px;color:var(--t2);line-height:1.6">
-          Hrvatski standard: „dolje gore" („...„). NE engleski "...". Pamti: dolje + gore.
+          Hrvatski navodnici imaju dva oblika, „…” i »…«. Unutar njih polunavodnici ‘…’ mogu označiti naslov ili drugi navod.
         </div>
       </div>
       
@@ -452,7 +452,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
         <div class="cap-mono-gold">NABRAJANJE = ZAREZ</div>
         <div style="font-family:var(--display);font-size:14px;font-weight:700;color:var(--gold);margin-bottom:8px">Popisi</div>
         <div style="font-size:12px;color:var(--t2);line-height:1.6">
-          „kruh<strong>,</strong> mlijeko<strong>,</strong> jaja i sir.„ — zarez između, NE prije zadnjeg „i".
+          „kruh<strong>,</strong> mlijeko<strong>,</strong> jaja i sir.” — zarez između, NE prije zadnjeg „i”.
         </div>
       </div>
       
@@ -460,7 +460,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
         <div class="cap-mono-gold">SUVIŠNI ≠ ISPRAVAN ⭐</div>
         <div style="font-family:var(--display);font-size:14px;font-weight:700;color:var(--gold);margin-bottom:8px">Pravilo sumnje</div>
         <div style="font-size:12px;color:var(--t2);line-height:1.6">
-          Ako sumnjaš da treba zarez — VJEROJATNO NE TREBA. Bolje izostaviti nego dodati suvišni („Marko, je došao." je POGREŠNO).
+          Ako sumnjaš da treba zarez — VJEROJATNO NE TREBA. Bolje izostaviti nego dodati suvišni („Marko, je došao.” je POGREŠNO).
         </div>
       </div>
       
@@ -514,7 +514,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
     <div class="box-int">
       <div class="box-int-lbl">⭐ Zašto je zarez NAJTEŽI dio interpunkcije</div>
       <div class="box-int-txt">
-        Zarez čini <strong>~80% interpunkcijskih grešaka</strong> na maturi. Ima <strong>8 glavnih pravila</strong> kad ide + nekoliko anti-pravila kad NE ide. Naučiš li ovih 8 + svjesno izbjegavaš suvišne — pravopisni dio mature je riješen.
+        Mjesto zareza prepoznajemo prema ulozi riječi i surečenica. Usporedi primjere koji se razlikuju samo u poretku ili ulozi veznika.
       </div>
     </div>
 
@@ -536,22 +536,22 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
     <div class="pravilo-box">
       <div class="pravilo-header">📋 Pravilo</div>
       <div class="pravilo-desc">
-        Zarez odvaja <strong>elemente nabrajanja</strong> (riječi, izraze, rečenice). NE stavlja se prije zadnjeg „i" (Oxford zarez nije obavezan u hrvatskom).
+        Zarez odvaja <strong>elemente nabrajanja</strong>. U običnom se nabrajanju između dvaju članova povezanih veznikom <em>i</em> ne piše zarez.
       </div>
       
       <div class="ex-label-ok">✅ ISPRAVNO</div>
       <ul class="list-mono-int">
-        <li>„Kupio sam <strong>kruh, mlijeko, jaja</strong> i sir."</li>
-        <li>„Volim <strong>čitati, pisati i učiti</strong>."</li>
-        <li>„Knjiga je <strong>poučna, zanimljiva, kratka</strong>."</li>
-        <li>„Idem u <strong>Zagreb, Split, Rijeku</strong> i Osijek."</li>
-        <li>„Crveno, plavo, zeleno — to su moje boje."</li>
+        <li>„Kupio sam <strong>kruh, mlijeko, jaja</strong> i sir.”</li>
+        <li>„Volim <strong>čitati, pisati i učiti</strong>.”</li>
+        <li>„Knjiga je <strong>poučna, zanimljiva, kratka</strong>.”</li>
+        <li>„Idem u <strong>Zagreb, Split, Rijeku</strong> i Osijek.”</li>
+        <li>„Crveno, plavo, zeleno — to su moje boje.”</li>
       </ul>
       
       <div class="ex-label-no">❌ POGREŠNO</div>
       <ul class="list-mono-int">
-        <li>„Kupio sam kruh mlijeko jaja i sir." (bez zareza)</li>
-        <li>„Kupio sam kruh, mlijeko, jaja, i sir.„ (suvišni zarez prije zadnjeg „i")</li>
+        <li>„Kupio sam kruh mlijeko jaja i sir.” (bez zareza)</li>
+        <li>„Kupio sam kruh, mlijeko, jaja, i sir.” (suvišni zarez prije zadnjeg „i”)</li>
       </ul>
     </div>
 
@@ -561,47 +561,47 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
     <div class="pravilo-box">
       <div class="pravilo-header">📋 Pravilo · A-ALI-NO-NEGO</div>
       <div class="pravilo-desc">
-        Suprotni veznici (<strong>a, ali, no, nego, već</strong>) <strong>UVIJEK</strong> imaju zarez prije sebe. Pamti: <strong>A-ALI-NO-NEGO = ZAREZ</strong>.
+        Ispred <strong>a, ali, no, nego, već</strong> pišemo zarez kad imaju suprotnu ulogu. U usporedbi „Bilo je lakše nego jučer.” i gradaciji „Ne samo da pjeva nego i svira.” nema zareza.
       </div>
       
       <div class="ex-label-ok">✅ ISPRAVNO</div>
       <ul class="list-mono-int">
-        <li>„Volim ga<strong>,</strong> ali se ljutim."</li>
-        <li>„Ne idem<strong>,</strong> nego ostajem."</li>
-        <li>„Pričekaj<strong>,</strong> a onda kreni."</li>
-        <li>„Bilo je teško<strong>,</strong> no uspio sam."</li>
-        <li>„Nije ovo radio<strong>,</strong> već nešto drugo."</li>
+        <li>„Volim ga<strong>,</strong> ali se ljutim.”</li>
+        <li>„Ne idem<strong>,</strong> nego ostajem.”</li>
+        <li>„Pričekaj<strong>,</strong> a onda kreni.”</li>
+        <li>„Bilo je teško<strong>,</strong> no uspio sam.”</li>
+        <li>„Nije ovo radio<strong>,</strong> već nešto drugo.”</li>
       </ul>
       
       <div class="ex-label-no">❌ POGREŠNO</div>
       <ul class="list-mono-int">
-        <li>„Volim ga ali se ljutim." (nema zareza)</li>
-        <li>„Ne idem nego ostajem." (nema zareza)</li>
+        <li>„Volim ga ali se ljutim.” (nema zareza)</li>
+        <li>„Ne idem nego ostajem.” (nema zareza)</li>
       </ul>
     </div>
 
     <!-- PRAVILO 3: APOZICIJA -->
-    <div class="sec-hdr mt-32"><div class="sec-line"></div><div class="sec-badge">3. Apozicija — sendvič od zareza ⭐</div><div class="sec-line"></div></div>
+    <div class="sec-hdr mt-32"><div class="sec-line"></div><div class="sec-badge">3. Apozicija kao naknadno objašnjenje ⭐</div><div class="sec-line"></div></div>
     
     <div class="pravilo-box">
       <div class="pravilo-header">📋 Pravilo · sendvič</div>
       <div class="pravilo-desc">
-        Apozicija je <strong>pojašnjenje uz imenicu</strong>. Odvaja se zarezima s <strong>OBJE strane</strong> (sendvič). Najčešća greška: studenti zaborave drugi zarez.
+        Apoziciju odvajamo zarezima kad dodaje objašnjenje. U izrazu <strong>učiteljica Ana</strong> apozicija pripada cjelini i piše se bez zareza.
       </div>
       
       <div class="ex-label-ok">✅ ISPRAVNO</div>
       <ul class="list-mono-int">
-        <li>„Marko<strong>,</strong> moj prijatelj<strong>,</strong> došao je."</li>
-        <li>„Zagreb<strong>,</strong> glavni grad RH<strong>,</strong> ima 800 000 stanovnika."</li>
-        <li>„Rijeka Sava<strong>,</strong> najduža u Hrvatskoj<strong>,</strong> izvire u Sloveniji."</li>
-        <li>„Krleža<strong>,</strong> hrvatski književnik<strong>,</strong> umro je 1981."</li>
-        <li>„Pas<strong>,</strong> moj najbolji prijatelj<strong>,</strong> uvijek čeka kod vrata."</li>
+        <li>„Marko<strong>,</strong> moj prijatelj<strong>,</strong> došao je.”</li>
+        <li>„Zagreb<strong>,</strong> glavni grad RH<strong>,</strong> ima 800 000 stanovnika.”</li>
+        <li>„Rijeka Sava<strong>,</strong> najduža u Hrvatskoj<strong>,</strong> izvire u Sloveniji.”</li>
+        <li>„Krleža<strong>,</strong> hrvatski književnik<strong>,</strong> umro je 1981.”</li>
+        <li>„Pas<strong>,</strong> moj najbolji prijatelj<strong>,</strong> uvijek čeka kod vrata.”</li>
       </ul>
       
       <div class="ex-label-no">❌ POGREŠNO (POLA SENDVIČA)</div>
       <ul class="list-mono-int">
-        <li>„Marko, moj prijatelj došao je." (fali drugi zarez)</li>
-        <li>„Zagreb glavni grad RH, ima..." (fali prvi zarez)</li>
+        <li>„Marko, moj prijatelj došao je.” (fali drugi zarez)</li>
+        <li>„Zagreb glavni grad RH, ima...” (fali prvi zarez)</li>
       </ul>
     </div>
 
@@ -611,22 +611,22 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
     <div class="pravilo-box">
       <div class="pravilo-header">📋 Pravilo · pozicija određuje zarez</div>
       <div class="pravilo-desc">
-        Zavisne rečenice (počinju s <strong>kad, ako, jer, dok, premda, iako, dok</strong>) — kad su <strong>na POČETKU</strong>: zarez NAKON nje. Kad su <strong>iza glavne</strong>: BEZ zareza.
+        Kad zavisna surečenica dolazi ispred glavne, odvaja ih zarez. Kad dolazi iza glavne u redovitom poretku, između njih u pravilu nema zareza.
       </div>
       
       <div class="ex-label-ok">✅ ZAVISNA NA POČETKU = ZAREZ</div>
       <ul class="list-mono-int">
-        <li>„<strong>Kad</strong> dođem<strong>,</strong> javit ću ti."</li>
-        <li>„<strong>Ako</strong> budeš pošten<strong>,</strong> uspjet ćeš."</li>
-        <li>„<strong>Jer</strong> nema vremena<strong>,</strong> idemo sutra." (rijetko)</li>
-        <li>„<strong>Premda</strong> je teško<strong>,</strong> nastavit ću."</li>
+        <li>„<strong>Kad</strong> dođem<strong>,</strong> javit ću ti.”</li>
+        <li>„<strong>Ako</strong> budeš pošten<strong>,</strong> uspjet ćeš.”</li>
+        <li>„<strong>Jer</strong> nema vremena<strong>,</strong> idemo sutra.” (rijetko)</li>
+        <li>„<strong>Premda</strong> je teško<strong>,</strong> nastavit ću.”</li>
       </ul>
       
       <div class="ex-label-blue">⚪ ZAVISNA IZA = NEMA ZAREZA</div>
       <ul class="list-mono-int">
-        <li>„Javit ću ti kad dođem." (bez zareza)</li>
-        <li>„Uspjet ćeš ako budeš pošten."</li>
-        <li>„Idemo sutra jer nema vremena."</li>
+        <li>„Javit ću ti kad dođem.” (bez zareza)</li>
+        <li>„Uspjet ćeš ako budeš pošten.”</li>
+        <li>„Idemo sutra jer nema vremena.”</li>
       </ul>
     </div>
 
@@ -636,21 +636,21 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
     <div class="pravilo-box">
       <div class="pravilo-header">📋 Pravilo</div>
       <div class="pravilo-desc">
-        Vokativ (padež oslovljavanja) — <strong>UVIJEK ima zarez</strong>. Neovisno o poziciji u rečenici (početak, sredina, kraj).
+        Vokativ se odvaja od ostatka rečenice zarezom prije, poslije ili s obje strane, ovisno o položaju. Može činiti i samostalnu uskličnu rečenicu.
       </div>
       
       <div class="ex-label-ok">✅ ISPRAVNO</div>
       <ul class="list-mono-int">
-        <li>„Marko<strong>,</strong> dođi ovamo!"</li>
-        <li>„Bože<strong>,</strong> pomozi mi!"</li>
-        <li>„Dragi prijatelji<strong>,</strong> hvala vam."</li>
-        <li>„Dođi<strong>,</strong> Ana<strong>,</strong> pomozi mi." (sredina rečenice — zarezi s obje strane)</li>
-        <li>„Što radiš<strong>,</strong> Petre?" (kraj rečenice)</li>
+        <li>„Marko<strong>,</strong> dođi ovamo!”</li>
+        <li>„Bože<strong>,</strong> pomozi mi!”</li>
+        <li>„Dragi prijatelji<strong>,</strong> hvala vam.”</li>
+        <li>„Dođi<strong>,</strong> Ana<strong>,</strong> pomozi mi.” (sredina rečenice — zarezi s obje strane)</li>
+        <li>„Što radiš<strong>,</strong> Petre?” (kraj rečenice)</li>
       </ul>
       
       <div class="ex-label-no">❌ POGREŠNO</div>
       <ul class="list-mono-int">
-        <li>„Marko dođi ovamo." (bez zareza)</li>
+        <li>„Marko dođi ovamo.” (bez zareza)</li>
       </ul>
     </div>
 
@@ -660,16 +660,16 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
     <div class="pravilo-box">
       <div class="pravilo-header">📋 Pravilo</div>
       <div class="pravilo-desc">
-        Umetnute (modalne) riječi: <strong>međutim, naime, dakle, primjerice, naprotiv, doista, doduše, naravno, vjerojatno</strong>. Odvajaju se zarezima s obje strane (kao apozicija).
+        Rečenične priloge kojima unutar rečenice dodajemo objašnjenje ili stav odvajamo zarezima. Kad prilog izravno određuje riječ, kao u „On je zaista dobar.”, ne odvajamo ga.
       </div>
       
       <div class="ex-label-ok">✅ ISPRAVNO</div>
       <ul class="list-mono-int">
-        <li>„On<strong>,</strong> međutim<strong>,</strong> nije došao."</li>
-        <li>„Marko<strong>,</strong> naime<strong>,</strong> uvijek kasni."</li>
-        <li>„Vrijeme<strong>,</strong> dakle<strong>,</strong> ističe."</li>
-        <li>„Sutra<strong>,</strong> primjerice<strong>,</strong> idem na fakultet."</li>
-        <li>„<strong>Međutim<strong>,</strong></strong> on nije došao." (na početku — samo iza)</li>
+        <li>„On<strong>,</strong> međutim<strong>,</strong> nije došao.”</li>
+        <li>„Marko<strong>,</strong> naime<strong>,</strong> uvijek kasni.”</li>
+        <li>„Vrijeme<strong>,</strong> dakle<strong>,</strong> ističe.”</li>
+        <li>„Sutra<strong>,</strong> primjerice<strong>,</strong> idem na fakultet.”</li>
+        <li>„<strong>Međutim<strong>,</strong></strong> on nije došao.” (na početku — samo iza)</li>
       </ul>
     </div>
 
@@ -679,20 +679,20 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
     <div class="pravilo-box">
       <div class="pravilo-header">📋 Pravilo</div>
       <div class="pravilo-desc">
-        Citat ili direktan govor uvodi se <strong>DVOTOČJEM</strong>, ne zarezom. Ako nakon citata slijedi „rekao je" — onda ide zarez.
+        Kada najava stoji prije navoda, završava dvotočkom. Ako cijela izjavna replika prethodi oznaci govornika, zarez stoji <strong>iza zatvorenih navodnika</strong>. Iza replike s upitnikom ili uskličnikom ne dodaje se zarez.
       </div>
       
       <div class="ex-label-ok">✅ ISPRAVNO</div>
       <ul class="list-mono-int">
-        <li>„Marko reče<strong>:</strong> „Idem kući.""</li>
-        <li>„Pitao je<strong>:</strong> „Što radiš?""</li>
-        <li>„„Idem kući<strong>,</strong>„ reče Marko." (iza citata — zarez)</li>
-        <li>„„Stani!„ povikne." (iza usklika — bez zareza)</li>
+        <li>Marko je rekao<strong>:</strong> „Idem kući.”</li>
+        <li>Ana je upitala<strong>:</strong> „Što radiš?”</li>
+        <li>„Idem kući”<strong>,</strong> reče Marko.</li>
+        <li>„Stani!” povikao je Marko. (iza uskličnika nema zareza)</li>
       </ul>
       
       <div class="ex-label-no">❌ POGREŠNO</div>
       <ul class="list-mono-int">
-        <li>„Marko reče, „Idem kući."" (zarez umjesto dvotočja)</li>
+        <li>Marko reče, „Idem kući.” (zarez umjesto dvotočke u najavi)</li>
       </ul>
     </div>
 
@@ -702,14 +702,14 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
     <div class="pravilo-box">
       <div class="pravilo-header">📋 Pravilo</div>
       <div class="pravilo-desc">
-        Kad datum stoji <strong>u sredini rečenice</strong> i slijedi suprotni veznik — zarez. Inače obično bez zareza.
+        Zarez prije suprotnog veznika pripada odnosu među surečenicama. Točka iza godine ostaje. Kad datum slijedi oznaku mjesta u nominativu, odvaja se zarezom, primjerice „Zagreb, 15. travnja 2027.”
       </div>
       
       <div class="ex-label-ok">✅ ISPRAVNO</div>
       <ul class="list-mono-int">
-        <li>„Bio sam tamo 5. ožujka 2025.<strong>,</strong> a vratio se 10. ožujka."</li>
-        <li>„Sastat ćemo se 15. svibnja u 14 sati." (bez zareza)</li>
-        <li>„Datum je 25. travnja 2026.<strong>,</strong> petak."</li>
+        <li>„Bio sam tamo 5. ožujka 2025.<strong>,</strong> a vratio se 10. ožujka.”</li>
+        <li>„Sastat ćemo se 15. svibnja u 14 sati.” (bez zareza)</li>
+        <li>„Datum je 25. travnja 2026.<strong>,</strong> petak.”</li>
       </ul>
     </div>
 
@@ -718,7 +718,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
     
     <div style="padding:14px 16px;background:rgba(224,82,82,.04);border:1px solid var(--bd);border-left:3px solid var(--red);border-radius:var(--r2);margin:14px 0">
       <div style="font-size:13px;line-height:1.6;color:var(--t2)">
-        <strong style="color:var(--red)">Najveća greška:</strong> studenti stavljaju zarez „za svaki slučaj". Suvišni zarezi su <strong>jednako loši</strong> kao izostavljeni. Pravilo sumnje: <strong>ako ne znaš zašto, izostavi.</strong>
+        <strong style="color:var(--red)">Najveća greška:</strong> studenti stavljaju zarez „za svaki slučaj”. Suvišni zarezi su <strong>jednako loši</strong> kao izostavljeni. Pravilo sumnje: <strong>ako ne znaš zašto, izostavi.</strong>
       </div>
     </div>
 
@@ -728,48 +728,48 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
         <div style="font-family:var(--mono);font-size:10px;letter-spacing:1.5px;color:var(--red);margin-bottom:6px">❌ NIKAD</div>
         <div style="font-family:var(--display);font-size:14px;font-weight:700;color:var(--t1);margin-bottom:6px">Subjekt — predikat</div>
         <div style="font-size:12px;color:var(--t2);line-height:1.6;font-family:var(--mono)">
-          „Marko<s>,</s> je došao." ❌<br>
-          „Marko je došao." ✅<br>
-          NIKAD zarez između subjekta i predikata.
+          „Marko<s>,</s> je došao.” ❌<br>
+          „Marko je došao.” ✅<br>
+          Jedan zarez bez sintaktičkog razloga ne odvaja subjekt od predikata.
         </div>
       </div>
       
       <div style="padding:14px;background:var(--ele);border:1px solid var(--bd);border-left:3px solid var(--red);border-radius:var(--r1)">
-        <div style="font-family:var(--mono);font-size:10px;letter-spacing:1.5px;color:var(--red);margin-bottom:6px">❌ NE PRIJE „I, PA, TE"</div>
+        <div style="font-family:var(--mono);font-size:10px;letter-spacing:1.5px;color:var(--red);margin-bottom:6px">OBIČNO SASTAVLJANJE</div>
         <div style="font-family:var(--display);font-size:14px;font-weight:700;color:var(--t1);margin-bottom:6px">Sastavni veznici</div>
         <div style="font-size:12px;color:var(--t2);line-height:1.6;font-family:var(--mono)">
-          „Idem kući<s>,</s> i učim." ❌<br>
-          „Idem kući i učim." ✅<br>
-          Iznimka: nabrajanje duljih cjelina.
+          „Idem kući<s>,</s> i učim.” ❌<br>
+          „Idem kući i učim.” ✅<br>
+          Ispred <em>pa</em> i <em>te</em> pišemo zarez u odnosu uzroka i posljedice.
         </div>
       </div>
       
       <div style="padding:14px;background:var(--ele);border:1px solid var(--bd);border-left:3px solid var(--red);border-radius:var(--r1)">
-        <div style="font-family:var(--mono);font-size:10px;letter-spacing:1.5px;color:var(--red);margin-bottom:6px">❌ NE PRIJE „DA"</div>
-        <div style="font-family:var(--display);font-size:14px;font-weight:700;color:var(--t1);margin-bottom:6px">„Da" iza glagola govora</div>
+        <div style="font-family:var(--mono);font-size:10px;letter-spacing:1.5px;color:var(--red);margin-bottom:6px">❌ NE PRIJE „DA”</div>
+        <div style="font-family:var(--display);font-size:14px;font-weight:700;color:var(--t1);margin-bottom:6px">„Da” iza glagola govora</div>
         <div style="font-size:12px;color:var(--t2);line-height:1.6;font-family:var(--mono)">
-          „Rekao je<s>,</s> da dolazi." ❌<br>
-          „Rekao je da dolazi." ✅<br>
-          „Da" je sastavni, ne suprotni veznik.
+          „Rekao je<s>,</s> da dolazi.” ❌<br>
+          „Rekao je da dolazi.” ✅<br>
+          „Da dolazi” zavisna je surečenica iza glavne u redovitom poretku.
         </div>
       </div>
       
       <div style="padding:14px;background:var(--ele);border:1px solid var(--bd);border-left:3px solid var(--red);border-radius:var(--r1)">
-        <div style="font-family:var(--mono);font-size:10px;letter-spacing:1.5px;color:var(--red);margin-bottom:6px">❌ NE PRIJE „JER" IZA</div>
+        <div style="font-family:var(--mono);font-size:10px;letter-spacing:1.5px;color:var(--red);margin-bottom:6px">❌ NE PRIJE „JER” IZA</div>
         <div style="font-family:var(--display);font-size:14px;font-weight:700;color:var(--t1);margin-bottom:6px">Glavna prije zavisne</div>
         <div style="font-size:12px;color:var(--t2);line-height:1.6;font-family:var(--mono)">
-          „Volim ga<s>,</s> jer je dobar." ❌<br>
-          „Volim ga jer je dobar." ✅<br>
+          „Volim ga<s>,</s> jer je dobar.” ❌<br>
+          „Volim ga jer je dobar.” ✅<br>
           (Jer NA POČETKU = zarez nakon nje.)
         </div>
       </div>
       
       <div style="padding:14px;background:var(--ele);border:1px solid var(--bd);border-left:3px solid var(--red);border-radius:var(--r1)">
-        <div style="font-family:var(--mono);font-size:10px;letter-spacing:1.5px;color:var(--red);margin-bottom:6px">❌ NE PRIJE „KAO"</div>
+        <div style="font-family:var(--mono);font-size:10px;letter-spacing:1.5px;color:var(--red);margin-bottom:6px">❌ NE PRIJE „KAO”</div>
         <div style="font-family:var(--display);font-size:14px;font-weight:700;color:var(--t1);margin-bottom:6px">Usporedba</div>
         <div style="font-size:12px;color:var(--t2);line-height:1.6;font-family:var(--mono)">
-          „Plavi<s>,</s> kao nebo." ❌<br>
-          „Plavi kao nebo." ✅<br>
+          „Plavi<s>,</s> kao nebo.” ❌<br>
+          „Plavi kao nebo.” ✅<br>
           Iznimka: umetnuta usporedba (apozicija).
         </div>
       </div>
@@ -778,9 +778,9 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
         <div style="font-family:var(--mono);font-size:10px;letter-spacing:1.5px;color:var(--red);margin-bottom:6px">❌ NE KOD KRATKIH PRILOGA</div>
         <div style="font-family:var(--display);font-size:14px;font-weight:700;color:var(--t1);margin-bottom:6px">Kratki prilozi vremena/mjesta</div>
         <div style="font-size:12px;color:var(--t2);line-height:1.6;font-family:var(--mono)">
-          „Sutra<s>,</s> idem u školu." ❌<br>
-          „Sutra idem u školu." ✅<br>
-          (Kratki prilog na početku — bez zareza.)
+          „Sutra<s>,</s> idem u školu.” ❌<br>
+          „Sutra idem u školu.” ✅<br>
+          (Priložna oznaka pripada rečenici.)
         </div>
       </div>
       
@@ -869,12 +869,12 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
       <span class="pill p-pa hchip">📏 Razlika u dužini</span>
     </div>
 
-    <div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">— Crtica vs - spojnica · razlika</div><div class="sec-line"></div></div>
+    <div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">– Crtica vs - spojnica · razlika</div><div class="sec-line"></div></div>
     
     <div class="box-int">
-      <div class="box-int-lbl">— Najveća zamka u interpunkciji</div>
+      <div class="box-int-lbl">– Najveća zamka u interpunkciji</div>
       <div class="box-int-txt">
-        <strong>Crtica „—" je dugačka</strong> (em-dash). <strong>Spojnica „-" je kratka</strong> (hyphen). Imaju RAZLIČITE funkcije: crtica za umetanje misli i dijalog, spojnica za složenice i brojeve. Razlika u DUŽINI = razlika u značenju.
+        <strong>Crtica (–)</strong> služi primjerice za označivanje raspona i uvođenje replike u tiskanom tekstu. <strong>Spojnica (-)</strong> povezuje sastavnice riječi, primjerice u <em>crno-bijeli</em> i <em>dva-tri</em>.
       </div>
     </div>
 
@@ -884,28 +884,28 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
     <div style="display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:14px 0">
       
       <div style="padding:18px;background:var(--ele);border:1px solid var(--bd);border-left:3px solid var(--gold);border-radius:var(--r2)">
-        <div class="cap-mono-gold">CRTICA „—"</div>
-        <div style="font-family:var(--display);font-size:22px;font-weight:800;color:var(--gold);margin-bottom:10px">DUGAČKA · em-dash</div>
+        <div class="cap-mono-gold">CRTICA (–)</div>
+        <div style="font-family:var(--display);font-size:22px;font-weight:800;color:var(--gold);margin-bottom:10px">CRTA S BJELINAMA</div>
         <div style="font-size:13px;color:var(--t2);line-height:1.6">
           <strong>Funkcije:</strong>
           <ul style="margin:6px 0 0;padding-left:18px;font-family:var(--mono);font-size:12px">
             <li>Umetanje misli</li>
             <li>Dijalog</li>
-            <li>Raspon (str. 10—15)</li>
+            <li>Raspon (str. 10–15, 2 – 3 dana)</li>
             <li>Dramski naglasak</li>
           </ul>
         </div>
       </div>
       
       <div style="padding:18px;background:var(--ele);border:1px solid var(--bd);border-left:3px solid var(--gold);border-radius:var(--r2)">
-        <div class="cap-mono-gold">SPOJNICA „-"</div>
+        <div class="cap-mono-gold">SPOJNICA „-”</div>
         <div style="font-family:var(--display);font-size:22px;font-weight:800;color:var(--gold);margin-bottom:10px">KRATKA · hyphen</div>
         <div style="font-size:13px;color:var(--t2);line-height:1.6">
           <strong>Funkcije:</strong>
           <ul style="margin:6px 0 0;padding-left:18px;font-family:var(--mono);font-size:12px">
             <li>Složeni pridjevi</li>
-            <li>Brojevi (2-3 dana)</li>
-            <li>Države (hrvatsko-engleski)</li>
+            <li>Približna vrijednost (dva-tri dana)</li>
+            <li>Jezični par (hrvatsko-engleski)</li>
             <li>Spajanje (gore-dolje)</li>
           </ul>
         </div>
@@ -913,8 +913,8 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
       
     </div>
 
-    <!-- CRTICA — DETALJNO -->
-    <div class="sec-hdr mt-32"><div class="sec-line"></div><div class="sec-badge">— Crtica „—" · 4 funkcije</div><div class="sec-line"></div></div>
+    <!-- CRTICA – DETALJNO -->
+    <div class="sec-hdr mt-32"><div class="sec-line"></div><div class="sec-badge">– Crtica „–” · 4 funkcije</div><div class="sec-line"></div></div>
 
     <div class="scene-grid">
       
@@ -923,18 +923,18 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
           <div class="scene-badge pill-gold-dark">1</div>
           <div class="scene-ttl">
             <div class="scene-name">UMETANJE MISLI</div>
-            <div class="scene-sub">„Marko — moj prijatelj — ..."</div>
+            <div class="scene-sub">„Marko – moj prijatelj – ...”</div>
           </div>
           <div class="scene-arrow">▾</div>
         </div>
         <div class="scene-body">
-          <p>Crtica jača od zareza za umetanje pojašnjenja:</p>
+          <p>U stilskom oblikovanju teksta crticama se može izrazito izdvojiti umetak.</p>
           <ul>
-            <li>„Marko — moj najbolji prijatelj — došao je."</li>
-            <li>„Knjiga — koju sam čitao prošle godine — bila je odlična."</li>
-            <li>„Hrvatski jezik — službeni od 2013. — ima ISO kod hrv."</li>
+            <li>„Marko – moj najbolji prijatelj – došao je.”</li>
+            <li>„Knjiga – koju sam čitao prošle godine – bila je odlična.”</li>
+            <li>„Doći ću – obećao sam ti – čim završim posao.”</li>
           </ul>
-          <p><strong>Razlika od zareza:</strong> crtica je „jača", izdvaja jače.</p>
+          <p>Za obično naknadno objašnjenje služe zarezi. Crtica ističe stanku.</p>
         </div>
       </div>
 
@@ -943,18 +943,18 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
           <div class="scene-badge pill-gold-dark">2</div>
           <div class="scene-ttl">
             <div class="scene-name">DIJALOG</div>
-            <div class="scene-sub">— Što radiš? — Učim.</div>
+            <div class="scene-sub">– Što radiš? <br>– Učim.</div>
           </div>
           <div class="scene-arrow">▾</div>
         </div>
         <div class="scene-body">
           <p>U dijalogu, crtica označava promjenu govornika:</p>
           <ul>
-            <li>„— Što radiš? — pitao je Marko."</li>
-            <li>„— Učim — odgovori Ana."</li>
-            <li>„— Ne mogu sad. — Zašto? — Idem na sastanak."</li>
+            <li>– Što radiš? – pitao je Marko.</li>
+            <li>– Učim. – odgovorila je Ana.</li>
+            <li>– Ne mogu sad.<br>– Zašto?<br>– Idem na sastanak.</li>
           </ul>
-          <p><strong>Pravilo:</strong> crtica + razmak na početku reda. Alternativa za navodnike kod direktnog govora.</p>
+          <p>U tisku svaka nova replika počinje crticom i bjelinom. Hrvatski pravopis za rukopis propisuje navodnike.</p>
         </div>
       </div>
 
@@ -963,19 +963,19 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
           <div class="scene-badge pill-gold-dark">3</div>
           <div class="scene-ttl">
             <div class="scene-name">RASPON</div>
-            <div class="scene-sub">str. 10—15, 1990—2000.</div>
+            <div class="scene-sub">str. 10–15, 1990. – 2000.</div>
           </div>
           <div class="scene-arrow">▾</div>
         </div>
         <div class="scene-body">
-          <p>Crtica označava raspon (od—do):</p>
+          <p>Crtica označuje raspon od jedne vrijednosti do druge.</p>
           <ul>
-            <li>„str. 10—15"</li>
-            <li>„1990—2000."</li>
-            <li>„Zagreb—Split (autocesta)"</li>
-            <li>„18—24 godine"</li>
+            <li>str. 10–15</li>
+            <li>održano 1990. – 2000.</li>
+            <li>autocesta Zagreb – Split</li>
+            <li>18 – 24 godine</li>
           </ul>
-          <p><strong>Bez razmaka:</strong> 10—15, ne 10 — 15. (Iznimka: spojnica — bez razmaka uvijek: 10-15.)</p>
+          <p>Crtica u rasponu ima bjeline. <strong>U bibliografskom podatku za raspon stranica</strong> piše se bez bjelina, kao u <em>str. 10–15</em>.</p>
         </div>
       </div>
 
@@ -984,16 +984,16 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
           <div class="scene-badge pill-gold-dark">4</div>
           <div class="scene-ttl">
             <div class="scene-name">DRAMSKI NAGLASAK</div>
-            <div class="scene-sub">„I onda — tišina."</div>
+            <div class="scene-sub">„I onda – tišina.”</div>
           </div>
           <div class="scene-arrow">▾</div>
         </div>
         <div class="scene-body">
-          <p>U književnosti, crtica može označavati pauzu, suspense:</p>
+          <p>U književnosti crtica može istaknuti stanku u rečenici.</p>
           <ul>
-            <li>„I onda — tišina."</li>
-            <li>„Pričekaj — što se dogodilo?"</li>
-            <li>„Bilo je očito — nemam izbora."</li>
+            <li>„I onda – tišina.”</li>
+            <li>„Pričekaj – što se dogodilo?”</li>
+            <li>„Bilo je očito – nemam izbora.”</li>
           </ul>
           <p><strong>Stilska upotreba:</strong> ne pretjerati u službenom tekstu.</p>
         </div>
@@ -1001,8 +1001,8 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
 
     </div>
 
-    <!-- SPOJNICA — DETALJNO -->
-    <div class="sec-hdr mt-32"><div class="sec-line"></div><div class="sec-badge">- Spojnica „-" · 4 funkcije</div><div class="sec-line"></div></div>
+    <!-- SPOJNICA – DETALJNO -->
+    <div class="sec-hdr mt-32"><div class="sec-line"></div><div class="sec-badge">- Spojnica „-” · 4 funkcije</div><div class="sec-line"></div></div>
 
     <div class="scene-grid">
       
@@ -1018,10 +1018,10 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
         <div class="scene-body">
           <p>Boje, smjerovi, opisni pridjevi sa SPOJNICOM:</p>
           <ul>
-            <li>„crno-bijeli, plavo-zeleni, srebrno-zlatni"</li>
-            <li>„crveno-bijelo-plavi" (više boja)</li>
+            <li>crno-bijeli, plavo-zeleni, srebrno-zlatni</li>
+            <li>„crveno-bijelo-plavi” (više boja)</li>
           </ul>
-          <p><strong>Razlika</strong>: bez spojnice = jedna riječ („tamnoplavi"); sa spojnicom = dvije ravnopravne („tamno-plavi" — različite nijanse).</p>
+          <p><strong>Jedna nijansa</strong> piše se zajedno, primjerice <em>tamnoplavi</em>. <strong>Zasebne boje</strong> u zajedničkom pridjevu mogu se povezati spojnicom, primjerice <em>plavo-zeleni</em>.</p>
         </div>
       </div>
 
@@ -1037,9 +1037,9 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
         <div class="scene-body">
           <p>Suprotnosti i smjerovi sa spojnicom:</p>
           <ul>
-            <li>„gore-dolje, lijevo-desno, naprijed-natrag"</li>
-            <li>„sjeverno-južno, istočno-zapadno"</li>
-            <li>„malo-pomalo, jučer-danas"</li>
+            <li>„gore-dolje, lijevo-desno, naprijed-natrag”</li>
+            <li>amo-tamo, manje-više</li>
+            <li>hoćeš-nećeš, kakav-takav</li>
           </ul>
         </div>
       </div>
@@ -1056,10 +1056,10 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
         <div class="scene-body">
           <p>Složeni pridjevi za odnose između država/jezika:</p>
           <ul>
-            <li>„hrvatsko-engleski rječnik"</li>
-            <li>„srpsko-hrvatski (politički termin)"</li>
-            <li>„francusko-njemački sporazum"</li>
-            <li>„angloamerička književnost" (bez spojnice — JEDNA riječ, asimilirano)</li>
+            <li>„hrvatsko-engleski rječnik”</li>
+            <li>englesko-njemačko-hrvatski rječnik</li>
+            <li>„francusko-njemački sporazum”</li>
+            <li>„angloamerička književnost” (bez spojnice – JEDNA riječ, asimilirano)</li>
           </ul>
         </div>
       </div>
@@ -1068,18 +1068,18 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
         <div class="scene-head">
           <div class="scene-badge pill-gold-dark">4</div>
           <div class="scene-ttl">
-            <div class="scene-name">BROJEVI · RASPONI</div>
-            <div class="scene-sub">2-3 dana, 5-6 metara</div>
+            <div class="scene-name">PRIBLIŽNA VRIJEDNOST</div>
+            <div class="scene-sub">dva-tri dana, pet-šest metara</div>
           </div>
           <div class="scene-arrow">▾</div>
         </div>
         <div class="scene-body">
-          <p>Manji rasponi (alternativa crtici):</p>
+          <p>Približan broj ispisan riječima može se povezati spojnicom.</p>
           <ul>
-            <li>„2-3 dana, 5-6 metara, 10-15 minuta"</li>
-            <li>„str. 10-15" (alternativa: str. 10—15)</li>
+            <li>dva-tri dana, pet-šest metara, sat-dva</li>
+            <li>Brojčani raspon: 2 – 3 dana, 5 – 6 metara.</li>
           </ul>
-          <p><strong>Praksa:</strong> u tipkanom tekstu spojnica se češće koristi (jer je em-dash teško utipkati).</p>
+          <p>Uz višerječnu sastavnicu upotrebljava se crtica, kao u <em>pola sata – sat</em>.</p>
         </div>
       </div>
 
@@ -1090,7 +1090,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
     
     <div style="padding:14px 16px;background:rgba(74,144,217,.04);border:1px solid var(--bd);border-left:3px solid var(--blue);border-radius:var(--r2);margin:14px 0">
       <div style="font-size:13px;line-height:1.6;color:var(--t2)">
-        <strong style="color:var(--blue)">Razlika u dužini = razlika u značenju.</strong> Vježbaj refleks za odabir ispravnog znaka.
+        <strong style="color:var(--blue)">Provjeri vrstu odnosa i bjeline.</strong>
       </div>
     </div>
 
@@ -1115,34 +1115,34 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
     <div class="box-int">
       <div class="box-int-lbl">„ Hrvatski standard</div>
       <div class="box-int-txt">
-        Hrvatski navodnici su <strong>„dolje gore"</strong> oblik (DOLJE otvaraju, GORE zatvaraju). Engleski "..." nisu hrvatski standard. Drugotni navodnici su <strong>'jednostruki'</strong> — za citat unutar citata.
+        Hrvatski pravopis navodi parove <strong>„…”</strong> i <strong>»…«</strong>. Navod unutar navoda označujemo <strong>polunavodnicima ‘…’</strong>.
       </div>
     </div>
 
     <!-- HRVATSKI vs ENGLESKI -->
-    <div class="sec-hdr" style="margin-top:24px"><div class="sec-line"></div><div class="sec-badge">📊 Hrvatski vs engleski navodnici</div><div class="sec-line"></div></div>
+    <div class="sec-hdr" style="margin-top:24px"><div class="sec-line"></div><div class="sec-badge">Dva oblika hrvatskih navodnika</div><div class="sec-line"></div></div>
 
     <div style="display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:14px 0">
       
       <div style="padding:18px;background:var(--ele);border:1px solid var(--bd);border-left:3px solid var(--green);border-radius:var(--r2)">
         <div style="font-family:var(--mono);font-size:10px;letter-spacing:2px;color:var(--green);margin-bottom:6px">✅ HRVATSKI STANDARD</div>
-        <div style="font-family:var(--display);font-size:32px;font-weight:800;color:var(--green);margin-bottom:10px">„..."</div>
+        <div style="font-family:var(--display);font-size:32px;font-weight:800;color:var(--green);margin-bottom:10px">„…”</div>
         <div style="font-size:13px;color:var(--t2);line-height:1.6;font-family:var(--mono)">
           <strong>Otvarajući:</strong> „<br>
-          <strong>Zatvarajući:</strong> "<br>
+          <strong>Zatvarajući:</strong> ”<br>
           <strong>Pozicija:</strong> dolje + gore<br><br>
-          „Idem kući.„, „Glembajevi"
+          „Idem kući.”, „Gospoda Glembajevi”
         </div>
       </div>
       
       <div style="padding:18px;background:var(--ele);border:1px solid var(--bd);border-left:3px solid var(--red);border-radius:var(--r2)">
-        <div style="font-family:var(--mono);font-size:10px;letter-spacing:2px;color:var(--red);margin-bottom:6px">❌ ENGLESKI (NIJE HRVATSKI)</div>
-        <div style="font-family:var(--display);font-size:32px;font-weight:800;color:var(--red);margin-bottom:10px">"..."</div>
+        <div style="font-family:var(--mono);font-size:10px;letter-spacing:2px;color:var(--red);margin-bottom:6px">DRUGI STANDARDNI OBLIK</div>
+        <div style="font-family:var(--display);font-size:32px;font-weight:800;color:var(--red);margin-bottom:10px">»…«</div>
         <div style="font-size:13px;color:var(--t2);line-height:1.6;font-family:var(--mono)">
-          <strong>Otvarajući:</strong> "<br>
-          <strong>Zatvarajući:</strong> "<br>
-          <strong>Pozicija:</strong> oba gore<br><br>
-          NE: „Idem kući.", „Glembajevi"
+          <strong>Otvarajući:</strong> »<br>
+          <strong>Zatvarajući:</strong> «<br>
+          <strong>Smjer:</strong> šiljci prema navodu<br><br>
+          »Idem kući.«, »Gospoda Glembajevi«
         </div>
       </div>
       
@@ -1158,19 +1158,19 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
           <div class="scene-badge pill-gold-dark">1</div>
           <div class="scene-ttl">
             <div class="scene-name">DIREKTAN GOVOR · CITATI</div>
-            <div class="scene-sub">„Idem kući", reče Marko.</div>
+            <div class="scene-sub">„Idem kući”, reče Marko.</div>
           </div>
           <div class="scene-arrow">▾</div>
         </div>
         <div class="scene-body">
-          <p>Citati i direktan govor — uvodi se DVOTOČJEM:</p>
+          <p>Dvotočka uvodi izravnu repliku nakon najave govornika.</p>
           <ul>
-            <li>„Marko reče: „Idem kući.""</li>
-            <li>„Pitao je: „Što radiš?""</li>
-            <li>„„Stani!„ povikne." (na početku, bez dvotočja)</li>
-            <li>„Knjiga kaže: „Vrijeme je relativno.""</li>
+            <li>Marko reče: „Idem kući.”</li>
+            <li>Pitao je: „Što radiš?”</li>
+            <li>„Stani!” povikao je. (bez zareza iza uskličnika)</li>
+            <li>„Dobro sam”, rekao je. (zarez iza zatvorenih navodnika)</li>
           </ul>
-          <p><strong>Iza citata + glagol</strong>: zarez UNUTAR navodnika: „„Idem<strong>,</strong>„ reče."</p>
+          <p>U <strong>prekinutoj replici</strong> zarez koji pripada samoj replici ostaje unutar navodnika. „Dobro sam, majko,” rekao je, „iako to nitko ne vidi.”</p>
         </div>
       </div>
 
@@ -1179,19 +1179,19 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
           <div class="scene-badge pill-gold-dark">2</div>
           <div class="scene-ttl">
             <div class="scene-name">NASLOVI</div>
-            <div class="scene-sub">„Glembajevi", „Judita"</div>
+            <div class="scene-sub">„Gospoda Glembajevi”, „Judita”</div>
           </div>
           <div class="scene-arrow">▾</div>
         </div>
         <div class="scene-body">
           <p>Naslovi knjiga, filmova, pjesama, časopisa:</p>
           <ul>
-            <li>„„Smrt Smail-age Čengića" — Mažuranić."</li>
-            <li>„Roman „Glembajevi" napisao je Krleža."</li>
-            <li>„Časopis „Forum" izlazi mjesečno."</li>
-            <li>„„Hrvatska enciklopedija" je opsežno djelo."</li>
+            <li>„Smrt Smail-age Čengića” djelo je Ivana Mažuranića.</li>
+            <li>Dramu „Gospoda Glembajevi” napisao je Krleža.</li>
+            <li>U časopisu „Forum” objavljen je ogled.</li>
+            <li>„Hrvatska enciklopedija” opsežno je djelo.</li>
           </ul>
-          <p><strong>Iznimka:</strong> u literarnim tekstovima naslov može biti i kosivim (italic) — bez navodnika.</p>
+          <p>U tiskanome tekstu naslov se može istaknuti i kurzivom.</p>
         </div>
       </div>
 
@@ -1200,16 +1200,16 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
           <div class="scene-badge pill-gold-dark">3</div>
           <div class="scene-ttl">
             <div class="scene-name">IRONIJA · SARKAZAM</div>
-            <div class="scene-sub">„genije" (sarkazam)</div>
+            <div class="scene-sub">„genij” (ironično)</div>
           </div>
           <div class="scene-arrow">▾</div>
         </div>
         <div class="scene-body">
           <p>Navodnici označavaju ironiju ili rezerve prema riječi:</p>
           <ul>
-            <li>„On je pravi „genije" matematike." (sarkazam)</li>
-            <li>„Naš „prijatelj" nas je izdao."</li>
-            <li>„Tzv. „eksperti" tvrde drugačije."</li>
+            <li>On je pravi „genij” za brojeve.</li>
+            <li>Naš „prijatelj” nas je izdao.</li>
+            <li>Ti „stručnjaci” nisu znali osnove.</li>
           </ul>
           <p><strong>Pažljivo:</strong> ne pretjerati u službenom tekstu.</p>
         </div>
@@ -1220,18 +1220,18 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
           <div class="scene-badge pill-gold-dark">4</div>
           <div class="scene-ttl">
             <div class="scene-name">CITAT UNUTAR CITATA</div>
-            <div class="scene-sub">'jednostruki' navodnici</div>
+            <div class="scene-sub">Polunavodnici ‘…’</div>
           </div>
           <div class="scene-arrow">▾</div>
         </div>
         <div class="scene-body">
-          <p>Kad citat sadrži drugi citat — koriste se <strong>jednostruki</strong> ('...'):</p>
+          <p>Naslov ili drugi navod unutar navoda označuje se polunavodnicima.</p>
           <ul>
-            <li>„Marko reče: „Pitao me je: 'Idem li?' i nisam znao odgovoriti.""</li>
-            <li>„Naslov rada: „Analiza pjesme 'More' Antuna Branka Šimića"."</li>
-            <li>„Učitelj kaže: „Ovo je termin 'jat refleksi'.""</li>
+            <li>Rekao je: „Pitala me: ‘Hoćeš li doći?’ i nisam znao što odgovoriti.”</li>
+            <li>Rekla je: „Pročitala sam ‘Priče iz davnine’.”</li>
+            <li>Zavičaj znači ‘rodni kraj’. (izvan navoda polunavodnici označuju i značenje riječi)</li>
           </ul>
-          <p><strong>Pravilo:</strong> vanjski = dvostruki („..."), unutarnji = jednostruki ('...').</p>
+          <p>Unutar navodnika i polunavodnika nema bjelina uz tekst.</p>
         </div>
       </div>
 
@@ -1242,7 +1242,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
     
     <div style="padding:14px 16px;background:rgba(74,144,217,.04);border:1px solid var(--bd);border-left:3px solid var(--blue);border-radius:var(--r2);margin:14px 0">
       <div style="font-size:13px;line-height:1.6;color:var(--t2)">
-        <strong style="color:var(--blue)">Hrvatski navodnici „..." — uvijek dolje gore.</strong> Vježbaj prepoznavanje engleskih navodnika kao greški.
+        <strong style="color:var(--blue)">Prati pripadnost znakova.</strong> Razlikuj znak kojim završava replika od znaka kojim je povezujemo s pripovjedačevim riječima.
       </div>
     </div>
 
@@ -1283,10 +1283,10 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
           </tr>
         </thead>
         <tbody>
-          <tr class="tbl-row-bd"><td class="tbl-cell-bold" style="font-size:18px;color:var(--gold)">.</td><td class="tbl-cell-bold">Tvrdnja, izjava</td><td class="tbl-cell">„Idem kući."</td></tr>
-          <tr class="tbl-row-bd"><td class="tbl-cell-bold" style="font-size:18px;color:var(--gold)">?</td><td class="tbl-cell-bold">Pitanje</td><td class="tbl-cell">„Što radiš?"</td></tr>
-          <tr class="tbl-row-bd"><td class="tbl-cell-bold" style="font-size:18px;color:var(--gold)">!</td><td class="tbl-cell-bold">Usklik, naredba</td><td class="tbl-cell">„Bravo!„, „Dođi!"</td></tr>
-          <tr><td class="tbl-cell-bold" style="font-size:18px;color:var(--gold)">…</td><td class="tbl-cell-bold">Nedovršena misao, izostavljanje</td><td class="tbl-cell">„Mislim..."</td></tr>
+          <tr class="tbl-row-bd"><td class="tbl-cell-bold" style="font-size:18px;color:var(--gold)">.</td><td class="tbl-cell-bold">Tvrdnja, izjava</td><td class="tbl-cell">„Idem kući.”</td></tr>
+          <tr class="tbl-row-bd"><td class="tbl-cell-bold" style="font-size:18px;color:var(--gold)">?</td><td class="tbl-cell-bold">Pitanje</td><td class="tbl-cell">„Što radiš?”</td></tr>
+          <tr class="tbl-row-bd"><td class="tbl-cell-bold" style="font-size:18px;color:var(--gold)">!</td><td class="tbl-cell-bold">Usklik, naredba</td><td class="tbl-cell">„Bravo!”, „Dođi!”</td></tr>
+          <tr><td class="tbl-cell-bold" style="font-size:18px;color:var(--gold)">…</td><td class="tbl-cell-bold">Nedovršena misao, izostavljanje</td><td class="tbl-cell">„Mislim...”</td></tr>
         </tbody>
       </table>
     </div>
@@ -1308,9 +1308,9 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
         <div class="scene-body">
           <p>Točka označava kraj IZJAVNE rečenice:</p>
           <ul>
-            <li>„Marko je došao."</li>
-            <li>„Hrvatska je u EU od 2013."</li>
-            <li>„Jučer sam učio."</li>
+            <li>„Marko je došao.”</li>
+            <li>„Hrvatska je u EU od 2013.”</li>
+            <li>„Jučer sam učio.”</li>
           </ul>
         </div>
       </div>
@@ -1325,13 +1325,13 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
           <div class="scene-arrow">▾</div>
         </div>
         <div class="scene-body">
-          <p>Točka iza skraćenica:</p>
+          <p>Točka iza većine kratica:</p>
           <ul>
-            <li>„g., gđa, dr., prof., npr., itd., tj., br., str."</li>
-            <li>„pr. Kr." (s razmakom)</li>
-            <li>„n. e." (nove ere)</li>
+            <li>„g., gđa, dr., prof., npr., itd., tj., br., str.”</li>
+            <li>„pr. Kr.” (s razmakom)</li>
+            <li>„n. e.” (nove ere)</li>
           </ul>
-          <p><strong>Iznimka — akronimi:</strong> HAZU, INA, EU, NATO — BEZ točaka.</p>
+          <p><strong>Pokrate:</strong> HAZU, INA, EU i NATO pišu se bez točaka.</p>
         </div>
       </div>
 
@@ -1345,12 +1345,12 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
           <div class="scene-arrow">▾</div>
         </div>
         <div class="scene-body">
-          <p>Iza rednih brojeva — UVIJEK točka:</p>
+          <p>Točka iza rednih brojeva zapisanih brojkama:</p>
           <ul>
-            <li>„25. travnja 2026." (datum)</li>
-            <li>„19. stoljeće, XX. stoljeće"</li>
-            <li>„1. mjesto, 2. razred"</li>
-            <li>„str. 10., poglavlje 5."</li>
+            <li>„25. travnja 2026.” (datum)</li>
+            <li>„19. stoljeće, XX. stoljeće”</li>
+            <li>„1. mjesto, 2. razred”</li>
+            <li>čl. 10. Ustava</li>
           </ul>
         </div>
       </div>
@@ -1368,7 +1368,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
           <p>U BROJEVIMA:</p>
           <ul>
             <li><strong>Decimalna oznaka</strong>: ZAREZ (3,14), NE točka.</li>
-            <li><strong>Tisuće</strong>: razmak (1 250 000) ili točka (1.250.000).</li>
+            <li><strong>Tisuće:</strong> bjelina od pet znamenaka naviše, primjerice 1 250 000. Točka je dopuštena u financijskom poslovanju.</li>
             <li>U engleskom: obrnuto (3.14 / 1,250,000).</li>
           </ul>
         </div>
@@ -1387,12 +1387,12 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
         <div style="font-size:13px;color:var(--t2);line-height:1.6">
           <strong>Direktna pitanja:</strong>
           <ul style="margin:6px 0 0;padding-left:18px;font-family:var(--mono);font-size:12px">
-            <li>„Što radiš?"</li>
-            <li>„Kad dolaziš?"</li>
-            <li>„Zašto si tužan?"</li>
-            <li>„Ozbiljno?" (kratko)</li>
+            <li>„Što radiš?”</li>
+            <li>„Kad dolaziš?”</li>
+            <li>„Zašto si tužan?”</li>
+            <li>„Ozbiljno?” (kratko)</li>
           </ul>
-          <strong>NE u indirektnim:</strong> „Pitao je što radim." (bez ?).
+          <strong>NE u indirektnim:</strong> „Pitao je što radim.” (bez ?).
         </div>
       </div>
       
@@ -1400,14 +1400,14 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
         <div class="cap-mono-gold">❗ USKLIČNIK</div>
         <div style="font-family:var(--display);font-size:14px;font-weight:700;color:var(--gold);margin-bottom:10px">Uskliči, naredbe</div>
         <div style="font-size:13px;color:var(--t2);line-height:1.6">
-          <strong>Usklici, naredbe:</strong>
+          <strong>Usklici i naglašene zapovijedi:</strong>
           <ul style="margin:6px 0 0;padding-left:18px;font-family:var(--mono);font-size:12px">
-            <li>„Bravo!„, „Sjajno!"</li>
-            <li>„Dođi ovamo!"</li>
-            <li>„Stani!"</li>
-            <li>„O, kako lijepo!"</li>
+            <li>„Bravo!”, „Sjajno!”</li>
+            <li>„Dođi ovamo!”</li>
+            <li>„Stani!”</li>
+            <li>„O, kako lijepo!”</li>
           </ul>
-          <strong>Pažljivo:</strong> ne pretjerati. Više od 1 uskličnika je amaterski.
+          <strong>Posebno isticanje:</strong> hrvatski pravopis dopušta tri uskličnika za čuđenje, isticanje ili upozorenje. Primjer je „Nakon toliko učenja pao je na ispitu!!!”
         </div>
       </div>
       
@@ -1419,12 +1419,12 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
     <div class="pravilo-box">
       <div class="pravilo-header">📋 3 funkcije trotočja</div>
       <div style="font-size:13px;color:var(--t2);line-height:1.6">
-        <strong>1. Nedovršena misao:</strong> „Mislim... ne znam što reći."<br>
-        <strong>2. Izostavljanje teksta:</strong> „Tekst je pisan u stilu… (slijede primjeri)."<br>
-        <strong>3. Suspense / pauza u književnosti:</strong> „I onda… tišina."
+        <strong>1. Nedovršena misao:</strong> „Mislim... ne znam što reći.”<br>
+        <strong>2. Izostavljanje teksta:</strong> „Tekst je pisan u stilu… (slijede primjeri).”<br>
+        <strong>3. Suspense / pauza u književnosti:</strong> „I onda… tišina.”
       </div>
       <div style="margin-top:14px;padding-top:14px;border-top:1px solid var(--bd);font-size:12px;color:var(--t3);font-family:var(--mono)">
-        <strong>VAŽNO:</strong> trotočje je 3 točke (…), ne 4-5. Bez razmaka prije („Mislim...„, ne „Mislim ...").
+        <strong>Trotočka</strong> ima tri točke i piše se uz prethodnu riječ bez bjeline. Primjer je „Mislim…”
       </div>
     </div>
 
@@ -1433,7 +1433,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
     
     <div style="padding:14px 16px;background:rgba(74,144,217,.04);border:1px solid var(--bd);border-left:3px solid var(--blue);border-radius:var(--r2);margin:14px 0">
       <div style="font-size:13px;line-height:1.6;color:var(--t2)">
-        <strong style="color:var(--blue)">Završni znakovi su jednostavni</strong> ali suvišni uskličnici i krivo trotočje rade utisak nemarnog teksta.
+        <strong style="color:var(--blue)">Odredi namjeru rečenice.</strong> Razlikuj izjavu, pitanje, usklik i prekinutu misao.
       </div>
     </div>
 
@@ -1441,7 +1441,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
 
     <div class="nav-row" style="margin-top:32px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap">
       <button type="button" class="nb-btn" onclick="sw(3)">← Navodnici</button>
-      <button type="button" class="nb-btn primary" onclick="sw(5)">Točka-zarez · dvotočje →</button>
+      <button type="button" class="nb-btn primary" onclick="sw(5)">Točka sa zarezom · dvotočje →</button>
     </div>
   
   </div><!-- /l4 -->
@@ -1449,17 +1449,17 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
   <div class="layer" id="l5" role="tabpanel" tabindex="0">
 
     <div class="tags">
-      <span class="pill p-pa hchip">; Točka-zarez</span>
+      <span class="pill p-pa hchip">; Točka sa zarezom</span>
       <span class="pill p-br hchip">: Dvotočje</span>
       <span class="pill p-pa hchip">📊 Hijerarhija</span>
     </div>
 
-    <div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">; : Točka-zarez i dvotočje · pregled</div><div class="sec-line"></div></div>
+    <div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">; : Točka sa zarezom i dvotočje · pregled</div><div class="sec-line"></div></div>
     
     <div class="box-int">
       <div class="box-int-lbl">; : Najmanje vježbani znakovi</div>
       <div class="box-int-txt">
-        Točka-zarez (;) i dvotočje (:) su <strong>najmanje vježbani</strong> znakovi. Točka-zarez je <strong>jača od zareza, slabija od točke</strong> — odvaja srodne, ali samostalne dijelove. Dvotočje uvodi <strong>pojašnjenje, popis ili citat</strong>.
+        Točka sa zarezom (;) označuje razdvajanje jače od zareza i slabije od točke. Dvotočka (:) uvodi objašnjenje, popis ili navod u upravnom govoru.
       </div>
     </div>
 
@@ -1505,7 +1505,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
     </div>
 
     <!-- TOČKA-ZAREZ DETALJNO -->
-    <div class="sec-hdr mt-32"><div class="sec-line"></div><div class="sec-badge">; Točka-zarez · 3 funkcije</div><div class="sec-line"></div></div>
+    <div class="sec-hdr mt-32"><div class="sec-line"></div><div class="sec-badge">; Točka sa zarezom · 3 funkcije</div><div class="sec-line"></div></div>
 
     <div class="scene-grid">
       
@@ -1521,11 +1521,11 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
         <div class="scene-body">
           <p>Spaja dvije nezavisne rečenice koje su <strong>tematski povezane</strong>:</p>
           <ul>
-            <li>„Volim ga; nije savršen, ali je moj."</li>
-            <li>„Vrijeme je ograničeno; iskoristi ga."</li>
-            <li>„Učio sam cijelu noć; prošao sam ispit."</li>
+            <li>„Volim ga; nije savršen, ali je moj.”</li>
+            <li>„Vrijeme je ograničeno; iskoristi ga.”</li>
+            <li>„Učio sam cijelu noć; prošao sam ispit.”</li>
           </ul>
-          <p><strong>Razlika od točke:</strong> točka-zarez naglašava VEZU; točka razdvaja potpuno.</p>
+          <p><strong>Razlika od točke:</strong> točka sa zarezom naglašava VEZU; točka razdvaja potpuno.</p>
         </div>
       </div>
 
@@ -1541,8 +1541,8 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
         <div class="scene-body">
           <p>Kad popis sadrži ZAREZE unutar elemenata — koristi točku-zarez:</p>
           <ul>
-            <li>„Posjetio sam: Zagreb, glavni grad RH; Split, drugi po veličini; Rijeku, lučki grad."</li>
-            <li>„Studije: Filozofski fakultet, Zagreb; FER, Zagreb; Ekonomski, Split."</li>
+            <li>Posjetio sam sljedeće gradove: Zagreb, glavni grad Hrvatske; Split, grad pod Marjanom; Rijeku, lučki grad.</li>
+            <li>Dnevne temperature bile su: 36,7 °C; 37,2 °C; 38,2 °C.</li>
           </ul>
         </div>
       </div>
@@ -1559,8 +1559,8 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
         <div class="scene-body">
           <p>Kad želimo naglasiti SUPROTNOST između cjelina:</p>
           <ul>
-            <li>„Mladi sanjaju o budućnosti; stariji vide prošlost."</li>
-            <li>„Knjige uče; iskustvo formira."</li>
+            <li>„Mladi sanjaju o budućnosti; stariji vide prošlost.”</li>
+            <li>„Knjige uče; iskustvo formira.”</li>
           </ul>
           <p>Češće u književnom i akademskom stilu.</p>
         </div>
@@ -1585,9 +1585,9 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
         <div class="scene-body">
           <p>Uvod u pojašnjenje glavne tvrdnje:</p>
           <ul>
-            <li>„Razlog je jasan: nema vremena."</li>
-            <li>„Postoji jedno pravilo: budi iskren."</li>
-            <li>„Imam jedan zahtjev: stigni na vrijeme."</li>
+            <li>„Razlog je jasan: nema vremena.”</li>
+            <li>„Postoji jedno pravilo: budi iskren.”</li>
+            <li>„Imam jedan zahtjev: stigni na vrijeme.”</li>
           </ul>
         </div>
       </div>
@@ -1597,16 +1597,16 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
           <div class="scene-badge pill-gold-dark">2</div>
           <div class="scene-ttl">
             <div class="scene-name">POPIS · NABRAJANJE</div>
-            <div class="scene-sub">Donijeti: kruh, jaja, mlijeko.</div>
+            <div class="scene-sub">Donijeti sljedeće namirnice: kruh, jaja i mlijeko.</div>
           </div>
           <div class="scene-arrow">▾</div>
         </div>
         <div class="scene-body">
           <p>Uvod u popis ili nabrajanje:</p>
           <ul>
-            <li>„Donijeti: kruh, jaja, mlijeko."</li>
-            <li>„Predmeti: hrvatski, matematika, fizika."</li>
-            <li>„Pravila su sljedeća: bez vrijeđanja, bez kašnjenja, bez izgovora."</li>
+            <li>Donijeti sljedeće namirnice: kruh, jaja i mlijeko.</li>
+            <li>„Predmeti: hrvatski, matematika, fizika.”</li>
+            <li>„Pravila su sljedeća: bez vrijeđanja, bez kašnjenja, bez izgovora.”</li>
           </ul>
         </div>
       </div>
@@ -1616,18 +1616,18 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
           <div class="scene-badge pill-gold-dark">3</div>
           <div class="scene-ttl">
             <div class="scene-name">DIREKTAN GOVOR ⭐</div>
-            <div class="scene-sub">Marko reče: „Idem."</div>
+            <div class="scene-sub">Marko reče: „Idem.”</div>
           </div>
           <div class="scene-arrow">▾</div>
         </div>
         <div class="scene-body">
-          <p>UVIJEK dvotočje prije citata, nikad zarez:</p>
+          <p>U upravnom govoru dvotočka povezuje najavu i navod.</p>
           <ul>
-            <li>„Marko reče: „Idem kući.""</li>
-            <li>„Pitao je: „Što radiš?""</li>
-            <li>„Učitelj kaže: „Vrijeme je za ispit.""</li>
+            <li>Marko reče: „Idem kući.”</li>
+            <li>Pitao je: „Što radiš?”</li>
+            <li>Učitelj kaže: „Vrijeme je za ispit.”</li>
           </ul>
-          <p><strong>NCVVO TOP zamka:</strong> mnogi pišu zarez umjesto dvotočja.</p>
+          <p>U običnom nizu istovrsnih rečeničnih dijelova ne treba dvotočka. Primjer je „Donijeti kruh, jaja i mlijeko.”</p>
         </div>
       </div>
 
@@ -1680,7 +1680,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
     </div>
 
     <div class="nav-row" style="margin-top:32px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap">
-      <button type="button" class="nb-btn" onclick="sw(5)">← Točka-zarez · dvotočje</button>
+      <button type="button" class="nb-btn" onclick="sw(5)">← Točka sa zarezom · dvotočje</button>
       <button type="button" class="nb-btn primary" onclick="sw(7)">📚 Pojmovnik + cheat sheet →</button>
     </div>
   
@@ -1714,7 +1714,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
         <button type="button" class="pojm-filter" onclick="pojmFilter2('crtica', this)" style="padding:6px 12px;font-family:var(--mono);font-size:10px;font-weight:700;letter-spacing:.8px;text-transform:uppercase;border-radius:20px;cursor:pointer;border:1px solid var(--bd);background:transparent;color:var(--t3)">Crtica/spojnica</button>
         <button type="button" class="pojm-filter" onclick="pojmFilter2('navod', this)" style="padding:6px 12px;font-family:var(--mono);font-size:10px;font-weight:700;letter-spacing:.8px;text-transform:uppercase;border-radius:20px;cursor:pointer;border:1px solid var(--bd);background:transparent;color:var(--t3)">Navodnici</button>
         <button type="button" class="pojm-filter" onclick="pojmFilter2('zavrs', this)" style="padding:6px 12px;font-family:var(--mono);font-size:10px;font-weight:700;letter-spacing:.8px;text-transform:uppercase;border-radius:20px;cursor:pointer;border:1px solid var(--bd);background:transparent;color:var(--t3)">Završni znakovi</button>
-        <button type="button" class="pojm-filter" onclick="pojmFilter2('tdvo', this)" style="padding:6px 12px;font-family:var(--mono);font-size:10px;font-weight:700;letter-spacing:.8px;text-transform:uppercase;border-radius:20px;cursor:pointer;border:1px solid var(--bd);background:transparent;color:var(--t3)">Točka-zarez</button>
+        <button type="button" class="pojm-filter" onclick="pojmFilter2('tdvo', this)" style="padding:6px 12px;font-family:var(--mono);font-size:10px;font-weight:700;letter-spacing:.8px;text-transform:uppercase;border-radius:20px;cursor:pointer;border:1px solid var(--bd);background:transparent;color:var(--t3)">Točka sa zarezom</button>
         <button type="button" class="pojm-filter" onclick="pojmFilter2('mnemo', this)" style="padding:6px 12px;font-family:var(--mono);font-size:10px;font-weight:700;letter-spacing:.8px;text-transform:uppercase;border-radius:20px;cursor:pointer;border:1px solid var(--bd);background:transparent;color:var(--t3)">Mnemotehnike</button>
         <button type="button" class="pojm-filter" onclick="pojmFilter2('recen', this)" style="padding:6px 12px;font-family:var(--mono);font-size:10px;font-weight:700;letter-spacing:.8px;text-transform:uppercase;border-radius:20px;cursor:pointer;border:1px solid var(--bd);background:transparent;color:var(--t3)">Pojmovi rečenice</button>
       </div>
@@ -1758,35 +1758,35 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
     
     <div style="padding:18px;background:rgba(224,82,82,.04);border:1px solid var(--bd);border-left:3px solid var(--red);border-radius:var(--r2);margin:14px 0">
       <ol style="margin:0;padding-left:20px;font-size:13px;line-height:1.8;color:var(--t2)">
-        <li><strong style="color:var(--red)">Volim ga, ali se ljutim</strong> — suprotni veznici (a/ali/no/nego) UVIJEK zarez prije</li>
-        <li><strong style="color:var(--red)">Marko, moj prijatelj, došao je</strong> — apozicija = SENDVIČ od zareza</li>
-        <li><strong style="color:var(--red)">Marko, dođi!</strong> — vokativ uvijek ima zarez</li>
+        <li><strong style="color:var(--red)">Volim ga, ali se ljutim</strong> — zarez ispred <em>ali</em> u suprotnoj ulozi</li>
+        <li><strong style="color:var(--red)">Marko, moj prijatelj, došao je</strong> — naknadno objašnjenje između zareza</li>
+        <li><strong style="color:var(--red)">Marko, dođi!</strong> — vokativ se odvaja od ostatka rečenice</li>
         <li><strong style="color:var(--red)">Kad dođem, javit ću ti</strong> — zavisna na početku → zarez nakon nje</li>
         <li><strong style="color:var(--red)">Javit ću ti kad dođem</strong> — zavisna iza glavne → BEZ zareza</li>
         <li><strong style="color:var(--red)">On, međutim, nije došao</strong> — umetnute riječi (međutim, naime) → zarezi s obje strane</li>
-        <li><strong style="color:var(--red)">Marko reče: „Idem"</strong> — direktan govor → DVOTOČJE, ne zarez!</li>
-        <li><strong style="color:var(--red)">Idem kući i učim</strong> — sastavni „i, pa, te" → BEZ zareza</li>
-        <li><strong style="color:var(--red)">Marko je došao</strong> — NIKAD zarez između subjekta i predikata</li>
-        <li><strong style="color:var(--red)">Volim ga jer je dobar</strong> — „jer" iza glavne → BEZ zareza</li>
-        <li><strong style="color:var(--red)">Plavi kao nebo</strong> — „kao" za usporedbu → BEZ zareza</li>
-        <li><strong style="color:var(--red)">Hrvatski „..."</strong> — ne engleski "..."</li>
+        <li><strong style="color:var(--red)">Marko reče: „Idem.”</strong> — dvotočka između najave i izravne replike</li>
+        <li><strong style="color:var(--red)">Idem kući i učim</strong> — sastavni <em>i</em> bez zareza</li>
+        <li><strong style="color:var(--red)">Marko je došao</strong> — nema razloga za zarez između subjekta i predikata</li>
+        <li><strong style="color:var(--red)">Volim ga jer je dobar</strong> — uzročna surečenica iza glavne u redovitom poretku</li>
+        <li><strong style="color:var(--red)">Bistar je kao izvor</strong> — obična usporedba bez zareza</li>
+        <li><strong style="color:var(--red)">Hrvatski navodnici</strong> — „…” i »…«</li>
       </ol>
     </div>
 
     <!-- CRTICA vs SPOJNICA QUICK -->
-    <div class="sec-hdr mt-32"><div class="sec-line"></div><div class="sec-badge">— vs - · kratka referenca</div><div class="sec-line"></div></div>
+    <div class="sec-hdr mt-32"><div class="sec-line"></div><div class="sec-badge">– vs - · kratka referenca</div><div class="sec-line"></div></div>
     
     <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px;margin:14px 0">
       <div style="padding:14px;background:var(--ele);border:1px solid var(--bd);border-left:3px solid var(--gold);border-radius:var(--r1)">
-        <div style="font-family:var(--mono);font-size:10px;letter-spacing:1.5px;color:var(--gold);margin-bottom:6px">CRTICA „—" (DUGAČKA)</div>
+        <div style="font-family:var(--mono);font-size:10px;letter-spacing:1.5px;color:var(--gold);margin-bottom:6px">CRTICA „–” (DUGAČKA)</div>
         <div style="font-size:13px;color:var(--t2);line-height:1.6">
-          Umetanje misli, dijalog, raspon. „Marko — moj prijatelj — došao je."
+          Raspon i replika u tisku. Primjeri su „2 – 3 dana” i „str. 10–15”.
         </div>
       </div>
       <div style="padding:14px;background:var(--ele);border:1px solid var(--bd);border-left:3px solid var(--gold);border-radius:var(--r1)">
-        <div style="font-family:var(--mono);font-size:10px;letter-spacing:1.5px;color:var(--gold);margin-bottom:6px">SPOJNICA „-" (KRATKA)</div>
+        <div style="font-family:var(--mono);font-size:10px;letter-spacing:1.5px;color:var(--gold);margin-bottom:6px">SPOJNICA „-” (KRATKA)</div>
         <div style="font-size:13px;color:var(--t2);line-height:1.6">
-          Složenice, brojevi. „crno-bijeli", „2-3 dana", „hrvatsko-engleski"
+          Riječi s oprečnim sastavnicama, složeni pridjevi i približna vrijednost ispisana riječima. Primjeri su „lijevo-desno”, „hrvatsko-engleski” i „dva-tri dana”.
         </div>
       </div>
     </div>
@@ -1796,12 +1796,12 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
     
     <div style="padding:14px 18px;background:var(--ele);border:1px solid var(--bd);border-radius:var(--r2);margin:14px 0">
       <ul style="margin:0;padding-left:20px;font-size:13px;line-height:1.8;color:var(--t2);font-family:var(--mono)">
-        <li><strong>Vanjski citat:</strong> „..." (dolje gore)</li>
-        <li><strong>Citat unutar citata:</strong> '...' (jednostruki)</li>
-        <li><strong>Direktan govor:</strong> uvodi se DVOTOČJEM (NE zarezom!)</li>
-        <li><strong>Naslov:</strong> u navodnicima ili kosivim (italic)</li>
-        <li><strong>Ironija:</strong> „...„ s rezervnim značenjem („genije" sarkastično)</li>
-        <li><strong>NIKAD:</strong> engleski "..." nije hrvatski standard</li>
+        <li><strong>Vanjski navod:</strong> „…” ili »…«</li>
+        <li><strong>Navod unutar navoda:</strong> polunavodnici ‘…’</li>
+        <li><strong>Najava upravnog govora:</strong> Marko je rekao: „Idem kući.”</li>
+        <li><strong>Naslov:</strong> navodnici ili kurziv</li>
+        <li><strong>Ironija:</strong> podsmješljivom smislu pridonose navodnici oko riječi, primjerice „genij”</li>
+        <li><strong>Bjeline:</strong> izvan para navodnika, bez bjeline između znakova i teksta</li>
       </ul>
     </div>
 
@@ -6037,18 +6037,18 @@ const CP_ITEMS=[
 ];
 
 const DIAG0_Q=[
-  {q:\`Volim ga ___ ali se ljutim.\`,o:[\`,\`,\`(bez znaka)\`],t:0,e:\`Suprotni veznici (a, ali, no, nego) UVIJEK imaju zarez prije.\`},
-  {q:\`Marko ___ moj prijatelj ___ došao je.\`,o:[\`, ,\`,\`(bez znakova)\`],t:0,e:\`Apozicija (pojašnjenje uz imenicu) odvaja se zarezima s OBJE strane.\`},
-  {q:\`Idem kući ___ i učim.\`,o:[\`,\`,\`(bez zareza)\`],t:1,e:\`„i, pa, te" obično NEMAJU zarez prije njih (osim u nabrajanju).\`},
-  {q:\`Kad dođem ___ javit ću ti.\`,o:[\`,\`,\`(bez znaka)\`],t:0,e:\`Zavisna rečenica (kad/ako/jer) na POČETKU — zarez nakon nje.\`},
-  {q:\`Rekao je ___ „Idem kući.“\`,o:[\`:\`,\`,\`],t:0,e:\`Direktan govor uvodi se DVOTOČJEM, ne zarezom.\`},
-  {q:\`Crtica „—" koristi se za:\`,o:[\`umetanje misli, dijalog\`,\`složene pridjeve\`],t:0,e:\`Crtica (—, em-dash) za umetanje. Spojnica (-, hyphen) za složenice.\`},
-  {q:\`Hrvatski navodnici:\`,o:[\`„dolje gore"\`,\`"engleski"\`],t:0,e:\`Hrvatski standard: „dolje gore" („..."). Engleski "..." nije hrvatski standard.\`},
-  {q:\`Razlog je jasan ___ nema vremena.\`,o:[\`:\`,\`,\`],t:0,e:\`Dvotočje uvodi POJAŠNJENJE.\`},
-  {q:\`Točka-zarez (;) koristi se za:\`,o:[\`razdvajanje srodnih dijelova\`,\`dijalog\`],t:0,e:\`Točka-zarez za razdvajanje povezanih, ali odvojenih dijelova rečenice.\`},
-  {q:\`Bravo ___\`,o:[\`!\`,\`.\`],t:0,e:\`Usklik završava uskličnikom.\`},
-  {q:\`On je rekao ___ da dolazi.\`,o:[\`(bez zareza)\`,\`,\`],t:0,e:\`„Da" iza glagola govora NEMA zarez (sastavni veznik, ne suprotni).\`},
-  {q:\`Citat unutar citata:\`,o:[\`'jednostruki'\`,\`„dvostruki"\`],t:0,e:\`Vanjski citat: „...". Unutarnji: '...' (jednostruki).\`},
+  {q:\`Volim ga ___ ali se ljutim.\`,o:[\`,\`,\`(bez znaka)\`],t:0,e:\`U toj su rečenici surečenice povezane suprotnim veznikom „ali”.\`},
+  {q:\`Marko ___ moj prijatelj ___ došao je.\`,o:[\`, ,\`,\`(bez znakova)\`],t:0,e:\`„Moj prijatelj” naknadno objašnjava tko je Marko. Zarezima se označuje početak i kraj toga umetka.\`},
+  {q:\`Idem kući ___ i učim.\`,o:[\`,\`,\`(bez znaka)\`],t:1,e:\`Veznik „i” ovdje povezuje dvije sastavne surečenice.\`},
+  {q:\`Kad dođem ___ javit ću ti.\`,o:[\`,\`,\`(bez znaka)\`],t:0,e:\`Zavisna vremenska surečenica stoji ispred glavne pa ih razdvaja zarez.\`},
+  {q:\`Marko je rekao ___ „Idem kući.”\`,o:[\`:\`,\`,\`],t:0,e:\`Dvotočka uvodi navod kad najava upravnoga govora prethodi replici.\`},
+  {q:\`Koji znak označuje raspon od 2 do 3 dana?\`,o:[\`crtica (–)\`,\`spojnica (-)\`],t:0,e:\`Raspon u brojevima označuje crtica s bjelinama. Zapis je „2 – 3 dana”.\`},
+  {q:\`Koja dva para navodnika navodi Hrvatski pravopis?\`,o:[\`„…” i »…«\`,\`‘…’ i „…„\`],t:0,e:\`Hrvatski pravopis navodi dva oblika navodnika. ‘…’ označuje par polunavodnika.\`},
+  {q:\`Druga surečenica objašnjava prvu. Razlog je jasan ___ nema vremena.\`,o:[\`:\`,\`;\`],t:0,e:\`Dvotočka uvodi objašnjenje razloga.\`},
+  {q:\`Koji znak može odvojiti dvije povezane tvrdnje jače od zareza i slabije od točke?\`,o:[\`;\`,\`:\`],t:0,e:\`Točka sa zarezom označuje stupanj razdvajanja između zareza i točke.\`},
+  {q:\`Bravo ___\`,o:[\`!\`,\`.\`],t:0,e:\`Uskličnik označuje usklik pohvale.\`},
+  {q:\`Rekao je ___ da dolazi.\`,o:[\`,\`,\`(bez znaka)\`],t:1,e:\`Zavisna surečenica „da dolazi” izriče što je rekao i dolazi iza glavne.\`},
+  {q:\`Kojim se znakovima označuje navod unutar navoda?\`,o:[\`polunavodnicima ‘…’\`,\`ponovljenim navodnicima „…”\`],t:0,e:\`Unutarnji se naslov, ime ili navod može označiti polunavodnicima.\`},
 ];
 const TAB_NAMES=['Teorija','Rečenični članovi','Vrste rečenica','Složene rečenice','Pojmovnik','Sintaktički parser','Kviz','Pojmovnik + cheat sheet'];
 function sw(n){
@@ -6197,64 +6197,64 @@ if('speechSynthesis' in window && window.speechSynthesis.onvoiceschanged !== und
 const POJM_DATA2 = [
   // ZAREZ
   {kat:'zarez', term:\`Zarez (,)\`, def:\`Najslabiji interpunkcijski znak. Odvaja dijelove rečenice. Ima 8 glavnih pravila kad ide + anti-pravila kad NE ide. Najčešća pravopisna greška.\`, star:true},
-  {kat:'zarez', term:\`Suprotni veznik\`, def:\`Veznici a, ali, no, nego, već — UVIJEK imaju zarez prije sebe. Mnemotehnika: A-ALI-NO-NEGO = ZAREZ.\`, star:true},
-  {kat:'zarez', term:\`Sastavni veznik\`, def:\`Veznici i, pa, te, ni, niti — obično NEMAJU zarez prije. Iznimka: nabrajanje duljih cjelina.\`, star:true},
-  {kat:'zarez', term:\`Apozicija\`, def:\`Pojašnjenje uz imenicu — odvaja se zarezima s OBJE strane (sendvič): „Marko, moj prijatelj, došao je."\`, star:true},
-  {kat:'zarez', term:\`Vokativ\`, def:\`Padež oslovljavanja — UVIJEK ima zarez. „Marko, dođi!", „Bože, pomozi!"\`, star:true},
-  {kat:'zarez', term:\`Zavisna rečenica na početku\`, def:\`Kad počinje s „kad, ako, jer, dok, premda" — zarez NAKON nje. „Kad dođem, javit ću ti."\`, star:true},
-  {kat:'zarez', term:\`Zavisna iza glavne\`, def:\`Kad zavisna rečenica IDE iza glavne — NEMA zareza. „Javit ću ti kad dođem."\`, star:true},
-  {kat:'zarez', term:\`Umetnuta riječ\`, def:\`Modalne riječi (međutim, naime, dakle, primjerice) — odvajaju zarezima s obje strane: „On, međutim, nije došao."\`, star:false},
-  {kat:'zarez', term:\`Nabrajanje\`, def:\`Zarez odvaja elemente popisa. NE prije zadnjeg „i" (Oxford zarez nije obavezan u hrvatskom). „Kupio sam kruh, mlijeko, jaja i sir."\`, star:true},
-  {kat:'zarez', term:\`Suvišni zarez\`, def:\`Najveća greška: stavljanje zareza gdje ne treba (između subjekta i predikata, prije „da" iza glagola govora, prije „kao"). Pravilo sumnje: ako ne znaš zašto, izostavi.\`, star:true},
+  {kat:'zarez', term:\`Suprotni veznik\`, def:\`Ispred a, ali, no, nego i već piše se zarez kad izriču suprotnost. U usporedbi „Bolje danas nego sutra.” nema zareza.\`, star:true},
+  {kat:'zarez', term:\`Sastavni veznik\`, def:\`U običnom sastavljanju ne piše se zarez. Ispred pa i te pišemo ga kad povezuju uzrok s posljedicom.\`, star:true},
+  {kat:'zarez', term:\`Apozicija\`, def:\`Kad dodaje naknadno objašnjenje, odvaja se zarezom ili dvama zarezima. U izrazu „učiteljica Ana” nema zareza.\`, star:true},
+  {kat:'zarez', term:\`Vokativ\`, def:\`Oslovljavanje u rečenici odvaja se zarezima. Može činiti zasebnu uskličnu rečenicu.\`, star:true},
+  {kat:'zarez', term:\`Zavisna surečenica ispred glavne\`, def:\`Zarezi odvajaju zavisnu surečenicu kad prethodi glavnoj. „Kad dođem, javit ću ti.”\`, star:true},
+  {kat:'zarez', term:\`Zavisna surečenica iza glavne\`, def:\`Kad zavisna surečenica slijedi glavnu u redovitom poretku, između njih u pravilu nema zareza. „Javit ću ti kad dođem.”\`, star:true},
+  {kat:'zarez', term:\`Umetnuti rečenični prilog\`, def:\`Ako je prilog sintaktički neovisan i umetnut u rečenicu, odvaja se zarezima s obje strane. „On, međutim, nije došao.”\`, star:false},
+  {kat:'zarez', term:\`Nabrajanje\`, def:\`Zarez odvaja članove jednostavnoga nabrajanja. U primjeru „Kupio sam kruh, mlijeko, jaja i sir.” posljednja dva člana povezuje veznik i.\`, star:true},
+  {kat:'zarez', term:\`Suvišni zarez\`, def:\`Zarez traži sintaktički razlog. U rečenici „Marko je došao.” nema razloga za zarez između subjekta i predikata.\`, star:true},
 
   // CRTICA / SPOJNICA
-  {kat:'crtica', term:\`Crtica (—)\`, def:\`Em-dash, dugačka. Funkcije: umetanje misli, dijalog, raspon, dramski naglasak. „Marko — moj prijatelj — došao je."\`, star:true},
-  {kat:'crtica', term:\`Spojnica (-)\`, def:\`Hyphen, kratka. Za složenice (crno-bijeli), brojeve (2-3 dana), države (hrvatsko-engleski).\`, star:true},
-  {kat:'crtica', term:\`Em-dash\`, def:\`Engleski naziv za crticu „—". U hrvatskom standardna oznaka za umetanje (jača od zareza).\`, star:false},
-  {kat:'crtica', term:\`Hyphen\`, def:\`Engleski naziv za spojnicu „-". Najčešća upotreba u hrvatskom: složenice s dvije ravnopravne riječi.\`, star:false},
-  {kat:'crtica', term:\`Raspon\`, def:\`Crtica označava raspon: „str. 10—15", „1990—2000.", „18—24 godine". Bez razmaka.\`, star:false},
-  {kat:'crtica', term:\`Dijalog s crticom\`, def:\`U književnim tekstovima, crtica + razmak označava promjenu govornika u dijalogu, alternativa navodnicima.\`, star:false},
+  {kat:'crtica', term:\`Crtica (–)\`, def:\`Piše se s bjelinama. Označuje primjerice raspon, sučeljavanje ili početak replike u tiskanom dijalogu. Važna je iznimka bibliografski raspon stranica.\`, star:true},
+  {kat:'crtica', term:\`Spojnica (-)\`, def:\`Piše se bez bjelina. Primjeri su „crno-bijeli”, „lijevo-desno” i „dva-tri”.\`, star:true},
+  {kat:'crtica', term:\`Sučeljavanje\`, def:\`Nazive sučeljenih strana odvajamo crticom s bjelinama. Primjer je „utakmica Hajduk – Dinamo”.\`, star:false},
+  {kat:'crtica', term:\`Približna vrijednost\`, def:\`U zapisu brojčanim riječima pišemo „dva-tri dana”. Uz višerječnu sastavnicu pišemo crticu, primjerice „pola sata – sat”.\`, star:false},
+  {kat:'crtica', term:\`Raspon\`, def:\`Crtica označuje raspon. Primjeri su „1990. – 2000.” i „18 – 24 godine”. U bibliografskom podatku za raspon stranica crtica se piše bez bjelina, kao u „str. 10–15”.\`, star:false},
+  {kat:'crtica', term:\`Dijalog s crticom\`, def:\`U tiskanome tekstu svaka nova replika može započeti crticom i bjelinom.\`, star:false},
 
   // NAVODNICI
-  {kat:'navod', term:\`Hrvatski navodnici („...")\`, def:\`Hrvatski standard: dolje gore. „Otvarajući" dolje, "zatvarajući" gore. NE engleski "...".\`, star:true},
-  {kat:'navod', term:\`Drugotni navodnici ('...')\`, def:\`Jednostruki navodnici za citat unutar citata: „Marko reče: 'Idem!' i otišao."\`, star:true},
-  {kat:'navod', term:\`Direktan govor\`, def:\`Citiranje tuđih riječi — uvodi se DVOTOČJEM, ne zarezom. „Reče: „Idem.""\`, star:true},
-  {kat:'navod', term:\`Indirektni govor\`, def:\`Prepričavanje bez navodnika i dvotočja, sa veznikom „da": „Rekao je da dolazi." (bez zareza, bez navodnika).\`, star:false},
-  {kat:'navod', term:\`Naslov\`, def:\`Naslovi knjiga, filmova, pjesama — pišu se u navodnicima ili kosivim (italic). „„Glembajevi" — Krleža."\`, star:false},
-  {kat:'navod', term:\`Ironija u navodnicima\`, def:\`Navodnici označavaju ironiju ili rezerve prema riječi: „On je pravi „genije"." (sarkazam).\`, star:false},
-  {kat:'navod', term:\`Engleski navodnici "..."\`, def:\`Stil "..." nije hrvatski standard. Često se vidi u tekstovima zbog interneta — pravopisno je greška.\`, star:true},
+  {kat:'navod', term:\`Hrvatski navodnici\`, def:\`Parovi hrvatskih navodnika su „…” i »…«. Ne ostavlja se bjelina između navodnika i teksta koji oni omeđuju.\`, star:true},
+  {kat:'navod', term:\`Polunavodnici (‘…’)\`, def:\`Označuju naslov ili drugi navod unutar navoda. Mogu istaknuti i značenje riječi.\`, star:true},
+  {kat:'navod', term:\`Upravni govor\`, def:\`Kad se govornik najavi prije navoda, piše se dvotočka. Kad je izjavna replika prva, zarez slijedi iza zatvorenih navodnika. „Idem”, rekla je.\`, star:true},
+  {kat:'navod', term:\`Neupravni govor\`, def:\`Prepričavanje bez navodnika i dvotočke, primjerice „Rekao je da dolazi.”\`, star:false},
+  {kat:'navod', term:\`Naslov\`, def:\`Naslov se može istaknuti navodnicima ili kurzivom. Primjer je „Gospoda Glembajevi”.\`, star:false},
+  {kat:'navod', term:\`Ironija u navodnicima\`, def:\`Navodnici oko riječi mogu pokazati da riječ ima ironično značenje. On je pravi „genij” za brojeve.\`, star:false},
+  {kat:'navod', term:\`Bjelina uz navodnike\`, def:\`Otvarajući navodnik piše se tik pred prvom riječi, a zatvarajući tik iza posljednjega znaka koji pripada navodu.\`, star:true},
 
   // ZAVRŠNI ZNAKOVI
-  {kat:'zavrs', term:\`Točka (.)\`, def:\`Označava kraj IZJAVNE rečenice. Također: skraćenice (g., dr.), redni brojevi (1., 25.), kraj decimalne (NE — u hrvatskom je zarez).\`, star:true},
-  {kat:'zavrs', term:\`Upitnik (?)\`, def:\`Završava direktna pitanja: „Što radiš?" NE u indirektnima: „Pitao je što radim." (bez ?).\`, star:true},
-  {kat:'zavrs', term:\`Uskličnik (!)\`, def:\`Završava usklike i naredbe: „Bravo!", „Stani!", „O, kako lijepo!" Ne pretjerati u službenom tekstu.\`, star:false},
-  {kat:'zavrs', term:\`Trotočje (…)\`, def:\`3 točke za nedovršenu misao, izostavljanje, dramski efekt: „Mislim..." Bez razmaka prije.\`, star:false},
-  {kat:'zavrs', term:\`Direktno pitanje\`, def:\`Pitanje izgovoreno doslovno — završava upitnikom. Razlikovati od indirektnog (bez upitnika).\`, star:false},
-  {kat:'zavrs', term:\`Indirektno pitanje\`, def:\`Prepričano pitanje u izjavnoj rečenici — bez upitnika. „Pitao je što radim." (točka, ne ?).\`, star:false},
+  {kat:'zavrs', term:\`Točka (.)\`, def:\`Završava izjavnu rečenicu, piše se iza većine kratica i iza rednih brojeva zapisanih brojkama.\`, star:true},
+  {kat:'zavrs', term:\`Upitnik (?)\`, def:\`Završava izravno pitanje „Što radiš?” Rečenica „Pitao je što radiš.” izjavna je i završava točkom.\`, star:true},
+  {kat:'zavrs', term:\`Uskličnik (!)\`, def:\`Označuje usklik ili naglašenu zapovijed. Tri uskličnika mogu označiti posebno isticanje, čuđenje ili upozorenje.\`, star:false},
+  {kat:'zavrs', term:\`Trotočka (…)\`, def:\`Označuje nedovršenu misao, izostavljanje ili stanku u govoru. U primjeru „Mislim…” nema bjeline prije trotočke.\`, star:false},
+  {kat:'zavrs', term:\`Izravno pitanje\`, def:\`Pitanje koje se postavlja izravno završava upitnikom. „Kad dolaziš?”\`, star:false},
+  {kat:'zavrs', term:\`Neizravno pitanje\`, def:\`Pitanje se prepričava u izjavnoj rečenici. „Pitao je kad dolazim.”\`, star:false},
 
   // TOČKA-ZAREZ I DVOTOČJE
-  {kat:'tdvo', term:\`Točka-zarez (;)\`, def:\`Jača od zareza, slabija od točke. Razdvaja srodne ali samostalne dijelove rečenice: „Volim ga; nije savršen."\`, star:true},
-  {kat:'tdvo', term:\`Dvotočje (:)\`, def:\`Uvodi pojašnjenje, popis ili citat: „Razlog je jasan: nema vremena.", „Donijeti: kruh, jaja."\`, star:true},
-  {kat:'tdvo', term:\`Hijerarhija interpunkcije\`, def:\`Od najslabijeg do najjačeg: zarez (,) → točka-zarez (;) → dvotočje (:) → točka (.) → crtica (—).\`, star:true},
+  {kat:'tdvo', term:\`Točka sa zarezom (;)\`, def:\`Označuje odvajanje jače od zareza, slabije od točke. Razdvaja i skupine u nizu u kojima je već upotrijebljen zarez.\`, star:true},
+  {kat:'tdvo', term:\`Dvotočka (:)\`, def:\`Uvodi objašnjenje, najavljeni popis ili navod u upravnom govoru. Primjer najave popisa je „Donesite sljedeće namirnice: kruh i mlijeko.”\`, star:true},
+  {kat:'tdvo', term:\`Jačina razdvajanja\`, def:\`Točka sa zarezom odvaja jače od zareza, a slabije od točke. Ostale znakove biramo prema njihovoj funkciji.\`, star:true},
   {kat:'tdvo', term:\`Dvotočje za pojašnjenje\`, def:\`Uvodi pojašnjenje glavne tvrdnje. Razlog što se najčešće koristi — jasno odvaja uvod od pojašnjenja.\`, star:false},
-  {kat:'tdvo', term:\`Dvotočje za popis\`, def:\`Uvodi nabrajanje: „Predmeti: hrvatski, matematika, fizika." Često s vertikalnim popisom.\`, star:false},
+  {kat:'tdvo', term:\`Dvotočka za popis\`, def:\`Dvotočka uvodi najavljeni popis. Ispred jednostavnog niza istovrsnih rečeničnih dijelova nema je. Usporedi „Kupila sam kruh, jaja i mlijeko.”\`, star:false},
 
   // ZAGRADE / TIPOGRAFIJA
   {kat:'tip', term:\`Zagrade ()\`, def:\`Za umetnuta pojašnjenja, alternative, dodatne informacije: „Zagreb (glavni grad RH) ima..." Mekša interpunkcija.\`, star:false},
   {kat:'tip', term:\`Uglate zagrade [ ]\`, def:\`Za umetanja unutar citata ili znanstvenih napomena: „Tekst kaže [Marko reče]: ..."\`, star:false},
-  {kat:'tip', term:\`Razmak\`, def:\`Razmak nakon zareza, točke, dvotočja. NE prije njih. Engleski stil "..." ima drukčije razmake od hrvatskog „...".\`, star:false},
-  {kat:'tip', term:\`Italic (kosivo)\`, def:\`Alternativa navodnicima za naslove: „Glembajevi" ili Glembajevi (kosivo). U digitalnim medijima češći italic.\`, star:false},
+  {kat:'tip', term:\`Bjelina\`, def:\`Uz zarez, točku i dvotočku između riječi bjelina dolazi poslije znaka. Unutar para navodnika nema bjelina uz tekst.\`, star:false},
+  {kat:'tip', term:\`Kurziv\`, def:\`Naslov se u tiskanom tekstu može istaknuti kurzivom.\`, star:false},
   {kat:'tip', term:\`Bold (podebljano)\`, def:\`Naglašavanje ključnih riječi u tekstu. Nije interpunkcijski znak, ali utječe na čitanje.\`, star:false},
 
   // POJMOVI REČENICE
   {kat:'recen', term:\`Glavna rečenica\`, def:\`Samostalna rečenica koja može stajati sama. „Volim ga." Zavisne rečenice je dopunjuju.\`, star:false},
   {kat:'recen', term:\`Zavisna rečenica\`, def:\`Ne može stajati sama, dopunjuje glavnu. Uvodi se veznicima: kad, ako, jer, dok, premda.\`, star:true},
-  {kat:'recen', term:\`Subjekt\`, def:\`Vršitelj radnje. „Marko" u „Marko je došao." NIKAD se ne odvaja zarezom od predikata.\`, star:false},
+  {kat:'recen', term:\`Subjekt\`, def:\`Rečenični član o kojemu se u rečenici nešto izriče. U primjeru „Marko je došao.” nema zareza između subjekta i predikata.\`, star:false},
   {kat:'recen', term:\`Predikat\`, def:\`Glagolski dio rečenice. „je došao" u „Marko je došao." Ne odvaja se zarezom od subjekta.\`, star:false},
-  {kat:'recen', term:\`Apozicija\`, def:\`Pojašnjenje uz imenicu — odvaja zarezima s obje strane. Vidi pravilo 3 zareza.\`, star:true},
-  {kat:'recen', term:\`Modalna riječ\`, def:\`Riječi koje izražavaju stav govornika: međutim, naime, dakle, primjerice. Odvajaju se zarezima.\`, star:false},
-  {kat:'recen', term:\`Vokativ\`, def:\`Padež oslovljavanja: Marko (vokativ od „Marko"), Bože, kralju. UVIJEK ima zarez.\`, star:true},
-  {kat:'recen', term:\`Suprotne rečenice\`, def:\`Povezane suprotnim veznikom (a, ali, no, nego). UVIJEK zarez prije veznika.\`, star:false},
+  {kat:'recen', term:\`Apozicija\`, def:\`Imenski dodatak. Odvajamo ga zarezima kad dodaje naknadno objašnjenje.\`, star:true},
+  {kat:'recen', term:\`Rečenični prilog\`, def:\`Kad je umetnut i sintaktički neovisan, omeđujemo ga zarezima. U „On je zaista dobar.” prilog određuje pojedinu riječ i nema zareza.\`, star:false},
+  {kat:'recen', term:\`Vokativ\`, def:\`Padež kojim oslovljavamo. Primjeri su „Marko, dođi!” i „Dođi, Marko!”\`, star:true},
+  {kat:'recen', term:\`Suprotne rečenice\`, def:\`Ispred veznika u suprotnoj ulozi piše se zarez. „Ne čekam, nego nastavljam.”\`, star:false},
   {kat:'recen', term:\`Sastavne rečenice\`, def:\`Povezane sastavnim veznikom (i, pa, te). Obično NEMAJU zarez.\`, star:false},
 
   // NORMA / INSTITUCIJE
@@ -6263,11 +6263,11 @@ const POJM_DATA2 = [
   {kat:'norma', term:\`NCVVO\`, def:\`Nacionalni centar za vanjsko vrednovanje obrazovanja — provodi maturu u Hrvatskoj. Definira testne sadržaje.\`, star:false},
 
   // MNEMOTEHNIKE
-  {kat:'mnemo', term:\`A-ALI-NO-NEGO\`, def:\`Mnemotehnika: SUPROTNI veznici uvijek imaju ZAREZ prije njih. „Volim ga, ali se ljutim."\`, star:true},
-  {kat:'mnemo', term:\`I-PA-TE = NEMA\`, def:\`Mnemotehnika: SASTAVNI veznici (i, pa, te) NEMAJU zarez. „Idem kući i učim." (bez zareza).\`, star:true},
-  {kat:'mnemo', term:\`Sendvič apozicija\`, def:\`Mnemotehnika: apozicija = sendvič — zarez s OBJE strane. Bez drugog zareza je SAMO POLA SENDVIČA.\`, star:true},
-  {kat:'mnemo', term:\`Crtica ≠ spojnica\`, def:\`Mnemotehnika: crtica „—" duga = umetanje. Spojnica „-" kratka = složenice. Razlika u DUŽINI.\`, star:true},
-  {kat:'mnemo', term:\`Hrvatski „dolje gore"\`, def:\`Mnemotehnika: hrvatski navodnici otvaraju DOLJE, zatvaraju GORE. Engleski oba gore — to nije hrvatski.\`, star:true},
+  {kat:'mnemo', term:\`A, ali, no, nego\`, def:\`Piši zarez kad veznik izriče suprotnost. „Volim ga, ali se ljutim.”\`, star:true},
+  {kat:'mnemo', term:\`I, pa, te\`, def:\`U običnom sastavljanju nema zareza. Ispred pa i te pišemo ga u odnosu uzroka i posljedice.\`, star:true},
+  {kat:'mnemo', term:\`Naknadno objašnjenje\`, def:\`Kad stoji umetnuto u rečenicu, obilježi oba njegova ruba. „Ana, moja sestra, čita.”\`, star:true},
+  {kat:'mnemo', term:\`Crtica i spojnica\`, def:\`Crticu pišemo u rasponu „2 – 3 dana”, a spojnicu u riječima „dva-tri dana”.\`, star:true},
+  {kat:'mnemo', term:\`Oblici navodnika\`, def:\`Pravilni su parovi „…” i »…«. Unutarnji navod može se označiti polunavodnicima ‘…’.\`, star:true},
 
   // OSTALI POJMOVI
   {kat:'ostalo', term:\`Interpunkcija\`, def:\`Sustav interpunkcijskih znakova (pisanih oznaka) za organizaciju teksta. 8+ znakova u hrvatskom.\`, star:true},
@@ -10885,8 +10885,8 @@ const PROOF_SENTENCES = [
   {
     diff: 'mid',
     text: 'Volim čitati pisati i učiti hrvatski jezik',
-    correct: [2, 3], // nabrajanje glagola
-    rule: 'Nabrajanje — zarez između „čitati", „pisati" i „učiti", NE prije „i".',
+    correct: [2], // zarez između „čitati” i „pisati”
+    rule: 'Zarez odvaja „čitati” i „pisati”. Ispred sastavnog veznika „i” u tome nizu nema zareza.',
     sentence_with_commas: 'Volim čitati, pisati i učiti hrvatski jezik.'
   },
   {
@@ -10900,14 +10900,14 @@ const PROOF_SENTENCES = [
     diff: 'mid',
     text: 'Marko reče Idem kući',
     correct: [], // ovdje treba DVOTOČJE, NE zarez (test studenta)
-    rule: 'Direktan govor uvodi se DVOTOČJEM, ne zarezom! Ispravno: „Marko reče: „Idem kući.""',
-    sentence_with_commas: 'Marko reče: „Idem kući."'
+    rule: 'Ako najava prethodi navodu, završava dvotočkom.',
+    sentence_with_commas: 'Marko reče: „Idem kući.”'
   },
   {
     diff: 'mid',
     text: 'Sutra ujutro idem u školu',
     correct: [], // kratki prilog vremena na početku — bez zareza
-    rule: 'Kratki prilog vremena na početku NE zahtijeva zarez. „Sutra ujutro" je kratko.',
+    rule: 'Sutra ujutro priložna je oznaka vremena i ne odvaja se zarezom.',
     sentence_with_commas: 'Sutra ujutro idem u školu.'
   },
   {
@@ -10921,7 +10921,7 @@ const PROOF_SENTENCES = [
     diff: 'mid',
     text: 'Volim ga jer je dobar prijatelj',
     correct: [], // glavna prije zavisne — NEMA zareza
-    rule: 'Glavna rečenica prije zavisne („jer..."): NEMA zareza. Zarez bi bio greška.',
+    rule: 'Zavisna uzročna surečenica dolazi iza glavne u redovitom poretku.',
     sentence_with_commas: 'Volim ga jer je dobar prijatelj.'
   },
   {
@@ -10943,23 +10943,23 @@ const PROOF_SENTENCES = [
   {
     diff: 'hard',
     text: 'Iako sam bio umoran ipak sam završio zadaću jer sam obećao',
-    correct: [3], // poslije „umoran" (zavisna „iako" na početku — zarez)
+    correct: [4], // poslije „umoran” (zavisna „iako" na početku — zarez)
     rule: 'Zavisna „iako" na početku — zarez. „Jer" iza glavne — NEMA zarez.',
     sentence_with_commas: 'Iako sam bio umoran, ipak sam završio zadaću jer sam obećao.'
   },
   {
     diff: 'hard',
     text: 'Marko moj najbolji prijatelj rekao mi je da neće doći jer ima previše posla',
-    correct: [1, 5], // samo apozicija
-    rule: 'Apozicija „moj najbolji prijatelj" — zarezi. „Da" sastavni veznik — NEMA zarez. „Jer" iza glavne — NEMA zarez.',
+    correct: [1, 4], // samo apozicija
+    rule: 'Umetnuto objašnjenje „moj najbolji prijatelj” označujemo zarezima. Zavisne surečenice dolaze iza onih koje dopunjuju.',
     sentence_with_commas: 'Marko, moj najbolji prijatelj, rekao mi je da neće doći jer ima previše posla.'
   },
   {
     diff: 'hard',
-    text: 'Kupio sam: jabuke kruške banane mlijeko jaja a zaboravio kruh',
+    text: 'Kupio sam jabuke kruške banane mlijeko jaja a zaboravio kruh',
     correct: [3, 4, 5, 6, 7], // nabrajanje + suprotni „a"
     rule: 'Nabrajanje voća/proizvoda + suprotni veznik „a" — zarez prije.',
-    sentence_with_commas: 'Kupio sam: jabuke, kruške, banane, mlijeko, jaja, a zaboravio kruh.'
+    sentence_with_commas: 'Kupio sam jabuke, kruške, banane, mlijeko, jaja, a zaboravio kruh.'
   },
   {
     diff: 'hard',
@@ -10971,7 +10971,7 @@ const PROOF_SENTENCES = [
   {
     diff: 'hard',
     text: 'Ana koja je moja prijateljica iz srednje škole pitala me je za savjet',
-    correct: [1, 6], // apozicija/odnosna umetnuta
+    correct: [1, 8], // umetnuta odnosna surečenica završava riječju „škole”
     rule: 'Umetnuta odnosna rečenica „koja je moja prijateljica iz srednje škole" — zarezi s obje strane.',
     sentence_with_commas: 'Ana, koja je moja prijateljica iz srednje škole, pitala me je za savjet.'
   }
@@ -11400,109 +11400,109 @@ if(document.readyState === 'loading'){
 // ═══════════════════════════════════
 const INTERP_QS = [
   // ━━━ ZAREZ (25) ━━━
-  {cat:'zarez', q:\`Volim ga ___ ali se ljutim.\`, opts:[\`,\`, \`(bez znaka)\`], correct:0, e:\`Suprotni veznik „ali" — UVIJEK zarez prije.\`},
-  {cat:'zarez', q:\`Marko ___ moj prijatelj ___ došao je.\`, opts:[\`, ,\`, \`(bez znakova)\`], correct:0, e:\`Apozicija = sendvič od zareza s OBJE strane.\`},
-  {cat:'zarez', q:\`Idem kući ___ i učim.\`, opts:[\`,\`, \`(bez zareza)\`], correct:1, e:\`„i, pa, te" obično NEMAJU zarez.\`},
-  {cat:'zarez', q:\`Marko ___ dođi ovamo.\`, opts:[\`,\`, \`(bez znaka)\`], correct:0, e:\`Vokativ — zarez nakon imena.\`},
-  {cat:'zarez', q:\`Kad dođem ___ javit ću ti.\`, opts:[\`,\`, \`(bez znaka)\`], correct:0, e:\`Zavisna „kad" na početku — zarez nakon nje.\`},
-  {cat:'zarez', q:\`Javit ću ti ___ kad dođem.\`, opts:[\`,\`, \`(bez znaka)\`], correct:1, e:\`Zavisna iza glavne — NEMA zareza.\`},
-  {cat:'zarez', q:\`Volim ga ___ jer je dobar.\`, opts:[\`,\`, \`(bez znaka)\`], correct:1, e:\`„Jer" iza glavne — NEMA zareza. (Anti-pravilo!)\`},
-  {cat:'zarez', q:\`On ___ međutim ___ nije došao.\`, opts:[\`, ,\`, \`(bez znakova)\`], correct:0, e:\`Umetnuta riječ „međutim" — zarezi s obje strane.\`},
-  {cat:'zarez', q:\`Kupio sam kruh ___ mlijeko ___ jaja i sir.\`, opts:[\`, ,\`, \`(bez znakova)\`], correct:0, e:\`Nabrajanje — zarezi između, NE prije zadnjeg „i".\`},
-  {cat:'zarez', q:\`Marko ___ je došao.\`, opts:[\`,\`, \`(bez znaka)\`], correct:1, e:\`NIKAD zarez između subjekta i predikata!\`},
-  {cat:'zarez', q:\`Ne idem ___ nego ostajem.\`, opts:[\`,\`, \`(bez znaka)\`], correct:0, e:\`Suprotni veznik „nego" — UVIJEK zarez prije.\`},
-  {cat:'zarez', q:\`Plavi ___ kao nebo.\`, opts:[\`,\`, \`(bez znaka)\`], correct:1, e:\`„Kao" za usporedbu — NEMA zareza.\`},
-  {cat:'zarez', q:\`Ako budeš pošten ___ uspjet ćeš.\`, opts:[\`,\`, \`(bez znaka)\`], correct:0, e:\`Zavisna „ako" na početku — zarez.\`},
-  {cat:'zarez', q:\`Bože ___ pomozi mi.\`, opts:[\`,\`, \`(bez znaka)\`], correct:0, e:\`Vokativ „Bože" — zarez nakon.\`},
-  {cat:'zarez', q:\`Sutra ___ idem u školu.\`, opts:[\`,\`, \`(bez znaka)\`], correct:1, e:\`Kratki prilog vremena — bez zareza.\`},
-  {cat:'zarez', q:\`Iako je teško ___ nastavit ću.\`, opts:[\`,\`, \`(bez znaka)\`], correct:0, e:\`Zavisna „iako" na početku — zarez.\`},
-  {cat:'zarez', q:\`Rekao je ___ da dolazi.\`, opts:[\`,\`, \`(bez znaka)\`], correct:1, e:\`„Da" iza glagola govora — NEMA zareza. (Anti-pravilo!)\`},
-  {cat:'zarez', q:\`Bio je 5. ožujka 2025. ___ a vratio se 10.\`, opts:[\`,\`, \`(bez znaka)\`], correct:0, e:\`Datum + suprotni veznik „a" — zarez.\`},
-  {cat:'zarez', q:\`O ___ kako lijepo.\`, opts:[\`,\`, \`(bez znaka)\`], correct:0, e:\`Usklik „O" — zarez nakon.\`},
-  {cat:'zarez', q:\`Što hoćeš ___ Petre?\`, opts:[\`,\`, \`(bez znaka)\`], correct:0, e:\`Vokativ na kraju — zarez prije.\`},
-  {cat:'zarez', q:\`Volim ga ___ ne i Maru.\`, opts:[\`,\`, \`(bez znaka)\`], correct:0, e:\`Implicitni „ali" — zarez označava suprotnost.\`},
-  {cat:'zarez', q:\`Naime ___ Marko je već otišao.\`, opts:[\`,\`, \`(bez znaka)\`], correct:0, e:\`Modalna riječ „naime" na početku — zarez nakon nje.\`},
-  {cat:'zarez', q:\`Voltaire ___ francuski filozof ___ napisao je Candide.\`, opts:[\`, ,\`, \`(bez znakova)\`], correct:0, e:\`Apozicija „francuski filozof" — zarezi s obje strane.\`},
-  {cat:'zarez', q:\`Naprijed ___ vojnici.\`, opts:[\`,\`, \`(bez znaka)\`], correct:0, e:\`Vokativ „vojnici" — zarez prije.\`},
-  {cat:'zarez', q:\`Zagreb je glavni grad ___ a Split nije.\`, opts:[\`,\`, \`(bez znaka)\`], correct:0, e:\`Suprotni veznik „a" — zarez prije.\`},
+  {cat:'zarez', q:\`Volim ga ___ ali se ljutim.\`, opts:[\`,\`, \`(bez znaka)\`], correct:0, e:\`U toj su rečenici surečenice povezane suprotnim veznikom „ali”.\`},
+  {cat:'zarez', q:\`Marko ___ moj prijatelj ___ došao je.\`, opts:[\`, ,\`, \`(bez znakova)\`], correct:0, e:\`„Moj prijatelj” naknadno objašnjava tko je Marko. Zarezima se označuje početak i kraj toga umetka.\`},
+  {cat:'zarez', q:\`Idem kući ___ i učim.\`, opts:[\`,\`, \`(bez znaka)\`], correct:1, e:\`Veznik „i” ovdje povezuje dvije sastavne surečenice.\`},
+  {cat:'zarez', q:\`Marko ___ dođi ovamo!\`, opts:[\`,\`, \`(bez znaka)\`], correct:0, e:\`Marka oslovljavamo. Vokativ na početku rečenice odvajamo zarezom iza njega.\`},
+  {cat:'zarez', q:\`Kad dođem ___ javit ću ti.\`, opts:[\`,\`, \`(bez znaka)\`], correct:0, e:\`Zavisna vremenska surečenica stoji ispred glavne pa ih razdvaja zarez.\`},
+  {cat:'zarez', q:\`Javit ću ti ___ kad dođem.\`, opts:[\`,\`, \`(bez znaka)\`], correct:1, e:\`U redovitom poretku glavna surečenica dolazi prva, a zavisnu vremensku surečenicu dodajemo bez zareza.\`},
+  {cat:'zarez', q:\`Volim ga ___ jer je dobar.\`, opts:[\`,\`, \`(bez znaka)\`], correct:1, e:\`Zavisna uzročna surečenica dolazi iza glavne u redovitom poretku.\`},
+  {cat:'zarez', q:\`On ___ međutim ___ nije došao.\`, opts:[\`, ,\`, \`(bez znakova)\`], correct:0, e:\`Umetnuti rečenični prilog „međutim” odvojen je s obje strane zarezom.\`},
+  {cat:'zarez', q:\`Kupio sam kruh ___ mlijeko ___ jaja i sir.\`, opts:[\`, ,\`, \`(bez znakova)\`], correct:0, e:\`Zarezi razdvajaju članove jednostavnoga nabrajanja. Posljednja dva člana ovdje povezuje „i”.\`},
+  {cat:'zarez', q:\`Marko ___ je došao.\`, opts:[\`,\`, \`(bez znaka)\`], correct:1, e:\`Između subjekta i predikata ovdje nema umetka ni drugog razloga za zarez.\`},
+  {cat:'zarez', q:\`Ne idem ___ nego ostajem.\`, opts:[\`,\`, \`(bez znaka)\`], correct:0, e:\`„Nego” ovdje izriče suprotnost između radnji, pa ispred njega pišemo zarez.\`},
+  {cat:'zarez', q:\`Osjećaš li se bolje ___ nego jučer?\`, opts:[\`,\`, \`(bez znaka)\`], correct:1, e:\`„Nego” ovdje uvodi usporedbu. Ispred poredbene čestice nema zareza.\`},
+  {cat:'zarez', q:\`Ako budeš pošten ___ uspjet ćeš.\`, opts:[\`,\`, \`(bez znaka)\`], correct:0, e:\`Zavisna pogodbena surečenica prethodi glavnoj. Zarez je na njihovoj granici.\`},
+  {cat:'zarez', q:\`Bože ___ pomozi mi!\`, opts:[\`,\`, \`(bez znaka)\`], correct:0, e:\`„Bože” je vokativ na početku rečenice.\`},
+  {cat:'zarez', q:\`Sutra ___ idem u školu.\`, opts:[\`,\`, \`(bez znaka)\`], correct:1, e:\`„Sutra” je priložna oznaka vremena koja pripada rečenici.\`},
+  {cat:'zarez', q:\`Iako je teško ___ nastavit ću.\`, opts:[\`,\`, \`(bez znaka)\`], correct:0, e:\`Zavisna dopusna surečenica prethodi glavnoj pa ih odvaja zarez.\`},
+  {cat:'zarez', q:\`Rekao je ___ da dolazi.\`, opts:[\`,\`, \`(bez znaka)\`], correct:1, e:\`Zavisna surečenica „da dolazi” izriče što je rekao i dolazi iza glavne.\`},
+  {cat:'zarez', q:\`Otišao je 5. ožujka 2025. ___ a vratio se 10. ožujka.\`, opts:[\`,\`, \`(bez znaka)\`], correct:0, e:\`Zarez pišemo zbog suprotnog veznika „a”. Točka iza godine ostaje uz broj.\`},
+  {cat:'zarez', q:\`Eh ___ sad se sjećam!\`, opts:[\`,\`, \`(bez znaka)\`], correct:0, e:\`„Eh” je usklik koji na početku iste rečenice odvajamo zarezom.\`},
+  {cat:'zarez', q:\`Što hoćeš ___ Petre?\`, opts:[\`,\`, \`(bez znaka)\`], correct:0, e:\`„Petre” je vokativ na kraju pitanja. Zarez pišemo prije njega.\`},
+  {cat:'zarez', q:\`Svi su stigli ___ samo što se Ana zadržala na ulazu.\`, opts:[\`,\`, \`(bez znaka)\`], correct:0, e:\`„Samo što” uvodi naknadno ograničenje i pred njim pišemo zarez.\`},
+  {cat:'zarez', q:\`Govornik na početku ističe da mu je nešto žao. Koji je zapis primjeren?\`, opts:[\`Nažalost, sastanak je otkazan.\`, \`Nažalost sastanak je otkazan.\`], correct:0, e:\`„Nažalost” izriče stav govornika prema sadržaju rečenice i odvaja se zarezom.\`},
+  {cat:'zarez', q:\`Voltaire ___ francuski filozof ___ napisao je roman <em>Candide</em>.\`, opts:[\`, ,\`, \`(bez znakova)\`], correct:0, e:\`„Francuski filozof” naknadna je dopuna uz ime. Budući da stoji unutar rečenice, odvaja se s obje strane.\`},
+  {cat:'zarez', q:\`Naprijed ___ vojnici!\`, opts:[\`,\`, \`(bez znaka)\`], correct:0, e:\`„Vojnici” je ovdje oslovljavanje. Zarez ide ispred vokativa na kraju rečenice.\`},
+  {cat:'zarez', q:\`Zagreb je glavni grad ___ a Split nije.\`, opts:[\`,\`, \`(bez znaka)\`], correct:0, e:\`Veznik „a” ovdje povezuje surečenice sa suprotnim sadržajem.\`},
 
   // ━━━ CRTICA / SPOJNICA (20) ━━━
-  {cat:'cs', q:\`Marko ___ moj prijatelj ___ došao je.\`, opts:[\`crtica „—"\`, \`spojnica „-"\`], correct:0, e:\`Crtica „—" za umetanje misli (jača od zareza).\`},
-  {cat:'cs', q:\`crno ___ bijeli\`, opts:[\`crtica „—"\`, \`spojnica „-"\`], correct:1, e:\`Spojnica „-" za složenice s ravnopravnim dijelovima.\`},
-  {cat:'cs', q:\`hrvatsko ___ engleski rječnik\`, opts:[\`crtica „—"\`, \`spojnica „-"\`], correct:1, e:\`Spojnica „-" za jezike/države u složenicama.\`},
-  {cat:'cs', q:\`str. 10 ___ 15\`, opts:[\`crtica „—"\`, \`spojnica „-"\`], correct:0, e:\`Crtica „—" za RASPON (od—do).\`},
-  {cat:'cs', q:\`gore ___ dolje\`, opts:[\`crtica „—"\`, \`spojnica „-"\`], correct:1, e:\`Spojnica „-" za smjerove/suprotnosti.\`},
-  {cat:'cs', q:\`2 ___ 3 dana\`, opts:[\`crtica „—"\`, \`spojnica „-"\`], correct:1, e:\`Spojnica „-" za manje raspone brojeva.\`},
-  {cat:'cs', q:\`Dijalog: ___ Što radiš? ___ Učim.\`, opts:[\`crtica „—"\`, \`spojnica „-"\`], correct:0, e:\`Crtica „—" za promjenu govornika u dijalogu.\`},
-  {cat:'cs', q:\`malo ___ pomalo\`, opts:[\`crtica „—"\`, \`spojnica „-"\`], correct:1, e:\`Spojnica „-" za reduplikaciju koja izražava postupnost.\`},
-  {cat:'cs', q:\`1990 ___ 2000.\`, opts:[\`crtica „—"\`, \`spojnica „-"\`], correct:0, e:\`Crtica „—" za vremenski raspon (godine).\`},
-  {cat:'cs', q:\`crveno ___ bijelo ___ plavi\`, opts:[\`crtica „—"\`, \`spojnica „-"\`], correct:1, e:\`Spojnica „-" za više boja u složenici.\`},
-  {cat:'cs', q:\`Knjiga ___ koju sam čitao ___ bila je zanimljiva.\`, opts:[\`crtica „—"\`, \`spojnica „-"\`], correct:0, e:\`Crtica „—" za umetanje misli (alternativa zarezu).\`},
-  {cat:'cs', q:\`lijevo ___ desno\`, opts:[\`crtica „—"\`, \`spojnica „-"\`], correct:1, e:\`Spojnica „-" za smjerove.\`},
-  {cat:'cs', q:\`Zagreb ___ Split (autocesta)\`, opts:[\`crtica „—"\`, \`spojnica „-"\`], correct:0, e:\`Crtica „—" za prostorni raspon (gradovi).\`},
-  {cat:'cs', q:\`srpsko ___ hrvatski\`, opts:[\`crtica „—"\`, \`spojnica „-"\`], correct:1, e:\`Spojnica „-" za politički termin (dva ravnopravna jezika).\`},
-  {cat:'cs', q:\`I onda ___ tišina.\`, opts:[\`crtica „—"\`, \`spojnica „-"\`], correct:0, e:\`Crtica „—" za dramski naglasak (suspense).\`},
-  {cat:'cs', q:\`naprijed ___ natrag\`, opts:[\`crtica „—"\`, \`spojnica „-"\`], correct:1, e:\`Spojnica „-" za smjerove/suprotnosti.\`},
-  {cat:'cs', q:\`5 ___ 6 metara\`, opts:[\`crtica „—"\`, \`spojnica „-"\`], correct:1, e:\`Spojnica „-" za manje raspone.\`},
-  {cat:'cs', q:\`Hrvatska ___ službeni od 2013. ___ ima ISO kod hrv.\`, opts:[\`crtica „—"\`, \`spojnica „-"\`], correct:0, e:\`Crtica „—" za umetnuto pojašnjenje.\`},
-  {cat:'cs', q:\`francusko ___ njemački sporazum\`, opts:[\`crtica „—"\`, \`spojnica „-"\`], correct:1, e:\`Spojnica „-" za odnos između država.\`},
-  {cat:'cs', q:\`O ___ kakva tragedija.\`, opts:[\`crtica „—"\`, \`spojnica „-"\`], correct:0, e:\`Crtica „—" za usklik/dramski naglasak (alternativa zarezu).\`},
+  {cat:'cs', q:\`Koji je zapis ustaljenog izraza u skladu s Hrvatskim pravopisom?\`, opts:[\`rečeno – učinjeno\`, \`rečeno-učinjeno\`], correct:0, e:\`Između dviju sastavnica toga ustaljenog izraza piše se crtica s bjelinama.\`},
+  {cat:'cs', q:\`Koji pridjev opisuje tkaninu s crnom i bijelom bojom?\`, opts:[\`crno-bijela tkanina\`, \`crno – bijela tkanina\`], correct:0, e:\`Pridjev ima dvije sastavnice koje označuju različite boje. Povezuje ih spojnica bez bjelina.\`},
+  {cat:'cs', q:\`Kako se piše naziv rječnika hrvatskog i engleskog jezika?\`, opts:[\`hrvatsko – engleski rječnik\`, \`hrvatsko-engleski rječnik\`], correct:1, e:\`Sastavnice pridjeva označuju dva jezika i povezuju se spojnicom.\`},
+  {cat:'cs', q:\`Kako u bibliografskom podatku označiti raspon stranica?\`, opts:[\`str. 10–15\`, \`str. 10 – 15\`], correct:0, e:\`U bibliografskom rasponu stranica crtica se piše bez bjelina.\`},
+  {cat:'cs', q:\`Koji je zapis izraza koji opisuje kretanje naizmjence gore i dolje?\`, opts:[\`gore – dolje\`, \`gore-dolje\`], correct:1, e:\`Kad dvije oprečne sastavnice tvore jednu cjelinu, povezuje ih spojnica.\`},
+  {cat:'cs', q:\`Kako zapisati navedeni brojčani raspon u trajanju od dva do tri dana?\`, opts:[\`2 – 3 dana\`, \`2-3 dana\`], correct:0, e:\`U brojčanom rasponu piše se crtica s bjelinama. Spojnica se rabi u riječima „dva-tri”.\`},
+  {cat:'cs', q:\`Kako može započeti replika u tiskanom dijalogu?\`, opts:[\`– Što radiš?\`, \`- Što radiš?\`], correct:0, e:\`Replika može započeti crticom iza koje slijedi bjelina.\`},
+  {cat:'cs', q:\`Kako se piše izraz u značenju „otprilike”?\`, opts:[\`manje – više\`, \`manje-više\`], correct:1, e:\`U riječi „manje-više” spojnica bez bjelina povezuje dvije oprečne sastavnice.\`},
+  {cat:'cs', q:\`Kako napisati raspon od 1990. do 2000. godine?\`, opts:[\`1990. – 2000.\`, \`1990-2000.\`], correct:0, e:\`Crtica s bjelinama označuje raspon. Obje su godine u zapisu redni brojevi i imaju točku.\`},
+  {cat:'cs', q:\`Kako se piše pridjev za zastavu triju navedenih boja?\`, opts:[\`crveno – bijelo – plava zastava\`, \`crveno-bijelo-plava zastava\`], correct:1, e:\`Tri sastavnice koje označuju zasebne boje u pridjevu povezujemo spojnicama.\`},
+  {cat:'cs', q:\`Koji je znak prikladan za početak svake stavke u uspravnom nabrajanju po IHJJ-u?\`, opts:[\`crtica (–)\`, \`spojnica (-)\`], correct:0, e:\`Jedan je od načina uspravnog nabrajanja crtica na početku svakog retka, s bjelinom iza nje.\`},
+  {cat:'cs', q:\`Kako se piše izraz za naizmjenične kretnje ustranu?\`, opts:[\`lijevo – desno\`, \`lijevo-desno\`], correct:1, e:\`U jedinstvenom izrazu oprečne smjerove povezuje spojnica bez bjelina.\`},
+  {cat:'cs', q:\`Kako se piše oznaka prometnog pravca?\`, opts:[\`autocesta Zagreb – Split\`, \`autocesta Zagreb-Split\`], correct:0, e:\`Crtica s bjelinama označuje vezu od jednoga mjesta do drugoga.\`},
+  {cat:'cs', q:\`Kako napisati pridjev za ispitivanje koje je i fizičko i kemijsko?\`, opts:[\`fizičko – kemijsko ispitivanje\`, \`fizičko-kemijsko ispitivanje\`], correct:1, e:\`Samo se posljednji dio složenoga pridjeva sklanja. Sastavnice povezuje spojnica.\`},
+  {cat:'cs', q:\`Kako označiti sučeljavanje dvaju klubova?\`, opts:[\`utakmica Hajduk – Dinamo\`, \`utakmica Hajduk-Dinamo\`], correct:0, e:\`Sučeljavanje dviju strana iskazuje se crticom s bjelinama.\`},
+  {cat:'cs', q:\`Koji zapis označuje kretanje naizmjence u oba smjera?\`, opts:[\`naprijed – natrag\`, \`naprijed-natrag\`], correct:1, e:\`Oprečne sastavnice jedinstvenog izraza povezuje spojnica bez bjelina.\`},
+  {cat:'cs', q:\`Duljina je približno pet ili šest metara. Koji je zapis brojčanim riječima točan?\`, opts:[\`pet – šest metara\`, \`pet-šest metara\`], correct:1, e:\`Približna vrijednost izražena dvjema brojčanim riječima piše se sa spojnicom bez bjelina.\`},
+  {cat:'cs', q:\`Kako zapisati približno trajanje odmora od pola sata do jednog sata?\`, opts:[\`pola sata – sat vremena\`, \`pola sata-sat vremena\`], correct:0, e:\`Crticom s bjelinama povezuju se sastavnice od kojih je barem jedna višerječna.\`},
+  {cat:'cs', q:\`Kako napisati pridjev za sporazum Francuske i Njemačke?\`, opts:[\`francusko – njemački sporazum\`, \`francusko-njemački sporazum\`], correct:1, e:\`Dijelovi pridjeva označuju dvije države i povezuju se spojnicom.\`},
+  {cat:'cs', q:\`Kako zapisati naziv leta između dvaju gradova?\`, opts:[\`let New York – London\`, \`let New York-London\`], correct:0, e:\`Crtica s bjelinama označuje prometni pravac između mjesta.\`},
 
   // ━━━ NAVODNICI (20) ━━━
-  {cat:'nav', q:\`Hrvatski navodnici:\`, opts:[\`„dolje gore"\`, \`"oba gore"\`], correct:0, e:\`Hrvatski standard: „dolje gore" („...").\`},
-  {cat:'nav', q:\`Naslov knjige Glembajevi:\`, opts:[\`„Glembajevi"\`, \`"Glembajevi"\`], correct:0, e:\`Hrvatski navodnici „...", ne engleski.\`},
-  {cat:'nav', q:\`Citat unutar citata:\`, opts:[\`'jednostruki'\`, \`„dvostruki"\`], correct:0, e:\`Vanjski: „...". Unutarnji: '...' (jednostruki).\`},
-  {cat:'nav', q:\`Marko reče ___ Idem kući.\`, opts:[\`:\`, \`,\`], correct:0, e:\`Direktan govor uvodi se DVOTOČJEM, ne zarezom!\`},
-  {cat:'nav', q:\`„Idem kući ___ reče Marko.\`, opts:[\`," \`, \`." \`], correct:0, e:\`Iza citata + glagol: zarez UNUTAR navodnika.\`},
-  {cat:'nav', q:\`Engleski stil "Marko" je u hrvatskom:\`, opts:[\`pogrešan\`, \`ispravan\`], correct:0, e:\`Engleski "..." nije hrvatski standard.\`},
-  {cat:'nav', q:\`Naslov filma „Tko je pjevao tamo?"\`, opts:[\`s upitnikom unutar\`, \`s upitnikom izvan\`], correct:0, e:\`Upitnik je dio NASLOVA — unutar navodnika.\`},
-  {cat:'nav', q:\`„On je pravi ___ genije" matematike. (sarkazam)\`, opts:[\`„\`, \`(bez navodnika)\`], correct:0, e:\`Navodnici označavaju ironiju/sarkazam.\`},
-  {cat:'nav', q:\`Knjiga kaže: ___ Vrijeme je relativno.\`, opts:[\`„\`, \`(bez navodnika)\`], correct:0, e:\`Citat se uvodi navodnicima.\`},
-  {cat:'nav', q:\`Indirektni govor: „Rekao je da dolazi"\`, opts:[\`bez navodnika\`, \`s navodnicima\`], correct:0, e:\`Indirektni govor BEZ navodnika i bez dvotočja.\`},
-  {cat:'nav', q:\`Tzv. „eksperti" tvrde:\`, opts:[\`s navodnicima (rezerve)\`, \`bez navodnika\`], correct:0, e:\`Navodnici za riječ s rezervom/ironijom.\`},
-  {cat:'nav', q:\`„Stani!" povikne.\`, opts:[\`bez zareza prije povikne\`, \`sa zarezom prije povikne\`], correct:0, e:\`Iza usklika u navodnicima — bez zareza prije „povikne".\`},
-  {cat:'nav', q:\`Hrvatska enciklopedija — naslov:\`, opts:[\`„Hrvatska enciklopedija"\`, \`"Hrvatska enciklopedija"\`], correct:0, e:\`Hrvatski navodnici za naslov.\`},
-  {cat:'nav', q:\`Pitao je ___ Što radiš?\`, opts:[\`:\`, \`,\`], correct:0, e:\`Direktno pitanje uvodi se dvotočjem.\`},
-  {cat:'nav', q:\`Marko reče: „Pitao me je: ___ Idem li?"\`, opts:[\`'\`, \`„\`], correct:0, e:\`Citat unutar citata = jednostruki navodnici '...'.\`},
-  {cat:'nav', q:\`Naš ___ prijatelj" nas je izdao. (sarkazam)\`, opts:[\`„\`, \`(bez navodnika)\`], correct:0, e:\`Navodnici za sarkazam — označavaju ne-doslovno značenje.\`},
-  {cat:'nav', q:\`Časopis ___ Forum" izlazi mjesečno.\`, opts:[\`„\`, \`'\`], correct:0, e:\`Naslov časopisa = dvostruki hrvatski navodnici.\`},
-  {cat:'nav', q:\`Korištenje "..." u hrvatskom je:\`, opts:[\`pravopisna greška\`, \`ispravno (alternativa)\`], correct:0, e:\`Engleski "..." je pravopisna greška u hrvatskom.\`},
-  {cat:'nav', q:\`„Idem kući", „rekao je Marko" — ovdje:\`, opts:[\`zarez UNUTAR navodnika\`, \`zarez IZVAN navodnika\`], correct:0, e:\`Iza citata + glagol — zarez ide UNUTAR navodnika.\`},
-  {cat:'nav', q:\`Krleža „Glembajevi" — što je u navodnicima?\`, opts:[\`naslov djela\`, \`prezime autora\`], correct:0, e:\`Naslov knjige u navodnicima, autor bez navodnika.\`},
+  {cat:'nav', q:\`Koja dva para navodnika navodi Hrvatski pravopis?\`, opts:[\`„…” i »…«\`, \`‘…’ i „…„\`], correct:0, e:\`Hrvatski pravopis navodi dva oblika navodnika. ‘…’ označuje par polunavodnika.\`},
+  {cat:'nav', q:\`Koji je pravilno označen naslov Krležine drame?\`, opts:[\`„Gospoda Glembajevi”\`, \`„Gospoda Glembajevi„\`], correct:0, e:\`U tom paru otvarajući navodnik je dolje, a zatvarajući gore.\`},
+  {cat:'nav', q:\`Kojim se znakovima označuje navod unutar navoda?\`, opts:[\`polunavodnicima ‘…’\`, \`ponovljenim navodnicima „…”\`], correct:0, e:\`Unutarnji se naslov, ime ili navod može označiti polunavodnicima.\`},
+  {cat:'nav', q:\`Marko je rekao ___ „Idem kući.”\`, opts:[\`:\`, \`,\`], correct:0, e:\`Dvotočka uvodi navod kad najava upravnoga govora prethodi replici.\`},
+  {cat:'nav', q:\`Koji je raspored znakova točan kad nakon izjavne replike slijedi najava govornika?\`, opts:[\`„Idem kući”, reče Marko.\`, \`„Idem kući,” reče Marko.\`], correct:0, e:\`Iza cijele izjavne replike u tom poretku zarez dolazi poslije zatvorenih navodnika.\`},
+  {cat:'nav', q:\`Gdje su bjeline oko navedenog naslova?\`, opts:[\`Čitam „Gospodu Glembajeve”.\`, \`Čitam „ Gospodu Glembajeve ”.\`], correct:0, e:\`Između navodnika i teksta koji oni omeđuju ne stavljaju se bjeline.\`},
+  {cat:'nav', q:\`Upitnik je dio zamišljenog naslova filma. Kako označiti naslov?\`, opts:[\`„Hoće li se vratiti?”\`, \`„Hoće li se vratiti”?\`], correct:0, e:\`Kad upitnik pripada naslovu, piše se prije zatvorenih navodnika.\`},
+  {cat:'nav', q:\`Pisac ironično naziva učenika genijem. Koji zapis to jasnije označuje?\`, opts:[\`On je pravi „genij” za brojeve.\`, \`„On je pravi genij za brojeve.”\`], correct:0, e:\`Navodnici oko jedne riječi izravno označuju ironiju koja je povezana baš s tom riječi.\`},
+  {cat:'nav', q:\`Kako označiti doslovne riječi govornika?\`, opts:[\`Ana je rekla: „Doći ću sutra.”\`, \`Ana je rekla: „Doći ću sutra.\`], correct:0, e:\`Doslovan navod ima otvarajući i zatvarajući navodnik.\`},
+  {cat:'nav', q:\`Koji je zapis neupravnog govora pravilan?\`, opts:[\`Rekao je da dolazi.\`, \`Rekao je: „da dolazi”.\`], correct:0, e:\`U neupravnom govoru prepričavamo sadržaj bez navodnika i dvotočke.\`},
+  {cat:'nav', q:\`Autor riječ „stručnjaci” upotrebljava ironično. Kako to označiti?\`, opts:[\`Ti „stručnjaci” nisu znali osnove.\`, \`„Ti” stručnjaci nisu znali osnove.\`], correct:0, e:\`Navodnici stoje oko riječi na koju se odnosi ironija.\`},
+  {cat:'nav', q:\`Koji je zapis točan kad replika završava uskličnikom?\`, opts:[\`„Stani!” povikao je Marko.\`, \`„Stani!”, povikao je Marko.\`], correct:0, e:\`Kad replika završava uskličnikom ili upitnikom, iza zatvorenog navodnika nema zareza.\`},
+  {cat:'nav', q:\`Koji je ispravan zapis naslova enciklopedije s drugim standardnim tipom navodnika?\`, opts:[\`»Hrvatska enciklopedija«\`, \`«Hrvatska enciklopedija»\`], correct:0, e:\`U tom tipu navodnika šiljci su okrenuti prema tekstu.\`},
+  {cat:'nav', q:\`Pitao je ___ „Što radiš?”\`, opts:[\`:\`, \`,\`], correct:0, e:\`Dvotočka dolazi nakon najave upravnoga govora. Upitnik pripada replici i ostaje unutar navodnika.\`},
+  {cat:'nav', q:\`Kako se označuje naslov knjige unutar upravnoga govora?\`, opts:[\`Rekla je: „Čitam ‘Priče iz davnine’.”\`, \`Rekla je: „Čitam „Priče iz davnine”.”\`], correct:0, e:\`Navodnici omeđuju upravni govor, a polunavodnici unutar njega označuju naslov.\`},
+  {cat:'nav', q:\`Učenik objašnjava značenje riječi. Kako ga može istaknuti?\`, opts:[\`Zavičaj znači ‘rodni kraj’.\`, \`Zavičaj znači ‘rodni kraj”.\`], correct:0, e:\`Značenje riječi može se označiti potpunim parom polunavodnika ‘…’.\`},
+  {cat:'nav', q:\`Kako navodnicima označiti naslov časopisa?\`, opts:[\`U časopisu „Forum” objavljen je ogled.\`, \`U časopisu „Forum„ objavljen je ogled.\`], correct:0, e:\`Za naslov se može upotrijebiti par hrvatskih navodnika s gornjim završnim znakom.\`},
+  {cat:'nav', q:\`Navod završava upitnikom. Koji je znak potreban između navodnika i glagola „upita”?\`, opts:[\`nijedan znak\`, \`zarez\`], correct:0, e:\`Upitnik završava repliku. Između zatvorenih navodnika i glagola govorenja nema zareza.\`},
+  {cat:'nav', q:\`Koji je zapis točan kad izjavna replika stoji iza najave?\`, opts:[\`Marko je rekao: „Idem kući.”\`, \`Marko je rekao: „Idem kući”.\`], correct:0, e:\`Kad najava prethodi izjavnoj replici, točka koja završava tu repliku piše se prije zatvorenih navodnika.\`},
+  {cat:'nav', q:\`Što je u rečenici označeno navodnicima? Krleža je napisao „Gospodu Glembajeve”.\`, opts:[\`naslov djela\`, \`prezime autora\`], correct:0, e:\`Navodnici mogu istaknuti naslov djela. Prezime autora ovdje je izvan navodnika.\`},
 
   // ━━━ ZAVRŠNI ZNAKOVI (15) ━━━
-  {cat:'zz', q:\`Što radiš ___\`, opts:[\`?\`, \`.\`], correct:0, e:\`Direktno pitanje — upitnik.\`},
-  {cat:'zz', q:\`Bravo ___\`, opts:[\`!\`, \`.\`], correct:0, e:\`Usklik — uskličnik.\`},
-  {cat:'zz', q:\`Marko je došao ___\`, opts:[\`.\`, \`?\`], correct:0, e:\`Izjavna rečenica — točka.\`},
-  {cat:'zz', q:\`Pitao je što radim ___\`, opts:[\`.\`, \`?\`], correct:0, e:\`Indirektno pitanje — TOČKA, ne upitnik!\`},
-  {cat:'zz', q:\`Mislim ___ ne znam što reći.\`, opts:[\`...\`, \`,\`], correct:0, e:\`Trotočje — nedovršena misao.\`},
-  {cat:'zz', q:\`Skraćenica „doktor":\`, opts:[\`dr.\`, \`dr\`], correct:0, e:\`Skraćenice imaju TOČKU iza.\`},
-  {cat:'zz', q:\`Datum 25. travnja:\`, opts:[\`s točkom iza dana\`, \`bez točke\`], correct:0, e:\`Redni broj (dan) ima TOČKU.\`},
-  {cat:'zz', q:\`Akronim HAZU:\`, opts:[\`bez točaka\`, \`s točkama (H.A.Z.U.)\`], correct:0, e:\`Akronimi BEZ točaka.\`},
-  {cat:'zz', q:\`Decimalna brojka 3,14 ili 3.14?\`, opts:[\`3,14 (zarez)\`, \`3.14 (točka)\`], correct:0, e:\`Hrvatski: zarez kao decimalni separator.\`},
-  {cat:'zz', q:\`Trotočje — broj točaka:\`, opts:[\`tri (...)\`, \`pet (.....)\`], correct:0, e:\`Trotočje je UVIJEK tri točke.\`},
-  {cat:'zz', q:\`Naredba „Sjedni ___"\`, opts:[\`!\`, \`.\`], correct:0, e:\`Naredba — uskličnik.\`},
-  {cat:'zz', q:\`Suvišni uskličnici (!!!) su:\`, opts:[\`amaterski stil\`, \`pojačanje\`], correct:0, e:\`Više od 1 uskličnika je amaterski.\`},
-  {cat:'zz', q:\`Stoljeće — kako pisati?\`, opts:[\`19. stoljeće\`, \`19 stoljeće\`], correct:0, e:\`Redni broj (stoljeće) — točka iza.\`},
-  {cat:'zz', q:\`Pitanje s vokativom: „Što radiš ___ Petre?"\`, opts:[\`,\`, \`(bez znaka prije Petre)\`], correct:0, e:\`Vokativ na kraju pitanja — zarez prije njega + upitnik na kraju.\`},
-  {cat:'zz', q:\`Trotočje — razmak prije?\`, opts:[\`bez razmaka (Mislim...)\`, \`s razmakom (Mislim ...)\`], correct:0, e:\`Trotočje BEZ razmaka prije („Mislim...").\`},
+  {cat:'zz', q:\`Što radiš ___\`, opts:[\`?\`, \`.\`], correct:0, e:\`Izravno pitanje završava upitnikom.\`},
+  {cat:'zz', q:\`Bravo ___\`, opts:[\`!\`, \`.\`], correct:0, e:\`Uskličnik označuje usklik pohvale.\`},
+  {cat:'zz', q:\`Dopuni izjavu o Markovu dolasku. Marko je došao ___\`, opts:[\`.\`, \`?\`], correct:0, e:\`Ako je rečenica izjava o dolasku, završava točkom.\`},
+  {cat:'zz', q:\`Pitao je što radim ___\`, opts:[\`.\`, \`?\`], correct:0, e:\`U izjavnoj rečenici koja prenosi pitanje piše se točka na kraju cijele rečenice.\`},
+  {cat:'zz', q:\`Kojim znakom napisati dužu stanku u govoru? Mislim ___ ne znam što reći.\`, opts:[\`…\`, \`,\`], correct:0, e:\`Trotočka može izraziti dužu stanku ili prekid govora.\`},
+  {cat:'zz', q:\`Koja je pravilna kratica za riječ „doktor”?\`, opts:[\`dr.\`, \`dr\`], correct:0, e:\`Kratica „dr.” piše se s točkom, kao i većina kratica.\`},
+  {cat:'zz', q:\`Kako se piše nadnevak?\`, opts:[\`25. travnja\`, \`25 travnja\`], correct:0, e:\`Dan u mjesecu pišemo kao redni broj sa završnom točkom.\`},
+  {cat:'zz', q:\`Kako se piše pokrata Hrvatske akademije znanosti i umjetnosti?\`, opts:[\`HAZU\`, \`H. A. Z. U.\`], correct:0, e:\`Pokrata se piše velikim slovima bez točaka između njih.\`},
+  {cat:'zz', q:\`Koji je hrvatski zapis decimalnog broja?\`, opts:[\`3,14\`, \`3.14\`], correct:0, e:\`Cijeli i decimalni dio broja odvajaju se decimalnim zarezom.\`},
+  {cat:'zz', q:\`Koliko točaka čini trotočku u prijepisu nedovršene misli?\`, opts:[\`tri\`, \`pet\`], correct:0, e:\`Trotočka je znak s trima točkama i može se prikazati znakom „…”.\`},
+  {cat:'zz', q:\`Koji znak prenosi odlučno izgovorenu zapovijed „Sjedni”?\`, opts:[\`!\`, \`?\`], correct:0, e:\`Uskličnik završava usklično izgovorenu zapovijed. Upitnik označuje pitanje.\`},
+  {cat:'zz', q:\`Koja je dopuštena uporaba triju uskličnika (!!!) prema Hrvatskom pravopisu?\`, opts:[\`posebno isticanje, čuđenje ili upozorenje\`, \`neutralan završetak svake izjavne rečenice\`], correct:0, e:\`Tri uskličnika mogu označiti isticanje, čuđenje ili upozorenje. Mogu stajati i u zagradama.\`},
+  {cat:'zz', q:\`Kako se piše redni broj uz riječ „stoljeće”?\`, opts:[\`19. stoljeće\`, \`19 stoljeće\`], correct:0, e:\`Arapska brojka s točkom u tom primjeru označuje redni broj.\`},
+  {cat:'zz', q:\`Što radiš ___ Petre?\`, opts:[\`,\`, \`(bez znaka)\`], correct:0, e:\`Zarez odvaja vokativ „Petre”. Pitanje kao cjelina završava upitnikom.\`},
+  {cat:'zz', q:\`Kako se piše trotočka nakon riječi u nedovršenoj rečenici?\`, opts:[\`Mislim…\`, \`Mislim …\`], correct:0, e:\`Između riječi i trotočke ne ostavlja se bjelina.\`},
 
   // ━━━ TOČKA-ZAREZ / DVOTOČJE (15) ━━━
-  {cat:'td', q:\`Razlog je jasan ___ nema vremena.\`, opts:[\`:\`, \`;\`], correct:0, e:\`Dvotočje uvodi POJAŠNJENJE.\`},
-  {cat:'td', q:\`Donijeti ___ kruh, jaja, mlijeko.\`, opts:[\`:\`, \`;\`], correct:0, e:\`Dvotočje uvodi POPIS.\`},
-  {cat:'td', q:\`Volim ga ___ nije savršen, ali je moj.\`, opts:[\`;\`, \`:\`], correct:0, e:\`Točka-zarez za srodne, ali samostalne dijelove.\`},
-  {cat:'td', q:\`Marko reče ___ „Idem kući."\`, opts:[\`:\`, \`;\`], correct:0, e:\`Dvotočje za uvod u CITAT.\`},
-  {cat:'td', q:\`Točka-zarez (;) je:\`, opts:[\`jača od zareza, slabija od točke\`, \`jača od točke\`], correct:0, e:\`Hijerarhija: , < ; < .\`},
-  {cat:'td', q:\`Pravila su sljedeća ___ bez vrijeđanja, bez kašnjenja.\`, opts:[\`:\`, \`;\`], correct:0, e:\`Dvotočje uvodi popis pravila.\`},
-  {cat:'td', q:\`Mladi sanjaju o budućnosti ___ stariji vide prošlost.\`, opts:[\`;\`, \`:\`], correct:0, e:\`Točka-zarez za suprotstavljene cjeline.\`},
-  {cat:'td', q:\`Postoji jedno pravilo ___ budi iskren.\`, opts:[\`:\`, \`;\`], correct:0, e:\`Dvotočje za uvod u PRAVILO/POJAŠNJENJE.\`},
-  {cat:'td', q:\`Knjige uče ___ iskustvo formira.\`, opts:[\`;\`, \`:\`], correct:0, e:\`Točka-zarez za naglašenu suprotnost srodnih cjelina.\`},
-  {cat:'td', q:\`Hijerarhija najjača crtica?\`, opts:[\`— (em-dash)\`, \`, (zarez)\`], correct:0, e:\`Crtica „—" je najnaglašenija (umetanje, drama).\`},
-  {cat:'td', q:\`Vrijeme je ograničeno ___ iskoristi ga.\`, opts:[\`;\`, \`:\`], correct:0, e:\`Točka-zarez spaja srodne, ali samostalne misli.\`},
-  {cat:'td', q:\`Posjetio sam ___ Zagreb, glavni grad RH; Split, drugi grad.\`, opts:[\`:\`, \`;\`], correct:0, e:\`Dvotočje uvodi popis.\`},
-  {cat:'td', q:\`Učio sam cijelu noć ___ prošao sam ispit.\`, opts:[\`;\`, \`,\`], correct:0, e:\`Točka-zarez za povezane samostalne rečenice.\`},
-  {cat:'td', q:\`Imam jedan zahtjev ___ stigni na vrijeme.\`, opts:[\`:\`, \`;\`], correct:0, e:\`Dvotočje uvodi pojašnjenje zahtjeva.\`},
-  {cat:'td', q:\`Studije ___ Filozofski fakultet, Zagreb; FER, Zagreb.\`, opts:[\`:\`, \`;\`], correct:0, e:\`Dvotočje za uvod u dugi popis (s točkama-zarezima unutar).\`},
+  {cat:'td', q:\`Druga surečenica objašnjava prvu. Razlog je jasan ___ nema vremena.\`, opts:[\`:\`, \`;\`], correct:0, e:\`Dvotočka uvodi objašnjenje razloga.\`},
+  {cat:'td', q:\`Dopuni oznaku koja uvodi potpuni popis. Donijeti sljedeće namirnice ___ kruh, jaja i mlijeko.\`, opts:[\`:\`, \`;\`], correct:0, e:\`Dvotočka stoji iza najave skupine i ispred popisa njezinih članova.\`},
+  {cat:'td', q:\`Koji znak može odvojiti dvije povezane tvrdnje jače od zareza i slabije od točke?\`, opts:[\`;\`, \`:\`], correct:0, e:\`Točka sa zarezom označuje stupanj razdvajanja između zareza i točke.\`},
+  {cat:'td', q:\`Učiteljica je najavila ___ „Danas čitamo pjesmu.”\`, opts:[\`:\`, \`;\`], correct:0, e:\`Dvotočka uvodi upravni govor nakon najave govornika.\`},
+  {cat:'td', q:\`Koji znak odvaja skupine koje već sadržavaju decimalne zareze? Bilježili smo temperature 36,7 °C ___ 37,2 °C ___ 38,2 °C.\`, opts:[\`; ;\`, \`: :\`], correct:0, e:\`Točka sa zarezom razdvaja vrijednosti koje već sadržavaju decimalne zareze.\`},
+  {cat:'td', q:\`Pravila su sljedeća ___ bez vrijeđanja, bez kašnjenja i bez ometanja nastave.\`, opts:[\`:\`, \`;\`], correct:0, e:\`Dvotočka uvodi popis konkretnih pravila.\`},
+  {cat:'td', q:\`Želiš li jasno razdvojiti dvije povezane cjeline s unutarnjim zarezima? Ako je sunčano, idemo pješice ___ ako pada kiša, idemo autobusom.\`, opts:[\`;\`, \`,\`], correct:0, e:\`Točka sa zarezom razdvaja dvije potpune cjeline u kojima zarez već odvaja zavisnu surečenicu od glavne.\`},
+  {cat:'td', q:\`Drugi dio izriče najavljeno pravilo. Postoji jedno pravilo ___ budi iskren.\`, opts:[\`:\`, \`;\`], correct:0, e:\`Dvotočka uvodi sadržaj najavljenoga pravila.\`},
+  {cat:'td', q:\`Kako razdvojiti dvije skupine unutar najavljena popisa? Donesi sljedeće: bilježnice, olovke, ravnala ___ jabuke, kruške, šljive.\`, opts:[\`;\`, \`:\`], correct:0, e:\`Točka sa zarezom označuje granicu između skupina u kojima su pojedinosti već odvojene zarezima.\`},
+  {cat:'td', q:\`Koji znak dolazi iza samostalnog naslova „Sadržaj” kad popis počinje u sljedećem retku?\`, opts:[\`bez znaka\`, \`dvotočka\`], correct:0, e:\`Nakon samostalnog naslova pod kojim slijedi popis nema dvotočke.\`},
+  {cat:'td', q:\`Dvije suprotnosti ostaju u jednoj rečenici, uz jače odvajanje. Ljeti, kad su dani dugi, čitam vani ___ zimi čitam kod kuće.\`, opts:[\`;\`, \`:\`], correct:0, e:\`Točka sa zarezom jače razdvaja usporedne cjeline. Prva već sadržava zareze oko umetnute surečenice.\`},
+  {cat:'td', q:\`Posjetio sam ___ Zagreb, Split i Rijeku.\`, opts:[\`bez znaka\`, \`:\`], correct:0, e:\`Niz istovrsnih objekata slijedi glagol bez dvotočke.\`},
+  {cat:'td', q:\`Koji znak odvaja cjeline u ovom popisu? Posjetio sam dva grada: Zagreb, glavni grad Hrvatske ___ Split, grad pod Marjanom.\`, opts:[\`;\`, \`:\`], correct:0, e:\`Točka sa zarezom odvaja dva člana popisa koja već sadržavaju po jedan zarez.\`},
+  {cat:'td', q:\`Drugi dio iznosi zahtjev. Imam jedan zahtjev ___ stigni na vrijeme.\`, opts:[\`:\`, \`;\`], correct:0, e:\`Dvotočka uvodi objašnjenje najavljenog zahtjeva.\`},
+  {cat:'td', q:\`Učenik tvrdi da ga je ___ „on zakinuo za bodove”.\`, opts:[\`bez znaka\`, \`:\`], correct:0, e:\`Doslovno prenesen dio ovdje je sastavni dio iste surečenice, pa ispred njega nema dvotočke.\`},
 ];
 
 // ═══════════════════════════════════

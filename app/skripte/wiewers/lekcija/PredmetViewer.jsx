@@ -1,6 +1,8 @@
 'use client'
 import { useEffect, useState } from 'react'
 import Lekcija from './Lekcija'
+import Okvir from './Okvir'
+import { temaPredmeta } from './tema'
 import Znak from './Znak'
 import s from './lekcija.module.css'
 
@@ -8,8 +10,12 @@ import s from './lekcija.module.css'
  * Popis poglavlja i čitanje odabranog.
  * `predmet` je PREDMET iz meta.js predmeta, a `ucitaj` funkcije iz poglavlja/index.js.
  */
-export default function PredmetViewer({ predmet, ucitaj, subject, onBack, chapter }) {
-  const { boja, znak, uvod, izvor, cjeline, poglavlja } = predmet
+export default function PredmetViewer(props) {
+  return <Okvir predmet={props.predmet}><Sadrzaj {...props} /></Okvir>
+}
+
+function Sadrzaj({ predmet, ucitaj, subject, onBack, chapter }) {
+  const { uvod, izvor, cjeline, poglavlja } = predmet
   const [odabrano, setOdabrano] = useState(chapter || null)
   const [ucitano, setUcitano] = useState({})
   const [pokusaj, setPokusaj] = useState(0)
@@ -32,7 +38,7 @@ export default function PredmetViewer({ predmet, ucitaj, subject, onBack, chapte
 
   if (m) {
     if (p === 'greska') return <div className={s.poruka} role="alert"><p>Poglavlje se nije učitalo. Provjeri vezu i pokušaj ponovno.</p>
-      <button type="button" className={s.glavni} style={{ '--a': boja }} onClick={() => setPokusaj(pokusaj + 1)}>Učitaj ponovno</button></div>
+      <button type="button" className={s.glavni} onClick={() => setPokusaj(pokusaj + 1)}>Učitaj ponovno</button></div>
     if (!p) return <p className={s.poruka} role="status">Učitavam poglavlje…</p>
     const i = gotova.indexOf(m)
     return <Lekcija key={m.id} predmet={predmet} p={p} onBack={() => otvori(null)}
@@ -40,7 +46,7 @@ export default function PredmetViewer({ predmet, ucitaj, subject, onBack, chapte
   }
 
   return (
-    <div className={s.lekcija} style={{ '--a': boja }}>
+    <div className={s.lekcija}>
       <header className={s.naslovnica}>
         <div>
           <button type="button" className={s.natrag} onClick={onBack}>← Sve skripte</button>
@@ -49,7 +55,7 @@ export default function PredmetViewer({ predmet, ucitaj, subject, onBack, chapte
           <p className={s.uvod}>{uvod}</p>
           <a className={s.izvor} href={izvor.url} target="_blank" rel="noopener noreferrer">{izvor.naziv}</a>
         </div>
-        <Znak svg={znak} />
+        <Znak svg={temaPredmeta(predmet).znak} />
       </header>
       {cjeline.map(c => <section key={c.id} className={s.cjelina}>
         <h2>{c.naslov}</h2>

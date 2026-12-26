@@ -83,7 +83,7 @@ export default function Blok({ b, slike }) {
   const [[vrsta, v]] = Object.entries(b)
   switch (vrsta) {
     case 'p': return <p><T>{v}</T></p>
-    case 'slika': { const Slika = slike[v]; return <figure className={s.slika}><Slika /><figcaption><T>{b.opis}</T></figcaption></figure> }
+    case 'slika': { const Slika = slike[v]; return <figure className={s.slika}>{Slika ? <Slika /> : <p className={s.brojac}>Učitavam crtež…</p>}<figcaption><T>{b.opis}</T></figcaption></figure> }
     case 'kljuc': return <aside className={s.kljuc}><b>{v[0]}</b><p><T>{v[1]}</T></p></aside>
     case 'savjet': return <aside className={s.savjet}><b>{v[0]}</b><p><T>{v[1]}</T></p></aside>
     case 'greske': return <aside className={s.greske}><b>Česte zabune</b><ul>{v.map(g => <li key={g}><T>{g}</T></li>)}</ul></aside>

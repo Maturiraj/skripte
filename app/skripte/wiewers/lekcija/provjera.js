@@ -1,6 +1,7 @@
 // Provjera podataka predmeta na kosturu. Vraća popis grešaka; prazan popis znači da je sve u redu.
 // Koriste je __tests__/skripte/predmeti.test.js i autori: node app/skripte/wiewers/lekcija/provjeri.mjs bio 02
 import { OBITELJI, SEGMENTI, zadatci } from './obitelji.js'
+import { pregledajTemu } from './tema.js'
 
 // Obvezna polja bloka. Blokovi koji su samo tekst ili popis ovdje imaju null.
 const BLOKOVI = {
@@ -118,7 +119,7 @@ export function pregledajPoglavlje(p, zahtjevi, zajednicki) {
   for (const b of p.lekcije.flatMap(l => l.blokovi)) {
     const [[vrsta, v]] = Object.entries(b)
     if (!(vrsta in BLOKOVI)) g.push(`nepoznat blok ${vrsta}`)
-    else for (const k of BLOKOVI[vrsta] ?? []) if (v[k] === undefined || v[k].length === 0) g.push(`blok ${vrsta} nema ${k}`)
+    else for (const k of BLOKOVI[vrsta] ?? []) if (v[k] === undefined || (k !== 'pokriva' && v[k].length === 0)) g.push(`blok ${vrsta} nema ${k}`)
   }
   for (const k of SEGMENTI) for (const x of p[k] ?? []) g.push(...segment(k, x))
   for (const x of blokovi(p, 'slika')) if (!slike[x]) g.push(`nema crtež ${x}`)
@@ -132,8 +133,9 @@ export function pregledajPoglavlje(p, zahtjevi, zajednicki) {
 }
 
 /** Meta predmeta prema katalogu i popisu učitavanja. */
-export function pregledajPredmet({ poglavlja, cjeline, id, obitelj, boja, uvod, izvor }, katalog, ucitaj) {
-  const g = []
+export function pregledajPredmet(predmet, katalog, ucitaj) {
+  const { poglavlja, cjeline, id, obitelj, boja, uvod, izvor } = predmet
+  const g = pregledajTemu(predmet)
   if (!id || !/^#[0-9a-f]{6}$/i.test(boja) || !uvod || !izvor?.naziv || !/^https:\/\//.test(izvor.url)) g.push('meta: id, boja, uvod i izvor su obvezni')
   if (!OBITELJI[obitelj]) g.push(`nepoznata obitelj ${obitelj}`)
   if (!katalog.length) g.push('katalog je prazan')

@@ -5,6 +5,7 @@ import { ChapterView } from './wiewers/shared/StructuredSkriptaViewer'
 import { signedIn, Register } from './access'
 import Reader from './Reader'
 import GuestChapter from './GuestChapter'
+import PrvoPoglavlje from './wiewers/lekcija/PrvoPoglavlje'
 
 const back = { color:'#efb04a', textDecoration:'none' }
 const card = { display:'block', padding:'16px 18px', margin:'10px 0', border:'1px solid #8885', borderRadius:14, color:'inherit', textDecoration:'none' }
@@ -47,7 +48,8 @@ export default async function Page({ searchParams }) {
   </main>
 }
 
-function Content({ subject, meta, html, modul, poglavlje }) {
+function Content({ subject, meta, html, modul, poglavlje, lekcija, predmet }) {
+  if (lekcija) return <PrvoPoglavlje predmet={predmet} poglavlje={lekcija} />
   if (poglavlje) return <ChapterView subject={subject} module_={modul} chapter={poglavlje} allChapters={[poglavlje]} />
   const body = parse(html).querySelector('body')
   body?.querySelectorAll('script,style,noscript').forEach(el => el.remove())

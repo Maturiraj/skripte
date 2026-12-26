@@ -26,7 +26,7 @@ describe.each(predmeti)('%s', (sub) => {
     const { poglavlja, prvo, ucitajPrvo } = await pristupPredmetu(sub)
     expect(new Set(poglavlja.map((p) => `${p.level}/${p.id}`)).size).toBe(poglavlja.length)
     const otvoreno = await ucitajPrvo()
-    expect(otvoreno.html?.length > 5000 || otvoreno.poglavlje?.slug === prvo.id).toBe(true)
+    expect(otvoreno.html?.length > 5000 || otvoreno.poglavlje?.slug === prvo.id || otvoreno.lekcija?.id === prvo.id).toBe(true)
 
     const sadrzaj = dijelovi(await page(sub, prvo)).find((d) => d.props?.meta === prvo)
     expect(sadrzaj.props.html).toBe(otvoreno.html)

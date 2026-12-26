@@ -14,7 +14,7 @@
 .stupac i { display: block; height: 100%; background: var(--a); transition: width .3s; }
 .gumbi { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0; }
 .gumbi button { min-height: 44px; min-width: 44px; padding: 8px 14px; border-radius: 10px; border: 1px solid rgba(255,255,255,.18); background: transparent; color: var(--text); font: inherit; font-size: 15px; cursor: pointer; }
-.gumbi button[aria-pressed="true"] { background: var(--a); border-color: var(--a); color: #04181b; font-weight: 700; }
+.gumbi button[aria-pressed="true"] { background: var(--a); border-color: var(--a); color: var(--na, #04181b); font-weight: 700; }
 .gumbi button:disabled { opacity: .4; cursor: default; }
 .gumbi button:focus-visible { outline: 3px solid var(--a); outline-offset: 2px; }
 .opis { min-height: 3.2em; }

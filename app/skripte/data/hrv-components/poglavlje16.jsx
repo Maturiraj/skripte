@@ -1149,7 +1149,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
     <div class="box-int">
       <div class="box-int-lbl">🎭 Melkior i strah od mobilizacije</div>
       <div class="box-int-txt">
-        Melkior izgladnjuje vlastito tijelo da bi izbjegao vojsku. Ipak ga pozovu, ali zbog slabosti iz vojarne dospije u bolnicu. Kreće se među zagrebačkim boemima, među kojima su Ugo i Maestro. U radnji su važni i njegovi odnosi s Vivijanom i Enkom. Na kraju se, kad rat počne, i sam pokuša prijaviti u vojsku. Rastrojen, četveronoške odlazi prema <em>Zoopolisu</em>, gradu zvijeri.
+        Melkior izgladnjuje vlastito tijelo da bi izbjegao vojsku. Ipak ga pozovu, ali zbog slabosti iz vojarne dospije u bolnicu. Proglase ga nesposobnim i vrati se kući, no strah ostaje. Kreće se među zagrebačkim boemima, među kojima su Ugo i Maestro. U radnji su važni i njegovi odnosi s Vivijanom i Enkom. Na kraju se, kad rat počne, i sam pokuša prijaviti u vojsku. Rastrojen, četveronoške odlazi prema <em>Zoopolisu</em>, zoološkom vrtu čije ime upućuje na grad životinja.
       </div>
     </div>
 

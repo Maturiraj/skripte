@@ -905,7 +905,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskoči na sadržaj</a>
 
     <div class="tbl">
       <div class="cr"><div class="ck go">PRIMJER — Kafka</div><div class="cv"><em>„Roman Preobražaj, nastao 1915., ne pripada postmoderni — ali anticipira je kroz fragmentarnost prikaza, nepouzdanog pripovjedača i odbijanje razrješenja. Ova analiza pokazat će kako Kafka kroz Gregorovu metamorfozu konstruira paradigmu modernog otuđenja, otvarajući djelo postmodernoj recepciji."</em></div></div>
-      <div class="cr"><div class="ck t">PRIMJER — Marinković</div><div class="cv"><em>„Roman Kiklop, nastao 1965., pokazuje obilježja koja će teorija postmoderne later artikulirati: ironijsku distancu, fragmentarnost svijesti i intertekstualne slojeve mitologije. Melkior Tresić nije samo lik — on je pripovjedna strategija za propitivanje mogućnosti smisla u post-ratnoj zbilji."</em></div></div>
+      <div class="cr"><div class="ck t">PRIMJER — Marinković</div><div class="cv"><em>„Roman Kiklop, nastao 1965., pokazuje obilježja koja će teorija postmoderne later artikulirati: ironijsku distancu, fragmentarnost svijesti i intertekstualne slojeve mitologije. Melkior Tresić nije samo lik — on je pripovjedna strategija za propitivanje mogućnosti smisla u svijetu uoči rata."</em></div></div>
     </div>
 
     <!-- == SEC 03: MODEL RAZRADE == -->

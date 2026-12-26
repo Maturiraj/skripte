@@ -13,6 +13,7 @@
 
 import { rasporedOpcija } from './hrvOpcije';
 import ChapterWrapper from './ChapterWrapper';
+import { feedbackScript } from './hrvPisanje';
 import { SHARED_LANG_CSS } from './shared-lang-styles';
 
 import { lektiraHtml, katalogUrl, prviIspit, esejIspit } from './hrvKatalog';
@@ -181,7 +182,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
     <div class="hero-chapter">H26 &nbsp;·&nbsp; Jezikoslovlje &nbsp;·&nbsp; Interpunkcija</div>
     <h1 class="hero-title">Interpunkcija<br><span>zarez · crtica · navodnici · dvotočje</span></h1>
     <p class="hero-sub">
-      <strong>Sustavni vodič kroz interpunkciju hrvatskoga standardnog jezika.</strong> <em>Zarez</em> — 8 pravila (ispred „a, ali, no, nego, jer, da, koji", vokativ, apozicija), <em>crtica vs spojnica</em>, <em>navodnici „..."</em>, <em>dvotočje, uskličnik, upitnik, točkica, zagrade</em>. <strong>20 najčešćih interpunkcijskih grešaka</strong>, <em>Brzi interpunkcija drill</em> — 200 pitanja, <em>Scanner rečenice</em>, <em>Referentna tablica</em>. <strong>Interpunkcija = dio pravopisa = 20% maturalnih bodova.</strong>
+      <strong>Sustavni vodič kroz interpunkciju hrvatskoga standardnog jezika.</strong> <em>Zarez</em> — 8 pravila (ispred „a, ali, no, nego, jer, da, koji", vokativ, apozicija), <em>crtica vs spojnica</em>, <em>navodnici „..."</em>, <em>dvotočje, uskličnik, upitnik, točkica, zagrade</em>. <strong>20 najčešćih interpunkcijskih grešaka</strong>, <em>Brzi interpunkcija drill</em> — 200 pitanja, <em>Scanner rečenice</em>, <em>Referentna tablica</em>.
     </p>
     <div class="hero-chips">
         <span class="pill p-pa hchip">📖 Teorija</span>
@@ -5893,7 +5894,8 @@ hr:not([class]){
 }
 `;
 const STYLES_CSS = SHARED_LANG_CSS + '\n' + CHAPTER_CSS_DELTA;
-const SCRIPTS_JS = `/* ══ SUPABASE CONFIG ══ */
+const SCRIPTS_JS = `${feedbackScript}
+/* ══ SUPABASE CONFIG ══ */
 var SUPABASE_URL = 'https://your-project.supabase.co';
 var SUPABASE_ANON_KEY = 'your-anon-key-here';
 
@@ -9045,7 +9047,7 @@ function parserRenderResult(result){
           <div class="prs-info-card">
             <div class="prs-info-lbl">CONFIDENCE</div>
             <div class="prs-info-val" style="color:\${confColor}">\${Math.round(conf*100)}% · \${confLabel}</div>
-            <div class="prs-info-detail">\${conf >= 0.8 ? 'Pouzdano!' : conf >= 0.6 ? 'Provjeri ručno.' : 'Niska — koristi AI tutora.'}</div>
+            <div class="prs-info-detail">\${conf >= 0.8 ? 'Pouzdano!' : conf >= 0.6 ? 'Provjeri ručno.' : 'Niska. Provjeri ručno.'}</div>
           </div>
         </div>
       </div>
@@ -9073,7 +9075,7 @@ function parserRenderResult(result){
       
       <!-- Disclaimer -->
       <div style="margin-top:14px;padding:10px 12px;background:rgba(74,144,217,.05);border-left:3px solid var(--blue);border-radius:var(--r1);font-size:11.5px;color:var(--t2);line-height:1.5">
-        <strong style="color:var(--blue)">⚠ Napomena:</strong> Parser radi heuristički — nije savršen. Za teške rečenice koristi AI tutora ispod ili provjeri ručno koristeći Tab 1-3.
+        <strong style="color:var(--blue)">⚠ Napomena:</strong> Parser radi heuristički — nije savršen. Teške rečenice provjeri ručno koristeći Tab 1-3.
       </div>
       
     </div>
@@ -9217,32 +9219,7 @@ async function aiAsk(){
   answerEl.scrollIntoView({behavior:'smooth', block:'nearest'});
   
   try {
-    // 🚨 PRODUCTION TODO: Move this fetch to backend proxy (Next.js /api/ai-feedback)
-
-    // Current: API call from browser would expose API key in production.
-
-    // Plan: Next.js API route → Supabase tier check → proxy to Anthropic API → return result
-
-    const response = await fetch("https://api.anthropic.com/v1/messages", {
-      method: "POST",
-      headers: {"Content-Type": "application/json"},
-      body: JSON.stringify({
-        model: "claude-sonnet-4-20250514",
-        max_tokens: 1000,
-        system: \`Ti si AI profesor hrvatskog jezika specijaliziran za SINTAKSU za srednjoškolce pred maturom. Odgovaraj točno, jasno, s konkretnim primjerima na hrvatskom. Strukturiraj odgovor: 1) kratka definicija, 2) ključno pravilo, 3) 2-3 primjera s objašnjenjima, 4) trik za maturu. Maksimalno 200 riječi. Koristi <strong> za naglašavanje, <em> za primjere. Ne koristi markdown ## ili **. Specijalizacija: rečenični članovi (SPO-AAP), vrste rečenica, složene rečenice (nezavisno + zavisno, 6+12 vrsta), interpunkcija, veznici.\`,
-        messages: [{role: "user", content: question}]
-      })
-    });
-    
-    if(!response.ok){
-      throw new Error(\`API error: \${response.status}\`);
-    }
-    
-    const data = await response.json();
-    const text = data.content
-      .filter(b => b.type === 'text')
-      .map(b => b.text)
-      .join('\\n');
+    const text = await procijeniPisanje(\`Ti si AI profesor hrvatskog jezika specijaliziran za INTERPUNKCIJU za srednjoškolce pred maturom. Odgovaraj točno, jasno, s konkretnim primjerima na hrvatskom. Strukturiraj odgovor: 1) kratka definicija, 2) ključno pravilo, 3) 2-3 primjera s objašnjenjima, 4) trik za maturu. Maksimalno 200 riječi. Koristi <strong> za naglašavanje, <em> za primjere. Ne koristi markdown ## ili **. Specijalizacija: rečenični članovi (SPO-AAP), vrste rečenica, složene rečenice (nezavisno + zavisno, 6+12 vrsta), interpunkcija, veznici.\`, question);
     
     // Safe render — only allow specific HTML tags
     const safe = text
@@ -9586,7 +9563,7 @@ function diag0End(){
     msg='📚 Imaš osnovu, ali ima rupa. Krećemo s <strong>Zarez 8 pravila</strong> — najvažnija interpunkcija.';
     btnTxt='⭐ Zarez (8 pravila) →'; btnTab=1;
   } else {
-    msg='💪 Nije panika — interpunkcija je sustav koji se brzo savlada. Krećemo s <strong>Teorijom (Tab 0)</strong>. Najbitnije: zarez = 80% grešaka.';
+    msg='💪 Nije panika — interpunkcija je sustav koji se brzo savlada. Krećemo s <strong>Teorijom (Tab 0)</strong>. Prvo ponovi zarez.';
     btnTxt='📖 Teorija →'; btnTab=0;
   }
   document.getElementById('d0rtitle').textContent=\`\${d0score} / \${DIAG0_Q.length} — \${pct}%\`;
@@ -9764,7 +9741,7 @@ const TIPS=[
   '💡 <strong>Tab 3 tip:</strong> Nezavisno složene: ravnopravne (i, ali, ili). Zavisno složene: jedna ovisi o drugoj (da, jer, ako).',
   '💡 <strong>Tab 4 tip:</strong> 70 pojmova — filtriraj po kategoriji. Crvene zvjezdice = najčešće NCVVO pitanja.',
   '💡 <strong>Tab 5 tip:</strong> Sintaktički parser identificira rečenične članove i tip rečenice. Tree visualizer daje vizualni prikaz!',
-  '💡 <strong>Tab 6 tip:</strong> 30 kviz pitanja pokrivaju sve teme sintakse. Cilj: 85%+ prije mature.',
+  '💡 <strong>Tab 6 tip:</strong> 30 kviz pitanja pokriva teme ovoga poglavlja. Cilj: 85%+ prije mature.',
   '💡 <strong>Tab 7 tip:</strong> Pojmovnik + cheat sheet za interpunkciju — koristi ga za brzu provjeru pravila prije mature.',
 ];
 let tipShown={};

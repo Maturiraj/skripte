@@ -440,7 +440,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
     <div class="box-signal">
       <div class="box-signal-lbl">🎯 Zašto je ovo važno za maturu</div>
       <div class="box-signal-txt">
-        NCVVO često traži da prepoznaš <strong>koliko glasova ima neka riječ</strong> (ne slova!), da klasificiraš glas po kategoriji (npr. „je li /š/ frikativ ili afrikata?"), ili da prepoznaš koji su fonemi prisutni u minimalnom paru.
+        Vježbaj prepoznati <strong>koliko glasova ima neka riječ</strong> (ne slova!), razvrstati glas (npr. „je li /š/ frikativ ili afrikata?") i pronaći foneme koji razlikuju minimalni par.
       </div>
     </div>
 
@@ -1099,7 +1099,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
     <div class="box-int">
       <div class="box-int-lbl">🎯 Najvažniji tab u H19</div>
       <div class="box-int-txt">
-        Glasovne promjene su <strong>#1 fonološka tema</strong> na maturi. NCVVO najčešće traži: prepoznaj koja se promjena dogodila, objasni pravilo, napiši primjer. <strong>Razumij uzrok</strong> (kontekst koji pokreće promjenu) + <strong>rezultat</strong> (što se mijenja).
+        Glasovne promjene vježbaj u tri koraka: prepoznaj koja se promjena dogodila, objasni pravilo, napiši primjer. <strong>Razumij uzrok</strong> (kontekst koji pokreće promjenu) + <strong>rezultat</strong> (što se mijenja).
       </div>
     </div>
 
@@ -1492,7 +1492,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
     <div class="box-int">
       <div class="box-int-lbl">🎯 Zašto je ovo važno</div>
       <div class="box-int-txt">
-        Hrvatski je <strong>prozodijski složen jezik</strong> — ima 4 različita naglaska koji razlikuju značenje (<em>pȁs</em> vs. <em>pâs</em>). NCVVO često pita da prepoznaš naglasak, objasniš pravila distribucije ili identificiraš slog. Audio demo ti pomaže čuti razlike.
+        Hrvatski je <strong>prozodijski složen jezik</strong> — ima 4 različita naglaska koji razlikuju značenje (<em>pȁs</em> vs. <em>pâs</em>). Vježbaj prepoznati naglasak i naglašeni slog te objasniti pravila raspodjele. Audio demo ti pomaže čuti razlike.
       </div>
     </div>
 
@@ -1878,7 +1878,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
       <div class="box-int-lbl">📚 Pojmovnik — svi pojmovi Fonetike i fonologije</div>
       <div class="box-int-txt">
         <strong>55 pojmova u 7 kategorija</strong> — sve što trebaš znati za NCVVO pitanja o fonetici. Klikni karticu za definiciju. Filtriraj po kategoriji ispod.<br><br>
-        <strong>⭐ Kritični pojmovi</strong> (najčešće pitani): fonem, alofon, minimalni par, jotacija, palatalizacija, 4 naglaska, jat, IPA.
+        <strong>⭐ Ključni pojmovi</strong>: fonem, alofon, minimalni par, jotacija, palatalizacija, 4 naglaska, jat, IPA.
       </div>
     </div>
 

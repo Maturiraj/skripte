@@ -10512,7 +10512,7 @@ const TIPS=[
   '💡 <strong>Tab 3 tip:</strong> Nezavisno složene: ravnopravne (i, ali, ili). Zavisno složene: jedna ovisi o drugoj (da, jer, ako).',
   '💡 <strong>Tab 4 tip:</strong> 70 pojmova — filtriraj po kategoriji. Crvene zvjezdice = najčešće NCVVO pitanja.',
   '💡 <strong>Tab 5 tip:</strong> Sintaktički parser identificira rečenične članove i tip rečenice. Tree visualizer daje vizualni prikaz!',
-  '💡 <strong>Tab 6 tip:</strong> 30 kviz pitanja pokrivaju sve teme sintakse. Cilj: 85%+ prije mature.',
+  '💡 <strong>Tab 6 tip:</strong> Kviz pokriva teme ovoga poglavlja. Cilj: 85%+ prije mature.',
   '💡 <strong>Tab 7 tip:</strong> Pojmovnik + cheat sheet za esej — koristi ga za brzu reviziju strukture, stila i najčešćih pravila.',
 ];
 let tipShown={};

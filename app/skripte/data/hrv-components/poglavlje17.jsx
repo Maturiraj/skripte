@@ -450,7 +450,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
     </div>
 
     <!-- SEC 09: Statistika -->
-    <div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">09 · Što se najčešće pita na maturi</div><div class="sec-line"></div></div>
+    <div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">09 · Za ponavljanje</div><div class="sec-line"></div></div>
 
     <div class="box-int">
       <div class="box-int-lbl">📊 Top 10 figura prema učestalosti na NCVVO ispitima (2015.–2024.)</div>
@@ -465,7 +465,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
         <strong>8. Ironija</strong><br>
         <strong>9. Aliteracija</strong><br>
         <strong>10. Gradacija</strong><br><br>
-        <em>Ako savladaš ovih 10 na razini <strong>funkcionalne interpretacije</strong> (2. razina SEC 03), prošao si 80% svih ulomaka iz posljednjih 10 godina mature.</em>
+        <em>Ako savladaš ovih 10 na razini <strong>funkcionalne interpretacije</strong> (2. razina SEC 03), lakše ćeš obraditi i nepoznat ulomak.</em>
       </div>
     </div>
 
@@ -510,7 +510,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
       <span class="pill p-pa">15 tropa</span>
       <span class="pill p-br">figure značenja</span>
       <span class="pill p-go">najvažnija kategorija</span>
-      <span class="pill p-t">60% ispitnih pitanja</span>
+      <span class="pill p-t">prijenos značenja</span>
     </div>
 
     <div class="box-int" style="margin-bottom:20px">
@@ -973,7 +973,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
       <span class="pill p-pa">10 figura riječi</span>
       <span class="pill p-br">leksička razina</span>
       <span class="pill p-go">epitet dominira</span>
-      <span class="pill p-t">20% ispita</span>
+      <span class="pill p-t">odnos značenja</span>
     </div>
 
     <div class="box-int" style="margin-bottom:20px">
@@ -1306,7 +1306,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
       <div class="box-key-lbl">🎯 Top 3 figure riječi koje MORAŠ znati</div>
       <div class="box-key-txt">
         <strong>1. Epitet</strong> — prisutan u svakom ulomku poezije. Loše znati → loš odgovor.<br>
-        <strong>2. Apostrofa</strong> — lako prepoznati (oslovljavanje + uzvik); često na maturi.<br>
+        <strong>2. Apostrofa</strong> — prepoznaješ je po izravnom oslovljavanju.<br>
         <strong>3. Kontrast / antiteza</strong> — temelj mnogih djela (posebno H16 Glembajevi). Esej bez kontrasta = slab esej.
       </div>
     </div>
@@ -1333,7 +1333,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
       <span class="pill p-pa">12 figura rečenice</span>
       <span class="pill p-br">sintaktička razina</span>
       <span class="pill p-go">anafora + gradacija</span>
-      <span class="pill p-t">15% ispita</span>
+      <span class="pill p-t">red riječi</span>
     </div>
 
     <div class="box-int" style="margin-bottom:20px">
@@ -1680,7 +1680,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
       <span class="pill p-pa">8 figura zvuka</span>
       <span class="pill p-br">fonetska razina</span>
       <span class="pill p-go">temelj poezije</span>
-      <span class="pill p-t">5% ispita</span>
+      <span class="pill p-t">zvuk</span>
     </div>
 
     <div class="box-int" style="margin-bottom:20px">
@@ -3303,6 +3303,8 @@ function scannerClear(){
   const ta = document.getElementById('scanner-in');
   const out = document.getElementById('scanner-out');
   if(ta){ ta.value=''; scannerCount(); }
+  if(out) out.innerHTML = '';
+}
 
 function scannerDemo(){
   const ta = document.getElementById('scanner-in');
@@ -3311,8 +3313,7 @@ function scannerDemo(){
   scannerCount();
   scannerGo();
 }
-  if(out) out.innerHTML = '';
-}
+
 
 function scannerGo(){
   const ta = document.getElementById('scanner-in');
@@ -3698,7 +3699,7 @@ window.sw=function(n){
 ═══════════════════════════════════ */
 const TIPS=[
   '💡 <strong>Tab 0 tip:</strong> Ne uči sve 45 figura napamet — fokus na top 10 (metafora, personifikacija, epitet, usporedba, anafora, hiperbola, kontrast, ironija, aliteracija, gradacija).',
-  '💡 <strong>Tab 1 tip:</strong> Tropi (metafora, ironija, hiperbola) su najvažnija kategorija — 60% ispitnih pitanja je iz ove skupine.',
+  '💡 <strong>Tab 1 tip:</strong> Tropi (metafora, ironija, hiperbola) prenose značenje. Uz naziv uvijek objasni i učinak.',
   '💡 <strong>Tab 2 tip:</strong> Epitet i apostrofa su najčešće figure riječi — vrijedi ih sigurno naučiti.',
   '💡 <strong>Tab 3 tip:</strong> Anafora i gradacija su najvažnije figure rečenice. Razlikuj anaforu (početak) od epifore (kraj).',
   '💡 <strong>Tab 4 tip:</strong> Čitaj ulomke naglas — figure zvuka (aliteracija, asonanca, onomatopeja) bolje čuješ nego vidiš.',

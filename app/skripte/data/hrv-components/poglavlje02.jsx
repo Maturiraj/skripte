@@ -265,7 +265,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
     <div class="soft-hint">
       <div class="soft-hint-ico">💡</div>
       <div class="soft-hint-body">
-        Tema <b>hrvatska pismenost i Bašćanska ploča</b> pojavljuje se redovito u teoriji književnosti — <b>jedna od najčešće obrađenih tema srednjeg vijeka</b>.
+        Tema <b>hrvatska pismenost i Bašćanska ploča</b> povezuje povijest jezika i početke hrvatske književnosti.
       </div>
       <a href="/discere?q=srednji_vijek&ctx=h02_soft_hint" class="soft-hint-link" onclick="track('upsell_click',{ctx:'soft_hint_sr_vijek',target:'discere'},'conversion')">Pogledaj u Discere ›</a>
     </div>
@@ -502,7 +502,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
 
         <!-- Pojmovi koji najčešće dolaze -->
         <div class="cheat-col">
-          <div class="cheat-col-ttl">📌 Top pojmovi (često na maturi)</div>
+          <div class="cheat-col-ttl">📌 Ključni pojmovi</div>
           <ul class="cheat-list">
             <li><b>Glagoljica</b> = najstarije slavensko pismo (9. st.)</li>
             <li><b>Obla vs uglata glagoljica</b> = starija vs mlađa varijanta</li>
@@ -1976,7 +1976,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
         <div class="upsell-ico wordmark">Discere</div>
         <div class="upsell-body">
           <div class="upsell-title">Simulator mature <span class="upsell-badge standard">STANDARD</span> <span class="upsell-badge" style="color:var(--t3);border-color:var(--bdm);background:transparent;font-size:8px">9,99 €/mj · uklj. u PRO</span></div>
-          <div class="upsell-desc"><strong>Završio si H02 — sada testiraj u stvarnim uvjetima.</strong> Srednji vijek i hrvatska pismenost pojavljuju se u teoriji književnosti na gotovo svakoj maturi. Riješi ih s timerom i automatskim ocjenjivanjem.</div>
+          <div class="upsell-desc"><strong>Završio si H02 — sada testiraj u stvarnim uvjetima.</strong> Riješi zadatke s timerom i automatskim ocjenjivanjem.</div>
         </div>
         <a href="/discere?subject=hrvatski&topic=antika&ctx=h01_checkpoint" class="upsell-cta" onclick="track('upsell_click',{ctx:'checkpoint_finale',target:'discere'},'conversion')">Isprobaj ›</a>
       </div>
@@ -2041,7 +2041,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
       <span class="foot-fb-q">Imaš prijedlog ili si uočio grešku?</span>
       <button type="button" class="foot-fb-btn" onclick="openFeedbackModal()">📝 Prijavi ›</button>
       <span class="foot-fb-or">ili e-mail</span>
-      <a href="mailto:maturirajgreske@gmail.com?subject=H01%20%E2%80%94%20prijava%20gre%C5%A1ke&amp;body=Poglavlje%3A%20H01%20Temelji%20civilizacije%20i%20antika%0ATab%3A%20%0A%0AOpis%3A%0A" class="foot-fb-mail" onclick="track('ext_link_click',{target:'mailto_feedback'},'engagement')">maturirajgreske@gmail.com</a>
+      <a href="mailto:maturirajgreske@gmail.com?subject=H02%20%E2%80%94%20prijava%20gre%C5%A1ke&amp;body=Poglavlje%3A%20H02%20Srednji%20vijek%20i%20hrvatska%20pismenost%0ATab%3A%20%0A%0AOpis%3A%0A" class="foot-fb-mail" onclick="track('ext_link_click',{target:'mailto_feedback'},'engagement')">maturirajgreske@gmail.com</a>
     </div>
   </footer>
 

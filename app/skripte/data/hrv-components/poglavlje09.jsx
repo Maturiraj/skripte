@@ -595,7 +595,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskoči na sadržaj</a>
 
         <!-- Top pojmovi -->
         <div class="cheat-col">
-          <div class="cheat-col-ttl">📌 Top pojmovi (često na maturi)</div>
+          <div class="cheat-col-ttl">📌 Ključni pojmovi</div>
           <ul class="cheat-list">
             <li><b>egzistencijalizam</b> — egzistencija prethodi esenciji, čovjek sam stvara smisao</li>
             <li><b>apsurd</b> — sukob čovjekove žudnje za smislom i nijemog svijeta</li>

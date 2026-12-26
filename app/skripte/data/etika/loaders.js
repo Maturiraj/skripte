@@ -1,0 +1,21 @@
+// Generirano alatom uvoz_etike.py iz dostavljene arhive.
+export const etikaLoaders = {
+  e00: () => import('./e00'),
+  e01: () => import('./e01'),
+  e02: () => import('./e02'),
+  e03: () => import('./e03'),
+  e04: () => import('./e04'),
+  e05: () => import('./e05'),
+  e06: () => import('./e06'),
+  e07: () => import('./e07'),
+  e08: () => import('./e08'),
+  e09: () => import('./e09'),
+  e10: () => import('./e10'),
+  e11: () => import('./e11'),
+  e12: () => import('./e12'),
+  e13: () => import('./e13'),
+  e14: () => import('./e14'),
+  e15: () => import('./e15'),
+  e16: () => import('./e16'),
+  e17: () => import('./e17'),
+}

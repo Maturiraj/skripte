@@ -77,6 +77,14 @@ describe('Hrvatski · vježbe', () => {
     expect(screen.queryByText('Sakrij objašnjenje')).toBeNull()
   })
 
+  it('u usporedbi članka i tablice T prikazuje svaki mjesec samo jednom', () => {
+    history.replaceState(null, '', '#HRV-D13-019')
+    open('h31')
+    const table = screen.getByRole('table')
+    expect(table.rows.length).toBe(3)
+    expect(Array.from(table.rows, row => row.cells[0].textContent)).toEqual(['Mjesec', 'Rujan', 'Listopad'])
+  })
+
   it('otvara pitanje s tablicom prema identifikatoru i radi kad je pohrana blokirana', () => {
     history.replaceState(null, '', '#HRV-17-012')
     vi.stubGlobal('localStorage', { getItem: () => null, setItem: () => { throw new Error('kvota') } })

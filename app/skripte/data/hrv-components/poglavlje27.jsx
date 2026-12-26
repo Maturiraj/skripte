@@ -19,7 +19,7 @@ const ESSAY_MIN_WORDS_FOR_SCORING = Math.ceil(ESSAY_TARGET_WORDS * 0.9);
 const ESSAY_DURATION_MINUTES = 160;
 
 import { feedbackScript } from './hrvPisanje';
-import { lektiraHtml, prviIspit, esejIspit } from './hrvKatalog';
+import { lektiraHtml, katalogUrl, prviIspit, esejIspit } from './hrvKatalog';
 
 const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
 <noscript>
@@ -287,6 +287,23 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
         <strong style="color:var(--red)">Školski esej nosi do 30 od ukupno 110 bodova.</strong> Pet sastavnica vrednuje se s po 0–3 boda: središnja tvrdnja, argumentacija, povezanost teksta, upotreba rječnika te pravopisna i gramatička točnost. Zbroj do 15 bodova množi se s dva.
         <p>Za prolaz treba pristupiti svima trima cjelinama i ostvariti minimalni prag u oba dijela ispita: u čitanju, književnosti i jeziku zajedno sa sažetkom te zasebno u eseju.</p>
         <p>Esej se ne vrednuje ako je središnja tvrdnja ocijenjena nulom, ako ima manje od ${ESSAY_MIN_WORDS_FOR_SCORING} riječi, ako je rukopis potpuno nečitak ili ako je cijeli tekst napisan velikim tiskanim slovima.</p>
+        <h3>Što se vrednuje u razradi 2026./2027.?</h3>
+        <p>Za najvišu ocjenu središnje tvrdnje (3 boda) jasno i točno odgovori na pitanje, pokaži da razumiješ cijelo djelo i zadrži samo podatke koji podupiru odgovor. Nakon svakog odlomka dopiši na rub papira što si njime dokazao.</p>
+        <details>
+          <summary>Provjeri se · može li nejasno izrečena tvrdnja dobiti dva boda?</summary>
+          <p>Može. Ako tvrdnja nije jasna ili izostane, a cijela je razrada usmjerena na zadatak, ljestvica predviđa 2 boda za tu sastavnicu. Isti broj bodova može dobiti točna, ali općenita tvrdnja uz uglavnom usmjerenu razradu koja sadrži i poneki nevažan podatak.</p>
+          <p>Vrlo općenita tvrdnja i tek djelomično usmjerena razrada odgovaraju opisu za 1 bod. Kada nema razrađene tvrdnje i esej ne odgovara na smjernice, ta sastavnica dobiva 0 i esej se ne vrednuje.</p>
+        </details>
+        <details>
+          <summary>Vježba · kako Hamletovu odluku povezati s kontekstom?</summary>
+          <p>Zašto Hamlet traži dodatnu provjeru kraljeve krivnje? Usporedi dva početka argumenta. „Shakespeare je renesansni dramatičar.” „Hamlet se služi kazališnom predstavom kako bi iskušao istinitost optužbe koju je čuo od duha.”</p>
+          <details>
+            <summary>Prikaži obrazloženje i sljedeći korak</summary>
+            <p>Druga rečenica povezuje postupak lika s pitanjem. U prizoru predstave izdvoji nagli prekid izvedbe i objasni kako kraljeva reakcija mijenja Hamletovu procjenu. Postupak predstave u predstavi pretvara gledatelja u predmet promatranja. Tu možeš povezati renesansno propitivanje autoriteta s Hamletovom potrebom da sam prosudi dokaze. Prva rečenica sama samo imenuje razdoblje.</p>
+            <p>Za cjelovitu argumentaciju razradi dva ili tri argumenta. Poveži sadržaj i stil zadanoga ulomka s djelom u cjelini, objasni njegovu ulogu i uključi književnopovijesni kontekst. Uvijek odaberi dokaze iz stvarno zadanoga ulomka.</p>
+          </details>
+        </details>
+        <p><a href="${katalogUrl}#page=26" target="_blank" rel="noopener noreferrer">NCVVO · tablica 11, str. 24–25 (PDF 26–27)</a></p>
       </div>
     </div>
     
@@ -640,7 +657,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
     </div>
 
     <!-- MODELNI ESEJ -->
-    <div class="sec-hdr mt-32"><div class="sec-line"></div><div class="sec-badge">📜 Ogledni primjer · ocjena 5</div><div class="sec-line"></div></div>
+    <div class="sec-hdr mt-32"><div class="sec-line"></div><div class="sec-badge">📜 Primjer za analizu</div><div class="sec-line"></div></div>
     
     <div style="padding:18px 22px;background:var(--ele);border:1px solid var(--bd);border-left:3px solid var(--green);border-radius:var(--r2);margin:14px 0">
       <div style="font-family:var(--mono);font-size:10px;letter-spacing:1.5px;color:var(--green);margin-bottom:6px">📜 TEMA</div>
@@ -936,7 +953,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
     </div>
 
     <!-- MODELNI ESEJ -->
-    <div class="sec-hdr mt-32"><div class="sec-line"></div><div class="sec-badge">📜 Ogledni primjer · ocjena 5</div><div class="sec-line"></div></div>
+    <div class="sec-hdr mt-32"><div class="sec-line"></div><div class="sec-badge">📜 Primjer za analizu</div><div class="sec-line"></div></div>
     
     <div style="padding:18px 22px;background:var(--ele);border:1px solid var(--bd);border-left:3px solid var(--green);border-radius:var(--r2);margin:14px 0">
       <div style="font-family:var(--mono);font-size:10px;letter-spacing:1.5px;color:var(--green);margin-bottom:6px">📜 TEMA</div>
@@ -946,12 +963,12 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
       
       <div style="font-family:var(--mono);font-size:10px;letter-spacing:1.5px;color:var(--gold);margin-bottom:6px">🟢 UVOD</div>
       <div style="font-family:var(--serif);font-size:14px;line-height:1.7;color:var(--t2);margin-bottom:14px;padding:12px 16px;background:rgba(80,200,120,.04);border-radius:var(--r1)">
-        Prosječan tinejdžer u Hrvatskoj danas provede preko četiri sata dnevno na društvenim mrežama. Instagram, TikTok i Snapchat oblikuju njegovu sliku svijeta, prijateljstva, pa i samopoimanje. Mnogi tvrde da te platforme povezuju i obrazuju — no <strong>argumenti pokazuju da društvene mreže više štete nego koriste mladima</strong>, ponajprije kroz mentalno zdravlje, pažnju i autentičnost.
+        Zamisli da se u školi odrekneš društvenih mreža na jedan dan. Instagram, TikTok i Snapchat oblikuju njegovu sliku svijeta, prijateljstva, pa i samopoimanje. Mnogi tvrde da te platforme povezuju i obrazuju — no <strong>argumenti pokazuju da društvene mreže više štete nego koriste mladima</strong>, ponajprije kroz mentalno zdravlje, pažnju i autentičnost.
       </div>
       
       <div style="font-family:var(--mono);font-size:10px;letter-spacing:1.5px;color:var(--gold);margin-bottom:6px">🟡 ARGUMENTI ZA TEZU</div>
       <div style="font-family:var(--serif);font-size:14px;line-height:1.7;color:var(--t2);margin-bottom:14px;padding:12px 16px;background:rgba(233,180,70,.04);border-radius:var(--r1)">
-        Prvo, istraživanja pokazuju jasnu vezu između prekomjerne upotrebe društvenih mreža i depresije. Studija sa Sveučilišta u Pennsylvaniji (2018.) pokazala je da ograničavanje upotrebe mreža na 30 minuta dnevno smanjuje simptome depresije za gotovo 40 %. Razlog je <strong>kultura usporedbe</strong> — mladi vide samo „najbolje" trenutke tuđih života i osjećaju vlastiti život manjkavim.
+        Prvo, objave pokazuju samo odabrane trenutke. Učenik koji gleda fotografije s natjecanja vidi tuđe medalje, ali rijetko vidi tuđe neuspjehe. Uspoređuje li s njima svoje svakodnevne teškoće, može steći pogrešan dojam o vlastitim sposobnostima.
         <br><br>
         Drugo, kontinuirani ulazak na obavijesti razara sposobnost dubokog fokusa. Algoritmi su dizajnirani za <strong>maksimalnu vremensku potrošnju</strong>, ne za korist korisnika. Posljedica je da mladi sve teže čitaju cijele knjige, prate predavanja ili samostalno razmišljaju. Pažnja postaje rasuta.
         <br><br>
@@ -960,7 +977,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
       
       <div style="font-family:var(--mono);font-size:10px;letter-spacing:1.5px;color:var(--gold);margin-bottom:6px">🟠 PROTUARGUMENTI + OPOVRGAVANJE</div>
       <div style="font-family:var(--serif);font-size:14px;line-height:1.7;color:var(--t2);margin-bottom:14px;padding:12px 16px;background:rgba(184,117,74,.04);border-radius:var(--r1)">
-        Protivnici će reći da društvene mreže povezuju ljude i otvaraju nove obrazovne mogućnosti. To je dijelom istina — preko TikToka mlade osobe danas uče jezike, povijest, znanost. No taj „obrazovni" segment čini manje od 10 % vremena provedenog na mrežama; ostatak je beskonačno listanje. Također, „povezivanje" je često površno — broj pratitelja ne odgovara broju stvarnih prijatelja, što potvrđuje studija Roberta Putnama o socijalnom kapitalu.
+        Zagovornici mreža ističu mogućnost učenja. Kratak video može pomoći pri izgovoru nove riječi. No nakon njega automatski se pokreće novi sadržaj i učenik lako zaboravi zašto je otvorio aplikaciju. Korisno je unaprijed odlučiti što želi naučiti i kada će završiti.
       </div>
       
       <div style="font-family:var(--mono);font-size:10px;letter-spacing:1.5px;color:var(--gold);margin-bottom:6px">🔴 ZAKLJUČAK</div>
@@ -969,7 +986,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
       </div>
       
       <div style="margin-top:14px;padding-top:12px;border-top:1px solid var(--bd);font-family:var(--mono);font-size:11px;color:var(--t3);letter-spacing:.8px">
-        ✓ jasna teza · ✓ 3 argumenta · ✓ statistike · ✓ protuargumenti · ✓ rješenje
+        ✓ jasna teza · ✓ 3 argumenta · ✓ konkretni primjeri · ✓ protuargumenti · ✓ rješenje
       </div>
     </div>
 
@@ -1035,7 +1052,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
         
         <div class="esej-label esej-label-razrada">🟡 ARGUMENTI ZA TEZU</div>
         <div class="esej-text esej-text-razrada">
-          Prvo, <strong>statistike pokazuju</strong> da samo 100 najvećih korporacija proizvodi preko 70 % globalnih emisija ugljičnog dioksida. Najveći proizvođači — naftne kompanije, tvrtke za prerade ugljena, kemijska industrija — već desetljećima znaju za klimatski utjecaj svojih aktivnosti, ali su sustavno odgađali transformaciju. Pojedinac koji recikllira plastiku ne može svojim ponašanjem nadoknaditi posljedice djelovanja jedne rafinerije.
+        Prvo, proizvođač može promijeniti cijelu proizvodnu liniju. Ako za svaki proizvod smanji količinu ambalaže, ušteda se ponavlja pri svakoj kupnji. Pojedini kupac može birati samo između proizvoda koje trgovina nudi.
           <br><br>
           Drugo, <strong>države imaju regulatornu moć</strong> koju pojedinci nemaju. Zelena tranzicija, oporezivanje emisija, ulaganja u obnovljive izvore — sve su to mehanizmi koji djeluju isključivo na razini politike. Zemlje koje su rano uvele takve mjere (Danska, Njemačka) već vide rezultate: smanjenje emisija uz ekonomski rast.
           <br><br>
@@ -1053,7 +1070,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
         </div>
         
         <div class="esej-checklist">
-          ✓ jasna teza · ✓ 3 argumenta · ✓ statistike · ✓ protuargumenti · ✓ moralni poziv
+          ✓ jasna teza · ✓ 3 argumenta · ✓ konkretni primjeri · ✓ protuargumenti · ✓ moralni poziv
         </div>
       </div>
     </details>
@@ -1171,7 +1188,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
     </div>
 
     <!-- MODELNI ESEJ -->
-    <div class="sec-hdr mt-32"><div class="sec-line"></div><div class="sec-badge">📜 Ogledni primjer · ocjena 5</div><div class="sec-line"></div></div>
+    <div class="sec-hdr mt-32"><div class="sec-line"></div><div class="sec-badge">📜 Primjer za analizu</div><div class="sec-line"></div></div>
     
     <div style="padding:18px 22px;background:var(--ele);border:1px solid var(--bd);border-left:3px solid var(--green);border-radius:var(--r2);margin:14px 0">
       <div style="font-family:var(--mono);font-size:10px;letter-spacing:1.5px;color:var(--green);margin-bottom:6px">📜 TEMA</div>
@@ -1689,7 +1706,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
     <div style="padding:18px;background:rgba(224,82,82,.04);border:1px solid var(--bd);border-left:3px solid var(--red);border-radius:var(--r2);margin:14px 0">
       <ol style="margin:0;padding-left:20px;font-size:13px;line-height:1.8;color:var(--t2)">
         <li><strong style="color:var(--red)">Najmanje ${ESSAY_TARGET_WORDS} riječi</strong> — pri vrednovanju dopušteno do ${ESSAY_MIN_WORDS_FOR_SCORING}</li>
-        <li><strong style="color:var(--red)">Jasna teza u uvodu</strong> — bez teze, esej je nestrukturiran</li>
+        <li><strong style="color:var(--red)">Jasna teza u uvodu</strong> — provjeri odgovara li svaki odlomak na pitanje</li>
         <li><strong style="color:var(--red)">UKR struktura</strong> — uvod, razrada i zaključak</li>
         <li><strong style="color:var(--red)">${ESSAY_DURATION_MINUTES} minuta</strong> — čitanje i planiranje, pisanje, završna provjera</li>
         <li><strong style="color:var(--red)">Citati u navodnicima</strong> — hrvatski „…” ne engleski "..."</li>

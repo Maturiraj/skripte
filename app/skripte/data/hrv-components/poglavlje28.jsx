@@ -283,6 +283,16 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
         <strong style="color:var(--red)">Sažetak nosi najviše 18 bodova.</strong> Sadržaj, organizacija teksta i stil te jezična točnost vrednuju se s 0–3 boda po sastavnici. Zbroj od najviše 9 bodova množi se s 2. <a href="https://www.ncvvo.hr/wp-content/uploads/2026/09/HRV-2027.pdf#page=23" target="_blank" rel="noopener noreferrer">Ljestvica NCVVO-a</a>.
       </div>
       <div style="font-size:13px;line-height:1.6;color:var(--t2);margin-top:8px">Zadani je raspon <strong>200–250 riječi</strong>. Dopušteno odstupanje od 10 % na svakoj granici znači da zbog duljine otpadaju radovi s manje od 180 ili više od 275 riječi. Sažetak se također neće vrednovati ako ima 0 bodova za sadržaj, ako je rukopis potpuno nečitak ili ako je napisan velikim tiskanim slovima. <a href="https://www.ncvvo.hr/wp-content/uploads/2026/09/HRV-2027.pdf#page=25" target="_blank" rel="noopener noreferrer">Posebne situacije u vrednovanju</a>.</div>
+      <details class="box-int">
+        <summary>Provjeri se · je li 190 riječi dovoljno za vrednovanje?</summary>
+        <p>Da, po duljini. To je unutar dopuštenoga odstupanja. Ipak ciljaj na 200–250 riječi. Ako si napisao 190, provjeri nedostaje li važna pojedinost koja objašnjava osnovnu misao. Nemoj dodavati vlastito mišljenje radi duljine.</p>
+        <p>Primjer polaznoga teksta za vježbu glasi „U lipnju su učenici posudili dvostruko više knjiga jer je knjižnica produljila radno vrijeme do osam sati navečer.”</p>
+        <details>
+          <summary>Preoblikuj primjer pa usporedi rješenje</summary>
+          <p>„Zahvaljujući duljem radu knjižnice učenička se posudba u lipnju udvostručila.” Sačuvani su uzrok, skupina, razdoblje i razmjer promjene. Točan sat zatvaranja sporedan je ako se objašnjava porast posudbe. Rečenica „Knjižnice bi uvijek trebale raditi dulje” unijela bi tvoj stav.</p>
+          <p>U cijelome sažetku još provjeri autora i naslov, temu, namjenu i autorov stav, logičan slijed misli te jezičnu točnost.</p>
+        </details>
+      </details>
     </div>
     
     <div style="display:grid;gap:8px;margin:16px 0">
@@ -828,7 +838,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
     
     <div class="box-int">
       <div class="box-int-lbl">⚠️ Najvažnije pravilo</div>
-      <div class="box-int-txt"><strong>Znati što NE raditi važnije je nego znati što raditi.</strong> 80% bodova se gubi zbog samo nekoliko klasičnih grešaka. Pogledaj prije pisanja prvog sažetka.</div>
+      <div class="box-int-txt"><strong>Znati što NE raditi važnije je nego znati što raditi.</strong> Usporedi ove primjere sa svojim tekstom prije završne provjere.</div>
     </div>
 
     <div class="sec-hdr mt-32"><div class="sec-line"></div><div class="sec-badge">🚫 1. NE — Doslovno prepisivanje ⭐</div><div class="sec-line"></div></div>

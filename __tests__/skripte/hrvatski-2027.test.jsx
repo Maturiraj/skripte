@@ -127,3 +127,19 @@ describe('Hrvatski jezik 2026./2027.', () => {
     for (const chapter of [esej, sazetak]) expect(chapter.scriptsJs).toContain(feedbackScript)
   })
 })
+
+it('H27 i H28 nude provjeru kriterija i objašnjenje graničnih slučajeva', () => {
+  for (const [html, pitanje, odgovor] of [
+    [esej.bodyHtml, 'nejasno izrečena tvrdnja', 'cijela je razrada usmjerena na zadatak'],
+    [sazetak.bodyHtml, '190 riječi', 'Sačuvani su uzrok'],
+  ]) {
+    const template = document.createElement('template')
+    template.innerHTML = html
+    const details = [...template.content.querySelectorAll('details')].find(el =>
+      el.querySelector('summary')?.textContent.includes(pitanje))
+    expect(details?.textContent).toContain(odgovor)
+  }
+  expect(esej.bodyHtml).toContain('HRV-2027.pdf#page=26')
+  expect(esej.bodyHtml).not.toContain('Ogledni primjer · ocjena 5')
+  expect(sazetak.bodyHtml).not.toContain('80% bodova')
+})

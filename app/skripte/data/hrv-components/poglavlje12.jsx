@@ -610,7 +610,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
 
     <div class="box-int">
       <div class="box-int-lbl">📝 Što NCVVO može pitati iz H12 — konkretni primjeri</div>
-      <div class="box-int-txt">Katalog 2026./2027. na str. 19 navodi Juditu među epovima uz ishod SŠ HJ B.3.2. Na str. 20 nalazi se zaseban izbor za školski esej. Judita nije u tom izboru.</div>
+      <div class="box-int-txt">Katalog 2026./2027. na str. 16 (PDF 18) navodi Juditu među epovima uz ishod SŠ HJ B.3.2. Na str. 20 (PDF 22) nalazi se zaseban izbor za školski esej. Judita nije u tom izboru.</div>
     </div>
 
     <div class="scene-list" style="margin-bottom:0">

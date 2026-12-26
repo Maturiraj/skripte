@@ -3,18 +3,19 @@ const etape = 'Tri etape razvoja stanovništva su predtranzicijska (visoka rodno
 const hrvatska = 'Hrvatska je u posttranzicijsku etapu ušla 1980-ih. Kad broj umrlih premaši broj živorođenih, bilježimo prirodni pad. Ukupna promjena stanovništva ovisi i o migracijama.'
 const tekst = '<p>' + etape + '</p><p>' + hrvatska + '</p><p>Izvor · ' + izvor + '</p>'
 
-function fontovi() {
-  const css = []
-  for (const [family, file, weight] of [['Instrument Sans', 'instrument-sans', '400 700'], ['DM Serif Display', 'dm-serif-display', '400']]) {
-    for (const style of ['normal', 'italic']) {
-      for (const subset of ['latin', 'latin-ext']) {
-        const range = subset === 'latin-ext' ? 'unicode-range:U+0100-024F,U+1E00-1EFF;' : ''
-        css.push(`@font-face{font-family:"${family}";src:url("/fonts/${file}-${style}-${subset}.woff2") format("woff2");font-style:${style};font-weight:${weight};font-display:swap;${range}}`)
-      }
-    }
+const poruke = `<script>
+window.addEventListener('message', function(event) {
+  if (event.source !== parent) return;
+  const data = event.data;
+  if (data?.tip === 'soc-pojmovnik') document.getElementById('tab-8')?.click();
+  if (data?.tip !== 'soc-fontovi' || !Array.isArray(data.fonts)) return;
+  for (const font of data.fonts) {
+    const face = new FontFace(font.family, font.bytes, font.options);
+    document.fonts.add(face);
+    face.load().catch(() => document.fonts.delete(face));
   }
-  return css.join('\n')
-}
+});
+</script>`
 
 function demografija(h, n) {
   if (n === 1) return h.replace(/3 faze: \(1\) visoki natalitet\/mortalitet, [^"<]+/g, etape + ' Hrvatska je u trećoj etapi.')
@@ -82,7 +83,7 @@ function samoPrimjena(h) {
 
 export function obradi(h,n) {
   h = h.replace(/<link [^>]*fonts\.g(?:oogleapis|static)\.com[^>]*>\s*/g,'')
-    .replace('<style>', '<style>\n' + fontovi() + '\n')
+    .replace('</body>', poruke + '</body>')
     .replaceAll('Tri perspektive — dolazi gotovo SVAKI put na maturi','Tri sociološke perspektive')
     .replace(/Ovo je <strong>najvažnija tablica u cijeloj sociologiji<\/strong>.*?<\/div>/, 'Usporedi što svaka perspektiva pokušava objasniti i na koje pojave usmjerava pozornost.</div>')
     .replaceAll('Space Grotesk','Instrument Sans').replaceAll('Outfit','Instrument Sans')

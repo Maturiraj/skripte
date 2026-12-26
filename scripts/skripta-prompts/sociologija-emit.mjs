@@ -27,7 +27,7 @@ for (let n = 1; n <= 12; n++) {
   let h = readFileSync(path.join(izvor, file), 'utf8').replace(/\r\n/g, '\n')
 
   h = h.replace(/MATURA_NEXT=new Date\('[^']+'\)/g, "MATURA_NEXT=new Date('2027-06-04T14:00:00+02:00')")
-  h = zamijeni(h, /MATURA_LABEL='[^']*'/g, "MATURA_LABEL='Ljetni rok · 4. lipnja 2027.'", 'oznaka datuma')
+  h = h.replace(/MATURA_LABEL='[^']*'/g, "MATURA_LABEL='Ljetni rok · 4. lipnja 2027.'")
   h = zamijeni(h, 'https://www.ncvvo.hr/wp-content/uploads/2025/09/SOC-2026.pdf', 'https://www.ncvvo.hr/wp-content/uploads/2026/09/SOC-2027.pdf', 'katalog')
   h = zamijeni(h, 'https://www.ncvvo.hr/ispitni-katalozi-za-drzavnu-maturu-2025-2026/', 'https://www.ncvvo.hr/ispitni-katalozi-za-drzavnu-maturu-2026-2027/', 'katalozi')
   h = h.replaceAll('Svi katalozi 2025/2026', 'Svi katalozi 2026/2027')
@@ -38,6 +38,9 @@ for (let n = 1; n <= 12; n++) {
   h = h.replace(/(class="hero-sub">[^\n]*?)\s*(?:Na maturi svaki rok|Svaki rok na maturi|Matura svake godine|Sve što NCVVO pita svaki rok)\./, '$1')
   h = h.replace(/<span class="hchip ho">★ (?:Dolazi s|S)vaki rok<\/span>/g, '')
   h = h.replace(/ — dolazi gotovo svaki rok\./g, '.')
+  h = funkcija(h, 'lsSave', "function lsSave(k,v){var p=window.__socPohrana||(window.__socPohrana={});p[k]=JSON.stringify(v);parent.postMessage({tip:'soc-spremi',kljuc:k,vrijednost:p[k]},'*');}")
+  h = funkcija(h, 'lsLoad', 'function lsLoad(k,d){try{var v=(window.__socPohrana||{})[k];return v&&v!=="null"?JSON.parse(v):d}catch(e){return d}}')
+  h = h.replace(/try\{localStorage\.removeItem\(([^)]*)\)\}catch\(e\)\{\}/g, 'lsSave($1,null);')
   // Duge oznake odjeljaka širile su stranicu na mobitelu.
   h = zamijeni(h, '</head>', '<style>@media(max-width:560px){.sec-badge,.read-time{white-space:normal;min-width:0;flex-shrink:1}}</style>\n</head>', 'head')
   // Izbornik: SociologijaViewer otvara odabrano poglavlje.
@@ -46,8 +49,10 @@ for (let n = 1; n <= 12; n++) {
   h = funkcija(h, 'submitFeedback', `function submitFeedback(ev){ev.preventDefault();var g=function(i){return document.getElementById(i)},m=g('fb-msg'),t=(g('fb-message')&&g('fb-message').value||'').trim(),e=(g('fb-email')&&g('fb-email').value||'').trim(),k=document.querySelector('input[name="fb-type"]:checked');function p(c,x){if(m){m.className='modal-msg show '+c;m.textContent=x;}}if(t.length<3){p('error','✗ Poruka mora imati barem 3 znaka.');return false;}if(t.length>1500){p('error','✗ Poruka ne smije biti dulja od 1500 znakova.');return false;}window.location.href='mailto:maturirajgreske@gmail.com?subject='+encodeURIComponent('Skripta SOC S${nn} ('+(k&&k.value||'general')+')')+'&body='+encodeURIComponent(t+(e?'\\r\\n\\r\\nE-mail za odgovor: '+e:''));p('success','Pošalji poruku iz programa za e-poštu. Ako se nije otvorio, piši na maturirajgreske@gmail.com.');return false;}`)
   // Analitika u izvorniku nema odredište.
   h = funkcija(h, 'track', 'function track(){}')
+  h = funkcija(h, '_initTracking', 'function _initTracking(){}')
   h = h.replace(/var SUPABASE_URL='[^']*';\n?/, '').replace(/var SUPABASE_ANON_KEY='[^']*';\n?/, '')
-  if (!h.includes("MATURA_NEXT=new Date('2027-06-04") || /your-project|SUPABASE_|Poruka primljena|discere\.app|2025\/09/.test(h)) throw new Error(`S${nn}: ostatak starog koda`)
+  if (/localStorage|sessionStorage|document\.cookie/.test(h)) throw new Error(`S${nn}: izravna pohrana`)
+  if (!h.includes('4. lipnja 2027.') || !h.includes("MATURA_NEXT=new Date('2027-06-04") || /your-project|SUPABASE_|Poruka primljena|discere\.app|2025\/09/.test(h)) throw new Error(`S${nn}: ostatak starog koda`)
 
   h = obradi(h, n)
   const literal = h.replace(/\\/g, '\\\\').replace(/`/g, '\\`').replace(/\$\{/g, '\\${')

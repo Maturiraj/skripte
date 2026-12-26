@@ -7,15 +7,6 @@ export default `<!DOCTYPE html>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Maturiraj.hr — Sociologija · S10 · Religija i ideologija</title>
 <style>
-@font-face{font-family:"Instrument Sans";src:url("/fonts/instrument-sans-normal-latin.woff2") format("woff2");font-style:normal;font-weight:400 700;font-display:swap;}
-@font-face{font-family:"Instrument Sans";src:url("/fonts/instrument-sans-normal-latin-ext.woff2") format("woff2");font-style:normal;font-weight:400 700;font-display:swap;unicode-range:U+0100-024F,U+1E00-1EFF;}
-@font-face{font-family:"Instrument Sans";src:url("/fonts/instrument-sans-italic-latin.woff2") format("woff2");font-style:italic;font-weight:400 700;font-display:swap;}
-@font-face{font-family:"Instrument Sans";src:url("/fonts/instrument-sans-italic-latin-ext.woff2") format("woff2");font-style:italic;font-weight:400 700;font-display:swap;unicode-range:U+0100-024F,U+1E00-1EFF;}
-@font-face{font-family:"DM Serif Display";src:url("/fonts/dm-serif-display-normal-latin.woff2") format("woff2");font-style:normal;font-weight:400;font-display:swap;}
-@font-face{font-family:"DM Serif Display";src:url("/fonts/dm-serif-display-normal-latin-ext.woff2") format("woff2");font-style:normal;font-weight:400;font-display:swap;unicode-range:U+0100-024F,U+1E00-1EFF;}
-@font-face{font-family:"DM Serif Display";src:url("/fonts/dm-serif-display-italic-latin.woff2") format("woff2");font-style:italic;font-weight:400;font-display:swap;}
-@font-face{font-family:"DM Serif Display";src:url("/fonts/dm-serif-display-italic-latin-ext.woff2") format("woff2");font-style:italic;font-weight:400;font-display:swap;unicode-range:U+0100-024F,U+1E00-1EFF;}
-
 @media print{body{background:#fff!important;color:#111!important}body::before,body::after,.sidebar,.sb-hamburger,.sb-overlay,.tabs-wrap,.nav-row,.hero,.scroll-top,.confetti-piece{display:none!important}.shell{display:block!important}.main{width:100%!important}.content-wrap{padding:0!important;animation:none!important}.layer{display:none!important}.layer.print-target{display:block!important}.box-20{background:#f8f6f0!important;border:2px solid #DAA520!important;padding:20px!important}.print-header{display:block!important;text-align:center;margin-bottom:20px;padding-bottom:14px;border-bottom:2px solid #DAA520}.print-header h1{font-family:'Instrument Sans',sans-serif;font-size:22px;color:#8B6914}.print-header p{font-family:'DM Serif Display',serif;font-size:12px;color:#666}.no-print{display:none!important}}
 :root{--bg:#0C0A04;--sur:#141008;--ele:#1C160A;--card:#221A0B;--hov:#2E2210;--inp:#141008;--bd:rgba(218,165,32,.10);--bdm:rgba(218,165,32,.18);--bdl:rgba(218,165,32,.32);--amber:#DAA520;--amber-l:#F0C040;--amber-d:#8B6914;--bd-am:rgba(218,165,32,.26);--dim-am:rgba(218,165,32,.09);--glow-am:rgba(218,165,32,.045);--honey:#E8B830;--bd-ho:rgba(232,184,48,.24);--dim-ho:rgba(232,184,48,.09);--cream:#D4C088;--bd-cr:rgba(212,192,136,.22);--dim-cr:rgba(212,192,136,.07);--violet:#7C5CBF;--bd-v:rgba(124,92,191,.22);--dim-v:rgba(124,92,191,.09);--red:#C0392B;--bd-r:rgba(192,57,43,.22);--dim-r:rgba(192,57,43,.10);--green:#27AE60;--bd-g:rgba(39,174,96,.22);--dim-g:rgba(39,174,96,.09);--blue:#2980B9;--bd-b:rgba(41,128,185,.22);--dim-b:rgba(41,128,185,.10);--t1:#F0E0B0;--t2:#A89860;--t3:#5A4828;--t4:#3A2810;--font:'Instrument Sans',system-ui,sans-serif;--serif:'DM Serif Display',Georgia,serif;--display:'Instrument Sans',sans-serif;--mono:'ui-monospace',monospace;--r1:4px;--r2:8px;--r3:12px;--r4:16px;--r5:24px;--sb:258px}
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}html{font-size:16px;scroll-behavior:smooth}body{font-family:var(--font);background:var(--bg);color:var(--t1);min-height:100vh;-webkit-font-smoothing:antialiased;overflow-x:hidden}a{color:inherit;text-decoration:none}
@@ -752,8 +743,8 @@ body::after{content:'';position:fixed;inset:0;background:radial-gradient(ellipse
 <button class="scroll-top" id="scroll-top" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
 <script>
 var LS_PREFIX='soc_s10_';
-function lsSave(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}
-function lsLoad(k,d){try{var v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(e){return d}}
+function lsSave(k,v){var p=window.__socPohrana||(window.__socPohrana={});p[k]=JSON.stringify(v);parent.postMessage({tip:'soc-spremi',kljuc:k,vrijednost:p[k]},'*');}
+function lsLoad(k,d){try{var v=(window.__socPohrana||{})[k];return v&&v!=="null"?JSON.parse(v):d}catch(e){return d}}
 function shuffle(a){for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t}}
 function beep(f,d,v,t){try{var c=new(window.AudioContext||window.webkitAudioContext)(),o=c.createOscillator(),g=c.createGain();o.connect(g);g.connect(c.destination);o.frequency.value=f;o.type=t||'sine';g.gain.setValueAtTime(v||0.08,c.currentTime);g.gain.exponentialRampToValueAtTime(0.001,c.currentTime+d);o.start(c.currentTime);o.stop(c.currentTime+d)}catch(e){}}
 function soundOk(){beep(660,.1,.08);setTimeout(function(){beep(880,.14,.07)},110)}
@@ -904,7 +895,7 @@ function startRetry(){retryPool=ALL_Q.filter(function(q){return wrongIds.indexOf
 function shuffleQuiz(){shuffle(ALL_Q);restartQuiz();}
 function saveHistory(c,t){var h=lsLoad(LS_PREFIX+'history',[]);var now=new Date();h.unshift({date:now.getDate()+'.'+(now.getMonth()+1)+'. '+now.getHours()+':'+String(now.getMinutes()).padStart(2,'0'),score:c,total:t,pct:Math.round(c/t*100)});if(h.length>5)h=h.slice(0,5);lsSave(LS_PREFIX+'history',h);}
 function loadHistory(){var h=lsLoad(LS_PREFIX+'history',[]);var body=document.getElementById('qh-body'),empty=document.getElementById('qh-empty');if(!h||!h.length){if(empty)empty.style.display='block';return;}if(empty)empty.style.display='none';var html='';h.forEach(function(r){var cls=r.pct>=80?'great':r.pct>=60?'good':'poor';html+='<div class="qh-row"><span class="qh-date">'+r.date+'</span><div class="qh-bar-wrap"><div class="qh-bar '+cls+'" style="width:'+r.pct+'%"></div></div><span class="qh-pct '+cls+'">'+r.score+'/'+r.total+'</span></div>';});body.innerHTML=html;}
-function clearHistory(){try{localStorage.removeItem(LS_PREFIX+'history')}catch(e){}document.getElementById('qh-body').innerHTML='<div style="font-family:var(--serif);font-size:12px;color:var(--t3);font-style:italic" id="qh-empty">Jos nema rezultata.</div>';}
+function clearHistory(){lsSave(LS_PREFIX+'history',null);document.getElementById('qh-body').innerHTML='<div style="font-family:var(--serif);font-size:12px;color:var(--t3);font-style:italic" id="qh-empty">Jos nema rezultata.</div>';}
 function cpToggle(el){el.classList.toggle('done');saveCheckpoints();updateCpUI();}
 function updateCpUI(){var done=document.querySelectorAll('.cp-item.done').length,tot=document.querySelectorAll('.cp-item').length,pct=Math.round(done/tot*100);document.getElementById('cp-pct').textContent=pct+'%';document.getElementById('cp-footer-txt').textContent=done+' / '+tot+' zavrseno';document.getElementById('cp-bar-fill').style.width=pct+'%';if(pct>=100)markTab(7);updateCombinedProgress();}
 function saveCheckpoints(){var states=[];document.querySelectorAll('.cp-item').forEach(function(el){states.push(el.classList.contains('done'));});lsSave(LS_PREFIX+'cp',states);}
@@ -930,7 +921,7 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape'){hideSvgTt()
 var CURRENT_CHAPTER={subject:'sociologija',code:'s10'};
 var TRACK_SESSION_ID=null,TRACK_ANON_ID=null;
 function _uuid(){return'xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx'.replace(/[xy]/g,function(c){var r=Math.random()*16|0,v=c==='x'?r:(r&0x3|0x8);return v.toString(16);});}
-function _initTracking(){TRACK_SESSION_ID=sessionStorage.getItem('mt.session_id');if(!TRACK_SESSION_ID){TRACK_SESSION_ID=_uuid();try{sessionStorage.setItem('mt.session_id',TRACK_SESSION_ID);}catch(e){}}TRACK_ANON_ID=lsLoad('mt.anon_id',null);if(!TRACK_ANON_ID){TRACK_ANON_ID=_uuid();lsSave('mt.anon_id',TRACK_ANON_ID);}}
+function _initTracking(){}
 function track(){}
 function openFeedbackModal(){var bd=document.getElementById('fb-modal-backdrop');if(!bd)return;var form=document.getElementById('fb-form');if(form){form.reset();form.style.display='flex';}var def=document.querySelector('input[name="fb-type"][value="content_error"]');if(def)def.checked=true;var msg=document.getElementById('fb-msg');if(msg){msg.className='modal-msg';msg.textContent='';}var c=document.getElementById('fb-char-count');if(c)c.textContent='0';var btn=document.getElementById('fb-submit');if(btn){btn.disabled=false;btn.textContent='Pošalji →';}bd.classList.add('show');setTimeout(function(){var ta=document.getElementById('fb-message');if(ta)ta.focus();},100);track('feedback_modal_open',{},'engagement');}
 function closeFeedbackModal(){var bd=document.getElementById('fb-modal-backdrop');if(bd)bd.classList.remove('show');}
@@ -977,6 +968,18 @@ function renderCountdown(targetId){var el=document.getElementById(targetId);if(!
 </div>
 <button type="button" class="fb-float" onclick="openFeedbackModal()" aria-label="Javi grešku ili prijedlog" title="Prijavi grešku / prijedlog">📝</button>
 
-</body>
+<script>
+window.addEventListener('message', function(event) {
+  if (event.source !== parent) return;
+  const data = event.data;
+  if (data?.tip === 'soc-pojmovnik') document.getElementById('tab-8')?.click();
+  if (data?.tip !== 'soc-fontovi' || !Array.isArray(data.fonts)) return;
+  for (const font of data.fonts) {
+    const face = new FontFace(font.family, font.bytes, font.options);
+    document.fonts.add(face);
+    face.load().catch(() => document.fonts.delete(face));
+  }
+});
+</script></body>
 </html>
 `

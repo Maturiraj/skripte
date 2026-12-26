@@ -2,9 +2,29 @@
 import { useEffect, useRef, useState } from 'react'
 import { SOC_RAZINA, ucitajPoglavlje } from '../../data/sociologija/index'
 
+import { posaljiFontove } from './fontovi'
+
 const COLOR = '#e9b446'
 const COLOR_DIM = 'rgba(233,180,70,.10)'
 const COLOR_BORDER = 'rgba(233,180,70,.25)'
+
+// Napredak iz poglavlja: rezultati, kartice i kontrolna lista. Drugi se ključevi ne čitaju ni ne spremaju.
+const KLJUC = /^soc_s\d\d_[a-z_]{1,30}$/
+
+/** Dodaje spremljeni napredak u poglavlje, jer okvir nema pristup pohrani stranice. */
+function sNapretkom(html) {
+  const pohrana = {}
+  try {
+    for (const k of Object.keys(localStorage)) if (KLJUC.test(k)) pohrana[k] = localStorage.getItem(k)
+  } catch { /* pohrana nije dostupna */ }
+  const json = JSON.stringify(pohrana).replace(/</g, '\\u003c')
+  return html.replace('<head>', () => `<head><script>window.__socPohrana=${json}</script>`)
+}
+
+function spremi({ kljuc, vrijednost }) {
+  if (typeof kljuc !== 'string' || !KLJUC.test(kljuc) || typeof vrijednost !== 'string' || vrijednost.length > 50000) return
+  try { localStorage.setItem(kljuc, vrijednost) } catch { /* pohrana je puna ili nije dostupna */ }
+}
 
 export default function SociologijaViewer({ subject, onBack }) {
   const [selectedChapterId, setSelectedChapterId] = useState(null)
@@ -20,15 +40,17 @@ export default function SociologijaViewer({ subject, onBack }) {
     if (!selectedChapterId) return
     let vrijedi = true
     ucitajPoglavlje(selectedChapterId)
-      .then((html) => { if (vrijedi) setUcitano({ id: selectedChapterId, html }) })
+      .then((html) => { if (vrijedi) setUcitano({ id: selectedChapterId, html: sNapretkom(html) }) })
       .catch(() => { if (vrijedi) setUcitano({ id: selectedChapterId, greska: true }) })
     return () => { vrijedi = false }
   }, [selectedChapterId])
 
-  // Izbornik u poglavlju javlja koje poglavlje treba otvoriti.
+  // Poglavlje javlja odabir iz izbornika i promjene napretka.
   useEffect(() => {
     const naPoruku = ({ source, data }) => {
-      if (!okvir.current || source !== okvir.current.contentWindow || data?.tip !== 'soc-poglavlje') return
+      if (!okvir.current || source !== okvir.current.contentWindow) return
+      if (data?.tip === 'soc-spremi') return spremi(data)
+      if (data?.tip !== 'soc-poglavlje') return
       if (!SOC_RAZINA.poglavlja.some((p) => p.id === data.id)) return
       otvoriPojmovnik.current = data.id === 'poglavlje-01' && data.tab === 8
       setSelectedChapterId(data.id)
@@ -83,19 +105,21 @@ export default function SociologijaViewer({ subject, onBack }) {
         </div>
 
         {/* Full-doc iframe — srcDoc renders complete HTML including its own CSS/JS/fonts */}
+        {/* Bez allow-same-origin poglavlje ne može čitati prijavu ni podatke aplikacije. */}
         {poglavlje?.html ? (
           <iframe
             key={selectedChapterId}
             ref={okvir}
             srcDoc={poglavlje.html}
             onLoad={(event) => {
+              posaljiFontove(event.currentTarget)
               if (otvoriPojmovnik.current && selectedChapterId === 'poglavlje-01') {
                 otvoriPojmovnik.current = false
-                event.currentTarget.contentDocument?.getElementById('tab-8')?.click()
+                event.currentTarget.contentWindow?.postMessage({ tip: 'soc-pojmovnik' }, '*')
               }
             }}
             style={{ flex: 1, width: '100%', border: 'none', display: 'block' }}
-            sandbox="allow-scripts allow-same-origin allow-forms allow-popups"
+            sandbox="allow-scripts allow-forms allow-modals allow-popups allow-popups-to-escape-sandbox"
             title={`Sociologija · ${chapterMeta?.naslov}`}
           />
         ) : (

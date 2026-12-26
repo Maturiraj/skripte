@@ -648,7 +648,6 @@ export const html = [
   "  <h1 class=\"page-title\">Ionska i kovalentna veza — <span>formule i strukture</span></h1>",
   "  <div class=\"page-meta\">",
   "    <span class=\"hchip b\">6 koncepata</span>",
-  "    <span class=\"hchip a\">⭐ Često na maturi</span>",
   "    <span class=\"hchip p\">~40 min</span>",
   "  </div>",
   "  <div class=\"page-progress\">",

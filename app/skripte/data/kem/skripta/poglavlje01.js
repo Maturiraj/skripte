@@ -551,7 +551,6 @@ export const html = [
   "  <h1 class=\"page-title\">Građa atoma — <span>Od Demokrita do kvantne mehanike</span></h1>",
   "  <div class=\"page-meta\">",
   "    <span class=\"hchip b\">5 modela</span>",
-  "    <span class=\"hchip a\">⭐ Često na maturi</span>",
   "    <span class=\"hchip p\">~25 min</span>",
   "  </div>",
   "  <div class=\"page-progress\">",

@@ -642,7 +642,6 @@ export const html = [
   "  <h1 class=\"page-title\">Elektronska konfiguracija — <span>kako se popunjavaju orbitale</span></h1>",
   "  <div class=\"page-meta\">",
   "    <span class=\"hchip b\">6 koncepata</span>",
-  "    <span class=\"hchip a\">⭐ Često na maturi</span>",
   "    <span class=\"hchip p\">~35 min</span>",
   "  </div>",
   "  <div class=\"page-progress\">",

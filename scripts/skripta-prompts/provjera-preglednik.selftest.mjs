@@ -4,7 +4,7 @@ import assert from 'node:assert/strict'
 import { mkdtempSync, writeFileSync } from 'node:fs'
 import { tmpdir } from 'node:os'
 import path from 'node:path'
-import { provjeriStranice } from './provjera-preglednik.mjs'
+import { csv, provjeriStranice } from './provjera-preglednik.mjs'
 
 const stranica = tijelo => `<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width"><body style="margin:0"><h1>Izmišljeno poglavlje o ljubičastom otoku</h1>${tijelo}</body>`
 const dobra = stranica(`<div class="q"><p>Tko živi na otoku?</p><button class="opt" style="min-height:44px" onclick="this.textContent+=' ✓'">zmaj</button></div>`)
@@ -31,4 +31,24 @@ test('poglavlje u iframeu također se mjeri i rješava', async () => {
   const [ok] = await nalazi(okvir(unutra(100))), [los] = await nalazi(okvir(unutra(700)))
   assert.deepEqual([ok.greske, ok.kliknuto], [[], 1])
   assert.ok(los.greske.join().includes('šire od zaslona'), los.greske.join())
+})
+
+test('CSV: zajednički uzrok samo kad se ponavlja u tri poglavlja', () => {
+  const r = (ch, g) => ({ adresa: `http://x/skripte?sub=abc&chapter=${ch}`, sirina: 375, greske: [g] })
+  const t = csv([r('a', 'šire od zaslona: div.x za 9 px'), r('b', 'šire od zaslona: div.x za 5 px'), r('c', 'šire od zaslona: div.x za 7 px'), r('a', 'šire od zaslona: p.y za 3 px')])
+  assert.ok(t.includes('abc,a,375,šire od zaslona,div.x,9,abc šire od zaslona div.x (3 poglavlja)'), t)
+  assert.ok(t.includes('abc,a,375,šire od zaslona,p.y,3,\n'), t)
+})
+
+test('skrivena kartica se otvara i mjeri', async () => {
+  const s = w => stranica(`<div class="tabs"><div class="tab">jedan</div><div class="tab" onclick="document.getElementById('d').hidden=false">dva</div></div><div id="d" hidden><div style="width:${w}px">x</div></div>`)
+  const [ok] = await nalazi(s(100)), [los] = await nalazi(s(700))
+  assert.ok(!ok.greske.join().includes('šire'), ok.greske.join())
+  assert.ok(los.greske.join().includes('šire od zaslona'), los.greske.join())
+})
+
+test('kviz na drugoj kartici se rješava', async () => {
+  const t = stranica(`<div class="tabs"><div class="tab">jedan</div><div class="tab" onclick="document.getElementById('d').hidden=false">dva</div></div><div id="d" hidden><button class="opt" style="min-height:44px" onclick="this.textContent+=1">zmaj</button></div>`)
+  const [r] = await nalazi(t)
+  assert.deepEqual([r.kliknuto, r.greske], [1, []])
 })

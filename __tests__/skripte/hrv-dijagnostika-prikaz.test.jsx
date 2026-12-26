@@ -50,9 +50,18 @@ it.each([['H06', H06], ['H07', H07], ['H08', H08]])(
       diagStart()
       expect(visible()).toEqual([false, true, false])
       expect(question.querySelectorAll('button.diag-opt')).toHaveLength(4)
-      diagAnswer(null)
+      const skipAnswer = () => {
+        diagAnswer(null)
+        const next = question.querySelector('#diag-next')
+        if (next) {
+          expect(next.hidden).toBe(false)
+          expect(question.querySelector('#diag-feedback').textContent).toBeTruthy()
+          next.click()
+        }
+      }
+      skipAnswer()
       expect(question.querySelector('#diag-idx').textContent).toBe('2')
-      for (let remaining = 4; remaining > 0; remaining--) diagAnswer(null)
+      for (let remaining = 4; remaining > 0; remaining--) skipAnswer()
       expect(visible()).toEqual([false, false, true])
       diagRestart()
       expect(visible()).toEqual([false, true, false])

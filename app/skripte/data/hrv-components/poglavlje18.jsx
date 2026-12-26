@@ -3269,11 +3269,11 @@ const CP_ITEMS=[
 ];
 
 const DIAG0_Q=[
-  {q:'Koji stih ima 10 slogova s cezurom nakon 4. sloga?',o:['Deseterac (4+6)','Dvanaesterac (6+6)','Osmerac (4+4)','Aleksandrinac'],t:0},
-  {q:'Koji stih koristi Marulić u Juditi?',o:['Osmerac','Dvanaesterac (6+6)','Deseterac','Slobodni stih'],t:1},
-  {q:'Koja je shema ukrštene rime u katrenu?',o:['AABB','ABAB','ABBA','AAAA'],t:1},
-  {q:'Što je sonet?',o:['Strofa od 8 stihova','Pjesma od 14 stihova (4+4+3+3)','Vrsta rime','Vrsta cezure'],t:1},
-  {q:'U čijoj je Opomeni izražajan slobodni stih?',o:['Marulićevoj','Gundulićevoj','Šimićevoj','Mažuranićevoj'],t:2}
+  {q:'Koji stih ima 10 slogova s cezurom nakon 4. sloga?',o:['Deseterac (4+6)','Dvanaesterac (6+6)','Osmerac (4+4)','Aleksandrinac'],t:0,e:'Broj slogova daje ime stihu, a oznaka 4+6 pokazuje raspored njegovih dvaju dijelova. Deset slogova i stanka iza četvrtoga obilježja su epskoga deseterca.'},
+  {q:'Koji stih koristi Marulić u Juditi?',o:['Osmerac','Dvanaesterac (6+6)','Deseterac','Slobodni stih'],t:1,e:'U Juditi Marulić upotrebljava dvanaesterac s dva polustiha od po šest slogova. U paru stihova podudaraju se završetci prvih polustihova i zasebno završetci cijelih stihova.'},
+  {q:'Koja je shema ukrštene rime u katrenu?',o:['AABB','ABAB','ABBA','AAAA'],t:1,e:'Isto slovo označuje istu rimu. U shemi ABAB rimuju se prvi i treći te drugi i četvrti stih. Dva se para tako izmjenjuju.'},
+  {q:'Kako je građen talijanski sonet?',o:['Strofa od 8 stihova','Pjesma od 14 stihova (4+4+3+3)','Vrsta rime','Vrsta cezure'],t:1,e:'Sonet je pjesnički oblik od četrnaest stihova. Talijanski sonet redovito ima dva katrena i dvije tercine, pa četiri, četiri, tri i tri daju ukupno četrnaest stihova.'},
+  {q:'U čijoj je Opomeni izražajan slobodni stih?',o:['Marulićevoj','Gundulićevoj','Šimićevoj','Mažuranićevoj'],t:2,e:'U Šimićevoj Opomeni već prva dva stiha imaju različit broj slogova. Pjesmu oblikuju raspored riječi u stihove i ponavljanja bez stalnoga metričkog obrasca.'}
 ];
 const TAB_NAMES=['Teorija','Tipovi stihova','Metar i ritam','Rima','Strofa','Scanner+Drill','Kviz','Povijesna tablica'];
 function sw(n){

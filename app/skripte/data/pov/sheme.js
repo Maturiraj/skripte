@@ -56,7 +56,7 @@ export const SHEME = {
   'prvi-svjetski-rat': [
     { title: 'Dugoročni uzroci rata', columns: [
       ['Militarizam', ['utrka u naoružanju, osobito mornaričkom']],
-      ['Savezi', ['Središnje sile i Antanta']],
+      ['Savezi', ['Trojni savez i Trojna antanta podijelili su sile u dva tabora']],
       ['Imperijalizam', ['suparništvo oko kolonija i tržišta']],
       ['Nacionalizam', ['napetosti na Balkanu i u višenacionalnim carstvima']],
     ], note: 'Neposredni povod bio je atentat u Sarajevu 28. lipnja 1914.' },

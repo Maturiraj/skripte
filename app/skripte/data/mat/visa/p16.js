@@ -1110,28 +1110,28 @@ const _bodyHTML = `<div class="shell">
   <div class="ncvvo-real-item">
     <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Vježba</span>Oblik <span class="frac"><span class="num">0</span><span class="den">0</span></span><span class="ncvvo-live-stat neutral" id="nlive-00">0/0</span></div>
     <div class="ncvvo-real-q">lim(x→1) (x³−1)/(x²−1)</div>
-    <div class="ncvvo-real-stat">Najčešća greška: <strong>direktno uvrštavaju x=1 i dobivaju <span class="frac"><span class="num">0</span><span class="den">0</span></span>, ne faktoriziraju dalje</strong></div>
+    <div class="ncvvo-real-stat">Moguća greška: <strong>direktno uvrštavaju x=1 i dobivaju <span class="frac"><span class="num">0</span><span class="den">0</span></span>, ne faktoriziraju dalje</strong></div>
     <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
     <div class="ncvvo-real-ans">x³−1=(x−1)(x²+x+1), x²−1=(x−1)(x+1)<br>lim=(x²+x+1)/(x+1)→<span class="frac"><span class="num">3</span><span class="den">2</span></span>=<strong>3/2</strong></div>
   </div>
   <div class="ncvvo-real-item">
     <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Vježba</span>Asimptote<span class="ncvvo-live-stat neutral" id="nlive-as">asimptote</span></div>
     <div class="ncvvo-real-q">Nađi sve asimptote f(x)=(x²−x)/(x²−4)</div>
-    <div class="ncvvo-real-stat">Najčešća greška: <strong>zaborave jednu od dviju VA, ili ne provjere pokratu</strong></div>
+    <div class="ncvvo-real-stat">Moguća greška: <strong>zaborave jednu od dviju VA, ili ne provjere pokratu</strong></div>
     <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
     <div class="ncvvo-real-ans">HA: lim→1 → y=1. VA: x²−4=0 → x=±2. Provjera: za x=2: br.=2·(2−1)=2≠0 ✓, za x=−2: br.=(−2)(−3)=6≠0 ✓. <strong>VA: x=2 i x=−2. HA: y=1.</strong></div>
   </div>
   <div class="ncvvo-real-item">
     <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Vježba</span>Neprekidnost<span class="ncvvo-live-stat neutral" id="nlive-nep">neprekidnost</span></div>
     <div class="ncvvo-real-q">f(x)={2x+1 za x&lt;1; k za x=1; x²+2 za x>1}. Nađi k za neprekidnost.</div>
-    <div class="ncvvo-real-stat">Najčešća greška: <strong>provjeravaju samo jedan jednostrani limes</strong></div>
+    <div class="ncvvo-real-stat">Moguća greška: <strong>provjeravaju samo jedan jednostrani limes</strong></div>
     <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
     <div class="ncvvo-real-ans">Lim s lijeva: 2·1+1=3. Lim s desna: 1+2=3. Oba=3 → <strong>k=3</strong></div>
   </div>
   <div class="ncvvo-real-item">
     <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Vježba</span>Limes u ∞<span class="ncvvo-live-stat neutral" id="nlive-inf">lim u ∞</span></div>
     <div class="ncvvo-real-q">lim(x→∞) (2x³−x+1)/(3x³+x²)</div>
-    <div class="ncvvo-real-stat">Najčešća greška: <strong>gledaju sve koeficijente, ne samo vodeće</strong></div>
+    <div class="ncvvo-real-stat">Moguća greška: <strong>gledaju sve koeficijente, ne samo vodeće</strong></div>
     <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
     <div class="ncvvo-real-ans">Isti stupanj x³ → omjer vodećih koef: <span class="frac"><span class="num">2</span><span class="den">3</span></span>. Dijeli s x³: (2−<span class="frac"><span class="num">1</span><span class="den">x²</span></span>+<span class="frac"><span class="num">1</span><span class="den">x³</span></span>)/(3+<span class="frac"><span class="num">1</span><span class="den">x</span></span>) → <strong>2/3</strong></div>
   </div>
@@ -1172,7 +1172,7 @@ const _bodyHTML = `<div class="shell">
   <div class="cr"><div class="ck r">Zamka</div><div class="cv">L'H&ocirc;pital: samo za 0/0 ili &infin;/&infin;! Primijeni UVJET prije. Limes 0/&infin; &ne; 0/0 — uvrsti direktno!</div></div>
 </div>
 
-<div class="slbl" style="margin-top:28px">// ncvvo anti-primjeri — najčešće greške u granicama</div>
+<div class="slbl" style="margin-top:28px">// anti-primjeri — moguće greške u granicama</div>
 <div class="anti-wrap">
   <div class="anti-hdr">❌ 3 greške koje najčešće koštaju bodova</div>
   <div class="anti-item">

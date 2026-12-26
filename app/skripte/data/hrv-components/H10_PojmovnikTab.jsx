@@ -49,7 +49,7 @@ const POJMOVI = [
 
   { id:"h10p09", cat:"pojam", kw:"simulakrum baudrillard kopija original disneyland",
     word:"Simulakrum",
-    def:`Pojam <em>Jeana Baudrillarda</em>: <b>kopija koja više ne predstavlja original</b>, jer original ne postoji ili više nije važan. Disneyland = simulakrum Amerike. U književnosti: izmišljeni „povijesni izvori", fiktivne kronike. Borges u <em>Tlön, Uqbar</em> stvara enciklopediju izmišljenog svijeta koja utječe na stvarni svijet.` },
+    def:`U teoriji <em>Jeana Baudrillarda</em>: <b>kopija koja više ne predstavlja original</b>, jer original ne postoji ili više nije važan. Disneyland = simulakrum Amerike. U književnosti: izmišljeni „povijesni izvori", fiktivne kronike. Borges u <em>Tlön, Uqbar</em> stvara enciklopediju izmišljenog svijeta koja utječe na stvarni svijet.` },
 
   { id:"h10p10", cat:"pojam", kw:"kraj velikih naracija lyotard metanaracija ideologija",
     word:"Kraj velikih naracija",
@@ -89,7 +89,7 @@ const POJMOVI = [
 
   { id:"h10p19", cat:"pojam", kw:"borgesovska fantastika nemoguće pravilo realistički",
     word:"Borgesovska fantastika",
-    def:`Stil pisanja koji <b>ubacuje jedno nemoguće pravilo u inače realistički svijet</b> i tretira ga kao prirodno. Borges: beskrajne biblioteke, jezici koji mijenjaju stvarnost. U hrvatskoj književnosti: Pavličić (slika koja stari), Tribuson, Damir Miloš.` },
+    def:`Stil pisanja koji <b>ubacuje jedno nemoguće pravilo u inače realistički svijet</b> i tretira ga kao prirodno. Borges: beskrajne biblioteke, jezici koji mijenjaju stvarnost. U hrvatskoj književnosti: Pavličić, Tribuson, Damir Miloš.` },
 
   { id:"h10p20", cat:"pojam", kw:"citatnost mreža citata barthes pletivo glasova",
     word:"Citatnost",
@@ -157,9 +157,9 @@ const POJMOVI = [
     word:"Ime ruže (1980.)",
     def:`Roman Umberta Eca. <b>Paradigmatski postmoderni krimić</b>. Godina 1327., benediktinski samostan u sjevernoj Italiji. Vilim od Baskervillea istražuje niz ubojstava. U središtu: tajna knjiga — izgubljena Aristotelova <em>Poetika II</em> o komediji. Prodano 50 milijuna primjeraka. Film 1986. (Sean Connery). U NCVVO izbornom popisu.` },
 
-  { id:"h10p36", cat:"djelo", kw:"večernji akt pavličić 1981 slika brodnjak stari",
+  { id:"h10p36", cat:"djelo", kw:"večernji akt pavličić 1981 mihovil krivotvorenje",
     word:"Večernji akt (1981.)",
-    def:`Roman Pavla Pavličića. Slikar Krsto Brodnjak otkrije <b>sliku akta koja stari iz godine u godinu</b>. Opsjedljiva potraga za istinom. <em>Žanrovski hibrid</em> — krimić + fantastika + psihološki roman. Otvoreni kraj. Jedno od ključnih djela hrvatske postmoderne.` },
+    def:`Roman Pavla Pavličića o <b>Mihovilu</b>, darovitom krivotvoritelju. Njegova vještina potiče pitanja o autorstvu, originalnosti i vrijednosti umjetničkog djela.` },
 
   { id:"h10p37", cat:"djelo", kw:"štefica cvek ugrešić 1981 šivaći roman film",
     word:"Štefica Cvek u raljama života (1981.)",
@@ -198,9 +198,9 @@ const POJMOVI = [
     def:`Drugi roman Umberta Eca. Tri urednika izmišljaju teoriju zavjere — teorija počinje oblikovati stvarnost. <b>Simulakrum u djelovanju</b>. Eksplicitna meta-refleksija o fikciji i vjerovanju.` },
 
   /* ══ KONTEKST (10) ══ */
-  { id:"h10p46", cat:"kontekst", kw:"quorum časopis 1984 zagreb postmoderna generacija",
+  { id:"h10p46", cat:"kontekst", kw:"quorum časopis 1985 biblioteka 1984 zagreb postmoderna generacija",
     word:"Časopis Quorum",
-    def:`Hrvatski književni časopis pokrenut <b>1984.</b> u Zagrebu. Urednici: Branko Čegec, Zvonko Maković. <b>Središnja platforma hrvatske postmoderne generacije</b> („kvorumaši"). Prekidao monopol starijih časopisa (<em>Forum</em>, <em>Republika</em>). Otvorio prostor za mlade postmoderne autore.` },
+    def:`Hrvatski književni časopis pokrenut <b>1985.</b> u Zagrebu. Istoimena biblioteka pokrenuta je 1984. Prvi glavni urednik časopisa bio je Branko Čegec. <b>Središnja platforma hrvatske postmoderne generacije</b> („kvorumaši"). Prekidao monopol starijih časopisa (<em>Forum</em>, <em>Republika</em>). Otvorio prostor za mlade postmoderne autore.` },
 
   { id:"h10p47", cat:"kontekst", kw:"barthes roland francuska teorija smrt autora mitologije",
     word:"Roland Barthes",
@@ -220,7 +220,7 @@ const POJMOVI = [
 
   { id:"h10p51", cat:"kontekst", kw:"baudrillard jean simulakrum hiperrealnost matrix",
     word:"Jean Baudrillard",
-    def:`Francuski filozof (1929.–2007.). <em>Simulakrum i simulacija</em> (1981.), <em>Amerika</em> (1986.). <b>Teoretičar hiperrealnosti</b>. Utjecaj na film (<em>Matrix</em>), književnost (DeLillo, Pavličić), umjetnost.` },
+    def:`Francuski filozof (1929.–2007.). <em>Simulacres et simulation</em> (1981.), <em>Amerika</em> (1986.). <b>Teoretičar hiperrealnosti</b>. Utjecaj na film (<em>Matrix</em>), književnost (DeLillo, Pavličić), umjetnost.` },
 
   { id:"h10p52", cat:"kontekst", kw:"foucault michel moć diskurz nadzor kazna",
     word:"Michel Foucault",

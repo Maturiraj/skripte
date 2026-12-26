@@ -10,7 +10,7 @@
  */
 'use client';
 
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import { useAuth } from '@/lib/hooks/useAuth';
 import { postaviPlan, posaljiPrijavu } from './racun';
 
@@ -372,7 +372,7 @@ function buildHrvConsistencyPatch(chapterId) {
     }
 
     var tags = _ensureScaffoldNode('.tags',
-      '<span class="pill p-br">' + QUIZ_STD.length + ' pitanja</span>' +
+      '<span class="pill p-br">' + quizSize + ' pitanja</span>' +
       '<span class="pill p-go">višestruki izbor</span>' +
       '<span class="pill p-r">bez limita vremena</span>'
     );
@@ -427,14 +427,33 @@ function buildHrvConsistencyPatch(chapterId) {
       var n = _normalizeQuizRow(src[i]);
       if(n && n.q && Array.isArray(n.opts)) out.push(n);
     }
-    var lim = 0;
-    if(typeof QZ_TOTAL !== 'undefined' && Number(QZ_TOTAL) > 0) lim = Number(QZ_TOTAL);
-    else if(chapterNum >= 11 && chapterNum <= 16) lim = 20;
-    if(lim > 0 && out.length > lim) out = out.slice(0, lim);
     return out;
   }
 
   var QUIZ_STD = _resolveQuizData();
+  var quizSize = QUIZ_STD.length;
+  if(typeof QZ_TOTAL !== 'undefined' && Number(QZ_TOTAL) > 0) quizSize = Math.min(quizSize, Number(QZ_TOTAL));
+  else if(chapterNum >= 11 && chapterNum <= 16) quizSize = Math.min(quizSize, 20);
+
+  function shuffleQuiz(rows){
+    var result = rows.slice();
+    for(var i=result.length-1;i>0;i--){
+      var j=Math.floor(Math.random()*(i+1));
+      var tmp=result[i]; result[i]=result[j]; result[j]=tmp;
+    }
+    return result;
+  }
+
+  function quizRound(){
+    return shuffleQuiz(QUIZ_STD).slice(0, quizSize).map(function(item){
+      var indices=shuffleQuiz(item.opts.map(function(_, i){return i;}));
+      var copy=Object.assign({},item);
+      copy.opts=indices.map(function(i){return item.opts[i];});
+      copy.correct=indices.indexOf(item.correct);
+      return copy;
+    });
+  }
+
   var qzState = {idx:0, score:0, answered:[], shuffled:[], started:false};
 
   function _playQuizSound(kind){
@@ -465,7 +484,7 @@ function buildHrvConsistencyPatch(chapterId) {
     root.innerHTML =
       '<div class="qz-start">' +
         '<div class="qz-start-ico">🧠</div>' +
-        '<h3>' + QUIZ_STD.length + ' pitanja · bez vremena</h3>' +
+        '<h3>' + quizSize + ' pitanja · bez vremena</h3>' +
         '<p>Pitanja pokrivaju cijelo poglavlje. Klikni "Započni kviz" i prođi sva pitanja.</p>' +
         '<button class="fcb primary" onclick="qzStart()">Započni kviz →</button>' +
       '</div>';
@@ -475,11 +494,7 @@ function buildHrvConsistencyPatch(chapterId) {
 
   function qzStart(){
     if(!QUIZ_STD.length) return;
-    qzState = {idx:0, score:0, answered:[], shuffled:QUIZ_STD.slice(), started:true};
-    for(var i=qzState.shuffled.length-1;i>0;i--){
-      var j=Math.floor(Math.random()*(i+1));
-      var t=qzState.shuffled[i]; qzState.shuffled[i]=qzState.shuffled[j]; qzState.shuffled[j]=t;
-    }
+    qzState = {idx:0, score:0, answered:[], shuffled:quizRound(), started:true};
     if(typeof track === 'function'){
       try{ track('quiz_start', {total_questions: qzState.shuffled.length}, 'engagement'); } catch(e){}
     }
@@ -526,7 +541,7 @@ function buildHrvConsistencyPatch(chapterId) {
   }
 
   function qzAnswer(sel){
-    if(!qzState.started) return;
+    if(!qzState.started || qzState.answered.length !== qzState.idx) return;
     var q = qzState.shuffled[qzState.idx];
     if(!q) return;
     var ok = sel === q.correct;
@@ -604,7 +619,7 @@ function buildHrvConsistencyPatch(chapterId) {
   }
 
   function qzShare(pct,score){
-    var text = 'Prošao/la sam kviz — ' + score + '/' + QUIZ_STD.length + ' (' + pct + '%)';
+    var text = 'Prošao/la sam kviz — ' + score + '/' + quizSize + ' (' + pct + '%)';
     if(navigator.share){
       navigator.share({title:'Maturiraj.hr · Kviz', text:text, url:window.location.href}).catch(function(){});
       return;
@@ -2205,6 +2220,10 @@ export default function ChapterWrapper({ chapterId, bodyHtml, stylesCss, scripts
   const scriptsExecutedRef = useRef(false);
   const wrapRef = useRef(null);
   const { userTier, planResolved, planError } = useAuth();
+  // React 19 ponovno upisuje HTML kad dobije novi objekt, čak i s istim tekstom. To bi pri svakoj
+  // promjeni plana izbrisalo stanje poglavlja (otvorenu karticu, kviz), pa objekti moraju ostati isti.
+  const stil = useMemo(() => ({ __html: stylesCss || '' }), [stylesCss]);
+  const sadrzaj = useMemo(() => ({ __html: bodyHtml }), [bodyHtml]);
   const gameModeChapter = String(chapterId || '').toLowerCase();
   const hasChapterBoost = ['h17','h18','h19','h20','h21','h22','h25','h26'].includes(gameModeChapter);
 
@@ -2363,7 +2382,7 @@ if(document.readyState!=='loading'){document.dispatchEvent(new Event('DOMContent
   return (
     <>
       {/* Stilovi poglavlja — SSR-ani da nema FOUC-a (vidi gornji komentar). */}
-      <style dangerouslySetInnerHTML={{ __html: stylesCss || '' }} />
+      <style dangerouslySetInnerHTML={stil} />
       {/^h(0[1-9]|1\d|2[0-8])$/.test(gameModeChapter) && <div style={{textAlign:'center',padding:'12px 8px'}}>
         <a href={'/skripte/hrv/' + gameModeChapter + '/vjezbe'} style={{display:'inline-block',background:'#301b14',color:'#efbd76',padding:'12px 18px',borderRadius:12}}>
           Vježbe s rješenjima →
@@ -2380,7 +2399,7 @@ if(document.readyState!=='loading'){document.dispatchEvent(new Event('DOMContent
       <div
         ref={wrapRef}
         suppressHydrationWarning
-        dangerouslySetInnerHTML={{ __html: bodyHtml }}
+        dangerouslySetInnerHTML={sadrzaj}
       />
     </>
   );

@@ -1,5 +1,5 @@
 import { it, expect, vi } from 'vitest'
-import Page from '@/app/skripte/page'
+import Page from '@/app/skripte/page.js?lang.jsx'
 import { Register } from '@/app/skripte/access'
 import Reader from '@/app/skripte/Reader'
 

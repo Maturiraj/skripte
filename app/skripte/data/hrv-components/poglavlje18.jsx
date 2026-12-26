@@ -763,10 +763,10 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
     <div class="box-key">
       <div class="box-key-lbl">🎯 Top 3 stiha koje MORAŠ znati</div>
       <div class="box-key-txt">
-        <strong>1. Deseterac (4+6)</strong> — narodni stih + Mažuranić. 90% ispitnih pitanja o metrici narodne epike.<br>
+        <strong>1. Deseterac (4+6)</strong> — narodna epika i Mažuranićev spjev.<br>
         <strong>2. Dvanaesterac (6+6)</strong> — Marulićeva Judita. Prva hrv. umjetnička pjesma.<br>
         <strong>3. Osmerac (4+4)</strong> — Gundulićeva Dubravka. Barokni hrv. stih.<br><br>
-        <em>S ova 3 stiha + prepoznavanjem slobodnog stiha (moderna) pokrivaš 95% maturalnih pitanja o versifikaciji.</em>
+        <em>S ova 3 stiha + prepoznavanjem slobodnog stiha (moderna) imaš osnovu za određivanje stiha.</em>
       </div>
     </div>
 
@@ -1587,7 +1587,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
     <div class="box-key" style="margin-top:16px">
       <div class="box-key-lbl">🎯 Top 3 stvari o rimi za maturu</div>
       <div class="box-key-txt">
-        <strong>1. Prepoznaj shemu</strong> (AABB, ABAB, ABBA, bez) — <em>najčešće pitanje</em>.<br>
+        <strong>1. Prepoznaj shemu</strong> (AABB, ABAB, ABBA, bez).<br>
         <strong>2. Ženska rima</strong> dominira u hrv. — nauči razliku od muške.<br>
         <strong>3. Marulićeva Judita</strong> ima <em>dvostruko rimovani dvanaesterac</em> (podudaranje završetaka prvih polustihova i podudaranje završetaka redaka) — specifičnost H12.
       </div>

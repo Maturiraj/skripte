@@ -12,6 +12,7 @@
 'use client';
 
 import ChapterWrapper from './ChapterWrapper';
+import { feedbackScript } from './hrvPisanje';
 import { SHARED_LANG_CSS } from './shared-lang-styles';
 
 import { lektiraHtml, katalogUrl, prviIspit, esejIspit } from './hrvKatalog';
@@ -326,7 +327,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
       
       <details style="padding:12px 14px;background:var(--ele);border:1px solid var(--bd);border-left:3px solid var(--red);border-radius:var(--r1)">
         <summary style="cursor:pointer;font-family:var(--display);font-weight:700;color:var(--t1);font-size:13.5px"><span style="color:var(--red);margin-right:8px">11.</span>Žargon vs. argo vs. sleng</summary>
-        <div style="margin-top:8px;font-size:12.5px;line-height:1.6;color:var(--t2)"><strong>Žargon</strong> = stručni/profesionalni jezik (medicinski, pravni). <strong>Argo</strong> = tajni jezik određene grupe (zatvorenički). <strong>Sleng</strong> = razgovorni mladenački jezik (faca, kupac). NCVVO se najčešće pita žargon.</div>
+        <div style="margin-top:8px;font-size:12.5px;line-height:1.6;color:var(--t2)"><strong>Žargon</strong> = stručni/profesionalni jezik (medicinski, pravni). <strong>Argo</strong> = tajni jezik određene grupe (zatvorenički). <strong>Sleng</strong> = razgovorni mladenački jezik (faca, kupac). Razlikuj ga od žargona određene struke.</div>
       </details>
       
       <details style="padding:12px 14px;background:var(--ele);border:1px solid var(--bd);border-left:3px solid var(--red);border-radius:var(--r1)">
@@ -4065,7 +4066,8 @@ hr:not([class]){
 }
 `;
 const STYLES_CSS = SHARED_LANG_CSS + '\n' + CHAPTER_CSS_DELTA;
-const SCRIPTS_JS = `/* ══ SUPABASE CONFIG ══ */
+const SCRIPTS_JS = `${feedbackScript}
+/* ══ SUPABASE CONFIG ══ */
 var SUPABASE_URL = 'https://your-project.supabase.co';
 var SUPABASE_ANON_KEY = 'your-anon-key-here';
 
@@ -4401,7 +4403,7 @@ if('speechSynthesis' in window && window.speechSynthesis.onvoiceschanged !== und
 const POJM_DATA2 = [
   // ZNAČENJSKI ODNOSI (15)
   {kat:'odnosi', term:'Sinonimi', def:'Riječi različitog oblika ali istog ili sličnog značenja. Pravi sinonimi su rijetki — najčešće su bliskoznačnice s nijansama. Primjer: kuća = dom.', star:true, tag:'NCVVO'},
-  {kat:'odnosi', term:'Bliskoznačnice', def:'Riječi sa sličnim ali ne identičnim značenjem. Razlikuju se po stilu, nijansi ili kontekstu. NCVVO traži bliskoznačnice češće od pravih sinonima.', star:true, tag:'NCVVO'},
+  {kat:'odnosi', term:'Bliskoznačnice', def:'Riječi sa sličnim ali ne identičnim značenjem. Razlikuju se po stilu, nijansi ili kontekstu.', star:true, tag:'NCVVO'},
   {kat:'odnosi', term:'Antonimi', def:'Riječi sa suprotnim značenjem. 3 tipa: komplementarni (živ × mrtav), graduelni (dobar × loš), relativni (učitelj × učenik).', star:true, tag:'NCVVO'},
   {kat:'odnosi', term:'Komplementarni antonimi', def:'Antonimi bez sredine — apsolutna suprotnost. Primjer: živ × mrtav, paran × neparan, prisutan × odsutan.', tag:''},
   {kat:'odnosi', term:'Graduelni antonimi', def:'Antonimi s međustanjem. Primjer: vruć × hladan (postoji „mlak"), dobar × loš (postoji „prosječan").', tag:''},
@@ -8271,32 +8273,7 @@ async function aiAsk(){
   answerEl.scrollIntoView({behavior:'smooth', block:'nearest'});
   
   try {
-    // 🚨 PRODUCTION TODO: Move this fetch to backend proxy (Next.js /api/ai-feedback)
-
-    // Current: API call from browser would expose API key in production.
-
-    // Plan: Next.js API route → Supabase tier check → proxy to Anthropic API → return result
-
-    const response = await fetch("https://api.anthropic.com/v1/messages", {
-      method: "POST",
-      headers: {"Content-Type": "application/json"},
-      body: JSON.stringify({
-        model: "claude-sonnet-4-20250514",
-        max_tokens: 1000,
-        system: \`Ti si AI profesor hrvatskog jezika specijaliziran za SINTAKSU za srednjoškolce pred maturom. Odgovaraj točno, jasno, s konkretnim primjerima na hrvatskom. Strukturiraj odgovor: 1) kratka definicija, 2) ključno pravilo, 3) 2-3 primjera s objašnjenjima, 4) trik za maturu. Maksimalno 200 riječi. Koristi <strong> za naglašavanje, <em> za primjere. Ne koristi markdown ## ili **. Specijalizacija: rečenični članovi (SPO-AAP), vrste rečenica, složene rečenice (nezavisno + zavisno, 6+12 vrsta), interpunkcija, veznici.\`,
-        messages: [{role: "user", content: question}]
-      })
-    });
-    
-    if(!response.ok){
-      throw new Error(\`API error: \${response.status}\`);
-    }
-    
-    const data = await response.json();
-    const text = data.content
-      .filter(b => b.type === 'text')
-      .map(b => b.text)
-      .join('\\n');
+    const text = await procijeniPisanje(\`Ti si AI profesor hrvatskog jezika specijaliziran za LEKSIKOLOGIJU za srednjoškolce pred maturom. Odgovaraj točno, jasno, s konkretnim primjerima na hrvatskom. Strukturiraj odgovor: 1) kratka definicija, 2) ključno pravilo, 3) 2-3 primjera s objašnjenjima, 4) trik za maturu. Maksimalno 200 riječi. Koristi <strong> za naglašavanje, <em> za primjere. Ne koristi markdown ## ili **. Specijalizacija: rečenični članovi (SPO-AAP), vrste rečenica, složene rečenice (nezavisno + zavisno, 6+12 vrsta), interpunkcija, veznici.\`, question);
     
     // Safe render — only allow specific HTML tags
     const safe = text
@@ -8954,7 +8931,7 @@ const TIPS=[
   '💡 <strong>Tab 3 tip:</strong> Nezavisno složene: ravnopravne (i, ali, ili). Zavisno složene: jedna ovisi o drugoj (da, jer, ako).',
   '💡 <strong>Tab 4 tip:</strong> 70 pojmova — filtriraj po kategoriji. Crvene zvjezdice = najčešće NCVVO pitanja.',
   '💡 <strong>Tab 5 tip:</strong> Sintaktički parser identificira rečenične članove i tip rečenice. Tree visualizer daje vizualni prikaz!',
-  '💡 <strong>Tab 6 tip:</strong> 30 kviz pitanja pokrivaju sve teme sintakse. Cilj: 85%+ prije mature.',
+  '💡 <strong>Tab 6 tip:</strong> 30 kviz pitanja pokriva teme ovoga poglavlja. Cilj: 85%+ prije mature.',
   '💡 <strong>Tab 7 tip:</strong> Referentna tablica s leksičkim odnosima, slojevima leksika i frazemima — isprintaj i drži uz sebe.',
 ];
 let tipShown={};

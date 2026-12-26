@@ -12,6 +12,7 @@
 'use client';
 
 import ChapterWrapper from './ChapterWrapper';
+import { feedbackScript } from './hrvPisanje';
 import { SHARED_LANG_CSS } from './shared-lang-styles';
 
 import { lektiraHtml, katalogUrl, prviIspit, esejIspit } from './hrvKatalog';
@@ -5196,7 +5197,8 @@ hr:not([class]){
 .hr-map.act-kaj .lbl-kaj,.hr-map.act-cak .lbl-cak,.hr-map.act-stk .lbl-stk{opacity:1}
 `;
 const STYLES_CSS = SHARED_LANG_CSS + '\n' + CHAPTER_CSS_DELTA;
-const SCRIPTS_JS = `/* ══ SUPABASE CONFIG ══ */
+const SCRIPTS_JS = `${feedbackScript}
+/* ══ SUPABASE CONFIG ══ */
 var SUPABASE_URL = 'https://your-project.supabase.co';
 var SUPABASE_ANON_KEY = 'your-anon-key-here';
 
@@ -8570,32 +8572,7 @@ async function aiAsk(){
   answerEl.scrollIntoView({behavior:'smooth', block:'nearest'});
   
   try {
-    // 🚨 PRODUCTION TODO: Move this fetch to backend proxy (Next.js /api/ai-feedback)
-
-    // Current: API call from browser would expose API key in production.
-
-    // Plan: Next.js API route → Supabase tier check → proxy to Anthropic API → return result
-
-    const response = await fetch("https://api.anthropic.com/v1/messages", {
-      method: "POST",
-      headers: {"Content-Type": "application/json"},
-      body: JSON.stringify({
-        model: "claude-sonnet-4-20250514",
-        max_tokens: 1000,
-        system: \`Ti si AI profesor hrvatskog jezika specijaliziran za SINTAKSU za srednjoškolce pred maturom. Odgovaraj točno, jasno, s konkretnim primjerima na hrvatskom. Strukturiraj odgovor: 1) kratka definicija, 2) ključno pravilo, 3) 2-3 primjera s objašnjenjima, 4) trik za maturu. Maksimalno 200 riječi. Koristi <strong> za naglašavanje, <em> za primjere. Ne koristi markdown ## ili **. Specijalizacija: rečenični članovi (SPO-AAP), vrste rečenica, složene rečenice (nezavisno + zavisno, 6+12 vrsta), interpunkcija, veznici.\`,
-        messages: [{role: "user", content: question}]
-      })
-    });
-    
-    if(!response.ok){
-      throw new Error(\`API error: \${response.status}\`);
-    }
-    
-    const data = await response.json();
-    const text = data.content
-      .filter(b => b.type === 'text')
-      .map(b => b.text)
-      .join('\\n');
+    const text = await procijeniPisanje(\`Ti si AI profesor hrvatskog jezika specijaliziran za HRVATSKA NARJEČJA za srednjoškolce pred maturom. Odgovaraj točno, jasno, s konkretnim primjerima na hrvatskom. Strukturiraj odgovor: 1) kratka definicija, 2) ključno pravilo, 3) 2-3 primjera s objašnjenjima, 4) trik za maturu. Maksimalno 200 riječi. Koristi <strong> za naglašavanje, <em> za primjere. Ne koristi markdown ## ili **. Specijalizacija: rečenični članovi (SPO-AAP), vrste rečenica, složene rečenice (nezavisno + zavisno, 6+12 vrsta), interpunkcija, veznici.\`, question);
     
     // Safe render — only allow specific HTML tags
     const safe = text
@@ -9256,7 +9233,7 @@ const TIPS=[
   '💡 <strong>Tab 3 tip:</strong> Nezavisno složene: ravnopravne (i, ali, ili). Zavisno složene: jedna ovisi o drugoj (da, jer, ako).',
   '💡 <strong>Tab 4 tip:</strong> 70 pojmova — filtriraj po kategoriji. Crvene zvjezdice = najčešće NCVVO pitanja.',
   '💡 <strong>Tab 5 tip:</strong> Sintaktički parser identificira rečenične članove i tip rečenice. Tree visualizer daje vizualni prikaz!',
-  '💡 <strong>Tab 6 tip:</strong> 30 kviz pitanja pokrivaju sve teme sintakse. Cilj: 85%+ prije mature.',
+  '💡 <strong>Tab 6 tip:</strong> 30 kviz pitanja pokriva teme ovoga poglavlja. Cilj: 85%+ prije mature.',
   '💡 <strong>Tab 7 tip:</strong> Referentna tablica s narječjima, govorima i razlikovnim obilježjima — isprintaj i drži uz sebe.',
 ];
 let tipShown={};

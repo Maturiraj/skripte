@@ -1231,30 +1231,30 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
     <div class="box-warn">
       <div class="bw-ico">⚠️</div>
       <div class="bw-body">
-        <div class="bw-title">2027. ispitno djelo</div>
-        <div class="bw-txt">Posljednji Stipančići su djelo za čitanje.  Deep dive ostaje u <b>D16 · Novak · Posljednji Stipančići</b> — ova sekcija daje teorijski minimum za H15.</div>
+        <div class="bw-title">Obvezatno djelo za čitanje</div>
+        <div class="bw-txt">Roman je na popisu obvezatnih djela za čitanje. Nije među šest djela za esej 2026./2027. Ovdje su osnovni podatci. Prije vježbe pročitaj cijeli roman.</div>
       </div>
     </div>
 
     <div class="box-key">
       <div class="box-key-lbl">⚡ Vjenceslav Novak / Posljednji Stipančići — ključni podaci</div>
       <div class="box-key-txt">
-        <b>Autor:</b> Vjenceslav Novak (1859.–1905.), Senj/Zagreb. <b>Djelo:</b> <em>Posljednji Stipančići</em> (roman, 1899.). <b>Žanr:</b> realistički roman, naturalistički elementi, roman o propadanju obitelji. <b>Smještaj:</b> Senj, kraj 19. st. <b>Protagonistkinja:</b> Lucija Stipančić.<br><br>
-        <b>Fabula:</b> Propast vlastelinske obitelji Stipančić u Senju. Sin Juraj postaje alkoholičar, kći Lucija ne uspijeva spasiti obitelj unatoč požrtvovnosti, unuk Amadeo simbolizira neuspjele pokušaje obnove. <b>Tema:</b> biološko nasljedstvo, degeneracija aristokracije, nemogućnost pobune protiv sudbine.<br><br>
-        <b>Ključne razlike vs. Prijan Lovro:</b> Šenoa (romantičarski realizam, individualni talent vs. društvo); Novak (naturalistički realizam, biologizam, propast kao neminovna sudbina).
+        <b>Autor:</b> Vjenceslav Novak, rođen u Senju 1859., umro u Zagrebu 1905. <b>Djelo:</b> roman <em>Posljednji Stipančići</em> (1899.). <b>Razdoblje:</b> hrvatski realizam. <b>Mjesto i vrijeme:</b> Senj, u prvoj polovici 19. stoljeća.<br><br>
+        <b>Radnja:</b> Ante Stipančić, senjski patricij, ulaže u školovanje sina Jurja u Beču i zanemaruje kćer Luciju. Juraj ostavlja studij, a poslije mijenja ime u György Istvánffy. Nakon Antine smrti Valpurga i Lucija žive u sve većoj oskudici. Bolesna Lucija čeka Alfreda, koji joj više ne piše. Da bi je utješila, majka nagovara Martina Tintora da odgovara u Alfredovo ime. Lucija umire, a Valpurga na Veliki petak prosi na Nehaju.<br><br>
+        <b>Teme:</b> propadanje patricijske obitelji, nejednak položaj sina i kćeri, odnos prema narodnom preporodu. <b>Usporedba s Prijanom Lovrom:</b> Šenoa prati pojedinca koji školovanjem pokušava promijeniti položaj. Novak prati obitelj koja položaj gubi.
       </div>
     </div>
 
     <div class="sc-grid">
       <div class="sc">
         <span class="sc-ico si-go">PARALELA ŠENOA</span>
-        <div class="sc-name">Lovro vs. Stipančići — isti period, različit fokus</div>
-        <div class="sc-desc">Šenoin Lovro propada jer je <em>društvo okrutno prema talentu odozdo</em>. Novakov Stipančić propada jer je <em>biologija nemilosrdna prema degeneriranoj eliti odozgo</em>. Oba su realistička — ali Šenoa je optimistički realizam, Novak je pesimistički (naturalistički).</div>
+        <div class="sc-name">Lovro i Stipančići: pojedinac i obitelj</div>
+        <div class="sc-desc">Lovro iz siromašne obitelji školovanjem traži bolji položaj. Stipančići ugled već imaju, ali ga gube zbog društvenih promjena, Antinih odluka i Jurjeva života u Beču. Za usporedbu izdvoji po jednu odluku koja mijenja sudbinu lika.</div>
       </div>
       <div class="sc">
         <span class="sc-ico si-br">PARALELA KRLEŽA</span>
-        <div class="sc-name">Stipančići → Glembajevi — isti motiv 30 godina poslije</div>
-        <div class="sc-desc">Novak 1899. (Stipančići propadaju) → Krleža 1928. (Glembajevi propadaju). Obje obitelji su <em>žrtve vlastitog nasljedstva</em>. Novak = naturalistički fatalizam; Krleža = psihološko-socijalni fatalizam. <b>Ova paralela jača oba eseja.</b></div>
+        <div class="sc-name">Stipančići i Glembajevi: propast ugledne obitelji</div>
+        <div class="sc-desc">Novak propadanje prati godinama i povezuje ga s promjenama u Senju. Krleža ga sažima u jednu noć i otkriva dijalogom. U oba djela obiteljski ugled skriva nejednakost ili krivnju.</div>
       </div>
       <div class="sc">
         <span class="sc-ico si-t">NCVVO STATUS</span>
@@ -1266,7 +1266,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
     <div class="box-signal">
       <div class="box-signal-lbl">🌍 EUROPSKA PARALELA — realizam i Dostojevski (→ H07)</div>
       <div class="box-signal-txt">
-        Šenoa piše <em>Prijan Lovro</em> (1873.) u isto tiempo kad Dostojevski već ima <em>Zločin i kazna</em> (1866.) i <em>Idiot</em> (1868.) iza sebe. <b>Razlika koja nosi esejske bodove:</b> europski realizam (Dostojevski, Balzac, Dickens) ima globalnu publiku i gradi psihološki složene likove; Šenoa piše za <em>hrvatsku naciju koja se tek budi</em> — socijalna kritika je spojena s probuđivanjem narodne samosvijesti. → <b>H07 · Dostojevski / Zločin i kazna</b>
+        Šenoa piše <em>Prijan Lovro</em> (1873.) u vrijeme kad Dostojevski već ima <em>Zločin i kazna</em> (1866.) i <em>Idiot</em> (1868.) iza sebe. <b>Razlika koja nosi esejske bodove:</b> europski realizam (Dostojevski, Balzac, Dickens) ima globalnu publiku i gradi psihološki složene likove; Šenoa piše za <em>hrvatsku naciju koja se tek budi</em> — socijalna kritika je spojena s probuđivanjem narodne samosvijesti. → <b>H07 · Dostojevski / Zločin i kazna</b>
       </div>
     </div>
 

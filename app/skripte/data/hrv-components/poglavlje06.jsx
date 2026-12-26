@@ -244,7 +244,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
       <div class="bw-ico">⚠️</div>
       <div class="bw-body">
         <div class="bw-title">Gdje to ulazi na maturi</div>
-        <div class="bw-txt">U <b>teoriji književnosti (12 bodova)</b> redovito se traže pojmovi: <em>romantizam, byronizam, oneginski stih, suvišan čovjek, Sturm und Drang › romantizam, roman u stihovima, demonski junak, weltschmerz</em>. Puškinov <em>Evgenij Onjegin</em> i Byronove poeme pojavljuju se u <b>čitanju književnog teksta (20 bodova)</b>. Iako romantizam <em>nije obavezno čitanje na maturi 2027</em>, pojmovi i konteksti epohe čine okosnicu cijele moderne književnosti — preko Dostojevskog (obvezatno) i Baudelairea (obvezatno).</div>
+        <div class="bw-txt">U <b>teoriji književnosti (12 bodova)</b> ponovi pojmove: <em>romantizam, byronizam, oneginski stih, suvišan čovjek, Sturm und Drang › romantizam, roman u stihovima, demonski junak, weltschmerz</em>. Ulomak iz romantizma može biti i polazni tekst u <b>čitanju književnog teksta (20 bodova)</b>. Iako romantizam <em>nije obavezno čitanje na maturi 2027</em>, pojmovi i konteksti epohe čine okosnicu cijele moderne književnosti — preko Dostojevskog (obvezatno) i Baudelairea (obvezatno).</div>
       </div>
     </div>
 
@@ -443,7 +443,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
 
         <!-- Top pojmovi -->
         <div class="cheat-col">
-          <div class="cheat-col-ttl">📌 Top pojmovi (često na maturi)</div>
+          <div class="cheat-col-ttl">📌 Ključni pojmovi</div>
           <ul class="cheat-list">
             <li><b>romantizam</b> — ~1798.–1848., osjećaj, priroda, pojedinac</li>
             <li><b>byronski heroj</b> — melankoličan, ponosan, proganjani</li>
@@ -1916,7 +1916,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
       <span class="foot-fb-q">Imaš prijedlog ili si uočio grešku?</span>
       <button type="button" class="foot-fb-btn" onclick="openFeedbackModal()">📝 Prijavi ›</button>
       <span class="foot-fb-or">ili e-mail</span>
-      <a href="mailto:maturirajgreske@gmail.com?subject=H01%20%E2%80%94%20prijava%20gre%C5%A1ke&amp;body=Poglavlje%3A%20H01%20Temelji%20civilizacije%20i%20antika%0ATab%3A%20%0A%0AOpis%3A%0A" class="foot-fb-mail" onclick="track('ext_link_click',{target:'mailto_feedback'},'engagement')">maturirajgreske@gmail.com</a>
+      <a href="mailto:maturirajgreske@gmail.com?subject=H06%20%E2%80%94%20prijava%20gre%C5%A1ke&amp;body=Poglavlje%3A%20H06%20Romantizam%0ATab%3A%20%0A%0AOpis%3A%0A" class="foot-fb-mail" onclick="track('ext_link_click',{target:'mailto_feedback'},'engagement')">maturirajgreske@gmail.com</a>
     </div>
   </footer>
 

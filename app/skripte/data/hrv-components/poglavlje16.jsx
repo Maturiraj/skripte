@@ -1118,13 +1118,13 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
     </div>
 
     <!-- SEC 11b: Marinković / Kiklop — djelo za čitanje -->
-    <div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">11b · Ranko Marinković i Kiklop — djelo za čitanje ★</div><div class="sec-line"></div></div>
+    <div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">11b · Ranko Marinković i Kiklop — djelo za čitanje</div><div class="sec-line"></div></div>
 
     <div class="box-warn">
       <div class="bw-ico">⚠️</div>
       <div class="bw-body">
-        <div class="bw-title">Kiklop je djelo za čitanje — istu važnost ima kao i Glembajevi</div>
-        <div class="bw-txt">Usporedi kako Leone i Melkior reagiraju na krizu. Navedi po jedan ključan postupak svakog lika i objasni ga u kontekstu djela.</div>
+        <div class="bw-title">Kiklop je obvezatno djelo za čitanje</div>
+        <div class="bw-txt">Nije među šest djela za esej 2026./2027. Usporedi kako Leone i Melkior reagiraju na krizu. Za svakoga navedi jedan ključan postupak i objasni ga u kontekstu djela.</div>
       </div>
     </div>
 
@@ -1132,16 +1132,14 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
       <table class="tbl">
         <thead><tr><th>Kategorija</th><th>Podatak</th></tr></thead>
         <tbody>
-          <tr><td><strong>Autor</strong></td><td><strong>Ranko Marinković</strong> (1913.–2001.) · Šibenik</td></tr>
-          <tr><td><strong>Školovanje</strong></td><td>Zagreb, Prag, Rim (studij glume i dramaturgije)</td></tr>
-          <tr><td><strong>Djelo</strong></td><td><em>Kiklop</em> — roman · objavljen 1965. (Zagreb, Zora)</td></tr>
-          <tr><td><strong>Žanr</strong></td><td>Roman · groteskni realizam · egzistencijalistički roman</td></tr>
-          <tr><td><strong>Glavni lik</strong></td><td><strong>Melkior Tresić</strong> — glumac, intelektualac, kroničar straha</td></tr>
-          <tr><td><strong>Vrijeme radnje</strong></td><td>Zagreb, 1941.–1942. (talijanska i njemačka fašistička okupacija)</td></tr>
-          <tr><td><strong>Intertekst</strong></td><td>Homerova <em>Odiseja</em> (Kiklop Polifem = rat, represija, apsurdni svemoćni sistem)</td></tr>
-          <tr><td><strong>Centralna tema</strong></td><td>Egzistencijalni strah od smrti i nemoć intelektualca pred tiranijom</td></tr>
-          <tr><td><strong>Stil</strong></td><td>Groteskno, crni humor, asocijativni tok svijesti, ekspresionistički opis</td></tr>
-          <tr><td><strong>Ostala važna djela</strong></td><td><em>Ruke</em> (1953., pripovijetke), <em>Glorija</em> (1956., drama), <em>Zajednička kupka</em> (1980.)</td></tr>
+          <tr><td><strong>Autor</strong></td><td><strong>Ranko Marinković</strong> · Vis, 1913. – Zagreb, 2001.</td></tr>
+          <tr><td><strong>Školovanje</strong></td><td>Studij romanistike na Filozofskome fakultetu u Zagrebu</td></tr>
+          <tr><td><strong>Djelo</strong></td><td><em>Kiklop</em>, modernistički roman, 1965.</td></tr>
+          <tr><td><strong>Glavni lik</strong></td><td><strong>Melkior Tresić</strong>, mladi kazališni kritičar</td></tr>
+          <tr><td><strong>Vrijeme i mjesto</strong></td><td>Zagreb uoči travanjskoga rata 1941. Na kraju romana rat počinje.</td></tr>
+          <tr><td><strong>Tema</strong></td><td>Strah od rata i položaj pojedinca u svijetu koji proždire ljude</td></tr>
+          <tr><td><strong>Postupci</strong></td><td>Fragmentarnost, unutarnji monolog, esejistički odlomci, ironija, groteska i brojni citati iz svjetske književnosti</td></tr>
+          <tr><td><strong>Druga djela</strong></td><td><em>Ruke</em> (novele), <em>Glorija</em> (drama), <em>Zajednička kupka</em> (roman)</td></tr>
         </tbody>
       </table>
     </div>
@@ -1149,83 +1147,39 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
     <div class="sec-hdr" style="margin-top:20px"><div class="sec-line"></div><div class="sec-badge">11b-i · Melkior Tresić — karakter lika</div><div class="sec-line"></div></div>
 
     <div class="box-int">
-      <div class="box-int-lbl">🎭 Melkior — intelektualac koji se skriva od rata</div>
+      <div class="box-int-lbl">🎭 Melkior i strah od mobilizacije</div>
       <div class="box-int-txt">
-        Melkior Tresić je <strong>glumac u zagrebačkom kazalištu</strong> za vrijeme Drugog svjetskog rata. Nije junak ni kolaborant — on je <em>promatrač koji ne može djelovati</em>. Cijeli roman je njegova unutarnja borba između intelektualnog razumijevanja situacije (rat je zlo, fašizam je zlo, treba se suprotstaviti) i paralinizirajućeg straha od fizičke boli i smrti. Marinković gradi lik koji je <b>moralno svjestan ali fizički kukavica</b> — što je krivudava, dugotrajna, na momente komična i tragična ispovijed.
+        Melkior izgladnjuje vlastito tijelo da bi izbjegao vojsku. Ipak ga pozovu, ali zbog slabosti iz vojarne dospije u bolnicu. Kreće se među zagrebačkim boemima, među kojima su Ugo i Maestro. U radnji su važni i njegovi odnosi s Vivijanom i Enkom. Na kraju se, kad rat počne, i sam pokuša prijaviti u vojsku. Rastrojen, četveronoške odlazi prema <em>Zoopolisu</em>, gradu zvijeri.
       </div>
     </div>
 
     <div class="tbl">
-      <div class="cr"><div class="ck br">STRAH OD SMRTI</div><div class="cv">Melkiorova dominantna emocija. Svaki put kad se suoči s mogućnošću odlaska u rat, pred represijom ili pri svakoj eksploziji — on se skriva, bježi, racionalizira svoju kukavičluk kao <em>„instinkt preživljavanja"</em>. Marinković taj strah prikazuje brutalno iskreno — nema glamura borbe, samo prljavi goli instinkt.</div></div>
-      <div class="cr"><div class="ck go">INTELEKTUALNA NEMOĆ</div><div class="cv">Melkior <em>razumije</em> sve. Razumije fašizam, razumije zlo, razumije što bi trebalo učiniti. Ali razumijevanje bez volje za djelovanjem postaje vrsta moralnog terora nad samim sobom. On sebe neprestano analizira, prezire, opravdava — <em>vrtnja unutarnjeg monologa</em>. Ovdje je sličnost s Leonem Glembayem najveća.</div></div>
-      <div class="cr"><div class="ck t">KIKLOP — INTERTEKST</div><div class="cv">Naslov aludira na Odisejev susret s Kikliopom Polifemom (Homer, Odiseja, IX. pjevanje). Polifem = jednooki div = sistem koji ne vidi/ne razumije individuu, samo je guta. Melkior = Odisej koji preživljava lukavošću, ne junaštvom. <em>„Nitko" je Odisejevo ime koje koristi da prevari Polifema</em> — Melkior je i sam „nitko", anonimni preživljavač.</div></div>
-      <div class="cr"><div class="ck re">GROTESKNI HUMOR</div><div class="cv">Marinković koristi <em>crni humor i grotesku</em> da prikaže rat i represiju — nije direktivno politički, nego apsurdno komičan. Situacije postaju kafkijanske: birokracija, uniformirani budale, besmisleni propisi — sve je strašno ali istovremeno smiješno. Ovo je Marinkovićeva zaštitna marka.</div></div>
+      <div class="cr"><div class="ck br">STRAH I TIJELO</div><div class="cv">Melkior mršavi jer želi ostati nepotreban ratu. Strah tako mijenja i njegov odnos prema vlastitom tijelu, s kojim vodi zamišljene razgovore.</div></div>
+      <div class="cr"><div class="ck go">PASIVNOST</div><div class="cv">Puno razmišlja, a malo odlučuje. Izoštreno zapaža druge, ali to mu ne pomaže da promijeni vlastiti položaj. Zato ga se tumači i kao antijunaka.</div></div>
+      <div class="cr"><div class="ck t">KIKLOP</div><div class="cv">Naslov upućuje na Polifema iz <em>Odiseje</em>, jednookoga diva koji jede ljude. U romanu ta slika predstavlja rat i svijet u kojemu ljudi proždiru jedni druge. Istu misao nosi priča o brodolomcima među kanibalima koju Melkior zamišlja.</div></div>
+      <div class="cr"><div class="ck re">GROTESKA</div><div class="cv">Smiješno i jezivo pojavljuju se zajedno. Boemska šala u krčmi stoji uz strah od rata, a čovjek se na kraju kreće kao životinja.</div></div>
     </div>
 
-    <div class="sec-hdr" style="margin-top:20px"><div class="sec-line"></div><div class="sec-badge">11b-ii · Kiklop vs. Glembajevi — komparacija za esej</div><div class="sec-line"></div></div>
-
-    <div class="box-int">
-      <div class="box-int-lbl">⚖️ Komparativna analiza — Leone Glembay vs. Melkior Tresić</div>
-      <div class="box-int-txt">U bilješkama odvoji sličnosti od razlika. Za svaki zaključak pronađi primjer u djelu.</div>
-    </div>
+    <div class="sec-hdr" style="margin-top:20px"><div class="sec-line"></div><div class="sec-badge">11b-ii · Kiklop i Glembajevi — usporedba</div><div class="sec-line"></div></div>
 
     <div class="tbl-wrap">
       <table class="tbl">
-        <thead><tr><th>Dimenzija</th><th>Leone Glembay (Krleža, 1928.)</th><th>Melkior Tresić (Marinković, 1965.)</th></tr></thead>
+        <thead><tr><th>Obilježje</th><th>Leone Glembay</th><th>Melkior Tresić</th></tr></thead>
         <tbody>
-          <tr>
-            <td><strong>Žanr</strong></td>
-            <td>Drama u 3 čina</td>
-            <td>Roman</td>
-          </tr>
-          <tr>
-            <td><strong>Tip intelektualca</strong></td>
-            <td>Slikar, dr. filozofije, estetičar</td>
-            <td>Glumac, humanist, kronist</td>
-          </tr>
-          <tr>
-            <td><strong>Kontekst</strong></td>
-            <td>Zagreb 1913. (pred 1. svj. rat) · buržoaska obitelj</td>
-            <td>Zagreb 1941.–42. (2. svj. rat) · fašistička okupacija</td>
-          </tr>
-          <tr>
-            <td><strong>Unutarnji sukob</strong></td>
-            <td>Svjesnost o gnjilobi obitelji vs. nemogućnost da je odbaci (<em>„Glembay u meni"</em>)</td>
-            <td>Moralna svjesnost o fašizmu vs. fizički strah koji paralizira</td>
-          </tr>
-          <tr>
-            <td><strong>Ishod</strong></td>
-            <td>Počini ubojstvo — <em>potvrduje</em> Glembayevo nasilje koje je htio pobijediti</td>
-            <td>Preživljava — ne heroj, ne kolaborant; amoralni preživljavač koji se stidi</td>
-          </tr>
-          <tr>
-            <td><strong>Zajednička tema</strong></td>
-            <td colspan="2" style="text-align:center"><strong>Intelektualac koji razumije zlo ali je zarobljenici biološkim nasljedstvom / strahom</strong></td>
-          </tr>
-          <tr>
-            <td><strong>Filozofska pozadina</strong></td>
-            <td>Nietzsche, determinizam, biološko nasljedstvo</td>
-            <td>Egzistencijalizam (Sartre, Camus), apsurd, autentičnost</td>
-          </tr>
-          <tr>
-            <td><strong>Stil</strong></td>
-            <td>Psihološki dijalog, ekspresionizam, simboli (škare, portret, svijećnjak)</td>
-            <td>Unutarnji monolog, groteskni humor, asocijativni tok, intertekst (Homer)</td>
-          </tr>
-          <tr>
-            <td><strong>Za esej: teza</strong></td>
-            <td colspan="2" style="text-align:center"><em>„Obojica hrv. intelektualca ne mogu pobijediti sile koje ih oblikuju — Leone biologiju, Melkior strah — čime Krleža i Marinković gradi egzistencijalnu tragediju hrv. intelektualca 20. st."</em></td>
-          </tr>
+          <tr><td><strong>Vrsta djela</strong></td><td>Drama</td><td>Roman</td></tr>
+          <tr><td><strong>Zanimanje</strong></td><td>Slikar</td><td>Kazališni kritičar</td></tr>
+          <tr><td><strong>Vrijeme</strong></td><td>Uoči Prvoga svjetskog rata</td><td>Uoči travanjskoga rata 1941.</td></tr>
+          <tr><td><strong>Sukob</strong></td><td>S obitelji čiju prošlost razotkriva</td><td>Sa strahom od rata koji ne može zaustaviti</td></tr>
+          <tr><td><strong>Kraj</strong></td><td>Ubija barunicu Castelli</td><td>Rastrojen odlazi prema Zoopolisu</td></tr>
+          <tr><td><strong>Zajedničko pitanje</strong></td><td colspan="2" style="text-align:center">Može li onaj tko jasno vidi zlo ostati izvan njega?</td></tr>
         </tbody>
       </table>
     </div>
 
     <div class="box-signal">
-      <div class="box-signal-lbl">📖 3 ključna citata iz Kiklopa (za esej)</div>
+      <div class="box-signal-lbl">📖 Kako potkrijepiti tvrdnju</div>
       <div class="box-signal-txt">
-        <em>1. „Strah je jedina istina. Sve ostalo je laž."</em> — Melkiorova temeljna egzistencijalna teza; citira se kao vrhunac njegovih unutarnjih refleksija o ratu i preživljavanju.<br><br>
-        <em>2. „Ja nisam ni za koga. Ni za domovinu, ni za neprijatelja. Ja sam za sebe. Za svoju kožu."</em> — Direktno suočavanje s vlastitom moralnom kukavicom; Marinkovićeva ironična demistifikacija intelektualca koji „razumije sve ali ne čini ništa".<br><br>
-        <em>3. [Naslov kao citat] „Kiklop"</em> — samo ime romana aludira na mit: Odisej prevarima kaže Polifeumu da se zove „Nitko". Marinković time kaže: Melkior je „Nitko" u ratu, anonimni preživljavač koji se nikad nije uspio nazvati imenom svog izbora.
+        U svojem izdanju pronađi po jedan prizor za izgladnjivanje, boravak u bolnici i odlazak prema Zoopolisu. Zapiši broj stranice i objasni što se u svakome mijenja u Melkiorovu odnosu prema strahu. Citiraj samo ono što vidiš u tekstu koji čitaš.
       </div>
     </div>
 
@@ -1359,30 +1313,29 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
     <div class="box-warn">
       <div class="bw-ico">⚠️</div>
       <div class="bw-body">
-        <div class="bw-title">2027. ispitno djelo</div>
-        <div class="bw-txt">Kiklop je djelo za čitanje.  Deep dive ostaje u <b>D22 · Marinković · Kiklop</b> — ova sekcija daje teorijski minimum za H16.</div>
+        <div class="bw-title">Obvezatno djelo za čitanje</div>
+        <div class="bw-txt">Roman je na popisu za čitanje, ali nije među šest djela za esej 2026./2027.</div>
       </div>
     </div>
 
     <div class="box-key">
       <div class="box-key-lbl">⚡ Ranko Marinković / Kiklop — ključni podaci</div>
       <div class="box-key-txt">
-        <b>Autor:</b> Ranko Marinković (1913.–2001.), Split/Zagreb. <b>Djelo:</b> <em>Kiklop</em> (roman, 1965.). <b>Žanr:</b> modernistički roman, groteskna satira. <b>Protagonist:</b> Melkior Tresić (novinar, intelektualac). <b>Radnja:</b> Zagreb, 1941. — između nacizma i staljinizma. <b>Naslov:</b> aluzija na Homerovog Kiklopa (jednooka besavjesnost moći). <b>Struktura:</b> groteska, crni humor, unutarnji monolog.<br><br>
-        <b>Ključne teme:</b> <em>intelektualac i rat</em>, moralna odgovornost, kukavičluk, strah, groteskna stvarnost. <b>Melkiorova dilema:</b> u svijetu koji se raspada, može li intelektualac ostati neutralan? Odgovor: ne — neutralnost jest kukavičluk.<br><br>
-        <b>Stilska obilježja:</b> ironija, groteska, intertekstualnost (Homer, Shakespeare, Baudelaire u tekstu), unutarnji monolog, crni humor.
+        <b>Autor:</b> Ranko Marinković (Vis, 1913. – Zagreb, 2001.). <b>Djelo:</b> <em>Kiklop</em>, modernistički roman (1965.). <b>Glavni lik:</b> Melkior Tresić, kazališni kritičar. <b>Radnja:</b> Zagreb uoči travanjskoga rata 1941. <b>Naslov:</b> Polifem iz <em>Odiseje</em> kao slika rata koji proždire ljude.<br><br>
+        <b>Teme:</b> strah od mobilizacije, nemoć pojedinca, raspad poznatoga svijeta. <b>Obilježja:</b> ironija, groteska, unutarnji monolog i citati iz djela drugih pisaca, osobito Homera i Shakespearea. Više u odjeljku 11b.
       </div>
     </div>
 
     <div class="sc-grid">
       <div class="sc">
         <span class="sc-ico si-go">VS KRLEŽA</span>
-        <div class="sc-name">Marinković ↔ Krleža — oba obvezatna 2027.</div>
-        <div class="sc-desc">Krleža piše o <em>raspadu patricijske klase</em> (1913.); Marinković piše o <em>raspadu intelektualca u ratu</em> (1941.). Oba imaju protagonista koji ne može pobjeći od svoje okoline. <b>Komparativni esej Krleža + Marinković = snažna kombinacija.</b></div>
+        <div class="sc-name">Marinković i Krleža — oba su na popisu za čitanje</div>
+        <div class="sc-desc">Krleža prikazuje raspad bogate obitelji uoči Prvoga svjetskog rata, a Marinković strah pojedinca uoči travanjskoga rata 1941. Oba glavna lika jasno vide svijet oko sebe, ali mu ne uspijevaju pobjeći.</div>
       </div>
       <div class="sc">
         <span class="sc-ico si-br">VS CAMUS</span>
         <div class="sc-name">Kiklop ↔ Stranac — egzistencijalni paraleli</div>
-        <div class="sc-desc">Meursault i Melkior — oba su <em>outsideri</em> koji ne pristaju na konvencije okoline. Meursault to radi ravnodušnošću; Melkior ironijom i crnim humorom. <b>Camus/Marinković — idealna komparacija u eseju o egzistencijalnoj prozi.</b></div>
+        <div class="sc-desc">Obojica ostaju izvan očekivanja okoline. Meursault djeluje ravnodušno i kratko opisuje događaje. Melkior je tjeskoban i svoje strahove stalno raščlanjuje.</div>
       </div>
       <div class="sc">
         <span class="sc-ico si-t">NCVVO STATUS</span>

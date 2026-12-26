@@ -14,6 +14,7 @@
 import { DIJAGNOSTIKA } from './dijagnostika';
 
 import ChapterWrapper from './ChapterWrapper';
+import { feedbackScript } from './hrvPisanje';
 import { SHARED_LANG_CSS } from './shared-lang-styles';
 
 import { lektiraHtml, katalogUrl, prviIspit, esejIspit } from './hrvKatalog';
@@ -646,7 +647,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
       </div>
       
       <div style="margin-top:16px;padding:12px 16px;background:rgba(233,180,70,.06);border-left:3px solid var(--gold);border-radius:var(--r1)">
-        <strong style="color:var(--gold)">🎯 Zlatno pravilo:</strong> <em>Sufiks se NE mijenja. Nastavak DA.</em> To je 90% pitanja iz morfeme na maturi.
+        <strong style="color:var(--gold)">🎯 Zlatno pravilo:</strong> <em>Sufiks se NE mijenja. Nastavak DA.</em> Po tome razlikuješ tvorbu od sklonidbe.
       </div>
     </div>
 
@@ -2537,7 +2538,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
         </table>
       </div>
       <div style="margin-top:10px;font-size:11.5px;color:var(--t3);font-style:italic;line-height:1.5">
-        <strong>NCVVO ⭐ ključ:</strong> ★★★ = redovita tema · ★★ = povremena tema · ★ = rijetko. <strong>Preobrazba i izvođenje su NAJVAŽNIJE</strong> — pojavljuju se gotovo svake godine.
+        <strong>Preobrazbu i izvođenje</strong> razlikuj prema tomu dodaje li se osnovi sufiks.
       </div>
     </div>
 
@@ -2607,7 +2608,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
       <div class="box-int-lbl">📚 Pojmovnik — svi pojmovi morfologije</div>
       <div class="box-int-txt">
         <strong>60 pojmova u 7 kategorija</strong> — sve što trebaš znati za NCVVO pitanja o morfologiji. Klikni karticu za definiciju. Filtriraj po kategoriji ispod.<br><br>
-        <strong>⭐ Kritični pojmovi</strong> (najčešće pitani): morfem, korijen, sufiks, padeži (G, A, L), glagolski vid, prezent, perfekt, futur, imperativ, povratno-posvojna zamjenica.
+        <strong>⭐ Ključni pojmovi</strong>: morfem, korijen, sufiks, padeži (G, A, L), glagolski vid, prezent, perfekt, futur, imperativ, povratno-posvojna zamjenica.
       </div>
     </div>
 
@@ -4212,7 +4213,8 @@ hr:not([class]){
 }
 `;
 const STYLES_CSS = SHARED_LANG_CSS + '\n' + CHAPTER_CSS_DELTA;
-const SCRIPTS_JS = `/* ══ SUPABASE CONFIG ══ */
+const SCRIPTS_JS = `${feedbackScript}
+/* ══ SUPABASE CONFIG ══ */
 var SUPABASE_URL = 'https://your-project.supabase.co';
 var SUPABASE_ANON_KEY = 'your-anon-key-here';
 
@@ -6986,7 +6988,7 @@ const TIPS=[
   '💡 <strong>Tab 1 tip:</strong> 5 promjenjivih vrsta riječi — zapamti test: promijeni padež/lice. Ako se mijenja → promjenjiva.',
   '💡 <strong>Tab 2 tip:</strong> 5 nepromjenjivih vrsta. Zamke: „da" može biti čestica ili veznik, „ne" je uvijek čestica!',
   '💡 <strong>Tab 3 tip:</strong> Padežni decliner — upiši bilo koju imenicu i dobit ćeš cijelu tablicu sklanjanja. Baza ima 21 iznimku.',
-  '💡 <strong>Tab 4 tip:</strong> 60 pojmova u 7 kategorija — filtriraj po temi. Pojmovi s crvenom zvjezdicom najčešće pitaju.',
+  '💡 <strong>Tab 4 tip:</strong> 60 pojmova u 7 kategorija — filtriraj po temi. Zvjezdica označava ključne pojmove.',
   '💡 <strong>Tab 5 tip:</strong> Morfo Scanner analizira riječ kompletno — morfemi + vrsta + padež + osnovni oblik. Koristi za eseje!',
   '💡 <strong>Tab 6 tip:</strong> 25 kviz pitanja balansirano pokriva sve teme. Cilj: 85%+ prije mature.',
   '💡 <strong>Tab 7 tip:</strong> Referentna tablica — isprintaj i drži uz sebe. A4 optimizirana za crno-bijeli ispis.',
@@ -7440,6 +7442,13 @@ function toggleSidebar(){var s=document.getElementById('sidebar'),o=document.get
 
 let aiAsking = false;
 
+// Iz odgovora propušta samo naglašavanje i prijelom retka.
+function aiSafe(text){
+  return text.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
+    .replace(/&lt;(\\/?)(strong|em)&gt;/g, '<$1$2>')
+    .replace(/\\n/g, '<br>');
+}
+
 async function aiAsk(){
   const input = document.getElementById('ai-input');
   const out = document.getElementById('ai-output');
@@ -7465,27 +7474,7 @@ async function aiAsk(){
   \`;
   
   try {
-    // 🚨 PRODUCTION TODO: Move this fetch to backend proxy (Next.js /api/ai-feedback)
-
-    // Current: API call from browser would expose API key in production.
-
-    // Plan: Next.js API route → Supabase tier check → proxy to Anthropic API → return result
-
-    const response = await fetch("https://api.anthropic.com/v1/messages", {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({
-        model: "claude-sonnet-4-20250514",
-        max_tokens: 1000,
-        messages: [{
-          role: "user",
-          content: \`Ti si AI profesor hrvatskog jezika za srednjoškolce pred maturom. Odgovaraj na hrvatskom, jasno i konkretno. Koristi PRIMJERE. Odgovor neka bude 3-6 rečenica, maksimalno 150 riječi. Koristi oznake <strong> za bitne pojmove i <em> za primjere.\\n\\nPitanje: \${q}\`
-        }]
-      })
-    });
-    
-    const data = await response.json();
-    const answer = data.content?.[0]?.text || 'Greška u odgovoru.';
+    const answer = await procijeniPisanje(\`Ti si AI profesor hrvatskog jezika za srednjoškolce pred maturom. Odgovaraj na hrvatskom, jasno i konkretno. Koristi PRIMJERE. Odgovor neka bude 3-6 rečenica, maksimalno 150 riječi. Koristi oznake <strong> za bitne pojmove i <em> za primjere.\`, q);
     
     out.innerHTML = \`
       <div style="padding:16px;background:var(--bg);border:1px solid var(--bd);border-left:3px solid var(--blue);border-radius:var(--r1);animation:resultFadeIn .4s ease">
@@ -7494,7 +7483,7 @@ async function aiAsk(){
           <button class="nb-btn" style="padding:4px 10px;font-size:10px" onclick="aiCopy(this)">⎘ Kopiraj</button>
           <button class="nb-btn" style="padding:4px 10px;font-size:10px" onclick="aiShare()">📤 Podijeli</button>
         </div>
-        <div id="ai-answer-text" style="font-family:var(--serif);font-size:14px;line-height:1.7;color:var(--t1)">\${answer}</div>
+        <div id="ai-answer-text" style="font-family:var(--serif);font-size:14px;line-height:1.7;color:var(--t1)">\${aiSafe(answer)}</div>
         <div style="margin-top:12px;display:flex;gap:6px;flex-wrap:wrap">
           <button class="nb-btn" style="padding:4px 10px;font-size:10px" onclick="aiFollowup('Daj mi više primjera.')">➕ Više primjera</button>
           <button class="nb-btn" style="padding:4px 10px;font-size:10px" onclick="aiFollowup('Kako se ovo pojavljuje na maturi?')">📝 Na maturi</button>

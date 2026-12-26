@@ -14,6 +14,7 @@
 import { DIJAGNOSTIKA } from './dijagnostika';
 
 import ChapterWrapper from './ChapterWrapper';
+import { feedbackScript } from './hrvPisanje';
 import { SHARED_LANG_CSS } from './shared-lang-styles';
 
 import { lektiraHtml, katalogUrl, prviIspit, esejIspit } from './hrvKatalog';
@@ -733,7 +734,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
     <div class="box-int">
       <div class="box-int-lbl">🎯 Zašto je ovo KLJUČNO</div>
       <div class="box-int-txt">
-        Oko <strong>40% sintaktičkih pitanja</strong> na maturi pita za rečenične članove. Bez njih ne možeš analizirati složene rečenice (Tab 3), niti pisati esej sa pravilnim zarezima. <strong>SPO = glavni</strong> (subjekt, predikat, objekt), <strong>AAP = dopunski</strong> (atribut, apozicija, priložne oznake). Svaki od 6 ima svoje <em>pitanje</em> po kojem ga prepoznaješ.
+        Rečenični članovi temelj su raščlambe. Bez njih ne možeš analizirati složene rečenice (Tab 3), niti pisati esej sa pravilnim zarezima. <strong>SPO = glavni</strong> (subjekt, predikat, objekt), <strong>AAP = dopunski</strong> (atribut, apozicija, priložne oznake). Svaki od 6 ima svoje <em>pitanje</em> po kojem ga prepoznaješ.
       </div>
     </div>
 
@@ -1479,7 +1480,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
     <div class="box-int">
       <div class="box-int-lbl">🎯 Zašto je ovo NAJVAŽNIJE</div>
       <div class="box-int-txt">
-        <strong>Složene rečenice su #1 sintaktička tema na maturi.</strong> Pitanja izgledaju poput: <em>„Odredi vrstu zavisne rečenice u..."</em> ili <em>„Spojite veznik s vrstom rečenice"</em>. Ako razumiješ <strong>3 stvari</strong> — (1) razliku nezavisno/zavisno, (2) 18 vrsta s veznicima, (3) pravilo zareza — riješiš 90% pitanja.
+        <strong>Složene rečenice prepoznaješ po odnosu surečenica.</strong> Pitanja izgledaju poput: <em>„Odredi vrstu zavisne rečenice u..."</em> ili <em>„Spojite veznik s vrstom rečenice"</em>. Ako razumiješ <strong>3 stvari</strong> — (1) razliku nezavisno/zavisno, (2) 18 vrsta s veznicima, (3) pravilo zareza — možeš sustavno odrediti vrstu rečenice.
       </div>
     </div>
 
@@ -2158,7 +2159,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
           </tbody>
         </table>
       </div>
-      <div style="margin-top:10px;font-size:11px;color:var(--t3);font-style:italic">⭐ = NCVVO TOP-tema · pojavljuje se gotovo svake mature</div>
+      <div style="margin-top:10px;font-size:11px;color:var(--t3);font-style:italic">⭐ = ključna tema za ponavljanje</div>
     </div>
 
     <div class="sec-hdr" style="margin-top:32px"><div class="sec-line"></div><div class="sec-badge">🎮 Vježba · Klasifikacija složenih (25 rečenica)</div><div class="sec-line"></div></div>
@@ -2238,7 +2239,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
     <div class="box-int">
       <div class="box-int-lbl">🎯 Kako koristiti</div>
       <div class="box-int-txt">
-        <strong>Parser</strong> radi heuristički — pokriva <strong>~80% maturnih rečenica</strong> (kratke, jasne). Confidence badge ti kaže koliko je siguran. <strong>Tree visualizer</strong> ti pokazuje strukturu vizualno. <strong>AI tutor</strong> može odgovoriti na bilo koje pitanje koje parser ne može.
+        <strong>Parser</strong> radi heuristički — najbolje radi s kratkim i jasnim rečenicama. Confidence badge ti kaže koliko je siguran. <strong>Tree visualizer</strong> ti pokazuje strukturu vizualno. <strong>AI tutor</strong> može odgovoriti na bilo koje pitanje koje parser ne može.
       </div>
     </div>
 
@@ -4969,7 +4970,8 @@ hr:not([class]){
 }
 `;
 const STYLES_CSS = SHARED_LANG_CSS + '\n' + CHAPTER_CSS_DELTA;
-const SCRIPTS_JS = `/* ══ SUPABASE CONFIG ══ */
+const SCRIPTS_JS = `${feedbackScript}
+/* ══ SUPABASE CONFIG ══ */
 var SUPABASE_URL = 'https://your-project.supabase.co';
 var SUPABASE_ANON_KEY = 'your-anon-key-here';
 
@@ -9233,32 +9235,7 @@ async function aiAsk(){
   answerEl.scrollIntoView({behavior:'smooth', block:'nearest'});
   
   try {
-    // 🚨 PRODUCTION TODO: Move this fetch to backend proxy (Next.js /api/ai-feedback)
-
-    // Current: API call from browser would expose API key in production.
-
-    // Plan: Next.js API route → Supabase tier check → proxy to Anthropic API → return result
-
-    const response = await fetch("https://api.anthropic.com/v1/messages", {
-      method: "POST",
-      headers: {"Content-Type": "application/json"},
-      body: JSON.stringify({
-        model: "claude-sonnet-4-20250514",
-        max_tokens: 1000,
-        system: \`Ti si AI profesor hrvatskog jezika specijaliziran za SINTAKSU za srednjoškolce pred maturom. Odgovaraj točno, jasno, s konkretnim primjerima na hrvatskom. Strukturiraj odgovor: 1) kratka definicija, 2) ključno pravilo, 3) 2-3 primjera s objašnjenjima, 4) trik za maturu. Maksimalno 200 riječi. Koristi <strong> za naglašavanje, <em> za primjere. Ne koristi markdown ## ili **. Specijalizacija: rečenični članovi (SPO-AAP), vrste rečenica, složene rečenice (nezavisno + zavisno, 6+12 vrsta), interpunkcija, veznici.\`,
-        messages: [{role: "user", content: question}]
-      })
-    });
-    
-    if(!response.ok){
-      throw new Error(\`API error: \${response.status}\`);
-    }
-    
-    const data = await response.json();
-    const text = data.content
-      .filter(b => b.type === 'text')
-      .map(b => b.text)
-      .join('\\n');
+    const text = await procijeniPisanje(\`Ti si AI profesor hrvatskog jezika specijaliziran za SINTAKSU za srednjoškolce pred maturom. Odgovaraj točno, jasno, s konkretnim primjerima na hrvatskom. Strukturiraj odgovor: 1) kratka definicija, 2) ključno pravilo, 3) 2-3 primjera s objašnjenjima, 4) trik za maturu. Maksimalno 200 riječi. Koristi <strong> za naglašavanje, <em> za primjere. Ne koristi markdown ## ili **. Specijalizacija: rečenični članovi (SPO-AAP), vrste rečenica, složene rečenice (nezavisno + zavisno, 6+12 vrsta), interpunkcija, veznici.\`, question);
     
     // Safe render — only allow specific HTML tags
     const safe = text

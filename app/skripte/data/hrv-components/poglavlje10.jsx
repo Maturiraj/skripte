@@ -525,7 +525,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskoči na sadržaj</a>
 
         <!-- Top pojmovi -->
         <div class="cheat-col">
-          <div class="cheat-col-ttl">📌 Top pojmovi (često na maturi)</div>
+          <div class="cheat-col-ttl">📌 Ključni pojmovi</div>
           <ul class="cheat-list">
             <li><b>postmoderna</b> — sumnja u velike narative, ironija, pluralizam</li>
             <li><b>metafikcija</b> — tekst svjestan da je fikcija (govori o sebi)</li>
@@ -883,7 +883,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskoči na sadržaj</a>
       <div class="cr"><div class="ck pa">TEZA 4 · Nepouzdan pripovjedač</div><div class="cv"><b>Koristi za:</b> Kafka (Gregor kao filter), Camus Stranac (Meursault), Marinković Kiklop (Melkior u raspadanju), Dostojevski (Raskoljnikov).</div></div>
       <div class="cr"><div class="ck re">TEZA 5 · Ironija</div><div class="cv"><b>Koristi za:</b> Matoš novele, Marinković Kiklop (gorka komika), Krleža Balade Petrice Kerempuha (jezična ironija), Pavličić.</div></div>
       <div class="cr"><div class="ck br">TEZA 6 · Miješanje žanrova</div><div class="cv"><b>Koristi za:</b> Krleža Glembajevi (drama + roman), Marinković Kiklop (roman + esej + pjesma), Kafka (realizam + alegorija), Pavličić Večernji akt.</div></div>
-      <div class="cr"><div class="ck go">TEZA 7 · Otvoreni kraj</div><div class="cv"><b>Koristi za:</b> Kafka Preobražaj (smrt bez katarze), Camus Stranac (pristajanje bez razrješenja), Marinković Kiklop (Melkior u statusu quo), Pavličić.</div></div>
+      <div class="cr"><div class="ck go">TEZA 7 · Otvoreni kraj</div><div class="cv"><b>Koristi za:</b> Kafka Preobražaj (smrt bez katarze), Camus Stranac (pristajanje bez razrješenja), Marinković Kiklop (Melkior odlazi prema Zoopolisu, a daljnja sudbina ostaje otvorena), Pavličić.</div></div>
     </div>
 
     <!-- == SEC 02: MODEL UVODA == -->

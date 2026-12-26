@@ -504,7 +504,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskoči na sadržaj</a>
 
         <!-- Top pojmovi -->
         <div class="cheat-col">
-          <div class="cheat-col-ttl">📌 Top pojmovi (često na maturi)</div>
+          <div class="cheat-col-ttl">📌 Ključni pojmovi</div>
           <ul class="cheat-list">
             <li><b>modernizam</b> — raspad koherentnog svijeta, događaji bez uzročnog lanca</li>
             <li><b>kafkijansko</b> — apsurdna, tjeskobna, birokratska situacija bez izlaza</li>

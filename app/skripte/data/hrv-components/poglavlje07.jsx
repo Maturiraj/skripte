@@ -424,7 +424,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
         </div>
 
         <div class="cheat-col">
-          <div class="cheat-col-ttl">🎯 Top pojmovi (često na maturi)</div>
+          <div class="cheat-col-ttl">🎯 Ključni pojmovi</div>
           <ul class="cheat-list">
             <li><b>Realizam</b> = prikazivanje stvarnosti onakvom kakva jest (~1830.–1895.)</li>
             <li><b>Psihološki realizam</b> = Dostojevski — savjest kao protagonist, iznutra</li>

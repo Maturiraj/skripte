@@ -493,7 +493,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
 
         <!-- Pojmovi koji najčešće dolaze -->
         <div class="cheat-col">
-          <div class="cheat-col-ttl">📌 Top pojmovi (često na maturi)</div>
+          <div class="cheat-col-ttl">📌 Ključni pojmovi</div>
           <ul class="cheat-list">
             <li><b>Prosvjetiteljstvo</b> = razum kao mjerilo svega, 18. st.</li>
             <li><b>Predromantizam / Sturm und Drang</b> = reakcija na razum, osjećaj + priroda (~1770.–1785.)</li>
@@ -1907,7 +1907,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
       <span class="foot-fb-q">Imaš prijedlog ili si uočio grešku?</span>
       <button type="button" class="foot-fb-btn" onclick="openFeedbackModal()">📝 Prijavi ›</button>
       <span class="foot-fb-or">ili e-mail</span>
-      <a href="mailto:maturirajgreske@gmail.com?subject=H01%20%E2%80%94%20prijava%20gre%C5%A1ke&amp;body=Poglavlje%3A%20H01%20Temelji%20civilizacije%20i%20antika%0ATab%3A%20%0A%0AOpis%3A%0A" class="foot-fb-mail" onclick="track('ext_link_click',{target:'mailto_feedback'},'engagement')">maturirajgreske@gmail.com</a>
+      <a href="mailto:maturirajgreske@gmail.com?subject=H05%20%E2%80%94%20prijava%20gre%C5%A1ke&amp;body=Poglavlje%3A%20H05%20Prosvjetiteljstvo%20i%20predromantizam%0ATab%3A%20%0A%0AOpis%3A%0A" class="foot-fb-mail" onclick="track('ext_link_click',{target:'mailto_feedback'},'engagement')">maturirajgreske@gmail.com</a>
     </div>
   </footer>
 

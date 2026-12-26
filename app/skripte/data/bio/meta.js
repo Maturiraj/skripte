@@ -17,10 +17,10 @@ export const BIO_CJELINE = [
 
 export const BIO_POGLAVLJA_META = [
   P(1, 'A', 'Od molekule do biosfere', 'Razine organizacije, tkiva i organi, omjer površine i volumena', true),
-  P(2, 'A', 'Voda i biomolekule', 'Biogeni elementi, kemijske veze, ugljikohidrati, lipidi, proteini i nukleinske kiseline'),
-  P(3, 'A', 'Građa stanice', 'Prokariotska i eukariotska stanica, organeli, mikroskop i stvarna veličina'),
-  P(4, 'A', 'Membrana i prijenos tvari', 'Difuzija, osmoza, turgor, prijenosnici i natrij-kalijeva crpka'),
-  P(5, 'A', 'Virusi, prioni i bakterije', 'Građa i umnažanje virusa, prioni, plazmidi i prijenos gena'),
+  P(2, 'A', 'Voda i biomolekule', 'Biogeni elementi, kemijske veze, ugljikohidrati, lipidi, proteini i nukleinske kiseline', true),
+  P(3, 'A', 'Građa stanice', 'Prokariotska i eukariotska stanica, organeli, mikroskop i stvarna veličina', true),
+  P(4, 'A', 'Membrana i prijenos tvari', 'Difuzija, osmoza, turgor, prijenosnici i natrij-kalijeva crpka', true),
+  P(5, 'A', 'Virusi, prioni i bakterije', 'Građa i umnažanje virusa, prioni, plazmidi i prijenos gena', true),
   P(6, 'A', 'Razvrstavanje i srodnost', 'Domene i carstva, sistematske kategorije, dihotomski ključ i razvojno stablo'),
   P(7, 'A', 'Građa tijela i prilagodbe', 'Planovi građe, potpora i kretanje, život u vodi, na kopnu i u zraku'),
   P(8, 'B', 'Enzimi i ATP', 'Kako enzimi rade, što ih usporava i kako stanica troši energiju'),

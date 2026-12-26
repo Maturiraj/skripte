@@ -80,9 +80,9 @@ describe.each(poglavlja)('%s: ispravnost zadataka', (_, m, p) => {
     for (const s of blokovi(p, 'slika')) expect({ ...SLIKE, ...p.slike }[s], s).toBeTruthy()
     for (const t of blokovi(p, 'tablica')) for (const r of t.redci) expect(r).toHaveLength(t.zaglavlje.length)
     for (const v of p.vjezbe) {
+      if (v.slika) expect({ ...SLIKE, ...p.slike }[v.slika], v.id).toBeTruthy()
       if (v.vrsta === 'razvrstaj') for (const [x, t] of v.stavke) expect(v.skupine[t], x).toBeTruthy()
       if (v.vrsta === 'oznaci') {
-        expect({ ...SLIKE, ...p.slike }[v.slika]).toBeTruthy()
         expect([...v.ponuda].sort()).toEqual(Object.values(v.rjesenje).sort())
       }
       if (v.vrsta === 'racun') for (const f of v.polja) expect(Number.isFinite(f[1])).toBe(true)

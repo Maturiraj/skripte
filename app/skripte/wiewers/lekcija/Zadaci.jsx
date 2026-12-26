@@ -179,11 +179,13 @@ const VRSTE = { poredaj: Poredaj, razvrstaj: Razvrstaj, oznaci: Oznaci, racun: R
 
 export function Vjezba({ v, broj: n, rezultat, onGotovo, slike }) {
   const Vrsta = VRSTE[v.vrsta]
+  const Slika = v.vrsta !== 'oznaci' && v.slika && slike[v.slika]
   return (
     <section className={s.vjezba} aria-labelledby={v.id}>
       <header><span className={s.redni}>{n}</span><h3 id={v.id}>{v.naslov}</h3>
         {rezultat && <span className={s.znacka}>{rezultat[0]}/{rezultat[1]}</span>}</header>
       <p className={s.q}><T>{v.q}</T></p>
+      {Slika && <div className={s.slika}><Slika /></div>}
       <Vrsta v={v} slike={slike} onGotovo={(a, b) => onGotovo([a, b])} />
     </section>
   )

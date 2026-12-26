@@ -36,9 +36,10 @@ export default async function HrvatskiChapterPage({ params }) {
   const ch = CHAPTERS[slug];
 
   if (!Object.hasOwn(CHAPTERS, slug)) notFound();
-  if (ch.number > 28) return <Vjezbe key={slug} slug={slug} chapter={exercises[slug]} />;
-
-  if (await signedIn()) return <ChapterClient slug={slug} />
+  if (await signedIn()) {
+    if (ch.number > 28) return <Vjezbe key={slug} slug={slug} chapter={exercises[slug]} />
+    return <ChapterClient slug={slug} />
+  }
   const prompt = <Register path={'/skripte/hrv/' + slug} />
   if (slug === 'h01') return <><FirstChapter />{prompt}</>
   return <main style={{maxWidth:720, margin:'48px auto', padding:20}}>

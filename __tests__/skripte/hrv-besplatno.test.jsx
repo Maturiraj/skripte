@@ -39,3 +39,19 @@ it('H01 bez prijave ima uparivanje i kviz do posljednjeg pitanja', () => {
   new Script(next + ';qzNext()').runInNewContext({ qzState: state, QUIZ: Array(10), qzRender() {} })
   expect(state.idx).toBe(5)
 })
+
+it('kartice i sparivanje u H01–H10 čitaju polja koja podaci stvarno imaju', () => {
+  for (const name of poglavlja.slice(0, 10)) {
+    const source = read(dir + name)
+    const podaci = ime => new Script('(' + source.match(new RegExp(`var ${ime}\\s*=\\s*(\\[[\\s\\S]*?\\n\\])`))[1].replaceAll('\\`', '`').replaceAll('\\\\', '\\') + ')').runInNewContext()
+    const [, lijevo] = source.match(/text:p\.(\w+),key:i,side:'l'/)
+    const [, desno] = source.match(/text:p\.(\w+),key:i,side:'r'/)
+    for (const par of podaci('MG_PAIRS')) expect(Boolean(par[lijevo] && par[desno]), `${name} ${JSON.stringify(par)}`).toBe(true)
+    const [, pojam] = source.match(/getElementById\('fc-term'\)\.textContent=c\.(\w+)/)
+    for (const kartica of podaci('FC_CARDS')) expect(Boolean(kartica[pojam]), `${name} ${JSON.stringify(kartica)}`).toBe(true)
+  }
+})
+
+it('H03 umeće pojmovnik u svoju karticu', () => {
+  expect(read(dir + 'poglavlje03.jsx')).toContain('createPortal(<H03PojmovnikTab />, anchors.pojmovnik)')
+})

@@ -1747,7 +1747,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
     <div class="box-int">
       <div class="box-int-lbl">⚡ Drill — aktivno učenje</div>
       <div class="box-int-txt">
-        <strong>Flashcards</strong> za pojmove + <strong>matching</strong> (djelo → autor). Brže od pasivnog čitanja, direktno priprema za teoriju književnosti i 12 bodova.
+        <strong>Flashcards</strong> za pojmove + <strong>matching</strong> (pojam → opis). Brže od pasivnog čitanja, direktno priprema za teoriju književnosti i 12 bodova.
       </div>
     </div>
 
@@ -1780,7 +1780,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
     </div>
 
     <!-- MATCHING -->
-    <div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">02 · Spari · djelo → autor</div><div class="sec-line"></div></div>
+    <div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">02 · Spari · pojam → opis</div><div class="sec-line"></div></div>
 
 
     <div class="mg-intro">Klikni jedan element s lijeve strane, pa njegov par s desne. Pogrešne veze se resetiraju.</div>
@@ -3849,7 +3849,7 @@ function initDrill(){
 }
 
 /* ═══════════════════════════════════════════
-   MATCHING GAME — djelo → autor
+   MATCHING GAME — pojam → opis
    ═══════════════════════════════════════════ */
 var MG_PAIRS=[
   {l:'Raskoljnikov', r:"Bivši student, 'nadčovjek' po teoriji"},
@@ -3876,9 +3876,9 @@ function initMatch(){
   // shuffle right
   for(var i=right.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=right[i];right[i]=right[j];right[j]=t}
 
-  var html='<div class="mg-col"><div class="mg-col-label">Djelo</div>';
+  var html='<div class="mg-col"><div class="mg-col-label">Pojam</div>';
   left.forEach(function(it){html+='<button class="mg-item" data-key="'+it.key+'" data-side="l">'+it.text+'</button>'});
-  html+='</div><div class="mg-col"><div class="mg-col-label">Autor</div>';
+  html+='</div><div class="mg-col"><div class="mg-col-label">Opis</div>';
   right.forEach(function(it){html+='<button class="mg-item" data-key="'+it.key+'" data-side="r">'+it.text+'</button>'});
   html+='</div>';
   board.innerHTML=html;

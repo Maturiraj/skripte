@@ -3878,6 +3878,7 @@ function H03ReactLayers() {
         />,
         anchors.citatnik
       )}
+      {anchors.pojmovnik && createPortal(<H03PojmovnikTab />, anchors.pojmovnik)}
     </>
   );
 }

@@ -1948,7 +1948,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskoči na sadržaj</a>
     <div class="box-int">
       <div class="box-int-lbl">💡 Drill — aktivno učenje</div>
       <div class="box-int-txt">
-        <strong>Flashcards</strong> za pojmove + <strong>matching</strong> (djelo › autor). Brže od pasivnog čitanja, direktno priprema za teoriju književnosti i 12 bodova.
+        <strong>Flashcards</strong> za pojmove + <strong>matching</strong> (pojam › opis). Brže od pasivnog čitanja, direktno priprema za teoriju književnosti i 12 bodova.
       </div>
     </div>
 
@@ -2009,7 +2009,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskoči na sadržaj</a>
     </div>
 
     <!-- MATCHING -->
-    <div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">02 · Spari · djelo › autor</div><div class="sec-line"></div></div>
+    <div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">02 · Spari · pojam › opis</div><div class="sec-line"></div></div>
 
     <style>
       .mg-intro{font-family:var(--serif);font-size:14px;color:var(--t2);margin-bottom:16px}
@@ -5295,7 +5295,7 @@ function initDrill(){
 }
 
 /* ===========================================
-   MATCHING GAME — djelo › autor
+   MATCHING GAME — pojam › opis
    =========================================== */
 var MG_PAIRS=[
   {l:'Meursault',d:'alžirski činovnik koji ne plače na sahrani majke'},
@@ -5318,13 +5318,13 @@ function initMatch(){
   document.getElementById('mg-total').textContent=MG_PAIRS.length;
 
   var left=MG_PAIRS.map(function(p,i){return {text:p.l,key:i,side:'l'}});
-  var right=MG_PAIRS.map(function(p,i){return {text:p.r,key:i,side:'r'}});
+  var right=MG_PAIRS.map(function(p,i){return {text:p.d,key:i,side:'r'}});
   // shuffle right
   for(var i=right.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=right[i];right[i]=right[j];right[j]=t}
 
-  var html='<div class="mg-col"><div class="mg-col-label">Djelo</div>';
+  var html='<div class="mg-col"><div class="mg-col-label">Pojam</div>';
   left.forEach(function(it){html+='<button class="mg-item" data-key="'+it.key+'" data-side="l">'+it.text+'</button>'});
-  html+='</div><div class="mg-col"><div class="mg-col-label">Autor</div>';
+  html+='</div><div class="mg-col"><div class="mg-col-label">Opis</div>';
   right.forEach(function(it){html+='<button class="mg-item" data-key="'+it.key+'" data-side="r">'+it.text+'</button>'});
   html+='</div>';
   board.innerHTML=html;

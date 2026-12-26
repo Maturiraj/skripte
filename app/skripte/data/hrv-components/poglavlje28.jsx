@@ -181,7 +181,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
     <div class="hero-chapter">H28 &nbsp;·&nbsp; Pisanje &nbsp;·&nbsp; Sažetak</div>
     <h1 class="hero-title">Sažetak<br><span>4 koraka · workspace · provjera podudaranja · 10 tekstova</span></h1>
     <p class="hero-sub">
-      <strong>Sustavni vodič kroz pisanje sažetka za maturu.</strong> <em>4 koraka sažimanja</em> (čitanje → ključne informacije → redukcija → oblikovanje), <em>pravila parafraziranja</em>, <em>plagijat vs. sažetak</em>. <strong>Workspace</strong> s 10 autentičnih tekstova, <strong>provjera podudaranja</strong>, <em>word count tracker</em>. Na maturi sažetak ima <strong>200–250 riječi</strong> i za njega je predviđeno <strong>80 minuta</strong>. Piši vlastitim riječima i objektivno prenesi autorove misli. <strong>Maturalni zahtjev:</strong> sažetak publicističkog i/ili stručnog teksta u II. cjelini ispita.
+      <strong>Sustavni vodič kroz pisanje sažetka za maturu.</strong> <em>4 koraka sažimanja</em> (čitanje → izdvajanje bitnog → pisanje svojim riječima → revizija), <em>pravila parafraziranja</em>, <em>plagijat vs. sažetak</em>. <strong>Workspace</strong> s 10 autentičnih tekstova, <strong>provjera podudaranja</strong>, <em>word count tracker</em>. Na maturi sažetak ima <strong>200–250 riječi</strong> i za njega je predviđeno <strong>80 minuta</strong>. Piši vlastitim riječima i objektivno prenesi autorove misli. <strong>Maturalni zahtjev:</strong> sažetak publicističkog i/ili stručnog teksta u II. cjelini ispita.
     </p>
     <div class="hero-chips">
         <span class="pill p-pa hchip">📖 Teorija + dijagnostika</span>
@@ -307,12 +307,12 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
       
       <details class="ncvvo-detail">
         <summary class="ncvvo-summary"><span class="ncvvo-num">2.</span>Subjektivni komentari ⭐</summary>
-        <div class="ncvvo-body">„Mislim da...„, „Po mom mišljenju...„, „Slažem se s autorom...". Sažetak je STROGO objektivan. <strong>Rješenje:</strong> samo prepričaj što autor kaže, bez svojih reakcija.</div>
+        <div class="ncvvo-body">U sažetku autorov stav prenosiš objektivno. Primjerice, ako autor žali zbog zatvaranja knjižnice, zapiši da autor izražava žaljenje zbog zatvaranja.</div>
       </details>
       
       <details class="ncvvo-detail">
         <summary class="ncvvo-summary"><span class="ncvvo-num">3.</span>Prepričavanje umjesto sažimanja ⭐</summary>
-        <div class="ncvvo-body">Slijediš originalnu strukturu rečenicu po rečenicu, samo skraćujući. To NIJE sažetak — to je skraćeno prepričavanje. <strong>Rješenje:</strong> identificiraj GLAVNE IDEJE, izrazi ih svojim riječima.</div>
+        <div class="ncvvo-body">Pri sažimanju izdvoji osnovne misli i pojedinosti koje ih podupiru te ih poveži svojim riječima.</div>
       </details>
       
       <details class="ncvvo-detail">
@@ -332,12 +332,12 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
       
       <details class="ncvvo-detail">
         <summary class="ncvvo-summary"><span class="ncvvo-num">7.</span>Uključivanje sporednih detalja</summary>
-        <div class="ncvvo-body">Spomen sporednih primjera ili anegdota koje original ima. <strong>Rješenje:</strong> u sažetku idu samo glavne ideje. Detalje izostavljaš.</div>
+        <div class="ncvvo-body">Sporedni primjeri i ponavljanja zauzimaju prostor. Zadrži pojedinosti koje razrađuju ili podupiru osnovne misli.</div>
       </details>
       
       <details class="ncvvo-detail">
         <summary class="ncvvo-summary"><span class="ncvvo-num">8.</span>Izmišljanje sadržaja ⭐</summary>
-        <div class="ncvvo-body">Dodavanje informacija koje original NEMA. <strong>Rješenje:</strong> sažetak može biti SAMO ono što autor doslovno kaže, ničim više.</div>
+        <div class="ncvvo-body">Sažetak prenosi ono što proizlazi iz polaznoga teksta. Dodatne podatke, objašnjenja i osobne procjene izostavi.</div>
       </details>
       
       <details class="ncvvo-detail">
@@ -352,7 +352,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
       
       <details class="ncvvo-detail">
         <summary class="ncvvo-summary"><span class="ncvvo-num">11.</span>Pogrešan slijed misli</summary>
-        <div class="ncvvo-body">Sažetak ne slijedi logiku originala. <strong>Rješenje:</strong> zadrži red ideja iz originala. Ako autor ide A→B→C, tvoj sažetak ide A→B→C.</div>
+        <div class="ncvvo-body">Sačuvaj logičke veze polaznoga teksta. Pri oblikovanju sažetka možeš grupirati srodne podatke tako da podupiru istu osnovnu misao.</div>
       </details>
       
       <details class="ncvvo-detail">
@@ -362,7 +362,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
       
       <details class="ncvvo-detail">
         <summary class="ncvvo-summary"><span class="ncvvo-num">13.</span>Promjena tona originala</summary>
-        <div class="ncvvo-body">Original je neutralan — sažetak emocionalan. Original je ironičan — sažetak ozbiljan. <strong>Rješenje:</strong> zadrži ton originala. Ako autor je kritičan, i sažetak je kritičan.</div>
+        <div class="ncvvo-body">Odredi autorov stav i prenesi ga neutralno. Primjerice, ako autor kritizira neku odluku, jasno mu pripiši taj stav.</div>
       </details>
       
       <details class="ncvvo-detail">
@@ -464,15 +464,15 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
         <div class="cap-mono-gold">3 KLJUČNE IDEJE</div>
         <div style="font-family:var(--display);font-size:14px;font-weight:700;color:var(--gold);margin-bottom:8px">Identifikacija</div>
         <div style="font-size:12px;color:var(--t2);line-height:1.6">
-          Prije pisanja, <strong>označi 3-5 ključnih ideja</strong> u originalu. Sve OSTALO izostavi.
+          Prije pisanja označi osnovne misli i važne pojedinosti koje ih podupiru. Izostavi ponavljanja i podatke koji ne pridonose razumijevanju.
         </div>
       </div>
       
       <div style="padding:14px;background:var(--ele);border:1px solid var(--bd);border-radius:var(--r1)">
-        <div class="cap-mono-gold">SLIJED ORIGINALA</div>
+        <div class="cap-mono-gold">LOGIČAN SLIJED</div>
         <div style="font-family:var(--display);font-size:14px;font-weight:700;color:var(--gold);margin-bottom:8px">Logika</div>
         <div style="font-size:12px;color:var(--t2);line-height:1.6">
-          Zadrži <strong>red ideja</strong> iz originala. Ako autor ide A→B→C, tvoj sažetak ide A→B→C.
+          Poveži osnovne misli jasnim slijedom s obzirom na smisao polaznoga teksta. Zadrži odnose među tvrdnjama i činjenicama.
         </div>
       </div>
       
@@ -488,7 +488,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
         <div class="cap-mono-gold">SINONIMI = STIL</div>
         <div style="font-family:var(--display);font-size:14px;font-weight:700;color:var(--gold);margin-bottom:8px">Parafraziranje</div>
         <div style="font-size:12px;color:var(--t2);line-height:1.6">
-          Zamijeni ključne riječi <strong>sinonimima</strong>. „Važno" → „presudno"; „dobar" → „kvalitetan".
+          Oblikuj osnovne misli vlastitim riječima. Ključne pojmove zadrži kad jamče točnost, a srodne izraze biraj prema kontekstu.
         </div>
       </div>
       
@@ -560,15 +560,15 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
       <div class="pravilo-desc">Original čitaš <strong>2-3 puta</strong> prije nego što napišeš ijednu riječ. Svako čitanje ima drugu svrhu.</div>
       <div class="ex-label-ok">✅ KAKO ČITATI</div>
       <ul class="list-mono-int">
-        <li><strong>1. čitanje (5 min):</strong> brzo, za UKUPAN dojam — o čemu se radi?</li>
-        <li><strong>2. čitanje (7 min):</strong> sporo, traženje GLAVNIH IDEJA — što autor zapravo poručuje?</li>
-        <li><strong>3. čitanje (3 min):</strong> potvrda — jesi li promaknuo nešto važno?</li>
+        <li><strong>Prvo čitanje</strong> daje ti uvid u temu i cjelinu.</li>
+        <li><strong>Drugo čitanje</strong> služi provjeri prvog dojma i označavanju osnovnih misli i njihove potpore.</li>
+        <li><strong>Po potrebi</strong> još jednom pročitaj zahtjevniji dio i provjeri što autor njime želi reći.</li>
       </ul>
       <div class="ex-label-blue">⚪ TRIK</div>
       <ul class="list-mono-int">
-        <li>Tijekom 2. čitanja olovkom <strong>označi 3-5 ključnih rečenica</strong></li>
-        <li>Tezne rečenice obično se nalaze na <strong>početku ili kraju</strong> paragrafa</li>
-        <li>Pažnja na riječi: „dakle", „stoga", „glavni razlog", „suština" — sigurni znakovi tezne rečenice</li>
+        <li>Tijekom drugog čitanja označi mjesta na kojima autor iznosi ili podupire osnovne misli.</li>
+        <li>Početak i kraj odlomka mogu biti dobro polazište za traženje osnovne misli. Provjeri je prema cjelini.</li>
+        <li>Vezna sredstva poput „dakle” ili „stoga” mogu ti pomoći pratiti autorov slijed zaključivanja.</li>
       </ul>
     </div>
 
@@ -580,7 +580,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
       <div class="ex-label-ok">✅ ŠTO ULAZI U SAŽETAK</div>
       <ul class="list-mono-int">
         <li><strong>Glavna teza ili tema</strong> teksta</li>
-        <li><strong>Glavni argumenti / ideje</strong> (3-5 ključnih)</li>
+        <li><strong>Osnovne misli i važne pojedinosti</strong> koje ih podupiru</li>
         <li><strong>Zaključak ili poruka</strong> autora</li>
         <li><strong>Veze između ideja</strong> (uzrok-posljedica, kontrast)</li>
       </ul>
@@ -601,7 +601,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
       <div class="pravilo-desc">Parafraziranje oblikuje istu misao vlastitim riječima i čuva smisao polaznoga teksta. Zadrži ključne pojmove i preoblikuj rečenicu.</div>
       <div class="ex-label-ok">✅ TRI TEHNIKE PARAFRAZIRANJA</div>
       <ul class="list-mono-int">
-        <li><strong>Sinonimi:</strong> „važno" → „presudno"; „dobar" → „kvalitetan"</li>
+        <li><strong>Odabir riječi</strong> prilagodi kontekstu. Primjerice, „važno” možeš prenijeti kao „bitno”.</li>
         <li><strong>Promjena strukture rečenice:</strong> aktiv → pasiv, glavni razlog premjestiti</li>
         <li><strong>Kondenzacija:</strong> dvije rečenice spojiti u jednu</li>
       </ul>
@@ -623,10 +623,10 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
         <li><strong>Word count:</strong> 200–250 riječi?</li>
         <li><strong>Parafraza:</strong> jesu li glavne misli oblikovane vlastitim riječima?</li>
         <li><strong>Objektivnost:</strong> nema „mislim da", „po mom mišljenju"?</li>
-        <li><strong>Sve glavne ideje uključene:</strong> 3-5 ključnih ideja?</li>
+        <li>Jesu li uključene osnovne misli i važne pojedinosti koje ih podupiru?</li>
         <li><strong>Pravopis:</strong> č/ć, đ/dž, spojeno/odvojeno (vidi H25)?</li>
         <li><strong>Interpunkcija:</strong> zarez, navodnici „..." (vidi H26)?</li>
-        <li><strong>Slijed misli:</strong> logičan red kao u originalu?</li>
+        <li>Jesu li misli jasno povezane s obzirom na smisao i važne veze polaznoga teksta?</li>
       </ul>
     </div>
 
@@ -731,7 +731,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
     
     <div class="box-int">
       <div class="box-int-lbl">📰 Različiti tekstovi, različite strategije</div>
-      <div class="box-int-txt">Maturalni polazni tekst može biti <strong>esejistički, novinski, znanstveni ili književni</strong>. Svaki tip ima svoje karakteristike pa zahtijeva i drugačiji pristup sažimanju.</div>
+      <div class="box-int-txt">Prema <a href="${katalogUrl}" target="_blank" rel="noopener noreferrer">ispitnom katalogu</a>, na maturi 2026./2027. polazni je tekst <strong>neknjiževni</strong> i ima približno <strong>600–800 riječi</strong>. U nastavku su primjeri pristupa različitim neknjiževnim tekstovima i dodatna opća vježba s književnim odlomkom.</div>
     </div>
 
     <div style="margin:18px 0;padding:14px 18px;background:linear-gradient(135deg,rgba(233,180,70,.08),rgba(74,144,217,.04));border:1px solid var(--bd);border-left:3px solid var(--gold);border-radius:var(--r2);display:flex;align-items:center;gap:14px;flex-wrap:wrap">
@@ -746,17 +746,17 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
     <div class="sec-hdr mt-32"><div class="sec-line"></div><div class="sec-badge">1. ESEJISTIČKI tekst ⭐</div><div class="sec-line"></div></div>
     <div class="pravilo-box">
       <div class="pravilo-header">📋 Karakteristike</div>
-      <div class="pravilo-desc">Tekst u kojem autor <strong>iznosi mišljenje, raspravlja, argumentira</strong>. Najčešći tip na maturi. Primjeri: kolumne Krleže, Matoša, Šenoe.</div>
+      <div class="pravilo-desc">U argumentativnom tekstu autor iznosi stav i podupire ga razlozima i dokazima. Zadrži potporu potrebnu za razumijevanje tvrdnje.</div>
       <div class="ex-label-ok">✅ ŠTO LOVITI</div>
       <ul class="list-mono-int">
         <li><strong>Glavna TEZA</strong> autora (središnji stav)</li>
-        <li><strong>Argumenti za tezu</strong> (1-3 ključna)</li>
+        <li><strong>Razlozi i ključna potpora</strong> za tezu</li>
         <li><strong>Protuargumenti</strong> (ako su navedeni)</li>
         <li><strong>Zaključak</strong></li>
       </ul>
       <div class="ex-label-blue">⚪ TRIK</div>
       <ul class="list-mono-int">
-        <li>Tezne rečenice obično se nalaze u <strong>uvodu i zaključku</strong></li>
+        <li>Najavu i potvrdu stava možeš potražiti u uvodu i zaključku. Autorovo stajalište provjeri prema razradi.</li>
         <li>Riječi „dakle", „smatra", „tvrdi" otkrivaju autorov stav</li>
       </ul>
     </div>
@@ -764,7 +764,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
     <div class="sec-hdr mt-32"><div class="sec-line"></div><div class="sec-badge">2. NOVINSKI tekst</div><div class="sec-line"></div></div>
     <div class="pravilo-box">
       <div class="pravilo-header">📋 Karakteristike</div>
-      <div class="pravilo-desc">Tekst pisanih medija — <strong>vijest, intervju, reportaža, analiza</strong>. Tipično ima 5W: tko, što, kad, gdje, zašto.</div>
+      <div class="pravilo-desc">Vijest, intervju, reportaža i analiza primjeri su tekstova pisanih medija. Kod informativne vijesti pomažu pitanja tko, što, kada, gdje, zašto i kako.</div>
       <div class="ex-label-ok">✅ ŠTO LOVITI</div>
       <ul class="list-mono-int">
         <li><strong>Tema članka</strong> (o čemu se radi)</li>
@@ -774,34 +774,34 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
       </ul>
       <div class="ex-label-blue">⚪ TRIK</div>
       <ul class="list-mono-int">
-        <li>Novinski tekst koristi <strong>obrnutu piramidu</strong>: najvažnije ide na početak</li>
-        <li>Prva 1-2 paragrafa već imaju ~70% ključnih informacija</li>
+        <li>U informativnoj vijesti najvažniji su podatci često na početku.</li>
+        <li>Provjeri sadržava li ostatak teksta važan kontekst, pojašnjenje ili ogradu.</li>
       </ul>
     </div>
 
     <div class="sec-hdr mt-32"><div class="sec-line"></div><div class="sec-badge">3. ZNANSTVENO-POPULARNI tekst</div><div class="sec-line"></div></div>
     <div class="pravilo-box">
       <div class="pravilo-header">📋 Karakteristike</div>
-      <div class="pravilo-desc">Tekst koji popularno objašnjava <strong>znanstveni fenomen</strong>. Klima, AI, biologija, povijest. Tipično ima problem → objašnjenje → primjer → zaključak.</div>
+      <div class="pravilo-desc">Znanstvenopopularni tekst široj publici objašnjava pojavu ili donosi nalaze istraživanja. Prenesi čemu je tekst namijenjen, što potkrepljuje i koje ograde autor navodi.</div>
       <div class="ex-label-ok">✅ ŠTO LOVITI</div>
       <ul class="list-mono-int">
         <li><strong>Glavni fenomen / problem</strong> koji se objašnjava</li>
-        <li><strong>Kako funkcionira</strong> (mehanizam)</li>
+        <li><strong>Glavno objašnjenje ili nalaz</strong> i podatci koji ga podupiru</li>
         <li><strong>Zašto je važno</strong> (značaj, posljedice)</li>
         <li><strong>Otvorena pitanja</strong> (ako su navedena)</li>
       </ul>
       <div class="ex-label-no">❌ ŠTO IZBACITI</div>
       <ul class="list-mono-int">
-        <li>Konkretne brojke i statistike (osim 1-2 najvažnije)</li>
+        <li>Brojke koje nisu potrebne za razumijevanje osnovnih misli</li>
         <li>Imena znanstvenika (osim ako su ključni)</li>
-        <li>Tehnički detalji (formule, postupci)</li>
+        <li>Tehnički detalji koji ne pridonose razumijevanju nalaza ili objašnjenja</li>
       </ul>
     </div>
 
-    <div class="sec-hdr mt-32"><div class="sec-line"></div><div class="sec-badge">4. KNJIŽEVNI odlomak</div><div class="sec-line"></div></div>
+    <div class="sec-hdr mt-32"><div class="sec-line"></div><div class="sec-badge">DODATNA VJEŽBA · književni odlomak</div><div class="sec-line"></div></div>
     <div class="pravilo-box">
       <div class="pravilo-header">📋 Karakteristike</div>
-      <div class="pravilo-desc">Odlomak iz <strong>romana, novele, drame</strong>. Najteži tip jer ima radnju, likove, atmosferu. Sažetak mora prenijeti i sadržaj i dojam.</div>
+      <div class="pravilo-desc">Izvan maturalnoga formata možeš vježbati i na odlomku iz romana, novele ili drame. Razlikuj ključne događaje, likove i sukob od opisa koji nisu bitni za smisao ulomka.</div>
       <div class="ex-label-ok">✅ ŠTO LOVITI</div>
       <ul class="list-mono-int">
         <li><strong>Tko</strong> su glavni likovi (1-2)</li>
@@ -811,7 +811,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
       </ul>
       <div class="ex-label-no">❌ ŠTO IZBACITI</div>
       <ul class="list-mono-int">
-        <li>Stilske figure i metafore</li>
+        <li>Pojedinosti stila koje nisu važne za smisao ulomka</li>
         <li>Detaljni opisi atmosfere</li>
         <li>Citati likova</li>
       </ul>
@@ -867,7 +867,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
     <div class="sec-hdr mt-32"><div class="sec-line"></div><div class="sec-badge">🚫 3. NE — Prepričavanje umjesto sažimanja ⭐</div><div class="sec-line"></div></div>
     <div class="pravilo-box">
       <div class="pravilo-header">📋 Razlika je suštinska</div>
-      <div class="pravilo-desc"><strong>Prepričavanje</strong> slijedi original rečenicu po rečenicu, samo skraćuje. <strong>Sažimanje</strong> izvlači GLAVNE IDEJE i prezentira ih svojim riječima.</div>
+      <div class="pravilo-desc">Pri sažimanju biraš osnovne misli i važne pojedinosti te ih povezano prenosiš svojim riječima. Ako zadržiš većinu pojedinosti, dobivaš prepričavanje bez dovoljnog sažimanja.</div>
       <div class="ex-label-no">❌ LOŠ PRIMJER (prepričavanje)</div>
       <div style="font-family:var(--serif);font-size:13px;color:var(--t2);font-style:italic;line-height:1.6;padding:10px 14px;background:rgba(224,82,82,.04);border-radius:var(--r1);margin-bottom:8px">„Autor počinje s tezom o kulturi. Zatim govori o povijesnim utjecajima. Onda objašnjava modernu situaciju. Na kraju zaključuje..."</div>
       <div class="ex-label-ok">✅ DOBAR PRIMJER (sažimanje)</div>
@@ -890,8 +890,8 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
 
     <div class="sec-hdr mt-32"><div class="sec-line"></div><div class="sec-badge">🚫 5. NE — Izmišljanje sadržaja ⭐</div><div class="sec-line"></div></div>
     <div class="pravilo-box">
-      <div class="pravilo-header">📋 Sažetak može SAMO ono što original kaže</div>
-      <div class="pravilo-desc">Dodavanje informacija koje autor NIJE napisao = totalna greška. Sažetak ima samo ono što je u originalu.</div>
+      <div class="pravilo-header">📋 Sažetak prenosi sadržaj polaznoga teksta</div>
+      <div class="pravilo-desc">Čuvaj smisao polaznoga teksta i autorov stupanj sigurnosti. Dodatne podatke i vlastita tumačenja izostavi.</div>
       <div class="ex-label-no">❌ LOŠ PRIMJER</div>
       <div style="font-family:var(--serif);font-size:13px;color:var(--t2);font-style:italic;line-height:1.6;padding:10px 14px;background:rgba(224,82,82,.04);border-radius:var(--r1);margin-bottom:8px">Original spominje Krležu. Tvoj sažetak: „Krleža, najveći hrvatski pisac 20. stoljeća, koji je dobio Nazorovu nagradu..." (autor toga NIJE napisao)</div>
       <div class="ex-label-ok">✅ DOBAR PRIMJER</div>
@@ -914,7 +914,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
         <li><strong>Bez „pisac smatra..."</strong> — sažetak nije karakterizacija autora</li>
         <li><strong>Bez stilskih figura</strong> — bez metafora, usporedbi, antiteza</li>
         <li><strong>Bez sporednih detalja</strong> — godine, imena, statistike (osim ključnih)</li>
-        <li><strong>Bez vlastite atmosfere</strong> — zadrži ton originala</li>
+        <li>U neutralnom tonu jasno naznači čiji je stav iznesen.</li>
         <li><strong>Bez izokretanja smisla</strong> — sve mora biti vjerno autoru</li>
         <li><strong>Bez retoričkih pitanja</strong> — sažetak je deklarativan</li>
         <li><strong>Bez emocionalnih pridjeva</strong> — „šokantno", „strašno", „čudesno"</li>
@@ -923,7 +923,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
         <li><strong>Bez digresija</strong> — sažetak ide ravno na poantu</li>
         <li><strong>Bez „dakle, kao što vidimo"</strong> — to su veze za eseje</li>
         <li><strong>Bez doslovnog prijevoda anglizama</strong> — koristi prirodne hrvatske izraze</li>
-        <li><strong>Bez ponavljanja istih riječi</strong> — koristi sinonime</li>
+        <li>Zadrži ključne pojmove i biraj ostale izraze prema kontekstu.</li>
       </ol>
     </div>
 
@@ -981,7 +981,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
     <div class="box-int">
       <div class="box-int-lbl">🔄 Najvažnija vještina</div>
       <div class="box-int-txt">
-        Parafraziranje = <strong>ista poruka, drugi izraz</strong>. Bez ove vještine, sažetak postaje plagijat. Pogledaj <strong>10 tehnika parafraziranja</strong> i tablicu sinonima za „kaže" — najčešći problem ponavljanja u sažetku.
+        Parafraziranje = <strong>ista poruka, drugi izraz</strong>. Deset primjera u nastavku pokazuje kako preoblikovati rečenice, povezati srodne ideje i odabrati glagol koji točno opisuje autorov postupak.
       </div>
     </div>
 
@@ -993,37 +993,37 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
       <div class="pravilo-box">
         <div class="cap-mono-gold">1. SINONIMI ⭐</div>
         <div class="pravilo-header">Zamjena riječi srodnim</div>
-        <div class="pravilo-desc">Najjednostavnija tehnika. <strong>„mnogi" → brojni, raznovrsni, niz; „važno" → ključno, presudno, esencijalno.</strong></div>
+        <div class="pravilo-desc">Zamijeni izraz kad srodna riječ čuva značenje i stupanj tvrdnje. Primjerice, „mnogi” se može prenijeti kao „brojni”, a „važno” kao „bitno”.</div>
         <div class="ex-label-no">❌ Original</div>
-        <div style="font-family:var(--mono);font-size:11px;color:var(--t2);background:rgba(224,82,82,.06);padding:8px 12px;border-radius:var(--r1);margin:6px 0">Mnogi smatraju da je sport važan za zdravlje.</div>
+        <div style="font-family:var(--mono);font-size:11px;color:var(--t2);background:rgba(224,82,82,.06);padding:8px 12px;border-radius:var(--r1);margin:6px 0">Mnogi učenici smatraju da je tjelesna aktivnost važna za održavanje zdravlja.</div>
         <div class="ex-label-ok">✅ Parafraza</div>
-        <div style="font-family:var(--mono);font-size:11px;color:var(--t2);background:rgba(80,200,120,.06);padding:8px 12px;border-radius:var(--r1)">Brojni vjeruju da je tjelesna aktivnost presudna za dobrobit.</div>
+        <div style="font-family:var(--mono);font-size:11px;color:var(--t2);background:rgba(80,200,120,.06);padding:8px 12px;border-radius:var(--r1)">Po mišljenju brojnih učenika, tjelesna aktivnost bitna je za očuvanje zdravlja.</div>
       </div>
       
       <div class="pravilo-box">
         <div class="cap-mono-gold">2. PROMJENA STRUKTURE REČENICE ⭐</div>
-        <div class="pravilo-header">Aktiv ↔ pasiv, kratke ↔ duge</div>
-        <div class="pravilo-desc">Mijenjaj sintaktičku strukturu, čak i kad zadržaš slične riječi.</div>
-        <div class="ex-label-no">❌ Original (aktiv)</div>
-        <div style="font-family:var(--mono);font-size:11px;color:var(--t2);background:rgba(224,82,82,.06);padding:8px 12px;border-radius:var(--r1);margin:6px 0">Klimatske promjene utječu na biljni svijet.</div>
-        <div class="ex-label-ok">✅ Parafraza (pasiv)</div>
-        <div style="font-family:var(--mono);font-size:11px;color:var(--t2);background:rgba(80,200,120,.06);padding:8px 12px;border-radius:var(--r1)">Biljni svijet trpi posljedice klimatskih promjena.</div>
+        <div class="pravilo-header">Preoblikovanje sintakse</div>
+        <div class="pravilo-desc">Promjena strukture pomaže ako čuva smisao, izvršitelja radnje kad je važan i veze među podatcima.</div>
+        <div class="ex-label-no">❌ Polazna rečenica</div>
+        <div style="font-family:var(--mono);font-size:11px;color:var(--t2);background:rgba(224,82,82,.06);padding:8px 12px;border-radius:var(--r1);margin:6px 0">Kad se jesenske temperature povise, neke biljke dulje zadržavaju lišće.</div>
+        <div class="ex-label-ok">✅ Preoblikovana rečenica</div>
+        <div style="font-family:var(--mono);font-size:11px;color:var(--t2);background:rgba(80,200,120,.06);padding:8px 12px;border-radius:var(--r1)">Toplija jesen može produljiti razdoblje u kojem neke biljke imaju lišće.</div>
       </div>
       
       <div class="pravilo-box">
         <div class="cap-mono-gold">3. KONDENZACIJA ⭐</div>
         <div class="pravilo-header">Više rečenica → jedna</div>
-        <div class="pravilo-desc">Najmoćnija tehnika za sažimanje. 3 rečenice originala = 1 rečenica sažetka.</div>
+        <div class="pravilo-desc">Poveži srodne podatke u manji broj rečenica uz očuvane osnovne misli i veze.</div>
         <div class="ex-label-no">❌ Original (3 rečenice)</div>
         <div style="font-family:var(--mono);font-size:11px;color:var(--t2);background:rgba(224,82,82,.06);padding:8px 12px;border-radius:var(--r1);margin:6px 0">Hrvatska ima rekordan broj turista. Najviše ih dolazi iz Njemačke. Slijede Slovenija i Austrija.</div>
         <div class="ex-label-ok">✅ Parafraza (1 rečenica)</div>
-        <div style="font-family:var(--mono);font-size:11px;color:var(--t2);background:rgba(80,200,120,.06);padding:8px 12px;border-radius:var(--r1)">Rekordan broj turista u Hrvatskoj predvođen je Nijemcima, Slovencima i Austrijancima.</div>
+        <div style="font-family:var(--mono);font-size:11px;color:var(--t2);background:rgba(80,200,120,.06);padding:8px 12px;border-radius:var(--r1)">Hrvatsku posjećuje rekordan broj turista, najviše iz Njemačke, a zatim iz Slovenije i Austrije.</div>
       </div>
       
       <div class="pravilo-box">
         <div class="cap-mono-gold">4. PROMJENA REDA ELEMENATA</div>
         <div class="pravilo-header">Uzrok-posljedica ↔ posljedica-uzrok</div>
-        <div class="pravilo-desc">Mijenjaj kojim redom predstavljaš informacije.</div>
+        <div class="pravilo-desc">Redoslijed iznošenja možeš prilagoditi ako sačuvaš smjer uzročne veze i smisao.</div>
         <div class="ex-label-no">❌ Original</div>
         <div style="font-family:var(--mono);font-size:11px;color:var(--t2);background:rgba(224,82,82,.06);padding:8px 12px;border-radius:var(--r1);margin:6px 0">Pad cijena nekretnina uzrokuje krizu građevinskog sektora.</div>
         <div class="ex-label-ok">✅ Parafraza</div>
@@ -1037,47 +1037,47 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
         <div class="ex-label-no">❌ Original</div>
         <div style="font-family:var(--mono);font-size:11px;color:var(--t2);background:rgba(224,82,82,.06);padding:8px 12px;border-radius:var(--r1);margin:6px 0">Vis, Lastovo, Mljet, Korčula i Hvar suočavaju se s problemom pitke vode.</div>
         <div class="ex-label-ok">✅ Parafraza</div>
-        <div style="font-family:var(--mono);font-size:11px;color:var(--t2);background:rgba(80,200,120,.06);padding:8px 12px;border-radius:var(--r1)">Hrvatski otoci suočavaju se s problemom pitke vode.</div>
+        <div style="font-family:var(--mono);font-size:11px;color:var(--t2);background:rgba(80,200,120,.06);padding:8px 12px;border-radius:var(--r1)">Neki hrvatski otoci imaju poteškoće s opskrbom pitkom vodom.</div>
       </div>
       
       <div class="pravilo-box">
         <div class="cap-mono-gold">6. SPECIFIKACIJA</div>
         <div class="pravilo-header">Apstraktno → konkretno</div>
-        <div class="pravilo-desc">Suprotno generalizaciji — ako original koristi apstraktne pojmove, sažetak ih može precizirati.</div>
+        <div class="pravilo-desc">Općenit pojam možeš pojasniti pojedinostima koje polazni tekst izričito navodi.</div>
         <div class="ex-label-no">❌ Original</div>
-        <div style="font-family:var(--mono);font-size:11px;color:var(--t2);background:rgba(224,82,82,.06);padding:8px 12px;border-radius:var(--r1);margin:6px 0">Razna obrazovna tijela podržavaju projekt.</div>
+        <div style="font-family:var(--mono);font-size:11px;color:var(--t2);background:rgba(224,82,82,.06);padding:8px 12px;border-radius:var(--r1);margin:6px 0">Projekt podržavaju obrazovna tijela. U izvještaju su navedeni ministarstvo i dva fakulteta.</div>
         <div class="ex-label-ok">✅ Parafraza</div>
-        <div style="font-family:var(--mono);font-size:11px;color:var(--t2);background:rgba(80,200,120,.06);padding:8px 12px;border-radius:var(--r1)">Ministarstvo, fakulteti i strukovne udruge podržavaju projekt.</div>
+        <div style="font-family:var(--mono);font-size:11px;color:var(--t2);background:rgba(80,200,120,.06);padding:8px 12px;border-radius:var(--r1)">Projekt podupiru ministarstvo i dva fakulteta.</div>
       </div>
       
       <div class="pravilo-box">
         <div class="cap-mono-gold">7. PROMJENA GRAMATIČKOG VREMENA</div>
         <div class="pravilo-header">Prošlost ↔ sadašnjost</div>
-        <div class="pravilo-desc">Korisno kad se sažima povijesni sadržaj. Sažetak može u prezentu.</div>
+        <div class="pravilo-desc">Pripovjedni prezent može označiti prošli događaj. Zadrži podatak o vremenu i razlikuj početak od trajanja radnje.</div>
         <div class="ex-label-no">❌ Original (prošlost)</div>
-        <div style="font-family:var(--mono);font-size:11px;color:var(--t2);background:rgba(224,82,82,.06);padding:8px 12px;border-radius:var(--r1);margin:6px 0">Krleža je 1929. započeo s pisanjem Glembajevih.</div>
+        <div style="font-family:var(--mono);font-size:11px;color:var(--t2);background:rgba(224,82,82,.06);padding:8px 12px;border-radius:var(--r1);margin:6px 0">Gradska knjižnica otvorila je novu čitaonicu 2018. godine.</div>
         <div class="ex-label-ok">✅ Parafraza (prezent)</div>
-        <div style="font-family:var(--mono);font-size:11px;color:var(--t2);background:rgba(80,200,120,.06);padding:8px 12px;border-radius:var(--r1)">Krleža Glembajeve piše od 1929.</div>
+        <div style="font-family:var(--mono);font-size:11px;color:var(--t2);background:rgba(80,200,120,.06);padding:8px 12px;border-radius:var(--r1)">Gradska knjižnica svoju novu čitaonicu otvara 2018. godine.</div>
       </div>
       
       <div class="pravilo-box">
         <div class="cap-mono-gold">8. NOMINALIZACIJA</div>
-        <div class="pravilo-header">Glagol → imenica (i obrnuto)</div>
-        <div class="pravilo-desc">„Odlučivati" → „odluka"; „izvoditi" → „izvedba". Skraćuje izraz.</div>
+        <div class="pravilo-header">Glagolski izraz → imenski izraz</div>
+        <div class="pravilo-desc">Imenica može preuzeti ulogu glagolskoga izraza, primjerice „odlučiti” → „odluka”. Procijeni je li iskaz tako jasniji i sažetiji.</div>
         <div class="ex-label-no">❌ Original</div>
-        <div style="font-family:var(--mono);font-size:11px;color:var(--t2);background:rgba(224,82,82,.06);padding:8px 12px;border-radius:var(--r1);margin:6px 0">Vlada je odlučila uvesti nove poreze.</div>
+        <div style="font-family:var(--mono);font-size:11px;color:var(--t2);background:rgba(224,82,82,.06);padding:8px 12px;border-radius:var(--r1);margin:6px 0">Vijeće je odlučilo obnoviti čitaonicu.</div>
         <div class="ex-label-ok">✅ Parafraza</div>
-        <div style="font-family:var(--mono);font-size:11px;color:var(--t2);background:rgba(80,200,120,.06);padding:8px 12px;border-radius:var(--r1)">Vladina odluka donosi nove poreze.</div>
+        <div style="font-family:var(--mono);font-size:11px;color:var(--t2);background:rgba(80,200,120,.06);padding:8px 12px;border-radius:var(--r1)">Vijeće je donijelo odluku o obnovi čitaonice.</div>
       </div>
       
       <div class="pravilo-box">
         <div class="cap-mono-gold">9. PROMJENA PERSPEKTIVE ⭐</div>
         <div class="pravilo-header">„Autor kaže" → „U tekstu se navodi"</div>
-        <div class="pravilo-desc">Najčešći problem sažetka — ponavljanje „autor kaže". Promijeni perspektivu.</div>
+        <div class="pravilo-desc">Glagol odaberi prema autorovu postupku. Ako autor samo iznosi podatak, možeš napisati „navodi”.</div>
         <div class="ex-label-no">❌ Original (ponavljanje)</div>
-        <div style="font-family:var(--mono);font-size:11px;color:var(--t2);background:rgba(224,82,82,.06);padding:8px 12px;border-radius:var(--r1);margin:6px 0">Autor kaže da... Autor naglašava... Autor smatra...</div>
+        <div style="font-family:var(--mono);font-size:11px;color:var(--t2);background:rgba(224,82,82,.06);padding:8px 12px;border-radius:var(--r1);margin:6px 0">Autor kaže da je u ožujku bilo više posjetitelja.</div>
         <div class="ex-label-ok">✅ Parafraza (varijacija)</div>
-        <div style="font-family:var(--mono);font-size:11px;color:var(--t2);background:rgba(80,200,120,.06);padding:8px 12px;border-radius:var(--r1)">Autor obrazlaže... U tekstu se ističe... Navodi se da...</div>
+        <div style="font-family:var(--mono);font-size:11px;color:var(--t2);background:rgba(80,200,120,.06);padding:8px 12px;border-radius:var(--r1)">Autor navodi da je posjet u ožujku porastao.</div>
       </div>
       
       <div class="pravilo-box">
@@ -1087,18 +1087,18 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
         <div class="ex-label-no">❌ Original (3 odvojene rečenice)</div>
         <div style="font-family:var(--mono);font-size:11px;color:var(--t2);background:rgba(224,82,82,.06);padding:8px 12px;border-radius:var(--r1);margin:6px 0">Plaće u Hrvatskoj su niske. Stanovi su skupi. Birokracija je spora.</div>
         <div class="ex-label-ok">✅ Parafraza (sinteza)</div>
-        <div style="font-family:var(--mono);font-size:11px;color:var(--t2);background:rgba(80,200,120,.06);padding:8px 12px;border-radius:var(--r1)">Niske plaće, skupi stanovi i spora birokracija glavni su faktori odlaska mladih.</div>
+        <div style="font-family:var(--mono);font-size:11px;color:var(--t2);background:rgba(80,200,120,.06);padding:8px 12px;border-radius:var(--r1)">Autor uz niske plaće i visoke cijene stanova navodi i sporu birokraciju.</div>
       </div>
       
     </div>
 
     <!-- SINONIMI ZA „KAŽE" -->
-    <div class="sec-hdr mt-32"><div class="sec-line"></div><div class="sec-badge">📚 Sinonimi za „kaže" · obavezno za sažetak</div><div class="sec-line"></div></div>
+    <div class="sec-hdr mt-32"><div class="sec-line"></div><div class="sec-badge">📚 Glagoli za prenošenje autorova iskaza</div><div class="sec-line"></div></div>
     
     <div class="pravilo-box">
-      <div class="pravilo-header">📋 Najveća greška sažetka: ponavljanje „autor kaže"</div>
+      <div class="pravilo-header">📋 Odabir glagola prema onome što autor čini</div>
       <div class="pravilo-desc">
-        U sažetku ćeš se na autora referirati 5-10 puta. Ako svaki put pišeš „kaže", gubiš bodove za stil. Koristi <strong>varijaciju</strong>.
+        Navedi čiji je stav ili podatak. Riječi „navodi”, „smatra”, „obrazlaže” i „naglašava” opisuju različite postupke. Izbor ovisi o smislu iskaza.
       </div>
     </div>
 
@@ -1106,19 +1106,19 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
       <table style="width:100%;border-collapse:collapse;font-family:var(--mono);font-size:12px">
         <thead>
           <tr style="background:var(--ele);border-bottom:2px solid var(--gold)">
-            <th class="tbl-cell" style="text-align:left;color:var(--gold);font-size:11px;width:120px">UMJESTO</th>
-            <th class="tbl-cell" style="text-align:left;color:var(--gold);font-size:11px">KORISTI</th>
+            <th class="tbl-cell" style="text-align:left;color:var(--gold);font-size:11px;width:120px">NAMJERA</th>
+            <th class="tbl-cell" style="text-align:left;color:var(--gold);font-size:11px">MOGUĆI IZRAZ</th>
           </tr>
         </thead>
         <tbody>
-          <tr class="tbl-row-bd"><td class="tbl-cell-bold">kaže</td><td class="tbl-cell">tvrdi, ističe, naglašava, smatra, obrazlaže, navodi, izjavljuje</td></tr>
-          <tr class="tbl-row-bd"><td class="tbl-cell-bold">misli</td><td class="tbl-cell">smatra, drži, vjeruje, zaključuje, ocjenjuje</td></tr>
-          <tr class="tbl-row-bd"><td class="tbl-cell-bold">pokazuje</td><td class="tbl-cell">otkriva, dokazuje, ilustrira, demonstrira, svjedoči</td></tr>
-          <tr class="tbl-row-bd"><td class="tbl-cell-bold">objašnjava</td><td class="tbl-cell">obrazlaže, razjašnjava, tumači, opisuje, prikazuje</td></tr>
-          <tr class="tbl-row-bd"><td class="tbl-cell-bold">važno</td><td class="tbl-cell">ključno, presudno, neophodno, temeljno, esencijalno</td></tr>
-          <tr class="tbl-row-bd"><td class="tbl-cell-bold">mnogo</td><td class="tbl-cell">brojni, mnoštvo, golem, znatan, niz</td></tr>
-          <tr class="tbl-row-bd"><td class="tbl-cell-bold">na kraju</td><td class="tbl-cell">naposljetku, konačno, sumirajući, zaokružujući</td></tr>
-          <tr><td class="tbl-cell-bold">zaključuje</td><td class="tbl-cell">sintetizira, zaokružuje, sumira, izvodi zaključak</td></tr>
+          <tr class="tbl-row-bd"><td class="tbl-cell-bold">Iznosi podatak</td><td class="tbl-cell">navodi</td></tr>
+          <tr class="tbl-row-bd"><td class="tbl-cell-bold">Iznosi mišljenje</td><td class="tbl-cell">smatra, drži</td></tr>
+          <tr class="tbl-row-bd"><td class="tbl-cell-bold">Daje primjer</td><td class="tbl-cell">primjerom pokazuje, ilustrira</td></tr>
+          <tr class="tbl-row-bd"><td class="tbl-cell-bold">Daje razloge</td><td class="tbl-cell">obrazlaže, objašnjava</td></tr>
+          <tr class="tbl-row-bd"><td class="tbl-cell-bold">Ističe važnost</td><td class="tbl-cell">ističe, naglašava</td></tr>
+          <tr class="tbl-row-bd"><td class="tbl-cell-bold">Uspoređuje tvrdnje</td><td class="tbl-cell">uspoređuje, razlikuje</td></tr>
+          <tr class="tbl-row-bd"><td class="tbl-cell-bold">Upozorava na ograničenje</td><td class="tbl-cell">napominje, upozorava</td></tr>
+          <tr><td class="tbl-cell-bold">Izvodi zaključak</td><td class="tbl-cell">zaključuje, izvodi zaključak</td></tr>
         </tbody>
       </table>
     </div>
@@ -1251,7 +1251,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
         <li><strong style="color:var(--red)">Previše riječi</strong> (&gt;250) — izvan zadanog raspona</li>
         <li><strong style="color:var(--red)">Gubitak ideje</strong> — sve glavne ideje moraju biti tu</li>
         <li><strong style="color:var(--red)">Dodavanje</strong> — ne izmišljaj informacije</li>
-        <li><strong style="color:var(--red)">Mijenjanje slijeda</strong> — slijedi original</li>
+        <li><strong style="color:var(--red)">Narušavanje logike polaznoga teksta</strong> — sačuvaj odnose među osnovnim mislima</li>
         <li><strong style="color:var(--red)">Engleski navodnici</strong> "..." — koristi „..."</li>
         <li><strong style="color:var(--red)">Ponavljanje „kaže"</strong> — koristi sinonime (tvrdi, ističe, navodi)</li>
         <li><strong style="color:var(--red)">Bez autora i naslova</strong> — 1. rečenica</li>
@@ -1260,7 +1260,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
     </div>
 
     <!-- SINONIMI ZA „KAŽE" -->
-    <div class="sec-hdr mt-32"><div class="sec-line"></div><div class="sec-badge">📚 Sinonimi za „kaže" · obavezno</div><div class="sec-line"></div></div>
+    <div class="sec-hdr mt-32"><div class="sec-line"></div><div class="sec-badge">📚 Glagoli za prenošenje autorova iskaza</div><div class="sec-line"></div></div>
     
     <div style="padding:14px 18px;background:var(--ele);border:1px solid var(--bd);border-radius:var(--r2);margin:14px 0">
       <div style="font-family:var(--mono);font-size:12px;line-height:1.7;color:var(--t2)">
@@ -1280,10 +1280,10 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
           </tr>
         </thead>
         <tbody>
-          <tr class="tbl-row-bd"><td class="tbl-cell-bold">📚 ESEJISTIČKI</td><td class="tbl-cell">Teza + 3-4 argumenta + zaključak</td></tr>
+          <tr class="tbl-row-bd"><td class="tbl-cell-bold">📚 ESEJISTIČKI</td><td class="tbl-cell">Stav, ključni razlozi i važne pojedinosti</td></tr>
           <tr class="tbl-row-bd"><td class="tbl-cell-bold">📰 NOVINSKI</td><td class="tbl-cell">5W+H (tko/što/kad/gdje/zašto/kako)</td></tr>
-          <tr class="tbl-row-bd"><td class="tbl-cell-bold">🔬 ZNANSTVENI</td><td class="tbl-cell">Koncept + mehanizam + implikacija</td></tr>
-          <tr><td class="tbl-cell-bold">📖 KNJIŽEVNI</td><td class="tbl-cell">Autor + djelo + akteri + radnja + poruka</td></tr>
+          <tr class="tbl-row-bd"><td class="tbl-cell-bold">🔬 ZNANSTVENI</td><td class="tbl-cell">Ključni nalaz ili objašnjenje te važne pojedinosti</td></tr>
+          <tr><td class="tbl-cell-bold">📖 KNJIŽEVNI · dodatna vježba</td><td class="tbl-cell">Likovi, bitni događaji i sukob</td></tr>
         </tbody>
       </table>
     </div>
@@ -7146,11 +7146,11 @@ const CP_ITEMS=[
 const DIAG0_Q=[
   {q:\`Koliko traje ispitna cjelina Sažetak?\`,o:[\`80 minuta\`,\`60 minuta\`],t:0,e:\`Za sažetak je predviđeno 80 minuta. Provodi se istoga dana kad i prva ispitna cjelina.\`},
   {q:\`Koliko riječi treba imati sažetak na državnoj maturi 2026./2027.?\`,o:[\`200–250 riječi\`,\`350-450 riječi\`],t:0,e:\`Ispitna uputa za sažetak traži od 200 do 250 riječi.\`},
-  {q:\`Koja je glavna razlika između sažetka i prepričavanja?\`,o:[\`Sažetak komprimira ključne ideje, prepričavanje slijedi originalnu strukturu\`,\`Nema razlike\`],t:0,e:\`Sažetak izvlači SAMO ključne ideje, ne slijedi original rečenicu po rečenicu.\`},
+  {q:\`Koja je glavna razlika između sažetka i prepričavanja?\`,o:[\`Sažetak odabire osnovne misli i važnu potporu\`,\`Nema razlike\`],t:0,e:\`Sažetak povezuje osnovne misli i pojedinosti koje ih podupiru. Prepričavanje bez sažimanja zadržava previše pojedinosti.\`},
   {q:\`Smije li sažetak imati subjektivne komentare?\`,o:[\`NE — sažetak je objektivan\`,\`DA — moraš dati svoje mišljenje\`],t:0,e:\`Sažetak je strogo OBJEKTIVAN. Bez „mislim da", „po mom mišljenju", „autor je u pravu".\`},
   {q:\`Što pokazuje upozorenje o pet uzastopnih podudarnih riječi?\`,o:[\`Mjesto koje vrijedi pregledati pri vježbi\`,\`Automatski gubitak bodova na maturi\`],t:0,e:\`Mjerilo pomaže pri vježbi. Na maturi se oblikovanje osnovnih misli vlastitim riječima vrednuje u sastavnici sadržaj.\`},
   {q:\`Kako skratiti polazni tekst?\`,o:[\`Zadržati glavne ideje i njihove veze\`,\`Prepoloviti svaki odlomak\`],t:0,e:\`Izdvoji bitne ideje, izostavi sporedne detalje i provjeri raspon od 200 do 250 riječi.\`},
-  {q:\`Koji je 1. korak pisanja sažetka?\`,o:[\`Pažljivo čitanje originala (2-3x)\`,\`Odmah pisati\`],t:0,e:\`Krenuti pisati bez čitanja je najveća greška. Sažetak zahtjeva 2-3 čitanja.\`},
+  {q:\`Koji je 1. korak pisanja sažetka?\`,o:[\`Pažljivo čitanje originala (2-3x)\`,\`Odmah pisati\`],t:0,e:\`Najprije pročitaj tekst da razumiješ temu, namjenu i stav. Pri ponovnom čitanju izdvoji osnovne misli i važne pojedinosti.\`},
   {q:\`Što je „glavna ideja" paragrafa?\`,o:[\`Centralna tvrdnja koju ostatak paragrafa potkrjepljuje\`,\`Prva rečenica\`],t:0,e:\`Glavna ideja je SUŠTINA — ono što paragraf zapravo želi reći. Često, ali ne uvijek, prva rečenica.\`},
   {q:\`Što je parafraziranje?\`,o:[\`Reprodukcija ideje u TVOJIM riječima\`,\`Doslovno preuzimanje\`],t:0,e:\`Parafraziranje = ista ideja, drugi izraz. Suprotno od kopiranja.\`},
   {q:\`Kako rasporediti ideje u sažetku?\`,o:[\`Povezati srodne ideje u smislene cjeline\`,\`Svaku rečenicu staviti u novi odlomak\`],t:0,e:\`Odlomci trebaju pratiti smisleni tijek ideja.\`},
@@ -7304,27 +7304,27 @@ if('speechSynthesis' in window && window.speechSynthesis.onvoiceschanged !== und
 const POJM_DATA2 = [
   // STRUKTURA (8)
   {kat:'struktura', term:\`Sažetak\`, def:\`Kratko reproduciranje glavnih ideja polaznog teksta vlastitim riječima. Maturalna duljina: 200–250 riječi.\`, star:true},
-  {kat:'struktura', term:\`Polazni tekst\`, def:\`Original koji se sažima. Na maturi: 600-1000 riječi (esej, novinski članak, znanstveno-popularni tekst, književni odlomak).\`, star:true},
+  {kat:'struktura', term:\`Polazni tekst\`, def:\`Neknjiževni tekst od približno 600–800 riječi s jasnim autorovim stavom, više osnovnih misli i važnim pojedinostima koje ih potkrepljuju.\`, star:true},
   {kat:'struktura', term:\`Glavna ideja\`, def:\`Najvažnija tvrdnja autora koja se mora uključiti u sažetak. Razlikovati od sporednih.\`, star:true},
   {kat:'struktura', term:\`Sporedna ideja\`, def:\`Detalji, primjeri, ilustracije koji nisu nositelji argumenta. U sažetku se izostavljaju.\`, star:false},
   {kat:'struktura', term:\`Kompresijski omjer\`, def:\`Omjer broja riječi sažetka i polaznog teksta. Služi za orijentaciju pri vježbanju.\`, star:true},
   {kat:'struktura', term:\`Zadani raspon\`, def:\`Na državnoj maturi 2026./2027. sažetak ima od 200 do 250 riječi.\`, star:true},
   {kat:'struktura', term:\`Word count\`, def:\`Broj riječi sažetka. Ispitna uputa traži od 200 do 250 riječi.\`, star:true},
-  {kat:'struktura', term:\`Slijed misli\`, def:\`Sažetak slijedi redoslijed originala. Ne smije nasumično prerasporediti ideje.\`, star:true},
+  {kat:'struktura', term:\`Slijed misli\`, def:\`Jasan i logičan raspored osnovnih misli i pojedinosti s obzirom na smisao polaznoga teksta.\`, star:true},
   
   // PARAFRAZIRANJE (8)
-  {kat:'parafraza', term:\`Parafraziranje\`, def:\`Pisanje istog značenja drugim riječima. Ključna vještina sažetka. Različita sintaksa + sinonimi.\`, star:true},
+  {kat:'parafraza', term:\`Parafraziranje\`, def:\`Oblikovanje iste misli vlastitim riječima uz očuvane veze, opseg i stupanj sigurnosti.\`, star:true},
   {kat:"parafraza", term:\`Preklapanje izraza\`, def:\`Alat za vježbu označava podudaranja od pet uzastopnih riječi. Pregledaj ukazuju li na prepisivanje ili na zadržavanje ključnih pojmova.\`, star:true},
   {kat:'parafraza', term:\`Sinonim\`, def:\`Riječ istog ili sličnog značenja. „mnogi" → brojni; „važno" → ključno.\`, star:true},
-  {kat:'parafraza', term:\`Kondenzacija\`, def:\`Spajanje više rečenica originala u jednu rečenicu sažetka. Najmoćnija tehnika sažimanja.\`, star:true},
-  {kat:'parafraza', term:\`Generalizacija\`, def:\`Tehnika: specifični primjeri se objedinjuju u kategoriju. „Vis, Lastovo, Mljet..." → „hrvatski otoci".\`, star:false},
-  {kat:'parafraza', term:\`Specifikacija\`, def:\`Suprotno generalizaciji: apstraktni pojmovi se preciziraju. „obrazovna tijela" → „ministarstvo i fakulteti".\`, star:false},
-  {kat:'parafraza', term:\`Nominalizacija\`, def:\`Tehnika: glagol → imenica. „odlučiti" → „odluka". Skraćuje izraz.\`, star:false},
+  {kat:'parafraza', term:\`Kondenzacija\`, def:\`Sažeto povezivanje nekoliko iskaza uz očuvanje osnovnih misli i važnih pojedinosti.\`, star:true},
+  {kat:'parafraza', term:\`Generalizacija\`, def:\`Tehnika: specifični primjeri se objedinjuju u kategoriju. „Vis, Lastovo, Mljet” → „neki hrvatski otoci”.\`, star:false},
+  {kat:'parafraza', term:\`Specifikacija\`, def:\`Pojašnjenje općenita pojma pojedinostima koje polazni tekst navodi.\`, star:false},
+  {kat:'parafraza', term:\`Nominalizacija\`, def:\`Preoblikovanje glagolskoga izraza u imenski. Primjer je „vijeće je odlučilo” → „odluka vijeća”.\`, star:false},
   {kat:'parafraza', term:\`Sinteza rečenica\`, def:\`Spajanje srodnih ideja iz različitih dijelova teksta u jednu cjelinu.\`, star:true},
   
   // OBJEKTIVNOST (8)
   {kat:'objektivnost', term:\`Objektivnost\`, def:\`Bezuvjetan zahtjev sažetka. Bez vlastitih komentara i procjena.\`, star:true},
-  {kat:'objektivnost', term:\`Subjektivna fraza\`, def:\`Izrazi koji ukazuju na vlastiti stav. „mislim da", „smatram", „autor je u pravu" — zabranjeni u sažetku.\`, star:true},
+  {kat:'objektivnost', term:\`Subjektivna fraza\`, def:\`Izraz osobnog stava pristupnika, primjerice „mislim da”. Stav polaznoga teksta prenosi se neutralno uz jasnu atribuciju.\`, star:true},
   {kat:'objektivnost', term:\`Neutralni ton\`, def:\`Sažetak ne pojačava niti slabi autorove tvrdnje. „Mnogi" ne postaje „svi", „neki" ne postaje „većina".\`, star:true},
   {kat:'objektivnost', term:\`3. lice\`, def:\`Standardno za sažetak. „Autor obrazlaže...", „U tekstu se ističe..." — NE „Ja mislim", „Mi smatramo".\`, star:true},
   {kat:'objektivnost', term:\`Dodavanje informacija\`, def:\`Najveća greška vjernosti. Sažetak ne smije sadržavati ništa što nije u originalu.\`, star:true},
@@ -7333,11 +7333,11 @@ const POJM_DATA2 = [
   {kat:'objektivnost', term:\`Vlastiti zaključak\`, def:\`Sažetak NE donosi nove zaključke. Ako autor kaže „X je rješenje", ne dodaješ vlastite ideje.\`, star:true},
   
   // TIPOVI TEKSTOVA (6)
-  {kat:'tipovi', term:\`Esejistički tekst\`, def:\`Argumentativni autorski tekst. Sažima se kroz tezu + glavne argumente + zaključak.\`, star:true},
-  {kat:'tipovi', term:\`Novinski članak\`, def:\`Informativni tekst iz dnevnih/tjednih novina. Sažima se kroz 5W+H tehniku.\`, star:true},
-  {kat:'tipovi', term:\`Znanstveno-popularni tekst\`, def:\`Tekst koji objašnjava znanstvene koncepte široj publici. Sažima se kroz koncept + mehanizam.\`, star:true},
-  {kat:'tipovi', term:\`Književni odlomak\`, def:\`Najteži tip. Sažima se kroz autora + djelo + radnju + emocionalnu poruku.\`, star:true},
-  {kat:'tipovi', term:\`5W + H\`, def:\`Tehnika za sažimanje novinskog teksta: who, what, when, where, why, how.\`, star:true},
+  {kat:'tipovi', term:\`Esejistički tekst\`, def:\`Neknjiževni tekst u kojem autor može obrazlagati određeni stav. Pri sažimanju izdvoji tezu, ključne razloge i važne pojedinosti.\`, star:true},
+  {kat:'tipovi', term:\`Novinski članak\`, def:\`Tekst pisanih medija. Kod informativne vijesti pri odabiru podataka pomažu pitanja 5W + H.\`, star:true},
+  {kat:'tipovi', term:\`Znanstveno-popularni tekst\`, def:\`Tekst koji široj publici objašnjava pojavu ili donosi nalaze istraživanja. Prenose se glavno objašnjenje ili nalaz i potrebna potpora.\`, star:true},
+  {kat:'tipovi', term:\`Književni odlomak\`, def:\`Ulomak iz književnoga djela. Može poslužiti za opću vježbu izdvajanja ključnih događaja, likova i sukoba. Maturalni predložak je neknjiževni tekst.\`, star:true},
+  {kat:'tipovi', term:\`5W + H\`, def:\`Pitanja tko, što, kad, gdje, zašto i kako pomažu pronaći važne informacije, primjerice pri čitanju vijesti.\`, star:true},
   {kat:'tipovi', term:\`Tezna rečenica\`, def:\`Glavna tvrdnja autora u esejskom tekstu. Obično u uvodu ili zaključku.\`, star:false},
   
   // PISMENOST (5)
@@ -11903,52 +11903,52 @@ if(document.readyState === 'loading'){
 // ═══════════════════════════════════
 const INTERP_QS = [
   // ━━━ 4 KORAKA (10) ━━━
-  {cat:'koraci', q:\`Koliko vremena ide na čitanje polaznog teksta?\`, opts:[\`15 minuta od 60\`, \`5 minuta od 60\`], correct:0, e:\`15 min za 2 čitanja: brzo + sporo s podvlačenjem.\`},
-  {cat:'koraci', q:\`Koje je 2. čitanje?\`, opts:[\`Sporo, s olovkom, podvlačenje ključnog\`, \`Brzo skeniranje za glavni dojam\`], correct:0, e:\`1. = brzo za smisao, 2. = sporo s podvlačenjem.\`},
-  {cat:"koraci", q:\`Koliko vremena katalog predviđa za cijeli sažetak?\`, opts:[\`80 minuta\`, \`60 minuta\`], correct:0, e:\`U tih 80 minuta uračunaj čitanje, planiranje, pisanje i reviziju.\`},
-  {cat:'koraci', q:\`Što je 5W + H tehnika?\`, opts:[\`Tko/što/kad/gdje/zašto/kako\`, \`Stilske figure u tekstu\`], correct:0, e:\`5W+H je standardna tehnika identifikacije glavnih ideja.\`},
-  {cat:"koraci", q:\`Što provjeravaš pri završnoj reviziji?\`, opts:[\`Sadržaj, povezanost, stil, jezik i duljinu\`, \`Samo pravopis\`], correct:0, e:\`Revizija obuhvaća sve tri sastavnice vrednovanja i broj riječi.\`},
-  {cat:'koraci', q:\`Što identificiraš u 2. koraku?\`, opts:[\`Glavne ideje (vs sporedne)\`, \`Stilske figure originala\`], correct:0, e:\`Selekcija glavnih od sporednih ideja je ključna vještina.\`},
-  {cat:'koraci', q:\`Što su sporedne ideje?\`, opts:[\`Detalji, primjeri koji ilustriraju glavnu ideju\`, \`Glavne tvrdnje autora\`], correct:0, e:\`Sporedne ideje se izostavljaju u sažetku.\`},
-  {cat:'koraci', q:\`Pravilan slijed koraka:\`, opts:[\`Čitanje → identifikacija → parafraziranje → revizija\`, \`Pisanje → revizija → identifikacija → čitanje\`], correct:0, e:\`Sustavna metodologija: razumijevanje pa pisanje.\`},
-  {cat:'koraci', q:\`Što je glavna razlika eseja i sažetka?\`, opts:[\`Sažetak reproducira tuđe ideje, esej iznosi vlastite\`, \`Sažetak je dulji od eseja\`], correct:0, e:\`Esej = vlastite ideje, sažetak = tuđe.\`},
-  {cat:'koraci', q:\`Idealno mjesto za pronalazak teze autora:\`, opts:[\`Uvod ili zaključak originala\`, \`Sredina razrade originala\`], correct:0, e:\`Teza je obično u uvodu (najava) ili zaključku (potvrda).\`},
+  {cat:'koraci', q:\`Koliko minuta ovaj plan predlaže za čitanje prije izdvajanja osnovnih misli?\`, opts:[\`10 minuta\`, \`20 minuta\`], correct:0, e:\`U predloženoj raspodjeli 10 minuta služi čitanju, a sljedećih 10 izdvajanju ideja. Za cijeli sažetak predviđeno je 80 minuta.\`},
+  {cat:'koraci', q:\`Čemu služi drugo čitanje prema predloženom postupku?\`, opts:[\`Provjeriti prvi dojam i označiti osnovne misli i važne pojedinosti\`, \`Označiti svaku tvrdnju podjednako važnom\`], correct:0, e:\`Prvim čitanjem stječeš dojam o cjelini. U drugome provjeravaš temu i stav te razlikuješ ključne podatke od sporednih.\`},
+  {cat:'koraci', q:\`Koliko vremena katalog predviđa za ispitnu cjelinu Sažetak?\`, opts:[\`80 minuta\`, \`60 minuta\`], correct:0, e:\`U tih 80 minuta raspoređuješ čitanje, planiranje, pisanje i završnu provjeru.\`},
+  {cat:'koraci', q:\`Kako pitanja tko, što, kad, gdje, zašto i kako pomažu pri čitanju vijesti?\`, opts:[\`Pomažu pronaći bitne podatke i ustanoviti oko čega je vijest organizirana\`, \`Određuju da sažetak mora imati šest rečenica\`], correct:0, e:\`Pitanja služe kao pomoć pri čitanju. U sažetak uključuješ odgovore važne za smisao vijesti i zadane smjernice.\`},
+  {cat:'koraci', q:\`Što obuhvaća završna provjera sažetka?\`, opts:[\`Sadržaj, organizaciju i stil, jezičnu točnost te broj riječi\`, \`Pravopis, interpunkciju i broj riječi\`], correct:0, e:\`Provjeri jesu li predviđene ideje točno i objektivno prenesene, dobro povezane i jezično ispravne te je li sažetak u zadanom rasponu.\`},
+  {cat:'koraci', q:\`Što izdvajaš nakon čitanja, prije oblikovanja sažetka?\`, opts:[\`Osnovne misli i pojedinosti koje ih podupiru\`, \`Svaku pojedinost koja se pojavljuje više puta\`], correct:0, e:\`Važnost informacije određuje njezina uloga u polaznom tekstu. Ponavljanje može biti trag pri čitanju.\`},
+  {cat:'koraci', q:\`Autor tvrdi da produljenje rada knjižnice koristi učenicima. Koji podatak iz teksta vrijedi zadržati kao potporu?\`, opts:[\`Podatak da je nakon promjene više učenika koristilo knjižnicu\`, \`Ime ulice kojom autor prolazi do knjižnice\`], correct:0, e:\`Promjena broja posjeta podupire osnovnu misao. Ulica u ovom primjeru nema ulogu u autorovu obrazloženju.\`},
+  {cat:'koraci', q:\`Kojim redom H28 predlaže izradu prvog nacrta i provjeru?\`, opts:[\`Pročitaj tekst, izdvoji bitno, napiši sažetak svojim riječima, pa ga provjeri\`, \`Pročitaj tekst, napiši sažetak, pa tek pri provjeri izdvoji osnovne misli\`], correct:0, e:\`Izbor glavnih misli i pojedinosti daje osnovu za pisanje. Pri reviziji provjeravaš vjernost polazištu i kvalitetu svojeg teksta.\`},
+  {cat:'koraci', q:\`Kako se svrha sažetka razlikuje od svrhe interpretacijskoga školskog eseja?\`, opts:[\`Sažetak objektivno prenosi misli polaznoga teksta, a esej obrazlaže središnju tvrdnju o djelu\`, \`Oba teksta prvenstveno razvijaju središnju tvrdnju pristupnika o polaznom tekstu\`], correct:0, e:\`U sažetku prenosiš autorov stav i potporu. U eseju središnju tvrdnju obrazlažeš analizom ulomka i poznavanjem djela.\`},
+  {cat:'koraci', q:\`Što učiniti ako autor svoj stav ne izriče u prvoj rečenici?\`, opts:[\`Utvrditi ga iz cjeline i provjeriti kako ga podupiru osnovne misli\`, \`Pretpostaviti da je stav jednak posljednjoj rečenici\`], correct:0, e:\`Uvod i zaključak mogu dati dobar trag. Točnost tumačenja provjeravaš prema argumentima i smislu cijelog teksta.\`},
 
   // ━━━ TIPOVI TEKSTOVA (10) ━━━
-  {cat:'tipovi', q:\`Esejistički tekst sažima se kroz:\`, opts:[\`Tezu + glavne argumente + zaključak\`, \`5W + H tehniku\`], correct:0, e:\`Esej je argumentativan — slijedi tezu/argumente/zaključak.\`},
-  {cat:'tipovi', q:\`Novinski članak sažima se kroz:\`, opts:[\`5W + H tehniku\`, \`Stilske figure i pejzažne opise\`], correct:0, e:\`Novinski članak = informativan, 5W+H je tipična struktura.\`},
-  {cat:'tipovi', q:\`Znanstveno-popularni tekst sažima se kroz:\`, opts:[\`Koncept + mehanizam + implikacija\`, \`Anegdotalne primjere autora\`], correct:0, e:\`Znanstveno-popularni tekst objašnjava koncept i njegov mehanizam.\`},
-  {cat:'tipovi', q:\`Najteži tip teksta za sažetak je:\`, opts:[\`Književni odlomak\`, \`Novinski članak\`], correct:0, e:\`Književni odlomak je scenski, dijaloški, poetski — teško sažeti.\`},
-  {cat:'tipovi', q:\`Što treba sačuvati kod književnog odlomka?\`, opts:[\`Akteri, radnja, ključni sukob\`, \`Sve opisne detalje krajobraza\`], correct:0, e:\`Književni sažetak: tko, što, gdje + emocionalna poruka.\`},
-  {cat:'tipovi', q:\`Kod novinskog članka, što izbacuješ?\`, opts:[\`Citate svjedoka (osim esencijalnih)\`, \`Statistike i datume\`], correct:0, e:\`Statistike i činjenice se čuvaju, citati se obično izbacuju.\`},
-  {cat:'tipovi', q:\`Kod esejističkog teksta, što izbacuješ?\`, opts:[\`Stilske figure (metafore, hiperbole)\`, \`Tezu autora\`], correct:0, e:\`Stilske figure su ukrasi — sažetak ide na sadržaj.\`},
-  {cat:'tipovi', q:\`Kod znanstvenog teksta, što sačuvaš?\`, opts:[\`Ključne termine i objašnjenje mehanizma\`, \`Anegdotalne povijesne primjere\`], correct:0, e:\`Termini + mehanizam su esencija znanstvenog teksta.\`},
-  {cat:'tipovi', q:\`Tipična 1. rečenica sažetka esejističkog teksta:\`, opts:[\`Autor + naslov + tema\`, \`Statistika iz teksta\`], correct:0, e:\`Standardno: „U članku „X" autor Y obrazlaže..."\`},
-  {cat:'tipovi', q:\`Koliko paragrafa sažetka tipično?\`, opts:[\`1-2 paragrafa\`, \`4-5 paragrafa\`], correct:0, e:\`Za ovu kratku vježbu dovoljan je jedan ili dva povezana odlomka. Za cjelovit sažetak rasporedi ideje u smislene cjeline.\`},
+  {cat:'tipovi', q:\`Što zadržati u sažetku neknjiževnog teksta u kojem autor obrazlaže svoju tvrdnju?\`, opts:[\`Središnji stav, ključne razloge i važne pojedinosti koje ih podupiru\`, \`Stav i sva ilustrativna mjesta, čak i kad ponavljaju isti razlog\`], correct:0, e:\`Dobra razrada pokazuje kako autor podupire svoj stav. Biraj pojedinosti koje čitatelju omogućuju pratiti argumentaciju.\`},
+  {cat:'tipovi', q:\`Kako odabrati podatke iz informativne vijesti za sažetak?\`, opts:[\`Izdvojiti glavni događaj i okolnosti potrebne da ga razumijemo\`, \`Izdvojiti kronološki prvu okolnost i graditi sažetak oko nje\`], correct:0, e:\`Pitanja o sudionicima, događaju, vremenu, mjestu i uzrocima pomažu izdvojiti važne podatke.\`},
+  {cat:'tipovi', q:\`Znanstvenopopularni članak objašnjava zašto se ljeti grad više zagrijava. Što sačuvati?\`, opts:[\`Glavno objašnjenje zagrijavanja i ključne izraze potrebne za razumijevanje\`, \`Prvenstveno uvodnu anegdotu o autorovu putovanju\`], correct:0, e:\`U objašnjavajućem tekstu važni su uzročni odnosi. Uključuješ ilustraciju ako pomaže razumjeti glavno objašnjenje.\`},
+  {cat:'tipovi', q:\`Kakav je polazni tekst za maturalni sažetak 2026./2027.?\`, opts:[\`Neknjiževni tekst od približno 600 do 800 riječi\`, \`Književni ulomak od približno 600 do 800 riječi\`], correct:0, e:\`Katalog predviđa neknjiževni tekst s više osnovnih misli i važnih pojedinosti, jasnim autorovim stavom i općedruštvenom temom.\`},
+  {cat:'tipovi', q:\`Što bi pratilo osnovnu misao u sažetku maturalnoga polaznog teksta?\`, opts:[\`Važna pojedinost koja je razrađuje ili podupire\`, \`Svaka usputna informacija koju bi bilo lako prenijeti\`], correct:0, e:\`Smjernice traže osnovne misli i važne pojedinosti. Njihova uloga u tekstu određuje što ostaje u sažetku.\`},
+  {cat:'tipovi', q:\`U članku svjedok navodi podatak koji objašnjava uzrok događaja. Kako ga prenijeti?\`, opts:[\`Sažeti bit izjave svojim riječima i zadržati podatak važan za uzrok\`, \`Izostaviti taj podatak zato što se pojavljuje u citatu\`], correct:0, e:\`Vrijednost podatka ovisi o njegovoj ulozi u tekstu. Važan sadržaj iz citata može se prenijeti parafrazom uz pripisivanje svjedoku.\`},
+  {cat:'tipovi', q:\`Autor prenatrpan raspored naziva utrkom bez predaha. Kako tu misao prenijeti ako je važna za sažetak?\`, opts:[\`Neutralno reći da autor opisuje prenatrpan raspored s premalo odmora\`, \`Prenijeti cijelu usporedbu umjesto osnovne misli koju izražava\`], correct:0, e:\`Preneseni izraz razjasni svojim riječima i sačuvaj poruku koju u tekstu nosi.\`},
+  {cat:'tipovi', q:\`Znanstvenopopularni tekst iznosi rezultate istraživanja bez potpunog objašnjenja uzroka. Što prenijeti?\`, opts:[\`Ključni nalaz i kontekst potreban za razumijevanje njegova značenja\`, \`Pripisati nalazu najvjerojatniji uzrok kako bi objašnjenje bilo cjelovito\`], correct:0, e:\`Sažetak čuva autorov stupanj sigurnosti. Ako tekst navodi povezanost, ne prikazuj je kao dokaz uzroka.\`},
+  {cat:'tipovi', q:\`Koji podatci pripadaju uvodu maturalnog sažetka?\`, opts:[\`Autor i naslov te tema, namjena i autorov stav\`, \`Tema i osobni dojam pristupnika o tekstu\`], correct:0, e:\`Uvod čitatelju omogućuje prepoznati tekst, njegovu svrhu i polazište autora.\`},
+  {cat:'tipovi', q:\`Koje tri cjeline prema ljestvici ima maturalni sažetak?\`, opts:[\`Uvod, razradu i zaključak\`, \`Naslov, uvod i razradu\`], correct:0, e:\`Uvod određuje polazište, razrada povezuje osnovne misli i važne pojedinosti, a zaključak zaokružuje cjelinu.\`},
 
   // ━━━ ANTI-PRAVILA (10) ━━━
-  {cat:"anti", q:\`Koliko sažetak najviše nosi nakon ponderiranja?\`, opts:[\`18 bodova\`, \`9 bodova\`], correct:0, e:\`Zbroj triju sastavnica, svake od 0 do 3 boda, množi se s 2.\`},
-  {cat:'anti', q:\`Razlika između prepričavanja i sažimanja:\`, opts:[\`Prepričavanje ide rečenicu po rečenicu, sažimanje kondenzira na ideje\`, \`Prepričavanje koristi sinonime, sažimanje ne\`], correct:0, e:\`Sažimanje = ekstrakt glavnih ideja, ne sve rečenice.\`},
-  {cat:'anti', q:\`Koja fraza je ZABRANJENA u sažetku?\`, opts:[\`„Mislim da..."\`, \`„U tekstu se ističe..."\`], correct:0, e:\`„Mislim da" je subjektivna fraza — gubitak bodova.\`},
-  {cat:'anti', q:\`Tražena duljina maturalnog sažetka\`, opts:[\`200–250 riječi\`, \`300-350 riječi\`], correct:0, e:\`Ispitna uputa traži od 200 do 250 riječi.\`},
-  {cat:"anti", q:\`Ima li sažetak od 178 riječi dovoljnu duljinu?\`, opts:[\`Ne, donja granica uz toleranciju je 180\`, \`Da, nedostaju samo 22 riječi do 200\`], correct:0, e:\`Dopušteno je odstupanje od 10 % od donje granice. Zadani raspon ostaje 200–250 riječi.\`},
-  {cat:'anti', q:\`Smiješ li dodati informacije kojih NEMA u originalu?\`, opts:[\`Ne — sažetak je vjeran originalu\`, \`Da — kao vlastiti komentar\`], correct:0, e:\`Sažetak NE izmišlja. Reproduciraj točno.\`},
-  {cat:'anti', q:\`„Mnogi smatraju" smiješ pretvoriti u „svi se slažu"?\`, opts:[\`Ne — to je pretjerivanje\`, \`Da — slično značenje\`], correct:0, e:\`Pretjerivanje mijenja autorovu poruku.\`},
-  {cat:'anti', q:\`Smiješ li mijenjati slijed ideja?\`, opts:[\`Ne — slijedi original\`, \`Da — ako ti tako logičnije\`], correct:0, e:\`Sažetak slijedi redoslijed originala.\`},
-  {cat:'anti', q:\`Smiješ li dodati vlastiti zaključak?\`, opts:[\`Ne — sažetak ne donosi nove informacije\`, \`Da — to obogaćuje sažetak\`], correct:0, e:\`Vlastiti zaključak = greška vjernosti.\`},
-  {cat:'anti', q:\`Što sa subjektivnim frazama poput „nažalost"?\`, opts:[\`Izbaci — subjektivne emocije ne idu u sažetak\`, \`Sačuvaj — pokazuje stav\`], correct:0, e:\`„Nažalost", „srećom" su emocionalne procjene — zabranjene.\`},
+  {cat:'anti', q:\`Koliko sažetak najviše nosi nakon ponderiranja?\`, opts:[\`18 bodova\`, \`9 bodova\`], correct:0, e:\`Sadržaj, organizacija teksta i stil te jezična točnost vrednuju se s najviše po 3 boda. Zbroj se množi s dva.\`},
+  {cat:'anti', q:\`Kako razlikovati prepričavanje bez sažimanja od sažetka?\`, opts:[\`Sažetak bira osnovne misli i bitnu potporu te ih sažeto povezuje\`, \`Sažetak zadržava sve pojedinosti ako su izražene vlastitim riječima\`], correct:0, e:\`Vlastite riječi potrebne su za parafrazu. Sažimanje uz to traži odabir onoga što je bitno za smisao.\`},
+  {cat:'anti', q:\`Kojim se iskazom objektivno prenosi autorov stav?\`, opts:[\`Autor drži da bi produljeno radno vrijeme pomoglo učenicima.\`, \`Mislim da je produljeno radno vrijeme najbolja odluka.\`], correct:0, e:\`Sažetak pripisuje stav osobi koja ga iznosi. Osobni sud pristupnika narušava objektivnost.\`},
+  {cat:'anti', q:\`Koji raspon broja riječi traži maturalni zadatak?\`, opts:[\`200–250 riječi\`, \`180–275 riječi\`], correct:0, e:\`Cilj je 200–250 riječi. Raspon 180–275 proizlazi iz dopuštenog odstupanja pri vrednovanju.\`},
+  {cat:'anti', q:\`Ispunjava li sažetak od 178 riječi uvjet duljine za vrednovanje?\`, opts:[\`Ne, donja granica uz toleranciju iznosi 180 riječi.\`, \`Da, svako odstupanje manje od 25 riječi je dopušteno.\`], correct:0, e:\`Deset posto od donjih 200 riječi iznosi 20. Na gornjoj granici dopušteno je odstupanje od 25 riječi.\`},
+  {cat:'anti', q:\`Smiješ li dodati podatak koji si provjerio izvan polaznoga teksta?\`, opts:[\`Ne, u sažetak ulaze bitne informacije iz polaznoga teksta.\`, \`Da, vanjski podatak može zamijeniti autorovo objašnjenje.\`], correct:0, e:\`Pouzdan podatak iz drugog izvora i dalje je nova informacija u odnosu na zadani tekst.\`},
+  {cat:'anti', q:\`Kako vjerno prenijeti iskaz „Mnogi učenici smatraju da bi promjena pomogla”?\`, opts:[\`Mnogi učenici misle da bi promjena bila korisna.\`, \`Svi se učenici slažu da je promjena korisna.\`], correct:0, e:\`Parafraza čuva opseg skupine i činjenicu da učenici iznose mišljenje o mogućem učinku.\`},
+  {cat:'anti', q:\`Kada smiješ povezati podatke raspoređene na različitim mjestima izvornika?\`, opts:[\`Kad veza proizlazi iz teksta i čuva logičan slijed i smisao autorovih misli.\`, \`Kad novo povezivanje podupire tvoj zaključak, makar mijenjalo autorovu tvrdnju.\`], correct:0, e:\`Ljestvica traži jasan i logičan slijed s obzirom na smisao teksta. Srodne pojedinosti možeš okupiti uz osnovnu misao koju podupiru.\`},
+  {cat:'anti', q:\`Što pripada zaključku sažetka?\`, opts:[\`Sažeto zaokruživanje osnovnih misli koje proizlaze iz teksta\`, \`Pristupnikov prijedlog rješenja koji u tekstu nije iznesen\`], correct:0, e:\`Zaključak zaokružuje sažetak služeći se sadržajem polaznog teksta.\`},
+  {cat:'anti', q:\`Autor piše da se knjižnica „nažalost zatvara”. Kako prenijeti njegov stav ako je bitan?\`, opts:[\`Autor izražava žaljenje zbog zatvaranja knjižnice.\`, \`Nažalost, knjižnica se zatvara i svi bismo trebali prosvjedovati.\`], correct:0, e:\`Izraženo žaljenje pripiši autoru. Tako ostaje jasna razlika između njegova stava i glasa pristupnika.\`},
 
   // ━━━ PARAFRAZA (10) ━━━
-  {cat:'parafraza', q:\`Najjednostavnija tehnika parafraziranja:\`, opts:[\`Sinonimi\`, \`Promjena gramatičkog vremena\`], correct:0, e:\`Sinonimi su prvi i osnovni alat parafraziranja.\`},
-  {cat:'parafraza', q:\`Najmoćnija tehnika za sažimanje:\`, opts:[\`Kondenzacija (više rečenica → jedna)\`, \`Specifikacija (apstraktno → konkretno)\`], correct:0, e:\`Kondenzacija je ključna jer drastično smanjuje duljinu.\`},
-  {cat:'parafraza', q:\`Što je generalizacija?\`, opts:[\`Specifični primjeri → kategorija\`, \`Apstraktno → konkretno\`], correct:0, e:\`„Vis, Lastovo, Mljet" → „hrvatski otoci".\`},
-  {cat:'parafraza', q:\`Sinonim za „autor kaže":\`, opts:[\`Autor obrazlaže / U tekstu se ističe / Navodi se\`, \`Autor kaže (varijacija sa zarezom)\`], correct:0, e:\`Najveća greška sažetka je ponavljanje „kaže".\`},
-  {cat:'parafraza', q:\`Sinonim za „važno":\`, opts:[\`Ključno, presudno, neophodno\`, \`Veliko, debelo, široko\`], correct:0, e:\`Sinonimi su semantički bliske riječi.\`},
-  {cat:'parafraza', q:\`Što je nominalizacija?\`, opts:[\`Glagol → imenica (odlučiti → odluka)\`, \`Imenica → pridjev\`], correct:0, e:\`Nominalizacija skraćuje izraz.\`},
-  {cat:'parafraza', q:\`Promjena strukture rečenice znači:\`, opts:[\`Aktiv ↔ pasiv, kratke ↔ duge\`, \`Mijenjati interpunkciju\`], correct:0, e:\`Sintaktička promjena dovoljna za parafrazu.\`},
-  {cat:'parafraza', q:\`Sinteza rečenica je:\`, opts:[\`Spajanje srodnih ideja iz različitih dijelova\`, \`Pisanje istih rečenica iz originala\`], correct:0, e:\`Sinteza povezuje informacije razasute kroz tekst.\`},
-  {cat:"parafraza", q:\`Što čini parafrazu vjernom i samostalnom?\`, opts:[\`Ista misao oblikovana vlastitim riječima\`, \`Zamjena jedne riječi u prepisanoj rečenici\`], correct:0, e:\`Preoblikuj rečenicu i provjeri da su smisao i važne veze očuvani.\`},
-  {cat:'parafraza', q:\`Sinonim za „kaže" (3 najbolja):\`, opts:[\`Tvrdi, ističe, naglašava\`, \`Govori, priča, viče\`], correct:0, e:\`Tvrdi/ističe/naglašava su standardni profesionalni sinonimi.\`},
+  {cat:'parafraza', q:\`Koja izmjena čuva značenje iskaza „Projekt je važan za školu”?\`, opts:[\`Projekt je bitan za školu.\`, \`Projekt je nužan za opstanak škole.\`], correct:0, e:\`Pri zamjeni izraza provjeri opseg i snagu tvrdnje. Važnost sama po sebi ne znači da o projektu ovisi opstanak škole.\`},
+  {cat:'parafraza', q:\`Kako kondenzirati iskaz „Radionice su besplatne. Održavaju se subotom. Otvorene su svim učenicima”?\`, opts:[\`Besplatne subotnje radionice otvorene su svim učenicima.\`, \`Besplatne radionice održavaju se svakoga dana za sve posjetitelje.\`], correct:0, e:\`Spajanjem triju kratkih rečenica možeš zadržati cijenu, termin i krug sudionika u jednoj rečenici.\`},
+  {cat:'parafraza', q:\`Kako generalizirati navođenje Visa, Lastova i Mljeta ako pojedinačni nazivi nisu važni?\`, opts:[\`U tekstu je riječ o nekim hrvatskim otocima.\`, \`U tekstu je riječ o svim hrvatskim otocima.\`], correct:0, e:\`Generalizacija povezuje primjere zajedničkom kategorijom, uz očuvanje ograničenog opsega tvrdnje.\`},
+  {cat:'parafraza', q:\`Tekst iznosi podatak o broju posjetitelja bez objašnjenja. Koji je glagol prikladan?\`, opts:[\`Autor navodi broj posjetitelja.\`, \`Autor dokazuje razlog rasta posjeta.\`], correct:0, e:\`Glagol navodi označava iznošenje podatka. Dokazivanje podrazumijeva da autor svoju tvrdnju potkrepljuje dokazima.\`},
+  {cat:'parafraza', q:\`Koja parafraza čuva oprez iz rečenice „Nova linija može skratiti putovanje”?\`, opts:[\`Uvođenje nove linije moglo bi skratiti putovanje.\`, \`Uvođenje nove linije sigurno skraćuje putovanje.\`], correct:0, e:\`Mogući učinak ne smije postati siguran ishod. Zadrži stupanj sigurnosti koji je izrazio autor.\`},
+  {cat:'parafraza', q:\`Koji primjer pokazuje pretvaranje glagola u imenicu?\`, opts:[\`Odbor je odlučio → odluka odbora\`, \`Odbor je odlučio → odbor odlučuje\`], correct:0, e:\`Imenica odluka izražava radnju povezanu s glagolom odlučiti. Takvo preoblikovanje primijeni kad rečenica ostaje jasna.\`},
+  {cat:'parafraza', q:\`Što provjeravaš kad izvornu aktivnu rečenicu preoblikuješ u pasivnu?\`, opts:[\`Jesu li očuvani izvršitelj radnje i smisao te je li iskaz dovoljno samostalno oblikovan?\`, \`Je li izostavljen izvršitelj radnje, bez obzira na njegovu važnost u tekstu?\`], correct:0, e:\`Promjena glagolskoga stanja ili poretka može pomoći. Vjerna parafraza čuva relevantne informacije i odnose među njima.\`},
+  {cat:'parafraza', q:\`Kako sintetizirati dvije srodne tvrdnje iz udaljenih dijelova teksta?\`, opts:[\`Povezati ih u jasan iskaz uz očuvanje veze koju im daje polazni tekst\`, \`Uvesti uzročnu vezu čim dvije tvrdnje govore o istoj temi\`], correct:0, e:\`Sinteza okuplja povezane informacije. Uzročnost navodiš kad izvor takvu vezu podupire.\`},
+  {cat:'parafraza', q:\`Što čini parafrazu vjernom i samostalnom?\`, opts:[\`Ista misao i bitne veze izražene vlastitim riječima\`, \`Zamjena jedne riječi u prepisanoj rečenici\`], correct:0, e:\`Najprije oblikuj poruku svojim riječima, a zatim usporedi značenje, opseg i veze s izvornikom.\`},
+  {cat:'parafraza', q:\`Kada je opravdano napisati „Autor naglašava…”?\`, opts:[\`Kada u tekstu pojedinoj misli daje posebno značenje ili je izričito ističe\`, \`Kad god želiš izbjeći ponavljanje glagola kaže\`], correct:0, e:\`Glagol kojim pripisuješ iskaz opisuje što autor radi. Za obično iznošenje podatka prikladan je neutralan glagol navodi.\`},
 ];
 
 // ═══════════════════════════════════

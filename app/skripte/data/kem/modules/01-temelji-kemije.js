@@ -131,7 +131,7 @@ const gradaAtoma = {
   ],
 
   mistakes: [
-    '❌ Zamjenu Z i A — Z je atomski (protonski) broj (manji), A je maseni broj (veći)',
+    '❌ Određivanje Z i A po veličini. Z je broj protona, a A zbroj protona i neutrona. Za ¹H vrijedi A = Z = 1.',
     '❌ Pisanje da se u neutralnom atomu "elektroni i neutroni izjednačavaju" — izjednačavaju se elektroni i PROTONI',
     '❌ Mijenjanje broja protona pri ionizaciji — kemijska reakcija NIKAD ne mijenja jezgru (Z ostaje isti)',
     '❌ Za ione: koristiti Z kao broj elektrona bez korekcije za naboj',
@@ -357,19 +357,19 @@ const elektronskiKonfiguracija = {
     'Elektroni se nalaze u ljuskama (K,L,M,N...) i podljuskama (s,p,d,f)',
     'Aufbauov princip: elektroni popunjavaju orbitale od najniže energije naviše',
     'Paulijev princip isključenja: u jednoj orbitali max 2 elektrona, suprotnih spinova',
-    'Hundovo pravilo: elektroni što više orbitala zauzimaju po jedan elektron (paralelnih spinova) prije sparivanja',
-    'Redoslijed punjenja: 1s < 2s < 2p < 3s < 3p < 4s < 3d < 4p < 5s < 4d < 5p...',
-    'Valencijski elektroni = elektroni u zadnjoj (najvišoj) ljusci → određuju kemijsko ponašanje',
+    'Hundovo pravilo vrijedi za orbitale jednake energije. Svaku najprije zaposjedne po jedan elektron paralelna spina, zatim slijedi sparivanje.',
+    'Okvirni redoslijed popunjavanja u neutralnim atomima je 1s → 2s → 2p → 3s → 3p → 4s → 3d → 4p.',
+    'U glavnim skupinama valentni elektroni zauzimaju vanjsku ljusku atoma.',
   ],
 
   quickConcept:
-    'Elektroni u atomu nisu nasumično raspoređeni — organizirani su u strogo definiranim razinama energije. Kao stepenice: uvijek se sjeda na najnižu slobodnu. Konfiguracija ₁₁Na: 1s²2s²2p⁶3s¹ — taj zadnji elektron u 3s je valencijski i jedini "kemijski aktivan". Natrium lako daje taj elektron (postaje Na⁺ s konfiguracijom plemenitog plina Ne).',
+    'Kako iz konfiguracije prepoznati svojstva natrija? U neutralnom atomu natrija rasporedi 11 elektrona. Zapis 1s²2s²2p⁶3s¹ pokazuje da je u vanjskoj ljusci samo jedan elektron. Gubitkom tog elektrona nastaje Na⁺ s istim rasporedom elektrona kao u atomu neona. Takve su čestice izoelektronske. I ion F⁻ ima deset elektrona (9 + 1), ali u njegovoj jezgri ostaje devet protona.',
 
   theory: [
     {
       heading: 'Ljuske i podljuske',
       content:
-        'Svaka ljuska n sadrži podljuske: s (1 orbitala), p (3 orbitale), d (5 orbitala), f (7 orbitala). Svaka orbitala prima maks. 2 elektrona (Pauli). Kapaciteti: s=2e, p=6e, d=10e, f=14e. Maksimalni kapacitet ljuske n: 2n².',
+        'Prva ljuska ima samo podljusku s, druga s i p, treća s, p i d, a četvrta još i f. Te podljuske imaju redom 1, 3, 5 i 7 orbitala. Svaka orbitala može primiti dva elektrona suprotnih spinova. Zato druga ljuska prima 2 × (1 + 3) = 8 elektrona. Najveći je kapacitet ljuske 2n².',
       table: {
         headers: ['Ljuska', 'n', 'Podljuske', 'Max elektrona', '2n²'],
         rows: [
@@ -383,7 +383,7 @@ const elektronskiKonfiguracija = {
     {
       heading: 'Redoslijed punjenja orbitala (Aufbau)',
       content:
-        'Važan detalj: 4s se puni PRIJE 3d (4s ima nižu energiju od 3d)! Ovo je izvor česte greške. Redoslijed: 1s → 2s → 2p → 3s → 3p → 4s → 3d → 4p → 5s → 4d → 5p...',
+        'U kaliju i kalciju popunjava se 4s prije 3d. Relativne energije orbitala mijenjaju se s brojem protona i rasporedom elektrona. Krom i bakar odstupaju od jednostavnoga predviđanja. U osnovnom stanju Cr ima konfiguraciju [Ar]3d⁵4s¹, a Cu [Ar]3d¹⁰4s¹.',
       table: null,
     },
     {
@@ -395,7 +395,7 @@ const elektronskiKonfiguracija = {
   ],
 
   maturaPattern:
-    'Na maturi se traži: (1) Pisanje el. konfiguracije za zadani element ili ion, (2) Prepoznavanje valencijskih elektrona, (3) Objašnjenje zašto element stoji u određenoj grupi/periodi PS, (4) Uspoređivanje konfiguracija neutralnog atoma i iona. Prijelazni metali (d-blok) rjeđe dolaze, ali 3d elementi (Fe, Cu, Cr) imaju iznimke u konfiguraciji.',
+    'Uvježbaj zapis konfiguracije atoma i iona, brojanje valentnih elektrona i određivanje položaja u periodnom sustavu. Za provjeru zbroji eksponente. Za Fe³⁺ zbroj mora biti 26 − 3 = 23.',
 
   taskPatterns: [
     {
@@ -404,25 +404,25 @@ const elektronskiKonfiguracija = {
     },
     {
       pattern: 'Zapiši konfiguraciju za ion X^(n+) ili X^(n-)',
-      howToSolve: 'Najprije zapiši konfiguraciju neutralnog atoma. Za kation: ukloni n elektrona iz ZADNJE ljuske (za d-metale: ukloni iz 4s, ne 3d!). Za anion: dodaj n elektrona.',
+      howToSolve: 'Zapiši konfiguraciju atoma. Za kation željeza prvo ukloni elektrone iz 4s, a potom iz 3d ako to naboj zahtijeva. Za anion dodaj onoliko elektrona koliko pokazuje apsolutna vrijednost naboja.',
     },
     {
       pattern: 'Iz konfiguracije odredi grupu i periodu u PS',
-      howToSolve: 'Perioda = broj zadnje popunjene ljuske. Grupa (za s i p blok) = broj valencijskih elektrona. Npr. [Ne]3s²3p⁴ → 3. perioda, 6 val. el. → 16. grupa (VI A).',
+      howToSolve: 'U glavnim skupinama najviši zaposjednuti n atoma u osnovnom stanju daje periodu. Za [Ne]3s²3p⁴ to je 3. perioda. Šest valentnih elektrona u p-bloku upućuje na 10 + 6 = 16. skupinu.',
     },
   ],
 
   shortcuts: [
     '🎯 Najčešće konfiguracije na maturi: H(1), He(2), Li(3), C(6), N(7), O(8), Na(11), Mg(12), Al(13), Si(14), P(15), S(16), Cl(17), Ar(18), K(19), Ca(20)',
-    '⚡ Za s i p-blok: valencijski elektroni = redni broj grupe (stara notacija) ili zadnja cifra u rimskim brojevima',
-    '🔵 Kratki zapis konfiguracije: [plemeniti plin] − ostatak. Ca: [Ar]4s²',
-    '⚠️ 4s se puni PRIJE 3d (ali kod ionizacije d-metala: PRVO se skida 4s!)',
+    '⚡ Atomi 1. i 2. skupine imaju jedan odnosno dva valentna elektrona. Za skupine 13–18 oduzmi 10 od broja skupine. Iznimka je helij s dva elektrona.',
+    '🔵 U skraćenom zapisu zamijeni početni dio oznakom plemenitog plina u uglatim zagradama. Primjer za Ca je [Ar]4s².',
+    '⚠️ Pri nastanku Fe²⁺ atom željeza gubi oba elektrona iz 4s.',
   ],
 
   formulas: [
     {
       label: 'Max elektrona u ljusci n',
-      formula: 'nₘₐₓ = 2n²',
+      formula: 'Nₘₐₓ = 2n²',
       desc: 'K(n=1): 2, L(n=2): 8, M(n=3): 18, N(n=4): 32',
     },
     {
@@ -434,26 +434,26 @@ const elektronskiKonfiguracija = {
 
   tasks: [
     {
-      q: 'Zapiši elektronsku konfiguraciju atoma klora (Z=17).',
+      q: 'Zapiši elektronsku konfiguraciju atoma klora (Z = 17). Je li ion Cl⁻ izoelektronski s atomom argona (Z = 18)?',
       steps: [
         'Trebamo rasporediti 17 elektrona',
-        '1s² → 2 elektrona razigrana, ostaje 15',
+        '1s² → raspoređena 2 elektrona, ostaje 15',
         '2s² → ukupno 4, ostaje 13',
         '2p⁶ → ukupno 10, ostaje 7',
         '3s² → ukupno 12, ostaje 5',
-        '3p⁵ → ukupno 17 ✓',
+        '3p⁵ → ukupno 17. Ion Cl⁻ prima još jedan elektron u 3p. Sada ima 18 elektrona, kao Ar, i završetak 3s²3p⁶.',
       ],
-      answer: '1s²2s²2p⁶3s²3p⁵ ili [Ne]3s²3p⁵ — 7 valencijskih elektrona (VII.A grupa)',
+      answer: '1s²2s²2p⁶3s²3p⁵ ili [Ne]3s²3p⁵ — 7 valentnih elektrona. Cl⁻ i Ar jesu izoelektronski, a neutralni Cl i Ar nisu.',
     },
     {
       q: 'Zapiši konfiguraciju iona Fe³⁺ (Z=26).',
       steps: [
         'Neutralni Fe (Z=26): 1s²2s²2p⁶3s²3p⁶4s²3d⁶',
-        'Fe³⁺ gubi 3 elektrona. Kod d-metala, PRVO se skida iz 4s!',
+        'Za Fe³⁺ treba ukloniti tri elektrona, prvo iz 4s.',
         'Ukloni 4s² (2 elektrona), pa još 1 iz 3d',
         'Fe³⁺: 1s²2s²2p⁶3s²3p⁶3d⁵ ili [Ar]3d⁵',
       ],
-      answer: '[Ar]3d⁵ — pola-popunjena 3d podljuska (posebna stabilnost)',
+      answer: '[Ar]3d⁵ — napola popunjena 3d podljuska (posebna stabilnost)',
     },
     {
       q: 'Koji element ima konfiguraciju [Ne]3s²3p⁶? U kojoj je grupi i periodi?',
@@ -464,15 +464,15 @@ const elektronskiKonfiguracija = {
         'Zadnja ljuska: 3 → 3. perioda',
         'Valencijski elektroni: 3s²3p⁶ = 8 → 18. grupa (VIII A, plemeniti plinovi)',
       ],
-      answer: 'Argon (Ar), 3. perioda, 18. grupa — potpuno popunjena ljuska',
+      answer: 'Argon (Ar), 3. perioda, 18. grupa — popunjene podljuske 3s i 3p, prazna 3d',
     },
   ],
 
   mistakes: [
-    '❌ Punjenje 3d PRIJE 4s (greška: ...3s²3p⁶3d²4s² umjesto ...3s²3p⁶4s²3d²)',
-    '❌ Kod ionizacije d-metala: skidanje elektrona iz 3d umjesto iz 4s',
+    '❌ Zamjena redoslijeda zapisivanja i broja elektrona. Zapisi [Ar]3d²4s² i [Ar]4s²3d² opisuju istu konfiguraciju titana.',
+    '❌ Uklanjanje elektrona iz 3d dok u atomu željeza još ima elektrona u 4s.',
     '❌ Pisanje 2p⁸ — p-podljuska prima maks. 6 elektrona!',
-    '❌ Zanemarivanje Hundovog pravila u orbitalnim dijagramima (elektroni moraju biti paralelnih spinova i zauzeti maksimalan broj slobodnih orbitala)',
+    '❌ Sparivanje elektrona u jednoj orbitali dok je druga orbitala iste podljuske prazna.',
     '❌ Miješanje broja valentnih elektrona s brojem ljuski',
   ],
 
@@ -505,13 +505,13 @@ const elektronskiKonfiguracija = {
   ultraSummary: [
     'Redoslijed punjenja: 1s→2s→2p→3s→3p→4s→3d→4p...',
     'Max u ljusci n: 2n² | Max u podljuski: s=2, p=6, d=10, f=14',
-    'Valencijski elektroni = elektroni zadnje ljuske = kemijsko ponašanje',
-    'Za ione: kation gubi iz zadnje ljuske, anion prima u zadnju ljusku',
-    '⚠️ d-metali: 4s se puni prije 3d, ali 4s se skida pri ionizaciji!',
+    'Za glavne skupine prebroji elektrone u vanjskoj ljusci atoma.',
+    'Usporedi broj elektrona s brojem protona. Manjak elektrona označuje kation, višak anion.',
+    '⚠️ Fe²⁺ ima konfiguraciju [Ar]3d⁶, a Fe³⁺ ima [Ar]3d⁵.',
   ],
 
   connections: [
-    { topic: 'Periodni sustav', why: 'Broj valencijskih elektrona = broj grupe; broj ljuska = period' },
+    { topic: 'Periodni sustav', why: 'Konfiguracija vanjske ljuske otkriva položaj elementa glavne skupine.' },
     { topic: 'Kemijske veze', why: 'Valentni elektroni sudjeluju u tvorbi svih vrsta kemijskih veza' },
     { topic: 'Ionizacijska energija', why: 'Energija potrebna za odvajanje elektrona ovisi o konfiguraciji' },
     { topic: 'Oksidacijski broj', why: 'Tipični oksidacijski brojevi elementa su određeni valentnim elektronima' },
@@ -566,7 +566,7 @@ const periodniSustav = {
     {
       heading: 'Privlačenje elektrona u vezi i prihvat elektrona',
       content:
-        'Elektronegativnost opisuje koliko atom u vezi privlači zajedničke elektrone. Afinitet prema elektronu ovdje izražavamo kao energiju oslobođenu kada izolirani plinoviti atom primi elektron. Ako je u zadatku zadana promjena energije sustava, oslobađanje energije ima negativan predznak. Halogenima nedostaje jedan elektron do popunjene vanjske ljuske. Fluor je elektronegativniji od klora, ali klor pri prihvatu elektrona oslobađa više energije. U maloj fluorovoj podljusci 2p dodani elektron jače se odbija od ostalih elektrona nego u prostranijoj klorovoj podljusci 3p.',
+        'Elektronegativnost opisuje koliko atom u vezi privlači zajedničke elektrone. Afinitet prema elektronu ovdje izražavamo kao energiju oslobođenu kada izolirani plinoviti atom primi elektron. Ako je u zadatku zadana promjena energije sustava, oslobađanje energije ima negativan predznak. Halogenima nedostaje jedan elektron do okteta. Fluor je elektronegativniji od klora, ali klor pri prihvatu elektrona oslobađa više energije. U maloj fluorovoj podljusci 2p dodani elektron jače se odbija od ostalih elektrona nego u prostranijoj klorovoj podljusci 3p.',
       table: null,
     },
   ],

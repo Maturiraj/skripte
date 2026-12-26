@@ -723,7 +723,7 @@ const _bodyHTML = `<div class="shell">
   </div>
   <div class="slbl">// zašto je ovo kritično za A razinu</div>
   <div class="box-int"><div class="box-int-lbl">HOOK — pročitaj ovo prvo</div>
-    <div class="box-int-txt">Derivacija je tema u kojoj se algebra pretvara u <em>analizu ponašanja funkcije</em>. Ne računaš više samo izraz — gledaš gdje funkcija raste, gdje pada, gdje ima vrh, dno ili vodoravnu tangentu.<br><br>Na maturi se derivacije često pojavljuju u tri oblika: <strong>izračunaj derivaciju</strong>, <strong>odredi tangentu</strong> i <strong>nađi maksimume/minimume</strong>. Ako znaš čitati znak derivacije, pola zadatka je već riješeno.<br><br><strong>Najveća greška:</strong> učenik izvede derivaciju točno, ali ne zna što s njom dalje. Derivacija nije cilj — derivacija je alat.</div>
+    <div class="box-int-txt">Derivacija je tema u kojoj se algebra pretvara u <em>analizu ponašanja funkcije</em>. Ne računaš više samo izraz — gledaš gdje funkcija raste, gdje pada, gdje ima vrh, dno ili vodoravnu tangentu.<br><br>Uvježbaj tri oblika zadatka: <strong>izračunaj derivaciju</strong>, <strong>odredi tangentu</strong> i <strong>nađi maksimume/minimume</strong>. Ako znaš čitati znak derivacije, pola zadatka je već riješeno.<br><br><strong>Najveća greška:</strong> učenik izvede derivaciju točno, ali ne zna što s njom dalje. Derivacija nije cilj — derivacija je alat.</div>
   </div>
   <div class="slbl">// pregled u 30 sekundi</div>
   <div class="sg">
@@ -830,7 +830,7 @@ const _bodyHTML = `<div class="shell">
   <div class="cmp-c"><div class="cmp-h c">Produkt / kvocijent</div><div class="cmp-body">
     <div class="cmp-row"><b>(x²)(x+1)</b> → produkt</div>
     <div class="cmp-row"><b>(x²+1)/(x-2)</b> → kvocijent</div>
-    <div class="cmp-row">Najčešća greška: zaboravljen drugi član</div>
+    <div class="cmp-row">Moguća greška: zaboravljen drugi član</div>
   </div></div>
 </div>
 <div class="box-men"><div class="box-men-lbl">MENTALNI MODEL — check-list prije deriviranja</div>
@@ -1049,28 +1049,28 @@ const _bodyHTML = `<div class="shell">
   <div class="ncvvo-real-item">
     <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Vježba</span>Polinom<span class="ncvvo-live-stat neutral" id="nlive-pol">polinom</span></div>
     <div class="ncvvo-real-q">Deriviraj f(x)=3x⁴-2x+7.</div>
-    <div class="ncvvo-real-stat">Najčešća greška: <strong>konstantu 7 ne ostave na 0, nego je prepisuju dalje</strong>.</div>
+    <div class="ncvvo-real-stat">Moguća greška: <strong>konstantu 7 ne ostave na 0, nego je prepisuju dalje</strong>.</div>
     <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
     <div class="ncvvo-real-ans">f′(x)=12x³-2. Konstanta nestaje.</div>
   </div>
   <div class="ncvvo-real-item">
     <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Vježba</span>Tangenta<span class="ncvvo-live-stat neutral" id="nlive-tan">tangenta</span></div>
     <div class="ncvvo-real-q">Odredi tangentu na f(x)=x² u točki x₀=2.</div>
-    <div class="ncvvo-real-stat">Najčešća greška: <strong>nađu nagib, ali zaborave točku na grafu</strong>.</div>
+    <div class="ncvvo-real-stat">Moguća greška: <strong>nađu nagib, ali zaborave točku na grafu</strong>.</div>
     <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
     <div class="ncvvo-real-ans">f′(x)=2x, pa je m=f′(2)=4. Točka je (2,4). Tangenta: y-4=4(x-2) → y=4x-4.</div>
   </div>
   <div class="ncvvo-real-item">
     <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Vježba</span>Ekstrem<span class="ncvvo-live-stat neutral" id="nlive-ext">ekstrem</span></div>
     <div class="ncvvo-real-q">Nađi lokalni minimum funkcije f(x)=x²-6x+8.</div>
-    <div class="ncvvo-real-stat">Najčešća greška: <strong>riješe f′(x)=0, ali ne izračunaju vrijednost funkcije u toj točki</strong>.</div>
+    <div class="ncvvo-real-stat">Moguća greška: <strong>riješe f′(x)=0, ali ne izračunaju vrijednost funkcije u toj točki</strong>.</div>
     <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
     <div class="ncvvo-real-ans">f′(x)=2x-6=0 → x=3. f(3)=9-18+8=-1. Minimum je u točki (3,-1).</div>
   </div>
   <div class="ncvvo-real-item">
     <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Vježba</span>Optimizacija<span class="ncvvo-live-stat neutral" id="nlive-opt">optimizacija</span></div>
     <div class="ncvvo-real-q">Pravokutnik opsega 24 ima najveću površinu kad je:</div>
-    <div class="ncvvo-real-stat">Najčešća greška: <strong>ne izraze jednu varijablu preko druge prije deriviranja</strong>.</div>
+    <div class="ncvvo-real-stat">Moguća greška: <strong>ne izraze jednu varijablu preko druge prije deriviranja</strong>.</div>
     <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
     <div class="ncvvo-real-ans">Za opseg 24 vrijedi x+y=12. Površina A=x(12-x). A′=12-2x=0 → x=6, y=6. Najveća površina kad je kvadrat.</div>
   </div>
@@ -1097,11 +1097,11 @@ const _bodyHTML = `<div class="shell">
     <div class="cn-item"><div class="cn-item-head"><span class="cn-badge b">P16</span><span class="cn-item-title">Granice</span></div><div class="cn-item-desc">Definicija derivacije koristi granicu kvocijenta razlika.</div><div class="cn-item-arrow">→ teorijska baza derivacije</div></div>
     <div class="cn-item"><div class="cn-item-head"><span class="cn-badge c">P06</span><span class="cn-item-title">Funkcija</span></div><div class="cn-item-desc">Derivacijom proučavaš ponašanje funkcije, graf i promjenu.</div><div class="cn-item-arrow">→ analiza funkcije</div></div>
     <div class="cn-item"><div class="cn-item-head"><span class="cn-badge i">P18</span><span class="cn-item-title">Integrali</span></div><div class="cn-item-desc">Integral je obrnuta priča — ono što derivacija rastavlja, integral vraća natrag.</div><div class="cn-item-arrow">→ velika veza kalkulusa</div></div>
-    <div class="cn-item"><div class="cn-item-head"><span class="cn-badge a">P19</span><span class="cn-item-title">Složeni zadaci</span></div><div class="cn-item-desc">Optimizacija i tangente često se pojavljuju u kombiniranim zadacima.</div><div class="cn-item-arrow">→ primjena na maturi</div></div>
+    <div class="cn-item"><div class="cn-item-head"><span class="cn-badge a">P19</span><span class="cn-item-title">Složeni zadaci</span></div><div class="cn-item-desc">Optimizacija i tangente mogu biti dio kombiniranog zadatka.</div><div class="cn-item-arrow">→ primjena na maturi</div></div>
   </div>
 </div>
 
-<div class="slbl" style="margin-top:28px">// ncvvo anti-primjeri — najčešće greške u derivacijama</div>
+<div class="slbl" style="margin-top:28px">// anti-primjeri — moguće greške u derivacijama</div>
 <div class="anti-wrap">
   <div class="anti-hdr">❌ 3 greške koje najčešće koštaju bodova</div>
   <div class="anti-item">

@@ -955,7 +955,7 @@ const _bodyHTML = `<div class="shell">
         <div class="combo-step"><div class="combo-n">3</div><div class="combo-txt">Bonus: tan x = sin x / cos x = (4/5)/(3/5) = <strong>4/3</strong></div></div>
         <div class="combo-step"><div class="combo-n">4</div><div class="combo-txt">Maturalni obrazac: uvijek navedi kvadrant → određuje predznak!</div></div>
       </div>
-      <div class="combo-ans">sin x = 4/5, tan x = 4/3 &nbsp;·&nbsp; sin²+cos²=1 je najvažniji trig identitet — uvijek na maturi</div>
+      <div class="combo-ans">sin x = 4/5, tan x = 4/3 &nbsp;·&nbsp; sin²+cos²=1 je temeljni trigonometrijski identitet</div>
     </div>
   </div>
 
@@ -1164,28 +1164,28 @@ const _bodyHTML = `<div class="shell">
     <div class="ncvvo-real-item">
       <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Vježba</span>Egzaktne vrijednosti<span class="ncvvo-live-stat neutral" id="nlive-ev">egzaktne vr.</span></div>
       <div class="ncvvo-real-q">Izračunaj: cos(315°) i sin(−<span class="frac"><span class="num">π</span><span class="den">6</span></span>)</div>
-      <div class="ncvvo-real-stat">Najčešća greška: <strong>ne primjenjuju simetrije kružnice, gube predznak</strong></div>
+      <div class="ncvvo-real-stat">Moguća greška: <strong>ne primjenjuju simetrije kružnice, gube predznak</strong></div>
       <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
       <div class="ncvvo-real-ans">315°=360°−45° (IV.kv.): cos(315°)=cos(45°)=<span class="frac"><span class="num">√2</span><span class="den">2</span></span>.<br>sin(−<span class="frac"><span class="num">π</span><span class="den">6</span></span>)=−sin(<span class="frac"><span class="num">π</span><span class="den">6</span></span>)=−<span class="frac"><span class="num">1</span><span class="den">2</span></span> (sin neparna). <strong><span class="frac"><span class="num">√2</span><span class="den">2</span></span> i −1/2</strong></div>
     </div>
     <div class="ncvvo-real-item">
       <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Vježba</span>Trig. jednadžba<span class="ncvvo-live-stat neutral" id="nlive-jed">jednadžba</span></div>
       <div class="ncvvo-real-q">Opće rješenje: 2cos²x−1=0</div>
-      <div class="ncvvo-real-stat">Najčešća greška: <strong>zaboravljaju da cos ima dva presjeka po periodu</strong></div>
+      <div class="ncvvo-real-stat">Moguća greška: <strong>zaboravljaju da cos ima dva presjeka po periodu</strong></div>
       <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
       <div class="ncvvo-real-ans">cos²x=1/2 → cosx=±√2/2<br>cosx=<span class="frac"><span class="num">√2</span><span class="den">2</span></span> → x=±<span class="frac"><span class="num">π</span><span class="den">4</span></span>+2kπ · cosx=−<span class="frac"><span class="num">√2</span><span class="den">2</span></span> → x=±<span class="frac"><span class="num">3π</span><span class="den">4</span></span>+2kπ<br><strong>x=π/4+<span class="frac"><span class="num">kπ</span><span class="den">2</span></span>, k∈ℤ</strong></div>
     </div>
     <div class="ncvvo-real-item">
       <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Vježba</span>Adicijska formula<span class="ncvvo-live-stat neutral" id="nlive-add">adicijska f.</span></div>
       <div class="ncvvo-real-q">sinα=3/5 (I.kv.), sinβ=5/13 (I.kv.). Izračunaj sin(α+β).</div>
-      <div class="ncvvo-real-stat">Najčešća greška: <strong>ne nađu cosα i cosβ iz Pitagorinog identiteta</strong></div>
+      <div class="ncvvo-real-stat">Moguća greška: <strong>ne nađu cosα i cosβ iz Pitagorinog identiteta</strong></div>
       <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
       <div class="ncvvo-real-ans">cosα=4/5, cosβ=12/13 (I.kv.)<br>sin(α+β)=(<span class="frac"><span class="num">3</span><span class="den">5</span></span>)(<span class="frac"><span class="num">12</span><span class="den">13</span></span>)+(<span class="frac"><span class="num">4</span><span class="den">5</span></span>)(<span class="frac"><span class="num">5</span><span class="den">13</span></span>)=36/65+<span class="frac"><span class="num">20</span><span class="den">65</span></span>=<strong>56/65</strong></div>
     </div>
     <div class="ncvvo-real-item">
       <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Vježba</span>Identiteti<span class="ncvvo-live-stat neutral" id="nlive-id">identiteti</span></div>
       <div class="ncvvo-real-q">Pojednostavni: (1−cos²α)/sinα</div>
-      <div class="ncvvo-real-stat">Najčešća greška: <strong>ne prepoznaju 1−cos²α=sin²α</strong></div>
+      <div class="ncvvo-real-stat">Moguća greška: <strong>ne prepoznaju 1−cos²α=sin²α</strong></div>
       <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
       <div class="ncvvo-real-ans">1−cos²α=sin²α (Pitagorin)<br>sin²α/sinα=<strong>sinα</strong></div>
     </div>
@@ -1225,7 +1225,7 @@ const _bodyHTML = `<div class="shell">
   <div class="cr"><div class="ck r">Zamka</div><div class="cv">sin(x)>1 — nema rješenja! Periodi: sin/cos: 2&pi;, tan/cot: &pi;. k&pi; vs 2k&pi; — pazi na pravi period!</div></div>
 </div>
   
-<div class="slbl" style="margin-top:28px">// ncvvo anti-primjeri — najčešće greške u trigonometriji</div>
+<div class="slbl" style="margin-top:28px">// anti-primjeri — moguće greške u trigonometriji</div>
 <div class="anti-wrap">
   <div class="anti-hdr">❌ 3 greške koje najčešće koštaju bodova</div>
   <div class="anti-item">

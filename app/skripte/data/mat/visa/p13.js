@@ -710,7 +710,7 @@ const _bodyHTML = `<div class="shell">
   </div>
   <div class="slbl">// zašto je ovo kritično za A razinu</div>
   <div class="box-int"><div class="box-int-lbl">HOOK — pročitaj ovo prvo</div>
-    <div class="box-int-txt">Planimetrija je geometrija ravnine — trokuti, kružnice i mnogokuti. Sve se vrti oko dva alata: <strong>poučci za stranice i kutove</strong> (Pitagora, sinusov, kosinusov) i <strong>formule za površinu</strong>.<br><br>Kružnica dodaje vezu obodnog i središnjeg kuta — obodni kut je polovica središnjeg nad istim lukom.<br><br><strong>Na maturi A razine: sinusov i kosinusov poučak, površina trokuta i obodni kut pojavljuju se redovito.</strong></div>
+    <div class="box-int-txt">Planimetrija je geometrija ravnine — trokuti, kružnice i mnogokuti. Sve se vrti oko dva alata: <strong>poučci za stranice i kutove</strong> (Pitagora, sinusov, kosinusov) i <strong>formule za površinu</strong>.<br><br>Kružnica dodaje vezu obodnog i središnjeg kuta — obodni kut je polovica središnjeg nad istim lukom.<br><br><strong>Na maturi A razine: sinusov i kosinusov poučak, površina trokuta i obodni kut dio su ovoga gradiva.</strong></div>
   </div>
   <div class="slbl">// pregled u 30 sekundi</div>
   <div class="sg">
@@ -1089,28 +1089,28 @@ const _bodyHTML = `<div class="shell">
     <div class="ncvvo-real-item">
       <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Vježba</span>Površina trokuta<span class="ncvvo-live-stat neutral" id="nlive-ud">trokut</span></div>
       <div class="ncvvo-real-q">Nađi površinu trokuta sa stranicama 5, 6, 7</div>
-      <div class="ncvvo-real-stat">Najčešća greška: <strong>ne znaju Heronovu formulu ili krivo računaju poluopseg</strong></div>
+      <div class="ncvvo-real-stat">Moguća greška: <strong>ne znaju Heronovu formulu ili krivo računaju poluopseg</strong></div>
       <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
       <div class="ncvvo-real-ans">s=(5+6+7)/2=9; P=√(9·4·3·2)=√216=<strong>6√6 ≈ 14,7</strong></div>
     </div>
     <div class="ncvvo-real-item">
       <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Vježba</span>Pitagora<span class="ncvvo-live-stat neutral" id="nlive-kru">pitagora</span></div>
       <div class="ncvvo-real-q">Dijagonala kvadrata stranice 5 je</div>
-      <div class="ncvvo-real-stat">Najčešća greška: <strong>pišu d=5+5 umjesto d=5√2</strong></div>
+      <div class="ncvvo-real-stat">Moguća greška: <strong>pišu d=5+5 umjesto d=5√2</strong></div>
       <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
       <div class="ncvvo-real-ans">d²=5²+5²=50 → d=√50=<strong>5√2 ≈ 7,07</strong></div>
     </div>
     <div class="ncvvo-real-item">
       <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Vježba</span>Kosinusov poučak<span class="ncvvo-live-stat neutral" id="nlive-tan">poučci</span></div>
       <div class="ncvvo-real-q">Za a=6, b=10, γ=120° nađi c</div>
-      <div class="ncvvo-real-stat">Najčešća greška: <strong>zaborave da je cos120° negativan (−½)</strong></div>
+      <div class="ncvvo-real-stat">Moguća greška: <strong>zaborave da je cos120° negativan (−½)</strong></div>
       <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
       <div class="ncvvo-real-ans">c²=36+100−2·6·10·cos120°=136−120·(−½)=136+60=196 → c=<strong>14</strong></div>
     </div>
     <div class="ncvvo-real-item">
       <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Vježba</span>Obodni kut / kružnica<span class="ncvvo-live-stat neutral" id="nlive-sj">kružnica</span></div>
       <div class="ncvvo-real-q">Obodni kut nad tetivom je 35°. Koliki je središnji kut nad istom tetivom?</div>
-      <div class="ncvvo-real-stat">Najčešća greška: <strong>dijele umjesto da množe s 2</strong></div>
+      <div class="ncvvo-real-stat">Moguća greška: <strong>dijele umjesto da množe s 2</strong></div>
       <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
       <div class="ncvvo-real-ans">Središnji = 2 · obodni = 2·35° = <strong>70°</strong></div>
     </div>

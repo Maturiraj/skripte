@@ -1576,28 +1576,28 @@ const _bodyHTML = `<div class="shell">
       <div class="ncvvo-real-item">
         <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Vježba</span>Domena<span class="ncvvo-live-stat neutral" id="nlive-dom">domena</span></div>
         <div class="ncvvo-real-q">Nađi domenu: f(x) = √(x²−5x+6) / (x−1)</div>
-        <div class="ncvvo-real-stat">Najčešća greška: <strong>rješavaju samo jedan uvjet, zaborave presjek</strong></div>
+        <div class="ncvvo-real-stat">Moguća greška: <strong>rješavaju samo jedan uvjet, zaborave presjek</strong></div>
         <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
         <div class="ncvvo-real-ans">Uvjet 1 (√): x²−5x+6=(x−2)(x−3)≥0 → x≤2 ili x≥3 → (−∞,2⟩∪⟨3,+∞)<br>Uvjet 2: x−1≠0 → x≠1<br>Presjek: <strong>D = (−∞,1)∪(1,2⟩∪⟨3,+∞)</strong></div>
       </div>
       <div class="ncvvo-real-item">
         <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Vježba</span>Kompozicija<span class="ncvvo-live-stat neutral" id="nlive-komp">kompozicija</span></div>
         <div class="ncvvo-real-q">f(x)=x²+1, g(x)=√(x−1). Izračunaj (g∘f)(x) i nađi D(g∘f).</div>
-        <div class="ncvvo-real-stat">Najčešća greška: <strong>miješaju redoslijed — računaju f(g(x)) umjesto g(f(x))</strong></div>
+        <div class="ncvvo-real-stat">Moguća greška: <strong>miješaju redoslijed — računaju f(g(x)) umjesto g(f(x))</strong></div>
         <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
         <div class="ncvvo-real-ans">(g∘f)(x) = g(f(x)) = g(x²+1) = √(x²+1−1) = √(x²) = |x|<br>D: x²+1−1=x²≥0 → x²≥0 uvijek → <strong>D = ℝ</strong></div>
       </div>
       <div class="ncvvo-real-item">
         <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Vježba</span>Transformacije<span class="ncvvo-live-stat neutral" id="nlive-tr">transformacije</span></div>
         <div class="ncvvo-real-q">Graf f prolazi kroz (2, 5). Kroz koju točku prolazi graf g(x) = 2f(x+1) − 3?</div>
-        <div class="ncvvo-real-stat">Najčešća greška: <strong>ne primjenjuju transformacije u ispravnom redoslijedu</strong></div>
+        <div class="ncvvo-real-stat">Moguća greška: <strong>ne primjenjuju transformacije u ispravnom redoslijedu</strong></div>
         <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
         <div class="ncvvo-real-ans">f(2)=5. Trebamo g(x)=2f(x+1)−3 za koji x daje f(2).<br>x+1=2 → x=1. g(1)=2·f(2)−3=2·5−3=7.<br><strong>Graf g prolazi kroz (1, 7)</strong></div>
       </div>
       <div class="ncvvo-real-item">
         <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Vježba</span>Inverz<span class="ncvvo-live-stat neutral" id="nlive-inv">inverz</span></div>
         <div class="ncvvo-real-q">f(x) = 3x − 2. Nađi f⁻¹(4).</div>
-        <div class="ncvvo-real-stat">Najčešća greška: <strong>računaju <span class="frac"><span class="num">1</span><span class="den">f</span></span>(4) umjesto inverza</strong></div>
+        <div class="ncvvo-real-stat">Moguća greška: <strong>računaju <span class="frac"><span class="num">1</span><span class="den">f</span></span>(4) umjesto inverza</strong></div>
         <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
         <div class="ncvvo-real-ans">f⁻¹(x) = (x+2)/3. f⁻¹(4) = (4+2)/3 = 2.<br>Provjera: f(2) = 3·2−2 = 4 ✓<br><strong>f⁻¹(4) = 2</strong></div>
       </div>

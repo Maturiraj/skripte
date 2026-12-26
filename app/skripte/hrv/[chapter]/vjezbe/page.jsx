@@ -1,3 +1,4 @@
+import { signedIn, Register } from '../../../access'
 import { notFound } from 'next/navigation'
 import chapters from '@/app/skripte/data/hrv-components/vjezbe2027.json'
 import Vjezbe from '../../Vjezbe'
@@ -14,5 +15,11 @@ export async function generateMetadata({ params }) {
 export default async function VjezbePage({ params }) {
   const { chapter } = await params
   if (!/^h(0[1-9]|1\d|2[0-8])$/.test(chapter)) notFound()
-  return <Vjezbe key={chapter} slug={chapter} chapter={chapters[chapter]} />
+  const path = '/skripte/hrv/' + chapter + '/vjezbe'
+  const member = await signedIn()
+  if (!member && chapter !== 'h01') return <Register path={path} />
+  return <>
+    <Vjezbe key={chapter} slug={chapter} chapter={chapters[chapter]} />
+    {!member && <Register path={path} />}
+  </>
 }

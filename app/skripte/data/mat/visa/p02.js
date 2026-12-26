@@ -739,7 +739,7 @@ const _bodyHTML = `<div class="shell">
     <div class="box-int-lbl">HOOK — pročitaj ovo prvo</div>
     <div class="box-int-txt">
       Svaki zadatak s eksponencijalnom ili logaritamskom funkcijom, svaka derivacija, svaki integral — sve kreće od pravilnog rukovanja potencijama.<br><br>
-      Na A razini više od 60% zadataka zahtijeva simplifikaciju algebarskih izraza. Ako automatski ne prepoznaješ aᵐ·aⁿ = aᵐ⁺ⁿ ili a^(<span class="frac"><span class="num">p</span><span class="den">q</span></span>) = ᵠ√aᵖ — svaki složeniji zadatak postaje blokirajući.<br><br>
+      Ako automatski ne prepoznaješ aᵐ·aⁿ = aᵐ⁺ⁿ ili a^(<span class="frac"><span class="num">p</span><span class="den">q</span></span>) = ᵠ√aᵖ — svaki složeniji zadatak postaje blokirajući.<br><br>
       <strong>Ovo je algebarski alat koji mora biti refleks, ne razmišljanje.</strong>
     </div>
   </div>
@@ -1439,28 +1439,28 @@ const _bodyHTML = `<div class="shell">
       <div class="ncvvo-real-item">
         <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Vježba</span>Potencije<span class="ncvvo-live-stat neutral" id="nlive-eksp">potencije</span></div>
         <div class="ncvvo-real-q">Pojednostavni: (2x²y⁻¹)³ / (4x⁻¹y²)</div>
-        <div class="ncvvo-real-stat">Najčešća greška: <strong>zaboravljaju primijeniti potenciju na sve faktore</strong></div>
+        <div class="ncvvo-real-stat">Moguća greška: <strong>zaboravljaju primijeniti potenciju na sve faktore</strong></div>
         <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
         <div class="ncvvo-real-ans">(2x²y⁻¹)³ = 8x⁶y⁻³. Dijeli s 4x⁻¹y²: 8x⁶y⁻³ / 4x⁻¹y² = 2x⁷y⁻⁵ = 2x⁷/y⁵ ✓</div>
       </div>
       <div class="ncvvo-real-item">
         <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Vježba</span>Algebarska manipulacija<span class="ncvvo-live-stat neutral" id="nlive-alg">algebra</span></div>
         <div class="ncvvo-real-q">Faktoriziraj: x⁴ − 16</div>
-        <div class="ncvvo-real-stat">Najčešća greška: <strong>staju na (x²+4)(x²−4) — ne faktoriziraju dalje!</strong></div>
+        <div class="ncvvo-real-stat">Moguća greška: <strong>staju na (x²+4)(x²−4) — ne faktoriziraju dalje!</strong></div>
         <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
         <div class="ncvvo-real-ans">x⁴−16 = (x²+4)(x²−4) = (x²+4)(x+2)(x−2). x²+4 ne može dalje (nema realnih korijena) ✓</div>
       </div>
       <div class="ncvvo-real-item">
         <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Vježba</span>Negativni eksponenti<span class="ncvvo-live-stat neutral" id="nlive-neg">neg. eksponent</span></div>
         <div class="ncvvo-real-q">Zapiši bez negativnih eksponenata: (x²−y⁻²)/(x⁻¹+y⁻¹)</div>
-        <div class="ncvvo-real-stat">Najčešća greška: <strong>tretiraju a⁻ⁿ kao −aⁿ umjesto 1/aⁿ</strong></div>
+        <div class="ncvvo-real-stat">Moguća greška: <strong>tretiraju a⁻ⁿ kao −aⁿ umjesto 1/aⁿ</strong></div>
         <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
         <div class="ncvvo-real-ans">Brojevnik: x²−<span class="frac"><span class="num">1</span><span class="den">y²</span></span>. Nazivnik: <span class="frac"><span class="num">1</span><span class="den">x</span></span>+<span class="frac"><span class="num">1</span><span class="den">y</span></span> = (x+y)/xy. Rezultat: xy(x²y²−1)/((x+y)y²) ✓</div>
       </div>
       <div class="ncvvo-real-item">
         <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Vježba</span>Korijeni<span class="ncvvo-live-stat neutral" id="nlive-kor">korijeni</span></div>
         <div class="ncvvo-real-q">Racionaliziraj: (√3+1)/(√3−1)</div>
-        <div class="ncvvo-real-stat">Najčešća greška: <strong>ne prepoznaju konjugat ili pogrešno računaju razliku kvadrata</strong></div>
+        <div class="ncvvo-real-stat">Moguća greška: <strong>ne prepoznaju konjugat ili pogrešno računaju razliku kvadrata</strong></div>
         <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
         <div class="ncvvo-real-ans">(√3+1)²/((√3)²−1²) = (3+2√3+1)/(3−1) = (4+2√3)/2 = 2+√3 ✓</div>
       </div>

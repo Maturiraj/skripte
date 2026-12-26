@@ -1520,28 +1520,28 @@ const _bodyHTML = `<div class="shell">
       <div class="ncvvo-real-item">
         <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Vježba</span>Eksp. jednadžba<span class="ncvvo-live-stat neutral" id="nlive-exp">eksp. jed.</span></div>
         <div class="ncvvo-real-q">Riješi: 9ˣ − 4·3ˣ + 3 = 0</div>
-        <div class="ncvvo-real-stat">Najčešća greška: <strong>ne prepoznaju supstituciju t=3ˣ i pokušavaju logaritmirati direktno</strong></div>
+        <div class="ncvvo-real-stat">Moguća greška: <strong>ne prepoznaju supstituciju t=3ˣ i pokušavaju logaritmirati direktno</strong></div>
         <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
         <div class="ncvvo-real-ans">9ˣ=(3ˣ)². t=3ˣ: t²−4t+3=0 → (t−1)(t−3)=0 → t=1 ili t=3<br>3ˣ=1=3⁰→x=0. 3ˣ=3→x=1. <strong>x=0 ili x=1</strong></div>
       </div>
       <div class="ncvvo-real-item">
         <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Vježba</span>Log. jednadžba<span class="ncvvo-live-stat neutral" id="nlive-log">log. jed.</span></div>
         <div class="ncvvo-real-q">Riješi: log₃(x+2) + log₃(x−4) = 3</div>
-        <div class="ncvvo-real-stat">Najčešća greška: <strong>ne provjeravaju uvjet definiranosti i prihvaćaju negativno rješenje</strong></div>
+        <div class="ncvvo-real-stat">Moguća greška: <strong>ne provjeravaju uvjet definiranosti i prihvaćaju negativno rješenje</strong></div>
         <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
         <div class="ncvvo-real-ans">Uvjet: x&gt;4. log₃((x+2)(x−4))=3 → (x+2)(x−4)=27<br>x²−2x−8=27 → x²−2x−35=0 → x=7 ili x=−5<br>Uvjet x&gt;4: x=−5✗ → <strong>x=7</strong></div>
       </div>
       <div class="ncvvo-real-item">
         <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Vježba</span>Log. pravila<span class="ncvvo-live-stat neutral" id="nlive-pr">pravila</span></div>
         <div class="ncvvo-real-q">Pojednostavni: log₂(8√2)</div>
-        <div class="ncvvo-real-stat">Najčešća greška: <strong>ne prepoznaju da je √2 = 2^(<span class="frac"><span class="num">1</span><span class="den">2</span></span>) i ne mogu primijeniti pravilo</strong></div>
+        <div class="ncvvo-real-stat">Moguća greška: <strong>ne prepoznaju da je √2 = 2^(<span class="frac"><span class="num">1</span><span class="den">2</span></span>) i ne mogu primijeniti pravilo</strong></div>
         <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
         <div class="ncvvo-real-ans">8√2 = 2³·2^(<span class="frac"><span class="num">1</span><span class="den">2</span></span>) = 2^(<span class="frac"><span class="num">7</span><span class="den">2</span></span>)<br>log₂(2^(<span class="frac"><span class="num">7</span><span class="den">2</span></span>)) = <strong>7/2</strong></div>
       </div>
       <div class="ncvvo-real-item">
         <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Vježba</span>Eksp. nejednadžba<span class="ncvvo-live-stat neutral" id="nlive-nj">eksp. nj.</span></div>
         <div class="ncvvo-real-q">Riješi: (<span class="frac"><span class="num">1</span><span class="den">2</span></span>)ˣ &lt; 8</div>
-        <div class="ncvvo-real-stat">Najčešća greška: <strong>ne obraćaju pažnju na to da je baza &lt;1 pa se obrće smjer pri logaritmiranju</strong></div>
+        <div class="ncvvo-real-stat">Moguća greška: <strong>ne obraćaju pažnju na to da je baza &lt;1 pa se obrće smjer pri logaritmiranju</strong></div>
         <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
         <div class="ncvvo-real-ans">(<span class="frac"><span class="num">1</span><span class="den">2</span></span>)ˣ = 2⁻ˣ &lt; 8 = 2³ → −x &lt; 3 → x &gt; −3<br>Ili: baza <span class="frac"><span class="num">1</span><span class="den">2</span></span>&lt;1 → padajuća → log obrće: x &gt; log_(<span class="frac"><span class="num">1</span><span class="den">2</span></span>)(8) = −3<br><strong>x ∈ (−3, +∞)</strong></div>
       </div>
@@ -1621,7 +1621,7 @@ const _bodyHTML = `<div class="shell">
   <div class="cr"><div class="ck r">Zamka</div><div class="cv">log(a&middot;b) &ne; log(a)&middot;log(b)! &nbsp; log<sub>a</sub>(x) definiran samo za x>0 i a>0, a&ne;1. Provjeri domenu!</div></div>
 </div>
 
-<div class="slbl" style="margin-top:28px">// ncvvo anti-primjeri — najčešće greške u log i eksp. zadacima</div>
+<div class="slbl" style="margin-top:28px">// anti-primjeri — moguće greške u log i eksp. zadacima</div>
 <div class="anti-wrap">
   <div class="anti-hdr">❌ 3 greške koje najčešće koštaju bodova</div>
   <div class="anti-item">

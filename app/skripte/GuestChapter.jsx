@@ -9,7 +9,7 @@ export default function GuestChapter({ title, html }) {
   useEffect(() => {
     function onMessage(event) {
       if (event.source !== frame.current?.contentWindow) return
-      if (event.data?.type === 'maturiraj:navigateUrl' && event.data.url === '/pro') router.push('/pro')
+      if (event.data?.type === 'maturiraj:navigateUrl' && ['/pro', '/discere'].includes(event.data.url)) router.push(event.data.url)
     }
     window.addEventListener('message', onMessage)
     return () => window.removeEventListener('message', onMessage)

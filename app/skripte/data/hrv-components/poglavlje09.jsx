@@ -445,7 +445,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskoči na sadržaj</a>
       <li><b>Komunistička partija (1935.–1937.)</b> — kratko član, izbačen zbog kritike Sovjeta. Cijeli život anti-totalitarian, ne-marksist, ali socijalno angažiran.</li>
       <li><b>Otpor (1941.–1944.)</b> — uređuje ilegalni list <em>Combat</em> u nacistički okupiranom Parizu. <em>Stranac</em> piše tijekom okupacije, izlazi 1942. u Gallimardu.</li>
       <li><b>Trilogija apsurda</b> (1942.) — <em>Stranac</em> (roman), <em>Mit o Sizifu</em> (esej), <em>Caligula</em> (drama). <b>Tri žanra, jedna tema</b>: kako živjeti bez metafizičke utjehe.</li>
-      <li><b>Sukob sa Sartreom (1952.)</b> — <em>Pobunjeni čovjek</em> (1951.) kritizira marksistički teror. Sartre ga napada u <em>Les Temps Modernes</em>. Prijateljstvo gotovo. <em>Camus je sad sam — ali u pravu o GULAG-u</em>.</li>
+      <li><b>Sukob sa Sartreom (1952.)</b> — <em>Pobunjeni čovjek</em> (1951.) kritizira marksistički teror. U časopisu <em>Les Temps modernes</em> Francis Jeanson objavljuje kritiku <em>Pobunjenog čovjeka</em>. Camus zatim piše uredniku, a Sartre mu odgovara. Polemika o odnosu revolucije i nasilja završava prekidom prijateljstva.</li>
       <li><b>Nobelova nagrada (1957.)</b> — <em>„za vidovitu književnu produkciju koja s jasnom ozbiljnošću osvjetljava probleme ljudske savjesti našeg vremena"</em>. Drugi najmlađi laureat ikad (44 god.).</li>
       <li><b>Smrt u prometnoj nesreći (4. siječnja 1960.)</b> — auto Michela Gallimarda kod sela Villeblevin, Francuska. Imao je 46 godina. <em>U džepu mu je bila neiskorištena karta za vlak.</em> Apsurdna smrt — tragično ironična.</li>
     </ol>
@@ -1857,7 +1857,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskoči na sadržaj</a>
 
       <div class="pojm" data-cat="autor" data-kw="kuga 1947 oran solidarnost pobuna"><span class="pojm-cat">autor</span><div class="pojm-word">Kuga (La Peste), 1947.</div><div class="pojm-def">Drugi Camusov veliki roman. Smještena u Oran tijekom kuge. <em>Alegorija nacističke okupacije</em>. Otvara <b>ciklus pobune</b> — od „što činiti pred apsurdom" do „<em>kako živjeti zajedno bez Boga, ali bez tiranije</em>". Odgovor: <b>solidarnost u patnji</b>. Doktor Rieux: „Borim se protiv kuge."</div></div>
 
-      <div class="pojm" data-cat="autor" data-kw="pobunjeni čovjek 1951 sukob sartre"><span class="pojm-cat">autor</span><div class="pojm-word">Pobunjeni čovjek (1951.)</div><div class="pojm-def">Camusov drugi veliki esej. <em>Kritika revolucionarne nasilnosti</em> — od jakobinaca do Staljina. Slavna rečenica: „<em>Pobunjujem se, dakle jesmo.</em>" <b>Knjiga koja je raskinula prijateljstvo sa Sartreom (1952.)</b> — Sartre ga napada u <em>Les Temps Modernes</em>. Camus je sad sam — ali u pravu o GULAG-u.</div></div>
+      <div class="pojm" data-cat="autor" data-kw="pobunjeni čovjek 1951 sukob sartre"><span class="pojm-cat">autor</span><div class="pojm-word">Pobunjeni čovjek (1951.)</div><div class="pojm-def">Camusov drugi veliki esej. <em>Kritika revolucionarne nasilnosti</em> — od jakobinaca do Staljina. Slavna rečenica: „<em>Pobunjujem se, dakle jesmo.</em>" <b>Knjiga koja je raskinula prijateljstvo sa Sartreom (1952.)</b> — U časopisu <em>Les Temps modernes</em> Francis Jeanson objavljuje kritiku <em>Pobunjenog čovjeka</em>. Camus zatim piše uredniku, a Sartre mu odgovara. Polemika o odnosu revolucije i nasilja završava prekidom prijateljstva.</div></div>
 
       <div class="pojm" data-cat="autor" data-kw="caligula drama 1944"><span class="pojm-cat">autor</span><div class="pojm-word">Caligula (drama, 1944.)</div><div class="pojm-def">Drama o rimskom caru Caliguli koji nakon smrti sestre/ljubavnice Druzille shvaća da „<em>ljudi umiru i nisu sretni</em>". Pretvara apsurd u tiraniju. <b>Treći dio Camusovog ciklusa apsurda</b> uz Stranca i Mit o Sizifu. <em>Što se događa kad apsurd postane politička program?</em> — Caligula odgovara: tiranija.</div></div>
 
@@ -1919,7 +1919,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskoči na sadržaj</a>
 
       <div class="pojm" data-cat="kontekst" data-kw="hladni rat nuklearno egzistencijalizam"><span class="pojm-cat">kontekst</span><div class="pojm-word">Hladni rat</div><div class="pojm-def">Globalni sukob između SAD-a i SSSR-a (1947.–1991.). <em>Egzistencijalizam je dijelom reakcija na nuklearnu prijetnju</em> — egzistencija postaje krhka u doslovnom smislu. <b>Camus je anti-totalitarian</b> — odbija i marksizam i kapitalizam. <em>Pobunjeni čovjek</em> je njegov anti-staljinistički manifest.</div></div>
 
-      <div class="pojm" data-cat="kontekst" data-kw="sartre camus sukob 1952 prijateljstvo"><span class="pojm-cat">kontekst</span><div class="pojm-word">Sukob Sartre–Camus (1952.)</div><div class="pojm-def">Sartre objavljuje u <em>Les Temps Modernes</em> oštru kritiku Camusovog <em>Pobunjenog čovjeka</em>. <b>Razlog: Camus odbija opravdati revolucionarno nasilje</b>. Sartre brani SSSR; Camus optužuje GULAG. <em>Prijateljstvo se prekida zauvijek</em>. Povijesna pravda na Camusovoj strani — ali Sartre je dominirao kulturom.</div></div>
+      <div class="pojm" data-cat="kontekst" data-kw="sartre camus sukob 1952 prijateljstvo"><span class="pojm-cat">kontekst</span><div class="pojm-word">Sukob Sartre–Camus (1952.)</div><div class="pojm-def">U časopisu <em>Les Temps modernes</em> Francis Jeanson objavljuje kritiku <em>Pobunjenog čovjeka</em>. Camus zatim piše uredniku, a Sartre mu odgovara. Polemika o odnosu revolucije i nasilja završava prekidom prijateljstva.</div></div>
 
       <div class="pojm" data-cat="kontekst" data-kw="hemingway minimalizam stil utjecaj"><span class="pojm-cat">kontekst</span><div class="pojm-word">Ernest Hemingway (1899.–1961.)</div><div class="pojm-def">Američki pisac. <em>Američki minimalizam</em> — kratke rečenice, konkretni glagoli, malo pridjeva. <b>Camus je čitao Hemingwaya</b> i utkao njegov stil u francuski jezik. <em>Stranac je francuska verzija „Sunce također izlazi"</em> ili „Zbogom oružje". Ovaj utjecaj formira <b>écriture blanche</b>.</div></div>
 
@@ -4921,89 +4921,7 @@ function closeFeedbackModal(){
 }
 
 function submitFeedback(ev){
-  ev.preventDefault();
-  var msgEl = document.getElementById('fb-message');
-  var emailEl = document.getElementById('fb-email');
-  var btn = document.getElementById('fb-submit');
-  var fbMsg = document.getElementById('fb-msg');
-  var typeEl = document.querySelector('input[name="fb-type"]:checked');
-
-  var message = (msgEl && msgEl.value || '').trim();
-  var email = (emailEl && emailEl.value || '').trim().toLowerCase();
-  var feedbackType = (typeEl && typeEl.value) || 'general';
-
-  // Validacija
-  if(message.length < 3){
-    if(fbMsg){fbMsg.className='modal-msg show error'; fbMsg.textContent='✗ Poruka mora imati barem 3 znaka.'}
-    return false;
-  }
-  if(message.length > 5000){
-    if(fbMsg){fbMsg.className='modal-msg show error'; fbMsg.textContent='✗ Poruka ne smije biti duža od 5000 znakova.'}
-    return false;
-  }
-  if(email && !/^[a-z0-9._%+-]+@[a-z0-9.-]+\\.[a-z]{2,}$/i.test(email)){
-    if(fbMsg){fbMsg.className='modal-msg show error'; fbMsg.textContent='✗ E-mail adresa nije valjana (ostavi prazno ako ne želiš odgovor).'}
-    return false;
-  }
-
-  btn.disabled = true;
-  btn.textContent = 'Šaljem...';
-  if(fbMsg){fbMsg.className='modal-msg'}
-
-  var payload = {
-    p_message: message,
-    p_feedback_type: feedbackType,
-    p_email: email || null,
-    p_subject: CURRENT_CHAPTER.subject,
-    p_chapter_code: CURRENT_CHAPTER.code,
-    p_tab_index: lsLoad('mt.hrv.h09.tab', 0),
-    p_url: window.location.href,
-    p_viewport_width: window.innerWidth,
-    p_viewport_height: window.innerHeight
-  };
-
-  // Offline / placeholder mode — simulate success
-  if(SUPABASE_URL.indexOf('your-project') >= 0){
-    setTimeout(function(){
-      if(fbMsg){fbMsg.className='modal-msg show success'; fbMsg.textContent='✓ Hvala! Poruka primljena. (Offline način — nije stvarno poslano)'}
-      var form = document.getElementById('fb-form');
-      if(form) form.style.display = 'none';
-      track('feedback_submit', {type: feedbackType, offline: true}, 'engagement');
-      soundOk();
-      setTimeout(closeFeedbackModal, 2400);
-    }, 600);
-    return false;
-  }
-
-  fetch(SUPABASE_URL + '/rest/v1/rpc/submit_feedback', {
-    method: 'POST',
-    headers: {
-      'apikey': SUPABASE_ANON_KEY,
-      'Authorization': 'Bearer ' + SUPABASE_ANON_KEY,
-      'Content-Type': 'application/json'
-    },
-    body: JSON.stringify(payload)
-  }).then(function(r){return r.json()}).then(function(res){
-    if(res && res.success){
-      if(fbMsg){fbMsg.className='modal-msg show success'; fbMsg.textContent='✓ '+(res.message || 'Hvala! Primili smo tvoju poruku.')}
-      var form = document.getElementById('fb-form');
-      if(form) form.style.display = 'none';
-      track('feedback_submit', {type: feedbackType, has_email: !!email}, 'engagement');
-      soundOk();
-      setTimeout(closeFeedbackModal, 2400);
-    } else {
-      if(fbMsg){fbMsg.className='modal-msg show error'; fbMsg.textContent='✗ '+((res && res.message) || 'Nešto je pošlo krivo. Pokušaj ponovo ili pošalji e-mail direktno.')}
-      btn.disabled = false;
-      btn.textContent = 'Pošalji ›';
-      soundNg();
-    }
-  }).catch(function(){
-    if(fbMsg){fbMsg.className='modal-msg show error'; fbMsg.textContent='✗ Greška u mreži. Pošalji e-mail na maturirajgreske@gmail.com'}
-    btn.disabled = false;
-    btn.textContent = 'Pošalji ›';
-  });
-
-  return false;
+  return window.__mtPrijava(ev);
 }
 
 /* == LOCKED SIDEBAR LINK › OPEN MODAL == */
@@ -5600,7 +5518,7 @@ function detectTier(){
   /* Production: dohvati iz Supabase sessije (async, cachea rezultat) */
   /* Development: localStorage override za testing */
   var override = null;
-  try { override = localStorage.getItem('mt.user.tier'); } catch(e){}
+  override = window.__mtPlan;
   return override || 'free';
 }
 
@@ -5626,11 +5544,6 @@ function applyTier(){
   });
 }
 
-/* Pomoćno za testing iz konzole: setTier('standard') */
-function setTierLegacy(t){
-  try { localStorage.setItem('mt.user.tier', t); } catch(e){}
-  applyTier();
-}
 
 /* Init kaskada */
 if(document.readyState === 'loading'){
@@ -6184,7 +6097,7 @@ var QUIZ=[
     'Jean-Paulom Sartreom',
     'Simoneom de Beauvoir',
     'Albertom Schweitzerom'
-  ],c:1,e:'Sartre objavljuje u <em>Les Temps Modernes</em> oštru kritiku Camusovog <b>Pobunjenog čovjeka</b>. Razlog: Camus odbija opravdati revolucionarno nasilje. <em>Sartre brani SSSR; Camus optužuje GULAG.</em> Prijateljstvo se prekida zauvijek.'},
+  ],c:1,e:'U časopisu <em>Les Temps modernes</em> Francis Jeanson objavljuje kritiku <em>Pobunjenog čovjeka</em>. Camus zatim piše uredniku, a Sartre mu odgovara. Polemika o odnosu revolucije i nasilja završava prekidom prijateljstva.'},
   
   {q:'Što Meursault i Marie rade sutradan nakon sahrane majke?',a:[
     'Idu u crkvu',
@@ -6835,7 +6748,7 @@ window.wcCopy = function(){
  * 
  * TODO:
  * - Tier provjera mora ići preko Supabase (auth.uid() › user_subscriptions tablica)
- * - Trenutno mock kroz localStorage 'mt.pro_mode' = 'free' | 'standard' | 'pro'
+ * - Plan dolazi iz računa (window.__mtPlan, postavlja racun.js)
  * - Dnevni limiti se moraju validirati na backendu
  * 
  * Verzija: 1.0
@@ -7007,7 +6920,6 @@ window.wcCopy = function(){
   // ================================================
   
   const STORAGE_KEYS = {
-    tier: 'mt.pro_mode',
     daily_usage: 'mt.daily_usage',
     weekly_usage: 'mt.weekly_usage',
   };
@@ -7022,7 +6934,7 @@ window.wcCopy = function(){
    */
   function getTier() {
     try {
-      const stored = localStorage.getItem(STORAGE_KEYS.tier);
+      const stored = window.__mtPlan;
       if (stored === 'pro' || stored === 'standard') return stored;
       return 'free';
     } catch (e) {
@@ -7033,33 +6945,11 @@ window.wcCopy = function(){
   /**
    * Postavlja tier (mock — produkcija ovo radi preko Supabase).
    */
-  function setTier(tier) {
-    if (!['free', 'standard', 'pro'].includes(tier)) {
-      console.error('[tier_helper] Invalid tier:', tier);
-      return false;
-    }
-    try {
-      if (tier === 'free') {
-        localStorage.removeItem(STORAGE_KEYS.tier);
-      } else {
-        localStorage.setItem(STORAGE_KEYS.tier, tier);
-      }
-      return true;
-    } catch (e) {
-      return false;
-    }
-  }
 
   /**
    * Toggle tier (free › standard › pro › free)
    * Koristi se u dev mode-u.
    */
-  function toggleTier() {
-    const current = getTier();
-    const next = current === 'free' ? 'standard' : (current === 'standard' ? 'pro' : 'free');
-    setTier(next);
-    return next;
-  }
 
   /**
    * Provjerava ima li korisnik feature.
@@ -7276,9 +7166,6 @@ window.wcCopy = function(){
         
         <div class="mt-paywall-footer">
           <a href="/pretplata" class="mt-paywall-link">Vidi sve tier opcije ›</a>
-          <span class="mt-paywall-divider">·</span>
-          <button type="button" class="mt-paywall-link mt-paywall-link-btn" onclick="MT.Tier.toggleTierDevMode()">📌 Dev: Toggle tier (trenutno: \${getTier().toUpperCase()})
-          </button>
         </div>
       </div>
     \`;
@@ -7298,20 +7185,10 @@ window.wcCopy = function(){
     }
   }
 
-  function subscribe(tier) {
-    // TODO: Stripe Checkout integration
-    alert(\`Info: Pretplata u izradi.\\n\\nUskoro: Stripe Checkout za \${tier === 'pro' ? 'Pro 19,99€' : 'Standard 9,99€'}/mj\\n\\n(Mock: postavljen tier na \${tier.toUpperCase()})\`);
-    setTier(tier);
-    closePaywall();
-    location.reload();
+  function subscribe() {
+    location.href = '/pretplata';
   }
 
-  function toggleTierDevMode() {
-    const next = toggleTier();
-    alert(\`Info: Dev mode — tier postavljen na: \${next.toUpperCase()}\`);
-    closePaywall();
-    location.reload();
-  }
 
   // ================================================
   // SIDEBAR TIER BADGE
@@ -7359,8 +7236,6 @@ window.wcCopy = function(){
   window.MT.Tier = {
     // Core
     getTier,
-    setTier,
-    toggleTier,
     getTierConfig,
     
     // Features
@@ -7377,7 +7252,6 @@ window.wcCopy = function(){
     showPaywall,
     closePaywall,
     subscribe,
-    toggleTierDevMode,
     
     // UI
     injectSidebarBadge,

@@ -63,3 +63,45 @@ it('može prevesti ugrađene skripte u svih 44 poglavlja', () => {
   }
   expect(total).toBe(44)
 })
+
+import { napredakKviza } from '@/app/skripte/data/mat/visa/napredak'
+
+describe('Matematika A · svladana pitanja', () => {
+  function quiz(storage) {
+    const doc = parse('<div id="prog-bar"></div><span id="prog-pct"></span>')
+    const solve = new Function('document', 'localStorage', 'ALL_QUESTIONS',
+      napredakKviza('p19') + '\nreturn svladanoUKvizu;'
+    )(doc, storage, [{ id: 'a' }, { id: 'b' }])
+    return { solve, label: doc.getElementById('prog-pct'), bar: doc.getElementById('prog-bar') }
+  }
+  it('ne prihvaća stare postotke, nepoznate oznake i dvostruko bodovanje', () => {
+    const data = new Map([['maturiraj_p19_prog', '99'], ['maturiraj_p19_prog_ids_v1', '["staro"]']])
+    const store = {getItem:k=>data.get(k), setItem:(k,v)=>data.set(k,v)}
+    const first = quiz(store)
+    expect(first.label.textContent).toBe('0/2 · 0%')
+    first.solve('staro')
+    first.solve('b')
+    first.solve('b')
+    expect(first.bar.style.width).toBe('50%')
+    const second = quiz(store)
+    expect(second.label.textContent).toBe('1/2 · 50%')
+    second.solve('a')
+    expect(second.label.textContent).toBe('2/2 · 100%')
+    expect(data.get('maturiraj_p19_prog')).toBe('99')
+  })
+  it('računa napredak i kada pohrana nije dostupna', () => {
+    const denied = () => { throw new Error('Zabranjena pohrana') }
+    const {solve,label} = quiz({getItem:denied,setItem:denied})
+    solve('b')
+    expect(label.textContent).toBe('1/2 · 50%')
+  })
+  it('u 21 poglavlju koristi oznaku pitanja i zanemaruje samo otvaranje kartice', () => {
+    const pages = Object.entries(MAT_VISA_RAZINA.chapters).filter(([id])=>/^p\d\d$/.test(id))
+    expect(pages).toHaveLength(21)
+    for (const [id,html] of pages) {
+      expect(html,id).not.toContain('tabProgress')
+      expect(html,id).toContain('if(ok)svladanoUKvizu(qid)')
+      expect(html,id).toContain('maturiraj_'+id+'_prog')
+    }
+  })
+})

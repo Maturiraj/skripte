@@ -330,7 +330,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
       <div class="cr"><div class="ck br">17. STOLJEĆE</div><div class="cv"><b>Vremenski okvir.</b> Barok: 1600.–1750. · Klasicizam: 1650.–1780. Dijele isto stoljeće ali su različite odgovora na ista pitanja — <em>kako naći red nakon renesansnog buja</em>?</div></div>
       <div class="cr"><div class="ck go">DVOR LUJA XIV.</div><div class="cv"><b>Versailles kao kulturno središte.</b> Luj XIV. („Kralj Sunce”) vlada 1643.–1715. Centralizirana vlast, centralizirana kultura — francuska Académie française osniva standarde. Klasicizam je <em>dvorska estetika</em> — strogost forme odražava strogost monarhije.</div></div>
       <div class="cr"><div class="ck pa">PROTUREFORMACIJA</div><div class="cv"><b>Katolička reakcija.</b> Barok (osobito španjolski i talijanski) povezan je s <em>protureformacijom</em> — katoličkom reakcijom protiv protestantizma. Raskošne crkve, patetične scene mučeništva, snažan osjećaj prolaznosti svjetovnog života.</div></div>
-      <div class="cr"><div class="ck t">3 JEDINSTVA</div><div class="cv"><b>Pravilo klasicističke drame.</b> Preuzeto iz Aristotelove <em>Poetike</em> (ali Aristotel govori samo o jedinstvu radnje!). Francuski klasicisti dodaju <em>jedinstvo vremena</em> (24 sata) i <em>jedinstvo mjesta</em> (jedna lokacija). Moliere ih poštuje, Shakespeare ih ignorira.</div></div>
+      <div class="cr"><div class="ck t">3 JEDINSTVA</div><div class="cv"><b>Pravilo klasicističke drame.</b> Aristotel u <em>Poetici</em> razrađuje jedinstvo radnje i opisuje da radnja tragedije obično traje do jednoga dana. Kasniji teoretičari propisuju i pravila o vremenu i mjestu. Moliere ih poštuje, Shakespeare ih ignorira.</div></div>
       <div class="cr"><div class="ck re">BOILEAU · „L'ART POÉTIQUE”</div><div class="cv"><b>1674. — manifest klasicizma.</b> Nicolas Boileau piše didaktičku pjesmu <em>Pjesničko umijeće</em>, u kojoj kodificira pravila klasicističke estetike. Razum iznad strasti, jasnoća iznad bujnosti, antičko uzorno. Utjecaj na Europu — 100 godina.</div></div>
     </div>
 
@@ -357,7 +357,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
       <div class="sc"><span class="sc-ico si-br">DOBA</span><div class="sc-name">Siglo de Oro — Zlatno doba</div><div class="sc-desc">Španjolska ~1550.–1680. — vrhunac kulture, pad političke moći. Paralelno djeluju: <em>Cervantes</em> (Don Quijote, 1605./1615.), <em>Lope de Vega</em> (~1500 drama), <em>Góngora</em> (culteranismo), <em>Quevedo</em> (conceptismo), <em>Velázquez</em> (slikar). Calderón nasljeđuje Lope de Vegu kao glavnu dramatičku figuru.</div></div>
       <div class="sc"><span class="sc-ico si-go">DVOR</span><div class="sc-name">Dvor Filipa IV.</div><div class="sc-desc">Calderón je dvorski dramatičar Filipa IV. od 1635. Piše za <em>Buen Retiro</em> — kraljevsku palaču-teatar u Madridu. Drame se izvode s bogatom scenografijom i glazbom. <b>Calderón je istovremeno vjerski i svjetovni autor</b> — piše religiozne autos za Corpus Christi i svjetovne drame za dvor.</div></div>
       <div class="sc"><span class="sc-ico si-r">ŽANR</span><div class="sc-name">Filozofska drama i auto sacramental</div><div class="sc-desc">Calderónov glavni doprinos: <em>filozofska drama</em> (Život je san) i <em>auto sacramental</em> (alegorijska jednoaktovka za Corpus Christi, Veliki svjetski teatar). <b>Kombinira dramsku napetost s metafizičkom meditacijom</b>. Likovi mu često postaju simboli.</div></div>
-      <div class="sc"><span class="sc-ico si-t">OPUS</span><div class="sc-name">~120 drama + 80 autos</div><div class="sc-desc">Glavna djela: <em>Život je san</em> (1635.), <em>Zalamejski sudac</em> (~1640.), <em>Liječnik svoje časti</em> (1635.), <em>Stalni princ</em> (1629.), <em>Veliki svjetski teatar</em> (~1635.). Drame o časti, filozofske drame, religiozne alegorije — sve tri linije unutar istog opusa.</div></div>
+      <div class="sc"><span class="sc-ico si-t">OPUS</span><div class="sc-name">~120 drama + 80 autos</div><div class="sc-desc">Glavna djela: <em>Život je san</em> (izdanje iz 1636.), <em>Zalamejski sudac</em> (~1640.), <em>Liječnik svoje časti</em> (1635.), <em>Stalni princ</em> (1629.), <em>Veliki svjetski teatar</em> (~1635.). Drame o časti, filozofske drame, religiozne alegorije — sve tri linije unutar istog opusa.</div></div>
     </div>
 
     <div id="h04-react-timeline-calderon"></div>
@@ -365,7 +365,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
     <div class="box-20">
       <div class="b20-lbl">📌 Calderónova najvažnija djela — sažetak</div>
       <ol class="b20-list b20-numbered">
-        <li class="b20-item"><span class="b20-num">1</span><div class="b20-txt"><b>ŽIVOT JE SAN</b> (<em>La vida es sueno</em>, 1635.). Filozofska drama o sudbini, snu i slobodnoj volji. Poljski kraljević Sigismund kroz 3 čina prolazi put od zvijeri preko tiranina do mudrog vladara. <b>djelo za čitanje</b> Detaljno obrađeno u Tabu 1.</div></li>
+        <li class="b20-item"><span class="b20-num">1</span><div class="b20-txt"><b>ŽIVOT JE SAN</b> (<em>La vida es sueño</em>, izdanje iz 1636.). Filozofska drama o sudbini, snu i slobodnoj volji. Poljski kraljević Sigismund kroz 3 čina prolazi put od zvijeri preko tiranina do mudrog vladara. <b>djelo za čitanje</b> Detaljno obrađeno u Tabu 1.</div></li>
         <li class="b20-item"><span class="b20-num">2</span><div class="b20-txt"><b>ZALAMEJSKI SUDAC</b> (<em>El alcalde de Zalamea</em>, ~1640.). Drama časti i demokracije. Seljak Pedro Crespo postaje sudac vlastitog sela i <em>osuđuje plemića na smrt</em> zbog silovanja kćeri. Jedna od rijetkih španjolskih drama u kojoj seljak ima moralnu prednost nad plemstvom.</div></li>
         <li class="b20-item"><span class="b20-num">3</span><div class="b20-txt"><b>LIJEČNIK SVOJE ČASTI</b> (<em>El médico de su honra</em>, 1635.). Mračna drama časti. Plemić Gutierre ubija svoju ženu Mencíju zbog sumnje u izdaju — iako je nevina. <em>Calderónova kritika ekstremnog kodeksa časti</em>, koji zahtijeva smrt radi sumnje.</div></li>
         <li class="b20-item"><span class="b20-num">4</span><div class="b20-txt"><b>STALNI PRINC</b> (<em>El príncipe constante</em>, 1629.). Religiozno-povijesna drama. Portugalski princ Fernando biva zarobljen u Maroku i mučenički umire za vjeru. Obrada teme mučeništva — <em>duhovna pobjeda kroz tjelesni gubitak</em>.</div></li>
@@ -424,7 +424,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
     <div class="prose">Calderón je vrhunac baroka, ali europski barok ima još nekoliko ključnih autora koje moraš poznavati za teoriju književnosti (12 bodova) i komparativne eseje.</div>
 
     <div class="sg">
-      <div class="sc"><span class="sc-ico si-br">MILTON</span><div class="sc-name">Izgubljeni raj (1667.)</div><div class="sc-desc"><b>John Milton (1608.–1674.)</b> — engleski barokni pjesnik, puritanac. <em>Paradise Lost</em> (Izgubljeni raj) — <b>ep u 12 knjiga, blank verseu</b>. Obrađuje biblijski pad Adama i Eve, ali Sotona postaje <em>najkompleksniji lik u djelu</em> — tragički heroj koji izaziva Boga. Romantičari će Sotonu interpretirati kao pravog junaka.</div></div>
+      <div class="sc"><span class="sc-ico si-br">MILTON</span><div class="sc-name">Izgubljeni raj (1667.)</div><div class="sc-desc"><b>John Milton (1608.–1674.)</b> — engleski barokni pjesnik, puritanac. <em>Paradise Lost</em> (Izgubljeni raj) — <b>ep u nerimovanome jampskom pentametru</b>. Izdanje iz 1667. ima deset knjiga, a ono iz 1674. dvanaest. Obrađuje biblijski pad Adama i Eve, ali Sotona postaje <em>najkompleksniji lik u djelu</em> — tragički heroj koji izaziva Boga. Romantičari će Sotonu interpretirati kao pravog junaka.</div></div>
       <div class="sc"><span class="sc-ico si-go">DONNE</span><div class="sc-name">Metafizička poezija</div><div class="sc-desc"><b>John Donne (1572.–1631.)</b> — engleski metafizički pjesnik. Intelektualna poezija s <em>šokantnim metaforama</em> („konceptima”). Najpoznatiji je „<em>Za kim zvona zvone</em>” i ljubavne meditacije (<em>The Flea</em>, <em>A Valediction</em>). <b>Metafizika</b> — povezivanje ljubavi, smrti, vjere u rafiniranim slikama.</div></div>
       <div class="sc"><span class="sc-ico si-r">GÓNGORA</span><div class="sc-name">Culteranismo — španjolski barok</div><div class="sc-desc"><b>Luis de Góngora (1561.–1627.)</b> — tvorac <em>culteranisma</em> („gongorism”). Ukrašen, teško razumljiv stil — latinizmi, složena sintaksa, zasićenost metaforama. <em>Soledades</em> (Samoće) i sonete. <b>Calderón je pod njegovim utjecajem</b> — zato monolozi u Životu je san imaju tu gustu metaforičku teksturu.</div></div>
       <div class="sc"><span class="sc-ico si-t">MARINO · QUEVEDO</span><div class="sc-name">Marinizam i conceptismo</div><div class="sc-desc"><b>Giambattista Marino (1569.–1625.)</b> — Italija; <em>marinizam</em> kao kopija gongorizma — ekstremne metafore. <b>Francisco de Quevedo (1580.–1645.)</b> — Španjolska; <em>conceptismo</em> — intelektualna koncentracija, paradoksi, igre riječima. Rival Góngori. <em>Plačem nad prolašću</em>, satire, pikarski roman <em>Buscón</em>.</div></div>
@@ -483,7 +483,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
             <tr><td><b>1606.–1684.</b></td><td>Pierre Corneille</td></tr>
             <tr><td><b>1622.–1673.</b></td><td>Moliere · Jean-Baptiste Poquelin</td></tr>
             <tr><td><b>1639.–1699.</b></td><td>Jean Racine</td></tr>
-            <tr><td><b>1635.</b></td><td><strong>Calderón · Život je san</strong> (čitanje)</td></tr>
+            <tr><td><b>1636.</b></td><td><strong>Calderón · Život je san</strong> (izdanje u Zaragozi)</td></tr>
             <tr><td><b>1636.</b></td><td>Corneille · <em>Cid</em></td></tr>
             <tr><td><b>1664.</b></td><td>Moliere · <em>Tartuffe</em></td></tr>
             <tr><td><b>1667.</b></td><td>Milton · <em>Izgubljeni raj</em></td></tr>
@@ -518,7 +518,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
           <div class="cheat-grid-inner">
             <div>
               <div class="cheat-mini-ttl">Autor · godina · vrsta</div>
-              <div class="cheat-mini-txt"><b>Calderón, 1635.</b> Filozofska drama u <b>3 čina</b>, u stihu (<em>osmerac</em>). <b>djelo za čitanje.</b> Siglo de Oro.</div>
+              <div class="cheat-mini-txt"><b>Calderón, 17. stoljeće.</b> Filozofska drama u <b>3 čina</b>, u stihu (<em>osmerac</em>). <b>djelo za čitanje.</b> Siglo de Oro.</div>
             </div>
             <div>
               <div class="cheat-mini-ttl">Mjesto · vrijeme radnje</div>
@@ -548,7 +548,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
           <div class="cheat-grid-inner">
             <div>
               <div class="cheat-mini-ttl">Calderón — 5 djela</div>
-              <div class="cheat-mini-txt">Život je san (1635., čitanje), Zalamejski sudac, Liječnik svoje časti, Stalni princ, <em>Veliki svjetski teatar</em> (auto sacramental).</div>
+              <div class="cheat-mini-txt">Život je san (izdanje iz 1636.), Zalamejski sudac, Liječnik svoje časti, Stalni princ, <em>Veliki svjetski teatar</em> (auto sacramental).</div>
             </div>
             <div>
               <div class="cheat-mini-ttl">Moliere — komedija karaktera</div>
@@ -599,7 +599,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
     <div class="box-signal">
       <div class="box-signal-lbl">🇭🇷 HRVATSKA PARALELA — barok u Dubrovniku (› H13)</div>
       <div class="box-signal-txt">
-        Dok Calderón piše <em>Život je san</em> (1635.) u Španjolskoj, <strong>Ivan Gundulić</strong> u Dubrovniku piše <em>Osman</em> (1626.) i <em>Dubravku</em> (1628.) — oba su vrh europskog baroka iste generacije. <b>Ključna analogija:</b> obojica dramatiziraju temu slobode vs. sudbine (Gundulić: sloboda Dubrovnika; Calderón: slobodna volja vs. proročanstvo). Esejski argument: hrv. barok nije provincijalni odjek, nego <em>ravnopravni europski glas</em>. › <b>H13 · Gundulić i Dubravka</b>
+        U doba Calderónova <em>Života je san</em>, <strong>Ivan Gundulić</strong> u Dubrovniku piše <em>Osman</em> (1626.) i <em>Dubravku</em> (1628.) — oba su vrh europskog baroka iste generacije. <b>Ključna analogija:</b> obojica dramatiziraju temu slobode vs. sudbine (Gundulić: sloboda Dubrovnika; Calderón: slobodna volja vs. proročanstvo). Esejski argument: hrv. barok nije provincijalni odjek, nego <em>ravnopravni europski glas</em>. › <b>H13 · Gundulić i Dubravka</b>
       </div>
     </div>
 
@@ -613,7 +613,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
        ======================== -->
   <div class="layer" id="l1" role="tabpanel" tabindex="0">
     <div class="tags">
-      <span class="pill p-br">1635. godina</span>
+      <span class="pill p-br">Izdanje iz 1636.</span>
       <span class="pill p-go">filozofska drama</span>
       <span class="pill p-r">3 čina</span>
       <span class="pill p-t">barok · vanitas</span>
@@ -623,7 +623,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
     <div class="box-int">
       <div class="box-int-lbl">💡 Zašto Život je san zaslužuje poseban tab</div>
       <div class="box-int-txt">
-        <strong>Život je san</strong> (španj. <em>La vida es sueno</em>, 1635.) je <strong>djelo za čitanje</strong> Najveće djelo Pedra Calderóna de la Barce i vrhunac španjolskog baroknog kazališta (Zlatno doba, <em>Siglo de Oro</em>). Filozofska drama u 3 čina postavlja najdublja pitanja baroka — <b>što je java, a što san; je li sudbina predodređena ili je čovjek slobodan; kakvu ulogu ima odgoj u oblikovanju čovjeka</b>. Kroz sudbinu poljskog kraljevića Sigismunda, Calderón dramatizira baroknu ideju vanitasa i protupostavlja je renesansnom slavljenju čovjeka.
+        <strong>Život je san</strong> (španj. <em>La vida es sueño</em>, izdanje iz 1636.) <strong>djelo je za čitanje</strong>. Najpoznatije je djelo Pedra Calderóna de la Barce i vrhunac španjolskog baroknog kazališta (Zlatno doba, <em>Siglo de Oro</em>). Filozofska drama u 3 čina postavlja najdublja pitanja baroka — <b>što je java, a što san; je li sudbina predodređena ili je čovjek slobodan; kakvu ulogu ima odgoj u oblikovanju čovjeka</b>. Kroz sudbinu poljskog kraljevića Sigismunda, Calderón dramatizira baroknu ideju vanitasa i protupostavlja je renesansnom slavljenju čovjeka.
       </div>
     </div>
 
@@ -634,7 +634,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
 
     <div class="sg">
       <div class="sc"><span class="sc-ico si-br">AUTOR</span><div class="sc-name">Pedro Calderón de la Barca</div><div class="sc-desc">(1600.–1681.) Španjolski dramatičar, svećenik. <em>Posljednji velikan španjolskog Zlatnog vijeka</em> (Siglo de Oro). Napisao oko <b>120 drama i 80 crkvenih prikazanja (autos sacramentales)</b>. Nakon smrti Lope de Vege (1635.) postaje glavni dvorski dramatičar kralja Filipa IV. U 51. godini zaređen — ostatak života piše religiozne drame.</div></div>
-      <div class="sc"><span class="sc-ico si-go">GODINA</span><div class="sc-name">1635.</div><div class="sc-desc">Praizvedena 1635. u Madridu. Tiskana iste godine u zbirci <em>Primera parte de comedias</em>. Napisano u jeku baroknog procvata u Španjolskoj. Ista godina kad Lope de Vega, patrijarh španjolskog kazališta, umire — Calderón preuzima štafetu.</div></div>
+      <div class="sc"><span class="sc-ico si-go">GODINA</span><div class="sc-name">Izdanje iz 1636.</div><div class="sc-desc"><a href="https://www.enciklopedija.hr/clanak/calderon-de-la-barca-pedro" target="_blank" rel="noopener noreferrer">Hrvatska enciklopedija</a> uz naslov navodi 1635. godinu. Sačuvano je <a href="https://www.cervantesvirtual.com/obra/la-vida-es-sueno-2/" target="_blank" rel="noopener noreferrer">izdanje tiskano u Zaragozi 1636.</a></div></div>
       <div class="sc"><span class="sc-ico si-r">VRSTA</span><div class="sc-name">Filozofska drama u 3 čina</div><div class="sc-desc">Barokni tip drame — <em>comedia</em> u španjolskom smislu (ne komedija, nego općenito dramska forma). <b>3 čina</b> (jornadas), u stihovima. Dominira <em>osmerac</em> (<em>romance</em>) s povremenim <em>sonetima</em>. Calderón kombinira filozofsku meditaciju s dramskom napetošću.</div></div>
       <div class="sc"><span class="sc-ico si-t">MJESTO RADNJE</span><div class="sc-name">Poljska — alegorijska</div><div class="sc-desc">Radnja smještena u <em>imaginarnu Poljsku</em>. Izbor je simboličan: dovoljno daleko da ne izazove španjolske cenzore, dovoljno egzotično da opravda neobične događaje. Kontrastna mjesta: <b>divlja šuma s kulom-tamnicom</b> (priroda, zatočeništvo) i <b>kraljevski dvor</b> (civilizacija, moć).</div></div>
       <div class="sc"><span class="sc-ico si-pa">STIL</span><div class="sc-name">Barok, culteranismo</div><div class="sc-desc">Calderónov barok: <em>složene metafore, antiteze, simetrije, paralelne radnje</em>. Likovi pretvoreni u <b>simbole</b> (Sigismund = čovjek, Bazilije = razum/sudbina, Rosaura = čast). Pod utjecajem Góngorine <em>culteranismo</em> — ukrašen, metaforičan stil. <em>Svaka scena je filozofska meditacija.</em></div></div>
@@ -795,7 +795,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
     <div class="box-key">
       <div class="box-key-lbl">💡 Calderónov opus — 5 najvažnijih djela</div>
       <div class="box-key-txt">
-        <strong>1. Život je san</strong> (<em>La vida es sueno</em>, 1635.) — filozofska drama, vrhunac. <b>djelo za čitanje.</b><br>
+        <strong>1. Život je san</strong> (<em>La vida es sueño</em>, izdanje iz 1636.) — filozofska drama, vrhunac. <b>djelo za čitanje.</b><br>
         <strong>2. Zalamejski sudac</strong> (<em>El alcalde de Zalamea</em>, ~1640.) — drama časti, demokratska poruka. Seljak-sudac osudi plemića na smrt zbog silovanja.<br>
         <strong>3. Liječnik svoje časti</strong> (<em>El médico de su honra</em>, 1635.) — drama časti. Plemić ubija ženu zbog sumnje u izdaju (iako je nevina). Sumorna kritika kodeksa časti.<br>
         <strong>4. Stalni princ</strong> (<em>El príncipe constante</em>, 1629.) — religijska drama. Portugalski princ mučenik.<br>
@@ -880,7 +880,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
     <div class="box-key">
       <div class="box-key-lbl">🔑 MODEL UVODA · tema: Život je san kao izraz vanitasa</div>
       <div class="box-key-txt">
-        <em>Pedro Calderón de la Barca, najveći dramatičar španjolskog Zlatnog vijeka (<b>Siglo de Oro</b>), 1635. godine napisao je filozofsku dramu „Život je san” (<em>La vida es sueno</em>) — djelo koje se danas smatra vrhuncem europskog baroka. Kroz priču o poljskom kraljeviću Sigismundu, zatočenom u kuli od rođenja zbog astrološkog proročanstva, Calderón dramatizira centralna pitanja 17. stoljeća: odnos sudbine i slobodne volje, prolaznost ljudskog života (vanitas), moralnu odgovornost u neizvjesnom svijetu. Drama, podijeljena u tri čina i pisana u stihu, kombinira baroknu metaforičku gustoću (<b>culteranismo</b>) s psihološkom dubinom renesansnog kazališta. <strong>U ovom ću eseju pokazati da Calderónova drama nije pesimistički traktat o ništavnosti života, već barokni filozofski odgovor na vanitas — pokazuje da upravo prolaznost obvezuje čovjeka na moralno djelovanje.</strong></em>
+        <em>Pedro Calderón de la Barca, najveći dramatičar španjolskog Zlatnog vijeka (<b>Siglo de Oro</b>), u 17. stoljeću napisao je filozofsku dramu „Život je san” (<em>La vida es sueño</em>) — djelo koje se danas smatra vrhuncem europskog baroka. Kroz priču o poljskom kraljeviću Sigismundu, zatočenom u kuli od rođenja zbog astrološkog proročanstva, Calderón dramatizira centralna pitanja 17. stoljeća: odnos sudbine i slobodne volje, prolaznost ljudskog života (vanitas), moralnu odgovornost u neizvjesnom svijetu. Drama, podijeljena u tri čina i pisana u stihu, kombinira baroknu metaforičku gustoću (<b>culteranismo</b>) s psihološkom dubinom renesansnog kazališta. <strong>U ovom ću eseju pokazati da Calderónova drama nije pesimistički traktat o ništavnosti života, već barokni filozofski odgovor na vanitas — pokazuje da upravo prolaznost obvezuje čovjeka na moralno djelovanje.</strong></em>
       </div>
     </div>
 
@@ -888,7 +888,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
       <div class="bt-title">📌 KAKO ADAPTIRATI MODEL UVODA</div>
       <div class="bt-txt">
         Struktura ostaje: <b>autor+djelo › kontekst › teza</b>. Mijenjaj:<br>
-        <b>(a) Autor+djelo</b> — Calderón, 1635., filozofska drama, 3 čina, Poljska, Sigismund<br>
+        <b>(a) Autor+djelo</b> — Calderón, 17. stoljeće, filozofska drama, 3 čina, Poljska, Sigismund<br>
         <b>(b) Kontekst</b> — barok, Siglo de Oro, vanitas, culteranismo, filozofska drama kao žanr<br>
         <b>(c) Teza</b> — adaptiraj prema pitanju. Ako pitaju o sudbini › Teza 2. Ako pitaju o odgoju › Teza 3. Ako pitaju o snu/javi › Teza 4. Ako pitaju o kontekstu › Teza 5.
       </div>
@@ -1814,7 +1814,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
 
     <div class="pro-gate" data-feature="checkpoint-tracking">
       <div class="cp-grid" id="cp-grid">
-      <div class="cp-item" onclick="cpToggle(this)"><div class="cp-box">?</div><div>Znam tko je napisao <b>Život je san</b> i kada (Calderón, 1635., filozofska drama u 3 čina)</div><span class="cp-hint">Calderón</span></div>
+      <div class="cp-item" onclick="cpToggle(this)"><div class="cp-box">?</div><div>Znam tko je napisao <b>Život je san</b> i kojemu razdoblju pripada (Calderón, španjolski barok)</div><span class="cp-hint">Calderón</span></div>
       <div class="cp-item" onclick="cpToggle(this)"><div class="cp-box">?</div><div>Mogu ispričati <b>radnju Života je san u 7 etapa</b> (kula › proročanstvo › dvor › monolog sna › pobuna › pobjeda › finale)</div><span class="cp-hint">Calderón</span></div>
       <div class="cp-item" onclick="cpToggle(this)"><div class="cp-box">?</div><div>Znam ključne likove — <b>Sigismund, Bazilije, Klotaldo, Rosaura, Astolfo</b> — i njihove uloge</div><span class="cp-hint">Calderón</span></div>
       <div class="cp-item" onclick="cpToggle(this)"><div class="cp-box">?</div><div>Razumijem <b>4 centralna sukoba</b> (sudbina/slobodna volja, san/java, odgoj/priroda, čast/ambicija)</div><span class="cp-hint">Calderón</span></div>
@@ -2984,10 +2984,10 @@ var DIAG_QUESTIONS = [
     topic: "Calderón — autor"
   },
   {
-    q: "Kada je napisana drama Život je san?",
-    opts: ["1605.", "1635.", "1668.", "1700."],
+    q: "U kojemu je stoljeću nastala drama Život je san?",
+    opts: ["U 16. stoljeću", "U 17. stoljeću", "U 18. stoljeću", "U 19. stoljeću"],
     correct: 1,
-    topic: "Život je san — 1635."
+    topic: "Život je san — španjolski barok"
   },
   {
     q: "Tko je glavni lik drame Život je san?",
@@ -3214,89 +3214,7 @@ function closeFeedbackModal(){
 }
 
 function submitFeedback(ev){
-  ev.preventDefault();
-  var msgEl = document.getElementById('fb-message');
-  var emailEl = document.getElementById('fb-email');
-  var btn = document.getElementById('fb-submit');
-  var fbMsg = document.getElementById('fb-msg');
-  var typeEl = document.querySelector('input[name="fb-type"]:checked');
-
-  var message = (msgEl && msgEl.value || '').trim();
-  var email = (emailEl && emailEl.value || '').trim().toLowerCase();
-  var feedbackType = (typeEl && typeEl.value) || 'general';
-
-  // Validacija
-  if(message.length < 3){
-    if(fbMsg){fbMsg.className='modal-msg show error'; fbMsg.textContent='✗ Poruka mora imati barem 3 znaka.'}
-    return false;
-  }
-  if(message.length > 5000){
-    if(fbMsg){fbMsg.className='modal-msg show error'; fbMsg.textContent='✗ Poruka ne smije biti duža od 5000 znakova.'}
-    return false;
-  }
-  if(email && !/^[a-z0-9._%+-]+@[a-z0-9.-]+\\.[a-z]{2,}$/i.test(email)){
-    if(fbMsg){fbMsg.className='modal-msg show error'; fbMsg.textContent='✗ E-mail adresa nije valjana (ostavi prazno ako ne želiš odgovor).'}
-    return false;
-  }
-
-  btn.disabled = true;
-  btn.textContent = 'Šaljem...';
-  if(fbMsg){fbMsg.className='modal-msg'}
-
-  var payload = {
-    p_message: message,
-    p_feedback_type: feedbackType,
-    p_email: email || null,
-    p_subject: CURRENT_CHAPTER.subject,
-    p_chapter_code: CURRENT_CHAPTER.code,
-    p_tab_index: lsLoad('mt.hrv.h04.tab', 0),
-    p_url: window.location.href,
-    p_viewport_width: window.innerWidth,
-    p_viewport_height: window.innerHeight
-  };
-
-  // Offline / placeholder mode — simulate success
-  if(SUPABASE_URL.indexOf('your-project') >= 0){
-    setTimeout(function(){
-      if(fbMsg){fbMsg.className='modal-msg show success'; fbMsg.textContent='✓ Hvala! Poruka primljena. (Offline način — nije stvarno poslano)'}
-      var form = document.getElementById('fb-form');
-      if(form) form.style.display = 'none';
-      track('feedback_submit', {type: feedbackType, offline: true}, 'engagement');
-      soundOk();
-      setTimeout(closeFeedbackModal, 2400);
-    }, 600);
-    return false;
-  }
-
-  fetch(SUPABASE_URL + '/rest/v1/rpc/submit_feedback', {
-    method: 'POST',
-    headers: {
-      'apikey': SUPABASE_ANON_KEY,
-      'Authorization': 'Bearer ' + SUPABASE_ANON_KEY,
-      'Content-Type': 'application/json'
-    },
-    body: JSON.stringify(payload)
-  }).then(function(r){return r.json()}).then(function(res){
-    if(res && res.success){
-      if(fbMsg){fbMsg.className='modal-msg show success'; fbMsg.textContent='✓ '+(res.message || 'Hvala! Primili smo tvoju poruku.')}
-      var form = document.getElementById('fb-form');
-      if(form) form.style.display = 'none';
-      track('feedback_submit', {type: feedbackType, has_email: !!email}, 'engagement');
-      soundOk();
-      setTimeout(closeFeedbackModal, 2400);
-    } else {
-      if(fbMsg){fbMsg.className='modal-msg show error'; fbMsg.textContent='✗ '+((res && res.message) || 'Nešto je pošlo krivo. Pokušaj ponovo ili pošalji e-mail direktno.')}
-      btn.disabled = false;
-      btn.textContent = 'Pošalji ›';
-      soundNg();
-    }
-  }).catch(function(){
-    if(fbMsg){fbMsg.className='modal-msg show error'; fbMsg.textContent='✗ Greška u mreži. Pošalji e-mail na maturirajgreske@gmail.com'}
-    btn.disabled = false;
-    btn.textContent = 'Pošalji ›';
-  });
-
-  return false;
+  return window.__mtPrijava(ev);
 }
 
 /* == LOCKED SIDEBAR LINK › OPEN MODAL == */
@@ -3567,7 +3485,7 @@ function detectTier(){
   /* Production: dohvati iz Supabase sessije (async, cachea rezultat) */
   /* Development: localStorage override za testing */
   var override = null;
-  try { override = localStorage.getItem('mt.user.tier'); } catch(e){}
+  override = window.__mtPlan;
   return override || 'free';
 }
 
@@ -3593,11 +3511,6 @@ function applyTier(){
   });
 }
 
-/* Pomoćno za testing iz konzole: setTier('standard') */
-function setTierLegacy(t){
-  try { localStorage.setItem('mt.user.tier', t); } catch(e){}
-  applyTier();
-}
 
 /* Init kaskada */
 if(document.readyState === 'loading'){
@@ -4249,7 +4162,7 @@ var FC_CARDS=[
   {cat:'STIL',term:'Culteranismo',def:'Stilski pravac španjolskog baroka (Góngora). Ukrašen, metaforičan stil. Calderón je pod utjecajem culteranisma — otuda metaforička gustoća njegovih monologa.'},
   {cat:'STIL',term:'Auto sacramental',def:'Španjolska religiozna drama-jednoaktovka za Corpus Christi. Alegorijski likovi. Calderón napisao ~80 autosa — najpoznatiji Veliki svjetski teatar.'},
   {cat:'STIL',term:'Comedia nueva',def:'„Nova komedija” — španjolska dramska forma koju je kodificirao Lope de Vega. 3 čina, stih (osmerac), miješa tragično i komično. Calderón usavršava.'},
-  {cat:'AUTOR',term:'Calderón de la Barca',def:'(1600.–1681.) Najveći španjolski barokni dramatičar, posljednji velikan Siglo de Oro. ~120 drama + ~80 autos. Glavno djelo: Život je san (1635., djelo za čitanje).'},
+  {cat:'AUTOR',term:'Calderón de la Barca',def:'(1600.–1681.) Najveći španjolski barokni dramatičar, posljednji velikan Siglo de Oro. ~120 drama + ~80 autos. Glavno djelo: Život je san (izdanje iz 1636., djelo za čitanje).'},
   {cat:'EPOHA',term:'Barok',def:'Stilska epoha 17. st. Raskošan, religiozan, patetičan. Centri: Španjolska, Italija, Engleska. Reakcija na renesansu i protureformacija.'},
   {cat:'EPOHA',term:'Klasicizam',def:'Stilska epoha 17.–18. st. Discipliniran, razumski, svjetovni. Centar: Francuska, dvor Luja XIV. Moliere, Racine, Corneille.'},
   {cat:'DRAMA',term:'Tri jedinstva',def:'Klasicistička pravila drame: jedinstvo mjesta, vremena (24h) i radnje (jedna priča). Strogo se poštuju u francuskoj tragediji; Calderónov barok ih labavo slijedi.'},
@@ -4358,7 +4271,7 @@ function initDrill(){
    MATCHING GAME — djelo › autor
    =========================================== */
 var MG_PAIRS=[
-  {l:'Život je san',r:'1635. · Calderón · filozofska drama'},
+  {l:'Život je san',r:'Calderón · filozofska drama'},
   {l:'Zalamejski sudac',r:'~1640. · Calderón · drama časti'},
   {l:'Veliki svjetski teatar',r:'~1635. · Calderón · auto sacramental'},
   {l:'Škrtac',r:'1668. · Moliere · komedija karaktera'},
@@ -4439,8 +4352,8 @@ function mgClick(el){
    KVIZ
    =========================================== */
 var QUIZ=[
-  {q:\`Tko je autor drame Život je san?\`,opts:[\`Lope de Vega\`,\`Pedro Calderón de la Barca\`,\`Miguel de Cervantes\`,\`Luis de Góngora\`],correct:1,exp:\`Pedro Calderón de la Barca (1600.–1681.) — najveći španjolski barokni dramatičar, posljednji velikan Siglo de Oro. Život je san (La vida es sueno) napisao je 1635. Napisao je ~120 drama i ~80 autos sacramentales.\`},
-  {q:\`Kada je napisana drama Život je san?\`,opts:[\`1605. godine\`,\`1635. godine\`,\`1668. godine\`,\`1677. godine\`],correct:1,exp:\`Život je san je napisan i praizveden 1635. godine u Madridu. Iste godine umire Lope de Vega, i Calderón preuzima mjesto glavnog dramatičara španjolskog kraljevskog dvora pod Filipom IV.\`},
+  {q:\`Tko je autor drame Život je san?\`,opts:[\`Lope de Vega\`,\`Pedro Calderón de la Barca\`,\`Miguel de Cervantes\`,\`Luis de Góngora\`],correct:1,exp:\`Pedro Calderón de la Barca (1600.–1681.) — najveći španjolski barokni dramatičar, posljednji velikan Siglo de Oro. Njegova drama Život je san (La vida es sueño) tiskana je 1636. u Zaragozi. Napisao je ~120 drama i ~80 autos sacramentales.\`},
+  {q:\`Koje je godine u Zaragozi tiskano izdanje drame Život je san?\`,opts:[\`1605.\`,\`1636.\`,\`1668.\`,\`1677.\`],correct:1,exp:\`Španjolska nacionalna knjižnica čuva izdanje drame tiskano 1636. u Zaragozi.\`},
   {q:\`Koja je književna vrsta drame Život je san?\`,opts:[\`Komedija karaktera u prozi\`,\`Klasicistička tragedija u aleksandrincu\`,\`Filozofska drama u 3 čina, u stihu\`,\`Epistolarni roman\`],correct:2,exp:\`Život je san je filozofska drama u 3 čina (jornadas), pisana u stihu. Dominira osmerac (romance), s povremenim sonetima u monolozima. Pripada španjolskoj baroknoj formi comedia nueva.\`},
   {q:\`Gdje se odvija radnja drame Život je san?\`,opts:[\`U Madridu\`,\`U alegorijskoj Poljskoj\`,\`U Parizu\`,\`U Veneciji\`],correct:1,exp:\`Radnja je smještena u imaginarnu, alegorijsku Poljsku. Kontrastna mjesta: kula-tamnica u šumi (priroda, zatočeništvo) i kraljevski dvor (civilizacija, moć). Poljska daleka od španjolskih cenzora, egzotična dovoljno da opravda neobične događaje.\`},
   {q:\`Tko je glavni lik drame Život je san?\`,opts:[\`Kralj Bazilije\`,\`Poljski kraljević Sigismund\`,\`Klotaldo\`,\`Astolfo\`],correct:1,exp:\`Sigismund (Segismundo) — poljski kraljević zatvoren u kuli od rođenja zbog proročanstva. Protagonist prolazi kroz 3 faze: zvijer (kula) › tiranin (dvor) › mudri vladar (pobjeda). Simbol čovjeka koji nadvladava sudbinu.\`},
@@ -4456,8 +4369,8 @@ var QUIZ=[
   {q:\`Kakav je Calderónov odnos prema sudbini u Životu je san?\`,opts:[\`Slavi determinizam — sve je suđeno\`,\`Afirmira slobodnu volju — čovjek nadvladava sudbinu moralnim izborom\`,\`Ignorira pitanje sudbine\`,\`Tvrdi da je sudbina Božja kazna\`],correct:1,exp:\`Drama afirmira slobodnu volju. Sigismund nadvladava proročanstvo kroz moralni izbor — bira milost umjesto osvete. Bazilijeva astrološka uvjerenja Calderón kritizira: sam kralj je kriv za tragediju, ne zvijezde.\`},
   {q:\`Što je culteranismo?\`,opts:[\`Prosvjetiteljski filozofski pokret\`,\`Stilski pravac španjolskog baroka — ukrašen, metaforičan stil (Góngora)\`,\`Religijska reforma\`,\`Vrsta klasicističke drame\`],correct:1,exp:\`Culteranismo — stilski pravac španjolskog baroka, začetnik Luis de Góngora. Ukrašen, metaforičan stil — kompleksna sintaksa, latinizmi, zasićenost metaforama. Calderón je pod njegovim utjecajem — otuda gustoća njegovih monologa.\`},
   {q:\`Tko je autor Škrtca?\`,opts:[\`Pedro Calderón de la Barca\`,\`Moliere (Jean-Baptiste Poquelin)\`,\`Jean Racine\`,\`Pierre Corneille\`],correct:1,exp:\`Moliere (Jean-Baptiste Poquelin, 1622.–1673.) — najveći francuski komediograf. Škrtca je napisao 1668. Glavni lik Harpagon postao je arhetip škrca u europskoj književnosti. Moliere pripada klasicizmu, Calderón baroku.\`},
-  {q:\`Što su „tri jedinstva” klasicističke drame?\`,opts:[\`Jedinstvo autora, glumca i publike\`,\`Jedinstvo mjesta, vremena i radnje\`,\`Jedinstvo tragedije, komedije i lirike\`,\`Jedinstvo scene, kostima i glazbe\`],correct:1,exp:\`Tri jedinstva: mjesto (jedna lokacija), vrijeme (24 sata), radnja (jedna priča). Aristotel govori samo o jedinstvu radnje — francuski klasicisti dodaju ostala dva. Calderónov barok ih ne slijedi strogo.\`},
-  {q:\`Tko je autor Izgubljenog raja?\`,opts:[\`John Donne\`,\`John Milton\`,\`Shakespeare\`,\`Calderón\`],correct:1,exp:\`John Milton (1608.–1674.) — engleski barokni pjesnik. Izgubljeni raj (Paradise Lost, 1667.) — ep u 12 knjiga, blank verse. Sotona kao kompleksan tragički heroj. Pad Adama i Eve. Engleski barok paralelan francuskom klasicizmu.\`},
+  {q:\`Što su „tri jedinstva” klasicističke drame?\`,opts:[\`Jedinstvo autora, glumca i publike\`,\`Jedinstvo mjesta, vremena i radnje\`,\`Jedinstvo tragedije, komedije i lirike\`,\`Jedinstvo scene, kostima i glazbe\`],correct:1,exp:\`Tri jedinstva: mjesto (jedna lokacija), vrijeme (24 sata), radnja (jedna priča). Aristotel razrađuje jedinstvo radnje i opisuje uobičajeno trajanje tragedije. Kasniji teoretičari oblikuju pravilo triju jedinstava. Calderónov barok ih ne slijedi strogo.\`},
+  {q:\`Tko je autor Izgubljenog raja?\`,opts:[\`John Donne\`,\`John Milton\`,\`Shakespeare\`,\`Calderón\`],correct:1,exp:\`John Milton (1608.–1674.) — engleski barokni pjesnik. Izgubljeni raj pisan je nerimovanim jampskim pentametrom. Prvo izdanje iz 1667. imalo je deset, a drugo iz 1674. dvanaest knjiga. Sotona kao kompleksan tragički heroj. Pad Adama i Eve. Engleski barok paralelan francuskom klasicizmu.\`},
   {q:\`Koja je razlika između baroka i klasicizma?\`,opts:[\`Barok je francuski, klasicizam je španjolski\`,\`Barok je raskošan i filozofski, klasicizam je discipliniran i razumski\`,\`Barok je drama, klasicizam je lirika\`,\`Nema razlike — to je isti pravac\`],correct:1,exp:\`Barok (Calderón, Milton, Góngora): raskošan, patetičan, filozofski, metaforama zasićen, preokupiran prolaznošću (vanitas). Klasicizam (Moliere, Racine, Corneille): discipliniran, razumski, svjetovni, slijedi antičke uzore. Dvije paralelne estetike 17. st.\`}
 ];
 var QUIZ_SHUFFLED=QUIZ.slice();
@@ -4850,7 +4763,7 @@ document.addEventListener('DOMContentLoaded',function(){
  * 
  * TODO:
  * - Tier provjera mora ići preko Supabase (auth.uid() › user_subscriptions tablica)
- * - Trenutno mock kroz localStorage 'mt.pro_mode' = 'free' | 'standard' | 'pro'
+ * - Plan dolazi iz računa (window.__mtPlan, postavlja racun.js)
  * - Dnevni limiti se moraju validirati na backendu
  * 
  * Verzija: 1.0
@@ -5022,7 +4935,6 @@ document.addEventListener('DOMContentLoaded',function(){
   // ================================================
   
   const STORAGE_KEYS = {
-    tier: 'mt.pro_mode',
     daily_usage: 'mt.daily_usage',
     weekly_usage: 'mt.weekly_usage',
   };
@@ -5037,7 +4949,7 @@ document.addEventListener('DOMContentLoaded',function(){
    */
   function getTier() {
     try {
-      const stored = localStorage.getItem(STORAGE_KEYS.tier);
+      const stored = window.__mtPlan;
       if (stored === 'pro' || stored === 'standard') return stored;
       return 'free';
     } catch (e) {
@@ -5048,33 +4960,11 @@ document.addEventListener('DOMContentLoaded',function(){
   /**
    * Postavlja tier (mock — produkcija ovo radi preko Supabase).
    */
-  function setTier(tier) {
-    if (!['free', 'standard', 'pro'].includes(tier)) {
-      console.error('[tier_helper] Invalid tier:', tier);
-      return false;
-    }
-    try {
-      if (tier === 'free') {
-        localStorage.removeItem(STORAGE_KEYS.tier);
-      } else {
-        localStorage.setItem(STORAGE_KEYS.tier, tier);
-      }
-      return true;
-    } catch (e) {
-      return false;
-    }
-  }
 
   /**
    * Toggle tier (free › standard › pro › free)
    * Koristi se u dev mode-u.
    */
-  function toggleTier() {
-    const current = getTier();
-    const next = current === 'free' ? 'standard' : (current === 'standard' ? 'pro' : 'free');
-    setTier(next);
-    return next;
-  }
 
   /**
    * Provjerava ima li korisnik feature.
@@ -5291,9 +5181,6 @@ document.addEventListener('DOMContentLoaded',function(){
         
         <div class="mt-paywall-footer">
           <a href="/pretplata" class="mt-paywall-link">Vidi sve tier opcije ›</a>
-          <span class="mt-paywall-divider">·</span>
-          <button type="button" class="mt-paywall-link mt-paywall-link-btn" onclick="MT.Tier.toggleTierDevMode()">📌 Dev: Toggle tier (trenutno: \${getTier().toUpperCase()})
-          </button>
         </div>
       </div>
     \`;
@@ -5313,20 +5200,10 @@ document.addEventListener('DOMContentLoaded',function(){
     }
   }
 
-  function subscribe(tier) {
-    // TODO: Stripe Checkout integration
-    alert(\`Info: Pretplata u izradi.\\n\\nUskoro: Stripe Checkout za \${tier === 'pro' ? 'Pro 19,99€' : 'Standard 9,99€'}/mj\\n\\n(Mock: postavljen tier na \${tier.toUpperCase()})\`);
-    setTier(tier);
-    closePaywall();
-    location.reload();
+  function subscribe() {
+    location.href = '/pretplata';
   }
 
-  function toggleTierDevMode() {
-    const next = toggleTier();
-    alert(\`Info: Dev mode — tier postavljen na: \${next.toUpperCase()}\`);
-    closePaywall();
-    location.reload();
-  }
 
   // ================================================
   // SIDEBAR TIER BADGE
@@ -5374,8 +5251,6 @@ document.addEventListener('DOMContentLoaded',function(){
   window.MT.Tier = {
     // Core
     getTier,
-    setTier,
-    toggleTier,
     getTierConfig,
     
     // Features
@@ -5392,7 +5267,6 @@ document.addEventListener('DOMContentLoaded',function(){
     showPaywall,
     closePaywall,
     subscribe,
-    toggleTierDevMode,
     
     // UI
     injectSidebarBadge,

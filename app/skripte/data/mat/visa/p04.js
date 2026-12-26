@@ -1,3 +1,5 @@
+import { napredakKviza } from './napredak'
+
 /**
  * Maturiraj.hr — Mat A · P04
  * Maturiraj.hr — Mat A · P04 · Jednadžbe i Nejednadžbe
@@ -667,7 +669,7 @@ const _bodyHTML = `<div class="shell">
 
 <nav class="sidebar" id="sidebar">
   <div class="sb-brand"><div class="sb-logo"><svg viewBox="0 0 14 14" fill="none"><path d="M2 7h10M7 2l5 5-5 5" stroke="#060910" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div><div class="sb-name">Maturiraj.hr</div><div class="sb-sub">MAT A razina</div></div></div>
-  <div class="sb-prog-wrap"><div class="sb-prog-label"><span>napredak</span><span id="prog-pct">0%</span></div><div class="sb-prog-track"><div class="sb-prog-bar" id="prog-bar" style="width:0%"></div></div></div>
+  <div class="sb-prog-wrap"><div class="sb-prog-label"><span>Svladano u kvizu</span><span id="prog-pct">0%</span></div><div class="sb-prog-track"><div class="sb-prog-bar" id="prog-bar" style="width:0%"></div></div></div>
   <button class="sb-item" onclick="backToList()" style="padding:7px 14px;border:none;border-bottom:1px solid var(--bd);font-size:11px;color:var(--t3);font-family:var(--mono);letter-spacing:.3px;background:transparent;cursor:pointer;width:100%;text-align:left">← Sva poglavlja</button>
   <div class="sb-lbl">// Uvod</div>
   <button class="sb-item" onclick="navigateChapter('p00a')" style="background:transparent;border:none;cursor:pointer;text-align:left;width:100%"><span class="sb-dot"></span>00A · Kako koristiti skripte</button>
@@ -2002,13 +2004,9 @@ function toggleSidebar(){var s=document.getElementById('sidebar');var o=document
 function closeSidebar(){document.getElementById('sidebar').classList.remove('mobile-open');document.getElementById('overlay').classList.remove('show');}
 
 /* ── TABS + PROGRESS ── */
-var tabProgress=[24,50,88];
 function sw(i){
   document.querySelectorAll('.tab').forEach(function(t,j){t.classList.toggle('on',j===i);});
   document.querySelectorAll('.layer').forEach(function(l,j){l.classList.toggle('on',j===i);});
-  var p=tabProgress[i];
-  document.getElementById('prog-bar').style.width=p+'%';
-  document.getElementById('prog-pct').textContent=p+'%';
   if(i===2&&!quizInited){quizInited=true;renderQuiz();}
   window.scrollTo({top:0,behavior:'smooth'});
   try{sessionStorage.setItem('p04_tab',i);}catch(e){}
@@ -2121,7 +2119,6 @@ function drill(el,chosen){
   document.getElementById('dr-sc').textContent=drOk+' / '+drTot;
   document.getElementById('dr-next').style.display='inline-flex';
   document.getElementById('dr-bar').style.width=((drIdx+1)/drData.length*100)+'%';
-  updateProgress();
 }
 function nextDrill(){
   drIdx=(drIdx+1)%drData.length;drDone=false;
@@ -2130,7 +2127,6 @@ function nextDrill(){
   document.getElementById('dr-fb').className='drill-fb';
   document.getElementById('dr-next').style.display='none';
   document.querySelectorAll('.drill-opt').forEach(function(o){o.classList.remove('ok','ng','dis');});
-  updateProgress();
 }
 var _drq=document.getElementById('dr-q');if(_drq)_drq.textContent=drData[0].q;
 
@@ -2198,7 +2194,6 @@ function icp(icpId,qId,el,ok,fbId){
     var retry=document.getElementById(icpId+'-retry');if(retry)retry.classList.add('show');
     var score=['q1','q2','q3'].filter(function(q){return icpAnswered[icpId+'_'+q]===true;}).length;
     var sc=document.getElementById(icpId+'-sc');if(sc)sc.textContent=score+' / 3';
-    updateProgress();
   }
 }
 function retryIcp(icpId){
@@ -2219,7 +2214,6 @@ function toggleCP(n){
   var done=Object.values(cpState).filter(Boolean).length;
   var txt=document.getElementById('cp-txt');if(txt)txt.textContent=done+' / 5 potvrđeno';
   var ready=document.getElementById('cp-ready');if(ready)ready.style.display=done>=5?'inline':'none';
-  updateProgress();
 }
 
 /* ── SHOW ANS ── */
@@ -2272,25 +2266,7 @@ function updateNcvvoLiveStats(){
 }
 
 /* ── UPDATE PROGRESS ── */
-function updateProgress(){
-  var drillPts=drTot>0?Math.min(Math.round(drOk/drTot*8),8):0;
-  var cpDone=Object.values(cpState).filter(Boolean).length;
-  var cpPts=Math.round(cpDone/5*8);
-  var icpPts=0;
-  ['icp1','icp2','icp3','icp4','icp5'].forEach(function(icp){
-    var done=['q1','q2','q3'].filter(function(q){return icpAnswered[icp+'_'+q]!==undefined;}).length;
-    icpPts+=Math.round(done/3*3);
-  });
-  var quizPts=Object.keys(answered).length>0?Math.round(correct/total*16):0;
-  tabProgress[1]=Math.min(24+drillPts+icpPts+cpPts,50);
-  tabProgress[2]=Math.min(24+drillPts+icpPts+cpPts+quizPts,100);
-  var curTab=document.querySelector('.tab.on');
-  var curIdx=curTab?Array.from(document.querySelectorAll('.tab')).indexOf(curTab):0;
-  var p=tabProgress[curIdx];
-  document.getElementById('prog-bar').style.width=p+'%';
-  document.getElementById('prog-pct').textContent=p+'%';
-  try{localStorage.setItem('maturiraj_p04_prog',p);}catch(e){}
-}
+
 
 /* ── SOUND ENGINE ── */
 var audioCtx=null;
@@ -2433,7 +2409,7 @@ function renderQuiz(){
 
 function qa(qid,idx,ok,eid){
   if(answered[qid]!==undefined)return;
-  answered[qid]=ok;
+  answered[qid]=ok;if(ok)svladanoUKvizu(qid);
   if(ok){correct++;soundCorrect();}else soundWrong();
   var qdata=ALL_QUESTIONS.find(function(q){return q.id===qid;});
   if(!qdata)return;
@@ -2460,10 +2436,7 @@ function qa(qid,idx,ok,eid){
     document.getElementById('slbl').textContent=pct>=80?'Izvrsno! Spreman si za P06 →':pct>=60?'Dobro! Ponovi slabe točke.':'Ponovi gradivo P04 prije nastavka.';
     if(s)s.classList.add('show');
     soundComplete();
-    tabProgress[2]=Math.min(24+Math.round(correct/total*76),100);
-    updateProgress();
   }
-  updateProgress();
 }
 
 function chkf(iid,fid,ans,key){
@@ -2478,21 +2451,7 @@ function chkf(iid,fid,ans,key){
 /* ── RESTORE TAB ── */
 (function(){try{var s=sessionStorage.getItem('p04_tab');if(s!==null){var i=parseInt(s);if(i>=0&&i<=2)sw(i);}}catch(e){}})();
 
-/* ── RESTORE PROGRESS (localStorage) ── */
-(function(){
-  try{
-    var saved=localStorage.getItem('maturiraj_p04_prog');
-    if(saved!==null){
-      var pct=parseInt(saved);
-      if(pct>0){
-        var bar=document.getElementById('prog-bar');
-        var lbl=document.getElementById('prog-pct');
-        if(bar)bar.style.width=pct+'%';
-        if(lbl)lbl.textContent=pct+'%';
-      }
-    }
-  }catch(e){}
-})();
+${napredakKviza('p04')}
 
 /* ── CONTEXTUAL FROM-BANNER ── */
 (function(){

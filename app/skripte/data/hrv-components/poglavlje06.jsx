@@ -267,7 +267,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
           <button type="button" class="diag-btn diag-btn-ghost" onclick="diagSkip()">Preskoči — odmah na sadržaj ↓</button>
         </div>
       </div>
-      <div class="diag-question" hidden>
+      <div class="diag-quiz diag-question">
         <div class="diag-q-head">
           <span class="diag-q-count">Pitanje <span id="diag-idx">1</span>/<span id="diag-total">5</span></span>
           <span class="diag-q-topic" id="diag-topic">—</span>
@@ -279,7 +279,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
         </div>
         <div class="diag-explain" id="diag-explain" hidden></div>
       </div>
-      <div class="diag-result" hidden>
+      <div class="diag-result">
         <div class="diag-res-header">
           <div class="diag-res-ico" id="diag-res-ico">📊</div>
           <div>
@@ -431,7 +431,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
             <tr><td><b>1798.</b></td><td>Wordsworth/Coleridge <em>Lyrical Ballads</em> — manifest engl. romantizma</td></tr>
             <tr><td><b>1799.–1837.</b></td><td>Puškin — „naše sve”</td></tr>
             <tr><td><b>1808.</b></td><td>Goethe <em>Faust I dio</em></td></tr>
-            <tr><td><b>1812.</b></td><td>Byron <em>Childe Haroldovo hodočašće</em> (I–II)</td></tr>
+            <tr><td><b>1812.</b></td><td>Byron, <em>Childe Haroldovo hodočašće</em> — objavljena prva dva pjevanja</td></tr>
             <tr><td><b>1820.</b></td><td>Puškin <em>Ruslan i Ljudmila</em> (prva velika poema)</td></tr>
             <tr><td><b>1823.–1831.</b></td><td><strong>Puškin <em>Evgenij Onjegin</em></strong> — fokus H06</td></tr>
             <tr><td><b>1824.</b></td><td>Byron umire u Grčkoj (37 godina)</td></tr>
@@ -4319,89 +4319,7 @@ function closeFeedbackModal(){
 }
 
 function submitFeedback(ev){
-  ev.preventDefault();
-  var msgEl = document.getElementById('fb-message');
-  var emailEl = document.getElementById('fb-email');
-  var btn = document.getElementById('fb-submit');
-  var fbMsg = document.getElementById('fb-msg');
-  var typeEl = document.querySelector('input[name="fb-type"]:checked');
-
-  var message = (msgEl && msgEl.value || '').trim();
-  var email = (emailEl && emailEl.value || '').trim().toLowerCase();
-  var feedbackType = (typeEl && typeEl.value) || 'general';
-
-  // Validacija
-  if(message.length < 3){
-    if(fbMsg){fbMsg.className='modal-msg show error'; fbMsg.textContent='✗ Poruka mora imati barem 3 znaka.'}
-    return false;
-  }
-  if(message.length > 5000){
-    if(fbMsg){fbMsg.className='modal-msg show error'; fbMsg.textContent='✗ Poruka ne smije biti duža od 5000 znakova.'}
-    return false;
-  }
-  if(email && !/^[a-z0-9._%+-]+@[a-z0-9.-]+\\.[a-z]{2,}$/i.test(email)){
-    if(fbMsg){fbMsg.className='modal-msg show error'; fbMsg.textContent='✗ E-mail adresa nije valjana (ostavi prazno ako ne želiš odgovor).'}
-    return false;
-  }
-
-  btn.disabled = true;
-  btn.textContent = 'Šaljem...';
-  if(fbMsg){fbMsg.className='modal-msg'}
-
-  var payload = {
-    p_message: message,
-    p_feedback_type: feedbackType,
-    p_email: email || null,
-    p_subject: CURRENT_CHAPTER.subject,
-    p_chapter_code: CURRENT_CHAPTER.code,
-    p_tab_index: lsLoad('mt.hrv.h06.tab', 0),
-    p_url: window.location.href,
-    p_viewport_width: window.innerWidth,
-    p_viewport_height: window.innerHeight
-  };
-
-  // Offline / placeholder mode — simulate success
-  if(SUPABASE_URL.indexOf('your-project') >= 0){
-    setTimeout(function(){
-      if(fbMsg){fbMsg.className='modal-msg show success'; fbMsg.textContent='✓ Hvala! Poruka primljena. (Offline način — nije stvarno poslano)'}
-      var form = document.getElementById('fb-form');
-      if(form) form.style.display = 'none';
-      track('feedback_submit', {type: feedbackType, offline: true}, 'engagement');
-      soundOk();
-      setTimeout(closeFeedbackModal, 2400);
-    }, 600);
-    return false;
-  }
-
-  fetch(SUPABASE_URL + '/rest/v1/rpc/submit_feedback', {
-    method: 'POST',
-    headers: {
-      'apikey': SUPABASE_ANON_KEY,
-      'Authorization': 'Bearer ' + SUPABASE_ANON_KEY,
-      'Content-Type': 'application/json'
-    },
-    body: JSON.stringify(payload)
-  }).then(function(r){return r.json()}).then(function(res){
-    if(res && res.success){
-      if(fbMsg){fbMsg.className='modal-msg show success'; fbMsg.textContent='✓ '+(res.message || 'Hvala! Primili smo tvoju poruku.')}
-      var form = document.getElementById('fb-form');
-      if(form) form.style.display = 'none';
-      track('feedback_submit', {type: feedbackType, has_email: !!email}, 'engagement');
-      soundOk();
-      setTimeout(closeFeedbackModal, 2400);
-    } else {
-      if(fbMsg){fbMsg.className='modal-msg show error'; fbMsg.textContent='✗ '+((res && res.message) || 'Nešto je pošlo krivo. Pokušaj ponovo ili pošalji e-mail direktno.')}
-      btn.disabled = false;
-      btn.textContent = 'Pošalji ›';
-      soundNg();
-    }
-  }).catch(function(){
-    if(fbMsg){fbMsg.className='modal-msg show error'; fbMsg.textContent='✗ Greška u mreži. Pošalji e-mail na maturirajgreske@gmail.com'}
-    btn.disabled = false;
-    btn.textContent = 'Pošalji ›';
-  });
-
-  return false;
+  return window.__mtPrijava(ev);
 }
 
 /* == LOCKED SIDEBAR LINK › OPEN MODAL == */
@@ -5008,7 +4926,7 @@ function detectTier(){
   /* Production: dohvati iz Supabase sessije (async, cachea rezultat) */
   /* Development: localStorage override za testing */
   var override = null;
-  try { override = localStorage.getItem('mt.user.tier'); } catch(e){}
+  override = window.__mtPlan;
   return override || 'free';
 }
 
@@ -5034,11 +4952,6 @@ function applyTier(){
   });
 }
 
-/* Pomoćno za testing iz konzole: setTier('standard') */
-function setTierLegacy(t){
-  try { localStorage.setItem('mt.user.tier', t); } catch(e){}
-  applyTier();
-}
 
 /* Init kaskada */
 if(document.readyState === 'loading'){
@@ -5537,7 +5450,7 @@ var QUIZ=[
   {q:\`Tko je bio glavni inspirativni uzor za mladog Puškina u romantičkoj fazi?\`,opts:[\`Johann Wolfgang von Goethe\`,\`Lord Byron\`,\`William Shakespeare\`,\`Voltaire\`],correct:1,exp:\`Lord Byron (1788.–1824.) — engleski romantičar, arhetip romantičarskog genija. Njegov utjecaj na Puškina (byronizam) je eksplicitan: Onjegin čak nosi portret Byrona u sobi. Puškin piše „Južne poeme” (1821.–1824.) kao puškinski odgovor na Byronovog Childe Harolda.\`},
   {q:\`Koje Puškinovo djelo slijedi nakon Evgenija Onjegina (1836.)?\`,opts:[\`Ruslan i Ljudmila\`,\`Boris Godunov\`,\`Kapetanova kći\`,\`Bahčisarajska fontana\`],correct:2,exp:\`Kapetanova kći (1836.) je Puškinov prvi pravi povijesni roman u prozi. Tema: Pugačovljev ustanak (1773.–1775.). Prelazak iz poezije u prozu — utjecaj Waltera Scotta. Pokazuje Puškinovu evoluciju iz romantizma prema realizmu.\`},
   {q:\`Kako Puškin sam umire?\`,opts:[\`Od tuberkuloze\`,\`U dvoboju s francuskim časnikom Dantesom, 1837.\`,\`Samoubojstvom\`,\`Prirodnom smrću u starosti\`],correct:1,exp:\`Puškin pogiba 10. veljače 1837. u dvoboju s francuskim časnikom Georgesom Dantesom. Dvoboj je branio čast svoje žene Natalije Gončarove, koju je Dantes zavodio. Tragička ironija: Puškin je u Onjeginu 14 godina ranije pisao o Lenskovu duelu — poginuo je sličnim načinom.\`},
-  {q:\`Koje je godine napisan Byronov Childe Haroldovo hodočašće?\`,opts:[\`1798.\`,\`1812. (I–II pjevanje)\`,\`1832.\`,\`1848.\`],correct:1,exp:\`Byronovo Childe Haroldovo hodočašće — I i II pjevanje objavljeni 1812., proslavljuju Byrona preko noći. III pjevanje 1816., IV pjevanje 1818. Djelo je centralno za byronizam i služi kao Onjeginov „zrcalni” model.\`},
+  {q:\`Koje su godine objavljena prva dva pjevanja Byronova Childe Haroldova hodočašća?\`,opts:[\`1798.\`,\`1812. (I. i II. pjevanje)\`,\`1832.\`,\`1848.\`],correct:1,exp:\`Byronovo Childe Haroldovo hodočašće — prva dva pjevanja objavljena su 1812., proslavljuju Byrona preko noći. III pjevanje 1816., IV pjevanje 1818. Djelo je centralno za byronizam i služi kao Onjeginov „zrcalni” model.\`},
   {q:\`Koje Goetheovo djelo pripada kasnoj romantičkoj fazi?\`,opts:[\`Patnje mladog Werthera\`,\`Götz von Berlichingen\`,\`Faust (I dio 1808., II dio 1832.)\`,\`Ifigenija na Tauridi\`],correct:2,exp:\`Faust je Goetheovo životno djelo — radio je na njemu 60 godina. Faust I (1808.) i Faust II (1832., posmrtno). Kozmička drama o čovjeku (Faust) koji prodaje dušu Mefistofelesu za spoznaju. Najvažnije djelo kasne Goetheove faze.\`},
   {q:\`Što je Lyrical Ballads (1798.)?\`,opts:[\`Byronova zbirka poezije\`,\`Manifest engleskog romantizma (Wordsworth i Coleridge)\`,\`Keatsova životna djela\`,\`Puškinova zbirka lirike\`],correct:1,exp:\`Lyrical Ballads (1798.) — zajednička zbirka Williama Wordswortha i Samuela Taylora Coleridgea. Manifest engleskog romantizma. U predgovoru 2. izdanju (1800.) Wordsworth definira: „poezija je spontani izljev moćnih osjećaja”. Wordsworth: priroda; Coleridge: natprirodno.\`},
   {q:\`Tko je autor Heroja našeg vremena (1840.)?\`,opts:[\`Aleksandar Puškin\`,\`Mihail Ljermontov\`,\`Nikolaj Gogolj\`,\`Fjodor Dostojevski\`],correct:1,exp:\`Mihail Ljermontov (1814.–1841.) — Puškinov nasljednik u ruskoj književnosti. Heroj našeg vremena (1840.) — njegov glavni roman. Protagonist Pečorin je drugi „suvišan čovjek” nakon Onjegina. Ljermontov također umire u dvoboju s 26 godina — tragična paralela Puškinu.\`},
@@ -5942,7 +5855,7 @@ document.addEventListener('DOMContentLoaded',function(){
  * 
  * TODO:
  * - Tier provjera mora ići preko Supabase (auth.uid() › user_subscriptions tablica)
- * - Trenutno mock kroz localStorage 'mt.pro_mode' = 'free' | 'standard' | 'pro'
+ * - Plan dolazi iz računa (window.__mtPlan, postavlja racun.js)
  * - Dnevni limiti se moraju validirati na backendu
  * 
  * Verzija: 1.0
@@ -6114,7 +6027,6 @@ document.addEventListener('DOMContentLoaded',function(){
   // ================================================
   
   const STORAGE_KEYS = {
-    tier: 'mt.pro_mode',
     daily_usage: 'mt.daily_usage',
     weekly_usage: 'mt.weekly_usage',
   };
@@ -6129,7 +6041,7 @@ document.addEventListener('DOMContentLoaded',function(){
    */
   function getTier() {
     try {
-      const stored = localStorage.getItem(STORAGE_KEYS.tier);
+      const stored = window.__mtPlan;
       if (stored === 'pro' || stored === 'standard') return stored;
       return 'free';
     } catch (e) {
@@ -6140,33 +6052,11 @@ document.addEventListener('DOMContentLoaded',function(){
   /**
    * Postavlja tier (mock — produkcija ovo radi preko Supabase).
    */
-  function setTier(tier) {
-    if (!['free', 'standard', 'pro'].includes(tier)) {
-      console.error('[tier_helper] Invalid tier:', tier);
-      return false;
-    }
-    try {
-      if (tier === 'free') {
-        localStorage.removeItem(STORAGE_KEYS.tier);
-      } else {
-        localStorage.setItem(STORAGE_KEYS.tier, tier);
-      }
-      return true;
-    } catch (e) {
-      return false;
-    }
-  }
 
   /**
    * Toggle tier (free › standard › pro › free)
    * Koristi se u dev mode-u.
    */
-  function toggleTier() {
-    const current = getTier();
-    const next = current === 'free' ? 'standard' : (current === 'standard' ? 'pro' : 'free');
-    setTier(next);
-    return next;
-  }
 
   /**
    * Provjerava ima li korisnik feature.
@@ -6383,9 +6273,6 @@ document.addEventListener('DOMContentLoaded',function(){
         
         <div class="mt-paywall-footer">
           <a href="/pretplata" class="mt-paywall-link">Vidi sve tier opcije ›</a>
-          <span class="mt-paywall-divider">·</span>
-          <button type="button" class="mt-paywall-link mt-paywall-link-btn" onclick="MT.Tier.toggleTierDevMode()">📌 Dev: Toggle tier (trenutno: \${getTier().toUpperCase()})
-          </button>
         </div>
       </div>
     \`;
@@ -6405,20 +6292,10 @@ document.addEventListener('DOMContentLoaded',function(){
     }
   }
 
-  function subscribe(tier) {
-    // TODO: Stripe Checkout integration
-    alert(\`Info: Pretplata u izradi.\\n\\nUskoro: Stripe Checkout za \${tier === 'pro' ? 'Pro 19,99€' : 'Standard 9,99€'}/mj\\n\\n(Mock: postavljen tier na \${tier.toUpperCase()})\`);
-    setTier(tier);
-    closePaywall();
-    location.reload();
+  function subscribe() {
+    location.href = '/pretplata';
   }
 
-  function toggleTierDevMode() {
-    const next = toggleTier();
-    alert(\`Info: Dev mode — tier postavljen na: \${next.toUpperCase()}\`);
-    closePaywall();
-    location.reload();
-  }
 
   // ================================================
   // SIDEBAR TIER BADGE
@@ -6466,8 +6343,6 @@ document.addEventListener('DOMContentLoaded',function(){
   window.MT.Tier = {
     // Core
     getTier,
-    setTier,
-    toggleTier,
     getTierConfig,
     
     // Features
@@ -6484,7 +6359,6 @@ document.addEventListener('DOMContentLoaded',function(){
     showPaywall,
     closePaywall,
     subscribe,
-    toggleTierDevMode,
     
     // UI
     injectSidebarBadge,

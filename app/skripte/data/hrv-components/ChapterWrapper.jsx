@@ -10,7 +10,9 @@
  */
 'use client';
 
-import { useEffect, useRef } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
+import { useAuth } from '@/lib/hooks/useAuth';
+import { postaviPlan, posaljiPrijavu } from './racun';
 
 // ── Paywall CSS (injected once globally) ──────────────────────────────────────
 const PAYWALL_CSS = `.mt-paywall-overlay{position:fixed;inset:0;background:rgba(0,0,0,.88);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);z-index:99999;display:flex;align-items:center;justify-content:center;padding:20px;animation:mt-fade-in .2s ease}@keyframes mt-fade-in{from{opacity:0}to{opacity:1}}.mt-paywall-modal{position:relative;background:#161616;border:1px solid #2a2a2a;border-radius:20px;max-width:920px;width:100%;max-height:90vh;overflow-y:auto;box-shadow:0 24px 100px rgba(0,0,0,.7);padding:36px 32px;animation:mt-slide-up .3s cubic-bezier(.16,1,.3,1)}@keyframes mt-slide-up{from{transform:translateY(24px);opacity:0}to{transform:translateY(0);opacity:1}}.mt-paywall-close{position:absolute;top:16px;right:16px;width:36px;height:36px;border-radius:50%;background:rgba(255,255,255,.04);border:1px solid #333;color:#666;font-size:22px;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:all .15s ease;line-height:1}.mt-paywall-close:hover{background:rgba(255,255,255,.1);color:#fff;border-color:#555}.mt-paywall-header{text-align:center;margin-bottom:32px;padding-bottom:24px;border-bottom:1px solid #252525}.mt-paywall-icon{font-size:52px;margin-bottom:10px;filter:drop-shadow(0 0 16px rgba(75,123,255,.4))}.mt-paywall-title{font-size:24px;font-weight:800;color:#fff;margin-bottom:8px;letter-spacing:-.02em}.mt-paywall-subtitle{font-size:14px;color:#888;line-height:1.6;max-width:520px;margin:0 auto}.mt-paywall-tiers{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px;margin-bottom:24px}.mt-paywall-tier{position:relative;padding:26px 24px;background:#1c1c1c;border:1.5px solid #2e2e2e;border-radius:16px;transition:all .2s ease}.mt-paywall-tier:hover{transform:translateY(-3px)}.mt-paywall-tier-standard{border-color:#3d2010}.mt-paywall-tier-standard:hover{box-shadow:0 8px 32px rgba(255,107,43,.15)}.mt-paywall-tier-pro{border-color:#1a2040}.mt-paywall-tier-pro:hover{box-shadow:0 8px 32px rgba(75,123,255,.15)}.mt-paywall-tier-standard.mt-paywall-tier-recommended{border-color:#ff6b2b;background:linear-gradient(160deg,rgba(255,107,43,.08) 0%,#1c1c1c 60%);box-shadow:0 0 0 3px rgba(255,107,43,.12),0 8px 40px rgba(255,107,43,.12)}.mt-paywall-tier-pro.mt-paywall-tier-recommended{border-color:#4b7bff;background:linear-gradient(160deg,rgba(75,123,255,.1) 0%,#1c1c1c 60%);box-shadow:0 0 0 3px rgba(75,123,255,.15),0 8px 40px rgba(75,123,255,.15)}.mt-paywall-badge{position:absolute;top:-11px;left:50%;transform:translateX(-50%);padding:4px 14px;border-radius:99px;font-size:10px;font-weight:800;letter-spacing:1.4px;text-transform:uppercase;white-space:nowrap}.mt-paywall-tier-standard .mt-paywall-badge{background:linear-gradient(90deg,#e55a1f,#ff6b2b);color:#fff;box-shadow:0 2px 12px rgba(255,107,43,.45)}.mt-paywall-tier-pro .mt-paywall-badge{background:linear-gradient(90deg,#3a67e8,#4b7bff);color:#fff;box-shadow:0 2px 12px rgba(75,123,255,.45)}.mt-paywall-tier-name{font-size:20px;font-weight:800;margin-bottom:6px}.mt-paywall-tier-standard .mt-paywall-tier-name{color:#ff6b2b;text-shadow:0 0 20px rgba(255,107,43,.3)}.mt-paywall-tier-pro .mt-paywall-tier-name{color:#4b7bff;text-shadow:0 0 20px rgba(75,123,255,.3)}.mt-paywall-tier-price{font-size:34px;font-weight:800;color:#fff;margin-bottom:16px;line-height:1}.mt-paywall-tier-price span{font-size:14px;color:#555;font-weight:400;margin-left:4px}.mt-paywall-tier-features{list-style:none;margin:0 0 20px;padding:0;font-size:13px;line-height:1;color:#999}.mt-paywall-tier-features li{padding:6px 0;border-bottom:1px solid #222;display:flex;gap:8px;align-items:flex-start}.mt-paywall-tier-features li:last-child{border-bottom:none}.mt-paywall-tier-features li strong{color:#ddd}.mt-paywall-cta{width:100%;padding:13px 20px;border:none;border-radius:11px;font-size:15px;font-weight:700;cursor:pointer;transition:all .18s ease;letter-spacing:.2px}.mt-paywall-tier-standard .mt-paywall-cta{background:linear-gradient(135deg,#e55a1f,#ff6b2b);color:#fff;box-shadow:0 4px 20px rgba(255,107,43,.25)}.mt-paywall-tier-standard .mt-paywall-cta:hover{box-shadow:0 6px 28px rgba(255,107,43,.45);transform:translateY(-1px)}.mt-paywall-tier-pro .mt-paywall-cta{background:linear-gradient(135deg,#3a67e8,#4b7bff);color:#fff;box-shadow:0 4px 20px rgba(75,123,255,.25)}.mt-paywall-tier-pro .mt-paywall-cta:hover{box-shadow:0 6px 28px rgba(75,123,255,.45);transform:translateY(-1px)}.mt-paywall-footer{text-align:center;font-size:12px;color:#555;padding-top:20px;border-top:1px solid #222}.mt-paywall-link{color:#4b7bff;text-decoration:none;font-size:11px;letter-spacing:.5px;transition:color .15s}.mt-paywall-link:hover{color:#ff6b2b}@media(max-width:720px){.mt-paywall-modal{padding:24px 18px;border-radius:16px}.mt-paywall-tiers{grid-template-columns:1fr}}`;
@@ -268,7 +270,7 @@ function buildHrvConsistencyPatch(chapterId) {
 
   function _isPaidTier(){
     try{
-      var tier = localStorage.getItem('mt.user.tier') || localStorage.getItem('mt.tier') || 'free';
+      var tier = window.__mtPlan || 'free';
       if(tier === 'standard' || tier === 'pro') return true;
       if(tier === 'free') return false;
       if(typeof qzIsPaid === 'function') return !!qzIsPaid();
@@ -370,7 +372,7 @@ function buildHrvConsistencyPatch(chapterId) {
     }
 
     var tags = _ensureScaffoldNode('.tags',
-      '<span class="pill p-br">' + QUIZ_STD.length + ' pitanja</span>' +
+      '<span class="pill p-br">' + quizSize + ' pitanja</span>' +
       '<span class="pill p-go">višestruki izbor</span>' +
       '<span class="pill p-r">bez limita vremena</span>'
     );
@@ -425,14 +427,33 @@ function buildHrvConsistencyPatch(chapterId) {
       var n = _normalizeQuizRow(src[i]);
       if(n && n.q && Array.isArray(n.opts)) out.push(n);
     }
-    var lim = 0;
-    if(typeof QZ_TOTAL !== 'undefined' && Number(QZ_TOTAL) > 0) lim = Number(QZ_TOTAL);
-    else if(chapterNum >= 11 && chapterNum <= 16) lim = 20;
-    if(lim > 0 && out.length > lim) out = out.slice(0, lim);
     return out;
   }
 
   var QUIZ_STD = _resolveQuizData();
+  var quizSize = QUIZ_STD.length;
+  if(typeof QZ_TOTAL !== 'undefined' && Number(QZ_TOTAL) > 0) quizSize = Math.min(quizSize, Number(QZ_TOTAL));
+  else if(chapterNum >= 11 && chapterNum <= 16) quizSize = Math.min(quizSize, 20);
+
+  function shuffleQuiz(rows){
+    var result = rows.slice();
+    for(var i=result.length-1;i>0;i--){
+      var j=Math.floor(Math.random()*(i+1));
+      var tmp=result[i]; result[i]=result[j]; result[j]=tmp;
+    }
+    return result;
+  }
+
+  function quizRound(){
+    return shuffleQuiz(QUIZ_STD).slice(0, quizSize).map(function(item){
+      var indices=shuffleQuiz(item.opts.map(function(_, i){return i;}));
+      var copy=Object.assign({},item);
+      copy.opts=indices.map(function(i){return item.opts[i];});
+      copy.correct=indices.indexOf(item.correct);
+      return copy;
+    });
+  }
+
   var qzState = {idx:0, score:0, answered:[], shuffled:[], started:false};
 
   function _playQuizSound(kind){
@@ -463,7 +484,7 @@ function buildHrvConsistencyPatch(chapterId) {
     root.innerHTML =
       '<div class="qz-start">' +
         '<div class="qz-start-ico">🧠</div>' +
-        '<h3>' + QUIZ_STD.length + ' pitanja · bez vremena</h3>' +
+        '<h3>' + quizSize + ' pitanja · bez vremena</h3>' +
         '<p>Pitanja pokrivaju cijelo poglavlje. Klikni "Započni kviz" i prođi sva pitanja.</p>' +
         '<button class="fcb primary" onclick="qzStart()">Započni kviz →</button>' +
       '</div>';
@@ -473,11 +494,7 @@ function buildHrvConsistencyPatch(chapterId) {
 
   function qzStart(){
     if(!QUIZ_STD.length) return;
-    qzState = {idx:0, score:0, answered:[], shuffled:QUIZ_STD.slice(), started:true};
-    for(var i=qzState.shuffled.length-1;i>0;i--){
-      var j=Math.floor(Math.random()*(i+1));
-      var t=qzState.shuffled[i]; qzState.shuffled[i]=qzState.shuffled[j]; qzState.shuffled[j]=t;
-    }
+    qzState = {idx:0, score:0, answered:[], shuffled:quizRound(), started:true};
     if(typeof track === 'function'){
       try{ track('quiz_start', {total_questions: qzState.shuffled.length}, 'engagement'); } catch(e){}
     }
@@ -524,7 +541,7 @@ function buildHrvConsistencyPatch(chapterId) {
   }
 
   function qzAnswer(sel){
-    if(!qzState.started) return;
+    if(!qzState.started || qzState.answered.length !== qzState.idx) return;
     var q = qzState.shuffled[qzState.idx];
     if(!q) return;
     var ok = sel === q.correct;
@@ -602,7 +619,7 @@ function buildHrvConsistencyPatch(chapterId) {
   }
 
   function qzShare(pct,score){
-    var text = 'Prošao/la sam kviz — ' + score + '/' + QUIZ_STD.length + ' (' + pct + '%)';
+    var text = 'Prošao/la sam kviz — ' + score + '/' + quizSize + ' (' + pct + '%)';
     if(navigator.share){
       navigator.share({title:'Maturiraj.hr · Kviz', text:text, url:window.location.href}).catch(function(){});
       return;
@@ -1952,7 +1969,7 @@ function buildHrvConsistencyPatch(chapterId) {
 }
 
 function getLocalTier() {
-  try { return localStorage.getItem('mt.tier') || localStorage.getItem('mt.user.tier') || 'free'; } catch { return 'free'; }
+  return window.__mtPlan || 'free';
 }
 
 function closeHrvPaywall() {
@@ -2202,6 +2219,11 @@ function applySkriptaEmbed() {
 export default function ChapterWrapper({ chapterId, bodyHtml, stylesCss, scriptsJs }) {
   const scriptsExecutedRef = useRef(false);
   const wrapRef = useRef(null);
+  const { userTier, planResolved, planError } = useAuth();
+  // React 19 ponovno upisuje HTML kad dobije novi objekt, čak i s istim tekstom. To bi pri svakoj
+  // promjeni plana izbrisalo stanje poglavlja (otvorenu karticu, kviz), pa objekti moraju ostati isti.
+  const stil = useMemo(() => ({ __html: stylesCss || '' }), [stylesCss]);
+  const sadrzaj = useMemo(() => ({ __html: bodyHtml }), [bodyHtml]);
   const gameModeChapter = String(chapterId || '').toLowerCase();
   const hasChapterBoost = ['h17','h18','h19','h20','h21','h22','h25','h26'].includes(gameModeChapter);
 
@@ -2211,10 +2233,24 @@ export default function ChapterWrapper({ chapterId, bodyHtml, stylesCss, scripts
   // nestiliziranog sadržaja (FOUC). Renderiranjem <style> u JSX-u stil je u
   // SSR HTML-u već na prvom paintu, pa FOUC-a nema.
 
+  // Plan dolazi iz računa. Dok nije poznat ili provjera ne uspije, vrijedi besplatni.
+  useEffect(() => {
+    postaviPlan(planResolved && !planError ? userTier : 'free');
+  }, [userTier, planResolved, planError]);
+
+  // Poglavlje zaključava sadržaj pri pokretanju, pa kratko čeka da plan bude poznat.
+  const [istek, setIstek] = useState(false);
+  useEffect(() => {
+    const t = setTimeout(() => setIstek(true), 2500);
+    return () => clearTimeout(t);
+  }, []);
+  const spremno = planResolved || istek;
+
   // ── SCRIPTS_JS ───────────────────────────────────────────────────────────
   useEffect(() => {
-    if (!scriptsExecutedRef.current && scriptsJs) {
+    if (spremno && !scriptsExecutedRef.current && scriptsJs) {
       try {
+        window.__mtPrijava = (ev) => posaljiPrijavu(ev, chapterId);
         const scriptEl = document.createElement('script');
         // Auto-expose chapter-declared function names so inline onclick/oninput
         // handlers in BODY_HTML can call them from window scope.
@@ -2294,7 +2330,7 @@ if(document.readyState!=='loading'){document.dispatchEvent(new Event('DOMContent
     return () => {
       scriptsExecutedRef.current = false;
     };
-  }, []);
+  }, [spremno]);
 
   // ── Paywall gating — runs independently of SCRIPTS_JS ────────────────────
   useEffect(() => {
@@ -2346,7 +2382,7 @@ if(document.readyState!=='loading'){document.dispatchEvent(new Event('DOMContent
   return (
     <>
       {/* Stilovi poglavlja — SSR-ani da nema FOUC-a (vidi gornji komentar). */}
-      <style dangerouslySetInnerHTML={{ __html: stylesCss || '' }} />
+      <style dangerouslySetInnerHTML={stil} />
       {/^h(0[1-9]|1\d|2[0-8])$/.test(gameModeChapter) && <div style={{textAlign:'center',padding:'12px 8px'}}>
         <a href={'/skripte/hrv/' + gameModeChapter + '/vjezbe'} style={{display:'inline-block',background:'#301b14',color:'#efbd76',padding:'12px 18px',borderRadius:12}}>
           Vježbe s rješenjima →
@@ -2363,7 +2399,7 @@ if(document.readyState!=='loading'){document.dispatchEvent(new Event('DOMContent
       <div
         ref={wrapRef}
         suppressHydrationWarning
-        dangerouslySetInnerHTML={{ __html: bodyHtml }}
+        dangerouslySetInnerHTML={sadrzaj}
       />
     </>
   );

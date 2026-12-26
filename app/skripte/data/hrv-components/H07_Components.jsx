@@ -191,7 +191,7 @@ export function AuthorCardDostojevski({context='l0'}) {
               <div>
                 <div className="ac7-work-title">Zločin i kazna</div>
                 <div className="ac7-work-meta">1866. · PSIHOLOŠKI ROMAN · 6 DIJELOVA + EPILOG</div>
-                <div className="ac7-work-desc">Raskoljnikov, teorija nadčovjeka, Sonja, Porfirije. <strong>Obvezatno čitanje 2027.</strong></div>
+                <div className="ac7-work-desc">Raskoljnikov, podjela na obične i neobične ljude, Sonja, Porfirije. <strong>Obvezatno čitanje 2027.</strong></div>
               </div>
             </div>
             <div className="ac7-work">
@@ -365,8 +365,8 @@ export function AuthorCardOstaliRealisti() {
 ============================================================ */
 const POP_DOST = [
   {film:'🎬 The Joker (2019.)',               title:'= suvremeni Raskoljnikov',          source:'Arthur Fleck = anonimni neuspješnik koji razvija teoriju o sebi kao nadčovjeku i prelazi crtu. Joaquin Phoenix. Direktna Dostojevskijeva linija: teorija → zločin → duhovna kriza.'},
-  {film:'🎬 Crime and Punishment (TV, 2024.)', title:'Moderna adaptacija — BBC',          source:'Postavljeno u suvremenu Englesku. Jack Thorne adaptacija dokazuje da je teorija nadčovjeka apsolutno aktualna u doba influencera i „superiornijih" pojedinaca.'},
-  {film:'📚 Nietzsche — Übermensch (1883.)',   title:'Dostojevski anticipira Nietzschea', source:'Raskoljnikov razvija teoriju nadčovjeka 17 godina PRIJE Nietzscheovog Zaratustre. Dostojevski je bio svjestan opasnosti te ideje — Nietzsche ju je slavio. Dostojevski je Nietzsche koji se kaje.'},
+  {film:'🎬 Crime and Punishment (TV, 2024.)', title:'Moderna adaptacija — BBC',          source:'Postavljeno u suvremenu Englesku. Jack Thorne adaptacija dokazuje da je podjela na obične i neobične ljude apsolutno aktualna u doba influencera i „superiornijih" pojedinaca.'},
+  {film:'📚 Nietzsche — Übermensch (1883.)',   title:'Raskoljnikov i Nietzsche za usporedbu', source:'Raskoljnikov se pita može li pojedinac radi nove ideje prijeći preko prepreke. Kasniji Nietzscheov pojam nadčovjeka otvara pitanje stvaranja vrijednosti.'},
   {film:'🧠 Freud čita Dostojevskog',          title:'Psihoanaliza i Braća Karamazovi',  source:'Freud: „Braća Karamazovi su najveći roman ikad napisan." Freud čita Dostojevskog kao predanalitički opis id-a, ega i superega. Raskoljnikov = id koji pobjeđuje superego i strada.'},
   {film:'📖 Kafka, Camus, Sartre',             title:'Svi polaze od Dostojevskog',       source:'Kafka (H08) = apsurd bez Boga. Camus = Stranac kao Raskoljnikov bez grižnje. Sartre = egzistencijalizam slobodne volje. Sva moderna europska literatura 20. st. počinje s Dostojevskim.'},
   {film:'🇭🇷 „Dostojevski u HR lektiri"',      title:'Zašto je na maturi 2027',         source:'NCVVO: Zločin i kazna je obvezatno djelo jer „psihološkim realizmom propituje temeljne moralne dileme koje su relevantne za svakog čovjeka." To je jedini roman na HR maturi koji Freud citira.'},
@@ -446,7 +446,7 @@ const KOMPOZICIJA = [
    esej:'Raskoljnikov u groznici. Svi razgovori s policijom su za njega ispitivanja. Marmeladov umire pregažen konjima — Raskoljnikov daje mu novac. Susreće Sonju. Razumihin ga čuva. Dostojevski = majstor prikazivanja paranoičnog stanja. Za esej o psihološkom realizmu.'},
   {br:'III',   naslov:'Intelektualna igra s Porfirijem', tag:'MAČKA I MIŠ',
    citat:'Porfirije citira Raskoljnikovljev članak — Raskoljnikov zna da zna.',
-   esej:'Dolaze majka i Dunja. Drugi susret s Porfirijem — Porfirije citira teoriju nadčovjeka iz članka. Igra mačke i miša počinje: obojica znaju, ali Raskoljnikov nema dokaznog materijala koji bi ga ulovio. Za esej — Porfirije kao intelektualni dvojnik Raskoljnikova.'},
+   esej:'Dolaze majka i Dunja. Drugi susret s Porfirijem — Porfirije raspravlja o podjeli na obične i neobične ljude iz članka. Igra mačke i miša počinje: obojica znaju, ali Raskoljnikov nema dokaznog materijala koji bi ga ulovio. Za esej — Porfirije kao intelektualni dvojnik Raskoljnikova.'},
   {br:'IV',    naslov:'Sonja čita Lazara',         tag:'PREKRETNICA',
    citat:'„Čita mu o uskrsnuću Lazara — i Raskoljnikov sluša kao da mu se čita sudbina."',
    esej:'Raskoljnikov ide Sonji. Ona mu čita evanđelje — uskrsnuće Lazara. Scena prekretnica: Raskoljnikov spušta obranu, sluša. Treći susret s Porfirijem — Porfirije savjetuje dobrovoljnu predaju. Za esej: Sonja kao duhovni vodič, Biblija kao jedina literatura koja može promijeniti Raskoljnikova.'},
@@ -543,17 +543,17 @@ export function SVGLikoviZlocin() {
 }
 
 /* ============================================================
-   [11] SVG — Teorija nadčovjeka vizualizacija
+   [11] SVG — Obični i neobični ljudi vizualizacija
 ============================================================ */
 export function SVGNadcovjek() {
   return (
     <>
       <style>{CSS_WRAP7}</style>
       <div className="wr7" style={{marginBottom:20}}>
-        <div className="wr7-lbl">RASKOLJNIKOVLJEVA TEORIJA NADČOVJEKA — I NJEZIN KRAH</div>
+        <div className="wr7-lbl">RASKOLJNIKOVLJEVA PODJELA NA OBIČNE I NEOBIČNE LJUDE — I NJEZIN KRAH</div>
         <svg viewBox="0 0 660 260" xmlns="http://www.w3.org/2000/svg"
           style={{maxWidth:'100%',height:'auto',display:'block'}}
-          role="img" aria-label="Raskoljnikovljeva hijerarhija nadčovjeka">
+          role="img" aria-label="Raskoljnikovljeva podjela na obične i neobične ljude">
           <defs>
             <marker id="arr-h07" markerWidth="6" markerHeight="6" refX="3" refY="3" orient="auto">
               <path d="M0,0 L6,3 L0,6 Z" fill="rgba(255,255,255,.3)"/>
@@ -678,11 +678,11 @@ export function SVGRaskoljnikovArc() {
 const KLJUCNE_H07 = [
   {br:'I/7',    naslov:'Ubojstvo Alijone i Lizavete',          tag:'ZLOČIN',
    citat:'„Ubija lihvaricu jednim udarcem. Zatim ulazi Lizaveta — nevin svjedok. Ubija i nju. Raskoljnikov bježi."',
-   esej:'Ubojstvo nije hladnokrvno — Raskoljnikov je u panici. Lizaveta je slučajna žrtva koja ruši utilitarni argument (ubio je nevinog). Novac koji je uzeo — nikad ne iskoristi. Za esej: ubojstvo dokazuje da teorija nadčovjeka ne funkcionira od prvog trena.'},
+   esej:'Ubojstvo nije hladnokrvno — Raskoljnikov je u panici. Lizaveta je slučajna žrtva koja ruši utilitarni argument (ubio je nevinog). Novac koji je uzeo — nikad ne iskoristi. Za esej: ubojstvo dokazuje da podjela na obične i neobične ljude ne funkcionira od prvog trena.'},
   {br:'II/6',   naslov:'Marmeladov umire — Raskoljnikov daje novac', tag:'KONTRADIKCIJA',
    citat:'„Raskoljnikov daje sve novce Katerini Ivanovnoj. Novce koje je ukrao."',
    esej:'Odmah po ubojstvu — Raskoljnikov djeluje humano. Kontradikcija: „nadčovjek" koji je ubio radi teorije — daje ukradeni novac siromašnoj obitelji. Za esej: Raskoljnikovljeva teorija nikad nije bila dosledna. On je uvijek imao dušu.'},
-  {br:'III/5',  naslov:'Porfirije citira teoriju nadčovjeka',  tag:'IGRA MAČKE I MIŠA',
+  {br:'III/5',  naslov:'Porfirije raspravlja o podjeli na obične i neobične ljude',  tag:'IGRA MAČKE I MIŠA',
    citat:'„Čitao sam Vaš članak. Zanimljiv. Dakle — vi dijelite ljude na obične i neobične?"',
    esej:'Porfirije citira Raskoljnikovljev članak direktno. Raskoljnikov zna da zna — ali nema dokaz. Intelektualni dvoboj počinje: tko je pametniji, tko će prvije pući. Za esej o psihološkom realizmu: dijalog je jedino oružje oba lika.'},
   {br:'IV/4',   naslov:'Sonja čita Uskrsnuće Lazara',          tag:'PREKRETNICA',
@@ -774,15 +774,15 @@ export function UsporedbaRaskoljnikovOnjegin() {
 ============================================================ */
 const ESEJ_TEZE_H07 = [
   {br:'T1',naslov:'Raskoljnikov kao tragičan junak',tag:'TRAGEDIJA · ARISTOTEL',
-   teza:'„Dostojevski prikazuje Raskoljnikova kao tragičnog junaka — njegova intelektualna gordost (teorija nadčovjeka) vodi ga do ubojstva, a zatim do psihološkog raspada. Kao antički tragički junak, pada jer je velik."',
-   args:['Hamartia = teorija nadčovjeka — gordi intelektualni eksperiment koji postaje zločin','Peripetija = ubojstvo Lizavete (slučajne žrtve) — teorija se ruši od prvog trena','Anagnorizis = Raskoljnikov shvaća da je „obični" — i sruši se. Paralela s Kreontom (H01) i Hamletom (H03)'],
+   teza:'„Dostojevski prikazuje Raskoljnikova kao tragičnog junaka — njegova intelektualna gordost (podjela na obične i neobične ljude) vodi ga do ubojstva, a zatim do psihološkog raspada. Kao antički tragički junak, pada jer je velik."',
+   args:['Hamartia = podjela na obične i neobične ljude — gordi intelektualni eksperiment koji postaje zločin','Peripetija = ubojstvo Lizavete (slučajne žrtve) — teorija se ruši od prvog trena','Anagnorizis = Raskoljnikov shvaća da je „obični" — i sruši se. Paralela s Kreontom (H01) i Hamletom (H03)'],
    scena:'Prizor s Porfirijem (III. susret): „Želio sam biti Napoleon — to je sve." Anagnorizis u jednoj rečenici.'},
   {br:'T2',naslov:'Sonja kao moralna vertikala',tag:'MORALNA VERTIKALA · KRŠĆANSTVO',
    teza:'„Sonja utjelovljuje kršćansku ljubav, žrtvu i iskupljenje. Iako po statusu prostitutka, ona je duhovno najčistiji lik u romanu. Čita evanđelje, ide u Sibir. Paralela s Tatjanom iz Onjegina (H06)."',
    args:['Sonja = agape (bezuvjetna ljubav): prima Raskoljnikova bez osude, čak ni ne naziva ga ubojicom','Čita mu Evanđelje po Ivanu 11 — Lazar kao paralela: Raskoljnikov je „mrtav duhovno", treba mu poziv iz groba','Ide u Sibir dobrovoljno. Dostojevski: žrtva bez nagrade je jedina istinska žrtva'],
    scena:'Sonja čita Lazara (IV. dio) — Raskoljnikov sluša s bolnim interesom, „kao da čita svoju sudbinu."'},
-  {br:'T3',naslov:'Kritika nihilizma i teorije nadčovjeka',tag:'NIHILIZAM · FILOZOFIJA',
-   teza:'„Zločin i kazna je Dostojevskijev odgovor na ruski nihilizam 1860-ih: odbacivanje moralnih normi = psihološki raspad. Anticipira Nietzscheovog Übermenscha (1883.) — i kritizira ga 17 godina ranije."',
+  {br:'T3',naslov:'Kritika nihilizma i podjele na obične i neobične ljude',tag:'NIHILIZAM · FILOZOFIJA',
+   teza:'„Zločin i kazna je Dostojevskijev odgovor na ruski nihilizam 1860-ih: odbacivanje moralnih normi = psihološki raspad. Raskoljnikovljevu podjelu na obične i neobične ljude priča dovodi u pitanje preko posljedica ubojstva."',
    args:['Raskoljnikov teoretski dokazuje da smije ubiti — ali savjest ga zaustavlja odmah po činu','Svidrigajlov = što bi se Raskoljnikovu dogodilo bez savjesti: cinik koji ne osjeća grižnju, ubija se na kraju','Dostojevski kao pravoslavni kršćanin: čovjek nije samo razum — ima dušu koja se ne može ugasiti teorijom'],
    scena:'San o bakterijama (Epilog): Dostojevskijevo proroštvo totalitarizma — svaka „vlastita istina" vodi u kaos.'},
   {br:'T4',naslov:'Psihološki realizam — Dostojevskijeva inovacija',tag:'PSIHOLOŠKI REALIZAM',

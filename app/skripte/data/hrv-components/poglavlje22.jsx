@@ -4193,84 +4193,7 @@ function closeFeedbackModal(){
 }
 
 function submitFeedback(ev){
-  ev.preventDefault();
-  var msgEl = document.getElementById('fb-message');
-  var emailEl = document.getElementById('fb-email');
-  var btn = document.getElementById('fb-submit');
-  var fbMsg = document.getElementById('fb-msg');
-  var typeEl = document.querySelector('input[name="fb-type"]:checked');
-
-  var message = (msgEl && msgEl.value || '').trim();
-  var email = (emailEl && emailEl.value || '').trim().toLowerCase();
-  var feedbackType = (typeEl && typeEl.value) || 'general';
-
-  if(message.length < 3){
-    if(fbMsg){fbMsg.className='modal-msg show error'; fbMsg.textContent='✗ Poruka mora imati barem 3 znaka.'}
-    return false;
-  }
-  if(message.length > 5000){
-    if(fbMsg){fbMsg.className='modal-msg show error'; fbMsg.textContent='✗ Poruka ne smije biti dulja od 5000 znakova.'}
-    return false;
-  }
-  if(email && !/^[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}$/i.test(email)){
-    if(fbMsg){fbMsg.className='modal-msg show error'; fbMsg.textContent='✗ E-mail adresa nije valjana.'}
-    return false;
-  }
-
-  btn.disabled = true;
-  btn.textContent = 'Šaljem...';
-  if(fbMsg) fbMsg.className = 'modal-msg';
-
-  var payload = {
-    p_message: message,
-    p_feedback_type: feedbackType,
-    p_email: email || null,
-    p_subject: CURRENT_CHAPTER.subject,
-    p_chapter_code: CURRENT_CHAPTER.code,
-    p_tab_index: (function(){ try{ return JSON.parse(localStorage.getItem('mt.hrv.h22.tab') || '0') }catch(e){return 0} })(),
-    p_url: window.location.href,
-    p_viewport_width: window.innerWidth,
-    p_viewport_height: window.innerHeight
-  };
-
-  if(SUPABASE_URL.indexOf('your-project') >= 0){
-    setTimeout(function(){
-      if(fbMsg){fbMsg.className='modal-msg show success'; fbMsg.textContent='✓ Hvala! Poruka primljena.'}
-      var form = document.getElementById('fb-form');
-      if(form) form.style.display = 'none';
-      if(typeof track === 'function') track('feedback_submit', {type: feedbackType, offline: true}, 'engagement');
-      setTimeout(closeFeedbackModal, 2400);
-    }, 600);
-    return false;
-  }
-
-  fetch(SUPABASE_URL + '/rest/v1/rpc/submit_feedback', {
-    method: 'POST',
-    headers: {
-      'apikey': SUPABASE_ANON_KEY,
-      'Authorization': 'Bearer ' + SUPABASE_ANON_KEY,
-      'Content-Type': 'application/json'
-    },
-    body: JSON.stringify(payload)
-  }).then(function(r){ return r.json() }).then(function(res){
-    if(res && res.success){
-      if(fbMsg){fbMsg.className='modal-msg show success'; fbMsg.textContent='✓ '+(res.message || 'Hvala! Primili smo tvoju poruku.')}
-      var form = document.getElementById('fb-form');
-      if(form) form.style.display = 'none';
-      if(typeof track === 'function') track('feedback_submit', {type: feedbackType, has_email: !!email}, 'engagement');
-      setTimeout(closeFeedbackModal, 2400);
-    } else {
-      if(fbMsg){fbMsg.className='modal-msg show error'; fbMsg.textContent='✗ '+((res && res.message) || 'Nešto je pošlo krivo. Pokušaj ponovo ili pošalji e-mail direktno.')}
-      btn.disabled = false;
-      btn.textContent = 'Pošalji →';
-    }
-  }).catch(function(){
-    if(fbMsg){fbMsg.className='modal-msg show error'; fbMsg.textContent='✗ Greška u mreži. Pošalji e-mail na maturirajgreske@gmail.com'}
-    btn.disabled = false;
-    btn.textContent = 'Pošalji →';
-  });
-
-  return false;
+  return window.__mtPrijava(ev);
 }
 
 
@@ -4284,16 +4207,16 @@ const KVIZ_Q = [
   {q:'„Vrijeme" u „vrijeme leti" / „lošo vrijeme" — to je:',o:['homonimija','polisemija','sinonimija','metafora'],t:1,e:'Polisemija — ista riječ, više povezanih značenja (trajanje + atmosferska pojava).'},
   {q:'„Kosa" (vlasi) i „kosa" (oruđe) su:',o:['polisemija','sinonimi','homonimi','paronimi'],t:2,e:'Homonimi — isti oblik, RAZLIČITO značenje, NEPOVEZANE etimologije.'},
   {q:'„Efektan" i „efektivan" su:',o:['sinonimi','antonimi','paronimi','homonimi'],t:2,e:'Paronimi — sličan oblik, različito značenje. Top NCVVO zamka!'},
-  {q:'Hiperonim za „pas, mačka, papagaj":',o:['kućni ljubimac','životinja','sisavac','biće'],t:1,e:'Životinja je nadređen pojam (hiperonim) za sve nabrojano.'},
+  {q:"Koji je od ponuđenih pojmova nadređen riječima „pas”, „mačka” i „papagaj”?",o:["riba", "životinja", "sisavac", "ptica"],t:1,e:"Sva su tri primjera životinje. Papagaj nije sisavac, a pas i mačka nisu ptice."},
   {q:'Metafora se temelji na:',o:['vremenskoj sličnosti','prostornoj blizini','sličnosti pojmova','dijelu i cjelini'],t:2,e:'Metafora = prijenos po SLIČNOSTI. „Glava obitelji" = vodilac (kao glava tijela).'},
   {q:'„Popiti čašu" (= pijuckati sadržaj) — figura:',o:['metafora','metonimija','sinegdoha','personifikacija'],t:1,e:'Metonimija — prijenos po BLIZINI. Čaša ≠ sadržaj, ali su povezani.'},
-  {q:'„Krov" (= cijela kuća) — figura:',o:['metafora','metonimija','sinegdoha','antonomazija'],t:2,e:'Sinegdoha — DIO za CJELINU. Krov je dio kuće, koristi se za cijelu.'},
+  {q:"Kako se u užoj podjeli naziva figura kojom „krov” označuje cijelu kuću?",o:["metafora", "eufemizam", "sinegdoha", "antonomazija"],t:2,e:"Sinegdoha označuje zamjenu dijela cjelinom ili cjeline dijelom. U širem se smislu može promatrati kao vrsta metonimije."},
   {q:'„Zmija" za „lukav čovjek" je:',o:['denotacija','konotacija','sinonimija','metonimija'],t:1,e:'Konotacija — dodatno emocionalno/vrednovano značenje. Doslovno je reptil, asocijativno = lukav.'},
   {q:'Riječ „selfie" je:',o:['arhaizam','historizam','neologizam','dijalektizam'],t:2,e:'Neologizam — nova riječ (~2010+), strukturni neologizam posuđen iz engleskog.'},
   {q:'Riječ „kaj" je:',o:['arhaizam','historizam','dijalektizam','sleng'],t:2,e:'Dijalektizam — kajkavski upitno-odnosni izraz „što". Iz kajkavskog narječja.'},
   {q:'„Anestezija" je:',o:['neologizam','termin','arhaizam','dijalektizam'],t:1,e:'Termin — stručni naziv u medicini, jednoznačan unutar struke.'},
-  {q:'„Računalo" (od „compute") je:',o:['posuđenica','tuđica','prevedenica (kalk)','dijalektizam'],t:2,e:'Prevedenica/kalk — doslovni prijevod stranog izraza (compute → računati → računalo).'},
-  {q:'„Computer" u hrvatskom je:',o:['posuđenica','tuđica','prevedenica','arhaizam'],t:1,e:'Tuđica — zadržava strani oblik i izgovor, ne prilagođava se hrvatskom pravopisu.'},
+  {q:"Kako se zove riječ koja domaćim sastavnicama prenosi ustroj stranoga izraza?",o:["tuđica", "izvedenica s neprilagođenim nastavkom", "prevedenica", "dijalektizam"],t:2,e:"Prevedenica preuzima strani tvorbeni uzorak, a sastavnice izražava domaćim jezičnim sredstvima."},
+  {q:"Koji je oblik grafijski prilagođen hrvatskome glasovnom i slovopisnom sustavu?",o:["computer", "kompjuter", "computers", "computer science"],t:1,e:"Zapis „kompjuter” prilagođuje glasove i slovopis. „Computer” je izvorni engleski zapis."},
   {q:'„Škola" (od lat. schola) je:',o:['posuđenica','tuđica','prevedenica','arhaizam'],t:0,e:'Posuđenica — preuzeta riječ koja se prilagodila hrvatskoj fonetici/pravopisu.'},
   {q:'„Telefon" je u svim europskim jezicima — što je to?',o:['arhaizam','tuđica','internacionalizam','dijalektizam'],t:2,e:'Internacionalizam — riječ prisutna u više jezika sa istim oblikom i značenjem.'},
   {q:'„Ako bismo gradili kuću" — figura?',o:['metafora','frazem','poslovica','nije figura'],t:3,e:'Doslovno značenje, nema prijenosa. „Kuća" = građevina, ne metaforički.'},
@@ -4301,10 +4224,10 @@ const KVIZ_Q = [
   {q:'„Ivan, Marija, Tomislav" — to su:',o:['toponimi','antroponimi','etnonimi','hidronimi'],t:1,e:'Antroponimi — osobna imena, dio onomastike.'},
   {q:'„Zagreb, Sava, Velebit" — to su:',o:['antroponimi','toponimi','etnonimi','oronimi'],t:1,e:'Toponimi — imena mjesta. Sava je posebno hidronim, Velebit oronim, ali svi su toponimi u širem smislu.'},
   {q:'„Hrvati, Srbi" — to su:',o:['antroponimi','toponimi','etnonimi','sinonimi'],t:2,e:'Etnonimi — imena naroda. Iz onomastike.'},
-  {q:'„Skok" (radnja) i „skok" (zdjela) su:',o:['polisemija','homonimi','sinonimi','antonimi'],t:1,e:'Homonimi — isti oblik, nepovezana značenja (sport vs. posuda).'},
+  {q:"Koji par ima isti oblik i nepovezana značenja?",o:["skok u vodu i skok cijena", "luk kao povrće i luk za odapinjanje strijela", "kuća i dom", "jači i slabiji"],t:1,e:"Dvije imenice „luk” s različitim značenjima primjer su homonimije. Skok cijena preneseno je značenje povezano s fizičkim skokom."},
   {q:'„Ekvivalentan" i „adekvatan" su:',o:['sinonimi','paronimi','antonimi','homonimi'],t:1,e:'Paronimi — sličan oblik, različito značenje. Ekvivalentan = istovrijedan. Adekvatan = primjeren.'},
   {q:'„Pile" za „dijete" je:',o:['denotacija','konotacija (deminutiv s emocijom)','sinonimija','metonimija'],t:1,e:'Konotacija — doslovno mlada kokoš, asocijativno = nježno dijete.'},
-  {q:'„Jato vojnika" — to je primjer:',o:['arhaizma','historizma','sleng','dijalektizam'],t:1,e:'Historizam — „jato" u značenju vojničke skupine više ne postoji u suvremenoj uporabi.'},
+  {q:"Koji naziv u navedenome značenju pripada povijesnom vojnom ustrojstvu?",o:["vod kao vojnička jedinica", "legionar kao vojnik rimske legije", "vojnik u suvremenoj vojsci", "satnik u suvremenoj vojsci"],t:1,e:"Naziv „legionar” u značenju vojnika rimske legije vezan je uz povijesno rimsko vojno ustrojstvo. U drugim kontekstima riječ ima i druga značenja."},
   {q:'„Faca" za „cool osoba" je:',o:['termin','sleng','arhaizam','frazem'],t:1,e:'Sleng — razgovorni mladenački jezik.'},
 ];const CP_ITEMS=[
   'Razumijem razliku sintakse (odnosi među riječima) i morfologije (oblici riječi).',
@@ -4323,9 +4246,9 @@ const DIAG0_Q=[
   {q:'Što je leksem?',o:['svaka pojava riječi u tekstu','riječ kao jedinica značenja (svi oblici jedne riječi)','samo nominativ riječi','rječnik','prefix'],t:1,e:'Leksem = riječ kao jedinica značenja, obuhvaća sve oblike (pisati, pišem, pisao = isti leksem). Riječ u tekstu je njegov pojavni oblik.'},
   {q:'„Kuća" i „dom" su:',o:['homonimi','antonimi','sinonimi','paronimi'],t:2,e:'Sinonimi — različite riječi sa istim ili sličnim značenjem. „Kuća" i „dom" oboje označavaju mjesto stanovanja (s blagom razlikom: dom ima emocionalnu konotaciju).'},
   {q:'„Pao je kao kruška" je:',o:['poslovica','frazem','metafora','sinegdoha'],t:1,e:'Frazem (idiom) — ustaljen izraz čije značenje nije zbroj značenja riječi. „Pasti kao kruška" = pasti naglo, glavinom, na jaki način.'},
-  {q:'Riječ „kompjuter" je u hrvatskom:',o:['arhaizam','tuđica','dijalektizam','sinonim'],t:1,e:'Tuđica — nepristopljena strana riječ koja zadržava strani oblik i izgovor. „Računalo" je hrvatski izvor. „Kompjuter" se piše kao u izvornom jeziku.'},
+  {q:"Koji se oblik rabi kao standardni hrvatski naziv uređaja za obradu podataka?",o:["radar", "računalo", "dalekozor", "pisaći stroj"],t:1,e:"„Računalo” je standardni naziv. „Kompjuter” je hrvatski grafijski prilagođen zapis riječi engleskoga podrijetla."},
   {q:'„Vrijeme" u rečenicama: „Vrijeme leti" / „Sutra je lošo vrijeme" — kakva je to pojava?',o:['homonimija','sinonimija','polisemija','antonomazija'],t:2,e:'Polisemija — ista riječ ima više povezanih značenja. „Vrijeme" kao trajanje i atmosferska pojava su povezana značenja iste riječi.'},
-  {q:'Hiperonim od „pas, mačka, papagaj" je:',o:['kućni ljubimac','životinja','sisavac','biće'],t:1,e:'Hiperonim = nadređen pojam koji obuhvaća sve podpojmove. „Životinja" obuhvaća sve nabrojano. „Kućni ljubimac" je preusko (papagaj nije svuda ljubimac).'},
+  {q:"Koji je od ponuđenih pojmova nadređen riječima „konj”, „krava” i „ovca”?",o:["gmaz", "sisavac", "ptica", "kukac"],t:1,e:"Konj, krava i ovca primjeri su sisavaca. „Sisavac” je nadređen pojam."},
   {q:'Metafora se temelji na:',o:['vremenskoj sličnosti','prostornoj blizini','sličnosti pojmova','dijelu i cjelini'],t:2,e:'Metafora = prijenos značenja po SLIČNOSTI. „Glava obitelji" — slično glavi tijela (vodilac). Metonimija je po blizini, sinegdoha po dijelu/cjelini.'},
   {q:'„Pile mu je palo s kruške" — što je tu „pile"?',o:['hiperonim','frazem','denotacija','konotacija (= dijete)'],t:3,e:'Konotacija — dodatno emocionalno značenje. „Pile" doslovno = mlada kokoš, ali u kontekstu znači „dijete" (deminutiv s emocionalnom konotacijom nježnosti).'},
   {q:'„Efektan" i „efektivan" su:',o:['sinonimi','paronimi (slični oblici, različita značenja)','antonimi','homonimi'],t:1,e:'Paronimi — riječi slične po obliku ali različitog značenja. „Efektan" = upadljiv, dojmljiv. „Efektivan" = djelotvoran, koji daje rezultat. Često zamjenjivani!'},
@@ -8694,18 +8617,42 @@ function d0Show(){
   const cnt=document.getElementById('d0correct');
   if(cnt)cnt.textContent=\`\${d0score} točno\`;
   const text=document.getElementById('d0text');
-  if(text)text.textContent=q.q;
+  if(text){
+    text.textContent=q.q;
+    text.tabIndex=-1;
+    text.focus();
+  }
   const opts=document.getElementById('d0opts');
   if(!opts)return;
-  opts.innerHTML='';
+  opts.replaceChildren();
   q.o.forEach((o,i)=>{
     const btn=document.createElement('button');
+    btn.type='button';
     btn.className='diag-opt';btn.textContent=o;
     btn.onclick=()=>{
-      opts.querySelectorAll('.diag-opt').forEach(b=>b.onclick=null);
-      if(i===q.t){btn.classList.add('correct');d0score++;}
-      else{btn.classList.add('wrong');opts.querySelectorAll('.diag-opt')[q.t].classList.add('correct');}
-      setTimeout(()=>{d0idx++;d0Show();},900);
+      if(btn.disabled)return;
+      const choices=opts.querySelectorAll('.diag-opt');
+      choices.forEach(choice=>choice.disabled=true);
+      choices[q.t].classList.add('correct');
+      if(i===q.t)d0score++;
+      else btn.classList.add('wrong');
+      if(cnt)cnt.textContent=\`\${d0score} točno\`;
+
+      const feedback=document.createElement('p');
+      feedback.setAttribute('role','status');
+      feedback.textContent=(i===q.t?'Točno! ':'Točan odgovor je „'+q.o[q.t]+'”. ')+(q.e||'');
+      const next=document.createElement('button');
+      next.type='button';
+      next.className='nb-btn primary';
+      next.textContent=d0idx+1===DIAG0_Q.length?'Prikaži rezultat':'Sljedeće pitanje';
+      next.onclick=()=>{
+        if(next.disabled)return;
+        next.disabled=true;
+        d0idx++;
+        d0Show();
+      };
+      opts.append(feedback,next);
+      next.focus({preventScroll:true});
     };
     opts.appendChild(btn);
   });
@@ -8727,7 +8674,10 @@ function diag0End(){
     msg='💪 Nije panika — leksikologija ima logiku. Krećemo s <strong>Teorijom (Tab 0)</strong>. Najbitniji su frazemi i slojevi leksika — sigurno se traže na maturi.';
     btnTxt='📖 Teorija →'; btnTab=0;
   }
-  document.getElementById('d0rtitle').textContent=\`\${d0score} / \${DIAG0_Q.length} — \${pct}%\`;
+  const title=document.getElementById('d0rtitle');
+  title.textContent=\`\${d0score} / \${DIAG0_Q.length} — \${pct}%\`;
+  title.tabIndex=-1;
+  title.focus();
   document.getElementById('d0rdesc').innerHTML=msg;
   const btn=document.getElementById('d0rbtn');
   if(btn){btn.textContent=btnTxt;btn.onclick=()=>sw(btnTab);}
@@ -9892,7 +9842,7 @@ function fsClearInput(){
  * 
  * 🚨 PRODUCTION TODO:
  * - Tier provjera mora ići preko Supabase (auth.uid() → user_subscriptions tablica)
- * - Trenutno mock kroz localStorage 'mt.pro_mode' = 'free' | 'standard' | 'pro'
+ * - Plan dolazi iz računa (window.__mtPlan, postavlja racun.js)
  * - Dnevni limiti se moraju validirati na backendu
  * 
  * Verzija: 1.0
@@ -10064,7 +10014,6 @@ function fsClearInput(){
   // ════════════════════════════════════════════════
   
   const STORAGE_KEYS = {
-    tier: 'mt.pro_mode',
     daily_usage: 'mt.daily_usage',
     weekly_usage: 'mt.weekly_usage',
   };
@@ -10079,7 +10028,7 @@ function fsClearInput(){
    */
   function getTier() {
     try {
-      const stored = localStorage.getItem(STORAGE_KEYS.tier);
+      const stored = window.__mtPlan;
       if (stored === 'pro' || stored === 'standard') return stored;
       return 'free';
     } catch (e) {
@@ -10090,33 +10039,11 @@ function fsClearInput(){
   /**
    * Postavlja tier (mock — produkcija ovo radi preko Supabase).
    */
-  function setTier(tier) {
-    if (!['free', 'standard', 'pro'].includes(tier)) {
-      console.error('[tier_helper] Invalid tier:', tier);
-      return false;
-    }
-    try {
-      if (tier === 'free') {
-        localStorage.removeItem(STORAGE_KEYS.tier);
-      } else {
-        localStorage.setItem(STORAGE_KEYS.tier, tier);
-      }
-      return true;
-    } catch (e) {
-      return false;
-    }
-  }
 
   /**
    * Toggle tier (free → standard → pro → free)
    * Koristi se u dev mode-u.
    */
-  function toggleTier() {
-    const current = getTier();
-    const next = current === 'free' ? 'standard' : (current === 'standard' ? 'pro' : 'free');
-    setTier(next);
-    return next;
-  }
 
   /**
    * Provjerava ima li korisnik feature.
@@ -10333,10 +10260,6 @@ function fsClearInput(){
         
         <div class="mt-paywall-footer">
           <a href="/pretplata" class="mt-paywall-link">Vidi sve tier opcije →</a>
-          <span class="mt-paywall-divider">·</span>
-          <button type="button" class="mt-paywall-link mt-paywall-link-btn" onclick="MT.Tier.toggleTierDevMode()">
-            🧪 Dev: Toggle tier (trenutno: \${getTier().toUpperCase()})
-          </button>
         </div>
       </div>
     \`;
@@ -10356,25 +10279,10 @@ function fsClearInput(){
     }
   }
 
-  function subscribe(tier) {
-    // 🚨 PRODUCTION TODO: Stripe Checkout integration
-    // Plan: Stripe Checkout Session → success_url: /pretplata/success?tier=X
-    // Backend writes to Supabase user_subscriptions, then redirects back
-    
-    // For now: mock behavior — set tier, close paywall, reload
-    if (confirm(\`🚧 Pretplata u izradi (Stripe checkout uskoro).\\n\\nMock: Postaviti tier na \${tier === 'pro' ? 'Pro 19,99€' : 'Standard 9,99€'}/mj?\\n\\nKliknite OK za mock pretplatu.\`)) {
-      setTier(tier);
-      closePaywall();
-      location.reload();
-    }
+  function subscribe() {
+    location.href = '/pretplata';
   }
 
-  function toggleTierDevMode() {
-    const next = toggleTier();
-    alert(\`🧪 Dev mode — tier postavljen na: \${next.toUpperCase()}\`);
-    closePaywall();
-    location.reload();
-  }
 
   // ════════════════════════════════════════════════
   // SIDEBAR TIER BADGE
@@ -10422,8 +10330,6 @@ function fsClearInput(){
   window.MT.Tier = {
     // Core
     getTier,
-    setTier,
-    toggleTier,
     getTierConfig,
     
     // Features
@@ -10440,7 +10346,6 @@ function fsClearInput(){
     showPaywall,
     closePaywall,
     subscribe,
-    toggleTierDevMode,
     
     // UI
     injectSidebarBadge,
@@ -10557,7 +10462,7 @@ function initSidebar(){
 }
 function detectTier(){
   var override = null;
-  try { override = localStorage.getItem('mt.user.tier'); } catch(e){}
+  override = window.__mtPlan;
   return override || 'free';
 }
 function applyTier(){
@@ -10577,7 +10482,6 @@ function applyTier(){
     }
   });
 }
-function setTierLegacy(t){ try { localStorage.setItem('mt.user.tier', t); } catch(e){} applyTier(); }
 if(document.readyState === 'loading'){
   document.addEventListener('DOMContentLoaded', function(){ initSidebar(); applyTier(); });
 } else {

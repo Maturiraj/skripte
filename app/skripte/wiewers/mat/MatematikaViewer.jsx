@@ -274,6 +274,8 @@ export default function MatematikaViewer({ subject, onBack, level, chapter }) {
           )}
         </div>
         <MatChapterViewer
+          key={selectedRazina + selectedChapterId}
+          level={selectedRazina}
           chapterId={selectedChapterId}
           htmlContent={poglavlje}
           onNavigate={(id) => razina.chapters?.[id] && setSelectedChapterId(id)}

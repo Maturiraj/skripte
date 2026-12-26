@@ -1,3 +1,5 @@
+import { napredakKviza } from './napredak'
+
 /**
  * Maturiraj.hr — Mat A · P03
  * Maturiraj.hr — Mat A · P03 · Polinomi, Racionalni i Iracionalni Izrazi
@@ -659,7 +661,7 @@ const _bodyHTML = `<div class="shell">
 
 <nav class="sidebar" id="sidebar">
   <div class="sb-brand"><div class="sb-logo"><svg viewBox="0 0 14 14" fill="none"><path d="M2 7h10M7 2l5 5-5 5" stroke="#060910" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div><div class="sb-name">Maturiraj.hr</div><div class="sb-sub">MAT A razina</div></div></div>
-  <div class="sb-prog-wrap"><div class="sb-prog-label"><span>napredak</span><span id="prog-pct">0%</span></div><div class="sb-prog-track"><div class="sb-prog-bar" id="prog-bar" style="width:0%"></div></div></div>
+  <div class="sb-prog-wrap"><div class="sb-prog-label"><span>Svladano u kvizu</span><span id="prog-pct">0%</span></div><div class="sb-prog-track"><div class="sb-prog-bar" id="prog-bar" style="width:0%"></div></div></div>
   <button class="sb-item" onclick="backToList()" style="padding:7px 14px;border:none;border-bottom:1px solid var(--bd);font-size:11px;color:var(--t3);font-family:var(--mono);letter-spacing:.3px;background:transparent;cursor:pointer;width:100%;text-align:left">← Sva poglavlja</button>
   <div class="sb-lbl">// Uvod</div>
   <button class="sb-item" onclick="navigateChapter('p00a')" style="background:transparent;border:none;cursor:pointer;text-align:left;width:100%"><span class="sb-dot"></span>00A · Kako koristiti skripte</button>
@@ -1638,13 +1640,9 @@ function toggleSidebar(){var s=document.getElementById('sidebar');var o=document
 function closeSidebar(){document.getElementById('sidebar').classList.remove('mobile-open');document.getElementById('overlay').classList.remove('show');}
 
 /* ── TABS + PROGRESS ── */
-var tabProgress=[18,50,88];
 function sw(i){
   document.querySelectorAll('.tab').forEach(function(t,j){t.classList.toggle('on',j===i)});
   document.querySelectorAll('.layer').forEach(function(l,j){l.classList.toggle('on',j===i)});
-  var p=tabProgress[i];
-  document.getElementById('prog-bar').style.width=p+'%';
-  document.getElementById('prog-pct').textContent=p+'%';
   if(i===2&&!quizInited){quizInited=true;renderQuiz();}
   window.scrollTo({top:0,behavior:'smooth'});
   try{sessionStorage.setItem('p03_tab',i);}catch(e){}
@@ -1760,7 +1758,6 @@ function drill(el,chosen){
   document.getElementById('dr-sc').textContent=drOk+' / '+drTot;
   document.getElementById('dr-next').style.display='inline-flex';
   document.getElementById('dr-bar').style.width=((drIdx+1)/drData.length*100)+'%';
-  updateProgress();
 }
 function nextDrill(){
   drIdx=(drIdx+1)%drData.length;drDone=false;
@@ -1769,7 +1766,6 @@ function nextDrill(){
   document.getElementById('dr-fb').className='drill-fb';
   document.getElementById('dr-next').style.display='none';
   document.querySelectorAll('.drill-opt').forEach(function(o){o.classList.remove('ok','ng','dis');});
-  updateProgress();
 }
 var _drq=document.getElementById('dr-q');if(_drq)_drq.textContent=drData[0].q;
 
@@ -1825,7 +1821,6 @@ function icp(icpId,qId,el,ok,fbId){
     var retry=document.getElementById(icpId+'-retry');if(retry)retry.classList.add('show');
     var score=['q1','q2','q3'].filter(function(q){return icpAnswered[icpId+'_'+q]===true;}).length;
     var sc=document.getElementById(icpId+'-sc');if(sc)sc.textContent=score+' / 3';
-    updateProgress();
   }
 }
 function retryIcp(icpId){
@@ -1838,7 +1833,6 @@ function retryIcp(icpId){
   var done=document.getElementById(icpId+'-done');var retry=document.getElementById(icpId+'-retry');
   if(done)done.classList.remove('show');if(retry)retry.classList.remove('show');
   var sc=document.getElementById(icpId+'-sc');if(sc)sc.textContent='0 / 3';
-  updateProgress();
 }
 
 /* ── CHECKPOINT ── */
@@ -1851,29 +1845,10 @@ function toggleCP(n){
   var done=Object.values(cpState).filter(Boolean).length;
   document.getElementById('cp-txt').textContent=done+' / 5 potvrđeno';
   document.getElementById('cp-ready').style.display=done===5?'inline':'none';
-  updateProgress();
 }
 
 /* ── PROGRESS ── */
-function updateProgress(){
-  var drillPts=drTot>0?Math.min(Math.round(drOk/drTot*8),8):0;
-  var cpDone=Object.values(cpState).filter(Boolean).length;
-  var cpPts=Math.round(cpDone/5*8);
-  var icpPts=0;
-  ['icp1','icp2','icp3'].forEach(function(icp){
-    var done=['q1','q2','q3'].filter(function(q){return icpAnswered[icp+'_'+q]!==undefined;}).length;
-    icpPts+=Math.round(done/3*4);
-  });
-  var quizPts=Object.keys(answered).length>0?Math.round(correct/total*16):0;
-  tabProgress[1]=Math.min(18+drillPts+icpPts+cpPts,50);
-  tabProgress[2]=Math.min(18+drillPts+icpPts+cpPts+quizPts,100);
-  var curTab=document.querySelector('.tab.on');
-  var curIdx=curTab?Array.from(document.querySelectorAll('.tab')).indexOf(curTab):0;
-  var p=tabProgress[curIdx];
-  document.getElementById('prog-bar').style.width=p+'%';
-  document.getElementById('prog-pct').textContent=p+'%';
-  try{localStorage.setItem('maturiraj_p03_prog',p);}catch(e){}
-}
+
 
 /* ── SOUND ENGINE ── */
 var audioCtx=null;
@@ -2066,7 +2041,7 @@ function rerunQuiz(){if(examMode!=='normal')stopTimer();renderQuiz();if(examMode
 
 function qa(el,qid,ok){
   if(answered[qid]!==undefined)return;
-  answered[qid]=ok;if(ok)correct++;
+  answered[qid]=ok;if(ok)svladanoUKvizu(qid);if(ok)correct++;
   if(ok)soundCorrect(); else soundWrong();
   el.closest('.qb-opts').querySelectorAll('.qo').forEach(function(o){o.classList.add('dis')});
   el.classList.add(ok?'correct':'wrong');
@@ -2095,7 +2070,6 @@ function qa(el,qid,ok){
       correct>=7?'Vrati se u Uči tab — Domain Builder i step-by-step primjeri.':
       'Polako kroz Uči tab — Analizator polinoma i Domain Builder su tvoji saveznici.';
     s.classList.add('show');soundComplete();stopTimer();
-    tabProgress[2]=Math.round(72+correct/total*28);updateProgress();
   }
 }
 
@@ -2118,21 +2092,7 @@ function chkf(iid,fid,ans,key){
 /* ── RESTORE TAB ── */
 (function(){try{var s=sessionStorage.getItem('p03_tab');if(s!==null){var i=parseInt(s);if(i>=0&&i<=2)sw(i);}}catch(e){}})();
 
-/* ── RESTORE PROGRESS (localStorage) ── */
-(function(){
-  try{
-    var saved=localStorage.getItem('maturiraj_p03_prog');
-    if(saved!==null){
-      var pct=parseInt(saved);
-      if(pct>0){
-        var bar=document.getElementById('prog-bar');
-        var lbl=document.getElementById('prog-pct');
-        if(bar)bar.style.width=pct+'%';
-        if(lbl)lbl.textContent=pct+'%';
-      }
-    }
-  }catch(e){}
-})();
+${napredakKviza('p03')}
 
 /* ── CONTEXTUAL FROM-BANNER ── */
 (function(){

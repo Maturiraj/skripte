@@ -480,7 +480,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
       <div class="cr"><div class="ck re">HYBRIS</div><div class="cv">Bahata oholost, prekoračenje granica koje postavljaju bogovi. Glavni uzrok tragičkog pada.</div></div>
       <div class="cr"><div class="ck go">PERIPETIJA</div><div class="cv">Nagli obrat u radnji — od sreće prema nesreći (ili obrnuto).</div></div>
       <div class="cr"><div class="ck go">ANAGNORIZIS</div><div class="cv">Prepoznavanje, otkriće istine. Često povezano s peripetijom.</div></div>
-      <div class="cr"><div class="ck pa">3 JEDINSTVA</div><div class="cv">Jedinstvo radnje, vremena (24h) i mjesta. Aristotel opisuje, francuski klasicizam čini pravilom.</div></div>
+      <div class="cr"><div class="ck pa">3 JEDINSTVA</div><div class="cv">Klasicističko pravilo o jedinstvu radnje, vremena i mjesta. Aristotel u <em>Poetici</em> razrađuje jedinstvo radnje i opisuje uobičajeno trajanje tragedije. Kasniji teoretičari oblikuju pravilo triju jedinstava.</div></div>
     </div>
 
     <!-- Frustration hint — playbook P4.3 -->
@@ -662,7 +662,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
             <li><b>In medias res</b> = radnja počinje u središtu</li>
             <li><b>Epiteton ornans</b> = ustaljeni pridjev („brzonogi Ahilej")</li>
             <li><b>Parabola</b> = alegorijska priča s poukom (Biblija)</li>
-            <li><b>Tri jedinstva</b> = mjesto, vrijeme, radnja (Aristotel)</li>
+            <li><b>Tri jedinstva</b> = mjesto, vrijeme i radnja (klasicističko pravilo)</li>
           </ul>
         </div>
 
@@ -2474,7 +2474,7 @@ if(typeof window !== 'undefined'){
    Cilj: korisnik za 60s zna gdje stoji prije nego krene učiti. */
 var DIAG_QUESTIONS = [
   {
-    q: "Koje je djelo Sofoklo napisao i koje je djelo za čitanje.?",
+    q: "Koje je Sofoklovo djelo u ispitnome katalogu 2026./2027. navedeno za čitanje književnoga teksta?",
     opts: ["Medeja", "Antigona", "Edip na Kolonu", "Okovani Prometej"],
     correct: 1,
     topic: "Antigona — autor"
@@ -2710,89 +2710,7 @@ function closeFeedbackModal(){
 }
 
 function submitFeedback(ev){
-  ev.preventDefault();
-  var msgEl = document.getElementById('fb-message');
-  var emailEl = document.getElementById('fb-email');
-  var btn = document.getElementById('fb-submit');
-  var fbMsg = document.getElementById('fb-msg');
-  var typeEl = document.querySelector('input[name="fb-type"]:checked');
-
-  var message = (msgEl && msgEl.value || '').trim();
-  var email = (emailEl && emailEl.value || '').trim().toLowerCase();
-  var feedbackType = (typeEl && typeEl.value) || 'general';
-
-  // Validacija
-  if(message.length < 3){
-    if(fbMsg){fbMsg.className='modal-msg show error'; fbMsg.textContent='✗ Poruka mora imati barem 3 znaka.'}
-    return false;
-  }
-  if(message.length > 5000){
-    if(fbMsg){fbMsg.className='modal-msg show error'; fbMsg.textContent='✗ Poruka ne smije biti duža od 5000 znakova.'}
-    return false;
-  }
-  if(email && !/^[a-z0-9._%+-]+@[a-z0-9.-]+\\.[a-z]{2,}$/i.test(email)){
-    if(fbMsg){fbMsg.className='modal-msg show error'; fbMsg.textContent='✗ E-mail adresa nije valjana (ostavi prazno ako ne želiš odgovor).'}
-    return false;
-  }
-
-  btn.disabled = true;
-  btn.textContent = 'Šaljem...';
-  if(fbMsg){fbMsg.className='modal-msg'}
-
-  var payload = {
-    p_message: message,
-    p_feedback_type: feedbackType,
-    p_email: email || null,
-    p_subject: CURRENT_CHAPTER.subject,
-    p_chapter_code: CURRENT_CHAPTER.code,
-    p_tab_index: lsLoad('mt.hrv.h01.tab', 0),
-    p_url: window.location.href,
-    p_viewport_width: window.innerWidth,
-    p_viewport_height: window.innerHeight
-  };
-
-  // Offline / placeholder mode — simulate success
-  if(SUPABASE_URL.indexOf('your-project') >= 0){
-    setTimeout(function(){
-      if(fbMsg){fbMsg.className='modal-msg show success'; fbMsg.textContent='✓ Hvala! Poruka primljena. (Offline način — nije stvarno poslano)'}
-      var form = document.getElementById('fb-form');
-      if(form) form.style.display = 'none';
-      track('feedback_submit', {type: feedbackType, offline: true}, 'engagement');
-      soundOk();
-      setTimeout(closeFeedbackModal, 2400);
-    }, 600);
-    return false;
-  }
-
-  fetch(SUPABASE_URL + '/rest/v1/rpc/submit_feedback', {
-    method: 'POST',
-    headers: {
-      'apikey': SUPABASE_ANON_KEY,
-      'Authorization': 'Bearer ' + SUPABASE_ANON_KEY,
-      'Content-Type': 'application/json'
-    },
-    body: JSON.stringify(payload)
-  }).then(function(r){return r.json()}).then(function(res){
-    if(res && res.success){
-      if(fbMsg){fbMsg.className='modal-msg show success'; fbMsg.textContent='✓ '+(res.message || 'Hvala! Primili smo tvoju poruku.')}
-      var form = document.getElementById('fb-form');
-      if(form) form.style.display = 'none';
-      track('feedback_submit', {type: feedbackType, has_email: !!email}, 'engagement');
-      soundOk();
-      setTimeout(closeFeedbackModal, 2400);
-    } else {
-      if(fbMsg){fbMsg.className='modal-msg show error'; fbMsg.textContent='✗ '+((res && res.message) || 'Nešto je pošlo krivo. Pokušaj ponovo ili pošalji e-mail direktno.')}
-      btn.disabled = false;
-      btn.textContent = 'Pošalji ›';
-      soundNg();
-    }
-  }).catch(function(){
-    if(fbMsg){fbMsg.className='modal-msg show error'; fbMsg.textContent='✗ Greška u mreži. Pošalji e-mail na maturirajgreske@gmail.com'}
-    btn.disabled = false;
-    btn.textContent = 'Pošalji ›';
-  });
-
-  return false;
+  return window.__mtPrijava(ev);
 }
 
 /* == LOCKED SIDEBAR LINK › OPEN MODAL == */
@@ -3200,7 +3118,7 @@ function detectTier(){
   /* Production: dohvati iz Supabase sessije (async, cachea rezultat) */
   /* Development: localStorage override za testing */
   var override = null;
-  try { override = localStorage.getItem('mt.user.tier'); } catch(e){}
+  override = window.__mtPlan;
   return override || 'free';
 }
 
@@ -3226,11 +3144,6 @@ function applyTier(){
   });
 }
 
-/* Pomoćno za testing iz konzole: setTier('standard') */
-function setTierLegacy(t){
-  try { localStorage.setItem('mt.user.tier', t); } catch(e){}
-  applyTier();
-}
 
 /* Init kaskada */
 if(document.readyState === 'loading'){
@@ -3725,12 +3638,12 @@ function mgClick(el){
    =========================================== */
 var QUIZ=[
   {q:\`Koje je djelo smatrano prvim velikim književnim djelom svjetske književnosti?\`,opts:[\`Ilijada\`,\`Ep o Gilgamešu\`,\`Eneida\`,\`Biblija\`],correct:1,exp:\`Ep o Gilgamešu (oko 2100. pr. Kr., Mezopotamija) stariji je od Homerovih epova za više od tisuću godina.\`},
-  {q:\`Koji je stih standard antičke epike (Homer, Vergilije)?\`,opts:[\`Pentametar\`,\`Dvanaesterac\`,\`Heksametar\`,\`Deseterac\`],correct:2,exp:\`Heksametar — šestostopni stih. Homer, Vergilije i kasnije Marulić (Judita) koriste se heksametrom.\`},
+  {q:\`Koji je stih standard antičke epike (Homer, Vergilije)?\`,opts:[\`Pentametar\`,\`Dvanaesterac\`,\`Heksametar\`,\`Deseterac\`],correct:2,exp:\`Heksametar je šestostopni stih Homerovih epova i Vergilijeve Eneide. Marulićeva Judita ispjevana je dvostruko srokovanim dvanaestercem.\`},
   {q:\`Koje djelo je napisao Sofoklo?\`,opts:[\`Medeja\`,\`Okovani Prometej\`,\`Antigona\`,\`Ćelava pjevačica\`],correct:2,exp:\`Antigona (oko 441. pr. Kr.) je Sofoklova tragedija. Medeja je Euripidova, Okovani Prometej Eshilov.\`},
   {q:\`Što je katarza?\`,opts:[\`Prvi dio tragedije prije ulaska zbora\`,\`Pročišćenje koje publika doživljava gledajući tragediju\`,\`Oholost koja vodi u propast junaka\`,\`Nagli obrat u radnji\`],correct:1,exp:\`Katarza (Aristotel, Poetika) = pročišćenje emocija kroz strah i sažaljenje tijekom gledanja tragedije.\`},
   {q:\`Koji je lik u Antigoni predstavnik državnog/ljudskog zakona?\`,opts:[\`Hemon\`,\`Tirezija\`,\`Kreont\`,\`Polinik\`],correct:2,exp:\`Kreont, novi tebanski kralj, izdaje naredbu o zabrani pokopa Polinika — predstavlja državni autoritet.\`},
   {q:\`Koja je tragička greška (hamartia) Kreonta?\`,opts:[\`Ljubav prema Antigoni\`,\`Hybris — oholost i vjerovanje da njegova riječ natkriljuje bogove\`,\`Strah od smrti\`,\`Pohlepa za zlatom\`],correct:1,exp:\`Kreontova hybris — bahata oholost prema božanskim zakonima. Klasični uzrok tragičkog pada.\`},
-  {q:\`Koje je Aristotelovo djelo najutjecajnija teorija drame ikad napisana?\`,opts:[\`Država\`,\`Metafizika\`,\`Poetika\`,\`Nikomahova etika\`],correct:2,exp:\`Poetika (4. st. pr. Kr.) — uspostavlja pojmove tragedije, katarze, hamartije, tri jedinstva.\`},
+  {q:\`U kojem djelu Aristotel razmatra tragediju i katarzu?\`,opts:[\`Država\`,\`Metafizika\`,\`Poetika\`,\`Nikomahova etika\`],correct:2,exp:\`U Poetici Aristotel opisuje učinak tragedije i razrađuje jedinstvo radnje. Pravilo triju jedinstava oblikovano je u kasnijim tumačenjima Poetike.\`},
   {q:\`Koji epitet NIJE tipičan Homerov epiteton?\`,opts:[\`brzonogi Ahilej\`,\`sivooki Atena\`,\`ružoprsta Zora\`,\`crvena Antigona\`],correct:3,exp:\`Homerovski epiteti su ustaljeni pridjevi uz likove u Ilijadi i Odiseji. "Crvena Antigona" ne postoji.\`},
   {q:\`Koji grčki pjesnik je napisao Ilijadu i Odiseju?\`,opts:[\`Homer\`,\`Hesiod\`,\`Sapfa\`,\`Anakreont\`],correct:0,exp:\`Homer (oko 8. st. pr. Kr.) — autor/sastavljač najvećih grčkih epova.\`},
   {q:\`Što je parabola u Bibliji?\`,opts:[\`Duga pripovjedna pjesma\`,\`Alegorijska priča s moralnom poukom\`,\`Svečana lirska pjesma\`,\`Proročka vizija o kraju svijeta\`],correct:1,exp:\`Parabola = alegorijska priča s moralnom poukom. Najpoznatije: Milosrdni Samaritanac, Izgubljeni sin.\`},
@@ -3740,7 +3653,7 @@ var QUIZ=[
   {q:\`Što znači "in medias res"?\`,opts:[\`Na kraju priče\`,\`Usred stvari — radnja počinje u središtu događaja\`,\`Retoričko pitanje\`,\`Preneseno značenje\`],correct:1,exp:\`Usred stvari — pripovjedni postupak gdje radnja počinje in medias res, prethodno se priča retrospektivno.\`},
   {q:\`Koja vrsta pisma se smatra prvim pismom u povijesti?\`,opts:[\`Hijeroglifi\`,\`Klinasto pismo\`,\`Glagoljica\`,\`Grčki alfabet\`],correct:1,exp:\`Klinasto pismo — oko 3200. pr. Kr. u Sumeru. Pisano trstikom na glinenim pločicama.\`},
   {q:\`Koliko pjevanja ima Ilijada?\`,opts:[\`12\`,\`16\`,\`24\`,\`36\`],correct:2,exp:\`24 pjevanja (rapsodije). Isti broj ima i Odiseja — obje su podijeljene na 24 knjige.\`},
-  {q:\`Na koga je najviše utjecala Aristotelova Poetika?\`,opts:[\`Samo na grčke tragedije\`,\`Na sve kasnije drame, posebno klasicističke\`,\`Na komediju\`,\`Na epiku\`],correct:1,exp:\`Aristotelova Poetika je temelj za sve kasnije drame — osobito francuski klasicizam (17. st.) koji strogo primjenjuje tri jedinstva.\`},
+  {q:\`U kojem je razdoblju Aristotelova Poetika poslužila kao važan uzor za oblikovanje dramskih pravila?\`,opts:[\`U Homerovo doba\`,\`U francuskome klasicizmu\`,\`U dadaizmu\`,\`U kazalištu apsurda\`],correct:1,exp:\`Poetika je bila važan uzor francuskom klasicizmu. U 17. stoljeću klasicisti primjenjuju tri jedinstva, uključujući jedinstvo mjesta.\`},
   {q:\`Koja je uloga zbora (kora) u grčkoj tragediji?\`,opts:[\`Samo pjevati između činova\`,\`Kolektivni glas koji komentira radnju i donosi moralne sudove\`,\`Glumiti manje uloge\`,\`Uvoditi nove likove\`],correct:1,exp:\`Kor je moralna vaga drame — kolektivni glas koji komentira, savjetuje likove i dijeli moralne sudove s publikom.\`},
   {q:\`Koji događaj je vrhunac Kreontove tragedije u Antigoni?\`,opts:[\`Smrt Polinika\`,\`Tirezijino proročanstvo\`,\`Smrt Antigone, Hemona i Euridike — Kreont ostaje sam\`,\`Kažnjavanje Ismene\`],correct:2,exp:\`Kreontova tragedija vrhunac je kad gubi sina Hemona i ženu Euridiku zbog vlastite tvrdoglavosti — ostaje živ da pati.\`},
   {q:\`Što je, prema Aristotelovoj definiciji tragedije, središnji element koji izaziva katarzu?\`,opts:[\`Sreća i smijeh publike\`,\`Strah i sažaljenje koje junak izaziva\`,\`Retorička virtuoznost\`,\`Jakost glumca\`],correct:1,exp:\`Aristotel: tragedija izaziva strah (fobos) i sažaljenje (éleos) — osjećaje koji publiku vode kroz katarzu (pročišćenje).\`}
@@ -4113,7 +4026,7 @@ document.addEventListener('DOMContentLoaded',function(){
  * 
  * TODO:
  * - Tier provjera mora ići preko Supabase (auth.uid() › user_subscriptions tablica)
- * - Trenutno mock kroz localStorage 'mt.pro_mode' = 'free' | 'standard' | 'pro'
+ * - Plan dolazi iz računa (window.__mtPlan, postavlja racun.js)
  * - Dnevni limiti se moraju validirati na backendu
  * 
  * Verzija: 1.0
@@ -4285,7 +4198,6 @@ document.addEventListener('DOMContentLoaded',function(){
   // ================================================
   
   const STORAGE_KEYS = {
-    tier: 'mt.pro_mode',
     daily_usage: 'mt.daily_usage',
     weekly_usage: 'mt.weekly_usage',
   };
@@ -4300,7 +4212,7 @@ document.addEventListener('DOMContentLoaded',function(){
    */
   function getTier() {
     try {
-      const stored = localStorage.getItem(STORAGE_KEYS.tier);
+      const stored = window.__mtPlan;
       if (stored === 'pro' || stored === 'standard') return stored;
       return 'free';
     } catch (e) {
@@ -4311,33 +4223,11 @@ document.addEventListener('DOMContentLoaded',function(){
   /**
    * Postavlja tier (mock — produkcija ovo radi preko Supabase).
    */
-  function setTier(tier) {
-    if (!['free', 'standard', 'pro'].includes(tier)) {
-      console.error('[tier_helper] Invalid tier:', tier);
-      return false;
-    }
-    try {
-      if (tier === 'free') {
-        localStorage.removeItem(STORAGE_KEYS.tier);
-      } else {
-        localStorage.setItem(STORAGE_KEYS.tier, tier);
-      }
-      return true;
-    } catch (e) {
-      return false;
-    }
-  }
 
   /**
    * Toggle tier (free › standard › pro › free)
    * Koristi se u dev mode-u.
    */
-  function toggleTier() {
-    const current = getTier();
-    const next = current === 'free' ? 'standard' : (current === 'standard' ? 'pro' : 'free');
-    setTier(next);
-    return next;
-  }
 
   /**
    * Provjerava ima li korisnik feature.
@@ -4554,9 +4444,6 @@ document.addEventListener('DOMContentLoaded',function(){
         
         <div class="mt-paywall-footer">
           <a href="/pretplata" class="mt-paywall-link">Vidi sve tier opcije ›</a>
-          <span class="mt-paywall-divider">·</span>
-          <button type="button" class="mt-paywall-link mt-paywall-link-btn" onclick="MT.Tier.toggleTierDevMode()">📌 Dev: Toggle tier (trenutno: \${getTier().toUpperCase()})
-          </button>
         </div>
       </div>
     \`;
@@ -4576,20 +4463,10 @@ document.addEventListener('DOMContentLoaded',function(){
     }
   }
 
-  function subscribe(tier) {
-    // TODO: Stripe Checkout integration
-    alert(\`Info: Pretplata u izradi.\\n\\nUskoro: Stripe Checkout za \${tier === 'pro' ? 'Pro 19,99€' : 'Standard 9,99€'}/mj\\n\\n(Mock: postavljen tier na \${tier.toUpperCase()})\`);
-    setTier(tier);
-    closePaywall();
-    location.reload();
+  function subscribe() {
+    location.href = '/pretplata';
   }
 
-  function toggleTierDevMode() {
-    const next = toggleTier();
-    alert(\`Info: Dev mode — tier postavljen na: \${next.toUpperCase()}\`);
-    closePaywall();
-    location.reload();
-  }
 
   // ================================================
   // SIDEBAR TIER BADGE
@@ -4637,8 +4514,6 @@ document.addEventListener('DOMContentLoaded',function(){
   window.MT.Tier = {
     // Core
     getTier,
-    setTier,
-    toggleTier,
     getTierConfig,
     
     // Features
@@ -4655,7 +4530,6 @@ document.addEventListener('DOMContentLoaded',function(){
     showPaywall,
     closePaywall,
     subscribe,
-    toggleTierDevMode,
     
     // UI
     injectSidebarBadge,

@@ -44,15 +44,15 @@ const H15A_AUTHORPROFILEH15SENOA_HTML = `    <div class="author-card">
         <p>Rođen <strong>1838.</strong> u Zagrebu (otac Čeh Alois Šenoa, majka Slovakinja). Obitelj se pohrvaćuje u preporodnom duhu. Odrastao na Gornjem gradu — Zagreb postaje centralni lik njegove književnosti. Gimnazija u Zagrebu, studij prava u Zagrebu (1857.) i <strong>Pragu</strong> (1859.–1865.). U Pragu se druži s češkim realistima i upoznaje studenta koji postaje model za <em>prijana Lovru</em>.</p>
         <p><strong>1866. se vraća u Zagreb</strong> — počinje „Šenoino doba". Urednik Pozora, kasnije Vijenca (od 1874.). Gradski bilježnik. Dramaturg HNK-a. <em>Središte hrv. kulturnog života.</em></p>
         <p><strong>Ženjen Slavkom pl. Ištvanić</strong> (1868.). Djeca: <em>Milan Šenoa</em> (kasnije i sam pisac). Produktivna karijera: povijesni romani, pripovijetke, povjestice, kritike, drame. Radi kao bilježnik, piše vikendima i noću.</p>
-        <p><strong>Umire 1881.</strong> u 43. godini od posljedica potresa 1880. (zidana kuća se urušila, ranio glavu). Ostavlja <em>Kletvu</em> nedovršenu. Zakopan je na Mirogoju. Ulica Šenoina u Zagrebu nosi njegovo ime.</p>
+        <p><strong>Umire 1881.</strong> u 43. godini. Ostavlja <em>Kletvu</em> nedovršenu. Zakopan je na Mirogoju. Ulica Šenoina u Zagrebu nosi njegovo ime.</p>
         <div class="ac-works">
           <div class="ac-works-lbl">Ključna djela</div>
           <div class="ac-work-item">
             <div class="ac-badge">📖</div>
             <div>
               <div class="ac-work-title">Prijan Lovro</div>
-              <div class="ac-work-meta">1873., <em>Vijenac</em> · Pripovijetka · 5 dijelova · „Praška novela"</div>
-              <div class="ac-work-desc">Tragična priča o inteligentnom mladiću sa sela koji se bori s malograđanskim društvom i na kraju <strong>si oduzima život</strong>. Nazvana „<em>Werther hrvatske književnosti</em>". Uokvirena pripovijetka s autobiografskim elementima (Šenoa je stvarno imao takvog cimera u Pragu). <strong>Obvezatno djelo za cjelovito čitanje 2027.</strong></div>
+              <div class="ac-work-meta">1873., <em>Vijenac</em> · Uokvirena pripovijetka</div>
+              <div class="ac-work-desc">Tragična priča o inteligentnom mladiću sa sela koji se bori s malograđanskim društvom i na kraju <strong>si oduzima život</strong>. Praški studentski život jedna je od važnih etapa radnje. <strong>Obvezatno djelo za cjelovito čitanje 2027.</strong></div>
             </div>
           </div>
           <div class="ac-work-item">
@@ -60,7 +60,7 @@ const H15A_AUTHORPROFILEH15SENOA_HTML = `    <div class="author-card">
             <div>
               <div class="ac-work-title">Zlatarevo zlato</div>
               <div class="ac-work-meta">1871., <em>Vijenac</em> · Povijesni roman</div>
-              <div class="ac-work-desc">Prvi hrv. povijesni roman. Tema: zlatarov posvojeni sin Pavao Gregorijanec, ljubavna priča u Zagrebu 16. st. Pokreće modu povijesnog romana u Hrvatskoj. Šenoa gradi mit o Zagrebu kao kulturnom središtu.</div>
+              <div class="ac-work-desc">Prvi hrv. povijesni roman. Tema je ljubav između zlatarove kćeri Dore Krupićeve i Pavla Gregorijanca u Zagrebu 16. stoljeća. Pokreće modu povijesnog romana u Hrvatskoj. Šenoa gradi mit o Zagrebu kao kulturnom središtu.</div>
             </div>
           </div>
           <div class="ac-work-item">
@@ -92,7 +92,7 @@ const H15A_AUTHORPROFILEH15SENOA_HTML = `    <div class="author-card">
             <div>
               <div class="ac-work-title">Druge pripovijetke i drame</div>
               <div class="ac-work-meta">1865.–1881. · Razne publikacije</div>
-              <div class="ac-work-desc">Branka, Prosjak Luka, Karanfil s pjesnikova groba, Mladi gospodin. Drame: Ljubica, Kanarinčeva ljubavnica. Književna kritika u Vijencu.</div>
+              <div class="ac-work-desc">Branka, Prosjak Luka, Karanfil s pjesnikova groba, Mladi gospodin. Pripovijetka Kanarinčeva ljubovca i komedija Ljubica. Književna kritika u Vijencu.</div>
             </div>
           </div>
         </div>

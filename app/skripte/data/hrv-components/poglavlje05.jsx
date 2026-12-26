@@ -499,7 +499,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
             <li><b>Predromantizam / Sturm und Drang</b> = reakcija na razum, osjećaj + priroda (~1770.–1785.)</li>
             <li><b>Weltschmerz</b> = „svjetska bol” — nesklad ideala i stvarnosti (Werther)</li>
             <li><b>Verterizam</b> = kulturni fenomen oponašanja Werthera u Europi</li>
-            <li><b>Werther efekt</b> = val samoubojstava po uzoru na Werthera</li>
+            <li><b>Wertherov učinak</b> označuje povećan rizik oponašanja samoubojstva nakon određenih medijskih prikaza ili načina izvještavanja</li>
             <li><b>Epistolarni roman</b> = roman u pismima (Werther, Perzijska pisma)</li>
             <li><b>Filozofski roman</b> = roman kao argument (Candide)</li>
             <li><b>Racionalizam</b> = razum izvor spoznaje (Descartes)</li>
@@ -894,7 +894,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
 
     <div class="con">
       <div class="cr"><div class="ck r">GREŠKA 1</div><div class="cv"><b>Tvrdnja da je Werther prosvjetiteljsko djelo.</b> <em>Werther je predromantizam (Sturm und Drang) — antiteza prosvjetiteljskom razumu.</em> Goethe namjerno piše protiv Voltairea i Albertove racionalnosti. Werther stoji na prijelazu — izrasta iz prosvjetiteljske forme, ali ispunjava je antiprosvjetiteljskim sadržajem.</div></div>
-      <div class="cr"><div class="ck r">GREŠKA 2</div><div class="cv"><b>Tvrdnja da Goethe slavi samoubojstvo.</b> <em>Goethe eksplicitno upozorava — u predgovoru drugog izdanja (1787.) piše: „I ti budi čovjek i ne slijedi njegov primjer.”</em> Goethe je užasnut Werther efektom i imitacijskim samoubojstvima. Roman istražuje psihološki kolaps, ne propagira ga.</div></div>
+      <div class="cr"><div class="ck r">GREŠKA 2</div><div class="cv"><b>Tvrdnja da Goethe slavi samoubojstvo.</b> U interpretaciji se osloni na prikaz Wertherove izolacije i urednikov prikaz završnih događaja. Razlikuj perspektivu lika od autorova stava.</div></div>
       <div class="cr"><div class="ck r">GREŠKA 3</div><div class="cv"><b>Tretiranje Alberta kao zlikovca.</b> <em>Albert je pozitivan lik — brižan, pošten, razuman.</em> Goethe ga namjerno čini simpatičnim da podvuče: tragedija nije zbog zlog suparnika, nego zbog sistemskog sukoba svjetonazora. Ako tretiraš Alberta kao negativca, promašuješ centralnu Goetheovu poantu.</div></div>
       <div class="cr"><div class="ck r">GREŠKA 4</div><div class="cv"><b>Svođenje romana na „priču o neuzvraćenoj ljubavi”.</b> <em>Werther je psihološki, filozofski i društveni roman.</em> Neuzvraćena ljubav je motor, ne tema. Tema je sukob pojedinca i društva, osjećaja i razuma, prirode i civilizacije. Ako pišeš samo o ljubavi, gubiš dubinu.</div></div>
       <div class="cr"><div class="ck r">GREŠKA 5</div><div class="cv"><b>Prepričavanje radnje umjesto interpretacije.</b> <em>Ocjenjivač zna radnju.</em> Scene navedi sažeto (1-2 rečenice), ali glavni posao je <b>interpretacija</b> — što scena znači za centralnu tvrdnju. Citiraj (kratko!), parafraziraj, povezi s tezom. Esej od 440+ riječi koji samo prepričava radnju dobije maksimalno ocjenu <em>dovoljan</em>.</div></div>
@@ -3212,89 +3212,7 @@ function closeFeedbackModal(){
 }
 
 function submitFeedback(ev){
-  ev.preventDefault();
-  var msgEl = document.getElementById('fb-message');
-  var emailEl = document.getElementById('fb-email');
-  var btn = document.getElementById('fb-submit');
-  var fbMsg = document.getElementById('fb-msg');
-  var typeEl = document.querySelector('input[name="fb-type"]:checked');
-
-  var message = (msgEl && msgEl.value || '').trim();
-  var email = (emailEl && emailEl.value || '').trim().toLowerCase();
-  var feedbackType = (typeEl && typeEl.value) || 'general';
-
-  // Validacija
-  if(message.length < 3){
-    if(fbMsg){fbMsg.className='modal-msg show error'; fbMsg.textContent='✗ Poruka mora imati barem 3 znaka.'}
-    return false;
-  }
-  if(message.length > 5000){
-    if(fbMsg){fbMsg.className='modal-msg show error'; fbMsg.textContent='✗ Poruka ne smije biti duža od 5000 znakova.'}
-    return false;
-  }
-  if(email && !/^[a-z0-9._%+-]+@[a-z0-9.-]+\\.[a-z]{2,}$/i.test(email)){
-    if(fbMsg){fbMsg.className='modal-msg show error'; fbMsg.textContent='✗ E-mail adresa nije valjana (ostavi prazno ako ne želiš odgovor).'}
-    return false;
-  }
-
-  btn.disabled = true;
-  btn.textContent = 'Šaljem...';
-  if(fbMsg){fbMsg.className='modal-msg'}
-
-  var payload = {
-    p_message: message,
-    p_feedback_type: feedbackType,
-    p_email: email || null,
-    p_subject: CURRENT_CHAPTER.subject,
-    p_chapter_code: CURRENT_CHAPTER.code,
-    p_tab_index: lsLoad('mt.hrv.h05.tab', 0),
-    p_url: window.location.href,
-    p_viewport_width: window.innerWidth,
-    p_viewport_height: window.innerHeight
-  };
-
-  // Offline / placeholder mode — simulate success
-  if(SUPABASE_URL.indexOf('your-project') >= 0){
-    setTimeout(function(){
-      if(fbMsg){fbMsg.className='modal-msg show success'; fbMsg.textContent='✓ Hvala! Poruka primljena. (Offline način — nije stvarno poslano)'}
-      var form = document.getElementById('fb-form');
-      if(form) form.style.display = 'none';
-      track('feedback_submit', {type: feedbackType, offline: true}, 'engagement');
-      soundOk();
-      setTimeout(closeFeedbackModal, 2400);
-    }, 600);
-    return false;
-  }
-
-  fetch(SUPABASE_URL + '/rest/v1/rpc/submit_feedback', {
-    method: 'POST',
-    headers: {
-      'apikey': SUPABASE_ANON_KEY,
-      'Authorization': 'Bearer ' + SUPABASE_ANON_KEY,
-      'Content-Type': 'application/json'
-    },
-    body: JSON.stringify(payload)
-  }).then(function(r){return r.json()}).then(function(res){
-    if(res && res.success){
-      if(fbMsg){fbMsg.className='modal-msg show success'; fbMsg.textContent='✓ '+(res.message || 'Hvala! Primili smo tvoju poruku.')}
-      var form = document.getElementById('fb-form');
-      if(form) form.style.display = 'none';
-      track('feedback_submit', {type: feedbackType, has_email: !!email}, 'engagement');
-      soundOk();
-      setTimeout(closeFeedbackModal, 2400);
-    } else {
-      if(fbMsg){fbMsg.className='modal-msg show error'; fbMsg.textContent='✗ '+((res && res.message) || 'Nešto je pošlo krivo. Pokušaj ponovo ili pošalji e-mail direktno.')}
-      btn.disabled = false;
-      btn.textContent = 'Pošalji ›';
-      soundNg();
-    }
-  }).catch(function(){
-    if(fbMsg){fbMsg.className='modal-msg show error'; fbMsg.textContent='✗ Greška u mreži. Pošalji e-mail na maturirajgreske@gmail.com'}
-    btn.disabled = false;
-    btn.textContent = 'Pošalji ›';
-  });
-
-  return false;
+  return window.__mtPrijava(ev);
 }
 
 /* == LOCKED SIDEBAR LINK › OPEN MODAL == */
@@ -3565,7 +3483,7 @@ function detectTier(){
   /* Production: dohvati iz Supabase sessije (async, cachea rezultat) */
   /* Development: localStorage override za testing */
   var override = null;
-  try { override = localStorage.getItem('mt.user.tier'); } catch(e){}
+  override = window.__mtPlan;
   return override || 'free';
 }
 
@@ -3591,11 +3509,6 @@ function applyTier(){
   });
 }
 
-/* Pomoćno za testing iz konzole: setTier('standard') */
-function setTierLegacy(t){
-  try { localStorage.setItem('mt.user.tier', t); } catch(e){}
-  applyTier();
-}
 
 /* Init kaskada */
 if(document.readyState === 'loading'){
@@ -4243,7 +4156,7 @@ var FC_CARDS=[
   {cat:'WERTHER',term:'Wilhelm',def:'Wertherov prijatelj, primatelj 98 pisama. Nikad se ne pojavljuje „u kadru”. Pasivni slušatelj — omogućuje čitatelju pristup Wertherovoj psihi.'},
   {cat:'WERTHER',term:'Wahlheim',def:'Izmišljeno njemačko mjesto radnje. Prototip Wetzlar (gdje je Goethe boravio 1772.). Simbol idilične prirode nasuprot gradu-društvu.'},
   {cat:'WERTHER',term:'Verterizam',def:'Kulturni fenomen — mladići Europe oponašaju Werthera: plavi frak, žuti prsluk, Ossian i Homer. Prvi globalni književni pop-fenomen.'},
-  {cat:'WERTHER',term:'Werther efekt',def:'Val imitacijskih samoubojstava po uzoru na Werthera. Neke njemačke države zabranjuju roman. Goethe 1787. dodaje upozorenje.'},
+  {cat:'WERTHER',term:'Werther efekt',def:'Povećan rizik oponašanja samoubojstva nakon određenih medijskih prikaza ili načina izvještavanja. Nazvan po Goetheovu romanu.'},
   {cat:'WERTHER',term:'Weltschmerz',def:'„Svjetska bol” — osjećaj da svijet ne zadovoljava čežnje pojedinca. Werther je prvi književni junak koji pati od Weltschmerza.'},
   {cat:'WERTHER',term:'Ossian zamjenjuje Homera',def:'Ključna rečenica u II knjizi — Werther prestaje čitati Homera (klasicizam, svjetlost) i okreće se Ossianu (melankolija, magla). Prijelaz iz prosvjetiteljstva u predromantizam.'},
   {cat:'WERTHER',term:'Scena kruha',def:'16.6.1771. — Werther vidi Lotte kako reže kruh za 8 mlađe braće i sestara. Slika materinske brižnosti. Od tog trenutka zaljubljen.'},
@@ -4451,7 +4364,7 @@ var QUIZ=[
   {q:\`Gdje se odvija radnja Werthera?\`,opts:[\`Berlinu\`,\`Wahlheimu — izmišljenom mjestu po uzoru na Wetzlar\`,\`Parizu\`,\`Frankfurtu\`],correct:1,exp:\`Radnja se odvija u izmišljenom mjestu Wahlheim. Prototip je Wetzlar, gdje je Goethe stvarno boravio u ljeto 1772. i zaljubio se u Charlotte Buff. Wahlheim simbolizira idiličnu prirodu nasuprot nerazumijevajućem gradu-društvu.\`},
   {q:\`Što znači pojam „Weltschmerz”?\`,opts:[\`Sreća pojedinca u prirodi\`,\`Svjetska bol — osjećaj nesklada između ideala i stvarnosti\`,\`Prosvjetiteljski optimizam\`,\`Klasicistička harmonija\`],correct:1,exp:\`Weltschmerz (njem. „svjetska bol”) — osjećaj da svijet ne može zadovoljiti duboke čežnje pojedinca. Werther je prvi književni junak koji pati od Weltschmerza. Centralan pojam za romantizam koji dolazi.\`},
   {q:\`Što je „verterizam”?\`,opts:[\`Filozofski pravac koji zagovara razum\`,\`Kulturni fenomen oponašanja Werthera — moda i ponašanje\`,\`Goetheov kasniji roman\`,\`Vrsta njemačke lirike\`],correct:1,exp:\`Verterizam je kulturni fenomen nakon 1774. — mladići diljem Europe oponašaju Wertherovu odjeću (plavi frak, žuti prsluk), čitaju Ossiana i Homera, pišu ispovjedna pisma. Prvi globalni književni pop-fenomen.\`},
-  {q:\`Što je „Werther efekt”?\`,opts:[\`Val imitacijskih samoubojstava po uzoru na Werthera\`,\`Goetheov stilski postupak u romanima\`,\`Njemački književni pokret\`,\`Povijesna kriza tržišta knjiga 1774.\`],correct:0,exp:\`Werther efekt je pojam moderne psihologije — val imitacijskih samoubojstava po uzoru na Werthera. Neke njemačke države (Leipzig, Kopenhagen) zabranile su roman. Goethe je 1787. dodao upozorenje: „I ti budi čovjek i ne slijedi njegov primjer.”\`},
+  {q:\`Što označuje pojam „Wertherov učinak”?\`,opts:[\`Povećan rizik oponašanja samoubojstva nakon određenih medijskih prikaza ili načina izvještavanja\`,\`Goetheov stilski postupak u romanima\`,\`Njemački književni pokret\`,\`Povijesna kriza tržišta knjiga 1774.\`],correct:0,exp:\`Pojam je nazvan po Goetheovu romanu. Istraživanja povezuju određene medijske prikaze ili načine izvještavanja s porastom rizika oponašanja.\`},
   {q:\`Kojeg pjesnika Werther čita u drugoj knjizi, umjesto Homera?\`,opts:[\`Vergilija\`,\`Ossiana\`,\`Dantea\`,\`Petrarcu\`],correct:1,exp:\`„Ossian je istisnuo Homera iz mog srca” — ključna rečenica u drugoj knjizi. Homer (klasicističko svjetlo, razum) zamijenjen je Ossianom (melankolija, magla, smrt). Simbolički prikaz Wertherova psihološkog puta od života prema smrti.\`},
   {q:\`Kako umire Werther?\`,opts:[\`Od tuberkuloze\`,\`U dvoboju s Albertom\`,\`Samoubojstvom — hitcom iz Albertova pištolja\`,\`Utopijem u Weimaru\`],correct:2,exp:\`Werther izvrši samoubojstvo 22. prosinca 1772. Posudi Albertove pištolje pod izlikom putovanja. Lotte mu ih vlastoručno predaje, drhtava, naslućujući loše. Werther ispaljuje metak u glavu u ponoć. Pokopan bez svećenika, između dvije lipe.\`},
   {q:\`Koji je neposredni poticaj Goetheu za pisanje Werthera?\`,opts:[\`Lisabonski potres 1755.\`,\`Goetheova ljubav prema Charlotti Buff + samoubojstvo prijatelja Jerusalema\`,\`Francuska revolucija 1789.\`,\`Schillerova drama Razbojnici\`],correct:1,exp:\`Goethe je 1772. u Wetzlaru zaljubljen u Charlotte Buff, zaručnicu prijatelja Kestnera. Iste godine njegov prijatelj Karl Wilhelm Jerusalem počini samoubojstvo zbog neuzvraćene ljubavi prema udatoj ženi. Goethe u 4 tjedna 1774. spaja oba iskustva u Werthera.\`},
@@ -4853,7 +4766,7 @@ document.addEventListener('DOMContentLoaded',function(){
  * 
  * TODO:
  * - Tier provjera mora ići preko Supabase (auth.uid() › user_subscriptions tablica)
- * - Trenutno mock kroz localStorage 'mt.pro_mode' = 'free' | 'standard' | 'pro'
+ * - Plan dolazi iz računa (window.__mtPlan, postavlja racun.js)
  * - Dnevni limiti se moraju validirati na backendu
  * 
  * Verzija: 1.0
@@ -5025,7 +4938,6 @@ document.addEventListener('DOMContentLoaded',function(){
   // ================================================
   
   const STORAGE_KEYS = {
-    tier: 'mt.pro_mode',
     daily_usage: 'mt.daily_usage',
     weekly_usage: 'mt.weekly_usage',
   };
@@ -5040,7 +4952,7 @@ document.addEventListener('DOMContentLoaded',function(){
    */
   function getTier() {
     try {
-      const stored = localStorage.getItem(STORAGE_KEYS.tier);
+      const stored = window.__mtPlan;
       if (stored === 'pro' || stored === 'standard') return stored;
       return 'free';
     } catch (e) {
@@ -5051,33 +4963,11 @@ document.addEventListener('DOMContentLoaded',function(){
   /**
    * Postavlja tier (mock — produkcija ovo radi preko Supabase).
    */
-  function setTier(tier) {
-    if (!['free', 'standard', 'pro'].includes(tier)) {
-      console.error('[tier_helper] Invalid tier:', tier);
-      return false;
-    }
-    try {
-      if (tier === 'free') {
-        localStorage.removeItem(STORAGE_KEYS.tier);
-      } else {
-        localStorage.setItem(STORAGE_KEYS.tier, tier);
-      }
-      return true;
-    } catch (e) {
-      return false;
-    }
-  }
 
   /**
    * Toggle tier (free › standard › pro › free)
    * Koristi se u dev mode-u.
    */
-  function toggleTier() {
-    const current = getTier();
-    const next = current === 'free' ? 'standard' : (current === 'standard' ? 'pro' : 'free');
-    setTier(next);
-    return next;
-  }
 
   /**
    * Provjerava ima li korisnik feature.
@@ -5294,9 +5184,6 @@ document.addEventListener('DOMContentLoaded',function(){
         
         <div class="mt-paywall-footer">
           <a href="/pretplata" class="mt-paywall-link">Vidi sve tier opcije ›</a>
-          <span class="mt-paywall-divider">·</span>
-          <button type="button" class="mt-paywall-link mt-paywall-link-btn" onclick="MT.Tier.toggleTierDevMode()">📌 Dev: Toggle tier (trenutno: \${getTier().toUpperCase()})
-          </button>
         </div>
       </div>
     \`;
@@ -5316,20 +5203,10 @@ document.addEventListener('DOMContentLoaded',function(){
     }
   }
 
-  function subscribe(tier) {
-    // TODO: Stripe Checkout integration
-    alert(\`Info: Pretplata u izradi.\\n\\nUskoro: Stripe Checkout za \${tier === 'pro' ? 'Pro 19,99€' : 'Standard 9,99€'}/mj\\n\\n(Mock: postavljen tier na \${tier.toUpperCase()})\`);
-    setTier(tier);
-    closePaywall();
-    location.reload();
+  function subscribe() {
+    location.href = '/pretplata';
   }
 
-  function toggleTierDevMode() {
-    const next = toggleTier();
-    alert(\`Info: Dev mode — tier postavljen na: \${next.toUpperCase()}\`);
-    closePaywall();
-    location.reload();
-  }
 
   // ================================================
   // SIDEBAR TIER BADGE
@@ -5377,8 +5254,6 @@ document.addEventListener('DOMContentLoaded',function(){
   window.MT.Tier = {
     // Core
     getTier,
-    setTier,
-    toggleTier,
     getTierConfig,
     
     // Features
@@ -5395,7 +5270,6 @@ document.addEventListener('DOMContentLoaded',function(){
     showPaywall,
     closePaywall,
     subscribe,
-    toggleTierDevMode,
     
     // UI
     injectSidebarBadge,

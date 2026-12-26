@@ -12,7 +12,7 @@ export default function Reader({ initialSubject, level, chapter }) {
   const Viewer = getSubjectViewer(initialSubject)
   return (<>
     <main className="skripte-shell">
-      <Viewer subject={selectedSubject} level={level} chapter={chapter}
+      <Viewer subject={{ ...selectedSubject, otvori: chapter }} level={level} chapter={chapter}
         onBack={() => router.push('/skripte')} />
     </main>
       <style jsx global>{`

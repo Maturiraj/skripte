@@ -327,7 +327,7 @@ export function ChapterView({ subject, chapter, module_, allChapters, onBack }) 
     <div style={{ maxWidth: 760, margin: '0 auto', padding: '28px 20px 80px' }}>
       {/* Breadcrumb */}
       <nav style={{ display: 'flex', alignItems: 'center', gap: 6, fontSize: 12, color: 'var(--muted)', marginBottom: 24, flexWrap: 'wrap' }}>
-        <button type="button" onClick={onBack || (() => window.location.assign("/skripte?sub=kem"))} style={{ background: 'none', border: 'none', color: 'var(--muted)', cursor: 'pointer', fontSize: 12, padding: 0 }}>← {module_.title}</button>
+        <button type="button" onClick={onBack || (() => window.location.assign('/skripte?sub=' + subject.id))} style={{ background: 'none', border: 'none', color: 'var(--muted)', cursor: 'pointer', fontSize: 12, padding: 0 }}>← {module_.title}</button>
       </nav>
 
       {/* Hero */}
@@ -441,8 +441,11 @@ function ModuleView({ module_, onBack, onSelectChapter }) {
 // kicker/tagline su opcionalni — bez njih se izvode iz predmeta/kategorije, pa
 // ovu komponentu novi predmeti mogu koristiti izravno bez posebnog wrappera.
 export default function StructuredSkriptaViewer({ subject, onBack, kicker, tagline }) {
-  const [selectedModule, setSelectedModule] = useState(null)
-  const [selectedChapter, setSelectedChapter] = useState(null)
+  // subject.otvori je poglavlje iz poveznice (vidi Reader.jsx).
+  const [selectedModule, setSelectedModule] = useState(
+    () => subject?.modules?.find((m) => m._chapters?.some((c) => c.slug === subject.otvori)) || null)
+  const [selectedChapter, setSelectedChapter] = useState(
+    () => selectedModule?._chapters.find((c) => c.slug === subject.otvori) || null)
 
   const resolvedKicker = kicker || CATEGORY_LABEL[getSubjectCategory(subject?.id)] || 'Skripta'
   const resolvedTagline = tagline || `Kompletna priprema za državnu maturu iz predmeta ${subject?.name || ''}.`

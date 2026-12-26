@@ -11,10 +11,12 @@
  */
 'use client';
 
+import { rasporedOpcija } from './hrvOpcije';
 import ChapterWrapper from './ChapterWrapper';
 import { SHARED_LANG_CSS } from './shared-lang-styles';
 
 import { lektiraHtml, katalogUrl, prviIspit, esejIspit } from './hrvKatalog';
+import { DIAG0_FEEDBACK_SCRIPT } from './hrvPovratnaDijagnostika';
 
 const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
 <noscript>
@@ -218,7 +220,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
   <div class="layer on" id="l0" role="tabpanel" tabindex="0">
 
     <!-- ═══════════════════════════════════
-         DIAGNOSTIKA · 10 PITANJA
+         DIJAGNOSTIKA · 12 PITANJA
     ═══════════════════════════════════ -->
     <div class="diag-wrap" id="diag0" data-state="intro">
       
@@ -226,7 +228,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
       <div class="diag-intro">
         <div class="diag-icon">🎯</div>
         <div class="diag-intro-title">Brza dijagnostika</div>
-        <div class="diag-intro-desc">10 pitanja · ~3 min · provjeri koliko znaš pravopisa prije učenja.</div>
+        <div class="diag-intro-desc">12 pitanja. Provjeri koliko znaš pravopisa prije učenja. Nakon svakog odgovora možeš pročitati objašnjenje prije nastavka.</div>
         <div class="diag-intro-actions">
           <button type="button" class="nb-btn primary" onclick="diag0Start()">🚀 Započni dijagnostiku</button>
           <button type="button" class="nb-btn" onclick="diag0Skip()">Preskoči</button>
@@ -238,7 +240,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
         <div class="diag-header">
           <div class="diag-lbl">Pravopis — dijagnostika</div>
           <div class="diag-progress-wrap"><div class="diag-progress-bar" id="d0fill"></div></div>
-          <div class="diag-meta"><span id="d0num">Pitanje 1 / 10</span> · <span id="d0correct">0 točno</span></div>
+          <div class="diag-meta"><span id="d0num">Pitanje 1 / 12</span> · <span id="d0correct">0 točno</span></div>
         </div>
         <div class="diag-body">
           <div class="diag-q" id="d0text"></div>
@@ -275,8 +277,8 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
     <div style="display:grid;gap:8px;margin:16px 0">
       
       <details class="ncvvo-detail">
-        <summary class="ncvvo-summary"><span class="ncvvo-num">1.</span>NEĆU ≠ ne ću — 4 iznimke ⭐</summary>
-        <div class="ncvvo-body"><strong>Samo 4 negacije pišu se SPOJENO:</strong> <strong>neću, nemoj, nisam, nemam</strong>. Sve ostalo uz glagol: <em>ne znam, ne mogu, ne idemo, ne radi</em> — ODVOJENO. Pravilo: glagol + ne = <strong>odvojeno</strong>, osim ta 4.</div>
+        <summary class="ncvvo-summary"><span class="ncvvo-num">1.</span>Neću i ne ću</summary>
+        <div class="ncvvo-body"><strong>Preporučeno je neću.</strong> Hrvatski pravopis zbog tradicije dopušta i ne ću. Usporedi s primjerima u kojima se čestica ne piše odvojeno od glagola, primjerice ne znam i ne mogu.</div>
       </details>
       
       <details class="ncvvo-detail">
@@ -326,12 +328,12 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
       
       <details class="ncvvo-detail">
         <summary class="ncvvo-summary"><span class="ncvvo-num">11.</span>Strana vlastita imena — pisanje ⭐</summary>
-        <div class="ncvvo-body"><strong>Strana vlastita imena pišu se u izvornome obliku:</strong> <em>Shakespeare, Newton, Einstein, Kafka, Dostoyevsky</em>. Neka su adaptirani u hrv.: <em>Lenjin, Marks (Marx)</em>. <strong>Gradovi:</strong> koristimo hrv. oblik ako postoji: <em>Pariz, Rim, London, Beč, Atena</em>. Pridjevi od stranih imena pišu se malim slovom: <em>shakespeareanski, kafkijanski</em>.</div>
+        <div class="ncvvo-body">Imena poput Shakespeare, Newton i Kafka pišu se izvorno, a imena iz ćiriličnih jezika prema uobičajenome hrvatskom izgovoru, primjerice Dostojevski. Hrvatski pravopis za pojedina zemljopisna imena navodi udomaćeni zapis, primjerice Beč.</div>
       </details>
       
       <details class="ncvvo-detail">
-        <summary class="ncvvo-summary"><span class="ncvvo-num">12.</span>Hrvatski navodnici „..." ⭐</summary>
-        <div class="ncvvo-body">U hrvatskom se koriste: <strong>„ ... „</strong> — donja i gornja devetica (ili „ ... "). <strong>NE</strong> engleski "..." (gornje šestice i devetice). U eseju su navodnici za citat, naslov unutar teksta, tuđe misli. <strong>Greška:</strong> pisanje engleskih navodnika jer je to standard u digitalnom pisanju, ali NE u školskim radovima.</div>
+        <summary class="ncvvo-summary"><span class="ncvvo-num">12.</span>Hrvatski navodnici ⭐</summary>
+        <div class="ncvvo-body">Hrvatski pravopis propisuje dva para navodnika, <strong>„…”</strong> i <strong>»…«</strong>. U eseju njima možeš označiti navod ili istaknuti naslov. Navod unutar navoda možeš označiti polunavodnicima ‘…’.</div>
       </details>
       
       <details class="ncvvo-detail">
@@ -366,7 +368,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
       
       <details class="ncvvo-detail">
         <summary class="ncvvo-summary"><span class="ncvvo-num">19.</span>Pisanje lj/nj/dž — digrafi u abecedi</summary>
-        <div class="ncvvo-body"><strong>Lj, Nj, Dž</strong> su digrafi — dva slova koja čine jedan glas i jedno abecedno mjesto. <strong>Redoslijed u abecedi:</strong> ...L, Lj, M... N, Nj, O... D, Dž, Đ, E... <strong>Pisanje velikog početnog slova:</strong> Ljubav (Lj), Njutn (Nj) — samo prvo slovo digrafa je VELIKO. <strong>Greška:</strong> <em>LJubav</em> — oba slova ne smiju biti velika.</div>
+        <div class="ncvvo-body"><strong>Lj, nj i dž</strong> dvoslovi su hrvatske abecede. U riječi džep dvoslov dž označuje jedan glas. U nadživjeti na granici nad- i živjeti imamo zasebne glasove d i ž.</div>
       </details>
       
       <details class="ncvvo-detail">
@@ -388,9 +390,9 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
       
       <div style="padding:14px;background:var(--ele);border:1px solid var(--bd);border-radius:var(--r1)">
         <div style="font-family:var(--mono);font-size:10px;letter-spacing:2px;color:var(--gold);margin-bottom:6px">NEĆU + 3 ⭐</div>
-        <div style="font-family:var(--display);font-size:14px;font-weight:700;color:var(--gold);margin-bottom:8px">4 spojene iznimke</div>
+        <div style="font-family:var(--display);font-size:14px;font-weight:700;color:var(--gold);margin-bottom:8px">Niječni oblici</div>
         <div style="font-size:12px;color:var(--t2);line-height:1.6">
-          <strong>NEĆU, NEMOJ, NISAM, NEMAM</strong> — jedine 4 spojene negacije. Sve ostalo s glagolom: ODVOJENO.
+          <strong>Neću, nemoj, nisam, nemam</strong> primjeri su sastavljenoga pisanja. Uz većinu glagola čestica ne piše se odvojeno.
         </div>
       </div>
       
@@ -414,7 +416,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
         <div style="font-family:var(--mono);font-size:10px;letter-spacing:2px;color:var(--red);margin-bottom:6px">Đ ≠ DJ ≠ GJ ⭐</div>
         <div style="font-family:var(--display);font-size:14px;font-weight:700;color:var(--gold);margin-bottom:8px">Đ pravilo</div>
         <div style="font-size:12px;color:var(--t2);line-height:1.6">
-          <strong>Đ je JEDNO slovo</strong> — rođendan, mlađi, đak. NE „dj„ ni „gj". DŽ je digraf (džep, džungla). Razlikuj!
+          Usporedi <strong>đ</strong> u riječima rođendan i mlađi s <strong>dž</strong> u riječima džep i džungla.
         </div>
       </div>
       
@@ -428,17 +430,17 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
       
       <div style="padding:14px;background:var(--ele);border:1px solid var(--bd);border-radius:var(--r1)">
         <div style="font-family:var(--mono);font-size:10px;letter-spacing:2px;color:#9b59b6;margin-bottom:6px">A-ALI-NO-NEGO ⭐</div>
-        <div style="font-family:var(--display);font-size:14px;font-weight:700;color:var(--gold);margin-bottom:8px">Zarez signali</div>
+        <div style="font-family:var(--display);font-size:14px;font-weight:700;color:var(--gold);margin-bottom:8px">Zarez uz suprotnost</div>
         <div style="font-size:12px;color:var(--t2);line-height:1.6">
-          Suprotni veznici <strong>uvijek</strong> imaju zarez prije: „Volim ga, ali se ljutim." Pamti: A-ALI-NO-NEGO = ZAREZ ide.
+          Piši zarez pri izricanju suprotnosti, primjerice „Volim ga, ali se ljutim.” Ispred usporednoga <em>nego</em> nema zareza, primjerice „Bolje je raditi nego čekati.”
         </div>
       </div>
       
       <div style="padding:14px;background:var(--ele);border:1px solid var(--bd);border-radius:var(--r1)">
         <div style="font-family:var(--mono);font-size:10px;letter-spacing:2px;color:var(--blue);margin-bottom:6px">CRTICA-SPOJNICA</div>
-        <div style="font-family:var(--display);font-size:14px;font-weight:700;color:var(--gold);margin-bottom:8px">— vs -</div>
+        <div style="font-family:var(--display);font-size:14px;font-weight:700;color:var(--gold);margin-bottom:8px">Crtica – i spojnica -</div>
         <div style="font-size:12px;color:var(--t2);line-height:1.6">
-          <strong>Crtica „—"</strong> (duga) = umetanje, dijalog. <strong>Spojnica „-"</strong> (kratka) = složenice, brojevi. „Hrvatsko-engleski„ (spojnica), „Marko — prijatelj" (crtica).
+          <strong>Crtica (–)</strong> služi za umetanje, upravni govor u tiskanome tekstu i raspon. <strong>Spojnica (-)</strong> povezuje sastavnice bez bjelina, primjerice u zapisima hrvatsko-engleski i dan-dva.
         </div>
       </div>
       
@@ -617,9 +619,9 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
           <div class="scene-arrow">▾</div>
         </div>
         <div class="scene-body">
-          <p>Praznici, blagdani, povijesni događaji — VELIKO.</p>
+          <p>Velikim početnim slovom počinju imena blagdana, praznika i povijesnih događaja.</p>
           <ul>
-            <li>Praznici: <strong>Božić, Uskrs, Nova godina, Dan državnosti, Sveti Marko</strong></li>
+            <li>Imena blagdana i praznika <strong>Božić, Uskrs, Nova godina, Dan državnosti</strong>. U izrazu <strong>sveti Marko</strong> sveti je oznaka uz ime sveca.</li>
             <li>Povijesni: <strong>Drugi svjetski rat, Domovinski rat, Bitka kod Krbavskoga polja</strong></li>
             <li>Dani u tjednu i mjeseci — <strong>MALIM</strong>: ponedjeljak, siječanj (NE Monday/January)</li>
           </ul>
@@ -631,14 +633,14 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
           <div class="scene-badge" style="background:var(--gold);color:#0F0605">5</div>
           <div class="scene-ttl">
             <div class="scene-name">ASTRONOMSKI OBJEKTI</div>
-            <div class="scene-sub">Sunce, Zemlja, Mjesec — kad su planeti</div>
+            <div class="scene-sub">Imena zvijezda, planeta i prirodnih satelita</div>
           </div>
           <div class="scene-arrow">▾</div>
         </div>
         <div class="scene-body">
-          <p>VELIKO slovo kad mislimo na <strong>astronomske objekte</strong>:</p>
+          <p>Velikim slovom počinju <strong>vlastita imena nebeskih tijela</strong>.</p>
           <ul>
-            <li>„<strong>Zemlja</strong> je treći planet od <strong>Sunca</strong>." (planeti)</li>
+            <li>„<strong>Zemlja</strong> je treći planet od <strong>Sunca</strong>.” (planet i zvijezda)</li>
             <li>„<strong>Mjesec</strong> je satelit <strong>Zemlje</strong>." (nebesko tijelo)</li>
             <li>„Sazviježđe <strong>Veliki medvjed</strong>"</li>
           </ul>
@@ -741,7 +743,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
     <div class="box-int">
       <div class="box-int-lbl">🔗 Glavno pravilo</div>
       <div class="box-int-txt">
-        <strong>Glagol = ODVOJENO. Pridjev/imenica = SPOJENO.</strong> Tu je pravopisna zamka koja najviše muči maturante. Naučiš li ovih 5 pravila — bez stresa.
+        <strong>U izrazima ne znam i ne mogu čestica ne zasebna je riječ.</strong> U riječima neznanje i nezadovoljan ne- dio je riječi. Usporedi i niječne oblike u tablici.
       </div>
     </div>
 
@@ -757,10 +759,10 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
         <tbody>
           <tr class="tbl-row-bd"><td class="tbl-cell-bold">ne + glagol</td><td style="padding:8px 10px;color:var(--green)">ne znam, ne mogu, ne radi</td><td style="padding:8px 10px;color:var(--red)">neznam, nemogu, neradi</td></tr>
           <tr class="tbl-row-bd"><td class="tbl-cell-bold">ne + pridjev</td><td style="padding:8px 10px;color:var(--green)">nezadovoljan, nesretan</td><td style="padding:8px 10px;color:var(--red)">ne zadovoljan, ne sretan</td></tr>
-          <tr class="tbl-row-bd"><td class="tbl-cell-bold">ne + imenica</td><td style="padding:8px 10px;color:var(--green)">neznanje, nesreća, nepoznat</td><td style="padding:8px 10px;color:var(--red)">ne znanje, ne sreća</td></tr>
-          <tr class="tbl-row-bd"><td class="tbl-cell-bold">Iznimke (4)</td><td style="padding:8px 10px;color:var(--green)"><strong>neću, nemoj, nisam, nemam</strong></td><td style="padding:8px 10px;color:var(--red)">ne ću, ne moj, ne sam</td></tr>
-          <tr class="tbl-row-bd"><td class="tbl-cell-bold">prijedlog + zamjenica</td><td style="padding:8px 10px;color:var(--green)">na nešto, ni o čemu, po malo</td><td style="padding:8px 10px;color:var(--red)">nanešto, nimočemu</td></tr>
-          <tr><td class="tbl-cell-bold">složenice s crticom</td><td style="padding:8px 10px;color:var(--green)">crno-bijeli, gore-dolje</td><td style="padding:8px 10px;color:var(--red)">crnobijeli, goredolje</td></tr>
+          <tr class="tbl-row-bd"><td class="tbl-cell-bold">ne + imenica</td><td style="padding:8px 10px;color:var(--green)">neznanje, nesreća, nevolja</td><td style="padding:8px 10px;color:var(--red)">ne znanje, ne sreća</td></tr>
+          <tr class="tbl-row-bd"><td class="tbl-cell-bold">Niječni oblici</td><td style="padding:8px 10px;color:var(--green)"><strong>neću, nemoj, nisam, nemam</strong></td><td style="padding:8px 10px;color:var(--red)">ne-ću, ne moj doći, ne sam bio</td></tr>
+          <tr class="tbl-row-bd"><td class="tbl-cell-bold">prijedlog + zamjenica</td><td style="padding:8px 10px;color:var(--green)">na nešto, ni o čemu, s kim</td><td style="padding:8px 10px;color:var(--red)">nanešto, niočemu, skim</td></tr>
+          <tr><td class="tbl-cell-bold">polusloženice sa spojnicom</td><td style="padding:8px 10px;color:var(--green)">crno-bijeli, gore-dolje</td><td style="padding:8px 10px;color:var(--red)">crnobijeli, goredolje</td></tr>
         </tbody>
       </table>
     </div>
@@ -773,20 +775,20 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
         <div class="scene-head">
           <div class="scene-badge" style="background:var(--gold);color:#0F0605">⭐</div>
           <div class="scene-ttl">
-            <div class="scene-name">NEGACIJA — 4 IZNIMKE</div>
+            <div class="scene-name">NIJEČNI OBLICI</div>
             <div class="scene-sub">neću, nemoj, nisam, nemam</div>
           </div>
           <div class="scene-arrow">▾</div>
         </div>
         <div class="scene-body">
-          <p>Hrvatski pravopis (2013.) priznaje samo <strong>4 spojena oblika</strong> negacije s glagolom:</p>
+          <p>Usporedi primjere sastavljenoga pisanja prema <a href="https://pravopis.hr/pravilo/jednorjecnice/33/" target="_blank" rel="noopener noreferrer">Hrvatskom pravopisu</a>.</p>
           <ul>
-            <li><strong>NEĆU</strong> — futur od „htjeti„ (NE „ne ću")</li>
-            <li><strong>NEMOJ</strong> — imperativ negacije (NE „ne moj")</li>
-            <li><strong>NISAM</strong> — perfekt od „biti„ (NE „ne sam")</li>
-            <li><strong>NEMAM</strong> — sadašnjost od „nemati„ (NE „ne mam")</li>
+            <li><strong>Neću</strong> je niječni prezent glagola htjeti. U futuru I. upotrebljava se uz infinitiv (neću doći). Dopušteno je i ne ću doći.</li>
+            <li><strong>Nemoj</strong> se piše sastavljeno u zabrani (nemoj kasniti).</li>
+            <li><strong>Nisam</strong> je niječni prezent glagola biti. U perfektu mu se pridružuje glagolski pridjev radni (nisam kasnio).</li>
+            <li><strong>Nemam</strong> je niječni oblik prezenta glagola imati.</li>
           </ul>
-          <p>SVE ostale negacije + glagol → ODVOJENO: ne znam, ne mogu, ne razumijem.</p>
+          <p>Usporedi s odvojenim pisanjem u primjerima ne znam, ne mogu i ne razumijem.</p>
         </div>
       </div>
 
@@ -800,7 +802,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
           <div class="scene-arrow">▾</div>
         </div>
         <div class="scene-body">
-          <p>Negacija + pridjev/imenica = SPOJENO (jer postaju nova riječ s novim značenjem):</p>
+          <p>Kad <strong>ne-</strong> tvori novu riječ, piše se s pridjevom ili imenicom.</p>
           <ul>
             <li><strong>nezadovoljan, nesretan, neuspješan, nepoznat, nečujno</strong></li>
             <li><strong>neznanje, nesreća, nepravda, neistina</strong></li>
@@ -819,11 +821,11 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
           <div class="scene-arrow">▾</div>
         </div>
         <div class="scene-body">
-          <p>Prijedlozi (na, u, o, po, za, ni) + neodređene zamjenice = uvijek ODVOJENO:</p>
+          <p>Prijedlog i zamjenica u sljedećim su izrazima zasebne riječi.</p>
           <ul>
-            <li><strong>na nešto, na netko, na ništa, na nigdje</strong></li>
-            <li><strong>ni o čemu, ni s kim, ni za što</strong></li>
-            <li><strong>po malo, po malome</strong> (ali „pomalo" = polagano — različito značenje!)</li>
+            <li><strong>na nešto, u nekoga, s kim</strong></li>
+            <li>Kad prijedlog dolazi uz niječnu zamjenicu, umeće se između njezinih sastavnica <strong>ni o čemu, ni s kim, ni za što</strong>.</li>
+            <li>U izrazu <strong>otići po nešto</strong> prijedlog po piše se odvojeno od zamjenice nešto. Zamjenica <strong>ponešto</strong> znači manju količinu nečega.</li>
           </ul>
         </div>
       </div>
@@ -858,13 +860,13 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
           <div class="scene-arrow">▾</div>
         </div>
         <div class="scene-body">
-          <p>Klasična zamka — riječi različito napisane, različita značenja:</p>
+          <p>Razlikuj prijedložni izraz od priloga po sastavu i značenju rečenice.</p>
           <ul>
-            <li><strong>„po malo"</strong> (odvojeno) = po malim porcijama: „uzimam po malo svaki put"</li>
-            <li><strong>„pomalo"</strong> (spojeno) = polagano, postupno: „pomalo se umaram"</li>
+            <li><strong>po malo</strong> u rečenici „Otišla sam po malo brašna” sadržava prijedlog po i količinski izraz malo brašna.</li>
+            <li><strong>pomalo</strong> je prilog koji može iskazivati manju mjeru ili postupnost. Primjer je „Danas sam pomalo zabrinut.”</li>
             <li><strong>„malo-pomalo"</strong> (spojnica) = postupno: „malo-pomalo dolazimo do cilja"</li>
           </ul>
-          <p>Slično razlikujemo: <strong>„u koliko"</strong> (kad?) vs <strong>„ukoliko"</strong> (ako).</p>
+          <p>Odvojeno se piše prijedlog i ispred upitne riječi koliko. Primjer je „U koliko sati počinje predstava?”</p>
         </div>
       </div>
 
@@ -899,28 +901,28 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
     <div class="box-int">
       <div class="box-int-lbl">🔤 Razlika u izgovoru</div>
       <div class="box-int-txt">
-        <strong>Č</strong> je tvrđi glas (jedan, čvrst), <strong>Ć</strong> je mekši (kuća, voće). <strong>Đ</strong> je jedno slovo (rođendan), <strong>DŽ</strong> je digraf (džep). NIKAD „dj„ ni „gj" za đ. U sumnji: slušaj naglasak.
+        <strong>Č i ć</strong> razlikuju riječi (pisači i pisaći). Usporedi i <strong>đ</strong> u riječi đak s dvoslovom <strong>dž</strong> u riječi džep. Ako glasove izgovaraš slično, usporedi oblike iste riječi ili potraži riječ u pravopisnome rječniku.
       </div>
     </div>
 
-    <div class="sec-hdr" style="margin-top:24px"><div class="sec-line"></div><div class="sec-badge">📚 Č vs Ć · sufiksalna pravila</div><div class="sec-line"></div></div>
+    <div class="sec-hdr" style="margin-top:24px"><div class="sec-line"></div><div class="sec-badge">📚 Č vs Ć · oblici i izvedenice</div><div class="sec-line"></div></div>
 
     <div class="table-wrap">
       <table style="width:100%;border-collapse:collapse;font-family:var(--mono);font-size:12.5px">
         <thead>
           <tr style="background:var(--ele);border-bottom:2px solid var(--gold)">
-            <th style="padding:10px;text-align:left;color:var(--gold);font-size:10.5px">SUFIKS</th>
+            <th style="padding:10px;text-align:left;color:var(--gold);font-size:10.5px">OBILJEŽJE</th>
             <th style="padding:10px;text-align:left;color:var(--blue);font-size:10.5px">SLOVO</th>
             <th style="padding:10px;text-align:left;color:var(--gold);font-size:10.5px">PRIMJERI</th>
           </tr>
         </thead>
         <tbody>
-          <tr class="tbl-row-bd"><td class="tbl-cell-bold">-čki</td><td style="padding:8px 10px;color:var(--blue)"><strong>Č</strong></td><td class="tbl-cell">njemački, slovenski, srpski</td></tr>
-          <tr class="tbl-row-bd"><td class="tbl-cell-bold">-čak</td><td style="padding:8px 10px;color:var(--blue)"><strong>Č</strong></td><td class="tbl-cell">zalogačak, krvačak</td></tr>
-          <tr class="tbl-row-bd"><td class="tbl-cell-bold">-čin</td><td style="padding:8px 10px;color:var(--blue)"><strong>Č</strong></td><td class="tbl-cell">sumnjičav, opačin</td></tr>
-          <tr class="tbl-row-bd"><td class="tbl-cell-bold">-ić (deminutiv)</td><td style="padding:8px 10px;color:var(--green)"><strong>Ć</strong></td><td class="tbl-cell">kućić, mostić, palčić</td></tr>
-          <tr class="tbl-row-bd"><td class="tbl-cell-bold">-ać (umanjenje)</td><td style="padding:8px 10px;color:var(--green)"><strong>Ć</strong></td><td class="tbl-cell">ostać, dovršać</td></tr>
-          <tr><td class="tbl-cell-bold">-ći (gerund)</td><td style="padding:8px 10px;color:var(--green)"><strong>Ć</strong></td><td class="tbl-cell">pišući, čitajući, gradeći</td></tr>
+          <tr class="tbl-row-bd"><td class="tbl-cell-bold">Pridjevi na -čki</td><td style="padding:8px 10px;color:var(--blue)"><strong>Č</strong></td><td class="tbl-cell">njemački, dječački</td></tr>
+          <tr class="tbl-row-bd"><td class="tbl-cell-bold">Vokativ</td><td style="padding:8px 10px;color:var(--blue)"><strong>Č</strong></td><td class="tbl-cell">čovjek – čovječe, stric – striče</td></tr>
+          <tr class="tbl-row-bd"><td class="tbl-cell-bold">Komparativ</td><td style="padding:8px 10px;color:var(--blue)"><strong>Č</strong></td><td class="tbl-cell">jak – jači</td></tr>
+          <tr class="tbl-row-bd"><td class="tbl-cell-bold">Umanjenice na -ić</td><td style="padding:8px 10px;color:var(--green)"><strong>Ć</strong></td><td class="tbl-cell">mostić, gradić</td></tr>
+          <tr class="tbl-row-bd"><td class="tbl-cell-bold">Komparativ</td><td style="padding:8px 10px;color:var(--green)"><strong>Ć</strong></td><td class="tbl-cell">ljut – ljući, žut – žući</td></tr>
+          <tr><td class="tbl-cell-bold">Glagolski prilog sadašnji</td><td style="padding:8px 10px;color:var(--green)"><strong>Ć</strong></td><td class="tbl-cell">pišući, čitajući, gradeći</td></tr>
         </tbody>
       </table>
     </div>
@@ -935,7 +937,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
         <div style="font-size:13px;color:var(--t2);line-height:1.6">
           <strong>Primjeri:</strong> rođendan, mlađi, pređa, đak, međaš, đavao, među, tuđina
           <br><br>
-          <strong>NIKAD ne piši „dj„ ni „gj"</strong> umjesto đ.
+          Usporedi <strong>đ</strong> u imenici đak s dvama glasovima u nizu dj u riječi djeca.
         </div>
       </div>
       
@@ -943,7 +945,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
         <div style="font-family:var(--mono);font-size:10px;letter-spacing:2px;color:var(--blue);margin-bottom:6px">DŽ — DIGRAF</div>
         <div style="font-family:var(--display);font-size:18px;font-weight:700;color:var(--gold);margin-bottom:10px">Tvrđi glas</div>
         <div style="font-size:13px;color:var(--t2);line-height:1.6">
-          <strong>Primjeri:</strong> džep, džungla, hodža, edžer, džemper, džin
+          <strong>Primjeri:</strong> džep, džungla, hodža, džemper, džin
           <br><br>
           <strong>Često u turcizmima</strong>. Slušaj — DŽ je tvrđi, kao engl. „J„ u „John".
         </div>
@@ -981,7 +983,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
     <div class="box-int">
       <div class="box-int-lbl">⸱ 6 glavnih interpunkcijskih znakova</div>
       <div class="box-int-txt">
-        Hrvatski pravopis koristi: <strong>zarez (,), točka-zarez (;), dvotočje (:), crtica (—), spojnica (-), navodnici („"), zagrade ()</strong>. Najteži je zarez — ima <strong>8 pravila</strong> kad se piše.
+        Usporedi <strong>zarez (,), točku sa zarezom (;), dvotočku (:), crticu (–), spojnicu (-), navodnike („…” ili »…«) i zagrade ( )</strong>.
       </div>
     </div>
 
@@ -997,13 +999,13 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
         </thead>
         <tbody>
           <tr class="tbl-row-bd"><td class="tbl-cell-bold">1. Nabrajanje</td><td class="tbl-cell">„Kupio sam <strong>kruh, mlijeko, jaja, sir</strong>."</td></tr>
-          <tr class="tbl-row-bd"><td class="tbl-cell-bold">2. Suprotni veznici (a, ali, no, nego, već)</td><td class="tbl-cell">„Volim ga<strong>,</strong> ali se ljutim."</td></tr>
-          <tr class="tbl-row-bd"><td class="tbl-cell-bold">3. Apozicija</td><td class="tbl-cell">„Marko<strong>,</strong> moj prijatelj<strong>,</strong> došao je."</td></tr>
-          <tr class="tbl-row-bd"><td class="tbl-cell-bold">4. Zavisne rečenice (kad/ako/jer + počinju)</td><td class="tbl-cell">„Kad dođem<strong>,</strong> javit ću ti."</td></tr>
+          <tr class="tbl-row-bd"><td class="tbl-cell-bold">2. Izricanje suprotnosti</td><td class="tbl-cell">„Volim ga<strong>,</strong> ali se ljutim."</td></tr>
+          <tr class="tbl-row-bd"><td class="tbl-cell-bold">3. Naknadno objašnjenje uz ime</td><td class="tbl-cell">„Marko<strong>,</strong> moj prijatelj<strong>,</strong> došao je."</td></tr>
+          <tr class="tbl-row-bd"><td class="tbl-cell-bold">4. Zavisna surečenica ispred glavne</td><td class="tbl-cell">„Kad dođem<strong>,</strong> javit ću ti."</td></tr>
           <tr class="tbl-row-bd"><td class="tbl-cell-bold">5. Vokativ (oslovljavanje)</td><td class="tbl-cell">„Marko<strong>,</strong> dođi ovamo!"</td></tr>
           <tr class="tbl-row-bd"><td class="tbl-cell-bold">6. Umetnute riječi (međutim, naime, dakle)</td><td class="tbl-cell">„On<strong>,</strong> međutim<strong>,</strong> nije došao."</td></tr>
-          <tr class="tbl-row-bd"><td class="tbl-cell-bold">7. Citat / direktan govor</td><td class="tbl-cell">„Rekao je<strong>:</strong> „Idem kući.""</td></tr>
-          <tr><td class="tbl-cell-bold">8. Datum (ako u sredini rečenice)</td><td class="tbl-cell">„Bio sam u Splitu 5. ožujka 2025.<strong>,</strong> a vratio se 10. ožujka."</td></tr>
+          <tr class="tbl-row-bd"><td class="tbl-cell-bold">7. Napomena nakon izjavnog navoda</td><td class="tbl-cell">„Idem kući”<strong>,</strong> rekao je.</td></tr>
+          <tr><td class="tbl-cell-bold">8. Nizanje surečenica bez veznika</td><td class="tbl-cell">Otvorila je prozor<strong>,</strong> sobu je ispunio svjež zrak.</td></tr>
         </tbody>
       </table>
     </div>
@@ -1014,19 +1016,19 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
       
       <div class="scene-card" onclick="togScene(this)">
         <div class="scene-head">
-          <div class="scene-badge" style="background:var(--gold);color:#0F0605">—</div>
+          <div class="scene-badge" style="background:var(--gold);color:#0F0605">–</div>
           <div class="scene-ttl">
-            <div class="scene-name">CRTICA „—" (dugačka)</div>
+            <div class="scene-name">CRTICA (–)</div>
             <div class="scene-sub">Umetanje misli, dijalog</div>
           </div>
           <div class="scene-arrow">▾</div>
         </div>
         <div class="scene-body">
-          <p>Crtica je <strong>dugačka</strong> (em-dash). Koristi se za:</p>
+          <p>Crtica može označavati umetanje, upravni govor u tiskanome tekstu i raspon.</p>
           <ul>
-            <li>Umetanje misli: „Marko — moj najbolji prijatelj — došao je."</li>
-            <li>Dijalog (umjesto crtice na početku reda): „— Što radiš? — Učim."</li>
-            <li>Upućivanje (npr. u rasponu): „str. 10—15"</li>
+            <li>Umetanje: Marko – moj najbolji prijatelj – došao je.</li>
+            <li>U tiskanu dijalogu crtica može uvesti svaku repliku u novome retku.</li>
+            <li>Raspon: 30 – 45 minuta. Pri bilježenju stranica u bibliografskim podatcima: str. 10–15.</li>
           </ul>
         </div>
       </div>
@@ -1036,7 +1038,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
           <div class="scene-badge" style="background:var(--gold);color:#0F0605">-</div>
           <div class="scene-ttl">
             <div class="scene-name">SPOJNICA „-" (kratka)</div>
-            <div class="scene-sub">Složenice, brojevi</div>
+            <div class="scene-sub">Složenice i približne vrijednosti</div>
           </div>
           <div class="scene-arrow">▾</div>
         </div>
@@ -1044,7 +1046,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
           <p>Spojnica je <strong>kratka</strong> (hyphen). Koristi se za:</p>
           <ul>
             <li>Složene pridjeve: „crno-bijeli„, „hrvatsko-engleski"</li>
-            <li>Spojnica brojeva: „2-3 dana„, „str. 10-15" (alternativa)</li>
+            <li>Približne vrijednosti: dva-tri dana, sat-dva</li>
             <li>Spajanje: „malo-pomalo„, „lijevo-desno"</li>
           </ul>
         </div>
@@ -1052,20 +1054,20 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
 
       <div class="scene-card" onclick="togScene(this)">
         <div class="scene-head">
-          <div class="scene-badge" style="background:var(--gold);color:#0F0605">„"</div>
+          <div class="scene-badge" style="background:var(--gold);color:#0F0605">„”</div>
           <div class="scene-ttl">
-            <div class="scene-name">NAVODNICI „..." (HR standard)</div>
+            <div class="scene-name">NAVODNICI „…” I »…«</div>
             <div class="scene-sub">Citati, naslovi, ironija</div>
           </div>
           <div class="scene-arrow">▾</div>
         </div>
         <div class="scene-body">
-          <p>Hrvatski standard: <strong>„dolje-gore"</strong> oblik (NE engleski "...").</p>
+          <p>U Hrvatskom pravopisu navedena su dva oblika, <strong>„…”</strong> i <strong>»…«</strong>.</p>
           <ul>
-            <li>Citat: <strong>„</strong>Idem kući.<strong>"</strong></li>
-            <li>Naslov: roman <strong>„</strong>Glembajevi<strong>"</strong></li>
-            <li>Ironija/iznenađenje: <strong>„</strong>genije<strong>"</strong> (sarkazam)</li>
-            <li>Citat unutar citata: 'jednostruki': „Rekao je: 'Idem!' i otišao."</li>
+            <li>Upravni govor: Rekao je: „Idem kući.”</li>
+            <li>Naslov: drama „Gospoda Glembajevi”</li>
+            <li>Ironija: „Točan” je stigao pola sata nakon početka sastanka.</li>
+            <li>Naslov u navodu: „Čitam ‘Zlatarovo zlato’.”</li>
           </ul>
         </div>
       </div>
@@ -1084,7 +1086,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
           <ul>
             <li>Pojašnjenje: „Razlog je jasan<strong>:</strong> nema vremena."</li>
             <li>Popis: „Donijeti<strong>:</strong> kruh, mlijeko, jaja."</li>
-            <li>Citat: „Rekao je<strong>:</strong> „Idem kući.""</li>
+            <li>Upravni govor: Rekao je<strong>:</strong> „Idem kući.”</li>
           </ul>
         </div>
       </div>
@@ -1095,7 +1097,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
     
     <div style="padding:14px 16px;background:rgba(74,144,217,.04);border:1px solid var(--bd);border-left:3px solid var(--blue);border-radius:var(--r2);margin:14px 0">
       <div style="font-size:13px;line-height:1.6;color:var(--t2)">
-        <strong style="color:var(--blue)">Zarez je glavna tema.</strong> Prepoznaj 8 pravila — to je 60% pitanja iz interpunkcije.
+        <strong style="color:var(--blue)">Provjeri ulogu znaka u rečenici.</strong> Isti znak može odvajati naknadno objašnjenje, označavati odnos među surečenicama ili pripadati navodu.
       </div>
     </div>
 
@@ -1118,9 +1120,9 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
     <div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">🌍 Strane riječi · kako pisati</div><div class="sec-line"></div></div>
     
     <div class="box-int">
-      <div class="box-int-lbl">🌍 Tri pristupa</div>
+      <div class="box-int-lbl">🌍 Strani izrazi i hrvatske zamjene</div>
       <div class="box-int-txt">
-        Strane riječi pišu se na 3 načina: <strong>izvorno</strong> (Shakespeare), <strong>prilagođeno</strong> (kompjuter), ili <strong>prevedeno</strong> (računalo). Pravilo: vlastita imena izvorno, općeprihvaćene tuđice prilagođeno.
+        Neprilagođene strane riječi koje odudaraju od glasovnoga sastava hrvatskoga jezika pišemo ukošeno, primjerice <em>attachment</em>. Možemo ih zamijeniti hrvatskim nazivom, primjerice <strong>privitak</strong>. Posuđenice kao džez pišemo u ustaljenom hrvatskom obliku.
       </div>
     </div>
 
@@ -1134,37 +1136,37 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
           </tr>
         </thead>
         <tbody>
-          <tr class="tbl-row-bd"><td class="tbl-cell-bold">Vlastita imena</td><td class="tbl-cell">Shakespeare, Bach, Goethe</td><td style="padding:8px 10px;font-style:italic">izvorno (NE „Šekspir")</td></tr>
-          <tr class="tbl-row-bd"><td class="tbl-cell-bold">Geografska imena</td><td class="tbl-cell">New York / Njujork, München / Minhen</td><td style="padding:8px 10px;font-style:italic">oba prihvatljiva</td></tr>
-          <tr class="tbl-row-bd"><td class="tbl-cell-bold">Tuđice (općeprihvaćene)</td><td class="tbl-cell">kompjuter, internet, mejl, kviz</td><td style="padding:8px 10px;font-style:italic">prilagođeno</td></tr>
-          <tr class="tbl-row-bd"><td class="tbl-cell-bold">Znanstveni izrazi</td><td class="tbl-cell">in vivo, in vitro, ad hoc</td><td style="padding:8px 10px;font-style:italic">izvorno (latinica)</td></tr>
-          <tr><td class="tbl-cell-bold">Brendovi / proizvodi</td><td class="tbl-cell">Coca-Cola, iPhone, Microsoft</td><td style="padding:8px 10px;font-style:italic">izvorno</td></tr>
+          <tr class="tbl-row-bd"><td class="tbl-cell-bold">Osobna imena iz jezika s latinicom</td><td class="tbl-cell">Shakespeare, Bach, Goethe</td><td style="padding:8px 10px;font-style:italic">izvorno za ova imena</td></tr>
+          <tr class="tbl-row-bd"><td class="tbl-cell-bold">Geografska imena</td><td class="tbl-cell">New York, München</td><td style="padding:8px 10px;font-style:italic">izvorni zapis</td></tr>
+          <tr class="tbl-row-bd"><td class="tbl-cell-bold">Posuđenice</td><td class="tbl-cell">džez, kviz</td><td style="padding:8px 10px;font-style:italic">prilagođeno</td></tr>
+          <tr class="tbl-row-bd"><td class="tbl-cell-bold">Latinski nazivi vrsta</td><td class="tbl-cell"><em>Homo sapiens</em></td><td style="padding:8px 10px;font-style:italic">rod velikim, oznaka vrste malim slovom</td></tr>
+          <tr><td class="tbl-cell-bold">Registrirane robne marke</td><td class="tbl-cell">Coca-Cola, iPhone, Microsoft</td><td style="padding:8px 10px;font-style:italic">prema registriranom nazivu</td></tr>
         </tbody>
       </table>
     </div>
 
-    <div class="sec-hdr" style="margin-top:24px"><div class="sec-line"></div><div class="sec-badge">🔠 Skraćenice — s točkom ili bez?</div><div class="sec-line"></div></div>
+    <div class="sec-hdr" style="margin-top:24px"><div class="sec-line"></div><div class="sec-badge">🔠 Kratice i pokrate</div><div class="sec-line"></div></div>
 
     <div style="display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:14px 0">
       
       <div style="padding:18px;background:var(--ele);border:1px solid var(--bd);border-left:3px solid var(--green);border-radius:var(--r2)">
-        <div style="font-family:var(--mono);font-size:10px;letter-spacing:2px;color:var(--green);margin-bottom:6px">SKRAĆENICE — S TOČKOM</div>
+        <div style="font-family:var(--mono);font-size:10px;letter-spacing:2px;color:var(--green);margin-bottom:6px">KRATICE — UGLAVNOM S TOČKOM</div>
         <div style="font-family:var(--display);font-size:14px;font-weight:700;color:var(--gold);margin-bottom:10px">Skraćene riječi</div>
         <div style="font-size:12.5px;color:var(--t2);line-height:1.7;font-family:var(--mono)">
-          <strong>g.</strong> = gospodin · <strong>gđa</strong> = gospođa<br>
+          <strong>g.</strong> ili <strong>gosp.</strong> = gospodin · <strong>gđa</strong> = gospođa (bez točke)<br>
           <strong>dr.</strong> = doktor · <strong>prof.</strong> = profesor<br>
           <strong>npr.</strong> = na primjer · <strong>itd.</strong> = i tako dalje<br>
           <strong>tj.</strong> = to jest · <strong>br.</strong> = broj<br>
-          <strong>str.</strong> = stranica · <strong>god.</strong> = godina<br>
-          <strong>pr. Kr.</strong> = prije Krista · <strong>n. e.</strong> = nove ere
+          <strong>str.</strong> = stranica · <strong>g.</strong> ili <strong>god.</strong> = godina<br>
+          <strong>pr. Kr.</strong> = prije Krista · <strong>po. Kr.</strong> = poslije Krista
         </div>
       </div>
       
       <div style="padding:18px;background:var(--ele);border:1px solid var(--bd);border-left:3px solid var(--blue);border-radius:var(--r2)">
-        <div style="font-family:var(--mono);font-size:10px;letter-spacing:2px;color:var(--blue);margin-bottom:6px">AKRONIMI — BEZ TOČKE</div>
-        <div style="font-family:var(--display);font-size:14px;font-weight:700;color:var(--gold);margin-bottom:10px">Inicijalne kratice</div>
+        <div style="font-family:var(--mono);font-size:10px;letter-spacing:2px;color:var(--blue);margin-bottom:6px">POKRATE — BEZ TOČKE</div>
+        <div style="font-family:var(--display);font-size:14px;font-weight:700;color:var(--gold);margin-bottom:10px">Primjeri pokrata</div>
         <div style="font-size:12.5px;color:var(--t2);line-height:1.7;font-family:var(--mono)">
-          <strong>HAZU</strong> = Hrvatska akademija znanosti<br>
+          <strong>HAZU</strong> = Hrvatska akademija znanosti i umjetnosti<br>
           <strong>INA</strong> = Industrija nafte<br>
           <strong>HEP</strong> = Hrvatska elektroprivreda<br>
           <strong>EU</strong> = Europska unija<br>
@@ -1188,12 +1190,12 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
           </tr>
         </thead>
         <tbody>
-          <tr class="tbl-row-bd"><td style="padding:6px 10px;font-weight:700">Datum</td><td style="padding:6px 10px;color:var(--green)">25. travnja 2026.</td><td style="padding:6px 10px">25.04.2026. (intl. format)</td></tr>
+          <tr class="tbl-row-bd"><td style="padding:6px 10px;font-weight:700">Datum</td><td style="padding:6px 10px;color:var(--green)">25. travnja 2026.</td><td style="padding:6px 10px">25. 4. 2026. (brojkama)</td></tr>
           <tr class="tbl-row-bd"><td style="padding:6px 10px;font-weight:700">Vrijeme</td><td style="padding:6px 10px;color:var(--green)">14:30 / 14.30</td><td style="padding:6px 10px">2:30 PM (engl.)</td></tr>
           <tr class="tbl-row-bd"><td style="padding:6px 10px;font-weight:700">Brojevi 1-10</td><td style="padding:6px 10px;color:var(--green)">pet jabuka (slovima)</td><td style="padding:6px 10px">5 jabuka (brojkama u tabelama)</td></tr>
-          <tr class="tbl-row-bd"><td style="padding:6px 10px;font-weight:700">Veliki brojevi</td><td style="padding:6px 10px;color:var(--green)">1 250 000 (razmak)</td><td style="padding:6px 10px">1.250.000 (točka)</td></tr>
+          <tr class="tbl-row-bd"><td style="padding:6px 10px;font-weight:700">Veliki brojevi</td><td style="padding:6px 10px;color:var(--green)">1 250 000 (razmak)</td><td style="padding:6px 10px">1.250.000 (dopušteno u financijskom poslovanju)</td></tr>
           <tr class="tbl-row-bd"><td style="padding:6px 10px;font-weight:700">Decimalna brojka</td><td style="padding:6px 10px;color:var(--green)">3,14 (zarez)</td><td style="padding:6px 10px">3.14 (engleski)</td></tr>
-          <tr><td style="padding:6px 10px;font-weight:700">Postotak</td><td style="padding:6px 10px;color:var(--green)">25 % (s razmakom)</td><td style="padding:6px 10px">25% (sve češće)</td></tr>
+          <tr><td style="padding:6px 10px;font-weight:700">Postotak</td><td style="padding:6px 10px;color:var(--green)">25 % (s razmakom)</td><td style="padding:6px 10px">Razmak je dio pravopisnoga zapisa.</td></tr>
         </tbody>
       </table>
     </div>
@@ -1202,7 +1204,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
     
     <div style="padding:14px 16px;background:rgba(74,144,217,.04);border:1px solid var(--bd);border-left:3px solid var(--blue);border-radius:var(--r2);margin:14px 0">
       <div style="font-size:13px;line-height:1.6;color:var(--t2)">
-        <strong style="color:var(--blue)">Manje frekventno na NCVVO,</strong> ali ako se pojavi — vrlo specifično. Pamti datume i akronime.
+        <strong style="color:var(--blue)">Pogledaj kontekst zapisa.</strong> Usporedi razmake u datumu, vremenu, uz mjerne jedinice i uz znak za postotak.
       </div>
     </div>
 
@@ -1316,9 +1318,9 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
           <tr class="tbl-row-bd"><td class="tbl-cell-bold">Veliko/malo slovo</td><td class="tbl-cell">Vlastita imena, etnonimi, praznici, astronomski objekti</td><td style="padding:8px 10px;color:var(--gold)">⭐ TOP</td></tr>
           <tr class="tbl-row-bd"><td class="tbl-cell-bold">Spojeno/odvojeno</td><td class="tbl-cell">Glagol = ODVOJENO. Pridjev/imenica = SPOJENO. Iznimke: neću, nemoj, nisam, nemam</td><td style="padding:8px 10px;color:var(--gold)">⭐ TOP</td></tr>
           <tr class="tbl-row-bd"><td class="tbl-cell-bold">Č/Ć i Đ/DŽ</td><td class="tbl-cell">Sufiksalna pravila + korijenski glasovi. Đ = jedno slovo, DŽ = digraf</td><td style="padding:8px 10px;color:var(--gold)">⭐ TOP</td></tr>
-          <tr class="tbl-row-bd"><td class="tbl-cell-bold">Interpunkcija</td><td class="tbl-cell">Zarez (8 pravila), crtica vs spojnica, hrvatski navodnici „..."</td><td style="padding:8px 10px;color:var(--gold)">⭐ TOP</td></tr>
-          <tr class="tbl-row-bd"><td class="tbl-cell-bold">Strane riječi</td><td class="tbl-cell">Vlastita izvorno (Shakespeare), tuđice prilagođeno (kompjuter)</td><td style="padding:8px 10px;color:var(--bronze)">SREDNJE</td></tr>
-          <tr><td class="tbl-cell-bold">Kratice + datumi</td><td class="tbl-cell">Skraćenice + točka. Akronimi bez točke. Datum: 25. travnja 2026.</td><td style="padding:8px 10px;color:var(--bronze)">SREDNJE</td></tr>
+          <tr class="tbl-row-bd"><td class="tbl-cell-bold">Interpunkcija</td><td class="tbl-cell">Zarez, razlika između crtice i spojnice, navodnici „…” i »…«</td><td style="padding:8px 10px;color:var(--gold)">⭐ TOP</td></tr>
+          <tr class="tbl-row-bd"><td class="tbl-cell-bold">Strane riječi</td><td class="tbl-cell">Izvorni zapis (Shakespeare), usvojena posuđenica (džez)</td><td style="padding:8px 10px;color:var(--bronze)">SREDNJE</td></tr>
+          <tr><td class="tbl-cell-bold">Kratice + datumi</td><td class="tbl-cell">Kratice uglavnom s točkom, pokrate bez točaka. Datum: 25. travnja 2026.</td><td style="padding:8px 10px;color:var(--bronze)">SREDNJE</td></tr>
         </tbody>
       </table>
     </div>
@@ -1328,11 +1330,11 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
     
     <div style="padding:18px;background:rgba(224,82,82,.04);border:1px solid var(--bd);border-left:3px solid var(--red);border-radius:var(--r2);margin:14px 0">
       <ol style="margin:0;padding-left:20px;font-size:13px;line-height:1.8;color:var(--t2)">
-        <li><strong style="color:var(--red)">neću</strong> — uvijek SPOJENO (NE „ne ću")</li>
+        <li><strong>neću</strong> je preporučeni zapis, a ne ću dopuštena inačica.</li>
         <li><strong style="color:var(--red)">ne znam, ne mogu</strong> — uvijek ODVOJENO (negacija + glagol)</li>
         <li><strong style="color:var(--red)">nezadovoljan, nesretan</strong> — uvijek SPOJENO (negacija + pridjev)</li>
         <li><strong style="color:var(--red)">Hrvat</strong> (etnonim, VELIKO) vs <strong>hrvatski</strong> (pridjev, malo)</li>
-        <li><strong style="color:var(--red)">Sunce</strong> (planet, VELIKO) vs <strong>sunce</strong> (svjetlost, malo)</li>
+        <li><strong style="color:var(--red)">Sunce</strong> je ime zvijezde, a <strong>sunce</strong> može označivati njezinu svjetlost ili toplinu.</li>
         <li><strong style="color:var(--red)">Božić, Uskrs</strong> (praznici, VELIKO) vs <strong>siječanj, ponedjeljak</strong> (mjeseci/dani, malo)</li>
         <li><strong style="color:var(--red)">rođendan</strong> (Đ jedno slovo, NE „dj")</li>
         <li><strong style="color:var(--red)">džep</strong> (DŽ digraf) vs <strong>đak</strong> (Đ jedno slovo)</li>
@@ -1349,15 +1351,15 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
     <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px;margin:14px 0">
       <div style="padding:14px;background:var(--ele);border:1px solid var(--bd);border-left:3px solid var(--gold);border-radius:var(--r1)">
         <div style="font-family:var(--mono);font-size:10px;letter-spacing:1.5px;color:var(--gold);margin-bottom:6px">Č — TVRDI</div>
-        <div style="font-size:13px;color:var(--t2);line-height:1.6">Sufiksi: -čki (njemački), -čak (zalogačak), -čin (sumnjičav). Korijen: čaj, čovjek, čvrst, učiti.</div>
+        <div style="font-size:13px;color:var(--t2);line-height:1.6">Usporedi čovjek – čovječe i jak – jači. Č se piše i u riječima čaj, mačka i ključ.</div>
       </div>
       <div style="padding:14px;background:var(--ele);border:1px solid var(--bd);border-left:3px solid var(--gold);border-radius:var(--r1)">
         <div style="font-family:var(--mono);font-size:10px;letter-spacing:1.5px;color:var(--gold);margin-bottom:6px">Ć — MEKŠI</div>
-        <div style="font-size:13px;color:var(--t2);line-height:1.6">Sufiksi: -ić (kućić), -ać (postać), -ći (pišući). Korijen: kuća, voće, ćelav, vruć.</div>
+        <div style="font-size:13px;color:var(--t2);line-height:1.6">Usporedi ljut – ljući i žut – žući. Ć se piše i u oblicima pišući i čitajući.</div>
       </div>
       <div style="padding:14px;background:var(--ele);border:1px solid var(--bd);border-left:3px solid var(--gold);border-radius:var(--r1)">
         <div style="font-family:var(--mono);font-size:10px;letter-spacing:1.5px;color:var(--gold);margin-bottom:6px">Đ — JEDNO SLOVO</div>
-        <div style="font-size:13px;color:var(--t2);line-height:1.6">rođendan, mlađi, među, đak, pređa, smeđa. NIKAD „dj„ ni „gj".</div>
+        <div style="font-size:13px;color:var(--t2);line-height:1.6">Pišemo rođendan i đak. U riječi djeca niz dj označuje dva glasa.</div>
       </div>
       <div style="padding:14px;background:var(--ele);border:1px solid var(--bd);border-left:3px solid var(--gold);border-radius:var(--r1)">
         <div style="font-family:var(--mono);font-size:10px;letter-spacing:1.5px;color:var(--gold);margin-bottom:6px">DŽ — DIGRAF</div>
@@ -5111,84 +5113,7 @@ function closeFeedbackModal(){
 }
 
 function submitFeedback(ev){
-  ev.preventDefault();
-  var msgEl = document.getElementById('fb-message');
-  var emailEl = document.getElementById('fb-email');
-  var btn = document.getElementById('fb-submit');
-  var fbMsg = document.getElementById('fb-msg');
-  var typeEl = document.querySelector('input[name="fb-type"]:checked');
-
-  var message = (msgEl && msgEl.value || '').trim();
-  var email = (emailEl && emailEl.value || '').trim().toLowerCase();
-  var feedbackType = (typeEl && typeEl.value) || 'general';
-
-  if(message.length < 3){
-    if(fbMsg){fbMsg.className='modal-msg show error'; fbMsg.textContent='✗ Poruka mora imati barem 3 znaka.'}
-    return false;
-  }
-  if(message.length > 5000){
-    if(fbMsg){fbMsg.className='modal-msg show error'; fbMsg.textContent='✗ Poruka ne smije biti dulja od 5000 znakova.'}
-    return false;
-  }
-  if(email && !/^[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}$/i.test(email)){
-    if(fbMsg){fbMsg.className='modal-msg show error'; fbMsg.textContent='✗ E-mail adresa nije valjana.'}
-    return false;
-  }
-
-  btn.disabled = true;
-  btn.textContent = 'Šaljem...';
-  if(fbMsg) fbMsg.className = 'modal-msg';
-
-  var payload = {
-    p_message: message,
-    p_feedback_type: feedbackType,
-    p_email: email || null,
-    p_subject: CURRENT_CHAPTER.subject,
-    p_chapter_code: CURRENT_CHAPTER.code,
-    p_tab_index: (function(){ try{ return JSON.parse(localStorage.getItem('mt.hrv.h25.tab') || '0') }catch(e){return 0} })(),
-    p_url: window.location.href,
-    p_viewport_width: window.innerWidth,
-    p_viewport_height: window.innerHeight
-  };
-
-  if(SUPABASE_URL.indexOf('your-project') >= 0){
-    setTimeout(function(){
-      if(fbMsg){fbMsg.className='modal-msg show success'; fbMsg.textContent='✓ Hvala! Poruka primljena.'}
-      var form = document.getElementById('fb-form');
-      if(form) form.style.display = 'none';
-      if(typeof track === 'function') track('feedback_submit', {type: feedbackType, offline: true}, 'engagement');
-      setTimeout(closeFeedbackModal, 2400);
-    }, 600);
-    return false;
-  }
-
-  fetch(SUPABASE_URL + '/rest/v1/rpc/submit_feedback', {
-    method: 'POST',
-    headers: {
-      'apikey': SUPABASE_ANON_KEY,
-      'Authorization': 'Bearer ' + SUPABASE_ANON_KEY,
-      'Content-Type': 'application/json'
-    },
-    body: JSON.stringify(payload)
-  }).then(function(r){ return r.json() }).then(function(res){
-    if(res && res.success){
-      if(fbMsg){fbMsg.className='modal-msg show success'; fbMsg.textContent='✓ '+(res.message || 'Hvala! Primili smo tvoju poruku.')}
-      var form = document.getElementById('fb-form');
-      if(form) form.style.display = 'none';
-      if(typeof track === 'function') track('feedback_submit', {type: feedbackType, has_email: !!email}, 'engagement');
-      setTimeout(closeFeedbackModal, 2400);
-    } else {
-      if(fbMsg){fbMsg.className='modal-msg show error'; fbMsg.textContent='✗ '+((res && res.message) || 'Nešto je pošlo krivo. Pokušaj ponovo ili pošalji e-mail direktno.')}
-      btn.disabled = false;
-      btn.textContent = 'Pošalji →';
-    }
-  }).catch(function(){
-    if(fbMsg){fbMsg.className='modal-msg show error'; fbMsg.textContent='✗ Greška u mreži. Pošalji e-mail na maturirajgreske@gmail.com'}
-    btn.disabled = false;
-    btn.textContent = 'Pošalji →';
-  });
-
-  return false;
+  return window.__mtPrijava(ev);
 }
 
 
@@ -5206,14 +5131,14 @@ const CP_ITEMS=[
 ];
 
 const DIAG0_Q=[
-  {q:'Kako se ispravno piše?',o:['neću','ne ću','nečú','ne-ću'],t:0,e:'Hrvatski pravopis (2013.) — futur od „htjeti" piše se „neću". Stara varijanta „ne ću" više nije ispravna.'},
+  {q:'Koji zapis niječnoga prezenta glagola htjeti Hrvatski pravopis preporučuje?',o:['neću','ne ću','nečú','ne-ću'],t:0,e:'Preporučuje se neću. Dopušteno je i ne ću zbog tradicije pisanja.'},
   {q:'Koji oblik je ispravan?',o:['neznam','ne znam','ne-znam','neznám'],t:1,e:'Negacija + glagol piše se ODVOJENO: „ne znam", „ne mogu", „ne čitam". Iznimka: neću, nemoj, nisam, nemam.'},
   {q:'Kako se piše?',o:['nezadovoljan','ne zadovoljan','ne-zadovoljan'],t:0,e:'Negacija + PRIDJEV piše se SPOJENO: „nezadovoljan", „nesretan", „nepoznat". Suprotno od glagola.'},
-  {q:'Ispravan zapis Sunce/zemlja:',o:['Sunce i Zemlja (planeti)','sunce i zemlja','SUNCE i ZEMLJA','Sunce i zemlja'],t:0,e:'Kad mislimo na ASTRONOMSKE objekte (planeti, zvijezde) — VELIKO slovo. Sunce, Zemlja, Mars, Mjesec.'},
+  {q:'Kako se pišu imena zvijezde oko koje kružimo i našega planeta?',o:['Sunce i Zemlja','sunce i zemlja','Sunce i zemlja','sunce i Zemlja'],t:0,e:'Sunce je ime zvijezde, a Zemlja ime planeta. Oba se imena pišu velikim početnim slovom.'},
   {q:'Hrvat ili hrvat?',o:['Hrvat (etnonim)','hrvat','HRVAT'],t:0,e:'Etnonim (naziv naroda) — VELIKO slovo: Hrvat, Englez, Francuz. ALI pridjev mali: hrvatski, engleski.'},
   {q:'Kako se piše „prije Krista"?',o:['pr. Kr.','pr.Kr.','PR. KR.','prije.Kristom'],t:0,e:'Skraćenica „prije Krista" piše se „pr. Kr." s razmakom između. Slično: „pos. Kr." (poslije Krista) ili „n. e." (nove ere).'},
   {q:'Koji refleks „jat" je standardan?',o:['mleko','mlijeko','mliko','mljeko'],t:1,e:'Hrvatski standard = (i)jekavski. „Mlijeko" — ne „mleko" (ekavski/srpski) ni „mliko" (ikavski/dalmatinski).'},
-  {q:'Ispravna interpunkcija?',o:['Marko, moj prijatelj, došao je.','Marko moj prijatelj došao je.','Marko-moj prijatelj-došao je.','Marko (moj prijatelj) došao je.'],t:0,e:'Apozicija (pojašnjenje uz imenicu) odvaja se ZAREZIMA s obje strane: „Marko, moj prijatelj, došao je."'},
+  {q:'U kojoj je rečenici naknadno objašnjenje pravilno odvojeno zarezima?',o:['Marko, moj prijatelj, došao je.','Marko moj prijatelj došao je.','Marko-moj prijatelj-došao je.','Marko (moj prijatelj) došao je.'],t:0,e:'Apozicija (pojašnjenje uz imenicu) odvaja se ZAREZIMA s obje strane: „Marko, moj prijatelj, došao je."'},
   {q:'Kako se piše „rođendan"?',o:['rodjendan','rođendan','rojendan','rogjendan'],t:1,e:'Glas Đ piše se uvijek slovom „đ" — „rođendan", „međaš", „pređa". NE „dj" ni „gj".'},
   {q:'Koja je riječ ispravno napisana?',o:['neznanje','ne znanje','ne-znanje'],t:0,e:'Negacija + IMENICA piše se SPOJENO: „neznanje", „neznanac", „nesreća". Drugačije od glagola (ne znam — odvojeno).'},
   {q:'Kako se piše datum 25. travnja 2026.?',o:['25. travnja 2026.','25. Travnja 2026.','25.04.2026.','25/04/2026'],t:0,e:'Hrvatski standard: „25. travnja 2026." — dan + mjesec MALIM slovom + godina + točka. „25.04.2026." je internacionalni format, prihvatljiv ali nije književni.'},
@@ -5368,7 +5293,7 @@ const POJM_DATA2 = [
   {kat:'velikoMalo', term:\`Etnonim\`, def:\`Naziv naroda — uvijek VELIKO slovo: Hrvat, Englez, Talijan. Pridjev iz njega MALIM: hrvatski, engleski.\`, star:true},
   {kat:'velikoMalo', term:\`Antroponim\`, def:\`Naziv osobe (osobno ime, prezime, nadimak) — uvijek VELIKO: Marko Marulić, Krleža, Mali Princ.\`, star:false},
   {kat:'velikoMalo', term:\`Toponim\`, def:\`Geografsko vlastito ime (grad, država, rijeka, planina) — VELIKO: Zagreb, Hrvatska, Sava, Velebit.\`, star:false},
-  {kat:'velikoMalo', term:\`Astronim\`, def:\`Naziv nebeskog tijela — VELIKO kad je astronomski objekt: Sunce, Zemlja, Mjesec. MALO kao obična pojava: lijepo sunce sija.\`, star:true},
+  {kat:'velikoMalo', term:\`Astronim\`, def:\`Vlastito ime nebeskoga tijela, npr. Sunce, Zemlja i Mjesec. Kad sunce označuje svjetlost ili toplinu, piše se malim slovom.\`, star:true},
   {kat:'velikoMalo', term:\`Praznik\`, def:\`Blagdan ili državni praznik — VELIKO: Božić, Uskrs, Nova godina, Dan državnosti.\`, star:true},
   {kat:'velikoMalo', term:\`Sazviježđe\`, def:\`Skupina zvijezda — VELIKO: Veliki medvjed, Mali medvjed, Orion, Strijelac.\`, star:false},
   {kat:'velikoMalo', term:\`Povijesni događaj\`, def:\`Naziv važnog povijesnog događaja — VELIKO (prva riječ + vlastita): Drugi svjetski rat, Domovinski rat, Bitka kod Krbavskoga polja.\`, star:true},
@@ -5377,56 +5302,56 @@ const POJM_DATA2 = [
   {kat:'velikoMalo', term:\`Mjesec / dan\`, def:\`U hrvatskom MALIM slovom: siječanj, veljača, ponedjeljak, utorak. NE kao engleski (January, Monday).\`, star:true},
 
   // SPOJENO/ODVOJENO
-  {kat:'spojeno', term:\`Negacija (ne)\`, def:\`Glagol = ODVOJENO (ne znam, ne mogu). Pridjev/imenica = SPOJENO (nezadovoljan, neznanje). 4 iznimke: neću, nemoj, nisam, nemam.\`, star:true},
-  {kat:'spojeno', term:\`Neću\`, def:\`Futur od „htjeti" — uvijek SPOJENO. „Ne ću" je stara varijanta, više nije ispravna prema pravopisu (2013.).\`, star:true},
-  {kat:'spojeno', term:\`Nemoj\`, def:\`Imperativ negacije — SPOJENO. Jedna od 4 iznimki spojene negacije.\`, star:false},
-  {kat:'spojeno', term:\`Nisam\`, def:\`Perfekt od „biti" u negaciji — SPOJENO. „Ne sam" nije ispravno.\`, star:false},
-  {kat:'spojeno', term:\`Nemam\`, def:\`Sadašnjost od „nemati" (nemati = ne + imati) — SPOJENO.\`, star:false},
-  {kat:'spojeno', term:\`Po malo / pomalo\`, def:\`„Po malo" (odvojeno) = po malim porcijama. „Pomalo" (spojeno) = polagano, postupno. Različito značenje!\`, star:true},
-  {kat:'spojeno', term:\`U koliko / ukoliko\`, def:\`„U koliko" (odvojeno) = u koje vrijeme. „Ukoliko" (spojeno) = ako.\`, star:true},
-  {kat:'spojeno', term:\`Za to / zato\`, def:\`„Za to" (odvojeno) = za tu stvar. „Zato" (spojeno) = uzrok.\`, star:false},
-  {kat:'spojeno', term:\`Spojnica „-"\`, def:\`Kratka crtica — za složenice (crno-bijeli, gore-dolje), brojeve (2-3 dana), države (hrvatsko-engleski).\`, star:true},
-  {kat:'spojeno', term:\`Crtica „—"\`, def:\`Dugačka crtica (em-dash) — za umetanje misli, dijalog, raspon brojeva. „Marko — moj prijatelj — došao je."\`, star:true},
+  {kat:'spojeno', term:\`Negacija (ne)\`, def:\`Usporedi ne znam i ne mogu s oblicima nemoj i nisam. U riječima neznanje i nezadovoljan ne je dio riječi.\`, star:true},
+  {kat:'spojeno', term:\`Neću\`, def:\`Niječni prezent glagola htjeti. Preporučuje se neću, a dopušteno je i ne ću.\`, star:true},
+  {kat:'spojeno', term:\`Nemoj\`, def:\`U zabrani se piše sastavljeno, npr. nemoj trčati.\`, star:false},
+  {kat:'spojeno', term:\`Nisam\`, def:\`Niječni prezent glagola biti. Usporedi sadašnje stanje (nisam gladan) i prošli događaj (nisam ručao).\`, star:false},
+  {kat:'spojeno', term:\`Nemam\`, def:\`Niječni oblik prezenta glagola imati. Usporedi imam vremena i nemam vremena.\`, star:false},
+  {kat:'spojeno', term:\`Po malo / pomalo\`, def:\`Pomalo je prilog u značenju donekle ili postupno. U izrazu otići po malo brašna po je prijedlog uz količinski izraz malo brašna.\`, star:true},
+  {kat:'spojeno', term:\`U koliko\`, def:\`U pitanju U koliko sati dolaziš? u je prijedlog, a koliko upitna riječ. Pišu se odvojeno.\`, star:true},
+  {kat:'spojeno', term:\`Za to / zato\`, def:\`Za to sastoji se od prijedloga za i pokazne zamjenice to. Prilog zato znači zbog toga.\`, star:false},
+  {kat:'spojeno', term:\`Spojnica „-"\`, def:\`Spojnica (-) veže sastavnice bez bjelina, npr. crno-bijeli, gore-dolje i dan-dva. Za raspon upotrebljava se crtica (–).\`, star:true},
+  {kat:'spojeno', term:\`Crtica „—"\`, def:\`Znak (–) koji može označavati umetanje, upravni govor u tiskanom tekstu ili raspon. U rasponu 30 – 45 minuta pišu se bjeline, a u bibliografskom podatku str. 10–15 ne pišu se.\`, star:true},
 
   // Č/Ć i Đ/DŽ
-  {kat:'cc', term:\`Č (tvrdi glas)\`, def:\`Tvrđi sibilant. U sufiksima: -čki (njemački), -čak (zalogačak), -čin (sumnjičav). Korijenski: čaj, čovjek, čvrst.\`, star:true},
-  {kat:'cc', term:\`Ć (mekši glas)\`, def:\`Mekši sibilant. U sufiksima: -ić (kućić), -ać (postać), -ći (pišući). Korijenski: kuća, voće, ćelav, ćup.\`, star:true},
-  {kat:'cc', term:\`Đ\`, def:\`Jedno slovo (Đ, đ). NIKAD se ne piše „dj" ni „gj". Primjeri: rođendan, mlađi, među, đak, pređa.\`, star:true},
-  {kat:'cc', term:\`DŽ\`, def:\`Digraf (dva slova: D + Ž). Tvrđi glas, češći u turcizmima: džep, džungla, hodža, džemper.\`, star:true},
-  {kat:'cc', term:\`Sufiks -čki\`, def:\`Pridjevski sufiks za jezike i etnonime — uvijek s Č: hrvatski, engleski, slovenski, njemački.\`, star:false},
-  {kat:'cc', term:\`Sufiks -ić\`, def:\`Deminutivni sufiks — uvijek s Ć: mostić, palčić, kućić, knjižić.\`, star:false},
-  {kat:'cc', term:\`Sufiks -ći\`, def:\`Gerundski sufiks (prilog sadašnji) — uvijek s Ć: pišući, čitajući, govoreći, gradeći.\`, star:false},
+  {kat:'cc', term:\`Č (tvrdi glas)\`, def:\`Č se piše u osnovi riječi čaj i mačka te u oblicima čovječe (čovjek) i jači (jak).\`, star:true},
+  {kat:'cc', term:\`Ć (mekši glas)\`, def:\`Ć se piše u osnovi riječi voće i noć te u glagolskome prilogu sadašnjem, npr. radeći.\`, star:true},
+  {kat:'cc', term:\`Đ\`, def:\`Glas đ bilježi se slovom đ, primjerice u riječima rođendan, mlađi i đak.\`, star:true},
+  {kat:'cc', term:\`DŽ\`, def:\`Dvoslov dž u riječi džep jedno je slovo hrvatske abecede. U riječi nadživjeti d i ž odvojeni su glasovi.\`, star:true},
+  {kat:'cc', term:\`Sufiks -čki\`, def:\`Usporedi pridjeve njemački i dječački s pridjevima hrvatski i slovenski koji završavaju na -ski.\`, star:false},
+  {kat:'cc', term:\`Sufiks -ić\`, def:\`U umanjenicama mostić i gradić piše se završno ć.\`, star:false},
+  {kat:'cc', term:\`Sufiks -ći\`, def:\`Glagolski prilog sadašnji tvori se od trećega lica množine prezenta i nastavka -ći (čitaju – čitajući).\`, star:false},
   {kat:'cc', term:\`Refleks „jat"\`, def:\`Stari slavenski glas. Hrvatski standard: (i)jekavski refleks: mlijeko, prije, lijep, mlijeko, vrijeme. „Pre" oblik je ekavski (srpski).\`, star:true},
   {kat:'cc', term:\`Jednačenje po zvučnosti\`, def:\`Glasovna promjena — bezvučni se izjednačava sa zvučnim suglasnikom: pod + pisati = potpisati. Ispravno pisanje: jedno slovo.\`, star:false},
   {kat:'cc', term:\`Sibilarizacija\`, def:\`Glasovna promjena — k → c, g → z, h → s ispred „i": ruka → ruci, noga → nozi, muha → musi.\`, star:false},
 
   // INTERPUNKCIJA
-  {kat:'interp', term:\`Zarez (,)\`, def:\`8 pravila kad se piše: 1. nabrajanje, 2. suprotni veznici, 3. apozicija, 4. zavisne rečenice, 5. vokativ, 6. umetnute riječi, 7. citat, 8. datum.\`, star:true},
-  {kat:'interp', term:\`Apozicija\`, def:\`Pojašnjenje uz imenicu — odvaja se zarezima s OBJE strane: „Marko, moj prijatelj, došao je."\`, star:true},
-  {kat:'interp', term:\`Vokativ\`, def:\`Padež oslovljavanja — za njim ide zarez: „Marko, dođi ovamo!", „Bože, pomozi!"\`, star:false},
-  {kat:'interp', term:\`Suprotni veznik\`, def:\`a, ali, no, nego, već — UVIJEK imaju zarez prije: „Volim ga, ali se ljutim."\`, star:true},
-  {kat:'interp', term:\`Sastavni veznik\`, def:\`i, pa, te, ni, niti — obično NEMAJU zarez (osim u nabrajanju): „Idem i učim."\`, star:false},
-  {kat:'interp', term:\`Hrvatski navodnici\`, def:\`Standard: „dolje gore" („..."). Engleski "..." nije hrvatski. Drugotni: 'jednostruki' za citat unutar citata.\`, star:true},
+  {kat:'interp', term:\`Zarez (,)\`, def:\`Zarez se piše pri nabrajanju, uz vokativ, pri izricanju suprotnosti i u drugim propisanim položajima. Datum u rečenici sam po sebi ne traži zarez.\`, star:true},
+  {kat:'interp', term:\`Apozicija\`, def:\`Objasnidbena apozicija odvojena od ostatka rečenice zarezima naziva se naknadnom. Primjer je Marko, moj prijatelj, došao je. U sintagmi grad Zagreb zarez se ne piše.\`, star:true},
+  {kat:'interp', term:\`Vokativ\`, def:\`Padež oslovljavanja. Ovisno o položaju u rečenici, vokativ se odvaja jednim ili dvama zarezima, primjerice Dođi, Marko, ovamo!\`, star:false},
+  {kat:'interp', term:\`Suprotni veznik\`, def:\`Veznici a, ali, no, nego i već pri izricanju suprotnosti. U primjeru Volim ga, ali se ljutim piše se zarez. Ispred usporednoga nego ne piše se zarez.\`, star:true},
+  {kat:'interp', term:\`Sastavni veznik\`, def:\`Veznici i, pa, te, ni i niti običnu sastavnu vezu tvore bez zareza. Ispred pa i te piše se zarez kada surečenice izriču uzrok i posljedicu.\`, star:false},
+  {kat:'interp', term:\`Hrvatski navodnici\`, def:\`Hrvatski pravopis navodi oblike „…” i »…«. Navod unutar navoda može se označiti polunavodnicima ‘…’.\`, star:true},
   {kat:'interp', term:\`Točka-zarez (;)\`, def:\`Razdvaja srodne dijelove rečenice (jače od zareza, slabije od točke). Često u dugim popisima ili povezanim rečenicama.\`, star:false},
   {kat:'interp', term:\`Dvotočje (:)\`, def:\`Uvodi pojašnjenje, popis ili citat: „Razlog je jasan: nema vremena.", „Donijeti: kruh, jaja."\`, star:false},
   {kat:'interp', term:\`Zagrade ()\`, def:\`Za umetnuta pojašnjenja, dodatne informacije, alternative. „Zagreb (glavni grad) ima..."\`, star:false},
   {kat:'interp', term:\`Trotočje (...)\`, def:\`Naznačuje izostavljanje, prekid misli, neizgovoreno: „Mislim..."\`, star:false},
 
   // STRANE RIJEČI / KRATICE
-  {kat:'strane', term:\`Tuđica\`, def:\`Strana riječ koja je ušla u jezik. Općeprihvaćene = prilagođeno: kompjuter, internet, mejl. Mlade ili specifične = izvorno.\`, star:true},
+  {kat:'strane', term:\`Tuđica\`, def:\`Riječ stranog podrijetla. Pisanje ovisi o prilagođenosti hrvatskomu jeziku. Neprilagođeni attachment piše se ukošeno, a moguća je hrvatska zamjena privitak.\`, star:true},
   {kat:'strane', term:\`Posuđenica\`, def:\`Riječ preuzeta iz drugog jezika i prilagođena hrvatskom: pidžama (eng. pyjamas), garaža (fr. garage).\`, star:false},
   {kat:'strane', term:\`Internacionalizam\`, def:\`Riječ poznata u mnogim jezicima, najčešće latinskoga ili grčkoga porijekla: politika, demokracija, biologija.\`, star:false},
-  {kat:'strane', term:\`Akronim\`, def:\`Skraćenica nastala od početnih slova više riječi — pišu se VELIKIM slovima BEZ točaka: HAZU, INA, EU, NATO, RH.\`, star:true},
-  {kat:'strane', term:\`Skraćenica\`, def:\`Skraćeni oblik riječi — MALIM slovima S TOČKOM: g., gđa, dr., prof., npr., itd., tj., br., str.\`, star:true},
+  {kat:'strane', term:\`Akronim\`, def:\`Pokrata nastala od početnih slova više riječi. Primjeri HAZU, EU i RH pišu se velikim slovima bez točaka.\`, star:true},
+  {kat:'strane', term:\`Skraćenica\`, def:\`Skraćeni oblik riječi. U pravilu završava točkom, npr. dr. i str. Kratice poput gđa nemaju točku.\`, star:true},
   {kat:'strane', term:\`Inicijalna kratica\`, def:\`Akronim ili pokrata — vidi „Akronim". Razlikuj od skraćenice (riječ + točka).\`, star:false},
-  {kat:'strane', term:\`Pisanje datuma (HR)\`, def:\`Standard: „25. travnja 2026." — dan + točka, mjesec MALIM (genitiv), godina + točka. „25.04.2026." je internacionalni format.\`, star:true},
+  {kat:'strane', term:\`Pisanje datuma (HR)\`, def:\`U zapisu 25. travnja 2026. naziv je mjeseca u genitivu i piše se malim početnim slovom. U brojčanome zapisu 25. 4. 2026. sastavnice razdvajamo bjelinama.\`, star:true},
   {kat:'strane', term:\`Pisanje vremena\`, def:\`Hrvatski standard: 24-satni format „14:30" ili „14.30". Ne „2:30 PM" (engleski).\`, star:false},
   {kat:'strane', term:\`Decimalni separator\`, def:\`Hrvatski: ZAREZ (3,14). Engleski: TOČKA (3.14). Razmak za tisuće: 1 250 000.\`, star:false},
-  {kat:'strane', term:\`Postotak (%)\`, def:\`Standard: razmak između broja i %: „25 %". Bez razmaka sve češće, ali nije književni standard.\`, star:false},
+  {kat:'strane', term:\`Postotak (%)\`, def:\`Između broja i znaka % piše se bjelina, primjerice 25 %.\`, star:false},
 
   // PRAVOPISNE INSTITUCIJE
   {kat:'instit', term:\`Hrvatski pravopis (2013)\`, def:\`Službeni pravopis Instituta za hrvatski jezik i jezikoslovlje (IHJJ). Slovo zakona za maturu.\`, star:true},
-  {kat:'instit', term:\`IHJJ\`, def:\`Institut za hrvatski jezik i jezikoslovlje — službena hrvatska jezikoslovna ustanova (Zagreb).\`, star:false},
+  {kat:'instit', term:\`IHJJ\`, def:\`IHJJ je pokrata povijesnog naziva Institut za hrvatski jezik i jezikoslovlje.\`, star:false},
   {kat:'instit', term:\`Hrvatska školska gramatika\`, def:\`Norma koja se uči u školama — obuhvaća pravopis, gramatiku, sintaksu. Autorizirana od MZO.\`, star:false},
   {kat:'instit', term:\`HAZU\`, def:\`Hrvatska akademija znanosti i umjetnosti (osnovana 1866. kao JAZU). Najviša hrvatska znanstvena institucija.\`, star:false},
   {kat:'instit', term:\`Razred za filološke znanosti HAZU\`, def:\`Tijelo HAZU koje raspravlja o pitanjima hrvatskoga jezika i pismenosti.\`, star:false},
@@ -5448,9 +5373,9 @@ const POJM_DATA2 = [
 
   // MNEMOTEHNIKE I ZAMKE
   {kat:'mnemo', term:\`A-ALI-NO-NEGO\`, def:\`Mnemotehnika: SUPROTNI veznici uvijek imaju ZAREZ prije njih. „Volim ga, ali se ljutim."\`, star:true},
-  {kat:'mnemo', term:\`NEĆU + 3\`, def:\`Mnemotehnika: jedine 4 spojene negacije: NEĆU, NEMOJ, NISAM, NEMAM. Sve ostalo s glagolom: ODVOJENO.\`, star:true},
+  {kat:'mnemo', term:\`NEĆU + 3\`, def:\`Četiri primjera sastavljenoga pisanja različitih glagolskih oblika jesu neću, nemoj, nisam i nemam.\`, star:true},
   {kat:'mnemo', term:\`Č grebe, Ć teče\`, def:\`Mnemotehnika: Č je tvrđi glas, Ć je mekši. Slušaj naglasak — pomaže razlikovati u sumnji.\`, star:false},
-  {kat:'mnemo', term:\`Đ ≠ DJ ≠ GJ\`, def:\`Mnemotehnika: Đ je JEDNO slovo. NIKAD ne piši „dj" ni „gj". DŽ je drugačije (digraf).\`, star:true},
+  {kat:'mnemo', term:\`Đ ≠ DJ ≠ GJ\`, def:\`Razlikuj đ u riječi đak i niz d i j u riječi djeca. U džep pišemo dvoslov dž.\`, star:true},
   {kat:'mnemo', term:\`Glagol ODVOJI, pridjev SPOJI\`, def:\`Mnemotehnika za negaciju: „ne znam" (gl, odvojeno), „nezadovoljan" (prid, spojeno).\`, star:true},
   {kat:'mnemo', term:\`PRIJE-GDJE-LIJEP\`, def:\`Mnemotehnika za jat: u sumnji uzimaj (i)je oblik. Hrvatski standard: prije, gdje, lijep, mlijeko.\`, star:true},
   {kat:'mnemo', term:\`SKRAĆENICE = TOČKA\`, def:\`Mnemotehnika: skraćenice riječi imaju TOČKU (g., dr., prof.). Akronimi NE (HAZU, EU, NATO).\`, star:true},
@@ -8757,19 +8682,9 @@ function d0Show(){
   if(text)text.textContent=q.q;
   const opts=document.getElementById('d0opts');
   if(!opts)return;
-  opts.innerHTML='';
-  q.o.forEach((o,i)=>{
-    const btn=document.createElement('button');
-    btn.className='diag-opt';btn.textContent=o;
-    btn.onclick=()=>{
-      opts.querySelectorAll('.diag-opt').forEach(b=>b.onclick=null);
-      if(i===q.t){btn.classList.add('correct');d0score++;}
-      else{btn.classList.add('wrong');opts.querySelectorAll('.diag-opt')[q.t].classList.add('correct');}
-      setTimeout(()=>{d0idx++;d0Show();},900);
-    };
-    opts.appendChild(btn);
-  });
+  d0RenderChoices(q, opts);
 }
+${DIAG0_FEEDBACK_SCRIPT}
 function diag0End(){
   const _d0=document.getElementById('diag0');if(_d0)_d0.dataset.state='result';
   const pct=Math.round(d0score/DIAG0_Q.length*100);
@@ -9973,215 +9888,216 @@ if(typeof _origSwAudio === 'function'){
 // PRAVOPIS — 200 PITANJA · podijeljena u 5 kategorija
 // vm = veliko/malo, so = spojeno/odvojeno, cc = č/ć i đ/dž, ip = interpunkcija, sr = strane riječi/kratice
 // ═══════════════════════════════════
+${rasporedOpcija}
 const PRAV_QS = [
   // ━━━ VELIKO/MALO (40) ━━━
   {cat:'vm', q:\`Kako se piše naziv naroda?\`, opts:[\`Hrvat\`, \`hrvat\`], correct:0, e:\`Etnonim VELIKO. Pridjev malo: hrvatski.\`},
-  {cat:'vm', q:\`Pridjev iz „Hrvat"?\`, opts:[\`Hrvatski\`, \`hrvatski\`], correct:1, e:\`Pridjevi iz etnonima MALIM: hrvatski, engleski, talijanski.\`},
-  {cat:'vm', q:\`Praznik:\`, opts:[\`Božić\`, \`božić\`], correct:0, e:\`Praznici uvijek VELIKO: Božić, Uskrs, Nova godina.\`},
+  {cat:'vm', q:\`Dopuni izraz. Posudila je ___ roman.\`, opts:[\`hrvatski\`, \`Hrvatski\`], correct:0, e:\`Od imena Hrvat nastaje pridjev hrvatski. U ovom se izrazu piše malim početnim slovom.\`},
+  {cat:'vm', q:\`Dopuni rečenicu. Za ___ idemo baki.\`, opts:[\`Božić\`, \`božić\`], correct:0, e:\`Ime blagdana Božić piše se velikim početnim slovom.\`},
   {cat:'vm', q:\`Mjesec:\`, opts:[\`Siječanj\`, \`siječanj\`], correct:1, e:\`Mjeseci u hrvatskom MALIM: siječanj, veljača, ožujak.\`},
   {cat:'vm', q:\`Dan u tjednu:\`, opts:[\`Ponedjeljak\`, \`ponedjeljak\`], correct:1, e:\`Dani u tjednu MALIM: ponedjeljak, utorak, srijeda.\`},
-  {cat:'vm', q:\`Planet:\`, opts:[\`Zemlja je 3. planet\`, \`zemlja je 3. planet\`], correct:0, e:\`Astronomski objekt VELIKO: Zemlja, Sunce, Mjesec.\`},
-  {cat:'vm', q:\`Obična pojava:\`, opts:[\`Lijepo Sunce sija\`, \`Lijepo sunce sija\`], correct:1, e:\`Sunce kao svjetlost = MALO. Sunce kao planet = VELIKO.\`},
-  {cat:'vm', q:\`Drugi svjetski rat:\`, opts:[\`Drugi svjetski rat\`, \`drugi svjetski rat\`], correct:0, e:\`Povijesni događaji VELIKO (prva riječ + vlastita imena).\`},
-  {cat:'vm', q:\`Domovinski rat:\`, opts:[\`Domovinski rat\`, \`domovinski rat\`], correct:0, e:\`Povijesni događaj — VELIKO.\`},
+  {cat:'vm', q:\`Dopuni rečenicu o našem planetu. Živimo na ___.\`, opts:[\`Zemlji\`, \`zemlji\`], correct:0, e:\`Zemlja je ime našega planeta. Kad zemlja označuje tlo, piše se malim početnim slovom.\`},
+  {cat:'vm', q:\`Dopuni rečenicu o sunčevoj svjetlosti. Djeca se igraju na ___.\`, opts:[\`suncu\`, \`Suncu\`], correct:0, e:\`Malo slovo upotrebljavamo kad sunce označuje svjetlost ili toplinu. Sunce je ime zvijezde.\`},
+  {cat:'vm', q:\`Dopuni naziv rata koji je u Europi počeo 1939. godine. Učili smo o ___.\`, opts:[\`Drugome svjetskom ratu\`, \`drugome svjetskom ratu\`], correct:0, e:\`U višerječnome imenu Drugi svjetski rat veliko je početno slovo prve riječi.\`},
+  {cat:'vm', q:\`Dopuni rečenicu. U muzeju smo razgledali izložbu o ___.\`, opts:[\`Domovinskome ratu\`, \`domovinskome ratu\`], correct:0, e:\`Domovinski rat ime je povijesnoga događaja. Velikim se početnim slovom piše prva riječ.\`},
   {cat:'vm', q:\`HAZU:\`, opts:[\`Hrvatska akademija znanosti i umjetnosti\`, \`hrvatska Akademija znanosti i umjetnosti\`], correct:0, e:\`Naziv institucije: prva riječ VELIKO + vlastita imena.\`},
-  {cat:'vm', q:\`Sveučilište:\`, opts:[\`Sveučilište u Zagrebu\`, \`sveučilište u Zagrebu\`], correct:0, e:\`Naziv institucije VELIKO.\`},
-  {cat:'vm', q:\`Naslov knjige:\`, opts:[\`Smrt Smail-Age Čengića\`, \`Smrt Smail-age Čengića\`], correct:1, e:\`Naslovi: prva riječ velika + vlastita imena. „Age" je opće ime u sastavu.\`},
-  {cat:'vm', q:\`Geografski naziv:\`, opts:[\`Plitvička Jezera\`, \`Plitvička jezera\`], correct:1, e:\`Plitvička (vlastita) + jezera (opća) = veliko + malo.\`},
-  {cat:'vm', q:\`More:\`, opts:[\`Jadransko More\`, \`Jadransko more\`], correct:1, e:\`Jadransko (vlastita) + more (opća). Pravilo: prva velika, ostale male osim vlastitih.\`},
-  {cat:'vm', q:\`Engleski jezik:\`, opts:[\`engleski jezik\`, \`Engleski jezik\`], correct:0, e:\`Naziv jezika MALIM: engleski, hrvatski, njemački.\`},
-  {cat:'vm', q:\`Bog:\`, opts:[\`Bog\`, \`bog\`], correct:0, e:\`U religijskim tekstovima: Bog (kao osoba) — VELIKO.\`},
-  {cat:'vm', q:\`Sveti Marko:\`, opts:[\`Sveti Marko\`, \`sveti Marko\`], correct:0, e:\`Sveci VELIKO: Sveti Marko, Sveta Marija.\`},
-  {cat:'vm', q:\`Akademik:\`, opts:[\`akademik Marin Marulić\`, \`Akademik Marin Marulić\`], correct:0, e:\`Titule MALIM (kad nisu na početku rečenice).\`},
-  {cat:'vm', q:\`Vi (oslovljavanje):\`, opts:[\`Vi (kad oslovljavaš s poštovanjem)\`, \`vi (uvijek malo)\`], correct:0, e:\`„Vi" iz pristojnosti VELIKO; „vi" za skupinu osoba — MALIM.\`},
+  {cat:'vm', q:\`Dopuni službeno ime ustanove. Studira na ___.\`, opts:[\`Sveučilištu u Zagrebu\`, \`sveučilištu u Zagrebu\`], correct:0, e:\`Velikim se početnim slovom pišu prva riječ imena ustanove i ime grada u njegovu sastavu.\`},
+  {cat:'vm', q:\`Koji je zapis naslova Mažuranićeva spjeva pravilan?\`, opts:[\`Smrt Smail-age Čengića\`, \`Smrt Smail-Age Čengića\`], correct:0, e:\`Velikim slovom počinju prva riječ i vlastito ime u naslovu. Titula aga u imenu Smail-aga piše se malim slovom.\`},
+  {cat:'vm', q:\`Dopuni ime skupine jezera. Izložba prikazuje ___.\`, opts:[\`Plitvička jezera\`, \`Plitvička Jezera\`], correct:0, e:\`U imenu skupine jezera samo prva riječ ima veliko početno slovo. Plitvička Jezera ime je naselja.\`},
+  {cat:'vm', q:\`Dopuni rečenicu. S otoka se pruža pogled na ___.\`, opts:[\`Jadransko more\`, \`Jadransko More\`], correct:0, e:\`U imenu mora veliko je početno slovo prve riječi. Riječ more u tome imenu pišemo malim slovom.\`},
+  {cat:'vm', q:\`Dopuni rečenicu o jeziku kojim netko govori. Govori ___.\`, opts:[\`engleski jezik\`, \`Engleski jezik\`], correct:0, e:\`Naziv jezika počinje malim slovom. Veliko slovo upotrebljava se u službenome imenu školskoga predmeta Engleski jezik.\`},
+  {cat:'vm', q:\`Koji zapis označuje kršćanskoga Stvoritelja u rečenici Vjernica se moli ___?\`, opts:[\`Bogu\`, \`bogu\`], correct:0, e:\`Bog se piše velikim slovom kad označuje kršćanskoga Stvoritelja. Malim se slovom piše opća imenica bog, npr. Zeus je grčki bog.\`},
+  {cat:'vm', q:\`Dopuni rečenicu koja opisuje prikaz sveca. Na slici je prikazan ___.\`, opts:[\`sveti Marko\`, \`Sveti Marko\`], correct:0, e:\`Riječ sveti uz ime sveca unutar rečenice piše se malim početnim slovom.\`},
+  {cat:'vm', q:\`Dopuni rečenicu titulom. Na skupu je govorio ___ Mislav Ježić.\`, opts:[\`akademik\`, \`Akademik\`], correct:0, e:\`Titula akademik u sredini rečenice ispred imena piše se malim početnim slovom.\`},
+  {cat:'vm', q:\`Kako u pismu iz poštovanja osloviti jednoga određenog primatelja? Želim ___ ugodan dan.\`, opts:[\`Vam\`, \`vam\`], correct:0, e:\`Kad se iz poštovanja obraćamo određenoj osobi, pišemo Vi i Vam. Kad se obraćamo skupini ljudi, pišemo vi i vam.\`},
   {cat:'vm', q:\`Etnonim Crnogorac:\`, opts:[\`Crnogorac\`, \`crnogorac\`], correct:0, e:\`Etnonimi (Crnogorac, Bosanac, Srbin) — VELIKO.\`},
-  {cat:'vm', q:\`Predsjednik:\`, opts:[\`predsjednik Republike Hrvatske\`, \`Predsjednik Republike Hrvatske\`], correct:0, e:\`Naziv funkcije MALIM: predsjednik, ministar.\`},
+  {cat:'vm', q:\`Dopuni rečenicu nazivom dužnosti. Na sastanak je stigao ___.\`, opts:[\`predsjednik Republike Hrvatske\`, \`Predsjednik Republike Hrvatske\`], correct:0, e:\`Naziv dužnosti predsjednik piše se malim slovom. Republika Hrvatska službeno je ime države.\`},
   {cat:'vm', q:\`Tvrtka:\`, opts:[\`Konzum\`, \`konzum\`], correct:0, e:\`Imena tvrtki VELIKO: Konzum, Ina, Plodine.\`},
-  {cat:'vm', q:\`Stupanj časti:\`, opts:[\`dr. sc.\`, \`Dr. sc.\`], correct:0, e:\`Skraćenica titule MALIM (osim na početku rečenice).\`},
-  {cat:'vm', q:\`Marka auta:\`, opts:[\`Mercedes\`, \`mercedes\`], correct:0, e:\`Brendovi VELIKO kao vlastite imenice.\`},
+  {cat:'vm', q:\`Kako se u sredini rečenice piše kratica za doktora znanosti?\`, opts:[\`dr. sc.\`, \`Dr. sc.\`], correct:0, e:\`Kratica dr. sc. označuje akademski stupanj i unutar rečenice počinje malim slovom.\`},
+  {cat:'vm', q:\`Kako se na popisu proizvođačevih robnih marki piše ime marke automobila?\`, opts:[\`Mercedes\`, \`mercedes\`], correct:0, e:\`Ime robne marke počinje velikim slovom. Za automobil u svakodnevnoj komunikaciji Hrvatski pravopis dopušta i prilagođeno mercedes.\`},
   {cat:'vm', q:\`Naziv mjesta u rečenici:\`, opts:[\`Bio sam u Zagrebu\`, \`Bio sam u zagrebu\`], correct:0, e:\`Vlastita imena VELIKO uvijek (i u kosim padežima).\`},
-  {cat:'vm', q:\`Bivše ime države:\`, opts:[\`Sovjetski Savez\`, \`sovjetski savez\`], correct:0, e:\`Naziv države VELIKO.\`},
+  {cat:'vm', q:\`Dopuni ime bivše države. Dokumenti su stigli iz ___.\`, opts:[\`Sovjetskoga Saveza\`, \`Sovjetskoga saveza\`], correct:0, e:\`Velikim početnim slovom pišu se obje sastavnice imena Sovjetski Savez.\`},
   {cat:'vm', q:\`Jadran:\`, opts:[\`Jadran\`, \`jadran\`], correct:0, e:\`Geografsko vlastito ime — VELIKO.\`},
   {cat:'vm', q:\`Crveni križ:\`, opts:[\`Crveni križ\`, \`crveni križ\`], correct:0, e:\`Naziv organizacije VELIKO.\`},
   {cat:'vm', q:\`Filharmonija:\`, opts:[\`Zagrebačka filharmonija\`, \`Zagrebačka Filharmonija\`], correct:0, e:\`Naziv institucije: prva velika, ostale male osim vlastitih.\`},
   {cat:'vm', q:\`Sazviježđe:\`, opts:[\`Veliki medvjed\`, \`veliki medvjed\`], correct:0, e:\`Sazviježđa VELIKO: Veliki medvjed, Mali medvjed, Orion.\`},
   {cat:'vm', q:\`Doba dana:\`, opts:[\`jutro, podne, večer\`, \`Jutro, Podne, Večer\`], correct:0, e:\`Doba dana MALIM: jutro, podne, popodne, večer, noć.\`},
-  {cat:'vm', q:\`Adresa:\`, opts:[\`Trg bana Jelačića\`, \`trg bana Jelačića\`], correct:0, e:\`Nazivi ulica/trgova: prva riječ VELIKA.\`},
-  {cat:'vm', q:\`Ime ulice:\`, opts:[\`Ulica kralja Tomislava\`, \`ulica kralja Tomislava\`], correct:0, e:\`Naziv ulice — prva riječ VELIKO. „kralja" malo (titula), „Tomislava" velikim (vlastito).\`},
+  {cat:'vm', q:\`Dopuni službeno ime zagrebačkoga trga. Nađimo se na ___.\`, opts:[\`Trgu bana Josipa Jelačića\`, \`trgu bana Josipa Jelačića\`], correct:0, e:\`Imena trgova pišu se velikim početnim slovom prve riječi i vlastitih imena unutar izraza.\`},
+  {cat:'vm', q:\`Dopuni službeno ime ulice. Stanuje u ___.\`, opts:[\`Ulici kralja Tomislava\`, \`ulici kralja Tomislava\`], correct:0, e:\`Riječ Ulica prva je u službenome imenu. Titula kralj unutar imena piše se malim slovom, osobno ime Tomislav velikim.\`},
   {cat:'vm', q:\`Doba godine:\`, opts:[\`zima, proljeće, ljeto, jesen\`, \`Zima, Proljeće, Ljeto, Jesen\`], correct:0, e:\`Doba godine MALIM: zima, proljeće, ljeto, jesen.\`},
-  {cat:'vm', q:\`Predmet u školi:\`, opts:[\`hrvatski jezik\`, \`Hrvatski jezik\`], correct:0, e:\`Predmeti MALIM: hrvatski, matematika, fizika, biologija.\`},
-  {cat:'vm', q:\`Stoljeće:\`, opts:[\`devetnaesto stoljeće\`, \`Devetnaesto stoljeće\`], correct:0, e:\`Razdoblja MALIM: devetnaesto stoljeće, srednji vijek.\`},
-  {cat:'vm', q:\`Početak rečenice:\`, opts:[\`Marko je rekao da dolazi.\`, \`marko je rekao da dolazi.\`], correct:0, e:\`Početak rečenice — UVIJEK velikim slovom.\`},
+  {cat:'vm', q:\`Kako se piše službeno ime školskoga predmeta na popisu predmeta?\`, opts:[\`Hrvatski jezik\`, \`hrvatski jezik\`], correct:0, e:\`Službeno ime predmeta Hrvatski jezik počinje velikim slovom. Kada je riječ o jeziku općenito, pišemo hrvatski jezik.\`},
+  {cat:'vm', q:\`Dopuni rečenicu. Na izložbi je prikazano ___.\`, opts:[\`devetnaesto stoljeće\`, \`Devetnaesto stoljeće\`], correct:0, e:\`Redni broj u nazivu stoljeća unutar rečenice počinje malim slovom.\`},
+  {cat:'vm', q:\`Koji je zapis samostalne izjavne rečenice pravilan?\`, opts:[\`Danas počinje nastava.\`, \`danas počinje nastava.\`], correct:0, e:\`Prva riječ samostalne rečenice ima veliko početno slovo.\`},
   {cat:'vm', q:\`Strana svijeta:\`, opts:[\`sjever, jug, istok, zapad\`, \`Sjever, Jug, Istok, Zapad\`], correct:0, e:\`Strane svijeta MALIM. Iznimka: kad označavaju regiju (Daleki istok — VELIKO).\`},
   {cat:'vm', q:\`Daleki istok (regija):\`, opts:[\`Daleki istok\`, \`daleki istok\`], correct:0, e:\`Geografska regija VELIKO: Daleki istok, Bliski istok.\`},
-  {cat:'vm', q:\`Praznik Dan državnosti:\`, opts:[\`Dan državnosti\`, \`dan državnosti\`], correct:0, e:\`Praznici VELIKO uvijek.\`},
+  {cat:'vm', q:\`Dopuni rečenicu. Program će se održati na ___.\`, opts:[\`Dan državnosti\`, \`dan državnosti\`], correct:0, e:\`Prva riječ imena praznika Dan državnosti počinje velikim slovom.\`},
 
   // ━━━ SPOJENO/ODVOJENO (40) ━━━
-  {cat:'so', q:\`neću ili ne ću?\`, opts:[\`neću\`, \`ne ću\`], correct:0, e:\`„NEĆU" je jedan od 4 spojenih oblika negacije (neću/nemoj/nisam/nemam).\`},
-  {cat:'so', q:\`Negacija glagola:\`, opts:[\`ne znam\`, \`neznam\`], correct:0, e:\`Negacija + glagol = ODVOJENO. Iznimke samo: neću, nemoj, nisam, nemam.\`},
-  {cat:'so', q:\`Negacija pridjeva:\`, opts:[\`nezadovoljan\`, \`ne zadovoljan\`], correct:0, e:\`Negacija + pridjev = SPOJENO. Postaje nova riječ.\`},
-  {cat:'so', q:\`nemoj ili ne moj?\`, opts:[\`nemoj\`, \`ne moj\`], correct:0, e:\`„NEMOJ" — imperativ negacije, jedna od 4 spojene iznimke.\`},
-  {cat:'so', q:\`nisam ili ne sam?\`, opts:[\`nisam\`, \`ne sam\`], correct:0, e:\`„NISAM" — perfekt od „biti", jedan od 4 spojenih oblika.\`},
-  {cat:'so', q:\`nemam ili ne mam?\`, opts:[\`nemam\`, \`ne mam\`], correct:0, e:\`„NEMAM" — sadašnjost od „nemati", jedna od 4 spojene iznimke.\`},
+  {cat:'so', q:\`Koji je zapis preporučen u Hrvatskom pravopisu?\`, opts:[\`neću\`, \`ne ću\`], correct:0, e:\`Neću je preporučeni oblik. Dopušteno je i ne ću zbog pravopisne tradicije.\`},
+  {cat:'so', q:\`Dopuni izjavu. Još ___ kamo ćemo ići.\`, opts:[\`ne znam\`, \`neznam\`], correct:0, e:\`Niječna se čestica ne piše odvojeno od glagola znam.\`},
+  {cat:'so', q:\`Dopuni rečenicu. Bio je ___ odlukom.\`, opts:[\`nezadovoljan\`, \`ne zadovoljan\`], correct:0, e:\`Nezadovoljan je pridjev nastao s predmetkom ne-.\`},
+  {cat:'so', q:\`Dopuni zabranu. ___ trčati po hodniku!\`, opts:[\`Nemoj\`, \`Ne moj\`], correct:0, e:\`Oblik nemoj piše se kao jedna riječ. Usporedi s množinom nemojte.\`},
+  {cat:'so', q:\`Dopuni tvrdnju. Danas ___ gladan.\`, opts:[\`nisam\`, \`ni sam\`], correct:0, e:\`Nisam je niječni prezent glagola biti. U ovoj rečenici opisuje sadašnje stanje.\`},
+  {cat:'so', q:\`Dopuni rečenicu. Još ___ dovoljno vremena.\`, opts:[\`nemam\`, \`ne mam\`], correct:0, e:\`Niječni oblik prezenta glagola imati piše se sastavljeno.\`},
   {cat:'so', q:\`ne mogu ili nemogu?\`, opts:[\`ne mogu\`, \`nemogu\`], correct:0, e:\`Negacija + glagol „moći" = ODVOJENO. Nije iznimka.\`},
-  {cat:'so', q:\`neznanje ili ne znanje?\`, opts:[\`neznanje\`, \`ne znanje\`], correct:0, e:\`Negacija + imenica = SPOJENO (postaje nova riječ).\`},
-  {cat:'so', q:\`nesreća ili ne sreća?\`, opts:[\`nesreća\`, \`ne sreća\`], correct:0, e:\`Negacija + imenica = SPOJENO.\`},
-  {cat:'so', q:\`nepoznat ili ne poznat?\`, opts:[\`nepoznat\`, \`ne poznat\`], correct:0, e:\`Negacija + pridjev = SPOJENO.\`},
-  {cat:'so', q:\`Po malim porcijama:\`, opts:[\`po malo\`, \`pomalo\`], correct:0, e:\`„Po malo" (odvojeno) = po malim porcijama. „Pomalo" (spojeno) = polagano.\`},
-  {cat:'so', q:\`Polagano se umaram:\`, opts:[\`pomalo\`, \`po malo\`], correct:0, e:\`„Pomalo" (spojeno) = polagano, postupno.\`},
-  {cat:'so', q:\`malo-pomalo:\`, opts:[\`malo-pomalo\`, \`malopomalo\`], correct:0, e:\`Spojnica „-" odvaja dvije riječi koje izražavaju postupnost.\`},
-  {cat:'so', q:\`crno-bijelo:\`, opts:[\`crno-bijelo\`, \`crnobijelo\`], correct:0, e:\`Složenice s spojnicom „-" za dvije ravnopravne stvari.\`},
-  {cat:'so', q:\`gore-dolje:\`, opts:[\`gore-dolje\`, \`goredolje\`], correct:0, e:\`Smjerovi sa spojnicom: gore-dolje, lijevo-desno.\`},
-  {cat:'so', q:\`hrvatsko-engleski rječnik:\`, opts:[\`hrvatsko-engleski\`, \`hrvatskoengleski\`], correct:0, e:\`Složeni pridjev s spojnicom „-".\`},
-  {cat:'so', q:\`na nešto ili nanešto?\`, opts:[\`na nešto\`, \`nanešto\`], correct:0, e:\`Prijedlog + zamjenica = ODVOJENO uvijek.\`},
-  {cat:'so', q:\`ni o čemu ili niočemu?\`, opts:[\`ni o čemu\`, \`niočemu\`], correct:0, e:\`Prijedlog + zamjenica = ODVOJENO.\`},
-  {cat:'so', q:\`u koliko (kad?):\`, opts:[\`u koliko\`, \`ukoliko\`], correct:0, e:\`„U koliko" (odvojeno) = u koje vrijeme. „Ukoliko" (spojeno) = ako.\`},
-  {cat:'so', q:\`Ako = ukoliko:\`, opts:[\`ukoliko\`, \`u koliko\`], correct:0, e:\`„Ukoliko" (spojeno) = ako.\`},
-  {cat:'so', q:\`zato što ili zatošto?\`, opts:[\`zato što\`, \`zatošto\`], correct:0, e:\`Sastavni veznik = ODVOJENO: zato što, premda, iako.\`},
-  {cat:'so', q:\`zato (uzrok):\`, opts:[\`zato\`, \`za to\`], correct:0, e:\`„Zato" (spojeno) = uzrok. „Za to" (odvojeno) = za tu stvar.\`},
-  {cat:'so', q:\`za to (= za tu stvar):\`, opts:[\`za to\`, \`zato\`], correct:0, e:\`„Za to" (odvojeno) = za tu stvar.\`},
+  {cat:'so', q:\`Dopuni rečenicu. Priznao je svoje ___ o toj temi.\`, opts:[\`neznanje\`, \`ne znanje\`], correct:0, e:\`Neznanje je imenica nastala s predmetkom ne-.\`},
+  {cat:'so', q:\`Dopuni rečenicu. Na autocesti se dogodila prometna ___.\`, opts:[\`nesreća\`, \`ne sreća\`], correct:0, e:\`Nesreća je imenica koja u ovoj rečenici označuje nezgodu.\`},
+  {cat:'so', q:\`Dopuni rečenicu. Pošiljatelj je ostao ___.\`, opts:[\`nepoznat\`, \`ne poznat\`], correct:0, e:\`Nepoznat je pridjev nastao s predmetkom ne-.\`},
+  {cat:'so', q:\`Dopuni rečenicu o odlasku po malu količinu brašna. Otišla sam ___ brašna.\`, opts:[\`po malo\`, \`pomalo\`], correct:0, e:\`Prijedlog po označuje razlog odlaska. Malo brašna označuje količinu. Usporedi otići po kilogram brašna.\`},
+  {cat:'so', q:\`Dopuni izjavu. Danas sam ___ zabrinut.\`, opts:[\`pomalo\`, \`po malo\`], correct:0, e:\`Prilog pomalo znači donekle i ovdje određuje u kojoj je mjeri netko zabrinut.\`},
+  {cat:'so', q:\`Dopuni rečenicu izrazom u značenju postupno. Napredovali smo ___.\`, opts:[\`malo-pomalo\`, \`malopomalo\`], correct:0, e:\`U izrazu malo-pomalo sastavnice se povezuju spojnicom.\`},
+  {cat:'so', q:\`Dopuni rečenicu. Odabrao sam fotografiju u dvjema bojama, crnoj i bijeloj. Odabrao sam ___ fotografiju.\`, opts:[\`crno-bijelu\`, \`crnobijelu\`], correct:0, e:\`Spojnica povezuje ravnopravne sastavnice crna i bijela.\`},
+  {cat:'so', q:\`Dopuni rečenicu. Kuglica je neprestano poskakivala ___.\`, opts:[\`gore-dolje\`, \`goredolje\`], correct:0, e:\`U polusloženici gore-dolje dva se priloga čuvaju kao zasebne sastavnice povezane spojnicom.\`},
+  {cat:'so', q:\`Dopuni naziv dvojezičnoga rječnika. Posudio sam ___ rječnik.\`, opts:[\`hrvatsko-engleski\`, \`hrvatskoengleski\`], correct:0, e:\`Spojnica povezuje dvije ravnopravne sastavnice koje označuju hrvatski i engleski jezik.\`},
+  {cat:'so', q:\`Dopuni rečenicu. Podsjetio si me ___ važno.\`, opts:[\`na nešto\`, \`nanešto\`], correct:0, e:\`Prijedlog na i zamjenica nešto dvije su zasebne riječi.\`},
+  {cat:'so', q:\`Dopuni rečenicu. S njim nisam razgovarala ___.\`, opts:[\`ni o čemu\`, \`niočemu\`], correct:0, e:\`Prijedlog o piše se između sastavnica ni i čemu niječne zamjenice.\`},
+  {cat:'so', q:\`Dopuni pitanje o vremenu. ___ sati počinje predstava?\`, opts:[\`U koliko\`, \`Ukoliko\`], correct:0, e:\`Prijedlog u i upitna riječ koliko pišu se odvojeno.\`},
+  {cat:'so', q:\`Dopuni rečenicu dopusnim veznikom. Krenuli smo ___ je padala kiša.\`, opts:[\`iako\`, \`i-ako\`], correct:0, e:\`Veznik iako piše se sastavljeno kad se radnja ostvaruje unatoč navedenoj okolnosti.\`},
+  {cat:'so', q:\`Dopuni rečenicu. Ostali smo kod kuće ___ je padala kiša.\`, opts:[\`zato što\`, \`zatošto\`], correct:0, e:\`Uzročni veznički izraz zato što uvodi razlog ostanka kod kuće.\`},
+  {cat:'so', q:\`Dopuni drugu rečenicu. Padala je jaka kiša. ___ je utakmica odgođena.\`, opts:[\`Zato\`, \`Za to\`], correct:0, e:\`Prilog zato ovdje znači zbog toga i upućuje na uzrok naveden u prethodnoj rečenici.\`},
+  {cat:'so', q:\`Dopuni rečenicu. ___ natjecanje trebaš se prijaviti do petka.\`, opts:[\`Za to\`, \`Zato\`], correct:0, e:\`Za je zaseban prijedlog, a to pokazna zamjenica uz imenicu natjecanje.\`},
   {cat:'so', q:\`takozvani:\`, opts:[\`takozvani\`, \`tako zvani\`], correct:0, e:\`„Takozvani" SPOJENO. Skraćeno tzv.\`},
   {cat:'so', q:\`također:\`, opts:[\`također\`, \`tako đer\`], correct:0, e:\`„Također" SPOJENO uvijek.\`},
-  {cat:'so', q:\`bilo gdje:\`, opts:[\`bilo gdje\`, \`bilogdje\`], correct:0, e:\`Neodređene zamjenice s „bilo" = ODVOJENO.\`},
-  {cat:'so', q:\`bilo tko:\`, opts:[\`bilo tko\`, \`bilotko\`], correct:0, e:\`„Bilo tko" — uvijek odvojeno.\`},
-  {cat:'so', q:\`što god:\`, opts:[\`što god\`, \`štogod\`], correct:0, e:\`„Što god" (odvojeno) = bilo što.\`},
-  {cat:'so', q:\`tko god:\`, opts:[\`tko god\`, \`tkogod\`], correct:0, e:\`„Tko god" — odvojeno.\`},
-  {cat:'so', q:\`kakogod:\`, opts:[\`kako god\`, \`kakogod\`], correct:0, e:\`„Kako god" — odvojeno.\`},
-  {cat:'so', q:\`s kim:\`, opts:[\`s kim\`, \`skim\`], correct:0, e:\`Prijedlog + zamjenica = ODVOJENO uvijek.\`},
-  {cat:'so', q:\`u nekoga:\`, opts:[\`u nekoga\`, \`unekoga\`], correct:0, e:\`Prijedlog + zamjenica = ODVOJENO.\`},
-  {cat:'so', q:\`neka:\`, opts:[\`neka\`, \`ne ka\`], correct:0, e:\`„Neka" (modalni veznik) — spojeno.\`},
+  {cat:'so', q:\`Dopuni rečenicu izrazom u značenju na bilo kojemu mjestu. Možemo sjesti ___.\`, opts:[\`bilo gdje\`, \`bilogdje\`], correct:0, e:\`Kada iskazuje slobodan izbor mjesta, izraz bilo gdje piše se kao dvije riječi.\`},
+  {cat:'so', q:\`Dopuni rečenicu izrazom u značenju bilo koja osoba. Javiti se može ___.\`, opts:[\`bilo tko\`, \`bilotko\`], correct:0, e:\`U neodređenoj zamjenici bilo tko čestica i zamjenica pišu se odvojeno.\`},
+  {cat:'so', q:\`Dopuni rečenicu izrazom u značenju sve što. Podržat ću te ___ odlučiš.\`, opts:[\`što god\`, \`štogod\`], correct:0, e:\`Odvojeno što god znači sve što. Sastavljeno štogod znači nešto.\`},
+  {cat:'so', q:\`Dopuni rečenicu izrazom u značenju svatko tko. ___ stigne prije osam, može ući.\`, opts:[\`Tko god\`, \`Tkogod\`], correct:0, e:\`Odvojeno tko god znači svatko tko. Sastavljeno tkogod znači netko.\`},
+  {cat:'so', q:\`Dopuni rečenicu izrazom u značenju na bilo koji način. ___ to izvedeš, prihvatit ću rezultat.\`, opts:[\`Kako god\`, \`Kakogod\`], correct:0, e:\`U ovome se značenju prilog kako i čestica god pišu odvojeno.\`},
+  {cat:'so', q:\`Dopuni pitanje. ___ si razgovarao nakon koncerta?\`, opts:[\`S kim\`, \`Skim\`], correct:0, e:\`Prijedlog s i upitna zamjenica kim dvije su zasebne riječi.\`},
+  {cat:'so', q:\`Dopuni rečenicu. Važno je vjerovati ___ kome se uvijek možeš obratiti.\`, opts:[\`u nekoga\`, \`unekoga\`], correct:0, e:\`Prijedlog u pišemo odvojeno od neodređene zamjenice nekoga.\`},
+  {cat:'so', q:\`Dopuni izraz želje. ___ se sigurno vrati kući.\`, opts:[\`Neka\`, \`Ne ka\`], correct:0, e:\`Čestica neka piše se kao jedna riječ. U rečenici služi za izricanje želje.\`},
   {cat:'so', q:\`netko:\`, opts:[\`netko\`, \`ne tko\`], correct:0, e:\`Neodređene zamjenice s „ne-" = SPOJENO.\`},
-  {cat:'so', q:\`nigdje:\`, opts:[\`nigdje\`, \`ni gdje\`], correct:0, e:\`„Nigdje" — spojeno (negirana zamjenica).\`},
-  {cat:'so', q:\`Pridjev nesretan:\`, opts:[\`nesretan\`, \`ne sretan\`], correct:0, e:\`Negacija + pridjev = SPOJENO.\`},
-  {cat:'so', q:\`Pridjev neuspješan:\`, opts:[\`neuspješan\`, \`ne uspješan\`], correct:0, e:\`Negacija + pridjev = SPOJENO.\`},
+  {cat:'so', q:\`Dopuni rečenicu. Ključeva nema ___.\`, opts:[\`nigdje\`, \`ni gdje\`], correct:0, e:\`Nigdje je niječni prilog za mjesto. Piše se kao jedna riječ.\`},
+  {cat:'so', q:\`Dopuni rečenicu. Dječak je djelovao ___.\`, opts:[\`nesretan\`, \`ne sretan\`], correct:0, e:\`Nesretan je pridjev nastao s predmetkom ne-.\`},
+  {cat:'so', q:\`Dopuni rečenicu. Prvi pokušaj bio je ___.\`, opts:[\`neuspješan\`, \`ne uspješan\`], correct:0, e:\`Neuspješan je pridjev nastao s predmetkom ne-.\`},
   {cat:'so', q:\`Glagol ne idem:\`, opts:[\`ne idem\`, \`neidem\`], correct:0, e:\`Negacija + glagol = ODVOJENO.\`},
   {cat:'so', q:\`Glagol ne piše:\`, opts:[\`ne piše\`, \`nepiše\`], correct:0, e:\`Negacija + glagol = ODVOJENO.\`},
-  {cat:'so', q:\`crveno-bijelo-plavi:\`, opts:[\`crveno-bijelo-plavi\`, \`crvenobijeloplavi\`], correct:0, e:\`Više boja sa spojnicama „-".\`},
+  {cat:'so', q:\`Dopuni opis zastave u crvenoj, bijeloj i plavoj boji. Istaknuli su ___ zastavu.\`, opts:[\`crveno-bijelo-plavu\`, \`crvenobijeloplavu\`], correct:0, e:\`Spojnice povezuju tri ravnopravne sastavnice koje označuju boje.\`},
 
   // ━━━ Č/Ć i Đ/DŽ (40) ━━━
-  {cat:'cc', q:\`Pridjev iz „Njemački":\`, opts:[\`njemački\`, \`njemaćki\`], correct:0, e:\`Sufiks -čki uvijek s Č: njemački, srpski, slovenski.\`},
-  {cat:'cc', q:\`učenik:\`, opts:[\`učenik\`, \`ućenik\`], correct:0, e:\`Korijen „uč-" (učiti) — Č.\`},
-  {cat:'cc', q:\`voće:\`, opts:[\`voće\`, \`voče\`], correct:0, e:\`„Voće" — Ć (mekši glas). NCVVO TOP zamka.\`},
-  {cat:'cc', q:\`Deminutiv „kuća":\`, opts:[\`kućica\`, \`kučica\`], correct:0, e:\`Sufiks -ica zadržava Ć: kućica, knjižica.\`},
-  {cat:'cc', q:\`Deminutiv „most":\`, opts:[\`mostić\`, \`mostič\`], correct:0, e:\`Sufiks -ić uvijek s Ć: mostić, palčić, kućić.\`},
-  {cat:'cc', q:\`Sumnjičav (sufiks -čin):\`, opts:[\`sumnjičav\`, \`sumnjićav\`], correct:0, e:\`Sufiks -čin uvijek s Č: sumnjičav, opačin.\`},
-  {cat:'cc', q:\`pišući (gerund):\`, opts:[\`pišući\`, \`pišuči\`], correct:0, e:\`Gerund (-ći) uvijek s Ć: pišući, čitajući.\`},
-  {cat:'cc', q:\`rođendan:\`, opts:[\`rođendan\`, \`rodjendan\`], correct:0, e:\`Đ je JEDNO slovo. NIKAD „dj" ni „gj".\`},
-  {cat:'cc', q:\`mlađi (komparativ):\`, opts:[\`mlađi\`, \`mladji\`], correct:0, e:\`Đ jedno slovo: mlađi, slađi.\`},
-  {cat:'cc', q:\`pređa:\`, opts:[\`pređa\`, \`predja\`], correct:0, e:\`„Pređa" — Đ jedno slovo.\`},
-  {cat:'cc', q:\`đak:\`, opts:[\`đak\`, \`djak\`], correct:0, e:\`„Đak" — počinje s Đ (jedno slovo).\`},
-  {cat:'cc', q:\`džep:\`, opts:[\`džep\`, \`đep\`], correct:0, e:\`„Džep" — DŽ (digraf, dva slova). Tvrđi glas, često u turcizmima.\`},
-  {cat:'cc', q:\`džungla:\`, opts:[\`džungla\`, \`đungla\`], correct:0, e:\`„Džungla" — DŽ (digraf).\`},
-  {cat:'cc', q:\`hodža:\`, opts:[\`hodža\`, \`hođa\`], correct:0, e:\`„Hodža" — DŽ (turcizam).\`},
-  {cat:'cc', q:\`među:\`, opts:[\`među\`, \`medju\`], correct:0, e:\`„Među" — Đ (jedno slovo).\`},
-  {cat:'cc', q:\`tuđina:\`, opts:[\`tuđina\`, \`tudjina\`], correct:0, e:\`„Tuđina" — Đ jedno slovo.\`},
-  {cat:'cc', q:\`ćelav:\`, opts:[\`ćelav\`, \`čelav\`], correct:0, e:\`„Ćelav" — Ć (mekši glas).\`},
-  {cat:'cc', q:\`čvrst:\`, opts:[\`čvrst\`, \`ćvrst\`], correct:0, e:\`„Čvrst" — Č (tvrđi glas).\`},
-  {cat:'cc', q:\`čokolada:\`, opts:[\`čokolada\`, \`ćokolada\`], correct:0, e:\`„Čokolada" — Č.\`},
-  {cat:'cc', q:\`govoreći (gerund):\`, opts:[\`govoreći\`, \`govoreči\`], correct:0, e:\`Gerund (-ći) uvijek s Ć.\`},
-  {cat:'cc', q:\`palčić (deminutiv „palac"):\`, opts:[\`palčić\`, \`palčič\`], correct:0, e:\`Deminutiv -ić: Ć.\`},
-  {cat:'cc', q:\`Hrvatski (sufiks -čki):\`, opts:[\`hrvatski\`, \`hrvaćki\`], correct:0, e:\`Sufiks -čki uvijek s Č.\`},
-  {cat:'cc', q:\`Slovenski (sufiks -čki):\`, opts:[\`slovenski\`, \`slovenćki\`], correct:0, e:\`Sufiks -čki s Č.\`},
-  {cat:'cc', q:\`zalogačak (sufiks -čak):\`, opts:[\`zalogačak\`, \`zalogaćak\`], correct:0, e:\`Sufiks -čak s Č.\`},
-  {cat:'cc', q:\`vruć:\`, opts:[\`vruć\`, \`vruč\`], correct:0, e:\`„Vruć" — Ć (kraj riječi, mekši glas).\`},
-  {cat:'cc', q:\`postać (umanjenje):\`, opts:[\`postać\`, \`postač\`], correct:0, e:\`Sufiks -ać s Ć.\`},
-  {cat:'cc', q:\`peć:\`, opts:[\`peć\`, \`peč\`], correct:0, e:\`„Peć" — Ć.\`},
-  {cat:'cc', q:\`noć:\`, opts:[\`noć\`, \`noč\`], correct:0, e:\`„Noć" — Ć (mekši na kraju).\`},
-  {cat:'cc', q:\`pleće:\`, opts:[\`pleće\`, \`pleče\`], correct:0, e:\`„Pleće" — Ć.\`},
-  {cat:'cc', q:\`učiteljica:\`, opts:[\`učiteljica\`, \`ućiteljica\`], correct:0, e:\`„Učiteljica" — Č (korijen „uč-").\`},
-  {cat:'cc', q:\`mačka:\`, opts:[\`mačka\`, \`maćka\`], correct:0, e:\`„Mačka" — Č.\`},
-  {cat:'cc', q:\`klupčica:\`, opts:[\`klupčica\`, \`klupćica\`], correct:0, e:\`Deminutiv „klupa" → klupčica.\`},
-  {cat:'cc', q:\`pisaći (gerund):\`, opts:[\`pisaći\`, \`pisači\`], correct:0, e:\`Gerund -ći uvijek s Ć.\`},
-  {cat:'cc', q:\`šećer:\`, opts:[\`šećer\`, \`šečer\`], correct:0, e:\`„Šećer" — Ć.\`},
-  {cat:'cc', q:\`gorući (gerund):\`, opts:[\`gorući\`, \`goruči\`], correct:0, e:\`Gerund -ći uvijek s Ć.\`},
-  {cat:'cc', q:\`večera:\`, opts:[\`večera\`, \`većera\`], correct:0, e:\`„Večera" — Č.\`},
-  {cat:'cc', q:\`oblačak (deminutiv „oblak"):\`, opts:[\`oblačak\`, \`oblaćak\`], correct:0, e:\`Sufiks -ak nakon č: Č.\`},
-  {cat:'cc', q:\`smeđa boja:\`, opts:[\`smeđa\`, \`smedja\`], correct:0, e:\`„Smeđa" — Đ (jedno slovo).\`},
-  {cat:'cc', q:\`urođenik:\`, opts:[\`urođenik\`, \`urodjenik\`], correct:0, e:\`„Urođenik" — Đ.\`},
-  {cat:'cc', q:\`učiti:\`, opts:[\`učiti\`, \`ućiti\`], correct:0, e:\`„Učiti" — Č (korijen).\`},
+  {cat:'cc', q:\`Kako se piše pridjev izveden od imena Njemačka?\`, opts:[\`njemački\`, \`njemaćki\`], correct:0, e:\`Pridjev njemački ima završetak -čki.\`},
+  {cat:'cc', q:\`Tko pohađa školu?\`, opts:[\`učenik\`, \`ućenik\`], correct:0, e:\`U obitelji riječi učiti, učenik i učitelj piše se č.\`},
+  {cat:'cc', q:\`Jabuke i kruške ubrajamo u…\`, opts:[\`voće\`, \`voče\`], correct:0, e:\`Ć se čuva i u izvedenici voćnjak.\`},
+  {cat:'cc', q:\`Kako se piše umanjenica od kuća?\`, opts:[\`kućica\`, \`kučica\`], correct:0, e:\`Kućica zadržava ć iz osnovne riječi kuća.\`},
+  {cat:'cc', q:\`Kako se piše umanjenica od most?\`, opts:[\`mostić\`, \`mostič\`], correct:0, e:\`U završetku -ić piše se ć, kao u gradić.\`},
+  {cat:'cc', q:\`Koji je zapis pridjeva u značenju sklon sumnji točan?\`, opts:[\`sumnjičav\`, \`sumnjićav\`], correct:0, e:\`Usporedi sumnjičav, sumnjičavo i sumnjičavost. U svima se piše č.\`},
+  {cat:'cc', q:\`Koji je glagolski prilog sadašnji od pisati?\`, opts:[\`pišući\`, \`pišuči\`], correct:0, e:\`Obliku pišu dodajemo -ći.\`},
+  {cat:'cc', q:\`Kako nazivamo godišnjicu rođenja?\`, opts:[\`rođendan\`, \`rodjendan\`], correct:0, e:\`Glas đ u riječima rođenje i rođendan pišemo slovom đ.\`},
+  {cat:'cc', q:\`Koji je komparativ pridjeva mlad?\`, opts:[\`mlađi\`, \`mladji\`], correct:0, e:\`Usporedi mlad i mlađi. Glas đ bilježi se jednim znakom.\`},
+  {cat:'cc', q:\`Kako se piše naziv za nit dobivenu predenjem?\`, opts:[\`pređa\`, \`predja\`], correct:0, e:\`U imenici pređa piše se đ, kao i u glagolu pređem.\`},
+  {cat:'cc', q:\`Kako se piše druga riječ za učenika?\`, opts:[\`đak\`, \`džak\`], correct:0, e:\`Đak je učenik, a džak je vreća.\`},
+  {cat:'cc', q:\`Gdje na kaputu možeš držati ključeve?\`, opts:[\`džep\`, \`đep\`], correct:0, e:\`Džep počinje dvoslovom dž, kao i džepić.\`},
+  {cat:'cc', q:\`Kako nazivamo gustu tropsku šumu?\`, opts:[\`džungla\`, \`đungla\`], correct:0, e:\`Na početku imenice džungla piše se dž.\`},
+  {cat:'cc', q:\`Koji je pravilan zapis naziva muslimanskoga vjeroučitelja?\`, opts:[\`hodža\`, \`hođa\`], correct:0, e:\`U sredini riječi hodža piše se dvoslov dž.\`},
+  {cat:'cc', q:\`Dopuni izraz. Svrstali su ga ___ najbolje.\`, opts:[\`među\`, \`medju\`], correct:0, e:\`Prijedlog među piše se s đ.\`},
+  {cat:'cc', q:\`Koji je naziv za stranu zemlju?\`, opts:[\`tuđina\`, \`tudžina\`], correct:0, e:\`Usporedi pridjev tuđ i imenicu tuđina.\`},
+  {cat:'cc', q:\`Kako se opisuje čovjek bez kose?\`, opts:[\`ćelav\`, \`čelav\`], correct:0, e:\`Usporedi ćelav i ćelavost. Obje riječi počinju slovom ć.\`},
+  {cat:'cc', q:\`Koji je pridjev suprotan pridjevu mekan u izrazu mekan oslonac?\`, opts:[\`čvrst\`, \`ćvrst\`], correct:0, e:\`Usporedi čvrst i čvrstoća. Obje riječi počinju slovom č.\`},
+  {cat:'cc', q:\`Kako se piše naziv slastice od kakaa?\`, opts:[\`čokolada\`, \`ćokolada\`], correct:0, e:\`Usporedi čokolada i čokoladni. U objema riječima piše se č.\`},
+  {cat:'cc', q:\`Kako glasi glagolski prilog sadašnji od govoriti?\`, opts:[\`govoreći\`, \`govoreči\`], correct:0, e:\`Obliku govore dodajemo -ći.\`},
+  {cat:'cc', q:\`Kako se piše umanjenica od palac?\`, opts:[\`palčić\`, \`palčič\`], correct:0, e:\`U sredini je č prema c u palac, a završetak -ić piše se s ć.\`},
+  {cat:'cc', q:\`Kako se piše vokativ jednine od čovjek?\`, opts:[\`čovječe\`, \`čovjeće\`], correct:0, e:\`U vokativu k prelazi u č. Usporedi čovjek i čovječe.\`},
+  {cat:'cc', q:\`Kako se piše komparativ pridjeva jak?\`, opts:[\`jači\`, \`jaći\`], correct:0, e:\`Usporedi jak i jači. Prema k u osnovi pišemo č.\`},
+  {cat:'cc', q:\`Kako glasi nominativ množine imenice zec?\`, opts:[\`zečevi\`, \`zećevi\`], correct:0, e:\`Usporedi zec i zečevi. Prema c u osnovi pišemo č.\`},
+  {cat:'cc', q:\`Kako se piše pridjev suprotan pridjevu hladan?\`, opts:[\`vruć\`, \`vruč\`], correct:0, e:\`Na kraju riječi vruć piše se ć, kao u vrućina.\`},
+  {cat:'cc', q:\`Dopuni izraz. Ovaj je umak ___ od onoga.\`, opts:[\`ljući\`, \`ljuči\`], correct:0, e:\`Komparativ pridjeva ljut ima ć prema t u osnovi.\`},
+  {cat:'cc', q:\`U čemu se loži vatra za grijanje sobe?\`, opts:[\`peć\`, \`peč\`], correct:0, e:\`Pišemo peć i pećnica. Obje riječi sadržavaju ć.\`},
+  {cat:'cc', q:\`Kako se piše imenica suprotnoga značenja od dan?\`, opts:[\`noć\`, \`noč\`], correct:0, e:\`Ć se čuva u riječima noć, noćni i prenoćiti.\`},
+  {cat:'cc', q:\`Kako se piše naziv za stakleni dio naočala?\`, opts:[\`leća\`, \`leča\`], correct:0, e:\`U osnovi imenice leća piše se ć.\`},
+  {cat:'cc', q:\`Kako nazivamo osobu koja učenike poučava u školi?\`, opts:[\`učiteljica\`, \`ućiteljica\`], correct:0, e:\`Učiteljica zadržava č iz glagola učiti.\`},
+  {cat:'cc', q:\`Kako se piše naziv životinje koja mijauče?\`, opts:[\`mačka\`, \`maćka\`], correct:0, e:\`Usporedi mačka i mačji. U oba se primjera piše č.\`},
+  {cat:'cc', q:\`Koji je vokativ jednine imenice stric?\`, opts:[\`striče\`, \`striće\`], correct:0, e:\`U vokativu se prema c iz riječi stric piše č.\`},
+  {cat:'cc', q:\`Dopuni izraz. Kupili smo novi ___ stol.\`, opts:[\`pisaći\`, \`pisači\`], correct:0, e:\`Pisaći je pridjev koji označuje namjenu stola. Pisači je množina imenice pisač.\`},
+  {cat:'cc', q:\`Kako se piše naziv za slatku tvar dobivenu iz repe?\`, opts:[\`šećer\`, \`šečer\`], correct:0, e:\`Usporedi šećer i šećerni. Obje riječi sadržavaju ć.\`},
+  {cat:'cc', q:\`Dopuni rečenicu. ___ u bazenu, vježbam disanje.\`, opts:[\`Plivajući\`, \`Plivajuči\`], correct:0, e:\`Obliku plivaju dodajemo -ći za glagolski prilog sadašnji.\`},
+  {cat:'cc', q:\`Kako se piše naziv za večernji obrok?\`, opts:[\`večera\`, \`većera\`], correct:0, e:\`Č se piše u riječima večer, večera i večerati.\`},
+  {cat:'cc', q:\`Kako se piše umanjenica od oblak?\`, opts:[\`oblačak\`, \`oblaćak\`], correct:0, e:\`Usporedi oblak i oblačak. Prema k pišemo č.\`},
+  {cat:'cc', q:\`Kako se piše ženski rod pridjeva smeđ?\`, opts:[\`smeđa\`, \`smedža\`], correct:0, e:\`Usporedi smeđ i smeđa. Oba se oblika pišu slovom đ.\`},
+  {cat:'cc', q:\`Kako se piše prvo lice jednine prezenta glagola doći?\`, opts:[\`dođem\`, \`dodžem\`], correct:0, e:\`U oblicima dođem i dođi piše se đ.\`},
+  {cat:'cc', q:\`Dopuni izraz. Treba ___ za ispit.\`, opts:[\`učiti\`, \`ućiti\`], correct:0, e:\`Usporedi učim i učiti. U obama se oblicima piše č.\`},
 
   // ━━━ INTERPUNKCIJA (40) ━━━
-  {cat:'ip', q:\`Volim ga ___ ali se ljutim.\`, opts:[\`,\`, \`(bez znaka)\`], correct:0, e:\`Suprotni veznici (a, ali, no, nego) UVIJEK imaju zarez prije.\`},
-  {cat:'ip', q:\`Marko ___ moj prijatelj ___ došao je.\`, opts:[\`, ,\`, \`(bez znakova)\`], correct:0, e:\`Apozicija (pojašnjenje) odvaja se zarezima s OBJE strane.\`},
+  {cat:'ip', q:\`Dopuni rečenicu. Volim ga ___ ali se ljutim.\`, opts:[\`,\`, \`bez znaka\`], correct:0, e:\`Zarez stoji ispred veznika ali jer povezuje suprotstavljene dijelove rečenice. U usporedbi Bolje je raditi nego čekati nema zareza ispred nego.\`},
+  {cat:'ip', q:\`U kojoj je rečenici naknadno objašnjenje odvojeno zarezima?\`, opts:[\`Marko, moj prijatelj, došao je.\`, \`Marko moj prijatelj došao je.\`], correct:0, e:\`Izraz moj prijatelj naknadno objašnjava o kojem je Marku riječ i odvojen je s obje strane.\`},
   {cat:'ip', q:\`Kupio sam kruh ___ mlijeko ___ jaja.\`, opts:[\`, ,\`, \`(bez znakova)\`], correct:0, e:\`Nabrajanje — odvaja se zarezom.\`},
   {cat:'ip', q:\`Marko ___ dođi ovamo!\`, opts:[\`,\`, \`(bez znaka)\`], correct:0, e:\`Vokativ (oslovljavanje) — zarez nakon imena.\`},
-  {cat:'ip', q:\`Kad dođem ___ javit ću ti.\`, opts:[\`,\`, \`(bez znaka)\`], correct:0, e:\`Zavisna rečenica (kad/ako/jer) na početku — zarez nakon nje.\`},
-  {cat:'ip', q:\`„Idem kući i učim."\`, opts:[\`(bez zareza)\`, \`Idem kući, i učim.\`], correct:0, e:\`„i, pa, te" obično NEMAJU zarez (osim u nabrajanju).\`},
-  {cat:'ip', q:\`Kad piše „jer":\`, opts:[\`Volim ga jer je dobar.\`, \`Volim ga, jer je dobar.\`], correct:0, e:\`Veznici „jer, da, kad" obično NEMAJU zarez kad slijede iza glavne rečenice.\`},
-  {cat:'ip', q:\`On ___ međutim ___ nije došao.\`, opts:[\`, ,\`, \`(bez znakova)\`], correct:0, e:\`Umetnute riječi (međutim, naime, dakle) odvaja zarez s obje strane.\`},
-  {cat:'ip', q:\`Marko reče ___ „Idem kući."\`, opts:[\`:\`, \`,\`], correct:0, e:\`Direktan govor uvodi se DVOTOČJEM, ne zarezom.\`},
-  {cat:'ip', q:\`Crtica „—" za:\`, opts:[\`umetanje misli i dijalog\`, \`složene pridjeve\`], correct:0, e:\`Crtica (—, dugačka) za umetanje, dijalog.\`},
-  {cat:'ip', q:\`Spojnica „-" za:\`, opts:[\`složene pridjeve i brojeve\`, \`umetanje misli\`], correct:0, e:\`Spojnica (-, kratka) za složenice (crno-bijeli), brojeve (2-3 dana).\`},
-  {cat:'ip', q:\`Hrvatski navodnici:\`, opts:[\`„dolje gore"\`, \`"engleski"\`], correct:0, e:\`Hrvatski standard: „dolje gore" („...").\`},
-  {cat:'ip', q:\`Naslov knjige:\`, opts:[\`„Glembajevi"\`, \`"Glembajevi"\`], correct:0, e:\`Hrvatski navodnici „...".\`},
-  {cat:'ip', q:\`Citat unutar citata:\`, opts:[\`'jednostruki'\`, \`„dvostruki"\`], correct:0, e:\`Vanjski citat: „...". Unutarnji: '...' (jednostruki).\`},
-  {cat:'ip', q:\`Razlog je jasan ___ nema vremena.\`, opts:[\`:\`, \`,\`], correct:0, e:\`Dvotočje uvodi POJAŠNJENJE.\`},
-  {cat:'ip', q:\`Zagrade za:\`, opts:[\`umetnute pojašnjavajuće riječi\`, \`direktan govor\`], correct:0, e:\`Zagrade (...) za umetnute pojašnjenja.\`},
+  {cat:'ip', q:\`Dopuni rečenicu. Kad dođem ___ javit ću ti.\`, opts:[\`,\`, \`bez znaka\`], correct:0, e:\`Kad dođem zavisna je surečenica koja prethodi glavnoj, pa iza nje pišemo zarez.\`},
+  {cat:'ip', q:\`Kako se pišu dvije obične sastavne surečenice povezane veznikom i?\`, opts:[\`Sjedim i čitam.\`, \`Sjedim, i čitam.\`], correct:0, e:\`U ovoj rečenici veznik i povezuje dvije radnje bez zareza.\`},
+  {cat:'ip', q:\`Kako se piše uzrok kad zavisna surečenica neposredno slijedi glavnu?\`, opts:[\`Ostajem kod kuće jer sam bolestan.\`, \`Ostajem kod kuće, jer sam bolestan.\`], correct:0, e:\`U ovoj rečenici uzrok je usko povezan s glavnom surečenicom. U obrnutom redoslijedu iza zavisne surečenice piše se zarez.\`},
+  {cat:'ip', q:\`Kako se odvaja umetnuti rečenični prilog međutim?\`, opts:[\`On, međutim, nije došao.\`, \`On međutim nije došao.\`], correct:0, e:\`Međutim je ovdje umetnut i sintaktički neovisan o ostatku rečenice, pa je omeđen dvama zarezima.\`},
+  {cat:'ip', q:\`Kako se piše upravni govor kad mu prethodi najava?\`, opts:[\`Marko je rekao: „Idem kući.”\`, \`Marko je rekao, „Idem kući.”\`], correct:0, e:\`Iza uvodne rečenice Marko je rekao piše se dvotočka. Točka pripada navedenoj rečenici i nalazi se ispred završnoga navodnika.\`},
+  {cat:'ip', q:\`Kako označiti raspon trajanja od trideset do četrdeset pet minuta?\`, opts:[\`30 – 45 minuta\`, \`30-45 minuta\`], correct:0, e:\`Raspon od jedne vrijednosti do druge označuje se crticom s bjelinama. Spojnica pripada primjerima kao što je dan-dva.\`},
+  {cat:'ip', q:\`Kako zapisati da će put trajati otprilike dva ili tri dana?\`, opts:[\`dva-tri dana\`, \`dva – tri dana\`], correct:0, e:\`Spojnica bez bjelina spaja sastavnice približne brojevne vrijednosti, kao u dva-tri dana ili dan-dva.\`},
+  {cat:'ip', q:\`Koja dva para navodnika navodi Hrvatski pravopis?\`, opts:[\`„riječ” i »riječ«\`, \`”riječ” i «riječ»\`], correct:0, e:\`Hrvatski pravopis dopušta oblike „…” i »…«. Njihovi se znakovi ne razdvajaju od obuhvaćenog teksta bjelinama.\`},
+  {cat:'ip', q:\`U kojem je primjeru naslov drame ispravno omeđen donjim i gornjim navodnicima?\`, opts:[\`„Gospoda Glembajevi”\`, \`”Gospoda Glembajevi”\`], correct:0, e:\`U ovom obliku navodnika početni je znak donji, a završni gornji.\`},
+  {cat:'ip', q:\`Kako označiti naslov romana unutar citirane rečenice?\`, opts:[\`„Čitam ‘Zlatarovo zlato’.”\`, \`„Čitam „Zlatarovo zlato”.”\`], correct:0, e:\`Polunavodnici ‘…’ označuju naslov ili novi navod unutar navoda.\`},
+  {cat:'ip', q:\`Koji znak najavljuje objašnjenje razloga? Razlog je jasan ___ nema dovoljno vremena.\`, opts:[\`:\`, \`,\`], correct:0, e:\`Druga surečenica objašnjava zašto se plan ne može ostvariti. Pisac ovdje najavljuje objašnjenje dvotočkom.\`},
+  {cat:'ip', q:\`Kako obilježiti dopunu u zagradama?\`, opts:[\`Predstava (prvi čin) traje pola sata.\`, \`Predstava ( prvi čin ) traje pola sata.\`], correct:0, e:\`Bjelina se ne piše između lijeve zagrade i obuhvaćenog teksta ni ispred desne zagrade.\`},
   {cat:'ip', q:\`Što je upitnik?\`, opts:[\`?\`, \`!\`], correct:0, e:\`Upitnik za pitanja. Uskličnik za usklike.\`},
   {cat:'ip', q:\`Marko, što radiš ___\`, opts:[\`?\`, \`.\`], correct:0, e:\`Pitanje završava upitnikom.\`},
   {cat:'ip', q:\`Bravo ___\`, opts:[\`!\`, \`.\`], correct:0, e:\`Usklik završava uskličnikom.\`},
   {cat:'ip', q:\`Volim Marka ___ ali ne i Anu.\`, opts:[\`,\`, \`(bez znaka)\`], correct:0, e:\`Suprotni veznik „ali" — zarez prije.\`},
-  {cat:'ip', q:\`Ne idem ___ nego ostajem.\`, opts:[\`,\`, \`(bez znaka)\`], correct:0, e:\`Suprotni veznik „nego" — zarez prije.\`},
+  {cat:'ip', q:\`U kojoj rečenici nego uvodi drugi dio usporedbe?\`, opts:[\`Brže pišem nego što govorim.\`, \`Brže pišem, nego što govorim.\`], correct:0, e:\`Ispred usporednoga nego ne piše se zarez. Zarez se piše kad nego izriče suprotnost, kao u Ne idem, nego ostajem.\`},
   {cat:'ip', q:\`Dvotočje (:) za:\`, opts:[\`pojašnjenje, popis, citat\`, \`umetanje misli\`], correct:0, e:\`Dvotočje uvodi pojašnjenje, popis, citat.\`},
-  {cat:'ip', q:\`Zagrebu ___ glavnom gradu Hrvatske ___ posjetio sam mnogo puta.\`, opts:[\`, ,\`, \`(bez znakova)\`], correct:0, e:\`Apozicija — odvaja zarezima s obje strane.\`},
-  {cat:'ip', q:\`Točka-zarez (;) za:\`, opts:[\`razdvajanje srodnih dijelova rečenice\`, \`dijalog\`], correct:0, e:\`Točka-zarez za razdvajanje dijelova povezanih rečenica.\`},
-  {cat:'ip', q:\`Crtica „—" za:\`, opts:[\`umetanje misli\`, \`složenice\`], correct:0, e:\`Crtica „—" (em-dash) za umetanje misli.\`},
-  {cat:'ip', q:\`Datum u sredini rečenice:\`, opts:[\`Bio sam tamo 5. ožujka, a vratio se 10. ožujka.\`, \`Bio sam tamo 5. ožujka a vratio se 10. ožujka.\`], correct:0, e:\`Datum u sredini odvaja se zarezom (suprotni veznik „a").\`},
-  {cat:'ip', q:\`Tako je ___ rekao je.\`, opts:[\`,\`, \`:\`], correct:0, e:\`„Rekao je" iza direktnog govora — zarez prije.\`},
-  {cat:'ip', q:\`Rekao je ___ 'Idem kući.'\`, opts:[\`:\`, \`,\`], correct:0, e:\`Direktan govor — uvedeno dvotočjem.\`},
+  {cat:'ip', q:\`Kako odvojiti naknadno objašnjenje uz ime grada?\`, opts:[\`Zagreb, glavni grad Hrvatske, posjetio sam više puta.\`, \`Zagreb glavni grad Hrvatske posjetio sam više puta.\`], correct:0, e:\`Naknadno objašnjenje glavni grad Hrvatske umeće se između dvaju zareza. Apozicija i ime ovdje su u akuzativu.\`},
+  {cat:'ip', q:\`Kojim znakom odvojiti tri vrijednosti koje već sadržavaju decimalni zarez?\`, opts:[\`36,6; 37,2; 38,5\`, \`36,6, 37,2, 38,5\`], correct:0, e:\`Točka sa zarezom pregledno razdvaja cjeline u nizu u kojima je zarez već upotrijebljen.\`},
+  {cat:'ip', q:\`Kako se u bibliografskoj bilješci označuje raspon od 10. do 15. stranice?\`, opts:[\`str. 10–15\`, \`str. 10-15\`], correct:0, e:\`Upotrebljava se crtica, a u bibliografskom se rasponu uz nju ne pišu bjeline.\`},
+  {cat:'ip', q:\`Kako se piše datum događaja unutar rečenice?\`, opts:[\`Predstava se održava 5. ožujka u kazalištu.\`, \`Predstava se održava 5. ožujka, u kazalištu.\`], correct:0, e:\`Datum označuje vrijeme, a izraz u kazalištu mjesto. Različite priložne oznake u ovom se primjeru ne odvajaju zarezom.\`},
+  {cat:'ip', q:\`Kako zapisati izjavu uz riječi koje je naknadno pripisuju govorniku?\`, opts:[\`„Tako je”, rekao je.\`, \`„Tako je”: rekao je.\`], correct:0, e:\`Iza navoda izjavne rečenice u navodnicima piše se zarez kad najava govornika slijedi iza nje.\`},
+  {cat:'ip', q:\`Koji je zapis pitanja u upravnome govoru točan?\`, opts:[\`Upitao je: „Dolaziš li?”\`, \`Upitao je: „Dolaziš li”?\`], correct:0, e:\`Upitnik pripada navedenom pitanju i piše se ispred završnoga navodnika.\`},
   {cat:'ip', q:\`Volim Anu ___ ne i Maru.\`, opts:[\`,\`, \`(bez znaka)\`], correct:0, e:\`Implicitni „ali" — zarez označava suprotnost.\`},
   {cat:'ip', q:\`Tri točke (...) za:\`, opts:[\`naznačeno izostavljanje, prekid misli\`, \`dijalog\`], correct:0, e:\`Trotočje (...) za izostavljanje, prekid misli.\`},
-  {cat:'ip', q:\`Naprijed ___ rekao je general.\`, opts:[\`!\`, \`,\`], correct:0, e:\`Usklik unutar direktnog govora — uskličnik.\`},
+  {cat:'ip', q:\`Kako zapisati usklik nakon kojega slijedi napomena o govorniku?\`, opts:[\`„Naprijed!” povikao je general.\`, \`„Naprijed!”, povikao je general.\`], correct:0, e:\`Uskličnik pripada navodu. Nakon završnoga navodnika u tom primjeru ne dodaje se zarez.\`},
   {cat:'ip', q:\`Što kažeš ___\`, opts:[\`?\`, \`.\`], correct:0, e:\`Pitanje — upitnik.\`},
-  {cat:'ip', q:\`Strašno je ___ Marko nije došao.\`, opts:[\`:\`, \`,\`], correct:0, e:\`Pojašnjenje uvodi se dvotočjem.\`},
+  {cat:'ip', q:\`Kako odvojiti obrazloženje donesene odluke?\`, opts:[\`Odustajem: rok je prekratak.\`, \`Odustajem rok je prekratak.\`], correct:0, e:\`Kada druga surečenica obrazlaže prvu, dvotočkom se može najaviti objašnjenje.\`},
   {cat:'ip', q:\`Volim ga jako ___ jako ___ jako.\`, opts:[\`, ,\`, \`;;\`], correct:0, e:\`Ponavljanje za naglašavanje — zarezi.\`},
-  {cat:'ip', q:\`Da li je ovo ispravno: „Marko je rekao" ___\`, opts:[\`?\`, \`.\`], correct:0, e:\`Pitanje — upitnik.\`},
-  {cat:'ip', q:\`O ___ kako lijepo!\`, opts:[\`,\`, \`:\`], correct:0, e:\`Usklik (O, A) — zarez prije nastavka.\`},
+  {cat:'ip', q:\`Koja rečenica s neizravnim pitanjem završava točkom?\`, opts:[\`Upitao je kada dolaziš.\`, \`Upitao je kada dolaziš?\`], correct:0, e:\`Upitao je kada dolaziš kao cjelina jest izjavna rečenica. Upitni sadržaj zavisne surečenice ne mijenja završni znak cijele rečenice.\`},
+  {cat:'ip', q:\`Kako odvojiti početni usklik od ostatka rečenice?\`, opts:[\`Joj, zaboravio sam ključ!\`, \`Joj zaboravio sam ključ!\`], correct:0, e:\`Kad je usklik dio iste rečenice, od ostatka se odvaja zarezom. Samostalan usklik može završiti uskličnikom.\`},
   {cat:'ip', q:\`Ako budeš pošten ___ uspjet ćeš.\`, opts:[\`,\`, \`(bez znaka)\`], correct:0, e:\`Zavisna rečenica „ako" na početku — zarez nakon nje.\`},
   {cat:'ip', q:\`Volim ga ___ ali ne uvijek.\`, opts:[\`,\`, \`(bez znaka)\`], correct:0, e:\`„Ali" — zarez prije.\`},
-  {cat:'ip', q:\`Što hoćeš?\`, opts:[\`Što hoćeš?\`, \`Što hoćeš.\`], correct:0, e:\`Pitanje završava upitnikom.\`},
-  {cat:'ip', q:\`Naslov filma:\`, opts:[\`„Tko je pjevao tamo?"\`, \`"Tko je pjevao tamo?"\`], correct:0, e:\`Hrvatski navodnici „..." (ne engleski).\`},
+  {cat:'ip', q:\`Kako početno pitanje u navodnicima završava prije napomene o govorniku?\`, opts:[\`„Što hoćeš?” upitao je.\`, \`„Što hoćeš?”, upitao je.\`], correct:0, e:\`Iza upitnika u navodu i završnoga navodnika ne piše se dodatni zarez.\`},
+  {cat:'ip', q:\`U kojem su primjeru ispravno zapisani naslov filma i završna točka rečenice?\`, opts:[\`Pogledali smo „Tko pjeva zlo ne misli”.\`, \`Pogledali smo „Tko pjeva zlo ne misli.”\`], correct:0, e:\`Naslov je u navodnicima, a točka pripada cijeloj rečenici i piše se poslije završnoga navodnika.\`},
 
   // ━━━ STRANE RIJEČI / KRATICE / DATUMI (40) ━━━
-  {cat:'sr', q:\`Naziv autora Hamleta:\`, opts:[\`Shakespeare\`, \`Šekspir\`], correct:0, e:\`Vlastita strana imena IZVORNO: Shakespeare, Bach, Goethe.\`},
-  {cat:'sr', q:\`Skraćenica „doktor":\`, opts:[\`dr.\`, \`Dr.\`], correct:0, e:\`Skraćenice MALIM (osim na početku rečenice).\`},
-  {cat:'sr', q:\`Skraćenica „na primjer":\`, opts:[\`npr.\`, \`Npr.\`], correct:0, e:\`Skraćenica „npr." s točkom, MALIM.\`},
+  {cat:'sr', q:\`Kako se u hrvatskome tekstu piše prezime autora Hamleta?\`, opts:[\`Shakespeare\`, \`Šekspir\`], correct:0, e:\`Prezime iz jezika koji se služi latinicom ovdje se piše izvorno, Shakespeare.\`},
+  {cat:'sr', q:\`Koja kratica stoji ispred prezimena u rečenici Na pregled me primio ___ Horvat?\`, opts:[\`dr.\`, \`Dr.\`], correct:0, e:\`Kratica dr. u sredini ove rečenice piše se malim početnim slovom i s točkom.\`},
+  {cat:'sr', q:\`Koja kratica stoji u rečenici Ponesi voće, ___ jabuke?\`, opts:[\`npr.\`, \`Npr.\`], correct:0, e:\`Kratica npr. označuje na primjer i u sredini rečenice počinje malim slovom.\`},
   {cat:'sr', q:\`Skraćenica „i tako dalje":\`, opts:[\`itd.\`, \`i.t.d.\`], correct:0, e:\`„itd." — jedna točka na kraju.\`},
   {cat:'sr', q:\`Skraćenica „to jest":\`, opts:[\`tj.\`, \`t.j.\`], correct:0, e:\`„tj." — jedna točka na kraju.\`},
   {cat:'sr', q:\`Skraćenica „prije Krista":\`, opts:[\`pr. Kr.\`, \`pr.Kr.\`], correct:0, e:\`„pr. Kr." s razmakom.\`},
-  {cat:'sr', q:\`Akronim Republika Hrvatska:\`, opts:[\`RH\`, \`R.H.\`], correct:0, e:\`Akronimi BEZ točaka: RH, EU, NATO, HAZU.\`},
-  {cat:'sr', q:\`Akronim European Union:\`, opts:[\`EU\`, \`E.U.\`], correct:0, e:\`Akronimi BEZ točaka.\`},
+  {cat:'sr', q:\`Koja pokrata označuje Republiku Hrvatsku?\`, opts:[\`RH\`, \`R.H.\`], correct:0, e:\`Pokrata RH piše se velikim slovima bez točaka.\`},
+  {cat:'sr', q:\`Koja pokrata označuje Europsku uniju?\`, opts:[\`EU\`, \`E.U.\`], correct:0, e:\`EU je pokrata i ne piše se s točkama između slova.\`},
   {cat:'sr', q:\`Datum:\`, opts:[\`25. travnja 2026.\`, \`25 travnja 2026.\`], correct:0, e:\`Hrvatski format: dan + točka, mjesec malim, godina + točka.\`},
-  {cat:'sr', q:\`Vrijeme:\`, opts:[\`14:30\`, \`2:30 PM\`], correct:0, e:\`Hrvatski standard: 24-satni format.\`},
-  {cat:'sr', q:\`Veliki broj:\`, opts:[\`1 250 000\`, \`1.250.000\`], correct:0, e:\`Hrvatski standard: razmak (1 250 000).\`},
+  {cat:'sr', q:\`U kojem je zapisu bez razmaka između sata i minuta naznačeno pola tri poslijepodne?\`, opts:[\`14:30\`, \`14 : 30\`], correct:0, e:\`U vremenskom zapisu dvotočka ili točka piše se bez razmaka, primjerice 14:30 ili 14.30.\`},
+  {cat:'sr', q:\`Kako u običnom tekstu zapisati milijun dvjesto pedeset tisuća?\`, opts:[\`1 250 000\`, \`1.250.000\`], correct:0, e:\`U običnom se tekstu pri ovom broju skupine znamenaka odvajaju bjelinama. Hrvatski pravopis u financijskom poslovanju dopušta i točku.\`},
   {cat:'sr', q:\`Decimalna brojka:\`, opts:[\`3,14\`, \`3.14\`], correct:0, e:\`Hrvatski: ZAREZ kao decimalni separator. Engleski: točka.\`},
   {cat:'sr', q:\`Postotak:\`, opts:[\`25 %\`, \`25%\`], correct:0, e:\`Standard: razmak između broja i %.\`},
   {cat:'sr', q:\`Skraćenica „stranica":\`, opts:[\`str.\`, \`s.\`], correct:0, e:\`„str." s točkom za stranicu.\`},
   {cat:'sr', q:\`Skraćenica „broj":\`, opts:[\`br.\`, \`b.\`], correct:0, e:\`„br." s točkom.\`},
-  {cat:'sr', q:\`Skraćenica „godina":\`, opts:[\`g.\`, \`god.\`], correct:0, e:\`Oba prihvatljiva: „g." ili „god." s točkom.\`},
-  {cat:'sr', q:\`Skraćenica „gospodin":\`, opts:[\`g.\`, \`gosp.\`], correct:0, e:\`Oba prihvatljiva.\`},
+  {cat:'sr', q:\`Koje su obje kratice za riječ godina navedene u Hrvatskom pravopisu?\`, opts:[\`g. i god.\`, \`god i gdn.\`], correct:0, e:\`Za godinu se mogu upotrijebiti g. i god. Obje završavaju točkom.\`},
+  {cat:'sr', q:\`Koja je višeslovna kratica za gospodin?\`, opts:[\`gosp.\`, \`god.\`], correct:0, e:\`Gospodin se može kratiti kao g. ili gosp. Kratica god. označuje godinu.\`},
   {cat:'sr', q:\`Skraćenica „profesor":\`, opts:[\`prof.\`, \`pr.\`], correct:0, e:\`„prof." s točkom.\`},
-  {cat:'sr', q:\`Tuđica „kompjuter":\`, opts:[\`kompjuter\`, \`computer\`], correct:0, e:\`Općeprihvaćene tuđice — prilagođeno.\`},
-  {cat:'sr', q:\`Internet:\`, opts:[\`internet\`, \`Internet\`], correct:0, e:\`„Internet" pisalo se velikim slovom u 90-ima, danas malo.\`},
-  {cat:'sr', q:\`E-mail:\`, opts:[\`e-mail / mejl\`, \`email\`], correct:0, e:\`„E-mail" sa spojnicom ili prilagođeno „mejl".\`},
-  {cat:'sr', q:\`URL:\`, opts:[\`URL (akronim)\`, \`Url\`], correct:0, e:\`Akronimi se pišu VELIKIM slovima: URL, HTTP, HTML.\`},
-  {cat:'sr', q:\`Geografski naziv:\`, opts:[\`New York / Njujork\`, \`samo „Njujork"\`], correct:0, e:\`Geografska imena — oba prihvatljiva.\`},
-  {cat:'sr', q:\`Latinski izrazi:\`, opts:[\`in vivo, in vitro\`, \`prevedeno\`], correct:0, e:\`Latinski znanstveni izrazi — IZVORNO.\`},
-  {cat:'sr', q:\`Brend:\`, opts:[\`Coca-Cola\`, \`koka-kola\`], correct:0, e:\`Brendovi izvorno: Coca-Cola, iPhone, Microsoft.\`},
+  {cat:'sr', q:\`Kako se u hrvatskome tekstu piše prilagođeno ime glazbenog žanra jazz?\`, opts:[\`džez\`, \`jaz\`], correct:0, e:\`Hrvatski pravopis navodi prilagođeni oblik džez.\`},
+  {cat:'sr', q:\`Kako zapisati opću imenicu u rečenici Podatke sam potražio na ___?\`, opts:[\`internetu.\`, \`Internetu.\`], correct:0, e:\`Opća imenica internet u sredini rečenice piše se malim početnim slovom.\`},
+  {cat:'sr', q:\`Koji je hrvatski naziv za jednu poruku poslanu elektroničkom poštom?\`, opts:[\`e-poruka\`, \`e poruka\`], correct:0, e:\`Hrvatski pravopis navodi e-poruku kao odgovarajući naziv. Početno slovo odvaja se od imenice spojnicom bez razmaka.\`},
+  {cat:'sr', q:\`Koji je zapis pokrate za mrežnu adresu točan?\`, opts:[\`URL\`, \`Url\`], correct:0, e:\`Ova se engleska pokrata u izvornom zapisu piše velikim slovima bez točaka.\`},
+  {cat:'sr', q:\`Kako Hrvatski pravopis navodi ime ovoga američkog grada?\`, opts:[\`New York\`, \`Njujork\`], correct:0, e:\`Hrvatski pravopis među imenima gradova koja se pišu izvorno navodi New York.\`},
+  {cat:'sr', q:\`Kako zapisati izvorni latinski naziv vrste čovjek u školskom tekstu?\`, opts:[\`<em>Homo sapiens</em>\`, \`<em>homo Sapiens</em>\`], correct:0, e:\`U znanstvenom dvočlanom nazivu ime roda piše se velikim, a oznaka vrste malim početnim slovom. Naziv se piše ukošeno.\`},
+  {cat:'sr', q:\`Kako se piše registrirano ime marke pića Coca-Cola?\`, opts:[\`Coca-Cola\`, \`Koka-kola\`], correct:0, e:\`Registrirano ime marke piše se kao u izvornom nazivu. Ovdje je to Coca-Cola.\`},
   {cat:'sr', q:\`Pisanje datuma:\`, opts:[\`5. ožujka 2025.\`, \`5.ožujka 2025\`], correct:0, e:\`Razmak iza dana, točka iza godine.\`},
-  {cat:'sr', q:\`Sat „pet i pol":\`, opts:[\`17:30\`, \`5:30 popodne\`], correct:0, e:\`24-satni format hrvatskoga standarda.\`},
-  {cat:'sr', q:\`Dan tjedna kratica:\`, opts:[\`pon., ut., sri.\`, \`Pon., Ut., Sri.\`], correct:0, e:\`Skraćenice MALIM s točkom.\`},
-  {cat:'sr', q:\`Mjesec kratica:\`, opts:[\`sij., velj., ožu.\`, \`Sij., Velj.\`], correct:0, e:\`Skraćenice mjeseca MALIM.\`},
-  {cat:'sr', q:\`„Naša era":\`, opts:[\`n. e.\`, \`ne.\`], correct:0, e:\`„n. e." (nove ere) — s razmakom.\`},
-  {cat:'sr', q:\`Jedinica „kilometara":\`, opts:[\`km\`, \`Km\`], correct:0, e:\`Mjerne jedinice MALIM: km, m, cm, kg, g.\`},
-  {cat:'sr', q:\`Valuta „euro":\`, opts:[\`€ / EUR\`, \`Eur\`], correct:0, e:\`Valuta: simbol € ili akronim EUR.\`},
-  {cat:'sr', q:\`Telefonski broj:\`, opts:[\`+385 91 234 5678\`, \`+385.91.234.5678\`], correct:0, e:\`Razmak između skupina brojeva.\`},
-  {cat:'sr', q:\`Mlade tuđice:\`, opts:[\`vajb (prilagođeno)\`, \`vibe (izvorno)\`], correct:1, e:\`Mlade tuđice često IZVORNO.\`},
-  {cat:'sr', q:\`Engleski naslov:\`, opts:[\`„Lord of the Rings"\`, \`„lord of the rings"\`], correct:0, e:\`Engleski naslovi koriste English style: VELIKO.\`},
+  {cat:'sr', q:\`Kako zapisati pola šest poslijepodne u 24-satnom rasporedu?\`, opts:[\`17:30\`, \`05:30\`], correct:0, e:\`Pola šest poslijepodne zapisuje se kao 17:30, odnosno 17.30. Zapis 05:30 označuje jutro.\`},
+  {cat:'sr', q:\`Kako zapisati naziv dana usred rečenice Sastajemo se u ___?\`, opts:[\`ponedjeljak.\`, \`Ponedjeljak.\`], correct:0, e:\`Nazivi dana u tjednu opće su imenice i usred se rečenice pišu malim početnim slovom.\`},
+  {cat:'sr', q:\`Kako zapisati nadnevak s brojčano zapisanim mjesecom?\`, opts:[\`5. 3. 2025.\`, \`5.3.2025.\`], correct:0, e:\`Kad su dan, mjesec i godina zapisani kao sastavnice nadnevka, razdvajaju se bjelinama.\`},
+  {cat:'sr', q:\`Kako se pravilno krati sveza poslije Krista?\`, opts:[\`po. Kr.\`, \`po.Kr.\`], correct:0, e:\`Hrvatski pravopis navodi kraticu po. Kr. Bjelina odvaja njezina dva dijela.\`},
+  {cat:'sr', q:\`Kako u običnom tekstu zapisati udaljenost od pet kilometara?\`, opts:[\`5 km\`, \`5km\`], correct:0, e:\`Između broja i oznake mjerne jedinice piše se bjelina. Oznaka za kilometar zapisuje se km.\`},
+  {cat:'sr', q:\`Kako u tekstu zapisati cijenu dvanaest eura i pedeset centi?\`, opts:[\`12,50 €\`, \`12,50€\`], correct:0, e:\`Decimalni dio odvaja se zarezom, a broj i oznaka valute razmakom.\`},
+  {cat:'sr', q:\`Kako u tekstu zapisati rezultat utakmice kao omjer?\`, opts:[\`1 : 2\`, \`1:2\`], correct:0, e:\`Ispred i iza dvotočke kao znaka omjera piše se bjelina. U zapisu vremena upotrebljava se bez bjeline.\`},
+  {cat:'sr', q:\`Kako u hrvatskom tekstu označiti neprilagođenu englesku riječ attachment?\`, opts:[\`pisati je kurzivom\`, \`pisati je velikim početnim slovom\`], correct:0, e:\`Neprilagođenu riječ označujemo kurzivom. U ovom se značenju možemo poslužiti i hrvatskom riječju privitak.\`},
+  {cat:'sr', q:\`Koji zapis prenosi izvorni engleski naslov Tolkienova djela?\`, opts:[\`<em>The Lord of the Rings</em>\`, \`<em>The Lord Of The Rings</em>\`], correct:0, e:\`U izvornom naslovu The Lord of the Rings prijedlog of i unutarnji član the zadržavaju mala slova.\`},
   {cat:'sr', q:\`Skraćenica HAZU = ?\`, opts:[\`Hrvatska akademija znanosti i umjetnosti\`, \`Hrvatski Akademski Z. U.\`], correct:0, e:\`HAZU = Hrvatska akademija znanosti i umjetnosti.\`},
-  {cat:'sr', q:\`Skraćenica IHJJ = ?\`, opts:[\`Institut za hrvatski jezik i jezikoslovlje\`, \`Institut Hrvatskih Jezikoslovaca\`], correct:0, e:\`IHJJ = službena hrvatska jezikoslovna ustanova.\`},
+  {cat:'sr', q:\`Od kojega je punoga naziva nastala pokrata IHJJ?\`, opts:[\`Institut za hrvatski jezik i jezikoslovlje\`, \`Institut Hrvatskih Jezikoslovaca\`], correct:0, e:\`Pokrata IHJJ nastala je od povijesnog naziva Institut za hrvatski jezik i jezikoslovlje.\`},
   {cat:'sr', q:\`„u srpnju 2025":\`, opts:[\`u srpnju 2025.\`, \`u srpnju 2025\`], correct:0, e:\`Točka iza godine.\`},
-  {cat:'sr', q:\`Stoljeće:\`, opts:[\`19. stoljeće\`, \`XIX. stoljeće\`], correct:0, e:\`Oba prihvatljiva.\`},
+  {cat:'sr', q:\`Kako se piše devetnaesto stoljeće kada se redni broj zapisuje rimskim brojkama?\`, opts:[\`XIX. stoljeće\`, \`XIX stoljeće\`], correct:0, e:\`Točka se piše iza rednoga broja zapisanoga rimskim ili arapskim brojkama. Moguće je i 19. stoljeće.\`},
   {cat:'sr', q:\`Godina + epoha:\`, opts:[\`50. g. pr. Kr.\`, \`50. g. p.K.\`], correct:0, e:\`„pr. Kr." s razmacima.\`},
 ];
 
@@ -10192,12 +10108,12 @@ const PRAV_QS = [
 function pravStartInline(catKey, containerId){
   if(typeof PRAV_QS === 'undefined') return;
   const items = PRAV_QS.filter(q => q.cat === catKey);
-  const shuffled = [...items].sort(() => Math.random() - 0.5);
+  const shuffled = promijesajPoredak(items);
   const limit = catKey === 'sr' ? 15 : 20;
   const sliced = shuffled.slice(0, limit);
   
   window['_pravState_' + containerId] = {
-    items: sliced,
+    items: rasporediOpcije(sliced),
     idx: 0,
     score: 0,
     answered: false,
@@ -10214,13 +10130,13 @@ function pravStartInlineMixed(containerId, count){
   let mixed = [];
   cats.forEach(cat => {
     const items = PRAV_QS.filter(q => q.cat === cat);
-    const shuffled = [...items].sort(() => Math.random() - 0.5);
+    const shuffled = promijesajPoredak(items);
     mixed = mixed.concat(shuffled.slice(0, perCat));
   });
-  mixed = mixed.sort(() => Math.random() - 0.5).slice(0, count);
+  mixed = promijesajPoredak(mixed).slice(0, count);
   
   window['_pravState_' + containerId] = {
-    items: mixed,
+    items: rasporediOpcije(mixed),
     idx: 0,
     score: 0,
     answered: false,
@@ -10700,7 +10616,7 @@ if(document.readyState === 'loading'){
  * 
  * 🚨 PRODUCTION TODO:
  * - Tier provjera mora ići preko Supabase (auth.uid() → user_subscriptions tablica)
- * - Trenutno mock kroz localStorage 'mt.pro_mode' = 'free' | 'standard' | 'pro'
+ * - Plan dolazi iz računa (window.__mtPlan, postavlja racun.js)
  * - Dnevni limiti se moraju validirati na backendu
  * 
  * Verzija: 1.0
@@ -10872,7 +10788,6 @@ if(document.readyState === 'loading'){
   // ════════════════════════════════════════════════
   
   const STORAGE_KEYS = {
-    tier: 'mt.pro_mode',
     daily_usage: 'mt.daily_usage',
     weekly_usage: 'mt.weekly_usage',
   };
@@ -10887,7 +10802,7 @@ if(document.readyState === 'loading'){
    */
   function getTier() {
     try {
-      const stored = localStorage.getItem(STORAGE_KEYS.tier);
+      const stored = window.__mtPlan;
       if (stored === 'pro' || stored === 'standard') return stored;
       return 'free';
     } catch (e) {
@@ -10898,33 +10813,11 @@ if(document.readyState === 'loading'){
   /**
    * Postavlja tier (mock — produkcija ovo radi preko Supabase).
    */
-  function setTier(tier) {
-    if (!['free', 'standard', 'pro'].includes(tier)) {
-      console.error('[tier_helper] Invalid tier:', tier);
-      return false;
-    }
-    try {
-      if (tier === 'free') {
-        localStorage.removeItem(STORAGE_KEYS.tier);
-      } else {
-        localStorage.setItem(STORAGE_KEYS.tier, tier);
-      }
-      return true;
-    } catch (e) {
-      return false;
-    }
-  }
 
   /**
    * Toggle tier (free → standard → pro → free)
    * Koristi se u dev mode-u.
    */
-  function toggleTier() {
-    const current = getTier();
-    const next = current === 'free' ? 'standard' : (current === 'standard' ? 'pro' : 'free');
-    setTier(next);
-    return next;
-  }
 
   /**
    * Provjerava ima li korisnik feature.
@@ -11141,10 +11034,6 @@ if(document.readyState === 'loading'){
         
         <div class="mt-paywall-footer">
           <a href="/pretplata" class="mt-paywall-link">Vidi sve tier opcije →</a>
-          <span class="mt-paywall-divider">·</span>
-          <button type="button" class="mt-paywall-link mt-paywall-link-btn" onclick="MT.Tier.toggleTierDevMode()">
-            🧪 Dev: Toggle tier (trenutno: \${getTier().toUpperCase()})
-          </button>
         </div>
       </div>
     \`;
@@ -11164,25 +11053,10 @@ if(document.readyState === 'loading'){
     }
   }
 
-  function subscribe(tier) {
-    // 🚨 PRODUCTION TODO: Stripe Checkout integration
-    // Plan: Stripe Checkout Session → success_url: /pretplata/success?tier=X
-    // Backend writes to Supabase user_subscriptions, then redirects back
-    
-    // For now: mock behavior — set tier, close paywall, reload
-    if (confirm(\`🚧 Pretplata u izradi (Stripe checkout uskoro).\\n\\nMock: Postaviti tier na \${tier === 'pro' ? 'Pro 19,99€' : 'Standard 9,99€'}/mj?\\n\\nKliknite OK za mock pretplatu.\`)) {
-      setTier(tier);
-      closePaywall();
-      location.reload();
-    }
+  function subscribe() {
+    location.href = '/pretplata';
   }
 
-  function toggleTierDevMode() {
-    const next = toggleTier();
-    alert(\`🧪 Dev mode — tier postavljen na: \${next.toUpperCase()}\`);
-    closePaywall();
-    location.reload();
-  }
 
   // ════════════════════════════════════════════════
   // SIDEBAR TIER BADGE
@@ -11230,8 +11104,6 @@ if(document.readyState === 'loading'){
   window.MT.Tier = {
     // Core
     getTier,
-    setTier,
-    toggleTier,
     getTierConfig,
     
     // Features
@@ -11248,7 +11120,6 @@ if(document.readyState === 'loading'){
     showPaywall,
     closePaywall,
     subscribe,
-    toggleTierDevMode,
     
     // UI
     injectSidebarBadge,
@@ -11365,7 +11236,7 @@ function initSidebar(){
 }
 function detectTier(){
   var override = null;
-  try { override = localStorage.getItem('mt.user.tier'); } catch(e){}
+  override = window.__mtPlan;
   return override || 'free';
 }
 function applyTier(){
@@ -11385,7 +11256,6 @@ function applyTier(){
     }
   });
 }
-function setTierLegacy(t){ try { localStorage.setItem('mt.user.tier', t); } catch(e){} applyTier(); }
 if(document.readyState === 'loading'){
   document.addEventListener('DOMContentLoaded', function(){ initSidebar(); applyTier(); });
 } else {

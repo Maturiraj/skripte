@@ -516,7 +516,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
                 1. <em>Hamlet</em> — oklijeva, analizira<br>
                 2. <em>Laert</em> — odmah djeluje<br>
                 3. <em>Fortinbras</em> — čeka, strategija<br>
-                <b>Jedini preživjeli: Fortinbras</b>
+                <b>Od trojice osvetnika preživljava Fortinbras</b>
               </div>
             </div>
           </div>
@@ -565,7 +565,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
             <li>Reći da Hamlet oklijeva iz <em>kukavičluka</em> — oklijeva iz <b>moralne savjesti</b>. On sam kaže: „Tako savjest čini kukavice od svih nas”</li>
             <li>Brkati <b>Hamleta (sina, princa)</b> i <b>Hamleta (oca, Duha)</b> — oba se zovu Hamlet, precizno imenuj koga misliš</li>
             <li>Izjednačavati Hamletovo <em>glumljeno ludilo</em> (antic disposition) s Ofelijinim <b>stvarnim ludilom</b></li>
-            <li>Ignorirati <b>Fortinbrasa</b> — on je treći osvetnik i jedini preživjeli, dobiva dansko prijestolje</li>
+            <li>Ignorirati <b>Fortinbrasa</b> — on je treći osvetnik, preživljava rasplet i polaže pravo na dansko prijestolje</li>
             <li>Brkati <b>petrarkin sonet</b> (8+6, ABBA ABBA) s <b>Shakespeareovim sonetom</b> (12+2, ABAB CDCD EFEF GG)</li>
             <li>Reći da je Shakespeare pisao na <em>srednjoenglještini</em> — pisao je na <b>ranomodernom engleskom</b></li>
             <li>Pisati esej kraći od 440 riječi (esej se NE vrednuje)</li>
@@ -3091,89 +3091,7 @@ function closeFeedbackModal(){
 }
 
 function submitFeedback(ev){
-  ev.preventDefault();
-  var msgEl = document.getElementById('fb-message');
-  var emailEl = document.getElementById('fb-email');
-  var btn = document.getElementById('fb-submit');
-  var fbMsg = document.getElementById('fb-msg');
-  var typeEl = document.querySelector('input[name="fb-type"]:checked');
-
-  var message = (msgEl && msgEl.value || '').trim();
-  var email = (emailEl && emailEl.value || '').trim().toLowerCase();
-  var feedbackType = (typeEl && typeEl.value) || 'general';
-
-  // Validacija
-  if(message.length < 3){
-    if(fbMsg){fbMsg.className='modal-msg show error'; fbMsg.textContent='✗ Poruka mora imati barem 3 znaka.'}
-    return false;
-  }
-  if(message.length > 5000){
-    if(fbMsg){fbMsg.className='modal-msg show error'; fbMsg.textContent='✗ Poruka ne smije biti duža od 5000 znakova.'}
-    return false;
-  }
-  if(email && !/^[a-z0-9._%+-]+@[a-z0-9.-]+\\.[a-z]{2,}$/i.test(email)){
-    if(fbMsg){fbMsg.className='modal-msg show error'; fbMsg.textContent='✗ E-mail adresa nije valjana (ostavi prazno ako ne želiš odgovor).'}
-    return false;
-  }
-
-  btn.disabled = true;
-  btn.textContent = 'Šaljem...';
-  if(fbMsg){fbMsg.className='modal-msg'}
-
-  var payload = {
-    p_message: message,
-    p_feedback_type: feedbackType,
-    p_email: email || null,
-    p_subject: CURRENT_CHAPTER.subject,
-    p_chapter_code: CURRENT_CHAPTER.code,
-    p_tab_index: lsLoad('mt.hrv.h03.tab', 0),
-    p_url: window.location.href,
-    p_viewport_width: window.innerWidth,
-    p_viewport_height: window.innerHeight
-  };
-
-  // Offline / placeholder mode — simulate success
-  if(SUPABASE_URL.indexOf('your-project') >= 0){
-    setTimeout(function(){
-      if(fbMsg){fbMsg.className='modal-msg show success'; fbMsg.textContent='✓ Hvala! Poruka primljena. (Offline način — nije stvarno poslano)'}
-      var form = document.getElementById('fb-form');
-      if(form) form.style.display = 'none';
-      track('feedback_submit', {type: feedbackType, offline: true}, 'engagement');
-      soundOk();
-      setTimeout(closeFeedbackModal, 2400);
-    }, 600);
-    return false;
-  }
-
-  fetch(SUPABASE_URL + '/rest/v1/rpc/submit_feedback', {
-    method: 'POST',
-    headers: {
-      'apikey': SUPABASE_ANON_KEY,
-      'Authorization': 'Bearer ' + SUPABASE_ANON_KEY,
-      'Content-Type': 'application/json'
-    },
-    body: JSON.stringify(payload)
-  }).then(function(r){return r.json()}).then(function(res){
-    if(res && res.success){
-      if(fbMsg){fbMsg.className='modal-msg show success'; fbMsg.textContent='✓ '+(res.message || 'Hvala! Primili smo tvoju poruku.')}
-      var form = document.getElementById('fb-form');
-      if(form) form.style.display = 'none';
-      track('feedback_submit', {type: feedbackType, has_email: !!email}, 'engagement');
-      soundOk();
-      setTimeout(closeFeedbackModal, 2400);
-    } else {
-      if(fbMsg){fbMsg.className='modal-msg show error'; fbMsg.textContent='✗ '+((res && res.message) || 'Nešto je pošlo krivo. Pokušaj ponovo ili pošalji e-mail direktno.')}
-      btn.disabled = false;
-      btn.textContent = 'Pošalji ›';
-      soundNg();
-    }
-  }).catch(function(){
-    if(fbMsg){fbMsg.className='modal-msg show error'; fbMsg.textContent='✗ Greška u mreži. Pošalji e-mail na maturirajgreske@gmail.com'}
-    btn.disabled = false;
-    btn.textContent = 'Pošalji ›';
-  });
-
-  return false;
+  return window.__mtPrijava(ev);
 }
 
 /* == LOCKED SIDEBAR LINK › OPEN MODAL == */
@@ -3580,7 +3498,7 @@ function detectTier(){
   /* Production: dohvati iz Supabase sessije (async, cachea rezultat) */
   /* Development: localStorage override za testing */
   var override = null;
-  try { override = localStorage.getItem('mt.user.tier'); } catch(e){}
+  override = window.__mtPlan;
   return override || 'free';
 }
 
@@ -3606,11 +3524,6 @@ function applyTier(){
   });
 }
 
-/* Pomoćno za testing iz konzole: setTier('standard') */
-function setTierLegacy(t){
-  try { localStorage.setItem('mt.user.tier', t); } catch(e){}
-  applyTier();
-}
 
 /* Init kaskada */
 if(document.readyState === 'loading'){
@@ -3897,7 +3810,7 @@ var FC_CARDS=[
   {cat:'HAMLET',term:'Ofelija (Ophelia)',def:'Polonijeva kći, Hamletova ljubav. Odbija Hamleta po očevoj naredbi. Stvarno poludi (za razliku od Hamletovog glumljenog ludila) — dijeli cvijeće, utapa se. Simbol nevinosti slomljene spletkama.'},
   {cat:'HAMLET',term:'Polonije (Polonius)',def:'Kraljev komornik, Ofelijin i Laertov otac. Smatra se mudrim, zapravo je komičan i govorljiv. Šalje špijune. Hamlet ga ubije zabunom iza zavjese. Simbol korumpirane dvorske politike.'},
   {cat:'HAMLET',term:'Laert (Laertes)',def:'Polonijev sin, Ofelijin brat. Hamletov dvojnik — dok Hamlet oklijeva, Laert ODMAH djeluje čim čuje za očevu smrt. Umire od vlastitog otrovanog mača u finalnom dvoboju.'},
-  {cat:'HAMLET',term:'Horacije (Horatio)',def:'Hamletov najbolji prijatelj, student iz Wittenberga. Jedini kojem Hamlet vjeruje. Jedini od glavnih likova preživljava dramu — njegova zadaća je ispričati priču svijetu.'},
+  {cat:'HAMLET',term:'Horacije (Horatio)',def:'Hamletov najbolji prijatelj, student iz Wittenberga. Jedini kojem Hamlet vjeruje. Preživljava rasplet — njegova zadaća je ispričati priču svijetu.'},
   {cat:'HAMLET',term:'Fortinbras',def:'Norveški princ, treći osvetnik u drami. Otac mu ubijen od starog Hamleta. Čeka 20 godina, strategijski djeluje. Jedini preživjeli osvetnik — dobiva dansko prijestolje u finalu.'},
   {cat:'HAMLET',term:'Duh oca (stari Hamlet)',def:'Pokojni kralj, otac protagonista. Pojavljuje se u I činu, traži osvetu. Ambivalentan — je li stvarno otac, ili Đavao koji kuša Hamleta? Mišolovka dokazuje istinitost Duhovog svjedočenja.'},
   {cat:'HAMLET',term:'Elsinor (Helsingör)',def:'Danski kraljevski dvor — mjesto radnje. Stvarna tvrđava Kronborg. Elsinor kao metafora korumpiranog svijeta — „Nešto je trulo u državi Danskoj”.'},
@@ -4109,9 +4022,9 @@ var QUIZ=[
   {q:\`Tko je Ofelija?\`,opts:[\`Hamletova majka\`,\`Polonijeva kći, Hamletova ljubav\`,\`Klaudijeva supruga\`,\`Služavka na dvoru\`],correct:1,exp:\`Ofelija — Polonijeva kći, Hamletova ljubav. Odbija Hamleta po očevoj naredbi. Nakon što Hamlet ubije njenog oca, stvarno poludi (za razliku od Hamletovog glumljenog ludila) — utapa se. Simbol nevinosti slomljene spletkama.\`},
   {q:\`Kako Polonije umire u drami?\`,opts:[\`Od otrova u vinu\`,\`Hamlet ga slučajno probode iza zavjese misleći da je Klaudije\`,\`Ofelija ga ubije iz osvete\`,\`Bori se u dvoboju s Laertom\`],correct:1,exp:\`U III/4 Polonije se sakrije iza zavjese (arras) u Gertrudinoj sobi da prisluškuje. Hamlet čuje šum i zabode mač kroz zavjesu misleći da je Klaudije. Prvo ubojstvo u drami — prekretnica koja pokreće Laertovu osvetu.\`},
   {q:\`Tko je Laert?\`,opts:[\`Hamletov brat\`,\`Polonijev sin, Ofelijin brat — Hamletov dvojnik i suparnik u osveti\`,\`Klaudijev sluga\`,\`Norveški vojnik\`],correct:1,exp:\`Laert — Polonijev sin, Ofelijin brat. Student u Parizu. Hamletov dvojnik: dok Hamlet oklijeva, Laert odmah djeluje čim čuje za očevu smrt. Tri sina osvećuju oca — Hamlet, Laert, Fortinbras — tri različita pristupa.\`},
-  {q:\`Tko preživljava dramu od glavnih likova?\`,opts:[\`Samo Hamlet\`,\`Nitko, svi umiru\`,\`Horacije i Fortinbras\`,\`Klaudije i Gertruda\`],correct:2,exp:\`Hamlet, Klaudije, Gertruda, Laert, Ofelija, Polonije — svi umiru. Horacije preživljava kako bi ispričao priču svijetu. Fortinbras ulazi u Dansku u zadnjem činu i dobiva prijestolje. Jedini preživjeli osvetnik.\`},
+  {q:\`Koji su likovi živi u završnom prizoru Hamleta?\`,opts:[\`Samo Hamlet\`,\`Nitko, svi umiru\`,\`Horacije i Fortinbras\`,\`Klaudije i Gertruda\`],correct:2,exp:\`Hamlet, Klaudije, Gertruda, Laert, Ofelija, Polonije — svi umiru. Horacije preživljava kako bi ispričao priču svijetu. Fortinbras dolazi s pratnjom i polaže pravo na prijestolje. Od trojice osvetnika samo on preživljava.\`},
   {q:\`Kakvo je Hamletovo oklijevanje?\`,opts:[\`Kukavičluk i strah\`,\`Moralna savjest — „savjest čini kukavice od svih nas”\`,\`Fizička slabost\`,\`Luđačka stupor\`],correct:1,exp:\`Hamlet sam u monologu „Biti ili ne biti” objašnjava: „Tako savjest čini kukavice od svih nas”. Nije oklijevanje iz straha — iz moralne savjesti. Kontrast Laertu koji djeluje bez analize. Arhetip „Hamletove dileme”.\`},
-  {q:\`Koji je Hamletov najbolji prijatelj?\`,opts:[\`Rosencrantz\`,\`Guildenstern\`,\`Horacije\`,\`Laert\`],correct:2,exp:\`Horacije — student iz Wittenberga, jedini kojem Hamlet vjeruje. Racionalni, nekompromitirani. Jedini od glavnih likova preživljava dramu — njegova zadaća je ispričati priču. Nad mrtvim Hamletom: „Laku noć, slatki prinče.”\`},
+  {q:\`Koji je Hamletov najbolji prijatelj?\`,opts:[\`Rosencrantz\`,\`Guildenstern\`,\`Horacije\`,\`Laert\`],correct:2,exp:\`Horacije — student iz Wittenberga, jedini kojem Hamlet vjeruje. Racionalni, nekompromitirani. Preživljava rasplet i preuzima zadaću ispričati Hamletovu priču. U završnom prizoru živ je i Fortinbras. Nad mrtvim Hamletom: „Laku noć, slatki prinče.”\`},
   {q:\`Što znači citat „Nešto je trulo u državi Danskoj”?\`,opts:[\`Lošu žetvu u Danskoj\`,\`Korupciju u cijelom društvu — Elsinor kao metafora truloga svijeta\`,\`Bolest kralja Klaudija\`,\`Pobunu seljaka\`],correct:1,exp:\`Marcellov stih u I činu — „Nešto je trulo u državi Danskoj” (Something is rotten in the state of Denmark). Citat je ušao u kulturu kao formula za sustavnu korupciju. Elsinor nije samo dvor, to je slika cijelog svijeta u raspadu.\`},
   {q:\`Što je „revenge tragedy”?\`,opts:[\`Lirska pjesma o ljubavi\`,\`Engleska osvetnička tragedija — žanr 16./17. st., uzori Seneka i Thomas Kyd\`,\`Vrsta soneta\`,\`Politička satira\`],correct:1,exp:\`Revenge tragedy — engleska osvetnička tragedija. Popularan žanr na prijelazu 16./17. st. Uzori: Seneka, Thomas Kyd (The Spanish Tragedy). Formula: duh traži osvetu, glumljeno ludilo, masovna smrt. Shakespeare žanr transformira filozofski.\`},
   {q:\`Koja je razlika između Hamleta i Romea (kao tragičnih likova)?\`,opts:[\`Nema razlike — isti su\`,\`Romeo je impulsivan i umire zbog ljubavi; Hamlet je refleksivan i umire zbog osvete i savjesti\`,\`Hamlet je žena\`,\`Romeo ima više monologa\`],correct:1,exp:\`Romeo i Julija (~1595.) je ranija Shakespeareova tragedija — ljubavna, ne egzistencijalna. Romeo djeluje impulsivno iz strasti. Hamlet (~1601.) predstavlja refleksivnog junaka — umire zbog moralne savjesti, ne strasti.\`},
@@ -4507,7 +4420,7 @@ document.addEventListener('DOMContentLoaded',function(){
  * 
  * TODO:
  * - Tier provjera mora ići preko Supabase (auth.uid() › user_subscriptions tablica)
- * - Trenutno mock kroz localStorage 'mt.pro_mode' = 'free' | 'standard' | 'pro'
+ * - Plan dolazi iz računa (window.__mtPlan, postavlja racun.js)
  * - Dnevni limiti se moraju validirati na backendu
  * 
  * Verzija: 1.0
@@ -4679,7 +4592,6 @@ document.addEventListener('DOMContentLoaded',function(){
   // ================================================
   
   const STORAGE_KEYS = {
-    tier: 'mt.pro_mode',
     daily_usage: 'mt.daily_usage',
     weekly_usage: 'mt.weekly_usage',
   };
@@ -4694,7 +4606,7 @@ document.addEventListener('DOMContentLoaded',function(){
    */
   function getTier() {
     try {
-      const stored = localStorage.getItem(STORAGE_KEYS.tier);
+      const stored = window.__mtPlan;
       if (stored === 'pro' || stored === 'standard') return stored;
       return 'free';
     } catch (e) {
@@ -4705,33 +4617,11 @@ document.addEventListener('DOMContentLoaded',function(){
   /**
    * Postavlja tier (mock — produkcija ovo radi preko Supabase).
    */
-  function setTier(tier) {
-    if (!['free', 'standard', 'pro'].includes(tier)) {
-      console.error('[tier_helper] Invalid tier:', tier);
-      return false;
-    }
-    try {
-      if (tier === 'free') {
-        localStorage.removeItem(STORAGE_KEYS.tier);
-      } else {
-        localStorage.setItem(STORAGE_KEYS.tier, tier);
-      }
-      return true;
-    } catch (e) {
-      return false;
-    }
-  }
 
   /**
    * Toggle tier (free › standard › pro › free)
    * Koristi se u dev mode-u.
    */
-  function toggleTier() {
-    const current = getTier();
-    const next = current === 'free' ? 'standard' : (current === 'standard' ? 'pro' : 'free');
-    setTier(next);
-    return next;
-  }
 
   /**
    * Provjerava ima li korisnik feature.
@@ -4948,9 +4838,6 @@ document.addEventListener('DOMContentLoaded',function(){
         
         <div class="mt-paywall-footer">
           <a href="/pretplata" class="mt-paywall-link">Vidi sve tier opcije ›</a>
-          <span class="mt-paywall-divider">·</span>
-          <button type="button" class="mt-paywall-link mt-paywall-link-btn" onclick="MT.Tier.toggleTierDevMode()">📌 Dev: Toggle tier (trenutno: \${getTier().toUpperCase()})
-          </button>
         </div>
       </div>
     \`;
@@ -4970,20 +4857,10 @@ document.addEventListener('DOMContentLoaded',function(){
     }
   }
 
-  function subscribe(tier) {
-    // TODO: Stripe Checkout integration
-    alert(\`Info: Pretplata u izradi.\\n\\nUskoro: Stripe Checkout za \${tier === 'pro' ? 'Pro 19,99€' : 'Standard 9,99€'}/mj\\n\\n(Mock: postavljen tier na \${tier.toUpperCase()})\`);
-    setTier(tier);
-    closePaywall();
-    location.reload();
+  function subscribe() {
+    location.href = '/pretplata';
   }
 
-  function toggleTierDevMode() {
-    const next = toggleTier();
-    alert(\`Info: Dev mode — tier postavljen na: \${next.toUpperCase()}\`);
-    closePaywall();
-    location.reload();
-  }
 
   // ================================================
   // SIDEBAR TIER BADGE
@@ -5031,8 +4908,6 @@ document.addEventListener('DOMContentLoaded',function(){
   window.MT.Tier = {
     // Core
     getTier,
-    setTier,
-    toggleTier,
     getTierConfig,
     
     // Features
@@ -5049,7 +4924,6 @@ document.addEventListener('DOMContentLoaded',function(){
     showPaywall,
     closePaywall,
     subscribe,
-    toggleTierDevMode,
     
     // UI
     injectSidebarBadge,

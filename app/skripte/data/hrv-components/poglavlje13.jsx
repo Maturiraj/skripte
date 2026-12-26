@@ -11,6 +11,8 @@
  */
 'use client';
 
+import { DIJAGNOSTIKA } from './dijagnostika';
+
 import { useEffect } from 'react';
 import { createRoot } from 'react-dom/client';
 import ChapterWrapper from './ChapterWrapper';
@@ -909,49 +911,49 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
 
     <div id="h13-react-statcards-dubravka"></div>
 
-    <p><strong>Dubravka</strong> je nastala <strong>1627./1628.</strong> za Gundulićevu vjenčanu svečanost s Nikom Sorkočević. Prva izvedba: <strong>3. veljače 1628.</strong> u Dubrovniku „pred Dvorom", na dan sv. Vlaha — zaštitnika Dubrovnika. Od tada se izvodila svake godine na istu svetkovinu, sve do pada Republike 1808.</p>
+    <p><strong>Dubravka</strong> je izvedena <strong>1628.</strong> pred Kneževim dvorom u Dubrovniku. Prvi je put tiskana 1837.</p>
 
     <div class="tbl-wrap">
       <table class="tbl">
         <thead><tr><th>Element</th><th>Činjenica</th></tr></thead>
         <tbody>
-          <tr><td><strong>Godina nastanka</strong></td><td>~1627. (napisana); <b>1628.</b> (izvedena)</td></tr>
-          <tr><td><strong>Povod</strong></td><td>Gundulićeva vjenčana svečanost s Nikom Sorkočević</td></tr>
-          <tr><td><strong>Prva izvedba</strong></td><td>Na dan sv. Vlaha (3. veljače 1628.) u Dubrovniku „pred Dvorom"</td></tr>
+          <tr><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700">Vrijeme nastanka</td><td style="padding:6px 10px;border:1px solid var(--bd)">Prije izvedbe 1628. godine</td></tr>
+          <tr><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700">Prvi tisak</td><td style="padding:6px 10px;border:1px solid var(--bd)">1837.</td></tr>
+          <tr><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700">Izvedba</td><td style="padding:6px 10px;border:1px solid var(--bd)">1628. u Dubrovniku pred Kneževim dvorom</td></tr>
           <tr><td><strong>Žanr</strong></td><td>Pastorala s elementima melodrame i pastirske igre (tragikomedija)</td></tr>
-          <tr><td><strong>Rod</strong></td><td>Drama — ali objedinjuje sva tri roda: <b>drama + epika + lirika</b></td></tr>
-          <tr><td><strong>Struktura</strong></td><td>3 činjenja, 28 skazanja, 1696 stihova</td></tr>
+          <tr><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700">Rod</td><td style="padding:6px 10px;border:1px solid var(--bd)">Drama s lirskim i pripovjednim dionicama</td></tr>
+          <tr><td><strong>Struktura</strong></td><td>3 činjenja, 28 skazanja</td></tr>
           <tr><td><strong>Stihovi</strong></td><td>Dvostruko rimovani dvanaesterci + osmerci + peterci (različiti metri)</td></tr>
           <tr><td><strong>Uzori</strong></td><td>Tassov <em>Aminta</em>, Guarinijev <em>Il pastor fido</em>, Sannazzarova <em>Arcadia</em></td></tr>
           <tr><td><strong>Mjesto radnje</strong></td><td>Dubrava (mitski prostor → Dubrovnik)</td></tr>
-          <tr><td><strong>Vrijeme radnje</strong></td><td>1628., dan sv. Vlaha (praznik slobode)</td></tr>
+          <tr><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700">Vrijeme radnje</td><td style="padding:6px 10px;border:1px solid var(--bd)">Mitsko doba u Dubravi, na dan godišnje svetkovine slobode</td></tr>
         </tbody>
       </table>
     </div>
 
     <div class="box-key">
-      <div class="box-key-lbl">🎯 Dubravka kao trostruki žanrovski hibrid</div>
+      <div class="box-key-lbl">🎯 Dramske, pripovjedne i lirske dionice</div>
       <div class="box-key-txt">
         <strong>Drama</strong> — radnja u 3 činjenja, dijalozi, dramski sukob (Miljenko–Grdan).<br>
-        <strong>Epika</strong> — in medias res uvod, fabula o vjenčanju kao ep u stihu.<br>
+        <strong>Pripovijedanje</strong> — Ljubdrag i Glasnik prenose ključne događaje koji se ne odigravaju pred gledateljima.<br>
         <strong>Lirika</strong> — ljubavne monologe, himne slobodi, pjesme pastira i vila.<br>
-        <em>Ova trostrukost je ključno esejsko obilježje. Dubravka nije „samo" pastorala — ona je <b>pastirska igra s elementima melodrame i alegorijska drama</b> istovremeno.</em>
+        <em>Pastirska igra povezuje dijalog, pripovijedanje i pjesmu u alegoriji o slobodi Dubrave.</em>
       </div>
     </div>
 
     <!-- SEC 04: Stih i forma -->
-    <div class="soft-hint"><div class="soft-hint-ico">💡</div><div class="soft-hint-body">Gundulićev stih: <b>osmerac u katreni</b> (4 stiha, rim ABAB ili ABBA). Za razliku od Marulićevog dvanaesterca — ovo je kraći, lirskičiji ritam prikladan pastorali. Pitanje na ispitu: razlikuj ep (dvanaesterac) od drame/lirike (osmerac).</div></div>
+    <div class="soft-hint"><div class="soft-hint-ico">💡</div><div class="soft-hint-body">U <em>Dubravki</em> izmjenjuju se različiti stihovi. Usporedi početni Radmijev dvanaesterac, Ljubdragove osmerce u III. činjenju i završnu himnu u dvanaestercu.</div></div>
     <div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">04 · Stih i forma — kako Gundulić gradi ritam</div><div class="sec-line"></div></div>
 
-    <p>Dubravka koristi <strong>različite metre ovisno o sloju likova i kontekstu</strong>. To je važna stilska inovacija — Gundulić svjesno mijenja stih kao <em>glazbu za različite emocije</em>.</p>
+    <p><em>Dubravka</em> je polimetrična. Isti se stih pojavljuje u različitim registrima, a pojedini likovi govore u više stihova.</p>
 
     <div class="tbl-wrap">
       <table class="tbl">
         <thead><tr><th>Stih</th><th>Gdje se pojavljuje</th><th>Učinak</th></tr></thead>
         <tbody>
-          <tr><td><strong>Dvostruko rimovani dvanaesterac (6+6)</strong></td><td>Dijalozi, ozbiljni monologi, niži slojevi likova</td><td>Tradicionalni hrv. stih (Marulić, Držić) — povezuje s tradicijom</td></tr>
-          <tr><td><strong>Simetrični osmerac (4+4)</strong></td><td>Viši slojevi: Miljenko, Dubravka, pastiri</td><td>Lirski, melodičan — pogodan za ljubavne iskaze</td></tr>
-          <tr><td><strong>Peterac</strong></td><td>Himne, zborske izvedbe, svečani trenutci</td><td>Kratki, energični — pogodan za uzvike i svečanost</td></tr>
+          <tr><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700">Dvostruko rimovani dvanaesterac (6+6)</td><td style="padding:6px 10px;border:1px solid var(--bd)">Radmijev zaziv Danice, govor Ribara, himna slobodi i pojedini komični dijalozi</td></tr>
+          <tr><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700">Osmerac</td><td style="padding:6px 10px;border:1px solid var(--bd)">Npr. Ljubdragova osuda mita u III. skazanju III. činjenja i ljubavni dijalog u VIII. skazanju</td></tr>
+          <tr><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700">Peterac</td><td style="padding:6px 10px;border:1px solid var(--bd)">Kratki stih u polimetričnim dionicama, primjerice u pjesmi Skupa u III.8</td></tr>
           <tr><td><strong>Rima</strong></td><td>Katren (ABAB), parna (AABB)</td><td>Jasna struktura, lako pamtiva</td></tr>
         </tbody>
       </table>
@@ -964,11 +966,11 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
         <div class="fq-text">O lijepa, o draga, o slatka slobodo,<br>dar u kom sva blaga višnji nam Bog je do,<br>uzroče istini od naše sve slave,<br>uresu jedini od ove Dubrave!</div>
         <div class="fq-meta">— Gundulić, <em>Dubravka</em>, završna himna · Najpoznatiji hrv. barokni stihovi · Slobodarski ideal</div>
       </div>
-      <button type="button" class="fq-copy" onclick="fqCopy(this,'O lijepa, o draga, o slatka slobodo, dar u kom sva blaga višnji nam Bog je do, uzroče istini od naše sve slave, uresu jedini od ove Dubrave! — Gundulić, Dubravka, završna himna slobodi')">⎘</button>
+      <button type="button" class="fq-copy" aria-label="Kopiraj zapis" onclick="fqCopy(this,'O lijepa, o draga, o slatka slobodo, dar u kom sva blaga višnji nam Bog je do, uzroče istini od naše sve slave, uresu jedini od ove Dubrave! — Gundulić, Dubravka, završna himna slobodi')">⎘</button>
     </div>
 
     <!-- SEC 05: Alegorijska shema Dubravke -->
-    <div class="soft-hint"><div class="soft-hint-ico">💡</div><div class="soft-hint-body">Alegorijska shema Dubravke: <b>Dubrava = Dubrovnik, Miljenko = sloboda/domovina, Grdan = tiranski osvajač</b>. Isti alegorijski mehanizam kao Judita (H12) — ali Gundulić koristi pastirski, a ne biblijski okvir.</div></div>
+    <div class="soft-hint"><div class="soft-hint-ico">💡</div><div class="soft-hint-body">U uobičajenom čitanju Dubrava predstavlja Dubrovačku Republiku, Dubravka slobodu, Miljenko vlastelu, a Grdan bogate pučane koji bi došli do vlasti.</div></div>
     <div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">05 · Alegorijska shema — Dubravka = Dubrovnik</div><div class="sec-line"></div></div>
 
     <p>Dubravka nije samo pastirska igra — ona je <strong>alegorija dubrovačkog društvenog stanja</strong>. Svaki lik predstavlja društvenu skupinu, a radnja odražava političku borbu za vlast u Dubrovačkoj Republici.</p>
@@ -982,13 +984,13 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
           <tr><td><strong>Dubrava</strong></td><td>Dubrovačka Republika</td><td>Mitski prostor slobode, koji alegorijski predstavlja grad</td></tr>
           <tr><td><strong>Dubravka</strong></td><td>Sloboda / vlast Dubrovnika</td><td>Najljepša pastirica — simbol onoga najvrjednijega u Republici</td></tr>
           <tr><td><strong>Miljenko</strong></td><td>Dubrovačko plemstvo (vlastela)</td><td>„Najbolji i najčestitiji momak" — legitimni nositelj slobode</td></tr>
-          <tr><td><strong>Grdan</strong></td><td>Bogati pučani (građanska klasa)</td><td>Ružan, bogat, potkupljuje suce — prijetnja legitimnoj vlasti</td></tr>
-          <tr><td><strong>Suci</strong></td><td>Korumpirana elita</td><td>Prodajni — oni kojima bogatstvo kvari sud</td></tr>
+          <tr><td><strong>Grdan</strong></td><td>Bogato građanstvo u alegorijskom čitanju</td><td>Ljubdrag govori da je zbog mita izabran Grdan, a ne Miljenko.</td></tr>
+          <tr><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700">Izbor mladenaca</td><td style="padding:6px 10px;border:1px solid var(--bd)">Ljubdrag kaže da je Dubravka pripala Grdanu zbog mita. Čin podmićivanja nije prikazan.</td></tr>
           <tr><td><strong>Bog Lero</strong></td><td>Božja pravda / tradicija</td><td>Intervenira čudom kad bi sloboda pala u krive ruke</td></tr>
           <tr><td><strong>Satiri (Divjak, Gorštak, Vuk)</strong></td><td>Ljudski poroci</td><td>Raskalaš, lažni „ličeni" izgled — kritika novih običaja</td></tr>
-          <tr><td><strong>Ribar iz Dalmacije</strong></td><td>Ostali hrv. krajevi pod Turcima</td><td>Hvali slobodu Dubrave — Dubrovnik kao utočište</td></tr>
+          <tr><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700">Ribar iz Dalmacije</td><td style="padding:6px 10px;border:1px solid var(--bd)">Suprotstavlja neslobodu svojega primorja samoupravi Dubrave.</td></tr>
           <tr><td><strong>Starac Ljubdrag</strong></td><td>Čuvar tradicije</td><td>Tuži se na nove običaje — moralistički glas</td></tr>
-          <tr><td><strong>Svetkovina sv. Vlaha</strong></td><td>Dan slobode Dubrovnika</td><td>Realni blagdan Republike (3. veljače) — politički simbol</td></tr>
+          <tr><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700">Svetkovina slobode</td><td style="padding:6px 10px;border:1px solid var(--bd)">Izmišljeni godišnji običaj u Dubravi kojim zajednica slavi slobodu i združuje najljepši par.</td></tr>
         </tbody>
       </table>
     </div>
@@ -1005,29 +1007,29 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
     <div class="soft-hint"><div class="soft-hint-ico">💡</div><div class="soft-hint-body">Osman (Gundulićev ep, 1621.–26.) NIJE djelo za čitanje. — ali se može pojaviti kao <b>kontekstualni argument</b> u eseju o Dubravki ili hr. baroku. Usmjeri energiju na Dubravku!</div></div>
     <div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">06 · Likovi — 3 socijalna sloja Dubrave</div><div class="sec-line"></div></div>
 
-    <p>Gundulić je likove strukturirao u <strong>3 socijalna sloja</strong>, svaki sa svojim stilom govora i stihom:</p>
+    <p>Usporedi registre likova prema prizoru i funkciji govora. Stih i društveni položaj nisu u stalnom odnosu.</p>
 
     <div class="sc-grid">
       <div class="sc">
         <span class="sc-ico hchip go">SLOJ 1</span>
-        <div class="sc-name">Visoki likovi — pastiri i vile</div>
-        <div class="sc-desc"><strong>Miljenko, Dubravka, Radmio, Ljubmir, Ljubdrag</strong> — govore kićenim jezikom, viši stil. Stih: <em>osmerac</em>. Teme: ljubav, čast, sloboda. Simboliziraju plemstvo.</div>
+        <div class="sc-name">Ljubavni i lirski registar</div>
+        <div class="sc-desc"><strong>Miljenko, Dubravka i vile</strong> govore o ljubavi i ljepoti. Miljenkov se govor mijenja od ljubavne pohvale do očaja, pa se mijenjaju i stih i ton.</div>
       </div>
       <div class="sc">
         <span class="sc-ico hchip te">SLOJ 2</span>
-        <div class="sc-name">Srednji likovi — starci, svećenici, ribari</div>
-        <div class="sc-desc"><strong>Starac Ljubdrag, svećenik, ribar iz Dalmacije, Stojna</strong> — govore razgovornim jezikom, srednji stil. Stih: <em>dvanaesterac</em>. Funkcija: moralistički glas, komentatori.</div>
+        <div class="sc-name">Kritički i svečani registar</div>
+        <div class="sc-desc"><strong>Ljubdrag, Redovnik i Ribar</strong> govore o običajima, pravdi i slobodi. Usporedi Ribarove dvanaesterce i Ljubdragove osmerce iz III.3.</div>
       </div>
       <div class="sc">
         <span class="sc-ico hchip br">SLOJ 3</span>
-        <div class="sc-name">Niski likovi — satiri i negativci</div>
-        <div class="sc-desc"><strong>Satiri (Divjak, Gorštak, Vuk), satirica Jeljenka, Grdan</strong> — govore pučkim, grubim jezikom, komičan efekt. Stih: <em>dvanaesterac</em>. Funkcija: satira društvenih mana, humor.</div>
+        <div class="sc-name">Komični registar</div>
+        <div class="sc-desc"><strong>Satiri Divjak, Gorštak i Vuk te satirica Jeljenka</strong> nose komični registar. U njihovim prizorima šala i prerušavanje suprotstavljaju se svečanom tonu svetkovine.</div>
       </div>
     </div>
 
     <div class="box-int">
       <div class="box-int-lbl">⚖️ 3 sloja = 3 stila + 3 stiha</div>
-      <div class="box-int-txt">Ova <strong>trostruka stilska hijerarhija</strong> je tipično barokno — preuzeta iz talijanske tradicije (Tasso, Guarini). Pokazuje Gundulićevu stilsku vještinu: nije pisao „jednim tonom", nego se prilagođavao svakom liku. <em>Jezik sluga satira ne liči na Miljenkov.</em></div>
+      <div class="box-int-txt">Gundulić izmjenjuje svečani, ljubavni, kritički i komični registar. Usporedi primjere iz različitih skazanja.</div>
     </div>
 
     <!-- SEC 07: Glavni likovi — detaljna karakterizacija -->
@@ -1037,15 +1039,15 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
       <table class="tbl">
         <thead><tr><th>Lik</th><th>Opis</th><th>Alegorija</th><th>Ključni moment</th></tr></thead>
         <tbody>
-          <tr><td><strong>Dubravka</strong></td><td>Najljepša pastirica, obećana Miljenku od djetinjstva. Pobožna, odana, strpljiva. Ne bori se sama — čeka Božju pravdu.</td><td>Sloboda · vlast Dubrovnika</td><td>Spasena od Grdana zahvaljujući čudu boga Lera</td></tr>
-          <tr><td><strong>Miljenko</strong></td><td>Najljepši pastir, nesiguran, tuži se Ljubmiru. Plemenit, iskren, voli Dubravku. Nije ratnik — lirski heroj.</td><td>Dubrovačko plemstvo</td><td>Ulazi u hram u odlučnom trenutku, vjenča se s Dubravkom</td></tr>
-          <tr><td><strong>Grdan</strong></td><td>Star, ružan, bogat, lukav. Potkupljuje suce. Antiheroj — suprotnost Miljenku u svakom smislu.</td><td>Bogati pučani / građanska klasa</td><td>Bježi kad bog Lero šalje čudo (III. činjenje)</td></tr>
-          <tr><td><strong>Radmio</strong></td><td>Pastir-pripovjedač, uvodi radnju (in medias res). Otkriva običaj svetkovine.</td><td>Tradicija / narativni glas</td><td>Prvo skazanje I. činjenja — ekspozicija</td></tr>
-          <tr><td><strong>Ljubmir</strong></td><td>Pastir, prijatelj Miljenka. Savjetuje ga i tješi.</td><td>Mudri savjetnik / prijatelj</td><td>Razgovor s Miljenkom u II. činjenju</td></tr>
+          <tr><td><strong>Dubravka</strong></td><td>Najljepša vila, od djetinjstva namijenjena Miljenku prema Ljubdragovu svjedočenju.</td><td>Sloboda Dubrave u alegorijskom čitanju.</td><td>U III.8 izravno izražava ljubav prema Miljenku.</td></tr>
+          <tr><td><strong>Miljenko</strong></td><td>Najljepši pastir i Dubravkin voljeni.</td><td>U alegoriji predstavlja vlastelu.</td><td>Glasnik izvješćuje o njegovu dolasku u Lerovu crkvu u III.6.</td></tr>
+          <tr><td><strong>Grdan</strong></td><td>Ružan i bogat suparnik. O njegovu izboru i obredu govore drugi likovi.</td><td>U alegoriji predstavlja bogato građanstvo koje želi vlast.</td><td>Spominju ga Ljubdrag u III.3 i Glasnik u III.6.</td></tr>
+          <tr><td><strong>Radmio</strong></td><td>Pastir koji otvara djelo zazivom Danice.</td><td>Navješćuje svetkovinu i opisuje njezin običaj.</td><td>I.1–2.</td></tr>
+          <tr><td><strong>Ljubmir</strong></td><td>Sugovornik Miljenka u I.4.</td><td>Sudjeluje i u razgovoru o zakonima Dubrave.</td><td>I.4 i II.1.</td></tr>
           <tr><td><strong>Starac Ljubdrag</strong></td><td>Mudri starac. Kritizira nove običaje — podmitljivost, lijenost, raskoš.</td><td>Moralna tradicija Republike</td><td>Monolog o propadanju društva</td></tr>
-          <tr><td><strong>Ribar iz Dalmacije</strong></td><td>Emigrant iz turskih krajeva. Hvali slobodu Dubrave.</td><td>Ostali hrv. krajevi koji pate pod Turcima</td><td>Monolog o važnosti Dubrave kao utočišta</td></tr>
+          <tr><td><strong>Ribar</strong></td><td>Dolazi iz dalmatinskoga primorja i hvali slobodu Dubrave.</td><td>Kontrast tuđoj vlasti.</td><td>Razgovor s Radmiom u I.2.</td></tr>
           <tr><td><strong>Satiri (Divjak, Gorštak, Vuk)</strong></td><td>Smiješni, pohotni, često groteskni. Divjak se prerušava u vilu.</td><td>Ljudski poroci — pohlepa, taština</td><td>Komične scene koje ublažavaju dramu</td></tr>
-          <tr><td><strong>Bog Lero</strong></td><td>Bog ljubavi. Intervenira kad bi se nepravda ostvarila — čudom spašava Dubravku.</td><td>Božja pravda / Republika kao sveta</td><td>Čudo u hramu (III. činjenje) — deus ex machina</td></tr>
+          <tr><td><strong>Lero</strong></td><td>Božanstvo čije se ime zaziva uz Hoju i Doleriju.</td><td>Zajednica znamenje tumači kao potvrdu božanske volje.</td><td>Glasnikov izvještaj o čudu, III.6.</td></tr>
         </tbody>
       </table>
     </div>
@@ -1057,7 +1059,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
       <div class="scene-card" onclick="togScene(this)">
         <div class="scene-hdr"><div class="scene-num">A</div><div class="scene-ttl">Tip A — Ulomak Dubravke za analizu</div><div class="scene-arr">▶</div></div>
         <div class="scene-body">
-          <div class="scene-why"><strong>Što očekuj:</strong> Ulomak (10-20 stihova) iz Dubravke s pitanjima o stilu, alegoriji, liku. Često himna slobodi ili monologi Miljenka/Grdana.<br><br><strong>Kako odgovoriti:</strong> (1) Prepoznaj tko govori i kontekst u radnji; (2) identificiraj stilska sredstva (hiperbola, antiteza, apostrofa); (3) veži s alegorijom (Dubrava=Dubrovnik); (4) citiraj ključnu riječ.</div>
+          <div class="scene-why"><strong>Kako čitati ulomak?</strong> Odredi tko govori i razluči opisani događaj od onoga što se događa u prizoru. Usporedi Ljubdragov govor i Glasnikov izvještaj s himnom slobodi.</div>
         </div>
       </div>
       <div class="scene-card" onclick="togScene(this)">
@@ -1109,7 +1111,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
         <tbody>
           <tr><td><strong>Miljenko vs. Grdan</strong></td><td>Plemenitost, ljubav, legitimitet</td><td>Bogatstvo, pohlepa, kupljeni uspjeh</td><td>Sukob vrijednosti — tradicija vs. novac</td></tr>
           <tr><td><strong>Dubrava vs. vanjski svijet</strong></td><td>Sloboda, idila, pravda</td><td>Tursko nasilje, bijeg, eksploatacija</td><td>Dubrovnik kao utopija / „otok slobode"</td></tr>
-          <tr><td><strong>Visoki stil vs. niski stil</strong></td><td>Osmerac — Miljenko, Dubravka, vile</td><td>Dvanaesterac — satiri, prosti likovi</td><td>Socijalna hijerarhija kroz jezik</td></tr>
+          <tr><td><strong>Kontrast registara</strong></td><td>Svečani, ljubavni i kritički govor</td><td>Komični sukobi i prerušavanja</td><td>Poveži stilski izbor s prizorom.</td></tr>
           <tr><td><strong>Drama vs. ideja</strong></td><td>Pastoralna ljubavna priča</td><td>Politička alegorija</td><td>„Pastorala nije samo estetska — ona je politički manifest"</td></tr>
           <tr><td><strong>Gundulić vs. Marulić</strong></td><td>Dramski oblik, barok, Dubrovnik</td><td>Ep, renesansa, Split</td><td>Različiti putovi hrv. domoljubnog pisma</td></tr>
           <tr><td><strong>Ljubav vs. politika</strong></td><td>Radnja je ljubavna priča...</td><td>...ali alegorija je politička</td><td>Dva sloja čitanja — doslovno i alegorijski</td></tr>
@@ -1125,11 +1127,11 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
         <thead><tr><th>Pitanje</th><th>Odgovor</th></tr></thead>
         <tbody>
           <tr><td>Tko je autor Dubravke?</td><td><strong>Ivan Gundulić</strong> (1589.–1638.), Dubrovčanin, plemić</td></tr>
-          <tr><td>Kada je nastala?</td><td>Izvedena <strong>1628.</strong> za Gundulićevu svadbu; napisana ~1627.</td></tr>
-          <tr><td>Povod nastanka?</td><td>Vjenčanje Gundulića s Nikom Sorkočević — svadbena predstava</td></tr>
+          <tr><td>Kada je izvedena?</td><td><strong>1628.</strong> u Dubrovniku.</td></tr>
+          <tr><td>Kada je prvi put tiskana?</td><td>1837.</td></tr>
           <tr><td>Žanr?</td><td><strong>Pastorala</strong> s elementima melodrame i pastirske igre; <em>tragikomedija</em></td></tr>
-          <tr><td>Rod?</td><td>Drama, ali objedinjuje sva tri roda (drama + epika + lirika)</td></tr>
-          <tr><td>Struktura?</td><td>3 činjenja · 28 skazanja · 1696 stihova</td></tr>
+          <tr><td>Rod?</td><td>Drama s pripovjednim i lirskim dionicama.</td></tr>
+          <tr><td>Struktura?</td><td>3 činjenja · 28 skazanja</td></tr>
           <tr><td>Glavni stihovi?</td><td>Dvostruko rim. dvanaesterac + osmerac + peterac</td></tr>
           <tr><td>Ključna alegorija?</td><td><strong>Dubrava = Dubrovnik, Dubravka = sloboda</strong></td></tr>
           <tr><td>Miljenko simbolizira?</td><td>Dubrovačko plemstvo (vlastelu)</td></tr>
@@ -1159,8 +1161,8 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
       <div class="box-key-lbl">⚡ Recap — sve ključno u 5 rečenica</div>
       <div class="box-key-txt">
         <strong>1.</strong> <strong>Ivan Gundulić</strong> (1589.–1638.) dubrovački je plemić, najveći hrv. barokni pisac. <br>
-        <strong>2.</strong> <strong>Dubravka</strong> (1628.) je pastorala u 3 činjenja, 28 skazanja, 1696 stihova — napisana za Gundulićevu svadbu. <br>
-        <strong>3.</strong> Radnja: Miljenko i Dubravka trebaju se vjenčati na dan sv. Vlaha, ali zli bogataš Grdan potkupljuje suce; bog Lero spašava ih čudom. <br>
+        <strong>2.</strong> <strong>Dubravka</strong> je pastorala u 3 činjenja i 28 skazanja. Izvedena je 1628.<br>
+        <strong>3.</strong> Na svetkovini pripada Dubravka Grdanu zbog mita. O nepravdi govori Ljubdrag, a Glasnik prepričava čudo i preokret u korist Miljenka.<br>
         <strong>4.</strong> <strong>Alegorija:</strong> Dubrava = Dubrovnik, Dubravka = sloboda, Miljenko = plemstvo, Grdan = bogati pučani koji prijete vlasti. <br>
         <strong>5.</strong> Djelo završava slavnom himnom slobodi — „<em>O lijepa, o draga, o slatka slobodo...</em>" — koja je postala književni spomenik dubrovačkog slobodarstva.
       </div>
@@ -1180,11 +1182,11 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
 
     <div class="sc">
       <div class="sc-name">🇭🇷 Dubravka kao književni spomenik dubrovačke slobode</div>
-      <div class="sc-desc">Dubravka je <b>najslavnija književna ekspresija</b> dubrovačkog slobodarskog ideala. Izvodila se svake godine na dan sv. Vlaha od 1628. do pada Republike 1808. — <em>180 godina tradicije</em>. Po rušenju Republike, djelo je postalo simbol hrv. nacionalne svijesti.</div>
+      <div class="sc-desc">U <em>Dubravki</em> se želja za slobodom izražava kroz svečanost zajednice. Završni pjevni refren postao je poznat kao Himna slobodi.</div>
     </div>
     <div class="sc">
       <div class="sc-name">🎭 Dubravka u modernom kazalištu</div>
-      <div class="sc-desc">HNK postavlja Dubravku 1888. za 300. obljetnicu Gundulićeva rođenja. Uz Dubravku pišu glazbu Ivan Zajc, Jakov Gotovac. Od 1990-ih dio stalnog repertoara HNK. Tumačenje 1990-ih (Petar Selem): paralela s ratom u Hrvatskoj — borba za slobodu nije nova.</div>
+      <div class="sc-desc"><em>Dubravka</em> je 1888. obnovljena na zagrebačkoj pozornici uz glazbu Ivana Zajca. Himnu slobodi zasebno je uglazbio Jakov Gotovac.</div>
     </div>
     <div class="sc">
       <div class="sc-name">📚 Dubravka na državnoj maturi 2027.</div>
@@ -1195,8 +1197,8 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
       <div class="box-key-lbl">🏆 3 razloga zašto Dubravka ostaje relevantna</div>
       <div class="box-key-txt">
         <strong>1. Politički angažman:</strong> Književnost kao reakcija na društvene promjene — Gundulić brani tradicionalni poredak od novih ekonomskih sila. Moderan diskurs.<br>
-        <strong>2. Stilska inovacija:</strong> Objedinjuje dramu, epiku i liriku u jednom djelu. Barokna slobodna forma.<br>
-        <strong>3. Slobodarska etika:</strong> Završna himna slobodi je najbolja hrv. književna ekspresija demokratskog ideala — odjekuje kroz stoljeća, od Ilirskog preporoda do Domovinskog rata.
+        <strong>2. Stilska raznolikost.</strong> Dramski dijalog, izvještaj o događajima izvan pozornice i zborski pjev imaju različite funkcije.<br>
+        <strong>3. Sloboda zajednice.</strong> Završna himna izražava ideal samouprave Dubrave.
       </div>
     </div>
 
@@ -1290,7 +1292,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
       <span class="pill p-r">Alegorija</span>
     </div>
 
-    <p style="margin-bottom:20px">Dubravka je organizirana u <strong>3 činjenja</strong> (<em>čina</em>), svaki podijeljen na <strong>skazanja</strong> (<em>scene</em>). Ukupno 28 skazanja, 1696 stihova. Klikni na činjenje za detalje, ključne trenutke, stihove i esejske signale.</p>
+    <p style="margin-bottom:20px">Dubravka ima <strong>3 činjenja</strong> i <strong>28 skazanja</strong>. Prvo činjenje ima deset skazanja, a drugo i treće po devet.</p>
 
     <!-- TIP BAR -->
     <div class="box-int" style="margin-bottom:18px">
@@ -1311,36 +1313,36 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
         </div>
         <div class="scene-body">
           <div class="scene-why">
-            <b>Radnja:</b> Pastir <em>Radmio</em> najavljuje svetkovinu sv. Vlaha — dan slobode Dubrave. Suci su odabrali Miljenka i Dubravku kao najljepši par koji će se vjenčati. Pojavljuju se satiri (<em>Divjak, Gorštak, Vuk</em>) koji se nadaju da će dobiti Dubravku. Uvodi se <em>ribar iz Dalmacije</em> koji bježi pred Turcima i hvali slobodu Dubrave.<br><br>
+            <b>Radnja.</b> U zoru Radmio i skup pastira najavljuju godišnju svetkovinu slobode. Ribar opisuje podložnost svojega primorja. Pojavljuju se Miljenko i Dubravka, slijede komični prizori sa satirima i Ljubdragova kritika novih običaja.
             
             <b>🎬 Ključna skazanja I. činjenja:</b><br>
             <table style="width:100%;border-collapse:collapse;margin:8px 0;font-size:13px">
-              <tr style="background:var(--dim-br)"><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700;width:70px">1-2</td><td style="padding:6px 10px;border:1px solid var(--bd)">Radmijev otvarajući monolog — invokacija Danice, najava blagog dana slobode. <em>In medias res</em> početak.</td></tr>
-              <tr><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700">3-4</td><td style="padding:6px 10px;border:1px solid var(--bd)">Pojava pastira Ljubmira i Miljenka. Ljubmir tješi nesigurnog Miljenka. Osmerac.</td></tr>
-              <tr style="background:var(--dim-br)"><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700">5-6</td><td style="padding:6px 10px;border:1px solid var(--bd)">Prizori sa satirima (Divjak, Gorštak). Prvi komični elementi. Dvanaesterac u pučkom registru.</td></tr>
-              <tr><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700">7-8</td><td style="padding:6px 10px;border:1px solid var(--bd)">Ribar iz Dalmacije pripovijeda o stanju Dalmacije pod Mlecima. <em>Kontrast slobode i ropstva.</em></td></tr>
-              <tr style="background:var(--dim-br)"><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700">9-10</td><td style="padding:6px 10px;border:1px solid var(--bd)">Zakljuna scena — priprema za svetkovinu, pastiri slave. Lirske dionice.</td></tr>
+              <tr style="background:var(--dim-br)"><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700">1–2</td><td style="padding:6px 10px;border:1px solid var(--bd)">Radmio i skup zazivaju Danicu. Potom Radmio razgovara s Ribarom o slobodi i običaju izbora najljepšega para.</td></tr>
+              <tr><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700">3–4</td><td style="padding:6px 10px;border:1px solid var(--bd)">Miljenkov samogovor i potom razgovor s Ljubmirom.</td></tr>
+              <tr style="background:var(--dim-br)"><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700">5–6</td><td style="padding:6px 10px;border:1px solid var(--bd)">Dubravka je sa skupom vila. Zatim nastupa Divjak.</td></tr>
+              <tr><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700">7–8</td><td style="padding:6px 10px;border:1px solid var(--bd)">Razgovor satira Gorštaka i Divjaka. Zatim Zagorko razgovara s Ljubdragom.</td></tr>
+              <tr style="background:var(--dim-br)"><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700">9–10</td><td style="padding:6px 10px;border:1px solid var(--bd)">Ljubdrag o promjeni običaja. Činjenje zatvara Jeljenka.</td></tr>
             </table>
             
-            <b>Ključni likovi u I. činjenju:</b> Radmio, Miljenko, Dubravka (u pjevu), Ljubmir, satiri (Divjak, Gorštak, Vuk), ribar iz Dalmacije, pastiri.<br><br>
+            <b>Ključni likovi u I. činjenju</b><br> Radmio, Ribar, Miljenko, Ljubmir, Dubravka i skup vila, Divjak, Gorštak, Zagorko, Ljubdrag i Jeljenka.<br><br>
             
             <b>Ključni motivi:</b><br>
-            • <em>Svetkovina sv. Vlaha</em> — blagdan slobode Dubrovnika (3.2.) · realni politički simbol<br>
+            • <em>Svetkovina slobode</em> — godišnja svečanost u mitskoj Dubravi<br>
             • <em>Ljubavna idila</em> Miljenka i Dubravke (odmalena obećani)<br>
-            • <em>Ribarova tuga</em> — Dalmacija pod Mlecima, Dubrava kao utočište<br>
-            • <em>Satirova komika</em> — lažne pretenzije na Dubravku<br>
+            • <em>Ribarov govor</em> — suprotstavlja podložnost svojega primorja samoupravi Dubrave<br>
+            • <em>Komični sukob</em> — Divjak i Gorštak prepiru se o vlastitoj ljepoti<br>
             • <em>Danica (zora)</em> — simbol novog dana, otvaranje djela<br><br>
             
             <b>Stih i stil:</b><br>
-            • Radmio otvara djelo <strong>dvostruko rim. dvanaestercima</strong> (in medias res)<br>
-            • Miljenko i Dubravka govore <strong>osmercima</strong> (viši stil, lirski)<br>
-            • Satiri: <strong>grubi dvanaesterci</strong>, humor, pučki jezik<br>
+            • Radmio otvara djelo <strong>dvostruko rimovanim dvanaestercima</strong> koje ponavlja skup.<br>
+            • Radmio u istom prizoru prelazi u osmerce kad govori o obredu.<br>
+            • Satiri u I.7 raspravljaju u dvanaestercima.<br>
             • Ribarov monolog: <strong>didaktični dvanaesterac</strong>, narativni ton<br><br>
             
             <b>📜 Ključni citat iz I. činjenja:</b><br>
-            <em>„Žuđena Danice, objav' se, objavi! / Dubrava ova plemenita."</em> — Radmijev zaziv zore na početku djela.<br><br>
+            <em>„Žuđena Danice, objav’ se, objavi!”</em> — Radmio u I.1.<br><br>
             
-            <b>Dramska funkcija:</b> Klasična ekspozicija — uvedeni su svi likovi, sukob se najavljuje (satirovi skriveni namjeri, slutnja Grdana koji još nije ušao u radnju). Ljubavna idila i nada.<br><br>
+            <b>Dramska funkcija.</b> Prvi prizori uspostavljaju svečanu atmosferu, običaj zajednice i odnos između slobode Dubrave i podložnosti izvan nje.
             
             <b>🎯 Esejski signal:</b> Atmosfera I. činjenja je <em>idilična ali krhka</em> — Gundulić postavlja scenu slobode koja će biti <em>ugrožena</em>. Ribarova priča uvodi realpolitički kontekst: <strong>dubrovačka sloboda nije prirodna, ona je iznimka u regiji.</strong> Ovaj kontrast (sloboda vs. ropstvo) je esejski argument o važnosti Dubrave.
           </div>
@@ -1351,43 +1353,43 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
       <div class="scene-card" onclick="togScene(this)">
         <div class="scene-hdr">
           <div class="scene-num">II</div>
-          <div class="scene-ttl">II. činjenje — Zaplet: Miljenkova nesigurnost + Grdanova zavjera · 9 skazanja</div>
+          <div class="scene-ttl">II. činjenje — Očekivanje izbora i komična prerušavanja · 9 skazanja</div>
           <div class="scene-arr">▶</div>
         </div>
         <div class="scene-body">
           <div class="scene-why">
-            <b>Radnja:</b> Miljenko sumnja da će izgubiti Dubravku — <em>razgovara s prijateljem Ljubmirom</em>, žali se. Pojavljuje se starac <em>Ljubdrag</em> koji kritizira nove običaje (podmitljivost, raskoš, lijenost). Dubravka se pojavljuje, tješi Miljenka. <em>Grdan</em> — bogati ružni starac — dolazi u igru: on potkupljuje suce da donesu odluku njemu u korist.<br><br>
+            <b>Radnja.</b> Pastiri razgovaraju o zakonima Dubrave. Nakon prizora s Vukom, Stojnom i Gorštakom, Miljenko izražava ljubav prema Dubravki u razgovoru s Pelinkom. Divjak se preodijeva u vilu, a Jeljenka na kraju u pastira.
             
             <b>🎬 Ključna skazanja II. činjenja:</b><br>
             <table style="width:100%;border-collapse:collapse;margin:8px 0;font-size:13px">
-              <tr style="background:var(--dim-br)"><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700;width:70px">1-2</td><td style="padding:6px 10px;border:1px solid var(--bd)">Miljenkov otvarajući monolog — <em>žaljenje zbog straha od gubitka Dubravke</em>. Ljubavni lament u osmercima.</td></tr>
-              <tr><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700">3-4</td><td style="padding:6px 10px;border:1px solid var(--bd)">Ljubmir tješi Miljenka — <em>mudri savjet</em>. Pastoralni dijalog. „Ne boj se — pravda će pobijediti."</td></tr>
-              <tr style="background:var(--dim-br)"><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700">5</td><td style="padding:6px 10px;border:1px solid var(--bd)"><strong>⭐ Ljubdragov monolog</strong> — stari pastir kritizira <em>nove običaje</em>. Ključ alegorijskog čitanja. Didaktični dvanaesterac.</td></tr>
-              <tr><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700">6-7</td><td style="padding:6px 10px;border:1px solid var(--bd)">Pojava Dubravke — kratka scena utjehe. Satirički elementi (Divjak, Jeljenka u pozadini).</td></tr>
-              <tr style="background:var(--dim-br)"><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700">8-9</td><td style="padding:6px 10px;border:1px solid var(--bd)"><strong>Grdan ulazi i potkupljuje suce</strong> — „tamno mito" (zlato). Sudac donosi nepovoljnu odluku. <em>Kulminacija zapleta.</em></td></tr>
+              <tr style="background:var(--dim-br)"><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700">1–2</td><td style="padding:6px 10px;border:1px solid var(--bd)">Skup pastira, Brštanko, Ljubmir i Tratorko razgovaraju o zakonima. Slijedi Vukov samogovor.</td></tr>
+              <tr><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700">3–4</td><td style="padding:6px 10px;border:1px solid var(--bd)">Stojna razgovara s Vukom. U sljedećem prizoru razgovaraju Gorštak i Vuk.</td></tr>
+              <tr style="background:var(--dim-br)"><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700">5</td><td style="padding:6px 10px;border:1px solid var(--bd)">Miljenko razgovara s Pelinkom i izriče pohvalu Dubravki.</td></tr>
+              <tr><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700">6–7</td><td style="padding:6px 10px;border:1px solid var(--bd)">Divjak se pojavljuje preodjeven u vilu. Slijedi Zagorkov samogovor.</td></tr>
+              <tr style="background:var(--dim-br)"><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700">8–9</td><td style="padding:6px 10px;border:1px solid var(--bd)">Stojna sa Zagorkom i pastjerićima. Zatim Jeljenka nastupa preodjevena u pastira.</td></tr>
             </table>
             
-            <b>Ključni likovi u II. činjenju:</b> Miljenko, Ljubmir, Ljubdrag, Dubravka, Grdan, suci.<br><br>
+            <b>Ključni likovi u II. činjenju</b><br> Brštanko, Ljubmir, Tratorko, Vuk, Stojna, Gorštak, Miljenko, Pelinka, Divjak, Zagorko, pastjerići i Jeljenka.<br><br>
             
             <b>Ključni motivi:</b><br>
-            • <em>Miljenkov strah</em> — klasični motiv nedostatne samouvjerenosti<br>
-            • <em>Ljubmirova utjeha</em> — mudri savjet prijatelja<br>
-            • <em>Ljubdragova kritika</em> — glas moralne tradicije<br>
-            • <em>Grdanova potkupljivost</em> — novac vs. pravda<br>
-            • <em>„Tamno mito"</em> — eufemizam za podmićivanje<br>
-            • <em>Sud koji se može kupiti</em> — korupcija kao prijetnja<br><br>
+            • <em>Zakoni Dubrave</em> — pastiri raspravljaju o redu zajednice<br>
+            • <em>Miljenkova pohvala</em> — ljubavni govor upućen Dubravki u prizoru s Pelinkom<br>
+            • <em>Preodijevanje</em> — Divjak uzima vilinsku odjeću, a Jeljenka pastirsku<br>
+            • <em>Ogledalo</em> — Divjak zamišlja da će ga vlastita uljepšana slika zanijeti<br>
+            • <em>Humor</em> — raskorak između onoga što lik misli o sebi i njegova prikaza<br>
+            • <em>Izbor:</em> o Grdanovu uspjehu publika doznaje tek u III. činjenju.<br><br>
             
             <b>Stih i stil:</b><br>
-            • Miljenkov monolog — <strong>melankolični osmerci</strong> (ljubavni lament)<br>
-            • Ljubdragov monolog — <strong>didaktički dvanaesterci</strong>, retorika s kletvama („Proklet i oni...")<br>
-            • Grdanov ton — <strong>kratke, grube replike</strong>, pragmatski jezik<br><br>
+            • Miljenkova pohvala u II.5 započinje dvanaestercima.<br>
+            • Divjakov samogovor u II.6 započinje osmercima.<br>
+            • Usporedi ljubavni i komični registar prema motivima i tonu.<br><br>
             
             <b>📜 Ključni citat iz II. činjenja:</b><br>
-            <em>„Ali se je ockvrnila svetkovina plemenita: najljepša je dana vila najgrđemu s tamna mita."</em> — Ljubdrag o nepravdi.<br><br>
+            <em>„Dubravko gizdava, na ures rajski tvoj / od gorskijeh dubrava nije slično ime toj.”</em> — Miljenko u II.5.<br><br>
             
-            <b>Dramska funkcija:</b> Klasični <em>zaplet</em> — sukob je sada javan. Miljenko zna za prijetnju, Grdan djeluje. Vrhunac neizvjesnosti: sud se priklanja Grdanu.<br><br>
+            <b>Dramska funkcija.</b> U drugom se činjenju izmjenjuju razgovor o poretku, ljubavna pohvala i komika. Vijest o nepravdi odgođena je do Ljubdragova govora u III.3.<br><br>
             
-            <b>🎯 Esejski signal:</b> Ljubdragov monolog je <em>ključ alegorije</em> — kad stari Ljubdrag kritizira „nove običaje", on ne govori o ljubavi, nego o <em>dubrovačkom društvenom stanju</em>: bogati pučani kupuju političku vlast, tradicionalne vrijednosti padaju. <strong>Gundulić glasi kroz Ljubdraga</strong> — to je autorska intervencija u dramu.
+            <b>Za esej.</b> Poveži razgovor o zakonima u II.1 s onim što će Ljubdrag reći o kršenju običaja u III.3.
           </div>
         </div>
       </div>
@@ -1401,36 +1403,36 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
         </div>
         <div class="scene-body">
           <div class="scene-why">
-            <b>Radnja:</b> Sve je spremno za vjenčanje Dubravke i Grdana u hramu boga Lera. Svi su tužni — nepravda je gotova. Ali u trenutku obreda <em>hram se potresa</em>, <em>Miljenko ulazi</em>, <em>bog Lero čudom objavljuje pravdu</em>. Svećenik vjenča Miljenka i Dubravku. Svi slave. Pjeva se <strong>završna himna slobodi</strong>. Satir Divjak koji se prerušio u vilu biva prepoznat — komičan kraj s tom potjerom.<br><br>
+            <b>Radnja.</b> Ljubdrag govori da je Dubravka pripala Grdanu zbog mita. Miljenko očajava i odlučuje djelovati. Glasnik Radmile prepričava kako je obred u Lerovoj crkvi prekinut potresom, gromom i zatamnjenjem plamena. Kad Miljenko uđe, potres i grmljavina prestanu, a puk znamenje prihvati kao potvrdu njegova saveza s Dubravkom. U završnom skazanju Redovnik predvodi prinošenje darova slobodi.
             
             <b>🎬 Ključna skazanja III. činjenja:</b><br>
             <table style="width:100%;border-collapse:collapse;margin:8px 0;font-size:13px">
-              <tr style="background:var(--dim-br)"><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700;width:70px">1-2</td><td style="padding:6px 10px;border:1px solid var(--bd)">Priprema obreda — pastiri, vile, satiri ulaze u hram boga Lera. Svečani ton u pentercima.</td></tr>
-              <tr><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700">3</td><td style="padding:6px 10px;border:1px solid var(--bd)"><strong>Svećenik započinje obred</strong> — „Hoja, Lero, Dolerije!" puk zaziva boga. Obredni ritual.</td></tr>
-              <tr style="background:var(--dim-br)"><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700">4</td><td style="padding:6px 10px;border:1px solid var(--bd)"><strong>⭐ ČUDO</strong> — plam potamni, tlo se trese, grom, kip boga Lera se znoji. Zajednica u strahu.</td></tr>
-              <tr><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700">5</td><td style="padding:6px 10px;border:1px solid var(--bd)"><strong>Miljenko ulazi u hram</strong> — čudo prestaje, bog Lero ga potvrđuje zrakom. <em>Deus ex machina.</em></td></tr>
-              <tr style="background:var(--dim-br)"><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700">6</td><td style="padding:6px 10px;border:1px solid var(--bd)">Grdanov bijeg. Puk slavi. Svećenik vjenča Miljenka i Dubravku.</td></tr>
-              <tr><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700">7</td><td style="padding:6px 10px;border:1px solid var(--bd)">Satir Divjak pokušava ući među vile prerušen. Pastiri ga prepoznaju — <em>komična potjera</em>.</td></tr>
-              <tr style="background:var(--dim-br)"><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700">8</td><td style="padding:6px 10px;border:1px solid var(--bd)">Svećenik pušta ptice iz kaveza — simbol širenja slobode Dubravom. Pastoralni ritual.</td></tr>
-              <tr><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700">9</td><td style="padding:6px 10px;border:1px solid var(--bd)"><strong>⭐ ZAVRŠNA HIMNA SLOBODI</strong> — zbor svih likova. Dvostruko rim. dvanaesterac. <em>Vrhunac djela.</em></td></tr>
+              <tr style="background:var(--dim-br)"><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700">1–2</td><td style="padding:6px 10px;border:1px solid var(--bd)">Divjak, Jeljenka i skup pastira. Zatim Gorštakov samogovor.</td></tr>
+              <tr><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700">3</td><td style="padding:6px 10px;border:1px solid var(--bd)">Ljubdrag osuđuje mito i govori da je Dubravka pripala Grdanu.</td></tr>
+              <tr style="background:var(--dim-br)"><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700">4</td><td style="padding:6px 10px;border:1px solid var(--bd)">Miljenkov samogovor nakon vijesti o izboru Grdana.</td></tr>
+              <tr><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700">5</td><td style="padding:6px 10px;border:1px solid var(--bd)">Divjak i Jeljenka razgovaraju.</td></tr>
+              <tr style="background:var(--dim-br)"><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700">6</td><td style="padding:6px 10px;border:1px solid var(--bd)">Pred Ljubdragom i Brštankom Glasnik Radmile prepričava čudo i rasplet u Lerovoj crkvi.</td></tr>
+              <tr><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700">7</td><td style="padding:6px 10px;border:1px solid var(--bd)">Satiri, satirica i skup sudjeluju u slavljeničkom prizoru.</td></tr>
+              <tr style="background:var(--dim-br)"><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700">8</td><td style="padding:6px 10px;border:1px solid var(--bd)">Redovnik se obraća izabranom paru. Miljenko i Dubravka iskazuju uzajamnu ljubav, a skup pjeva.</td></tr>
+              <tr><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700">9</td><td style="padding:6px 10px;border:1px solid var(--bd)">Redovnik predvodi prinošenje darova slobodi i pušta ptice. Skup pjeva himnu.</td></tr>
             </table>
             
-            <b>Ključni likovi u III. činjenju:</b> Miljenko, Dubravka, Grdan, svećenik, bog Lero (neviđen ali aktivan), pastiri i vile (zbor), Divjak, ostali satiri.<br><br>
+            <b>Ključni govornici u raspletu</b><br> Ljubdrag, Miljenko, Glasnik Radmile, Brštanko, Dubravka, Redovnik i skup.<br><br>
             
             <b>Ključni motivi:</b><br>
             • <em>Čudo u hramu</em> — <strong>deus ex machina</strong> (bog Lero intervenira)<br>
             • <em>Miljenkov dolazak u odlučnom trenutku</em> — slučajnost ili providnost?<br>
-            • <em>Grdanov bijeg</em> — zlo je poraženo, ali kažnjeno javnim sramom<br>
+            • <em>Poništenje izbora Grdana</em> — puk prihvaća znamenje kao potvrdu izbora Miljenka<br>
             • <em>Vjenčanje kao restauracija pravde</em><br>
             • <em>Puštanje ptica</em> — simbol širenja slobode<br>
             • <em>Završna himna slobodi</em> — vrhunac lirske razine, zborska izvedba<br>
-            • <em>Komična potjera</em> za Divjakom — olakšava kraj, karnevalski element<br><br>
+            • <em>Komične dionice</em> — prizori sa satirima prethode završnom obredu slobode<br><br>
             
             <b>Stih i stil:</b><br>
-            • Scene u hramu — <strong>svečani peterci i osmerci</strong><br>
+            • U Glasnikovu opisu čuda i Ljubdragovoj osudi mita pojavljuju se osmerci.<br>
             • Himna slobodi — <strong>dvostruko rim. dvanaesterac</strong> (svečana forma, zborska)<br>
-            • Komična potjera — <strong>dvanaesterci, pučki jezik</strong><br>
-            • Obredne formule — <strong>pucijan zaziv („Hoja, Lero, Dolerije!")</strong><br><br>
+            • U pjesmi Skupa u III.8 izmjenjuju se dulji i kraći stihovi.<br>
+            • Hoju, Lera i Doleriju puk zaziva zajedno u Glasnikovu izvještaju.<br><br>
             
             <b>📜 Ključni stih završne himne:</b><br>
             <em>„O lijepa, o draga, o slatka slobodo,<br>
@@ -1440,7 +1442,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
             
             <b>Dramska funkcija:</b> Klasični <em>rasplet</em> — <b>deus ex machina</b> riješi sukob. Međutim, to nije slabost dramaturgije nego <em>namjera</em>: poruka je da <strong>dubrovačka sloboda je dar Božji</strong>, čuvana božanskom pravdom — ne samo ljudskim snagama.<br><br>
             
-            <b>🎯 Esejski signal:</b> Završna himna nije tek „ukrasna pjesma" — ona je <em>tematski vrhunac cijele drame</em>. Kroz nju Gundulić sažima ideološku poruku: sloboda je najviša vrijednost, darovana Bogu, zaštićena tradicijom. <em>Cijeli ljubavni zaplet postoji zato da se ova himna mogla izreći kao prirodni zaključak.</em> <strong>Bez himne, Dubravka bi bila obična pastirska priča; s himnom, ona je politički manifest.</strong>
+            <b>Za esej.</b> Poveži Redovnikov dar i pjev Skupa s idejom slobode kao dara Božjeg. Zajednica tu vrijednost izražava postupcima, pjesmom i darovima.
           </div>
         </div>
       </div>
@@ -1458,11 +1460,11 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
           <tr><td><strong>Epitet</strong></td><td>„lijepa, draga, slatka" (sloboda)</td><td>Pridjevi emotivne vrijednosti — idealizacija pojma</td></tr>
           <tr><td><strong>Alegorija</strong></td><td>Dubrava = Dubrovnik, Dubravka = sloboda</td><td>Dvostruka razina čitanja — doslovna i politička</td></tr>
           <tr><td><strong>Antiteza</strong></td><td>Miljenko (lijep, siromašan) vs. Grdan (ružan, bogat)</td><td>Suprotnost vrijednosti — moralna struktura</td></tr>
-          <tr><td><strong>Hiperbola</strong></td><td>„Ne mogu bit plata tvojoj čistoj ljepoti!"</td><td>Pretjerivanje — barokni patos</td></tr>
+          <tr><td><strong>Hiperbola</strong></td><td>„sva srebra, sva zlata, svi ljudcki životi / ne mogu bit plata tvoj čistoj ljepoti”</td><td>Nabrajanje i pretjerivanje označuju nemjerljivu vrijednost slobode.</td></tr>
           <tr><td><strong>Deus ex machina</strong></td><td>Čudo boga Lera u III. činjenju</td><td>Božanska intervencija — ideološka poruka</td></tr>
           <tr><td><strong>Metafora</strong></td><td>„dar u kom sva blaga" (o slobodi)</td><td>Sloboda = darovano bogatstvo — nematerijalno</td></tr>
-          <tr><td><strong>Personifikacija</strong></td><td>Bog Lero kao aktivni lik</td><td>Apstraktna pravda kao subjekt radnje</td></tr>
-          <tr><td><strong>Stilska hijerarhija</strong></td><td>Osmerci (plemići) vs. dvanaesterci (satiri)</td><td>Socijalna razlika izražena jezikom/stihom</td></tr>
+          <tr><td><strong>Personifikacija</strong></td><td>Redovnik oslovljava slobodu kao božicu.</td><td>Apstraktna vrijednost dobiva osobine bića.</td></tr>
+          <tr><td><strong>Metrička raznolikost</strong></td><td>Ljubdrag govori osmercima, a himna slobodi oblikovana je dvanaestercima.</td><td>Različite ritmove poveži s različitim funkcijama govora.</td></tr>
         </tbody>
       </table>
     </div>
@@ -1474,17 +1476,17 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
       <table class="tbl">
         <thead><tr><th>Jezični sloj</th><th>Tko ga koristi</th><th>Obilježja</th></tr></thead>
         <tbody>
-          <tr><td><strong>Kićeni (visoki)</strong></td><td>Miljenko, Dubravka, vile, pastiri — plemićki sloj</td><td>Metafore, patos, hiperbole, osmerci, petrarkizmi ljubavne retorike</td></tr>
-          <tr><td><strong>Razgovorni (srednji)</strong></td><td>Starac Ljubdrag, svećenik, ribar, Stojna</td><td>Mjereni jezik, didaktička retorika, dvanaesterci, moralistička pouka</td></tr>
-          <tr><td><strong>Pučki (niski)</strong></td><td>Satiri (Divjak, Gorštak, Vuk), Grdan</td><td>Grubi izrazi, šale, dosjetke, komika, pučke dvanaesterce</td></tr>
+          <tr><td><strong>Ljubavni registar</strong></td><td>Miljenko, Dubravka i skup vila</td><td>Metafore i naglašeni osjećaji u različitim stihovima.</td></tr>
+          <tr><td><strong>Kritički i svečani registar</strong></td><td>Ljubdrag, Ribar i Redovnik</td><td>Osuda mita, pohvala slobodi i obredni govor.</td></tr>
+          <tr><td><strong>Komični registar</strong></td><td>Divjak, Gorštak, Vuk i Jeljenka</td><td>Dosjetke, svađe i prerušavanje u različitim stihovima.</td></tr>
         </tbody>
       </table>
     </div>
 
     <div class="box-signal">
-      <div class="box-signal-lbl">💡 Esejski signal — trostruka hijerarhija</div>
+      <div class="box-signal-lbl">💡 Esejski signal — izmjena registara</div>
       <div class="box-signal-txt">
-        Ova trostruka hijerarhija nije samo stil — ona je <strong>dramska strategija</strong>. Gundulić koristi različite jezične registre da bi (1) okarakterizirao likove bez eksplicitnih opisa, (2) stvorio komičan kontrast među slojevima, (3) odražavao baroknu estetiku <em>raznolikosti unutar jedinstva</em>. <em>Visoka pastorala uključuje satirsku komiku — i obrnuto.</em>
+        Usporedi ljubavne metafore iz Miljenkovih replika, ljutnju u Ljubdragovoj osudi mita i humor Divjakova prerušavanja. Svaki govorni registar ima drukčiju dramsku funkciju.
       </div>
     </div>
 
@@ -1493,7 +1495,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
 
     <div class="sc">
       <div class="sc-name">📖 1. Doslovna razina — ljubavna pastorala</div>
-      <div class="sc-desc">Dubravka i Miljenko se vole, obećani od djetinjstva. Zli bogataš Grdan ih razdvaja potkupljujući suce. Bog Lero čudom riješi sve. Vjenčanje, himna slobodi. <em>Klasična pastirska priča s happy endom.</em></div>
+      <div class="sc-desc">Dubravka i Miljenko vole se. Ljubdrag javlja da je Dubravka dodijeljena Grdanu zbog mita. Glasnik prenosi čudo u Lerovoj crkvi i preokret u korist Miljenka. Djelo završava slavljenjem slobode.</div>
     </div>
     <div class="sc">
       <div class="sc-name">🏛 2. Alegorijska razina — politika Dubrovnika</div>
@@ -1501,14 +1503,14 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
     </div>
     <div class="sc">
       <div class="sc-name">⛪ 3. Moralna razina — vjera pobjeđuje grijeh</div>
-      <div class="sc-desc">Ljepota i plemenitost (Miljenko) pobjeđuju ružnoću i pohlepu (Grdan). Sud potkupljen — ali Bog čudom vraća pravdu. <em>Katolička teodiceja: Bog dopušta iskušenje, ali vodi do pravde. Dubrovnik čuvana božanskim planom.</em></div>
+      <div class="sc-desc">Ljubdrag suprotstavlja ljepotu i pravdu moći zlata. Zajednica u čudu vidi znak da se starom običaju treba vratiti njegova pravedna svrha.</div>
     </div>
 
     <div class="box-key">
       <div class="box-key-lbl">🎯 Taktika za ispitni ulomak Dubravke</div>
       <div class="box-key-txt">
         <strong>Korak 1:</strong> Identificiraj <em>tko govori</em> i <em>u kojem činjenju</em>. To ti daje kontekst i socijalni sloj lika.<br>
-        <strong>Korak 2:</strong> Prepoznaj <em>stih</em> — osmerac (visoki sloj), dvanaesterac (niži ili didaktički), peterac (svečano). Svaki stih je namjerni izbor.<br>
+        <strong>Korak 2.</strong> Prepoznaj stih prema broju slogova, cezuri i rimi. Objasni njegov učinak u konkretnom prizoru.<br>
         <strong>Korak 3:</strong> Identificiraj <em>stilska sredstva</em> — apostrofa, anafora, hiperbola, antiteza, alegorija.<br>
         <strong>Korak 4:</strong> Vezi s <em>alegorijskom dimenzijom</em> — što lik/stih simbolizira politički?<br>
         <strong>Korak 5:</strong> Citiraj <em>ključnu riječ ili sintagmu</em> (ne cijele stihove) kao potporu tezi.
@@ -1570,7 +1572,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
       <div class="box-key-lbl">Dubravka · vježba interpretacije</div>
       <div class="box-key-txt">
         <strong>Dubravka je na širem popisu, ali nije u godišnjem izboru za esej 2026./2027.</strong> Na ovome primjeru uvježbaj povezivanje tvrdnje s ulomkom i cjelinom djela.<br><br>
-        Ovaj Tab daje ti: (1) <b>5 gotovih teza</b> za vježbu argumentacije, (2) <b>strukturu interpretacijskog eseja</b>, (3) <b>Scanner ulomka</b> (AI analiza), (4) <b>konektore i fraze</b> za pisanje, (5) <b>checklist</b> što ne smiješ zaboraviti, (6) <b>5 najčešćih grešaka</b>.
+        Ovaj Tab daje ti: (1) <b>5 gotovih teza</b> za vježbu argumentacije, (2) <b>strukturu interpretacijskog eseja</b>, (3) <b>Skener ulomka</b> (prepoznavanje po ključnim izrazima), (4) <b>konektore i fraze</b> za pisanje, (5) <b>checklist</b> što ne smiješ zaboraviti, (6) <b>5 najčešćih grešaka</b>.
       </div>
     </div>
 
@@ -1586,7 +1588,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
       <button class="alat-tab" onclick="alTab(this,'at5')">Checklist</button>
       <button class="alat-tab" onclick="alTab(this,'at6')">🚫 5 grešaka</button>
       <button class="alat-tab" onclick="alTab(this,'at7')">🌐 Usporedbe</button>
-      <button class="alat-tab" onclick="alTab(this,'at8')">⭐ Bonus teze</button>
+      <button class="alat-tab" onclick="alTab(this,'at8')">⭐ Dodatne teze</button>
     </div>
 
     <!-- AT0: Gotove teze (5 najvjerojatnijih tema) -->
@@ -1618,7 +1620,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
 
       <div class="alat-teza" onclick="cpyTeza(this)">
         <b>TEMA 5 — Stilska hijerarhija i barokna estetika</b><br>
-        „Dubravka demonstrira zrelu baroknu poetiku kroz <em>trostruku stilsku hijerarhiju</em>: visoki stil (osmerac, kićeni jezik — Miljenko, Dubravka, vile), srednji stil (dvanaesterac, didaktička retorika — starac Ljubdrag, ribar) i niski stil (pučki dvanaesterac, gruba komika — satiri, Grdan). Ova hijerarhija nije ukras nego dramska strategija: kroz jezik Gundulić karakterizira likove, odražava socijalne slojeve i postiže <em>raznolikost unutar jedinstva</em> — baroknu idealu."
+        „Dubravka je polimetrična. Radmijev zaziv i himna slobodi povezani su dvanaestercima, dok Ljubdragova osuda mita i dio dijaloga zaljubljenih koriste osmerce. Učinak stiha ovisi o prizoru, govorniku i tonu.”
       </div>
 
       <div class="box-int" style="margin-top:16px">
@@ -1633,7 +1635,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
     <!-- AT1: Struktura interpretacijskog eseja -->
     <div class="alat-pane" id="at1">
       <div class="alat-card">
-        <h4>Struktura interpretacijskog eseja — 440+ riječi, 5 dijelova</h4>
+        <h4>Struktura interpretacijskoga eseja — primjer rasporeda</h4>
         <p>NCVVO traži <strong>interpretacijski esej</strong>: pristupnik iznosi spoznaje o književnosti tako da na polazno pitanje odgovara središnjom tvrdnjom koju argumentira na temelju analize ulomka i poznavanja djela u cjelini.</p>
       </div>
 
@@ -1663,8 +1665,8 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
     <!-- AT2: Scanner ulomka -->
     <div class="alat-pane" id="at2">
       <div class="alat-card">
-        <h4>Scanner ulomka — AI analiza stihova Dubravke</h4>
-        <p>Zalijepi stihove iz Dubravke → dobiješ analizu: stilska sredstva, lik, činjenje, alegorijski sloj, esejska primjena. Vježbaj prepoznavanje elemenata prije ispita.</p>
+        <h4>Skener ulomka iz Dubravke</h4>
+        <p>Skener po ključnim izrazima predlaže skazanje, stih i motive u odabranim ulomcima. Provjeri prijedlog prema izvorniku.</p>
       </div>
 
       <div class="wc-wrap">
@@ -1697,13 +1699,13 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
       <div class="alat-card" style="border-left:3px solid var(--bronze)">
         <p style="font-style:italic;color:var(--t3);margin-bottom:12px"><strong>Polazno pitanje:</strong> „Objasnite alegorijsku razinu Gundulićeve Dubravke na temelju zadanog ulomka." <br><strong>Zadani ulomak:</strong> završna himna slobodi (III. činjenje).</p>
 
-        <p><strong>Uvod.</strong> Dubravka Ivana Gundulića, izvedena 1628. godine u Dubrovniku za autorovu svadbu s Nikom Sorkočević, najvažnije je dramsko djelo hrvatskog baroka. Iako primarno nastupa kao pastirska igra o ljubavi pastira Miljenka i pastirice Dubravke, djelo funkcionira na dvije razine čitanja: doslovnoj i alegorijskoj. <strong>Tvrdim da je alegorijska razina Dubravke politička alegorija o sudbini dubrovačke slobode, u kojoj svaki lik i prostor imaju specifično društveno-političko značenje.</strong></p>
+        <p><strong>Uvod.</strong> Gundulićeva pastirska igra <em>Dubravka</em>, izvedena u Dubrovniku 1628., povezuje ljubavni zaplet s pitanjem slobode zajednice. Mitska Dubrava u alegorijskom čitanju upućuje na Dubrovačku Republiku.</p>
 
-        <p><strong>Analiza ulomka.</strong> Završna himna — „O lijepa, o draga, o slatka slobodo, dar u kom sva blaga višnji nam Bog je do, uzroče istini od naše sve slave, uresu jedini od ove Dubrave" — nije puki ukrasni zaključak pastoralne priče. Gundulić koristi <em>apostrofu</em> („O slobodo") i <em>anaforu</em> ponavljanjem „O" kako bi personificirao slobodu kao božanstvo. Epiteti „lijepa, draga, slatka" idealiziraju pojam, a metafora „dar u kom sva blaga" sugerira da je sloboda najviša, nematerijalna vrijednost. Izraz „uresu jedini od ove Dubrave" direktno povezuje slobodu s Dubravom — mitskim prostorom koji alegorijski predstavlja Dubrovnik.</p>
+        <p><strong>Analiza ulomka.</strong> Završna himna — „O lijepa, o draga, o slatka slobodo, dar u kom sva blaga višnji nam Bog je do, uzroče istini od naše sve slave, uresu jedini od ove Dubrave" — nije puki ukrasni zaključak pastoralne priče. Apostrofom se izravno obraća slobodi. Anaforičko ponavljanje riječi „o” na počecima triju sintagmi u istome stihu daje zazivu svečan ritam. Epiteti „lijepa, draga, slatka" idealiziraju pojam, a metafora „dar u kom sva blaga" sugerira da je sloboda najviša, nematerijalna vrijednost. Izraz „uresu jedini od ove Dubrave" direktno povezuje slobodu s Dubravom — mitskim prostorom koji alegorijski predstavlja Dubrovnik.</p>
 
         <p><strong>Argument 1: lik Dubravke kao personifikacija slobode.</strong> Cijela radnja — borba Miljenka i Grdana za ruku najljepše pastirice — postaje alegorijska kad se razumije da Dubravka ne simbolizira tek ljubav, nego samu <em>vlast i slobodu Dubrovačke Republike</em>. Njezino moguće vjenčanje s Grdanom nije privatna tragedija nego javna prijetnja: korumpirani bogataš bi kroz brak prisvojio ono što legitimno pripada samo plemenitima.</p>
 
-        <p><strong>Argument 2: sukob Miljenka i Grdana kao klasni sukob.</strong> Miljenko predstavlja dubrovačko plemstvo — legitimne vladare koji svoju vlast imaju po tradiciji i plemenitoj naravi. Grdan simbolizira bogate pučane koji kroz novac žele pristupiti političkoj vlasti. Potkupljivanje sudaca u II. činjenju paralela je Gundulićevoj kritici dubrovačke društvene stvarnosti 17. st., u kojoj se granica između plemstva i bogatog građanstva počinje rušiti.</p>
+        <p><strong>Argument 2: moć zlata.</strong> U uobičajenom alegorijskom čitanju Miljenko predstavlja vlastelu, a Grdan bogato građanstvo koje pokušava doći do vlasti. Ljubdrag u III.3 govori da je izbor iznevjerio zakon, pa sukob ljubavnih suparnika otvara pitanje javne pravde.</p>
 
         <p><strong>Argument 3: deus ex machina kao ideološka poruka.</strong> Čudo boga Lera u III. činjenju nije slabost dramaturgije, nego namjera: Gundulić sugerira da je dubrovačka sloboda <em>božanski čuvana</em> — <em>„dar u kom sva blaga višnji nam Bog je do"</em>. Republika nije tek ljudski projekt, nego sveti poredak. Bog štiti Dubravu kao što štiti i pobožne koji je brane.</p>
 
@@ -1749,33 +1751,33 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
 
       <div class="box-int">
         <div class="box-int-lbl">⚠ Jezični savjet</div>
-        <div class="box-int-txt">Ne prekomjerno koristi iste fraze — varianj. <strong>Stil ocjenjuje se</strong> u interpretacijskom eseju (4 boda za pisanu komunikaciju). Razgovorne izraze („super", „baš", „stvarno") <em>izbjegavaj</em>.</div>
+        <div class="box-int-txt">Upotrebljavaj primjeren i raznolik rječnik te piši hrvatskim standardnim jezikom. Rječnik te pravopisna i gramatička točnost vrednuju se kao zasebne sastavnice.</div>
       </div>
     </div>
 
     <!-- AT5: Checklist -->
     <div class="alat-pane" id="at5">
       <div class="alat-card">
-        <h4>Checklist prije predaje — 12 stvari koje MORAJU biti u eseju</h4>
-        <p>Prije predaje provjerite ove točke. Preskakanje bilo koje znači gubitak bodova.</p>
+        <h4>Provjera školskoga eseja prije predaje</h4>
+        <p>Katalog vrednuje središnju tvrdnju, argumentaciju, povezanost teksta, upotrebu rječnika te pravopisnu i gramatičku točnost. Stavke u tablici služe samoprovjeri.</p>
       </div>
 
       <div class="tbl-wrap">
         <table class="tbl">
-          <thead><tr><th>✓</th><th>Stavka</th><th>Ako nedostaje</th></tr></thead>
+          <thead><tr><th>✓</th><th>Stavka</th><th>Što provjeriti</th></tr></thead>
           <tbody>
-            <tr><td>1</td><td><strong>Jasna teza u uvodu</strong> (središnja tvrdnja)</td><td>Gubitak 2-3 boda za argumentaciju</td></tr>
-            <tr><td>2</td><td><strong>Analiza zadanog ulomka</strong> (nije zanemarena)</td><td>Gubitak 3-4 boda — <em>kritična greška</em></td></tr>
-            <tr><td>3</td><td><strong>Autor i godina</strong> djela (Gundulić, 1628.)</td><td>Manji gubitak za kontekst</td></tr>
-            <tr><td>4</td><td><strong>Žanrovsko određenje</strong> (pastorala / pastirska igra / melodrama)</td><td>Gubitak za teoriju književnosti</td></tr>
-            <tr><td>5</td><td><strong>Alegorijska razina</strong> (Dubrava=Dubrovnik, Dubravka=sloboda)</td><td>Ključno za esej — ne preskakati</td></tr>
-            <tr><td>6</td><td><strong>2-3 stilska sredstva</strong> iz ulomka (s primjerima)</td><td>Gubitak za analizu</td></tr>
-            <tr><td>7</td><td><strong>2-3 argumenta</strong> s primjerima iz djela</td><td>Gubitak za argumentaciju</td></tr>
-            <tr><td>8</td><td><strong>Kontekst</strong> (barok / Dubrovnik / Tasso)</td><td>Manji gubitak</td></tr>
-            <tr><td>9</td><td><strong>Zaključak</strong> koji sintetizira</td><td>Gubitak za kompoziciju</td></tr>
-            <tr><td>10</td><td><strong>400-440+ riječi</strong> (ne manje, ne puno više)</td><td>Automatski gubitak za dužinu</td></tr>
-            <tr><td>11</td><td><strong>Pravopis i standardni jezik</strong> (č/ć, ije/je)</td><td>Gubitak 1-3 boda za jezik</td></tr>
-            <tr><td>12</td><td><strong>Čitljiv rukopis / uredna stranica</strong></td><td>Indirektan gubitak — ako ne pročitaju, ne ocjene</td></tr>
+            <tr><td>1</td><td><strong>Jasna teza u uvodu</strong> (središnja tvrdnja)</td><td>Odgovara li teza izravno na polazno pitanje?</td></tr>
+            <tr><td>2</td><td><strong>Analiza zadanog ulomka</strong> (nije zanemarena)</td><td>Povezuješ li pojedinosti iz ulomka s tvrdnjom?</td></tr>
+            <tr><td>3</td><td><strong>Autor i godina</strong> djela (Gundulić, 1628.)</td><td>Navodiš li točne i važne podatke o djelu?</td></tr>
+            <tr><td>4</td><td><strong>Žanrovsko određenje</strong> (pastorala / pastirska igra / melodrama)</td><td>Pomaže li žanrovsko određenje tvojem tumačenju?</td></tr>
+            <tr><td>5</td><td><strong>Alegorijska razina</strong> (Dubrava=Dubrovnik, Dubravka=sloboda)</td><td>Obrazlažeš li alegorijsko značenje primjerima kad je relevantno?</td></tr>
+            <tr><td>6</td><td><strong>2-3 stilska sredstva</strong> iz ulomka (s primjerima)</td><td>Objašnjavaš li ulogu stilskih sredstava koja izdvajaš?</td></tr>
+            <tr><td>7</td><td><strong>2-3 argumenta</strong> s primjerima iz djela</td><td>Potkrepljuješ li tvrdnje pojedinostima iz ulomka i djela?</td></tr>
+            <tr><td>8</td><td><strong>Kontekst</strong> (barok / Dubrovnik / Tasso)</td><td>Podupire li povijesni i književni kontekst tvoje tumačenje?</td></tr>
+            <tr><td>9</td><td><strong>Zaključak</strong> koji sintetizira</td><td>Proizlazi li zaključak iz prethodne argumentacije?</td></tr>
+            <tr><td>10</td><td><strong>Najmanje 440 riječi</strong></td><td>Katalog propisuje najmanje 440 riječi i dopušta odstupanje od 10 % od te granice.</td></tr>
+            <tr><td>11</td><td><strong>Pravopis i standardni jezik</strong> (č/ć, ije/je)</td><td>Provjeri točnost rečenica, oblika riječi i interpunkcije.</td></tr>
+            <tr><td>12</td><td><strong>Čitljiv rukopis / uredna stranica</strong></td><td>Provjeri čitljivost rukopisa i preglednost odlomaka.</td></tr>
           </tbody>
         </table>
       </div>
@@ -1810,7 +1812,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
         <div class="scene-card" onclick="togScene(this)">
           <div class="scene-hdr"><div class="scene-num">4</div><div class="scene-ttl">Kriva godina ili povod nastanka</div><div class="scene-arr">▶</div></div>
           <div class="scene-body">
-            <div class="scene-why"><b>Greška:</b> „Dubravka je nastala u 16. stoljeću..." ili „Gundulić ju je napisao za svoj rođendan".<br><br><b>Ispravno:</b> Dubravka je napisana <strong>~1627.</strong>, izvedena <strong>3. veljače 1628.</strong> u Dubrovniku „pred Dvorom" na dan sv. Vlaha — za <strong>Gundulićevu svadbu</strong> s Nikom Sorkočević. Pripada <strong>17. stoljeću</strong>, hrv. baroku.</div>
+            <div class="scene-why"><b>Razlikuj vrijeme radnje i godinu izvedbe.</b> U drami se svetkovina odvija u neodređenom mitskom vremenu. Djelo je izvedeno u Dubrovniku 1628. i prvi put tiskano 1837.</div>
           </div>
         </div>
         <div class="scene-card" onclick="togScene(this)">
@@ -1825,8 +1827,8 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
     <!-- AT7: Usporedbe -->
     <div class="alat-pane" id="at7">
       <div class="alat-card">
-        <h4>Usporedbe s drugim djelima — bonus bodovi za esej</h4>
-        <p>Kad u eseju uspostaviš vezu s drugim djelom iz kataloga, dobivaš bodove za <em>književnopovijesni kontekst</em>. Ovo su najbolje paralele.</p>
+        <h4>Usporedbe s drugim djelima</h4>
+        <p>Odaberi usporedbu ako pomaže odgovoriti na polazno pitanje. Poveži je s analizom zadanoga ulomka i djela u cjelini.</p>
       </div>
 
       <div class="tbl-wrap">
@@ -1843,9 +1845,9 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
       </div>
 
       <div class="box-signal">
-        <div class="box-signal-lbl">🎯 Tehnika bonus bodova</div>
+        <div class="box-signal-lbl">Kako uvesti usporedbu</div>
         <div class="box-signal-txt">
-          U zaključku ili kontekstu eseja, dodaj rečenicu tipa: <em>„Dubravka se uklapa u tradiciju hrv. domoljubnog pisma — od Marulićeve Judite (1501.), preko Gundulićeve Dubravke (1628.), do Mažuranićeve Smrti Smail-age Čengića (1846.) — jer sve tri obrađuju ideju slobode kao najviše vrijednosti."</em> Ovakva rečenica pokazuje <strong>kontekst, erudiciju i sintezu</strong> — sve što povjerenstvo traži.
+          Ako je tema oblikovanje prostora, usporedi kako Gundulić idealizira mitsku Dubravu, a Držić komiku <em>Novele od Stanca</em> smješta na dubrovačke ulice. Objasni što ta razlika otkriva o zadanome ulomku.
         </div>
       </div>
     </div>
@@ -1853,7 +1855,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
     <!-- AT8: Bonus teze -->
     <div class="alat-pane" id="at8">
       <div class="alat-card">
-        <h4>Bonus teze za složenije teme</h4>
+        <h4>Dodatne teze za složenije teme</h4>
         <p>Ako ti polazno pitanje ide prema specifičnijoj temi, ove teze pokrivaju dodatne kutove.</p>
       </div>
 
@@ -1864,7 +1866,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
 
       <div class="alat-teza" onclick="cpyTeza(this)">
         <b>TEMA — Ženska uloga (Dubravka kao pasivna junakinja?)</b><br>
-        „Lik Dubravke proturječi modernim očekivanjima od dramske junakinje: ona ne djeluje, ne govori puno, ne bori se. No njezina pasivnost nije manjkavost karakterizacije, nego simbolička funkcija — Dubravka kao personifikacija slobode <em>nije subjekt radnje, nego njezin objekt</em>: oko nje se vrte muški likovi koji se bore za nju. Ta strukturna pasivnost odraz je baroknih i katoličkih ideala ženstvenosti, ali i alegorijske logike: sloboda se ne bori, ona je dobije ili izgubi."
+        „Dubravkine replike u I.5 i III.8 pokazuju njezin odnos prema obredu i Miljenku. O odluci o izboru govore drugi likovi. Ta razlika pomaže povezati ljubavnu radnju s alegorijom slobode.”
       </div>
 
       <div class="alat-teza" onclick="cpyTeza(this)">
@@ -1874,12 +1876,12 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
 
       <div class="alat-teza" onclick="cpyTeza(this)">
         <b>TEMA — Ribar iz Dalmacije (realni povijesni ulomak u mitskom svijetu)</b><br>
-        „Lik ribara iz Dalmacije upada u pastoralnu idilu Dubrave kao jedini <em>povijesno realistični</em> lik: on dolazi iz krajeva pod Turcima i hvali dubrovačku slobodu. Njegovim uvođenjem Gundulić probija mitsku atmosferu pastorale i ubacuje konkretnu političku stvarnost 17. stoljeća — Dubrovnik kao iznimka u okruženju turskog nasilja. Time Dubravka postaje ne samo apstraktna alegorija, nego i dokument povijesnog trenutka."
+        „Ribar u I.2 opisuje svoje primorje pod tuđom vlašću i hvali samoupravu Dubrave. Kontrast daje političku težinu naizgled izdvojenu pastoralnom prostoru.”
       </div>
 
       <div class="alat-teza" onclick="cpyTeza(this)">
         <b>TEMA — Jezična hijerarhija kao dramska strategija</b><br>
-        „Trostruka jezična hijerarhija Dubravke — osmerac za plemićki sloj, dvanaesterac za didaktične likove, pučki dvanaesterac za satire i Grdana — nije stilska dekoracija, nego dramska strategija karakterizacije. Gundulić kroz stih istovremeno <em>individualizira lik, locira ga u socijalnom sloju i postavlja komičan kontrast</em>. Ta stilska višeglasnost obilježje je zrelog baroka i razlikuje Dubravku od kasnijih klasicističkih drama koje teže jezičnom jedinstvu."
+        „Polimetrija Dubravke omogućuje usporedbu svečanih, ljubavnih i komičnih prizora. Isti stih može služiti različitim registrima, pa njegov učinak treba tumačiti u kontekstu.”
       </div>
     </div>
 
@@ -2709,7 +2711,7 @@ ul li strong,ol li strong{color:var(--t1)}
   .featured-quote{padding:14px 12px;gap:10px;margin:10px 0}
   .fq-mark{font-size:36px;margin-top:-2px;flex-shrink:0}
   .fq-text{font-size:14px;line-height:1.5}
-  .fq-copy{display:none}
+  .fq-copy{display:inline-flex;align-items:center;justify-content:center;min-height:44px;min-width:44px;font-size:16px}
 }
 #diag0[data-state="dismissed"]{display:none}
 /* ══ H10 SIDEBAR UPGRADES ══ */
@@ -2920,109 +2922,32 @@ function closeFeedbackModal(){
 }
 
 function submitFeedback(ev){
-  ev.preventDefault();
-  var msgEl = document.getElementById('fb-message');
-  var emailEl = document.getElementById('fb-email');
-  var btn = document.getElementById('fb-submit');
-  var fbMsg = document.getElementById('fb-msg');
-  var typeEl = document.querySelector('input[name="fb-type"]:checked');
-
-  var message = (msgEl && msgEl.value || '').trim();
-  var email = (emailEl && emailEl.value || '').trim().toLowerCase();
-  var feedbackType = (typeEl && typeEl.value) || 'general';
-
-  if(message.length < 3){
-    if(fbMsg){fbMsg.className='modal-msg show error'; fbMsg.textContent='✗ Poruka mora imati barem 3 znaka.'}
-    return false;
-  }
-  if(message.length > 5000){
-    if(fbMsg){fbMsg.className='modal-msg show error'; fbMsg.textContent='✗ Poruka ne smije biti dulja od 5000 znakova.'}
-    return false;
-  }
-  if(email && !/^[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}$/i.test(email)){
-    if(fbMsg){fbMsg.className='modal-msg show error'; fbMsg.textContent='✗ E-mail adresa nije valjana.'}
-    return false;
-  }
-
-  btn.disabled = true;
-  btn.textContent = 'Šaljem...';
-  if(fbMsg) fbMsg.className = 'modal-msg';
-
-  var payload = {
-    p_message: message,
-    p_feedback_type: feedbackType,
-    p_email: email || null,
-    p_subject: CURRENT_CHAPTER.subject,
-    p_chapter_code: CURRENT_CHAPTER.code,
-    p_tab_index: (function(){ try{ return JSON.parse(localStorage.getItem('mt.hrv.h13.tab') || '0') }catch(e){return 0} })(),
-    p_url: window.location.href,
-    p_viewport_width: window.innerWidth,
-    p_viewport_height: window.innerHeight
-  };
-
-  if(SUPABASE_URL.indexOf('your-project') >= 0){
-    setTimeout(function(){
-      if(fbMsg){fbMsg.className='modal-msg show success'; fbMsg.textContent='✓ Hvala! Poruka primljena.'}
-      var form = document.getElementById('fb-form');
-      if(form) form.style.display = 'none';
-      if(typeof track === 'function') track('feedback_submit', {type: feedbackType, offline: true}, 'engagement');
-      setTimeout(closeFeedbackModal, 2400);
-    }, 600);
-    return false;
-  }
-
-  fetch(SUPABASE_URL + '/rest/v1/rpc/submit_feedback', {
-    method: 'POST',
-    headers: {
-      'apikey': SUPABASE_ANON_KEY,
-      'Authorization': 'Bearer ' + SUPABASE_ANON_KEY,
-      'Content-Type': 'application/json'
-    },
-    body: JSON.stringify(payload)
-  }).then(function(r){ return r.json() }).then(function(res){
-    if(res && res.success){
-      if(fbMsg){fbMsg.className='modal-msg show success'; fbMsg.textContent='✓ '+(res.message || 'Hvala! Primili smo tvoju poruku.')}
-      var form = document.getElementById('fb-form');
-      if(form) form.style.display = 'none';
-      if(typeof track === 'function') track('feedback_submit', {type: feedbackType, has_email: !!email}, 'engagement');
-      setTimeout(closeFeedbackModal, 2400);
-    } else {
-      if(fbMsg){fbMsg.className='modal-msg show error'; fbMsg.textContent='✗ '+((res && res.message) || 'Nešto je pošlo krivo. Pokušaj ponovo ili pošalji e-mail direktno.')}
-      btn.disabled = false;
-      btn.textContent = 'Pošalji →';
-    }
-  }).catch(function(){
-    if(fbMsg){fbMsg.className='modal-msg show error'; fbMsg.textContent='✗ Greška u mreži. Pošalji e-mail na maturirajgreske@gmail.com'}
-    btn.disabled = false;
-    btn.textContent = 'Pošalji →';
-  });
-
-  return false;
+  return window.__mtPrijava(ev);
 }
 const CITATI=[]; /* Legacy H12 array - dead code, replaced by CIT_DATA2 */
 
 const POJMOVI=[]; /* Legacy H12 array - dead code, replaced by POJM_DATA2 */
 
 const KVIZ_Q=[
-  {q:'Kada je Dubravka prvi put izvedena?',o:['1628.','1598.','1622.','1638.'],t:0,e:'Dubravka je prvi put izvedena 3. veljače 1628. u Dubrovniku „pred Dvorom" za Gundulićevu svadbu s Nikom Sorkočević.'},
+  {q:'Koje je godine Dubravka izvedena u Dubrovniku?',o:['1628.','1598.','1622.','1638.'],t:0,e:'Dubravka je izvedena 1628. pred Kneževim dvorom u Dubrovniku.'},
   {q:'Tko je autor Dubravke?',o:['Ivan Gundulić','Marin Držić','Marko Marulić','Džore Držić'],t:0,e:'Ivan Gundulić (1589.–1638.), dubrovački plemić, najveći pjesnik hrvatskog baroka. Nadimak „Mačica".'},
   {q:'Koji je primarni žanr Dubravke?',o:['Ep','Tragedija','Pastorala','Farsa'],t:2,e:'Dubravka je pastirska igra (pastorala) s elementima melodrame i tragikomedije — po uzoru na Tassovu Amintu i Guarinijev Il pastor fido.'},
-  {q:'Koliko činjenja ima Dubravka?',o:['2','3','5','7'],t:1,e:'Dubravka ima 3 činjenja (čina) i 28 skazanja (scena). Ukupno 1696 stihova.'},
-  {q:'Za koju prigodu je Dubravka napisana?',o:['Krunidbu dubrovačkog kneza','Svadbu Ivana Gundulića','Obljetnicu Dubrovačke Republike','Pobjedu kod Hoćima'],t:1,e:'Dubravka je napisana za Gundulićevu svadbu s Nikom Sorkočević 1628. godine. Od tada se izvodila svake godine na dan sv. Vlaha.'},
+  {q:'Koliko činjenja ima Dubravka?',o:['2','3','5','7'],t:1,e:'Dubravka ima 3 činjenja i 28 skazanja, raspoređenih 10, 9 i 9.'},
+  {q:'Kada je Dubravka prvi put tiskana?',o:['1628.','1837.','1888.','1933.'],t:1,e:'Prvi je tisak iz 1837., više od dva stoljeća nakon dubrovačke izvedbe.'},
   {q:'Što alegorijski predstavlja Dubrava?',o:['Hrvatska u cjelini','Dubrovačka Republika','Dalmacija pod Mlecima','Mitsko pogansko vrijeme'],t:1,e:'Dubrava (mitski pastoralni prostor) alegorijski predstavlja Dubrovačku Republiku — idealni prostor slobode i pravednosti.'},
   {q:'Što simbolizira lik Dubravke?',o:['Slobodu i vlast Dubrovnika','Ljubav','Vjeru katoličku','Dubrovačku mladost'],t:0,e:'Dubravka je personifikacija slobode i vlasti Dubrovačke Republike. Njezina ljepota simbolizira uzvišenost državnih ideala.'},
   {q:'Koga u alegoriji predstavlja lik Miljenka?',o:['Dubrovačko plemstvo (vlastelu)','Obični puk','Redovništvo','Strance u Dubrovniku'],t:0,e:'Miljenko — najbolji i najčestitiji pastir — alegorijski je dubrovačko plemstvo, legitimni nositelj slobode i vlasti.'},
-  {q:'Koga simbolizira Grdan?',o:['Turke koji prijete Dubrovniku','Mletačku vlast','Seljake iz okolice','Bogate pučane koji žele vlast'],t:3,e:'Grdan (star, ružan, bogat) alegorijski je obogaćeno dubrovačko građanstvo koje ženidbom s plemkinjama želi steći političku vlast.'},
-  {q:'Koji bog u Dubravki čudom sprječava Grdanovo vjenčanje?',o:['Bog Lero','Zeus','Apolon','Hermes'],t:0,e:'Bog Lero (bog ljubavi u Dubravi) šalje znamen — trešnju, grmljavinu i tamu — dok Miljenko ne uđe u hram. To je deus ex machina moment.'},
-  {q:'Koji su glavni stihovi u Dubravki?',o:['Osmerac i dvostruko rimovani dvanaesterac','Deseterac i heksametar','Samo dvanaesterac','Sonet'],t:0,e:'Dubravka koristi različite stihove: peterac, osmerac i dvostruko rimovani dvanaesterac — svaki za drugi socijalni sloj likova.'},
-  {q:'Koji stih u Dubravki koriste plemićki likovi (Miljenko, Dubravka, vile)?',o:['Osmerac','Dvanaesterac','Deseterac','Peterac'],t:0,e:'Plemićki, viši likovi govore simetričnim osmercima (4+4) — lirski, melodičan stih pogodan za ljubavne iskaze i svečane prizore.'},
-  {q:'Koje stilsko sredstvo je „O lijepa, o draga, o slatka slobodo"?',o:['Metafora','Apostrofa i anafora','Personifikacija','Sinekdoha'],t:1,e:'Apostrofa je oslovljavanje apstraktnog pojma (slobode) kao bića. Ponavljanje „O" na početku — anafora. Oba sredstva postižu svečan ton.'},
+  {q:'Koga simbolizira Grdan?',o:['Turke koji prijete Dubrovniku','Mletačku vlast','Seljake iz okolice','Bogate pučane koji žele vlast'],t:3,e:'Grdan (ružan i bogat) alegorijski je obogaćeno dubrovačko građanstvo koje ženidbom s plemkinjama želi steći političku vlast.'},
+  {q:'Čije se znamenje u crkvi vezuje uz izbor Miljenka?',o:['Lerovo','Zeusovo','Apolonovo','Hermesovo'],t:0,e:'Glasnik u III.6 izvješćuje da s Miljenkovim dolaskom prestaju trešnja i grmljavina. Puk u tome vidi znak božanske volje.'},
+  {q:'Koji su glavni stihovi u Dubravki?',o:['Osmerac i dvostruko rimovani dvanaesterac','Deseterac i heksametar','Samo dvanaesterac','Sonet'],t:0,e:'Dubravka je polimetrična. Uz osmerce i dvanaesterce pojavljuju se i kraći stihovi.'},
+  {q:'Kojim je stihom oblikovana završna himna slobodi?',o:['Dvostruko rimovanim dvanaestercem','Osmercem','Desetercem','Petercem'],t:0,e:'Himna slobodi ima dvanaesteračke stihove. Prepoznaj cezuru nakon šestoga sloga.'},
+  {q:'Koja se stilska sredstva javljaju u stihu „O lijepa, o draga, o slatka slobodo”?',o:['Metafora','Apostrofa i anafora','Personifikacija','Sinekdoha'],t:1,e:'Gundulić se apostrofom obraća slobodi. Riječ „o” anaforički se ponavlja na počecima triju sintagmi unutar jednoga stiha.'},
   {q:'Što znači „deus ex machina"?',o:['Zaplet preko zbora','Iznenadna božanska intervencija koja riješi sukob','Tragičan kraj','Epska uvodna molitva'],t:1,e:'„Bog iz stroja" — dramska konvencija gdje iznenadna božanska intervencija rješava sukob. U Dubravki: čudo boga Lera u III. činjenju.'},
   {q:'Koja je glavna antiteza u Dubravki?',o:['Miljenko (ljepota/plemenitost) vs. Grdan (ružnoća/zlato)','Ljubav vs. smrt','Dan vs. noć','Mladost vs. starost'],t:0,e:'Antiteza Miljenko–Grdan je temeljni sukob: ljepota i plemenitost nasuprot ružnoći i potkupljivanju. Simbolizira sukob vrijednosti u dubrovačkom društvu.'},
   {q:'Kojem književnopovijesnom razdoblju pripada Dubravka?',o:['Renesansa','Barok','Klasicizam','Romantizam'],t:1,e:'Dubravka pripada hrvatskom baroku (17. st.). Glavni centar baroka u Hrvatskoj: Dubrovačka Republika. Obilježja: patos, kontrast, pretjerivanje, religioznost.'},
   {q:'Koje talijansko djelo je glavni uzor Dubravki?',o:['Dante, Božanstvena komedija','Machiavelli, Vladar','Boccaccio, Dekameron','Tasso, Aminta'],t:3,e:'Tassova Aminta (1573.) je glavni uzor Dubravki. Također Guarinijev Il pastor fido i Sannazzarova Arcadia.'},
-  {q:'Kojeg dana se u Dubravki odvija radnja?',o:['Dan Božićni','Dan sv. Vlaha (3. veljače)','Uskrs','Velika Gospa'],t:1,e:'Radnja se odvija na dan svetkovine sv. Vlaha, zaštitnika Dubrovnika (3. veljače). To je realni blagdan Republike — dan slobode.'},
-  {q:'Zašto se u Dubravki pojavljuje lik ribara iz Dalmacije?',o:['Predstavlja Turke','Uvodi ljubavnu priču','Komičan je lik','Hvali slobodu Dubrave nasuprot neslobodnoj mletačkoj Dalmaciji'],t:3,e:'Ribar iz Dalmacije bježi od mletačke vlasti i hvali slobodu Dubrave. Njegov monolog stvara antitezu: slobodni Dubrovnik vs. neslobodna Dalmacija pod Mlecima.'},
+  {q:'Koja se svetkovina slavi u Dubravki?',o:['Svetkovina Božića','Godišnja svetkovina slobode','Svetkovina Uskrsa','Svetkovina Velike Gospe'],t:1,e:'Radmio u I.1 opisuje godišnju svetkovinu slobode. Radnja se zbiva u mitsko doba.'},
+  {q:'Zašto se u Dubravki pojavljuje Ribar?',o:['Predstavlja gradsku vlast','Uvodi sukob s Grdanom','Pripovijeda o čudu u crkvi','Suprotstavlja tuđu vlast slobodi Dubrave'],t:3,e:'U I.2 Ribar govori o neslobodi svojega primorja i hvali samoupravu Dubrave.'},
   {q:'Koje druge Gundulićeve značajne djelo datiraju iz iste dekade kao Dubravka?',o:['Smrt Smail-age Čengića','Judita','Suze sina razmetnoga i Osman','Novela od Stanca'],t:2,e:'Gundulić je napisao Suze sina razmetnoga (1622., Venecija) i započeo rad na Osmanu (1621.–1638., nedovršen). Dubravka (1628.) je između ta dva.'},
   {q:'Što simboliziraju satiri (Divjak, Gorštak, Vuk) u Dubravki?',o:['Ljudske poroke — taštinu, pohlepu, raskalaš','Vojnike Turaka','Stranačku borbu','Anđele čuvare'],t:0,e:'Satiri su pohotni, komični likovi koji simboliziraju ljudske poroke. Služe i za komiku i za satiru novih dubrovačkih običaja.'},
   {q:'Koji termin Gundulić koristi za „scenu" u drami?',o:['Prizor','Skazanje','Slika','Pojavak'],t:1,e:'Gundulić koristi stare slavenske termine: „činjenje" za čin i „skazanje" za scenu. Dubravka ima 3 činjenja i ukupno 28 skazanja.'},
@@ -3032,11 +2957,11 @@ const KVIZ_Q=[
 ];
 
 const CP_ITEMS=[
-  'Znam godinu i povod nastanka Dubravke (1628., Gundulićeva svadba s Nikom Sorkočević).',
-  'Mogu opisati strukturu: 3 činjenja, 28 skazanja, 1696 stihova.',
+  'Znam godinu izvedbe Dubravke u Dubrovniku (1628.) i godinu prvoga tiska (1837.).',
+  'Mogu opisati strukturu: 3 činjenja, 28 skazanja.',
   'Znam alegorijsku shemu: Dubrava=Dubrovnik, Dubravka=sloboda, Miljenko=plemstvo, Grdan=bogati pučani.',
   'Mogu objasniti što je pastorala i zašto je Dubravka žanrovski hibrid (pastorala + melodrama + tragikomedija).',
-  'Razumijem koje stihove Gundulić koristi i za koga (osmerac=plemići, dvanaesterac=didaktični likovi, peterac=svečano).',
+  'Mogu prepoznati dvanaesterac i osmerac te objasniti njihov učinak u prizoru.',
   'Znam što je „deus ex machina" i mogu pokazati gdje se pojavljuje u Dubravki (čudo boga Lera u III. činjenju).',
   'Mogu analizirati završnu himnu slobodi („O lijepa, o draga, o slatka slobodo...") — stilska sredstva i značenje.',
   'Razumijem kontekst: hrv. barok 17. st., Dubrovačka Republika, uzori (Tasso, Guarini, Sannazzaro).',
@@ -3045,11 +2970,11 @@ const CP_ITEMS=[
 ];
 
 const DIAG0_Q=[
-  {q:'U kojoj godini je izvedena Dubravka?',o:['1501.','1568.','1628.','1701.'],t:2},
-  {q:'Tko je autor Dubravke?',o:['Marko Marulić','Ivan Gundulić','Marin Držić','Petar Zoranić'],t:1},
-  {q:'Što simbolizira Dubrava (mjesto radnje)?',o:['Hrvatska u cjelini','Dubrovačka Republika','Split','Mitsko pogansko doba'],t:1},
-  {q:'Koji je žanr Dubravke?',o:['Ep','Pastorala','Tragedija','Roman'],t:1},
-  {q:'Koji lik simbolizira bogatu pučansku klasu koja prijeti Dubrovniku?',o:['Miljenko','Grdan','Ljubdrag','Radmio'],t:1}
+  {q:'U kojoj godini je izvedena Dubravka?',o:['1501.','1568.','1628.','1701.'],t:2,e:'Prva poznata izvedba u Dubrovniku vezana je uz 1628. godinu, u razdoblju hrvatskoga baroka.'},
+  {q:'Tko je autor Dubravke?',o:['Marko Marulić','Ivan Gundulić','Marin Držić','Petar Zoranić'],t:1,e:'Gundulić je napisao i ep Osman. S pastoralom Dubravkom povezuje ga i motiv slobode Dubrovnika.'},
+  {q:'Što simbolizira Dubrava (mjesto radnje)?',o:['Hrvatska u cjelini','Dubrovačka Republika','Split','Mitsko pogansko doba'],t:1,e:'Pastirski svijet Dubrave upućuje na Dubrovnik. Proslava slobode u drami ističe vrijednost političke samostalnosti Republike.'},
+  {q:'Koji je žanr Dubravke?',o:['Ep','Pastorala','Tragedija','Roman'],t:1,e:'Pastiri i pastirice u idealiziranu krajoliku te ljubav Miljenka i Dubravke obilježja su pastorale.'},
+  {q:'Tko podmićuje suce kako bi dobio Dubravku?',o:['Miljenko','Grdan','Ljubdrag','Radmio'],t:1,e:'Grdan podmićuje suce kako bi dobio Dubravku. Tako novcem pokušava steći pravo koje mu po običaju ne pripada.'}
 ]
 
 /* ═══════════════════════════════════
@@ -3169,55 +3094,7 @@ function togScene(card){
 /* ═══════════════════════════════════
    DIAG0
 ═══════════════════════════════════ */
-let d0idx=0,d0score=0;
-function diag0Skip(){
-  document.getElementById('diag0').dataset.state='dismissed';
-}
-function diag0Start(){
-  d0idx=0;d0score=0;
-  document.getElementById('diag0').dataset.state='quiz';
-  d0Show();
-}
-function d0Show(){
-  if(d0idx>=DIAG0_Q.length){diag0End();return;}
-  const q=DIAG0_Q[d0idx];
-  document.getElementById('d0fill').style.width=((d0idx/DIAG0_Q.length)*100)+'%';
-  document.getElementById('d0num').textContent=\`Pitanje \${d0idx+1} / \${DIAG0_Q.length}\`;
-  document.getElementById('d0text').textContent=q.q;
-  const opts=document.getElementById('d0opts');
-  opts.innerHTML='';
-  q.o.forEach((o,i)=>{
-    const btn=document.createElement('button');
-    btn.className='diag-opt';btn.textContent=o;
-    btn.onclick=()=>{
-      opts.querySelectorAll('.diag-opt').forEach(b=>b.onclick=null);
-      if(i===q.t){btn.classList.add('correct');d0score++;}
-      else{btn.classList.add('wrong');opts.querySelectorAll('.diag-opt')[q.t].classList.add('correct');}
-      setTimeout(()=>{d0idx++;d0Show();},900);
-    };
-    opts.appendChild(btn);
-  });
-}
-function diag0End(){
-  document.getElementById('diag0').dataset.state='result';
-  const pct=Math.round(d0score/DIAG0_Q.length*100);
-  let msg='', btnTxt='', btnTab=1;
-  if(pct>=80){
-    msg='<strong>Odlično!</strong> Osnove H12 imaš savladane. Preporučujem Esej alat — tamo su gotove teze za eseje o Petrarci i Calderónu.';
-    btnTxt='✍ Esej alat →'; btnTab=2;
-  } else if(pct>=60){
-    msg='<strong>Dobro!</strong> Nekoliko rupa postoji — provjeri Dubravka: 3 činjenja za detalje o svakom činjenju i alegorijskoj shemi.';
-    btnTxt='📖 Dubravka: 3 činjenja →'; btnTab=1;
-  } else {
-    msg='<strong>Kreni od osnova.</strong> Preporučujem: Teorija (Sec 01-07) + Pojmovnik (Tab 4). Alegorijska shema i dvanaesterac su ključni — zapis ih napamet.';
-    btnTxt='📖 Teorija →'; btnTab=0;
-  }
-  document.getElementById('d0rtitle').textContent=\`\${d0score} / \${DIAG0_Q.length} — \${pct}%\`;
-  document.getElementById('d0rdesc').innerHTML=msg;
-  const btn=document.getElementById('d0rbtn');
-  if(btn){btn.textContent=btnTxt;btn.onclick=()=>sw(btnTab);}
-}
-function diag0Reset(){document.getElementById('diag0').dataset.state='intro';}
+
 
 /* ═══════════════════════════════════
    CITATNIK
@@ -3340,12 +3217,14 @@ function scannerGo(){
   if(/divjak|gorštak|vuk\\b/.test(tl)) likovi.push('Satiri');
   if(/ribar/.test(tl)) likovi.push('Ribar iz Dalmacije');
   
-  // Detekcija činjenja (po ključnim motivima)
+  // Smjesti prepoznatljive ulomke prema izrazima iz izvornika.
   let cinjenje = '';
-  if(/radmio|svetkov|blagdan|vlah|najava|objav.{1,3}se/.test(tl)) cinjenje = 'I. činjenje (ekspozicija)';
-  else if(/zlato|mito|potkup|ogrč|žalos|zaman/.test(tl)) cinjenje = 'II. činjenje (zaplet)';
-  else if(/lero|čudo|trešnj|gromnj|hram|oganj|plam|ptic/.test(tl)) cinjenje = 'III. činjenje (rasplet)';
-  else if(/sloboda|o lijepa|slatka/.test(tl)) cinjenje = 'III. činjenje (završna himna)';
+  if(/o lijepa.{0,18}o draga|uresu jedini|čistoj ljepoti/.test(tl)) cinjenje = 'III.9 (himna slobodi)';
+  else if(/tamna mita|zlatu još robuje|proklet i oni|zakon sili/.test(tl)) cinjenje = 'III.3 (Ljubdrag o mitu)';
+  else if(/plam potamni|stup lerov|miljenkovo|gromnja umuknu/.test(tl)) cinjenje = 'III.6 (Glasnikov izvještaj o čudu)';
+  else if(/objavi.{0,4}danice|žuđena danice/.test(tl)) cinjenje = 'I.1 (zaziv Danice)';
+  else if(/vlada se po sebi|gospostva tuđega/.test(tl)) cinjenje = 'I.2 (razgovor Radmija i Ribara)';
+  else if(/dubravko gizdava|od gorskijeh dubrava/.test(tl)) cinjenje = 'II.5 (Miljenkov govor uz Pelinku)';
   
   // Detekcija stilskih sredstava
   const stila = [];
@@ -3364,22 +3243,18 @@ function scannerGo(){
   if(/pastir|vil|satir/.test(tl)) aleg.push('Pastirski svijet → dubrovačko društvo');
   if(/lero|čudo|bog/.test(tl)) aleg.push('Božanska pravda → Republika pod Božjom zaštitom');
   
-  // Vjerojatni stih
-  const avgLen = txt.split(/[.!?\\n]/).filter(s=>s.trim()).map(s=>s.trim().split(/\\s+/).length).reduce((a,b)=>a+b,0) / Math.max(1, txt.split(/[.!?\\n]/).filter(s=>s.trim()).length);
-  let stih = '';
-  if(/o\\s+lijepa|slatka\\s+slobodo|dar\\s+u\\s+kom/i.test(tl)) stih = 'Dvanaesterac (završna himna) — svečani';
-  else if(avgLen < 4) stih = 'Kraći stih (peterac?)';
-  else if(avgLen < 6) stih = 'Osmerac — lirski, plemićki sloj';
-  else stih = 'Dvanaesterac (6+6) — didaktični / narativni';
-  
+  // Stih utvrdi samo za prepoznati ulomak.
+  const mjera = {'I.2': 'dvostruko rimovani dvanaesterci', 'II.5': 'dvanaesterci (početak Miljenkova govora)', 'III.3': 'osmerci', 'III.6': 'u prepoznatom izvještaju o čudu osmerci', 'III.9': 'himna u dvostruko rimovanim dvanaestercima'};
+  const stih = mjera[cinjenje.split(' ')[0]] || '';
+
   // Render
   let h = '<div class="box-int" style="margin-top:10px"><div class="box-int-lbl">📊 Rezultat analize</div><div class="box-int-txt">';
   
-  h += '<p><b>📏 Vjerojatni stih:</b> ' + (stih || 'Nedovoljno za procjenu') + '</p>';
+  h += '<p><b>📏 Stih:</b> ' + (stih || 'Usporedi broj slogova i rimu u izvornom prijelomu stihova.') + '</p>';
   
-  h += '<p><b>🎭 Likovi u ulomku:</b> ' + (likovi.length ? likovi.join(', ') : '<em>Nisu eksplicitno imenovani — provjeri kontekst</em>') + '</p>';
+  h += '<p><b>🎭 Prepoznata imena i likovi:</b> ' + (likovi.length ? likovi.join(', ') : '<em>Provjeri govornika u izvorniku.</em>') + '</p>';
   
-  h += '<p><b>🎬 Vjerojatno činjenje:</b> ' + (cinjenje || '<em>Nedovoljno signala — provjeri kontekst</em>') + '</p>';
+  h += '<p><b>🎬 Prepoznato skazanje:</b> ' + (cinjenje || '<em>Nedovoljno signala — provjeri kontekst</em>') + '</p>';
   
   h += '<p><b>✒ Stilska sredstva:</b> ' + (stila.length ? stila.join(', ') : '<em>Nisu prepoznata bazična sredstva</em>') + '</p>';
   
@@ -3729,8 +3604,8 @@ const MATCH_DATA={
   easy:[
     {a:'Miljenko',b:'Najljepši pastir (plemstvo)'},
     {a:'Dubravka',b:'Najljepša pastirica (sloboda)'},
-    {a:'Grdan',b:'Bogati ružni starac'},
-    {a:'Bog Lero',b:'Bog ljubavi u Dubravi'},
+    {a:'Grdan',b:'Bogati i ružni suparnik bez replike'},
+    {a:'Bog Lero',b:'Božanstvo čije se znamenje spominje u Glasnikovu izvještaju'},
   ],
   // MEDIUM — Stilska sredstva → primjeri iz Dubravke
   medium:[
@@ -3746,11 +3621,11 @@ const MATCH_DATA={
     {a:'Tasso, Aminta (1573.)',b:'Talijanski uzor — pastirska igra'},
     {a:'Guarini, Il pastor fido',b:'Talijanski uzor — pastirska tragikomedija'},
     {a:'Sannazzaro, Arcadia',b:'Talijanski uzor — rodonačelnica pastoralne tradicije'},
-    {a:'Svetkovina sv. Vlaha',b:'Dan slobode Dubrovnika (3. veljače)'},
+    {a:'Svetkovina slobode',b:'Godišnji običaj mitske Dubrave'},
     {a:'Hoćimska bitka (1621.)',b:'Pobjeda Poljaka — inspiracija za Gundulićev Osman'},
     {a:'Sultan Osman II. (1622.)',b:'Ubijen u pobuni — povod Osmanu'},
     {a:'Suze sina razmetnoga (1622.)',b:'Gundulićeva religiozna poema'},
-    {a:'Niko Sorkočević',b:'Gundulićeva supruga — povod Dubravke'},
+    {a:'1837.',b:'Prvi tisak Dubravke'},
   ],
 };
 
@@ -3847,10 +3722,10 @@ const FC_DATA=[
   {t:'Alegorija',d:'Dvostruka razina čitanja. Dubrava = Dubrovnik, Dubravka = sloboda.',kat:'aleg'},
   {t:'Dubrava',d:'Mjesto radnje — alegorijski Dubrovačka Republika.',kat:'aleg'},
   {t:'Miljenko',d:'Glavni pastir. Alegorija: dubrovačko plemstvo (vlastela).',kat:'aleg'},
-  {t:'Grdan',d:'Bogati ružni starac. Alegorija: bogati pučani koji žele vlast.',kat:'aleg'},
-  {t:'Bog Lero',d:'Bog ljubavi koji čudom spašava Dubravku. Alegorija: božanska pravda.',kat:'aleg'},
+  {t:'Grdan',d:'Bogati i ružni Miljenkov suparnik bez replike. U alegoriji predstavlja bogate pučane koji žele vlast.',kat:'aleg'},
+  {t:'Bog Lero',d:'Božanstvo čije se znamenje u III.6 tumači kao potvrda Miljenkova izbora.',kat:'aleg'},
   {t:'Apostrofa',d:'Oslovljavanje apstraktnog pojma kao bića. „O lijepa, o draga, o slatka slobodo"',kat:'stil'},
-  {t:'Anafora',d:'Ponavljanje iste riječi na početku stihova. „O lijepa, O draga, O slatka"',kat:'stil'},
+  {t:'Anafora',d:'Ponavljanje riječi na počecima uzastopnih jedinica. U prvome stihu himne tri sintagme počinju s „o”.',kat:'stil'},
   {t:'Hiperbola',d:'Namjerno pretjerivanje. „Sva srebra, sva zlata... ne mogu bit plata"',kat:'stil'},
   {t:'Antiteza',d:'Suprotstavljanje: Miljenko (ljepota) vs. Grdan (ružnoća + zlato).',kat:'stil'},
   {t:'Dvostruko rim. dvanaesterac',d:'Stih 12 slogova (6+6) s parnom rimom. Viši stil, dijalozi u Dubravki.',kat:'stih'},
@@ -4048,9 +3923,9 @@ function fcNav(dir){
    SELFCHECK (Samoprocjena Tab 0)
 ═══════════════════════════════════ */
 const SC_QS = [
-  {q: 'Znam godinu izvedbe Dubravke i povod nastanka (1628., svadba Gundulića).', k: 'kontekst'},
+  {q: 'Znam godinu izvedbe Dubravke (1628.) i prvoga tiska (1837.).', k: 'kontekst'},
   {q: 'Mogu objasniti alegoriju: Dubrava=Dubrovnik, Dubravka=sloboda, Miljenko=plemstvo, Grdan=bogati pučani.', k: 'alegorija'},
-  {q: 'Znam strukturu djela: 3 činjenja, 28 skazanja, 1696 stihova.', k: 'struktura'},
+  {q: 'Znam strukturu djela: 3 činjenja, 28 skazanja.', k: 'struktura'},
   {q: 'Mogu nabrojati glavne likove (Miljenko, Dubravka, Grdan, bog Lero, satiri Divjak/Gorštak/Vuk).', k: 'likovi'},
   {q: 'Razumijem zašto je Dubravka žanrovski hibrid (pastorala + melodrama + pastirska igra).', k: 'žanr'}
 ];
@@ -4101,7 +3976,7 @@ const CL_ITEMS = [
   'Korišten barem jedan književnoteorijski pojam (pastorala, činjenje, deus ex machina, alegorija, apostrofa...).',
   'Spomenut žanrovski kontekst: pastirska igra + melodrama + tragikomedija.',
   'Zaključak sintetizira, ne ponavlja uvod i ne uvodi nove teme.',
-  'Minimalno 440 riječi (~5 rečenica/odlomak × 4 odlomka = ~440).',
+  'Planiram najmanje 440 riječi i provjeravam broj riječi prije predaje.',
   'Citirana je barem jedna ključna riječ/stih iz Dubravke (npr. „O lijepa, o draga, o slatka slobodo").',
   'Čitljiv rukopis — ako ne, napiši tiskano ali čitko.',
 ];
@@ -4180,31 +4055,31 @@ const CIT_DATA2 = [
    text:'uzroče istini od naše sve slave, uresu jedini od ove Dubrave!',
    meta:'— Gundulić, <em>Dubravka</em>, nastavak himne · Direktna veza: sloboda = identitet Dubrave/Dubrovnika'},
   {cat:'himna',napamet:true,
-   text:'Sva srebra, sva zlata, svi ljudski životi ne mogu bit plata tvojoj čistoj ljepoti!',
+   text:'Sva srebra, sva zlata, svi ljudcki životi ne mogu bit plata tvoj čistoj ljepoti!',
    meta:'— Gundulić, <em>Dubravka</em>, himna slobodi · Hiperbola · Sloboda kao neprocjenjiva vrijednost'},
   {cat:'himna',
    text:'Dubrava sama ova vlada se po sebi.',
    meta:'— Gundulić, <em>Dubravka</em> · Dubrava (=Dubrovnik) kao samostalna republika · Alegorijska politička teza'},
   {cat:'himna',
-   text:'Žuđena Danice, objav\\u2019 se, objavi!',
-   meta:'— Gundulić, <em>Dubravka</em>, početak I. činjenja · Zora slobode — simbol novog dana'},
+   text:'Žuđena Danice, objav’ se, objavi!',
+   meta:'— Radmio, I.1 · Zaziv Danice'},
   {cat:'himna',
    text:'Objavi, Danice, drag pogled objavi!',
-   meta:'— Gundulić, <em>Dubravka</em> · Ponavljanje apostrofe · Lirski uvod u pastoralu'},
+   meta:'— Radmio, I.1 · Ponovljeni zaziv Danice'},
   {cat:'himna',
-   text:'Dubrava ova plemenita.',
-   meta:'— Gundulić, <em>Dubravka</em> · Epitet „plemenita" — aristokratski karakter Dubrave'},
+   text:'u koj niče i uzrasti / Dubrava ova plemenita.',
+   meta:'— Radmio, I.1 · Dubrava raste u slobodi'},
   {cat:'himna',
    text:'Pastijera po lugu ne straši na blag dan!',
-   meta:'— Gundulić, <em>Dubravka</em> · Idilična slika mira na dan svetkovine — kontrast s prijetnjama'},
+   meta:'— Divjak Gorštaku, I.7 · Komična prepirka o izgledu'},
 
   // === SUKOB MILJENKO / GRDAN (7 citata) ===
   {cat:'sukob',napamet:true,
-   text:'Miljenko je imô mili steć Dubravku cić lipote, nu se ukloni zakon sili: grd ju pastir zlatom ote.',
-   meta:'— Gundulić, <em>Dubravka</em>, II. činjenje · Ljubdrag objašnjava nepravdu · Antiteza ljepota/zlato'},
+   text:'Miljenko je imo mili steć Dubravku cić lipote, nu se ukloni zakon sili: grd ju pastir zlatom ote.',
+   meta:'— Ljubdrag, III.3 · Nepravda pri izboru · Antiteza ljepote i zlata'},
   {cat:'sukob',napamet:true,
    text:'Ali se je ockvrnila svetkovina plemenita: najljepša je dana vila najgrđemu s tamna mita.',
-   meta:'— Gundulić, <em>Dubravka</em>, Ljubdragov monolog · „Tamno mito" = potkupljivanje · Sramota svetkovine'},
+   meta:'— Ljubdrag, III.3 · Mito onečišćuje svetkovinu'},
   {cat:'sukob',
    text:'Blažen pastir slavni od Ide ki zaslijepljen ne bi od zlata neg po čistoj pravdi otide da \\u2019e ljeposti ljepos plata.',
    meta:'— Gundulić, <em>Dubravka</em> · Aluzija na Parisov sud — pozitivna paralela · Čista pravda vs. zlato'},
@@ -4224,30 +4099,30 @@ const CIT_DATA2 = [
   // === BOG LERO / ČUDO (6 citata) ===
   {cat:'lero',napamet:true,
    text:'Ali na ognju plam potamni, pod nami se tle ustrese, crkva od groma bukom zamni, a stup Lerov znojaše se.',
-   meta:'— Gundulić, <em>Dubravka</em>, III. činjenje · Čudo u hramu · Deus ex machina'},
+   meta:'— Glasnik Radmile, III.6 · Izvještaj o čudu u Lerovoj crkvi'},
   {cat:'lero',napamet:true,
    text:'Na došastje Miljenkovo prista trešnja, gromnja umuknu, prosvjetljen\\u2019je oganj novo uze i u čis plamen buknu.',
-   meta:'— Gundulić, <em>Dubravka</em>, III. činjenje · Miljenkov ulazak = božanski znak · Pravda potvrđena'},
+   meta:'— Glasnik Radmile, III.6 · Prepričava Miljenkov ulazak i prestanak trešnje'},
   {cat:'lero',
    text:'„Hoja, Lero, Dolerije!" vapijaše vas puk ini.',
-   meta:'— Gundulić, <em>Dubravka</em>, III. činjenje · Obredni zaziv boga Lera · Pučko mnoštvo u hramu'},
+   meta:'— Glasnik Radmile, III.6 · Prenosi zaziv Hoji, Leru i Doleriji koji izgovara puk'},
   {cat:'lero',
    text:'Bog razvedri Lero sliku i, da vidi mladi i stari, nje lijepu ljubovniku u obraz jedan zrak udari.',
-   meta:'— Gundulić, <em>Dubravka</em>, III. činjenje · Božanska zraka potvrđuje Miljenka · Vizualni simbol pravde'},
+   meta:'— Glasnik Radmile, III.6 · Zraka svjetlosti na Miljenkovu licu'},
   {cat:'lero',
    text:'Svak to uze za zlamen\\u2019je da vlas višnja to učini, da Miljenko sadružen je lijepoj Dubravci, a ne ini.',
-   meta:'— Gundulić, <em>Dubravka</em> · „Vlas višnja" = božanska volja · Zajednica priznaje čudo'},
+   meta:'— Glasnik Radmile, III.6 · Kako puk tumači znamenje'},
   {cat:'lero',
    text:'Poznam i to, rijet je trijebi, vrh vladanja svijeh na svitu da vladalac višnji s nebi ima pomnju posobitu.',
-   meta:'— Gundulić, <em>Dubravka</em>, zaključne refleksije · Bog bdije nad vlašću · Teološko-politička poruka'},
+   meta:'— Ljubdrag, III.6 · Tumači smisao Glasnikova izvještaja'},
 
   // === DRUŠTVENA KRITIKA (7 citata) ===
   {cat:'drustvo',napamet:true,
    text:'Proklet i oni tko najprije za izet zlato, zemlju izdube, kad cić zlata najvrednije običaji se u nas gube!',
-   meta:'— Gundulić, <em>Dubravka</em>, Ljubdragov monolog · Kritika pohlepe · „Običaji se gube" = kraj tradicije'},
+   meta:'— Ljubdrag, III.3 · Kritika moći zlata'},
   {cat:'drustvo',
    text:'Cić zlata najvrednije običaji se u nas gube!',
-   meta:'— Gundulić, <em>Dubravka</em> · Krača verzija Ljubdrageve kritike · Za esej o tradiciji vs. pohlepi'},
+   meta:'— Ljubdrag, III.3 · Završetak kletve o razornoj moći zlata'},
   {cat:'drustvo',
    text:'I Miljenko ču sa mnome tko mu ugrabi vjerenicu, i od muke svenu u licu i zamuknu mramorkome.',
    meta:'— Gundulić, <em>Dubravka</em> · Ljubdrag o Miljenkovoj reakciji · Slika očaja mlade plemenitosti'},
@@ -4258,7 +4133,7 @@ const CIT_DATA2 = [
    text:'Razmišljajuć na što sada zločestvo nas vodi mnogo.',
    meta:'— Gundulić, <em>Dubravka</em>, Ljubdragov monolog · „Zločestvo" = društveno zlo · Opća moralna kriza'},
   {cat:'drustvo',
-   text:'Dubrava je Dubrovnik, Miljenko vlastela, Grdan bogato građanstvo koje se žele domoći plemstva ženidbom.',
+   text:'Tumačenje. Dubrava upućuje na Dubrovnik, Miljenko na vlastelu, a Grdan na bogato građanstvo koje ženidbom želi doći do vlasti.',
    meta:'— Stručna interpretacija alegorije · NAPOMENA: za esej, uvijek spomeni alegorijsku razinu'},
   {cat:'drustvo',
    text:'Gundulić kritizira pokušaje bogatog građanstva da ženidbom s plemkinjama stekne političku vlast.',
@@ -4287,9 +4162,9 @@ const CIT_DATA2 = [
    meta:'— Sažetak Ribarove funkcije · Kontrast: Mletačka Dalmacija vs. slobodni Dubrovnik'},
   {cat:'ribar',
    text:'Ribarov monolog uvodi stvarnu povijesnu situaciju u pastoralnu idilu — Dubrovnik kao utočište.',
-   meta:'— Esejska sinteza · Za argument o Ribaru kao realnom elementu'},
+   meta:'— I.2 · Ribarov susret s Radmiom'},
   {cat:'ribar',
-   text:'Slobodan Dubrovnik u kontrastu je s neslobodnom Dalmacijom pod Mlecima.',
+   text:'Tumačenje. Nesloboda Ribarova primorja ističe slobodu i samoupravu Dubrave.',
    meta:'— Ključna antiteza u Dubravki · Za esej: realni politički kontekst 17. st.'},
   {cat:'ribar',
    text:'Tursko vrhovništvo bilo je samo formalno uz cijenu plaćanja danka.',
@@ -4297,14 +4172,14 @@ const CIT_DATA2 = [
 
   // === JEZIK / STIH / FORMA (3 citata) ===
   {cat:'forma',
-   text:'Dubravka je pisana petercima, osmercima i dvostruko rimovanim dvanaestercima — različiti stihovi za različite likove.',
-   meta:'— Formalna činjenica · Stilska hijerarhija po socijalnom sloju'},
+   text:'Dubravka je polimetrična. U njoj se izmjenjuju peterci, osmerci i dvostruko rimovani dvanaesterci.',
+   meta:'— Stih i forma · Usporedi konkretne govorne i zborske dionice'},
   {cat:'forma',
    text:'Dubravka započinje i završava stihovima o slobodi — kompozicijski okvir cijelog djela.',
    meta:'— Strukturalno obilježje · Sloboda kao alpha i omega djela'},
   {cat:'forma',
-   text:'Gundulić koristi in medias res — Radmio u I. činjenju najavljuje događaje bez prethodnog uvoda.',
-   meta:'— Epska tehnika preuzeta u dramu · Tipično barokno'},
+   text:'Otvaranje uz zaziv Danice predstavlja vrijeme i običaj svetkovine u Dubravi.',
+   meta:'— I.1 · Početak pastirske igre'},
 ];
 
 let cit2Active = 'all';
@@ -4347,7 +4222,7 @@ function buildCitHTML(c, i){
         <div class="fq-text">\${c.text}</div>
         <div class="fq-meta">\${c.meta}</div>
       </div>
-      <button type="button" class="fq-copy" onclick="fqCopy(this,'\${safe(c.text)} — \${safe(c.meta.replace(/<[^>]+>/g,''))}')">⎘</button>
+      <button type="button" class="fq-copy" aria-label="Kopiraj zapis" onclick="fqCopy(this,'\${safe(c.text)} — \${safe(c.meta.replace(/<[^>]+>/g,''))}')">⎘</button>
     </div>\`;
 }
 
@@ -4365,16 +4240,16 @@ renderCit2();
 ═══════════════════════════════════ */
 const POJM_DATA2 = [
   // === STIH / FORMA (10 pojmova) ===
-  {kat:'stih',term:'Osmerac',def:'Stih od <strong>8 slogova</strong> s cezurom iza 4. sloga (4+4). U Dubravki koriste ga viši likovi (Miljenko, Dubravka, vile). Simetričan, lirski, melodičan.'},
+  {kat:'stih',term:'Osmerac',def:'Stih od <strong>8 slogova</strong>. Simetrični osmerac ima cezuru nakon četvrtoga sloga. U Dubravki osmerce rabe likovi različitih registara, među njima Ljubdrag i Divjak.'},
   {kat:'stih',term:'Dvostruko rimovani dvanaesterac',def:'Stih od <strong>12 slogova</strong>, cezura 6+6, dvostruke rime (AA BB). Dubravka njime počinje i završava. Viša stilska forma za dijaloge i svečane trenutke.'},
   {kat:'stih',term:'Peterac',def:'Stih od <strong>5 slogova</strong>. U Dubravki se pojavljuje u himnama, zborskim dionicama, svečanim momentima. Energičan, ritmičan, pogodan za uzvike.'},
-  {kat:'stih',term:'Cezura',def:'Obvezatna pauza unutar stiha. U Dubravkinim dvanaestercima: iza 6. sloga. U osmercima: iza 4. sloga. <em>„O lijepa, o draga | o slatka slobodo"</em>.'},
+  {kat:'stih',term:'Cezura',def:'Stalan usjek u određenom stihovnom obliku. U dvostruko rimovanom dvanaestercu slijedi nakon šestoga sloga. U simetričnom osmercu slijedi nakon četvrtoga. Primjer dvanaesterca je <em>„O lijepa, o draga | o slatka slobodo”</em>.'},
   {kat:'stih',term:'Metrička raznolikost',def:'Korištenje različitih stihova u istom djelu. Dubravka miješa peterce, osmerce i dvanaesterce — obilježje zrelog baroka i Gundulićeve stilske vještine.'},
   {kat:'stih',term:'Rima',def:'U Dubravki: parna (AABB) kod dvanaesteraca, katren (ABAB) kod osmeraca. Rima pojačava ritam i pamtljivost — ključno za izvedbu.'},
   {kat:'stih',term:'Strofa',def:'Grupa stihova povezanih tematski i ritmički. U Dubravki najčešći katren (4 stiha). Dvanaesterci često stoje samostalno u rimovanim dvostihovima.'},
   {kat:'stih',term:'Kompozicijski okvir',def:'Djelo otvara i zatvara isti motiv — u Dubravki: <strong>stihovi o slobodi</strong>. Struktura daje djelu simetriju i naglašava temu.'},
-  {kat:'stih',term:'Stilska hijerarhija',def:'Gundulić koristi <strong>3 stila</strong>: visoki (osmerac, kićeni jezik — plemstvo), srednji (dvanaesterac, razgovorni — starci), niski (pučki — satiri). Jezik odražava socijalnu klasu.'},
-  {kat:'stih',term:'Polustih (hemistih)',def:'Polovica stiha odvojena cezurom. U dvanaestercu: 2 hemistiha po 6 slogova. U osmercu: 2 po 4 sloga. Osnova rasporeda značenja.'},
+  {kat:'stih',term:'Stilski registri',def:'U Dubravki se izmjenjuju svečani, ljubavni, kritički i komični govor. Metrika nije stalno vezana uz isti registar ili skupinu likova.'},
+  {kat:'stih',term:'Polustih (hemistih)',def:'Polovica simetričnoga stiha odvojena cezurom. Dvostruko rimovani dvanaesterac dijeli se na dva polustiha po šest slogova, a simetrični osmerac na dva po četiri.'},
 
   // === DRAMA / PASTORALA (10 pojmova) ===
   {kat:'drama',term:'Pastorala',def:'<strong>Dramski/književni oblik</strong> o idiličnom životu pastira u prirodi. Europska tradicija iz 16. st. (Italija). Dubravka je primjer <em>alegorijske pastorale</em>.'},
@@ -4384,20 +4259,20 @@ const POJM_DATA2 = [
   {kat:'drama',term:'Melodrama',def:'Scenski oblik koji kombinira tekst i glazbu. U Dubravki: pjevne dionice, zborski dijelovi, himne. Gundulić spaja pastoralu s melodramom.'},
   {kat:'drama',term:'Tragikomedija',def:'Žanr koji kombinira tragične i komične elemente, s <strong>sretnim raspletom</strong>. Dubravka često se klasificira kao tragikomedija (prijetnja tragedijom, komičan kraj).'},
   {kat:'drama',term:'Dramski sukob',def:'Napetost između likova/vrijednosti koja pokreće radnju. Glavni sukob Dubravke: <strong>Miljenko vs. Grdan</strong> za ruku Dubravke.'},
-  {kat:'drama',term:'Deus ex machina',def:'„Bog iz stroja" — iznenadna božanska intervencija koja riješi sukob. U Dubravki: <strong>bog Lero čudom</strong> sprječava vjenčanje Grdana (III. činjenje).'},
-  {kat:'drama',term:'In medias res',def:'Početak djela „usred radnje". Dubravka počinje Radmijevim monologom koji najavljuje svetkovinu — bez prethodnog uvoda u likove.'},
-  {kat:'drama',term:'Kor',def:'Zborska dionica — više likova izgovara zajedno. U Dubravki: završna himna slobodi izvodi se kao zbor svih likova. Antička tradicija.'},
+  {kat:'drama',term:'Deus ex machina',def:'Iznenadna viša intervencija koja preokreće sukob. U III.6 Glasnik pripovijeda o znamenju koje puk tumači kao potvrdu Miljenkova izbora.'},
+  {kat:'drama',term:'Ekspozicija',def:'Početni dio drame uvodi situaciju, likove i prostor. U Dubravki Radmio i skup zazivaju Danicu, a Radmio zatim najavljuje svetkovinu.'},
+  {kat:'drama',term:'Kor',def:'Zborska dionica. U III.9 Redovnik uzima riječ i poziva zajednicu na pjev, a Skup ponavlja refren i pjeva završnu himnu.'},
 
   // === STILSKA SREDSTVA (12 pojmova) ===
   {kat:'stil',term:'Apostrofa',def:'Oslovljavanje odsutne osobe, apstraktnog pojma ili stvari. <strong>Najvažniji primjer:</strong> <em>„O lijepa, o draga, o slatka slobodo"</em> — apostrofa slobode.'},
-  {kat:'stil',term:'Anafora',def:'Ponavljanje iste riječi na početku stihova/rečenica. U Dubravki: <em>„O lijepa, O draga, O slatka"</em> — anafora „O" za svečani ton.'},
+  {kat:'stil',term:'Anafora',def:'Ponavljanje iste riječi na počecima uzastopnih rečenica, njihovih dijelova, stihova ili strofa. U stihu <em>„O lijepa, o draga, o slatka slobodo”</em> riječ „o” otvara tri sintagme.'},
   {kat:'stil',term:'Epitet',def:'Pridjev koji opisuje emotivnu/estetsku vrijednost pojma. <em>„lijepa, draga, slatka"</em> (sloboda), <em>„blažen pastir"</em>, <em>„plemenita svetkovina"</em>.'},
-  {kat:'stil',term:'Hiperbola',def:'Namjerno pretjerivanje. <em>„Sva srebra, sva zlata, svi ljudski životi ne mogu bit plata..."</em> — hiperbola o slobodi kao nemjerljivoj vrijednosti.'},
-  {kat:'stil',term:'Antiteza',def:'Suprotstavljanje: ljepota vs. zlato, Miljenko vs. Grdan, sloboda vs. pohlepa. <em>„Najljepša je dana vila najgrđemu"</em> — antiteza u jednom stihu.'},
-  {kat:'stil',term:'Personifikacija',def:'Apstraktni pojam ili predmet kao lik/subjekt. <strong>Bog Lero</strong> kao aktivni lik u drami — personifikacija božanske pravde.'},
+  {kat:'stil',term:'Hiperbola',def:'Pretjerivanje radi naglašavanja. U himni ni sve srebro, ni zlato, ni ljudski životi ne mogu platiti ljepotu slobode.'},
+  {kat:'stil',term:'Antiteza',def:'Suprotstavljanje. Ljubdrag u III.3 sučeljava najljepšu vilu i najgrđega pastira kojemu je pripala zbog mita.'},
+  {kat:'stil',term:'Personifikacija',def:'Apstraktan pojam dobiva osobine bića. U III.9 Redovnik oslovljava slobodu kao božicu i prinosi joj dar.'},
   {kat:'stil',term:'Metafora',def:'Prenošenje značenja („sloboda je dar"). <em>„dar u kom sva blaga"</em> — metafora slobode kao darovanog bogatstva.'},
   {kat:'stil',term:'Kletva',def:'Direktno proklinjanje negativca u tekstu. U Dubravki: <em>„A oni proklet..."</em> i <em>„Proklet i oni..."</em> — Ljubdrag proklinje pohlepu.'},
-  {kat:'stil',term:'Retoričko pitanje',def:'Pitanje bez očekivanog odgovora, koristi se za emfazu. <em>„Ke ufan\\u2019je veće ostaje nami, o verni ljubovnici?"</em> — Miljenkova očaj.'},
+  {kat:'stil',term:'Retoričko pitanje',def:'Pitanje koje pojačava iskaz bez očekivanja odgovora. Miljenko u III.4 pita kakva nada preostaje vjernim zaljubljenicima.'},
   {kat:'stil',term:'Simbol',def:'Predmet ili lik s prenesenim značenjem. <strong>Dubrava, Dubravka, bog Lero, zlato, hram</strong> — svaki simbol alegorije.'},
   {kat:'stil',term:'Nabrajanje',def:'Niz srodnih pojmova za stilski učinak. <em>„Ljubav, vjera, služba, lipos i običaji i zakoni, sve bi zaman"</em> — nabraja pobijene vrijednosti.'},
   {kat:'stil',term:'Invokacija',def:'Zazivanje božanstva/muze na početku djela. U Dubravki: <em>„Žuđena Danice, objav\\u2019 se, objavi!"</em> — zaziv zore kao prilog otvaranja.'},
@@ -4407,15 +4282,15 @@ const POJM_DATA2 = [
   {kat:'aleg',term:'Dubrava',def:'<strong>Mjesto radnje</strong> — mitski pastoralni prostor. <em>Alegorija:</em> Dubrovačka Republika (ili grad Dubrovnik).'},
   {kat:'aleg',term:'Dubravka',def:'<strong>Glavna pastirica</strong>, najljepša, obećana Miljenku. <em>Alegorija:</em> sloboda i vlast Dubrovnika. Ne djeluje aktivno — personifikacija.'},
   {kat:'aleg',term:'Miljenko',def:'<strong>Glavni pastir</strong>, najljepši, plemenit, nesiguran. <em>Alegorija:</em> dubrovačko plemstvo (vlastela), legitimni nositelj slobode.'},
-  {kat:'aleg',term:'Grdan',def:'<strong>Antagonist</strong> — star, ružan, bogat, potkupljiv. <em>Alegorija:</em> bogato dubrovačko građanstvo koje ženidbom želi do vlasti.'},
-  {kat:'aleg',term:'Bog Lero',def:'<strong>Bog ljubavi</strong> u Dubravi. Čudom sprječava Grdanovo vjenčanje s Dubravkom. <em>Alegorija:</em> božanska pravda koja čuva Dubrovnik.'},
+  {kat:'aleg',term:'Grdan',def:'Ružan i bogat Miljenkov suparnik bez govorne uloge. Ljubdrag u III.3 govori da je izabran zbog mita. U alegoriji predstavlja bogato građanstvo koje želi vlast.'},
+  {kat:'aleg',term:'Bog Lero',def:'Božanstvo zazivano uz Hoju i Doleriju. U Glasnikovu izvještaju (III.6) puk znamenje prihvaća kao potvrdu da Miljenko pripada Dubravki.'},
   {kat:'aleg',term:'Starac Ljubdrag',def:'Mudri starac, glas moralne tradicije. Kritizira nove dubrovačke običaje (pohlepa, lijenost, korupcija). Gundulićev autorski glas.'},
-  {kat:'aleg',term:'Radmio',def:'Pastir-pripovjedač, otvara djelo (in medias res). Najavljuje svetkovinu i radnju. <em>Funkcija:</em> narativni okvir.'},
-  {kat:'aleg',term:'Ljubmir',def:'Prijatelj Miljenka. Savjetuje ga i tješi u II. činjenju. <em>Funkcija:</em> mudri savjetnik.'},
-  {kat:'aleg',term:'Ribar iz Dalmacije',def:'Emigrant iz mletačke Dalmacije. Hvali slobodu Dubrave. <em>Alegorija:</em> ostali hrv. krajevi pod Turcima/Mlecima — Dubrovnik kao utočište.'},
+  {kat:'aleg',term:'Radmio',def:'Pastir koji u I.1 sa Skupom zaziva Danicu i predstavlja svetkovinu, a u I.2 razgovara s Ribarom.'},
+  {kat:'aleg',term:'Ljubmir',def:'Razgovara s Miljenkom u I.4 i s drugim pastirima o zakonima Dubrave u II.1.'},
+  {kat:'aleg',term:'Ribar iz Dalmacije',def:'U I.2 hvali slobodu i samoupravu Dubrave, a položaj svojega primorja opisuje kao tuđu vlast. Mletačka Dalmacija kontekst je čitanja.'},
   {kat:'aleg',term:'Satiri (Divjak, Gorštak, Vuk)',def:'Pohotni, pučki, komični likovi. <em>Alegorija:</em> ljudski poroci — taština, pohlepa, raskalaš. Satira novih dubrovačkih običaja.'},
-  {kat:'aleg',term:'Jeljenka',def:'Satirica, ljubi satira Divjaka. Komični lik koji govori o varanju vila.'},
-  {kat:'aleg',term:'Svetkovina sv. Vlaha',def:'Dan slobode Dubrovnika (3. veljače). Stvarni blagdan Republike koji se u djelu prikazuje. <em>Alegorija:</em> politički identitet Dubrovnika.'},
+  {kat:'aleg',term:'Jeljenka',def:'Satirica. U II.9 pojavljuje se preodjevena u pastira, a u III.5 razgovara s Divjakom.'},
+  {kat:'aleg',term:'Svetkovina slobode',def:'Izmišljena godišnja svetkovina mitske Dubrave. Po običaju se na taj dan združuju najljepši pastir i vila.'},
 
   // === BAROK / KONTEKST (12 pojmova) ===
   {kat:'barok',term:'Barok',def:'Europski kulturni pokret <strong>17. st.</strong>, između renesanse i klasicizma. Obilježja: patos, kontrast, pretjerivanje, religioznost, memento mori.'},
@@ -4429,17 +4304,17 @@ const POJM_DATA2 = [
   {kat:'barok',term:'Hoćimska bitka (1621.)',def:'Poljaci pobjeđuju Turke u bitci kod Hoćima. Inspiracija za Gundulićev ep <em>Osman</em>. Simbol kršćanskog trijumfa.'},
   {kat:'barok',term:'Sultan Osman II.',def:'Turski sultan, ubijen u pobuni janjičara 1622. Gundulićev ep <em>Osman</em> temelji se na ovom događaju.'},
   {kat:'barok',term:'Dubrovačka Republika',def:'Samostalna pomorska Republika (14.–19. st.), formalni turski tributar, stvarno neovisna. Centar hrv. baroka. Alegorijski = Dubrava.'},
-  {kat:'barok',term:'Sv. Vlaho',def:'<strong>Zaštitnik Dubrovnika</strong> (3. veljače). Njegova svetkovina u Dubravki je dan slobode. Realni politički simbol grada.'},
+  {kat:'barok',term:'Sv. Vlaho',def:'Zaštitnik Dubrovnika. Festu sv. Vlaha valja razlikovati od izmišljene svetkovine slobode u Dubravki.'},
 
   // === DJELO / STRUKTURA (8 pojmova) ===
-  {kat:'djelo',term:'Dubravka',def:'Pastirska alegorijska drama, <strong>izvedena 1628.</strong> u Dubrovniku. 3 činjenja, 28 skazanja, 1696 stihova. Napisana za Gundulićevu svadbu.'},
+  {kat:'djelo',term:'Dubravka',def:'Pastirska alegorijska drama, izvedena u Dubrovniku 1628. i prvi put tiskana 1837. Ima 3 činjenja i 28 skazanja.'},
   {kat:'djelo',term:'Osman',def:'Gundulićev <strong>viteško-junački ep</strong>, nedovršen. 20 pjevanja (14. i 15. izgubljeni, dopunio ih Mažuranić). Tema: Hoćimska bitka, pad sultana.'},
   {kat:'djelo',term:'Suze sina razmetnoga',def:'Gundulićeva <strong>religiozna poema</strong> (1622., Venecija). 3 „plača" (sagrješenje, spoznanje, skrušenje). Po biblijskoj paraboli.'},
   {kat:'djelo',term:'„Porod od tmine"',def:'Gundulićev <strong>autorski termin za rana djela</strong> — 10 drama i pjesama iz mladosti. Sam ih odbacuje kao nezrela.'},
-  {kat:'djelo',term:'3 činjenja Dubravke',def:'I. <strong>Ekspozicija</strong> (svetkovina, likovi, idila). II. <strong>Zaplet</strong> (Grdanova korupcija, Miljenkov strah). III. <strong>Kulminacija i rasplet</strong> (čudo boga Lera, himna slobodi).'},
-  {kat:'djelo',term:'Niko Sorkočević',def:'Gundulićeva <strong>supruga</strong> — za njezino vjenčanje 1628. napisana je Dubravka. S njom imao 3 sina.'},
-  {kat:'djelo',term:'Trostruki rod',def:'Dubravka objedinjuje <strong>dramu + epiku + liriku</strong>: dramska radnja, epsko pripovijedanje (in medias res), lirske pjesme (himne, monolozi).'},
-  {kat:'djelo',term:'Hram boga Lera',def:'Mjesto finalnog događaja u III. činjenju. Tu se odvija čudo — trešnja, grmljavina, kip se znoji. Simbolički hram pravde.'},
+  {kat:'djelo',term:'3 činjenja Dubravke',def:'I. Najava svetkovine, Ribar i ljubavni odnos. II. Zakoni Dubrave, ljubavna pohvala i prerušavanja. III. Vijest o mitu, izvještaj o čudu i završna himna.'},
+  {kat:'djelo',term:'Prvi tisak Dubravke',def:'Dubravka je prvi put tiskana 1837., nakon što je 1628. izvedena u Dubrovniku.'},
+  {kat:'djelo',term:'Dramske, pripovjedne i lirske dionice',def:'Dubravka je drama. Pripovjedne dionice prenose događaje izvan pozornice, a lirske obuhvaćaju zborne pjevove i himnu slobodi.'},
+  {kat:'djelo',term:'Lerova crkva',def:'Mjesto čuda o kojem izvješćuje Glasnik u III.6. S Miljenkovim ulaskom prestaju trešnja i grmljavina, a zajednica to tumači kao božansko znamenje.'},
 ];
 
 let pojm2Active = 'all';
@@ -4645,7 +4520,7 @@ function toggleSidebar(){var s=document.getElementById('sidebar'),o=document.get
  * 
  * 🚨 PRODUCTION TODO:
  * - Tier provjera mora ići preko Supabase (auth.uid() → user_subscriptions tablica)
- * - Trenutno mock kroz localStorage 'mt.pro_mode' = 'free' | 'standard' | 'pro'
+ * - Plan dolazi iz računa (window.__mtPlan, postavlja racun.js)
  * - Dnevni limiti se moraju validirati na backendu
  * 
  * Verzija: 1.0
@@ -4817,7 +4692,6 @@ function toggleSidebar(){var s=document.getElementById('sidebar'),o=document.get
   // ════════════════════════════════════════════════
   
   const STORAGE_KEYS = {
-    tier: 'mt.pro_mode',
     daily_usage: 'mt.daily_usage',
     weekly_usage: 'mt.weekly_usage',
   };
@@ -4832,7 +4706,7 @@ function toggleSidebar(){var s=document.getElementById('sidebar'),o=document.get
    */
   function getTier() {
     try {
-      const stored = localStorage.getItem(STORAGE_KEYS.tier);
+      const stored = window.__mtPlan;
       if (stored === 'pro' || stored === 'standard') return stored;
       return 'free';
     } catch (e) {
@@ -4843,33 +4717,11 @@ function toggleSidebar(){var s=document.getElementById('sidebar'),o=document.get
   /**
    * Postavlja tier (mock — produkcija ovo radi preko Supabase).
    */
-  function setTier(tier) {
-    if (!['free', 'standard', 'pro'].includes(tier)) {
-      console.error('[tier_helper] Invalid tier:', tier);
-      return false;
-    }
-    try {
-      if (tier === 'free') {
-        localStorage.removeItem(STORAGE_KEYS.tier);
-      } else {
-        localStorage.setItem(STORAGE_KEYS.tier, tier);
-      }
-      return true;
-    } catch (e) {
-      return false;
-    }
-  }
 
   /**
    * Toggle tier (free → standard → pro → free)
    * Koristi se u dev mode-u.
    */
-  function toggleTier() {
-    const current = getTier();
-    const next = current === 'free' ? 'standard' : (current === 'standard' ? 'pro' : 'free');
-    setTier(next);
-    return next;
-  }
 
   /**
    * Provjerava ima li korisnik feature.
@@ -5086,10 +4938,6 @@ function toggleSidebar(){var s=document.getElementById('sidebar'),o=document.get
         
         <div class="mt-paywall-footer">
           <a href="/pretplata" class="mt-paywall-link">Vidi sve tier opcije →</a>
-          <span class="mt-paywall-divider">·</span>
-          <button type="button" class="mt-paywall-link mt-paywall-link-btn" onclick="MT.Tier.toggleTierDevMode()">
-            🧪 Dev: Toggle tier (trenutno: \${getTier().toUpperCase()})
-          </button>
         </div>
       </div>
     \`;
@@ -5109,25 +4957,10 @@ function toggleSidebar(){var s=document.getElementById('sidebar'),o=document.get
     }
   }
 
-  function subscribe(tier) {
-    // 🚨 PRODUCTION TODO: Stripe Checkout integration
-    // Plan: Stripe Checkout Session → success_url: /pretplata/success?tier=X
-    // Backend writes to Supabase user_subscriptions, then redirects back
-    
-    // For now: mock behavior — set tier, close paywall, reload
-    if (confirm(\`🚧 Pretplata u izradi (Stripe checkout uskoro).\\n\\nMock: Postaviti tier na \${tier === 'pro' ? 'Pro 19,99€' : 'Standard 9,99€'}/mj?\\n\\nKliknite OK za mock pretplatu.\`)) {
-      setTier(tier);
-      closePaywall();
-      location.reload();
-    }
+  function subscribe() {
+    location.href = '/pretplata';
   }
 
-  function toggleTierDevMode() {
-    const next = toggleTier();
-    alert(\`🧪 Dev mode — tier postavljen na: \${next.toUpperCase()}\`);
-    closePaywall();
-    location.reload();
-  }
 
   // ════════════════════════════════════════════════
   // SIDEBAR TIER BADGE
@@ -5175,8 +5008,6 @@ function toggleSidebar(){var s=document.getElementById('sidebar'),o=document.get
   window.MT.Tier = {
     // Core
     getTier,
-    setTier,
-    toggleTier,
     getTierConfig,
     
     // Features
@@ -5193,7 +5024,6 @@ function toggleSidebar(){var s=document.getElementById('sidebar'),o=document.get
     showPaywall,
     closePaywall,
     subscribe,
-    toggleTierDevMode,
     
     // UI
     injectSidebarBadge,
@@ -5324,7 +5154,7 @@ function initSidebar(){
 }
 function detectTier(){
   var override = null;
-  try { override = localStorage.getItem('mt.user.tier'); } catch(e){}
+  override = window.__mtPlan;
   return override || 'free';
 }
 function applyTier(){
@@ -5344,7 +5174,6 @@ function applyTier(){
     }
   });
 }
-function setTierLegacy(t){ try { localStorage.setItem('mt.user.tier', t); } catch(e){} applyTier(); }
 if(document.readyState === 'loading'){
   document.addEventListener('DOMContentLoaded', function(){ initSidebar(); applyTier(); });
 } else {
@@ -5395,7 +5224,7 @@ export default function H13Chapter() {
       chapterId="H13"
       bodyHtml={BODY_HTML}
       stylesCss={STYLES_CSS}
-      scriptsJs={SCRIPTS_JS}
+      scriptsJs={SCRIPTS_JS + DIJAGNOSTIKA}
     />
   );
 }

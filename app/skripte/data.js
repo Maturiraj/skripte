@@ -1,6 +1,8 @@
 import { HRV_POGAVLJA_META } from './data/hrv-components/index'
 import { CHAPTER_LIST } from './data/hrv-components/chapters'
 import { SOC_POGLAVLJA_META } from './data/sociologija/index'
+import { PREDMET as NJE } from './data/nje/meta'
+import { razineJezika } from './data/jezici/predlozak'
 
 export const SKRIPTE = [
   // ── OBVEZNI ────────────────────────────────────────────
@@ -98,25 +100,7 @@ export const SKRIPTE = [
     sym: "De",
     color: "#a78bfa",
     obvezno: true,
-    razine: [
-      {
-        id: "V",
-        label: "Viša razina (C1)",
-        poglavlja: [
-          { naziv: "Gramatika — napredna", teme: ["Konjunktiv I i II", "Pasiv", "Infinitivne konstrukcije", "Modalverben"] },
-          { naziv: "Vokabular", teme: ["Akademski vokabular", "Feste Wendungen", "Präpositionen"] },
-          { naziv: "Pisanje", teme: ["Erörterung", "Formeller Brief", "Zusammenfassung"] },
-        ],
-      },
-      {
-        id: "O",
-        label: "Osnovna razina (B2)",
-        poglavlja: [
-          { naziv: "Gramatika — osnove", teme: ["Sva vremena", "Modalni glagoli", "Subordinate clauses"] },
-          { naziv: "Teme", teme: ["Okolis", "Zdravlje", "Mediji", "Posao"] },
-        ],
-      },
-    ],
+    razine: razineJezika(NJE),
   },
 
   {

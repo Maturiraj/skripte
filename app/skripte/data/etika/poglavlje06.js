@@ -1745,7 +1745,7 @@ export const html = [
   "",
   "    ",
   "    <div class=\"box-key\" style=\"margin-top:4px\">",
-  "      <div class=\"box-key-lbl\">⭐ sigurno na maturi · E06 checklist</div>",
+  "      <div class=\"box-key-lbl\">⭐ ponovi prije mature · E06 checklist</div>",
   "      <div class=\"box-key-txt\"><div style=\"display:grid;grid-template-columns:1fr 1fr;gap:5px 14px;margin-top:2px\">",
   "        <div style=\"display:flex;gap:5px;font-size:12px\"><span style=\"color:var(--green);flex-shrink:0\">✓</span><span><strong>Dobra volja</strong> = jedino bezuvjetno dobro</span></div>",
   "        <div style=\"display:flex;gap:5px;font-size:12px\"><span style=\"color:var(--green);flex-shrink:0\">✓</span><span><strong>Hipotetički vs kategorički</strong> imp.</span></div>",

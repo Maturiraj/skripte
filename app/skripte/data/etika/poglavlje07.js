@@ -1762,7 +1762,7 @@ export const html = [
   "",
   "    ",
   "    <div class=\"box-key\" style=\"margin-top:4px\">",
-  "      <div class=\"box-key-lbl\">⭐ sigurno na maturi · E07 checklist</div>",
+  "      <div class=\"box-key-lbl\">⭐ ponovi prije mature · E07 checklist</div>",
   "      <div class=\"box-key-txt\"><div style=\"display:grid;grid-template-columns:1fr 1fr;gap:5px 14px;margin-top:2px\">",
   "        <div style=\"display:flex;gap:5px;font-size:12px\"><span style=\"color:var(--green);flex-shrink:0\">✓</span><span><strong>Princip korisnosti</strong> (najveća sreća)</span></div>",
   "        <div style=\"display:flex;gap:5px;font-size:12px\"><span style=\"color:var(--green);flex-shrink:0\">✓</span><span><strong>Hedonistički kalkulus</strong> (Bentham)</span></div>",

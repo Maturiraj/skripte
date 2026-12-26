@@ -1,13 +1,13 @@
 'use client'
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 import { ETIKA_POGLAVLJA, ETIKA_PRVI_ROK } from '../../data/etika/meta'
 import { ETIKA_UCITAJ } from '../../data/etika/index'
 
 const gumb = { background: 'none', border: 'none', padding: '6px 0', cursor: 'pointer', color: 'var(--muted)', fontSize: 14 }
 const oznaka = (broj) => (broj === 0 ? 'Vodič' : `E${String(broj).padStart(2, '0')}`)
 
-export default function EtikaViewer({ subject, onBack }) {
-  const [otvoreno, setOtvoreno] = useState(null) // { id, html, greska }
+export default function EtikaViewer({ subject, onBack, chapter }) {
+  const [otvoreno, setOtvoreno] = useState(chapter ? { id: chapter } : null) // { id, html, greska }
   const boja = subject?.color || '#86efac'
 
   async function otvori(id) {
@@ -21,6 +21,11 @@ export default function EtikaViewer({ subject, onBack }) {
     // odgovor za poglavlje koje je korisnik u međuvremenu napustio se odbacuje
     setOtvoreno((trenutno) => (trenutno?.id === id ? novo : trenutno))
   }
+
+  // Poglavlje iz poveznice.
+  useEffect(() => {
+    if (chapter) otvori(chapter)
+  }, [chapter])
 
   if (otvoreno) {
     const meta = ETIKA_POGLAVLJA.find((p) => p.id === otvoreno.id)

@@ -28,6 +28,8 @@ import {
   AccordionEsejTezeH07,
 } from './H07_Components';
 
+import { lektiraHtml, katalogUrl, prviIspit } from './hrvKatalog';
+
 const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
 <!-- Scroll progress bar (v2 upgrade) -->
 <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
@@ -158,32 +160,9 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
   <a class="sb-item" data-code="h27" href="/skripte/hrv/h27"><span class="sb-dot"></span>H27 · Školski esej</a>
   <a class="sb-item" data-code="h28" href="/skripte/hrv/h28"><span class="sb-dot"></span>H28 · Sažetak</a>
 
-  <!-- ══ DODATNO — obvezatna djela (deep-dive za esej 2026 + čitanje) ══ -->
-  <div class="sb-era sb-era-d">// Dodatno · obvezatna djela</div>
-  <div class="sb-d-meta">Deep-dive za esej (30 bod) + čitanje (20 bod)</div>
-
-  <a class="sb-item sb-d" data-code="d01" href="/skripte/hrv"><span class="sb-dot"></span>D01 · Sofoklo · Antigona</a>
-  <a class="sb-item sb-d" data-code="d02" data-star="2026" href="/skripte/hrv"><span class="sb-dot"></span>D02 · Petrarca · izbor</a>
-  <a class="sb-item sb-d" data-code="d03" href="/skripte/hrv"><span class="sb-dot"></span>D03 · Shakespeare · Hamlet</a>
-  <a class="sb-item sb-d" data-code="d04" data-star="2026" href="/skripte/hrv"><span class="sb-dot"></span>D04 · Calderón · Život je san</a>
-  <a class="sb-item sb-d" data-code="d05" href="/skripte/hrv"><span class="sb-dot"></span>D05 · Molière · Škrtac</a>
-  <a class="sb-item sb-d" data-code="d06" data-star="2026" href="/skripte/hrv"><span class="sb-dot"></span>D06 · Goethe · Werther</a>
-  <a class="sb-item sb-d" data-code="d07" href="/skripte/hrv"><span class="sb-dot"></span>D07 · Dostojevski · Zločin i kazna</a>
-  <a class="sb-item sb-d" data-code="d08" href="/skripte/hrv"><span class="sb-dot"></span>D08 · Kafka · Preobražaj</a>
-  <a class="sb-item sb-d" data-code="d09" href="/skripte/hrv"><span class="sb-dot"></span>D09 · Camus · Stranac</a>
-  <a class="sb-item sb-d" data-code="d10" href="/skripte/hrv"><span class="sb-dot"></span>D10 · Baudelaire · Cvjetovi zla</a>
-  <a class="sb-item sb-d" data-code="d11" href="/skripte/hrv"><span class="sb-dot"></span>D11 · Držić · Novela od Stanca</a>
-  <a class="sb-item sb-d" data-code="d12" href="/skripte/hrv"><span class="sb-dot"></span>D12 · Marulić · Judita</a>
-  <a class="sb-item sb-d" data-code="d13" href="/skripte/hrv"><span class="sb-dot"></span>D13 · Gundulić · Dubravka</a>
-  <a class="sb-item sb-d" data-code="d14" href="/skripte/hrv"><span class="sb-dot"></span>D14 · Mažuranić · Smail-aga</a>
-  <a class="sb-item sb-d" data-code="d15" href="/skripte/hrv"><span class="sb-dot"></span>D15 · Šenoa · Prijan Lovro</a>
-  <a class="sb-item sb-d" data-code="d16" data-star="2026" href="/skripte/hrv"><span class="sb-dot"></span>D16 · Novak · Posljednji Stipančići</a>
-  <a class="sb-item sb-d" data-code="d17" href="/skripte/hrv"><span class="sb-dot"></span>D17 · Kranjčević · poezija</a>
-  <a class="sb-item sb-d" data-code="d18" href="/skripte/hrv"><span class="sb-dot"></span>D18 · Matoš · izbor</a>
-  <a class="sb-item sb-d" data-code="d19" href="/skripte/hrv"><span class="sb-dot"></span>D19 · Nazor · poezija</a>
-  <a class="sb-item sb-d" data-code="d20" href="/skripte/hrv"><span class="sb-dot"></span>D20 · Šimić · poezija</a>
-  <a class="sb-item sb-d" data-code="d21" data-star="2026" href="/skripte/hrv"><span class="sb-dot"></span>D21 · Krleža · Glembajevi</a>
-  <a class="sb-item sb-d" data-code="d22" data-star="2026" href="/skripte/hrv"><span class="sb-dot"></span>D22 · Marinković · Kiklop</a>
+  <div class="sb-era sb-era-d">Djela za čitanje</div>
+  <div class="sb-d-meta">★ Izbor za esej 2026./2027. · Otvori vježbu u simulatoru</div>
+  ${lektiraHtml}
 
   <div class="sb-footer" id="sb-footer">
     <span id="sb-footer-pos">07 / 28</span> · <span id="sb-footer-title">realizam</span>
@@ -216,10 +195,10 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
     <div class="hero-orb-a"></div><div class="hero-orb-b"></div>
     <div class="hero-chapter">H07 &nbsp;·&nbsp; Svjetska književnost &nbsp;·&nbsp; Realizam + Dostojevski</div>
     <h1 class="hero-title">Doba istine<br><span>i savjesti</span></h1>
-    <div class="hero-sub">Od <strong>Balzacovih socijalnih freski</strong> i Flaubertove <em>Madame Bovary</em>, preko Dickensova Londona, do <strong>Dostojevskog — Zločin i kazna</strong> <span style="color:var(--bronze-l)">(obvezatno čitanje 2026)</span>. Realizam (~1830.–1895.) <em>prikazuje svijet onakvim kakav jest</em> — društvo, savjest, bijedu, kriminal. Dostojevski dodaje <em>psihološki realizam</em> — ulazi u glavu lika. Raskoljnikov, Sonja, Porfirij — upoznaj ih kao stvarne ljude prije ispita.</div>
+    <div class="hero-sub">Od <strong>Balzacovih socijalnih freski</strong> i Flaubertove <em>Madame Bovary</em>, preko Dickensova Londona, do <strong>Dostojevskog — Zločin i kazna</strong> <span style="color:var(--bronze-l)">(obvezatno čitanje 2027)</span>. Realizam (~1830.–1895.) <em>prikazuje svijet onakvim kakav jest</em> — društvo, savjest, bijedu, kriminal. Dostojevski dodaje <em>psihološki realizam</em> — ulazi u glavu lika. Raskoljnikov, Sonja, Porfirij — upoznaj ih kao stvarne ljude prije ispita.</div>
     <div class="hero-meta">
       <span class="hchip br">⏱ 75 min</span>
-      <span class="hchip go">📖 Fokus: Zločin i kazna (obvezatno 2026)</span>
+      <span class="hchip go">📖 Fokus: Zločin i kazna (obvezatno 2027)</span>
       <span class="hchip te">▶ H07 realizam</span>
     </div>
     <div class="hero-progress-row">
@@ -264,14 +243,14 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
     <div class="tags">
       <span class="pill p-br">epoha</span>
       <span class="pill p-go">Dostojevski</span>
-      <span class="pill p-r">obvezatno 2026</span>
+      <span class="pill p-r">obvezatno 2027</span>
       <span class="pill p-t">psihološki realizam</span>
     </div>
 
     <div class="box-int">
       <div class="box-int-lbl">🏛 Realizam — doba istine, društva i psihologije</div>
       <div class="box-int-txt">
-        <strong>Realizam</strong> (oko <b>1830.–1895.</b>) je književna epoha koja odbacuje romantičku idealizaciju i <em>prikazuje svijet „onakvim kakav jest”</em>: obične ljude, socijalnu nejednakost, mehaniku društva. Najvažniji oblik je <b>roman</b>. Ključni autor za maturu 2026: <strong>Fjodor Mihajlovič Dostojevski — Zločin i kazna</strong> (obvezatno čitanje). Dostojevski stvara <em>psihološki realizam</em> — ulazi u <b>unutarnji svijet lika</b>, prati strah, savjest, paranoju, grižnju. Sonja, Raskoljnikov, Porfirije, Dunja — upoznaj ih kao stvarne ljude prije ispita.
+        <strong>Realizam</strong> (oko <b>1830.–1895.</b>) je književna epoha koja odbacuje romantičku idealizaciju i <em>prikazuje svijet „onakvim kakav jest”</em>: obične ljude, socijalnu nejednakost, mehaniku društva. Najvažniji oblik je <b>roman</b>. Ključni autor za maturu 2027: <strong>Fjodor Mihajlovič Dostojevski — Zločin i kazna</strong> (obvezatno čitanje). Dostojevski stvara <em>psihološki realizam</em> — ulazi u <b>unutarnji svijet lika</b>, prati strah, savjest, paranoju, grižnju. Sonja, Raskoljnikov, Porfirije, Dunja — upoznaj ih kao stvarne ljude prije ispita.
       </div>
     </div>
 
@@ -402,10 +381,10 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
       <div class="auth-ico">🇭🇷</div>
       <div class="auth-body">
         <div class="auth-ttl">Usklađeno s NCVVO ispitnim katalogom</div>
-        <div class="auth-txt">Sadržaj ove skripte prati službeni <strong>Ispitni katalog za državnu maturu — Hrvatski jezik</strong>. Zločin i kazna je obvezatno ispitno djelo za 2026.</div>
+        <div class="auth-txt">Sadržaj ove skripte prati službeni <strong>Ispitni katalog za državnu maturu — Hrvatski jezik</strong>. Zločin i kazna je obvezatno ispitno djelo za 2027.</div>
         <div class="auth-links">
-          <a href="https://www.ncvvo.hr/ispitni-katalozi-za-drzavnu-maturu-2025-2026/" target="_blank" rel="noopener noreferrer" class="auth-link" onclick="track('ext_link_click',{target:'ncvvo_katalozi'},'engagement')">Svi katalozi 2025/2026 →</a>
-          <a href="https://www.ncvvo.hr/wp-content/uploads/2025/09/HRV-2026.pdf" target="_blank" rel="noopener noreferrer" class="auth-link" onclick="track('ext_link_click',{target:'ncvvo_hrv_pdf'},'engagement')">Hrvatski jezik · PDF →</a>
+          <a href="${katalogUrl}" target="_blank" rel="noopener noreferrer" class="auth-link" onclick="track('ext_link_click',{target:'ncvvo_katalozi'},'engagement')">Katalog za Hrvatski 2026./2027. →</a>
+          <a href="${katalogUrl}" target="_blank" rel="noopener noreferrer" class="auth-link" onclick="track('ext_link_click',{target:'ncvvo_hrv_pdf'},'engagement')">Hrvatski jezik · PDF →</a>
         </div>
       </div>
     </div>
@@ -438,7 +417,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
             <tr><td><b>1835.</b></td><td>Balzac · <em>Otac Goriot</em></td></tr>
             <tr><td><b>1857.</b></td><td>Flaubert · <em>Madame Bovary</em></td></tr>
             <tr><td><b>1862.</b></td><td>Turgenjev · <em>Oci i sinovi</em> (nihilizam)</td></tr>
-            <tr><td><b>1866.</b></td><td><strong>Dostojevski · Zločin i kazna ★ 2026</strong></td></tr>
+            <tr><td><b>1866.</b></td><td><strong>Dostojevski · Zločin i kazna ★ 2027</strong></td></tr>
             <tr><td><b>1869.</b></td><td>Tolstoj · <em>Rat i mir</em></td></tr>
             <tr><td><b>1880.</b></td><td>Dostojevski · <em>Braća Karamazovi</em></td></tr>
           </table>
@@ -467,7 +446,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
           <div class="cheat-grid-inner">
             <div>
               <div class="cheat-mini-ttl">Autor · godina · vrsta</div>
-              <div class="cheat-mini-txt"><b>Dostojevski, 1866.</b> Psihološki roman u <b>6 dijelova + epilog</b>. Izlazi serijalno u <em>Ruskom vjesniku</em>. Obvezatno čitanje 2026. Sankt-Peterburg.</div>
+              <div class="cheat-mini-txt"><b>Dostojevski, 1866.</b> Psihološki roman u <b>6 dijelova + epilog</b>. Izlazi serijalno u <em>Ruskom vjesniku</em>. Obvezatno čitanje 2027. Sankt-Peterburg.</div>
             </div>
             <div>
               <div class="cheat-mini-ttl">Teorija nadčovjeka</div>
@@ -559,7 +538,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
 
   <div id="l1-old-html" style="display:none">
     <div class="tags">
-      <span class="pill p-br">obvezatno 2026</span>
+      <span class="pill p-br">obvezatno 2027</span>
       <span class="pill p-go">psihološki roman</span>
       <span class="pill p-r">6 dijelova + epilog</span>
       <span class="pill p-t">Raskoljnikov · Sonja · Porfirije</span>
@@ -568,7 +547,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
     <div class="box-int">
       <div class="box-int-lbl">📖 Zašto Zločin i kazna zaslužuje deep dive</div>
       <div class="box-int-txt">
-        <strong>Zločin i kazna</strong> (1866.) je <em>obvezatno čitanje za maturu 2026.</em> Ispit će provjeriti znanje <b>likova</b>, <b>kompozicije (6 dijelova + epilog)</b>, <b>teorije nadčovjeka</b>, <b>simbolike broja 7</b>, <b>Sonjine uloge</b>, <b>kraja (iskupljenje)</b>. Ovo je <em>najvažniji tab cijelog H07</em>. Budi siguran da znaš: zašto Raskoljnikov ubija, što mu Porfirije kaže u 3 susreta, kako Sonja čita Bibliju, zašto se predaje, kako završava roman.
+        <strong>Zločin i kazna</strong> (1866.) je <em>obvezatno čitanje za maturu 2027.</em> Ispit će provjeriti znanje <b>likova</b>, <b>kompozicije (6 dijelova + epilog)</b>, <b>teorije nadčovjeka</b>, <b>simbolike broja 7</b>, <b>Sonjine uloge</b>, <b>kraja (iskupljenje)</b>. Ovo je <em>najvažniji tab cijelog H07</em>. Budi siguran da znaš: zašto Raskoljnikov ubija, što mu Porfirije kaže u 3 susreta, kako Sonja čita Bibliju, zašto se predaje, kako završava roman.
       </div>
     </div>
 
@@ -882,7 +861,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
       <div class="cheat-grid">
         <div class="cheat-col cheat-col-wide" style="font-family:var(--serif);font-size:13.5px;color:var(--t2);line-height:1.65">
           <p style="margin:0"><em>Dostojevski je most između realizma i moderne.</em> Psihološki realizam (unutarnji monolog, paranoja, savjest kao protagonist) <b>prethodi stream of consciousness</b> (Joyce), <b>freudovskoj psihoanalizi</b> (Freud ga čita), <b>egzistencijalizmu</b> (Camus, Sartre), <b>Kafkinoj paranoji</b>.</p>
-          <p style="margin:10px 0 0"><em>Kad čitaš Kafkin Preobražaj (obvezatno 2026),</em> pitaj se: <b>Gregor Samsa i Raskoljnikov — što imaju zajedničko?</b> (Alijenacija, neprepoznavanje sebe, transformacija iznutra, svijet koji ih više ne razumije.)</p>
+          <p style="margin:10px 0 0"><em>Kad čitaš Kafkin Preobražaj (obvezatno 2027),</em> pitaj se: <b>Gregor Samsa i Raskoljnikov — što imaju zajedničko?</b> (Alijenacija, neprepoznavanje sebe, transformacija iznutra, svijet koji ih više ne razumije.)</p>
         </div>
       </div>
     </div>
@@ -1739,7 +1718,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
         </div>
         <div class="cit-txt">„Ivan Karamazov i Raskoljnikov — dva lica iste pobune. Ali Dostojevski zna da pobuna bez ljubavi postaje destrukcija."</div>
         <div class="cit-tez-row"><button type="button" class="cit-tez" onclick="citFilterByTez(3, this)">T3</button></div>
-        <div class="cit-use"><b>Kada koristiti</b> Camus <em>povezuje Dostojevskog s egzistencijalizmom 20. st</em>. <b>Stranac</b> (Camus, obvezatno 2026 za maturu, H10 moguće) ima slične teme. Za Tezu 3 i 7 — Dostojevski kao proročanski pisac. Napredno za esejsku širinu.</div>
+        <div class="cit-use"><b>Kada koristiti</b> Camus <em>povezuje Dostojevskog s egzistencijalizmom 20. st</em>. <b>Stranac</b> (Camus, obvezatno 2027 za maturu, H10 moguće) ima slične teme. Za Tezu 3 i 7 — Dostojevski kao proročanski pisac. Napredno za esejsku širinu.</div>
       </div>
 
 
@@ -1938,7 +1917,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
 
     <div class="pro-gate" data-feature="checkpoint-tracking">
       <div class="cp-grid" id="cp-grid">
-      <div class="cp-item" onclick="cpToggle(this)"><div class="cp-box">?</div><div>Znam tko je napisao <b>Zločin i kaznu</b> i kada (Dostojevski, 1866., obvezatno čitanje 2026)</div><span class="cp-hint">Dostojevski</span></div>
+      <div class="cp-item" onclick="cpToggle(this)"><div class="cp-box">?</div><div>Znam tko je napisao <b>Zločin i kaznu</b> i kada (Dostojevski, 1866., obvezatno čitanje 2027)</div><span class="cp-hint">Dostojevski</span></div>
       <div class="cp-item" onclick="cpToggle(this)"><div class="cp-box">?</div><div>Mogu ispričati <b>kompoziciju u 6 dijelova + Epilog</b> (zločin → paranoja → Porfirij → Sonja → priznanje → predaja → Sibir)</div><span class="cp-hint">Zločin i kazna</span></div>
       <div class="cp-item" onclick="cpToggle(this)"><div class="cp-box">?</div><div>Znam ključne likove — <b>Raskoljnikov, Sonja, Porfirij, Svidrigajlov, Dunja, Razumihin, Marmeladov, Katerina</b></div><span class="cp-hint">Likovi</span></div>
       <div class="cp-item" onclick="cpToggle(this)"><div class="cp-box">?</div><div>Razumijem <b>teoriju nadčovjeka</b> — obični vs neobični, Napoleon, utilitarni argument, anticipacija Nietzschea</div><span class="cp-hint">Teorija</span></div>
@@ -1963,7 +1942,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
       <div class="cp-final-ico">🎉</div>
       <div class="cp-final-title">H07 ZAVRŠENO!</div>
       <div class="cp-final-msg">
-        Savladao si <strong>Realizam + Dostojevskog</strong>. <em>Zločin i kazna</em> — obvezatno čitanje 2026 — u džepu. Teorija nadčovjeka, psihološki realizam, polifonija, Sonja kao moralna vertikala, Epilog u Sibiru — sve ti je jasno. Sljedeći korak: <b>H08 — Kafka Preobražaj</b> (također obvezatno 2026). Od Raskoljnikova (čovjek koji misli da je nadčovjek) do Gregora Samse (čovjek koji se budi kao kukac) — <em>alijenacija, transformacija, svijet koji više ne razumije</em>. Moderna književnost nastavlja Dostojevski put unutra.
+        Savladao si <strong>Realizam + Dostojevskog</strong>. <em>Zločin i kazna</em> — obvezatno čitanje 2027 — u džepu. Teorija nadčovjeka, psihološki realizam, polifonija, Sonja kao moralna vertikala, Epilog u Sibiru — sve ti je jasno. Sljedeći korak: <b>H08 — Kafka Preobražaj</b> (također obvezatno 2027). Od Raskoljnikova (čovjek koji misli da je nadčovjek) do Gregora Samse (čovjek koji se budi kao kukac) — <em>alijenacija, transformacija, svijet koji više ne razumije</em>. Moderna književnost nastavlja Dostojevski put unutra.
       </div>
       <div class="cp-actions">
         <button class="fcb primary" onclick="/* signup uklonjen */">H08 · Kafka Preobražaj →</button>
@@ -1977,7 +1956,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
         <div class="upsell-ico wordmark">Discere</div>
         <div class="upsell-body">
           <div class="upsell-title">Simulator mature <span class="upsell-badge standard">STANDARD</span> <span class="upsell-badge" style="color:var(--t3);border-color:var(--bdm);background:transparent;font-size:8px">9,99 €/mj · uklj. u PRO</span></div>
-          <div class="upsell-desc"><strong>Završio si H07 — sada testiraj u stvarnim uvjetima.</strong> Dostojevski, Zločin i kazna, teorija nadčovjeka, realizam kao epoha, psihološki realizam — sve se pojavljuje u školskom eseju i čitanju neknjiževnog teksta. <em>Zločin i kazna = obvezatno čitanje 2026.</em> Riješi simulaciju s timerom i automatskim ocjenjivanjem.</div>
+          <div class="upsell-desc"><strong>Završio si H07 — sada testiraj u stvarnim uvjetima.</strong> Dostojevski, Zločin i kazna, teorija nadčovjeka, realizam kao epoha, psihološki realizam — ponovi te pojmove za čitanje i teoriju književnosti. <em>Zločin i kazna = obvezatno čitanje 2027.</em> Riješi simulaciju s timerom i automatskim ocjenjivanjem.</div>
         </div>
         <a href="/discere?subject=hrvatski&topic=dostojevski&ctx=h07_checkpoint" class="upsell-cta" onclick="track('upsell_click',{ctx:'checkpoint_finale',target:'discere'},'conversion')">Isprobaj →</a>
       </div>
@@ -1992,7 +1971,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
   <!-- ══ MODULE FOOTER (v3.6) ══ -->
   <footer class="mod-foot" role="contentinfo">
     <div class="foot-line"><b>Maturiraj.hr</b> · Hrvatski · H07 Realizam + Dostojevski</div>
-    <div class="foot-line">Autorski sadržaj · Usklađeno s <a href="https://www.ncvvo.hr/ispitni-katalozi-za-drzavnu-maturu-2025-2026/" target="_blank" rel="noopener noreferrer" onclick="track('ext_link_click',{target:'ncvvo_footer'},'engagement')">NCVVO</a> ispitnim katalogom · Ažurirano <time datetime="2026-04-19">travanj 2026.</time></div>
+    <div class="foot-line">Autorski sadržaj · Usklađeno s <a href="${katalogUrl}" target="_blank" rel="noopener noreferrer" onclick="track('ext_link_click',{target:'ncvvo_footer'},'engagement')">NCVVO</a> ispitnim katalogom · Školska godina 2026./2027.</div>
     <div class="foot-line foot-feedback">
       <span class="foot-fb-q">Imaš prijedlog ili si uočio grešku?</span>
       <button type="button" class="foot-fb-btn" onclick="openFeedbackModal()">📝 Prijavi →</button>
@@ -2034,7 +2013,7 @@ const CHAPTER_CSS_DELTA = `background-size:80px 80px;pointer-events:none;z-index
 .modal-backdrop{position:fixed;inset:0;background:rgba(15,6,5,.82);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);z-index:300;display:none;align-items:center;justify-content:center;padding:20px}
 .svg-tt{position:fixed;z-index:250;max-width:280px;background:var(--card);border:1px solid var(--bd-go);border-radius:var(--r3);padding:14px 16px;box-shadow:0 12px 40px rgba(0,0,0,.6),0 2px 8px rgba(232,201,122,.15);font-family:var(--serif);pointer-events:none;opacity:0;transform:translateY(6px) scale(.96);transition:all .18s cubic-bezier(.4,0,.2,1);visibility:hidden}
 .yt-play{width:34px;height:34px;border-radius:50%;background:rgba(255,255,255,.95);color:#0F0605;font-size:13px;display:flex;align-items:center;justify-content:center;padding-left:3px;box-shadow:0 3px 10px rgba(0,0,0,.35);position:relative;z-index:2;transition:transform .2s}
-    content:"Maturiraj.hr \xb7 H04 Barok i klasicizam \xb7 8 tabova \xb7 Svrha: priprema za državnu maturu iz Hrvatskog jezika 2025/2026";
+    content:"Maturiraj.hr \xb7 H04 Barok i klasicizam \xb7 8 tabova \xb7 Svrha: priprema za državnu maturu iz Hrvatskog jezika 2026./2027.";
 /* ══════════════════════════════════════════════════
    DESIGN SYSTEM v2 UPGRADE — SHARED ACROSS CHAPTERS
    ══════════════════════════════════════════════════ */
@@ -2572,10 +2551,10 @@ var CURRENT_CHAPTER = {
 
 /* ══ COUNTDOWN — sljedeći maturalni rok ══
    Konfigurabilno: promijeni datum ovdje za različite sezone.
-   Ljetni rok 2026: 8. lipnja 2026 (približno — NCVVO objavljuje točan datum)
+   Prvi rok 2027. prema kalendaru NCVVO-a
 ═════════════════════════════════════════════ */
-var MATURA_NEXT = new Date('2026-06-08T08:00:00+02:00');
-var MATURA_LABEL = 'Ljetna matura 2026';
+var MATURA_NEXT = new Date('${prviIspit}');
+var MATURA_LABEL = 'Hrvatski jezik 2027';
 
 function daysToMatura(){
   var now = new Date();
@@ -3619,7 +3598,7 @@ function initSidebar(){
   items.forEach(function(item){
     var code = item.getAttribute('data-code');
     var isCurrent = code === currentCode;
-    var isPublished = PUBLISHED_CHAPTERS[code] === true;
+    var isPublished = item.classList.contains('sb-d') || PUBLISHED_CHAPTERS[code] === true;
 
     /* Active state */
     if(isCurrent){
@@ -3992,7 +3971,7 @@ var FC_CARDS=[
   {front:'Kako završava roman?',back:'<b>Epilog u Sibiru</b>, 1,5 godinu nakon predaje. R. u katorgi (8 god.). Sonja ga prati. <em>San o bezumnim bakterijama</em> — proročanstvo totalitarizama 20. st. Buđenje: pada Sonji pred noge, plače. <em>„Nova priča počinje, priča o postupnom preporodu čovjeka."</em>'},
   {front:'Što je nihilizam u Rusiji 1860-ih?',back:'Filozofski stav omladine: <em>odbacivanje svih tradicionalnih vrijednosti</em> (crkva, država, obitelj, moral). Od lat. <em>nihil</em> = ništa. Ikona: <b>Bazarov</b> (Turgenjev, <em>Oci i sinovi</em>, 1862.). <b>Raskoljnikovljeva teorija je nihilistička</b>.'},
   {front:"Što je 'suvišan čovjek'?",back:'Tip lika ruske književnosti 19. st. — <em>talentirani, obrazovan plemić bez svrhe</em>. Onjegin prvi (H06). Slijede: Pečorin, Rudin, Oblomov, <b>Raskoljnikov</b>. Karakteristike: dosada, otuđenost. <em>R. je suvišni čovjek doveden do kriminala</em>.'},
-  {front:'Koji je most H07 → H08?',back:'<b>Kafka — Preobražaj</b> (obvezatno 2026). Gregor Samsa i Raskoljnikov imaju: <em>alijenaciju</em>, <em>neprepoznavanje sebe</em>, <em>transformaciju iznutra</em>, <em>svijet koji ih više ne razumije</em>. Dostojevski kao preteča modernog proznog pisma.'}
+  {front:'Koji je most H07 → H08?',back:'<b>Kafka — Preobražaj</b> (obvezatno 2027). Gregor Samsa i Raskoljnikov imaju: <em>alijenaciju</em>, <em>neprepoznavanje sebe</em>, <em>transformaciju iznutra</em>, <em>svijet koji ih više ne razumije</em>. Dostojevski kao preteča modernog proznog pisma.'}
 ];
 var fcIdx=0, fcKnown=0, fcUnknown=0, fcOrder=[];
 

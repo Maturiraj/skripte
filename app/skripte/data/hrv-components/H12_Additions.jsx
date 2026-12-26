@@ -421,7 +421,7 @@ export function AccordionEsejBridgeH12() {
     <>
       <style>{`${CSS_SC12}${CSS_INFO12}`}</style>
       <div className="h12i" style={{ marginBottom: 14 }}>
-        <div className="h12i-lbl">📌 Judita NIJE esejsko djelo 2026. - ali je moćan kontekstualni argument</div>
+        <div className="h12i-lbl">📌 Judita NIJE esejsko djelo 2027. - ali je moćan kontekstualni argument</div>
         <div className="h12i-txt">Svaki esej o obvezatnim djelima može dobiti bonus bod ako se Judita navede kao kontekstualni primjer. Formula: "[Obvezatno djelo] + Marulić Judita = pokazuješ da razumiješ širi kontekst hrv. i europske književnosti."</div>
       </div>
       <div className="sc12s">
@@ -561,9 +561,9 @@ function H12AAuthEmbed({ html }) {
 const H12A_NCVVO_AUTH_BOX_HTML = `    <div class="auth-box">
       <div class="auth-ttl">📋 Što NCVVO može pitati iz H12</div>
       <div class="auth-txt">
-        Prema ispitnom katalogu 2025./2026., <strong>Judita Marka Marulića</strong> navodi se u popisu propisanih djela (ishod B.3.2.) za Teoriju i povijest književnosti.
+        Prema ispitnom katalogu 2026./2027., <strong>Judita Marka Marulića</strong> navodi se u popisu propisanih djela (ishod B.3.2.) za Teoriju i povijest književnosti.
         Može se pojaviti: <em>(a)</em> ulomak Judite za čitanje i analizu u višestrukom izboru, <em>(b)</em> pitanje o žanru, stihu ili alegoriji,
-        <em>(c)</em> smještanje u književnopovijesno razdoblje. <strong>Judita NIJE na popisu esejskih djela 2025./2026.</strong>
+        <em>(c)</em> smještanje u književnopovijesno razdoblje. <strong>Judita NIJE na popisu esejskih djela 2026./2027.</strong>
         Ali poznavanje Marulića i Judite pomaže u eseju o Petrarci (hrv. recepcija petrarkizma), Calderónu (ep vs. drama) ili Krleži (tradicija epike).
       </div>
     </div>`;

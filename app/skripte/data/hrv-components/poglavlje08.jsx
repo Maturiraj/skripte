@@ -28,6 +28,8 @@ import {
   AccordionEsejTezeH08,
 } from './H08_Components';
 
+import { lektiraHtml, katalogUrl, prviIspit } from './hrvKatalog';
+
 const BODY_HTML = `<a href="#main" class="skip-link">Preskoči na sadržaj</a>
 
 
@@ -156,32 +158,9 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskoči na sadržaj</a>
   <a class="sb-item" data-code="h27" href="/skripte/hrv/h27"><span class="sb-dot"></span>H27 · Školski esej</a>
   <a class="sb-item" data-code="h28" href="/skripte/hrv/h28"><span class="sb-dot"></span>H28 · Sažetak</a>
 
-  <!-- == DODATNO — obvezatna djela (deep-dive za esej 2026 + čitanje) == -->
-  <div class="sb-era sb-era-d">// Dodatno · obvezatna djela</div>
-  <div class="sb-d-meta">Deep-dive za esej (30 bod) + čitanje (20 bod)</div>
-
-  <a class="sb-item sb-d" data-code="d01" href="/skripte/hrv"><span class="sb-dot"></span>D01 · Sofoklo · Antigona</a>
-  <a class="sb-item sb-d" data-code="d02" data-star="2026" href="/skripte/hrv"><span class="sb-dot"></span>D02 · Petrarca · izbor</a>
-  <a class="sb-item sb-d" data-code="d03" href="/skripte/hrv"><span class="sb-dot"></span>D03 · Shakespeare · Hamlet</a>
-  <a class="sb-item sb-d" data-code="d04" data-star="2026" href="/skripte/hrv"><span class="sb-dot"></span>D04 · Calderón · Život je san</a>
-  <a class="sb-item sb-d" data-code="d05" href="/skripte/hrv"><span class="sb-dot"></span>D05 · Moliere · Škrtac</a>
-  <a class="sb-item sb-d" data-code="d06" data-star="2026" href="/skripte/hrv"><span class="sb-dot"></span>D06 · Goethe · Werther</a>
-  <a class="sb-item sb-d" data-code="d07" href="/skripte/hrv"><span class="sb-dot"></span>D07 · Dostojevski · Zločin i kazna</a>
-  <a class="sb-item sb-d" data-code="d08" href="/skripte/hrv"><span class="sb-dot"></span>D08 · Kafka · Preobražaj</a>
-  <a class="sb-item sb-d" data-code="d09" href="/skripte/hrv"><span class="sb-dot"></span>D09 · Camus · Stranac</a>
-  <a class="sb-item sb-d" data-code="d10" href="/skripte/hrv"><span class="sb-dot"></span>D10 · Baudelaire · Cvjetovi zla</a>
-  <a class="sb-item sb-d" data-code="d11" href="/skripte/hrv"><span class="sb-dot"></span>D11 · Držić · Novela od Stanca</a>
-  <a class="sb-item sb-d" data-code="d12" href="/skripte/hrv"><span class="sb-dot"></span>D12 · Marulić · Judita</a>
-  <a class="sb-item sb-d" data-code="d13" href="/skripte/hrv"><span class="sb-dot"></span>D13 · Gundulić · Dubravka</a>
-  <a class="sb-item sb-d" data-code="d14" href="/skripte/hrv"><span class="sb-dot"></span>D14 · Mažuranić · Smail-aga</a>
-  <a class="sb-item sb-d" data-code="d15" href="/skripte/hrv"><span class="sb-dot"></span>D15 · Šenoa · Prijan Lovro</a>
-  <a class="sb-item sb-d" data-code="d16" data-star="2026" href="/skripte/hrv"><span class="sb-dot"></span>D16 · Novak · Posljednji Stipančići</a>
-  <a class="sb-item sb-d" data-code="d17" href="/skripte/hrv"><span class="sb-dot"></span>D17 · Kranjčević · poezija</a>
-  <a class="sb-item sb-d" data-code="d18" href="/skripte/hrv"><span class="sb-dot"></span>D18 · Matoš · izbor</a>
-  <a class="sb-item sb-d" data-code="d19" href="/skripte/hrv"><span class="sb-dot"></span>D19 · Nazor · poezija</a>
-  <a class="sb-item sb-d" data-code="d20" href="/skripte/hrv"><span class="sb-dot"></span>D20 · Šimić · poezija</a>
-  <a class="sb-item sb-d" data-code="d21" data-star="2026" href="/skripte/hrv"><span class="sb-dot"></span>D21 · Krleža · Glembajevi</a>
-  <a class="sb-item sb-d" data-code="d22" data-star="2026" href="/skripte/hrv"><span class="sb-dot"></span>D22 · Marinković · Kiklop</a>
+  <div class="sb-era sb-era-d">Djela za čitanje</div>
+  <div class="sb-d-meta">★ Izbor za esej 2026./2027. · Otvori vježbu u simulatoru</div>
+  ${lektiraHtml}
 
   <div class="sb-footer" id="sb-footer">
     <span id="sb-footer-pos">08 / 28</span> · <span id="sb-footer-title">moderna</span>
@@ -214,10 +193,10 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskoči na sadržaj</a>
     <div class="hero-orb-a"></div><div class="hero-orb-b"></div>
     <div class="hero-chapter">H08 &nbsp;·&nbsp; Svjetska književnost &nbsp;·&nbsp; Moderna + Kafka Preobražaj</div>
     <h1 class="hero-title">Doba apsurda<br><span>i otuđenja</span></h1>
-    <div class="hero-sub">Od <strong>Nietzscheova „Bog je mrtav"</strong> i Freudova nesvjesnog, preko ekspresionizma, do <strong>Franza Kafke — Preobražaj</strong> <span style="color:var(--bronze-l)">(obvezatno čitanje 2026)</span>. Moderna (~1890.–1930.) <em>razbija sigurnosti realizma</em> — svijet više nije razumljiv, čovjek je stranac u vlastitom tijelu. Kafka piše <em>parabole apsurda</em>. Gregor Samsa, Greta, otac, kafkijanska atmosfera — upoznaj ih sustavno prije ispita.</div>
+    <div class="hero-sub">Od <strong>Nietzscheova „Bog je mrtav"</strong> i Freudova nesvjesnog, preko ekspresionizma, do <strong>Franza Kafke — Preobražaj</strong> <span style="color:var(--bronze-l)">(obvezatno čitanje 2027)</span>. Moderna (~1890.–1930.) <em>razbija sigurnosti realizma</em> — svijet više nije razumljiv, čovjek je stranac u vlastitom tijelu. Kafka piše <em>parabole apsurda</em>. Gregor Samsa, Greta, otac, kafkijanska atmosfera — upoznaj ih sustavno prije ispita.</div>
     <div class="hero-meta">
       <span class="hchip br">⏱️ 90 min</span>
-      <span class="hchip go">🎯 Fokus: Preobražaj (obvezatno 2026)</span>
+      <span class="hchip go">🎯 Fokus: Preobražaj (obvezatno 2027)</span>
       <span class="hchip te">📚 H08 moderna</span>
     </div>
     <div class="hero-progress-row">
@@ -262,7 +241,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskoči na sadržaj</a>
     <div class="tags">
       <span class="pill p-br">epoha</span>
       <span class="pill p-go">Kafka</span>
-      <span class="pill p-r">obvezatno 2026</span>
+      <span class="pill p-r">obvezatno 2027</span>
       <span class="pill p-t">moderna + <span class="gloss" tabindex="0">ekspresionizam<span class="gloss-tip"><b>Ekspresionizam</b> (1905.–1925.) — moderni pokret. Umjetnik ne oponaša svijet, nego iznosi unutarnji doživljaj. Strah, tjeskoba, distorzija.</span></span></span>
     </div>
 
@@ -279,7 +258,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskoči na sadržaj</a>
     <div class="box-int">
       <div class="box-int-lbl">💡 Moderna — epoha kada čovjek gubi centar</div>
       <div class="box-int-txt">
-        <strong>Moderna</strong> (oko <b>1890.–1930.</b>) je književno-kulturna epoha koja nastaje iz <em>krize realizma i pozitivizma</em>. Svijet prestaje biti objektivno spoznatljiv — stvarnost je fragmentirana, otuđena, besmislena. Središnji problem: <b>položaj pojedinca u dehumaniziranom modernom društvu</b>. Ključni autor za maturu 2026: <strong>Franz Kafka — Preobražaj</strong> (<em>Die Verwandlung</em>, 1915.) — obvezatno čitanje. Gregor Samsa se budi kao golem kukac. Priča prikazuje <em>alijenaciju, birokratsku dehumanizaciju, krhkost obiteljskih veza i gubitak identiteta</em>.
+        <strong>Moderna</strong> (oko <b>1890.–1930.</b>) je književno-kulturna epoha koja nastaje iz <em>krize realizma i pozitivizma</em>. Svijet prestaje biti objektivno spoznatljiv — stvarnost je fragmentirana, otuđena, besmislena. Središnji problem: <b>položaj pojedinca u dehumaniziranom modernom društvu</b>. Ključni autor za maturu 2027: <strong>Franz Kafka — Preobražaj</strong> (<em>Die Verwandlung</em>, 1915.) — obvezatno čitanje. Gregor Samsa se budi kao golem kukac. Priča prikazuje <em>alijenaciju, birokratsku dehumanizaciju, krhkost obiteljskih veza i gubitak identiteta</em>.
       </div>
     </div>
 
@@ -605,7 +584,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskoči na sadržaj</a>
       <div class="box-signal-lbl">🇭🇷 HRVATSKA PARALELA — moderna i Krleža (› H16)</div>
       <div class="box-signal-txt">
         Europska moderna (Kafka, Proust, Joyce, 1890.–1940.) i <strong>hrvatska moderna te ekspresionizam</strong> razvijaju se u istom periodu. <strong>Miroslav Krleža</strong> (Glembajevi) — najvažniji hrvatski modernist — koristi iste tehnike kao i Kafka: psihološki portret, groteska, raspad buržoaske obitelji. <strong>Ranko Marinković</strong> (Kiklop) = modernistički roman s egzistencijalnom tematikom bliskom Camusu.<br><br>
-        <b>2026. obvezatna djela:</b> <em>Krleža · Glembajevi</em> i <em>Marinković · Kiklop</em> — oba zahtijevaju poznavanje modernizma. Kafka + Krleža = idealna kombinacija za komparativni esej. Detaljno: <b>H16 · Krleža i moderna</b>.
+        <b>2027. obvezatna djela:</b> <em>Krleža · Glembajevi</em> i <em>Marinković · Kiklop</em> — oba zahtijevaju poznavanje modernizma. Usporedi odnos pojedinca i obitelji u Kafke i Krleže. Detaljno: <b>H16 · Krleža i moderna</b>.
       </div>
     </div>
 
@@ -619,7 +598,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskoči na sadržaj</a>
        ======================== -->
   <div class="layer" id="l1" role="tabpanel" tabindex="0">
     <div class="tags">
-      <span class="pill p-br">obvezatno 2026</span>
+      <span class="pill p-br">obvezatno 2027</span>
       <span class="pill p-go">pripovijest</span>
       <span class="pill p-r">3 dijela</span>
       <span class="pill p-t">8 likova · 6 simbola · 5 interpretacija</span>
@@ -628,7 +607,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskoči na sadržaj</a>
     <div class="box-int">
       <div class="box-int-lbl">💡 Zašto Preobražaj zaslužuje deep dive</div>
       <div class="box-int-txt">
-        <strong>Preobražaj</strong> (<em>Die Verwandlung</em>, 1915.) je <em>obvezatno čitanje za maturu 2026.</em> Ispit će provjeriti znanje <b>likova</b> (Gregor, Greta, otac, majka, prokurist, podstanari, dvorkinja), <b>3 dijela kompozicije</b>, <b>kafkijanske atmosfere</b>, <b>simbolike jabuke i glazbe</b>, <b>transformacije obitelji nakon Gregorove smrti</b>, <b>5 interpretacija</b> (obiteljska, psihoanalitička, birokratska, egzistencijalna, židovska). Ovo je <em>najvažniji tab cijelog H08</em>.
+        <strong>Preobražaj</strong> (<em>Die Verwandlung</em>, 1915.) je <em>obvezatno čitanje za maturu 2027.</em> Ispit će provjeriti znanje <b>likova</b> (Gregor, Greta, otac, majka, prokurist, podstanari, dvorkinja), <b>3 dijela kompozicije</b>, <b>kafkijanske atmosfere</b>, <b>simbolike jabuke i glazbe</b>, <b>transformacije obitelji nakon Gregorove smrti</b>, <b>5 interpretacija</b> (obiteljska, psihoanalitička, birokratska, egzistencijalna, židovska). Ovo je <em>najvažniji tab cijelog H08</em>.
       </div>
     </div>
 
@@ -2545,7 +2524,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskoči na sadržaj</a>
         <div class="minirev-grid">
           <div class="minirev-card">
             <div class="minirev-card-lbl">📌 Djelo</div>
-            <div class="minirev-card-val">Franz Kafka <b>Preobražaj</b> (<em>Die Verwandlung</em>, <b>1915.</b>) · pripovijetka u <b>3 dijela</b> · obvezatno čitanje 2026.</div>
+            <div class="minirev-card-val">Franz Kafka <b>Preobražaj</b> (<em>Die Verwandlung</em>, <b>1915.</b>) · pripovijetka u <b>3 dijela</b> · obvezatno čitanje 2027.</div>
           </div>
           <div class="minirev-card">
             <div class="minirev-card-lbl">📌 Pravac</div>
@@ -2615,7 +2594,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskoči na sadržaj</a>
 
     <div class="pro-gate" data-feature="checkpoint-tracking">
       <div class="cp-grid" id="cp-grid">
-      <div class="cp-item" onclick="cpToggle(this)"><div class="cp-box">?</div><div>Znam tko je napisao <b>Preobražaj</b> i kada (Franz Kafka, 1915., obvezatno čitanje 2026)</div><span class="cp-hint">Kafka</span></div>
+      <div class="cp-item" onclick="cpToggle(this)"><div class="cp-box">?</div><div>Znam tko je napisao <b>Preobražaj</b> i kada (Franz Kafka, 1915., obvezatno čitanje 2027)</div><span class="cp-hint">Kafka</span></div>
       <div class="cp-item" onclick="cpToggle(this)"><div class="cp-box">?</div><div>Mogu ispričati <b>kompoziciju u 3 dijela</b> (fizička preobrazba › gubitak glasa + jabuka › sužavanje vida i smrt)</div><span class="cp-hint">Preobražaj</span></div>
       <div class="cp-item" onclick="cpToggle(this)"><div class="cp-box">?</div><div>Znam ključne likove — <b>Gregor Samsa, Greta, otac (Hermann), majka, prokurist, tri podstanara, dvorkinja</b></div><span class="cp-hint">Likovi</span></div>
       <div class="cp-item" onclick="cpToggle(this)"><div class="cp-box">?</div><div>Razumijem <b>kafkijansku poetiku</b> — parabola, alegorija, groteska, apsurd, hladan izvještajni stil + fantastičan sadržaj</div><span class="cp-hint">Poetika</span></div>
@@ -2640,7 +2619,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskoči na sadržaj</a>
       <div class="cp-final-ico">🎉</div>
       <div class="cp-final-title">H08 ZAVRŠENO!</div>
       <div class="cp-final-msg">
-        Savladao si <strong>Modernu i Kafku</strong>. <em>Preobražaj</em> — obvezatno čitanje 2026 — u džepu. Gregor Samsa, Greta, kafkijanska atmosfera, parabola apsurda, anti-Edipov motiv, birokratska dehumanizacija — sve ti je jasno. Sljedeći korak: <b>H09 — Camus Stranac</b> (egzistencijalizam, apsurd kao filozofija). Od Gregora (čovjek koji se budi kao kukac) do Meursaulta (čovjek koji ne plače na majčinu pogrebu) — <em>logika apsurda postaje eksplicitna</em>. Camus razvija ono što je Kafka anticipirao parabolom.
+        Savladao si <strong>Modernu i Kafku</strong>. <em>Preobražaj</em> — obvezatno čitanje 2027 — u džepu. Gregor Samsa, Greta, kafkijanska atmosfera, parabola apsurda, anti-Edipov motiv, birokratska dehumanizacija — sve ti je jasno. Sljedeći korak: <b>H09 — Camus Stranac</b> (egzistencijalizam, apsurd kao filozofija). Od Gregora (čovjek koji se budi kao kukac) do Meursaulta (čovjek koji ne plače na majčinu pogrebu) — <em>logika apsurda postaje eksplicitna</em>. Camus razvija ono što je Kafka anticipirao parabolom.
       </div>
       <div class="cp-actions">
         <button class="fcb primary" onclick="/* signup uklonjen */">H09 · Camus Stranac ›</button>
@@ -2654,7 +2633,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskoči na sadržaj</a>
         <div class="upsell-ico wordmark">Discere</div>
         <div class="upsell-body">
           <div class="upsell-title">Simulator mature <span class="upsell-badge standard">STANDARD</span> <span class="upsell-badge" style="color:var(--t3);border-color:var(--bdm);background:transparent;font-size:8px">9,99 €/mj · uklj. u PRO</span></div>
-          <div class="upsell-desc"><strong>Završio si H08 — sada testiraj u stvarnim uvjetima.</strong> Kafka, Preobražaj, moderna i ekspresionizam, kafkijanski stil, parabola apsurda — sve se pojavljuje u školskom eseju i čitanju neknjiževnog teksta. <em>Preobražaj = obvezatno čitanje 2026.</em> Riješi simulaciju s timerom i automatskim ocjenjivanjem.</div>
+          <div class="upsell-desc"><strong>Završio si H08 — sada testiraj u stvarnim uvjetima.</strong> Kafka, Preobražaj, moderna i ekspresionizam, kafkijanski stil, parabola apsurda — ponovi te pojmove za čitanje i teoriju književnosti. <em>Preobražaj = obvezatno čitanje 2027.</em> Riješi simulaciju s timerom i automatskim ocjenjivanjem.</div>
         </div>
         <a href="/discere?subject=hrvatski&topic=kafka&ctx=h08_checkpoint" class="upsell-cta" onclick="track('upsell_click',{ctx:'checkpoint_finale',target:'discere'},'conversion')">Isprobaj ›</a>
       </div>
@@ -2669,7 +2648,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskoči na sadržaj</a>
   <!-- == MODULE FOOTER (v3.6) == -->
   <footer class="mod-foot" role="contentinfo">
     <div class="foot-line"><b>Maturiraj.hr</b> · Hrvatski · H08 Moderna + Kafka Preobražaj</div>
-    <div class="foot-line">Autorski sadržaj · Usklađeno s <a href="https://www.ncvvo.hr/ispitni-katalozi-za-drzavnu-maturu-2025-2026/" target="_blank" rel="noopener noreferrer" onclick="track('ext_link_click',{target:'ncvvo_footer'},'engagement')">NCVVO</a> ispitnim katalogom · Ažurirano <time datetime="2026-04-19">travanj 2026.</time></div>
+    <div class="foot-line">Autorski sadržaj · Usklađeno s <a href="${katalogUrl}" target="_blank" rel="noopener noreferrer" onclick="track('ext_link_click',{target:'ncvvo_footer'},'engagement')">NCVVO</a> ispitnim katalogom · Školska godina 2026./2027.</div>
     <div class="foot-line foot-feedback">
       <span class="foot-fb-q">Imaš prijedlog ili si uočio grešku?</span>
       <button type="button" class="foot-fb-btn" onclick="openFeedbackModal()">📝 Prijavi ›</button>
@@ -3607,7 +3586,7 @@ body.pdf-exporting .content-wrap{max-width:100%!important;padding:0!important;ma
   .yt-card, .reveal-lock-item, .cp-item{page-break-inside:avoid}
   /* Print-only helper — instrukcija za studenta */
   body::before{
-    content:"Maturiraj.hr · H08 Moderna + Kafka Preobražaj · 8 tabova · Svrha: priprema za državnu maturu iz Hrvatskog jezika 2025/2026";
+    content:"Maturiraj.hr · H08 Moderna + Kafka Preobražaj · 8 tabova · Svrha: priprema za državnu maturu iz Hrvatskog jezika 2026./2027.";
     display:block;
     font-family:sans-serif;
     font-size:8.5pt;
@@ -3993,9 +3972,9 @@ button:focus-visible,a:focus-visible,.tab:focus-visible,.cp-item:focus-visible,.
 .sb-item.sb-d.active{color:var(--gold);background:var(--dim-go);border-left-color:var(--gold);font-weight:600}
 .sb-item.sb-d.active .sb-dot{background:var(--gold);opacity:1}
 
-/* ? marker za esejska djela 2026 */
-.sb-item[data-star="2026"]::after{
-  content:'? 2026';
+/* ? marker za esejska djela 2027 */
+.sb-item[data-star="2027"]::after{
+  content:'★ 2027';
   position:absolute;
   right:10px;top:50%;
   transform:translateY(-50%);
@@ -4011,12 +3990,12 @@ button:focus-visible,a:focus-visible,.tab:focus-visible,.cp-item:focus-visible,.
   line-height:1;
   pointer-events:none;
 }
-.sb-item[data-star="2026"]{padding-right:58px}
+.sb-item[data-star="2027"]{padding-right:58px}
 
 /* Mobile — sidebar je u drawer-u, padding treba biti veći za tap target */
 @media(max-width:900px){
   .sb-item.sb-d{padding:7px 14px;font-size:12px}
-  .sb-item[data-star="2026"]::after{font-size:7px;padding:2px 4px}
+  .sb-item[data-star="2027"]::after{font-size:7px;padding:2px 4px}
 }
 
 
@@ -5199,10 +5178,10 @@ var CURRENT_CHAPTER = {
 
 /* == COUNTDOWN — sljedeći maturalni rok ==
    Konfigurabilno: promijeni datum ovdje za različite sezone.
-   Ljetni rok 2026: 8. lipnja 2026 (približno — NCVVO objavljuje točan datum)
+   Prvi rok 2027. prema kalendaru NCVVO-a
 ============================================= */
-var MATURA_NEXT = new Date('2026-06-08T08:00:00+02:00');
-var MATURA_LABEL = 'Ljetna matura 2026';
+var MATURA_NEXT = new Date('${prviIspit}');
+var MATURA_LABEL = 'Hrvatski jezik 2027';
 
 function daysToMatura(){
   var now = new Date();
@@ -5342,7 +5321,8 @@ function track(eventName, props, category){
 /* == SUPABASE SIGNUP == */
 
 
-/* == MODAL == */
+/* == MODAL == */
+
 
 
 
@@ -5555,7 +5535,8 @@ function _diagRestore(){
 
 /* == PDF EXPORT (v3.6.1) ==
    Lazy-loadan html2pdf.js (CDN). Ako library load ili PDF generacija zakaže,
-   fallbackamo na window.print() koji koristi naš print stylesheet. */
+   fallbackamo na window.print() koji koristi naš print stylesheet. */
+
 
 
 
@@ -6203,7 +6184,7 @@ function initSidebar(){
   items.forEach(function(item){
     var code = item.getAttribute('data-code');
     var isCurrent = code === currentCode;
-    var isPublished = PUBLISHED_CHAPTERS[code] === true;
+    var isPublished = item.classList.contains('sb-d') || PUBLISHED_CHAPTERS[code] === true;
 
     /* Active state */
     if(isCurrent){

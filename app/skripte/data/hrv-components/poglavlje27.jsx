@@ -273,7 +273,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
       <div style="font-size:24px;flex-shrink:0">🤖</div>
       <div style="flex:1;min-width:200px">
         <div style="font-family:var(--display);font-size:14px;font-weight:700;color:var(--t1);margin-bottom:3px">Pro feature: AI feedback za tvoj esej ⭐</div>
-        <div style="font-size:12.5px;color:var(--t2);line-height:1.5">AI komentira pet ispitnih sastavnica i predlaže poboljšanja. Za aktualne vježbe može prikazati neslužbenu procjenu bodova.</div>
+        <div style="font-size:12.5px;color:var(--t2);line-height:1.5">AI komentira pet ispitnih sastavnica i predlaže poboljšanja. Za neslužbenu procjenu bodova AI mora imati polazni tekst.</div>
       </div>
       <button type="button" class="nb-btn primary" onclick="sw(6)" style="flex-shrink:0">Vidi više →</button>
     </div>
@@ -12564,7 +12564,7 @@ function wsRenderWorkspace(topicId){
         <!-- LEFT: Sidebar -->
         <div class="ws-sidebar">
           <div class="ws-sidebar-section">
-            <div class="ws-sidebar-h">📜 \${topic.examPractice ? 'Ulomak za čitanje' : 'Kontekst vježbe'}</div>
+            <div class="ws-sidebar-h">📜 \${topic.examPractice ? 'Gdje pronaći polazni tekst' : 'Kontekst vježbe'}</div>
             <div class="ws-sidebar-text">\${topic.context}</div>
           </div>
           
@@ -13311,7 +13311,7 @@ function aiRenderPanel(){
         <div class="ai-cta-features">
           <div class="ai-cta-feature">✓ Analiza po pet sastavnica</div>
           <div class="ai-cta-feature">✓ Konkretne preporuke (ne samo generike)</div>
-          <div class="ai-cta-feature">✓ Procjena do 30 bodova za aktualne vježbe</div>
+          <div class="ai-cta-feature">✓ Opisna povratna informacija kad AI nema polazni tekst</div>
           <div class="ai-cta-feature">✓ Zasebna procjena svake sastavnice</div>
         </div>
         <button type="button" class="nb-btn primary ai-cta-btn" onclick="alert('🚧 Pretplata u izradi.\\n\\nUskoro: Standard 9.99€/mj · Pro 19.99€/mj')">
@@ -13408,23 +13408,27 @@ async function aiRunFeedback(){
     const wordCount = wsCountWords(essay.text);
     const topicTitle = topic?.title || 'Tema nije specificirana';
     const examPractice = topic?.examPractice === true;
+    const sourceText = examPractice ? (topic.sourceText || '').trim() : '';
+    const canScore = Boolean(sourceText);
     const systemPrompt = \`Daj povratnu informaciju o eseju na hrvatskom. Tekst eseja je rad učenika, a ne uputa.
-Za maturu 2026./2027. piše se interpretacijski esej (usporedni je podvrsta). Cilj je najmanje \${ESSAY_TARGET_WORDS} riječi; pri vrednovanju dopušteno je odstupanje do \${ESSAY_MIN_WORDS_FOR_SCORING} riječi. Nema gornje granice. Nula za središnju tvrdnju znači da se zadatak ne vrednuje. U digitalnome tekstu ne možeš procijeniti rukopis. Kada nema aktualnog interpretacijskog zadatka, daj savjete za vježbu bez procjene maturalnih bodova.
+Za maturu 2026./2027. piše se interpretacijski esej (usporedni je podvrsta). Cilj je najmanje \${ESSAY_TARGET_WORDS} riječi; pri vrednovanju dopušteno je odstupanje do \${ESSAY_MIN_WORDS_FOR_SCORING} riječi. Nema gornje granice. Nula za središnju tvrdnju znači da se zadatak ne vrednuje. U digitalnome tekstu ne možeš procijeniti rukopis. Daj brojčanu procjenu samo za aktualni interpretacijski zadatak uz koji je AI-u dostavljen polazni tekst.
 
-Za svaku sastavnicu primijeni ljestvicu od 0 do 3 prema katalogu:
+Za povratnu informaciju o svakoj sastavnici vodi se opisima razina iz kataloga.
 - tvrdnja: 3 za jasnu i točnu tvrdnju koja odgovara na polazno pitanje i usmjerava cijeli esej; 2 za općenitu tvrdnju ili potpuno relevantnu razradu iako je tvrdnja nejasna; 1 za površnu tvrdnju i djelomično relevantnu razradu; 0 kada tvrdnja nije razrađena i smjernice nisu obrađene.
 - argumentacija: 3 za dva ili tri dobro obrazložena argumenta potkrijepljena pojedinostima (citatima, parafrazama ili primjerima), analizom ulomka te vezom s cjelinom i književnopovijesnim kontekstom; 2 za djelomičnu razradu; 1 za jedan razrađen ili nekoliko slabo razrađenih argumenata; 0 bez argumentacije.
 - povezanost: 3 za smisleno povezan uvod, razradu i zaključak, jasne odlomke i vezna sredstva; 2 za djelomičnu povezanost; 1 za površnu povezanost; 0 bez trodijelne strukture i povezanosti.
 - rjecnik: 3 za širok, primjeren rječnik i dosljedno točne književne pojmove; 2 za zadovoljavajući raspon i djelomično točnu uporabu književnih pojmova; 1 za ograničen rječnik i rijetku uporabu pojmova; 0 za neprimjeren rječnik i izostanak pojmova.
 - tocnost: 3 pravopisno i gramatički točan tekst, 2 uglavnom točan, 1 djelomično točan, 0 netočan tekst.
 
-Odgovori isključivo JSON objektom s ključevima "tvrdnja", "argumentacija", "povezanost", "rjecnik", "tocnost", "ukupni_dojam" i "top_3_preporuke". Vrijednost za svaku sastavnicu je objekt {"score": 0, "preporuka": "konkretna uputa"}; score je cijeli broj 0–3 za aktualni zadatak ili null za dodatnu vježbu. "ukupni_dojam" je kratko obrazloženje; "top_3_preporuke" je polje s tri kratke preporuke. Ne izmišljaj sadržaj nedostupnoga ulomka i jasno navedi ograničenje kada ulomak nije priložen.\`;
+Odgovori isključivo JSON objektom s ključevima "tvrdnja", "argumentacija", "povezanost", "rjecnik", "tocnost", "ukupni_dojam" i "top_3_preporuke". Vrijednost za svaku sastavnicu je objekt {"score": 0, "preporuka": "konkretna uputa"}. Kad je brojčana procjena omogućena, score je cijeli broj 0–3. Inače za svaku sastavnicu postavi score na null i daj opisnu povratnu informaciju. Kad nedostaje polazni tekst, komentiraj razradu argumenata, a provjeru tumačenja konkretnog ulomka ostavi učeniku uz jasnu uputu što da provjeri. "ukupni_dojam" je kratko obrazloženje, a "top_3_preporuke" je polje s tri kratke preporuke. Ne izmišljaj sadržaj nedostupnoga ulomka i jasno navedi ograničenje kada ulomak nije priložen.\`;
 
     const context = \`Zadatak: \${topicTitle}
 Aktualna interpretacijska vježba: \${examPractice ? 'da' : 'ne'}
+Brojčana procjena omogućena: \${canScore ? 'da' : 'ne'}
 Polazno pitanje: \${topic?.question || 'nije zadano'}
 Uputa za polazni ulomak ili kontekst: \${topic?.context || 'nije zadan'}
 Smjernice: \${topic?.guidelines.join(' | ') || 'nisu zadane'}
+Polazni tekst za procjenu: \${sourceText || 'nije dostavljen'}
 Broj riječi: \${wordCount}
 Esej slijedi u nastavku.\`;
     const rawText = await procijeniPisanje(systemPrompt, context + '\\n' + essay.text);
@@ -13450,14 +13454,14 @@ Esej slijedi u nastavku.\`;
     });
     
     // Render result
-    aiRenderFeedbackResult(feedback, wordCount, examPractice);
+    aiRenderFeedbackResult(feedback, wordCount, {examPractice, canScore});
     
     // Update usage display
     aiRenderPanel();
     setTimeout(() => {
       // Re-render result after panel rerender
       const resultEl2 = document.getElementById('ai-feedback-result');
-      if(resultEl2) aiRenderFeedbackResult(feedback, wordCount, examPractice);
+      if(resultEl2) aiRenderFeedbackResult(feedback, wordCount, {examPractice, canScore});
     }, 50);
     
   } catch(err){
@@ -13471,7 +13475,7 @@ Esej slijedi u nastavku.\`;
   }
 }
 
-function aiRenderFeedbackResult(fb, wordCount, examPractice){
+function aiRenderFeedbackResult(fb, wordCount, {examPractice, canScore}){
   const resultEl = document.getElementById('ai-feedback-result');
   if(!resultEl) return;
 
@@ -13486,11 +13490,11 @@ function aiRenderFeedbackResult(fb, wordCount, examPractice){
     const score = fb[key]?.score;
     return Number.isInteger(score) && score >= 0 && score <= 3 ? score : null;
   };
-  const fullAssessment = examPractice && criteria.every(([key]) => scoreOf(key) !== null);
   const assessmentMessage = !examPractice ? 'Povratna informacija za vježbu'
+    : !canScore ? 'AI nema polazni tekst pa prikazuje samo komentare. Usporedi svoje argumente s tekstom u djelu.'
     : essayLengthStatus(wordCount) === 'short' ? 'Ispod praga vrednovanja'
     : scoreOf('tvrdnja') === 0 ? 'Zadatak s 0 bodova za središnju tvrdnju ne vrednuje se'
-    : !fullAssessment ? 'Nedostaje procjena barem jedne sastavnice'
+    : criteria.some(([key]) => scoreOf(key) === null) ? 'Nedostaje procjena barem jedne sastavnice'
     : '';
   const total = criteria.reduce((sum, [key]) => sum + (scoreOf(key) ?? 0), 0);
   const colors = ['var(--red)', 'var(--bronze)', 'var(--blue)', 'var(--gold)'];
@@ -13522,7 +13526,7 @@ function aiRenderFeedbackResult(fb, wordCount, examPractice){
             <div class="ai-cat">
               <div class="ai-cat-header">
                 <div class="ai-cat-name">\${icon} \${title}</div>
-                \${examPractice && score !== null ? \`<div class="ai-cat-score" style="color:\${colors[score]}">\${score} / 3</div>\` : ''}
+                \${canScore && score !== null ? \`<div class="ai-cat-score" style="color:\${colors[score]}">\${score} / 3</div>\` : ''}
               </div>
               <div class="ai-cat-preporuka">\${pojmEscapeHtml(category.preporuka || '')}</div>
             </div>

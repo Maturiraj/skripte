@@ -10,7 +10,7 @@ export default function FizikaViewer({ subject, onBack }) {
       subject={{ ...subject, modules: physicsModules }}
       onBack={onBack}
       kicker="Prirodoslovno"
-      tagline="Priprema za državnu maturu iz fizike prema ispitnom katalogu za 2026./2027.: teorija, formule, riješeni zadatci i kviz uz svaku temu."
+      tagline="Prvi rok je 7. lipnja 2027. u 9 sati. Ispit traje 180 minuta. Uz svaku temu pronaći ćeš formule, riješene zadatke i kviz."
     />
   )
 }

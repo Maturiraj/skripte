@@ -294,7 +294,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
       <div class="sc">
         <span class="sc-ico hchip go">klasična grčka + rimska</span>
         <div class="sc-name">⏱ Kvantitativni (metrički) sustav</div>
-        <div class="sc-desc">Broji se <strong>dužina slogova</strong> (dugi ⎼ vs. kratki ∪). Klasični Homer, Vergilije, Ovidije. Temelji se na prirodnoj dužini vokala. <em>Ne funkcionira u hrv. jer hrvatski nema razliku dugo/kratko fonološki aktivnu na toj razini.</em></div>
+        <div class="sc-desc">Broji se <strong>dužina slogova</strong> (dugi ⎼ vs. kratki ∪). Klasični Homer, Vergilije, Ovidije. Temelji se na prirodnoj dužini vokala. <em>Hrvatski razlikuje duge i kratke slogove. U hrvatskoj se stihovnoj tradiciji metar često temelji na broju slogova.</em></div>
       </div>
       <div class="sc">
         <span class="sc-ico hchip te">engleski, njemački</span>
@@ -880,8 +880,8 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
         <div class="sc-name">⏱ Kvantitativni (metrički)</div>
         <div class="sc-desc">
           <strong>Broji se dužina slogova.</strong> Klasični grčki i latinski jezici imaju fonološki aktivnu razliku između <em>dugih</em> (⎼) i <em>kratkih</em> (∪) slogova.<br><br>
-          <em>Primjer:</em> Homerov heksametar = 6 daktila (⎼∪∪) s tolerantim varijacijama.<br><br>
-          <strong>Zašto NE radi u hrv.:</strong> U hrvatskom razlika dugo/kratko nije sustavna metrički — imamo naglaske (uzlazni, silazni, dug, kratak), ali ne klasične stope kao princip.<br><br>
+          <em>Primjer:</em> Homerov heksametar ima šest stopa. Daktil čine jedan dugi i dva kratka sloga.<br><br>
+          <strong>U hrvatskome stihu:</strong> prevladavaju drugi metrički obrasci. Hrvatski razlikuje duge i kratke slogove, a raspored duljina u antičkom se stihu provjerava prema pravilima kvantitativne metrike.<br><br>
           <strong>Primjeri:</strong> Homer (Ilijada, Odiseja), Vergilije (Eneida), Ovidije (Metamorfoze).
         </div>
       </div>
@@ -1005,9 +1005,9 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
         </div>
         <div class="scene-body">
           <div class="scene-why">
-            <b>Struktura:</b> <code>⎼ ∪ ∪</code> — <strong>naglašen + 2 nenaglašena</strong> (valoviti ritam, „tečni")<br><br>
+            <b>Struktura:</b> <code>⎼ ∪ ∪</code> — <strong>dugi + dva kratka sloga</strong> u antičkoj metrici<br><br>
             
-            <b>Shema stiha:</b> <code>⎼ ∪ ∪ ⎼ ∪ ∪ ⎼ ∪ ∪ ⎼ ∪ ∪</code> (klasični heksametar ima 6 daktila)<br><br>
+            <b>Primjer rasporeda šest stopa:</b> <code>⎼ ∪ ∪ | ⎼ ∪ ∪ | ⎼ ∪ ∪ | ⎼ ∪ ∪ | ⎼ ∪ ∪ | ⎼ ×</code>. Posljednja je stopa dvosložna, a završni slog može biti dug ili kratak. U ranijim stopama moguće su zamjene spondejem.<br><br>
 
             <b>Primjer — Homerov stih (Ilijada, prijevod Maretić):</b><br>
             <div style="background:var(--dim-br);padding:12px;border-radius:var(--r1);margin:10px 0;font-family:var(--serif);font-size:15px;line-height:2">
@@ -3237,16 +3237,16 @@ const KVIZ_Q=[
   {q:'Talijanski sonet Petrarce koristi koji stih?',o:['Aleksandrinac','Jedanaesterac (endecasillabo)','Deseterac','Osmerac'],t:1,e:'Jedanaesterac — klasični stih talijanske renesanse (Dante, Petrarca, Tasso). U sonetu 14 stihova × 11 slogova. U hrv. modernu preuzimaju Matoš, Ujević, Kranjčević za hrv. sonete.'},
   {q:'Shema AABB označava koju rimu?',o:['Obgrljenu rimu','Parnu rimu','Ukrštenu rimu','Slobodnu rimu'],t:1,e:'Parna rima — prvi i drugi stih se rimuju, treći i četvrti se rimuju. Rima povezuje susjedne retke, česta u didaktici i dječjoj poeziji. Marulićeva Judita (H12) u distisima AABB.'},
   {q:'Koja shema povezuje prvi i treći te drugi i četvrti stih?',o:['Obgrljena (ABBA)','Bez rime','Ukrštena (ABAB)','Parna (AABB)'],t:2,e:'Ukrštena rima povezuje nepriležne retke u katrenu.'},
-  {q:'Petrarkin (talijanski) sonet ima rimu:',o:['ABAB ABAB CDC DCD','ABBA ABBA CDC DCD','AABB CCDD EEFF GG','ABAB CDCD EFEF GG'],t:1,e:'Talijanski sonet ima 2 obgrljena katrena (ABBA ABBA) + 2 terceta (CDC DCD ili CDE CDE). Engleski (Shakespeareov) ima ABAB CDCD EFEF GG — 3 ukrštena katrena + distih.'},
+  {q:'Koja shema prikazuje talijanski sonet s obgrljenom rimom u obama katrenima?',o:['ABAB ABAB CDC DCD','ABBA ABBA CDC DCD','AABB CCDD EEFF GG','ABAB CDCD EFEF GG'],t:1,e:'ABBA ABBA pokazuje obgrljenu rimu u obama katrenima. U tercinama je CDC DCD jedna od mogućih shema. Talijanski sonet može imati i ukrštenu rimu u katrenima.'},
   {q:'Ženska rima je:',o:['Rima od 2 sloga s naglaskom na pretposljednjem (cvijete/svijete)','Rima od 1 sloga s naglaskom na zadnjem (dán/smán)','Rima koju pišu žene','Rima samo u vokalima (zemlja/vrela)'],t:0,e:'Ženska rima — dvosložna, naglasak na pretposljednjem slogu. Dominira hrv. jer naš jezik ima pokretni naglasak na pretposljednjem slogu mnogih riječi. Muška je jednosložna (dán/smán).'},
   {q:'„zemlja / vrela" — kakva je to rima?',o:['Nepotpuna (asonancijska) — samo vokali se podudaraju','Čista rima','Unutarnja rima','Ženska rima'],t:0,e:'Nepotpuna rima (asonancijska) — podudaraju se samo samoglasnici (e-a), ali suglasnici (mlj vs. rl) nisu isti. Moderni pjesnici namjerno koriste za prirodniji zvuk.'},
   {q:'Koliko stihova ima sonet?',o:['10 (2 kvinteta)','16 (2 oktave)','12 (3 kvarteta)','14 (4+4+3+3)'],t:3,e:'Sonet ima 14 stihova organizirani kao 2 katrena + 2 terceta (talijanski) ili 3 katrena + distih (engleski). Voli (obrat) nakon 8. stiha. Najprestižnija europska fiksna forma.'},
   {q:'Koliko stihova ima oktava?',o:['8','6','12','4'],t:0,e:'Oktava je osmerostihovna strofa. Osmerac je jedan stih od osam slogova.'},
   {q:'Marulićev distih u Juditi (H12) čine:',o:['Varijabilan broj slobodnih stihova','4 stiha osmerca','2 stiha dvostruko rimovanog dvanaesterca','3 stiha deseterca'],t:2,e:'Marulićeva Judita koristi distih (2 stiha) sa dvostruko rimovanim dvanaestercem — svaki stih 12 slogova s cezurom 6+6 i dva para srokova u distihu.'},
-  {q:'Šimićeva pjesma „Opomena" (3 stiha: Čovječe pazi / da ne ideš malen / ispod zvijezda!) ima strofu:',o:['Klasični tercet s terza rimom','Slobodni tercet','Distih','Kvartet'],t:1,e:'Slobodni tercet — 3 stiha, ali bez terza rime (ABA BCB) i bez fiksnog metra. Šimić koristi tercet kao ekspresionističku minimalnu jedinicu. Ekonomija izraza.'},
-  {q:'Klasični heksametar (Homer, Ilijada) koristi koju stopu?',o:['Jamb (∪ ⎼)','Trohej (⎼ ∪)','Anapest (∪ ∪ ⎼)','Daktil (⎼ ∪ ∪)'],t:3,e:'Daktil (⎼ ∪ ∪) — naglašen + 2 nenaglašena sloga. Klasični heksametar ima 6 daktila po stihu (s varijacijama). Homer (Ilijada, Odiseja), Vergilije (Eneida).'},
+  {q:'Kako se naziva početna trostihovna strofa Šimićeve Opomene, u kojoj nema stalnoga metra ni sheme rime?',o:['Klasični tercet s terza rimom','Slobodni tercet','Distih','Kvartet'],t:1,e:'Početna je strofa slobodni tercet. Ima tri stiha i nema stalan metrički obrazac ni zadanu shemu rime.'},
+  {q:'Koja stopa daje ime daktilskome heksametru u Homerovim epovima?',o:['Jamb (∪ ⎼)','Trohej (⎼ ∪)','Anapest (∪ ∪ ⎼)','Daktil (⎼ ∪ ∪)'],t:3,e:'Antički daktil čine jedan dugi i dva kratka sloga. Daktilski heksametar ima šest stopa. U prvim četirima stopama daktil može zamijeniti spondej, peta je uglavnom daktil, a posljednja ima dva sloga.'},
   {q:'„Što se bijeli u gori zelenoj" (Hasanaginica) pokazuje tendenciju koje stope?',o:['Daktil (⎼ ∪ ∪)','Jamb (∪ ⎼)','Trohej (⎼ ∪)','Anapest (∪ ∪ ⎼)'],t:2,e:'Trohej (⎼ ∪) — naglašen + nenaglašen slog. Hrv. narodni deseterac tendira trohejskoj kadenci jer naglasci često padaju na prve slogove riječi (Što / se, bi-jeli). Mažuranić (H14) preuzima ovaj ritam.'},
-  {q:'Koja metrička sustav dominira hrv. poezijom?',o:['Silabički (broji se broj slogova)','Kvantitativni (dugi vs. kratki slogovi)','Mješoviti kvantitativno-akcenatski','Akcenatski (raspored naglasaka)'],t:0,e:'Silabički sustav — hrv. broji samo broj slogova, cezura je ključna za ritam. Kvantitativni (klasični grčki) ne radi u hrv. jer nemamo fonološki aktivnu razliku dugo/kratko. U moderni su prisutni silabičko-akcenatski elementi.'},
+  {q:'Kako se naziva sustav u kojem je temeljno pravilo stalan broj slogova u stihu?',o:['Silabički (broji se broj slogova)','Kvantitativni (dugi vs. kratki slogovi)','Mješoviti kvantitativno-akcenatski','Akcenatski (raspored naglasaka)'],t:0,e:'U silabičkome sustavu osnovno je mjerilo broj slogova. Hrvatski razlikuje duge i kratke slogove, a stihovi hrvatske tradicije ne moraju slijediti antički kvantitativni obrazac.'},
   {q:'Shakespeareov jambski peterostopnik ima koliko stopa po stihu?',o:['3 jamba (6 slogova)','6 jambova (12 slogova)','4 jamba (8 slogova)','5 jambova (10 slogova)'],t:3,e:'Iambic pentameter — 5 jambova (∪⎼ ∪⎼ ∪⎼ ∪⎼ ∪⎼) = 10 slogova po stihu. Osnovni stih Shakespeareovih sonetova i drama. U hrv. moderni (Matoš, Ujević) također tendira jambska kadenca.'},
   {q:'U kojem stihu je cezura nakon 4. sloga?',o:['Samo aleksandrinac (6+6)','Deseterac (4+6) i osmerac (4+4)','Samo deseterac (4+6)','Samo dvanaesterac (6+6)'],t:1,e:'Cezura nakon 4. sloga javlja se u desetercu (4+6, Mažuranić H14) i u osmercu (4+4, Gundulić H13). U dvanaestercu (Marulić, H12) i aleksandrincu cezura je nakon 6. sloga.'},
   {q:'Što je cezura?',o:['Pauza između stihova','Broj slogova u stihu','Fiksna stanka (pauza) unutar stiha','Rima na kraju stiha'],t:2,e:'Cezura je ritmička stanka UNUTAR stiha — pauza koja dijeli stih na polustihove. U narodnom desetercu uvijek nakon 4. sloga. Različito od opkoračenja (prijelaz između stihova).'},

@@ -349,9 +349,9 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
         <thead><tr><th>Primjer</th><th>Figura</th><th>Djelo (H#)</th><th>Učinak</th></tr></thead>
         <tbody>
           <tr><td><em>„Ne lomi, pobro, krstova!"</em></td><td><strong>Apostrofa + retoričko pitanje</strong></td><td>Mažuranić, Smail-aga (H14)</td><td>Molba koja intenzivira dramu</td></tr>
-          <tr><td><em>„Boj se onog tko je vikô plakat'"</em></td><td><strong>Paradoks</strong></td><td>Mažuranić (H14)</td><td>Moralna mudrost u obrnutoj logici</td></tr>
+          <tr><td><em>„Što više učim, sve manje znam.”</em></td><td><strong>Paradoks</strong></td><td>Ogledni primjer</td><td>Učenje otkriva granice vlastitoga znanja.</td></tr>
           <tr><td><em>„Dubravka, ti si sloboda slatka"</em></td><td><strong>Personifikacija + alegorija</strong></td><td>Gundulić, Dubravka (H13)</td><td>Dubrovnik kao djevojka-sloboda</td></tr>
-          <tr><td><em>„Od prvog dana... borim se protiv Glembaya u sebi"</em></td><td><strong>Metafora + kontrast</strong></td><td>Krleža, Glembajevi (H16)</td><td>Unutarnja borba kao identitetski sukob</td></tr>
+          <tr><td><em>„borim protiv Glembaja u samome sebi”</em></td><td><strong>Metafora + kontrast</strong></td><td>Krleža, Glembajevi (H16)</td><td>Unutarnja borba kao identitetski sukob</td></tr>
           <tr><td><em>„Cvrkut ptica u vrtu."</em></td><td><strong>Ironija (kontekstna)</strong></td><td>Krleža (H16)</td><td>Priroda ravnodušna prema tragediji</td></tr>
         </tbody>
       </table>
@@ -533,14 +533,14 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
             <b>Primjeri iz hrv. književnosti:</b><br>
             • <em>„Dubravka, ti si sloboda slatka"</em> — Gundulić, Dubravka (<strong>H13</strong>). Dubravka = Dubrovnik. Sloboda opisana kao „slatka" (okusna metafora).<br>
             • <em>„Čelična pesnica tirana"</em> — tip metafore kod Mažuranića (<strong>H14</strong>). Moć diktature opisana kao metal.<br>
-            • <em>„Borim se protiv Glembaya u sebi"</em> — Leone, Krleža (<strong>H16</strong>). Obiteljsko nasljedstvo kao unutarnji neprijatelj.<br>
+            • <em>„borim protiv Glembaja u samome sebi”</em> — Leone, Krleža (<strong>H16</strong>). Obiteljsko nasljedstvo kao unutarnji neprijatelj.<br>
             • <em>„Dekorativni pano civilizacije u agoniji"</em> — Krleža o Glembajevima (<strong>H16</strong>). Društvena klasa kao slika koja umire.<br>
             • <em>„More plače"</em> — personificirajuća metafora. More = biće koje osjeća.<br>
             • <em>„Zora rudi"</em> — zora opisana kao nešto što „rumeni".<br><br>
             <b>Kako prepoznati:</b> Traži riječi koje <em>ne znače doslovno ono što znače</em>. Ako ne ide „u stvarnosti", a ipak razumiješ — to je metafora. „More plače" — more nema suze, ali razumiješ sliku.<br><br>
             <b>Česta zabuna:</b> <strong>Metafora vs. usporedba.</strong> Usporedba ima „kao/poput/nalik" („hrabar kao lav"). Metafora je izravna („on je lav"). <strong>Metafora vs. metonimija.</strong> Metafora = sličnost (zamišljena veza). Metonimija = stvarna povezanost („popio je čašu" = sadržaj).<br><br>
             <b>Funkcija:</b> Slikovitost, emocionalna gustoća, sažimanje ideje. Omogućuje pisanju da „pokaže" a ne samo „kaže".<br><br>
-            <b>🎯 Esejski savjet:</b> Prepoznati metaforu nije dovoljno — <em>objasni što zamjenjuje</em>. Loše: „Autor koristi metaforu." Dobro: „Metafora 'borim se protiv Glembaya u sebi' pretvara biološko nasljedstvo u unutarnjeg neprijatelja kojeg Leone pokušava pobijediti."
+            <b>🎯 Esejski savjet:</b> Prepoznati metaforu nije dovoljno — <em>objasni što zamjenjuje</em>. Loše: „Autor koristi metaforu." Dobro: „Metafora 'borim protiv Glembaja u samome sebi' pretvara biološko nasljedstvo u unutarnjeg neprijatelja kojeg Leone pokušava pobijediti."
           </div>
         </div>
       </div>
@@ -673,7 +673,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
             <b>Primjeri:</b><br>
             • <em>„Milijun puta sam ti rekao!"</em> — svakodnevni primjer.<br>
             • <em>„Plakala je more suza"</em> — pretjerivanje tuge.<br>
-            • <em>„Tisuću Turaka"</em> (Mažuranić, <strong>H14</strong>) — brojčano pretjerivanje za dojam.<br>
+            • <em>„Zvao sam te tisuću puta.”</em> (ogledni primjer) — brojčano pretjerivanje za dojam.<br>
             • <em>„Svi su Glembajevi prokleti — ubojice i varalice!"</em> (Barboczyjeva legenda, <strong>H16</strong>) — apsolutizacija.<br>
             • <em>„Umire od stida"</em> — preuveličanje emocije.<br><br>
             <b>Kako prepoznati:</b> Traži <em>ekstremna kvantificiranja</em> (milijun, tisuću, nikad, uvijek, svi) ili <em>fizički nemoguće</em> tvrdnje.<br><br>
@@ -766,7 +766,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
           <div class="scene-why">
             <b>Definicija:</b> Izjava koja je <strong>naizgled besmislena ili kontradiktorna</strong>, ali pri dubljem promišljanju otkriva istinu.<br><br>
             <b>Primjeri:</b><br>
-            • <em>„Boj se onog tko je vikô plakat"</em> — Mažuranić, Smrt Smail-age (<strong>H14</strong>). Slab = opasan. Paradoks moralne mudrosti.<br>
+            • <em>„Što više učim, sve manje znam.”</em> — učenjem postajemo svjesniji granica vlastitoga znanja.<br>
             • <em>„Manje je više"</em> — minimalistička filozofija.<br>
             • <em>„Znam da ništa ne znam"</em> — Sokrat.<br>
             • <em>„Sloboda je odgovornost"</em> — filozofski paradoks.<br>
@@ -1141,7 +1141,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
           <div class="scene-why">
             <b>Definicija:</b> <strong>Izravno oslovljavanje</strong> odsutne osobe, mrtve osobe, predmeta, apstraktnog pojma ili prirode. Govornik prekida pripovijedanje da se <em>obrati</em> nekome/nečemu.<br><br>
             <b>Primjeri iz hrv. književnosti:</b><br>
-            • <em>„O Dubravko, slatka slobodo!"</em> — Gundulić (<strong>H13</strong>) — apostrofa slobode.<br>
+            • <em>„O lijepa, o draga, o slatka slobodo”</em> — Gundulić (<strong>H13</strong>) — apostrofa slobode.<br>
             • <em>„Ne lomi, pobro, krstova!"</em> — Mažuranić (<strong>H14</strong>) — apostrofa Crnogorca.<br>
             • <em>„Smrti, gdje je tvoja pobjeda?"</em> — kršćansko pjesništvo.<br>
             • <em>„O ti nezemaljska ljepoto!"</em> — romantičarska poezija.<br>
@@ -1407,7 +1407,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
           <div class="scene-why">
             <b>Definicija:</b> Ponavljanje iste riječi ili fraze na <strong>početku</strong> uzastopnih stihova, rečenica ili odlomaka.<br><br>
             <b>Primjeri:</b><br>
-            • <em>„Tebe Boga hvalimo, Tebe Gospoda ispovijedamo, Tebe vječni Oca sva zemlja časti..."</em> — Te Deum, liturgijska anafora.<br>
+            • <em>„Vratit ću se sutra, vratit ću se po kiši, vratit ću se po mraku.”</em> — ogledni primjer anafore.<br>
             • <em>„Bez tebe nema zore, Bez tebe nema sunca, Bez tebe nema mene..."</em> — tipičan obrazac ljubavne lirike.<br>
             • Shakespeare, Sonet 66: <em>„Tir'd with all these, for restful death I cry..."</em> — „Tir'd with all these" ponavljano.<br>
             • <em>„Ja sam došao, ja sam vidio, ja sam pobijedio"</em> (Cezar) — anaforičko „ja sam".<br>
@@ -2015,7 +2015,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
         </div>
         <div class="fc-back">
           <div class="fc-label">DEFINICIJA</div>
-          <div class="fc-def">Prijenos značenja na temelju sličnosti. Najvažnija figura u književnosti. Primjer: „More plače" (more kao biće koje osjeća) ili „Borim se protiv Glembaya u sebi" (Krleža, H16).</div>
+          <div class="fc-def">Prijenos značenja na temelju sličnosti. Najvažnija figura u književnosti. Primjer: „More plače" (more kao biće koje osjeća) ili „borim protiv Glembaja u samome sebi” (Krleža, H16).</div>
           <div class="fc-cat">trop</div>
         </div>
       </div>
@@ -2115,17 +2115,17 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
       <div class="cs-category">
         <div class="cs-cat-title">🎨 TROPI — figure značenja (15)</div>
         <div class="cs-figures">
-          <div class="cs-fig"><b>Metafora</b> — prijenos značenja po sličnosti. <em>„Borim se protiv Glembaya u sebi" (H16).</em></div>
+          <div class="cs-fig"><b>Metafora</b> — prijenos značenja po sličnosti. <em>„borim protiv Glembaja u samome sebi” (H16).</em></div>
           <div class="cs-fig"><b>Metonimija</b> — prijenos po stvarnoj povezanosti. <em>„Popio je čašu" (sadržaj).</em></div>
           <div class="cs-fig"><b>Sinekdoha</b> — dio za cjelinu ili obrnuto. <em>„Tisuću duša se skupilo."</em></div>
           <div class="cs-fig"><b>Personifikacija</b> — ljudska osobina pripisana neživom. <em>„More plače, nebo šuti."</em></div>
           <div class="cs-fig"><b>Alegorija</b> — cijelo djelo s prenesenim značenjem. <em>Dubravka = Dubrovnik (H13).</em></div>
           <div class="cs-fig"><b>Simbol</b> — predmet s apstraktnim značenjem. <em>Portreti u Glembajevima = prokletstvo (H16).</em></div>
-          <div class="cs-fig"><b>Hiperbola</b> — namjerno pretjerivanje. <em>„Tisuću Turaka" (H14).</em></div>
+          <div class="cs-fig"><b>Hiperbola</b> — namjerno pretjerivanje. <em>„Zvao sam te tisuću puta.”.</em></div>
           <div class="cs-fig"><b>Litota</b> — namjerno umanjivanje. <em>„Nije baš najpametniji" (= glup).</em></div>
           <div class="cs-fig"><b>Ironija</b> — kaže se jedno, misli drugo. <em>„Cvrkut ptica u vrtu" — finale Glembajevih (H16).</em></div>
           <div class="cs-fig"><b>Oksimoron</b> — dvije suprotne riječi. <em>„Hladno sunce", „slatka tuga".</em></div>
-          <div class="cs-fig"><b>Paradoks</b> — cijela izjava kontradiktorna s istinom. <em>„Boj se onog tko je vikô plakat" (H14).</em></div>
+          <div class="cs-fig"><b>Paradoks</b> — prividno proturječan iskaz u kojem možemo otkriti smisao. <em>„Što više učim, sve manje znam.” (H14).</em></div>
           <div class="cs-fig"><b>Eufemizam</b> — ublaženi izraz neugodnog. <em>„Preminuo je" (= umro).</em></div>
           <div class="cs-fig"><b>Usporedba</b> — „kao/poput/nalik". <em>„Angelika stoji kao lutka" (H16).</em></div>
           <div class="cs-fig"><b>Antonomazija</b> — ime zamijenjeno opisom ili obrnuto. <em>„Don Juan" = zavodnik.</em></div>
@@ -3070,22 +3070,22 @@ const CITATI=[]; /* Legacy H12 array - dead code, replaced by CIT_DATA2 */
 const POJMOVI=[]; /* Legacy H12 array - dead code, replaced by POJM_DATA2 */
 
 const KVIZ_Q=[
-  {q:'„Borim se protiv Glembaya u sebi" (Leone, Krleža, H16) — koja figura dominira?',o:['Personifikacija','Hiperbola','Metafora','Usporedba'],t:2,e:'Metafora. Leone koristi prijenos značenja: „Glembay u sebi" = biološko/klasno nasljedstvo. Borba nije doslovna, ali razumijemo sliku unutarnjeg sukoba.'},
+  {q:'„borim protiv Glembaja u samome sebi” (Leone, Krleža, H16) — koja figura dominira?',o:['Personifikacija','Hiperbola','Metafora','Usporedba'],t:2,e:'Metafora. Leone koristi prijenos značenja: „Glembay u sebi" = biološko/klasno nasljedstvo. Borba nije doslovna, ali razumijemo sliku unutarnjeg sukoba.'},
   {q:'„More plače, nebo šuti" — koja figura?',o:['Personifikacija','Alegorija','Usporedba','Metafora'],t:0,e:'Personifikacija — pripisivanje ljudskih osobina prirodi (more „plače", nebo „šuti"). Najčešća figura u lirskoj poeziji.'},
   {q:'Gundulićeva Dubravka (H13) kao cjelina prikazuje Dubrovnik kao djevojku-slobodu. To je primjer:',o:['Metafore','Usporedbe','Alegorije','Simbola'],t:2,e:'Alegorija — cijelo djelo ima preneseno značenje. Dubravka = Dubrovnik, pastirska idila = dubrovačka sloboda. Alegorija je šira od metafore (lokalna slika) ili simbola (pojedinačni predmet).'},
-  {q:'„Tisuću Turaka" (Mažuranić, Smail-aga, H14) — koja figura?',o:['Ironija','Hiperbola','Metafora','Sinekdoha'],t:1,e:'Hiperbola — namjerno pretjerivanje brojem radi epskog dojma. Tipična figura narodne i junačke epike.'},
-  {q:'„Boj se onog tko je vikô plakat" (Mažuranić, H14) — koja figura?',o:['Paradoks','Ironija','Hiperbola','Oksimoron'],t:0,e:'Paradoks — naizgled besmislena izjava koja otkriva dublju istinu. Onaj koji je plakao (slab) opasniji je od snažnog, jer razumije bol. Paradoks = cijela rečenica (razlika od oksimorona koji je dvije riječi).'},
+  {q:'„Zvao sam te tisuću puta.” (ogledni primjer) — koja figura?',o:['Ironija','Hiperbola','Metafora','Sinekdoha'],t:1,e:'Broj tisuću preuveličava broj poziva i tako naglašava govornikovo nezadovoljstvo.'},
+  {q:'„Što više učim, sve manje znam.” Koja figura ističe neočekivano značenje cijeloga iskaza?',o:['Paradoks','Ironija','Hiperbola','Oksimoron'],t:0,e:'Iskaz izgleda proturječno. Stjecanjem znanja postajemo svjesniji onoga što još ne znamo.'},
   {q:'„Cvrkut ptica u vrtu" kao finale Krležinih Glembajevih (H16) — koja je figura?',o:['Metafora','Personifikacija','Onomatopeja','Situacijska ironija'],t:3,e:'Situacijska ironija. Priroda (ptice) ravnodušna prema tragediji koja se upravo dogodila u palači (dvije smrti). Kontrast životnog cvrkuta i ljudske katastrofe.'},
   {q:'„Angelika stoji kao lutka" (Krleža, Glembajevi, H16) — koja figura?',o:['Personifikacija','Usporedba','Epitet','Metafora'],t:1,e:'Usporedba — prisutnost riječice „kao" je ključna. Da Krleža napisao „Angelika je lutka", bila bi metafora. S „kao" → usporedba.'},
   {q:'„Popio je čašu" (misli se: sadržaj čaše) — koja figura?',o:['Hiperbola','Metonimija','Sinekdoha','Metafora'],t:1,e:'Metonimija — prijenos značenja na temelju stvarne (ne imaginarne) povezanosti. Čaša ↔ sadržaj čaše je stvarna veza u svijetu (posuda/sadržaj).'},
-  {q:'„O Dubravko, slatka slobodo!" (Gundulić, H13) — koja figura?',o:['Metafora','Personifikacija','Apostrofa','Simbol'],t:2,e:'Apostrofa — izravno oslovljavanje apstraktnog pojma (slobode) kao da je osoba. Tipična barokna retorička figura. „O!" je signal apostrofe.'},
+  {q:'„O lijepa, o draga, o slatka slobodo” (Gundulić, Dubravka, III. 9.). Koja figura opisuje izravno obraćanje slobodi?',o:['Metafora','Personifikacija','Apostrofa','Simbol'],t:2,e:'Lirski se glas izravno obraća slobodi. Apostrofu prepoznajemo po obraćanju, uključujući vokativ slobodo.'},
   {q:'U ulomku „bujna zora, junačka srca, zlatni Dubrovnik" dominira figura:',o:['Personifikacija','Epitet','Metafora','Simbol'],t:1,e:'Epitet — ukrasni pridjevi (bujna, junačka, zlatni) koji dodaju emocionalnu ili estetsku boju imenicama. Bez njih tekst bi bio razumljiv, ali bez poetskog učinka.'},
   {q:'„Privid ↔ Istina" je glavni tematski okvir Glembajevih (H16). Koja figura?',o:['Kontrast / antiteza','Oksimoron','Metafora','Paradoks'],t:0,e:'Kontrast (antiteza) — suprotstavljanje dvaju pojmova kao strukturna os djela. Krleža gradi cijelu dramu na ovoj opoziciji: bogatstvo/laž, ljepota/ubojstvo, čast/krađa.'},
   {q:'„Zar je ovo moguće?" u kontekstu gdje svi znaju odgovor — koja figura?',o:['Retoričko pitanje','Uzvik','Ironija','Apostrofa'],t:0,e:'Retoričko pitanje — pitanje koje ne očekuje odgovor (ili odgovor je očit). Izražava nevjericu, emociju, patetski stav. Česta u H14 Mažuraniću i H16 Krleži.'},
   {q:'Hasanaginica: „Što se bijeli u gori zelenoj? Al su snjegovi, al su labudovi? Niti su snjegovi, nit labudovi, nego šator age Hasan-age." Koja figura?',o:['Gradacija','Anafora','Paralelizam','Slavenska antiteza'],t:3,e:'Slavenska antiteza — specifična figura južnoslavenske narodne poezije. Troslojna struktura: (1) pitanje, (2) lažni odgovori, (3) pravi odgovor. Česta u nar. pjesmama i H14 Mažuraniću koji oponaša nar. stil.'},
-  {q:'„Tebe Boga hvalimo, Tebe Gospoda ispovijedamo, Tebe vječni Oca časti" (Te Deum) — koja figura?',o:['Anafora','Simploka','Epifora','Paralelizam'],t:0,e:'Anafora — ponavljanje iste riječi „Tebe" na POČETKU uzastopnih stihova. Anafora = početak, Epifora = kraj. Ovdje je početak.'},
+  {q:'„Vratit ću se sutra, vratit ću se po kiši, vratit ću se po mraku.” Kako se zove ponavljanje istih riječi na početku uzastopnih dijelova iskaza?',o:['Anafora','Simploka','Epifora','Paralelizam'],t:0,e:'Anafora je ponavljanje iste riječi ili izraza na početku uzastopnih dijelova iskaza. Ovdje se ponavlja izraz vratit ću se.'},
   {q:'„Došao, vidio, pobijedio" (Cezar) — koja figura?',o:['Anafora','Asindeton','Gradacija (klimaks)','Paralelizam'],t:2,e:'Gradacija — postupno pojačavanje (klimaks). Od jednostavne radnje (došao) preko spoznaje (vidio) do konačnog trijumfa (pobijedio). Također je i asindeton (bez veznika), ali dominantna figura je gradacija.'},
-  {q:'„Lijepa si, Hrvatska, moja!" — koja figura karakterizira obrnut red riječi?',o:['Apostrofa','Inverzija','Uzvik','Paralelizam'],t:1,e:'Inverzija — obrnut red riječi (pridjev prije imenice, vokativ na kraju). Normalni red bio bi: „Moja Hrvatska je lijepa." Inverzija naglašava „lijepa" i stvara poetski ton. Apostrofa je prisutna („Hrvatska moja"), ali pitanje je o redu riječi.'},
+  {q:'„Lijepa si, Hrvatska, moja!" — koja figura karakterizira obrnut red riječi?',o:['Apostrofa','Inverzija','Uzvik','Paralelizam'],t:1,e:'Inverzija je izmijenjen red riječi. Posvojna zamjenica moja dolazi iza imenice Hrvatska. Izravno je obraćanje također prisutno, a pitanje traži postupak u redu riječi.'},
   {q:'„Sunce sjaji, srce pjeva, duh se diže" — ista sintaktička struktura kroz tri rečenice. Koja figura?',o:['Gradacija','Epifora','Anafora','Paralelizam'],t:3,e:'Paralelizam — tri rečenice imaju identičan obrazac (subjekt + predikat). Nije anafora jer se ne ponavlja ista riječ, nego struktura.'},
   {q:'„I u dubinu / mora pada zrak jeseni plavi" — rečenica se lomi kroz dva stiha. Koja figura?',o:['Paralelizam','Inverzija','Opkoračenje (enjambement)','Cezura'],t:2,e:'Opkoračenje — sintaktička cjelina prelazi iz jednog stiha u sljedeći. „I u dubinu" (kraj prvog stiha) nastavlja „mora pada" (početak drugog). Moderna poezija često koristi.'},
   {q:'„Vidio, čuo, razumio, prihvatio" — što ima za temelj?',o:['Klimaks (uzlazna gradacija)','Paralelizam','Asindeton','Antiklimaks'],t:0,e:'Klimaks — uzlazna gradacija od fizičkog (vidio, čuo) preko kognitivnog (razumio) do voljnog (prihvatio). Svaki sljedeći element intenzivniji. Asindeton (bez „i") je sekundarno prisutan.'},
@@ -3114,7 +3114,7 @@ const DIAG0_Q=[
   {q:'Koja figura je „More plače, nebo šuti"?',o:['Metafora','Personifikacija','Usporedba','Epitet'],t:1},
   {q:'Koja figura je „Sve znam — i ništa ne razumijem"?',o:['Oksimoron','Paradoks','Antiteza','Hiperbola'],t:1},
   {q:'Koja je razlika između aliteracije i asonance?',o:['Aliteracija je samoglasnik, asonanca suglasnik','Aliteracija je suglasnik, asonanca samoglasnik','Iste su','Obje su tipovi rime'],t:1},
-  {q:'„Boj se onog tko je vikô plakat" — koja figura?',o:['Hiperbola','Metafora','Paradoks','Ironija'],t:2},
+  {q:'„Što više učim, sve manje znam.” — koja figura?',o:['Hiperbola','Metafora','Paradoks','Ironija'],t:2},
   {q:'Koja se figura javlja na POČETKU uzastopnih stihova?',o:['Epifora','Anafora','Simploka','Gradacija'],t:1}
 ];
 const TAB_NAMES=['Teorija','Tropi','Figure riječi','Figure rečenice','Figure zvuka','Scanner+Drill','Kviz','Cheat sheet'];
@@ -3307,7 +3307,7 @@ function scannerClear(){
 function scannerDemo(){
   const ta = document.getElementById('scanner-in');
   if(!ta) return;
-  ta.value = \`More plače, nebo šuti — zora rudi,\\ndaleko sunce sjedi na obali.\\nTiho, tiho kao duša u duši,\\nmoli se pjesnik modra mora vali.\\n\\nO Dubravko, slatka slobodo!\\nO rodna zemljo, bijel grade mati!\\nZnam da ti je vječna sreća suza\\ni da ćeš u njoj svoju dušu sprati.\`;
+  ta.value = \`More plače, nebo šuti — zora rudi,\\ndaleko sunce sjedi na obali.\\nTiho, tiho kao duša u duši,\\nmoli se pjesnik modra mora vali.\\n\\nO zemljo moja!\\nO rodna zemljo, bijel grade mati!\\nZnam da ti je vječna sreća suza\\ni da ćeš u njoj svoju dušu sprati.\`;
   scannerCount();
   scannerGo();
 }
@@ -3799,7 +3799,7 @@ const MATCH_DATA={
   // MEDIUM — 6 figura s konkretnim primjerima iz djela
   medium:[
     {a:'Apostrofa',b:'„Ne lomi, pobro, krstova!" (Mažuranić, H14)'},
-    {a:'Paradoks',b:'„Boj se onog tko je vikô plakat" (Mažuranić, H14)'},
+    {a:'Paradoks',b:'„Što više učim, sve manje znam.”'},
     {a:'Alegorija',b:'Dubravka = Dubrovnik (Gundulić, H13)'},
     {a:'Ironija',b:'„Cvrkut ptica u vrtu" — kraj Glembajevih (Krleža, H16)'},
     {a:'Kontrast',b:'Privid ↔ istina — glavna osa Glembajevih (H16)'},
@@ -3905,14 +3905,14 @@ function mgClick(el){
 ═══════════════════════════════════ */
 const FC_DATA=[
   // === TROPI (8) ===
-  {t:'Metafora',d:'Prijenos značenja na temelju sličnosti. „More plače", „Borim se protiv Glembaya u sebi" (Krleža, H16).',kat:'trop'},
+  {t:'Metafora',d:'Prijenos značenja na temelju sličnosti. „More plače", „borim protiv Glembaja u samome sebi” (Krleža, H16).',kat:'trop'},
   {t:'Personifikacija',d:'Ljudske osobine pripisane neživom. „More plače, nebo šuti". Česta u H13 Dubravki, H14 Mažuraniću, H16 Krleži.',kat:'trop'},
   {t:'Ironija',d:'Govori jedno, misli suprotno. „Cvrkut ptica u vrtu" na kraju Glembajevih (H16) — situacijska ironija.',kat:'trop'},
-  {t:'Hiperbola',d:'Namjerno pretjerivanje. „Tisuću Turaka" (Mažuranić, H14), „Svi Glembajevi su prokleti" (H16).',kat:'trop'},
+  {t:'Hiperbola',d:'Namjerno pretjerivanje. „Zvao sam te tisuću puta.”, „Svi Glembajevi su prokleti" (H16).',kat:'trop'},
   {t:'Usporedba',d:'Sličnost s „kao/poput". „Hrabar kao lav", „Angelika stoji kao lutka" (Krleža, H16).',kat:'trop'},
   {t:'Alegorija',d:'Cijelo djelo s prenesenim značenjem. Gundulićeva Dubravka (H13) = Dubrovnik. Orwellova Životinjska farma.',kat:'trop'},
   {t:'Simbol',d:'Konkretan predmet s apstraktnim značenjem. Portreti u Glembajevima (H16) = obiteljsko prokletstvo. Škare = oružje.',kat:'trop'},
-  {t:'Paradoks',d:'Naizgled besmislena izjava s dubljom istinom. „Boj se onog tko je vikô plakat" (Mažuranić, H14).',kat:'trop'},
+  {t:'Paradoks',d:'Naizgled besmislena izjava s dubljom istinom. „Što više učim, sve manje znam.”.',kat:'trop'},
 
   // === FIGURE RIJEČI (4) ===
   {t:'Epitet',d:'Ukrasni pridjev uz imenicu. „Bujna zora", „junačka srca". Najčešća figura poezije.',kat:'riječi'},

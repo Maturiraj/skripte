@@ -56,6 +56,7 @@ const poglavlje = {
           ['masa m i množina n', 'molarna masa M', 'M = m / n'],
           ['množina otopljene tvari n i volumen otopine V', 'množinska koncentracija c', 'c = n / V'],
         ] } },
+        { formula: { naziv: 'Gustoća', izraz: 'ρ = m / V', velicine: [['ρ', 'gustoća', 'g/cm³ ili kg/m³'], ['m', 'masa', 'g ili kg'], ['V', 'volumen', 'cm³ ili m³']] } },
         { kljuc: ['Test dvostrukoga uzorka', 'Zamisli dva puta veći uzorak iste tvari pri istim uvjetima. Udvostruči li se vrijednost, svojstvo je **ekstenzivno**. Ostane li ista, **intenzivno** je. Omjer dviju ekstenzivnih veličina istoga uzorka intenzivna je veličina.'] },
         { primjer: {
           id: 'pr-gustoca', pokriva: ['KEM-11-002'],
@@ -105,18 +106,18 @@ const poglavlje = {
       naslov: 'Pokus: razdvajanje sastojaka iz smjese',
       pokriva: ['KEM-D22-001'],
       blokovi: [
-        { p: 'Razdvaja se smjesa **joda, natrijeva klorida i pijeska**. Plan slijedi iz svojstava: jod zagrijavanjem lako sublimira, natrijev klorid otapa se u vodi, a pijesak niti sublimira niti se otapa. Početna je smjesa heterogena. Nakon filtracije ostaje homogena smjesa, otopina soli, pa za nju treba drugi postupak: destilacija.' },
         { p: '**Pribor:** čaše, okrugla tikvica s hladnom vodom, stalak s mrežicom i plamenik, spatula, Petrijeve zdjelice i lupa za sublimaciju; lijevak, filtrirni papir i stakleni štapić za filtraciju; tikvica s nastavkom za destilaciju, termometar, Liebigovo hladilo, lula, Erlenmeyerova tikvica i kamenčići za vrenje za destilaciju.' },
-        { tablica: { naslov: 'Plan pokusa', zaglavlje: ['Korak', 'Što radiš', 'Što dobivaš', 'Na što paziti'], redci: [
-          ['1. sublimacija', 'čašu sa smjesom poklopiš okruglom tikvicom do pola punom hladne vode i zagrijavaš slabim plamenom', 'ljubičaste pare joda, a na hladnom dnu tikvice kristali', 'grij dok pare ne prestanu nastajati'],
-          ['2. skupljanje joda', 'makneš tikvicu, spatulom sastružeš kristale u Petrijevu zdjelicu i poklopiš je', 'jod', 'ne diraj dno tikvice prstima'],
-          ['3. otapanje', 'ohlađenom ostatku dodaš oko 50 mL destilirane vode i miješaš', 'otopina soli i netopljivi pijesak', 'vodu ne ulijevaj u vruću čašu'],
-          ['4. filtracija', 'suspenziju liješ niz štapić na navlaženi filtrirni papir', 'pijesak na papiru, otopina soli kao filtrat', 'razina tekućine ispod ruba papira'],
-          ['5. destilacija', 'filtrat s kamenčićima za vrenje zagrijavaš do vrenja, a paru hladiš', 'nekoliko mililitara destilata', 'temperaturu očitaj kad kapne prva kap'],
-          ['6. provjera', 'kap destilata ispariš na satnom staklu', 'ne ostaje bijeli trag: destilat je voda bez soli', 'za usporedbu ispari i kap filtrata'],
-        ] } },
-        { p: '**Opažanja.** Kristali joda tamnosivi su i sjajni, a pare ljubičaste. Tvar je prije i poslije sublimacije ista, samo su novi kristali pravilniji i čišći. Pri destilaciji termometar pokazuje temperaturu pare, blizu 100 °C. Ona je gotovo stalna iako stalno griješ, jer se dovedena toplina troši na isparavanje. Kamenčići za vrenje omogućuju mirno vrenje, bez naglih udara.' },
-        { p: 'Želiš li izračunati sastav smjese, sol dobij isparavanjem vode iz cijeloga filtrata, a pijesak isperi i osuši. Zatim izračunaj **maseni udio**: w = m(sastojka) / m(smjese). Zbroj dobivenih masa rijetko je točno jednak početnoj masi. Manji zbroj upućuje na gubitke (jodne pare, ostatak na papiru ili štapiću), a veći najčešće na to da uzorak nije potpuno suh.' },
+        { pokus: { naslov: 'razdvajanje smjese joda, natrijeva klorida i pijeska', cilj: 'Razdvojiti sastojke smjese prema svojstvima: jod zagrijavanjem lako sublimira, natrijev klorid otapa se u vodi, a pijesak niti sublimira niti se otapa.', postupak: [
+          '1. Sublimacija: čašu sa smjesom poklopiš okruglom tikvicom do pola punom hladne vode i zagrijavaš slabim plamenom dok pare ne prestanu nastajati.',
+          '2. Skupljanje joda: makneš tikvicu, spatulom sastružeš kristale u Petrijevu zdjelicu i poklopiš je; dno tikvice ne diraj prstima.',
+          '3. Otapanje: ohlađenom ostatku dodaš oko 50 mL destilirane vode i miješaš; vodu ne ulijevaj u vruću čašu.',
+          '4. Filtracija: suspenziju liješ niz štapić na navlaženi filtrirni papir, s razinom tekućine ispod ruba papira.',
+          '5. Destilacija: filtrat s kamenčićima za vrenje (za mirno vrenje, bez naglih udara) zagrijavaš do vrenja, a paru hladiš; temperaturu očitaj kad kapne prva kap. Dovoljno je nekoliko mililitara destilata.',
+          '6. Provjera: kap destilata ispariš na satnom staklu, a za usporedbu i kap filtrata.',
+        ], rezultat: 'Pare joda su ljubičaste, a na hladnom dnu tikvice nastaju tamnosivi, sjajni kristali. Pijesak ostaje na papiru, a otopina soli je filtrat. Pri destilaciji termometar pokazuje temperaturu pare, blizu 100 °C. Kap destilata ne ostavlja bijeli trag.', zakljucak: 'Destilat je voda bez soli. Jod je prije i poslije sublimacije ista tvar, samo su novi kristali pravilniji i čišći. Temperatura pare gotovo je stalna iako stalno griješ, jer se dovedena toplina troši na isparavanje. Početna je smjesa heterogena, a nakon filtracije ostaje homogena otopina soli, pa za nju treba drugi postupak.' } },
+        { p: 'Želiš li izračunati sastav smjese, sol dobij isparavanjem vode iz cijeloga filtrata, a pijesak isperi i osuši. Zatim izračunaj **maseni udio** svakoga sastojka.' },
+        { formula: { naziv: 'Maseni udio', izraz: 'w = m(sastojka) / m(smjese)', velicine: [['w', 'maseni udio sastojka', ''], ['m(sastojka)', 'masa izdvojenoga sastojka', 'g'], ['m(smjese)', 'masa početne smjese', 'g']] } },
+        { p: 'Zbroj dobivenih masa rijetko je točno jednak početnoj masi. Manji zbroj upućuje na gubitke (jodne pare, ostatak na papiru ili štapiću), a veći najčešće na to da uzorak nije potpuno suh.' },
         { savjet: ['Sigurnost', 'Pare joda nadražuju oči i dišne organe: radi u digestoru ili uz otvoren prozor, s naočalama i rukavicama. Vruće posuđe hvataj hvataljkom. Prije rada pročitaj znakove opasnosti na bočici joda.'] },
         { primjer: {
           id: 'pr-udjeli', pokriva: ['KEM-D22-001'],
@@ -133,10 +134,19 @@ const poglavlje = {
       naslov: 'Pokus: ekstrakcija i kromatografija boja iz špinata',
       pokriva: ['KEM-D25-001'],
       blokovi: [
-        { p: 'List špinata sadrži više **fotosintetskih pigmenata**: klorofil a, klorofil b i karotenoide (karotene i ksantofile). U vodi se slabo otapaju, a dobro u organskim otapalima poput etanola. Zato ih iz lista izdvajamo **ekstrakcijom**: listove usitnimo nožem i izgnječimo u tarioniku, dodamo oko 5 mL etanola, promiješamo i filtriramo. Usitnjavanjem se razaraju stanice i povećava dodirna površina s otapalom. Bezbojni etanol postaje zelen, a filtrat, zeleni **ekstrakt**, čuvamo u začepljenoj Erlenmeyerovoj tikvici.' },
-        { p: '**Kromatografija na kredi.** Na školskoj kredi olovkom povučemo **startnu crtu** oko 1 cm od donjega ruba i na njezinu sredinu kapilarom nanesemo ekstrakt. Kredu uspravimo u čaši s malo petroletera tako da je startna crta iznad razine otapala, a čašu poklopimo satnim staklom. Petroleter je **pokretna (mobilna) faza**, a kreda **nepokretna (stacionarna) faza**. Otapalo se penje kredom i nosi pigmente. Umjesto krede može poslužiti i traka papira.' },
-        { p: 'Pigment koji se bolje otapa u pokretnoj fazi i slabije zadržava na nepokretnoj fazi putuje dalje. Kad otapalo dođe na oko 1 cm od vrha, kredu izvadimo i **odmah** olovkom označimo **frontu otapala**. Položaj pigmenta opisuje **faktor zadržavanja**:' },
-        { kljuc: ['Faktor zadržavanja', '**Rf = put tvari / put otapala = d₁ / d₂**, oba mjerena od startne crte (za mrlju do njezine sredine). Rf nema jedinicu i nije veći od 1. Usporediv je samo za istu nepokretnu fazu, otapalo i uvjete.'] },
+        { p: 'List špinata sadrži više **fotosintetskih pigmenata**: klorofil a, klorofil b i karotenoide (karotene i ksantofile). U vodi se slabo otapaju, a dobro u organskim otapalima poput etanola, pa ih iz lista izdvajamo **ekstrakcijom**.' },
+        { pokus: { naslov: 'ekstrakcija pigmenata iz špinata', cilj: 'Izdvojiti pigmente iz lista otapanjem u etanolu.', postupak: [
+          'Listove usitni nožem i izgnječi u tarioniku; time se razaraju stanice i povećava dodirna površina s otapalom.',
+          'Dodaj oko 5 mL etanola i promiješaj.',
+          'Filtriraj.',
+        ], rezultat: 'Bezbojni etanol postaje zelen.', zakljucak: 'Pigmenti su prešli u etanol. Filtrat je zeleni **ekstrakt**; čuvamo ga u začepljenoj Erlenmeyerovoj tikvici.' } },
+        { pokus: { naslov: 'kromatografija na kredi', cilj: 'Međusobno razdvojiti pigmente iz ekstrakta.', postupak: [
+          'Na školskoj kredi olovkom povuci **startnu crtu** oko 1 cm od donjega ruba i na njezinu sredinu kapilarom nanesi ekstrakt.',
+          'Kredu uspravi u čaši s malo petroletera tako da je startna crta iznad razine otapala, a čašu poklopi satnim staklom.',
+          'Kad otapalo dođe na oko 1 cm od vrha, izvadi kredu i **odmah** olovkom označi **frontu otapala**.',
+        ], rezultat: 'Otapalo se penje kredom i nosi pigmente.', zakljucak: 'Petroleter je **pokretna (mobilna) faza**, a kreda **nepokretna (stacionarna) faza**. Umjesto krede može poslužiti i traka papira.' } },
+        { p: 'Pigment koji se bolje otapa u pokretnoj fazi i slabije zadržava na nepokretnoj fazi putuje dalje. Položaj pigmenta opisuje **faktor zadržavanja**:' },
+        { formula: { naziv: 'Faktor zadržavanja', izraz: 'Rf = d₁ / d₂', velicine: [['d₁', 'put tvari od startne crte (za mrlju do njezine sredine)', 'cm'], ['d₂', 'put otapala od startne crte', 'cm']], uvjet: 'Rf nema jedinicu i nije veći od 1. Usporediv je samo za istu nepokretnu fazu, otapalo i uvjete.' } },
         { tablica: { naslov: 'Uobičajen raspored na papiru uz nepolarnu smjesu otapala, odozgo prema dolje', zaglavlje: ['Pigment', 'Boja', 'Putuje'], redci: [
           ['karoteni', 'narančastožuta', 'najdalje, gotovo s frontom'],
           ['ksantofili', 'žuta', 'slabije od karotena'],

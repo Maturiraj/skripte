@@ -116,6 +116,7 @@ const poglavlje = {
       pokriva: [P],
       blokovi: [
         { p: 'Koloidne su čestice vrlo sitne, pa je ukupna **površina** disperzne faze golema. Na njoj se mogu vezati (**adsorbirati**) druge tvari. Zajedno s raspršenjem svjetlosti, sporim taloženjem i mogućnošću koagulacije to objašnjava većinu primjena i posljedica.' },
+        { formula: { naziv: 'Ukupna površina kocke usitnjene na kockice', izraz: 'A = N · 6 · a²,  N = (a₀ / a)³', velicine: [['A', 'ukupna površina svih kockica', 'm²'], ['N', 'broj kockica', ''], ['a₀', 'brid početne kocke', 'm'], ['a', 'brid male kockice', 'm']] } },
         { tablica: { naslov: 'Od svojstva do primjene', zaglavlje: ['Svojstvo', 'Primjena ili pojava'], redci: [
           ['čestice ne prolaze kroz polupropusnu membranu', 'hemodijaliza: urea i višak iona izlaze iz krvi, a proteini i krvne stanice ostaju'],
           ['micele zarobljavaju masnoću', 'pranje sapunom i deterdžentom'],

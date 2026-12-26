@@ -6,6 +6,7 @@ const P = (broj, cjelina, naslov, opis, implemented = false) => ({
 
 export const PREDMET = {
   id: 'kem-dopune',
+  obitelj: 'racunski',
   boja: '#34d399',
   znak: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="none" stroke="#34d399" stroke-width="7"><path d="M82 30h36M88 30v52l-44 76q-6 14 10 14h92q16 0 10-14l-44-76V30M62 128h76"/><circle cx="92" cy="150" r="7"/><circle cx="118" cy="142" r="4"/></svg>',
   uvod: 'Poglavlja koja nadopunjuju osnovnu skriptu: lekcije, riješeni primjeri i vježbe za preostale zahtjeve ispitnog kataloga.',

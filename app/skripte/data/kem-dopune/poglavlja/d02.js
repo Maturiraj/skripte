@@ -124,7 +124,9 @@ const poglavlje = {
       naslov: 'Očitavanje skala, tablica, grafova i modela',
       pokriva: [C],
       blokovi: [
-        { p: '**Skala.** Najprije odredi koliko vrijedi jedan podjeljak: razliku dviju susjednih brojki podijeli brojem razmaka među njima. Ako su između 20 mL i 30 mL deset razmaka, jedan vrijedi 1 mL. Kod vode u menzuri očitava se **dno meniskusa**, s okom u njegovoj visini. Pogled odozgo u menzuri daje preveliko, a odozdo premalo očitanje. Živa ima ispupčen meniskus pa se očitava njegov vrh. U bireti brojke rastu **prema dolje**, pa pogled odozgo ondje daje premalo očitanje. Utrošak je konačno minus početno očitanje.' },
+        { p: '**Skala.** Najprije odredi koliko vrijedi jedan podjeljak. Ako su između 20 mL i 30 mL deset razmaka, jedan vrijedi 1 mL. Kod vode u menzuri očitava se **dno meniskusa**, s okom u njegovoj visini. Pogled odozgo u menzuri daje preveliko, a odozdo premalo očitanje. Živa ima ispupčen meniskus pa se očitava njegov vrh. U bireti brojke rastu **prema dolje**, pa pogled odozgo ondje daje premalo očitanje.' },
+        { formula: { naziv: 'Vrijednost jednog podjeljka', izraz: 'podjeljak = razlika susjednih brojki / broj razmaka', velicine: [['razlika susjednih brojki', 'razlika dviju susjednih označenih vrijednosti na skali', 'mL'], ['broj razmaka', 'broj razmaka među njima', '']] } },
+        { formula: { naziv: 'Utrošak iz birete', izraz: 'utrošak = konačno očitanje − početno očitanje', velicine: [['utrošak', 'volumen ispušten iz birete', 'mL']] } },
         { p: '**Tablica.** Pročitaj naslove stupaca i mjerne jedinice, pronađi redak i stupac, a tek onda računaj. Sljedeća tablica daje približnu topljivost, odnosno masu tvari koja se najviše može otopiti u 100 g vode.' },
         { tablica: { naslov: 'Topljivost u gramima na 100 g vode', zaglavlje: ['Tvar', '20 °C', '40 °C', '60 °C'], redci: [
           ['KNO₃', '32', '64', '110'],
@@ -147,7 +149,8 @@ const poglavlje = {
       naslov: 'Gustoća, masa i volumen',
       pokriva: [G],
       blokovi: [
-        { p: '**Gustoća** (ρ) je omjer mase i volumena: **ρ = m : V**. Iz toga slijedi **m = ρ · V** i **V = m : ρ**. To je svojstvo tvari: dvostruko veći uzorak iste tvari ima dvostruku masu i dvostruki volumen, pa gustoća ostaje ista.' },
+        { formula: { naziv: 'Gustoća', izraz: 'ρ = m : V', velicine: [['ρ', 'gustoća', 'g/cm³ ili kg/m³'], ['m', 'masa', 'g ili kg'], ['V', 'volumen', 'cm³ ili m³']], uvjet: 'iz toga slijedi **m = ρ · V** i **V = m : ρ**' } },
+        { p: '**Gustoća** je svojstvo tvari: dvostruko veći uzorak iste tvari ima dvostruku masu i dvostruki volumen, pa gustoća ostaje ista.' },
         { p: 'Najčešće jedinice su g/cm³ i kg/m³. Vrijedi **1 mL = 1 cm³**, 1 L = 1 dm³ i **1 g/cm³ = 1 kg/dm³ = 1000 kg/m³**. Gustoća ovisi o temperaturi, a kod plinova jako i o tlaku.' },
         { tablica: { naslov: 'Približne gustoće pri sobnoj temperaturi', zaglavlje: ['Tvar', 'ρ u g/cm³'], redci: [
           ['etanol', '0,79'], ['voda', '1,00'], ['magnezij', '1,74'], ['aluminij', '2,70'], ['cink', '7,14'], ['željezo', '7,87'], ['bakar', '8,96'], ['olovo', '11,3'],
@@ -169,17 +172,18 @@ const poglavlje = {
       naslov: 'Pokus: određivanje gustoće metala',
       pokriva: [M],
       blokovi: [
-        { p: 'Gustoća se ne mjeri izravno: izmjere se **masa** i **volumen**, pa se izračuna ρ = m : V. Pravilnom tijelu volumen se može izračunati iz dimenzija (kvadar V = a · b · c, valjak V = r²πv). Nepravilnom komadu volumen se određuje **istiskivanjem vode**. U pokusu se tako uspoređuju pločice **cinka, aluminija, bakra i olova**, svaka u svojoj menzuri od 25 mL.' },
-        { tablica: { naslov: 'Tijek pokusa', zaglavlje: ['Korak', 'Radnja', 'Na što paziti'], redci: [
-          ['1', 'vagom izmjeri masu suhog metala', 'vaga na nuli prije vaganja'],
-          ['2', 'u menzuru ulij vodu i očitaj V₁', 'obično 15 do 20 mL: voda mora prekriti metal, a razina ne smije prijeći skalu'],
-          ['3', 'nagni menzuru i polako spusti metal niz stijenku', 'da se staklo ne razbije i voda ne prska'],
-          ['4', 'ukloni mjehuriće i očitaj V₂', 'oko u visini dna meniskusa'],
-          ['5', 'izračunaj V = V₂ − V₁ i ρ = m : V', 'metal mora biti potpuno uronjen'],
-          ['6', 'ponovi s ostalim metalima i usporedi s tabličnim gustoćama', 'nakon rada s olovom operi ruke jer je otrovno'],
-        ] } },
-        { p: 'Metoda vrijedi za metal koji tone i s vodom ne reagira primjetno. Ne smije se primijeniti na natrij ili kalcij, koji s vodom reagiraju. Izračunana gustoća uspoređuje se s tabličnom. Sama gustoća nije siguran dokaz identiteta: legure, šupljine i pogreške mjerenja mogu dati sličnu vrijednost.' },
-        { kljuc: ['Relativna pogreška mjerenja', '**P = |ρᵢ − ρₜ| / ρₜ · 100 %**, gdje je ρᵢ izmjerena, a ρₜ tablična gustoća. U nazivniku je tablična vrijednost.'] },
+        { p: 'Gustoća se ne mjeri izravno: izmjere se **masa** i **volumen**, pa se gustoća izračuna. Pravilnom tijelu volumen se može izračunati iz dimenzija (kvadar V = a · b · c, valjak V = r²πv). Nepravilnom komadu volumen se određuje **istiskivanjem vode**.' },
+        { pokus: { naslov: 'određivanje gustoće metala', cilj: 'Usporediti gustoće pločica **cinka, aluminija, bakra i olova**, svake u svojoj menzuri od 25 mL.', postupak: [
+          '1. Vagom izmjeri masu suhog metala (vaga na nuli prije vaganja).',
+          '2. U menzuru ulij vodu i očitaj V₁; obično 15 do 20 mL: voda mora prekriti metal, a razina ne smije prijeći skalu.',
+          '3. Nagni menzuru i polako spusti metal niz stijenku, da se staklo ne razbije i voda ne prska.',
+          '4. Ukloni mjehuriće i očitaj V₂, s okom u visini dna meniskusa.',
+          '5. Izračunaj volumen metala i gustoću; metal mora biti potpuno uronjen.',
+          '6. Ponovi s ostalim metalima; nakon rada s olovom operi ruke jer je otrovno.',
+        ], rezultat: 'Za svaki se metal iz mase i volumena istisnute vode dobije gustoća.', zakljucak: 'Izračunana gustoća uspoređuje se s tabličnom.' } },
+        { formula: { naziv: 'Volumen istiskivanjem vode', izraz: 'V = V₂ − V₁', velicine: [['V', 'volumen metala', 'mL = cm³'], ['V₁', 'očitanje vode prije uranjanja', 'mL'], ['V₂', 'očitanje vode i metala zajedno', 'mL']] } },
+        { p: 'Metoda vrijedi za metal koji tone i s vodom ne reagira primjetno. Ne smije se primijeniti na natrij ili kalcij, koji s vodom reagiraju. Sama gustoća nije siguran dokaz identiteta: legure, šupljine i pogreške mjerenja mogu dati sličnu vrijednost.' },
+        { formula: { naziv: 'Relativna pogreška mjerenja', izraz: 'P = |ρᵢ − ρₜ| / ρₜ · 100 %', velicine: [['ρᵢ', 'izmjerena gustoća', 'g/cm³'], ['ρₜ', 'tablična gustoća', 'g/cm³']], uvjet: 'u nazivniku je tablična vrijednost' } },
         { p: 'Metali gustoće manje od približno 5 g/cm³ ubrajaju se u **lake** (aluminij), a ostali u **teške** (cink, bakar, olovo). U skupini periodnoga sustava gustoća metala uglavnom raste prema dolje, a u periodi najčešće raste do sredine pa opada. Plinu se gustoća može odrediti vaganjem posude poznatoga volumena s plinom i bez njega, a tekućini vaganjem odmjerenoga volumena.' },
         { tablica: { naslov: 'Kako pogreška mijenja rezultat', zaglavlje: ['Pogreška', 'Posljedica', 'Izračunana ρ'], redci: [
           ['mjehurići na metalu pri očitanju V₂', 'volumen prevelik', 'premala'],

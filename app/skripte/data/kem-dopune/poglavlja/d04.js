@@ -23,9 +23,10 @@ const poglavlje = {
       blokovi: [
         { p: '**Topljivost** je sastav zasićene otopine pri određenoj temperaturi. U tablicama se za soli često navodi kao najveća masa soli koja se otapa u **100 g vode**. Taj podatak nije maseni udio: 36 g na 100 g vode znači 36 g soli u 136 g otopine.' },
         { tablica: { naslov: 'Približna topljivost (g bezvodne soli na 100 g vode)', zaglavlje: ['sol', '20 °C', '40 °C', '60 °C'], redci: [['NaCl', '36', '36,5', '37'], ['KCl', '34', '40', '46'], ['KNO₃', '32', '64', '110']] } },
-        { p: 'Pri stalnoj temperaturi najveća masa soli **razmjerna je masi vode**: m(sol, najviše) / m(voda) = stalan omjer. Ako je zadan volumen vode, uzmi gustoću vode približno 1 g/cm³, pa je 250 mL vode oko 250 g.' },
+        { p: 'Pri stalnoj temperaturi najveća masa soli **razmjerna je masi vode**. Ako je zadan volumen vode, uzmi gustoću vode približno 1 g/cm³, pa je 250 mL vode oko 250 g.' },
+        { formula: { naziv: 'Najveća masa soli u zadanoj masi vode', izraz: 'm(sol, najviše) / m(voda) = stalan omjer', velicine: [['m(sol, najviše)', 'najveća masa soli koja se otapa', 'g'], ['m(voda)', 'masa vode', 'g']], uvjet: 'pri stalnoj temperaturi' } },
         { p: 'Sastav zasićene otopine može biti zadan i drukčije: masenim udjelom ili parom masa (sol u određenoj masi otopine). Tada najprije nađi koliko soli dolazi **na koju masu vode**: m(voda) = m(otopina) − m(sol).' },
-        { kljuc: ['Iz masenog udjela na masu vode', 'U 100 g zasićene otopine masenog udjela w ima 100·w grama soli i 100·(1 − w) grama vode. Omjer sol : voda = w : (1 − w).'] },
+        { formula: { naziv: 'Omjer soli i vode iz masenog udjela', izraz: 'm(sol) : m(voda) = w : (1 − w)', velicine: [['w', 'maseni udio soli u zasićenoj otopini', '']], uvjet: 'u 100 g zasićene otopine ima 100·w grama soli i 100·(1 − w) grama vode' } },
         { primjer: {
           id: 'pr-najvise', pokriva: ['KEM-11-009'],
           q: 'Zasićena otopina KNO₃ pri 20 °C ima maseni udio soli 24,0 %. Koliko se KNO₃ najviše može otopiti u 150 g vode pri toj temperaturi?',
@@ -42,8 +43,12 @@ const poglavlje = {
       pokriva: ['KEM-11-010'],
       blokovi: [
         { p: 'Sastav zasićene otopine možeš iskazati na tri načina. Sva tri opisuju istu otopinu, samo uspoređuju sol s različitim veličinama.' },
-        { tablica: { naslov: 'Tri iskaza topljivosti', zaglavlje: ['veličina', 'izraz', 'jedinica'], redci: [['maseni udio w', 'm(sol) / m(otopina)', 'bez jedinice ili %'], ['masena koncentracija γ', 'm(sol) / V(otopina)', 'g/dm³'], ['množinska koncentracija c', 'n(sol) / V(otopina)', 'mol/dm³']] } },
-        { p: 'Za γ i c treba **volumen otopine**, a ne volumen vode. Zato trebaš gustoću otopine ρ: V = m(otopina) / ρ. Veze među veličinama su **γ = w · ρ** i **c = γ / M**. Pazi na jedinice: ρ = 1,20 g/cm³ isto je što i 1200 g/dm³.' },
+        { formula: { naziv: 'Maseni udio', izraz: 'w = m(sol) / m(otopina)', velicine: [['w', 'maseni udio soli', 'bez jedinice ili %'], ['m', 'masa', 'g']] } },
+        { formula: { naziv: 'Masena koncentracija', izraz: 'γ = m(sol) / V(otopina)', velicine: [['γ', 'masena koncentracija', 'g/dm³'], ['V(otopina)', 'volumen otopine', 'dm³']] } },
+        { formula: { naziv: 'Množinska koncentracija', izraz: 'c = n(sol) / V(otopina)', velicine: [['c', 'množinska koncentracija', 'mol/dm³'], ['n(sol)', 'množina soli', 'mol']] } },
+        { p: 'Za γ i c treba **volumen otopine**, a ne volumen vode. Zato trebaš gustoću otopine ρ: V = m(otopina) / ρ. Pazi na jedinice: ρ = 1,20 g/cm³ isto je što i 1200 g/dm³.' },
+        { formula: { naziv: 'Masena koncentracija iz masenog udjela', izraz: 'γ = w · ρ', velicine: [['ρ', 'gustoća otopine', 'g/dm³']] } },
+        { formula: { naziv: 'Množinska koncentracija iz masene', izraz: 'c = γ / M', velicine: [['M', 'molarna masa', 'g/mol']] } },
         { primjer: {
           id: 'pr-kcl', pokriva: ['KEM-11-010'],
           q: 'Topljivost KCl pri 20 °C iznosi 34,0 g na 100 g vode. Gustoća zasićene otopine je 1,17 g/cm³. Iskaži topljivost masenim udjelom, masenom i množinskom koncentracijom. M(KCl) = 74,55 g/mol.',
@@ -63,7 +68,8 @@ const poglavlje = {
         { p: 'Izračunaj **najveću masu** soli koja se pri toj temperaturi otapa u zadanoj masi vode, pa je usporedi s masom dodane soli. Zatim pogledaj i je li na dnu ostalo čvrste soli.' },
         { tablica: { naslov: 'Usporedba dodane i najveće mase', zaglavlje: ['slučaj', 'što opažaš', 'otopina'], redci: [['dodano < najviše', 'sve se otopi', 'nezasićena'], ['dodano = najviše', 'sve se upravo otopi', 'zasićena'], ['dodano > najviše', 'višak ostaje na dnu', 'zasićena, uz talog'], ['dodano > najviše', 'sve je ostalo otopljeno', 'prezasićena']] } },
         { p: '**Prezasićena** (presićena) otopina sadržava više otopljene soli nego zasićena pri istoj temperaturi. Ne nastaje pukim dodavanjem soli u hladnu vodu. Obično se sva sol otopi u toploj vodi, a otopina se zatim pažljivo ohladi bez potresanja. Nestabilna je: kristalić soli ili trešnja mogu pokrenuti kristalizaciju viška, nakon čega ostaje zasićena otopina.' },
-        { p: 'Promjena temperature mijenja granicu. Većini čvrstih soli topljivost s porastom temperature raste: KNO₃ jako, a NaCl vrlo malo. Nekim solima pada, primjerice cerijevu(III) sulfatu. Masa kristala izlučenih hlađenjem jednaka je razlici otopljene mase prije hlađenja i najveće mase pri nižoj temperaturi, uz pretpostavku da voda ne isparava i da se sol izlučuje bez kristalne vode.' },
+        { p: 'Promjena temperature mijenja granicu. Većini čvrstih soli topljivost s porastom temperature raste: KNO₃ jako, a NaCl vrlo malo. Nekim solima pada, primjerice cerijevu(III) sulfatu.' },
+        { formula: { naziv: 'Masa kristala izlučenih hlađenjem', izraz: 'm(kristali) = m(otopljeno prije hlađenja) − m(najviše pri nižoj temperaturi)', velicine: [['m', 'masa soli', 'g']], uvjet: 'uz pretpostavku da voda ne isparava i da se sol izlučuje bez kristalne vode' } },
         { primjer: {
           id: 'pr-procjena', pokriva: ['KEM-11-011'],
           q: 'U 200 g vode doda se 80 g KNO₃. Kakva se smjesa dobije nakon dugog miješanja pri 20 °C, a kakva pri 40 °C? Topljivost: 32 g i 64 g na 100 g vode.',
@@ -80,9 +86,14 @@ const poglavlje = {
       naslov: 'Pokus: topljivost soli u vodi',
       pokriva: ['KEM-D29-001'],
       blokovi: [
-        { p: 'U pokusu se traži temperatura pri kojoj otopina poznatoga sastava postaje **zasićena**. Sol se otopi zagrijavanjem, a otopina se polako hladi. Kad se pojave prvi kristali, otopina je upravo zasićena, pa njezin sastav daje topljivost pri očitanoj temperaturi.' },
         { p: '**Pribor i kemikalije:** epruveta i drvena hvataljka, stalak, vaga, termometar, plamenik, menzura od 10 mL, destilirana voda i kalijev nitrat. Za drugu sol mase treba prilagoditi njezinoj topljivosti.' },
-        { tablica: { naslov: 'Postupak hlađenjem', zaglavlje: ['korak', 'što radiš', 'zašto'], redci: [['1', 'U epruvetu staviš 4,0 g KNO₃ i 2,5 mL vode (2,5 g).', 'Masa soli i masa vode moraju biti poznate.'], ['2', 'Oprezno zagrijavaš slabim plamenom dok se sva sol ne otopi.', 'Pri višoj temperaturi otopina je nezasićena.'], ['3', 'Hladiš uz mjerenje temperature i zapišeš je kad se pojave prvi kristali.', 'Otopina je tada zasićena.'], ['4', 'Dodaš još 2,5 mL vode, ponovno zagriješ i ohladiš; to učiniš ukupno tri puta.', 'Svako razrjeđivanje daje novu točku pri nižoj temperaturi.'], ['5', 'Za svaku točku izračunaš w(soli) i nacrtaš graf ovisnosti o temperaturi.', 'S krivulje se očitava topljivost pri drugim temperaturama.']] } },
+        { pokus: { naslov: 'topljivost hlađenjem', cilj: 'Naći temperaturu pri kojoj otopina poznatoga sastava postaje **zasićena**.', postupak: [
+          '1. U epruvetu staviš 4,0 g KNO₃ i 2,5 mL vode (2,5 g); masa soli i masa vode moraju biti poznate.',
+          '2. Oprezno zagrijavaš slabim plamenom dok se sva sol ne otopi; pri višoj temperaturi otopina je nezasićena.',
+          '3. Hladiš uz mjerenje temperature i zapišeš je kad se pojave prvi kristali.',
+          '4. Dodaš još 2,5 mL vode, ponovno zagriješ i ohladiš; to učiniš ukupno tri puta. Svako razrjeđivanje daje novu točku pri nižoj temperaturi.',
+          '5. Za svaku točku izračunaš w(soli) i nacrtaš graf ovisnosti o temperaturi.',
+        ], rezultat: 'Za svaku se točku dobiju maseni udio soli i temperatura pojave prvih kristala; s krivulje se očitava topljivost pri drugim temperaturama.', zakljucak: 'Kad se pojave prvi kristali, otopina je upravo zasićena, pa njezin sastav daje topljivost pri očitanoj temperaturi.' } },
         { p: '**Sigurnost i točnost:** nosi zaštitne naočale, a otvor epruvete usmjeri od ljudi. Hladi polako i lagano miješaj, jer otopina inače može postati prezasićena pa se kristali pojave prekasno, pri preniskoj temperaturi. Ne zagrijavaj dugo, da voda ne ispari.' },
         { primjer: {
           id: 'pr-hladenje', pokriva: ['KEM-D29-001'],
@@ -91,8 +102,15 @@ const poglavlje = {
           odgovor: 'Maseni udjeli su 61,5 %, 44,4 %, 34,8 % i 28,6 %. Pri 40 °C topljivost je približno 39 %, to jest oko 64 g na 100 g vode.',
         } },
         { p: '**Energija.** Topljivost KNO₃ raste s temperaturom, a njegovo je otapanje **endotermno**: sustav prima toplinu, a okolina i otopina se hlade. Zato na entalpijskom dijagramu otopljena sol ima veću entalpiju od čvrste soli i vode. Pri zagrijavanju epruvete toplina prelazi iz okoline u sustav.' },
-        { p: 'Drugi je način **isparavanje** pri jednoj temperaturi. Bistru zasićenu otopinu odvojiš od taloga, odvažeš praznu zdjelicu (m₁), zdjelicu s otopinom (m₂) i, nakon isparavanja do suha i hlađenja, zdjelicu sa soli (m₃). Sušenje ponavljaš dok se masa ne ustali. Pred kraj zagrijavaj slabije jer vruća sol prska.' },
-        { kljuc: ['Obrada mjerenja', 'Hlađenje: w = m(sol) / (m(sol) + m(voda)). Isparavanje: w = (m₃ − m₁) / (m₂ − m₁), a topljivost na 100 g vode = 100 g · (m₃ − m₁) / (m₂ − m₃). Uz rezultat obavezno navedi temperaturu.'] },
+        { pokus: { naslov: 'topljivost isparavanjem', cilj: 'Odrediti topljivost pri jednoj temperaturi **isparavanjem**.', postupak: [
+          'Bistru zasićenu otopinu odvoji od taloga.',
+          'Odvaži praznu zdjelicu (m₁) pa zdjelicu s otopinom (m₂).',
+          'Ispari do suha; pred kraj zagrijavaj slabije jer vruća sol prska.',
+          'Nakon hlađenja odvaži zdjelicu sa soli (m₃); sušenje ponavljaj dok se masa ne ustali.',
+        ], rezultat: 'U zdjelici ostaje suha sol.', zakljucak: 'Iz triju masa računaju se maseni udio i topljivost na 100 g vode. Uz rezultat obavezno navedi temperaturu.' } },
+        { formula: { naziv: 'Maseni udio pri hlađenju', izraz: 'w = m(sol) / (m(sol) + m(voda))', velicine: [['m(sol)', 'masa soli', 'g'], ['m(voda)', 'masa vode', 'g']] } },
+        { formula: { naziv: 'Maseni udio iz isparavanja', izraz: 'w = (m₃ − m₁) / (m₂ − m₁)', velicine: [['m₁', 'prazna zdjelica', 'g'], ['m₂', 'zdjelica s otopinom', 'g'], ['m₃', 'zdjelica sa suhom soli', 'g']] } },
+        { formula: { naziv: 'Topljivost na 100 g vode iz isparavanja', izraz: 'topljivost = 100 g · (m₃ − m₁) / (m₂ − m₃)', velicine: [['m₃ − m₁', 'masa soli', 'g'], ['m₂ − m₃', 'masa vode', 'g']] } },
         { primjer: {
           id: 'pr-pokus', pokriva: ['KEM-D29-001'],
           q: 'Primjer isparavanja za NaCl pri 20 °C: m₁ = 30,00 g, m₂ = 43,60 g, m₃ = 33,60 g. Odredi topljivost na 100 g vode i maseni udio.',

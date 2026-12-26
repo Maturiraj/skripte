@@ -22,11 +22,10 @@ const poglavlje = {
       pokriva: ['KEM-11-007'],
       blokovi: [
         { p: '**Udio** govori koliki dio cjeline pripada jednom sastojku. Uvijek je omjer istovrsnih veličina, pa nema mjernu jedinicu. Može se pisati kao decimalni broj ili kao postotak: 0,25 = 25 %. Zbroj udjela istoga tipa za sve sastojke smjese iznosi 1.' },
-        { tablica: { zaglavlje: ['Veličina', 'Formula za sastojak A', 'Što se uspoređuje'], redci: [
-          ['maseni udio, w', 'w(A) = m(A) / m(smjese)', 'mase'],
-          ['volumni udio, φ', 'φ(A) = V(A) / zbroj volumena sastojaka prije miješanja', 'volumeni'],
-          ['množinski udio, x', 'x(A) = n(A) / zbroj množina svih sastojaka', 'množine, odnosno brojevi čestica'],
-        ] } },
+        { formula: { naziv: 'Maseni udio', izraz: 'w(A) = m(A) / m(smjese)', velicine: [['m', 'masa', 'g']] } },
+        { formula: { naziv: 'Volumni udio', izraz: 'φ(A) = V(A) / zbroj volumena sastojaka prije miješanja', velicine: [['V', 'volumen', 'cm³']] } },
+        { formula: { naziv: 'Množinski udio', izraz: 'x(A) = n(A) / zbroj množina svih sastojaka', velicine: [['n', 'množina, odnosno broj čestica', 'mol']] } },
+        { formula: { naziv: 'Množina iz mase', izraz: 'n = m / M', velicine: [['n', 'množina', 'mol'], ['m', 'masa', 'g'], ['M', 'molarna masa', 'g/mol']] } },
         { p: 'U nazivniku je uvijek **cijela smjesa**, dakle i sastojak A i sve ostalo. Za otopinu od dvaju sastojaka vrijedi m(otopine) = m(otopljene tvari) + m(otapala).' },
         { p: 'Volumeni tekućina ne moraju se zbrajati. Pomiješaš li 50 mL etanola i 50 mL vode, dobit ćeš nešto manje od 100 mL smjese, približno 96 mL, jer se molekule u smjesi drukčije slažu. Zato se u definiciji volumnoga udjela zbrajaju volumeni **prije miješanja**. Mase se, naprotiv, uvijek zbrajaju.' },
         { p: 'Za smjesu idealnih plinova pri istoj temperaturi i tlaku volumen je razmjeran množini (Avogadrov zakon), pa je **φ = x**. U zraku je približno 21 % kisika po volumenu, dakle približno 21 od 100 molekula jest O₂. Za tekuće smjese ta jednakost općenito ne vrijedi.' },
@@ -52,12 +51,11 @@ const poglavlje = {
       pokriva: ['KEM-11-007'],
       blokovi: [
         { p: 'Za razliku od udjela, ove veličine imaju mjerne jedinice. Kod svake pažljivo pročitaj **što je u nazivniku**: volumen cijele otopine ili masa samoga otapala.' },
-        { tablica: { zaglavlje: ['Veličina', 'Formula', 'Uobičajena jedinica', 'Ovisi o temperaturi?'], redci: [
-          ['množinska koncentracija, c', 'c = n(tvari) / V(otopine)', 'mol/L (mol dm⁻³)', 'da, jer se volumen mijenja'],
-          ['masena koncentracija, γ', 'γ = m(tvari) / V(otopine)', 'g/L (g dm⁻³)', 'da, jer se volumen mijenja'],
-          ['molalnost, b', 'b = n(tvari) / m(otapala)', 'mol/kg', 'ne, jer se mase ne mijenjaju'],
-        ] } },
-        { p: 'Množinska i masena koncentracija povezane su molarnom masom: **γ = c · M**. Masenu koncentraciju nemoj zamijeniti s gustoćom. Gustoća otopine je masa **cijele otopine** podijeljena njezinim volumenom, a γ je masa **samo otopljene tvari** podijeljena tim volumenom.' },
+        { formula: { naziv: 'Množinska koncentracija', izraz: 'c = n(tvari) / V(otopine)', velicine: [['c', 'množinska koncentracija', 'mol/L (mol dm⁻³)']], uvjet: 'ovisi o temperaturi jer se volumen mijenja' } },
+        { formula: { naziv: 'Masena koncentracija', izraz: 'γ = m(tvari) / V(otopine)', velicine: [['γ', 'masena koncentracija', 'g/L (g dm⁻³)']], uvjet: 'ovisi o temperaturi jer se volumen mijenja' } },
+        { formula: { naziv: 'Molalnost', izraz: 'b = n(tvari) / m(otapala)', velicine: [['b', 'molalnost', 'mol/kg']], uvjet: 'ne ovisi o temperaturi jer se mase ne mijenjaju' } },
+        { formula: { naziv: 'Veza masene i množinske koncentracije', izraz: 'γ = c · M', velicine: [['M', 'molarna masa', 'g/mol']] } },
+        { p: 'Masenu koncentraciju nemoj zamijeniti s gustoćom. Gustoća otopine je masa **cijele otopine** podijeljena njezinim volumenom, a γ je masa **samo otopljene tvari** podijeljena tim volumenom.' },
         { p: 'Molalnost je praktična kad se temperatura mijenja, primjerice pri vrenju i smrzavanju. Otopinu zadane molalnosti priređuješ vaganjem: odvažeš tvar i otapalo, a odmjerna tikvica ne treba. U vrlo razrijeđenim vodenim otopinama 1 L otopine sadrži približno 1 kg vode, pa su brojčane vrijednosti c i b bliske. U koncentriranijim otopinama razlika se ne smije zanemariti.' },
         { savjet: ['Pretvorba preko zamišljenog uzorka', 'Kad prelaziš iz udjela u koncentraciju, odaberi uzorak: primjerice 1 L otopine. Iz gustoće dobiješ njegovu masu, iz masenog udjela masu tvari, a oduzimanjem masu otapala.'] },
         { primjer: {
@@ -91,7 +89,9 @@ const poglavlje = {
           ['slaba kiselina, npr. CH₃COOH', 'malo iona, većina molekule', 'malo veći od 1'],
         ] } },
         { p: 'Idealne vrijednosti vrijede za vrlo razrijeđene otopine. U stvarnima se suprotno nabijeni ioni dijelom drže zajedno, pa je izmjereni i nešto manji, primjerice za NaCl manji od 2. Ako u zadatku nije drukčije zadano, uzima se idealna vrijednost uz potpunu disocijaciju jakih elektrolita.' },
-        { p: '**Sniženje tlaka pare.** Iznad tekućine u zatvorenoj posudi uspostavlja se ravnoteža isparavanja i kondenzacije. U otopini nehlapljive tvari manji je udio molekula otapala, pa one rjeđe prelaze u paru i ravnoteža se uspostavlja pri nižem tlaku. To opisuje **Raoultov zakon**: p = x(otapala) · p*, gdje je p* tlak pare čistoga otapala pri istoj temperaturi. Sniženje je Δp = p* − p = x(čestica tvari) · p*.' },
+        { p: '**Sniženje tlaka pare.** Iznad tekućine u zatvorenoj posudi uspostavlja se ravnoteža isparavanja i kondenzacije. U otopini nehlapljive tvari manji je udio molekula otapala, pa one rjeđe prelaze u paru i ravnoteža se uspostavlja pri nižem tlaku. To opisuje **Raoultov zakon**.' },
+        { formula: { naziv: 'Raoultov zakon', izraz: 'p = x(otapala) · p*', velicine: [['p', 'tlak pare iznad otopine', 'kPa'], ['p*', 'tlak pare čistoga otapala pri istoj temperaturi', 'kPa']] } },
+        { formula: { naziv: 'Sniženje tlaka pare', izraz: 'Δp = p* − p = x(čestica tvari) · p*', velicine: [['Δp', 'sniženje tlaka pare', 'kPa']] } },
         { primjer: {
           id: 'pr-raoult', pokriva: ['KEM-12-007', 'KEM-12-006'],
           q: 'U 90,0 g vode otopljeno je 18,0 g glukoze. Koliki je tlak vodene pare iznad otopine pri 25 °C, ako je za čistu vodu p* = 3,17 kPa? M(C₆H₁₂O₆) = 180 g/mol, M(H₂O) = 18,0 g/mol.',
@@ -113,10 +113,8 @@ const poglavlje = {
       pokriva: ['KEM-12-006', 'KEM-12-007'],
       blokovi: [
         { p: 'Tekućina vrije kad se tlak njezine pare izjednači s vanjskim tlakom. Otopina ima niži tlak pare od čistoga otapala, pa je treba **jače zagrijati**. Pri ledištu se pak izjednačuju tekuća i čvrsta faza. Iz razrijeđene vodene otopine najprije se izdvaja **čisti led**. Otopljene čestice razrjeđuju vodu samo u tekućini, pa je za ravnotežu s ledom potrebna **niža temperatura**.' },
-        { tablica: { zaglavlje: ['Promjena', 'Formula', 'Konstanta za vodu', 'Nova temperatura'], redci: [
-          ['povišenje vrelišta', 'Δtᵥ = i · Kₑ · b', 'ebulioskopska, Kₑ = 0,512 K kg mol⁻¹', 'tᵥ = tᵥ(otapala) + Δtᵥ'],
-          ['sniženje ledišta', 'Δtₗ = i · Kₖ · b', 'krioskopska, Kₖ = 1,86 K kg mol⁻¹', 'tₗ = tₗ(otapala) − Δtₗ'],
-        ] } },
+        { formula: { naziv: 'Povišenje vrelišta', izraz: 'Δtᵥ = i · Kₑ · b', velicine: [['i', 'van ’t Hoffov faktor', ''], ['Kₑ', 'ebulioskopska konstanta, za vodu 0,512', 'K kg mol⁻¹'], ['b', 'molalnost', 'mol/kg']], uvjet: 'nova temperatura: tᵥ = tᵥ(otapala) + Δtᵥ' } },
+        { formula: { naziv: 'Sniženje ledišta', izraz: 'Δtₗ = i · Kₖ · b', velicine: [['i', 'van ’t Hoffov faktor', ''], ['Kₖ', 'krioskopska konstanta, za vodu 1,86', 'K kg mol⁻¹'], ['b', 'molalnost', 'mol/kg']], uvjet: 'nova temperatura: tₗ = tₗ(otapala) − Δtₗ' } },
         { p: 'Konstante ovise samo o **otapalu**. Razlika temperatura od 1 K jednaka je razlici od 1 °C, pa rezultat smiješ odmah dodati ili oduzeti u °C. Formule vrijede za razrijeđene otopine i nehlapljivu otopljenu tvar; kod koncentriranih daju samo približnu vrijednost.' },
         { p: 'Kako se iz otopine izdvaja led, preostala tekućina postaje koncentriranija, pa joj se ledište dalje snižava. Otopina se zato ne smrzne sva na jednoj temperaturi.' },
         { primjer: {
@@ -130,7 +128,8 @@ const poglavlje = {
           ],
           odgovor: 'Ledište je približno −4,65 °C, a vrelište približno 101,3 °C. Jedna otopljena tvar istodobno širi raspon tekućega stanja na obje strane.',
         } },
-        { p: '**Određivanje molarne mase.** Iz izmjerenoga sniženja ledišta dobiješ molalnost b = Δtₗ / (i · Kₖ), zatim množinu n = b · m(otapala) i na kraju M = m(tvari) / n.' },
+        { p: '**Određivanje molarne mase.** Iz izmjerenoga sniženja ledišta dobiješ molalnost, zatim množinu i na kraju molarnu masu.' },
+        { formula: { naziv: 'Molarna masa iz sniženja ledišta', izraz: 'b = Δtₗ / (i · Kₖ),  n = b · m(otapala),  M = m(tvari) / n', velicine: [['m(otapala)', 'masa otapala', 'kg'], ['m(tvari)', 'masa otopljene tvari', 'g'], ['M', 'molarna masa', 'g/mol']] } },
         { greske: ['„Ledište otopine je Δtₗ.” Δtₗ je **promjena**. Ledište vodene otopine je 0 °C − Δtₗ.', 'Zaboravljen faktor i: za MgCl₂ idealno se broje tri iona, a ne jedna čestica.'] },
         { provjera: { q: 'Vodena otopina NaCl ima b = 0,50 mol/kg. Koliko je idealno sniženje ledišta? Kₖ = 1,86 K kg mol⁻¹.', o: ['0,51 °C', '0,93 °C', '1,86 °C', '3,72 °C'], t: 2, exp: 'Δtₗ = 2 · 1,86 · 0,50 = 1,86 °C. Vrijednost 0,93 °C dobije se ako se zaboravi i = 2.' } },
       ],
@@ -141,7 +140,8 @@ const poglavlje = {
       pokriva: ['KEM-12-006', 'KEM-12-007'],
       blokovi: [
         { p: '**Polupropusna membrana** propušta molekule otapala, a zadržava otopljene čestice. **Osmoza** je ukupni prijelaz otapala kroz takvu membranu iz razrijeđenije otopine (ili čistoga otapala) u koncentriraniju. Molekule vode prolaze u oba smjera, ali ih više prolazi prema strani s više otopljenih čestica.' },
-        { p: '**Osmotski tlak Π** jest dodatni tlak kojim treba djelovati na otopinu da se spriječi ukupni ulazak čistoga otapala kroz membranu. Za razrijeđene otopine vrijedi **Π = i · c · R · T**, gdje je R = 8,314 J K⁻¹ mol⁻¹, a T temperatura u kelvinima. Uvrstiš li c u mol/L, rezultat izlazi u kPa; uz c u mol/m³ izlazi u Pa.' },
+        { p: '**Osmotski tlak Π** jest dodatni tlak kojim treba djelovati na otopinu da se spriječi ukupni ulazak čistoga otapala kroz membranu.' },
+        { formula: { naziv: 'Osmotski tlak', izraz: 'Π = i · c · R · T', velicine: [['Π', 'osmotski tlak', 'kPa'], ['c', 'množinska koncentracija', 'mol/L'], ['R', 'plinska konstanta, 8,314', 'J K⁻¹ mol⁻¹'], ['T', 'temperatura', 'K']], uvjet: 'za razrijeđene otopine; uvrstiš li c u mol/L, rezultat izlazi u kPa, a uz c u mol/m³ u Pa' } },
         { tablica: { naslov: 'Crvena krvna stanica u različitim otopinama', zaglavlje: ['Vanjska otopina', 'Ukupni smjer vode', 'Posljedica'], redci: [
           ['hipotonična (manje čestica nego u stanici)', 'u stanicu', 'stanica bubri i može puknuti'],
           ['izotonična (jednak osmotski tlak)', 'nema ukupnoga toka', 'oblik se ne mijenja'],

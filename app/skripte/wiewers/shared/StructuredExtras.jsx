@@ -165,3 +165,45 @@ export function ExtendedAnswer({ items }) {
     </Section>
   ))
 }
+
+// Sheme: tijek (koraci redom), razine (od vrha prema dnu) i usporedba (stupci).
+// Obične HTML liste, pa se na mobitelu prelamaju i čitač zaslona čita ih redom.
+export function Diagrams({ items }) {
+  const card = { padding: '10px 14px', borderRadius: 10, border: '1px solid var(--border)', background: 'var(--surface-2)', fontSize: 13.5, lineHeight: 1.55 }
+  const list = { listStyle: 'none', margin: 0, padding: 0 }
+
+  return (
+    <Section accent="#2dd4bf" label="Sheme" title="Odnosi na jednome mjestu">
+      <div style={{ display: 'flex', flexDirection: 'column', gap: 24 }}>
+        {items.map((d) => (
+          <figure key={d.title} style={{ margin: 0 }}>
+            <figcaption style={{ fontSize: 14, fontWeight: 700, marginBottom: 10 }}>{d.title}</figcaption>
+            {d.columns ? (
+              <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(150px, 1fr))', gap: 10 }}>
+                {d.columns.map(([head, points]) => (
+                  <div key={head} style={card}>
+                    <strong>{head}</strong>
+                    <ul style={{ margin: '8px 0 0', paddingLeft: 18, color: TEXT }}>{points.map((t) => <li key={t}>{t}</li>)}</ul>
+                  </div>
+                ))}
+              </div>
+            ) : (
+              <ol style={{ ...list, display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 4 }}>
+                {(d.steps || d.levels).map(([head, text], i, all) => (
+                  <li key={head} style={{ width: d.levels ? `${70 + (30 * i) / Math.max(1, all.length - 1)}%` : '100%', textAlign: 'center' }}>
+                    <div style={card}>
+                      <strong>{head}</strong>
+                      <div style={{ color: TEXT }}>{text}</div>
+                    </div>
+                    {d.steps && i < all.length - 1 && <div aria-hidden="true" style={{ color: '#2dd4bf', lineHeight: 1.2 }}>↓</div>}
+                  </li>
+                ))}
+              </ol>
+            )}
+            {d.note && <p style={{ margin: '10px 0 0', fontSize: 13, lineHeight: 1.6, color: TEXT }}>{d.note}</p>}
+          </figure>
+        ))}
+      </div>
+    </Section>
+  )
+}

@@ -1,7 +1,7 @@
 'use client'
 import { useEffect, useState } from 'react'
 import { getSubjectCategory } from '@/lib/data/subjectCategories'
-import { Chronology, ExtendedAnswer, SourceTasks, Terms, Timeline } from './StructuredExtras'
+import { Chronology, Diagrams, ExtendedAnswer, SourceTasks, Terms, Timeline } from './StructuredExtras'
 
 // Generički prikaz za bilo koji predmet čiji je sadržaj u strukturiranoj shemi
 // (module -> chapters -> {mustKnow, quickConcept, theory, taskPatterns, formulas,
@@ -354,6 +354,7 @@ export function ChapterView({ subject, chapter, module_, allChapters, onBack }) 
         {chapter.quickConcept && <QuickConcept text={chapter.quickConcept} />}
         {chapter.timeline?.length > 0 && <Timeline items={chapter.timeline} />}
         {chapter.theory?.length > 0 && <Theory blocks={chapter.theory} />}
+        {chapter.diagrams?.length > 0 && <Diagrams items={chapter.diagrams} />}
         {chapter.terms?.length > 0 && <Terms items={chapter.terms} />}
         {chapter.maturaPattern && <MaturaPattern text={chapter.maturaPattern} />}
         {chapter.taskPatterns?.length > 0 && <TaskPatterns patterns={chapter.taskPatterns} />}

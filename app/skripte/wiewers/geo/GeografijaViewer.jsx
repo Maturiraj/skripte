@@ -14,6 +14,7 @@ const ISPIT = [
   ['Održivost', '10 zadataka', '12 bodova'],
 ]
 const IZVORI = [
+  ['Vremenik prvog roka', 'https://www.ncvvo.hr/wp-content/uploads/2026/11/Kalendar-i-vremenik-provedbe-ispita-prvi-rok-2026_2027_-NOVO.pdf'],
   ['Ispitni katalog 2026./2027.', 'https://www.ncvvo.hr/wp-content/uploads/2026/09/GEO-2027.pdf'],
   ['Provedeni ispiti i ključevi', 'https://www.ncvvo.hr/kategorija/drzavna-matura/provedeni-ispiti/'],
   ['Ispit 2025./26., 1. rok (zip)', 'https://www.ncvvo.hr/wp-content/uploads/2026/06/GEOGRAFIJA_1_ROK_2025_2026.zip'],
@@ -85,6 +86,7 @@ export default function GeografijaViewer({ onBack }) {
           <p style={{ fontSize: 13.5, lineHeight: 1.7, margin: '0 0 12px' }}>
             90 minuta, 42 zadatka i 50 bodova: 21 zadatak višestrukoga izbora, 17 kratkih i 4 produžena odgovora (do 3 boda). Dopuštena je samo kemijska olovka.
           </p>
+          <p style={{ fontSize: 13.5, margin: '0 0 12px' }}>Prvi rok je 14. lipnja 2027. u 14:00.</p>
           <table style={{ width: '100%', borderCollapse: 'collapse', fontSize: 13 }}>
             <tbody>
               {ISPIT.map((red) => (

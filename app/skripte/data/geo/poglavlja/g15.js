@@ -37,6 +37,13 @@ export default {
     { pitanje: ["Koja država ima najveći višak, a koja najveći manjak u trgovini vinom?", "Višak: **A (+19)**. Manjak: **D (−10)**. Ostale: B +8, C −8."] },
     { shema: { naslov: "Od krčenja do pustinje", cvorovi: [["🪓", "Krčenje i prekomjerna ispaša", "Uklanja se biljni pokrov koji drži tlo."], ["💨", "Erozija", "Vjetar i voda odnose humus."], ["📉", "Manji prinosi", "Tlo zadržava manje vode i hranjivih tvari."], ["🏜", "Dezertifikacija", "Plodno tlo trajno prelazi u pustinjsko."]] } },
     { pitanje: ["U kojoj je afričkoj regiji taj proces posebno izražen i koja ga mjera usporava?", "U **Sahelu**, južno od Sahare. Usporava ga sadnja **Velikoga zelenog zida** i nadzor ispaše."] },
+    { tablica: [
+      ["Ekosustav", "Što omogućuje", "Primjer pritiska"],
+      ["Koraljni greben", "Stanište brojnim vrstama i ublažavanje valova", "Toplinski stres i zakiseljavanje mora"],
+      ["Mangrovska šuma", "Zaklon mladim ribama i zadržavanje sedimenta", "Uklanjanje obalne vegetacije i prenamjena zemljišta"],
+    ] },
+    { pitanje: ["Kako bi uklanjanje mangrova uz tropsko naselje moglo utjecati na obalu i ribarstvo?", "Povećava se izloženost obale valovima i eroziji. Nestaje i dio zaštićenih plitkih staništa u kojima se razvijaju mlade ribe."] },
+    { pitanje: ["Što znači izbjeljivanje koralja i može li se koralj oporaviti?", "Pod stresom, najčešće uslijed neuobičajeno toplog mora, koralj gubi dio simbiontskih algi ili njihovih pigmenata pa posvijetli. Može se oporaviti ako stres prestane dovoljno brzo."] },
   ],
   razvrstaj: { pitanje: "Zonalno ili azonalno tlo?", kategorije: ["Prati klimu", "Ovisi o mjesnim uvjetima"], primjeri: [["Podzol", 0, "Zonalno tlo tajge."], ["Aluvijalno tlo", 1, "Azonalno, nastaje riječnim nanosom."], ["Crnica", 0, "Zonalno tlo stepa."], ["Močvarno tlo", 1, "Uvjetuje ga suvišak vode."], ["Laterit", 0, "Zonalno tlo vlažnih tropa."], ["Planinsko tlo", 1, "Uvjetuju ga nagib i visina."]] },
   kartice: [["🌿", "Održivi razvoj", "Razvoj koji ne ugrožava potrebe budućih naraštaja."], ["🌊", "Šelf", "Kontinentski plićak, potopljeni rub kontinenta do oko 200 m."], ["🎣", "Prelov", "Lov veći od prirodne obnove ribljega fonda."], ["🐚", "Marikultura", "Uzgoj morskih organizama."], ["🌳", "Mangrove", "Šume slanih i bočatih voda tropskih obala."], ["🪸", "Izbjeljivanje koralja", "Gubitak simbiotskih algi zbog zagrijavanja mora."], ["🟫", "Humus", "Razgrađena organska tvar koja tlu daje plodnost."], ["⬛", "Crnica", "Plodno zonalno tlo stepa i prerija."], ["🏜", "Dezertifikacija", "Pretvaranje plodnoga tla u pustinjsko."], ["🔄", "Plodored", "Izmjena kultura na istoj površini radi očuvanja tla."], ["🌾", "Monokultura", "Uzgoj samo jedne kulture na velikoj površini."]],

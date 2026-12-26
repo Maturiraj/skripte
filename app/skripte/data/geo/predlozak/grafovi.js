@@ -2,7 +2,7 @@
 const BOJE = ['#38BDF8', '#2DD4BF', '#F59E0B', '#A78BFA', '#F87171']
 const T = 'fill="#A3C1D1" font-size="12" font-family="sans-serif"'
 const okvir = (w, h, opis, tijelo) =>
-  '<div class="geo-graf"><svg viewBox="0 0 ' + w + ' ' + h + '" role="img" aria-label="' + opis.replace(/"/g, '') + '">' + tijelo + '</svg></div>'
+  '<span class="geo-graf-uputa">Pomakni graf vodoravno za cijeli prikaz.</span><div class="geo-graf" tabindex="0"><svg viewBox="0 0 ' + w + ' ' + h + '" role="img" aria-label="' + opis.replace(/"/g, '') + '">' + tijelo + '</svg></div>'
 const broj = (v) => String(v).replace('.', ',')
 
 /** Grupirani stupci. serije: [[naziv, [vrijednosti]]] */

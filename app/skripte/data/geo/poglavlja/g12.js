@@ -34,6 +34,12 @@ export default {
     { pitanje: ["Koji suncostaj prikazuje crtež i kakav je tada dan u Hrvatskoj?", "Sjeverni je pol nagnut **prema Suncu**: to je **ljetni suncostaj** (oko 21. lipnja). U Hrvatskoj je tada najdulji dan i najkraća noć."] },
     { stupci: { naslov: "Trajanje dnevnoga svjetla u Zagrebu (sati, približno)", oznake: ["21. 3.", "21. 6.", "23. 9.", "21. 12."], serije: [["sati", [12.2, 15.7, 12.2, 8.6]]] } },
     { pitanje: ["Kako bi izgledale vrijednosti na ekvatoru?", "Približno **12 sati tijekom cijele godine**, jer granica svjetla i sjene ekvator uvijek dijeli na dva gotovo jednaka dijela."] },
+    { shema: { naslov: "Tri primjene satelita", cvorovi: [
+      ["⌖", "Navigacija", "GPS i Galileo omogućuju procjenu položaja iz signala više satelita."],
+      ["☁", "Meteorologija", "Snimke Meteosata pokazuju položaj i kretanje oblaka kroz vrijeme."],
+      ["↗", "Telekomunikacije", "Satelit može posredovati pri prijenosu signala između udaljenih mjesta."],
+    ] } },
+    { pitanje: ["Koji bi satelitski sustav odabrao za praćenje kretanja ciklone, a koji za određivanje položaja broda?", "**Meteorološki satelit** za snimke oblaka i kretanja ciklone. **Satelitski navigacijski sustav** poput GPS-a ili Galilea za položaj broda."] },
   ],
   razvrstaj: { pitanje: "Posljedica rotacije ili revolucije?", kategorije: ["Rotacija", "Revolucija"], primjeri: [["Izmjena dana i noći", 0, "Okretanje oko osi."], ["Godišnja doba", 1, "Obilazak oko Sunca uz nagib osi."], ["Vremenske zone", 0, "Različita mjesta okreću se prema Suncu u različito vrijeme."], ["Skretanje vjetrova", 0, "Coriolisova sila."], ["Promjena duljine dana tijekom godine", 1, "Mijenja se položaj prema Suncu."], ["Prijestupna godina", 1, "Obilazak traje oko 365 dana i 6 sati."]] },
   kartice: [["🌌", "Galaksija", "Golema skupina zvijezda, plina i prašine povezana gravitacijom."], ["⭐", "Zvijezda", "Tijelo koje energiju stvara nuklearnom fuzijom."], ["🪨", "Asteroid", "Manje stjenovito tijelo koje kruži oko Sunca."], ["☄️", "Komet", "Ledeno tijelo koje blizu Sunca razvija rep."], ["📏", "Astronomska jedinica", "Srednja udaljenost Zemlje i Sunca, oko 150 milijuna km."], ["💡", "Svjetlosna godina", "Udaljenost koju svjetlost prijeđe u godini dana; mjera za daljinu."], ["🔄", "Rotacija", "Okretanje Zemlje oko vlastite osi."], ["🌍", "Revolucija", "Kretanje Zemlje oko Sunca."], ["🌞", "Zenit", "Točka na nebu točno iznad promatrača."], ["🛰", "Satelit", "Tijelo koje kruži oko planeta, prirodno ili umjetno."]],

@@ -33,6 +33,64 @@ export default {
     { pitanje: ["Koliko je puta Zagreb veći od Splita i što to govori o mreži gradova?", "767 / 161 ≈ **4,8 puta**. Zagreb izrazito prevladava, odnosno mreža velikih gradova je **neravnomjerna** (primatni grad)."] },
     { crtez: { naslov: "Dva tlocrta gradske jezgre", h: 250, kod: '<g stroke="#38BDF8" stroke-width="4"><path d="M40 40H280M40 85H280M40 130H280M40 175H280M40 40V175M100 40V175M160 40V175M220 40V175M280 40V175"/></g><g fill="none" stroke="#F59E0B" stroke-width="4"><path d="M360 60 C400 90 380 130 430 120 S470 60 520 80 S560 150 600 120"/><path d="M380 180 C410 150 440 190 480 160 S540 170 590 190"/><path d="M430 120 C440 150 420 160 440 175M480 160 V125M520 80 C530 110 505 115 510 130M400 90 L385 45M560 125 L575 90"/></g><g fill="#E0F2FE" font-size="16" font-family="sans-serif" text-anchor="middle"><text x="160" y="225">A</text><text x="480" y="225">B</text></g>' } },
     { pitanje: ["Koji je tlocrt tipičan za antički, a koji za islamski grad?", "**A** je antički (pravilna mreža ulica), a **B** islamski ili orijentalni (zavojite i slijepe ulice)."] },
+    { crtez: { naslov: "Tri modela unutarnje strukture grada", w: 720, h: 280, kod: `
+<rect x="20" y="10" width="680" height="18" fill="rgba(76,175,80,.06)" stroke="rgba(76,175,80,.25)"/>
+        <text x="360" y="23" text-anchor="middle" font-family="Playfair Display,serif" font-size="10" fill="#8cd497" letter-spacing="2">BURGESS · HOYT · HARRIS-ULLMAN — 3 NAČINA OPISA GRADA</text>
+
+        <!-- Model 1: Burgess (concentric) -->
+        <g transform="translate(40, 50)">
+          <text x="100" y="15" text-anchor="middle" font-family="Playfair Display,serif" font-size="11" fill="#8cd497" font-weight="700">1. BURGESS · koncentrični</text>
+          <circle cx="100" cy="120" r="80" fill="rgba(76,175,80,.1)" stroke="rgba(76,175,80,.4)"/>
+          <circle cx="100" cy="120" r="60" fill="rgba(76,175,80,.2)" stroke="rgba(76,175,80,.5)"/>
+          <circle cx="100" cy="120" r="40" fill="rgba(255,179,0,.3)" stroke="rgba(255,179,0,.6)"/>
+          <circle cx="100" cy="120" r="20" fill="rgba(198,40,40,.4)" stroke="#C62828"/>
+          <text x="100" y="124" text-anchor="middle" font-family="JetBrains Mono" font-size="8" fill="#fff" font-weight="700">CBD</text>
+          <text x="100" y="155" text-anchor="middle" font-family="JetBrains Mono" font-size="8" fill="#FFB300">tranzicija</text>
+          <text x="100" y="175" text-anchor="middle" font-family="JetBrains Mono" font-size="8" fill="#8cd497">radnička</text>
+          <text x="100" y="195" text-anchor="middle" font-family="JetBrains Mono" font-size="8" fill="#8cd497">predgrađa</text>
+          <text x="100" y="225" text-anchor="middle" font-family="Lora,serif" font-size="8" fill="#C8E6C9" font-style="italic">Chicago 1925.</text>
+        </g>
+
+        <!-- Model 2: Hoyt (sectors) -->
+        <g transform="translate(280, 50)">
+          <text x="100" y="15" text-anchor="middle" font-family="Playfair Display,serif" font-size="11" fill="#FFB300" font-weight="700">2. HOYT · sektori</text>
+          <circle cx="100" cy="120" r="80" fill="rgba(255,179,0,.05)" stroke="rgba(255,179,0,.3)"/>
+          <!-- Sectors radiating from center -->
+          <path d="M 100 120 L 100 40 L 140 50 Z" fill="rgba(76,175,80,.3)"/>
+          <path d="M 100 120 L 140 50 L 180 100 Z" fill="rgba(2,136,209,.3)"/>
+          <path d="M 100 120 L 180 100 L 180 140 Z" fill="rgba(76,175,80,.3)"/>
+          <path d="M 100 120 L 180 140 L 140 190 Z" fill="rgba(141,110,99,.3)"/>
+          <path d="M 100 120 L 140 190 L 100 200 Z" fill="rgba(76,175,80,.3)"/>
+          <path d="M 100 120 L 100 200 L 60 190 Z" fill="rgba(255,179,0,.3)"/>
+          <path d="M 100 120 L 60 190 L 20 140 Z" fill="rgba(141,110,99,.3)"/>
+          <path d="M 100 120 L 20 140 L 20 100 Z" fill="rgba(2,136,209,.3)"/>
+          <path d="M 100 120 L 20 100 L 60 50 Z" fill="rgba(255,179,0,.3)"/>
+          <path d="M 100 120 L 60 50 L 100 40 Z" fill="rgba(76,175,80,.3)"/>
+          <circle cx="100" cy="120" r="14" fill="rgba(198,40,40,.5)" stroke="#C62828"/>
+          <text x="100" y="124" text-anchor="middle" font-family="JetBrains Mono" font-size="8" fill="#fff" font-weight="700">CBD</text>
+          <text x="100" y="225" text-anchor="middle" font-family="Lora,serif" font-size="8" fill="#C8E6C9" font-style="italic">prati prometnice 1939.</text>
+        </g>
+
+        <!-- Model 3: Harris-Ullman (multiple nuclei) -->
+        <g transform="translate(520, 50)">
+          <text x="100" y="15" text-anchor="middle" font-family="Playfair Display,serif" font-size="11" fill="#74cef0" font-weight="700">3. HARRIS-ULLMAN · jezgre</text>
+          <circle cx="100" cy="120" r="80" fill="rgba(2,136,209,.05)" stroke="rgba(2,136,209,.3)"/>
+          <!-- Multiple nuclei -->
+          <circle cx="100" cy="120" r="14" fill="rgba(198,40,40,.5)" stroke="#C62828"/>
+          <text x="100" y="124" text-anchor="middle" font-family="JetBrains Mono" font-size="8" fill="#fff" font-weight="700">CBD</text>
+          <circle cx="60" cy="80" r="10" fill="rgba(76,175,80,.5)" stroke="#4CAF50"/>
+          <text x="60" y="84" text-anchor="middle" font-family="JetBrains Mono" font-size="8" fill="#fff" font-weight="700">U</text>
+          <circle cx="150" cy="90" r="11" fill="rgba(141,110,99,.5)" stroke="#8D6E63"/>
+          <text x="150" y="94" text-anchor="middle" font-family="JetBrains Mono" font-size="8" fill="#fff" font-weight="700">I</text>
+          <circle cx="50" cy="160" r="10" fill="rgba(255,179,0,.5)" stroke="#FFB300"/>
+          <text x="50" y="164" text-anchor="middle" font-family="JetBrains Mono" font-size="8" fill="#fff" font-weight="700">T</text>
+          <circle cx="160" cy="170" r="10" fill="rgba(76,175,80,.5)" stroke="#4CAF50"/>
+          <text x="160" y="174" text-anchor="middle" font-family="JetBrains Mono" font-size="8" fill="#fff" font-weight="700">U</text>
+          <text x="100" y="225" text-anchor="middle" font-family="Lora,serif" font-size="8" fill="#C8E6C9" font-style="italic">moderne polikore 1945.</text>
+        </g>
+    ` } },
+    { pitanje: ["U jednom gradu djelatnosti slijede glavne prometnice. U drugom se odvojeno razvijaju sveučilišno, industrijsko i trgovačko središte. Kojim ih modelima opisuješ?", "Prvi bolje opisuje **Hoytov sektorski model**, a drugi **model višestrukih jezgri Harrisa i Ullmana**. Modeli ističu različite obrasce i mogu se preklapati u istom gradu."] },
+    { pitanje: ["Usporedi Zagreb i Rijeku kao središnja naselja. Navedi jednu funkciju po kojoj je svako od njih posebno važno.", "**Zagreb** obavlja središnje upravne funkcije za cijelu državu. **Rijeka** je važan lučki i prometni čvor. Oba grada uz te funkcije nude obrazovne, zdravstvene i druge usluge."] },
   ],
   razvrstaj: { pitanje: "Morfološko ili funkcionalno obilježje?", kategorije: ["Morfološko", "Funkcionalno"], primjeri: [["Visoke zgrade u središtu", 0, "Opisuje izgled."], ["Sjedište županije", 1, "Upravna funkcija."], ["Sveučilište", 1, "Obrazovna funkcija."], ["Pravilna mreža ulica", 0, "Tlocrt je dio izgleda."], ["Nizni tlocrt sela", 0, "Raspored kuća."], ["Bolnica za širu regiju", 1, "Zdravstvena funkcija."]] },
   kartice: [["🏙", "Urbanizacija", "Rast gradova i udjela gradskoga stanovništva te širenje gradskoga načina života."], ["🚜", "Ruralni egzodus", "Masovni odlazak iz sela u gradove."], ["🏡", "Suburbanizacija", "Naseljavanje i razvoj predgrađa."], ["🔗", "Konurbacija", "Srastanje više gradova sličnoga značenja."], ["🌆", "Megalopolis", "Vrlo velik niz povezanih gradskih područja."], ["💎", "Gentrifikacija", "Obnova četvrti praćena promjenom socijalne strukture."], ["🚪", "Segregacija", "Prostorna odvojenost društvenih skupina."], ["🧲", "Gravitacijsko područje", "Prostor koji se koristi uslugama nekoga središta."], ["🏬", "CBD", "Središnja poslovna zona grada."], ["🏚", "Favela", "Neplansko siromašno naselje u brazilskim gradovima."]],

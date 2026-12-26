@@ -499,6 +499,9 @@ body::after{content:'';position:fixed;inset:0;background:radial-gradient(ellipse
 .geo-izvor{font-size:11px;color:var(--t3);line-height:1.6;margin:14px 0}
 .geo-izvor a{color:var(--amber-l)}
 .geo-graf{overflow-x:auto}.geo-graf svg{display:block;width:100%;min-width:480px;height:auto}
+.geo-graf:focus-visible{outline:2px solid #38bdf8;outline-offset:-2px}
+.geo-graf-uputa{display:none;color:var(--t2);font-size:12px;margin:0 0 8px}
+@media(max-width:590px){.geo-graf-uputa{display:block}}
 .geo-tab{width:100%;border-collapse:collapse;font-size:13px;margin:12px 0;color:var(--t1)}
 .geo-tab th,.geo-tab td{padding:8px 10px;border:1px solid var(--bdm);text-align:left;vertical-align:top}
 .geo-tab th{background:var(--dim-am);color:var(--amber-l);font-size:12px}

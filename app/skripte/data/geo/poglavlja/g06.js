@@ -39,6 +39,19 @@ export default {
     { pitanje: ["Na kojim je širinama slanoća najveća i zašto?", "Oko **25° N i S**: suptropski maksimum donosi malo padalina i jako isparavanje. (Krivulja je prikazana od nule pa razlike izgledaju male. Čitaj vrijednosti.)"] },
     { stupci: { naslov: "Srednji mjesečni protok zamišljene rijeke (m³/s)", oznake: ["I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X", "XI", "XII"], serije: [["protok", [60, 62, 80, 110, 160, 190, 170, 120, 95, 85, 80, 65]]] } },
     { pitanje: ["Koji je tip protočnoga režima prikazan?", "**Alpski (snježni, ledenjački)**: najviša je voda u kasno proljeće i ljeto zbog otapanja snijega i leda, a najniža zimi."] },
+    { crtez: { naslov: "Dubina Jadrana od sjevera prema jugu · shematski", w: 640, h: 205, kod: `
+<path d="M40 43H603V169L552 188L510 173L451 122L400 111L359 78L292 74L252 103L201 62L145 59L40 55Z" fill="#145775"/>
+<path d="M40 55L145 59L201 62L252 103L292 74L359 78L400 111L451 122L510 173L552 188L603 169" fill="none" stroke="#79d5fa" stroke-width="3"/>
+<path d="M40 43H603" stroke="#9cdef4" stroke-dasharray="5 5"/>
+<g fill="#d9eff6" font-size="15"><text x="40" y="27">Sjever</text><text x="570" y="27">Jug</text><text x="65" y="80">Plitki sjever</text><text x="190" y="123">Jabučka kotlina</text><text x="410" y="155">Južnojadranska kotlina</text></g>
+    ` } },
+    { pitanje: ["Gdje se na profilu nalazi najveća dubina Jadrana i gdje je najprostraniji plitki dio?", "**Južnojadranska kotlina** najdublji je dio na profilu. Široko područje male dubine nalazi se na **sjeveru**."] },
+    { shema: { naslov: "Primjeri toplih i hladnih morskih struja", cvorovi: [
+      ["↑", "Golfska struja", "Prenosi toplinu prema sjevernom Atlantiku. Njezin nastavak dio je cirkulacije koja utječe na zapadnu Europu."],
+      ["↑", "Humboldtova struja", "Teče prema sjeveru uz zapadnu obalu Južne Amerike. Hladna voda i uzdizanje dubinskih voda utječu na priobalje."],
+      ["↑", "Benguelska struja", "Teče prema sjeveru uz jugozapadnu Afriku. U kombinaciji s atmosferskim prilikama pogoduje sušnosti Namiba."],
+    ] } },
+    { pitanje: ["Sava, Drava, Krka i Neretva. Razvrstaj ih prema moru u koje njihove vode na kraju dospijevaju.", "**Crno more:** Sava i Drava, preko Dunava. **Jadransko more:** Krka i Neretva. Pripadnost slijevu prati se nizvodno, sve do mora."] },
   ],
   razvrstaj: { pitanje: "Kojemu slijevu pripada rijeka?", kategorije: ["Crnomorski slijev", "Jadranski slijev"], primjeri: [["Drava", 0, "Ulijeva se u Dunav."], ["Cetina", 1, "Ulijeva se u more kod Omiša."], ["Una", 0, "Pritok Save."], ["Krka", 1, "Ušće kod Šibenika."], ["Mirna", 1, "Najdulja istarska rijeka."], ["Vuka", 0, "Ulijeva se u Dunav u Vukovaru."], ["Neretva", 1, "Tvori deltu na ušću u Jadran."]] },
   kartice: [["🧂", "Salinitet", "Količina otopljenih soli, izražava se u promilima (‰)."], ["🌕", "Žive morske mijene", "Najveća razlika plime i oseke, za punog i mladog Mjeseca."], ["🏞", "Porječje", "Prostor s kojega vodu skuplja rijeka s pritocima."], ["🌊", "Slijev", "Prostor s kojega vode otječu u isto more."], ["📈", "Protočni režim", "Promjene protoka rijeke tijekom godine."], ["🏖", "Litoralizacija", "Koncentracija stanovništva i djelatnosti uz obalu."], ["🟢", "Eutrofikacija", "Obogaćivanje vode hranjivim tvarima i bujanje algi."], ["🏜", "Endoreičko područje", "Područje iz kojega voda ne otječe u more."], ["💧", "Bočata voda", "Mješavina slatke i slane vode, npr. na ušćima."], ["🕳", "Ponornica", "Tekućica koja dijelom teče podzemljem, npr. Lika i Gacka."], ["🛡", "Retencija", "Prostor za privremeni prihvat poplavne vode."]],

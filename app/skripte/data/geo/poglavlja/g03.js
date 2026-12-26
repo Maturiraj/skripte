@@ -36,6 +36,21 @@ export default {
     { pitanje: ["Imenuj dijelove označene brojevima 1, 2 i 3.", "**1** epicentar, **2** hipocentar (žarište), **3** rasjed (rasjedna ploha)."] },
     { crtez: { naslov: "Dva oblika dolina u poprečnom presjeku", h: 220, kod: '<path d="M20 40 L150 180 L280 40" fill="none" stroke="#38BDF8" stroke-width="5"/><path d="M360 40 C375 170 390 180 490 180 C590 180 605 170 620 40" fill="none" stroke="#A7D8E8" stroke-width="5"/><g fill="#E0F2FE" font-size="18" font-family="sans-serif"><text x="143" y="210">A</text><text x="483" y="210">B</text></g>' } },
     { pitanje: ["Koji je proces oblikovao dolinu A, a koji dolinu B?", "**A:** V-dolina, fluvijalna (riječna) erozija. **B:** U-dolina ili valov, ledenjačka erozija (egzaracija)."] },
+    { crtez: { naslov: "Shematski profil Hrvatske od nizine prema Jadranu", w: 640, h: 200, kod: `
+<path d="M25 153L77 147L122 153L176 131L216 138L260 104L286 115L340 61L362 80L394 57L435 121L474 111L518 153V180H25Z" fill="#204866" stroke="#38bdf8" stroke-width="2"/>
+<path d="M518 153H615V180H518Z" fill="#126781"/>
+<path d="M209 45V180M482 45V180" stroke="#86a8b8" stroke-dasharray="4 5"/>
+<g fill="#e1f3fb" font-size="16"><text x="50" y="40">Panonska nizina</text><text x="245" y="40">Dinarsko gorje i krš</text><text x="490" y="40">Jadran</text></g>
+<g fill="#b9d1db" font-size="13"><text x="25" y="195">Shematski profil, bez mjerila</text></g>
+    ` } },
+    { pitanje: ["Na profilu usporedi Gorsku i Panonsku Hrvatsku. U kojoj očekuješ veće povezane ratarske površine i zašto?", "U **Panonskoj Hrvatskoj**, zbog većega udjela nizina i širokih ravnica. U Gorskoj Hrvatskoj visine, nagibi i krški reljef ograničavaju površine pogodne za obradu."] },
+    { shema: { naslov: "Kako prepoznati krške oblike", cvorovi: [
+      ["↘", "Škrape", "Plitki žljebovi u stijeni nastaju djelovanjem vode na površini."],
+      ["▽", "Ponikva", "Zatvoreno udubljenje vidljivo u tlocrtu i u presjeku."],
+      ["→", "Polje u kršu", "Velika zaravnjena udolina s ravnim dnom. Može periodično plaviti."],
+      ["↓", "Jama i špilja", "Jama je pretežito okomita, a špilja ima pretežito vodoravne ili kose prolaze."],
+    ] } },
+    { pitanje: ["Dodatna kartografska vježba. Izohipse su na prvoj padini gušće, a zadana je ista ekvidistanca. Što zaključuješ?", "**Prva padina je strmija**. Ekvidistanca je visinska razlika između susjednih izohipsa. Ista se razlika ondje ostvaruje na manjoj vodoravnoj udaljenosti."] },
   ],
   razvrstaj: { pitanje: "Endogeni ili egzogeni proces?", kategorije: ["Endogeni", "Egzogeni"], primjeri: [["Nastanak vulkana", 0, "Pokreće ga unutarnja toplina Zemlje."], ["Korozija vapnenca", 1, "Otapanje na površini i u podzemlju djelovanjem vode."], ["Nabiranje Himalaje", 0, "Sudar litosfernih ploča."], ["Oblikovanje klifa", 1, "Rad valova: abrazija."], ["Otvaranje Istočnoafričkoga jarka", 0, "Razmicanje ploča."], ["Nastanak dine", 1, "Vjetar prenosi i taloži pijesak."], ["Klizište", 1, "Padinski proces."]] },
   kartice: [["🌋", "Endogeni procesi", "Procesi pokretani unutarnjom energijom Zemlje: tektonika, vulkanizam."], ["🌬", "Egzogeni procesi", "Procesi pokretani Sunčevom energijom i gravitacijom: voda, vjetar, led."], ["⬇️", "Subdukcija", "Podvlačenje oceanske ploče pod drugu ploču."], ["⛰", "Orogeneza", "Proces nastanka gorskih lanaca."], ["🎯", "Epicentar", "Točka na površini točno iznad hipocentra."], ["💧", "Korozija", "Kemijsko otapanje topljivih stijena; stvara krš."], ["🌊", "Abrazija", "Razaranje obale radom valova."], ["🧊", "Egzaracija", "Ledenjačka erozija."], ["🏜", "Korazija", "Brušenje stijena česticama koje nosi vjetar."], ["🟤", "Prapor (les)", "Rahli eolski sediment, osnova plodnih tala na istoku Hrvatske."], ["📐", "Rasjed", "Pukotina uz koju su se blokovi stijena pomaknuli."]],

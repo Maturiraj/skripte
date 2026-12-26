@@ -34,6 +34,13 @@ export default {
     { pitanje: ["Što je područje 1, a što područje 2?", "**1** je enklava u državi A. **2** je eksklava države B jer ga od glavnine odvaja država C."] },
     { shema: { naslov: "Pojasevi mora", cvorovi: [["🏖", "Obala", "Polazna crta od koje se mjere pojasevi; spaja i krajnje točke otoka."], ["⚓", "Teritorijalno more", "Do 12 nautičkih milja, puni suverenitet."], ["🐟", "Gospodarski pojas", "Do 200 nautičkih milja, prava na resurse."], ["🌐", "Otvoreno more", "Slobodno za plovidbu svih država."]] } },
     { pitanje: ["Zašto Hrvatska ne može imati gospodarski pojas od 200 milja?", "Jadran je **preuzak**, pa se pojasevi Hrvatske i Italije razgraničuju sporazumom, uglavnom po crti sredine."] },
+    { tablica: [
+      ["Kopneni susjed Hrvatske", "Granični režim"],
+      ["Slovenija i Mađarska", "Unutarnja schengenska granica. U pravilu nema redovitih kontrola; privremene kontrole se mogu uvesti."],
+      ["Bosna i Hercegovina, Srbija i Crna Gora", "Vanjska schengenska granica, s redovitim graničnim provjerama."],
+    ] },
+    { p: "Schengenski prostor od siječnja 2025. obuhvaća **29 država**. Na unutarnjim kopnenim granicama s Bugarskom i Rumunjskom tada su ukinute redovite kontrole." },
+    { pitanje: ["Hrvatska graniči s Mađarskom i Bosnom i Hercegovinom. Koja je granica unutarnja prema Schengenu? Što s Italijom?", "Granica s **Mađarskom** je unutarnja, a s **Bosnom i Hercegovinom** vanjska. S **Italijom** Hrvatska ima granicu na moru. Italija ne spada među pet kopnenih susjeda."] },
   ],
   razvrstaj: { pitanje: "Enklava ili eksklava?", kategorije: ["Enklava (samostalna država)", "Eksklava (odvojeni dio)"], primjeri: [["San Marino", 0, "Okružen Italijom."], ["Aljaska", 1, "Od ostatka SAD-a odvaja je Kanada."], ["Vatikan", 0, "Okružen Rimom, u Italiji."], ["Melilla", 1, "Španjolski grad na sjeveru Afrike."], ["Lesoto", 0, "Okružen Južnoafričkom Republikom."], ["Nahičevan", 1, "Dio Azerbajdžana odvojen Armenijom."]] },
   kartice: [["🚧", "Državna granica", "Crta koja razdvaja područja država na kopnu, moru i u zraku."], ["⭕", "Enklava", "Područje potpuno okruženo drugom državom."], ["🧩", "Eksklava", "Dio države odvojen od glavnine njezina područja."], ["⚓", "Teritorijalno more", "Pojas do 12 nautičkih milja pod suverenitetom države."], ["🛂", "Schengenski prostor", "Prostor bez redovitih kontrola na unutarnjim granicama."], ["🏙", "Dvojni gradovi", "Povezani gradovi s različitih strana granice."], ["📏", "Geometrijska granica", "Ravna granica uz paralelu ili meridijan."], ["🤝", "Euroregija", "Organizirana prekogranična suradnja regija."], ["❔", "Djelomično priznata država", "Priznaje je samo dio članica UN-a."], ["🏛", "Arbitraža", "Rješavanje spora pred neovisnim sudom koji su strane odabrale."]],

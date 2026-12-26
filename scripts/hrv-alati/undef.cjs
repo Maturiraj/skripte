@@ -1,0 +1,6 @@
+// nedefinirana imena u scriptsJs: prije (HEAD) i poslije
+const {execFileSync}=require('child_process'),fs=require('fs');const {Linter}=require('/home/user/app/node_modules/eslint');const g=require('/home/user/app/node_modules/globals');
+const js=s=>{const i=s.indexOf('const SCRIPTS_JS = `');let a=s.indexOf('`',i),j=a+1;while(s[j]!=='`'){if(s[j]==='\\')j++;j++}
+const P=new Proxy({},{has:(_,k)=>typeof k==='string',get:(_,k)=>k===Symbol.unscopables?undefined:k in globalThis?globalThis[k]:k==='feedbackScript'?'':'0'});return new Function('p','with(p){return '+s.slice(a,j+1)+'}')(P)};
+const L=new Linter();const u=c=>new Set(L.verify(c,[{languageOptions:{sourceType:'script',ecmaVersion:2023,globals:{...g.browser}},linterOptions:{reportUnusedDisableDirectives:'off'},rules:{'no-undef':'error'}}],{allowInlineConfig:false}).map(m=>m.fatal?'FATAL '+m.message+':'+m.line:m.message));
+for(let n=1;n<=28;n++){const f=`app/skripte/data/hrv-components/poglavlje${String(n).padStart(2,'0')}.jsx`;const a=js(execFileSync('git',['show','HEAD:'+f],{maxBuffer:1e8,encoding:'utf8'})),b=js(fs.readFileSync(f,'utf8'));if(!b){console.log(n,'nema scriptsJs');continue}const x=u(a),y=u(b);console.log(n,a.length,'->',b.length,'NOVO:',[...y].filter(m=>!x.has(m)).join('; ')||'-',' staro:',[...y].filter(m=>x.has(m)).join('; ')||'-')}

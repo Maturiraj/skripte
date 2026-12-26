@@ -1,0 +1,5 @@
+// Svaka funkcija iz onclick/oninput atributa mora postojati u pregledniku.
+const {chromium}=require('playwright');(async()=>{const b=await chromium.launch();const base=process.argv[2];let k=0;const L=process.argv.slice(3);const out={};
+await Promise.all([0,1,2].map(async()=>{while(k<L.length){const h=L[k++];const p=await b.newPage({viewport:{width:390,height:844}});await p.route(/^https?:\/\/(?!localhost)/,x=>x.abort());await p.goto(base+'/skripte/hrv/'+h,{waitUntil:'load',timeout:90000});await p.waitForTimeout(3000);
+out[h]=await p.evaluate(()=>{const s={};const hh=['onclick','oninput','onkeydown','onchange','onsubmit','onkeyup'];document.querySelectorAll(hh.map(x=>`[${x}]`).join()).forEach(e=>hh.forEach(x=>{const v=e.getAttribute(x);if(v)for(const m of v.matchAll(/(?<![\w.$'"])([a-zA-Z_$][\w$]*)\s*\(/g)){const f=m[1];if(!['if','return','function','event'].includes(f)&&typeof window[f]!=='function')s[f]=(s[f]||0)+1}}));return s});await p.close()}}));
+for(const h of L)console.log(h,JSON.stringify(out[h]));await b.close()})()

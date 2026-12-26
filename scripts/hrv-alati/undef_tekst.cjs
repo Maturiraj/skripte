@@ -1,0 +1,9 @@
+const {chromium}=require('playwright');const base=process.env.BASE;const b64=o=>Buffer.from(JSON.stringify(o)).toString('base64url');
+const u={id:'00000000-0000-4000-8000-000000000001',aud:'authenticated',role:'authenticated',email:'proba@example.com',app_metadata:{},user_metadata:{}};
+const exp=Math.floor(Date.now()/1000)+86400,tok=b64({alg:'HS256',typ:'JWT'})+'.'+b64({sub:u.id,exp,role:'authenticated',aud:'authenticated',session_id:'x'})+'.proba';
+const kol='base64-'+b64({access_token:tok,refresh_token:'proba',token_type:'bearer',expires_in:86400,expires_at:exp,user:u});
+const naplata=/\d+,99|pretplati se|otključaj (sv|kviz|puni)|free (limit|verzij|trial)|standard plan|7 dana|poruka\/dan/i;
+(async()=>{const b=await chromium.launch();const L=Array.from({length:28},(_,i)=>'h'+String(i+1).padStart(2,'0'));let k=0,ok=0;
+async function rad(){while(k<L.length){const r=L[k++];const c=await b.newContext({viewport:{width:390,height:844}});await c.addCookies([{name:'sb-127-auth-token',value:kol,url:base}]);const p=await c.newPage();await p.route(/^https?:\/\/(?!localhost|127)/,x=>x.abort());
+await p.goto(base+'/skripte/hrv/'+r);await p.waitForTimeout(2000);const h=await p.evaluate(async()=>{const h=new Set();const z=ms=>new Promise(f=>setTimeout(f,ms));for(const t of document.querySelectorAll('.tabs .tab,.tabs .tab-btn')){t.click();await z(250);const e=document.getElementById(t.getAttribute('aria-controls'));if(!e||e.textContent.trim().length<40)h.add(t.innerText.trim()+': PRAZNO');const m=(e?.innerText||'').match(/.{0,25}\b(undefined|NaN|\[object Object\]|null)\b.{0,15}/g);if(m)h.add(t.innerText.trim()+': '+m.length+'× '+m[0])}return [...h]});if(h.length)console.log(r,h.join(' ; '));else ok++;await c.close()}}
+await Promise.all([1,2,3].map(rad));console.log(ok+'/28 čisto');await b.close()})()

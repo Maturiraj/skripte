@@ -1,8 +1,10 @@
-﻿// Maturiraj.hr — Engleski niža razina · Poglavlje 15
+// Maturiraj.hr — Engleski niža razina · Poglavlje 15
 // Comparatives & Question Tags
 // Auto-generated JS modul — sadržaj identičan originalnom HTML fajlu
 "use client";
-import { useEffect, useRef } from "react";
+import { createElement, useEffect, useRef } from "react";
+import { pokreniSkriptu } from "../pokreniSkriptu";
+import { N_PRIDJEVI, VJEZBE_JS } from "../ispitneVjezbe";
 
 export default function EngleskiNizaPoglavlje15({ onBack, onNext, onPrev, onNavigate }) {
   const navRef = useRef(null);
@@ -17,10 +19,7 @@ export default function EngleskiNizaPoglavlje15({ onBack, onNext, onPrev, onNavi
       document.head.appendChild(s);
     }
 
-    const scriptEl = document.createElement("script");
-    scriptEl.id = "skripta-ch15-js";
-    scriptEl.textContent = CH15_JS;
-    document.body.appendChild(scriptEl);
+    const zaustavi = pokreniSkriptu("skripta-ch15-js", CH15_JS);
 
     function navInterceptor(e) {
       const el = e.target.closest('a[href], [onclick]');
@@ -48,17 +47,15 @@ export default function EngleskiNizaPoglavlje15({ onBack, onNext, onPrev, onNavi
 
     return () => {
       document.removeEventListener('click', navInterceptor, true);
-      const el = document.getElementById("skripta-ch15-js");
-      if (el) el.remove();
+      zaustavi();
+      document.getElementById(styleId)?.remove();
     };
   }, []);
 
-  return (
-    <div
-      className="skripta-ch15-root"
-      dangerouslySetInnerHTML={{ __html: CH15_BODY }}
-    />
-  );
+  return createElement("div", {
+    className: "skripta-ch15-root",
+    dangerouslySetInnerHTML: { __html: CH15_BODY },
+  });
 }
 
 /* ─── CONTENT ─────────────────────────────────────────────── */
@@ -900,13 +897,13 @@ const CH15_BODY = `<div class="shell">
   <div class="sb-label">// Vještine</div>
   <div class="sb-item" onclick="closeMobDrawer();window.location='chapter08.html'"><span class="sb-dot"></span> 08 · Vokabular — život</div>
   <div class="sb-item" onclick="closeMobDrawer();window.location='chapter09.html'"><span class="sb-dot"></span> 09 · Čitanje s razumijevanjem</div>
-  <div class="sb-item" onclick="closeMobDrawer();window.location='chapter10.html'"><span class="sb-dot"></span> 10 · Pisanje — kratki tekst</div>
+  <div class="sb-item" onclick="closeMobDrawer();window.location='chapter10.html'"><span class="sb-dot"></span> 10 · Pisanje — poruka</div>
   <div class="sb-item" onclick="closeMobDrawer();window.location='chapter11.html'"><span class="sb-dot"></span> 11 · Strategije slušanja</div>
   <div class="sb-item" onclick="closeMobDrawer();window.location='chapter12.html'"><span class="sb-dot"></span> 12 · Višestruki izbor — taktika</div>
   <div class="sb-label">// Prošireno</div>
   <div class="sb-item" onclick="closeMobDrawer();window.location='chapter13.html'"><span class="sb-dot"></span> 13 · Neupravni govor</div>
   <div class="sb-item" onclick="closeMobDrawer();window.location='chapter14.html'"><span class="sb-dot"></span> 14 · Članovi: a / an / the</div>
-  <div class="sb-item active" onclick="closeMobDrawer()"><span class="sb-dot"></span> 15 · Komparativ i tag pitanja</div>
+  <div class="sb-item active" onclick="closeMobDrawer()"><span class="sb-dot"></span> 15 · Pridjevi i tag pitanja</div>
 </div>
 <nav class="sidebar">
   <div class="sb-brand">
@@ -924,13 +921,13 @@ const CH15_BODY = `<div class="shell">
   <div class="sb-label">// Vještine</div>
   <div class="sb-item" onclick="window.location='chapter08.html'" style="cursor:pointer"><span class="sb-dot"></span> 08 · Vokabular — život</div>
   <div class="sb-item" onclick="window.location='chapter09.html'" style="cursor:pointer"><span class="sb-dot"></span> 09 · Čitanje s razumijevanjem</div>
-  <div class="sb-item" onclick="window.location='chapter10.html'" style="cursor:pointer"><span class="sb-dot"></span> 10 · Pisanje — kratki tekst</div>
+  <div class="sb-item" onclick="window.location='chapter10.html'" style="cursor:pointer"><span class="sb-dot"></span> 10 · Pisanje — poruka</div>
   <div class="sb-item" onclick="window.location='chapter11.html'" style="cursor:pointer"><span class="sb-dot"></span> 11 · Strategije slušanja</div>
   <div class="sb-item" onclick="window.location='chapter12.html'" style="cursor:pointer"><span class="sb-dot"></span> 12 · Višestruki izbor — taktika</div>
   <div class="sb-label">// Prošireno</div>
   <div class="sb-item" onclick="window.location='chapter13.html'" style="cursor:pointer"><span class="sb-dot"></span> 13 · Neupravni govor</div>
   <div class="sb-item" onclick="window.location='chapter14.html'" style="cursor:pointer"><span class="sb-dot"></span> 14 · Članovi: a / an / the</div>
-  <div class="sb-item active"><span class="sb-dot"></span> 15 · Komparativ i tag pitanja</div>
+  <div class="sb-item active"><span class="sb-dot"></span> 15 · Pridjevi i tag pitanja</div>
   <div class="sb-footer">15 / 15 · maturiraj.hr</div>
 </nav>
 <main class="main"><div class="content-wrap">
@@ -969,7 +966,7 @@ const CH15_BODY = `<div class="shell">
         <div style="margin-bottom:16px;padding:14px 18px;background:var(--amber-dim);border:1px solid var(--amber-border);border-radius:var(--r3)">
       <div style="font-family:var(--mono);font-size:9.5px;font-weight:700;letter-spacing:1.2px;text-transform:uppercase;color:var(--amber);margin-bottom:6px">// pro&#353;ireno gradivo &mdash; za koga je ovo?</div>
       <div style="font-size:13px;color:var(--t2);line-height:1.6">
-        <b>Ch15 (Comparatives & Question Tags)</b> pokriva komparative, superlative i question tags. Na ispitu se pojavljuje u <b>1&ndash;2 pitanja u gramatičkom dijelu</b>.<br>
+        <b>Ch15 (Comparatives & Question Tags)</b> pokriva komparative, superlative i question tags. Stupnjevanje je u popisu struktura za osnovnu razinu. Na kraju poglavlja vježbaš i red pridjeva, -ed/-ing i odnosne rečenice.<br>
         <span style="font-family:var(--mono);font-size:11px;color:var(--t3)">
           &#x2713; Preporu&#269;a se ako ima&scaron; vi&scaron;e od 1 tjedna pripreme &middot;
           &#x26A0; Ako ima&scaron; manje od 1 tjedna &mdash; fokusiraj se na Ch01&ndash;Ch07 i Ch12 prvo
@@ -992,8 +989,8 @@ const CH15_BODY = `<div class="shell">
     </div>
     <div class="sec-label">// key concepts</div>
     <div class="concepts">
-      <div class="concept-row"><div class="ck lime">Kratak (+er)</div><div class="cv">1-2 sloga: tall&rarr;taller &middot; big&rarr;bigger &middot; happy&rarr;happier &middot; hot&rarr;hotter &middot; + than za usporedbu</div></div>
-      <div class="concept-row"><div class="ck sky">Dug (more+)</div><div class="cv">2+ sloga: more interesting &middot; more beautiful &middot; more expensive + than za usporedbu</div></div>
+      <div class="concept-row"><div class="ck lime">Kratak (+er)</div><div class="cv">1 slog i 2 sloga na -y: tall→taller &middot; big&rarr;bigger &middot; happy&rarr;happier &middot; hot&rarr;hotter &middot; + than za usporedbu</div></div>
+      <div class="concept-row"><div class="ck sky">Dug (more+)</div><div class="cv">2 i više slogova (osim na -y): more interesting &middot; more beautiful &middot; more expensive + than za usporedbu</div></div>
       <div class="concept-row"><div class="ck violet">Superlativ</div><div class="cv">Kratki: the +est (the tallest) &middot; Dugi: the most (the most interesting) &middot; Uvijek s the!</div></div>
       <div class="concept-row"><div class="ck amber">Jednakost</div><div class="cv">as + pridjev + as: She is as tall as her sister. (iste visine) &middot; not as tall as = manji stupanj</div></div>
       <div class="concept-row"><div class="ck red">Question tags</div><div class="cv">Pozitivna &rarr; negativan tag: She is... isn't she? &middot; Negativna &rarr; pozitivan tag: They can't... can they?</div></div>
@@ -1003,7 +1000,7 @@ const CH15_BODY = `<div class="shell">
       <div class="panic-hd">&#x1F9E0; comparatives &amp; question tags &mdash; brzo</div>
       <div class="panic-body">
         <div class="panic-step"><div class="panic-num">1</div><div class="panic-text"><b>Kratak pridjev (1 slog)?</b> &rarr; +er (taller, bigger, hotter). 2 sloga s -y: +ier (happier)</div></div>
-        <div class="panic-step"><div class="panic-num">2</div><div class="panic-text"><b>Dug pridjev (2+ sloga)?</b> &rarr; more + pridjev (more interesting, more expensive)</div></div>
+        <div class="panic-step"><div class="panic-num">2</div><div class="panic-text"><b>Dug pridjev (2+ sloga, osim na -y)?</b> &rarr; more + pridjev (more interesting, more expensive)</div></div>
         <div class="panic-step"><div class="panic-num">3</div><div class="panic-text"><b>Nepravilni?</b> good&rarr;better&rarr;best &middot; bad&rarr;worse&rarr;worst &middot; far&rarr;further&rarr;furthest</div></div>
         <div class="panic-step"><div class="panic-num">4</div><div class="panic-text"><b>Question tag:</b> Pozitivna re&#269;enica &rarr; negativan tag (isn't she?) &middot; Negativna &rarr; pozitivan tag (can they?)</div></div>
         <div class="panic-step"><div class="panic-num">5</div><div class="panic-text"><b>Tag zamjenica:</b> isto kao subjekt re&#269;enice (she, they, he...) &middot; Glagol: isti pomo&#263;ni iz re&#269;enice</div></div>
@@ -1012,7 +1009,7 @@ const CH15_BODY = `<div class="shell">
     <div class="sec-label">// 5-second recall</div>
     <div class="reveal-card" onclick="toggleReveal(this)" role="button" aria-expanded="false" tabindex="0">
       <div class="reveal-q"><span>Pravilo kratkih vs dugih pridjeva &mdash; +er ili more?</span><span class="reveal-arrow">&#x25BC;</span></div>
-      <div class="reveal-ans"><b>1 slog</b> → +er/+est: <span class="ok">tall → taller → tallest</span><br><b>CVC</b> → udvostruči: <span class="ok">big → bigger</span><br><b>-y</b> → -ier: <span class="ok">happy → happier</span><br><b>2+ sloga</b> → more/most: <span class="ok">more interesting</span><br>&#x26A0; Nepravilni: good/better/best · bad/worse/worst · far/further/furthest</div>
+      <div class="reveal-ans"><b>1 slog</b> → +er/+est: <span class="ok">tall → taller → tallest</span><br><b>CVC</b> → udvostruči: <span class="ok">big → bigger</span><br><b>-y</b> → -ier: <span class="ok">happy → happier</span><br><b>2 i više slogova</b> (osim na -y) → more/most: <span class="ok">more interesting</span><br>&#x26A0; Nepravilni: good/better/best · bad/worse/worst · far/further/furthest</div>
     </div>
     <div class="reveal-card" onclick="toggleReveal(this)" role="button" aria-expanded="false" tabindex="0">
       <div class="reveal-q"><span>Nepravilni pridjevi &mdash; good, bad, far</span><span class="reveal-arrow">&#x25BC;</span></div>
@@ -1106,12 +1103,12 @@ const CH15_BODY = `<div class="shell">
       </div>
       <div class="gram-body">
         <div class="formula">
-          <button class="copy-btn" onclick="copyFormula(this,'question tag: pozitivna → negativan tag (isn't she?) | negativna → pozitivan tag (can they?)')">copy</button>
+          <button class="copy-btn" onclick="copyFormula(this,'question tag: pozitivna → negativan tag (isn\\'t she?) | negativna → pozitivan tag (can they?)')">copy</button>
           <span class="lbl">Formula</span><br>
           Pozitivna re&#269;enica &rarr; <span class="val">negativan tag</span>: She is tired, <b>isn't she?</b><br>
           Negativna re&#269;enica &rarr; <span class="val">pozitivan tag</span>: They can't swim, <b>can they?</b><br>
           <span style="font-size:12.5px;color:var(--t2)">
-            He works here, <b>doesn't he?</b> (Ps do/does)<br>
+            He works here, <b>doesn't he?</b> (PS: do/does)<br>
             She didn't call, <b>did she?</b> (past: did)<br>
             They have got a car, <b>haven't they?</b> (have got)<br>
             &#x274C; isn't it? za osobu &rarr; &#x2713; isn't <b>she/he</b>?
@@ -1183,8 +1180,8 @@ const CH15_BODY = `<div class="shell">
         <div class="radar-item"><div class="radar-badge rb-trap">ZAMKA 2</div><div class="radar-text"><b>goodest / gooder &#x274C; &rarr; best / better &#x2713;</b><br>good/bad/far su nepravilni! Pamti: good-better-best &middot; bad-worse-worst.</div></div>
         <div class="radar-item"><div class="radar-badge rb-trap">ZAMKA 3</div><div class="radar-text"><b>isn't he? za It... &#x274C;</b><br>Tag zamjenica = subjekt re&#269;enice. It's raining, isn't <b>it</b>? She is..., isn't <b>she</b>?</div></div>
         <div class="radar-item"><div class="radar-badge rb-trap">ZAMKA 4</div><div class="radar-text"><b>as tall than &#x274C; &rarr; as tall as &#x2713;</b><br>Jednakost: uvijek as...as. Nikad as...than!</div></div>
-        <div class="radar-item"><div class="radar-badge rb-trap">ZAMKA 5</div><div class="radar-text"><b>haven't they not? &#x274C; &rarr; haven't they? &#x2713;</b><br>Question tag je kratak! Samo pomoćni glagol + zamjenica. Bez 'not' u negativnom tagu!</div></div>
-        <div class="radar-item"><div class="radar-badge rb-where">GDJE</div><div class="radar-text"><b>Na ispitu:</b> gap fill (upi&#353;i oblik) &middot; MCQ &middot; error correction &middot; re&#269;enicu dovrši<br><b>Najva&#382;nije:</b> nepravilni (best/worst) &middot; +er vs more &middot; question tag pravilo</div></div>
+        <div class="radar-item"><div class="radar-badge rb-trap">ZAMKA 5</div><div class="radar-text"><b>haven't they not? &#x274C; &rarr; haven't they? &#x2713;</b><br>Question tag je kratak: samo pomoćni glagol + zamjenica. Iznimka: I am late, aren't I?</div></div>
+        <div class="radar-item"><div class="radar-badge rb-where">GDJE</div><div class="radar-text"><b>Na ispitu: dopunjavanje teksta · čitanje · pisanje</b> &middot; re&#269;enicu dovrši<br><b>Najva&#382;nije:</b> nepravilni (best/worst) &middot; +er vs more &middot; question tag pravilo</div></div>
       </div>
     </div>
 
@@ -1296,7 +1293,7 @@ const CH15_BODY = `<div class="shell">
     <div class="fitb-block" id="fi1">
       <div class="fitb-sent">She is _______ than her sister. (tall)</div>
       <div class="fitb-inputs">
-        <input class="fitb" id="fi1_inp" placeholder="taller" type="text"
+        <input class="fitb" id="fi1_inp" placeholder="tvoj odgovor" type="text"
           onkeydown="if(event.key==='Enter')checkFitb('fi1','f1fb','taller','comp')"
           autocomplete="off" autocorrect="off" spellcheck="false">
         <button class="fitb-btn" onclick="checkFitb('fi1','f1fb','taller','comp')">Check</button>
@@ -1306,7 +1303,7 @@ const CH15_BODY = `<div class="shell">
     <div class="fitb-block" id="fi2">
       <div class="fitb-sent">Math is _______ than English for me. (difficult)</div>
       <div class="fitb-inputs">
-        <input class="fitb" id="fi2_inp" placeholder="more difficult" type="text"
+        <input class="fitb" id="fi2_inp" placeholder="tvoj odgovor" type="text"
           onkeydown="if(event.key==='Enter')checkFitb('fi2','f2fb','more difficult','comp')"
           autocomplete="off" autocorrect="off" spellcheck="false">
         <button class="fitb-btn" onclick="checkFitb('fi2','f2fb','more difficult','comp')">Check</button>
@@ -1316,7 +1313,7 @@ const CH15_BODY = `<div class="shell">
     <div class="fitb-block" id="fi3">
       <div class="fitb-sent">He is _______ player in the team. (good — superlativ)</div>
       <div class="fitb-inputs">
-        <input class="fitb" id="fi3_inp" placeholder="the best" type="text"
+        <input class="fitb" id="fi3_inp" placeholder="tvoj odgovor" type="text"
           onkeydown="if(event.key==='Enter')checkFitb('fi3','f3fb','the best','comp')"
           autocomplete="off" autocorrect="off" spellcheck="false">
         <button class="fitb-btn" onclick="checkFitb('fi3','f3fb','the best','comp')">Check</button>
@@ -1326,7 +1323,7 @@ const CH15_BODY = `<div class="shell">
     <div class="fitb-block" id="fi4">
       <div class="fitb-sent">She runs _______ her brother. (as fast — jednakost)</div>
       <div class="fitb-inputs">
-        <input class="fitb" id="fi4_inp" placeholder="as fast as" type="text"
+        <input class="fitb" id="fi4_inp" placeholder="tvoj odgovor" type="text"
           onkeydown="if(event.key==='Enter')checkFitb('fi4','f4fb','as fast as','comp')"
           autocomplete="off" autocorrect="off" spellcheck="false">
         <button class="fitb-btn" onclick="checkFitb('fi4','f4fb','as fast as','comp')">Check</button>
@@ -1336,27 +1333,27 @@ const CH15_BODY = `<div class="shell">
     <div class="fitb-block" id="fi5">
       <div class="fitb-sent">It's a beautiful day, _______?</div>
       <div class="fitb-inputs">
-        <input class="fitb" id="fi5_inp" placeholder="isn't it?" type="text"
-          onkeydown="if(event.key==='Enter')checkFitb('fi5','f5fb','isn\'t it?','comp')"
+        <input class="fitb" id="fi5_inp" placeholder="tvoj odgovor" type="text"
+          onkeydown="if(event.key==='Enter')checkFitb('fi5','f5fb','isn\\'t it?','comp')"
           autocomplete="off" autocorrect="off" spellcheck="false">
-        <button class="fitb-btn" onclick="checkFitb('fi5','f5fb','isn\'t it?','comp')">Check</button>
+        <button class="fitb-btn" onclick="checkFitb('fi5','f5fb','isn\\'t it?','comp')">Check</button>
       </div>
       <div class="fitb-fb" id="f5fb" aria-live="polite"></div>
     </div>
     <div class="fitb-block" id="fi6">
       <div class="fitb-sent">They can swim, _______?</div>
       <div class="fitb-inputs">
-        <input class="fitb" id="fi6_inp" placeholder="can't they?" type="text"
-          onkeydown="if(event.key==='Enter')checkFitb('fi6','f6fb','can\'t they?','comp')"
+        <input class="fitb" id="fi6_inp" placeholder="tvoj odgovor" type="text"
+          onkeydown="if(event.key==='Enter')checkFitb('fi6','f6fb','can\\'t they?','comp')"
           autocomplete="off" autocorrect="off" spellcheck="false">
-        <button class="fitb-btn" onclick="checkFitb('fi6','f6fb','can\'t they?','comp')">Check</button>
+        <button class="fitb-btn" onclick="checkFitb('fi6','f6fb','can\\'t they?','comp')">Check</button>
       </div>
       <div class="fitb-fb" id="f6fb" aria-live="polite"></div>
     </div>
 
     <hr class="divider">
     <div class="sec-label">// error correction</div>
-    <p class="prose" style="margin-bottom:14px">Svaka re&#269;enica sadr&#382;i tipičnu gre&#353;ku. Klikni da vidis ispravak.</p>
+    <p class="prose" style="margin-bottom:14px">Svaka re&#269;enica sadr&#382;i tipičnu gre&#353;ku. Klikni da vidiš ispravak.</p>
     <div class="err-drill">
       <div class="err-item">
         <div class="err-sent">""She is more tall than her sister.""</div>
@@ -1385,6 +1382,7 @@ const CH15_BODY = `<div class="shell">
       </div>
     </div>
 
+    ${N_PRIDJEVI}
     <div class="cta">
       <div><div class="cta-eye">discere archive</div><div class="cta-title">Vje&#382;baj sa stvarnim zadacima mature</div><div class="cta-sub">Svi NCVVO zadaci 2010.&ndash;2026. uz detaljna obja&#353;njenja.</div></div>
       <a href="https://maturiraj.hr" class="cta-btn">Open Discere &rarr;</a>
@@ -1406,7 +1404,7 @@ const CH15_BODY = `<div class="shell">
     <div class="sec-label">// checkpoint</div>
     <div class="reveal-card" onclick="toggleReveal(this)" role="button" aria-expanded="false" tabindex="0">
       <div class="reveal-q"><span>Kada +er, kada more?</span><span class="reveal-arrow">&#x25BC;</span></div>
-      <div class="reveal-ans"><b>Broj slogova je jedino pravilo:</b><br><br>1 slog &rarr; +er: tall&rarr;taller, big&rarr;bigger, old&rarr;older<br>CVC: udvostru&#269;i zadnji suglasnik: big&rarr;bigger, hot&rarr;hotter<br>-y: promijeni u -ier: happy&rarr;happier, easy&rarr;easier<br><br>2+ sloga &rarr; more: more interesting, more difficult, more expensive<br><br>&#x274C; more tall, more fast &rarr; &#x2713; taller, faster</div>
+      <div class="reveal-ans"><b>Gledaj broj slogova:</b><br><br>1 slog &rarr; +er: tall&rarr;taller, big&rarr;bigger, old&rarr;older<br>CVC: udvostru&#269;i zadnji suglasnik: big&rarr;bigger, hot&rarr;hotter<br>-y: promijeni u -ier: happy&rarr;happier, easy&rarr;easier<br><br>2+ sloga (osim na -y) → more: more interesting, more difficult, more expensive<br><br>&#x274C; more tall, more fast &rarr; &#x2713; taller, faster</div>
     </div>
     <div class="reveal-card" onclick="toggleReveal(this)" role="button" aria-expanded="false" tabindex="0">
       <div class="reveal-q"><span>Svi nepravilni oblici &mdash; za&#353;to su va&#382;ni?</span><span class="reveal-arrow">&#x25BC;</span></div>
@@ -1414,7 +1412,7 @@ const CH15_BODY = `<div class="shell">
     </div>
     <div class="reveal-card" onclick="toggleReveal(this)" role="button" aria-expanded="false" tabindex="0">
       <div class="reveal-q"><span>Question tag &mdash; koja zamjenica, koji glagol?</span><span class="reveal-arrow">&#x25BC;</span></div>
-      <div class="reveal-ans"><b>Zamjenica = isti subjekt re&#269;enice:</b><br>She is... &rarr; isn't <b>she</b>? &middot; It's... &rarr; isn't <b>it</b>?<br>They have... &rarr; haven't <b>they</b>?<br><br><b>Glagol = isti pomo&#263;ni glagol iz re&#269;enice:</b><br>She <b>is</b>... &rarr; <b>isn't</b> she? &middot; He <b>can</b>... &rarr; <b>can't</b> he?<br>She <b>works</b>... &rarr; <b>doesn't</b> she? (Ps: do/does)<br>He <b>finished</b>... &rarr; <b>didn't</b> he? (PSt: did)</div>
+      <div class="reveal-ans"><b>Zamjenica = isti subjekt re&#269;enice:</b><br>She is... &rarr; isn't <b>she</b>? &middot; It's... &rarr; isn't <b>it</b>?<br>They have... &rarr; haven't <b>they</b>?<br><br><b>Glagol = isti pomo&#263;ni glagol iz re&#269;enice:</b><br>She <b>is</b>... &rarr; <b>isn't</b> she? &middot; He <b>can</b>... &rarr; <b>can't</b> he?<br>She <b>works</b>... &rarr; <b>doesn't</b> she? (PS: do/does)<br>He <b>finished</b>... &rarr; <b>didn't</b> he? (PSt: did)</div>
     </div>
     <div class="reveal-card" onclick="toggleReveal(this)" role="button" aria-expanded="false" tabindex="0">
       <div class="reveal-q"><span>Veza s ch14 &mdash; superlativ + the</span><span class="reveal-arrow">&#x25BC;</span></div>
@@ -1428,7 +1426,7 @@ const CH15_BODY = `<div class="shell">
     <div style="margin:36px 0 24px;padding:24px;background:linear-gradient(135deg,var(--bg-elevated),var(--bg-card));border:1px solid var(--lime-border);border-radius:var(--r4);text-align:center">
       <div style="font-size:32px;margin-bottom:12px">&#x1F3C1;</div>
       <div style="font-size:18px;font-weight:700;color:var(--lime);margin-bottom:8px">Skripta zavr&#353;ena!</div>
-      <div style="font-size:13px;color:var(--t2);line-height:1.6">Sva 15 poglavlja pro&#273;ena.<br>Ponovi slaba mjesta, rje&#353;i NCVVO zadatke na Discere.<br style="margin-bottom:4px"><b style="color:var(--lime)">Sretna matura! &#x1F4AA;</b></div>
+      <div style="font-size:13px;color:var(--t2);line-height:1.6">Sva 15 poglavlja pro&#273;ena.<br>Ponovi slaba mjesta, riješi NCVVO zadatke na Discere.<br style="margin-bottom:4px"><b style="color:var(--lime)">Sretna matura! &#x1F4AA;</b></div>
     </div>
 
     <hr class="divider">
@@ -1530,7 +1528,16 @@ const CH15_BODY = `<div class="shell">
 </div>
 `;
 
-const CH15_JS = `var tabDone=[false,false,false];
+const CH15_JS = `${VJEZBE_JS}
+// Ujednacava odgovor: tipografski apostrof, razmaci, zavrsna interpunkcija i stegnuti oblici.
+function normAns(s){
+  s=String(s).toLowerCase().replace(/[\\u2018\\u2019\\u02bc]/g,"'").replace(/\\s+/g,' ').trim();
+  if(s===''||/^[-\\u2013\\u2014]$/.test(s))return '\\u2014';
+  s=s.replace(/[.!?]+$/,'').trim();
+  return s.replace(/\\bcan't\\b/g,'cannot').replace(/\\bcan not\\b/g,'cannot').replace(/\\bwon't\\b/g,'will not').replace(/n't\\b/g,' not').replace(/'ll\\b/g,' will').replace(/\\bi'm\\b/g,'i am');
+}
+function isAns(val,answer){return String(answer).split('|').some(function(a){return normAns(a)===normAns(val);});}
+var tabDone=[false,false,false];
 function switchTab(i){
   tabDone[i]=true;saveProgress();
   document.querySelectorAll('.tab').forEach(function(t,j){t.classList.toggle('active',j===i)});
@@ -1564,7 +1571,7 @@ function ans(el,qid,ok){
   expl.classList.add('show');
   if(Object.keys(answered).length===total){
     document.getElementById('snum').textContent=correct+'/'+total;
-    document.getElementById('slbl').textContent=correct===total?'Savrseno! 🎉':correct>=9?'Odlicno!':correct>=7?'Good. Ponovi nepravilne i question tags.':correct>=5?'Vrati se na formule.':'Vrati se na Learn tab.';
+    document.getElementById('slbl').textContent=correct===total?'Savršeno! 🎉':correct>=9?'Odlično!':correct>=7?'Good. Ponovi nepravilne i question tags.':correct>=5?'Vrati se na formule.':'Vrati se na Learn tab.';
     document.getElementById('score').classList.add('show');
     if(correct>=8){document.getElementById('completionBadge').style.display='block';tabDone[2]=true;saveProgress();document.querySelectorAll('.tab')[2].classList.add('done-tab');}
   }
@@ -1583,16 +1590,16 @@ function retryQuiz(){
 }
 function checkFitb(id,fbId,correct,tag){
   var inp=document.getElementById(id+'_inp');if(!inp||inp.disabled)return;
-  var val=inp.value.trim().toLowerCase();var ok=(val===correct.toLowerCase());
+  var val=inp.value.trim().toLowerCase();var ok=(isAns(val,correct));
   inp.disabled=true;inp.style.borderColor=ok?'var(--green)':'var(--red)';
-  var fb=document.getElementById(fbId);if(fb){fb.innerHTML=ok?'&#x2713; Tocno!':'&#x2717; Tocan oblik: <b>'+correct+'</b>';fb.className='fitb-fb '+(ok?'ok':'no');}
+  var fb=document.getElementById(fbId);if(fb){fb.innerHTML=ok?'&#x2713; Točno!':'&#x2717; Točan oblik: <b>'+correct+'</b>';fb.className='fitb-fb '+(ok?'ok':'no');}
 }
 function svAns(el,id,correct){
   if(el.classList.contains('sv-correct')||el.classList.contains('sv-wrong'))return;
   var parent=el.closest('.sv-opts');var opts=parent?parent.querySelectorAll('.sv-opt'):[];var isCorrect=el.textContent.trim()===correct;
   opts.forEach(function(o){o.style.pointerEvents='none';});
   if(isCorrect){el.classList.add('sv-correct');}else{el.classList.add('sv-wrong');opts.forEach(function(o){if(o.textContent.trim()===correct)o.classList.add('sv-reveal');});}
-  var fb=document.getElementById(id+'fb');if(fb){fb.className='sv-fb '+(isCorrect?'ok':'no')+' show';fb.innerHTML=(isCorrect?'✓ Tocno! ':'✗ Netocno. Tocno: ')+'<strong>'+correct+'</strong>';}
+  var fb=document.getElementById(id+'fb');if(fb){fb.className='sv-fb '+(isCorrect?'ok':'no')+' show';fb.innerHTML=(isCorrect?'✓ Točno! ':'✗ Netocno. Tocno: ')+'<strong>'+correct+'</strong>';}
 }
 function showErrFix(id,btn){document.getElementById(id).classList.add('show');if(btn){btn.setAttribute('aria-expanded','true');btn.style.display='none';}}
 function toggleReveal(card){var isOpen=card.classList.contains('open');card.classList.toggle('open');card.setAttribute('aria-expanded',!isOpen?'true':'false');}
@@ -1619,7 +1626,7 @@ function renderSD(){
   if(sdState.idx>=SD.length){
     wrap.innerHTML='';var sc=sdState.results.filter(function(r){return r}).length;
     document.getElementById('sd-score-num').textContent=sc+'/'+SD.length;
-    document.getElementById('sd-score-lbl').textContent=sc===SD.length?'Savrseno! 🎉':sc>=8?'Odlicno! 💪':sc>=6?'Dobro! Ponovi nepravilne i question tags.':'Vrati se na formule.';
+    document.getElementById('sd-score-lbl').textContent=sc===SD.length?'Savršeno! 🎉':sc>=8?'Odlično! 💪':sc>=6?'Dobro! Ponovi nepravilne i question tags.':'Vrati se na formule.';
     document.getElementById('sd-score-box').classList.add('show');return;
   }
   var q=SD[sdState.idx];
@@ -1661,7 +1668,7 @@ function openDiscereModal(){var m=document.getElementById('disc-modal');if(m)m.c
 function closeDiscModal(){var m=document.getElementById('disc-modal');if(m)m.classList.remove('show');}
 function goCheckout(){
   closePwModal();closeDiscModal();
-  if(window.parent&&window.parent!==window){window.parent.postMessage({type:'maturiraj:navigateUrl',url:'/pro'},'*');}
+  window.postMessage({type:'maturiraj:navigateUrl',url:'/pro'},window.location.origin);
 }
 document.addEventListener('keydown',function(e){if(e.key==='Escape'){closePwModal();closeDiscModal();}});
 `;

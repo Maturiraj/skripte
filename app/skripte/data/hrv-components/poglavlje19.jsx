@@ -14,6 +14,8 @@
 import ChapterWrapper from './ChapterWrapper';
 import { SHARED_LANG_CSS } from './shared-lang-styles';
 
+import { lektiraHtml, katalogUrl, prviIspit, esejIspit } from './hrvKatalog';
+
 const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
 <noscript>
     <div style="padding:24px;text-align:center;background:#dc322f;color:white;font-family:system-ui">
@@ -136,32 +138,9 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
   <a class="sb-item" data-code="h27" href="/skripte/hrv/h27"><span class="sb-dot"></span>H27 · Školski esej</a>
   <a class="sb-item" data-code="h28" href="/skripte/hrv/h28"><span class="sb-dot"></span>H28 · Sažetak</a>
 
-  <!-- ══ DODATNO — obvezatna djela (deep-dive za esej 2026 + čitanje) ══ -->
-  <div class="sb-era sb-era-d">// Dodatno · obvezatna djela</div>
-  <div class="sb-d-meta">Deep-dive za esej (30 bod) + čitanje (20 bod)</div>
-
-  <a class="sb-item sb-d" data-code="d01" href="/skripte/hrv"><span class="sb-dot"></span>D01 · Sofoklo · Antigona</a>
-  <a class="sb-item sb-d" data-code="d02" data-star="2026" href="/skripte/hrv"><span class="sb-dot"></span>D02 · Petrarca · izbor</a>
-  <a class="sb-item sb-d" data-code="d03" href="/skripte/hrv"><span class="sb-dot"></span>D03 · Shakespeare · Hamlet</a>
-  <a class="sb-item sb-d" data-code="d04" data-star="2026" href="/skripte/hrv"><span class="sb-dot"></span>D04 · Calderón · Život je san</a>
-  <a class="sb-item sb-d" data-code="d05" href="/skripte/hrv"><span class="sb-dot"></span>D05 · Molière · Škrtac</a>
-  <a class="sb-item sb-d" data-code="d06" data-star="2026" href="/skripte/hrv"><span class="sb-dot"></span>D06 · Goethe · Werther</a>
-  <a class="sb-item sb-d" data-code="d07" href="/skripte/hrv"><span class="sb-dot"></span>D07 · Dostojevski · Zločin i kazna</a>
-  <a class="sb-item sb-d" data-code="d08" href="/skripte/hrv"><span class="sb-dot"></span>D08 · Kafka · Preobražaj</a>
-  <a class="sb-item sb-d" data-code="d09" href="/skripte/hrv"><span class="sb-dot"></span>D09 · Camus · Stranac</a>
-  <a class="sb-item sb-d" data-code="d10" href="/skripte/hrv"><span class="sb-dot"></span>D10 · Baudelaire · Cvjetovi zla</a>
-  <a class="sb-item sb-d" data-code="d11" href="/skripte/hrv"><span class="sb-dot"></span>D11 · Držić · Novela od Stanca</a>
-  <a class="sb-item sb-d" data-code="d12" href="/skripte/hrv"><span class="sb-dot"></span>D12 · Marulić · Judita</a>
-  <a class="sb-item sb-d" data-code="d13" href="/skripte/hrv"><span class="sb-dot"></span>D13 · Gundulić · Dubravka</a>
-  <a class="sb-item sb-d" data-code="d14" href="/skripte/hrv"><span class="sb-dot"></span>D14 · Mažuranić · Smail-aga</a>
-  <a class="sb-item sb-d" data-code="d15" href="/skripte/hrv"><span class="sb-dot"></span>D15 · Šenoa · Prijan Lovro</a>
-  <a class="sb-item sb-d" data-code="d16" data-star="2026" href="/skripte/hrv"><span class="sb-dot"></span>D16 · Novak · Posljednji Stipančići</a>
-  <a class="sb-item sb-d" data-code="d17" href="/skripte/hrv"><span class="sb-dot"></span>D17 · Kranjčević · poezija</a>
-  <a class="sb-item sb-d" data-code="d18" href="/skripte/hrv"><span class="sb-dot"></span>D18 · Matoš · izbor</a>
-  <a class="sb-item sb-d" data-code="d19" href="/skripte/hrv"><span class="sb-dot"></span>D19 · Nazor · poezija</a>
-  <a class="sb-item sb-d" data-code="d20" href="/skripte/hrv"><span class="sb-dot"></span>D20 · Šimić · poezija</a>
-  <a class="sb-item sb-d" data-code="d21" data-star="2026" href="/skripte/hrv"><span class="sb-dot"></span>D21 · Krleža · Glembajevi</a>
-  <a class="sb-item sb-d" data-code="d22" data-star="2026" href="/skripte/hrv"><span class="sb-dot"></span>D22 · Marinković · Kiklop</a>
+  <div class="sb-era sb-era-d">Djela za čitanje</div>
+  <div class="sb-d-meta">★ Izbor za esej 2026./2027. · Otvori vježbu u simulatoru</div>
+  ${lektiraHtml}
 
   <div class="sb-footer" id="sb-footer">
     <span id="sb-footer-pos">19 / 28</span> · <span id="sb-footer-title">fonetika i fonologija</span>
@@ -186,7 +165,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
   <!-- COUNTDOWN + ACTIONS -->
   <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:20px">
     <div class="countdown" style="margin-bottom:0">
-      ⏳ Do ispita HRV: <strong id="cd-days">—</strong> dana &nbsp;<span style="font-size:9px;color:var(--t3)">(15. 6. 2026.)</span>
+      ⏳ Do ispita HRV: <strong id="cd-days">—</strong> dana &nbsp;<span style="font-size:9px;color:var(--t3)">(16. i 17. 6. 2027.)</span>
     </div>
     <button class="fcb" onclick="window.print()" style="font-size:10px" title="Print / PDF (Ctrl+P)">🖨 Print</button>
     <button class="fcb" onclick="navigator.share?navigator.share({title:'H19 · Fonetika i fonologija',url:window.location.href}):navigator.clipboard.writeText(window.location.href)" style="font-size:10px" title="Podijeli">📤 Dijeli</button>
@@ -405,7 +384,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
         <div class="scene-body">
           <p><strong>Grafem</strong> je <em>pisana</em> jedinica — slovo ili skupina slova koja predstavlja fonem. Piše se između <strong>šiljastih zagrada</strong>: &lt;p&gt;, &lt;b&gt;, &lt;nj&gt;, &lt;lj&gt;.</p>
           <p><strong>Hrvatski pravopis je FONEMSKI</strong> (ili „piši kao što govoriš") — postoji <em>uglavnom</em> 1:1 odnos fonem-grafem.</p>
-          <p><strong>Iznimke (1 fonem = 2 slova):</strong></p>
+          <p><strong>Dvoslovi (po jedno slovo hrvatske abecede):</strong></p>
           <ul>
             <li>&lt;nj&gt; = 1 fonem /ɲ/ (kao u „konj")</li>
             <li>&lt;lj&gt; = 1 fonem /ʎ/ (kao u „ljeto")</li>
@@ -420,7 +399,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
     <div class="box-warn">
       <div class="bw-body">
         <div class="bw-ttl" style="color:var(--gold)">⚠ Tipična NCVVO greška</div>
-        <div class="bw-txt">Zabuna <strong>fonem</strong> vs. <strong>slovo/grafem</strong>. Hrvatski ima <strong>30 fonema</strong> (glasova) i <strong>30 slova</strong> (u abecedi), ali to nije 1:1 — <em>nj</em>, <em>lj</em>, <em>dž</em> su dvoslovi koji predstavljaju po 1 fonem. Znači u riječi „njuška" imamo <strong>5 fonema</strong> (/ɲ/, /u/, /š/, /k/, /a/) iako ima <strong>6 slova</strong>.</div>
+        <div class="bw-txt">Zabuna <strong>fonem</strong> vs. <strong>slovo/grafem</strong>. Hrvatski ima <strong>30 fonema</strong> (glasova) i <strong>30 slova</strong> (u abecedi), ali to nije 1:1 — <em>nj</em>, <em>lj</em>, <em>dž</em> su dvoslovi koji predstavljaju po 1 fonem. Znači u riječi „njuška" imamo <strong>5 fonema</strong> (/ɲ/, /u/, /š/, /k/, /a/) i <strong>5 abecednih slova</strong>.</div>
       </div>
     </div>
 
@@ -573,7 +552,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
         • <strong>Alofon</strong> [pʰ] — konkretna izgovorna realizacija (uglate zagrade)<br>
         • <strong>Grafem</strong> &lt;p&gt; — pisani znak (šiljate zagrade)<br><br>
         <strong>3. Hrv. standard:</strong> 30 fonema = 5 samoglasnika + 25 suglasnika.<br><br>
-        <strong>4. Dvoslovi:</strong> <em>nj</em>, <em>lj</em>, <em>dž</em> su 1 fonem ali 2 slova — pazi kod brojanja.<br><br>
+        <strong>4. Dvoslovi:</strong> <em>nj</em>, <em>lj</em>, <em>dž</em> su zasebna abecedna slova. Svako se piše dvama znakovima i služi za zapis jednoga fonema.<br><br>
         <strong>5. IPA:</strong> univerzalan fonetski zapis, koristi se u rječnicima i lingvistici.
       </div>
     </div>
@@ -1041,7 +1020,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
         • Aproksimanti (2): <strong>j · v</strong><br><br>
         <strong>7 PAROVA PO ZVUČNOSTI:</strong> p-b · t-d · k-g · s-z · š-ž · č-dž · ć-đ<br>
         <strong>4 PAROVA PO PALATALNOSTI:</strong> n-nj · l-lj · č-ć · dž-đ<br>
-        <strong>DVOSLOVI (1 fonem, 2 slova):</strong> nj /ɲ/ · lj /ʎ/ · dž /d͡ʒ/
+        <strong>DVOSLOVI (po jedno slovo zapisano dvama znakovima):</strong> nj /ɲ/ · lj /ʎ/ · dž /d͡ʒ/
       </div>
     </div>
 
@@ -1190,7 +1169,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
 
           <p><strong>⚠ Gdje se jotacija javlja:</strong> komparativi (-ji), zbirne imenice (-je), tvorba glag. imenica (-anje, -enje), neki padeži i vidski parovi.</p>
 
-          <p><strong>💡 Tipično pitanje NCVVO:</strong> „Koja se glasovna promjena dogodila u paru <em>list → lišće</em>?" → <strong>Jotacija</strong> (t + j → ć, plus s + j → š).</p>
+          <p><strong>💡 Tipično pitanje NCVVO:</strong> U paru <em>list → lišće</em> najprije se <strong>t</strong> ispred <strong>j</strong> jotira u <strong>ć</strong>. Potom <strong>s</strong> ispred <strong>ć</strong> jednačenjem po mjestu tvorbe prelazi u <strong>š</strong>.</p>
         </div>
       </div>
 
@@ -1468,7 +1447,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
     <div class="box-key">
       <div class="box-key-lbl">🎯 Sve glasovne promjene na jednom mjestu</div>
       <div class="box-key-txt" style="line-height:2">
-        <strong>1. Jotacija</strong>: C + j → palatalni C (list → lišće, brat → braća)<br>
+        <strong>1. Jotacija</strong>: C + j → palatalni C (prut → pruće, brat → braća)<br>
         <strong>2. 1. palatalizacija</strong>: k/g/h + e/i → č/ž/š (vuk → vuče)<br>
         <strong>3. 2. palatalizacija</strong>: k/g/h + i → c/z/s (vojnik → vojnici)<br>
         <strong>4. Vokalizacija l</strong>: -l na kraju sloga → -o (čital → čitao)<br>
@@ -1639,7 +1618,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
           <div class="scene-badge" style="background:var(--red);color:#fff">1</div>
           <div class="scene-ttl">
             <div class="scene-name">KRATKOSILAZNI · ◌̏</div>
-            <div class="scene-sub">kratki + silazni — „dvostruki akut"</div>
+            <div class="scene-sub">kratki + silazni — „dvostruki gravis"</div>
           </div>
           <div class="scene-arrow">▾</div>
         </div>
@@ -1648,7 +1627,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
 
           <p><strong>🔑 Primjeri po kategoriji:</strong></p>
           <ul>
-            <li><strong>Imenice:</strong> kȕća (ne sve!), žȅna, ribȁ (ne!), pȉvo, mȁjka, cvȉjet</li>
+            <li><strong>Imenice:</strong> kȕća, pȉvo, mȁjka</li>
             <li><strong>Pridjevi:</strong> lȉjep, blȉzak, vȕčji, pȕn</li>
             <li><strong>Glagoli:</strong> pȉti, rȅći, dȍći</li>
             <li><strong>Zamjenice:</strong> jȃ, tȉ, ȍn (ali ovo je dugosilazni!)</li>
@@ -1656,7 +1635,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
 
           <p><strong>⚠ Distribucija:</strong> <em>Silazni naglasci (kratkosilazni + dugosilazni) u hrv. standardu stoje SAMO NA PRVOM SLOGU riječi.</em> Ovo je važno pravilo!</p>
 
-          <p><strong>💡 Naziv:</strong> u starijim gramatikama zvan „kratki silazni", „oxitonon" ili „dvostruki akut". Francuski lingvisti ga zovu <em>grave court</em>.</p>
+          <p><strong>💡 Naziv:</strong> u starijim gramatikama zvan „kratki silazni", „oxitonon" ili „dvostruki gravis". Francuski lingvisti ga zovu <em>grave court</em>.</p>
         </div>
       </div>
 
@@ -1674,7 +1653,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
 
           <p><strong>🔑 Primjeri po kategoriji:</strong></p>
           <ul>
-            <li><strong>Jednosložne imenice:</strong> mâma (nije jednosl.!), pâs, râd, glâs, tâst</li>
+            <li><strong>Jednosložne imenice:</strong> grâd, râd, glâs</li>
             <li><strong>Dvosložne imenice:</strong> râmenica, tôranj, sûnce (ne — kratkosilazni)</li>
             <li><strong>Pridjevi:</strong> mlâd, nôv, lôš, strâšan</li>
             <li><strong>Glagoli:</strong> hvâliti, plâkati (aorist: bjê — od biti)</li>
@@ -1691,16 +1670,16 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
           <div class="scene-badge" style="background:var(--blue);color:#fff">3</div>
           <div class="scene-ttl">
             <div class="scene-name">KRATKOUZLAZNI · ◌̀</div>
-            <div class="scene-sub">kratki + uzlazni — „grave akut"</div>
+            <div class="scene-sub">kratki + uzlazni — „gravis"</div>
           </div>
           <div class="scene-arrow">▾</div>
         </div>
         <div class="scene-body">
-          <p><strong>📍 Karakteristike:</strong> kratko trajanje, ton raste od niskog prema visokom. Znak: <strong>◌̀</strong> (grave akut, „obrnut crtica").</p>
+          <p><strong>📍 Karakteristike:</strong> kratko trajanje, ton raste od niskog prema visokom. Znak: <strong>◌̀</strong> (gravis, „obrnut crtica").</p>
 
           <p><strong>🔑 Primjeri po kategoriji:</strong></p>
           <ul>
-            <li><strong>Imenice:</strong> kùća (ne — kratkosilazni!), sèstra, zèmlja, prèdmet, knjìževnost</li>
+            <li><strong>Imenice:</strong> žèna, sèstra, zèmlja</li>
             <li><strong>Pridjevi:</strong> sjèveran, prèhladan, tìhan</li>
             <li><strong>Glagoli:</strong> dolàziti, pìsati, vìdjeti</li>
             <li><strong>Tuđice:</strong> kòmpas, bìskup, bolònjez</li>
@@ -1782,7 +1761,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
           <ul>
             <li>Kratkouzlazni (◌̀) i dugouzlazni (◌́) mogu stajati na bilo kojem slogu OSIM zadnjeg</li>
             <li>Višesložne riječi s uzlaznim naglaskom na prvom ili srednjem slogu</li>
-            <li>Primjeri: kùća, sestrà (NE — „sèstra"), predsjèdnīk (prva dvosložne s uzlaznim)</li>
+            <li>Primjeri: žèna, sèstra, zèmlja</li>
           </ul>
 
           <p><strong>🔑 Pravilo 4 — Svaka riječ ima SAMO JEDAN naglasak:</strong></p>
@@ -1868,14 +1847,14 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
         <strong>SLOG:</strong> otvoreni (ma•ma), zatvoreni (pas), slogotvorno r (pr̩st).<br><br>
         <strong>4 HRV. NAGLASKA:</strong><br>
         • Kratkosilazni ◌̏ — pȉvo (kratki, silazni)<br>
-        • Dugosilazni ◌̂ — mâma (dugi, silazni)<br>
-        • Kratkouzlazni ◌̀ — kùća (kratki, uzlazni)<br>
+        • Dugosilazni ◌̂ — grâd (dugi, silazni)<br>
+        • Kratkouzlazni ◌̀ — žèna (kratki, uzlazni)<br>
         • Dugouzlazni ◌́ — rúka (dugi, uzlazni)<br><br>
         <strong>3 KRITIČNA PRAVILA:</strong><br>
         • Jednosložne → samo silazni<br>
         • Silazni → SAMO na 1. slogu<br>
         • Uzlazni → NIKAD na zadnjem slogu<br><br>
-        <strong>ZANAGLASNA DUŽINA:</strong> produženi slog <em>bez</em> naglaska (ná-rōd, knjî-gē).
+        <strong>ZANAGLASNA DUŽINA:</strong> duljina nenaglašenoga sloga iza naglaska. Primjer je završni slog u genitivu jednine <em>žènē</em>.
       </div>
     </div>
 
@@ -2254,7 +2233,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
             <td style="padding:10px;text-align:center;font-size:22px">◌̏</td>
             <td style="padding:10px;text-align:center">kratki</td>
             <td style="padding:10px;text-align:center">silazni ↓</td>
-            <td style="padding:10px;font-size:13px">pȉvo, žȅna, kȕća</td>
+            <td style="padding:10px;font-size:13px">pȉvo, kȕća, mȁjka</td>
             <td style="padding:10px;font-size:11px;color:var(--t2)">samo 1. slog</td>
           </tr>
           <tr style="border-bottom:1px solid var(--bd)">
@@ -2262,7 +2241,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
             <td style="padding:10px;text-align:center;font-size:22px">◌̂</td>
             <td style="padding:10px;text-align:center">dugi</td>
             <td style="padding:10px;text-align:center">silazni ↓</td>
-            <td style="padding:10px;font-size:13px">mâma, râd, pâs</td>
+            <td style="padding:10px;font-size:13px">grâd, râd, pâs</td>
             <td style="padding:10px;font-size:11px;color:var(--t2)">samo 1. slog</td>
           </tr>
           <tr style="border-bottom:1px solid var(--bd)">
@@ -2270,7 +2249,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
             <td style="padding:10px;text-align:center;font-size:22px">◌̀</td>
             <td style="padding:10px;text-align:center">kratki</td>
             <td style="padding:10px;text-align:center">uzlazni ↑</td>
-            <td style="padding:10px;font-size:13px">kùća, sèstra, zèmlja</td>
+            <td style="padding:10px;font-size:13px">žèna, sèstra, zèmlja</td>
             <td style="padding:10px;font-size:11px;color:var(--t2)">bilo koji slog osim zadnjeg</td>
           </tr>
           <tr>
@@ -2474,7 +2453,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
   <!-- ══ MODULE FOOTER (v3.6) ══ -->
   <footer class="mod-foot" role="contentinfo">
     <div class="foot-line"><b>Maturiraj.hr</b> · Hrvatski · H19 Fonologija</div>
-    <div class="foot-line">Autorski sadržaj · Usklađeno s <a href="https://www.ncvvo.hr/ispitni-katalozi-za-drzavnu-maturu-2025-2026/" target="_blank" rel="noopener noreferrer">NCVVO</a> ispitnim katalogom · Ažurirano <time datetime="2026-04-18">travanj 2026.</time></div>
+    <div class="foot-line">Autorski sadržaj · Usklađeno s <a href="${katalogUrl}" target="_blank" rel="noopener noreferrer">NCVVO</a> ispitnim katalogom · Školska godina 2026./2027.</div>
     <div class="foot-line foot-feedback">
       <span class="foot-fb-q">Imaš prijedlog ili si uočio grešku?</span>
       <button type="button" class="foot-fb-btn" onclick="openFeedbackModal()">📝 Prijavi →</button>
@@ -3403,10 +3382,10 @@ var CURRENT_CHAPTER = {
 };
 /* ══ COUNTDOWN — sljedeći maturalni rok ══
    Konfigurabilno: promijeni datum ovdje za različite sezone.
-   Ljetni rok 2026: 8. lipnja 2026 (približno — NCVVO objavljuje točan datum)
+   Prvi rok 2027. prema kalendaru NCVVO-a
 ═════════════════════════════════════════════ */
-var MATURA_NEXT = new Date('2026-06-08T08:00:00+02:00');
-var MATURA_LABEL = 'Ljetna matura 2026';
+var MATURA_NEXT = new Date('${prviIspit}');
+var MATURA_LABEL = 'Hrvatski jezik 2027';
 
 function daysToMatura(){
   var now = new Date();
@@ -3520,110 +3499,33 @@ function closeFeedbackModal(){
 }
 
 function submitFeedback(ev){
-  ev.preventDefault();
-  var msgEl = document.getElementById('fb-message');
-  var emailEl = document.getElementById('fb-email');
-  var btn = document.getElementById('fb-submit');
-  var fbMsg = document.getElementById('fb-msg');
-  var typeEl = document.querySelector('input[name="fb-type"]:checked');
-
-  var message = (msgEl && msgEl.value || '').trim();
-  var email = (emailEl && emailEl.value || '').trim().toLowerCase();
-  var feedbackType = (typeEl && typeEl.value) || 'general';
-
-  if(message.length < 3){
-    if(fbMsg){fbMsg.className='modal-msg show error'; fbMsg.textContent='✗ Poruka mora imati barem 3 znaka.'}
-    return false;
-  }
-  if(message.length > 5000){
-    if(fbMsg){fbMsg.className='modal-msg show error'; fbMsg.textContent='✗ Poruka ne smije biti dulja od 5000 znakova.'}
-    return false;
-  }
-  if(email && !/^[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}$/i.test(email)){
-    if(fbMsg){fbMsg.className='modal-msg show error'; fbMsg.textContent='✗ E-mail adresa nije valjana.'}
-    return false;
-  }
-
-  btn.disabled = true;
-  btn.textContent = 'Šaljem...';
-  if(fbMsg) fbMsg.className = 'modal-msg';
-
-  var payload = {
-    p_message: message,
-    p_feedback_type: feedbackType,
-    p_email: email || null,
-    p_subject: CURRENT_CHAPTER.subject,
-    p_chapter_code: CURRENT_CHAPTER.code,
-    p_tab_index: (function(){ try{ return JSON.parse(localStorage.getItem('mt.hrv.h19.tab') || '0') }catch(e){return 0} })(),
-    p_url: window.location.href,
-    p_viewport_width: window.innerWidth,
-    p_viewport_height: window.innerHeight
-  };
-
-  if(SUPABASE_URL.indexOf('your-project') >= 0){
-    setTimeout(function(){
-      if(fbMsg){fbMsg.className='modal-msg show success'; fbMsg.textContent='✓ Hvala! Poruka primljena.'}
-      var form = document.getElementById('fb-form');
-      if(form) form.style.display = 'none';
-      if(typeof track === 'function') track('feedback_submit', {type: feedbackType, offline: true}, 'engagement');
-      setTimeout(closeFeedbackModal, 2400);
-    }, 600);
-    return false;
-  }
-
-  fetch(SUPABASE_URL + '/rest/v1/rpc/submit_feedback', {
-    method: 'POST',
-    headers: {
-      'apikey': SUPABASE_ANON_KEY,
-      'Authorization': 'Bearer ' + SUPABASE_ANON_KEY,
-      'Content-Type': 'application/json'
-    },
-    body: JSON.stringify(payload)
-  }).then(function(r){ return r.json() }).then(function(res){
-    if(res && res.success){
-      if(fbMsg){fbMsg.className='modal-msg show success'; fbMsg.textContent='✓ '+(res.message || 'Hvala! Primili smo tvoju poruku.')}
-      var form = document.getElementById('fb-form');
-      if(form) form.style.display = 'none';
-      if(typeof track === 'function') track('feedback_submit', {type: feedbackType, has_email: !!email}, 'engagement');
-      setTimeout(closeFeedbackModal, 2400);
-    } else {
-      if(fbMsg){fbMsg.className='modal-msg show error'; fbMsg.textContent='✗ '+((res && res.message) || 'Nešto je pošlo krivo. Pokušaj ponovo ili pošalji e-mail direktno.')}
-      btn.disabled = false;
-      btn.textContent = 'Pošalji →';
-    }
-  }).catch(function(){
-    if(fbMsg){fbMsg.className='modal-msg show error'; fbMsg.textContent='✗ Greška u mreži. Pošalji e-mail na maturirajgreske@gmail.com'}
-    btn.disabled = false;
-    btn.textContent = 'Pošalji →';
-  });
-
-  return false;
+  return window.__mtPrijava(ev);
 }
 
 
 const KVIZ_Q=[
-  {q:'Koliko fonema ima hrvatski standardni jezik?',o:['27 (iste kao slova abecede)','25 (samo suglasnici se broje)','30 (5 samoglasnika + 25 suglasnika)','32 (po dijakritičkim znakovima)'],t:2,e:'Hrv. standard ima 30 fonema: 5 samoglasnika (a, e, i, o, u) + 25 suglasnika. Slova u abecedi ima također 30, ali dvoslovi nj, lj, dž su 1 fonem zapisan s 2 slova.'},
+  {q:'Koliko fonema ima hrvatski standardni jezik?',o:['27 (iste kao slova abecede)','25 (samo suglasnici se broje)','30 (5 samoglasnika + 25 suglasnika)','32 (po dijakritičkim znakovima)'],t:2,e:'Hrv. standard ima 30 fonema: 5 samoglasnika (a, e, i, o, u) + 25 suglasnika. Slova u abecedi ima također 30, ali dvoslovi nj, lj, dž su po jedno slovo zapisano dvama znakovima.'},
   {q:'Koji je od navedenih glasova afrikata?',o:['č','m','t','s'],t:0,e:'Afrikate su sliveni glasovi (ploziv + frikativ): c [t͡s], č [t͡ʃ], ć [t͡ɕ], dž [d͡ʒ], đ [d͡ʑ]. Glas t je ploziv, s frikativ, m nazal.'},
   {q:'Kako se klasificira glas „nj"?',o:['Afrikata, palatalni, 2 fonema','Frikativ, palatalni, 2 fonema','Nazal, palatalni, 1 fonem (dvoslov)','Ploziv, dentalni, 1 fonem'],t:2,e:'nj /ɲ/ je palatalni nazal — 1 fonem zapisan dvoslovom. Izlazi kroz nos (nazal), tvori se na tvrdom nepcu (palatalni).'},
   {q:'U kojoj se skupini suglasnika nalazi glas „j"?',o:['Frikativi','Aproksimanti','Nazali','Afrikate'],t:1,e:'j [j] je aproksimant — glas s minimalnom preprekom, između suglasnika i samoglasnika. Palatalni i zvučni. U hrv. su aproksimanti samo j i v.'},
   {q:'Koja dva glasa NEMAJU zvučne parove u hrvatskom standardu?',o:['f i h','m i n','p i t','s i š'],t:0,e:'f [f] i h [x] nemaju zvučnih parova u hrv. std. To je bitno za jednačenje po zvučnosti — f ne izaziva promjenu, h također ima posebnosti. Svi ostali parovi: p-b, t-d, k-g, s-z, š-ž, č-dž, ć-đ.'},
-  {q:'Koja se glasovna promjena dogodila u paru list → lišće?',o:['1. palatalizacija','Sibilarizacija','Vokalizacija l','Jotacija (t+j → ć, s+j → š)'],t:3,e:'Jotacija: suglasnik + j → palatalni suglasnik. U „lišće" vidimo t+j→ć i s+j→š. Kontekst: zbirne imenice na -je (list+je → lišće).'},
+  {q:'Koje dvije glasovne promjene objašnjavaju nastanak oblika lišće od list + -je?',o:['1. palatalizacija','Sibilarizacija','Vokalizacija l','Jotacija pa jednačenje po mjestu tvorbe'],t:3,e:'U tvorbi zbirne imenice jotacijom t i j daju ć, a zatim se s ispred ć mijenja u š jednačenjem po mjestu tvorbe.'},
   {q:'Koja se promjena dogodila u paru vuk → vuče (vokativ)?',o:['Jotacija','1. palatalizacija (k + e → č)','Sibilarizacija (2. palatalizacija)','Nepostojano a'],t:1,e:'1. palatalizacija: velari k, g, h + prednji vokali e/i → palatali č, ž, š. U vokativu jednine m.r. (junak→junače, bog→bože, duh→duše).'},
   {q:'Koja se promjena dogodila u paru vojnik → vojnici?',o:['Jotacija','Sibilarizacija (2. palatalizacija: k + i → c)','1. palatalizacija','Alternacija jata'],t:1,e:'Sibilarizacija (2. palatalizacija): velari k, g, h + i → sibilanti c, z, s. Javlja se u N/V mn. m.r. (vojnik→vojnici), DL jd. ž.r. (noga→nozi), imperativ (peci).'},
   {q:'Koja se promjena dogodila u paru čital → čitao (pridjev radni m.r.)?',o:['Jotacija','Jednačenje po zvučnosti','Vokalizacija l (l → o na kraju sloga)','Nepostojano a'],t:2,e:'Vokalizacija l: l na kraju sloga prelazi u o. Tipično kod gl. pridjeva radnog m.r. U ž.r. i sr.r. l ostaje: čitala, čitalo.'},
   {q:'Kako će glasiti genitiv jednine riječi „pas"?',o:['pasi (mn. nastavak)','psa (a je nepostojano)','pasu (dodaje se u)','pasa (a se zadržava)'],t:1,e:'Nepostojano a: a koje je u N jd. nestaje u kosim padežima. Pas → psa (G), psu (D). Ali u G mn. se opet pojavljuje: pasa.'},
   {q:'Kako se pravilno piše: iz + pasti?',o:['ispasti (jednačenje z → s)','izpasti (ostaje kako se piše)','jspasti (prelazi u j)','iz-pasti (s crticom)'],t:0,e:'Jednačenje po zvučnosti: zvučni z pred bezvučnim p prelazi u bezvučni s. Isti mehanizam: srb+ski→srpski, pod+pisati→potpisati.'},
   {q:'Koja je ključna razlika između 1. i 2. palatalizacije?',o:['1. daje č/ž/š, 2. daje c/z/s (sibilante)','1. je pred e, 2. pred u','Nema razlike — iste su promjene','1. se javlja samo u imenicama, 2. u glagolima'],t:0,e:'1. palatalizacija (starija): k/g/h + e/i → č/ž/š (vuk→vuče). 2. palatalizacija / sibilarizacija (mlađa): k/g/h + i → c/z/s (vojnik→vojnici). 2. zahtijeva specifične padeže/oblike.'},
-  {q:'Kojim se znakom označava kratkosilazni naglasak?',o:['◌̀ (grave akut)','◌́ (akut)','◌̂ (cirkumfleks / „kapa")','◌̏ (dvostruki akut)'],t:3,e:'Kratkosilazni: ◌̏ (pȉvo, žȅna). Dugosilazni: ◌̂ (mâma). Kratkouzlazni: ◌̀ (kùća). Dugouzlazni: ◌́ (rúka).'},
+  {q:'Kojim se znakom označava kratkosilazni naglasak?',o:['◌̀ (gravis)','◌́ (akut)','◌̂ (cirkumfleks / „kapa")','◌̏ (dvostruki gravis)'],t:3,e:'Kratkosilazni: ◌̏ (pȉvo, kȕća). Dugosilazni: ◌̂ (grâd). Kratkouzlazni: ◌̀ (žèna). Dugouzlazni: ◌́ (rúka).'},
   {q:'Koji je naglasak u riječi „rúka"?',o:['Dugouzlazni ◌́','Dugosilazni ◌̂','Kratkouzlazni ◌̀','Kratkosilazni ◌̏'],t:0,e:'Dugouzlazni: dugi slog s uzlaznim tonom. Primjeri: rúka, národ, kúpiti. Znak: akut ◌́.'},
   {q:'Na kojem slogu može stajati silazni naglasak u hrvatskom standardu?',o:['Samo na srednjem slogu','Samo na zadnjem slogu','Samo na prvom slogu','Na bilo kojem slogu'],t:2,e:'Silazni naglasci (kratkosilazni i dugosilazni) u hrv. standardu stoje SAMO NA PRVOM SLOGU. U dijalektima (čakavski, kajkavski) mogu biti i na drugim.'},
   {q:'Na kojem slogu NIKAD ne može biti uzlazni naglasak?',o:['Na prvom slogu','Na zadnjem slogu','Nema ograničenja','Na pretposljednjem slogu'],t:1,e:'Uzlazni naglasci (kratkouzlazni i dugouzlazni) NIKAD nisu na zadnjem slogu. Mogu biti na prvom, drugom ili bilo kojem unutarnjem.'},
-  {q:'Što je zanaglasna dužina?',o:['Drugi naglasak u dugačkoj riječi','Tip naglaska na zadnjem slogu','Naglasak na slogotvornom r','Produženi slog nakon naglašenog, bez naglaska'],t:3,e:'Zanaglasna dužina: slog nakon naglašenog je dug, ali bez naglaska. Znak: makron (crta) ā, ē, ī, ō, ū. Primjer: ná-rōd, knjî-gē. Razlikuje padeže: ženē (G jd.) vs. žene (N mn.).'},
+  {q:'Što je zanaglasna dužina?',o:['Drugi naglasak u dugačkoj riječi','Tip naglaska na zadnjem slogu','Naglasak na slogotvornom r','Produženi slog nakon naglašenog, bez naglaska'],t:3,e:'Zanaglasna dužina: slog nakon naglašenog je dug, ali bez naglaska. Znak: makron (crta) ā, ē, ī, ō, ū. Primjer: žènē (genitiv jednine imenice žena). Razlikuje padeže: ženē (G jd.) vs. žene (N mn.).'},
   {q:'Što je otvoreni slog?',o:['Slog koji sadrži slogotvorno r','Slog koji počinje samoglasnikom','Slog koji završava samoglasnikom','Slog bez suglasnika'],t:2,e:'Otvoreni slog = završava samoglasnikom (ma•ma, ku•ća, o•ko). Zatvoreni = završava suglasnikom (pas, maj•ka, kruh). U hrv. su otvoreni slogovi najčešći.'},
   {q:'Koliko slogova ima riječ „prst"?',o:['1 slog (slogotvorno r kao nukleus)','2 sloga (pr + st)','3 sloga (p + r + st)','0 slogova (samo suglasnici)'],t:0,e:'„Prst" = 1 slog. Slogotvorno r̩ može tvoriti slog bez samoglasnika kad je između suglasnika. Ostali primjeri: kr̩v, vr̩t (1 slog), sr̩•ce (2 sloga).'},
   {q:'Što je nukleus sloga u hrvatskom?',o:['Naglašeni samoglasnik','Prvi suglasnik u slogu','Uvijek samoglasnik','Samoglasnik ili slogotvorno r'],t:3,e:'Nukleus = središnji element sloga. U hrv. je to najčešće samoglasnik (a, e, i, o, u), ali može biti i slogotvorno r (kao u pr̩st, sr̩ce).'},
   {q:'Što je fonem?',o:['Samoglasnik na početku riječi','Najmanja razlikovna jedinica u jeziku','Pisani znak za glas','Konkretna izgovorna varijanta'],t:1,e:'Fonem je apstraktna jezična jedinica koja RAZLIKUJE ZNAČENJE. Test minimalnog para: pas-bas dokazuje da su /p/ i /b/ različiti fonemi. Grafem = pisani znak (različito!), alofon = konkretna izgovorna varijanta.'},
-  {q:'Koliko fonema ima riječ „njuška"?',o:['6 (n, j, u, š, k, a)','7 (svako slovo = fonem)','5 (nj, u, š, k, a)','4 (nj, u, ška)'],t:2,e:'Njuška ima 6 slova ali samo 5 fonema — jer je nj dvoslov (1 fonem zapisan s 2 slova). Fonemi: nj /ɲ/, u /u/, š /ʃ/, k /k/, a /a/.'},
+  {q:'Koliko fonema ima riječ „njuška"?',o:['6 (n, j, u, š, k, a)','7 (svako slovo = fonem)','5 (nj, u, š, k, a)','4 (nj, u, ška)'],t:2,e:'Njuška ima pet abecednih slova i pet fonema. Nj je dvoslov zapisan dvama znakovima koji zajedno bilježe jedan fonem.'},
   {q:'Što je jat (*ě)?',o:['Naziv za kratkosilazni naglasak','Glas iz staroturskog koji se izgubio','Poseban znak u staroj glagoljici','Praslavenski glas koji ima različite reflekse u hrv. (ije, je, e, i)'],t:3,e:'Jat je praslavenski glas *ě. U hrv. standardu (ijekavski) reflektira se kao: ije (svijet — dugi slog), je (svjetlost — kratki slog), e ili i u specifičnim pozicijama. Uzrok svih alternacija ije/je/e/i.'},
   {q:'Što je IPA?',o:['Instrument za Prepoznavanje Alofona','International Phonetic Alphabet — međunarodna fonetska abeceda','Informatički Protokol Audio','Irski Pravopisni Autoritet'],t:1,e:'IPA = International Phonetic Alphabet. Univerzalni sustav za precizan zapis izgovora bilo kojeg jezika. Koristi se u rječnicima, jezičnoj nastavi, lingvistici. Svaki glas ima jedinstven simbol.'},
   {q:'Na kojem principu je temeljen hrvatski pravopis?',o:['Ideografskom (kao u kineskom)','Fonetskom (1:1 fonem-grafem bez iznimki)','Etimološkom (kao u francuskom)','Fonološko-morfološkom („piši kao što govoriš")'],t:3,e:'Hrv. pravopis je fonološko-morfološki — uglavnom 1:1 odnos fonem-grafem („piši kao što govoriš"), ali s morfološkim izuzecima (npr. podšef ne potšef da se sačuva prefiks pod-).'},
@@ -3633,7 +3535,7 @@ const CP_ITEMS=[
   'Razumijem razliku između fonetike (fizika glasa) i fonologije (funkcija glasa u jeziku).',
   'Znam 3 razine: fonem /p/ (apstraktna razlikovna jedinica), alofon [pʰ] (konkretna realizacija), grafem <p> (pisani znak).',
   'Znam da hrv. ima 30 fonema = 5 samoglasnika (a, e, i, o, u) + 25 suglasnika u 6 grupa.',
-  'Prepoznajem dvoslove nj, lj, dž — 1 fonem zapisan s 2 slova (njuška = 5 fonema, ne 6).',
+  'Prepoznajem dvoslove nj, lj, dž — po jedno slovo zapisano dvama znakovima (njuška = 5 fonema, ne 6).',
   'Znam 6 grupa suglasnika: plozivi, frikativi, afrikate, nazali, likvidi, aproksimanti.',
   'Razumijem 7 parova zvučnosti (p-b, t-d, k-g, s-z, š-ž, č-dž, ć-đ) — kritično za jednačenje po zvučnosti.',
   'Znam svih 7 glasovnih promjena: jotacija, 1. palatalizacija, sibilarizacija, vokalizacija l, nepostojano a, alternacije jatova, jednačenje zvučnosti.',
@@ -3643,11 +3545,11 @@ const CP_ITEMS=[
 ];
 
 const DIAG0_Q=[
-  {q:'Koja znanstvena disciplina proučava funkciju glasova u jeziku (kako razlikuju značenje)?',o:['Fonetika','Fonologija','Morfologija','Sintaksa'],t:1},
-  {q:'Koliko fonema ima hrvatski standardni jezik?',o:['25','27','30','32'],t:2},
-  {q:'Koja od navedenih skupina slova u hrvatskom predstavlja 1 fonem iako ima 2 slova?',o:['st, sv, kr','nj, lj, dž','br, dr, tr','ck, pn, nk'],t:1},
-  {q:'Minimalni par "pas" — "bas" razlikuju koji fonemi?',o:['/a/ i /e/','/p/ i /b/','/s/ i /z/','/p/ i /s/'],t:1},
-  {q:'Kako se u zapisu označava fonem (apstraktna jedinica)?',o:['Uglate zagrade [p]','Kose crte /p/','Šiljaste zagrade <p>','Obične zagrade (p)'],t:1}
+  {q:'Koja znanstvena disciplina proučava funkciju glasova u jeziku (kako razlikuju značenje)?',o:['Fonetika','Fonologija','Morfologija','Sintaksa'],t:1,e:'Fonologija proučava kako glasovne razlike služe razlikovanju značenja riječi. Fonetika istražuje kako glasove izgovaramo, čujemo i opisujemo.'},
+  {q:'Koliko fonema ima hrvatski standardni jezik prema osnovnome prikazu u ovom poglavlju?',o:['25','27','30','32'],t:2,e:'U osnovnome prikazu hrvatskoga glasovnog sustava pet samoglasničkih i dvadeset pet suglasničkih fonema daju ukupno trideset. Foneme utvrđujemo prema njihovoj razlikovnoj ulozi.'},
+  {q:'Koja skupina sadržava samo hrvatska abecedna slova zapisana dvama znakovima?',o:['st, sv, kr','nj, lj, dž','br, dr, tr','ck, pn, nk'],t:1,e:'Nj, lj i dž tri su zasebna slova hrvatske abecede. Svako se piše dvama znakovima. U riječi njuška znakovi n i j zajedno bilježe jedan fonem.'},
+  {q:'Koji se fonemi razlikuju u minimalnome paru drag – trag?',o:['/a/ i /e/','/d/ i /t/','/r/ i /l/','/g/ i /k/'],t:1,e:'Riječi drag i trag razlikuju se samo početnim fonemom. Zamjena /d/ fonemom /t/ mijenja značenje riječi i zato taj par pokazuje da su to dva različita fonema.'},
+  {q:'Kako se u zapisu označava fonem (apstraktna jedinica)?',o:['Uglate zagrade [p]','Kose crte /p/','Šiljaste zagrade <p>','Obične zagrade (p)'],t:1,e:'Kose crte označuju apstraktnu razlikovnu jedinicu, primjerice /p/. Uglate zagrade služe zapisu konkretnoga izgovora, primjerice [p].'}
 ];
 const TAB_NAMES=['Teorija','Glasovi','Glasovne promjene','Slog i naglasak','Pojmovnik','Scanner','Kviz','Referentna tablica'];
 function sw(n){
@@ -3687,14 +3589,14 @@ function closeSb(){
    COUNTDOWN
 ═══════════════════════════════════ */
 (function(){
-  // Datum ispita Hrv. jezik — ljetni rok 2025./2026.
-  // Dan 1 (test + sažetak): 15. lipnja 2026.
-  // Dan 2 (esej):           16. lipnja 2026.
-  // Izvor: NCVVO kalendar 2025./2026.
+  // Datum ispita Hrv. jezik — ljetni rok 2026./2027.
+  // Dan 1 (test + sažetak): 16. lipnja 2027.
+  // Dan 2 (esej):           17. lipnja 2027.
+  // Izvor: NCVVO kalendar 2026./2027.
   const now=new Date();
   const todayLocal=new Date(now.getFullYear(),now.getMonth(),now.getDate());
-  const dan1=new Date(2026,5,15); // 15. lipnja 2026. — lokalno (month je 0-indexed!)
-  const dan2=new Date(2026,5,16); // 16. lipnja 2026.
+  const dan1=new Date('${prviIspit}'.slice(0,10)+'T00:00:00'); // 16. lipnja 2027. — lokalno (month je 0-indexed!)
+  const dan2=new Date('${esejIspit}'.slice(0,10)+'T00:00:00'); // 17. lipnja 2027.
   const target=todayLocal<=dan1?dan1:dan2; // Prikaži dan 1, pa dan 2
   const diff=Math.round((target-todayLocal)/(1000*60*60*24));
   const el=document.getElementById('cd-days');
@@ -3793,10 +3695,10 @@ if('speechSynthesis' in window && window.speechSynthesis.onvoiceschanged !== und
 
 const ACC_WORDS = [
   {word:'pȉvo', display:'pȉvo', speak:'pivo', answer:'kratkosilazni', slog:'pȉ-vo'},
-  {word:'mâma', display:'mâma', speak:'mama', answer:'dugosilazni', slog:'mâ-ma'},
-  {word:'kùća', display:'kùća', speak:'kuća', answer:'kratkouzlazni', slog:'kù-ća'},
+  {word:'grâd', display:'grâd', speak:'grad', answer:'dugosilazni', slog:'grâd'},
+  {word:'sèstra', display:'sèstra', speak:'sestra', answer:'kratkouzlazni', slog:'sè-stra'},
   {word:'rúka', display:'rúka', speak:'ruka', answer:'dugouzlazni', slog:'rú-ka'},
-  {word:'žȅna', display:'žȅna', speak:'žena', answer:'kratkosilazni', slog:'žȅ-na'},
+  {word:'kȕća', display:'kȕća', speak:'kuća', answer:'kratkosilazni', slog:'kȕ-ća'},
   {word:'râd', display:'râd', speak:'rad', answer:'dugosilazni', slog:'râd (jednosl.)'},
   {word:'sèstra', display:'sèstra', speak:'sestra', answer:'kratkouzlazni', slog:'sè-stra'},
   {word:'národ', display:'národ', speak:'narod', answer:'dugouzlazni', slog:'ná-rod'},
@@ -3962,7 +3864,7 @@ const POJM_DATA2 = [
   {kat:'glasovi', term:'Samoglasnik', def:'Glas koji se izgovara bez prepreke u usnoj šupljini. Hrvatski ima 5 samoglasnika: a, e, i, o, u. Tvori nukleus sloga.'},
   {kat:'glasovi', term:'Suglasnik', def:'Glas koji se izgovara s preprekom u usnoj šupljini. Hrvatski ima 25 suglasnika podijeljenih u 6 grupa po načinu tvorbe.'},
   {kat:'glasovi', term:'Slogotvorno r', def:'Suglasnik r koji u hrv. može biti nukleus sloga bez samoglasnika. Piše se r̩. Primjeri: pr̩st, kr̩v, vr̩t, sr̩ce.'},
-  {kat:'glasovi', term:'Dvoslov', def:'Dva slova koja zajedno predstavljaju jedan fonem. U hrv.: nj /ɲ/, lj /ʎ/, dž /d͡ʒ/.'},
+  {kat:'glasovi', term:'Dvoslov', def:'Abecedno slovo zapisano dvama znakovima. U hrv.: nj /ɲ/, lj /ʎ/, dž /d͡ʒ/.'},
   {kat:'glasovi', term:'Nukleus sloga', def:'Središnji element sloga — najčešće samoglasnik (u hrv. može biti i slogotvorno r). Svaki slog ima točno jedan nukleus.'},
   {kat:'glasovi', term:'Artikulacija', def:'Način proizvodnje glasa — kako se artikulatori (jezik, usne, nepce) koriste za stvaranje zvuka. Opisuje se mjestom i načinom tvorbe.'},
   {kat:'glasovi', term:'Mjesto tvorbe', def:'Gdje u usnoj šupljini se stvara prepreka pri izgovoru suglasnika. Od usana (bilabijalni) do grla (velarni): bilabijalni, labiodentalni, dentalni, alveolarni, postalveolarni, palatalni, velarni.'},
@@ -3978,7 +3880,7 @@ const POJM_DATA2 = [
   {kat:'klasifikacija', term:'Palatalni', def:'Mjesto tvorbe — tvrdo nepce. Hrv.: ć, đ, nj, lj, j.'},
 
   // === 3. GLASOVNE PROMJENE (10) ===
-  {kat:'promjene', term:'Jotacija', def:'Suglasnik + j → palatalni suglasnik. Primjeri: t+j→ć (list→lišće), d+j→đ (mlad→mlađi), n+j→nj, l+j→lj.'},
+  {kat:'promjene', term:'Jotacija', def:'Suglasnik + j → palatalni suglasnik. Primjeri: t+j→ć (prut→pruće), d+j→đ (mlad→mlađi), n+j→nj, l+j→lj.'},
   {kat:'promjene', term:'Palatalizacija (1.)', def:'Velari k, g, h + prednji vokali e, i → palatali č, ž, š. Starija promjena. Primjer: vuk → vuče (vokativ).'},
   {kat:'promjene', term:'Sibilarizacija (2. palatalizacija)', def:'Velari k, g, h + i → sibilanti c, z, s. Mlađa promjena. Primjeri: vojnik→vojnici, orah→orasi.'},
   {kat:'promjene', term:'Vokalizacija l', def:'l na kraju sloga → o. Najčešće kod gl. pridjeva radnog m.r.: čital→čitao. Ali ostaje u ž.r. i sr.r. (čitala, čitalo).'},
@@ -3999,11 +3901,11 @@ const POJM_DATA2 = [
 
   // === 5. NAGLASAK (10) ===
   {kat:'naglasak', term:'Naglasak', def:'Isticanje jednog sloga u riječi po jačini, visini ili dužini. Hrv. ima 4 tipa. Svaka riječ ima točno jedan naglasak.'},
-  {kat:'naglasak', term:'Kratkosilazni naglasak', def:'Kratki + silazni ton. Znak: ◌̏ (dvostruki akut). Primjeri: pȉvo, žȅna, kȕća. Stoji samo na prvom slogu.'},
-  {kat:'naglasak', term:'Dugosilazni naglasak', def:'Dugi + silazni ton. Znak: ◌̂ (cirkumfleks). Primjeri: mâma, râd, pâs. Stoji samo na prvom slogu.'},
-  {kat:'naglasak', term:'Kratkouzlazni naglasak', def:'Kratki + uzlazni ton. Znak: ◌̀ (grave akut). Primjeri: kùća, sèstra. Može na bilo kojem slogu osim zadnjeg.'},
+  {kat:'naglasak', term:'Kratkosilazni naglasak', def:'Kratki + silazni ton. Znak: ◌̏ (dvostruki gravis). Primjeri: pȉvo, kȕća, mȁjka. Stoji samo na prvom slogu.'},
+  {kat:'naglasak', term:'Dugosilazni naglasak', def:'Dugi + silazni ton. Znak: ◌̂ (cirkumfleks). Primjeri: grâd, râd, pâs. Stoji samo na prvom slogu.'},
+  {kat:'naglasak', term:'Kratkouzlazni naglasak', def:'Kratki + uzlazni ton. Znak: ◌̀ (gravis). Primjeri: žèna, sèstra. Može na bilo kojem slogu osim zadnjeg.'},
   {kat:'naglasak', term:'Dugouzlazni naglasak', def:'Dugi + uzlazni ton. Znak: ◌́ (akut). Primjeri: rúka, národ. Može na bilo kojem slogu osim zadnjeg.'},
-  {kat:'naglasak', term:'Zanaglasna dužina', def:'Produženi samoglasnik na slogu NAKON naglašenog — bez naglaska. Znak: makron (crta). Primjer: ná-rōd, knjî-gē.'},
+  {kat:'naglasak', term:'Zanaglasna dužina', def:'Produženi samoglasnik na slogu NAKON naglašenog — bez naglaska. Znak: makron (crta). Primjer: žènē (genitiv jednine imenice žena).'},
   {kat:'naglasak', term:'Silazni naglasak', def:'Naglasak u kojem ton pada od visokog prema niskom. Hrv. ima 2 silazna: kratkosilazni i dugosilazni. U standardu SAMO na 1. slogu.'},
   {kat:'naglasak', term:'Uzlazni naglasak', def:'Naglasak u kojem ton raste od niskog prema visokom. Hrv. ima 2 uzlazna: kratkouzlazni i dugouzlazni. NIKAD na zadnjem slogu.'},
   {kat:'naglasak', term:'Enklitika', def:'Nenaglašena riječ koja se prislanja uz prethodnu naglašenu. Primjer: „dao mi je" (mi, je su enklitike). Ne smije biti na početku rečenice.'},
@@ -4339,7 +4241,7 @@ function scanWord(){
     <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px;margin-bottom:20px">
       <div style="padding:12px;background:var(--ele);border:1px solid var(--bd);border-radius:var(--r1);text-align:center">
         <div style="font-family:var(--display);font-size:24px;font-weight:700;color:var(--blue)">\${letterCount}</div>
-        <div style="font-family:var(--mono);font-size:10px;color:var(--t3);letter-spacing:1px">SLOVA</div>
+        <div style="font-family:var(--mono);font-size:10px;color:var(--t3);letter-spacing:1px">PISANI ZNAKOVI</div>
       </div>
       <div style="padding:12px;background:var(--ele);border:1px solid var(--bd);border-radius:var(--r1);text-align:center">
         <div style="font-family:var(--display);font-size:24px;font-weight:700;color:var(--gold)">\${phonemeCount}</div>
@@ -4406,9 +4308,9 @@ function scanWord(){
     <!-- DIGRAPHS INFO -->
     \${letterCount !== phonemeCount ? \`
       <div class="box-signal" style="margin:12px 0">
-        <div class="box-signal-lbl">💡 Pazi — slova ≠ fonemi</div>
+        <div class="box-signal-lbl">💡 Pazi na dvoslove</div>
         <div class="box-signal-txt">
-          Riječ ima <strong>\${letterCount} slova</strong> ali <strong>\${phonemeCount} fonema</strong>. Razlika je zbog dvoslova (<em>nj</em>, <em>lj</em>, <em>dž</em>) koji su 1 fonem zapisan s 2 slova.
+          Riječ ima <strong>\${letterCount} pisanih znakova</strong> i <strong>\${phonemeCount} fonema</strong>. Svaki od dvoslova <em>nj</em>, <em>lj</em> i <em>dž</em> jedno je abecedno slovo zapisano dvama znakovima.
         </div>
       </div>
     \` : ''}
@@ -4449,7 +4351,7 @@ function scanExample(word){
 ═══════════════════════════════════ */
 
 const GP_PAIRS = [
-  {pair:['list', 'lišće'], answer:'jotacija', explain:'Jotacija: t+j → ć, s+j → š (zbirna imenica na -je)'},
+  {pair:['list', 'lišće'], answer:'jotacija', explain:'Najprije t + j daje ć jotacijom, a zatim s ispred ć prelazi u š jednačenjem po mjestu tvorbe.'},
   {pair:['vuk', 'vuče'], answer:'1palat', explain:'1. palatalizacija: k + e → č (vokativ jednine m.r.)'},
   {pair:['vojnik', 'vojnici'], answer:'sibilar', explain:'Sibilarizacija (2. palat.): k + i → c (N mn. m.r.)'},
   {pair:['čital', 'čitao'], answer:'vokal', explain:'Vokalizacija l: -l na kraju sloga → -o (gl. pridjev radni m.r.)'},
@@ -4640,18 +4542,42 @@ function d0Show(){
   const cnt=document.getElementById('d0correct');
   if(cnt)cnt.textContent=\`\${d0score} točno\`;
   const text=document.getElementById('d0text');
-  if(text)text.textContent=q.q;
+  if(text){
+    text.textContent=q.q;
+    text.tabIndex=-1;
+    text.focus();
+  }
   const opts=document.getElementById('d0opts');
   if(!opts)return;
-  opts.innerHTML='';
+  opts.replaceChildren();
   q.o.forEach((o,i)=>{
     const btn=document.createElement('button');
+    btn.type='button';
     btn.className='diag-opt';btn.textContent=o;
     btn.onclick=()=>{
-      opts.querySelectorAll('.diag-opt').forEach(b=>b.onclick=null);
-      if(i===q.t){btn.classList.add('correct');d0score++;}
-      else{btn.classList.add('wrong');opts.querySelectorAll('.diag-opt')[q.t].classList.add('correct');}
-      setTimeout(()=>{d0idx++;d0Show();},900);
+      if(btn.disabled)return;
+      const choices=opts.querySelectorAll('.diag-opt');
+      choices.forEach(choice=>choice.disabled=true);
+      choices[q.t].classList.add('correct');
+      if(i===q.t)d0score++;
+      else btn.classList.add('wrong');
+      if(cnt)cnt.textContent=\`\${d0score} točno\`;
+
+      const feedback=document.createElement('p');
+      feedback.setAttribute('role','status');
+      feedback.textContent=(i===q.t?'Točno! ':'Točan odgovor je „'+q.o[q.t]+'”. ')+q.e;
+      const next=document.createElement('button');
+      next.type='button';
+      next.className='nb-btn primary';
+      next.textContent=d0idx+1===DIAG0_Q.length?'Prikaži rezultat':'Sljedeće pitanje';
+      next.onclick=()=>{
+        if(next.disabled)return;
+        next.disabled=true;
+        d0idx++;
+        d0Show();
+      };
+      opts.append(feedback,next);
+      next.focus({preventScroll:true});
     };
     opts.appendChild(btn);
   });
@@ -4670,7 +4596,10 @@ function diag0End(){
     msg='<strong>Kreni od osnova.</strong> Preporučujem: Teorija (Tab 0) + Glasovi (Tab 1). 30 fonema, 7 glasovnih promjena i 4 naglaska su ključni — sigurno ih nauči napamet.';
     btnTxt='📖 Teorija →'; btnTab=0;
   }
-  document.getElementById('d0rtitle').textContent=\`\${d0score} / \${DIAG0_Q.length} — \${pct}%\`;
+  const title=document.getElementById('d0rtitle');
+  title.textContent=\`\${d0score} / \${DIAG0_Q.length} — \${pct}%\`;
+  title.tabIndex=-1;
+  title.focus();
   document.getElementById('d0rdesc').innerHTML=msg;
   const btn=document.getElementById('d0rbtn');
   if(btn){btn.textContent=btnTxt;btn.onclick=()=>sw(btnTab);}
@@ -5036,7 +4965,7 @@ const MATCH_DATA={
   easy:[
     {a:'Samoglasnik',b:'5 fonema u hrv. (a, e, i, o, u)'},
     {a:'Suglasnik',b:'25 fonema u hrv. (6 grupa)'},
-    {a:'Dvoslov',b:'1 fonem zapisan s 2 slova (nj, lj, dž)'},
+    {a:'Dvoslov',b:'po jedno slovo zapisano dvama znakovima (nj, lj, dž)'},
     {a:'Slogotvorno r',b:'r kao nukleus sloga (pr̩st, sr̩ce)'},
   ],
   medium:[
@@ -5048,14 +4977,14 @@ const MATCH_DATA={
     {a:'Aproksimanti',b:'j, v — minimalna prepreka'},
   ],
   hard:[
-    {a:'list → lišće',b:'Jotacija (t+j → ć, s+j → š)'},
+    {a:'list → lišće',b:'Jotacija pa jednačenje po mjestu tvorbe'},
     {a:'vuk → vuče',b:'1. palatalizacija (k+e → č)'},
     {a:'vojnik → vojnici',b:'Sibilarizacija (k+i → c)'},
     {a:'čital → čitao',b:'Vokalizacija l (l → o)'},
     {a:'pas → psa',b:'Nepostojano a'},
     {a:'svijet → svjetlost',b:'Alternacija jata (ije → je)'},
     {a:'iz+pasti → ispasti',b:'Jednačenje po zvučnosti'},
-    {a:'pȉvo · mâma · kùća · rúka',b:'4 hrv. naglaska: ◌̏ ◌̂ ◌̀ ◌́'},
+    {a:'pȉvo · grâd · žèna · rúka',b:'4 hrv. naglaska: ◌̏ ◌̂ ◌̀ ◌́'},
   ],
 };
 
@@ -5159,7 +5088,7 @@ const FC_DATA=[
   {t:'Aproksimant',d:'Glas s minimalnom preprekom — između suglasnika i samoglasnika. Hrv.: j, v.',kat:'klas'},
   
   // === GLASOVNE PROMJENE (7) ===
-  {t:'Jotacija',d:'Suglasnik + j → palatalni suglasnik. Primjeri: t+j→ć (list→lišće), d+j→đ (mlad→mlađi).',kat:'promjene'},
+  {t:'Jotacija',d:'Suglasnik + j → palatalni suglasnik. Primjeri: t+j→ć (prut→pruće), d+j→đ (mlad→mlađi).',kat:'promjene'},
   {t:'1. palatalizacija',d:'k, g, h + e/i → č, ž, š. Primjer: vuk → vuče (vokativ), bog → bože.',kat:'promjene'},
   {t:'Sibilarizacija (2. palat.)',d:'k, g, h + i → c, z, s. Primjeri: vojnik → vojnici, orah → orasi.',kat:'promjene'},
   {t:'Vokalizacija l',d:'-l na kraju sloga → -o. Tipično kod gl. pridjeva radnog m.r.: čital → čitao.',kat:'promjene'},
@@ -5168,9 +5097,9 @@ const FC_DATA=[
   {t:'Jednačenje po zvučnosti',d:'Zvučnost se izjednači — drugi diktira prvome. Primjer: iz+pasti → ispasti.',kat:'promjene'},
   
   // === NAGLASCI (4) ===
-  {t:'Kratkosilazni ◌̏',d:'Kratki + silazni. Primjeri: pȉvo, žȅna, kȕća. Stoji SAMO na prvom slogu.',kat:'naglasak'},
-  {t:'Dugosilazni ◌̂',d:'Dugi + silazni. Primjeri: mâma, râd, pâs. Stoji SAMO na prvom slogu.',kat:'naglasak'},
-  {t:'Kratkouzlazni ◌̀',d:'Kratki + uzlazni. Primjeri: kùća, sèstra, zèmlja. Bilo koji slog OSIM zadnjeg.',kat:'naglasak'},
+  {t:'Kratkosilazni ◌̏',d:'Kratki + silazni. Primjeri: pȉvo, kȕća, mȁjka. Stoji SAMO na prvom slogu.',kat:'naglasak'},
+  {t:'Dugosilazni ◌̂',d:'Dugi + silazni. Primjeri: grâd, râd, pâs. Stoji SAMO na prvom slogu.',kat:'naglasak'},
+  {t:'Kratkouzlazni ◌̀',d:'Kratki + uzlazni. Primjeri: žèna, sèstra, zèmlja. Bilo koji slog OSIM zadnjeg.',kat:'naglasak'},
   {t:'Dugouzlazni ◌́',d:'Dugi + uzlazni. Primjeri: rúka, národ, kúpiti. Bilo koji slog OSIM zadnjeg.',kat:'naglasak'},
 ];
 
@@ -5238,7 +5167,7 @@ const SC_QS = [
   {q: 'Razumijem razliku: fonetika = fizika glasa (kako zvuči), fonologija = funkcija glasa (što znači).', k: 'razlika'},
   {q: 'Razumijem 3 razine: fonem /p/ (apstraktno), alofon [p] (konkretno), grafem <p> (pisano).', k: 'razine'},
   {q: 'Znam da hrv. ima 30 fonema — 5 samoglasnika (a, e, i, o, u) + 25 suglasnika.', k: 'fonemi'},
-  {q: 'Prepoznajem da su nj, lj, dž dvoslovi — 1 fonem zapisan s 2 slova.', k: 'dvoslovi'},
+  {q: 'Prepoznajem da su nj, lj, dž dvoslovi — po jedno slovo zapisano dvama znakovima.', k: 'dvoslovi'},
   {q: 'Razumijem osnove IPA (int. fonetska abeceda) — npr. č = [t͡ʃ], š = [ʃ], nj = [ɲ].', k: 'ipa'}
 ];
 
@@ -5438,7 +5367,7 @@ function toggleSidebar(){var s=document.getElementById('sidebar'),o=document.get
  * 
  * 🚨 PRODUCTION TODO:
  * - Tier provjera mora ići preko Supabase (auth.uid() → user_subscriptions tablica)
- * - Trenutno mock kroz localStorage 'mt.pro_mode' = 'free' | 'standard' | 'pro'
+ * - Plan dolazi iz računa (window.__mtPlan, postavlja racun.js)
  * - Dnevni limiti se moraju validirati na backendu
  * 
  * Verzija: 1.0
@@ -5610,7 +5539,6 @@ function toggleSidebar(){var s=document.getElementById('sidebar'),o=document.get
   // ════════════════════════════════════════════════
   
   const STORAGE_KEYS = {
-    tier: 'mt.pro_mode',
     daily_usage: 'mt.daily_usage',
     weekly_usage: 'mt.weekly_usage',
   };
@@ -5625,7 +5553,7 @@ function toggleSidebar(){var s=document.getElementById('sidebar'),o=document.get
    */
   function getTier() {
     try {
-      const stored = localStorage.getItem(STORAGE_KEYS.tier);
+      const stored = window.__mtPlan;
       if (stored === 'pro' || stored === 'standard') return stored;
       return 'free';
     } catch (e) {
@@ -5636,33 +5564,11 @@ function toggleSidebar(){var s=document.getElementById('sidebar'),o=document.get
   /**
    * Postavlja tier (mock — produkcija ovo radi preko Supabase).
    */
-  function setTier(tier) {
-    if (!['free', 'standard', 'pro'].includes(tier)) {
-      console.error('[tier_helper] Invalid tier:', tier);
-      return false;
-    }
-    try {
-      if (tier === 'free') {
-        localStorage.removeItem(STORAGE_KEYS.tier);
-      } else {
-        localStorage.setItem(STORAGE_KEYS.tier, tier);
-      }
-      return true;
-    } catch (e) {
-      return false;
-    }
-  }
 
   /**
    * Toggle tier (free → standard → pro → free)
    * Koristi se u dev mode-u.
    */
-  function toggleTier() {
-    const current = getTier();
-    const next = current === 'free' ? 'standard' : (current === 'standard' ? 'pro' : 'free');
-    setTier(next);
-    return next;
-  }
 
   /**
    * Provjerava ima li korisnik feature.
@@ -5879,10 +5785,6 @@ function toggleSidebar(){var s=document.getElementById('sidebar'),o=document.get
         
         <div class="mt-paywall-footer">
           <a href="/pretplata" class="mt-paywall-link">Vidi sve tier opcije →</a>
-          <span class="mt-paywall-divider">·</span>
-          <button type="button" class="mt-paywall-link mt-paywall-link-btn" onclick="MT.Tier.toggleTierDevMode()">
-            🧪 Dev: Toggle tier (trenutno: \${getTier().toUpperCase()})
-          </button>
         </div>
       </div>
     \`;
@@ -5902,25 +5804,10 @@ function toggleSidebar(){var s=document.getElementById('sidebar'),o=document.get
     }
   }
 
-  function subscribe(tier) {
-    // 🚨 PRODUCTION TODO: Stripe Checkout integration
-    // Plan: Stripe Checkout Session → success_url: /pretplata/success?tier=X
-    // Backend writes to Supabase user_subscriptions, then redirects back
-    
-    // For now: mock behavior — set tier, close paywall, reload
-    if (confirm(\`🚧 Pretplata u izradi (Stripe checkout uskoro).\\n\\nMock: Postaviti tier na \${tier === 'pro' ? 'Pro 19,99€' : 'Standard 9,99€'}/mj?\\n\\nKliknite OK za mock pretplatu.\`)) {
-      setTier(tier);
-      closePaywall();
-      location.reload();
-    }
+  function subscribe() {
+    location.href = '/pretplata';
   }
 
-  function toggleTierDevMode() {
-    const next = toggleTier();
-    alert(\`🧪 Dev mode — tier postavljen na: \${next.toUpperCase()}\`);
-    closePaywall();
-    location.reload();
-  }
 
   // ════════════════════════════════════════════════
   // SIDEBAR TIER BADGE
@@ -5968,8 +5855,6 @@ function toggleSidebar(){var s=document.getElementById('sidebar'),o=document.get
   window.MT.Tier = {
     // Core
     getTier,
-    setTier,
-    toggleTier,
     getTierConfig,
     
     // Features
@@ -5986,7 +5871,6 @@ function toggleSidebar(){var s=document.getElementById('sidebar'),o=document.get
     showPaywall,
     closePaywall,
     subscribe,
-    toggleTierDevMode,
     
     // UI
     injectSidebarBadge,
@@ -6056,7 +5940,7 @@ function initSidebar(){
   items.forEach(function(item){
     var code = item.getAttribute('data-code');
     var isCurrent = code === currentCode;
-    var isPublished = PUBLISHED_CHAPTERS[code] === true;
+    var isPublished = item.classList.contains('sb-d') || PUBLISHED_CHAPTERS[code] === true;
     if(isCurrent){
       item.classList.add('active');
       item.setAttribute('aria-current','page');
@@ -6103,7 +5987,7 @@ function initSidebar(){
 }
 function detectTier(){
   var override = null;
-  try { override = localStorage.getItem('mt.user.tier'); } catch(e){}
+  override = window.__mtPlan;
   return override || 'free';
 }
 function applyTier(){
@@ -6123,7 +6007,6 @@ function applyTier(){
     }
   });
 }
-function setTierLegacy(t){ try { localStorage.setItem('mt.user.tier', t); } catch(e){} applyTier(); }
 if(document.readyState === 'loading'){
   document.addEventListener('DOMContentLoaded', function(){ initSidebar(); applyTier(); });
 } else {

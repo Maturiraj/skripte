@@ -25,6 +25,8 @@ import {
 import Citatnik from './H02_CitatnikTab';
 import H02PojmovnikTab from './H02_PojmovnikTab';
 
+import { lektiraHtml, katalogUrl, prviIspit } from './hrvKatalog';
+
 const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
 <!-- Scroll progress bar (v2 upgrade) -->
 <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
@@ -151,32 +153,9 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
   <a class="sb-item" data-code="h27" href="/skripte/hrv/h27"><span class="sb-dot"></span>H27 · Školski esej</a>
   <a class="sb-item" data-code="h28" href="/skripte/hrv/h28"><span class="sb-dot"></span>H28 · Sažetak</a>
 
-  <!-- == DODATNO — obvezatna djela (deep-dive za esej 2026 + čitanje) == -->
-  <div class="sb-era sb-era-d">// Dodatno · obvezatna djela</div>
-  <div class="sb-d-meta">Deep-dive za esej (30 bod) + čitanje (20 bod)</div>
-
-  <a class="sb-item sb-d" data-code="d01" href="/skripte/hrv"><span class="sb-dot"></span>D01 · Sofoklo · Antigona</a>
-  <a class="sb-item sb-d" data-code="d02" data-star="2026" href="/skripte/hrv"><span class="sb-dot"></span>D02 · Petrarca · izbor</a>
-  <a class="sb-item sb-d" data-code="d03" href="/skripte/hrv"><span class="sb-dot"></span>D03 · Shakespeare · Hamlet</a>
-  <a class="sb-item sb-d" data-code="d04" data-star="2026" href="/skripte/hrv"><span class="sb-dot"></span>D04 · Calderón · Život je san</a>
-  <a class="sb-item sb-d" data-code="d05" href="/skripte/hrv"><span class="sb-dot"></span>D05 · Moliere · Škrtac</a>
-  <a class="sb-item sb-d" data-code="d06" data-star="2026" href="/skripte/hrv"><span class="sb-dot"></span>D06 · Goethe · Werther</a>
-  <a class="sb-item sb-d" data-code="d07" href="/skripte/hrv"><span class="sb-dot"></span>D07 · Dostojevski · Zločin i kazna</a>
-  <a class="sb-item sb-d" data-code="d08" href="/skripte/hrv"><span class="sb-dot"></span>D08 · Kafka · Preobražaj</a>
-  <a class="sb-item sb-d" data-code="d09" href="/skripte/hrv"><span class="sb-dot"></span>D09 · Camus · Stranac</a>
-  <a class="sb-item sb-d" data-code="d10" href="/skripte/hrv"><span class="sb-dot"></span>D10 · Baudelaire · Cvjetovi zla</a>
-  <a class="sb-item sb-d" data-code="d11" href="/skripte/hrv"><span class="sb-dot"></span>D11 · Držić · Novela od Stanca</a>
-  <a class="sb-item sb-d" data-code="d12" href="/skripte/hrv"><span class="sb-dot"></span>D12 · Marulić · Judita</a>
-  <a class="sb-item sb-d" data-code="d13" href="/skripte/hrv"><span class="sb-dot"></span>D13 · Gundulić · Dubravka</a>
-  <a class="sb-item sb-d" data-code="d14" href="/skripte/hrv"><span class="sb-dot"></span>D14 · Mažuranić · Smail-aga</a>
-  <a class="sb-item sb-d" data-code="d15" href="/skripte/hrv"><span class="sb-dot"></span>D15 · Šenoa · Prijan Lovro</a>
-  <a class="sb-item sb-d" data-code="d16" data-star="2026" href="/skripte/hrv"><span class="sb-dot"></span>D16 · Novak · Posljednji Stipančići</a>
-  <a class="sb-item sb-d" data-code="d17" href="/skripte/hrv"><span class="sb-dot"></span>D17 · Kranjčević · poezija</a>
-  <a class="sb-item sb-d" data-code="d18" href="/skripte/hrv"><span class="sb-dot"></span>D18 · Matoš · izbor</a>
-  <a class="sb-item sb-d" data-code="d19" href="/skripte/hrv"><span class="sb-dot"></span>D19 · Nazor · poezija</a>
-  <a class="sb-item sb-d" data-code="d20" href="/skripte/hrv"><span class="sb-dot"></span>D20 · Šimić · poezija</a>
-  <a class="sb-item sb-d" data-code="d21" data-star="2026" href="/skripte/hrv"><span class="sb-dot"></span>D21 · Krleža · Glembajevi</a>
-  <a class="sb-item sb-d" data-code="d22" data-star="2026" href="/skripte/hrv"><span class="sb-dot"></span>D22 · Marinković · Kiklop</a>
+  <div class="sb-era sb-era-d">Djela za čitanje</div>
+  <div class="sb-d-meta">★ Izbor za esej 2026./2027. · Otvori vježbu u simulatoru</div>
+  ${lektiraHtml}
 
   <div class="sb-footer" id="sb-footer">
     <span id="sb-footer-pos">01 / 28</span> · <span id="sb-footer-title">temelji i antika</span>
@@ -482,10 +461,10 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
         <div class="auth-ttl">Usklađeno s NCVVO ispitnim katalogom</div>
         <div class="auth-txt">Sadržaj ove skripte prati službeni <strong>Ispitni katalog za državnu maturu — Hrvatski jezik</strong> koji izdaje Nacionalni centar za vanjsko vrednovanje obrazovanja.</div>
         <div class="auth-links">
-          <a href="https://www.ncvvo.hr/ispitni-katalozi-za-drzavnu-maturu-2025-2026/" target="_blank" rel="noopener noreferrer" class="auth-link" onclick="track('ext_link_click',{target:'ncvvo_katalozi'},'engagement')">
-            Svi katalozi 2025/2026 ›
+          <a href="${katalogUrl}" target="_blank" rel="noopener noreferrer" class="auth-link" onclick="track('ext_link_click',{target:'ncvvo_katalozi'},'engagement')">
+            Katalog za Hrvatski 2026./2027. ›
           </a>
-          <a href="https://www.ncvvo.hr/wp-content/uploads/2025/09/HRV-2026.pdf" target="_blank" rel="noopener noreferrer" class="auth-link" onclick="track('ext_link_click',{target:'ncvvo_hrv_pdf'},'engagement')">
+          <a href="${katalogUrl}" target="_blank" rel="noopener noreferrer" class="auth-link" onclick="track('ext_link_click',{target:'ncvvo_hrv_pdf'},'engagement')">
             Hrvatski jezik · PDF ›
           </a>
         </div>
@@ -509,7 +488,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
         <div class="cheat-col">
           <div class="cheat-col-ttl">📌 Datumi & spomenici</div>
           <table class="cheat-tbl">
-            <tr><td><b>9. st.</b></td><td>Ćiril i Metod · <em>glagoljica</em></td></tr>
+            <tr><td><b>9. st.</b></td><td>Konstantin (Ćiril) · <em>glagoljica</em></td></tr>
             <tr><td><b>~1100.</b></td><td><em>Bašćanska ploča</em> · Krk</td></tr>
             <tr><td><b>~1100.</b></td><td>Pjesma o Rolandu · Francuska</td></tr>
             <tr><td><b>1189.</b></td><td>Povelja Kulina bana · bosančica</td></tr>
@@ -530,7 +509,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
             <li><b>Glagoljaš</b> = svećenik koji služi liturgiju na glagoljici</li>
             <li><b>Plutej</b> = pregradna ploča u crkvi</li>
             <li><b>Kartular</b> = samostanska knjiga darovnica i zapisa</li>
-            <li><b>Viteški roman</b> = pripovjedno djelo o junaštvu i vjernosti</li>
+            <li><b>Viteški roman</b> prati viteške pustolovine i ljubav, primjerice u <em>Lancelotu</em> Chrétiena de Troyesa</li>
             <li><b>Chanson de geste</b> = „pjesma junačkih djela” (Roland)</li>
             <li><b>Trubadur / minnesinger</b> = pjesnici kurtoazne ljubavi</li>
             <li><b>Tercina</b> = strofa 3 stiha s rimom ABA BCB CDC (Dante)</li>
@@ -585,7 +564,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
             </div>
             <div>
               <div class="cheat-mini-ttl">Najpoznatija scena</div>
-              <div class="cheat-mini-txt"><b>Paolo i Francesca</b> — 5. krug Pakla (požuda). Ljubavnici kažnjeni vječno zajedno u vjetru.</div>
+              <div class="cheat-mini-txt"><b>Paolo i Francesca</b> — 2. krug Pakla (požuda), V. pjevanje. Ljubavnike nosi vječni vihor.</div>
             </div>
           </div>
         </div>
@@ -608,7 +587,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
           <div class="cheat-col-ttl">📌 Što NE smiješ na ispitu</div>
           <ul class="cheat-list cheat-list-warn">
             <li>Brkati <b>Bašćansku ploču</b> (glagoljica, ~1100.) s <b>Poveljom Kulina bana</b> (bosančica, 1189.)</li>
-            <li>Reći da je glagoljica <em>„pismo Srba”</em> ili da su ju izmislili Hrvati — nastala je kao slavensko pismo (Ćiril i Metod, 9. st.)</li>
+            <li>Reći da je glagoljica <em>„pismo Srba”</em> ili da su ju izmislili Hrvati — sastavljanje toga slavenskog pisma pripisuje se Konstantinu (Ćirilu) u 9. stoljeću</li>
             <li>Tvrditi da je Dante pisao na latinskom — <b>pisao je na talijanskom</b></li>
             <li>Svrstati Petrarcu i Boccaccia u renesansu — oni su <em>pretece renesanse</em>, na granici</li>
             <li>Pisati esej kraći od 440 riječi (esej se NE vrednuje)</li>
@@ -782,8 +761,8 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
     <div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">06 · Glagoljica — pismo Hrvata</div><div class="sec-line"></div></div>
 
     <p class="prose">
-      Bašćanska ploča napisana je <strong>glagoljicom</strong> — najstarijim slavenskim pismom koje su u 9. stoljeću stvorili
-      braća <em>Ćiril i Metod</em> da bi Slaveni mogli imati Bibliju i liturgiju na vlastitom jeziku.
+      Bašćanska ploča napisana je <strong>glagoljicom</strong> — najstarijim slavenskim pismom. Prema najraširenijem tumačenju sastavio ga je u 9. stoljeću <em>Konstantin Filozof (Ćiril)</em> za slavenske prijevode liturgijskih tekstova.
+      Zajedno s bratom Metodom širio je slavensku pismenost.
       Glagoljica je u Hrvatskoj ostala u upotrebi <strong>dulje nego u bilo kojem drugom slavenskom narodu</strong> —
       dokumentirana je od 9. do 19. stoljeća, posebno u Istri i Kvarneru.
     </p>
@@ -806,7 +785,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
           <text x="120" y="45" text-anchor="middle" font-family="var(--display)" font-size="14" font-weight="700" fill="var(--gold)">GLAGOLJICA</text>
           <text x="120" y="65" text-anchor="middle" font-family="var(--mono)" font-size="9" fill="var(--t3)" letter-spacing="1">9.–19. ST.</text>
           <text x="120" y="108" text-anchor="middle" font-family="serif" font-size="32" fill="var(--gold)">ⰀⰁⰂⰃⰄ</text>
-          <text x="120" y="138" text-anchor="middle" font-family="var(--serif)" font-size="11" fill="var(--t2)">Ćiril i Metod · 9. st.</text>
+          <text x="120" y="138" text-anchor="middle" font-family="var(--serif)" font-size="11" fill="var(--t2)">Konstantin (Ćiril) · 9. st.</text>
           <text x="120" y="156" text-anchor="middle" font-family="var(--serif)" font-size="11" fill="var(--t2)" font-style="italic">Hrvatska redakcija</text>
           <text x="120" y="172" text-anchor="middle" font-family="var(--mono)" font-size="9" fill="var(--bronze-l)" letter-spacing="1">BAŠĆANSKA PLOČA</text>
         </g>
@@ -1017,7 +996,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
       <div class="bw-body">
         <div class="bw-title">GREŠKA 2 · „Glagoljicu su izmislili Hrvati”</div>
         <div class="bw-txt">
-          Glagoljica je <strong>slavensko pismo</strong> koje su u 9. stoljeću napravili braća <em>Ćiril i Metod</em> za sve Slavene. Hrvatska je posebnost to što je glagoljicu <em>čuvala najdulje</em> — od 9. do 19. stoljeća — posebno u Istri i Kvarneru. Razvila se hrvatska varijanta (uglata glagoljica), ali <b>ne hrvatski izum pisma</b>.
+          Glagoljica je <strong>slavensko pismo</strong> čije se sastavljanje u 9. stoljeću pripisuje <em>Konstantinu Filozofu (Ćirilu)</em>. Hrvatska je posebnost to što je glagoljicu <em>čuvala najdulje</em> — od 9. do 19. stoljeća — posebno u Istri i Kvarneru. Razvila se hrvatska varijanta (uglata glagoljica), ali <b>ne hrvatski izum pisma</b>.
         </div>
       </div>
     </div>
@@ -1047,7 +1026,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
       <div class="bw-body">
         <div class="bw-title">GREŠKA 5 · Prepričavanje Paola i Francesce bez analize</div>
         <div class="bw-txt">
-          Paolo i Francesca su u 5. krugu Pakla jer su <em>zajedno čitali o Lancelotu i ljubili se</em> — ali <strong>nije dovoljno prepričati</strong>. Analiziraj <em>zašto</em> Dante njima daje toliki prostor: oni predstavljaju <b>požudu</b>, ali Dante ih čini <em>simpatičnim</em> — nije jednostavno osudljiv, pokazuje i tragiku ljubavi koja vodi u pogrešku. Konflikt sažaljenja i pravde u Danteovoj osobi je sama poanta scene.
+          Dante u V. pjevanju susreće Paola i Francescu u <em>drugome krugu Pakla</em>, među dušama kažnjenima zbog požude — ali <strong>nije dovoljno prepričati</strong>. Analiziraj <em>zašto</em> Dante njima daje toliki prostor: oni predstavljaju <b>požudu</b>, ali Dante ih čini <em>simpatičnim</em> — nije jednostavno osudljiv, pokazuje i tragiku ljubavi koja vodi u pogrešku. Konflikt sažaljenja i pravde u Danteovoj osobi je sama poanta scene.
         </div>
       </div>
     </div>
@@ -2057,7 +2036,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
   <!-- == MODULE FOOTER (v3.6) == -->
   <footer class="mod-foot" role="contentinfo">
     <div class="foot-line"><b>Maturiraj.hr</b> · Hrvatski · H01 Temelji civilizacije i antika</div>
-    <div class="foot-line">Autorski sadržaj · Usklađeno s <a href="https://www.ncvvo.hr/ispitni-katalozi-za-drzavnu-maturu-2025-2026/" target="_blank" rel="noopener noreferrer" onclick="track('ext_link_click',{target:'ncvvo_footer'},'engagement')">NCVVO</a> ispitnim katalogom · Ažurirano <time datetime="2026-04-18">travanj 2026.</time></div>
+    <div class="foot-line">Autorski sadržaj · Usklađeno s <a href="${katalogUrl}" target="_blank" rel="noopener noreferrer" onclick="track('ext_link_click',{target:'ncvvo_footer'},'engagement')">NCVVO</a> ispitnim katalogom · Školska godina 2026./2027.</div>
     <div class="foot-line foot-feedback">
       <span class="foot-fb-q">Imaš prijedlog ili si uočio grešku?</span>
       <button type="button" class="foot-fb-btn" onclick="openFeedbackModal()">📝 Prijavi ›</button>
@@ -2299,10 +2278,10 @@ var CURRENT_CHAPTER = {
 
 /* == COUNTDOWN — sljedeći maturalni rok ==
    Konfigurabilno: promijeni datum ovdje za različite sezone.
-   Ljetni rok 2026: 8. lipnja 2026 (približno — NCVVO objavljuje točan datum)
+   Prvi rok 2027. prema kalendaru NCVVO-a
 ============================================= */
-var MATURA_NEXT = new Date('2026-06-08T08:00:00+02:00');
-var MATURA_LABEL = 'Ljetna matura 2026';
+var MATURA_NEXT = new Date('${prviIspit}');
+var MATURA_LABEL = 'Hrvatski jezik 2027';
 
 function daysToMatura(){
   var now = new Date();
@@ -2518,7 +2497,7 @@ var DIAG_QUESTIONS = [
     q: "Što je viteški roman?",
     opts: [
       "Dramski žanr srednjeg vijeka — izvodi se u crkvama",
-      "Pripovjedno djelo o vitezovima, junaštvu i ljubavi (Roland, Cid)",
+      "Pripovjedno djelo o viteškim pustolovinama i ljubavi, primjerice Lancelot Chrétiena de Troyesa",
       "Lirska pjesma o neuzvraćenoj ljubavi",
       "Pravni zapis srednjovjekovnih zakona"
     ],
@@ -2717,89 +2696,7 @@ function closeFeedbackModal(){
 }
 
 function submitFeedback(ev){
-  ev.preventDefault();
-  var msgEl = document.getElementById('fb-message');
-  var emailEl = document.getElementById('fb-email');
-  var btn = document.getElementById('fb-submit');
-  var fbMsg = document.getElementById('fb-msg');
-  var typeEl = document.querySelector('input[name="fb-type"]:checked');
-
-  var message = (msgEl && msgEl.value || '').trim();
-  var email = (emailEl && emailEl.value || '').trim().toLowerCase();
-  var feedbackType = (typeEl && typeEl.value) || 'general';
-
-  // Validacija
-  if(message.length < 3){
-    if(fbMsg){fbMsg.className='modal-msg show error'; fbMsg.textContent='✗ Poruka mora imati barem 3 znaka.'}
-    return false;
-  }
-  if(message.length > 5000){
-    if(fbMsg){fbMsg.className='modal-msg show error'; fbMsg.textContent='✗ Poruka ne smije biti duža od 5000 znakova.'}
-    return false;
-  }
-  if(email && !/^[a-z0-9._%+-]+@[a-z0-9.-]+\\.[a-z]{2,}$/i.test(email)){
-    if(fbMsg){fbMsg.className='modal-msg show error'; fbMsg.textContent='✗ E-mail adresa nije valjana (ostavi prazno ako ne želiš odgovor).'}
-    return false;
-  }
-
-  btn.disabled = true;
-  btn.textContent = 'Šaljem...';
-  if(fbMsg){fbMsg.className='modal-msg'}
-
-  var payload = {
-    p_message: message,
-    p_feedback_type: feedbackType,
-    p_email: email || null,
-    p_subject: CURRENT_CHAPTER.subject,
-    p_chapter_code: CURRENT_CHAPTER.code,
-    p_tab_index: lsLoad('mt.hrv.h02.tab', 0),
-    p_url: window.location.href,
-    p_viewport_width: window.innerWidth,
-    p_viewport_height: window.innerHeight
-  };
-
-  // Offline / placeholder mode — simulate success
-  if(SUPABASE_URL.indexOf('your-project') >= 0){
-    setTimeout(function(){
-      if(fbMsg){fbMsg.className='modal-msg show success'; fbMsg.textContent='✓ Hvala! Poruka primljena. (Offline način — nije stvarno poslano)'}
-      var form = document.getElementById('fb-form');
-      if(form) form.style.display = 'none';
-      track('feedback_submit', {type: feedbackType, offline: true}, 'engagement');
-      soundOk();
-      setTimeout(closeFeedbackModal, 2400);
-    }, 600);
-    return false;
-  }
-
-  fetch(SUPABASE_URL + '/rest/v1/rpc/submit_feedback', {
-    method: 'POST',
-    headers: {
-      'apikey': SUPABASE_ANON_KEY,
-      'Authorization': 'Bearer ' + SUPABASE_ANON_KEY,
-      'Content-Type': 'application/json'
-    },
-    body: JSON.stringify(payload)
-  }).then(function(r){return r.json()}).then(function(res){
-    if(res && res.success){
-      if(fbMsg){fbMsg.className='modal-msg show success'; fbMsg.textContent='✓ '+(res.message || 'Hvala! Primili smo tvoju poruku.')}
-      var form = document.getElementById('fb-form');
-      if(form) form.style.display = 'none';
-      track('feedback_submit', {type: feedbackType, has_email: !!email}, 'engagement');
-      soundOk();
-      setTimeout(closeFeedbackModal, 2400);
-    } else {
-      if(fbMsg){fbMsg.className='modal-msg show error'; fbMsg.textContent='✗ '+((res && res.message) || 'Nešto je pošlo krivo. Pokušaj ponovo ili pošalji e-mail direktno.')}
-      btn.disabled = false;
-      btn.textContent = 'Pošalji ›';
-      soundNg();
-    }
-  }).catch(function(){
-    if(fbMsg){fbMsg.className='modal-msg show error'; fbMsg.textContent='✗ Greška u mreži. Pošalji e-mail na maturirajgreske@gmail.com'}
-    btn.disabled = false;
-    btn.textContent = 'Pošalji ›';
-  });
-
-  return false;
+  return window.__mtPrijava(ev);
 }
 
 /* == LOCKED SIDEBAR LINK › OPEN MODAL == */
@@ -3340,7 +3237,7 @@ function initSidebar(){
   items.forEach(function(item){
     var code = item.getAttribute('data-code');
     var isCurrent = code === currentCode;
-    var isPublished = PUBLISHED_CHAPTERS[code] === true;
+    var isPublished = item.classList.contains('sb-d') || PUBLISHED_CHAPTERS[code] === true;
 
     /* Active state */
     if(isCurrent){
@@ -3412,7 +3309,7 @@ function detectTier(){
   /* Production: dohvati iz Supabase sessije (async, cachea rezultat) */
   /* Development: localStorage override za testing */
   var override = null;
-  try { override = localStorage.getItem('mt.user.tier'); } catch(e){}
+  override = window.__mtPlan;
   return override || 'free';
 }
 
@@ -3438,11 +3335,6 @@ function applyTier(){
   });
 }
 
-/* Pomoćno za testing iz konzole: setTier('standard') */
-function setTierLegacy(t){
-  try { localStorage.setItem('mt.user.tier', t); } catch(e){}
-  applyTier();
-}
 
 /* Init kaskada */
 if(document.readyState === 'loading'){
@@ -3931,7 +3823,7 @@ var QUIZ=[
   {q:\`Gdje je pronađena Bašćanska ploča?\`,opts:[\`U Saboru u Zagrebu\`,\`U crkvi sv. Lucije u Jurandvoru kod Baške, otok Krk\`,\`U manastiru na Hvaru\`,\`U katedrali u Splitu\`],correct:1,exp:\`Ploča je bila plutej (pregradna ploča) u benediktinskoj crkvi sv. Lucije u Jurandvoru kod Baške na otoku Krku.\`},
   {q:\`Kojim je pismom pisana Bašćanska ploča?\`,opts:[\`Latinicom\`,\`Ćirilicom\`,\`Prijelaznom glagoljicom (iz oble u uglatu)\`,\`Grčkim alfabetom\`],correct:2,exp:\`Bašćanska ploča pisana je prijelaznim tipom glagoljice — između starije oble i mlađe uglate varijante.\`},
   {q:\`Zašto se Bašćanska ploča naziva „krsnim listom hrvatske kulture”?\`,opts:[\`Jer je pronađena ispod oltara\`,\`Jer se prvi put u pisanom obliku na hrvatskom spominje „kralj hrvatski”\`,\`Jer su je potpisali hrvatski biskupi\`,\`Jer je najstariji sačuvani hrvatski pergament\`],correct:1,exp:\`U ploči se u trećem retku prvi put pisano na hrvatskom jeziku spominje sintagma „Zvonimir, kralj hrvatski”.\`},
-  {q:\`Tko je napravio glagoljicu?\`,opts:[\`Hrvatski benediktinci u 11. stoljeću\`,\`Ćiril i Metod u 9. stoljeću\`,\`Papa Stjepan V.\`,\`Kralj Tomislav\`],correct:1,exp:\`Glagoljicu su u 9. stoljeću stvorili solunska braća Ćiril i Metod za prevođenje liturgijskih tekstova na staroslavenski jezik.\`},
+  {q:\`Komu se prema najraširenijem tumačenju pripisuje sastavljanje glagoljice?\`,opts:[\`Hrvatskim benediktincima\`,\`Konstantinu Filozofu (Ćirilu)\`,\`Papi Stjepanu V.\`,\`Kralju Tomislavu\`],correct:1,exp:\`Konstantin Filozof, poznat kao Ćiril, sastavio je glagoljicu u 9. stoljeću za slavenske prijevode liturgijskih tekstova. Njegov brat Metod s njim je širio slavensku pismenost.\`},
   {q:\`Koja je najstarija hrvatska pravna knjiga?\`,opts:[\`Statut grada Zagreba\`,\`Vinodolski zakonik (1288.)\`,\`Povelja Kulina bana (1189.)\`,\`Bašćanska ploča (~1100.)\`],correct:1,exp:\`Vinodolski zakonik iz 1288. godine najstariji je hrvatski pravni kodeks. Pisan je glagoljicom i regulira život u 9 općina Vinodola.\`},
   {q:\`Tko je autor Božanstvene komedije?\`,opts:[\`Francesco Petrarca\`,\`Giovanni Boccaccio\`,\`Dante Alighieri\`,\`Geoffrey Chaucer\`],correct:2,exp:\`Dante Alighieri (1265.–1321.) napisao je Božanstvenu komediju između 1307. i 1321. godine.\`},
   {q:\`U koliko pjevanja je podijeljena Božanstvena komedija?\`,opts:[\`33\`,\`66\`,\`100\`,\`144\`],correct:2,exp:\`Božanstvena komedija ima 100 pjevanja: 34 u Paklu, 33 u Čistilištu, 33 u Raju (3 × 33 + 1 uvodno pjevanje).\`},
@@ -3945,7 +3837,7 @@ var QUIZ=[
   {q:\`Tko je njemački ekvivalent trubadura?\`,opts:[\`Skaldi\`,\`Minnesingeri\`,\`Meistersingeri\`,\`Goliardi\`],correct:1,exp:\`Minnesingeri (od „Minne” = plemenita ljubav) su njemački pjesnici kurtoazne ljubavi. Najpoznatiji je Walther von der Vogelweide.\`},
   {q:\`Koja su dva pisca poznata kao pretece renesanse u Italiji?\`,opts:[\`Dante i Vergilije\`,\`Petrarca i Boccaccio\`,\`Machiavelli i Ariosto\`,\`Shakespeare i Cervantes\`],correct:1,exp:\`Petrarca (Kanconijer) i Boccaccio (Decameron) su pretece renesanse — pišu u 14. st., ali još imaju srednjovjekovni okvir. Zajedno s Danteom čine „tre corone”.\`},
   {q:\`Što je Decameron?\`,opts:[\`Zbirka religijskih himni\`,\`Zbirka od 100 novela koje 10 mladih ljudi priča u 10 dana dok se skrivaju od kuge\`,\`Filozofski dijalog o bogu\`,\`Zbirka soneta posvećenih Lauri\`],correct:1,exp:\`Decameron (1348.–1353.) Giovannija Boccaccia — 100 novela o običnom ljudskom životu, bez religijske pouke. Otvara put renesansnom humanizmu.\`},
-  {q:\`Koja je najpoznatija ljubavna scena iz Inferna (Pakla)?\`,opts:[\`Ulisov brodolom\`,\`Paolo i Francesca u 5. krugu (požuda)\`,\`Dante susreće vlastitu dušu\`,\`Judin pad u središtu Pakla\`],correct:1,exp:\`Paolo i Francesca u 5. krugu Pakla — ljubavnici kažnjeni vječnim vjetrom zbog požude. Njihova priča je jedna od najslavnijih scena svjetske književnosti.\`},
+  {q:\`Koje ljubavnike Dante susreće u drugome krugu Pakla?\`,opts:[\`Tristana i Izoldu\`,\`Paola i Francescu\`,\`Orfeja i Euridiku\`,\`Romea i Juliju\`],correct:1,exp:\`Paola i Francescu Dante susreće u V. pjevanju Pakla. Oni su u drugome krugu, gdje duše kažnjene zbog požude nosi vječni vihor.\`},
   {q:\`Koja sintagma često otvara opis hrvatske književne povijesti?\`,opts:[\`„Od Marulića do danas”\`,\`„Od Bašćanske ploče do danas”\`,\`„Od glagoljice do latinice”\`,\`„Od Dubrovnika do Zagreba”\`],correct:1,exp:\`„Od Bašćanske ploče do danas” — tradicionalna formulacija koja označava kontinuitet hrvatske pismenosti kroz 900 godina.\`}
 ];
 var QUIZ_SHUFFLED=QUIZ.slice();
@@ -4338,7 +4230,7 @@ document.addEventListener('DOMContentLoaded',function(){
  * 
  * TODO:
  * - Tier provjera mora ići preko Supabase (auth.uid() › user_subscriptions tablica)
- * - Trenutno mock kroz localStorage 'mt.pro_mode' = 'free' | 'standard' | 'pro'
+ * - Plan dolazi iz računa (window.__mtPlan, postavlja racun.js)
  * - Dnevni limiti se moraju validirati na backendu
  * 
  * Verzija: 1.0
@@ -4510,7 +4402,6 @@ document.addEventListener('DOMContentLoaded',function(){
   // ================================================
   
   const STORAGE_KEYS = {
-    tier: 'mt.pro_mode',
     daily_usage: 'mt.daily_usage',
     weekly_usage: 'mt.weekly_usage',
   };
@@ -4525,7 +4416,7 @@ document.addEventListener('DOMContentLoaded',function(){
    */
   function getTier() {
     try {
-      const stored = localStorage.getItem(STORAGE_KEYS.tier);
+      const stored = window.__mtPlan;
       if (stored === 'pro' || stored === 'standard') return stored;
       return 'free';
     } catch (e) {
@@ -4536,33 +4427,11 @@ document.addEventListener('DOMContentLoaded',function(){
   /**
    * Postavlja tier (mock — produkcija ovo radi preko Supabase).
    */
-  function setTier(tier) {
-    if (!['free', 'standard', 'pro'].includes(tier)) {
-      console.error('[tier_helper] Invalid tier:', tier);
-      return false;
-    }
-    try {
-      if (tier === 'free') {
-        localStorage.removeItem(STORAGE_KEYS.tier);
-      } else {
-        localStorage.setItem(STORAGE_KEYS.tier, tier);
-      }
-      return true;
-    } catch (e) {
-      return false;
-    }
-  }
 
   /**
    * Toggle tier (free › standard › pro › free)
    * Koristi se u dev mode-u.
    */
-  function toggleTier() {
-    const current = getTier();
-    const next = current === 'free' ? 'standard' : (current === 'standard' ? 'pro' : 'free');
-    setTier(next);
-    return next;
-  }
 
   /**
    * Provjerava ima li korisnik feature.
@@ -4779,9 +4648,6 @@ document.addEventListener('DOMContentLoaded',function(){
         
         <div class="mt-paywall-footer">
           <a href="/pretplata" class="mt-paywall-link">Vidi sve tier opcije ›</a>
-          <span class="mt-paywall-divider">·</span>
-          <button type="button" class="mt-paywall-link mt-paywall-link-btn" onclick="MT.Tier.toggleTierDevMode()">📌 Dev: Toggle tier (trenutno: \${getTier().toUpperCase()})
-          </button>
         </div>
       </div>
     \`;
@@ -4801,20 +4667,10 @@ document.addEventListener('DOMContentLoaded',function(){
     }
   }
 
-  function subscribe(tier) {
-    // TODO: Stripe Checkout integration
-    alert(\`Info: Pretplata u izradi.\\n\\nUskoro: Stripe Checkout za \${tier === 'pro' ? 'Pro 19,99€' : 'Standard 9,99€'}/mj\\n\\n(Mock: postavljen tier na \${tier.toUpperCase()})\`);
-    setTier(tier);
-    closePaywall();
-    location.reload();
+  function subscribe() {
+    location.href = '/pretplata';
   }
 
-  function toggleTierDevMode() {
-    const next = toggleTier();
-    alert(\`Info: Dev mode — tier postavljen na: \${next.toUpperCase()}\`);
-    closePaywall();
-    location.reload();
-  }
 
   // ================================================
   // SIDEBAR TIER BADGE
@@ -4862,8 +4718,6 @@ document.addEventListener('DOMContentLoaded',function(){
   window.MT.Tier = {
     // Core
     getTier,
-    setTier,
-    toggleTier,
     getTierConfig,
     
     // Features
@@ -4880,7 +4734,6 @@ document.addEventListener('DOMContentLoaded',function(){
     showPaywall,
     closePaywall,
     subscribe,
-    toggleTierDevMode,
     
     // UI
     injectSidebarBadge,

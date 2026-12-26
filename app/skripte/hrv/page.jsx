@@ -13,7 +13,11 @@
 
 import { useState, useEffect, useRef } from 'react';
 import Link from 'next/link';
+import { katalogUrl, prviIspit, izborEseja, lektira, simulatorUrl } from '../data/hrv-components/hrvKatalog';
+import { esejDjela2027 } from '../data/hrv-components/esejDjela2027';
 import { useRouter } from 'next/navigation';
+import { useAuth } from '@/lib/hooks/useAuth';
+import { skriptaPlan } from '@/app/skripte/data/hrv-components/racun';
 import { CHAPTER_LIST } from '@/app/skripte/data/hrv-components/chapters';
 
 const GROUPS = [
@@ -22,9 +26,15 @@ const GROUPS = [
   { id: 'stilistika', title: 'Stilistika i versifikacija', subtitle: 'Tropi · figure · vrste stiha · strofa', range: [17, 18], eye: 'III' },
   { id: 'jezik', title: 'Jezikoslovlje', subtitle: 'Fonetika · morfologija · sintaksa · leksikologija', range: [19, 24], eye: 'IV' },
   { id: 'pisanje', title: 'Pravopis i pisanje', subtitle: 'Pravopis · interpunkcija · školski esej · sažetak', range: [25, 28], eye: 'V' },
+  { id: 'citanje', title: 'Djela i čitanje s razumijevanjem', subtitle: 'Matoš · Šimić · čitanje s dokazima', range: [29, 32], eye: 'VI' },
 ];
 
 const CHAPTER_META = {
+  h29:{"short": "Matoš · tri novele", "sub": "Camao, Cvijet sa raskršća i Kip domovine leta 188*"},
+  h30:{"short": "Šimić · izbor iz poezije", "sub": "Slobodni stih, motivi i pjesničke slike"},
+  h31:{"short": "Čitanje neknjiževnih tekstova", "sub": "Tablice, usporedba izvora i vjerodostojnost"},
+  h32:{"short": "Nepoznati književni ulomak", "sub": "Pripovjedač, motivi i zaključivanje"},
+
   h01:{short:'Antika',sub:'Homer · Sofoklo · Biblija · Vergilije'},
   h02:{short:'Srednji vijek',sub:'Bašćanska ploča · glagoljica'},
   h03:{short:'Renesansa',sub:'Petrarca · Shakespeare · Cervantes'},
@@ -36,7 +46,7 @@ const CHAPTER_META = {
   h09:{short:'Egzistencijalizam',sub:'Camus · Sartre · Beckett'},
   h10:{short:'Postmoderna',sub:'Eco · Borges · Pavličić'},
   h11:{short:'Stari hrv. pisci',sub:'Marulić · Hektorović · Lucić · Držić'},
-  h12:{short:'Marulić · Judita',sub:'prva hrvatska tiskana knjiga'},
+  h12:{short:'Marulić · Judita',sub:'hrvatski renesansni ep'},
   h13:{short:'Gundulić · Dubravka',sub:'pastoralna alegorija slobode'},
   h14:{short:'Mažuranić · Smail-aga',sub:'romantizam i deseterac'},
   h15:{short:'Šenoa · Prijan Lovro',sub:'realistička novela'},
@@ -51,36 +61,58 @@ const CHAPTER_META = {
   h24:{short:'Hrvatska narječja',sub:'štokavsko · čakavsko · kajkavsko'},
   h25:{short:'Pravopis',sub:'veliko/malo slovo · č/ć · ije/je'},
   h26:{short:'Interpunkcija',sub:'zarez · navodnici · crtica · točka'},
-  h27:{short:'Školski esej',sub:'interpretativni · raspravljački · usporedni'},
-  h28:{short:'Sažetak',sub:'4 koraka · struktura · primjeri'},
+  h27:{short:'Školski esej',sub:'interpretacijski esej · najmanje 440 riječi · 160 min'},
+  h28:{short:'Sažetak',sub:'200–250 riječi · 80 min · primjeri'},
 };
 
-const RECENT_ACTIVITY_FREE = [
-  { name: 'Marko T.', city: 'Zagreb', action: 'upisao Pro', time: 'prije 4 min' },
-  { name: 'Lana K.', city: 'Split', action: 'završila H12 · Judita', time: 'prije 7 min' },
-  { name: 'Ivan P.', city: 'Osijek', action: 'upisao Standard', time: 'prije 12 min' },
-  { name: 'Petra B.', city: 'Rijeka', action: 'AI feedback na esej', time: 'prije 18 min' },
-  { name: 'Filip M.', city: 'Zadar', action: 'završio H28 · Sažetak', time: 'prije 24 min' },
-  { name: 'Sara N.', city: 'Pula', action: 'upisala Pro', time: 'prije 31 min' },
-];
-
-const RECENT_ACTIVITY_STANDARD = [
-  { name: 'Marko T.', city: 'Zagreb', action: 'upgrade na Pro', time: 'prije 4 min' },
-  { name: 'Ana V.', city: 'Šibenik', action: 'upisala Pro · prijemni', time: 'prije 9 min' },
-  { name: 'Ivan P.', city: 'Osijek', action: 'AI feedback na esej', time: 'prije 14 min' },
-  { name: 'Sara N.', city: 'Pula', action: 'upgrade na Pro', time: 'prije 22 min' },
-  { name: 'Tina R.', city: 'Karlovac', action: 'položila pripremni test', time: 'prije 28 min' },
-];
-
-const RECENT_ACTIVITY_PRO = [
-  { name: 'Marko T.', city: 'Zagreb', action: 'završio Discere · MAT A', time: 'prije 4 min' },
-  { name: 'Sara N.', city: 'Pula', action: 'završila H28 · Sažetak', time: 'prije 11 min' },
-  { name: 'Filip M.', city: 'Zadar', action: 'AI Profesor · 47 poruka danas', time: 'prije 15 min' },
-  { name: 'Lana K.', city: 'Split', action: 'završila prijemni za PMF', time: 'prije 23 min' },
-];
+function PripremaEseja() {
+  return (
+    <section aria-labelledby="izbor-eseja" className="hrv-izbor">
+      <style>{`
+        .hrv-izbor { margin: 0 0 36px; color: var(--t1); font-family: var(--serif); }
+        .hrv-izbor h2 { font: 700 24px var(--display); margin: 0 0 8px; }
+        .hrv-izbor p,.hrv-izbor li { color:var(--t2); line-height:1.6; margin:8px 0; }
+        .hrv-izbor a { color:var(--gold); text-underline-offset:3px; }
+        .hrv-izbor details { border-bottom:1px solid var(--bd-go, #89704466); }
+        .hrv-izbor summary { cursor:pointer; padding:14px 0; display:flex; gap:12px; align-items:center; }
+        .hrv-izbor summary::-webkit-details-marker { display:none; }
+        .hrv-izbor summary::after { content:'+'; color:var(--gold); margin-left:auto; font-size:22px; }
+        .hrv-izbor details[open] > summary::after { content:'−'; }
+        .hrv-izbor summary:hover,.hrv-izbor summary:focus-visible { color:var(--gold); }
+        .hrv-izbor small { color:var(--t3); font:12px var(--mono); display:block; margin-bottom:4px; }
+        .hrv-izbor ol { padding-left:22px; }
+        .hrv-izbor .hrv-odgovor { padding:0 12px 16px 0; }
+        .hrv-izbor .hrv-izvori { display:flex; flex-wrap:wrap; gap:14px; margin-top:16px; }
+      `}</style>
+      <h2 id="izbor-eseja">Šest izbora za školski esej 2026./2027.</h2>
+      <p>Test i sažetak pišeš 16. lipnja, a esej 17. lipnja 2027. Za esej imaš 160 minuta i trebaš napisati najmanje 440 riječi.</p>
+      <p>Odaberi djelo i odgovori na pitanje jednom rečenicom. Zatim provjeri kako bi mogao potkrijepiti svoju tvrdnju.</p>
+      {esejDjela2027.map(({ autor, djelo, pitanje, argumenti, zamka }, i) => (
+        <details key={autor}>
+          <summary><span><small>{autor}</small><strong>{djelo}</strong></span></summary>
+          <div className="hrv-odgovor">
+            <strong>{pitanje}</strong>
+            <details>
+              <summary>Dva moguća argumenta</summary>
+              <ol>{argumenti.map(a => <li key={a}>{a}</li>)}</ol>
+              <p><strong>Pripazi.</strong> {zamka}</p>
+            </details>
+            <div className="hrv-izvori">
+              <Link href={simulatorUrl(lektira[izborEseja[i]])} prefetch={false}>Vježbaj u simulatoru →</Link>
+            </div>
+          </div>
+        </details>
+      ))}
+      <div className="hrv-izvori">
+        <Link href="/skripte/hrv/h27">Otvori pisanje eseja →</Link>
+        <a href={katalogUrl + '#page=22'} target="_blank" rel="noopener noreferrer">NCVVO · popis djela</a>
+      </div>
+    </section>
+  );
+}
 
 function calcDaysToMatura() {
-  const target = new Date('2026-06-08');
+  const target = new Date(prviIspit);
   const now = new Date();
   return Math.max(0, Math.ceil((target - now) / 86400000));
 }
@@ -434,16 +466,13 @@ function ExitIntentModal({ open, onClose, tier }) {
 export default function HrvatskiIndexPage() {
   const router = useRouter();
   const [hovered, setHovered] = useState(null);
-  const [liveCount, setLiveCount] = useState(1247);
-  const [activityIdx, setActivityIdx] = useState(0);
   const [streak, setStreak] = useState(0);
   const [days, setDays] = useState(120);
-  const [tier, setTier] = useState('free'); // 'free' | 'standard' | 'pro'
   const [proVariant, setProVariant] = useState('A'); // A/B test
+  const { userTier, planResolved, planError } = useAuth();
+  const tier = skriptaPlan(planResolved && !planError ? userTier : 'free'); // 'free' | 'standard' | 'pro'
   const [exitOpen, setExitOpen] = useState(false);
-  const [devMode, setDevMode] = useState(false);
   const [showBtt, setShowBtt] = useState(false);
-  const footerClicks = useRef(0);
   const sessionStart = useRef(Date.now());
   const exitArmed = useRef(false);
 
@@ -463,15 +492,11 @@ export default function HrvatskiIndexPage() {
     return () => clearTimeout(t);
   }, []); // eslint-disable-line react-hooks/exhaustive-deps
 
-  // Init: tier + A/B + matura countdown + streak
+  // Init: A/B + matura countdown + streak
   useEffect(() => {
     setDays(calcDaysToMatura());
 
     try {
-      // Tier detection
-      const t = localStorage.getItem('mt.tier') || 'free';
-      setTier(t);
-
       // A/B variant — sticky
       let v = localStorage.getItem('mt.hrv.proVariant');
       if (!v) {
@@ -498,22 +523,6 @@ export default function HrvatskiIndexPage() {
       }
       setStreak(s);
     } catch (e) {}
-  }, []);
-
-  // Live counter
-  useEffect(() => {
-    const t = setInterval(() => {
-      setLiveCount((n) => Math.max(800, n + Math.floor(Math.random() * 5) - 2));
-    }, 8000);
-    return () => clearInterval(t);
-  }, []);
-
-  // Activity rotation
-  useEffect(() => {
-    const t = setInterval(() => {
-      setActivityIdx((i) => i + 1);
-    }, 5000);
-    return () => clearInterval(t);
   }, []);
 
   // Exit-intent: arm after 30s
@@ -554,26 +563,6 @@ export default function HrvatskiIndexPage() {
     return () => window.removeEventListener('scroll', onScroll);
   }, []);
 
-  // Dev mode (5× click na footer)
-  const handleFooterClick = () => {
-    footerClicks.current += 1;
-    if (footerClicks.current >= 5) {
-      setDevMode(true);
-      footerClicks.current = 0;
-    }
-  };
-
-  const setTierAndStore = (t) => {
-    try { localStorage.setItem('mt.tier', t); } catch (e) {}
-    setTier(t);
-  };
-
-  // Pick activity feed po tier-u
-  const activityList = tier === 'pro' ? RECENT_ACTIVITY_PRO
-    : tier === 'standard' ? RECENT_ACTIVITY_STANDARD
-    : RECENT_ACTIVITY_FREE;
-  const activity = activityList[activityIdx % activityList.length];
-
   const matIntensity = days <= 30 ? 'crit' : days <= 60 ? 'warn' : 'ok';
 
   return (
@@ -606,9 +595,6 @@ export default function HrvatskiIndexPage() {
         @keyframes hrv-up {from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}
         @keyframes hrv-fade {from{opacity:0}to{opacity:1}}
         @keyframes hrv-shimmer {0%{background-position:0% 50%}50%{background-position:100% 50%}100%{background-position:0% 50%}}
-        @keyframes pulse-dot {0%,100%{opacity:1;transform:scale(1)}50%{opacity:.4;transform:scale(.85)}}
-        @keyframes pulse-ring {0%{transform:scale(.95);opacity:.7}100%{transform:scale(1.6);opacity:0}}
-        @keyframes slide-in {from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
         @keyframes flame-flicker {0%,100%{transform:scale(1) rotate(-2deg);filter:brightness(1)}25%{transform:scale(1.05) rotate(2deg);filter:brightness(1.15)}50%{transform:scale(.97) rotate(-1deg);filter:brightness(.95)}75%{transform:scale(1.03) rotate(1deg);filter:brightness(1.1)}}
         @keyframes pro-glow {0%,100%{box-shadow:0 0 0 1px rgba(232,201,122,.18),0 12px 40px rgba(232,201,122,.06)}50%{box-shadow:0 0 0 1px rgba(232,201,122,.32),0 16px 60px rgba(232,201,122,.14),0 0 80px rgba(220,50,47,.06)}}
         @keyframes pro-glow-green {0%,100%{box-shadow:0 0 0 1px rgba(107,148,100,.2),0 12px 40px rgba(107,148,100,.06)}50%{box-shadow:0 0 0 1px rgba(107,148,100,.35),0 16px 60px rgba(107,148,100,.14)}}
@@ -664,9 +650,6 @@ export default function HrvatskiIndexPage() {
           margin-bottom: 10px; display: flex; align-items: center; gap: 6px;
         }
 
-        .live-pulse { position: relative; display: inline-flex; width: 8px; height: 8px; }
-        .live-pulse-dot { width: 8px; height: 8px; border-radius: 50%; background: #6B9464; animation: pulse-dot 1.6s ease-in-out infinite; }
-        .live-pulse-ring { position: absolute; inset: 0; border-radius: 50%; border: 1.5px solid #6B9464; animation: pulse-ring 1.6s ease-out infinite; }
 
         .pro-card {
           background: linear-gradient(160deg, rgba(232,201,122,.05), rgba(220,50,47,.03));
@@ -791,7 +774,7 @@ export default function HrvatskiIndexPage() {
                 backgroundClip: 'text',
                 animation: 'hrv-shimmer 8s ease-in-out infinite',
                 display: 'inline-block',
-              }}>28 poglavlja</span>
+              }}>32 poglavlja</span>
             </h1>
 
             <p style={{
@@ -807,11 +790,13 @@ export default function HrvatskiIndexPage() {
               display: 'flex', gap: 8, flexWrap: 'wrap',
               position: 'relative', zIndex: 1,
             }}>
-              <span className="hchip br">⏱ ~14h ukupno</span>
+              <span className="hchip br">198 zadataka za vježbu</span>
               <span className="hchip go">📜 Književnost · jezik · pisanje</span>
-              <span className="hchip pa">★ 28 poglavlja</span>
+              <span className="hchip pa">★ 32 poglavlja</span>
             </div>
           </div>
+
+          <PripremaEseja />
 
           {/* GROUPS */}
           {GROUPS.map((group, gi) => {
@@ -848,8 +833,8 @@ export default function HrvatskiIndexPage() {
                     const meta = CHAPTER_META[c.slug] || { short: c.title, sub: '' };
                     const isHov = hovered === c.slug;
                     return (
+                      <div key={c.slug} style={{display:'grid', gap:6}}>
                       <Link
-                        key={c.slug}
                         href={`/skripte/hrv/${c.slug}`}
                         className="hrv-card"
                         onMouseEnter={() => { setHovered(c.slug); router.prefetch(`/skripte/hrv/${c.slug}`); }}
@@ -894,6 +879,8 @@ export default function HrvatskiIndexPage() {
                           }}>→</span>
                         </div>
                       </Link>
+                      {c.number <= 28 && <Link prefetch={false} style={{color:'var(--gold)',fontSize:15,padding:'6px 10px'}} href={'/skripte/hrv/'+c.slug+'/vjezbe'}>Vježbe s rješenjima →</Link>}
+                      </div>
                     );
                   })}
                 </div>
@@ -968,9 +955,8 @@ export default function HrvatskiIndexPage() {
             </div>
           )}
 
-          {/* CLOSING — clickable for dev mode */}
+          {/* CLOSING */}
           <div
-            onClick={handleFooterClick}
             style={{
               marginTop: 56, paddingTop: 32, textAlign: 'center',
               animation: 'hrv-up .6s cubic-bezier(.16,1,.3,1) .8s both',
@@ -1034,33 +1020,11 @@ export default function HrvatskiIndexPage() {
                   <div style={{
                     fontFamily: 'var(--serif)', fontSize: 11, fontStyle: 'italic',
                     color: 'var(--t3)', marginTop: 2,
-                  }}>aktivno do 30.6.2026.</div>
+                  }}>Aktivna pretplata</div>
                 </div>
               </div>
             </div>
           )}
-
-          {/* 1. LIVE COUNTER */}
-          <div className="sb-block" style={{ animation: 'hrv-up .6s cubic-bezier(.16,1,.3,1) .2s both' }}>
-            <div style={{ display: 'flex', alignItems: 'center', gap: 8, marginBottom: 6 }}>
-              <span className="live-pulse">
-                <span className="live-pulse-ring" />
-                <span className="live-pulse-dot" />
-              </span>
-              <span style={{
-                fontFamily: 'var(--mono)', fontSize: 9, fontWeight: 700,
-                color: 'var(--green)', letterSpacing: 2, textTransform: 'uppercase',
-              }}>UŽIVO</span>
-            </div>
-            <div style={{
-              fontFamily: 'var(--display)', fontSize: 28, fontWeight: 700,
-              color: 'var(--t1)', lineHeight: 1, marginBottom: 4,
-            }}>{liveCount.toLocaleString('hr')}</div>
-            <div style={{
-              fontFamily: 'var(--serif)', fontSize: 13, fontStyle: 'italic',
-              color: 'var(--t2)', lineHeight: 1.4,
-            }}>učenika upravo uči hrvatski</div>
-          </div>
 
           {/* 2. COUNTDOWN */}
           <div className="sb-block" style={{
@@ -1368,59 +1332,6 @@ export default function HrvatskiIndexPage() {
             </Link>
           )}
 
-          {/* PRO → AI usage tracker (retention) */}
-          {tier === 'pro' && (
-            <div className="sb-block" style={{ animation: 'hrv-up .6s cubic-bezier(.16,1,.3,1) .4s both' }}>
-              <div className="sb-eye" style={{ color: 'var(--parchment)' }}>
-                ⚡ AI Profesor danas
-              </div>
-              <div style={{ display: 'flex', alignItems: 'baseline', gap: 6, marginBottom: 8 }}>
-                <span style={{
-                  fontFamily: 'var(--display)', fontSize: 22, fontWeight: 700,
-                  color: 'var(--t1)', lineHeight: 1,
-                }}>47</span>
-                <span style={{
-                  fontFamily: 'var(--serif)', fontSize: 12, color: 'var(--t3)',
-                  fontStyle: 'italic',
-                }}>od 200 poruka</span>
-              </div>
-              <div style={{
-                height: 4, background: 'var(--sur)', borderRadius: 2, overflow: 'hidden',
-                marginBottom: 8,
-              }}>
-                <div style={{
-                  height: '100%', width: '23.5%',
-                  background: 'linear-gradient(90deg, var(--gold), var(--parchment))',
-                }} />
-              </div>
-              <div style={{
-                fontFamily: 'var(--serif)', fontSize: 12, fontStyle: 'italic',
-                color: 'var(--t3)', lineHeight: 1.45,
-              }}>Resetira se u ponoć.</div>
-            </div>
-          )}
-
-          {/* 6. ACTIVITY FEED */}
-          <div className="sb-block" style={{ animation: 'hrv-up .6s cubic-bezier(.16,1,.3,1) .45s both' }}>
-            <div className="sb-eye" style={{ color: 'var(--parchment)' }}>✦ Trenutno</div>
-            <div key={activityIdx} style={{ animation: 'slide-in .4s ease both' }}>
-              <div style={{
-                fontFamily: 'var(--display)', fontSize: 13, fontWeight: 600,
-                color: 'var(--t1)', marginBottom: 4,
-              }}>
-                {activity.name} <span style={{ color: 'var(--t3)', fontWeight: 400 }}>· {activity.city}</span>
-              </div>
-              <div style={{
-                fontFamily: 'var(--serif)', fontSize: 13, fontStyle: 'italic',
-                color: 'var(--gold)', marginBottom: 6, lineHeight: 1.4,
-              }}>{activity.action}</div>
-              <div style={{
-                fontFamily: 'var(--mono)', fontSize: 9,
-                color: 'var(--t3)', letterSpacing: 1,
-              }}>{activity.time.toUpperCase()}</div>
-            </div>
-          </div>
-
           {/* 7. AUTHORITY */}
           <div className="sb-block" style={{
             background: 'linear-gradient(160deg, rgba(107,148,100,.04), var(--card))',
@@ -1483,100 +1394,8 @@ export default function HrvatskiIndexPage() {
             </Link>
           )}
 
-          {/* PRO → user rank (vrijednost koju zaslužuju) */}
-          {tier === 'pro' && (
-            <div className="sb-block" style={{
-              background: 'linear-gradient(160deg, rgba(232,201,122,.04), var(--card))',
-              borderColor: 'var(--bd-go)',
-              animation: 'hrv-up .6s cubic-bezier(.16,1,.3,1) .55s both',
-            }}>
-              <div className="sb-eye" style={{ color: 'var(--gold)' }}>★ Tvoj rang</div>
-              <div style={{ display: 'flex', alignItems: 'baseline', gap: 4, marginBottom: 6 }}>
-                <span style={{
-                  fontFamily: 'var(--display)', fontSize: 22, fontWeight: 700,
-                  color: 'var(--gold)', lineHeight: 1,
-                }}>#487</span>
-                <span style={{
-                  fontFamily: 'var(--serif)', fontSize: 12, color: 'var(--t3)',
-                  fontStyle: 'italic',
-                }}>od 12.847</span>
-              </div>
-              <div style={{
-                fontFamily: 'var(--serif)', fontSize: 12, fontStyle: 'italic',
-                color: 'var(--t2)', lineHeight: 1.5,
-              }}>
-                Top 4% učenika. Više od 96% Pro korisnika. Nastavi.
-              </div>
-            </div>
-          )}
         </aside>
       </div>
-
-      {/* DEV MODE OVERLAY */}
-      {devMode && (
-        <div style={{
-          position: 'fixed', bottom: 20, right: 20, zIndex: 9998,
-          padding: '14px 18px',
-          background: 'var(--card)',
-          border: '1px solid var(--bdl)',
-          borderRadius: 12,
-          boxShadow: '0 8px 30px rgba(0,0,0,.5)',
-          animation: 'hrv-up .3s ease both',
-        }}>
-          <div style={{
-            fontFamily: 'var(--mono)', fontSize: 9, fontWeight: 700,
-            color: 'var(--bronze)', letterSpacing: 2, textTransform: 'uppercase',
-            marginBottom: 8,
-          }}>DEV · TIER PICKER</div>
-          <div style={{ display: 'flex', gap: 6 }}>
-            {['free', 'standard', 'pro'].map((t) => (
-              <button
-                key={t}
-                onClick={() => setTierAndStore(t)}
-                style={{
-                  padding: '6px 12px',
-                  background: tier === t ? 'var(--bronze)' : 'var(--sur)',
-                  border: '1px solid ' + (tier === t ? 'var(--bronze)' : 'var(--bd)'),
-                  borderRadius: 6,
-                  color: tier === t ? 'var(--t1)' : 'var(--t2)',
-                  fontFamily: 'var(--mono)', fontSize: 10, fontWeight: 700,
-                  letterSpacing: 1, textTransform: 'uppercase', cursor: 'pointer',
-                }}
-              >{t}</button>
-            ))}
-          </div>
-          <div style={{
-            marginTop: 8, paddingTop: 8, borderTop: '1px solid var(--bd)',
-            fontFamily: 'var(--mono)', fontSize: 10, color: 'var(--t3)',
-          }}>A/B variant: <strong style={{ color: 'var(--gold)' }}>{proVariant}</strong></div>
-          <button
-            onClick={() => {
-              try {
-                sessionStorage.removeItem('mt.hrv.exitShown');
-                exitArmed.current = true;
-              } catch (e) {}
-              setExitOpen(true);
-            }}
-            style={{
-              marginTop: 8, padding: '6px 12px',
-              background: 'var(--sur)', border: '1px solid var(--bd)',
-              borderRadius: 6, color: 'var(--t2)',
-              fontFamily: 'var(--mono)', fontSize: 10, fontWeight: 700,
-              letterSpacing: 1, textTransform: 'uppercase', cursor: 'pointer',
-              width: '100%',
-            }}
-          >Test exit modal</button>
-          <button
-            onClick={() => setDevMode(false)}
-            style={{
-              marginTop: 6, padding: '4px 10px',
-              background: 'transparent', border: 'none',
-              color: 'var(--t3)', fontFamily: 'var(--mono)', fontSize: 9,
-              cursor: 'pointer', width: '100%',
-            }}
-          >zatvori</button>
-        </div>
-      )}
 
       {/* Back to top — fiksni crveni gumb */}
       {showBtt && (

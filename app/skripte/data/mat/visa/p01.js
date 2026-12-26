@@ -1,3 +1,5 @@
+import { napredakKviza } from './napredak'
+
 /**
  * Maturiraj.hr — Matematika A razina
  * Poglavlje: P01 — Skupovi, Brojevi, Apsolutna Vrijednost
@@ -713,7 +715,7 @@ const _bodyHTML = `<div class="shell">
 <!-- ── SIDEBAR ── -->
 <nav class="sidebar" id="sidebar">
   <div class="sb-brand"><div class="sb-logo"><svg viewBox="0 0 14 14" fill="none"><path d="M2 7h10M7 2l5 5-5 5" stroke="#060910" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div><div class="sb-name">Maturiraj.hr</div><div class="sb-sub">MAT A razina</div></div></div>
-  <div class="sb-prog-wrap"><div class="sb-prog-label"><span>napredak</span><span id="prog-pct">0%</span></div><div class="sb-prog-track"><div class="sb-prog-bar" id="prog-bar" style="width:0%"></div></div></div>
+  <div class="sb-prog-wrap"><div class="sb-prog-label"><span>Svladano u kvizu</span><span id="prog-pct">0%</span></div><div class="sb-prog-track"><div class="sb-prog-bar" id="prog-bar" style="width:0%"></div></div></div>
   <button class="sb-item" onclick="backToList()" style="padding:7px 14px;border:none;border-bottom:1px solid var(--bd);font-size:11px;color:var(--t3);font-family:var(--mono);letter-spacing:.3px;background:transparent;cursor:pointer;width:100%;text-align:left">← Sva poglavlja</button>
   <div class="sb-lbl">// Uvod</div>
   <button class="sb-item" onclick="navigateChapter('p00a')" style="background:transparent;border:none;cursor:pointer;text-align:left;width:100%"><span class="sb-dot"></span>00A · Kako koristiti skripte</button>
@@ -739,7 +741,7 @@ const _bodyHTML = `<div class="shell">
   <div class="sb-lbl">// Kalkulus</div>
   <button class="sb-item" onclick="navigateChapter('p16')" style="background:transparent;border:none;cursor:pointer;text-align:left;width:100%"><span class="sb-dot"></span>16 · Granice</button>
   <button class="sb-item" onclick="navigateChapter('p17')" style="background:transparent;border:none;cursor:pointer;text-align:left;width:100%"><span class="sb-dot"></span>17 · Derivacije</button>
-  <button class="sb-item" onclick="navigateChapter('p18')" style="background:transparent;border:none;cursor:pointer;text-align:left;width:100%"><span class="sb-dot"></span>18 · Integrali</button>
+  <button class="sb-item" onclick="navigateChapter('p18')" style="background:transparent;border:none;cursor:pointer;text-align:left;width:100%"><span class="sb-dot"></span>18 · Integrali (dodatno)</button>
   <button class="sb-item" onclick="navigateChapter('p19')" style="background:transparent;border:none;cursor:pointer;text-align:left;width:100%"><span class="sb-dot"></span>19 · Složeni maturalni zadaci</button>
   <button class="sb-item" onclick="navigateChapter('p20')" style="background:transparent;border:none;cursor:pointer;text-align:left;width:100%"><span class="sb-dot"></span>20 · Završna sistematizacija</button>
   <div class="sb-lbl">// Bonus</div>
@@ -1564,30 +1566,30 @@ const _bodyHTML = `<div class="shell">
   </div>
 
 
-<div class="ncvvo-real"><div class="ncvvo-real-hd">📊 stvarni NCVVO zadaci — gdje učenici gube bodove</div><div class="ncvvo-real-body">
+<div class="ncvvo-real"><div class="ncvvo-real-hd">📊 Provjeri postupak i otkrij pogrešku</div><div class="ncvvo-real-body">
   <div class="ncvvo-real-item">
-    <div class="ncvvo-real-meta"><span class="ncvvo-real-year">A razina · tipično</span>Skupovi brojeva · ~45% netočnih<span class="ncvvo-live-stat neutral" id="nlive-br">skupovi br.</span></div>
+    <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Vježba</span>Skupovi brojeva<span class="ncvvo-live-stat neutral" id="nlive-br">skupovi br.</span></div>
     <div class="ncvvo-real-q">U koji najuži skup pripada broj √49 − 5?</div>
     <div class="ncvvo-real-stat">Najčešća greška: <strong>ne izračunaju √49=7 pa kažu 𝕀 jer vide korijen</strong></div>
     <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
     <div class="ncvvo-real-ans">√49=7. 7−5=2. Broj 2 ∈ ℕ. Najuži skup: <strong>ℕ (prirodni)</strong></div>
   </div>
   <div class="ncvvo-real-item">
-    <div class="ncvvo-real-meta"><span class="ncvvo-real-year">A razina · tipično</span>Apsolutna vrijednost · ~50% netočnih<span class="ncvvo-live-stat neutral" id="nlive-av">aps. vrijednost</span></div>
+    <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Vježba</span>Apsolutna vrijednost<span class="ncvvo-live-stat neutral" id="nlive-av">aps. vrijednost</span></div>
     <div class="ncvvo-real-q">Rijesi jednadžbu: |x + 3| = 5</div>
     <div class="ncvvo-real-stat">Najčešća greška: <strong>nalaze samo jedno rješenje (x=2), zaboravljaju x=−8</strong></div>
     <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
     <div class="ncvvo-real-ans">x+3=5 → x=2 · x+3=−5 → x=−8. Rješenja: <strong>x=2 ili x=−8</strong></div>
   </div>
   <div class="ncvvo-real-item">
-    <div class="ncvvo-real-meta"><span class="ncvvo-real-year">A razina · tipično</span>Intervali · ~40% netočnih<span class="ncvvo-live-stat neutral" id="nlive-int">intervali</span></div>
+    <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Vježba</span>Intervali<span class="ncvvo-live-stat neutral" id="nlive-int">intervali</span></div>
     <div class="ncvvo-real-q">Zapiši skup rješenja nejednakosti |2x − 1| ≤ 5 kao interval.</div>
     <div class="ncvvo-real-stat">Najčešća greška: <strong>krivo postavljaju dvostruku nejednakost ili grube zagrade</strong></div>
     <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
     <div class="ncvvo-real-ans">−5≤2x−1≤5 → −4≤2x≤6 → −2≤x≤3. Rješenje: <strong>⟨−2, 3⟩</strong></div>
   </div>
   <div class="ncvvo-real-item">
-    <div class="ncvvo-real-meta"><span class="ncvvo-real-year">A razina · tipično</span>Skupovi — operacije · ~35% netočnih<span class="ncvvo-live-stat neutral" id="nlive-sk">skupovi</span></div>
+    <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Vježba</span>Skupovi — operacije<span class="ncvvo-live-stat neutral" id="nlive-sk">skupovi</span></div>
     <div class="ncvvo-real-q">A={1,2,3,4,5}, B={2,4,6}. Koliko elemenata ima (A∪B) \\ (A∩B)?</div>
     <div class="ncvvo-real-stat">Najčešća greška: <strong>ne izračunaju presjek i uniju prije razlike</strong></div>
     <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
@@ -1667,7 +1669,7 @@ const _bodyHTML = `<div class="shell">
       <div class="exam-mode-opt" onclick="setExamMode('timed',this)">
         <div class="em-icon">⏱</div>
         <div class="em-name">Ispitni</div>
-        <div class="em-desc">90 sek po pitanju · kao NCVVO</div>
+        <div class="em-desc">Vježba s ograničenjem od 90 s po pitanju</div>
       </div>
       <div class="exam-mode-opt" onclick="setExamMode('blitz',this)">
         <div class="em-icon">⚡</div>
@@ -1735,7 +1737,7 @@ const _bodyHTML = `<div class="shell">
     <div>
       <div class="cta-e">discere archive</div>
       <div class="cta-t">Vježbaj sa stvarnim zadacima mature</div>
-      <div class="cta-s">Svi NCVVO zadaci 2010.–2026. uz detaljna objašnjenja.</div>
+      <div class="cta-s">Odaberi dostupan rok i provjeri što možeš riješiti samostalno.</div>
     </div>
     <a href="https://maturiraj.hr" class="cta-btn">Otvori Discere →</a>
   </div>
@@ -1830,14 +1832,9 @@ function closeSidebar(){
 }
 
 /* ── TABS + PROGRESS ── */
-var tabProgress=[6,45,85];
 function sw(i){
   document.querySelectorAll('.tab').forEach(function(t,j){t.classList.toggle('on',j===i)});
   document.querySelectorAll('.layer').forEach(function(l,j){l.classList.toggle('on',j===i)});
-  var p=tabProgress[i];
-  document.getElementById('prog-bar').style.width=p+'%';
-  document.getElementById('prog-pct').textContent=p+'%';
-  try{localStorage.setItem('maturiraj_p01_prog',p);}catch(e){}
   try{sessionStorage.setItem('p01_tab',i);}catch(e){}
 }
 
@@ -2168,7 +2165,7 @@ var E={
 };
 function qa(el,qid,ok){
   if(answered[qid]!==undefined)return;
-  answered[qid]=ok;if(ok)correct++;
+  answered[qid]=ok;if(ok)svladanoUKvizu(qid);if(ok)correct++;
   el.closest('.qb-opts').querySelectorAll('.qo').forEach(function(o){o.classList.add('dis')});
   el.classList.add(ok?'correct':'wrong');
   var e=document.getElementById(qid+'e');
@@ -2184,7 +2181,6 @@ function qa(el,qid,ok){
       correct>=7?'Vrati se u Uči tab i prođi sporije kroz primjere.':
       'Prođi polako kroz sve step-by-step primjere u Uči tabu.';
     s.classList.add('show');
-    tabProgress[2]=Math.round(70+correct/total*30);
   }
 }
 
@@ -2403,8 +2399,7 @@ function retryIcp(icpId){
 
 function showAns(btn){var ans=btn.nextElementSibling;ans.classList.add('show');btn.style.display='none';}
 
-/* ── RESTORE PROGRESS (localStorage) ── */
-(function(){try{var saved=localStorage.getItem('maturiraj_p01_prog');if(saved!==null){var pct=parseInt(saved);if(pct>0){var bar=document.getElementById('prog-bar');var lbl=document.getElementById('prog-pct');if(bar)bar.style.width=pct+'%';if(lbl)lbl.textContent=pct+'%';}}}catch(e){}})();
+${napredakKviza('p01')}
 /* ── RESTORE TAB (mora biti na kraju) ── */
 (function(){try{var s=sessionStorage.getItem('p01_tab');if(s!==null){var i=parseInt(s);if(i>=0&&i<=2)sw(i);}}catch(e){}})();
 

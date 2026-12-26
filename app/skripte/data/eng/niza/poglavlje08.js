@@ -1,7 +1,9 @@
 // Maturiraj.hr — Engleski niža razina · Poglavlje 8
 // Auto-generated JS modul — sadržaj identičan originalnom HTML fajlu
 "use client";
-import { useEffect, useRef } from "react";
+import { createElement, useEffect, useRef } from "react";
+import { pokreniSkriptu } from "../pokreniSkriptu";
+import { N_TVORBA, VJEZBE_JS } from "../ispitneVjezbe";
 
 export default function ENG_NIZA_CH08({ onBack, onNext, onPrev, onNavigate }) {
   const navRef = useRef(null);
@@ -16,10 +18,7 @@ export default function ENG_NIZA_CH08({ onBack, onNext, onPrev, onNavigate }) {
       document.head.appendChild(s);
     }
 
-    const scriptEl = document.createElement("script");
-    scriptEl.id = "skripta-ch08-js";
-    scriptEl.textContent = CH08_JS;
-    document.body.appendChild(scriptEl);
+    const zaustavi = pokreniSkriptu("skripta-ch08-js", CH08_JS);
 
     function navInterceptor(e) {
       const el = e.target.closest('a[href], [onclick]');
@@ -49,17 +48,15 @@ export default function ENG_NIZA_CH08({ onBack, onNext, onPrev, onNavigate }) {
 
     return () => {
       document.removeEventListener('click', navInterceptor, true);
-      const el = document.getElementById("skripta-ch08-js");
-      if (el) el.remove();
+      zaustavi();
+      document.getElementById(styleId)?.remove();
     };
   }, []);
 
-  return (
-    <div
-      className="skripta-ch08-root"
-      dangerouslySetInnerHTML={{ __html: CH08_BODY }}
-    />
-  );
+  return createElement("div", {
+    className: "skripta-ch08-root",
+    dangerouslySetInnerHTML: { __html: CH08_BODY },
+  });
 }
 
 /* ─── CONTENT ─────────────────────────────────────────────── */
@@ -965,13 +962,13 @@ const CH08_BODY = `<div class="shell">
   <div class="sb-label">// Vještine</div>
   <div class="sb-item active" onclick="closeMobDrawer()"><span class="sb-dot"></span> 08 &middot; Vokabular — život</div>
   <div class="sb-item" onclick="closeMobDrawer();window.location='chapter09.html'"><span class="sb-dot"></span> 09 &middot; Čitanje s razumijevanjem</div>
-  <div class="sb-item" onclick="closeMobDrawer();window.location='chapter10.html'"><span class="sb-dot"></span> 10 &middot; Pisanje — kratki tekst</div>
+  <div class="sb-item" onclick="closeMobDrawer();window.location='chapter10.html'"><span class="sb-dot"></span> 10 &middot; Pisanje — poruka</div>
   <div class="sb-item" onclick="closeMobDrawer();window.location='chapter11.html'"><span class="sb-dot"></span> 11 &middot; Strategije slušanja</div>
   <div class="sb-item" onclick="closeMobDrawer();window.location='chapter12.html'"><span class="sb-dot"></span> 12 &middot; Višestruki izbor — taktika</div>
   <div class="sb-label">// Prošireno</div>
   <div class="sb-item" onclick="closeMobDrawer();window.location='chapter13.html'"><span class="sb-dot"></span> 13 &middot; Neupravni govor</div>
   <div class="sb-item" onclick="closeMobDrawer();window.location='chapter14.html'"><span class="sb-dot"></span> 14 &middot; Članovi: a / an / the</div>
-  <div class="sb-item" onclick="closeMobDrawer();window.location='chapter15.html'"><span class="sb-dot"></span> 15 &middot; Komparativ i tag pitanja</div>
+  <div class="sb-item" onclick="closeMobDrawer();window.location='chapter15.html'"><span class="sb-dot"></span> 15 &middot; Pridjevi i tag pitanja</div>
 </div>
 <nav class="sidebar">
   <div class="sb-brand">
@@ -989,13 +986,13 @@ const CH08_BODY = `<div class="shell">
   <div class="sb-label">// Vještine</div>
   <div class="sb-item active"><span class="sb-dot"></span> 08 &middot; Vokabular — život</div>
   <div class="sb-item" onclick="window.location='chapter09.html'" style="cursor:pointer"><span class="sb-dot"></span> 09 &middot; Čitanje s razumijevanjem</div>
-  <div class="sb-item" onclick="window.location='chapter10.html'" style="cursor:pointer"><span class="sb-dot"></span> 10 &middot; Pisanje — kratki tekst</div>
+  <div class="sb-item" onclick="window.location='chapter10.html'" style="cursor:pointer"><span class="sb-dot"></span> 10 &middot; Pisanje — poruka</div>
   <div class="sb-item" onclick="window.location='chapter11.html'" style="cursor:pointer"><span class="sb-dot"></span> 11 &middot; Strategije slušanja</div>
   <div class="sb-item" onclick="window.location='chapter12.html'" style="cursor:pointer"><span class="sb-dot"></span> 12 &middot; Višestruki izbor — taktika</div>
   <div class="sb-label">// Prošireno</div>
   <div class="sb-item" onclick="window.location='chapter13.html'" style="cursor:pointer"><span class="sb-dot"></span> 13 &middot; Neupravni govor</div>
   <div class="sb-item" onclick="window.location='chapter14.html'" style="cursor:pointer"><span class="sb-dot"></span> 14 &middot; Članovi: a / an / the</div>
-  <div class="sb-item" onclick="window.location='chapter15.html'" style="cursor:pointer"><span class="sb-dot"></span> 15 &middot; Komparativ i tag pitanja</div>
+  <div class="sb-item" onclick="window.location='chapter15.html'" style="cursor:pointer"><span class="sb-dot"></span> 15 &middot; Pridjevi i tag pitanja</div>
   <div class="sb-footer">08 / 15 &middot; maturiraj.hr</div>
 </nav>
 
@@ -1033,7 +1030,7 @@ const CH08_BODY = `<div class="shell">
       </div>
     </div>
     <div style="margin-bottom:16px;padding:13px 17px;background:var(--bg-card);border:1px solid var(--bd-mid);border-radius:var(--r3)">
-      <div style="font-family:var(--mono);font-size:9.5px;font-weight:700;letter-spacing:1.2px;text-transform:uppercase;color:var(--sky);margin-bottom:10px">// preporuke&#269;eni redoslijed u&#269;enja</div>
+      <div style="font-family:var(--mono);font-size:9.5px;font-weight:700;letter-spacing:1.2px;text-transform:uppercase;color:var(--sky);margin-bottom:10px">// preporučeni redoslijed u&#269;enja</div>
       <div style="display:grid;grid-template-columns:auto 1fr;gap:5px 12px;font-size:12.5px;align-items:center">
         <div style="font-family:var(--mono);font-size:10px;color:var(--sky);font-weight:700">30 min</div>
         <div style="color:var(--t2)">Kolokacije &mdash; make/do/get/have/go · zamke i uzorci</div>
@@ -1053,7 +1050,7 @@ const CH08_BODY = `<div class="shell">
       <div class="hero-meta">
         <span class="hero-badge hb-time">&#9201; ~40 min</span>
         <span class="hero-badge hb-level">ni&#382;a razina</span>
-        <span class="hero-badge hb-chapter">08 / 12</span>
+        <span class="hero-badge hb-chapter">08 / 15</span>
       </div>
       <p class="hero-sub">Posao &amp; karijera &middot; Obitelj &amp; odnosi &middot; Novac &amp; financije &middot; Zajednica &amp; dru&#353;tvo</p>
       <div class="progress-track"><div class="progress-bar" style="width:66%"></div></div>
@@ -1258,7 +1255,7 @@ const CH08_BODY = `<div class="shell">
 
     <hr class="divider">
     <div class="sec-label">// kolokacije &mdash; make vs do vs get vs have</div>
-    <p class="prose">Najtipicnija zamka vokabularnih zadataka. Upamti kombinacije &mdash; ne prijevod!</p>
+    <p class="prose">Najtipičnija zamka vokabularnih zadataka. Upamti kombinacije &mdash; ne prijevod!</p>
     <div class="tbl-wrap">
       <table>
         <thead><tr><th>make</th><th>do</th><th>get</th><th>have</th></tr></thead>
@@ -1338,7 +1335,7 @@ const CH08_BODY = `<div class="shell">
 
     <hr class="divider">
     <div class="sec-label">// matching game &mdash; spoji engleski s prijevodom</div>
-    <p class="prose" style="margin-bottom:12px">Klikni jednu englesku i jednu hrvatsku rije&#269; &mdash; poku&#353;aj nai svi parovi!</p>
+    <p class="prose" style="margin-bottom:12px">Klikni jednu englesku i jednu hrvatsku rije&#269; &mdash; pokušaj naći sve parove!</p>
     <div class="match-grid" id="matchGrid">
       <div class="match-en" onclick="pickEn(this,'earn')">earn</div>
       <div class="match-hr" onclick="pickHr(this,'household')">ku&#263;anstvo</div>
@@ -1367,7 +1364,7 @@ const CH08_BODY = `<div class="shell">
     <div class="gram">
       <div class="gram-head">
         <div class="gram-badge" style="background:var(--lime-dim);color:var(--lime);border-color:var(--lime-border)">+ING</div>
-        <div><div class="gram-title">Glagoli + gerund (-ing)</div><div class="gram-sub">aktivnost kao objekt &middot; rije&#269;&#269;ica &ldquo;stop and think&rdquo;</div></div>
+        <div><div class="gram-title">Glagoli + gerund (-ing)</div><div class="gram-sub">aktivnost kao objekt &middot; oblik na -ing</div></div>
       </div>
       <div class="gram-body">
         <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:12px">
@@ -1457,25 +1454,25 @@ const CH08_BODY = `<div class="shell">
     <div class="quiz-intro"><strong>// exam mode</strong> &middot; Odaberi to&#269;an odgovor. Fokus na kolokacije i phrasal verbs. Target: <strong>8/10</strong> ili bolje.</div>
     <div class="kbd-hint">&#x2328;&#xFE0F; Tipke <span class="kbd">1</span><span class="kbd">2</span><span class="kbd">3</span><span class="kbd">4</span> biraju odgovor</div>
 
-    <div class="q-block" id="q1"><div class="q-head"><div class="q-meta">01 / 10 &middot; kolokacija &middot; make a living</div><div class="q-text">She works as a journalist and _______ a good living from her writing.</div></div><div class="q-opts"><div class="q-opt" onclick="ans(this,'q1',false)" tabindex="0"><span class="q-letter">A</span> does</div><div class="q-opt" onclick="ans(this,'q1',true)" tabindex="0"><span class="q-letter">B</span> makes</div><div class="q-opt" onclick="ans(this,'q1',false)" tabindex="0"><span class="q-letter">C</span> earns</div><div class="q-opt" onclick="ans(this,'q1',false)" tabindex="0"><span class="q-letter">D</span> gets</div></div><div class="q-expl" id="q1e" aria-live="polite"></div></div>
+    <div class="q-block" id="q1"><div class="q-head"><div class="q-meta">01 / 13 &middot; kolokacija &middot; make a living</div><div class="q-text">She works as a journalist and _______ a good living from her writing.</div></div><div class="q-opts"><div class="q-opt" onclick="ans(this,'q1',false)" tabindex="0"><span class="q-letter">A</span> does</div><div class="q-opt" onclick="ans(this,'q1',true)" tabindex="0"><span class="q-letter">B</span> makes</div><div class="q-opt" onclick="ans(this,'q1',false)" tabindex="0"><span class="q-letter">C</span> earns</div><div class="q-opt" onclick="ans(this,'q1',false)" tabindex="0"><span class="q-letter">D</span> gets</div></div><div class="q-expl" id="q1e" aria-live="polite"></div></div>
 
-    <div class="q-block" id="q2"><div class="q-head"><div class="q-meta">02 / 10 &middot; prijedlog &middot; apply for</div><div class="q-text">She decided to _______ the position of marketing director.</div></div><div class="q-opts"><div class="q-opt" onclick="ans(this,'q2',false)" tabindex="0"><span class="q-letter">A</span> apply to</div><div class="q-opt" onclick="ans(this,'q2',false)" tabindex="0"><span class="q-letter">B</span> apply at</div><div class="q-opt" onclick="ans(this,'q2',true)" tabindex="0"><span class="q-letter">C</span> apply for</div><div class="q-opt" onclick="ans(this,'q2',false)" tabindex="0"><span class="q-letter">D</span> apply in</div></div><div class="q-expl" id="q2e" aria-live="polite"></div></div>
+    <div class="q-block" id="q2"><div class="q-head"><div class="q-meta">02 / 13 &middot; prijedlog &middot; apply for</div><div class="q-text">She decided to _______ the position of marketing director.</div></div><div class="q-opts"><div class="q-opt" onclick="ans(this,'q2',false)" tabindex="0"><span class="q-letter">A</span> apply to</div><div class="q-opt" onclick="ans(this,'q2',false)" tabindex="0"><span class="q-letter">B</span> apply at</div><div class="q-opt" onclick="ans(this,'q2',true)" tabindex="0"><span class="q-letter">C</span> apply for</div><div class="q-opt" onclick="ans(this,'q2',false)" tabindex="0"><span class="q-letter">D</span> apply in</div></div><div class="q-expl" id="q2e" aria-live="polite"></div></div>
 
-    <div class="q-block" id="q3"><div class="q-head"><div class="q-meta">03 / 10 &middot; kolokacija &middot; get promoted</div><div class="q-text">After five years of hard work, he finally _______ last month.</div></div><div class="q-opts"><div class="q-opt" onclick="ans(this,'q3',false)" tabindex="0"><span class="q-letter">A</span> was advanced</div><div class="q-opt" onclick="ans(this,'q3',false)" tabindex="0"><span class="q-letter">B</span> made a promotion</div><div class="q-opt" onclick="ans(this,'q3',true)" tabindex="0"><span class="q-letter">C</span> got promoted</div><div class="q-opt" onclick="ans(this,'q3',false)" tabindex="0"><span class="q-letter">D</span> did a promotion</div></div><div class="q-expl" id="q3e" aria-live="polite"></div></div>
+    <div class="q-block" id="q3"><div class="q-head"><div class="q-meta">03 / 13 &middot; kolokacija &middot; get promoted</div><div class="q-text">After five years of hard work, he finally _______ last month.</div></div><div class="q-opts"><div class="q-opt" onclick="ans(this,'q3',false)" tabindex="0"><span class="q-letter">A</span> was advanced</div><div class="q-opt" onclick="ans(this,'q3',false)" tabindex="0"><span class="q-letter">B</span> made a promotion</div><div class="q-opt" onclick="ans(this,'q3',true)" tabindex="0"><span class="q-letter">C</span> got promoted</div><div class="q-opt" onclick="ans(this,'q3',false)" tabindex="0"><span class="q-letter">D</span> did a promotion</div></div><div class="q-expl" id="q3e" aria-live="polite"></div></div>
 
-    <div class="q-block" id="q4"><div class="q-head"><div class="q-meta">04 / 10 &middot; phrasal verb &middot; break up</div><div class="q-text">After three years together, they decided to _______.</div></div><div class="q-opts"><div class="q-opt" onclick="ans(this,'q4',false)" tabindex="0"><span class="q-letter">A</span> break off</div><div class="q-opt" onclick="ans(this,'q4',true)" tabindex="0"><span class="q-letter">B</span> break up</div><div class="q-opt" onclick="ans(this,'q4',false)" tabindex="0"><span class="q-letter">C</span> break out</div><div class="q-opt" onclick="ans(this,'q4',false)" tabindex="0"><span class="q-letter">D</span> break down</div></div><div class="q-expl" id="q4e" aria-live="polite"></div></div>
+    <div class="q-block" id="q4"><div class="q-head"><div class="q-meta">04 / 13 &middot; phrasal verb &middot; break up</div><div class="q-text">After three years together, they decided to _______.</div></div><div class="q-opts"><div class="q-opt" onclick="ans(this,'q4',false)" tabindex="0"><span class="q-letter">A</span> break off</div><div class="q-opt" onclick="ans(this,'q4',true)" tabindex="0"><span class="q-letter">B</span> break up</div><div class="q-opt" onclick="ans(this,'q4',false)" tabindex="0"><span class="q-letter">C</span> break out</div><div class="q-opt" onclick="ans(this,'q4',false)" tabindex="0"><span class="q-letter">D</span> break down</div></div><div class="q-expl" id="q4e" aria-live="polite"></div></div>
 
-    <div class="q-block" id="q5"><div class="q-head"><div class="q-meta">05 / 10 &middot; phrasal verb &middot; get on with</div><div class="q-text">She _______ her new colleagues and enjoys going to work.</div></div><div class="q-opts"><div class="q-opt" onclick="ans(this,'q5',false)" tabindex="0"><span class="q-letter">A</span> gets along</div><div class="q-opt" onclick="ans(this,'q5',false)" tabindex="0"><span class="q-letter">B</span> gets by with</div><div class="q-opt" onclick="ans(this,'q5',true)" tabindex="0"><span class="q-letter">C</span> gets on well with</div><div class="q-opt" onclick="ans(this,'q5',false)" tabindex="0"><span class="q-letter">D</span> gets through with</div></div><div class="q-expl" id="q5e" aria-live="polite"></div></div>
+    <div class="q-block" id="q5"><div class="q-head"><div class="q-meta">05 / 13 &middot; phrasal verb &middot; get on with</div><div class="q-text">She _______ her new colleagues and enjoys going to work.</div></div><div class="q-opts"><div class="q-opt" onclick="ans(this,'q5',false)" tabindex="0"><span class="q-letter">A</span> gets along</div><div class="q-opt" onclick="ans(this,'q5',false)" tabindex="0"><span class="q-letter">B</span> gets by with</div><div class="q-opt" onclick="ans(this,'q5',true)" tabindex="0"><span class="q-letter">C</span> gets on well with</div><div class="q-opt" onclick="ans(this,'q5',false)" tabindex="0"><span class="q-letter">D</span> gets through with</div></div><div class="q-expl" id="q5e" aria-live="polite"></div></div>
 
-    <div class="q-block" id="q6"><div class="q-head"><div class="q-meta">06 / 10 &middot; make vs do &middot; kolokacija</div><div class="q-text">Many students _______ to gain work experience before graduating.</div></div><div class="q-opts"><div class="q-opt" onclick="ans(this,'q6',false)" tabindex="0"><span class="q-letter">A</span> make voluntary work</div><div class="q-opt" onclick="ans(this,'q6',false)" tabindex="0"><span class="q-letter">B</span> have voluntary work</div><div class="q-opt" onclick="ans(this,'q6',true)" tabindex="0"><span class="q-letter">C</span> do voluntary work</div><div class="q-opt" onclick="ans(this,'q6',false)" tabindex="0"><span class="q-letter">D</span> get voluntary work</div></div><div class="q-expl" id="q6e" aria-live="polite"></div></div>
+    <div class="q-block" id="q6"><div class="q-head"><div class="q-meta">06 / 13 &middot; make vs do &middot; kolokacija</div><div class="q-text">Many students _______ to gain work experience before graduating.</div></div><div class="q-opts"><div class="q-opt" onclick="ans(this,'q6',false)" tabindex="0"><span class="q-letter">A</span> make voluntary work</div><div class="q-opt" onclick="ans(this,'q6',false)" tabindex="0"><span class="q-letter">B</span> have voluntary work</div><div class="q-opt" onclick="ans(this,'q6',true)" tabindex="0"><span class="q-letter">C</span> do voluntary work</div><div class="q-opt" onclick="ans(this,'q6',false)" tabindex="0"><span class="q-letter">D</span> get voluntary work</div></div><div class="q-expl" id="q6e" aria-live="polite"></div></div>
 
-    <div class="q-block" id="q7"><div class="q-head"><div class="q-meta">07 / 10 &middot; kolokacija &middot; raise awareness</div><div class="q-text">The campaign aims to _______ of climate change among young people.</div></div><div class="q-opts"><div class="q-opt" onclick="ans(this,'q7',false)" tabindex="0"><span class="q-letter">A</span> rise awareness</div><div class="q-opt" onclick="ans(this,'q7',true)" tabindex="0"><span class="q-letter">B</span> raise awareness</div><div class="q-opt" onclick="ans(this,'q7',false)" tabindex="0"><span class="q-letter">C</span> grow awareness</div><div class="q-opt" onclick="ans(this,'q7',false)" tabindex="0"><span class="q-letter">D</span> lift awareness</div></div><div class="q-expl" id="q7e" aria-live="polite"></div></div>
+    <div class="q-block" id="q7"><div class="q-head"><div class="q-meta">07 / 13 &middot; kolokacija &middot; raise awareness</div><div class="q-text">The campaign aims to _______ of climate change among young people.</div></div><div class="q-opts"><div class="q-opt" onclick="ans(this,'q7',false)" tabindex="0"><span class="q-letter">A</span> rise awareness</div><div class="q-opt" onclick="ans(this,'q7',true)" tabindex="0"><span class="q-letter">B</span> raise awareness</div><div class="q-opt" onclick="ans(this,'q7',false)" tabindex="0"><span class="q-letter">C</span> grow awareness</div><div class="q-opt" onclick="ans(this,'q7',false)" tabindex="0"><span class="q-letter">D</span> lift awareness</div></div><div class="q-expl" id="q7e" aria-live="polite"></div></div>
 
-    <div class="q-block" id="q8"><div class="q-head"><div class="q-meta">08 / 10 &middot; financijska kolokacija &middot; take out</div><div class="q-text">They had to _______ to pay for the renovation of their house.</div></div><div class="q-opts"><div class="q-opt" onclick="ans(this,'q8',false)" tabindex="0"><span class="q-letter">A</span> make a loan</div><div class="q-opt" onclick="ans(this,'q8',false)" tabindex="0"><span class="q-letter">B</span> do a loan</div><div class="q-opt" onclick="ans(this,'q8',true)" tabindex="0"><span class="q-letter">C</span> take out a loan</div><div class="q-opt" onclick="ans(this,'q8',false)" tabindex="0"><span class="q-letter">D</span> get a loan out</div></div><div class="q-expl" id="q8e" aria-live="polite"></div></div>
+    <div class="q-block" id="q8"><div class="q-head"><div class="q-meta">08 / 13 &middot; financijska kolokacija &middot; take out</div><div class="q-text">They had to _______ to pay for the renovation of their house.</div></div><div class="q-opts"><div class="q-opt" onclick="ans(this,'q8',false)" tabindex="0"><span class="q-letter">A</span> make a loan</div><div class="q-opt" onclick="ans(this,'q8',false)" tabindex="0"><span class="q-letter">B</span> do a loan</div><div class="q-opt" onclick="ans(this,'q8',true)" tabindex="0"><span class="q-letter">C</span> take out a loan</div><div class="q-opt" onclick="ans(this,'q8',false)" tabindex="0"><span class="q-letter">D</span> get a loan out</div></div><div class="q-expl" id="q8e" aria-live="polite"></div></div>
 
-    <div class="q-block" id="q9"><div class="q-head"><div class="q-meta">09 / 10 &middot; idiom &middot; make ends meet</div><div class="q-text">With two children and a low income, they struggle to _______.</div></div><div class="q-opts"><div class="q-opt" onclick="ans(this,'q9',false)" tabindex="0"><span class="q-letter">A</span> make both ends</div><div class="q-opt" onclick="ans(this,'q9',true)" tabindex="0"><span class="q-letter">B</span> make ends meet</div><div class="q-opt" onclick="ans(this,'q9',false)" tabindex="0"><span class="q-letter">C</span> do ends meet</div><div class="q-opt" onclick="ans(this,'q9',false)" tabindex="0"><span class="q-letter">D</span> get ends meet</div></div><div class="q-expl" id="q9e" aria-live="polite"></div></div>
+    <div class="q-block" id="q9"><div class="q-head"><div class="q-meta">09 / 13 &middot; idiom &middot; make ends meet</div><div class="q-text">With two children and a low income, they struggle to _______.</div></div><div class="q-opts"><div class="q-opt" onclick="ans(this,'q9',false)" tabindex="0"><span class="q-letter">A</span> make both ends</div><div class="q-opt" onclick="ans(this,'q9',true)" tabindex="0"><span class="q-letter">B</span> make ends meet</div><div class="q-opt" onclick="ans(this,'q9',false)" tabindex="0"><span class="q-letter">C</span> do ends meet</div><div class="q-opt" onclick="ans(this,'q9',false)" tabindex="0"><span class="q-letter">D</span> get ends meet</div></div><div class="q-expl" id="q9e" aria-live="polite"></div></div>
 
-    <div class="q-block" id="q10"><div class="q-head"><div class="q-meta">10 / 10 &middot; kolokacija &middot; face a challenge</div><div class="q-text">Young people today _______ many challenges when entering the job market.</div></div><div class="q-opts"><div class="q-opt" onclick="ans(this,'q10',false)" tabindex="0"><span class="q-letter">A</span> meet</div><div class="q-opt" onclick="ans(this,'q10',false)" tabindex="0"><span class="q-letter">B</span> make</div><div class="q-opt" onclick="ans(this,'q10',true)" tabindex="0"><span class="q-letter">C</span> face</div><div class="q-opt" onclick="ans(this,'q10',false)" tabindex="0"><span class="q-letter">D</span> do</div></div><div class="q-expl" id="q10e" aria-live="polite"></div></div>
+    <div class="q-block" id="q10"><div class="q-head"><div class="q-meta">10 / 13 &middot; kolokacija &middot; face a challenge</div><div class="q-text">Young people today _______ many challenges when entering the job market.</div></div><div class="q-opts"><div class="q-opt" onclick="ans(this,'q10',false)" tabindex="0"><span class="q-letter">A</span> meet</div><div class="q-opt" onclick="ans(this,'q10',false)" tabindex="0"><span class="q-letter">B</span> make</div><div class="q-opt" onclick="ans(this,'q10',true)" tabindex="0"><span class="q-letter">C</span> face</div><div class="q-opt" onclick="ans(this,'q10',false)" tabindex="0"><span class="q-letter">D</span> do</div></div><div class="q-expl" id="q10e" aria-live="polite"></div></div>
 
     <div class="q-block" id="q11"><div class="q-head"><div class="q-meta">11 / 13 &middot; zna&#269;enje iz konteksta &middot; idiom</div><div class="q-text">&#x201C;With two children and a part-time job, she struggles to <b>make ends meet</b> every month.&#x201D;<br>&#x2022; What does <em>make ends meet</em> mean in this context?</div></div><div class="q-opts"><div class="q-opt" onclick="ans(this,'q11',false)" tabindex="0"><span class="q-letter">A</span> To save a large amount of money each month.</div><div class="q-opt" onclick="ans(this,'q11',false)" tabindex="0"><span class="q-letter">B</span> To spend money on luxuries and entertainment.</div><div class="q-opt" onclick="ans(this,'q11',true)" tabindex="0"><span class="q-letter">C</span> To have just enough money to pay for basic needs.</div><div class="q-opt" onclick="ans(this,'q11',false)" tabindex="0"><span class="q-letter">D</span> To earn a very high salary at work.</div></div><div class="q-expl" id="q11e" aria-live="polite"></div></div>
 <div class="q-block" id="q12"><div class="q-head"><div class="q-meta">12 / 13 &middot; zna&#269;enje iz konteksta &middot; phrasal verb</div><div class="q-text">&#x201C;After ten years in the same company, she decided to <b>give up</b> her job and start her own business.&#x201D;<br>&#x2022; What does <em>give up</em> mean in this sentence?</div></div><div class="q-opts"><div class="q-opt" onclick="ans(this,'q12',false)" tabindex="0"><span class="q-letter">A</span> To apply for a better position in the same company.</div><div class="q-opt" onclick="ans(this,'q12',true)" tabindex="0"><span class="q-letter">B</span> To stop doing something and leave it behind.</div><div class="q-opt" onclick="ans(this,'q12',false)" tabindex="0"><span class="q-letter">C</span> To take a short break from work.</div><div class="q-opt" onclick="ans(this,'q12',false)" tabindex="0"><span class="q-letter">D</span> To receive a promotion at work.</div></div><div class="q-expl" id="q12e" aria-live="polite"></div></div>
@@ -1487,7 +1484,7 @@ const CH08_BODY = `<div class="shell">
       <div id="completionBadge" style="display:none;margin:20px auto 0;padding:16px 24px;background:linear-gradient(135deg,var(--lime-dim),rgba(74,222,128,.08));border:1px solid var(--green-border);border-radius:var(--r4);max-width:300px">
         <div style="font-size:28px;margin-bottom:8px">&#x1F3C6;</div>
         <div style="font-size:15px;font-weight:700;color:var(--green);margin-bottom:4px">Poglavlje zavr&#353;eno!</div>
-        <div style="font-size:12px;color:var(--t2);font-family:var(--mono)">08 &middot; Vokabular &mdash; &zivot;<br>Nastavi na Poglavlje 09 &rarr;</div>
+        <div style="font-size:12px;color:var(--t2);font-family:var(--mono)">08 &middot; Vokabular &mdash; &#382;ivot<br>Nastavi na Poglavlje 09 &rarr;</div>
       </div>
     </div>
 
@@ -1582,7 +1579,8 @@ const CH08_BODY = `<div class="shell">
       </div>
     </div>
 
-class="cta">
+    ${N_TVORBA}
+    <div class="cta">
       <div><div class="cta-eye">discere archive</div><div class="cta-title">Vje&#382;baj sa stvarnim zadacima mature</div><div class="cta-sub">Svi NCVVO zadaci 2010.&ndash;2026. uz detaljna obja&#353;njenja.</div></div>
       <a href="https://maturiraj.hr" class="cta-btn">Open Discere &rarr;</a>
     </div>
@@ -1604,23 +1602,23 @@ class="cta">
     <div class="sec-label" style="margin-top:32px">// fill in the blank</div>
     <p class="prose" style="margin-bottom:16px">Upi&#353;i ispravnu kolokaciju ili phrasal verb.</p>
 
-    <div class="fitb"><div class="fitb-head"><div class="fitb-meta">01 &middot; kolokacija &middot; pursue a career</div><div class="fitb-sent">She has always wanted to _______ a career in medicine.</div></div><div class="fitb-row"><input class="fitb-in" id="fi1" type="text" placeholder="pursue" autocomplete="off" spellcheck="false" onkeydown="if(event.key==='Enter')checkFitb('fi1','f1fb','pursue','career')"><button class="fitb-btn" onclick="checkFitb('fi1','f1fb','pursue','career')">Check</button></div><div class="fitb-fb" id="f1fb" aria-live="polite"></div></div>
+    <div class="fitb"><div class="fitb-head"><div class="fitb-meta">01 &middot; kolokacija &middot; pursue a career</div><div class="fitb-sent">She has always wanted to _______ a career in medicine.</div></div><div class="fitb-row"><input class="fitb-in" id="fi1" type="text" placeholder="tvoj odgovor" autocomplete="off" spellcheck="false" onkeydown="if(event.key==='Enter')checkFitb('fi1','f1fb','pursue','career')"><button class="fitb-btn" onclick="checkFitb('fi1','f1fb','pursue','career')">Check</button></div><div class="fitb-fb" id="f1fb" aria-live="polite"></div></div>
 
-    <div class="fitb"><div class="fitb-head"><div class="fitb-meta">02 &middot; kolokacija &middot; retire from</div><div class="fitb-sent">My grandfather _______ from teaching after 35 years.</div></div><div class="fitb-row"><input class="fitb-in" id="fi2" type="text" placeholder="retired" autocomplete="off" spellcheck="false" onkeydown="if(event.key==='Enter')checkFitb('fi2','f2fb','retired','retire')"><button class="fitb-btn" onclick="checkFitb('fi2','f2fb','retired','retire')">Check</button></div><div class="fitb-fb" id="f2fb" aria-live="polite"></div></div>
+    <div class="fitb"><div class="fitb-head"><div class="fitb-meta">02 &middot; kolokacija &middot; retire from</div><div class="fitb-sent">My grandfather _______ from teaching after 35 years.</div></div><div class="fitb-row"><input class="fitb-in" id="fi2" type="text" placeholder="tvoj odgovor" autocomplete="off" spellcheck="false" onkeydown="if(event.key==='Enter')checkFitb('fi2','f2fb','retired','retire')"><button class="fitb-btn" onclick="checkFitb('fi2','f2fb','retired','retire')">Check</button></div><div class="fitb-fb" id="f2fb" aria-live="polite"></div></div>
 
-    <div class="fitb"><div class="fitb-head"><div class="fitb-meta">03 &middot; zajednica &middot; become homeless</div><div class="fitb-sent">After losing his job and his flat, he became _______.</div></div><div class="fitb-row"><input class="fitb-in" id="fi3" type="text" placeholder="homeless" autocomplete="off" spellcheck="false" onkeydown="if(event.key==='Enter')checkFitb('fi3','f3fb','homeless','homeless')"><button class="fitb-btn" onclick="checkFitb('fi3','f3fb','homeless','homeless')">Check</button></div><div class="fitb-fb" id="f3fb" aria-live="polite"></div></div>
+    <div class="fitb"><div class="fitb-head"><div class="fitb-meta">03 &middot; zajednica &middot; become homeless</div><div class="fitb-sent">After losing his job and his flat, he became _______.</div></div><div class="fitb-row"><input class="fitb-in" id="fi3" type="text" placeholder="tvoj odgovor" autocomplete="off" spellcheck="false" onkeydown="if(event.key==='Enter')checkFitb('fi3','f3fb','homeless','homeless')"><button class="fitb-btn" onclick="checkFitb('fi3','f3fb','homeless','homeless')">Check</button></div><div class="fitb-fb" id="f3fb" aria-live="polite"></div></div>
 
-    <div class="fitb"><div class="fitb-head"><div class="fitb-meta">04 &middot; zajednica &middot; volunteer</div><div class="fitb-sent">Many people choose to _______ in their community to help others.</div></div><div class="fitb-row"><input class="fitb-in" id="fi4" type="text" placeholder="volunteer" autocomplete="off" spellcheck="false" onkeydown="if(event.key==='Enter')checkFitb('fi4','f4fb','volunteer','volunteer')"><button class="fitb-btn" onclick="checkFitb('fi4','f4fb','volunteer','volunteer')">Check</button></div><div class="fitb-fb" id="f4fb" aria-live="polite"></div></div>
+    <div class="fitb"><div class="fitb-head"><div class="fitb-meta">04 &middot; zajednica &middot; volunteer</div><div class="fitb-sent">Many people choose to _______ in their community to help others.</div></div><div class="fitb-row"><input class="fitb-in" id="fi4" type="text" placeholder="tvoj odgovor" autocomplete="off" spellcheck="false" onkeydown="if(event.key==='Enter')checkFitb('fi4','f4fb','volunteer','volunteer')"><button class="fitb-btn" onclick="checkFitb('fi4','f4fb','volunteer','volunteer')">Check</button></div><div class="fitb-fb" id="f4fb" aria-live="polite"></div></div>
 
-    <div class="fitb"><div class="fitb-head"><div class="fitb-meta">05 &middot; financije &middot; pay off</div><div class="fitb-sent">It took them fifteen years to _______ their mortgage completely.</div></div><div class="fitb-row"><input class="fitb-in" id="fi5" type="text" placeholder="pay off" autocomplete="off" spellcheck="false" onkeydown="if(event.key==='Enter')checkFitb('fi5','f5fb','pay off','loan')"><button class="fitb-btn" onclick="checkFitb('fi5','f5fb','pay off','loan')">Check</button></div><div class="fitb-fb" id="f5fb" aria-live="polite"></div></div>
+    <div class="fitb"><div class="fitb-head"><div class="fitb-meta">05 &middot; financije &middot; pay off</div><div class="fitb-sent">It took them fifteen years to _______ their mortgage completely.</div></div><div class="fitb-row"><input class="fitb-in" id="fi5" type="text" placeholder="tvoj odgovor" autocomplete="off" spellcheck="false" onkeydown="if(event.key==='Enter')checkFitb('fi5','f5fb','pay off','loan')"><button class="fitb-btn" onclick="checkFitb('fi5','f5fb','pay off','loan')">Check</button></div><div class="fitb-fb" id="f5fb" aria-live="polite"></div></div>
 
-    <div class="fitb"><div class="fitb-head"><div class="fitb-meta">06 &middot; karijera &middot; be promoted</div><div class="fitb-sent">After her excellent results, she was _______ to senior manager.</div></div><div class="fitb-row"><input class="fitb-in" id="fi6" type="text" placeholder="promoted" autocomplete="off" spellcheck="false" onkeydown="if(event.key==='Enter')checkFitb('fi6','f6fb','promoted','promote')"><button class="fitb-btn" onclick="checkFitb('fi6','f6fb','promoted','promote')">Check</button></div><div class="fitb-fb" id="f6fb" aria-live="polite"></div></div>
+    <div class="fitb"><div class="fitb-head"><div class="fitb-meta">06 &middot; karijera &middot; be promoted</div><div class="fitb-sent">After her excellent results, she was _______ to senior manager.</div></div><div class="fitb-row"><input class="fitb-in" id="fi6" type="text" placeholder="tvoj odgovor" autocomplete="off" spellcheck="false" onkeydown="if(event.key==='Enter')checkFitb('fi6','f6fb','promoted','promote')"><button class="fitb-btn" onclick="checkFitb('fi6','f6fb','promoted','promote')">Check</button></div><div class="fitb-fb" id="f6fb" aria-live="polite"></div></div>
 
     <hr class="divider">
     <div class="sec-label">// checkpoint</div>
     <div class="reveal-card" onclick="toggleReveal(this)" role="button" aria-expanded="false" tabindex="0"><div class="reveal-q"><span>Kako razlikujem make i do?</span><span class="reveal-arrow">&#x25BC;</span></div><div class="reveal-ans"><b>make</b> = rezultira ne&#269;im novim: make money, make a decision, make a mistake, make a living, make progress<br><b>do</b> = obavljati aktivnost: do homework, do business, do research, do voluntary work, do a course</div></div>
     <div class="reveal-card" onclick="toggleReveal(this)" role="button" aria-expanded="false" tabindex="0"><div class="reveal-q"><span>Koji prijedlog ide s "apply", "spend", "invest"?</span><span class="reveal-arrow">&#x25BC;</span></div><div class="reveal-ans">apply <b>FOR</b> a job &middot; spend money <b>ON</b> &middot; invest <b>IN</b><br>responsible <b>FOR</b> &middot; proud <b>OF</b> &middot; depend <b>ON</b> &middot; belong <b>TO</b></div></div>
-    <div class="reveal-card" onclick="toggleReveal(this)" role="button" aria-expanded="false" tabindex="0"><div class="reveal-q"><span>Kako pamtim phrasal verbs?</span><span class="reveal-arrow">&#x25BC;</span></div><div class="reveal-ans"><b>Partikel mijenja sve &mdash; nauci ga s glagolom kao jednu cjelinu:</b><br>look AFTER = brinuti se o &middot; look UP = potra&#382;iti &middot; look FOR = tra&#382;iti<br>break UP = prekinuti &middot; break DOWN = pokvariti se &middot; break IN = provaliti</div></div>
+    <div class="reveal-card" onclick="toggleReveal(this)" role="button" aria-expanded="false" tabindex="0"><div class="reveal-q"><span>Kako pamtim phrasal verbs?</span><span class="reveal-arrow">&#x25BC;</span></div><div class="reveal-ans"><b>Partikel mijenja sve &mdash; nauči ga s glagolom kao jednu cjelinu:</b><br>look AFTER = brinuti se o &middot; look UP = potra&#382;iti &middot; look FOR = tra&#382;iti<br>break UP = prekinuti &middot; break DOWN = pokvariti se &middot; break IN = provaliti</div></div>
     <div class="reveal-card" onclick="toggleReveal(this)" role="button" aria-expanded="false" tabindex="0"><div class="reveal-q"><span>raise vs rise &mdash; koja je razlika?</span><span class="reveal-arrow">&#x25BC;</span></div><div class="reveal-ans"><b>raise</b> = prijelazni (treba objekt): raise children, raise awareness, raise money<br><b>rise</b> = neprijelazni (nema objekt): prices rise, the sun rises<br>Test: ima li objekt? &rarr; raise &middot; nema objekt? &rarr; rise</div></div>
     <div class="reveal-card" onclick="toggleReveal(this)" role="button" aria-expanded="false" tabindex="0"><div class="reveal-q"><span>Veza s ch09 &mdash; kako mi vokabular poma&#382;e u &#269;itanju?</span><span class="reveal-arrow">&#x25BC;</span></div><div class="reveal-ans"><b>Reading tekstovi na maturi koriste isti vokabular!</b><br>Tekstovi o &#382;ivotu, karijeri, obitelji i dru&#353;tvu su najce&#353;&#263;i na ispitu.<br>Znanje kolokacija poma&#382;e: &#269;ak i ako ne zna&#353; sve rije&#269;i, kolokacija daje kontekst.<br>Phrasal verbs se &#269;esto pojavljuju u pitanjima &mdash; prepoznaj ih po partikelu.</div></div>
 
@@ -1743,8 +1741,17 @@ class="cta">
   </div>
 </div>
 
+`;
 
-<script>
+const CH08_JS = `${VJEZBE_JS}
+// Ujednacava odgovor: tipografski apostrof, razmaci, zavrsna interpunkcija i stegnuti oblici.
+function normAns(s){
+  s=String(s).toLowerCase().replace(/[\\u2018\\u2019\\u02bc]/g,"'").replace(/\\s+/g,' ').trim();
+  if(s===''||/^[-\\u2013\\u2014]$/.test(s))return '\\u2014';
+  s=s.replace(/[.!?]+$/,'').trim();
+  return s.replace(/\\bcan't\\b/g,'cannot').replace(/\\bcan not\\b/g,'cannot').replace(/\\bwon't\\b/g,'will not').replace(/n't\\b/g,' not').replace(/'ll\\b/g,' will').replace(/\\bi'm\\b/g,'i am');
+}
+function isAns(val,answer){return String(answer).split('|').some(function(a){return normAns(a)===normAns(val);});}
 // TRACKER: bilježi pogreške
 function trackAnswer(chKey, ok){
   try{
@@ -1896,7 +1903,7 @@ function checkFitb(inputId,fbId,answer,key){
   if(!val)return;
   inp.disabled=true;if(btn)btn.disabled=true;
   fb.classList.add('show');
-  var ok=val===answer.toLowerCase();
+  var ok=isAns(val,answer);
   inp.classList.add(ok?'ok':'fail');fb.classList.add(ok?'ok':'fail');
   var exp=FITB[key]||'';
   fb.innerHTML=ok?'✓ Correct: <strong>'+answer+'</strong>'+(exp?' — '+exp:''):'✗ Your answer: <strong>'+(inp.value.trim()||'—')+'</strong> · Correct: <strong>'+answer+'</strong>'+(exp?' — '+exp:'');
@@ -1926,7 +1933,7 @@ function svAns(el,id,isCorrect,correctForm){
     var box=document.getElementById('sv-score-box');
     if(box){
       document.getElementById('sv-score-num').textContent=pvCorrect+'/'+pvTotal;
-      document.getElementById('sv-score-lbl').textContent=pvCorrect===5?'Savršen! 🎉':pvCorrect>=4?'Odlično!':pvCorrect>=3?'Dobro — ponovi phrasal verbs.':'Vrati se na listu phrasal verbs.';
+      document.getElementById('sv-score-lbl').textContent=pvCorrect===5?'Savršeno! 🎉':pvCorrect>=4?'Odlično!':pvCorrect>=3?'Dobro — ponovi phrasal verbs.':'Vrati se na listu phrasal verbs.';
       box.classList.add('show');
     }
   }
@@ -1959,15 +1966,15 @@ function initMatchGame(){
 
 
 var SD=[
-  {s:"She _______ a good living as a freelance photographer.",           opts:["makes","does","gets"],    ans:0, exp:"make a living = zaradivati za zivot. make = kreirati/postici nesto novo."},
+  {s:"She _______ a good living as a freelance photographer.",           opts:["makes","does","gets"],    ans:0, exp:"make a living = zarađivati za život. make = kreirati/postići nesto novo."},
   {s:"He _______ voluntary work at the local food bank every week.",     opts:["makes","does","has"],     ans:1, exp:"do voluntary work = raditi volonterski. do = obavljati aktivnost."},
-  {s:"They _______ married in a small chapel by the sea.",               opts:["made","did","got"],       ans:2, exp:"get married = vjencati se. get + adjective/past participle = promjena stanja."},
-  {s:"He _______ his homework carefully before the exam the next day.",    opts:["did","made","had"],       ans:0, exp:"do homework = raditi domacnu zadacu. do = obavljati zadatak/aktivnost."},
-  {s:"He _______ research on climate change for his dissertation.",       opts:["made","did","had"],       ans:1, exp:"do research = raditi istrazivanje. do = obavljati intelektualnu aktivnost."},
+  {s:"They _______ married in a small chapel by the sea.",               opts:["made","did","got"],       ans:2, exp:"get married = vjenčati se. get + adjective/past participle = promjena stanja."},
+  {s:"He _______ his homework carefully before the exam the next day.",    opts:["did","made","had"],       ans:0, exp:"do homework = raditi domaću zadaću. do = obavljati zadatak/aktivnost."},
+  {s:"He _______ research on climate change for his dissertation.",       opts:["made","did","had"],       ans:1, exp:"do research = raditi istraživanje. do = obavljati intelektualnu aktivnost."},
   {s:"They _______ a loan to pay for the renovation.",                   opts:["made","took out","did"],  ans:1, exp:"take out a loan = uzeti kredit. 'take out' = phrasal verb za financijske proizvode."},
-  {s:"They _______ a great time at the farewell party last Friday.",     opts:["had","made","did"],       ans:0, exp:"have a great time = odlicno se provesti. have = iskustvo/docivljaj. made/did ne idu uz 'time' u ovom znacenju."},
+  {s:"They _______ a great time at the farewell party last Friday.",     opts:["had","made","did"],       ans:0, exp:"have a great time = odlično se provesti. have = iskustvo/doživljaj. made/did ne idu uz 'time' u ovom značenju."},
   {s:"She decided to _______ for the position of marketing director.",    opts:["apply","make","do"],      ans:0, exp:"apply for a job/position = prijaviti se za posao. apply FOR = uvijek ovaj prijedlog!"},
-  {s:"The charity campaign helped _______ awareness of climate change.",  opts:["raise","rise","arise"],   ans:0, exp:"raise awareness = podici svijest. raise (prijelazan) = uzrokovati porast. rise (neprijelazan) = samostalno rasti."},
+  {s:"The charity campaign helped _______ awareness of climate change.",  opts:["raise","rise","arise"],   ans:0, exp:"raise awareness = podići svijest. raise (prijelazan) = uzrokovati porast. rise (neprijelazan) = samostalno rasti."},
   {s:"She _______ first prize in the national photography competition.",  opts:["earned","won","made"],    ans:1, exp:"win a prize/competition = pobijediti na natjecanju. earn = zaraditi radom/trudom (earn a salary). make = kreirati."}
 ];
 var sdState={idx:0,results:[]};
@@ -1982,296 +1989,7 @@ function renderSD(){
     wrap.innerHTML='';
     var sc=sdState.results.filter(function(r){return r}).length;
     document.getElementById('sd-score-num').textContent=sc+'/'+SD.length;
-    document.getElementById('sd-score-lbl').textContent=sc===10?'Savrseno! Kolokacije su ti jasne. 🎉':sc>=8?'Odlicno! 💪':sc>=6?'Dobro! Ponovi make/do/get/have tablicu.':'Vrati se na tablicu kolokacija.';
-    document.getElementById('sd-score-box').classList.add('show');return;
-  }
-  var q=SD[sdState.idx];
-  var btnsHtml=q.opts.map(function(o,i){return '<div class="sd-btn" style="background:var(--bg-input);border:1px solid var(--bd-mid);color:var(--t2);border-radius:var(--r2);padding:10px 16px;font-family:var(--mono);font-size:12.5px;font-weight:700;cursor:pointer;flex:1;text-align:center;transition:all .15s" onclick="sdAns('+i+')" tabindex="0">'+o+' <span style="font-size:10px;opacity:.4">['+(i+1)+']</span></div>';}).join('');
-  wrap.innerHTML='<div class="sd-q"><div class="sd-sent">'+q.s+'</div><div class="sd-btns" style="display:flex;gap:8px;flex-wrap:wrap">'+btnsHtml+'</div><div class="sd-fb" id="sdfb" aria-live="polite"></div></div>';
-}
-
-function sdAns(idx){
-  var q=SD[sdState.idx];var ok=idx===q.ans;sdState.results.push(ok);
-  var btns=document.querySelectorAll('#sdq-wrap .sd-btn');
-  btns.forEach(function(b){b.style.pointerEvents='none';b.setAttribute('tabindex','-1');});
-  btns[idx].style.background=ok?'var(--green)':'var(--red-dim)';
-  btns[idx].style.color=ok?'#080B10':'var(--red)';
-  btns[idx].style.borderColor=ok?'var(--green)':'var(--red-border)';
-  if(!ok){btns[q.ans].style.background='var(--green-dim)';btns[q.ans].style.color='var(--green)';btns[q.ans].style.borderColor='var(--green-border)';}
-  var fb=document.getElementById('sdfb');fb.className='sd-fb show '+(ok?'ok':'no');fb.innerHTML=(ok?'✓ ':'✗ ')+q.exp;
-  setTimeout(function(){sdState.idx++;renderSD();},1700);
-}
-
-loadProgress();
-(function(){var d=document.getElementById('mobDrawer');if(d)d.addEventListener('click',function(e){if(e.target===d)closeMobDrawer();});})();
-initMatchGame();
-initSpeedDrill();
-
-
-// VERB PATTERNS DRILL
-var vpAnswered={};
-function vpAns(el,id,ok,correct){
-  if(vpAnswered[id])return;vpAnswered[id]=true;
-  var opts=el.closest('.sv-opts').querySelectorAll('.sv-opt');
-  opts.forEach(function(o){o.style.pointerEvents='none';});
-  if(ok){el.classList.add('sv-correct');}
-  else{el.classList.add('sv-wrong');opts.forEach(function(o){if(o.textContent.trim()===correct)o.classList.add('sv-reveal');});}
-  var fb=document.getElementById(id+'fb');
-  if(fb){fb.className='sv-fb '+(ok?'ok':'no')+' show';fb.innerHTML=(ok?'✓ Točno! ':'✗ Točno: ')+'<strong>'+correct+'</strong>';}
-}
-
-// PRIJEDLOŽNE FRAZE DRILL
-var ppAnswered={};
-function ppAns(el,id,ok,correct){
-  if(ppAnswered[id])return;ppAnswered[id]=true;
-  var opts=el.closest('.sv-opts').querySelectorAll('.sv-opt');
-  opts.forEach(function(o){o.style.pointerEvents='none';});
-  if(ok){el.classList.add('sv-correct');}
-  else{el.classList.add('sv-wrong');opts.forEach(function(o){if(o.textContent.trim()===correct.toUpperCase())o.classList.add('sv-reveal');});}
-  var fb=document.getElementById(id+'fb');
-  if(fb){fb.className='sv-fb '+(ok?'ok':'no')+' show';fb.innerHTML=(ok?'✓ Točno! ':'✗ Točno: ')+'<strong>'+correct+'</strong>';}
-}
-
-</script>`;
-
-const CH08_JS = `// TRACKER: bilježi pogreške
-function trackAnswer(chKey, ok){
-  try{
-    var wa=JSON.parse(localStorage.getItem('maturix_weak')||'{}');
-    if(!wa[chKey]) wa[chKey]={w:0,t:0};
-    wa[chKey].t++;
-    if(!ok) wa[chKey].w++;
-    localStorage.setItem('maturix_weak',JSON.stringify(wa));
-  }catch(e){}
-}
-
-var tabDone=[false,false,false];
-function switchTab(i){
-  tabDone[i]=true;saveProgress();
-  document.querySelectorAll('.tab').forEach(function(t,j){t.classList.toggle('active',j===i)});
-  document.querySelectorAll('.layer').forEach(function(l,j){l.classList.toggle('active',j===i)});
-  for(var k=0;k<3;k++){var tp=document.getElementById('tp'+k);if(!tp)continue;tp.classList.remove('active','done');if(k<i&&tabDone[k])tp.classList.add('done');else if(k===i)tp.classList.add('active');}
-  window.scrollTo({top:0,behavior:'smooth'});
-}
-
-// VOCAB CARDS — click to reveal example
-function revealCard(card){
-  card.classList.toggle('vc-revealed');
-}
-
-// MATCHING GAME
-var matchState={selEn:null,selHr:null,matched:0,total:0,pairs:{}};
-function initMatch(pairs){
-  matchState={selEn:null,selHr:null,matched:0,total:Object.keys(pairs).length,pairs:pairs};
-}
-function pickEn(el,key){
-  if(el.classList.contains('correct'))return;
-  document.querySelectorAll('.match-en').forEach(function(e){if(!e.classList.contains('correct'))e.classList.remove('selected','wrong');});
-  el.classList.add('selected');
-  matchState.selEn={el:el,key:key};
-  checkMatch();
-}
-function pickHr(el,key){
-  if(el.classList.contains('correct'))return;
-  document.querySelectorAll('.match-hr').forEach(function(e){if(!e.classList.contains('correct'))e.classList.remove('selected','wrong');});
-  el.classList.add('selected');
-  matchState.selHr={el:el,key:key};
-  checkMatch();
-}
-function checkMatch(){
-  if(!matchState.selEn||!matchState.selHr)return;
-  var en=matchState.selEn,hr=matchState.selHr;
-  if(en.key===hr.key){
-    en.el.classList.remove('selected');hr.el.classList.remove('selected');
-    en.el.classList.add('correct');hr.el.classList.add('correct');
-    matchState.matched++;
-    if(matchState.matched===matchState.total){
-      var sc=document.getElementById('match-score');
-      if(sc){sc.style.display='block';sc.innerHTML='<span style="color:var(--green);font-family:var(--mono);font-size:13px;font-weight:700">✓ Sve parove si pronašao! 🎉</span>';}
-    }
-  } else {
-    en.el.classList.add('wrong');hr.el.classList.add('wrong');
-    setTimeout(function(){
-      en.el.classList.remove('selected','wrong');
-      hr.el.classList.remove('selected','wrong');
-    },800);
-  }
-  matchState.selEn=null;matchState.selHr=null;
-}
-
-// MCQ QUIZ
-var answered={},correct=0,total=13;
-var E={
-  q1:{c:"✓ Točno. 'make a living' = zaraditi za život, preživjeti financijski.",w:"✗ Netočno. 'make a living' = zaraditi za život. Točan odgovor: make a living."},
-  q2:{c:"✓ Točno. 'apply for a job' = prijaviti se za posao. Standardna kolokacija.",w:"✗ Netočno. Koristimo 'apply FOR a job' — prijaviti se na poziciju. Točan odgovor: apply for."},
-  q3:{c:"✓ Točno. 'get promoted' = biti unaprijeđen na poslu. Pasivna kolokacija.",w:"✗ Netočno. 'get promoted' = dobiti unapređenje. Točan odgovor: get promoted."},
-  q4:{c:"✓ Točno. 'break up' (with someone) = prekinuti vezu. Phrasal verb.",w:"✗ Netočno. 'break up with' = prekinuti s nekim. Točan odgovor: break up."},
-  q5:{c:"✓ Točno. 'get on well with' = slagati se s nekim, imati dobar odnos.",w:"✗ Netočno. 'get on well with' = slagati se s nekim. Točan odgovor: get on well with."},
-  q6:{c:"✓ Točno. 'do voluntary work' = volontirati. 'do' je ispravni glagol uz 'work'.",w:"✗ Netočno. Kolokacija: 'do voluntary work' (ne make/have). Točan odgovor: do voluntary work."},
-  q7:{c:"✓ Točno. 'raise awareness' = podizati svjesnost (o nekom problemu). Standardna kolokacija.",w:"✗ Netočno. 'raise awareness' = podizati svjesnost. Točan odgovor: raise awareness."},
-  q8:{c:"✓ Točno. 'take out a loan' = uzeti kredit/zajam. Financijska kolokacija.",w:"✗ Netočno. 'take out a loan' = uzeti zajam/kredit. Točan odgovor: take out a loan."},
-  q9:{c:"✓ Točno. 'make ends meet' = jedva sastavljati kraj s krajem, preživjeti financijski.",w:"✗ Netočno. 'make ends meet' = jedva preživjeti financijski. Točan odgovor: make ends meet."},
-  q10:{c:"✓ Točno. 'face a challenge' = suočiti se s izazovom. Standardna kolokacija.",w:"✗ Netočno. 'face a challenge' = suočiti se s izazovom. Točan odgovor: face."},
-  q11:{c:"✓ Točno. 'Struggles to make ends meet' = jedva preživljava financijski. Kontekst: 'part-time job' + 'two children' = ograničen prihod. Make ends meet = imati dovoljno za osnovne potrebe, ni malo više.",w:"✗ Netočno. 'Make ends meet' ne znači štednju, luksuz ni visoku plaću. Kontekst 'struggles' (bori se) + 'part-time job' ukazuje na financijsku stegu. Odgovor C: jedva preživljava."},
-  q12:{c:"✓ Točno. 'Give up her job' = prestati raditi taj posao, ostaviti ga iza sebe. Kontekst: 'decided to give up... and start her own business' — odustaje od jedne stvari da bi krenula na drugu.",w:"✗ Netočno. 'Give up' = odustati, prestati. Ne znači napredovanje, pauzu ni prijavu za novu poziciju. Kontekst pokazuje promjenu karijere (give up → start own business). Odgovor B."},
-  q13:{c:"✓ Točno. 'Raise awareness' = povećati svjesnost, pomoći ljudima da razumiju i razmišljaju o problemu. Kampanje u školama i na društvenim mrežama = informiranje javnosti.",w:"✗ Netočno. 'Raise awareness' ne znači prikupljanje novca, gradnju domova ni smanjenje broja beskućnika — to su moguće posljedice, ali ne značenje fraze. Odgovor D: pomoći više ljudi da razumiju problem."}
-};
-var FITB={
-  'career':    "Kolokacija: 'pursue a career' = slijediti/izgraditi karijeru. pursue = aktivno težiti cilju.",
-  'retire':    "Kolokacija: 'retire from work' = otići u mirovinu. retire = prestati raditi zbog dobi.",
-  'homeless':  "Kolokacija: 'become homeless' = ostati bez doma. homeless = bez doma (prilog).",
-  'volunteer': "Kolokacija: 'volunteer in the community' = volontirati u zajednici. volunteer = glagol i imenica.",
-  'loan':      "Kolokacija: 'pay off a loan' = otplatiti zajam. pay off = u cijelosti otplatiti.",
-  'promote':   "Pasivna kolokacija: 'be promoted' = biti unaprijeđen. get/be promoted = dobiti unapređenje."
-};
-var QORDER=['q1','q2','q3','q4','q5','q6','q7','q8','q9','q10'];
-
-function ans(el,qid,ok){
-  if(answered[qid]!==undefined)return;
-  answered[qid]=ok;if(ok)correct++;trackAnswer('ch08',ok);
-  el.closest('.q-opts').querySelectorAll('.q-opt').forEach(function(o){o.classList.add('disabled')});
-  el.classList.add(ok?'correct':'wrong');
-  if(!ok){el.closest('.q-opts').querySelectorAll('.q-opt').forEach(function(o){if(o.getAttribute('onclick')&&o.getAttribute('onclick').indexOf(',true)')>-1)o.classList.add('correct');});}
-  var expl=document.getElementById(qid+'e');
-  expl.innerHTML='<div class="'+(ok?'expl-ok':'expl-no')+'">'+E[qid][ok?'c':'w']+'</div>';
-  expl.classList.add('show');
-  if(Object.keys(answered).length===total){
-    document.getElementById('snum').textContent=correct+'/'+total;
-    document.getElementById('slbl').textContent=
-      correct===total?'Perfect score! 🎉':correct>=9?'Excellent!':correct>=7?'Good. Ponovi kolokacije.':correct>=5?'Vrati se na Learn — kolokacije i phrasal verbs.':'Vrati se na Learn i idi polako.';
-    document.getElementById('score').classList.add('show');
-    if(correct>=8){document.getElementById('completionBadge').style.display='block';tabDone[2]=true;saveProgress();document.querySelectorAll('.tab')[2].classList.add('done-tab');}
-  }
-}
-
-function retryQuiz(){
-  answered={};correct=0;
-  QORDER.forEach(function(qid){
-    var b=document.getElementById(qid);if(!b)return;
-    b.querySelectorAll('.q-opt').forEach(function(o){o.classList.remove('correct','wrong','disabled')});
-    var e=document.getElementById(qid+'e');if(e){e.innerHTML='';e.classList.remove('show');}
-  });
-  document.getElementById('score').classList.remove('show');
-  document.getElementById('completionBadge').style.display='none';
-  tabDone[2]=false;saveProgress();
-  document.getElementById('l2').scrollIntoView({behavior:'smooth'});
-}
-
-document.addEventListener('keydown',function(e){
-  var layer=document.querySelector('.layer.active');
-  if(!layer||layer.id!=='l2')return;
-  var k=parseInt(e.key);
-  if(k>=1&&k<=4){
-    for(var i=0;i<QORDER.length;i++){
-      if(answered[QORDER[i]]===undefined){
-        var opts=document.querySelectorAll('#'+QORDER[i]+' .q-opt:not(.disabled)');
-        if(opts[k-1])opts[k-1].click();break;
-      }
-    }
-  }
-  var wrap=document.getElementById('sdq-wrap');
-  if(!wrap)return;
-  var btns=wrap.querySelectorAll('.sd-btn');
-  if(e.key==='1'&&btns[0])btns[0].click();
-  if(e.key==='2'&&btns[1])btns[1].click();
-  if(e.key==='3'&&btns[2])btns[2].click();
-});
-
-function checkFitb(inputId,fbId,answer,key){
-  var inp=document.getElementById(inputId);var fb=document.getElementById(fbId);
-  if(!inp||inp.disabled)return;
-  var val=inp.value.trim().toLowerCase();
-  var btn=inp.parentElement.querySelector('.fitb-btn');
-  if(!val)return;
-  inp.disabled=true;if(btn)btn.disabled=true;
-  fb.classList.add('show');
-  var ok=val===answer.toLowerCase();
-  inp.classList.add(ok?'ok':'fail');fb.classList.add(ok?'ok':'fail');
-  var exp=FITB[key]||'';
-  fb.innerHTML=ok?'✓ Correct: <strong>'+answer+'</strong>'+(exp?' — '+exp:''):'✗ Your answer: <strong>'+(inp.value.trim()||'—')+'</strong> · Correct: <strong>'+answer+'</strong>'+(exp?' — '+exp:'');
-}
-
-function toggleReveal(card){
-  var isOpen=card.classList.contains('open');
-  card.classList.toggle('open');
-  card.setAttribute('aria-expanded',!isOpen?'true':'false');
-}
-function showErrFix(id,btn){
-  document.getElementById(id).classList.add('show');
-  if(btn){btn.setAttribute('aria-expanded','true');btn.style.display='none';}
-}
-
-// PHRASAL VERB DRILL
-var pvAnswered={},pvCorrect=0,pvTotal=5;
-function svAns(el,id,isCorrect,correctForm){
-  if(pvAnswered[id])return;
-  pvAnswered[id]=true;if(isCorrect)pvCorrect++;
-  var opts=el.closest('.sv-opts').querySelectorAll('.sv-opt');
-  opts.forEach(function(o){o.style.pointerEvents='none'});
-  var fb=document.getElementById(id+'fb');
-  if(isCorrect){el.classList.add('sv-correct');if(fb){fb.className='sv-fb ok show';fb.innerHTML='✓ Točno! <strong>'+correctForm+'</strong>';}}
-  else{el.classList.add('sv-wrong');opts.forEach(function(o){if(o!==el)o.classList.add('sv-reveal');});if(fb){fb.className='sv-fb no show';fb.innerHTML='✗ Netočno. Točno: <strong>'+correctForm+'</strong>';}}
-  if(Object.keys(pvAnswered).length===pvTotal){
-    var box=document.getElementById('sv-score-box');
-    if(box){
-      document.getElementById('sv-score-num').textContent=pvCorrect+'/'+pvTotal;
-      document.getElementById('sv-score-lbl').textContent=pvCorrect===5?'Savršen! 🎉':pvCorrect>=4?'Odlično!':pvCorrect>=3?'Dobro — ponovi phrasal verbs.':'Vrati se na listu phrasal verbs.';
-      box.classList.add('show');
-    }
-  }
-}
-
-function copyFormula(btn,text){
-  if(!navigator.clipboard){btn.textContent='✗ N/A';return;}
-  navigator.clipboard.writeText(text).then(function(){btn.textContent='✓ Kopirano';btn.classList.add('copied');setTimeout(function(){btn.textContent='copy';btn.classList.remove('copied');},2000);});
-}
-
-function openMobDrawer(){var d=document.getElementById('mobDrawer');if(d){d.classList.add('open');document.body.style.overflow='hidden';}}
-function closeMobDrawer(){var d=document.getElementById('mobDrawer');if(d){d.classList.remove('open');document.body.style.overflow='';}}
-
-function saveProgress(){try{localStorage.setItem('maturix_ch08_tabs',JSON.stringify(tabDone));}catch(e){}}
-function loadProgress(){
-  try{var saved=JSON.parse(localStorage.getItem('maturix_ch08_tabs')||'null');
-    if(saved&&Array.isArray(saved)){saved.forEach(function(done,i){if(done){tabDone[i]=true;var tab=document.querySelectorAll('.tab')[i];if(tab)tab.classList.add('done-tab');var tp=document.getElementById('tp'+i);if(tp)tp.classList.add('done');}});}
-  }catch(e){}
-}
-
-// MATCHING GAME INIT
-function initMatchGame(){
-  var pairs={
-    'earn':'zaraditi','retire':'otići u mirovinu','promote':'unaprijediti',
-    'unemployed':'nezaposlen','mortgage':'hipoteka','volunteer':'volontirati',
-    'scholarship':'stipendija','household':'kućanstvo'
-  };
-  initMatch(pairs);
-}
-
-
-var SD=[
-  {s:"She _______ a good living as a freelance photographer.",           opts:["makes","does","gets"],    ans:0, exp:"make a living = zaradivati za zivot. make = kreirati/postici nesto novo."},
-  {s:"He _______ voluntary work at the local food bank every week.",     opts:["makes","does","has"],     ans:1, exp:"do voluntary work = raditi volonterski. do = obavljati aktivnost."},
-  {s:"They _______ married in a small chapel by the sea.",               opts:["made","did","got"],       ans:2, exp:"get married = vjencati se. get + adjective/past participle = promjena stanja."},
-  {s:"He _______ his homework carefully before the exam the next day.",    opts:["did","made","had"],       ans:0, exp:"do homework = raditi domacnu zadacu. do = obavljati zadatak/aktivnost."},
-  {s:"He _______ research on climate change for his dissertation.",       opts:["made","did","had"],       ans:1, exp:"do research = raditi istrazivanje. do = obavljati intelektualnu aktivnost."},
-  {s:"They _______ a loan to pay for the renovation.",                   opts:["made","took out","did"],  ans:1, exp:"take out a loan = uzeti kredit. 'take out' = phrasal verb za financijske proizvode."},
-  {s:"They _______ a great time at the farewell party last Friday.",     opts:["had","made","did"],       ans:0, exp:"have a great time = odlicno se provesti. have = iskustvo/docivljaj. made/did ne idu uz 'time' u ovom znacenju."},
-  {s:"She decided to _______ for the position of marketing director.",    opts:["apply","make","do"],      ans:0, exp:"apply for a job/position = prijaviti se za posao. apply FOR = uvijek ovaj prijedlog!"},
-  {s:"The charity campaign helped _______ awareness of climate change.",  opts:["raise","rise","arise"],   ans:0, exp:"raise awareness = podici svijest. raise (prijelazan) = uzrokovati porast. rise (neprijelazan) = samostalno rasti."},
-  {s:"She _______ first prize in the national photography competition.",  opts:["earned","won","made"],    ans:1, exp:"win a prize/competition = pobijediti na natjecanju. earn = zaraditi radom/trudom (earn a salary). make = kreirati."}
-];
-var sdState={idx:0,results:[]};
-
-function initSpeedDrill(){sdState={idx:0,results:[]};document.getElementById('sd-score-box').classList.remove('show');renderSD();}
-
-function renderSD(){
-  var prog=document.getElementById('sdprog');
-  if(prog){prog.innerHTML='';for(var i=0;i<SD.length;i++){var d=document.createElement('div');d.className='sd-dot'+(i<sdState.results.length?(sdState.results[i]?' ok':' no'):(i===sdState.idx?' cur':''));prog.appendChild(d);}}
-  var wrap=document.getElementById('sdq-wrap');if(!wrap)return;
-  if(sdState.idx>=SD.length){
-    wrap.innerHTML='';
-    var sc=sdState.results.filter(function(r){return r}).length;
-    document.getElementById('sd-score-num').textContent=sc+'/'+SD.length;
-    document.getElementById('sd-score-lbl').textContent=sc===10?'Savrseno! Kolokacije su ti jasne. 🎉':sc>=8?'Odlicno! 💪':sc>=6?'Dobro! Ponovi make/do/get/have tablicu.':'Vrati se na tablicu kolokacija.';
+    document.getElementById('sd-score-lbl').textContent=sc===10?'Savršeno! Kolokacije su ti jasne. 🎉':sc>=8?'Odlično! 💪':sc>=6?'Dobro! Ponovi make/do/get/have tablicu.':'Vrati se na tablicu kolokacija.';
     document.getElementById('sd-score-box').classList.add('show');return;
   }
   var q=SD[sdState.idx];
@@ -2331,7 +2049,7 @@ function openDiscereModal(){var m=document.getElementById('disc-modal');if(m)m.c
 function closeDiscModal(){var m=document.getElementById('disc-modal');if(m)m.classList.remove('show');}
 function goCheckout(){
   closePwModal();closeDiscModal();
-  if(window.parent&&window.parent!==window){window.parent.postMessage({type:'maturiraj:navigateUrl',url:'/pro'},'*');}
+  window.postMessage({type:'maturiraj:navigateUrl',url:'/pro'},window.location.origin);
 }
 document.addEventListener('keydown',function(e){if(e.key==='Escape'){closePwModal();closeDiscModal();}});
 `;

@@ -1,3 +1,5 @@
+import { napredakKviza } from './napredak'
+
 /**
  * Maturiraj.hr — Mat A · P08
  * Maturiraj.hr — Mat A · P08 · Eksponencijalna i Logaritamska Funkcija
@@ -678,7 +680,7 @@ const _bodyHTML = `<div class="shell">
 
 <nav class="sidebar" id="sidebar">
   <div class="sb-brand"><div class="sb-logo"><svg viewBox="0 0 14 14" fill="none"><path d="M2 7h10M7 2l5 5-5 5" stroke="#060910" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div><div class="sb-name">Maturiraj.hr</div><div class="sb-sub">MAT A razina</div></div></div>
-  <div class="sb-prog-wrap"><div class="sb-prog-label"><span>napredak</span><span id="prog-pct">0%</span></div><div class="sb-prog-track"><div class="sb-prog-bar" id="prog-bar" style="width:0%"></div></div></div>
+  <div class="sb-prog-wrap"><div class="sb-prog-label"><span>Svladano u kvizu</span><span id="prog-pct">0%</span></div><div class="sb-prog-track"><div class="sb-prog-bar" id="prog-bar" style="width:0%"></div></div></div>
   <button class="sb-item" onclick="backToList()" style="padding:7px 14px;border:none;border-bottom:1px solid var(--bd);font-size:11px;color:var(--t3);font-family:var(--mono);letter-spacing:.3px;background:transparent;cursor:pointer;width:100%;text-align:left">← Sva poglavlja</button>
   <div class="sb-lbl">// Uvod</div>
   <button class="sb-item" onclick="navigateChapter('p00a')" style="background:transparent;border:none;cursor:pointer;text-align:left;width:100%"><span class="sb-dot"></span>00A · Kako koristiti skripte</button>
@@ -704,7 +706,7 @@ const _bodyHTML = `<div class="shell">
   <div class="sb-lbl">// Kalkulus</div>
   <button class="sb-item" onclick="navigateChapter('p16')" style="background:transparent;border:none;cursor:pointer;text-align:left;width:100%"><span class="sb-dot"></span>16 · Granice</button>
   <button class="sb-item" onclick="navigateChapter('p17')" style="background:transparent;border:none;cursor:pointer;text-align:left;width:100%"><span class="sb-dot"></span>17 · Derivacije</button>
-  <button class="sb-item" onclick="navigateChapter('p18')" style="background:transparent;border:none;cursor:pointer;text-align:left;width:100%"><span class="sb-dot"></span>18 · Integrali</button>
+  <button class="sb-item" onclick="navigateChapter('p18')" style="background:transparent;border:none;cursor:pointer;text-align:left;width:100%"><span class="sb-dot"></span>18 · Integrali (dodatno)</button>
   <button class="sb-item" onclick="navigateChapter('p19')" style="background:transparent;border:none;cursor:pointer;text-align:left;width:100%"><span class="sb-dot"></span>19 · Složeni maturalni zadaci</button>
   <button class="sb-item" onclick="navigateChapter('p20')" style="background:transparent;border:none;cursor:pointer;text-align:left;width:100%"><span class="sb-dot"></span>20 · Završna sistematizacija</button>
   <div class="sb-lbl">// Bonus</div>
@@ -1464,7 +1466,7 @@ const _bodyHTML = `<div class="shell">
 
   <!-- C-TIP ZADACI -->
   <div class="sec-hdr" style="margin-top:28px"><div class="sec-line"></div><h2 class="sec-badge" style="color:var(--rose);border-color:var(--bd-r);background:var(--dim-r)">C-TIP · TEŽI KOMBINIRANI ZADACI</h2><span class="sec-time">~15 min</span><div class="sec-line"></div></div>
-  <div class="box-warn" style="margin-bottom:16px"><span class="bw-ico">⚠️</span><div class="bw-body"><div class="bw-title">C-tip = rijetko na maturi, ali moguće</div><div class="bw-txt">Ovi zadaci pojavljuju se u 10–15% ispita. Zahtijevaju kombinaciju više tehnika. Preskoci ako nisi siguran u A-tip.</div></div></div>
+  <div class="box-warn" style="margin-bottom:16px"><span class="bw-ico">⚠️</span><div class="bw-body"><div class="bw-title">Složenija vježba</div><div class="bw-txt">Zadatci povezuju više tehnika. Najprije uvježbaj pojedinačne postupke.</div></div></div>
   <div class="combo" style="margin-top:10px">
     <div class="combo-head"><div class="combo-badge">C-TIP · C1 — log i expo u istoj jednadžbi</div></div>
     <div class="combo-body">
@@ -1513,31 +1515,31 @@ const _bodyHTML = `<div class="shell">
 
   <!-- NCVVO -->
   <div class="ncvvo-real">
-    <div class="ncvvo-real-hd">📊 stvarni NCVVO zadaci — gdje učenici gube bodove</div>
+    <div class="ncvvo-real-hd">📊 Provjeri postupak i otkrij pogrešku</div>
     <div class="ncvvo-real-body">
       <div class="ncvvo-real-item">
-        <div class="ncvvo-real-meta"><span class="ncvvo-real-year">A razina · tipično</span>Eksp. jednadžba · ~40% netočnih<span class="ncvvo-live-stat neutral" id="nlive-exp">eksp. jed.</span></div>
+        <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Vježba</span>Eksp. jednadžba<span class="ncvvo-live-stat neutral" id="nlive-exp">eksp. jed.</span></div>
         <div class="ncvvo-real-q">Riješi: 9ˣ − 4·3ˣ + 3 = 0</div>
         <div class="ncvvo-real-stat">Najčešća greška: <strong>ne prepoznaju supstituciju t=3ˣ i pokušavaju logaritmirati direktno</strong></div>
         <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
         <div class="ncvvo-real-ans">9ˣ=(3ˣ)². t=3ˣ: t²−4t+3=0 → (t−1)(t−3)=0 → t=1 ili t=3<br>3ˣ=1=3⁰→x=0. 3ˣ=3→x=1. <strong>x=0 ili x=1</strong></div>
       </div>
       <div class="ncvvo-real-item">
-        <div class="ncvvo-real-meta"><span class="ncvvo-real-year">A razina · tipično</span>Log. jednadžba · ~55% netočnih<span class="ncvvo-live-stat neutral" id="nlive-log">log. jed.</span></div>
+        <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Vježba</span>Log. jednadžba<span class="ncvvo-live-stat neutral" id="nlive-log">log. jed.</span></div>
         <div class="ncvvo-real-q">Riješi: log₃(x+2) + log₃(x−4) = 3</div>
         <div class="ncvvo-real-stat">Najčešća greška: <strong>ne provjeravaju uvjet definiranosti i prihvaćaju negativno rješenje</strong></div>
         <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
         <div class="ncvvo-real-ans">Uvjet: x&gt;4. log₃((x+2)(x−4))=3 → (x+2)(x−4)=27<br>x²−2x−8=27 → x²−2x−35=0 → x=7 ili x=−5<br>Uvjet x&gt;4: x=−5✗ → <strong>x=7</strong></div>
       </div>
       <div class="ncvvo-real-item">
-        <div class="ncvvo-real-meta"><span class="ncvvo-real-year">A razina · tipično</span>Log. pravila · ~45% netočnih<span class="ncvvo-live-stat neutral" id="nlive-pr">pravila</span></div>
+        <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Vježba</span>Log. pravila<span class="ncvvo-live-stat neutral" id="nlive-pr">pravila</span></div>
         <div class="ncvvo-real-q">Pojednostavni: log₂(8√2)</div>
         <div class="ncvvo-real-stat">Najčešća greška: <strong>ne prepoznaju da je √2 = 2^(<span class="frac"><span class="num">1</span><span class="den">2</span></span>) i ne mogu primijeniti pravilo</strong></div>
         <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
         <div class="ncvvo-real-ans">8√2 = 2³·2^(<span class="frac"><span class="num">1</span><span class="den">2</span></span>) = 2^(<span class="frac"><span class="num">7</span><span class="den">2</span></span>)<br>log₂(2^(<span class="frac"><span class="num">7</span><span class="den">2</span></span>)) = <strong>7/2</strong></div>
       </div>
       <div class="ncvvo-real-item">
-        <div class="ncvvo-real-meta"><span class="ncvvo-real-year">A razina · tipično</span>Eksp. nejednadžba · ~50% netočnih<span class="ncvvo-live-stat neutral" id="nlive-nj">eksp. nj.</span></div>
+        <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Vježba</span>Eksp. nejednadžba<span class="ncvvo-live-stat neutral" id="nlive-nj">eksp. nj.</span></div>
         <div class="ncvvo-real-q">Riješi: (<span class="frac"><span class="num">1</span><span class="den">2</span></span>)ˣ &lt; 8</div>
         <div class="ncvvo-real-stat">Najčešća greška: <strong>ne obraćaju pažnju na to da je baza &lt;1 pa se obrće smjer pri logaritmiranju</strong></div>
         <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
@@ -1653,7 +1655,7 @@ const _bodyHTML = `<div class="shell">
     <div class="exam-mode-head">// odaberi mod vježbanja</div>
     <div class="exam-mode-opts">
       <div class="exam-mode-opt active" onclick="setExamMode('normal',this)"><div class="em-icon">📖</div><div class="em-name">Standardni</div><div class="em-desc">s objašnjenjima · bez pritiska</div></div>
-      <div class="exam-mode-opt" onclick="setExamMode('timed',this)"><div class="em-icon">⏱</div><div class="em-name">Ispitni</div><div class="em-desc">90 sek po pitanju · kao NCVVO</div></div>
+      <div class="exam-mode-opt" onclick="setExamMode('timed',this)"><div class="em-icon">⏱</div><div class="em-name">Ispitni</div><div class="em-desc">Vježba s ograničenjem od 90 s po pitanju</div></div>
       <div class="exam-mode-opt" onclick="setExamMode('blitz',this)"><div class="em-icon">⚡</div><div class="em-name">Blitz</div><div class="em-desc">30 sek po pitanju · maksimalni pritisak</div></div>
     </div>
   </div>
@@ -1671,7 +1673,7 @@ const _bodyHTML = `<div class="shell">
   <div id="quiz-container"></div>
   <div class="score-box" id="score"><div class="score-num" id="snum">0/12</div><div class="score-lbl" id="slbl"></div></div>
   <div class="cta">
-    <div><div class="cta-e">discere archive</div><div class="cta-t">Vježbaj sa stvarnim zadacima mature</div><div class="cta-s">Svi NCVVO zadaci 2010.–2026. uz detaljna objašnjenja.</div></div>
+    <div><div class="cta-e">discere archive</div><div class="cta-t">Vježbaj sa stvarnim zadacima mature</div><div class="cta-s">Odaberi dostupan rok i provjeri što možeš riješiti samostalno.</div></div>
     <a href="https://maturiraj.hr" class="cta-btn">Otvori Discere →</a>
   </div>
   <div class="matura-block">
@@ -1734,13 +1736,9 @@ function toggleSidebar(){var s=document.getElementById('sidebar');var o=document
 function closeSidebar(){document.getElementById('sidebar').classList.remove('mobile-open');document.getElementById('overlay').classList.remove('show');}
 
 /* ── TABS ── */
-var tabProgress=[41,50,88];
 function sw(i){
   document.querySelectorAll('.tab').forEach(function(t,j){t.classList.toggle('on',j===i);});
   document.querySelectorAll('.layer').forEach(function(l,j){l.classList.toggle('on',j===i);});
-  var p=tabProgress[i];
-  document.getElementById('prog-bar').style.width=p+'%';
-  document.getElementById('prog-pct').textContent=p+'%';
   if(i===2&&!quizInited){quizInited=true;renderQuiz();}
   window.scrollTo({top:0,behavior:'smooth'});
   try{sessionStorage.setItem('p08_tab',i);}catch(e){}
@@ -1845,7 +1843,6 @@ function drill(el,chosen){
   document.getElementById('dr-sc').textContent=drOk+' / '+drTot;
   document.getElementById('dr-next').style.display='inline-flex';
   document.getElementById('dr-bar').style.width=((drIdx+1)/drData.length*100)+'%';
-  updateProgress();
 }
 function nextDrill(){
   drIdx=(drIdx+1)%drData.length;drDone=false;
@@ -1854,7 +1851,6 @@ function nextDrill(){
   document.getElementById('dr-fb').className='drill-fb';
   document.getElementById('dr-next').style.display='none';
   document.querySelectorAll('.drill-opt').forEach(function(o){o.classList.remove('ok','ng','dis');});
-  updateProgress();
 }
 
 /* ── BUG FINDER ── */
@@ -1909,7 +1905,6 @@ function icp(icpId,qId,el,ok,fbId){
     var retry=document.getElementById(icpId+'-retry');if(retry)retry.classList.add('show');
     var score=['q1','q2','q3'].filter(function(q){return icpAnswered[icpId+'_'+q]===true;}).length;
     var sc=document.getElementById(icpId+'-sc');if(sc)sc.textContent=score+' / 3';
-    updateProgress();
   }
 }
 function retryIcp(icpId){
@@ -1929,7 +1924,6 @@ function toggleCP(n){
   var done=Object.values(cpState).filter(Boolean).length;
   var txt=document.getElementById('cp-txt');if(txt)txt.textContent=done+' / 5 potvrđeno';
   var ready=document.getElementById('cp-ready');if(ready)ready.style.display=done>=5?'inline':'none';
-  updateProgress();
 }
 
 /* ── SHOW ANS ── */
@@ -1974,25 +1968,7 @@ function updateNcvvoLiveStats(){
 }
 
 /* ── UPDATE PROGRESS ── */
-function updateProgress(){
-  var drillPts=drTot>0?Math.min(Math.round(drOk/drTot*8),8):0;
-  var cpDone=Object.values(cpState).filter(Boolean).length;
-  var cpPts=Math.round(cpDone/5*8);
-  var icpPts=0;
-  ['icp1','icp2','icp3'].forEach(function(icp){
-    var done=['q1','q2','q3'].filter(function(q){return icpAnswered[icp+'_'+q]!==undefined;}).length;
-    icpPts+=Math.round(done/3*4);
-  });
-  var quizPts=Object.keys(answered).length>0?Math.round(correct/total*16):0;
-  tabProgress[1]=Math.min(41+drillPts+icpPts+cpPts,50);
-  tabProgress[2]=Math.min(41+drillPts+icpPts+cpPts+quizPts,100);
-  var curTab=document.querySelector('.tab.on');
-  var curIdx=curTab?Array.from(document.querySelectorAll('.tab')).indexOf(curTab):0;
-  var p=tabProgress[curIdx];
-  document.getElementById('prog-bar').style.width=p+'%';
-  document.getElementById('prog-pct').textContent=p+'%';
-  try{localStorage.setItem('maturiraj_p08_prog',p);}catch(e){}
-}
+
 
 /* ── SOUND ── */
 var audioCtx=null;
@@ -2107,7 +2083,7 @@ function renderQuiz(){
 
 function qa(qid,idx,ok,eid){
   if(answered[qid]!==undefined)return;
-  answered[qid]=ok;
+  answered[qid]=ok;if(ok)svladanoUKvizu(qid);
   if(ok){correct++;soundCorrect();}else soundWrong();
   var qdata=ALL_QUESTIONS.find(function(q){return q.id===qid;});
   if(!qdata)return;
@@ -2125,9 +2101,8 @@ function qa(qid,idx,ok,eid){
     document.getElementById('snum').textContent=correct+'/'+total;
     var pct=Math.round(correct/total*100);
     document.getElementById('slbl').textContent=pct>=80?'Izvrsno! Spreman si za P09 →':pct>=60?'Dobro! Ponovi slabe točke.':'Ponovi gradivo P08 prije nastavka.';
-    if(s)s.classList.add('show');soundComplete();updateProgress();
+    if(s)s.classList.add('show');soundComplete();
   }
-  updateProgress();
 }
 
 function chkf(iid,fid,ans,key){
@@ -2278,21 +2253,7 @@ function drawLogGraph(){
 /* ── RESTORE TAB (mora biti na kraju, iza svih definicija) ── */
 (function(){try{var s=sessionStorage.getItem('p08_tab');if(s!==null){var i=parseInt(s);if(i>=0&&i<=2)sw(i);}}catch(e){}})();
 
-/* ── RESTORE PROGRESS (localStorage) ── */
-(function(){
-  try{
-    var saved=localStorage.getItem('maturiraj_p08_prog');
-    if(saved!==null){
-      var pct=parseInt(saved);
-      if(pct>0){
-        var bar=document.getElementById('prog-bar');
-        var lbl=document.getElementById('prog-pct');
-        if(bar)bar.style.width=pct+'%';
-        if(lbl)lbl.textContent=pct+'%';
-      }
-    }
-  }catch(e){}
-})();
+${napredakKviza('p08')}
 
 /* ── CONTEXTUAL FROM-BANNER ── */
 (function(){

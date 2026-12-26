@@ -1,3 +1,5 @@
+import { napredakKviza } from './napredak'
+
 /**
  * Maturiraj.hr — Mat A · P04
  * Maturiraj.hr — Mat A · P04 · Jednadžbe i Nejednadžbe
@@ -667,7 +669,7 @@ const _bodyHTML = `<div class="shell">
 
 <nav class="sidebar" id="sidebar">
   <div class="sb-brand"><div class="sb-logo"><svg viewBox="0 0 14 14" fill="none"><path d="M2 7h10M7 2l5 5-5 5" stroke="#060910" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div><div class="sb-name">Maturiraj.hr</div><div class="sb-sub">MAT A razina</div></div></div>
-  <div class="sb-prog-wrap"><div class="sb-prog-label"><span>napredak</span><span id="prog-pct">0%</span></div><div class="sb-prog-track"><div class="sb-prog-bar" id="prog-bar" style="width:0%"></div></div></div>
+  <div class="sb-prog-wrap"><div class="sb-prog-label"><span>Svladano u kvizu</span><span id="prog-pct">0%</span></div><div class="sb-prog-track"><div class="sb-prog-bar" id="prog-bar" style="width:0%"></div></div></div>
   <button class="sb-item" onclick="backToList()" style="padding:7px 14px;border:none;border-bottom:1px solid var(--bd);font-size:11px;color:var(--t3);font-family:var(--mono);letter-spacing:.3px;background:transparent;cursor:pointer;width:100%;text-align:left">← Sva poglavlja</button>
   <div class="sb-lbl">// Uvod</div>
   <button class="sb-item" onclick="navigateChapter('p00a')" style="background:transparent;border:none;cursor:pointer;text-align:left;width:100%"><span class="sb-dot"></span>00A · Kako koristiti skripte</button>
@@ -693,7 +695,7 @@ const _bodyHTML = `<div class="shell">
   <div class="sb-lbl">// Kalkulus</div>
   <button class="sb-item" onclick="navigateChapter('p16')" style="background:transparent;border:none;cursor:pointer;text-align:left;width:100%"><span class="sb-dot"></span>16 · Granice</button>
   <button class="sb-item" onclick="navigateChapter('p17')" style="background:transparent;border:none;cursor:pointer;text-align:left;width:100%"><span class="sb-dot"></span>17 · Derivacije</button>
-  <button class="sb-item" onclick="navigateChapter('p18')" style="background:transparent;border:none;cursor:pointer;text-align:left;width:100%"><span class="sb-dot"></span>18 · Integrali</button>
+  <button class="sb-item" onclick="navigateChapter('p18')" style="background:transparent;border:none;cursor:pointer;text-align:left;width:100%"><span class="sb-dot"></span>18 · Integrali (dodatno)</button>
   <button class="sb-item" onclick="navigateChapter('p19')" style="background:transparent;border:none;cursor:pointer;text-align:left;width:100%"><span class="sb-dot"></span>19 · Složeni maturalni zadaci</button>
   <button class="sb-item" onclick="navigateChapter('p20')" style="background:transparent;border:none;cursor:pointer;text-align:left;width:100%"><span class="sb-dot"></span>20 · Završna sistematizacija</button>
   <div class="sb-lbl">// Bonus</div>
@@ -722,7 +724,7 @@ const _bodyHTML = `<div class="shell">
     <div class="hero-orb"></div><div class="hero-orb2"></div>
     <div class="hero-eyebrow">poglavlje 04 od 21 · A razina · temelji</div>
     <h1 class="hero-title">Jednadžbe,<br><span>Nejednadžbe i Sustavi</span></h1>
-    <p class="hero-sub">Srce algebre — rješavanje jednadžbi je vještina koja se pojavljuje na svakom ispitu</p>
+    <p class="hero-sub">Prevedi zadane uvjete u jednadžbu i provjeri ima li rješenje smisla u kontekstu zadatka.</p>
     <div class="hero-meta">
       <span class="hchip b">5 tipova</span>
       <span class="hchip a">⭐ Najveća maturalna frekvencija</span>
@@ -1770,31 +1772,31 @@ const _bodyHTML = `<div class="shell">
 
   <!-- NCVVO BLOK -->
   <div class="ncvvo-real">
-    <div class="ncvvo-real-hd">📊 stvarni NCVVO zadaci — gdje učenici gube bodove</div>
+    <div class="ncvvo-real-hd">📊 Provjeri postupak i otkrij pogrešku</div>
     <div class="ncvvo-real-body">
       <div class="ncvvo-real-item">
-        <div class="ncvvo-real-meta"><span class="ncvvo-real-year">A razina · tipično</span>Kvadratna jednadžba · ~35% netočnih<span class="ncvvo-live-stat neutral" id="nlive-kv">kvadratna</span></div>
+        <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Vježba</span>Kvadratna jednadžba<span class="ncvvo-live-stat neutral" id="nlive-kv">kvadratna</span></div>
         <div class="ncvvo-real-q">Riješi: 3x² − 2x − 1 = 0</div>
         <div class="ncvvo-real-stat">Najčešća greška: <strong>računaju D = 4 − 12 = −8 umjesto 4 + 12 = 16 (zaborave c = −1)</strong></div>
         <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
         <div class="ncvvo-real-ans">a=3, b=−2, c=−1. D = 4+12 = 16. x₁,₂ = (2±4)/6<br>x₁ = 1, x₂ = −1/3<br>Provjera Viète: x₁+x₂ = <span class="frac"><span class="num">2</span><span class="den">3</span></span> = −<span class="frac"><span class="num">b</span><span class="den">a</span></span> ✓ · x₁·x₂ = −<span class="frac"><span class="num">1</span><span class="den">3</span></span> = <span class="frac"><span class="num">c</span><span class="den">a</span></span> ✓</div>
       </div>
       <div class="ncvvo-real-item">
-        <div class="ncvvo-real-meta"><span class="ncvvo-real-year">A razina · tipično</span>Apsolutna vrijednost · ~50% netočnih<span class="ncvvo-live-stat neutral" id="nlive-abs">|x|</span></div>
+        <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Vježba</span>Apsolutna vrijednost<span class="ncvvo-live-stat neutral" id="nlive-abs">|x|</span></div>
         <div class="ncvvo-real-q">Riješi: |3x − 1| = 2x + 4</div>
         <div class="ncvvo-real-stat">Najčešća greška: <strong>ne provjeravaju rješenja u originalnoj jednadžbi</strong></div>
         <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
         <div class="ncvvo-real-ans">Slučaj 1: 3x−1 = 2x+4 → x = 5. Provjera: |14|=14=14 ✓<br>Slučaj 2: 3x−1 = −(2x+4) → 5x = −3 → x = −<span class="frac"><span class="num">3</span><span class="den">5</span></span>. Provjera: |−<span class="frac"><span class="num">9</span><span class="den">5</span></span>−1|=14/5, 2(−<span class="frac"><span class="num">3</span><span class="den">5</span></span>)+4=14/5 ✓<br><strong>Rješenja: x = 5 i x = −3/5</strong></div>
       </div>
       <div class="ncvvo-real-item">
-        <div class="ncvvo-real-meta"><span class="ncvvo-real-year">A razina · tipično</span>Kvadratna nejednadžba · ~55% netočnih<span class="ncvvo-live-stat neutral" id="nlive-nj">nejednadžba</span></div>
+        <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Vježba</span>Kvadratna nejednadžba<span class="ncvvo-live-stat neutral" id="nlive-nj">nejednadžba</span></div>
         <div class="ncvvo-real-q">Riješi: −2x² + 8x − 6 &lt; 0</div>
         <div class="ncvvo-real-stat">Najčešća greška: <strong>ne obraćaju pažnju na negativan a — obrću interval</strong></div>
         <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
         <div class="ncvvo-real-ans">a=−2 &lt; 0 (parabola ∩). Nultočke: D=64−48=16 → x=(−8±4)/(−4) → x₁=1, x₂=3<br>a&lt;0, &lt;0 je IZVANA nultočaka → <strong>x ∈ (−∞,1) ∪ (3,+∞)</strong></div>
       </div>
       <div class="ncvvo-real-item">
-        <div class="ncvvo-real-meta"><span class="ncvvo-real-year">A razina · tipično</span>Sustav jednadžbi · ~30% netočnih<span class="ncvvo-live-stat neutral" id="nlive-sust">sustav</span></div>
+        <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Vježba</span>Sustav jednadžbi<span class="ncvvo-live-stat neutral" id="nlive-sust">sustav</span></div>
         <div class="ncvvo-real-q">Sustav: x² + y = 5 i x + y = 3</div>
         <div class="ncvvo-real-stat">Najčešća greška: <strong>ne provjere oba rješenja u obje jednadžbe</strong></div>
         <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
@@ -1870,7 +1872,7 @@ const _bodyHTML = `<div class="shell">
         <div class="em-icon">📖</div><div class="em-name">Standardni</div><div class="em-desc">s objašnjenjima · bez pritiska</div>
       </div>
       <div class="exam-mode-opt" onclick="setExamMode('timed',this)">
-        <div class="em-icon">⏱</div><div class="em-name">Ispitni</div><div class="em-desc">90 sek po pitanju · kao NCVVO</div>
+        <div class="em-icon">⏱</div><div class="em-name">Ispitni</div><div class="em-desc">Vježba s ograničenjem od 90 s po pitanju</div>
       </div>
       <div class="exam-mode-opt" onclick="setExamMode('blitz',this)">
         <div class="em-icon">⚡</div><div class="em-name">Blitz</div><div class="em-desc">30 sek po pitanju · maksimalni pritisak</div>
@@ -1911,7 +1913,7 @@ const _bodyHTML = `<div class="shell">
     <div>
       <div class="cta-e">discere archive</div>
       <div class="cta-t">Vježbaj sa stvarnim zadacima mature</div>
-      <div class="cta-s">Svi NCVVO zadaci 2010.–2026. uz detaljna objašnjenja.</div>
+      <div class="cta-s">Odaberi dostupan rok i provjeri što možeš riješiti samostalno.</div>
     </div>
     <a href="https://maturiraj.hr" class="cta-btn">Otvori Discere →</a>
   </div>
@@ -2002,13 +2004,9 @@ function toggleSidebar(){var s=document.getElementById('sidebar');var o=document
 function closeSidebar(){document.getElementById('sidebar').classList.remove('mobile-open');document.getElementById('overlay').classList.remove('show');}
 
 /* ── TABS + PROGRESS ── */
-var tabProgress=[24,50,88];
 function sw(i){
   document.querySelectorAll('.tab').forEach(function(t,j){t.classList.toggle('on',j===i);});
   document.querySelectorAll('.layer').forEach(function(l,j){l.classList.toggle('on',j===i);});
-  var p=tabProgress[i];
-  document.getElementById('prog-bar').style.width=p+'%';
-  document.getElementById('prog-pct').textContent=p+'%';
   if(i===2&&!quizInited){quizInited=true;renderQuiz();}
   window.scrollTo({top:0,behavior:'smooth'});
   try{sessionStorage.setItem('p04_tab',i);}catch(e){}
@@ -2121,7 +2119,6 @@ function drill(el,chosen){
   document.getElementById('dr-sc').textContent=drOk+' / '+drTot;
   document.getElementById('dr-next').style.display='inline-flex';
   document.getElementById('dr-bar').style.width=((drIdx+1)/drData.length*100)+'%';
-  updateProgress();
 }
 function nextDrill(){
   drIdx=(drIdx+1)%drData.length;drDone=false;
@@ -2130,7 +2127,6 @@ function nextDrill(){
   document.getElementById('dr-fb').className='drill-fb';
   document.getElementById('dr-next').style.display='none';
   document.querySelectorAll('.drill-opt').forEach(function(o){o.classList.remove('ok','ng','dis');});
-  updateProgress();
 }
 var _drq=document.getElementById('dr-q');if(_drq)_drq.textContent=drData[0].q;
 
@@ -2198,7 +2194,6 @@ function icp(icpId,qId,el,ok,fbId){
     var retry=document.getElementById(icpId+'-retry');if(retry)retry.classList.add('show');
     var score=['q1','q2','q3'].filter(function(q){return icpAnswered[icpId+'_'+q]===true;}).length;
     var sc=document.getElementById(icpId+'-sc');if(sc)sc.textContent=score+' / 3';
-    updateProgress();
   }
 }
 function retryIcp(icpId){
@@ -2219,7 +2214,6 @@ function toggleCP(n){
   var done=Object.values(cpState).filter(Boolean).length;
   var txt=document.getElementById('cp-txt');if(txt)txt.textContent=done+' / 5 potvrđeno';
   var ready=document.getElementById('cp-ready');if(ready)ready.style.display=done>=5?'inline':'none';
-  updateProgress();
 }
 
 /* ── SHOW ANS ── */
@@ -2272,25 +2266,7 @@ function updateNcvvoLiveStats(){
 }
 
 /* ── UPDATE PROGRESS ── */
-function updateProgress(){
-  var drillPts=drTot>0?Math.min(Math.round(drOk/drTot*8),8):0;
-  var cpDone=Object.values(cpState).filter(Boolean).length;
-  var cpPts=Math.round(cpDone/5*8);
-  var icpPts=0;
-  ['icp1','icp2','icp3','icp4','icp5'].forEach(function(icp){
-    var done=['q1','q2','q3'].filter(function(q){return icpAnswered[icp+'_'+q]!==undefined;}).length;
-    icpPts+=Math.round(done/3*3);
-  });
-  var quizPts=Object.keys(answered).length>0?Math.round(correct/total*16):0;
-  tabProgress[1]=Math.min(24+drillPts+icpPts+cpPts,50);
-  tabProgress[2]=Math.min(24+drillPts+icpPts+cpPts+quizPts,100);
-  var curTab=document.querySelector('.tab.on');
-  var curIdx=curTab?Array.from(document.querySelectorAll('.tab')).indexOf(curTab):0;
-  var p=tabProgress[curIdx];
-  document.getElementById('prog-bar').style.width=p+'%';
-  document.getElementById('prog-pct').textContent=p+'%';
-  try{localStorage.setItem('maturiraj_p04_prog',p);}catch(e){}
-}
+
 
 /* ── SOUND ENGINE ── */
 var audioCtx=null;
@@ -2433,7 +2409,7 @@ function renderQuiz(){
 
 function qa(qid,idx,ok,eid){
   if(answered[qid]!==undefined)return;
-  answered[qid]=ok;
+  answered[qid]=ok;if(ok)svladanoUKvizu(qid);
   if(ok){correct++;soundCorrect();}else soundWrong();
   var qdata=ALL_QUESTIONS.find(function(q){return q.id===qid;});
   if(!qdata)return;
@@ -2460,10 +2436,7 @@ function qa(qid,idx,ok,eid){
     document.getElementById('slbl').textContent=pct>=80?'Izvrsno! Spreman si za P06 →':pct>=60?'Dobro! Ponovi slabe točke.':'Ponovi gradivo P04 prije nastavka.';
     if(s)s.classList.add('show');
     soundComplete();
-    tabProgress[2]=Math.min(24+Math.round(correct/total*76),100);
-    updateProgress();
   }
-  updateProgress();
 }
 
 function chkf(iid,fid,ans,key){
@@ -2478,21 +2451,7 @@ function chkf(iid,fid,ans,key){
 /* ── RESTORE TAB ── */
 (function(){try{var s=sessionStorage.getItem('p04_tab');if(s!==null){var i=parseInt(s);if(i>=0&&i<=2)sw(i);}}catch(e){}})();
 
-/* ── RESTORE PROGRESS (localStorage) ── */
-(function(){
-  try{
-    var saved=localStorage.getItem('maturiraj_p04_prog');
-    if(saved!==null){
-      var pct=parseInt(saved);
-      if(pct>0){
-        var bar=document.getElementById('prog-bar');
-        var lbl=document.getElementById('prog-pct');
-        if(bar)bar.style.width=pct+'%';
-        if(lbl)lbl.textContent=pct+'%';
-      }
-    }
-  }catch(e){}
-})();
+${napredakKviza('p04')}
 
 /* ── CONTEXTUAL FROM-BANNER ── */
 (function(){

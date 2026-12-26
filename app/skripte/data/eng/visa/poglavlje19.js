@@ -1,11 +1,11 @@
 // Maturiraj.hr — Engleski viša razina
-// Poglavlje 19: Vokabular iFrazalni Glagoli
+// Poglavlje 19: Vokabular i frazalni glagoli
 // Auto-generirano — ne editirati ručno
 
 export const meta = {
   id: 19,
   slug: "poglavlje19",
-  title: "Vokabular iFrazalni Glagoli",
+  title: "Vokabular i frazalni glagoli",
   subtitle: "Academic word list \u00b7 frazalni glagoli \u00b7 collocations \u00b7 konfuzni parovi \u00b7 KWT vokabular",
   blok: 6,
   blokNaziv: "Finalni prep",
@@ -282,6 +282,9 @@ a{color:inherit;text-decoration:none}
 .paywall-cta:hover{transform:translateY(-1px);box-shadow:0 4px 18px rgba(201,162,39,0.4)}
 .paywall-note{text-align:center;font-family:var(--mono);font-size:10px;color:var(--t3);margin-top:10px}
 .paywall-note strong{color:#4CAF7D}
+
+/* Uski zasloni: kartice i tablice klize unutar sebe, stranica se ne širi. */
+@media(max-width:640px){.tabs-wrap{max-width:100%;overflow-x:auto}.layer table{display:block;max-width:100%;overflow-x:auto}.layer>div{max-width:100%;overflow-x:auto}}
 </style>
 </head>
 <body>
@@ -295,31 +298,31 @@ a{color:inherit;text-decoration:none}
     <span>←</span> Sva poglavlja
   </div>
   <div class="sb-label">// Blok 1 — Start + Ispit</div>
-  <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(1)" style="cursor:pointer"><span class="sb-dot"></span> 01 · Kako izgleda Engleski A</div>
+  <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(1)" style="cursor:pointer"><span class="sb-dot"></span> 01 · Engleski na državnoj maturi</div>
   <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(2)" style="cursor:pointer"><span class="sb-dot"></span> 02 · Kako koristiti skriptu</div>
   <div class="sb-label">// Blok 2 — Grammar Core</div>
   <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(3)" style="cursor:pointer"><span class="sb-dot"></span> 03 · Vremena koja se miješaju</div>
   <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(4)" style="cursor:pointer"><span class="sb-dot"></span> 04 · Perfect vremena</div>
   <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(5)" style="cursor:pointer"><span class="sb-dot"></span> 05 · Conditionals</div>
-  <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(6)" style="cursor:pointer"><span class="sb-dot"></span> 06 · Passive, Reported Speech</div>
-  <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(7)" style="cursor:pointer"><span class="sb-dot"></span> 07 · Modals, Articles, Quantifiers</div>
-  <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(8)" style="cursor:pointer"><span class="sb-dot"></span> 08 · Prepositions i Linkers</div>
+  <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(6)" style="cursor:pointer"><span class="sb-dot"></span> 06 · Passive i Reported Speech</div>
+  <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(7)" style="cursor:pointer"><span class="sb-dot"></span> 07 · Modali, članovi, kvantifikatori</div>
+  <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(8)" style="cursor:pointer"><span class="sb-dot"></span> 08 · Prijedlozi, linkeri, relative clauses</div>
   <div class="sb-label">// Blok 3 — Use of English</div>
-  <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(9)" style="cursor:pointer"><span class="sb-dot"></span> 09 · Što zadatak testira</div>
-  <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(10)" style="cursor:pointer"><span class="sb-dot"></span> 10 · Gap fill i MCQ</div>
-  <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(11)" style="cursor:pointer"><span class="sb-dot"></span> 11 · Word formation</div>
-  <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(12)" style="cursor:pointer"><span class="sb-dot"></span> 12 · Najčešće zamke</div>
+  <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(9)" style="cursor:pointer"><span class="sb-dot"></span> 09 · Word formation</div>
+  <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(10)" style="cursor:pointer"><span class="sb-dot"></span> 10 · Dopunjavanje ponuđenim riječima</div>
+  <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(11)" style="cursor:pointer"><span class="sb-dot"></span> 11 · Key word transformation</div>
+  <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(12)" style="cursor:pointer"><span class="sb-dot"></span> 12 · Multiple choice cloze</div>
   <div class="sb-label">// Blok 4 — Writing</div>
-  <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(13)" style="cursor:pointer"><span class="sb-dot"></span> 13 · Dobar maturalni esej</div>
-  <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(14)" style="cursor:pointer"><span class="sb-dot"></span> 14 · Struktura eseja</div>
-  <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(15)" style="cursor:pointer"><span class="sb-dot"></span> 15 · Linking words i vocabulary</div>
-  <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(16)" style="cursor:pointer"><span class="sb-dot"></span> 16 · Greške + model essay</div>
+  <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(13)" style="cursor:pointer"><span class="sb-dot"></span> 13 · Esej — argumentacija</div>
+  <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(14)" style="cursor:pointer"><span class="sb-dot"></span> 14 · Esej — bodovanje i greške</div>
+  <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(15)" style="cursor:pointer"><span class="sb-dot"></span> 15 · E-mail i formalno pismo</div>
+  <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(16)" style="cursor:pointer"><span class="sb-dot"></span> 16 · Članak i recenzija</div>
   <div class="sb-label">// Blok 5 — Reading + Listening</div>
-  <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(17)" style="cursor:pointer"><span class="sb-dot"></span> 17 · Reading strategije</div>
-  <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(18)" style="cursor:pointer"><span class="sb-dot"></span> 18 · Listening strategije</div>
+  <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(17)" style="cursor:pointer"><span class="sb-dot"></span> 17 · Reading i listening — strategija</div>
+  <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(18)" style="cursor:pointer"><span class="sb-dot"></span> 18 · Reading — tipovi pitanja</div>
   <div class="sb-label">// Blok 6 — Vocab + Exam</div>
-  <div class="sb-item active" onclick="closeMobDrawer();navigateChapter(19)" style="cursor:pointer"><span class="sb-dot"></span> 19 · Vocabulary for Matura</div>
-  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(20)" style="cursor:pointer"><span class="sb-dot"></span> 20 · Final Exam Survival</div>
+  <div class="sb-item active" onclick="closeMobDrawer();navigateChapter(19)" style="cursor:pointer"><span class="sb-dot"></span> 19 · Vokabular i frazalni glagoli</div>
+  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(20)" style="cursor:pointer"><span class="sb-dot"></span> 20 · Završna priprema</div>
 </div>
 
 
@@ -335,32 +338,32 @@ a{color:inherit;text-decoration:none}
     <span style="font-size:10px">←</span> Sva poglavlja
   </div>
   <div class="sb-label">// Blok 1 — Start + Ispit</div>
-  <div class="sb-item done-ch" onclick="navigateChapter(1)" style="cursor:pointer"><span class="sb-dot"></span>01 · Kako izgleda Engleski A</div>
+  <div class="sb-item done-ch" onclick="navigateChapter(1)" style="cursor:pointer"><span class="sb-dot"></span>01 · Engleski na državnoj maturi</div>
   <div class="sb-item done-ch" onclick="navigateChapter(2)" style="cursor:pointer"><span class="sb-dot"></span>02 · Kako koristiti skriptu</div>
   <div class="sb-label">// Blok 2 — Grammar Core</div>
   <div class="sb-item done-ch" onclick="navigateChapter(3)" style="cursor:pointer"><span class="sb-dot"></span>03 · Vremena koja se miješaju</div>
   <div class="sb-item done-ch" onclick="navigateChapter(4)" style="cursor:pointer"><span class="sb-dot"></span>04 · Perfect vremena</div>
   <div class="sb-item done-ch" onclick="navigateChapter(5)" style="cursor:pointer"><span class="sb-dot"></span>05 · Conditionals</div>
-  <div class="sb-item done-ch" onclick="navigateChapter(6)" style="cursor:pointer"><span class="sb-dot"></span>06 · Passive, Reported Speech</div>
-  <div class="sb-item done-ch" onclick="navigateChapter(7)" style="cursor:pointer"><span class="sb-dot"></span>07 · Modals, Articles, Quantifiers</div>
-  <div class="sb-item done-ch" onclick="navigateChapter(8)" style="cursor:pointer"><span class="sb-dot"></span>08 · Prepositions i Linkers</div>
+  <div class="sb-item done-ch" onclick="navigateChapter(6)" style="cursor:pointer"><span class="sb-dot"></span>06 · Passive i Reported Speech</div>
+  <div class="sb-item done-ch" onclick="navigateChapter(7)" style="cursor:pointer"><span class="sb-dot"></span>07 · Modali, članovi, kvantifikatori</div>
+  <div class="sb-item done-ch" onclick="navigateChapter(8)" style="cursor:pointer"><span class="sb-dot"></span>08 · Prijedlozi, linkeri, relative clauses</div>
   <div class="sb-label">// Blok 3 — Use of English</div>
-  <div class="sb-item done-ch" onclick="navigateChapter(9)" style="cursor:pointer"><span class="sb-dot"></span>09 · Što zadatak testira</div>
-  <div class="sb-item done-ch" onclick="navigateChapter(10)" style="cursor:pointer"><span class="sb-dot"></span>10 · Gap fill i MCQ</div>
-  <div class="sb-item done-ch" onclick="navigateChapter(11)" style="cursor:pointer"><span class="sb-dot"></span>11 · Word formation</div>
-  <div class="sb-item done-ch" onclick="navigateChapter(12)" style="cursor:pointer"><span class="sb-dot"></span>12 · Najčešće zamke</div>
+  <div class="sb-item done-ch" onclick="navigateChapter(9)" style="cursor:pointer"><span class="sb-dot"></span>09 · Word formation</div>
+  <div class="sb-item done-ch" onclick="navigateChapter(10)" style="cursor:pointer"><span class="sb-dot"></span>10 · Dopunjavanje ponuđenim riječima</div>
+  <div class="sb-item done-ch" onclick="navigateChapter(11)" style="cursor:pointer"><span class="sb-dot"></span>11 · Key word transformation</div>
+  <div class="sb-item done-ch" onclick="navigateChapter(12)" style="cursor:pointer"><span class="sb-dot"></span>12 · Multiple choice cloze</div>
   <div class="sb-label">// Blok 4 — Writing</div>
-  <div class="sb-item done-ch" onclick="navigateChapter(13)" style="cursor:pointer"><span class="sb-dot"></span>13 · Dobar maturalni esej</div>
-  <div class="sb-item done-ch" onclick="navigateChapter(14)" style="cursor:pointer"><span class="sb-dot"></span>14 · Struktura eseja</div>
-  <div class="sb-item done-ch" onclick="navigateChapter(15)" style="cursor:pointer"><span class="sb-dot"></span>15 · Linking words i vocabulary</div>
-  <div class="sb-item done-ch" onclick="navigateChapter(16)" style="cursor:pointer"><span class="sb-dot"></span>16 · Greške + model essay</div>
+  <div class="sb-item done-ch" onclick="navigateChapter(13)" style="cursor:pointer"><span class="sb-dot"></span>13 · Esej — argumentacija</div>
+  <div class="sb-item done-ch" onclick="navigateChapter(14)" style="cursor:pointer"><span class="sb-dot"></span>14 · Esej — bodovanje i greške</div>
+  <div class="sb-item done-ch" onclick="navigateChapter(15)" style="cursor:pointer"><span class="sb-dot"></span>15 · E-mail i formalno pismo</div>
+  <div class="sb-item done-ch" onclick="navigateChapter(16)" style="cursor:pointer"><span class="sb-dot"></span>16 · Članak i recenzija</div>
   <div class="sb-label">// Blok 5 — Reading + Listening</div>
-  <div class="sb-item done-ch" onclick="navigateChapter(17)" style="cursor:pointer"><span class="sb-dot"></span>17 · Reading strategije</div>
-  <div class="sb-item done-ch" onclick="navigateChapter(18)" style="cursor:pointer"><span class="sb-dot"></span>18 · Listening strategije</div>
+  <div class="sb-item done-ch" onclick="navigateChapter(17)" style="cursor:pointer"><span class="sb-dot"></span>17 · Reading i listening — strategija</div>
+  <div class="sb-item done-ch" onclick="navigateChapter(18)" style="cursor:pointer"><span class="sb-dot"></span>18 · Reading — tipovi pitanja</div>
   <div class="sb-label">// Blok 6 — Vocab + Exam</div>
-  <div class="sb-item active" onclick="navigateChapter(19)" style="cursor:pointer"><span class="sb-dot"></span>19 · Vocabulary for Matura</div>
-  <div class="sb-item" onclick="navigateChapter(20)" style="cursor:pointer"><span class="sb-dot"></span>20 · Final Exam Survival</div>
-<div class="sb-footer">19 / 20 · vocabulary for matura<br>maturiraj.hr</div>
+  <div class="sb-item active" onclick="navigateChapter(19)" style="cursor:pointer"><span class="sb-dot"></span>19 · Vokabular i frazalni glagoli</div>
+  <div class="sb-item" onclick="navigateChapter(20)" style="cursor:pointer"><span class="sb-dot"></span>20 · Završna priprema</div>
+<div class="sb-footer">19 / 20 · vokabular i frazalni glagoli<br>maturiraj.hr</div>
 </nav>
 
 
@@ -410,11 +413,11 @@ a{color:inherit;text-decoration:none}
       <span class="pill pill-amber">KWT vokabular</span>
       <span class="pill pill-red">False friends</span>
     </div>
-    <div class="sec-label">// što se testira i gdje</div>
+    <div class="sec-label">// gdje ti vokabular treba</div>
     <div class="stat-grid">
-      <div class="stat-card"><div class="stat-icon blue">KWT</div><div class="stat-name">Key Word Transformation</div><div class="stat-desc">Zahtijeva poznavanje sinonima, idioma, frazalnih glagola i gramatičkih ekvivalenata. Vokabular je ključan.</div></div>
-      <div class="stat-card"><div class="stat-icon green">MCC</div><div class="stat-name">Multiple Choice Cloze</div><div class="stat-desc">Testira collocations i razliku između sličnih riječi. Nije gramatika — nego točna kombinacija vokabulara.</div></div>
-      <div class="stat-card"><div class="stat-icon gold">Writing</div><div class="stat-name">Esej i e-mail</div><div class="stat-desc">Bogatiji vokabular = viši bod za vokabular (5/5). Collocations, akademski izrazi i formal register.</div></div>
+      <div class="stat-card"><div class="stat-icon blue">KWT</div><div class="stat-name">Key Word Transformation</div><div class="stat-desc">Dodatna vježba (nije na ispitu): sinonimi, idiomi i frazalni glagoli pomažu ti prepoznati parafrazu.</div></div>
+      <div class="stat-card"><div class="stat-icon green">MCC</div><div class="stat-name">Multiple Choice Cloze</div><div class="stat-desc">Skupina 4 na ispitu (8 zadataka): kolokacije, razlike između sličnih riječi i gramatika.</div></div>
+      <div class="stat-card"><div class="stat-icon gold">Writing</div><div class="stat-name">Esej</div><div class="stat-desc">Bogatiji vokabular = viši bod za vokabular (5/5). Collocations, akademski izrazi i formal register.</div></div>
       <div class="stat-card"><div class="stat-icon violet">Reading</div><div class="stat-name">Parafraz u reading</div><div class="stat-desc">Prepoznavanje sinonima između pitanja i teksta. Više vokabulara = brže i točnije odgovaranje.</div></div>
     </div>
     <div class="sec-label">// 3 kategorije vokabulara koje donose bodove</div>
@@ -433,11 +436,11 @@ a{color:inherit;text-decoration:none}
       <div class="reveal-q"><span class="rq-icon">🟡</span><span>Collocations — najčešće MCC greške</span><span class="reveal-arrow">▼</span></div>
       <div class="reveal-ans">
         <b>Što su collocations?</b> Kombinacije riječi koje idu zajedno — ne možeš ih logički izvesti, moraš ih napamet naučiti.<br><br>
-        <span class="bad">✗ make a decision</span> — ne "do a decision"<br>
-        <span class="bad">✗ take a photo</span> — ne "make a photo"<br>
-        <span class="bad">✗ do research</span> — ne "make research"<br>
-        <span class="bad">✗ have a conversation</span> — ne "make a conversation"<br>
-        <span class="bad">✗ pay attention</span> — ne "give attention"<br><br>
+        <span class="bad">✓ make a decision — ne „do a decision”</span><br>
+        <span class="bad">✓ take a photo — ne „make a photo”</span><br>
+        <span class="bad">✓ do research — ne „make research”</span><br>
+        <span class="bad">✓ have a conversation — ne „make a conversation”</span><br>
+        <span class="bad">✓ pay attention — ne „give attention”</span><br><br>
         <span class="note">Tip: Uči glagol i imenicu zajedno kao jednu frazu, ne odvojeno.</span>
       </div>
     </div>
@@ -447,10 +450,10 @@ a{color:inherit;text-decoration:none}
         <b>Actually</b> ≠ "aktualno" → znači "zapravo, u stvari"<br>
         <b>Eventually</b> ≠ "eventualno" → znači "na kraju, konačno"<br>
         <b>Sympathetic</b> ≠ "simpatičan" → znači "suosjećajan"<br>
-        <b>Sensitive</b> ≠ "senzacionalan" → znači "osjetljiv"<br>
-        <b>Embarrassed</b> ≠ "u neprilici zbog financija" → znači "postiđen"<br>
+        <b>Sensible ≠ "senzibilan" → znači "razuman" (sensitive = osjetljiv)</b><br>
+        <b>Fabric ≠ "fabrika" → znači "tkanina" (factory = tvornica)</b><br>
         <b>Ordinary</b> ≠ "ordinaran" → znači "običan, svakodnevan"<br>
-        <b>Comprehensive</b> ≠ "kompromis" → znači "sveobuhvatan"
+        <b>Comprehensive ≠ "razumljiv" → znači "sveobuhvatan"</b>
       </div>
     </div>
     <div class="sec-label" style="margin-top:28px">// checkpoint</div>
@@ -580,10 +583,10 @@ a{color:inherit;text-decoration:none}
     <div class="callout callout-warn">
       <div class="callout-icon">⚠️</div>
       <div class="callout-body">
-        <div class="callout-title">Najčešće colocation greške</div>
+        <div class="callout-title">Najčešće greške u kolokacijama</div>
         <div class="callout-text">
           <b>make homework</b> → do homework &nbsp;·&nbsp; <b>do a mistake</b> → make a mistake<br>
-          <b>make research</b> → do research &nbsp;·&nbsp; <b>take a decision</b> → make a decision<br>
+          <b>make research → do research · do a decision → make a decision</b><br>
           <b>do a photo</b> → take a photo &nbsp;·&nbsp; <b>give attention</b> → pay attention
         </div>
       </div>
@@ -606,7 +609,7 @@ a{color:inherit;text-decoration:none}
         <div style="display:grid;grid-template-columns:160px 1fr 1fr;border-bottom:1px solid var(--bd)"><div style="padding:8px 14px;font-family:var(--mono);font-size:11px;font-weight:700;color:var(--blue);border-right:1px solid var(--bd)">raise / rise</div><div style="padding:8px 14px;font-size:12.5px;color:var(--t2);border-right:1px solid var(--bd)"><b style="color:var(--t1)">raise</b> = podići nešto (prijelazni)</div><div style="padding:8px 14px;font-size:12.5px;color:var(--t2)"><b style="color:var(--t1)">rise</b> = porasti (neprijelazni)</div></div>
         <div style="display:grid;grid-template-columns:160px 1fr 1fr;border-bottom:1px solid var(--bd)"><div style="padding:8px 14px;font-family:var(--mono);font-size:11px;font-weight:700;color:var(--blue);border-right:1px solid var(--bd)">lay / lie</div><div style="padding:8px 14px;font-size:12.5px;color:var(--t2);border-right:1px solid var(--bd)"><b style="color:var(--t1)">lay</b> = položiti (prijelazni; laid)</div><div style="padding:8px 14px;font-size:12.5px;color:var(--t2)"><b style="color:var(--t1)">lie</b> = ležati (neprijelazni; lay)</div></div>
         <div style="display:grid;grid-template-columns:160px 1fr 1fr;border-bottom:1px solid var(--bd)"><div style="padding:8px 14px;font-family:var(--mono);font-size:11px;font-weight:700;color:var(--blue);border-right:1px solid var(--bd)">accept / except</div><div style="padding:8px 14px;font-size:12.5px;color:var(--t2);border-right:1px solid var(--bd)"><b style="color:var(--t1)">accept</b> = prihvatiti (glagol)</div><div style="padding:8px 14px;font-size:12.5px;color:var(--t2)"><b style="color:var(--t1)">except</b> = osim, izuzev (prijedlog)</div></div>
-        <div style="display:grid;grid-template-columns:160px 1fr 1fr;border-bottom:1px solid var(--bd)"><div style="padding:8px 14px;font-family:var(--mono);font-size:11px;font-weight:700;color:var(--blue);border-right:1px solid var(--bd)">principal / principle</div><div style="padding:8px 14px;font-size:12.5px;color:var(--t2);border-right:1px solid var(--bd)"><b style="color:var(--t1)">principal</b> = gl./prigl. = ravnatelj/glavni</div><div style="padding:8px 14px;font-size:12.5px;color:var(--t2)"><b style="color:var(--t1)">principle</b> = imenica = načelo, princip</div></div>
+        <div style="display:grid;grid-template-columns:160px 1fr 1fr;border-bottom:1px solid var(--bd)"><div style="padding:8px 14px;font-family:var(--mono);font-size:11px;font-weight:700;color:var(--blue);border-right:1px solid var(--bd)">principal / principle</div><div style="padding:8px 14px;font-size:12.5px;color:var(--t2);border-right:1px solid var(--bd)"><b style="color:var(--t1)">principal = imenica/pridjev = ravnatelj/glavni</b></div><div style="padding:8px 14px;font-size:12.5px;color:var(--t2)"><b style="color:var(--t1)">principle</b> = imenica = načelo, princip</div></div>
         <div style="display:grid;grid-template-columns:160px 1fr 1fr"><div style="padding:8px 14px;font-family:var(--mono);font-size:11px;font-weight:700;color:var(--blue);border-right:1px solid var(--bd)">economic / economical</div><div style="padding:8px 14px;font-size:12.5px;color:var(--t2);border-right:1px solid var(--bd)"><b style="color:var(--t1)">economic</b> = koji se tiče ekonomije</div><div style="padding:8px 14px;font-size:12.5px;color:var(--t2)"><b style="color:var(--t1)">economical</b> = štedljiv, jeftin</div></div>
       </div>
     </div>
@@ -621,7 +624,7 @@ a{color:inherit;text-decoration:none}
           eventually = "eventualno"<br>
           sympathetic = "simpatičan"<br>
           sensible = "senzibilan"<br>
-          embarrassed = "u financijskim…"<br>
+          fabric = "fabrika"<br>
           ordinary = "ordinaran"<br>
           assist = "asistirati (kao asist.)"
         </div>
@@ -633,7 +636,7 @@ a{color:inherit;text-decoration:none}
           eventually = <b style="color:var(--t1)">na kraju</b><br>
           sympathetic = <b style="color:var(--t1)">suosjećajan</b><br>
           sensible = <b style="color:var(--t1)">razuman, mudar</b><br>
-          embarrassed = <b style="color:var(--t1)">postiđen</b><br>
+          <b style="color:var(--t1)">fabric = tkanina</b><br>
           ordinary = <b style="color:var(--t1)">običan, svakodnevan</b><br>
           assist = <b style="color:var(--t1)">pomoći (nekome)</b>
         </div>
@@ -642,7 +645,7 @@ a{color:inherit;text-decoration:none}
 
     <!-- KWT VOCAB -->
     <div id="sec-kwt-vocab" class="sec-label" style="margin-top:36px">// kwt vokabular — najvažnije transformacije</div>
-    <p class="prose">KWT zadatak traži preciznu zamjenu. Ove kombinacije se pojavljuju redovito — nauči ih kao parove.</p>
+    <p class="prose">Parovi istog značenja za vježbu parafraziranja — nauči ih zajedno.</p>
     <div style="background:var(--bg-card);border:1px solid var(--bd-mid);border-radius:var(--r3);overflow:hidden;margin:14px 0 24px">
       <div style="display:grid;grid-template-columns:1fr 1fr;border-bottom:1px solid var(--bd)">
         <div style="padding:9px 14px;font-family:var(--mono);font-size:10px;font-weight:700;letter-spacing:1.5px;color:var(--t3);border-right:1px solid var(--bd);background:var(--bg-surface)">ORIGINAL</div>
@@ -716,10 +719,10 @@ a{color:inherit;text-decoration:none}
       <div class="q-opts">
         <div class="q-opt" onclick="qAnswer(this,'q2',true)"><div class="q-letter">A</div>done</div>
         <div class="q-opt" onclick="qAnswer(this,'q2',false)"><div class="q-letter">B</div>made</div>
-        <div class="q-opt" onclick="qAnswer(this,'q2',false)"><div class="q-letter">C</div>caused</div>
+        <div class="q-opt" onclick="qAnswer(this,'q2',false)"><div class="q-letter">C</div>given</div>
         <div class="q-opt" onclick="qAnswer(this,'q2',false)"><div class="q-letter">D</div>taken</div>
       </div>
-      <div class="q-expl" id="qe2"><div class="expl-ok">✓ Točno — "do damage" je fiksna kolokacija. "Make damage" ne postoji. "Caused damage" je gramatički ispravno ali u MCC kontekstu gdje se testira do/make — "done" je točan odgovor. C bi bio točan u drugom kontekstu, ali B i D su potpuno krivi.</div></div>
+      <div class="q-expl" id="qe2"><div class="expl-ok">✓ Točno — "do damage" je fiksna kolokacija. "Make damage" ne postoji. Točno je i "cause damage", ali nije ponuđeno. "Give damage" i "take damage" ovdje ne odgovaraju.</div></div>
     </div>
 
     <div class="q-block" id="q3">
@@ -730,7 +733,7 @@ a{color:inherit;text-decoration:none}
         <div class="q-opt" onclick="qAnswer(this,'q3',false)"><div class="q-letter">C</div>currently</div>
         <div class="q-opt" onclick="qAnswer(this,'q3',false)"><div class="q-letter">D</div>lately</div>
       </div>
-      <div class="q-expl" id="qe3"><div class="expl-ok">✓ Točno je A — "actually" = zapravo (naglašava šokantnu informaciju). "Eventually" = na kraju (impliciralo bi da se to dogadalo postupno). "Currently" = trenutačno (ne odgovara prošlom vremenu + kontekstu šoka). "Lately" = posljednjih dana (ne naglašava iznenađenost).</div></div>
+      <div class="q-expl" id="qe3"><div class="expl-ok">✓ Točno je A — "actually" = zapravo (naglašava šokantnu informaciju). "Eventually" = na kraju (impliciralo bi da se to događalo postupno). "Currently" = trenutačno (ne odgovara prošlom vremenu + kontekstu šoka). "Lately" = posljednjih dana (ne naglašava iznenađenost).</div></div>
     </div>
 
     <div class="q-block" id="q4">
@@ -756,9 +759,9 @@ a{color:inherit;text-decoration:none}
     </div>
 
     <div class="discere-box" style="margin-top:28px">
-      <div class="discere-hd"><div class="discere-hd-icon">🏁</div><div class="discere-hd-text">Zadnje poglavlje — Finalni simulator</div></div>
+      <div class="discere-hd"><div class="discere-hd-icon">🏁</div><div class="discere-hd-text">Zadnje poglavlje — Završna priprema</div></div>
       <div class="discere-body">
-        <div class="discere-desc">Poglavlje 20 donosi <b>finalni simulator mature</b> — sve cjeline, realni uvjeti, kompletna priprema.</div>
+        <div class="discere-desc">Poglavlje 20 donosi plan za dan ispita, kartice s pravilima i završni checklist.</div>
         <button class="discere-btn" onclick="navigateChapter(20)">Poglavlje 20 →</button>
       </div>
     </div>
@@ -767,7 +770,7 @@ a{color:inherit;text-decoration:none}
     <div class="discere-box" style="margin-top:28px">
       <div class="discere-hd"><div class="discere-hd-icon">🚀</div><div class="discere-hd-text">Vježbaj na Discere</div></div>
       <div class="discere-body">
-        <div class="discere-desc">Uvježbao/la si vokabular i frazalne glagole. Provjeri koliko ih zaista znaš na <b>Discere flashcard driilu</b>.</div>
+        <div class="discere-desc">Uvježbao/la si vokabular i frazalne glagole. Provjeri koliko ih zaista znaš na <b>Discere flashcard drillu</b>.</div>
         <button class="discere-btn" onclick="openDiscere()">Otvori Discere →</button>
       </div>
     </div>
@@ -824,7 +827,7 @@ a{color:inherit;text-decoration:none}
 
 <div class="nav-row">
       <span class="nav-btn" onclick="switchTab(1)">← Vokabular</span>
-      <button class="nav-btn primary" onclick="navigateChapter(20)">Poglavlje 20: Finalni simulator →</button>
+      <button class="nav-btn primary" onclick="navigateChapter(20)">Poglavlje 20: Završna priprema →</button>
     </div>
   </div><!-- /l2 -->
 </div>
@@ -1096,13 +1099,14 @@ function navigateChapter(n){
   if(window.parent && window.parent !== window){
     window.parent.postMessage({type:'maturiraj:navigateChapter',chapter:n},'*');
   }
+}
 
 function backToList(){
   if(window.parent && window.parent !== window){
     window.parent.postMessage({type:'maturiraj:backToList'},'*');
   }
 }
-}
+
 </script>
 
 <div class="paywall-modal" id="paywall-modal" onclick="if(event.target===this)closePaywall()" role="dialog" aria-modal="true" aria-labelledby="pw-h">

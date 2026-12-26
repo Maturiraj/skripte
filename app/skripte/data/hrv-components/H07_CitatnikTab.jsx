@@ -31,7 +31,7 @@ const CITATI = [
   { id:"h07c01", cat:"raskolj", diff:"basic",    tez:[1,3], mustKnow:true,
     author:"Dostojevski", work:"Zločin i kazna, I dio — Raskoljnikovljeva teorija",
     txt:`„Običan čovjek je dužan biti poslušan — nema prava prekršiti zakon. A neobičan čovjek ima pravo… pravo prolaziti preko leša u ime svoje ideje."`,
-    useHtml:`<b>temeljni citat za Tezu 1 i 3</b> — teorija nadčovjeka. Raskoljnikov u članku „O zločinu" dijeli ljude na obične i neobične. <em>Anticipira Nietzscheovog Übermensch-a.</em> Neizostavan za esej o teoriji.` },
+    useHtml:`<b>temeljni citat za Tezu 1 i 3</b> — podjela na obične i neobične ljude. Raskoljnikov u članku „O zločinu" dijeli ljude na obične i neobične. Neizostavan za esej o teoriji.` },
 
   { id:"h07c02", cat:"raskolj", diff:"basic",    tez:[1,3], mustKnow:true,
     author:"Dostojevski", work:"Zločin i kazna, III dio — Porfirijev drugi susret",
@@ -208,7 +208,7 @@ const CITATI = [
   { id:"h07c32", cat:"kontekst", diff:"advanced", tez:[3],   mustKnow:false,
     author:"Albert Camus", work:"Pobunjeni čovjek (1951.)",
     txt:`„Ivan Karamazov i Raskoljnikov — dva lica iste pobune. Ali Dostojevski zna da pobuna bez ljubavi postaje destrukcija."`,
-    useHtml:`Camus <em>povezuje Dostojevskog s egzistencijalizmom 20. st</em>. <b>Stranac</b> (Camus, obvezatno 2026 za maturu) ima slične teme. Za Tezu 3 i 7 — Dostojevski kao proročanski pisac. Napredno za esejsku širinu.` },
+    useHtml:`Camus <em>povezuje Dostojevskog s egzistencijalizmom 20. st</em>. <b>Stranac</b> (Camus, obvezatno 2027 za maturu) ima slične teme. Za Tezu 3 i 7 — Dostojevski kao proročanski pisac. Napredno za esejsku širinu.` },
 ];
 
 /* ── helpers ── */

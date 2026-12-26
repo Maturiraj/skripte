@@ -1,12 +1,12 @@
 // Maturiraj.hr — Engleski viša razina
-// Poglavlje 13: Esej —Argumentacija
+// Poglavlje 13: Esej — argumentacija
 // Auto-generirano — ne editirati ručno
 
 export const meta = {
   id: 13,
   slug: "poglavlje13",
-  title: "Esej \u2014Argumentacija",
-  subtitle: "Cjeline 2 i 3 \u00b7 180\u2013200 words \u00b7 for and against \u00b7 uvod / argumenti / kontra / zaklju\u010dak",
+  title: "Esej — argumentacija",
+  subtitle: "Pisanje · 200–250 riječi · uvod · dvije strane · zaključak",
   blok: 4,
   blokNaziv: "Writing",
   prev: 12,
@@ -277,6 +277,9 @@ a{color:inherit;text-decoration:none}
 .paywall-cta:hover{transform:translateY(-1px);box-shadow:0 4px 18px rgba(201,162,39,0.4)}
 .paywall-note{text-align:center;font-family:var(--mono);font-size:10px;color:var(--t3);margin-top:10px}
 .paywall-note strong{color:#4CAF7D}
+
+/* Uski zasloni: kartice i tablice klize unutar sebe, stranica se ne širi. */
+@media(max-width:640px){.tabs-wrap{max-width:100%;overflow-x:auto}.layer table{display:block;max-width:100%;overflow-x:auto}.layer>div{max-width:100%;overflow-x:auto}}
 </style>
 </head>
 <body>
@@ -290,31 +293,31 @@ a{color:inherit;text-decoration:none}
     <span>←</span> Sva poglavlja
   </div>
   <div class="sb-label">// Blok 1 — Start + Ispit</div>
-  <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(1)" style="cursor:pointer"><span class="sb-dot"></span> 01 · Kako izgleda Engleski A</div>
+  <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(1)" style="cursor:pointer"><span class="sb-dot"></span> 01 · Engleski na državnoj maturi</div>
   <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(2)" style="cursor:pointer"><span class="sb-dot"></span> 02 · Kako koristiti skriptu</div>
   <div class="sb-label">// Blok 2 — Grammar Core</div>
   <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(3)" style="cursor:pointer"><span class="sb-dot"></span> 03 · Vremena koja se miješaju</div>
   <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(4)" style="cursor:pointer"><span class="sb-dot"></span> 04 · Perfect vremena</div>
   <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(5)" style="cursor:pointer"><span class="sb-dot"></span> 05 · Conditionals</div>
-  <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(6)" style="cursor:pointer"><span class="sb-dot"></span> 06 · Passive, Reported Speech</div>
-  <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(7)" style="cursor:pointer"><span class="sb-dot"></span> 07 · Modals, Articles, Quantifiers</div>
-  <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(8)" style="cursor:pointer"><span class="sb-dot"></span> 08 · Prepositions i Linkers</div>
+  <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(6)" style="cursor:pointer"><span class="sb-dot"></span> 06 · Passive i Reported Speech</div>
+  <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(7)" style="cursor:pointer"><span class="sb-dot"></span> 07 · Modali, članovi, kvantifikatori</div>
+  <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(8)" style="cursor:pointer"><span class="sb-dot"></span> 08 · Prijedlozi, linkeri, relative clauses</div>
   <div class="sb-label">// Blok 3 — Use of English</div>
-  <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(9)" style="cursor:pointer"><span class="sb-dot"></span> 09 · Što zadatak testira</div>
-  <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(10)" style="cursor:pointer"><span class="sb-dot"></span> 10 · Gap fill i MCQ</div>
-  <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(11)" style="cursor:pointer"><span class="sb-dot"></span> 11 · Word formation</div>
-  <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(12)" style="cursor:pointer"><span class="sb-dot"></span> 12 · Najčešće zamke</div>
+  <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(9)" style="cursor:pointer"><span class="sb-dot"></span> 09 · Word formation</div>
+  <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(10)" style="cursor:pointer"><span class="sb-dot"></span> 10 · Dopunjavanje ponuđenim riječima</div>
+  <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(11)" style="cursor:pointer"><span class="sb-dot"></span> 11 · Key word transformation</div>
+  <div class="sb-item done-ch" onclick="closeMobDrawer();navigateChapter(12)" style="cursor:pointer"><span class="sb-dot"></span> 12 · Multiple choice cloze</div>
   <div class="sb-label">// Blok 4 — Writing</div>
-  <div class="sb-item active" onclick="closeMobDrawer();navigateChapter(13)" style="cursor:pointer"><span class="sb-dot"></span> 13 · Dobar maturalni esej</div>
-  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(14)" style="cursor:pointer"><span class="sb-dot"></span> 14 · Struktura eseja</div>
-  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(15)" style="cursor:pointer"><span class="sb-dot"></span> 15 · Linking words i vocabulary</div>
-  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(16)" style="cursor:pointer"><span class="sb-dot"></span> 16 · Greške + model essay</div>
+  <div class="sb-item active" onclick="closeMobDrawer();navigateChapter(13)" style="cursor:pointer"><span class="sb-dot"></span> 13 · Esej — argumentacija</div>
+  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(14)" style="cursor:pointer"><span class="sb-dot"></span> 14 · Esej — bodovanje i greške</div>
+  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(15)" style="cursor:pointer"><span class="sb-dot"></span> 15 · E-mail i formalno pismo</div>
+  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(16)" style="cursor:pointer"><span class="sb-dot"></span> 16 · Članak i recenzija</div>
   <div class="sb-label">// Blok 5 — Reading + Listening</div>
-  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(17)" style="cursor:pointer"><span class="sb-dot"></span> 17 · Reading strategije</div>
-  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(18)" style="cursor:pointer"><span class="sb-dot"></span> 18 · Listening strategije</div>
+  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(17)" style="cursor:pointer"><span class="sb-dot"></span> 17 · Reading i listening — strategija</div>
+  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(18)" style="cursor:pointer"><span class="sb-dot"></span> 18 · Reading — tipovi pitanja</div>
   <div class="sb-label">// Blok 6 — Vocab + Exam</div>
-  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(19)" style="cursor:pointer"><span class="sb-dot"></span> 19 · Vocabulary for Matura</div>
-  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(20)" style="cursor:pointer"><span class="sb-dot"></span> 20 · Final Exam Survival</div>
+  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(19)" style="cursor:pointer"><span class="sb-dot"></span> 19 · Vokabular i frazalni glagoli</div>
+  <div class="sb-item" onclick="closeMobDrawer();navigateChapter(20)" style="cursor:pointer"><span class="sb-dot"></span> 20 · Završna priprema</div>
 </div>
 
 
@@ -330,32 +333,32 @@ a{color:inherit;text-decoration:none}
     <span style="font-size:10px">←</span> Sva poglavlja
   </div>
   <div class="sb-label">// Blok 1 — Start + Ispit</div>
-  <div class="sb-item done-ch" onclick="navigateChapter(1)" style="cursor:pointer"><span class="sb-dot"></span>01 · Kako izgleda Engleski A</div>
+  <div class="sb-item done-ch" onclick="navigateChapter(1)" style="cursor:pointer"><span class="sb-dot"></span>01 · Engleski na državnoj maturi</div>
   <div class="sb-item done-ch" onclick="navigateChapter(2)" style="cursor:pointer"><span class="sb-dot"></span>02 · Kako koristiti skriptu</div>
   <div class="sb-label">// Blok 2 — Grammar Core</div>
   <div class="sb-item done-ch" onclick="navigateChapter(3)" style="cursor:pointer"><span class="sb-dot"></span>03 · Vremena koja se miješaju</div>
   <div class="sb-item done-ch" onclick="navigateChapter(4)" style="cursor:pointer"><span class="sb-dot"></span>04 · Perfect vremena</div>
   <div class="sb-item done-ch" onclick="navigateChapter(5)" style="cursor:pointer"><span class="sb-dot"></span>05 · Conditionals</div>
-  <div class="sb-item done-ch" onclick="navigateChapter(6)" style="cursor:pointer"><span class="sb-dot"></span>06 · Passive, Reported Speech</div>
-  <div class="sb-item done-ch" onclick="navigateChapter(7)" style="cursor:pointer"><span class="sb-dot"></span>07 · Modals, Articles, Quantifiers</div>
-  <div class="sb-item done-ch" onclick="navigateChapter(8)" style="cursor:pointer"><span class="sb-dot"></span>08 · Prepositions i Linkers</div>
+  <div class="sb-item done-ch" onclick="navigateChapter(6)" style="cursor:pointer"><span class="sb-dot"></span>06 · Passive i Reported Speech</div>
+  <div class="sb-item done-ch" onclick="navigateChapter(7)" style="cursor:pointer"><span class="sb-dot"></span>07 · Modali, članovi, kvantifikatori</div>
+  <div class="sb-item done-ch" onclick="navigateChapter(8)" style="cursor:pointer"><span class="sb-dot"></span>08 · Prijedlozi, linkeri, relative clauses</div>
   <div class="sb-label">// Blok 3 — Use of English</div>
-  <div class="sb-item done-ch" onclick="navigateChapter(9)" style="cursor:pointer"><span class="sb-dot"></span>09 · Što zadatak testira</div>
-  <div class="sb-item done-ch" onclick="navigateChapter(10)" style="cursor:pointer"><span class="sb-dot"></span>10 · Gap fill i MCQ</div>
-  <div class="sb-item done-ch" onclick="navigateChapter(11)" style="cursor:pointer"><span class="sb-dot"></span>11 · Word formation</div>
-  <div class="sb-item done-ch" onclick="navigateChapter(12)" style="cursor:pointer"><span class="sb-dot"></span>12 · Najčešće zamke</div>
+  <div class="sb-item done-ch" onclick="navigateChapter(9)" style="cursor:pointer"><span class="sb-dot"></span>09 · Word formation</div>
+  <div class="sb-item done-ch" onclick="navigateChapter(10)" style="cursor:pointer"><span class="sb-dot"></span>10 · Dopunjavanje ponuđenim riječima</div>
+  <div class="sb-item done-ch" onclick="navigateChapter(11)" style="cursor:pointer"><span class="sb-dot"></span>11 · Key word transformation</div>
+  <div class="sb-item done-ch" onclick="navigateChapter(12)" style="cursor:pointer"><span class="sb-dot"></span>12 · Multiple choice cloze</div>
   <div class="sb-label">// Blok 4 — Writing</div>
-  <div class="sb-item active" onclick="navigateChapter(13)" style="cursor:pointer"><span class="sb-dot"></span>13 · Dobar maturalni esej</div>
-  <div class="sb-item" onclick="navigateChapter(14)" style="cursor:pointer"><span class="sb-dot"></span>14 · Struktura eseja</div>
-  <div class="sb-item" onclick="navigateChapter(15)" style="cursor:pointer"><span class="sb-dot"></span>15 · Linking words i vocabulary</div>
-  <div class="sb-item" onclick="navigateChapter(16)" style="cursor:pointer"><span class="sb-dot"></span>16 · Greške + model essay</div>
+  <div class="sb-item active" onclick="navigateChapter(13)" style="cursor:pointer"><span class="sb-dot"></span>13 · Esej — argumentacija</div>
+  <div class="sb-item" onclick="navigateChapter(14)" style="cursor:pointer"><span class="sb-dot"></span>14 · Esej — bodovanje i greške</div>
+  <div class="sb-item" onclick="navigateChapter(15)" style="cursor:pointer"><span class="sb-dot"></span>15 · E-mail i formalno pismo</div>
+  <div class="sb-item" onclick="navigateChapter(16)" style="cursor:pointer"><span class="sb-dot"></span>16 · Članak i recenzija</div>
   <div class="sb-label">// Blok 5 — Reading + Listening</div>
-  <div class="sb-item" onclick="navigateChapter(17)" style="cursor:pointer"><span class="sb-dot"></span>17 · Reading strategije</div>
-  <div class="sb-item" onclick="navigateChapter(18)" style="cursor:pointer"><span class="sb-dot"></span>18 · Listening strategije</div>
+  <div class="sb-item" onclick="navigateChapter(17)" style="cursor:pointer"><span class="sb-dot"></span>17 · Reading i listening — strategija</div>
+  <div class="sb-item" onclick="navigateChapter(18)" style="cursor:pointer"><span class="sb-dot"></span>18 · Reading — tipovi pitanja</div>
   <div class="sb-label">// Blok 6 — Vocab + Exam</div>
-  <div class="sb-item" onclick="navigateChapter(19)" style="cursor:pointer"><span class="sb-dot"></span>19 · Vocabulary for Matura</div>
-  <div class="sb-item" onclick="navigateChapter(20)" style="cursor:pointer"><span class="sb-dot"></span>20 · Final Exam Survival</div>
-<div class="sb-footer">13 / 20 · dobar maturalni esej<br>maturiraj.hr</div>
+  <div class="sb-item" onclick="navigateChapter(19)" style="cursor:pointer"><span class="sb-dot"></span>19 · Vokabular i frazalni glagoli</div>
+  <div class="sb-item" onclick="navigateChapter(20)" style="cursor:pointer"><span class="sb-dot"></span>20 · Završna priprema</div>
+<div class="sb-footer">13 / 20 · esej — argumentacija<br>maturiraj.hr</div>
 </nav>
 
 
@@ -393,7 +396,7 @@ a{color:inherit;text-decoration:none}
         <span class="hero-badge hb-level">viša razina</span>
         <span class="hero-badge hb-chapter">13 / 20</span>
       </div>
-      <p class="hero-sub">Cjeline 2 i 3 · 180–200 words · for and against · uvod / argumenti / kontra / zaključak</p>
+      <p class="hero-sub">Pisanje · 200–250 riječi · for and against · uvod / argumenti / kontra / zaključak</p>
       <div class="progress-track"><div class="progress-bar" style="width:65%"></div></div>
     </div>
     <div class="tags">
@@ -406,10 +409,10 @@ a{color:inherit;text-decoration:none}
     </div>
     <div class="sec-label">// što je esej zadatak na maturi</div>
     <div class="stat-grid">
-      <div class="stat-card"><div class="stat-icon blue">180–200</div><div class="stat-name">Broj riječi</div><div class="stat-desc">Esej mora imati <b>180–200 words</b>. Ispod 180 = kazna. Iznad 210 = rizik greški. Broji precizno.</div></div>
+      <div class="stat-card"><div class="stat-icon blue">200–250</div><div class="stat-name">Broj riječi</div><div class="stat-desc">Esej mora imati 200–250 riječi. Za 170–199 riječi gubiš 1 bod, za 140–169 gubiš 2. Više od 250 je dopušteno, ali bez dodatnih bodova.</div></div>
       <div class="stat-card"><div class="stat-icon green">4 dijela</div><div class="stat-name">Struktura</div><div class="stat-desc">Uvod → Argumenti ZA → Kontra-argumenti → Zaključak. Svaki dio = zaseban odlomak.</div></div>
-      <div class="stat-card"><div class="stat-icon gold">bal.</div><div class="stat-name">Uravnotežen</div><div class="stat-desc">For and against esej = iznosiš <b>obje strane</b>. Ne pišeš isključivo jednu stranu — to nije argumentativni esej.</div></div>
-      <div class="stat-card"><div class="stat-icon violet">formal</div><div class="stat-name">Formalni ton</div><div class="stat-desc">Nikad kontrakcije (it's → it is), nikad "I think" u zaključku — koristi "It could be argued that..." ili "On balance..."</div></div>
+      <div class="stat-card"><div class="stat-icon gold">bal.</div><div class="stat-name">Uravnotežen</div><div class="stat-desc">For and against esej = iznosiš <b>obje strane</b>. Ako obradiš samo jednu stranu, najviše možeš dobiti 3/5 za Izvršenje zadatka.</div></div>
+      <div class="stat-card"><div class="stat-icon violet">formal</div><div class="stat-name">Formalni ton</div><div class="stat-desc">Nikad kontrakcije (it's → it is), a u zaključku iznesi vlastito mišljenje: "In my opinion..." ili "On balance, I believe..."</div></div>
     </div>
     <div class="sec-label">// 5 panic-proof pravila</div>
     <div class="panic-box">
@@ -418,7 +421,7 @@ a{color:inherit;text-decoration:none}
         <div class="panic-step"><div class="panic-num">1</div><div class="panic-text"><b>Svaki odlomak = jedna ideja.</b> Uvod, argumenti za (1–2 odlomka), kontra-argumenti (1 odlomak), zaključak. Nikad miješaj argumente za i protiv u isti odlomak.</div></div>
         <div class="panic-step"><div class="panic-num">2</div><div class="panic-text"><b>Uvod = parafraziraš pitanje + najavljivaš strukturu.</b> Ne pišeš "I will write about..." — piši "This essay will examine..." ili "There are valid arguments on both sides."</div></div>
         <div class="panic-step"><div class="panic-num">3</div><div class="panic-text"><b>Svaki argument podupri primjerom ili elaboracijom.</b> Ne piši samo "Social media is bad." → "Social media can be harmful, particularly for young people who may struggle to distinguish genuine connections from superficial ones."</div></div>
-        <div class="panic-step"><div class="panic-num">4</div><div class="panic-text"><b>Zaključak = sintetiziraj, ne ponavljaj.</b> Ne kopiraš uvod. Piši "On balance, it seems that..." ili "Taking everything into account..." i daješ blagi stav.</div></div>
+        <div class="panic-step"><div class="panic-num">4</div><div class="panic-text"><b>Zaključak = sintetiziraj, ne ponavljaj.</b> Ne kopiraš uvod. Piši "On balance, it seems that..." ili "Taking everything into account..." i obavezno iznosiš vlastito mišljenje ("In my opinion, ...").</div></div>
         <div class="panic-step"><div class="panic-num">5</div><div class="panic-text"><b>Formalni registar kroz cijeli esej.</b> Bez kontrakcija, bez kolokvijalnih izraza (kids → children, stuff → issues). Linking words su obavezni između svake ideje.</div></div>
       </div>
     </div>
@@ -440,7 +443,7 @@ a{color:inherit;text-decoration:none}
         <span class="bad">✗ Zaključak ne smije biti:</span> "In conclusion, there are arguments for and against..."<br><br>
         <span class="ok">✓ Dobro:</span> "On balance, it seems that the benefits of [X] outweigh the drawbacks, provided that [uvjet]."<br>
         <span class="ok">✓ Alternativa:</span> "Taking everything into account, while [kontra], the evidence suggests that [za] is the stronger case."<br><br>
-        <span class="note">Tip: Zaključak daje blagi stav — ne moraš biti 100% na jednoj strani.</span>
+        <span class="note">Tip: Vlastito mišljenje je obavezno — bez njega esej dobiva najviše 4/5 za Izvršenje zadatka. Ne moraš biti 100% na jednoj strani.</span>
       </div>
     </div>
     <div class="reveal-card" onclick="toggleReveal(this)" role="button" aria-expanded="false">
@@ -451,7 +454,7 @@ a{color:inherit;text-decoration:none}
         <b>Kontra:</b> However, / On the other hand, / Nevertheless, / Despite this,<br>
         <b>Primjer:</b> For instance, / For example, / To illustrate, / This is evident in...<br>
         <b>Zaključak:</b> On balance, / Taking everything into account, / In conclusion, / All things considered,<br><br>
-        <span class="bad">Zamka:</span> Ne koristi "Firstly, Secondly, Thirdly" previše — zvuči mehanički.
+        <span class="bad">Zamka:</span> "Firstly, Secondly" je u redu (koristi ih i ogledni esej u katalogu), ali kombiniraj ih s drugim linkerima.
       </div>
     </div>
     <div class="sec-label" style="margin-top:28px">// checkpoint</div>
@@ -480,7 +483,7 @@ a{color:inherit;text-decoration:none}
       </div>
     </div>
     <div class="nav-row">
-      <a href="poglavlje12.html" class="nav-btn">← Poglavlje 12</a>
+      <button type="button" class="nav-btn" onclick="navigateChapter(12)">← Poglavlje 12</button>
       <span class="nav-btn primary" onclick="switchTab(1)">Strategija i struktura →</span>
     </div>
   </div><!-- /l0 -->
@@ -512,7 +515,7 @@ a{color:inherit;text-decoration:none}
       <div class="essay-part">
         <div class="essay-part-label">
           <span class="ep-tag">Uvod</span>
-          <span class="ep-words">~30w</span>
+          <span class="ep-words">~45</span>
         </div>
         <div class="essay-part-body">
           <div class="ep-title">Paragraph 1 — Introduction</div>
@@ -523,7 +526,7 @@ a{color:inherit;text-decoration:none}
       <div class="essay-part">
         <div class="essay-part-label" style="background:rgba(76,175,125,.04)">
           <span class="ep-tag" style="color:var(--brit-green)">Za</span>
-          <span class="ep-words" style="color:var(--brit-green)">~50w</span>
+          <span class="ep-words" style="color:var(--brit-green)">~70</span>
         </div>
         <div class="essay-part-body">
           <div class="ep-title">Paragraph 2 — Arguments FOR</div>
@@ -534,7 +537,7 @@ a{color:inherit;text-decoration:none}
       <div class="essay-part">
         <div class="essay-part-label" style="background:rgba(207,20,43,.04)">
           <span class="ep-tag" style="color:var(--union-red)">Protiv</span>
-          <span class="ep-words" style="color:var(--union-red)">~50w</span>
+          <span class="ep-words" style="color:var(--union-red)">~70</span>
         </div>
         <div class="essay-part-body">
           <div class="ep-title">Paragraph 3 — Arguments AGAINST</div>
@@ -545,12 +548,12 @@ a{color:inherit;text-decoration:none}
       <div class="essay-part">
         <div class="essay-part-label" style="background:rgba(201,162,39,.04)">
           <span class="ep-tag" style="color:var(--gold)">Zaklj.</span>
-          <span class="ep-words" style="color:var(--gold)">~30w</span>
+          <span class="ep-words" style="color:var(--gold)">~45</span>
         </div>
         <div class="essay-part-body">
           <div class="ep-title">Paragraph 4 — Conclusion</div>
-          <div class="ep-desc">Sinteza obje strane + blagi osobni zaključak. Ne ponavljaš uvod. Formuliraj uravnotežen sud.</div>
-          <div class="ep-example">"On balance, it seems that [strana X] presents stronger arguments, provided that [uvjet/ograničenje]."</div>
+          <div class="ep-desc">Sažmi obje strane i iznesi vlastito mišljenje. Ne ponavljaj uvod doslovno.</div>
+          <div class="ep-example">"In conclusion, while [strana A], [strana B]. In my opinion, [vlastiti stav], provided that [uvjet]."</div>
         </div>
       </div>
     </div>
@@ -591,13 +594,13 @@ a{color:inherit;text-decoration:none}
 
     <!-- LOŠI UVODI -->
     <div style="font-family:var(--mono);font-size:9.5px;font-weight:500;letter-spacing:2px;color:var(--t3);text-transform:uppercase;margin:24px 0 12px;padding-bottom:8px;border-bottom:1px solid var(--bd)">// što loš uvod izgleda — i zašto gubi bodove</div>
-    <p style="font-size:13px;color:var(--t2);font-family:var(--mono);margin-bottom:16px">Ova dva uvoda bi dobila <b style="color:var(--union-red)">0–1 bod</b> za Task Achievement. Pročitaj svaki i provjeri jesi li razumio/la zašto.</p>
+    <p style="font-size:13px;color:var(--t2);font-family:var(--mono);margin-bottom:16px">Oba uvoda slabe esej. Bodovi se ne dodjeljuju uvodu zasebno, ali nepotpun uvod spušta Izvršenje zadatka na 4/5, a esej bez uvoda dobiva najviše 3/5.</p>
 
     <!-- Loš uvod 1 -->
     <div style="background:var(--bg-card);border:1px solid var(--union-red-bd);border-radius:var(--r3);overflow:hidden;margin-bottom:16px">
       <div style="padding:8px 16px;background:var(--union-red-dim);border-bottom:1px solid var(--union-red-bd);display:flex;align-items:center;gap:10px">
         <span style="font-family:var(--mono);font-size:11px;font-weight:700;color:var(--union-red)">✗ LOŠI UVOD 1 — kopiran iz zadatka</span>
-        <span style="font-family:var(--mono);font-size:10px;color:var(--t3);margin-left:auto">Ocjena: 0/5 za Task Achievement</span>
+        <span style="font-family:var(--mono);font-size:10px;color:var(--t3);margin-left:auto">Problem: prepisana tema</span>
       </div>
       <div style="padding:14px 16px">
         <div style="font-size:13px;color:var(--t3);font-family:var(--mono);margin-bottom:8px">Pitanje: <em>"Should smartphones be allowed in schools?"</em></div>
@@ -605,9 +608,9 @@ a{color:inherit;text-decoration:none}
           Smartphones should be allowed in schools. I think this is an important topic. There are good things and bad things about phones in schools.
         </div>
         <div style="margin-top:12px;display:flex;flex-direction:column;gap:6px">
-          <div style="font-family:var(--mono);font-size:12px;color:var(--union-red);padding:6px 10px;background:var(--union-red-dim);border-radius:var(--r1)">🔴 Kopira naslov zadatka doslovno — "Smartphones should be allowed" = isti izraz kao pitanje. Nema parafraze → Task Achievement pada na 0.</div>
-          <div style="font-family:var(--mono);font-size:12px;color:var(--union-red);padding:6px 10px;background:var(--union-red-dim);border-radius:var(--r1)">🔴 Zauzima stav u uvodu ("I think") — for-and-against esej mora ostati neutralan do zaključka. Stav u uvodu = Task Achievement greška.</div>
-          <div style="font-family:var(--mono);font-size:12px;color:var(--union-red);padding:6px 10px;background:var(--union-red-dim);border-radius:var(--r1)">🔴 Samo 2 rečenice, totalno 26 riječi — uvod mora imati 2–3 rečenice s parafrazom + najavom obje strane.</div>
+          <div style="font-family:var(--mono);font-size:12px;color:var(--union-red);padding:6px 10px;background:var(--union-red-dim);border-radius:var(--r1)">🔴 Kopira naslov zadatka doslovno — "Smartphones should be allowed" = isti izraz kao pitanje. Katalog traži da temu preoblikuješ svojim riječima, u leksiku i strukturama.</div>
+          <div style="font-family:var(--mono);font-size:12px;color:var(--union-red);padding:6px 10px;background:var(--union-red-dim);border-radius:var(--r1)">🔴 "I think this is an important topic" ne govori ništa o temi. Umjesto toga najavi oba gledišta.</div>
+          <div style="font-family:var(--mono);font-size:12px;color:var(--union-red);padding:6px 10px;background:var(--union-red-dim);border-radius:var(--r1)">🔴 Kratke rečenice bez sadržaja — napiši 2–3 rečenice s parafrazom teme i najavom obje strane.</div>
         </div>
       </div>
     </div>
@@ -616,7 +619,7 @@ a{color:inherit;text-decoration:none}
     <div style="background:var(--bg-card);border:1px solid var(--union-red-bd);border-radius:var(--r3);overflow:hidden;margin-bottom:8px">
       <div style="padding:8px 16px;background:var(--union-red-dim);border-bottom:1px solid var(--union-red-bd);display:flex;align-items:center;gap:10px">
         <span style="font-family:var(--mono);font-size:11px;font-weight:700;color:var(--union-red)">✗ LOŠI UVOD 2 — bez najave obje strane</span>
-        <span style="font-family:var(--mono);font-size:10px;color:var(--t3);margin-left:auto">Ocjena: 1/5 za Task Achievement</span>
+        <span style="font-family:var(--mono);font-size:10px;color:var(--t3);margin-left:auto">Problem: nema najave gledišta</span>
       </div>
       <div style="padding:14px 16px">
         <div style="font-size:13px;color:var(--t3);font-family:var(--mono);margin-bottom:8px">Pitanje: <em>"Should smartphones be allowed in schools?"</em></div>
@@ -624,7 +627,7 @@ a{color:inherit;text-decoration:none}
           In today's modern world, technology plays a crucial role in education. Mobile devices have become an essential part of our daily lives and young people use them constantly.
         </div>
         <div style="margin-top:12px;display:flex;flex-direction:column;gap:6px">
-          <div style="font-family:var(--mono);font-size:12px;color:var(--amber);padding:6px 10px;background:var(--amber-dim);border-radius:var(--r1)">🟡 "In today's modern world, technology plays a crucial role" — ova fraza je toliko generična i toliko često korištena da NCVVO ocjenjivači automatski oduzimaju bodove. Izbjegavaj je u potpunosti.</div>
+          <div style="font-family:var(--mono);font-size:12px;color:var(--amber);padding:6px 10px;background:var(--amber-dim);border-radius:var(--r1)">🟡 "In today's modern world, technology plays a crucial role" — općenita fraza koja se može napisati uz bilo koju temu. Zamijeni je rečenicom o zadanoj temi.</div>
           <div style="font-family:var(--mono);font-size:12px;color:var(--union-red);padding:6px 10px;background:var(--union-red-dim);border-radius:var(--r1)">🔴 Ni jedna rečenica ne najavljuje da će biti razmotrene obje strane — nema "both for and against" strukture. Uvod mora najaviti balansiran pristup.</div>
           <div style="font-family:var(--mono);font-size:12px;color:var(--union-red);padding:6px 10px;background:var(--union-red-dim);border-radius:var(--r1)">🔴 Nema direktne veze s temom (smartphones in schools) — uvod govori o tehnologiji i svakodnevnom životu, ne o konkretnom pitanju iz zadatka.</div>
         </div>
@@ -639,7 +642,7 @@ a{color:inherit;text-decoration:none}
         <div class="callout-text">
           <b>R1 — Parafraziraj pitanje:</b> "The question of whether [parafrazirana tema] has become a subject of considerable debate."<br>
           <b>R2 — Najavi obje strane:</b> "While proponents argue that [za], opponents contend that [protiv], and there are valid arguments on both sides."<br>
-          <span style="color:var(--t3)">Ove dvije rečenice → Task Achievement kriterij odmah počinje s 3/5.</span>
+          <span style="color:var(--t3)">Ovim rečenicama ispunjavaš prvu sadržajnu odrednicu (uvod).</span>
         </div>
       </div>
     </div>
@@ -671,14 +674,14 @@ a{color:inherit;text-decoration:none}
       <div class="callout-icon">💡</div>
       <div class="callout-body">
         <div class="callout-title">Struktura kontra-odlomka</div>
-        <div class="callout-text">Možeš koristiti "ustupanje" (concession) strukturu gdje priznaješ argument suprotne strane, ali ga odmah osporavš:<br>
+        <div class="callout-text">Možeš koristiti "ustupanje" (concession) strukturu gdje priznaješ argument suprotne strane, ali ga odmah osporavaš:<br>
         <b>"While it is true that social media helps people stay connected, it should be noted that this often comes at the cost of genuine, face-to-face relationships."</b><br>
-        Ovo pokazuje zrelost argumentacije i donosi dodatne bodove.</div>
+        Tako pokazuješ raspon struktura i povezuješ misli.</div>
       </div>
     </div>
 
     <!-- ZAKLJUČAK -->
-    <div id="sec-conclusion" class="sec-label" style="margin-top:36px">// zaključak — sinteza i blagi stav</div>
+    <div id="sec-conclusion" class="sec-label" style="margin-top:36px">// zaključak — sažetak i vlastito mišljenje</div>
     <div class="phrase-bank">
       <div class="pb-head">FORMULE ZA ZAKLJUČAK</div>
       <div class="pb-body">
@@ -722,7 +725,7 @@ a{color:inherit;text-decoration:none}
         <div style="padding:9px 14px;font-family:var(--mono);font-size:10px;font-weight:700;letter-spacing:1.5px;color:var(--red);border-right:1px solid var(--bd);background:var(--bg-surface)">✗ IZBJEGAVAJ</div>
         <div style="padding:9px 14px;font-family:var(--mono);font-size:10px;font-weight:700;letter-spacing:1.5px;color:var(--brit-green);background:var(--bg-surface)">✓ KORISTI</div>
       </div>
-      <div style="display:grid;grid-template-columns:1fr 1fr;border-bottom:1px solid var(--bd)"><div style="padding:9px 14px;font-size:13px;color:var(--red);border-right:1px solid var(--bd);font-family:var(--mono)">I think / I believe / In my opinion</div><div style="padding:9px 14px;font-size:13px;color:var(--brit-green);font-family:var(--mono)">It could be argued that / It seems that</div></div>
+      <div style="display:grid;grid-template-columns:1fr 1fr;border-bottom:1px solid var(--bd)"><div style="padding:9px 14px;font-size:13px;color:var(--red);border-right:1px solid var(--bd);font-family:var(--mono)">I think u svakoj rečenici</div><div style="padding:9px 14px;font-size:13px;color:var(--brit-green);font-family:var(--mono)">It could be argued that (u razradi) · In my opinion (u zaključku)</div></div>
       <div style="display:grid;grid-template-columns:1fr 1fr;border-bottom:1px solid var(--bd)"><div style="padding:9px 14px;font-size:13px;color:var(--red);border-right:1px solid var(--bd);font-family:var(--mono)">it's / don't / can't (kontrakcije)</div><div style="padding:9px 14px;font-size:13px;color:var(--brit-green);font-family:var(--mono)">it is / do not / cannot</div></div>
       <div style="display:grid;grid-template-columns:1fr 1fr;border-bottom:1px solid var(--bd)"><div style="padding:9px 14px;font-size:13px;color:var(--red);border-right:1px solid var(--bd);font-family:var(--mono)">kids / stuff / a lot</div><div style="padding:9px 14px;font-size:13px;color:var(--brit-green);font-family:var(--mono)">children / issues / a great deal / considerably</div></div>
       <div style="display:grid;grid-template-columns:1fr 1fr;border-bottom:1px solid var(--bd)"><div style="padding:9px 14px;font-size:13px;color:var(--red);border-right:1px solid var(--bd);font-family:var(--mono)">So, / Well, / Anyway,</div><div style="padding:9px 14px;font-size:13px;color:var(--brit-green);font-family:var(--mono)">Therefore, / Consequently, / Furthermore,</div></div>
@@ -739,7 +742,7 @@ a{color:inherit;text-decoration:none}
         <tr><td style="font-weight:600;color:var(--t1)">Organizacija</td><td style="color:var(--t2)">Jasna struktura odlomaka, logičan slijed, linking words</td><td style="color:var(--blue);font-family:var(--mono);font-weight:700">5</td></tr>
         <tr><td style="font-weight:600;color:var(--t1)">Vokabular</td><td style="color:var(--t2)">Raznolikost, preciznost, formalni registar, collocations</td><td style="color:var(--blue);font-family:var(--mono);font-weight:700">5</td></tr>
         <tr><td style="font-weight:600;color:var(--t1)">Gramatika</td><td style="color:var(--t2)">Točnost, raznolikost struktura, složenije rečenice</td><td style="color:var(--blue);font-family:var(--mono);font-weight:700">5</td></tr>
-        <tr style="background:rgba(79,123,232,.06)"><td style="font-weight:700;color:var(--t1)">UKUPNO</td><td style="color:var(--t2)">180–200 words · 4 odlomka · formalni registar</td><td style="color:var(--gold);font-family:var(--mono);font-weight:700;font-size:15px">20</td></tr>
+        <tr style="background:rgba(79,123,232,.06)"><td style="font-weight:700;color:var(--t1)">UKUPNO</td><td style="color:var(--t2)">200–250 riječi · 4 odlomka · formalni registar</td><td style="color:var(--gold);font-family:var(--mono);font-weight:700;font-size:15px">20</td></tr>
       </tbody>
     </table>
 
@@ -814,30 +817,30 @@ a{color:inherit;text-decoration:none}
   <!-- ═══ LAYER 2 ═══ -->
   <div class="layer" id="l2">
     <div class="sec-label">// primjer etalon eseja</div>
-    <p style="font-size:13px;color:var(--t2);font-family:var(--mono);margin-bottom:14px">Pitanje: <b>"Should smartphones be allowed in schools?"</b> · Cilj: 180–200 words · Razina: B2+</p>
+    <p style="font-size:13px;color:var(--t2);font-family:var(--mono);margin-bottom:14px">Tema: Some people think smartphones should be allowed in schools. Others disagree. Discuss both these views and give your own opinion. · 200–250 riječi</p>
 
     <div class="sample-essay">
       <div class="se-head">
         <span class="se-title">Etalon esej — should smartphones be allowed in schools?</span>
-        <span class="se-badge" style="background:var(--brit-green-dim);color:var(--brit-green);border-color:var(--brit-green-bd)">~195 words</span>
+        <span class="se-badge" style="background:var(--brit-green-dim);color:var(--brit-green);border-color:var(--brit-green-bd)">242 riječi</span>
         <span class="se-badge" style="background:var(--blue-dim);color:var(--blue);border-color:var(--blue-border)">4/4 odlomka</span>
       </div>
       <div class="se-body">
         <div class="se-para">
           <span class="se-label sl-intro">UVOD</span>
-          The question of whether mobile phones should be permitted in educational settings has become a topic of considerable debate in recent years. While some argue that they offer valuable learning opportunities, others maintain that they are a source of distraction, and there are valid points on both sides.
+          The question of whether mobile phones should be permitted in educational settings has become a topic of considerable debate in recent years. While some argue that they offer valuable learning opportunities, others maintain that they are mainly a source of distraction. This essay will discuss both views.
         </div>
         <div class="se-para">
           <span class="se-label sl-arg">ZA</span>
-          One of the main advantages of allowing smartphones in schools is that they provide instant access to educational resources. Students can look up information, use language learning applications, and access digital textbooks without the need for additional devices. Furthermore, they help young people develop the digital literacy skills that are increasingly essential in modern workplaces.
+          On the one hand, smartphones provide instant access to educational resources. Students can look up information, use language learning applications and open digital textbooks without the need for additional devices. Furthermore, using phones in class helps young people develop the digital skills that are increasingly essential in modern workplaces. For example, they can learn how to check whether an online source is reliable.
         </div>
         <div class="se-para">
           <span class="se-label sl-counter">KONTRA</span>
-          On the other hand, there are significant drawbacks to consider. In particular, smartphones can be a major source of distraction, with social media notifications constantly competing for students' attention. Moreover, research suggests that the mere presence of a phone on a desk can reduce cognitive capacity, even when the device is not being used.
+          On the other hand, there are significant drawbacks to consider. Smartphones can be a major source of distraction, with social media notifications constantly competing for students' attention. As a result, many teachers have to interrupt their lessons in order to deal with students who are not listening. Moreover, pupils who spend their breaks looking at a screen talk to each other less, which may harm their friendships.
         </div>
         <div class="se-para">
           <span class="se-label sl-concl">ZAKLJUČAK</span>
-          On balance, while smartphones undoubtedly offer educational benefits, the potential for distraction appears to outweigh these advantages in a classroom setting. It is therefore reasonable to conclude that clear usage policies, rather than an outright ban, would represent the most effective solution.
+          In conclusion, smartphones undoubtedly offer educational benefits, but they can also disrupt lessons and social life at school. In my opinion, a complete ban would be a mistake. Schools should instead introduce clear rules which allow students to use their phones only when a teacher asks them to. In this way, young people would learn to use technology responsibly without losing their concentration in class.
         </div>
       </div>
     </div>
@@ -849,9 +852,9 @@ a{color:inherit;text-decoration:none}
         <div style="font-size:12.5px;color:var(--t2);line-height:1.8">
           ✓ Uvod parafrazira bez kopiranja<br>
           ✓ Jasna topic sentence u svakom odlomku<br>
-          ✓ Argumenti su elaborirani ("research suggests...")<br>
+          ✓ Argumenti su elaborirani i imaju primjer ("For example...")<br>
           ✓ Jak kontrastni linker ("On the other hand")<br>
-          ✓ Zaključak donosi blagi stav s umetom<br>
+          ✓ Zaključak sažima obje strane i iznosi vlastito mišljenje<br>
           ✓ Formalni registar kroz cijeli esej<br>
           ✓ Bez kontrakcija
         </div>
@@ -859,12 +862,12 @@ a{color:inherit;text-decoration:none}
       <div style="background:var(--bg-card);border:1px solid var(--bd-mid);border-radius:var(--r3);padding:14px">
         <div style="font-family:var(--mono);font-size:10px;font-weight:700;color:var(--gold);margin-bottom:10px;letter-spacing:1.5px">🔍 NAPREDNE STRUKTURE</div>
         <div style="font-size:12.5px;color:var(--t2);line-height:1.8">
-          "the mere presence of a phone..." (formalno)<br>
-          "cognitive capacity" (akademski vokabular)<br>
-          "the potential for distraction appears to outweigh" (mjereno)<br>
-          "rather than an outright ban" (nuanciran zaključak)<br>
-          Relative clause: "skills that are increasingly essential"<br>
-          Gerund subject: "allowing smartphones"
+          "has become a topic of considerable debate" (formalno)<br>
+          "a major source of distraction" (kolokacija)<br>
+          "which may harm their friendships" (mjereno, relativna rečenica)<br>
+          "In my opinion, a complete ban would be a mistake" (jasno mišljenje)<br>
+          Relative clause: "students who are not listening"<br>
+          Gerund subject: "using phones in class helps..."
         </div>
       </div>
     </div>
@@ -872,25 +875,25 @@ a{color:inherit;text-decoration:none}
     <div class="sec-label">// checklist prije predaje eseja</div>
     <p style="font-size:13px;color:var(--t2);font-family:var(--mono);margin-bottom:12px">Provjeri svaku točku. Klikni kad provjeriš.</p>
     <div class="checklist" id="essayChecklist">
-      <div class="cl-item" onclick="toggleCheck(this)"><div class="cl-box">✓</div><div class="cl-text"><b>Broj riječi:</b> 180–200 (prebrojano, ne procijenjena)</div></div>
+      <div class="cl-item" onclick="toggleCheck(this)"><div class="cl-box">✓</div><div class="cl-text"><b>Broj riječi: najmanje 200, ciljaj 220–250 (prebrojano)</b></div></div>
       <div class="cl-item" onclick="toggleCheck(this)"><div class="cl-box">✓</div><div class="cl-text"><b>4 odlomka:</b> Uvod / Argumenti za / Kontra / Zaključak</div></div>
       <div class="cl-item" onclick="toggleCheck(this)"><div class="cl-box">✓</div><div class="cl-text"><b>Uvod parafrazira temu</b> — nije kopirana rečenica iz zadatka</div></div>
       <div class="cl-item" onclick="toggleCheck(this)"><div class="cl-box">✓</div><div class="cl-text"><b>Svaki odlomak ima topic sentence</b> koja najavlja sadržaj</div></div>
       <div class="cl-item" onclick="toggleCheck(this)"><div class="cl-box">✓</div><div class="cl-text"><b>Argumenti su elaborirani</b> — nije samo lista bez objašnjenja</div></div>
       <div class="cl-item" onclick="toggleCheck(this)"><div class="cl-box">✓</div><div class="cl-text"><b>Obje strane su prikazane</b> (i za i protiv)</div></div>
       <div class="cl-item" onclick="toggleCheck(this)"><div class="cl-box">✓</div><div class="cl-text"><b>Bez kontrakcija</b> — it is, do not, cannot</div></div>
-      <div class="cl-item" onclick="toggleCheck(this)"><div class="cl-box">✓</div><div class="cl-text"><b>Bez "I think/I believe"</b> — "it could be argued", "it seems that"</div></div>
+      <div class="cl-item" onclick="toggleCheck(this)"><div class="cl-box">✓</div><div class="cl-text"><b>Vlastito mišljenje jasno je izneseno u zaključku ("In my opinion...")</b></div></div>
       <div class="cl-item" onclick="toggleCheck(this)"><div class="cl-box">✓</div><div class="cl-text"><b>Linkers između svake ideje</b> — However, Furthermore, Moreover...</div></div>
-      <div class="cl-item" onclick="toggleCheck(this)"><div class="cl-box">✓</div><div class="cl-text"><b>Zaključak ne kopira uvod</b> — nova formulacija, blagi stav</div></div>
-      <div class="cl-item" onclick="toggleCheck(this)"><div class="cl-box">✓</div><div class="cl-text"><b>Čitljivost:</b> jasni razmaci između odlomaka</div></div>
+      <div class="cl-item" onclick="toggleCheck(this)"><div class="cl-box">✓</div><div class="cl-text"><b>Zaključak ne kopira uvod — sažima obje strane novim riječima</b></div></div>
+      <div class="cl-item" onclick="toggleCheck(this)"><div class="cl-box">✓</div><div class="cl-text"><b>Prvi red svakog odlomka uvučen, rukopis čitak (ne piši velikim tiskanim slovima — to je 0 bodova)</b></div></div>
     </div>
 
     <div class="sec-label" style="margin-top:28px">// vježbaj — tema za pisanje</div>
     <div style="background:var(--bg-card);border:2px solid var(--blue-border);border-radius:var(--r4);overflow:hidden;margin-bottom:24px">
       <div style="background:var(--blue-dim);padding:12px 20px;border-bottom:1px solid var(--blue-border);font-family:var(--mono);font-size:10px;font-weight:700;letter-spacing:2px;color:var(--blue);text-transform:uppercase">Zadatak za vježbu</div>
       <div style="padding:18px 20px">
-        <div style="font-size:15px;font-weight:600;color:var(--t1);font-family:var(--serif);margin-bottom:12px;line-height:1.5">"Some people believe that working from home should become the standard model of employment. Others disagree. Write an essay discussing the advantages and disadvantages of remote work."</div>
-        <div style="font-family:var(--mono);font-size:11px;color:var(--t3)">180–200 words · formalni ton · 4 odlomka · obje strane</div>
+        <div style="font-size:15px;font-weight:600;color:var(--t1);font-family:var(--serif);margin-bottom:12px;line-height:1.5">"Some people believe that working from home should become the standard model of employment. Others disagree. Discuss both these views and give your own opinion. Write an essay of 200-250 words."</div>
+        <div style="font-family:var(--mono);font-size:11px;color:var(--t3)">200–250 riječi · formalni ton · 4 odlomka · obje strane · vlastito mišljenje</div>
       </div>
     </div>
     <div style="background:var(--bg-card);border:1px solid var(--bd-mid);border-radius:var(--r3);padding:14px 16px;margin-bottom:14px">
@@ -898,7 +901,7 @@ a{color:inherit;text-decoration:none}
       <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px">
         <div>
           <div style="font-family:var(--mono);font-size:10px;font-weight:700;color:var(--brit-green);margin-bottom:6px">ZA (remote work):</div>
-          <div style="font-size:13px;color:var(--t2);line-height:1.7">• Fleksibilnost i work-life balance<br>• Nema gubitka vremena na putovanje<br>• Veća produktivnost (tiši uvjeti)<br>• Smanjenje troškova ureda<br>• Globalni talentpool</div>
+          <div style="font-size:13px;color:var(--t2);line-height:1.7">• Fleksibilnost i work-life balance<br>• Nema gubitka vremena na putovanje<br>• Veća produktivnost (tiši uvjeti)<br>• Smanjenje troškova ureda<br>• Veći izbor zaposlenika</div>
         </div>
         <div>
           <div style="font-family:var(--mono);font-size:10px;font-weight:700;color:var(--union-red);margin-bottom:6px">PROTIV (remote work):</div>
@@ -1091,13 +1094,14 @@ function navigateChapter(n){
   if(window.parent && window.parent !== window){
     window.parent.postMessage({type:'maturiraj:navigateChapter',chapter:n},'*');
   }
+}
 
 function backToList(){
   if(window.parent && window.parent !== window){
     window.parent.postMessage({type:'maturiraj:backToList'},'*');
   }
 }
-}
+
 </script>
 
 <div class="paywall-modal" id="paywall-modal" onclick="if(event.target===this)closePaywall()" role="dialog" aria-modal="true" aria-labelledby="pw-h">

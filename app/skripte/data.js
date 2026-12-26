@@ -1,3 +1,7 @@
+import { HRV_POGAVLJA_META } from './data/hrv-components/index'
+import { CHAPTER_LIST } from './data/hrv-components/chapters'
+import { SOC_POGLAVLJA_META } from './data/sociologija/index'
+
 export const SKRIPTE = [
   // ── OBVEZNI ────────────────────────────────────────────
   {
@@ -11,45 +15,14 @@ export const SKRIPTE = [
       {
         id: "SKR",
         label: "Skripta za maturu",
-        poglavlja: [
-          // KNJIŽEVNOST
-          { id: "poglavlje-01", naziv: "Temelji civilizacije i antika", teme: ["Homer", "Sofoklo", "Vergilije", "Aristotel", "Bašćanska ploča"] },
-          { id: "poglavlje-02", naziv: "Srednji vijek — hrvatska književnost", teme: ["Muka sv. Margarite", "Šibenska molitva", "Lucidár", "glagoljica", "latinica", "ćirilica"] },
-          { id: "poglavlje-03", naziv: "Srednji vijek — svjetska književnost", teme: ["Dante", "Pjesma o Rolandu", "Beowulf", "Boccaccio"] },
-          { id: "poglavlje-04", naziv: "Humanizam i renesansa — hrvatska književnost", teme: ["Marulić", "Hektorović", "Zoranić", "Lucić", "Držić"] },
-          { id: "poglavlje-05", naziv: "Humanizam i renesansa — svjetska književnost", teme: ["Petrarca", "Shakespeare", "Cervantes"] },
-          { id: "poglavlje-06", naziv: "Barok — hrvatska književnost", teme: ["Gundulić", "Bunić Vučić"] },
-          { id: "poglavlje-07", naziv: "Klasicizam i prosvjetiteljstvo", teme: ["Molière", "Voltaire", "Racine", "Goldoni", "Kačić Miošić", "Relković"] },
-          { id: "poglavlje-08", naziv: "Romantizam i ilirizam — hrvatska književnost", teme: ["Mažuranić", "Preradović", "Vraz", "ilirizam"] },
-          { id: "poglavlje-09", naziv: "Romantizam — svjetska književnost", teme: ["Goethe", "Byron", "Puškin", "Ljermontov", "Poe"] },
-          { id: "poglavlje-10", naziv: "Realizam i naturalizam — hrvatska književnost", teme: ["Šenoa", "Kovačić", "Novak", "Kranjčević"] },
-          { id: "poglavlje-11", naziv: "Realizam i naturalizam — svjetska književnost", teme: ["Dostojevski", "Tolstoj", "Flaubert", "Zola"] },
-          { id: "poglavlje-12", naziv: "Moderna — hrvatska književnost", teme: ["A. G. Matoš", "Leskovar", "Nehajev", "Nazor"] },
-          { id: "poglavlje-13", naziv: "Avangarda i ekspresionizam — hrvatska književnost", teme: ["A. B. Šimić", "Tin Ujević", "Krleža", "Cesarić", "Tadijanović"] },
-          { id: "poglavlje-14", naziv: "Avangarda — svjetska književnost", teme: ["Kafka", "Camus", "Andrić"] },
-          { id: "poglavlje-15", naziv: "Druga moderna — hrvatska književnost", teme: ["Marinković", "Kaštelan", "Parun", "Nazor"] },
-          { id: "poglavlje-16", naziv: "Postmodernizam i suvremena književnost", teme: ["Aralica", "Pavličić", "Brešan"] },
-
-          // STILSKA IZRAŽAJNA SREDSTVA
-          { id: "poglavlje-17", naziv: "Figure riječi — tropi", teme: ["metafora", "usporedba", "personifikacija", "alegorija", "metonimija", "ironija"] },
-          { id: "poglavlje-18", naziv: "Figure govora i konstrukcije", teme: ["anafora", "epifora", "apostrofa", "gradacija", "antiteza", "inverzija"] },
-
-          // JEZIKOSLOVLJE
-          { id: "poglavlje-19", naziv: "Fonologija", teme: ["glasovni sustav", "glasovne promjene", "naglasci", "enklitike", "proklitike"] },
-          { id: "poglavlje-20", naziv: "Morfologija I — imenice, zamjenice, pridjevi, brojevi", teme: ["rod", "broj", "padež", "zamjenice", "brojevi"] },
-          { id: "poglavlje-21", naziv: "Morfologija II — glagoli i nepromjenjive vrste riječi", teme: ["glagolski oblici", "vid", "prilozi", "prijedlozi", "veznici"] },
-          { id: "poglavlje-22", naziv: "Sintaksa I — rečenični članovi", teme: ["subjekt", "predikat", "objekt", "atribut", "priložna oznaka", "apozicija"] },
-          { id: "poglavlje-23", naziv: "Sintaksa II — složene rečenice", teme: ["nezavisnosložene", "zavisnosložene", "izrične", "pridjevne", "priložne"] },
-          { id: "poglavlje-24", naziv: "Leksikologija i semantika", teme: ["sinonimi", "antonimi", "homonimi", "polisemija", "frazeologizmi", "posuđenice"] },
-
-          // PRAVOPIS
-          { id: "poglavlje-25", naziv: "Pravopis I", teme: ["veliko i malo slovo", "sastavljeno i rastavljeno pisanje", "crtica"] },
-          { id: "poglavlje-26", naziv: "Pravopis II", teme: ["interpunkcija", "citiranje", "kratice"] },
-
-          // PISANJE
-          { id: "poglavlje-27", naziv: "Školski esej", teme: ["interpretacijski esej", "usporedni esej", "teza", "argumentacija", "struktura"] },
-          { id: "poglavlje-28", naziv: "Sažetak", teme: ["sažimanje", "tema teksta", "autorov stav", "duljina", "jasnoća"] },
-        ],
+        poglavlja: CHAPTER_LIST.map(({ slug, number, title, description }) => {
+          const meta = HRV_POGAVLJA_META.find(item => item.broj === number)
+          return {
+            id: 'poglavlje-' + slug.slice(1),
+            naziv: meta?.naslov ?? title,
+            teme: [meta?.opis ?? description],
+          }
+        }),
       },
     ],
   },
@@ -393,12 +366,7 @@ export const SKRIPTE = [
       {
         id: "V",
         label: "Jedinstvenoj razini",
-        poglavlja: [
-          { naziv: "Uvod u sociologiju", teme: ["Predmet i metode", "Teorijski pristupi", "Socijalizacija"] },
-          { naziv: "Društvena struktura", teme: ["Socijalni slojevi", "Mobilnost", "Nejednakost"] },
-          { naziv: "Institucije", teme: ["Obitelj", "Obrazovanje", "Religija", "Politika"] },
-          { naziv: "Socijalne promjene", teme: ["Globalizacija", "Modernizacija", "Urbano i ruralno"] },
-        ],
+        poglavlja: SOC_POGLAVLJA_META.map(({ id, naslov, opis }) => ({ id, naziv: naslov, teme: opis.split(' · ') })),
       },
     ],
   },

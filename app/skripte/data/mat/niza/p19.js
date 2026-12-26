@@ -1,6 +1,10 @@
 // Maturiraj MatB — P19 · Tips & Tricks za maturu
 // Bonus poglavlje — Free za sve korisnike
 
+import { MAT_B_ISPIT, MAT_B_BODOVI } from './ispit2027.js';
+
+const { izbor, kratki, trajanje, katalog } = MAT_B_ISPIT;
+
 export const P19_HTML = `<!DOCTYPE html>
 <html lang="hr">
 <head>
@@ -1781,9 +1785,9 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 
   <div class="stat-grid">
     <div class="stat-card">
-      <span class="sc-ico">80/20</span>
+      <span class="sc-ico">40 %</span>
       <div class="sc-h">Prioritizacija</div>
-      <div class="sc-t">80% bodova od <strong>20% gradiva</strong></div>
+      <div class="sc-t"><strong>Algebra i funkcije</strong> — 40 % prema katalogu</div>
     </div>
     <div class="stat-card">
       <span class="sc-ico">4-4-4</span>
@@ -1792,11 +1796,11 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
     </div>
     <div class="stat-card">
       <span class="sc-ico">+pts</span>
-      <div class="sc-h">Parcijalni bodovi</div>
-      <div class="sc-t">Nikad prazno — uvijek <strong>napiši formulu</strong></div>
+      <div class="sc-h">Dva kratka odgovora</div>
+      <div class="sc-t">Svaki točan odgovor nosi <strong>jedan bod</strong></div>
     </div>
     <div class="stat-card">
-      <span class="sc-ico">180'</span>
+      <span class="sc-ico">${trajanje}'</span>
       <div class="sc-h">Timing ispita</div>
       <div class="sc-t">Brzi prolaz → nesigurni → <strong>teški</strong></div>
     </div>
@@ -1806,9 +1810,9 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
       <div class="sc-t">Je li rezultat <strong>razuman</strong>? Provjeri uvijek</div>
     </div>
     <div class="stat-card">
-      <span class="sc-ico">≥50%</span>
-      <div class="sc-h">Prolaznost</div>
-      <div class="sc-t">40/80 bodova = <strong>položio/la</strong></div>
+      <span class="sc-ico">${MAT_B_BODOVI}</span>
+      <div class="sc-h">Bodovanje</div>
+      <div class="sc-t">Najviše <strong>${MAT_B_BODOVI} bodova</strong> u dvije cjeline</div>
     </div>
   </div>
 </div>
@@ -1818,7 +1822,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
   <div class="con" data-no="→"><span><strong>Dan ispita:</strong> Kalkulator + geometrijski pribor + osobna iskaznica. Stigni 20 min ranije. Voda na stolu.</span></div>
   <div class="con" data-no="→"><span><strong>Box breathing:</strong> Udahni 4 sek → zadrži 4 → izdahni 4 → zadrži 4. Ponovi 3×. Aktivira parasimpatički sustav i gasi paniku.</span></div>
   <div class="con" data-no="→"><span><strong>Strategija rješavanja:</strong> Brzi prolaz (laki zadaci odmah) → nesigurni → teški. Ne zaglavljuj na jednom zadatku.</span></div>
-  <div class="con" data-no="→"><span><strong>Parcijalni bodovi:</strong> U Dijelu B svaki korak nosi bodove. Čak i samo postavljanje formule = bodovi. Nikad ne ostavljaj prazno.</span></div>
+  <div class="con" data-no="→"><span><strong>Kratki odgovori:</strong> Svaki točan odgovor nosi jedan bod. Zadaci ${kratki.dvaOdgovoraOd}–${kratki.do} traže dva odgovora.</span></div>
   <div class="con" data-no="→"><span><strong>Top 3 greške:</strong> Negativni predznaci pri dijeljenju, domena log (x &gt; 0), kvadratna jednadžba — uvijek oba rješenja (x₁ i x₂).</span></div>
 </div>
 
@@ -1830,8 +1834,8 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
     <li><strong>3–2 dana:</strong> Prošlogodišnji ispiti — čitaj i pitaj se "što bih primijenio?"</li>
     <li><strong>1 dan prije:</strong> Lagani pregled formula. Spavanje do 22h. Ništa novo.</li>
     <li><strong>Jutro D-dana:</strong> Doručak + 15 min šetnje + brzi pregled. Stigni 20 min ranije.</li>
-    <li><strong>Ispit (180 min):</strong> 0–5 skeniranje → 5–150 rješavanje → 150–180 provjera prepisivanja</li>
-    <li><strong>Nakon ispita:</strong> Rezultati za ~4 tjedna na NCVVO-u. Prigovor u roku 3 dana.</li>
+    <li><strong>Ispit (${trajanje} min bez stanke):</strong> 0–5 pregled → 5–135 rješavanje → 135–${trajanje} završna provjera</li>
+    <li><strong>Nakon ispita:</strong> Datum rezultata i rok za prigovor provjeri u službenom kalendaru za svoj ispitni rok.</li>
   </ul>
 </div>
 
@@ -1874,7 +1878,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
     </div>
   </div>
   <div class="pg-disc-stats">
-    <div class="pg-disc-stat"><span class="pg-disc-stat-n">70+</span><span class="pg-disc-stat-l">ispita MAT A+B</span></div>
+    <div class="pg-disc-stat"><span class="pg-disc-stat-n">A i B</span><span class="pg-disc-stat-l">razine ispita</span></div>
     <div class="pg-disc-stat"><span class="pg-disc-stat-n">100%</span><span class="pg-disc-stat-l">feedback</span></div>
     <div class="pg-disc-stat"><span class="pg-disc-stat-n">9,99€</span><span class="pg-disc-stat-l">/mjesec</span></div>
   </div>
@@ -1926,7 +1930,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 
   <div class="callout tip">
     <span class="callout-i">💡</span>
-    <div class="callout-t"><strong>Pravilo 80/20 za ponavljanje:</strong> 80% bodova dolazi od 20% gradiva — linearne jednadžbe, kvadratna funkcija, statistika, financijska matematika. Identificiraj te teme i osiguraj ih prve. Ostatak je bonus.</div>
+    <div class="callout-t"><strong>Plan ponavljanja:</strong> Prema katalogu algebra i funkcije čine 40 % ispita, brojevi 20 %, oblik i prostor 15 %, mjerenje 15 % te podatci, statistika i vjerojatnost 10 %. Odstupanje može iznositi ±5 postotnih bodova. Odaberi vježbe prema području i svojim pogreškama.</div>
   </div>
 
   <div class="emph"><strong>Što NE raditi:</strong> učiti novu temu noć prije ispita · ostajati budnim do 2h · uspoređivati se s prijateljima što su naučili · ponavljati isto gradivo 5 puta umjesto pokriti sve jednom. Na MAT B — <em>širina pobjeđuje dubinu</em>.</div>
@@ -1949,27 +1953,27 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
     <span class="callout-i">🎒</span>
     <div class="callout-t">
       <strong>Obvezna oprema — provjeri noć prije</strong><br>
-      ✅ <strong>Kalkulator</strong> (Casio fx-991 ili odobreni) — provjeri baterije!<br>
-      ✅ <strong>Geometrijski pribor</strong> — šestar, ravnalo, kutomjer, trokut<br>
-      ✅ <strong>Min. 2 olovke + 2 kemijske</strong> (crna ili plava), gumica, šiljilo<br>
-      ✅ <strong>Osobna iskaznica ili indeks</strong> — bez toga ne ulaziš u dvoranu<br>
-      ✅ <strong>Voda</strong> — dehidracija smanjuje kognitivne sposobnosti za 10–15%<br>
-      ⛔ Mobitel mora biti isključen i u torbi (ne u džepu)
+      ✅ <strong>Kalkulator</strong> (znanstveni tip Scientific) — provjeri baterije<br>
+      ✅ <strong>Geometrijski pribor</strong> — jedno ravnalo ili jedan trokut. Šestar i kutomjer nisu dopušteni.<br>
+      ✅ <strong>Kemijska olovka</strong> s plavom ili crnom tintom<br>
+      ✅ <strong>Isprava za identifikaciju</strong> prema uputama ispitnog koordinatora<br>
+      ✅ <strong>Knjižica s formulama</strong> dio je ispitnog materijala. Vlastiti listovi s formulama nisu dopušteni.<br>
+      <a href="${katalog}#page=14" target="_blank" rel="noopener noreferrer">Dopušteni pribor u ispitnom katalogu</a>
     </div>
   </div>
 
   <div class="callout key">
     <span class="callout-i">🕐</span>
     <div class="callout-t">
-      <strong>Timing unutar ispita — MAT B = 180 min</strong><br>
+      <strong>Primjer rasporeda — ${trajanje} minuta bez stanke</strong><br>
       <strong>0–5 min:</strong> Pročitaj SVA pitanja. Samo skeniraš — ne rješavaš još. Dobivaš mentalni pregled.<br>
-      <strong>5–90 min:</strong> Rješavaj redom. Preskoči ako zaglaviš više od 3 minute — vrati se.<br>
-      <strong>90–150 min:</strong> Vrati se na preskočena. Sad imaš bolji kontekst za neka pitanja.<br>
-      <strong>150–180 min:</strong> Provjera — predznaci, decimale, mjerne jedinice, prepisivanje.
+      <strong>5–75 min:</strong> Rješavaj redom. Preskoči ako zaglaviš više od 3 minute — vrati se.<br>
+      <strong>75–135 min:</strong> Vrati se na preskočena. Sad imaš bolji kontekst za neka pitanja.<br>
+      <strong>135–${trajanje} min:</strong> Provjera — predznaci, decimale, mjerne jedinice, prepisivanje.
     </div>
   </div>
 
-  <div class="emph"><strong>Zlatno pravilo:</strong> Nikad ne ostavljaj pitanje prazno. Parcijalni bodovi u Dijelu B postoje — čak i samo postavljanje formule bez finalnog rezultata nosi bodove. Uvijek napiši barem ono što znaš.</div>
+  <div class="emph"><strong>Prije predaje:</strong> Označi jedan odgovor znakom X u zadatcima višestrukoga izbora. Kratke odgovore upiši na predviđena mjesta u knjižici. Sadržaj lista za koncept ne boduje se.</div>
 
   <div class="callout warn">
     <span class="callout-i">⚠️</span>
@@ -2092,16 +2096,16 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
   <h3 class="sec-h">Strategija rješavanja — MAT B specifično</h3>
 </div>
 <div class="sec-body">
-  <p>MAT B ima specifičnu strukturu koja se ponavlja svake godine. Poznavanje te strukture je besplatnih <strong>8–12 bodova</strong> samo od strategije — neovisno o znanju gradiva.</p>
+  <p>Na osnovnoj je razini ${kratki.do} zadataka raspoređeno u dvije ispitne cjeline.</p>
 
   <div class="callout key">
     <span class="callout-i">📊</span>
     <div class="callout-t">
       <strong>Struktura MAT B ispita</strong><br>
-      <strong>Dio A</strong> (višestruki izbor): 20 pitanja × 2 boda = <strong>40 bodova</strong><br>
-      <strong>Dio B</strong> (otvoreni zadaci): 5–7 zadataka × 5–10 bodova = <strong>40 bodova</strong><br>
-      <strong>Ukupno: 80 bodova → ≥40 = položio/la (50%)</strong><br><br>
-      Negativnih bodova nema u Dijelu A. Parcijalni bodovi u Dijelu B — uvijek pokaži svaki korak.
+      <strong>1. cjelina</strong> — zadaci ${izbor.od}–${izbor.do}, višestruki izbor, do ${izbor.bodovi} bodova.<br>
+      <strong>2. cjelina</strong> — zadaci ${kratki.od}–${kratki.do}, kratki odgovori, do ${kratki.bodovi} bodova. Zadaci ${kratki.dvaOdgovoraOd}–${kratki.do} traže dva odgovora.<br>
+      <strong>Ukupno do ${MAT_B_BODOVI} bodova.</strong> Svaki točan odgovor nosi jedan bod. Netočni odgovori ne donose negativne bodove.<br><br>
+      Službene pragove provjeri u objavi NCVVO-a za svoj rok.
     </div>
   </div>
 
@@ -2111,7 +2115,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
       <strong>Trostupanjska strategija rješavanja</strong><br>
       <strong>1. Brzi prolaz</strong> — rješavaj sve zadatke koje <em>odmah</em> vidiš (do 1 min/zadatak). Označavaj nesigurne s "?".<br>
       <strong>2. Nesigurni</strong> — sad kad si "zagrijan", probaj označene. Često postanu jasni.<br>
-      <strong>3. Teški</strong> — posveti im preostalo vrijeme. Čak i djelomično rješenje = bodovi.<br><br>
+      <strong>3. Teški</strong> — posveti im preostalo vrijeme. U zadatcima s dva kratka odgovora svaki se točan odgovor boduje zasebno.<br><br>
       Cilj: <em>osigurati lake bodove brzo</em>, ne zaglaviti na teškom i izgubiti lako dostupne bodove.
     </div>
   </div>
@@ -2158,7 +2162,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 
   <div class="callout tip">
     <span class="callout-i">💡</span>
-    <div class="callout-t"><strong>Greška prepisivanja (podcijenjeni uzrok pada):</strong> Statistički, 15–20% točno riješenih zadataka gubi bodove zbog greške u prepisivanju — zamijenjen koeficijent, izgubljen negativni predznak, krivo prepisana decimala. Zadnjih 15 min ispita posveti isključivo <em>provjeri prepisivanja</em>, ne rješavanju novih zadataka.</div>
+    <div class="callout-t"><strong>Provjera prepisivanja:</strong> Na kraju usporedi predznake, decimalne zapise i mjerne jedinice s odgovorima koje si upisao/la.</div>
   </div>
 
   <div class="emph"><strong>Zamka √(a²+b²):</strong> √(a²+b²) ≠ a+b. Ovo je jedna od najčešćih algebarskih grešaka — korijen zbroja nije zbroj korijena. Provjeri uvijek: √(9+16) = √25 = 5, ne 3+4 = 7.</div>
@@ -2170,16 +2174,16 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
   <h3 class="sec-h">Kalkulator — max. iskoristi na ispitu</h3>
 </div>
 <div class="sec-body">
-  <p>Casio fx-991 (ili ekvivalent) je tvoj saveznik na ispitu — ali samo ako znaš što može. Mnogi učenici ga koriste samo za osnovno računanje i propuštaju napredne funkcije koje štede minuta.</p>
+  <p>Tijekom cijelog ispita smiješ upotrebljavati džepno računalo tipa Scientific. Uvježbaj osnovne funkcije na modelu koji planiraš ponijeti.</p>
 
   <div class="callout key">
     <span class="callout-i">📟</span>
     <div class="callout-t">
       <strong>5 najkorisnijih funkcija na maturi</strong><br>
       <strong>1. TABLE mode:</strong> Automatski generira tablicu vrijednosti funkcije — npr. za analizu kvadratne.<br>
-      <strong>2. SOLVE:</strong> Rješava jednadžbe numerički — korisno za provjeru dobivenih rješenja.<br>
+      <strong>2. SOLVE:</strong> Ako je funkcija dostupna na tvojem modelu, njome možeš brojčano provjeriti rješenje.<br>
       <strong>3. STAT mode:</strong> Automatski računa x̄, σ, medijan — štedi minuta u zadacima sa statistikom.<br>
-      <strong>4. Degree/Radian preklop:</strong> MODE → 3 (DEG) ili 4 (RAD). Provjeri UVIJEK prije trig. zadataka.<br>
+      <strong>4. Degree/Radian preklop:</strong> Provjeri postavku DEG ili RAD prije trigonometrijskog zadatka.<br>
       <strong>5. ANS tipka:</strong> Koristi zadnji rezultat u sljedećem računu — smanjuje greške prepisivanja.
     </div>
   </div>
@@ -2236,9 +2240,9 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
     <span class="callout-i">📈</span>
     <div class="callout-t">
       <strong>Rokovi i bodovanje (NCVVO)</strong><br>
-      <strong>Rezultati:</strong> Objavljuju se ~4 tjedna nakon ispita na ncvvo.hr<br>
-      <strong>Prigovor:</strong> Možeš podnijeti u roku <strong>3 dana</strong> od objave — pisano, s obrazloženjem<br>
-      <strong>Jesenski rok:</strong> Kolovoz — za one koji nisu prošli ili žele popraviti ocjenu<br>
+      <strong>Rezultati:</strong> Datum objave provjeri u službenom vremeniku<br>
+      <strong>Prigovor:</strong> Rok i način podnošenja provjeri u službenoj objavi NCVVO-a<br>
+      <strong>Jesenski rok:</strong> Datume prijave i ispita provjeri u objavi drugog roka<br>
       <strong>Bodovi za upis:</strong> Kalkulator na maturiraj.hr — provjeri koje studije možeš upisati
     </div>
   </div>
@@ -2288,7 +2292,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
     </div>
   </div>
   <div class="pg-disc-stats">
-    <div class="pg-disc-stat"><span class="pg-disc-stat-n">70+</span><span class="pg-disc-stat-l">ispita MAT A+B</span></div>
+    <div class="pg-disc-stat"><span class="pg-disc-stat-n">A i B</span><span class="pg-disc-stat-l">razine ispita</span></div>
     <div class="pg-disc-stat"><span class="pg-disc-stat-n">100%</span><span class="pg-disc-stat-l">feedback</span></div>
     <div class="pg-disc-stat"><span class="pg-disc-stat-n">9,99€</span><span class="pg-disc-stat-l">/mjesec</span></div>
   </div>
@@ -2334,13 +2338,13 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 <div class="cp-wrap">
   <div class="cp-title">🎒 Što ponijeti na ispit — klikni kad zapakiraš</div>
   <div class="cp-list" id="oprema-list">
-    <div class="cp-item" onclick="toggleCP(this)" tabindex="0"><div class="cp-checkbox"></div><div class="cp-text">✅ <strong>Kalkulator</strong> (Casio fx-991 ili odobreni) — provjeri baterije dan prije!</div></div>
-    <div class="cp-item" onclick="toggleCP(this)" tabindex="0"><div class="cp-checkbox"></div><div class="cp-text">✅ <strong>Geometrijski pribor</strong> — šestar, ravnalo, kutomjer, trokut</div></div>
-    <div class="cp-item" onclick="toggleCP(this)" tabindex="0"><div class="cp-checkbox"></div><div class="cp-text">✅ <strong>Min. 2 olovke + 2 kemijske</strong> (crna ili plava), gumica, šiljilo</div></div>
-    <div class="cp-item" onclick="toggleCP(this)" tabindex="0"><div class="cp-checkbox"></div><div class="cp-text">✅ <strong>Osobna iskaznica ili indeks</strong> — bez toga ne ulaziš</div></div>
-    <div class="cp-item" onclick="toggleCP(this)" tabindex="0"><div class="cp-checkbox"></div><div class="cp-text">✅ <strong>Boca vode</strong> — dehidracija smanjuje fokus za 10–15%</div></div>
-    <div class="cp-item" onclick="toggleCP(this)" tabindex="0"><div class="cp-checkbox"></div><div class="cp-text">✅ <strong>Hrana</strong> — npr. banan ili čokolada za energiju</div></div>
-    <div class="cp-item" onclick="toggleCP(this)" tabindex="0"><div class="cp-checkbox"></div><div class="cp-text">⛔ <strong>Mobitel</strong> — isključen i u torbi (obavezno)</div></div>
+    <div class="cp-item" onclick="toggleCP(this)" tabindex="0"><div class="cp-checkbox"></div><div class="cp-text">✅ <strong>Kalkulator</strong> (znanstveni tip Scientific) — provjeri baterije dan prije</div></div>
+    <div class="cp-item" onclick="toggleCP(this)" tabindex="0"><div class="cp-checkbox"></div><div class="cp-text">✅ <strong>Geometrijski pribor</strong> — jedno ravnalo ili jedan trokut. Šestar i kutomjer nisu dopušteni.</div></div>
+    <div class="cp-item" onclick="toggleCP(this)" tabindex="0"><div class="cp-checkbox"></div><div class="cp-text">✅ <strong>Kemijska olovka</strong> s plavom ili crnom tintom</div></div>
+    <div class="cp-item" onclick="toggleCP(this)" tabindex="0"><div class="cp-checkbox"></div><div class="cp-text">✅ <strong>Isprava za identifikaciju</strong> prema uputama ispitnog koordinatora</div></div>
+    <div class="cp-item" onclick="toggleCP(this)" tabindex="0"><div class="cp-checkbox"></div><div class="cp-text">✅ Provjerio/la sam upute o dopuštenim osobnim stvarima</div></div>
+    <div class="cp-item" onclick="toggleCP(this)" tabindex="0"><div class="cp-checkbox"></div><div class="cp-text">✅ Znam da službenu knjižicu s formulama dobivam na ispitu</div></div>
+    <div class="cp-item" onclick="toggleCP(this)" tabindex="0"><div class="cp-checkbox"></div><div class="cp-text">✅ Znam gdje ostaviti nedopuštene predmete prema uputama ispitnog koordinatora</div></div>
   </div>
 </div>
 
@@ -2353,7 +2357,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
     <div class="cp-item" onclick="toggleCP(this)" tabindex="0"><div class="cp-checkbox"></div><div class="cp-text">Razumijem strategiju: brzi prolaz → nesigurni → teški</div></div>
     <div class="cp-item" onclick="toggleCP(this)" tabindex="0"><div class="cp-checkbox"></div><div class="cp-text">Znam tehniku box breathing (4-4-4-4) za smanjivanje trema</div></div>
     <div class="cp-item" onclick="toggleCP(this)" tabindex="0"><div class="cp-checkbox"></div><div class="cp-text">Poznajem Top 10 najčešćih grešaka na MAT B maturi</div></div>
-    <div class="cp-item" onclick="toggleCP(this)" tabindex="0"><div class="cp-checkbox"></div><div class="cp-text">Znam "sanity check" i uvijek pišem parcijalne korake u Dijelu B</div></div>
+    <div class="cp-item" onclick="toggleCP(this)" tabindex="0"><div class="cp-checkbox"></div><div class="cp-text">Provjeravam je li rezultat razuman i upisujem kratki odgovor na predviđeno mjesto</div></div>
   </div>
 </div>
 
@@ -2434,7 +2438,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
     </div>
   </div>
   <div class="pg-disc-stats">
-    <div class="pg-disc-stat"><span class="pg-disc-stat-n">70+</span><span class="pg-disc-stat-l">ispita MAT A+B</span></div>
+    <div class="pg-disc-stat"><span class="pg-disc-stat-n">A i B</span><span class="pg-disc-stat-l">razine ispita</span></div>
     <div class="pg-disc-stat"><span class="pg-disc-stat-n">100%</span><span class="pg-disc-stat-l">feedback</span></div>
     <div class="pg-disc-stat"><span class="pg-disc-stat-n">9,99€</span><span class="pg-disc-stat-l">/mjesec</span></div>
   </div>

@@ -1,3 +1,5 @@
+import { napredakKviza } from './napredak'
+
 /**
  * Maturiraj.hr — Mat A · P17
  * Maturiraj.hr — Mat A · P17 · Derivacije
@@ -664,7 +666,7 @@ const _bodyHTML = `<div class="shell">
 <div class="sb-overlay" id="overlay" onclick="closeSidebar()"></div>
 <nav class="sidebar" id="sidebar">
   <div class="sb-brand"><div class="sb-logo"><svg viewBox="0 0 14 14" fill="none"><path d="M2 7h10M7 2l5 5-5 5" stroke="#060910" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div><div class="sb-name">Maturiraj.hr</div><div class="sb-sub">MAT A razina</div></div></div>
-  <div class="sb-prog-wrap"><div class="sb-prog-label"><span>napredak</span><span id="prog-pct">0%</span></div><div class="sb-prog-track"><div class="sb-prog-bar" id="prog-bar" style="width:0%"></div></div></div>
+  <div class="sb-prog-wrap"><div class="sb-prog-label"><span>Svladano u kvizu</span><span id="prog-pct">0%</span></div><div class="sb-prog-track"><div class="sb-prog-bar" id="prog-bar" style="width:0%"></div></div></div>
   <button class="sb-item" onclick="backToList()" style="padding:7px 14px;border:none;border-bottom:1px solid var(--bd);font-size:11px;color:var(--t3);font-family:var(--mono);letter-spacing:.3px;background:transparent;cursor:pointer;width:100%;text-align:left">← Sva poglavlja</button>
   <div class="sb-lbl">// Uvod</div>
   <button class="sb-item" onclick="navigateChapter('p00a')" style="background:transparent;border:none;cursor:pointer;text-align:left;width:100%"><span class="sb-dot"></span>00A · Kako koristiti skripte</button>
@@ -690,7 +692,7 @@ const _bodyHTML = `<div class="shell">
   <div class="sb-lbl">// Kalkulus</div>
   <button class="sb-item" onclick="navigateChapter('p16')" style="background:transparent;border:none;cursor:pointer;text-align:left;width:100%"><span class="sb-dot"></span>16 · Granice</button>
   <button class="sb-item active" style="background:transparent;border:none;cursor:default;text-align:left;width:100%"><span class="sb-dot"></span>17 · Derivacije</button>
-  <button class="sb-item" onclick="navigateChapter('p18')" style="background:transparent;border:none;cursor:pointer;text-align:left;width:100%"><span class="sb-dot"></span>18 · Integrali</button>
+  <button class="sb-item" onclick="navigateChapter('p18')" style="background:transparent;border:none;cursor:pointer;text-align:left;width:100%"><span class="sb-dot"></span>18 · Integrali (dodatno)</button>
   <button class="sb-item" onclick="navigateChapter('p19')" style="background:transparent;border:none;cursor:pointer;text-align:left;width:100%"><span class="sb-dot"></span>19 · Složeni maturalni zadaci</button>
   <button class="sb-item" onclick="navigateChapter('p20')" style="background:transparent;border:none;cursor:pointer;text-align:left;width:100%"><span class="sb-dot"></span>20 · Završna sistematizacija</button>
   <div class="sb-lbl">// Bonus</div>
@@ -717,7 +719,7 @@ const _bodyHTML = `<div class="shell">
   <div class="tags">
     <span class="pill p-b">Definicija derivacije</span><span class="pill p-c">Pravila deriviranja</span>
     <span class="pill p-i">Tangenta i normala</span><span class="pill p-a">Monotonost i ekstremi</span>
-    <span class="pill p-v">Optimizacija</span><span class="pill p-r">Najčešće NCVVO zamke</span>
+    <span class="pill p-v">Optimizacija</span><span class="pill p-r">Provjeri postupak</span>
   </div>
   <div class="slbl">// zašto je ovo kritično za A razinu</div>
   <div class="box-int"><div class="box-int-lbl">HOOK — pročitaj ovo prvo</div>
@@ -1043,30 +1045,30 @@ const _bodyHTML = `<div class="shell">
   </div>
 </div>
 
-<div class="ncvvo-real"><div class="ncvvo-real-hd">📊 stvarni tipovi zadataka — gdje učenici gube bodove</div><div class="ncvvo-real-body">
+<div class="ncvvo-real"><div class="ncvvo-real-hd">📊 Provjeri postupak i otkrij pogrešku</div><div class="ncvvo-real-body">
   <div class="ncvvo-real-item">
-    <div class="ncvvo-real-meta"><span class="ncvvo-real-year">A razina · tipično</span>Polinom · ~45% netočnih<span class="ncvvo-live-stat neutral" id="nlive-pol">polinom</span></div>
+    <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Vježba</span>Polinom<span class="ncvvo-live-stat neutral" id="nlive-pol">polinom</span></div>
     <div class="ncvvo-real-q">Deriviraj f(x)=3x⁴-2x+7.</div>
     <div class="ncvvo-real-stat">Najčešća greška: <strong>konstantu 7 ne ostave na 0, nego je prepisuju dalje</strong>.</div>
     <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
     <div class="ncvvo-real-ans">f′(x)=12x³-2. Konstanta nestaje.</div>
   </div>
   <div class="ncvvo-real-item">
-    <div class="ncvvo-real-meta"><span class="ncvvo-real-year">A razina · tipično</span>Tangenta · ~50% netočnih<span class="ncvvo-live-stat neutral" id="nlive-tan">tangenta</span></div>
+    <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Vježba</span>Tangenta<span class="ncvvo-live-stat neutral" id="nlive-tan">tangenta</span></div>
     <div class="ncvvo-real-q">Odredi tangentu na f(x)=x² u točki x₀=2.</div>
     <div class="ncvvo-real-stat">Najčešća greška: <strong>nađu nagib, ali zaborave točku na grafu</strong>.</div>
     <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
     <div class="ncvvo-real-ans">f′(x)=2x, pa je m=f′(2)=4. Točka je (2,4). Tangenta: y-4=4(x-2) → y=4x-4.</div>
   </div>
   <div class="ncvvo-real-item">
-    <div class="ncvvo-real-meta"><span class="ncvvo-real-year">A razina · tipično</span>Ekstrem · ~55% netočnih<span class="ncvvo-live-stat neutral" id="nlive-ext">ekstrem</span></div>
+    <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Vježba</span>Ekstrem<span class="ncvvo-live-stat neutral" id="nlive-ext">ekstrem</span></div>
     <div class="ncvvo-real-q">Nađi lokalni minimum funkcije f(x)=x²-6x+8.</div>
     <div class="ncvvo-real-stat">Najčešća greška: <strong>riješe f′(x)=0, ali ne izračunaju vrijednost funkcije u toj točki</strong>.</div>
     <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
     <div class="ncvvo-real-ans">f′(x)=2x-6=0 → x=3. f(3)=9-18+8=-1. Minimum je u točki (3,-1).</div>
   </div>
   <div class="ncvvo-real-item">
-    <div class="ncvvo-real-meta"><span class="ncvvo-real-year">A razina · tipično</span>Optimizacija · ~60% netočnih<span class="ncvvo-live-stat neutral" id="nlive-opt">optimizacija</span></div>
+    <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Vježba</span>Optimizacija<span class="ncvvo-live-stat neutral" id="nlive-opt">optimizacija</span></div>
     <div class="ncvvo-real-q">Pravokutnik opsega 24 ima najveću površinu kad je:</div>
     <div class="ncvvo-real-stat">Najčešća greška: <strong>ne izraze jednu varijablu preko druge prije deriviranja</strong>.</div>
     <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
@@ -1131,7 +1133,7 @@ const _bodyHTML = `<div class="shell">
 <div class="layer" id="l2">
   <div class="exam-mode-wrap" id="exam-mode-wrap"><div class="exam-mode-head">// odaberi mod vježbanja</div><div class="exam-mode-opts">
     <div class="exam-mode-opt active" onclick="setExamMode('normal',this)"><div class="em-icon">📖</div><div class="em-name">Standardni</div><div class="em-desc">s objašnjenjima · bez pritiska</div></div>
-    <div class="exam-mode-opt" onclick="setExamMode('timed',this)"><div class="em-icon">⏱</div><div class="em-name">Ispitni</div><div class="em-desc">90 sek po pitanju · kao NCVVO</div></div>
+    <div class="exam-mode-opt" onclick="setExamMode('timed',this)"><div class="em-icon">⏱</div><div class="em-name">Ispitni</div><div class="em-desc">Vježba s ograničenjem od 90 s po pitanju</div></div>
     <div class="exam-mode-opt" onclick="setExamMode('blitz',this)"><div class="em-icon">⚡</div><div class="em-name">Blitz</div><div class="em-desc">30 sek po pitanju · maksimalni pritisak</div></div>
   </div></div>
   <div class="adaptive-banner" id="adaptive-banner" style="display:none"><div class="ab-icon">🎯</div><div class="ab-body"><div class="ab-title" id="ab-title">Prijedlog za ponavljanje</div><div class="ab-text" id="ab-text"></div></div><button class="ab-close" onclick="document.getElementById('adaptive-banner').style.display='none'">×</button></div>
@@ -1139,7 +1141,7 @@ const _bodyHTML = `<div class="shell">
   <div class="quiz-intro"><strong>// ispitni mod</strong> · 12 pitanja · svako s objašnjenjem · target: <strong>10/12</strong></div>
   <div id="quiz-container"></div>
   <div class="score-box" id="score"><div class="score-num" id="snum">0/12</div><div class="score-lbl" id="slbl"></div></div>
-  <div class="cta"><div><div class="cta-e">discere archive</div><div class="cta-t">Vježbaj sa stvarnim zadacima mature</div><div class="cta-s">Svi NCVVO zadaci 2010.–2026. uz detaljna objašnjenja.</div></div><a href="https://maturiraj.hr" class="cta-btn">Otvori Discere →</a></div>
+  <div class="cta"><div><div class="cta-e">discere archive</div><div class="cta-t">Vježbaj sa stvarnim zadacima mature</div><div class="cta-s">Odaberi dostupan rok i provjeri što možeš riješiti samostalno.</div></div><a href="https://maturiraj.hr" class="cta-btn">Otvori Discere →</a></div>
   <div class="slbl" style="margin-top:28px">// bonus — popuni prazninu</div>
   <div class="fitb"><div class="fitb-h"><div class="fitb-meta">01 · polinom</div><div class="fitb-sent">Derivacija funkcije x³ je ___</div></div><div class="fitb-row"><input class="fitb-in" id="fi1" type="text" placeholder="f′(x)=?" autocomplete="off" spellcheck="false"><button class="fitb-btn" onclick="chkf('fi1','f1f','3x²','f1')">Provjeri</button></div><div class="fitb-fb" id="f1f"></div></div>
   <div class="fitb"><div class="fitb-h"><div class="fitb-meta">02 · tangenta</div><div class="fitb-sent">Za f(x)=x² vrijedi f′(2)= ___</div></div><div class="fitb-row"><input class="fitb-in" id="fi2" type="text" placeholder="m=?" autocomplete="off" spellcheck="false"><button class="fitb-btn" onclick="chkf('fi2','f2f','4','f2')">Provjeri</button></div><div class="fitb-fb" id="f2f"></div></div>
@@ -1235,11 +1237,9 @@ const js = `function navigateChapter(id){if(window.parent&&window.parent!==windo
 function backToList(){if(window.parent&&window.parent!==window){window.parent.postMessage({type:'maturiraj:backToList'},'*');}}
 function toggleSidebar(){var s=document.getElementById('sidebar');var o=document.getElementById('overlay');var open=s.classList.toggle('mobile-open');o.classList.toggle('show',open);}
 function closeSidebar(){document.getElementById('sidebar').classList.remove('mobile-open');document.getElementById('overlay').classList.remove('show');}
-var tabProgress=[82,86,94];
 function sw(i){
   document.querySelectorAll('.tab').forEach(function(t,j){t.classList.toggle('on',j===i);});
   document.querySelectorAll('.layer').forEach(function(l,j){l.classList.toggle('on',j===i);});
-  var p=tabProgress[i];document.getElementById('prog-bar').style.width=p+'%';document.getElementById('prog-pct').textContent=p+'%';
   if(i===2&&!quizInited){quizInited=true;renderQuiz();}
   window.scrollTo({top:0,behavior:'smooth'});
   try{sessionStorage.setItem('p17_tab',i);}catch(e){}
@@ -1264,10 +1264,10 @@ var icpAnswered={};var icpFeedback={
   icp2:{q1:{ok:'✓ Točno! Eksponent 5 siđe dolje, ostane x⁴.',ng:'✗ Netočno. (x⁵)′=5x⁴.'},q2:{ok:'✓ Točno! Derivacija konstante je 0.',ng:'✗ Netočno. Svaka konstanta derivira u 0.'},q3:{ok:'✓ Točno! Produkt: (fg)′=f′g+fg′.',ng:'✗ Netočno. Produktno pravilo traži dva člana: f′g + fg′.'}},
   icp3:{q1:{ok:'✓ Točno! Negativna derivacija znači da funkcija pada.',ng:'✗ Netočno. Ako je f′(x)<0, funkcija pada.'},q2:{ok:'✓ Točno! 2x-4=0 daje x=2.',ng:'✗ Netočno. Stacionarna točka dobije se iz 2x-4=0 → x=2.'},q3:{ok:'✓ Točno! Nagib tangente u x₀ je f′(x₀).',ng:'✗ Netočno. f(x₀) je ordinata točke, a ne nagib.'}}
 };
-function icp(icpId,qId,el,ok,fbId){var key=icpId+'_'+qId;if(icpAnswered[key]!==undefined)return;icpAnswered[key]=ok;el.closest('.icp-opts').querySelectorAll('.icp-opt').forEach(function(o){o.classList.add('dis');});el.classList.add(ok?'ok':'ng');var fb=document.getElementById(fbId),msgs=icpFeedback[icpId][qId];fb.textContent=ok?msgs.ok:msgs.ng;fb.className='icp-fb show '+(ok?'ok':'ng');var allDone=['q1','q2','q3'].every(function(q){return icpAnswered[icpId+'_'+q]!==undefined;});if(allDone){document.getElementById(icpId+'-done').classList.add('show');document.getElementById(icpId+'-retry').classList.add('show');var score=['q1','q2','q3'].filter(function(q){return icpAnswered[icpId+'_'+q]===true;}).length;document.getElementById(icpId+'-sc').textContent=score+' / 3';updateProgress();}}
+function icp(icpId,qId,el,ok,fbId){var key=icpId+'_'+qId;if(icpAnswered[key]!==undefined)return;icpAnswered[key]=ok;el.closest('.icp-opts').querySelectorAll('.icp-opt').forEach(function(o){o.classList.add('dis');});el.classList.add(ok?'ok':'ng');var fb=document.getElementById(fbId),msgs=icpFeedback[icpId][qId];fb.textContent=ok?msgs.ok:msgs.ng;fb.className='icp-fb show '+(ok?'ok':'ng');var allDone=['q1','q2','q3'].every(function(q){return icpAnswered[icpId+'_'+q]!==undefined;});if(allDone){document.getElementById(icpId+'-done').classList.add('show');document.getElementById(icpId+'-retry').classList.add('show');var score=['q1','q2','q3'].filter(function(q){return icpAnswered[icpId+'_'+q]===true;}).length;document.getElementById(icpId+'-sc').textContent=score+' / 3';}}
 function retryIcp(icpId){['q1','q2','q3'].forEach(function(q){delete icpAnswered[icpId+'_'+q];});document.getElementById(icpId+'-done').classList.remove('show');document.getElementById(icpId+'-retry').classList.remove('show');document.getElementById(icpId+'-sc').textContent='0 / 3';document.querySelectorAll('#'+icpId+' .icp-opt').forEach(function(o){o.classList.remove('ok','ng','dis');});document.querySelectorAll('#'+icpId+' .icp-fb').forEach(function(f){f.className='icp-fb';f.textContent='';});}
 var cpState={};
-function toggleCP(n){cpState[n]=!cpState[n];var el=document.getElementById('cp'+n);if(el)el.classList.toggle('done-item',cpState[n]);var ck=el.querySelector('.cp-check');if(ck)ck.classList.toggle('done',cpState[n]);var done=Object.values(cpState).filter(Boolean).length;document.getElementById('cp-txt').textContent=done+' / 5 potvrđeno';document.getElementById('cp-ready').style.display=done>=5?'inline':'none';updateProgress();}
+function toggleCP(n){cpState[n]=!cpState[n];var el=document.getElementById('cp'+n);if(el)el.classList.toggle('done-item',cpState[n]);var ck=el.querySelector('.cp-check');if(ck)ck.classList.toggle('done',cpState[n]);var done=Object.values(cpState).filter(Boolean).length;document.getElementById('cp-txt').textContent=done+' / 5 potvrđeno';document.getElementById('cp-ready').style.display=done>=5?'inline':'none';}
 function showAns(btn){var ans=btn.nextElementSibling;ans.classList.add('show');btn.style.display='none';}
 var drData=[
   {q:'Derivacija funkcije x² je 2x',ans:true,tag:'osnovno',exp:'Točno! Pravilo potencije daje (x²)′=2x.'},
@@ -1280,7 +1280,7 @@ var drData=[
   {q:'Optimizacija često traži maksimum ili minimum funkcije',ans:true,tag:'optimizacija',exp:'Točno! Upravo zato koristiš derivaciju.'}
 ];
 var drIdx=0,drDone=false,drOk=0,drTot=0;
-function drill(el,chosen){if(drDone)return;drDone=true;drTot++;var d=drData[drIdx];var ok=chosen===d.ans;if(ok)drOk++;el.closest('.drill-opts').querySelectorAll('.drill-opt').forEach(function(o){o.classList.add('dis');});el.classList.add(ok?'ok':'ng');var fb=document.getElementById('dr-fb');fb.innerHTML=(ok?'✓ ':'✗ ')+d.exp;fb.className='drill-fb '+(ok?'ok':'ng');document.getElementById('dr-sc').textContent=drOk+' / '+drTot;document.getElementById('dr-next').style.display='inline-flex';document.getElementById('dr-bar').style.width=((drIdx+1)/drData.length*100)+'%';updateProgress();}
+function drill(el,chosen){if(drDone)return;drDone=true;drTot++;var d=drData[drIdx];var ok=chosen===d.ans;if(ok)drOk++;el.closest('.drill-opts').querySelectorAll('.drill-opt').forEach(function(o){o.classList.add('dis');});el.classList.add(ok?'ok':'ng');var fb=document.getElementById('dr-fb');fb.innerHTML=(ok?'✓ ':'✗ ')+d.exp;fb.className='drill-fb '+(ok?'ok':'ng');document.getElementById('dr-sc').textContent=drOk+' / '+drTot;document.getElementById('dr-next').style.display='inline-flex';document.getElementById('dr-bar').style.width=((drIdx+1)/drData.length*100)+'%';}
 function nextDrill(){drIdx=(drIdx+1)%drData.length;drDone=false;document.getElementById('dr-q').textContent=drData[drIdx].q;document.getElementById('dr-fb').className='drill-fb';document.getElementById('dr-fb').textContent='';document.getElementById('dr-next').style.display='none';document.querySelectorAll('.drill-opt').forEach(function(o){o.classList.remove('ok','ng','dis');});}
 var topicErrors={osnovno:0,tangenta:0,ekstrem:0,optimizacija:0};
 var topicHints={osnovno:'Ponovi osnovna pravila: konstanta → 0, (xⁿ)′=n·xⁿ⁻¹.',tangenta:'Kod tangente trebaju ti i nagib i točka na grafu.',ekstrem:'Kod ekstrema nije dosta riješiti f′(x)=0 — treba interpretacija.',optimizacija:'Najprije napiši funkciju jedne varijable, pa tek onda deriviraj.'};
@@ -1290,7 +1290,7 @@ var streak=0,currentQ=1,examMode='normal',timerInterval=null,timerSeconds=90,tim
 function showAdaptiveBanner(topic){var b=document.getElementById('adaptive-banner');document.getElementById('ab-title').textContent='Prijedlog — ponovi: '+topic;document.getElementById('ab-text').innerHTML=topicHints[topic];b.style.display='flex';}
 function checkAdaptive(qid,ok){var topic=qTopics[qid];if(!ok&&topic){topicErrors[topic]=(topicErrors[topic]||0)+1;if(topicErrors[topic]>=2)showAdaptiveBanner(topic);}if(ok)streak++;else streak=0;updateTimerLabel();updateNcvvoLiveStats();}
 function updateNcvvoLiveStats(){Object.keys(ncvvoTopicMap).forEach(function(id){var el=document.getElementById(id);if(!el)return;var qs=ncvvoTopicMap[id];var done=qs.filter(function(q){return answered[q]!==undefined;});if(done.length===0)return;var ok=qs.filter(function(q){return answered[q]===true;}).length;var pct=Math.round(ok/done.length*100);el.className='ncvvo-live-stat '+(pct>=80?'good':pct>=50?'neutral':'bad');el.textContent=(pct>=80?'✓ ':pct>=50?'~ ':'✗ ')+pct+'% točno';});}
-function updateProgress(){var drillPts=drTot>0?Math.min(Math.round(drOk/drTot*8),8):0;var cpDone=Object.values(cpState).filter(Boolean).length;var cpPts=Math.round(cpDone/5*6);var icpPts=0;['icp1','icp2','icp3'].forEach(function(icp){var done=['q1','q2','q3'].filter(function(q){return icpAnswered[icp+'_'+q]!==undefined;}).length;icpPts+=Math.round(done/3*3);});var quizPts=Object.keys(answered).length>0?Math.round(correct/total*12):0;tabProgress[1]=Math.min(86+drillPts+icpPts+cpPts,92);tabProgress[2]=Math.min(88+drillPts+icpPts+cpPts+quizPts,100);var curIdx=Array.from(document.querySelectorAll('.tab')).findIndex(function(t){return t.classList.contains('on');});var p=tabProgress[curIdx<0?0:curIdx];document.getElementById('prog-bar').style.width=p+'%';document.getElementById('prog-pct').textContent=p+'%';try{localStorage.setItem('maturiraj_p17_prog',p);}catch(e){}}
+
 function getAudio(){return null;} function soundCorrect(){} function soundWrong(){} function soundTick(){} function soundTimeUp(){} function soundComplete(){}
 function setExamMode(mode,el){examMode=mode;document.querySelectorAll('.exam-mode-opt').forEach(function(o){o.classList.remove('active');});el.classList.add('active');if(mode!=='normal'){timerMax=mode==='timed'?90:30;document.getElementById('exam-timer').style.display='flex';startTimer();}else{document.getElementById('exam-timer').style.display='none';stopTimer();}}
 function drawTimerCanvas(secs,max){var c=document.getElementById('timer-canvas');if(!c)return;var ctx=c.getContext('2d'),r=28,cx=32,cy=32;ctx.clearRect(0,0,64,64);ctx.beginPath();ctx.arc(cx,cy,r,0,Math.PI*2);ctx.strokeStyle='rgba(77,158,255,0.12)';ctx.lineWidth=4;ctx.stroke();var pct=secs/max;var col=pct>0.4?'rgba(77,158,255,0.85)':pct>0.2?'rgba(245,158,11,0.9)':'rgba(248,113,113,0.9)';ctx.beginPath();ctx.arc(cx,cy,r,-Math.PI/2,-Math.PI/2+pct*Math.PI*2);ctx.strokeStyle=col;ctx.lineWidth=4;ctx.lineCap='round';ctx.stroke();document.getElementById('et-num').textContent=secs;}
@@ -1313,7 +1313,7 @@ var ALL_QUESTIONS=[
   {id:'q12',meta:'optimizacija',text:'Pravokutnik zadanog opsega ima najveću površinu kad je:',opts:[{t:'vrlo dug i uzak',ok:false},{t:'kvadrat',ok:true},{t:'trokut',ok:false},{t:'bilo kakav',ok:false}],c:'✓ Točno. Maksimum površine dobiva se za kvadrat.',w:'✗ Netočno. Za zadani opseg najveću površinu ima kvadrat.'}
 ];
 function renderQuiz(){var cont=document.getElementById('quiz-container');cont.innerHTML=ALL_QUESTIONS.map(function(q){return '<div class="qb" id="qb-'+q.id+'"><div class="qm">'+q.meta+'</div><div class="qq">'+q.text+'</div><div class="qb-opts">'+q.opts.map(function(o,i){return '<div class="qo" onclick="qa(\\''+q.id+'\\','+i+','+o.ok+',\\''+q.id+'e\\')">'+o.t+'</div>';}).join('')+'</div><div class="qe" id="'+q.id+'e"></div></div>';}).join('');total=ALL_QUESTIONS.length;}
-function qa(qid,idx,ok,eid){if(answered[qid]!==undefined)return;answered[qid]=ok;if(ok)correct++;var qdata=ALL_QUESTIONS.find(function(q){return q.id===qid;});if(!qdata)return;document.querySelectorAll('#qb-'+qid+' .qo').forEach(function(o,i){o.classList.add('dis');if(i===idx)o.classList.add(ok?'correct':'wrong');if(!ok&&qdata.opts[i].ok)o.classList.add('correct');});var e=document.getElementById(eid);e.innerHTML='<div class="'+(ok?'qe-ok':'qe-no')+'">'+(ok?qdata.c:qdata.w)+'</div>';e.classList.add('show');currentQ=Object.keys(answered).length+1;checkAdaptive(qid,ok);if(Object.keys(answered).length===total){document.getElementById('score').classList.add('show');document.getElementById('snum').textContent=correct+'/'+total;document.getElementById('slbl').textContent=correct>=10?'Izvrsno! Spreman si za integrale.':correct>=7?'Dobro! Ponovi tangente i ekstreme.':'Ponovi osnovna pravila prije nastavka.';}updateProgress();}
+function qa(qid,idx,ok,eid){if(answered[qid]!==undefined)return;answered[qid]=ok;if(ok)svladanoUKvizu(qid);if(ok)correct++;var qdata=ALL_QUESTIONS.find(function(q){return q.id===qid;});if(!qdata)return;document.querySelectorAll('#qb-'+qid+' .qo').forEach(function(o,i){o.classList.add('dis');if(i===idx)o.classList.add(ok?'correct':'wrong');if(!ok&&qdata.opts[i].ok)o.classList.add('correct');});var e=document.getElementById(eid);e.innerHTML='<div class="'+(ok?'qe-ok':'qe-no')+'">'+(ok?qdata.c:qdata.w)+'</div>';e.classList.add('show');currentQ=Object.keys(answered).length+1;checkAdaptive(qid,ok);if(Object.keys(answered).length===total){document.getElementById('score').classList.add('show');document.getElementById('snum').textContent=correct+'/'+total;document.getElementById('slbl').textContent=correct>=10?'Izvrsno! Spreman si za integrale.':correct>=7?'Dobro! Ponovi tangente i ekstreme.':'Ponovi osnovna pravila prije nastavka.';}}
 var FExp={f1:'Pravilo potencije: (x³)′=3x².',f2:'Za x² vrijedi f′(x)=2x pa je f′(2)=4.',f3:'f′(x)=2x-6. Iz 2x-6=0 dobiješ x=3.',f4:'Konstanta nema promjenu, zato je derivacija 0.'};
 function chkf(iid,fid,ans,key){var inp=document.getElementById(iid),fb=document.getElementById(fid),v=inp.value.trim();if(!v)return;inp.disabled=true;inp.parentElement.querySelector('.fitb-btn').disabled=true;var ok=normMath(v)===normMath(ans);inp.classList.add(ok?'ok':'fail');fb.className='fitb-fb show '+(ok?'ok':'fail');fb.innerHTML=(ok?'✓ Točno: ':'✗ Točno je: ')+'<strong>'+ans+'</strong> — '+FExp[key];}
 (function(){try{var s=sessionStorage.getItem('p17_tab');if(s!==null){var i=parseInt(s);if(i>=0&&i<=2)sw(i);}}catch(e){}})();
@@ -1321,8 +1321,7 @@ function chkf(iid,fid,ans,key){var inp=document.getElementById(iid),fb=document.
 /* ── RESTORE TAB (mora biti na kraju) ── */
 (function(){try{var s=sessionStorage.getItem('p17_tab');if(s!==null){var i=parseInt(s);if(i>=0&&i<=2)sw(i);}}catch(e){}})();   
 
-/* ── RESTORE PROGRESS (localStorage) ── */
-(function(){try{var saved=localStorage.getItem('maturiraj_p17_prog');if(saved!==null){var pct=parseInt(saved);if(pct>0){var bar=document.getElementById('prog-bar');var lbl=document.getElementById('prog-pct');if(bar)bar.style.width=pct+'%';if(lbl)lbl.textContent=pct+'%';}}}catch(e){}})(  );
+${napredakKviza('p17')}
 
 /* ── CONTEXTUAL FROM-BANNER ── */
 (function(){

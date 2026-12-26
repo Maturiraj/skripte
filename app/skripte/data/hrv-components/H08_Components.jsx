@@ -1,6 +1,6 @@
 /* ============================================================
    H08 — Moderna · Franz Kafka · Preobražaj
-   ⚠️  OBVEZATNO ISPITNO DJELO 2026
+   ⚠️  OBVEZATNO ISPITNO DJELO 2027
 
    NAPOMENA: H08 već ima 5 SVG-a, 7 accordion scena,
    citatnik, pojmovnik, matching game. Ove additions
@@ -169,7 +169,7 @@ export function AuthorCardKafka({context='l0'}) {
               <span className="pill p-br" style={{fontSize:10}}>kafkijanski</span>
               <span className="pill p-t" style={{fontSize:10}}>ekspresionizam</span>
               <span className="pill p-go" style={{fontSize:10}}>parabola · apsurd</span>
-              {context==='l1'&&<div className="ac8-star">⭐ OBVEZATNO DJELO 2026</div>}
+              {context==='l1'&&<div className="ac8-star">ČITANJE · 2027.</div>}
             </div>
           </div>
         </div>
@@ -183,7 +183,7 @@ export function AuthorCardKafka({context='l0'}) {
               <div>
                 <div className="ac8-work-title">Preobražaj (Die Verwandlung)</div>
                 <div className="ac8-work-meta">1915. · PRIPOVIJETKA · 3 DIJELA</div>
-                <div className="ac8-work-desc">Gregor Samsa se budi kao kukac. Alijenacija, obiteljski raspad, smrt. <strong>Obvezatno 2026.</strong> Napisano za jednu noć 1912.</div>
+                <div className="ac8-work-desc">Gregor Samsa se budi kao kukac. Alijenacija, obiteljski raspad, smrt. <strong>Obvezatno 2027.</strong> Napisano za jednu noć 1912.</div>
               </div>
             </div>
             <div className="ac8-work">
@@ -362,7 +362,7 @@ export function StatCardsPreobrazaj() {
 export function SimboliGridPreobrazaj() {
   const simboli = [
     {ico:'🪲', name:'Ungeziefer (gamad)',  desc:'Kafka namjerno ne kaže "kukac" — Ungeziefer = gamad, nečist organizam koji nije za žrtvu. Vizualizira Gregorov socijalni status: nekoristan, odbačen, nehuman u očima društva.'},
-    {ico:'🍎', name:'Jabuka u leđima',     desc:'Otac gađa Gregora jabukama, jedna se ognoji u leđima. Biblijska aluzija (Genesis, istočenje iz raja) + anti-Edip: ne sin ubija oca, nego otac sina. Gregorova smrt počinje jabukivanjem.'},
+    {ico:'🍎', name:'Jabuka u leđima',     desc:'Otac gađa Gregora jabukama. Jedna mu ostaje zabijena u leđima i dugo mu otežava kretanje. U prizoru se može čitati biblijska aluzija na izgon iz raja.'},
     {ico:'🚪', name:'Zaključana vrata',    desc:'Gregor zaključava svoja vrata — i ostaje sam. Obitelj zaključava njegova vrata — i izbacuje ga. Vrata = granica između Gregorova unutarnjeg svijeta i neprijateljevskog vanjskog.'},
     {ico:'🎻', name:'Glazba (violina)',    desc:'Greta svira violinu u III. dijelu. Gregor izlazi iz sobe, privučen glazbom — dokazuje da ima dušu. Ironija: taj dokaz čovječnosti pokreće Gretinu presudu. Glazba = posljednji most između njega i obitelji.'},
     {ico:'🪑', name:'Soba / namještaj',    desc:'Greta i majka uklanjaju namještaj u II. dijelu — „on je kukac, ne treba mu to." Namještaj = Gregorov identitet. Bez namještaja — gubi i zadnje veze s humanim. Predmeti nose više od ljudi.'},
@@ -448,7 +448,7 @@ const ESEJ_TEZE_H08 = [
   {br:'T3',naslov:'Otac kao autoritet — anti-Edip',tag:'AUTORITET · PSIHOANALIZA',
    teza:'„U klasičnom mitu sin ubija oca. Kafka okreće: otac kažnjava sina. Hermann Samsa = verzija Hermanna Kafke. Sin mora umrijeti da bi otac uskrsnuo."',
    args:['Otac prije preobrazbe: stari, debeo, sporobudan poduzetnik koji živi od Gregorova rada','Otac nakon preobrazbe: uniforma portira, izravna leđa, autoritativan, moćan, gađa jabukama','Pismo ocu (1919.) = 45 stranica autobiografske analize — direktni ključ za razumijevanje oca u Preobražaju'],
-   scena:'Jabuka u leđima (II. dio): otac gađa Gregora iz košare. Jedna se ognoji — Gregor umire od te upale. Anti-Genesis: jabuka ne donosi znanje, nego smrt.'},
+   scena:'Jabuka u leđima (II. dio): otac gađa Gregora iz zdjele za voće na kredencu. Jedna ostaje u leđima i dugo mu otežava kretanje. Gregor na kraju umire iscrpljen, uz dugotrajnu ozljedu. U jabuci se može prepoznati biblijska aluzija.'},
   {br:'T4',naslov:'Birokratska dehumanizacija',tag:'BIROKRACIJA · KAPITALIZAM',
    teza:'„Gregorov posao je besmislen: putuje, ne stvara odnose, jedina motivacija je otplata duga. Prokurist ne pita «kako si?» nego «zašto kasniš?». Modernu radnu organizaciju Kafka prikazuje kao mehaniku koja proždire dušu."',
    args:['Kafka piše iz prve ruke — 14 godina u Zavodu za osiguranje radnika, piše izvješća o ozljedama na radu','„Kafkijanski" prije Marxa: Kafka vizualizira otuđeni rad bez teorijskog aparata — samo prikazuje','Prokurist je karikatuta sustava: brine o poslovnom izvješću dok pred njim stoji čovjek koji se preobrazio u kukca'],

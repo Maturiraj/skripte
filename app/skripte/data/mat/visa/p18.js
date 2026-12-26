@@ -1,3 +1,5 @@
+import { napredakKviza } from './napredak'
+
 /**
  * Maturiraj.hr — Mat A · P18
  * Maturiraj.hr — Mat A · P18 · Integrali
@@ -664,7 +666,7 @@ const _bodyHTML = `<div class="shell">
 <div class="sb-overlay" id="overlay" onclick="closeSidebar()"></div>
 <nav class="sidebar" id="sidebar">
   <div class="sb-brand"><div class="sb-logo"><svg viewBox="0 0 14 14" fill="none"><path d="M2 7h10M7 2l5 5-5 5" stroke="#060910" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div><div class="sb-name">Maturiraj.hr</div><div class="sb-sub">MAT A razina</div></div></div>
-  <div class="sb-prog-wrap"><div class="sb-prog-label"><span>napredak</span><span id="prog-pct">0%</span></div><div class="sb-prog-track"><div class="sb-prog-bar" id="prog-bar" style="width:0%"></div></div></div>
+  <div class="sb-prog-wrap"><div class="sb-prog-label"><span>Svladano u kvizu</span><span id="prog-pct">0%</span></div><div class="sb-prog-track"><div class="sb-prog-bar" id="prog-bar" style="width:0%"></div></div></div>
   <button class="sb-item" onclick="backToList()" style="padding:7px 14px;border:none;border-bottom:1px solid var(--bd);font-size:11px;color:var(--t3);font-family:var(--mono);letter-spacing:.3px;background:transparent;cursor:pointer;width:100%;text-align:left">← Sva poglavlja</button>
   <div class="sb-lbl">// Uvod</div>
   <button class="sb-item" onclick="navigateChapter('p00a')" style="background:transparent;border:none;cursor:pointer;text-align:left;width:100%"><span class="sb-dot"></span>00A · Kako koristiti skripte</button>
@@ -690,7 +692,7 @@ const _bodyHTML = `<div class="shell">
   <div class="sb-lbl">// Kalkulus</div>
   <button class="sb-item" onclick="navigateChapter('p16')" style="background:transparent;border:none;cursor:pointer;text-align:left;width:100%"><span class="sb-dot"></span>16 · Granice</button>
   <button class="sb-item" onclick="navigateChapter('p17')" style="background:transparent;border:none;cursor:pointer;text-align:left;width:100%"><span class="sb-dot"></span>17 · Derivacije</button>
-  <button class="sb-item active" style="background:transparent;border:none;cursor:default;text-align:left;width:100%"><span class="sb-dot"></span>18 · Integrali</button>
+  <button class="sb-item active" style="background:transparent;border:none;cursor:default;text-align:left;width:100%"><span class="sb-dot"></span>18 · Integrali (dodatno)</button>
   <button class="sb-item" onclick="navigateChapter('p19')" style="background:transparent;border:none;cursor:pointer;text-align:left;width:100%"><span class="sb-dot"></span>19 · Složeni maturalni zadaci</button>
   <button class="sb-item" onclick="navigateChapter('p20')" style="background:transparent;border:none;cursor:pointer;text-align:left;width:100%"><span class="sb-dot"></span>20 · Završna sistematizacija</button>
   <div class="sb-lbl">// Bonus</div>
@@ -710,18 +712,18 @@ const _bodyHTML = `<div class="shell">
   <div class="hero"><div class="hero-orb"></div><div class="hero-orb2"></div>
     <div class="hero-eyebrow">poglavlje 18 od 21 · A razina · kalkulus</div>
     <h1 class="hero-title">Integrali<br><span>Površina i akumulacija</span></h1>
-    <p class="hero-sub">Od antiderivacije do određenog integrala — kako zbrojiti beskonačno mnogo sitnih dijelova i pretvoriti nagib natrag u funkciju</p>
+    <p class="hero-sub">Dodatno gradivo. Integrali nisu navedeni kao ishod u katalogu Matematike za 2026./2027. Za pripremu derivacija vrati se na P17.</p>
     <div class="hero-meta"><span class="hchip b">5 tema</span><span class="hchip a">⭐ Ključno poglavlje poslije derivacija</span><span class="hchip c">~55 min</span></div>
     <div class="pt"><div class="pb" style="width:88%"></div></div>
   </div>
   <div class="tags">
     <span class="pill p-b">Neodređeni integral</span><span class="pill p-c">Osnovne formule</span>
     <span class="pill p-i">Određeni integral</span><span class="pill p-a">Površina ispod grafa</span>
-    <span class="pill p-v">Newton-Leibniz</span><span class="pill p-r">Najčešće NCVVO zamke</span>
+    <span class="pill p-v">Newton-Leibniz</span><span class="pill p-r">Provjeri postupak</span>
   </div>
   <div class="slbl">// zašto je ovo kritično za A razinu</div>
   <div class="box-int"><div class="box-int-lbl">HOOK — pročitaj ovo prvo</div>
-    <div class="box-int-txt">Ako je derivacija odgovor na pitanje <em>koliko brzo se nešto mijenja</em>, integral odgovara na pitanje <em>što se ukupno nakupilo</em>. Zato integral povezuje nagib s funkcijom i lokalnu promjenu s ukupnom površinom.<br><br>Na maturi integral se najčešće pojavljuje kao: pronalazak <strong>primitivne funkcije</strong>, računanje <strong>određenog integrala</strong> i tumačenje <strong>površine ispod grafa</strong>.<br><br><strong>Najveća zamka: zaboraviti +C kod neodređenog integrala ili krivo promijeniti granice kod određenog.</strong></div>
+    <div class="box-int-txt">Ako je derivacija odgovor na pitanje <em>koliko brzo se nešto mijenja</em>, integral odgovara na pitanje <em>što se ukupno nakupilo</em>. Zato integral povezuje nagib s funkcijom i lokalnu promjenu s ukupnom površinom.<br><br>U ovoj dopunskoj cjelini slijede pronalazak <strong>primitivne funkcije</strong>, računanje <strong>određenog integrala</strong> i tumačenje <strong>površine ispod grafa</strong>.<br><br><strong>Najveća zamka: zaboraviti +C kod neodređenog integrala ili krivo promijeniti granice kod određenog.</strong></div>
   </div>
   <div class="slbl">// pregled u 30 sekundi</div>
   <div class="sg">
@@ -1061,7 +1063,7 @@ const _bodyHTML = `<div class="shell">
 
 
 <div class="combo" style="margin-top:10px;margin-bottom:10px">
-  <div class="combo-head"><div class="combo-badge">MATURA TIP · PO DIJELOVIMA A5 — polinom × eksponencijala</div></div>
+  <div class="combo-head"><div class="combo-badge">DODATNA VJEŽBA · PO DIJELOVIMA A5 — polinom × eksponencijala</div></div>
   <div class="combo-body">
     <div class="combo-task">Izračunaj ∫ x · eˣ dx metodom integracije po dijelovima.</div>
     <div class="combo-steps">
@@ -1073,7 +1075,7 @@ const _bodyHTML = `<div class="shell">
   </div>
 </div>
 <div class="combo" style="margin-top:10px;margin-bottom:10px">
-  <div class="combo-head"><div class="combo-badge">MATURA TIP · PO DIJELOVIMA A6 — samo ln(x)</div></div>
+  <div class="combo-head"><div class="combo-badge">DODATNA VJEŽBA · PO DIJELOVIMA A6 — samo ln(x)</div></div>
   <div class="combo-body">
     <div class="combo-task">Izračunaj ∫ ln(x) dx.</div>
     <div class="combo-steps">
@@ -1089,12 +1091,12 @@ const _bodyHTML = `<div class="shell">
 <div class="box-warn" style="margin-bottom:10px">
   <span class="bw-ico">🔑</span>
   <div class="bw-body">
-    <div class="bw-title">MATURA TIP — supstitucija (≈30% integrala na A razini)</div>
+    <div class="bw-title">DODATNA VJEŽBA — supstitucija</div>
     <div class="bw-txt">Prepoznaj obrazac: <strong>∫ f(g(x)) · g′(x) dx</strong> — unutarnja funkcija g(x) i njezina derivacija g′(x) su oba u integrandu. Supstitucija: u = g(x), du = g′(x) dx.</div>
   </div>
 </div>
 <div class="combo" style="margin-top:0;margin-bottom:10px">
-  <div class="combo-head"><div class="combo-badge">MATURA TIP · SUPSTITUCIJA — kompletan workthrough</div></div>
+  <div class="combo-head"><div class="combo-badge">DODATNA VJEŽBA · SUPSTITUCIJA — postupak po koracima</div></div>
   <div class="combo-body">
     <div class="combo-task">Izračunaj ∫ 3x² · sin(x³) dx &nbsp; metodom supstitucije.</div>
     <div class="combo-steps">
@@ -1107,7 +1109,7 @@ const _bodyHTML = `<div class="shell">
   </div>
 </div>
 <div class="combo" style="margin-top:10px;margin-bottom:16px">
-  <div class="combo-head"><div class="combo-badge">MATURA TIP · SUPSTITUCIJA — određeni integral</div></div>
+  <div class="combo-head"><div class="combo-badge">DODATNA VJEŽBA · SUPSTITUCIJA — određeni integral</div></div>
   <div class="combo-body">
     <div class="combo-task">Izračunaj ∫₀¹ 2x(x²+1)⁴ dx metodom supstitucije.</div>
     <div class="combo-steps">
@@ -1122,13 +1124,13 @@ const _bodyHTML = `<div class="shell">
 <div class="box-warn" style="margin-bottom:10px">
   <span class="bw-ico">🗺</span>
   <div class="bw-body">
-    <div class="bw-title">MATURA ALGORITAM — kako odabrati metodu integracije</div>
+    <div class="bw-title">POSTUPAK — kako odabrati metodu integracije</div>
     <div class="bw-txt">
       <strong>1.</strong> Provjeri tablicu direktno: xⁿ, eˣ, sin(x), cos(x), 1/x → integracija iz tablice (bez metode)<br>
       <strong>2.</strong> Vidiš li f(g(x)) · g′(x)? → <strong>supstitucija</strong> · postavi u = g(x)<br>
       <strong>3.</strong> Vidiš li polinom × (eˣ ili trig) ili samo ln(x)? → <strong>po dijelovima</strong> · u = polinom ili ln<br>
       <strong>4.</strong> Vidiš li razlomak trig/trig ili složen razlomak? → razbij na parcijalne razlomke<br>
-      <em>~90% maturalnih integrala spada u slučaj 1, 2 ili 3</em>
+      <em>Najprije provjeri odgovara li izraz jednom od prva tri slučaja.</em>
     </div>
   </div>
 </div>
@@ -1144,30 +1146,30 @@ const _bodyHTML = `<div class="shell">
   </div>
 </div>
 
-<div class="ncvvo-real"><div class="ncvvo-real-hd">📊 stvarni NCVVO tipovi zadataka — gdje učenici gube bodove</div><div class="ncvvo-real-body">
+<div class="ncvvo-real"><div class="ncvvo-real-hd">📊 Provjeri postupak i otkrij pogrešku</div><div class="ncvvo-real-body">
   <div class="ncvvo-real-item">
-    <div class="ncvvo-real-meta"><span class="ncvvo-real-year">A razina · tipično</span>+C · ~45% netočnih<span class="ncvvo-live-stat neutral" id="nlive-c">+C</span></div>
+    <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Dodatno</span>+C<span class="ncvvo-live-stat neutral" id="nlive-c">+C</span></div>
     <div class="ncvvo-real-q">Izračunaj ∫(4x−1)dx.</div>
     <div class="ncvvo-real-stat">Najčešća greška: <strong>zaborave dodati +C</strong></div>
     <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
     <div class="ncvvo-real-ans">∫(4x−1)dx = 2x²−x + <strong>C</strong></div>
   </div>
   <div class="ncvvo-real-item">
-    <div class="ncvvo-real-meta"><span class="ncvvo-real-year">A razina · tipično</span>Newton-Leibniz · ~50% netočnih<span class="ncvvo-live-stat neutral" id="nlive-nl">NL</span></div>
+    <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Dodatno</span>Newton-Leibniz<span class="ncvvo-live-stat neutral" id="nlive-nl">NL</span></div>
     <div class="ncvvo-real-q">Izračunaj ∫₀² 3x² dx.</div>
     <div class="ncvvo-real-stat">Najčešća greška: <strong>nađu primitvnu funkciju, ali krivo uvrste granice</strong></div>
     <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
     <div class="ncvvo-real-ans">F(x)=x³ pa je F(2)−F(0)=8−0=<strong>8</strong></div>
   </div>
   <div class="ncvvo-real-item">
-    <div class="ncvvo-real-meta"><span class="ncvvo-real-year">A razina · tipično</span>Površina · ~55% netočnih<span class="ncvvo-live-stat neutral" id="nlive-area">Površina</span></div>
+    <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Dodatno</span>Površina<span class="ncvvo-live-stat neutral" id="nlive-area">Površina</span></div>
     <div class="ncvvo-real-q">Objasni razliku između ∫₀¹ (−x)dx i geometrijske površine između grafa i osi x.</div>
     <div class="ncvvo-real-stat">Najčešća greška: <strong>miješaju integral i geometrijsku površinu</strong></div>
     <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
     <div class="ncvvo-real-ans">Integral je −<span class="frac"><span class="num">1</span><span class="den">2</span></span>, ali geometrijska površina je <strong>1/2</strong></div>
   </div>
   <div class="ncvvo-real-item">
-    <div class="ncvvo-real-meta"><span class="ncvvo-real-year">A razina · tipično</span>1/x · ~40% netočnih<span class="ncvvo-live-stat neutral" id="nlive-ln">ln|x|</span></div>
+    <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Dodatno</span>1/x<span class="ncvvo-live-stat neutral" id="nlive-ln">ln|x|</span></div>
     <div class="ncvvo-real-q">Izračunaj ∫(<span class="frac"><span class="num">1</span><span class="den">x</span></span>)dx.</div>
     <div class="ncvvo-real-stat">Najčešća greška: <strong>pišu <span class="frac"><span class="num">x⁰</span><span class="den">0</span></span> ili ln x bez apsolutne vrijednosti</strong></div>
     <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
@@ -1211,7 +1213,7 @@ const _bodyHTML = `<div class="shell">
   <div class="cr"><div class="ck r">Zamke</div><div class="cv">Zaboraviti +C! &nbsp; Površina ispod x-osi: uzmi apsolutnu vrijednost integrala! &nbsp; Granice: ne miješaj x i u.</div></div>
 </div>
 
-<div class="slbl" style="margin-top:28px">// ncvvo anti-primjeri — najčešće greške u integralima</div>
+<div class="slbl" style="margin-top:28px">// primjeri za provjeru — najčešće greške u integralima</div>
 <div class="anti-wrap">
   <div class="anti-hdr">❌ 3 greške koje najčešće koštaju bodova</div>
   <div class="anti-item">
@@ -1243,7 +1245,7 @@ const _bodyHTML = `<div class="shell">
 <div class="layer" id="l2">
   <div class="exam-mode-wrap" id="exam-mode-wrap"><div class="exam-mode-head">// odaberi mod vježbanja</div><div class="exam-mode-opts">
     <div class="exam-mode-opt active" onclick="setExamMode('normal',this)"><div class="em-icon">📖</div><div class="em-name">Standardni</div><div class="em-desc">s objašnjenjima · bez pritiska</div></div>
-    <div class="exam-mode-opt" onclick="setExamMode('timed',this)"><div class="em-icon">⏱</div><div class="em-name">Ispitni</div><div class="em-desc">90 sek po pitanju · kao NCVVO</div></div>
+    <div class="exam-mode-opt" onclick="setExamMode('timed',this)"><div class="em-icon">⏱</div><div class="em-name">Ispitni</div><div class="em-desc">Vježba s ograničenjem od 90 s po pitanju</div></div>
     <div class="exam-mode-opt" onclick="setExamMode('blitz',this)"><div class="em-icon">⚡</div><div class="em-name">Blitz</div><div class="em-desc">30 sek po pitanju · maksimalni pritisak</div></div>
   </div></div>
   <div class="adaptive-banner" id="adaptive-banner" style="display:none"><div class="ab-icon">🎯</div><div class="ab-body"><div class="ab-title" id="ab-title">Prijedlog za ponavljanje</div><div class="ab-text" id="ab-text"></div></div><button class="ab-close" onclick="document.getElementById('adaptive-banner').style.display='none'">×</button></div>
@@ -1251,7 +1253,7 @@ const _bodyHTML = `<div class="shell">
   <div class="quiz-intro"><strong>// ispitni mod</strong> · 12 pitanja · svako s objašnjenjem · target: <strong>10/12</strong></div>
   <div id="quiz-container"></div>
   <div class="score-box" id="score"><div class="score-num" id="snum">0/12</div><div class="score-lbl" id="slbl"></div></div>
-  <div class="cta"><div><div class="cta-e">discere archive</div><div class="cta-t">Vježbaj sa stvarnim zadacima mature</div><div class="cta-s">Svi NCVVO zadaci 2010.–2026. uz detaljna objašnjenja.</div></div><a href="https://maturiraj.hr" class="cta-btn">Otvori Discere →</a></div>
+  <div class="cta"><div><div class="cta-e">discere archive</div><div class="cta-t">Vježbaj sa stvarnim zadacima mature</div><div class="cta-s">Odaberi dostupan rok i provjeri što možeš riješiti samostalno.</div></div><a href="https://maturiraj.hr" class="cta-btn">Otvori Discere →</a></div>
   <div class="slbl" style="margin-top:28px">// bonus — popuni prazninu</div>
   <div class="fitb"><div class="fitb-h"><div class="fitb-meta">01 · osnovno</div><div class="fitb-sent">∫x² dx = ___</div></div><div class="fitb-row"><input class="fitb-in" id="fi1" type="text" placeholder="rezultat" autocomplete="off" spellcheck="false"><button class="fitb-btn" onclick="chkf('fi1','f1f','x³/3+C','f1')">Provjeri</button></div><div class="fitb-fb" id="f1f"></div></div>
   <div class="fitb"><div class="fitb-h"><div class="fitb-meta">02 · Newton-Leibniz</div><div class="fitb-sent">∫₀¹ 2x dx = ___</div></div><div class="fitb-row"><input class="fitb-in" id="fi2" type="text" placeholder="vrijednost" autocomplete="off" spellcheck="false"><button class="fitb-btn" onclick="chkf('fi2','f2f','1','f2')">Provjeri</button></div><div class="fitb-fb" id="f2f"></div></div>
@@ -1326,7 +1328,7 @@ const _bodyHTML = `<div class="shell">
   <div class="box-warn">
     <span class="bw-ico">⚡</span>
     <div class="bw-body">
-      <div class="bw-title">MATURA LOGIKA — odabir metode integracije</div>
+      <div class="bw-title">VJEŽBA — odabir metode integracije</div>
       <div class="bw-txt">
         Vidiš li unutar integrala <em>derivaciju unutarnje funkcije</em>? → supstitucija.<br>
         Vidiš li <em>ln x</em> ili <em>polinom · trig/eˣ</em>? → po dijelovima (LIATE).<br>
@@ -1341,11 +1343,9 @@ const js = `function navigateChapter(id){if(window.parent&&window.parent!==windo
 function backToList(){if(window.parent&&window.parent!==window){window.parent.postMessage({type:'maturiraj:backToList'},'*');}}
 function toggleSidebar(){var s=document.getElementById('sidebar');var o=document.getElementById('overlay');var open=s.classList.toggle('mobile-open');o.classList.toggle('show',open);}
 function closeSidebar(){document.getElementById('sidebar').classList.remove('mobile-open');document.getElementById('overlay').classList.remove('show');}
-var tabProgress=[88,92,96];
 function sw(i){
   document.querySelectorAll('.tab').forEach(function(t,j){t.classList.toggle('on',j===i);});
   document.querySelectorAll('.layer').forEach(function(l,j){l.classList.toggle('on',j===i);});
-  var p=tabProgress[i];document.getElementById('prog-bar').style.width=p+'%';document.getElementById('prog-pct').textContent=p+'%';
   if(i===2&&!quizInited){quizInited=true;renderQuiz();}
   window.scrollTo({top:0,behavior:'smooth'});
   try{sessionStorage.setItem('p18_tab',i);}catch(e){}
@@ -1360,20 +1360,20 @@ function calcTangenta(){
 var stepSt={};
 function nxtStep(id,tot){if(!stepSt[id])stepSt[id]=0;stepSt[id]=Math.min(stepSt[id]+1,tot);for(var i=1;i<=tot;i++){var el=document.getElementById(id+'s'+i);if(el)el.classList.toggle('show',i<=stepSt[id]);}var prog=document.getElementById(id+'p');if(prog)prog.textContent=stepSt[id]+' / '+tot;}
 function rstStep(id,tot){stepSt[id]=0;for(var i=1;i<=tot;i++){var el=document.getElementById(id+'s'+i);if(el)el.classList.remove('show');}var prog=document.getElementById(id+'p');if(prog)prog.textContent='0 / '+tot;document.querySelectorAll('#'+id+' .sr-try-in').forEach(function(inp){inp.value='';inp.className='sr-try-in';inp.disabled=false;});document.querySelectorAll('#'+id+' .sr-try-btn').forEach(function(b){b.disabled=false;});document.querySelectorAll('#'+id+' .sr-try-fb').forEach(function(f){f.className='sr-try-fb';f.textContent='';});}
-var tryExp={int1:'∫4x³dx = x⁴ + C jer je (x⁴)' = 4x³.',def1:'∫₀² x dx = [x²/2]₀² = 2.',area1:'∫₀¹ 2 dx = 2x|₀¹ = 2.'};
+var tryExp={int1:'∫4x³dx = x⁴ + C jer je (x⁴)\\' = 4x³.',def1:'∫₀² x dx = [x²/2]₀² = 2.',area1:'∫₀¹ 2 dx = 2x|₀¹ = 2.'};
 function normMath(s){return s.replace(/\\s/g,'').toLowerCase().replace(/²/g,'^2').replace(/⁴/g,'^4').replace(/π/g,'pi');}
 function tryIt(iid,fid,ans,key){var inp=document.getElementById(iid),fb=document.getElementById(fid);var v=inp.value.trim();if(!v)return;inp.disabled=true;var btn=inp.parentElement.querySelector('.sr-try-btn');if(btn)btn.disabled=true;var ok=normMath(v)===normMath(ans);inp.classList.add(ok?'ok':'fail');fb.className='sr-try-fb show '+(ok?'ok':'fail');fb.textContent=(ok?'✓ Točno! ':'✗ Netočno. Točan odgovor: '+ans+'. ')+tryExp[key];}
 var bugDone={};var bugExp={b1:'✓ Točno! Kod neodređenog integrala uvijek piše +C jer sve konstante nestaju deriviranjem.',b2:'✓ Točno! [x²/2]₀² = 2²/2 - 0 = 2, ne 4.',b3:'✓ Točno! Integral može biti negativan, ali geometrijska površina ne može. Zato je površina 1/2.'};
 function bug(el,id,ok,eid){if(bugDone[id])return;bugDone[id]=true;el.closest('.bug-opts').querySelectorAll('.bug-opt').forEach(function(o){o.classList.add('dis');});el.classList.add(ok?'ok':'ng');if(!ok){el.closest('.bug-opts').querySelectorAll('.bug-opt').forEach(function(o){if(o.getAttribute('onclick')&&o.getAttribute('onclick').indexOf('true')>-1)o.classList.add('ok');});}var expl=document.getElementById(eid);expl.innerHTML=ok?bugExp[id]:'✗ Netočno. '+bugExp[id];expl.className='bug-expl show '+(ok?'ok':'ng');}
-var icpAnswered={};var icpFeedback={icp1:{q1:{ok:'✓ Točno! ∫5x⁴dx = x⁵ + C.',ng:'✗ Netočno. Povećaš eksponent na 5 i podijeliš s 5.'},q2:{ok:'✓ Točno! ∫1dx = x+C.',ng:'✗ Netočno. Derivacija od x je 1 pa je integral od 1 jednak x+C.'},q3:{ok:'✓ Točno! Jer (x²)' = 2x.',ng:'✗ Netočno. Primitivna funkcija od 2x je x² + C.'}},icp2:{q1:{ok:'✓ Točno! ∫₀¹3x²dx = [x³]₀¹ = 1.',ng:'✗ Netočno. Primitivna funkcija je x³ pa dobiješ 1.'},q2:{ok:'✓ Točno! Određeni integral daje broj.',ng:'✗ Netočno. To nije funkcija + C nego konkretan broj.'},q3:{ok:'✓ Točno! Površina pravokutnika širine 1 i visine 1 je 1.',ng:'✗ Netočno. ∫₁²1dx = 1.'}},icp3:{q1:{ok:'✓ Točno! [x²/2]₀² = 2.',ng:'✗ Netočno. ∫₀²x dx = 2.'},q2:{ok:'✓ Točno! Ako je funkcija ispod osi x, integral je negativan.',ng:'✗ Netočno. Predznak integrala prati predznak funkcije.'},q3:{ok:'✓ Točno! Povećaš eksponent na 2 i podijeliš s 2.',ng:'✗ Netočno. ∫x dx = x²/2 + C.'}}};
-function icp(icpId,qId,el,ok,fbId){var key=icpId+'_'+qId;if(icpAnswered[key]!==undefined)return;icpAnswered[key]=ok;el.closest('.icp-opts').querySelectorAll('.icp-opt').forEach(function(o){o.classList.add('dis');});el.classList.add(ok?'ok':'ng');var fb=document.getElementById(fbId),msgs=icpFeedback[icpId][qId];fb.textContent=ok?msgs.ok:msgs.ng;fb.className='icp-fb show '+(ok?'ok':'ng');var allDone=['q1','q2','q3'].every(function(q){return icpAnswered[icpId+'_'+q]!==undefined;});if(allDone){document.getElementById(icpId+'-done').classList.add('show');document.getElementById(icpId+'-retry').classList.add('show');var score=['q1','q2','q3'].filter(function(q){return icpAnswered[icpId+'_'+q]===true;}).length;document.getElementById(icpId+'-sc').textContent=score+' / 3';updateProgress();}}
+var icpAnswered={};var icpFeedback={icp1:{q1:{ok:'✓ Točno! ∫5x⁴dx = x⁵ + C.',ng:'✗ Netočno. Povećaš eksponent na 5 i podijeliš s 5.'},q2:{ok:'✓ Točno! ∫1dx = x+C.',ng:'✗ Netočno. Derivacija od x je 1 pa je integral od 1 jednak x+C.'},q3:{ok:'✓ Točno! Jer (x²)\\' = 2x.',ng:'✗ Netočno. Primitivna funkcija od 2x je x² + C.'}},icp2:{q1:{ok:'✓ Točno! ∫₀¹3x²dx = [x³]₀¹ = 1.',ng:'✗ Netočno. Primitivna funkcija je x³ pa dobiješ 1.'},q2:{ok:'✓ Točno! Određeni integral daje broj.',ng:'✗ Netočno. To nije funkcija + C nego konkretan broj.'},q3:{ok:'✓ Točno! Površina pravokutnika širine 1 i visine 1 je 1.',ng:'✗ Netočno. ∫₁²1dx = 1.'}},icp3:{q1:{ok:'✓ Točno! [x²/2]₀² = 2.',ng:'✗ Netočno. ∫₀²x dx = 2.'},q2:{ok:'✓ Točno! Ako je funkcija ispod osi x, integral je negativan.',ng:'✗ Netočno. Predznak integrala prati predznak funkcije.'},q3:{ok:'✓ Točno! Povećaš eksponent na 2 i podijeliš s 2.',ng:'✗ Netočno. ∫x dx = x²/2 + C.'}}};
+function icp(icpId,qId,el,ok,fbId){var key=icpId+'_'+qId;if(icpAnswered[key]!==undefined)return;icpAnswered[key]=ok;el.closest('.icp-opts').querySelectorAll('.icp-opt').forEach(function(o){o.classList.add('dis');});el.classList.add(ok?'ok':'ng');var fb=document.getElementById(fbId),msgs=icpFeedback[icpId][qId];fb.textContent=ok?msgs.ok:msgs.ng;fb.className='icp-fb show '+(ok?'ok':'ng');var allDone=['q1','q2','q3'].every(function(q){return icpAnswered[icpId+'_'+q]!==undefined;});if(allDone){document.getElementById(icpId+'-done').classList.add('show');document.getElementById(icpId+'-retry').classList.add('show');var score=['q1','q2','q3'].filter(function(q){return icpAnswered[icpId+'_'+q]===true;}).length;document.getElementById(icpId+'-sc').textContent=score+' / 3';}}
 function retryIcp(icpId){['q1','q2','q3'].forEach(function(q){delete icpAnswered[icpId+'_'+q];});document.getElementById(icpId+'-done').classList.remove('show');document.getElementById(icpId+'-retry').classList.remove('show');document.getElementById(icpId+'-sc').textContent='0 / 3';document.querySelectorAll('#'+icpId+' .icp-opt').forEach(function(o){o.classList.remove('ok','ng','dis');});document.querySelectorAll('#'+icpId+' .icp-fb').forEach(function(f){f.className='icp-fb';f.textContent='';});}
 var cpState={};
-function toggleCP(n){cpState[n]=!cpState[n];var el=document.getElementById('cp'+n);if(el)el.classList.toggle('done-item',cpState[n]);var ck=el.querySelector('.cp-check');if(ck)ck.classList.toggle('done',cpState[n]);var done=Object.values(cpState).filter(Boolean).length;document.getElementById('cp-txt').textContent=done+' / 5 potvrđeno';document.getElementById('cp-ready').style.display=done>=5?'inline':'none';updateProgress();}
+function toggleCP(n){cpState[n]=!cpState[n];var el=document.getElementById('cp'+n);if(el)el.classList.toggle('done-item',cpState[n]);var ck=el.querySelector('.cp-check');if(ck)ck.classList.toggle('done',cpState[n]);var done=Object.values(cpState).filter(Boolean).length;document.getElementById('cp-txt').textContent=done+' / 5 potvrđeno';document.getElementById('cp-ready').style.display=done>=5?'inline':'none';}
 function showAns(btn){var ans=btn.nextElementSibling;ans.classList.add('show');btn.style.display='none';}
 var drData=[{q:'Kod neodređenog integrala piše +C',ans:true,tag:'+C',exp:'Točno! +C je obavezan kod neodređenog integrala.'},{q:'∫x²dx = x³ + C',ans:false,tag:'potencija',exp:'Netočno! ∫x²dx = x³/3 + C.'},{q:'Određeni integral daje broj',ans:true,tag:'definirani',exp:'Točno! Rezultat određenog integrala je broj.'},{q:'∫1/x dx = ln|x| + C',ans:true,tag:'poseban slučaj',exp:'Točno! To je posebni logaritamski slučaj.'},{q:'Kod određenog integrala treba dodati +C',ans:false,tag:'granice',exp:'Netočno! +C se ne piše kod određenog integrala.'},{q:'Ako je graf ispod osi x, integral može biti negativan',ans:true,tag:'površina',exp:'Točno! Integral prati predznak funkcije.'},{q:'∫₀² 1 dx = 1',ans:false,tag:'pravokutnik',exp:'Netočno! To je površina pravokutnika širine 2 i visine 1, dakle 2.'},{q:'Integral i derivacija su povezane obrnute operacije',ans:true,tag:'veza',exp:'Točno! To je srce Newton-Leibnizove teorije.'}];
 var drIdx=0,drDone=false,drOk=0,drTot=0;
-function drill(el,chosen){if(drDone)return;drDone=true;drTot++;var d=drData[drIdx];var ok=chosen===d.ans;if(ok)drOk++;el.closest('.drill-opts').querySelectorAll('.drill-opt').forEach(function(o){o.classList.add('dis');});el.classList.add(ok?'ok':'ng');var fb=document.getElementById('dr-fb');fb.innerHTML=(ok?'✓ ':'✗ ')+d.exp;fb.className='drill-fb '+(ok?'ok':'ng');document.getElementById('dr-sc').textContent=drOk+' / '+drTot;document.getElementById('dr-next').style.display='inline-flex';document.getElementById('dr-bar').style.width=((drIdx+1)/drData.length*100)+'%';updateProgress();}
+function drill(el,chosen){if(drDone)return;drDone=true;drTot++;var d=drData[drIdx];var ok=chosen===d.ans;if(ok)drOk++;el.closest('.drill-opts').querySelectorAll('.drill-opt').forEach(function(o){o.classList.add('dis');});el.classList.add(ok?'ok':'ng');var fb=document.getElementById('dr-fb');fb.innerHTML=(ok?'✓ ':'✗ ')+d.exp;fb.className='drill-fb '+(ok?'ok':'ng');document.getElementById('dr-sc').textContent=drOk+' / '+drTot;document.getElementById('dr-next').style.display='inline-flex';document.getElementById('dr-bar').style.width=((drIdx+1)/drData.length*100)+'%';}
 function nextDrill(){drIdx=(drIdx+1)%drData.length;drDone=false;document.getElementById('dr-q').textContent=drData[drIdx].q;document.getElementById('dr-fb').className='drill-fb';document.getElementById('dr-fb').textContent='';document.getElementById('dr-next').style.display='none';document.querySelectorAll('.drill-opt').forEach(function(o){o.classList.remove('ok','ng','dis');});}
 var topicErrors={osnovno:0,tangenta:0,ekstrem:0,optimizacija:0};
 var topicHints={c:'Pazi na +C kod neodređenog integrala.',nl:'Ponovi Newton-Leibniz: najprije primitivna funkcija, zatim F(b)-F(a).',area:'Razlikuj integral i geometrijsku površinu.',ln:'Zapamti poseban slučaj ∫1/x dx = ln|x|+C.'};
@@ -1383,7 +1383,7 @@ var streak=0,currentQ=1,examMode='normal',timerInterval=null,timerSeconds=90,tim
 function showAdaptiveBanner(topic){var b=document.getElementById('adaptive-banner');document.getElementById('ab-title').textContent='Prijedlog — ponovi: '+topic;document.getElementById('ab-text').innerHTML=topicHints[topic];b.style.display='flex';}
 function checkAdaptive(qid,ok){var topic=qTopics[qid];if(!ok&&topic){topicErrors[topic]=(topicErrors[topic]||0)+1;if(topicErrors[topic]>=2)showAdaptiveBanner(topic);}if(ok)streak++;else streak=0;updateTimerLabel();updateNcvvoLiveStats();}
 function updateNcvvoLiveStats(){Object.keys(ncvvoTopicMap).forEach(function(id){var el=document.getElementById(id);if(!el)return;var qs=ncvvoTopicMap[id];var done=qs.filter(function(q){return answered[q]!==undefined;});if(done.length===0)return;var ok=qs.filter(function(q){return answered[q]===true;}).length;var pct=Math.round(ok/done.length*100);el.className='ncvvo-live-stat '+(pct>=80?'good':pct>=50?'neutral':'bad');el.textContent=(pct>=80?'✓ ':pct>=50?'~ ':'✗ ')+pct+'% točno';});}
-function updateProgress(){var drillPts=drTot>0?Math.min(Math.round(drOk/drTot*8),8):0;var cpDone=Object.values(cpState).filter(Boolean).length;var cpPts=Math.round(cpDone/5*6);var icpPts=0;['icp1','icp2','icp3'].forEach(function(icp){var done=['q1','q2','q3'].filter(function(q){return icpAnswered[icp+'_'+q]!==undefined;}).length;icpPts+=Math.round(done/3*3);});var quizPts=Object.keys(answered).length>0?Math.round(correct/total*12):0;tabProgress[1]=Math.min(86+drillPts+icpPts+cpPts,92);tabProgress[2]=Math.min(88+drillPts+icpPts+cpPts+quizPts,100);var curIdx=Array.from(document.querySelectorAll('.tab')).findIndex(function(t){return t.classList.contains('on');});var p=tabProgress[curIdx<0?0:curIdx];document.getElementById('prog-bar').style.width=p+'%';document.getElementById('prog-pct').textContent=p+'%';try{localStorage.setItem('maturiraj_p18_prog',p);}catch(e){}}
+
 function getAudio(){return null;} function soundCorrect(){} function soundWrong(){} function soundTick(){} function soundTimeUp(){} function soundComplete(){}
 function setExamMode(mode,el){examMode=mode;document.querySelectorAll('.exam-mode-opt').forEach(function(o){o.classList.remove('active');});el.classList.add('active');if(mode!=='normal'){timerMax=mode==='timed'?90:30;document.getElementById('exam-timer').style.display='flex';startTimer();}else{document.getElementById('exam-timer').style.display='none';stopTimer();}}
 function drawTimerCanvas(secs,max){var c=document.getElementById('timer-canvas');if(!c)return;var ctx=c.getContext('2d'),r=28,cx=32,cy=32;ctx.clearRect(0,0,64,64);ctx.beginPath();ctx.arc(cx,cy,r,0,Math.PI*2);ctx.strokeStyle='rgba(77,158,255,0.12)';ctx.lineWidth=4;ctx.stroke();var pct=secs/max;var col=pct>0.4?'rgba(77,158,255,0.85)':pct>0.2?'rgba(245,158,11,0.9)':'rgba(248,113,113,0.9)';ctx.beginPath();ctx.arc(cx,cy,r,-Math.PI/2,-Math.PI/2+pct*Math.PI*2);ctx.strokeStyle=col;ctx.lineWidth=4;ctx.lineCap='round';ctx.stroke();document.getElementById('et-num').textContent=secs;}
@@ -1391,18 +1391,17 @@ function startTimer(){stopTimer();timerSeconds=timerMax;drawTimerCanvas(timerSec
 function stopTimer(){if(timerInterval){clearInterval(timerInterval);timerInterval=null;}}
 function updateTimerLabel(){document.getElementById('et-q-label').textContent='Pitanje '+currentQ+' / 12';document.getElementById('et-streak').textContent='Niz: '+streak+' ✓';}
 var quizInited=false,answered={},correct=0,total=0;
-var ALL_QUESTIONS=[{id:'q1',meta:'osnovno — potencija',text:'∫4x³ dx je:',opts:[{t:'x⁴+C',ok:true},{t:'4x⁴+C',ok:false},{t:'x³+C',ok:false},{t:'4x²+C',ok:false}],c:'✓ Točno. Povećaš eksponent na 4 i podijeliš s 4.',w:'✗ Netočno. ∫4x³dx = x⁴ + C.'},{id:'q2',meta:'osnovno — konstanta',text:'∫7 dx je:',opts:[{t:'7x+C',ok:true},{t:'7+C',ok:false},{t:'0',ok:false},{t:'x⁷+C',ok:false}],c:'✓ Točno. Integral konstante 7 je 7x+C.',w:'✗ Netočno. Derivacija od 7x je 7.'},{id:'q3',meta:'osnovno — polinom',text:'∫(3x²-4x+1)dx je:',opts:[{t:'x³-2x²+x+C',ok:true},{t:'3x³-4x²+x+C',ok:false},{t:'x³-4x²+x+C',ok:false},{t:'x³-2x²+C',ok:false}],c:'✓ Točno. Integriraš član po član.',w:'✗ Netočno. Točan rezultat je x³-2x²+x+C.'},{id:'q4',meta:'Newton-Leibniz',text:'∫₀¹ 2x dx je:',opts:[{t:'1',ok:true},{t:'2',ok:false},{t:'0',ok:false},{t:'1+C',ok:false}],c:'✓ Točno. Primitivna funkcija je x² pa je 1−0=1.',w:'✗ Netočno. ∫₀¹2x dx = [x²]₀¹ = 1.'},{id:'q5',meta:'određeni integral',text:'Kod određenog integrala:',opts:[{t:'uvijek pišemo +C',ok:false},{t:'rezultat je broj',ok:true},{t:'rezultat je skup funkcija',ok:false},{t:'ne trebamo primitivnu funkciju',ok:false}],c:'✓ Točno. Rezultat određenog integrala je broj.',w:'✗ Netočno. Točan odgovor je: rezultat je broj.'},{id:'q6',meta:'površina',text:'Ako je funkcija negativna na intervalu, određeni integral je:',opts:[{t:'pozitivan',ok:false},{t:'negativan',ok:true},{t:'uvijek nula',ok:false},{t:'nemoguće ga izračunati',ok:false}],c:'✓ Točno. Integral prati predznak funkcije.',w:'✗ Netočno. Ako je graf ispod osi x, integral je negativan.'},{id:'q7',meta:'pravokutnik',text:'∫₀³ 2 dx je:',opts:[{t:'6',ok:true},{t:'3',ok:false},{t:'2',ok:false},{t:'5',ok:false}],c:'✓ Točno. To je površina pravokutnika 3·2 = 6.',w:'✗ Netočno. Integral konstante 2 na intervalu duljine 3 je 6.'},{id:'q8',meta:'poseban slučaj',text:'∫(1/x)dx je:',opts:[{t:'1/(x²)+C',ok:false},{t:'ln|x|+C',ok:true},{t:'x⁰/0+C',ok:false},{t:'x+C',ok:false}],c:'✓ Točno. To je poseban logaritamski slučaj.',w:'✗ Netočno. ∫1/x dx = ln|x| + C.'},{id:'q9',meta:'A razina · provjera',text:'Ako je F'(x)=x² i F(0)=5, tada je F(x):',opts:[{t:'x³/3+5',ok:true},{t:'x²+5',ok:false},{t:'x³+5',ok:false},{t:'x³/2+5',ok:false}],c:'✓ Točno. F(x)=x³/3+C, a iz F(0)=5 slijedi C=5.',w:'✗ Netočno. Točna funkcija je x³/3 + 5.'},{id:'q10',meta:'A razina · određeni integral',text:'∫₁² x dx je:',opts:[{t:'3/2',ok:true},{t:'1',ok:false},{t:'2',ok:false},{t:'1/2',ok:false}],c:'✓ Točno. [x²/2]₁² = 2−1/2 = 3/2.',w:'✗ Netočno. Rezultat je 3/2.'},{id:'q11',meta:'A razina · površina',text:'Geometrijska površina između y=−x i osi x na [0,1] je:',opts:[{t:'−1/2',ok:false},{t:'1/2',ok:true},{t:'1',ok:false},{t:'0',ok:false}],c:'✓ Točno. Integral je −1/2, ali površina je 1/2.',w:'✗ Netočno. Površina mora biti pozitivna.'},{id:'q12',meta:'A razina · ln',text:'∫₁ᵉ (1/x)dx je:',opts:[{t:'e',ok:false},{t:'1',ok:true},{t:'0',ok:false},{t:'ln e + C',ok:false}],c:'✓ Točno. ln(e)−ln(1)=1−0=1.',w:'✗ Netočno. Rezultat je 1.'}];
+var ALL_QUESTIONS=[{id:'q1',meta:'osnovno — potencija',text:'∫4x³ dx je:',opts:[{t:'x⁴+C',ok:true},{t:'4x⁴+C',ok:false},{t:'x³+C',ok:false},{t:'4x²+C',ok:false}],c:'✓ Točno. Povećaš eksponent na 4 i podijeliš s 4.',w:'✗ Netočno. ∫4x³dx = x⁴ + C.'},{id:'q2',meta:'osnovno — konstanta',text:'∫7 dx je:',opts:[{t:'7x+C',ok:true},{t:'7+C',ok:false},{t:'0',ok:false},{t:'x⁷+C',ok:false}],c:'✓ Točno. Integral konstante 7 je 7x+C.',w:'✗ Netočno. Derivacija od 7x je 7.'},{id:'q3',meta:'osnovno — polinom',text:'∫(3x²-4x+1)dx je:',opts:[{t:'x³-2x²+x+C',ok:true},{t:'3x³-4x²+x+C',ok:false},{t:'x³-4x²+x+C',ok:false},{t:'x³-2x²+C',ok:false}],c:'✓ Točno. Integriraš član po član.',w:'✗ Netočno. Točan rezultat je x³-2x²+x+C.'},{id:'q4',meta:'Newton-Leibniz',text:'∫₀¹ 2x dx je:',opts:[{t:'1',ok:true},{t:'2',ok:false},{t:'0',ok:false},{t:'1+C',ok:false}],c:'✓ Točno. Primitivna funkcija je x² pa je 1−0=1.',w:'✗ Netočno. ∫₀¹2x dx = [x²]₀¹ = 1.'},{id:'q5',meta:'određeni integral',text:'Kod određenog integrala:',opts:[{t:'uvijek pišemo +C',ok:false},{t:'rezultat je broj',ok:true},{t:'rezultat je skup funkcija',ok:false},{t:'ne trebamo primitivnu funkciju',ok:false}],c:'✓ Točno. Rezultat određenog integrala je broj.',w:'✗ Netočno. Točan odgovor je: rezultat je broj.'},{id:'q6',meta:'površina',text:'Ako je funkcija negativna na intervalu, određeni integral je:',opts:[{t:'pozitivan',ok:false},{t:'negativan',ok:true},{t:'uvijek nula',ok:false},{t:'nemoguće ga izračunati',ok:false}],c:'✓ Točno. Integral prati predznak funkcije.',w:'✗ Netočno. Ako je graf ispod osi x, integral je negativan.'},{id:'q7',meta:'pravokutnik',text:'∫₀³ 2 dx je:',opts:[{t:'6',ok:true},{t:'3',ok:false},{t:'2',ok:false},{t:'5',ok:false}],c:'✓ Točno. To je površina pravokutnika 3·2 = 6.',w:'✗ Netočno. Integral konstante 2 na intervalu duljine 3 je 6.'},{id:'q8',meta:'poseban slučaj',text:'∫(1/x)dx je:',opts:[{t:'1/(x²)+C',ok:false},{t:'ln|x|+C',ok:true},{t:'x⁰/0+C',ok:false},{t:'x+C',ok:false}],c:'✓ Točno. To je poseban logaritamski slučaj.',w:'✗ Netočno. ∫1/x dx = ln|x| + C.'},{id:'q9',meta:'A razina · provjera',text:'Ako je F\\'(x)=x² i F(0)=5, tada je F(x):',opts:[{t:'x³/3+5',ok:true},{t:'x²+5',ok:false},{t:'x³+5',ok:false},{t:'x³/2+5',ok:false}],c:'✓ Točno. F(x)=x³/3+C, a iz F(0)=5 slijedi C=5.',w:'✗ Netočno. Točna funkcija je x³/3 + 5.'},{id:'q10',meta:'A razina · određeni integral',text:'∫₁² x dx je:',opts:[{t:'3/2',ok:true},{t:'1',ok:false},{t:'2',ok:false},{t:'1/2',ok:false}],c:'✓ Točno. [x²/2]₁² = 2−1/2 = 3/2.',w:'✗ Netočno. Rezultat je 3/2.'},{id:'q11',meta:'A razina · površina',text:'Geometrijska površina između y=−x i osi x na [0,1] je:',opts:[{t:'−1/2',ok:false},{t:'1/2',ok:true},{t:'1',ok:false},{t:'0',ok:false}],c:'✓ Točno. Integral je −1/2, ali površina je 1/2.',w:'✗ Netočno. Površina mora biti pozitivna.'},{id:'q12',meta:'A razina · ln',text:'∫₁ᵉ (1/x)dx je:',opts:[{t:'e',ok:false},{t:'1',ok:true},{t:'0',ok:false},{t:'ln e + C',ok:false}],c:'✓ Točno. ln(e)−ln(1)=1−0=1.',w:'✗ Netočno. Rezultat je 1.'}];
 function renderQuiz(){var cont=document.getElementById('quiz-container');cont.innerHTML=ALL_QUESTIONS.map(function(q){return '<div class="qb" id="qb-'+q.id+'"><div class="qm">'+q.meta+'</div><div class="qq">'+q.text+'</div><div class="qb-opts">'+q.opts.map(function(o,i){return '<div class="qo" onclick="qa(\\''+q.id+'\\','+i+','+o.ok+',\\''+q.id+'e\\')">'+o.t+'</div>';}).join('')+'</div><div class="qe" id="'+q.id+'e"></div></div>';}).join('');total=ALL_QUESTIONS.length;}
-function qa(qid,idx,ok,eid){if(answered[qid]!==undefined)return;answered[qid]=ok;if(ok)correct++;var qdata=ALL_QUESTIONS.find(function(q){return q.id===qid;});if(!qdata)return;document.querySelectorAll('#qb-'+qid+' .qo').forEach(function(o,i){o.classList.add('dis');if(i===idx)o.classList.add(ok?'correct':'wrong');if(!ok&&qdata.opts[i].ok)o.classList.add('correct');});var e=document.getElementById(eid);e.innerHTML='<div class="'+(ok?'qe-ok':'qe-no')+'">'+(ok?qdata.c:qdata.w)+'</div>';e.classList.add('show');currentQ=Object.keys(answered).length+1;checkAdaptive(qid,ok);if(Object.keys(answered).length===total){document.getElementById('score').classList.add('show');document.getElementById('snum').textContent=correct+'/'+total;document.getElementById('slbl').textContent=correct>=10?'Izvrsno! Spreman si za integrale.':correct>=7?'Dobro! Ponovi tangente i ekstreme.':'Ponovi osnovna pravila prije nastavka.';}updateProgress();}
-var FExp={f1:'Jer je (x³/3)' = x².',f2:'Primitivna funkcija je x² pa je [x²]₀¹ = 1.',f3:'Poseban slučaj: ∫1/x dx = ln|x| + C.',f4:'Integral konstante 1 na intervalu duljine 2 jednak je 2.'};
+function qa(qid,idx,ok,eid){if(answered[qid]!==undefined)return;answered[qid]=ok;if(ok)svladanoUKvizu(qid);if(ok)correct++;var qdata=ALL_QUESTIONS.find(function(q){return q.id===qid;});if(!qdata)return;document.querySelectorAll('#qb-'+qid+' .qo').forEach(function(o,i){o.classList.add('dis');if(i===idx)o.classList.add(ok?'correct':'wrong');if(!ok&&qdata.opts[i].ok)o.classList.add('correct');});var e=document.getElementById(eid);e.innerHTML='<div class="'+(ok?'qe-ok':'qe-no')+'">'+(ok?qdata.c:qdata.w)+'</div>';e.classList.add('show');currentQ=Object.keys(answered).length+1;checkAdaptive(qid,ok);if(Object.keys(answered).length===total){document.getElementById('score').classList.add('show');document.getElementById('snum').textContent=correct+'/'+total;document.getElementById('slbl').textContent=correct>=10?'Izvrsno! Spreman si za integrale.':correct>=7?'Dobro! Ponovi tangente i ekstreme.':'Ponovi osnovna pravila prije nastavka.';}}
+var FExp={f1:'Jer je (x³/3)\\' = x².',f2:'Primitivna funkcija je x² pa je [x²]₀¹ = 1.',f3:'Poseban slučaj: ∫1/x dx = ln|x| + C.',f4:'Integral konstante 1 na intervalu duljine 2 jednak je 2.'};
 function chkf(iid,fid,ans,key){var inp=document.getElementById(iid),fb=document.getElementById(fid),v=inp.value.trim();if(!v)return;inp.disabled=true;inp.parentElement.querySelector('.fitb-btn').disabled=true;var ok=normMath(v)===normMath(ans);inp.classList.add(ok?'ok':'fail');fb.className='fitb-fb show '+(ok?'ok':'fail');fb.innerHTML=(ok?'✓ Točno: ':'✗ Točno je: ')+'<strong>'+ans+'</strong> — '+FExp[key];}
 (function(){try{var s=sessionStorage.getItem('p18_tab');if(s!==null){var i=parseInt(s);if(i>=0&&i<=2)sw(i);}}catch(e){}})();
 
 /* ── RESTORE TAB (mora biti na kraju) ── */
 (function(){try{var s=sessionStorage.getItem('p18_tab');if(s!==null){var i=parseInt(s);if(i>=0&&i<=2)sw(i);}}catch(e){}})();   
 
-/* ── RESTORE PROGRESS (localStorage) ── */
-(function(){try{var saved=localStorage.getItem('maturiraj_p18_prog');if(saved!==null){var pct=parseInt(saved);if(pct>0){var bar=document.getElementById('prog-bar');var lbl=document.getElementById('prog-pct');if(bar)bar.style.width=pct+'%';if(lbl)lbl.textContent=pct+'%';}}}catch(e){}})(  );
+${napredakKviza('p18')}
 
 /* ── CONTEXTUAL FROM-BANNER ── */
 (function(){

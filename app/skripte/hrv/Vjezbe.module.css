@@ -1,0 +1,37 @@
+.page { min-height:100vh; background:radial-gradient(ellipse at 12% 0%,#301b14,transparent 55%),#120e0c; color:#f5e6d3; font: 17px/1.6 'Crimson Text',Georgia,serif; overflow-wrap:anywhere; }
+.inner { max-width:860px; padding:24px clamp(16px,4vw,36px) 76px; margin:auto }
+.nav,.actions,.tools { display:flex; flex-wrap:wrap; gap:12px; align-items:center; justify-content:space-between; }
+.page a { color:#efbd76; text-underline-offset:4px }
+.hero { padding:36px 0 16px }
+.page small,.status,.tools,.page button,.nav { font: 600 14px/1.5 'Plus Jakarta Sans',system-ui,sans-serif }
+.page small { color:#e4b770; letter-spacing:1.6px; font-size:12px }
+.page h1,.page h2 { font:700 clamp(28px,5vw,44px)/1.23 Cinzel,Georgia,serif; margin:12px 0 18px; text-wrap:balance }
+.page h2 { font-size:clamp(22px,4vw,28px); scroll-margin-top:94px; margin-top:0 }
+.page p { white-space:pre-line; margin:0; color:#e2cdbd; font-size:1.12em }
+.page p + p { margin-top:16px }
+.tools { margin:12px 0 20px; color:#dfc5ac; align-items:end }
+.tools label { flex:1 1 270px; min-width:0 }
+.tools progress { display:block; accent-color:#e4b770; width:100%; height:12px; margin:6px 0 }
+.exercise { border:1px solid #55392c; padding:clamp(16px,4vw,32px); background:#211713; border-radius:20px; margin-bottom:22px }
+.passage,.solution { padding:16px; border-left:3px solid #d28550; background:#18120f; margin:20px 0 }
+.solution { border-color:#97bd98 }
+.solution p { margin:12px 0 }
+.table { overflow-x:auto }
+.table table { width:100%; font:15px/1.5 system-ui,sans-serif; text-align:left; border-collapse:collapse; margin-top:14px }
+.table th,.table td { border:1px solid #614a38; padding:8px; overflow-wrap:normal }
+.exercise label { display:block; font-size:1.2em; font-weight:bold }
+.page button,.page select,.page textarea { background:#18120f; color:inherit; border:1px solid #856448; border-radius:10px; padding:10px 14px; min-height:44px }
+.page textarea,.page select { display:block; margin-top:8px; width:100%; font:inherit; box-sizing:border-box }
+.page textarea { resize:vertical; font-size:18px }
+.page button { cursor:pointer }
+.page button:disabled { opacity:.5; cursor:default }
+.page button.primary,.page button[aria-pressed=true] { color:#22140a; background:#efbd76 }
+.page :focus-visible { outline:3px solid #ffb375; outline-offset:3px }
+.status { color:#cfb59e; font-weight:400; margin:8px 0 16px }
+.actions { margin:22px 0 12px }
+.hint { margin:12px 0; color:#efbd76; }
+.hint summary { cursor:pointer; padding:6px 0; }
+.hint p { padding:10px 0; font-size:17px }
+.primjena { border-top:1px solid #856448; padding-top:18px; margin-top:20px }
+.primjena h3 { font:700 1.15em/1.4 Georgia,serif; margin:16px 0 12px }
+.primjena button { display:block; width:100%; margin-top:8px; text-align:left }

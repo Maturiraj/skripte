@@ -216,11 +216,11 @@ const EVENTS_17ST = [
   {date:'1616.',   major:false, title:'Shakespeare i Cervantes umiru iste godine',desc:'23. travnja 1616. (različiti kalendari). Renesansa simbolički završava. Europska književnost prelazi u ruke baroka i klasicizma.'},
   {date:'1618.',   major:false, title:'Trideset-godišnji rat počinje',            desc:'Vjerski rat koji pustoši Europu 30 godina. Barokni pesimizam, vanitas i memento mori nisu slučajni — Europa gori. Calderón sam sudjeluje u ratovima (Katalonija, 1640.).'},
   {date:'1629.',   major:false, title:'Calderón — El príncipe constante',         desc:'Calderónov prvi veliki uspjeh. Religiozna drama o mučeništvu. Dvor Filipa IV. ga primjećuje — put prema dvorskom dramatičarskom položaju.'},
-  {date:'1635.',   major:true,  title:'ŽIVOT JE SAN — praizvedba u Madridu',     desc:'Calderón objavljuje La vida es sueño. Iste godine umire Lope de Vega — Calderón preuzima štafetu. Ispitno djelo za maturu 2026.'},
+  {date:'1636.',   major:true,  title:'ŽIVOT JE SAN — izdanje u Zaragozi',     desc:'Sačuvano izdanje Calderónove filozofske drame tiskano je 1636. u Zaragozi.'},
   {date:'1636.',   major:false, title:'Corneille — Le Cid (tragedija)',           desc:'Pierre Corneille u Parizu piše Le Cid — prvu veliku klasicističku tragediju. Tema: sukob ljubavi i časti. Akademija je kritizira (previše sloboda forme), ali publika je voli. Aleksandrinac, 3 jedinstva — klasicistički kanon u nastajanju.'},
   {date:'1643.',   major:false, title:'Luj XIV. počinje vladati (5 godina)',      desc:'„Kralj Sunce" bit će na vlasti do 1715. Versailles, centralizacija, kulturni apsolutizam. Klasicizam je dvorska estetika — strogost forme odražava strogost monarhije. Akademie française kodificira jezik i stilska pravila.'},
   {date:'1664.',   major:false, title:'Molière — Tartuffe',                       desc:'Jean-Baptiste Poquelin (Molière) piše Tartuffe — komediju o religioznom licemjerju. Crkva traži zabranu 5 godina. Komičar koji kritizira društvene mane kroz karikaturu — komedija karaktera kao klasicistički žanr.'},
-  {date:'1667.',   major:true,  title:'Milton — Izgubljeni raj',                  desc:'John Milton, slijep, diktira kćerima Paradise Lost — barokni ep u 12 knjiga. Sotona kao tragički heroj. Biblijski pad Adama i Eve kao prizma za pitanja o slobodnoj volji. Engleski barok paralelan s francuskim klasicizmom.'},
+  {date:'1667.',   major:true,  title:'Milton — Izgubljeni raj',                  desc:'Prvo izdanje ima deset knjiga, a drugo iz 1674. dvanaest. Sotona kao tragički heroj. Biblijski pad Adama i Eve kao prizma za pitanja o slobodnoj volji. Engleski barok paralelan s francuskim klasicizmom.'},
   {date:'1677.',   major:false, title:'Racine — Fedra',                           desc:'Jean Racine piše Phèdre — psihološku tragediju o patološkoj strasti (Fedra zaljubljena u pastorka). Preuzeto iz Euripida, ali sa psihološkom dubinom koja je moderna. Vrhunac klasicistička tragedije — i Racineov posljednji svjetovni komad.'},
   {date:'1681.',   major:true,  title:'Calderón umire — Siglo de Oro završava',  desc:'Calderón umire u Madridu. S njim završava španjolski Zlatni vijek. Europski barok ulazi u zalasku — prosvjetiteljstvo (H05) dolazi s novim idejama o razumu, slobodi i napretku.'},
 ];
@@ -265,7 +265,7 @@ export function AuthorCardCalderon() {
               <span className="pill p-pa" style={{fontSize:10}}>filozofska drama</span>
               <span className="pill p-br" style={{fontSize:10}}>španjolski barok</span>
               <span className="pill p-go" style={{fontSize:10}}>auto sacramental</span>
-              <div className="ac3-star">⭐ ISPITNO DJELO 2026 — ŽIVOT JE SAN</div>
+              <div className="ac3-star">ČITANJE · ŽIVOT JE SAN</div>
             </div>
           </div>
         </div>
@@ -279,8 +279,8 @@ export function AuthorCardCalderon() {
               <div className="ac3-badge">🌙</div>
               <div>
                 <div className="ac3-work-title">Život je san (La vida es sueño)</div>
-                <div className="ac3-work-meta">1635. · FILOZOFSKA DRAMA · 3 ČINA · ŠPANJOLSKI</div>
-                <div className="ac3-work-desc">Sigismund: zvijer → tiranin → mudri vladar. San vs java, sudbina vs slobodna volja. <strong>Ispitno djelo 2026.</strong></div>
+                <div className="ac3-work-meta">1636. · IZDANJE U ZARAGOZI · 3 ČINA · ŠPANJOLSKI</div>
+                <div className="ac3-work-desc">Sigismund: zvijer → tiranin → mudri vladar. San vs java, sudbina vs slobodna volja. <strong>Djelo za čitanje.</strong></div>
               </div>
             </div>
             <div className="ac3-work">
@@ -317,7 +317,7 @@ const CALDERON_EVENTS = [
   {date:'1614.',  major:false, title:'Sveučilište u Alcalá i Salamanci', desc:'Studij filozofije i kanonskog prava. Susreti s teologijom i skolastičkom filozofijom — osnova za metafizičku dimenziju drama.'},
   {date:'1621.',  major:false, title:'Prve drame u Madridu',          desc:'Calderón počinje pisati za madridska kazališta. Brzo stječe reputaciju. Lope de Vega, patrijarh kazališta, jo uvijek dominira — ali Calderón mu je konkurencija.'},
   {date:'1629.',  major:false, title:'El príncipe constante',          desc:'Prva velika drama — religiozni mučenik Fernando. Dvor Filipa IV. ga primjećuje. Calderón ulazi u dvorski krug.'},
-  {date:'1635.',  major:true,  title:'ŽIVOT JE SAN · Lope de Vega umire', desc:'Praizvedba La vida es sueño u Madridu. Iste godine umire Lope de Vega (~1500 drama, patrijarh). Calderón preuzima štafetu kao vodeći dramatičar Zlatnog vijeka.'},
+  {date:'1635.',  major:true,  title:'Lope de Vega umire', desc:'Nakon smrti Lope de Vege Calderón postaje vodeći španjolski dramatičar svoga vremena.'},
   {date:'1636.',  major:false, title:'Glavni dvorski dramatičar Filipa IV.', desc:'Imenovan dvorskim dramatičarom — piše za Buen Retiro, kraljevsku palaču-kazalište. Drame s bogatom scenografijom, glazbom i mehanizmima. Istovremeno vojnik (sudjeluje u vojnom pohodu u Kataloniji 1640.).'},
   {date:'1651.',  major:true,  title:'Ređenje za svećenika',          desc:'U 51. godini zaređen za svećenika. Prekretnica — od toga trenutka piše isključivo autos sacramentales (religiozna prikazanja za Corpus Christi). Svjetovne drame prepušta nasljednicima.'},
   {date:'1663.',  major:false, title:'Čelni dramatičar religioznih drama za dvor', desc:'Imenovan kapitelanom dvora — sve crkvene svečanosti pod njegovom upravom. Piše jedan auto sacramental godišnje. Utjecaj na cijelu Europu.'},
@@ -433,14 +433,14 @@ export function AuthorCardMilton() {
         </div>
         <div className="ac3-body">
           <p>Engleski barokni pjesnik, puritanac, politički aktivist. Studirao u Cambridgeu, putovao po Italiji. Tijekom Engleske građanske revolucije služio Cromwellu kao latinski tajnik. <strong>1652. oslijepio</strong> — ostatak života provodi slijep.</p>
-          <p><em>Paradise Lost</em> (<strong>Izgubljeni raj</strong>, 1667.) pisan je <strong>slijep, diktirajući kćerima</strong> — 10.565 stihova blank versa u 12 knjiga. Lik Sotone postaje najkompleksniji i najtragičniji u djelu — romantičari ga vide kao pravog heroja. Blakeov komentar: <em>„Milton je bio na đavolovoj strani a da to nije znao."</em></p>
+          <p><em>Paradise Lost</em> (<strong>Izgubljeni raj</strong>) ep je u nerimovanome jampskom pentametru. Godine 1667. objavljen je u deset knjiga, a 1674. u dvanaest. Lik Sotone postaje najkompleksniji i najtragičniji u djelu — romantičari ga vide kao pravog heroja. Blakeov komentar: <em>„Milton je bio na đavolovoj strani a da to nije znao."</em></p>
           <div className="ac3-works">
             <div className="ac3-works-lbl">Ključno djelo</div>
             <div className="ac3-work">
               <div className="ac3-badge">😇</div>
               <div>
                 <div className="ac3-work-title">Izgubljeni raj (Paradise Lost)</div>
-                <div className="ac3-work-meta">1667. · EP · 12 KNJIGA · 10.565 STIHOVA · BLANK VERSE</div>
+                <div className="ac3-work-meta">1667. · PRVO IZDANJE · 10 KNJIGA · BLANK VERSE</div>
                 <div className="ac3-work-desc">Biblijski pad Adama i Eve. Sotona je buntovnik koji izaziva Boga — tragic hero. Adam i Eva biraju spoznaju (slobodna volja) i gube raj. Veza s Calderónom: <strong>obojica dramatiziraju pitanje slobodne volje</strong> — Sigismund i Adam biraju, pa snose posljedice.</div>
               </div>
             </div>
@@ -501,7 +501,7 @@ export function HeroQuoteVitaEsSueno() {
     <>
       <style>{CSS_QUOTE3}</style>
       <div className="hq3">
-        <div className="hq3-eye">NAJPOZNATIJI STIH ŠPANJOLSKE KNJIŽEVNOSTI · II. ČIN · CALDERÓN 1635.</div>
+        <div className="hq3-eye">NAJPOZNATIJI STIH ŠPANJOLSKE KNJIŽEVNOSTI · II. ČIN · CALDERÓN</div>
         <div className="hq3-text">
           „<em>O, malen je dar nam dan, / jer sav život — to je san, / a san su i sami snovi.</em>"
         </div>
@@ -509,7 +509,7 @@ export function HeroQuoteVitaEsSueno() {
         <div style={{marginTop:12,padding:'8px 12px',background:'rgba(232,201,122,.06)',borderRadius:'var(--r2)',fontFamily:'var(--serif)',fontSize:12.5,color:'var(--t2)',fontStyle:'italic'}}>
           Orig. (špa.): „¿Qué es la vida? Un frenesí. / ¿Qué es la vida? Una ilusión, / una sombra, una ficción, / y el mayor bien es pequeño; / que toda la vida es sueño, / y los sueños, sueños son."
         </div>
-        <div className="hq3-source">PEDRO CALDERÓN DE LA BARCA · ŽIVOT JE SAN · 1635. · II. ČIN · OSMERAC</div>
+        <div className="hq3-source">PEDRO CALDERÓN DE LA BARCA · ŽIVOT JE SAN · II. ČIN · OSMERAC</div>
       </div>
     </>
   );
@@ -524,7 +524,7 @@ export function HeroQuoteVitaEsSueno() {
 export function StatCardsZivotJeSan() {
   const stats = [
     {ico:'📜', val:'3 čina',    lbl:'Struktura',   sub:'jornadas — španjolski barokni format'},
-    {ico:'📅', val:'1635.',     lbl:'Napisano',    sub:'Siglo de Oro · Lope de Vega umire iste god.'},
+    {ico:'📅', val:'1636.',     lbl:'Tiskano izdanje',    sub:'Zaragoza · Siglo de Oro'},
     {ico:'🔤', val:'~2.500',    lbl:'Stihova',     sub:'osmerac (romance) + soneti za monologe'},
     {ico:'👥', val:'7 likova',  lbl:'Protagonisti', sub:'Sigismund · Bazilije · Rosaura + 4 druga'},
   ];
@@ -744,7 +744,7 @@ export function UsporedbaZivotJeSanHamlet() {
       <div className="cmp3">
         <div className="cmp3-side left">
           <div className="cmp3-author">Sigismund</div>
-          <div className="cmp3-period">CALDERÓN · 1635. · ŠPANJ.</div>
+          <div className="cmp3-period">CALDERÓN · 17. ST. · ŠPANJ.</div>
           {rows.map(([l,a])=>(<div className="cmp3-row" key={l}><span className="cmp3-lbl">{l}</span><span>{a}</span></div>))}
         </div>
         <div className="cmp3-vs"><span className="cmp3-vs-inner">VS</span></div>

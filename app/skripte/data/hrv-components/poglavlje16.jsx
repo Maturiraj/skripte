@@ -11,6 +11,8 @@
  */
 'use client';
 
+import { DIJAGNOSTIKA } from './dijagnostika';
+
 import { useEffect } from 'react';
 import { createRoot } from 'react-dom/client';
 import ChapterWrapper from './ChapterWrapper';
@@ -18,6 +20,8 @@ import { SHARED_LIT_CSS } from './shared-lit-styles';
 import CitatnikH16 from './H16_CitatnikTab';
 import PojmovnikH16 from './H16_PojmovnikTab';
 import { AuthorProfileH16Krleza, DiscereBannerPrimaryH16, VideoCardPrimaryH16, VideoCardSecondaryH16, VideoCardTertiaryH16, VideoCardQuaternaryH16 } from './H16_Additions';
+
+import { lektiraHtml, katalogUrl, prviIspit, esejIspit } from './hrvKatalog';
 
 const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="read-progress-bar" id="rpbar"></div></div>
 <a class="skip-link" href="#main">Preskoči na sadržaj</a>
@@ -135,32 +139,9 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
   <a class="sb-item" data-code="h27" href="/skripte/hrv/h27"><span class="sb-dot"></span>H27 · Školski esej</a>
   <a class="sb-item" data-code="h28" href="/skripte/hrv/h28"><span class="sb-dot"></span>H28 · Sažetak</a>
 
-  <!-- ══ DODATNO — obvezatna djela (deep-dive za esej 2026 + čitanje) ══ -->
-  <div class="sb-era sb-era-d">// Dodatno · obvezatna djela</div>
-  <div class="sb-d-meta">Deep-dive za esej (30 bod) + čitanje (20 bod)</div>
-
-  <a class="sb-item sb-d" data-code="d01" href="/skripte/hrv"><span class="sb-dot"></span>D01 · Sofoklo · Antigona</a>
-  <a class="sb-item sb-d" data-code="d02" data-star="2026" href="/skripte/hrv"><span class="sb-dot"></span>D02 · Petrarca · izbor</a>
-  <a class="sb-item sb-d" data-code="d03" href="/skripte/hrv"><span class="sb-dot"></span>D03 · Shakespeare · Hamlet</a>
-  <a class="sb-item sb-d" data-code="d04" data-star="2026" href="/skripte/hrv"><span class="sb-dot"></span>D04 · Calderón · Život je san</a>
-  <a class="sb-item sb-d" data-code="d05" href="/skripte/hrv"><span class="sb-dot"></span>D05 · Molière · Škrtac</a>
-  <a class="sb-item sb-d" data-code="d06" data-star="2026" href="/skripte/hrv"><span class="sb-dot"></span>D06 · Goethe · Werther</a>
-  <a class="sb-item sb-d" data-code="d07" href="/skripte/hrv"><span class="sb-dot"></span>D07 · Dostojevski · Zločin i kazna</a>
-  <a class="sb-item sb-d" data-code="d08" href="/skripte/hrv"><span class="sb-dot"></span>D08 · Kafka · Preobražaj</a>
-  <a class="sb-item sb-d" data-code="d09" href="/skripte/hrv"><span class="sb-dot"></span>D09 · Camus · Stranac</a>
-  <a class="sb-item sb-d" data-code="d10" href="/skripte/hrv"><span class="sb-dot"></span>D10 · Baudelaire · Cvjetovi zla</a>
-  <a class="sb-item sb-d" data-code="d11" href="/skripte/hrv"><span class="sb-dot"></span>D11 · Držić · Novela od Stanca</a>
-  <a class="sb-item sb-d" data-code="d12" href="/skripte/hrv"><span class="sb-dot"></span>D12 · Marulić · Judita</a>
-  <a class="sb-item sb-d" data-code="d13" href="/skripte/hrv"><span class="sb-dot"></span>D13 · Gundulić · Dubravka</a>
-  <a class="sb-item sb-d" data-code="d14" href="/skripte/hrv"><span class="sb-dot"></span>D14 · Mažuranić · Smail-aga</a>
-  <a class="sb-item sb-d" data-code="d15" href="/skripte/hrv"><span class="sb-dot"></span>D15 · Šenoa · Prijan Lovro</a>
-  <a class="sb-item sb-d" data-code="d16" data-star="2026" href="/skripte/hrv"><span class="sb-dot"></span>D16 · Novak · Posljednji Stipančići</a>
-  <a class="sb-item sb-d" data-code="d17" href="/skripte/hrv"><span class="sb-dot"></span>D17 · Kranjčević · poezija</a>
-  <a class="sb-item sb-d" data-code="d18" href="/skripte/hrv"><span class="sb-dot"></span>D18 · Matoš · izbor</a>
-  <a class="sb-item sb-d" data-code="d19" href="/skripte/hrv"><span class="sb-dot"></span>D19 · Nazor · poezija</a>
-  <a class="sb-item sb-d" data-code="d20" href="/skripte/hrv"><span class="sb-dot"></span>D20 · Šimić · poezija</a>
-  <a class="sb-item sb-d active" data-code="d21" data-star="2026" href="/skripte/hrv"><span class="sb-dot"></span>D21 · Krleža · Glembajevi</a>
-  <a class="sb-item sb-d" data-code="d22" data-star="2026" href="/skripte/hrv"><span class="sb-dot"></span>D22 · Marinković · Kiklop</a>
+  <div class="sb-era sb-era-d">Djela za čitanje</div>
+  <div class="sb-d-meta">★ Izbor za esej 2026./2027. · Otvori vježbu u simulatoru</div>
+  ${lektiraHtml}
 
   <div class="sb-footer" id="sb-footer">
     <span id="sb-footer-pos">16 / 28</span> · <span id="sb-footer-title">krleža · glembajevi</span>
@@ -185,7 +166,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
   <!-- COUNTDOWN + ACTIONS -->
   <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:20px">
     <div class="countdown" style="margin-bottom:0">
-      ⏳ Do ispita HRV: <strong id="cd-days">—</strong> dana &nbsp;<span style="font-size:9px;color:var(--t3)">(15. 6. 2026.)</span>
+      ⏳ Do ispita HRV: <strong id="cd-days">—</strong> dana &nbsp;<span style="font-size:9px;color:var(--t3)">(16. i 17. 6. 2027.)</span>
     </div>
     <button class="fcb" onclick="window.print()" style="font-size:10px" title="Print / PDF (Ctrl+P)">🖨 Print</button>
     <button class="fcb" onclick="navigator.share?navigator.share({title:'H16 · Krleža · Glembajevi',url:window.location.href}):navigator.clipboard.writeText(window.location.href)" style="font-size:10px" title="Podijeli">📤 Dijeli</button>
@@ -199,13 +180,13 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
     <div class="hero-chapter">H16 &nbsp;·&nbsp; Hrvatska književnost &nbsp;·&nbsp; Moderna (20. st.) · Deep-dive</div>
     <h1 class="hero-title">Miroslav Krleža<br><span>i Gospoda Glembajevi</span></h1>
     <p class="hero-sub">
-      <strong>Najveći hrvatski dramatičar 20. st. i njegov vrhunac.</strong> Krležina drama <em>Gospoda Glembajevi</em> (1928., HNK 1929.) — psihološko-socijalna drama o propasti agramerske patricijske obitelji u jednoj noći 1913. Klasično jedinstvo mjesta, vremena, radnje. <strong>★ ispitno djelo za maturu 2026.</strong>
+      <strong>Najveći hrvatski dramatičar 20. st. i njegov vrhunac.</strong> Krležina drama <em>Gospoda Glembajevi</em> (1928., HNK 1929.) — psihološko-socijalna drama o propasti agramerske patricijske obitelji u jednoj noći 1913. Klasično jedinstvo mjesta, vremena, radnje. <strong>djelo za čitanje.</strong>
     </p>
     <div class="hero-chips">
       <span class="hchip br">▶ H16 deep-dive</span>
       <span class="hchip go">🎭 Glembajevi 1928.</span>
       <span class="hchip te">🏛 Krležino doba</span>
-      <span class="hchip pa">★ ispitno djelo 2026</span>
+      <span class="hchip pa">djelo za čitanje</span>
       <span class="hchip re">📚 Hrv. moderna</span>
     </div>
   </header>
@@ -239,7 +220,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
     <div class="tags">
       <span class="pill p-pa">Miroslav Krleža</span>
       <span class="pill p-br">Gospoda Glembajevi 1928.</span>
-      <span class="pill p-go">★ ispitno djelo 2026</span>
+      <span class="pill p-go">djelo za čitanje</span>
       <span class="pill p-t">Drama u 3 čina</span>
       <span class="pill p-r">Hrvatska moderna</span>
     </div>
@@ -248,7 +229,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
     <div class="soft-hint">
       <div class="soft-hint-ico">💡</div>
       <div class="soft-hint-body">
-        Tema <b>Miroslav Krleža / Gospoda Glembajevi</b> pojavila se na MAT 2024. i MAT 2025. — <b>ispitno djelo 2026. (∼17% vjerojatnost)</b> — Leone, Ignjat i lik kao tragik su ključne esejske točke.
+        U <b>Gospodi Glembajevima</b> istraži odnos Leonea i Ignjata te objasni kako se obiteljski sukob razvija kroz tri čina.
       </div>
     </div>
 
@@ -905,7 +886,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
       <div class="tl-event"><div class="tl-year">1914.</div><div class="tl-title">Bijeg u Srbiju, povratak u Zagreb</div><div class="tl-desc">Pokušaj prebjega u srpsku vojsku tijekom Balkanskog rata. Vraća se. Mobiliziran u 1. svj. ratu — boravi na fronti.</div></div>
       <div class="tl-event"><div class="tl-year">1914.–1925.</div><div class="tl-title">Simbolističko-ekspresionistička faza (ciklus legendi)</div><div class="tl-desc">Drame: <em>Legenda, Maskerata, Kraljevo, Kristofor Kolumbo, Michelangelo Buonarroti, Adam i Eva</em>. Avangardni eksperiment s formom.</div></div>
       <div class="tl-event"><div class="tl-year">1922.–1932.</div><div class="tl-title">Ekspresionističko-realistička faza (ratni ciklus)</div><div class="tl-desc">Drame: <em>Galicija</em> (kasnije <em>U logoru</em>), <em>Vučjak, Golgota</em>. Tema: ratna trauma, raspad sustava.</div></div>
-      <div class="tl-event milestone"><div class="tl-year">1928.</div><div class="tl-title">★ GOSPODA GLEMBAJEVI objavljeni (DHK)</div><div class="tl-desc">„Drama u tri čina iz života jedne agramerske patricijske obitelji". <strong>Prva Krležina psihološko-realistička drama.</strong> ispitno djelo 2026.</div></div>
+      <div class="tl-event milestone"><div class="tl-year">1928.</div><div class="tl-title">★ GOSPODA GLEMBAJEVI objavljeni (DHK)</div><div class="tl-desc">„Drama u tri čina iz života jedne agramerske patricijske obitelji". <strong>Prva Krležina psihološko-realistička drama.</strong> djelo za čitanje.</div></div>
       <div class="tl-event milestone"><div class="tl-year">1929.</div><div class="tl-title">★ Praizvedba u HNK 14. veljače 1929.</div><div class="tl-desc">Režija: A. Verli. Velik kazališni uspjeh — drama postaje klasik hrv. dramske scene.</div></div>
       <div class="tl-event"><div class="tl-year">1928.–1931.</div><div class="tl-title">Glembajevski ciklus dovršen</div><div class="tl-desc">3 drame: <em>Gospoda Glembajevi</em> (1928.), <em>U agoniji</em> (1928.), <em>Leda</em> (1931.) + 11 novela o Glembajevima.</div></div>
       <div class="tl-event"><div class="tl-year">1932.</div><div class="tl-title">Povratak Filipa Latinovicza</div><div class="tl-desc">Najvažniji Krležin roman. Tema: intelektualac koji se vraća u rodni kraj. Ekspresionistička proza.</div></div>
@@ -947,10 +928,10 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
     </div>
 
     <div class="box-key">
-      <div class="box-key-lbl">🎯 Krleža sam o djelu</div>
+      <div class="box-key-lbl">Krleža o dramskoj napetosti</div>
       <div class="box-key-txt">
-        <em>„Glembajevi su neka vrsta dekorativnog panoa naslikanog po motivu jedne građanske civilizacije na odlasku u agoniju, i imaju karakter poetskog lirskog poniranja u sve elemente takozvane psihološke drame."</em><br><br>
-        Krleža sam definira djelo kao <strong>portret klase u agoniji</strong> + <em>psihološka drama</em>. Ne sociološka analiza propadanja, već <em>ulazak u psihologiju</em> svakog lika.
+        U osječkom predavanju 1928. Krleža ističe <em>„unutarnji raspon psihološke napetosti”</em> (prema <em>Krležijani</em>, natuknica <em>Drame</em>).<br><br>
+        Usporedi početak i kraj razgovora oca i sina. Iako se prostor ne mijenja, svako priznanje mijenja odnos snaga. To je jedan od načina na koji dijalog pokreće dramsku radnju.
       </div>
     </div>
 
@@ -962,9 +943,9 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
       <table class="tbl">
         <thead><tr><th>Čin</th><th>Sukob</th><th>Vrhunac</th></tr></thead>
         <tbody>
-          <tr><td><strong>I. čin</strong></td><td><strong>Leone vs. glembajevska sredina</strong>. Salon nakon proslave. Razgovor s Angelikom o portretima. Dolaze Fabriczy, Silberbrandt, Altmann, Puba. Leone iznosi <em>Barboczyjevu legendu</em>: svi Glembajevi = ubojice i varalice. Slučaj Rupert-Canjeg (kočija barunice ubila staricu).</td><td>Leone čuje da Silberbrandt prima noćne posjete barunice → otac Ignjat to nepripaženo prisutni čuje</td></tr>
-          <tr><td><strong>II. čin</strong></td><td><strong>Leone vs. otac Ignjat</strong>. Razotkrivanje prošlosti barunice Castelli. Leone optužuje barunicu za smrti u obitelji (sestra Alisa, majka, brat Ivan). Otac brani ženu, ali pukne pod istinom.</td><td><strong>Ignjat doživi infarkt i umre</strong> u 2. činu</td></tr>
-          <tr><td><strong>III. čin</strong></td><td><strong>Leone vs. barunica Castelli-Beatrice</strong>. Nakon očeve smrti — okršaj s maćehom. Razgovor o nasljedstvu i moralnoj krivnji. Barunica: „Glembajevi su ubojice" (Barboczyjeva). Leone uzima škare.</td><td><strong>Leone ubije barunicu škarama</strong>. Barunicini povici, lupanje vratima. Drama završava: „Cvrkut ptica u vrtu."</td></tr>
+          <tr><td><strong>I. čin</strong></td><td><strong>Leone i obitelj.</strong> U crvenom salonu portreti potiču razgovor o obiteljskoj prošlosti. Puba čita novinski članak o slučaju Rupert-Canjeg.</td><td>Ignjat s terase čuje kako Leone predbacuje Silberbrandtu da noću prima baruničine posjete.</td></tr>
+          <tr><td><strong>II. čin</strong></td><td><strong>Leone i Ignjat.</strong> U gostinskoj sobi otac i sin različito tumače događaje iz prošlosti. Leone naposljetku otkriva i vlastitu vezu s barunicom.</td><td>Ignjat se ruši. Na početku trećega čina već je mrtav.</td></tr>
+          <tr><td><strong>III. čin</strong></td><td>U Ignjatovoj spavaćoj sobi Leone i barunica Charlotte Castelli-Glembay sukobe se pred Angelikom. Barunica se pozove na Barboczyjevu, a Leone uzme škare.</td><td>Barunica istrči, a Leone krene za njom. Sluga donosi vijest o ubojstvu izvan pozornice. Završna didaskalija bilježi cvrkut ptica u vrtu.</td></tr>
         </tbody>
       </table>
     </div>
@@ -974,7 +955,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
       <div class="box-signal-txt">
         <strong>1. Klasično jedinstvo</strong> — jedna noć, jedno mjesto, jedna kontinuirana radnja. <em>Sva 3 čina vremenski se nastavljaju jedan na drugi.</em><br>
         <strong>2. Šahovska struktura</strong> — Krleža premješta likove kao figurice. Svaki čin = nova konstelacija sukoba (Leone-društvo → Leone-otac → Leone-maćeha).<br>
-        <strong>3. Tri smrti</strong> — Ignjat (II. čin, infarkt), barunica Castelli (III. čin, ubojstvo), simbolički Leone i cijela obitelj (moralna smrt). <em>Jedna noć briše dinastiju.</em>
+        <strong>3. Dvije smrti</strong> — Ignjat umire nakon sukoba sa sinom. Leone zatim ubija barunicu. Raspad obitelji možeš tumačiti kao simboličku posljedicu tih događaja.
       </div>
     </div>
 
@@ -986,14 +967,14 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
       <table class="tbl">
         <thead><tr><th>Lik</th><th>Opis</th><th>Karakterizacija</th></tr></thead>
         <tbody>
-          <tr><td><strong>Leone Glembay</strong></td><td>38 god., slikar, dr. filozofije, sin Ignjata iz prvog braka</td><td>Glavni lik. <em>11 godina u Europi.</em> Vraća se na proslavu. Intelektualac, neurotičan, labilan. <em>„Borim se protiv Glembaya u sebi"</em> — borba protiv vlastite krvi. Završi kao ubojica.</td></tr>
-          <tr><td><strong>Ignjat Glembay</strong></td><td>69 god., bankar, direktor Glembay Ltd., Leoneov otac</td><td>Glava obitelji. Predstavlja glembajevski materijalizam i autoritet. <em>Umire od infarkta u 2. činu</em> kad shvati istinu o ženi.</td></tr>
-          <tr><td><strong>Barunica Charlotte Castelli-Glembay</strong></td><td>45 god., Ignjatova druga žena (maćeha)</td><td><em>„Beatrice"</em> u tekstu. Bivša pjevačica/zabavljačica. Manipulativna, preljubnica (sa Silberbrandtom). Optužena za smrti u obitelji. <strong>Leone je ubije škarama.</strong></td></tr>
-          <tr><td><strong>Sestra Angelika Glembay</strong></td><td>29 god., dominikanka, udovica brata Ivana</td><td>Rođena <em>barunica Zygtmuntowicz</em>. Suprug Ivan se ubio. <em>Leoneova platonska ljubav</em>. Razgovara s njim o portretima u I. činu. Stoji „kao lutka" na kraju.</td></tr>
+          <tr><td><strong>Leone Glembay</strong></td><td>38 god., slikar, dr. filozofije, sin Ignjata iz prvog braka</td><td>Glavni lik. <em>11 godina u Europi.</em> Vraća se na proslavu. Intelektualac, neurotičan, labilan. <em>Borba s Glembajem u sebi</em> — borba protiv vlastite krvi. Završi kao ubojica.</td></tr>
+          <tr><td><strong>Ignjat Glembay</strong></td><td>69 god., bankar, direktor Glembay Ltd., Leoneov otac</td><td>Glava obitelji. Predstavlja glembajevski materijalizam i autoritet. <em>Ruši se na kraju drugoga čina.</em> U trećem činu obitelj se okuplja uz njegov odar.</td></tr>
+          <tr><td><strong>Barunica Charlotte Castelli-Glembay</strong></td><td>45 god., Ignjatova druga žena (maćeha)</td><td>Ignjatova druga supruga i majka Olivera. Leone joj je posinak. Razlikuj ono što ona sama priznaje od optužbi koje Leone iznosi u svađi s ocem.</td></tr>
+          <tr><td><strong>Sestra Angelika Glembay</strong></td><td>29 god., dominikanka, udovica brata Ivana</td><td>Rođena barunica <em>Beatrix Zygmuntowicz</em>. Leone je oslovljava imenom <strong>Beatrice</strong>. Ona mu je šogorica. U trećem ga činu podsjeća da je i sam Glembay.</td></tr>
           <tr><td><strong>Titus Andronicus Fabriczy-Glembay</strong></td><td>69 god., bratić Ignjata, veliki župan u miru</td><td>Konzervativan, štiti čast obitelji. Iznosi <em>„Barboczyjevu legendu"</em> u I. činu (svi Glembajevi prokleti).</td></tr>
-          <tr><td><strong>Dr. Silberbrandt</strong></td><td>Ispovjednik barunice Castelli</td><td>Klerik. <em>Tajni ljubavnik barunice</em>. Lažljivac, hipokrit. Leone ga razotkriva u I. činu.</td></tr>
-          <tr><td><strong>Dr. Paul Altmann</strong></td><td>Liječnik obitelji</td><td>Predstavnik medicinske racionalnosti. Leone se sukobljava i s njim („pravo na ljudske duše i tijela").</td></tr>
-          <tr><td><strong>Dr. Puba Fabriczy</strong></td><td>Mladi pravni zastupnik obitelji</td><td>Brani obitelj od socijalističke tiska zbog slučaja Rupert-Canjeg. Predstavlja generaciju koja nasljeđuje glembajevštinu.</td></tr>
+          <tr><td><strong>Dr. Silberbrandt</strong></td><td>Ispovjednik barunice Castelli</td><td>Odgojitelj Olivera Glembaya. Na kraju prvoga čina Leone mu predbacuje noćne susrete s barunicom. Ignjat ih čuje s terase.</td></tr>
+          <tr><td><strong>Dr. Paul Altmann</strong></td><td>Liječnik obitelji</td><td>Na početku trećega čina objašnjava smrt prestankom rada srca. Usporedi medicinsko objašnjenje s Leoneovim osjećajem krivnje.</td></tr>
+          <tr><td><strong>Dr. Puba Fabriczy</strong></td><td>Mladi pravni zastupnik obitelji</td><td>Brani obitelj od socijalističkog tiska zbog slučaja Rupert-Canjeg. Predstavlja generaciju koja nasljeđuje glembajevštinu.</td></tr>
           <tr><td><strong>Stara Barboczyjeva</strong></td><td>Plemenitašica udana za jednog Glembaya (samo kao <em>legenda</em>, ne pojavljuje se na sceni)</td><td>Izrekla legendu: <em>„Svi Glembajevi su prokleti — ubojice i varalice"</em>. Ključni motiv kroz cijelu dramu.</td></tr>
         </tbody>
       </table>
@@ -1006,12 +987,12 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
       <div class="sc">
         <span class="sc-ico hchip go">TEMA 1</span>
         <div class="sc-name">Propast patricijske obitelji / „glembajevština"</div>
-        <div class="sc-desc">Glembajevi = simbol agramerske buržoazije pred 1. svj. rat. <em>Bogatstvo stečeno na zločinu</em> (Barboczyjeva legenda — prvi Glembay ubio kranjskog zlatara). Prokletstvo nasljedstva: <strong>ubojstvo, samoubojstvo, prevara su obiteljski obrazac</strong>.</div>
+        <div class="sc-desc">Glembajevi predstavljaju zagrebačko građanstvo pred Prvi svjetski rat. Usporedi predaju koju spominje Fabriczy s pričom o varaždinskome Glembayu i zlataru koju Leone pripovijeda Angeliki u trećem činu. Angelika dovodi u pitanje pouzdanost te priče.</div>
       </div>
       <div class="sc">
         <span class="sc-ico hchip br">TEMA 2</span>
         <div class="sc-name">Borba protiv vlastite krvi (Leone)</div>
-        <div class="sc-desc">Leoneova centralna borba: <em>„Od prvog dana, kad sam počeo razmišljati, ne radim drugo nego se borim protiv Glembaya u sebi."</em> Pokušaj individualnog otpora biološko-društvenom nasljedstvu. <strong>Završi kao ubojica</strong> — krv pobjeđuje.</div>
+        <div class="sc-desc">Leoneova borba u III. činu: <em>„… borim protiv Glembaja u samome sebi!"</em> Pokušaj individualnog otpora biološko-društvenom nasljedstvu. <strong>Završi kao ubojica</strong> — krv pobjeđuje.</div>
       </div>
       <div class="sc">
         <span class="sc-ico hchip te">TEMA 3</span>
@@ -1031,7 +1012,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
       <div class="sc">
         <span class="sc-ico hchip br">TEMA 6</span>
         <div class="sc-name">Ženska pozicija u patrijarhalnoj obitelji</div>
-        <div class="sc-desc">Tri ženska lika: <em>Charlotte</em> (manipulativna, preljubnica), <em>Angelika</em> (povučena u religiju), <em>Alisa</em> (pokojna sestra, ubila se). Krleža prikazuje <strong>nemogućnost ženskog opstanka</strong> u glembajevskoj kući.</div>
+        <div class="sc-desc"><strong>Dvije barunice, dva odnosa.</strong> Charlotte Castelli druga je Ignjatova žena i Leoneova maćeha. Angelika je udovica Leoneova brata Ivana. Kad Leone kaže <em>Beatrice</em>, obraća se Angeliki. Alis je njegova pokojna sestra.</div>
       </div>
     </div>
 
@@ -1068,10 +1049,10 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
       <span class="fq-napamet">★ NAPAMET</span>
       <div class="fq-mark">«</div>
       <div class="fq-body">
-        <div class="fq-text">Od prvog dana, kad sam počeo razmišljati, ne radim drugo nego se borim protiv Glembaya u sebi.</div>
-        <div class="fq-meta">— Leone Glembay (I. čin) · <strong>Ključna izjava cijele drame</strong> · Tema borbe protiv biološkog nasljedstva</div>
+        <div class="fq-text">… borim protiv Glembaja u samome sebi!</div>
+        <div class="fq-meta">— Ulomak replike · Leone Angeliki (III. čin) · <strong>Ključna izjava cijele drame</strong> · Tema borbe protiv biološkog nasljedstva</div>
       </div>
-      <button type="button" class="fq-copy" onclick="fqCopy(this,'Od prvog dana, kad sam počeo razmišljati, ne radim drugo nego se borim protiv Glembaya u sebi. — Leone Glembay, Gospoda Glembajevi, I. čin')">⎘</button>
+      <button type="button" class="fq-copy" onclick="fqCopy(this,'… borim protiv Glembaja u samome sebi! — Leone Glembay, Gospoda Glembajevi, III. čin')">⎘</button>
     </div>
 
     <!-- SEC 09: Krležini dramski ciklusi -->
@@ -1127,23 +1108,23 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
       <div class="sc">
         <span class="sc-ico hchip te">D22</span>
         <div class="sc-name">H16 → D22 (Marinković · Kiklop)</div>
-        <div class="sc-desc">Marinković piše nakon Krleže (1965.). Kiklop = <em>neuklopljeni intelektualac</em> kao Leone. Oba esejska djela 2026. <strong>Komparacija na maturi vrlo vjerojatna.</strong></div>
+        <div class="sc-desc">Marinković piše nakon Krleže (1965.). Kiklop = <em>neuklopljeni intelektualac</em> kao Leone. Oba djela za čitanje. <strong>Usporedbu možeš uvježbati.</strong></div>
       </div>
       <div class="sc">
         <span class="sc-ico hchip pa">D16</span>
         <div class="sc-name">H16 ↔ D16 (Novak · Posljednji Stipančići)</div>
-        <div class="sc-desc">Stipančići (1899.) su prethodnik Glembajevih — <strong>obje propast hrv. građanskih obitelji</strong>. ispitno djelo 2026. Krleža razvija ono što Novak započinje.</div>
+        <div class="sc-desc">Stipančići (1899.) su prethodnik Glembajevih — <strong>obje propast hrv. građanskih obitelji</strong>. djelo za čitanje. Krleža razvija ono što Novak započinje.</div>
       </div>
     </div>
 
-    <!-- SEC 11b: Marinković / Kiklop — ispitno djelo 2026 -->
-    <div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">11b · Ranko Marinković i Kiklop — ispitno djelo 2026 ★</div><div class="sec-line"></div></div>
+    <!-- SEC 11b: Marinković / Kiklop — djelo za čitanje -->
+    <div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">11b · Ranko Marinković i Kiklop — djelo za čitanje ★</div><div class="sec-line"></div></div>
 
     <div class="box-warn">
       <div class="bw-ico">⚠️</div>
       <div class="bw-body">
-        <div class="bw-title">Kiklop je 2026. obvezatno ispitno djelo — istu važnost ima kao i Glembajevi</div>
-        <div class="bw-txt">NCVVO katalog 2025./2026. navodi i <strong>Gospodu Glembajeve</strong> (Krleža) i <strong>Kiklop</strong> (Marinković) kao obvezatna ispitna djela. Komparacija između dva hrv. intelektualca koji ne mogu djelovati (<em>Leone vs. Melkior</em>) je najvjerojatniji tip esejskog zadatka koji kombinira ta dva djela.</div>
+        <div class="bw-title">Kiklop je djelo za čitanje — istu važnost ima kao i Glembajevi</div>
+        <div class="bw-txt">Usporedi kako Leone i Melkior reagiraju na krizu. Navedi po jedan ključan postupak svakog lika i objasni ga u kontekstu djela.</div>
       </div>
     </div>
 
@@ -1185,7 +1166,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
 
     <div class="box-int">
       <div class="box-int-lbl">⚖️ Komparativna analiza — Leone Glembay vs. Melkior Tresić</div>
-      <div class="box-int-txt">Ova usporedba je <strong>najvjerojatnije esejsko pitanje</strong> koje kombinira ta dva djela. Uvježbaj je od bilješke.</div>
+      <div class="box-int-txt">U bilješkama odvoji sličnosti od razlika. Za svaki zaključak pronađi primjer u djelu.</div>
     </div>
 
     <div class="tbl-wrap">
@@ -1259,7 +1240,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
           <tr><td><strong>Umjetnost ↔ Materijalizam</strong></td><td>Leone (slikar, filozof)</td><td>Ignjat (bankar, direktor)</td><td>Sukob oca i sina = sukob svjetonazora</td></tr>
           <tr><td><strong>Razum ↔ Instinkt</strong></td><td>Leoneova borba protiv „Glembaya u sebi"</td><td>Krv, biološko nasljedstvo</td><td>Drama postavlja: može li svijest pobijediti instinkt?</td></tr>
           <tr><td><strong>Pojedinac ↔ Klasa</strong></td><td>Leone-individualist</td><td>Glembajevi-kolektiv</td><td>Mogućnost / nemogućnost otpora klasnoj sudbini</td></tr>
-          <tr><td><strong>Život ↔ Smrt</strong></td><td>Proslava 70. godišnjice</td><td>Tri smrti (Ignjat, barunica, simbol obitelji)</td><td>Slavlje postaje funeral</td></tr>
+          <tr><td><strong>Život i smrt</strong></td><td>Proslava godišnjice banke</td><td>Smrt Ignjata i barunice</td><td>Od slavlja do žalovanja</td></tr>
           <tr><td><strong>Hrvatski ↔ Njemački jezik</strong></td><td>Domaća kultura</td><td>Austrougarski sloj</td><td>Razdvojenost zagrebačke buržoazije</td></tr>
         </tbody>
       </table>
@@ -1282,9 +1263,9 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
           <tr><td>Tko je glavni lik?</td><td><strong>Leone Glembay</strong> (38 god., slikar, dr. filozofije)</td></tr>
           <tr><td>Koliko ima u ciklusu?</td><td><strong>3 drame</strong> (Glembajevi, U agoniji, Leda) + <strong>11 novela</strong></td></tr>
           <tr><td>Tko je uzor Krleži?</td><td><strong>Henrik Ibsen</strong> — skandinavska dramaturgija</td></tr>
-          <tr><td>Kako drama završava?</td><td>Leone ubije barunicu Castelli škarama. „Cvrkut ptica u vrtu."</td></tr>
-          <tr><td>Što je Barboczyjeva legenda?</td><td>Prvi Glembay ubio kranjskog zlatara → svi Glembajevi prokleti („ubojice i varalice")</td></tr>
-          <tr><td>ispitno djelo 2026?</td><td><strong>★ DA</strong> — ispitno djelo za maturu</td></tr>
+          <tr><td>Kako drama završava?</td><td>Sluga javlja da je Leone ubio barunicu. Slijedi didaskalija o nepomičnoj Angeliki i cvrkutu ptica.</td></tr>
+          <tr><td>Što je Barboczyjeva legenda?</td><td>Obiteljska predaja povezuje Glembajeve s ubojstvima i prijevarama. U prvom je činu spominje Fabriczy. Priču o zlataru Leone iznosi u trećem.</td></tr>
+          <tr><td>djelo za čitanje?</td><td><strong>★ DA</strong> — ispitno djelo za maturu</td></tr>
         </tbody>
       </table>
     </div>
@@ -1308,7 +1289,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
       <div class="box-key-txt">
         <strong>1.</strong> <strong>Miroslav Krleža</strong> (1893.–1981.) je najveći hrv. književnik 20. st., autor 40+ svezaka, direktor Leksikografskog zavoda od 1950. <br>
         <strong>2.</strong> <strong>Gospoda Glembajevi</strong> (1928., HNK 1929.) je drama u 3 čina iz „života jedne agramerske patricijske obitelji" — Krležin glembajevski ciklus (3 drame + 11 novela). <br>
-        <strong>3.</strong> <strong>Radnja:</strong> Jedna noć 1913. u zagrebačkoj palači Glembay. Sin Leone (slikar, dr. filozofije) vraća se nakon 11 godina; sukobljava se s ocem Ignjatom (bankarom) i maćehom barunicom Castelli; dvije smrti — otac od infarkta, barunica od Leoneovih škara. <br>
+        <strong>3.</strong> <strong>Radnja:</strong> Jedna noć 1913. u zagrebačkoj palači Glembay. Sin Leone (slikar, dr. filozofije) vraća se nakon 11 godina; sukobljava se s ocem Ignjatom (bankarom) i maćehom barunicom Castelli; dvije smrti — otac nakon svađe, barunica od Leoneovih škara. <br>
         <strong>4.</strong> <strong>Ideja:</strong> <em>propast hrv. patricijske buržoazije</em> — bogatstvo stečeno na zločinu (Barboczyjeva legenda) → biološko nasljedstvo (ubojstvo, samoubojstvo, prevara) → Leoneova nemogućnost pobune protiv vlastite krvi. <br>
         <strong>5.</strong> <strong>Stil:</strong> psihološko-socijalna drama, klasično jedinstvo mjesta/vremena/radnje, uzor Ibsen, dvojezičnost (hrv./njem.), opširne replike, didaskalije kao romansijerska razrada.
       </div>
@@ -1339,8 +1320,8 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
       <div class="sc-desc">Krleža utječe na cijelu generaciju nakon: <strong>Marinković, Šoljan, Slamnig, Mihalić, Kovač</strong>. Njegov esejistički stil i kritička oštrina postaju model za hrv. modernu prozu i dramu.</div>
     </div>
     <div class="sc">
-      <div class="sc-name">📖 Glembajevi na maturi 2026.</div>
-      <div class="sc-desc"><strong>★ ispitno djelo</strong>. Može doći kao: (1) ulomak za analizu (I. čin Leone-Angelika, II. čin sukob s ocem, III. čin ubojstvo barunice), (2) pitanja o strukturi/likovima/temama, (3) <strong>školski esej</strong> s gotovim tezama (vidi Tab 2).</div>
+      <div class="sc-name">📖 Glembajevi na maturi 2027.</div>
+      <div class="sc-desc">Na ulomku iz drame uvježbaj analizu likova, dijaloga i razvoja sukoba.</div>
     </div>
 
     <div class="box-key">
@@ -1373,13 +1354,13 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
     </div>
 
     <!-- SEC 18: Marinković / Kiklop -->
-    <div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">18 · Ranko Marinković / Kiklop — 2026. ispitno djelo ★</div><div class="sec-line"></div></div>
+    <div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">18 · Ranko Marinković / Kiklop — djelo za čitanje</div><div class="sec-line"></div></div>
 
     <div class="box-warn">
       <div class="bw-ico">⚠️</div>
       <div class="bw-body">
-        <div class="bw-title">VISOK RIZIK — 2026. ispitno djelo</div>
-        <div class="bw-txt">Kiklop je ispitno djelo za maturu 2026. (~17% vjerojatnost esejskog zadatka = 30 bodova). Deep dive ostaje u <b>D22 · Marinković · Kiklop</b> — ova sekcija daje teorijski minimum za H16.</div>
+        <div class="bw-title">2027. ispitno djelo</div>
+        <div class="bw-txt">Kiklop je djelo za čitanje.  Deep dive ostaje u <b>D22 · Marinković · Kiklop</b> — ova sekcija daje teorijski minimum za H16.</div>
       </div>
     </div>
 
@@ -1395,7 +1376,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
     <div class="sc-grid">
       <div class="sc">
         <span class="sc-ico si-go">VS KRLEŽA</span>
-        <div class="sc-name">Marinković ↔ Krleža — oba obvezatna 2026.</div>
+        <div class="sc-name">Marinković ↔ Krleža — oba obvezatna 2027.</div>
         <div class="sc-desc">Krleža piše o <em>raspadu patricijske klase</em> (1913.); Marinković piše o <em>raspadu intelektualca u ratu</em> (1941.). Oba imaju protagonista koji ne može pobjeći od svoje okoline. <b>Komparativni esej Krleža + Marinković = snažna kombinacija.</b></div>
       </div>
       <div class="sc">
@@ -1405,27 +1386,27 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
       </div>
       <div class="sc">
         <span class="sc-ico si-t">NCVVO STATUS</span>
-        <div class="sc-name">Kiklop na maturi 2026.</div>
-        <div class="sc-desc">★ <strong>ispitno djelo 2026.</strong> (D22). Može doći kao: (1) ulomak za analizu, (2) pitanje o liku, temama, žanru, (3) školski esej — puna obrada u <b>D22 · Marinković · Kiklop</b>.</div>
+        <div class="sc-name">Kiklop na maturi 2027.</div>
+        <div class="sc-desc">Poveži Melkiorov strah od mobilizacije s njegovim postupcima. Objasni čime se roman razlikuje od drame.</div>
       </div>
     </div>
 
-    <!-- SEC 19: Hrvatska moderna — pisci 2026. -->
-    <div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">19 · Hrvatska moderna i avangarda — pisci obvezatni 2026.</div><div class="sec-line"></div></div>
+    <!-- SEC 19: Hrvatska moderna — pisci 2027. -->
+    <div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">19 · Hrvatska moderna i avangarda — pisci obvezatni 2027.</div><div class="sec-line"></div></div>
 
     <div class="box-int">
-      <div class="box-int-lbl">📚 4 pisca hrv. moderne/avangarde — svi obvezatni 2026.</div>
-      <div class="box-int-txt">NCVVO 2026. uključuje 4 hrv. pisca iz moderne i avangarde kao <b>esejska i čitaćka djela</b>. Deep dive u D-seriji, ovdje minimum za teorijsku orjentaciju.</div>
+      <div class="box-int-lbl">📚 4 pisca hrv. moderne/avangarde — svi obvezatni 2027.</div>
+      <div class="box-int-txt">Za čitanje poveži autore s poetikom i motivima. U izboru za esej 2026./2027. posebno pripremi Matoševe novele i Šimićevu poeziju.</div>
     </div>
 
     <div class="tbl-wrap">
       <table class="tbl">
-        <thead><tr><th>Autor · god.</th><th>Stil / epoha</th><th>Ključno djelo 2026.</th><th>2 ključna motiva</th></tr></thead>
+        <thead><tr><th>Autor · god.</th><th>Stil / epoha</th><th>Djela i primjeri za čitanje</th><th>2 ključna motiva</th></tr></thead>
         <tbody>
-          <tr><td><strong>A. G. Matoš</strong><br>1873.–1914.</td><td>Hrv. moderna · impresionizam · simbolizam</td><td><em>Novele</em> (D18) — Camao, Moći ću, Cvijet sa raskršća</td><td>Melankolija + nemogućnost povratka</td></tr>
+          <tr><td><strong>A. G. Matoš</strong><br>1873.–1914.</td><td>Hrv. moderna · impresionizam · simbolizam</td><td><em>Novele</em> (D18) — Camao, Cvijet sa raskršća, Kip domovine leta 188*</td><td>Melankolija + nemogućnost povratka</td></tr>
           <tr><td><strong>S. S. Kranjčević</strong><br>1865.–1908.</td><td>Hrv. moderna · rodoljubna i socijalna lirika</td><td><em>Poezija</em> (D17) — Radniku, Moja molitva, Lucifer</td><td>Socijalna pravda + metafizički bunt</td></tr>
           <tr><td><strong>A. B. Šimić</strong><br>1898.–1925.</td><td>Ekspresionizam · hrv. avangarda</td><td><em>Poezija</em> (D20) — Tijelo i duša, Sirotinja, Molitva na putu</td><td>Tjelesnost + siromaštvo kao duhovnost</td></tr>
-          <tr><td><strong>Tin Ujević</strong><br>1891.–1955.</td><td>Moderna + avangarda · bohemstvo</td><td><em>Poezija</em> (D19) — Oproštaj, Svakidašnja jadikovka, Notturno</td><td>Usamljenost + sloboda duha</td></tr>
+          <tr><td><strong>Tin Ujević</strong><br>1891.–1955.</td><td>Moderna + avangarda · bohemstvo</td><td><em>Poezija</em> (D23) — Oproštaj, Svakidašnja jadikovka, Notturno</td><td>Usamljenost + sloboda duha</td></tr>
         </tbody>
       </table>
     </div>
@@ -1441,7 +1422,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
       <div class="box-signal-lbl">🌍 EUROPSKA PARALELA — moderna i ekspresionizam (→ H08)</div>
       <div class="box-signal-txt">
         Europska moderna (Kafka, Joyce, Proust, 1890.–1940.) i <strong>hrvatska moderna/ekspresionizam</strong> su isti kulturni trenutak. Krleža je čitao Ibsena, Strindberga, Nietzschea — iste autore koji oblikuju Kafku. Gregor Samsa (Preobražaj) i Leone Glembay (Gospoda Glembajevi) dijele istu temu: <em>raspad identiteta u obitelji koja guši</em>.<br><br>
-        <b>Za komparativni esej:</b> Kafka (2026. obvezno) + Krleža ili Marinković = snažna kombinacija. Kafka i europska moderna u detalje: <b>H08 · Moderna</b>.
+        <b>Za vježbu:</b> Usporedi Kafkina Gregora Samsu s Leoneom ili Melkiorom. Kafka i europska moderna u detalje: <b>H08 · Moderna</b>.
       </div>
     </div>
 
@@ -1545,19 +1526,19 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
         </div>
         <div class="scene-body">
           <div class="scene-why">
-            <b>Radnja:</b> Nakon raskošne večere povodom <em>70. godišnjice firme Glembay Ltd</em>, u salonu palače ostaje uži krug. <strong>Leone Glembay</strong> (38, slikar, dr. filozofije) vratio se iz Europe nakon 11 godina izbivanja — prvi put vidi obiteljsko okruženje. U salonu sjedi <strong>sestra Angelika Glembay</strong> (29, dominikanka, udovica brata Ivana koji se ubio). <em>Prvi razgovor:</em> Leone i Angelika raspravljaju o Kantu i Euleru, logici i matematici, dok gledaju obiteljske portrete na zidovima. Erotska napetost — Leone otkriva da je zaljubljen u Angeliku: <em>„Ona je jedino u što vjeruje u glembajevskoj kući."</em> Dolaze <strong>Fabriczy</strong> (bratić, umirovljeni veliki župan) i <strong>Silberbrandt</strong> (ispovjednik barunice). Razgovor skreće prema portretima. Fabriczy hvali Glembajeve dobročinitelje; <strong>Leone počinje razotkrivati „istinu"</strong> — svi Glembajevi su zapravo <em>ubojice, prevaranti, kriminalci</em>. Navodi <strong>Barboczyjevu legendu</strong>: prvi Glembay opljačkao je i ubio kranjskog zlatara dok je nosio zlato u varaždinsku crkvu; od tog novca sagradio imetak; <strong>svi su Glembajevi otada prokleti</strong> — bolesni, nestabilni, skloni samoubojstvu i zločinu. Od posljednje generacije: <em>brat Ivan (samoubojstvo)</em>, <em>majka (samoubojstvo)</em>, <em>sestra Alisa (samoubojstvo)</em>. Dolazi <strong>Puba Fabriczy</strong> (mladi pravni zastupnik) s kampanjom za gašenje aferi: <em>slučaj Rupert-Canjeg</em> — kočija barunice Castelli usmrtila staricu Rupertovu; <em>Fanika Canjeg</em> (nevjenčana žena poginulog sina) traži pomoć. Leone otkriva da je <em>sam kupio šivaći stroj za Faniku</em> — ne dopušta da se to koristi kao argument o „dobronamjernosti Glembajevih". Čin završava kad Leone <strong>šapće Silberbrandtu da bude diskretniji kad u noći prima Castelličine ljubavne posjete</strong> — to čuje otac Ignjat, neopaženo prisutan. <em>Sjeme II. čina posijano.</em><br><br>
+            <b>Radnja.</b> Nakon svečanosti povodom sedamdesete godišnjice banke Leone i Angelika razgovaraju u crvenom salonu. Uspoređujući portrete i obiteljske priče, Leone dovodi u pitanje sliku ugledne obitelji. Fabriczy njegovu tumačenju Ivanova pada suprotstavlja mogućnost nesreće. Puba čita novinski prikaz slučaja Rupert-Canjeg i pokušava zaštititi ugled tvrtke. Leoneovu primjedbu o baruničinim noćnim posjetima Silberbrandtu čuje i Ignjat. Tek na kraju čina publika saznaje da je bio na terasi.
             
             <b>🎯 Ključni trenuci I. čina:</b><br>
             <table style="width:100%;border-collapse:collapse;margin:8px 0;font-size:13px">
               <tr style="background:var(--dim-br)"><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700;width:130px">Salon nakon večere</td><td style="padding:6px 10px;border:1px solid var(--bd)">70. godišnjica Glembay Ltd. Leone se vratio iz Europe nakon 11 godina.</td></tr>
               <tr><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700">Leone + Angelika</td><td style="padding:6px 10px;border:1px solid var(--bd)">Razgovor o Kantu, logici, portretima. Erotska napetost. Leone zaljubljen u udovicu brata.</td></tr>
               <tr style="background:var(--dim-br)"><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700">Dolazak ostalih</td><td style="padding:6px 10px;border:1px solid var(--bd)">Fabriczy, Silberbrandt → Altmann, Puba. Razgovor o portretima se zaoštrava.</td></tr>
-              <tr><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700">★ Barboczyjeva legenda</td><td style="padding:6px 10px;border:1px solid var(--bd)"><strong>Ključni motiv.</strong> Prvi Glembay ubio kranjskog zlatara → svi Glembajevi prokleti.</td></tr>
-              <tr style="background:var(--dim-br)"><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700">Slučaj Rupert-Canjeg</td><td style="padding:6px 10px;border:1px solid var(--bd)">Socijalna dimenzija drame. Baruničina kočija usmrtila staricu. Leone potajno pomaže Faniki.</td></tr>
-              <tr><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700">Leone demaskira Silberbrandta</td><td style="padding:6px 10px;border:1px solid var(--bd)">Šapće mu o njegovim noćnim posjetima barunici. <em>Otac Ignjat to čuje, neopaženo prisutan.</em></td></tr>
+              <tr><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700">★ Barboczyjeva legenda</td><td style="padding:6px 10px;border:1px solid var(--bd)">Fabriczy spominje predaju o ubojicama i varalicama. Leone u prošlosti obitelji nalazi potvrdu te predaje.</td></tr>
+              <tr style="background:var(--dim-br)"><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700">Slučaj Rupert-Canjeg</td><td style="padding:6px 10px;border:1px solid var(--bd)">Puba čita što novine pišu o smrti stare Rupertove i samoubojstvu Fanike Canjeg. Leone je za Faniku kupio šivaći stroj, ali smatra da je zakasnio. Puba bi podatak o kupnji iskoristio u obrani obitelji.</td></tr>
+              <tr><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700">Leone demaskira Silberbrandta</td><td style="padding:6px 10px;border:1px solid var(--bd)">Leone prigovara Silberbrandtu zbog noćnih posjeta koje prima. Ignjat ih sluša s terase.</td></tr>
             </table>
             
-            <b>Ključni likovi u I. činu:</b> Leone Glembay, Angelika Glembay, Fabriczy, Silberbrandt, Altmann, Puba Fabriczy. (Ignjat prisutan, ali tiho.)<br><br>
+            <b>Likovi u I. činu.</b> U razgovoru sudjeluju Leone, Angelika, Fabriczy, Silberbrandt, Altmann, Puba i barunica. Ignjat se na kraju obraća Fabriczyju i sluša grmljavinu.<br><br>
             
             <b>Ključni motivi I. čina:</b><br>
             • <em>Portreti Glembajevih</em> — obiteljsko prokletstvo materijalizirano na zidovima<br>
@@ -1573,14 +1554,14 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
             • <strong>Simbolika portreta</strong> — portreti kao nijemi protivnici<br>
             • <strong>Dvojezičnost</strong> hrv./njem. — autentičan govor zagrebačke buržoazije<br>
             • <strong>Ironijske note</strong> — Leone razara hipokriziju sugovornika<br>
-            • <strong>Podtekst</strong> — ono što se ne kaže (Ignjat čuje u kutu) važnije od riječi<br><br>
+            • <strong>Didaskalija</strong> otkriva da je Ignjat slušao s terase. Silberbrandt ga je vidio, a Leone nije.<br>
             
-            <b>📜 Reprezentativan citat:</b><br>
-            <em>„Od prvog dana, kad sam počeo razmišljati, ne radim drugo nego se borim protiv Glembaya u sebi."</em> — Leone Angeliki<br><br>
+            <b>Kako čitati prvi čin?</b><br>
+            Uz Ivanov pad s trećega kata razlikuj događaj od njegova tumačenja. Fabriczy govori o nesreći, a Leone u padu vidi obiteljski obrazac. Čiju sliku obitelji podupire svako tumačenje?<br><br>
             
             <b>Dramska funkcija:</b> <em>Ekspozicija + zaplet</em>. I. čin uvodi svu galeriju likova, postavlja glavnu temu (glembajevsko prokletstvo), i sija sjeme za II. čin (Ignjat čuje za Silberbrandta i barunicu).<br><br>
             
-            <b>🎯 Esejski signal:</b> I. čin je <strong>Leoneova retorička pobjeda</strong> — ali i njegova ironija. Pokušava razotkriti istinu o Glembajevima, ali <em>sam je Glembay</em>. Angelika (jedina u koju vjeruje) je <em>udovica brata koji se ubio</em> — dakle, žrtva istog prokletstva o kojem govori. Leone se distancira riječima, ali <em>emocionalno je uvučen</em>. Krleža kroz I. čin postavlja <strong>tragičnu ironiju</strong> koja će se razviti: što više Leone govori protiv Glembajeva, to je dublje njihov. Stilski, čin demonstrira <strong>Ibsenovu tehniku</strong>: polagano razotkrivanje prošlosti kroz dijalog, bez vanjske akcije — sve je psihološko.
+            <b>Za esej.</b> Usporedi dva prikaza iste obitelji. Puba želi zaštititi njezin ugled, a Leone osporava njegov način tumačenja kupnje šivaćeg stroja.
           </div>
         </div>
       </div>
@@ -1589,47 +1570,47 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
       <div class="scene-card" onclick="togScene(this)">
         <div class="scene-hdr">
           <div class="scene-num">II</div>
-          <div class="scene-ttl">II. čin — Leone vs. otac Ignjat · Smrt od infarkta</div>
+          <div class="scene-ttl">II. čin — Leone vs. otac Ignjat · Ignjatov pad</div>
           <div class="scene-arr">▶</div>
         </div>
         <div class="scene-body">
           <div class="scene-why">
-            <b>Radnja:</b> Kasnije tijekom noći. <strong>Ignjat Glembay</strong> (69, bankar, direktor Glembay Ltd.) je čuo Leonin šapat Silberbrandtu u I. činu — sada suočava sina. Počinje <strong>središnji sukob drame</strong>: otac vs. sin, generacija vs. generacija, materijalizam vs. umjetnost. Ignjat isprva brani barunicu Castelli (svoju drugu ženu, 45 god.) i cijelu obitelj. Leone <strong>ide do kraja</strong> — razotkriva barunicinu prošlost: <em>prije braka s Ignjatom bila je zabavljačica, „gospođa" samo po obliku; preljubnica sa Silberbrandtom; vjerojatno odgovorna za smrt Leonine sestre Alise</em> (koja se „ubila" u sumnjivim okolnostima). Leone čak implicira da je <em>barunica indirektno odgovorna za smrt njegove majke</em>. Opširne replike, krešendo napetosti. Dr. Altmann pokušava smiriti situaciju. Ali pukotina je probijena — Ignjat shvaća da je <strong>živio u laži</strong>. <em>Srce ne izdrži</em>: <strong>Ignjat doživi infarkt i umre</strong>. Prva smrt u drami. Obitelj je <em>bez glave</em>. Čin završava u šoku — barunica zaviri, bježi; Angelika zapazi; Leone stoji nad ocem. Drama se radikalno preokreće: od riječi prema krvi.<br><br>
+            <b>Radnja.</b> U gostinskoj sobi Ignjat traži objašnjenje onoga što je čuo na terasi. Razgovor skreće na obiteljske smrti i odnos prema barunici Castelli. Leone iznosi svoje sumnje i priznaje da je i sam bio u vezi s maćehom. Ignjat doziva ženu. Kad ona stigne, on jedva izgovara riječi i pada. Barunica traži led. Na početku sljedećeg čina doznajemo da je Ignjat umro.
             
             <b>🎯 Ključni trenuci II. čina:</b><br>
             <table style="width:100%;border-collapse:collapse;margin:8px 0;font-size:13px">
-              <tr style="background:var(--dim-br)"><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700;width:130px">Ignjat suočava</td><td style="padding:6px 10px;border:1px solid var(--bd)">Otac je čuo što je Leone šapnuo Silberbrandtu. Traži objašnjenje.</td></tr>
-              <tr><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700">Leone razotkriva</td><td style="padding:6px 10px;border:1px solid var(--bd)">Baruničina prošlost: bivša zabavljačica, preljubnica sa Silberbrandtom, sumnjiva u vezi Alisine smrti.</td></tr>
-              <tr style="background:var(--dim-br)"><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700">Obiteljske smrti</td><td style="padding:6px 10px;border:1px solid var(--bd)">Alisa (Leoneova sestra, „samoubojstvo"), majka, brat Ivan — sve u kontekstu glembajevskog prokletstva i baruničine manipulacije.</td></tr>
+              <tr style="background:var(--dim-br)"><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700;width:130px">Ignjat suočava</td><td style="padding:6px 10px;border:1px solid var(--bd)">Otac traži da Leone objasni što je rekao Silberbrandtu o baruničinim posjetima.</td></tr>
+              <tr><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700">Leone razotkriva</td><td style="padding:6px 10px;border:1px solid var(--bd)">Leone optužuje barunicu za nevjeru i govori ocu o vlastitom odnosu s njom.</td></tr>
+              <tr style="background:var(--dim-br)"><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700">Obiteljske smrti</td><td style="padding:6px 10px;border:1px solid var(--bd)">Alis se utopila u Kupi. Leone sumnja u prikaz njezine smrti kao nesreće. Za majčinu smrt Ignjat navodi nalaz o prevelikoj dozi veronala, a Leone se pita zašto ga je uzela.</td></tr>
               <tr><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700">Ignjat brani ženu</td><td style="padding:6px 10px;border:1px solid var(--bd)">Patrijarhalna reakcija — brani čast, ali istina je jača.</td></tr>
-              <tr style="background:var(--dim-br)"><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700">★ Vrhunac sukoba</td><td style="padding:6px 10px;border:1px solid var(--bd)">Krešendo replika. Leone argumentima razara očevu sliku svijeta. Ignjat pukne.</td></tr>
-              <tr><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700">★ Smrt Ignjata</td><td style="padding:6px 10px;border:1px solid var(--bd)"><strong>Infarkt.</strong> Prva smrt u drami. Glava obitelji je mrtva. Altmann prisutan, ali ne može pomoći.</td></tr>
+              <tr style="background:var(--dim-br)"><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700">★ Vrhunac sukoba</td><td style="padding:6px 10px;border:1px solid var(--bd)">Priznanjem vlastite veze s barunicom Leone dovodi u pitanje i vlastitu ulogu moralnoga suca.</td></tr>
+              <tr><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700">★ Ignjatov pad</td><td style="padding:6px 10px;border:1px solid var(--bd)">Nakon iscrpljujuće svađe otac pada pred barunicom. U sljedećem činu liječnik Altmann govori o prestanku rada srca.</td></tr>
             </table>
             
-            <b>Ključni likovi u II. činu:</b> Leone Glembay, <strong>Ignjat Glembay</strong> (glavni protivnik), dr. Altmann (pokušava smiriti), barunica Castelli (kratko prisutna), Angelika (nijemi svjedok).<br><br>
+            <b>Likovi u II. činu.</b> Nakon razgovora sa Silberbrandtom Leone se suočava s ocem Ignjatom. Na očev poziv dolazi kamerdiner, a zatim i barunica Castelli.<br><br>
             
             <b>Ključni motivi II. čina:</b><br>
             • <em>Razotkrivanje prošlosti</em> — Ibsenov ključni element (retroaktivna spoznaja)<br>
-            • <em>Baruničina dekadentska prošlost</em> — od zabavljačice do „barunice"<br>
+            • <em>Leoneove optužbe i priznanje</em> mijenjaju odnos oca i sina.<br>
             • <em>Preljub sa Silberbrandtom</em> — seksualna dimenzija propadanja klase<br>
-            • <em>Alisa i majka</em> — niz smrti kao glembajevski obrazac<br>
-            • <em>Srce koje pukne od istine</em> — Ignjat umire kad shvati da je živio u laži<br>
-            • <em>Altmann kao nemoćni liječnik</em> — medicina ne može spasiti kad istina ubija<br><br>
+            • <em>Alis i majka</em> — niz smrti kao glembajevski obrazac<br>
+            • <em>Ignjatova reakcija</em> — nakon Leoneova priznanja teško diše i hvata se za srce.<br>
+            • <em>Odjek u trećem činu</em> — Leone osjeća odgovornost za očevu smrt.<br><br>
             
             <b>Stil i tehnika II. čina:</b><br>
             • <strong>Komorna drama</strong> — Krleža sam naziva drugi čin „komornim" — minimum likova, maksimum napetosti<br>
             • <strong>Krešendo dijaloga</strong> — replike se skraćuju, tempo ubrzava<br>
             • <strong>Retroaktivno razotkrivanje</strong> — Ibsenova tehnika, prošlost izlazi na vidjelo<br>
             • <strong>Klasni registar</strong> — Ignjat govori kao patrijarh, Leone kao filozof<br>
-            • <strong>Psihosomatska metafora</strong> — tijelo ne može podnijeti istinu<br>
-            • <strong>Simbol srca</strong> — infarkt = simbolička smrt cijele klase<br><br>
+            • <strong>Govor i tijelo</strong> — Ignjat na kraju više ne uspijeva jasno govoriti.<br>
+            • <strong>Prekid prizora</strong> — pad na kraju drugoga čina i prizor uz odar u trećem odvajaju događaj od razgovora o njegovu uzroku.<br><br>
             
-            <b>📜 Krležina napomena:</b><br>
-            <em>„Drugi čin intenzivira konzekvence tako ocrtanih odnosa u obliku koji podsjeća na komornu dramu."</em> (Krležijana)<br><br>
+            <b>Za usporedbu s kritikom</b><br>
+            Prema <em>Krležijani</em>, sukob u drugom činu poprima obilježja komorne drame. Poveži suženje prostora s brojem likova u središnjem razgovoru.<br><br>
             
-            <b>Dramska funkcija:</b> <em>Kulminacija središnje obiteljske krize</em>. Leoneova riječ ubija oca — ne bukvalno, ali psihosomatski. Smrt Ignjata je <strong>prva „prava" smrt</strong> u drami — prethodne (Alisa, majka, Ivan) su ostavljene u pozadini. <em>Sad krv teče na sceni.</em><br><br>
+            <b>Dramska funkcija.</b> Usporedi završetak drugoga čina s početkom trećega. Leone osjeća odgovornost za očevu smrt. Njegov osjećaj krivnje razlikuj od liječnikova objašnjenja.
             
-            <b>🎯 Esejski signal:</b> II. čin je <strong>središnja dramska prekretnica</strong>. Leone je htio istinom osloboditi obitelj od laži — ali <em>istina ubija oca</em>. Ovdje se krije Krležina tragična dijalektika: <strong>nemoguće je izaći iz glembajevštine bez daljnjeg zla</strong>. Leoneovi argumenti nisu lažni (sve što govori je istina); ali način na koji to govori je <em>sam glembajevski — razoran, bez milosti</em>. Otac koji je branio hipokriziju umire od nje. Ironija: Leone je pobijedio retorički, ali gubi moralno. <strong>Infarkt kao metafora</strong>: austrougarski patrijarhat, bankarska fasada, cijela klasa — <em>srce ne izdrži kad istina izađe</em>. Stilski: II. čin je majstorski primjer Ibsenova utjecaja — <em>prošlost koja polagano razotkriva</em>, bez vanjske akcije, sve psihološki, ubojito.
+            <b>Za esej.</b> Objasni kako Leone od optužbe protiv maćehe dolazi do vlastitog priznanja. Pokaži kako se time mijenja čitateljeva procjena njegove moralne nadmoći.
           </div>
         </div>
       </div>
@@ -1638,51 +1619,51 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
       <div class="scene-card" onclick="togScene(this)">
         <div class="scene-hdr">
           <div class="scene-num">III</div>
-          <div class="scene-ttl">III. čin — Leone vs. barunica Castelli-Beatrice · Ubojstvo škarama</div>
+          <div class="scene-ttl">III. čin — Sukob Leonea i barunice Castelli</div>
           <div class="scene-arr">▶</div>
         </div>
         <div class="scene-body">
           <div class="scene-why">
-            <b>Radnja:</b> Još kasnija noć, svitanje se bliži. <strong>Ignjat mrtav</strong>, njegovo tijelo u „mrtvačkoj sobi". <strong>Barunica Castelli-Glembay</strong> (45, Ignjatova udovica, sada „Beatrice") ostaje s Leonom. Posljednji veliki sukob. Radi se o <em>nasljedstvu</em>, moralu, cijeloj povijesti obitelji. Napetost raste. Barunica polako ludi — <strong>vikne da je ta kuća njezino vlasništvo</strong>, da Leone nema prava ostati, pita „što imaju od mrtvačke sobe raditi bordel", vrijeđa ga, traži da izađe. <strong>Leone uzima škare sa stola</strong>. Pokušava se suzdržati — Angelika želi zadržati Leonea. Ali barunica <em>nastavi</em>: cituje <em>Barboczyjevu legendu</em> natrag njemu: <strong>„Svi su Glembajevi ubojice i varalice!"</strong>. Barunica instinktivno poleti kroz vrata van — <strong>Leone krene za njom</strong>. Čuje se <em>lupanje vratima, razbijanje stakla, baruničini povici u pomoć</em>. Tišina. Kamerdiner ulijeće, uzima Altmannove rekvizite. <strong>Sluga objavi: „Gospon doktor zaklao je barunicu."</strong> Angelika stoji nepomično „kao lutka". Drama završava čuvenom rečenicom: <em>„Cvrkut ptica u vrtu."</em> Svanulo. Dinastija uništena.<br><br>
+            <b>Radnja:</b> Sviće. U modroj spavaćoj sobi bankara Glembaya pokojni Ignjat leži u postelji u alkovenu. <strong>Charlotte Castelli-Glembay</strong> optužuje pokojnika da ju je pokrao. Leone joj uzvraća, a Angelika pokušava smiriti barunicu. Barunica optužuje Leonea i Angeliku za nedolično ponašanje kraj pokojnika i poziva se na riječi stare Barboczyjeve o Glembajevima kao ubojicama i varalicama. Angelika pokušava zadržati Leonea. On je odgurne i uzme škare sa stola. Barunica istrči, a Leone nakon trenutka zastajanja potrči za njom. Izvan pozornice čuju se lupanje vratima, lom stakla i baruničini pozivi u pomoć. Nakon stanke ponovno se čuju glasovi i lupanje. Kamerdiner utrči, uzme Altmannove rekvizite sa stola, kaže da je doktor ubio barunicu i istrči. Angelika ostaje stajati nepomično. Posljednja didaskalija bilježi cvrkut ptica u vrtu.<br><br>
             
             <b>🎯 Ključni trenuci III. čina:</b><br>
             <table style="width:100%;border-collapse:collapse;margin:8px 0;font-size:13px">
-              <tr style="background:var(--dim-br)"><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700;width:130px">Nakon smrti Ignjata</td><td style="padding:6px 10px;border:1px solid var(--bd)">Leone i barunica same. Pitanje nasljedstva, moralne krivnje.</td></tr>
-              <tr><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700">Verbalni sukob</td><td style="padding:6px 10px;border:1px solid var(--bd)">Barunica i Leone se okršaju. Ona tvrdi da je kuća njezino vlasništvo; on govori da je sve što je imala ukrala od Glembaya.</td></tr>
-              <tr style="background:var(--dim-br)"><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700">Barunica ludi</td><td style="padding:6px 10px;border:1px solid var(--bd)">Gubitak kontrole — vrijeđanje, histerija, „neka izvole u Stundenhotel"</td></tr>
-              <tr><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700">★ Škare</td><td style="padding:6px 10px;border:1px solid var(--bd)"><strong>Leone uzima škare sa stola.</strong> Angelika pokušava zadržati. Barunica izgovara Barboczyjevu legendu natrag.</td></tr>
-              <tr style="background:var(--dim-br)"><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700">★ Ubojstvo</td><td style="padding:6px 10px;border:1px solid var(--bd)">Barunica bježi. <strong>Leone krene za njom.</strong> Off-stage: lupanje, staklo, vikanje. Potom tišina.</td></tr>
-              <tr><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700">Potvrda</td><td style="padding:6px 10px;border:1px solid var(--bd)">Sluga objavi: „Gospon doktor zaklao je barunicu." Angelika nepomična kao lutka.</td></tr>
-              <tr style="background:var(--dim-br)"><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700">★ Zadnja rečenica</td><td style="padding:6px 10px;border:1px solid var(--bd)"><strong>„Cvrkut ptica u vrtu."</strong> Svanulo. Priroda ravnodušna prema tragediji.</td></tr>
+              <tr style="background:var(--dim-br)"><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700;width:130px">Prostor i vrijeme</td><td style="padding:6px 10px;border:1px solid var(--bd)">Ignjatovo tijelo leži u njegovoj spavaćoj sobi u svitanje. Završni se sukob odvija u toj sobi.</td></tr>
+              <tr><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700">Novac i optužbe</td><td style="padding:6px 10px;border:1px solid var(--bd)">Barunica tvrdi da joj je Ignjat uzeo novac. Leone joj uzvraća da je Ignjat uzeo natrag ono što mu je ona godinama krala.</td></tr>
+              <tr style="background:var(--dim-br)"><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700">Barboczyjeva legenda</td><td style="padding:6px 10px;border:1px solid var(--bd)">Angelika pokušava smiriti Charlotte. Barunica vrijeđa Angeliku i Leonea te se na njemačkom poziva na riječi stare Barboczyjeve.</td></tr>
+              <tr><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700">Škare</td><td style="padding:6px 10px;border:1px solid var(--bd)">Angelika pokuša zadržati Leonea, no on je odgurne i uzme škare sa stola.</td></tr>
+              <tr style="background:var(--dim-br)"><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700">Potjera i zvukovi</td><td style="padding:6px 10px;border:1px solid var(--bd)">Barunica istrči, a Leone krene za njom. Čuju se lupanje vratima, lom stakla i pozivi u pomoć. Nakon stanke ponovno se čuju glasovi i graja.</td></tr>
+              <tr><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700">Posljednja replika</td><td style="padding:6px 10px;border:1px solid var(--bd)">Kamerdiner utrči po Altmannove rekvizite, objavi da je doktor ubio barunicu i istrči.</td></tr>
+              <tr style="background:var(--dim-br)"><td style="padding:6px 10px;border:1px solid var(--bd);font-weight:700">Završna didaskalija</td><td style="padding:6px 10px;border:1px solid var(--bd)">Angelika ostaje stajati nepomično. Čuje se cvrkut ptica u vrtu, a zatim pada zastor.</td></tr>
             </table>
             
-            <b>Ključni likovi u III. činu:</b> <strong>Leone Glembay</strong> (ubojica), <strong>barunica Castelli-Beatrice</strong> (žrtva), Angelika (nijemi svjedok), kamerdiner/sluga (izvještava o smrti off-stage).<br><br>
+            <b>Sudionici završnoga prizora:</b> Leone, barunica Castelli i Angelika govore tijekom sukoba. Pokojni Ignjat leži u sobi. Nakon što Leone i barunica istrče, nakratko ulazi kamerdiner. U tekstu je njegova replika označena kao govor Sluge.<br><br>
             
             <b>Ključni motivi III. čina:</b><br>
-            • <em>Škare kao oružje</em> — svakodnevni predmet postaje smrtonosan (paralela s britvom iz Prijana Lovre)<br>
-            • <em>Off-stage ubojstvo</em> — klasična grčka tehnika, nasilje iza scene<br>
-            • <em>Angelika „kao lutka"</em> — paraliza svjedoka, nemogućnost intervencije<br>
-            • <em>„Cvrkut ptica u vrtu"</em> — priroda neosjetljiva; ironični kontrast<br>
-            • <em>Barboczyjeva legenda potvrđena</em> — Leone postaje ono što je osuđivao<br>
-            • <em>Bordel vs. mrtvačka soba</em> — baruničina opscena usporedba<br>
-            • <em>Nasljedstvo</em> — motivacija sukoba; „sve što je ona krala od Glembaya"<br><br>
+            • <em>Škare</em> — svakodnevni predmet koji Leone uzima prije potjere i koji upućuje na način ubojstva<br>
+            • <em>Ubojstvo izvan pozornice</em> — gledatelji ga zaključuju iz zvukova i slugine replike<br>
+            • <em>Angelikina nepomičnost</em> — završna scenska slika nakon neuspjela pokušaja da zaustavi Leonea<br>
+            • <em>Cvrkut ptica u vrtu</em> — zvuk svitanja koji se može čitati kao kontrast tragediji<br>
+            • <em>Povratak Barboczyjeve legende</em> — Leone svojim postupkom ponavlja nasilje koje je osuđivao<br>
+            • <em>Soba pokojnika i Stundenhotel</em> — barunica tim kontrastom vrijeđa i Leonea i Angeliku<br>
+            • <em>Novac</em> — barunica optužuje pokojnika za krađu, a Leone preokreće optužbu<br><br>
             
             <b>Stil i tehnika III. čina:</b><br>
-            • <strong>Krešendo</strong> — najkraći, najintenzivniji čin<br>
-            • <strong>Off-stage nasilje</strong> — Krleža ne prikazuje ubojstvo eksplicitno, samo zvukove (grčka tehnika)<br>
-            • <strong>Ironični finale</strong> — „Cvrkut ptica" kao kontrapunkt tragediji<br>
-            • <strong>Simbol škara</strong> — domaći predmet postaje ubojit (paralelno s britvom u Prijanu Lovri)<br>
-            • <strong>Angelika kao tableaux vivant</strong> — zaustavljen kadar, simbolički završetak<br>
-            • <strong>Cirkularna struktura</strong> — Barboczyjeva legenda iz I. čina se potvrđuje u III. činu<br><br>
+            • <strong>Krešendo</strong> — uvrede prelaze u potjeru, a zvukovi izvan pozornice pojačavaju napetost<br>
+            • <strong>Scenski prikaz ubojstva</strong> — publika čuje potjeru i baruničino zapomaganje, a ishod saznaje od sluge<br>
+            • <strong>Zvučni kontrast</strong> — nakon ljudskih glasova i graje ostaje cvrkut ptica<br>
+            • <strong>Predmet na pozornici</strong> — škare na stolu postaju prijetnja kad ih Leone uzme<br>
+            • <strong>Završna scenska slika</strong> — Angelikina nepomičnost nasuprot užurbanom kretanju likova<br>
+            • <strong>Povratak motiva iz I. čina</strong> — barunica ponovno priziva Barboczyjevu legendu<br><br>
             
-            <b>📜 Reprezentativan dijalog:</b><br>
-            <em>Barunica: „Dobro je rekla stara Barboczyjeva — svi su Glembajevi ubojice i varalice!"</em><br>
-            <em>(Leone uzima škare sa stola. Angelika želi zadržati Leonea. Barunica instinktivno poleti kroz vrata van. Leone se ukoči na tren, a onda krene za njom.)</em><br><br>
+            <b>Razlika između replike i didaskalije</b><br>
+            <em>Repliku izgovara lik.</em> Barunica se poziva na Barboczyjevu, a sluga na kraju izvijesti o ubojstvu.<br>
+            <em>Didaskalija upućuje na scensko zbivanje.</em> Završne upute određuju kako Angelika stoji i što se čuje iz vrta.<br><br>
             
-            <b>Dramska funkcija:</b> <em>Kulminacija i rasplet</em> — drama se zatvara potvrđivanjem onoga što je I. čin postavio. Barboczyjeva legenda, koja je u I. činu djelovala kao „priča stare žene", u III. činu <strong>postaje proročanstvo</strong>.<br><br>
+            <b>Dramska funkcija</b><br> U raspletu se vraća Barboczyjeva legenda iz I. čina. Leoneovo nasilje daje novo značenje njegovim ranijim osudama obitelji.<br><br>
             
-            <b>🎯 Esejski signal:</b> III. čin je <strong>tragična potvrda glembajevštine</strong>. Leone, koji je I. čin upotrijebio za razotkrivanje, II. za argumentaciju, <em>III. za ubojstvo</em>. <strong>Borba protiv „Glembaya u sebi" završava porazom.</strong> Baruničino posljednje citiranje Barboczyjeve legende je <em>šamar u lice</em> — ona, žena koju on prezire, ima pravo: <em>svi ste ubojice i varalice</em>. Leoneovo ubojstvo pretvara metaforu u činjenicu. <br><br>
-            Zavrsna rečenica <strong>„Cvrkut ptica u vrtu"</strong> je <em>remek-djelo ironije</em>. Priroda ne zna za čovječje tragedije — svanulo je, ptice pjevaju, život teče dalje. Ali u palači Glembay leže dva tijela — patricijska dinastija je mrtva. <em>Priroda vječna, klasa propala.</em> Krleža time postavlja <strong>metafizičku ravnodušnost</strong> kao finalni komentar: <em>svi naši sukobi i tragedije su epizoda u većem poretku koji ih ne zna</em>. Stilski: Krleža koristi <strong>grčku tehniku off-stage nasilja</strong> (kao Euripid) — pojačava težinu, briše spektakl. Škare kao oružje — svakodnevni kućanski predmet — simbolički pokazuje da je <em>zlo unutar kuće</em>, ne vanjsko.
+            <b>Za esej</b><br> Usporedi Leoneove osude obiteljskog nasilja s njegovim postupanjem prema barunici. Pokaži kako se vraća obiteljskom obrascu od kojega se pokušavao odvojiti.<br><br>
+            Cvrkut je najavljen pri opisu svitanja na početku III. čina i postupno jača. U završnici može djelovati kao kontrast ubojstvu i Angelikinoj nepomičnosti. U analizi poveži zvuk koji se čuje u vrtu s prizorom koji publika vidi u sobi.
           </div>
         </div>
       </div>
@@ -1699,13 +1680,13 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
           <tr><td><strong>Psihološki dijalog</strong></td><td>Leoneove filozofske replike s Angelikom (Kant, Euler); sukob s ocem u II. činu</td><td>Karakterizacija kroz razgovor; Ibsenova tehnika</td></tr>
           <tr><td><strong>Opširna replika</strong></td><td>Leoneove optužbe u II. činu su prave eseje — po više stranica</td><td>Esejizacija drame; Krležin prepoznatljiv stil</td></tr>
           <tr><td><strong>Simbol</strong></td><td>Portreti Glembajevih (prokletstvo), škare (oružje), noć (moralni mrak), zlatar (grijeh izvora)</td><td>Simbolistička dimenzija; vizualni/tematski ključevi</td></tr>
-          <tr><td><strong>Ironija</strong></td><td>Leoneove replike s Fabriczyjem, Silberbrandtom; „Cvrkut ptica" na kraju</td><td>Razotkrivanje hipokrizije; finalni distantni komentar</td></tr>
+          <tr><td><strong>Ironija i kontrast</strong></td><td>Leoneove ironične replike s Fabriczyjem i Silberbrandtom. Cvrkut ptica iz završne didaskalije može djelovati kao kontrast tragediji.</td><td>Razotkrivanje licemjerja i kontrast na kraju drame.</td></tr>
           <tr><td><strong>Kontrast</strong></td><td>Privid ↔ istina; umjetnost (Leone) ↔ materijalizam (Ignjat); razum ↔ instinkt</td><td>Struktura tematskih sukoba drame</td></tr>
-          <tr><td><strong>Retroaktivno razotkrivanje</strong></td><td>Prošlost barunice Castelli polako izlazi na vidjelo (zabavljačica, preljub, smrti)</td><td>Ibsenova tehnika; dramska napetost raste kroz spoznaju</td></tr>
-          <tr><td><strong>Off-stage nasilje</strong></td><td>Ubojstvo barunice — samo zvukovi (lupanje, staklo, vikanje)</td><td>Grčka tehnika; pojačava težinu, uklanja spektakl</td></tr>
+          <tr><td><strong>Retroaktivno razotkrivanje</strong></td><td>Sukob oca i sina otkriva i Leoneov odnos s barunicom</td><td>Razgovor postupno otkriva prošle događaje. Svako novo otkriće mijenja našu procjenu likova.</td></tr>
+          <tr><td><strong>Off-stage nasilje</strong></td><td>Ubojstvo barunice — čuju se udarci i povici, a sluga javlja što se dogodilo</td><td>Grčka tehnika; pojačava težinu, uklanja spektakl</td></tr>
           <tr><td><strong>Dvojezičnost</strong></td><td>Likovi spontano prelaze u njemački; „Stundenhotel", „Ltd.", frazeologija</td><td>Autentičnost zagrebačke buržoazije pred 1. svj. rat</td></tr>
           <tr><td><strong>Opširne didaskalije</strong></td><td>Krleža minuciozno opisuje kostime, mimiku, scenografiju, svjetlo</td><td>Romansijerska razrada drame; vizualna gustoća</td></tr>
-          <tr><td><strong>Metafora</strong></td><td>„Borim se protiv Glembaya u sebi"; „dekorativni pano civilizacije u agoniji"</td><td>Krležina samointerpretacija uklopljena u tekst</td></tr>
+          <tr><td><strong>Metafora</strong></td><td>Borba s Glembajem u sebi</td><td>Leone govori o otporu vlastitome obiteljskom nasljeđu.</td></tr>
           <tr><td><strong>Aluzija</strong></td><td>Kant, Euler, logika, Barboczyjeva (fiktivna legenda)</td><td>Intelektualni kontekst; pseudo-mitska dimenzija</td></tr>
         </tbody>
       </table>
@@ -1716,7 +1697,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
 
     <div class="sc">
       <div class="sc-name">📖 1. Konkretna razina — drama o obitelji</div>
-      <div class="sc-desc">Jedna noć 1913., palača Glembay, 3 čina, 3 sukoba (Leone-društvo, Leone-otac, Leone-barunica), 2 smrti (Ignjat od infarkta, barunica od škara). <strong>Realistička razrada s klasičnim jedinstvima.</strong></div>
+      <div class="sc-desc">Jedna noć 1913., palača Glembay, 3 čina, 3 sukoba (Leone-društvo, Leone-otac, Leone-barunica), 2 smrti (Ignjat nakon svađe, barunica od škara). <strong>Realistička razrada s klasičnim jedinstvima.</strong></div>
     </div>
     <div class="sc">
       <div class="sc-name">🏛 2. Socijalna razina — propast hrv. patricijske buržoazije</div>
@@ -1730,7 +1711,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
     <div class="box-key">
       <div class="box-key-lbl">🎯 Taktika za ispitni ulomak Glembajevih</div>
       <div class="box-key-txt">
-        <strong>Korak 1:</strong> Identificiraj <em>iz kojeg je čina</em> ulomak. Ključne riječi: <em>I. čin</em> (salon, portreti, Angelika, Fabriczy, Silberbrandt, Barboczyjeva legenda, Rupert-Canjeg), <em>II. čin</em> (otac Ignjat, baruničina prošlost, Alisa, infarkt), <em>III. čin</em> (škare, „Stundenhotel", Angelika kao lutka, „Cvrkut ptica").<br>
+        <strong>Korak 1:</strong> Identificiraj <em>iz kojeg je čina</em> ulomak. Ključne riječi: <em>I. čin</em> (salon, portreti, Angelika, Fabriczy, Silberbrandt, Barboczyjeva legenda, Rupert-Canjeg), <em>II. čin</em> (otac Ignjat, baruničina prošlost, Alis, slom), <em>III. čin</em> (škare, „Stundenhotel", Angelika kao lutka, „Cvrkut ptica").<br>
         <strong>Korak 2:</strong> Prepoznaj <em>tehniku</em> — psihološki dijalog, opširne didaskalije, simbolika portreta/škara, dvojezičnost, retroaktivno razotkrivanje, off-stage nasilje.<br>
         <strong>Korak 3:</strong> Identificiraj <em>stilska sredstva</em> — kontrast (privid/istina), ironija, metafora („Glembay u sebi"), simbol, aluzija (Kant, Barboczyjeva).<br>
         <strong>Korak 4:</strong> Vezi s <em>Ibsenom</em> (retroaktivnost), <em>klasičnim jedinstvima</em>, <em>ekspresionizmom</em> (intenzivnost).<br>
@@ -1774,7 +1755,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
 
   <div class="layer" id="l2" role="tabpanel" tabindex="0">
     <div class="tags">
-      <span class="pill p-go">★ ispitno djelo 2026</span>
+      <span class="pill p-go">djelo za čitanje</span>
       <span class="pill p-br">Školski esej</span>
       <span class="pill p-te">3 razine čitanja</span>
       <span class="pill p-pa">Scanner ulomka</span>
@@ -1785,9 +1766,9 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
     <div class="box-warn" style="margin-bottom:20px;display:flex;gap:14px;align-items:flex-start">
       <div class="bw-ico">★</div>
       <div class="bw-body">
-        <div class="bw-title">Gospoda Glembajevi — ispitno djelo za maturu 2026.</div>
+        <div class="bw-title">Gospoda Glembajevi — djelo za čitanje.</div>
         <div class="bw-txt">
-          <strong>Ovo djelo je na popisu 21 djela za školski esej.</strong> Znači: može doći kao (1) <strong>tema školskog eseja</strong> u III. cjelini (Pisanje školskog eseja), (2) ulomak za analizu u I. cjelini, (3) pitanja o likovima/strukturi/temama u II. cjelini. <br><br>
+          <strong>Gospoda Glembajevi su na popisu za čitanje, izvan godišnjeg izbora za esej 2026./2027.</strong> Ovdje uvježbaj argumentaciju na primjeru drame.<br><br>
           Ovaj Tab daje ti: <strong>(1) 5 gotovih teza za esej</strong>, (2) struktura eseja + model eseja, (3) Scanner ulomka, (4) 3 razine čitanja, (5) Strategija ulomka, (6) 20 Q&A, (7) Komparacije, (8) 5 grešaka, (9) Checklist.
         </div>
       </div>
@@ -1809,7 +1790,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
     <div class="alat-pane on" id="at0">
       <div class="alat-card">
         <h4>📝 Školski esej o Glembajevima — kompletna priprema</h4>
-        <p>Glembajevi su <strong>ispitno djelo 2026</strong>. U ovom alatu imaš: <em>5 gotovih teza</em>, <em>strukturu školskog eseja</em>, i <em>model eseja</em> kao referencu.</p>
+        <p>Glembajevi su <strong>djelo za čitanje</strong>. U ovom alatu imaš: <em>5 gotovih teza</em>, <em>strukturu školskog eseja</em>, i <em>model eseja</em> kao referencu.</p>
       </div>
 
       <!-- 5 GOTOVIH TEZA -->
@@ -1819,8 +1800,8 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
         <div class="sc-name">🎯 TEZA 1 — Propast klase u agoniji</div>
         <div class="sc-desc">
           <strong>Formulacija:</strong> „Krleža kroz obitelj Glembay secira propast hrv. patricijske buržoazije pred 1. svj. rat — bogatstvo stečeno na zločinu (Barboczyjeva legenda), brakovi iz računa, preljube i ubojstva čine obiteljski obrazac koji se u jednoj noći 1913. realizira kao kolektivna sudbina."<br><br>
-          <strong>Ključni argumenti:</strong> Barboczyjeva legenda (izvor zločina), tri smrti u jednoj noći (Ignjat, barunica, simbolički obitelj), slučaj Rupert-Canjeg (eksploatacija radnika), austrougarska fasada (dvojezičnost).<br><br>
-          <strong>Krležina vlastita fraza:</strong> „Dekorativni pano naslikan po motivu građanske civilizacije u agoniji."
+          <strong>Ključni argumenti:</strong> Barboczyjeva legenda (izvor zločina), dvije smrti u jednoj noći i simbolički slom obitelji, slučaj Rupert-Canjeg (eksploatacija radnika), austrougarska fasada (dvojezičnost).<br><br>
+          <strong>Za razradu.</strong> Usporedi sliku obitelji na portretima s načinom na koji Puba pokušava obraniti njezin ugled u novinama.
         </div>
       </div>
 
@@ -1828,7 +1809,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
         <div class="sc-name">🎯 TEZA 2 — Borba protiv vlastitog nasljedstva (Leone)</div>
         <div class="sc-desc">
           <strong>Formulacija:</strong> „Leoneova središnja tragedija nije propast obitelji nego njegova spoznaja da ne može pobjeći od vlastite biologije — započevši dramu kao vanjski kritičar Glembajevih (I. čin), postaje optužitelj koji ubija riječju (II. čin), završava kao ubojica u činu (III. čin), čime potvrđuje Barboczyjevu legendu: krv pobjeđuje volju."<br><br>
-          <strong>Ključni argumenti:</strong> Leoneova izjava „borim se protiv Glembaya u sebi" (I. čin), tri koraka pada, ironija — što više odriče glembajevštinu, to je više ima.<br><br>
+          <strong>Ključni argumenti.</strong> Leone u trećem činu priznaje da u obitelji prepoznaje vlastite osobine. Usporedi to priznanje s njegovim postupkom u završnome prizoru.
           <strong>Filozofska dimenzija:</strong> Pitanje slobode vs. determinizma (Ibsen, Freud, Sartre).
         </div>
       </div>
@@ -1837,7 +1818,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
         <div class="sc-name">🎯 TEZA 3 — Privid i istina kao tematska osa</div>
         <div class="sc-desc">
           <strong>Formulacija:</strong> „Dramu strukturira opozicija privida (bogatstvo, ljepota, moć, čast) i istine (laž, krađa, ubojstvo, preljub) — svaki čin razotkriva novi sloj fasade, a Krležin postupak je ibsenovski: polagano retroaktivno otkrivanje prošlosti kroz dijalog, bez vanjske akcije, sve psihološki."<br><br>
-          <strong>Ključni argumenti:</strong> Portreti Glembajevih kao dvostruki simbol (slavni + prokleti), baruničina tajna (zabavljačica → barunica), slučaj Rupert-Canjeg, sveopće razotkrivanje u II. činu.<br><br>
+          <strong>Ključni argumenti:</strong> Portreti Glembajevih kao dvostruki simbol (slavni + prokleti), Leoneovo priznanje o vezi s barunicom, slučaj Rupert-Canjeg, sveopće razotkrivanje u II. činu.<br><br>
           <strong>Tehnički vrh:</strong> Krležina ekspresionistička intenzivnost replika + klasična ibsenovska struktura.
         </div>
       </div>
@@ -1854,7 +1835,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
       <div class="sc" style="border-left:3px solid var(--gold)">
         <div class="sc-name">🎯 TEZA 5 — Sukob umjetnosti i materijalizma</div>
         <div class="sc-desc">
-          <strong>Formulacija:</strong> „Središnji međugeneracijski sukob oca Ignjata (bankar, direktor Glembay Ltd.) i sina Leonea (slikar, doktor filozofije) nije samo obiteljski — on predstavlja sukob svjetonazora: <em>materijalističkog poimanja svijeta</em> (novac, ugled, klasa) i <em>umjetničkog poimanja svijeta</em> (istina, kritika, estetska refleksija), a Ignjatova smrt od infarkta u II. činu je simbolički završetak bankarskog principa pred spoznajom istine."<br><br>
+          <strong>Formulacija:</strong> „Središnji međugeneracijski sukob oca Ignjata (bankar, direktor Glembay Ltd.) i sina Leonea (slikar, doktor filozofije) nije samo obiteljski — on predstavlja sukob svjetonazora: <em>materijalističkog poimanja svijeta</em> (novac, ugled, klasa) i <em>umjetničkog poimanja svijeta</em> (istina, kritika, estetska refleksija), a Ignjatova smrt je simbolički završetak bankarskog principa pred spoznajom istine."<br><br>
           <strong>Ključni argumenti:</strong> Leoneova biografija (11 godina u Europi, slikar), Ignjatov identitet kroz banku, sukob u II. činu kao esejski dijalog.
         </div>
       </div>
@@ -1907,11 +1888,11 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
         <div class="box-key-txt" style="line-height:1.7">
           <strong>UVOD.</strong> Miroslav Krleža (1893.–1981.), najznačajniji hrv. književnik 20. st., 1928. objavljuje dramu <em>Gospoda Glembajevi</em>, praizvedenu u zagrebačkom HNK 14. veljače 1929. „Drama u tri čina iz života jedne agramerske patricijske obitelji" smješta radnju u jednu ljetnu noć 1913., u palači bankarske obitelji Glembay, uz klasično jedinstvo mjesta, vremena i radnje. Ovaj esej nastoji pokazati kako <strong>Leoneova središnja tragedija nije propast obitelji, nego nemogućnost pobjeđivanja vlastitog biološko-društvenog nasljedstva</strong> — teza koju Krleža gradi kroz tri čina progresivnog pada glavnog lika.<br><br>
           
-          <strong>RAZRADA.</strong> U prvom činu Leone se vraća u obiteljsku palaču nakon 11 godina boravka u Europi. Kao slikar i doktor filozofije pokušava se distancirati od Glembajevih — u razgovoru s Angelikom izjavljuje: <em>„Od prvog dana, kad sam počeo razmišljati, ne radim drugo nego se borim protiv Glembaya u sebi."</em> Njegovo retoričko razotkrivanje Barboczyjeve legende (svi Glembajevi su prokleti ubojice i varalice) djeluje kao vanjska kritika. Međutim, sama njegova zaljubljenost u Angeliku — udovicu brata Ivana koji se ubio — već ga upliće u obiteljsko prokletstvo.<br><br>
+          <strong>RAZRADA.</strong> U prvom činu Leone uz obiteljske portrete osporava sliku o uzornim precima. Ondje gdje Fabriczy vidi nesreću, Leone prepoznaje obrazac nasilja. Već način na koji tumači tuđe živote pokazuje koliko se teško odvaja od obiteljske prošlosti.
           
-          Drugi čin prikazuje radikalnu eskalaciju. Leone napušta poziciju vanjskog kritičara i postaje <em>aktivni optužitelj</em> — razotkriva ocu Ignjatu dekadentnu prošlost barunice Castelli (bivša zabavljačica, preljubnica sa Silberbrandtom, indirektno odgovorna za smrt sestre Alise). <strong>Istina ubija oca</strong>: Ignjat doživi infarkt i umre. Leone je pobijedio argumentima, ali izgubio moralno — njegova razorna retorika već nosi glembajevsku nemilosrdnost.<br><br>
+          U drugom činu Leone traži da otac prihvati njegovu verziju obiteljskih događaja. Dok pokušava dokazati baruničinu nevjeru, mora otkriti i vlastitu vezu s njom. To priznanje narušava položaj nepristranoga suca koji je zauzimao na početku drame.
           
-          Treći čin zatvara progresiju. Nakon očeve smrti Leone ostaje sam s barunicom, koja mu citira Barboczyjevu legendu natrag: <em>„Svi Glembajevi su ubojice i varalice!"</em> Leone uzima škare i ubije je (off-stage). Finalna rečenica <em>„Cvrkut ptica u vrtu"</em> donosi metafizičku ravnodušnost prirode prema tragediji. <strong>Borba protiv Glembaya u sebi završava porazom</strong>: Leone postaje upravo ono što je osuđivao.<br><br>
+          U III. činu, pred Angelikom i kraj postelje pokojnog Ignjata, barunica priziva Barboczyjevu legendu. Angelika pokušava zadržati Leonea. On je odgurne, uzme škare i potrči za barunicom. O ubojstvu koje se dogodi izvan pozornice izvijesti sluga. U završnoj didaskaliji cvrkut u vrtu može pojačati kontrast tragediji. <strong>Borba protiv Glembaya u sebi završava porazom</strong> jer Leone ponavlja obiteljsko nasilje koje je osuđivao.<br><br>
           
           <strong>ZAKLJUČAK.</strong> Glembajevi tako nisu samo drama o propasti jedne obitelji, nego duboka filozofska rasprava o <em>granicama individualne slobode pred kolektivnim nasljedstvom</em>. Krleža, spajajući klasičnu dramsku formu (Aristotelova jedinstva, Ibsenova retroaktivnost) s modernom psihološkom analizom, stvara djelo koje razotkriva osnovno pitanje modernog doba: može li svjesni pojedinac pobjeći od svoje biologije, klase, kulture? Leoneov tragični odgovor — „ne" — čini Glembajeve univerzalnom tragedijom koja nadilazi hrv. buržoaziju pred 1. svj. rat i dotiče svako doba koje se bori sa svojim nasljeđem. (~395 riječi)
         </div>
@@ -1928,8 +1909,8 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
     <!-- AT1: Scanner ulomka -->
     <div class="alat-pane" id="at1">
       <div class="alat-card">
-        <h4>🔍 Scanner ulomka — AI analiza dijela iz Glembajevih</h4>
-        <p>Zalijepi ulomak iz drame koji moraš analizirati. Scanner će identificirati: <em>čin</em> (I/II/III), <em>likove</em>, <em>stilska sredstva</em>, <em>tehniku</em>, i dati <em>esejsku preporuku</em>.</p>
+        <h4>🔍 Analiza ulomka prema ključnim riječima</h4>
+        <p>Unesi ulomak iz drame. Alat prema imenima i motivima predlaže likove, čin i teme za analizu. Provjeri prijedlog prema govorniku, didaskalijama i događajima u prizoru.</p>
       </div>
 
       <textarea id="scanner-in" oninput="scannerCount()" placeholder="Zalijepi ulomak iz Glembajevih ovdje..." style="width:100%;min-height:150px;padding:12px;background:var(--sur);border:1px solid var(--bdm);border-radius:var(--r2);color:var(--txt);font-family:var(--serif);font-size:14px;resize:vertical"></textarea>
@@ -1955,7 +1936,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
       <div class="sc" style="border-left:3px solid var(--blue-l)">
         <div class="sc-name">📖 1. KONKRETNA razina — drama o obitelji</div>
         <div class="sc-desc">
-          <strong>Što je:</strong> Doslovna razina — priča o noći 1913. u palači Glembay. 3 čina, 3 sukoba, 2 smrti (Ignjat infarkt, barunica škare).<br><br>
+          <strong>Što je:</strong> Doslovna razina — priča o noći 1913. u palači Glembay. 3 čina, 3 sukoba, 2 smrti (Ignjat nakon sukoba sa sinom, barunica od Leoneovih škara).<br><br>
           <strong>Kada koristiti:</strong> Pitanja o radnji, likovima, mjestima, događajima.<br><br>
           <strong>Ključni elementi:</strong> Leone, Ignjat, Charlotte, Angelika, Fabriczy, Silberbrandt, Barboczyjeva legenda, slučaj Rupert-Canjeg, škare.<br><br>
           <strong>Struktura:</strong> I. čin = salon s portretima; II. čin = sukob s ocem; III. čin = ubojstvo barunice.
@@ -1968,7 +1949,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
           <strong>Što je:</strong> Društveno-kritička razina. Glembajevi su simbol agramerske aristokracije stečene na zločinu. Pred 1. svj. rat cijela klasa je trula.<br><br>
           <strong>Kada koristiti:</strong> Pitanja o modernoj, Krležinoj ideologiji, austrougarskom kontekstu, klasnoj kritici.<br><br>
           <strong>Ključ:</strong> Bogatstvo stečeno na zločinu (Barboczyjeva legenda), eksploatacija radnika (Rupert-Canjeg), dvojezičnost (austrougarska fasada).<br><br>
-          <strong>Krležina teza:</strong> „Dekorativni pano naslikan po motivu građanske civilizacije u agoniji."
+          <strong>Za razradu.</strong> Što podatak o kupnji šivaćeg stroja znači Pubi, a što Leoneu?
         </div>
       </div>
 
@@ -1977,7 +1958,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
         <div class="sc-desc">
           <strong>Što je:</strong> Općeljudska razina. Leoneova drama: može li svjesni pojedinac pobjeći od biološko-društvenog nasljedstva? Tragični odgovor: ne.<br><br>
           <strong>Kada koristiti:</strong> Interpretacijska pitanja, komparacije s Ibsenom, filozofska dimenzija.<br><br>
-          <strong>Ključ:</strong> „Borim se protiv Glembaya u sebi" → Leone postaje Glembay (ubojica). Krv pobjeđuje volju.<br><br>
+          <strong>Ključ.</strong> Leone u trećem činu prepoznaje vlastitu sličnost s obitelji. Objasni kako njegov završni čin produbljuje taj sukob.
           <strong>Paralele:</strong> Ibsenovi <em>Duhovi</em>, Freudov Über-Ich, sartreovska „loša vjera", Camusjevo pitanje apsurda.
         </div>
       </div>
@@ -2005,8 +1986,8 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
               <td>Iz kojeg je čina?</td>
               <td>
                 <em>I. čin</em>: salon, portreti, Angelika, Fabriczy, Silberbrandt, Barboczy, Rupert-Canjeg, Kant<br>
-                <em>II. čin</em>: otac Ignjat, baruničina prošlost, Alisa, infarkt, sukob oca i sina<br>
-                <em>III. čin</em>: škare, „Stundenhotel", Angelika kao lutka, Cvrkut ptica
+                <em>II. čin</em>: otac Ignjat, baruničina prošlost, Alis, slom, sukob oca i sina<br>
+                <em>III. čin</em> — Ignjatova spavaća soba, škare, slugina vijest o ubojstvu i cvrkut ptica u završnoj didaskaliji.
               </td>
             </tr>
             <tr>
@@ -2061,17 +2042,17 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
             <tr><td>Mjesto radnje?</td><td>Palača bankarske obitelji Glembay u Zagrebu</td></tr>
             <tr><td>Klasična jedinstva?</td><td>DA — jedinstvo mjesta, vremena, radnje</td></tr>
             <tr><td>Glavni lik?</td><td>Leone Glembay (38, slikar, dr. filozofije)</td></tr>
-            <tr><td>Tko umire u II. činu?</td><td>Ignjat Glembay (infarkt) — otac Leonea</td></tr>
+            <tr><td>Što se događa s Ignjatom na prijelazu u III. čin?</td><td>Na kraju II. čina pada, a na početku III. čina leži mrtav.</td></tr>
             <tr><td>Tko umire u III. činu?</td><td>Barunica Charlotte Castelli-Glembay — Leone je ubije škarama</td></tr>
             <tr><td>Tko je Angelika?</td><td>Sestra Angelika Glembay, dominikanka, udovica brata Ivana (Leoneova platonska ljubav)</td></tr>
             <tr><td>Što je Glembajevski ciklus?</td><td>3 drame (Glembajevi, U agoniji, Leda) + 11 novela (1928.-1931.)</td></tr>
             <tr><td>Tko je uzor Krleži?</td><td>Henrik Ibsen — skandinavska dramaturgija 90-ih godina 19. st.</td></tr>
-            <tr><td>Što je Barboczyjeva legenda?</td><td>Prvi Glembay ubio kranjskog zlatara → svi Glembajevi prokleti („ubojice i varalice")</td></tr>
+            <tr><td>Što je Barboczyjeva legenda?</td><td>Obiteljska predaja povezuje Glembajeve s ubojstvima i prijevarama. U prvom je činu spominje Fabriczy. Priču o zlataru Leone iznosi u trećem.</td></tr>
             <tr><td>Koja je glavna tema?</td><td>Propast hrv. patricijske obitelji kao simbol propasti klase pred 1. svj. rat</td></tr>
             <tr><td>Koji je glavni kontrast?</td><td>Privid (bogatstvo, ljepota, moć) ↔ Istina (laž, krađa, ubojstvo)</td></tr>
-            <tr><td>Ključna Leoneova izjava?</td><td>„Od prvog dana... ne radim drugo nego se borim protiv Glembaya u sebi" (I. čin)</td></tr>
-            <tr><td>Zadnja rečenica drame?</td><td>„Cvrkut ptica u vrtu." (metafizička ravnodušnost prirode)</td></tr>
-            <tr><td>ispitno djelo 2026?</td><td><strong>★ DA</strong> — ispitno djelo</td></tr>
+            <tr><td>Kada Leone govori o borbi sa sobom?</td><td>U III. činu. Angelika ga podsjeća da pripada obitelji koju osuđuje.</td></tr>
+            <tr><td>Tko govori posljednju repliku i što slijedi?</td><td>Sluga objavi da je doktor ubio barunicu. Didaskalija opisuje nepomičnu Angeliku i cvrkut ptica u vrtu.</td></tr>
+            <tr><td>djelo za čitanje?</td><td><strong>★ DA</strong> — ispitno djelo</td></tr>
           </tbody>
         </table>
       </div>
@@ -2094,12 +2075,12 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
             </tr>
             <tr>
               <td><strong>Novak · Posljednji Stipančići</strong> (1899., D16)</td>
-              <td>Propast hrv. građanske obitelji, realistička analiza, austrougarski kontekst; <strong>ispitno djelo 2026.</strong></td>
+              <td>Propast hrv. građanske obitelji, realistička analiza, austrougarski kontekst; <strong>djelo za čitanje.</strong></td>
               <td>Stipančići = postupno propadanje kroz roman; Glembajevi = koncentrirano u jednu noć kroz dramu</td>
             </tr>
             <tr>
               <td><strong>Marinković · Kiklop</strong> (1965., D22)</td>
-              <td>Intelektualac-autsajder, nemogućnost uklapanja, kritika društva; <strong>ispitno djelo 2026.</strong></td>
+              <td>Intelektualac-autsajder, nemogućnost uklapanja, kritika društva; <strong>djelo za čitanje.</strong></td>
               <td>Kiklop = moderni roman; Glembajevi = klasična drama. Marinković razvija ono što Krleža započinje</td>
             </tr>
             <tr>
@@ -2109,12 +2090,12 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
             </tr>
             <tr>
               <td><strong>Dostojevski · Zločin i kazna</strong> (1866., D07)</td>
-              <td>Protagonist postaje ubojica; pitanje moralne krivnje i filozofije; <strong>ispitno djelo 2026.</strong></td>
+              <td>Protagonist postaje ubojica; pitanje moralne krivnje i filozofije; <strong>djelo za čitanje.</strong></td>
               <td>Raskoljnikov = intelektualno opravdano ubojstvo + pokajanje; Leone = pasivno-aktivno, bez pokajanja</td>
             </tr>
             <tr>
               <td><strong>Kafka · Preobražaj</strong> (1915., D08)</td>
-              <td>Čovjek koji se raspada pod težinom obiteljskih/društvenih očekivanja; <strong>ispitno djelo 2026.</strong></td>
+              <td>Čovjek koji se raspada pod težinom obiteljskih/društvenih očekivanja; <strong>djelo za čitanje.</strong></td>
               <td>Gregor = pasivni zadavljeni; Leone = aktivni ubojica. Obojica propadaju u „obitelji"</td>
             </tr>
             <tr>
@@ -2129,7 +2110,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
       <div class="box-signal">
         <div class="box-signal-lbl">💡 Najjača para komparacija</div>
         <div class="box-signal-txt">
-          Za esej ili pitanje, najsnažnije paralele: <strong>Glembajevi ↔ Stipančići</strong> (oba esejska djela 2026., propast hrv. obitelji), <strong>Glembajevi ↔ Kiklop</strong> (oba esejska, intelektualac-outsider), <strong>Glembajevi ↔ Ibsenovi Duhovi</strong> (izravan uzor, retroaktivnost).
+          Za esej ili pitanje, najsnažnije paralele: <strong>Glembajevi ↔ Stipančići</strong> (oba djela za čitanje., propast hrv. obitelji), <strong>Glembajevi ↔ Kiklop</strong> (oba esejska, intelektualac-outsider), <strong>Glembajevi ↔ Ibsenovi Duhovi</strong> (izravan uzor, retroaktivnost).
         </div>
       </div>
     </div>
@@ -2157,7 +2138,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
 
       <div class="sc" style="border-left:3px solid var(--red-l)">
         <div class="sc-name">❌ 4. Zbrka činova i njihovih sukoba</div>
-        <div class="sc-desc"><strong>Krivo.</strong> Učenici često pomiješaju: tko s kim u kojem činu. Točno: <strong>I. čin</strong> = Leone vs. glembajevska sredina (Fabriczy, Silberbrandt, Angelika), <strong>II. čin</strong> = Leone vs. otac Ignjat (infarkt), <strong>III. čin</strong> = Leone vs. barunica (škare). Zapamti: <em>društvo → otac → maćeha</em>.</div>
+        <div class="sc-desc"><strong>Krivo.</strong> Učenici često pomiješaju: tko s kim u kojem činu. Točno: <strong>I. čin</strong> = Leone vs. glembajevska sredina (Fabriczy, Silberbrandt, Angelika), <strong>II. čin</strong> = Leone vs. otac Ignjat (slom), <strong>III. čin</strong> = Leone vs. barunica (škare). Zapamti: <em>društvo → otac → maćeha</em>.</div>
       </div>
 
       <div class="sc" style="border-left:3px solid var(--red-l)">
@@ -2393,7 +2374,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
     <div class="cp-final" id="cp-final">
       <div class="cp-final-ico">🏆</div>
       <div class="cp-final-title">H16 Završeno!</div>
-      <div class="cp-final-msg">Izvrsno! Savladao/la si Krležu i Glembajeve — dramu u 3 čina, klasična jedinstva, psihološko-socijalnu analizu i Krležin opus. <strong>★ ispitno djelo 2026.</strong> Sljedeće: <strong>H17 · Stilske figure</strong>.</div>
+      <div class="cp-final-msg">Izvrsno! Savladao/la si Krležu i Glembajeve — dramu u 3 čina, klasična jedinstva, psihološko-socijalnu analizu i Krležin opus. <strong>djelo za čitanje.</strong> Sljedeće: <strong>H17 · Stilske figure</strong>.</div>
       <a href="Maturiraj_Hrvatski_H17.html?from=H16" class="reveal-lock-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:8px">→ H17 · Stilske figure</a>
       <br><br>
       <button class="nb-btn" onclick="cpReset()">↩ Resetiraj</button>
@@ -2491,7 +2472,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
   <!-- ══ MODULE FOOTER (v3.6) ══ -->
   <footer class="mod-foot" role="contentinfo">
     <div class="foot-line"><b>Maturiraj.hr</b> · Hrvatski · H16 Postmodernizam i suvremena književnost</div>
-    <div class="foot-line">Autorski sadržaj · Usklađeno s <a href="https://www.ncvvo.hr/ispitni-katalozi-za-drzavnu-maturu-2025-2026/" target="_blank" rel="noopener noreferrer">NCVVO</a> ispitnim katalogom · Ažurirano <time datetime="2026-04-18">travanj 2026.</time></div>
+    <div class="foot-line">Autorski sadržaj · Usklađeno s <a href="${katalogUrl}" target="_blank" rel="noopener noreferrer">NCVVO</a> ispitnim katalogom · Školska godina 2026./2027.</div>
     <div class="foot-line foot-feedback">
       <span class="foot-fb-q">Imaš prijedlog ili si uočio grešku?</span>
       <button type="button" class="foot-fb-btn" onclick="openFeedbackModal()">📝 Prijavi →</button>
@@ -2549,7 +2530,7 @@ img,video,iframe,embed,object{max-width:100%;height:auto}
 
 .sb-item.sb-d:hover:not(.disabled){color:var(--gold);background:var(--dim-go)}
 
-.sb-item[data-star="2026"]{padding-right:58px;position:relative}
+.sb-item[data-star="2027"]{padding-right:58px;position:relative}
 
 .hero-sub strong{color:var(--t1)}
 
@@ -3264,7 +3245,10 @@ ul li strong,ol li strong{color:var(--t1)}
   .featured-quote{padding:14px 12px;gap:10px;margin:10px 0}
   .fq-mark{font-size:36px;margin-top:-2px;flex-shrink:0}
   .fq-text{font-size:14px;line-height:1.5}
-  .fq-copy{display:none}
+  .featured-quote{flex-wrap:wrap}
+  .fq-body{flex:1 1 calc(100% - 48px);overflow-wrap:anywhere}
+  .fq-copy{display:inline-flex;align-items:center;justify-content:center;min-height:44px;min-width:44px;font-size:16px}
+  .fq-body + .fq-copy{margin-left:auto}
 }
 
 
@@ -3889,10 +3873,10 @@ if(typeof window !== 'undefined'){
 }
 /* ══ COUNTDOWN — sljedeći maturalni rok ══
    Konfigurabilno: promijeni datum ovdje za različite sezone.
-   Ljetni rok 2026: 8. lipnja 2026 (približno — NCVVO objavljuje točan datum)
+   Prvi rok 2027. prema kalendaru NCVVO-a
 ═════════════════════════════════════════════ */
-var MATURA_NEXT = new Date('2026-06-08T08:00:00+02:00');
-var MATURA_LABEL = 'Ljetna matura 2026';
+var MATURA_NEXT = new Date('${prviIspit}');
+var MATURA_LABEL = 'Hrvatski jezik 2027';
 
 function daysToMatura(){
   var now = new Date();
@@ -4006,84 +3990,7 @@ function closeFeedbackModal(){
 }
 
 function submitFeedback(ev){
-  ev.preventDefault();
-  var msgEl = document.getElementById('fb-message');
-  var emailEl = document.getElementById('fb-email');
-  var btn = document.getElementById('fb-submit');
-  var fbMsg = document.getElementById('fb-msg');
-  var typeEl = document.querySelector('input[name="fb-type"]:checked');
-
-  var message = (msgEl && msgEl.value || '').trim();
-  var email = (emailEl && emailEl.value || '').trim().toLowerCase();
-  var feedbackType = (typeEl && typeEl.value) || 'general';
-
-  if(message.length < 3){
-    if(fbMsg){fbMsg.className='modal-msg show error'; fbMsg.textContent='✗ Poruka mora imati barem 3 znaka.'}
-    return false;
-  }
-  if(message.length > 5000){
-    if(fbMsg){fbMsg.className='modal-msg show error'; fbMsg.textContent='✗ Poruka ne smije biti dulja od 5000 znakova.'}
-    return false;
-  }
-  if(email && !/^[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}$/i.test(email)){
-    if(fbMsg){fbMsg.className='modal-msg show error'; fbMsg.textContent='✗ E-mail adresa nije valjana.'}
-    return false;
-  }
-
-  btn.disabled = true;
-  btn.textContent = 'Šaljem...';
-  if(fbMsg) fbMsg.className = 'modal-msg';
-
-  var payload = {
-    p_message: message,
-    p_feedback_type: feedbackType,
-    p_email: email || null,
-    p_subject: CURRENT_CHAPTER.subject,
-    p_chapter_code: CURRENT_CHAPTER.code,
-    p_tab_index: (function(){ try{ return JSON.parse(localStorage.getItem('mt.hrv.h16.tab') || '0') }catch(e){return 0} })(),
-    p_url: window.location.href,
-    p_viewport_width: window.innerWidth,
-    p_viewport_height: window.innerHeight
-  };
-
-  if(SUPABASE_URL.indexOf('your-project') >= 0){
-    setTimeout(function(){
-      if(fbMsg){fbMsg.className='modal-msg show success'; fbMsg.textContent='✓ Hvala! Poruka primljena.'}
-      var form = document.getElementById('fb-form');
-      if(form) form.style.display = 'none';
-      if(typeof track === 'function') track('feedback_submit', {type: feedbackType, offline: true}, 'engagement');
-      setTimeout(closeFeedbackModal, 2400);
-    }, 600);
-    return false;
-  }
-
-  fetch(SUPABASE_URL + '/rest/v1/rpc/submit_feedback', {
-    method: 'POST',
-    headers: {
-      'apikey': SUPABASE_ANON_KEY,
-      'Authorization': 'Bearer ' + SUPABASE_ANON_KEY,
-      'Content-Type': 'application/json'
-    },
-    body: JSON.stringify(payload)
-  }).then(function(r){ return r.json() }).then(function(res){
-    if(res && res.success){
-      if(fbMsg){fbMsg.className='modal-msg show success'; fbMsg.textContent='✓ '+(res.message || 'Hvala! Primili smo tvoju poruku.')}
-      var form = document.getElementById('fb-form');
-      if(form) form.style.display = 'none';
-      if(typeof track === 'function') track('feedback_submit', {type: feedbackType, has_email: !!email}, 'engagement');
-      setTimeout(closeFeedbackModal, 2400);
-    } else {
-      if(fbMsg){fbMsg.className='modal-msg show error'; fbMsg.textContent='✗ '+((res && res.message) || 'Nešto je pošlo krivo. Pokušaj ponovo ili pošalji e-mail direktno.')}
-      btn.disabled = false;
-      btn.textContent = 'Pošalji →';
-    }
-  }).catch(function(){
-    if(fbMsg){fbMsg.className='modal-msg show error'; fbMsg.textContent='✗ Greška u mreži. Pošalji e-mail na maturirajgreske@gmail.com'}
-    btn.disabled = false;
-    btn.textContent = 'Pošalji →';
-  });
-
-  return false;
+  return window.__mtPrijava(ev);
 }
 const CITATI=[]; /* Legacy H12 array - dead code, replaced by CIT_DATA2 */
 
@@ -4099,16 +4006,16 @@ const KVIZ_Q=[
   {q:'Tko je bio uzor Krleži za Glembajeve?',o:['Bertolt Brecht','Molière','Henrik Ibsen (skandinavska dramaturgija)','William Shakespeare'],t:2,e:'Henrik Ibsen (1828.-1906.), norveški dramatičar. Krleža preuzima skandinavsku dramsku školu — retroaktivno razotkrivanje, psihološka analiza.'},
   {q:'Kako se naziva ciklus kojem Glembajevi pripadaju?',o:['Ciklus legendi','Kajkavski ciklus','Glembajevski ciklus (3 drame + 11 novela)','Ratni ciklus'],t:2,e:'Glembajevski ciklus (1928.-1931.): 3 drame (Gospoda Glembajevi, U agoniji, Leda) + 11 novela. Krležina 3. dramska faza.'},
   {q:'Što znači „retroaktivno razotkrivanje"?',o:['Likovi razbijaju četvrti zid','Pripovjedač prekida radnju','Drama se prikazuje obrnutim redoslijedom','Prošlost likova polako izlazi na vidjelo kroz dijalog'],t:3,e:'Ibsenova tehnika: prošlost se otkriva tijekom razgovora. U Glembajevima: baruničina prošlost polako izlazi u II. činu.'},
-  {q:'Što je „off-stage nasilje" u Glembajevima?',o:['Ne postoji u drami','Borba likova pred publikom','Ubojstvo barunice u III. činu se događa iza scene — samo zvukovi','Simbolički umjesto stvarnog'],t:2,e:'Off-stage = iza scene. Klasična grčka tehnika. Leone ubije barunicu izvan pozornice, publika čuje samo lupanje vrata, razbijanje stakla, baruničine povike.'},
+  {q:"Kako publika doznaje što se dogodilo nakon što Leone potrči za barunicom?",o:["Angelika čita pismo","Leone se vraća i sve objašnjava","Čuje se graja i sluga javlja da je barunica ubijena","Altmann prikazuje tijek događaja"],t:2,e:"Ubojstvo se odvija izvan vidokruga publike. Nakon zvukova iza scene sluga izgovara posljednju repliku. Slijedi završna didaskalija."},
   {q:'Tko je glavni lik drame?',o:['Leone Glembay (slikar, dr. filozofije)','Barunica Castelli','Ignjat Glembay (bankar)','Sestra Angelika'],t:0,e:'Leone Glembay, 38 god., slikar i doktor filozofije, Ignjatov sin iz prvog braka. Vratio se iz Europe nakon 11 godina boravka.'},
-  {q:'Tko umire u II. činu i kako?',o:['Sestra Angelika — bolestom','Leone Glembay — samoubojstvom','Barunica Castelli — ubojstvom','Ignjat Glembay — od infarkta'],t:3,e:'Ignjat Glembay (69, bankar) umire od infarkta u II. činu kada Leone razotkrije istinu o njegovoj ženi. Psihosomatska smrt.'},
-  {q:'Tko je barunica Charlotte Castelli-Glembay?',o:['Leoneova supruga','Ignjatova druga žena (maćeha) — bivša zabavljačica','Sestra Ignjata Glembaya','Strankinja u posjeti Zagrebu'],t:1,e:'Barunica Charlotte Castelli (45 god.), Ignjatova druga žena. U II. činu se razotkriva da je bivša zabavljačica, preljubnica sa Silberbrandtom. Leone je ubije škarama u III. činu.'},
-  {q:'Tko je sestra Angelika?',o:['Leoneova sestra po krvi','Dominikanka, udovica Leoneova brata Ivana','Kuharica obitelji','Barunicina pomoćnica'],t:1,e:'Sestra Angelika Glembay (29 god.), dominikanka, udovica brata Ivana koji se ubio. Rođena barunica Zygtmuntowicz. Leoneova platonska ljubav.'},
-  {q:'Čime Leone ubije barunicu?',o:['Britvom','Otrovom','Škarama sa stola','Pištoljem'],t:2,e:'Leone uzima škare sa stola u III. činu i ubije baruncu Castelli off-stage. Paralela s britvom iz Prijana Lovre — svakodnevni predmet postaje smrtonosan.'},
-  {q:'Što je Barboczyjeva legenda?',o:['Povijesna legenda o Zagrebu','Ljubavna priča mladih','Prvi Glembay ubio je kranjskog zlatara → svi prokleti','Politička intriga protiv obitelji'],t:2,e:'Barboczyjeva legenda: prvi Glembay opljačkao i ubio kranjskog zlatara na putu u varaždinsku crkvu. Od tada su svi Glembajevi prokleti — „ubojice i varalice".'},
-  {q:'Koja je ključna Leoneova izjava?',o:['„Borim se protiv Glembaya u sebi"','„Glembajevi su nepobjedivi"','„Svijet pripada mladima"','„Volim Angeliku iznad svega"'],t:0,e:'„Od prvog dana, kad sam počeo razmišljati, ne radim drugo nego se borim protiv Glembaya u sebi" (I. čin). Tema borbe protiv biološkog nasljedstva.'},
+  {q:'Što se vidi na kraju drugoga čina?',o:['Angelika odlazi iz kuće','Leone kreće za barunicom','Puba čita novinski članak','Ignjat se zatetura i padne'],t:3,e:'Barunica traži led nakon Ignjatova pada. O njegovoj smrti doznajemo u trećem činu.'},
+  {q:'Tko je barunica Charlotte Castelli-Glembay?',o:['Leoneova supruga','Ignjatova druga supruga i Leoneova maćeha','Ignjatova sestra','Leoneova šogorica'],t:1,e:'Leone je sin iz Ignjatova prvog braka. Charlotte je majka njegova polubrata Olivera.'},
+  {q:'U prizoru uz očev odar Leone oslovljava sugovornicu imenom Beatrice. Kako je ona povezana s obitelji?',o:['Leoneova je rođena sestra','Udovica je Leoneova brata Ivana','Majka je njegova polubrata Olivera','Ignjatova je druga supruga'],t:1,e:'Beatrice je sestra Angelika, rođena Beatrix Zygmuntowicz. Bila je udana za Ivana pa je Leoneova šogorica. Sestra je ovdje redovnički naslov.'},
+  {q:'Koji predmet Leone uzima neposredno prije nego što potrči za barunicom?',o:['Britvu','Čašu','Škare','Pištolj'],t:2,e:'Leone uzima škare sa stola. Ubojstvo se odvija izvan vidokruga publike, a o njemu izvješćuje sluga.'},
+  {q:'Na što se odnosi predaja stare Barboczyjeve?',o:['Na podrijetlo obiteljskih portreta','Na Ivanov brak s Angelikom','Na ubojstva i prijevare koje pripisuje Glembajevima','Na proslavu godišnjice banke'],t:2,e:'Fabriczy spominje predaju u prvom činu. Leone u trećem pripovijeda o ubojstvu zlatara prema kočijaševoj priči. Angelika propituje taj izvor.'},
+  {q:'Kada Leone priznaje da se u sebi bori protiv obiteljskoga nasljeđa?',o:['U razgovoru s Angelikom u III. činu','Dok Puba čita članak u I. činu','U sukobu s ocem u II. činu','Pri rastanku sa Silberbrandtom u I. činu'],t:0,e:'Angelika ga podsjeti da je i on Glembay. Leone tada mržnju prema obitelji povezuje s mržnjom prema sebi.'},
   {q:'Koji je glavni kontrast drame?',o:['Privid (bogatstvo, moć) ↔ Istina (laž, ubojstvo)','Grad ↔ selo','Dobro ↔ zlo','Život ↔ smrt'],t:0,e:'Glavni kontrast: privid (bogatstvo, ljepota, sreća, moć) ↔ istina (lažljivci, kradljivci, ubojice, preljubnici). Krležina tematska osa.'},
-  {q:'Što je Krleža sam rekao o drami?',o:['„Nerazumljivi eksperiment"','„Moje najsretnije djelo"','„Kopija Ibsena"','„Dekorativni pano civilizacije u agoniji"'],t:3,e:'„Glembajevi su neka vrsta dekorativnog panoa naslikanog po motivu jedne građanske civilizacije na odlasku u agoniju." Krležina samointerpretacija.'},
+  {q:'Koji je postupak u skladu s Krležinim osječkim predavanjem iz 1928.?',o:['Nizanje nepovezanih prizora','Zamjena sukoba pripovjedačevim komentarom','Izostavljanje dijaloga','Razvijanje psihološke napetosti razgovorom'],t:3,e:'U drugom činu promjene odnosa oca i sina proizlaze iz replika, optužbi i priznanja u istom prostoru.'},
   {q:'Kojim jezicima govore Glembajevi u drami?',o:['Latinski + hrvatski','Samo njemačkim','Samo hrvatskim','Hrvatskim + njemačkim (dvojezičnost)'],t:3,e:'Glembajevi spontano prelaze u njemački — uobičajen govor zagrebačke buržoazije prije 1. svj. rata. „Stundenhotel", „Ltd.", njemačke fraze.'},
   {q:'Kada je praizvedba Glembajevih?',o:['Nikad — drama je samo čitana','14. veljače 1932. u Splitu','1. svibnja 1928. u Beču','14. veljače 1929. u zagrebačkom HNK'],t:3,e:'Praizvedba 14. veljače 1929. u zagrebačkom HNK, režija A. Verli. Trenutni uspjeh — drama ostaje klasik hrv. dramske scene.'},
   {q:'Koja je Krležina dramska faza Glembajevi?',o:['Simbolistička (1. faza)','Analitičko-realistička (3. faza)','Ratna (2. faza)','Posljednja faza (Aretej)'],t:1,e:'Glembajevski ciklus je Krležina 3. dramska faza: analitičko-realistička (1928.-1931.). Prethode ciklus legendi (1914.-1925.) i ratni ciklus (1922.-1932.).'},
@@ -4122,7 +4029,7 @@ const CP_ITEMS=[
   'Razumijem strukturu drame — 3 čina s klasičnim jedinstvom mjesta/vremena/radnje (palača Glembay, jedna ljetna noć 1913., 1-5 ujutro).',
   'Razumijem žanr — psihološko-socijalna drama, komorna, građanska tragedija, uzor Ibsen (skandinavska dramaturgija).',
   'Mogu opisati glavne likove: Leone, Ignjat, Charlotte Castelli, Angelika, Fabriczy, Silberbrandt, Altmann, Puba.',
-  'Mogu prepričati sva tri čina i sukobe: Leone vs. društvo (I), Leone vs. otac Ignjat + infarkt (II), Leone vs. barunica + ubojstvo škarama (III).',
+  'Mogu prepričati sva tri čina i sukobe: Leone vs. društvo (I), Leone vs. otac Ignjat + slom (II), Leone vs. barunica + ubojstvo škarama (III).',
   'Razumijem Barboczyjevu legendu i njezinu funkciju (proročanstvo u I. činu koje se u III. činu ostvaruje).',
   'Znam 6 glavnih tema: propast patricijske obitelji, borba protiv „Glembaya u sebi", privid/istina, austrougarsko društvo, umjetnost/materijalizam, ženska pozicija.',
   'Razumijem 3 razine čitanja: konkretnu (drama obitelji), socijalnu (propast hrv. buržoazije), univerzalnu (borba protiv nasljedstva).',
@@ -4131,11 +4038,11 @@ const CP_ITEMS=[
 ];
 
 const DIAG0_Q=[
-  {q:'Tko je autor drame Gospoda Glembajevi?',o:['August Šenoa','Antun Gustav Matoš','Miroslav Krleža','Ranko Marinković'],t:2},
-  {q:'Kada je drama Gospoda Glembajevi praizvedena?',o:['1873. u Vijencu','1913. u Beču','14. veljače 1929. u zagrebačkom HNK','1965. u dramskom kazalištu'],t:2},
-  {q:'Koji je žanr Gospodi Glembajevih?',o:['Roman u 5 svezaka','Pripovijetka','Drama u 3 čina (psihološko-socijalna)','Spjev u stihu'],t:2},
-  {q:'Tko je glavni lik?',o:['Ignjat Glembay','Barunica Castelli','Leone Glembay','Sestra Angelika'],t:2},
-  {q:'Što je Krležin uzor za dramu?',o:['Shakespeare','Henrik Ibsen (skandinavska dramaturgija)','Sofoklo','Molière'],t:1}
+  {q:'Tko je autor drame Gospoda Glembajevi?',o:['August Šenoa','Antun Gustav Matoš','Miroslav Krleža','Ranko Marinković'],t:2,e:'Drama je dio Krležina glembajevskog ciklusa, kojem pripadaju i U agoniji te Leda.'},
+  {q:'Kada je drama Gospoda Glembajevi praizvedena?',o:['1873. u Vijencu','1913. u Beču','14. veljače 1929. u zagrebačkom HNK','1965. u dramskom kazalištu'],t:2,e:'Praizvedba je održana u zagrebačkome Hrvatskom narodnom kazalištu 1929. Razlikuj izvedbu od nastanka drame 1928.'},
+  {q:'Kako je oblikovano djelo Gospoda Glembajevi?',o:['Roman u 5 svezaka','Pripovijetka','Drama u 3 čina (psihološko-socijalna)','Spjev u stihu'],t:2,e:'Tri čina prikazuju obiteljske sukobe kroz dijalog. Osobni prijepori otkrivaju kako je obitelj stekla i održavala društveni položaj.'},
+  {q:'Tko je glavni lik?',o:['Ignjat Glembay','Barunica Castelli','Leone Glembay','Sestra Angelika'],t:2,e:'Leone se nakon dugog izbivanja vraća obitelji. Njegov sukob s ocem i barunicom pokreće dramsku radnju.'},
+  {q:'Čiji se model analitičke drame prepoznaje u djelu Gospoda Glembajevi?',o:['Shakespeare','Henrik Ibsen (skandinavska dramaturgija)','Sofoklo','Molière'],t:1,e:'U Ibsenovoj analitičkoj drami prošli događaji izlaze na vidjelo u sadašnjem razgovoru. Tako i sukobi Glembajevih postupno otkrivaju obiteljske tajne.'}
 ];
 const TAB_NAMES=['Teorija','3 čina','Esej alat','Citatnik','Pojmovnik','Drill','Kviz','Checkpoint'];
 function sw(n){
@@ -4174,14 +4081,14 @@ function closeSb(){
    COUNTDOWN
 ═══════════════════════════════════ */
 (function(){
-  // Datum ispita Hrv. jezik — ljetni rok 2025./2026.
-  // Dan 1 (test + sažetak): 15. lipnja 2026.
-  // Dan 2 (esej):           16. lipnja 2026.
-  // Izvor: NCVVO kalendar 2025./2026.
+  // Datum ispita Hrv. jezik — ljetni rok 2026./2027.
+  // Dan 1 (test + sažetak): 16. lipnja 2027.
+  // Dan 2 (esej):           17. lipnja 2027.
+  // Izvor: NCVVO kalendar 2026./2027.
   const now=new Date();
   const todayLocal=new Date(now.getFullYear(),now.getMonth(),now.getDate());
-  const dan1=new Date(2026,5,15); // 15. lipnja 2026. — lokalno (month je 0-indexed!)
-  const dan2=new Date(2026,5,16); // 16. lipnja 2026.
+  const dan1=new Date('${prviIspit}'.slice(0,10)+'T00:00:00'); // 16. lipnja 2027. — lokalno (month je 0-indexed!)
+  const dan2=new Date('${esejIspit}'.slice(0,10)+'T00:00:00'); // 17. lipnja 2027.
   const target=todayLocal<=dan1?dan1:dan2; // Prikaži dan 1, pa dan 2
   const diff=Math.round((target-todayLocal)/(1000*60*60*24));
   const el=document.getElementById('cd-days');
@@ -4226,55 +4133,7 @@ function togScene(card){
 /* ═══════════════════════════════════
    DIAG0
 ═══════════════════════════════════ */
-let d0idx=0,d0score=0;
-function diag0Skip(){
-  document.getElementById('diag0').dataset.state='dismissed';
-}
-function diag0Start(){
-  d0idx=0;d0score=0;
-  document.getElementById('diag0').dataset.state='quiz';
-  d0Show();
-}
-function d0Show(){
-  if(d0idx>=DIAG0_Q.length){diag0End();return;}
-  const q=DIAG0_Q[d0idx];
-  document.getElementById('d0fill').style.width=((d0idx/DIAG0_Q.length)*100)+'%';
-  document.getElementById('d0num').textContent=\`Pitanje \${d0idx+1} / \${DIAG0_Q.length}\`;
-  document.getElementById('d0text').textContent=q.q;
-  const opts=document.getElementById('d0opts');
-  opts.innerHTML='';
-  q.o.forEach((o,i)=>{
-    const btn=document.createElement('button');
-    btn.className='diag-opt';btn.textContent=o;
-    btn.onclick=()=>{
-      opts.querySelectorAll('.diag-opt').forEach(b=>b.onclick=null);
-      if(i===q.t){btn.classList.add('correct');d0score++;}
-      else{btn.classList.add('wrong');opts.querySelectorAll('.diag-opt')[q.t].classList.add('correct');}
-      setTimeout(()=>{d0idx++;d0Show();},900);
-    };
-    opts.appendChild(btn);
-  });
-}
-function diag0End(){
-  document.getElementById('diag0').dataset.state='result';
-  const pct=Math.round(d0score/DIAG0_Q.length*100);
-  let msg='', btnTxt='', btnTab=1;
-  if(pct>=80){
-    msg='<strong>Odlično!</strong> Osnove H16 imaš savladane. Preporučujem Esej alat — tamo su 5 gotovih teza za školski esej i model esej (Glembajevi su ispitno djelo 2026).';
-    btnTxt='✍ Esej alat →'; btnTab=2;
-  } else if(pct>=60){
-    msg='<strong>Dobro!</strong> Nekoliko rupa postoji — provjeri 3 čina drame za detalje o svakom činu i interpretaciji.';
-    btnTxt='🎭 3 čina drame →'; btnTab=1;
-  } else {
-    msg='<strong>Kreni od osnova.</strong> Preporučujem: Teorija (Sec 01-07) + Pojmovnik (Tab 4). Alegorijska shema i dvanaesterac su ključni — zapis ih napamet.';
-    btnTxt='📖 Teorija →'; btnTab=0;
-  }
-  document.getElementById('d0rtitle').textContent=\`\${d0score} / \${DIAG0_Q.length} — \${pct}%\`;
-  document.getElementById('d0rdesc').innerHTML=msg;
-  const btn=document.getElementById('d0rbtn');
-  if(btn){btn.textContent=btnTxt;btn.onclick=()=>sw(btnTab);}
-}
-function diag0Reset(){document.getElementById('diag0').dataset.state='intro';}
+
 
 /* ═══════════════════════════════════
    CITATNIK
@@ -4389,20 +4248,20 @@ function scannerGo(){
   const likovi = [];
   if(/leone|leon\\b/.test(tl)) likovi.push('Leone Glembay (glavni lik)');
   if(/ignjat|glembaj\\s+otac|otac.*glembaj/.test(tl)) likovi.push('Ignjat Glembay (otac, bankar)');
-  if(/charlott|castelli|barunic|beatric/.test(tl)) likovi.push('Barunica Charlotte Castelli-Glembay (maćeha)');
-  if(/angelik/.test(tl)) likovi.push('Sestra Angelika Glembay (dominikanka)');
-  if(/fabriczy|titus|ujak|župan/.test(tl)) likovi.push('Titus Fabriczy (bratić, umirovljeni župan)');
+  if(/charlott|šarlot|castelli/.test(tl)) likovi.push('Barunica Charlotte Castelli-Glembay (maćeha)');
+  if(/angelik|beatri(?:c|x)|zygmuntowicz/.test(tl)) likovi.push('Sestra Angelika Glembay (Beatrice, Leoneova šogorica)');
+  if(/titus|župan/.test(tl)) likovi.push('Titus Fabriczy (bratić, umirovljeni župan)');
   if(/silberbrandt|ispovjedn/.test(tl)) likovi.push('Dr. Silberbrandt (ispovjednik barunice)');
   if(/altmann|liječn/.test(tl)) likovi.push('Dr. Paul Altmann (liječnik)');
   if(/puba|pravni\\s+zastupnik/.test(tl)) likovi.push('Puba Fabriczy (pravni zastupnik)');
   if(/barboczy|stara\\s+barbocy/.test(tl)) likovi.push('Barboczyjeva (legenda, ne pojavljuje se)');
-  if(/alis|ivan|brat\\s+leonea/.test(tl)) likovi.push('Pokojni članovi (Alisa, Ivan, majka)');
+  if(/\\b(?:alis|alice|ivan|ivana)\\b|brat\\s+leonea/.test(tl)) likovi.push('Obiteljska prošlost (Alis, Ivan, majka)');
   
   // Detekcija čina
   let cin = '';
-  if(/portret|salon|kant|euler|barboczy|rupert|canjeg|fanika|silberbrandt.*posjet/.test(tl)) cin = 'I. čin (salon, portreti, Barboczyjeva legenda, Rupert-Canjeg, razotkrivanje Silberbrandta)';
-  else if(/infarkt|sukob.*otac|prošlost.*castelli|prošlost.*barunic|alis|majka.*smrt|leone.*otac/.test(tl)) cin = 'II. čin (sukob s ocem, razotkrivanje baruničine prošlosti, infarkt Ignjata)';
-  else if(/škar|stundenhotel|mrtvač|ubojstvo|bordel|cvrkut.*ptic|zaklan|kamerdin|sluga/.test(tl)) cin = 'III. čin (ubojstvo barunice škarama, Angelika kao lutka, „Cvrkut ptica u vrtu")';
+  if(/borim(?: se)? protiv glembaj|stundenhotel|škar|cvrkut|kamerdin/.test(tl)) cin = 'III. čin (razgovor s Angelikom i završni sukob)';
+  else if(/portret|salon|kant|euler|rupert|canjeg|fanika|silberbrandt.*posjet/.test(tl)) cin = 'I. čin (salon, portreti, slučaj Rupert-Canjeg)';
+  else if(/sukob.*otac|prošlost.*castelli|prošlost.*barunic|majka.*smrt|leone.*otac/.test(tl)) cin = 'II. čin (sukob s ocem)';
   
   // Stilska sredstva
   const stila = [];
@@ -4413,7 +4272,7 @@ function scannerGo(){
   if(/umjetn|slikar|materijaliz|bankar/.test(tl)) stila.push('Kontrast umjetnost/materijalizam');
   if(/njemački|deutsch|stundenhotel|ltd|herr|fräulein/.test(tl)) stila.push('Dvojezičnost (hrv./njem.) — autentičnost buržoazije');
   if(/ironij|sarkast|podrugiv/.test(tl)) stila.push('Ironija (Leoneove razorne replike)');
-  if(/metafor|simbol/.test(tl)) stila.push('Metafora („Glembay u sebi", „pano u agoniji")');
+  if(/metafor|simbol/.test(tl)) stila.push('Provjeri kako Leone prenosi obiteljski sukob na borbu sa sobom.');
   if(/borim\\s+se|protiv\\s+glembaj/.test(tl)) stila.push('Leoneova ključna izjava („borba protiv Glembaya u sebi")');
   
   // 3 razine
@@ -4473,7 +4332,7 @@ function qzRender(){
   el.innerHTML=\`<div class="qz-start">
     <div class="qz-start-ico">🧠</div>
     <h3>25 pitanja · H16 Krleža · Glembajevi</h3>
-    <p>Pitanja pokrivaju cijelo poglavlje H16: Miroslav Krleža, Gospoda Glembajevi, hrv. moderna, Krležin opus, 3 čina drame. <strong>Glembajevi su ispitno djelo 2026.</strong> Na kraju dobivaš ocjenu i objašnjenja.</p>
+    <p>Pitanja pokrivaju cijelo poglavlje H16: Miroslav Krleža, Gospoda Glembajevi, hrv. moderna, Krležin opus, 3 čina drame. <strong>Glembajevi su djelo za čitanje.</strong> Na kraju dobivaš ocjenu i objašnjenja.</p>
     <button class="fcb primary" onclick="qzStart()">Započni kviz →</button>
   </div>\`;
 }
@@ -4748,15 +4607,15 @@ const MATCH_DATA={
   // EASY — Likovi Glembajevih
   easy:[
     {a:'Leone Glembay',b:'Glavni lik — slikar, dr. filozofije, 11 god. u Europi'},
-    {a:'Ignjat Glembay',b:'Otac Leonea — bankar, direktor Glembay Ltd. (umre od infarkta)'},
-    {a:'Barunica Charlotte Castelli',b:'Ignjatova druga žena (maćeha) — bivša zabavljačica'},
+    {a:'Ignjat Glembay',b:'Otac Leonea — bankar, direktor Glembay Ltd. (umire nakon sukoba sa sinom)'},
+    {a:'Barunica Charlotte Castelli',b:'Ignjatova druga žena (maćeha)'},
     {a:'Sestra Angelika',b:'Dominikanka, udovica brata Ivana — Leoneova platonska ljubav'},
   ],
   // MEDIUM — Stilska sredstva + tehnike s primjerima
   medium:[
     {a:'Klasično jedinstvo',b:'Palača Glembay, jedna noć 1913., 1-5 ujutro, kontinuirana radnja'},
-    {a:'Retroaktivno razotkrivanje',b:'U II. činu baruničina prošlost (zabavljačica, preljubnica) polako izlazi na vidjelo'},
-    {a:'Off-stage nasilje',b:'Ubojstvo barunice u III. činu — samo zvukovi (lupanje vrata, staklo)'},
+    {a:'Retroaktivno razotkrivanje',b:'U II. činu doznajemo za nekadašnju vezu Leonea i barunice'},
+    {a:'Off-stage nasilje',b:'Ubojstvo barunice u III. činu — čuju se udarci i povici, a sluga javlja što se dogodilo'},
     {a:'Simbol portreta',b:'Obiteljski portreti na zidovima salona = glembajevsko prokletstvo materijalizirano'},
     {a:'Kontrast privid/istina',b:'Bogatstvo, ljepota, moć ↔ lažljivci, kradljivci, ubojice'},
     {a:'Dvojezičnost hrv./njem.',b:'„Stundenhotel", „Ltd.", njemačke fraze — govor zagrebačke buržoazije'},
@@ -4770,7 +4629,7 @@ const MATCH_DATA={
     {a:'Povratak Filipa Latinovicza',b:'Krležin roman iz 1932. — intelektualac se vraća u rodni kraj'},
     {a:'Balade Petrice Kerempuha',b:'Krležina pjesnička zbirka (1936.) — napisana kajkavskim dijalektom'},
     {a:'Leksikografski zavod',b:'Zagrebačka institucija — Krleža direktor od 1950. do smrti (zove se po njemu)'},
-    {a:'Vjenceslav Novak',b:'Posljednji Stipančići (1899., D16) — prethodnik Glembajevih, ispitno djelo 2026'},
+    {a:'Vjenceslav Novak',b:'Posljednji Stipančići (1899., D16) — prethodnik Glembajevih, djelo za čitanje'},
   ],
 };
 
@@ -4860,17 +4719,17 @@ function mgClick(el){
   FLASHCARDS — H11-H15 style (H16 sadržaj)
 ═══════════════════════════════════ */
 const FC_DATA=[
-  {t:'Drama u 3 čina',d:'Klasična dramska struktura. Glembajevi: ekspozicija (I. čin) → kulminacija (II. čin, infarkt) → rasplet (III. čin, ubojstvo).',kat:'drama'},
+  {t:'Drama u 3 čina',d:'Klasična dramska struktura. Glembajevi: ekspozicija (I. čin) → kulminacija (II. čin, slom) → rasplet (III. čin, ubojstvo).',kat:'drama'},
   {t:'Psihološko-socijalna drama',d:'Krležina klasifikacija Glembajevih. Spaja psihološku analizu likova i socijalnu kritiku klase.',kat:'drama'},
   {t:'Glembajevski ciklus',d:'3 drame + 11 novela (1928.-1931.): Gospoda Glembajevi, U agoniji, Leda + novele. Krležin dramski vrhunac.',kat:'drama'},
   {t:'Klasično jedinstvo mjesta/vremena/radnje',d:'Aristotelov ideal. Glembajevi: palača Glembay, jedna ljetna noć 1913., 1-5 ujutro, kontinuirana radnja.',kat:'tehnika'},
-  {t:'Retroaktivno razotkrivanje',d:'Ibsenova tehnika — prošlost polako izlazi na vidjelo kroz dijalog. U II. činu: baruničina prošlost (zabavljačica, preljubnica).',kat:'tehnika'},
-  {t:'Off-stage nasilje',d:'Grčka tehnika — nasilje se događa izvan scene. Ubojstvo barunice u III. činu: samo zvukovi (lupanje vrata, staklo).',kat:'tehnika'},
+  {t:'Retroaktivno razotkrivanje',d:'Ibsenova tehnika — prošlost polako izlazi na vidjelo kroz dijalog. U II. činu: Leoneova veza s barunicom.',kat:'tehnika'},
+  {t:'Off-stage nasilje',d:'Grčka tehnika — nasilje se događa izvan scene. Ubojstvo barunice u III. činu: čuju se udarci i povici, a sluga javlja što se dogodilo.',kat:'tehnika'},
   {t:'Opširne didaskalije',d:'Krležine scenske upute su opsegom kao roman. Minucionon opisuje kostime, mimiku, scenografiju, svjetlo.',kat:'tehnika'},
-  {t:'Leone Glembay',d:'Glavni lik. 38 god., slikar, dr. filozofije. 11 godina u Europi. „Borim se protiv Glembaya u sebi". Završi kao ubojica.',kat:'likovi'},
-  {t:'Ignjat Glembay',d:'Otac Leonea. 69 god., bankar, direktor Glembay Ltd. Umire od infarkta u II. činu kad shvati istinu o ženi.',kat:'likovi'},
-  {t:'Barunica Charlotte Castelli',d:'Ignjatova druga žena (maćeha), 45 god. Bivša zabavljačica, preljubnica sa Silberbrandtom. Leone je ubije škarama u III. činu.',kat:'likovi'},
-  {t:'Sestra Angelika Glembay',d:'Dominikanka, udovica brata Ivana (29 god.). Leoneova platonska ljubav. Na kraju III. čina stoji „kao lutka".',kat:'likovi'},
+  {t:'Leone Glembay',d:'Glavni lik. 38 god., slikar, dr. filozofije. 11 godina u Europi. Borba s Glembajem u sebi. Završi kao ubojica.',kat:'likovi'},
+  {t:'Ignjat Glembay',d:'Otac Leonea. 69 god., bankar, direktor Glembay Ltd. Ruši se na kraju II. čina. Na početku III. čina već je mrtav.',kat:'likovi'},
+  {t:'Barunica Charlotte Castelli',d:'Ignjatova druga žena, Oliverova majka i Leoneova maćeha. U završnici bježi pred Leoneom.',kat:'likovi'},
+  {t:'Sestra Angelika Glembay',d:'Dominikanka, udovica Ivana Glembaya. Leone joj se obraća imenom Beatrice. Ona ga pokušava zadržati u završnome sukobu.',kat:'likovi'},
   {t:'Stara Barboczyjeva',d:'Ne pojavljuje se — samo kao legenda. „Svi Glembajevi su prokleti — ubojice i varalice!" Proročanstvo koje se u III. činu ostvaruje.',kat:'likovi'},
   {t:'Simbol portreta',d:'Portreti Glembajevih na zidovima salona = obiteljsko prokletstvo materijalizirano. U I. činu likovi razgovaraju o njima.',kat:'stil'},
   {t:'Simbol škara',d:'Škare koje Leone uzima sa stola u III. činu = oružje. Svakodnevni predmet postaje smrtonosan. Paralela s britvom iz Prijana Lovre.',kat:'stil'},
@@ -5118,12 +4977,12 @@ const CL_ITEMS = [
   'Razumijem strukturu drame — 3 čina, klasično jedinstvo mjesta/vremena/radnje, jedna noć 1913.',
   'Razumijem žanr — psihološko-socijalna drama, komorna, građanska tragedija, uzor Ibsen.',
   'Mogu opisati glavne likove: Leone, Ignjat, Charlotte, Angelika, Fabriczy, Silberbrandt, Altmann, Puba.',
-  'Mogu prepričati tri čina i sukobe: Leone-društvo, Leone-otac (infarkt), Leone-barunica (škare).',
+  'Mogu prepričati tri čina i sukobe: Leone-društvo, Leone-otac (slom), Leone-barunica (škare).',
   'Razumijem Barboczyjevu legendu i njezinu funkciju u drami (proročanstvo koje se ostvaruje).',
   'Znam 6 glavnih tema: propast obitelji, borba s nasljedstvom, privid/istina, austrougarstvo, umjetnost/materijalizam, ženska pozicija.',
   'Razumijem 3 razine čitanja: konkretnu (drama obitelji), socijalnu (propast klase), univerzalnu (borba s nasljedstvom).',
   'Znam Krležin opus: 4 dramske faze (ciklus legendi, ratni ciklus, Glembajevski, Aretej) i ključne romane (Filip Latinovicz, Na rubu pameti, Zastave).',
-  'Mogu usporediti Glembajeve s Ibsenovim Duhovima, Stipančićima, Kiklopom, i drugim esejskim djelima 2026.',
+  'Mogu usporediti Glembajeve s Ibsenovim Duhovima, Stipančićima, Kiklopom, i drugim djelima za čitanje.',
 ];
 let clDone = {};
 try { clDone = JSON.parse(localStorage.getItem('mt.hrv.h16.cl') || '{}'); } catch(e) {}
@@ -5157,14 +5016,14 @@ function cpWriterUpdate(){
   try{localStorage.setItem('mt.hrv.h16.cp_writer',txt);}catch(e){}
   // Count literary terms
   const tl=txt.toLowerCase();
-  const terms=['drama','tri čina','3 čina','jedinstvo','klasičn','ibsen','retroaktivn','off-stage','didaskal','psihološk','komorn','građansk','tragedij','glembaj','glembay','leone','ignjat','charlott','castelli','barunic','angelik','fabriczy','silberbrandt','altmann','puba','barboczy','škar','infarkt','1928','1929','hnk','modern','ekspresion','avangarda','krleža','ciklus','legendi','ratni','latinovicz','na rubu pameti','balade','kerempuh','zastave','leksikografsk','agonij','dekorativ','pano','privid','istin','glembajev u sebi','borim se'];
+  const terms=['drama','tri čina','3 čina','jedinstvo','klasičn','ibsen','retroaktivn','off-stage','didaskal','psihološk','komorn','građansk','tragedij','glembaj','glembay','leone','ignjat','charlott','castelli','barunic','angelik','fabriczy','silberbrandt','altmann','puba','barboczy','škar','slom','1928','1929','hnk','modern','ekspresion','avangarda','krleža','ciklus','legendi','ratni','latinovicz','na rubu pameti','balade','kerempuh','zastave','leksikografsk','agonij','dekorativ','pano','privid','istin','glembajev u sebi','borim se'];
   const found=[];
   if(/drama|tri čin|3 čin|jedinstvo|klasičn|ibsen|retroaktivn|off-stag|didaskal|komorn|tehnik/.test(tl))found.push('✅ Žanr/tehnika drame');
   if(/leone|ignjat|charlott|castelli|barunic|angelik|fabriczy|silberbrandt|altmann|puba|barboczy|glembay/.test(tl))found.push('✅ Lik');
   if(/1928|1929|hnk|dhk|modern|ekspresion|avangard|krleža|1913|ciklus|glembajevski/.test(tl))found.push('✅ Kontekst');
   if(/privid|istin|umjetn.*material|razum.*instinkt|klas|buržoa|patricij/.test(tl))found.push('✅ Kontrast/tema');
   if(/simbol|ironij|metafor|portret|škar|dvojezi|aluzij|kant|euler/.test(tl))found.push('✅ Stilsko sredstvo');
-  if(/agonij|dekorativ|pano|propast|borim.*sebi|glembaj.*sebi|nasljedstv|biolog|tragedij|infarkt|ubojstv/.test(tl))found.push('✅ Tema/ideja');
+  if(/agonij|dekorativ|pano|propast|borim.*sebi|glembaj.*sebi|nasljedstv|biolog|tragedij|slom|ubojstv/.test(tl))found.push('✅ Tema/ideja');
   // Update stats
   const ww=document.getElementById('cpw-words');if(ww)ww.querySelector('.wc-stat-num').textContent=words;
   const wt=document.getElementById('cpw-terms');if(wt)wt.querySelector('.wc-stat-num').textContent=found.length;
@@ -5192,169 +5051,147 @@ function cpWriterUpdate(){
    CITATNIK v2 (H11 featured-quote pattern)
 ═══════════════════════════════════ */
 const CIT_DATA2 = [
-  // === I. ČIN (8) ===
-  {cat:'cin1',napamet:true,
-   text:'Od prvog dana, kad sam počeo razmišljati, ne radim drugo nego se borim protiv Glembaya u sebi.',
-   meta:'— Leone Glembay, I. čin · Ključna izjava drame · Tema borbe protiv biološkog nasljedstva'},
-  {cat:'cin1',napamet:true,
-   text:'Ti si jedino u što vjerujem u glembajevskoj kući.',
-   meta:'— Leone Angeliki, I. čin · Erotska napetost · Angelika kao moralna referentna točka'},
-  {cat:'cin1',
-   text:'Glembajevi su varalice i ubojice — kako je rekla stara Barboczyjeva.',
-   meta:'— Leone Fabriczyjum, I. čin · Uvođenje Barboczyjeve legende'},
-  {cat:'cin1',
-   text:'Po toj legendi prvi je Glembay stekao svoje bogatstvo tako što je opljačkao kranjskog zlatara dok je nosio zlato u varaždinsku crkvu.',
-   meta:'— Fabriczy prepričava Barboczyjevu legendu, I. čin · Mitološki izvor prokletstva'},
-  {cat:'cin1',
-   text:'Od tada nad Glembajevima visi prokletstvo zbog kojeg su svi bolesni, nestabilni, skloni kriminalu i prevari, a ne ustručavaju se ni ubojstva.',
-   meta:'— Legenda o Glembajevima, I. čin · Nasljedstvo zločina kao obiteljski obrazac'},
-  {cat:'cin1',
-   text:'Samo u posljednjoj generaciji ubili su se Leonov brat, majka i sestra.',
-   meta:'— Leone o obiteljskim smrtima, I. čin · Niz samoubojstava kao glembajevski obrazac'},
-  {cat:'cin1',
-   text:'Budite diskretniji kad u noći primate Castelličine ljubavne posjete.',
-   meta:'— Leone Silberbrandtu, I. čin · Kraj I. čina · Ignjat to čuje, sjeme II. čina'},
-  {cat:'cin1',
-   text:'U razgovor ispunjen rafiniranim opservacijama miješaju se bratić starog Glembaya, negdašnji veliki župan Fabriczy, ispovjednik barunice Charlotte Castelli-Glembay, Alojzije Silberbrandt.',
-   meta:'— Iz didaskalije I. čina · Strukturni opis početne scene'},
+  // cin1
+  {cat:"cin1",napamet:false,
+   text:"Prepričano. Leone i Angelika raspravljaju o razumu, osjetilima i vjeri uz portrete Glembajevih.",meta:"I. čin · Početni razgovor Leonea i Angelike"},
+  {cat:"cin1",napamet:true,
+   text:"„tvoja visoka i iskrena inteligencija!”",meta:"Leone Angeliki, I. čin · Povjerenje u sugovornicu"},
+  {cat:"cin1",napamet:true,
+   text:"„i svi su Glembajevi prokleti!”",meta:"Fabriczy iznosi Barboczyjevu predaju pa je naziva pričom, I. čin"},
+  {cat:"cin1",napamet:false,
+   text:"Prepričano. Rasprava se vodi pred obiteljskim portretima. Leone uz biografije uglednih predaka vezuje pojedinosti o varanju i bogaćenju.",meta:"I. čin · Portreti i obiteljska predaja"},
+  {cat:"cin1",napamet:false,
+   text:"Prepričano. Fabriczy neke događaje opisuje kao slučajnost, dok ih Leone povezuje u obrazac obiteljske povijesti.",meta:"I. čin · Sukob dvaju tumačenja"},
+  {cat:"cin1",napamet:false,
+   text:"Prepričano. Leone podsjeća na majčino trovanje, Alisino utapanje i Ivanov pad. Fabriczy osporava Leoneovo tumačenje.",meta:"I. čin · Razgovor o obiteljskim smrtima"},
+  {cat:"cin1",napamet:true,
+   text:"„baruničine noćne vizite”",meta:"Leone Silberbrandtu, I. čin · Ignjat čuje razgovor s terase"},
+  {cat:"cin1",napamet:false,
+   text:"Prepričano. Nakon večere Angelika promatra portrete u crvenom salonu. Leone je uz nju dok se uzvanici razilaze.",meta:"I. čin · Početne didaskalije"},
 
-  // === II. ČIN (6) ===
-  {cat:'cin2',
-   text:'Leone mu u 2. činu predbacuje Alisinu smrt; ovaj pokušava zanijekati.',
-   meta:'— II. čin · Razotkrivanje baruničine uloge u smrti Leonine sestre Alise'},
-  {cat:'cin2',
-   text:'Psihički uzdrman činjenicom što žena vara njegova oca sa silnim muškarcima i nostalgijom za majkom.',
-   meta:'— Psihološka karakterizacija Leonea u II. činu · Višestruke traume'},
-  {cat:'cin2',
-   text:'Leone se sukobljava s liječnikom Altmannom i Silberbrandtom i otkriva odbojnost spram prava koje njihova zanimanja polažu na ljudske duše i tijela.',
-   meta:'— II. čin · Kritika institucionalnih autoriteta (medicina + religija)'},
-  {cat:'cin2',
-   text:'Slučaj Rupert-Canjeg također dramu oblikuje u socijalnom smislu. Glembajevi sebe vide iznad gradskih siromaha i običnog puka.',
-   meta:'— Socijalna dimenzija drame · Aristokratska arogancija'},
-  {cat:'cin2',
-   text:'Nažalost, čitalac ubrzo shvata da je Leon ipak bio u pravu... ali sada je kasno, jer je stari Glembajev doživio infarkt i umro.',
-   meta:'— II. čin, vrhunac · Ignjatova smrt od psihosomatskog šoka'},
-  {cat:'cin2',
-   text:'Drugi čin intenzivira konzekvence tako ocrtanih odnosa u obliku koji podsjeća na komornu dramu.',
-   meta:'— Krležijana, interpretacija · II. čin kao komorna drama'},
+  // cin2
+  {cat:"cin2",napamet:false,
+   text:"Prepričano. Leone podsjeća Ignjata da su posljednji put razgovarali poslije Alisina sprovoda. Razgovor se vraća i na smrt njegove majke.",meta:"II. čin · Obiteljska prošlost ulazi u sukob oca i sina"},
+  {cat:"cin2",napamet:false,
+   text:"Prepričano. Leone priznaje da ga je barunica nekoć očarala. Naknadno drukčije tumači taj odnos i sada ga iznosi pred ocem.",meta:"II. čin · Leoneovo sjećanje na ljeto u vili nad Lipom"},
+  {cat:"cin2",napamet:true,
+   text:"„Ne ću da šutim!”",meta:"Leone Ignjatu, II. čin · Odbija prekinuti raspravu o barunici"},
+  {cat:"cin2",napamet:true,
+   text:"„Ovo je posljednja stranica našega knjigovodstva.”",meta:"Leone Ignjatu, II. čin · Bankarski rječnik u obiteljskom obračunu"},
+  {cat:"cin2",napamet:false,
+   text:"Prepričano. Ignjat dvaput pljusne Leonea i zatim ga udari šakom. Leone se suzdrži od uzvraćanja, a Ignjat teško diše i hvata se za srce.",meta:"II. čin · Didaskalije nakon sukoba"},
+  {cat:"cin2",napamet:false,
+   text:"Prepričano. Ignjatu na završetku čina pozli. Sljedeći čin otvara se prizorom u kojemu je već na odru.",meta:"Kraj II. i početak III. čina · Prijelaz od sukoba do posljedica"},
 
-  // === III. ČIN (7) ===
-  {cat:'cin3',napamet:true,
-   text:'Cvrkut ptica u vrtu.',
-   meta:'— Didaskalija, završetak III. čina · Metafizička ravnodušnost prirode · Ironični finale'},
-  {cat:'cin3',napamet:true,
-   text:'Dobro je rekla stara Barboczyjeva — svi su Glembajevi ubojice i varalice!',
-   meta:'— Barunica Castelli Leoneu, III. čin · Barboczyjeva legenda se zatvara · Uvod u ubojstvo'},
-  {cat:'cin3',napamet:true,
-   text:'Sve što je ona godinama krala od Glembaya, ja sam to uzeo natrag.',
-   meta:'— Leone barunici, III. čin · Konflikt za nasljedstvo · Priprema ubojstva'},
-  {cat:'cin3',
-   text:'Neka izvole otići u neki Stundenhotel.',
-   meta:'— Barunica Leoneu, III. čin · Baruničina dekadencija · Dvojezičnost (njem. „Stundenhotel")'},
-  {cat:'cin3',
-   text:'Angelika želi zadržati Leonea, on uzima škare sa stola, ali barunica instinktivno poleti kroz vrata van.',
-   meta:'— Didaskalija III. čina · Trenutak prije ubojstva · Škare kao simbol'},
-  {cat:'cin3',
-   text:'Sluga reče da je gospon doktor zaklao barunicu te istrči natrag.',
-   meta:'— Didaskalija III. čina · Off-stage ubojstvo (grčka tehnika) · Objava smrti'},
-  {cat:'cin3',
-   text:'Angelika, kao lutka, stoji nepomično.',
-   meta:'— Didaskalija III. čina · Paraliza svjedoka · Simbolični tableau'},
+  // cin3
+  {cat:"cin3",napamet:true,
+   text:"„Cvrkut ptica u vrtu.”",meta:"Završna didaskalija, III. čin · Jutarnji zvuk nakon objave ubojstva"},
+  {cat:"cin3",napamet:false,
+   text:"Prepričano. Charlotte pred Leoneom i Angelikom ponavlja Barboczyjevu optužbu na njemačkom jeziku.",meta:"III. čin · Obiteljska se predaja vraća pred rasplet"},
+  {cat:"cin3",napamet:false,
+   text:"Prepričano. Puba telefonom otkriva razmjere poslovnoga sloma. Leone Angeliki iznosi sumnju da je Ignjat krivotvorio baruničine isplatne naloge i mjenice.",meta:"III. čin · Financijski slom obitelji"},
+  {cat:"cin3",napamet:false,
+   text:"Prepričano. Charlotte pred mrtvim Ignjatom vrijeđa Leonea i Angeliku i govori o hotelu s naplatom po satu.",meta:"III. čin · Završni sukob i njemačka riječ Stundenhotel"},
+  {cat:"cin3",napamet:false,
+   text:"Prepričano. Angelika pokuša zadržati Leonea. On je odgurne, uzme škare, a Charlotte pobjegne. Nasilje se čuje izvan sobe.",meta:"III. čin · Didaskalije prije objave ubojstva"},
+  {cat:"cin3",napamet:true,
+   text:"„Gospodin doktor zaklali su barunicu!”",meta:"Sluga, III. čin · Replika kojom se objavljuje ubojstvo izvan prizora"},
+  {cat:"cin3",napamet:true,
+   text:"„kao lutka u kabinetu voštanih kipova”",meta:"Završna didaskalija, III. čin · Angelikina nepomičnost"},
 
-  // === LEONE — karakterizacija (4) ===
-  {cat:'leone',
-   text:'Leone Glembay – glavni lik drame; intelektualac i poznavaoc umjetnosti i doktor filozofije koji svoje predke smatra upravo suprotnim od obrazovanog.',
-   meta:'— Karakterizacija Leonea · Intelektualac protiv vlastite klase'},
-  {cat:'leone',
-   text:'Obučen u frak te uvijek imao lulu u ustima; srednjovječni prosijedi muškarac rijetke bijele brade bez brkova; fizički nemiran što nam već pokazuje njegovu labilnost, neurotičnost i uznemirenost.',
-   meta:'— Vanjski portret Leonea · Fizička manifestacija unutarnje nestabilnosti'},
-  {cat:'leone',
-   text:'Ta borba protiv Glembaya u sebi borba je protiv vlastitog biološkog naslijeđa, protiv Glembayevske krvi koje je Leone toliko svjestan.',
-   meta:'— Interpretacija Leoneove tragične dinamike · Svijest koja ne spašava'},
-  {cat:'leone',
-   text:'U središtu drame je Leone Glembay, kompleksan i senzibilan lik, izdvojen od svoje obitelji, koji se cijelog života pokušava riješiti onoga „glembajevskog" u sebi.',
-   meta:'— Lektire.hr · Sinteza karakterizacije Leonea · Izoliranost + pokušaj bijega'},
+  // leone
+  {cat:"leone",napamet:true,
+   text:"„borim protiv Glembaja u samome sebi!”",meta:"Leone Angeliki, III. čin · Sukob s obiteljskim obrascem"},
+  {cat:"leone",napamet:false,
+   text:"Prepričano. Didaskalija s početka prikazuje Leonea u fraku, s lulom i nemirnim rukama. Nemir je vidljiv prije otvorenih optužbi.",meta:"I. čin · Vanjski portret Leonea"},
+  {cat:"leone",napamet:true,
+   text:"„mržnja na samoga sebe”",meta:"Leone Angeliki, III. čin · Obiteljski sukob prepoznaje u sebi"},
+  {cat:"leone",napamet:false,
+   text:"Prepričano. Leone nakon jedanaest godina izbivanja ponovno susreće obitelj. Pokušava se razdvojiti od njezinih postupaka, a u završnici joj se približava vlastitim nasiljem.",meta:"Od povratka do raspleta · Karakterizacija Leonea"},
 
-  // === TEME I IDEJE (6) ===
-  {cat:'tema',napamet:true,
-   text:'Svi su Glembajevi prokleti — ubojice i varalice.',
-   meta:'— Stara Barboczyjeva (legenda) · Proročanstvo koje se u III. činu ostvaruje · Tematski temelj drame'},
-  {cat:'tema',
-   text:'Privid — bogatstvo, ljepota, sreća, moć · Istina — lažljivci, kradljivci, ubojice, preljubnici.',
-   meta:'— Tematska osa Glembajevih · Glavni kontrast drame'},
-  {cat:'tema',
-   text:'Rasipništvo, ludilo, ubojstva i samoubojstva rješenja su svih glembajevskih kriza.',
-   meta:'— Sinteza obiteljskog obrasca · Patološki načini rješavanja problema'},
-  {cat:'tema',
-   text:'Tema drame je propast bogate i ugledne aristokratske obitelji Glembaj.',
-   meta:'— Osnovna tematska formulacija · Središte drame'},
-  {cat:'tema',
-   text:'Nedostatak savjesti, kao najveća emocija koja nedostaje Glembajevima, duboko tišti Leonea.',
-   meta:'— Leoneova etička dilema · Moralni manjak kao klasni obrazac'},
-  {cat:'tema',
-   text:'Krvavo bogatstvo obitelji Glembaj prikuplja se kroz generacije moralnih kompromisa, korupcije i eksploatacije radnika.',
-   meta:'— Socijalna dimenzija · Marksistička dimenzija Krležine kritike'},
+  // tema
+  {cat:"tema",napamet:true,
+   text:"„Glembajevi su ubojice!”",meta:"Leone Angeliki, III. čin · Nakon sjećanja na obiteljsku predaju"},
+  {cat:"tema",napamet:false,
+   text:"Prepričano. Obiteljski portreti i obljetnica prikazuju ugled bankarske kuće. Optužbe u razgovoru i vijesti o mjenicama pokazuju kako se taj ugled održavao.",meta:"I. i III. čin · Javni ugled i privatni postupci"},
+  {cat:"tema",napamet:false,
+   text:"Prepričano. Priče o smrtima i obiteljskim prijeporima dolaze iz razgovora likova koji događaje pamte i tumače različito.",meta:"I. i II. čin · Obiteljska prošlost"},
+  {cat:"tema",napamet:false,
+   text:"Prepričano. Iste noći raspadaju se odnosi u kući i dolazi na vidjelo poslovni slom bankarske firme.",meta:"III. čin · Propast obitelji i poslovanja"},
+  {cat:"tema",napamet:false,
+   text:"Prepričano. Angelika Leoneu govori da samospoznaja može dati snagu za otpor nagonima. Njegov završni postupak dovodi tu mogućnost u pitanje.",meta:"III. čin · Samospoznaja i odgovornost"},
+  {cat:"tema",napamet:false,
+   text:"Prepričano. Puba želi javno obraniti barunicu zbog slučaja Rupert–Canjeg. Leone odbija da se njegova pomoć Faniki upotrijebi za obiteljski ugled.",meta:"I. čin · Društvena nepravda i javna slika"},
 
-  // === KRLEŽA O DJELU (4) ===
-  {cat:'krleza',napamet:true,
-   text:'Glembajevi su neka vrsta dekorativnog panoa naslikanog po motivu jedne građanske civilizacije na odlasku u agoniju, i imaju karakter poetskog lirskog poniranja u sve elemente takozvane psihološke drame.',
-   meta:'— Krleža o vlastitom djelu · Autorova samointerpretacija'},
-  {cat:'krleza',napamet:true,
-   text:'Glembajevi su u hrvatsku književnost došli 40 godina prekasno.',
-   meta:'— Krleža o vlastitom djelu · Povratak klasičnoj formi u avangardnom vremenu'},
-  {cat:'krleza',
-   text:'Krleži je uzor bio Henrik Ibsen zbog čega je ova drama pisana po uzoru nordijske škole 90-ih godina te je ibsenski konkretna.',
-   meta:'— Kritička interpretacija · Ibsen kao uzor Krležine dramske forme'},
-  {cat:'krleza',
-   text:'Ciklus je sam po sebi realističko-analitički, a drama kvalitativna.',
-   meta:'— Krležijana, klasifikacija · Glembajevski ciklus kao Krležina 3. dramska faza'},
+  // krleza
+  {cat:"krleza",napamet:true,
+   text:"„dijaloge po uzoru nordijske škole devedesetih godina”",meta:"Krležino osječko predavanje, 1928. · Ulomak prenosi Krležijana, natuknica Drame"},
+  {cat:"krleza",napamet:true,
+   text:"„unutarnji raspon psihološke napetosti”",meta:"Krležino osječko predavanje, 1928. · Ulomak prenosi Krležijana, natuknica Drame"},
+  {cat:"krleza",napamet:false,
+   text:"Prepričano. U glembajevskim dramama sukob pokreću razgovori u kojima postupno izlaze na vidjelo raniji postupci. Taj se način gradnje može povezati s Ibsenovom analitičkom dramom.",meta:"Književni kontekst · Krležijana, natuknica Drame"},
+  {cat:"krleza",napamet:false,
+   text:"Prepričano. Krležino osječko predavanje opisuje odmak od ranijega oslanjanja na vanjsku radnju prema psihološki napetim dijalozima.",meta:"Krležino osječko predavanje, 1928. · Krležijana, natuknica Drame"},
 
-  // === KONTEKST (5) ===
-  {cat:'kontekst',
-   text:'Gospoda Glembajevi. Drama u tri čina iz života jedne agramerske patricijske obitelji.',
-   meta:'— Puni naslov + podnaslov drame (1928., DHK) · Autorsko samopoimanje'},
-  {cat:'kontekst',
-   text:'Zbiva se jedne noći, kasnog ljeta, godinu dana prije Rata 1914-18, u kući imućne bankarske obitelji Glembay.',
-   meta:'— Didaskalija mjesta i vremena · Ključne činjenice scene'},
-  {cat:'kontekst',
-   text:'Prvi put izvedena 14. II. 1929., u zagrebačkom HNK, u režiji A. Verlija.',
-   meta:'— Bibliografska činjenica · Praizvedba Glembajevih'},
-  {cat:'kontekst',
-   text:'Razgovor se djelomično vodi na njemačkome - uobičajenom načinu izražavanja visokoga zagrebačkog društva prije I. svj. rata.',
-   meta:'— Krležijana o dvojezičnosti drame · Autentičnost austrougarske buržoazije'},
-  {cat:'kontekst',
-   text:'Ciklus drama o Glembajevima (Gospoda Glembajevi 1928., U agoniji 1928., Leda 1931.) zajedno s proznim fragmentima novelističkog oblika o nekim junacima te dramske trilogije najsnažnije su Krležino dramsko ostvarenje.',
-   meta:'— Glembajevski ciklus · 3 drame + 11 novela · Krležin vrhunac'},
+  // kontekst
+  {cat:"kontekst",napamet:false,
+   text:"Prepričano. Drama je objavljena 1928. u Zagrebu. Podnaslov je određuje kao dramu u tri čina iz života agramerske patricijske obitelji.",meta:"Bibliografski podatak · Krležijana, natuknica Gospoda Glembajevi"},
+  {cat:"kontekst",napamet:false,
+   text:"Prepričano. Radnja traje od oko jedan do oko pet ujutro tijekom kasnoljetne noći godinu prije Prvoga svjetskog rata.",meta:"Vremenska napomena uz popis lica drame"},
+  {cat:"kontekst",napamet:false,
+   text:"Prepričano. Praizvedba je održana 14. veljače 1929. u zagrebačkom HNK-u u režiji Alfonsa Verlija.",meta:"Kazališni podatak · Krležijana, natuknica Gospoda Glembajevi"},
+  {cat:"kontekst",napamet:false,
+   text:"Prepričano. U razgovorima se izmjenjuju hrvatski i njemački. Ta je izmjena obilježje govora dijela zagrebačkog višeg društva uoči Prvoga svjetskog rata.",meta:"Jezični kontekst · Krležijana, natuknica Gospoda Glembajevi"},
+  {cat:"kontekst",napamet:false,
+   text:"Prepričano. Glembajevski ciklus povezuje tri drame, Gospodu Glembajeve, U agoniji i Ledu, te jedanaest proznih tekstova.",meta:"Krležijana, natuknica Glembajevi"},
+
 ];
 
 let cit2Active = 'all';
 
 function renderCit2() {
-  const el = document.getElementById('cit-grid2');
-  if (!el) return;
-  const show = cit2Active === 'all' ? CIT_DATA2 : CIT_DATA2.filter(c => c.cat === cit2Active);
-  el.innerHTML = show.map((c,i) => buildCitHTML(c,i)).join('');
+  const grid = document.getElementById('cit-grid2');
+  if (!grid) return;
+  let stars = [];
+  try {
+    const saved = JSON.parse(localStorage.getItem('mt.hrv.h16.cit_stars') || '[]');
+    if (Array.isArray(saved)) stars = saved;
+  } catch {}
+  const entries = CIT_DATA2.map((entry, index) => ({entry, index})).filter(({entry, index}) =>
+    cit2Active === 'all' || (cit2Active === 'stars' ? stars.includes(index) : entry.cat === cit2Active)
+  );
+  if (!entries.length) {
+    grid.textContent = 'Još nemaš spremljenih zapisa.';
+    return;
+  }
+  grid.innerHTML = entries.map(({entry, index}) => buildCitHTML(entry, index)).join('');
+  grid.querySelectorAll('.featured-quote').forEach((card, position) => {
+    const {entry, index} = entries[position];
+    if (!entry.napamet) card.querySelector('.fq-mark').textContent = '≈';
+    const copy = card.querySelector('.fq-copy');
+    copy.setAttribute('aria-label', 'Kopiraj zapis s izvorom');
+    const star = document.createElement('button');
+    star.type = 'button';
+    star.className = 'fq-copy';
+    const active = stars.includes(index);
+    star.textContent = active ? '★' : '☆';
+    star.setAttribute('aria-label', active ? 'Ukloni iz spremljenih' : 'Spremi zapis');
+    star.setAttribute('aria-pressed', String(active));
+    star.addEventListener('click', () => {
+      const updated = active ? stars.filter(value => value !== index) : [...stars, index];
+      try { localStorage.setItem('mt.hrv.h16.cit_stars', JSON.stringify(updated)); } catch {}
+      renderCit2();
+    });
+    copy.before(star);
+  });
+  const query = document.getElementById('cit-search')?.value;
+  if (query && typeof citSearch === 'function') citSearch(query);
 }
 
 function citFilter2(cat, btn) {
-  document.querySelectorAll('#cit-filter-row .cit-fbt').forEach(b => b.classList.remove('on'));
+  document.querySelectorAll('#cit-filter-row .cit-fbt').forEach(button => button.classList.remove('on'));
   btn.classList.add('on');
   cit2Active = cat;
-  // Handle 'stars' filter — show only starred items
-  if(cat === 'stars'){
-    try{
-      const stars = JSON.parse(localStorage.getItem('mt.hrv.h16.cit_stars')||'[]');
-      const el = document.getElementById('cit-grid2');
-      if(!el) return;
-      const show = CIT_DATA2.filter((c,i)=>stars.includes(i));
-      if(show.length===0){
-        el.innerHTML = '<div class="box-int" style="margin-top:12px"><div class="box-int-txt">Još nemaš označenih citata. Klikni ⭐ na citatu da ga dodaš u favorite.</div></div>';
-        return;
-      }
-      el.innerHTML = show.map((c,i)=>buildCitHTML(c,i)).join('');
-      return;
-    }catch(e){}
-  }
   renderCit2();
 }
 
@@ -5397,21 +5234,21 @@ const POJM_DATA2 = [
   {kat:'drama',term:'Didaskalija',def:'<strong>Scenska uputa</strong> u drami — opis scene, kostima, mimike, pokreta. Krleža piše <em>opširne didaskalije</em> (romansijerska razrada) — svaki čin ima minuciozan scenski opis.'},
 
   // === DRAMSKE TEHNIKE (10) ===
-  {kat:'tehnika',term:'Klasično jedinstvo mjesta',def:'<strong>Sva radnja na jednom mjestu</strong> — Aristotelov ideal. Glembajevi: cijela drama u palači Glembay u Zagrebu (salon).'},
+  {kat:'tehnika',term:'Klasično jedinstvo mjesta',def:'Radnja je prostorno ograničena na kuću Glembajevih. I. čin odvija se u crvenom salonu, II. u bidermajerskoj gostinskoj sobi, a III. u Ignjatovoj modroj spavaćoj sobi.'},
   {kat:'tehnika',term:'Klasično jedinstvo vremena',def:'<strong>Radnja u ograničenom vremenu</strong> — klasično u jednom danu. Glembajevi: <em>jedna ljetna noć 1913., 1-5 ujutro</em>. Sažetost = intenzitet.'},
   {kat:'tehnika',term:'Klasično jedinstvo radnje',def:'<strong>Jedna središnja radnja</strong> bez sporednih linija. Glembajevi: Leoneov povratak → sukobi → dvije smrti → rasplet. Kontinuirana kronologija.'},
   {kat:'tehnika',term:'Psihološki dijalog',def:'<strong>Razgovor koji otkriva unutrašnjost likova.</strong> Krležini dijalozi nisu razmjena informacija nego <em>oružja u sukobu</em>. Podtekst važniji od teksta.'},
   {kat:'tehnika',term:'Opširna replika',def:'<strong>Duga govorna jedinica lika</strong> — esejska refleksija usred drame. Leoneove replike u II. činu su pravi eseji o filozofiji, moralu, obitelji.'},
-  {kat:'tehnika',term:'Retroaktivno razotkrivanje',def:'<strong>Ibsenova tehnika</strong> — prošlost polako izlazi na vidjelo kroz dijalog. Glembajevi: baruničina prošlost (zabavljačica, preljubnica) otkriva se u II. činu.'},
+  {kat:'tehnika',term:'Retroaktivno razotkrivanje',def:'<strong>Ibsenova tehnika</strong> — prošlost polako izlazi na vidjelo kroz dijalog. Glembajevi: Leoneova veza s barunicom otkriva se u II. činu.'},
   {kat:'tehnika',term:'Ibsenova dramaturgija',def:'<strong>Skandinavska škola 90-ih godina 19. st.</strong> Obilježja: retroaktivnost, psihološka analiza, tragični kraj kroz spoznaju. Krleža eksplicitno uzima Ibsena za uzor.'},
-  {kat:'tehnika',term:'Off-stage nasilje',def:'<strong>Nasilje se događa izvan scene</strong> — grčka tehnika. Ubojstvo barunice u III. činu je off-stage: samo zvukovi (lupanje vrata, staklo, povici).'},
-  {kat:'tehnika',term:'Podtekst',def:'<strong>Ono što se ne kaže, ali se osjeća.</strong> Ignjat u I. činu čuje Leonin šapat — prisutan je, ali tih. Cijeli II. čin je posljedica tog podteksta.'},
+  {kat:'tehnika',term:'Off-stage nasilje',def:'<strong>Nasilje se događa izvan scene</strong> — grčka tehnika. Ubojstvo barunice u III. činu je off-stage: čuju se udarci i povici, a sluga javlja što se dogodilo.'},
+  {kat:'tehnika',term:'Podtekst',def:'Ono što sugovornik ne kaže izravno. Kad Leone traži diskreciju od Silberbrandta, neizravno ga optužuje za vezu s barunicom. Ignjat ih čuje s terase.'},
   {kat:'tehnika',term:'Tableau vivant',def:'<strong>Scenska slika</strong> — zaustavljen kadar. Na kraju III. čina Angelika „stoji nepomično kao lutka" — tableau vivant koji simbolizira paralizu svjedoka.'},
 
   // === STILSKA SREDSTVA (10) ===
   {kat:'stil',term:'Simbol',def:'<strong>Konkretni element s prenesenim značenjem.</strong> Glembajevi: <em>portreti</em> = obiteljsko prokletstvo, <em>škare</em> = oružje, <em>noć</em> = moralni mrak, <em>zlatar</em> = izvorni grijeh.'},
-  {kat:'stil',term:'Metafora',def:'<strong>Preneseno značenje.</strong> „Borim se protiv Glembaya u sebi" (Leone). „Dekorativni pano civilizacije u agoniji" (Krleža o djelu). Često sintetska.'},
-  {kat:'stil',term:'Ironija',def:'<strong>Govori jedno, misli drugo.</strong> Leone u razgovoru s Fabriczyjem (hvali glembajevske dobročinitelje, a razotkriva ih kao ubojice). „Cvrkut ptica" kao finalno kontrapuntna ironija.'},
+  {kat:'stil',term:'Metafora',def:'<strong>Preneseno značenje.</strong> Leone borbom s Glembajem u sebi opisuje otpor vlastitim osobinama koje prepoznaje i u obitelji.'},
+  {kat:'stil',term:'Ironija',def:'Iz nesklada između iskaza i njegova smisla proizlazi ironija u Leoneovim razgovorima s Fabriczyjem. Završna didaskalija s cvrkutom ptica može djelovati kao kontrast tragediji.'},
   {kat:'stil',term:'Kontrast',def:'<strong>Suprotstavljanje.</strong> Glavni: <em>privid ↔ istina</em>. Sporedni: umjetnost ↔ materijalizam, razum ↔ instinkt, pojedinac ↔ klasa, život ↔ smrt, hrvatski ↔ njemački.'},
   {kat:'stil',term:'Hiperbola',def:'<strong>Pretjerivanje.</strong> Leoneove optužbe u II. činu, baruničini izljevi u III. činu. Dramska intenzivnost kroz pretjerivanje.'},
   {kat:'stil',term:'Aluzija',def:'<strong>Upućivanje na drugo djelo/osobu.</strong> Kant, Euler, logika (I. čin — Leoneov razgovor s Angelikom). Barboczyjeva (fiktivna legenda). Intelektualni kontekst lika.'},
@@ -5422,14 +5259,14 @@ const POJM_DATA2 = [
 
   // === LIKOVI (10) ===
   {kat:'likovi',term:'Leone Glembay',def:'<strong>Glavni lik.</strong> 38 god., slikar, dr. filozofije, sin Ignjata iz prvog braka. <em>11 godina u Europi.</em> Neurotičan, labilan. Ključna izjava: „borim se protiv Glembaya u sebi". Završi kao ubojica.'},
-  {kat:'likovi',term:'Ignjat Glembay',def:'<strong>Glava obitelji.</strong> 69 god., bankar, direktor Glembay Ltd., Leoneov otac. Predstavlja materijalizam i patrijarhalni autoritet. <em>Umire od infarkta u 2. činu</em> kad shvati istinu o ženi.'},
-  {kat:'likovi',term:'Barunica Charlotte Castelli-Glembay',def:'<strong>Ignjatova druga žena (maćeha)</strong>, 45 god. „Beatrice" u tekstu. Bivša zabavljačica, manipulativna, preljubnica (sa Silberbrandtom). Optužena za smrti u obitelji. <strong>Leone je ubije škarama.</strong>'},
-  {kat:'likovi',term:'Sestra Angelika Glembay',def:'<strong>Dominikanka, udovica brata Ivana</strong>, 29 god. Rođena <em>barunica Zygtmuntowicz Beatrix</em>. Suprug Ivan se ubio. <em>Leoneova platonska ljubav.</em> Na kraju III. čina „stoji kao lutka".'},
+  {kat:'likovi',term:'Ignjat Glembay',def:'<strong>Glava obitelji.</strong> 69 god., bankar, direktor Glembay Ltd., Leoneov otac. Predstavlja materijalizam i patrijarhalni autoritet. <em>Ruši se na kraju drugoga čina.</em> U trećem činu obitelj se okuplja uz njegov odar.'},
+  {kat:'likovi',term:'Barunica Charlotte Castelli-Glembay',def:'<strong>Ignjatova druga žena</strong>, Oliverova majka i Leoneova maćeha. Ima 45 godina.'},
+  {kat:'likovi',term:'Sestra Angelika Glembay',def:'<strong>Leoneova šogorica</strong>, dominikanka, udovica Ivana Glembaya. Rođena je kao Beatrix Zygmuntowicz. Leone joj se obraća imenom Beatrice.'},
   {kat:'likovi',term:'Titus Andronicus Fabriczy-Glembay',def:'<strong>Bratić Ignjata</strong>, 69 god., umirovljeni veliki župan. Konzervativan, štiti čast obitelji. Iznosi <em>Barboczyjevu legendu</em> u I. činu.'},
-  {kat:'likovi',term:'Dr. Silberbrandt',def:'<strong>Ispovjednik barunice Castelli.</strong> Klerik. <em>Tajni ljubavnik barunice</em>. Lažljivac, hipokrit. Leone ga razotkriva u I. činu šapatom.'},
-  {kat:'likovi',term:'Dr. Paul Altmann',def:'<strong>Liječnik obitelji.</strong> Predstavnik medicinske racionalnosti. Leone se sukobljava s njim (kritika prava na ljudska tijela i duše). Prisutan kada Ignjat umire.'},
+  {kat:'likovi',term:'Dr. Silberbrandt',def:'Baruničin ispovjednik i odgojitelj njezina sina Olivera. Zbog Leoneove primjedbe o noćnim posjetima traži objašnjenje na početku drugoga čina.'},
+  {kat:'likovi',term:'Dr. Paul Altmann',def:'Obiteljski liječnik. Puba opisuje njegov pokušaj da pomogne Ignjatu. Altmann u trećem činu govori o prestanku rada srca.'},
   {kat:'likovi',term:'Dr. Puba Fabriczy',def:'<strong>Mladi pravni zastupnik obitelji.</strong> Brani Glembajeve od socijalističkog tiska zbog slučaja Rupert-Canjeg. Predstavlja generaciju koja nasljeđuje glembajevštinu.'},
-  {kat:'likovi',term:'Alisa, Ivan, majka Leoneova',def:'<strong>Pokojni članovi</strong> — ne pojavljuju se na sceni. Alisa (sestra) — sumnjivo „samoubojstvo". Ivan (stariji brat) — samoubojstvo. Majka — samoubojstvo. Dokazi glembajevskog prokletstva.'},
+  {kat:'likovi',term:'Alis, Ivan i Leoneova majka',def:'Njihove smrti prethode radnji. Ivanov pad Leone i Fabriczy različito tumače. Alis se utopila, a majka je umrla nakon prevelike doze veronala.'},
   {kat:'likovi',term:'Stara Barboczyjeva',def:'<strong>Plemenitašica udana za jednog Glembaya</strong> (samo kao <em>legenda</em>, ne pojavljuje se). Izrekla legendu: „Svi Glembajevi su prokleti — ubojice i varalice". Ključni motiv cijele drame.'},
 
   // === MODERNA / AVANGARDA (8) ===
@@ -5437,10 +5274,10 @@ const POJM_DATA2 = [
   {kat:'moderna',term:'Ekspresionizam',def:'<strong>Avangardni pokret</strong> ranog 20. st. — naglasak na intenzivnom, deformiranom doživljaju. Krležina rana faza (1914.-1925.) = ekspresionizam. A. B. Šimić = hrv. ekspresionistički pjesnik.'},
   {kat:'moderna',term:'Avangarda',def:'<strong>Književni pokreti 1. polovice 20. st.</strong> koji razbijaju tradicionalnu formu — ekspresionizam, futurizam, dadaizam, nadrealizam. Krleža prolazi kroz avangardu.'},
   {kat:'moderna',term:'Antun Gustav Matoš',def:'<strong>1873.–1914.</strong> Ključna figura hrv. moderne. Pjesme, novele, kritike. Urbanost, estetizam. U katalogu matura: <em>Camao, Cvijet sa raskršća, Kip domovine leta 188*</em>.'},
-  {kat:'moderna',term:'Vladimir Nazor',def:'<strong>1876.–1949.</strong> Pjesnik moderne — poezija prirode, mitologije, heroizma. ispitno djelo 2026 (izbor iz poezije).'},
-  {kat:'moderna',term:'Silvije Strahimir Kranjčević',def:'<strong>1865.–1908.</strong> Prelazni pjesnik između realizma i moderne. Biblijske/filozofske teme. ispitno djelo 2026 (izbor iz poezije).'},
-  {kat:'moderna',term:'Antun Branko Šimić',def:'<strong>1898.–1925.</strong> Hrv. ekspresionistički pjesnik. Kratka poezija, intenzivni doživljaj. ispitno djelo 2026 (izbor iz poezije).'},
-  {kat:'moderna',term:'Tin Ujević',def:'<strong>1891.–1955.</strong> Pjesnik moderne/avangarde. Simbolizam + ekspresionizam. Najveći hrv. pjesnik 20. st. ispitno djelo 2026 (izbor iz poezije).'},
+  {kat:'moderna',term:'Vladimir Nazor',def:'<strong>1876.–1949.</strong> Pjesnik moderne — poezija prirode, mitologije, heroizma. djelo za čitanje (izbor iz poezije).'},
+  {kat:'moderna',term:'Silvije Strahimir Kranjčević',def:'<strong>1865.–1908.</strong> Prelazni pjesnik između realizma i moderne. Biblijske/filozofske teme. djelo za čitanje (izbor iz poezije).'},
+  {kat:'moderna',term:'Antun Branko Šimić',def:'<strong>1898.–1925.</strong> Hrv. ekspresionistički pjesnik. Kratka poezija, intenzivni doživljaj. djelo za čitanje (izbor iz poezije).'},
+  {kat:'moderna',term:'Tin Ujević',def:'<strong>1891.–1955.</strong> Pjesnik moderne/avangarde. Simbolizam + ekspresionizam. Najveći hrv. pjesnik 20. st. djelo za čitanje (izbor iz poezije).'},
 
   // === KRLEŽIN OPUS (9) ===
   {kat:'krleza',term:'Miroslav Krleža',def:'<strong>1893.–1981.</strong> Najznačajniji hrv. književnik 20. st. Rođen i umro u Zagrebu. Opus: 40+ svezaka. Direktor Leksikografskog zavoda od 1950.'},
@@ -5455,11 +5292,11 @@ const POJM_DATA2 = [
 
   // === SUVREMENI AUTORI (8) ===
   {kat:'autori',term:'Henrik Ibsen',def:'<strong>1828.–1906.</strong> Norveški dramatičar. Uzor Krleži za Glembajeve. Drame: <em>Duhovi, Lutkina kuća, Hedda Gabler</em>. Skandinavska škola: retroaktivnost, psihologija.'},
-  {kat:'autori',term:'Ranko Marinković',def:'<strong>1913.–2001.</strong> Hrv. pisac 2. polovice 20. st. ispitno djelo 2026: <em>Kiklop</em> (1965., D22). Intelektualac-outsider kao kod Krleže.'},
-  {kat:'autori',term:'Vjenceslav Novak',def:'<strong>1859.–1905.</strong> Hrv. realist. Glavno djelo: <em>Posljednji Stipančići</em> (1899., D16). Prethodnik Glembajevih — propast hrv. građanske obitelji. ispitno djelo 2026.'},
-  {kat:'autori',term:'Dostojevski',def:'<strong>Fjodor Mihajlovič Dostojevski</strong> (1821.-1881.). Ruski romanopisac. ispitno djelo 2026: <em>Zločin i kazna</em> (1866., D07). Paralela s Glembajevima: pitanje filozofije ubojstva.'},
-  {kat:'autori',term:'Kafka',def:'<strong>Franz Kafka</strong> (1883.-1924.). Praški njemački pisac. ispitno djelo 2026: <em>Preobražaj</em> (1915., D08). Paralela: raspad pojedinca u obitelji.'},
-  {kat:'autori',term:'Camus',def:'<strong>Albert Camus</strong> (1913.-1960.). Francuski pisac. ispitno djelo 2026: <em>Stranac</em> (1942., D09). Paralela s Leoneom: apsurd, otuđenje, ubojstvo.'},
+  {kat:'autori',term:'Ranko Marinković',def:'<strong>1913.–2001.</strong> Hrv. pisac 2. polovice 20. st. djelo za čitanje: <em>Kiklop</em> (1965., D22). Intelektualac-outsider kao kod Krleže.'},
+  {kat:'autori',term:'Vjenceslav Novak',def:'<strong>1859.–1905.</strong> Hrv. realist. Glavno djelo: <em>Posljednji Stipančići</em> (1899., D16). Prethodnik Glembajevih — propast hrv. građanske obitelji. djelo za čitanje.'},
+  {kat:'autori',term:'Dostojevski',def:'<strong>Fjodor Mihajlovič Dostojevski</strong> (1821.-1881.). Ruski romanopisac. djelo za čitanje: <em>Zločin i kazna</em> (1866., D07). Paralela s Glembajevima: pitanje filozofije ubojstva.'},
+  {kat:'autori',term:'Kafka',def:'<strong>Franz Kafka</strong> (1883.-1924.). Praški njemački pisac. djelo za čitanje: <em>Preobražaj</em> (1915., D08). Paralela: raspad pojedinca u obitelji.'},
+  {kat:'autori',term:'Camus',def:'<strong>Albert Camus</strong> (1913.-1960.). Francuski pisac. djelo za čitanje: <em>Stranac</em> (1942., D09). Paralela s Leoneom: apsurd, otuđenje, ubojstvo.'},
   {kat:'autori',term:'Šoljan, Slamnig, Mihalić',def:'<strong>Hrv. pisci „krugovaši"</strong> (1950.-e). Nasljednici Krležinog modernističkog duha. Prva hrv. generacija nakon Krleže.'},
   {kat:'autori',term:'DHK (Društvo hrvatskih književnika)',def:'<strong>Udruga hrv. pisaca</strong> osnovana 1900. Glembajevi objavljeni 1928. u nakladi DHK. Glavni izdavač hrv. književnosti.'},
 ];
@@ -5667,7 +5504,7 @@ function toggleSidebar(){var s=document.getElementById('sidebar'),o=document.get
  * 
  * 🚨 PRODUCTION TODO:
  * - Tier provjera mora ići preko Supabase (auth.uid() → user_subscriptions tablica)
- * - Trenutno mock kroz localStorage 'mt.pro_mode' = 'free' | 'standard' | 'pro'
+ * - Plan dolazi iz računa (window.__mtPlan, postavlja racun.js)
  * - Dnevni limiti se moraju validirati na backendu
  * 
  * Verzija: 1.0
@@ -5839,7 +5676,6 @@ function toggleSidebar(){var s=document.getElementById('sidebar'),o=document.get
   // ════════════════════════════════════════════════
   
   const STORAGE_KEYS = {
-    tier: 'mt.pro_mode',
     daily_usage: 'mt.daily_usage',
     weekly_usage: 'mt.weekly_usage',
   };
@@ -5854,7 +5690,7 @@ function toggleSidebar(){var s=document.getElementById('sidebar'),o=document.get
    */
   function getTier() {
     try {
-      const stored = localStorage.getItem(STORAGE_KEYS.tier);
+      const stored = window.__mtPlan;
       if (stored === 'pro' || stored === 'standard') return stored;
       return 'free';
     } catch (e) {
@@ -5865,33 +5701,11 @@ function toggleSidebar(){var s=document.getElementById('sidebar'),o=document.get
   /**
    * Postavlja tier (mock — produkcija ovo radi preko Supabase).
    */
-  function setTier(tier) {
-    if (!['free', 'standard', 'pro'].includes(tier)) {
-      console.error('[tier_helper] Invalid tier:', tier);
-      return false;
-    }
-    try {
-      if (tier === 'free') {
-        localStorage.removeItem(STORAGE_KEYS.tier);
-      } else {
-        localStorage.setItem(STORAGE_KEYS.tier, tier);
-      }
-      return true;
-    } catch (e) {
-      return false;
-    }
-  }
 
   /**
    * Toggle tier (free → standard → pro → free)
    * Koristi se u dev mode-u.
    */
-  function toggleTier() {
-    const current = getTier();
-    const next = current === 'free' ? 'standard' : (current === 'standard' ? 'pro' : 'free');
-    setTier(next);
-    return next;
-  }
 
   /**
    * Provjerava ima li korisnik feature.
@@ -6108,10 +5922,6 @@ function toggleSidebar(){var s=document.getElementById('sidebar'),o=document.get
         
         <div class="mt-paywall-footer">
           <a href="/pretplata" class="mt-paywall-link">Vidi sve tier opcije →</a>
-          <span class="mt-paywall-divider">·</span>
-          <button type="button" class="mt-paywall-link mt-paywall-link-btn" onclick="MT.Tier.toggleTierDevMode()">
-            🧪 Dev: Toggle tier (trenutno: \${getTier().toUpperCase()})
-          </button>
         </div>
       </div>
     \`;
@@ -6131,25 +5941,10 @@ function toggleSidebar(){var s=document.getElementById('sidebar'),o=document.get
     }
   }
 
-  function subscribe(tier) {
-    // 🚨 PRODUCTION TODO: Stripe Checkout integration
-    // Plan: Stripe Checkout Session → success_url: /pretplata/success?tier=X
-    // Backend writes to Supabase user_subscriptions, then redirects back
-    
-    // For now: mock behavior — set tier, close paywall, reload
-    if (confirm(\`🚧 Pretplata u izradi (Stripe checkout uskoro).\\n\\nMock: Postaviti tier na \${tier === 'pro' ? 'Pro 19,99€' : 'Standard 9,99€'}/mj?\\n\\nKliknite OK za mock pretplatu.\`)) {
-      setTier(tier);
-      closePaywall();
-      location.reload();
-    }
+  function subscribe() {
+    location.href = '/pretplata';
   }
 
-  function toggleTierDevMode() {
-    const next = toggleTier();
-    alert(\`🧪 Dev mode — tier postavljen na: \${next.toUpperCase()}\`);
-    closePaywall();
-    location.reload();
-  }
 
   // ════════════════════════════════════════════════
   // SIDEBAR TIER BADGE
@@ -6197,8 +5992,6 @@ function toggleSidebar(){var s=document.getElementById('sidebar'),o=document.get
   window.MT.Tier = {
     // Core
     getTier,
-    setTier,
-    toggleTier,
     getTierConfig,
     
     // Features
@@ -6215,7 +6008,6 @@ function toggleSidebar(){var s=document.getElementById('sidebar'),o=document.get
     showPaywall,
     closePaywall,
     subscribe,
-    toggleTierDevMode,
     
     // UI
     injectSidebarBadge,
@@ -6299,7 +6091,7 @@ function initSidebar(){
   items.forEach(function(item){
     var code = item.getAttribute('data-code');
     var isCurrent = code === currentCode;
-    var isPublished = PUBLISHED_CHAPTERS[code] === true;
+    var isPublished = item.classList.contains('sb-d') || PUBLISHED_CHAPTERS[code] === true;
     if(isCurrent){
       item.classList.add('active');
       item.setAttribute('aria-current','page');
@@ -6346,7 +6138,7 @@ function initSidebar(){
 }
 function detectTier(){
   var override = null;
-  try { override = localStorage.getItem('mt.user.tier'); } catch(e){}
+  override = window.__mtPlan;
   return override || 'free';
 }
 function applyTier(){
@@ -6366,7 +6158,6 @@ function applyTier(){
     }
   });
 }
-function setTierLegacy(t){ try { localStorage.setItem('mt.user.tier', t); } catch(e){} applyTier(); }
 if(document.readyState === 'loading'){
   document.addEventListener('DOMContentLoaded', function(){ initSidebar(); applyTier(); });
 } else {
@@ -6409,7 +6200,7 @@ export default function H16Chapter() {
       chapterId="H16"
       bodyHtml={BODY_HTML}
       stylesCss={STYLES_CSS}
-      scriptsJs={SCRIPTS_JS}
+      scriptsJs={SCRIPTS_JS + DIJAGNOSTIKA}
     />
   );
 }

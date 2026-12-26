@@ -1044,9 +1044,9 @@ body.print-cheat-only @media print{
 .sb-item.sb-d.active{color:var(--gold);background:var(--dim-go);border-left-color:var(--gold);font-weight:600}
 .sb-item.sb-d.active .sb-dot{background:var(--gold);opacity:1}
 
-/* ★ marker za esejska djela 2026 */
-.sb-item[data-star="2026"]::after{
-  content:'★ 2026';
+/* ★ marker za esejska djela 2027 */
+.sb-item[data-star="2027"]::after{
+  content:'★ 2027';
   position:absolute;
   right:10px;top:50%;
   transform:translateY(-50%);
@@ -1062,12 +1062,12 @@ body.print-cheat-only @media print{
   line-height:1;
   pointer-events:none;
 }
-.sb-item[data-star="2026"]{padding-right:58px}
+.sb-item[data-star="2027"]{padding-right:58px}
 
 /* Mobile — sidebar je u drawer-u, padding treba biti veći za tap target */
 @media(max-width:900px){
   .sb-item.sb-d{padding:7px 14px;font-size:12px}
-  .sb-item[data-star="2026"]::after{font-size:7px;padding:2px 4px}
+  .sb-item[data-star="2027"]::after{font-size:7px;padding:2px 4px}
 }
 
 

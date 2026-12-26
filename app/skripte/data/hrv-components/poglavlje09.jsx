@@ -29,6 +29,8 @@ import {
 import CitatnikH09 from './H09_CitatnikTab';
 import PojmovnikH09 from './H09_PojmovnikTab';
 
+import { lektiraHtml, katalogUrl, prviIspit } from './hrvKatalog';
+
 const BODY_HTML = `<a href="#main" class="skip-link">Preskoči na sadržaj</a>
 
 
@@ -157,32 +159,9 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskoči na sadržaj</a>
   <a class="sb-item" data-code="h27" href="/skripte/hrv/h27"><span class="sb-dot"></span>H27 · Školski esej</a>
   <a class="sb-item" data-code="h28" href="/skripte/hrv/h28"><span class="sb-dot"></span>H28 · Sažetak</a>
 
-  <!-- == DODATNO — obvezatna djela (deep-dive za esej 2026 + čitanje) == -->
-  <div class="sb-era sb-era-d">// Dodatno · obvezatna djela</div>
-  <div class="sb-d-meta">Deep-dive za esej (30 bod) + čitanje (20 bod)</div>
-
-  <a class="sb-item sb-d" data-code="d01" href="/skripte/hrv"><span class="sb-dot"></span>D01 · Sofoklo · Antigona</a>
-  <a class="sb-item sb-d" data-code="d02" data-star="2026" href="/skripte/hrv"><span class="sb-dot"></span>D02 · Petrarca · izbor</a>
-  <a class="sb-item sb-d" data-code="d03" href="/skripte/hrv"><span class="sb-dot"></span>D03 · Shakespeare · Hamlet</a>
-  <a class="sb-item sb-d" data-code="d04" data-star="2026" href="/skripte/hrv"><span class="sb-dot"></span>D04 · Calderón · Život je san</a>
-  <a class="sb-item sb-d" data-code="d05" href="/skripte/hrv"><span class="sb-dot"></span>D05 · Moliere · Škrtac</a>
-  <a class="sb-item sb-d" data-code="d06" data-star="2026" href="/skripte/hrv"><span class="sb-dot"></span>D06 · Goethe · Werther</a>
-  <a class="sb-item sb-d" data-code="d07" href="/skripte/hrv"><span class="sb-dot"></span>D07 · Dostojevski · Zločin i kazna</a>
-  <a class="sb-item sb-d" data-code="d08" href="/skripte/hrv"><span class="sb-dot"></span>D08 · Kafka · Preobražaj</a>
-  <a class="sb-item sb-d" data-code="d09" href="/skripte/hrv"><span class="sb-dot"></span>D09 · Camus · Stranac</a>
-  <a class="sb-item sb-d" data-code="d10" href="/skripte/hrv"><span class="sb-dot"></span>D10 · Baudelaire · Cvjetovi zla</a>
-  <a class="sb-item sb-d" data-code="d11" href="/skripte/hrv"><span class="sb-dot"></span>D11 · Držić · Novela od Stanca</a>
-  <a class="sb-item sb-d" data-code="d12" href="/skripte/hrv"><span class="sb-dot"></span>D12 · Marulić · Judita</a>
-  <a class="sb-item sb-d" data-code="d13" href="/skripte/hrv"><span class="sb-dot"></span>D13 · Gundulić · Dubravka</a>
-  <a class="sb-item sb-d" data-code="d14" href="/skripte/hrv"><span class="sb-dot"></span>D14 · Mažuranić · Smail-aga</a>
-  <a class="sb-item sb-d" data-code="d15" href="/skripte/hrv"><span class="sb-dot"></span>D15 · Šenoa · Prijan Lovro</a>
-  <a class="sb-item sb-d" data-code="d16" data-star="2026" href="/skripte/hrv"><span class="sb-dot"></span>D16 · Novak · Posljednji Stipančići</a>
-  <a class="sb-item sb-d" data-code="d17" href="/skripte/hrv"><span class="sb-dot"></span>D17 · Kranjčević · poezija</a>
-  <a class="sb-item sb-d" data-code="d18" href="/skripte/hrv"><span class="sb-dot"></span>D18 · Matoš · izbor</a>
-  <a class="sb-item sb-d" data-code="d19" href="/skripte/hrv"><span class="sb-dot"></span>D19 · Nazor · poezija</a>
-  <a class="sb-item sb-d" data-code="d20" href="/skripte/hrv"><span class="sb-dot"></span>D20 · Šimić · poezija</a>
-  <a class="sb-item sb-d" data-code="d21" data-star="2026" href="/skripte/hrv"><span class="sb-dot"></span>D21 · Krleža · Glembajevi</a>
-  <a class="sb-item sb-d" data-code="d22" data-star="2026" href="/skripte/hrv"><span class="sb-dot"></span>D22 · Marinković · Kiklop</a>
+  <div class="sb-era sb-era-d">Djela za čitanje</div>
+  <div class="sb-d-meta">★ Izbor za esej 2026./2027. · Otvori vježbu u simulatoru</div>
+  ${lektiraHtml}
 
   <div class="sb-footer" id="sb-footer">
     <span id="sb-footer-pos">09 / 28</span> · <span id="sb-footer-title">avangarda i 20. st.</span>
@@ -215,10 +194,10 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskoči na sadržaj</a>
     <div class="hero-orb-a"></div><div class="hero-orb-b"></div>
     <div class="hero-chapter">H09 &nbsp;·&nbsp; Svjetska književnost &nbsp;·&nbsp; Egzistencijalizam + Camus Stranac</div>
     <h1 class="hero-title">Apsurd<br><span>kao filozofija</span></h1>
-    <div class="hero-sub">Nakon Drugog svjetskog rata, <strong>Albert Camus</strong> postavlja apsurd kao centralni pojam moderne misli. Roman <strong>Stranac</strong> <span style="color:var(--bronze-l)">(obvezatno čitanje 2026)</span>. <em>Meursault</em> ne plače na majčinu pogrebu, ubije Arapina pod žarkim alžirskim suncem, pristane na giljotinu. Camus to pretvara u filozofiju u <em>Mitu o Sizifu</em> — apsurd je doživljaj besmisla, otpor je odluka da unatoč tome živimo. <strong>Stranac</strong>, <em>egzistencijalizam</em>, <em>Sartre</em>, <em>buntovni čovjek</em> — sve ti je tu.</div>
+    <div class="hero-sub">Nakon Drugog svjetskog rata, <strong>Albert Camus</strong> postavlja apsurd kao centralni pojam moderne misli. Roman <strong>Stranac</strong> <span style="color:var(--bronze-l)">(obvezatno čitanje 2027)</span>. <em>Meursault</em> ne plače na majčinu pogrebu, ubije Arapina pod žarkim alžirskim suncem, pristane na giljotinu. Camus to pretvara u filozofiju u <em>Mitu o Sizifu</em> — apsurd je doživljaj besmisla, otpor je odluka da unatoč tome živimo. <strong>Stranac</strong>, <em>egzistencijalizam</em>, <em>Sartre</em>, <em>buntovni čovjek</em> — sve ti je tu.</div>
     <div class="hero-meta">
       <span class="hchip br">⏱️ 90 min</span>
-      <span class="hchip go">🎯 Fokus: Stranac (obvezatno 2026)</span>
+      <span class="hchip go">🎯 Fokus: Stranac (obvezatno 2027)</span>
       <span class="hchip te">📚 H09 egzistencijalizam</span>
     </div>
     <div class="hero-progress-row">
@@ -263,7 +242,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskoči na sadržaj</a>
     <div class="tags">
       <span class="pill p-br">epoha</span>
       <span class="pill p-go">Camus</span>
-      <span class="pill p-r">obvezatno 2026</span>
+      <span class="pill p-r">obvezatno 2027</span>
       <span class="pill p-t">egzistencijalizam + apsurd</span>
     </div>
 
@@ -280,7 +259,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskoči na sadržaj</a>
     <div class="box-int">
       <div class="box-int-lbl">💡 Egzistencijalizam — filozofija slobode i besmisla</div>
       <div class="box-int-txt">
-        <strong>Egzistencijalizam</strong> (oko <b>1930.–1960.</b>) je filozofski i književni pokret koji nastaje između dva svjetska rata, vrhunac doseže nakon <em>1945.</em> Središnji problem: <b>čovjek u svijetu bez Boga, bez transcendentnog smisla, koji mora sam izabrati tko će biti</b>. Ključni autor za maturu 2026: <strong>Albert Camus — Stranac</strong> (<em>L'Étranger</em>, 1942.) — obvezatno čitanje. Meursault, alžirski činovnik, ne plače na majčinu pogrebu, ubije Arapina pod žarkim suncem, pristane na giljotinu. Roman prikazuje <em><span class="gloss" tabindex="0">apsurd<span class="gloss-tip"><b>Apsurd</b> — temeljni Camusov pojam: razilazak između čovjekove potrebe za smislom i šutnje svijeta. Nije depresija — nego <em>jasno viđenje</em> bezsmisla.</span></span> kao filozofiju, hladan stil prvog lica, otpor društvenim normama i radikalnu iskrenost</em>.
+        <strong>Egzistencijalizam</strong> (oko <b>1930.–1960.</b>) je filozofski i književni pokret koji nastaje između dva svjetska rata, vrhunac doseže nakon <em>1945.</em> Središnji problem: <b>čovjek u svijetu bez Boga, bez transcendentnog smisla, koji mora sam izabrati tko će biti</b>. Ključni autor za maturu 2027: <strong>Albert Camus — Stranac</strong> (<em>L'Étranger</em>, 1942.) — obvezatno čitanje. Meursault, alžirski činovnik, ne plače na majčinu pogrebu, ubije Arapina pod žarkim suncem, pristane na giljotinu. Roman prikazuje <em><span class="gloss" tabindex="0">apsurd<span class="gloss-tip"><b>Apsurd</b> — temeljni Camusov pojam: razilazak između čovjekove potrebe za smislom i šutnje svijeta. Nije depresija — nego <em>jasno viđenje</em> bezsmisla.</span></span> kao filozofiju, hladan stil prvog lica, otpor društvenim normama i radikalnu iskrenost</em>.
       </div>
     </div>
 
@@ -466,7 +445,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskoči na sadržaj</a>
       <li><b>Komunistička partija (1935.–1937.)</b> — kratko član, izbačen zbog kritike Sovjeta. Cijeli život anti-totalitarian, ne-marksist, ali socijalno angažiran.</li>
       <li><b>Otpor (1941.–1944.)</b> — uređuje ilegalni list <em>Combat</em> u nacistički okupiranom Parizu. <em>Stranac</em> piše tijekom okupacije, izlazi 1942. u Gallimardu.</li>
       <li><b>Trilogija apsurda</b> (1942.) — <em>Stranac</em> (roman), <em>Mit o Sizifu</em> (esej), <em>Caligula</em> (drama). <b>Tri žanra, jedna tema</b>: kako živjeti bez metafizičke utjehe.</li>
-      <li><b>Sukob sa Sartreom (1952.)</b> — <em>Pobunjeni čovjek</em> (1951.) kritizira marksistički teror. Sartre ga napada u <em>Les Temps Modernes</em>. Prijateljstvo gotovo. <em>Camus je sad sam — ali u pravu o GULAG-u</em>.</li>
+      <li><b>Sukob sa Sartreom (1952.)</b> — <em>Pobunjeni čovjek</em> (1951.) kritizira marksistički teror. U časopisu <em>Les Temps modernes</em> Francis Jeanson objavljuje kritiku <em>Pobunjenog čovjeka</em>. Camus zatim piše uredniku, a Sartre mu odgovara. Polemika o odnosu revolucije i nasilja završava prekidom prijateljstva.</li>
       <li><b>Nobelova nagrada (1957.)</b> — <em>„za vidovitu književnu produkciju koja s jasnom ozbiljnošću osvjetljava probleme ljudske savjesti našeg vremena"</em>. Drugi najmlađi laureat ikad (44 god.).</li>
       <li><b>Smrt u prometnoj nesreći (4. siječnja 1960.)</b> — auto Michela Gallimarda kod sela Villeblevin, Francuska. Imao je 46 godina. <em>U džepu mu je bila neiskorištena karta za vlak.</em> Apsurdna smrt — tragično ironična.</li>
     </ol>
@@ -565,12 +544,12 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskoči na sadržaj</a>
 
     <div class="box-int">
       <div class="box-int-lbl">🇭🇷 Hrvatska avangarda — autori u kontekstu europskog 20. st.</div>
-      <div class="box-int-txt">Europska avangarda (futurizam, ekspresionizam, dadaizam, nadrealizam) i hrvatska avangarda odvijaju se paralelno — oba 1910.–1930. NCVVO 2026. uključuje hrv. avangardne autore kao obvezatno gradivo.</div>
+      <div class="box-int-txt">Europska avangarda (futurizam, ekspresionizam, dadaizam, nadrealizam) i hrvatska avangarda odvijaju se paralelno — oba 1910.–1930. NCVVO 2027. uključuje hrv. avangardne autore kao obvezatno gradivo.</div>
     </div>
 
     <div class="tbl-wrap">
       <table class="tbl">
-        <thead><tr><th>Autor · god.</th><th>Stil</th><th>Ključno djelo 2026.</th><th>Veza s europskim pokretima</th></tr></thead>
+        <thead><tr><th>Autor · god.</th><th>Stil</th><th>Ključno djelo 2027.</th><th>Veza s europskim pokretima</th></tr></thead>
         <tbody>
           <tr><td><strong>Tin Ujević</strong><br>1891.–1955.</td><td>Moderna + avangarda, bohemstvo, slobodni stih</td><td><em>Poezija</em> (D19) — Oproštaj, Svakidašnja jadikovka, Notturno</td><td>Pod utjecajem franc. simbolizma (Baudelaire) i talijanske avangarde</td></tr>
           <tr><td><strong>A. B. Šimić</strong><br>1898.–1925.</td><td>Ekspresionizam, kratka dinamična forma</td><td><em>Poezija</em> (D20) — Tijelo i duša, Sirotinja, Molitva na putu</td><td>Hrv. odgovor na njem. ekspresionizam (Trakl, Heym)</td></tr>
@@ -701,7 +680,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskoči na sadržaj</a>
        ======================== -->
   <div class="layer" id="l1" role="tabpanel" tabindex="0">
     <div class="tags">
-      <span class="pill p-br">obvezatno 2026</span>
+      <span class="pill p-br">obvezatno 2027</span>
       <span class="pill p-go">roman</span>
       <span class="pill p-r">2 dijela</span>
       <span class="pill p-t">6 likova · 6 simbola · 5 interpretacija</span>
@@ -710,7 +689,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskoči na sadržaj</a>
     <div class="box-int">
       <div class="box-int-lbl">💡 Zašto Stranac zaslužuje deep dive</div>
       <div class="box-int-txt">
-        <strong>Stranac</strong> (<em>L'Étranger</em>, 1942.) je <em>obvezatno čitanje za maturu 2026.</em> Ispit će provjeriti znanje <b>likova</b> (Meursault, Marie, Raymond, Salamano, Tužitelj, Svećenik), <b>2 dijela kompozicije</b> (do ubojstva / suđenje), <b>filozofije apsurda</b>, <b>simbolike sunca i mora</b>, <b>postupne radikalizacije Meursaultove iskrenosti</b>, <b>5 interpretacija</b> (egzistencijalna, mediteranska, postkolonijalna, juridičko-društvena, autobiografska). Ovo je <em>najvažniji tab cijelog H09</em>.
+        <strong>Stranac</strong> (<em>L'Étranger</em>, 1942.) je <em>obvezatno čitanje za maturu 2027.</em> Ispit će provjeriti znanje <b>likova</b> (Meursault, Marie, Raymond, Salamano, Tužitelj, Svećenik), <b>2 dijela kompozicije</b> (do ubojstva / suđenje), <b>filozofije apsurda</b>, <b>simbolike sunca i mora</b>, <b>postupne radikalizacije Meursaultove iskrenosti</b>, <b>5 interpretacija</b> (egzistencijalna, mediteranska, postkolonijalna, juridičko-društvena, autobiografska). Ovo je <em>najvažniji tab cijelog H09</em>.
       </div>
     </div>
 
@@ -1878,7 +1857,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskoči na sadržaj</a>
 
       <div class="pojm" data-cat="autor" data-kw="kuga 1947 oran solidarnost pobuna"><span class="pojm-cat">autor</span><div class="pojm-word">Kuga (La Peste), 1947.</div><div class="pojm-def">Drugi Camusov veliki roman. Smještena u Oran tijekom kuge. <em>Alegorija nacističke okupacije</em>. Otvara <b>ciklus pobune</b> — od „što činiti pred apsurdom" do „<em>kako živjeti zajedno bez Boga, ali bez tiranije</em>". Odgovor: <b>solidarnost u patnji</b>. Doktor Rieux: „Borim se protiv kuge."</div></div>
 
-      <div class="pojm" data-cat="autor" data-kw="pobunjeni čovjek 1951 sukob sartre"><span class="pojm-cat">autor</span><div class="pojm-word">Pobunjeni čovjek (1951.)</div><div class="pojm-def">Camusov drugi veliki esej. <em>Kritika revolucionarne nasilnosti</em> — od jakobinaca do Staljina. Slavna rečenica: „<em>Pobunjujem se, dakle jesmo.</em>" <b>Knjiga koja je raskinula prijateljstvo sa Sartreom (1952.)</b> — Sartre ga napada u <em>Les Temps Modernes</em>. Camus je sad sam — ali u pravu o GULAG-u.</div></div>
+      <div class="pojm" data-cat="autor" data-kw="pobunjeni čovjek 1951 sukob sartre"><span class="pojm-cat">autor</span><div class="pojm-word">Pobunjeni čovjek (1951.)</div><div class="pojm-def">Camusov drugi veliki esej. <em>Kritika revolucionarne nasilnosti</em> — od jakobinaca do Staljina. Slavna rečenica: „<em>Pobunjujem se, dakle jesmo.</em>" <b>Knjiga koja je raskinula prijateljstvo sa Sartreom (1952.)</b> — U časopisu <em>Les Temps modernes</em> Francis Jeanson objavljuje kritiku <em>Pobunjenog čovjeka</em>. Camus zatim piše uredniku, a Sartre mu odgovara. Polemika o odnosu revolucije i nasilja završava prekidom prijateljstva.</div></div>
 
       <div class="pojm" data-cat="autor" data-kw="caligula drama 1944"><span class="pojm-cat">autor</span><div class="pojm-word">Caligula (drama, 1944.)</div><div class="pojm-def">Drama o rimskom caru Caliguli koji nakon smrti sestre/ljubavnice Druzille shvaća da „<em>ljudi umiru i nisu sretni</em>". Pretvara apsurd u tiraniju. <b>Treći dio Camusovog ciklusa apsurda</b> uz Stranca i Mit o Sizifu. <em>Što se događa kad apsurd postane politička program?</em> — Caligula odgovara: tiranija.</div></div>
 
@@ -1940,7 +1919,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskoči na sadržaj</a>
 
       <div class="pojm" data-cat="kontekst" data-kw="hladni rat nuklearno egzistencijalizam"><span class="pojm-cat">kontekst</span><div class="pojm-word">Hladni rat</div><div class="pojm-def">Globalni sukob između SAD-a i SSSR-a (1947.–1991.). <em>Egzistencijalizam je dijelom reakcija na nuklearnu prijetnju</em> — egzistencija postaje krhka u doslovnom smislu. <b>Camus je anti-totalitarian</b> — odbija i marksizam i kapitalizam. <em>Pobunjeni čovjek</em> je njegov anti-staljinistički manifest.</div></div>
 
-      <div class="pojm" data-cat="kontekst" data-kw="sartre camus sukob 1952 prijateljstvo"><span class="pojm-cat">kontekst</span><div class="pojm-word">Sukob Sartre–Camus (1952.)</div><div class="pojm-def">Sartre objavljuje u <em>Les Temps Modernes</em> oštru kritiku Camusovog <em>Pobunjenog čovjeka</em>. <b>Razlog: Camus odbija opravdati revolucionarno nasilje</b>. Sartre brani SSSR; Camus optužuje GULAG. <em>Prijateljstvo se prekida zauvijek</em>. Povijesna pravda na Camusovoj strani — ali Sartre je dominirao kulturom.</div></div>
+      <div class="pojm" data-cat="kontekst" data-kw="sartre camus sukob 1952 prijateljstvo"><span class="pojm-cat">kontekst</span><div class="pojm-word">Sukob Sartre–Camus (1952.)</div><div class="pojm-def">U časopisu <em>Les Temps modernes</em> Francis Jeanson objavljuje kritiku <em>Pobunjenog čovjeka</em>. Camus zatim piše uredniku, a Sartre mu odgovara. Polemika o odnosu revolucije i nasilja završava prekidom prijateljstva.</div></div>
 
       <div class="pojm" data-cat="kontekst" data-kw="hemingway minimalizam stil utjecaj"><span class="pojm-cat">kontekst</span><div class="pojm-word">Ernest Hemingway (1899.–1961.)</div><div class="pojm-def">Američki pisac. <em>Američki minimalizam</em> — kratke rečenice, konkretni glagoli, malo pridjeva. <b>Camus je čitao Hemingwaya</b> i utkao njegov stil u francuski jezik. <em>Stranac je francuska verzija „Sunce također izlazi"</em> ili „Zbogom oružje". Ovaj utjecaj formira <b>écriture blanche</b>.</div></div>
 
@@ -2952,7 +2931,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskoči na sadržaj</a>
         <div class="minirev-grid">
           <div class="minirev-card">
             <div class="minirev-card-lbl">📌 Djelo</div>
-            <div class="minirev-card-val">Albert Camus <b>Stranac</b> (<em>L'Étranger</em>, <b>1942.</b>) · roman u <b>2 dijela</b> · obvezatno čitanje 2026.</div>
+            <div class="minirev-card-val">Albert Camus <b>Stranac</b> (<em>L'Étranger</em>, <b>1942.</b>) · roman u <b>2 dijela</b> · obvezatno čitanje 2027.</div>
           </div>
           <div class="minirev-card">
             <div class="minirev-card-lbl">📌 Pravac</div>
@@ -3022,7 +3001,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskoči na sadržaj</a>
 
     <div class="pro-gate" data-feature="checkpoint-tracking">
       <div class="cp-grid" id="cp-grid">
-      <div class="cp-item" onclick="cpToggle(this)"><div class="cp-box">?</div><div>Znam tko je napisao <b>Stranac</b> i kada (Albert Camus, 1942., obvezatno čitanje 2026)</div><span class="cp-hint">Camus</span></div>
+      <div class="cp-item" onclick="cpToggle(this)"><div class="cp-box">?</div><div>Znam tko je napisao <b>Stranac</b> i kada (Albert Camus, 1942., obvezatno čitanje 2027)</div><span class="cp-hint">Camus</span></div>
       <div class="cp-item" onclick="cpToggle(this)"><div class="cp-box">?</div><div>Mogu ispričati <b>kompoziciju u 2 dijela</b> (život do ubojstva — sahrana, Marie, Raymond, plaža / suđenje i čekanje smrti — sudnica, ćelija, svećenik)</div><span class="cp-hint">Stranac</span></div>
       <div class="cp-item" onclick="cpToggle(this)"><div class="cp-box">?</div><div>Znam ključne likove — <b>Meursault, Marie Cardona, Raymond Sintes, Salamano, Tužitelj, Svećenik, pokojna Majka, bezimeni Arapin</b></div><span class="cp-hint">Likovi</span></div>
       <div class="cp-item" onclick="cpToggle(this)"><div class="cp-box">?</div><div>Razumijem <b>filozofiju apsurda</b> — razilazak između potrebe za smislom i šutnje svijeta; 3 odgovora (samoubojstvo / religija / pobuna); Camus bira pobunu</div><span class="cp-hint">Filozofija</span></div>
@@ -3047,7 +3026,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskoči na sadržaj</a>
       <div class="cp-final-ico">🎉</div>
       <div class="cp-final-title">H09 ZAVRŠENO!</div>
       <div class="cp-final-msg">
-        Savladao si <strong>Egzistencijalizam i Camusov Stranac</strong>. <em>L'Étranger</em> — obvezatno čitanje 2026 — u džepu. Meursault, alžirsko sunce, ubojstvo Arapina, suđenje za „kriminalno srce", nježna ravnodušnost svijeta, filozofija apsurda, pobuna kao oslobođenje — sve ti je jasno. Sljedeći korak: <b>H10 — Sofoklo Antigona</b> (grčka tragedija, sukob obiteljskog prava i državnog zakona). Od Meursaulta (stranac pred francuskom pravdom) do Antigone (strankinja pred Kreontom) — <em>tema „pojedinac protiv zakona" stara je 2500 godina</em>. Sofoklo piše korijen onoga što Camus preobražava u modernu parabolu.
+        Savladao si <strong>Egzistencijalizam i Camusov Stranac</strong>. <em>L'Étranger</em> — obvezatno čitanje 2027 — u džepu. Meursault, alžirsko sunce, ubojstvo Arapina, suđenje za „kriminalno srce", nježna ravnodušnost svijeta, filozofija apsurda, pobuna kao oslobođenje — sve ti je jasno. Sljedeći korak: <b>H10 — Sofoklo Antigona</b> (grčka tragedija, sukob obiteljskog prava i državnog zakona). Od Meursaulta (stranac pred francuskom pravdom) do Antigone (strankinja pred Kreontom) — <em>tema „pojedinac protiv zakona" stara je 2500 godina</em>. Sofoklo piše korijen onoga što Camus preobražava u modernu parabolu.
       </div>
       <div class="cp-actions">
         <button class="fcb primary" onclick="/* signup uklonjen */">H10 · Sofoklo Antigona ›</button>
@@ -3061,7 +3040,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskoči na sadržaj</a>
         <div class="upsell-ico wordmark">Discere</div>
         <div class="upsell-body">
           <div class="upsell-title">Simulator mature <span class="upsell-badge standard">STANDARD</span> <span class="upsell-badge" style="color:var(--t3);border-color:var(--bdm);background:transparent;font-size:8px">9,99 €/mj · uklj. u PRO</span></div>
-          <div class="upsell-desc"><strong>Završio si H09 — sada testiraj u stvarnim uvjetima.</strong> Camus, Stranac, egzistencijalizam, apsurd, bijela proza — sve se pojavljuje u školskom eseju i čitanju neknjiževnog teksta. <em>Stranac = obvezatno čitanje 2026.</em> Riješi simulaciju s timerom i automatskim ocjenjivanjem.</div>
+          <div class="upsell-desc"><strong>Završio si H09 — sada testiraj u stvarnim uvjetima.</strong> Camus, Stranac, egzistencijalizam, apsurd, bijela proza — ponovi te pojmove za čitanje i teoriju književnosti. <em>Stranac = obvezatno čitanje 2027.</em> Riješi simulaciju s timerom i automatskim ocjenjivanjem.</div>
         </div>
         <a href="/discere?subject=hrvatski&topic=camus&ctx=h09_checkpoint" class="upsell-cta" onclick="track('upsell_click',{ctx:'checkpoint_finale',target:'discere'},'conversion')">Isprobaj ›</a>
       </div>
@@ -3117,7 +3096,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskoči na sadržaj</a>
   <!-- == MODULE FOOTER (v3.6) == -->
   <footer class="mod-foot" role="contentinfo">
     <div class="foot-line"><b>Maturiraj.hr</b> · Hrvatski · H09 Egzistencijalizam + Camus Stranac</div>
-    <div class="foot-line">Autorski sadržaj · Usklađeno s <a href="https://www.ncvvo.hr/ispitni-katalozi-za-drzavnu-maturu-2025-2026/" target="_blank" rel="noopener noreferrer" onclick="track('ext_link_click',{target:'ncvvo_footer'},'engagement')">NCVVO</a> ispitnim katalogom · Ažurirano <time datetime="2026-04-19">travanj 2026.</time></div>
+    <div class="foot-line">Autorski sadržaj · Usklađeno s <a href="${katalogUrl}" target="_blank" rel="noopener noreferrer" onclick="track('ext_link_click',{target:'ncvvo_footer'},'engagement')">NCVVO</a> ispitnim katalogom · Školska godina 2026./2027.</div>
     <div class="foot-line foot-feedback">
       <span class="foot-fb-q">Imaš prijedlog ili si uočio grešku?</span>
       <button type="button" class="foot-fb-btn" onclick="openFeedbackModal()">📝 Prijavi ›</button>
@@ -4535,10 +4514,10 @@ var CURRENT_CHAPTER = {
 
 /* == COUNTDOWN — sljedeći maturalni rok ==
    Konfigurabilno: promijeni datum ovdje za različite sezone.
-   Ljetni rok 2026: 8. lipnja 2026 (približno — NCVVO objavljuje točan datum)
+   Prvi rok 2027. prema kalendaru NCVVO-a
 ============================================= */
-var MATURA_NEXT = new Date('2026-06-08T08:00:00+02:00');
-var MATURA_LABEL = 'Ljetna matura 2026';
+var MATURA_NEXT = new Date('${prviIspit}');
+var MATURA_LABEL = 'Hrvatski jezik 2027';
 
 function daysToMatura(){
   var now = new Date();
@@ -4942,89 +4921,7 @@ function closeFeedbackModal(){
 }
 
 function submitFeedback(ev){
-  ev.preventDefault();
-  var msgEl = document.getElementById('fb-message');
-  var emailEl = document.getElementById('fb-email');
-  var btn = document.getElementById('fb-submit');
-  var fbMsg = document.getElementById('fb-msg');
-  var typeEl = document.querySelector('input[name="fb-type"]:checked');
-
-  var message = (msgEl && msgEl.value || '').trim();
-  var email = (emailEl && emailEl.value || '').trim().toLowerCase();
-  var feedbackType = (typeEl && typeEl.value) || 'general';
-
-  // Validacija
-  if(message.length < 3){
-    if(fbMsg){fbMsg.className='modal-msg show error'; fbMsg.textContent='✗ Poruka mora imati barem 3 znaka.'}
-    return false;
-  }
-  if(message.length > 5000){
-    if(fbMsg){fbMsg.className='modal-msg show error'; fbMsg.textContent='✗ Poruka ne smije biti duža od 5000 znakova.'}
-    return false;
-  }
-  if(email && !/^[a-z0-9._%+-]+@[a-z0-9.-]+\\.[a-z]{2,}$/i.test(email)){
-    if(fbMsg){fbMsg.className='modal-msg show error'; fbMsg.textContent='✗ E-mail adresa nije valjana (ostavi prazno ako ne želiš odgovor).'}
-    return false;
-  }
-
-  btn.disabled = true;
-  btn.textContent = 'Šaljem...';
-  if(fbMsg){fbMsg.className='modal-msg'}
-
-  var payload = {
-    p_message: message,
-    p_feedback_type: feedbackType,
-    p_email: email || null,
-    p_subject: CURRENT_CHAPTER.subject,
-    p_chapter_code: CURRENT_CHAPTER.code,
-    p_tab_index: lsLoad('mt.hrv.h09.tab', 0),
-    p_url: window.location.href,
-    p_viewport_width: window.innerWidth,
-    p_viewport_height: window.innerHeight
-  };
-
-  // Offline / placeholder mode — simulate success
-  if(SUPABASE_URL.indexOf('your-project') >= 0){
-    setTimeout(function(){
-      if(fbMsg){fbMsg.className='modal-msg show success'; fbMsg.textContent='✓ Hvala! Poruka primljena. (Offline način — nije stvarno poslano)'}
-      var form = document.getElementById('fb-form');
-      if(form) form.style.display = 'none';
-      track('feedback_submit', {type: feedbackType, offline: true}, 'engagement');
-      soundOk();
-      setTimeout(closeFeedbackModal, 2400);
-    }, 600);
-    return false;
-  }
-
-  fetch(SUPABASE_URL + '/rest/v1/rpc/submit_feedback', {
-    method: 'POST',
-    headers: {
-      'apikey': SUPABASE_ANON_KEY,
-      'Authorization': 'Bearer ' + SUPABASE_ANON_KEY,
-      'Content-Type': 'application/json'
-    },
-    body: JSON.stringify(payload)
-  }).then(function(r){return r.json()}).then(function(res){
-    if(res && res.success){
-      if(fbMsg){fbMsg.className='modal-msg show success'; fbMsg.textContent='✓ '+(res.message || 'Hvala! Primili smo tvoju poruku.')}
-      var form = document.getElementById('fb-form');
-      if(form) form.style.display = 'none';
-      track('feedback_submit', {type: feedbackType, has_email: !!email}, 'engagement');
-      soundOk();
-      setTimeout(closeFeedbackModal, 2400);
-    } else {
-      if(fbMsg){fbMsg.className='modal-msg show error'; fbMsg.textContent='✗ '+((res && res.message) || 'Nešto je pošlo krivo. Pokušaj ponovo ili pošalji e-mail direktno.')}
-      btn.disabled = false;
-      btn.textContent = 'Pošalji ›';
-      soundNg();
-    }
-  }).catch(function(){
-    if(fbMsg){fbMsg.className='modal-msg show error'; fbMsg.textContent='✗ Greška u mreži. Pošalji e-mail na maturirajgreske@gmail.com'}
-    btn.disabled = false;
-    btn.textContent = 'Pošalji ›';
-  });
-
-  return false;
+  return window.__mtPrijava(ev);
 }
 
 /* == LOCKED SIDEBAR LINK › OPEN MODAL == */
@@ -5549,7 +5446,7 @@ function initSidebar(){
   items.forEach(function(item){
     var code = item.getAttribute('data-code');
     var isCurrent = code === currentCode;
-    var isPublished = PUBLISHED_CHAPTERS[code] === true;
+    var isPublished = item.classList.contains('sb-d') || PUBLISHED_CHAPTERS[code] === true;
 
     /* Active state */
     if(isCurrent){
@@ -5621,7 +5518,7 @@ function detectTier(){
   /* Production: dohvati iz Supabase sessije (async, cachea rezultat) */
   /* Development: localStorage override za testing */
   var override = null;
-  try { override = localStorage.getItem('mt.user.tier'); } catch(e){}
+  override = window.__mtPlan;
   return override || 'free';
 }
 
@@ -5647,11 +5544,6 @@ function applyTier(){
   });
 }
 
-/* Pomoćno za testing iz konzole: setTier('standard') */
-function setTierLegacy(t){
-  try { localStorage.setItem('mt.user.tier', t); } catch(e){}
-  applyTier();
-}
 
 /* Init kaskada */
 if(document.readyState === 'loading'){
@@ -6205,7 +6097,7 @@ var QUIZ=[
     'Jean-Paulom Sartreom',
     'Simoneom de Beauvoir',
     'Albertom Schweitzerom'
-  ],c:1,e:'Sartre objavljuje u <em>Les Temps Modernes</em> oštru kritiku Camusovog <b>Pobunjenog čovjeka</b>. Razlog: Camus odbija opravdati revolucionarno nasilje. <em>Sartre brani SSSR; Camus optužuje GULAG.</em> Prijateljstvo se prekida zauvijek.'},
+  ],c:1,e:'U časopisu <em>Les Temps modernes</em> Francis Jeanson objavljuje kritiku <em>Pobunjenog čovjeka</em>. Camus zatim piše uredniku, a Sartre mu odgovara. Polemika o odnosu revolucije i nasilja završava prekidom prijateljstva.'},
   
   {q:'Što Meursault i Marie rade sutradan nakon sahrane majke?',a:[
     'Idu u crkvu',
@@ -6856,7 +6748,7 @@ window.wcCopy = function(){
  * 
  * TODO:
  * - Tier provjera mora ići preko Supabase (auth.uid() › user_subscriptions tablica)
- * - Trenutno mock kroz localStorage 'mt.pro_mode' = 'free' | 'standard' | 'pro'
+ * - Plan dolazi iz računa (window.__mtPlan, postavlja racun.js)
  * - Dnevni limiti se moraju validirati na backendu
  * 
  * Verzija: 1.0
@@ -7028,7 +6920,6 @@ window.wcCopy = function(){
   // ================================================
   
   const STORAGE_KEYS = {
-    tier: 'mt.pro_mode',
     daily_usage: 'mt.daily_usage',
     weekly_usage: 'mt.weekly_usage',
   };
@@ -7043,7 +6934,7 @@ window.wcCopy = function(){
    */
   function getTier() {
     try {
-      const stored = localStorage.getItem(STORAGE_KEYS.tier);
+      const stored = window.__mtPlan;
       if (stored === 'pro' || stored === 'standard') return stored;
       return 'free';
     } catch (e) {
@@ -7054,33 +6945,11 @@ window.wcCopy = function(){
   /**
    * Postavlja tier (mock — produkcija ovo radi preko Supabase).
    */
-  function setTier(tier) {
-    if (!['free', 'standard', 'pro'].includes(tier)) {
-      console.error('[tier_helper] Invalid tier:', tier);
-      return false;
-    }
-    try {
-      if (tier === 'free') {
-        localStorage.removeItem(STORAGE_KEYS.tier);
-      } else {
-        localStorage.setItem(STORAGE_KEYS.tier, tier);
-      }
-      return true;
-    } catch (e) {
-      return false;
-    }
-  }
 
   /**
    * Toggle tier (free › standard › pro › free)
    * Koristi se u dev mode-u.
    */
-  function toggleTier() {
-    const current = getTier();
-    const next = current === 'free' ? 'standard' : (current === 'standard' ? 'pro' : 'free');
-    setTier(next);
-    return next;
-  }
 
   /**
    * Provjerava ima li korisnik feature.
@@ -7297,9 +7166,6 @@ window.wcCopy = function(){
         
         <div class="mt-paywall-footer">
           <a href="/pretplata" class="mt-paywall-link">Vidi sve tier opcije ›</a>
-          <span class="mt-paywall-divider">·</span>
-          <button type="button" class="mt-paywall-link mt-paywall-link-btn" onclick="MT.Tier.toggleTierDevMode()">📌 Dev: Toggle tier (trenutno: \${getTier().toUpperCase()})
-          </button>
         </div>
       </div>
     \`;
@@ -7319,20 +7185,10 @@ window.wcCopy = function(){
     }
   }
 
-  function subscribe(tier) {
-    // TODO: Stripe Checkout integration
-    alert(\`Info: Pretplata u izradi.\\n\\nUskoro: Stripe Checkout za \${tier === 'pro' ? 'Pro 19,99€' : 'Standard 9,99€'}/mj\\n\\n(Mock: postavljen tier na \${tier.toUpperCase()})\`);
-    setTier(tier);
-    closePaywall();
-    location.reload();
+  function subscribe() {
+    location.href = '/pretplata';
   }
 
-  function toggleTierDevMode() {
-    const next = toggleTier();
-    alert(\`Info: Dev mode — tier postavljen na: \${next.toUpperCase()}\`);
-    closePaywall();
-    location.reload();
-  }
 
   // ================================================
   // SIDEBAR TIER BADGE
@@ -7380,8 +7236,6 @@ window.wcCopy = function(){
   window.MT.Tier = {
     // Core
     getTier,
-    setTier,
-    toggleTier,
     getTierConfig,
     
     // Features
@@ -7398,7 +7252,6 @@ window.wcCopy = function(){
     showPaywall,
     closePaywall,
     subscribe,
-    toggleTierDevMode,
     
     // UI
     injectSidebarBadge,

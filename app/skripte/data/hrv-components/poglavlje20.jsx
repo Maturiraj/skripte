@@ -11,8 +11,12 @@
  */
 'use client';
 
+import { DIJAGNOSTIKA } from './dijagnostika';
+
 import ChapterWrapper from './ChapterWrapper';
 import { SHARED_LANG_CSS } from './shared-lang-styles';
+
+import { lektiraHtml, katalogUrl, prviIspit, esejIspit } from './hrvKatalog';
 
 const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
 <noscript>
@@ -136,32 +140,9 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
   <a class="sb-item" data-code="h27" href="/skripte/hrv/h27"><span class="sb-dot"></span>H27 · Školski esej</a>
   <a class="sb-item" data-code="h28" href="/skripte/hrv/h28"><span class="sb-dot"></span>H28 · Sažetak</a>
 
-  <!-- ══ DODATNO — obvezatna djela (deep-dive za esej 2026 + čitanje) ══ -->
-  <div class="sb-era sb-era-d">// Dodatno · obvezatna djela</div>
-  <div class="sb-d-meta">Deep-dive za esej (30 bod) + čitanje (20 bod)</div>
-
-  <a class="sb-item sb-d" data-code="d01" href="/skripte/hrv"><span class="sb-dot"></span>D01 · Sofoklo · Antigona</a>
-  <a class="sb-item sb-d" data-code="d02" data-star="2026" href="/skripte/hrv"><span class="sb-dot"></span>D02 · Petrarca · izbor</a>
-  <a class="sb-item sb-d" data-code="d03" href="/skripte/hrv"><span class="sb-dot"></span>D03 · Shakespeare · Hamlet</a>
-  <a class="sb-item sb-d" data-code="d04" data-star="2026" href="/skripte/hrv"><span class="sb-dot"></span>D04 · Calderón · Život je san</a>
-  <a class="sb-item sb-d" data-code="d05" href="/skripte/hrv"><span class="sb-dot"></span>D05 · Molière · Škrtac</a>
-  <a class="sb-item sb-d" data-code="d06" data-star="2026" href="/skripte/hrv"><span class="sb-dot"></span>D06 · Goethe · Werther</a>
-  <a class="sb-item sb-d" data-code="d07" href="/skripte/hrv"><span class="sb-dot"></span>D07 · Dostojevski · Zločin i kazna</a>
-  <a class="sb-item sb-d" data-code="d08" href="/skripte/hrv"><span class="sb-dot"></span>D08 · Kafka · Preobražaj</a>
-  <a class="sb-item sb-d" data-code="d09" href="/skripte/hrv"><span class="sb-dot"></span>D09 · Camus · Stranac</a>
-  <a class="sb-item sb-d" data-code="d10" href="/skripte/hrv"><span class="sb-dot"></span>D10 · Baudelaire · Cvjetovi zla</a>
-  <a class="sb-item sb-d" data-code="d11" href="/skripte/hrv"><span class="sb-dot"></span>D11 · Držić · Novela od Stanca</a>
-  <a class="sb-item sb-d" data-code="d12" href="/skripte/hrv"><span class="sb-dot"></span>D12 · Marulić · Judita</a>
-  <a class="sb-item sb-d" data-code="d13" href="/skripte/hrv"><span class="sb-dot"></span>D13 · Gundulić · Dubravka</a>
-  <a class="sb-item sb-d" data-code="d14" href="/skripte/hrv"><span class="sb-dot"></span>D14 · Mažuranić · Smail-aga</a>
-  <a class="sb-item sb-d" data-code="d15" href="/skripte/hrv"><span class="sb-dot"></span>D15 · Šenoa · Prijan Lovro</a>
-  <a class="sb-item sb-d" data-code="d16" data-star="2026" href="/skripte/hrv"><span class="sb-dot"></span>D16 · Novak · Posljednji Stipančići</a>
-  <a class="sb-item sb-d" data-code="d17" href="/skripte/hrv"><span class="sb-dot"></span>D17 · Kranjčević · poezija</a>
-  <a class="sb-item sb-d" data-code="d18" href="/skripte/hrv"><span class="sb-dot"></span>D18 · Matoš · izbor</a>
-  <a class="sb-item sb-d" data-code="d19" href="/skripte/hrv"><span class="sb-dot"></span>D19 · Nazor · poezija</a>
-  <a class="sb-item sb-d" data-code="d20" href="/skripte/hrv"><span class="sb-dot"></span>D20 · Šimić · poezija</a>
-  <a class="sb-item sb-d" data-code="d21" data-star="2026" href="/skripte/hrv"><span class="sb-dot"></span>D21 · Krleža · Glembajevi</a>
-  <a class="sb-item sb-d" data-code="d22" data-star="2026" href="/skripte/hrv"><span class="sb-dot"></span>D22 · Marinković · Kiklop</a>
+  <div class="sb-era sb-era-d">Djela za čitanje</div>
+  <div class="sb-d-meta">★ Izbor za esej 2026./2027. · Otvori vježbu u simulatoru</div>
+  ${lektiraHtml}
 
   <div class="sb-footer" id="sb-footer">
     <span id="sb-footer-pos">20 / 28</span> · <span id="sb-footer-title">morfologija</span>
@@ -186,7 +167,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
   <!-- COUNTDOWN + ACTIONS -->
   <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:20px">
     <div class="countdown" style="margin-bottom:0">
-      ⏳ Do ispita HRV: <strong id="cd-days">—</strong> dana &nbsp;<span style="font-size:9px;color:var(--t3)">(15. 6. 2026.)</span>
+      ⏳ Do ispita HRV: <strong id="cd-days">—</strong> dana &nbsp;<span style="font-size:9px;color:var(--t3)">(16. i 17. 6. 2027.)</span>
     </div>
     <button class="fcb" onclick="window.print()" style="font-size:10px" title="Print / PDF (Ctrl+P)">🖨 Print</button>
     <button class="fcb" onclick="navigator.share?navigator.share({title:'H20 · Morfologija',url:window.location.href}):navigator.clipboard.writeText(window.location.href)" style="font-size:10px" title="Podijeli">📤 Dijeli</button>
@@ -237,6 +218,35 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
        TAB 0 · TEORIJA
   ══════════════════════════════════════ -->
   <div class="layer on" id="l0" role="tabpanel" tabindex="0">
+      <div class="diag" data-state="intro" id="diag0" style="">
+      <style>#diag0[data-state="dismissed"]{display:none}</style>
+        <div class="diag-intro">
+          <div class="diag-intro-icon">🎯</div>
+          <div class="diag-intro-body">
+            <h4>Provjeri gdje si s morfologijom</h4>
+            <p>5 pitanja (&lt;2 min). Na kraju: personalizirana preporuka gdje započeti učiti. Rezultat se ne sprema.</p>
+          </div>
+          <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:4px">
+            <button class="diag-btn diag-btn-primary" onclick="diag0Start()">▶ Pokreni dijagnostiku</button>
+            <button class="diag-btn diag-btn-ghost" onclick="diag0Skip()">Preskoči — odmah na sadržaj ↓</button>
+          </div>
+        </div>
+        <div class="diag-quiz" id="diag0-quiz">
+          <div class="diag-q" id="diag0-q"></div>
+          <div class="diag-opts" id="diag0-opts"></div>
+          <div class="diag-prog-wrap">
+            <div class="diag-prog-txt">Pitanje <span id="diag0-idx">1</span> / 5</div>
+            <div class="diag-bar"><div class="diag-prog-bar" id="diag0-bar" style="width:0%"></div></div>
+            <div class="diag-prog-num"><span id="diag0-correct">0</span> točno</div>
+          </div>
+        </div>
+        <div class="diag-result">
+          <div class="diag-res-msg" id="d0rtitle">Rezultat</div>
+          <div class="diag-rec" id="d0rdesc"></div>
+          <button class="fcb" onclick="diag0Reset()" style="margin-right:8px">↩ Ponovi</button>
+          <button class="fcb primary" id="d0rbtn" onclick="sw(1)">→ Nastavi</button>
+        </div>
+      </div>
     <!-- ═══════════════════════════════════
          20 NAJČEŠĆIH NCVVO GREŠAKA · MORFOLOGIJA
     ═══════════════════════════════════ -->
@@ -802,15 +812,6 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
       <div class="box-int-lbl">Testiraj svoje polazište</div>
       <div class="box-int-txt">
         5 pitanja da procijeniš svoju razinu morfologije prije nego počneš. Odgovori iskreno — rezultati se ne spremaju nigdje.
-      </div>
-    </div>
-
-    <div id="diag0" data-state="intro" style="margin:16px 0">
-      <div style="padding:24px;background:var(--ele);border:1px solid var(--bd);border-radius:var(--r2);text-align:center">
-        <div style="font-family:var(--mono);font-size:11px;color:var(--t3);letter-spacing:2px;margin-bottom:8px">DIJAGNOSTIKA</div>
-        <div style="font-family:var(--display);font-size:18px;font-weight:700;color:var(--t1);margin-bottom:14px">Koliko znaš morfologiju prije učenja?</div>
-        <button class="nb-btn primary" onclick="diag0Start()">Započni · 5 pitanja</button>
-        <button class="nb-btn" onclick="diag0Skip()" style="margin-left:8px">Preskoči</button>
       </div>
     </div>
 
@@ -2076,7 +2077,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
           <p><strong>📜 Funkcija:</strong> V je padež <strong>dozivanja</strong> i <strong>obraćanja</strong>. Nema drugu sintaktičku funkciju u rečenici.</p>
           <p><strong>🔑 Tipični V oblici:</strong></p>
           <ul style="font-family:var(--mono);font-size:13px">
-            <li>Ivan → <strong>Ivane!</strong> (1. palatalizacija: N → Ivan-e)</li>
+            <li>Ivan → <strong>Ivane!</strong> (osnova Ivan- i nastavak -e)</li>
             <li>čovjek → <strong>čovječe!</strong> (k → č + -e)</li>
             <li>Bog → <strong>Bože!</strong> (g → ž + -e)</li>
             <li>majka → <strong>majko!</strong> (ž.r. → -o)</li>
@@ -2449,8 +2450,8 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
           <p><strong>📜 Definicija:</strong> skraćivanje riječi ili izraza — nastaju <strong>skraćenice</strong> (čitane po slovima ili kao riječ).</p>
           <p><strong>🔑 Tipovi:</strong></p>
           <ul>
-            <li><strong>Slogovne skraćenice</strong> (čitaju se kao riječ): <em>HAZU, HEP, INA</em></li>
-            <li><strong>Alfabetske / inicijalne</strong> (čitaju se po slovima): <em>SAD (Es-A-De), EU (E-U)</em></li>
+            <li><strong>Pokrate od početnih slova</strong> koje se izgovaraju kao riječi: <em>HAZU, HEP, INA</em></li>
+            <li><strong>Pokrate od početnih slova</strong> koje se mogu izgovarati po slovima: <em>EU (E-U)</em></li>
             <li><strong>Djelomične skraćenice:</strong> <em>prof. (profesor), dr. (doktor), g. (gospodin/godina)</em></li>
             <li><strong>Složene skraćenice:</strong> <em>Nogometni klub → NK</em></li>
           </ul>
@@ -2809,7 +2810,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
     <!-- PRINT HEADER (visible only in print) -->
     <div class="print-only" style="display:none;text-align:center;margin-bottom:16px;border-bottom:2px solid #000;padding-bottom:10px">
       <h2 style="font-size:20px;font-weight:700;margin:0;color:#000">MATURIRAJ.HR · H20 MORFOLOGIJA</h2>
-      <div style="font-size:11px;color:#555;margin-top:4px">Referentna tablica · Matura 2026 · Hrvatski jezik</div>
+      <div style="font-size:11px;color:#555;margin-top:4px">Referentna tablica · Matura 2027 · Hrvatski jezik</div>
     </div>
 
     <!-- ═══════════════════════════════════
@@ -2983,7 +2984,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
         <tbody>
           <tr><td><strong>1. Izvođenje</strong><br>(derivacija)</td><td>prefiks + korijen + sufiks</td><td>prefiksalna · sufiksalna · prefiks.-sufiks.</td><td>na-pisati · ljep-ota · ubrzanje</td></tr>
           <tr><td><strong>2. Slaganje</strong><br>(kompozicija)</td><td>2 korijena → složenica</td><td>s spojnikom · bez spojnika · polusloženice · sraslice</td><td>knjig-o-vodstvo · spomen-ploča · brzojav</td></tr>
-          <tr><td><strong>3. Kraćenje</strong></td><td>skraćivanje</td><td>slogovne · inicijalne · djelomične</td><td>HAZU (riječ) · SAD (slova) · prof.</td></tr>
+          <tr><td><strong>3. Kraćenje</strong></td><td>skraćivanje</td><td>pokrate · kratice</td><td>HAZU · EU · prof.</td></tr>
         </tbody>
       </table>
 
@@ -3121,7 +3122,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
   <!-- ══ MODULE FOOTER (v3.6) ══ -->
   <footer class="mod-foot" role="contentinfo">
     <div class="foot-line"><b>Maturiraj.hr</b> · Hrvatski · H20 Morfologija I — imenice, zamjenice, pridjevi, brojevi</div>
-    <div class="foot-line">Autorski sadržaj · Usklađeno s <a href="https://www.ncvvo.hr/ispitni-katalozi-za-drzavnu-maturu-2025-2026/" target="_blank" rel="noopener noreferrer">NCVVO</a> ispitnim katalogom · Ažurirano <time datetime="2026-04-18">travanj 2026.</time></div>
+    <div class="foot-line">Autorski sadržaj · Usklađeno s <a href="${katalogUrl}" target="_blank" rel="noopener noreferrer">NCVVO</a> ispitnim katalogom · Školska godina 2026./2027.</div>
     <div class="foot-line foot-feedback">
       <span class="foot-fb-q">Imaš prijedlog ili si uočio grešku?</span>
       <button type="button" class="foot-fb-btn" onclick="openFeedbackModal()">📝 Prijavi →</button>
@@ -4222,10 +4223,10 @@ var CURRENT_CHAPTER = {
 };
 /* ══ COUNTDOWN — sljedeći maturalni rok ══
    Konfigurabilno: promijeni datum ovdje za različite sezone.
-   Ljetni rok 2026: 8. lipnja 2026 (približno — NCVVO objavljuje točan datum)
+   Prvi rok 2027. prema kalendaru NCVVO-a
 ═════════════════════════════════════════════ */
-var MATURA_NEXT = new Date('2026-06-08T08:00:00+02:00');
-var MATURA_LABEL = 'Ljetna matura 2026';
+var MATURA_NEXT = new Date('${prviIspit}');
+var MATURA_LABEL = 'Hrvatski jezik 2027';
 
 function daysToMatura(){
   var now = new Date();
@@ -4339,84 +4340,7 @@ function closeFeedbackModal(){
 }
 
 function submitFeedback(ev){
-  ev.preventDefault();
-  var msgEl = document.getElementById('fb-message');
-  var emailEl = document.getElementById('fb-email');
-  var btn = document.getElementById('fb-submit');
-  var fbMsg = document.getElementById('fb-msg');
-  var typeEl = document.querySelector('input[name="fb-type"]:checked');
-
-  var message = (msgEl && msgEl.value || '').trim();
-  var email = (emailEl && emailEl.value || '').trim().toLowerCase();
-  var feedbackType = (typeEl && typeEl.value) || 'general';
-
-  if(message.length < 3){
-    if(fbMsg){fbMsg.className='modal-msg show error'; fbMsg.textContent='✗ Poruka mora imati barem 3 znaka.'}
-    return false;
-  }
-  if(message.length > 5000){
-    if(fbMsg){fbMsg.className='modal-msg show error'; fbMsg.textContent='✗ Poruka ne smije biti dulja od 5000 znakova.'}
-    return false;
-  }
-  if(email && !/^[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}$/i.test(email)){
-    if(fbMsg){fbMsg.className='modal-msg show error'; fbMsg.textContent='✗ E-mail adresa nije valjana.'}
-    return false;
-  }
-
-  btn.disabled = true;
-  btn.textContent = 'Šaljem...';
-  if(fbMsg) fbMsg.className = 'modal-msg';
-
-  var payload = {
-    p_message: message,
-    p_feedback_type: feedbackType,
-    p_email: email || null,
-    p_subject: CURRENT_CHAPTER.subject,
-    p_chapter_code: CURRENT_CHAPTER.code,
-    p_tab_index: (function(){ try{ return JSON.parse(localStorage.getItem('mt.hrv.h20.tab') || '0') }catch(e){return 0} })(),
-    p_url: window.location.href,
-    p_viewport_width: window.innerWidth,
-    p_viewport_height: window.innerHeight
-  };
-
-  if(SUPABASE_URL.indexOf('your-project') >= 0){
-    setTimeout(function(){
-      if(fbMsg){fbMsg.className='modal-msg show success'; fbMsg.textContent='✓ Hvala! Poruka primljena.'}
-      var form = document.getElementById('fb-form');
-      if(form) form.style.display = 'none';
-      if(typeof track === 'function') track('feedback_submit', {type: feedbackType, offline: true}, 'engagement');
-      setTimeout(closeFeedbackModal, 2400);
-    }, 600);
-    return false;
-  }
-
-  fetch(SUPABASE_URL + '/rest/v1/rpc/submit_feedback', {
-    method: 'POST',
-    headers: {
-      'apikey': SUPABASE_ANON_KEY,
-      'Authorization': 'Bearer ' + SUPABASE_ANON_KEY,
-      'Content-Type': 'application/json'
-    },
-    body: JSON.stringify(payload)
-  }).then(function(r){ return r.json() }).then(function(res){
-    if(res && res.success){
-      if(fbMsg){fbMsg.className='modal-msg show success'; fbMsg.textContent='✓ '+(res.message || 'Hvala! Primili smo tvoju poruku.')}
-      var form = document.getElementById('fb-form');
-      if(form) form.style.display = 'none';
-      if(typeof track === 'function') track('feedback_submit', {type: feedbackType, has_email: !!email}, 'engagement');
-      setTimeout(closeFeedbackModal, 2400);
-    } else {
-      if(fbMsg){fbMsg.className='modal-msg show error'; fbMsg.textContent='✗ '+((res && res.message) || 'Nešto je pošlo krivo. Pokušaj ponovo ili pošalji e-mail direktno.')}
-      btn.disabled = false;
-      btn.textContent = 'Pošalji →';
-    }
-  }).catch(function(){
-    if(fbMsg){fbMsg.className='modal-msg show error'; fbMsg.textContent='✗ Greška u mreži. Pošalji e-mail na maturirajgreske@gmail.com'}
-    btn.disabled = false;
-    btn.textContent = 'Pošalji →';
-  });
-
-  return false;
+  return window.__mtPrijava(ev);
 }
 
 
@@ -4435,7 +4359,7 @@ const KVIZ_Q = [
   {q:'U rečenici „Šetam se s prijateljem po parku." riječi „prijateljem" i „parku" su u:',o:['G i L','D i L','I i L','I i A'],t:2,e:'„Prijateljem" je instrumental (s kim?), „parku" je lokativ (po čemu? — gdje mirujemo).'},
   {q:'Koji padež koriste prijedlozi „od, do, iz, bez"?',o:['nominativ','dativ','akuzativ','genitiv'],t:3,e:'Svi ti prijedlozi dolaze uz genitiv (G). Pitaj: od koga? od čega? → G.'},
   {q:'Razlika između „Idem u školu" i „U školi sam" je u tome što:',o:['prvi je A, drugi L','prvi je L, drugi A','oba su L','oba su A'],t:0,e:'Prvi: „u školu" (A — kretanje, kamo?). Drugi: „u školi" (L — mirovanje, gdje?). Isti prijedlog, različit padež.'},
-  {q:'Oblik „Ivane!" u „Ivane, dođi!" je:',o:['N jd.','V jd.','D jd.','G jd.'],t:1,e:'„Ivane!" je vokativ (V) jd. — dozivanje. Nastao 1. palatalizacijom (Ivan → Ivane).'},
+  {q:'Oblik „Ivane!" u „Ivane, dođi!" je:',o:['N jd.','V jd.','D jd.','G jd.'],t:1,e:'„Ivane!" je vokativ (V) jd. — dozivanje. Tvori se dodavanjem nastavka -e nepromijenjenoj osnovi Ivan-.'},
 
   // === GLAGOLSKI OBLICI (6) ===
   {q:'Oblik „napisat ću" je:',o:['prezent','perfekt','futur I','futur II'],t:2,e:'„Napisat ću" je futur I — buduće vrijeme. Tvorba: infinitiv (bez -i) + nenaglašeni „htjeti" (ću).'},
@@ -4447,14 +4371,14 @@ const KVIZ_Q = [
 
   // === SKLANJANJE (4) ===
   {q:'Koja je deklinacijska vrsta imenice „kost"?',o:['a-vrsta','e-vrsta','i-vrsta','ne sklanja se'],t:2,e:'„Kost" je i-vrsta (ž.r. na suglasnik). G jd. „kosti", G mn. „kostiju".'},
-  {q:'U D jd. „noga" postaje „nozi". Koja je glasovna promjena?',o:['sibilarizacija','1. palatalizacija','jotacija','jednačenje'],t:0,e:'Sibilarizacija (2. palat.): k + i → c (noga → nozi, ruka → ruci). H19 tema.'},
-  {q:'Koji je G mn. imenice „žena"?',o:['ženi','ženama','žena','žene'],t:2,e:'G mn. „žena" (identično s N jd.!). E-vrsta u G mn. gubi -a (žen- + Ø).'},
+  {q:'U D jd. „noga" postaje „nozi". Koja je glasovna promjena?',o:['sibilarizacija','palatalizacija','jotacija','jednačenje po zvučnosti'],t:0,e:'U paru noga – nozi sibilarizacijom g prelazi u z ispred nastavka -i. U paru ruka – ruci istom promjenom k prelazi u c.'},
+  {q:'Koji je G mn. imenice „žena"?',o:['ženi','ženama','žena','žene'],t:2,e:'Nominativ jednine i genitiv množine jednako se zapisuju. U obama je oblicima osnova žen- i nastavak -a.'},
   {q:'Imenica „djeca" je:',o:['regularna množina od „dijete"','zbirna imenica (sklanja se u jd.)','pluralia tantum','i-vrsta ž.r.'],t:1,e:'„Djeca" je zbirna imenica — iako znači množinu, sklanja se kao jednina e-vrste (djece, djeci, djecu).'},
 
   // === TVORBA (3) ===
   {q:'U riječi „ljepota" morfem „-ot-" je:',o:['sufiks','prefiks','korijen','nastavak'],t:0,e:'„-ot-" je sufiks koji od pridjeva („lijep") tvori apstraktnu imenicu ž.r. Korijen je „ljep-", nastavak je „-a" (N jd.).'},
   {q:'Riječ „knjigovodstvo" nastala je:',o:['izvođenjem','prefiksacijom','slaganjem (kompozicijom)','kraćenjem'],t:2,e:'Slaganje: knjig- + -o- (spojnik) + vodstvo. Dva korijena + spojnik = složenica.'},
-  {q:'Koja je tvorbena skupina „HAZU" (Hrvatska akademija znanosti i umjetnosti)?',o:['polusloženica','izvedenica','složenica','slogovna skraćenica'],t:3,e:'„HAZU" je slogovna skraćenica — čita se kao riječ (ne po slovima). Alfabetska skraćenica bi se čitala „Ha-A-Ze-U".'},
+  {q:'Kako je nastala pokrata HAZU (Hrvatska akademija znanosti i umjetnosti)?',o:['slaganjem dviju riječi','dodavanjem sufiksa','spajanjem početnih slogova','uzimanjem početnih slova'],t:3,e:'Pokrata HAZU sastavljena je od početnih slova Hrvatske akademije znanosti i umjetnosti. Pri tvorbi se gledaju početna slova, a izgovor pokrate može biti kao riječ.'},
 ];
 
 const CP_ITEMS=[
@@ -4475,8 +4399,8 @@ const DIAG0_Q=[
   {q:'U kojoj skupini je glagol „pisati"?',o:['nepromjenjiva riječ','promjenjiva riječ','prijedlog','veznik'],t:1,e:'Glagoli su promjenjiva vrsta riječi — konjugiraju se po vremenu, licu, broju, vidu.'},
   {q:'Koji je ovo morfem: ljep-OT-a?',o:['korijen','prefiks','sufiks','nastavak'],t:2,e:'„-ot-" je sufiks — od pridjeva „lijep" tvori imenicu „ljepota". Korijen je „ljep-", nastavak je „-a" (N jd.).'},
   {q:'U rečenici „Dao sam joj knjigu." koji je padež riječi „knjigu"?',o:['nominativ','genitiv','akuzativ','instrumental'],t:2,e:'Akuzativ (A) — označava izravni objekt radnje (koga/što dajem). „Knjigu" = ono što dajem.'},
-  {q:'Koji je glagolski oblik „pročitat ću"?',o:['prezent','perfekt','futur I','aorist'],t:2,e:'Futur I (buduće vrijeme) — tvori se od svršenog glagola infinitiva + nenaglašenih oblika glagola „htjeti" (ću, ćeš, će, ćemo, ćete, će).'},
-  {q:'„Teško" iz „Teško je živjeti" je:',o:['prilog','imenica (preobrazba)','pridjev','čestica'],t:0,e:'PRILOG — opisuje kako je živjeti („teško je"). Ali u „Učinio je teško" → može biti imenica (preobrazba). Ovisi o kontekstu!'},
+  {q:'Koji je glagolski oblik „pročitat ću"?',o:['prezent','perfekt','futur I','aorist'],t:2,e:'Futur I (buduće vrijeme) — tvori se od infinitiva i nenaglašenoga prezenta glagola htjeti. Može se tvoriti od svršenih i nesvršenih glagola, primjerice pročitat ću i čitat ću.'},
+  {q:'„Teško" iz „Teško je živjeti" je:',o:['prilog','imenica (preobrazba)','pridjev','čestica'],t:0,e:'Teško je prilog u bezličnoj konstrukciji teško je živjeti. Način može izricati i u rečenici Teško hoda.'},
   {q:'Imenica „stvar" pripada kojoj deklinaciji?',o:['a-deklinacija','e-deklinacija','i-deklinacija','ne deklinira se'],t:2,e:'i-deklinacija — ženske imenice koje u N završavaju na suglasnik. Sklonimo: stvar, stvari, stvari, stvar, stvari!, stvari, stvarju/i.'},
   {q:'Komparativ pridjeva „dobar" je:',o:['dobriji','bolji','dobreći','dobrosi'],t:1,e:'BOLJI — supletivna komparacija (mijenja korijen). Pozitiv: dobar · komp: bolji · superlativ: najbolji. Slično: zao → gori, mali → manji, velik → veći.'},
   {q:'„Knjigovodstvo" je nastalo:',o:['izvođenjem','slaganjem','preobrazbom','srastanjem'],t:1,e:'SLAGANJE — dva korijena (knjig + vodstvo) povezana spojnikom „-o-". Tipičan primjer složenice. Izvođenje bi bilo lijep+ota, preobrazba bi bila bez ikakve promjene oblika.'},
@@ -4520,14 +4444,14 @@ function closeSb(){
    COUNTDOWN
 ═══════════════════════════════════ */
 (function(){
-  // Datum ispita Hrv. jezik — ljetni rok 2025./2026.
-  // Dan 1 (test + sažetak): 15. lipnja 2026.
-  // Dan 2 (esej):           16. lipnja 2026.
-  // Izvor: NCVVO kalendar 2025./2026.
+  // Datum ispita Hrv. jezik — ljetni rok 2026./2027.
+  // Dan 1 (test + sažetak): 16. lipnja 2027.
+  // Dan 2 (esej):           17. lipnja 2027.
+  // Izvor: NCVVO kalendar 2026./2027.
   const now=new Date();
   const todayLocal=new Date(now.getFullYear(),now.getMonth(),now.getDate());
-  const dan1=new Date(2026,5,15); // 15. lipnja 2026. — lokalno (month je 0-indexed!)
-  const dan2=new Date(2026,5,16); // 16. lipnja 2026.
+  const dan1=new Date('${prviIspit}'.slice(0,10)+'T00:00:00'); // 16. lipnja 2027. — lokalno (month je 0-indexed!)
+  const dan2=new Date('${esejIspit}'.slice(0,10)+'T00:00:00'); // 17. lipnja 2027.
   const target=todayLocal<=dan1?dan1:dan2; // Prikaži dan 1, pa dan 2
   const diff=Math.round((target-todayLocal)/(1000*60*60*24));
   const el=document.getElementById('cd-days');
@@ -4657,7 +4581,7 @@ const POJM_DATA2 = [
   {kat:'padezi', term:'Genitiv (G)', def:'2. padež. Pitanja: koga? čega? Značenja: pripadnost (knjiga učenika), dio (litra vode), negacija (nema vode), vrijeme. Prijedlozi: od, do, iz, bez, kod.'},
   {kat:'padezi', term:'Dativ (D)', def:'3. padež. Pitanja: komu? čemu? Značenja: primatelj (dao sam prijatelju), smjer (prema moru). Prijedlozi: k, prema, nasuprot.'},
   {kat:'padezi', term:'Akuzativ (A)', def:'4. padež. Pitanja: koga? što? Značenja: izravni objekt (čitam knjigu), cilj kretanja (u školu). Prijedlozi: u, na, za, kroz.'},
-  {kat:'padezi', term:'Vokativ (V)', def:'5. padež — dozivanje. Često s 1. palatalizacijom (Ivan → Ivane, Bog → Bože). Nema prijedloga, stoji izolirano.'},
+  {kat:'padezi', term:'Vokativ (V)', def:'5. padež — dozivanje. Često s 1. palatalizacijom (učenik → učeniče, Bog → Bože). Nema prijedloga, stoji izolirano.'},
   {kat:'padezi', term:'Lokativ (L)', def:'6. padež. Pitanja: o kome? o čemu? Značenja: mjesto mirovanja (u školi), tema (o knjizi). UVIJEK s prijedlogom: u, na, o, po, pri.'},
   {kat:'padezi', term:'Instrumental (I)', def:'7. padež. Pitanja: s kim? s čim? Značenja: sredstvo (pišem olovkom), društvo (s prijateljem). Prijedlozi: s, za, pod, nad, pred.'},
   
@@ -4687,7 +4611,7 @@ const POJM_DATA2 = [
   // === 6. TVORBA (6) ===
   {kat:'tvorba', term:'Izvođenje (derivacija)', def:'Tvorba nove riječi dodavanjem prefiksa i/ili sufiksa. Najproduktivniji način. Primjer: pisati → napisati (prefiks), rad → radnik (sufiks).'},
   {kat:'tvorba', term:'Slaganje (kompozicija)', def:'Tvorba spajanjem dvaju korijena → složenica. Tipovi: sa spojnikom (knjigovodstvo), bez spojnika (vatrogasac), polusloženice (spomen-ploča), sraslice (brzojav).'},
-  {kat:'tvorba', term:'Kraćenje', def:'Tvorba skraćenica. Tipovi: slogovne (HAZU — čita se kao riječ), inicijalne/alfabetske (SAD, EU — po slovima), djelomične (prof., dr.).'},
+  {kat:'tvorba', term:'Kraćenje', def:'Kraćenjem nastaju pokrate od početnih slova (HAZU, EU) i kratice (prof., dr.). Pokrate se mogu izgovarati kao riječi ili po slovima.'},
   {kat:'tvorba', term:'Složenica', def:'Riječ nastala slaganjem dvaju korijena. Primjeri: knjigovodstvo, staro-sjedilac, parobrod. Obično s spojnikom -o- ili -e-.'},
   {kat:'tvorba', term:'Polusloženica', def:'Dvije riječi spojene crticom, svaki dio zadržava svoje značenje i naglasak. Primjeri: spomen-ploča, brat-sestra, radio-postaja.'},
   {kat:'tvorba', term:'Tvorbena osnova', def:'Dio riječi od kojeg se tvori nova riječ — obično korijen bez nastavaka. Primjer: rad- (od raditi) → radnik, radnica, radni.'},
@@ -6791,59 +6715,7 @@ function togScene(card){
 /* ═══════════════════════════════════
    DIAG0
 ═══════════════════════════════════ */
-let d0idx=0,d0score=0;
-function diag0Skip(){
-  const _d0=document.getElementById('diag0');if(_d0)_d0.dataset.state='dismissed';
-}
-function diag0Start(){
-  d0idx=0;d0score=0;
-  const _d0=document.getElementById('diag0');if(_d0)_d0.dataset.state='quiz';
-  d0Show();
-}
-function d0Show(){
-  if(d0idx>=DIAG0_Q.length){diag0End();return;}
-  const q=DIAG0_Q[d0idx];
-  const fill=document.getElementById('d0fill');
-  if(fill)fill.style.width=((d0idx/DIAG0_Q.length)*100)+'%';
-  const num=document.getElementById('d0num');
-  if(num)num.textContent=\`Pitanje \${d0idx+1} / \${DIAG0_Q.length}\`;
-  const text=document.getElementById('d0text');
-  if(text)text.textContent=q.q;
-  const opts=document.getElementById('d0opts');
-  if(!opts)return;
-  opts.innerHTML='';
-  q.o.forEach((o,i)=>{
-    const btn=document.createElement('button');
-    btn.className='diag-opt';btn.textContent=o;
-    btn.onclick=()=>{
-      opts.querySelectorAll('.diag-opt').forEach(b=>b.onclick=null);
-      if(i===q.t){btn.classList.add('correct');d0score++;}
-      else{btn.classList.add('wrong');opts.querySelectorAll('.diag-opt')[q.t].classList.add('correct');}
-      setTimeout(()=>{d0idx++;d0Show();},900);
-    };
-    opts.appendChild(btn);
-  });
-}
-function diag0End(){
-  const _d0=document.getElementById('diag0');if(_d0)_d0.dataset.state='result';
-  const pct=Math.round(d0score/DIAG0_Q.length*100);
-  let msg='', btnTxt='', btnTab=1;
-  if(pct>=80){
-    msg='<strong>Odlično!</strong> Osnove H20 imaš savladane. Preporučujem Referentnu tablicu — svi ključni podaci o morfologiji na jednom mjestu za brzu provjeru.';
-    btnTxt='📊 Referentna tablica →'; btnTab=7;
-  } else if(pct>=60){
-    msg='<strong>Dobro!</strong> Nekoliko rupa postoji — provjeri Tab 1-4 za vrste riječi, padeže, glagolske oblike i tvorbu.';
-    btnTxt='📚 Promjenjive riječi →'; btnTab=1;
-  } else {
-    msg='<strong>Kreni od osnova.</strong> Preporučujem: Teorija (Tab 0) + Promjenjive riječi (Tab 1). 10 vrsta riječi, 7 padeža i 4 morfema (korijen, prefiks, sufiks, nastavak) su temelj — sigurno ih nauči napamet.';
-    btnTxt='📖 Teorija →'; btnTab=0;
-  }
-  (document.getElementById('d0rtitle')||{}).textContent=\`\${d0score} / \${DIAG0_Q.length} — \${pct}%\`;
-  (document.getElementById('d0rdesc')||{}).innerHTML=msg;
-  const btn=document.getElementById('d0rbtn');
-  if(btn){btn.textContent=btnTxt;btn.onclick=()=>sw(btnTab);}
-}
-function diag0Reset(){const _d0=document.getElementById('diag0');if(_d0)_d0.dataset.state='intro';}
+
 
 /* ═══════════════════════════════════
    CITATNIK
@@ -7326,7 +7198,7 @@ const FC_DATA=[
   {t:'7 padeža (NADIVLA)',d:'N (tko?), G (čega? posvojni), D (komu?), A (koga? objekt), V (dozivanje), L (gdje? tema), I (čime?). Mnemotehnika: NADIVLA.',kat:'padez'},
   {t:'A vs. L razlika',d:'Isti prijedlozi (u, na, pod, nad): A = kretanje (u ŠKOLU, kamo?), L = mirovanje (u ŠKOLI, gdje?).',kat:'padez'},
   {t:'Prijedlozi uz G',d:'od, do, iz, bez, kod, preko, pokraj, poslije, prije, radi, zbog, protiv, između. G je najbogatiji padež prijedlozima.',kat:'padez'},
-  {t:'Vokativ (V)',d:'Padež dozivanja. Često s 1. palatalizacijom: Ivan → Ivane, čovjek → čovječe, Bog → Bože, majka → majko!',kat:'padez'},
+  {t:'Vokativ (V)',d:'Padež dozivanja. Često s 1. palatalizacijom: učenik → učeniče, čovjek → čovječe, Bog → Bože. U primjerima Ivane i majko dodaje se nastavak bez palatalizacije.',kat:'padez'},
   {t:'Instrumental (I)',d:'Sredstvo (BEZ prijedloga: pišem OLOVKOM) vs. društvo (S + I: s PRIJATELJEM). Različito značenje!',kat:'padez'},
   
   // === GLAGOLI (5) ===
@@ -7733,7 +7605,7 @@ function updateDashboard(){}
  * 
  * 🚨 PRODUCTION TODO:
  * - Tier provjera mora ići preko Supabase (auth.uid() → user_subscriptions tablica)
- * - Trenutno mock kroz localStorage 'mt.pro_mode' = 'free' | 'standard' | 'pro'
+ * - Plan dolazi iz računa (window.__mtPlan, postavlja racun.js)
  * - Dnevni limiti se moraju validirati na backendu
  * 
  * Verzija: 1.0
@@ -7905,7 +7777,6 @@ function updateDashboard(){}
   // ════════════════════════════════════════════════
   
   const STORAGE_KEYS = {
-    tier: 'mt.pro_mode',
     daily_usage: 'mt.daily_usage',
     weekly_usage: 'mt.weekly_usage',
   };
@@ -7920,7 +7791,7 @@ function updateDashboard(){}
    */
   function getTier() {
     try {
-      const stored = localStorage.getItem(STORAGE_KEYS.tier);
+      const stored = window.__mtPlan;
       if (stored === 'pro' || stored === 'standard') return stored;
       return 'free';
     } catch (e) {
@@ -7931,33 +7802,11 @@ function updateDashboard(){}
   /**
    * Postavlja tier (mock — produkcija ovo radi preko Supabase).
    */
-  function setTier(tier) {
-    if (!['free', 'standard', 'pro'].includes(tier)) {
-      console.error('[tier_helper] Invalid tier:', tier);
-      return false;
-    }
-    try {
-      if (tier === 'free') {
-        localStorage.removeItem(STORAGE_KEYS.tier);
-      } else {
-        localStorage.setItem(STORAGE_KEYS.tier, tier);
-      }
-      return true;
-    } catch (e) {
-      return false;
-    }
-  }
 
   /**
    * Toggle tier (free → standard → pro → free)
    * Koristi se u dev mode-u.
    */
-  function toggleTier() {
-    const current = getTier();
-    const next = current === 'free' ? 'standard' : (current === 'standard' ? 'pro' : 'free');
-    setTier(next);
-    return next;
-  }
 
   /**
    * Provjerava ima li korisnik feature.
@@ -8174,10 +8023,6 @@ function updateDashboard(){}
         
         <div class="mt-paywall-footer">
           <a href="/pretplata" class="mt-paywall-link">Vidi sve tier opcije →</a>
-          <span class="mt-paywall-divider">·</span>
-          <button type="button" class="mt-paywall-link mt-paywall-link-btn" onclick="MT.Tier.toggleTierDevMode()">
-            🧪 Dev: Toggle tier (trenutno: \${getTier().toUpperCase()})
-          </button>
         </div>
       </div>
     \`;
@@ -8197,25 +8042,10 @@ function updateDashboard(){}
     }
   }
 
-  function subscribe(tier) {
-    // 🚨 PRODUCTION TODO: Stripe Checkout integration
-    // Plan: Stripe Checkout Session → success_url: /pretplata/success?tier=X
-    // Backend writes to Supabase user_subscriptions, then redirects back
-    
-    // For now: mock behavior — set tier, close paywall, reload
-    if (confirm(\`🚧 Pretplata u izradi (Stripe checkout uskoro).\\n\\nMock: Postaviti tier na \${tier === 'pro' ? 'Pro 19,99€' : 'Standard 9,99€'}/mj?\\n\\nKliknite OK za mock pretplatu.\`)) {
-      setTier(tier);
-      closePaywall();
-      location.reload();
-    }
+  function subscribe() {
+    location.href = '/pretplata';
   }
 
-  function toggleTierDevMode() {
-    const next = toggleTier();
-    alert(\`🧪 Dev mode — tier postavljen na: \${next.toUpperCase()}\`);
-    closePaywall();
-    location.reload();
-  }
 
   // ════════════════════════════════════════════════
   // SIDEBAR TIER BADGE
@@ -8263,8 +8093,6 @@ function updateDashboard(){}
   window.MT.Tier = {
     // Core
     getTier,
-    setTier,
-    toggleTier,
     getTierConfig,
     
     // Features
@@ -8281,7 +8109,6 @@ function updateDashboard(){}
     showPaywall,
     closePaywall,
     subscribe,
-    toggleTierDevMode,
     
     // UI
     injectSidebarBadge,
@@ -8351,7 +8178,7 @@ function initSidebar(){
   items.forEach(function(item){
     var code = item.getAttribute('data-code');
     var isCurrent = code === currentCode;
-    var isPublished = PUBLISHED_CHAPTERS[code] === true;
+    var isPublished = item.classList.contains('sb-d') || PUBLISHED_CHAPTERS[code] === true;
     if(isCurrent){
       item.classList.add('active');
       item.setAttribute('aria-current','page');
@@ -8398,7 +8225,7 @@ function initSidebar(){
 }
 function detectTier(){
   var override = null;
-  try { override = localStorage.getItem('mt.user.tier'); } catch(e){}
+  override = window.__mtPlan;
   return override || 'free';
 }
 function applyTier(){
@@ -8418,7 +8245,6 @@ function applyTier(){
     }
   });
 }
-function setTierLegacy(t){ try { localStorage.setItem('mt.user.tier', t); } catch(e){} applyTier(); }
 if(document.readyState === 'loading'){
   document.addEventListener('DOMContentLoaded', function(){ initSidebar(); applyTier(); });
 } else {
@@ -8434,7 +8260,7 @@ export default function H20Chapter() {
       chapterId="H20"
       bodyHtml={BODY_HTML}
       stylesCss={STYLES_CSS}
-      scriptsJs={SCRIPTS_JS}
+      scriptsJs={SCRIPTS_JS + DIJAGNOSTIKA}
     />
   );
 }

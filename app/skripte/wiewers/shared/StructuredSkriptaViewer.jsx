@@ -1,6 +1,7 @@
 'use client'
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 import { getSubjectCategory } from '@/lib/data/subjectCategories'
+import { Chronology, ExtendedAnswer, SourceTasks, Terms, Timeline } from './StructuredExtras'
 
 // Generički prikaz za bilo koji predmet čiji je sadržaj u strukturiranoj shemi
 // (module -> chapters -> {mustKnow, quickConcept, theory, taskPatterns, formulas,
@@ -346,12 +347,17 @@ export function ChapterView({ subject, chapter, module_, allChapters, onBack }) 
       <div style={{ display: 'flex', flexDirection: 'column', gap: 20 }}>
         {chapter.mustKnow?.length > 0 && <MustKnow items={chapter.mustKnow} />}
         {chapter.quickConcept && <QuickConcept text={chapter.quickConcept} />}
+        {chapter.timeline?.length > 0 && <Timeline items={chapter.timeline} />}
         {chapter.theory?.length > 0 && <Theory blocks={chapter.theory} />}
+        {chapter.terms?.length > 0 && <Terms items={chapter.terms} />}
         {chapter.maturaPattern && <MaturaPattern text={chapter.maturaPattern} />}
         {chapter.taskPatterns?.length > 0 && <TaskPatterns patterns={chapter.taskPatterns} />}
         {chapter.shortcuts?.length > 0 && <Shortcuts items={chapter.shortcuts} />}
         {chapter.formulas?.length > 0 && <Formulas formulas={chapter.formulas} />}
         {chapter.tasks?.length > 0 && <Tasks tasks={chapter.tasks} />}
+        {chapter.sources?.length > 0 && <SourceTasks items={chapter.sources} />}
+        {chapter.chronology?.length > 0 && <Chronology items={chapter.chronology} />}
+        {chapter.extended?.length > 0 && <ExtendedAnswer items={chapter.extended} />}
         {chapter.mistakes?.length > 0 && <Mistakes items={chapter.mistakes} />}
         {chapter.quiz?.length > 0 && <MiniQuiz questions={chapter.quiz} />}
         {chapter.ultraSummary?.length > 0 && <UltraSummary items={chapter.ultraSummary} />}
@@ -442,6 +448,9 @@ export default function StructuredSkriptaViewer({ subject, onBack, kicker, tagli
   const [selectedChapter, setSelectedChapter] = useState(
     () => selectedModule?._chapters.find((c) => c.slug === subject.otvori) || null)
 
+  // Poglavlja su duga: bez ovoga bi se sljedeće otvorilo na dnu stranice.
+  useEffect(() => { window.scrollTo(0, 0) }, [selectedModule, selectedChapter])
+
   const resolvedKicker = kicker || CATEGORY_LABEL[getSubjectCategory(subject?.id)] || 'Skripta'
   const resolvedTagline = tagline || `Kompletna priprema za državnu maturu iz predmeta ${subject?.name || ''}.`
   const accentColor = subject?.color || '#34d399'
@@ -469,6 +478,7 @@ export default function StructuredSkriptaViewer({ subject, onBack, kicker, tagli
     return (
       <div style={{ minHeight: '100vh', background: 'var(--bg)', color: 'var(--text)', fontFamily: 'var(--font-sans, sans-serif)' }}>
         <ChapterView
+          key={selectedChapter.slug}
           subject={subject}
           chapter={selectedChapter}
           module_={selectedModule}

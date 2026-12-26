@@ -14,4 +14,10 @@ export const UCITAJ = {
   'poglavlje-10': () => spoji(import('./f10')),
   'poglavlje-11': () => spoji(import('./f11')),
   'poglavlje-12': () => spoji(import('./f12')),
+  'poglavlje-13': () => spoji(import('./f13')),
+  'poglavlje-14': () => spoji(import('./f14')),
+  'poglavlje-15': () => spoji(import('./f15')),
+  'poglavlje-16': () => spoji(import('./f16')),
+  'poglavlje-17': () => spoji(import('./f17')),
+  'poglavlje-18': () => spoji(import('./f18')),
 }

@@ -3,6 +3,8 @@
 // Nastaju data/<id>/{meta.js,katalog.json,poglavlja/*}. Postojeća se datoteka nikad ne prepisuje.
 //   … --upisi      kad je gotovo barem jedno poglavlje: izrađuje wiewers/<predmet>/Skripta<Predmet>.jsx i
 //                  upisuje predmet u data.js i wiewers/index.js. Do tada učenik vidi dosadašnji sadržaj.
+//   … --objavi     nakon pregleda sadržaja: izrađuje pristup/<predmet>.js. Tek tada predmet je na popisu skripti,
+//                  a prvo poglavlje čita i gost.
 //   … --zamijeni   uz --upisi, kad predmet već ima vlastiti prikaz (npr. kemija ili sociologija).
 import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from 'node:fs'
 import path from 'node:path'
@@ -63,8 +65,16 @@ export function datoteke({ plan, id, razina, obitelj, naziv, boja, znak, podaci 
   const mapa = `app/skripte/data/${id}/`
   return {
     [mapa + 'katalog.json']: '[\n' + zahtjevi.map(z => JSON.stringify(z)).join(',\n') + '\n]\n',
+    [mapa + 'tema.js']: `// Izgled predmeta. Mijenja se samo ova datoteka; polja i pravila su u wiewers/lekcija/README.md.
+export const TEMA = {
+  akcent: ${js(boja)},
+  znak: ${js(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200"><circle cx="100" cy="100" r="84" fill="#0e1220" stroke="${boja}" stroke-width="8"/><text x="100" y="134" text-anchor="middle" font-family="Georgia,serif" font-size="96" fill="${boja}">${znak}</text></svg>`)},
+}
+`,
     [mapa + 'meta.js']: `// Izradila skripta wiewers/lekcija/napravi.mjs iz plana ${plan}. Smije se mijenjati.
 // implemented postavi na true tek kad poglavlje prođe provjeri.mjs. Opis je jedna rečenica za učenika.
+import { TEMA } from './tema.js'
+
 const P = (broj, cjelina, naslov, opis, implemented = false, ostalo = {}) => ({
   id: 'poglavlje-' + String(broj).padStart(2, '0'), broj, cjelina, naslov, opis, implemented, ...ostalo,
 })
@@ -72,9 +82,9 @@ const P = (broj, cjelina, naslov, opis, implemented = false, ostalo = {}) => ({
 export const PREDMET = {
   id: ${js(id)},${razina ? `\n  razina: ${js(razina)},` : ''}
   obitelj: ${js(obitelj)},
-  boja: ${js(boja)},
-  znak: ${js(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200"><circle cx="100" cy="100" r="84" fill="#0e1220" stroke="${boja}" stroke-width="8"/><text x="100" y="134" text-anchor="middle" font-family="Georgia,serif" font-size="96" fill="${boja}">${znak}</text></svg>`)},
-  uvod: ${js(`Gradivo, riješeni primjeri i vježbe prema ispitnom katalogu za ${naziv}.`)},
+  boja: TEMA.akcent,
+  tema: TEMA,
+  uvod: ${js(`Gradivo, riješeni primjeri i vježbe prema ispitnom katalogu.`)},
   izvor: { naziv: 'Ispitni katalog, NCVVO', url: ${js(pdf)} },
   cjeline: [
 ${cjeline.map(c => `    { id: ${js(c.id)}, naslov: ${js(c.naslov)} },`).join('\n')}
@@ -129,6 +139,16 @@ const RAZINE = [${ids.map(i => `{ predmet: ${ime(i)}, ucitaj: ${ime(i)}_UCITAJ }
 export default function Prikaz(props) {
   return <Skripta {...props} razine={RAZINE} />
 }
+`
+}
+
+/** Datoteka pristupa. Prva navedena razina je ona koju čita gost. */
+export function pristup(ids) {
+  const ime = i => i.replace(/[^a-z0-9]/g, '').toUpperCase()
+  return `${ids.map(i => `import { PREDMET as ${ime(i)} } from '../data/${i}/meta'\nimport { UCITAJ as ${ime(i)}_UCITAJ } from '../data/${i}/poglavlja'`).join('\n')}
+import { lekcija } from './lekcija'
+
+export const { poglavlja, prvo, ucitajPrvo } = lekcija([${ids.map(i => `{ predmet: ${ime(i)}, ucitaj: ${ime(i)}_UCITAJ }`).join(', ')}])
 `
 }
 
@@ -210,6 +230,10 @@ async function glavno() {
     pisi(`app/skripte/wiewers/${predmet}/Skripta${veliko(predmet)}.jsx`, prikaz(ids), true)
     pisi('app/skripte/data.js', upisiPopis(tekst, predmet, ids, naziv, boja), true)
     pisi('app/skripte/wiewers/index.js', upisiPrikaz(registar, predmet), true)
+  }
+  if (process.argv.includes('--objavi')) {
+    if (!readFileSync(prikazi, 'utf8').includes(`  ${predmet}: Skripta${veliko(predmet)},`)) throw new Error('Prvo upiši prikaz: --upisi.')
+    pisi(`app/skripte/pristup/${predmet}.js`, pristup(ids))
   }
   console.log(`${plan}: ${podaci.poglavlja.length} poglavlja, ${podaci.zahtjevi.length} zahtjeva, obitelj ${obitelj}.`)
 }

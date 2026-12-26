@@ -698,7 +698,7 @@ export const html = [
   "  <div class=\"tags\"><span class=\"pill p-r\">pH = −log[H⁺]</span><span class=\"pill p-b\">pOH = −log[OH⁻]</span><span class=\"pill p-a\">pH + pOH = 14</span><span class=\"pill p-g\">Kw = 10⁻¹⁴</span><span class=\"pill p-c\">Pufer otopine</span><span class=\"pill p-p\">Titracijske krivulje</span></div>",
   "  <div class=\"slbl\">// zašto je ovo kritično</div>",
   "  <div class=\"box-int\"><div class=\"box-int-lbl\">HOOK — pročitaj ovo prvo</div>",
-  "    <div class=\"box-int-txt\">pH je <em>najpraktičnija matura formula</em> iz kemije — pojavljuje se u svakom matura ispitu, biologiji (krv pH 7,35-7,45, smrt pri pH < 7,0 ili > 7,8), i industriji (čišćenje, sinteza, lijekovi).<br><br>",
+  "    <div class=\"box-int-txt\">pH je <em>najpraktičnija matura formula</em> iz kemije — koristi se i u biologiji (krv pH 7,35-7,45, smrt pri pH < 7,0 ili > 7,8), i industriji (čišćenje, sinteza, lijekovi).<br><br>",
   "    Tri ključne stvari:<br>",
   "    &nbsp;&nbsp;• <strong>Kw = [H⁺][OH⁻] = 10⁻¹⁴</strong> — uvijek vrijedi u vodi pri 25 °C<br>",
   "    &nbsp;&nbsp;• <strong>pH = −log[H⁺]</strong> — logaritam jer raspon pokriva 14 desetkah<br>",

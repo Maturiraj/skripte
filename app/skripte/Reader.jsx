@@ -10,7 +10,7 @@ export default function Reader({ initialSubject, level, chapter }) {
   const router = useRouter()
   const selectedSubject = SKRIPTE.find(s => s.id === initialSubject)
   const Viewer = getSubjectViewer(initialSubject)
-  return <>
+  return (<>
     <main className="skripte-shell">
       <Viewer subject={selectedSubject} level={level} chapter={chapter}
         onBack={() => router.push('/skripte')} />

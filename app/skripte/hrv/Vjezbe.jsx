@@ -1,5 +1,6 @@
 'use client'
 
+import { novele } from '../data/hrv-components/matosCitanje'
 import { useEffect, useRef, useState } from 'react'
 import Link from 'next/link'
 import { katalogUrl } from '../data/hrv-components/hrvKatalog'
@@ -88,6 +89,21 @@ export default function Vjezbe({ slug, chapter }) {
         <p>{intro}</p>
         {(slug === 'h29' || slug === 'h30') && <p>U svojem izdanju označi prizor ili stih. Zapiši broj stranice i objasni kako odabrani primjer podupire tvoju tvrdnju. <Link href={root + '/h27'}>Pisanje eseja →</Link></p>}
       </header>
+      {slug === 'h29' && <section aria-label="Čitanje Matoševih novela" className={styles.exercise}>
+        <h2>Od prizora do argumenta</h2>
+        <p>Otvori novelu na portalu Književnost.hr. Pronađi prizor i odgovori na pitanje prije nego što otkriješ tumačenje.</p>
+        {novele.map(({ naslov, url, trag, pitanje, tumacenje, napomena }) =>
+          <div className={styles.passage} key={url}>
+            <a href={url} target="_blank" rel="noopener noreferrer">{naslov} · cijela novela ↗</a>
+            <p>{trag}</p>
+            <details className={styles.hint}>
+              <summary>{pitanje}</summary>
+              <p>{tumacenje}</p>
+              {napomena && <p>{napomena}</p>}
+            </details>
+          </div>
+        )}
+      </section>}
       <div className={styles.tools}>
         <label>Zadatak
           <select aria-label="Odaberi zadatak" value={index} disabled={!ready} onChange={e => go(Number(e.target.value))}>

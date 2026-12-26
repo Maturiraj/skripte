@@ -38,7 +38,7 @@ export const esejDjela2027 = [
       'U Camau planirani bijeg Kamenskoga i Fanny završava Forestovim nasiljem, a papigino ponavljanje ljudskih riječi pojačava grotesku. U Cvijetu sa raskršća susret Solusa i slijepe Izabele otvara mogućnost bliskosti, no njezin je otac odvodi, pa se u završnici ponovno ističe Solusova samoća.',
       'U Kipu domovine leta 188* Pepica pred naletom konjice traži utjehu u kipu bana Jelačića. Stradanje Pepice i Joškeca širi značenje njihove pojedinačne sudbine na sudbinu domovine. Dok prva dva završetka razbijaju nadu u ljubavni izlaz, treći preokreće očekivanje da će simbol nacionalne zaštite pružiti stvarnu zaštitu.',
     ],
-    zamka: 'Razlikuj uloge motiva papige, Izabelina odlaska i Jelačićeva kipa. U Camau telegram upozorava Foresta, a papiga pojačava završni ugođaj.',
+    zamka: 'Razlikuj uloge motiva papige, Izabelina odlaska i Jelačićeva kipa. U Camau Petrov telegram upozorava Foresta. Kad Petar povuče iskaz, papiga oponašanjem Kamenskoga ponovno razotkriva tajnu. Nakon tragedije njezin govor pojačava grotesku.',
   },
   {
     autor: 'William Shakespeare',

@@ -2075,7 +2075,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
     <div class="box-int">
       <div class="box-int-lbl">🎯 Kako vježba radi</div>
       <div class="box-int-txt">
-        Pokazujemo ti <strong>kratak tekst ili rečenicu</strong>. <strong>Odredi kojem narječju pripada</strong>: kajkavski, čakavski ili štokavski. Klikni odgovor — instant feedback s objašnjenjem ključnih riječi i refleksa jat.
+        U svakome od 25 nastavnih primjera odaberi <strong>narječje</strong> pa pročitaj obrazloženje. Promatraj zamjenice, glagolske oblike i izgovor zajedno. Sam odraz jata nije dovoljan za razvrstavanje govora. Ista zamjenica može se pojaviti u više narječja. Odaberi najvjerojatniji odgovor. Primjeri su sastavljeni za vježbu.
       </div>
     </div>
 
@@ -10113,37 +10113,32 @@ function fsClearInput(){
 // ═══════════════════════════════════
 // IDENTIFIKACIJA NARJEČJA · 25 primjera
 // ═══════════════════════════════════
-const IP_SPOMENICI = [
-  // EASY (8) — clear pitanje
-  {name:\`„Kaj delaš?"\`, year:\`kajkavski govor\`, pismo:\`kajkavski\`, context:\`Pitanje „kaj?" je jasna oznaka kajkavskog narječja. Govori se u Zagrebu, Varaždinu, Krapini.\`, diff:\`easy\`},
-  {name:\`„Ča je tu?"\`, year:\`čakavski govor\`, pismo:\`cakavski\`, context:\`Pitanje „ča?" je jasna oznaka čakavskog narječja. Govori se u Istri, Hrvatskom primorju, Dalmaciji.\`, diff:\`easy\`},
-  {name:\`„Što radiš?"\`, year:\`štokavski standard\`, pismo:\`stokavski\`, context:\`Pitanje „što?" je oznaka štokavskog narječja. Hrvatski standardni jezik.\`, diff:\`easy\`},
-  {name:\`„Kaj se dogaja?"\`, year:\`kajkavski govor\`, pismo:\`kajkavski\`, context:\`„Kaj" + glagol „dogaja" (umjesto „događa") = tipičan kajkavski. Često u Zagrebu.\`, diff:\`easy\`},
-  {name:\`„Ča činiš?"\`, year:\`čakavski govor\`, pismo:\`cakavski\`, context:\`„Ča" + arhaični glagol „činiš" = čakavski. „Činiti" je sačuvana stara slavenska riječ.\`, diff:\`easy\`},
-  {name:\`„Što čitaš?"\`, year:\`štokavski standard\`, pismo:\`stokavski\`, context:\`„Što" + standardni hrvatski glagol „čitaš". Štokavski (i)jekavski standard.\`, diff:\`easy\`},
-  {name:\`„Mlijeko je dobro za zdravlje."\`, year:\`štokavski (i)jekavski\`, pismo:\`stokavski\`, context:\`„Mlijeko" je ijekavski refleks „jat" — hrvatski STANDARD. Ne ekavski (mleko) ni ikavski (mliko).\`, diff:\`easy\`},
-  {name:\`„Kupil sem kruh."\`, year:\`kajkavski govor\`, pismo:\`kajkavski\`, context:\`„Kupil sem" (umjesto „kupio sam") = kajkavski. Stari oblik glagola + perfekt sa „sem".\`, diff:\`easy\`},
-  
-  // MEDIUM (10)
-  {name:\`„Vrime je za jist."\`, year:\`čakavski ikavski\`, pismo:\`cakavski\`, context:\`„Vrime" (ne „vrijeme") = ikavski refleks. „Jist" (ne „jesti") = čakavski oblik. Kombinacija = južnočakavski.\`, diff:\`medium\`},
-  {name:\`„Lijepo vrijeme imamo danas."\`, year:\`štokavski (i)jekavski\`, pismo:\`stokavski\`, context:\`Dvostruka oznaka standardnog štokavskog: „lijepo" + „vrijeme" = oba ijekavska refleksa „jat". HRV. STANDARD.\`, diff:\`medium\`},
-  {name:\`„Vu hiži je toplo."\`, year:\`kajkavski govor\`, pismo:\`kajkavski\`, context:\`„Vu" (ne „u"), „hiža" (ne „kuća") = stari kajkavski oblici. Specifične zagorske riječi.\`, diff:\`medium\`},
-  {name:\`„Pojde tija na školu."\`, year:\`čakavski (Brač/Hvar)\`, pismo:\`cakavski\`, context:\`„Pojde" = otići će (čakavski). „Tija" = otići, htjeti. Karakteristični južnočakavski oblici.\`, diff:\`medium\`},
-  {name:\`„Sluge zove Smail-aga Čengić, / Usred Stoca grada bijeloga."\`, year:\`Mažuranić · 1846.\`, pismo:\`stokavski\`, context:\`Mažuranićeva „Smrt Smail-age Čengića" — štokavski (i)jekavski. „Bijeloga" = ijekavski. Klasik narodnog preporoda.\`, diff:\`medium\`},
-  {name:\`„Kuhati treba znati."\`, year:\`štokavski standard\`, pismo:\`stokavski\`, context:\`„Kuhati" je hrvatski standard. (Srpski varijant „kuvati"). Glagol bez „v" je hrvatski.\`, diff:\`medium\`},
-  {name:\`„Su one bile na vrtu?"\`, year:\`kajkavski govor\`, pismo:\`kajkavski\`, context:\`Inverzija „su one bile" + nedostatak refleksa = kajkavski sintaktički obrazac.\`, diff:\`medium\`},
-  {name:\`„Idu prek mora ribiti."\`, year:\`čakavski govor\`, pismo:\`cakavski\`, context:\`„Prek" (preko) + „ribiti" (loviti ribu) = čakavske riječi. Hektorović „Ribanje" stilski sličan.\`, diff:\`medium\`},
-  {name:\`„Tko je rekao da je gotovo?"\`, year:\`štokavski (i)jekavski\`, pismo:\`stokavski\`, context:\`„Tko" (ne „ko") + „je rekao" + „je gotovo" = štokavski standard. Hrvatski književni jezik.\`, diff:\`medium\`},
-  {name:\`„Štel sam ti reći."\`, year:\`kajkavski govor\`, pismo:\`kajkavski\`, context:\`„Štel sam" (ne „htio sam") = kajkavska prošlost. Specifičan oblik glagola „htjeti" u kajkavskom.\`, diff:\`medium\`},
-  
-  // HARD (7) — književni citati
-  {name:\`„Sviće zora, mrkne tama, / Petrica spi, snom dubokim."\`, year:\`M. Krleža · 1936.\`, pismo:\`kajkavski\`, context:\`Krležine „Balade Petrice Kerempuha". Kajkavski u poeziji. „Sviće" + „spi" + „snom" = kajkavski lirski jezik.\`, diff:\`hard\`},
-  {name:\`„Dike ter hvaljen'a presvitlomu Markulinu Bonifaciju."\`, year:\`M. Marulić · 1501.\`, pismo:\`cakavski\`, context:\`Marulićeva „Judita" — čakavska renesansa. „Dike" (zasluge), „presvitlomu" = čakavska skraćivanja, ikavski refleks.\`, diff:\`hard\`},
-  {name:\`„Težimo, težimo doli grada Zagreba!"\`, year:\`A. Šenoa\`, pismo:\`stokavski\`, context:\`August Šenoa, „Zlatarovo zlato" — štokavski standard. Iako se događa u Zagrebu, jezik je standardizirani štokavski.\`, diff:\`hard\`},
-  {name:\`„O Dubravko, divna nimfo, / spasena mladosti slatka!"\`, year:\`I. Gundulić · 17. st.\`, pismo:\`stokavski\`, context:\`Gundulićeva „Dubravka" — barokni štokavski (i)jekavski (Dubrovnik). „Nimfa" + „mladost" + ijekavski.\`, diff:\`hard\`},
-  {name:\`„Po vodi se uz cvit pivamo, / mliko popijemo, ribu razdijelimo."\`, year:\`P. Hektorović · 1568.\`, pismo:\`cakavski\`, context:\`Hektorović „Ribanje i ribarsko prigovaranje". „Cvit", „mliko", „pivamo" = ikavski čakavski (Hvar).\`, diff:\`hard\`},
-  {name:\`„Nezaboravljiv je naš susjed Mato."\`, year:\`štokavski standard\`, pismo:\`stokavski\`, context:\`„Susjed" (ne „komšija"), „nezaboravljiv" = standardna hrvatska leksika. Štokavski (i)jekavski.\`, diff:\`hard\`},
-  {name:\`„V tej hiži se ničesa ne razumi."\`, year:\`kajkavski govor\`, pismo:\`kajkavski\`, context:\`„V tej" (umjesto „u toj") + „hiža" + „ničesa" + „razumi" (ne „razumije") = stari kajkavski. Bliski slovenskom.\`, diff:\`hard\`},
+const IP_PRIMJERI = [
+  {"name":"Kaj delaš?","key":"kajkavski","context":"Kaj i glagol delaš (radiš) upućuju na kajkavski.","diff":"easy"},
+  {"name":"Ča činiš?","key":"cakavski","context":"Ča znači što. Po toj je zamjenici čakavsko narječje dobilo ime.","diff":"easy"},
+  {"name":"Šta si radio?","key":"stokavski","context":"Uz šta uoči završno -o u radio. I neki čakavci govore šta, pa sama zamjenica nije siguran dokaz.","diff":"easy"},
+  {"name":"Kaj je v hiži?","key":"kajkavski","context":"Kaj i prijedlog v (u) ispred riječi hiža (kuća) kajkavska su obilježja.","diff":"easy"},
+  {"name":"Ča je na stolu?","key":"cakavski","context":"Uoči početno ča. Ostatak pitanja mogao bi se čuti i u drugim narječjima.","diff":"easy"},
+  {"name":"Što je brat rekao?","key":"stokavski","context":"Što i završno -o u rekao ovdje su štokavski signali. Takvo je pitanje i dio standardnoga jezika.","diff":"easy"},
+  {"name":"Kaj buš jel?","key":"kajkavski","context":"Uz kaj uoči buš jel (jest ćeš). Buduća se radnja izriče oblikom glagola biti i glagolskim pridjevom radnim.","diff":"easy"},
+  {"name":"Ča biš ti kupil?","key":"cakavski","context":"Zamjenicu ča prati poseban čakavski oblik biš za drugu osobu jednine kondicionala.","diff":"easy"},
+  {"name":"Šta si vidio?","key":"stokavski","context":"Zamjenica šta i završetak -o u obliku vidio upućuju na štokavski.","diff":"easy"},
+  {"name":"Gdo bu došel v petek?","key":"kajkavski","context":"Gdo znači tko, a bu došel znači doći će. Usporedi i petek sa standardnim petak.","diff":"medium"},
+  {"name":"Kamo bimo pošli?","key":"cakavski","context":"Čakavski pomoćni oblik bimo odgovara standardnomu bismo u prvoj osobi množine kondicionala.","diff":"medium"},
+  {"name":"Šta si prije učio?","key":"stokavski","context":"Usporedi šta i završno -o u učio. Sam odraz jata u prije ne bi bio dovoljan.","diff":"medium"},
+  {"name":"V hiži je lepo.","key":"kajkavski","context":"Prijedlog v i riječ hiža upućuju na kajkavski. Samo e u lepo nije dovoljan dokaz.","diff":"medium"},
+  {"name":"Ča je lipše od mora?","key":"cakavski","context":"Ča je ovdje važniji trag od ikavskoga oblika lipše jer ikavskih govora ima i u štokavskome.","diff":"medium"},
+  {"name":"Šta si sinoć pjevao?","key":"stokavski","context":"Šta i završno -o u pjevao podupiru isto tumačenje. Usporedi sa završnim -l u obliku peval.","diff":"medium"},
+  {"name":"Morti bumo išli zutra.","key":"kajkavski","context":"Morti znači možda, zutra znači sutra, a bumo išli označuje buduću radnju.","diff":"medium"},
+  {"name":"Vi bite ostali doma?","key":"cakavski","context":"Bite u značenju biste poseban je čakavski oblik za drugu osobu množine kondicionala.","diff":"medium"},
+  {"name":"Šta si donio iz grada?","key":"stokavski","context":"Šta je ovdje štokavski trag. U donio je na kraju glagolskoga pridjeva radnog -o.","diff":"medium"},
+  {"name":"Govornik za kuću kaže hiža, rabi izraz v hiži i pita kaj.","key":"kajkavski","context":"Presudan je spoj zamjenice kaj i izraza v hiži. Riječ hiža sama po sebi nije dovoljna za određivanje govora.","diff":"hard"},
+  {"name":"Govornik kaže mliko i za pitanje rabi ča. U kondicionalu kaže ja bin.","key":"cakavski","context":"Ča i bin zajedno upućuju na čakavski. Ikavski oblik mliko dijele različita narječja.","diff":"hard"},
+  {"name":"Govornik kaže mliko, pita šta i kaže da je pivao.","key":"stokavski","context":"Šta i oblik pivao upućuju na štokavski ikavski govor. Ikavica se ne može izjednačiti s čakavštinom.","diff":"hard"},
+  {"name":"Govornica pita kaj, kaže mleko i najavljuje da bu došla.","key":"kajkavski","context":"Zamjenica kaj i buduće vrijeme bu došla jači su tragovi od samoga odraza jata u mleko.","diff":"hard"},
+  {"name":"Govornica kaže lepo, pita ča i rabi oblike bin i biš.","key":"cakavski","context":"Ča te kondicionalni oblici bin i biš upućuju na čakavski. Postoje i ekavski čakavski govori.","diff":"hard"},
+  {"name":"Govornica pita šta, rabi oblik dijete i kaže da je brat došao.","key":"stokavski","context":"Zamjenica šta uz oblik došao upućuje na štokavski. Riječ dijete sama ne određuje narječje.","diff":"hard"},
+  {"name":"Bum išel v školu.","key":"kajkavski","context":"Bum išel odgovara standardnomu ići ću. Prijedlog v i završno -l u išel podupiru kajkavsko tumačenje.","diff":"hard"}
 ];
 
 let ipIdx = 0;
@@ -10155,9 +10150,9 @@ function ipInit(){
   ipScore = 0;
   ipAnswered = false;
   // Shuffle
-  for(let i = IP_SPOMENICI.length - 1; i > 0; i--){
+  for(let i = IP_PRIMJERI.length - 1; i > 0; i--){
     const j = Math.floor(Math.random() * (i + 1));
-    [IP_SPOMENICI[i], IP_SPOMENICI[j]] = [IP_SPOMENICI[j], IP_SPOMENICI[i]];
+    [IP_PRIMJERI[i], IP_PRIMJERI[j]] = [IP_PRIMJERI[j], IP_PRIMJERI[i]];
   }
   ipRender();
 }
@@ -10166,11 +10161,11 @@ function ipRender(){
   const out = document.getElementById('ip-exercise');
   if(!out) return;
   
-  if(ipIdx >= IP_SPOMENICI.length){
+  if(ipIdx >= IP_PRIMJERI.length){
     return ipResult();
   }
   
-  const item = IP_SPOMENICI[ipIdx];
+  const item = IP_PRIMJERI[ipIdx];
   ipAnswered = false;
   const diffColor = {easy:'var(--green)', medium:'var(--gold)', hard:'var(--red)'}[item.diff] || 'var(--t3)';
   const diffLabel = {easy:'LAKO', medium:'SREDNJE', hard:'TEŠKO'}[item.diff] || '';
@@ -10178,61 +10173,60 @@ function ipRender(){
   out.innerHTML = \`
     <div class="rc-card">
       <div class="rc-meta">
-        <span class="rc-progress">Spomenik <strong>\${ipIdx+1}</strong> / \${IP_SPOMENICI.length}</span>
+        <span class="rc-progress">Primjer <strong>\${ipIdx+1}</strong> / \${IP_PRIMJERI.length}</span>
         <span class="rc-diff" style="color:\${diffColor};border-color:\${diffColor}">\${diffLabel}</span>
         <span class="rc-score">Točno: <strong>\${ipScore}</strong> / \${ipIdx}</span>
       </div>
       
       <div class="rc-question">
-        Kojim je pismom napisan ovaj spomenik?
+        Na koje narječje upućuju jezična obilježja primjera?
       </div>
       
       <div class="rc-sentence" style="font-family:var(--display);font-size:18px">
         <div style="margin-bottom:6px"><strong>\${item.name}</strong></div>
-        <div style="font-size:13px;color:var(--t3);font-style:italic;font-family:var(--mono)">\${item.year}</div>
       </div>
       
-      <div class="rc-options" style="grid-template-columns:repeat(3, 1fr)">
-        <button class="rc-opt" onclick="ipAnswer('glagoljica', this)" data-key="glagoljica" style="--opt-color:var(--green)">
-          <span class="rc-opt-short" style="color:var(--green)">G</span>
-          <span class="rc-opt-label">Glagoljica</span>
+      <div class="rc-options" style="grid-template-columns:repeat(auto-fit,minmax(min(100%, 125px),1fr))">
+        <button class="rc-opt" onclick="ipAnswer('kajkavski', this)" data-key="kajkavski" style="--opt-color:var(--blue)">
+          <span class="rc-opt-short" style="color:var(--blue)">K</span>
+          <span class="rc-opt-label">Kajkavski</span>
         </button>
-        <button class="rc-opt" onclick="ipAnswer('cirilica', this)" data-key="cirilica" style="--opt-color:var(--blue)">
-          <span class="rc-opt-short" style="color:var(--blue)">Ć</span>
-          <span class="rc-opt-label">Ćirilica/bosančica</span>
+        <button class="rc-opt" onclick="ipAnswer('cakavski', this)" data-key="cakavski" style="--opt-color:var(--green)">
+          <span class="rc-opt-short" style="color:var(--green)">Č</span>
+          <span class="rc-opt-label">Čakavski</span>
         </button>
-        <button class="rc-opt" onclick="ipAnswer('latinica', this)" data-key="latinica" style="--opt-color:var(--bronze)">
-          <span class="rc-opt-short" style="color:var(--bronze)">L</span>
-          <span class="rc-opt-label">Latinica</span>
+        <button class="rc-opt" onclick="ipAnswer('stokavski', this)" data-key="stokavski" style="--opt-color:var(--gold)">
+          <span class="rc-opt-short" style="color:var(--gold)">Š</span>
+          <span class="rc-opt-label">Štokavski</span>
         </button>
       </div>
       
-      <div id="ip-feedback" class="rc-feedback"></div>
+      <div id="ip-feedback" aria-live="polite" class="rc-feedback"></div>
     </div>
   \`;
 }
 
 function ipAnswer(key, btn){
-  if(ipAnswered) return;
+  if(ipAnswered || ipIdx >= IP_PRIMJERI.length) return;
   ipAnswered = true;
   
-  const item = IP_SPOMENICI[ipIdx];
-  const correct = key === item.pismo;
+  const item = IP_PRIMJERI[ipIdx];
+  const correct = key === item.key;
   
-  document.querySelectorAll('.rc-opt').forEach(b => {
+  document.querySelectorAll('#ip-exercise .rc-opt').forEach(b => {
     b.disabled = true;
-    if(b.dataset.key === item.pismo) b.classList.add('rc-correct');
+    if(b.dataset.key === item.key) b.classList.add('rc-correct');
     else if(b === btn) b.classList.add('rc-wrong');
   });
   
   if(correct) ipScore++;
   
-  const labels = {glagoljica:'Glagoljica', cirilica:'Ćirilica/bosančica', latinica:'Latinica'};
+  const labels = {kajkavski:'Kajkavski', cakavski:'Čakavski', stokavski:'Štokavski'};
   const fb = document.getElementById('ip-feedback');
   fb.style.display = 'block';
   fb.className = 'rc-feedback ' + (correct ? 'rc-fb-correct' : 'rc-fb-wrong');
   fb.innerHTML = \`
-    <div class="rc-fb-head">\${correct?'✅ Točno!':'❌ Pogrešno'} — Točan odgovor: <strong>\${labels[item.pismo]}</strong></div>
+    <div class="rc-fb-head">\${correct?'✅ Točno!':'❌ Pogrešno'} — Točan odgovor: <strong>\${labels[item.key]}</strong></div>
     <div class="rc-fb-exp">\${item.context}</div>
     <div class="rc-fb-actions">
       <button class="nb-btn primary" onclick="ipNext()">Sljedeće →</button>
@@ -10241,6 +10235,7 @@ function ipAnswer(key, btn){
 }
 
 function ipNext(){
+  if(!ipAnswered || ipIdx >= IP_PRIMJERI.length) return;
   ipIdx++;
   ipRender();
 }
@@ -10250,17 +10245,17 @@ function ipResult(){
   const result = document.getElementById('ip-result');
   if(!out || !result) return;
   
-  const pct = Math.round(ipScore / IP_SPOMENICI.length * 100);
+  const pct = Math.round(ipScore / IP_PRIMJERI.length * 100);
   let msg, color;
-  if(pct >= 80){msg='🌟 Odličan rezultat! Solidno znaš povijest pisama.'; color='var(--green)';}
+  if(pct >= 80){msg='🌟 Odličan rezultat! Uspješno razlikuješ obilježja narječja.'; color='var(--green)';}
   else if(pct >= 60){msg='👍 Dobro znaš osnovu, ali ima prostora za usavršavanje.'; color='var(--gold)';}
-  else {msg='📚 Trebaš još učiti — vrati se na Tab Pisma i Spomenici.'; color='var(--red)';}
+  else {msg='📚 Usporedi zamjenice i glagolske oblike u primjerima ispod vježbe.'; color='var(--red)';}
   
   out.style.display = 'none';
   result.style.display = 'block';
   result.innerHTML = \`
     <div class="rc-result-card">
-      <div style="font-family:var(--display);font-size:28px;font-weight:700;color:\${color};margin-bottom:8px">\${ipScore} / \${IP_SPOMENICI.length}</div>
+      <div style="font-family:var(--display);font-size:28px;font-weight:700;color:\${color};margin-bottom:8px">\${ipScore} / \${IP_PRIMJERI.length}</div>
       <div style="font-family:var(--mono);font-size:13px;color:var(--t2);margin-bottom:16px">\${pct}% točnih odgovora</div>
       <div class="rc-result-bar"><div class="rc-result-fill" style="background:\${color};width:\${pct}%"></div></div>
       <div style="margin:16px 0;font-family:var(--serif);font-size:13.5px;color:var(--t2);line-height:1.6">\${msg}</div>

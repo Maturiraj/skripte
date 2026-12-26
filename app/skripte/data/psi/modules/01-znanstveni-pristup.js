@@ -422,13 +422,15 @@ const nacrtIstrazivanja = {
 
   tasks: [
     {
-      q: 'Istražuje se utječe li prirodno svjetlo u uredu na broj pogrešaka zaposlenika. Navedi hipotezu te nezavisnu i zavisnu varijablu. (3 boda)',
+      q: 'Osmisli pokus kojim bi provjerio utječe li vrsta rasvjete na pogreške pri prepisivanju. Odredi hipotezu, uzorak, varijable, postupak i zaštitu sudionika.',
       steps: [
-        'Hipoteza: Zaposlenici u uredima s prirodnim svjetlom rade manje pogrešaka.',
-        'Nezavisna varijabla (mijenja se): vrsta osvjetljenja.',
-        'Zavisna varijabla (mjeri se): broj pogrešaka.',
+        'Hipoteza je da će ljudi uz dnevno svjetlo napraviti manje pogrešaka nego uz umjetno.',
+        'Pozovi 40 punoljetnih dobrovoljaca iz jednog ureda. Slučajno ih podijeli u dvije jednake skupine. Taj uzorak ne predstavlja sve zaposlene.',
+        'Mijenjaj vrstu rasvjete (nezavisna varijabla), a mjeri broj pogrešno prepisanih znakova (zavisna varijabla).',
+        'Izjednači jakost osvjetljenja, tekst, opremu i trajanje rada. Nakon deset minuta usporedi prosječan broj pogrešaka u skupinama.',
+        'Prije pokusa zatraži informirani pristanak, omogući odustajanje i poslodavcu prikaži samo skupne rezultate.',
       ],
-      answer: 'nezavisna: osvjetljenje; zavisna: broj pogrešaka; hipoteza je tvrdnja o njihovu odnosu',
+      answer: 'Dobar nacrt omogućuje testiranje hipoteze uz kontrolu drugih uvjeta, mjerljiv ishod i zaštitu sudionika.',
     },
     {
       q: 'Istraživač je na mreži objavio imena i rezultate sudionika testa pamćenja, a trojici koja su htjela odustati rekao je da moraju završiti. Koja je načela prekršio i kako je trebalo postupiti?',

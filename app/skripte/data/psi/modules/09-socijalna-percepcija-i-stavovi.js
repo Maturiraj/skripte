@@ -230,9 +230,14 @@ const stavoviIPredrasude = {
 
   tasks: [
     {
-      q: 'Objasni na primjeru odnos predrasude i diskriminacije te navedi dva načina suzbijanja diskriminacije u školi. (3 boda)',
-      steps: ['Predrasuda: dio razreda ne voli doseljene učenike jer ih smatra neuljudnima, iako ih ne poznaje.', 'Diskriminacija: ne primaju ih u ekipu za turnir.', 'Suzbijanje: jasna pravila škole koja zabranjuju isključivanje; mješovite skupine koje rade na zajedničkom projektu.'],
-      answer: 'predrasuda je negativan stav, a diskriminacija postupak koji iz njega proizlazi; pravila i suradnja je smanjuju',
+      q: 'Kapetan smatra da su novi učenici nepristojni. Zapamti jedan prekid razgovora, ali previdi pet ljubaznih gesta. Osjeća odbojnost i odbija ih primiti u tim. Razlikuj četiri pojave i predloži dvije mjere.',
+      steps: [
+        'Stereotip je uopćeno uvjerenje o novim učenicima. Odbojnost prema njima samo zbog pripadnosti skupini upućuje na predrasudu.',
+        'Selektivna percepcija usmjerava pažnju na prekid razgovora koji odgovara očekivanju. Zanemarivanje suprotnih primjera učvršćuje uvjerenje.',
+        'Isključenje zbog skupne pripadnosti jest diskriminacija. Stav i postupak valja razlikovati.',
+        'Uvedi jednake, unaprijed poznate kriterije za ulazak u tim. Organiziraj suradnju starih i novih učenika ravnopravnog statusa na zajedničkom cilju.',
+      ],
+      answer: 'Stereotip usmjerava opažanje, predrasuda uključuje negativan stav, a diskriminacija se vidi u postupanju. Pomažu jednaka pravila i suradnja.',
     },
     {
       q: 'Imenuj sastavnicu stava prema recikliranju: a) „Odvajam plastiku.” b) „Ljuti me smeće u šumi.” c) „Reciklaža štedi energiju.”',

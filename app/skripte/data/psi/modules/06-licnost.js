@@ -219,9 +219,14 @@ const osobineIIspitivanje = {
 
   tasks: [
     {
-      q: 'Hitna služba traži osobu za prijam poziva: mora ostati smirena, precizno bilježiti podatke i s razumijevanjem razgovarati. Koje su dimenzije važne i kakav položaj treba imati?',
-      steps: ['Smirenost → nizak neuroticizam, tj. visoka emocionalna stabilnost.', 'Preciznost → visoka savjesnost.', 'Razumijevanje → visoka ugodnost.'],
-      answer: 'nizak neuroticizam, visoka savjesnost i visoka ugodnost',
+      q: 'Dispečer ostaje smiren, precizno bilježi pozive i pokazuje razumijevanje. Koje osobine prepoznaješ? Kako su temperament, obitelj i vršnjaci mogli pridonijeti njihovu razvoju?',
+      steps: [
+        'Ličnost je razmjerno trajan obrazac doživljavanja i ponašanja. Jedan poziv nije dovoljan za zaključak o osobini.',
+        'Smirenost odgovara niskom neuroticizmu, preciznost savjesnosti, a razumijevanje ugodnosti.',
+        'Slabija početna reaktivnost može olakšati smireno reagiranje. Temperament ima biološku osnovu, ali nije gotova ličnost.',
+        'Kod kuće je mogao učiti provjeravati podatke po uzoru na roditelja. Vršnjaci su mogli poticati pažljivo slušanje tako što su mu rado povjeravali probleme.',
+      ],
+      answer: 'Emocionalna stabilnost, savjesnost i ugodnost mogu se razvijati međudjelovanjem bioloških sklonosti i iskustva. Opis ne dokazuje uzrok.',
     },
     {
       q: 'Zašto se petogodišnjaka neće ispitivati upitnikom ličnosti i što će psiholog odabrati?',

@@ -91,9 +91,13 @@ const grupaIUtjecaj = {
       answer: 'deindividuacija, konformizam, difuzija odgovornosti, svaka s dokazom',
     },
     {
-      q: 'Kako nastavnik može smanjiti zabušavanje u skupnom radu? Navedi dva načina i obrazloži.',
-      steps: ['Svakomu dodijeliti jasan dio zadatka: doprinos postaje vidljiv.', 'Raditi u manjim skupinama uz pojedinačnu ocjenu: raste osobna odgovornost.'],
-      answer: 'vidljiv pojedinačni doprinos i male skupine',
+      q: 'U školskom radiju svi provjeravaju izvore. Iva montira zvuk, a prijedlozi iskusnog Marka najčešće se prihvaćaju. Ekipa se druži i nakon emisije, ali dio članova izbjegava rad. Analiziraj četiri obilježja grupe i predloži dvije mjere protiv zabušavanja.',
+      steps: [
+        'Provjera izvora je norma jer vrijedi za sve. Montaža je Ivina uloga jer je vezana uz njezinu zadaću.',
+        'Markov utjecaj na odluke upućuje na visok neformalni status. Druženje izvan rada može upućivati na kohezivnost, odnosno povezanost članova.',
+        'Podijeli ekipu u manje radne parove i uz svaki prilog navedi pojedinačna zaduženja. Rad svakog člana postaje vidljiviji i raste osobna odgovornost.',
+      ],
+      answer: 'Razlikuj normu, ulogu, status i kohezivnost. Bliskost članova ne jamči jednak doprinos pa pomažu manji timovi i vidljivi zadaci.',
     },
   ],
 

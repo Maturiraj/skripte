@@ -310,3 +310,58 @@ export const figRaspad = {
   alt: 'Krivulja radioaktivnog raspada: nakon svakog vremena poluraspada T broj jezgara se prepolovi.',
   caption: 'Nakon svakog T ostaje polovina prethodnog broja, a ne polovina početnog.',
 }
+
+export const figStGraf = {
+  svg: svg(360, 190, axes(50, 160, 340, 20, 't', 's') +
+    `<path d="M50,160 L250,40" stroke="${A}" stroke-width="3"/><path d="M50,160 L300,110" stroke="${B}" stroke-width="3"/>` +
+    text(232, 36, 'brže', A, 'end') + text(296, 100, 'sporije', B)),
+  alt: 'Graf puta u vremenu s dvama pravcima iz ishodišta. Strmiji pravac pripada bržem tijelu, a položeniji sporijem.',
+  caption: 'Nagib s,t grafa je brzina: strmiji pravac znači brže tijelo.',
+}
+
+export const figVertikalniHitac = {
+  svg: svg(360, 190, '<path d="M30,170 H330"/>' + '<circle cx="90" cy="155" r="10"/><circle cx="180" cy="35" r="10"/><circle cx="270" cy="95" r="10"/>' +
+    arrow(90, 143, 90, 80, A) + text(90, 70, 'v₀', A) + text(180, 68, 'v = 0') + arrow(270, 107, 270, 150, B) + text(286, 135, 'v', B) +
+    arrow(330, 45, 330, 90, R) + text(316, 70, 'g', R) + text(90, 186, 'uspon') + text(180, 20, 'vrh') + text(270, 186, 'pad')),
+  alt: 'Vertikalni hitac uvis u tri položaja: pri usponu brzina je usmjerena gore i smanjuje se, u vrhu je nula, a pri padu je usmjerena dolje i raste. Ubrzanje g cijelo je vrijeme prema dolje.',
+  caption: 'Ubrzanje je i u vrhu jednako g, iako je brzina tada nula.',
+}
+
+export const figDrugiZakon = {
+  svg: svg(360, 160, '<path d="M20,58 H340 M20,138 H340" opacity=".5"/><rect x="40" y="28" width="40" height="30"/><rect x="40" y="96" width="80" height="42"/>' +
+    text(60, 48, 'm') + text(80, 122, '2m') + arrow(80, 43, 150, 43, A) + text(122, 33, 'F', A) + arrow(120, 117, 190, 117, A) + text(162, 107, 'F', A) +
+    arrow(215, 43, 325, 43, B) + text(270, 33, 'a', B) + arrow(215, 117, 270, 117, B) + text(245, 107, 'a/2', B)),
+  alt: 'Ista sila F djeluje na tijelo mase m i na tijelo mase 2m bez trenja. Tijelo dvostruko veće mase ima upola manje ubrzanje.',
+  caption: 'Uz istu rezultantnu silu dvostruka masa znači upola manju akceleraciju: a = F/m.',
+}
+
+export const figTrenje = {
+  svg: svg(360, 180, '<path d="M20,130 H340"/><rect x="140" y="80" width="80" height="50"/>' +
+    arrow(220, 105, 315, 105, A) + text(285, 96, 'vuča F', A) + arrow(140, 126, 65, 126, R) + text(78, 116, 'trenje', R) +
+    arrow(180, 80, 180, 22, B) + text(198, 34, 'N', B) + arrow(180, 105, 180, 163, B) + text(204, 160, 'mg', B)),
+  alt: 'Blok na vodoravnoj podlozi: vuča F udesno, trenje ulijevo, normalna sila N gore i težina mg dolje.',
+  caption: 'Na vodoravnoj podlozi bez drugih okomitih sila N = mg, a trenje klizanja je μN, suprotno smjeru klizanja.',
+}
+
+export const figEnergija = {
+  svg: svg(360, 180, '<path d="M40,30 C130,30 170,150 320,150" stroke-width="2"/><path d="M20,165 H340" opacity=".5"/><circle cx="48" cy="20" r="9"/><circle cx="312" cy="140" r="9"/>' +
+    text(155, 36, 'Ep velika', A, 'start') + text(155, 54, 'Ek = 0', 'currentColor', 'start') + text(340, 100, 'Ek velika', A, 'end') + text(340, 118, 'Ep = 0', 'currentColor', 'end')),
+  alt: 'Tijelo se bez trenja spušta s visine. Na vrhu miruje i ima najveću potencijalnu energiju, a na dnu najveću kinetičku.',
+  caption: 'Bez trenja zbroj Ek + Ep ostaje stalan; potencijalnu energiju na dnu uzeli smo kao nulu.',
+}
+
+export const figOcuvanjeP = {
+  svg: svg(360, 190, text(20, 18, 'prije', 'currentColor', 'start') + '<rect x="50" y="35" width="45" height="35"/><rect x="220" y="35" width="45" height="35"/>' +
+    text(72, 57, 'm₁') + text(242, 57, 'm₂') + arrow(95, 52, 165, 52, A) + text(130, 42, 'v₁', A) + text(242, 88, 'miruje') +
+    '<path d="M20,100 H340" opacity=".4"/>' + text(20, 122, 'poslije (slijepljeni)', 'currentColor', 'start') + '<rect x="130" y="135" width="90" height="35"/>' +
+    text(175, 157, 'm₁ + m₂') + arrow(220, 152, 270, 152, A) + text(248, 142, 'v', A)),
+  alt: 'Savršeno neelastičan sudar: tijelo mase m₁ brzinom v₁ udari u mirno tijelo mase m₂, a zatim se gibaju zajedno manjom brzinom v.',
+  caption: 'U izoliranom sustavu m₁v₁ = (m₁ + m₂)v.',
+}
+
+export const figSatelit = {
+  svg: svg(360, 200, '<circle cx="150" cy="105" r="80" stroke-dasharray="5 5" opacity=".6"/><circle cx="150" cy="105" r="32"/>' + text(150, 110, 'Zemlja') +
+    '<circle cx="230" cy="105" r="8"/>' + arrow(222, 105, 188, 105, R) + text(204, 95, 'Fg', R) + arrow(230, 97, 230, 40, A) + text(244, 50, 'v', A) + text(240, 125, 'satelit', 'currentColor', 'start')),
+  alt: 'Satelit na kružnoj putanji oko Zemlje: gravitacijska sila usmjerena je prema središtu Zemlje, a brzina je tangenta na putanju.',
+  caption: 'Na kružnoj putanji gravitacija ima ulogu centripetalne sile: GMm/r² = mv²/r.',
+}

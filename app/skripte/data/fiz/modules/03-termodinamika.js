@@ -48,7 +48,7 @@ const cesticnaGrada = {
   ],
 
   maturaPattern:
-    'U sedam ispita: 7 zadataka, po jedan u svakom i svi zatvoreni. To je siguran bod: kuglica i prsten, pucanje cijevi, izraz za produljenje šipke, Brownovo gibanje ili izjava o čestičnoj građi.',
+    'Zatvoreni zadatci: kuglica i prsten, pucanje cijevi, izraz za produljenje šipke, Brownovo gibanje ili izjava o čestičnoj građi.',
 
   taskPatterns: [
     { pattern: 'Kuglica ne prolazi kroz prsten od istog materijala', howToSolve: 'Rupa se širi kao i kuglica. Pomaže zagrijati prsten ili ohladiti kuglicu. Zagrijavanje obaju jednako ne pomaže.' },
@@ -156,7 +156,7 @@ const idealniPlin = {
   ],
 
   maturaPattern:
-    'U sedam ispita: 12 zadataka, od toga 2 otvorena, i pojavljuje se u svakom ispitu. Najčešće: omjer tlakova ili masa dvaju plinova, efektivna brzina pri višestrukoj temperaturi, usporedba unutarnjih energija u točkama p,V grafa. Pazi na manometar: on mjeri razliku tlaka prema okolini.',
+    'Tipovi zadataka: omjer tlakova ili masa dvaju plinova, efektivna brzina pri višestrukoj temperaturi, usporedba unutarnjih energija u točkama p,V grafa. Pazi na manometar: on mjeri razliku tlaka prema okolini.',
 
   taskPatterns: [
     { pattern: 'Dvije posude, traži se omjer', howToSolve: 'Napiši pV = nRT za obje i podijeli. Masu uvedi preko n = m/M.' },
@@ -269,7 +269,7 @@ const toplina = {
   ],
 
   maturaPattern:
-    'U sedam ispita: 9 zadataka, od toga 4 otvorena od po 3 boda. Dva puta je to bio led ubačen u toplu tekućinu, zatim zagrijavanje vode zajedno s posudom i zagrijavanje leda do tališta. Zatvoreni uspoređuju specifične toplinske kapacitete.',
+    'Otvoreni zadatci: led ubačen u toplu tekućinu, zagrijavanje vode zajedno s posudom i zagrijavanje leda do tališta. Zatvoreni uspoređuju specifične toplinske kapacitete.',
 
   taskPatterns: [
     { pattern: 'Led u toploj tekućini, traži se konačna temperatura', howToSolve: 'm_tek c (t₁ − t) = m_led λ + m_led c (t − 0). Nastala voda se također zagrijava, nemoj zaboraviti zadnji član.' },
@@ -375,7 +375,7 @@ const termodinamickiProcesi = {
   ],
 
   maturaPattern:
-    'Najčešća tema cijelog ispita: 14 zadataka u sedam ispita, od toga 7 otvorenih. Otvoreni su najčešće od 2 boda i svode se na jedan izraz: korisnost Carnotova stroja, W = pΔV ili Q = W + ΔU. To su među najlakšim bodovima u drugom dijelu.',
+    'Otvoreni zadatci mogu se svesti na jedan izraz: korisnost Carnotova stroja, W = pΔV ili Q = W + ΔU.',
 
   taskPatterns: [
     { pattern: '„Nad plinom se obavi rad”', howToSolve: 'W je negativan: Q = −|W| + ΔU, pa je ΔU = Q + |W|.' },

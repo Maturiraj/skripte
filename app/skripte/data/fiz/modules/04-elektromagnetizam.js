@@ -48,7 +48,7 @@ const coulomb = {
   ],
 
   maturaPattern:
-    'U sedam ispita: 7 zadataka, od toga 2 otvorena od 4 boda. Otvoreni spajaju Coulombovu silu s težinom, napetošću niti ili uzgonom. Zatvoreni: dodir kuglica, promjena sile pri promjeni εᵣ i razmaka.',
+    'Otvoreni zadatci spajaju Coulombovu silu s težinom, napetošću niti ili uzgonom. Zatvoreni: dodir kuglica, promjena sile pri promjeni εᵣ i razmaka.',
 
   taskPatterns: [
     { pattern: 'Mijenjaju se razmak i sredstvo', howToSolve: 'F ~ 1/(εᵣr²). Dvostruki εᵣ i dvostruki r: sila 2 · 4 = 8 puta manja.' },
@@ -157,7 +157,7 @@ const elektricnoPolje = {
   ],
 
   maturaPattern:
-    'U sedam ispita: 8 zadataka, od toga 2 otvorena od 3 boda (ukupno polje dvaju naboja u točki na spojnici, jednom i uz εᵣ). Zatvoreni: putanja čestice u polju, točka u kojoj je polje nula, polje unutar šuplje metalne kugle.',
+    'Otvoreni zadatci traže ukupno polje dvaju naboja u točki na spojnici, i uz εᵣ. Zatvoreni: putanja čestice u polju, točka u kojoj je polje nula, polje unutar šuplje metalne kugle.',
 
   taskPatterns: [
     { pattern: 'Ukupno polje u točki na spojnici', howToSolve: 'Izračunaj E₁ i E₂ s udaljenostima do te točke, odredi smjerove strelicama, zatim zbroji ili oduzmi.' },
@@ -268,7 +268,7 @@ const kondenzatori = {
   ],
 
   maturaPattern:
-    'U sedam ispita: 4 zadatka, svi zatvoreni, u 3 ispita. Uvijek ista ideja: kondenzator spojen na izvor ili odspojen, pa se umetne dielektrik ili razmaknu ploče.',
+    'Prepoznaj ideju: kondenzator je spojen na izvor ili odspojen, pa se umetne dielektrik ili razmaknu ploče.',
 
   taskPatterns: [
     { pattern: '„Nakon toga se odspoji od izvora”', howToSolve: 'Označi q = stalno. Energiju računaj iz W = q²/(2C): veći C znači manju energiju.' },
@@ -382,7 +382,7 @@ const strujniKrugovi = {
   ],
 
   maturaPattern:
-    'Među najčešćim temama ispita: 12 zadataka u sedam ispita, od toga 5 otvorenih, najčešće za 4 boda. Tipovi: omjer struja prije i poslije isključenja otpornika uz unutarnji otpor, struja u jednoj grani iz zadane snage, sklopka u dva položaja, presjek žice iz snage.',
+    'Tipovi zadataka: omjer struja prije i poslije isključenja otpornika uz unutarnji otpor, struja u jednoj grani iz zadane snage, sklopka u dva položaja, presjek žice iz snage.',
 
   taskPatterns: [
     { pattern: 'Zadana snaga na jednom otporniku', howToSolve: 'I = √(P/R) ili U = √(PR) za taj otpornik, zatim po pravilima serije i paralele do traženog.' },
@@ -494,7 +494,7 @@ const magnetskoPolje = {
   ],
 
   maturaPattern:
-    'U sedam ispita: 5 zadataka, svi zatvoreni, u 5 ispita. Traži se crtež silnica magneta, smjer igle kompasa pokraj zavojnice, polje između dvaju vodiča ili usporedba zavojnica iz tablice (N, l, jezgra).',
+    'Traži se crtež silnica magneta, smjer igle kompasa pokraj zavojnice, polje između dvaju vodiča ili usporedba zavojnica iz tablice (N, l, jezgra).',
 
   taskPatterns: [
     { pattern: 'Usporedba polja više zavojnica', howToSolve: 'Usporedi NI/l, ali prvo pogledaj jezgru: željezo ima μᵣ reda stotina i više pa odlučuje.' },
@@ -597,7 +597,7 @@ const magnetskeSile = {
   ],
 
   maturaPattern:
-    'U sedam ispita: 8 zadataka, čak 6 otvorenih, i pojavljuje se u svakom ispitu. Dvije su vrste: čestica koja opisuje polukružnicu (traži se B, promjer ili akceleracija) i sila na vodič u polju ili između dvaju, odnosno triju paralelnih vodiča.',
+    'Dvije su vrste zadataka: čestica koja opisuje polukružnicu (traži se B, promjer ili akceleracija) i sila na vodič u polju ili između dvaju, odnosno triju paralelnih vodiča.',
 
   taskPatterns: [
     { pattern: 'Čestica opiše polukružnicu', howToSolve: 'qvB = mv²/r. Razmak ulaza i izlaza je promjer, dakle 2r.' },
@@ -710,7 +710,7 @@ const indukcija = {
   ],
 
   maturaPattern:
-    'U sedam ispita: 7 zadataka, od toga 2 otvorena od 4 boda (šipka na tračnicama sa žaruljom, napon u zavojnici zbog promjene struje). Zatvoreni: pri kojem se gibanju inducira struja, čitanje Φ,t grafa, smjer struje dok magnet prolazi kroz petlju.',
+    'Otvoreni zadatci: šipka na tračnicama sa žaruljom, napon u zavojnici zbog promjene struje. Zatvoreni: pri kojem se gibanju inducira struja, čitanje Φ,t grafa, smjer struje dok magnet prolazi kroz petlju.',
 
   taskPatterns: [
     { pattern: 'Φ,t graf', howToSolve: 'Napon je nagib. Vodoravni dio: napon nula. Najstrmiji dio: najveći napon.' },
@@ -819,7 +819,7 @@ const izmjenicnaStruja = {
   ],
 
   maturaPattern:
-    'U sedam ispita: 5 zadataka, od toga 4 otvorena od 2 boda. Traži se jedno uvrštavanje: frekvencija iz jednadžbe, najveći napon na otporniku, induktivitet iz grafa R_L(ω) ili napon na sekundaru transformatora.',
+    'Traži se jedno uvrštavanje: frekvencija iz jednadžbe, najveći napon na otporniku, induktivitet iz grafa R_L(ω) ili napon na sekundaru transformatora.',
 
   taskPatterns: [
     { pattern: 'Jednadžba i = i₀ sin(ωt)', howToSolve: 'Očitaj i₀ i ω. f = ω/(2π), T = 2π/ω, u₀ = R i₀.' },

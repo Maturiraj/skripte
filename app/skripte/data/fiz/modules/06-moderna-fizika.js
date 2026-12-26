@@ -51,7 +51,7 @@ const relativnost = {
   ],
 
   maturaPattern:
-    'U sedam ispita: 7 zadataka (po jedan u svakom), od toga 2 otvorena od 4 boda: vrijeme života čestice i prijeđeni put te brzina tijela iz skraćenog polumjera. Zatvoreni: brzina signala među brodovima (uvijek c), tko mjeri vlastito vrijeme, omjer ukupne energije i energije mirovanja.',
+    'Otvoreni zadatci: vrijeme života čestice i prijeđeni put, brzina tijela iz skraćenog polumjera. Zatvoreni: brzina signala među brodovima (uvijek c), tko mjeri vlastito vrijeme, omjer ukupne energije i energije mirovanja.',
 
   taskPatterns: [
     { pattern: 'Vrijeme života brze čestice i put do raspada', howToSolve: 'T = T₀/√(1 − v²/c²), zatim put u sustavu Zemlje s = vT (s produljenim vremenom).' },
@@ -165,7 +165,7 @@ const fotoefekt = {
   ],
 
   maturaPattern:
-    'Među najčešćim temama: 12 zadataka u sedam ispita, od toga 3 otvorena. U obama ispitima iz 2026. zadnji zadatak (4 boda) tražio je de Broglievu valnu duljinu izbačenog fotoelektrona: dva koraka, prvo Einstein, zatim λ = h/(mv).',
+    'Otvoreni zadatak može tražiti de Broglievu valnu duljinu izbačenog fotoelektrona. To su dva koraka: prvo Einstein, zatim λ = h/(mv).',
 
   taskPatterns: [
     { pattern: 'De Broglieva λ fotoelektrona', howToSolve: 'Eₖ = hc/λ_f − Wᵢ (u džulima), v = √(2Eₖ/m), λ = h/(mv). Ako je zadana granična λ_g: Wᵢ = hc/λ_g.' },
@@ -279,7 +279,7 @@ const modelAtoma = {
   ],
 
   maturaPattern:
-    'U sedam ispita: 6 zadataka, svi zatvoreni, u 6 ispita. Traži se čiji je model ili pokus, gdje završava najviše α-čestica, koji prijelaz daje najveću frekvenciju i što vrijedi za energije i polumjere staza.',
+    'U zatvorenim zadatcima prepoznaj čiji je model ili pokus, gdje završava najviše α-čestica, koji prijelaz daje najveću frekvenciju i što vrijedi za energije i polumjere staza.',
 
   taskPatterns: [
     { pattern: 'Dijagram razina sa strelicama', howToSolve: 'Strelica dolje je emisija. Najdulja strelica: najveća energija, najveća f, najmanja λ.' },
@@ -385,7 +385,7 @@ const jezgra = {
   ],
 
   maturaPattern:
-    'U sedam ispita: 6 zadataka, svi zatvoreni, u 6 ispita. Prepoznaj fisiju ili fuziju iz zapisa, odredi česticu ili izotop koji nedostaje, gorivo nuklearne elektrane Krško. Uglavnom se svodi na zbrajanje A i Z.',
+    'Prepoznaj fisiju ili fuziju iz zapisa, odredi česticu ili izotop koji nedostaje i znaj gorivo nuklearne elektrane. Uglavnom se svodi na zbrajanje A i Z.',
 
   taskPatterns: [
     { pattern: 'Nepoznata jezgra ili čestica X', howToSolve: 'Napiši jednadžbu za A i jednadžbu za Z, izračunaj i element pročitaj iz periodnog sustava u knjižici.' },
@@ -489,7 +489,7 @@ const radioaktivnost = {
   ],
 
   maturaPattern:
-    'U sedam ispita: 10 zadataka, od toga 3 otvorena, i pojavljuje se u svakom ispitu. Zatvoreni: niz α i β raspada, omjer preostalih jezgara, prepoznavanje β⁺. Otvoreni: aktivnost nakon zadanog vremena (3 izraza + rezultat = 4 boda; takav je primjer i u katalogu).',
+    'Zatvoreni zadatci: niz α i β raspada, omjer preostalih jezgara, prepoznavanje β⁺. Otvoreni: aktivnost nakon zadanog vremena (3 izraza + rezultat = 4 boda; takav je primjer u katalogu).',
 
   taskPatterns: [
     { pattern: 'Koliko α i koliko β raspada', howToSolve: 'Prvo α iz promjene A: n_α = ΔA/4. Zatim Z: Z₀ − 2n_α + n_β = Z_kon.' },
@@ -606,7 +606,7 @@ const svemir = {
   ],
 
   maturaPattern:
-    'U sedam ispita: 1 zadatak (zatvoren, jesen 2023., dokaz velikog praska). Ishod je u katalogu za 2027., pa ga nauči na razini opisa: tri dokaza, crveni pomak i osnovna struktura.',
+    'Ishod je u katalogu za 2027., pa ga nauči na razini opisa: tri dokaza velikog praska, crveni pomak i osnovna struktura.',
 
   taskPatterns: [
     { pattern: '„Koje otkriće podupire teoriju velikog praska?”', howToSolve: 'Traži pozadinsko zračenje ili crveni pomak galaksija. Odbaci odgovore o jednom planetu ili zvijezdi.' },

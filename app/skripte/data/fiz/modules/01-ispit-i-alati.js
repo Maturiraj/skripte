@@ -63,7 +63,7 @@ const kakoIzgledaIspit = {
   ],
 
   maturaPattern:
-    'Pregledali smo sedam ispita, od jeseni 2023. do jeseni 2026. (245 zadataka). Raspored po područjima svaki je put bio isti kao u katalogu: 8 zadataka iz mehanike, 6 iz termodinamike, 8 iz elektromagnetizma, 7 iz titranja, valova i optike te 6 iz moderne fizike. U nastavku skripte uz svaku temu piše koliko se puta pojavila.',
+    'Prema katalogu, ispit ima 8 zadataka iz mehanike, 6 iz termodinamike, 8 iz elektromagnetizma, 7 iz titranja, valova i optike te 6 iz moderne fizike. U nastavku skripte uz svaku temu piše kakvi zadatci mogu doći.',
 
   taskPatterns: [
     {
@@ -120,7 +120,7 @@ const kakoIzgledaIspit = {
 
   connections: [
     { topic: 'Veličine, jedinice i vektori', why: 'pogrešna pretvorba jedinice najjeftiniji je način da se izgubi bod' },
-    { topic: 'Mjerenja i grafovi', why: 'pokus s tablicom ili grafom redovito je među otvorenim zadatcima' },
+    { topic: 'Mjerenja i grafovi', why: 'pokus s tablicom ili grafom traži očitavanje i račun' },
   ],
 }
 
@@ -148,7 +148,7 @@ const velicineIVektori = {
 
   theory: [
     {
-      heading: 'Pretvorbe koje se najčešće traže',
+      heading: 'Pretvorbe koje trebaš znati',
       content: 'Zapiši prefiks kao potenciju broja 10 i računaj s potencijama. Kvadrat i kub djeluju i na prefiks.',
       table: {
         headers: ['Zadano', 'U SI', 'Zašto'],
@@ -171,7 +171,7 @@ const velicineIVektori = {
   ],
 
   maturaPattern:
-    'Ne dolazi kao zaseban zadatak, nego je ugrađeno u gotovo svaki. U novijim su ispitima zadavani cm², dm³, nC, μT, nm i eV, a rezultat se tražio u SI jedinici.',
+    'Ne dolazi kao zaseban zadatak, nego je ugrađeno u račun. Podatci mogu biti zadani u cm², dm³, nC, μT, nm ili eV, a rezultat se traži u SI jedinici.',
 
   taskPatterns: [
     { pattern: 'Podatci su zadani u miješanim jedinicama', howToSolve: 'Prije uvrštavanja napravi stupac „u SI”. Tek zatim upiši brojeve u izraz.' },

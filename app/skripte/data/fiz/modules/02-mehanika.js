@@ -66,7 +66,7 @@ const pravocrtnoGibanje = {
   ],
 
   maturaPattern:
-    'U sedam ispita (jesen 2023. – jesen 2026.): 6 zadataka, od toga 2 otvorena. Najčešće je to 1. zadatak u ispitu: očitaj put i pomak iz v,t grafa. Otvoreni zadatci nose 2 boda i traže jedno uvrštavanje.',
+    'Zatvoreni zadatci traže da iz v,t grafa očitaš put i pomak. Otvoreni traže jedno uvrštavanje.',
 
   taskPatterns: [
     { pattern: 'v,t graf s dijelom ispod osi t', howToSolve: 'Izračunaj površine odvojeno. Put = zbroj apsolutnih vrijednosti, pomak = zbroj s predznakom.' },
@@ -201,7 +201,7 @@ const newtonoviZakoni = {
   ],
 
   maturaPattern:
-    'U sedam ispita: 8 zadataka, od toga 4 otvorena, i pojavljuje se u svakom ispitu. Otvoreni su bili kolotura, faktor trenja iz dinamometra, blok na hrapavoj podlozi i sanduk na kamionu uz brijeg. U zatvorenima se pita o napetosti niti ili usporedbi trenja kad se tijelo vuče i gura.',
+    'Otvoreni zadatci: kolotura, faktor trenja iz dinamometra, blok na hrapavoj podlozi, tijelo na vozilu uz brijeg. U zatvorenima se pita o napetosti niti ili usporedbi trenja kad se tijelo vuče i gura.',
 
   taskPatterns: [
     { pattern: '„Giba se jednoliko” ili „miruje”', howToSolve: 'Ukupna sila je nula. Izjednači sile suprotnih smjerova, npr. vučna sila = trenje.' },
@@ -319,7 +319,7 @@ const hitci = {
   ],
 
   maturaPattern:
-    'U sedam ispita: 3 zadatka, od toga 1 otvoren (klizanje po stolu pa pad s ruba, 4 boda). Zatvoreni zadatci provjeravaju razumijevanje: ovisi li vrijeme pada o masi i početnoj brzini. Isti način razmišljanja vraća se kod elektrona u električnom polju.',
+    'Otvoreni zadatak može spojiti klizanje po stolu i pad s ruba. Zatvoreni provjeravaju razumijevanje: ovisi li vrijeme pada o masi i početnoj brzini. Isti način razmišljanja vraća se kod elektrona u električnom polju.',
 
   taskPatterns: [
     { pattern: 'Tijelo pada s ruba stola', howToSolve: 'Iz visine nađi t = √(2h/g), iz dometa v₀ = x/t. Ako prije toga klizi po stolu, v₀ je konačna brzina klizanja.' },
@@ -431,7 +431,7 @@ const kolicinaGibanja = {
   ],
 
   maturaPattern:
-    'U sedam ispita: 6 zadataka, od toga 3 otvorena od po 4 boda. Otvoreni su uvijek savršeno neelastični sudar povezan s još jednim zakonom: energijom (balističko njihalo), trenjem (zaustavljanje na hrapavoj podlozi) ili drugim sudarom.',
+    'Otvoreni zadatci povezuju savršeno neelastični sudar s još jednim zakonom: energijom (balističko njihalo), trenjem (zaustavljanje na hrapavoj podlozi) ili drugim sudarom.',
 
   taskPatterns: [
     { pattern: 'Tijela se nakon sudara gibaju zajedno', howToSolve: 'Napiši očuvanje količine gibanja s predznacima i izrazi zajedničku brzinu. Energiju prije i poslije nikad ne izjednačavaj.' },
@@ -541,7 +541,7 @@ const radIEnergija = {
   ],
 
   maturaPattern:
-    'Najčešća tema mehanike. U sedam ispita: 10 zadataka, od toga 4 otvorena. Tipovi: kosina pa vodoravna podloga do zaustavljanja, gubitak dijela energije na otpor zraka, zabijanje čavla, rad pod kutom, usporedba podizanja uvis i uz kosinu.',
+    'Tipovi zadataka: kosina pa vodoravna podloga do zaustavljanja, gubitak dijela energije na otpor zraka, zabijanje čavla, rad pod kutom, usporedba podizanja uvis i uz kosinu.',
 
   taskPatterns: [
     { pattern: 'Spust niz kosinu pa zaustavljanje na ravnom', howToSolve: 'mgh = μmg cos α · s₁ + μmg · s₂, gdje je s₁ = h / sin α. Masa se pokrati.' },
@@ -654,7 +654,7 @@ const kruznoGibanje = {
   ],
 
   maturaPattern:
-    'U sedam ispita: 3 zadatka, od toga 2 otvorena, no isti izraz treba i za satelite te čestice u magnetskom polju. Primjer najtežeg tipa: osoba u vrtećem cilindru kojemu propadne pod, traži se faktor trenja (4 boda).',
+    'Isti izraz treba i za satelite te čestice u magnetskom polju. Zahtjevniji tip: osoba u vrtećem cilindru kojemu propadne pod, traži se faktor trenja.',
 
   taskPatterns: [
     { pattern: 'Broj okretaja u zadanom vremenu', howToSolve: 'T = t/N ili f = N/t, zatim v = 2πr/T.' },
@@ -756,7 +756,7 @@ const gravitacija = {
   ],
 
   maturaPattern:
-    'U sedam ispita: 6 zadataka, svi zatvoreni, u 6 od 7 ispita. Pita se smjer ukupne sile na satelit, omjer sila pri promjeni mase i udaljenosti, izraz za masu planeta iz perioda i značenje bestežinskog stanja.',
+    'U zatvorenim zadatcima pita se smjer ukupne sile na satelit, omjer sila pri promjeni mase i udaljenosti, izraz za masu planeta iz perioda i značenje bestežinskog stanja.',
 
   taskPatterns: [
     { pattern: 'Omjer gravitacijskih sila', howToSolve: 'Za svaki slučaj izračunaj m/r² u jedinicama iz zadatka i usporedi.' },
@@ -861,7 +861,7 @@ const statikaFluida = {
   ],
 
   maturaPattern:
-    'U sedam ispita: 7 zadataka (po jedan u svakom), od toga 2 otvorena od 3 boda: sila na čep u trupu broda i gustoća tekućine iz očitanja dinamometra i menzure. Zatvoreni: usporedba tlakova u U-cijevi, ronilac u stisnutoj boci, sila kojom se lopta drži pod vodom.',
+    'Otvoreni zadatci: sila na čep u trupu broda i gustoća tekućine iz očitanja dinamometra i menzure. Zatvoreni: usporedba tlakova u U-cijevi, ronilac u stisnutoj boci, sila kojom se lopta drži pod vodom.',
 
   taskPatterns: [
     { pattern: 'Sila na čep, vrata ili prozor pod vodom', howToSolve: 'F = p · S = ρghS. Atmosferski tlak uzmi u obzir samo ako s druge strane nije zrak.' },
@@ -972,7 +972,7 @@ const dinamikaFluida = {
   ],
 
   maturaPattern:
-    'U sedam ispita: 7 zadataka (po jedan u svakom), od toga 3 otvorena. Zatvoreni pitaju što se događa s tlakom u suženju ili omjer dinamičkih tlakova. Otvoreni nose 3 ili 4 boda: protok i dinamički tlak ili gustoća iz razlike statičkih tlakova. Jedan je takav primjer i u samom ispitnom katalogu.',
+    'Zatvoreni zadatci pitaju što se događa s tlakom u suženju ili omjer dinamičkih tlakova. Otvoreni traže protok i dinamički tlak ili gustoću iz razlike statičkih tlakova. Takav je primjer i u ispitnom katalogu.',
 
   taskPatterns: [
     { pattern: 'Dinamički tlak iz protoka', howToSolve: 'v = q/S, zatim p = ½ρv². Dva izraza i rezultat = 3 boda.' },

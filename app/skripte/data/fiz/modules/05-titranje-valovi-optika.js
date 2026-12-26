@@ -54,7 +54,7 @@ const harmonijskoTitranje = {
   ],
 
   maturaPattern:
-    'Druga najčešća tema ispita: 13 zadataka u sedam ispita, od toga 6 otvorenih od po 4 boda. Računaj s njim u drugom dijelu ispita. Traži se brzina ili akceleracija u trenutku t iz grafa, energija pri zadanoj elongaciji ili brzini, visina ili kut otklona njihala.',
+    'Traži se brzina ili akceleracija u trenutku t iz grafa, energija pri zadanoj elongaciji ili brzini, visina ili kut otklona njihala.',
 
   taskPatterns: [
     { pattern: 'Graf y(t) i pitanje o brzini u trenutku t', howToSolve: 'Očitaj A i T. v₀ = 2πA/T, zatim v = v₀ cos(2πt/T) u radijanima.' },
@@ -168,7 +168,7 @@ const valovi = {
   ],
 
   maturaPattern:
-    'U sedam ispita: 7 zadataka, po jedan u svakom i svi zatvoreni. Pita se što se ne mijenja pri prijelazu u drugo sredstvo, kako se puls odbija od čvrstog ili slobodnog kraja, čitanje A i λ s grafa te frekvencija iz vremena između brijega i ravnotežnog položaja.',
+    'Pita se što se ne mijenja pri prijelazu u drugo sredstvo, kako se puls odbija od čvrstog ili slobodnog kraja, čitanje A i λ s grafa te frekvencija iz vremena između brijega i ravnotežnog položaja.',
 
   taskPatterns: [
     { pattern: 'Vrijeme od brijega do ravnotežnog položaja', howToSolve: 'To je T/4. Od brijega do dola je T/2.' },
@@ -274,7 +274,7 @@ const zvuk = {
   ],
 
   maturaPattern:
-    'U sedam ispita: 7 zadataka (po jedan u svakom), od toga 1 otvoren od 4 boda (razina zvuka uz apsorpciju). Dva puta se pitalo za koliko padne razina kad se udaljenost poveća 10 puta (odgovor: 20 dB), dva puta stojni val, jednom Doppler.',
+    'Tipovi zadataka: razina zvuka uz apsorpciju, promjena razine kad se udaljenost poveća, stojni val i Dopplerov učinak.',
 
   taskPatterns: [
     { pattern: 'Razina zvuka pri promjeni udaljenosti', howToSolve: 'I ~ 1/r². ΔL = 10 log(I₁/I₂) = 20 log(r₂/r₁).' },
@@ -396,7 +396,7 @@ const geometrijskaOptika = {
   ],
 
   maturaPattern:
-    'U sedam ispita: 8 zadataka, čak 5 otvorenih od po 3 boda. Pojavljuje se u svakom ispitu: leća iz tablice mjerenja, virtualna uvećana slika, brzina svjetlosti iz grafa sinusa ili graničnog kuta, polukružna ploča.',
+    'Tipovi zadataka: leća iz tablice mjerenja, virtualna uvećana slika, brzina svjetlosti iz grafa sinusa ili graničnog kuta, polukružna ploča.',
 
   taskPatterns: [
     { pattern: 'Brzina svjetlosti u materijalu iz graničnog kuta', howToSolve: 'sin α_g = 1/n = v/c, pa je v = c · sin α_g.' },
@@ -498,7 +498,7 @@ const valnaOptika = {
     },
     {
       heading: 'Koja pojava objašnjava što',
-      content: 'U zatvorenim zadatcima često treba samo prepoznati pojavu iz opisa.',
+      content: 'U zatvorenim zadatcima može trebati samo prepoznati pojavu iz opisa.',
       table: {
         headers: ['Pojava', 'Primjer'],
         rows: [
@@ -513,7 +513,7 @@ const valnaOptika = {
   ],
 
   maturaPattern:
-    'U sedam ispita: 7 zadataka (po jedan u svakom), od toga 2 otvorena od 3 boda: valna duljina lasera iz slike pruga i kut loma pri potpunoj polarizaciji. Zatvoreni: kako se mijenja razmak pruga, razlika u fazi za svijetlu ili tamnu prugu, broj pruga rešetke.',
+    'Otvoreni zadatci: valna duljina lasera iz slike pruga i kut loma pri potpunoj polarizaciji. Zatvoreni: kako se mijenja razmak pruga, razlika u fazi za svijetlu ili tamnu prugu, broj pruga rešetke.',
 
   taskPatterns: [
     { pattern: 'Promijenjeni d, a ili λ', howToSolve: 's ~ λa/d. Npr. a dvostruko, d 1,5 puta veći: s je 2/1,5 = 1,33 puta veći.' },
@@ -625,7 +625,7 @@ const emValovi = {
   ],
 
   maturaPattern:
-    'U sedam ispita: 7 zadataka, po jedan u svakom i svi zatvoreni. Gotovo uvijek je to spektar: koje područje ima najmanju valnu duljinu, između čega se nalazi UV, kojemu području pripada zadana frekvencija ili λ. Nauči redoslijed i bod je siguran.',
+    'Uvježbaj spektar: koje područje ima najmanju valnu duljinu, između čega se nalazi UV, kojemu području pripada zadana frekvencija ili λ. Nauči redoslijed područja.',
 
   taskPatterns: [
     { pattern: 'Zadana frekvencija, traži se područje', howToSolve: 'λ = c/f, zatim usporedi s tablicom. 1 MHz → 300 m → radiovalovi.' },

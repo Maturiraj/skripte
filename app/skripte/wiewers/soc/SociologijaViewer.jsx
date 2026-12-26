@@ -1,24 +1,34 @@
 'use client'
-import { useState } from 'react'
-import { SOC_RAZINA } from '../../data/sociologija/index'
+import { useEffect, useState } from 'react'
+import { SOC_NCVVO_KATALOG, SOC_PRVI_ROK, SOC_RAZINA } from '../../data/sociologija/index'
 
 const COLOR = '#e9b446'
 const COLOR_DIM = 'rgba(233,180,70,.10)'
 const COLOR_BORDER = 'rgba(233,180,70,.25)'
 
-export default function SociologijaViewer({ subject, onBack }) {
-  const [selectedChapterId, setSelectedChapterId] = useState(null)
+export default function SociologijaViewer({ subject, onBack, chapter }) {
+  const [selectedChapterId, setSelectedChapterId] = useState(chapter || null)
+  const [loaded, setLoaded] = useState(null)
 
   const razina = SOC_RAZINA
-  const chapterHtml = selectedChapterId ? razina?.chapters?.[selectedChapterId] : null
-  const chapterMeta = selectedChapterId
-    ? razina?.poglavlja?.find((p) => p.id === selectedChapterId)
-    : null
+  const chapterMeta = razina.poglavlja.find((p) => p.id === selectedChapterId)
+
+  useEffect(() => {
+    if (!Object.hasOwn(razina.chapters, selectedChapterId || '')) return
+    let current = true
+    razina.chapters[selectedChapterId].then(
+      (html) => current && setLoaded({ id: selectedChapterId, html }),
+      () => current && setLoaded({ id: selectedChapterId, html: null }),
+    )
+    return () => { current = false }
+  }, [razina, selectedChapterId])
+
+  const ready = loaded && loaded.id === selectedChapterId
 
   // ─── Chapter view — full-height iframe ───────────────────────────────────
-  if (chapterHtml) {
+  if (chapterMeta) {
     return (
-      <div style={{ display: 'flex', flexDirection: 'column', height: 'calc(100vh - 58px)' }}>
+      <div style={{ display: 'flex', flexDirection: 'column', height: 'calc(100dvh - 58px)' }}>
         {/* Thin back-bar */}
         <div
           style={{
@@ -46,23 +56,30 @@ export default function SociologijaViewer({ subject, onBack }) {
               display: 'flex',
               alignItems: 'center',
               gap: 6,
+              flexShrink: 0,
             }}
           >
             ← lista poglavlja
           </button>
           <span style={{ color: 'rgba(218,165,32,.25)', fontSize: 11 }}>|</span>
-          <span style={{ fontSize: 12, color: '#A89860', fontFamily: 'monospace' }}>
+          <span style={{ fontSize: 12, color: '#A89860', fontFamily: 'monospace', minWidth: 0, overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>
             S{String(chapterMeta?.broj).padStart(2, '0')} · {chapterMeta?.naslov}
           </span>
         </div>
 
-        {/* Full-doc iframe — srcDoc renders complete HTML including its own CSS/JS/fonts */}
-        <iframe
-          srcDoc={chapterHtml}
-          style={{ flex: 1, width: '100%', border: 'none', display: 'block' }}
-          sandbox="allow-scripts allow-same-origin allow-forms allow-popups"
-          title={`Sociologija · ${chapterMeta?.naslov}`}
-        />
+        {/* Poglavlje je cijeli HTML dokument. Bez allow-same-origin ne dira aplikaciju. */}
+        {ready && loaded.html ? (
+          <iframe
+            srcDoc={loaded.html}
+            style={{ flex: 1, width: '100%', border: 'none', display: 'block' }}
+            sandbox="allow-scripts allow-forms allow-modals"
+            title={`Sociologija · ${chapterMeta.naslov}`}
+          />
+        ) : (
+          <p role="status" style={{ padding: 20 }}>
+            {ready ? 'Poglavlje se nije učitalo. Vrati se na popis i pokušaj ponovno.' : 'Učitavanje…'}
+          </p>
+        )}
       </div>
     )
   }
@@ -146,7 +163,9 @@ export default function SociologijaViewer({ subject, onBack }) {
         </div>
 
         <p style={{ fontSize: 15, color: 'var(--muted)', lineHeight: 1.7, maxWidth: 540, margin: '0 0 32px' }}>
-          Kompletna priprema za maturu iz sociologije. Klasici, teorije, metode i koncepti — sve što treba znati.
+          Priprema za maturu iz sociologije: klasici, teorije, metode i pojmovi.
+          {' '}Prvi ispitni rok: {SOC_PRVI_ROK.tekst}
+          {' '}<a href={SOC_NCVVO_KATALOG} target="_blank" rel="noopener noreferrer" style={{ color: COLOR }}>Ispitni katalog (NCVVO)</a>
         </p>
 
         {/* Chapter list */}
@@ -165,7 +184,7 @@ export default function SociologijaViewer({ subject, onBack }) {
 
         <div style={{ display: 'flex', flexDirection: 'column', gap: 10 }}>
           {poglavlja.map((p) => {
-            const available = !!(razina?.chapters?.[p.id])
+            const available = Object.hasOwn(razina.chapters, p.id)
             return (
               <button
                 key={p.id}

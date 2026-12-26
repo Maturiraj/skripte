@@ -684,6 +684,19 @@
   "h22": {
     "title": "Leksikologija",
     "intro": "Odredi značenje iz okoline riječi. Ključ može otvarati bravu ili označavati rješenje zadatka. Prenesena uporaba zadržava ideju pristupa nečemu zatvorenom. Za razliku od višeznačnosti, homonimi imaju nepovezana značenja.",
+    "lekcije": [
+      {
+        "naslov": "Odaberi pravu riječ u kontekstu",
+        "zahtjevi": [
+          "HRV-19-006"
+        ],
+        "odlomci": [
+          "Riječ mora odgovarati značenjem, ali i spojem u kojemu stoji. Provjeri što rečenica govori, koja se riječ uobičajeno slaže s drugom i je li stil primjeren. Slične riječi često nisu zamjenjive.",
+          "Uvrsti svaku mogućnost u cijelu rečenicu. Zatim objasni zašto ostale ne odgovaraju."
+        ],
+        "primjer": "Rečenica: Odbor je donio odluku. Glagol napraviti razumljiv je, ali se u službenom stilu uz odluku rabi donijeti. Paronimi se razlikuju značenjem: osobni podatak pripada osobi, a osobit podatak poseban je."
+      }
+    ],
     "texts": [],
     "tasks": [
       {
@@ -1097,6 +1110,20 @@
   "h28": {
     "title": "Sažetak",
     "intro": "Za sažetak imaš 80 minuta. Cilj je 200–250 riječi. Podcrtaj temu, svrhu i stav autora. Svaki odlomak svedi na tvrdnju i potporu. Spoji srodne tvrdnje, preoblikuj ih vlastitim riječima i provjeri da nisi dodao osobni stav. Tri sastavnice nose do 3 boda svaka uz ponder 2, ukupno 18.",
+    "lekcije": [
+      {
+        "naslov": "Od namjene do važnih pojedinosti",
+        "zahtjevi": [
+          "HRV-20-002",
+          "HRV-20-005"
+        ],
+        "odlomci": [
+          "Prije sažimanja dovrši rečenicu: autor ovim tekstom želi. Glagol koji upišeš, primjerice upozoriti ili objasniti, imenuje namjenu.",
+          "Za svaku osnovnu misao odaberi samo pojedinost bez koje ona ne bi bila jasna ili uvjerljiva. Ako dvije pojedinosti dokazuju isto, zadrži onu koja govori više."
+        ],
+        "primjer": "Osnovna misao: dulji rad knjižnice pomaže učenicima druge smjene. Važna pojedinost: trećina posjeta bila je nakon 18 sati. Manje važna pojedinost: promijenjeni su zastori. Prva podupire misao, a druga ne mijenja njezino značenje."
+      }
+    ],
     "texts": [
       "Urednica školskog lista u članku „Još jedan sat” zagovara produljenje rada knjižnice. Slijedi tekst N za vježbanje pojedinih koraka sažimanja. Urednica školskog lista predlaže da knjižnica utorkom ostane otvorena do 19 sati. Učenici druge smjene izlaze u 18 sati, upravo kad knjižnica zatvara vrata. U rujnu je zato njih 30 zatražilo dulje radno vrijeme. U listopadu je knjižnica probno radila sat dulje. Broj posjeta utorkom porastao je s 80 na 120. Oko trećine listopadskih posjeta bilo je nakon 18 sati. Učenici prve smjene i dalje dolaze češće od učenika druge smjene. Dok su učenici druge smjene ujutro na treningu, učenici prve smjene imaju stanku između sati. Njima odgovara jutarnji termin. U čitaonici su u listopadu promijenjeni zastori. „Zar bi raspored trebao odlučivati o tome tko može do knjige?” pita urednica. Smatra da je produljenje najpravednije rješenje. Predlaže još mjesec dana praćenja jer su u listopadu počele i pripreme za natjecanja. Prije glasovanja pošaljite vijeću svoje iskustvo.",
       "Probni rad knjižnice · posjeti utorkom\nMjesec | Prije 18 h | Od 18 h | Ukupno\nRujan | 80 | zatvoreno | 80\nListopad | 80 | 40 | 120"
@@ -1275,6 +1302,88 @@
   "h31": {
     "title": "Čitanje neknjiževnih tekstova i grafičkih prikaza",
     "intro": "Urednica predlaže dulje radno vrijeme knjižnice. Knjižničar traži podatke o broju različitih korisnika. U rujnu je zabilježeno 80 posjeta, u listopadu 120. Od listopadskih posjeta 40 se dogodilo nakon 18 sati. Pročitaj što je brojeno prije nego što izračunaš promjenu.",
+    "lekcije": [
+      {
+        "naslov": "Pronađi ono što piše",
+        "zahtjevi": [
+          "HRV-17-001",
+          "HRV-17-002",
+          "HRV-17-003",
+          "HRV-17-004"
+        ],
+        "odlomci": [
+          "Najprije odredi vrstu podatka koju pitanje traži. Može biti riječ, broj, uzrok, posljedica, usporedba ili uputa. Zatim pronađi rečenicu koja to izrijekom kaže i usporedi je sa svakim ponuđenim odgovorom.",
+          "Uzrok prepoznaješ po riječima jer, zato i zbog. Usporedbu najavljuju kao, češće od ili manje nego. Postupak često stoji u glagolu koji nekomu govori što treba učiniti ili što je odlučeno."
+        ],
+        "primjer": "Pitanje: zašto su učenici zatražili dulje radno vrijeme? Dokaz: „izlaze u 18 sati, upravo kad knjižnica zatvara vrata”. Odgovor: jer nakon nastave više ne mogu ući. Rečenica o zastorima nije uzrok, iako je u istom tekstu."
+      },
+      {
+        "naslov": "Tema, namjena i osnovna ideja",
+        "zahtjevi": [
+          "HRV-17-005",
+          "HRV-17-006",
+          "HRV-17-007",
+          "HRV-17-008",
+          "HRV-17-009"
+        ],
+        "odlomci": [
+          "Tema odgovara na pitanje o čemu tekst govori. Namjena kaže što autor želi postići, primjerice obavijestiti, uvjeriti ili uputiti. Osnovna je ideja misao koju tekst o temi zastupa.",
+          "Neizravan uzrok nema veznik koji ga otkriva. Izvodiš ga povezivanjem više rečenica. Parafraza čuva sve bitne odnose, ali mijenja riječi i građu rečenice. Ne dodaje novo mišljenje."
+        ],
+        "primjer": "Tema: radno vrijeme školske knjižnice. Namjena: uvjeriti vijeće. Ideja: raspored ne smije uskratiti pristup knjigama. Provjera: ako tvrdnju možeš osporiti, vjerojatno je riječ o ideji, a ne o temi."
+      },
+      {
+        "naslov": "Riječi, zamjenice i podatci u tablici",
+        "zahtjevi": [
+          "HRV-17-010",
+          "HRV-17-011",
+          "HRV-17-012"
+        ],
+        "odlomci": [
+          "Značenje riječi provjeri u rečenici i u vrsti teksta. Isti izraz u zapisniku i u reklami može imati drukčiju ulogu. Za zamjenicu pronađi riječ na koju upućuje. Zatim je uvrsti umjesto zamjenice i provjeri ima li rečenica smisla.",
+          "U tablici prvo pročitaj naslov, jedinicu i nazive stupaca. Tek tada usporedi brojeve. Pazi što se broji i što podatak ne govori."
+        ],
+        "primjer": "U listopadu je 40 od 120 posjeta bilo nakon 18 sati. To je trećina posjeta, a ne trećina učenika. Ista je osoba mogla doći više puta. Tablica zato potvrđuje korištenje dodatnoga sata, ali ne i broj korisnika."
+      },
+      {
+        "naslov": "Činjenica, stav i potpora stavu",
+        "zahtjevi": [
+          "HRV-17-013",
+          "HRV-17-014",
+          "HRV-17-015"
+        ],
+        "odlomci": [
+          "Činjenicu možeš provjeriti. Stav izražava prosudbu, želju ili ocjenu. Prepoznaješ ga po riječima poput najpravednije, trebalo bi ili nažalost. Stav može biti i neizravan, u izboru podataka ili pitanju na koje autor ne čeka odgovor.",
+          "Kad znaš stav, pronađi čime je poduprt. To može biti podatak, primjer, iskustvo ili mišljenje stručnjaka. Provjeri podupire li navedeni dokaz baš tu tvrdnju."
+        ],
+        "primjer": "Činjenica: posjeti su porasli s 80 na 120. Stav: produljenje je najpravednije rješenje. Potpora: učenici druge smjene prije nisu mogli doći nakon nastave. Porast posjeta pokazuje zanimanje, ali sam ne dokazuje pravednost."
+      },
+      {
+        "naslov": "Kako stil i raspored ostvaruju namjenu",
+        "zahtjevi": [
+          "HRV-17-016",
+          "HRV-17-017",
+          "HRV-17-018",
+          "HRV-17-019"
+        ],
+        "odlomci": [
+          "Kod zaključivanja objašnjavaš što postupak čini. Kod procjene dodaješ koliko je uspješan za određenu publiku i svrhu. Zato u procjeni uvijek navedi mjerilo.",
+          "Raspored provjeri zamišljenom promjenom. Što bi čitatelj izgubio da završna poruka stoji na početku ili da izostane prigovor?"
+        ],
+        "primjer": "Zaključak: pitanje „Zar bi raspored trebao odlučivati” poziva čitatelja da se složi. Procjena: u članku koji uvjerava pitanje je primjereno, a u službenom zapisniku ne bi bilo jer zapisnik treba neutralno zabilježiti raspravu."
+      },
+      {
+        "naslov": "Je li tekst vjerodostojan?",
+        "zahtjevi": [
+          "HRV-17-020"
+        ],
+        "odlomci": [
+          "Provjeri tko govori, odakle su podatci, kako su prikupljeni i slaže li se zaključak s njima. Riječi svi, uvijek i dokazano traže snažniji dokaz nego neki ili moguće.",
+          "Točan broj ne jamči točan zaključak. Potraži i druga objašnjenja te podatak koji autor prešućuje."
+        ],
+        "primjer": "Tvrdnja: dulje radno vrijeme uzrok je svih novih posjeta. Provjera: u listopadu su počele i pripreme za natjecanja. Zaključak: produljenje je moglo pridonijeti, ali jedan mjesec i dvije istodobne promjene nisu dovoljan dokaz."
+      }
+    ],
     "texts": [
       "Urednica školskog lista predlaže da knjižnica utorkom ostane otvorena do 19 sati. Učenici druge smjene izlaze u 18 sati, upravo kad knjižnica zatvara vrata. U rujnu je zato njih 30 zatražilo dulje radno vrijeme. U listopadu je knjižnica probno radila sat dulje. Broj posjeta utorkom porastao je s 80 na 120. Oko trećine listopadskih posjeta bilo je nakon 18 sati. Učenici prve smjene i dalje dolaze češće od učenika druge smjene. Dok su učenici druge smjene ujutro na treningu, učenici prve smjene imaju stanku između sati. Njima odgovara jutarnji termin. U čitaonici su u listopadu promijenjeni zastori. „Zar bi raspored trebao odlučivati o tome tko može do knjige?” pita urednica. Smatra da je produljenje najpravednije rješenje. Predlaže još mjesec dana praćenja jer su u listopadu počele i pripreme za natjecanja. Prije glasovanja pošaljite vijeću svoje iskustvo.",
       "Probni rad knjižnice · posjeti utorkom\nMjesec | Prije 18 h | Od 18 h | Ukupno\nRujan | 80 | zatvoreno | 80\nListopad | 80 | 40 | 120",
@@ -1609,6 +1718,62 @@
   "h32": {
     "title": "Čitanje nepoznatog književnog ulomka",
     "intro": "Na peronu djevojka drži zatvoreno pismo. Sinoć ga je otac gurnuo pod vrata. Boji se nove zabrane. Ujutro joj otac nosi kovčeg do vagona. Tek kad vlak krene, otvara pismo i nalazi povratnu kartu. Razdvoji kronološki red, red pripovijedanja i trenutak spoznaje.",
+    "lekcije": [
+      {
+        "naslov": "Podatak, uzrok, tema i misao",
+        "zahtjevi": [
+          "HRV-15-001",
+          "HRV-15-002",
+          "HRV-15-003",
+          "HRV-15-004",
+          "HRV-15-005"
+        ],
+        "odlomci": [
+          "Prvo odvoji ono što piše od onoga što zaključuješ. Izravno naveden podatak možeš podcrtati. Za uzrok pronađi vezu između događaja, a za posljedicu ono što se zbog njega promijenilo.",
+          "Temu izreci kratko i bez prepričavanja. Osnovna misao puna je tvrdnja o toj temi. Namjenu i ideju traži izrijekom samo ako ih tekst doista imenuje, primjerice u pismu."
+        ],
+        "primjer": "Podatak: u omotnici je karta za povratak. Uzrok: pripovjedačica se boji zabrane. Posljedica: ne otvara pismo. Tema: rastanak kćeri i oca. Osnovna misao: ljubav se može pokazati i bez izravnih riječi."
+      },
+      {
+        "naslov": "Značenje motiva, riječi i iskaza",
+        "zahtjevi": [
+          "HRV-15-006",
+          "HRV-15-007",
+          "HRV-15-008",
+          "HRV-15-009",
+          "HRV-15-010"
+        ],
+        "odlomci": [
+          "Za motiv zapiši gdje se pojavljuje i što se tada mijenja. Značenje riječi zaključi iz njezine rečenice i susjednih rečenica. Kod prenesenoga značenja objasni koju osobinu slika prenosi. Ime figure nije dovoljno.",
+          "Pri parafrazi replike sačuvaj ono što lik govori i ono što time daje naslutiti. Za zamjenicu potraži lik ili predmet koji joj po rodu, broju i smislu odgovara."
+        ],
+        "primjer": "Iskaz: „Samo do vlaka.” Izravno značenje: otac ne putuje. Neizravno značenje: pristaje na kćerin odlazak i prati je do granice koju poštuje. U rečenici „On ga je odnio” riječ ga upućuje na kovčeg."
+      },
+      {
+        "naslov": "Struktura i književne sastavnice",
+        "zahtjevi": [
+          "HRV-15-011",
+          "HRV-16-001",
+          "HRV-16-003"
+        ],
+        "odlomci": [
+          "Poredaj događaje kako su se zbili, a zatim kako su ispripovijedani. Razlika otkriva povratak u prošlost ili odgodu važnoga podatka. Provjeri tko pripovijeda i što ne može znati.",
+          "Učinak strukture procijeni usporedbom. Zamisli drugi redoslijed ili drugoga pripovjedača i objasni što bi se u značenju promijenilo."
+        ],
+        "primjer": "Priča počinje na peronu, vraća se na prethodnu večer i tek na kraju otkriva kartu. Zato čitatelj dijeli strah pripovjedačice. Kad bi karta bila otkrivena na početku, nestala bi napetost, a očeva bi šutnja odmah djelovala nježno."
+      },
+      {
+        "naslov": "Razdoblje u nepoznatom ulomku",
+        "zahtjevi": [
+          "HRV-16-002"
+        ],
+        "odlomci": [
+          "Ne pogađaj po jednoj riječi. Pronađi najmanje dva obilježja, primjerice temu, tip lika, način pripovijedanja ili odnos prema društvu. Za svako navedi pojedinost iz ulomka.",
+          "Obilježje mora razlikovati razdoblja. Opis prirode sam po sebi ne dokazuje romantizam. Važno je kakvu ulogu priroda ima."
+        ],
+        "primjer": "Lik kojega ograničavaju novac i smjena na poslu te precizno prikazana svakodnevica upućuju na realističku poetiku. Tvrdnja „djelo je realističko jer je uvjerljivo” nije dovoljna jer ne pokazuje kako je uvjerljivost postignuta."
+      }
+    ],
     "texts": [
       "Na kraju perona držala sam neotvoreno pismo. Sinoć ga je otac gurnuo pod vrata. Nisam ga otvorila jer sam se bojala još jedne zabrane. Jutros sam na kolodvoru vidjela kako otac podiže moj kovčeg. „Ideš sa mnom?” pitala sam. „Samo do vlaka.” On ga je odnio do vrata vagona. Kad je vlak krenuo, otvorila sam omotnicu. Iz nje je ispala karta za povratak. Pruga je zašila našu šutnju.",
       "Pišem ti o odlasku od kuće da te ohrabrim. Želim da znaš da odlazak ne prekida bliskost.",

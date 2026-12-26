@@ -118,14 +118,14 @@ export default function Vjezbe({ slug, chapter }) {
           </div>
         )}
       </section>}
-      {lekcije.map(({ naslov, odlomci, primjer, izvori }) => <section aria-label={naslov} className={styles.exercise} key={naslov}>
+      {lekcije.map(({ naslov, odlomci, primjer, izvori = [] }) => <section className={styles.exercise} key={naslov}>
         <h2>{naslov}</h2>
         {odlomci.map(odlomak => <p key={odlomak}>{odlomak}</p>)}
         <div className={styles.passage}>
           <small>KAKO OBLIKOVATI ODGOVOR</small>
           <p>{primjer}</p>
         </div>
-        <p>{izvori.map(([naziv, url], i) => <span key={url}>{i > 0 && ' · '}<a href={url} target="_blank" rel="noopener noreferrer">{naziv} ↗</a></span>)}</p>
+        {izvori.length > 0 && <p>{izvori.map(([naziv, url], i) => <span key={url}>{i > 0 && ' · '}<a href={url} target="_blank" rel="noopener noreferrer">{naziv} ↗</a></span>)}</p>}
       </section>)}
       <div className={styles.tools}>
         <label>Zadatak

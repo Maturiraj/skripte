@@ -8,6 +8,17 @@ afterEach(() => { cleanup(); localStorage.clear(); history.replaceState(null, ''
 
 const DJELA = { h33: ['BAU', 'KRA', 'NAZ', 'UJE'], h34: ['NOV', 'MAR'] }
 
+it('svaki zahtjev čitanja ima lekciju u istom poglavlju kao i vježba', () => {
+  const niz = (dio, n) => Array.from({ length: n }, (_, i) => `HRV-${dio}-${String(i + 1).padStart(3, '0')}`)
+  const traženi = [...niz('15', 11), ...niz('16', 3), ...niz('17', 20), 'HRV-19-006', 'HRV-20-002', 'HRV-20-005']
+  const nađeni = Object.values(chapters).flatMap(({ lekcije = [], tasks }) => lekcije.flatMap(l => (l.zahtjevi ?? []).map(id => {
+    expect(tasks.some(t => t.id === id), id).toBe(true)
+    expect(l.odlomci.join(' ').length + l.primjer.length, id).toBeGreaterThan(350)
+    return id
+  })))
+  expect(nađeni.sort()).toEqual(traženi.sort())
+})
+
 describe('Obvezatna djela iz tablice 4', () => {
   it.each(Object.entries(DJELA))('%s ima lekciju, primjer i vježbe za svako djelo', (slug, oznake) => {
     const { lekcije, tasks, texts } = chapters[slug]
@@ -35,7 +46,7 @@ describe('Obvezatna djela iz tablice 4', () => {
   it('prikazuje lekciju, otvara zadatak s poveznice i otkriva odgovor tek na zahtjev', () => {
     history.replaceState(null, '', '#H33-KRA2')
     render(<Vjezbe slug="h33" chapter={chapters.h33} />)
-    const lekcija = screen.getByRole('region', { name: /Kranjčević/ })
+    const lekcija = screen.getByRole('heading', { name: /^Silvije Strahimir Kranjčević/ }).parentElement
     expect(within(lekcija).getByRole('link', { name: /Mojsije/ }).getAttribute('href')).toContain('mojsije')
     const zadatak = chapters.h33.tasks.find(t => t.id === 'H33-KRA2')
     expect(screen.getByLabelText(zadatak.q)).toBeTruthy()

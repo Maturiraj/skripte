@@ -27,7 +27,7 @@ const kvocijentInteligencije = {
     {
       heading: 'Kako čitati raspodjelu',
       content:
-        'Na vodoravnoj osi očitaj rezultat, a po visini krivulje vidi gdje su rezultati najgušće raspoređeni. Na drugom roku 2026. u zadatku 43 trebalo je smjestiti rezultate 100 i 135. Na ljestvici s prosjekom 100 i standardnim odstupanjem 15 rezultat 100 je u sredini, a 135 desno od 130, više od dva odstupanja iznad prosjeka. Nazive kategorija čitaj prema zadanoj podjeli.',
+        'Na vodoravnoj osi očitaj rezultat, a po visini krivulje vidi gdje su rezultati najgušće raspoređeni. Uvježbaj smještanje rezultata na krivulju. Na ljestvici s prosjekom 100 i standardnim odstupanjem 15 rezultat 100 je u sredini, a 140 desno od 130, više od dva odstupanja iznad prosjeka. Nazive kategorija čitaj prema zadanoj podjeli.',
       table: {
         headers: ['Rezultat', 'Položaj na prikazanoj ljestvici'],
         rows: [

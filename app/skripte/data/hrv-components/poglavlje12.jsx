@@ -1589,13 +1589,13 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
       .h12d-fc-counter{font-family:var(--mono);font-size:11px;color:var(--t3);letter-spacing:1.5px;text-transform:uppercase}
       .h12d-fc-counter b{color:var(--bronze-l)}
       .h12d-fc{width:100%;max-width:520px;min-height:220px;perspective:1500px;cursor:pointer}
-      .h12d-fc-inner{position:relative;width:100%;height:100%;min-height:220px;transition:transform .6s cubic-bezier(.4,0,.2,1);transform-style:preserve-3d}
+      .h12d-fc-inner{display:grid;position:relative;width:100%;height:100%;min-height:220px;transition:transform .6s cubic-bezier(.4,0,.2,1);transform-style:preserve-3d}
       .h12d-fc.flipped .h12d-fc-inner{transform:rotateY(180deg)}
-      .h12d-fc-front,.h12d-fc-back{position:absolute;inset:0;min-height:220px;padding:40px 32px;border-radius:var(--r4);backface-visibility:hidden;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;border:1px solid var(--bdm)}
+      .h12d-fc-front,.h12d-fc-back{grid-area:1/1;min-width:0;min-height:220px;padding:40px 32px;border-radius:var(--r4);backface-visibility:hidden;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;border:1px solid var(--bdm)}
       .h12d-fc-front{background:linear-gradient(135deg,var(--card),var(--ele))}
       .h12d-fc-back{background:linear-gradient(135deg,rgba(220,50,47,.12),rgba(232,201,122,.05));border-color:var(--bd-br);transform:rotateY(180deg)}
       .h12d-fc-cat{font-family:var(--mono);font-size:9px;letter-spacing:2px;text-transform:uppercase;color:var(--bronze);margin-bottom:12px}
-      .h12d-fc-term{font-family:var(--display);font-size:30px;font-weight:700;color:var(--t1);letter-spacing:1px}
+      .h12d-fc-term{font-family:var(--display);font-size:clamp(20px,5.5vw,30px);font-weight:700;color:var(--t1);letter-spacing:1px}
       .h12d-fc-hint{font-family:var(--mono);font-size:10px;color:var(--t3);margin-top:22px;letter-spacing:1px}
       .h12d-fc-def{font-family:var(--serif);font-size:16px;line-height:1.65;color:var(--t1);max-width:420px}
       .h12d-fc-controls{display:flex;gap:10px;flex-wrap:wrap;justify-content:center}

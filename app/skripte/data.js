@@ -1,5 +1,6 @@
 import { HRV_POGAVLJA_META } from './data/hrv-components/index'
 import { CHAPTER_LIST } from './data/hrv-components/chapters'
+import { PREDMET as BIO } from './data/bio/meta'
 import { SOC_POGLAVLJA_META } from './data/sociologija/index'
 
 export const SKRIPTE = [
@@ -263,15 +264,9 @@ export const SKRIPTE = [
     color: "#2dd4bf",
     razine: [
       {
-        id: "V",
-        label: "Viša razina",
-        poglavlja: [
-          { naziv: "Stanična biologija", teme: ["Prokarioti i eukarioti", "Stanični organeli", "Stanični ciklus"] },
-          { naziv: "Genetika", teme: ["Mendelovi zakoni", "DNK replikacija", "Transkripcija", "Mutacije"] },
-          { naziv: "Evolucija", teme: ["Darwinova teorija", "Mehanizmi evolucije", "Specijacija"] },
-          { naziv: "Ekologija", teme: ["Biotički i abiotički čimbenici", "Ekosustavi", "Biogeokemijski ciklusi"] },
-          { naziv: "Anatomija čovjeka", teme: ["Krvožilni sustav", "Dišni sustav", "Živčani sustav", "Imunološki sustav"] },
-        ],
+        id: "SKR",
+        label: "Skripta za maturu",
+        poglavlja: BIO.poglavlja.filter(m => m.implemented).map(({ id, naslov, opis }) => ({ id, naziv: naslov, teme: [opis] })),
       },
     ],
   },

@@ -19,6 +19,14 @@ function open(slug) {
 }
 
 describe('Hrvatski · vježbe', () => {
+  it('u usporedbi članka i tablice T prikazuje svaki mjesec samo jednom', () => {
+    history.replaceState(null, '', '#HRV-D13-019')
+    open('h31')
+    const table = screen.getByRole('table')
+    expect(table.rows.length).toBe(3)
+    expect(Array.from(table.rows, row => row.cells[0].textContent)).toEqual(['Mjesec', 'Rujan', 'Listopad'])
+  })
+
   it('povezuje sva 32 poglavlja i 65 zahtjeva s jedinstvenim vježbama', () => {
     expect(CHAPTER_LIST.map(c => c.slug)).toEqual(Object.keys(chapters))
     expect(generateStaticParams().map(p => p.chapter)).toEqual(CHAPTER_LIST.slice(0,28).map(c => c.slug))

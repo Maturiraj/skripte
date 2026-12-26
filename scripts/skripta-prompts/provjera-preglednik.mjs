@@ -14,7 +14,7 @@ import { createRequire } from 'node:module'
 import path from 'node:path'
 import { pathToFileURL, fileURLToPath } from 'node:url'
 
-export const ODGOVORI = '[data-qa-option], [data-ans], [role="radio"], input[type="radio"], label.opt, button.opt, button.option, button.qo, .q-opt, [class*="opts"] > button, [class*="options"] > button, [class*="answers"] > button, .qz-opt, .bug-opt, .icp-opt, .clf-btn, div[style*="flex-direction: column"] > button[type="button"]:not([class])'
+export const ODGOVORI = '[data-qa-option], [data-ans], [role="radio"], input[type="radio"], label.opt, button.opt, button.option, button.qo, .q-opt, [class*="opts"] > button, [class*="options"] > button, [class*="answers"] > button, .qz-opt, .bug-opt, .icp-opt, .clf-btn, div[style*="flex-direction: column"] > button[type="button"]:not([class]), div[style*="flex-direction:column"] > button[type="button"]:not([class])'
 const KARTICE = '.tabs .tab, [role="tab"]'
 const SIRINE = [375, 1280]
 

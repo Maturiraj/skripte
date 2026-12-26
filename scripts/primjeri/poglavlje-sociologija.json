@@ -1,0 +1,21 @@
+{
+  "predmet": "sociologija",
+  "slug": "probno-poglavlje",
+  "title": "Probno poglavlje: sociološki pogled",
+  "subtitle": "Izmišljeni primjer za provjeru alata, nije gradivo za učenike",
+  "duration": "5 min",
+  "difficulty": "lako",
+  "plan": "S01",
+  "katalog": ["SOC-09-001", "SOC-09-002"],
+  "izvori": ["https://www.ncvvo.hr/wp-content/uploads/2026/09/SOC-2027.pdf#page=9"],
+  "mustKnow": ["Sociološki pogled povezuje osobno iskustvo s društvenim okolnostima."],
+  "quickConcept": "Sociologija pita zašto se ista stvar događa mnogim ljudima, a ne samo jednoj osobi.",
+  "theory": [{ "heading": "Osobno i društveno", "content": "Ako jedna osoba nema posao, to može biti osobna nevolja. Ako ga nema velik dio stanovništva, riječ je o društvenom pitanju." }],
+  "tasks": [{ "q": "Razred stalno kasni jer autobus ne dolazi na vrijeme. Je li to samo osobni problem?", "steps": ["Provjeri koliko ih kasni.", "Potraži zajednički uzrok."], "answer": "Nije, uzrok je zajednički." }],
+  "mistakes": ["❌ Svaku pojavu objasniti osobinama pojedinca: tako se previde okolnosti."],
+  "quiz": [
+    { "q": "Koje pitanje je sociološko?", "opts": ["Zašto mnogi mladi kasno odlaze od roditelja?", "Koliko Ana voli kavu?", "Kada je Ivan jučer zaspao?"], "answer": 0, "exp": "Pita o pojavi koja se odnosi na velik broj ljudi." },
+    { "q": "Što sociološki pogled povezuje?", "opts": ["Osobno iskustvo i društvene okolnosti", "Dva kemijska elementa", "Samo brojeve bez ljudi"], "answer": 0, "exp": "To je srž sociološkog pogleda." },
+    { "q": "Koliko je perspektiva navedeno u ovom primjeru: nijedna, jedna ili dvije?", "opts": ["0", "1", "2"], "answer": 1, "exp": "Primjer govori o jednom pogledu." }
+  ]
+}

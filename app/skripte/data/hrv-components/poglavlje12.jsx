@@ -70,7 +70,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
       <input type="email" id="fb-email" class="modal-input" placeholder="tvoj@email.hr" autocomplete="email">
 
       <button type="submit" class="modal-submit" id="fb-submit" style="width:100%;margin-top:14px">Pošalji →</button>
-      <div class="modal-small" style="margin-top:10px">Tvoj e-mail čuvamo samo za odgovor. Ne šaljemo ništa drugo.</div>
+      <div class="modal-small" style="margin-top:10px">Poruka se šalje iz tvojeg programa za e-poštu na maturirajgreske@gmail.com.</div>
     </form>
   </div>
 </div>
@@ -150,32 +150,32 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
   <a class="sb-item" data-code="h27" href="/skripte/hrv/h27"><span class="sb-dot"></span>H27 · Školski esej</a>
   <a class="sb-item" data-code="h28" href="/skripte/hrv/h28"><span class="sb-dot"></span>H28 · Sažetak</a>
 
-  <!-- ══ DODATNO — obvezatna djela (deep-dive za esej 2026 + čitanje) ══ -->
+  <!-- ══ DODATNO — obvezatna djela (deep-dive za esej 2027 + čitanje) ══ -->
   <div class="sb-era sb-era-d">// Dodatno · obvezatna djela</div>
   <div class="sb-d-meta">Deep-dive za esej (30 bod) + čitanje (20 bod)</div>
 
   <a class="sb-item sb-d" data-code="d01" href="/skripte/hrv"><span class="sb-dot"></span>D01 · Sofoklo · Antigona</a>
-  <a class="sb-item sb-d" data-code="d02" data-star="2026" href="/skripte/hrv"><span class="sb-dot"></span>D02 · Petrarca · izbor</a>
-  <a class="sb-item sb-d" data-code="d03" href="/skripte/hrv"><span class="sb-dot"></span>D03 · Shakespeare · Hamlet</a>
-  <a class="sb-item sb-d" data-code="d04" data-star="2026" href="/skripte/hrv"><span class="sb-dot"></span>D04 · Calderón · Život je san</a>
+  <a class="sb-item sb-d" data-code="d02" href="/skripte/hrv"><span class="sb-dot"></span>D02 · Petrarca · izbor</a>
+  <a class="sb-item sb-d" data-code="d03" data-star="2027" href="/skripte/hrv"><span class="sb-dot"></span>D03 · Shakespeare · Hamlet</a>
+  <a class="sb-item sb-d" data-code="d04" href="/skripte/hrv"><span class="sb-dot"></span>D04 · Calderón · Život je san</a>
   <a class="sb-item sb-d" data-code="d05" href="/skripte/hrv"><span class="sb-dot"></span>D05 · Molière · Škrtac</a>
-  <a class="sb-item sb-d" data-code="d06" data-star="2026" href="/skripte/hrv"><span class="sb-dot"></span>D06 · Goethe · Werther</a>
-  <a class="sb-item sb-d" data-code="d07" href="/skripte/hrv"><span class="sb-dot"></span>D07 · Dostojevski · Zločin i kazna</a>
+  <a class="sb-item sb-d" data-code="d06" href="/skripte/hrv"><span class="sb-dot"></span>D06 · Goethe · Werther</a>
+  <a class="sb-item sb-d" data-code="d07" data-star="2027" href="/skripte/hrv"><span class="sb-dot"></span>D07 · Dostojevski · Zločin i kazna</a>
   <a class="sb-item sb-d" data-code="d08" href="/skripte/hrv"><span class="sb-dot"></span>D08 · Kafka · Preobražaj</a>
-  <a class="sb-item sb-d" data-code="d09" href="/skripte/hrv"><span class="sb-dot"></span>D09 · Camus · Stranac</a>
+  <a class="sb-item sb-d" data-code="d09" data-star="2027" href="/skripte/hrv"><span class="sb-dot"></span>D09 · Camus · Stranac</a>
   <a class="sb-item sb-d" data-code="d10" href="/skripte/hrv"><span class="sb-dot"></span>D10 · Baudelaire · Cvjetovi zla</a>
-  <a class="sb-item sb-d" data-code="d11" href="/skripte/hrv"><span class="sb-dot"></span>D11 · Držić · Novela od Stanca</a>
+  <a class="sb-item sb-d" data-code="d11" data-star="2027" href="/skripte/hrv"><span class="sb-dot"></span>D11 · Držić · Novela od Stanca</a>
   <a class="sb-item sb-d active" data-code="d12" href="/skripte/hrv"><span class="sb-dot"></span>D12 · Marulić · Judita</a>
   <a class="sb-item sb-d" data-code="d13" href="/skripte/hrv"><span class="sb-dot"></span>D13 · Gundulić · Dubravka</a>
   <a class="sb-item sb-d" data-code="d14" href="/skripte/hrv"><span class="sb-dot"></span>D14 · Mažuranić · Smail-aga</a>
   <a class="sb-item sb-d" data-code="d15" href="/skripte/hrv"><span class="sb-dot"></span>D15 · Šenoa · Prijan Lovro</a>
-  <a class="sb-item sb-d" data-code="d16" data-star="2026" href="/skripte/hrv"><span class="sb-dot"></span>D16 · Novak · Posljednji Stipančići</a>
+  <a class="sb-item sb-d" data-code="d16" href="/skripte/hrv"><span class="sb-dot"></span>D16 · Novak · Posljednji Stipančići</a>
   <a class="sb-item sb-d" data-code="d17" href="/skripte/hrv"><span class="sb-dot"></span>D17 · Kranjčević · poezija</a>
-  <a class="sb-item sb-d" data-code="d18" href="/skripte/hrv"><span class="sb-dot"></span>D18 · Matoš · izbor</a>
+  <a class="sb-item sb-d" data-code="d18" data-star="2027" href="/skripte/hrv"><span class="sb-dot"></span>D18 · Matoš · izbor</a>
   <a class="sb-item sb-d" data-code="d19" href="/skripte/hrv"><span class="sb-dot"></span>D19 · Nazor · poezija</a>
-  <a class="sb-item sb-d" data-code="d20" href="/skripte/hrv"><span class="sb-dot"></span>D20 · Šimić · poezija</a>
-  <a class="sb-item sb-d" data-code="d21" data-star="2026" href="/skripte/hrv"><span class="sb-dot"></span>D21 · Krleža · Glembajevi</a>
-  <a class="sb-item sb-d" data-code="d22" data-star="2026" href="/skripte/hrv"><span class="sb-dot"></span>D22 · Marinković · Kiklop</a>
+  <a class="sb-item sb-d" data-code="d20" data-star="2027" href="/skripte/hrv"><span class="sb-dot"></span>D20 · Šimić · poezija</a>
+  <a class="sb-item sb-d" data-code="d21" href="/skripte/hrv"><span class="sb-dot"></span>D21 · Krleža · Glembajevi</a>
+  <a class="sb-item sb-d" data-code="d22" href="/skripte/hrv"><span class="sb-dot"></span>D22 · Marinković · Kiklop</a>
 
   <div class="sb-footer" id="sb-footer">
     <span id="sb-footer-pos">12 / 28</span> · <span id="sb-footer-title">marulić i hrv. renesansa</span>
@@ -200,7 +200,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
   <!-- COUNTDOWN + ACTIONS -->
   <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:20px">
     <div class="countdown" style="margin-bottom:0">
-      ⏳ Do ispita HRV: <strong id="cd-days">—</strong> dana &nbsp;<span style="font-size:9px;color:var(--t3)">(15. 6. 2026.)</span>
+      ⏳ Do ispita HRV: <strong id="cd-days">—</strong> dana &nbsp;<span style="font-size:9px;color:var(--t3)">(16. 6. 2027.)</span>
     </div>
     <button class="fcb" onclick="window.print()" style="font-size:10px" title="Print / PDF (Ctrl+P)">🖨 Print</button>
     <button class="fcb" onclick="navigator.share?navigator.share({title:'H12 · Marulić i Judita',url:window.location.href}):navigator.clipboard.writeText(window.location.href)" style="font-size:10px" title="Podijeli">📤 Dijeli</button>
@@ -221,7 +221,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
       <span class="hchip go">📜 Judita 1501.</span>
       <span class="hchip te">🕌 Turska opasnost</span>
       <span class="hchip pa">📖 Obvezatno čitanje</span>
-      <span class="hchip re">⚠ Nije esejsko 2026</span>
+      <span class="hchip re">⚠ Nije esejsko 2027</span>
     </div>
   </header>
 
@@ -631,7 +631,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
 
     <div class="box-int">
       <div class="box-int-lbl">📝 Što NCVVO može pitati iz H12 — konkretni primjeri</div>
-      <div class="box-int-txt">Judita je obvezatno djelo za čitanje (ishod B.3.2.), ali <strong>nije ispitno djelo 2025./2026.</strong> Može se pojaviti u dijelu <em>Čitanje književnoga teksta</em> (ulomak za analizu) ili <em>Teorija i povijest književnosti</em> (pitanja bez teksta).</div>
+      <div class="box-int-txt">Judita je navedena u cjelini <em>Teorija i povijest književnosti</em> (ishod B.3.2.), ali <strong>nije među 21 obvezatnim djelom za cjelovito čitanje ni među šest djela za esej 2027.</strong> Može se pojaviti u pitanjima bez teksta ili kao ulomak nepoznatoga djela.</div>
     </div>
 
     <div class="scene-list" style="margin-bottom:0">
@@ -689,7 +689,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
         </div>
         <div class="scene-body">
           <div class="scene-why">
-            <b>Judita NIJE ispitno djelo 2026.</b> Ali može biti <em>kontekstualni argument</em> u eseju o:<br><br>
+            <b>Judita NIJE obvezatno djelo za čitanje 2027.</b> Ali može biti <em>kontekstualni argument</em> u eseju o:<br><br>
             <b>Petrarci:</b> „Dok su hrv. petrarkisti preuzimali Petrarkin ljubavno-lirski repertoar, Marulić bira ep i domoljublje — pokazujući raznolikost hrv. humanizma."<br><br>
             <b>Calderónu:</b> „I Marulić (Judita) i Calderón (Život je san) grade kršćansko-humanistički svjetonazor: slobodna volja postoji, ali se ostvaruje uz Boga."<br><br>
             <b>Krleži:</b> „Gdje Marulić vidi vjeru kao pokretač otpora (Judita, 1501.), Krleža vidi vjeru kao fasadu moralne korupcije (Glembajevi, 1928.) — 400 godina razlika."<br><br>
@@ -833,7 +833,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
         <b>Marulić</b> (Split, 1450–1524) · kršćanski humanist · piše hrv. i latinskim ·
         <b>Judita</b> (1501./1521.) · ep · 6 pjevanja · dvanaesterac (6+6) · dvostruki dvostih ·
         predložak: Biblija · alegorija: Judita=HR, Holofern=Turci, Betulija=hrv. gradovi ·
-        povod: Krbavska bitka 1493. · posveta Balistriliću · <b>NIJE esejsko 2026</b> ·
+        povod: Krbavska bitka 1493. · posveta Balistriliću · <b>NIJE esejsko 2027</b> ·
         ali koristi za: esej o Petrarci (hrv. petrarkisti vs. Marulić), Calderónu (kršć. humanizam), Krleži (vjera 1501. vs. 1928.) ·
         tradicija hrv. epa: Judita → Osman (Gundulić, barok) → Smrt Smail-age (Mažuranić, romantizam).
       </div>
@@ -860,7 +860,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
     </div>
     <div class="sc">
       <div class="sc-name">🎓 Judita na državnoj maturi — praktična važnost</div>
-      <div class="sc-desc">Judita nije ispitno djelo 2026., ali se pojavljuje u: <b>(1)</b> pitanjima o teoriji i povijesti književnosti (žanr, stih, alegorija), <b>(2)</b> ulomcima za analizu u višestrukom izboru, <b>(3)</b> kao kontekstualni argument u esejima o Petrarci, Calderónu, Krleži. Poznavanje Judite direktno povećava ocjenu.</div>
+      <div class="sc-desc">Judita nije obvezatno djelo za čitanje 2027., ali se pojavljuje u: <b>(1)</b> pitanjima o teoriji i povijesti književnosti (žanr, stih, alegorija), <b>(2)</b> ulomcima za analizu u višestrukom izboru, <b>(3)</b> kao kontekstualni argument u eseju o djelu s popisa, npr. o Držićevoj Noveli od Stanca.</div>
     </div>
 
     <div class="box-key">
@@ -876,7 +876,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
       <div class="box-signal-lbl">🌍 EUROPSKA PARALELA — renesansa (→ H03)</div>
       <div class="box-signal-txt">
         Petrarca (1304.–1374.) je europski začetnik humanizma i renesanse; Marulić (1450.–1524.) je začetnik humanizma u Hrvatskoj — studirao je Petrarcu i pišući na latinskom i hrvatskome. Shakespeare piše Hamleta sto godina <em>nakon</em> Judite. Kronologija: <b>Petrarca → Marulić → Shakespeare</b> — Europa i Hrvatska se razvijaju u istom valu.<br><br>
-        <b>Za komparativni esej:</b> Petrarca (2026. obvezno) + Judita kao kontekstualni argument = bonus bodovi. Kontekst europske renesanse: <b>H03 · Renesansa</b>.
+        <b>Za komparativni esej:</b> Petrarca (2027. obvezno) + Judita kao kontekstualni argument = bonus bodovi. Kontekst europske renesanse: <b>H03 · Renesansa</b>.
       </div>
     </div>
 
@@ -1328,8 +1328,8 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
     <div class="box-warn" style="display:flex;gap:14px;align-items:flex-start">
       <div class="bw-ico">📋</div>
       <div class="bw-body">
-        <div class="bw-title">Judita nije ispitno djelo 2026.</div>
-        <div class="bw-txt">Judita <strong>nije na popisu esejskih djela</strong> za državnu maturu 2025./2026. <br><br><b>Esejska djela 2026. (21):</b> <em>Hrvatska:</em> Držić (Novela od Stanca), Gundulić (Dubravka), Kranjčević, Krleža (Glembajevi), Marinković (Kiklop), Matoš (novele), Mažuranić (Smrt Smail-age), Nazor, Novak (Posljednji Stipančići), Šenoa (Prijan Lovro), Šimić, Ujević. <em>Svjetska:</em> Baudelaire, Calderón (Život je san), Camus (Stranac), Dostojevski (Zločin i kazna), Goethe (Werther), Kafka (Preobražaj), Petrarca, Shakespeare (Hamlet), Sofoklo (Antigona).<br><br><strong>Judita se može koristiti kao kontekstualni argument</strong> u eseju o bilo kojem od ovih djela — bonus bodovi.</div>
+        <div class="bw-title">Judita nije obvezatno djelo za čitanje 2027.</div>
+        <div class="bw-txt">Judita <strong>nije na popisu esejskih djela</strong> za državnu maturu 2026./2027. <br><br><b>Esej 2027. (6):</b> Stranac, Zločin i kazna, Novela od Stanca, Matoševe novele (Camao, Cvijet sa raskršća, Kip domovine leta 188*), Hamlet i Šimićeva poezija.<br><br><b>Obvezatna djela za cjelovito čitanje (21):</b> <em>Hrvatska:</em> Držić (Novela od Stanca), Gundulić (Dubravka), Kranjčević, Krleža (Glembajevi), Marinković (Kiklop), Matoš (novele), Mažuranić (Smrt Smail-age), Nazor, Novak (Posljednji Stipančići), Šenoa (Prijan Lovro), Šimić, Ujević. <em>Svjetska:</em> Baudelaire, Calderón (Život je san), Camus (Stranac), Dostojevski (Zločin i kazna), Goethe (Werther), Kafka (Preobražaj), Petrarca, Shakespeare (Hamlet), Sofoklo (Antigona).<br><br><strong>Judita se može koristiti kao kontekstualni argument</strong> u eseju kad je usporedba smislena.</div>
         <div class="auth-links">
           <a href="https://www.ncvvo.hr" target="_blank" rel="noopener" class="auth-link">ncvvo.hr</a>
           <a href="/skripte/hrv" class="auth-link">D21 · Krleža →</a>
@@ -1545,9 +1545,9 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
           </div>
         </div>
         <div class="scene-card" onclick="togScene(this)">
-          <div class="scene-hdr"><div class="scene-num">4</div><div class="scene-ttl">Tvrditi da je Judita ispitno djelo 2026.</div><div class="scene-arr">▶</div></div>
+          <div class="scene-hdr"><div class="scene-num">4</div><div class="scene-ttl">Tvrditi da je Judita obvezatno djelo za čitanje 2027.</div><div class="scene-arr">▶</div></div>
           <div class="scene-body">
-            <div class="scene-why"><b>Greška:</b> Pisati esej o Juditi kao da je tema 2026. — nije!<br><br><b>Ispravno:</b> Esejska djela 2026. su 21 — 12 hrvatskih (Držić, Gundulić, Kranjčević, Krleža, Marinković, Matoš, Mažuranić, Nazor, Novak, Šenoa, Šimić, Ujević) i 9 svjetskih (Baudelaire, Calderón, Camus, Dostojevski, Goethe, Kafka, Petrarca, Shakespeare, Sofoklo). Judita se SAMO koristi kao kontekstualni argument u eseju o bilo kojem od njih.</div>
+            <div class="scene-why"><b>Greška:</b> Pisati esej o Juditi kao da je tema 2027. — nije!<br><br><b>Ispravno:</b> Djela za esej 2027. su: Stranac, Zločin i kazna, Novela od Stanca, Matoševe novele (Camao, Cvijet sa raskršća, Kip domovine leta 188*), Hamlet i Šimićeva poezija. Biraju se svake godine s popisa od 21 djela: 12 hrvatskih (Držić, Gundulić, Kranjčević, Krleža, Marinković, Matoš, Mažuranić, Nazor, Novak, Šenoa, Šimić, Ujević) i 9 svjetskih (Baudelaire, Calderón, Camus, Dostojevski, Goethe, Kafka, Petrarca, Shakespeare, Sofoklo). Judita se SAMO koristi kao kontekstualni argument kad je usporedba smislena.</div>
           </div>
         </div>
         <div class="scene-card" onclick="togScene(this)">
@@ -1954,7 +1954,7 @@ const BODY_HTML = `<div class="read-progress" aria-hidden="true"><div class="rea
   <!-- ══ MODULE FOOTER (v3.6) ══ -->
   <footer class="mod-foot" role="contentinfo">
     <div class="foot-line"><b>Maturiraj.hr</b> · Hrvatski · H12 Moderna — hrvatska književnost</div>
-    <div class="foot-line">Autorski sadržaj · Usklađeno s <a href="https://www.ncvvo.hr/ispitni-katalozi-za-drzavnu-maturu-2025-2026/" target="_blank" rel="noopener noreferrer">NCVVO</a> ispitnim katalogom · Ažurirano <time datetime="2026-04-18">travanj 2026.</time></div>
+    <div class="foot-line">Autorski sadržaj · Usklađeno s <a href="https://www.ncvvo.hr/ispitni-katalozi-za-drzavnu-maturu-2026-2027/" target="_blank" rel="noopener noreferrer">NCVVO</a> ispitnim katalogom · Ažurirano <time datetime="2026-12-26">prosinac 2026.</time></div>
     <div class="foot-line foot-feedback">
       <span class="foot-fb-q">Imaš prijedlog ili si uočio grešku?</span>
       <button type="button" class="foot-fb-btn" onclick="openFeedbackModal()">📝 Prijavi →</button>
@@ -2002,8 +2002,8 @@ body::after{content:'';position:fixed;inset:0;pointer-events:none;z-index:0}
 .sb-hamburger{display:none;position:fixed;top:6px;left:6px;z-index:300}
 .sb-overlay{display:none;position:fixed;inset:0;background:rgba(0,0,0,.75);z-index:150;backdrop-filter:blur(3px)}
 .sb-item.sb-d .sb-dot{background:var(--gold);opacity:.5}
-.sb-item[data-star="2026"]::after{content:'★ 2026';position:absolute;right:10px;font-family:var(--mono);font-size:8px;font-weight:700;letter-spacing:.5px;color:var(--gold);background:var(--dim-go);border:1px solid var(--bd-go);border-radius:3px;padding:2px 5px}
-.sb-item[data-star="2026"]{padding-right:58px;position:relative}
+.sb-item[data-star="2027"]::after{content:'★ 2027';position:absolute;right:10px;font-family:var(--mono);font-size:8px;font-weight:700;letter-spacing:.5px;color:var(--gold);background:var(--dim-go);border:1px solid var(--bd-go);border-radius:3px;padding:2px 5px}
+.sb-item[data-star="2027"]{padding-right:58px;position:relative}
 .content-wrap{max-width:860px;width:100%;margin:0 auto;padding:32px 44px 120px;animation:fadeUp .4s ease both;box-sizing:border-box}
 .hero{margin-bottom:28px;padding-bottom:20px;border-bottom:1px solid var(--bdm);position:relative}
 .hero::after{content:'';position:absolute;bottom:-1px;left:0;width:60px;height:2px;background:linear-gradient(90deg,var(--bronze),var(--gold));border-radius:1px}
@@ -2519,10 +2519,7 @@ ul li strong,ol li strong{color:var(--t1)}
 .cheat-col-wide{grid-column:1/-1}
 `;
 const STYLES_CSS = SHARED_LIT_CSS + '\n' + CHAPTER_CSS_DELTA;
-const SCRIPTS_JS = `/* ══ SUPABASE CONFIG ══ */
-var SUPABASE_URL = 'https://your-project.supabase.co';
-var SUPABASE_ANON_KEY = 'your-anon-key-here';
-
+const SCRIPTS_JS = `
 var CURRENT_CHAPTER = {
   subject: 'hrvatski',
   code: 'h12',
@@ -2596,84 +2593,7 @@ function closeFeedbackModal(){
 }
 
 function submitFeedback(ev){
-  ev.preventDefault();
-  var msgEl = document.getElementById('fb-message');
-  var emailEl = document.getElementById('fb-email');
-  var btn = document.getElementById('fb-submit');
-  var fbMsg = document.getElementById('fb-msg');
-  var typeEl = document.querySelector('input[name="fb-type"]:checked');
-
-  var message = (msgEl && msgEl.value || '').trim();
-  var email = (emailEl && emailEl.value || '').trim().toLowerCase();
-  var feedbackType = (typeEl && typeEl.value) || 'general';
-
-  if(message.length < 3){
-    if(fbMsg){fbMsg.className='modal-msg show error'; fbMsg.textContent='✗ Poruka mora imati barem 3 znaka.'}
-    return false;
-  }
-  if(message.length > 5000){
-    if(fbMsg){fbMsg.className='modal-msg show error'; fbMsg.textContent='✗ Poruka ne smije biti dulja od 5000 znakova.'}
-    return false;
-  }
-  if(email && !/^[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}$/i.test(email)){
-    if(fbMsg){fbMsg.className='modal-msg show error'; fbMsg.textContent='✗ E-mail adresa nije valjana.'}
-    return false;
-  }
-
-  btn.disabled = true;
-  btn.textContent = 'Šaljem...';
-  if(fbMsg) fbMsg.className = 'modal-msg';
-
-  var payload = {
-    p_message: message,
-    p_feedback_type: feedbackType,
-    p_email: email || null,
-    p_subject: CURRENT_CHAPTER.subject,
-    p_chapter_code: CURRENT_CHAPTER.code,
-    p_tab_index: (function(){ try{ return JSON.parse(localStorage.getItem('mt.hrv.h12.tab') || '0') }catch(e){return 0} })(),
-    p_url: window.location.href,
-    p_viewport_width: window.innerWidth,
-    p_viewport_height: window.innerHeight
-  };
-
-  if(SUPABASE_URL.indexOf('your-project') >= 0){
-    setTimeout(function(){
-      if(fbMsg){fbMsg.className='modal-msg show success'; fbMsg.textContent='✓ Hvala! Poruka primljena.'}
-      var form = document.getElementById('fb-form');
-      if(form) form.style.display = 'none';
-      if(typeof track === 'function') track('feedback_submit', {type: feedbackType, offline: true}, 'engagement');
-      setTimeout(closeFeedbackModal, 2400);
-    }, 600);
-    return false;
-  }
-
-  fetch(SUPABASE_URL + '/rest/v1/rpc/submit_feedback', {
-    method: 'POST',
-    headers: {
-      'apikey': SUPABASE_ANON_KEY,
-      'Authorization': 'Bearer ' + SUPABASE_ANON_KEY,
-      'Content-Type': 'application/json'
-    },
-    body: JSON.stringify(payload)
-  }).then(function(r){ return r.json() }).then(function(res){
-    if(res && res.success){
-      if(fbMsg){fbMsg.className='modal-msg show success'; fbMsg.textContent='✓ '+(res.message || 'Hvala! Primili smo tvoju poruku.')}
-      var form = document.getElementById('fb-form');
-      if(form) form.style.display = 'none';
-      if(typeof track === 'function') track('feedback_submit', {type: feedbackType, has_email: !!email}, 'engagement');
-      setTimeout(closeFeedbackModal, 2400);
-    } else {
-      if(fbMsg){fbMsg.className='modal-msg show error'; fbMsg.textContent='✗ '+((res && res.message) || 'Nešto je pošlo krivo. Pokušaj ponovo ili pošalji e-mail direktno.')}
-      btn.disabled = false;
-      btn.textContent = 'Pošalji →';
-    }
-  }).catch(function(){
-    if(fbMsg){fbMsg.className='modal-msg show error'; fbMsg.textContent='✗ Greška u mreži. Pošalji e-mail na maturirajgreske@gmail.com'}
-    btn.disabled = false;
-    btn.textContent = 'Pošalji →';
-  });
-
-  return false;
+  return window.__mtSubmitFeedback(ev);
 }
 const CITATI=[
   {t:'„Ki hoće slišati čudesa Božja starim / neka posluša Judite kriposti harim"',s:'Judita, I. pjev. — invokacija',tags:['stih','domoljublje'],kat:'stih'},
@@ -2761,7 +2681,7 @@ const KVIZ_Q=[
   {q:'Što se događa u IV. pjevanju Judite?',o:['Judita se moli','Betulija se predaje Turcima','Holofern organizira gozbu, opija se; Judita mu odsjeca glavu','Judita se vraća u Betuliju'],t:2,e:'IV. pjevanje je kulminacija: Holofernova gozba, Judita pleše, Holofern se opija i zaspi, Judita odsjeca mu glavu u dva udarca.'},
   {q:'Što petrarkizam nije karakteristika Marulićevog pisanja?',o:['Alegorija','Domoljublje','Ljubavna tematika u stihu','Kršćanski humanizam'],t:2,e:'Marulić NE piše ljubavnu liriku (petrarkizam). Svi ostali elementi (alegorija, domoljublje, kršćanski humanizam) prisutni su u Juditi.'},
   {q:'Što znači "dvostih" (distih)?',o:['Stih od dva sloga','Strofa od dva stiha koja se rimuju','Ep od dva pjevanja','Dvije vrste stiha u jednom djelu'],t:1,e:'Dvostih = par stihova koji se rimuju (AA). Marulić organizira dvanaesterce u rimovane dvostihove — to je osnovna strofa Judite.'},
-  {q:'Zašto Judita nije na popisu esejskih djela 2025./2026.?',o:['Jer je previše kratka','Jer nije na listi esejskih djela za tu godinu (ali jest obvezatno štivo)','Jer nije hrvatska književnost','Jer je tiskana prekasno'],t:1,e:'Judita je obvezatno štivo za čitanje (Teorija i povijest književnosti), ali nije na popisu 6 esejskih djela za 2025./2026. Može se koristiti kao kontekst u eseju o Petrarci i drugima.'},
+  {q:'Kakav je status Judite na maturi 2026./2027.?',o:['Obvezatno je djelo za esej','Nije među djelima za esej, ali se može pojaviti u teoriji i povijesti književnosti','Uopće se ne spominje u katalogu','Obvezatna je samo kao sažetak'],t:1,e:'Katalog navodi Juditu u cjelini Teorija i povijest književnosti. Nije među šest djela za esej 2026./2027., ali može poslužiti kao kontekst.'},
 ];
 
 const DIAG0_Q=[
@@ -2831,14 +2751,14 @@ function closeSb(){
    COUNTDOWN
 ═══════════════════════════════════ */
 (function(){
-  // Datum ispita Hrv. jezik — ljetni rok 2025./2026.
-  // Dan 1 (test + sažetak): 15. lipnja 2026.
-  // Dan 2 (esej):           16. lipnja 2026.
-  // Izvor: NCVVO kalendar 2025./2026.
+  // Datum ispita Hrv. jezik — ljetni rok 2026./2027.
+  // Dan 1 (test + sažetak): 16. lipnja 2027.
+  // Dan 2 (esej): 17. lipnja 2027.
+  // Izvor: NCVVO kalendar 2026./2027.
   const now=new Date();
   const todayLocal=new Date(now.getFullYear(),now.getMonth(),now.getDate());
-  const dan1=new Date(2026,5,15); // 15. lipnja 2026. — lokalno (month je 0-indexed!)
-  const dan2=new Date(2026,5,16); // 16. lipnja 2026.
+  const dan1=new Date((window.__MT_MATURA||{}).dan1||'2027-06-16T09:00:00+02:00'); // 16. lipnja 2027., 9.00
+  const dan2=new Date((window.__MT_MATURA||{}).dan2||'2027-06-17T09:00:00+02:00'); // 17. lipnja 2027., 9.00
   const target=todayLocal<=dan1?dan1:dan2; // Prikaži dan 1, pa dan 2
   const diff=Math.round((target-todayLocal)/(1000*60*60*24));
   const el=document.getElementById('cd-days');
@@ -3618,7 +3538,7 @@ const CL_ITEMS = [
   'Zaključak ne uvodi novo — sažima ono što je rečeno.',
   'Minimalno 440 riječi (brojiš brzo: ~5 rečenica/odlomak × 4 odlomka = ~440).',
   'Nema gramatičkih grešaka u konjugaciji i deklinaciji.',
-  'Provjeri: je li Judita ispitno djelo? (NIJE 2026 — koristi samo kao kontekst).',
+  'Provjeri: je li Judita ispitno djelo? (NIJE 2027. — koristi samo kao kontekst).',
   'Čitljiv rukopis — ako ne, napiši tiskano ali čitko.',
 ];
 let clDone = {};
@@ -3803,7 +3723,7 @@ const CIT_DATA2 = [
    text:'Marulić ne izmišlja priču Judite — preuzima je iz Biblije. Ali dodaje alegoriju, digresije i apel — to je originalnost.',
    meta:'— Interpretacija · kreativnost u adaptaciji'},
   {cat:'kontekst',
-   text:'Judita NIJE ispitno djelo 2026. — ali jedna rečenica o Marulićevu odbijanju petrarkizma podiže esej o Petrarci za ocjenu.',
+   text:'Judita NIJE obvezatno djelo za čitanje 2027. — ali jedna rečenica o Marulićevu odbijanju petrarkizma može poslužiti kao kontekst kad se piše o petrarkizmu.',
    meta:'— Taktička napomena · H12 kao kontekst'},
   {cat:'domoljublje',
    text:'Marulić je prvi autor koji književno definira hrvatski identitet — Judita gradi mit prije nego što Hrvatska postaje nacija.',
@@ -4339,17 +4259,6 @@ function toggleSidebar(){var s=document.getElementById('sidebar'),o=document.get
   }
 
   /**
-   * Toggle tier (free → standard → pro → free)
-   * Koristi se u dev mode-u.
-   */
-  function toggleTier() {
-    const current = getTier();
-    const next = current === 'free' ? 'standard' : (current === 'standard' ? 'pro' : 'free');
-    setTier(next);
-    return next;
-  }
-
-  /**
    * Provjerava ima li korisnik feature.
    * @param {string} feature - npr 'ai_feedback', 'all_simulators'
    * @returns {boolean}
@@ -4564,10 +4473,6 @@ function toggleSidebar(){var s=document.getElementById('sidebar'),o=document.get
         
         <div class="mt-paywall-footer">
           <a href="/pretplata" class="mt-paywall-link">Vidi sve tier opcije →</a>
-          <span class="mt-paywall-divider">·</span>
-          <button type="button" class="mt-paywall-link mt-paywall-link-btn" onclick="MT.Tier.toggleTierDevMode()">
-            🧪 Dev: Toggle tier (trenutno: \${getTier().toUpperCase()})
-          </button>
         </div>
       </div>
     \`;
@@ -4587,24 +4492,8 @@ function toggleSidebar(){var s=document.getElementById('sidebar'),o=document.get
     }
   }
 
-  function subscribe(tier) {
-    // 🚨 PRODUCTION TODO: Stripe Checkout integration
-    // Plan: Stripe Checkout Session → success_url: /pretplata/success?tier=X
-    // Backend writes to Supabase user_subscriptions, then redirects back
-    
-    // For now: mock behavior — set tier, close paywall, reload
-    if (confirm(\`🚧 Pretplata u izradi (Stripe checkout uskoro).\\n\\nMock: Postaviti tier na \${tier === 'pro' ? 'Pro 19,99€' : 'Standard 9,99€'}/mj?\\n\\nKliknite OK za mock pretplatu.\`)) {
-      setTier(tier);
-      closePaywall();
-      location.reload();
-    }
-  }
-
-  function toggleTierDevMode() {
-    const next = toggleTier();
-    alert(\`🧪 Dev mode — tier postavljen na: \${next.toUpperCase()}\`);
-    closePaywall();
-    location.reload();
+  function subscribe() {
+    window.location.href = '/pretplata';
   }
 
   // ════════════════════════════════════════════════
@@ -4654,7 +4543,6 @@ function toggleSidebar(){var s=document.getElementById('sidebar'),o=document.get
     // Core
     getTier,
     setTier,
-    toggleTier,
     getTierConfig,
     
     // Features
@@ -4671,7 +4559,6 @@ function toggleSidebar(){var s=document.getElementById('sidebar'),o=document.get
     showPaywall,
     closePaywall,
     subscribe,
-    toggleTierDevMode,
     
     // UI
     injectSidebarBadge,

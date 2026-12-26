@@ -1,4 +1,4 @@
-.tema { background: var(--uzorak, none), var(--bg); color: var(--text); font-family: var(--fb); min-height: 100vh; }
+.tema { background: var(--uzorak, none), var(--bg); color: var(--text); font-family: var(--fb); min-height: 100vh; box-shadow: 0 0 0 100vmax var(--bg); clip-path: inset(0 -100vmax); }
 .lekcija { --rub: rgba(255,255,255,.1); max-width: 1080px; margin: 0 auto; padding: 28px 20px 96px; font-size: 17px; line-height: 1.65; color: var(--text); }
 .lekcija [hidden] { display: none; }
 .lekcija strong { font-weight: 700; color: var(--jako, #fff); }
@@ -15,13 +15,13 @@
 .znak img { width: 100%; display: block; }
 .natrag { background: none; border: 0; min-height: 44px; padding: 0; color: var(--muted) !important; font-size: 15px !important; }
 .oznaka { color: var(--a); font-weight: 600; font-size: 15px; }
-.uvod { max-width: 62ch; color: #c3d0e6; }
+.uvod { max-width: 62ch; color: color-mix(in srgb, var(--text) 86%, var(--bg)); }
 .izvor { display: inline-block; margin-top: 12px; color: var(--a); font-size: 15px; text-underline-offset: 3px; }
 .napredak { display: flex; align-items: center; gap: 12px; max-width: 360px; margin-top: 18px; font-size: 14px; color: var(--muted); }
 .traka { flex: 1; height: 8px; border-radius: 8px; background: rgba(255,255,255,.1); overflow: hidden; }
 .traka i { display: block; height: 100%; background: var(--a); border-radius: 8px; transition: width .3s; }
 
-.tabovi { scroll-margin-top: 58px; display: flex; gap: 4px; overflow-x: auto; scrollbar-width: none; background: var(--bg); border-bottom: 1px solid var(--rub); margin-bottom: 28px; }
+.tabovi { scroll-margin-top: 58px; display: flex; gap: 4px; overflow-x: auto; scrollbar-width: none; border-bottom: 1px solid var(--rub); margin-bottom: 28px; }
 .tabovi button { flex: none; min-height: 48px; padding: 0 16px; background: none; border: 0; border-bottom: 3px solid transparent; color: var(--muted); font-size: 16px; }
 .tabovi button[aria-selected="true"] { color: var(--jako, #fff); border-color: var(--a); font-weight: 600; }
 .tabovi small { margin-left: 6px; opacity: .75; }
@@ -72,7 +72,7 @@
 .izraz { font-size: clamp(19px, 5vw, 25px); font-weight: 600; color: var(--jako, #fff); overflow-x: auto; }
 .formula dl > div { display: flex; gap: 12px; }
 .formula dt { min-width: 44px; font-weight: 700; color: var(--a); }
-.uvjet { color: #c3d0e6; font-size: 15.5px; }
+.uvjet { color: color-mix(in srgb, var(--text) 86%, var(--bg)); font-size: 15.5px; }
 .popis { display: grid; gap: 7px; }
 .popis > div { display: grid; grid-template-columns: 130px minmax(0, 1fr); gap: 12px; }
 .popis dt { color: var(--muted); }
@@ -182,6 +182,7 @@
   .lekcija { padding: 14px 16px 80px; }
   .naslovnica { grid-template-columns: 1fr; gap: 0; position: relative; }
   .znak { position: absolute; right: 0; top: 0; width: 84px; }
+  .naslovnica:has(.znak) h1 { padding-right: 96px; overflow-wrap: break-word; }
   .tabovi { margin-inline: -16px; padding-inline: 8px; }
   .tabovi button { padding: 0 12px; }
   .slika { padding: 12px; }

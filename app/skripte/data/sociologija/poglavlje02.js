@@ -284,7 +284,6 @@ body::after{content:'';position:fixed;inset:0;background:radial-gradient(ellipse
     <div class="hero-meta">
       <span class="hchip am">⏱ 25 min</span>
       
-      <span class="hchip vi">📊 ~5 bodova</span>
     </div>
     <div class="hero-progress-row">
       <div class="hero-ring" id="hero-ring">
@@ -368,7 +367,7 @@ body::after{content:'';position:fixed;inset:0;background:radial-gradient(ellipse
       <div class="box-int-txt"><strong>Mjerenje</strong> = proces određivanja vrijednosti varijable u nekom posebnom slučaju.<br><br><em>Pouzdanost</em> = mjerni instrument mjeri <strong>uvijek na isti način</strong> (konzistentnost). Primjer: vaga koja uvijek pokazuje istu težinu za isti predmet.<br><br><em>Valjanost</em> = mjerni instrument mjeri <strong>točno ono što smo htjeli izmjeriti</strong>. Primjer: IQ test koji zapravo mjeri inteligenciju, a ne samo sposobnost rješavanja testova.<br><br><strong>Operacionalizacija</strong> = proces pretvaranja apstraktnog koncepta u mjerljivu varijablu. Primjer: koncept „siromaštvo" → operacionaliziramo kao „mjesečni prihod ispod 3500 kn".<br><br><strong>Korelacija</strong> = odnos između varijabli koji se pravilno pojavljuje. ALI: <em>korelacija ≠ uzročnost!</em> Primjer: porast prodaje sladoleda korelira s porastom utapanja — ali sladoled ne uzrokuje utapanja (oboje uzrokuje ljeto).</div>
     </div>
 
-    <div class="box-warn"><div class="bw-ico">⚠️</div><div class="bw-body"><div class="bw-title">Top 3 greške na maturi — metode</div><div class="bw-txt">1. Zamjena <strong>pouzdanosti</strong> (= konzistentno, uvijek isto) i <strong>valjanosti</strong> (= mjeri pravu stvar). 2. Miješanje <strong>korelacije</strong> i <strong>uzročnosti</strong> — samo zato što se dva fenomena pojavljuju zajedno ne znači da jedno uzrokuje drugo. 3. Ne prepoznati <strong>promatranje sa sudjelovanjem</strong> po ključnoj riječi „participira".</div></div></div>
+    <div class="box-warn"><div class="bw-ico">⚠️</div><div class="bw-body"><div class="bw-title">Tri moguće greške — metode</div><div class="bw-txt">1. Zamjena <strong>pouzdanosti</strong> (= konzistentno, uvijek isto) i <strong>valjanosti</strong> (= mjeri pravu stvar). 2. Miješanje <strong>korelacije</strong> i <strong>uzročnosti</strong> — samo zato što se dva fenomena pojavljuju zajedno ne znači da jedno uzrokuje drugo. 3. Ne prepoznati <strong>promatranje sa sudjelovanjem</strong> po ključnoj riječi „participira".</div></div></div>
 
     <div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">04 · Metode istraživanja — usporedba</div><span class="read-time">⏱ 4 min</span><div class="sec-line"></div></div>
 
@@ -415,7 +414,7 @@ body::after{content:'';position:fixed;inset:0;background:radial-gradient(ellipse
       </svg>
     </div>
 
-    <div class="prose">Sociolog bira metodu ovisno o istraživačkom pitanju. Moraš znati prepoznati metodu <strong>po opisu situacije</strong> — to dolazi na svakom roku.</div>
+    <div class="prose">Sociolog bira metodu ovisno o istraživačkom pitanju. Moraš znati prepoznati metodu <strong>po opisu situacije</strong>.</div>
 
     <!-- COMPARE TABLE: 5 methods -->
     <div style="overflow-x:auto;margin:14px 0" class="scroll-hint">
@@ -672,7 +671,7 @@ body::after{content:'';position:fixed;inset:0;background:radial-gradient(ellipse
   <!-- TAB 1 · PERSPEKTIVE -->
   <div class="layer" id="l1">
 <div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">01 · Kako 3 perspektive gledaju metode istraživanja</div><div class="sec-line"></div></div>
-    <div class="prose">Svaka od 3 perspektiva preferira <strong>drugačije metode</strong> istraživanja. Ovo se često pita na maturi kao "koja metoda odgovara kojoj paradigmi".</div>
+    <div class="prose">Svaka od 3 perspektiva preferira <strong>drugačije metode</strong> istraživanja. Pitanje može glasiti "koja metoda odgovara kojoj paradigmi".</div>
 
     <div class="box-key"><div class="box-key-lbl">⚙️ Funkcionalizam</div><div class="box-key-body"><p><strong>Kako gledaju</strong> · Kvantitativne metode · ankete · statistika · pozitivizam · "društvene činjenice"</p><p><strong>Ključni autori</strong> · <em>Durkheim (statistika samoubojstava), Parsons</em></p></div></div>
 <div class="box-key"><div class="box-key-lbl">⚡ Konfliktna</div><div class="box-key-body"><p><strong>Kako gledaju</strong> · Kvantitativne + kvalitativne · kritička analiza · ideološka demaskacija</p><p><strong>Ključni autori</strong> · <em>Marx, Willis ("Learning to Labour")</em></p></div></div>
@@ -937,7 +936,7 @@ function matchReset(){matchInit();}
 
 /* ══ QUIZ ══ */
 var ALL_Q=[
-  {id:'q1',meta:'Metode · Promatranje',text:'Koju metodu primjenjuje sociolog koji participira u svim aktivnostima i načinu života beskućnika?',opts:[{t:'Anketu',ok:false},{t:'Analizu sadržaja',ok:false},{t:'Promatranje sa sudjelovanjem',ok:true},{t:'Sekundarnu analizu',ok:false}],c:'✓ Ključna riječ „participira" = sudjeluje → promatranje sa sudjelovanjem. Goffman je tako istraživao mentalne bolnice (knjiga Asylums). Na maturi: kad god vidiš „participira" → ovaj odgovor.',w:'✗ Promatranje sa sudjelovanjem. „Participira" je ključna riječ koja se ponavlja na gotovo svakom roku.'},
+  {id:'q1',meta:'Metode · Promatranje',text:'Koju metodu primjenjuje sociolog koji participira u svim aktivnostima i načinu života beskućnika?',opts:[{t:'Anketu',ok:false},{t:'Analizu sadržaja',ok:false},{t:'Promatranje sa sudjelovanjem',ok:true},{t:'Sekundarnu analizu',ok:false}],c:'✓ Ključna riječ „participira" = sudjeluje → promatranje sa sudjelovanjem. Goffman je tako istraživao mentalne bolnice (knjiga Asylums). Na maturi: kad god vidiš „participira" → ovaj odgovor.',w:'✗ Promatranje sa sudjelovanjem. „Participira" je ključna riječ.'},
   {id:'q2',meta:'Metode · Anketa',text:'Kojom se metodom u kratkom vremenu istražuju glasačke preferencije birača?',opts:[{t:'Anketom',ok:true},{t:'Eksperimentom',ok:false},{t:'Promatranjem sa sudjelovanjem',ok:false},{t:'Analizom dokumenata',ok:false}],c:'✓ Anketa — brzo, veliki uzorak, standardizirani upitnik. Idealna za kvantitativno ispitivanje stavova velike populacije u kratkom roku.',w:'✗ Anketa. Ključne riječi: „u kratkom vremenu" + „glasačke preferencije" + „predviđanje" = anketa.'},
   {id:'q3',meta:'Mjerenje · Pouzdanost',text:'Pouzdanost mjernog instrumenta znači da:',opts:[{t:'Mjeri točno ono što želimo',ok:false},{t:'Uvijek mjeri na isti način',ok:true},{t:'Ima veliki uzorak',ok:false},{t:'Koristi kontrolnu grupu',ok:false}],c:'✓ Pouzdanost = konzistentnost. Vaga uvijek pokazuje istu težinu. Instrument koji danas kaže 5 kg, a sutra 7 kg za isti predmet — NIJE pouzdan.',w:'✗ Pouzdanost = uvijek isto (konzistentnost). Valjanost = mjeri pravu stvar (točnost). Ne zamjenjuj ih!'},
   {id:'q4',meta:'Mjerenje · Valjanost',text:'Valjanost mjernog instrumenta znači da:',opts:[{t:'Uvijek daje iste rezultate',ok:false},{t:'Mjeri točno ono što smo htjeli izmjeriti',ok:true},{t:'Koristimo eksperiment',ok:false},{t:'Imamo velik uzorak',ok:false}],c:'✓ Valjanost = točnost. IQ test koji zapravo mjeri inteligenciju, a ne samo sposobnost rješavanja specifičnog tipa zadataka. Može biti pouzdano ali nevaljano — vaga koja konzistentno pokazuje krivu težinu.',w:'✗ Valjanost = mjeri pravu stvar. Pouzdanost = konzistentno. Mnogi učenici ovo zamjenjuju na maturi.'},

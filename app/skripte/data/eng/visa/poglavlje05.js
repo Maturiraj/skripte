@@ -425,6 +425,7 @@ export default function EngP05Conditionals({ onBack, onNext, onPrev, onDiscere, 
   const goCheckout = () => {
     window.location.assign('/pro');
   };
+  const openDiscere = () => window.location.assign('/discere');
 
   const toggleReveal = (id) => setRevealOpen(p => ({...p, [id]: !p[id]}));
 
@@ -1105,7 +1106,7 @@ export default function EngP05Conditionals({ onBack, onNext, onPrev, onDiscere, 
               <div className="discere-hd"><div className="discere-hd-icon">🎯</div><div className="discere-hd-text">Discere — vježbaj conditionals</div></div>
               <div className="discere-body">
                 <div className="discere-desc">Filter: <b>conditionals</b> → 8–10 zadataka. Griješiš na Second vs Third? Vrati se na decision tree i ponovi sekciju.</div>
-                <button type="button" className="discere-btn" onClick={goCheckout}>Usporedi planove →</button>
+                <button type="button" className="discere-btn" onClick={openDiscere}>Pokreni simulator →</button>
               </div>
             </div>
             <div className="nav-row">
@@ -1236,8 +1237,8 @@ export default function EngP05Conditionals({ onBack, onNext, onPrev, onDiscere, 
             <div className="discere-box" style={{marginTop:32}}>
               <div className="discere-hd"><div className="discere-hd-icon">🚀</div><div className="discere-hd-text">Spreman si za pravu vježbu</div></div>
               <div className="discere-body">
-                <div className="discere-desc">Završio si Poglavlje 5. Usporedi planove → filter <b>conditionals</b> → 10 zadataka. Poglavlje 6 pokriva: <b>Passive Voice i Reported Speech</b>.</div>
-                <button type="button" className="discere-btn" onClick={goCheckout}>Usporedi planove →</button>
+                <div className="discere-desc">Završio si Poglavlje 5. Otvori Discere → filter <b>conditionals</b> → 10 zadataka. Poglavlje 6 pokriva: <b>Passive Voice i Reported Speech</b>.</div>
+                <button type="button" className="discere-btn" onClick={openDiscere}>Pokreni simulator →</button>
               </div>
             </div>
 
@@ -1270,7 +1271,7 @@ export default function EngP05Conditionals({ onBack, onNext, onPrev, onDiscere, 
                   <div className="pg-disc-sub">Pravi ispit uvjeti — tajmer, bodovi, feedback. Provjeri se na 40+ stvarnih ENJ ispita.</div>
                 </div>
               </div>
-              <button type="button" className="pg-disc-cta" onClick={goCheckout}>Usporedi planove →</button>
+              <button type="button" className="pg-disc-cta" onClick={openDiscere}>Pokreni simulator →</button>
             </div>
 
             <div className="nav-row">

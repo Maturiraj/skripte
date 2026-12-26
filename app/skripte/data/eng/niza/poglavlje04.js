@@ -1319,7 +1319,7 @@ const CH04_BODY = `<div class="shell">
         <div class="cta-title">Vježbaj sa stvarnim zadacima mature</div>
         <div class="cta-sub">Svi NCVVO zadaci 2010.–2026. uz detaljna objašnjenja.</div>
       </div>
-      <button class="cta-btn" onclick="window.parent.postMessage({type:'maturiraj:navigateUrl',url:'/pro'},'*')">Usporedi planove &#8594;</button>
+      <button class="cta-btn" onclick="window.parent.postMessage({type:'maturiraj:navigateUrl',url:'/discere'},'*')">Pokreni simulator &#8594;</button>
     </div>
 
     <!-- MATURA KEY POINTS -->
@@ -1434,7 +1434,7 @@ const CH04_BODY = `<div class="shell">
     <div class="pg-disc-stat"><span class="pg-disc-stat-n">2010</span><span class="pg-disc-stat-l">–2026 NCVVO</span></div>
     <div class="pg-disc-stat"><span class="pg-disc-stat-n">Besplatno</span><span class="pg-disc-stat-l">uz račun</span></div>
   </div>
-  <button class="pg-disc-cta" onclick="window.parent.postMessage({type:'maturiraj:navigateUrl',url:'/pro'},'*')">Usporedi planove &#8594;</button>
+  <button class="pg-disc-cta" onclick="window.parent.postMessage({type:'maturiraj:navigateUrl',url:'/discere'},'*')">Pokreni simulator &#8594;</button>
 </div>
 
 <div class="nav-row">

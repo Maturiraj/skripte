@@ -1,10 +1,23 @@
+/**
+ * Chapter list page: /skripte/hrv
+ * Premium književni dizajn + Desktop conversion sidebar.
+ *
+ * Layer 1: A/B test Pro card (50/50 split, sticky)
+ * Layer 2: Exit-intent modal (1× po sesiji, smart timing)
+ * Layer 3: Tier personalizacija (Free / Standard / Pro)
+ *
+ * Mobile (<1100px): single column, sidebar sakriven
+ * Desktop (≥1100px): 2-column s sticky sidebar
+ */
 'use client';
 
-import { useState, useEffect } from 'react';
+import { useState, useEffect, useRef } from 'react';
 import Link from 'next/link';
 import { katalogUrl, prviIspit, izborEseja, lektira, simulatorUrl } from '../data/hrv-components/hrvKatalog';
 import { esejDjela2027 } from '../data/hrv-components/esejDjela2027';
 import { useRouter } from 'next/navigation';
+import { useAuth } from '@/lib/hooks/useAuth';
+import { skriptaPlan } from '@/app/skripte/data/hrv-components/racun';
 import { CHAPTER_LIST } from '@/app/skripte/data/hrv-components/chapters';
 
 const GROUPS = [
@@ -107,13 +120,362 @@ function calcDaysToMatura() {
 // ════════════════════════════════════════════════════
 // EXIT INTENT MODAL
 // ════════════════════════════════════════════════════
+function ExitIntentModal({ open, onClose, tier }) {
+  const [step, setStep] = useState('q'); // 'q' | 'price' | 'unsure' | 'help'
+  const [email, setEmail] = useState('');
+  const [submitted, setSubmitted] = useState(false);
+
+  useEffect(() => {
+    if (!open) return;
+    const onKey = (e) => { if (e.key === 'Escape') onClose(); };
+    document.addEventListener('keydown', onKey);
+    document.body.style.overflow = 'hidden';
+    return () => {
+      document.removeEventListener('keydown', onKey);
+      document.body.style.overflow = '';
+    };
+  }, [open, onClose]);
+
+  if (!open) return null;
+
+  const handleEmailSubmit = (e) => {
+    e.preventDefault();
+    if (!email.match(/^[^\s@]+@[^\s@]+\.[^\s@]+$/)) return;
+    setSubmitted(true);
+    try { localStorage.setItem('mt.hrv.lead', email); } catch (e) {}
+    setTimeout(onClose, 1800);
+  };
+
+  return (
+    <div
+      onClick={onClose}
+      style={{
+        position: 'fixed', inset: 0, zIndex: 9999,
+        background: 'rgba(15,6,5,.85)',
+        backdropFilter: 'blur(12px)',
+        display: 'flex', alignItems: 'center', justifyContent: 'center',
+        padding: 24, animation: 'modal-fade .35s ease both',
+      }}
+    >
+      <div
+        onClick={(e) => e.stopPropagation()}
+        style={{
+          background: 'var(--card)',
+          border: '1px solid var(--bdl)',
+          borderRadius: 18,
+          padding: '36px 36px 32px',
+          maxWidth: 460, width: '100%',
+          position: 'relative', overflow: 'hidden',
+          boxShadow: '0 30px 80px rgba(0,0,0,.6), 0 0 0 1px rgba(232,201,122,.1)',
+          animation: 'modal-pop .45s cubic-bezier(.16,1,.3,1) both',
+        }}
+      >
+        {/* top ribbon */}
+        <div style={{
+          position: 'absolute', top: 0, left: 0, right: 0, height: 2,
+          background: 'linear-gradient(90deg, transparent, var(--bronze), var(--gold), var(--bronze), transparent)',
+          backgroundSize: '200% 100%',
+          animation: 'ribbon-shimmer 4s linear infinite',
+        }} />
+
+        {/* close */}
+        <button
+          onClick={onClose}
+          aria-label="Zatvori"
+          style={{
+            position: 'absolute', top: 14, right: 14,
+            width: 32, height: 32, borderRadius: 8,
+            background: 'transparent', border: '1px solid var(--bd)',
+            color: 'var(--t3)', cursor: 'pointer', fontSize: 14,
+            display: 'flex', alignItems: 'center', justifyContent: 'center',
+            transition: 'background .2s, border-color .2s, color .2s',
+          }}
+          onMouseEnter={(e) => {
+            e.currentTarget.style.background = 'var(--hov)';
+            e.currentTarget.style.borderColor = 'var(--bdl)';
+            e.currentTarget.style.color = 'var(--t1)';
+          }}
+          onMouseLeave={(e) => {
+            e.currentTarget.style.background = 'transparent';
+            e.currentTarget.style.borderColor = 'var(--bd)';
+            e.currentTarget.style.color = 'var(--t3)';
+          }}
+        >✕</button>
+
+        {step === 'q' && (
+          <>
+            <div style={{
+              fontFamily: 'var(--mono)', fontSize: 9, fontWeight: 700,
+              color: 'var(--bronze)', letterSpacing: 3, textTransform: 'uppercase',
+              marginBottom: 12,
+            }}>✦ Stani trenutak</div>
+            <h2 style={{
+              fontFamily: 'var(--display)', fontSize: 26, fontWeight: 700,
+              color: 'var(--t1)', margin: 0, marginBottom: 10, lineHeight: 1.2,
+              letterSpacing: '.3px',
+            }}>Prije nego odeš…</h2>
+            <p style={{
+              fontFamily: 'var(--serif)', fontSize: 15, fontStyle: 'italic',
+              color: 'var(--t2)', margin: 0, marginBottom: 22, lineHeight: 1.6,
+            }}>
+              Što te zaustavlja da {tier === 'free' ? 'isprobaš Pro' : tier === 'standard' ? 'napraviš upgrade' : 'nastaviš'}?
+            </p>
+
+            <div style={{ display: 'flex', flexDirection: 'column', gap: 8 }}>
+              <button
+                onClick={() => setStep('price')}
+                style={{
+                  textAlign: 'left', padding: '14px 16px',
+                  background: 'var(--sur)', border: '1px solid var(--bd)',
+                  borderRadius: 10, color: 'var(--t1)', cursor: 'pointer',
+                  fontFamily: 'var(--font)', fontSize: 14,
+                  display: 'flex', alignItems: 'center', justifyContent: 'space-between',
+                  transition: 'background .2s, border-color .2s',
+                }}
+                onMouseEnter={(e) => {
+                  e.currentTarget.style.background = 'var(--hov)';
+                  e.currentTarget.style.borderColor = 'var(--bdm)';
+                }}
+                onMouseLeave={(e) => {
+                  e.currentTarget.style.background = 'var(--sur)';
+                  e.currentTarget.style.borderColor = 'var(--bd)';
+                }}
+              >
+                <span>💰 Skupo mi je</span>
+                <span style={{ color: 'var(--t3)', fontSize: 12 }}>→</span>
+              </button>
+              <button
+                onClick={() => setStep('unsure')}
+                style={{
+                  textAlign: 'left', padding: '14px 16px',
+                  background: 'var(--sur)', border: '1px solid var(--bd)',
+                  borderRadius: 10, color: 'var(--t1)', cursor: 'pointer',
+                  fontFamily: 'var(--font)', fontSize: 14,
+                  display: 'flex', alignItems: 'center', justifyContent: 'space-between',
+                  transition: 'background .2s, border-color .2s',
+                }}
+                onMouseEnter={(e) => {
+                  e.currentTarget.style.background = 'var(--hov)';
+                  e.currentTarget.style.borderColor = 'var(--bdm)';
+                }}
+                onMouseLeave={(e) => {
+                  e.currentTarget.style.background = 'var(--sur)';
+                  e.currentTarget.style.borderColor = 'var(--bd)';
+                }}
+              >
+                <span>🤔 Nisam siguran/a je li za mene</span>
+                <span style={{ color: 'var(--t3)', fontSize: 12 }}>→</span>
+              </button>
+              <button
+                onClick={() => setStep('help')}
+                style={{
+                  textAlign: 'left', padding: '14px 16px',
+                  background: 'var(--sur)', border: '1px solid var(--bd)',
+                  borderRadius: 10, color: 'var(--t1)', cursor: 'pointer',
+                  fontFamily: 'var(--font)', fontSize: 14,
+                  display: 'flex', alignItems: 'center', justifyContent: 'space-between',
+                  transition: 'background .2s, border-color .2s',
+                }}
+                onMouseEnter={(e) => {
+                  e.currentTarget.style.background = 'var(--hov)';
+                  e.currentTarget.style.borderColor = 'var(--bdm)';
+                }}
+                onMouseLeave={(e) => {
+                  e.currentTarget.style.background = 'var(--sur)';
+                  e.currentTarget.style.borderColor = 'var(--bd)';
+                }}
+              >
+                <span>📩 Pošalji mi info na email</span>
+                <span style={{ color: 'var(--t3)', fontSize: 12 }}>→</span>
+              </button>
+            </div>
+
+            <p style={{
+              fontFamily: 'var(--serif)', fontSize: 12, fontStyle: 'italic',
+              color: 'var(--t3)', margin: '20px 0 0', textAlign: 'center',
+            }}>
+              Ne pitaj me opet — pritisni ESC ili klikni izvan
+            </p>
+          </>
+        )}
+
+        {step === 'price' && (
+          <>
+            <div style={{
+              fontFamily: 'var(--mono)', fontSize: 9, fontWeight: 700,
+              color: 'var(--gold)', letterSpacing: 3, textTransform: 'uppercase',
+              marginBottom: 12,
+            }}>✦ Razumijemo</div>
+            <h2 style={{
+              fontFamily: 'var(--display)', fontSize: 26, fontWeight: 700,
+              color: 'var(--t1)', margin: 0, marginBottom: 12, lineHeight: 1.2,
+            }}>Evo ti popusta od 50%</h2>
+            <p style={{
+              fontFamily: 'var(--serif)', fontSize: 15, fontStyle: 'italic',
+              color: 'var(--t2)', margin: 0, marginBottom: 18, lineHeight: 1.65,
+            }}>
+              Prvi mjesec za <span style={{ color: 'var(--gold)', fontWeight: 600, fontStyle: 'normal' }}>9,99 €</span> umjesto 19,99 €. Bez obveze nastavka.
+            </p>
+
+            <div style={{
+              padding: '16px 18px', background: 'var(--sur)',
+              border: '1px solid var(--bd-go)', borderRadius: 10,
+              marginBottom: 18,
+            }}>
+              <div style={{
+                fontFamily: 'var(--mono)', fontSize: 9, fontWeight: 700,
+                color: 'var(--gold)', letterSpacing: 2, marginBottom: 4,
+              }}>KOD ZA POPUST</div>
+              <div style={{
+                fontFamily: 'var(--display)', fontSize: 22, fontWeight: 700,
+                color: 'var(--t1)', letterSpacing: 4,
+              }}>MATURA50</div>
+            </div>
+
+            <Link href="/pricing?promo=MATURA50" style={{
+              display: 'block', padding: '14px 20px',
+              background: 'linear-gradient(135deg, var(--bronze-d), var(--bronze))',
+              borderRadius: 10, color: 'var(--t1)',
+              fontFamily: 'var(--display)', fontSize: 13, fontWeight: 600,
+              letterSpacing: 2, textTransform: 'uppercase', textDecoration: 'none',
+              textAlign: 'center', boxShadow: '0 4px 16px rgba(220,50,47,.3)',
+              transition: 'transform .2s, box-shadow .2s',
+            }}
+              onMouseEnter={(e) => {
+                e.currentTarget.style.transform = 'translateY(-2px)';
+                e.currentTarget.style.boxShadow = '0 8px 24px rgba(220,50,47,.45)';
+              }}
+              onMouseLeave={(e) => {
+                e.currentTarget.style.transform = 'none';
+                e.currentTarget.style.boxShadow = '0 4px 16px rgba(220,50,47,.3)';
+              }}
+            >Iskoristi popust →</Link>
+          </>
+        )}
+
+        {step === 'unsure' && (
+          <>
+            <div style={{
+              fontFamily: 'var(--mono)', fontSize: 9, fontWeight: 700,
+              color: 'var(--teal)', letterSpacing: 3, textTransform: 'uppercase',
+              marginBottom: 12,
+            }}>✦ Probaj besplatno</div>
+            <h2 style={{
+              fontFamily: 'var(--display)', fontSize: 26, fontWeight: 700,
+              color: 'var(--t1)', margin: 0, marginBottom: 12, lineHeight: 1.2,
+            }}>Riješi 1 stari ispit</h2>
+            <p style={{
+              fontFamily: 'var(--serif)', fontSize: 15, fontStyle: 'italic',
+              color: 'var(--t2)', margin: 0, marginBottom: 20, lineHeight: 1.65,
+            }}>
+              Otvori Discere i probaj jedan ispit s timerom i AI feedbackom — bez registracije, bez kartice.
+            </p>
+
+            <Link href="/discere/hrvatski/demo" style={{
+              display: 'block', padding: '14px 20px',
+              background: 'linear-gradient(135deg, rgba(107,142,127,.2), rgba(107,142,127,.1))',
+              border: '1px solid var(--bd-t)', borderRadius: 10,
+              color: 'var(--t1)', fontFamily: 'var(--display)',
+              fontSize: 13, fontWeight: 600, letterSpacing: 2,
+              textTransform: 'uppercase', textDecoration: 'none', textAlign: 'center',
+              transition: 'background .2s, border-color .2s',
+            }}
+              onMouseEnter={(e) => {
+                e.currentTarget.style.background = 'linear-gradient(135deg, rgba(107,142,127,.3), rgba(107,142,127,.15))';
+                e.currentTarget.style.borderColor = 'var(--teal)';
+              }}
+              onMouseLeave={(e) => {
+                e.currentTarget.style.background = 'linear-gradient(135deg, rgba(107,142,127,.2), rgba(107,142,127,.1))';
+                e.currentTarget.style.borderColor = 'var(--bd-t)';
+              }}
+            >Otvori demo →</Link>
+          </>
+        )}
+
+        {step === 'help' && !submitted && (
+          <>
+            <div style={{
+              fontFamily: 'var(--mono)', fontSize: 9, fontWeight: 700,
+              color: 'var(--parchment)', letterSpacing: 3, textTransform: 'uppercase',
+              marginBottom: 12,
+            }}>✦ Šaljemo info</div>
+            <h2 style={{
+              fontFamily: 'var(--display)', fontSize: 26, fontWeight: 700,
+              color: 'var(--t1)', margin: 0, marginBottom: 12, lineHeight: 1.2,
+            }}>Email + besplatni ulomak</h2>
+            <p style={{
+              fontFamily: 'var(--serif)', fontSize: 15, fontStyle: 'italic',
+              color: 'var(--t2)', margin: 0, marginBottom: 18, lineHeight: 1.65,
+            }}>
+              Dobit ćeš ulomak iz Marulićeve Judite (PDF) i savjete za maturu. Bez spama.
+            </p>
+
+            <form onSubmit={handleEmailSubmit} style={{ display: 'flex', flexDirection: 'column', gap: 10 }}>
+              <input
+                type="email"
+                required
+                value={email}
+                onChange={(e) => setEmail(e.target.value)}
+                placeholder="tvoj@email.com"
+                autoFocus
+                style={{
+                  padding: '13px 16px', background: 'var(--sur)',
+                  border: '1px solid var(--bd-pa)', borderRadius: 10,
+                  color: 'var(--t1)', fontFamily: 'var(--font)', fontSize: 14,
+                  outline: 'none',
+                }}
+                onFocus={(e) => { e.target.style.borderColor = 'var(--parchment)'; }}
+                onBlur={(e) => { e.target.style.borderColor = 'var(--bd-pa)'; }}
+              />
+              <button
+                type="submit"
+                style={{
+                  padding: '14px 20px',
+                  background: 'linear-gradient(135deg, var(--bronze-d), var(--bronze))',
+                  border: 'none', borderRadius: 10, color: 'var(--t1)',
+                  fontFamily: 'var(--display)', fontSize: 13, fontWeight: 600,
+                  letterSpacing: 2, textTransform: 'uppercase', cursor: 'pointer',
+                  boxShadow: '0 4px 16px rgba(220,50,47,.3)',
+                }}
+              >Pošalji →</button>
+            </form>
+          </>
+        )}
+
+        {step === 'help' && submitted && (
+          <div style={{ textAlign: 'center', padding: '20px 0' }}>
+            <div style={{ fontSize: 48, marginBottom: 12 }}>✓</div>
+            <h2 style={{
+              fontFamily: 'var(--display)', fontSize: 22, fontWeight: 700,
+              color: 'var(--gold)', margin: 0, marginBottom: 8,
+            }}>Hvala!</h2>
+            <p style={{
+              fontFamily: 'var(--serif)', fontSize: 14, fontStyle: 'italic',
+              color: 'var(--t2)', margin: 0,
+            }}>Provjeri svoj inbox za nekoliko minuta.</p>
+          </div>
+        )}
+      </div>
+    </div>
+  );
+}
+
+// ════════════════════════════════════════════════════
+// MAIN PAGE
+// ════════════════════════════════════════════════════
 export default function HrvatskiIndexPage() {
   const router = useRouter();
   const [hovered, setHovered] = useState(null);
-  const [liveCount, setLiveCount] = useState(1247);
   const [streak, setStreak] = useState(0);
   const [days, setDays] = useState(120);
+  const [proVariant, setProVariant] = useState('A'); // A/B test
+  const { userTier, planResolved, planError } = useAuth();
+  const tier = skriptaPlan(planResolved && !planError ? userTier : 'free'); // 'free' | 'standard' | 'pro'
+  const [exitOpen, setExitOpen] = useState(false);
   const [showBtt, setShowBtt] = useState(false);
+  const sessionStart = useRef(Date.now());
+  const exitArmed = useRef(false);
+
   // Proactive prefetch — start compiling all chapters in background right away
   // so user gets instant navigation instead of waiting for Turbopack on first click
   useEffect(() => {
@@ -130,11 +492,24 @@ export default function HrvatskiIndexPage() {
     return () => clearTimeout(t);
   }, []); // eslint-disable-line react-hooks/exhaustive-deps
 
-  // Odbrojavanje i niz dana
+  // Init: A/B + matura countdown + streak
   useEffect(() => {
     setDays(calcDaysToMatura());
 
     try {
+      // A/B variant — sticky
+      let v = localStorage.getItem('mt.hrv.proVariant');
+      if (!v) {
+        v = Math.random() < 0.5 ? 'A' : 'B';
+        localStorage.setItem('mt.hrv.proVariant', v);
+      }
+      setProVariant(v);
+
+      // Track variant view
+      if (typeof window !== 'undefined' && window.dataLayer) {
+        window.dataLayer.push({ event: 'pro_card_view', variant: v });
+      }
+
       // Streak
       const today = new Date().toDateString();
       const last = localStorage.getItem('mt.hrv.lastVisit');
@@ -150,13 +525,36 @@ export default function HrvatskiIndexPage() {
     } catch (e) {}
   }, []);
 
-  // Live counter
+  // Exit-intent: arm after 30s
   useEffect(() => {
-    const t = setInterval(() => {
-      setLiveCount((n) => Math.max(800, n + Math.floor(Math.random() * 5) - 2));
-    }, 8000);
-    return () => clearInterval(t);
-  }, []);
+    if (tier === 'pro') return; // ne smetaj Pro korisnicima
+
+    const armTimer = setTimeout(() => {
+      try {
+        if (sessionStorage.getItem('mt.hrv.exitShown')) return;
+      } catch (e) {}
+      exitArmed.current = true;
+    }, 30000);
+
+    const onMove = (e) => {
+      if (!exitArmed.current) return;
+      if (e.clientY < 10 && e.relatedTarget === null) {
+        try { sessionStorage.setItem('mt.hrv.exitShown', '1'); } catch (e) {}
+        exitArmed.current = false;
+        setExitOpen(true);
+
+        if (typeof window !== 'undefined' && window.dataLayer) {
+          window.dataLayer.push({ event: 'exit_intent_shown', tier });
+        }
+      }
+    };
+
+    document.addEventListener('mouseout', onMove);
+    return () => {
+      clearTimeout(armTimer);
+      document.removeEventListener('mouseout', onMove);
+    };
+  }, [tier]);
 
   // Back to top scroll detection
   useEffect(() => {
@@ -197,9 +595,6 @@ export default function HrvatskiIndexPage() {
         @keyframes hrv-up {from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}
         @keyframes hrv-fade {from{opacity:0}to{opacity:1}}
         @keyframes hrv-shimmer {0%{background-position:0% 50%}50%{background-position:100% 50%}100%{background-position:0% 50%}}
-        @keyframes pulse-dot {0%,100%{opacity:1;transform:scale(1)}50%{opacity:.4;transform:scale(.85)}}
-        @keyframes pulse-ring {0%{transform:scale(.95);opacity:.7}100%{transform:scale(1.6);opacity:0}}
-        @keyframes slide-in {from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
         @keyframes flame-flicker {0%,100%{transform:scale(1) rotate(-2deg);filter:brightness(1)}25%{transform:scale(1.05) rotate(2deg);filter:brightness(1.15)}50%{transform:scale(.97) rotate(-1deg);filter:brightness(.95)}75%{transform:scale(1.03) rotate(1deg);filter:brightness(1.1)}}
         @keyframes pro-glow {0%,100%{box-shadow:0 0 0 1px rgba(232,201,122,.18),0 12px 40px rgba(232,201,122,.06)}50%{box-shadow:0 0 0 1px rgba(232,201,122,.32),0 16px 60px rgba(232,201,122,.14),0 0 80px rgba(220,50,47,.06)}}
         @keyframes pro-glow-green {0%,100%{box-shadow:0 0 0 1px rgba(107,148,100,.2),0 12px 40px rgba(107,148,100,.06)}50%{box-shadow:0 0 0 1px rgba(107,148,100,.35),0 16px 60px rgba(107,148,100,.14)}}
@@ -255,9 +650,6 @@ export default function HrvatskiIndexPage() {
           margin-bottom: 10px; display: flex; align-items: center; gap: 6px;
         }
 
-        .live-pulse { position: relative; display: inline-flex; width: 8px; height: 8px; }
-        .live-pulse-dot { width: 8px; height: 8px; border-radius: 50%; background: #6B9464; animation: pulse-dot 1.6s ease-in-out infinite; }
-        .live-pulse-ring { position: absolute; inset: 0; border-radius: 50%; border: 1.5px solid #6B9464; animation: pulse-ring 1.6s ease-out infinite; }
 
         .pro-card {
           background: linear-gradient(160deg, rgba(232,201,122,.05), rgba(220,50,47,.03));
@@ -312,6 +704,7 @@ export default function HrvatskiIndexPage() {
         }
       `}</style>
 
+      <ExitIntentModal open={exitOpen} onClose={() => setExitOpen(false)} tier={tier} />
 
       <div className="layout-grid">
 
@@ -495,10 +888,74 @@ export default function HrvatskiIndexPage() {
             );
           })}
 
-          <Link className="sb-block" href="/pro" style={{ display:'block', color:'var(--gold)', textDecoration:'none' }}>
-            Skripte i službeni ispiti besplatni su uz račun. Standard uključuje objašnjenja i puno vježbanje.
-            Pro dodaje AI profesora sa 150 poruka mjesečno. Usporedi planove →
-          </Link>
+          {/* PRETPLATA BANNER */}
+          {tier === 'free' && (
+            <div style={{
+              marginTop: 56,
+              animation: 'hrv-up .6s cubic-bezier(.16,1,.3,1) .75s both',
+            }}>
+              <Link href="/pretplata" style={{ textDecoration: 'none', display: 'block' }}>
+                <div style={{
+                  padding: '28px 28px',
+                  background: 'linear-gradient(135deg, rgba(255,107,43,.09) 0%, rgba(75,123,255,.07) 100%)',
+                  border: '1.5px solid rgba(255,107,43,.28)',
+                  borderRadius: 16,
+                  textAlign: 'center',
+                  cursor: 'pointer',
+                  transition: 'box-shadow .2s, border-color .2s, transform .2s',
+                  position: 'relative',
+                  overflow: 'hidden',
+                }}
+                  onMouseEnter={e => { e.currentTarget.style.boxShadow = '0 0 32px rgba(255,107,43,.22)'; e.currentTarget.style.borderColor = 'rgba(255,107,43,.5)'; e.currentTarget.style.transform = 'translateY(-2px)'; }}
+                  onMouseLeave={e => { e.currentTarget.style.boxShadow = 'none'; e.currentTarget.style.borderColor = 'rgba(255,107,43,.28)'; e.currentTarget.style.transform = 'none'; }}
+                >
+                  <div style={{
+                    position: 'absolute', top: 0, left: 0, right: 0, height: 3,
+                    background: 'linear-gradient(90deg, transparent, #ff6b2b, #4b7bff, transparent)',
+                  }} />
+                  <div style={{
+                    display: 'inline-block', padding: '3px 12px',
+                    background: 'rgba(255,107,43,.12)', border: '1px solid rgba(255,107,43,.25)',
+                    borderRadius: 10, fontFamily: 'var(--mono)', fontSize: 9,
+                    color: '#ff6b2b', fontWeight: 800, letterSpacing: 1.5,
+                    textTransform: 'uppercase', marginBottom: 12,
+                  }}>Pretplata</div>
+                  <div style={{
+                    fontFamily: 'var(--display)', fontSize: 20, fontWeight: 800,
+                    color: 'var(--t1)', marginBottom: 8, letterSpacing: '-.02em',
+                  }}>
+                    Otkključaj puni potencijal
+                  </div>
+                  <div style={{
+                    fontFamily: 'var(--serif)', fontSize: 13, color: 'var(--t3)',
+                    lineHeight: 1.6, marginBottom: 18,
+                  }}>
+                    70 Discere simulatora · AI Profesor · Parent dashboard · Neograničeni Workspace
+                  </div>
+                  <div style={{ display: 'flex', gap: 10, justifyContent: 'center', flexWrap: 'wrap' }}>
+                    <span style={{
+                      padding: '9px 20px', background: '#ff6b2b', color: '#fff',
+                      borderRadius: 8, fontFamily: 'var(--display)', fontSize: 13,
+                      fontWeight: 700, letterSpacing: '.2px',
+                      boxShadow: '0 4px 14px rgba(255,107,43,.32)',
+                    }}>⭐ Standard — 9,99€/mj</span>
+                    <span style={{
+                      padding: '9px 20px', background: '#4b7bff', color: '#fff',
+                      borderRadius: 8, fontFamily: 'var(--display)', fontSize: 13,
+                      fontWeight: 700, letterSpacing: '.2px',
+                      boxShadow: '0 4px 14px rgba(75,123,255,.32)',
+                    }}>💎 Pro — 19,99€/mj</span>
+                  </div>
+                  <div style={{
+                    marginTop: 14, fontFamily: 'var(--mono)', fontSize: 9.5,
+                    color: 'var(--t3)', letterSpacing: '.5px',
+                  }}>Bez ugovora · otkaži kad god →</div>
+                </div>
+              </Link>
+            </div>
+          )}
+
+          {/* CLOSING */}
           <div
             style={{
               marginTop: 56, paddingTop: 32, textAlign: 'center',
@@ -532,27 +989,42 @@ export default function HrvatskiIndexPage() {
         {/* SIDEBAR (DESKTOP ONLY) */}
         <aside className="sidebar-col">
 
-          {/* 1. LIVE COUNTER */}
-          <div className="sb-block" style={{ animation: 'hrv-up .6s cubic-bezier(.16,1,.3,1) .2s both' }}>
-            <div style={{ display: 'flex', alignItems: 'center', gap: 8, marginBottom: 6 }}>
-              <span className="live-pulse">
-                <span className="live-pulse-ring" />
-                <span className="live-pulse-dot" />
-              </span>
-              <span style={{
-                fontFamily: 'var(--mono)', fontSize: 9, fontWeight: 700,
-                color: 'var(--green)', letterSpacing: 2, textTransform: 'uppercase',
-              }}>UŽIVO</span>
+          {/* TIER BADGE — uvijek na vrhu */}
+          {tier !== 'free' && (
+            <div className="sb-block" style={{
+              background: tier === 'pro'
+                ? 'linear-gradient(160deg, rgba(232,201,122,.06), var(--card))'
+                : 'linear-gradient(160deg, rgba(212,185,140,.05), var(--card))',
+              borderColor: tier === 'pro' ? 'var(--bd-go)' : 'var(--bd-pa)',
+              animation: 'hrv-up .6s cubic-bezier(.16,1,.3,1) .15s both',
+            }}>
+              <div style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
+                <div style={{
+                  width: 36, height: 36, borderRadius: 10,
+                  background: tier === 'pro'
+                    ? 'linear-gradient(135deg, var(--gold), var(--bronze))'
+                    : 'linear-gradient(135deg, var(--parchment), var(--gold))',
+                  display: 'flex', alignItems: 'center', justifyContent: 'center',
+                  fontSize: 16, color: '#0F0605', fontWeight: 800,
+                }}>
+                  {tier === 'pro' ? '✦' : '★'}
+                </div>
+                <div>
+                  <div style={{
+                    fontFamily: 'var(--display)', fontSize: 13, fontWeight: 700,
+                    color: tier === 'pro' ? 'var(--gold)' : 'var(--parchment)',
+                    letterSpacing: '.5px',
+                  }}>
+                    Maturiraj {tier === 'pro' ? 'Pro' : 'Standard'}
+                  </div>
+                  <div style={{
+                    fontFamily: 'var(--serif)', fontSize: 11, fontStyle: 'italic',
+                    color: 'var(--t3)', marginTop: 2,
+                  }}>Aktivna pretplata</div>
+                </div>
+              </div>
             </div>
-            <div style={{
-              fontFamily: 'var(--display)', fontSize: 28, fontWeight: 700,
-              color: 'var(--t1)', lineHeight: 1, marginBottom: 4,
-            }}>{liveCount.toLocaleString('hr')}</div>
-            <div style={{
-              fontFamily: 'var(--serif)', fontSize: 13, fontStyle: 'italic',
-              color: 'var(--t2)', lineHeight: 1.4,
-            }}>učenika upravo uči hrvatski</div>
-          </div>
+          )}
 
           {/* 2. COUNTDOWN */}
           <div className="sb-block" style={{
@@ -623,6 +1095,243 @@ export default function HrvatskiIndexPage() {
             </div>
           )}
 
+          {/* ─── TIER-PERSONALIZIRANI BLOKOVI ─── */}
+
+          {/* FREE → Pro card (A/B test) */}
+          {tier === 'free' && (
+            <Link href="/pricing?cta=sidebar_pro" style={{ textDecoration: 'none', display: 'block' }}>
+              <div
+                className={`pro-card ${proVariant === 'B' ? 'green' : ''}`}
+                style={{ animation: 'hrv-up .6s cubic-bezier(.16,1,.3,1) .35s both' }}
+              >
+                {proVariant === 'A' ? (
+                  <div style={{
+                    position: 'absolute', top: 12, right: 12,
+                    fontFamily: 'var(--mono)', fontSize: 8, fontWeight: 700,
+                    color: 'var(--gold)', letterSpacing: 2, textTransform: 'uppercase',
+                    padding: '3px 8px', background: 'rgba(232,201,122,.08)',
+                    border: '1px solid var(--bd-go)', borderRadius: 4,
+                  }}>NAJPOPULARNIJI</div>
+                ) : (
+                  <div style={{
+                    position: 'absolute', top: 12, right: 12,
+                    fontFamily: 'var(--mono)', fontSize: 8, fontWeight: 700,
+                    color: 'var(--green)', letterSpacing: 2, textTransform: 'uppercase',
+                    padding: '3px 8px', background: 'rgba(107,148,100,.08)',
+                    border: '1px solid var(--bd-g)', borderRadius: 4,
+                  }}>7 DANA POVRAT</div>
+                )}
+
+                <div className="sb-eye" style={{
+                  color: proVariant === 'A' ? 'var(--gold)' : 'var(--green)',
+                  marginBottom: 14,
+                }}>✦ Maturiraj Pro</div>
+
+                <div style={{ marginBottom: 16 }}>
+                  <div style={{ display: 'flex', alignItems: 'baseline', gap: 4 }}>
+                    <span style={{
+                      fontFamily: 'var(--display)', fontSize: 32, fontWeight: 700,
+                      color: 'var(--t1)', lineHeight: 1, letterSpacing: '-.5px',
+                    }}>19,99 €</span>
+                    <span style={{
+                      fontFamily: 'var(--serif)', fontSize: 13, color: 'var(--t3)',
+                      fontStyle: 'italic',
+                    }}>/mj</span>
+                  </div>
+                  <div style={{
+                    fontFamily: 'var(--serif)', fontSize: 11, fontStyle: 'italic',
+                    color: 'var(--t3)', marginTop: 4,
+                  }}>
+                    {proVariant === 'A'
+                      ? '≈ 0,66 € dnevno · manje od kave'
+                      : 'Otkaži u 7 dana · puni povrat'}
+                  </div>
+                </div>
+
+                <div style={{ display: 'flex', flexDirection: 'column', gap: 7, marginBottom: 16 }}>
+                  {[
+                    { t: 'AI Profesor · 200 poruka/dan' },
+                    { t: 'AI feedback na esej · neograničeno' },
+                    { t: 'Discere · svi simulatori' },
+                    { t: 'Personalizirani plan učenja' },
+                    { t: 'Priprema za prijemne' },
+                  ].map((f, i) => (
+                    <div key={i} style={{
+                      display: 'flex', alignItems: 'flex-start', gap: 8,
+                      fontFamily: 'var(--font)', fontSize: 12, color: 'var(--t1)',
+                      lineHeight: 1.4,
+                    }}>
+                      <span style={{
+                        color: proVariant === 'A' ? 'var(--gold)' : 'var(--green)',
+                        fontWeight: 700, flexShrink: 0, fontSize: 11, marginTop: 2,
+                      }}>✓</span>
+                      <span>{f.t}</span>
+                    </div>
+                  ))}
+                </div>
+
+                <div style={{
+                  padding: '10px 14px',
+                  background: proVariant === 'A'
+                    ? 'linear-gradient(135deg, var(--bronze-d), var(--bronze))'
+                    : 'linear-gradient(135deg, #4d6d44, var(--green))',
+                  borderRadius: 8,
+                  fontFamily: 'var(--display)', fontSize: 11, fontWeight: 600,
+                  letterSpacing: 2, color: 'var(--t1)', textTransform: 'uppercase',
+                  textAlign: 'center', marginBottom: 8,
+                  boxShadow: proVariant === 'A'
+                    ? '0 4px 12px rgba(220,50,47,.25)'
+                    : '0 4px 12px rgba(107,148,100,.25)',
+                }}>
+                  {proVariant === 'A' ? 'Pokušaj 7 dana →' : 'Probaj bez rizika →'}
+                </div>
+
+                <div style={{
+                  fontFamily: 'var(--serif)', fontSize: 11, fontStyle: 'italic',
+                  color: 'var(--t3)', textAlign: 'center', lineHeight: 1.4,
+                }}>Otkaži kad god želiš · bez kartice</div>
+              </div>
+            </Link>
+          )}
+
+          {/* FREE → Standard alternativa */}
+          {tier === 'free' && (
+            <Link href="/pricing?cta=sidebar_standard" style={{ textDecoration: 'none', display: 'block' }}>
+              <div className="sb-block" style={{
+                animation: 'hrv-up .6s cubic-bezier(.16,1,.3,1) .4s both',
+                cursor: 'pointer',
+              }}>
+                <div className="sb-eye" style={{ color: 'var(--parchment)' }}>✦ Standard</div>
+                <div style={{ display: 'flex', alignItems: 'baseline', gap: 4, marginBottom: 10 }}>
+                  <span style={{
+                    fontFamily: 'var(--display)', fontSize: 22, fontWeight: 700,
+                    color: 'var(--t1)', lineHeight: 1,
+                  }}>9,99 €</span>
+                  <span style={{
+                    fontFamily: 'var(--serif)', fontSize: 12, color: 'var(--t3)',
+                    fontStyle: 'italic',
+                  }}>/mj</span>
+                </div>
+                <div style={{
+                  fontFamily: 'var(--serif)', fontSize: 12, fontStyle: 'italic',
+                  color: 'var(--t2)', lineHeight: 1.5,
+                }}>
+                  Sve skripte + Discere + AI Profesor 30 poruka/dan
+                </div>
+              </div>
+            </Link>
+          )}
+
+          {/* STANDARD → Upgrade na Pro */}
+          {tier === 'standard' && (
+            <Link href="/pricing?upgrade=pro" style={{ textDecoration: 'none', display: 'block' }}>
+              <div className="pro-card" style={{ animation: 'hrv-up .6s cubic-bezier(.16,1,.3,1) .35s both' }}>
+                <div style={{
+                  position: 'absolute', top: 12, right: 12,
+                  fontFamily: 'var(--mono)', fontSize: 8, fontWeight: 700,
+                  color: 'var(--gold)', letterSpacing: 2, textTransform: 'uppercase',
+                  padding: '3px 8px', background: 'rgba(232,201,122,.08)',
+                  border: '1px solid var(--bd-go)', borderRadius: 4,
+                }}>UPGRADE</div>
+
+                <div className="sb-eye" style={{ color: 'var(--gold)', marginBottom: 14 }}>
+                  ✦ Pređi na Pro
+                </div>
+
+                <div style={{ marginBottom: 16 }}>
+                  <div style={{ display: 'flex', alignItems: 'baseline', gap: 6 }}>
+                    <span style={{
+                      fontFamily: 'var(--serif)', fontSize: 14,
+                      color: 'var(--t3)', textDecoration: 'line-through',
+                    }}>+19,99€</span>
+                    <span style={{
+                      fontFamily: 'var(--display)', fontSize: 26, fontWeight: 700,
+                      color: 'var(--gold)', lineHeight: 1,
+                    }}>+10 €</span>
+                    <span style={{
+                      fontFamily: 'var(--serif)', fontSize: 12, color: 'var(--t3)',
+                      fontStyle: 'italic',
+                    }}>/mj više</span>
+                  </div>
+                  <div style={{
+                    fontFamily: 'var(--serif)', fontSize: 12, fontStyle: 'italic',
+                    color: 'var(--t2)', marginTop: 6, lineHeight: 1.5,
+                  }}>
+                    Plaćaš samo razliku od trenutnog plana.
+                  </div>
+                </div>
+
+                <div style={{
+                  fontFamily: 'var(--mono)', fontSize: 9, fontWeight: 700,
+                  color: 'var(--gold)', letterSpacing: 2, textTransform: 'uppercase',
+                  marginBottom: 8,
+                }}>NOVO ZA TEBE:</div>
+
+                <div style={{ display: 'flex', flexDirection: 'column', gap: 7, marginBottom: 16 }}>
+                  {[
+                    'AI feedback na esej · neograničeno',
+                    'AI Profesor · 200 poruka/dan (umj. 30)',
+                    'Priprema za prijemne (FFZG, FER, MEF, EFZG)',
+                    'Personalizirani plan učenja',
+                  ].map((t, i) => (
+                    <div key={i} style={{
+                      display: 'flex', alignItems: 'flex-start', gap: 8,
+                      fontFamily: 'var(--font)', fontSize: 12, color: 'var(--t1)',
+                      lineHeight: 1.4,
+                    }}>
+                      <span style={{
+                        color: 'var(--gold)', fontWeight: 700, flexShrink: 0,
+                        fontSize: 11, marginTop: 2,
+                      }}>+</span>
+                      <span>{t}</span>
+                    </div>
+                  ))}
+                </div>
+
+                <div style={{
+                  padding: '10px 14px',
+                  background: 'linear-gradient(135deg, var(--bronze-d), var(--bronze))',
+                  borderRadius: 8,
+                  fontFamily: 'var(--display)', fontSize: 11, fontWeight: 600,
+                  letterSpacing: 2, color: 'var(--t1)', textTransform: 'uppercase',
+                  textAlign: 'center',
+                  boxShadow: '0 4px 12px rgba(220,50,47,.25)',
+                }}>Upgrade odmah →</div>
+              </div>
+            </Link>
+          )}
+
+          {/* PRO → Retention: pozovi prijatelja */}
+          {tier === 'pro' && (
+            <Link href="/referral" style={{ textDecoration: 'none', display: 'block' }}>
+              <div className="sb-block" style={{
+                background: 'linear-gradient(160deg, rgba(232,201,122,.04), var(--card))',
+                borderColor: 'var(--bd-go)',
+                animation: 'hrv-up .6s cubic-bezier(.16,1,.3,1) .35s both',
+                cursor: 'pointer',
+              }}>
+                <div className="sb-eye" style={{ color: 'var(--gold)' }}>
+                  🎁 Pozovi prijatelja
+                </div>
+                <div style={{
+                  fontFamily: 'var(--display)', fontSize: 16, fontWeight: 600,
+                  color: 'var(--t1)', marginBottom: 6, letterSpacing: '.3px',
+                }}>1 mjesec besplatno</div>
+                <div style={{
+                  fontFamily: 'var(--serif)', fontSize: 13, fontStyle: 'italic',
+                  color: 'var(--t2)', lineHeight: 1.5, marginBottom: 10,
+                }}>
+                  Za svakog prijatelja koji upiše Pro. Bez ograničenja.
+                </div>
+                <div style={{
+                  fontFamily: 'var(--mono)', fontSize: 10,
+                  color: 'var(--gold)', letterSpacing: 1,
+                  display: 'flex', alignItems: 'center', gap: 4,
+                }}>POZOVI <span>→</span></div>
+              </div>
+            </Link>
+          )}
+
           {/* 7. AUTHORITY */}
           <div className="sb-block" style={{
             background: 'linear-gradient(160deg, rgba(107,148,100,.04), var(--card))',
@@ -643,7 +1352,7 @@ export default function HrvatskiIndexPage() {
           </div>
 
           {/* 8. RECIPROCITY (samo Free i Standard) */}
-          {(
+          {tier !== 'pro' && (
             <Link href="/bonus/judita-ulomak" style={{ textDecoration: 'none', display: 'block' }}>
               <div className="sb-block" style={{
                 borderStyle: 'dashed', borderColor: 'var(--bd-pa)',

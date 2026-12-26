@@ -668,7 +668,7 @@ a{color:inherit;text-decoration:none}
       <div class="discere-hd"><div class="discere-hd-icon">🎯</div><div class="discere-hd-text">Discere — vježbaj MCC</div></div>
       <div class="discere-body">
         <div class="discere-desc">Filter: <b>multiple choice cloze</b> → 10 zadataka. Griješiš na kolokacijama? Ponovi tablicu make/do/take/carry.</div>
-        <button class="discere-btn" onclick="window.parent.postMessage({type:'maturiraj:navigateUrl',url:'/pro'},'*')">Otvori Discere →</button>
+        <button class="discere-btn" onclick="window.parent.postMessage({type:'maturiraj:navigateUrl',url:'/discere'},'*')">Otvori Discere →</button>
       </div>
     </div>
     <div class="nav-row">
@@ -701,7 +701,7 @@ a{color:inherit;text-decoration:none}
       <div class="discere-hd"><div class="discere-hd-icon">🏆</div><div class="discere-hd-text">Blok 3 završen — Use of English</div></div>
       <div class="discere-body">
         <div class="discere-desc">Svladao si Blok 3. Na ispitu te čekaju dopunjavanje s ponuđenim odgovorima (P12) i dopunjavanje ponuđenim riječima (P10). Sljedeći je <b>Blok 4 — Writing</b> (poglavlja 13–16).</div>
-        <button class="discere-btn" onclick="window.parent.postMessage({type:'maturiraj:navigateUrl',url:'/pro'},'*')">Otvori Discere →</button>
+        <button class="discere-btn" onclick="window.parent.postMessage({type:'maturiraj:navigateUrl',url:'/discere'},'*')">Otvori Discere →</button>
       </div>
     </div>
     
@@ -752,7 +752,7 @@ a{color:inherit;text-decoration:none}
     <div class="pg-disc-stat"><span class="pg-disc-stat-n">100%</span><span class="pg-disc-stat-l">feedback</span></div>
     <div class="pg-disc-stat"><span class="pg-disc-stat-n">Besplatno</span><span class="pg-disc-stat-l">uz račun</span></div>
   </div>
-  <button class="pg-disc-cta" onclick="window.parent.postMessage({type:'maturiraj:navigateUrl',url:'/pro'},'*')">Usporedi planove &#8594;</button>
+  <button class="pg-disc-cta" onclick="window.parent.postMessage({type:'maturiraj:navigateUrl',url:'/discere'},'*')">Pokreni simulator &#8594;</button>
 </div>
 
 <div class="nav-row">

@@ -228,9 +228,9 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
     <button class="tab" onclick="sw(2)" role="tab" aria-selected="false" aria-controls="l2">✍️ Esej alat</button>
     <button class="tab" onclick="sw(3)" role="tab" aria-selected="false" aria-controls="l3">💬 Citatnik</button>
     <button class="tab" onclick="sw(4)" role="tab" aria-selected="false" aria-controls="l4">📚 Pojmovnik</button>
-    <button class="tab" onclick="sw(5)" role="tab" aria-selected="false" aria-controls="l5">⚡ Drill</button>
-    <button class="tab" onclick="sw(6)" role="tab" aria-selected="false" aria-controls="l6">🧠 Kviz</button>
-    <button class="tab" onclick="sw(7)" role="tab" aria-selected="false" aria-controls="l7">✅ Checkpoint</button>
+    <button class="tab" onclick="sw(5)" role="tab" aria-selected="false" aria-controls="l5">⚡ Drill<span class="tab-lock">PRO</span></button>
+    <button class="tab" onclick="sw(6)" role="tab" aria-selected="false" aria-controls="l6">🧠 Kviz<span class="tab-lock">PRO</span></button>
+    <button class="tab" onclick="sw(7)" role="tab" aria-selected="false" aria-controls="l7">✅ Checkpoint<span class="tab-lock">PRO</span></button>
   </div>
 
   <!-- ════════════════════════
@@ -363,7 +363,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
     <div class="prose">
       <p>Zločin i kazna (1866.) nastaje u <em>turbulentnom trenutku</em> Rusije: <b>ukidanje kmetstva 1861.</b> (car Aleksandar II.), reforme Zemstva, uspon intelektualaca-radikala, „ljudi iz podzemlja", dolazak <em>nihilizma</em>. Sankt-Peterburg — prijestolnica — simbolizira <b>grad kontradikcija</b>: bogatstvo palača i bijeda sjenovite četvrti Sennaja ploščadj gdje živi Raskoljnikov.</p>
       
-      <p><b>Nihilizam</b> (od lat. <em>nihil</em> = „ništa”) — filozofski stav pokreta 1860-ih ruske omladine: odbacivanje svih tradicionalnih vrijednosti (crkva, država, obitelj, moral). Ikona pokreta: <em>Bazarov</em> iz Turgenjevljevog <em>Oci i sinovi</em> (1862.). Raskoljnikovljeva <b>teorija nadčovjeka</b> je intelektualni proizvod ovog duha vremena.</p>
+      <p><b>Nihilizam</b> (od lat. <em>nihil</em> = „ništa”) — filozofski stav pokreta 1860-ih ruske omladine: odbacivanje svih tradicionalnih vrijednosti (crkva, država, obitelj, moral). Ikona pokreta: <em>Bazarov</em> iz Turgenjevljevog <em>Oci i sinovi</em> (1862.). Raskoljnikovljeva <b>podjela na obične i neobične ljude</b> je intelektualni proizvod ovog duha vremena.</p>
       
       <p><em>Dostojevski piše Zločin i kaznu kao odgovor nihilizmu:</em> pokazuje što se događa kad se osnovna moralna pravila odbace — pojedinac ubija, ali <b>savjest ga proganja</b>, postaje „odrezan" od svijeta, dolazi do rubа ludila. Samo kroz <em>patnju, ispovijed i ljubav</em> (Sonja) moguće je spasenje.</p>
     </div>
@@ -432,7 +432,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
             <li><b>Unutarnji monolog</b> = praćenje lika iznutra, preteča stream of consciousness</li>
             <li><b>Dvojnik</b> = lik koji utjelovljuje drugu stranu protagonista (Svidrigajlov)</li>
             <li><b>Ispovijed</b> = trenutak istine, prekretnica radnje (Raskoljnikov Sonji)</li>
-            <li><b>Teorija nadčovjeka</b> = „izvanredni" smiju kršiti moral za viši cilj</li>
+            <li><b>Obični i neobični ljudi</b> = „izvanredni" smiju kršiti moral za viši cilj</li>
             <li><b>Nihilizam</b> = odbacivanje tradicije i morala (Turgenjev, Bazarov)</li>
             <li><b>Suvišan čovjek</b> = junak koji se ne uklapa (Onjegin → Raskoljnikov)</li>
             <li><b>Determinizam</b> = društvo/biologija određuju sudbinu (Balzac, Zola)</li>
@@ -449,7 +449,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
               <div class="cheat-mini-txt"><b>Dostojevski, 1866.</b> Psihološki roman u <b>6 dijelova + epilog</b>. Izlazi serijalno u <em>Ruskom vjesniku</em>. Obvezatno čitanje 2027. Sankt-Peterburg.</div>
             </div>
             <div>
-              <div class="cheat-mini-ttl">Teorija nadčovjeka</div>
+              <div class="cheat-mini-ttl">Obični i neobični ljudi</div>
               <div class="cheat-mini-txt">Raskoljnikov dijeli ljude na <b>„obične"</b> i <b>„izvanredne"</b>. Napoleon kao uzor. <em>Dostojevski pobija teoriju: savjest je jača od razuma.</em></div>
             </div>
             <div>
@@ -475,7 +475,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
           <div class="cheat-grid-inner">
             <div>
               <div class="cheat-mini-ttl">Raskoljnikov · Sonja</div>
-              <div class="cheat-mini-txt"><b>Raskoljnikov</b> — bivši student prava, ubojica lihvarice, teorija nadčovjeka. <b>Sonja</b> — prostitutka iz bijede, moralna vertikala, prati u Sibir.</div>
+              <div class="cheat-mini-txt"><b>Raskoljnikov</b> — bivši student prava, ubojica lihvarice, podjela na obične i neobične ljude. <b>Sonja</b> — prostitutka iz bijede, moralna vertikala, prati u Sibir.</div>
             </div>
             <div>
               <div class="cheat-mini-ttl">Porfirij · Svidrigajlov</div>
@@ -496,7 +496,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
           <div class="cheat-col-ttl">✍ Esej — struktura u 6 koraka</div>
           <ol class="cheat-steps">
             <li><b>Uvod</b> — kontekst (Dostojevski, 1866., psihološki realizam) + jasna teza (1 rečenica)</li>
-            <li><b>Razrada 1</b> — teorija nadčovjeka: zašto Raskoljnikov ubija, tko su „izvanredni"</li>
+            <li><b>Razrada 1</b> — podjela na obične i neobične ljude: zašto Raskoljnikov ubija, tko su „izvanredni"</li>
             <li><b>Razrada 2</b> — psihološki slom: 3 susreta s Porfirijem, grižnja savjesti, Sonjina uloga</li>
             <li><b>Razrada 3</b> — iskupljenje ili kontekst epohe (nihilizam, Rusija 1860-ih, psihološki realizam)</li>
             <li><b>Zaključak</b> — odgovor na tezu, Dostojevskijeva poruka (savjest nadvladava razum)</li>
@@ -507,12 +507,12 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
         <div class="cheat-col cheat-col-wide cheat-col-warn">
           <div class="cheat-col-ttl">⚠ Što NE smiješ na ispitu</div>
           <ul class="cheat-list cheat-list-warn">
-            <li>Reći da Raskoljnikov ubija iz <b>bijede ili očaja</b> — ubija iz <em>ideologije</em> (teorija nadčovjeka). Bijeda je kontekst, ne uzrok.</li>
+            <li>Reći da Raskoljnikov ubija iz <b>bijede ili očaja</b> — ubija iz <em>ideologije</em> (podjela na obične i neobične ljude). Bijeda je kontekst, ne uzrok.</li>
             <li>Brkati <b>Svidrigajlova</b> i <b>Porfirija</b> — Svidrigajlov = alter ego (ubija se); Porfirij = istražni sudac koji psihološki lovi Raskoljnikova</li>
             <li>Reći da <b>Sonja</b> spašava Raskoljnikova pritiskom — ona ga spašava <em>ljubavlju i primjerom</em>. On se sam predaje.</li>
             <li>Tvrditi da roman ima <b>sretan kraj</b> — završetak je otvoren. Iskupljenje <em>počinje</em> u Sibiru. „To je već druga priča."</li>
             <li>Brkati <b>Marmeladova</b> (Sonjin alkoholičarski otac) s <b>Razumihin</b>om (Raskoljnikov jedini prijatelj, pozitivan)</li>
-            <li>Reći da Dostojevski <b>opravdava</b> teoriju nadčovjeka — cijela drama dokazuje suprotno</li>
+            <li>Reći da Dostojevski <b>opravdava</b> podjelu na obične i neobične ljude — cijela drama dokazuje suprotno</li>
             <li>Zanemariti <b>simboliku broja 7</b> — 6 dijelova + epilog = 7; Sonja živi u sobi broj 7</li>
           </ul>
         </div>
@@ -547,7 +547,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
     <div class="box-int">
       <div class="box-int-lbl">📖 Zašto Zločin i kazna zaslužuje deep dive</div>
       <div class="box-int-txt">
-        <strong>Zločin i kazna</strong> (1866.) je <em>obvezatno čitanje za maturu 2027.</em> Ispit će provjeriti znanje <b>likova</b>, <b>kompozicije (6 dijelova + epilog)</b>, <b>teorije nadčovjeka</b>, <b>simbolike broja 7</b>, <b>Sonjine uloge</b>, <b>kraja (iskupljenje)</b>. Ovo je <em>najvažniji tab cijelog H07</em>. Budi siguran da znaš: zašto Raskoljnikov ubija, što mu Porfirije kaže u 3 susreta, kako Sonja čita Bibliju, zašto se predaje, kako završava roman.
+        <strong>Zločin i kazna</strong> (1866.) je <em>obvezatno čitanje za maturu 2027.</em> Ispit će provjeriti znanje <b>likova</b>, <b>kompozicije (6 dijelova + epilog)</b>, <b>podjele na obične i neobične ljude</b>, <b>simbolike broja 7</b>, <b>Sonjine uloge</b>, <b>kraja (iskupljenje)</b>. Ovo je <em>najvažniji tab cijelog H07</em>. Budi siguran da znaš: zašto Raskoljnikov ubija, što mu Porfirije kaže u 3 susreta, kako Sonja čita Bibliju, zašto se predaje, kako završava roman.
       </div>
     </div>
 
@@ -559,7 +559,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
       <ul class="b20-list b20-numbered">
         <li class="b20-item"><div class="b20-num">1</div><div class="b20-txt"><b>I. dio</b> — <em>Priprema i zločin</em>. Raskoljnikov živi u kukavičjem stanu u Peterburgu, siromah, bolestan. Razmišlja o „probi". Upoznajemo ga: student prava koji je napustio studij. Susreće pijanog Marmeladova — sazna za Sonju. Prima majčino pismo (Dunja se treba udati za Lužina). Ubija <b>Alonu Ivanovnu</b> (lihvaricu) i njezinu polusestru <b>Lizavetu</b> (slučajno zatekla — svjedok). Nakon ubojstva — trauma, groznica.</div></li>
         <li class="b20-item"><div class="b20-num">2</div><div class="b20-txt"><b>II. dio</b> — <em>Bolest i paranoja</em>. Raskoljnikov u groznici. Posjeti policije (poziv zbog duga). Vrati blago na mjesto pod kamen. Dolazi prijatelj <b>Razumihin</b> (pomaže). Prvi susret s <b>Porfirijem Petrovičem</b> (istražitelj) u Razumihinovom stanu. Zosimov liječnik. Marmeladov umire pregažen konjima — Raskoljnikov predaje sve novca Katerini Ivanovnoj. Sonja ga vidi.</div></li>
-        <li class="b20-item"><div class="b20-num">3</div><div class="b20-txt"><b>III. dio</b> — <em>Intelektualna igra</em>. Dolazi majka i Dunja u Peterburg. Raskoljnikov odbija njihovu pomoć. <b>Drugi susret s Porfirijem</b> — Porfirije citira Raskoljnikovljev članak „O zločinu" (teorija nadčovjeka). Igra mačke i miša. Svidrigajlov se pojavljuje.</div></li>
+        <li class="b20-item"><div class="b20-num">3</div><div class="b20-txt"><b>III. dio</b> — <em>Intelektualna igra</em>. Dolazi majka i Dunja u Peterburg. Raskoljnikov odbija njihovu pomoć. <b>Drugi susret s Porfirijem</b> — Porfirije citira Raskoljnikovljev članak „O zločinu" (podjela na obične i neobične ljude). Igra mačke i miša. Svidrigajlov se pojavljuje.</div></li>
         <li class="b20-item"><div class="b20-num">4</div><div class="b20-txt"><b>IV. dio</b> — <em>Sonja</em>. Raskoljnikov ide Sonji. <em>Ona mu čita ulomak o uskrsnuću Lazara iz Ivanovog evanđelja</em>. Scena prekretnica. Raskoljnikov odlučuje reći joj sve. <b>Treći susret s Porfirijem</b> — Porfirije priznaje da zna, ali daje mu priliku da se sam prijavi. Pojava <em>Mikolke</em> (ličar koji „priznaje" ubojstvo).</div></li>
         <li class="b20-item"><div class="b20-num">5</div><div class="b20-txt"><b>V. dio</b> — <em>Priznanje Sonji</em>. Lužin optužuje Sonju krađe (podmetanje). Razotkrivanje. Raskoljnikov <b>priznaje Sonji</b> da je ubio. Ona plače, prihvaća ga. Reci mu: <em>„Otići ćemo zajedno u patnju."</em> Savjetuje predaju.</div></li>
         <li class="b20-item"><div class="b20-num">6</div><div class="b20-txt"><b>VI. dio</b> — <em>Rastanak i predaja</em>. Svidrigajlov ucjenjuje Dunju (zna za ubojstvo). Dunja ga ne voli — Svidrigajlov je <b>pusta</b>, ide na groblje, <em>ubija se</em>. Raskoljnikov ide Sonji — daje joj križ. <b>Predaje se</b> policiji.</div></li>
@@ -580,7 +580,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
       <div class="sc">
         <span class="sc-ico hchip go">MORALNA VERTIKALA</span>
         <div class="sc-name">Sonja Semjonovna Marmeladova</div>
-        <div class="sc-desc">18 godina. Kći pijanca Marmeladova. <em>Žuta kartica</em> — prisiljena na prostituciju da prehrani obitelj (Katerina Ivanovna + 3 polubrata). Duboko <b>pravoslavna</b>. Raskoljnikovu čita <em>Evanđelje po Ivanu — uskrsnuće Lazara</em>. Njen poziv: <em>„Pati — to je put."</em> <b>Simbol kršćanske ljubavi i iskupljenja.</b> Slijedi Raskoljnikova u Sibir. <em>Moralna vertikala romana</em> (<b>paralela s Tatjanom iz H06 Onjegina</b> — obje moralne vertikale kroz žrtvu).</div>
+        <div class="sc-desc">18 godina. Kći pijanca Marmeladova. <em>Žuta kartica</em> — prisiljena na prostituciju da prehrani obitelj (Katerina Ivanovna + 3 polubrata). Duboko <b>pravoslavna</b>. Raskoljnikovu čita <em>Evanđelje po Ivanu — uskrsnuće Lazara</em>. Nakon priznanja poziva ga da javno prizna zločin i prihvati patnju. <b>Simbol kršćanske ljubavi i iskupljenja.</b> Slijedi Raskoljnikova u Sibir. <em>Moralna vertikala romana</em> (<b>paralela s Tatjanom iz H06 Onjegina</b> — obje moralne vertikale kroz žrtvu).</div>
       </div>
 
       <div class="sc">
@@ -604,7 +604,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
       <div class="sc">
         <span class="sc-ico hchip br">PRIJATELJ</span>
         <div class="sc-name">Dmitrij Prokofjič Razumihin</div>
-        <div class="sc-desc">Student, Raskoljnikovljev odani prijatelj. <b>Razum</b> (ruski <em>razum</em> = razum, pamet) — u imenu. Zdrav, radišan, veseo — <em>antiteza Raskoljnikovu</em>. Brine o njemu dok je bolestan. Na kraju se ženi Dunjom. Predstavlja <b>alternativu</b>: što bi Raskoljnikov mogao biti bez teorije nadčovjeka.</div>
+        <div class="sc-desc">Student, Raskoljnikovljev odani prijatelj. <b>Razum</b> (ruski <em>razum</em> = razum, pamet) — u imenu. Zdrav, radišan, veseo — <em>antiteza Raskoljnikovu</em>. Brine o njemu dok je bolestan. Na kraju se ženi Dunjom. Predstavlja <b>alternativu</b>: što bi Raskoljnikov mogao biti bez podjele na obične i neobične ljude.</div>
       </div>
 
       <div class="sc">
@@ -728,22 +728,22 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
       </div>
     </div>
 
-    <!-- SEC 03 — Teorija nadčovjeka -->
-    <div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">03 · Teorija nadčovjeka — Raskoljnikovljev članak</div><div class="sec-line"></div></div>
+    <!-- SEC 03 — Obični i neobični ljudi -->
+    <div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">03 · Obični i neobični ljudi — Raskoljnikovljev članak</div><div class="sec-line"></div></div>
 
     <div class="box-int">
       <div class="box-int-lbl">💡 „O zločinu" — Raskoljnikovljev esej</div>
       <div class="box-int-txt">
-        Raskoljnikov je <em>pol godine prije ubojstva</em> objavio članak <b>„O zločinu"</b> u časopisu. U članku tvrdi: <em>ljudi se dijele na „obične" (većina) i „neobične" (nadčovjeci)</em>. Nadčovjeci imaju pravo <b>prekršiti zakon i moralne norme</b> ako vjeruju da time služe višem cilju. Primjeri: Napoleon, Muhamed, Newton. <em>„Napoleon je preko trupa prešao do svoje ideje — i sad ga zovemo velikim."</em> Raskoljnikov primjenjuje tu logiku na sebe: <b>„Jesam li ja vaš ili sam Napoleon?"</b>
+        Raskoljnikov je <em>prije ubojstva</em> objavio članak <b>„O zločinu"</b> u časopisu. U članku tvrdi: <em>ljudi se dijele na „obične" (većina) i „neobične"</em>. Po toj zamisli neobični mogu dopustiti svojoj savjesti da <b>prijeđe preko prepreke</b> kad je to nužno za ostvarenje njihove ideje. Kao primjere navodi Newtona i Napoleona. Porfirij ga pita bi li tu zamisao primijenio i na sebe.
       </div>
     </div>
 
     <div class="tbl">
       <div class="cr"><div class="ck br">UTILITARNI ARGUMENT</div><div class="cv"><em>„Lihvarica Alona je parazit — sisa krv siromasima. Ako je ubijem, imam njen novac → mogu nastaviti studij → mogu služiti društvu. Jedan zločin = stotinu dobrih djela."</em> Utilitarna matematika: 1 loš život < 100 spašenih.</div></div>
-      <div class="cr"><div class="ck go">INTELEKTUALNI ARGUMENT</div><div class="cv"><em>„Je li zakon apsolutan? Ili je napravljen samo za obične ljude?"</em> Raskoljnikov želi <b>testirati sebe</b> — je li nadčovjek ili nije. Ubojstvo nije samo čin, nego <em>filozofski eksperiment</em>.</div></div>
-      <div class="cr"><div class="ck t">POSTNAPOLEONSKI KOMPLEKS</div><div class="cv">Raskoljnikov pri kraju priznaje Sonji: <em>„Želio sam biti Napoleon — to je sve."</em> Zločin nije bio za novac (nije ga ni iskoristio), nego <b>za samopotvrdu</b>. Kad shvati da je <em>obični ubojica</em>, a ne nadčovjek, slama se.</div></div>
-      <div class="cr"><div class="ck re">DOSTOJEVSKOV ODGOVOR</div><div class="cv"><b>Teorija ne funkcionira.</b> Raskoljnikov <em>psihološki ne može</em> nositi ubojstvo — savjest ga pokazuje. Čak i nadčovjek ima dušu koja se buni. <em>Čovjek nije samo intelekt</em> — ima osjećaje, vjeru, grižnju. Odbacivanjem moralnih normi, uništava i sebe (Svidrigajlov = self-destruct).</div></div>
-      <div class="cr"><div class="ck pa">NIETZSCHEOVA VEZA</div><div class="cv"><b>Raskoljnikovljeva teorija anticipira Nietzscheovog Übermensch-a</b> (<em>„Tako je govorio Zaratustra"</em>, 1883.). Ironija: Nietzsche je bio obožavatelj Dostojevskog („najdublji psiholog"). <em>Dostojevski kritizira nadčovjeka PRIJE nego ga Nietzsche formulira.</em></div></div>
+      <div class="cr"><div class="ck go">INTELEKTUALNI ARGUMENT</div><div class="cv"><em>„Je li zakon apsolutan? Ili je napravljen samo za obične ljude?"</em> Raskoljnikov želi <b>testirati sebe</b> — pripada li po svojem shvaćanju neobičnim ljudima. Ubojstvo nije samo čin, nego <em>filozofski eksperiment</em>.</div></div>
+      <div class="cr"><div class="ck t">POSTNAPOLEONSKI KOMPLEKS</div><div class="cv">Raskoljnikov pri kraju priznaje Sonji: <em>„Želio sam biti Napoleon — to je sve."</em> Zločin nije bio za novac (nije ga ni iskoristio), nego <b>za samopotvrdu</b>. Iskustvo zločina i krivnje dovodi u pitanje sliku koju ima o sebi.</div></div>
+      <div class="cr"><div class="ck re">DOSTOJEVSKOV ODGOVOR</div><div class="cv"><b>Teorija ne funkcionira.</b> Raskoljnikov <em>psihološki ne može</em> nositi ubojstvo — savjest ga pokazuje. <em>Čovjek nije samo intelekt</em> — ima osjećaje, vjeru, grižnju. Odbacivanjem moralnih normi, uništava i sebe (Svidrigajlov = self-destruct).</div></div>
+      <div class="cr"><div class="ck pa">NIETZSCHEOVA VEZA</div><div class="cv">Ovu podjelu možeš usporediti s Nietzscheovim kasnijim pojmom <em>Übermensch</em> iz djela <em>Tako je govorio Zaratustra</em>. Raskoljnikov u svojem članku razmatra kada pojedinac smije prijeći preko prepreke radi ideje. Nietzscheov pojam otvara pitanje prevrednovanja vrijednosti.</div></div>
     </div>
 
     <!-- 3 PORFIRIJEVA SUSRETA — interaktivni timeline -->
@@ -981,7 +981,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
           <li><b>Uvod-razrada-zaključak.</b> Središnja tvrdnja u uvodu, 2–3 argumenta u razradi, zaključak koji vraća na tezu.</li>
           <li><b>Jasna središnja tvrdnja.</b> 1 rečenica u uvodu — ne više, ne manje.</li>
           <li><b>Kontekst autora i djela.</b> Dostojevski (1821.–1881.), <em>Zločin i kazna</em> (1866.), psihološki realizam, 6 dijelova + epilog.</li>
-          <li><b>Bar 1 citat.</b> „Pati — to je put." / „Jesam li vaš ili Napoleon?" / „Nova priča počinje…"</li>
+          <li><b>Dokaz iz teksta.</b> U svojem izdanju pronađi Sonjin savjet nakon priznanja i poveži ga s njezinim razumijevanjem iskupljenja.</li>
           <li><b>Bar 1 književnoteorijski pojam.</b> <em>Psihološki realizam / polifonija / dvojnik / ispovijed / unutarnji monolog / nihilizam / suvišan čovjek / roman ideja</em>.</li>
           <li><b>Povezivanje s drugim djelom.</b> Onjegin (H06, Tatjana → Sonja kao moralna vertikala), Werther (H05, suvišan čovjek), Hamlet (H03, unutarnji monolog), Kafka Preobražaj (H08 ako dolazi, alijenacija).</li>
           <li><b>Hrvatski pravopis.</b> <em>Navodnici „…"</em>, ne ""\\". Dostojevski, ne Dostoyevsky. Raskoljnikov, ne Raskolnikov.</li>
@@ -1085,7 +1085,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
         </div>
         <div class="cit-txt">„Običan čovjek je dužan biti poslušan — nema prava prekršiti zakon. A neobičan čovjek ima pravo… pravo prolaziti preko leša u ime svoje ideje."</div>
         <div class="cit-tez-row"><button type="button" class="cit-tez" onclick="citFilterByTez(1, this)">T1</button><button type="button" class="cit-tez" onclick="citFilterByTez(3, this)">T3</button></div>
-        <div class="cit-use"><b>Kada koristiti</b> <b>temeljni citat za Tezu 1 i 3</b> — teorija nadčovjeka. Raskoljnikov u članku „O zločinu" dijeli ljude na obične i neobične. <em>Anticipira Nietzscheovog Übermensch-a.</em> Neizostavan za esej o teoriji.</div>
+        <div class="cit-use"><b>Kada koristiti</b> <b>temeljni citat za Tezu 1 i 3</b> — podjela na obične i neobične ljude. Raskoljnikov u članku „O zločinu" dijeli ljude na obične i neobične. Neizostavan za esej o teoriji.</div>
       </div>
 
       <div class="cit-card must-know" data-cat="raskolj" data-cit-id="h07c02" data-diff="basic" data-tez="1,3">
@@ -1700,7 +1700,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
         </div>
         <div class="cit-txt">„Dostojevski je jedini psiholog od kojeg sam nešto naučio."</div>
         <div class="cit-tez-row"><button type="button" class="cit-tez" onclick="citFilterByTez(3, this)">T3</button><button type="button" class="cit-tez" onclick="citFilterByTez(4, this)">T4</button></div>
-        <div class="cit-use"><b>Kada koristiti</b> <em>Nietzsche o Dostojevskom</em>. Ironija: Dostojevski kritizira <b>nadčovjeka prije</b> nego Nietzsche ga formulira. Nietzsche priznaje njegov utjecaj. Za Tezu 3 i Tezu 4. <em>Most prema modernoj filozofiji</em>.</div>
+        <div class="cit-use"><b>Kada koristiti</b> <em>Nietzsche o Dostojevskom</em>. Usporedi dva različita pogleda na odnos pojedinca i vrijednosti. Nietzsche je Dostojevskog cijenio kao psihologa. Za Tezu 3 i Tezu 4. <em>Most prema modernoj filozofiji</em>.</div>
       </div>
 
       <div class="cit-card" data-cat="kontekst" data-cit-id="h07c32" data-diff="advanced" data-tez="3">
@@ -1789,10 +1789,18 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
 
     <div class="mg-intro">Klikni jedan element s lijeve strane, pa njegov par s desne. Pogrešne veze se resetiraju.</div>
 
-    <div class="practice-group" data-feature="drill-matching">
+    <div class="pro-gate" data-feature="drill-matching">
       <div class="mg-board" id="mg-board"></div>
     <div class="mg-stats"><span>spareno: <b id="mg-score">0</b> / <span id="mg-total">7</span></span></div>
+      <div class="pro-gate-overlay">
+        <div class="pro-gate-fade"></div>
+        <div class="pro-gate-cta">
+          <div class="pro-gate-label">9 <b>pair matching</b> vježbi — djelo → autor · pojam → epoha · stil → autor</div>
+          <a class="pro-gate-btn" href="/pricing?ctx=drill_matching_h07">Otključaj — 9,99€/mj</a>
+          <div class="pro-gate-meta">Otkaži bilo kad · Free trial 7 dana</div>
+        </div>
       </div>
+    </div>
 
     <div class="nav-row">
       <span class="nb" onclick="sw(4)">← Pojmovnik</span>
@@ -1812,7 +1820,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
     <div class="box-int">
       <div class="box-int-lbl">🧠 Kviz — testiraj znanje iz cijelog poglavlja</div>
       <div class="box-int-txt">
-        Format identičan maturi — zadaci višestrukog izbora s 4 odgovora. Pokriva sve dijelove: Dostojevski i Zločin i kazna (likovi, radnja, teorija nadčovjeka, Sonja kao moralna vertikala), realizam kao epoha (polifonija, psihološki realizam, dvojnik, ispovijed), i kontekst (Balzac, Flaubert, Dickens, Tolstoj, nihilizam). Na kraju dobivaš ocjenu + pregled promašenih pitanja.
+        Format identičan maturi — zadaci višestrukog izbora s 4 odgovora. Pokriva sve dijelove: Dostojevski i Zločin i kazna (likovi, radnja, podjela na obične i neobične ljude, Sonja kao moralna vertikala), realizam kao epoha (polifonija, psihološki realizam, dvojnik, ispovijed), i kontekst (Balzac, Flaubert, Dickens, Tolstoj, nihilizam). Na kraju dobivaš ocjenu + pregled promašenih pitanja.
       </div>
     </div>
 
@@ -1895,7 +1903,7 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
           <div class="minirev-card"><div class="minirev-card-lbl">📌 Djelo i korpus</div><div class="minirev-card-val"><b>Dostojevski: Zločin i kazna</b> kao vrhunac psihološkog realizma i etičkog romana 19. stoljeća.</div></div>
           <div class="minirev-card"><div class="minirev-card-lbl">📌 Kontekst</div><div class="minirev-card-val"><b>Realizam</b> analizira društvo, siromaštvo, institucije i unutarnje mehanizme ljudske savjesti.</div></div>
           <div class="minirev-card"><div class="minirev-card-lbl">📌 Likovi</div><div class="minirev-card-val"><b>Raskoljnikov, Sonja, Porfirij, Svidrigajlov, Dunja</b> — sukob ideje, zakona i moralne obnove.</div></div>
-          <div class="minirev-card"><div class="minirev-card-lbl">📌 Središnji sukob</div><div class="minirev-card-val"><b>Teorija nadčovjeka vs savjest</b>; zločin otvara pitanje granica racionalizacije i odgovornosti.</div></div>
+          <div class="minirev-card"><div class="minirev-card-lbl">📌 Središnji sukob</div><div class="minirev-card-val"><b>Raskoljnikovljeva teorija i savjest</b>; zločin otvara pitanje granica racionalizacije i odgovornosti.</div></div>
           <div class="minirev-card"><div class="minirev-card-lbl">📌 Pojmovi</div><div class="minirev-card-val"><b>psihološki realizam, polifonija, unutarnji monolog, krivnja, iskupljenje</b>.</div></div>
           <div class="minirev-card"><div class="minirev-card-lbl">📌 Simboli</div><div class="minirev-card-val"><b>žuta boja, broj 7, Lazar, križ, Peterburg/Sibir</b> — simbolički sustav romana.</div></div>
           <div class="minirev-card"><div class="minirev-card-lbl">📌 Most</div><div class="minirev-card-val">› Prijelaz prema moderni: raspad stabilnog subjekta, kriza identiteta i fragmentirana svijest.</div></div>
@@ -1907,26 +1915,34 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
 
     <div class="exam-prompt"><div class="exam-prompt-ttl">📌 Kako se realizam i Zločin i kazna mogu pojaviti na ispitu</div><div class="exam-prompt-task">Analiziraj kako Dostojevski kroz lik Raskoljnikova prikazuje sukob ideje, društvene zbilje i savjesti. Objasni ulogu Sonje i Porfirija u procesu moralne transformacije te pokaži zašto je roman temelj modernog psihološkog pripovijedanja.</div><div class="exam-prompt-tips"><div class="exam-tip"><b>📌 Struktura eseja</b>Uvod (50-60 r.) · 3 razradna odlomka (~120 r. svaki: teorija zločina, psihološka kriza, iskupljenje) · zaključak (60-70 r.) = ~470 r.</div><div class="exam-tip"><b>📌 Citati</b>Koristi 2-3 citata: „Jesam li ja drhtava uš ili čovjek?”, ulomak o patnji, završni motiv epiloga.</div><div class="exam-tip"><b>📌 Povezivanje</b>Poveži H06 i H07: od romantičarske iznimke prema realističkoj analizi društva i psihe; naznači most prema moderni.</div><div class="exam-tip"><b>📚 Pojmovi</b>Psihološki realizam · polifonija · unutarnji monolog · krivnja · iskupljenje · etička odgovornost.</div></div></div>
 
-    <div class="practice-group" data-feature="checkpoint-tracking">
+    <div class="pro-gate" data-feature="checkpoint-tracking">
       <div class="cp-grid" id="cp-grid">
       <div class="cp-item" onclick="cpToggle(this)"><div class="cp-box">?</div><div>Znam tko je napisao <b>Zločin i kaznu</b> i kada (Dostojevski, 1866., obvezatno čitanje 2027)</div><span class="cp-hint">Dostojevski</span></div>
       <div class="cp-item" onclick="cpToggle(this)"><div class="cp-box">?</div><div>Mogu ispričati <b>kompoziciju u 6 dijelova + Epilog</b> (zločin → paranoja → Porfirij → Sonja → priznanje → predaja → Sibir)</div><span class="cp-hint">Zločin i kazna</span></div>
       <div class="cp-item" onclick="cpToggle(this)"><div class="cp-box">?</div><div>Znam ključne likove — <b>Raskoljnikov, Sonja, Porfirij, Svidrigajlov, Dunja, Razumihin, Marmeladov, Katerina</b></div><span class="cp-hint">Likovi</span></div>
-      <div class="cp-item" onclick="cpToggle(this)"><div class="cp-box">?</div><div>Razumijem <b>teoriju nadčovjeka</b> — obični vs neobični, Napoleon, utilitarni argument, anticipacija Nietzschea</div><span class="cp-hint">Teorija</span></div>
+      <div class="cp-item" onclick="cpToggle(this)"><div class="cp-box">?</div><div>Razumijem <b>podjelu na obične i neobične ljude</b> — obični i neobični ljudi, Napoleon kao primjer, Porfirijeva pitanja</div><span class="cp-hint">Teorija</span></div>
       <div class="cp-item" onclick="cpToggle(this)"><div class="cp-box">?</div><div>Znam što je <b>psihološki realizam, polifonija, dvojnik, ispovijed</b> (Dostojevski specifičnosti)</div><span class="cp-hint">Pojmovnik</span></div>
       <div class="cp-item" onclick="cpToggle(this)"><div class="cp-box">?</div><div>Razumijem <b>simboliku</b> — broj 7, žuta boja, uskrsnuće Lazara, Peterburg vs Sibir, križ</div><span class="cp-hint">Simbolika</span></div>
       <div class="cp-item" onclick="cpToggle(this)"><div class="cp-box">?</div><div>Imam <b>barem 2 teze</b> za esej (Raskoljnikov kao tragičan junak, Sonja moralna vertikala, kritika nihilizma, psihološki realizam, Sonja+Dunja žensko žrtvovanje)</div><span class="cp-hint">Esej</span></div>
-      <div class="cp-item" onclick="cpToggle(this)"><div class="cp-box">?</div><div>Znam <b>3 citata</b> napamet („Jesam li vaš ili Napoleon?", „Pati — to je put", „Nova priča počinje...")</div><span class="cp-hint">Citatnik</span></div>
+      <div class="cp-item" onclick="cpToggle(this)"><div class="cp-box">?</div><div>Mogu u vlastitom izdanju pronaći <b>tri mjesta</b> i povezati ih s konkretnim prizorima</div><span class="cp-hint">Citatnik</span></div>
       <div class="cp-item" onclick="cpToggle(this)"><div class="cp-box">?</div><div>Prepoznajem <b>kontekst realizma</b> — Balzac, Flaubert, Dickens, Tolstoj, nihilizam, suvišan čovjek (Onjegin → Raskoljnikov)</div><span class="cp-hint">Realizam</span></div>
       <div class="cp-item" onclick="cpToggle(this)"><div class="cp-box">?</div><div>Kviz <b>prošao s 75%+</b></div><span class="cp-hint">Kviz</span></div>
     </div>
+      <div class="pro-gate-overlay">
+        <div class="pro-gate-fade"></div>
+        <div class="pro-gate-cta">
+          <div class="pro-gate-label"><b>Checkpoint tracking</b> kroz sva 28+22 poglavlja · napredak se sprema · graf spremnosti za maturu</div>
+          <a class="pro-gate-btn" href="/pricing?ctx=checkpoint_h07">Otključaj — 9,99€/mj</a>
+          <div class="pro-gate-meta">Otkaži bilo kad · Free trial 7 dana</div>
+        </div>
       </div>
+    </div>
 
     <div class="cp-final" id="cp-final">
       <div class="cp-final-ico">🎉</div>
       <div class="cp-final-title">H07 ZAVRŠENO!</div>
       <div class="cp-final-msg">
-        Savladao si <strong>Realizam + Dostojevskog</strong>. <em>Zločin i kazna</em> — obvezatno čitanje 2027 — u džepu. Teorija nadčovjeka, psihološki realizam, polifonija, Sonja kao moralna vertikala, Epilog u Sibiru — sve ti je jasno. Sljedeći korak: <b>H08 — Kafka Preobražaj</b> (također obvezatno 2027). Od Raskoljnikova (čovjek koji misli da je nadčovjek) do Gregora Samse (čovjek koji se budi kao kukac) — <em>alijenacija, transformacija, svijet koji više ne razumije</em>. Moderna književnost nastavlja Dostojevski put unutra.
+        Savladao si <strong>Realizam + Dostojevskog</strong>. <em>Zločin i kazna</em> — obvezatno čitanje 2027 — u džepu. Obični i neobični ljudi, psihološki realizam, polifonija, Sonja kao moralna vertikala, Epilog u Sibiru — sve ti je jasno. Sljedeći korak: <b>H08 — Kafka Preobražaj</b> (također obvezatno 2027). Od Raskoljnikova (čovjek koji misli da je nadčovjek) do Gregora Samse (čovjek koji se budi kao kukac) — <em>alijenacija, transformacija, svijet koji više ne razumije</em>. Moderna književnost nastavlja Dostojevski put unutra.
       </div>
       <div class="cp-actions">
         <button class="fcb primary" onclick="/* signup uklonjen */">H08 · Kafka Preobražaj →</button>
@@ -1939,8 +1955,8 @@ const BODY_HTML = `<a href="#main" class="skip-link">Preskači na sadržaj</a>
       <div class="upsell" style="margin-top:24px;text-align:left" data-upsell-ctx="checkpoint_finale" data-upsell-target="discere" data-upsell-id="cp_discere">
         <div class="upsell-ico wordmark">Discere</div>
         <div class="upsell-body">
-          <div class="upsell-title">Službeni ispiti besplatni su uz račun</div>
-          <div class="upsell-desc"><strong>Završio si H07 — sada testiraj u stvarnim uvjetima.</strong> Dostojevski, Zločin i kazna, teorija nadčovjeka, realizam kao epoha, psihološki realizam — ponovi te pojmove za čitanje i teoriju književnosti. <em>Zločin i kazna = obvezatno čitanje 2027.</em> Riješi simulaciju s timerom i automatskim ocjenjivanjem.</div>
+          <div class="upsell-title">Simulator mature <span class="upsell-badge standard">STANDARD</span> <span class="upsell-badge" style="color:var(--t3);border-color:var(--bdm);background:transparent;font-size:8px">9,99 €/mj · uklj. u PRO</span></div>
+          <div class="upsell-desc"><strong>Završio si H07 — sada testiraj u stvarnim uvjetima.</strong> Dostojevski, Zločin i kazna, podjela na obične i neobične ljude, realizam kao epoha, psihološki realizam — ponovi te pojmove za čitanje i teoriju književnosti. <em>Zločin i kazna = obvezatno čitanje 2027.</em> Riješi simulaciju s timerom i automatskim ocjenjivanjem.</div>
         </div>
         <a href="/discere?subject=hrvatski&topic=dostojevski&ctx=h07_checkpoint" class="upsell-cta" onclick="track('upsell_click',{ctx:'checkpoint_finale',target:'discere'},'conversion')">Isprobaj →</a>
       </div>
@@ -2240,12 +2256,12 @@ button:focus-visible,a:focus-visible,.tab:focus-visible,.cp-item:focus-visible,.
 const STYLES_CSS = SHARED_LIT_CSS + '\n' + CHAPTER_CSS_DELTA;
 const SCRIPTS_JS = `(function initRelGraph(){
         var REL_INFO={
-          raskolj:{name:'Rodion Raskoljnikov',desc:'Protagonist. 23 godine, bivši student prava. Autor teorije nadčovjeka. Ubija Alonu i Lizavetu. Prolazi kroz paranoju, priznaje Sonji, predaje se, ide u Sibir — iskupljenje.'},
-          sonja:{name:'Sonja Marmeladova',desc:'Moralna vertikala. 18 godina, prostitutka iz nužde, pravoslavna. Čita Raskoljnikovu evanđelje (uskrsnuće Lazara). Zove ga na pokoru („Pati — to je put"). Prati ga u Sibir.'},
+          raskolj:{name:'Rodion Raskoljnikov',desc:'Protagonist. 23 godine, bivši student prava. Autor podjele na obične i neobične ljude. Ubija Alonu i Lizavetu. Prolazi kroz paranoju, priznaje Sonji, predaje se, ide u Sibir — iskupljenje.'},
+          sonja:{name:'Sonja Marmeladova',desc:'Moralna vertikala. 18 godina, prostitutka iz nužde, pravoslavna. Čita Raskoljnikovu evanđelje (uskrsnuće Lazara). Poziva ga na javno priznanje i prihvaćanje patnje. Prati ga u Sibir.'},
           porfirije:{name:'Porfirij Petrovič',desc:'Istražitelj. Zna od početka — kroz 3 psihološka susreta vodi Raskoljnikova do priznanja. Intelektualni dvojnik. Savjetuje: sam se predaj — dobit ćeš blaže.'},
           svidri:{name:'Svidrigajlov',desc:'Cinični dvojnik Raskoljnikovljev — ista filozofija, bez grižnje savjesti. Bivši Dunjin poslodavac. Ucjenjuje je. Pokušaj silovanja. Ubija se na mostu — njegov kraj je što bi R. bio bez Sonje.'},
           dunja:{name:'Avdotja „Dunja" Raskoljnikova',desc:'Raskoljnikovljeva sestra. Pristaje na brak s Lužinom zbog brata. Gađa Svidrigajlova pistoljem. Udaje se za Razumihina. Paralela Sonji — aktivna moralnost.'},
-          razumihin:{name:'Dmitrij Razumihin',desc:'Raskoljnikovljev odani prijatelj, student. Ime od rus. razum. Zdrav, radišan — antiteza Raskoljnikovu. Ženi se Dunjom. Alternativa teoriji nadčovjeka.'},
+          razumihin:{name:'Dmitrij Razumihin',desc:'Raskoljnikovljev odani prijatelj, student. Ime od rus. razum. Zdrav, radišan — antiteza Raskoljnikovu. Ženi se Dunjom. Alternativa podjeli na obične i neobične ljude.'},
           marmeladov:{name:'Semjon Marmeladov',desc:'Sonjin otac. Bivši činovnik, propio se. Pijani monolog u kafani otvara roman. Umire pregažen konjima. Simbol sloma dostojanstva pod siromaštvom.'},
           katerina:{name:'Katerina Ivanovna',desc:'Sonjina maćeha. Nekad plemkinja, sada tuberkuloza i bijeda. Nagovara Sonju na žutu karticu. Umire na ulici iskašljujući krv — „Umrijet ću kao pas!"'},
           alona:{name:'Alona Ivanovna + Lizaveta',desc:'Žrtve zločina. Alona — škrta lihvarica (planirana žrtva). Lizaveta — njena krotka polusestra (neplanirana, Sonjina prijateljica). Dvije žrtve: Raskoljnikov nije računao s nevinim životom.'}
@@ -2722,15 +2738,15 @@ var DIAG_QUESTIONS = [
     topic: "Kompozicija romana"
   },
   {
-    q: "Kako se zove Raskoljnikovljeva teorija?",
+    q: "Na koje dvije skupine Raskoljnikov dijeli ljude u članku O zločinu?",
     opts: [
-      "Teorija utilitarizma",
-      "Teorija revolucije",
-      "Teorija nadčovjeka (O zločinu)",
-      "Teorija altruizma"
+      "Na bogate i siromašne",
+      "Na vjernike i nevjernike",
+      "Na obične i neobične ljude",
+      "Na krivce i svjedoke"
     ],
     correct: 2,
-    topic: "Teorija nadčovjeka"
+    topic: "Obični i neobični ljudi"
   },
   {
     q: 'Koju scenu Sonja čita Raskoljnikovu?',
@@ -2863,7 +2879,7 @@ function diagFinish(){
     rec = 'Ne brini — zato si tu. Idi <b>tab po tab redom</b> (Teorija → Zločin i kazna → Esej alat). Ne preskači. Završi s <b>Drillom i Kvizom</b> kao provjera.';
   } else {
     msg = '🌱 Početna točka — sve je pred tobom.';
-    rec = 'Realizam je zahtjevna epoha, ali strukturirana — Dostojevski kao centar, Balzac i Flaubert kao kontekst. Prati redoslijed tabova, ne žuri. <b>Cilj #1:</b> razumjeti Raskoljnikova — 8 likova, 6 dijelova kompozicije, teoriju nadčovjeka, Sonju kao moralnu vertikalu (Tab 1, sekcije 01–05). Kad to imaš, sve ostalo dolazi prirodno.';
+    rec = 'Realizam je zahtjevna epoha, ali strukturirana — Dostojevski kao centar, Balzac i Flaubert kao kontekst. Prati redoslijed tabova, ne žuri. <b>Cilj #1:</b> razumjeti Raskoljnikova — 8 likova, 6 dijelova kompozicije, podjelu na obične i neobične ljude, Sonju kao moralnu vertikalu (Tab 1, sekcije 01–05). Kad to imaš, sve ostalo dolazi prirodno.';
   }
   if(msgEl) msgEl.textContent = msg;
   if(recEl) recEl.innerHTML = rec;
@@ -2935,89 +2951,7 @@ function closeFeedbackModal(){
 }
 
 function submitFeedback(ev){
-  ev.preventDefault();
-  var msgEl = document.getElementById('fb-message');
-  var emailEl = document.getElementById('fb-email');
-  var btn = document.getElementById('fb-submit');
-  var fbMsg = document.getElementById('fb-msg');
-  var typeEl = document.querySelector('input[name="fb-type"]:checked');
-
-  var message = (msgEl && msgEl.value || '').trim();
-  var email = (emailEl && emailEl.value || '').trim().toLowerCase();
-  var feedbackType = (typeEl && typeEl.value) || 'general';
-
-  // Validacija
-  if(message.length < 3){
-    if(fbMsg){fbMsg.className='modal-msg show error'; fbMsg.textContent='✗ Poruka mora imati barem 3 znaka.'}
-    return false;
-  }
-  if(message.length > 5000){
-    if(fbMsg){fbMsg.className='modal-msg show error'; fbMsg.textContent='✗ Poruka ne smije biti duža od 5000 znakova.'}
-    return false;
-  }
-  if(email && !/^[a-z0-9._%+-]+@[a-z0-9.-]+\\.[a-z]{2,}$/i.test(email)){
-    if(fbMsg){fbMsg.className='modal-msg show error'; fbMsg.textContent='✗ E-mail adresa nije valjana (ostavi prazno ako ne želiš odgovor).'}
-    return false;
-  }
-
-  btn.disabled = true;
-  btn.textContent = 'Šaljem...';
-  if(fbMsg){fbMsg.className='modal-msg'}
-
-  var payload = {
-    p_message: message,
-    p_feedback_type: feedbackType,
-    p_email: email || null,
-    p_subject: CURRENT_CHAPTER.subject,
-    p_chapter_code: CURRENT_CHAPTER.code,
-    p_tab_index: lsLoad('mt.hrv.h07.tab', 0),
-    p_url: window.location.href,
-    p_viewport_width: window.innerWidth,
-    p_viewport_height: window.innerHeight
-  };
-
-  // Offline / placeholder mode — simulate success
-  if(SUPABASE_URL.indexOf('your-project') >= 0){
-    setTimeout(function(){
-      if(fbMsg){fbMsg.className='modal-msg show success'; fbMsg.textContent='✓ Hvala! Poruka primljena. (Offline način — nije stvarno poslano)'}
-      var form = document.getElementById('fb-form');
-      if(form) form.style.display = 'none';
-      track('feedback_submit', {type: feedbackType, offline: true}, 'engagement');
-      soundOk();
-      setTimeout(closeFeedbackModal, 2400);
-    }, 600);
-    return false;
-  }
-
-  fetch(SUPABASE_URL + '/rest/v1/rpc/submit_feedback', {
-    method: 'POST',
-    headers: {
-      'apikey': SUPABASE_ANON_KEY,
-      'Authorization': 'Bearer ' + SUPABASE_ANON_KEY,
-      'Content-Type': 'application/json'
-    },
-    body: JSON.stringify(payload)
-  }).then(function(r){return r.json()}).then(function(res){
-    if(res && res.success){
-      if(fbMsg){fbMsg.className='modal-msg show success'; fbMsg.textContent='✓ '+(res.message || 'Hvala! Primili smo tvoju poruku.')}
-      var form = document.getElementById('fb-form');
-      if(form) form.style.display = 'none';
-      track('feedback_submit', {type: feedbackType, has_email: !!email}, 'engagement');
-      soundOk();
-      setTimeout(closeFeedbackModal, 2400);
-    } else {
-      if(fbMsg){fbMsg.className='modal-msg show error'; fbMsg.textContent='✗ '+((res && res.message) || 'Nešto je pošlo krivo. Pokušaj ponovo ili pošalji e-mail direktno.')}
-      btn.disabled = false;
-      btn.textContent = 'Pošalji →';
-      soundNg();
-    }
-  }).catch(function(){
-    if(fbMsg){fbMsg.className='modal-msg show error'; fbMsg.textContent='✗ Greška u mreži. Pošalji e-mail na maturirajgreske@gmail.com'}
-    btn.disabled = false;
-    btn.textContent = 'Pošalji →';
-  });
-
-  return false;
+  return window.__mtPrijava(ev);
 }
 
 /* ══ LOCKED SIDEBAR LINK → OPEN MODAL ══ */
@@ -3645,15 +3579,51 @@ function initSidebar(){
   if(progPct) progPct.textContent = pct + '%';
 }
 
+/* ══ TIER DETECTION + PROGATE ══
+   Čita user tier iz localStorage (dev/free preview) ili Supabase session
+   (production). Postavlja body[data-tier] atribut koji CSS-om kontrolira
+   sve .pro-gate wrapere.
+*/
+function detectTier(){
+  /* Production: dohvati iz Supabase sessije (async, cachea rezultat) */
+  /* Development: localStorage override za testing */
+  var override = null;
+  override = window.__mtPlan;
+  return override || 'free';
+}
 
+function applyTier(){
+  var tier = detectTier();
+  document.body.setAttribute('data-tier', tier);
+  /* Progate CTA linkove obogaćujemo s kontekstom (koji feature je gated) */
+  document.querySelectorAll('.pro-gate').forEach(function(gate){
+    var feat = gate.getAttribute('data-feature') || 'generic';
+    var btn = gate.querySelector('.pro-gate-btn');
+    if(btn && !btn.href.includes('ctx=')){
+      var sep = btn.href.indexOf('?') >= 0 ? '&' : '?';
+      btn.href = btn.href + sep + 'ctx=' + feat + '_' +
+                 ((typeof CURRENT_CHAPTER !== 'undefined' && CURRENT_CHAPTER.code) || 'unknown');
+    }
+    /* Track impression — koji gate je viđen */
+    if(tier === 'free'){
+      track('paywall_impression', {
+        feature: feat,
+        chapter: (typeof CURRENT_CHAPTER !== 'undefined' && CURRENT_CHAPTER.code) || ''
+      }, 'conversion');
+    }
+  });
+}
+
+
+/* Init kaskada */
 if(document.readyState === 'loading'){
   document.addEventListener('DOMContentLoaded', function(){
     initSidebar();
-
+    applyTier();
   });
 } else {
   initSidebar();
-
+  applyTier();
 }
 
 
@@ -3681,6 +3651,74 @@ document.addEventListener('keydown', function(e){
 });
 
 /* ══ FC (Flashcards) paywall — free tier limit ══ */
+var FC_FREE_LIMIT = 5;
+function fcIsPaid(){
+  var t = (document.body.getAttribute('data-tier')||'free');
+  return t === 'standard' || t === 'pro';
+}
+function fcShowPaywall(){
+  var wrap = document.querySelector('.fc-wrap');
+  if(!wrap) return;
+  var existing = document.getElementById('fc-paywall');
+  if(existing){existing.scrollIntoView({behavior:'smooth',block:'center'});return;}
+  var chapter = (typeof CURRENT_CHAPTER !== 'undefined' && CURRENT_CHAPTER.code) || 'unknown';
+  var html = '<div id="fc-paywall" class="drill-paywall" data-feature="drill-flashcards">' +
+             '<div class="drill-paywall-ico">🔓</div>' +
+             '<div class="drill-paywall-title">15 više kartica + Matching + Spaced repetition</div>' +
+             '<div class="drill-paywall-sub">Drill je aktivno učenje — 4× efikasnije od pasivnog čitanja. Svih 20 kartica + 9 pair matchingov.</div>' +
+             '<a class="pro-gate-btn" href="/pricing?ctx=drill_flashcards_' + chapter + '">Otključaj — 9,99€/mj</a>' +
+             '<div class="pro-gate-meta">Otkaži bilo kad · Free trial 7 dana</div>' +
+             '</div>';
+  wrap.insertAdjacentHTML('afterend', html);
+  if(typeof track === 'function'){
+    track('paywall_impression', {feature:'drill-flashcards', chapter:chapter, at_card:fcIdx}, 'conversion');
+  }
+}
+
+/* ══ Quiz paywall — free tier limit ══ */
+var QZ_FREE_LIMIT = 5;
+function qzIsPaid(){
+  var t = (document.body.getAttribute('data-tier')||'free');
+  return t === 'standard' || t === 'pro';
+}
+function qzShowPaywall(){
+  var app = document.getElementById('qz-app');
+  if(!app) return;
+  var chapter = (typeof CURRENT_CHAPTER !== 'undefined' && CURRENT_CHAPTER.code) || 'unknown';
+  app.innerHTML = '<div class="qz-paywall"><div class="qz-paywall-ico">🎯</div>' +
+    '<div class="qz-paywall-label">Odgovorio si ' + qzState.score + ' / ' + QZ_FREE_LIMIT + ' pitanja u free verziji</div>' +
+    '<div class="qz-paywall-sub">Standard tier otključava svih <b>20 pitanja</b> + <b>score tracking</b> + <b>wrong answers review</b>.</div>' +
+    '<a class="pro-gate-btn" href="/pricing?ctx=quiz_full_' + chapter + '">Otključaj kviz — 9,99€/mj</a>' +
+    '<div class="pro-gate-meta">Otkaži bilo kad · Free trial 7 dana</div></div>';
+  if(typeof track === 'function'){
+    track('paywall_impression', {feature:'quiz-full', chapter:chapter, at_q:qzState.idx}, 'conversion');
+  }
+}
+
+
+
+/* Override applyTier — direktan atribut-toggle umjesto CSS cascade ovisnosti
+   (jsdom CSS parser ne parsa sva pravila u nekim velikim fajlovima) */
+var _origApplyTier = typeof applyTier === 'function' ? applyTier : null;
+function applyGateState(){
+  var tier = (document.body.getAttribute('data-tier')||'free');
+  var hidden = tier === 'standard' || tier === 'pro';
+  document.querySelectorAll('.pro-gate-overlay').forEach(function(ov){
+    ov.setAttribute('data-gate-state', hidden ? 'hidden' : 'visible');
+  });
+}
+/* Wrap original applyTier da nakon tier promjene toggle-a gate state */
+applyTier = function(){
+  if(_origApplyTier) _origApplyTier.apply(this, arguments);
+  applyGateState();
+};
+/* Apply na load */
+if(document.readyState === 'loading'){
+  document.addEventListener('DOMContentLoaded', applyGateState);
+} else {
+  applyGateState();
+}
+
 function sw(i){
   // Track prethodni tab duration
   var prevTab = lsLoad('mt.hrv.h07.tab', null);
@@ -3828,7 +3866,7 @@ function dismissRestore(){
    ═══════════════════════════════════════════ */
 var FC_CARDS=[
   {front:'Kako se zove protagonist Zločina i kazne?',back:'<b>Rodion Romanovič Raskoljnikov</b> — 23 godine, bivši student prava iz Peterburga. Ime od rus. <em>raskoljnik</em> = raskolnik, skismaatik — <b>onaj koji se odvojio od zajednice i Boga</b>.'},
-  {front:'Koju teoriju Raskoljnikov razvija?',back:'<b>Teorija nadčovjeka</b> iz članka <em>„O zločinu"</em>. Ljudi se dijele na <em>obične</em> (poslušni masi) i <em>neobične</em> (nadčovjeci — Napoleon, Muhamed, Newton). Neobični imaju pravo <b>prekršiti zakon radi više ideje</b>. Anticipira Nietzscheovog Übermensch-a.'},
+  {front:'Na koje dvije skupine Raskoljnikov dijeli ljude?',back:'Na <b>obične</b>, koji uglavnom čuvaju postojeći poredak, i <b>neobične</b>, kojima pripisuje pravo da u određenim okolnostima prijeđu preko prepreke radi nove ideje. U razgovoru s Porfirijem kao primjere navodi Newtona i Napoleona.'},
   {front:'Koga ubija Raskoljnikov?',back:'<b>Alonu Ivanovnu</b> (lihvaricu) sjekirom — planirana žrtva. <b>Lizavetu</b> (Aloninu polusestru) — neplanirana, jer ga je zatekla. Ironija: Lizaveta je bila Sonjina prijateljica.'},
   {front:'Tko je Sonja Marmeladova?',back:'<b>Sonja Semjonovna</b>, 18 godina. Kći pijanca Marmeladova. Prisiljena na prostituciju (žuta kartica) da prehrani obitelj. Duboko pravoslavna. <em>Moralna vertikala romana</em> — čita Raskoljnikovu evanđelje, savjetuje predaju, ide u Sibir.'},
   {front:'Koju biblijsku scenu Sonja čita?',back:'<b>Uskrsnuće Lazara</b> iz <em>Ivanovog evanđelja, 11. glava</em>. Lazar je mrtav 4 dana, Krist ga zove iz groba. <em>Paralela: Raskoljnikov je duhovno mrtav — treba mu uskrsnuće</em>. Scena prekretnica (IV. dio).'},
@@ -3893,6 +3931,16 @@ function fcShuffle(){
 }
 function fcRender(){
   if(fcOrder.length===0) fcShuffle();
+  if(!fcIsPaid() && fcIdx >= FC_FREE_LIMIT){
+    var term=document.getElementById('fc-term'),cf=document.getElementById('fc-cat-f'),def=document.getElementById('fc-def'),cb=document.getElementById('fc-cat-b'),num=document.getElementById('fc-num');
+    if(term) term.textContent='Otključaj svih 20 kartica';
+    if(cf) cf.textContent='FREE TIER — 5 / 20';
+    if(def) def.textContent='Pridruži se Standard planu za svih 20 flashcards + Matching igru + Spaced Repetition. Učenje je 4× brže s aktivnim drillom.';
+    if(cb) cb.textContent='UPGRADE';
+    if(num) num.innerHTML='<b>'+FC_FREE_LIMIT+'</b> / 20 · <span style="color:var(--gold)">Free limit</span>';
+    fcShowPaywall();
+    return;
+  }
   if(fcIdx>=fcOrder.length){
     document.getElementById('fc-term').textContent='Gotovo! 🎉';
     document.getElementById('fc-cat-f').textContent='RESULT';
@@ -4026,7 +4074,7 @@ var QUIZ=[
   {q:'Kada izlazi roman Zločin i kazna?', opts:['1849.','1856.','1866.','1881.'], correct:2, exp:'<b>1866.</b> — serijalno objavljen u časopisu <em>Ruski vjesnik</em>.'},
   {q:'Koja je kompozicija Zločina i kazne?', opts:['5 činova + proslov','6 dijelova + epilog','7 poglavlja','4 knjige + pogovor'], correct:1, exp:'<b>6 dijelova + Epilog</b>. I–II: zločin i paranoja. III–IV: intelektualna igra i Sonja. V: priznanje. VI: predaja. Epilog: Sibir.'},
   {q:'Koga ubija Raskoljnikov sjekirom?', opts:['Svidrigajlova','Alonu Ivanovnu i Lizavetu','Porfirija','Lužina'], correct:1, exp:'<b>Alonu Ivanovnu</b> (planirano — lihvarica) i <b>Lizavetu</b> (neplanirano — zatekla ga je). Ironija: Lizaveta je bila Sonjina prijateljica.'},
-  {q:"Kako se zove teorija u Raskoljnikovljevom članku 'O zločinu'?", opts:['Teorija revolucije','Teorija klase','Teorija nadčovjeka (obični vs neobični)','Teorija altruizma'], correct:2, exp:'<b>Teorija nadčovjeka</b>: obični ljudi su poslušni zakonu, neobični (Napoleon, Muhamed) imaju pravo prekršiti ga radi više ideje. <em>Anticipira Nietzschea 17 godina prije.</em>'},
+  {q:'Što Raskoljnikov u razgovoru s Porfirijem tvrdi o neobičnim ljudima?', opts:['Da mogu kršiti pravila samo uz pristanak većine','Da moraju živjeti po strožim pravilima od ostalih','Da katkad mogu prijeći preko prepreke radi ostvarenja važne ideje','Da im javne počasti daju pravo da postavljaju zakone'], correct:2, exp:'Raskoljnikov dijeli ljude na obične i neobične. Po njegovoj zamisli neobični mogu dopustiti svojoj savjesti da prijeđe preko prepreke ako to zahtijeva ostvarenje njihove ideje.'},
   {q:'Što znači Raskoljnikov u prijevodu?', opts:['Vještak','Raskolnik, skismaatik','Razbojnik','Revolucionar'], correct:1, exp:'Od rus. <em>raskol</em> = razdvajanje. <b>Raskoljnik = onaj koji se odvojio</b> — od crkve, zajednice, Boga. Ime je program.'},
   {q:'Tko je Sonja Marmeladova?', opts:['Raskoljnikovljeva sestra','Prostitutka iz nužde, moralna vertikala','Alonina polusestra','Porfirijeva kći'], correct:1, exp:'<b>Sonja</b>, 18 godina, kći pijanca Marmeladova. Prisiljena na prostituciju da prehrani maćehu i polubraću. <em>Duboko pravoslavna — moralna vertikala romana</em>.'},
   {q:'Koju biblijsku scenu Sonja čita Raskoljnikovu?', opts:['Izgubljeni sin','Govor na gori','Uskrsnuće Lazara','Posljednja večera'], correct:2, exp:'<b>Uskrsnuće Lazara</b> (Ivanovo evanđelje, 11). <em>Lazar mrtav 4 dana — Krist ga zove iz groba</em>. Paralela: Raskoljnikov je duhovno mrtav.'},
@@ -4037,9 +4085,9 @@ var QUIZ=[
   {q:"Što je Sonjina 'žuta kartica'?", opts:['Diplomatska putovnica','Registracija prostitutki u carskoj Rusiji','Kreditna kartica','Ulaznica za kazalište'], correct:1, exp:'<b>Žuta kartica</b> — službena registracija prostitutki: osobni dokumenti, liječnički nadzor, lokacija. Fizički predmet ponižavanja.'},
   {q:'Gdje završava radnja u Epilogu?', opts:['Moskva','Sankt-Peterburg','Sibir','Odessa'], correct:2, exp:'<b>Sibir</b> — katorga (8 god.). Sonja ga prati. Pada joj pred noge, plače. <em>Suprotnost Peterburgu</em>: hladno, bijelo, čisto.'},
   {q:'Što R. sanja u Sibiru (prije buđenja)?', opts:['Ubojstvo lihvarice','Svoju majku','Bezumne bakterije — ideološki fanatizam','Katerinu'], correct:2, exp:'<b>San o bezumnim bakterijama</b>: ljudi se pobijaju u besmislenoj mržnji, svatko misli da zna istinu. <em>Dostojevski proročki predviđa totalitarizme 20. st.</em>'},
-  {q:'Koji je ključni citat Sonje?', opts:["'Sve je dopušteno'","'Pati — to je put'","'Ja sam Napoleon'","'Patnja je besmislena'"], correct:1, exp:'Sonja <em>savjetuje patnju kao put iskupljenja</em>. <b>Ključno za Tezu 2 i 7</b>. Pravoslavna tradicija patnje kao duhovnog puta.'},
+  {q:'Što Sonja savjetuje Raskoljnikovu nakon što joj prizna ubojstva?', opts:['Da napusti Peterburg i započne novi život','Da javno prizna zločin i prihvati patnju kao dio iskupljenja','Da sve povjeri Dunji i prepusti joj odluku','Da pričekaju da Porfirij odustane od istrage'], correct:1, exp:'U četvrtome poglavlju petoga dijela Sonja ga poziva da ode na raskrižje, pokloni se, poljubi zemlju i svima prizna što je učinio. Priznanje i spremnost da podnese patnju povezuje s iskupljenjem.'},
   {q:"Što je 'suvišan čovjek' u ruskoj književnosti?", opts:['Suvišak u romanu','Tip talentirana, bezciljnog plemića','Nepotreban dokument','Plesač u baletu'], correct:1, exp:'Tip: <em>talentirani, obrazovan plemić bez svrhe</em>. Prvi Onjegin (Puškin, H06). Slijede: Pečorin, Oblomov, <b>Raskoljnikov</b>. <em>R. je suvišan čovjek doveden do kriminala</em>.'},
-  {q:'Što anticipira Raskoljnikovljeva teorija?', opts:['Marxizam','Nietzscheovog Übermensch-a (1883.)','Freudovu psihoanalizu','Darvinizam'], correct:1, exp:'<b>Nietzscheov Übermensch</b> (Tako je govorio Zaratustra, 1883.). Dostojevski kritizira nadčovjeka <em>17 godina prije</em> Nietzschea. Nietzsche: „Dostojevski je jedini psiholog od kojeg sam nešto naučio."'},
+  {q:'Što Porfirij propituje kad Raskoljnikova pita smatra li samoga sebe neobičnim čovjekom?', opts:['Poznaje li Raskoljnikov druge autore o kojima je pisao','Primjenjuje li Raskoljnikov vlastitu teoriju na sebe','Misli li Raskoljnikov da su oba ubojstva unaprijed planirana','Je li Raskoljnikov svoj članak napisao na Porfirijev poticaj'], correct:1, exp:'Porfirij prenosi raspravu s teorije na njezina autora. Pita bi li si Raskoljnikov osobno dopustio prijeći preko prepreke radi vlastite ideje.'},
   {q:'Koja je posljednja rečenica romana?', opts:["'Život je san'","'Vrijeme je završilo'","'Ali tu počinje nova povijest... No to je već druga priča'","'Svi smo umrli'"], correct:2, exp:'<b>Otvoreni kraj</b>: <em>„No to je već druga priča"</em>. Dostojevski obećava nastavak o preporodu čovjeka — <b>nikada ga ne piše</b>. Iskupljenje je proces, ne događaj.'},
   {q:'Što je glavna razlika Dostojevskog od Tolstoja?', opts:['D. piše kraće romane','D. ima psihološki realizam + polifoniju; T. monološki epski roman','D. živi u Moskvi, T. u Peterburgu','D. je ateist, T. vjernik'], correct:1, exp:'<b>Dostojevski</b>: psihološki realizam, polifonija (svaki lik glas), introspektivno. <b>Tolstoj</b>: monološki epski roman (Rat i mir), društvena panorama, autoritativni narator.'}
 ];
@@ -4052,7 +4100,7 @@ function renderQuizIntro(){
     <div class="qz-start">
       <div class="qz-start-ico">🧠</div>
       <h3>20 pitanja · bez vremena</h3>
-      <p>Pitanja pokrivaju cijelo poglavlje: Dostojevski (Zločin i kazna), realizam kao epoha, teorija nadčovjeka, Sonja kao moralna vertikala, psihološki realizam, te ostali realisti (Balzac, Flaubert, Dickens, Tolstoj). Na kraju dobivaš ocjenu i objašnjenja.</p>
+      <p>Pitanja pokrivaju cijelo poglavlje: Dostojevski (Zločin i kazna), realizam kao epoha, podjela na obične i neobične ljude, Sonja kao moralna vertikala, psihološki realizam, te ostali realisti (Balzac, Flaubert, Dickens, Tolstoj). Na kraju dobivaš ocjenu i objašnjenja.</p>
       <button class="fcb primary" onclick="qzStart()">Započni kviz →</button>
     </div>
   \`;
@@ -4103,6 +4151,10 @@ function qzAnswer(sel){
   document.getElementById('qz-nav').innerHTML=\`<button class="fcb primary" onclick="qzNext()">\${isLast?'Prikaži rezultat':'Sljedeće pitanje'} →</button>\`;
 }
 function qzNext(){
+  if(!qzIsPaid() && qzState.idx >= QZ_FREE_LIMIT - 1){
+    qzShowPaywall();
+    return;
+  }
   if(qzState.idx===QUIZ.length-1){qzResult();return}
   qzState.idx++;
   qzRender();
@@ -4170,6 +4222,54 @@ function qzResult(){
     </div>
   \`;
 
+  // ═══ PLAYBOOK P3.2: REZULTAT REVEAL — najvažnija konverzijska taktika ═══
+  // Vidljivo: osnovni rezultat + promašeni. Zakljucano: AI analiza, plan, vježbe.
+  // Očekivani ROI iz playbooka: 12–18% Standard → Pro konverzija.
+  if(wrong.length > 0 || pct < 90){
+    html += \`
+      <div class="reveal-lock" data-band="\${scoreBand}">
+        <div class="reveal-lock-head">
+          <div class="reveal-lock-eye">🔒 OTKLJUČAJ PUNU ANALIZU</div>
+          <div class="reveal-lock-title">Shvati svaku grešku — s AI profesorom</div>
+        </div>
+        <div class="reveal-lock-items">
+          <div class="reveal-lock-item">
+            <div class="rli-ico">🤖</div>
+            <div class="rli-body">
+              <div class="rli-title">Zašto si pogriješio u svakom pitanju?</div>
+              <div class="rli-desc">AI profesor ti objasni tvojim riječima, korak po korak. \${wrong.length} \${wrong.length===1?'pitanje':(wrong.length<5?'pitanja':'pitanja')} za analizu.</div>
+            </div>
+            <div class="rli-lock"><span class="rli-badge pro">PRO</span></div>
+          </div>
+          <div class="reveal-lock-item">
+            <div class="rli-ico">📋</div>
+            <div class="rli-body">
+              <div class="rli-title">Personalizirani plan popravka</div>
+              <div class="rli-desc">Točno što treba ponoviti ove tjedne da skočiš s \${pct}% na 85%+.</div>
+            </div>
+            <div class="rli-lock"><span class="rli-badge pro">PRO</span></div>
+          </div>
+          <div class="reveal-lock-item">
+            <div class="rli-ico">🎯</div>
+            <div class="rli-body">
+              <div class="rli-title">Slična pitanja iz prošlih matura</div>
+              <div class="rli-desc">Discere arhiva: \${wrong.length>0?wrong.length*3:15} sličnih pitanja iz 70 matura, grupiranih po tvojim slabim točkama.</div>
+            </div>
+            <div class="rli-lock"><span class="rli-badge standard">STANDARD</span></div>
+          </div>
+        </div>
+        <div class="reveal-lock-cta">
+          <a href="/cijene?ctx=quiz_reveal&band=\${scoreBand}" class="reveal-lock-btn" onclick="track('upsell_click',{ctx:'quiz_reveal',band:'\${scoreBand}',target:'pricing'},'conversion')">
+            Otključaj sve — 19,99 €/mj
+          </a>
+          <div class="reveal-lock-sub">Otkaži bilo kada · Bez obveze</div>
+        </div>
+      </div>
+    \`;
+    setTimeout(function(){track('upsell_view',{ctx:'quiz_reveal',band:scoreBand},'conversion')}, 100);
+  }
+
+  // Wrong questions preview — bez eksplikacija (te su zaključane)
   if(wrong.length>0){
     html+=\`<div style="margin-top:28px"><div class="slbl">Promašena pitanja (\${wrong.length})</div>\`;
     wrong.forEach(function(a){
@@ -4382,7 +4482,536 @@ document.addEventListener('DOMContentLoaded',function(){
 })();
 ;
 /* TIER_SYSTEM_JS_INJECTED */
+/**
+ * Maturiraj.hr — Tier Helper Module
+ * 
+ * Globalni JS modul za upravljanje tier sustavom (Free / Standard / Pro).
+ * Koristi se u svim chapterima i pricing page-u.
+ * 
+ * 🚨 PRODUCTION TODO:
+ * - Tier provjera mora ići preko Supabase (auth.uid() → user_subscriptions tablica)
+ * - Plan dolazi iz računa (window.__mtPlan, postavlja racun.js)
+ * - Dnevni limiti se moraju validirati na backendu
+ * 
+ * Verzija: 1.0
+ * Autor: Maturiraj.hr team
+ */
 
+(function(window) {
+  'use strict';
+
+  // ════════════════════════════════════════════════
+  // CONFIG — Tier Definicija
+  // ════════════════════════════════════════════════
+  
+  const TIER_CONFIG = {
+    free: {
+      name: 'Free',
+      label: '🆓 Free',
+      price: 0,
+      color: 'var(--t3, #888)',
+      features: {
+        // TEORIJA — sve free
+        all_theory: true,
+        all_quizzes: true,
+        ncvvo_errors: true,
+        glossary: true,
+        cheatsheet: true,
+        diagnostics: true,
+        // ALATI — sve free
+        score_calculator: true,
+        plagiarism_detector: true,
+        objectivity_detector: true,
+        speed_drill: true,
+        proofreading_game: true,
+        // WORKSPACE — limited
+        essay_workspace: true,
+        summary_workspace: true,
+        max_essays: 1,            // 1 esej max
+        max_summaries: 1,         // 1 sažetak max
+        all_essay_models: false,  // 1 vidljiv
+        all_summary_models: false,
+        export_workspace: false,  // bez exporta
+        // SIMULATORI — 0 demo
+        discere_simulators: false,
+        max_simulators: 0,
+        // PLAN UČENJA — pregled
+        study_plan_preview: true,
+        study_plan_full: false,
+        // STATS
+        streak_tracking: false,
+        heatmap: false,
+        progress_analytics: false,
+        // PARENT
+        parent_dashboard: false,
+        // AI — sve zaključano
+        ai_chat: false,
+        ai_feedback: false,
+        ai_personal_plan: false,
+        // PRIJEMNI
+        prijemni: false,
+      },
+      ai_limits: {
+        feedback_per_day: 0,
+        chat_per_day: 0,
+      }
+    },
+    
+    standard: {
+      name: 'Standard',
+      label: '⭐ Standard',
+      price: 9.99,
+      color: 'var(--blue, #4a90d9)',
+      features: {
+        // TEORIJA — sve
+        all_theory: true,
+        all_quizzes: true,
+        ncvvo_errors: true,
+        glossary: true,
+        cheatsheet: true,
+        diagnostics: true,
+        // ALATI — sve
+        score_calculator: true,
+        plagiarism_detector: true,
+        objectivity_detector: true,
+        speed_drill: true,
+        proofreading_game: true,
+        // WORKSPACE — full
+        essay_workspace: true,
+        summary_workspace: true,
+        max_essays: -1,           // unlimited
+        max_summaries: -1,        // unlimited
+        all_essay_models: true,
+        all_summary_models: true,
+        export_workspace: true,
+        // SIMULATORI — svi (70 ispita)
+        discere_simulators: true,
+        max_simulators: -1,
+        // PLAN UČENJA — full
+        study_plan_preview: true,
+        study_plan_full: true,
+        // STATS
+        streak_tracking: true,
+        heatmap: true,
+        progress_analytics: true,
+        // PARENT
+        parent_dashboard: true,
+        // AI — sve zaključano (Standard NEMA AI!)
+        ai_chat: false,
+        ai_feedback: false,
+        ai_personal_plan: false,
+        // PRIJEMNI
+        prijemni: false,
+      },
+      ai_limits: {
+        feedback_per_day: 0,
+        chat_per_day: 0,
+      }
+    },
+    
+    pro: {
+      name: 'Pro',
+      label: '💎 Pro',
+      price: 19.99,
+      color: 'var(--gold, #e9b446)',
+      features: {
+        // Sve iz Standard
+        all_theory: true,
+        all_quizzes: true,
+        ncvvo_errors: true,
+        glossary: true,
+        cheatsheet: true,
+        diagnostics: true,
+        score_calculator: true,
+        plagiarism_detector: true,
+        objectivity_detector: true,
+        speed_drill: true,
+        proofreading_game: true,
+        essay_workspace: true,
+        summary_workspace: true,
+        max_essays: -1,
+        max_summaries: -1,
+        all_essay_models: true,
+        all_summary_models: true,
+        export_workspace: true,
+        discere_simulators: true,
+        max_simulators: -1,
+        study_plan_preview: true,
+        study_plan_full: true,
+        streak_tracking: true,
+        heatmap: true,
+        progress_analytics: true,
+        parent_dashboard: true,
+        // AI — sve unlocked (PRO ONLY)
+        ai_chat: true,
+        ai_feedback: true,
+        ai_personal_plan: true,
+        // PRIJEMNI — Pro only
+        prijemni: true,
+      },
+      ai_limits: {
+        feedback_per_day: 20,    // 2B odluka
+        chat_per_day: 30,        // 2B odluka
+        plan_refresh_per_week: 1,
+      }
+    }
+  };
+
+  // ════════════════════════════════════════════════
+  // STORAGE KEYS
+  // ════════════════════════════════════════════════
+  
+  const STORAGE_KEYS = {
+    daily_usage: 'mt.daily_usage',
+    weekly_usage: 'mt.weekly_usage',
+  };
+
+  // ════════════════════════════════════════════════
+  // CORE API
+  // ════════════════════════════════════════════════
+  
+  /**
+   * Vraća trenutni tier korisnika.
+   * @returns {'free' | 'standard' | 'pro'}
+   */
+  function getTier() {
+    try {
+      const stored = window.__mtPlan;
+      if (stored === 'pro' || stored === 'standard') return stored;
+      return 'free';
+    } catch (e) {
+      return 'free';
+    }
+  }
+
+  /**
+   * Postavlja tier (mock — produkcija ovo radi preko Supabase).
+   */
+
+  /**
+   * Toggle tier (free → standard → pro → free)
+   * Koristi se u dev mode-u.
+   */
+
+  /**
+   * Provjerava ima li korisnik feature.
+   * @param {string} feature - npr 'ai_feedback', 'all_simulators'
+   * @returns {boolean}
+   */
+  function hasFeature(feature) {
+    const tier = getTier();
+    const config = TIER_CONFIG[tier];
+    if (!config) return false;
+    return config.features[feature] === true;
+  }
+
+  /**
+   * Vraća konfiguraciju tier-a (label, cijena, boja).
+   * @param {string} tier - opcionalno; ako nije zadan, vraća za current.
+   */
+  function getTierConfig(tier) {
+    return TIER_CONFIG[tier || getTier()] || TIER_CONFIG.free;
+  }
+
+  /**
+   * Vraća vrijednost numeričkog limita feature-a.
+   * @param {string} feature - npr 'max_essays', 'max_simulators'
+   * @returns {number} -1 = unlimited, 0 = nema, X = točno X
+   */
+  function getLimit(feature) {
+    const tier = getTier();
+    const config = TIER_CONFIG[tier];
+    if (!config) return 0;
+    const val = config.features[feature];
+    if (val === true) return -1; // unlimited
+    if (val === false) return 0;
+    return val;
+  }
+
+  /**
+   * Vraća AI limit (feedback / chat / plan).
+   * @param {string} type - 'feedback' | 'chat' | 'plan'
+   */
+  function getAILimit(type) {
+    const tier = getTier();
+    const config = TIER_CONFIG[tier];
+    if (!config || !config.ai_limits) return 0;
+    
+    const map = {
+      feedback: 'feedback_per_day',
+      chat: 'chat_per_day',
+      plan: 'plan_refresh_per_week'
+    };
+    return config.ai_limits[map[type]] || 0;
+  }
+
+  // ════════════════════════════════════════════════
+  // USAGE TRACKING
+  // ════════════════════════════════════════════════
+  
+  /**
+   * Vraća današnju potrošnju feature-a.
+   */
+  function getDailyUsage(feature) {
+    try {
+      const today = new Date().toISOString().split('T')[0];
+      const stored = localStorage.getItem(STORAGE_KEYS.daily_usage);
+      if (!stored) return 0;
+      const data = JSON.parse(stored);
+      if (data.date !== today) return 0;
+      return data.usage[feature] || 0;
+    } catch (e) {
+      return 0;
+    }
+  }
+
+  /**
+   * Inkrementira potrošnju feature-a.
+   */
+  function incrementDailyUsage(feature) {
+    const today = new Date().toISOString().split('T')[0];
+    let data = { date: today, usage: {} };
+    
+    try {
+      const stored = localStorage.getItem(STORAGE_KEYS.daily_usage);
+      if (stored) {
+        const parsed = JSON.parse(stored);
+        if (parsed.date === today) data = parsed;
+      }
+    } catch (e) {}
+    
+    data.usage[feature] = (data.usage[feature] || 0) + 1;
+    
+    try {
+      localStorage.setItem(STORAGE_KEYS.daily_usage, JSON.stringify(data));
+    } catch (e) {}
+    
+    return data.usage[feature];
+  }
+
+  /**
+   * Provjerava može li korisnik koristiti AI feature (limit + tier check).
+   * @returns {{ allowed: boolean, reason: string, used: number, limit: number }}
+   */
+  function canUseAI(type) {
+    const tier = getTier();
+    const limit = getAILimit(type);
+    const used = getDailyUsage('ai_' + type);
+    
+    if (limit === 0) {
+      return {
+        allowed: false,
+        reason: 'tier_locked',
+        tier_required: 'pro',
+        used: 0,
+        limit: 0
+      };
+    }
+    
+    if (used >= limit) {
+      return {
+        allowed: false,
+        reason: 'daily_limit_reached',
+        tier_required: tier,
+        used,
+        limit
+      };
+    }
+    
+    return {
+      allowed: true,
+      reason: 'ok',
+      used,
+      limit
+    };
+  }
+
+  // ════════════════════════════════════════════════
+  // PAYWALL MODAL
+  // ════════════════════════════════════════════════
+  
+  /**
+   * Prikazuje paywall modal.
+   * @param {object} options
+   * @param {string} options.feature - naziv feature-a
+   * @param {string} options.requiredTier - 'standard' | 'pro'
+   * @param {string} options.reason - razlog (free_limit / tier_locked / daily_limit)
+   */
+  function showPaywall(options) {
+    const opts = options || {};
+    const requiredTier = opts.requiredTier || 'standard';
+    const reason = opts.reason || 'feature_locked';
+    const feature = opts.feature || 'Ovaj feature';
+    
+    // Remove existing modal
+    const existing = document.getElementById('mt-paywall-modal');
+    if (existing) existing.remove();
+    
+    const reasonText = {
+      free_limit: 'Iskoristio si Free limit za ovaj feature.',
+      tier_locked: 'Ovaj feature je dostupan u Standard ili Pro pretplati.',
+      daily_limit: 'Iskoristio si svoj dnevni limit. Vrati se sutra ili upgradaj na viši tier.',
+      feature_locked: 'Ovaj feature zahtijeva pretplatu.'
+    };
+    
+    const modal = document.createElement('div');
+    modal.id = 'mt-paywall-modal';
+    modal.className = 'mt-paywall-overlay';
+    modal.innerHTML = \`
+      <div class="mt-paywall-modal" onclick="event.stopPropagation()">
+        <button type="button" class="mt-paywall-close" onclick="MT.Tier.closePaywall()" aria-label="Zatvori">×</button>
+        
+        <div class="mt-paywall-header">
+          <div class="mt-paywall-icon">\${requiredTier === 'pro' ? '💎' : '⭐'}</div>
+          <div class="mt-paywall-title">\${feature}</div>
+          <div class="mt-paywall-subtitle">\${reasonText[reason] || reasonText.feature_locked}</div>
+        </div>
+        
+        <div class="mt-paywall-tiers">
+          \${requiredTier !== 'pro' ? \`
+          <div class="mt-paywall-tier mt-paywall-tier-standard \${requiredTier === 'standard' ? 'mt-paywall-tier-recommended' : ''}">
+            \${requiredTier === 'standard' ? '<div class="mt-paywall-badge">Preporučeno</div>' : ''}
+            <div class="mt-paywall-tier-name">⭐ Standard</div>
+            <div class="mt-paywall-tier-price">9,99€<span>/mj</span></div>
+            <ul class="mt-paywall-tier-features">
+              <li>✅ Cijela teorija + kvizovi</li>
+              <li>✅ Svi Discere simulatori (70 ispita)</li>
+              <li>✅ Sve modelne eseje (9) + sažetke (10)</li>
+              <li>✅ Neograničeno u Workspace</li>
+              <li>✅ Parent dashboard</li>
+              <li>✅ Streak + heatmap + analitika</li>
+              <li>❌ Bez AI features</li>
+            </ul>
+            <button type="button" class="mt-paywall-cta" onclick="MT.Tier.subscribe('standard')">
+              Pretplati se na Standard
+            </button>
+          </div>
+          \` : ''}
+          
+          <div class="mt-paywall-tier mt-paywall-tier-pro \${requiredTier === 'pro' ? 'mt-paywall-tier-recommended' : ''}">
+            \${requiredTier === 'pro' ? '<div class="mt-paywall-badge">Preporučeno</div>' : ''}
+            <div class="mt-paywall-tier-name">💎 Pro</div>
+            <div class="mt-paywall-tier-price">19,99€<span>/mj</span></div>
+            <ul class="mt-paywall-tier-features">
+              <li>✅ Sve iz Standard</li>
+              <li>✅ <strong>🤖 AI Profesor (chat) — 30/dan</strong></li>
+              <li>✅ <strong>🤖 AI Feedback za eseje + sažetke — 20/dan</strong></li>
+              <li>✅ <strong>Personalizirani plan učenja</strong></li>
+              <li>✅ <strong>Prijemni priprema</strong></li>
+              <li>✅ Priority AI queue</li>
+            </ul>
+            <button type="button" class="mt-paywall-cta mt-paywall-cta-pro" onclick="MT.Tier.subscribe('pro')">
+              Pretplati se na Pro
+            </button>
+          </div>
+        </div>
+        
+        <div class="mt-paywall-footer">
+          <a href="/pretplata" class="mt-paywall-link">Vidi sve tier opcije →</a>
+        </div>
+      </div>
+    \`;
+    
+    modal.addEventListener('click', closePaywall);
+    document.body.appendChild(modal);
+    
+    // Disable body scroll
+    document.body.style.overflow = 'hidden';
+  }
+
+  function closePaywall() {
+    const modal = document.getElementById('mt-paywall-modal');
+    if (modal) {
+      modal.remove();
+      document.body.style.overflow = '';
+    }
+  }
+
+  function subscribe() {
+    location.href = '/pretplata';
+  }
+
+
+  // ════════════════════════════════════════════════
+  // SIDEBAR TIER BADGE
+  // ════════════════════════════════════════════════
+  
+  /**
+   * Injectsa tier badge u sidebar (ako postoji).
+   */
+  function injectSidebarBadge() {
+    const sidebar = document.querySelector('.sidebar') || document.querySelector('nav.sb');
+    if (!sidebar) return;
+    
+    // Update or create
+    const tier = getTier();
+    const config = getTierConfig(tier);
+
+    let badge = document.getElementById('mt-tier-badge');
+    if (!badge) {
+      badge = document.createElement('div');
+      badge.id = 'mt-tier-badge';
+    }
+    badge.className = 'mt-tier-badge mt-tier-badge-' + tier;
+    badge.innerHTML = \`
+      <div class="mt-tier-badge-label">\${config.label}</div>
+      \${tier === 'free' ? '<button type="button" class="mt-tier-badge-cta" onclick="MT.Tier.openPricing()">Upgrade →</button>' : ''}
+    \`;
+    
+    // Insert at top of sidebar
+    const firstChild = sidebar.firstElementChild;
+    if (firstChild) {
+      sidebar.insertBefore(badge, firstChild);
+    } else {
+      sidebar.appendChild(badge);
+    }
+  }
+
+  function openPricing() {
+    location.href = '/pretplata';
+  }
+
+  // ════════════════════════════════════════════════
+  // PUBLIC API
+  // ════════════════════════════════════════════════
+  
+  window.MT = window.MT || {};
+  window.MT.Tier = {
+    // Core
+    getTier,
+    getTierConfig,
+    
+    // Features
+    hasFeature,
+    getLimit,
+    getAILimit,
+    
+    // Usage
+    getDailyUsage,
+    incrementDailyUsage,
+    canUseAI,
+    
+    // Paywall
+    showPaywall,
+    closePaywall,
+    subscribe,
+    
+    // UI
+    injectSidebarBadge,
+    openPricing,
+    
+    // Config (read-only)
+    CONFIG: TIER_CONFIG
+  };
+
+  // Auto-inject sidebar badge on DOM ready
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', injectSidebarBadge);
+  } else {
+    injectSidebarBadge();
+  }
+
+})(window);
 ;
 /* CP_RESET_INJECTED */
 

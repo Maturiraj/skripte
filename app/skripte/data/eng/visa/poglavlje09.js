@@ -806,7 +806,7 @@ a{color:inherit;text-decoration:none}
       <div class="discere-hd"><div class="discere-hd-icon">🎯</div><div class="discere-hd-text">Discere — vježbaj word formation</div></div>
       <div class="discere-body">
         <div class="discere-desc">Filter: <b>word formation</b> → 10 zadataka. Griješiš na prefiksima negacije? Vrati se na sekciju iznad i ponovi tablicu.</div>
-        <button class="discere-btn" onclick="window.parent.postMessage({type:'maturiraj:navigateUrl',url:'/pro'},'*')">Otvori Discere →</button>
+        <button class="discere-btn" onclick="window.parent.postMessage({type:'maturiraj:navigateUrl',url:'/discere'},'*')">Otvori Discere →</button>
       </div>
     </div>
     <div class="nav-row">
@@ -910,7 +910,7 @@ a{color:inherit;text-decoration:none}
       <div class="discere-hd"><div class="discere-hd-icon">🚀</div><div class="discere-hd-text">Spreman za više vježbe</div></div>
       <div class="discere-body">
         <div class="discere-desc">Završio si Poglavlje 9. U 10. poglavlju vježbaš dopunjavanje teksta ponuđenim riječima, kao u petoj skupini čitanja.</div>
-        <button class="discere-btn" onclick="window.parent.postMessage({type:'maturiraj:navigateUrl',url:'/pro'},'*')">Otvori Discere →</button>
+        <button class="discere-btn" onclick="window.parent.postMessage({type:'maturiraj:navigateUrl',url:'/discere'},'*')">Otvori Discere →</button>
       </div>
     </div>
     
@@ -961,7 +961,7 @@ a{color:inherit;text-decoration:none}
     <div class="pg-disc-stat"><span class="pg-disc-stat-n">100%</span><span class="pg-disc-stat-l">feedback</span></div>
     <div class="pg-disc-stat"><span class="pg-disc-stat-n">Besplatno</span><span class="pg-disc-stat-l">uz račun</span></div>
   </div>
-  <button class="pg-disc-cta" onclick="window.parent.postMessage({type:'maturiraj:navigateUrl',url:'/pro'},'*')">Usporedi planove &#8594;</button>
+  <button class="pg-disc-cta" onclick="window.parent.postMessage({type:'maturiraj:navigateUrl',url:'/discere'},'*')">Pokreni simulator &#8594;</button>
 </div>
 
 <div class="nav-row">

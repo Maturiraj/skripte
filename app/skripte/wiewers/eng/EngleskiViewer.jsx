@@ -130,7 +130,7 @@ export default function EngleskiViewer({ subject, onBack }) {
   const router = useRouter()
 
   const handleDiscere = () => {
-    router.push('/pro')
+    router.push('/discere')
   }
 
   // Poglavlja šalju poruke: viša razina iz iframea, niža iz istog prozora.
@@ -143,7 +143,7 @@ export default function EngleskiViewer({ subject, onBack }) {
 
       switch (e.data.type) {
         case 'maturiraj:openDiscere':
-          router.push('/pro')
+          router.push('/discere')
           break
         case 'maturiraj:navigateUrl': {
           const { url } = e.data

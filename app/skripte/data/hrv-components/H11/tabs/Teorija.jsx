@@ -275,7 +275,7 @@ export default function Teorija({ onTabSwitch }) {
             <div className="tl-body">
               <div className="tl-year">1508.–1567.</div>
               <div className="tl-title">Marin Držić — „Vidra" — najveći hrv. dramaturg</div>
-              <div className="tl-desc">Dubrovnik. <em>Novela od Stanca</em> (1550.) — farsa, pokladna igra. <em>Dundo Maroje</em> (1551.) — najstarija hrv. prozna drama. <em>Skup</em> (1556.) — komedija po uzoru na Plauta. <strong>Obvezatno 2026.</strong></div>
+              <div className="tl-desc">Dubrovnik. <em>Novela od Stanca</em> (1550.) — farsa, pokladna igra. <em>Dundo Maroje</em> (1551.) — komedija u prozi. <em>Skup</em> (1555.) — komedija po uzoru na Plauta. <strong>Obvezatno 2026.</strong></div>
             </div>
           </div>
 
@@ -284,7 +284,7 @@ export default function Teorija({ onTabSwitch }) {
             <div className="tl-body">
               <div className="tl-year">1550.–1556.</div>
               <div className="tl-title">Marin Držić — zlatno desetljeće hrv. komedije</div>
-              <div className="tl-desc">U samo 6 godina Držić piše sve što ga čini besmrtnim: <em>Novela od Stanca</em> (1550.), <em>Dundo Maroje</em> (1551.), <em>Skup</em> i <em>Tripče de Utolče</em> (1556.). <strong>Najprodorniji dramski period u hrv. renesansi.</strong></div>
+              <div className="tl-desc">U samo 6 godina Držić piše sve što ga čini besmrtnim: <em>Novela od Stanca</em> (1550.), <em>Dundo Maroje</em> (1551.), <em>Skup</em> (izveden 1555.) i <em>Tripče de Utolče</em>. <strong>Najprodorniji dramski period u hrv. renesansi.</strong></div>
             </div>
           </div>
           <div className="tl-item">
@@ -315,7 +315,7 @@ export default function Teorija({ onTabSwitch }) {
           <div className="box-key-txt" style={{'fontSize':'12.5px','lineHeight':'2'}}>
             <b>1450.</b> Marulić r. · <b>1457.</b> Menčetić r. · <b>1461.</b> Džore Držić r. · <b>1485.</b> Lucić r. · <b>1487.</b> Hektorović r. · <b>~1508.</b> Zoranić r. · <b>1508.</b> Marin Držić r. · <b>1515.</b> Krnarutić r. ·
             <b>1501.</b> Judita dovršena · <b>1507.</b> Ranjinin zbornik + Institucija · <b>1521.</b> Judita tiskana · <b>1526.</b> Bitka kod Mohača ·
-            <b>1530.</b> Robinja (Lucić) · <b>1548.</b> Pomet-družina · <b>1550.</b> Novela od Stanca ★ · <b>1551.</b> Dundo Maroje · <b>1556.</b> Ribanje + Skup · <b>1566.</b> Siget + Kosmografska poslanica · <b>1567.</b> Marin Držić † · <b>~1543./1569.</b> Planine · <b>1584.</b> Vazetje Sigeta
+            <b>1530.</b> Robinja (Lucić) · <b>1548.</b> Pomet-družina · <b>1550.</b> Novela od Stanca ★ · <b>1551.</b> Dundo Maroje · <b>1555.</b> Skup · <b>1556.</b> Ribanje · <b>1566.</b> Siget + Kosmografska poslanica · <b>1567.</b> Marin Držić † · <b>~1543./1569.</b> Planine · <b>1584.</b> Vazetje Sigeta
           </div>
         </div>
 
@@ -407,8 +407,8 @@ export default function Teorija({ onTabSwitch }) {
             <b>1530.</b> Lucić: Robinja (praizvedba) ·
             <b>1548.</b> Pomet-družina — Pomet (izvedba, djelo izgubljeno) ·
             <b>1550.</b> Marin Držić: Novela od Stanca ·
-            <b>1551.</b> Marin Držić: Dundo Maroje · Njarnjas-družina ·
-            <b>1556.</b> Hektorović: Ribanje · Marin Držić: Skup ·
+            <b>1551.</b> Marin Držić: Dundo Maroje · Pomet-družina ·
+            <b>1555.</b> Marin Držić: Skup · <b>1556.</b> Hektorović: Ribanje ·
             <b>1566.</b> Marin Držić: Kosmografska poslanica ·
             <b>~1543./1569.</b> Zoranić: Planine ·
             <b>1584.</b> Krnarutić: Vazetje Sigeta grada
@@ -575,7 +575,7 @@ export default function Teorija({ onTabSwitch }) {
           <div className="cr"><div className="ck go" style={{'minWidth':'80px'}}>PISAC</div><div className="cv"><b>Petar Hektorović</b> · Hvar · 1487.–1572.<br /><em>Ribanje i ribarsko prigovaranje</em> (1556.) — ep/putopis/ekloga/poslanica. Zapisuje bugarštice i narodne pjesme. Put Hvar–Brač–Šolta.</div></div>
           <div className="cr"><div className="ck t" style={{'minWidth':'80px'}}>PISAC</div><div className="cv"><b>Petar Zoranić</b> · Zadar · ~1508.–1569.<br /><em>Planine</em> (nastale oko 1543., tisk. 1569.) — prvi hrv. roman. 24 poglavlja, mješavina proze i stiha. <em>Perivoj od Slave</em> — alegorija hrv. književnosti. Motiv „rasute bašćine".</div></div>
           <div className="cr"><div className="ck pa" style={{'minWidth':'80px'}}>PISAC</div><div className="cv"><b>Hanibal Lucić</b> · Hvar · 1485.–1553.<br /><em>Jur nijedna na svit vila</em> — lirika u osmercima, 10 strofa. <em>Robinja</em> (1530.) — prva hrv. svjetovna drama, 3 čina.</div></div>
-          <div className="cr"><div className="ck re" style={{'minWidth':'80px'}}>PISAC</div><div className="cv"><b>Marin Držić</b> · Dubrovnik · 1508.–1567. · zvan „Vidra"<br /><em>Novela od Stanca</em> (1550.) — farsa/pokladna igra, 1 čin 7 prizora, dvanaesterci. <em>Dundo Maroje</em> (1551.) — prozna komedija, 5 činova. <em>Skup</em> (1556.) — po Plautu. <strong>★ OBVEZATNO 2026.</strong></div></div>
+          <div className="cr"><div className="ck re" style={{'minWidth':'80px'}}>PISAC</div><div className="cv"><b>Marin Držić</b> · Dubrovnik · 1508.–1567. · zvan „Vidra"<br /><em>Novela od Stanca</em> (1550.) — farsa/pokladna igra, 1 čin 7 prizora, dvanaesterci. <em>Dundo Maroje</em> (1551.) — prozna komedija, 5 činova. <em>Skup</em> (1555.) — po Plautu. <strong>★ OBVEZATNO 2026.</strong></div></div>
         </div>
 
         {/* SEC 05a — Književna središta */}
@@ -976,7 +976,7 @@ export default function Teorija({ onTabSwitch }) {
           <details className="scene">
             <summary className="scene-sum"><div className="scene-num">D</div><div className="scene-ttl">Marin Držić — <em>Vidra · ★ obvezatno 2026.</em></div><div className="scene-meta">DUBROVNIK · 1508.–1567.</div></summary>
             <div className="scene-body">
-              <div className="scene-quote">Dubrovački komediograf (nadimak „Vidra"). Novela od Stanca (1550.): farsa, 1 čin, 7 prizora, dvanaesterci, ★ obvezatno. Dundo Maroje (1551.): najstarija hrv. prozna drama, 5 čin., kraj nedostaje (Kombol). Skup (1556.): po Plautovoj Aululariji. Kosmografska poslanica (1566.): tajna poruka Medicijima. Umire sam u Veneciji 1567.</div>
+              <div className="scene-quote">Dubrovački komediograf (nadimak „Vidra"). Novela od Stanca (1550.): farsa, 1 čin, 7 prizora, dvanaesterci, ★ obvezatno. Dundo Maroje (1551.): komedija u prozi, 5 čin., kraj nedostaje (Kombol). Skup (izveden 1555.): po Plautovoj Aululariji. Kosmografska poslanica (1566.): tajna poruka Medicijima. Umire sam u Veneciji 1567.</div>
               <div className="scene-why"><b>Na prstu:</b> Dubrovnik · Vidra · Novela 1550. ★ · 1 čin 7 prizora · Dundo 1551. proza · Skup Plaut · Kosmografska · Venecija 1567.</div>
             </div>
           </details>

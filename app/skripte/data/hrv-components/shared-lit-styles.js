@@ -1072,6 +1072,156 @@ body.print-cheat-only @media print{
 
 
 /* ══════════════════════════════════════════════════════════════
+   PROGATE — reusable paywall wrapper za gated utility
+   
+   Primjena: wrappa blok sadržaja (Drill, Kviz, Matching...).
+   Ako korisnik nema potreban tier → prikazuje prve 5 stavki + fade + CTA.
+   Ako ima tier → overlay se skriva (JS toggleProGates()).
+   ══════════════════════════════════════════════════════════════ */
+
+.pro-gate{
+  position:relative;
+  overflow:hidden;
+  --gate-preview-height:360px;   /* koliko content-a je vidljivo prije fade-a */
+}
+
+/* Free state — limitira visinu + overlay */
+body[data-tier="free"] .pro-gate,
+.pro-gate.force-gated{
+  max-height:var(--gate-preview-height);
+}
+
+body[data-tier="free"] .pro-gate-overlay,
+.pro-gate.force-gated .pro-gate-overlay{
+  display:flex;
+}
+
+/* Authed state — ubija gate */
+body[data-tier="standard"] .pro-gate,
+body[data-tier="pro"] .pro-gate{
+  max-height:none;
+}
+body[data-tier="standard"] .pro-gate-overlay,
+body[data-tier="pro"] .pro-gate-overlay{
+  display:none;
+}
+
+/* Overlay: fade + CTA */
+.pro-gate-overlay{
+  display:none;     /* default — overridan po body[data-tier] */
+  position:absolute;
+  inset:0;
+  flex-direction:column;
+  justify-content:flex-end;
+  pointer-events:none;   /* inner elements će re-enable */
+}
+
+.pro-gate-fade{
+  height:180px;
+  background:linear-gradient(
+    to bottom,
+    rgba(15,6,5,0) 0%,
+    rgba(15,6,5,.85) 55%,
+    rgba(15,6,5,.98) 100%
+  );
+}
+
+.pro-gate-cta{
+  background:rgba(15,6,5,.98);
+  padding:18px 22px 22px;
+  text-align:center;
+  pointer-events:auto;
+  border-top:1px solid var(--bd-go);
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  gap:10px;
+}
+
+.pro-gate-label{
+  font-family:var(--serif);
+  font-size:14px;
+  color:var(--t1);
+  line-height:1.5;
+  max-width:460px;
+}
+.pro-gate-label b{color:var(--gold);font-weight:600}
+
+.pro-gate-btn{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:7px;
+  font-family:var(--mono);
+  font-size:11px;
+  font-weight:700;
+  letter-spacing:1.2px;
+  text-transform:uppercase;
+  color:#0F0605;
+  background:linear-gradient(135deg,var(--gold),#d4b980);
+  border:1px solid var(--gold);
+  border-radius:var(--r2);
+  padding:11px 22px;
+  text-decoration:none;
+  cursor:pointer;
+  transition:transform .18s,box-shadow .18s,filter .18s;
+  box-shadow:0 4px 16px rgba(232,201,122,.18);
+}
+.pro-gate-btn:hover{
+  transform:translateY(-1px);
+  filter:brightness(1.08);
+  box-shadow:0 6px 22px rgba(232,201,122,.28);
+}
+.pro-gate-btn::before{content:'🔓';font-size:13px}
+
+.pro-gate-meta{
+  font-family:var(--mono);
+  font-size:9.5px;
+  color:var(--t3);
+  letter-spacing:.8px;
+  text-transform:uppercase;
+}
+
+/* Inline lock badge za tab header kad je content gated */
+.tab-lock{
+  display:inline-flex;
+  align-items:center;
+  gap:4px;
+  font-family:var(--mono);
+  font-size:8px;
+  font-weight:700;
+  letter-spacing:1px;
+  color:var(--gold);
+  background:var(--dim-go);
+  border:1px solid var(--bd-go);
+  border-radius:var(--r1);
+  padding:2px 6px;
+  margin-left:6px;
+  vertical-align:middle;
+  text-transform:uppercase;
+}
+.tab-lock::before{content:'🔒';font-size:9px}
+
+body[data-tier="standard"] .tab-lock,
+body[data-tier="pro"] .tab-lock{display:none}
+
+/* Reduced motion */
+@media(prefers-reduced-motion:reduce){
+  .pro-gate-btn{transition:none}
+}
+
+@media(max-width:680px){
+  .pro-gate{--gate-preview-height:280px}
+  .pro-gate-fade{height:140px}
+  .pro-gate-cta{padding:14px 16px 18px;gap:8px}
+  .pro-gate-label{font-size:13px}
+  .pro-gate-btn{font-size:10.5px;padding:10px 18px}
+  .pro-gate-meta{font-size:9px}
+}
+
+
+
+/* ══════════════════════════════════════════════════════════════
    MUST-KNOW BOX — "Minimum za maturu" (v2)
    ══════════════════════════════════════════════════════════════ */
 .must-know{
@@ -1184,6 +1334,9 @@ body.print-cheat-only @media print{
 }
 
 
+/* ══ ProGate tier toggle (JS-based, bypass CSS cascade issues) ══ */
+.pro-gate-overlay[data-gate-state="hidden"]{display:none}
+.pro-gate-overlay[data-gate-state="visible"]{display:flex;position:absolute;inset:0;flex-direction:column;justify-content:flex-end;pointer-events:none}
 
 /* ══ DIAG — dijagnostički kviz elementi (fallback styling) ══ */
 .diag-question{padding:18px 22px}

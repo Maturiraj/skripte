@@ -874,7 +874,7 @@ a{color:inherit;text-decoration:none}
       <div class="discere-hd"><div class="discere-hd-icon">🎯</div><div class="discere-hd-text">Discere — vježbaj prepositions i linkers</div></div>
       <div class="discere-body">
         <div class="discere-desc">Filter: <b>prepositions</b> pa <b>linkers</b> → 8 zadataka po skupini. Griješiš na despite/although? Vrati se na sekciju kontrast.</div>
-        <button class="discere-btn" onclick="window.parent.postMessage({type:'maturiraj:navigateUrl',url:'/pro'},'*')">Otvori Discere →</button>
+        <button class="discere-btn" onclick="window.parent.postMessage({type:'maturiraj:navigateUrl',url:'/discere'},'*')">Otvori Discere →</button>
       </div>
     </div>
     <div class="nav-row">
@@ -1097,7 +1097,7 @@ a{color:inherit;text-decoration:none}
       <div class="discere-hd"><div class="discere-hd-icon">🚀</div><div class="discere-hd-text">Blok 2 je završen!</div></div>
       <div class="discere-body">
         <div class="discere-desc">Završio si svih 8 poglavlja gramatičke jezgre. Sada ideš na <b>Blok 3 — Use of English</b>. Otvori Discere → ponovi prepositions i linkers.</div>
-        <button class="discere-btn" onclick="window.parent.postMessage({type:'maturiraj:navigateUrl',url:'/pro'},'*')">Otvori Discere →</button>
+        <button class="discere-btn" onclick="window.parent.postMessage({type:'maturiraj:navigateUrl',url:'/discere'},'*')">Otvori Discere →</button>
       </div>
     </div>
     
@@ -1148,7 +1148,7 @@ a{color:inherit;text-decoration:none}
     <div class="pg-disc-stat"><span class="pg-disc-stat-n">100%</span><span class="pg-disc-stat-l">feedback</span></div>
     <div class="pg-disc-stat"><span class="pg-disc-stat-n">Besplatno</span><span class="pg-disc-stat-l">uz račun</span></div>
   </div>
-  <button class="pg-disc-cta" onclick="window.parent.postMessage({type:'maturiraj:navigateUrl',url:'/pro'},'*')">Usporedi planove &#8594;</button>
+  <button class="pg-disc-cta" onclick="window.parent.postMessage({type:'maturiraj:navigateUrl',url:'/discere'},'*')">Pokreni simulator &#8594;</button>
 </div>
 
 <div class="nav-row">

@@ -201,7 +201,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
     <button class="tab" id="tab2" onclick="sw(2)" role="tab" aria-selected="false" aria-controls="l2">🎵 Metar i ritam<span class="tab-done" id="td2"></span></button>
     <button class="tab" id="tab3" onclick="sw(3)" role="tab" aria-selected="false" aria-controls="l3">🎯 Rima<span class="tab-done" id="td3"></span></button>
     <button class="tab" id="tab4" onclick="sw(4)" role="tab" aria-selected="false" aria-controls="l4">📦 Strofa<span class="tab-done" id="td4"></span></button>
-    <button class="tab" id="tab5" onclick="sw(5)" role="tab" aria-selected="false" aria-controls="l5">⚡ Scanner+Drill</button>
+    <button class="tab" id="tab5" onclick="sw(5)" role="tab" aria-selected="false" aria-controls="l5">⚡ Scanner+Drill<span class="tab-lock">PRO</span></button>
     <button class="tab" id="tab6" onclick="sw(6)" role="tab" aria-selected="false" aria-controls="l6">🧠 Kviz<span class="tab-badge">20</span><span class="tab-done" id="td6"></span></button>
     <button class="tab" id="tab7" onclick="sw(7)" role="tab" aria-selected="false" aria-controls="l7">📊 Povijesna tablica</button>
   </div>
@@ -342,11 +342,11 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
         <thead><tr><th>Stoljeće</th><th>Dominantan stih</th><th>Predstavnici</th><th>Obilježja</th></tr></thead>
         <tbody>
           <tr><td><strong>15.–16.</strong></td><td>Dvanaesterac (6+6)</td><td>Marulić (Judita, 1501.)</td><td>Dvostruko rimovani dvanaesterac. Hrv. humanizam.</td></tr>
-          <tr><td><strong>17.</strong></td><td>Osmerac (4+4)</td><td>Gundulić (Dubravka, Osman)</td><td>Barokni stih, pastoralna i epska lirika. Oktavac kao strofa.</td></tr>
+          <tr><td><strong>17.</strong></td><td>Osmerac (4+4)</td><td>Gundulić (Dubravka, Osman)</td><td>Osmerci u epskim katrenima i u pojedinim dramskim dionicama.</td></tr>
           <tr><td><strong>18.</strong></td><td>Mješano</td><td>Relković, Kačić Miošić</td><td>Prelazno razdoblje, utjecaj narodne epike.</td></tr>
           <tr><td><strong>19. (1. pol.)</strong></td><td>Deseterac (4+6)</td><td>Mažuranić (Smail-aga, 1846.)</td><td>Narodni stih u umjetničkoj poeziji. Hrv. preporod.</td></tr>
           <tr><td><strong>19. (2. pol.)</strong></td><td>Aleksandrinac, jedanaesterac</td><td>Kranjčević, Šenoa, Preradović</td><td>Europski utjecaji, realizam u poeziji.</td></tr>
-          <tr><td><strong>20. (moderna)</strong></td><td>Slobodni stih</td><td>Matoš, Ujević, A. B. Šimić</td><td>Napuštanje fiksnih metrika. Ekspresionizam.</td></tr>
+          <tr><td><strong>20. (moderna)</strong></td><td>Slobodni stih</td><td>A. B. Šimić, dio Ujevićeva opusa</td><td>Slobodni stih uz uporabu tradicionalnih oblika u istom razdoblju.</td></tr>
           <tr><td><strong>20.–21. (suvremena)</strong></td><td>Mješano</td><td>Krleža, Mihalić, Slamnig, Slaviček</td><td>Eklektika, slobodni stih dominira.</td></tr>
         </tbody>
       </table>
@@ -355,7 +355,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
     <div class="box-signal">
       <div class="box-signal-lbl">💡 Ključno za maturu</div>
       <div class="box-signal-txt">
-        Na ispitu se najčešće pita <strong>3 stiha</strong>: <em>deseterac (4+6)</em> za Mažuranića i narodne pjesme, <em>dvanaesterac (6+6)</em> za Marulića, <em>osmerac (4+4)</em> za Gundulića. <strong>Slobodni stih</strong> za modernu poeziju (bez fiksnog broja slogova).
+        U ovoj lekciji usporedi <strong>tri česta tipa stiha</strong>: <em>deseterac (4+6)</em> za Mažuranića i narodne pjesme, <em>dvanaesterac (6+6)</em> za Marulića, <em>osmerac (4+4)</em> za Gundulića. <strong>Slobodni stih</strong> za modernu poeziju (bez fiksnog broja slogova).
       </div>
     </div>
 
@@ -430,8 +430,8 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
         <thead><tr><th>Djelo</th><th>Stih</th><th>Strofa</th><th>Rima</th></tr></thead>
         <tbody>
           <tr><td><strong>Marulić, Judita</strong> (H12)</td><td>Dvostruko rimovani dvanaesterac (6+6)</td><td>Distih (2 stiha)</td><td>AA BB — parna</td></tr>
-          <tr><td><strong>Gundulić, Dubravka</strong> (H13)</td><td>Osmerac (4+4)</td><td>Kvartet, strofa iz komedije</td><td>Ukrštena ili parna</td></tr>
-          <tr><td><strong>Mažuranić, Smail-aga</strong> (H14)</td><td>Deseterac (4+6) — narodni stih</td><td>Bez strofe (niz stihova)</td><td>Bez rime (ili slobodna)</td></tr>
+          <tr><td><strong>Gundulić, Dubravka</strong> (H13)</td><td>Osmerac, dvanaesterac i kraći stihovi</td><td>Različite strofe i dionice</td><td>Ukrštena ili parna</td></tr>
+          <tr><td><strong>Mažuranić, Smail-aga</strong> (H14)</td><td>Osmerci i deseterci</td><td>Bez fiksne strofe</td><td>Bez rime (ili slobodna)</td></tr>
           <tr><td><strong>Šenoa, Prijan Lovro</strong> (H15)</td><td>Proza (nije stih)</td><td>—</td><td>—</td></tr>
           <tr><td><strong>Krleža, Glembajevi</strong> (H16)</td><td>Dramski dijalog (nije stih)</td><td>—</td><td>—</td></tr>
         </tbody>
@@ -441,7 +441,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
     <div class="box-signal">
       <div class="box-signal-lbl">💡 H18 fokus na poeziji</div>
       <div class="box-signal-txt">
-        Versifikacija se primjenjuje <strong>samo na poeziju</strong> — ne na prozu ni dramu. H15 (Šenoa) i H16 (Krleža) su proza/drama pa H18 na njih ne utječe. Fokus: <strong>H12 Marulić, H13 Gundulić, H14 Mažuranić</strong> — plus hrv. moderna (Matoš, Ujević, A. B. Šimić, Kranjčević).
+        Versifikacija proučava organizaciju stiha. Primjenjuje se i na djela pisana u stihu koja pripadaju drami, primjerice <em>Dubravku</em>. Fokus: <strong>H12 Marulić, H13 Gundulić, H14 Mažuranić</strong> — plus hrv. moderna (Matoš, Ujević, A. B. Šimić, Kranjčević).
       </div>
     </div>
 
@@ -514,16 +514,16 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
             <b>Definicija:</b> <strong>Stih od 12 slogova</strong> s <strong>cezurom nakon 6. sloga (6+6)</strong> i <strong>rimom u oba polustiha</strong>. Specifično hrv. obilježje — nije isti kao francuski aleksandrinac.<br><br>
             
             <b>Shema:</b> <code>U U U U U U | U U U U U U</code> (cezura u sredini)<br>
-            <strong>Rima:</strong> Rimuju se i prva i druga polustiha između dva stiha (<em>4 rime ukupno u distihu</em>).<br><br>
+            <strong>Rima:</strong> Rimuju se i prva i druga polustiha između dva stiha (<em>dva para srokova u distihu</em>).<br><br>
 
             <b>Primjer — Marulić, Judita (1501.) [H12]:</b><br>
             <div style="background:var(--dim-br);padding:12px;border-radius:var(--r1);margin:10px 0;font-family:var(--serif);font-size:15px;line-height:2">
-              Svih svitljih <strong>kraljica</strong> | nebeska <strong>carica</strong>,<br>
-              božjih <strong>puk</strong> izdrica | bila si <strong>pomoćnica</strong>.
+              Dike ter <strong>hvaljen’ja</strong> | presvetoj <strong>Juditi</strong>,<br>
+              smina nje <strong>stvoren’ja</strong> | hoću <strong>govoriti</strong>.
             </div>
-            <button class="fcb" onclick="speakVerse('Svih svitljih kraljica nebeska carica, božjih puk izdrica bila si pomoćnica.',0.8)" style="font-size:11px">🔊 Poslušaj</button><br><br>
+            <button class="fcb" onclick="speakVerse('Dike ter hvaljen’ja presvetoj Juditi, smina nje stvoren’ja hoću govoriti.',0.8)" style="font-size:11px">🔊 Poslušaj</button><br><br>
 
-            <b>Metrika:</b> 12 slogova | 6 slogova + 6 slogova | rima <em>-ica / -ica</em> (obje polustihe)<br><br>
+            <b>Metrika:</b> 12 slogova i cezura 6+6. Srokovi su <em>hvaljen’ja — stvoren’ja</em> na sredini i <em>Juditi — govoriti</em> na kraju redaka.<br><br>
 
             <b>Povijest:</b> Marulić (1501.) postaje <em>utemeljitelj hrv. književnosti</em> Juditom. Ovaj tip stiha preuzima iz latinskih i talijanskih uzora (Dante, Petrarca). Dvanaesterac dominira hrv. renesansom.<br><br>
 
@@ -552,23 +552,21 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
             <b>Shema:</b> <code>U U U U | U U U U</code><br>
             <strong>Rima:</strong> Tipično ukrštena (ABAB) ili parna (AABB).<br><br>
 
-            <b>Primjer — Gundulić, Osman (oko 1626.) [parallel H13]:</b><br>
+            <b>Primjer — Gundulić, Osman, I. pjevanje:</b><br>
             <div style="background:var(--dim-br);padding:12px;border-radius:var(--r1);margin:10px 0;font-family:var(--serif);font-size:15px;line-height:2">
               Ah, čijem si <strong>se zahvalila</strong>,<br>
               tašta ljudska <strong>oholasti?</strong>
             </div>
             <button class="fcb" onclick="speakVerse('Ah, čijem si se zahvalila, tašta ljudska oholasti?',0.8)" style="font-size:11px">🔊 Poslušaj</button><br><br>
 
-            <b>Primjer — Gundulić, Dubravka [H13]:</b><br>
+            <b>Usporedba — Gundulić, Dubravka [H13]:</b><br>
             <div style="background:var(--dim-br);padding:12px;border-radius:var(--r1);margin:10px 0;font-family:var(--serif);font-size:15px;line-height:2">
-              O lijepa, o <strong>draga</strong>,<br>
-              o slatka <strong>slobodo</strong>!
+              O lijepa, o draga, | o slatka slobodo!
             </div>
             <button class="fcb" onclick="speakVerse('O lijepa, o draga, o slatka slobodo!',0.8)" style="font-size:11px">🔊 Poslušaj</button><br><br>
+            Dvanaesterac iz himne slobodi ima dva polustiha po šest slogova. U III.3 čitaj Ljubdragovu osudu mita za primjer osmeraca.<br><br>
 
-            <b>Metrika:</b> 8 slogova | 4+4 s cezurom | ukrštena ili parna rima<br><br>
-
-            <b>Povijest:</b> Dominantan u hrv. baroku (17. st.). Ivan Gundulić razvija oktavac — strofu od 8 osmeraca (ABABABCC) — u epu <strong>Osman</strong>. Izniman ritmički uzorak koji pojedinac nasljeđuje iz talijanske tradicije (Tasso).<br><br>
+            <b>Povijest:</b> Osmerac je čest u hrvatskom baroku. U <em>Osmanu</em> Gundulić ga okuplja u katrene s ukrštenom rimom.<br><br>
 
             <b>Djela koja ga koriste:</b><br>
             • Ivan Gundulić — <strong>Dubravka</strong> (H13), <em>Osman</em>, <em>Suze sina razmetnoga</em><br>
@@ -576,7 +574,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
             • Junije Palmotić — dramske rečenice<br>
             • Hrv. lirska poezija 18. i 19. st.<br><br>
 
-            <b>Specifičnost — Gundulićev oktavac:</b> Strofa od 8 osmeraca s shemom ABABABCC. 6 stihova ukrštene rime + 2 zaključna distiha (paralelna). Prestižna forma hrv. baroka.
+            <b>Stih i strofa:</b> Osmerac označuje osam slogova u jednom retku. Oktava okuplja osam stihova, kojih duljina ovisi o obliku.
           </div>
         </div>
       </div>
@@ -604,10 +602,10 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
 
             <b>Primjer — Mažuranić, Smrt Smail-age Čengića (1846.) [H14]:</b><br>
             <div style="background:var(--dim-br);padding:12px;border-radius:var(--r1);margin:10px 0;font-family:var(--serif);font-size:15px;line-height:2">
-              Sluge <strong>zove</strong> | Smail-aga <strong>Čengić</strong>,<br>
-              Usred <strong>Stoca</strong>, | grada <strong>bijeloga</strong>.
+              Smaknu <strong>Ture</strong> | toliko <strong>junaka</strong>,<br>
+              Posmica <strong>ih</strong>, | srca <strong>ne iskali</strong>.
             </div>
-            <button class="fcb" onclick="speakVerse('Sluge zove Smail-aga Čengić, Usred Stoca, grada bijeloga.',0.8)" style="font-size:11px">🔊 Poslušaj</button><br><br>
+            <button class="fcb" onclick="speakVerse('Smaknu Ture toliko junaka, posmica ih, srca ne iskali.',0.8)" style="font-size:11px">🔊 Poslušaj</button><br><br>
 
             <b>Metrika:</b> 10 slogova | cezura fiksno 4+6 | često bez rime<br><br>
 
@@ -619,7 +617,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
             • Andrija Kačić Miošić — <em>Razgovor ugodni naroda slovinskoga</em><br>
             • Petar Preradović — dijelom<br><br>
 
-            <b>Specifičnost — tropismeni cezura:</b> Cezura nakon 4. sloga nikada se ne narušava. Kad bi se narušila (rekli bi „Sluge zove Smail | -aga Čengić"), ritam bi bio pokvaren i stih ne bi bio deseterac.
+            <b>Cezura:</b> U epskome desetercu granica nakon četvrtoga sloga u pravilu se podudara s granicom riječi. Očitaj je na gornjim stihovima.
           </div>
         </div>
       </div>
@@ -646,7 +644,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
             <button class="fcb" onclick="speakVerse('Gdje zora svijetli u domu mome bijelom, Gdje majka šuti u dvoru kog želim.',0.8)" style="font-size:11px">🔊 Poslušaj</button><br><br>
 
             <b>Razlika od hrv. dvanaesterca:</b><br>
-            • <em>Hrv. dvanaesterac</em> (Marulić) = dvostruko rimovan (4 rime u distihu)<br>
+            • <em>Hrv. dvanaesterac</em> (Marulić) = dvostruko rimovan (dva para srokova u distihu)<br>
             • <em>Aleksandrinac</em> = rimuje samo krajeve stihova (2 rime)<br><br>
 
             <b>Povijest:</b> Stiže u hrv. književnost kroz <em>utjecaj francuske klasike</em> u 19. st. Kranjčević, Šenoa, Preradović — koriste aleksandrinac za didaktičku i refleksivnu poeziju.<br><br>
@@ -1104,20 +1102,18 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
     <div class="box-key">
       <div class="box-key-lbl">🎯 Primjer 1 — Marulić, Judita (H12)</div>
       <div class="box-key-txt" style="font-family:var(--serif);line-height:2">
-        „<strong>Svih</strong> svit-<strong>ljih</strong> kra-<strong>lji</strong>-ca | ne-<strong>be</strong>-ska <strong>ca</strong>-ri-<strong>ca</strong>"<br>
-        <span style="color:var(--t2);font-family:var(--mono);font-size:11px">⎼    ∪    ⎼     ∪    ⎼     ∪    |   ∪   ⎼    ∪    ⎼   ∪    ⎼</span><br><br>
-        <strong>Analiza:</strong> 12 slogova · cezura 6+6 · tendencija trohej (⎼∪) u prvom polustihu, jamb (∪⎼) u drugom.<br>
-        <em>Mješovit ritam — silabika dominira, stopa varira.</em>
+        „Di-ke ter hva-ljen-ja | pre-sve-toj Ju-di-ti”<br>
+        <strong>Analiza:</strong> (2 + 1 + 3) | (3 + 3). Dva polustiha imaju po 6 slogova.<br>
+        <em>U sljedećem stihu potraži parove prvoga i drugoga sroka.</em>
       </div>
     </div>
 
     <div class="box-key">
       <div class="box-key-lbl">🎯 Primjer 2 — Mažuranić, Smail-aga (H14)</div>
       <div class="box-key-txt" style="font-family:var(--serif);line-height:2">
-        „<strong>Slu</strong>-ge <strong>zo</strong>-ve | <strong>Smail</strong>-a-<strong>ga</strong> <strong>Čen</strong>-gić"<br>
-        <span style="color:var(--t2);font-family:var(--mono);font-size:11px">⎼   ∪   ⎼    ∪   |    ⎼    ∪   ⎼    ∪   ⎼   ∪</span><br><br>
-        <strong>Analiza:</strong> 10 slogova · cezura 4+6 · dominantan trohej (⎼∪).<br>
-        <em>Tipičan trohejski deseterac narodne epike — svečani ritam.</em>
+        „Smak-nu Tu-re | to-li-ko ju-na-ka”<br>
+        <strong>Analiza:</strong> (2 + 2) | (3 + 3). Cezura je nakon četvrtoga sloga.<br>
+        <em>Na sljedećem stihu provjeri i slogotvorno r u riječi „srca”.</em>
       </div>
     </div>
 
@@ -1125,7 +1121,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
       <div class="box-key-lbl">🎯 Primjer 3 — Šimić, „Opomena"</div>
       <div class="box-key-txt" style="font-family:var(--serif);line-height:2">
         „Čov-<strong>je</strong>-če <strong>pa</strong>-zi / da ne i-<strong>deš</strong> <strong>ma</strong>-len"<br><br>
-        <strong>Analiza:</strong> 5 slogova + 8 slogova · <em>neujednačen broj</em> · bez rime · bez fiksne cezure.<br>
+        <strong>Analiza:</strong> 5 slogova + 6 slogova · <em>neujednačen broj</em> · bez rime · bez fiksne cezure.<br>
         <em>Slobodni stih — nema klasičnog metra. Ritam dolazi iz značenjskih naglasaka, ne iz brojanja slogova.</em>
       </div>
     </div>
@@ -1192,7 +1188,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
       <span class="pill p-pa">Rima — zvučno podudaranje</span>
       <span class="pill p-br">4 sheme po poziciji</span>
       <span class="pill p-go">4 tipa po podudarnosti</span>
-      <span class="pill p-t">★ ABAB najčešća u hrv.</span>
+      <span class="pill p-t">ABAB · ukrštena</span>
     </div>
 
     <div class="box-int" style="margin-bottom:20px">
@@ -1248,7 +1244,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
       <div class="scene-card" onclick="togScene(this)">
         <div class="scene-hdr">
           <div class="scene-num">02</div>
-          <div class="scene-ttl">Ukrštena rima (ABAB) <span style="color:var(--gold);font-size:11px;margin-left:8px">★ NAJČEŠĆA U HRV.</span></div>
+          <div class="scene-ttl">Ukrštena rima (ABAB) <span style="color:var(--gold);font-size:11px;margin-left:8px">★ PAROVI 1–3 I 2–4</span></div>
           <div class="scene-arr">▶</div>
         </div>
         <div class="scene-body">
@@ -1265,7 +1261,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
             <button class="fcb" onclick="speakVerse('Plava noć nad gradom sije, mjesec bijeli sjaji nad, tihi vjetar polja mije, snivaju u snu moj grad.',0.8)" style="font-size:11px">🔊 Poslušaj</button><br><br>
 
             <b>Gdje se javlja:</b><br>
-            • <strong>Lirska poezija</strong> — najčešća shema u hrv. modernoj lirici<br>
+            • <strong>Lirska poezija</strong> — jedna od shema u hrvatskoj lirici<br>
             • <strong>Matoš, Ujević, Nazor</strong> — soneti i lirika<br>
             • <strong>Preradović, Kranjčević</strong> — rodoljubna lirika<br>
             • <strong>Gundulić</strong> (H13) u Dubravki — često ABAB<br><br>
@@ -1310,7 +1306,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
       <div class="scene-card" onclick="togScene(this)">
         <div class="scene-hdr">
           <div class="scene-num">04</div>
-          <div class="scene-ttl">Slobodni stih (bez rime) <span style="color:var(--gold);font-size:11px;margin-left:8px">★ MODERNA</span></div>
+          <div class="scene-ttl">Nerimovani stih <span style="color:var(--gold);font-size:11px;margin-left:8px">★ NERIMOVANO</span></div>
           <div class="scene-arr">▶</div>
         </div>
         <div class="scene-body">
@@ -1327,9 +1323,8 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
             <button class="fcb" onclick="speakVerse('Čovječe pazi, da ne ideš malen ispod zvijezda!',0.75)" style="font-size:11px">🔊 Poslušaj</button><br><br>
 
             <b>Gdje se javlja:</b><br>
-            • <strong>Moderna poezija</strong> — Matoš (dijelom), Ujević, Šimić<br>
-            • <strong>Krleža, Balade Petrice Kerempuha</strong> — kajkavski slobodni stih<br>
-            • <strong>Narodna epika</strong> (deseterac) — često bez rime<br>
+            • <strong>Slobodni stih</strong> — primjerice u Šimićevim <em>Preobraženjima</em><br>
+            • <strong>Vezani stih bez rime</strong> — primjerice deseterac u usmenoj epici<br>
             • <strong>Suvremena poezija</strong> — Mihalić, Slamnig, Slaviček<br><br>
 
             <b>Efekt:</b> Potpuna sloboda izraza — ritam dolazi iz <em>značenjskih naglasaka, ponavljanja riječi, zvučnih figura (aliteracija, asonanca)</em>. Omogućava intenzivniju ekspresivnost, ali zahtijeva pjesničku disciplinu.<br><br>
@@ -1454,7 +1449,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
             • <em>snóva / glóva</em> (ó-va)<br><br>
 
             <b>Gdje se javlja:</b><br>
-            • <strong>Tipična hrv. rima</strong> — najčešća zbog strukture hrv. jezika (naglasci često na pretposljednjem slogu)<br>
+            • <strong>Dvosložna rima</strong> — podudaranje obuhvaća dva sloga<br>
             • <strong>Lirska poezija</strong> — Matoš, Ujević, Preradović<br>
             • <strong>Soneti</strong> — katrene<br>
             • <strong>Narodne pjesme</strong> — rijetko rimuju, ali kad da, onda često ženski<br><br>
@@ -1486,14 +1481,12 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
           <div class="scene-why">
             <b>Definicija:</b> <strong>Rima se nalazi unutar istog stiha</strong> — najčešće podudaranje <em>zadnjeg sloga prije cezure</em> s <em>zadnjim slogom stiha</em>.<br><br>
             
-            <b>Primjer — dvostruko rimovani dvanaesterac (Marulić):</b><br>
-            <div style="background:var(--dim-br);padding:12px;border-radius:var(--r1);margin:10px 0;font-family:var(--serif);font-size:15px;line-height:2">
-              Svih svitljih <strong>kraljica</strong> | nebeska <strong>carica</strong>
-            </div>
-            <em>Rima: "kraljica" (prije cezure) + "carica" (na kraju stiha) — <strong>unutarnja rima u istom stihu</strong>.</em><br><br>
+            <b>Primjer unutarnje rime — autorski:</b> <em>Tiho more, daleke zore.</em> Obje se riječi rimuju u istom retku.<br><br>
+
+            <b>Usporedi s Juditom:</b> Marulićev dvostruki srok povezuje sredine dvaju stihova i zasebno njihove završetke. U prvome paru to su <em>hvaljen’ja — stvoren’ja</em> i <em>Juditi — govoriti</em>.<br><br>
 
             <b>Gdje se javlja:</b><br>
-            • <strong>Dvostruko rimovani dvanaesterac</strong> — Marulićeva Judita (H12)<br>
+            • Dvostruki i prijenosni srok u paru stihova — Marulićeva <em>Judita</em> (H12)<br>
             • <strong>Hanibal Lucić, Zoranić, Menčetić</strong> — hrv. humanizam<br>
             • <strong>Dekorativna poezija</strong> — barok, manirizam<br><br>
 
@@ -1548,14 +1541,14 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
             <b>Gdje se javlja stalna:</b><br>
             • <strong>Sonet</strong> — tradicionalno fiksna shema<br>
             • <strong>Klasična lirika</strong> — Marulić, Gundulić<br>
-            • <strong>Oktavac (Gundulić)</strong> — 8 stihova s fiksnom ABABABCC<br><br>
+            • <strong>Ottava rima</strong> — 8 stihova s fiksnom ABABABCC<br><br>
 
             <b>Gdje se javlja pokretna:</b><br>
             • <strong>Duga narativna poezija</strong> — ep, balada<br>
             • <strong>Moderna eksperimentalna lirika</strong><br>
             • <strong>Neslobodni stih kao hibrid</strong> — zadržava rimu, ali varira shemu<br><br>
 
-            <b>Za maturu:</b> Nije presudno znati razliku — ali ako analiziraš sonet, shema je <em>uvijek stalna</em>. Ako analiziraš ep (npr. Osman), može biti <em>pokretna</em>.
+            <b>Za maturu:</b> Označi podudarnosti u tekstu pa usporedi raspored rime u različitim strofama.
           </div>
         </div>
       </div>
@@ -1570,7 +1563,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
         <thead><tr><th>Shema</th><th>Oznaka</th><th>Kad se koristi</th><th>Primjer iz hrv.</th></tr></thead>
         <tbody>
           <tr><td><strong>Parna</strong></td><td>AABB</td><td>Didaktika, dječja, narodna</td><td>Marulićeva Judita (H12)</td></tr>
-          <tr><td><strong>Ukrštena</strong></td><td>ABAB</td><td>Najčešća u hrv. lirici</td><td>Matoš, Ujević, Preradović</td></tr>
+          <tr><td><strong>Ukrštena</strong></td><td>ABAB</td><td>Povezuje 1. i 3. te 2. i 4. stih</td><td>Matoš, Ujević, Preradović</td></tr>
           <tr><td><strong>Obgrljena</strong></td><td>ABBA</td><td>Sonet (Petrarkin stil)</td><td>Hrv. moderna (Kranjčević, Matoš)</td></tr>
           <tr><td><strong>Slobodni stih</strong></td><td>—</td><td>Moderna, suvremena</td><td>Šimić, Ujević, Krleža</td></tr>
         </tbody>
@@ -1594,7 +1587,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
       <div class="box-key-txt">
         <strong>1. Prepoznaj shemu</strong> (AABB, ABAB, ABBA, bez) — <em>najčešće pitanje</em>.<br>
         <strong>2. Ženska rima</strong> dominira u hrv. — nauči razliku od muške.<br>
-        <strong>3. Marulićeva Judita</strong> ima <em>dvostruko rimovani dvanaesterac</em> (unutarnja rima + rima na kraju) — specifičnost H12.
+        <strong>3. Marulićeva Judita</strong> ima <em>dvostruko rimovani dvanaesterac</em> (podudaranje završetaka prvih polustihova i podudaranje završetaka redaka) — specifičnost H12.
       </div>
     </div>
 
@@ -1668,9 +1661,9 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
             <td><em>Srednjovjekovna lirika, neke narodne pjesme</em></td>
           </tr>
           <tr>
-            <td><strong>Sestet (seksina)</strong></td>
+            <td><strong>Sestet (šesterostih)</strong></td>
             <td>6</td>
-            <td>Druga polovica soneta (2 terceta)</td>
+            <td>Šest stihova. U talijanskom sonetu završnih šest stihova dijeli se na dva terceta.</td>
             <td>CDC DCD, CDE CDE</td>
             <td><em>Sonet — druga polovica; rijetko samostalno</em></td>
           </tr>
@@ -1684,9 +1677,9 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
           <tr>
             <td><strong>Oktava (oktet)</strong></td>
             <td>8</td>
-            <td>Prva polovica soneta (2 katrena) ili samostalna</td>
-            <td>ABABABCC (Gundulić), ABBA ABBA (sonet)</td>
-            <td><em>Gundulićev Osman, Tassov Oslobođeni Jeruzalem</em></td>
+            <td>Samostalna strofa ili početna skupina od osam stihova talijanskoga soneta</td>
+            <td>ABABABCC (ottava rima); ABBA ABBA (dva katrena soneta)</td>
+            <td><em>Tassov Oslobođeni Jeruzalem</em></td>
           </tr>
         </tbody>
       </table>
@@ -1700,7 +1693,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
     </div>
 
     <!-- SEC 02 — POSEBNE STROFE -->
-    <div class="sec-hdr" style="margin-top:24px"><div class="sec-line"></div><div class="sec-badge">02 · Posebne strofe — sonet i hrv. tradicija</div><div class="sec-line"></div></div>
+    <div class="sec-hdr" style="margin-top:24px"><div class="sec-line"></div><div class="sec-badge">02 · Pjesničke forme i posebne strofe</div><div class="sec-line"></div></div>
 
     <p>Osim jednostavnih kategorija po broju stihova, postoje <strong>fiksne pjesničke forme</strong> s preciznim pravilima organizacije. Klikni za detalje.</p>
 
@@ -1719,46 +1712,21 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
             
             <b>Talijanski (Petrarkin) sonet — rima:</b><br>
             <code>ABBA ABBA CDC DCD</code> (ili <code>CDE CDE</code>)<br>
-            <em>Katrene rimuju ABBA, terceti imaju 2 nove rime (C, D, E).</em><br><br>
+            <em>Katreni dijele dvije rime. Terceti u ovim shemama uvode dvije (CDC DCD) ili tri nove rime (CDE CDE).</em><br><br>
 
             <b>Engleski (Shakespeareov) sonet — rima:</b><br>
             <code>ABAB CDCD EFEF GG</code><br>
-            <em>3 katrena s različitim rimama + završni distih (pointa, „volta").</em><br><br>
+            <em>3 katrena s različitim rimama + završni distih. Obrat se može javiti pri kraju pjesme.</em><br><br>
 
-            <b>Primjer — tipska struktura talijanskog soneta:</b><br>
-            <div style="background:var(--dim-br);padding:12px;border-radius:var(--r1);margin:10px 0;font-family:var(--serif);font-size:14px;line-height:1.9">
-              <strong>I katren (ABBA):</strong><br>
-              <em>Kad sunce zađe nad daleko more,</em> <span style="color:var(--t2);font-family:var(--mono)">A</span><br>
-              <em>nebesa bude nova svjetlost sjati,</em> <span style="color:var(--t2);font-family:var(--mono)">B</span><br>
-              <em>tišina dolazi, pjesma počne stati,</em> <span style="color:var(--t2);font-family:var(--mono)">B</span><br>
-              <em>mir sretnih dana nedjelje hode.</em> <span style="color:var(--t2);font-family:var(--mono)">A</span><br><br>
-              <strong>II katren (ABBA):</strong><br>
-              <em>Duše se vraćaju tihoj slobodi,</em> <span style="color:var(--t2);font-family:var(--mono)">A</span><br>
-              <em>gdje misli tiho prolaze kao brod,</em> <span style="color:var(--t2);font-family:var(--mono)">B</span><br>
-              <em>i sretno je srce, nije samotan Bog,</em> <span style="color:var(--t2);font-family:var(--mono)">B</span><br>
-              <em>u ljepoti koja ne prolazi kroz plodi.</em> <span style="color:var(--t2);font-family:var(--mono)">A</span><br><br>
-              <strong>I tercet (CDC):</strong><br>
-              <em>Zora dolazi i dan se gubi,</em> <span style="color:var(--t2);font-family:var(--mono)">C</span><br>
-              <em>ali svjetlost sjaji u srcima nas,</em> <span style="color:var(--t2);font-family:var(--mono)">D</span><br>
-              <em>ona se nikada ne sruši.</em> <span style="color:var(--t2);font-family:var(--mono)">C</span><br><br>
-              <strong>II tercet (DCD):</strong><br>
-              <em>Vječnost traje, vrijeme teče,</em> <span style="color:var(--t2);font-family:var(--mono)">D</span><br>
-              <em>ali srce vjerno uvijek brodi,</em> <span style="color:var(--t2);font-family:var(--mono)">C</span><br>
-              <em>u slobodi ljubavi svoje.</em> <span style="color:var(--t2);font-family:var(--mono)">D</span>
-            </div>
+            <b>Kako pročitati shemu:</b> U prvih osam redaka ista slova povezuju rime među katrenima. U posljednjih šest redaka označi dva odvojena terceta i zatim poveži iste završetke među njima.<br><br>
 
             <b>Metar:</b> Klasično <em>jedanaesterac (endecasillabo)</em> u talijanskoj tradiciji. U engleskom: <em>jambski peterostopnik (iambic pentameter)</em>. U hrv. moderni razno — Matoš često dvanaesterac, Ujević slobodniji.<br><br>
 
             <b>Zlatno pravilo soneta — volta:</b><br>
-            Sonet ima <em>obrat</em> (volta) nakon 8. stiha — <strong>katreni postavljaju problem, terceti donose rješenje ili refleksiju</strong>. Napetost cijele pjesme leži u tom prijelazu.<br><br>
+            U talijanskome sonetu obrat često slijedi nakon osmoga stiha. U engleskom obliku može doći i sa završnim distihom. Prati gdje se u pojedinoj pjesmi mijenjaju tema, perspektiva ili ton.<br><br>
 
-            <b>Hrv. soneti — ključna djela:</b><br>
-            • <strong>A. G. Matoš</strong> — <em>Notturno, Stara pjesma, Za mnom u brzovlak</em><br>
-            • <strong>Tin Ujević</strong> — <em>Svakidašnja jadikovka, Visoki jablani</em><br>
-            • <strong>Silvije Strahimir Kranjčević</strong> — <em>Moj dom</em><br>
-            • <strong>Vladimir Nazor</strong> — <em>ciklus soneta</em><br><br>
-
-            <b>Zašto je sonet važan?</b> Najprestižnija europska fiksna forma (od Petrarca, 14. st.). Hrv. pjesnici dokazuju majstorstvo pisanjem soneta. <strong>Za maturu:</strong> znati prepoznati 14 stihova + 4+4+3+3 strukturu + bilo koju rimsku shemu (ABBA ABBA ili ABAB ABAB).
+            <b>Hrvatski primjer:</b> Matoševo <em>Notturno</em> ima dva katrena i dva terceta, a stihovi su različitih duljina. Provjeri granice strofa i završetke redaka u svojem izdanju.<br><br>
+            <b>Za maturu:</b> Oblik cijele pjesme odredi iz broja stihova i rasporeda strofa. Sonet može imati različite sheme rime.
           </div>
         </div>
       </div>
@@ -1767,48 +1735,27 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
       <div class="scene-card" onclick="togScene(this)">
         <div class="scene-hdr">
           <div class="scene-num">02</div>
-          <div class="scene-ttl">Gundulićev oktavac (8 osmeraca, ABABABCC) <span style="color:var(--gold);font-size:11px;margin-left:8px">★ HRV. SPECIFIČNOST</span></div>
+          <div class="scene-ttl">Oktava i <em>ottava rima</em> <span style="color:var(--gold);font-size:11px;margin-left:8px">★ HRV. SPECIFIČNOST</span></div>
           <div class="scene-arr">▶</div>
         </div>
         <div class="scene-body">
           <div class="scene-why">
-            <b>Struktura:</b> <strong>8 stihova</strong>, svaki je <em>osmerac (4+4)</em>. Rima: <code>ABABABCC</code> — 6 stihova s ukrštenom rimom + 2 završna distiha.<br><br>
+            <b>Struktura:</b> Oktava ima osam stihova. Talijanska <em>ottava rima</em> ima osam jedanaesteraca i shemu <code>ABABABCC</code>. Posljednja dva stiha čine jedan rimovani distih.<br><br>
             
             <b>Shema vizualno:</b><br>
             <div style="background:var(--dim-br);padding:12px;border-radius:var(--r1);margin:10px 0;font-family:var(--serif);font-size:14px;line-height:2">
-              Stih 1 (osmerac) <span style="color:var(--t2);font-family:var(--mono)">A</span><br>
-              Stih 2 (osmerac) <span style="color:var(--t2);font-family:var(--mono)">B</span><br>
-              Stih 3 (osmerac) <span style="color:var(--t2);font-family:var(--mono)">A</span><br>
-              Stih 4 (osmerac) <span style="color:var(--t2);font-family:var(--mono)">B</span><br>
-              Stih 5 (osmerac) <span style="color:var(--t2);font-family:var(--mono)">A</span><br>
-              Stih 6 (osmerac) <span style="color:var(--t2);font-family:var(--mono)">B</span><br>
-              Stih 7 (osmerac) <span style="color:var(--t2);font-family:var(--mono)">C</span><br>
-              Stih 8 (osmerac) <span style="color:var(--t2);font-family:var(--mono)">C</span>
+              Stih 1 <span style="color:var(--t2);font-family:var(--mono)">A</span><br>
+              Stih 2 <span style="color:var(--t2);font-family:var(--mono)">B</span><br>
+              Stih 3 <span style="color:var(--t2);font-family:var(--mono)">A</span><br>
+              Stih 4 <span style="color:var(--t2);font-family:var(--mono)">B</span><br>
+              Stih 5 <span style="color:var(--t2);font-family:var(--mono)">A</span><br>
+              Stih 6 <span style="color:var(--t2);font-family:var(--mono)">B</span><br>
+              Stih 7 <span style="color:var(--t2);font-family:var(--mono)">C</span><br>
+              Stih 8 <span style="color:var(--t2);font-family:var(--mono)">C</span>
             </div>
 
-            <b>Porijeklo:</b> <strong>Ivan Gundulić</strong> u epu <em>Osman</em> (17. st.) savršenstvuje ovu strofu kao hrv. specifičnu formu. Inspiriran je talijanskom <em>ottava rima</em> (ABABABCC, Boccaccio, Tasso), ali Gundulić koristi <em>osmerac</em> umjesto talijanskog jedanaesterca.<br><br>
-
-            <b>Zašto je važan?</b> <strong>Gundulićev oktavac</strong> je najpoznatija hrv. originalna strofa. Spaja:<br>
-            • <em>Ritmičnost osmerca</em> (4+4) — lak i brz stih<br>
-            • <em>Ukrštena rima</em> u 6 stihova — isprepletenost<br>
-            • <em>Završni distih (CC)</em> — zaključak, aforizam, pouka<br><br>
-
-            <b>Djela s Gundulićevim oktavcem:</b><br>
-            • <strong>Ivan Gundulić, Osman</strong> (1626.) — glavno djelo<br>
-            • Kasnije hrv. epike u 17./18. st.<br>
-            • Didaktička poezija<br><br>
-
-            <b>Primjer — Osman (početak):</b><br>
-            <div style="background:var(--dim-br);padding:12px;border-radius:var(--r1);margin:10px 0;font-family:var(--serif);font-size:14px;line-height:1.9">
-              <em>Ah, čijem si se zahvalila,</em> <span style="color:var(--t2);font-family:var(--mono)">A</span><br>
-              <em>tašta ljudska oholasti?</em> <span style="color:var(--t2);font-family:var(--mono)">B</span><br>
-              <em>Sve što višje stereš krila,</em> <span style="color:var(--t2);font-family:var(--mono)">A</span><br>
-              <em>sve ćeš paka niže pasti.</em> <span style="color:var(--t2);font-family:var(--mono)">B</span><br>
-              <em>...</em>
-            </div>
-            <button class="fcb" onclick="speakVerse('Ah čijem si se zahvalila, tašta ljudska oholasti? Sve što višje stereš krila, sve ćeš paka niže pasti.',0.8)" style="font-size:11px">🔊 Poslušaj</button><br><br>
-
-            <b>Za maturu:</b> H13 Gundulićeva Dubravka koristi različite strofe (komedija nije Osman), ali je Gundulićev oktavac ikona hrv. barokne poezije.
+            <b>Primjer talijanske tradicije:</b> Tassov <em>Oslobođeni Jeruzalem</em>. Prvih šest stihova povezuje ukrštena rima, a završni par uvodi novu rimu.<br><br>
+            <b>Usporedi s Osmanom:</b> Gundulić piše osmeračke katrene s ukrštenom rimom (ABAB).
           </div>
         </div>
       </div>
@@ -1825,19 +1772,19 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
             <b>Struktura:</b> <strong>Distih (2 stiha)</strong>, svaki je <em>dvostruko rimovani dvanaesterac</em>. Strofa se često naziva i <em>dvanaesteračka dvosihina</em>.<br><br>
 
             <b>Dvostruko rimovanje (srok):</b><br>
-            Svaki stih ima <em>12 slogova, cezuru nakon 6. sloga</em>, i rimu <em>i na kraju prvog polustihha I na kraju stiha</em>. Dakle u 2 stiha imamo <strong>4 rime</strong>.<br><br>
+            Svaki stih ima <em>12 slogova, cezuru nakon 6. sloga</em>, i dva mjesta za srok, na završetku prvoga polustiha i na kraju stiha. U paru nastaju <strong>dva sroka</strong>.<br><br>
 
             <b>Primjer — Marulić, Judita (H12):</b><br>
             <div style="background:var(--dim-br);padding:12px;border-radius:var(--r1);margin:10px 0;font-family:var(--serif);font-size:15px;line-height:2">
-              Svih svitljih <strong>kraljica</strong> | nebeska <strong>carica</strong>,<br>
+              Dike ter <strong>hvaljen’ja</strong> | presvetoj <strong>Juditi</strong>,<br>
               božjih puk <strong>izdrica</strong> | bila si <strong>pomoćnica</strong>.
             </div>
             <em>Rime: kraljica/izdrica (unutarnje, prije cezure) + carica/pomoćnica (na krajevima stihova) = <strong>4 podudaranja</strong>.</em><br><br>
-            <button class="fcb" onclick="speakVerse('Svih svitljih kraljica nebeska carica, božjih puk izdrica bila si pomoćnica.',0.8)" style="font-size:11px">🔊 Poslušaj</button><br><br>
+            <button class="fcb" onclick="speakVerse('Dike ter hvaljen’ja presvetoj Juditi, smina nje stvoren’ja hoću govoriti.',0.8)" style="font-size:11px">🔊 Poslušaj</button><br><br>
 
             <b>Rimska shema u distihu:</b><br>
-            <code>A(unutarnja) A(kraj) — A(unutarnja) A(kraj)</code><br>
-            <em>Svi 4 rime su istog zvuka.</em><br><br>
+            <code>A (sredina) B (kraj) — A (sredina) B (kraj)</code><br>
+            <em>Završetci punih stihova mogu se dodatno prenositi na sredine sljedećega para.</em><br><br>
 
             <b>Zašto je specifična?</b><br>
             • <strong>Hrv. originalnost</strong> — ne postoji u drugim europskim književnostima 16. st.<br>
@@ -1851,7 +1798,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
             • <strong>Šiško Menčetić, Džore Držić</strong> — ljubavna lirika<br><br>
 
             <b>Razlika od aleksandrinca (isti broj slogova):</b><br>
-            Oba imaju 12 slogova i cezuru 6+6, ali <strong>aleksandrinac</strong> ima samo rimu na kraju stiha (AA ili AB), <strong>Marulićev dvostruko rimovani dvanaesterac</strong> ima 4 rime (2 unutarnje + 2 krajnje). To je ključna razlika koja se testira na maturi.
+            Oba imaju 12 slogova i cezuru 6+6, ali <strong>aleksandrinac</strong> ima samo rimu na kraju stiha (AA ili AB), <strong>Marulićev dvostruko rimovani dvanaesterac</strong> u paru rimu na sredini i na završetku. To je ključna razlika koja se testira na maturi.
           </div>
         </div>
       </div>
@@ -1928,19 +1875,19 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
             <td><strong>Marulić, Judita</strong> (H12)</td>
             <td>Distih (2)</td>
             <td>Dvostruko rimovani dvanaesterac</td>
-            <td>Unutarnja rima (4 podudaranja u distihu)</td>
+            <td>Dva para srokova u distihu</td>
           </tr>
           <tr>
             <td><strong>Gundulić, Dubravka</strong> (H13)</td>
-            <td>Varira (kvartet, seksetina)</td>
-            <td>Osmerac (4+4)</td>
+            <td>Različite strofe</td>
+            <td>Osmerac, dvanaesterac i kraći stihovi</td>
             <td>Dramska komedija — strofa ovisi o liku/sceni</td>
           </tr>
           <tr>
             <td><strong>Gundulić, Osman</strong></td>
-            <td>Gundulićev oktavac (8)</td>
+            <td>Katren (4)</td>
             <td>Osmerac (4+4)</td>
-            <td>ABABABCC — hrv. specifična strofa</td>
+            <td>ABAB — ukrštena rima</td>
           </tr>
           <tr>
             <td><strong>Mažuranić, Smail-aga</strong> (H14)</td>
@@ -1988,9 +1935,9 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
     <div class="box-key">
       <div class="box-key-lbl">🎯 Top 3 strofe za maturu</div>
       <div class="box-key-txt">
-        <strong>1. Kvartet (katren, 4 stiha)</strong> — apsolutno najčešća u hrv. Rima ABAB (ukrštena), ABBA (obgrljena) ili AABB (parna). <em>Ako ne znaš koju strofu ima, obično je katren.</em><br><br>
+        <strong>1. Kvartet (katren, 4 stiha)</strong> — apsolutno najčešća u hrv. Rima ABAB (ukrštena), ABBA (obgrljena) ili AABB (parna). <em>Prebroji stihove u svakoj strofi.</em><br><br>
         <strong>2. Sonet (14 stihova, 4+4+3+3)</strong> — najprestižnija forma. Rima ABBA ABBA CDC DCD (talijanski) ili ABAB CDCD EFEF GG (engleski). Matoš, Ujević, Kranjčević, Nazor pišu sonete.<br><br>
-        <strong>3. Gundulićev oktavac (8 osmeraca, ABABABCC)</strong> — hrv. specifična strofa. Ivan Gundulić u <em>Osmanu</em> (17. st.). <strong>Znak hrv. baroka.</strong>
+        <strong>3. Oktava i <em>ottava rima</em></strong> — hrv. specifična strofa. Oktava s tom shemom obilježava talijansku <em>ottava rima</em>.
       </div>
     </div>
 
@@ -2023,21 +1970,21 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
       <span class="pill p-br">20 flashcards</span>
       <span class="pill p-go">3 razine matching</span>
       <span class="pill p-te">Demo slobodan</span>
-      <span class="pill p-r">Kartice</span>
+      <span class="pill p-r">Puno PRO</span>
     </div>
 
-        <!-- SCANNER — AI detekcija figura u ulomku -->
-    <div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">🔍 Scanner — AI detekcija figura u ulomku</div><div class="sec-line"></div></div>
+        <!-- METRIČKI SKENER -->
+    <div class="sec-hdr"><div class="sec-line"></div><div class="sec-badge">🔍 Metrički skener</div><div class="sec-line"></div></div>
 
     <div class="box-int" style="margin-bottom:12px">
       <div class="box-int-lbl">🎯 Kako koristiti metrički scanner</div>
-      <div class="box-int-txt">Zalijepi pjesmu (ili ulomak s nekoliko stihova). AI algoritam mjeri: <strong>(1) broj slogova</strong> po stihu, <strong>(2) poziciju cezure</strong>, <strong>(3) shemu rime</strong> (AABB/ABAB/ABBA), <strong>(4) broj stihova po strofi</strong>, <strong>(5) identifikaciju tipa stiha</strong> (deseterac, dvanaesterac, osmerac, itd.). <em>Radi po obrascima — uvijek provjeri ručno, posebno za klasične stope.</em></div>
+      <div class="box-int-txt">Zalijepi pjesmu ili nekoliko stihova. Svaki stih upiši u novi redak, a strofe odvoji praznim retkom. Skener procjenjuje broj slogova i uočava podudarnost napisanih završetaka. Cezuru, naglasak i rimu provjeri čitanjem naglas.</div>
     </div>
 
-    <textarea id="scanner-in" oninput="scannerCount()" placeholder="Zalijepi pjesmu. Svaki stih u novom retku. Scanner će izmjeriti slogove, cezuru, rimu i prepoznati tip stiha (deseterac/dvanaesterac/osmerac/...)." style="width:100%;min-height:160px;padding:14px;background:var(--sur);border:1px solid var(--bdm);border-radius:var(--r2);color:var(--txt);font-family:var(--serif);font-size:14px;resize:vertical;line-height:1.6"></textarea>
+    <textarea id="scanner-in" oninput="scannerCount()" placeholder="Zalijepi pjesmu. Svaki stih napiši u novi redak. Strofe odvoji praznim retkom." style="width:100%;min-height:160px;padding:14px;background:var(--sur);border:1px solid var(--bdm);border-radius:var(--r2);color:var(--txt);font-family:var(--serif);font-size:14px;resize:vertical;line-height:1.6"></textarea>
 
     <div style="display:flex;gap:12px;align-items:center;margin-top:10px;flex-wrap:wrap">
-      <button class="fcb primary" onclick="scannerGo()">▶ Skeniraj figure</button>
+      <button class="fcb primary" onclick="scannerGo()">▶ Procijeni stihove</button>
       <button class="fcb" onclick="scannerClear()">↩ Obriši</button>
       <button class="fcb" onclick="scannerDemo()" title="Učitaj uzorak">📋 Demo ulomak</button>
       <div style="font-family:var(--mono);font-size:11px;color:var(--t2);margin-left:auto">
@@ -2081,8 +2028,8 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
     </div>
 
     <div class="box-warn" style="margin-top:18px">
-      <div class="box-warn-lbl">Vježbanje s karticama</div>
-      <div class="box-warn-txt">Pokušaj odgovoriti prije nego okreneš karticu.</div>
+      <div class="box-warn-lbl">🔒 PRO — Napredni Drill</div>
+      <div class="box-warn-txt">Demo prikazuje prvih 20 karata. <strong>Standard i Pro plan</strong> otključavaju: sve karte + kategorizaciju po temi + spaced repetition algoritam + statistiku.</div>
     </div>
 
     <!-- MATCHING GAME — potpuno funkcionalan -->
@@ -2180,7 +2127,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
             <div class="ps-work"><b>Šiško Menčetić, Džore Držić</b> — ljubavna lirika, jedanaesterac (talijanski utjecaj).</div>
           </div>
           <div class="ps-key">
-            <strong>Ključ:</strong> Hrv. kreiraju <em>vlastiti umjetnički stih</em> (dvostruko rimovan dvanaesterac — 4 rime u distihu) umjesto preuzimanja talijanskog. Spoj narodne tradicije (deseterac) i učene kulture (latinska metrika).
+            <strong>Ključ:</strong> Hrv. kreiraju <em>vlastiti umjetnički stih</em> (dvostruko rimovan dvanaesterac — dva para srokova u distihu) umjesto preuzimanja talijanskog. Spoj narodne tradicije (deseterac) i učene kulture (latinska metrika).
           </div>
         </div>
       </div>
@@ -2191,19 +2138,19 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
           <div class="ps-era-num">II</div>
           <div class="ps-era-info">
             <div class="ps-era-name">BAROK · 17. st.</div>
-            <div class="ps-era-stih">Osmerac (4+4) · Gundulićev oktavac (ABABABCC)</div>
+            <div class="ps-era-stih">Osmerac i dvanaesterac · hrvatski barok</div>
           </div>
         </div>
         <div class="ps-era-body">
           <div class="ps-works">
-            <div class="ps-work"><b>Ivan Gundulić, Dubravka</b> (1628.) <span class="ps-h">H13</span> — pastirska komedija u osmercima.</div>
-            <div class="ps-work"><b>Ivan Gundulić, Osman</b> (1626.) — ep u <strong>Gundulićevom oktavcu</strong> (8 osmeraca, ABABABCC). Hrv. nacionalna forma.</div>
+            <div class="ps-work"><b>Ivan Gundulić, Dubravka</b> (1628.) <span class="ps-h">H13</span> — polimetrična pastorala u osmercima, dvanaestercima i kraćim stihovima.</div>
+            <div class="ps-work"><b>Ivan Gundulić, Osman</b> — ep u <strong>osmeračkim katrenima</strong> s ukrštenom rimom.</div>
             <div class="ps-work"><b>Ivan Gundulić, Suze sina razmetnoga</b> — religiozna poema, osmerac.</div>
             <div class="ps-work"><b>Ivan Bunić Vučić, Plandovanja</b> — pastoralna lirika, osmerac.</div>
             <div class="ps-work"><b>Junije Palmotić</b> — dramska poezija, varira.</div>
           </div>
           <div class="ps-key">
-            <strong>Ključ:</strong> Dubrovačka književnost je u zenitu. Gundulić savršenstvuje hrv. specifičnu strofu (oktavac) kao adaptaciju talijanske <em>ottava rima</em> na osmerac (umjesto jedanaesterca). Pastirska idila i barokna religioznost.
+            Usporedi pravilnu podjelu na katrene u <em>Osmanu</em> s metričkom raznolikošću <em>Dubravke</em>.
           </div>
         </div>
       </div>
@@ -2240,7 +2187,7 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
         </div>
         <div class="ps-era-body">
           <div class="ps-works">
-            <div class="ps-work"><b>Ivan Mažuranić, Smrt Smail-age Čengića</b> (1846.) <span class="ps-h">H14</span> — deseterac narodnog stiha, vrhunac ilirskog preporoda.</div>
+            <div class="ps-work"><b>Ivan Mažuranić, Smrt Smail-age Čengića</b> (1846.) <span class="ps-h">H14</span> — osmerci i deseterci nadahnuti usmenom pjesničkom tradicijom.</div>
             <div class="ps-work"><b>Petar Preradović, Putnik</b> — rodoljubna lirika, varira deseterac/aleksandrinac.</div>
             <div class="ps-work"><b>August Šenoa, Prijan Lovro</b> <span class="ps-h">H15</span> — proza (nije poezija), ali značajan za hrv. književnost.</div>
             <div class="ps-work"><b>Silvije Strahimir Kranjčević, Mojsije, Gospodskom Kastoru</b> — aleksandrinac, jedanaesterac, refleksivna poezija.</div>
@@ -2257,12 +2204,12 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
           <div class="ps-era-num">V</div>
           <div class="ps-era-info">
             <div class="ps-era-name">MODERNA + AVANGARDA · 20. st.</div>
-            <div class="ps-era-stih">Slobodni stih · Sonet u jedanaestercima · Kajkavski slobodni stih</div>
+            <div class="ps-era-stih">Slobodni stih · Sonet sa stihovima različitih duljina · Kajkavski slobodni stih</div>
           </div>
         </div>
         <div class="ps-era-body">
           <div class="ps-works">
-            <div class="ps-work"><b>Antun Gustav Matoš, Notturno, 1909</b> — sonet u jedanaestercima, vrhunac hrv. moderne.</div>
+            <div class="ps-work"><b>Antun Gustav Matoš, Notturno</b> — sonet sa stihovima različitih duljina, vrhunac hrv. moderne.</div>
             <div class="ps-work"><b>Vladimir Nazor, Slavenska legenda</b> — soneti i slobodni stih.</div>
             <div class="ps-work"><b>Tin Ujević, Kolajna, Lelek sebra</b> — slobodni stih + soneti, filozofska lirika.</div>
             <div class="ps-work"><b>Antun Branko Šimić, Preobraženja</b> (1920.) — ekspresionistički slobodni stih, kratke pjesme.</div>
@@ -2323,8 +2270,8 @@ const BODY_HTML = `<a class="skip-link" href="#main">Preskoči na sadržaj</a>
         <div class="ps-tips-body">
           <strong>1.</strong> Identificiraj stoljeće djela → očekuj dominantan stih za to razdoblje · 
           <strong>2.</strong> Za H12 (Marulić) = dvostruko rimovani dvanaesterac · 
-          <strong>3.</strong> Za H13 (Gundulić) = osmerac (+ oktavac u Osmanu) · 
-          <strong>4.</strong> Za H14 (Mažuranić) = deseterac · 
+          <strong>3.</strong> Za H13 (Gundulić) = osmerac u katrenima Osmana i raznoliki metri Dubravke ·
+          <strong>4.</strong> Za H14 (Mažuranić) = osmerci i deseterci ·
           <strong>5.</strong> Za modernu (Matoš/Ujević/Šimić) = slobodni stih ili sonet · 
           <strong>6.</strong> U esejima koristi <em>razvojnu liniju</em> hrv. stiha kao kontekst.
         </div>
@@ -3274,103 +3221,26 @@ function closeFeedbackModal(){
 }
 
 function submitFeedback(ev){
-  ev.preventDefault();
-  var msgEl = document.getElementById('fb-message');
-  var emailEl = document.getElementById('fb-email');
-  var btn = document.getElementById('fb-submit');
-  var fbMsg = document.getElementById('fb-msg');
-  var typeEl = document.querySelector('input[name="fb-type"]:checked');
-
-  var message = (msgEl && msgEl.value || '').trim();
-  var email = (emailEl && emailEl.value || '').trim().toLowerCase();
-  var feedbackType = (typeEl && typeEl.value) || 'general';
-
-  if(message.length < 3){
-    if(fbMsg){fbMsg.className='modal-msg show error'; fbMsg.textContent='✗ Poruka mora imati barem 3 znaka.'}
-    return false;
-  }
-  if(message.length > 5000){
-    if(fbMsg){fbMsg.className='modal-msg show error'; fbMsg.textContent='✗ Poruka ne smije biti dulja od 5000 znakova.'}
-    return false;
-  }
-  if(email && !/^[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}$/i.test(email)){
-    if(fbMsg){fbMsg.className='modal-msg show error'; fbMsg.textContent='✗ E-mail adresa nije valjana.'}
-    return false;
-  }
-
-  btn.disabled = true;
-  btn.textContent = 'Šaljem...';
-  if(fbMsg) fbMsg.className = 'modal-msg';
-
-  var payload = {
-    p_message: message,
-    p_feedback_type: feedbackType,
-    p_email: email || null,
-    p_subject: CURRENT_CHAPTER.subject,
-    p_chapter_code: CURRENT_CHAPTER.code,
-    p_tab_index: (function(){ try{ return JSON.parse(localStorage.getItem('mt.hrv.h18.tab') || '0') }catch(e){return 0} })(),
-    p_url: window.location.href,
-    p_viewport_width: window.innerWidth,
-    p_viewport_height: window.innerHeight
-  };
-
-  if(SUPABASE_URL.indexOf('your-project') >= 0){
-    setTimeout(function(){
-      if(fbMsg){fbMsg.className='modal-msg show success'; fbMsg.textContent='✓ Hvala! Poruka primljena.'}
-      var form = document.getElementById('fb-form');
-      if(form) form.style.display = 'none';
-      if(typeof track === 'function') track('feedback_submit', {type: feedbackType, offline: true}, 'engagement');
-      setTimeout(closeFeedbackModal, 2400);
-    }, 600);
-    return false;
-  }
-
-  fetch(SUPABASE_URL + '/rest/v1/rpc/submit_feedback', {
-    method: 'POST',
-    headers: {
-      'apikey': SUPABASE_ANON_KEY,
-      'Authorization': 'Bearer ' + SUPABASE_ANON_KEY,
-      'Content-Type': 'application/json'
-    },
-    body: JSON.stringify(payload)
-  }).then(function(r){ return r.json() }).then(function(res){
-    if(res && res.success){
-      if(fbMsg){fbMsg.className='modal-msg show success'; fbMsg.textContent='✓ '+(res.message || 'Hvala! Primili smo tvoju poruku.')}
-      var form = document.getElementById('fb-form');
-      if(form) form.style.display = 'none';
-      if(typeof track === 'function') track('feedback_submit', {type: feedbackType, has_email: !!email}, 'engagement');
-      setTimeout(closeFeedbackModal, 2400);
-    } else {
-      if(fbMsg){fbMsg.className='modal-msg show error'; fbMsg.textContent='✗ '+((res && res.message) || 'Nešto je pošlo krivo. Pokušaj ponovo ili pošalji e-mail direktno.')}
-      btn.disabled = false;
-      btn.textContent = 'Pošalji →';
-    }
-  }).catch(function(){
-    if(fbMsg){fbMsg.className='modal-msg show error'; fbMsg.textContent='✗ Greška u mreži. Pošalji e-mail na maturirajgreske@gmail.com'}
-    btn.disabled = false;
-    btn.textContent = 'Pošalji →';
-  });
-
-  return false;
+  return window.__mtPrijava(ev);
 }
 
 
 const KVIZ_Q=[
-  {q:'„Sluge zove Smail-aga Čengić, Usred Stoca grada bijeloga" (Mažuranić, H14) — koji je stih?',o:['Osmerac (4+4)','Jedanaesterac','Deseterac (4+6)','Dvanaesterac (6+6)'],t:2,e:'Deseterac — 10 slogova s cezurom nakon 4. sloga. Mažuranićev Smail-aga (H14) je pisan u narodnom desetercu. "Sluge zove | Smail-aga Čengić" = 4+6.'},
-  {q:'„Svih svitljih kraljica, nebeska carica" (Marulić, Judita, H12) — koji je stih?',o:['Dvostruko rimovani dvanaesterac (6+6)','Osmerac (4+4)','Aleksandrinac (6+6)','Deseterac (4+6)'],t:0,e:'Dvostruko rimovani dvanaesterac — 12 slogova, cezura 6+6, s rimama i na krajevima polustihova i stihova (4 rime u distihu). Marulićeva specifičnost.'},
-  {q:'„Ah, čijem si se zahvalila, tašta ljudska oholasti?" (Gundulić, Osman) — koji je stih?',o:['Deseterac (4+6)','Dvanaesterac (6+6)','Osmerac (4+4)','Jedanaesterac'],t:2,e:'Osmerac — 8 slogova, cezura nakon 4. sloga. Gundulićev standardni stih u baroku. Dubravka (H13) i Osman koriste osmerac.'},
+  {q:'„Smaknu Ture | toliko junaka” (Mažuranić, Agovanje) — koji je stih?',o:['Osmerac (4+4)','Jedanaesterac','Deseterac (4+6)','Dvanaesterac (6+6)'],t:2,e:'Smak-nu Tu-re (4) | to-li-ko ju-na-ka (6). Stih je epski deseterac.'},
+  {q:'„Dike ter hvaljen’ja presvetoj Juditi / smina nje stvoren’ja hoću govoriti” (Marulić, Judita) — koji je tip stiha?',o:['Dvostruko rimovani dvanaesterac (6+6)','Osmerac (4+4)','Dvanaesterac s rimom samo na kraju','Deseterac (4+6)'],t:0,e:'Stihovi imaju 6+6 slogova. U paru se rimuju završetci prvih polustihova i završetci cijelih stihova.'},
+  {q:'„Sve što više stereš krila / sve ćeš paka niže pasti!” (Gundulić, Osman) — koji je stih?',o:['Deseterac (4+6)','Dvanaesterac (6+6)','Osmerac (4+4)','Jedanaesterac'],t:2,e:'Svaki redak ima osam slogova. U prvome ih čitaj: Sve što vi-še (4) | ste-reš kri-la (4).'},
   {q:'„Što se bijeli u gori zelenoj?" (Hasanaginica, narodna balada) — koji je stih?',o:['Slobodni stih','Deseterac (4+6)','Osmerac (4+4)','Jedanaesterac'],t:1,e:'Deseterac (4+6) — osnovni stih narodne epike. "Što se bijeli | u gori zelenoj" = 4+6. Hasanaginica je klasičan primjer hrv. narodnog deseterca sa slavenskom antitezom.'},
-  {q:'„Čovječe pazi / da ne ideš malen / ispod zvijezda!" (A. B. Šimić) — koji je stih?',o:['Slobodni stih','Osmerac','Jedanaesterac','Deseterac'],t:0,e:'Slobodni stih — bez fiksnog broja slogova (5+7+7 ili različito), bez obavezne cezure, bez rime. Šimićev ekspresionistički stil. Moderna hrv. poezija napušta fiksne metre.'},
-  {q:'Po čemu se razlikuje Marulićev dvostruko rimovani dvanaesterac od aleksandrinca?',o:['Marulić ima 10 slogova, aleksandrinac 12','Marulić ima cezuru 4+8, aleksandrinac 6+6','Nema razlike — to su isti stihovi','Marulić ima 4 rime u distihu (2 unutarnje + 2 krajnje); aleksandrinac samo 2 rime (krajeve stihova)'],t:3,e:'Oba imaju 12 slogova i cezuru 6+6, ALI Marulićev dvostruko rimovani dvanaesterac ima rimu i na kraju polustihova (npr. "kraljica | carica") I na kraju stihova — 4 rime ukupno. Aleksandrinac rimuje samo krajeve stihova.'},
+  {q:'„Čovječe pazi / da ne ideš malen / ispod zvijezda!" (A. B. Šimić) — koji je stih?',o:['Slobodni stih','Osmerac','Jedanaesterac','Deseterac'],t:0,e:'Slobodni stih — bez fiksnog broja slogova, bez obavezne cezure, bez rime. Šimićev ekspresionistički stil. Moderna hrv. poezija napušta fiksne metre.'},
+  {q:'Po čemu je dvostruk Marulićev srok u paru dvanaesteraca?',o:['Podudaraju se samo krajevi redaka','Podudaraju se krajevi prvih polustihova i zasebno krajevi redaka','Ista se riječ ponavlja na početku stiha','Isti slog ponavlja se četiri puta u svakom stihu'],t:1,e:'U početnom paru Judite hvaljen’ja se rimuje sa stvoren’ja, a Juditi s govoriti.'},
   {q:'Talijanski sonet Petrarce koristi koji stih?',o:['Aleksandrinac','Jedanaesterac (endecasillabo)','Deseterac','Osmerac'],t:1,e:'Jedanaesterac — klasični stih talijanske renesanse (Dante, Petrarca, Tasso). U sonetu 14 stihova × 11 slogova. U hrv. modernu preuzimaju Matoš, Ujević, Kranjčević za hrv. sonete.'},
-  {q:'Shema AABB označava koju rimu?',o:['Obgrljenu rimu','Parnu rimu','Ukrštenu rimu','Slobodnu rimu'],t:1,e:'Parna rima — prvi i drugi stih se rimuju, treći i četvrti se rimuju. Jednostavna, ritmična, česta u didaktici i dječjoj poeziji. Marulićeva Judita (H12) u distisima AABB.'},
-  {q:'Koja je najčešća shema rime u hrv. lirskoj poeziji?',o:['Obgrljena (ABBA)','Slobodna (bez rime)','Ukrštena (ABAB)','Parna (AABB)'],t:2,e:'Ukrštena rima (ABAB) — najčešća u hrv. lirici. Matoš, Ujević, Preradović većinom koriste ABAB jer daje ritmičku isprepletenost bez monotonije parne rime.'},
+  {q:'Shema AABB označava koju rimu?',o:['Obgrljenu rimu','Parnu rimu','Ukrštenu rimu','Slobodnu rimu'],t:1,e:'Parna rima — prvi i drugi stih se rimuju, treći i četvrti se rimuju. Rima povezuje susjedne retke, česta u didaktici i dječjoj poeziji. Marulićeva Judita (H12) u distisima AABB.'},
+  {q:'Koja shema povezuje prvi i treći te drugi i četvrti stih?',o:['Obgrljena (ABBA)','Bez rime','Ukrštena (ABAB)','Parna (AABB)'],t:2,e:'Ukrštena rima povezuje nepriležne retke u katrenu.'},
   {q:'Petrarkin (talijanski) sonet ima rimu:',o:['ABAB ABAB CDC DCD','ABBA ABBA CDC DCD','AABB CCDD EEFF GG','ABAB CDCD EFEF GG'],t:1,e:'Talijanski sonet ima 2 obgrljena katrena (ABBA ABBA) + 2 terceta (CDC DCD ili CDE CDE). Engleski (Shakespeareov) ima ABAB CDCD EFEF GG — 3 ukrštena katrena + distih.'},
   {q:'Ženska rima je:',o:['Rima od 2 sloga s naglaskom na pretposljednjem (cvijete/svijete)','Rima od 1 sloga s naglaskom na zadnjem (dán/smán)','Rima koju pišu žene','Rima samo u vokalima (zemlja/vrela)'],t:0,e:'Ženska rima — dvosložna, naglasak na pretposljednjem slogu. Dominira hrv. jer naš jezik ima pokretni naglasak na pretposljednjem slogu mnogih riječi. Muška je jednosložna (dán/smán).'},
   {q:'„zemlja / vrela" — kakva je to rima?',o:['Nepotpuna (asonancijska) — samo vokali se podudaraju','Čista rima','Unutarnja rima','Ženska rima'],t:0,e:'Nepotpuna rima (asonancijska) — podudaraju se samo samoglasnici (e-a), ali suglasnici (mlj vs. rl) nisu isti. Moderni pjesnici namjerno koriste za prirodniji zvuk.'},
   {q:'Koliko stihova ima sonet?',o:['10 (2 kvinteta)','16 (2 oktave)','12 (3 kvarteta)','14 (4+4+3+3)'],t:3,e:'Sonet ima 14 stihova organizirani kao 2 katrena + 2 terceta (talijanski) ili 3 katrena + distih (engleski). Voli (obrat) nakon 8. stiha. Najprestižnija europska fiksna forma.'},
-  {q:'Gundulićev oktavac ima koliko stihova i kakvu rimu?',o:['8 osmeraca s rimom ABABABCC','6 osmeraca s rimom ABABCC','8 dvanaesteraca s rimom ABCABCDD','4 osmerca s rimom AABB'],t:0,e:'Gundulićev oktavac — 8 osmeraca (svaki 4+4 sloga), rima ABABABCC. Gundulić u Osmanu (17. st.) usavršio ovu strofu kao hrv. specifičnost. Adaptacija talijanske ottava rime.'},
-  {q:'Marulićev distih u Juditi (H12) čine:',o:['Varijabilan broj slobodnih stihova','4 stiha osmerca','2 stiha dvostruko rimovanog dvanaesterca','3 stiha deseterca'],t:2,e:'Marulićeva Judita koristi distih (2 stiha) sa dvostruko rimovanim dvanaestercem — svaki stih 12 slogova s cezurom 6+6 i 4 rime u distihu.'},
+  {q:'Koliko stihova ima oktava?',o:['8','6','12','4'],t:0,e:'Oktava je osmerostihovna strofa. Osmerac je jedan stih od osam slogova.'},
+  {q:'Marulićev distih u Juditi (H12) čine:',o:['Varijabilan broj slobodnih stihova','4 stiha osmerca','2 stiha dvostruko rimovanog dvanaesterca','3 stiha deseterca'],t:2,e:'Marulićeva Judita koristi distih (2 stiha) sa dvostruko rimovanim dvanaestercem — svaki stih 12 slogova s cezurom 6+6 i dva para srokova u distihu.'},
   {q:'Šimićeva pjesma „Opomena" (3 stiha: Čovječe pazi / da ne ideš malen / ispod zvijezda!) ima strofu:',o:['Klasični tercet s terza rimom','Slobodni tercet','Distih','Kvartet'],t:1,e:'Slobodni tercet — 3 stiha, ali bez terza rime (ABA BCB) i bez fiksnog metra. Šimić koristi tercet kao ekspresionističku minimalnu jedinicu. Ekonomija izraza.'},
   {q:'Klasični heksametar (Homer, Ilijada) koristi koju stopu?',o:['Jamb (∪ ⎼)','Trohej (⎼ ∪)','Anapest (∪ ∪ ⎼)','Daktil (⎼ ∪ ∪)'],t:3,e:'Daktil (⎼ ∪ ∪) — naglašen + 2 nenaglašena sloga. Klasični heksametar ima 6 daktila po stihu (s varijacijama). Homer (Ilijada, Odiseja), Vergilije (Eneida).'},
   {q:'„Što se bijeli u gori zelenoj" (Hasanaginica) pokazuje tendenciju koje stope?',o:['Daktil (⎼ ∪ ∪)','Jamb (∪ ⎼)','Trohej (⎼ ∪)','Anapest (∪ ∪ ⎼)'],t:2,e:'Trohej (⎼ ∪) — naglašen + nenaglašen slog. Hrv. narodni deseterac tendira trohejskoj kadenci jer naglasci često padaju na prve slogove riječi (Što / se, bi-jeli). Mažuranić (H14) preuzima ovaj ritam.'},
@@ -3378,18 +3248,18 @@ const KVIZ_Q=[
   {q:'Shakespeareov jambski peterostopnik ima koliko stopa po stihu?',o:['3 jamba (6 slogova)','6 jambova (12 slogova)','4 jamba (8 slogova)','5 jambova (10 slogova)'],t:3,e:'Iambic pentameter — 5 jambova (∪⎼ ∪⎼ ∪⎼ ∪⎼ ∪⎼) = 10 slogova po stihu. Osnovni stih Shakespeareovih sonetova i drama. U hrv. moderni (Matoš, Ujević) također tendira jambska kadenca.'},
   {q:'U kojem stihu je cezura nakon 4. sloga?',o:['Samo aleksandrinac (6+6)','Deseterac (4+6) i osmerac (4+4)','Samo deseterac (4+6)','Samo dvanaesterac (6+6)'],t:1,e:'Cezura nakon 4. sloga javlja se u desetercu (4+6, Mažuranić H14) i u osmercu (4+4, Gundulić H13). U dvanaestercu (Marulić, H12) i aleksandrincu cezura je nakon 6. sloga.'},
   {q:'Što je cezura?',o:['Pauza između stihova','Broj slogova u stihu','Fiksna stanka (pauza) unutar stiha','Rima na kraju stiha'],t:2,e:'Cezura je ritmička stanka UNUTAR stiha — pauza koja dijeli stih na polustihove. U narodnom desetercu uvijek nakon 4. sloga. Različito od opkoračenja (prijelaz između stihova).'},
-  {q:'Ako pjesma ima strofu od 8 stihova s rimom ABABABCC i osmeračkim stihom — koja je to forma?',o:['Sonet','Spenserova stanca','Ottava rima (talijanska)','Gundulićev oktavac'],t:3,e:'Gundulićev oktavac — 8 osmeraca s ABABABCC rimom. Specifična hrv. barokna forma iz Osmana (17. st.). Spenserova stanca ima 9 stihova. Ottava rima (talijanska) ima 11-sloge, ne 8-sloge.'},
+  {q:'Kako se zove talijanska strofa od osam jedanaesteraca s rimom ABABABCC?',o:['Sonet','Spenserova stanca','Ottava rima','Katren'],t:2,e:'Ottava rima je oktava s ukrštenim rimama u prvih šest stihova i rimovanim završnim distihom.'},
   {q:'Koje je prvo hrv. umjetničko djelo na hrvatskom jeziku s vlastitom versifikacijom?',o:['Mažuranić, Smail-aga — deseterac','Marulić, Judita (1501.) — dvostruko rimovani dvanaesterac','Kačić Miošić, Razgovor ugodni — deseterac','Gundulić, Osman — osmerac'],t:1,e:'Marulićeva Judita (1501.) je prva hrv. umjetnička pjesma na hrvatskom (ne latinskom) jeziku. Marulić spaja narodnu tradiciju (deseterac) s učenom kulturom (latinska metrika) i stvara novi stih — dvostruko rimovani dvanaesterac.'},
-  {q:'Slobodni stih u hrv. književnosti dominira kod:',o:['Mažuranić, Kačić (preporod)','Kranjčević, Preradović (realizam)','Marulić, Gundulić (renesansa i barok)','Ujević, Šimić, Matoš (moderna, 20. st.)'],t:3,e:'Slobodni stih je obilježje hrv. moderne i avangarde. Tin Ujević (Kolajna), A. B. Šimić (Preobraženja), A. G. Matoš, M. Krleža (Balade Petrice Kerempuha). Radikalno odbacuju fiksne metre tradicije.'},
+  {q:'Zašto odsutnost rime sama po sebi ne dokazuje da je stih slobodan?',o:['Jer svaki stih bez rime ima 12 slogova','Jer i vezani stih može imati pravilan metar bez rime','Jer u slobodnome stihu uvijek ima rime','Jer broj redaka ne utječe na rimu'],t:1,e:'Primjer je nerimovani deseterac usmene epike. Za slobodni stih provjeri organizaciju ritma i metra.'},
 ];
 
 const CP_ITEMS=[
   'Razumijem 3 metrička sustava: silabički (hrvatski), klasični kvantitativni (Homer), akcenatski (engleski/njemački).',
   'Znam 3 glavna hrv. stiha: deseterac (4+6, Mažuranić, H14), dvanaesterac (6+6, Marulić, H12), osmerac (4+4, Gundulić, H13).',
   'Razumijem pojam cezure — fiksna stanka unutar stiha (deseterac 4+6, dvanaesterac 6+6, osmerac 4+4).',
-  'Znam 4 glavne rimske sheme: parna (AABB), ukrštena (ABAB), obgrljena (ABBA), slobodni stih (bez rime).',
+  'Razlikujem parnu (AABB), ukrštenu (ABAB) i obgrljenu rimu (ABBA) te stih bez rime.',
   'Razumijem razliku između muške rime (naglasak na zadnjem slogu) i ženske rime (na pretposljednjem).',
-  'Znam strofe od distiha (2) do soneta (14) — i posebnu strukturu soneta (4+4+3+3).',
+  'Razlikujem strofe prema broju stihova i sonet prepoznajem kao oblik cijele pjesme.',
   'Razumijem osnovne klasične stope: jamb (∪⎼), trohej (⎼∪), daktil (⎼∪∪), anapest (∪∪⎼).',
   'Mogu skenirati stih: izbrojiti slogove, pronaći cezuru, prepoznati rimu, identificirati strofu.',
   'Znam razvoj hrv. versifikacije kroz stoljeća: dvanaesterac (16.) → osmerac (17.) → deseterac (19.) → slobodni stih (20.).',
@@ -3399,9 +3269,9 @@ const CP_ITEMS=[
 const DIAG0_Q=[
   {q:'Koji stih ima 10 slogova s cezurom nakon 4. sloga?',o:['Deseterac (4+6)','Dvanaesterac (6+6)','Osmerac (4+4)','Aleksandrinac'],t:0},
   {q:'Koji stih koristi Marulić u Juditi?',o:['Osmerac','Dvanaesterac (6+6)','Deseterac','Slobodni stih'],t:1},
-  {q:'Koja je najčešća rima u hrv. lirskoj poeziji?',o:['AABB (parna)','ABAB (ukrštena)','ABBA (obgrljena)','Sve tri su podjednako česte'],t:1},
+  {q:'Koja je shema ukrštene rime u katrenu?',o:['AABB','ABAB','ABBA','AAAA'],t:1},
   {q:'Što je sonet?',o:['Strofa od 8 stihova','Pjesma od 14 stihova (4+4+3+3)','Vrsta rime','Vrsta cezure'],t:1},
-  {q:'Koji pjesnici koriste slobodni stih u hrv. književnosti?',o:['Marulić i Gundulić','Mažuranić i Šenoa','Matoš, Ujević, A. B. Šimić','Svi pjesnici'],t:2}
+  {q:'U čijoj je Opomeni izražajan slobodni stih?',o:['Marulićevoj','Gundulićevoj','Šimićevoj','Mažuranićevoj'],t:2}
 ];
 const TAB_NAMES=['Teorija','Tipovi stihova','Metar i ritam','Rima','Strofa','Scanner+Drill','Kviz','Povijesna tablica'];
 function sw(n){
@@ -3662,201 +3532,105 @@ function scannerCount(){
 function scannerClear(){
   const ta = document.getElementById('scanner-in');
   const out = document.getElementById('scanner-out');
-  if(ta){ ta.value=''; scannerCount(); }
+  if(ta){ ta.value = ''; scannerCount(); }
+  if(out) out.innerHTML = '';
+}
 
 function scannerDemo(){
   const ta = document.getElementById('scanner-in');
   if(!ta) return;
-  ta.value = \`Sluge zove Smail-aga Čengić\\nUsred Stoca grada bijeloga\\nAl ti sluge ni hrana ni kruha\\nVeć snijegom zemlja odjenula\`;
+  ta.value = 'Smaknu Ture toliko junaka,\\nPosmica ih, srca ne iskali,\\nŠto bez straha svi su pred njim pali.';
   scannerCount();
   scannerGo();
 }
-  if(out) out.innerHTML = '';
+
+function scannerSyllables(line){
+  const words = line.toLowerCase().normalize('NFD').replace(/\\p{M}/gu, '').match(/[a-z]+/g) || [];
+  let syllables = 0;
+  let uncertain = 0;
+  for(const word of words){
+    syllables += (word.match(/[aeiou]/g) || []).length;
+    // R može nositi slog i u riječi koja drugdje ima samoglasnik, npr. sr-ca.
+    syllables += (word.match(/(?<![aeiou])r(?=[^aeiou])/g) || []).length;
+    // Pisanje ije samo po sebi ne utvrđuje je li riječ o jednome ili dvama slogovima.
+    uncertain += (word.match(/ije/g) || []).length;
+  }
+  return { min: syllables - uncertain, max: syllables };
+}
+
+function scannerRhyme(lines){
+  const endings = lines.map(line => {
+    const words = line.toLowerCase().match(/[a-zščćžđ]+/g) || [];
+    return (words.at(-1) || '').slice(-3);
+  });
+  const groups = [];
+  const indices = endings.map(ending => {
+    if(ending.length >= 2){
+      const suffix = ending.slice(-2);
+      const group = groups.findIndex(previous => previous === ending ||
+        (/[aeiou]/.test(suffix) && previous.endsWith(suffix)));
+      if(group >= 0) return group;
+    }
+    groups.push(ending);
+    return groups.length - 1;
+  });
+  if(lines.length < 2) return { scheme: '—', name: 'za usporedbu su potrebna barem dva stiha' };
+  const labels = indices.map(index => index < 26 ? String.fromCharCode(65 + index) : String(index + 1));
+  const scheme = labels.join(groups.length > 26 ? ' ' : '');
+  const forms = {
+    AA: 'parna',
+    AABB: 'parna',
+    ABAB: 'ukrštena',
+    ABBA: 'obgrljena',
+    ABABABCC: 'ukrštena rima i završni rimovani distih'
+  };
+  return {
+    scheme,
+    name: forms[scheme] || (groups.length === lines.length
+      ? 'nema uočenih podudarnosti završetaka'
+      : 'ima podudarnosti završetaka')
+  };
 }
 
 function scannerGo(){
   const ta = document.getElementById('scanner-in');
   const out = document.getElementById('scanner-out');
   if(!ta || !out) return;
-  const txt = ta.value.trim();
-  if(!txt){
-    out.innerHTML = '<div class="box-warn" style="margin-top:10px"><div class="bw-body"><div class="bw-txt">Zalijepi pjesmu da scanner izmjeri metriku. Svaki stih u novi red.</div></div></div>';
+  const text = ta.value.trim();
+  if(!text){
+    out.innerHTML = '<div class="box-warn"><div class="bw-body"><div class="bw-txt">Zalijepi pjesmu. Svaki stih napiši u novi redak.</div></div></div>';
     return;
   }
 
-  // === METRIČKI SCANNER ===
-  
-  // Slogovno brojanje za hrv.: broji samoglasnike + slogotvorno r (između konsonanata)
-  function countSyllables(line){
-    const s = line.toLowerCase()
-      .replace(/[^a-zščćžđéáíóúăâ\\s]/g, '') // ukloni punctuation
-      .replace(/\\s+/g, ' ')
-      .trim();
-    if(!s) return 0;
-    // Vokali: a e i o u (+ rij kao sufiks često diftong, ali brojimo osnovno)
-    // Brojanje: iteriraj po char-ovima
-    let count = 0;
-    let prevWasVowel = false;
-    const vowels = 'aeiouáéíóúăâ';
-    for(let i = 0; i < s.length; i++){
-      const c = s[i];
-      if(c === ' '){
-        prevWasVowel = false;
-        continue;
-      }
-      const isVowel = vowels.includes(c);
-      if(isVowel && !prevWasVowel){
-        count++;
-      }
-      prevWasVowel = isVowel;
-    }
-    // Slogotvorno "r" — kada je između 2 konsonanta (npr. "prst", "crvena")
-    // Jednostavna aproksimacija: ako riječ nema vokala ali ima "r", dodaj 1 po riječi
-    const words = s.split(/\\s+/);
-    for(const w of words){
-      const hasVowel = /[aeiouáéíóúăâ]/.test(w);
-      if(!hasVowel && w.includes('r')){
-        count++;
-      }
-    }
-    return count;
-  }
-
-  // Detekcija tipa stiha po broju slogova
-  function identifyVerseType(syllables){
-    if(syllables === 8) return {name:'Osmerac', cezura:'4+4', ex:'Gundulić, Dubravka (H13)'};
-    if(syllables === 10) return {name:'Deseterac', cezura:'4+6', ex:'Mažuranić, Smail-aga (H14); narodni stih'};
-    if(syllables === 11) return {name:'Jedanaesterac', cezura:'pomična (5+6 ili 6+5)', ex:'Sonet, Matoš, Ujević'};
-    if(syllables === 12) return {name:'Dvanaesterac / Aleksandrinac', cezura:'6+6', ex:'Marulić (H12) ili aleksandrinac (Kranjčević)'};
-    if(syllables === 6) return {name:'Šesterac', cezura:'3+3', ex:'lirska poezija, dječje pjesme'};
-    if(syllables === 7) return {name:'Sedmerac', cezura:'varijabilna', ex:'rijetko'};
-    if(syllables === 9) return {name:'Deveterac', cezura:'4+5', ex:'rijetko u hrv.'};
-    return null;
-  }
-
-  // Rima — usporedi krajeve (zadnja 2-3 znaka)
-  function getRhyme(line){
-    const cleaned = line.toLowerCase().replace(/[^a-zščćžđ]/g, '').trim();
-    return cleaned.slice(-3);
-  }
-
-  function detectRhymeScheme(lines){
-    if(lines.length < 2) return {scheme:'—', name:'prekratko za shemu'};
-    const endings = lines.map(getRhyme);
-    const letters = ['A', 'B', 'C', 'D', 'E', 'F', 'G'];
-    const map = {};
-    const scheme = [];
-    let letterIdx = 0;
-    for(const e of endings){
-      // Find if matches any existing rhyme (last 2-3 chars)
-      let found = null;
-      for(const [key, letter] of Object.entries(map)){
-        if(key === e || (key.length >= 2 && e.length >= 2 && key.slice(-2) === e.slice(-2))){
-          found = letter;
-          break;
-        }
-      }
-      if(found){
-        scheme.push(found);
-      } else {
-        const letter = letters[letterIdx++] || 'X';
-        map[e] = letter;
-        scheme.push(letter);
-      }
-    }
-    const schemeStr = scheme.join('');
-    let name = 'bez jasne rime';
-    if(schemeStr.startsWith('AABB') || schemeStr === 'AA') name = 'parna (AABB)';
-    else if(schemeStr.startsWith('ABAB')) name = 'ukrštena (ABAB)';
-    else if(schemeStr.startsWith('ABBA')) name = 'obgrljena (ABBA)';
-    else if(schemeStr.startsWith('ABABABCC')) name = 'Gundulićev oktavac (ABABABCC)';
-    else if(/^[ABCDEFG]*$/.test(schemeStr) && new Set(scheme).size === scheme.length) name = 'slobodni stih (bez rime)';
-    return {scheme:schemeStr, name:name};
-  }
-
-  // PARSE: split into lines
-  const allLines = txt.split('\\n').map(l => l.trim()).filter(l => l.length > 0);
-  if(allLines.length === 0){
-    out.innerHTML = '<div class="box-warn"><div class="bw-body"><div class="bw-txt">Nema stihova za analizu.</div></div></div>';
+  const stanzas = text.split(/\\r?\\n\\s*\\r?\\n/).map(stanza =>
+    stanza.split(/\\r?\\n/).map(line => line.trim()).filter(line => /\\p{L}/u.test(line))
+  ).filter(stanza => stanza.length);
+  const lines = stanzas.flat();
+  if(!lines.length){
+    out.textContent = 'Nema stihova za analizu.';
     return;
   }
 
-  // Split into strophes — blank lines as separators
-  const rawLines = txt.split('\\n');
-  const strophes = [];
-  let current = [];
-  for(const l of rawLines){
-    if(l.trim() === ''){
-      if(current.length > 0){ strophes.push(current); current = []; }
-    } else {
-      current.push(l.trim());
-    }
-  }
-  if(current.length > 0) strophes.push(current);
-
-  // Analyze each line
-  const analyses = allLines.map(line => {
-    const syll = countSyllables(line);
-    const type = identifyVerseType(syll);
-    return {line:line, syllables:syll, type:type};
+  const analyses = lines.map(line => ({ line, ...scannerSyllables(line) }));
+  const counts = analyses.map(({min, max}) => min === max ? String(min) : \`\${min}–\${max}\`);
+  const lowest = Math.min(...analyses.map(({min}) => min));
+  const highest = Math.max(...analyses.map(({max}) => max));
+  const range = lowest === highest ? String(lowest) : \`\${lowest}–\${highest}\`;
+  const rhyme = scannerRhyme(lines);
+  const stanzaNames = {2: 'distih', 3: 'tercet', 4: 'katren', 8: 'oktava'};
+  const stanzaLengths = stanzas.map(stanza => stanzaNames[stanza.length] || \`\${stanza.length} stihova\`);
+  let html = '<div class="box-int" style="margin-top:10px"><div class="box-int-lbl">🎼 Metrička procjena</div><div class="box-int-txt">';
+  html += \`<p><strong>Broj stihova:</strong> \${lines.length} · <strong>Procjena slogova po stihu:</strong> \${range}</p>\`;
+  html += \`<p><strong>Podudaranje završetaka:</strong> <code>\${rhyme.scheme}</code> — \${rhyme.name}.</p>\`;
+  html += \`<p><strong>Strofe prema praznim redcima:</strong> \${stanzaLengths.join(', ')}.</p>\`;
+  html += '<details><summary>📋 Pregled pojedinih stihova</summary><table class="tbl"><thead><tr><th>#</th><th>Stih</th><th>Procjena slogova</th></tr></thead><tbody>';
+  analyses.forEach(({line}, index) => {
+    const escaped = line.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;');
+    html += \`<tr><td>\${index + 1}</td><td>\${escaped}</td><td>\${counts[index]}</td></tr>\`;
   });
-
-  // Stats
-  const syllableCounts = analyses.map(a => a.syllables);
-  const avgSyll = (syllableCounts.reduce((s,c)=>s+c, 0) / syllableCounts.length).toFixed(1);
-  const allSame = new Set(syllableCounts).size === 1;
-  const mostCommon = syllableCounts.sort((a,b) => syllableCounts.filter(v => v===a).length - syllableCounts.filter(v => v===b).length).pop();
-
-  // Rhyme scheme
-  const rhyme = detectRhymeScheme(allLines);
-
-  // Strophe analysis
-  const strophDesc = strophes.map(st => st.length === 2 ? 'distih' : st.length === 3 ? 'tercet' : st.length === 4 ? 'kvartet' : st.length === 8 ? 'oktava' : \`\${st.length}-stih\`);
-
-  // === RENDER ===
-  let h = '<div class="box-int" style="margin-top:10px"><div class="box-int-lbl">🎼 Metrička analiza</div><div class="box-int-txt">';
-  
-  h += \`<p><strong>Broj stihova:</strong> \${allLines.length} · <strong>Prosječno slogova:</strong> \${avgSyll} · <strong>Najčešće:</strong> \${mostCommon} slogova</p>\`;
-
-  // Verse type identification
-  if(allSame && identifyVerseType(mostCommon)){
-    const t = identifyVerseType(mostCommon);
-    h += \`<p style="margin-top:10px"><b>🎯 Prepoznati stih: \${t.name}</b><br>\`;
-    h += \`• Slogova: \${mostCommon} · Cezura: \${t.cezura}<br>\`;
-    h += \`• Primjer iz hrv. književnosti: <em>\${t.ex}</em></p>\`;
-  } else if(identifyVerseType(mostCommon)){
-    const t = identifyVerseType(mostCommon);
-    h += \`<p style="margin-top:10px"><b>🎯 Vjerojatan stih: \${t.name}</b> (dominantan broj slogova: \${mostCommon})<br>\`;
-    h += \`• Neke stihove imaju različit broj slogova — <em>provjeri je li pjesma nekonzistentna ili sam algoritam pogriješio brojanje</em>.</p>\`;
-  } else {
-    h += \`<p style="margin-top:10px"><b>🎯 Vjerojatno slobodni stih</b> — broj slogova varira (\${Math.min(...syllableCounts)}–\${Math.max(...syllableCounts)}).</p>\`;
-  }
-
-  // Rhyme
-  h += \`<p style="margin-top:10px"><b>🎵 Shema rime:</b> <code style="font-family:var(--mono);background:var(--dim-br);padding:2px 6px;border-radius:3px">\${rhyme.scheme}</code> — <em>\${rhyme.name}</em></p>\`;
-
-  // Strophes
-  if(strophes.length > 1){
-    h += \`<p style="margin-top:10px"><b>📦 Strofe:</b> \${strophes.length} strofa — \${strophDesc.join(', ')}.</p>\`;
-  } else {
-    h += \`<p style="margin-top:10px"><b>📦 Strofa:</b> 1 strofa (ili nije odvojena blank redovima) — \${strophDesc[0]}.</p>\`;
-  }
-
-  // Line-by-line table
-  h += \`<details style="margin-top:10px"><summary style="cursor:pointer;color:var(--gold);font-weight:600">📋 Detaljan pregled svakog stiha (klikni)</summary>\`;
-  h += \`<table class="tbl" style="margin-top:8px;font-size:12px"><thead><tr><th>#</th><th>Stih</th><th>Slogova</th><th>Prepoznato</th></tr></thead><tbody>\`;
-  analyses.forEach((a, idx) => {
-    const typeName = a.type ? a.type.name : '—';
-    h += \`<tr><td>\${idx+1}</td><td style="font-family:var(--serif)">\${a.line}</td><td>\${a.syllables}</td><td>\${typeName}</td></tr>\`;
-  });
-  h += '</tbody></table></details>';
-
-  // Final advice
-  h += \`<p style="margin-top:14px;padding-top:10px;border-top:1px dashed var(--bd)"><b>🎯 Sljedeći korak:</b> Nakon metričke identifikacije, (1) provjeri cezuru čitanjem naglas, (2) pročitaj naglas radi ritma (jamb/trohej), (3) identificiraj pjesničku formu (sonet, ep, lirika) iz kombinacije strofe + stiha + rime.</p>\`;
-  h += '</div></div>';
-  out.innerHTML = h;
+  html += '</tbody></table></details><p>Čitanjem naglas provjeri slogove, granice polustihova, naglasak i rimu. Zapisi s ije mogu dati raspon. Prepoznati završetci temelje se na pisanju i služe za provjeru slušanjem.</p></div></div>';
+  out.innerHTML = html;
 }
-
 
 /* Scanner */
 function scannerUpdate(){
@@ -3897,7 +3671,7 @@ function qzRender(){
   el.innerHTML=\`<div class="qz-start">
     <div class="qz-start-ico">🧠</div>
     <h3>25 pitanja · H18 Versifikacija</h3>
-    <p>Pitanja pokrivaju sve 4 teme versifikacije: <strong>stih, metar, rima, strofa</strong>. Svako pitanje daje <em>stvarni stih iz hrv. književnosti</em> — prepoznaj tip. Primjeri iz H12-H16 + moderna + klasici. Na kraju dobivaš ocjenu i objašnjenja.</p>
+    <p>Pitanja pokrivaju sve 4 teme versifikacije: <strong>stih, metar, rima, strofa</strong>. Usporedi odabrane književne primjere i primijeni pojmove na stih, rimu i strofu. Primjeri iz H12-H16 + moderna + klasici. Na kraju dobivaš ocjenu i objašnjenja.</p>
     <button class="fcb primary" onclick="qzStart()">Započni kviz →</button>
   </div>\`;
 }
@@ -4077,10 +3851,10 @@ window.sw=function(n){
    TIP BAR
 ═══════════════════════════════════ */
 const TIPS=[
-  '💡 <strong>Tab 0 tip:</strong> Fokus na 3 hrv. stiha: deseterac (Mažuranić), dvanaesterac (Marulić), osmerac (Gundulić). S njima pokrivaš 80% ispita.',
+  '💡 <strong>Tab 0 tip:</strong> Fokus na 3 hrv. stiha: deseterac (Mažuranić), dvanaesterac (Marulić), osmerac (Gundulić). Prepoznaj ih prema konkretnim stihovima iz ulomka.',
   '💡 <strong>Tab 1 tip:</strong> Klikni na stih za detalje — broj slogova, cezura, primjer iz hrv. književnosti, audio čitanje.',
   '💡 <strong>Tab 2 tip:</strong> Klasične stope (jamb, trohej, daktil) u hrv. su tendencije, ne strogi metar. Fokus na silabički sustav.',
-  '💡 <strong>Tab 3 tip:</strong> Ukrštena rima (ABAB) je najčešća u hrv. lirici. Razlikuj muška (jedan slog) od ženske (dva sloga).',
+  '💡 <strong>Tab 3 tip:</strong> Ukrštena rima (ABAB) povezuje prvi s trećim i drugi s četvrtim stihom. Razlikuj muška (jedan slog) od ženske (dva sloga).',
   '💡 <strong>Tab 4 tip:</strong> Sonet (14 stihova, 4+4+3+3) je najprestižnija forma. Nauči 3 glavna hrv. pjesnika soneta: Matoš, Ujević, Kranjčević.',
   '💡 <strong>Tab 5 tip:</strong> Metrički scanner broji slogove, traži cezuru i rimu. Kombinirano s audio čitanjem — najbolji način za učenje ritma.',
   '💡 <strong>Tab 6 tip:</strong> Kviz ima stvarne stihove iz hrv. tradicije — trening je skeniranje u realnim uvjetima.',
@@ -4179,7 +3953,7 @@ const MATCH_DATA={
   // MEDIUM — 6 rimskih shema + klasičnih stopa
   medium:[
     {a:'AABB',b:'Parna rima'},
-    {a:'ABAB',b:'Ukrštena rima (najčešća u hrv.)'},
+    {a:'ABAB',b:'Ukrštena rima'},
     {a:'ABBA',b:'Obgrljena rima (sonetna)'},
     {a:'Jamb (∪⎼)',b:'Uzlazni ritam — moderna, Shakespeare'},
     {a:'Trohej (⎼∪)',b:'Silazni ritam — narodna epika, Mažuranić'},
@@ -4188,11 +3962,11 @@ const MATCH_DATA={
   // HARD — 8 djela ↔ stih/forma
   hard:[
     {a:'Marulić, Judita (H12)',b:'Dvostruko rimovani dvanaesterac'},
-    {a:'Gundulić, Dubravka (H13)',b:'Osmerac (4+4) u komediji'},
-    {a:'Gundulić, Osman',b:'Gundulićev oktavac (ABABABCC)'},
+    {a:'Gundulić, Dubravka (H13)',b:'Osmerac i dvanaesterac u polimetričnoj drami'},
+    {a:'Gundulić, Osman',b:'Osmerački katreni (ABAB)'},
     {a:'Mažuranić, Smail-aga (H14)',b:'Deseterac narodnog stiha'},
     {a:'Hasanaginica',b:'Narodni deseterac + slavenska antiteza'},
-    {a:'Matoš, Notturno',b:'Sonet u jedanaestercima'},
+    {a:'Matoš, Notturno',b:'Sonet sa stihovima različitih duljina'},
     {a:'Šimić, Opomena',b:'Slobodni stih (ekspresionizam)'},
     {a:'Dante, Komedija',b:'Tercet s terza rimom (ABA BCB)'},
   ],
@@ -4285,12 +4059,12 @@ function mgClick(el){
 ═══════════════════════════════════ */
 const FC_DATA=[
   // === STIHOVI (6) ===
-  {t:'Dvanaesterac (6+6)',d:'Stih od 12 slogova s cezurom nakon 6. sloga. Marulić u Juditi (H12) koristi dvostruko rimovan dvanaesterac — 4 rime u distihu.',kat:'stih'},
-  {t:'Osmerac (4+4)',d:'Stih od 8 slogova s cezurom u sredini. Gundulićeva Dubravka (H13) i Osman. Osnova Gundulićevog oktavca.',kat:'stih'},
+  {t:'Dvanaesterac (6+6)',d:'Stih od 12 slogova s cezurom nakon 6. sloga. Marulić u Juditi (H12) koristi dvostruko rimovan dvanaesterac — dva para srokova u distihu.',kat:'stih'},
+  {t:'Osmerac (4+4)',d:'Stih od 8 slogova. Podjela 4+4 jedan je obrazac. U Osmanu se osmerci nižu u katrenima.',kat:'stih'},
   {t:'Deseterac (4+6)',d:'Stih od 10 slogova, cezura nakon 4. sloga. Narodni stih + Mažuranić, Smrt Smail-age (H14). Hasanaginica.',kat:'stih'},
   {t:'Aleksandrinac (6+6)',d:'12 slogova, francuski utjecaj. Različit od Marulićevog dvanaesterca — aleksandrinac ima samo 2 rime, Marulić 4.',kat:'stih'},
   {t:'Jedanaesterac',d:'Talijanski stih od 11 slogova (Dante, Petrarca). Osnova soneta. Koriste ga Matoš, Ujević, Kranjčević u modernoj.',kat:'stih'},
-  {t:'Slobodni stih',d:'Bez fiksnog broja slogova, bez obavezne cezure, često bez rime. Moderna — Ujević, Šimić, Krleža.',kat:'stih'},
+  {t:'Slobodni stih',d:'Bez stalnog metričkog obrasca. Može uključivati rimu. Primjer je Šimićeva Opomena.',kat:'stih'},
 
   // === METAR (4) ===
   {t:'Jamb (∪ ⎼)',d:'Nenaglašen + naglašen. Uzlazni ritam. Dominanta u modernoj hrv. poeziji (Matoš), Shakespeareovim sonetima.',kat:'metar'},
@@ -4300,7 +4074,7 @@ const FC_DATA=[
 
   // === RIMA (6) ===
   {t:'Parna rima (AABB)',d:'Prvi i drugi + treći i četvrti stih se rimuju. Didaktika, dječja poezija, Marulićeva Judita (H12).',kat:'rima'},
-  {t:'Ukrštena rima (ABAB)',d:'Prvi i treći + drugi i četvrti. Najčešća u hrv. lirici — Matoš, Ujević, Preradović.',kat:'rima'},
+  {t:'Ukrštena rima (ABAB)',d:'Prvi i treći + drugi i četvrti. Povezuje 1. i 3. te 2. i 4. stih — Matoš, Ujević, Preradović.',kat:'rima'},
   {t:'Obgrljena rima (ABBA)',d:'Prvi i četvrti + drugi i treći. Sonetna shema (talijanski sonet ABBA ABBA CDC DCD).',kat:'rima'},
   {t:'Čista rima',d:'Potpuno zvučno podudaranje — vokali I suglasnici (krila/stila, cvijet/svijet, noći/moći).',kat:'rima'},
   {t:'Ženska rima',d:'Naglasak na pretposljednjem slogu, rima obuhvaća 2 sloga (cvíjete/svíjete). Dominantna u hrv.',kat:'rima'},
@@ -4309,7 +4083,7 @@ const FC_DATA=[
   // === STROFA (4) ===
   {t:'Kvartet (katren)',d:'4 stiha. Najčešća strofa u hrv. poeziji. Rima ABAB, ABBA ili AABB. Matoš, Ujević, Preradović.',kat:'strofa'},
   {t:'Sonet (14 stihova)',d:'4+4+3+3 = 14 stihova. Talijanski (ABBA ABBA CDC DCD) ili engleski (ABAB CDCD EFEF GG). Volta nakon 8. stiha.',kat:'strofa'},
-  {t:'Gundulićev oktavac',d:'8 osmeraca, shema ABABABCC. Gundulić u Osmanu (17. st.). Hrv. specifična barokna strofa.',kat:'strofa'},
+  {t:'Ottava rima',d:'Talijanska oktava od osam jedanaesteraca sa shemom ABABABCC.',kat:'strofa'},
   {t:'Distih',d:'2 stiha kao cjelina. Marulićeva Judita (H12) — niz distiha u dvanaestercu s dvostrukim rimovanjem.',kat:'strofa'},
 ];
 
@@ -4569,7 +4343,535 @@ if('IntersectionObserver' in window){
 function toggleSidebar(){var s=document.getElementById('sidebar'),o=document.getElementById('overlay');if(s)s.classList.toggle('mobile-open');if(o)o.classList.toggle('show')}
 ;
 /* TIER_SYSTEM_JS_INJECTED */
+/**
+ * Maturiraj.hr — Tier Helper Module
+ * 
+ * Globalni JS modul za upravljanje tier sustavom (Free / Standard / Pro).
+ * Koristi se u svim chapterima i pricing page-u.
+ * 
+ * 🚨 PRODUCTION TODO:
+ * - Tier provjera mora ići preko Supabase (auth.uid() → user_subscriptions tablica)
+ * - Plan dolazi iz računa (window.__mtPlan, postavlja racun.js)
+ * - Dnevni limiti se moraju validirati na backendu
+ * 
+ * Verzija: 1.0
+ * Autor: Maturiraj.hr team
+ */
 
+(function(window) {
+  'use strict';
+
+  // ════════════════════════════════════════════════
+  // CONFIG — Tier Definicija
+  // ════════════════════════════════════════════════
+  
+  const TIER_CONFIG = {
+    free: {
+      name: 'Free',
+      label: '🆓 Free',
+      price: 0,
+      color: 'var(--t3, #888)',
+      features: {
+        // TEORIJA — sve free
+        all_theory: true,
+        all_quizzes: true,
+        ncvvo_errors: true,
+        glossary: true,
+        cheatsheet: true,
+        diagnostics: true,
+        // ALATI — sve free
+        score_calculator: true,
+        plagiarism_detector: true,
+        objectivity_detector: true,
+        speed_drill: true,
+        proofreading_game: true,
+        // WORKSPACE — limited
+        essay_workspace: true,
+        summary_workspace: true,
+        max_essays: 1,            // 1 esej max
+        max_summaries: 1,         // 1 sažetak max
+        all_essay_models: false,  // 1 vidljiv
+        all_summary_models: false,
+        export_workspace: false,  // bez exporta
+        // SIMULATORI — 0 demo
+        discere_simulators: false,
+        max_simulators: 0,
+        // PLAN UČENJA — pregled
+        study_plan_preview: true,
+        study_plan_full: false,
+        // STATS
+        streak_tracking: false,
+        heatmap: false,
+        progress_analytics: false,
+        // PARENT
+        parent_dashboard: false,
+        // AI — sve zaključano
+        ai_chat: false,
+        ai_feedback: false,
+        ai_personal_plan: false,
+        // PRIJEMNI
+        prijemni: false,
+      },
+      ai_limits: {
+        feedback_per_day: 0,
+        chat_per_day: 0,
+      }
+    },
+    
+    standard: {
+      name: 'Standard',
+      label: '⭐ Standard',
+      price: 9.99,
+      color: 'var(--blue, #4a90d9)',
+      features: {
+        // TEORIJA — sve
+        all_theory: true,
+        all_quizzes: true,
+        ncvvo_errors: true,
+        glossary: true,
+        cheatsheet: true,
+        diagnostics: true,
+        // ALATI — sve
+        score_calculator: true,
+        plagiarism_detector: true,
+        objectivity_detector: true,
+        speed_drill: true,
+        proofreading_game: true,
+        // WORKSPACE — full
+        essay_workspace: true,
+        summary_workspace: true,
+        max_essays: -1,           // unlimited
+        max_summaries: -1,        // unlimited
+        all_essay_models: true,
+        all_summary_models: true,
+        export_workspace: true,
+        // SIMULATORI — svi (70 ispita)
+        discere_simulators: true,
+        max_simulators: -1,
+        // PLAN UČENJA — full
+        study_plan_preview: true,
+        study_plan_full: true,
+        // STATS
+        streak_tracking: true,
+        heatmap: true,
+        progress_analytics: true,
+        // PARENT
+        parent_dashboard: true,
+        // AI — sve zaključano (Standard NEMA AI!)
+        ai_chat: false,
+        ai_feedback: false,
+        ai_personal_plan: false,
+        // PRIJEMNI
+        prijemni: false,
+      },
+      ai_limits: {
+        feedback_per_day: 0,
+        chat_per_day: 0,
+      }
+    },
+    
+    pro: {
+      name: 'Pro',
+      label: '💎 Pro',
+      price: 19.99,
+      color: 'var(--gold, #e9b446)',
+      features: {
+        // Sve iz Standard
+        all_theory: true,
+        all_quizzes: true,
+        ncvvo_errors: true,
+        glossary: true,
+        cheatsheet: true,
+        diagnostics: true,
+        score_calculator: true,
+        plagiarism_detector: true,
+        objectivity_detector: true,
+        speed_drill: true,
+        proofreading_game: true,
+        essay_workspace: true,
+        summary_workspace: true,
+        max_essays: -1,
+        max_summaries: -1,
+        all_essay_models: true,
+        all_summary_models: true,
+        export_workspace: true,
+        discere_simulators: true,
+        max_simulators: -1,
+        study_plan_preview: true,
+        study_plan_full: true,
+        streak_tracking: true,
+        heatmap: true,
+        progress_analytics: true,
+        parent_dashboard: true,
+        // AI — sve unlocked (PRO ONLY)
+        ai_chat: true,
+        ai_feedback: true,
+        ai_personal_plan: true,
+        // PRIJEMNI — Pro only
+        prijemni: true,
+      },
+      ai_limits: {
+        feedback_per_day: 20,    // 2B odluka
+        chat_per_day: 30,        // 2B odluka
+        plan_refresh_per_week: 1,
+      }
+    }
+  };
+
+  // ════════════════════════════════════════════════
+  // STORAGE KEYS
+  // ════════════════════════════════════════════════
+  
+  const STORAGE_KEYS = {
+    daily_usage: 'mt.daily_usage',
+    weekly_usage: 'mt.weekly_usage',
+  };
+
+  // ════════════════════════════════════════════════
+  // CORE API
+  // ════════════════════════════════════════════════
+  
+  /**
+   * Vraća trenutni tier korisnika.
+   * @returns {'free' | 'standard' | 'pro'}
+   */
+  function getTier() {
+    try {
+      const stored = window.__mtPlan;
+      if (stored === 'pro' || stored === 'standard') return stored;
+      return 'free';
+    } catch (e) {
+      return 'free';
+    }
+  }
+
+  /**
+   * Postavlja tier (mock — produkcija ovo radi preko Supabase).
+   */
+
+  /**
+   * Toggle tier (free → standard → pro → free)
+   * Koristi se u dev mode-u.
+   */
+
+  /**
+   * Provjerava ima li korisnik feature.
+   * @param {string} feature - npr 'ai_feedback', 'all_simulators'
+   * @returns {boolean}
+   */
+  function hasFeature(feature) {
+    const tier = getTier();
+    const config = TIER_CONFIG[tier];
+    if (!config) return false;
+    return config.features[feature] === true;
+  }
+
+  /**
+   * Vraća konfiguraciju tier-a (label, cijena, boja).
+   * @param {string} tier - opcionalno; ako nije zadan, vraća za current.
+   */
+  function getTierConfig(tier) {
+    return TIER_CONFIG[tier || getTier()] || TIER_CONFIG.free;
+  }
+
+  /**
+   * Vraća vrijednost numeričkog limita feature-a.
+   * @param {string} feature - npr 'max_essays', 'max_simulators'
+   * @returns {number} -1 = unlimited, 0 = nema, X = točno X
+   */
+  function getLimit(feature) {
+    const tier = getTier();
+    const config = TIER_CONFIG[tier];
+    if (!config) return 0;
+    const val = config.features[feature];
+    if (val === true) return -1; // unlimited
+    if (val === false) return 0;
+    return val;
+  }
+
+  /**
+   * Vraća AI limit (feedback / chat / plan).
+   * @param {string} type - 'feedback' | 'chat' | 'plan'
+   */
+  function getAILimit(type) {
+    const tier = getTier();
+    const config = TIER_CONFIG[tier];
+    if (!config || !config.ai_limits) return 0;
+    
+    const map = {
+      feedback: 'feedback_per_day',
+      chat: 'chat_per_day',
+      plan: 'plan_refresh_per_week'
+    };
+    return config.ai_limits[map[type]] || 0;
+  }
+
+  // ════════════════════════════════════════════════
+  // USAGE TRACKING
+  // ════════════════════════════════════════════════
+  
+  /**
+   * Vraća današnju potrošnju feature-a.
+   */
+  function getDailyUsage(feature) {
+    try {
+      const today = new Date().toISOString().split('T')[0];
+      const stored = localStorage.getItem(STORAGE_KEYS.daily_usage);
+      if (!stored) return 0;
+      const data = JSON.parse(stored);
+      if (data.date !== today) return 0;
+      return data.usage[feature] || 0;
+    } catch (e) {
+      return 0;
+    }
+  }
+
+  /**
+   * Inkrementira potrošnju feature-a.
+   */
+  function incrementDailyUsage(feature) {
+    const today = new Date().toISOString().split('T')[0];
+    let data = { date: today, usage: {} };
+    
+    try {
+      const stored = localStorage.getItem(STORAGE_KEYS.daily_usage);
+      if (stored) {
+        const parsed = JSON.parse(stored);
+        if (parsed.date === today) data = parsed;
+      }
+    } catch (e) {}
+    
+    data.usage[feature] = (data.usage[feature] || 0) + 1;
+    
+    try {
+      localStorage.setItem(STORAGE_KEYS.daily_usage, JSON.stringify(data));
+    } catch (e) {}
+    
+    return data.usage[feature];
+  }
+
+  /**
+   * Provjerava može li korisnik koristiti AI feature (limit + tier check).
+   * @returns {{ allowed: boolean, reason: string, used: number, limit: number }}
+   */
+  function canUseAI(type) {
+    const tier = getTier();
+    const limit = getAILimit(type);
+    const used = getDailyUsage('ai_' + type);
+    
+    if (limit === 0) {
+      return {
+        allowed: false,
+        reason: 'tier_locked',
+        tier_required: 'pro',
+        used: 0,
+        limit: 0
+      };
+    }
+    
+    if (used >= limit) {
+      return {
+        allowed: false,
+        reason: 'daily_limit_reached',
+        tier_required: tier,
+        used,
+        limit
+      };
+    }
+    
+    return {
+      allowed: true,
+      reason: 'ok',
+      used,
+      limit
+    };
+  }
+
+  // ════════════════════════════════════════════════
+  // PAYWALL MODAL
+  // ════════════════════════════════════════════════
+  
+  /**
+   * Prikazuje paywall modal.
+   * @param {object} options
+   * @param {string} options.feature - naziv feature-a
+   * @param {string} options.requiredTier - 'standard' | 'pro'
+   * @param {string} options.reason - razlog (free_limit / tier_locked / daily_limit)
+   */
+  function showPaywall(options) {
+    const opts = options || {};
+    const requiredTier = opts.requiredTier || 'standard';
+    const reason = opts.reason || 'feature_locked';
+    const feature = opts.feature || 'Ovaj feature';
+    
+    // Remove existing modal
+    const existing = document.getElementById('mt-paywall-modal');
+    if (existing) existing.remove();
+    
+    const reasonText = {
+      free_limit: 'Iskoristio si Free limit za ovaj feature.',
+      tier_locked: 'Ovaj feature je dostupan u Standard ili Pro pretplati.',
+      daily_limit: 'Iskoristio si svoj dnevni limit. Vrati se sutra ili upgradaj na viši tier.',
+      feature_locked: 'Ovaj feature zahtijeva pretplatu.'
+    };
+    
+    const modal = document.createElement('div');
+    modal.id = 'mt-paywall-modal';
+    modal.className = 'mt-paywall-overlay';
+    modal.innerHTML = \`
+      <div class="mt-paywall-modal" onclick="event.stopPropagation()">
+        <button type="button" class="mt-paywall-close" onclick="MT.Tier.closePaywall()" aria-label="Zatvori">×</button>
+        
+        <div class="mt-paywall-header">
+          <div class="mt-paywall-icon">\${requiredTier === 'pro' ? '💎' : '⭐'}</div>
+          <div class="mt-paywall-title">\${feature}</div>
+          <div class="mt-paywall-subtitle">\${reasonText[reason] || reasonText.feature_locked}</div>
+        </div>
+        
+        <div class="mt-paywall-tiers">
+          \${requiredTier !== 'pro' ? \`
+          <div class="mt-paywall-tier mt-paywall-tier-standard \${requiredTier === 'standard' ? 'mt-paywall-tier-recommended' : ''}">
+            \${requiredTier === 'standard' ? '<div class="mt-paywall-badge">Preporučeno</div>' : ''}
+            <div class="mt-paywall-tier-name">⭐ Standard</div>
+            <div class="mt-paywall-tier-price">9,99€<span>/mj</span></div>
+            <ul class="mt-paywall-tier-features">
+              <li>✅ Cijela teorija + kvizovi</li>
+              <li>✅ Svi Discere simulatori (70 ispita)</li>
+              <li>✅ Sve modelne eseje (9) + sažetke (10)</li>
+              <li>✅ Neograničeno u Workspace</li>
+              <li>✅ Parent dashboard</li>
+              <li>✅ Streak + heatmap + analitika</li>
+              <li>❌ Bez AI features</li>
+            </ul>
+            <button type="button" class="mt-paywall-cta" onclick="MT.Tier.subscribe('standard')">
+              Pretplati se na Standard
+            </button>
+          </div>
+          \` : ''}
+          
+          <div class="mt-paywall-tier mt-paywall-tier-pro \${requiredTier === 'pro' ? 'mt-paywall-tier-recommended' : ''}">
+            \${requiredTier === 'pro' ? '<div class="mt-paywall-badge">Preporučeno</div>' : ''}
+            <div class="mt-paywall-tier-name">💎 Pro</div>
+            <div class="mt-paywall-tier-price">19,99€<span>/mj</span></div>
+            <ul class="mt-paywall-tier-features">
+              <li>✅ Sve iz Standard</li>
+              <li>✅ <strong>🤖 AI Profesor (chat) — 30/dan</strong></li>
+              <li>✅ <strong>🤖 AI Feedback za eseje + sažetke — 20/dan</strong></li>
+              <li>✅ <strong>Personalizirani plan učenja</strong></li>
+              <li>✅ <strong>Prijemni priprema</strong></li>
+              <li>✅ Priority AI queue</li>
+            </ul>
+            <button type="button" class="mt-paywall-cta mt-paywall-cta-pro" onclick="MT.Tier.subscribe('pro')">
+              Pretplati se na Pro
+            </button>
+          </div>
+        </div>
+        
+        <div class="mt-paywall-footer">
+          <a href="/pretplata" class="mt-paywall-link">Vidi sve tier opcije →</a>
+        </div>
+      </div>
+    \`;
+    
+    modal.addEventListener('click', closePaywall);
+    document.body.appendChild(modal);
+    
+    // Disable body scroll
+    document.body.style.overflow = 'hidden';
+  }
+
+  function closePaywall() {
+    const modal = document.getElementById('mt-paywall-modal');
+    if (modal) {
+      modal.remove();
+      document.body.style.overflow = '';
+    }
+  }
+
+  function subscribe() {
+    location.href = '/pretplata';
+  }
+
+
+  // ════════════════════════════════════════════════
+  // SIDEBAR TIER BADGE
+  // ════════════════════════════════════════════════
+  
+  /**
+   * Injectsa tier badge u sidebar (ako postoji).
+   */
+  function injectSidebarBadge() {
+    const sidebar = document.querySelector('.sidebar') || document.querySelector('nav.sb');
+    if (!sidebar) return;
+    
+    // Check if already exists
+    if (document.getElementById('mt-tier-badge')) return;
+    
+    const tier = getTier();
+    const config = getTierConfig(tier);
+    
+    const badge = document.createElement('div');
+    badge.id = 'mt-tier-badge';
+    badge.className = 'mt-tier-badge mt-tier-badge-' + tier;
+    badge.innerHTML = \`
+      <div class="mt-tier-badge-label">\${config.label}</div>
+      \${tier === 'free' ? '<button type="button" class="mt-tier-badge-cta" onclick="MT.Tier.openPricing()">Upgrade →</button>' : ''}
+    \`;
+    
+    // Insert at top of sidebar
+    const firstChild = sidebar.firstElementChild;
+    if (firstChild) {
+      sidebar.insertBefore(badge, firstChild);
+    } else {
+      sidebar.appendChild(badge);
+    }
+  }
+
+  function openPricing() {
+    location.href = '/pretplata';
+  }
+
+  // ════════════════════════════════════════════════
+  // PUBLIC API
+  // ════════════════════════════════════════════════
+  
+  window.MT = window.MT || {};
+  window.MT.Tier = {
+    // Core
+    getTier,
+    getTierConfig,
+    
+    // Features
+    hasFeature,
+    getLimit,
+    getAILimit,
+    
+    // Usage
+    getDailyUsage,
+    incrementDailyUsage,
+    canUseAI,
+    
+    // Paywall
+    showPaywall,
+    closePaywall,
+    subscribe,
+    
+    // UI
+    injectSidebarBadge,
+    openPricing,
+    
+    // Config (read-only)
+    CONFIG: TIER_CONFIG
+  };
+
+  // Auto-inject sidebar badge on DOM ready
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', injectSidebarBadge);
+  } else {
+    injectSidebarBadge();
+  }
+
+})(window);
 ;
 /* UPDATE_PROGRESS_INJECTED */
 
@@ -4667,11 +4969,33 @@ function initSidebar(){
   if(progBar) progBar.style.width = pct + '%';
   if(progPct) progPct.textContent = pct + '%';
 }
+function detectTier(){
+  var override = null;
+  override = window.__mtPlan;
+  return override || 'free';
+}
+function applyTier(){
+  var tier = detectTier();
+  document.body.setAttribute('data-tier', tier);
+  document.querySelectorAll('.pro-gate').forEach(function(gate){
+    var feat = gate.getAttribute('data-feature') || 'generic';
+    var btn = gate.querySelector('.pro-gate-btn');
+    if(btn && !btn.href.includes('ctx=')){
+      var sep = btn.href.indexOf('?') >= 0 ? '&' : '?';
+      btn.href = btn.href + sep + 'ctx=' + feat + '_' +
+                 ((typeof CURRENT_CHAPTER !== 'undefined' && CURRENT_CHAPTER.code) || 'unknown');
+    }
+    if(tier === 'free'){
+      track('paywall_impression', { feature: feat,
+        chapter: (typeof CURRENT_CHAPTER !== 'undefined' && CURRENT_CHAPTER.code) || '' }, 'conversion');
+    }
+  });
+}
 if(document.readyState === 'loading'){
-  document.addEventListener('DOMContentLoaded', function(){ initSidebar();  });
+  document.addEventListener('DOMContentLoaded', function(){ initSidebar(); applyTier(); });
 } else {
   initSidebar();
-
+  applyTier();
 }
 `;
 

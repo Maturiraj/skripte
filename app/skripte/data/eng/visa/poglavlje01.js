@@ -1109,7 +1109,7 @@ td b{color:var(--t1)}
       <div class="discere-hd"><div class="discere-hd-icon">🎯</div><div class="discere-hd-text">Discere — pravi ispitni zadaci</div></div>
       <div class="discere-body">
         <div class="discere-desc">Naučio si logiku ispita. Sad je pravo vrijeme da vidiš <b>stvarne maturalne zadatke</b> — reading tekstove, listening vježbe i writing promptove iz arhive mature.</div>
-        <button class="discere-btn" onclick="window.parent.postMessage({type:'maturiraj:navigateUrl',url:'/pro'},'*')">Otvori Discere →</button>
+        <button class="discere-btn" onclick="window.parent.postMessage({type:'maturiraj:navigateUrl',url:'/discere'},'*')">Otvori Discere →</button>
       </div>
     </div>
 
@@ -1233,7 +1233,7 @@ td b{color:var(--t1)}
       </div>
       <div class="discere-body">
         <div class="discere-desc">Prošao si kviz i razumiješ strukturu ispita. Sljedeći korak: <b>stvarni maturalni zadaci iz arhive</b> — reading tekstovi, listening isječci i writing promptovi s ocjenama.</div>
-        <button class="discere-btn" onclick="window.parent.postMessage({type:'maturiraj:navigateUrl',url:'/pro'},'*')">Vježbaj na Discere →</button>
+        <button class="discere-btn" onclick="window.parent.postMessage({type:'maturiraj:navigateUrl',url:'/discere'},'*')">Vježbaj na Discere →</button>
       </div>
     </div>
 
@@ -1285,7 +1285,7 @@ td b{color:var(--t1)}
     <div class="pg-disc-stat"><span class="pg-disc-stat-n">100%</span><span class="pg-disc-stat-l">feedback</span></div>
     <div class="pg-disc-stat"><span class="pg-disc-stat-n">Besplatno</span><span class="pg-disc-stat-l">uz račun</span></div>
   </div>
-  <button class="pg-disc-cta" onclick="window.parent.postMessage({type:'maturiraj:navigateUrl',url:'/pro'},'*')">Usporedi planove &#8594;</button>
+  <button class="pg-disc-cta" onclick="window.parent.postMessage({type:'maturiraj:navigateUrl',url:'/discere'},'*')">Pokreni simulator &#8594;</button>
 </div>
 
 <div class="nav-row">

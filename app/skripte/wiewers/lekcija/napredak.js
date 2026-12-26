@@ -1,5 +1,6 @@
 'use client'
 import { useCallback, useSyncExternalStore } from 'react'
+import { zadatci } from './obitelji'
 
 // Napredak čitatelja čuva se samo u njegovu pregledniku.
 const slusatelji = new Set()
@@ -38,10 +39,8 @@ export function useNapredak(kljuc) {
   return [stanje, spremi]
 }
 
-// Udio obavljenih dijelova: lekcije, vježbe i kviz.
+// Udio obavljenih dijelova: lekcije, vježbe, segmenti obitelji i kviz.
 export function postotak(p, stanje) {
-  const lekcije = p.lekcije.filter(l => stanje['l:' + l.id]).length
-  const vjezbe = p.vjezbe.filter(v => stanje['v:' + v.id]).length
-  const ukupno = p.lekcije.length + p.vjezbe.length + 1
-  return Math.round(100 * (lekcije + vjezbe + (stanje.kviz ? 1 : 0)) / ukupno)
+  const kljucevi = [...p.lekcije.map(l => 'l:' + l.id), ...p.vjezbe.map(v => 'v:' + v.id), ...zadatci(p).map(([k]) => k), ...(p.kviz.length ? ['kviz'] : [])]
+  return kljucevi.length ? Math.round(100 * kljucevi.filter(k => stanje[k]).length / kljucevi.length) : 0
 }

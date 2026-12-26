@@ -15,7 +15,7 @@ const stvori = () => ({
   broj: 1, oznaka: 'X01', naslov: 'Probno poglavlje', uvod: 'Uvod.', trajanje: '10 min',
   dijagnostika: [{ ...pitanje('d', 1), lekcija: 'prva' }],
   lekcije: [{ id: 'prva', naslov: 'Prva lekcija', pokriva: ZAHTJEVI, blokovi: [
-    { p: 'Tekst s **naglaskom**, *Homo sapiens*, 2 * 3 i <b>oznakom</b>.' }, { slika: 'crtez', opis: 'Opis crteža' }, { kljuc: ['Ključ', 'tekst'] }, { savjet: ['Savjet', 'tekst'] }, { greske: ['zabuna'] },
+    { p: 'Tekst s **naglaskom**, *Homo sapiens*, 2 * 3 i <u>oznakom</u>.' }, { slika: 'crtez', opis: 'Opis crteža' }, { kljuc: ['Ključ', 'tekst'] }, { savjet: ['Savjet', 'tekst'] }, { greske: ['zabuna'] },
     { tablica: { zaglavlje: ['A', 'B'], redci: [['a', 'b']] } },
     { primjer: { id: 'pr-1', pokriva: ZAHTJEVI, q: 'Primjer?', koraci: ['Prvi korak', 'Drugi korak'], odgovor: 'Odgovor primjera' } },
     { provjera: pitanje('p', 2) },
@@ -34,7 +34,7 @@ const stvori = () => ({
   slike: { crtez: Crtez },
 })
 const PREDMET = {
-  id: 'proba', boja: '#123456', znak: '<svg xmlns="http://www.w3.org/2000/svg"/>', uvod: 'Uvod u predmet', izvor: { naziv: 'Katalog', url: 'https://example.com/' },
+  id: 'proba', obitelj: 'racunski', boja: '#123456', znak: '<svg xmlns="http://www.w3.org/2000/svg"/>', uvod: 'Uvod u predmet', izvor: { naziv: 'Katalog', url: 'https://example.com/' },
   cjeline: [{ id: 'A', naslov: 'Cjelina' }],
   poglavlja: [
     { id: 'poglavlje-01', broj: 1, cjelina: 'A', naslov: 'Probno poglavlje', opis: 'opis', implemented: true },
@@ -97,7 +97,7 @@ describe('čitanje', () => {
     expect(screen.getByText('naglaskom').tagName).toBe('STRONG')
     expect(screen.getByText('Homo sapiens').tagName).toBe('EM')
     expect(screen.getByText(/2 \* 3 i/)).toBeTruthy()
-    expect(screen.getByText(/<b>oznakom<\/b>/)).toBeTruthy()
+    expect(screen.getByText(/<u>oznakom<\/u>/)).toBeTruthy()
     expect(screen.queryByText('Prvi korak')).toBeNull()
     fireEvent.click(screen.getByRole('button', { name: 'Pokaži postupak' }))
     expect(screen.getByText('Prvi korak')).toBeTruthy()

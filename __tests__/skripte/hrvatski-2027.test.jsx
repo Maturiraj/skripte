@@ -83,6 +83,37 @@ describe('Hrvatski jezik 2026./2027.', () => {
     expect(api.aiGetEssayText()).toBeNull()
   })
 
+  it.each([
+    ['Pisanje eseja', esej, 'ws', 'currentTopicId', 'mt.hrv.h27.essay_'],
+    ['Pisanje sažetka', sazetak, 'sum', 'currentTextId', 'mt.hrv.h28.sum_'],
+  ])('%s odmah sprema svaku izmjenu, uključujući brisanje', (naziv, poglavlje, k, id, prefix) => {
+    const { scriptsJs: js, bodyHtml } = poglavlje
+    expect(dio(bodyHtml, 'id="tab4"', '</button>')).toContain(naziv)
+    expect(dio(js, 'id="' + k + '-textarea"', '</textarea>')).toContain('oninput="' + k + 'OnInput()"')
+    const funkcija = ime => dio(js, 'function ' + k + ime + '(', '\n}') + '\n}\n'
+    const editor = { value: '' }
+    const status = { style: {} }
+    const memory = new Map()
+    const localStorage = { setItem: (key, value) => memory.set(key, value) }
+    const onInput = runInNewContext(
+      dio(js, 'const ' + k.toUpperCase() + '_STORAGE_PREFIX', 'function ' + k + 'Init') +
+      ['CountWords', 'OnInput', 'AutoSave'].map(funkcija).join('') +
+      k + 'State.' + id + ' = "tema"; ' + k + 'OnInput', {
+        ESSAY_TIMER_SECONDS: 9600, localStorage, wsUpdateCounter: vi.fn(), sumUpdateAll: vi.fn(),
+        document: { getElementById: name => name === k + '-textarea' ? editor : status },
+      })
+    for (const text of ['Prvi unos', 'Čaj &amp; šećer\n', '']) {
+      editor.value = text
+      onInput()
+      expect(JSON.parse(memory.get(prefix + 'tema')).text).toBe(text)
+    }
+    localStorage.setItem = () => { throw new Error('Nema mjesta') }
+    editor.value = 'Još pišem'
+    onInput()
+    expect(status.textContent).toContain('Greška pri spremanju')
+    expect(editor.value).toBe('Još pišem')
+  })
+
   it('obje procjene koriste poslužitelj i spajaju dijelove odgovora', async () => {
     const event = text => 'data: ' + JSON.stringify({ type:'content_block_delta', delta:{text} }) + '\n\n'
     const fetch = vi.fn(async () => ({ok:true, text: async () => event('{"a":') + event('1}')}))

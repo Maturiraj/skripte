@@ -2099,7 +2099,7 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
   <h3 class="sec-h">Aritmetička i geometrijska sredina u nizovima</h3>
 </div>
 <div class="sec-body">
-  <p>Članovi aritm./geom. niza povezani su <em>sredinama</em> svojih susjeda — svojstvo koje se često pojavljuje na maturi.</p>
+  <p>Članovi aritm./geom. niza povezani su <em>sredinama</em> svojih susjeda — svojstvo koje pomaže u zadacima.</p>
   
   <div class="callout key">
     <span class="callout-i">📌</span>

@@ -1538,7 +1538,7 @@ const _bodyHTML = `<div class="shell">
       Jedno rješenje → pravci se sijeku u točki<br>
       Nema rješenja → pravci su paralelni (ista nagib, različita y-intercept)<br>
       Beskonačno rješenja → pravci su isti (iste jednadžbe)<br><br>
-      <strong>Supstitucija ili eliminacija — na maturi uvijek supstitucija ako je jedna varijabla izolirana.</strong>
+      <strong>Supstitucija ili eliminacija — supstitucija je kraća ako je jedna varijabla izolirana.</strong>
     </div>
   </div>
 
@@ -1777,28 +1777,28 @@ const _bodyHTML = `<div class="shell">
       <div class="ncvvo-real-item">
         <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Vježba</span>Kvadratna jednadžba<span class="ncvvo-live-stat neutral" id="nlive-kv">kvadratna</span></div>
         <div class="ncvvo-real-q">Riješi: 3x² − 2x − 1 = 0</div>
-        <div class="ncvvo-real-stat">Najčešća greška: <strong>računaju D = 4 − 12 = −8 umjesto 4 + 12 = 16 (zaborave c = −1)</strong></div>
+        <div class="ncvvo-real-stat">Moguća greška: <strong>računaju D = 4 − 12 = −8 umjesto 4 + 12 = 16 (zaborave c = −1)</strong></div>
         <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
         <div class="ncvvo-real-ans">a=3, b=−2, c=−1. D = 4+12 = 16. x₁,₂ = (2±4)/6<br>x₁ = 1, x₂ = −1/3<br>Provjera Viète: x₁+x₂ = <span class="frac"><span class="num">2</span><span class="den">3</span></span> = −<span class="frac"><span class="num">b</span><span class="den">a</span></span> ✓ · x₁·x₂ = −<span class="frac"><span class="num">1</span><span class="den">3</span></span> = <span class="frac"><span class="num">c</span><span class="den">a</span></span> ✓</div>
       </div>
       <div class="ncvvo-real-item">
         <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Vježba</span>Apsolutna vrijednost<span class="ncvvo-live-stat neutral" id="nlive-abs">|x|</span></div>
         <div class="ncvvo-real-q">Riješi: |3x − 1| = 2x + 4</div>
-        <div class="ncvvo-real-stat">Najčešća greška: <strong>ne provjeravaju rješenja u originalnoj jednadžbi</strong></div>
+        <div class="ncvvo-real-stat">Moguća greška: <strong>ne provjeravaju rješenja u originalnoj jednadžbi</strong></div>
         <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
         <div class="ncvvo-real-ans">Slučaj 1: 3x−1 = 2x+4 → x = 5. Provjera: |14|=14=14 ✓<br>Slučaj 2: 3x−1 = −(2x+4) → 5x = −3 → x = −<span class="frac"><span class="num">3</span><span class="den">5</span></span>. Provjera: |−<span class="frac"><span class="num">9</span><span class="den">5</span></span>−1|=14/5, 2(−<span class="frac"><span class="num">3</span><span class="den">5</span></span>)+4=14/5 ✓<br><strong>Rješenja: x = 5 i x = −3/5</strong></div>
       </div>
       <div class="ncvvo-real-item">
         <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Vježba</span>Kvadratna nejednadžba<span class="ncvvo-live-stat neutral" id="nlive-nj">nejednadžba</span></div>
         <div class="ncvvo-real-q">Riješi: −2x² + 8x − 6 &lt; 0</div>
-        <div class="ncvvo-real-stat">Najčešća greška: <strong>ne obraćaju pažnju na negativan a — obrću interval</strong></div>
+        <div class="ncvvo-real-stat">Moguća greška: <strong>ne obraćaju pažnju na negativan a — obrću interval</strong></div>
         <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
         <div class="ncvvo-real-ans">a=−2 &lt; 0 (parabola ∩). Nultočke: D=64−48=16 → x=(−8±4)/(−4) → x₁=1, x₂=3<br>a&lt;0, &lt;0 je IZVANA nultočaka → <strong>x ∈ (−∞,1) ∪ (3,+∞)</strong></div>
       </div>
       <div class="ncvvo-real-item">
         <div class="ncvvo-real-meta"><span class="ncvvo-real-year">Vježba</span>Sustav jednadžbi<span class="ncvvo-live-stat neutral" id="nlive-sust">sustav</span></div>
         <div class="ncvvo-real-q">Sustav: x² + y = 5 i x + y = 3</div>
-        <div class="ncvvo-real-stat">Najčešća greška: <strong>ne provjere oba rješenja u obje jednadžbe</strong></div>
+        <div class="ncvvo-real-stat">Moguća greška: <strong>ne provjere oba rješenja u obje jednadžbe</strong></div>
         <button class="ncvvo-real-show" onclick="showAns(this)">Prikaži rješenje ↓</button>
         <div class="ncvvo-real-ans">Iz x+y=3: y=3−x. Uvrsti: x²+(3−x)=5 → x²−x−2=0 → x=2 ili x=−1<br>x=2: y=1. x=−1: y=4. <strong>Rješenja: (2,1) i (−1,4)</strong></div>
       </div>

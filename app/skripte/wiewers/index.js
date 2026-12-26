@@ -10,6 +10,7 @@ const KemijaViewer = dynamic(() => import('./kem/KemijaViewer'), { ssr: false })
 const InformatikaViewer = dynamic(() => import('./inf/InformatikaViewer'), { ssr: false })
 const EngleskiViewer = dynamic(() => import('./eng/EngleskiViewer'), { ssr: false })
 const SociologijaViewer = dynamic(() => import('./soc/SociologijaViewer'), { ssr: false })
+const GeografijaViewer = dynamic(() => import('./geo/GeografijaViewer'), { ssr: false })
 const MatematikaViewer = dynamic(() => import('./mat/MatematikaViewer'), { ssr: false })
 const StructuredSkriptaViewer = dynamic(() => import('./shared/StructuredSkriptaViewer'), { ssr: false })
 const BasicSubjectViewer = dynamic(() => import('./fallback/BasicSubjectViewer'), { ssr: false })
@@ -25,6 +26,8 @@ const SUBJECT_VIEWERS = {
   ...Object.fromEntries(getMissingSubjectIds().map((id) => [id, StructuredSkriptaViewer])),
   // Informatika ima vlastite module, pa mora biti iza generičkog popisa.
   inf: InformatikaViewer,
+  // Mora biti iza generičkog popisa jer geografija ima vlastitu skriptu.
+  geo: GeografijaViewer,
 }
 
 export function getSubjectViewer(subjectId) {

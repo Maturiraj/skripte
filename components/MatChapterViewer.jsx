@@ -15,6 +15,7 @@
 import { useEffect, useRef, useCallback } from 'react'
 import { useRouter } from 'next/navigation'
 import { useMatProgress } from '@/hooks/useMatProgress'
+import { dodajStilUskogZaslona } from './skripte/uskiZaslon'
 
 export default function MatChapterViewer({ level = 'visa', chapterId, htmlContent, onNavigate, onBack, onProgress }) {
   const iframeRef = useRef(null)
@@ -79,7 +80,7 @@ export default function MatChapterViewer({ level = 'visa', chapterId, htmlConten
   return (
     <iframe
       ref={iframeRef}
-      srcDoc={htmlContent}
+      srcDoc={dodajStilUskogZaslona(htmlContent)}
       onLoad={handleIframeLoad}
       style={{ width: '100%', flex: 1, minHeight: 0, border: 'none', display: 'block' }}
       sandbox="allow-scripts allow-same-origin allow-forms allow-popups"

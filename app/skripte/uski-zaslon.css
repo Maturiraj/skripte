@@ -1,0 +1,19 @@
+/* Zajednička pravila za uske zaslone u skriptama bez okvira (hrvatski).
+   Poglavlja imaju vlastite <style> blokove, zato su pravila jača (.skripte-pad). */
+@media (max-width: 520px) {
+  .skripte-pad :is(.sec-badge, .sh3-badge, .sh5-badge, .sh6-badge, .sh7-badge, .sh8-badge, .sh9-badge, .sh10-badge, .sh11-badge) {
+    white-space: normal !important;
+    max-width: 100%;
+    min-width: 0;
+    flex-shrink: 1;
+    text-align: center;
+    overflow-wrap: anywhere;
+  }
+
+  /* Široka tablica klizi unutar svog okvira, a stranica stoji. */
+  .skripte-pad :is(table.tbl, table.ps-matrix-tbl, table.ref-tbl) {
+    display: block;
+    max-width: 100%;
+    overflow-x: auto;
+  }
+}

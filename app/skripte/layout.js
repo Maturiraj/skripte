@@ -1,5 +1,6 @@
 import Nav from '@/components/layout/Nav'
 import NavLoadingBar from './components/NavLoadingBar'
+import './uski-zaslon.css'
 
 export const metadata = {
   title: 'Skripte — Maturiraj.hr',

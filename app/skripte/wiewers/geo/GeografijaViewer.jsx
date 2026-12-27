@@ -1,6 +1,7 @@
 'use client'
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { GEO_POGLAVLJA_META, geoPoglavljeHtml } from '../../data/geo/index'
+import { dodajStilUskogZaslona } from '../../../../components/skripte/uskiZaslon'
 
 // Isti obrazac kao SociologijaViewer: popis poglavlja, a lekcija u iframeu.
 const COLOR = '#38bdf8'
@@ -52,7 +53,7 @@ export default function GeografijaViewer({ onBack, chapter }) {
         <iframe
           key={odabrano}
           ref={okvir}
-          srcDoc={html}
+          srcDoc={dodajStilUskogZaslona(html)}
           style={{ flex: 1, width: '100%', border: 'none', display: 'block' }}
           sandbox="allow-scripts allow-same-origin allow-forms allow-popups allow-modals"
           title={`Geografija · ${meta.naslov}`}

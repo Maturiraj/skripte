@@ -40,3 +40,11 @@ test('točan odgovor nije uvijek na istom mjestu', () => {
   assert.ok(new Set(quiz.map(q => q.answer)).size > 1)
   assert.ok(quiz.every(q => q.opts[q.answer] === 'da'))
 })
+
+test('obrazloženje koje imenuje slovo odbija se u svakom obliku', () => {
+  const g = exp => { const p = primjer(); p.quiz[0].exp = exp; return provjeriPoglavlje(p, katalog).greske.join() }
+  for (const exp of ['Točno je pod A.', 'Vidi pod b).', 'Točan je C jer tako stoji.', 'Ispravno: D.', 'B je netočan.', 'Opcija (A) miješa pojmove.', 'Odgovor B vrijedi.'])
+    assert.match(g(exp), /poziva na slovo/, exp)
+  for (const exp of ['Skupina AB je rijetka.', 'Vitamin A pomaže vidu.', 'Točno je: Aristotel.', 'Pod Austrijom je bila do 1918.', 'Točno je B-stanica.'])
+    assert.doesNotMatch(g(exp), /poziva na slovo/, exp)
+})

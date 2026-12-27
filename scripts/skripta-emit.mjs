@@ -165,7 +165,13 @@ const POLJA = ['predmet', 'slug', 'title', 'subtitle', 'duration', 'difficulty',
   'mustKnow', 'quickConcept', 'theory', 'maturaPattern', 'taskPatterns', 'shortcuts', 'formulas', 'tasks', 'mistakes', 'quiz', 'ultraSummary', 'connections']
 const PITANJE = ['q', 'opts', 'answer', 'exp', 'redoslijed']
 const BEZ_MIJESANJA = /ništa od navedenog|ništa od ponuđenog|sve (od )?(navedeno|navedenog|ponuđeno)|\boba(dvoje)?\b|i jedno i drugo|\b[A-D] i [A-D]\b/i
-const SLOVO = /\bodgovor(i|u|om)? [A-D]\b|\b[A-D] je (točan|točna|točno|netočan|netočno)\b/
+// Slovo ponuđenog odgovora u obrazloženju („točno je pod A”) nakon miješanja pokazuje na krivi odgovor.
+const SLOVO = new RegExp([
+  String.raw`(?<!\p{L})[Pp]od (\([A-Da-d]\)|[A-Da-d]\)|[A-D](?![\p{L}\d-]))`,
+  String.raw`(?<!\p{L})([Oo]dgovor|[Oo]pcij|[Ss]lov[oaiu]|[Tt]vrdnj|[Pp]onud)\p{L}* \(?[A-D](?![\p{L}\d-])`,
+  String.raw`(?<![\p{L}\d-])\(?[A-D]\)? je (točan|točna|točno|netočan|netočna|netočno|ispravan|ispravna|ispravno)(?!\p{L})`,
+  String.raw`(?<!\p{L})([Tt]očan|[Tt]očna|[Tt]očno|[Nn]etočan|[Nn]etočna|[Nn]etočno|[Ii]spravan|[Ii]spravna|[Ii]spravno)( je)?:? \(?[A-D](?![\p{L}\d-])`,
+].join('|'), 'u')
 
 /** Brojevi i godine idu redom: miješanje bi niz pokvarilo. */
 export function cuvaRedoslijed({ opts, redoslijed }) {

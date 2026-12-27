@@ -935,7 +935,7 @@ function buildErrorQuiz(){
 }
 
 function errAnswer(opt,qIdx,chosen,correct){
-  const block=opt.closest('div[style*="background:var(--bg-card)"]');
+  const block=opt.parentElement.parentElement;
   if(errAnswered[qIdx]) return;
   errAnswered[qIdx]=true;
   block.querySelectorAll('.q-opt').forEach(o=>o.classList.add('disabled'));

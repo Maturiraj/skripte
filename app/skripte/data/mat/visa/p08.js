@@ -1650,6 +1650,7 @@ const _bodyHTML = `<div class="shell">
     <span class="nb" onclick="sw(0)">← Pregled</span>
     <span class="nb primary" onclick="sw(2)">Vježbaj →</span>
   </div>
+</div>
 <div class="layer" id="l2">
   <div class="exam-mode-wrap" id="exam-mode-wrap">
     <div class="exam-mode-head">// odaberi mod vježbanja</div>

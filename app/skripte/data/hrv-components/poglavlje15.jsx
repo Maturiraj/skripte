@@ -6051,7 +6051,7 @@ function applyTier(){
                  ((typeof CURRENT_CHAPTER !== 'undefined' && CURRENT_CHAPTER.code) || 'unknown');
     }
     if(tier === 'free'){
-      track('paywall_impression', { feature: feat,
+      if(typeof track === 'function') track('paywall_impression', { feature: feat,
         chapter: (typeof CURRENT_CHAPTER !== 'undefined' && CURRENT_CHAPTER.code) || '' }, 'conversion');
     }
   });

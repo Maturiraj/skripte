@@ -632,7 +632,7 @@ a{color:inherit;text-decoration:none}
     </div>
 
     <!-- PRILOZI -->
-    <div <!-- PRILOZI -->
+    <!-- PRILOZI -->
     <div id="sec-adv" class="sec-label" style="margin-top:36px">// prilozi — -ly i nepravilni</div>
     <p class="prose">Većina priloga nastaje dodavanjem <em>-ly</em> na pridjev. Postoje pravila za pravopisne promjene i nepravilni oblici koje trebaš znati napamet.</p>
     <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:14px 0 20px">

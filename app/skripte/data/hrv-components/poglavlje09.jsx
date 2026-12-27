@@ -5932,7 +5932,7 @@ function initMatch(){
   document.getElementById('mg-total').textContent=MG_PAIRS.length;
 
   var left=MG_PAIRS.map(function(p,i){return {text:p.l,key:i,side:'l'}});
-  var right=MG_PAIRS.map(function(p,i){return {text:p.r,key:i,side:'r'}});
+  var right=MG_PAIRS.map(function(p,i){return {text:p.d,key:i,side:'r'}});
   // shuffle right
   for(var i=right.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=right[i];right[i]=right[j];right[j]=t}
 

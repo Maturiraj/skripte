@@ -26,8 +26,14 @@ describe('kvarovi koji skrivaju ili ruše kviz', () => {
     expect(used).toEqual([first, second])
   })
 
-  it.each(['13', '14', '15', '16'])('h%s: praćenje se ne zove ako ne postoji', (n) => {
+  it.each(Array.from({ length: 28 }, (_, i) => String(i + 1).padStart(2, '0')))('h%s: praćenje se ne zove ako ne postoji', (n) => {
     const src = read(`hrv-components/poglavlje${n}.jsx`)
-    expect(src).not.toMatch(/^\s*track\('paywall_impression'/m)
+    if (/function track\(/.test(src)) return
+    const pozivi = [...src.matchAll(/track\('paywall_impression'/g)]
+    for (const m of pozivi) {
+      // zaštita stoji u istom retku ili u retku prije poziva
+      const prije = src.slice(0, m.index).split('\n').slice(-2).join('\n')
+      expect(prije).toMatch(/typeof track\s*===\s*'function'/)
+    }
   })
 })

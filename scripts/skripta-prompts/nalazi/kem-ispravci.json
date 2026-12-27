@@ -1,0 +1,1675 @@
+[
+ {
+  "f": "poglavlje01.js",
+  "staro": "Dokazao da su atomi <strong>najmanje gradivne jedinice elementa</strong>",
+  "novo": "Postavio teoriju da su atomi <strong>najmanje gradivne jedinice elementa</strong>",
+  "razlog": "Dalton je postavio teoriju, nije je izravno dokazao",
+  "izvor": "opće poznato"
+ },
+ {
+  "f": "poglavlje01.js",
+  "staro": "Dalton je dokazao da su atomi gradivne jedinice.",
+  "novo": "Dalton je postavio teoriju da je tvar građena od atoma.",
+  "razlog": "usklađeno s obrazloženjem; ključ (točno) ostaje isti",
+  "izvor": "opće poznato"
+ },
+ {
+  "f": "poglavlje02.js",
+  "staro": "(egzaktna vrijednost: 2,998 · 10⁸ m/s)",
+  "novo": "(točna vrijednost: 299 792 458 m/s)",
+  "razlog": "2,998 · 10⁸ je zaokruženo, a ne egzaktno",
+  "izvor": "https://physics.nist.gov/cgi-bin/cuu/Value?c"
+ },
+ {
+  "f": "poglavlje02.js",
+  "staro": "4</td><td>daleko IR</td><td>",
+  "novo": "4</td><td>IR</td><td>",
+  "razlog": "Brackettova i Pfundova serija većinom su u bliskom i srednjem IR-u",
+  "izvor": "https://en.wikipedia.org/wiki/Hydrogen_spectral_series"
+ },
+ {
+  "f": "poglavlje02.js",
+  "staro": "5</td><td>daleko IR</td><td>",
+  "novo": "5</td><td>IR</td><td>",
+  "razlog": "Brackettova i Pfundova serija većinom su u bliskom i srednjem IR-u",
+  "izvor": "https://en.wikipedia.org/wiki/Hydrogen_spectral_series"
+ },
+ {
+  "f": "poglavlje02.js",
+  "staro": "oduzmi konačnu od početne",
+  "novo": "od konačne energije oduzmi početnu",
+  "razlog": "ΔE = E(konačna) − E(početna); stari opis daje krivi predznak",
+  "izvor": "opće poznato"
+ },
+ {
+  "f": "poglavlje03.js",
+  "staro": "snop elektrona prošao kroz kristal nikla → stvorio difrakcijski uzorak",
+  "novo": "snop elektrona raspršio se na kristalu nikla → nastao je difrakcijski uzorak",
+  "razlog": "u pokusu su se elektroni raspršili na površini kristala, nisu prošli kroz njega",
+  "izvor": "https://en.wikipedia.org/wiki/Davisson–Germer_experiment"
+ },
+ {
+  "f": "poglavlje03.js",
+  "staro": "vjerojatnost nalaska elektrona ~90%",
+  "novo": "vjerojatnost nalaska elektrona velika (obično 95 %)",
+  "razlog": "usklađeno s 95 % u ostatku poglavlja",
+  "izvor": "opće poznato"
+ },
+ {
+  "f": "poglavlje04.js",
+  "staro": "FRIEDRICH HUND, 1927.",
+  "novo": "FRIEDRICH HUND, 1925.",
+  "razlog": "Hund je pravila formulirao oko 1925.",
+  "izvor": "https://en.wikipedia.org/wiki/Hund%27s_rules"
+ },
+ {
+  "f": "poglavlje04.js",
+  "staro": "📝 Dušik je <em>paramagnetan</em>",
+  "novo": "📝 Atom dušika je <em>paramagnetan</em>",
+  "razlog": "molekula N₂ je dijamagnetna; tvrdnja vrijedi za atom",
+  "izvor": "opće poznato"
+ },
+ {
+  "f": "poglavlje04.js",
+  "staro": "📝 Fe je <em>feromagnetan</em> jer u 3d⁶ ima 4 nepoparirana e⁻",
+  "novo": "📝 Atom Fe je <em>paramagnetan</em> jer u 3d⁶ ima 4 nepoparirana e⁻",
+  "razlog": "nespareni elektroni atoma objašnjavaju paramagnetizam; feromagnetizam je svojstvo kristala",
+  "izvor": "opće poznato"
+ },
+ {
+  "f": "poglavlje05.js",
+  "staro": "IUPAC ih je 1989. zamijenio",
+  "novo": "IUPAC ih je 1988. zamijenio",
+  "razlog": "preporuka o oznakama 1–18 objavljena je 1988.",
+  "izvor": "https://doi.org/10.1351/pac198860030431"
+ },
+ {
+  "f": "poglavlje05.js",
+  "staro": "ΔEN 0,5–1,7:",
+  "novo": "ΔEN 0,4–1,7:",
+  "razlog": "granica ΔEN usklađena s poglavljem 06",
+  "izvor": "opće poznato"
+ },
+ {
+  "f": "poglavlje05.js",
+  "staro": "Al najčešći u kemiji.",
+  "novo": "Al je najzastupljeniji metal u Zemljinoj kori.",
+  "razlog": "nejasna i neprovjerljiva tvrdnja zamijenjena provjerljivom",
+  "izvor": "opće poznato"
+ },
+ {
+  "f": "poglavlje05.js",
+  "staro": "kov. · 0,5–1,7 polarna kov.",
+  "novo": "kov. · 0,4–1,7 polarna kov.",
+  "razlog": "granica ΔEN usklađena s poglavljem 06",
+  "izvor": "opće poznato"
+ },
+ {
+  "f": "poglavlje05.js",
+  "staro": "ΔEN = 4,0 − 2,1 = 1,9 → ionski karakter veće (granica polarno/ionsko).",
+  "novo": "ΔEN = 4,0 − 2,1 = 1,9 → vrlo polarna kovalentna. HF je iznimka od granice 1,7 jer se vežu dva nemetala.",
+  "razlog": "HF je kovalentna molekula iako je ΔEN > 1,7",
+  "izvor": "opće poznato"
+ },
+ {
+  "f": "poglavlje05.js",
+  "staro": "nepolarna · 0,5–1,7 polarna ·",
+  "novo": "nepolarna · 0,4–1,7 polarna ·",
+  "razlog": "granica ΔEN usklađena s poglavljem 06",
+  "izvor": "opće poznato"
+ },
+ {
+  "f": "poglavlje05.js",
+  "staro": "IUPAC standard (1989)",
+  "novo": "IUPAC standard (1988)",
+  "razlog": "preporuka o oznakama 1–18 objavljena je 1988.",
+  "izvor": "https://doi.org/10.1351/pac198860030431"
+ },
+ {
+  "f": "poglavlje05.js",
+  "staro": "radijus 190 pm",
+  "novo": "radijus 186 pm",
+  "razlog": "usklađeno s vrijednosti u tekstu poglavlja (186 pm)",
+  "izvor": "opće poznato"
+ },
+ {
+  "f": "poglavlje05.js",
+  "staro": "radijus 243 pm",
+  "novo": "radijus 227 pm",
+  "razlog": "usklađeno s vrijednosti u tekstu poglavlja (227 pm)",
+  "izvor": "opće poznato"
+ },
+ {
+  "f": "poglavlje06.js",
+  "staro": "ali se često smatra kovalentnom u molekulskom obliku.",
+  "novo": "ali se često smatra kovalentnom u molekulskom obliku. HF ima ΔEN oko 1,8 do 1,9, a ipak je polarna kovalentna molekula jer se vežu dva nemetala.",
+  "razlog": "HF je poznata iznimka od granice ΔEN = 1,7",
+  "izvor": "opće poznato"
+ },
+ {
+  "f": "poglavlje06.js",
+  "staro": "voda bi vrela na ≈ −80 °C (kao H₂S)",
+  "novo": "voda bi vrela na ≈ −80 °C (procjena prema nizu H₂Te, H₂Se, H₂S)",
+  "razlog": "H₂S vrije na −60 °C, −80 °C je ekstrapolacija niza",
+  "izvor": "opće poznato"
+ },
+ {
+  "f": "poglavlje06.js",
+  "staro": "Najjača kovalentna veza — trostruka.",
+  "novo": "Trostruka veza, jedna od najjačih kovalentnih veza.",
+  "razlog": "veza u CO jača je od veze u N₂",
+  "izvor": "https://en.wikipedia.org/wiki/Bond-dissociation_energy"
+ },
+ {
+  "f": "poglavlje06.js",
+  "staro": " Granica polarno/ionsko karakter.'",
+  "novo": " Veza je izrazito polarna, ali kovalentna.'",
+  "razlog": "uz ΔEN = 1,06 HCl nije na granici s ionskom vezom",
+  "izvor": "opće poznato"
+ },
+ {
+  "f": "poglavlje06.js",
+  "staro": "note:'Najjača H-veza zbog F (EN=4,0). Iako je HF kovalentna, tvori jake vodikove veze — vrelište 19,5°C umjesto očekivanog −85°C.'",
+  "novo": "note:'Iako je ΔEN veći od 1,7, veza je polarna kovalentna jer se vežu dva nemetala. Između molekula HF djeluju jake vodikove veze, pa je vrelište 19,5°C, puno više nego kod HCl (−85°C).'",
+  "razlog": "−85 °C je vrelište HCl-a, a ne očekivano vrelište HF-a; pojašnjena iznimka od granice ΔEN",
+  "izvor": "opće poznato"
+ },
+ {
+  "f": "poglavlje07.js",
+  "staro": "= željezo(III) oksid).",
+  "novo": "= željezov(III) oksid).",
+  "razlog": "hrvatska nomenklatura koristi pridjevski oblik (kao natrijev, kalijev)",
+  "izvor": "https://www.enciklopedija.hr/clanak/zeljezo"
+ },
+ {
+  "f": "poglavlje07.js",
+  "staro": "nastaje kad atom (najčešće nemetal) <strong>primi</strong> 1+ e⁻. Primjeri: Cl⁻, O²⁻, N³⁻, SO₄²⁻.",
+  "novo": "nastaje kad atom (najčešće nemetal) <strong>primi</strong> 1+ e⁻. Primjeri: Cl⁻, O²⁻, N³⁻. Postoje i poliatomski anioni, npr. SO₄²⁻.",
+  "razlog": "SO₄²⁻ ne nastaje tako da jedan atom primi elektrone",
+  "izvor": "opće poznato"
+ },
+ {
+  "f": "poglavlje07.js",
+  "staro": "= \\\"željezo(III) oksid\\\".",
+  "novo": "= \\\"željezov(III) oksid\\\".",
+  "razlog": "hrvatska nomenklatura koristi pridjevski oblik (kao natrijev, kalijev)",
+  "izvor": "https://www.enciklopedija.hr/clanak/zeljezo"
+ },
+ {
+  "f": "poglavlje07.js",
+  "staro": "= željezo(II) klorid &nbsp;",
+  "novo": "= željezov(II) klorid &nbsp;",
+  "razlog": "hrvatska nomenklatura koristi pridjevski oblik (kao natrijev, kalijev)",
+  "izvor": "https://www.enciklopedija.hr/clanak/zeljezo"
+ },
+ {
+  "f": "poglavlje07.js",
+  "staro": "= željezo(III) klorid &nbsp;",
+  "novo": "= željezov(III) klorid &nbsp;",
+  "razlog": "hrvatska nomenklatura koristi pridjevski oblik (kao natrijev, kalijev)",
+  "izvor": "https://www.enciklopedija.hr/clanak/zeljezo"
+ },
+ {
+  "f": "poglavlje07.js",
+  "staro": "= bakar(II) oksid &nbsp;",
+  "novo": "= bakrov(II) oksid &nbsp;",
+  "razlog": "hrvatska nomenklatura koristi pridjevski oblik (kao natrijev, kalijev)",
+  "izvor": "https://www.enciklopedija.hr/clanak/zeljezo"
+ },
+ {
+  "f": "poglavlje07.js",
+  "staro": "= bakar(I) oksid &nbsp;",
+  "novo": "= bakrov(I) oksid &nbsp;",
+  "razlog": "hrvatska nomenklatura koristi pridjevski oblik (kao natrijev, kalijev)",
+  "izvor": "https://www.enciklopedija.hr/clanak/zeljezo"
+ },
+ {
+  "f": "poglavlje07.js",
+  "staro": "željezo(III) sulfat",
+  "novo": "željezov(III) sulfat",
+  "razlog": "hrvatska nomenklatura koristi pridjevski oblik (kao natrijev, kalijev)",
+  "izvor": "https://www.enciklopedija.hr/clanak/zeljezo"
+ },
+ {
+  "f": "poglavlje07.js",
+  "staro": "Fe₂O₃ = željezo(III) oksid · CuCl₂ = bakar(II) klorid · K₂CO₃",
+  "novo": "Fe₂O₃ = željezov(III) oksid · CuCl₂ = bakrov(II) klorid · K₂CO₃",
+  "razlog": "hrvatska nomenklatura koristi pridjevski oblik (kao natrijev, kalijev)",
+  "izvor": "https://www.enciklopedija.hr/clanak/zeljezo"
+ },
+ {
+  "f": "poglavlje07.js",
+  "staro": ">željezo(II) klorid</div",
+  "novo": ">željezov(II) klorid</div",
+  "razlog": "hrvatska nomenklatura koristi pridjevski oblik (kao natrijev, kalijev)",
+  "izvor": "https://www.enciklopedija.hr/clanak/zeljezo"
+ },
+ {
+  "f": "poglavlje07.js",
+  "staro": ">željezo(III) klorid</div",
+  "novo": ">željezov(III) klorid</div",
+  "razlog": "hrvatska nomenklatura koristi pridjevski oblik (kao natrijev, kalijev)",
+  "izvor": "https://www.enciklopedija.hr/clanak/zeljezo"
+ },
+ {
+  "f": "poglavlje07.js",
+  "staro": "→ <strong>željezo(III) oksid</strong></div",
+  "novo": "→ <strong>željezov(III) oksid</strong></div",
+  "razlog": "hrvatska nomenklatura koristi pridjevski oblik (kao natrijev, kalijev)",
+  "izvor": "https://www.enciklopedija.hr/clanak/zeljezo"
+ },
+ {
+  "f": "poglavlje07.js",
+  "staro": "strong>bakar(II) klorid</strong",
+  "novo": "strong>bakrov(II) klorid</strong",
+  "razlog": "hrvatska nomenklatura koristi pridjevski oblik (kao natrijev, kalijev)",
+  "izvor": "https://www.enciklopedija.hr/clanak/zeljezo"
+ },
+ {
+  "f": "poglavlje07.js",
+  "staro": "Fe₂O₃ = željezo(III) oksid · CuCl₂ = bakar(II) klorid · K₂SO₄",
+  "novo": "Fe₂O₃ = željezov(III) oksid · CuCl₂ = bakrov(II) klorid · K₂SO₄",
+  "razlog": "hrvatska nomenklatura koristi pridjevski oblik (kao natrijev, kalijev)",
+  "izvor": "https://www.enciklopedija.hr/clanak/zeljezo"
+ },
+ {
+  "f": "poglavlje07.js",
+  "staro": "strong>željezo(II) oksid</strong",
+  "novo": "strong>željezov(II) oksid</strong",
+  "razlog": "hrvatska nomenklatura koristi pridjevski oblik (kao natrijev, kalijev)",
+  "izvor": "https://www.enciklopedija.hr/clanak/zeljezo"
+ },
+ {
+  "f": "poglavlje07.js",
+  "staro": "→ <strong>željezo(III) oksid</strong><br",
+  "novo": "→ <strong>željezov(III) oksid</strong><br",
+  "razlog": "hrvatska nomenklatura koristi pridjevski oblik (kao natrijev, kalijev)",
+  "izvor": "https://www.enciklopedija.hr/clanak/zeljezo"
+ },
+ {
+  "f": "poglavlje07.js",
+  "staro": "strong>bakar(I) oksid</strong",
+  "novo": "strong>bakrov(I) oksid</strong",
+  "razlog": "hrvatska nomenklatura koristi pridjevski oblik (kao natrijev, kalijev)",
+  "izvor": "https://www.enciklopedija.hr/clanak/zeljezo"
+ },
+ {
+  "f": "poglavlje07.js",
+  "staro": "strong>bakar(II) oksid</strong",
+  "novo": "strong>bakrov(II) oksid</strong",
+  "razlog": "hrvatska nomenklatura koristi pridjevski oblik (kao natrijev, kalijev)",
+  "izvor": "https://www.enciklopedija.hr/clanak/zeljezo"
+ },
+ {
+  "f": "poglavlje07.js",
+  "staro": "chkf('f3','f3fb','bakar(II)','cucl2-name')",
+  "novo": "chkf('f3','f3fb','bakrov(II)','cucl2-name')",
+  "razlog": "PROMJENA KLJUČA: hrvatska nomenklatura koristi pridjevski oblik (kao natrijev, kalijev)",
+  "izvor": "https://www.enciklopedija.hr/clanak/zeljezo"
+ },
+ {
+  "f": "poglavlje07.js",
+  "staro": "{t:'željezo oksid',ok:false},{t:'željezo(II) oksid",
+  "novo": "{t:'željezov oksid',ok:false},{t:'željezov(II) oksid",
+  "razlog": "hrvatska nomenklatura koristi pridjevski oblik (kao natrijev, kalijev)",
+  "izvor": "https://www.enciklopedija.hr/clanak/zeljezo"
+ },
+ {
+  "f": "poglavlje07.js",
+  "staro": ",ok:false},{t:'željezo(III) oksid',ok:true},{t:",
+  "novo": ",ok:false},{t:'željezov(III) oksid',ok:true},{t:",
+  "razlog": "hrvatska nomenklatura koristi pridjevski oblik (kao natrijev, kalijev)",
+  "izvor": "https://www.enciklopedija.hr/clanak/zeljezo"
+ },
+ {
+  "f": "poglavlje07.js",
+  "staro": "→ željezo(III) oksid.",
+  "novo": "→ željezov(III) oksid.",
+  "razlog": "hrvatska nomenklatura koristi pridjevski oblik (kao natrijev, kalijev)",
+  "izvor": "https://www.enciklopedija.hr/clanak/zeljezo"
+ },
+ {
+  "f": "poglavlje07.js",
+  "staro": "broj. \\\"željezo(III) oksid\\\".",
+  "novo": "broj. \\\"željezov(III) oksid\\\".",
+  "razlog": "hrvatska nomenklatura koristi pridjevski oblik (kao natrijev, kalijev)",
+  "izvor": "https://www.enciklopedija.hr/clanak/zeljezo"
+ },
+ {
+  "f": "poglavlje07.js",
+  "staro": "U CuCl₂ je Cu²⁺ → \\\"bakar(II)\\\".",
+  "novo": "U CuCl₂ je Cu²⁺ → \\\"bakrov(II)\\\".",
+  "razlog": "hrvatska nomenklatura koristi pridjevski oblik (kao natrijev, kalijev)",
+  "izvor": "https://www.enciklopedija.hr/clanak/zeljezo"
+ },
+ {
+  "f": "poglavlje07.js",
+  "staro": "kName:'željezo(II)'",
+  "novo": "kName:'željezov(II)'",
+  "razlog": "hrvatska nomenklatura koristi pridjevski oblik (kao natrijev, kalijev)",
+  "izvor": "https://www.enciklopedija.hr/clanak/zeljezo"
+ },
+ {
+  "f": "poglavlje07.js",
+  "staro": "kName:'željezo(III)'",
+  "novo": "kName:'željezov(III)'",
+  "razlog": "hrvatska nomenklatura koristi pridjevski oblik (kao natrijev, kalijev)",
+  "izvor": "https://www.enciklopedija.hr/clanak/zeljezo"
+ },
+ {
+  "f": "poglavlje07.js",
+  "staro": "kName:'bakar(II)'",
+  "novo": "kName:'bakrov(II)'",
+  "razlog": "hrvatska nomenklatura koristi pridjevski oblik (kao natrijev, kalijev)",
+  "izvor": "https://www.enciklopedija.hr/clanak/zeljezo"
+ },
+ {
+  "f": "poglavlje07.js",
+  "staro": "Željezo(III) klorid — tamnocrven, jako higroskopan.",
+  "novo": "Željezov(III) klorid — bezvodni je taman, heksahidrat žutosmeđ, jako higroskopan.",
+  "razlog": "boja ovisi o hidrataciji i osvjetljenju; naziv usklađen s hrvatskom nomenklaturom",
+  "izvor": "https://en.wikipedia.org/wiki/Iron(III)_chloride"
+ },
+ {
+  "f": "poglavlje08.js",
+  "staro": "pokrivaju ≈90 % metala",
+  "novo": "pokrivaju većinu metala",
+  "razlog": "postotak bez izvora",
+  "izvor": "opće poznato"
+ },
+ {
+  "f": "poglavlje08.js",
+  "staro": "prvi put su ljudi koristili slitinu (Cu + Sn)",
+  "novo": "razdoblje u kojem se raširila uporaba bronce (Cu + Sn)",
+  "razlog": "slitine bakra i arsena korištene su prije kositrene bronce",
+  "izvor": "https://en.wikipedia.org/wiki/Bronze"
+ },
+ {
+  "f": "poglavlje08.js",
+  "staro": "Iznimka iz K06: O₂ je iznimka (nepolarna, lebdi na vodi). U slučaju polarnosti = simetričnosti, geometrija dominira.",
+  "novo": "Kad su molekule slične veličine, o vrelištu odlučuje vrsta međumolekulskih sila.",
+  "razlog": "tvrdnja da O₂ „lebdi na vodi” je besmislena",
+  "izvor": "opće poznato"
+ },
+ {
+  "f": "poglavlje08.js",
+  "staro": ">Najmekši metal nakon plemenitih. 1 val. e⁻ doprinos",
+  "novo": ">Vrlo mekan metal. 1 val. e⁻ doprinos",
+  "razlog": "netočno: plemeniti metali nisu najmekši, a K, Rb i Cs mekši su od Na",
+  "izvor": "opće poznato"
+ },
+ {
+  "f": "poglavlje08.js",
+  "staro": ",note:'Najmekši metal nakon plemenitih. 1 val. e⁻ doprinos",
+  "novo": ",note:'Vrlo mekan metal. 1 val. e⁻ doprinos",
+  "razlog": "netočno: plemeniti metali nisu najmekši, a K, Rb i Cs mekši su od Na",
+  "izvor": "opće poznato"
+ },
+ {
+  "f": "poglavlje09.js",
+  "staro": "Broj atoma u 12 g ¹²C — fundamentalna jedinica SI.",
+  "novo": "Broj atoma u 12 g ¹²C — temelj definicije mola u SI.",
+  "razlog": "Avogadrova konstanta nije jedinica",
+  "izvor": "https://www.bipm.org/en/si-base-units/mole"
+ },
+ {
+  "f": "poglavlje09.js",
+  "staro": "Eksperimentalno određena (originally Loschmidtova konstanta), ali sada definirana",
+  "novo": "Prije se određivala eksperimentalno, a sada je definirana",
+  "razlog": "Loschmidtova konstanta je druga veličina (broj čestica po volumenu)",
+  "izvor": "https://en.wikipedia.org/wiki/Loschmidt_constant"
+ },
+ {
+  "f": "poglavlje09.js",
+  "staro": "može stati u žličicu.",
+  "novo": "stane u nešto više od jedne žlice.",
+  "razlog": "18 mL ne stane u žličicu (5 mL)",
+  "izvor": "opće poznato"
+ },
+ {
+  "f": "poglavlje09.js",
+  "staro": "1 mol čistog ¹²C ima točno 12 g mase.",
+  "novo": "1 mol čistog ¹²C ima masu 12 g.",
+  "razlog": "od 2019. vrijednost 12 g više nije točna po definiciji",
+  "izvor": "https://www.bipm.org/en/si-base-units/mole"
+ },
+ {
+  "f": "poglavlje09.js",
+  "staro": "Razlog: 1 g = 1/12 mole od 12 g/mol.",
+  "novo": "Razlog: 1 mol sadrži onoliko čestica koliko atomskih jedinica mase ima u 1 g (1 g ≈ 6,022 × 10²³ u).",
+  "razlog": "stara rečenica nema smisla",
+  "izvor": "opće poznato"
+ },
+ {
+  "f": "poglavlje09.js",
+  "staro": "stane u žličicu —",
+  "novo": "stane u nešto više od jedne žlice —",
+  "razlog": "18 mL ne stane u žličicu (5 mL)",
+  "izvor": "opće poznato"
+ },
+ {
+  "f": "poglavlje10.js",
+  "staro": " Sudac je rekao: \\\"Republika ne treba znanstvenike.\\\"",
+  "novo": "",
+  "razlog": "apokrifan citat bez potvrde u izvorima",
+  "izvor": "https://en.wikipedia.org/wiki/Antoine_Lavoisier"
+ },
+ {
+  "f": "poglavlje10.js",
+  "staro": "Vrlo egzotermna (3000 °C).",
+  "novo": "Vrlo egzotermna (iznad 2000 °C).",
+  "razlog": "3000 °C je previsoko, željezo vrije na oko 2860 °C",
+  "izvor": "https://en.wikipedia.org/wiki/Thermite"
+ },
+ {
+  "f": "poglavlje10.js",
+  "staro": "Sustav se hladi (gubi energiju), okolina se zagrijava.",
+  "novo": "Entalpija sustava se smanjuje, okolina se zagrijava.",
+  "razlog": "pri egzotermnoj reakciji reakcijska smjesa se ne hladi",
+  "izvor": "opće poznato"
+ },
+ {
+  "f": "poglavlje10.js",
+  "staro": "Sustav postaje hladan (uzima energiju).",
+  "novo": "Entalpija sustava se povećava, okolina se hladi.",
+  "razlog": "usklađeno s opisom egzotermne reakcije",
+  "izvor": "opće poznato"
+ },
+ {
+  "f": "poglavlje10.js",
+  "staro": " Detalji dolaze u <strong>K15 termokemija</strong>.",
+  "novo": "",
+  "razlog": "K15 obrađuje redoks, poglavlja o termokemiji nema",
+  "izvor": "opće poznato"
+ },
+ {
+  "f": "poglavlje10.js",
+  "staro": "Pogubljen na giljotini 1794. (\\\"Republika ne treba znanstvenike\\\").",
+  "novo": "Pogubljen na giljotini 1794.",
+  "razlog": "apokrifan citat bez potvrde u izvorima",
+  "izvor": "https://en.wikipedia.org/wiki/Antoine_Lavoisier"
+ },
+ {
+  "f": "poglavlje10.js",
+  "staro": "za zavarivanje tračnica (3000 °C).'",
+  "novo": "za zavarivanje tračnica (iznad 2000 °C).'",
+  "razlog": "3000 °C je previsoko, željezo vrije na oko 2860 °C",
+  "izvor": "https://en.wikipedia.org/wiki/Thermite"
+ },
+ {
+  "f": "poglavlje11.js",
+  "staro": "cementare obrađuju tisuće tona CaCO₃ godišnje",
+  "novo": "cementare obrađuju goleme količine CaCO₃",
+  "razlog": "brojka je bez izvora i višestruko preniska",
+  "izvor": "opće poznato"
+ },
+ {
+  "f": "poglavlje11.js",
+  "staro": "Procijenjeno da hrani 40 % svjetske populacije danas.",
+  "novo": "Procjenjuje se da ta gnojiva pomažu prehraniti velik dio svjetskog stanovništva.",
+  "razlog": "postotak se bitno razlikuje među procjenama (oko 40 do 50 %)",
+  "izvor": "https://ourworldindata.org/how-many-people-does-synthetic-fertilizer-feed"
+ },
+ {
+  "f": "poglavlje11.js",
+  "staro": "ne idu do kraja (dolazi K15).",
+  "novo": "ne idu do kraja.",
+  "razlog": "K15 ne obrađuje kemijsku ravnotežu",
+  "izvor": "opće poznato"
+ },
+ {
+  "f": "poglavlje11.js",
+  "staro": "što stvara pritisak koji potiče reakciju (Le Chatelier, dolazi u K14).",
+  "novo": "zato povišen tlak pomiče ravnotežu prema NH₃ (Le Chatelierovo načelo).",
+  "razlog": "smanjenje volumena ne stvara tlak; K14 ne obrađuje ravnotežu",
+  "izvor": "opće poznato"
+ },
+ {
+  "f": "poglavlje11.js",
+  "staro": "Termitska reakcija (3000 °C) koristi se",
+  "novo": "Termitska reakcija (iznad 2000 °C) koristi se",
+  "razlog": "3000 °C je previsoko, željezo vrije na oko 2860 °C",
+  "izvor": "https://en.wikipedia.org/wiki/Thermite"
+ },
+ {
+  "f": "poglavlje12.js",
+  "staro": "gdje se odvija 90 % stvarne kemije",
+  "novo": "gdje se odvija velik dio stvarne kemije",
+  "razlog": "postotak bez izvora",
+  "izvor": "opće poznato"
+ },
+ {
+  "f": "poglavlje12.js",
+  "staro": "<div class=\\\"sc-name\\\">Masena koncentracija</div>",
+  "novo": "<div class=\\\"sc-name\\\">Maseni udio</div>",
+  "razlog": "w je maseni udio; masena koncentracija je γ = m/V (g/dm³)",
+  "izvor": "https://goldbook.iupac.org/terms/view/M03722"
+ },
+ {
+  "f": "poglavlje12.js",
+  "staro": "Masena koncentracija (w %)",
+  "novo": "Maseni udio (w %)",
+  "razlog": "w je maseni udio; masena koncentracija je γ = m/V (g/dm³)",
+  "izvor": "https://goldbook.iupac.org/terms/view/M03722"
+ },
+ {
+  "f": "poglavlje12.js",
+  "staro": "90 % stvarne kemije se odvija u <strong>otopinama</strong>",
+  "novo": "Velik dio stvarne kemije odvija se u <strong>otopinama</strong>",
+  "razlog": "postotak bez izvora",
+  "izvor": "opće poznato"
+ },
+ {
+  "f": "poglavlje12.js",
+  "staro": "<strong>Masena koncentracija</strong> (maseni postotak, oznaka <em>w</em>)",
+  "novo": "<strong>Maseni udio</strong> (maseni postotak, oznaka <em>w</em>)",
+  "razlog": "w je maseni udio; masena koncentracija je γ = m/V (g/dm³)",
+  "izvor": "https://goldbook.iupac.org/terms/view/M03722"
+ },
+ {
+  "f": "poglavlje12.js",
+  "staro": "<td>Lab + akumulator</td>",
+  "novo": "<td>Laboratorij, industrija</td>",
+  "razlog": "akumulatorska kiselina je razrijeđena, oko 35 %",
+  "izvor": "https://en.wikipedia.org/wiki/Lead–acid_battery"
+ },
+ {
+  "f": "poglavlje12.js",
+  "staro": "(masena gustoća koncentracije)",
+  "novo": "(masena koncentracija)",
+  "razlog": "w je maseni udio; masena koncentracija je γ = m/V (g/dm³)",
+  "izvor": "https://goldbook.iupac.org/terms/view/M03722"
+ },
+ {
+  "f": "poglavlje12.js",
+  "staro": "po V solvent. Krute tvari ↑ s T",
+  "novo": "po V solvent. Većina krutih tvari ↑ s T",
+  "razlog": "postoje iznimke, npr. Ca(OH)₂",
+  "izvor": "opće poznato"
+ },
+ {
+  "f": "poglavlje12.js",
+  "staro": "50 mL piknometrom u tikvicu",
+  "novo": "50 mL pipetom u tikvicu",
+  "razlog": "piknometar služi za mjerenje gustoće, volumen se odmjerava pipetom",
+  "izvor": "opće poznato"
+ },
+ {
+  "f": "poglavlje12.js",
+  "staro": "Masena koncentracija: koliko g",
+  "novo": "Maseni udio: koliko g",
+  "razlog": "w je maseni udio; masena koncentracija je γ = m/V (g/dm³)",
+  "izvor": "https://goldbook.iupac.org/terms/view/M03722"
+ },
+ {
+  "f": "poglavlje12.js",
+  "staro": "Masena koncentracija (postotak)",
+  "novo": "Maseni udio (postotak)",
+  "razlog": "w je maseni udio; masena koncentracija je γ = m/V (g/dm³)",
+  "izvor": "https://goldbook.iupac.org/terms/view/M03722"
+ },
+ {
+  "f": "poglavlje12.js",
+  "staro": "CuSO₄ (modra galica, M = 159,61)",
+  "novo": "CuSO₄ (bakrov(II) sulfat, bezvodni, M = 159,61)",
+  "razlog": "modra galica je CuSO₄·5H₂O, M = 249,7 g/mol",
+  "izvor": "https://en.wikipedia.org/wiki/Copper(II)_sulfate"
+ },
+ {
+  "f": "poglavlje12.js",
+  "staro": "ima masenu koncentraciju <input",
+  "novo": "ima maseni udio <input",
+  "razlog": "w je maseni udio; masena koncentracija je γ = m/V (g/dm³)",
+  "izvor": "https://goldbook.iupac.org/terms/view/M03722"
+ },
+ {
+  "f": "poglavlje12.js",
+  "staro": "Računam <strong>masenu koncentraciju</strong> w",
+  "novo": "Računam <strong>maseni udio</strong> w",
+  "razlog": "w je maseni udio; masena koncentracija je γ = m/V (g/dm³)",
+  "izvor": "https://goldbook.iupac.org/terms/view/M03722"
+ },
+ {
+  "f": "poglavlje12.js",
+  "staro": "T. Krute tvari: topljivost ↑ s T.",
+  "novo": "T. Većina krutih tvari: topljivost ↑ s T.",
+  "razlog": "postoje iznimke, npr. Ca(OH)₂",
+  "izvor": "opće poznato"
+ },
+ {
+  "f": "poglavlje12.js",
+  "staro": "c₁V₁=c₂V₂. Krute tvari: topljivost ↑ s T.",
+  "novo": "c₁V₁=c₂V₂. Većina krutih tvari: topljivost ↑ s T.",
+  "razlog": "postoje iznimke, npr. Ca(OH)₂",
+  "izvor": "opće poznato"
+ },
+ {
+  "f": "poglavlje12.js",
+  "staro": "name:'bakrov(II) sulfat (modra galica)'",
+  "novo": "name:'bakrov(II) sulfat (bezvodni)'",
+  "razlog": "modra galica je CuSO₄·5H₂O, M = 249,7 g/mol",
+  "izvor": "https://en.wikipedia.org/wiki/Copper(II)_sulfate"
+ },
+ {
+  "f": "poglavlje13.js",
+  "staro": "titracije = <strong>najtočnija lab analiza koncentracije</strong>",
+  "novo": "titracije = <strong>vrlo točna lab analiza koncentracije</strong>",
+  "razlog": "superlativ bez izvora",
+  "izvor": "opće poznato"
+ },
+ {
+  "f": "poglavlje13.js",
+  "staro": "djelomično disocira (1-10 %)",
+  "novo": "djelomično disocira (često manje od 5 %)",
+  "razlog": "CH₃COOH i NH₃ c = 1 mol/dm³ disociraju oko 0,4 %, kako stoji i u tekstu",
+  "izvor": "opće poznato"
+ },
+ {
+  "f": "poglavlje13.js",
+  "staro": "<em>djelomično</em> (1-10 %, ravnoteža)",
+  "novo": "<em>djelomično</em> (često manje od 5 %, ravnoteža)",
+  "razlog": "CH₃COOH i NH₃ c = 1 mol/dm³ disociraju oko 0,4 %, kako stoji i u tekstu",
+  "izvor": "opće poznato"
+ },
+ {
+  "f": "poglavlje13.js",
+  "staro": "Detaljnije u K14 (pH soli) i K15 (puferske otopine).",
+  "novo": "Detaljnije u K14 (pH soli i puferske otopine).",
+  "razlog": "puferi su obrađeni u K14",
+  "izvor": "opće poznato"
+ },
+ {
+  "f": "poglavlje13.js",
+  "staro": "H⁺ s baze + OH⁻ s kis → H₂O",
+  "novo": "H⁺ iz kis + OH⁻ iz baze → H₂O",
+  "razlog": "zamijenjena uloga kiseline i baze",
+  "izvor": "opće poznato"
+ },
+ {
+  "f": "poglavlje13.js",
+  "staro": "konjBase:'Cl⁻',pH:'1-2'",
+  "novo": "konjBase:'Cl⁻',pH:'0'",
+  "razlog": "pH otopine c = 1 mol/dm³ izračunan iz Ka/Kb; stara vrijednost proturječi tekstu poglavlja",
+  "izvor": "opće poznato"
+ },
+ {
+  "f": "poglavlje13.js",
+  "staro": "konjBase:'Br⁻',pH:'1-2'",
+  "novo": "konjBase:'Br⁻',pH:'0'",
+  "razlog": "pH otopine c = 1 mol/dm³ izračunan iz Ka/Kb; stara vrijednost proturječi tekstu poglavlja",
+  "izvor": "opće poznato"
+ },
+ {
+  "f": "poglavlje13.js",
+  "staro": "konjBase:'I⁻',pH:'1-2'",
+  "novo": "konjBase:'I⁻',pH:'0'",
+  "razlog": "pH otopine c = 1 mol/dm³ izračunan iz Ka/Kb; stara vrijednost proturječi tekstu poglavlja",
+  "izvor": "opće poznato"
+ },
+ {
+  "f": "poglavlje13.js",
+  "staro": "konjBase:'NO₃⁻',pH:'1-2'",
+  "novo": "konjBase:'NO₃⁻',pH:'0'",
+  "razlog": "pH otopine c = 1 mol/dm³ izračunan iz Ka/Kb; stara vrijednost proturječi tekstu poglavlja",
+  "izvor": "opće poznato"
+ },
+ {
+  "f": "poglavlje13.js",
+  "staro": "konjBase:'HSO₄⁻',pH:'0-1'",
+  "novo": "konjBase:'HSO₄⁻',pH:'0'",
+  "razlog": "pH otopine c = 1 mol/dm³ izračunan iz Ka/Kb; stara vrijednost proturječi tekstu poglavlja",
+  "izvor": "opće poznato"
+ },
+ {
+  "f": "poglavlje13.js",
+  "staro": "konjBase:'ClO₄⁻',pH:'0-1'",
+  "novo": "konjBase:'ClO₄⁻',pH:'0'",
+  "razlog": "pH otopine c = 1 mol/dm³ izračunan iz Ka/Kb; stara vrijednost proturječi tekstu poglavlja",
+  "izvor": "opće poznato"
+ },
+ {
+  "f": "poglavlje13.js",
+  "staro": "konjBase:'CH₃COO⁻ (acetat)',pH:'3-4'",
+  "novo": "konjBase:'CH₃COO⁻ (acetat)',pH:'2,4'",
+  "razlog": "pH otopine c = 1 mol/dm³ izračunan iz Ka/Kb; stara vrijednost proturječi tekstu poglavlja",
+  "izvor": "opće poznato"
+ },
+ {
+  "f": "poglavlje13.js",
+  "staro": "konjBase:'HCO₃⁻ (hidrogenkarbonat)',pH:'4-5'",
+  "novo": "konjBase:'HCO₃⁻ (hidrogenkarbonat)',pH:'4 (zasićena otopina)'",
+  "razlog": "pH otopine c = 1 mol/dm³ izračunan iz Ka/Kb; stara vrijednost proturječi tekstu poglavlja",
+  "izvor": "opće poznato"
+ },
+ {
+  "f": "poglavlje13.js",
+  "staro": "konjBase:'F⁻',pH:'3-4'",
+  "novo": "konjBase:'F⁻',pH:'1,6'",
+  "razlog": "pH otopine c = 1 mol/dm³ izračunan iz Ka/Kb; stara vrijednost proturječi tekstu poglavlja",
+  "izvor": "opće poznato"
+ },
+ {
+  "f": "poglavlje13.js",
+  "staro": "konjBase:'H₂PO₄⁻',pH:'2-3'",
+  "novo": "konjBase:'H₂PO₄⁻',pH:'1,1'",
+  "razlog": "pH otopine c = 1 mol/dm³ izračunan iz Ka/Kb; stara vrijednost proturječi tekstu poglavlja",
+  "izvor": "opće poznato"
+ },
+ {
+  "f": "poglavlje13.js",
+  "staro": "konjBase:'CN⁻',pH:'5-6'",
+  "novo": "konjBase:'CN⁻',pH:'4,6'",
+  "razlog": "pH otopine c = 1 mol/dm³ izračunan iz Ka/Kb; stara vrijednost proturječi tekstu poglavlja",
+  "izvor": "opće poznato"
+ },
+ {
+  "f": "poglavlje13.js",
+  "staro": "konjBase:'HS⁻',pH:'4-5'",
+  "novo": "konjBase:'HS⁻',pH:'4 (zasićena otopina)'",
+  "razlog": "pH otopine c = 1 mol/dm³ izračunan iz Ka/Kb; stara vrijednost proturječi tekstu poglavlja",
+  "izvor": "opće poznato"
+ },
+ {
+  "f": "poglavlje13.js",
+  "staro": "konjKis:'Na⁺ (vrlo slaba)',pH:'13-14'",
+  "novo": "konjKis:'Na⁺ (vrlo slaba)',pH:'14'",
+  "razlog": "pH otopine c = 1 mol/dm³ izračunan iz Ka/Kb; stara vrijednost proturječi tekstu poglavlja",
+  "izvor": "opće poznato"
+ },
+ {
+  "f": "poglavlje13.js",
+  "staro": "konjKis:'K⁺ (vrlo slaba)',pH:'13-14'",
+  "novo": "konjKis:'K⁺ (vrlo slaba)',pH:'14'",
+  "razlog": "pH otopine c = 1 mol/dm³ izračunan iz Ka/Kb; stara vrijednost proturječi tekstu poglavlja",
+  "izvor": "opće poznato"
+ },
+ {
+  "f": "poglavlje13.js",
+  "staro": "konjKis:'Li⁺ (vrlo slaba)',pH:'13-14'",
+  "novo": "konjKis:'Li⁺ (vrlo slaba)',pH:'14'",
+  "razlog": "pH otopine c = 1 mol/dm³ izračunan iz Ka/Kb; stara vrijednost proturječi tekstu poglavlja",
+  "izvor": "opće poznato"
+ },
+ {
+  "f": "poglavlje13.js",
+  "staro": "konjKis:'Ca²⁺',pH:'12-13'",
+  "novo": "konjKis:'Ca²⁺',pH:'12,4 (zasićena otopina)'",
+  "razlog": "pH otopine c = 1 mol/dm³ izračunan iz Ka/Kb; stara vrijednost proturječi tekstu poglavlja",
+  "izvor": "opće poznato"
+ },
+ {
+  "f": "poglavlje13.js",
+  "staro": "konjKis:'NH₄⁺ (amonij)',pH:'10-11'",
+  "novo": "konjKis:'NH₄⁺ (amonij)',pH:'11,6'",
+  "razlog": "pH otopine c = 1 mol/dm³ izračunan iz Ka/Kb; stara vrijednost proturječi tekstu poglavlja",
+  "izvor": "opće poznato"
+ },
+ {
+  "f": "poglavlje13.js",
+  "staro": "konjKis:'NH₄⁺',pH:'10-11'",
+  "novo": "konjKis:'NH₄⁺',pH:'11,6'",
+  "razlog": "pH otopine c = 1 mol/dm³ izračunan iz Ka/Kb; stara vrijednost proturječi tekstu poglavlja",
+  "izvor": "opće poznato"
+ },
+ {
+  "f": "poglavlje13.js",
+  "staro": "konjKis:'Al(OH)₂⁺',pH:'9-10'",
+  "novo": "konjKis:'Al(OH)₂⁺',pH:'oko 7 (gotovo netopljiv)'",
+  "razlog": "pH otopine c = 1 mol/dm³ izračunan iz Ka/Kb; stara vrijednost proturječi tekstu poglavlja",
+  "izvor": "opće poznato"
+ },
+ {
+  "f": "poglavlje13.js",
+  "staro": "konjKis:'Fe(OH)₂⁺',pH:'9-10'",
+  "novo": "konjKis:'Fe(OH)₂⁺',pH:'oko 7 (gotovo netopljiv)'",
+  "razlog": "pH otopine c = 1 mol/dm³ izračunan iz Ka/Kb; stara vrijednost proturječi tekstu poglavlja",
+  "izvor": "opće poznato"
+ },
+ {
+  "f": "poglavlje14.js",
+  "staro": "smrt pri pH < 7,0 ili > 7,8)",
+  "novo": "opasno za život pri pH < 6,8 ili > 7,8)",
+  "razlog": "granice preživljavanja obično se navode kao pH 6,8 i 7,8",
+  "izvor": "https://www.ncbi.nlm.nih.gov/books/NBK507807/"
+ },
+ {
+  "f": "poglavlje14.js",
+  "staro": "(uvijek u vodi)",
+  "novo": "(u vodi pri 25 °C)",
+  "razlog": "vrijednost 14 vrijedi samo pri 25 °C",
+  "izvor": "opće poznato"
+ },
+ {
+  "f": "poglavlje14.js",
+  "staro": "50 °C: Kw ≈ 10⁻¹³·⁵",
+  "novo": "50 °C: Kw ≈ 10⁻¹³·³",
+  "razlog": "pKw(50 °C) = 13,26",
+  "izvor": "http://www.iapws.org/relguide/Ionization.html"
+ },
+ {
+  "f": "poglavlje14.js",
+  "staro": "100 °C: Kw ≈ 10⁻¹²·⁵",
+  "novo": "100 °C: Kw ≈ 10⁻¹²·³",
+  "razlog": "pKw(100 °C) ≈ 12,25",
+  "izvor": "http://www.iapws.org/relguide/Ionization.html"
+ },
+ {
+  "f": "poglavlje14.js",
+  "staro": "Najkiselija praktična otopina",
+  "novo": "Vrlo kisela",
+  "razlog": "koncentrirane kiseline imaju pH < 0",
+  "izvor": "opće poznato"
+ },
+ {
+  "f": "poglavlje14.js",
+  "staro": "<td>Limunova kiselina</td>",
+  "novo": "<td>Limunska kiselina</td>",
+  "razlog": "naziv kiseline",
+  "izvor": "opće poznato"
+ },
+ {
+  "f": "poglavlje14.js",
+  "staro": "<td>Coca-Cola, vino</td><td>3-4</td><td>H₃PO₄ + CO₂</td>",
+  "novo": "<td>Coca-Cola, vino</td><td>2,5-4</td><td>Cola: H₃PO₄ i CO₂, vino: vinska kiselina</td>",
+  "razlog": "pH Coca-Cole je oko 2,5; vino ne sadrži dodanu H₃PO₄",
+  "izvor": "https://en.wikipedia.org/wiki/PH"
+ },
+ {
+  "f": "poglavlje14.js",
+  "staro": "<td>Najbazičnija</td>",
+  "novo": "<td>Vrlo bazična</td>",
+  "razlog": "koncentriranije lužine imaju pH > 14",
+  "izvor": "opće poznato"
+ },
+ {
+  "f": "poglavlje14.js",
+  "staro": "Smrt pri promjeni krvi za 0,4 pH jedinice (pH 7,0 ili 7,8) — pH skala je <em>brutalno osjetljiva</em>.",
+  "novo": "Već promjena pH krvi za nekoliko desetinki može biti opasna za život, jer je pH skala <em>logaritamska</em>.",
+  "razlog": "granice preživljavanja obično se navode kao pH 6,8 i 7,8",
+  "izvor": "https://www.ncbi.nlm.nih.gov/books/NBK507807/"
+ },
+ {
+  "f": "poglavlje14.js",
+  "staro": "[H₂CO₃] = 0,0012 mol/dm³. Izračunaj pH krvi. pKa(H₂CO₃) = 6,37.",
+  "novo": "[H₂CO₃] = 0,0012 mol/dm³ (uključuje otopljeni CO₂). Izračunaj pH krvi. Za krv pri 37 °C vrijedi pKa = 6,1.",
+  "razlog": "za krv pri 37 °C koristi se prividna pKa 6,1; s 6,37 izlazi 7,67, što je teška alkaloza",
+  "izvor": "https://www.ncbi.nlm.nih.gov/books/NBK507807/"
+ },
+ {
+  "f": "poglavlje14.js",
+  "staro": "pH = 6,37 + 1,3 = <strong>7,67</strong>",
+  "novo": "pH = 6,1 + 1,3 = <strong>7,4</strong>",
+  "razlog": "račun s pKa 6,1",
+  "izvor": "https://www.ncbi.nlm.nih.gov/books/NBK507807/"
+ },
+ {
+  "f": "poglavlje14.js",
+  "staro": "Aproksimativno pH 7,67 — blizu realnog pH krvi (7,35-7,45). Razlika zbog pojednostavljenog modela (in vivo uključuje CO₂ izmjenu s plućima).",
+  "novo": "Dobiveni pH 7,4 u rasponu je normalnog pH krvi (7,35-7,45). Tablična vrijednost pKa = 6,37 vrijedi za 25 °C, pa se za krv ne koristi.",
+  "razlog": "račun s pKa 6,1; pH 7,67 nije blizu normalnog",
+  "izvor": "https://www.ncbi.nlm.nih.gov/books/NBK507807/"
+ },
+ {
+  "f": "poglavlje14.js",
+  "staro": "<strong>pH ≈ 7,67</strong> (realan model krvi)",
+  "novo": "<strong>pH ≈ 7,4</strong> (normalan pH krvi)",
+  "razlog": "račun s pKa 6,1",
+  "izvor": "https://www.ncbi.nlm.nih.gov/books/NBK507807/"
+ },
+ {
+  "f": "poglavlje14.js",
+  "staro": "<td><strong>Metil-narančasto</strong> (pH 3-4) ili bromtimol</td>",
+  "novo": "<td><strong>Metil-narančasto</strong> (pH 3-4) ili metil-crveno (pH 4-6)</td>",
+  "razlog": "bromtimol-modro mijenja boju pri pH 6,0-7,6, iznad točke ekvivalencije",
+  "izvor": "https://en.wikipedia.org/wiki/PH_indicator"
+ },
+ {
+  "f": "poglavlje14.js",
+  "staro": "smrt pri širim odstupanjima",
+  "novo": "veća odstupanja opasna su za život",
+  "razlog": "ublažena apsolutna tvrdnja",
+  "izvor": "https://www.ncbi.nlm.nih.gov/books/NBK507807/"
+ },
+ {
+  "f": "poglavlje14.js",
+  "staro": "Smrt pri pH < 7,0 (acidoza) ili pH > 7,8 (alkaloza).",
+  "novo": "Opasno za život pri pH < 6,8 (acidoza) ili pH > 7,8 (alkaloza).",
+  "razlog": "granice preživljavanja obično se navode kao pH 6,8 i 7,8",
+  "izvor": "https://www.ncbi.nlm.nih.gov/books/NBK507807/"
+ },
+ {
+  "f": "poglavlje15.js",
+  "staro": "najveći ekonomski gubitak svijeta (3-4 % BDP)",
+  "novo": "velik gospodarski gubitak (procjena: 3-4 % svjetskog BDP-a)",
+  "razlog": "superlativ nije točan; procjena NACE je oko 3,4 %",
+  "izvor": "http://impact.nace.org/economic-impact.aspx"
+ },
+ {
+  "f": "poglavlje15.js",
+  "staro": "Aluminij (3. grupa)",
+  "novo": "Aluminij (13. grupa)",
+  "razlog": "Al je u 13. skupini",
+  "izvor": "opće poznato"
+ },
+ {
+  "f": "poglavlje15.js",
+  "staro": "(manje EN element je negativan)",
+  "novo": "(elektronegativniji element ima negativan oks. broj)",
+  "razlog": "obrnuto pravilo: N ima veću EN od H",
+  "izvor": "opće poznato"
+ },
+ {
+  "f": "poglavlje15.js",
+  "staro": "Al = +3 (3. grupa)",
+  "novo": "Al = +3 (13. grupa)",
+  "razlog": "Al je u 13. skupini",
+  "izvor": "opće poznato"
+ },
+ {
+  "f": "poglavlje16.js",
+  "staro": "Etin (acetilen) gori pri 3000 °C.",
+  "novo": "Etin (acetilen) s kisikom daje plamen od oko 3000 °C.",
+  "razlog": "temperatura vrijedi za plamen s čistim kisikom",
+  "izvor": "https://en.wikipedia.org/wiki/Oxy-fuel_welding_and_cutting"
+ },
+ {
+  "f": "poglavlje16.js",
+  "staro": "dok anorganska ~500 000.",
+  "novo": "dok ih anorganska ima znatno manje.",
+  "razlog": "brojka bez izvora",
+  "izvor": "opće poznato"
+ },
+ {
+  "f": "poglavlje16.js",
+  "staro": "ima najveću entalpiju gorenja po atomu C — gorenje na ~3000 °C!",
+  "novo": "s čistim kisikom daje vrlo vruć plamen — oko 3000 °C!",
+  "razlog": "netočno: po atomu C metan oslobađa više (890 naspram 650 kJ/mol)",
+  "izvor": "https://webbook.nist.gov/cgi/cbook.cgi?ID=C74862"
+ },
+ {
+  "f": "poglavlje16.js",
+  "staro": "+ ~1300 kJ/mol",
+  "novo": "+ ~2600 kJ",
+  "razlog": "jednadžba sadrži 2 mol etina, a 1300 kJ oslobađa 1 mol",
+  "izvor": "https://webbook.nist.gov/cgi/cbook.cgi?ID=C74862"
+ },
+ {
+  "f": "poglavlje16.js",
+  "staro": "(~50 milijuna tona/godinu)",
+  "novo": "(desetci milijuna tona godišnje)",
+  "razlog": "proizvodnja se mijenja iz godine u godinu, danas je veća od 50 mil. t",
+  "izvor": "https://en.wikipedia.org/wiki/Benzene"
+ },
+ {
+  "f": "poglavlje16.js",
+  "staro": "Aspirin, paracetamol, ibuprofen — svi imaju benzen-derivat.",
+  "novo": "Aspirin, paracetamol i ibuprofen u molekuli imaju benzenski prsten.",
+  "razlog": "preciznija formulacija: molekula sadrži prsten",
+  "izvor": "https://pubchem.ncbi.nlm.nih.gov/compound/2244"
+ },
+ {
+  "f": "poglavlje16.js",
+  "staro": "Vrlo stabilan — ne ide adicija, samo supstitucija.",
+  "novo": "Vrlo stabilan — reagira pretežno supstitucijom, adicija ide teško.",
+  "razlog": "benzen se može hidrogenirati i klorirati uz UV",
+  "izvor": "opće poznato"
+ },
+ {
+  "f": "poglavlje16.js",
+  "staro": "= etin (acetilen). Gori pri 3000 °C!'",
+  "novo": "= etin (acetilen). S kisikom daje plamen od oko 3000 °C!'",
+  "razlog": "temperatura vrijedi za plamen s čistim kisikom",
+  "izvor": "https://en.wikipedia.org/wiki/Oxy-fuel_welding_and_cutting"
+ },
+ {
+  "f": "poglavlje17.js",
+  "staro": "ima 2 nesparena elektrona — može",
+  "novo": "ima 2 slobodna elektronska para — može",
+  "razlog": "kisik u alkoholu nema nesparenih elektrona",
+  "izvor": "opće poznato"
+ },
+ {
+  "f": "poglavlje17.js",
+  "staro": "<strong>Protuotrov</strong>: konc. etanol (intravenozno) ili fomepizol",
+  "novo": "<strong>Protuotrov</strong> (samo u bolnici): fomepizol ili etanol u kontroliranoj dozi",
+  "razlog": "koncentrirani etanol ne daje se intravenozno",
+  "izvor": "https://www.ncbi.nlm.nih.gov/books/NBK482121/"
+ },
+ {
+  "f": "poglavlje17.js",
+  "staro": "gorivo (formula 1, drag race)",
+  "novo": "gorivo za neka trkaća vozila",
+  "razlog": "Formula 1 ne vozi na metanol",
+  "izvor": "https://en.wikipedia.org/wiki/Methanol"
+ },
+ {
+  "f": "poglavlje17.js",
+  "staro": "<td>~5 L (kod 70 kg osobe)</td>",
+  "novo": "<td>oko 5-8 g/kg (300-400 mL čistog etanola)</td>",
+  "razlog": "opasna pogreška: 5 L je više od 10 puta iznad smrtonosne doze",
+  "izvor": "https://pubchem.ncbi.nlm.nih.gov/compound/702"
+ },
+ {
+  "f": "poglavlje17.js",
+  "staro": "Otapalo, anestetik (1846-1950)",
+  "novo": "Otapalo, nekad anestetik",
+  "razlog": "kraj uporabe 1950. nije točan podatak",
+  "izvor": "opće poznato"
+ },
+ {
+  "f": "poglavlje17.js",
+  "staro": "William Morton koristi dietil-eter kao prvu opću anesteziju u bolnici Massachusetts. <em>Bezbolna kirurgija</em> postala je moguća prvi put u povijesti!",
+  "novo": "William Morton u Općoj bolnici Massachusetts javno prikazuje operaciju pod dietil-eterom. <em>Bezbolna kirurgija</em> nakon toga se brzo proširila.",
+  "razlog": "nije prva uporaba: Crawford Long koristio je eter 1842.",
+  "izvor": "https://en.wikipedia.org/wiki/Crawford_Long"
+ },
+ {
+  "f": "poglavlje17.js",
+  "staro": "estera (Le Chatelier, K12).",
+  "novo": "estera (Le Chatelier).",
+  "razlog": "K12 obrađuje otopine, a ne kemijsku ravnotežu",
+  "izvor": "opće poznato"
+ },
+ {
+  "f": "poglavlje17.js",
+  "staro": "Bonus: na <em>140 °C</em> bez kis nastaje dietil-eter",
+  "novo": "Bonus: na <em>140 °C</em> uz konc. H₂SO₄, a bez octene kis, nastaje dietil-eter",
+  "razlog": "reakcija treba H₂SO₄ kao katalizator",
+  "izvor": "opće poznato"
+ },
+ {
+  "f": "poglavlje17.js",
+  "staro": "(Le Chatelier K12)",
+  "novo": "(Le Chatelier)",
+  "razlog": "K12 obrađuje otopine, a ne kemijsku ravnotežu",
+  "izvor": "opće poznato"
+ },
+ {
+  "f": "poglavlje17.js",
+  "staro": "w:'Protuotrov: konc. etanol (intravenozno) ili fomepizol —",
+  "novo": "w:'Protuotrov (samo u bolnici): fomepizol ili etanol u kontroliranoj dozi —",
+  "razlog": "koncentrirani etanol ne daje se intravenozno",
+  "izvor": "https://www.ncbi.nlm.nih.gov/books/NBK482121/"
+ },
+ {
+  "f": "poglavlje17.js",
+  "staro": "ravnotežu (Le Chatelier, K12).",
+  "novo": "ravnotežu (Le Chatelier).",
+  "razlog": "K12 obrađuje otopine, a ne kemijsku ravnotežu",
+  "izvor": "opće poznato"
+ },
+ {
+  "f": "poglavlje17.js",
+  "staro": "(~10 % alkohola limit zbog smrti kvasaca)",
+  "novo": "(granica fermentacije je oko 15 % alkohola, viski se zatim destilira)",
+  "razlog": "kvasci podnose oko 15 %, a viski se dobiva destilacijom",
+  "izvor": "https://en.wikipedia.org/wiki/Fermentation_in_winemaking"
+ },
+ {
+  "f": "poglavlje17.js",
+  "staro": "Industrijska sinteza ~95 % svjetskog etanola (osim za pića). Cilj: ne ovisiti o žetvi/kvascima.",
+  "novo": "Dobivanje industrijskog etanola. Većina svjetskog etanola danas nastaje fermentacijom.",
+  "razlog": "omjer je obrnut: većina etanola (biogorivo, pića) dobiva se fermentacijom",
+  "izvor": "https://en.wikipedia.org/wiki/Ethanol"
+ },
+ {
+  "f": "poglavlje18.js",
+  "staro": "kortizon ima 4 ketonska C",
+  "novo": "kortizon ima 3 ketonska C",
+  "razlog": "kortizon ima ketonske skupine na C3, C11 i C20",
+  "izvor": "https://pubchem.ncbi.nlm.nih.gov/compound/222786"
+ },
+ {
+  "f": "poglavlje18.js",
+  "staro": "ima 2 nesparena para",
+  "novo": "ima 2 slobodna elektronska para",
+  "razlog": "pogrešan pojam: elektroni u paru nisu nespareni",
+  "izvor": "opće poznato"
+ },
+ {
+  "f": "poglavlje18.js",
+  "staro": "(sintetska tkanina, korišta od 1939.)",
+  "novo": "(sintetsko vlakno)",
+  "razlog": "1939. je početak komercijalne proizvodnje najlona 6,6, ne najlona 6",
+  "izvor": "https://en.wikipedia.org/wiki/Nylon"
+ },
+ {
+  "f": "poglavlje18.js",
+  "staro": "Industrija parfema: ~80 % mirisnih komponenata su aldehidi ili esteri.",
+  "novo": "U parfemima su česti i esteri.",
+  "razlog": "postotak bez izvora",
+  "izvor": "opće poznato"
+ },
+ {
+  "f": "poglavlje18.js",
+  "staro": "K₂Cr₂O₇7/H⁺",
+  "novo": "K₂Cr₂O₇/H⁺",
+  "razlog": "pogreška u formuli",
+  "izvor": "opće poznato"
+ },
+ {
+  "f": "poglavlje18.js",
+  "staro": "(zrcala prije 1830.). Danas",
+  "novo": "(postupak je 1835. razvio Justus von Liebig). Danas",
+  "razlog": "kemijsko srebrenje stakla razvijeno je 1835., ne prije 1830.",
+  "izvor": "https://en.wikipedia.org/wiki/Silvering"
+ },
+ {
+  "f": "poglavlje18.js",
+  "staro": "Najprodavaniji sintetski miris (90 % iz drvene celuloze, samo 10 % iz prave vanilije).",
+  "novo": "Većina vanilina na tržištu dobiva se sintetski, a samo malen dio iz prave vanilije.",
+  "razlog": "omjeri su izmišljeni; oko 85 % dolazi iz gvajakola, oko 15 % iz lignina",
+  "izvor": "https://en.wikipedia.org/wiki/Vanillin"
+ },
+ {
+  "f": "poglavlje18.js",
+  "staro": "otapalo (lakovi, ljepila). 1 mil. tona/god proizvodnja.",
+  "novo": "otapalo (lakovi, ljepila).",
+  "razlog": "tonaža bez izvora",
+  "izvor": "opće poznato"
+ },
+ {
+  "f": "poglavlje18.js",
+  "staro": "(sintetska tkanina od 1939.). 2 mil. tona/god.",
+  "novo": "(sintetsko vlakno).",
+  "razlog": "godina se odnosi na najlon 6,6; tonaža bez izvora",
+  "izvor": "https://en.wikipedia.org/wiki/Nylon"
+ },
+ {
+  "f": "poglavlje18.js",
+  "staro": "Kortizon ima 4 ketonska C atoma!",
+  "novo": "Kortizon ima 3 ketonska C atoma!",
+  "razlog": "kortizon ima ketonske skupine na C3, C11 i C20",
+  "izvor": "https://pubchem.ncbi.nlm.nih.gov/compound/222786"
+ },
+ {
+  "f": "poglavlje18.js",
+  "staro": "(lakovi, ljepila, ~1 mil. tona/god)",
+  "novo": "(lakovi, ljepila)",
+  "razlog": "tonaža bez izvora",
+  "izvor": "opće poznato"
+ },
+ {
+  "f": "poglavlje18.js",
+  "staro": "Industrijsko otapalo, ~1 mil. tona/god.",
+  "novo": "Industrijsko otapalo.",
+  "razlog": "tonaža bez izvora",
+  "izvor": "opće poznato"
+ },
+ {
+  "f": "poglavlje18.js",
+  "staro": "Povijesno za srebrenje stakla (zrcala prije 1830.).",
+  "novo": "Povijesno za srebrenje stakla (Liebig, 1835.).",
+  "razlog": "kemijsko srebrenje stakla razvijeno je 1835., ne prije 1830.",
+  "izvor": "https://en.wikipedia.org/wiki/Silvering"
+ },
+ {
+  "f": "poglavlje19.js",
+  "staro": "— 5000+ godina povijest!",
+  "novo": "— povijest duga nekoliko tisuća godina!",
+  "razlog": "najstariji nalazi stari su manje od 5000 godina i nisu dokaz industrije",
+  "izvor": "opće poznato"
+ },
+ {
+  "f": "poglavlje19.js",
+  "staro": "Octena kis 118 °C vs etanol 78 °C!",
+  "novo": "Octena kis 118 °C vs 1-propanol 97 °C!",
+  "razlog": "etanol (M = 46) i octena kiselina (M = 60) nemaju istu M; usporediv je 1-propanol (M = 60, 97 °C)",
+  "izvor": "opće poznato"
+ },
+ {
+  "f": "poglavlje19.js",
+  "staro": "(Le Chatelier K12)",
+  "novo": "(Le Chatelier)",
+  "razlog": "K12 obrađuje otopine, a ne kemijsku ravnotežu",
+  "izvor": "opće poznato"
+ },
+ {
+  "f": "poglavlje19.js",
+  "staro": "milijun puta jača od alkohola",
+  "novo": "oko 10¹¹ puta jača od alkohola",
+  "razlog": "pKa 5 naspram 16 je razlika od oko 10¹¹ puta, ne milijun",
+  "izvor": "opće poznato"
+ },
+ {
+  "f": "poglavlje19.js",
+  "staro": "ima 3 −COOH + 1 −OH na 6 C lancu.",
+  "novo": "ima 3 −COOH + 1 −OH na ukupno 6 C atoma.",
+  "razlog": "glavni lanac nema 6 C; 6 je ukupan broj C atoma",
+  "izvor": "https://pubchem.ncbi.nlm.nih.gov/compound/311"
+ },
+ {
+  "f": "poglavlje19.js",
+  "staro": "sufiks <strong>-dijska kis</strong> + numeriraj oba kraja s 1.",
+  "novo": "sufiks <strong>-dijska kis</strong>, bez brojeva jer su −COOH na krajevima.",
+  "razlog": "položaji 1,4 se ne pišu jer su −COOH uvijek na krajevima (butandijska kiselina)",
+  "izvor": "https://pubchem.ncbi.nlm.nih.gov/compound/1110"
+ },
+ {
+  "f": "poglavlje19.js",
+  "staro": "<td>buterna</td>",
+  "novo": "<td>maslačna kis</td>",
+  "razlog": "hrvatski naziv je maslačna kiselina",
+  "izvor": "opće poznato"
+ },
+ {
+  "f": "poglavlje19.js",
+  "staro": "(oktena 4,76",
+  "novo": "(octena 4,76",
+  "razlog": "pogrešan naziv kiseline",
+  "izvor": "opće poznato"
+ },
+ {
+  "f": "poglavlje19.js",
+  "staro": "\"Ali milijun puta jače od alkohola (pKa",
+  "novo": "\"Ali oko 10¹¹ puta jače od alkohola (pKa",
+  "razlog": "pKa 5 naspram 16 je razlika od oko 10¹¹ puta, ne milijun",
+  "izvor": "opće poznato"
+ },
+ {
+  "f": "poglavlje19.js",
+  "staro": "Karbonska H₂CO₃",
+  "novo": "Ugljična H₂CO₃",
+  "razlog": "hrvatski naziv je ugljična kiselina",
+  "izvor": "opće poznato"
+ },
+ {
+  "f": "poglavlje19.js",
+  "staro": "— 100× jača od octene kis (4,76)!",
+  "novo": "— oko 80× jača od octene kis (4,76)!",
+  "razlog": "10^(4,76 − 2,86) = 10^1,9 ≈ 80",
+  "izvor": "opće poznato"
+ },
+ {
+  "f": "poglavlje19.js",
+  "staro": "(Le Chatelier, K12)",
+  "novo": "(Le Chatelier)",
+  "razlog": "K12 obrađuje otopine, a ne kemijsku ravnotežu",
+  "izvor": "opće poznato"
+ },
+ {
+  "f": "poglavlje19.js",
+  "staro": "(K12 Le Chatelier)",
+  "novo": "(Le Chatelier)",
+  "razlog": "K12 obrađuje otopine, a ne kemijsku ravnotežu",
+  "izvor": "opće poznato"
+ },
+ {
+  "f": "poglavlje19.js",
+  "staro": "INDUSTRIJSKA SAPUNIFIKACIJA (5000+ god)",
+  "novo": "INDUSTRIJSKA SAPUNIFIKACIJA",
+  "razlog": "najstariji nalazi stari su manje od 5000 godina i nisu dokaz industrije",
+  "izvor": "opće poznato"
+ },
+ {
+  "f": "poglavlje19.js",
+  "staro": "Industrija od antike (Babilonija, ~2800 BC):",
+  "novo": "Izrađuje se od davnine (tragovi iz Babilonije):",
+  "razlog": "najstariji nalazi stari su manje od 5000 godina i nisu dokaz industrije",
+  "izvor": "opće poznato"
+ },
+ {
+  "f": "poglavlje19.js",
+  "staro": "<td>Laneno ulje, riba</td>",
+  "novo": "<td>Laneno ulje, orasi</td>",
+  "razlog": "riba sadrži EPA i DHA, a ne α-linolensku",
+  "izvor": "https://ods.od.nih.gov/factsheets/Omega3FattyAcids-HealthProfessional/"
+ },
+ {
+  "f": "poglavlje19.js",
+  "staro": "omega-3 (α-linolenska, EPA, DHA) → zdravstveni benefit za srce",
+  "novo": "omega-3 (EPA, DHA) → povezuje se sa zdravljem srca",
+  "razlog": "α-linolenska je u biljnim uljima (lan), ne u ribljem",
+  "izvor": "https://ods.od.nih.gov/factsheets/Omega3FattyAcids-HealthProfessional/"
+ },
+ {
+  "f": "poglavlje19.js",
+  "staro": "(octena 118 °C vs etanol 78 °C)",
+  "novo": "(octena 118 °C vs 1-propanol 97 °C)",
+  "razlog": "etanol (M = 46) i octena kiselina (M = 60) nemaju istu M; usporediv je 1-propanol (M = 60, 97 °C)",
+  "izvor": "opće poznato"
+ },
+ {
+  "f": "poglavlje19.js",
+  "staro": "— milijun puta jače od alkohola",
+  "novo": "— oko 10¹¹ puta jače od alkohola",
+  "razlog": "pKa 5 naspram 16 je razlika od oko 10¹¹ puta, ne milijun",
+  "izvor": "opće poznato"
+ },
+ {
+  "f": "poglavlje19.js",
+  "staro": "Format dikarb.: [lanac]-[lokanti]-dijska kis<br>but- + 1,4 + -dijska kis = <strong>butan-1,4-dijska kis</strong>",
+  "novo": "Format dikarb.: [lanac] + -dijska kis<br>butan + -dijska kis = <strong>butandijska kis</strong>",
+  "razlog": "položaji 1,4 se ne pišu jer su −COOH uvijek na krajevima (butandijska kiselina)",
+  "izvor": "https://pubchem.ncbi.nlm.nih.gov/compound/1110"
+ },
+ {
+  "f": "poglavlje19.js",
+  "staro": "<strong>Butan-1,4-dijska kis (jantarna kis)",
+  "novo": "<strong>Butandijska kis (jantarna kis)",
+  "razlog": "položaji 1,4 se ne pišu jer su −COOH uvijek na krajevima (butandijska kiselina)",
+  "izvor": "https://pubchem.ncbi.nlm.nih.gov/compound/1110"
+ },
+ {
+  "f": "poglavlje19.js",
+  "staro": "Za dikarboksilne uvijek: lokanti + -dijska kis.",
+  "novo": "Za dikarboksilne: naziv alkana + -dijska kis, bez brojeva.",
+  "razlog": "položaji 1,4 se ne pišu jer su −COOH uvijek na krajevima (butandijska kiselina)",
+  "izvor": "https://pubchem.ncbi.nlm.nih.gov/compound/1110"
+ },
+ {
+  "f": "poglavlje19.js",
+  "staro": "HCl je 10⁻⁷/10⁻¹⁶ = 10⁹ × jača od etanola — milijardu puta!",
+  "novo": "HCl ima Ka = 10⁷, a etanol 10⁻¹⁶, pa je HCl oko 10²³ puta jača kiselina od etanola!",
+  "razlog": "pKa(HCl) = −7 znači Ka = 10⁷",
+  "izvor": "opće poznato"
+ },
+ {
+  "f": "poglavlje19.js",
+  "staro": "Octena kis 1 M → pH ≈ 2,4 (1 % disocirana)",
+  "novo": "Octena kis 1 M → pH ≈ 2,4 (oko 0,4 % disocirana)",
+  "razlog": "10⁻²·⁴ = 0,004 mol/dm³, dakle 0,4 %",
+  "izvor": "opće poznato"
+ },
+ {
+  "f": "poglavlje19.js",
+  "staro": "dikarb. → -dijska kis + lokanti.",
+  "novo": "dikarb. → -dijska kis.",
+  "razlog": "položaji 1,4 se ne pišu jer su −COOH uvijek na krajevima (butandijska kiselina)",
+  "izvor": "https://pubchem.ncbi.nlm.nih.gov/compound/1110"
+ },
+ {
+  "f": "poglavlje19.js",
+  "staro": "(karbonska kis)",
+  "novo": "(ugljična kis)",
+  "razlog": "hrvatski naziv je ugljična kiselina",
+  "izvor": "opće poznato"
+ },
+ {
+  "f": "poglavlje19.js",
+  "staro": "vodi. Ali milijun puta jače od alkohola (pKa",
+  "novo": "vodi. Ali oko 10¹¹ puta jače od alkohola (pKa",
+  "razlog": "pKa 5 naspram 16 je razlika od oko 10¹¹ puta, ne milijun",
+  "izvor": "opće poznato"
+ },
+ {
+  "f": "poglavlje19.js",
+  "staro": "Octena kis 118 °C vs etanol 78 °C, ista M!',w:'M ista (~46-60 g/mol).",
+  "novo": "Octena kis 118 °C vs 1-propanol 97 °C, ista M (60 g/mol)!',w:'M je ista, pa razlika ne dolazi od mase.",
+  "razlog": "etanol (M = 46) i octena kiselina (M = 60) nemaju istu M; usporediv je 1-propanol (M = 60, 97 °C)",
+  "izvor": "opće poznato"
+ },
+ {
+  "f": "poglavlje19.js",
+  "staro": "ima 3 −COOH + 1 −OH na 6 C lancu →",
+  "novo": "ima 3 −COOH + 1 −OH na ukupno 6 C atoma →",
+  "razlog": "glavni lanac nema 6 C; 6 je ukupan broj C atoma",
+  "izvor": "https://pubchem.ncbi.nlm.nih.gov/compound/311"
+ },
+ {
+  "f": "poglavlje19.js",
+  "staro": "hidroliza estera. 5000+ god industrija.",
+  "novo": "hidroliza estera.",
+  "razlog": "najstariji nalazi stari su manje od 5000 godina i nisu dokaz industrije",
+  "izvor": "opće poznato"
+ },
+ {
+  "f": "poglavlje19.js",
+  "staro": "→ pKa 100× manji od octene!",
+  "novo": "→ oko 80× jača od octene!",
+  "razlog": "veći je Ka, i to oko 80 puta; pKa se razlikuje za 1,9",
+  "izvor": "opće poznato"
+ },
+ {
+  "f": "poglavlje19.js",
+  "staro": "ime:'Karbonska kis'",
+  "novo": "ime:'Ugljična kis'",
+  "razlog": "hrvatski naziv je ugljična kiselina",
+  "izvor": "opće poznato"
+ },
+ {
+  "f": "poglavlje19.js",
+  "staro": "return 'buterna kis'",
+  "novo": "return 'maslačna kis'",
+  "razlog": "hrvatski naziv je maslačna kiselina",
+  "izvor": "opće poznato"
+ },
+ {
+  "f": "poglavlje20.js",
+  "staro": "1 glukoza → ~36 ATP<br>",
+  "novo": "1 glukoza → oko 30 do 38 ATP, ovisno o izvoru<br>",
+  "razlog": "novije procjene su 30 do 32 ATP; usklađeno s kvizom",
+  "izvor": "https://en.wikipedia.org/wiki/Cellular_respiration"
+ },
+ {
+  "f": "poglavlje20.js",
+  "staro": "<em>1 glukoza → ~36 ATP</em>",
+  "novo": "<em>1 glukoza → oko 30 do 38 ATP, ovisno o izvoru</em>",
+  "razlog": "novije procjene su 30 do 32 ATP; usklađeno s kvizom",
+  "izvor": "https://en.wikipedia.org/wiki/Cellular_respiration"
+ },
+ {
+  "f": "poglavlje20.js",
+  "staro": "~70 % težine tijela = voda. Od suhe mase: 50 % proteini, 25 % lipidi, 20 % šećeri, 5 % nukleinske kis (+ ostalo).",
+  "novo": "Voda čini oko 60 % mase tijela odrasle osobe. Najveći dio suhe mase čine proteini i lipidi.",
+  "razlog": "udjeli bez izvora; udio šećera u tijelu je oko 1 %",
+  "izvor": "https://en.wikipedia.org/wiki/Composition_of_the_human_body"
+ },
+ {
+  "f": "poglavlje20.js",
+  "staro": "<em>dolje</em> (cis spram C6)",
+  "novo": "<em>dolje</em> (trans spram C6)",
+  "razlog": "u α-D-glukozi OH na C1 i CH₂OH (C6) su na suprotnim stranama prstena, u β na istoj",
+  "izvor": "https://en.wikipedia.org/wiki/Anomer"
+ },
+ {
+  "f": "poglavlje20.js",
+  "staro": "<em>gore</em> (trans spram C6)",
+  "novo": "<em>gore</em> (cis spram C6)",
+  "razlog": "u α-D-glukozi OH na C1 i CH₂OH (C6) su na suprotnim stranama prstena, u β na istoj",
+  "izvor": "https://en.wikipedia.org/wiki/Anomer"
+ },
+ {
+  "f": "poglavlje20.js",
+  "staro": "anomerni C1 obje monosaharide su angažirani",
+  "novo": "anomerni C atomi oba monosaharida (C1 glukoze i C2 fruktoze) angažirani su",
+  "razlog": "anomerni C fruktoze je C2, ne C1",
+  "izvor": "opće poznato"
+ },
+ {
+  "f": "poglavlje20.js",
+  "staro": "u svim stanicama (~25 % membrane)",
+  "novo": "u membranama životinjskih stanica",
+  "razlog": "biljke i bakterije gotovo ga nemaju; postotak bez izvora",
+  "izvor": "https://en.wikipedia.org/wiki/Cholesterol"
+ },
+ {
+  "f": "poglavlje20.js",
+  "staro": "biološki katalizatori</em> (K12!)",
+  "novo": "biološki katalizatori</em>",
+  "razlog": "K12 ne obrađuje katalizu",
+  "izvor": "opće poznato"
+ },
+ {
+  "f": "poglavlje20.js",
+  "staro": "reakcije i do 10⁹×, ali",
+  "novo": "reakcije i više od milijun puta, ali",
+  "razlog": "gornja granica nije točna (poznata su ubrzanja do oko 10¹⁷ puta)",
+  "izvor": "https://en.wikipedia.org/wiki/Enzyme"
+ },
+ {
+  "f": "poglavlje20.js",
+  "staro": "razgradnja glukoze bez enzima trajala bi ~10⁹ godina. S enzimima u stanici: ~1 milisekunda.",
+  "novo": "razgradnja glukoze i druge reakcije u stanici bile bi prespore.",
+  "razlog": "brojke bez izvora",
+  "izvor": "opće poznato"
+ },
+ {
+  "f": "poglavlje20.js",
+  "staro": "Proteini → AK (kiseli uvjeti pH 2!)",
+  "novo": "Proteini → kraći peptidi (kiseli uvjeti pH 2!)",
+  "razlog": "pepsin ne razgrađuje proteine do pojedinačnih AK",
+  "izvor": "https://en.wikipedia.org/wiki/Pepsin"
+ },
+ {
+  "f": "poglavlje20.js",
+  "staro": "Proteini → AK (bazni pH 8)",
+  "novo": "Proteini → kraći peptidi (bazni pH 8)",
+  "razlog": "tripsin ne razgrađuje proteine do pojedinačnih AK",
+  "izvor": "https://en.wikipedia.org/wiki/Trypsin"
+ },
+ {
+  "f": "poglavlje20.js",
+  "staro": "Ukupno: <strong>1 glukoza → ~36 ATP</strong>.",
+  "novo": "Ukupno: <strong>1 glukoza → oko 30 do 38 ATP, ovisno o izvoru</strong> (novije procjene: 30 do 32).",
+  "razlog": "novije procjene su 30 do 32 ATP; usklađeno s kvizom",
+  "izvor": "https://en.wikipedia.org/wiki/Cellular_respiration"
+ },
+ {
+  "f": "poglavlje20.js",
+  "staro": "<td>+2 ATP, +8 NADH, +2 FADH₂</td>",
+  "novo": "<td>+2 ATP, +8 NADH (2 iz prijelaza piruvata u acetil-CoA), +2 FADH₂</td>",
+  "razlog": "sam ciklus daje 6 NADH po glukozi, 2 nastaju iz piruvata",
+  "izvor": "https://en.wikipedia.org/wiki/Citric_acid_cycle"
+ },
+ {
+  "f": "poglavlje20.js",
+  "staro": "<td>+32-34 ATP</td>",
+  "novo": "<td>+26-34 ATP, ovisno o izvoru</td>",
+  "razlog": "novije procjene su 30 do 32 ATP; usklađeno s kvizom",
+  "izvor": "https://en.wikipedia.org/wiki/Cellular_respiration"
+ },
+ {
+  "f": "poglavlje20.js",
+  "staro": "<strong>~36 ATP</strong></td>",
+  "novo": "<strong>oko 30 do 38 ATP, ovisno o izvoru</strong></td>",
+  "razlog": "novije procjene su 30 do 32 ATP; usklađeno s kvizom",
+  "izvor": "https://en.wikipedia.org/wiki/Cellular_respiration"
+ },
+ {
+  "f": "poglavlje20.js",
+  "staro": "<strong>1 glukoza → ~36 ATP</strong> kroz",
+  "novo": "<strong>1 glukoza → oko 30 do 38 ATP, ovisno o izvoru</strong>, kroz",
+  "razlog": "novije procjene su 30 do 32 ATP; usklađeno s kvizom",
+  "izvor": "https://en.wikipedia.org/wiki/Cellular_respiration"
+ },
+ {
+  "f": "poglavlje20.js",
+  "staro": "~36 ATP / glukoza",
+  "novo": "oko 30 do 38 ATP / glukoza",
+  "razlog": "novije procjene su 30 do 32 ATP; usklađeno s kvizom",
+  "izvor": "https://en.wikipedia.org/wiki/Cellular_respiration"
+ },
+ {
+  "f": "poglavlje20.js",
+  "staro": ">~36 ATP (glikoliza + Krebsov + oks. fosforilacija)<",
+  "novo": ">oko 30 do 38 ATP, ovisno o izvoru (glikoliza + Krebsov + oks. fosforilacija)<",
+  "razlog": "novije procjene su 30 do 32 ATP; usklađeno s kvizom",
+  "izvor": "https://en.wikipedia.org/wiki/Cellular_respiration"
+ },
+ {
+  "f": "poglavlje20.js",
+  "staro": "anomerni C1 oba monosaharida (glukoze i fruktoze) angažirani su",
+  "novo": "anomerni C atomi oba monosaharida (C1 glukoze i C2 fruktoze) angažirani su",
+  "razlog": "anomerni C fruktoze je C2, ne C1",
+  "izvor": "opće poznato"
+ },
+ {
+  "f": "poglavlje20.js",
+  "staro": "<br><br>Sapunska industrija (Henkel, Unilever, Colgate) godišnje proizvodi ~10 milijuna tona sapuna ovim procesom.",
+  "novo": "",
+  "razlog": "količina i popis tvrtki bez izvora",
+  "izvor": "opće poznato"
+ },
+ {
+  "f": "poglavlje20.js",
+  "staro": "Sapunifikacija je <em>najstarija industrijska reakcija</em> (5000+ god).",
+  "novo": "Sapunifikacija je <em>jedna od najdulje poznatih reakcija</em> u praktičnoj uporabi.",
+  "razlog": "superlativ nije točan (npr. fermentacija i taljenje ruda stariji su)",
+  "izvor": "opće poznato"
+ },
+ {
+  "f": "poglavlje20.js",
+  "staro": "(1 glukoza → 36 ATP)",
+  "novo": "(1 glukoza → oko 30 do 38 ATP)",
+  "razlog": "novije procjene su 30 do 32 ATP; usklađeno s kvizom",
+  "izvor": "https://en.wikipedia.org/wiki/Cellular_respiration"
+ },
+ {
+  "f": "poglavlje20.js",
+  "staro": "Iz 1 glukoze stanica dobiva oko <input",
+  "novo": "Prema starijim udžbenicima iz 1 glukoze stanica dobiva najmanje <input",
+  "razlog": "pitanje preoblikovano da ključ 36 bude jednoznačan (stariji raspon 36 do 38); ključ nije mijenjan",
+  "izvor": "https://en.wikipedia.org/wiki/Cellular_respiration"
+ },
+ {
+  "f": "poglavlje20.js",
+  "staro": "oks. fosforilacija → ~36 ATP)",
+  "novo": "oks. fosforilacija → oko 30 do 38 ATP)",
+  "razlog": "novije procjene su 30 do 32 ATP; usklađeno s kvizom",
+  "izvor": "https://en.wikipedia.org/wiki/Cellular_respiration"
+ },
+ {
+  "f": "poglavlje20.js",
+  "staro": "C18 = STEARINSKA (najčešća zasićena masna kis u životinjskim mastima)",
+  "novo": "C18 = STEARINSKA (česta zasićena masna kis u životinjskim mastima)",
+  "razlog": "najčešća zasićena masna kiselina je palmitinska",
+  "izvor": "https://en.wikipedia.org/wiki/Palmitic_acid"
+ },
+ {
+  "f": "poglavlje20.js",
+  "staro": "(oko 5-10 kJ/mol, ne kovalentne)",
+  "novo": "(oko 5-40 kJ/mol, ne kovalentne)",
+  "razlog": "usklađeno s poglavljima 06 i 08",
+  "izvor": "opće poznato"
+ },
+ {
+  "f": "poglavlje20.js",
+  "staro": "+2 ATP, +8 NADH, +2 FADH₂ po ciklusu.",
+  "novo": "Po molekuli glukoze: +2 ATP, +8 NADH (2 iz piruvata), +2 FADH₂.",
+  "razlog": "brojke vrijede po glukozi (dva okreta), ne po ciklusu",
+  "izvor": "https://en.wikipedia.org/wiki/Citric_acid_cycle"
+ },
+ {
+  "f": "poglavlje20.js",
+  "staro": "biokatalizatori (K12 kataliza!)",
+  "novo": "biokatalizatori",
+  "razlog": "K12 ne obrađuje katalizu",
+  "izvor": "opće poznato"
+ },
+ {
+  "f": "poglavlje20.js",
+  "staro": "(reakcije bi trajale tisuće godina umjesto milisekunde)",
+  "novo": "(reakcije bi bile prespore)",
+  "razlog": "brojke bez izvora i u neskladu s ostatkom poglavlja",
+  "izvor": "opće poznato"
+ },
+ {
+  "f": "poglavlje20.js",
+  "staro": "Oks. fosforilacija +32-34 ATP.",
+  "novo": "Oks. fosforilacija +26-34 ATP.",
+  "razlog": "novije procjene su 30 do 32 ATP; usklađeno s kvizom",
+  "izvor": "https://en.wikipedia.org/wiki/Cellular_respiration"
+ },
+ {
+  "f": "poglavlje20.js",
+  "staro": "Ukupno ~36 ATP/glukozi.",
+  "novo": "Ukupno oko 30 do 38 ATP/glukozi, ovisno o izvoru.",
+  "razlog": "novije procjene su 30 do 32 ATP; usklađeno s kvizom",
+  "izvor": "https://en.wikipedia.org/wiki/Cellular_respiration"
+ },
+ {
+  "f": "poglavlje20.js",
+  "staro": "Iz 1 glukoze stanica dobiva oko 36 ATP (glikoliza+Krebsov+oks. fosforilacija).",
+  "novo": "Stariji udžbenici navode 36 do 38 ATP po glukozi, a novije procjene 30 do 32.",
+  "razlog": "novije procjene su 30 do 32 ATP; usklađeno s kvizom",
+  "izvor": "https://en.wikipedia.org/wiki/Cellular_respiration"
+ },
+ {
+  "f": "poglavlje20.js",
+  "staro": "(~36 ATP po molekuli kroz",
+  "novo": "(oko 30 do 38 ATP po molekuli kroz",
+  "razlog": "novije procjene su 30 do 32 ATP; usklađeno s kvizom",
+  "izvor": "https://en.wikipedia.org/wiki/Cellular_respiration"
+ }
+]

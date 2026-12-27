@@ -1,10 +1,11 @@
 #!/usr/bin/env node
-// Provjera poglavlja ili ispita u pregledniku na 375 i 1280 px, s dijelom riješenim.
+// Provjera poglavlja ili ispita u pregledniku (zadano 375 i 1280 px), s dijelom riješenim.
 //
 //   node scripts/skripta-prompts/provjera-preglednik.mjs <url|datoteka.html>... [--rijesi 5]
 //        [--izlaz .qa-shots] [--stanje prijava.json] [--odgovor "css selektor"]
 //        [--otvori "selektor >> selektor"]   klikovi prije rješavanja (kartica, gumb „Počni”)
 //        [--popis adrese.txt] [--csv nalazi.csv]   sva poglavlja odjednom; kartice se otvaraju same
+//        [--sirine 320,375,1280] [--gost]          uz --stanje provjeri i prikaz neprijavljenog
 //
 // Stranica mora već biti dostupna (dev poslužitelj, preview ili HTML datoteka). --stanje je Playwright
 // storageState za stranice iza prijave. Izlaz: popis grešaka (do 30 redaka), snimke i nalazi.json.
@@ -14,8 +15,8 @@ import { createRequire } from 'node:module'
 import path from 'node:path'
 import { pathToFileURL, fileURLToPath } from 'node:url'
 
-export const ODGOVORI = '[data-qa-option], [data-ans], [role="radio"], input[type="radio"], label.opt, button.opt, button.option, button.qo, .q-opt, [class*="opts"] > button, [class*="options"] > button, [class*="answers"] > button, .qz-opt, .bug-opt, .icp-opt, .clf-btn, div[style*="flex-direction: column"] > button[type="button"]:not([class]), div[style*="flex-direction:column"] > button[type="button"]:not([class])'
-const KARTICE = '.tabs .tab, [role="tab"]'
+export const ODGOVORI = '[data-qa-option], [data-ans], [role="radio"], input[type="radio"], label.opt, button.opt, button.option, button.qo, .q-opt, [class*="opts"] > button, [class*="options"] > button, [class*="answers"] > button, .qz-opt, .bug-opt, .icp-opt, .clf-btn, .sv-opt, .wq-opt, .err-btn, .cg-opt, .mcc-opt, .cl-item, .cm-item, .demo-opt, .demo-drill-opt, div[style*="flex-direction: column"] > button[type="button"]:not([class]), div[style*="flex-direction:column"] > button[type="button"]:not([class])'
+const KARTICE = '.tab, [role="tab"]'
 const SIRINE = [375, 1280]
 
 function playwright() {
@@ -80,34 +81,52 @@ async function rijesi(page, sel, n) {
     const skupine = new Map()
     for (const e of document.querySelectorAll(sel)) {
       const cilj = e.type === 'radio' ? e.closest('label') ?? e : e
-      if (!cilj.getClientRects().length || cilj.disabled) continue
+      // Već odabran odgovor ne mora ništa promijeniti.
+      if (!cilj.getClientRects().length || cilj.disabled || e.checked || cilj.matches('.active, .selected, .sel, [aria-checked="true"], [aria-pressed="true"]')) continue
       const g = e.name ? e.name : e.parentElement.closest('[class], form, fieldset, li') ?? e.parentElement
       if (!skupine.has(g)) skupine.set(g, cilj)
     }
     return [...skupine.values()].slice(0, n).map((e, i) => { e.setAttribute('data-qa-klik', i); return i })
   }, [sel, n])
   let kliknuto = 0, promjena = 0
+  const bez = []
+  const stanje = () => page.evaluate(() => document.body.innerHTML.replace(/ data-qa-klik="\d+"/g, '') + [...document.querySelectorAll('input')].map(e => e.checked).join())
   for (const i of oznaceno) {
-    const prije = await page.evaluate(() => document.body.innerHTML.replace(/ data-qa-klik="\d+"/g, ''))
+    const prije = await stanje()
+    const ime = await page.evaluate(i => { const e = document.querySelector(`[data-qa-klik="${i}"]`); return e ? e.tagName.toLowerCase() + (e.classList[0] ? '.' + e.classList[0] : '') : '' }, i)
     try { await page.click(`[data-qa-klik="${i}"]`, { timeout: 3000 }) } catch { continue }
     await cekaj()
     kliknuto++
     await page.evaluate(i => document.querySelector(`[data-qa-klik="${i}"]`)?.removeAttribute('data-qa-klik'), i)
-    if (prije !== await page.evaluate(() => document.body.innerHTML.replace(/ data-qa-klik="\d+"/g, ''))) promjena++
+    if (prije !== await stanje()) promjena++
+    else bez.push(ime)
   }
-  return { kliknuto, promjena }
+  return { kliknuto, promjena, bez }
 }
 
-export async function provjeriStranice(adrese, { n = 5, izlaz = '.qa-shots', stanje, odgovor = ODGOVORI, otvori } = {}) {
+/** Vidljivi redci teksta okvira; po njima se prepoznaje kartica koja ne pokazuje ništa svoje. */
+const redci = f => f.evaluate(() => document.body.innerText.split('\n').map(x => x.trim()).filter(Boolean)).catch(() => [])
+
+function prazneKartice(kartice) {
+  if (kartice.length < 2) return []
+  // Prazna je kartica koja ne pokazuje gotovo ništa što nema i neka druga.
+  return kartice.filter((k, i) => {
+    const drugi = new Set(kartice.flatMap((x, j) => j === i ? [] : x.redci))
+    return k.redci.filter(r => !drugi.has(r)).join('').length < 15
+  }).map(k => `prazna kartica: ${k.ime}`)
+}
+
+export async function provjeriStranice(adrese, { n = 5, izlaz = '.qa-shots', stanje, odgovor = ODGOVORI, otvori, sirine = SIRINE, gost = false } = {}) {
   const { chromium } = playwright()
   const browser = await chromium.launch()
   mkdirSync(izlaz, { recursive: true })
   const rez = []
+  const prikazi = gost && stanje ? ['gost', 'prijavljen'] : [null]
   try {
     for (const [k, adresa] of adrese.entries()) {
       const url = existsSync(adresa) ? pathToFileURL(path.resolve(adresa)).href : adresa
-      for (const sirina of SIRINE) {
-        const ctx = await browser.newContext({ viewport: { width: sirina, height: sirina < 500 ? 812 : 800 }, hasTouch: sirina < 500, storageState: stanje })
+      for (const [prikaz, sirina] of prikazi.flatMap(p => sirine.map(w => [p, w]))) {
+        const ctx = await browser.newContext({ viewport: { width: sirina, height: sirina < 500 ? 812 : 800 }, hasTouch: sirina < 500, storageState: prikaz === 'gost' ? undefined : stanje })
         const page = await ctx.newPage(), greske = new Set()
         page.on('pageerror', e => greske.add(`greška u kodu: ${e.message.split('\n')[0].slice(0, 110)}`))
         page.on('console', m => { if (m.type() === 'error' && !/Failed to load resource/.test(m.text())) greske.add(`konzola: ${m.text().split('\n')[0].slice(0, 110)}`) })
@@ -115,7 +134,9 @@ export async function provjeriStranice(adrese, { n = 5, izlaz = '.qa-shots', sta
         page.on('requestfailed', r => { if (!/ERR_ABORTED/.test(r.failure()?.errorText)) greske.add(`nije dohvaćeno: ${r.url().slice(-80)}`) })
         page.on('dialog', d => d.dismiss())
         let kliknuto = 0, promjena = 0
-        const snimka = s => page.screenshot({ path: path.join(izlaz, `${k + 1}-${sirina}-${s}.png`) })
+        const bez = []
+        const zbroji = r => { kliknuto += r.kliknuto; promjena += r.promjena; bez.push(...r.bez) }
+        const snimka = s => page.screenshot({ path: path.join(izlaz, `${k + 1}-${sirina}${prikaz === 'gost' ? '-gost' : ''}-${s}.png`) })
         try {
           await page.goto(url, { waitUntil: 'load', timeout: 60000 })
           // Skripte poglavlja dolaze nakon učitavanja; klik prije toga mjeri utrku, a ne poglavlje.
@@ -134,33 +155,30 @@ export async function provjeriStranice(adrese, { n = 5, izlaz = '.qa-shots', sta
           }
           for (const f of page.frames()) {
             if (kliknuto >= n) break
-            const r = await rijesi(f, odgovor, n - kliknuto)
-            kliknuto += r.kliknuto
-            promjena += r.promjena
+            zbroji(await rijesi(f, odgovor, n - kliknuto))
           }
           for (const x of await mjeriSve(page, odgovor)) greske.add(x)
           await snimka('poslije')
           // Sadržaj skrivenih kartica ima svoj raspored, pa se svaka otvori i izmjeri.
           for (const f of page.frames()) {
-            const kartice = f.locator(KARTICE)
+            const kartice = f.locator(KARTICE), vidjene = []
             for (let i = 0, ukupno = await kartice.count().catch(() => 0); i < ukupno; i++) {
               try { await kartice.nth(i).click({ timeout: 1500 }) } catch { continue }
               await page.waitForTimeout(200)
               // Neki kvizovi počinju tek gumbom.
               const pocni = f.locator('.qz-start button:visible').first()
-              if (kliknuto < n && await pocni.isVisible().catch(() => false)) await pocni.click({ timeout: 4000 }).then(() => page.waitForTimeout(300)).catch(() => {})
-              // Kviz je često na drugoj kartici: rješava se i ondje dok se ne skupi n odgovora.
-              if (kliknuto < n) {
-                const r = await rijesi(f, odgovor, n - kliknuto).catch(() => ({ kliknuto: 0, promjena: 0 }))
-                kliknuto += r.kliknuto
-                promjena += r.promjena
-              }
+              if (await pocni.isVisible().catch(() => false)) await pocni.click({ timeout: 4000 }).then(() => page.waitForTimeout(300)).catch(() => {})
+              // Prije rješavanja, jer odgovori mijenjaju tekst.
+              vidjene.push({ ime: (await kartice.nth(i).innerText().catch(() => '')).replace(/\s+/g, ' ').trim().slice(0, 30) || String(i + 1), redci: await redci(f) })
+              // Kviz je često na drugoj kartici, pa se na svakoj klikne do n odgovora.
+              zbroji(await rijesi(f, odgovor, n).catch(() => ({ kliknuto: 0, promjena: 0, bez: [] })))
               for (const x of await mjeriSve(page, odgovor)) greske.add(x)
             }
+            for (const x of prazneKartice(vidjene)) greske.add(x)
           }
-          if (kliknuto && !promjena) greske.add('klik na odgovor ne mijenja stranicu')
+          if (bez.length) greske.add(`klik bez povratne informacije: ${bez.length} od ${kliknuto} (npr. ${bez[0]})`)
         } catch (e) { greske.add(`nije otvoreno: ${e.message.split('\n')[0].slice(0, 100)}`) }
-        rez.push({ adresa, sirina, kliknuto, greske: [...greske] })
+        rez.push({ adresa, sirina, kliknuto, greske: [...greske], ...(prikaz && { prikaz }) })
         await ctx.close()
       }
     }
@@ -182,7 +200,7 @@ const STUPCI = ['predmet', 'poglavlje', 'sirina', 'vrsta', 'selektor', 'velicina
 
 /** Redak po nalazu; isti element i vrsta u barem 3 poglavlja istog predmeta je zajednički uzrok. */
 export function csv(rez) {
-  const redci = new Map()
+  const redci = new Map(), sPrikazom = rez.some(x => x.prikaz)
   for (const x of rez) for (const g of x.greske) {
     const [predmet, poglavlje] = odakle(x.adresa)
     let vrsta = g, selektor = '', velicina = ''
@@ -190,36 +208,38 @@ export function csv(rez) {
     if ((m = g.match(/^(šire od zaslona): (.+) za (\d+) px$/))) [, vrsta, selektor, velicina] = m
     else if ((m = g.match(/^(odgovor niži od 32 px): (\d+) \(npr\. (.+)\)$/))) [, vrsta, velicina, selektor] = m
     else if ((m = g.match(/^(stranica se pomiče u stranu) za (\d+) px$/))) [, vrsta, velicina] = m
-    const k = [predmet, poglavlje, x.sirina, vrsta, selektor].join('|')
+    const k = [predmet, poglavlje, x.sirina, vrsta, selektor, x.prikaz].join('|')
     const prije = redci.get(k)
-    if (!prije || Number(velicina) > Number(prije.velicina)) redci.set(k, { predmet, poglavlje, sirina: x.sirina, vrsta, selektor, velicina })
+    if (!prije || Number(velicina) > Number(prije.velicina)) redci.set(k, { predmet, poglavlje, sirina: x.sirina, vrsta, selektor, velicina, prikaz: x.prikaz })
   }
   const gdje = new Map()
   const uzrok = r => [r.predmet, r.vrsta, r.selektor.replace(/#.*?(?=\.|$)/, '')].join(' ')
   for (const r of redci.values()) gdje.set(uzrok(r), (gdje.get(uzrok(r)) ?? new Set()).add(r.poglavlje))
   const polje = v => /[",\n]/.test(v) ? `"${String(v).replaceAll('"', '""')}"` : v
-  return [STUPCI.join(','), ...[...redci.values()].map(r => {
+  return [[...STUPCI, ...(sPrikazom ? ['prikaz'] : [])].join(','), ...[...redci.values()].map(r => {
     const n = gdje.get(uzrok(r)).size
-    return [r.predmet, r.poglavlje, r.sirina, r.vrsta, r.selektor, r.velicina, n >= 3 ? `${uzrok(r)} (${n} poglavlja)` : ''].map(polje).join(',')
+    return [r.predmet, r.poglavlje, r.sirina, r.vrsta, r.selektor, r.velicina, n >= 3 ? `${uzrok(r)} (${n} poglavlja)` : '', ...(sPrikazom ? [r.prikaz ?? ''] : [])].map(polje).join(',')
   })].join('\n') + '\n'
 }
 
 export function ispis(rez, izlaz) {
-  const r = [`Stranica ${rez.length / SIRINE.length}, širine ${SIRINE.join(' i ')} px, grešaka ${rez.reduce((s, x) => s + x.greske.length, 0)}.`]
+  const sirine = [...new Set(rez.map(x => x.sirina))]
+  const r = [`Stranica ${new Set(rez.map(x => x.adresa)).size}, širine ${sirine.join(', ')} px, grešaka ${rez.reduce((s, x) => s + x.greske.length, 0)}.`]
   const nerijeseno = [...new Set(rez.filter(x => !x.kliknuto).map(x => x.adresa))]
   if (nerijeseno.length) r.push(`Nije riješeno (nema prepoznatih odgovora; zadaj --odgovor): ${nerijeseno.length} stranica.`)
-  for (const x of rez) for (const g of x.greske) r.push(`${x.adresa.slice(-50)} @${x.sirina}  ${g}`)
+  for (const x of rez) for (const g of x.greske) r.push(`${x.adresa.slice(-50)} @${x.sirina}${x.prikaz ? ' ' + x.prikaz : ''}  ${g}`)
   return [...r.slice(0, 28), ...(r.length > 28 ? [`… još ${r.length - 28}`] : []), `Snimke i nalazi.json: ${izlaz}/`].join('\n')
 }
 
 if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
   const args = process.argv.slice(2)
   const opcija = (ime, z) => { const i = args.indexOf(ime); return i < 0 ? z : args.splice(i, 2)[1] }
-  const izlaz = opcija('--izlaz', '.qa-shots'), n = Number(opcija('--rijesi', 5)), stanje = opcija('--stanje'), odgovor = opcija('--odgovor'), otvori = opcija('--otvori'), tablica = opcija('--csv'), popis = opcija('--popis')
+  const izlaz = opcija('--izlaz', '.qa-shots'), n = Number(opcija('--rijesi', 5)), stanje = opcija('--stanje'), odgovor = opcija('--odgovor'), otvori = opcija('--otvori'), tablica = opcija('--csv'), popis = opcija('--popis'), sirine = opcija('--sirine')?.split(',').map(Number)
+  const i = args.indexOf('--gost'), gost = i >= 0 && !!args.splice(i, 1)
   // --popis: datoteka s adresom u svakom retku (za velik broj stranica)
   if (popis) args.push(...readFileSync(popis, 'utf8').split('\n').map(x => x.trim()).filter(Boolean))
   if (!args.length) { console.log('Navedi adresu ili HTML datoteku.'); process.exit(2) }
-  const rez = await provjeriStranice(args, { n, izlaz, stanje, odgovor, otvori })
+  const rez = await provjeriStranice(args, { n, izlaz, stanje, odgovor, otvori, sirine, gost })
   console.log(ispis(rez, izlaz))
   if (tablica) writeFileSync(tablica, csv(rez))
   process.exitCode = rez.some(x => x.greske.length) ? 1 : 0

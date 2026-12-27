@@ -316,7 +316,8 @@ a{color:inherit;text-decoration:none}
 /* ── RESPONSIVE ── */
 @media(max-width:900px){.content-wrap{padding:26px 22px 80px}}
 @media(max-width:720px){
-  .sidebar{display:none;position:fixed;z-index:160;height:100vh;transform:translateX(-100%);transition:transform .25s.main{margin-left:0}}
+  .sidebar{display:none;position:fixed;z-index:160;height:100vh;transform:translateX(-100%);transition:transform .25s}
+  .main{margin-left:0}
   .sidebar.mobile-open{display:flex;transform:translateX(0)}
   .sb-hamburger{display:flex}
   .content-wrap{padding:18px 14px 80px}

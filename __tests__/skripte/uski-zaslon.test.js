@@ -20,4 +20,12 @@ describe('uski zaslon', () => {
     expect(citaj('app/skripte/layout.js')).toContain("import './uski-zaslon.css'")
     expect(citaj('app/skripte/uski-zaslon.css')).toMatch(/table\.tbl[^{]*\{[^}]*overflow-x: ?auto/)
   })
+
+  it('pravilo za bočni izbornik u p00a je zatvoreno prije .main', () => {
+    expect(citaj('app/skripte/data/mat/niza/p00a.js')).toMatch(/\.sidebar\{[^{}]*\}\s*\.main\{margin-left:0\}/)
+  })
+
+  it('kartice u eng-visa 05 prelamaju se na uskom zaslonu', () => {
+    expect(citaj('app/skripte/data/eng/visa/poglavlje05.js')).toMatch(/max-width:520px\)\{\.tabs-wrap\{flex-wrap:wrap/)
+  })
 })

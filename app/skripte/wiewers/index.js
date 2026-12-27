@@ -23,6 +23,7 @@ const SUBJECT_VIEWERS = {
   // Predmeti generirani preko scripts/gen-skripta.mjs (vidi lib/data/subjectCategories.js)
   // svi dijele isti generički prikaz strukturiranog sadržaja.
   ...Object.fromEntries(getMissingSubjectIds().map((id) => [id, StructuredSkriptaViewer])),
+  eti: dynamic(() => import('./etika/EtikaViewer'), { ssr: false }),
   // Mora biti iza generičkog popisa jer geografija ima vlastitu skriptu.
   geo: GeografijaViewer,
 }

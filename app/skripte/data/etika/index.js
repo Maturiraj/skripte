@@ -1,0 +1,21 @@
+// Svako poglavlje učitava se tek pri otvaranju.
+export const ETIKA_UCITAJ = {
+  'poglavlje-00': () => import('./poglavlje00'),
+  'poglavlje-01': () => import('./poglavlje01'),
+  'poglavlje-02': () => import('./poglavlje02'),
+  'poglavlje-03': () => import('./poglavlje03'),
+  'poglavlje-04': () => import('./poglavlje04'),
+  'poglavlje-05': () => import('./poglavlje05'),
+  'poglavlje-06': () => import('./poglavlje06'),
+  'poglavlje-07': () => import('./poglavlje07'),
+  'poglavlje-08': () => import('./poglavlje08'),
+  'poglavlje-09': () => import('./poglavlje09'),
+  'poglavlje-10': () => import('./poglavlje10'),
+  'poglavlje-11': () => import('./poglavlje11'),
+  'poglavlje-12': () => import('./poglavlje12'),
+  'poglavlje-13': () => import('./poglavlje13'),
+  'poglavlje-14': () => import('./poglavlje14'),
+  'poglavlje-15': () => import('./poglavlje15'),
+  'poglavlje-16': () => import('./poglavlje16'),
+  'poglavlje-17': () => import('./poglavlje17'),
+}

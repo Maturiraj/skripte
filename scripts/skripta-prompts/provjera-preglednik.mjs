@@ -68,6 +68,14 @@ function mjeri(sel) {
     if (mali.length) nalazi.push(`odgovor niži od 32 px: ${mali.length} (npr. ${ime(mali[0])})`)
   }
   const tekst = document.body.innerText.trim()
+  // Glavni stupac: najdublji element koji još nosi većinu vidljivog teksta (bez obzira na klase).
+  if (sirina < 500 && tekst.length >= 200) {
+    const duljina = e => (e.innerText ?? '').trim().length
+    let stupac = document.body
+    for (let d; (d = [...stupac.children].find(e => duljina(e) > tekst.length * 0.6));) stupac = d
+    const w = stupac.getBoundingClientRect().width
+    if (w && w < sirina * 0.7) nalazi.push(`glavni stupac uži od 70 % zaslona: ${ime(stupac)} ima ${Math.round(w)} px`)
+  }
   if (tekst.length < 40 && !document.querySelector('iframe')) nalazi.push('stranica je prazna')
   const sirovo = tekst.match(/\b(undefined|NaN)\b|\[object Object\]|\$\{|\[FRAC:/)
   if (sirovo) nalazi.push(`u tekstu stoji „${sirovo[0]}”`)
@@ -207,6 +215,7 @@ export function csv(rez) {
     let m
     if ((m = g.match(/^(šire od zaslona): (.+) za (\d+) px$/))) [, vrsta, selektor, velicina] = m
     else if ((m = g.match(/^(odgovor niži od 32 px): (\d+) \(npr\. (.+)\)$/))) [, vrsta, velicina, selektor] = m
+    else if ((m = g.match(/^(glavni stupac uži od 70 % zaslona): (.+) ima (\d+) px$/))) [, vrsta, selektor, velicina] = m
     else if ((m = g.match(/^(stranica se pomiče u stranu) za (\d+) px$/))) [, vrsta, velicina] = m
     const k = [predmet, poglavlje, x.sirina, vrsta, selektor, x.prikaz].join('|')
     const prije = redci.get(k)

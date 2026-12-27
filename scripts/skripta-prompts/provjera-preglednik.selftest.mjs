@@ -85,3 +85,11 @@ test('gost i prijavljeni se provjeravaju odvojeno, na zadanim širinama', async 
     assert.ok(csv(rez).startsWith('predmet,poglavlje,sirina,vrsta,selektor,velicina,zajednicki_uzrok,prikaz\n'))
   } finally { srv.close() }
 })
+
+test('glavni stupac uži od 70 % zaslona javlja se, puni ne', async () => {
+  const t = 'Izmišljena rečenica o ljubičastom otoku i njegovu zmaju. '.repeat(8)
+  const s = margina => stranica(`<div class="omot"><div class="m" style="margin-left:${margina}px"><p>${t}</p><button class="opt" style="min-height:44px" onclick="this.textContent+=1">zmaj</button></div></div>`)
+  const [siroka] = await nalazi(s(0)), [uska] = await nalazi(s(252))
+  assert.deepEqual(siroka.greske, [])
+  assert.deepEqual(uska.greske, ['glavni stupac uži od 70 % zaslona: p ima 123 px'])
+})

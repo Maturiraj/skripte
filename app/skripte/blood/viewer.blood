@@ -1,0 +1,17 @@
+namespace subject_viewer
+
+/// Return the viewer component name for a subject ID.
+pub fn viewer(subject: str) -> str {
+    match subject {
+        "hrv" => "HrvatskiViewer",
+        "mat" => "MatematikaViewer",
+        "kem" => "KemijaViewer",
+        "eng" => "EngleskiViewer",
+        "soc" => "SociologijaViewer",
+        "geo" => "GeografijaViewer",
+        "nje" | "fra" | "tal" | "spn" | "lat" | "grk" |
+        "fiz" | "bio" | "inf" | "pov" | "psi" | "fil" | "log" |
+        "pig" | "vje" | "eti" | "gla" | "lik" => "StructuredSkriptaViewer",
+        _ => "BasicSubjectViewer",
+    }
+}
